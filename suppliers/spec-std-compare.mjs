@@ -1,7 +1,7 @@
 // So khớp đường đọc CŨ ↔ MỚI của màn "Thông số" (bước 5 chuẩn hoá datasheet): cũ = nhóm thông số `e.specs` của
 // GenbidCatalog.build (chữ nguyên văn theo từng cách viết, web đang hiện), mới = bản chuẩn (spec-standard.mjs standardOf) đọc
 // qua web/spec-std.js, đúng hàm trang web dùng. Chạy trên MỌI model của phần, không lấy mẫu.
-//   node suppliers/spec-std-compare.mjs --group cyl [--out <tệp.tsv>] [--md <tệp.md>]
+//   node suppliers/spec-std-compare.mjs [--group cyl,compr] [--out <thư mục>] [--md <tệp.md>]
 // Không đổi dữ liệu, không gọi mạng: hai đường cùng dựng từ suppliers/cn/*.json (bản chuẩn trên Supabase cũng sinh từ đó).
 import fs from "node:fs";
 import path from "node:path";
@@ -20,23 +20,39 @@ export function oldCylNum(text) {
   return n >= 1 && n <= 40 ? n : null;
 }
 
-// Một model: { old: { texts, nums, top }, new: { nums, top, layouts } } → loại khớp.
+// Tỉ số nén đọc từ CHỮ của đường cũ: số trước ":1" ("17.3:1", "17,3 : 1", "18·2 :1", "15：1"), hoặc ô chỉ là một số ("17.5").
+// Phẩy / chấm giữa là thập phân (tỉ số nén không có hàng nghìn). Ngoài 4–30 → null.
+export function oldComprNum(text) {
+  const t = String(text ?? "").normalize("NFKC").trim();
+  const m = t.match(/(?<![\d.,·])(\d{1,2}(?:[.,·]\d+)?)\s*:\s*1(?![\d.,])/) || t.match(/^(\d{1,2}(?:[.,·]\d+)?)$/);
+  const n = m ? Number(m[1].replace(/[,·]/g, ".")) : null;
+  return n >= 4 && n <= 30 ? n : null;
+}
+
+// Nhóm đã chuyển: khoá catalog cũ, cách đọc số từ chữ cũ (độc lập với bản chuẩn), cách đọc bản chuẩn (hàm của trang).
+export const GROUP_DEF = {
+  cyl: { vi: "Số xi lanh", catKey: "cyl", oldNum: oldCylNum, read: (f) => STD.cylOf(f), text: (c) => STD.cylText(c) },
+  compr: { vi: "Tỉ số nén", catKey: "compr", oldNum: oldComprNum, read: (f) => STD.comprOf(f), text: (c) => STD.comprText(c) },
+};
+
+// Một model: chữ cũ của nhóm ↔ fields bản chuẩn → loại khớp.
 //   khop          cùng tập số, cùng số đứng đầu
 //   gop-cach-viet cùng tập số và số đầu, đường cũ có nhiều cách viết hơn ("6" + "6L" là một giá trị ở bản chuẩn)
 //   dau-hoa       cùng tập số, bản chuẩn có nhiều số bằng phiếu đứng đầu ("12 / 18") và số đầu cũ là một trong số đó
 //   dau-khac      cùng tập số, số đứng đầu cũ không nằm trong số đứng đầu mới (bản chuẩn đếm NCC theo SỐ, đường cũ theo CHỮ)
 //   moi-thieu     số có ở đường cũ, không có ở bản chuẩn (bản chuẩn bỏ ô không đọc ra số, dropspec / fixspec…)
 //   moi-them      số có ở bản chuẩn, không có ở đường cũ
-//   chi-cu        chỉ đường cũ có số xi lanh (web sẽ ẩn khi dùng bản chuẩn)
+//   chi-cu        chỉ đường cũ có số (web sẽ ẩn khi dùng bản chuẩn)
 //   chi-moi       chỉ bản chuẩn có
-export function classifyCyl(oldG, fields) {
+export function classify(group, oldG, fields) {
+  const G = GROUP_DEF[group];
   const texts = (oldG?.values || []).map((v) => v.value);
-  const oldNums = [...new Set(texts.map(oldCylNum).filter((n) => n != null))].sort((a, b) => a - b);
-  const oldTop = oldG?.values?.length ? oldCylNum(oldG.values[0].value) : null;
-  const c = STD.cylOf(fields);
+  const oldNums = [...new Set(texts.map(G.oldNum).filter((n) => n != null))].sort((a, b) => a - b);
+  const oldTop = oldG?.values?.length ? G.oldNum(oldG.values[0].value) : null;
+  const c = G.read(fields);
   const newNums = c ? [...new Set(c.values.map((v) => v.n))].sort((a, b) => a - b) : [];
   const newTop = c ? c.top : [];
-  const row = { texts, oldNums, oldTop, newNums, newTop, newText: STD.cylText(c) };
+  const row = { texts, oldNums, oldTop, newNums, newTop, newText: G.text(c) };
   if (!texts.length && !c) return null;
   if (!c) return { ...row, kind: "chi-cu" };
   if (!texts.length) return { ...row, kind: "chi-moi" };
@@ -47,27 +63,29 @@ export function classifyCyl(oldG, fields) {
   if (newTop.length > 1) return { ...row, kind: "dau-hoa" };
   return { ...row, kind: texts.length > newNums.length ? "gop-cach-viet" : "khop" };
 }
+export const classifyCyl = (oldG, fields) => classify("cyl", oldG, fields);
 
-// entries: build().engines; docs: Map key → doc bản chuẩn. → { counts, rows }
-export function compareCyl(entries, docs) {
-  const rows = [], counts = {};
+// entries: build().engines; docs: Map key → doc bản chuẩn. → { group, counts, rows }
+export function compare(group, entries, docs) {
+  const G = GROUP_DEF[group], rows = [], counts = {};
   for (const e of entries) {
-    const g = (e.specs || []).find((x) => x.key === "cyl");
-    const r = classifyCyl(g, docs.get(e.key)?.fields);
+    const g = (e.specs || []).find((x) => x.key === G.catKey);
+    const r = classify(group, g, docs.get(e.key)?.fields);
     if (!r) continue;
     rows.push({ key: e.key, model: e.model, suppliers: e.suppliers.length ?? e.suppliers.size, ...r });
     counts[r.kind] = (counts[r.kind] || 0) + 1;
   }
   // Model chỉ có ở bản chuẩn (không có ở danh mục): không thể xảy ra khi cùng đầu vào; đếm để lộ lệch dữ liệu.
   const known = new Set(entries.map((e) => e.key));
-  counts["khong-co-o-danh-muc"] = [...docs.keys()].filter((k) => !known.has(k) && STD.cylOf(docs.get(k).fields)).length;
-  return { counts, rows };
+  counts["khong-co-o-danh-muc"] = [...docs.keys()].filter((k) => !known.has(k) && G.read(docs.get(k).fields)).length;
+  return { group, counts, rows };
 }
+export const compareCyl = (entries, docs) => compare("cyl", entries, docs);
 
 const KINDS = ["khop", "gop-cach-viet", "dau-hoa", "dau-khac", "moi-thieu", "moi-them", "chi-cu", "chi-moi", "khong-co-o-danh-muc"];
-export function mdOf({ counts, rows }) {
+export function mdOf({ group = "cyl", counts, rows }) {
   const total = rows.length;
-  const lines = [`Số xi lanh, ${total} model động cơ có số ở ít nhất một đường:`, "", "| loại | số model |", "|---|---:|"];
+  const lines = [`${GROUP_DEF[group].vi}, ${total} model động cơ có số ở ít nhất một đường:`, "", "| loại | số model |", "|---|---:|"];
   for (const k of KINDS) lines.push(`| ${k} | ${counts[k] || 0} |`);
   for (const k of ["dau-hoa", "dau-khac", "moi-thieu", "moi-them", "chi-cu", "chi-moi"]) {
     const list = rows.filter((r) => r.kind === k);
@@ -80,8 +98,10 @@ export function mdOf({ counts, rows }) {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const argv = process.argv.slice(2), opt = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null; };
-  const group = opt("--group") || "cyl";
-  if (group !== "cyl") { console.error(`nhóm ${group} chưa có (đã chuyển: cyl)`); process.exit(2); }
+  // --group cyl | compr | cyl,compr (mặc định: mọi nhóm đã chuyển). --out <thư mục>: <nhóm>.tsv; --md <tệp>: mọi nhóm.
+  const groups = (opt("--group") || Object.keys(GROUP_DEF).join(",")).split(",");
+  const bad = groups.filter((g) => !GROUP_DEF[g]);
+  if (bad.length) { console.error(`nhóm ${bad.join(", ")} chưa có (đã chuyển: ${Object.keys(GROUP_DEF).join(", ")})`); process.exit(2); }
   const { standardOf } = await import(pathToFileURL(path.join(ROOT, "spec-standard.mjs")).href);
   const CAT = globalThis.GenbidCatalog;
   const dir = path.join(ROOT, "cn");
@@ -89,9 +109,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     .filter((s) => s && s.status !== "incomplete");
   const built = CAT.build(list);
   const docs = new Map(standardOf(list, { built }).filter((d) => d.part === "engine").map((d) => [d.key, d]));
-  const res = compareCyl(built.engines, docs);
-  const md = mdOf(res);
+  const mds = [];
+  if (opt("--out")) fs.mkdirSync(opt("--out"), { recursive: true });
+  for (const g of groups) {
+    const res = compare(g, built.engines, docs);
+    mds.push(mdOf(res));
+    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText].join("\t"))].join("\n") + "\n");
+  }
+  const md = mds.join("\n\n");
   console.log(md);
   if (opt("--md")) fs.writeFileSync(opt("--md"), `${md}\n`);
-  if (opt("--out")) fs.writeFileSync(opt("--out"), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText].join("\t"))].join("\n") + "\n");
 }

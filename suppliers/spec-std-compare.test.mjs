@@ -1,7 +1,7 @@
 // web/spec-std.js (cylOf / cylText, hàm trang web dùng) và phân loại so khớp cũ ↔ mới của spec-std-compare.mjs (bước 5).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { oldCylNum, classifyCyl, compareCyl } from "./spec-std-compare.mjs";
+import { oldCylNum, oldComprNum, classify, classifyCyl, compareCyl } from "./spec-std-compare.mjs";
 
 const S = globalThis.GenbidSpecStd;
 const cyl = (...v) => ({ cylinders: v.map(([value, suppliers, extra]) => ({ value, suppliers, ...extra })) });
@@ -48,4 +48,26 @@ test("compareCyl: đếm mọi model, kể cả model bản chuẩn có mà danh
   const r = compareCyl(entries, docs);
   assert.deepEqual(r.counts, { khop: 1, "khong-co-o-danh-muc": 1 });
   assert.equal(r.rows.length, 1);
+});
+
+const compr = (...v) => ({ compression: v.map(([value, suppliers, extra]) => ({ value, suppliers, ...extra })) });
+test("comprOf / comprText: số trước ':1', bằng phiếu giữ cả, ngoài 4–30 bỏ; định dạng số do trang truyền", () => {
+  const c = S.comprOf(compr([17.3, 3], [16.5, 3], [17.3, 1, { cond: { x: 1 } }], [1, 9], [180, 9]));
+  assert.deepEqual(c.values.map((v) => [v.n, v.suppliers]), [[16.5, 3], [17.3, 3]]);
+  assert.deepEqual(c.top, [16.5, 17.3]);
+  assert.equal(S.comprText(c), "16.5 : 1 / 17.3 : 1");
+  assert.equal(S.comprText(c, (n) => String(n).replace(".", ",")), "16,5 : 1 / 17,3 : 1");
+  assert.equal(S.comprOf({}), null);
+  assert.deepEqual(S.groupOf("compr", compr([15, 2])).values.map((v) => v.label), ["15 : 1"]);
+  assert.equal(S.groupOf("khac", compr([15, 2])), null);
+});
+
+test("oldComprNum đọc tỉ số nén từ chữ nguyên văn", () => {
+  for (const [t, n] of [["17.3:1", 17.3], ["17,3 : 1", 17.3], ["18·2 :1", 18.2], ["15：1", 15], ["14.1 ：1", 14.1], ["17.5", 17.5], ["16.0:1", 16], ["1:17", null], ["18.2–18.3:1", 18.3], ["200", null], ["Turbo", null]]) assert.equal(oldComprNum(t), n, t);
+});
+
+test("classify nhóm tỉ số nén", () => {
+  assert.equal(classify("compr", old("17.3:1", "17.3 : 1"), compr([17.3, 4])).kind, "gop-cach-viet");
+  assert.equal(classify("compr", old("16.4:1", "16.0:1", "16:1"), compr([16, 2], [16.4, 1])).kind, "dau-khac");
+  assert.equal(classify("compr", old("13:1"), compr([13, 1], [13.6, 1])).kind, "moi-them");
 });
