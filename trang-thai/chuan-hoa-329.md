@@ -1,0 +1,9 @@
+- 2026-11-30 14:15 UTC: XONG phần việc được giao, chờ Khoa / đo top 30. Không merge.
+- PR #1271 (nháp, `chuan-hoa-329`, đầu nhánh 250f4d5, CI xanh): chưa chuẩn 329 → 70 (excitation 90→0, insulation 20→0, power_kwm 75→63, governor 73→1, aspiration 71→6); C1 + C2 Khoa 30/11 đã làm; 0 giá trị chuẩn mất; 0 fact candidates/modelFacts đổi.
+- PR #1274 (nháp, `trung-ma-30-11`, đầu nhánh abbff40, CI xanh, CÓ sửa hẹp web/catalog.js): A googol 11 dropspec khối lượng; B1 6 nhóm Mecc Alte gộp; B2 ※/# + rcg vào cố ý tách ("khac" 13→0, cần xác nhận 11→0); D dropspec compr genlitec n1016. spec-diff 11 bản ghi đổi, 1 fact đổi → CHỜ ĐO TOP 30.
+- Báo cáo chi tiết: thân PR #1271, #1274 (danh sách ca giữ + lý do, số trước/sau).
+- Chờ Khoa (1): googol khối lượng là của động cơ nhưng không có trường khối lượng động cơ → đang BỎ khỏi tổ máy, không lưu; duyệt trường mới? Đề xuất: bỏ như hiện tại.
+- Chờ Khoa (2): "H /IP22 or F/IP21" → 2 mục cách điện H, F + 2 mục IP22, IP21, cặp chỉ còn ở raw. Đề xuất: giữ.
+- Chờ Khoa (3): voltgent "Aftercooled" ×4 (không ghi tăng áp) có đưa sang charge_cooling? Đề xuất: có.
+- Còn chưa chuẩn có lý do: xinhengxin 41, beidou 17, ettes 4, hanyang 1 (công suất), powerpack / longkai Supercharged / aosif G-Drive.
+- Bị chặn: send_message tới phiên điều phối bị từ chối (phiên cloud không được nhắn phiên trên máy Khoa) → dùng tệp này.
