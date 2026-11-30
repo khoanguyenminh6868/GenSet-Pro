@@ -10,7 +10,7 @@
 
   // Mỗi nhóm đã chuyển: phần (engine / alternator / controller), trường bản chuẩn cần tải, `has` = trường doc phải có thì mới
   // tải (lọc phía máy chủ, bớt egress; mỗi nhóm một lượt tải), `catKey` = khoá SPECS của catalog.js mà nhóm thay trên màn
-  // "Thông số", `ids` = cần danh sách id NCC của từng giá trị (api/specstd.js `ids=1`; chỉ nhóm gộp giá trị cần, bớt egress).
+  // "Thông số", `ids` = cần danh sách id NCC của từng giá trị (api/specstd.js `sup=1`; tham số `ids=` bị API trả 400; chỉ nhóm gộp giá trị cần, bớt egress).
   const GROUPS = {
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
     compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
