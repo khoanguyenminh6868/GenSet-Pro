@@ -1,0 +1,52 @@
+// Bản chuẩn thông số cho trang (bảng RIÊNG spec_std, suppliers/spec-standard.mjs; bước 5 chuẩn hoá datasheet, Khoa chốt
+// 24/11/2026: không realtime, đọc qua API riêng). Đọc bằng token của thành viên đang đăng nhập: chính sách RLS spec_std_read
+// (web/supabase/schema.sql) quyết ai được đọc, hàm không dùng khoá dịch vụ.
+// GET ?part=engine&fields=cylinders,cyl_layout[&has=cylinders][&from=N | &ids=engine:A,engine:B]
+//   → tối đa 1000 dòng [{ id, key, hash, model, make, fields: { <trường>: [...] } }], thứ tự theo id.
+// Chỉ lấy các trường xin (đường dẫn JSON của PostgREST) chứ không lấy cả doc: 6.309 doc động cơ ~ chục MB, nhóm xi lanh chỉ cần
+// hai trường (Supabase Free: egress 5 GB/tháng). Doc đã "gone" (không còn sinh ra) không trả.
+import { SB_URL } from "./_supabase.js";
+
+const PARTS = new Set(["engine", "alternator", "controller", "genset"]);
+const FIELD_RE = /^[a-z][a-z0-9_]{0,39}$/;
+const ID_RE = /^[A-Za-z0-9_\-.~:@+|*/^#()]{1,200}$/;
+export const PAGE = 1000, MAX_FIELDS = 12, MAX_IDS = 200;
+
+export function queryOf(q) {
+  const part = String(q.part || "");
+  if (!PARTS.has(part)) return { error: "part" };
+  const fields = String(q.fields || "").split(",").filter(Boolean);
+  if (!fields.length || fields.length > MAX_FIELDS || !fields.every((f) => FIELD_RE.test(f)) || new Set(fields).size !== fields.length) return { error: "fields" };
+  const has = q.has ? String(q.has) : null;
+  if (has && !fields.includes(has)) return { error: "has" };
+  const ids = q.ids ? String(q.ids).split(",") : null;
+  if (ids && (ids.length > MAX_IDS || !ids.every((id) => ID_RE.test(id) && id.startsWith(`${part}:`)))) return { error: "ids" };
+  const from = Math.max(0, parseInt(q.from, 10) || 0);
+  // Bí danh f_<trường> để khỏi đụng các cột id / hash / model / make.
+  const select = ["id", "hash", "model:data->model", "make:data->make", ...fields.map((f) => `f_${f}:data->fields->${f}`)].join(",");
+  let qs = `select=${select}&part=eq.${part}&hash=neq.gone&order=id`;
+  if (has) qs += `&data->fields->${has}=not.is.null`;
+  if (ids) qs += `&id=in.(${encodeURIComponent(ids.map((id) => `"${id}"`).join(","))})`;
+  return { part, fields, qs, range: `${from}-${from + PAGE - 1}` };
+}
+export function rowOf(x, fields) {
+  const out = { id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), hash: x.hash, model: x.model ?? null, make: x.make ?? null, fields: {} };
+  for (const f of fields) if (Array.isArray(x[`f_${f}`])) out.fields[f] = x[`f_${f}`];
+  return out;
+}
+
+export default async function handler(req, res) {
+  if (req.method !== "GET") return res.status(405).end();
+  const q = queryOf(req.query || {});
+  if (q.error) return res.status(400).json({ error: q.error });
+  if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+  let r;
+  try {
+    r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization, Range: q.range } });
+  } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+  if (!r.ok) return res.status(r.status === 401 ? 401 : 502).json({ error: `read ${r.status}` });
+  const rows = await r.json().catch(() => null);
+  if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
+  res.setHeader("Cache-Control", "no-store");
+  return res.json(rows.map((x) => rowOf(x, q.fields)));
+}

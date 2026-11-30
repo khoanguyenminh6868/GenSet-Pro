@@ -1,0 +1,59 @@
+import { makeDb, installFetch, fresh, mkReq, call, ANON } from "./harness.mjs";
+import { test, beforeEach, afterEach } from "node:test";
+import assert from "node:assert/strict";
+import { queryOf, rowOf } from "../specstd.js";
+
+// Supabase giả: trả `rows` cho mọi GET spec_std, ghi lại URL / header để kiểm truy vấn.
+let db, undo, rows, status;
+beforeEach(() => {
+  db = makeDb(); rows = []; status = 200;
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response(JSON.stringify(rows), { status, headers: { "content-type": "application/json" } }) : null);
+  undo = installFetch(db);
+});
+afterEach(() => undo());
+const get = async (query, auth = "Bearer member-token") => call(await fresh("specstd.js"), mkReq({ query, headers: auth ? { authorization: auth } : {} }));
+const reads = () => db.calls.filter((c) => c.path === "/rest/v1/spec_std");
+
+test("Chỉ GET; part / fields / has / ids sai thì 400; thiếu token thì 401 và không đọc", async () => {
+  assert.equal((await call(await fresh("specstd.js"), mkReq({ method: "POST", query: { part: "engine", fields: "cylinders" } }))).statusCode, 405);
+  for (const query of [{ part: "x", fields: "cylinders" }, { part: "engine" }, { part: "engine", fields: "Cylinders" }, { part: "engine", fields: "a,a" },
+    { part: "engine", fields: "a->b" }, { part: "engine", fields: "cylinders", has: "bore_stroke" }, { part: "engine", fields: "cylinders", ids: "alternator:X" },
+    { part: "engine", fields: Array.from({ length: 13 }, (_, i) => `f${i}`).join(",") }]) assert.equal((await get(query)).statusCode, 400, JSON.stringify(query));
+  assert.equal((await get({ part: "engine", fields: "cylinders" }, null)).statusCode, 401);
+  assert.equal(reads().length, 0);
+});
+
+test("Truy vấn: chỉ các trường xin, bỏ doc gone, lọc has phía máy chủ, theo id, trang 1000; token của thành viên + khoá anon", async () => {
+  rows = [{ id: "engine:6BT59G2", hash: "h1", model: "6BT5.9-G2", make: "Cummins", f_cylinders: [{ value: 6, suppliers: 33 }], f_cyl_layout: null }];
+  const r = await get({ part: "engine", fields: "cylinders,cyl_layout", has: "cylinders", from: "1000" });
+  assert.equal(r.statusCode, 200);
+  assert.deepEqual(r.jsonBody, [{ id: "engine:6BT59G2", key: "6BT59G2", hash: "h1", model: "6BT5.9-G2", make: "Cummins", fields: { cylinders: [{ value: 6, suppliers: 33 }] } }]);
+  const [c] = reads();
+  const p = new URLSearchParams(c.search);
+  assert.equal(p.get("select"), "id,hash,model:data->model,make:data->make,f_cylinders:data->fields->cylinders,f_cyl_layout:data->fields->cyl_layout");
+  assert.equal(p.get("part"), "eq.engine");
+  assert.equal(p.get("hash"), "neq.gone");
+  assert.equal(p.get("order"), "id");
+  assert.equal(p.get("data->fields->cylinders"), "not.is.null");
+  assert.equal(c.headers.Range, "1000-1999");
+  assert.equal(c.headers.Authorization, "Bearer member-token");
+  assert.equal(c.headers.apikey, ANON);
+  assert.equal(r.headers["cache-control"], "no-store");
+});
+
+test("ids: danh sách có ngoặc kép; khoá có '/' (20M33G2250/5) vẫn nhận", async () => {
+  await get({ part: "engine", fields: "cylinders", ids: "engine:20M33G2250/5,engine:QSK38G4" });
+  assert.equal(new URLSearchParams(reads()[0].search).get("id"), 'in.("engine:20M33G2250/5","engine:QSK38G4")');
+});
+
+test("Supabase 401 → 401; lỗi khác hay thân không phải mảng → 502", async () => {
+  status = 401; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 401);
+  status = 500; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 502);
+  status = 200; rows = { message: "x" }; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 502);
+});
+
+test("queryOf / rowOf: trường không phải mảng thì bỏ, khoá là phần sau dấu ':' đầu tiên", () => {
+  assert.equal(queryOf({ part: "engine", fields: "cylinders" }).range, "0-999");
+  assert.deepEqual(rowOf({ id: "genset:aosif", hash: "h", f_power: [1], f_fuel: { x: 1 } }, ["power", "fuel"]), { id: "genset:aosif", key: "aosif", hash: "h", model: null, make: null, fields: { power: [1] } });
+  assert.equal(rowOf({ id: "engine:A:B", hash: "h" }, []).key, "A:B");
+});
