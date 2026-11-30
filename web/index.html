@@ -908,9 +908,23 @@ const findTender = (key) => (allTenders(), tenderMemo.byKey.get(key)) || (state.
 // "Đang đánh giá" was retired; any tender still saved in it counts as Mới.
 const stageOf = (t) => { const s = state.tracked[t._key]?.stage || histStage(t._key) || "new"; return s === "reviewing" ? "new" : s; };
 const stripTender = (t) => t ? Object.fromEntries(Object.entries(t).filter(([k]) => !k.startsWith("_"))) : {};
+// A result the agent wrapped in the web document's shape ({status, result, notes, analyzedAt, by}; IB2600601829, 30/11/2026):
+// the real analysis sits one level down. The bot unwraps it since (sync-pure.js unwrapAnalysis); older rows are read here.
+const ANALYSIS_WRAP = new Set(["status", "result", "notes", "analyzedAt", "by", "highlights", "generatorSets", "basis", "error"]);
+const isObjAnalysis = (o) => !!o && typeof o === "object" && !Array.isArray(o);
+function unwrapAnalysisResult(r) {
+  for (let i = 0; i < 3 && isObjAnalysis(r) && !isObjAnalysis(r.keyInfo) && isObjAnalysis(r.result) && Object.keys(r).every((k) => ANALYSIS_WRAP.has(k)); i++) r = r.result;
+  return r;
+}
+const unwrapMemo = new WeakMap();
 function analysisOf(key) {
   const a = state.analysis[key];
-  if (a?.status === "done" && a.result) return a;
+  if (a?.status === "done" && a.result) {
+    const inner = unwrapAnalysisResult(a.result);
+    if (inner === a.result) return a;
+    if (!unwrapMemo.has(a)) unwrapMemo.set(a, { ...a, result: inner });
+    return unwrapMemo.get(a);
+  }
   const old = state.tracked[key]?.analysis;
   if (old) return { status: "done", result: old, analyzedAt: state.tracked[key].analyzedAt };
   return a || null;
@@ -1420,7 +1434,7 @@ const COLS = [
       <div class="src num">Đăng ${fmtDate(pubOf(t)) || "—"}</div><div class="src num closed-at">Đóng ${fmtDate(t.bidCloseDate) || "—"}</div>${raw(isCancelled(t) ? '<div class="tleft closed-at">Đã hủy TBMT</div>' : stageOf(t) === "dropped" ? "" : tl ? h`<div class="tleft ${tl.urgent ? "urgent" : ""}">${tl.text}</div>` : "")}`; } },
   { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
   { k: "offerer", label: "Chủ Đầu Tư", pick: true, cls: "org", val: (t) => t.investorName || offererOf(t)?.text || "", cell: (t) => { const v = t.investorName || offererOf(t)?.text; return (v ? h`${v}` : '<span class="muted">Chưa có</span>') + mForm(t); } },
-  { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); return c ? h`<span class="cap">${c.text}</span>` : capScan.pending.has(t._key) ? '<span class="muted small">Đang đọc HSMT...</span>' : '<span class="muted">Chưa rõ</span>'; } },
+  { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); if (c) return h`<span class="cap">${c.text}</span>`; if (capScan.pending.has(t._key)) return '<span class="muted small">Đang đọc HSMT...</span>'; const ae = analysisReqError(t._key); return ae ? h`<span class="chip warn" title="${ae}">Phân tích lỗi</span>` : '<span class="muted">Chưa rõ</span>'; } },
   { k: "stage", label: "Trạng thái", pick: true, val: (t) => TABS.find((x) => x.key === tabOf(t))?.label, cell: (t) => { const st = stageOf(t), p = stepPrev(t), n = stepNext(t), drop = movesOf(t).includes("dropped");
     // Only moves that are allowed get a button.
     const btns = (p ? stepBtn(t, p, "prev", `Chuyển về ${stageLabel(p)}`) : "")

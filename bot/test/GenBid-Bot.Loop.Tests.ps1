@@ -453,11 +453,24 @@ Describe 'GenBid-Bot.ps1: lượt con (-Job)' {
         function global:Invoke-WebRequest { param($Uri); [pscustomobject]@{ RawContentStream = (New-Object IO.MemoryStream (, [Text.Encoding]::UTF8.GetBytes(($global:Pend | ConvertTo-Json -Depth 8)))) } }
         function global:powershell {
             $a = @($args); $i = [array]::IndexOf($a, '-Dir')
-            if ($i -ge 0) { Get-ChildItem $a[$i + 1] -Recurse -File | ForEach-Object { $global:Posted[($_.FullName.Substring($a[$i + 1].Length + 1) -replace '\\', '/')] = (Get-Content -Raw -Encoding UTF8 $_.FullName | ConvertFrom-Json) } }
+            # botrun/<máy> (tóm tắt lượt, Send-RunLog) gửi cuối MỌI lượt: ghi riêng vào $global:RunPosts, $global:Posted chỉ giữ báo lỗi.
+            if ($i -ge 0) { Get-ChildItem $a[$i + 1] -Recurse -File | ForEach-Object { $k = ($_.FullName.Substring($a[$i + 1].Length + 1) -replace '\\', '/'); $v = (Get-Content -Raw -Encoding UTF8 $_.FullName | ConvertFrom-Json); if ($k -like 'botrun/*') { $global:RunPosts += , $v } else { $global:Posted[$k] = $v } } }
             $global:LASTEXITCODE = 0
         }
     }
-    BeforeEach { $global:Pend = Empty-Pending }
+    BeforeEach { $global:Pend = Empty-Pending; $global:RunPosts = @() }
+
+    It 'mỗi lượt con gửi tóm tắt botrun/<máy> (lượt, yêu cầu, mã thoát)' {
+        $r = New-BotRoot
+        $job = Write-Job $r 'ai' @('analysis:K2|2026-11-14T01:00:00.000Z') $false 'ai-sum'
+        $global:Pend.analysis = @((Req 'K2'))
+        $null = Run-Child $r $job
+        Assert-Eq $global:RunPosts.Count 1
+        $last = @($global:RunPosts[0].runs)[-1]
+        Assert-Eq $last.lane 'ai'
+        Assert-Match $last.sigs 'analysis:K2'
+        Assert-True (Test-Path "$r/.genbid-bot-runs.json")
+    }
     AfterAll { foreach ($f in 'Invoke-WebRequest', 'powershell') { Remove-Item "Function:\$f" -Force -ErrorAction SilentlyContinue } }
 
     It 'lượt chết trước khi chạy gì (không có tệp .run): báo lỗi "Lượt chạy bị dừng giữa chừng" về web cho yêu cầu của nó, xoá tệp lượt, mã thoát 0' {

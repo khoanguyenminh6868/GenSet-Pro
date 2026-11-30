@@ -1,7 +1,8 @@
 # Phân tích HSMT (giống nút Phân tích trong GenBid Pro)
 
-Chép từ mã nguồn artifact GenBid Pro (DOMAIN, ANALYSIS_SHAPE, prompt của hàm analyze). Ghi kết quả vào analysis/<key> dạng:
-{"status":"done","result":<JSON đúng ANALYSIS_SHAPE>,"notes":[...],"analyzedAt":"<ISO UTC>","by":"hsmt-worker"}
+Chép từ mã nguồn artifact GenBid Pro (DOMAIN, ANALYSIS_SHAPE, prompt của hàm analyze). Kết quả của agent là CHÍNH đối tượng
+ANALYSIS_SHAPE (khoá cấp trên cùng: summary, keyInfo, generatorSets...). Bot tự bọc nó thành tài liệu analysis/<key> trên web,
+agent KHÔNG tự bọc (IB2600601829, 30/11/2026: bọc hai lớp nên web không thấy công suất).
 
 ## DOMAIN
 ```

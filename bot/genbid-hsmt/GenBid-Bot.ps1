@@ -93,6 +93,8 @@ $Utf8 = New-Object Text.UTF8Encoding $false
 function Log([string]$msg) {
     $line = "{0:yyyy-MM-dd HH:mm:ss}  {1}{2}" -f (Get-Date), $(if ($script:Lane) { "[$($script:Lane) $PID] " }), $msg
     Write-Host $line
+    # Dòng SUMMARY của lượt con: gửi lên web cuối lượt (Send-RunLog).
+    if ($Job -and $msg -match 'SUMMARY:\s*(.+)$') { $script:RunSummary += , $Matches[1].Trim() }
     # Nhiều tiến trình (vòng quét và các lượt con) cùng ghi một tệp log: tệp đang bị ghi thì thử lại.
     for ($i = 0; $i -lt 10; $i++) {
         try { [IO.File]::AppendAllText((Join-Path $LogDir ("bot-{0:yyyy-MM}.log" -f (Get-Date))), $line + "`r`n", $Utf8); break } catch { Start-Sleep -Milliseconds (50 + 100 * $i) }
@@ -352,7 +354,7 @@ function Invoke-Script([string]$verb, [string[]]$extra, [string[]]$sigs) {
     Log "Chạy script $verb (không dùng AI): $($sigs -join ', ')  (log: $out)"
     $reason = Start-Run $node (@("`"$SyncJs`"", $verb) + $extra) $null $sigs $out
     $sum = (Get-Content $out -Encoding UTF8 -ErrorAction SilentlyContinue | Where-Object { $_ -like 'SUMMARY: *' } | Select-Object -Last 1) -replace '^SUMMARY: ', ''
-    if ($sum) { Log "  $sum" }
+    if ($sum) { Log "  $sum"; $script:RunSummary += , $sum }
     if ($sum) { return "Lượt tự động chưa xử lý được yêu cầu này: $sum" }
     return $reason
 }
@@ -620,13 +622,55 @@ function Invoke-Job {
         }
     }
     if ($mine.Count) { try { Send-Unanswered $mine $reason } catch { Log "Không báo được lỗi về web: $($_.Exception.Message)" } }
+    $script:RunSigs = $sigs; $script:RunReason = [string]$reason
     return [int]$code
+}
+
+# Tóm tắt từng lượt lên web (Khoa 01/12/2026, IB2600601829: phải vào sandbox mới biết lượt Phân tích đã chạy): botrun/<máy> =
+# 30 lượt gần nhất của máy này (.genbid-bot-runs.json), xem ở Nhật ký hoạt động → "Lượt bot (tóm tắt)" (superadmin).
+# Chỉ mã gói, tên bước, số liệu, lỗi: dòng SUMMARY của lượt, không có chữ HSMT. Lỗi gửi không làm hỏng lượt.
+$RunsFile = Join-Path $Root '.genbid-bot-runs.json'
+function Get-RunHost {
+    if ($Endpoint -match '[?&]host=sandbox') { return 'sandbox' }
+    $n = if ($env:COMPUTERNAME) { $env:COMPUTERNAME } else { [Environment]::MachineName }
+    return ($n -replace '[^A-Za-z0-9_\-]', '-')
+}
+function Send-RunLog([string]$lane, [string[]]$sigs, [int]$code, [string]$text) {
+    $cut = { param($s, $n) $s = [string]$s; if ($s.Length -gt $n) { $s.Substring(0, $n) + '...' } else { $s } }
+    $runHost = Get-RunHost
+    # Đọc mảng tự tay: PowerShell 5.1 trả mảng JSON thành một đối tượng, qua Read-Json bị lồng một lớp.
+    $runs = @()
+    if (Test-Path $RunsFile) { try { $j = [IO.File]::ReadAllText($RunsFile, $Utf8) | ConvertFrom-Json; $runs = @($j | ForEach-Object { $_ } | Where-Object { $_ }) } catch { $runs = @() } }
+    $entry = [pscustomobject][ordered]@{
+        at = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ss.fffZ'); lane = $lane
+        sigs = (& $cut ((@($sigs) | Select-Object -First 6) -join ', ') 300); code = $code; summary = (& $cut $text 600)
+    }
+    $runs = @(@($runs) + $entry | Select-Object -Last 30)
+    [IO.File]::WriteAllText($RunsFile, (ConvertTo-Json -InputObject $runs -Depth 4), $Utf8)
+    $dir = Join-Path $LogDir ('post-' + (Stamp))
+    New-Item -ItemType Directory -Force (Join-Path $dir 'botrun') | Out-Null
+    $doc = [ordered]@{ host = $runHost; runs = $runs; updatedAt = $entry.at }
+    [IO.File]::WriteAllText((Join-Path (Join-Path $dir 'botrun') "$runHost.json"), (ConvertTo-Json -InputObject $doc -Depth 5), $Utf8)
+    $ps = if ($OnLinux) { 'pwsh' } else { 'powershell' }
+    $pol = if ($ps -eq 'powershell') { @('-ExecutionPolicy', 'Bypass') } else { @() }
+    $poster = if ($script:PostDocs) { $script:PostDocs } else { Join-Path $PSScriptRoot 'Post-GenBidDocs.ps1' } # test: tệp giả
+    $outp = & $ps -NoProfile @pol -File $poster -Dir $dir 2>&1
+    if ($LASTEXITCODE) { Log "Không gửi được tóm tắt lượt lên web: $(($outp | Select-Object -Last 1))" }
+    Remove-Item -Recurse -Force $dir -ErrorAction SilentlyContinue
 }
 
 if ($Job) {
     $code = 0
-    try { $code = @(Invoke-Job)[-1] } catch { Log "Lượt con lỗi: $($_.Exception.Message)" }
-    finally { Remove-Item $Job, $RunFile -Force -ErrorAction SilentlyContinue }
+    $script:RunSummary = @(); $script:RunSigs = @(); $script:RunReason = ''
+    try { $code = @(Invoke-Job)[-1] } catch { Log "Lượt con lỗi: $($_.Exception.Message)"; $script:RunReason = "Lượt con lỗi: $($_.Exception.Message)" }
+    finally {
+        try {
+            $text = (@($script:RunSummary | Select-Object -Last 3) -join ' | ')
+            if (-not $text) { $text = $script:RunReason }
+            Send-RunLog ([string]$script:Lane) @($script:RunSigs) ([int]$code) $text
+        } catch { Log "Không ghi được tóm tắt lượt: $($_.Exception.Message)" }
+        Remove-Item $Job, $RunFile -Force -ErrorAction SilentlyContinue
+    }
     exit [int]$code
 }
 
