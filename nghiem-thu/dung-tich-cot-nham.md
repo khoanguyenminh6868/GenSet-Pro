@@ -1,7 +1,7 @@
 # Dung tích ghi nhầm ô — điều tra + sửa (PR dung-tich-cot-nham, 01/12/2026)
 
 **Kết luận:** soát 331 bản ghi dung tích nghi trên 11.622 bản ghi động cơ có dung tích: KHÔNG ca nào do bộ đọc `catalog.js` lệch cột (mọi bảng bị cờ đều thẳng ô dưới tiêu đề); tất cả là TRANG GỐC ghi sai. Sửa bằng ngoại lệ tường minh `DISP_EXCEPTIONS` (cùng cách khớp `ROW_EXCEPTIONS`), không đổi luật chung.
-PR: (số PR, xem `trang-thai/dung-tich-cot-nham.md`) NHÁP, nền `origin/main` c670a4ab (sau #1274). Đo spec-diff gốc ↔ nhánh: **48 bản ghi đổi** (đúng danh sách dự kiến, 0 ngoài), đảo vai 0 → 0. `quality --check` đạt, `verify.mjs` 0 lỗi.
+PR: #1283 NHÁP (đầu 37ea3c97, trên main 58600293); số đo trên nền c670a4ab (#1282 không đụng catalog.js / cn / config-bot). Đo spec-diff gốc ↔ nhánh: **48 bản ghi đổi** (đúng danh sách dự kiến, 0 ngoài), đảo vai 0 → 0. `quality --check` đạt, `verify.mjs` 0 lỗi.
 
 | Ca | Nguyên nhân | Xử lý | Bản ghi |
 |---|---|---|---|
@@ -21,7 +21,7 @@ PR: (số PR, xem `trang-thai/dung-tich-cot-nham.md`) NHÁP, nền `origin/main`
 
 **Chờ Khoa (đề xuất):**
 1. CAT C1.5 ↔ C15 cùng khoá: đề xuất danh sách tường minh tách khoá Caterpillar "C<số>.<số>" (C1.1/C11, C1.5/C15, C4.4/C44, C7.1/C71) — cần đo vì đổi khoá danh mục.
-2. 290 bản ghi còn lại bị cờ B/C (TSV `dung-tich-cot-nham-con-lai.tsv`): trang ghi số của model khác / bảng chép sai (agestar n104/n118 cột dung tích lệch một nhóm model, mingbang n124 bảng Mitsubishi số vô nghĩa, mhiet n105, victory n114, kangwo n110, depco S6R-PTA n2122 …). Đề xuất một lượt "gia-tri-sai" riêng: `dropspec` từng dòng, cùng luật này.
+2. 285 bản ghi còn lại bị cờ B/C (cờ A còn 1: mingbang 1006TAG2 6.0 L là số thật) (TSV `dung-tich-cot-nham-con-lai.tsv`): trang ghi số của model khác / bảng chép sai (agestar n104/n118 cột dung tích lệch một nhóm model, mingbang n124 bảng Mitsubishi số vô nghĩa, mhiet n105, victory n114, kangwo n110, depco S6R-PTA n2122 …). Đề xuất một lượt "gia-tri-sai" riêng: `dropspec` từng dòng, cùng luật này.
 3. Bảng có hai cột "缸径 | 行程" riêng chỉ giữ đường kính (`bore` trùng khoá, ô hành trình bỏ): đọc thành "bore × stroke" là sửa luật chung → cần duyệt + đo.
 4. S12A2-PTA2, S16R2-PTAW-E: số 33,93 / 79,9 nằm ngay trong dòng, hình học khớp, nhưng chỉ 1 NCC khác ghi; có tờ Mitsubishi thì `fixspec` được.
 
@@ -38,6 +38,6 @@ Căn cứ (b) từng model: S6R2-PTA depco n2251 29.96, jinjia n108 29.96, wintp
 
 ### Kiểm
 - `node suppliers/spec-diff.mjs git:origin/main . --gate`: 65.000 → 65.000 bản ghi, khác 48 (disp bỏ 23, disp đổi 20, oil bỏ 29, bore bỏ 3, other 4, freq 1), đảo vai 0 → 0. Danh sách đủ ở TSV `dung-tich-cot-nham.tsv`.
-- So độc lập `fromSupplier` / `gensetsOf` / `build()` (script `tsv.mjs`): xem dòng cuối mục này.
+- So độc lập `fromSupplier` / `gensetsOf` / `build()` (script `tsv.mjs`, gốc = worktree origin/main c670a4ab): `fromSupplier` 65.000 → 65.000, 48 bản ghi đổi, 79 giá trị (TSV; cột `sau` trống = bỏ) — khớp spec-diff. `gensetsOf` giống từng byte. `build()`: engines 6.314 → 6.314, 28 khoá khác (24 khoá dung tích / dầu / bore + 4 khoá động cơ của jinlongteng đổi `other`: 4BTA39G13, 4BTAA39G3, 6BT59G1, 6BT59G2; V1305 do tần số); alternators 3.052 → 3.052, 2 khoá khác UCDI274J / UCDI274K (bản ghi đầu phát của bảng nhãn fdk n1020 / n1021 mang chung mảng thông số của tờ, nên `dropspec` disp bỏ cả ở đó — 2 trong 48 bản ghi); controllers, gensets 0 khác.
 - Giá trị thắng: script `win.mjs` (cách `candidates`: fact khoá + spec dòng, `geoKeep`, `dispVoters`, `majorityRound` / `majorityOf`), 24 khoá chạm, gốc = worktree `origin/main` c670a4ab.
 - Test: `suppliers/dung-tich-cot-nham.test.mjs` (dòng thật), sửa `buoc-3-to-doc-tan-so.test.mjs` (kubota) và `trung-ma-30-11.test.mjs` (jinlongteng).

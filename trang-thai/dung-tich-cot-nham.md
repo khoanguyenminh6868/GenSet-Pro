@@ -1,0 +1,7 @@
+- 2026-12-01 (UTC): XONG. PR #1283 NHÁP, nhánh `dung-tich-cot-nham` đầu 37ea3c97 (trên main 58600293, sau #1274). Không merge. Worktree `wt-dt-cot` còn giữ.
+- Kết luận: 331 bản ghi dung tích nghi, 0 ca do bộ đọc lệch cột; tất cả do trang. `DISP_EXCEPTIONS`: bdadl n129 / fukangsi n2009 bỏ oil 28 dòng, fixspec 20, dropspec 8 (+bore S12H ×2); aoke / wintpower / mingbang / F3L912D dropspec; (10) QSL9-G2/G3 fdk + yingtai dropspec.
+- Việc thêm: kubota n125 J324 freq ∅ → 60 (`SHEET_FREQ_TRUST`); jinlongteng n101 4 dòng `other` → UCI274C-80KW (`ALT_OTHER_SUP_CELLS`).
+- Kiểm: spec-diff 48 bản ghi đổi đúng dự kiến, đảo vai 0 → 0; gensetsOf giống; quality --check đạt; verify 0 lỗi; 2.087/2.087 test.
+- CẦN ĐO TOP 30: giá trị thắng dung tích S6R2-PTAA ∅ → 29,96/30 (21 dòng), S12A2-PTA ∅ → 33,9/33,93 (26 dòng); J324 rời 6 lượt 50 Hz; jinlongteng +43 × 4 dòng. Chi tiết trong thân PR.
+- Báo cáo: `nghiem-thu/dung-tich-cot-nham.md` + `.tsv` + `-con-lai.tsv`.
+- Chờ Khoa: (1) CAT C1.5 / C15 cùng khoá keyOf; (2) 285 bản ghi còn cờ → đề xuất lượt dropspec riêng; (3) cột 缸径 | 行程 chỉ giữ đường kính; (4) S12A2-PTA2 / S16R2-PTAW-E fixspec nếu có tờ Mitsubishi.
