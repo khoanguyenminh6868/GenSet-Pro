@@ -69,3 +69,27 @@ test("queryOf / rowOf: trường không phải mảng thì bỏ, khoá là phầ
   assert.deepEqual(rowOf({ id: "genset:aosif", hash: "h", f_power: [1], f_fuel: { x: 1 } }, ["power", "fuel"]), { id: "genset:aosif", key: "aosif", hash: "h", model: null, make: null, fields: { power: [1] } });
   assert.equal(rowOf({ id: "engine:A:B", hash: "h" }, []).key, "A:B");
 });
+
+test("Dấu phiên bản (Q1 bước 5): ?meta=1 → cả dấu, ?meta=head → state / at / commit; chưa có → null; meta lạ 400; thiếu token 401", async () => {
+  const stamp = { v: 1, state: "done", at: "t", commit: "c", suppliers: { a: { u: "x", h: "y" } } };
+  rows = [{ data: stamp }];
+  let r = await get({ meta: "1" });
+  assert.equal(r.statusCode, 200);
+  assert.deepEqual(r.jsonBody, stamp);
+  let p = new URLSearchParams(reads().at(-1).search);
+  assert.equal(p.get("id"), "eq.meta:current");
+  assert.equal(p.get("select"), "data");
+  assert.equal(reads().at(-1).headers.Authorization, "Bearer member-token", "token thành viên, không khoá dịch vụ");
+  rows = [{ state: "writing", at: "t2", commit: null }];
+  r = await get({ meta: "head" });
+  assert.deepEqual(r.jsonBody, { state: "writing", at: "t2", commit: null });
+  p = new URLSearchParams(reads().at(-1).search);
+  assert.equal(p.get("select"), "state:data->state,at:data->at,commit:data->commit");
+  rows = [];
+  assert.equal((await get({ meta: "1" })).jsonBody, null);
+  const n = reads().length;
+  assert.equal((await get({ meta: "x" })).statusCode, 400);
+  assert.equal((await get({ meta: "1" }, null)).statusCode, 401);
+  assert.equal(reads().length, n);
+  status = 500; assert.equal((await get({ meta: "1" })).statusCode, 502);
+});

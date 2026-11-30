@@ -162,6 +162,44 @@
     return null;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, groupOf };
+  // ---------- Dấu phiên bản chung (Q1 bước 5, Khoa 30/11/2026: "dữ liệu chỉ là 1, không được lệch") ----------
+  // Dòng spec_std `meta:current` (suppliers/spec-stamp.mjs, bước "Spec stamp" của workflow supplier-publish.yml) ghi bản chuẩn
+  // đang đăng được dựng từ ĐÚNG những bản ghi NCC nào (updated_at trên web) và mã đọc nào (sha256 từng tệp). Trang và bot dùng
+  // CHUNG luật so dưới đây; khác dấu thì không trộn bản chuẩn với đường cũ.
+  // READERS: mọi tệp mã quyết nội dung bản chuẩn (cùng danh sách `paths` của workflow, test giữ khớp). `web/` là phần trang tự
+  // kiểm được (tệp nó tải); bot kiểm cả danh sách trên checkout của nó (Q1-B: kiểm chặt).
+  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js",
+    "suppliers/spec-standard.mjs", "suppliers/spec-fields.json", "suppliers/ratings.mjs", "suppliers/config-bot.mjs", "suppliers/ctl-module.mjs",
+    "suppliers/controllers-features.mjs", "suppliers/controllers-features-loai.json", "suppliers/one-source.json", "suppliers/one-source-rules.mjs",
+    "suppliers/verify.mjs"];
+  const WEB_READERS = READERS.filter((f) => f.startsWith("web/"));
+  const STAMP_ID = "meta:current";
+  const sameTime = (a, b) => { const x = Date.parse(a), y = Date.parse(b); return Number.isFinite(x) && x === y; };
+  // stamp: data của meta:current (null = chưa có / không đọc được). suppliers: [{ id, u }] NCC bên đọc đang dùng (u = updated_at
+  // trên web). readers: { tệp: sha } bên đọc tự băm (chỉ các tệp có trong object được so).
+  // Bên đọc không đưa được mã đọc (readers null / {}) hoặc danh sách NCC (thiếu / rỗng) thì KHÔNG có gì để so → lệch
+  // ("reader-empty"), không coi là cùng dấu (soát 01/12/2026).
+  // → { ok, reason: null | "none" | "writing" | "reader-empty" | "readers" | "suppliers", readers: [tệp khác], stale: [{ id, why }] }.
+  // why: "new" (dấu không có NCC này), "changed" (updated_at khác dấu), "ahead" (bản ghi web khác bản ghi git đã dựng bản chuẩn).
+  function stampCheck(stamp, { suppliers = [], readers = null } = {}) {
+    const out = { ok: false, reason: null, readers: [], stale: [] };
+    if (!stamp || typeof stamp !== "object" || !stamp.suppliers || typeof stamp.suppliers !== "object") { out.reason = "none"; return out; }
+    if (stamp.state !== "done") { out.reason = "writing"; return out; }
+    if (!readers || typeof readers !== "object" || !Object.keys(readers).length || !Array.isArray(suppliers) || !suppliers.length) { out.reason = "reader-empty"; return out; }
+    if (readers) for (const f of Object.keys(readers).sort()) if (!stamp.readers || stamp.readers[f] !== readers[f]) out.readers.push(f);
+    const ahead = new Set((Array.isArray(stamp.ahead) ? stamp.ahead : []).map((a) => (a && typeof a === "object" ? a.id : a)));
+    for (const s of suppliers) {
+      if (!s || typeof s.id !== "string") continue;
+      const e = hasOwn(stamp.suppliers, s.id) ? stamp.suppliers[s.id] : null;
+      const why = ahead.has(s.id) ? "ahead" : !e ? "new" : !sameTime(e.u, s.u) ? "changed" : null;
+      if (why) out.stale.push({ id: s.id, why });
+    }
+    out.reason = out.readers.length ? "readers" : out.stale.length ? "suppliers" : null;
+    out.ok = !out.reason;
+    return out;
+  }
+
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, groupOf,
+    READERS, WEB_READERS, STAMP_ID, stampCheck };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

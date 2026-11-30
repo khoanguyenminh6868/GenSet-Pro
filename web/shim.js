@@ -532,6 +532,28 @@
       if (rows.length < 1000) return out;
     }
   };
+  // The shared version stamp of the spec standard (api/specstd.js ?meta=1 | head; Q1 bước 5): the stamp object, or null when
+  // there is none yet; throws { message } on any failure.
+  window.genbidSpecStdMeta = async (head = false) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    const r = await fetch(`/api/specstd?meta=${head ? "head" : "1"}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` } });
+    if (!r.ok) throw { message: `specstd meta: HTTP ${r.status}` };
+    return r.json();
+  };
+  // sha256 (first 16 hex) of the page's own reader files, CRLF → LF, the way suppliers/stamp-gate.mjs textHash hashes them:
+  // { "web/catalog.js": hash, … } for `paths` (GenbidSpecStd.WEB_READERS). `cache: "force-cache"` like catStore.sha in index.html:
+  // the copy the page's <script> tags loaded (same URLs), not a newer one a deployment put on the server since.
+  window.genbidReaderHashes = async (paths) => {
+    const out = {};
+    for (const p of paths) {
+      const r = await fetch(`/${p.replace(/^web\//, "")}`, { cache: "force-cache" });
+      if (!r.ok) throw { message: `${p}: HTTP ${r.status}` };
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode((await r.text()).replace(/\r\n/g, "\n")));
+      out[p] = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+    }
+    return out;
+  };
   // GET one of this site's files as the signed-in member (a supplier's quote at /_gh/<id>); resolves to the Blob.
   window.genbidFetch = async (path) => {
     await ready;
