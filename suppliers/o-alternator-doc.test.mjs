@@ -36,7 +36,8 @@ test("energy-gruppi n2001: 'ALTERNATOR:' rồi 'Linz PRO18S C/4' → đầu phá
 
 test("energy-gruppi n2008 / n2012: hãng hai chữ 'Mecc Alte' rồi mã có dấu cách / gạch chéo", () => {
   const s = cn("energy-gruppi");
-  assert.deepEqual(brief(alts(recs(only(s, 2008)))[0]), ["alternator", "ECO40-2S/4 C", "EY-450P", "2506A-E15TAG1", "Mecc Alte/dòng bảng"]);
+  // Ô đọc ra "ECO40-2S/4 C"; ALT_CELL_LIST (Khoa 30/11/2026 B1) gộp về cách viết "ECO40 2S4C" của jet-power.
+  assert.deepEqual(brief(alts(recs(only(s, 2008)))[0]), ["alternator", "ECO40 2S4C", "EY-450P", "2506A-E15TAG1", "Mecc Alte/dòng bảng"]);
   assert.deepEqual(brief(alts(recs(only(s, 2012)))[0]), ["alternator", "ECO43-2S/4", "EY-900P", "4008-TAG1A", "Mecc Alte/dòng bảng"]);
 });
 
@@ -95,8 +96,8 @@ test("toàn cn/: luật chỉ thêm đầu phát ở energy-gruppi n2001–2012 
   }
   assert.deepEqual(got.sort(), [
     "energy-gruppi 2001 PRO18S C/4", "energy-gruppi 2002 PRO18L G/4", "energy-gruppi 2003 PRO22S D/4", "energy-gruppi 2004 PRO22M F/4",
-    "energy-gruppi 2005 PRO28S B/4", "energy-gruppi 2006 PRO28S D/4", "energy-gruppi 2007 PRO28M F/4", "energy-gruppi 2008 ECO40-2S/4 C",
-    "energy-gruppi 2009 ECO40-3S/4 C", "energy-gruppi 2010 ECO40-2L/4 C", "energy-gruppi 2011 ECO40-VL/4 C", "energy-gruppi 2012 ECO43-2S/4",
+    "energy-gruppi 2005 PRO28S B/4", "energy-gruppi 2006 PRO28S D/4", "energy-gruppi 2007 PRO28M F/4", "energy-gruppi 2008 ECO40 2S4C",
+    "energy-gruppi 2009 ECO40 3S4C", "energy-gruppi 2010 ECO40 2L4C", "energy-gruppi 2011 ECO40 VL4C", "energy-gruppi 2012 ECO43-2S/4", // n2008–2011: gộp Khoa 30/11/2026 B1
     "fudiankang-hunan 2001 S6L1D-H41", "fudiankang-hunan 2002 S1L2-N1", "fudiankang-hunan 2003 UCI224G", "fudiankang-hunan 2004 UCI274H",
     "fudiankang-hunan 2007 S4L1D-E41", "fudiankang-hunan 2009 S5L1D-H4",
   ].sort());
