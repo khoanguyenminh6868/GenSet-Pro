@@ -4074,7 +4074,7 @@ function specStdOf(part) {
   if (!groups.length) return null;
   // Mỗi nhóm một lượt tải (chỉ doc có trường `has` của nhóm), rồi gộp trường theo model. Một nhóm lỗi là cả phần lỗi: không
   // hiện nửa bản chuẩn nửa đường cũ trong cùng một màn.
-  specStd[part] = Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has))).then((lists) => {
+  specStd[part] = Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids))).then((lists) => {
     const m = new Map();
     for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) Object.assign(cur.fields, r.fields); else m.set(r.key, { ...r, fields: { ...r.fields } }); }
     specStd[part] = m;
@@ -4131,7 +4131,11 @@ function catGroups(e) {
 const CAT_STD_TIP = "Số của bản chuẩn: đọc lại từ bảng của các nhà cung cấp và tờ hãng, cách viết cùng nghĩa gộp làm một, đếm theo nhà cung cấp";
 const catStdTag = () => h` <span class="chip mut" title="${CAT_STD_TIP}">bản chuẩn</span>`;
 // Một giá trị của nhóm bản chuẩn ở chi tiết: số, số nhà cung cấp; giá trị một nguồn internet có nhãn riêng (chỉ hiển thị).
-const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${v.oneSource ? "một nguồn internet, chưa nhà cung cấp nào ghi" : `${v.suppliers} nhà cung cấp`})</span></div>`;
+// Giá trị gộp từ các số chỉ khác độ làm tròn (tỉ số nén, luật roundCompat dùng chung với Gợi ý cấu hình): số đại diện + số NCC
+// (hợp, một NCC ghi hai cách đếm một lần) + các cách nguồn ghi. Thiếu số NCC (bản chuẩn hỏng) thì nói chưa rõ, không gọi là
+// giá trị một nguồn internet.
+const catStdSupText = (v) => (v.oneSource ? "một nguồn internet, chưa nhà cung cấp nào ghi" : v.unknown ? "chưa rõ số nhà cung cấp" : `${v.suppliers} nhà cung cấp`);
+const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""})</span></div>`;
 function catStdGroupHtml(g) {
   const lay = g.std.layouts || [];
   return g.values.map(catStdValueHtml).join("")
