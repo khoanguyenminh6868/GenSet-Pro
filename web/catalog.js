@@ -2557,6 +2557,12 @@
     for (let o of list) {
       const gc = o.genset ? gensetCellCodes.get(`${s.id}:${keyOf(o.genset)}`) : null;
       if (gc) o = { ...o, genset: gc };
+      // The engine record's `other` (the row's alternator cell, word for word: labelAltLines, horizontal tables) takes the same
+      // ALT_CELL_LIST code as the row's alternator record, so config-bot altOf finds the joined key (trung-ma-30-11 B1: energy-gruppi
+      // n2008–n2011 "ECO40-2S/4 C" lost its alternator once the record became "ECO40 2S4C"; jinlongteng n101 "UCI274C(80KW)" the same
+      // since 24/11/2026). Only a cell of the list, only a one-code entry; other cells stay as written.
+      const oc = o.kind === "engine" && o.other ? altCellCodes.get(keyOf(o.other)) : null;
+      if (oc?.length === 1) o = { ...o, other: oc[0] };
       const codes = o.kind === "engine" ? engineCellCodes.get(keyOf(o.model)) : o.kind === "alternator" ? altCellCodes.get(keyOf(o.model)) : null;
       if (!codes) { out.push(o); continue; }
       if (codes.length === 1) { out.push({ ...o, model: codes[0] }); continue; }

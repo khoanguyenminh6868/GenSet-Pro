@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { modelFacts, comprOff } from "./config-bot.mjs";
+import { modelFacts, comprOff, altOf } from "./config-bot.mjs";
 import { dupKind, dupCodes } from "./spec-value-check.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -44,6 +44,33 @@ test("B1: 6 nhóm Mecc Alte về một khoá; ECO40-2L / ECO40-VL (gti, không g
   assert.deepEqual(sups("ECP282S4C"), ["endress-stromerzeuger", "himoinsa-china", "welland-power"]);
   assert.deepEqual(sups("ECP322S4C"), ["endress-stromerzeuger"]);
   for (const k of ["ECO402L", "ECO40VL", "ECP322SC"]) assert.ok(key(k), k);
+});
+
+test("B1: ô thô `other` của bản ghi động cơ đi qua cùng ALT_CELL_LIST, altOf của config-bot nối được đầu phát đã gộp", () => {
+  const ids = ["energy-gruppi", "jet-power", "welland-power", "endress-stromerzeuger", "himoinsa-china", "jinlongteng-fujian", "yihua-fujian"];
+  const b = C.build(ids.map(sup));
+  const alts = new Map(b.alternators.map((a) => [a.key, a]));
+  const uses = b.engines.flatMap((e) => e.uses.map((u) => ({ ...u, engine: e.key })));
+  // energy-gruppi n2008–n2011: tờ dọc (labelAltLines) ghi ô "ECO40-2S/4 C" vào `other`; trước bản sửa altOf trả null.
+  const want = { 2008: ["ECO40 2S4C", "ECO402S4C"], 2009: ["ECO40 3S4C", "ECO403S4C"], 2010: ["ECO40 2L4C", "ECO402L4C"], 2011: ["ECO40 VL4C", "ECO40VL4C"] };
+  for (const [n, [other, key]] of Object.entries(want)) {
+    const u = uses.filter((x) => x.supplierId === "energy-gruppi" && x.n === +n);
+    assert.equal(u.length, 1, `n${n}`);
+    assert.equal(u[0].other, other, `n${n} other`);
+    assert.equal(altOf(alts, u[0].other)?.key, key, `n${n} altOf`);
+  }
+  // jinlongteng n101 "UCI274C(80KW)" (trong danh sách từ 24/11/2026) cũng nối về UCI274C80KW.
+  const jl = uses.filter((x) => x.supplierId === "jinlongteng-fujian" && x.n === 101 && /UCI274C/.test(x.other || ""));
+  assert.ok(jl.length >= 4);
+  for (const u of jl) assert.equal(altOf(alts, u.other)?.key, "UCI274C80KW", u.genset);
+  // Mọi dòng động cơ có `other` thuộc khoá đã gộp (endress, himoinsa, welland, jet-power, yihua) đều nối được.
+  const merged = new Set(["ECO402L4C", "ECO402S4C", "ECO403S4C", "ECO40VL4C", "ECP282S4C", "ECP322S4C", "ECP28M4C", "UCI274C80KW"]);
+  const hit = uses.filter((u) => u.other && merged.has(C.keyOf(u.other)));
+  assert.ok(hit.length >= 10);
+  for (const u of hit) assert.ok(altOf(alts, u.other), `${u.supplierId} n${u.n} ${u.other}`);
+  // Hai ô endress của danh sách: bản ghi đầu phát về khoá gộp (dòng động cơ endress không mang `other`).
+  const endress = b.alternators.filter((a) => a.uses.some((u) => u.supplierId === "endress-stromerzeuger" && [118, 120].includes(u.n))).map((a) => a.key).sort();
+  assert.deepEqual(endress, ["ECP282S4C", "ECP322S4C"]);
 });
 
 test("B2 + nhóm Khoa giữ riêng: ※ / # là dấu cố ý, rcg /S ↔ -S theo danh sách", () => {
