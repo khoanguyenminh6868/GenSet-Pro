@@ -2551,14 +2551,17 @@
   // suppliers; the maker's sheet gives no kW). The other "(nnKW)" cells of jinlongteng (UCI224E(48KW), UCI274D(96KW), ...) are not touched.
   const ALT_CELL_LIST = ["ECP 28-M/4C=ECP28 M4C", "UCI274C(80KW)=UCI274C-80KW",
     "ECO40-2L/4 C=ECO40 2L4C", "ECO40-2S/4 C=ECO40 2S4C", "ECO40-3S/4 C=ECO40 3S4C", "ECO40-VL/4 C=ECO40 VL4C", "ECP 28-2S/4C=ECP28.2S4C", "ECP32-2S/4C=ECP32 2S4 C"];
+  // Cells of ALT_CELL_LIST whose code also replaces an engine record's `other` (splitEngineCells): the six B1 groups only.
+  const ALT_OTHER_CELLS = ["ECO40-2L/4 C", "ECO40-2S/4 C", "ECO40-3S/4 C", "ECO40-VL/4 C", "ECP 28-2S/4C", "ECP32-2S/4C"];
   // The genset code of a row written two ways inside one supplier (gop-trung-ma, Khoa 24/11/2026, trung-ma-28.md nhóm 21): kaihua-genset
   // n111 r40 "KH*2000GF" (the only "*" of that table, between KH-1800GF and KH-2200GF; 2750/2500 kVA/kW as in the 5 tables that write "KH-2000GF").
   // "supplierId:cell=code"; the field `genset` of the row's records only. KH-2000GF2 (n109) is another code and stays apart.
   const GENSET_CELL_LIST = ["kaihua-genset:KH*2000GF=KH-2000GF"];
-  let engineCellCodes = null, altCellCodes = null, gensetCellCodes = null; // built on first use: `keyOf` is declared further down
+  let engineCellCodes = null, altCellCodes = null, altOtherKeys = null, gensetCellCodes = null; // built on first use: `keyOf` is declared further down
   function splitEngineCells(s, list, note) {
     engineCellCodes ||= new Map(ENGINE_CELL_LIST.map((x) => { const [cell, codes] = x.split("="); return [keyOf(cell), codes.split("+")]; }));
     altCellCodes ||= new Map(ALT_CELL_LIST.map((x) => { const [cell, codes] = x.split("="); return [keyOf(cell), codes.split("+")]; }));
+    altOtherKeys ||= new Set(ALT_OTHER_CELLS.map(keyOf));
     gensetCellCodes ||= new Map(GENSET_CELL_LIST.map((x) => { const [from, to] = x.split("="), [sid, cell] = from.split(":"); return [`${sid}:${keyOf(cell)}`, to]; }));
     const engineKeys = new Set(SPECS.filter((x) => x[1] === "engine").map((x) => x[0])), out = [];
     for (let o of list) {
@@ -2566,9 +2569,11 @@
       if (gc) o = { ...o, genset: gc };
       // The engine record's `other` (the row's alternator cell, word for word: labelAltLines, horizontal tables) takes the same
       // ALT_CELL_LIST code as the row's alternator record, so config-bot altOf finds the joined key (trung-ma-30-11 B1: energy-gruppi
-      // n2008–n2011 "ECO40-2S/4 C" lost its alternator once the record became "ECO40 2S4C"; jinlongteng n101 "UCI274C(80KW)" the same
-      // since 24/11/2026). Only a cell of the list, only a one-code entry; other cells stay as written.
-      const oc = o.kind === "engine" && o.other ? altCellCodes.get(keyOf(o.other)) : null;
+      // n2008–n2011 "ECO40-2S/4 C" lost its alternator once the record became "ECO40 2S4C"). ONLY the six B1 Mecc Alte cells
+      // (ALT_OTHER_CELLS). Not "UCI274C(80KW)": jinlongteng n101's `other` stays as written (its 4 rows have not found the alternator
+      // since 24/11/2026; making them find it changes their score: waits for Khoa, điều phối 01/12/2026). "ECP 28-M/4C": no engine
+      // record carries it in `other`.
+      const oc = o.kind === "engine" && o.other && altOtherKeys.has(keyOf(o.other)) ? altCellCodes.get(keyOf(o.other)) : null;
       if (oc?.length === 1) o = { ...o, other: oc[0] };
       const codes = o.kind === "engine" ? engineCellCodes.get(keyOf(o.model)) : o.kind === "alternator" ? altCellCodes.get(keyOf(o.model)) : null;
       if (!codes) { out.push(o); continue; }

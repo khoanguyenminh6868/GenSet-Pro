@@ -59,11 +59,11 @@ test("B1: ô thô `other` của bản ghi động cơ đi qua cùng ALT_CELL_LIS
     assert.equal(u[0].other, other, `n${n} other`);
     assert.equal(altOf(alts, u[0].other)?.key, key, `n${n} altOf`);
   }
-  // jinlongteng n101 "UCI274C(80KW)" (trong danh sách từ 24/11/2026) cũng nối về UCI274C80KW.
+  // jinlongteng n101 "UCI274C(80KW)": `other` giữ y như main (chờ Khoa quyết; điều phối 01/12/2026), altOf vẫn null như trước.
   const jl = uses.filter((x) => x.supplierId === "jinlongteng-fujian" && x.n === 101 && /UCI274C/.test(x.other || ""));
-  assert.ok(jl.length >= 4);
-  for (const u of jl) assert.equal(altOf(alts, u.other)?.key, "UCI274C80KW", u.genset);
-  // Mọi dòng động cơ có `other` thuộc khoá đã gộp (endress, himoinsa, welland, jet-power, yihua) đều nối được.
+  assert.equal(jl.length, 4);
+  for (const u of jl) { assert.equal(u.other, "UCI274C(80KW)", u.genset); assert.equal(altOf(alts, u.other), null, u.genset); }
+  // Mọi dòng động cơ có `other` thuộc khoá B1 đã gộp (energy-gruppi, himoinsa, welland, jet-power) đều nối được.
   const merged = new Set(["ECO402L4C", "ECO402S4C", "ECO403S4C", "ECO40VL4C", "ECP282S4C", "ECP322S4C", "ECP28M4C", "UCI274C80KW"]);
   const hit = uses.filter((u) => u.other && merged.has(C.keyOf(u.other)));
   assert.ok(hit.length >= 10);
