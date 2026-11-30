@@ -21,4 +21,5 @@
   `<<<<<<<`), tệp `*.ban-<MÁY>.*` thì gộp vào tệp chính rồi xoá, chạy lại tới khi hết lỗi. Máy chưa có script → skill `update-bot`.
 - Quy tắc và bẫy theo thư mục: `web/CLAUDE.md`, `suppliers/CLAUDE.md` (tự nạp khi làm việc trong thư mục đó). Bẫy mới phát hiện thì ghi vào đó, không ghi vào bộ nhớ.
 - Sửa mã bằng Edit/Write, không dùng heredoc bash hay `node -e` (hỏng dấu gạch chéo ngược, xuống dòng). Git Bash đổi đối số bắt đầu bằng hai dấu gạch chéo thành một.
+- Phiên con được phiên điều phối giao việc: làm theo `PHIEN-CON.md` ở gốc repo (quyền git, an toàn, dữ liệu, báo cáo + tệp `trang-thai/`). Điều phối viết brief chỉ ghi phần việc cụ thể; thêm ràng buộc chung thì sửa tệp đó (Khoa 30/11/2026).
 - Checkout chính `C:\Projects\GenSet Pro\GenSet-Pro` là thư mục bot đang chạy: luôn để `main`, sửa code trong worktree `wt-*` từ `origin/main`.
