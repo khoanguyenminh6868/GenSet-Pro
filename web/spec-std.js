@@ -34,8 +34,9 @@
     }
     if (!values.length) return null;
     values.sort((a, b) => a.oneSource - b.oneSource || b.suppliers - a.suppliers || a.n - b.n);
+    // `oneOnly`: mọi giá trị là giá trị một nguồn (không NCC nào ghi): "bằng phiếu" không có nghĩa.
     const best = Math.max(...values.map((v) => v.suppliers));
-    return { values, top: values.filter((v) => v.suppliers === best).map((v) => v.n) };
+    return { values, top: values.filter((v) => v.suppliers === best).map((v) => v.n), oneOnly: best === 0 };
   }
 
   // Số xi lanh (số nguyên 1–40) + bố trí: { values, top, layouts: [{ value, vi, suppliers, oneSource }] }.
@@ -46,12 +47,11 @@
     c.layouts = lay.filter((it) => it && LAYOUT_VI[it.value]).map((it) => ({ value: it.value, vi: LAYOUT_VI[it.value], suppliers: Number(it.suppliers) || 0, oneSource: isOne(it) }));
     return c;
   }
-  // Chữ ngắn cho ô danh sách: "6" / "12 chữ V" / "12 / 18" (bằng phiếu). Bố trí chỉ ghi khi bản chuẩn có đúng một bố trí.
-  function cylText(c) {
-    if (!c) return "";
-    const top = c.top.join(" / ");
-    return c.layouts.length === 1 ? `${top} ${c.layouts[0].vi}` : top;
-  }
+  // Chữ ngắn cho ô danh sách: "6" / "12 / 18" (bằng phiếu). KHÔNG nối bố trí vào số (soát điều phối 30/11/2026): bản chuẩn
+  // ghi bố trí ở trường riêng `cyl_layout`, không cho biết bố trí đi cùng SỐ nào ("6 ; 12V ; 12" của QSK38-G4 có 6 và 12 bằng
+  // phiếu, chữ V chỉ của 12): nối là ghép hai điều nguồn không ghi cùng nhau. Bố trí hiện thành mục riêng (`layoutText`).
+  const cylText = (c) => (c ? c.top.join(" / ") : "");
+  const layoutText = (c) => (c && c.layouts && c.layouts.length ? c.layouts.map((l) => l.vi).join(" / ") : "");
   // Tỉ số nén: bản chuẩn ghi số trước ":1" (17.3 = 17,3 : 1). Dải 4–30 chỉ chặn dữ liệu hỏng (diesel ~12–23, máy khí ~9–12).
   const comprOf = (fields) => numsOf(fields && fields.compression, (n) => n >= 4 && n <= 30);
   // "17,3 : 1" theo cách viết số của trang (dấu phẩy thập phân); `num` = hàm định dạng số của trang, mặc định giữ dấu chấm.
@@ -65,6 +65,6 @@
     return null;
   }
 
-  const api = { GROUPS, LAYOUT_VI, numsOf, cylOf, cylText, comprOf, comprText, groupOf };
+  const api = { GROUPS, LAYOUT_VI, numsOf, cylOf, cylText, layoutText, comprOf, comprText, groupOf };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

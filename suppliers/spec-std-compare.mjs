@@ -29,6 +29,14 @@ export function oldComprNum(text) {
   return n >= 4 && n <= 30 ? n : null;
 }
 
+// Bố trí xi lanh đọc từ CHỮ cũ (chỉ để in cạnh số, không xếp loại): "12V" / "V12" / "60°V" / "V型" → V, "6L" / "L6" / "in-line" → inline.
+export function oldLayout(text) {
+  const t = String(text ?? "").normalize("NFKC");
+  if (/\bv\s*-?\s*\d|[\d°]\s*-?\s*v\b|v[\s-]*type|v型|chữ\s*v|vee/i.test(t)) return "V";
+  if (/\bl\s*-?\s*\d|\d\s*-?\s*l\b|in[\s-]*line|\bline\b|直列|thẳng/i.test(t)) return "inline";
+  return null;
+}
+
 // Nhóm đã chuyển: khoá catalog cũ, cách đọc số từ chữ cũ (độc lập với bản chuẩn), cách đọc bản chuẩn (hàm của trang).
 export const GROUP_DEF = {
   cyl: { vi: "Số xi lanh", catKey: "cyl", oldNum: oldCylNum, read: (f) => STD.cylOf(f), text: (c) => STD.cylText(c) },
@@ -52,7 +60,10 @@ export function classify(group, oldG, fields) {
   const c = G.read(fields);
   const newNums = c ? [...new Set(c.values.map((v) => v.n))].sort((a, b) => a - b) : [];
   const newTop = c ? c.top : [];
-  const row = { texts, oldNums, oldTop, newNums, newTop, newText: G.text(c) };
+  // Bố trí (chỉ nhóm xi lanh): in cạnh số để soát, không xếp loại.
+  const oldLay = group === "cyl" ? [...new Set(texts.map(oldLayout).filter(Boolean))].sort() : [];
+  const newLay = group === "cyl" && c ? c.layouts.map((l) => l.value).sort() : [];
+  const row = { texts, oldNums, oldTop, newNums, newTop, newText: G.text(c), oldLay, newLay };
   if (!texts.length && !c) return null;
   if (!c) return { ...row, kind: "chi-cu" };
   if (!texts.length) return { ...row, kind: "chi-moi" };
@@ -87,6 +98,11 @@ export function mdOf({ group = "cyl", counts, rows }) {
   const total = rows.length;
   const lines = [`${GROUP_DEF[group].vi}, ${total} model động cơ có số ở ít nhất một đường:`, "", "| loại | số model |", "|---|---:|"];
   for (const k of KINDS) lines.push(`| ${k} | ${counts[k] || 0} |`);
+  if (group === "cyl") {
+    const lay = (r) => `${r.oldLay.join("/")}→${r.newLay.join("/")}`;
+    const layDiff = rows.filter((r) => r.oldLay.join("/") !== r.newLay.join("/"));
+    lines.push("", `Bố trí xi lanh (in riêng, không nối vào số): cũ ↔ mới khác ở ${layDiff.length} model${layDiff.length ? `: ${Object.entries(layDiff.reduce((m, r) => ((m[lay(r)] = (m[lay(r)] || 0) + 1), m), {})).map(([k, n]) => `${k} ${n}`).join(", ")}` : ""}.`);
+  }
   for (const k of ["dau-hoa", "dau-khac", "moi-thieu", "moi-them", "chi-cu", "chi-moi"]) {
     const list = rows.filter((r) => r.kind === k);
     if (!list.length) continue;
@@ -114,7 +130,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   for (const g of groups) {
     const res = compare(g, built.engines, docs);
     mds.push(mdOf(res));
-    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText].join("\t"))].join("\n") + "\n");
+    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu\tcu_bo_tri\tmoi_bo_tri", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText, r.oldLay.join("/"), r.newLay.join("/")].join("\t"))].join("\n") + "\n");
   }
   const md = mds.join("\n\n");
   console.log(md);
