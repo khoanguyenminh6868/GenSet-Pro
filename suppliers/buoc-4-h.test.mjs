@@ -50,17 +50,30 @@ test("altType keeps 'Alternator type | <code>' as the alternator's model (endres
 });
 
 test("altType of a table across: each model gets its own column (victory n130, 50 Hz and 60 Hz tables)", () => {
-  const recs = CAT.fromSupplier(sup("victory-generator")).filter((o) => o.n === 130);
-  const got = specOf(recs, "altType").sort();
-  assert.deepEqual(got, [
-    "engine LT620 VT11000ME = Self-excited,2-pole,single phase",
-    "engine LT620 VT11000ME = Self-excited,2-pole,single phase",
-    "engine LT620 VT11000ME = Self-excited,4-pole, three phases",
-    "engine LT620 VT11000ME-3 = Self-excited,4-pole, three phases",
-  ]);
-  // The single-phase model never takes the three-phase type of the next column (50 Hz table).
-  const t50 = recs.filter((o) => o.table === recs.find((x) => x.genset === "VT11000ME-3").table);
-  assert.deepEqual(specOf(t50, "altType").sort(), ["engine LT620 VT11000ME = Self-excited,2-pole,single phase", "engine LT620 VT11000ME-3 = Self-excited,4-pole, three phases"]);
+  const notes = [];
+  const recs = CAT.fromSupplier(sup("victory-generator"), notes).filter((o) => o.n === 130);
+  // 50 Hz table (48): "| Model: | VT11000ME | VT11000ME-3": each column its own type.
+  assert.deepEqual(specOf(recs.filter((o) => o.table === 48), "altType").sort(), ["engine LT620 VT11000ME = Self-excited,2-pole,single phase", "engine LT620 VT11000ME-3 = Self-excited,4-pole, three phases"]);
+  // 60 Hz table (49): "| Model: | VT11000ME | VT11000ME" (điều phối 30/11/2026). The second column is the three-phase set ("Phase | Three
+  // phases"), named like the first: the two types differ, so neither column gets one, and VT11000ME never takes the three-phase type.
+  const t49 = recs.filter((o) => o.table === 49);
+  assert.equal(t49.length, 2);
+  assert.deepEqual(specOf(t49, "altType"), ["engine LT620 VT11000ME = ", "engine LT620 VT11000ME = "]);
+  assert.ok(!recs.some((o) => o.genset === "VT11000ME" && (o.specs || []).some((s) => s.key === "altType" && /three/i.test(s.value))));
+  assert.ok(notes.some((x) => x.n === 130 && /cột trùng model/.test(x.reason)));
+  // Older keys of those columns are as before (only the keys of this PR are dropped): both phases stay on table 49.
+  assert.deepEqual(specOf(t49, "phase").sort(), ["engine LT620 VT11000ME = Single phase", "engine LT620 VT11000ME = Three phases"]);
+});
+
+test("two columns of one model, the same value in both: kept (a value that does not differ is no doubt)", () => {
+  const recs = CAT.fromSupplier({ id: "x", country: "CN", status: "verified", specTables: [{ n: 1, title: "t", header: [], rows: [
+    "| Model: | AB1000E | AB1000E", "| Prime power | 10 kVA | 12 kVA", "| Engine Model | ZX620 | ZX620", "| Alternator type | Brushless | Brushless", "| Battery | 12V 60AH | 12V 45AH",
+  ] }] });
+  assert.ok(recs.length >= 2, JSON.stringify(recs.map((o) => o.model)));
+  for (const o of recs) {
+    assert.equal(specOf([o], "altType")[0].split("= ")[1], "Brushless");
+    assert.equal(specOf([o], "battery")[0].split("= ")[1], "");
+  }
 });
 
 test("altitude under the 'Alternator' heading is the alternator's; in the set's part it is the set's ambient (huali n2005 / n2008)", () => {

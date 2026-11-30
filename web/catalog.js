@@ -353,6 +353,10 @@
   const MULTI = new Set(["ambient", "engAmbient", "altAmbient"]);
   // Keys of buoc-4-h read from the second pair of a four-cell line too (fromLabelTable).
   const SECOND_PAIR = new Set(["ambient", "overload", "altType", "altitude", "altAmbient", "engAmbient", "altOverload", "breaker", "battery", "standards"]);
+  // Keys left out where two columns of a label table carry the same genset model and different values (fromLabelTable, buoc-4-h).
+  // Only the keys of buoc-4-h: on every key it would also drop 28 old values (bison n1003, kanpor n102, tecgen weight, victory phase;
+  // điều phối decides those, see the PR).
+  const DUP_COL_KEYS = new Set([...SECOND_PAIR, "altPhase"]);
   // part "unsure": a sheet whose part headings do not tell whose a line is (fromLabelTable `twoCol`): no part's key, no set's ambient.
   function partKey(sk, part, label) {
     if (sk === "phase") return part === "alternator" ? "altPhase" : sk;
@@ -1093,6 +1097,22 @@
       const only = (r, u) => r[u] != null && r[u === "kVA" ? "kW" : "kVA"] == null;
       const ratio = only(p, "kVA") && only(s, "kW") ? s.kW / p.kVA : only(p, "kW") && only(s, "kVA") ? p.kW / s.kVA : null;
       if (ratio != null && (ratio < 0.5 || ratio > 1.2)) { delete c.prime; delete c.standby; }
+    }
+    // Two columns or more under the SAME genset model (victory n130, 60 Hz: "| Model: | VT11000ME | VT11000ME", the second column is
+    // the three-phase set, "VT11000ME-3" in the 50 Hz table): which column is which model is not written. A value that differs between
+    // those columns is given to none of them (note); the same value in all of them is kept (buoc-4-h, điều phối 30/11/2026).
+    const byGenset = new Map();
+    cols.forEach((c, j) => { if (c?.genset) { const k = keyOf(c.genset); if (!byGenset.has(k)) byGenset.set(k, []); byGenset.get(k).push(j); } });
+    for (const js of byGenset.values()) {
+      if (js.length < 2) continue;
+      const keys = new Set(js.flatMap((j) => (cols[j].specs || []).map((x) => x.key)).filter((k) => DUP_COL_KEYS.has(k)));
+      for (const k of keys) {
+        // Only columns that carry the key are compared: a column with nothing there contradicts no one.
+        const vals = js.map((j) => (cols[j].specs || []).filter((x) => x.key === k).map((x) => x.value).sort().join("\u0001")).filter(Boolean);
+        if (vals.every((v) => v === vals[0])) continue;
+        note("cột trùng model tổ máy, giá trị khác nhau: không gán", `${cols[js[0]].genset} ${k}: ${vals.join(" / ")}`);
+        for (const j of js) cols[j].specs = (cols[j].specs || []).filter((x) => x.key !== k);
+      }
     }
     return cols.filter(Boolean);
   }
