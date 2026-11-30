@@ -33,7 +33,7 @@ test.describe("có bản chuẩn", () => {
     await expect(dd.locator("div").nth(1)).toHaveText("6 (2 nhà cung cấp)");
     await expect(dd.locator("div").nth(2)).toHaveText("8 (một nguồn internet, chưa nhà cung cấp nào ghi)");
     await expect(dd).toContainText("4 và 6 cùng số nhà cung cấp nhiều nhất");
-    await expect(dd).toContainText("Bố trí xi lanh (trường riêng, nguồn không nói đi cùng số nào): thẳng hàng (3 nhà cung cấp)");
+    await expect(dd).toContainText("Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): thẳng hàng (3 nhà cung cấp)");
     await expect(dd).not.toContainText("cột \"");
   });
 });

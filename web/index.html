@@ -4061,8 +4061,8 @@ const catSpecText = (v, key) => (key === "cyl" || /[a-z%％一-鿿]/i.test(v.val
 // đã chuyển (GenbidSpecStd.GROUPS) hiện số của bản chuẩn thay cho chữ nguyên văn của e.specs. Đường cũ GIỮ làm dự phòng:
 // bản chuẩn chưa tải xong / tải lỗi / tắt bằng localStorage "genbid:specstd" = "0" thì nhóm hiện như trước. Tải một lần mỗi
 // phần cho mỗi lần mở trang, chỉ các trường của nhóm đã chuyển (egress). Bản chuẩn có model mà danh mục trên máy chưa có (hai
-// lần đăng lệch nhau) thì không hiện; danh mục có model mà bản chuẩn không có số thì nhóm không hiện (bản chuẩn chỉ ẩn giá trị
-// không đọc ra số, Khoa 24/11/2026).
+// lần đăng lệch nhau) thì không hiện; danh mục có model mà bản chuẩn không có dòng / không có số thì RIÊNG model đó giữ đường cũ
+// (`if (!ng) continue` ở catGroups; tạm, tới khi làm dấu phiên bản chung Q1 của Khoa 30/11/2026).
 const specStd = {}; // part → Promise (đang tải) | Map key → dòng của api/specstd.js | "error"
 const specStdOn = () => { try { return localStorage.getItem("genbid:specstd") !== "0"; } catch { return true; } };
 function specStdOf(part) {
@@ -4134,7 +4134,7 @@ function catStdGroupHtml(g) {
   return g.values.map(catStdValueHtml).join("")
     + (g.std.oneOnly ? h`<div class="muted small">Chỉ có giá trị một nguồn internet, chưa nhà cung cấp nào ghi.</div>`
       : g.std.top.length > 1 ? h`<div class="muted small">Các nguồn ghi khác nhau, ${g.std.top.join(" và ")} cùng số nhà cung cấp nhiều nhất.</div>` : "")
-    + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, nguồn không nói đi cùng số nào): ${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
+    + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào):${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
 }
 const catSpec = (e, k) => catGroups(e).find((g) => g.key === k);
 function catSpecsCell(e) {
