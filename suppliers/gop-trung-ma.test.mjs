@@ -19,11 +19,12 @@ test("6 mã Cummins (M) Khoa để riêng, NT855-D(M) chưa đủ bằng chứng
   for (const m of ["4BTA3.9-G2(M)", "6BT5.9-G2(M)", "KTA19-G3(M)", "KTA19-G4(M)", "KTA38-G(M)", "NTA855-G2(M)", "NT855-D(M)"]) assert.deepEqual(engineOf(m), [m], m);
 });
 
-test("đầu phát ECP 28-M/4C gộp về ECP28 M4C; ECP 28-2S/4C và ECP32-2S/4C giữ nguyên", () => {
+test("đầu phát ECP 28-M/4C gộp về ECP28 M4C; ECP 28-2S/4C, ECP32-2S/4C gộp theo Khoa 30/11/2026 (B1); ECP32-2SC giữ nguyên", () => {
   const alt = (m) => recs([`| a-1 | 100 | 80 | 4TNV88 | ${m} | 4 | 2.2 | 20 |`]).filter((r) => r.kind === "alternator").map((r) => r.model);
   assert.deepEqual(alt("ECP 28-M/4C"), ["ECP28 M4C"]);
-  assert.deepEqual(alt("ECP 28-2S/4C"), ["ECP 28-2S/4C"]);
-  assert.deepEqual(alt("ECP32-2S/4C"), ["ECP32-2S/4C"]);
+  assert.deepEqual(alt("ECP 28-2S/4C"), ["ECP28.2S4C"]);
+  assert.deepEqual(alt("ECP32-2S/4C"), ["ECP32 2S4 C"]);
+  assert.deepEqual(alt("ECP32-2SC"), ["ECP32-2SC"]);
 });
 
 // Bổ sung 24/11/2026 (trung-ma-28.md nhóm 4 và 21): dữ liệu thật của ba NCC.

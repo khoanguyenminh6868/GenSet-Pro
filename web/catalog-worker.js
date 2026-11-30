@@ -1,7 +1,16 @@
 // Builds the catalog off the page's thread (index.html catWork), so the page stays usable meanwhile.
-// In: { suppliers }. Out: { cat }, or { error }. Then, only if the page takes that catalog, in: { save: { key, born } }:
-// it is saved on this device (IndexedDB "genbid-catalog", the schema of index.html catStore) for the next reload.
+// In: { suppliers }. Out: { cat }, or { error }. Then, only if the page takes that catalog, in:
+// { save: { key, born } }: it is saved on this device (IndexedDB "genbid-catalog", the schema of index.html catStore)
+// for the next reload, if the key names the scripts this worker runs (a page open since before a deployment has the
+// older ones).
 importScripts("/catalog.js");
+
+// SHA-256 of the two scripts this worker runs, as in the keys of index.html catStore; null when it cannot be told.
+const sha = (url) => fetch(url, { cache: "force-cache" })
+  .then((r) => { if (!r.ok) throw new Error(url + " " + r.status); return r.arrayBuffer(); })
+  .then((b) => crypto.subtle.digest("SHA-256", b))
+  .then((d) => [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join(""));
+const code = Promise.all([sha("/catalog.js"), sha(self.location.href)]).then((h) => h.join(" "), () => null);
 
 const save = ({ key, born }, cat) => new Promise((done) => {
   try {
@@ -29,7 +38,8 @@ const save = ({ key, born }, cat) => new Promise((done) => {
 let built = null;
 onmessage = async ({ data }) => {
   if (data.save) {
-    if (built) await save(data.save, built);
+    // Checked here, not before the reply: a hash that stalls must not hold back a finished build.
+    if (built && data.save.key.startsWith((await code) + "\n")) await save(data.save, built);
     return close();
   }
   const C = self.GenbidCatalog;
