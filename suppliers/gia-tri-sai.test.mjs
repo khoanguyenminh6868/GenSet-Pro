@@ -76,5 +76,6 @@ test("unsurespec googol: khối lượng giữ, cờ unconfirmed, missing confir
 test("dòng KHÔNG có trong danh sách đọc như cũ (googol khối lượng của dòng khác không có cờ)", () => {
   const all = C.gensetsOf(real("googol")).flatMap((r) => r.specs || []).filter((s) => s.key === "weight");
   assert.equal(all.filter((s) => s.unconfirmed).length, 11);
-  assert.ok(all.some((s) => !s.unconfirmed));
+  // googol-7-o (K4, Khoa 30/11/2026): 7 tổ máy còn lại cũng mang khối lượng động cơ và đã `dropspec`, nên không còn khối lượng không cờ.
+  assert.equal(all.filter((s) => !s.unconfirmed).length, 0);
 });
