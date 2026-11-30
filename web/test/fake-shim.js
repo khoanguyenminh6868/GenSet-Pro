@@ -98,6 +98,23 @@
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
     return clone(rows);
   };
+  // Dấu phiên bản (api/specstd.js ?meta=1 | head): patch.specstdMeta = object (hoặc null = chưa có dấu, "fail" = API lỗi).
+  // Không đặt: dấu "done" khớp mọi NCC đang có trong DB giả và không kiểm mã đọc (ca cũ của bản chuẩn chạy như trước).
+  // patch.readers = { tệp: hash } cho genbidReaderHashes; không đặt thì null (trang không so mã đọc). Mọi lần gọi vào gb.specstdMeta.
+  window.genbidSpecStdMeta = async (head = false) => {
+    await seeded;
+    (gb.specstdMeta ||= []).push(head ? "head" : "full");
+    let m = patch.specstdMeta;
+    if (m === "fail") throw { message: "Không đọc được dấu bản chuẩn (server thử)." };
+    const auto = () => Object.fromEntries(Object.keys(gb.colls.supplier || {}).map((id) => [id, { u: gb.stamps.supplier?.[id] }]));
+    if (m === undefined) m = { v: 1, state: "done", at: "auto", readers: {}, ahead: [], suppliers: "auto" };
+    if (m === null) return null;
+    // suppliers: "auto" = khớp mọi NCC hiện có (ca chỉ thử mã đọc / ahead).
+    if (m.suppliers === "auto") m = { ...m, suppliers: auto() };
+    if (head) { const h = patch.specstdMetaHead || m; return { state: h.state ?? null, at: h.at ?? null, commit: h.commit ?? null }; }
+    return clone(m);
+  };
+  window.genbidReaderHashes = async () => (patch.readers ? clone(patch.readers) : null);
   // Như shim.js: mỗi tệp một đường dẫn trong bucket scratch; tên thật đi kèm yêu cầu.
   window.genbidScratch = async (key, files, dir = "hsdt") => {
     gb.scratch.push({ key, dir, names: [...files].map((f) => f.name) });

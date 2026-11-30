@@ -43,8 +43,35 @@ export function rowOf(x, fields, full = false, sup = false) {
   return out;
 }
 
+// Dấu phiên bản chung (Q1 bước 5; suppliers/spec-stamp.mjs ghi dòng meta:current): ?meta=1 → cả dấu (~50 KB: readers,
+// updated_at từng NCC), ?meta=head → chỉ { state, at, commit } để kiểm lại sau khi tải nhóm (không tải lại cả dấu).
+// Chưa có dấu → null.
+export function metaQuery(meta) {
+  if (meta === "1") return "select=data&id=eq.meta:current";
+  if (meta === "head") return "select=state:data->state,at:data->at,commit:data->commit&id=eq.meta:current";
+  return null;
+}
+async function metaOf(req, res, qs) {
+  let r;
+  try {
+    r = await fetch(`${SB_URL}/rest/v1/spec_std?${qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization } });
+  } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+  if (!r.ok) return res.status(r.status === 401 ? 401 : 502).json({ error: `read ${r.status}` });
+  const rows = await r.json().catch(() => null);
+  if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
+  res.setHeader("Cache-Control", "no-store");
+  const x = rows[0];
+  return res.json(!x ? null : "data" in x ? x.data ?? null : { state: x.state ?? null, at: x.at ?? null, commit: x.commit ?? null });
+}
+
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).end();
+  if (req.query?.meta != null) {
+    const qs = metaQuery(String(req.query.meta));
+    if (!qs) return res.status(400).json({ error: "meta" });
+    if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+    return metaOf(req, res, qs);
+  }
   const q = queryOf(req.query || {});
   if (q.error) return res.status(400).json({ error: q.error });
   if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });

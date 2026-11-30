@@ -317,3 +317,21 @@ test("SB_URL được dùng đúng gốc (không chạm host khác)", async () =
   assert.ok(db.calls.every((c) => c.url.startsWith(SB + "/")));
   assert.ok(db.calls.every((c) => c.headers.apikey === "service-role-key-for-tests" || c.headers.Authorization?.includes("service-role-key-for-tests")));
 });
+
+test("kind=specstd-meta (bot, Q1 bước 5): đọc spec_std meta:current bằng khoá dịch vụ; head=1 chỉ state / at / commit; chưa có → null", async () => {
+  const stamp = { v: 1, state: "done", at: "t", suppliers: {} };
+  let rows = [{ data: stamp }];
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? Response.json(rows) : null);
+  const h = await fresh("requests.js");
+  assert.equal((await call(h, mkReq({ query: { kind: "specstd-meta" } }))).statusCode, 401);
+  let r = await get(h, { kind: "specstd-meta" });
+  assert.deepEqual(r.jsonBody, stamp);
+  let c = db.calls.filter((x) => x.path === "/rest/v1/spec_std").at(-1);
+  assert.equal(new URLSearchParams(c.search).get("id"), "eq.meta:current");
+  assert.match(c.headers.Authorization, /service-role-key-for-tests/);
+  rows = [{ state: "writing", at: "t2", commit: "c" }];
+  r = await get(h, { kind: "specstd-meta", head: "1" });
+  assert.deepEqual(r.jsonBody, { state: "writing", at: "t2", commit: "c" });
+  rows = [];
+  assert.equal((await get(h, { kind: "specstd-meta" })).jsonBody, null);
+});

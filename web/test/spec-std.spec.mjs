@@ -82,7 +82,7 @@ test.describe("tắt bằng localStorage genbid:specstd = 0", () => {
 });
 
 // Soát điều phối 30/11/2026: bản chuẩn trên Supabase có thể cũ hơn danh mục NCC; model không có giá trị trong bản chuẩn thì
-// GIỮ chữ cũ của model đó (không xoá lặng lẽ) cho tới khi có dấu phiên bản (thiết kế Q1).
+// GIỮ chữ cũ của model đó (không xoá lặng lẽ). Có dấu phiên bản (Q1, buoc-5-q1) mà CÙNG dấu vẫn vậy ("để trống" chờ Khoa).
 test.describe("bản chuẩn thiếu model", () => {
   test.use({ patch: { specstd: { engine: [STD.engine[1]] } } });
   test("model không có trong bản chuẩn giữ đường cũ, model có thì theo bản chuẩn", async ({ page }) => {
@@ -94,5 +94,48 @@ test.describe("bản chuẩn thiếu model", () => {
     await expect(cell(page, "4BT39G2")).not.toContainText("Bố trí xi lanh");
     // 1104C-44TAG2 thêm nhờ bản chuẩn, các model còn lại giữ chữ cũ: số đếm của ô chọn = số model cũ + 1.
     await expect(page.locator("#catSpec option", { hasText: "Có số xi lanh" })).toHaveText("Có số xi lanh (7)");
+  });
+});
+
+// Dấu phiên bản chung (Q1 bước 5, Khoa 30/11/2026: khác dấu thì KHÔNG trộn hai đường trong một màn): mọi model theo đường cũ +
+// dòng ghi rõ; bản chuẩn vẫn tải (để khớp lại khi dấu khớp), nhưng không hiện.
+const oldPath = async (page, why) => {
+  await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
+  await expect(cell(page, "4BT39G2")).not.toContainText("4 / 6");
+  await expect(cell(page, "1104C44TAG2")).not.toContainText("Số xi lanh");
+  await expect(page.locator("#catList .note").first()).toContainText(`Bản chuẩn đang cập nhật (${why}`);
+  await expect(page.locator("#catList .note").first()).toContainText("chép nguyên văn");
+  await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
+  await expect(page.locator("#catBody .note").first()).toContainText("Bản chuẩn đang cập nhật");
+  await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).not.toContainText("bản chuẩn");
+};
+const STAMP_CASES = [
+  ["NCC trên trang chưa vào dấu (Tìm NCC ghi lên web trước khi PR merge)", { specstdMeta: { v: 1, state: "done", at: "t", readers: {}, ahead: [], suppliers: {} } }, "có nhà cung cấp đổi sau lần đăng bản chuẩn"],
+  ["dấu đang writing (workflow đang đăng)", { specstdMeta: { v: 1, state: "writing", at: "t", suppliers: {} } }, "bản chuẩn đang được đăng lại"],
+  ["dấu đổi giữa lúc tải nhóm", { specstdMetaHead: { state: "writing", at: "t2" } }, "bản chuẩn đang được đăng lại"],
+  ["chưa có dấu", { specstdMeta: null }, "chưa có dấu phiên bản"],
+  ["mã đọc web/* khác mã đã dựng bản chuẩn", { specstdMeta: { v: 1, state: "done", at: "t", readers: { "web/catalog.js": "a" }, ahead: [], suppliers: "auto" }, readers: { "web/catalog.js": "b" } }, "mã đọc của trang khác"],
+];
+for (const [name, patch, why] of STAMP_CASES) {
+  test.describe(`khác dấu: ${name}`, () => {
+    test.use({ patch: { specstd: STD, ...patch } });
+    test("đường cũ cho cả màn, ghi rõ", async ({ page }) => {
+      test.setTimeout(120000);
+      await page.goto("/#dong-co");
+      await ready(page);
+      await oldPath(page, why);
+      expect((await calls(page)).length).toBe(3);
+    });
+  });
+}
+test.describe("cùng dấu, mã đọc khớp", () => {
+  test.use({ patch: { specstd: STD, specstdMeta: { v: 1, state: "done", at: "t", readers: { "web/catalog.js": "a" }, ahead: [], suppliers: "auto" }, readers: { "web/catalog.js": "a" } } });
+  test("hiện bản chuẩn, không có dòng cập nhật; đọc dấu trước và phần đầu sau khi tải", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dong-co");
+    await ready(page);
+    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4 / 6 (+1)");
+    await expect(page.locator("#catList .note")).toHaveCount(0);
+    expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(["full", "head"]);
   });
 });

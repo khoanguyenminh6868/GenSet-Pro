@@ -1,0 +1,178 @@
+// Dấu phiên bản chung của bản chuẩn (Q1 bước 5, buoc-5-q1): sinh dấu (spec-stamp.mjs), luật so chung (web/spec-std.js
+// stampCheck) và phần thuần phía bot (stamp-gate.mjs). Supabase giả qua `fetch`, không gọi mạng.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { stampOf, knownOf, writingOf, webSuppliers, run, recHash, stable, gitRecords, metaRow, META_ID } from "./spec-stamp.mjs";
+import { READERS, readersOf, textHash, gateOf, noteOf, waitGate, WAIT_MS } from "./stamp-gate.mjs";
+import { planOf } from "./spec-standard.mjs";
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const S = globalThis.GenbidSpecStd;
+const T1 = "2026-11-30T10:00:00.123456+00:00", T2 = "2026-11-30T11:00:00+00:00";
+
+test("READERS có web/spec-std.js (lưu ý #1279) và nằm trọn trong `paths` của workflow supplier-publish.yml", () => {
+  assert.ok(READERS.includes("web/spec-std.js"));
+  const yml = fs.readFileSync(path.join(ROOT, ".github", "workflows", "supplier-publish.yml"), "utf8");
+  for (const f of READERS) assert.ok(yml.includes(`'${f}'`), `thiếu ${f} trong paths`);
+  assert.deepEqual(S.WEB_READERS, READERS.filter((f) => f.startsWith("web/")));
+  // Bước bắt đầu đứng trước Publish, bước done sau Spec standard.
+  const at = (s) => yml.indexOf(`- name: ${s}\n`);
+  assert.ok(at("Spec stamp (bắt đầu)") < at("Publish") && at("Spec standard") < at("Spec stamp") && at("Spec stamp") < at("Spec value gate"));
+});
+
+test("textHash bỏ CR: checkout Windows (CRLF) và Linux ra cùng số; readersOf đủ mọi tệp, tệp thiếu = missing", () => {
+  assert.equal(textHash("a\r\nb\r\n"), textHash("a\nb\n"));
+  assert.notEqual(textHash("a\nb"), textHash("a\nc"));
+  const r = readersOf(ROOT);
+  assert.deepEqual(Object.keys(r), READERS);
+  assert.ok(Object.values(r).every((h) => /^[0-9a-f]{16}$/.test(h)));
+  assert.equal(readersOf(ROOT, ["khong/co.js"])["khong/co.js"], "missing");
+});
+
+test("stampOf: NCC web y git → suppliers; khác git / chưa có ở git → ahead; git chưa lên web → notOnWeb", () => {
+  const git = new Map([["a", "ha"], ["b", "hb"], ["d", "hd"]]);
+  const web = [{ id: "c", u: T1, h: "hc" }, { id: "b", u: T2, h: "hX" }, { id: "a", u: T1, h: "ha" }];
+  const s = stampOf({ commit: "c0", readers: { "web/catalog.js": "1" }, git, web, at: "now" });
+  assert.equal(s.state, "done");
+  assert.deepEqual(s.suppliers, { a: { u: T1, h: "ha" } });
+  assert.deepEqual(s.ahead, [{ id: "b", u: T2, h: "hX", why: "khác git" }, { id: "c", u: T1, h: "hc", why: "chưa có ở git" }]);
+  assert.deepEqual(s.notOnWeb, ["d"]);
+});
+
+test("recHash theo nội dung, không theo thứ tự khoá (jsonb đổi thứ tự khoá); gitRecords bỏ incomplete", () => {
+  assert.equal(recHash({ a: 1, b: { c: [1, 2], d: "x" } }), recHash({ b: { d: "x", c: [1, 2] }, a: 1 }));
+  assert.notEqual(recHash({ a: [1, 2] }), recHash({ a: [2, 1] }));
+  assert.equal(stable({ b: 1, a: 2 }), '{"a":2,"b":1}');
+  const g = gitRecords(path.join(ROOT, "suppliers", "cn"));
+  assert.ok(g.size > 100);
+  const one = JSON.parse(fs.readFileSync(path.join(ROOT, "suppliers", "cn", fs.readdirSync(path.join(ROOT, "suppliers", "cn")).find((f) => f.endsWith(".json"))), "utf8"));
+  assert.equal(g.get(one.id), recHash(one));
+});
+
+test("writingOf giữ bộ đệm của dấu cũ; knownOf lấy u / h từ suppliers và ahead", () => {
+  const prev = { v: 1, state: "done", suppliers: { a: { u: T1, h: "ha" } }, ahead: [{ id: "b", u: T2, h: "hb", why: "khác git" }] };
+  const w = writingOf(prev, "t");
+  assert.equal(w.state, "writing");
+  assert.deepEqual(w.suppliers, prev.suppliers);
+  assert.equal(writingOf(null, "t").state, "writing");
+  assert.deepEqual([...knownOf(prev).keys()], ["a", "b"]);
+});
+
+// Supabase giả: docs (supplier) + spec_std (meta:current). Ghi lại mọi lần gọi.
+function fakeSb({ docs, meta = null }) {
+  const calls = [], writes = [];
+  const f = async (url, init = {}) => {
+    const u = new URL(url);
+    calls.push({ path: u.pathname, search: decodeURIComponent(u.search), method: init.method || "GET", headers: init.headers });
+    if (u.pathname === "/rest/v1/spec_std" && init.method === "POST") { writes.push(JSON.parse(init.body)); return new Response("", { status: 201 }); }
+    if (u.pathname === "/rest/v1/spec_std") return Response.json(meta ? [{ data: meta }] : []);
+    if (u.pathname === "/rest/v1/docs") {
+      const sel = u.searchParams.get("select");
+      const ids = u.searchParams.get("id");
+      let rows = docs;
+      // in.("a","b\"c"): chuỗi trong ngoặc kép, "\" thoát ký tự kế (cách PostgREST đọc).
+      if (ids) { const want = new Set([...ids.matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((m) => m[1].replace(/\\(.)/g, "$1"))); rows = docs.filter((d) => want.has(d.id)); }
+      return Response.json(rows.map((d) => (sel === "id,updated_at" ? { id: d.id, updated_at: d.updated_at } : d)));
+    }
+    return new Response("không có", { status: 404 });
+  };
+  return { f, calls, writes };
+}
+const ENV = { SUPABASE_URL: "https://sb.test", SUPABASE_SERVICE_ROLE_KEY: "service" };
+
+test("webSuppliers: chỉ tải data của NCC có updated_at khác dấu cũ (egress); id có ký tự lạ được trích", async () => {
+  const docs = [{ id: "a", updated_at: T1, data: { id: "a", x: 1 } }, { id: "b,\"q", updated_at: T2, data: { id: "b,\"q", x: 2 } }];
+  const sb = fakeSb({ docs });
+  const prev = { suppliers: { a: { u: "2026-11-30T10:00:00.123+00:00", h: "cu" } } }; // cùng thời điểm, khác cách viết µs
+  const r = await webSuppliers(ENV.SUPABASE_URL, {}, prev, { fetch: sb.f });
+  assert.equal(r.fetched, 1);
+  assert.deepEqual(r.web.find((w) => w.id === "a"), { id: "a", u: T1, h: "cu" });
+  assert.deepEqual(r.web.find((w) => w.id === "b,\"q"), { id: "b,\"q", u: T2, h: recHash(docs[1].data) });
+  assert.equal(sb.calls.filter((c) => c.search.includes("data")).length, 1);
+});
+
+test("run begin / done: chỉ ghi khi SPEC_STD_PUBLISH=1; begin giữ dấu cũ ở 'writing'; done ghi dấu đủ, part meta, id meta:current", async () => {
+  const rec = { id: "a", x: 1 };
+  const docs = [{ id: "a", updated_at: T1, data: rec }, { id: "z", updated_at: T2, data: { id: "z" } }];
+  const prev = { v: 1, state: "done", suppliers: {}, ahead: [] };
+  const log = () => {};
+  let sb = fakeSb({ docs, meta: prev });
+  await run("begin", { env: ENV, fetch: sb.f, log });
+  assert.equal(sb.writes.length, 0, "chưa bật SPEC_STD_PUBLISH");
+  await run("begin", { env: { ...ENV, SPEC_STD_PUBLISH: "1" }, fetch: sb.f, log, dry: true });
+  assert.equal(sb.writes.length, 0, "--dry");
+  await run("begin", { env: { ...ENV, SPEC_STD_PUBLISH: "1" }, fetch: sb.f, log, now: () => "t1" });
+  assert.equal(sb.writes[0][0].id, META_ID);
+  assert.equal(sb.writes[0][0].part, "meta");
+  assert.equal(sb.writes[0][0].data.state, "writing");
+  sb = fakeSb({ docs, meta: prev });
+  const out = await run("done", { env: { ...ENV, SPEC_STD_PUBLISH: "1" }, fetch: sb.f, log, commit: "c1", readers: { "web/catalog.js": "r" }, git: new Map([["a", recHash(rec)]]), now: () => "t2" });
+  assert.deepEqual(out.suppliers, { a: { u: T1, h: recHash(rec) } });
+  assert.deepEqual(out.ahead.map((a) => a.id), ["z"]);
+  assert.deepEqual(sb.writes[0][0].data, out);
+  assert.equal(sb.writes[0][0].hash, metaRow({ ...out, at: "khác" }).hash, "hash không theo `at`");
+  assert.equal(await run("done", { env: {}, log }), null, "không có Supabase thì bỏ qua");
+});
+
+test("spec-standard planOf không đánh dấu meta:current là gone", () => {
+  const p = planOf([], new Map([[META_ID, "x"], ["engine:C", "9"]]));
+  assert.deepEqual(p.gone.map((g) => g.id), ["engine:C"]);
+});
+
+// ---------- Luật so chung (stampCheck) + bot (gateOf / waitGate): các ca của thiết kế mục 7.5 ----------
+const STAMP = { v: 1, state: "done", readers: { "web/catalog.js": "r1", "suppliers/config-bot.mjs": "r2" }, suppliers: { a: { u: T1, h: "ha" }, b: { u: T1, h: "hb" } }, ahead: [{ id: "c", u: T2, h: "hc", why: "khác git" }] };
+const R_OK = { "web/catalog.js": "r1", "suppliers/config-bot.mjs": "r2" };
+
+test("stampCheck: khớp; không dấu; writing; NCC mới / đổi (đăng dở, bản chuẩn cũ) / ahead (Tìm NCC chưa merge); mã đọc khác", () => {
+  assert.deepEqual(S.stampCheck(STAMP, { suppliers: [{ id: "a", u: "2026-11-30T10:00:00.123+00:00" }, { id: "b", u: T1 }], readers: R_OK }), { ok: true, reason: null, readers: [], stale: [] });
+  assert.equal(S.stampCheck(null).reason, "none");
+  assert.equal(S.stampCheck({ ...STAMP, state: "writing" }, { suppliers: [] }).reason, "writing");
+  const c = S.stampCheck(STAMP, { suppliers: [{ id: "a", u: T2 }, { id: "c", u: T2 }, { id: "n", u: T1 }, { id: "b", u: undefined }] });
+  assert.equal(c.reason, "suppliers");
+  assert.deepEqual(c.stale, [{ id: "a", why: "changed" }, { id: "c", why: "ahead" }, { id: "n", why: "new" }, { id: "b", why: "changed" }]);
+  const r = S.stampCheck(STAMP, { suppliers: [{ id: "a", u: T1 }], readers: { ...R_OK, "suppliers/config-bot.mjs": "khac", "web/spec-std.js": "x" } });
+  assert.equal(r.reason, "readers");
+  assert.deepEqual(r.readers, ["suppliers/config-bot.mjs", "web/spec-std.js"]);
+  assert.equal(S.stampCheck(STAMP, { suppliers: [{ id: "constructor", u: T1 }] }).stale[0].why, "new", "khoá của Object.prototype không khớp nhầm");
+});
+
+test("gateOf: chỉ lệch NCC thì có danh sách bỏ (Q1-A b); mã khác / writing / không dấu thì drop = null (không dùng được bản chuẩn)", () => {
+  const stamps = [{ id: "a", updated_at: T1 }, { id: "n", updated_at: T1 }];
+  const g = gateOf(STAMP, stamps, R_OK);
+  assert.deepEqual(g.drop, ["n"]);
+  assert.match(noteOf(g), /^1 NCC chưa vào bản chuẩn, lượt này chạy không có: n \(chưa có trong bản chuẩn\)$/);
+  assert.equal(gateOf(STAMP, stamps, { ...R_OK, "web/catalog.js": "x" }).drop, null);
+  assert.match(noteOf(gateOf(STAMP, stamps, { ...R_OK, "web/catalog.js": "x" })), /mã đọc của máy bot khác .*web\/catalog\.js/);
+  assert.equal(gateOf({ ...STAMP, state: "writing" }, stamps, R_OK).drop, null);
+  assert.deepEqual(gateOf(STAMP, [{ id: "a", updated_at: T1 }], R_OK).drop, []);
+});
+
+function clock() { let t = 0; return { now: () => t, sleep: async (ms) => { t += ms; } }; }
+
+test("waitGate: chờ tới khi workflow đăng xong (khớp ở vòng 3), không quá 20 phút (Q1-C)", async () => {
+  assert.equal(WAIT_MS, 20 * 60 * 1000);
+  const c = clock();
+  let n = 0;
+  const stamp = () => (++n < 3 ? { ...STAMP, state: "writing" } : STAMP);
+  const r = await waitGate({ ...c, stamp: async () => stamp(), stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => R_OK });
+  assert.equal(r.ok, true);
+  assert.equal(r.rounds, 3);
+  assert.equal(c.now(), 2 * 60 * 1000);
+});
+
+test("waitGate hết hạn: NCC lệch → danh sách bỏ + câu ghi rõ; đọc lỗi mọi vòng → không dùng được bản chuẩn", async () => {
+  let c = clock();
+  const r = await waitGate({ ...c, stamp: async () => STAMP, stamps: async () => [{ id: "a", updated_at: T2 }], readers: async () => R_OK });
+  assert.equal(r.ok, false);
+  assert.equal(r.timedOut, true);
+  assert.ok(c.now() <= WAIT_MS);
+  assert.deepEqual(r.gate.drop, ["a"]);
+  assert.match(r.note, /a \(đổi sau lần đăng bản chuẩn\)/);
+  c = clock();
+  const e = await waitGate({ ...c, stamp: async () => { throw new Error("HTTP 502"); }, stamps: async () => [], readers: async () => R_OK });
+  assert.equal(e.gate.drop, null);
+  assert.equal(e.gate.error, "HTTP 502");
+});

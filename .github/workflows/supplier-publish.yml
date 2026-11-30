@@ -27,6 +27,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # Dấu phiên bản chung (Q1 bước 5, Khoa 30/11/2026: "dữ liệu chỉ là 1, không được lệch"; suppliers/spec-stamp.mjs): trước
+      # khi NCC / bản chuẩn đổi, dòng spec_std meta:current chuyển "writing" → trang và bot không dùng bản chuẩn cho tới bước
+      # "Spec stamp" cuối lượt. Lượt lỗi giữa chừng thì dấu ở "writing" (thấy lệch, không trộn). Ghi thật khi SPEC_STD_PUBLISH = 1.
+      - name: Spec stamp (bắt đầu)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SPEC_STD_PUBLISH: ${{ vars.SPEC_STD_PUBLISH }}
+        run: node suppliers/spec-stamp.mjs --begin
       - name: Publish
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -67,6 +76,14 @@ jobs:
       # Giá trị sai MỚI của bản chuẩn (Khoa 24/11/2026: "cảnh báo cho anh biết để quyết định"). Chạy bộ kiểm giá trị, so với
       # doc specvalue/current của lần trước, in vi phạm mới vào tóm tắt của lượt chạy (+ ::warning::). KHÔNG chặn đăng, không
       # sửa dữ liệu: lỗi hay có ca mới đều không làm workflow đỏ. Lần đầu chỉ lưu mốc. Tắt: biến repo SPEC_VALUE_GATE = 0.
+      # Dấu phiên bản "done": chạy chỉ khi mọi bước trên thành công (mặc định của GitHub Actions). Ghi commit, sha256 các tệp
+      # mã đọc (READERS của web/spec-std.js) và updated_at của từng NCC trên web mà bản ghi y bản trong cn/ của commit này.
+      - name: Spec stamp
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SPEC_STD_PUBLISH: ${{ vars.SPEC_STD_PUBLISH }}
+        run: node suppliers/spec-stamp.mjs --done
       - name: Spec value gate
         continue-on-error: true
         env:

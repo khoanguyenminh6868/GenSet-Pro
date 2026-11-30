@@ -48,6 +48,17 @@ export default async function handler(req, res) {
       return res.json(coll === "tracked" && req.query.kind === "docs" ? rows.map((d) => ({ id: d.id, data: Object.fromEntries(Object.entries(d.data || {}).filter(([k]) => !["note", "bidPrice"].includes(k))) })) : rows);
     } catch (e) { return res.status(502).json({ error: e.message }); }
   }
+  // ?kind=specstd-meta[&head=1]: dấu phiên bản chung của bản chuẩn (spec_std meta:current, suppliers/spec-stamp.mjs) cho bot
+  // (suppliers/stamp-gate.mjs, Q1 bước 5). Cùng ingest token; đọc bằng khoá dịch vụ như kind=docs. Chưa có dấu → null.
+  if (req.query?.kind === "specstd-meta") {
+    const sel = req.query.head === "1" ? "state:data->state,at:data->at,commit:data->commit" : "data";
+    try {
+      const r = await fetch(`${SB_URL}/rest/v1/spec_std?select=${sel}&id=eq.meta:current`, { headers: { apikey: SERVICE, Authorization: `Bearer ${SERVICE}` } });
+      if (!r.ok) throw new Error(`read ${r.status}`);
+      const x = (await r.json())[0];
+      return res.json(!x ? null : "data" in x ? x.data ?? null : { state: x.state ?? null, at: x.at ?? null, commit: x.commit ?? null });
+    } catch (e) { return res.status(502).json({ error: e.message }); }
+  }
   try {
     // ?kind=all: everything the local bot polls for, in one call (files, analysis, sync).
     // The dates of every request type are read in one Supabase request (each request is a line of Supabase's log

@@ -659,7 +659,8 @@ export function batchesOf(rows) {
 export function planOf(docs, remote) {
   const ids = new Set(docs.map((d) => d.id));
   const write = docs.filter((d) => remote.get(d.id) !== d.hash);
-  const gone = [...remote.entries()].filter(([id, h]) => !ids.has(id) && h !== "gone").map(([id]) => ({ id, part: id.split(":")[0], gone: true, hash: "gone" })).sort((a, b) => cmp(a.id, b.id));
+  // Dòng "meta:*" (dấu phiên bản, suppliers/spec-stamp.mjs) không phải doc của bản chuẩn: không bao giờ đánh dấu gone.
+  const gone = [...remote.entries()].filter(([id, h]) => !ids.has(id) && h !== "gone" && !id.startsWith("meta:")).map(([id]) => ({ id, part: id.split(":")[0], gone: true, hash: "gone" })).sort((a, b) => cmp(a.id, b.id));
   return { write, gone, same: docs.length - write.length };
 }
 async function remoteHashes(SB, H) {
