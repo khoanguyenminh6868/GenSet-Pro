@@ -528,14 +528,17 @@ function addOneSource(fields, picked) {
 }
 
 // Cờ "có tờ của hãng ghi" (Q2 của bước 5, Khoa duyệt 30/11/2026): `maker: true` khi một NCC của `ids` là HÃNG của chính
-// phần đó: role engine_maker / alternator_maker / controller_maker đúng phần VÀ hãng của model có trong tên / thương hiệu / id
-// của NCC (cùng luật `isEngineMakerOf` của config-bot, luật A; dấu "-" trong tên hãng coi như dấu cách: "Leroy-Somer" ↔
-// leroy-somer-fuzhou). NCC tổ máy / lắp ráp (kể cả bảng "Datasheet: …" họ lưu), hãng ghi model hãng khác, model chưa rõ
-// hãng: không tính. Không có cờ = không có tờ của hãng (khoá chỉ ghi khi đúng, bớt dung lượng).
+// phần đó: role engine_maker / alternator_maker / controller_maker đúng loại của doc, VÀ model chưa rõ hãng (`make` rỗng,
+// Khoa 30/11/2026) hoặc hãng của model có trong tên / thương hiệu / id của NCC (cùng luật `isEngineMakerOf` của config-bot,
+// luật A; dấu "-" trong tên hãng coi như dấu cách: "Leroy-Somer" ↔ leroy-somer-fuzhou). NCC tổ máy / lắp ráp (kể cả bảng
+// "Datasheet: …" họ lưu) và hãng ghi model ĐÃ RÕ là của hãng khác: không tính. Không có cờ = không có tờ của hãng (khoá chỉ
+// ghi khi đúng, bớt dung lượng).
 const MAKER_ROLE = { engine: "engine_maker", alternator: "alternator_maker", controller: "controller_maker" };
 export function isPartMaker(part, e, s) {
-  if (!s || s.role !== MAKER_ROLE[part]) return false;
-  return isEngineMakerOf({ make: String(e?.make || "").replace(/[-_]+/g, " ") }, { ...s, role: "engine_maker" });
+  if (!s || !MAKER_ROLE[part] || s.role !== MAKER_ROLE[part]) return false;
+  const make = String(e?.make || "").replace(/[-_]+/g, " ");
+  if (!make.split(" / ").some((m) => m.trim())) return true;
+  return isEngineMakerOf({ make }, { ...s, role: "engine_maker" });
 }
 export function markMaker(fields, part, e, byId) {
   const memo = new Map(), isMaker = (id) => (memo.has(id) ? memo.get(id) : memo.set(id, isPartMaker(part, e, byId.get(id))).get(id));

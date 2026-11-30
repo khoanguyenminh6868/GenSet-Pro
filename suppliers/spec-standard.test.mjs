@@ -159,13 +159,20 @@ test("unread: NCC bị bỏ vì không đọc chắc được số dung tích gh
   assert.ok(n > 0);
 });
 
-test("maker: chỉ NCC role hãng đúng phần VÀ là hãng của chính model", async () => {
+test("maker: chỉ NCC role hãng đúng phần; model đã rõ hãng thì phải là hãng của chính model", async () => {
   const { isPartMaker } = await import("./spec-standard.mjs");
   const ls = { id: "leroy-somer-fuzhou", role: "alternator_maker", names: { en: "Leroy-Somer Fuzhou" } };
   assert.equal(isPartMaker("alternator", { make: "Leroy-Somer" }, ls), true);
   assert.equal(isPartMaker("alternator", { make: "Stamford" }, ls), false, "hãng ghi model hãng khác");
   assert.equal(isPartMaker("engine", { make: "Leroy-Somer" }, ls), false, "sai phần");
-  assert.equal(isPartMaker("alternator", { make: null }, ls), false, "model chưa rõ hãng");
+  // Khoa 30/11/2026: model chưa rõ hãng mà NCC là hãng của đúng loại bộ phận thì có cờ; sai loại / không phải hãng thì không.
+  for (const make of [null, "", undefined]) assert.equal(isPartMaker("alternator", { make }, ls), true, `chưa rõ hãng: ${make}`);
+  assert.equal(isPartMaker("engine", { make: null }, ls), false, "chưa rõ hãng nhưng sai loại");
+  assert.equal(isPartMaker("controller", { make: null }, ls), false);
+  assert.equal(isPartMaker("engine", { make: null }, { id: "x", role: "engine_maker", names: { en: "X" } }), true);
+  assert.equal(isPartMaker("alternator", { make: null }, { id: "y", role: "genset_oem", names: { en: "Y" } }), false, "không phải hãng");
+  assert.equal(isPartMaker("alternator", { make: null }, undefined), false);
+  assert.equal(isPartMaker("genset", { make: null }, { id: "z" }), false, "phần không có vai hãng");
   assert.equal(isPartMaker("engine", { make: "Cummins" }, { id: "acepow-fuan", role: "genset_oem", names: { en: "Acepow" } }), false);
   assert.equal(isPartMaker("engine", { make: "Cummins" }, sup.get("dcec")), sup.has("dcec") && sup.get("dcec").role === "engine_maker");
 });
