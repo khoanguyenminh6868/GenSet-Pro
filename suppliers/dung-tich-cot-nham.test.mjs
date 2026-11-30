@@ -73,7 +73,8 @@ test("dung tích = số xi lanh do trang ghi (aoke, wintpower, mingbang): dropsp
   assert.equal(spec(w.find((r) => r.genset === "WT-P150" && r.table === 14), "disp"), "7.01");       // bảng kế bên giữ
   const m = eng("mingbang-mbkl", 126);
   const at = (model) => m.find((r) => r.model === model);
-  assert.equal(spec(at("1106C-E66TAG2"), "disp"), undefined); assert.equal(spec(at("1106C-E66TAG2"), "bore"), undefined);
+  // TAG2: dòng tự khớp hình học (100 × 127 × 6 = 5,98 L ≈ 6,0): đọc như main, không ngoại lệ (soát độc lập 01/12/2026)
+  assert.equal(spec(at("1106C-E66TAG2"), "disp"), "6.0"); assert.equal(spec(at("1106C-E66TAG2"), "bore"), "100*127");
   for (const x of ["1106C-E66TAG3", "1106C-E66TAG4"]) { assert.equal(spec(at(x), "disp"), undefined); assert.equal(spec(at(x), "bore"), "105*127"); }
   assert.equal(spec(at("1006TAG2"), "disp"), "6.0");                                                  // 1006TAG2 thật là 6.0 L: giữ
 });

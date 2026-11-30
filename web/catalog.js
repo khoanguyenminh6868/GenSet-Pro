@@ -2658,8 +2658,8 @@
       ["WT-P165", "| WT-P165 | 165/132 | 150/120 | 45.8 | 1106A-70TAG2 | 6L | 6 | 12 | 153.6 | Elec. | 2800*790*1650 | 1699"]].map(([genset, line]) => (
       { supplierId: "wintpower", n: 109, genset, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
         why: "nguồn ghi 6 L cho 1106A-70 (bảng khác cùng trang ghi 7.01; 20 / 24 NCC ghi 7 / 7.01)" })),
-    { supplierId: "mingbang-mbkl", n: 126, genset: "MB-P108", line: "| 16 | MB-P108 | 135 | 108 | 150 | 120 | 1106C-E66TAG2 | 6 | 6.0 | 100*127 | 206 | 3000×1200×1740", act: "dropspec", keys: ["disp", "bore"], khoa: "Khoa 30/11/2026",
-      why: "dòng chép 6.0 L và 100*127 của 1006TAG2 (dòng kế); 1106C-E66 là 105 × 127, 6.6 L (gb-power n1016, taihai n106)" },
+    // mingbang n126 1106C-E66TAG2 ("6 | 6.0 | 100*127": 100 × 127 × 6 = 5.98 L) is NOT listed: the row matches its own geometry, so it is
+    // read as on main (soát độc lập 01/12/2026: no dropping a figure only because the sibling models TAG3 / TAG4 differ).
     ...[["MB-P120", "| 18 | MB-P120 | 150 | 120 | 165 | 132 | 1106C-E66TAG3 | 6 | 6.0 | 105*127 | 209.4 | 3000×1200×1740"],
       ["MB-P144", "| 19 | MB-P144 | 180 | 144 | 200 | 160 | 1106C-E66TAG4 | 6 | 6.0 | 105*127 | 206.9 | 3300×1400×1940"]].map(([genset, line]) => (
       { supplierId: "mingbang-mbkl", n: 126, genset, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
