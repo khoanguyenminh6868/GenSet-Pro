@@ -1,5 +1,6 @@
-# Đo gộp lượt 11 (phiên ĐO) — bắt đầu 2026-11-30 20:47Z
-- Đang làm: đo top 30 cho #1274 (trung-ma-30-11, đầu ff2c4b2f) sau khi PR sửa B1 (ALT_OTHER_CELLS) và gộp #1280.
-- Gốc: origin/main 73f41c24 (#1281). Nhánh chưa chứa main mới nhất → đo cây main + #1274 gộp --no-ff, sạch, b99491c7.
-- Chạy 2 tiến trình (gốc + PR), một bidhist chung ngoài repo. Mỗi lượt đo ~55 phút.
-- Báo cáo sẽ ở nghiem-thu/do-gop-luot-11.md (+ -pr.tsv, -all.tsv). Không sửa mã PR, không merge, không bình luận.
+# Đo gộp lượt 11 (phiên ĐO) — xong 2026-11-30 21:45Z
+- Xong: đo #1274 (trung-ma-30-11, ff2c4b2f; gộp main 73f41c24 sạch → b99491c7). **0 chưa giải thích.**
+- **Merge được.** B1 hết: 11/11 dòng energy-gruppi về đúng điểm / hạng gốc. Top 30 đổi 74 dòng / 3 lượt,  201 dòng rời: đúng kỳ vọng tỉ số nén (102+95+4; top 8 ra, 8 vào).
+- jinlongteng n101: 0 đổi. googol: 0 đổi ở candidates. endress/welland/himoinsa: 0; jet-power 2 dòng (do tỉ số nén).
+- Báo cáo: nghiem-thu/do-gop-luot-11.md; TSV -pr.tsv, -all.tsv. Chờ Khoa: không. Bắt đầu 20:45Z.
+- Không sửa mã, không merge, không bình luận PR.
