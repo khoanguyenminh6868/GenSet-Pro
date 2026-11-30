@@ -89,6 +89,14 @@
     return {};
   };
   window.genbidFetch = async () => { throw { message: "Không có tệp ở server thử." }; };
+  // Bản chuẩn (api/specstd.js): ca thử đặt patch.specstd = { engine: [{ id, key, hash, model, make, fields }] }; không đặt thì
+  // như API lỗi, trang dùng đường đọc cũ. Mọi lần gọi ghi vào gb.specstd.
+  window.genbidSpecStd = async (part, fields, has) => {
+    (gb.specstd ||= []).push({ part, fields: clone(fields), has });
+    const rows = patch.specstd?.[part];
+    if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
+    return clone(rows);
+  };
   // Như shim.js: mỗi tệp một đường dẫn trong bucket scratch; tên thật đi kèm yêu cầu.
   window.genbidScratch = async (key, files, dir = "hsdt") => {
     gb.scratch.push({ key, dir, names: [...files].map((f) => f.name) });
