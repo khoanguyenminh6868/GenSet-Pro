@@ -4072,9 +4072,12 @@ function specStdOf(part) {
   if (specStd[part]) return null;
   const groups = Object.values(S.GROUPS).filter((g) => g.part === part);
   if (!groups.length) return null;
-  const fields = [...new Set(groups.flatMap((g) => g.fields))];
-  specStd[part] = window.genbidSpecStd(part, fields, groups.length === 1 ? groups[0].has : undefined).then((rows) => {
-    specStd[part] = new Map(rows.map((r) => [r.key, r]));
+  // Mỗi nhóm một lượt tải (chỉ doc có trường `has` của nhóm), rồi gộp trường theo model. Một nhóm lỗi là cả phần lỗi: không
+  // hiện nửa bản chuẩn nửa đường cũ trong cùng một màn.
+  specStd[part] = Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has))).then((lists) => {
+    const m = new Map();
+    for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) Object.assign(cur.fields, r.fields); else m.set(r.key, { ...r, fields: { ...r.fields } }); }
+    specStd[part] = m;
     catStdRedraw(part);
   }, () => { specStd[part] = "error"; });
   return null;
@@ -4112,10 +4115,10 @@ function catGroups(e) {
   const memo = catStdMemo.get(e);
   if (memo?.std === std) return memo.list;
   const order = Object.keys(window.GenbidCatalog.SPEC), row = std.get(e.key), list = (e.specs || []).slice();
-  for (const g of Object.values(S.GROUPS)) {
+  for (const [name, g] of Object.entries(S.GROUPS)) {
     if (g.part !== e.kind) continue;
-    const c = g.catKey === "cyl" ? S.cylOf(row?.fields) : null;
-    const ng = c && { key: g.catKey, vi: window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ value: String(v.n), ...v })) };
+    const c = S.groupOf(name, row?.fields, fmtNum);
+    const ng = c && { key: g.catKey, vi: window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
     const i = list.findIndex((x) => x.key === g.catKey);
     if (!ng) continue;
     if (i >= 0) { list[i] = ng; continue; }
@@ -4133,7 +4136,7 @@ function catStdGroupHtml(g) {
   const lay = g.std.layouts || [];
   return g.values.map(catStdValueHtml).join("")
     + (g.std.oneOnly ? h`<div class="muted small">Chỉ có giá trị một nguồn internet, chưa nhà cung cấp nào ghi.</div>`
-      : g.std.top.length > 1 ? h`<div class="muted small">Các nguồn ghi khác nhau, ${g.std.top.join(" và ")} cùng số nhà cung cấp nhiều nhất.</div>` : "")
+      : g.std.top.length > 1 ? h`<div class="muted small">Các nguồn ghi khác nhau, ${g.values.filter((v) => !v.oneSource && g.std.top.includes(v.n)).map((v) => v.value).join(" và ")} cùng số nhà cung cấp nhiều nhất.</div>` : "")
     + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): ${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
 }
 const catSpec = (e, k) => catGroups(e).find((g) => g.key === k);
@@ -4142,7 +4145,7 @@ function catSpecsCell(e) {
   const set = CAT_SET_SPECS.map((k) => catSpec(e, k)).filter(Boolean);
   if (!key.length && !set.length) return '<span class="muted">bảng không ghi</span>';
   return key.map((g) => (g.std
-    ? h`<div>${g.vi}: <b>${window.GenbidSpecStd.cylText(g.std)}</b>${raw(g.values.length > g.std.top.length ? h` <span class="muted">(+${g.values.length - g.std.top.length})</span>` : "")}</div>${raw(window.GenbidSpecStd.layoutText(g.std) ? h`<div>Bố trí xi lanh: <b>${window.GenbidSpecStd.layoutText(g.std)}</b></div>` : "")}`
+    ? h`<div>${g.vi}: <b>${g.std.text}</b>${raw(g.values.length > g.std.top.length ? h` <span class="muted">(+${g.values.length - g.std.top.length})</span>` : "")}</div>${raw(window.GenbidSpecStd.layoutText(g.std) ? h`<div>Bố trí xi lanh: <b>${window.GenbidSpecStd.layoutText(g.std)}</b></div>` : "")}`
     : h`<div>${g.vi}: <b>${catSpecText(g.values[0], g.key)}</b>${raw(g.values.length > 1 ? h` <span class="muted">(+${g.values.length - 1})</span>` : "")}</div>`)).join("")
     + (set.length ? h`<div class="muted">Tổ máy có: ${set.map((g) => g.vi.toLowerCase()).join(", ")}</div>` : "");
 }
