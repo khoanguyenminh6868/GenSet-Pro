@@ -50,6 +50,14 @@ test("Mục chỉ giữ value / unit / cond / missing / suppliers / origin; full
   assert.deepEqual((await get({ part: "engine", fields: "compression", full: "1" })).jsonBody[0].fields.compression[0], item);
 });
 
+test("ids (Q2 bước 5) chỉ trả khi sup=1; maker chỉ full=1", async () => {
+  const item = { value: 18.2, suppliers: 2, ids: ["a", "b"], maker: true, raw: "18.2:1" };
+  rows = [{ id: "engine:A", hash: "h", f_compression: [item] }];
+  assert.deepEqual((await get({ part: "engine", fields: "compression" })).jsonBody[0].fields.compression[0], { value: 18.2, suppliers: 2 });
+  assert.deepEqual((await get({ part: "engine", fields: "compression", sup: "1" })).jsonBody[0].fields.compression[0], { value: 18.2, suppliers: 2, ids: ["a", "b"] });
+  assert.deepEqual((await get({ part: "engine", fields: "compression", full: "1" })).jsonBody[0].fields.compression[0], item);
+});
+
 test("Supabase 401 → 401; lỗi khác hay thân không phải mảng → 502", async () => {
   status = 401; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 401);
   status = 500; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 502);

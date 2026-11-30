@@ -91,8 +91,9 @@
   window.genbidFetch = async () => { throw { message: "Không có tệp ở server thử." }; };
   // Bản chuẩn (api/specstd.js): ca thử đặt patch.specstd = { engine: [{ id, key, hash, model, make, fields }] }; không đặt thì
   // như API lỗi, trang dùng đường đọc cũ. Mọi lần gọi ghi vào gb.specstd.
-  window.genbidSpecStd = async (part, fields, has) => {
-    (gb.specstd ||= []).push({ part, fields: clone(fields), has });
+  // `sup` như shim.js (ghi vào lần gọi khi bật; dữ liệu giả trả nguyên, có `ids` thì có).
+  window.genbidSpecStd = async (part, fields, has, sup = false) => {
+    (gb.specstd ||= []).push({ part, fields: clone(fields), has, ...(sup ? { sup: true } : {}) });
     const rows = patch.specstd?.[part];
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
     return clone(rows);

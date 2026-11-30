@@ -139,7 +139,7 @@ test("không bao giờ ghi false; chỉ trường còn trống, giá trị cũ g
   const old = { brand: [{ value: "Deep Sea", suppliers: 0 }], model: [{ value: "X", suppliers: 0 }] };
   const out = ctlFeatureFields(old, items);
   assert.deepEqual(out.brand, old.brand);
-  assert.deepEqual(out.usb, [{ value: true, raw: "x", src: { supplierId: "a", n: 1, table: 0, row: 0 }, origin: "ctl-sheet", suppliers: 1 }]);
+  assert.deepEqual(out.usb, [{ value: true, raw: "x", src: { supplierId: "a", n: 1, table: 0, row: 0 }, origin: "ctl-sheet", suppliers: 1, ids: ["a"] }]);
   assert.deepEqual(Object.keys(out), ["brand", "model", "usb"]);
   const boolIds = new Set(BOOL_FEATURES.map((f) => f.id));
   for (const l of controllerFeatures(MAKERS).byModel.values()) for (const it of l) if (boolIds.has(it.fid)) assert.equal(it.value, true);
