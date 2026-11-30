@@ -14,6 +14,8 @@ Gốc là `main` **c1b7476e** (#1256, `origin/main` mới nhất lúc bắt đ�
 
 **Tương tác.** Cây tích hợp **không có dòng nào chỉ đổi khi gộp** (mục 5). Ba PR cộng điểm độc lập: #1245 thêm +16 cho D722, #1252 thêm +3 `altPhase`, #1263 thêm bản ghi mới.
 
+**Chờ Khoa (mục 6):** (1) #1263 Rehlko: gộp vào Kohler / thêm nước / chấp nhận (v20R mất 10 lượt G7 / G7EU / G20); (2) #1263 hãng Kohler / Rehlko lan sang green-power (9 dòng vào top 8 lượt G7 / G7EU); (3) #1245 J324 n125 tần số trống vào top 6 lượt HSMT 50 Hz; (4) #1245 luật `freq` gói 60 Hz chưa đo được (bidhist 0 lượt 60 Hz); (5) #1252 chấp nhận +3 `altPhase` ở 8.849 dòng top / 750 lượt; (6) PR merge sau trong cặp #1245 / #1252 gộp tay `verticalSheet` (mục 1).
+
 ## Tóm tắt số liệu
 
 | Cây | Commit đo | Lượt đổi top | Gói | Dòng top đổi | Dòng `all` đổi | Chưa giải thích | RAM đỉnh |
