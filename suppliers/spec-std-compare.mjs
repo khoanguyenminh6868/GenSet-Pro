@@ -38,10 +38,13 @@ export function oldLayout(text) {
 }
 
 // Nhóm đã chuyển: khoá catalog cũ, cách đọc số từ chữ cũ (độc lập với bản chuẩn), cách đọc bản chuẩn (hàm của trang).
+// `read(f, opt)`: opt.round = false đọc tỉ số nén CHƯA gộp làm tròn (để in số trước → sau của buoc-5-q2).
 export const GROUP_DEF = {
   cyl: { vi: "Số xi lanh", catKey: "cyl", oldNum: oldCylNum, read: (f) => STD.cylOf(f), text: (c) => STD.cylText(c) },
-  compr: { vi: "Tỉ số nén", catKey: "compr", oldNum: oldComprNum, read: (f) => STD.comprOf(f), text: (c) => STD.comprText(c) },
+  compr: { vi: "Tỉ số nén", catKey: "compr", oldNum: oldComprNum, read: (f, opt) => STD.comprOf(f, opt), text: (c) => STD.comprText(c) },
 };
+// Các số nguồn ghi của một giá trị bản chuẩn: giá trị gộp làm tròn (tỉ số nén, Khoa 30/11/2026) mang `members`.
+const numsIn = (v) => (v.members ? v.members.map((m) => m.n) : [v.n]);
 
 // Một model: chữ cũ của nhóm ↔ fields bản chuẩn → loại khớp.
 //   khop          cùng tập số, cùng số đứng đầu
@@ -52,36 +55,41 @@ export const GROUP_DEF = {
 //   moi-them      số có ở bản chuẩn, không có ở đường cũ
 //   chi-cu        chỉ đường cũ có số (web sẽ ẩn khi dùng bản chuẩn)
 //   chi-moi       chỉ bản chuẩn có
-export function classify(group, oldG, fields) {
+// Tỉ số nén sau gộp làm tròn (buoc-5-q2): tập số so mất / thêm là MỌI số nguồn ghi (members), "số đầu khác" xét số đầu cũ có
+// nằm trong một nhóm đứng đầu không (cũ ghi 18.2, mới đứng đầu nhóm {18.2, 18.23} hiện 18.23: không khác), "bằng phiếu" đếm
+// theo nhóm. `opt.round = false`: như trước khi gộp.
+export function classify(group, oldG, fields, opt = {}) {
   const G = GROUP_DEF[group];
   const texts = (oldG?.values || []).map((v) => v.value);
   const oldNums = [...new Set(texts.map(G.oldNum).filter((n) => n != null))].sort((a, b) => a - b);
   const oldTop = oldG?.values?.length ? G.oldNum(oldG.values[0].value) : null;
-  const c = G.read(fields);
-  const newNums = c ? [...new Set(c.values.map((v) => v.n))].sort((a, b) => a - b) : [];
+  const c = G.read(fields, opt);
+  const newNums = c ? [...new Set(c.values.flatMap(numsIn))].sort((a, b) => a - b) : [];
   const newTop = c ? c.top : [];
+  const topNums = c ? c.values.filter((v) => !v.oneSource && newTop.includes(v.n)).flatMap(numsIn) : [];
+  const merged = c ? c.values.filter((v) => v.members).length : 0;
   // Bố trí (chỉ nhóm xi lanh): in cạnh số để soát, không xếp loại.
   const oldLay = group === "cyl" ? [...new Set(texts.map(oldLayout).filter(Boolean))].sort() : [];
   const newLay = group === "cyl" && c ? c.layouts.map((l) => l.value).sort() : [];
-  const row = { texts, oldNums, oldTop, newNums, newTop, newText: G.text(c), oldLay, newLay };
+  const row = { texts, oldNums, oldTop, newNums, newTop, newText: G.text(c), oldLay, newLay, merged };
   if (!texts.length && !c) return null;
   if (!c) return { ...row, kind: "chi-cu" };
   if (!texts.length) return { ...row, kind: "chi-moi" };
   const lost = oldNums.filter((n) => !newNums.includes(n)), added = newNums.filter((n) => !oldNums.includes(n));
   if (lost.length) return { ...row, kind: "moi-thieu", lost, added };
   if (added.length) return { ...row, kind: "moi-them", lost, added };
-  if (!newTop.includes(oldTop)) return { ...row, kind: "dau-khac" };
+  if (!newTop.includes(oldTop) && !topNums.includes(oldTop)) return { ...row, kind: "dau-khac" };
   if (newTop.length > 1) return { ...row, kind: "dau-hoa" };
   return { ...row, kind: texts.length > newNums.length ? "gop-cach-viet" : "khop" };
 }
 export const classifyCyl = (oldG, fields) => classify("cyl", oldG, fields);
 
 // entries: build().engines; docs: Map key → doc bản chuẩn. → { group, counts, rows }
-export function compare(group, entries, docs) {
+export function compare(group, entries, docs, opt = {}) {
   const G = GROUP_DEF[group], rows = [], counts = {};
   for (const e of entries) {
     const g = (e.specs || []).find((x) => x.key === G.catKey);
-    const r = classify(group, g, docs.get(e.key)?.fields);
+    const r = classify(group, g, docs.get(e.key)?.fields, opt);
     if (!r) continue;
     rows.push({ key: e.key, model: e.model, suppliers: e.suppliers.length ?? e.suppliers.size, ...r });
     counts[r.kind] = (counts[r.kind] || 0) + 1;
@@ -94,10 +102,18 @@ export function compare(group, entries, docs) {
 export const compareCyl = (entries, docs) => compare("cyl", entries, docs);
 
 const KINDS = ["khop", "gop-cach-viet", "dau-hoa", "dau-khac", "moi-thieu", "moi-them", "chi-cu", "chi-moi", "khong-co-o-danh-muc"];
-export function mdOf({ group = "cyl", counts, rows }) {
+// `before`: kết quả compare của cùng nhóm khi CHƯA gộp làm tròn (tỉ số nén): bảng in thêm cột "trước gộp" và danh sách MỌI
+// model có giá trị gộp.
+export function mdOf({ group = "cyl", counts, rows }, before = null) {
   const total = rows.length;
-  const lines = [`${GROUP_DEF[group].vi}, ${total} model động cơ có số ở ít nhất một đường:`, "", "| loại | số model |", "|---|---:|"];
-  for (const k of KINDS) lines.push(`| ${k} | ${counts[k] || 0} |`);
+  const lines = [`${GROUP_DEF[group].vi}, ${total} model động cơ có số ở ít nhất một đường:`, "", before ? "| loại | trước gộp làm tròn | sau gộp |" : "| loại | số model |", before ? "|---|---:|---:|" : "|---|---:|"];
+  for (const k of KINDS) lines.push(before ? `| ${k} | ${before.counts[k] || 0} | ${counts[k] || 0} |` : `| ${k} | ${counts[k] || 0} |`);
+  if (before) {
+    const was = new Map(before.rows.map((r) => [r.key, r]));
+    const merged = rows.filter((r) => r.merged);
+    lines.push("", `Gộp làm tròn (roundCompat / roundGroups, chung với Gợi ý cấu hình): ${merged.length} model có giá trị gộp${merged.length ? ":" : "."}`);
+    for (const r of merged.sort((a, b) => (a.key < b.key ? -1 : 1))) lines.push(`- ${r.model} (${r.suppliers} NCC): bản chuẩn ${JSON.stringify(r.newNums)}, đầu ${was.get(r.key)?.newTop.join(" / ")} → ${r.newTop.join(" / ")}; loại ${was.get(r.key)?.kind} → ${r.kind}`);
+  }
   if (group === "cyl") {
     const lay = (r) => `${r.oldLay.join("/")}→${r.newLay.join("/")}`;
     const layDiff = rows.filter((r) => r.oldLay.join("/") !== r.newLay.join("/"));
@@ -129,8 +145,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (opt("--out")) fs.mkdirSync(opt("--out"), { recursive: true });
   for (const g of groups) {
     const res = compare(g, built.engines, docs);
-    mds.push(mdOf(res));
-    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu\tcu_bo_tri\tmoi_bo_tri", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText, r.oldLay.join("/"), r.newLay.join("/")].join("\t"))].join("\n") + "\n");
+    // Tỉ số nén: in cả số trước gộp làm tròn (buoc-5-q2).
+    const before = g === "compr" ? compare(g, built.engines, docs, { round: false }) : null;
+    const wasKind = new Map((before?.rows || []).map((r) => [r.key, r.kind]));
+    mds.push(mdOf(res, before));
+    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu\tcu_bo_tri\tmoi_bo_tri\tgop_lam_tron\tloai_truoc_gop", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText, r.oldLay.join("/"), r.newLay.join("/"), r.merged || "", wasKind.get(r.key) ?? ""].join("\t"))].join("\n") + "\n");
   }
   const md = mds.join("\n\n");
   console.log(md);

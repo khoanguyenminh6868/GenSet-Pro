@@ -96,6 +96,64 @@ test("chỉ giá trị một nguồn: oneOnly, không nói 'bằng phiếu'", ()
   assert.equal(S.cylOf(cyl([6, 1], [8, 0, { origin: "one-source" }])).oneOnly, false);
 });
 
+// buoc-5-q2 (Khoa 30/11/2026 "gộp như em đề xuất"): tỉ số nén chỉ khác độ làm tròn gộp làm một, ĐÚNG luật của config-bot.
+const comprIds = (...v) => ({ compression: v.map(([value, ids, extra]) => ({ value, suppliers: ids.length, ids, ...extra })) });
+test("comprOf gộp làm tròn: số NCC = hợp id, số hiện = số chính xác nhất, bằng phiếu tính sau gộp", () => {
+  // 1104C-44TAG1: "18,2 / 18,23"; NCC b ghi cả hai cách → đếm một lần.
+  const c = S.comprOf(comprIds([18.2, ["a", "b"]], [18.23, ["b", "c"]], [17, ["d"]]));
+  assert.deepEqual(c.values.map((v) => [v.n, v.suppliers, v.ids]), [[18.23, 3, ["a", "b", "c"]], [17, 1, ["d"]]]);
+  assert.deepEqual(c.values[0].members, [{ n: 18.2, suppliers: 2 }, { n: 18.23, suppliers: 2 }]);
+  assert.deepEqual(c.top, [18.23]);
+  // Trước gộp: hai số bằng phiếu (2 / 2).
+  assert.deepEqual(S.comprOf(comprIds([18.2, ["a", "b"]], [18.23, ["b", "c"]]), { round: false }).top, [18.2, 18.23]);
+  // 13 / 13,1; 17 / 17,1; 13,9 / 14: cùng độ chính xác thì số nhiều NCC hơn, bằng nhau thì số nhỏ hơn (dispExact "min").
+  assert.deepEqual(S.comprOf(comprIds([13, ["a"]], [13.1, ["b"]])).values.map((v) => [v.n, v.suppliers]), [[13.1, 2]]);
+  assert.deepEqual(S.comprOf(comprIds([13.9, ["a"]], [14, ["b", "c"]])).values.map((v) => v.n), [13.9]);
+  assert.deepEqual(S.comprOf(comprIds([17.31, ["a"]], [17.34, ["b", "c"]], [17.3, ["d"]])).values.map((v) => [v.n, v.suppliers]), [[17.34, 4]]);
+  // Không gộp: lệch > 1 % (17 ↔ 17,3), cắt cụt.
+  assert.equal(S.comprOf(comprIds([17, ["a"]], [17.3, ["b"]])).values.length, 2);
+  assert.equal(S.comprOf(comprIds([16.4, ["a"]], [16, ["b"]])).values.length, 2);
+  // Bắc cầu như union-find của config-bot (10.3 / 10.338 / 10.34).
+  assert.deepEqual(S.comprOf(comprIds([10.3, ["a"]], [10.338, ["b"]], [10.34, ["c"]])).values.map((v) => v.n), [10.338]);
+  // Sau gộp còn hai nhóm bằng phiếu → vẫn bằng phiếu.
+  assert.deepEqual(S.comprOf(comprIds([17, ["a"]], [17.1, ["a"]], [16, ["b"]])).top, [16, 17.1]);
+  // Giá trị một nguồn không gộp với số NCC.
+  const o = S.comprOf({ compression: [{ value: 18.2, suppliers: 1, ids: ["a"] }, { value: 18.23, suppliers: 0, origin: "one-source" }] });
+  assert.deepEqual(o.values.map((v) => [v.n, v.oneSource]), [[18.2, false], [18.23, true]]);
+  // Bản chuẩn cũ không có ids: số lớn nhất (không cộng, không biết hợp).
+  assert.equal(S.comprOf(compr([18.2, 2], [18.23, 3])).values[0].suppliers, 3);
+  // groupOf ghi các cách nguồn ghi.
+  assert.deepEqual(S.groupOf("compr", comprIds([18.2, ["a"]], [18.23, ["b", "c"]]), (n) => String(n).replace(".", ",")).values[0].written, [{ label: "18,2 : 1", suppliers: 1 }, { label: "18,23 : 1", suppliers: 2 }]);
+});
+test("một luật làm tròn: config-bot dùng đúng hàm của web/spec-std.js", async () => {
+  const CB = await import("./config-bot.mjs");
+  for (const [x, y] of [[14, 14.1], [13.9, 14], [17, 17.3], [21.9, 21.927], [37.88, 37.8], [4.3, 4], [10.3, 10.338], [16, 16.4]]) {
+    assert.equal(CB.roundCompat(x, y), S.roundCompat(x, y), `${x} ${y}`);
+    assert.equal(CB.sameCompr(x, y), S.roundCompat(x, y), `${x} ${y}`);
+  }
+  assert.equal(CB.dispExact({ group: [8.27, 8.3], raw: { 8.3: 3 } }, "min"), 8.27);
+  assert.equal(CB.dispExact({ group: [8.071, 8.074], raw: {} }, "max"), 8.074);
+});
+test("ids: cùng số nhiều mục → hợp id; thiếu suppliers không thành 'chỉ một nguồn internet'; bố trí chỉ khoá của LAYOUT_VI", () => {
+  const c = S.cylOf({ cylinders: [{ value: 6, suppliers: 2, ids: ["a", "b"] }, { value: 6, suppliers: 2, cond: { x: 1 }, ids: ["b", "c"] }] });
+  assert.deepEqual(c.values.map((v) => [v.n, v.suppliers, v.ids]), [[6, 3, ["a", "b", "c"]]]);
+  const m = S.cylOf({ cylinders: [{ value: 6 }] });
+  assert.equal(m.oneOnly, false);
+  assert.equal(m.values[0].unknown, true);
+  assert.equal(m.values[0].oneSource, false);
+  const l = S.cylOf({ cylinders: [{ value: 6, suppliers: 1 }], cyl_layout: [{ value: "constructor", suppliers: 1 }, { value: "toString", suppliers: 1 }, { value: "V", suppliers: 1 }] });
+  assert.deepEqual(l.layouts.map((x) => x.value), ["V"]);
+});
+test("classify tỉ số nén tính sau gộp: số đầu cũ nằm trong nhóm đứng đầu không là 'số đầu khác'", () => {
+  const f = comprIds([18.2, ["a"]], [18.23, ["b", "c"]]);
+  assert.equal(classify("compr", old("18.2:1", "18.23:1"), f, { round: false }).kind, "dau-khac");
+  const r = classify("compr", old("18.2:1", "18.23:1"), f);
+  assert.equal(r.kind, "khop");
+  assert.equal(r.merged, 1);
+  assert.equal(classify("compr", old("13:1", "13.1:1"), comprIds([13, ["a"]], [13.1, ["b"]]), { round: false }).kind, "dau-hoa");
+  assert.equal(classify("compr", old("13:1", "13.1:1"), comprIds([13, ["a"]], [13.1, ["b"]])).kind, "khop");
+});
+
 test("oldLayout đọc bố trí từ chữ cũ", async () => {
   const { oldLayout } = await import("./spec-std-compare.mjs");
   for (const [t, l] of [["12V", "V"], ["V12", "V"], ["16 cyl / 60°V", "V"], ["6L", "inline"], ["6 L", "inline"], ["6 cylinder in line", "inline"], ["6", null], ["8 L", "inline"], ["L6", "inline"], ["12缸V型", "V"]]) assert.equal(oldLayout(t), l, t);

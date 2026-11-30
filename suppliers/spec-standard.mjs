@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { norm } from "./verify.mjs";
@@ -159,8 +159,12 @@ function fieldFor(part, sp, n) {
 }
 
 // ---------- Gộp ----------
+// `withIds` (doc động cơ / đầu phát / BĐK; Q2 của bước 5, Khoa duyệt 30/11/2026): mỗi giá trị ghi thêm `ids` = id các NCC ghi
+// giá trị đó (sắp xếp; không có NCC thì không có khoá), để bên đọc tính được HỢP NCC khi gộp giá trị (một NCC ghi hai cách chỉ
+// đếm một lần) và bỏ phiếu của NCC bị lọc. `suppliers` (= số id) giữ nguyên cho mã đang đọc. Doc tổ máy là của một NCC nên
+// không ghi (`ids` luôn là chính NCC của doc).
 class Bag {
-  constructor() { this.m = new Map(); }
+  constructor({ withIds = false } = {}) { this.m = new Map(); this.withIds = withIds; }
   add(fid, r, src) {
     const key = stable([fid, typeof r.value === "string" ? joinKey(r.value) : r.value, r.unit, r.cond, [...r.missing].sort()]);
     let e = this.m.get(key);
@@ -184,6 +188,7 @@ class Bag {
         if (e.first?.rawJoined) o.rawJoined = true;
         if (e.first?.src) o.src = e.first.src;
         o.suppliers = e.suppliers.size;
+        if (this.withIds && e.suppliers.size) o.ids = [...e.suppliers].sort(cmp);
         return o;
       }).sort((a, b) => b.suppliers - a.suppliers || cmp(stable(a.value), stable(b.value)) || cmp(stable(a.cond), stable(b.cond)) || cmp(stable(a.missing), stable(b.missing)));
     }
@@ -346,6 +351,22 @@ function addOneSource(fields, picked) {
   return out;
 }
 
+// Cờ "có tờ của hãng ghi" (Q2 của bước 5, Khoa duyệt 30/11/2026): `maker: true` khi một NCC của `ids` là HÃNG của chính
+// phần đó: role engine_maker / alternator_maker / controller_maker đúng phần VÀ hãng của model có trong tên / thương hiệu / id
+// của NCC (cùng luật `isEngineMakerOf` của config-bot, luật A; dấu "-" trong tên hãng coi như dấu cách: "Leroy-Somer" ↔
+// leroy-somer-fuzhou). NCC tổ máy / lắp ráp (kể cả bảng "Datasheet: …" họ lưu), hãng ghi model hãng khác, model chưa rõ
+// hãng: không tính. Không có cờ = không có tờ của hãng (khoá chỉ ghi khi đúng, bớt dung lượng).
+const MAKER_ROLE = { engine: "engine_maker", alternator: "alternator_maker", controller: "controller_maker" };
+export function isPartMaker(part, e, s) {
+  if (!s || s.role !== MAKER_ROLE[part]) return false;
+  return isEngineMakerOf({ make: String(e?.make || "").replace(/[-_]+/g, " ") }, { ...s, role: "engine_maker" });
+}
+export function markMaker(fields, part, e, byId) {
+  const memo = new Map(), isMaker = (id) => (memo.has(id) ? memo.get(id) : memo.set(id, isPartMaker(part, e, byId.get(id))).get(id));
+  for (const items of Object.values(fields)) for (const it of items) if (it.ids?.some(isMaker)) it.maker = true;
+  return fields;
+}
+
 // standardOf(suppliers): every doc, sorted by id. engine / alternator / controller: one doc per model. genset: one doc per
 // supplier (its models inside), so a supplier's change never rewrites another supplier's genset rows.
 // opts.oneSource: the bản ghi of one-source.json (default: read the file); opts.oneSourceReport: an object filled with
@@ -372,13 +393,14 @@ export function standardOf(suppliers, opts = {}) {
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
-      const bag = new Bag();
+      const bag = new Bag({ withIds: true });
       brandFields(bag, e);
       for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key));
       let fields = bag.fields();
       if (part === "engine") moveEnginePower(fields);
       if (part === "controller" && ctl.byModel.has(e.key)) fields = ctlFeatureFields(fields, ctl.byModel.get(e.key));
+      markMaker(fields, part, e, byId);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));
       const doc = { id: `${part}:${e.key}`, part, key: e.key, model: e.model, make: e.make || null, suppliers: [...e.suppliers].sort(), fields };
       doc.hash = hashOf(doc);
