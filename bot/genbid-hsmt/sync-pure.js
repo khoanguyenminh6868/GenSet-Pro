@@ -1126,7 +1126,67 @@ function scheduleAfterOk(s, slot) {
   return rest;
 }
 
+// ---------- Phân tích: result.json bọc theo dạng tài liệu web (IB2600601829, 30/11/2026) ----------
+// Đầu analysis-prompt.md tả tài liệu web {"status","result":<ANALYSIS_SHAPE>,"notes","analyzedAt","by"}; có lượt agent ghi
+// result.json theo dạng đó thay vì chính ANALYSIS_SHAPE. Bot bọc thêm một lớp nên web không thấy keyInfo / generatorSets:
+// công suất "Chưa rõ", Gợi ý cấu hình tự động bị bỏ ("không nêu công suất"). Gỡ các lớp bọc (tối đa 3); lớp bọc chỉ có
+// khoá của tài liệu web (cả highlights / generatorSets mà bot tự thêm). Không còn trường nào của ANALYSIS_SHAPE → error.
+// -> { result, notes (notes của lớp bọc), wrapped (số lớp đã gỡ), error ("" = dùng được) }.
+const ANALYSIS_FIELDS = ["summary", "keyInfo", "generatorSets", "technicalSpecs", "contractTerms", "qualificationRequirements", "highlights", "requiredDocuments", "restrictiveClauses", "questionsForClarification"];
+const ANALYSIS_WRAP_KEYS = new Set(["status", "result", "notes", "analyzedAt", "by", "highlights", "generatorSets", "basis", "error"]);
+const isPlainObj = (o) => !!o && typeof o === "object" && !Array.isArray(o);
+function unwrapAnalysis(raw) {
+  let result = raw, wrapped = 0;
+  const notes = [];
+  while (wrapped < 3 && isPlainObj(result) && !isPlainObj(result.keyInfo) && isPlainObj(result.result) && Object.keys(result).every((k) => ANALYSIS_WRAP_KEYS.has(k))) {
+    if (Array.isArray(result.notes)) notes.push(...result.notes.filter((x) => typeof x === "string" && x.trim()));
+    result = result.result;
+    wrapped++;
+  }
+  const error = !isPlainObj(result) ? "result.json không phải một đối tượng phân tích"
+    : !ANALYSIS_FIELDS.some((k) => k !== "generatorSets" && k !== "highlights" && result[k] != null) ? "result.json không có trường nào của bản phân tích (keyInfo, summary, technicalSpecs...)"
+    : "";
+  return { result, notes, wrapped, error };
+}
+
+// ---------- Lưới an toàn của chuỗi tự động sau Sync (Khoa 01/12/2026, IB2600601829) ----------
+// Gói máy phát MỚI (đăng ≤ `days` ngày, chưa đóng, đã có tệp HSMT trên web) mà chuỗi Phân tích → Gợi ý cấu hình bị đứt:
+// - chưa từng có yêu cầu Phân tích (lượt Sync chết trước autoRequests, máy tắt giữa chừng...) → gửi Phân tích;
+// - yêu cầu Phân tích đã trả lời mà không có bản phân tích (lỗi, hết hạn mức...), trả lời cách đây ≥ errorWaitMs → gửi lại;
+// - có bản phân tích nhưng agent ghi bọc theo dạng tài liệu web (unwrapAnalysis) nên Gợi ý cấu hình tự động bị bỏ, và chưa
+//   có yêu cầu Gợi ý cấu hình nào → gửi Gợi ý cấu hình (không chạy lại Phân tích).
+// Mỗi gói tối đa maxTries lần trên một máy (tries: { TBMT: số lần }), để gói lỗi mãi không tốn lượt agent mỗi lần Sync.
+// tenders: feed/current; docs: { analysis, analysisreq, hsmt, configreq } (TBMT → data); skip: TBMT vừa gửi ở lượt này.
+// -> [{ key, tender, action: "analysis" | "config", why }]
+function missedAuto(tenders, docs, { nowMs, isAuto, skip = new Set(), tries = {}, days = 7, maxTries = 2, errorWaitMs = 3 * 3600e3 }) {
+  const out = [];
+  const at = (s) => { const v = Date.parse(s || ""); return Number.isFinite(v) ? v : NaN; };
+  for (const t of tenders || []) {
+    const key = t?.notifyNo;
+    if (!key || !/^IB/.test(key) || skip.has(key) || !isAuto(t.bidName)) continue;
+    const pub = at(t.publicDate);
+    if (!(nowMs - pub <= days * 864e5)) continue;
+    if (Number.isFinite(at(t.bidCloseDate)) && at(t.bidCloseDate) <= nowMs) continue;
+    if (t.status === "cancelled") continue;
+    if (!docs.hsmt?.[key]?.files?.length) continue;
+    if ((tries[key] || 0) >= maxTries) continue;
+    const req = docs.analysisreq?.[key];
+    if (req?.requestedAt && !((req.doneAt || "") >= req.requestedAt)) continue; // đang chờ
+    const a = docs.analysis?.[key];
+    if (!(a?.status === "done" && a.result)) {
+      if (!req) out.push({ key, tender: t, action: "analysis", why: "chưa có yêu cầu Phân tích" });
+      else if (req.doneAt && nowMs - at(req.doneAt) >= errorWaitMs) out.push({ key, tender: t, action: "analysis", why: req.error ? `Phân tích lỗi: ${String(req.error).slice(0, 120)}` : "Phân tích không có kết quả" });
+      continue;
+    }
+    const u = unwrapAnalysis(a.result);
+    if (u.wrapped && !u.error && !docs.configreq?.[key] && autoConfigSkip(t.bidName, u.result) === "")
+      out.push({ key, tender: t, action: "config", why: "bản phân tích bọc lớp nên Gợi ý cấu hình tự động bị bỏ" });
+  }
+  return out;
+}
+
 module.exports = {
+  ANALYSIS_FIELDS, unwrapAnalysis, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
   NORM_BANDS, normPower, noiseLimits, fuelLimits, normHighlights, withNormHighlights,
   feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, FIELDS, FIELD_DEFAULT, fieldsOf, searchTermsOf, mergeFound, API_PRICE, usageUsd, spendMeter,

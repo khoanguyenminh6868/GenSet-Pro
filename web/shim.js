@@ -83,7 +83,7 @@
     hsmttext: "nội dung HSMT", syncreq: "yêu cầu đồng bộ muasamcong", translationreq: "yêu cầu tạo YCKT tiếng Anh", translation: "YCKT tiếng Anh",
     comparereq: "yêu cầu đối chiếu HSDT", compare: "kết quả đối chiếu HSDT", hsdtreq: "yêu cầu tạo HSDT tham khảo", hsdt: "HSDT tham khảo",
     tlktreq: "yêu cầu đối chiếu TLKT", tlkt: "kết quả đối chiếu TLKT", quote: "báo giá nhà cung cấp", bcdg: "báo cáo đánh giá E-HSDT",
-    bidders: "nhà thầu tham dự", portalids: "mã gói trên cổng", supdeleted: "nhà cung cấp đã xoá", supfav: "nhà cung cấp yêu thích", supalias: "tên gọi nhà cung cấp", supexcl: "nhà cung cấp bị loại trừ", rowok: "dòng nghi sai của nhà cung cấp", rowflags: "cờ dòng nghi sai", synclog: "Sync theo lịch", bidpricereq: "yêu cầu gợi ý giá đấu", bidprice: "gợi ý giá đấu",
+    bidders: "nhà thầu tham dự", portalids: "mã gói trên cổng", supdeleted: "nhà cung cấp đã xoá", supfav: "nhà cung cấp yêu thích", supalias: "tên gọi nhà cung cấp", supexcl: "nhà cung cấp bị loại trừ", botrun: "tóm tắt lượt bot",rowok: "dòng nghi sai của nhà cung cấp", rowflags: "cờ dòng nghi sai", synclog: "Sync theo lịch", bidpricereq: "yêu cầu gợi ý giá đấu", bidprice: "gợi ý giá đấu",
   };
   const LOG_OP = { insert: "Tạo", update: "Cập nhật", delete: "Xoá" };
   const LOG_STAGE = { new: "Mới", reviewing: "Đang xem", preparing: "Chuẩn bị HSDT", submitted: "Đã nộp", won: "Trúng thầu", lost: "Không trúng", dropped: "Bỏ qua" };
@@ -146,7 +146,7 @@
         <select id="lgWho" aria-label="Người thực hiện"><option value="">Tất cả người dùng</option></select>
         <select id="lgKind" aria-label="Loại hoạt động">
           <option value="">Mọi hoạt động</option><option value="data">Thay đổi dữ liệu</option><option value="login">Đăng nhập</option>
-          <option value="upload">Tải tệp lên</option><option value="ai">Gọi AI</option></select>
+          <option value="upload">Tải tệp lên</option><option value="ai">Gọi AI</option><option value="botrun">Lượt bot (tóm tắt)</option></select>
         <label>Ngày <input type="date" id="lgDay"></label>
         <label><input type="checkbox" id="lgNoBot" checked> Ẩn log của Máy chủ HSMT (tự động)</label>
       </div>
@@ -172,8 +172,36 @@
 
     const PAGE = 20;
     let rows = [], more = false, seq = 0;
+    // Lượt bot (Khoa 01/12/2026): mỗi máy / sandbox ghi botrun/<máy> = 30 lượt gần nhất (GenBid-Bot.ps1 Send-RunLog),
+    // để biết lượt nào chạy, ra sao mà không phải vào máy / sandbox đọc log.
+    const LANE = { browser: "Trình duyệt (Sync, tải tệp)", ai: "AI (Phân tích, đối chiếu, dịch)", config: "Gợi ý cấu hình / giá" };
+    async function loadRuns(my) {
+      $("#lgInfo").textContent = "Đang tải...";
+      $("#lgMore").hidden = true;
+      const { data, error } = await sb.from("docs").select("id,data").eq("coll", "botrun").order("id");
+      if (my !== seq) return;
+      if (error) { $("#lgInfo").textContent = "Lỗi: " + error.message; return; }
+      const runs = [];
+      for (const d of data || []) for (const r of [].concat(d.data?.runs || [])) runs.push({ ...r, host: d.data?.host || d.id });
+      runs.sort((a, b) => String(b.at || "").localeCompare(String(a.at || "")));
+      const day = $("#lgDay").value;
+      const shown = day ? runs.filter((r) => { const from = new Date(`${day}T00:00:00+07:00`); const at = new Date(r.at); return at >= from && at < new Date(+from + 864e5); }) : runs;
+      let lastDay = "", html = "";
+      for (const r of shown) {
+        const at = new Date(r.at), dd = logDate.format(at);
+        if (dd !== lastDay) { html += `<div class="day">${esc(dd)}</div>`; lastDay = dd; }
+        const title = `${LANE[r.lane] || r.lane || "Lượt"}${r.code ? ` · mã thoát ${r.code}` : ""}`;
+        const sub = [r.summary, r.sigs ? `Yêu cầu: ${r.sigs}` : ""].filter(Boolean).join(" · ");
+        html += `<div class="r"><div class="t" title="${esc(at.toISOString())}">${esc(logTime.format(at))}</div>
+          <div class="a">${esc(r.host === "sandbox" ? "Bot dự phòng (Vercel Sandbox)" : r.host)}<small>bot</small></div>
+          <div class="w"><b>${esc(title)}</b>${sub ? `<div>${esc(sub)}</div>` : ""}</div></div>`;
+      }
+      $("#lgList").innerHTML = html || '<p class="muted" style="padding:16px 0">Chưa có lượt bot nào được ghi.</p>';
+      $("#lgInfo").textContent = `Hiển thị ${shown.length} lượt bot gần nhất (mỗi máy 30 lượt) · giờ Việt Nam (GMT+7)`;
+    }
     async function load(next) {
       const my = ++seq;
+      if ($("#lgKind").value === "botrun") return loadRuns(my);
       let q = sb.from("activity_log").select("*").order("at", { ascending: false }).order("id", { ascending: false });
       const who = $("#lgWho").value, kind = $("#lgKind").value, day = $("#lgDay").value;
       if (who) q = q.eq("actor", who);
