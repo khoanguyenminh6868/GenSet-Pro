@@ -20,6 +20,14 @@ export function oldCylNum(text) {
   return n >= 1 && n <= 40 ? n : null;
 }
 
+// Bố trí xi lanh đọc từ CHỮ cũ (chỉ để in cạnh số, không xếp loại): "12V" / "V12" / "V-type" → V, "6L" / "in-line" → inline.
+export function oldLayout(text) {
+  const t = String(text ?? "").normalize("NFKC");
+  if (/\bv\s*-?\s*\d|[\d°]\s*-?\s*v\b|v[\s-]*type|v型|chữ\s*v|vee/i.test(t)) return "V";
+  if (/\bl\s*-?\s*\d|\d\s*-?\s*l\b|in[\s-]*line|\bline\b|直列|thẳng/i.test(t)) return "inline";
+  return null;
+}
+
 // Một model: { old: { texts, nums, top }, new: { nums, top, layouts } } → loại khớp.
 //   khop          cùng tập số, cùng số đứng đầu
 //   gop-cach-viet cùng tập số và số đầu, đường cũ có nhiều cách viết hơn ("6" + "6L" là một giá trị ở bản chuẩn)
@@ -36,7 +44,8 @@ export function classifyCyl(oldG, fields) {
   const c = STD.cylOf(fields);
   const newNums = c ? [...new Set(c.values.map((v) => v.n))].sort((a, b) => a - b) : [];
   const newTop = c ? c.top : [];
-  const row = { texts, oldNums, oldTop, newNums, newTop, newText: STD.cylText(c) };
+  const oldLay = [...new Set(texts.map(oldLayout).filter(Boolean))].sort();
+  const row = { texts, oldNums, oldTop, newNums, newTop, newText: STD.cylText(c), oldLay, newLay: c ? c.layouts.map((l) => l.value).sort() : [] };
   if (!texts.length && !c) return null;
   if (!c) return { ...row, kind: "chi-cu" };
   if (!texts.length) return { ...row, kind: "chi-moi" };
@@ -69,6 +78,9 @@ export function mdOf({ counts, rows }) {
   const total = rows.length;
   const lines = [`Số xi lanh, ${total} model động cơ có số ở ít nhất một đường:`, "", "| loại | số model |", "|---|---:|"];
   for (const k of KINDS) lines.push(`| ${k} | ${counts[k] || 0} |`);
+  const lay = (r) => `${r.oldLay.join("/")}→${r.newLay.join("/")}`;
+  const layDiff = rows.filter((r) => r.oldLay.join("/") !== r.newLay.join("/"));
+  lines.push("", `Bố trí xi lanh (in riêng, không nối vào số): cũ ↔ mới khác ở ${layDiff.length} model${layDiff.length ? `: ${Object.entries(layDiff.reduce((m, r) => ((m[lay(r)] = (m[lay(r)] || 0) + 1), m), {})).map(([k, n]) => `${k || "(trống)"} ${n}`).join(", ")}` : ""}.`);
   for (const k of ["dau-hoa", "dau-khac", "moi-thieu", "moi-them", "chi-cu", "chi-moi"]) {
     const list = rows.filter((r) => r.kind === k);
     if (!list.length) continue;
@@ -93,5 +105,5 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const md = mdOf(res);
   console.log(md);
   if (opt("--md")) fs.writeFileSync(opt("--md"), `${md}\n`);
-  if (opt("--out")) fs.writeFileSync(opt("--out"), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText].join("\t"))].join("\n") + "\n");
+  if (opt("--out")) fs.writeFileSync(opt("--out"), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu\tcu_bo_tri\tmoi_bo_tri", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText, r.oldLay.join("/"), r.newLay.join("/")].join("\t"))].join("\n") + "\n");
 }

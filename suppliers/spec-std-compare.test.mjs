@@ -14,13 +14,15 @@ test("cylOf: gộp mục cùng số (lấy số NCC lớn nhất), bỏ số ngo
   assert.deepEqual(c.values[1].missing, ["layout"]);
   assert.deepEqual(c.top, [6]);
   assert.deepEqual(c.layouts, [{ value: "V", vi: "chữ V", suppliers: 2, oneSource: false }]);
-  assert.equal(S.cylText(c), "6 chữ V");
+  assert.equal(S.cylText(c), "6", "không nối bố trí vào số");
+  assert.equal(S.layoutText(c), "chữ V");
 });
 
 test("cylOf: bằng phiếu giữ cả các số; không có số thì null; chỉ một nguồn thì số đó đứng đầu", () => {
   const c = S.cylOf({ ...cyl([12, 1], [18, 1]), cyl_layout: [{ value: "V", suppliers: 1 }, { value: "inline", suppliers: 1 }] });
   assert.deepEqual(c.top, [12, 18]);
-  assert.equal(S.cylText(c), "12 / 18", "hai bố trí thì không ghi bố trí");
+  assert.equal(S.cylText(c), "12 / 18");
+  assert.equal(S.layoutText(c), "chữ V / thẳng hàng");
   assert.equal(S.cylOf({}), null);
   assert.equal(S.cylOf(cyl(["6", 3])), null, "chuỗi không phải số của bản chuẩn");
   assert.deepEqual(S.cylOf(cyl([6, 0, { origin: "one-source" }])).top, [6]);
@@ -48,4 +50,31 @@ test("compareCyl: đếm mọi model, kể cả model bản chuẩn có mà danh
   const r = compareCyl(entries, docs);
   assert.deepEqual(r.counts, { khop: 1, "khong-co-o-danh-muc": 1 });
   assert.equal(r.rows.length, 1);
+});
+
+// Soát điều phối 30/11/2026: bố trí là trường riêng, không cho biết đi cùng số nào (ca thật trong TSV so khớp).
+test("bố trí không bao giờ nối vào số xi lanh (QSK38-G4, CA6DF2D-16D, QXK60-G3, 12 ; 16 V)", () => {
+  const ca = [
+    [cyl([6, 2], [12, 2]), [{ value: "V", suppliers: 1 }], "6 / 12", "chữ V"],
+    [cyl([4, 5], [6, 5]), [{ value: "inline", suppliers: 5 }], "4 / 6", "thẳng hàng"],
+    [cyl([12, 1], [16, 1]), [{ value: "V", suppliers: 1 }], "12 / 16", "chữ V"],
+    [cyl([12, 3], [16, 1]), [{ value: "V", suppliers: 1 }], "12", "chữ V"],
+  ];
+  for (const [f, lay, num, l] of ca) {
+    const c = S.cylOf({ ...f, cyl_layout: lay });
+    assert.equal(S.cylText(c), num);
+    assert.equal(S.layoutText(c), l);
+  }
+});
+
+test("chỉ giá trị một nguồn: oneOnly, không nói 'bằng phiếu'", () => {
+  const c = S.cylOf(cyl([6, 0, { origin: "one-source" }], [8, 0, { origin: "one-source" }]));
+  assert.equal(c.oneOnly, true);
+  assert.deepEqual(c.top, [6, 8]);
+  assert.equal(S.cylOf(cyl([6, 1], [8, 0, { origin: "one-source" }])).oneOnly, false);
+});
+
+test("oldLayout đọc bố trí từ chữ cũ", async () => {
+  const { oldLayout } = await import("./spec-std-compare.mjs");
+  for (const [t, l] of [["12V", "V"], ["V12", "V"], ["16 cyl / 60°V", "V"], ["6L", "inline"], ["6 L", "inline"], ["6 cylinder in line", "inline"], ["6", null], ["8 L", "inline"], ["L6", "inline"], ["12缸V型", "V"]]) assert.equal(oldLayout(t), l, t);
 });

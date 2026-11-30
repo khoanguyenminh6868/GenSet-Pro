@@ -37,17 +37,17 @@
     // Số đứng đầu: mọi số có nhiều nhà cung cấp nhất. Bằng phiếu thì giữ CẢ (bản chuẩn xếp bằng phiếu theo giá trị, không
     // phải theo độ tin: 18V2000G26F có 12 và 18 mỗi số một NCC, chọn một là đoán). Không có số NCC nào (chỉ một nguồn) thì
     // số đầu là số một nguồn.
+    // `oneOnly`: mọi giá trị là giá trị một nguồn (không NCC nào ghi): "bằng phiếu" không có nghĩa.
     const best = Math.max(...values.map((v) => v.suppliers));
     const top = values.filter((v) => v.suppliers === best).map((v) => v.n);
-    return { values, layouts, top };
+    return { values, layouts, top, oneOnly: best === 0 };
   }
-  // Chữ ngắn cho ô danh sách: "6" / "12 chữ V" / "12 / 18" (bằng phiếu). Bố trí chỉ ghi khi bản chuẩn có đúng một bố trí.
-  function cylText(c) {
-    if (!c) return "";
-    const top = c.top.join(" / ");
-    return c.layouts.length === 1 ? `${top} ${c.layouts[0].vi}` : top;
-  }
+  // Chữ ngắn cho ô danh sách: "6" / "12 / 18" (bằng phiếu). KHÔNG nối bố trí vào số (soát điều phối 30/11/2026): bản chuẩn
+  // ghi bố trí ở trường riêng `cyl_layout`, không cho biết bố trí đi cùng SỐ nào ("6 ; 12V ; 12" của QSK38-G4 có 6 và 12 bằng
+  // phiếu, chữ V chỉ của 12): nối là ghép hai điều nguồn không ghi cùng nhau. Bố trí hiện thành mục riêng (`layoutText`).
+  const cylText = (c) => (c ? c.top.join(" / ") : "");
+  const layoutText = (c) => (c && c.layouts.length ? c.layouts.map((l) => l.vi).join(" / ") : "");
 
-  const api = { GROUPS, LAYOUT_VI, cylOf, cylText };
+  const api = { GROUPS, LAYOUT_VI, cylOf, cylText, layoutText };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

@@ -17,14 +17,14 @@ const reads = () => db.calls.filter((c) => c.path === "/rest/v1/spec_std");
 test("Chỉ GET; part / fields / has / ids sai thì 400; thiếu token thì 401 và không đọc", async () => {
   assert.equal((await call(await fresh("specstd.js"), mkReq({ method: "POST", query: { part: "engine", fields: "cylinders" } }))).statusCode, 405);
   for (const query of [{ part: "x", fields: "cylinders" }, { part: "engine" }, { part: "engine", fields: "Cylinders" }, { part: "engine", fields: "a,a" },
-    { part: "engine", fields: "a->b" }, { part: "engine", fields: "cylinders", has: "bore_stroke" }, { part: "engine", fields: "cylinders", ids: "alternator:X" },
+    { part: "engine", fields: "a->b" }, { part: "engine", fields: "cylinders", has: "bore_stroke" }, { part: "engine", fields: "cylinders", ids: "engine:X" }, { part: "engine", fields: "cylinders", from: "100001" },
     { part: "engine", fields: Array.from({ length: 13 }, (_, i) => `f${i}`).join(",") }]) assert.equal((await get(query)).statusCode, 400, JSON.stringify(query));
   assert.equal((await get({ part: "engine", fields: "cylinders" }, null)).statusCode, 401);
   assert.equal(reads().length, 0);
 });
 
 test("Truy vấn: chỉ các trường xin, bỏ doc gone, lọc has phía máy chủ, theo id, trang 1000; token của thành viên + khoá anon", async () => {
-  rows = [{ id: "engine:6BT59G2", hash: "h1", model: "6BT5.9-G2", make: "Cummins", f_cylinders: [{ value: 6, suppliers: 33 }], f_cyl_layout: null }];
+  rows = [{ id: "engine:6BT59G2", hash: "h1", model: "6BT5.9-G2", make: "Cummins", f_cylinders: [{ value: 6, suppliers: 33, raw: "6", src: { n: 1 } }], f_cyl_layout: null }];
   const r = await get({ part: "engine", fields: "cylinders,cyl_layout", has: "cylinders", from: "1000" });
   assert.equal(r.statusCode, 200);
   assert.deepEqual(r.jsonBody, [{ id: "engine:6BT59G2", key: "6BT59G2", hash: "h1", model: "6BT5.9-G2", make: "Cummins", fields: { cylinders: [{ value: 6, suppliers: 33 }] } }]);
@@ -35,15 +35,19 @@ test("Truy vấn: chỉ các trường xin, bỏ doc gone, lọc has phía máy 
   assert.equal(p.get("hash"), "neq.gone");
   assert.equal(p.get("order"), "id");
   assert.equal(p.get("data->fields->cylinders"), "not.is.null");
+  assert.equal(p.get("id"), null, "không lọc theo id");
   assert.equal(c.headers.Range, "1000-1999");
   assert.equal(c.headers.Authorization, "Bearer member-token");
   assert.equal(c.headers.apikey, ANON);
   assert.equal(r.headers["cache-control"], "no-store");
 });
 
-test("ids: danh sách có ngoặc kép; khoá có '/' (20M33G2250/5) vẫn nhận", async () => {
-  await get({ part: "engine", fields: "cylinders", ids: "engine:20M33G2250/5,engine:QSK38G4" });
-  assert.equal(new URLSearchParams(reads()[0].search).get("id"), 'in.("engine:20M33G2250/5","engine:QSK38G4")');
+test("Mục chỉ giữ value / unit / cond / missing / suppliers / origin; full=1 trả nguyên (raw, src)", async () => {
+  const item = { value: 17.3, unit: null, cond: { load: 100 }, missing: ["x"], suppliers: 3, origin: "one-source", raw: "17.3:1", src: { supplierId: "a", n: 1 } };
+  rows = [{ id: "engine:A", hash: "h", f_compression: [item] }];
+  const slim = (await get({ part: "engine", fields: "compression" })).jsonBody[0].fields.compression[0];
+  assert.deepEqual(slim, { value: 17.3, unit: null, cond: { load: 100 }, missing: ["x"], suppliers: 3, origin: "one-source" });
+  assert.deepEqual((await get({ part: "engine", fields: "compression", full: "1" })).jsonBody[0].fields.compression[0], item);
 });
 
 test("Supabase 401 → 401; lỗi khác hay thân không phải mảng → 502", async () => {

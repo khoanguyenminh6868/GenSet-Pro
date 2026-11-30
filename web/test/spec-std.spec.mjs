@@ -19,7 +19,10 @@ test.describe("có bản chuẩn", () => {
     test.setTimeout(120000);
     await page.goto("/#dong-co");
     await ready(page);
-    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4 / 6 thẳng hàng (+1)");
+    // Bố trí là mục riêng, không nối vào số (bản chuẩn không nói thẳng hàng đi cùng 4 hay 6).
+    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4 / 6 (+1)");
+    await expect(cell(page, "4BT39G2")).toContainText("Bố trí xi lanh: thẳng hàng");
+    await expect(cell(page, "4BT39G2")).not.toContainText("6 thẳng hàng");
     await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
     expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }]);
     await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
@@ -30,7 +33,7 @@ test.describe("có bản chuẩn", () => {
     await expect(dd.locator("div").nth(1)).toHaveText("6 (2 nhà cung cấp)");
     await expect(dd.locator("div").nth(2)).toHaveText("8 (một nguồn internet, chưa nhà cung cấp nào ghi)");
     await expect(dd).toContainText("4 và 6 cùng số nhà cung cấp nhiều nhất");
-    await expect(dd).toContainText("Bố trí: thẳng hàng (3 nhà cung cấp)");
+    await expect(dd).toContainText("Bố trí xi lanh (trường riêng, nguồn không nói đi cùng số nào): thẳng hàng (3 nhà cung cấp)");
     await expect(dd).not.toContainText("cột \"");
   });
 });
@@ -55,5 +58,21 @@ test.describe("tắt bằng localStorage genbid:specstd = 0", () => {
     await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
     await expect(cell(page, "4BT39G2")).not.toContainText("4 / 6");
     expect(await calls(page)).toEqual([]);
+  });
+});
+
+// Soát điều phối 30/11/2026: bản chuẩn trên Supabase có thể cũ hơn danh mục NCC; model không có giá trị trong bản chuẩn thì
+// GIỮ chữ cũ của model đó (không xoá lặng lẽ) cho tới khi có dấu phiên bản (thiết kế Q1).
+test.describe("bản chuẩn thiếu model", () => {
+  test.use({ patch: { specstd: { engine: [STD.engine[1]] } } });
+  test("model không có trong bản chuẩn giữ đường cũ, model có thì theo bản chuẩn", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dong-co");
+    await ready(page);
+    await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
+    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
+    await expect(cell(page, "4BT39G2")).not.toContainText("Bố trí xi lanh");
+    // 1104C-44TAG2 thêm nhờ bản chuẩn, các model còn lại giữ chữ cũ: số đếm của ô chọn = số model cũ + 1.
+    await expect(page.locator("#catSpec option", { hasText: "Có số xi lanh" })).toHaveText("Có số xi lanh (7)");
   });
 });
