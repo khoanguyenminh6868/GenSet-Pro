@@ -1,5 +1,5 @@
 - 30/11/2026 22:30 UTC: XONG đo còn lại bước 3 + 4 trên main `c670a4ab` (chỉ đọc, không sửa mã, không PR).
 - Còn: 3.007 bảng 0 bản ghi (1.456 cần xử lý), 46 thiếu dòng, 658 thiếu ô; 2.522 nhãn chưa nhận (45.948 ô), nhãn an toàn ~2.800 ô.
-- Báo cáo: `nghiem-thu/buoc-3-4-con-lai.md` + `.tsv` (bảng) + `-nhan.tsv` (nhãn); script ở `dau-vao/buoc-3-4-dt/` (trên máy).
+- Báo cáo: `nghiem-thu/buoc-3-4-con-lai.md` + `.tsv` (bảng) + `-nhan.tsv` (nhãn); script ở `dau-vao/buoc-3-4-dt/`.
 - Chờ Khoa 4 câu (đề xuất trong báo cáo): model từ tên trang; green-power biến thể kế thừa; loại máy từ tiêu đề cột; ô "Fuel | Diesel".
 - Chưa đo top 30; số ô là cận trên. Bị chặn: không.

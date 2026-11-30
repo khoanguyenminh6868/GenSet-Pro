@@ -12,8 +12,8 @@
 | 6 | C3 bảng ngang ra model, cột thông số không đọc (perkins, baudouin kWm) | 6.638 | 111 / 32 / – | b | có thể |
 | 7 | P1 green-power dòng biến thể không ghi động cơ | 4.494 | 21 / 1 / 367 | c (câu 2) | có |
 | 8 | B1 bảng phụ của tờ đã đọc (model ở bảng khác cùng nguồn) | 4.257 | 158 / 22 / 2 | d (rủi ro gán nhầm) | – |
-| 9 | R3 + R1 + P2 + P4 tiêu đề lệch / ô viết lạ / đọc một phần | 9.233 | 95 / – / ~800 | b | có |
-| 10 | Nhãn sửa được: khối lượng 725, nước làm mát 712, tiêu hao 100% 689, độ ồn 646, ổn định áp (depco "Volrage") 645, dòng điện / dung tích / bồn / IP / khác 749 | 4.166 | 1–11 NCC mỗi nhãn | a (2.832) + b (1.334) | cần đo top 30 |
+| 9 | R3 + R1 + P2 + P4 tiêu đề lệch / ô viết lạ / đọc một phần | 9.233 | 94 / – / ~800 | b | có |
+| 10 | Nhãn sửa được: khối lượng 725, nước làm mát 712, tiêu hao 100% 689, độ ồn 646, ổn định áp (depco "Volrage") 645, dòng điện / dung tích / bồn / IP / khác 751 | 4.168 | 1–11 NCC mỗi nhãn | a (2.834) + b (1.334) | cần đo top 30 |
 
 ## Đề xuất PR theo thứ tự (các PR đụng `web/catalog.js` làm tuần tự)
 1. Nhãn a + ngoại lệ depco (nhóm 10): `SPECS`, `COLUMN_SPECS`. 2. Bản chuẩn giữ số đã rút (nhóm 4, sau câu 1): `spec-standard.mjs`.
@@ -31,7 +31,7 @@
 # Chi tiết
 
 ## 0. Cách đo
-- Script (ngoài git): `dieu-phoi/dau-vao/buoc-3-4-dt/do.mjs` (`node do.mjs <repo> <TSV 24/11> <thư mục ra>`, ~8 phút), `xep.mjs <thư mục ra>` (xếp nhóm nhãn), `soi.mjs` (soi tay).
+- Script tạm (không vào nhánh mã; theo sổ lên nhánh `dieu-phoi`): `dau-vao/buoc-3-4-dt/do.mjs` (`node do.mjs <repo> <TSV 24/11> <thư mục ra>`, ~8 phút), `xep.mjs <thư mục ra>` (xếp nhóm nhãn), `soi.mjs` (soi tay).
 - Mỗi bảng: `CAT.fromSupplier` + `gensetsOf` (bản ghi, ghi chú), `standardOf(…, { audit })` (giá trị thật sự vào bản chuẩn). "Dòng máy" = dòng có ô `CAT.isCode` và ≥ 2 ô số trơn. "Thiếu dòng" = ≥ 3 dòng máy và ≥ 20 % không ra bản ghi; "thiếu ô" = ≥ 10 ô số mà < 20 % vào chuẩn (cùng định nghĩa 24/11, viết lại nên lệch nhỏ).
 - Họ bố cục lấy từ `buoc-3-bo-cuc-chua-doc.tsv` (24/11), ghép theo NCC + n + vị trí / tên bảng; **không soát lại bằng mắt**. 71 bảng mới (chưa đọc) chưa gán họ: koten-power 41, camda-generator 13, perkins 7, pauway-tianjin 4, khác 6.
 - Nhãn: gộp NFKC + chữ thường + bỏ dấu ":" cuối. Bảng dòng máy lấy nhãn ở dòng tiêu đề đúng số ô; bảng nhãn lấy ô đầu (và cặp thứ hai của dòng 4 ô). Chỉ `specTables`, không quét tệp `sources/`.
