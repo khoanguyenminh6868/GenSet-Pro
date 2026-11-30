@@ -23,7 +23,9 @@
     [/\bchangchai\b|常柴/i, "Changchai"], [/\bkofo\b|科孚/i, "Kofo"], [/\bscania\b|斯堪尼亚/i, "Scania"],
     [/\bjohn deere\b|\bdeere\b|约翰迪尔/i, "John Deere"], [/\bdaewoo\b|大宇/i, "Daewoo"], [/\bgoogol\b/i, "Googol"], [/\bkoop\b/i, "Koop"],
     [/\bwudong\b|无动/i, "Wudong"], [/\btongchai\b|通柴/i, "Tongchai"], [/\bxichai\b/i, "Xichai"],
-    [/\bmwm\b/i, "MWM"], [/\bkohler\b|科勒/i, "Kohler"], [/\blister\b/i, "Lister Petter"], [/\bhonda\b|本田/i, "Honda"],
+    // "Rehlko" is Kohler Energy's new name: an explicit make alias Rehlko → Kohler (Khoa 30/11/2026); the source text keeps "Rehlko" (rows, raw).
+    // No other make is merged by inference.
+    [/\bmwm\b/i, "MWM"], [/\bkohler\b|\brehlko\b|科勒/i, "Kohler"], [/\blister\b/i, "Lister Petter"], [/\bhonda\b|本田/i, "Honda"],
     [/\bcaterpillar\b|卡特彼勒/i, "Caterpillar"], [/\bfpt\b|\biveco\b|依维柯/i, "FPT"], [/\bMAN\b|曼恩/, "MAN"], [/\bdetroit\b/i, "Detroit Diesel"],
   ];
   const ALT_BRANDS = [
@@ -1870,7 +1872,12 @@
         // row's engine cell was no code ("FPT N45 SM3", "KOHLER KDI 2504M") or the row has no engine cell (the tail of a split row),
         // and the first code left was taken (sua-nho-luot-7). No engine record; the row's other codes are not read either.
         const shell = ei >= 0 && SHELL_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && x.code.test(cells[ei].trim()));
-        if (shell) { note(t, ti, ri, "mã ở cột vỏ máy / tủ điều khiển, không phải động cơ: không dựng bản ghi động cơ", cells[ei]); ei = -1; }
+        // ... unless the row's engine cell is one listed in SHELL_ENGINE_CELLS: that cell is the engine, its model / make as listed.
+        const shellLay = (shell || ei < 0) && ai < 0 && SHELL_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && String((t.header || [])[0] ?? "") === x.header);
+        const shellCell = shellLay ? String(cells[shellLay.engCell] ?? "").trim() : "";
+        const shellEng = shellLay && Object.hasOwn(shellLay.cells, shellCell) ? shellLay.cells[shellCell] : null;
+        if (shell && !shellEng) { note(t, ti, ri, "mã ở cột vỏ máy / tủ điều khiển, không phải động cơ: không dựng bản ghi động cơ", cells[ei]); ei = -1; }
+        if (shellEng) ei = shellLay.engCell;
         // Twin cells: only the engine's is read; with the engine not on a twin cell the row stays unread as before (which code is which is not known).
         const twinEng = twin.find((x) => x.i === ei);
         if (twin.length && !twinEng) { note(t, ti, ri, "tổ máy nhiều động cơ", line); return; }
@@ -1894,7 +1901,8 @@
         const twoCodes = ei >= 0 && TWO_CODE_CELLS.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && x.code.test(cells[ei]));
         if (twoCodes) note(t, ti, ri, "một ô ghi hai mã", cells[ei]);
         if (ei >= 0 && !twoCodes) {
-          const rec = { ...common, kind: "engine", model: tidyModel(cells[ei], ENGINE_BRANDS, MARK_KEEP[s.id]), makes: bareEng ? [] : makesFor("engine", rowText, null), other: ai >= 0 ? cells[ai] : null, own: engineTable };
+          const rec = { ...common, kind: "engine", model: shellEng ? shellEng[0] : tidyModel(cells[ei], ENGINE_BRANDS, MARK_KEEP[s.id]),
+            makes: shellEng ? brandIn(shellEng[1] || "", ENGINE_BRANDS).slice(0, 1).map((name) => ({ name, via: "dòng bảng" })) : bareEng ? [] : makesFor("engine", rowText, null), other: ai >= 0 ? cells[ai] : null, own: engineTable };
           if (twinEng) { rec.units = twinEng.units; rec.setPower = common.power; rec.power = null; rec.specs = common.specs.filter((x) => SPEC[x.key]?.scope !== "engine"); }
           out.push(rec);
         }
@@ -2325,6 +2333,28 @@
   // The codes of a maker's shell columns (open base frame "B20".."B3000", canopy "C20".."C1500" / "CT40" / "SH40", panels "QM45" /
   // "QA1000"): an explicit list (supplier + n), not a rule on the shape: "B800" is a model of other makers (sua-nho-luot-7).
   const SHELL_CELLS = [{ supplierId: "cgm-italia", n: [101, 1001], code: /^(?:B|C|CT|SH|QM|QA)\d{2,4}\+?$/ }];
+  // The engine cells of those rows, cell by cell (buoc-3-cgm-fpt, Khoa 25/11/2026 "đọc các ô đó"): cgm-italia n101 writes the make
+  // before a code with a space ("FPT N45 SM3", "KOHLER KDI 2504M", "REHLKO KSD 1403TCA"), which isCode does not take, so the row
+  // got its shell code ("B100") as the engine until #1244, then no engine. An explicit list (supplier + n + the first header line
+  // word for word + the engine cell word for word), NOT a rule: isCode stays as it is for codes with a space in every table.
+  // `model` is the cell without the make word, and "NEF" (FPT's series word before a code that starts with a letter) goes as
+  // verticalCode drops it ("FPT NEF N67TM4" → "N67TM4"); the key is then the one other suppliers use for the same text
+  // (N67TM4, CURSOR13TE2A, KDI2504M, KSD1403TCA…), no near code is merged (N45SM3 is not NEF45SM3). The make is the word of the
+  // cell, read through ENGINE_BRANDS (so "REHLKO" is Kohler by the make alias, Khoa 30/11/2026; the cell stays as written). "P158LE" (a Doosan-shaped
+  // code the row could not place: the header has fewer cells than the row) has no make in the cell: none. The record is the
+  // table row's own (power, specs walked from the engine cell). A cell not on the list stays unread, noted as before.
+  const SHELL_ENGINE_HEADER = "| | Model | PDF | PRP | STYB | Engine | M/E | Emissions | No. of cylinders | Net mechanical power | ¾ load consumption | Tank | Open base frame | Soundproof canopy | dB(A) at 7 mt | Manual panel | Automatic panel";
+  const SHELL_ENGINE_CELLS = [{ supplierId: "cgm-italia", n: [101], header: SHELL_ENGINE_HEADER, engCell: 6, khoa: "Khoa 25/11/2026", cells: {
+    "FPT N45 SM3": ["N45 SM3", "FPT"], "FPT N45 TM2A": ["N45 TM2A", "FPT"], "FPT N45T M3": ["N45T M3", "FPT"], "FPT N45 SM1F": ["N45 SM1F", "FPT"],
+    "FPT N67 SM1": ["N67 SM1", "FPT"], "FPT N67 TM4": ["N67 TM4", "FPT"], "FPT NEF N67TM4": ["N67TM4", "FPT"], "FPT NEF N67TM7": ["N67TM7", "FPT"],
+    "FPT NEF N67TE8P": ["N67TE8P", "FPT"], "FPT NEF N67TE1PV": ["N67TE1PV", "FPT"], "FPT NEF N67TE3PV": ["N67TE3PV", "FPT"],
+    "FPT NEF N67TEVP06.00": ["N67TEVP06.00", "FPT"], "FPT NEF N67 TEVP05.00": ["N67 TEVP05.00", "FPT"],
+    "FPT CURSOR87 TE4": ["CURSOR87 TE4", "FPT"], "FPT CURSOR87 TE3F": ["CURSOR87 TE3F", "FPT"], "FPT CURSOR87 TE1PV": ["CURSOR87 TE1PV", "FPT"],
+    "FPT CURSOR13 TE2A": ["CURSOR13 TE2A", "FPT"], "FPT CURSOR13 TE3A": ["CURSOR13 TE3A", "FPT"], "FPT CURSOR13 TE6W": ["CURSOR13 TE6W", "FPT"],
+    "FPT CURSOR13 TE7W": ["CURSOR13 TE7W", "FPT"], "FPT CURSOR13 TE2F": ["CURSOR13 TE2F", "FPT"], "FPT CURSOR16 TE1W": ["CURSOR16 TE1W", "FPT"],
+    "KOHLER KDI 2504M": ["KDI 2504M", "Kohler"], "KOHLER KDI 1903TCR": ["KDI 1903TCR", "Kohler"], "KOHLER KDI 2504TCR": ["KDI 2504TCR", "Kohler"],
+    "REHLKO KSD 1403TCA": ["KSD 1403TCA", "REHLKO"], "P158LE": ["P158LE", null],
+  } }];
   const TWO_CODE_CELLS = [{ supplierId: "sanq-power", n: [111, 117], code: /^[A-Z]+\d+([A-Z]+)\(\d+\1\)$/, khoa: "Khoa 21/11/2026" },
     { supplierId: "eastern-lion-fuan", n: [122, 141, 146, 151], code: /^\(YD4KD\) YD485D$/, khoa: "điều phối 21/11/2026 (S6-3)" }];
   // An engine cell naming two engines joined by "或" (or): "ZS1110或295D", xingguang-jiangsu n108 (bang-roi-29, điều phối
