@@ -1,5 +1,16 @@
 # Gói IB2600601829 không được phân tích sau Sync 03:36 01/12 (điều tra, chỉ đọc)
 
+**ĐÍNH CHÍNH 01/12/2026 ~07:00 (sau khi Khoa cho mở sandbox; phần TÓM TẮT cũ bên dưới là suy đoán, đã bị thay):**
+- Log sandbox (`vercel sandbox exec genbid-bot --scope <team id>`; `--scope` bằng slug trả 403, bằng team id thì được):
+  `bot-2026-11.log` dòng 563–577: lượt ai bắt đầu 20:37:12Z, "Phân tích IB2600601829: xong (1007s)", 20:54:09Z
+  "không gửi Gợi ý cấu hình tự động (Phân tích không nêu công suất máy phát)", 20:54:12Z đã gửi analysis + analysisreq.
+- Bản ghi web: `analysis.result` có khoá `by, notes, result, status, analyzedAt, highlights, generatorSets` → agent ghi result.json
+  theo dạng tài liệu web ở đầu `analysis-prompt.md`, bot bọc thêm một lớp; `keyInfo` nằm ở `result.result`. Chương V (bản PDF có
+  chữ) ghi rõ công suất, nên không phải lỗi đọc tệp. Khả năng (2) của tóm tắt cũ là đúng, kèm nguyên nhân cụ thể.
+- Đã sửa: PR #1284 (gỡ lớp bọc ở bot + web, báo lỗi khi kết quả không có trường phân tích, TASK.md nói rõ dạng; Sync gửi lại
+  Phân tích / Gợi ý cấu hình bị đứt cho gói máy phát ≤ 7 ngày; `botrun/<máy>` = tóm tắt 30 lượt gần nhất, xem ở Nhật ký hoạt động).
+- Gói khác bị cùng lỗi: chưa liệt kê được (đọc dữ liệu web bằng token ingest bị chặn); lưới ở Sync tự bắt các gói ≤ 7 ngày.
+
 **TÓM TẮT (01/12/2026 ~06:30 giờ VN)**
 - **Đường đi:** mọi máy Windows tắt (KHOAMINIPC: tác vụ "GenBid Bot" Ready, chạy lần cuối 18/11) → Sync 03:36 là nút Sync trên web
   (POST `/api/webreq` 20:35:07Z), web bật Vercel Sandbox, sandbox Sync rồi tự dừng lúc 20:59:28Z.
