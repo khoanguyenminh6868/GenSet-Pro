@@ -1,7 +1,8 @@
 // Danh mục dựng ở luồng nền (web/catalog-worker.js) và giữ trên máy (IndexedDB "genbid-catalog", catStore của
 // index.html; Khoa 26/11/2026): F5 ở màn Thông số cấu hình đọc bản lưu; hồ sơ nhà cung cấp đổi phiên bản thì dựng lại.
 import fs from "node:fs";
-import { test, expect } from "./fixtures.mjs";
+import { createHash } from "node:crypto";
+import { test, expect, openApp } from "./fixtures.mjs";
 
 // Đếm số lần dựng: worker = số worker danh mục được tạo; page = số lần trang tự dựng trên luồng của nó (không được có).
 const countBuilds = (page) => page.addInitScript(() => {
@@ -321,6 +322,83 @@ test("lần đầu không lấy được script worker để băm: lần sau h�
   await ready(page);
   await expect.poll(() => savedKey(page)).not.toBeNull();
   dropExpected404(errors);
+});
+
+test("trang cũ bảo lưu dưới khoá không đúng mã worker đang chạy: worker không ghi", async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  const old = await savedKey(page);
+  await page.evaluate(() => new Promise((res) => {
+    const o = indexedDB.open("genbid-catalog");
+    o.onsuccess = () => {
+      const g = o.result.transaction("built").objectStore("built").get("born");
+      g.onsuccess = () => {
+        o.result.close();
+        const w = new Worker("/catalog-worker.js"); // như trang mở từ trước lần deploy: giữ khoá của mã cũ
+        w.onmessage = () => { w.postMessage({ save: { key: "ma-cu ma-cu\nncc", born: g.result } }); setTimeout(res, 2000); };
+        w.postMessage({ suppliers: [] });
+      };
+    };
+  }));
+  expect(await savedKey(page)).toBe(old);
+});
+
+test("băm catalog.js tính lúc tải trang: cache đổi sau đó không đổi khoá của bản trang tự dựng", async ({ page, context }) => {
+  test.setTimeout(120000);
+  await page.addInitScript(() => { window.Worker = class { constructor() { throw new Error("no worker"); } }; });
+  const mine = fs.readFileSync(new URL("../catalog.js", import.meta.url));
+  await openApp(page);
+  await page.waitForTimeout(1000);
+  await context.route("**/catalog.js", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: mine + "\n// bản deploy sau\n" }));
+  await page.evaluate(() => { location.hash = "dong-co"; });
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  expect((await savedKey(page)).split(" ")[0]).toBe(createHash("sha256").update(mine).digest("hex"));
+});
+
+test("hồ sơ trở về bản đã lưu trong lúc đang đọc bản lưu: không dựng thêm", async ({ page }) => {
+  test.setTimeout(120000);
+  await countBuilds(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  const a = await savedKey(page);
+  await page.evaluate(() => new Promise((res) => {
+    const o = indexedDB.open("genbid-catalog");
+    o.onsuccess = () => {
+      const s = o.result.transaction("built").objectStore("built"), k = s.get("key"), c = s.get("cat");
+      s.transaction.oncomplete = () => { window.__saved = { key: k.result, cat: c.result }; o.result.close(); res(); };
+    };
+  }));
+  const add = (id) => page.evaluate(async (id) => (await window.claude.use("db")).doc("supplier/" + id).set({ id, name: id }), id);
+  await add("zz-1"); // trang sang bản B, worker lưu B
+  await expect.poll(() => savedKey(page)).not.toBe(a);
+  // Ghi lại bản A rồi giữ một giao dịch ghi mở (window.__lock): lượt đọc bản lưu phải chờ.
+  await page.evaluate(() => new Promise((res) => {
+    const o = indexedDB.open("genbid-catalog");
+    o.onsuccess = () => {
+      const t = o.result.transaction("built", "readwrite"), s = t.objectStore("built");
+      s.put(window.__saved.cat, "cat");
+      s.put(window.__saved.key, "key");
+      window.__lock = true;
+      const spin = () => { if (window.__lock) s.get("born").onsuccess = spin; };
+      s.get("born").onsuccess = () => { spin(); res(); };
+    };
+  }));
+  const before = await builds(page);
+  await add("zz-2"); // đọc bản lưu của C: đang chờ
+  await page.waitForTimeout(500);
+  await page.evaluate(async () => {
+    const db = await window.claude.use("db");
+    await Promise.all([db.doc("supplier/zz-2").delete(), db.doc("supplier/zz-1").delete()]);
+  });
+  await page.waitForTimeout(500);
+  await page.evaluate(() => { window.__lock = false; });
+  await ready(page);
+  await page.waitForTimeout(1500);
+  expect(await builds(page)).toEqual(before);
 });
 
 test("hồ sơ trở về bản đã lưu giữa lúc dựng: đọc bản lưu, không dựng thêm", async ({ page }) => {

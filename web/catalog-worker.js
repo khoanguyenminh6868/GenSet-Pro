@@ -1,7 +1,8 @@
 // Builds the catalog off the page's thread (index.html catWork), so the page stays usable meanwhile.
-// In: { suppliers }. Out: { cat, code }, or { error }. Then, only if the page takes that catalog, in:
+// In: { suppliers }. Out: { cat }, or { error }. Then, only if the page takes that catalog, in:
 // { save: { key, born } }: it is saved on this device (IndexedDB "genbid-catalog", the schema of index.html catStore)
-// for the next reload.
+// for the next reload, if the key names the scripts this worker runs (a page open since before a deployment has the
+// older ones).
 importScripts("/catalog.js");
 
 // SHA-256 of the two scripts this worker runs, as in the keys of index.html catStore; null when it cannot be told.
@@ -37,7 +38,8 @@ const save = ({ key, born }, cat) => new Promise((done) => {
 let built = null;
 onmessage = async ({ data }) => {
   if (data.save) {
-    if (built) await save(data.save, built);
+    // Checked here, not before the reply: a hash that stalls must not hold back a finished build.
+    if (built && data.save.key.startsWith((await code) + "\n")) await save(data.save, built);
     return close();
   }
   const C = self.GenbidCatalog;
@@ -53,7 +55,7 @@ onmessage = async ({ data }) => {
     postMessage({ error: String(err?.message || err) });
     return close();
   }
-  postMessage({ cat: built, code: await code });
+  postMessage({ cat: built });
   // A page loaded before this protocol sends `key` and never asks to save: nothing more to do for it.
   if ("key" in data) close();
 };

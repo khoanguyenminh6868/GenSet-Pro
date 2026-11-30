@@ -3890,7 +3890,7 @@ function catReady() {
 // when the page had to build; only this store creates the database. Its key: the code of catalog.js and
 // catalog-worker.js, and catSig().
 const catStore = (() => {
-  let open, own, served;
+  let open, served;
   // { d, born }: born is a random mark of this database, written when it has none (new, or made before the mark), so a
   // build started before a wipe cannot save into the one made after it.
   const db = () => (open ||= new Promise((res) => {
@@ -3912,16 +3912,18 @@ const catStore = (() => {
     } catch { res(null); }
   }));
   // SHA-256 of one script: catalog.js as this page loaded it (the browser's cache of the <script>), the worker as served.
-  const sha = (url, cache) => fetch(url, { cache })
+  const sha = (url, cache, signal) => fetch(url, { cache, signal })
     .then((r) => { if (!r.ok) throw new Error(url + " " + r.status); return r.arrayBuffer(); })
     .then((b) => crypto.subtle.digest("SHA-256", b))
     .then((d) => [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join(""));
+  // The page's own catalog.js, hashed once as the page loads: later the browser's cache may hold a newer one than the
+  // page runs (another tab, after a deployment).
+  const src = $('script[src*="catalog.js"]')?.src;
+  const own = src ? sha(src, "force-cache", window.genbidQuietSignal?.()).catch(() => null) : Promise.resolve(null);
   // A new version of either builds anew. null when it cannot be told: nothing is read or saved.
   const key = async (sig) => {
     if (!sig) return null;
-    // The page's own script is asked for once: a later try could get a newer one than the page runs. The worker as
-    // served is asked for again after a failure.
-    own ||= sha($('script[src*="catalog.js"]').src, "force-cache").catch(() => null);
+    // The worker as served is asked for again after a failure.
     served ||= sha("/catalog-worker.js", "no-cache").catch(() => (served = null));
     const [a, b] = await Promise.all([own, served]);
     return a && b ? a + " " + b + "\n" + sig : null;
@@ -4002,14 +4004,13 @@ function catWork() {
     try { w = new Worker("/catalog-worker.js"); } catch { return here(); }
     w.onerror = (e) => { e.preventDefault(); here(); };
     limit = setTimeout(here, CAT_BUILD_LIMIT);
-    // The worker saves only a catalog the page has taken, built by the code its key names (data.code: a deployment since
-    // the page loaded gives the worker newer scripts): told so, it saves and closes itself (not terminated here).
+    // The worker saves only a catalog the page has taken: told so, it saves (unless it runs other code than the key
+    // names) and closes itself (not terminated here).
     let stamp = null;
     w.onmessage = ({ data }) => {
       if (!data.cat) return here();
       clearTimeout(limit);
-      if (catTake(data.cat, sig, src, del) && stamp?.key.startsWith(data.code + "\n")) w.postMessage({ save: stamp });
-      else w.terminate();
+      if (catTake(data.cat, sig, src, del) && stamp) w.postMessage({ save: stamp }); else w.terminate();
       end();
     };
     catStore.stamp(sig).then((s) => { if (catJob !== job) return; stamp = s; w.postMessage({ suppliers }); });
@@ -4026,7 +4027,9 @@ function catRecheck() {
 // The catalog of the suppliers now loaded: the saved one, else built in the worker. Resolves once it is the current one.
 async function catEnsure(onBuild) {
   while (!catReady()) {
+    const sig = catSig();
     if (await catRestore()) return;
+    if (catSig() !== sig) continue; // the suppliers changed meanwhile: their saved copy first
     onBuild?.();
     await catWork();
   }
