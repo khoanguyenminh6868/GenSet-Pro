@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { enumOf, valueOf, bearingOfExcit, insulOptions, governorOptions, unitCellOf, standardOf, FIELDS } from "./spec-standard.mjs";
+import { enumOf, valueOf, bearingOfExcit, insulOptions, governorOptions, unitCellOf, standardOf, FIELDS, CHARGE_COOL_ONLY } from "./spec-standard.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SN = globalThis.GenbidSpecNorm;
@@ -101,7 +101,19 @@ test("nạp khí: cách viết khác của giá trị đã có", () => {
   for (const [t, v] of Object.entries(cases)) assert.equal(enumVal("engine", "aspiration", t), v, t);
 });
 
-// ---------- Nhóm 5: "H /IP22 or F/IP21" (mingbang-mbkl n145, nhãn "Insulation Class/Protection Grade") ----------
+test("ô chỉ ghi \"Aftercooled\" (Khoa 30/11/2026): vào làm mát khí nạp, không suy ra tăng áp", () => {
+  // voltgent n1019 "| Aspiration type | Aftercooled" (n1018 / n1021 / n1028 cùng chữ).
+  for (const t of ["Aftercooled", "After-cooled", "aftercooled"]) assert.ok(CHARGE_COOL_ONLY.test(t), t);
+  for (const t of ["Turbocharged & Aftercooled", "Natural Turbocharged & Aftercooled", "Supercharged non-intercooled", "Non-aftercooled", "Intercooled"]) assert.ok(!CHARGE_COOL_ONLY.test(t), t);
+  const docs = standardOf([JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "voltgent.json"), "utf8"))], { oneSource: [] }).filter((d) => d.part === "engine");
+  const cool = docs.flatMap((d) => (d.fields.charge_cooling || []).filter((x) => x.raw === "Aftercooled").map((x) => ({ x, key: d.key })));
+  assert.deepEqual([...new Set(cool.map(({ x }) => x.src.supplierId))], ["voltgent"]);
+  assert.ok(cool.every(({ x }) => x.value === "Aftercooled"));
+  assert.ok(cool.length >= 1);
+  assert.ok(!docs.some((d) => (d.fields.aspiration || []).some((x) => x.raw === "Aftercooled")));
+});
+
+// ---------- Nhóm 5:"H /IP22 or F/IP21" (mingbang-mbkl n145, nhãn "Insulation Class/Protection Grade") ----------
 test("cách điện hai phương án: H + IP22 và F + IP21, không chọn một", () => {
   assert.deepEqual(insulOptions(F("alternator", "insulation"), "H /IP22 or F/IP21"), [{ insulation: "H", ip: "IP22" }, { insulation: "F", ip: "IP21" }]);
   assert.equal(insulOptions(F("alternator", "insulation"), "H"), null);

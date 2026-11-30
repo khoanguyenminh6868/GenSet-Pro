@@ -57,6 +57,11 @@ function enumMatches(f, text) {
 // "Không chổi than" (Khoa 24/11/2026: tách khỏi hệ kích từ): chữ nguồn ghi brushless / brush less / 无刷. Chỉ nhận chữ ghi thẳng.
 const BRUSHLESS = /brush\s*-?\s*less|无刷/i;
 export const brushlessOf = (text) => BRUSHLESS.test(NFKC(text));
+// A type cell that affirms brushless (Khoa 25/11/2026, buoc-4-h: "Brushless, Self-Exciting", "无刷三相交流同步发电机", "không chổi
+// than"): the words written, never negated ("non-brushless", "not brushless", "无刷?" no; "brush type", "有刷" are not brushless).
+const BRUSHLESS_TYPE = /brush\s*-?\s*less|无刷|không\s*chổi\s*than/i;
+const BRUSHLESS_NOT = /\b(non|not|no|without)[\s-]*brush\s*-?\s*less|không\s+(phải\s+)?(loại\s+)?không\s*chổi\s*than|非\s*无刷/i;
+export const brushlessTypeOf = (text) => { const t = NFKC(text); return BRUSHLESS_TYPE.test(t) && !BRUSHLESS_NOT.test(t); };
 // The text without the brushless words and the separators they leave: "Brushless, self-excited" → "self-excited"; "Brushless," → "".
 export const stripBrushless = (text) => NFKC(text).replace(new RegExp(BRUSHLESS.source, "gi"), " ").replace(/^[\s,;，、/&+]+|[\s,;，、/&+]+$/g, "").replace(/\s+/g, " ").trim();
 export function enumOf(f, text, next = null) {
@@ -138,6 +143,9 @@ export function governorOptions(f, text) {
 // landtop-fuzhou n121; "Electronically-control high pressure common", westinpower; Khoa 30/11/2026 C2 "làm theo 1"): không là
 // giá trị điều tốc → để trống; KHÔNG chuyển sang fuel_system, KHÔNG suy ra "điện tử".
 export const FUEL_SYSTEM_TEXT = /common\s*-?\s*rail|unit\s*-?\s*pump|high\s*-?\s*pressure\s*common/i;
+// Ô nạp khí chỉ ghi làm mát khí nạp ("Aftercooled", voltgent n1018 / n1019 / n1021 / n1028; Khoa 30/11/2026): nguồn không ghi
+// tăng áp → giá trị của `charge_cooling`, KHÔNG suy ra `aspiration`. Chỉ khi cả ô là đúng chữ đó.
+export const CHARGE_COOL_ONLY = /^after[\s-]*cooled$/i;
 // Ô kích từ chỉ ghi ổ đỡ + không chổi than ("Single bearing, Brushless,", fdk-energy "Exciter type"; Khoa 24/11/2026: brushless
 // không phải kích từ): phần còn lại sau khi bỏ chữ brushless đọc bằng bộ đọc ổ đỡ của spec-norm (số ổ). null khi không phải ổ đỡ.
 export function bearingOfExcit(sp) {
@@ -278,8 +286,10 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
   for (const n of norm) { const k = `${n.key} ${n.raw.label} ${n.raw.value}`; if (!nOf.has(k)) nOf.set(k, n); }
   for (const sp of u.specs || []) {
     let n = nOf.get(`${sp.key} ${sp.label ?? ""} ${sp.value ?? ""}`) || null;
-    const f = fieldFor(part, sp, n);
+    let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
+    const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
+    if (coolOnly) f = fieldOf.engine.charge_cooling;
     // The catalog key aircool holds charge-air AND piston cooling; the field charge_cooling is the charge air only. "Piston Cooling |
     // Oil cooled" (aosif n1086; L1-B4, 24/11/2026) is the pistons', not a value of this field.
     if (f.id === "charge_cooling" && /piston|活塞/i.test(String(sp.label ?? ""))) { audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: "piston" }); continue; }
@@ -307,14 +317,16 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
       continue;
     }
     const r = valueOf(f, n, sp, f.type === "enum" && !n ? nextCellOf(u.line, sp.value) : null);
+    if (coolOnly) extra = [...extra, "nap-khi-chi-lam-mat"];
     if (extra.length) r.rules = [...(r.rules || []), ...extra];
     // A cell of the excitation system that also says brushless: a second value, in its own field; raw is the source text of both.
-    if (part === "alternator" && f.id === "excitation" && !n && brushlessOf(sp.value)) {
+    // Same for a cell of the alternator TYPE that affirms brushless (Khoa 25/11/2026): the type stays as written, brushless is added.
+    if (part === "alternator" && ((f.id === "excitation" && brushlessOf(sp.value)) || (f.id === "type" && brushlessTypeOf(sp.value))) && !n) {
       const raw = sp.fixed?.from ?? sp.value;
       const rawJoined = !u.line && !sp.fixed && !flatText([...(u.lines?.rows || []), ...(u.lines?.header || []), ...(rows || [])].join("\n")).includes(flatText(raw));
       bag.add("brushless", { value: true, unit: null, cond: null, missing: [], raw, rawJoined }, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n, fid: "brushless", value: true, rules: ["co-chu-khong-choi-than"] });
-      const b = bearingOfExcit(sp);
+      const b = f.id === "excitation" ? bearingOfExcit(sp) : null;
       if (b) {
         bag.add("bearing", { value: b.num, unit: null, cond: null, missing: [], raw, rawJoined }, srcOf(u));
         audit?.({ part, ...ctx, u, sp, n, fid: "bearing", value: b.num, rules: ["o-do-tu-o-kich-tu"] });
