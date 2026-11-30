@@ -1,7 +1,7 @@
 // web/spec-std.js (cylOf / cylText, hàm trang web dùng) và phân loại so khớp cũ ↔ mới của spec-std-compare.mjs (bước 5).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { oldCylNum, oldComprNum, classify, classifyCyl, compareCyl } from "./spec-std-compare.mjs";
+import { oldCylNum, oldComprNum, oldDispNum, classify, classifyCyl, compareCyl, mdOf, compare } from "./spec-std-compare.mjs";
 
 const S = globalThis.GenbidSpecStd;
 const cyl = (...v) => ({ cylinders: v.map(([value, suppliers, extra]) => ({ value, suppliers, ...extra })) });
@@ -152,6 +152,58 @@ test("classify tỉ số nén tính sau gộp: số đầu cũ nằm trong nhóm
   assert.equal(r.merged, 1);
   assert.equal(classify("compr", old("13:1", "13.1:1"), comprIds([13, ["a"]], [13.1, ["b"]]), { round: false }).kind, "dau-hoa");
   assert.equal(classify("compr", old("13:1", "13.1:1"), comprIds([13, ["a"]], [13.1, ["b"]])).kind, "khop");
+});
+
+const disp = (...v) => ({ displacement: v.map(([value, ids, extra]) => ({ value, unit: "L", suppliers: ids.length, ids, ...extra })) });
+test("dispOf: chỉ số lít đã chuẩn hoá; cc, thiếu đơn vị, khoảng, ghi chú thiếu không hiện", () => {
+  const f = { displacement: [
+    { value: 12.78, unit: "L", suppliers: 1, ids: ["a"] },
+    { value: 2156, unit: "cc", suppliers: 3, ids: ["b", "c", "d"] },
+    { value: 57.2, missing: ["unit"], suppliers: 2, ids: ["e", "f"] },
+    { value: 13, unit: "L", missing: ["number"], suppliers: 2, ids: ["g", "h"] },
+    { value: "8-9", unit: "L", suppliers: 2, ids: ["i", "j"] },
+    { value: [6, 7], unit: "L", suppliers: 2, ids: ["k", "l"] },
+    { value: 900, unit: "L", suppliers: 2, ids: ["m", "n"] },
+  ] };
+  assert.deepEqual(S.dispOf(f).values.map((v) => [v.n, v.suppliers]), [[12.78, 1]]);
+  assert.equal(S.dispOf({ displacement: f.displacement.slice(1) }), null, "không còn số lít: trang giữ đường cũ");
+  assert.equal(S.dispOf({}), null);
+});
+
+test("dispOf gộp làm tròn: 12,78 / 12,8; 45,8 / 45,84 / 45,842; số NCC = hợp id; bằng phiếu giữ cả", () => {
+  const a = S.dispOf(disp([12.8, ["a", "b"]], [12.78, ["b", "c"]], [16.12, ["d"]]));
+  assert.deepEqual(a.values.map((v) => [v.n, v.suppliers]), [[12.78, 3], [16.12, 1]]);
+  assert.deepEqual(S.dispOf(disp([45.8, ["a"]], [45.84, ["b"]], [45.842, ["c"]])).values.map((v) => [v.n, v.suppliers, v.members.length]), [[45.842, 3, 3]]);
+  assert.equal(S.dispOf(disp([4.4, ["a"]], [4.41, ["b"]]), { round: false }).values.length, 2);
+  assert.equal(S.dispOf(disp([5.9, ["a"]], [6, ["b"]])).values.length, 2, "lệch > 1 %");
+  const tie = S.groupOf("disp", disp([4.21, ["a"]], [4.84, ["b"]]), (n) => String(n).replace(".", ","));
+  assert.equal(tie.text, "4,21 L / 4,84 L");
+  const g = S.groupOf("disp", disp([12.8, ["a"]], [12.78, ["b"]]), (n) => String(n).replace(".", ","));
+  assert.equal(g.values[0].label, "12,78 L");
+  assert.deepEqual(g.values[0].written, [{ label: "12,78 L", suppliers: 1 }, { label: "12,8 L", suppliers: 1 }]);
+  assert.deepEqual(S.GROUPS.disp, { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true });
+});
+
+test("oldDispNum đọc số lít từ chữ nguyên văn và nhãn cột", () => {
+  for (const [t, l, n] of [["12.78", "Displacement (L)", 12.78], ["3,3 L", "Displacement", 3.3], ["22,921 L", "Displacement", 22.921], ["8.9L", "", 8.9],
+    ["418cc", "Displacement", 0.418], ["660 cc", "", 0.66], ["50000", "cm3", 50], ["2,156", "Displacement (cc)", 2.156], ["296", "Displacement (cc)", 0.296], ["2.5 L", "cm3", 2.5],
+    ["23.7 CU. IN. (390 CC)", "ENGINE DISPLACEMENT", 0.39], ["2156", "Displacement", null], ["4/16", "", null], ["8-9", "", null], ["", "", null], ["0", "", null]]) assert.equal(oldDispNum(t, l), n, `${t} ${l}`);
+});
+
+test("classify / mdOf nhóm dung tích: đọc nhãn cột, mục bị bỏ, nhóm gộp ≥ 3 số", () => {
+  const og = { key: "disp", values: [{ value: "45.8", label: "Displacement (L)" }, { value: "45842", label: "cm3" }, { value: "45.84 L", label: "" }] };
+  const f = disp([45.8, ["a"]], [45.842, ["b"]], [45.84, ["c"]]);
+  f.displacement.push({ value: 46, missing: ["unit"], suppliers: 1, ids: ["d"] });
+  const r = classify("disp", og, f);
+  assert.equal(r.kind, "khop");
+  assert.equal(r.skipped.length, 1);
+  assert.deepEqual(r.newNums, [45.8, 45.84, 45.842]);
+  assert.deepEqual(r.unread, []);
+  const res = compare("disp", [{ key: "A", model: "A", suppliers: ["x"], specs: [og] }], new Map([["A", { fields: f }]]));
+  const md = mdOf(res);
+  assert.match(md, /Nhóm gộp từ ≥ 3 số \(gộp bắc cầu\): 1/);
+  assert.match(md, /45\.8 \/ 45\.84 \/ 45\.842 → 45\.842/);
+  assert.match(md, /không hiện\): 1 mục ở 1 model; 0 model/);
 });
 
 test("oldLayout đọc bố trí từ chữ cũ", async () => {
