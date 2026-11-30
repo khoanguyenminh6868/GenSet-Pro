@@ -183,3 +183,89 @@ Phần **D** ở mọi nhóm giữ đọc dòng (không chuyển).
 - **Q4. Tiêu hao / độ ồn / kích thước / khối lượng trên màn động cơ** là số của tổ máy theo dòng: giữ như hôm nay (chỉ ở bảng
   "Các dòng bảng ghi model này" và mục "Thông số tổ máy dùng model này" chữ nguyên văn), hay hiện bản chuẩn của doc tổ máy
   (theo NCC + model tổ máy, nối qua `engine_model`)?
+
+## 6. Trả lời của Khoa (30/11/2026, qua điều phối) và việc kéo theo
+
+Nguyên văn: "1. làm theo b, nhưng làm sao để dữ liệu chỉ là 1, không được lệch 2. ok thêm 3. a) 4. làm như đề xuất".
+- Q1 = (b): Gợi ý cấu hình ĐỌC `spec_std` trên Supabase, với điều kiện dữ liệu chỉ là một, không lệch → thiết kế ở mục 7, CHƯA code.
+- Q2 = có: bản chuẩn mang danh sách NCC theo từng giá trị + cờ "có ở tờ hãng". Đo dung lượng trước; sửa `spec-standard.mjs` chỉ
+  sau khi #1252 merge.
+- Q3 = (a): bằng phiếu hiện cả các số kèm ghi chú (như #1269).
+- Q4: giữ như hôm nay (tiêu hao / độ ồn / kích thước / khối lượng chỉ ở bảng dòng nguồn).
+
+## 7. Q1: một nguồn, không lệch (thiết kế, chưa code)
+
+### 7.1 Hiện trạng đã kiểm trên mã (gốc 2b8fa933)
+- **Bot đọc NCC từ web, không từ `cn/`**: `prep` (`config-bot.mjs` 3089) gọi `allDocs("supplier")` → `/api/requests?kind=docs`
+  bằng ingest token (`TOKEN_FILE`, `api()` 407). `allDocs` giữ bản trên máy (`doc-cache`), mỗi lượt đọc `kind=stamps`
+  (`id, updated_at`) rồi chỉ tải doc đổi. `/api/requests` đã BỎ NCC loại trừ (`supexcl` on) / xoá mềm (`supdeleted`).
+  `GENBID_LOCAL_SUPPLIERS=1` (đường thử) đọc `cn/` của checkout, bỏ `incomplete` + `dropSkipped`.
+- **Web đọc NCC từ docs** (`supAll()`, bỏ `incomplete`), mỗi doc có `updated_at` (`docStamp`, `catSig`); `catalog.js` của trang là
+  bản deploy từ `main` (Vercel chỉ deploy `main`).
+- **`spec_std` sinh từ `cn/` của commit được đẩy lên `main`** (workflow `supplier-publish.yml`, chạy theo thứ tự: Publish
+  (`upload.mjs`, chỉ bản ghi đổi so với `github.event.before`, bỏ `incomplete`) → Row flags → Spec standard (`--post`, chỉ doc
+  đổi hash) → Spec value gate). Bản chuẩn còn phụ thuộc mã đọc (catalog.js, spec-norm.js, conversions.js, spec-standard.mjs,
+  spec-fields.json, ratings.mjs, config-bot.mjs, ctl-module.mjs, controllers-features*, one-source*) và tệp `sources/` trong git.
+- **Bốn đường làm hai bên lệch** (mỗi đường đều có thật hôm nay):
+  1. **Web đi TRƯỚC git**: Tìm NCC / Tìm Thông Số (`config-bot.mjs` 6830 `send(...)`) ghi bản ghi NCC lên web rồi mới mở PR;
+     tới khi PR merge + workflow đăng lại thì `spec_std` không có bản ghi đó (PR đỏ / không merge → lệch mãi).
+  2. **Đăng dở**: Publish chỉ đăng bản ghi đổi so với `before`; một lượt lỗi giữa chừng thì lượt sau không đăng lại các bản ghi
+     đó → web ở lại sau git mãi (RỦI RO CÓ SẴN, không do bước 5). Spec standard chạy sau Publish nên có lúc bản chuẩn đã mới mà
+     NCC chưa (hoặc ngược lại khi Spec standard lỗi).
+  3. **Mã đọc khác**: bot chạy `catalog.js` / `config-bot.mjs` của checkout trên máy (có thể sau hoặc trước `main`), bản chuẩn
+     dựng bằng mã của commit đã đăng.
+  4. **NCC loại trừ / xoá mềm**: bot không thấy chúng, nhưng bản chuẩn đếm cả phiếu của chúng (Khoa bật / tắt loại trừ bất cứ lúc
+     nào, không thể dựng lại bản chuẩn mỗi lần bấm).
+
+### 7.2 Cơ chế đề xuất
+**(a) Dấu phiên bản (làm mới)**: một dòng `spec_std` id `meta:current` (`part = "meta"`, không đổi schema) ghi:
+`{ commit, readers: sha256 của từng tệp mã đọc ở trên, suppliers: { <id>: { u: updated_at trên web, h: sha256(JSON khoá sắp xếp
+của bản ghi) } }, docs: số doc theo phần, at }`.
+- Ghi bằng BƯỚC MỚI cuối workflow `Spec stamp`, chỉ khi Publish và Spec standard đều thành công (`if: success()`); bước lỗi thì
+  dấu cũ giữ nguyên → hai phía tự thấy lệch (mục c).
+- Bước này đọc `id, updated_at` của mọi doc `supplier` (rẻ), chỉ tải `data` của doc có `updated_at` khác dấu cũ (lần đầu tải hết
+  ~10 MB một lần), so `h` với bản ghi trong `cn/` của commit: khác (web đi trước: Tìm NCC chưa merge; hoặc đăng dở) → ĐĂNG LẠI
+  bản ghi của git nếu web ở SAU (vá đường 2), hoặc ghi vào `ahead: [id]` nếu web có bản ghi chưa có ở git / bản ghi git chưa
+  đăng được. Doc `supplier` trên web không có trong `cn/` → `ahead`.
+**(b) Bot đọc (làm mới)**: `/api/requests` thêm `kind=specstd-meta` (dấu) và `kind=specstd-stamps` / `kind=specstd&ids=`
+  (doc theo id), đọc bằng service key phía máy chủ như `kind=docs`, bot xác thực bằng ingest token SẴN CÓ (không key mới, không
+  in / commit token). Bot giữ bản trên máy theo `hash` của từng doc (như `allDocs`), chỉ tải doc đổi; chỉ tải phần `engine`,
+  `alternator`, `controller` (đo cục bộ: 6,6 + 5,1 + 0,4 MB = 12 MB lần đầu; phần `genset` 35,7 MB là số theo dòng, Gợi ý không
+  cần).
+**(c) Kiểm "một dữ liệu" trước mỗi lượt (bot) / mỗi lần dựng (web)**:
+- Mọi NCC bot nhận từ `allDocs("supplier")`: `updated_at` phải bằng `suppliers[id].u` của dấu và id không nằm trong `ahead`.
+- `readers` của dấu phải bằng sha256 các tệp mã đọc của checkout bot (web: sha256 `catalog.js` mà `catSig` đã tính).
+- Doc `spec_std` bot / web đang giữ phải là doc mà dấu ghi (`docs`, hash từng doc lấy từ `specstd-stamps`).
+- Sai bất kỳ điều nào → KHÔNG trộn: chờ / thử lại trong hạn T (workflow đang đăng), hết hạn thì xử theo câu Q1-A bên dưới và báo
+  lỗi rõ (bot: ghi `botstatus` + lỗi lượt, web: dùng đường cũ cho mọi nhóm kèm dòng "bản chuẩn đang cập nhật").
+**(d) Phiếu của NCC loại trừ / xoá mềm**: cần Q2 (danh sách NCC theo giá trị): khi đọc, bỏ phiếu của NCC bị lọc, giá trị chỉ còn
+  phiếu của NCC bị lọc thì bỏ; `raw` / `src` trỏ NCC bị lọc thì lấy dòng của NCC khác hoặc ẩn trích. Trước khi có Q2, bot KHÔNG
+  dùng số đếm NCC của bản chuẩn cho luật nào (chỉ dùng tập giá trị), và màn web ghi rõ "đếm cả NCC đang loại trừ".
+
+### 7.3 Phải làm mới
+`Spec stamp` (bước workflow + script, đăng lại bản ghi web ở sau git), `kind=specstd*` trong `api/requests.js`, bộ đọc + bộ đệm
+`spec_std` của bot (module riêng, config-bot import), kiểm dấu ở bot và ở web (`api/specstd.js?meta=1`), test.
+
+### 7.4 Rủi ro
+- Hạn T quá ngắn: lượt bot báo lỗi mỗi khi `main` vừa đổi mã đọc (mọi PR sửa `catalog.js` / `config-bot.mjs` đều đổi `readers`)
+  tới khi workflow đăng xong VÀ máy bot kéo `main`; quá dài: lượt chậm.
+- Kiểm `readers` chặt làm bot phụ thuộc lịch kéo `main` của máy (update-bot).
+- Lần đầu `Spec stamp` tải toàn bộ `supplier` (~10 MB) + bot tải 12 MB `spec_std`; sau đó chỉ phần đổi. Một PR đổi mã đọc làm
+  hàng nghìn doc đổi hash → bot tải lại phần lớn 12 MB (chấp nhận được với 5 GB / tháng nếu vài lần / ngày; đo khi chạy).
+- `h` so bản ghi git ↔ doc web qua JSON khoá sắp xếp: jsonb đổi thứ tự khoá nhưng giữ giá trị; cần test với dữ liệu thật ở lượt
+  đầu (bước `Spec stamp` in số doc khác `h`, phải bằng số bản ghi Tìm NCC chưa merge).
+
+### 7.5 Cách test "không lệch"
+Test đơn vị với Supabase giả (`web/api/test/harness.mjs`) và test bot với `io` giả: (1) đăng dở: một NCC có `updated_at` mới hơn
+dấu → bot chờ rồi xử theo Q1-A, không chạy với dữ liệu trộn; (2) `spec_std` cũ hơn NCC: dấu `commit` cũ, NCC đã đổi → phát hiện;
+(3) Spec standard lỗi: dấu không đổi, doc NCC mới → phát hiện; (4) mã bot khác `readers` → phát hiện; (5) Tìm NCC đăng bản ghi
+chưa có ở git → nằm trong `ahead`, xử theo Q1-A; (6) đăng lại bản ghi web ở sau git; (7) NCC loại trừ: phiếu bị bỏ (sau Q2).
+Chạy thật một lượt: workflow tay (`workflow_dispatch`) rồi so dấu ↔ `allDocs` trên máy bot.
+
+### 7.6 Câu cần Khoa quyết thêm
+- **Q1-A. NCC trên web mà bản chuẩn chưa có** (Tìm NCC / Tìm Thông Số đã ghi lên web, PR chưa merge hoặc đỏ; hoặc đang đăng dở),
+  sau hạn chờ T: (a) lượt Gợi ý DỪNG và báo lỗi (an toàn nhất, nhưng một PR đỏ làm mọi lượt dừng tới khi sửa); (b) lượt chạy
+  KHÔNG có các NCC đó (cả phần đọc theo dòng), ghi rõ trong kết quả "N NCC chưa vào bản chuẩn: …" (em đề xuất b: không trộn,
+  không lặng lẽ, không chặn mọi việc vì một PR).
+- **Q1-B. Kiểm mã đọc (`readers`)**: bot phải chạy đúng mã đã dựng bản chuẩn (chặt, đề xuất) hay chỉ kiểm dữ liệu NCC?
+- **Q1-C. Hạn chờ T**: đề xuất 20 phút (một lượt workflow đăng NCC + bản chuẩn đo được bao lâu thì em đo ở lần chạy thật đầu tiên).
