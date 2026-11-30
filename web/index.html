@@ -701,7 +701,7 @@ const SHOW_FIND_NOTE = false;
 const state = {
   db: null,
   feed: null, manual: {}, tracked: {}, hsmt: {}, analysis: {}, compare: {}, hsdt: {}, tlkt: {}, quote: {}, supplier: {}, supdeleted: {}, supfav: {}, supalias: {}, supexcl: {}, rowflags: {}, rowok: {}, suppliermatch: {}, supplierreq: {}, configmatch: {}, configreq: {}, findmatch: {}, findreq: {}, specmatch: {}, specreq: {}, bidprice: {}, bidpricereq: {}, hsmtreq: {}, analysisreq: {}, translationreq: {}, comparereq: {}, hsdtreq: {}, tlktreq: {}, bidders: {}, portalids: {}, bcdg: {}, deleted: {}, sel: new Set(), limit: pageSize(),
-  loaded: { feed: false, tracked: false, hsmt: false, analysis: false, seen: false, deleted: false, hist: false, supplier: false }, seen: {}, list: null,
+  loaded: { feed: false, tracked: false, hsmt: false, analysis: false, seen: false, deleted: false, hist: false, supplier: false, supdeleted: false }, seen: {}, list: null,
   stage: local.get("stage", "all"),
   // Every status tab opens on newest posting date first (Khoa 2026-11-07); a header click resorts only until the tab changes.
   sort: { ...DEFAULT_SORT },
@@ -1169,10 +1169,14 @@ function askBidPrice(key, edit = false) {
     inp.focus();
   });
 }
+const docStamp = new WeakMap(); // a document's data → its updated_at, from the same snapshot (catSig)
 function subscribe(coll, field, after) {
   state.db.collection(coll).onSnapshot((snap) => {
     const next = {};
-    snap.docs.forEach((d) => { next[d.id] = d.data(); });
+    snap.docs.forEach((d) => {
+      const v = (next[d.id] = d.data());
+      if (d.updatedAt && v && typeof v === "object") docStamp.set(v, d.updatedAt);
+    });
     state[field] = next;
     if (field in state.loaded) state.loaded[field] = true;
     after?.();
@@ -3518,8 +3522,11 @@ async function setRowOk(sid, key, d) {
   if ($("#supBody")) { if (supOpenId) renderSuppliers(); else renderSupList(); }
   if (!(await dbSet("rowok/" + sid, cur))) toast("Không lưu được quyết định cho dòng nghi sai.");
 }
-const supWait = () => (state.db && !state.loaded.supplier ? h`<div class="mscroll loading">${raw(progress("Đang tải nhà cung cấp..."))}</div>` : "");
-const supChanged = () => { renderSuppliers(); if ($("#catBody")) renderCatalog(); partsFill(); };
+// The deleted marks too: without them the list shows deleted suppliers and the catalog would be built from them.
+const supLoaded = () => state.loaded.supplier && state.loaded.supdeleted;
+// Also before the database is there (a reload on a screen's link draws it first): building then would skip the saved catalog.
+const supWait = () => ((state.db || window.genbidWeb) && !supLoaded() ? h`<div class="mscroll loading">${raw(progress("Đang tải nhà cung cấp..."))}</div>` : "");
+const supChanged = () => { catRecheck(); renderSuppliers(); if ($("#catBody")) renderCatalog(); partsFill(); };
 const mBanner = (icon, title, tag, tid = "", href = "/") => h`<header class="banner mbanner"><svg class="wave" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C 25 20, 50 20, 75 60 S 125 100, 150 60 S 200 20, 225 60 S 275 100, 300 60 S 350 20, 375 60 S 425 100, 450 60 S 500 20, 525 60 S 575 100, 600 60" fill="none" stroke="var(--wave)" stroke-width="2"/><path d="M0 60 H600" stroke="var(--wave)" stroke-width="1" stroke-dasharray="2 6" opacity=".6"/></svg>
   <a class="home" href="${href}" title="${title}"><div class="mark" aria-hidden="true">${raw(MB_ICON[icon])}</div><div class="btitle"><h2 id="${tid}">${title}</h2><span class="tag">${tag}</span></div></a>${raw(CLOSE_BTN)}</header>`;
 // A product line matches a needed power when it is stated in that same unit (kW and kVA are never converted).
@@ -3720,7 +3727,7 @@ function supDetailHtml(s) {
 let supLazy = [];
 function supModelsHtml(s) {
   // Building the catalog of every supplier takes seconds: the rest of the page shows first (supModelsLater).
-  if (!catReady()) return h`<div id="supModels" data-id="${s.id}"><h4>Động cơ, đầu phát và bộ điều khiển</h4>${raw(progress("Đang dựng danh mục động cơ, đầu phát..."))}</div>`;
+  if (!catReady()) return h`<div id="supModels" data-id="${s.id}">${raw(progress("Đang dựng danh mục động cơ, đầu phát..."))}</div>`;
   const cat = catalog();
   const part = (kind) => {
     const K = CAT_KIND[kind];
@@ -3743,7 +3750,7 @@ function supModelsHtml(s) {
     return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary>${raw(summary)}</summary>${raw(open ? table : "")}</details>`;
   };
   const body = part("engine") + part("alternator") + part("controller") + supGensetsPart(cat, s);
-  return h`<div id="supModels"><h4>Động cơ, đầu phát và bộ điều khiển</h4>${raw(body || '<div class="muted small">Chưa có: bảng thông số của nhà cung cấp này không ghi model động cơ hay đầu phát.</div>')}</div>`;
+  return h`<div id="supModels">${raw(body || '<div class="muted small">Chưa có: bảng thông số của nhà cung cấp này không ghi model động cơ hay đầu phát.</div>')}</div>`;
 }
 // Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf / build().gensets; việc C PR 2, Khoa 20/11/2026 "PA1 trước"):
 // chỉ hiện ở hồ sơ NCC, Gợi ý cấu hình không đọc. Mức công suất ghi như bảng "Các dòng bảng ghi model này" của Danh mục
@@ -3771,13 +3778,10 @@ function supGensetsPart(cat, s) {
 function supModelsLater() {
   const el = $("#supModels[data-id]");
   if (!el) return;
-  // A short wait: the page with its spinner is painted before the build holds the thread (not requestAnimationFrame,
-  // which does not run while the tab is hidden).
-  window.genbidBusy(new Promise((done) => setTimeout(() => {
+  window.genbidBusy(catEnsure().then(() => {
     const s = state.supplier?.[el.dataset.id];
-    if (el.isConnected && s) { catalog(); el.outerHTML = supModelsHtml(s); }
-    done();
-  }, 50)));
+    if (el.isConnected && s) el.outerHTML = supModelsHtml(s);
+  }));
 }
 // The model tables of a supplier (crawl-specs.mjs), each line as it is on the supplier's page, with its source [n].
 const supCells = (line) => String(line).split("|").map((c) => c.trim()).slice(1);
@@ -3863,55 +3867,181 @@ const CAT_KIND = { engine: { one: "động cơ", tab: "Động cơ", title: "Dan
   controller: { one: "bộ điều khiển", tab: "Bộ điều khiển", title: "Danh mục bộ điều khiển", list: "controllers", other: "Động cơ trong dòng" },
   alternator: { one: "đầu phát", tab: "Đầu phát", title: "Danh mục đầu phát", list: "alternators", other: "Động cơ đi kèm" } };
 const CAT_RATING = { prime: "Liên tục (prime)", standby: "Dự phòng (standby)", rated: "Không ghi loại" };
-let catMemo = { src: null, del: null, cat: null };
-const catReady = () => catMemo.src === state.supplier && catMemo.del === state.supdeleted;
-// The catalog is read from every supplier table (seconds on a phone): once the Nhà cung cấp or a catalog screen opens,
-// each supplier's rows are read while the page is idle, then the catalog is built, so opening one is quick.
-let catWarmFor = null, catBuild = null; // catBuild: the build of the catalog being spread over idle time ({ src, del, b })
-// A browser may never give idle time (measured 2026-11-23, Edge / Chromium on Windows, also in a visible window: 58 of 59
-// callbacks ran only because the 1 s timeout passed, each with timeRemaining() = 0, so the catalog took a minute for 0.2 s of
-// work). A callback that ran on its timeout therefore gets a fixed 15 ms slice, and the next one waits 50 ms at most; once
-// the browser gives idle time again the steps go back to it. Without requestIdleCallback (Safari): the same slice on a timer.
-const idleSlice = () => { const t = performance.now(); return { timeRemaining: () => Math.max(0, 15 - (performance.now() - t)) }; };
-let idleLate = false; // the last callback ran on its timeout, not in idle time
-// Cause (measured 2026-11-24, Chromium, also headless on Linux): after a real mouse click a page that is producing no frames
-// gets no idle period, so every callback waits for its timeout (1000, 50, 50, 50 ms; didTimeout, timeRemaining() = 0; 7 of 8
-// clicks, vs 0 of 9 for element.click()). While any frame is in flight (an rAF loop, a running animation) the same callbacks run
-// 0-7 ms after the call, in real idle time. So each call also asks for one empty animation frame: it costs nothing, and in a
-// hidden tab (no frames) the timeout above still applies.
-const idle = (fn) => {
-  if (!window.requestIdleCallback) return setTimeout(() => fn(idleSlice()), 30);
-  const id = requestIdleCallback((d) => { idleLate = d.didTimeout; fn(idleLate ? idleSlice() : d); }, { timeout: idleLate ? 50 : 1000 });
-  requestAnimationFrame(() => {});
-  return id;
-};
-function catWarm() {
-  if (!window.GenbidCatalog?.builder || !state.loaded.supplier || catReady() || catWarmFor === state.supplier) return;
-  const src = catWarmFor = state.supplier, del = state.supdeleted, todo = supAll();
-  const stop = () => { if (catWarmFor === src) catWarmFor = null; if (catBuild?.src === src) catBuild = null; };
-  const live = () => catWarmFor === src && src === state.supplier && del === state.supdeleted && !catReady();
-  // Each supplier's rows first, at least one supplier a step so a busy page still gets through.
-  const read = (d) => {
-    if (!live()) return stop();
-    do window.GenbidCatalog.prime(todo.pop()); while (todo.length && d.timeRemaining() > 4);
-    if (todo.length) return idle(read);
-    catBuild = { src, del, b: window.GenbidCatalog.builder(supAll()) };
-    idle(make);
-  };
-  // Then the catalog itself, in steps of the same size (catalog() finishes it at once when it is wanted sooner).
-  const make = (d) => {
-    if (!live()) return stop();
-    if (!catBuild.b.step(() => d.timeRemaining())) return idle(make);
-    catMemo = { src, del, cat: catBuild.b.result() };
-    stop();
-    partsFill();
-  };
-  idle(read);
+let catMemo = { src: null, del: null, sig: null, cat: null };
+// What the catalog is built from: every supplier it reads with its updated_at (every write of docs changes it). null when
+// one has no stamp: such a catalog is neither saved nor taken over from an earlier snapshot.
+let catSigMemo = { src: null, del: null, sig: null };
+function catSig() {
+  if (catSigMemo.src !== state.supplier || catSigMemo.del !== state.supdeleted) {
+    const parts = supAll().map((s) => (docStamp.has(s) ? s.id + " " + docStamp.get(s) : null));
+    catSigMemo = { src: state.supplier, del: state.supdeleted, sig: parts.length && parts.every(Boolean) ? parts.sort().join("\n") : null };
+  }
+  return catSigMemo.sig;
 }
+function catReady() {
+  if (catMemo.src === state.supplier && catMemo.del === state.supdeleted) return true;
+  if (!catMemo.sig || catSig() !== catMemo.sig) return false;
+  // A new snapshot with the same suppliers in the same versions: the catalog stands.
+  catMemo = { ...catMemo, src: state.supplier, del: state.supdeleted };
+  return true;
+}
+// The built catalog is kept on this device (IndexedDB "genbid-catalog", one record, removed with the documents when
+// sign-in fails: shim.js), so a reload reads it instead of building it again. catalog-worker.js writes it, or catalog()
+// when the page had to build; only this store creates the database. Its key: the code of catalog.js and
+// catalog-worker.js, and catSig().
+const catStore = (() => {
+  let open, code;
+  // { d, born }: born is a random mark of this database, written when it has none (new, or made before the mark), so a
+  // build started before a wipe cannot save into the one made after it.
+  const db = () => (open ||= new Promise((res) => {
+    try {
+      const r = indexedDB.open("genbid-catalog", 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("built");
+      r.onsuccess = () => {
+        const d = r.result;
+        d.onversionchange = () => d.close();
+        try {
+          const t = d.transaction("built", "readwrite"), s = t.objectStore("built"), g = s.get("born");
+          let born;
+          g.onsuccess = () => { born = g.result; if (!born) s.put((born = crypto.randomUUID()), "born"); };
+          t.oncomplete = () => res({ d, born });
+          t.onerror = t.onabort = () => res(null);
+        } catch { res(null); }
+      };
+      r.onerror = r.onblocked = () => res(null);
+    } catch { res(null); }
+  }));
+  // SHA-256 of one script: catalog.js as this page loaded it (the browser's cache of the <script>), the worker as served.
+  const sha = (url, cache) => fetch(url, { cache })
+    .then((r) => { if (!r.ok) throw new Error(url + " " + r.status); return r.arrayBuffer(); })
+    .then((b) => crypto.subtle.digest("SHA-256", b))
+    .then((d) => [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join(""));
+  // A new version of either builds anew. null when it cannot be told: nothing is read or saved.
+  const key = async (sig) => {
+    if (!sig) return null;
+    code ||= Promise.all([sha($('script[src*="catalog.js"]').src, "force-cache"), sha("/catalog-worker.js", "no-cache")])
+      .then((h) => h.join(" "), () => null);
+    const c = await code;
+    return c && c + "\n" + sig;
+  };
+  const get = async (sig) => {
+    const [o, want] = await Promise.all([db(), key(sig)]);
+    if (!o || !want) return null;
+    return new Promise((res) => {
+      try {
+        const t = o.d.transaction("built", "readonly"), s = t.objectStore("built"), k = s.get("key");
+        let cat = null;
+        k.onsuccess = () => { if (k.result === want) { const r = s.get("cat"); r.onsuccess = () => { cat = r.result; }; } };
+        t.oncomplete = () => res(cat);
+        t.onerror = t.onabort = () => res(null);
+      } catch { res(null); }
+    });
+  };
+  // What a catalog of `sig` is saved under: { key, born }, or null when nothing can be saved.
+  const stamp = async (sig) => {
+    const [o, k] = await Promise.all([db(), key(sig)]);
+    return o && k ? { key: k, born: o.born } : null;
+  };
+  // Throws on a database wiped since it was opened (closed by onversionchange): nothing is saved then.
+  const put = async (sig, cat) => {
+    const [o, k] = await Promise.all([db(), key(sig)]);
+    if (!o || !k) return;
+    try {
+      const s = o.d.transaction("built", "readwrite").objectStore("built");
+      s.put(cat, "cat");
+      s.put(k, "key");
+    } catch {}
+  };
+  return { get, stamp, put };
+})();
+// A catalog built or read for the suppliers of `sig` becomes the current one, if they are still the ones loaded.
+function catTake(cat, sig, src, del) {
+  if (sig ? catSig() !== sig : state.supplier !== src || state.supdeleted !== del) return false;
+  // builder() loads the places of manufacture from the maker records (useManufacturing), which madeOf reads.
+  window.GenbidCatalog.builder(supAll());
+  catMemo = { src: state.supplier, del: state.supdeleted, sig, cat };
+  return true;
+}
+// The saved catalog of the suppliers now loaded becomes the current one. Resolves to whether the catalog is ready.
+let catLoading = { sig: null, p: null };
+function catRestore() {
+  if (catReady()) return Promise.resolve(true);
+  const sig = catSig();
+  if (!sig || !window.GenbidCatalog?.builder) return Promise.resolve(false);
+  if (catLoading.sig !== sig) {
+    const p = catStore.get(sig).then((cat) => {
+      if (catLoading.p === p) catLoading = { sig: null, p: null };
+      if (cat && !catReady()) catTake(cat, sig);
+      return catReady();
+    });
+    catLoading = { sig, p };
+  }
+  return catLoading.p;
+}
+// The build running in catalog-worker.js: { sig, src, del, p, stop }. One at a time; one for older suppliers is stopped.
+let catJob = null;
+function catWork() {
+  const sig = catSig(), src = state.supplier, del = state.supdeleted;
+  if (catJob && (sig ? catJob.sig === sig : catJob.src === src && catJob.del === del)) return catJob.p;
+  catJob?.stop();
+  const job = (catJob = { sig, src, del });
+  job.p = new Promise((done) => {
+    let w = null, timer = 0;
+    const end = () => { if (catJob === job) catJob = null; done(); };
+    const quit = () => { w?.terminate(); clearTimeout(timer); };
+    // No worker, or it failed: built here, the page held until done (its spinner is painted first). Not for a stopped
+    // job: a worker terminated while loading can still report an error afterwards.
+    const here = () => { if (catJob !== job) return; quit(); timer = setTimeout(() => { catalog(); end(); }, 50); };
+    job.stop = () => { quit(); end(); };
+    if (!window.GenbidCatalog || !window.Worker) return here();
+    const suppliers = supAll();
+    try { w = new Worker("/catalog-worker.js"); } catch { return here(); }
+    w.onerror = (e) => { e.preventDefault(); here(); };
+    // The worker saves only a catalog the page has taken: told so, it saves and closes itself (not terminated here).
+    let stamp = null;
+    w.onmessage = ({ data }) => {
+      if (!data.cat) return here();
+      if (catTake(data.cat, sig, src, del) && stamp) w.postMessage({ save: stamp }); else w.terminate();
+      end();
+    };
+    catStore.stamp(sig).then((s) => { if (catJob !== job) return; stamp = s; w.postMessage({ suppliers }); });
+  });
+  return job.p;
+}
+// The suppliers changed: a running build for older ones is stopped; one for the new ones starts at once, unless the
+// current catalog already fits them.
+function catRecheck() {
+  if (!catJob) return;
+  if (!catReady()) catWork();
+  else if (catJob.sig !== catSig()) catJob.stop();
+}
+// The catalog of the suppliers now loaded: the saved one, else built in the worker. Resolves once it is the current one.
+async function catEnsure(onBuild) {
+  while (!catReady()) {
+    if (await catRestore()) return;
+    onBuild?.();
+    await catWork();
+  }
+}
+// Once the Nhà cung cấp or a screen with catalog links opens, the catalog is got ready, so opening it is quick.
+let catWarming = null;
+function catWarm() {
+  if (!window.GenbidCatalog?.builder || !supLoaded() || catReady() || catWarming) return;
+  catWarming = catEnsure().then(() => { catWarming = null; partsFill(); });
+}
+// The current catalog. Screens wait for catEnsure() first: a build here holds the page for many seconds.
 function catalog() {
-  if (catMemo.src !== state.supplier || catMemo.del !== state.supdeleted) {
-    const C = window.GenbidCatalog, part = catBuild?.src === state.supplier && catBuild.del === state.supdeleted ? catBuild.b : null;
-    catMemo = { src: state.supplier, del: state.supdeleted, cat: part ? (part.step(), part.result()) : C ? C.build(supAll()) : { engines: [], alternators: [], controllers: [] } };
+  if (!catReady()) {
+    const C = window.GenbidCatalog, sig = C ? catSig() : null;
+    const cat = C ? C.build(supAll()) : { engines: [], alternators: [], controllers: [] };
+    catMemo = { src: state.supplier, del: state.supdeleted, sig, cat };
+    // Saved a little later, so the screen that waited for it draws first.
+    if (sig) setTimeout(() => {
+      if (!catReady() || catMemo.cat !== cat) return; // the suppliers have changed since
+      // With the filters' origins, as the worker saves it.
+      for (const e of [...cat.engines, ...cat.alternators, ...cat.controllers]) e.origin = catOriginOf(e);
+      catStore.put(sig, cat);
+    }, 500);
   }
   return catMemo.cat;
 }
@@ -3950,7 +4080,7 @@ function openCatalog(kind, key, from = null, q = null, name = null) {
 }
 // Nước của thương hiệu và nơi sản xuất (web/catalog.js brandOf / madeOf; Khoa, 2026-11-17): "?" là nguồn không cho biết.
 const catOrigin = new WeakMap();
-const catOriginOf = (e) => { if (!catOrigin.has(e)) { const b = window.GenbidCatalog.brandOf(e); catOrigin.set(e, { brand: b.length ? b : ["?"], made: window.GenbidCatalog.madeOf(e) }); } return catOrigin.get(e); };
+const catOriginOf = (e) => { if (e.origin) return e.origin; /* computed by catalog-worker.js */ if (!catOrigin.has(e)) { const b = window.GenbidCatalog.brandOf(e); catOrigin.set(e, { brand: b.length ? b : ["?"], made: window.GenbidCatalog.madeOf(e) }); } return catOrigin.get(e); };
 const catCountry = (c) => SUP_COUNTRY[c] || c;
 function catMatches(e, f = catView) {
   const q = f.q.trim().toLowerCase();
@@ -3968,11 +4098,13 @@ function renderCatalog() {
   const body = $("#catBody");
   if (!body) return;
   if (supWait()) { body.innerHTML = supWait(); return; }
-  // The first build holds the page for a few seconds: the spinner is painted first.
+  // The catalog saved on this device, else built in the background (catEnsure).
   if (!catReady()) {
     if (!body.querySelector(".catwait")) {
-      body.innerHTML = h`<div class="mscroll catwait loading">${raw(progress("Đang dựng danh mục..."))}</div>`;
-      window.genbidBusy(new Promise((done) => setTimeout(() => { if (body.isConnected) { catalog(); renderCatalog(); } done(); }, 50)));
+      const wait = (text) => { body.innerHTML = h`<div class="mscroll catwait loading">${raw(progress(text))}</div>`; };
+      wait("Đang mở danh mục...");
+      window.genbidBusy(catEnsure(() => { if (body.isConnected) wait("Đang dựng danh mục..."); })
+        .then(() => { if (body.isConnected) renderCatalog(); }));
     }
     return;
   }
