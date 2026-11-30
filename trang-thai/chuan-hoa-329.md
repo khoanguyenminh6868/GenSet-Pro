@@ -1,7 +1,6 @@
-- 2026-11-30 ~16:30 UTC (phiên con trên máy Khoa): DỪNG vì hết hạn mức. Không merge, PR vẫn nháp.
+- 2026-11-30 ~16:30 UTC (phiên con trên máy Khoa): XONG việc được giao. Không merge, PR vẫn nháp.
 - #1271 XONG: đầu nhánh 2ab22a0, gộp main tới #1269, "Aftercooled" → charge_cooling (4); verify 0 lỗi, 2.054 test đạt; chưa chuẩn 329 → 66, sai 120→120, cần xác nhận 11→11, khac 13→13; thân PR đã cập nhật.
 - Soát độc lập: nghiem-thu/chuan-hoa-329-gia-tri.tsv (571 dòng; gốc 2787de5).
-- #1274: đã gộp main (6194424, không xung đột) và push; CÒN: test / verify / spec-value-check (số trước→sau) + cập nhật thân PR; vẫn CHỜ ĐO TOP 30.
-- Test #1274 đang chạy nền lúc dừng (log trong scratchpad phiên, có thể mất theo phiên): coi như chưa có kết quả.
-- Worktree wt-329-a, wt-329-b CHƯA xoá (git worktree remove --force).
+- #1274 XONG: đầu nhánh 6194424; verify 0 lỗi, 2.044 + web 220 test đạt; chưa chuẩn 329, sai 120, cần xác nhận 11→0, khac 13→0; thân PR đã cập nhật; CHỜ ĐO TOP 30.
+- Worktree wt-329-a, wt-329-b đã xoá.
 - Chờ Khoa: googol khối lượng (đã duyệt giữ như PR theo brief) — không còn câu mới.
