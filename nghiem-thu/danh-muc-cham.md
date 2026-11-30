@@ -8,15 +8,11 @@ TÓM TẮT
 - 140 s quan sát 30/11 ≈ hai lần dựng: lần 1 (giây 18 → 60, ~42 s) bị BỎ vì khoá NCC (`catSig`) đổi giữa chừng; lần 2 dựng lại
   TỪ ĐẦU (giây 60 → ~155, ~95 s, máy bận). Ba mục `/catalog-worker.js` = 1 fetch băm của `catStore` (giây 16) + 2 Worker (18, 60):
   đã xác nhận trên Edge cục bộ mỗi lần dựng tạo đúng hai mục (fetch + "other"). Không có lần nào quá hạn 3 phút.
-- Điều kích lần dựng lại ở giây 60: chỉ `catRecheck` / `catWork` dừng bản dựng, và chỉ khi `catSig` đổi (updated_at của NCC /
-  supdeleted). Lượt `supplier-publish` 22:42–22:45Z KHÔNG ghi NCC ("No supplier record added or changed"), nên nghi nhất là
-  `catchUp` của shim.js (trang bắt đầu dựng trên bản NCC cũ trong IndexedDB, rồi bản mới từ máy chủ về → khoá đổi) hoặc bot
-  ghi NCC qua realtime. CHƯA ĐO trên trang thật (phiên này không đăng nhập web thật).
-- Bản lưu hoạt động: lần mở sau F5 có bản lưu mất 1,8 s (Edge cục bộ). Nhưng khoá là MỘT khoá cho cả danh mục: mọi NCC đổi
-  (dù 1 NCC) hoặc mọi deploy đổi `catalog.js` đều làm mất bản lưu của mọi người → dựng lại toàn bộ. 30/11 có 5 commit đổi
-  `catalog.js` (20–25/11: 8–15 commit/ngày), 0 commit đổi `suppliers/cn`; NCC do bot ghi lên web: chưa đếm được (cần Supabase).
-- Không PR nào gần đây làm chậm rõ: đo thời gian CPU `build()` cùng dữ liệu main ở 8 commit từ 24/11 tới main: 50–72 s CPU,
-  dao động theo tải máy, không có bước nhảy theo PR (các PR 30/11 #1269/#1271/#1275/#1279/#1281 không đụng `catalog.js`).
+- Kẻ đổi khoá ở giây 60 (chỉ khi `catSig` đổi mới dừng bản dựng): lượt `supplier-publish` 22:42–22:45Z KHÔNG ghi NCC; nghi nhất
+  `catchUp` của shim.js (dựng trên bản NCC cũ trong máy, bản mới về) hoặc bot ghi NCC. CHƯA ĐO trên trang thật (không đăng nhập).
+- Bản lưu chạy (F5 có bản lưu: 1,8 s) nhưng là MỘT khoá cho cả danh mục: 1 NCC đổi hay 1 deploy đổi `catalog.js` → mọi người
+  dựng lại toàn bộ (30/11: 5 commit đổi `catalog.js`; 20–25/11: 8–15/ngày; NCC bot ghi/ngày: chưa đếm, cần Supabase).
+- Không PR gần đây nào làm chậm rõ: CPU `build()` ở 8 commit 24/11 → main: 50–72 s, trong nhiễu tải máy.
 
 3 ĐỀ XUẤT ĐẦU
 1. Bản lưu theo TỪNG NCC (kết quả đọc `rowsOf` khoá id + updated_at + băm mã): đo thử dựng lại khi 1 NCC đổi 4,8 s thay vì
