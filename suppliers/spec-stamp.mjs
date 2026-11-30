@@ -105,17 +105,34 @@ export async function writeStamp(SB, H, data, { fetch: f = fetch } = {}) {
   if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`);
 }
 
-export async function run(mode, { dry = false, env = process.env, fetch: f = fetch, log = console.log, commit = null, readers = null, git = null, now = () => new Date().toISOString() } = {}) {
+// Thử lại vài lần cho lỗi thoáng qua (mạng, 5xx); vẫn lỗi thì ném lỗi cuối.
+export async function retry(fn, { tries = 3, delayMs = 5000, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), log = () => {} } = {}) {
+  let last;
+  for (let i = 1; i <= tries; i++) {
+    try { return await fn(); } catch (e) {
+      last = e;
+      log(`lần ${i}/${tries} lỗi: ${String(e?.message || e)}`);
+      if (i < tries) await sleep(delayMs * i);
+    }
+  }
+  throw last;
+}
+
+export async function run(mode, { dry = false, env = process.env, fetch: f = fetch, log = console.log, commit = null, readers = null, git = null, now = () => new Date().toISOString(), sleep, delayMs } = {}) {
   const SB = env.SUPABASE_URL, KEY = env.SUPABASE_SERVICE_ROLE_KEY;
   if (!SB || !KEY) { log("Không có SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY: bỏ qua."); return null; }
   const H = { apikey: KEY, Authorization: `Bearer ${KEY}` }, write = !dry && env.SPEC_STD_PUBLISH === "1";
-  const prev = await readStamp(SB, H, { fetch: f });
   if (mode === "begin") {
-    const data = writingOf(prev, now());
-    log(`${META_ID}: đặt state "writing"${write ? "" : " (chưa ghi: SPEC_STD_PUBLISH chưa bật hoặc --dry)"}.`);
-    if (write) await writeStamp(SB, H, data, { fetch: f });
-    return data;
+    // Bước bắt đầu thử lại (lỗi đọc dấu thoáng qua không được chặn việc đăng NCC; xem supplier-publish.yml).
+    return retry(async () => {
+      const prev = await readStamp(SB, H, { fetch: f });
+      const data = writingOf(prev, now());
+      log(`${META_ID}: đặt state "writing"${write ? "" : " (chưa ghi: SPEC_STD_PUBLISH chưa bật hoặc --dry)"}.`);
+      if (write) await writeStamp(SB, H, data, { fetch: f });
+      return data;
+    }, { log, sleep, delayMs });
   }
+  const prev = await readStamp(SB, H, { fetch: f });
   const { web, fetched, bytes } = await webSuppliers(SB, H, prev, { fetch: f });
   const data = stampOf({ commit, readers: readers || readersOf(), git: git || gitRecords(), web, at: now() });
   const size = Buffer.byteLength(JSON.stringify(data));

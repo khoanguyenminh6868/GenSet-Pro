@@ -103,18 +103,22 @@ const oldPath = async (page, why) => {
   await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
   await expect(cell(page, "4BT39G2")).not.toContainText("4 / 6");
   await expect(cell(page, "1104C44TAG2")).not.toContainText("Số xi lanh");
-  await expect(page.locator("#catList .note").first()).toContainText(`Bản chuẩn đang cập nhật (${why}`);
-  await expect(page.locator("#catList .note").first()).toContainText("chép nguyên văn");
+  const note = page.locator("#catList .note").first();
+  await expect(note).toContainText(why);
+  await expect(note).toContainText("chép nguyên văn");
+  await expect(note).toContainText("Tải lại trang để kiểm lại");
   await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
-  await expect(page.locator("#catBody .note").first()).toContainText("Bản chuẩn đang cập nhật");
+  await expect(page.locator("#catBody .note").first()).toContainText(why);
   await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).not.toContainText("bản chuẩn");
 };
+const OK_READERS = { "web/catalog.js": "auto" };
 const STAMP_CASES = [
-  ["NCC trên trang chưa vào dấu (Tìm NCC ghi lên web trước khi PR merge)", { specstdMeta: { v: 1, state: "done", at: "t", readers: {}, ahead: [], suppliers: {} } }, "có nhà cung cấp đổi sau lần đăng bản chuẩn"],
-  ["dấu đang writing (workflow đang đăng)", { specstdMeta: { v: 1, state: "writing", at: "t", suppliers: {} } }, "bản chuẩn đang được đăng lại"],
-  ["dấu đổi giữa lúc tải nhóm", { specstdMetaHead: { state: "writing", at: "t2" } }, "bản chuẩn đang được đăng lại"],
-  ["chưa có dấu", { specstdMeta: null }, "chưa có dấu phiên bản"],
-  ["mã đọc web/* khác mã đã dựng bản chuẩn", { specstdMeta: { v: 1, state: "done", at: "t", readers: { "web/catalog.js": "a" }, ahead: [], suppliers: "auto" }, readers: { "web/catalog.js": "b" } }, "mã đọc của trang khác"],
+  ["NCC trên trang chưa vào dấu (Tìm NCC ghi lên web trước khi PR merge)", { specstdMeta: { v: 1, state: "done", at: "t", readers: OK_READERS, ahead: [], suppliers: {} } }, "Có nhà cung cấp vừa sửa trên web, bản chuẩn chưa tính tới"],
+  ["dấu đang writing (workflow đang đăng)", { specstdMeta: { v: 1, state: "writing", at: "t", suppliers: {} } }, "Bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong"],
+  ["dấu đổi giữa lúc tải nhóm", { specstdMetaHead: { state: "writing", at: "t2" } }, "Bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong"],
+  ["chưa có dấu", { specstdMeta: null }, "Chưa có bản chuẩn."],
+  ["mã đọc web/* khác mã đã dựng bản chuẩn", { specstdMeta: { v: 1, state: "done", at: "t", readers: { "web/catalog.js": "a" }, ahead: [], suppliers: "auto" }, readers: { "web/catalog.js": "b" } }, "Web và bản chuẩn khác phiên bản mã"],
+  ["trang không đưa được mã đọc (A8: không so được thì lệch)", { readers: null }, "Chưa so được trang với bản chuẩn"],
 ];
 for (const [name, patch, why] of STAMP_CASES) {
   test.describe(`khác dấu: ${name}`, () => {
@@ -125,6 +129,28 @@ for (const [name, patch, why] of STAMP_CASES) {
       await ready(page);
       await oldPath(page, why);
       expect((await calls(page)).length).toBe(3);
+    });
+  });
+}
+// Đọc dấu / băm mã đọc lỗi: không im lặng (A2).
+const ERR_CASES = [
+  ["API dấu lỗi", { specstdMeta: "fail" }, 0],
+  ["băm mã đọc lỗi", { readers: "fail" }, 0],
+  ["đọc lại phần đầu của dấu lỗi", { specstdHeadFail: true }, 3],
+];
+for (const [name, patch, nCalls] of ERR_CASES) {
+  test.describe(`lỗi dấu: ${name}`, () => {
+    test.use({ patch: { specstd: STD, ...patch } });
+    test("đường cũ + dòng ghi chú, dặn tải lại trang", async ({ page }) => {
+      test.setTimeout(120000);
+      await page.goto("/#dong-co");
+      await ready(page);
+      await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
+      await expect(cell(page, "4BT39G2")).not.toContainText("4 / 6");
+      const note = page.locator("#catList .note").first();
+      await expect(note).toContainText("Không đọc được dấu phiên bản của bản chuẩn");
+      await expect(note).toContainText("tải lại trang để thử lại");
+      expect((await calls(page)).length).toBe(nCalls);
     });
   });
 }

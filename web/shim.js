@@ -542,11 +542,12 @@
     return r.json();
   };
   // sha256 (first 16 hex) of the page's own reader files, CRLF → LF, the way suppliers/stamp-gate.mjs textHash hashes them:
-  // { "web/catalog.js": hash, … } for `paths` (GenbidSpecStd.WEB_READERS). Same URLs as the <script> tags, so mostly cached.
+  // { "web/catalog.js": hash, … } for `paths` (GenbidSpecStd.WEB_READERS). `cache: "force-cache"` like catStore.sha in index.html:
+  // the copy the page's <script> tags loaded (same URLs), not a newer one a deployment put on the server since.
   window.genbidReaderHashes = async (paths) => {
     const out = {};
     for (const p of paths) {
-      const r = await fetch(`/${p.replace(/^web\//, "")}`);
+      const r = await fetch(`/${p.replace(/^web\//, "")}`, { cache: "force-cache" });
       if (!r.ok) throw { message: `${p}: HTTP ${r.status}` };
       const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode((await r.text()).replace(/\r\n/g, "\n")));
       out[p] = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);

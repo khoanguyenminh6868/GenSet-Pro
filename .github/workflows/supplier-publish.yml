@@ -11,7 +11,8 @@ on:
     # đọc thì "lấy lại data"): without these paths a PR that only touches a reader left spec_std stale until the next cn/ push.
     paths: ['suppliers/cn/**', 'suppliers/row-flags.mjs', 'suppliers/spec-diff.mjs', 'web/catalog.js', 'web/spec-norm.js', 'web/conversions.js', 'web/spec-std.js',
             'suppliers/spec-standard.mjs', 'suppliers/spec-fields.json', 'suppliers/ratings.mjs', 'suppliers/config-bot.mjs', 'suppliers/ctl-module.mjs',
-            'suppliers/controllers-features.mjs', 'suppliers/controllers-features-loai.json', 'suppliers/one-source.json', 'suppliers/one-source-rules.mjs']
+            'suppliers/controllers-features.mjs', 'suppliers/controllers-features-loai.json', 'suppliers/one-source.json', 'suppliers/one-source-rules.mjs',
+            'suppliers/verify.mjs']
 
 concurrency:
   group: supplier-publish
@@ -30,7 +31,12 @@ jobs:
       # Dấu phiên bản chung (Q1 bước 5, Khoa 30/11/2026: "dữ liệu chỉ là 1, không được lệch"; suppliers/spec-stamp.mjs): trước
       # khi NCC / bản chuẩn đổi, dòng spec_std meta:current chuyển "writing" → trang và bot không dùng bản chuẩn cho tới bước
       # "Spec stamp" cuối lượt. Lượt lỗi giữa chừng thì dấu ở "writing" (thấy lệch, không trộn). Ghi thật khi SPEC_STD_PUBLISH = 1.
+      # Bước này tự thử lại 3 lần; vẫn lỗi thì KHÔNG chặn việc đăng NCC (Publish, Row flags vẫn chạy): dấu cũ giữ nguyên "done" nên
+      # trang / bot tự thấy NCC vừa đăng có updated_at khác dấu và về đường cũ. Khi đó các bước dựng bản chuẩn (Spec standard,
+      # Spec stamp, Spec value gate) KHÔNG chạy (if: begin thành công) và bước cuối "Spec stamp (kiểm bước bắt đầu)" làm lượt đỏ.
       - name: Spec stamp (bắt đầu)
+        id: stamp_begin
+        continue-on-error: true
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
@@ -65,7 +71,9 @@ jobs:
       # Bản chuẩn thông số (bảng riêng spec_std, spec-fields.json; Khoa 24/11/2026: không realtime, không activity_log,
       # không ghi vào docs). Chưa nơi nào đọc. Ghi thật CHỈ khi biến repo SPEC_STD_PUBLISH = 1 VÀ bảng đã được tạo tay
       # (web/supabase/schema.sql); chưa bật thì chỉ in số doc sẽ ghi và tổng byte.
+      # Chỉ chạy khi bước "Spec stamp (bắt đầu)" thành công: không đổi bản chuẩn khi dấu chưa chuyển "writing".
       - name: Spec standard
+        if: steps.stamp_begin.outcome == 'success'
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
@@ -73,18 +81,20 @@ jobs:
         run: |
           if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then echo "Supabase secrets not set; skipping."; exit 0; fi
           if [ "$SPEC_STD_PUBLISH" = "1" ]; then node suppliers/spec-standard.mjs --post; else node suppliers/spec-standard.mjs --post --dry; fi
-      # Giá trị sai MỚI của bản chuẩn (Khoa 24/11/2026: "cảnh báo cho anh biết để quyết định"). Chạy bộ kiểm giá trị, so với
-      # doc specvalue/current của lần trước, in vi phạm mới vào tóm tắt của lượt chạy (+ ::warning::). KHÔNG chặn đăng, không
-      # sửa dữ liệu: lỗi hay có ca mới đều không làm workflow đỏ. Lần đầu chỉ lưu mốc. Tắt: biến repo SPEC_VALUE_GATE = 0.
-      # Dấu phiên bản "done": chạy chỉ khi mọi bước trên thành công (mặc định của GitHub Actions). Ghi commit, sha256 các tệp
-      # mã đọc (READERS của web/spec-std.js) và updated_at của từng NCC trên web mà bản ghi y bản trong cn/ của commit này.
+      # Dấu phiên bản "done": chạy chỉ khi bước bắt đầu và mọi bước trên thành công. Ghi commit, sha256 các tệp mã đọc (READERS
+      # của web/spec-std.js) và updated_at của từng NCC trên web mà bản ghi y bản trong cn/ của commit này.
       - name: Spec stamp
+        if: steps.stamp_begin.outcome == 'success'
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           SPEC_STD_PUBLISH: ${{ vars.SPEC_STD_PUBLISH }}
         run: node suppliers/spec-stamp.mjs --done
+      # Giá trị sai MỚI của bản chuẩn (Khoa 24/11/2026: "cảnh báo cho anh biết để quyết định"). Chạy bộ kiểm giá trị, so với
+      # doc specvalue/current của lần trước, in vi phạm mới vào tóm tắt của lượt chạy (+ ::warning::). KHÔNG chặn đăng, không
+      # sửa dữ liệu: lỗi hay có ca mới đều không làm workflow đỏ. Lần đầu chỉ lưu mốc. Tắt: biến repo SPEC_VALUE_GATE = 0.
       - name: Spec value gate
+        if: steps.stamp_begin.outcome == 'success'
         continue-on-error: true
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -94,3 +104,9 @@ jobs:
           if [ "$SPEC_VALUE_GATE" = "0" ]; then echo "Tắt bằng SPEC_VALUE_GATE=0."; exit 0; fi
           if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then echo "Supabase secrets not set; skipping."; exit 0; fi
           node suppliers/spec-value-gate.mjs
+      # Bước bắt đầu lỗi (đã thử lại 3 lần) thì lượt vẫn đăng NCC nhưng KHÔNG dựng bản chuẩn; đánh dấu lượt đỏ để có người xem.
+      - name: Spec stamp (kiểm bước bắt đầu)
+        if: always() && steps.stamp_begin.outcome == 'failure'
+        run: |
+          echo "::error::Không đặt được dấu 'writing' (đã thử lại): NCC đã đăng nhưng bản chuẩn và dấu 'done' KHÔNG được dựng lại. Trang và bot tự về đường cũ cho NCC vừa đổi. Chạy lại workflow."
+          exit 1

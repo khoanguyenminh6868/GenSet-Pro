@@ -130,23 +130,76 @@ test("stampCheck: khớp; không dấu; writing; NCC mới / đổi (đăng dở
   assert.deepEqual(S.stampCheck(STAMP, { suppliers: [{ id: "a", u: "2026-11-30T10:00:00.123+00:00" }, { id: "b", u: T1 }], readers: R_OK }), { ok: true, reason: null, readers: [], stale: [] });
   assert.equal(S.stampCheck(null).reason, "none");
   assert.equal(S.stampCheck({ ...STAMP, state: "writing" }, { suppliers: [] }).reason, "writing");
-  const c = S.stampCheck(STAMP, { suppliers: [{ id: "a", u: T2 }, { id: "c", u: T2 }, { id: "n", u: T1 }, { id: "b", u: undefined }] });
+  const c = S.stampCheck(STAMP, { suppliers: [{ id: "a", u: T2 }, { id: "c", u: T2 }, { id: "n", u: T1 }, { id: "b", u: undefined }], readers: R_OK });
   assert.equal(c.reason, "suppliers");
   assert.deepEqual(c.stale, [{ id: "a", why: "changed" }, { id: "c", why: "ahead" }, { id: "n", why: "new" }, { id: "b", why: "changed" }]);
   const r = S.stampCheck(STAMP, { suppliers: [{ id: "a", u: T1 }], readers: { ...R_OK, "suppliers/config-bot.mjs": "khac", "web/spec-std.js": "x" } });
   assert.equal(r.reason, "readers");
   assert.deepEqual(r.readers, ["suppliers/config-bot.mjs", "web/spec-std.js"]);
-  assert.equal(S.stampCheck(STAMP, { suppliers: [{ id: "constructor", u: T1 }] }).stale[0].why, "new", "khoá của Object.prototype không khớp nhầm");
+  assert.equal(S.stampCheck(STAMP, { suppliers: [{ id: "constructor", u: T1 }], readers: R_OK }).stale[0].why, "new", "khoá của Object.prototype không khớp nhầm");
+});
+
+test("stampCheck A8: bên đọc không đưa được mã đọc (null / {}) hoặc danh sách NCC (thiếu / rỗng) thì LỆCH 'reader-empty', không phải cùng dấu", () => {
+  const sup = [{ id: "a", u: T1 }, { id: "b", u: T1 }];
+  for (const readers of [null, undefined, {}]) {
+    const c = S.stampCheck(STAMP, { suppliers: sup, readers });
+    assert.equal(c.ok, false);
+    assert.equal(c.reason, "reader-empty");
+  }
+  for (const suppliers of [[], undefined, null]) {
+    const c = S.stampCheck(STAMP, { suppliers, readers: R_OK });
+    assert.equal(c.ok, false);
+    assert.equal(c.reason, "reader-empty");
+  }
+  assert.equal(S.stampCheck(STAMP, { suppliers: sup, readers: R_OK }).ok, true);
+  // Lý do riêng đứng sau "none" / "writing" (những lý do đó đúng bất kể bên đọc).
+  assert.equal(S.stampCheck(null, { suppliers: [], readers: null }).reason, "none");
+  assert.equal(S.stampCheck({ ...STAMP, state: "writing" }, { suppliers: [], readers: null }).reason, "writing");
+  // Dấu có mã rỗng mà bên đọc có mã thì lệch mã (không phải reader-empty).
+  assert.equal(S.stampCheck({ ...STAMP, readers: {} }, { suppliers: sup, readers: R_OK }).reason, "readers");
+});
+
+test("A7: --begin thử lại lỗi thoáng qua rồi ghi 'writing'; lỗi mãi thì ném lỗi (workflow: bước đó thất bại nhưng không chặn Publish)", async () => {
+  const sleeps = [];
+  let fails = 2;
+  const sb = fakeSb({ docs: [], meta: { v: 1, state: "done", suppliers: {} } });
+  const flaky = async (url, init) => { if (init?.method !== "POST" && fails-- > 0) return new Response("bad gateway", { status: 502 }); return sb.f(url, init); };
+  const out = await run("begin", { env: { ...ENV, SPEC_STD_PUBLISH: "1" }, fetch: flaky, log: () => {}, now: () => "t", sleep: async (ms) => { sleeps.push(ms); } });
+  assert.equal(out.state, "writing");
+  assert.equal(sb.writes.length, 1);
+  assert.equal(sleeps.length, 2);
+  const dead = async () => new Response("down", { status: 503 });
+  sleeps.length = 0;
+  await assert.rejects(run("begin", { env: { ...ENV, SPEC_STD_PUBLISH: "1" }, fetch: dead, log: () => {}, sleep: async (ms) => { sleeps.push(ms); } }), /HTTP 503/);
+  assert.equal(sleeps.length, 2, "3 lần thử, nghỉ giữa các lần");
+});
+
+test("A7 workflow: Publish không phụ thuộc bước bắt đầu; Spec standard / Spec stamp / Spec value gate chỉ chạy khi bước bắt đầu thành công; bước cuối làm lượt đỏ khi nó lỗi", () => {
+  const yml = fs.readFileSync(path.join(ROOT, ".github", "workflows", "supplier-publish.yml"), "utf8");
+  const block = (name) => { const i = yml.indexOf(`- name: ${name}\n`); assert.ok(i >= 0, name); const j = yml.indexOf("\n      - name:", i + 1); return yml.slice(i, j < 0 ? undefined : j); };
+  assert.match(block("Spec stamp (bắt đầu)"), /id: stamp_begin\n\s+continue-on-error: true/);
+  assert.doesNotMatch(block("Publish"), /\bif:/);
+  assert.doesNotMatch(block("Row flags"), /\bif:/);
+  for (const n of ["Spec standard", "Spec stamp", "Spec value gate"]) assert.match(block(n), /if: steps\.stamp_begin\.outcome == 'success'/, n);
+  assert.match(block("Spec stamp (kiểm bước bắt đầu)"), /if: always\(\) && steps\.stamp_begin\.outcome == 'failure'[\s\S]*exit 1/);
+  // A9: chú thích của bước nằm NGAY trên bước đó.
+  assert.match(yml, /# Giá trị sai MỚI[\s\S]*?\n      - name: Spec value gate\n/);
+  assert.ok(yml.indexOf("# Giá trị sai MỚI") > yml.indexOf("- name: Spec stamp\n"));
+  assert.doesNotMatch(yml.slice(yml.indexOf("# Giá trị sai MỚI"), yml.indexOf("- name: Spec value gate\n")), /- name:/);
 });
 
 test("gateOf: chỉ lệch NCC thì có danh sách bỏ (Q1-A b); mã khác / writing / không dấu thì drop = null (không dùng được bản chuẩn)", () => {
   const stamps = [{ id: "a", updated_at: T1 }, { id: "n", updated_at: T1 }];
   const g = gateOf(STAMP, stamps, R_OK);
   assert.deepEqual(g.drop, ["n"]);
-  assert.match(noteOf(g), /^1 NCC chưa vào bản chuẩn, lượt này chạy không có: n \(chưa có trong bản chuẩn\)$/);
+  // A1: mỗi lý do một câu đúng sự thật.
+  assert.equal(noteOf(g), "Có nhà cung cấp vừa sửa trên web, bản chuẩn chưa tính tới; lượt này chạy không có 1 nhà cung cấp đó: n (mới trên web, chưa có trong bản chuẩn)");
   assert.equal(gateOf(STAMP, stamps, { ...R_OK, "web/catalog.js": "x" }).drop, null);
-  assert.match(noteOf(gateOf(STAMP, stamps, { ...R_OK, "web/catalog.js": "x" })), /mã đọc của máy bot khác .*web\/catalog\.js/);
+  assert.match(noteOf(gateOf(STAMP, stamps, { ...R_OK, "web/catalog.js": "x" })), /^Không dùng được bản chuẩn, lượt này chạy đường cũ: máy bot và bản chuẩn khác phiên bản mã \(web\/catalog\.js\)$/);
   assert.equal(gateOf({ ...STAMP, state: "writing" }, stamps, R_OK).drop, null);
+  assert.match(noteOf(gateOf({ ...STAMP, state: "writing" }, stamps, R_OK)), /bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong/);
+  assert.match(noteOf(gateOf(null, stamps, R_OK)), /chưa có bản chuẩn$/);
+  assert.match(noteOf(gateOf(STAMP, [], R_OK)), /không so được/);
   assert.deepEqual(gateOf(STAMP, [{ id: "a", updated_at: T1 }], R_OK).drop, []);
 });
 
@@ -170,9 +223,11 @@ test("waitGate hết hạn: NCC lệch → danh sách bỏ + câu ghi rõ; đọ
   assert.equal(r.timedOut, true);
   assert.ok(c.now() <= WAIT_MS);
   assert.deepEqual(r.gate.drop, ["a"]);
-  assert.match(r.note, /a \(đổi sau lần đăng bản chuẩn\)/);
+  assert.match(r.note, /a \(sửa sau lần đăng bản chuẩn\)/);
   c = clock();
   const e = await waitGate({ ...c, stamp: async () => { throw new Error("HTTP 502"); }, stamps: async () => [], readers: async () => R_OK });
   assert.equal(e.gate.drop, null);
   assert.equal(e.gate.error, "HTTP 502");
+  assert.equal(e.timedOut, true, "hết hạn chờ thì trả kết quả, không ném lỗi, không dừng lượt (quyết định 2 của Khoa 30/11)");
+  assert.match(e.note, /chạy đường cũ: không đọc được dấu phiên bản của bản chuẩn/);
 });

@@ -4089,18 +4089,21 @@ function specStdOf(part) {
   // Dấu phiên bản chung (Q1, Khoa 30/11/2026 "dữ liệu chỉ là 1, không được lệch"): đọc dấu TRƯỚC, tải nhóm, rồi đọc lại phần
   // đầu của dấu; dấu đổi giữa chừng (workflow đang đăng) → coi như khác dấu (`moved`), không dùng bản chuẩn của lần tải này.
   specStd[part] = (async () => {
-    const meta = window.genbidSpecStdMeta ? await window.genbidSpecStdMeta(false) : null;
-    const readers = window.genbidReaderHashes ? await window.genbidReaderHashes(S.WEB_READERS) : null;
+    // Lỗi đọc dấu / băm mã đọc (khác lỗi tải nhóm) được ghi lại để màn hiện dòng ghi chú, không im lặng (`specStdErr`).
+    const stamp = async (fn) => { try { return await fn(); } catch (e) { specStdErr[part] = "stamp"; throw e; } };
+    const meta = window.genbidSpecStdMeta ? await stamp(() => window.genbidSpecStdMeta(false)) : null;
+    const readers = window.genbidReaderHashes ? await stamp(() => window.genbidReaderHashes(S.WEB_READERS)) : null;
     const lists = await Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids)));
-    const head = meta ? await window.genbidSpecStdMeta(true) : null;
+    const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();
     for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) Object.assign(cur.fields, r.fields); else m.set(r.key, { ...r, fields: { ...r.fields } }); }
     specStdStamp[part] = { meta, readers, moved: !!meta && (!head || head.at !== meta.at || head.state !== meta.state) };
     specStd[part] = m;
     catStdRedraw(part);
-  })().catch(() => { specStd[part] = "error"; });
+  })().catch(() => { specStd[part] = "error"; if (specStdErr[part]) catStdRedraw(part); });
   return null;
 }
+const specStdErr = {}; // part → "stamp" khi lỗi nằm ở việc đọc dấu / băm mã đọc
 // Dấu của lần tải mỗi phần: { meta, readers, moved }. Kiểm theo luật CHUNG GenbidSpecStd.stampCheck (bot dùng cùng luật) với
 // NCC trang đang có (supAll + updated_at, như catSig): NCC đổi sau lần đăng bản chuẩn (Tìm NCC ghi lên web, lượt đăng dở), mã
 // đọc web/* khác mã đã dựng bản chuẩn, dấu đang "writing" / chưa có → KHÔNG dùng bản chuẩn cho cả màn (không trộn hai đường).
@@ -4117,14 +4120,20 @@ function specStdCheck(part) {
   specStdCheckMemo[part] = { st, sig, c };
   return c;
 }
-const SPEC_STD_WHY = { none: "chưa có dấu phiên bản của bản chuẩn", writing: "bản chuẩn đang được đăng lại", readers: "mã đọc của trang khác mã đã dựng bản chuẩn",
-  suppliers: "có nhà cung cấp đổi sau lần đăng bản chuẩn" };
-// Dòng ghi rõ khi bản chuẩn đã tải mà khác dấu (màn hiện số nguyên văn như trước).
+// Câu theo TỪNG lý do, đúng sự thật (soát 01/12/2026): không hứa "tự hết". Bản chuẩn và dấu chỉ tải MỘT lần mỗi lần mở trang,
+// nên mọi câu đều dặn tải lại trang để kiểm lại.
+const SPEC_STD_WHY = { none: "Chưa có bản chuẩn.", writing: "Bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong.",
+  readers: "Web và bản chuẩn khác phiên bản mã.", "reader-empty": "Chưa so được trang với bản chuẩn (thiếu mã đọc hoặc danh sách nhà cung cấp).",
+  suppliers: "Có nhà cung cấp vừa sửa trên web, bản chuẩn chưa tính tới" };
+const SPEC_STD_TAIL = "Màn hiện số chép nguyên văn từ bảng của nhà cung cấp, chưa gộp theo bản chuẩn. Tải lại trang để kiểm lại.";
+// Dòng ghi rõ khi bản chuẩn khác dấu hoặc không đọc được dấu (màn hiện số nguyên văn như trước).
 function catStdNoteHtml(part) {
+  if (specStd[part] === "error") return specStdErr[part] ? h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>` : "";
   const c = specStd[part] instanceof Map ? specStdCheck(part) : null;
   if (!c || c.ok) return "";
   const n = c.stale.length;
-  return h`<div class="note">Bản chuẩn đang cập nhật (${SPEC_STD_WHY[c.reason] || c.reason}${n ? `: ${n} nhà cung cấp` : ""}), màn này hiện số chép nguyên văn từ bảng của nhà cung cấp, chưa gộp theo bản chuẩn.</div>`;
+  const why = c.reason === "suppliers" ? `${SPEC_STD_WHY.suppliers} (${n} nhà cung cấp).` : (SPEC_STD_WHY[c.reason] || c.reason);
+  return h`<div class="note">${why} ${SPEC_STD_TAIL}</div>`;
 }
 // Vẽ lại màn đang mở khi bản chuẩn về: chi tiết vẽ lại nhưng giữ chỗ cuộn; danh sách vẽ lại bảng và ô chọn "Thông số" (số đếm
 // theo bản chuẩn), không vẽ lại ô tìm (giữ chữ đang gõ).

@@ -38,13 +38,20 @@ export function gateOf(stamp, stamps, readers) {
   return { ...c, drop: c.reason === null || c.reason === "suppliers" ? c.stale.map((s) => s.id) : null };
 }
 
-const WHY_VI = { new: "chưa có trong bản chuẩn", changed: "đổi sau lần đăng bản chuẩn", ahead: "bản trên web khác bản trong git" };
-const REASON_VI = { none: "chưa có dấu phiên bản của bản chuẩn", writing: "bản chuẩn đang được đăng", readers: "mã đọc của máy bot khác mã đã dựng bản chuẩn" };
+// Câu ghi theo TỪNG lý do, đúng sự thật (A1, soát 01/12/2026): không hứa "tự hết".
+const WHY_VI = { new: "mới trên web, chưa có trong bản chuẩn", changed: "sửa sau lần đăng bản chuẩn", ahead: "bản trên web khác bản trong git" };
+const REASON_VI = {
+  none: "chưa có bản chuẩn",
+  writing: "bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong",
+  readers: "máy bot và bản chuẩn khác phiên bản mã",
+  "reader-empty": "không so được mã đọc hoặc danh sách nhà cung cấp của máy bot với bản chuẩn",
+  error: "không đọc được dấu phiên bản của bản chuẩn",
+};
 // Câu ghi vào kết quả (Q1-A: ghi rõ, không lặng lẽ).
 export function noteOf(g) {
   if (g.ok) return "";
-  if (g.drop) return `${g.drop.length} NCC chưa vào bản chuẩn, lượt này chạy không có: ${g.stale.map((s) => `${s.id} (${WHY_VI[s.why] || s.why})`).join(", ")}`;
-  return `Không dùng được bản chuẩn: ${REASON_VI[g.reason] || g.reason}${g.readers.length ? ` (${g.readers.join(", ")})` : ""}`;
+  if (g.drop) return `Có nhà cung cấp vừa sửa trên web, bản chuẩn chưa tính tới; lượt này chạy không có ${g.drop.length} nhà cung cấp đó: ${g.stale.map((s) => `${s.id} (${WHY_VI[s.why] || s.why})`).join(", ")}`;
+  return `Không dùng được bản chuẩn, lượt này chạy đường cũ: ${REASON_VI[g.reason] || g.reason}${g.readers.length ? ` (${g.readers.join(", ")})` : ""}`;
 }
 
 // Chờ tới khi khớp, tối đa `waitMs` (Q1-C). io: { stamp() → dấu, stamps() → [{ id, updated_at }], readers() → {…}, now(),
@@ -59,7 +66,7 @@ export async function waitGate(io, { waitMs = WAIT_MS, everyMs = 60 * 1000 } = {
       const [stamp, stamps, readers] = await Promise.all([io.stamp(), io.stamps(), io.readers()]);
       g = gateOf(stamp, stamps, readers);
     } catch (e) {
-      g = { ok: false, reason: "none", readers: [], stale: [], drop: null, error: String(e?.message || e) };
+      g = { ok: false, reason: "error", readers: [], stale: [], drop: null, error: String(e?.message || e) };
     }
     if (g.ok) return { ok: true, timedOut: false, gate: g, note: "", rounds };
     if (io.now() - t0 + everyMs > waitMs) return { ok: false, timedOut: true, gate: g, note: noteOf(g), rounds };
