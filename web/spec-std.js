@@ -14,6 +14,7 @@
   const GROUPS = {
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
     compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
+    disp: { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
@@ -136,17 +137,31 @@
   const comprLabel = (n, num = String) => `${num(n)} : 1`;
   const comprText = (c, num) => (c ? c.top.map((n) => comprLabel(n, num)).join(" / ") : "");
 
+  // Dung tích: CHỈ số bản chuẩn đã chuẩn hoá về lít (đơn vị "L", không ghi chú thiếu). Số còn "cc" (đoán theo độ lớn), in³,
+  // thiếu đơn vị, khoảng / hai số không là số chuẩn: bỏ; model không còn số nào thì trang giữ đường cũ. Dải ≤ 400 L chỉ chặn
+  // dữ liệu hỏng (máy lớn nhất trong cn/ là 257 L; động cơ xăng nhỏ < 0,1 L). Số chỉ khác độ làm tròn gộp làm một
+  // (12,78 / 12,8; 45,8 / 45,84 / 45,842), cùng luật với tỉ số nén; `{ round: false }` = chưa gộp (để đo).
+  const isLitre = (it) => !!it && it.unit === "L" && !(it.missing || []).length;
+  const dispOf = (fields, { round = true } = {}) => {
+    const list = fields && Array.isArray(fields.displacement) ? fields.displacement.filter(isLitre) : [];
+    const c = numsOf(list, (n) => n > 0 && n <= 400);
+    return round ? roundJoin(c) : c;
+  };
+  const dispLabel = (n, num = String) => `${num(n)} L`;
+  const dispText = (c, num) => (c ? c.top.map((n) => dispLabel(n, num)).join(" / ") : "");
+
+  // Nhóm gộp làm tròn: nhãn của mỗi giá trị và của các cách nguồn ghi.
+  const labelled = (c, label, text, num) => c && { ...c, values: c.values.map((v) => ({ ...v, label: label(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: label(m.n, num), suppliers: m.suppliers })) } : {}) })), text: text(c, num) };
+
   // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
   // text, layouts? }.
   function groupOf(name, fields, num = String) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
-    if (name === "compr") {
-      const c = comprOf(fields);
-      return c && { ...c, values: c.values.map((v) => ({ ...v, label: comprLabel(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: comprLabel(m.n, num), suppliers: m.suppliers })) } : {}) })), text: comprText(c, num) };
-    }
+    if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
+    if (name === "disp") return labelled(dispOf(fields), dispLabel, dispText, num);
     return null;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, groupOf };
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, groupOf };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
