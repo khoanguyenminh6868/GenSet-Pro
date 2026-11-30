@@ -159,7 +159,7 @@ Gợi ý cấu hình (PR NHÁP, điều phối đo top 30 gộp một lần cho 
 1. `catalogMd` "Thông số theo model" → bản chuẩn (chỉ chữ agent đọc). So: diff chữ catalog.md trên mọi gói lịch sử có sẵn
    (không gọi agent) + top 30.
 2. **Tỉ số nén** `comprOff` / `comprChecks`: so tập giá trị `modelFacts` ↔ `compression` theo từng model, rồi chạy `comprOff`
-   hai đường với mọi ngưỡng HSMT thật của gói lịch sử.
+   hai đường với mọi ngưỡng thật của gói lịch sử.
 3. **Định mức đầu phát** (`altColumns` / `contKva` / `makerAlts`): so `sourceRatings.alt` ↔ `ratings` từng model (kể cả bí danh).
 4. **Công suất động cơ** `kwmOf` nhánh model: cần `sourceRatings.eng` vào bản chuẩn (sau #1252).
 5. **Xi lanh / dung tích** số đông: chỉ sau Q2 (bản chuẩn mang danh sách NCC + cờ tờ hãng theo giá trị); so `majorityOf` hai
