@@ -4137,7 +4137,7 @@ function catStdGroupHtml(g) {
   return g.values.map(catStdValueHtml).join("")
     + (g.std.oneOnly ? h`<div class="muted small">Chỉ có giá trị một nguồn internet, chưa nhà cung cấp nào ghi.</div>`
       : g.std.top.length > 1 ? h`<div class="muted small">Các nguồn ghi khác nhau, ${g.values.filter((v) => !v.oneSource && g.std.top.includes(v.n)).map((v) => v.value).join(" và ")} cùng số nhà cung cấp nhiều nhất.</div>` : "")
-    + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào):${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
+    + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): ${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
 }
 const catSpec = (e, k) => catGroups(e).find((g) => g.key === k);
 function catSpecsCell(e) {
