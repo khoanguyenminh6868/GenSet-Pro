@@ -24,7 +24,7 @@ const WANT = [
   ["500F", "FPT CURSOR13 TE7W", "CURSOR13 TE7W", "CURSOR13TE7W", "FPT"], ["e400F", "FPT CURSOR13 TE2F", "CURSOR13 TE2F", "CURSOR13TE2F", "FPT"],
   ["600F", "FPT CURSOR16 TE1W", "CURSOR16 TE1W", "CURSOR16TE1W", "FPT"],
   ["e25KH", "KOHLER KDI 2504M", "KDI 2504M", "KDI2504M", "Kohler"], ["v33KH", "KOHLER KDI 1903TCR", "KDI 1903TCR", "KDI1903TCR", "Kohler"],
-  ["v45KH", "KOHLER KDI 2504TCR", "KDI 2504TCR", "KDI2504TCR", "Kohler"], ["v20R", "REHLKO KSD 1403TCA", "KSD 1403TCA", "KSD1403TCA", "Rehlko"],
+  ["v45KH", "KOHLER KDI 2504TCR", "KDI 2504TCR", "KDI2504TCR", "Kohler"], ["v20R", "REHLKO KSD 1403TCA", "KSD 1403TCA", "KSD1403TCA", "Kohler"],
   ["410DS", "P158LE", "P158LE", "P158LE", null],
 ];
 
@@ -76,4 +76,15 @@ test("không thành luật: ô khác danh sách, NCC khác, tiêu đề đổi, 
 test("mọi ô của danh sách có trong cn/ (nguồn cào lại đổi chữ thì test báo)", () => {
   const cells = new Set(CGM.specTables.filter((t) => t.n === 101).flatMap((t) => t.rows.map((l) => (l.split("|")[7] || "").trim())));
   for (const [, cell] of WANT) assert.ok(cells.has(cell), cell);
+});
+
+test("bí danh hãng Rehlko → Kohler (Khoa 30/11/2026): chữ nguồn giữ nguyên, hãng là Kohler; không gộp hãng khác", () => {
+  const brands = (t) => C.ENGINE_BRANDS.filter(([re]) => re.test(t)).map(([, n]) => n);
+  assert.deepEqual(brands("REHLKO KSD 1403TCA"), ["Kohler"]);
+  assert.deepEqual(brands("Rehlko D440"), ["Kohler"]);
+  assert.deepEqual(brands("KOHLER KDI 2504M"), ["Kohler"]);
+  assert.deepEqual(brands("Rehlkos"), []); // cả từ
+  const r = engines(CGM).find((x) => x.genset === "v20R");
+  assert.ok(r.line.includes("REHLKO KSD 1403TCA")); // dòng nguồn nguyên văn
+  assert.deepEqual(r.makes, [{ name: "Kohler", via: "dòng bảng" }]);
 });
