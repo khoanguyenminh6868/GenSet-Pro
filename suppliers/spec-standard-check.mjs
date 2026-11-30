@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, cutHeadOf, insulOptions, governorOptions, FIELDS, readOneSource, checkOneSourceValues } from "./spec-standard.mjs";
+import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, cutHeadOf, cutJoinOf, insulOptions, governorOptions, FIELDS, readOneSource, checkOneSourceValues } from "./spec-standard.mjs";
 import { checkCtlFeatureValues } from "./controllers-features.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -66,8 +66,12 @@ const audit = (a) => {
   else if (!a.n && a.fid === "governor" && (rules.includes("hai-kieu") || rules.includes("bo-chu-tat"))
     && tidyText(a.sp.value).text.split("/").map((x) => x.trim()).some((p) => enumOf(fieldDef(a.part, a.fid), p)?.value === a.value)
     && (governorOptions(fieldDef(a.part, a.fid), a.sp.value)?.values || []).includes(a.value)) bump(c.byRule, "enum");
-  // Ô bị cắt không có ô kế tiếp: phần trước nối từ đầu tiên là đúng một giá trị chuẩn.
-  else if (!a.n && rules.includes("o-cut")) {
+  // Ô nạp khí bị cắt ghép từ dòng kế của chính tệp nguồn (K1): ô có trong CUT_JOIN_LINES, tệp nguồn còn đúng các dòng đã liệt kê,
+  // giá trị là giá trị chuẩn của trường.
+  else if (!a.n && a.fid === "aspiration" && rules.includes("ghep-dong-ke") && a.joined
+    && cutJoinOf(a.u.supplierId, a.u.n, a.sp.label ?? "", a.sp.value)?.value === a.value && fieldDef(a.part, a.fid).values.includes(a.value)) bump(c.byRule, "enum");
+  // Ô bị cắt không có ô kế tiếp: phần trước nối từ đầu tiên là đúng một giá trị chuẩn. Không cho nạp khí (K1).
+  else if (!a.n && rules.includes("o-cut") && a.fid !== "aspiration") {
     const m = /^(.+?)\s*(?:\band\b|&|,|\+|\/)/i.exec(tidyText(a.sp.value).text);
     if (m && enumOf(fieldDef(a.part, a.fid), m[1])?.value === a.value && cutHeadOf(fieldDef(a.part, a.fid), a.sp.value)?.value === a.value) bump(c.byRule, "enum");
     else { c.unexplained++; if (bad.length < 40) bad.push({ model: a.key, fid: a.fid, raw: a.sp.value, std: v, why: "o-cut" }); }

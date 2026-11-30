@@ -91,7 +91,9 @@ export function enumOf(f, text, next = null) {
     const j = enumMatches(f, `${NFKC(t)} ${nx}`);
     if (j.length === 1) return { value: j[0].value, rule: "ghep-o", joined: nx };
   }
-  const c = cutHead(f, t);
+  // Not for aspiration (K1, Khoa 30/11/2026): a cut aspiration cell is joined from the next source lines (CUT_JOIN_LINES) or
+  // stays not standard; "Turbocharged and" never gives turbo by itself.
+  const c = f.id === "aspiration" ? null : cutHead(f, t);
   if (c) return { value: c.value, rule: "o-cut" };
   return null;
 }
@@ -123,21 +125,20 @@ export function insulOptions(f, text) {
   return out.every((o) => o.insulation) ? out : null;
 }
 // Ô điều tốc ghi hai kiểu ("Electronic / Mechanical", "Mechanical/ Electrical"; Khoa 30/11/2026 C1): mỗi phần tách theo "/" là một
-// giá trị chuẩn → ghi CẢ HAI. Phần là MỘT chữ cái mà nguồn không giải nghĩa ("M" trong "Electronic/M" của legapower n110: cùng
-// cột có "M" trơn, trang không ghi M = Mechanical) không đọc: chỉ ghi phần còn lại. Phần khác không khớp → null (không đoán).
+// giá trị chuẩn → ghi CẢ HAI. Một phần không khớp → null (không đoán): ô "Electronic/M" của legapower n110 ("M" nguồn không giải
+// nghĩa, cùng cột có "M" trơn) để CHƯA CHUẨN, không ghi riêng "electronic" (K2, Khoa 30/11/2026).
 export function governorOptions(f, text) {
   const t = NFKC(text);
   if (!t.includes("/") || enumMatches(f, t).length) return null;
   const parts = t.split("/").map((x) => x.trim()).filter(Boolean);
   if (parts.length < 2) return null;
-  const values = [], skipped = [];
+  const values = [];
   for (const p of parts) {
     const m = enumMatches(f, p);
-    if (m.length === 1) { if (!values.includes(m[0].value)) values.push(m[0].value); }
-    else if (/^[A-Za-z]$/.test(p)) skipped.push(p);
-    else return null;
+    if (m.length !== 1) return null;
+    if (!values.includes(m[0].value)) values.push(m[0].value);
   }
-  return values.length ? { values, skipped } : null;
+  return { values, skipped: [] };
 }
 // Chữ hệ thống nhiên liệu dưới nhãn điều tốc ("Electronically Controlled Common Rail System", "Electric Unit Pump System",
 // landtop-fuzhou n121; "Electronically-control high pressure common", westinpower; Khoa 30/11/2026 C2 "làm theo 1"): không là
@@ -146,6 +147,56 @@ export const FUEL_SYSTEM_TEXT = /common\s*-?\s*rail|unit\s*-?\s*pump|high\s*-?\s
 // Ô nạp khí chỉ ghi làm mát khí nạp ("Aftercooled", voltgent n1018 / n1019 / n1021 / n1028; Khoa 30/11/2026): nguồn không ghi
 // tăng áp → giá trị của `charge_cooling`, KHÔNG suy ra `aspiration`. Chỉ khi cả ô là đúng chữ đó.
 export const CHARGE_COOL_ONLY = /^after[\s-]*cooled$/i;
+// Ô nạp khí bị cắt khi chuyển PDF mà phần còn lại nằm 1–3 dòng DƯỚI trong chính tệp nguồn (K1, Khoa 30/11/2026). DANH SÁCH TƯỜNG
+// MINH, không phải luật: NCC + n + chữ ô + các dòng kế NGUYÊN VĂN (`lines`, liền sau dòng "| nhãn | ô") + phần ghép (`parts`, mỗi
+// phần là trọn một ô / một dòng của `lines`, theo thứ tự). Chỉ ghép khi tệp nguồn có ĐÚNG MỘT dòng "| nhãn | ô" và các dòng sau nó y
+// như `lines` (cào lại đổi chữ → hết hiệu lực, ô thành chưa chuẩn). Luật `o-cut` không còn áp cho nạp khí: ô cắt không có trong danh
+// sách (aosif n1026 / n1032: dòng kế "| Air | Recommended minimum" xen chữ của ô khác, không ra một giá trị rõ) là CHƯA CHUẨN.
+const AC = ["Aftercooled"], CAC = ["Charge Air Cooled"], BEND = "Max Allowable Static Bending Moment @";
+const cj = (s, ns, cell, lines, parts) => ns.map((n) => ({ s, n, cell, lines, parts, value: "turbo_aftercooled" }));
+export const CUT_JOIN_LINES = [
+  ...cj("aosif", [1057, 1101, 1103], "Turbocharged and", ["Aftercooled"], AC),
+  ...cj("aosif", [1097], "Turbocharged and", ["Charge Air Cooled"], CAC),
+  ...cj("aosif", [1090], "Turbocharged and Air", ["to Air Aftercooled"], ["to Air Aftercooled"]),
+  ...cj("aosif", [1031], "Turbocharged and Air", ["| Recommended minimum | inner", "| diameter | of", "| to Air cooled | the exhaust pipe | 102 mm"], ["to Air cooled"]),
+  ...cj("aosif", [1054], "Turbocharged ,", ["| Aftercooled | Maximum Allowable Back Pressure | 10 kPa"], AC),
+  ...cj("aosif", [1051], "Turbocharged ,", [BEND, "| Aftercooled | Exhaust Outlet Flange | 168 N.m"], AC),
+  ...cj("aosif", [1053], "Turbocharged and", [BEND, "| Charge Air Cooled | Exhaust Outlet Flange | 168 N.m"], CAC),
+  ...cj("aosif", [1055], "Turbocharged and", [`| ${BEND} | 168 N.m`, "| Charge Air Cooled | Exhaust Outlet Flang"], CAC),
+  ...cj("aosif", [1056], "Turbocharged and", [`| ${BEND} | 168N.m`, "| Charge Air Cooled | Exhaust Outlet Flange"], CAC),
+  ...cj("aosif", [1058], "Turbocharged and", [`| ${BEND} | 168 N.m`, "| Charge Air Cooled | Exhaust Outlet Flange"], CAC),
+  ...cj("aosif", [1060], "Turbocharged and", ["| Max Back Pressure at | Standby", "Power", "| Charge Air Cooled | (Exhaust Outlet) | 10.1kPa"], CAC),
+  ...cj("fdk-energy", [1015, 1016], "Turbocharged &", ["| Engine Manufacturer | Cummins (China", "| Charge | Air", "| Dongfeng) | Cooled"], ["Charge", "Air", "Cooled"]),
+  ...cj("longkai-power", [1073, 1075, 1078], "Turbo,", ["| Air/Air Cooling | Prime power"], ["Air/Air Cooling"]),
+  ...cj("longkai-power", [1091, 1093, 1095], "Turbo,", ["| Air/Air cooling | Prime power"], ["Air/Air cooling"]),
+  ...cj("longkai-power", [1106], "Turbo,", ["| Air/Water cooling | Prime power"], ["Air/Water cooling"]),
+  ...cj("longkai-power", [1115, 1116], "Turbo,", ["| W | ater/Air cooling"], ["W", "ater/Air cooling"]),
+  ...cj("voltgent", Array.from({ length: 14 }, (_, i) => 1037 + i), "Turbocharged and", ["| Air filter | Dry", "Aftercooled"], AC),
+];
+const srcLines = new Map();
+const linesOfSource = (s, n) => {
+  const k = `${s}/${n}`;
+  if (!srcLines.has(k)) { const p = path.join(ROOT, "sources", s, `${n}.md`); srcLines.set(k, fs.existsSync(p) ? fs.readFileSync(p, "utf8").split(/\r?\n/).map((l) => l.trim()) : null); }
+  return srcLines.get(k);
+};
+const cellsOf = (line) => String(line).split("|").map((c) => c.trim()).filter(Boolean);
+// { value, joined } of a listed cut aspiration cell whose source lines still read as listed; null otherwise.
+export function cutJoinOf(supplierId, n, label, cell) {
+  const e = CUT_JOIN_LINES.find((x) => x.s === supplierId && x.n === n && x.cell === NFKC(cell));
+  if (!e) return null;
+  const L = linesOfSource(supplierId, n);
+  if (!L) return null;
+  const at = L.map((l, i) => (l === `| ${NFKC(label)} | ${e.cell}` ? i : -1)).filter((i) => i >= 0);
+  if (at.length !== 1 || e.lines.some((l, k) => L[at[0] + 1 + k] !== l)) return null;
+  // Every part is a whole cell (or the whole line) of a listed line, lines in order.
+  let k = 0;
+  for (const p of e.parts) {
+    const j = e.lines.findIndex((l, i) => i >= k && (l === p || cellsOf(l).includes(p)));
+    if (j < 0) return null;
+    k = j;
+  }
+  return { value: e.value, joined: e.parts.join(" ") };
+}
 // Ô kích từ chỉ ghi ổ đỡ + không chổi than ("Single bearing, Brushless,", fdk-energy "Exciter type"; Khoa 24/11/2026: brushless
 // không phải kích từ): phần còn lại sau khi bỏ chữ brushless đọc bằng bộ đọc ổ đỡ của spec-norm (số ổ). null khi không phải ổ đỡ.
 export function bearingOfExcit(sp) {
@@ -231,7 +282,7 @@ class Bag {
     let e = this.m.get(key);
     if (!e) this.m.set(key, (e = { fid, value: r.value, unit: r.unit, cond: r.cond, missing: [...r.missing].sort(), first: null, suppliers: new Set() }));
     const pos = src ? stable([src.supplierId, src.n, src.table, src.row]) : "";
-    if (src && (!e.first || pos < e.first.pos)) e.first = { pos, raw: r.raw ?? null, src, rawJoined: !!r.rawJoined };
+    if (src && (!e.first || pos < e.first.pos)) e.first = { pos, raw: r.raw ?? null, src, rawJoined: !!r.rawJoined, joinedLines: r.joinedLines ?? null };
     if (!src && !e.first) e.first = { pos: "", raw: r.raw ?? null, src: null };
     if (src?.supplierId) e.suppliers.add(src.supplierId);
   }
@@ -247,6 +298,8 @@ class Bag {
         if (e.missing.length) o.missing = e.missing;
         if (e.first?.raw != null) o.raw = e.first.raw;
         if (e.first?.rawJoined) o.rawJoined = true;
+        // `raw` is the cut cell; `joinedLines` the text joined from the next source lines (CUT_JOIN_LINES, K1).
+        if (e.first?.joinedLines) o.joinedLines = e.first.joinedLines;
         if (e.first?.src) o.src = e.first.src;
         o.suppliers = e.suppliers.size;
         return o;
@@ -316,7 +369,10 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
       }
       continue;
     }
-    const r = valueOf(f, n, sp, f.type === "enum" && !n ? nextCellOf(u.line, sp.value) : null);
+    // A cut aspiration cell of CUT_JOIN_LINES: the rest of the cell from the next lines of the same source file (K1).
+    const cut = part === "engine" && f.id === "aspiration" && !n ? cutJoinOf(u.supplierId, u.n, sp.label ?? "", sp.value) : null;
+    const r = cut ? { value: cut.value, unit: null, cond: null, missing: [], rules: ["ghep-dong-ke"], joined: cut.joined, joinedLines: cut.joined }
+      : valueOf(f, n, sp, f.type === "enum" && !n ? nextCellOf(u.line, sp.value) : null);
     if (coolOnly) extra = [...extra, "nap-khi-chi-lam-mat"];
     if (extra.length) r.rules = [...(r.rules || []), ...extra];
     // A cell of the excitation system that also says brushless: a second value, in its own field; raw is the source text of both.

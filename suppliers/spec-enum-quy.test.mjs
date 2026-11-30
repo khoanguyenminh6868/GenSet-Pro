@@ -17,8 +17,8 @@ test("aspiration: cách viết cùng nghĩa về giá trị chuẩn", () => {
 });
 test("aspiration: dòng 'cần Khoa xem' để nguyên (không đoán)", () => {
   for (const t of ["Aftercooled", "Supercharged non-intercooled", "Natural Turbocharged & Aftercooled"]) assert.equal(enumOf(asp, t), null, t);
-  // chuan-hoa-329 (Khoa 24/11/2026): ô cắt không có ô kế tiếp chỉ nhận phần chắc chắn; cách viết khác của giá trị đã có vào `same`.
-  assert.deepEqual(enumOf(asp, "Turbocharged and Air"), { value: "turbo", rule: "o-cut" });
+  // K1 (Khoa 30/11/2026): ô nạp khí bị cắt không còn đi luật o-cut (thà thiếu còn hơn sai); ghép dòng kế chỉ theo CUT_JOIN_LINES.
+  assert.equal(enumOf(asp, "Turbocharged and Air"), null);
   assert.equal(enumOf(asp, "water-cooled,4 valves, Turbo charged")?.value, "turbo");
 });
 test("governor: điện tử / cơ khí / ECU; ghi cả hai hoặc mô tả hệ thống phun để nguyên", () => {
@@ -51,11 +51,11 @@ test("ghép ô: chữ cắt ở nối từ + ô kế tiếp của cùng dòng, �
 test("ghép ô: không ghép khi không có ô kế tiếp, khi chữ không cắt ở nối từ, hoặc ghép ra chưa chuẩn", () => {
   assert.equal(nextCellOf("| Aspiration | Turbocharged and", "Turbocharged and"), null, "hết dòng: không lấy dòng khác");
   assert.equal(nextCellOf(null, "x"), null);
-  // Không có ô kế tiếp: không ghép, chỉ nhận phần chắc chắn (luật o-cut, Khoa 24/11/2026) — không ra turbo_aftercooled.
-  assert.deepEqual(enumOf(asp, "Turbocharged and", null), { value: "turbo", rule: "o-cut" });
+  // Không có ô kế tiếp: không ghép; nạp khí không còn luật o-cut (K1, Khoa 30/11/2026) → chưa chuẩn, không turbo.
+  assert.equal(enumOf(asp, "Turbocharged and", null), null);
   assert.equal(enumOf(asp, "Turbocharged", "Aftercooled")?.value, "turbo", "không cắt ở nối từ: giữ nghĩa của chính ô");
-  // Ghép ra chữ chưa chuẩn: không ghép; ô kế tiếp không có phần còn lại thì chỉ nhận phần chắc chắn (Khoa 24/11/2026).
-  assert.deepEqual(enumOf(asp, "Turbocharged and", "Governor"), { value: "turbo", rule: "o-cut" }, "ghép ra chữ chưa chuẩn");
+  // Ghép ra chữ chưa chuẩn: không ghép, và không cắt lấy phần đầu.
+  assert.equal(enumOf(asp, "Turbocharged and", "Governor"), null, "ghép ra chữ chưa chuẩn");
 });
 test("excitation: tự kích chỉ khi nguồn ghi tự kích; 'Brushless' tách sang trường brushless", () => {
   assert.deepEqual(exc.values, ["shunt", "arep", "pmg", "aux_winding", "self_excited"]);

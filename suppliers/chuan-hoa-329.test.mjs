@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { enumOf, valueOf, bearingOfExcit, insulOptions, governorOptions, unitCellOf, standardOf, FIELDS, CHARGE_COOL_ONLY } from "./spec-standard.mjs";
+import { enumOf, valueOf, bearingOfExcit, insulOptions, governorOptions, unitCellOf, standardOf, FIELDS, CHARGE_COOL_ONLY, CUT_JOIN_LINES, cutJoinOf } from "./spec-standard.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SN = globalThis.GenbidSpecNorm;
@@ -61,8 +61,10 @@ test("điều tốc ô hai kiểu (Khoa 30/11/2026 C1): ghi CẢ HAI giá trị"
   const gov = F("engine", "governor");
   for (const t of ["Mechanical/ Electrical", "Mechanical/Electrical", "Electronic / Mechanical", "Electric/Mechanical", "Electronic/mechanical"]) // depco, longkai, fdk, westinpower
     assert.deepEqual(governorOptions(gov, t).values.slice().sort(), ["electronic", "mechanical"], t);
-  // legapower n110 cột "Gov": "M" không được nguồn giải nghĩa (cùng cột có "M" trơn, trang không ghi Mechanical) → chỉ điện tử.
-  assert.deepEqual(governorOptions(gov, "Electronic/M"), { values: ["electronic"], skipped: ["M"] });
+  // legapower n110 cột "Gov": "M" không được nguồn giải nghĩa (cùng cột có "M" trơn, trang không ghi Mechanical) → CHƯA CHUẨN
+  // (K2, Khoa 30/11/2026), không ghi riêng "electronic".
+  assert.equal(governorOptions(gov, "Electronic/M"), null);
+  assert.equal(valueOf(gov, null, { key: "gov", label: "Gov", value: "Electronic/M" }).missing[0], "enum");
   assert.equal(governorOptions(gov, "EMS2 / ECU"), null); // cách viết đã có của ecu: đi đường cũ
   assert.equal(governorOptions(gov, "BYC P7100/Electronic"), null); // đã là cách viết của electronic
   assert.equal(governorOptions(gov, "Electronic/Hydraulic"), null); // phần lạ: không đoán
@@ -76,13 +78,30 @@ test("chữ hệ thống nhiên liệu dưới nhãn điều tốc (Khoa 30/11/2
 });
 
 // ---------- Nhóm 4: nạp khí ----------
-test("ô bị cắt không có ô kế tiếp: chỉ nhận phần chắc chắn (tăng áp), không suy ra làm mát khí nạp", () => {
-  assert.equal(enumVal("engine", "aspiration", "Turbocharged and"), "turbo"); // voltgent n1037, aosif
-  assert.equal(enumVal("engine", "aspiration", "Turbocharged &"), "turbo"); // fdk-energy n1016
-  assert.equal(enumVal("engine", "aspiration", "Turbocharged ,"), "turbo"); // aosif n1051
-  assert.equal(enumVal("engine", "aspiration", "Turbo,"), "turbo"); // longkai n1073
-  assert.equal(enumVal("engine", "aspiration", "Turbocharged and Air"), "turbo"); // aosif n1031: phần đầu của "…and air-to-air …"
-  assert.equal(enumOf(F("engine", "aspiration"), "Turbocharged and").rule, "o-cut");
+test("K1 (Khoa 30/11/2026): ô nạp khí bị cắt không còn nhận turbo từ luật o-cut", () => {
+  for (const t of ["Turbocharged and", "Turbocharged &", "Turbocharged ,", "Turbo,", "Turbocharged and Air"]) {
+    assert.equal(enumVal("engine", "aspiration", t), null, t);
+    assert.equal(valueOf(F("engine", "aspiration"), null, { key: "asp", label: "Aspiration", value: t }).missing[0], "enum", t);
+  }
+});
+test("K1: CUT_JOIN_LINES ghép phần còn lại từ dòng kế của CHÍNH tệp nguồn (đúng dòng nguyên văn)", () => {
+  // 38 ô = 40 ô o-cut cũ trừ aosif n1026 / n1032 (dòng kế "| Air | Recommended minimum" xen chữ ô khác: chưa chuẩn).
+  assert.equal(CUT_JOIN_LINES.length, 38);
+  assert.equal(new Set(CUT_JOIN_LINES.map((e) => `${e.s}|${e.n}`)).size, 38);
+  for (const e of CUT_JOIN_LINES) {
+    const label = e.s === "voltgent" ? "Aspiration type" : "Aspiration";
+    const r = cutJoinOf(e.s, e.n, label, e.cell);
+    assert.deepEqual(r, { value: "turbo_aftercooled", joined: e.parts.join(" ") }, `${e.s} n${e.n}`);
+    // Mỗi dòng liệt kê nằm nguyên văn, liền sau dòng ô, trong tệp nguồn.
+    const L = fs.readFileSync(path.join(ROOT, "sources", e.s, `${e.n}.md`), "utf8").split(/\r?\n/).map((l) => l.trim());
+    const i = L.indexOf(`| ${label} | ${e.cell}`);
+    assert.deepEqual(L.slice(i + 1, i + 1 + e.lines.length), e.lines, `${e.s} n${e.n}`);
+  }
+  assert.deepEqual(cutJoinOf("aosif", 1057, "Aspiration", "Turbocharged and"), { value: "turbo_aftercooled", joined: "Aftercooled" });
+  assert.deepEqual(cutJoinOf("fdk-energy", 1015, "Aspiration", "Turbocharged &"), { value: "turbo_aftercooled", joined: "Charge Air Cooled" });
+  assert.equal(cutJoinOf("aosif", 1026, "Aspiration", "Turbocharged and"), null); // không trong danh sách
+  assert.equal(cutJoinOf("aosif", 1057, "Aspiration type", "Turbocharged and"), null); // nhãn khác: không có dòng đó
+  assert.equal(cutJoinOf("aosif", 1057, "Aspiration", "Turbocharged"), null); // chữ ô khác
 });
 test("ô bị cắt mà dòng có ô kế tiếp: vẫn ghép ô (luật ghep-o), không cắt", () => {
   const r = enumOf(F("engine", "aspiration"), "Turbocharged and", "Aftercooled");
@@ -144,6 +163,11 @@ test("standardOf trên hồ sơ thật: các ô trên ra giá trị chuẩn, ett
   for (const x of et) { assert.ok("figure" in x.value, x.raw); assert.ok(x.missing.includes("unit")); }
   const bd = docs.filter((d) => d.part === "engine").flatMap((d) => d.fields.power_kwm || []).filter((x) => x.src?.supplierId === "beidou-yangzhou");
   assert.ok(bd.length > 0 && bd.every((x) => "figure" in x.value));
-  const asp = doc("engine", docs.find((d) => d.part === "engine" && (d.fields.aspiration || []).some((x) => x.raw === "Turbocharged and"))?.key).fields.aspiration.find((x) => x.raw === "Turbocharged and");
-  assert.equal(asp.value, "turbo");
+  // K1: ô cắt không bao giờ ra turbo; ô trong CUT_JOIN_LINES ra turbo_aftercooled, raw = ô, joinedLines = phần ghép từ dòng kế.
+  const asp = docs.filter((d) => d.part === "engine").flatMap((d) => d.fields.aspiration || []);
+  const CUT = new Set(["Turbocharged and", "Turbocharged &", "Turbocharged ,", "Turbo,", "Turbocharged and Air"]);
+  assert.ok(!asp.some((x) => CUT.has(x.raw) && x.value === "turbo"));
+  assert.ok(asp.some((x) => x.raw === "Turbocharged and" && x.value === "turbo_aftercooled" && x.joinedLines === "Aftercooled" && x.rawJoined));
+  assert.ok(asp.some((x) => x.raw === "Turbocharged &" && x.value === "turbo_aftercooled" && x.joinedLines === "Charge Air Cooled"));
+  assert.ok(asp.some((x) => x.raw === "Turbo," && x.value === "turbo_aftercooled" && x.joinedLines === "Air/Water cooling"));
 });
