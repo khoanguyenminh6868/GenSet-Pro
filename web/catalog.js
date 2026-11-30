@@ -3068,6 +3068,17 @@
       ["| WT-P110 | 80 | 100 | 88 | 110 | 1104C-44TAG2 | 90 | 100 | 205 | 22.6 | 4×105×127 | 4.41 | 18·2 :1 | TC | More data", "1104C-44TAG2"]].map(([line, model]) => (
       { supplierId: "weiman-fujian", n: 111, model, line, act: "fixspec", khoa: "Khoa 25/11/2026", why: "nguồn ghi tỉ số nén \"18·2 :1\": đọc là 18,2 (chỉ đổi dấu \"·\" thành dấu thập phân; dòng khác của cùng trang ghi 18.2:1), ngoại lệ riêng hai ô này, không đổi luật đọc tỉ số nén",
         fixes: [{ key: "compr", from: "18·2 :1", to: "18.2 :1", why: "ô nguồn \"18·2 :1\" đọc là 18,2 (Khoa 25/11/2026, ngoại lệ riêng hai ô weiman-fujian n111)", src: "ô nguồn weiman-fujian n111; dòng 1104C-44TAG1 / TAG2 khác của cùng trang ghi 18.2:1" }] })),
+    // googol-7-o (K4, Khoa chốt 30/11/2026): 7 tổ máy googol còn lại (`gensetsOf`) lấy `weight` từ cột "Weight (kg)" của bảng ĐỘNG CƠ
+    // (khối lượng động cơ, không phải tổ máy), cùng kiểu 11 dòng googol ở khối gia-tri-sai trên: `dropspec` khỏi khối lượng tổ máy,
+    // danh sách tường minh khớp dòng nguyên văn, không là luật cho cột "Weight" của NCC khác. Test `suppliers/googol-7-o.test.mjs`.
+    ...[[109, "QTA20V-EG2950D", "| QTA20V-EG2950D | 2950 | 2680 | 2640/3300 | 2400/3000 | V20 | 107.5 | 7800 | 603", "7800"],
+      [111, "QTA16V-EG2220C", "| QTA16V-EG2220C | 2220 | 2000 | 2000/2500 | 1800/2250 | V16 | 86.00 | 6400 | 446", "6400"],
+      [111, "QTA16V-EG2440C", "| QTA16V-EG2440C | 2440 | 2220 | 2200/2750 | 2000/2500 | V16 | 86.00 | 6400 | 496", "6400"],
+      [113, "QTA12V-EG1850C", "| QTA12V-EG1850C | 1850 | 1680 | 1650/2063 | 1500/1875 | V12 | 64.5 | 5200 | 376", "5200"],
+      [113, "QTA12V-EG1990C", "| QTA12V-EG1990C | 1990 | 1810 | 1800/2250 | 1640/2050 | V12 | 64.5 | 5200 | 410", "5200"],
+      [115, "QTA10V-EG1490C", "| QTA10V-EG1490C | 1490 | 1345 | 1320/1650 | 1200/1500 | V10 | 53.8 | 4732 | 302", "4732"],
+      [115, "QTA10V-EG1670C", "| QTA10V-EG1670C | 1670 | 1520 | 1500/1875 | 1350/1688 | V10 | 53.8 | 4732 | 344", "4732"]].map(([n, genset, line, from]) => (
+      { supplierId: "googol", n, genset, line, act: "dropspec", keys: ["weight"], from, khoa: "Khoa chốt 30/11/2026", why: `[googol n${n}] cột "Weight (kg)" là khối lượng ĐỘNG CƠ (Khoa chốt 30/11/2026, K4), không phải tổ máy; bộ trường chưa có khối lượng động cơ nên bỏ khỏi khối lượng tổ máy` })),
   ];
   function rowExceptions(s, list, note) {
     const ex = ROW_EXCEPTIONS.filter((x) => x.supplierId === s.id);
