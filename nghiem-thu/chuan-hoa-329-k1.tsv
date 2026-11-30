@@ -1,0 +1,41 @@
+NCC	n	model (khoá)	nhãn	chữ ô	dòng kế đã ghép (nguyên văn, ⏎ ngăn dòng)	phần ghép	giá trị cũ (PR #1271 đầu 2ab22a0, luật o-cut; main: chưa chuẩn)	giá trị mới (nhánh 3740d2b)	luật mới
+aosif	1026	QSB59G33	Aspiration	Turbocharged and	(KHÔNG ghép; 4 dòng kế: | Air | Recommended minimum ⏎ | inner | diameter ⏎ of ⏎ | to Air cooled | the exhaust pipe | 80 mm)		turbo	chưa chuẩn ("Turbocharged and")	(không luật)
+aosif	1031	6CTAA83G9	Aspiration	Turbocharged and Air	| Recommended minimum | inner ⏎ | diameter | of ⏎ | to Air cooled | the exhaust pipe | 102 mm	to Air cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1032	QSB67G31	Aspiration	Turbocharged and	(KHÔNG ghép; 4 dòng kế: | Air | Recommended minimum ⏎ | inner | diameter ⏎ of ⏎ | to Air cooled | the exhaust pipe | 100 mm)		turbo	chưa chuẩn ("Turbocharged and")	(không luật)
+aosif	1051	KTA19G8E	Aspiration	Turbocharged ,	Max Allowable Static Bending Moment @ ⏎ | Aftercooled | Exhaust Outlet Flange | 168 N.m	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1053	QSK19G19	Aspiration	Turbocharged and	Max Allowable Static Bending Moment @ ⏎ | Charge Air Cooled | Exhaust Outlet Flange | 168 N.m	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1054	KTA19G9A	Aspiration	Turbocharged ,	| Aftercooled | Maximum Allowable Back Pressure | 10 kPa	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1055	QSK38G26	Aspiration	Turbocharged and	| Max Allowable Static Bending Moment @ | 168 N.m ⏎ | Charge Air Cooled | Exhaust Outlet Flang	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1056	QSK38G28	Aspiration	Turbocharged and	| Max Allowable Static Bending Moment @ | 168N.m ⏎ | Charge Air Cooled | Exhaust Outlet Flange	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1057	KTA50G3E	Aspiration	Turbocharged and	Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1058	QSK38G29	Aspiration	Turbocharged and	| Max Allowable Static Bending Moment @ | 168 N.m ⏎ | Charge Air Cooled | Exhaust Outlet Flange	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1060	QSK38G31	Aspiration	Turbocharged and	| Max Back Pressure at | Standby ⏎ Power ⏎ | Charge Air Cooled | (Exhaust Outlet) | 10.1kPa	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1090	QSK23G3	Aspiration	Turbocharged and Air	to Air Aftercooled	to Air Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1097	QSK38G3	Aspiration	Turbocharged and	Charge Air Cooled	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1101	QSK60G3	Aspiration	Turbocharged and	Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+aosif	1103	QSK60G8	Aspiration	Turbocharged and	Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+fdk-energy	1015	QSL89G4	Aspiration	Turbocharged &	| Engine Manufacturer | Cummins (China ⏎ | Charge | Air ⏎ | Dongfeng) | Cooled	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+fdk-energy	1016	6LTAA95G1	Aspiration	Turbocharged &	| Engine Manufacturer | Cummins (China ⏎ | Charge | Air ⏎ | Dongfeng) | Cooled	Charge Air Cooled	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1073	6CTAA83G2	Aspiration	Turbo,	| Air/Air Cooling | Prime power	Air/Air Cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1075	6CTAA83G9	Aspiration	Turbo,	| Air/Air Cooling | Prime power	Air/Air Cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1078	6LTAA89G3	Aspiration	Turbo,	| Air/Air Cooling | Prime power	Air/Air Cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1091	QSZ13G2	Aspiration	Turbo,	| Air/Air cooling | Prime power	Air/Air cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1093	QSK19G14	Aspiration	Turbo,	| Air/Air cooling | Prime power	Air/Air cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1095	QSZ13G3	Aspiration	Turbo,	| Air/Air cooling | Prime power	Air/Air cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1106	KTA38G1	Aspiration	Turbo,	| Air/Water cooling | Prime power	Air/Water cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1115	KTA38G9	Aspiration	Turbo,	| W | ater/Air cooling	W ater/Air cooling	turbo	turbo_aftercooled	ghep-dong-ke
+longkai-power	1116	QSK38G2	Aspiration	Turbo,	| W | ater/Air cooling	W ater/Air cooling	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1037	4M10G2D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1038	4M10G4D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1039	4M10G6D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1040	4M12G1D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1041	4M12G2D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1042	4M12G4D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1043	6M12G2D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1044	6M12G6D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1045	6M12G8D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1046	6M16G8D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1047	6M21G2D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1048	6M21G6D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1049	6M21G8D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke
+voltgent	1050	6M33G6D3/5	Aspiration type	Turbocharged and	| Air filter | Dry ⏎ Aftercooled	Aftercooled	turbo	turbo_aftercooled	ghep-dong-ke

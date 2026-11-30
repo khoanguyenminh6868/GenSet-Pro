@@ -1,572 +1,516 @@
 loại	phần	doc	model	trường	giá trị	đơn vị	điều kiện	raw gốc	missing gốc	NCC gốc	n gốc	số NCC gốc	raw nhánh	missing nhánh	NCC nhánh	n nhánh	số NCC nhánh
-thêm	alternator	alternator:HCI444ES		bearing	1								Single bearing, Brushless,		fdk-energy	1016	1
-mất	alternator	alternator:HCI444ES		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1016	1					
-thêm	alternator	alternator:HCI544FS		bearing	1								Single bearing, Brushless,		fdk-energy	1064	1
-mất	alternator	alternator:HCI544FS		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1064	1					
-thêm	alternator	alternator:MBC100		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	145	1
-mất	alternator	alternator:MBC100		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	145	1					
-thêm	alternator	alternator:MBC100		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	145	1
-thêm	alternator	alternator:MBC100		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	145	1
-thêm	alternator	alternator:MBC100		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	145	1
-thêm	alternator	alternator:MBC120		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	137	1
-mất	alternator	alternator:MBC120		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	137	1					
-thêm	alternator	alternator:MBC120		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	137	1
-thêm	alternator	alternator:MBC120		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	137	1
-thêm	alternator	alternator:MBC120		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	137	1
-thêm	alternator	alternator:MBC150		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	136	1
-mất	alternator	alternator:MBC150		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	136	1					
-thêm	alternator	alternator:MBC150		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	136	1
-thêm	alternator	alternator:MBC150		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	136	1
-thêm	alternator	alternator:MBC150		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	136	1
-thêm	alternator	alternator:MBC160		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	135	1
-mất	alternator	alternator:MBC160		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	135	1					
-thêm	alternator	alternator:MBC160		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	135	1
-thêm	alternator	alternator:MBC160		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	135	1
-thêm	alternator	alternator:MBC160		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	135	1
-thêm	alternator	alternator:MBC18		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	132	1
-mất	alternator	alternator:MBC18		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	132	1					
-thêm	alternator	alternator:MBC18		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	132	1
-thêm	alternator	alternator:MBC18		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	132	1
-thêm	alternator	alternator:MBC18		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	132	1
-thêm	alternator	alternator:MBC20		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	131	1
-mất	alternator	alternator:MBC20		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	131	1					
-thêm	alternator	alternator:MBC20		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	131	1
-thêm	alternator	alternator:MBC20		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	131	1
-thêm	alternator	alternator:MBC20		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	131	1
-thêm	alternator	alternator:MBC200		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	134	1
-mất	alternator	alternator:MBC200		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	134	1					
-thêm	alternator	alternator:MBC200		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	134	1
-thêm	alternator	alternator:MBC200		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	134	1
-thêm	alternator	alternator:MBC200		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	134	1
-thêm	alternator	alternator:MBC24		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	141	1
-mất	alternator	alternator:MBC24		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	141	1					
-thêm	alternator	alternator:MBC24		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	141	1
-thêm	alternator	alternator:MBC24		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	141	1
-thêm	alternator	alternator:MBC24		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	141	1
-thêm	alternator	alternator:MBC250		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	154	1
-mất	alternator	alternator:MBC250		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	154	1					
-thêm	alternator	alternator:MBC250		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	154	1
-thêm	alternator	alternator:MBC250		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	154	1
-thêm	alternator	alternator:MBC250		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	154	1
-thêm	alternator	alternator:MBC260		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	149	1
-mất	alternator	alternator:MBC260		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	149	1					
-thêm	alternator	alternator:MBC260		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	149	1
-thêm	alternator	alternator:MBC260		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	149	1
-thêm	alternator	alternator:MBC260		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	149	1
-thêm	alternator	alternator:MBC30		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	130	1
-mất	alternator	alternator:MBC30		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	130	1					
-thêm	alternator	alternator:MBC30		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	130	1
-thêm	alternator	alternator:MBC30		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	130	1
-thêm	alternator	alternator:MBC30		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	130	1
-thêm	alternator	alternator:MBC360		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	127	1
-mất	alternator	alternator:MBC360		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	127	1					
-thêm	alternator	alternator:MBC360		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	127	1
-thêm	alternator	alternator:MBC360		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	127	1
-thêm	alternator	alternator:MBC360		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	127	1
-thêm	alternator	alternator:MBC380		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	152	1
-mất	alternator	alternator:MBC380		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	152	1					
-thêm	alternator	alternator:MBC380		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	152	1
-thêm	alternator	alternator:MBC380		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	152	1
-thêm	alternator	alternator:MBC380		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	152	1
-thêm	alternator	alternator:MBC400		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	151	1
-mất	alternator	alternator:MBC400		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	151	1					
-thêm	alternator	alternator:MBC400		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	151	1
-thêm	alternator	alternator:MBC400		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	151	1
-thêm	alternator	alternator:MBC400		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	151	1
-thêm	alternator	alternator:MBC45		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	129	1
-mất	alternator	alternator:MBC45		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	129	1					
-thêm	alternator	alternator:MBC45		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	129	1
-thêm	alternator	alternator:MBC45		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	129	1
-thêm	alternator	alternator:MBC45		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	129	1
-thêm	alternator	alternator:MBC475		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	155	1
-mất	alternator	alternator:MBC475		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	155	1					
-thêm	alternator	alternator:MBC475		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	155	1
-thêm	alternator	alternator:MBC475		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	155	1
-thêm	alternator	alternator:MBC475		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	155	1
-thêm	alternator	alternator:MBC50		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	128	1
-mất	alternator	alternator:MBC50		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	128	1					
-thêm	alternator	alternator:MBC50		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	128	1
-thêm	alternator	alternator:MBC50		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	128	1
-thêm	alternator	alternator:MBC50		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	128	1
-thêm	alternator	alternator:MBC75		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	139	1
-mất	alternator	alternator:MBC75		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	139	1					
-thêm	alternator	alternator:MBC75		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	139	1
-thêm	alternator	alternator:MBC75		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	139	1
-thêm	alternator	alternator:MBC75		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	139	1
-thêm	alternator	alternator:MBC80		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	143	1
-mất	alternator	alternator:MBC80		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	143	1					
-thêm	alternator	alternator:MBC80		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	143	1
-thêm	alternator	alternator:MBC80		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	143	1
-thêm	alternator	alternator:MBC80		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	143	1
-thêm	alternator	alternator:MBC96		insulation	"F"								H /IP22 or F/IP21		mingbang-mbkl	138	1
-mất	alternator	alternator:MBC96		insulation	"H /IP22 or F/IP21"			H /IP22 or F/IP21	enum	mingbang-mbkl	138	1					
-thêm	alternator	alternator:MBC96		insulation	"H"								H /IP22 or F/IP21		mingbang-mbkl	138	1
-thêm	alternator	alternator:MBC96		ip	"IP21"								H /IP22 or F/IP21		mingbang-mbkl	138	1
-thêm	alternator	alternator:MBC96		ip	"IP22"								H /IP22 or F/IP21		mingbang-mbkl	138	1
-thêm	alternator	alternator:NIANFENGNF184D		bearing	1								Single bearing, Brushless,		fdk-energy	1125	1
-mất	alternator	alternator:NIANFENGNF184D		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1125	1					
-thêm	alternator	alternator:NIANFENGNF184F		bearing	1								Single bearing, Brushless,		fdk-energy	1127	1
-mất	alternator	alternator:NIANFENGNF184F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1127	1					
-thêm	alternator	alternator:NIANFENGNF184G		bearing	1								Single bearing, Brushless,		fdk-energy	1128	1
-mất	alternator	alternator:NIANFENGNF184G		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1128	1					
-thêm	alternator	alternator:NIANFENGNF184H		bearing	1								Single bearing, Brushless,		fdk-energy	1130	1
-mất	alternator	alternator:NIANFENGNF184H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1130	1					
-thêm	alternator	alternator:NIANFENGNF224D		bearing	1								Single bearing, Brushless,		fdk-energy	1132	1
-mất	alternator	alternator:NIANFENGNF224D		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1132	1					
-thêm	alternator	alternator:NIANFENGNF224F		bearing	1								Single bearing, Brushless,		fdk-energy	1134	1
-mất	alternator	alternator:NIANFENGNF224F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1134	1					
-thêm	alternator	alternator:NIANFENGNF224G		bearing	1								Single bearing, Brushless,		fdk-energy	1136	1
-mất	alternator	alternator:NIANFENGNF224G		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1136	1					
-thêm	alternator	alternator:NIANFENGNF274C		bearing	1								Single bearing, Brushless,		fdk-energy	1138	1
-mất	alternator	alternator:NIANFENGNF274C		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1138	1					
-thêm	alternator	alternator:NIANFENGNF274DS		bearing	1								Single bearing, Brushless,		fdk-energy	1140	1
-mất	alternator	alternator:NIANFENGNF274DS		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1140	1					
-thêm	alternator	alternator:NIANFENGNF274E		bearing	1								Single bearing, Brushless,		fdk-energy	1141	1
-mất	alternator	alternator:NIANFENGNF274E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1141	1					
-thêm	alternator	alternator:NIANFENGNF274FS		bearing	1								Single bearing, Brushless,		fdk-energy	1143	1
-mất	alternator	alternator:NIANFENGNF274FS		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1143	1					
-thêm	alternator	alternator:NIANFENGNF274H		bearing	1								Single bearing, Brushless,		fdk-energy	1145	1
-mất	alternator	alternator:NIANFENGNF274H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1145	1					
-thêm	alternator	alternator:NIANFENGNF274K		bearing	1								Single bearing, Brushless,		fdk-energy	1149	1
-mất	alternator	alternator:NIANFENGNF274K		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1149	1					
-thêm	alternator	alternator:NIANFENGNF314E		bearing	1								Single bearing, Brushless,		fdk-energy	1151	1
-mất	alternator	alternator:NIANFENGNF314E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1151	1					
-thêm	alternator	alternator:NIANFENGNF314F		bearing	1								Single bearing, Brushless,		fdk-energy	1153	1
-mất	alternator	alternator:NIANFENGNF314F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1153	1					
-thêm	alternator	alternator:NIANFENGNF314G		bearing	1								Single bearing, Brushless,		fdk-energy	1154	1
-mất	alternator	alternator:NIANFENGNF314G		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1154	1					
-thêm	alternator	alternator:NIANFENGNF314H		bearing	1								Single bearing, Brushless,		fdk-energy	1157	1
-mất	alternator	alternator:NIANFENGNF314H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1157	1					
-thêm	alternator	alternator:NIANFENGNF314J		bearing	1								Single bearing, Brushless,		fdk-energy	1159	1
-mất	alternator	alternator:NIANFENGNF314J		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1159	1					
-thêm	alternator	alternator:NIANFENGNF354D		bearing	1								Single bearing, Brushless,		fdk-energy	1161	1
-mất	alternator	alternator:NIANFENGNF354D		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1161	1					
-thêm	alternator	alternator:NIANFENGNF354E		bearing	1								Single bearing, Brushless,		fdk-energy	1163	1
-mất	alternator	alternator:NIANFENGNF354E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1163	1					
-thêm	alternator	alternator:NIANFENGNF354F		bearing	1								Single bearing, Brushless,		fdk-energy	1164	1
-mất	alternator	alternator:NIANFENGNF354F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1164	1					
-thêm	alternator	alternator:NIANFENGNF354H		bearing	1								Single bearing, Brushless,		fdk-energy	1166	1
-mất	alternator	alternator:NIANFENGNF354H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1166	1					
-thêm	alternator	alternator:NIANFENGNF404C		bearing	1								Single bearing, Brushless,		fdk-energy	1169	1
-mất	alternator	alternator:NIANFENGNF404C		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1169	1					
-thêm	alternator	alternator:NIANFENGNF404D		bearing	1								Single bearing, Brushless,		fdk-energy	1171	1
-mất	alternator	alternator:NIANFENGNF404D		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1171	1					
-thêm	alternator	alternator:NIANFENGNF404E		bearing	1								Single bearing, Brushless,		fdk-energy	1172	1
-mất	alternator	alternator:NIANFENGNF404E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1172	1					
-thêm	alternator	alternator:NIANFENGNF404F		bearing	1								Single bearing, Brushless,		fdk-energy	1174	1
-mất	alternator	alternator:NIANFENGNF404F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1174	1					
-thêm	alternator	alternator:NIANFENGNF404G		bearing	1								Single bearing, Brushless,		fdk-energy	1176	1
-mất	alternator	alternator:NIANFENGNF404G		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1176	1					
-thêm	alternator	alternator:NIANFENGNF404H		bearing	1								Single bearing, Brushless,		fdk-energy	1179	1
-mất	alternator	alternator:NIANFENGNF404H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1179	1					
-thêm	alternator	alternator:NIANFENGNF4541		bearing	1								Single bearing, Brushless,		fdk-energy	1190	1
-mất	alternator	alternator:NIANFENGNF4541		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1190	1					
-thêm	alternator	alternator:NIANFENGNF454C		bearing	1								Single bearing, Brushless,		fdk-energy	1180	1
-mất	alternator	alternator:NIANFENGNF454C		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1180	1					
-thêm	alternator	alternator:NIANFENGNF454E		bearing	1								Single bearing, Brushless,		fdk-energy	1182	1
-mất	alternator	alternator:NIANFENGNF454E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1182	1					
-thêm	alternator	alternator:NIANFENGNF454F		bearing	1								Single bearing, Brushless,		fdk-energy	1186	1
-mất	alternator	alternator:NIANFENGNF454F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1186	1					
-thêm	alternator	alternator:NIANFENGNF454H		bearing	1								Single bearing, Brushless,		fdk-energy	1188	1
-mất	alternator	alternator:NIANFENGNF454H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1188	1					
-thêm	alternator	alternator:NIANFENGNF564D		bearing	1								Single bearing, Brushless,		fdk-energy	1191	1
-mất	alternator	alternator:NIANFENGNF564D		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1191	1					
-thêm	alternator	alternator:NIANFENGNF564E		bearing	1								Single bearing, Brushless,		fdk-energy	1192	1
-mất	alternator	alternator:NIANFENGNF564E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1192	1					
-thêm	alternator	alternator:S0L1H1		bearing	1								Single bearing, Brushless,		fdk-energy	1077	1
-mất	alternator	alternator:S0L1H1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1077	1					
-thêm	alternator	alternator:S0L1L1		bearing	1								Single bearing, Brushless,		fdk-energy	1078	1
-mất	alternator	alternator:S0L1L1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1078	1					
-thêm	alternator	alternator:S0L1P1		bearing	1								Single bearing, Brushless,		fdk-energy	1079	1
-mất	alternator	alternator:S0L1P1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1079	1					
-thêm	alternator	alternator:S0L2G1		bearing	1								Single bearing, Brushless,		fdk-energy	1080	1
-mất	alternator	alternator:S0L2G1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1080	1					
-thêm	alternator	alternator:S0L2M1		bearing	1								Single bearing, Brushless,		fdk-energy	1001	1
-mất	alternator	alternator:S0L2M1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1001	1					
-thêm	alternator	alternator:S0L2P1		bearing	1								Single bearing, Brushless,		fdk-energy	1081	1
-mất	alternator	alternator:S0L2P1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1081	1					
-thêm	alternator	alternator:S1L2K1		bearing	1								Single bearing, Brushless,		fdk-energy	1002	1
-mất	alternator	alternator:S1L2K1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1002	1					
-thêm	alternator	alternator:S1L2N1		bearing	1								Single bearing, Brushless,		fdk-energy	1003	1
-mất	alternator	alternator:S1L2N1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1003	1					
-thêm	alternator	alternator:S1L2Y1		bearing	1								Single bearing, Brushless,		fdk-energy	1004	1
-mất	alternator	alternator:S1L2Y1		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1004	1					
-thêm	alternator	alternator:S4L1DD41		bearing	1								Single bearing, Brushless,		fdk-energy	1022	1
-mất	alternator	alternator:S4L1DD41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1022	1					
-thêm	alternator	alternator:S4L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1052	1
-mất	alternator	alternator:S4L1DE41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1052	1					
-thêm	alternator	alternator:S4L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1017	1
-mất	alternator	alternator:S4L1DF41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1017	1					
-thêm	alternator	alternator:S4L1DG4		bearing	1								Single bearing, Brushless,		fdk-energy	1098	1
-mất	alternator	alternator:S4L1DG4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1098	1					
-thêm	alternator	alternator:S4L1DG41		bearing	1								Single bearing, Brushless,		fdk-energy	1018	1
-mất	alternator	alternator:S4L1DG41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1018	1					
-thêm	alternator	alternator:S4L1SE4		bearing	1								Single bearing, Brushless,		fdk-energy	1095	1
-mất	alternator	alternator:S4L1SE4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1095	1					
-thêm	alternator	alternator:S4L1SF4		bearing	1								Single bearing, Brushless,		fdk-energy	1097	1
-mất	alternator	alternator:S4L1SF4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1097	1					
-thêm	alternator	alternator:S5L1DC4		bearing	1								Single bearing, Brushless,		fdk-energy	1099	1
-mất	alternator	alternator:S5L1DC4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1099	1					
-thêm	alternator	alternator:S5L1DC41		bearing	1								Single bearing, Brushless,		fdk-energy	1019	1
-mất	alternator	alternator:S5L1DC41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1019	1					
-thêm	alternator	alternator:S5L1DE4		bearing	1								Single bearing, Brushless,		fdk-energy	1100	1
-mất	alternator	alternator:S5L1DE4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1100	1					
-thêm	alternator	alternator:S5L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1062	1
-mất	alternator	alternator:S5L1DE41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1062	1					
-thêm	alternator	alternator:S5L1DF4		bearing	1								Single bearing, Brushless,		fdk-energy	1102	1
-mất	alternator	alternator:S5L1DF4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1102	1					
-thêm	alternator	alternator:S5L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1026	1
-mất	alternator	alternator:S5L1DF41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1026	1					
-thêm	alternator	alternator:S5L1DH4		bearing	1								Single bearing, Brushless,		fdk-energy	1103	1
-mất	alternator	alternator:S5L1DH4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1103	1					
-thêm	alternator	alternator:S5L1DH41		bearing	1								Single bearing, Brushless,		fdk-energy	1027	1
-mất	alternator	alternator:S5L1DH41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1027	1					
-thêm	alternator	alternator:S6L1DC4		bearing	1								Single bearing, Brushless,		fdk-energy	1104	1
-mất	alternator	alternator:S6L1DC4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1104	1					
-thêm	alternator	alternator:S6L1DC41		bearing	1								Single bearing, Brushless,		fdk-energy	1029	1
-mất	alternator	alternator:S6L1DC41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1029	1					
-thêm	alternator	alternator:S6L1DD4		bearing	1								Single bearing, Brushless,		fdk-energy	1105	1
-mất	alternator	alternator:S6L1DD4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1105	1					
-thêm	alternator	alternator:S6L1DD41		bearing	1								Single bearing, Brushless,		fdk-energy	1030	1
-mất	alternator	alternator:S6L1DD41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1030	1					
-thêm	alternator	alternator:S6L1DE4		bearing	1								Single bearing, Brushless,		fdk-energy	1106	1
-mất	alternator	alternator:S6L1DE4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1106	1					
-thêm	alternator	alternator:S6L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1031	1
-mất	alternator	alternator:S6L1DE41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1031	1					
-thêm	alternator	alternator:S6L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1033	1
-mất	alternator	alternator:S6L1DF41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1033	1					
-thêm	alternator	alternator:S6L1DG4		bearing	1								Single bearing, Brushless,		fdk-energy	1108	1
-mất	alternator	alternator:S6L1DG4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1108	1					
-thêm	alternator	alternator:S6L1DG41		bearing	1								Single bearing, Brushless,		fdk-energy	1035	1
-mất	alternator	alternator:S6L1DG41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1035	1					
-thêm	alternator	alternator:S6L1DH4		bearing	1								Single bearing, Brushless,		fdk-energy	1109	1
-mất	alternator	alternator:S6L1DH4		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1109	1					
-thêm	alternator	alternator:S6L1DH41		bearing	1								Single bearing, Brushless,		fdk-energy	1037	1
-mất	alternator	alternator:S6L1DH41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1037	1					
-thêm	alternator	alternator:S7L1DC41		bearing	1								Single bearing, Brushless,		fdk-energy	1038	1
-mất	alternator	alternator:S7L1DC41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1038	1					
-thêm	alternator	alternator:S7L1DD41		bearing	1								Single bearing, Brushless,		fdk-energy	1040	1
-mất	alternator	alternator:S7L1DD41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1040	1					
-thêm	alternator	alternator:S7L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1111	1
-mất	alternator	alternator:S7L1DE41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1111	1					
-thêm	alternator	alternator:S7L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1041	1
-mất	alternator	alternator:S7L1DF41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1041	1					
-thêm	alternator	alternator:S7L1DG41		bearing	1								Single bearing, Brushless,		fdk-energy	1043	1
-mất	alternator	alternator:S7L1DG41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1043	1					
-thêm	alternator	alternator:S7L1DH41		bearing	1								Single bearing, Brushless,		fdk-energy	1044	1
-mất	alternator	alternator:S7L1DH41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1044	1					
-thêm	alternator	alternator:S7L1DJ41		bearing	1								Single bearing, Brushless,		fdk-energy	1046	1
-mất	alternator	alternator:S7L1DJ41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1046	1					
-thêm	alternator	alternator:S7L1DK41		bearing	1								Single bearing, Brushless,		fdk-energy	1048	1
-mất	alternator	alternator:S7L1DK41		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1048	1					
-thêm	alternator	alternator:UCDI274J		bearing	1								Single bearing, Brushless,		fdk-energy	1013	1
-mất	alternator	alternator:UCDI274J		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1013	1					
-thêm	alternator	alternator:UCDI274K		bearing	1								Single bearing, Brushless,		fdk-energy	1014	1
-mất	alternator	alternator:UCDI274K		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1014	1					
-thêm	alternator	alternator:UCI224F		bearing	1								Single bearing, Brushless,		fdk-energy	1084	1
-mất	alternator	alternator:UCI224F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1084	1					
-thêm	alternator	alternator:UCI224G		bearing	1								Single bearing, Brushless,		fdk-energy	1006	1
-mất	alternator	alternator:UCI224G		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1006	1					
-thêm	alternator	alternator:UCI274C		bearing	1								Single bearing, Brushless,		fdk-energy	1007	1
-mất	alternator	alternator:UCI274C		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1007	1					
-thêm	alternator	alternator:UCI274D		bearing	1								Single bearing, Brushless,		fdk-energy	1008	1
-mất	alternator	alternator:UCI274D		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1008	1					
-thêm	alternator	alternator:UCI274E		bearing	1								Single bearing, Brushless,		fdk-energy	1009	1
-mất	alternator	alternator:UCI274E		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1009	1					
-thêm	alternator	alternator:UCI274F		bearing	1								Single bearing, Brushless,		fdk-energy	1010	1
-mất	alternator	alternator:UCI274F		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1010	1					
-thêm	alternator	alternator:UCI274G		bearing	1								Single bearing, Brushless,		fdk-energy	1089	1
-mất	alternator	alternator:UCI274G		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1089	1					
-thêm	alternator	alternator:UCI274H		bearing	1								Single bearing, Brushless,		fdk-energy	1011	1
-mất	alternator	alternator:UCI274H		excitation	"Single bearing, Brushless,"			Single bearing, Brushless,	enum	fdk-energy	1011	1					
-mất	engine	engine:1103A33TG1		governor	"Electronic/mechanical"			Electronic/mechanical	enum	westinpower	1141	1					
-đổi	engine	engine:1103A33TG1		governor	"electronic"			Electric		fdk-energy	1082	2	Electric		fdk-energy	1082	3
-đổi	engine	engine:1103A33TG1		governor	"mechanical"			Mechanical		ade-power	2007	4	Mechanical		ade-power	2007	5
+mất	alternator	alternator:HCI444ES		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1016	1					
+mất	alternator	alternator:HCI544FS		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1064	1					
+mất	alternator	alternator:MBC100		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	145	1					
+mất	alternator	alternator:MBC120		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	137	1					
+mất	alternator	alternator:MBC150		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	136	1					
+mất	alternator	alternator:MBC160		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	135	1					
+mất	alternator	alternator:MBC18		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	132	1					
+mất	alternator	alternator:MBC20		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	131	1					
+mất	alternator	alternator:MBC200		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	134	1					
+mất	alternator	alternator:MBC24		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	141	1					
+mất	alternator	alternator:MBC250		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	154	1					
+mất	alternator	alternator:MBC260		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	149	1					
+mất	alternator	alternator:MBC30		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	130	1					
+mất	alternator	alternator:MBC360		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	127	1					
+mất	alternator	alternator:MBC380		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	152	1					
+mất	alternator	alternator:MBC400		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	151	1					
+mất	alternator	alternator:MBC45		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	129	1					
+mất	alternator	alternator:MBC475		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	155	1					
+mất	alternator	alternator:MBC50		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	128	1					
+mất	alternator	alternator:MBC75		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	139	1					
+mất	alternator	alternator:MBC80		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	143	1					
+mất	alternator	alternator:MBC96		insulation	H /IP22 or F/IP21			H /IP22 or F/IP21	enum	mingbang-mbkl	138	1					
+mất	alternator	alternator:NIANFENGNF184D		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1125	1					
+mất	alternator	alternator:NIANFENGNF184F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1127	1					
+mất	alternator	alternator:NIANFENGNF184G		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1128	1					
+mất	alternator	alternator:NIANFENGNF184H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1130	1					
+mất	alternator	alternator:NIANFENGNF224D		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1132	1					
+mất	alternator	alternator:NIANFENGNF224F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1134	1					
+mất	alternator	alternator:NIANFENGNF224G		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1136	1					
+mất	alternator	alternator:NIANFENGNF274C		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1138	1					
+mất	alternator	alternator:NIANFENGNF274DS		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1140	1					
+mất	alternator	alternator:NIANFENGNF274E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1141	1					
+mất	alternator	alternator:NIANFENGNF274FS		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1143	1					
+mất	alternator	alternator:NIANFENGNF274H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1145	1					
+mất	alternator	alternator:NIANFENGNF274K		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1149	1					
+mất	alternator	alternator:NIANFENGNF314E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1151	1					
+mất	alternator	alternator:NIANFENGNF314F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1153	1					
+mất	alternator	alternator:NIANFENGNF314G		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1154	1					
+mất	alternator	alternator:NIANFENGNF314H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1157	1					
+mất	alternator	alternator:NIANFENGNF314J		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1159	1					
+mất	alternator	alternator:NIANFENGNF354D		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1161	1					
+mất	alternator	alternator:NIANFENGNF354E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1163	1					
+mất	alternator	alternator:NIANFENGNF354F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1164	1					
+mất	alternator	alternator:NIANFENGNF354H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1166	1					
+mất	alternator	alternator:NIANFENGNF404C		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1169	1					
+mất	alternator	alternator:NIANFENGNF404D		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1171	1					
+mất	alternator	alternator:NIANFENGNF404E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1172	1					
+mất	alternator	alternator:NIANFENGNF404F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1174	1					
+mất	alternator	alternator:NIANFENGNF404G		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1176	1					
+mất	alternator	alternator:NIANFENGNF404H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1179	1					
+mất	alternator	alternator:NIANFENGNF4541		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1190	1					
+mất	alternator	alternator:NIANFENGNF454C		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1180	1					
+mất	alternator	alternator:NIANFENGNF454E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1182	1					
+mất	alternator	alternator:NIANFENGNF454F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1186	1					
+mất	alternator	alternator:NIANFENGNF454H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1188	1					
+mất	alternator	alternator:NIANFENGNF564D		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1191	1					
+mất	alternator	alternator:NIANFENGNF564E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1192	1					
+mất	alternator	alternator:S0L1H1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1077	1					
+mất	alternator	alternator:S0L1L1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1078	1					
+mất	alternator	alternator:S0L1P1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1079	1					
+mất	alternator	alternator:S0L2G1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1080	1					
+mất	alternator	alternator:S0L2M1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1001	1					
+mất	alternator	alternator:S0L2P1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1081	1					
+mất	alternator	alternator:S1L2K1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1002	1					
+mất	alternator	alternator:S1L2N1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1003	1					
+mất	alternator	alternator:S1L2Y1		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1004	1					
+mất	alternator	alternator:S4L1DD41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1022	1					
+mất	alternator	alternator:S4L1DE41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1052	1					
+mất	alternator	alternator:S4L1DF41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1017	1					
+mất	alternator	alternator:S4L1DG4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1098	1					
+mất	alternator	alternator:S4L1DG41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1018	1					
+mất	alternator	alternator:S4L1SE4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1095	1					
+mất	alternator	alternator:S4L1SF4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1097	1					
+mất	alternator	alternator:S5L1DC4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1099	1					
+mất	alternator	alternator:S5L1DC41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1019	1					
+mất	alternator	alternator:S5L1DE4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1100	1					
+mất	alternator	alternator:S5L1DE41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1062	1					
+mất	alternator	alternator:S5L1DF4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1102	1					
+mất	alternator	alternator:S5L1DF41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1026	1					
+mất	alternator	alternator:S5L1DH4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1103	1					
+mất	alternator	alternator:S5L1DH41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1027	1					
+mất	alternator	alternator:S6L1DC4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1104	1					
+mất	alternator	alternator:S6L1DC41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1029	1					
+mất	alternator	alternator:S6L1DD4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1105	1					
+mất	alternator	alternator:S6L1DD41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1030	1					
+mất	alternator	alternator:S6L1DE4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1106	1					
+mất	alternator	alternator:S6L1DE41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1031	1					
+mất	alternator	alternator:S6L1DF41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1033	1					
+mất	alternator	alternator:S6L1DG4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1108	1					
+mất	alternator	alternator:S6L1DG41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1035	1					
+mất	alternator	alternator:S6L1DH4		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1109	1					
+mất	alternator	alternator:S6L1DH41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1037	1					
+mất	alternator	alternator:S7L1DC41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1038	1					
+mất	alternator	alternator:S7L1DD41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1040	1					
+mất	alternator	alternator:S7L1DE41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1111	1					
+mất	alternator	alternator:S7L1DF41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1041	1					
+mất	alternator	alternator:S7L1DG41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1043	1					
+mất	alternator	alternator:S7L1DH41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1044	1					
+mất	alternator	alternator:S7L1DJ41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1046	1					
+mất	alternator	alternator:S7L1DK41		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1048	1					
+mất	alternator	alternator:UCDI274J		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1013	1					
+mất	alternator	alternator:UCDI274K		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1014	1					
+mất	alternator	alternator:UCI224F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1084	1					
+mất	alternator	alternator:UCI224G		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1006	1					
+mất	alternator	alternator:UCI274C		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1007	1					
+mất	alternator	alternator:UCI274D		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1008	1					
+mất	alternator	alternator:UCI274E		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1009	1					
+mất	alternator	alternator:UCI274F		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1010	1					
+mất	alternator	alternator:UCI274G		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1089	1					
+mất	alternator	alternator:UCI274H		excitation	Single bearing, Brushless,			Single bearing, Brushless,	enum	fdk-energy	1011	1					
+đổi	engine	engine:1103A33TG1		governor	mechanical			Mechanical		ade-power	2007	4	Mechanical		ade-power	2007	5
+đổi	engine	engine:1103A33TG1		governor	electronic			Electric		fdk-energy	1082	2	Electric		fdk-energy	1082	3
+mất	engine	engine:1103A33TG1		governor	Electronic/mechanical			Electronic/mechanical	enum	westinpower	1141	1					
 mất	engine	engine:1106A70TAG4		power_kwm	{"figure":196.3,"rating":null,"rpm":1500}		{"rpm":1500}	196.3	unit	hosem-power	112	1					
-thêm	engine	engine:1106A70TAG4		power_kwm	{"kwm":196.3,"rating":null,"rpm":1500}	kW	{"rpm":1500}						196.3		hosem-power	112	1
-mất	engine	engine:1106A70TG1		governor	"Electronic / Mechanical"			Electronic / Mechanical	enum	fdk-energy	1087	1					
-đổi	engine	engine:1106A70TG1		governor	"electronic"			Electrical		gb-power	1014	3	Electronic / Mechanical		fdk-energy	1087	4
-đổi	engine	engine:1106A70TG1		governor	"mechanical"			Mechanical		ade-power	2008	3	Mechanical		ade-power	2008	4
-mất	engine	engine:1206AE70TTAG3		governor	"Electronic ECM"			Electronic ECM	enum	westinpower	1100	1					
-đổi	engine	engine:1206AE70TTAG3		governor	"electronic"			Electronic		ade-power	2241	3	Electronic		ade-power	2241	4
-mất	engine	engine:12KTA58G31		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:12KTA58G32		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:12KTA58G33		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:12KTA58G34		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:12KTA58G35		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:12KTA58G36		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:12M33D1108E200		power_kwm	{"figure":1007,"rating":null,"rpm":null}			1007	speed+unit	longkai-power	1149	1					
-thêm	engine	engine:12M33D1108E200		power_kwm	{"kwm":1007,"rating":null,"rpm":null}	kW							1007	speed	longkai-power	1149	1
-thêm	engine	engine:16V4000G23F		aspiration	"turbo_aftercooled"								增压中冷 Turbo-charge		shanhua	1004	1
-mất	engine	engine:16V4000G23F		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1004	1					
-mất	engine	engine:20M33D2210E310		power_kwm	{"figure":1989,"rating":null,"rpm":null}			1989	speed+unit	longkai-power	1159	1					
-thêm	engine	engine:20M33D2210E310		power_kwm	{"kwm":1989,"rating":null,"rpm":null}	kW							1989	speed	longkai-power	1159	1
-mất	engine	engine:2806CE18TAG1A		governor	"Electric/Mechanical"			Electric/Mechanical	enum	fdk-energy	1100	1					
-đổi	engine	engine:2806CE18TAG1A		governor	"electronic"			Electrical		depco-power	2450	2	Electrical		depco-power	2450	3
-thêm	engine	engine:2806CE18TAG1A		governor	"mechanical"								Electric/Mechanical		fdk-energy	1100	1
-mất	engine	engine:403D11G		power_kwm	{"figure":11.2,"rating":null,"rpm":null}			11.2	speed+unit	hosem-power	111	1					
-thêm	engine	engine:403D11G		power_kwm	{"kwm":11.2,"rating":null,"rpm":null}	kW							11.2	speed	hosem-power	111	1
-mất	engine	engine:404D22TG		aspiration	"Turbo-charging"			Turbo-charging	enum	pulita-energy	104	1					
-thêm	engine	engine:404D22TG		aspiration	"turbo"								Turbo-charging		pulita-energy	104	1
-mất	engine	engine:4B39G11		governor	"Mechanical/Electrical"			Mechanical/Electrical	enum	longkai-power	1047	1					
-thêm	engine	engine:4B39G11		governor	"electronic"								Mechanical/Electrical		longkai-power	1047	1
-đổi	engine	engine:4B39G11		governor	"mechanical"			Mechanical		aosif	1001	2	Mechanical		aosif	1001	3
-mất	engine	engine:4BT39G1		governor	"Mechanical/Electrical"			Mechanical/Electrical	enum	longkai-power	1051	1					
-thêm	engine	engine:4BT39G1		governor	"electronic"								Mechanical/Electrical		longkai-power	1051	1
-đổi	engine	engine:4BT39G1		governor	"mechanical"			Mechanical		agestar	104	4	Mechanical		agestar	104	5
-mất	engine	engine:4BT39G2		governor	"Mechanical/Electrical"			Mechanical/Electrical	enum	longkai-power	1052	1					
-đổi	engine	engine:4BT39G2		governor	"electronic"			Electrical		agestar	104	6	Electrical		agestar	104	7
-thêm	engine	engine:4BT39G2		governor	"mechanical"								Mechanical/Electrical		longkai-power	1052	1
-mất	engine	engine:4D35ZD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2165	1					
-thêm	engine	engine:4D35ZD		governor	"electronic"								Mechanical/ Electrical		depco-power	2165	1
-thêm	engine	engine:4D35ZD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2165	1
-mất	engine	engine:4DW9342D		aspiration	"Turbo & intercool"			Turbo & intercool	enum	yongcai-elecmama	145	1					
-thêm	engine	engine:4DW9342D		aspiration	"turbo_aftercooled"								Turbo & intercool		yongcai-elecmama	145	1
-mất	engine	engine:4DX2145D		power_kwm	{"figure":36,"rating":null,"rpm":null}			36	speed+unit	hosem-power	133	1					
-thêm	engine	engine:4DX2145D		power_kwm	{"kwm":36,"rating":null,"rpm":null}	kW							36	speed	hosem-power	133	1
-mất	engine	engine:4DX2161D		power_kwm	{"figure":50,"rating":null,"rpm":null}			50	speed+unit	hosem-power	132	1					
-thêm	engine	engine:4DX2161D		power_kwm	{"kwm":50,"rating":null,"rpm":null}	kW							50	speed	hosem-power	132	1
-mất	engine	engine:4M10G2D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1037	1					
-thêm	engine	engine:4M10G2D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1037	1
-mất	engine	engine:4M10G4D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1038	1					
-thêm	engine	engine:4M10G4D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1038	1
-mất	engine	engine:4M10G6D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1039	1					
-thêm	engine	engine:4M10G6D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1039	1
-mất	engine	engine:4M12G1D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1040	1					
-thêm	engine	engine:4M12G1D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1040	1
-mất	engine	engine:4M12G2D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1041	1					
-thêm	engine	engine:4M12G2D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1041	1
-mất	engine	engine:4M12G4D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1042	1					
-thêm	engine	engine:4M12G4D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1042	1
-đổi	engine	engine:6BT59G2		aspiration	"turbo"			Turbo-charged		fdk-energy	1006	2	Turbo-charged		fdk-energy	1006	3
-mất	engine	engine:6BT59G2		aspiration	"涡轮增压Turbo"			涡轮增压Turbo	enum	shanhua	1017	1					
-mất	engine	engine:6CTA83G2		power_kwm	{"figure":187,"rating":null,"rpm":null}			187	speed+unit	hosem-power	115	1					
-thêm	engine	engine:6CTA83G2		power_kwm	{"kwm":187,"rating":null,"rpm":null}	kW							187	speed	hosem-power	115	1
-mất	engine	engine:6CTAA83G2		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1073	1					
-đổi	engine	engine:6CTAA83G2		aspiration	"turbo"			Turbocharged		aosif	1030	3	Turbocharged		aosif	1030	4
-mất	engine	engine:6CTAA83G9		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1075	1					
-mất	engine	engine:6CTAA83G9		aspiration	"Turbocharged and Air"			Turbocharged and Air	enum	aosif	1031	1					
-thêm	engine	engine:6CTAA83G9		aspiration	"turbo"								Turbocharged and Air		aosif	1031	2
-mất	engine	engine:6CTAA83G9		governor	"BYC P7100/Electronic"			BYC P7100/Electronic	enum	aosif	1031	1					
-đổi	engine	engine:6CTAA83G9		governor	"electronic"			Electrical		longkai-power	1075	2	BYC P7100/Electronic		aosif	1031	3
-mất	engine	engine:6DTAA89G24		aspiration	"In-line,4strokes,4valves,water-cooled,Turbo charged with aftercooler"			In-line,4strokes,4valves,water-cooled,Turbo charged with aftercooler	enum	longkai-power	1033	1					
-thêm	engine	engine:6DTAA89G24		aspiration	"turbo_aftercooled"								In-line,4strokes,4valves,water-cooled,Turbo charged with aftercooler		longkai-power	1033	1
-mất	engine	engine:6ETAA128G310		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6ETAA128G3101		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6ETAA128G32		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G31		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G310		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G311		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G311		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G32		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G320		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G3201		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G321		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G3211		governor	"Electronically Controlled Common Rail System"			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G38		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6KTAA25G39		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6LTAA89G2		power_kwm	{"figure":258.5,"rating":null,"rpm":null}			258.5	speed+unit	hosem-power	121	1					
-thêm	engine	engine:6LTAA89G2		power_kwm	{"kwm":258.5,"rating":null,"rpm":null}	kW							258.5	speed	hosem-power	121	1
-mất	engine	engine:6LTAA89G3		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1078	1					
-đổi	engine	engine:6LTAA89G3		aspiration	"turbo"			涡轮增压		kanpor-fuan	102	1	涡轮增压		kanpor-fuan	102	2
-mất	engine	engine:6LTAA95G1		aspiration	"Turbocharged &"			Turbocharged &	enum	fdk-energy	1016	1					
-thêm	engine	engine:6LTAA95G1		aspiration	"turbo"								Turbocharged &		fdk-energy	1016	1
-mất	engine	engine:6M12G2D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1043	1					
-thêm	engine	engine:6M12G2D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1043	1
-mất	engine	engine:6M12G6D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1044	1					
-thêm	engine	engine:6M12G6D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1044	1
-mất	engine	engine:6M12G8D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1045	1					
-thêm	engine	engine:6M12G8D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1045	1
-mất	engine	engine:6M16G8D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1046	1					
-thêm	engine	engine:6M16G8D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1046	1
-mất	engine	engine:6M21G2D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1047	1					
-thêm	engine	engine:6M21G2D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1047	1
-mất	engine	engine:6M21G6D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1048	1					
-thêm	engine	engine:6M21G6D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1048	1
-mất	engine	engine:6M21G8D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1049	1					
-thêm	engine	engine:6M21G8D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1049	1
-mất	engine	engine:6M33D670E200		power_kwm	{"figure":610,"rating":null,"rpm":null}			610	speed+unit	longkai-power	1145	1					
-thêm	engine	engine:6M33D670E200		power_kwm	{"kwm":610,"rating":null,"rpm":null}	kW							610	speed	longkai-power	1145	1
-mất	engine	engine:6M33G6D3/5		aspiration	"Turbocharged and"			Turbocharged and	enum	voltgent	1050	1					
-thêm	engine	engine:6M33G6D3/5		aspiration	"turbo"								Turbocharged and		voltgent	1050	1
-mất	engine	engine:6WTAA35G31		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6WTAA35G310		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6WTAA35G311		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:6WTAA35G32		governor	"Electric Unit Pump System"			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
-mất	engine	engine:A495BD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2169	1					
-thêm	engine	engine:A495BD		governor	"electronic"								Mechanical/ Electrical		depco-power	2169	1
-thêm	engine	engine:A495BD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2169	1
-mất	engine	engine:A498BD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2167	1					
-thêm	engine	engine:A498BD		governor	"electronic"								Mechanical/ Electrical		depco-power	2167	1
-thêm	engine	engine:A498BD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2167	1
-mất	engine	engine:A498BZD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2572	1					
-thêm	engine	engine:A498BZD		governor	"electronic"								Mechanical/ Electrical		depco-power	2572	1
-thêm	engine	engine:A498BZD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2572	1
-mất	engine	engine:A4K41ZD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2164	1					
-thêm	engine	engine:A4K41ZD		governor	"electronic"								Mechanical/ Electrical		depco-power	2164	1
-thêm	engine	engine:A4K41ZD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2164	1
-mất	engine	engine:BF4M2012		power_kwm	{"figure":58,"rating":null,"rpm":null}			58	speed+unit	hosem-power	102	1					
-thêm	engine	engine:BF4M2012		power_kwm	{"kwm":58,"rating":null,"rpm":null}	kW							58	speed	hosem-power	102	1
-mất	engine	engine:BF6M1015CLAG1A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG1A		governor	"electronic"			Electrical		depco-power	2367	2	Electrical		depco-power	2367	3
-mất	engine	engine:BF6M1015CLAG1B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG1B		governor	"electronic"			Electrical		depco-power	2337	1	Electrical		depco-power	2337	2
-mất	engine	engine:BF6M1015CLAG2A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG2A		governor	"electronic"			Electrical		depco-power	2366	2	Electrical		depco-power	2366	3
-mất	engine	engine:BF6M1015CLAG2B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG2B		governor	"electronic"			Electrical		depco-power	2336	1	Electrical		depco-power	2336	2
-mất	engine	engine:BF6M1015CLAG3A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG3A		governor	"electronic"			Electrical		depco-power	2365	2	Electrical		depco-power	2365	3
-mất	engine	engine:BF6M1015CLAG3B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG3B		governor	"electronic"			Electrical		depco-power	2335	1	Electrical		depco-power	2335	2
-mất	engine	engine:BF6M1015CLAG4		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CLAG4		governor	"electronic"			Electrical		depco-power	2363	2	Electrical		depco-power	2363	3
-mất	engine	engine:BF6M1015CPLAG		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015CPLAG		governor	"electronic"			Electrical		depco-power	2361	1	Electrical		depco-power	2361	2
-mất	engine	engine:BF6M1015CPLAG2B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-thêm	engine	engine:BF6M1015CPLAG2B		governor	"electronic"								Electronic/M		legapower	110	1
-mất	engine	engine:BF6M1015LAGA		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015LAGA		governor	"electronic"			Electrical		depco-power	2369	1	Electrical		depco-power	2369	2
-mất	engine	engine:BF6M1015LAGB		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF6M1015LAGB		governor	"electronic"			Electrical		depco-power	2338	1	Electrical		depco-power	2338	2
-mất	engine	engine:BF8M1015CLAG1A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CLAG1A		governor	"electronic"			Electrical		depco-power	2360	1	Electrical		depco-power	2360	2
-mất	engine	engine:BF8M1015CLAG1B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CLAG1B		governor	"electronic"			Electrical		depco-power	2332	1	Electrical		depco-power	2332	2
-mất	engine	engine:BF8M1015CLAG2		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CLAG2		governor	"electronic"			Electrical		depco-power	2359	1	Electrical		depco-power	2359	2
-mất	engine	engine:BF8M1015CPLAG1A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG1A		governor	"electronic"			Electrical		depco-power	2331	1	Electrical		depco-power	2331	2
-mất	engine	engine:BF8M1015CPLAG1B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-thêm	engine	engine:BF8M1015CPLAG1B		governor	"electronic"								Electronic/M		legapower	110	1
-mất	engine	engine:BF8M1015CPLAG2		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG2		governor	"electronic"			Electrical		depco-power	2357	1	Electrical		depco-power	2357	2
-mất	engine	engine:BF8M1015CPLAG2B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG2B		governor	"electronic"			Electrical		depco-power	2330	1	Electrical		depco-power	2330	2
-mất	engine	engine:BF8M1015CPLAG3		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG3		governor	"electronic"			Electrical		depco-power	2356	2	Electrical		depco-power	2356	3
-mất	engine	engine:BF8M1015CPLAG3B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG3B		governor	"electronic"			Electrical		depco-power	2329	1	Electrical		depco-power	2329	2
-mất	engine	engine:BF8M1015CPLAG4		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG4		governor	"electronic"			Electrical		depco-power	2355	1	Electrical		depco-power	2355	2
-mất	engine	engine:BF8M1015CPLAG5		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:BF8M1015CPLAG5		governor	"electronic"			Electrical		depco-power	2354	1	Electrical		depco-power	2354	2
-mất	engine	engine:C490BD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2170	1					
-thêm	engine	engine:C490BD		governor	"electronic"								Mechanical/ Electrical		depco-power	2170	1
-thêm	engine	engine:C490BD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2170	1
-mất	engine	engine:HC12V132ZLLAG1A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-thêm	engine	engine:HC12V132ZLLAG1A		governor	"electronic"								Electronic/M		legapower	110	1
-mất	engine	engine:HC12V132ZLLAG1B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:HC12V132ZLLAG1B		governor	"electronic"			Electrical		depco-power	2248	1	Electrical		depco-power	2248	2
-mất	engine	engine:HC12V132ZLLAG2A		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:HC12V132ZLLAG2A		governor	"electronic"			electronic		huachai-deutz	121	1	electronic		huachai-deutz	121	2
-mất	engine	engine:HC12V132ZLLAG2B		governor	"Electronic/M"			Electronic/M	enum	legapower	110	1					
-đổi	engine	engine:HC12V132ZLLAG2B		governor	"electronic"			Electrical		depco-power	2328	1	Electrical		depco-power	2328	2
-đổi	engine	engine:KTA19G2		power_kwm	{"figure":448,"rating":null,"rpm":null}			448	speed+unit	hosem-power	123	2	448	speed+unit	xinhengxin-fujian	105	1
-thêm	engine	engine:KTA19G2		power_kwm	{"kwm":448,"rating":null,"rpm":null}	kW							448	speed	hosem-power	123	1
-mất	engine	engine:KTA19G8		power_kwm	{"figure":575,"rating":null,"rpm":null}			575	speed+unit	longkai-power	1101	1					
+đổi	engine	engine:1106A70TG1		governor	electronic			Electrical		gb-power	1014	3	Electronic / Mechanical		fdk-energy	1087	4
+đổi	engine	engine:1106A70TG1		governor	mechanical			Mechanical		ade-power	2008	3	Mechanical		ade-power	2008	4
+mất	engine	engine:1106A70TG1		governor	Electronic / Mechanical			Electronic / Mechanical	enum	fdk-energy	1087	1					
+đổi	engine	engine:1206AE70TTAG3		governor	electronic			Electronic		ade-power	2241	3	Electronic		ade-power	2241	4
+mất	engine	engine:1206AE70TTAG3		governor	Electronic ECM			Electronic ECM	enum	westinpower	1100	1					
+mất	engine	engine:12KTA58G31		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:12KTA58G32		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:12KTA58G33		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:12KTA58G34		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:12KTA58G35		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:12KTA58G36		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:12M33D1108E200		power_kwm	{"figure":1007,"rating":null,"rpm":null}			1007	speed,unit	longkai-power	1149	1					
+mất	engine	engine:16V4000G23F		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1004	1					
+mất	engine	engine:20M33D2210E310		power_kwm	{"figure":1989,"rating":null,"rpm":null}			1989	speed,unit	longkai-power	1159	1					
+đổi	engine	engine:2806CE18TAG1A		governor	electronic			Electrical		depco-power	2450	2	Electrical		depco-power	2450	3
+mất	engine	engine:2806CE18TAG1A		governor	Electric/Mechanical			Electric/Mechanical	enum	fdk-energy	1100	1					
+mất	engine	engine:403D11G		power_kwm	{"figure":11.2,"rating":null,"rpm":null}			11.2	speed,unit	hosem-power	111	1					
+mất	engine	engine:404D22TG		aspiration	Turbo-charging			Turbo-charging	enum	pulita-energy	104	1					
+đổi	engine	engine:4B39G11		governor	mechanical			Mechanical		aosif	1001	2	Mechanical		aosif	1001	3
+mất	engine	engine:4B39G11		governor	Mechanical/Electrical			Mechanical/Electrical	enum	longkai-power	1047	1					
+đổi	engine	engine:4BT39G1		governor	mechanical			Mechanical		agestar	104	4	Mechanical		agestar	104	5
+mất	engine	engine:4BT39G1		governor	Mechanical/Electrical			Mechanical/Electrical	enum	longkai-power	1051	1					
+đổi	engine	engine:4BT39G2		governor	electronic			Electrical		agestar	104	6	Electrical		agestar	104	7
+mất	engine	engine:4BT39G2		governor	Mechanical/Electrical			Mechanical/Electrical	enum	longkai-power	1052	1					
+mất	engine	engine:4D35ZD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2165	1					
+mất	engine	engine:4DW9342D		aspiration	Turbo & intercool			Turbo & intercool	enum	yongcai-elecmama	145	1					
+mất	engine	engine:4DX2145D		power_kwm	{"figure":36,"rating":null,"rpm":null}			36	speed,unit	hosem-power	133	1					
+mất	engine	engine:4DX2161D		power_kwm	{"figure":50,"rating":null,"rpm":null}			50	speed,unit	hosem-power	132	1					
+mất	engine	engine:4M10G2D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1037	1					
+mất	engine	engine:4M10G4D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1038	1					
+mất	engine	engine:4M10G6D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1039	1					
+mất	engine	engine:4M12G1D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1040	1					
+mất	engine	engine:4M12G2D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1041	1					
+mất	engine	engine:4M12G4D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1042	1					
+đổi	engine	engine:6BT59G2		aspiration	turbo			Turbo-charged		fdk-energy	1006	2	Turbo-charged		fdk-energy	1006	3
+mất	engine	engine:6BT59G2		aspiration	涡轮增压Turbo			涡轮增压Turbo	enum	shanhua	1017	1					
+mất	engine	engine:6CTA83G2		power_kwm	{"figure":187,"rating":null,"rpm":null}			187	speed,unit	hosem-power	115	1					
+mất	engine	engine:6CTAA83G2		aspiration	Turbo,			Turbo,	enum	longkai-power	1073	1					
+mất	engine	engine:6CTAA83G9		aspiration	Turbo,			Turbo,	enum	longkai-power	1075	1					
+mất	engine	engine:6CTAA83G9		aspiration	Turbocharged and Air			Turbocharged and Air	enum	aosif	1031	1					
+đổi	engine	engine:6CTAA83G9		governor	electronic			Electrical		longkai-power	1075	2	BYC P7100/Electronic		aosif	1031	3
+mất	engine	engine:6CTAA83G9		governor	BYC P7100/Electronic			BYC P7100/Electronic	enum	aosif	1031	1					
+mất	engine	engine:6DTAA89G24		aspiration	In-line,4strokes,4valves,water-cooled,Turbo charged with aftercooler			In-line,4strokes,4valves,water-cooled,Turbo charged with aftercooler	enum	longkai-power	1033	1					
+mất	engine	engine:6ETAA128G310		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6ETAA128G3101		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6ETAA128G32		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G31		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G310		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G311		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G311		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G32		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G320		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G3201		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G321		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G3211		governor	Electronically Controlled Common Rail System			Electronically Controlled Common Rail System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G38		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6KTAA25G39		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6LTAA89G2		power_kwm	{"figure":258.5,"rating":null,"rpm":null}			258.5	speed,unit	hosem-power	121	1					
+mất	engine	engine:6LTAA89G3		aspiration	Turbo,			Turbo,	enum	longkai-power	1078	1					
+mất	engine	engine:6LTAA95G1		aspiration	Turbocharged &			Turbocharged &	enum	fdk-energy	1016	1					
+đổi	engine	engine:6LTAA95G1		aspiration	turbo_aftercooled			Turbo, Air/Air Cooling		longkai-power	1083	1	Turbocharged &		fdk-energy	1016	2
+mất	engine	engine:6M12G2D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1043	1					
+mất	engine	engine:6M12G6D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1044	1					
+mất	engine	engine:6M12G8D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1045	1					
+mất	engine	engine:6M16G8D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1046	1					
+mất	engine	engine:6M21G2D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1047	1					
+mất	engine	engine:6M21G6D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1048	1					
+mất	engine	engine:6M21G8D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1049	1					
+mất	engine	engine:6M33D670E200		power_kwm	{"figure":610,"rating":null,"rpm":null}			610	speed,unit	longkai-power	1145	1					
+mất	engine	engine:6M33G6D3/5		aspiration	Turbocharged and			Turbocharged and	enum	voltgent	1050	1					
+mất	engine	engine:6WTAA35G31		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6WTAA35G310		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6WTAA35G311		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:6WTAA35G32		governor	Electric Unit Pump System			Electric Unit Pump System	enum	landtop-fuzhou	121	1					
+mất	engine	engine:A495BD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2169	1					
+mất	engine	engine:A498BD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2167	1					
+mất	engine	engine:A498BZD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2572	1					
+mất	engine	engine:A4K41ZD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2164	1					
+mất	engine	engine:BF4M2012		power_kwm	{"figure":58,"rating":null,"rpm":null}			58	speed,unit	hosem-power	102	1					
+mất	engine	engine:C490BD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2170	1					
+đổi	engine	engine:KTA19G2		power_kwm	{"figure":448,"rating":null,"rpm":null}			448	speed,unit	hosem-power	123	2	448	speed,unit	xinhengxin-fujian	105	1
+mất	engine	engine:KTA19G8		power_kwm	{"figure":575,"rating":null,"rpm":null}			575	speed,unit	longkai-power	1101	1					
 đổi	engine	engine:KTA19G8		power_kwm	{"kwm":575,"rating":null,"rpm":null}	kW		575	speed	mamo-power	112	1	575	speed	longkai-power	1101	2
-mất	engine	engine:KTA19G8A		aspiration	"Aftercooled"			Aftercooled	enum	voltgent	1019	1					
-thêm	engine	engine:KTA19G8A		charge_cooling	"Aftercooled"								Aftercooled		voltgent	1019	1
-mất	engine	engine:KTA19G8E		aspiration	"Aftercooled"			Aftercooled	enum	voltgent	1018	1					
-mất	engine	engine:KTA19G8E		aspiration	"Turbocharged ,"			Turbocharged ,	enum	aosif	1051	1					
-thêm	engine	engine:KTA19G8E		aspiration	"turbo"								Turbocharged ,		aosif	1051	1
-thêm	engine	engine:KTA19G8E		charge_cooling	"Aftercooled"								Aftercooled		voltgent	1018	1
-mất	engine	engine:KTA19G9A		aspiration	"Aftercooled"			Aftercooled	enum	voltgent	1021	1					
-mất	engine	engine:KTA19G9A		aspiration	"Turbocharged ,"			Turbocharged ,	enum	aosif	1054	1					
-thêm	engine	engine:KTA19G9A		aspiration	"turbo"								Turbocharged ,		aosif	1054	1
-thêm	engine	engine:KTA19G9A		charge_cooling	"Aftercooled"								Aftercooled		voltgent	1021	1
-mất	engine	engine:KTA38G1		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1106	1					
-thêm	engine	engine:KTA38G1		aspiration	"turbo"								Turbo,		longkai-power	1106	1
-mất	engine	engine:KTA38G9		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1115	1					
-đổi	engine	engine:KTA38G9		aspiration	"turbo"			Turbo-charged		fdk-energy	1033	2	Turbo-charged		fdk-energy	1033	3
-mất	engine	engine:KTA50G3E		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1057	1					
-thêm	engine	engine:KTA50G3E		aspiration	"turbo"								Turbocharged and		aosif	1057	1
-mất	engine	engine:KTA50G7E		aspiration	"Aftercooled"			Aftercooled	enum	voltgent	1028	1					
-thêm	engine	engine:KTA50G7E		charge_cooling	"Aftercooled"								Aftercooled		voltgent	1028	1
-mất	engine	engine:KTAA19G6		power_kwm	{"figure":570,"rating":null,"rpm":null}			570	speed+unit	hosem-power	117	1					
+mất	engine	engine:KTA19G8A		aspiration	Aftercooled			Aftercooled	enum	voltgent	1019	1					
+mất	engine	engine:KTA19G8E		aspiration	Aftercooled			Aftercooled	enum	voltgent	1018	1					
+mất	engine	engine:KTA19G8E		aspiration	Turbocharged ,			Turbocharged ,	enum	aosif	1051	1					
+mất	engine	engine:KTA19G9A		aspiration	Aftercooled			Aftercooled	enum	voltgent	1021	1					
+mất	engine	engine:KTA19G9A		aspiration	Turbocharged ,			Turbocharged ,	enum	aosif	1054	1					
+mất	engine	engine:KTA38G1		aspiration	Turbo,			Turbo,	enum	longkai-power	1106	1					
+mất	engine	engine:KTA38G9		aspiration	Turbo,			Turbo,	enum	longkai-power	1115	1					
+mất	engine	engine:KTA50G3E		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1057	1					
+mất	engine	engine:KTA50G7E		aspiration	Aftercooled			Aftercooled	enum	voltgent	1028	1					
+mất	engine	engine:KTAA19G6		power_kwm	{"figure":570,"rating":null,"rpm":null}			570	speed,unit	hosem-power	117	1					
+mất	engine	engine:LR4A3LD		aspiration	Turbocharged With After Cooler			Turbocharged With After Cooler	enum	koten-power	172	1					
+đổi	engine	engine:LR4B5D		aspiration	natural			Natural		acepow-fuan	128	2	Natural		acepow-fuan	128	3
+mất	engine	engine:LR4B5D		aspiration	Natural Aspiration			Natural Aspiration	enum	koten-power	159	1					
+đổi	engine	engine:LR4M3LD		aspiration	turbo_aftercooled			Turbo /Inter cooling		acepow-fuan	128	2	Turbo /Inter cooling		acepow-fuan	128	3
+mất	engine	engine:LR4M3LD		aspiration	Turbocharged With After Cooler			Turbocharged With After Cooler	enum	koten-power	156	1					
+mất	engine	engine:LR4M3LD88		aspiration	Turbocharged With After Cooler			Turbocharged With After Cooler	enum	koten-power	168	1					
+mất	engine	engine:LR6B3LD		aspiration	Turbocharged With After Cooler			Turbocharged With After Cooler	enum	koten-power	156	1					
+đổi	engine	engine:LR6B3LD		aspiration	turbo_aftercooled			Turbo /Inter cooling		acepow-fuan	128	1	Turbo /Inter cooling		acepow-fuan	128	2
+mất	engine	engine:N485D		aspiration	Natural aspiration			Natural aspiration	enum	yongcai-elecmama	135	1					
+mất	engine	engine:NC485BD		governor	Mechanical/ Electrical			Mechanical/ Electrical	enum	depco-power	2172	1					
+mất	engine	engine:QC380D		aspiration	Natural aspiration			Natural aspiration	enum	yongcai-elecmama	135	1					
+đổi	engine	engine:QC380D		aspiration	natural			Natural intake		quanchai	102	1	Natural intake		quanchai	102	2
+mất	engine	engine:QC385D		aspiration	Natural aspiration			Natural aspiration	enum	yongcai-elecmama	135	1					
+mất	engine	engine:QC480D		aspiration	Natural aspiration			Natural aspiration	enum	yongcai-elecmama	135	1					
+mất	engine	engine:QSK19G14		aspiration	Turbo,			Turbo,	enum	longkai-power	1093	1					
+mất	engine	engine:QSK19G19		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1053	1					
+mất	engine	engine:QSK23G3		aspiration	Turbocharged and Air			Turbocharged and Air	enum	aosif	1090	1					
+mất	engine	engine:QSK38G2		aspiration	Turbo,			Turbo,	enum	longkai-power	1116	1					
+mất	engine	engine:QSK38G26		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1055	1					
+mất	engine	engine:QSK38G28		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1056	1					
+mất	engine	engine:QSK38G29		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1058	1					
+mất	engine	engine:QSK38G3		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1097	1					
+mất	engine	engine:QSK38G31		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1060	1					
+mất	engine	engine:QSK60G3		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1101	1					
+mất	engine	engine:QSK60G8		aspiration	Turbocharged and			Turbocharged and	enum	aosif	1103	1					
+mất	engine	engine:QSL89G4		aspiration	Turbocharged &			Turbocharged &	enum	fdk-energy	1015	1					
+mất	engine	engine:QSL89G4		governor	ECM Electronic			ECM Electronic	enum	fdk-energy	1015	1					
+mất	engine	engine:QSZ13G2		aspiration	Turbo,			Turbo,	enum	longkai-power	1091	1					
+mất	engine	engine:QSZ13G3		aspiration	Turbo,			Turbo,	enum	longkai-power	1095	1					
+đổi	engine	engine:SC4H115D2		aspiration	turbo			Turbo-charged		fdk-energy	1195	1	Turbo-charged		fdk-energy	1195	2
+mất	engine	engine:SC4H115D2		aspiration	water-cooled,4 valves, Turbo charged			water-cooled,4 valves, Turbo charged	enum	longkai-power	1002	1					
+mất	engine	engine:SC4H160D2		aspiration	water-cooled,4 valves, Turbo charged			water-cooled,4 valves, Turbo charged	enum	longkai-power	1003	1					
+đổi	engine	engine:SC4H95D2		aspiration	turbo			Turbo-charged		fdk-energy	1193	1	Turbo-charged		fdk-energy	1193	2
+mất	engine	engine:SC4H95D2		aspiration	water-cooled,4 valves, Turbo charged			water-cooled,4 valves, Turbo charged	enum	longkai-power	1001	1					
+đổi	engine	engine:WP23D40E200		governor	electronic			Electronic		acepow-fuan	104	3	Electronic		acepow-fuan	104	4
+đổi	engine	engine:WP23D40E200		governor	mechanical			Mechanically		acepow-fuan	104	2	Mechanically		acepow-fuan	104	3
+mất	engine	engine:WP23D40E200		governor	Mechanical/Electrical			Mechanical/Electrical	enum	longkai-power	1125	1					
+mất	engine	engine:YC12VC2070D31		governor	Electronic unit pump			Electronic unit pump	enum	westinpower	1023	1					
+mất	engine	engine:YC12VTD1350D30		governor	Electronically-control high pressure common			Electronically-control high pressure common	enum	westinpower	1079	1					
+mất	engine	engine:YC4D90ZD25		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1015	1					
+đổi	engine	engine:YC6B180LD20		aspiration	turbo_aftercooled			增压中冷		chenxing-weifang	123	1	增压中冷		chenxing-weifang	123	2
+mất	engine	engine:YC6B180LD20		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1021	1					
+mất	engine	engine:YC6C1020D31		governor	Electronically controlled unit pump			Electronically controlled unit pump	enum	westinpower	1097	1					
+mất	engine	engine:YC6C1660D30		governor	Electronically-control high pressure common			Electronically-control high pressure common	enum	westinpower	1022	1					
+mất	engine	engine:YC6MK350D30		governor	Electronically-control high pressure common			Electronically-control high pressure common	enum	westinpower	1106	1					
+đổi	engine	engine:YC6MK350LD20		aspiration	turbo_aftercooled			增压中冷		chenxing-weifang	126	2	增压中冷		chenxing-weifang	126	3
+mất	engine	engine:YC6MK350LD20		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1026	1					
+mất	engine	engine:YC6MK420LD21		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1029	1					
+mất	engine	engine:YC6T660LD21		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1033	1					
+mất	engine	engine:YC6TD840LD31		aspiration	增压中冷 Turbo-charge			增压中冷 Turbo-charge	enum	shanhua	1037	1					
+mất	engine	engine:YT3A2ZD		aspiration	Turbochcarged			Turbochcarged	enum	koten-power	160	1					
+mất	engine	engine:YT3B2D		aspiration	Turbochcarged			Turbochcarged	enum	koten-power	161	1					
+đổi	engine	engine:YT3B2D		aspiration	turbo			Turbocharged		koten-power	161	1	Turbochcarged		koten-power	161	1
+thêm	alternator	alternator:HCI444ES		bearing	1								Single bearing, Brushless,		fdk-energy	1016	1
+thêm	alternator	alternator:HCI544FS		bearing	1								Single bearing, Brushless,		fdk-energy	1064	1
+thêm	alternator	alternator:MBC100		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	145	1
+thêm	alternator	alternator:MBC100		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	145	1
+thêm	alternator	alternator:MBC100		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	145	1
+thêm	alternator	alternator:MBC100		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	145	1
+thêm	alternator	alternator:MBC120		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	137	1
+thêm	alternator	alternator:MBC120		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	137	1
+thêm	alternator	alternator:MBC120		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	137	1
+thêm	alternator	alternator:MBC120		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	137	1
+thêm	alternator	alternator:MBC150		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	136	1
+thêm	alternator	alternator:MBC150		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	136	1
+thêm	alternator	alternator:MBC150		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	136	1
+thêm	alternator	alternator:MBC150		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	136	1
+thêm	alternator	alternator:MBC160		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	135	1
+thêm	alternator	alternator:MBC160		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	135	1
+thêm	alternator	alternator:MBC160		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	135	1
+thêm	alternator	alternator:MBC160		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	135	1
+thêm	alternator	alternator:MBC18		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	132	1
+thêm	alternator	alternator:MBC18		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	132	1
+thêm	alternator	alternator:MBC18		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	132	1
+thêm	alternator	alternator:MBC18		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	132	1
+thêm	alternator	alternator:MBC20		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	131	1
+thêm	alternator	alternator:MBC20		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	131	1
+thêm	alternator	alternator:MBC20		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	131	1
+thêm	alternator	alternator:MBC20		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	131	1
+thêm	alternator	alternator:MBC200		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	134	1
+thêm	alternator	alternator:MBC200		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	134	1
+thêm	alternator	alternator:MBC200		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	134	1
+thêm	alternator	alternator:MBC200		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	134	1
+thêm	alternator	alternator:MBC24		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	141	1
+thêm	alternator	alternator:MBC24		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	141	1
+thêm	alternator	alternator:MBC24		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	141	1
+thêm	alternator	alternator:MBC24		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	141	1
+thêm	alternator	alternator:MBC250		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	154	1
+thêm	alternator	alternator:MBC250		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	154	1
+thêm	alternator	alternator:MBC250		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	154	1
+thêm	alternator	alternator:MBC250		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	154	1
+thêm	alternator	alternator:MBC260		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	149	1
+thêm	alternator	alternator:MBC260		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	149	1
+thêm	alternator	alternator:MBC260		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	149	1
+thêm	alternator	alternator:MBC260		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	149	1
+thêm	alternator	alternator:MBC30		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	130	1
+thêm	alternator	alternator:MBC30		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	130	1
+thêm	alternator	alternator:MBC30		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	130	1
+thêm	alternator	alternator:MBC30		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	130	1
+thêm	alternator	alternator:MBC360		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	127	1
+thêm	alternator	alternator:MBC360		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	127	1
+thêm	alternator	alternator:MBC360		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	127	1
+thêm	alternator	alternator:MBC360		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	127	1
+thêm	alternator	alternator:MBC380		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	152	1
+thêm	alternator	alternator:MBC380		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	152	1
+thêm	alternator	alternator:MBC380		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	152	1
+thêm	alternator	alternator:MBC380		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	152	1
+thêm	alternator	alternator:MBC400		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	151	1
+thêm	alternator	alternator:MBC400		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	151	1
+thêm	alternator	alternator:MBC400		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	151	1
+thêm	alternator	alternator:MBC400		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	151	1
+thêm	alternator	alternator:MBC45		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	129	1
+thêm	alternator	alternator:MBC45		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	129	1
+thêm	alternator	alternator:MBC45		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	129	1
+thêm	alternator	alternator:MBC45		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	129	1
+thêm	alternator	alternator:MBC475		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	155	1
+thêm	alternator	alternator:MBC475		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	155	1
+thêm	alternator	alternator:MBC475		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	155	1
+thêm	alternator	alternator:MBC475		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	155	1
+thêm	alternator	alternator:MBC50		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	128	1
+thêm	alternator	alternator:MBC50		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	128	1
+thêm	alternator	alternator:MBC50		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	128	1
+thêm	alternator	alternator:MBC50		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	128	1
+thêm	alternator	alternator:MBC75		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	139	1
+thêm	alternator	alternator:MBC75		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	139	1
+thêm	alternator	alternator:MBC75		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	139	1
+thêm	alternator	alternator:MBC75		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	139	1
+thêm	alternator	alternator:MBC80		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	143	1
+thêm	alternator	alternator:MBC80		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	143	1
+thêm	alternator	alternator:MBC80		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	143	1
+thêm	alternator	alternator:MBC80		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	143	1
+thêm	alternator	alternator:MBC96		insulation	F								H /IP22 or F/IP21		mingbang-mbkl	138	1
+thêm	alternator	alternator:MBC96		insulation	H								H /IP22 or F/IP21		mingbang-mbkl	138	1
+thêm	alternator	alternator:MBC96		ip	IP21								H /IP22 or F/IP21		mingbang-mbkl	138	1
+thêm	alternator	alternator:MBC96		ip	IP22								H /IP22 or F/IP21		mingbang-mbkl	138	1
+thêm	alternator	alternator:NIANFENGNF184D		bearing	1								Single bearing, Brushless,		fdk-energy	1125	1
+thêm	alternator	alternator:NIANFENGNF184F		bearing	1								Single bearing, Brushless,		fdk-energy	1127	1
+thêm	alternator	alternator:NIANFENGNF184G		bearing	1								Single bearing, Brushless,		fdk-energy	1128	1
+thêm	alternator	alternator:NIANFENGNF184H		bearing	1								Single bearing, Brushless,		fdk-energy	1130	1
+thêm	alternator	alternator:NIANFENGNF224D		bearing	1								Single bearing, Brushless,		fdk-energy	1132	1
+thêm	alternator	alternator:NIANFENGNF224F		bearing	1								Single bearing, Brushless,		fdk-energy	1134	1
+thêm	alternator	alternator:NIANFENGNF224G		bearing	1								Single bearing, Brushless,		fdk-energy	1136	1
+thêm	alternator	alternator:NIANFENGNF274C		bearing	1								Single bearing, Brushless,		fdk-energy	1138	1
+thêm	alternator	alternator:NIANFENGNF274DS		bearing	1								Single bearing, Brushless,		fdk-energy	1140	1
+thêm	alternator	alternator:NIANFENGNF274E		bearing	1								Single bearing, Brushless,		fdk-energy	1141	1
+thêm	alternator	alternator:NIANFENGNF274FS		bearing	1								Single bearing, Brushless,		fdk-energy	1143	1
+thêm	alternator	alternator:NIANFENGNF274H		bearing	1								Single bearing, Brushless,		fdk-energy	1145	1
+thêm	alternator	alternator:NIANFENGNF274K		bearing	1								Single bearing, Brushless,		fdk-energy	1149	1
+thêm	alternator	alternator:NIANFENGNF314E		bearing	1								Single bearing, Brushless,		fdk-energy	1151	1
+thêm	alternator	alternator:NIANFENGNF314F		bearing	1								Single bearing, Brushless,		fdk-energy	1153	1
+thêm	alternator	alternator:NIANFENGNF314G		bearing	1								Single bearing, Brushless,		fdk-energy	1154	1
+thêm	alternator	alternator:NIANFENGNF314H		bearing	1								Single bearing, Brushless,		fdk-energy	1157	1
+thêm	alternator	alternator:NIANFENGNF314J		bearing	1								Single bearing, Brushless,		fdk-energy	1159	1
+thêm	alternator	alternator:NIANFENGNF354D		bearing	1								Single bearing, Brushless,		fdk-energy	1161	1
+thêm	alternator	alternator:NIANFENGNF354E		bearing	1								Single bearing, Brushless,		fdk-energy	1163	1
+thêm	alternator	alternator:NIANFENGNF354F		bearing	1								Single bearing, Brushless,		fdk-energy	1164	1
+thêm	alternator	alternator:NIANFENGNF354H		bearing	1								Single bearing, Brushless,		fdk-energy	1166	1
+thêm	alternator	alternator:NIANFENGNF404C		bearing	1								Single bearing, Brushless,		fdk-energy	1169	1
+thêm	alternator	alternator:NIANFENGNF404D		bearing	1								Single bearing, Brushless,		fdk-energy	1171	1
+thêm	alternator	alternator:NIANFENGNF404E		bearing	1								Single bearing, Brushless,		fdk-energy	1172	1
+thêm	alternator	alternator:NIANFENGNF404F		bearing	1								Single bearing, Brushless,		fdk-energy	1174	1
+thêm	alternator	alternator:NIANFENGNF404G		bearing	1								Single bearing, Brushless,		fdk-energy	1176	1
+thêm	alternator	alternator:NIANFENGNF404H		bearing	1								Single bearing, Brushless,		fdk-energy	1179	1
+thêm	alternator	alternator:NIANFENGNF4541		bearing	1								Single bearing, Brushless,		fdk-energy	1190	1
+thêm	alternator	alternator:NIANFENGNF454C		bearing	1								Single bearing, Brushless,		fdk-energy	1180	1
+thêm	alternator	alternator:NIANFENGNF454E		bearing	1								Single bearing, Brushless,		fdk-energy	1182	1
+thêm	alternator	alternator:NIANFENGNF454F		bearing	1								Single bearing, Brushless,		fdk-energy	1186	1
+thêm	alternator	alternator:NIANFENGNF454H		bearing	1								Single bearing, Brushless,		fdk-energy	1188	1
+thêm	alternator	alternator:NIANFENGNF564D		bearing	1								Single bearing, Brushless,		fdk-energy	1191	1
+thêm	alternator	alternator:NIANFENGNF564E		bearing	1								Single bearing, Brushless,		fdk-energy	1192	1
+thêm	alternator	alternator:S0L1H1		bearing	1								Single bearing, Brushless,		fdk-energy	1077	1
+thêm	alternator	alternator:S0L1L1		bearing	1								Single bearing, Brushless,		fdk-energy	1078	1
+thêm	alternator	alternator:S0L1P1		bearing	1								Single bearing, Brushless,		fdk-energy	1079	1
+thêm	alternator	alternator:S0L2G1		bearing	1								Single bearing, Brushless,		fdk-energy	1080	1
+thêm	alternator	alternator:S0L2M1		bearing	1								Single bearing, Brushless,		fdk-energy	1001	1
+thêm	alternator	alternator:S0L2P1		bearing	1								Single bearing, Brushless,		fdk-energy	1081	1
+thêm	alternator	alternator:S1L2K1		bearing	1								Single bearing, Brushless,		fdk-energy	1002	1
+thêm	alternator	alternator:S1L2N1		bearing	1								Single bearing, Brushless,		fdk-energy	1003	1
+thêm	alternator	alternator:S1L2Y1		bearing	1								Single bearing, Brushless,		fdk-energy	1004	1
+thêm	alternator	alternator:S4L1DD41		bearing	1								Single bearing, Brushless,		fdk-energy	1022	1
+thêm	alternator	alternator:S4L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1052	1
+thêm	alternator	alternator:S4L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1017	1
+thêm	alternator	alternator:S4L1DG4		bearing	1								Single bearing, Brushless,		fdk-energy	1098	1
+thêm	alternator	alternator:S4L1DG41		bearing	1								Single bearing, Brushless,		fdk-energy	1018	1
+thêm	alternator	alternator:S4L1SE4		bearing	1								Single bearing, Brushless,		fdk-energy	1095	1
+thêm	alternator	alternator:S4L1SF4		bearing	1								Single bearing, Brushless,		fdk-energy	1097	1
+thêm	alternator	alternator:S5L1DC4		bearing	1								Single bearing, Brushless,		fdk-energy	1099	1
+thêm	alternator	alternator:S5L1DC41		bearing	1								Single bearing, Brushless,		fdk-energy	1019	1
+thêm	alternator	alternator:S5L1DE4		bearing	1								Single bearing, Brushless,		fdk-energy	1100	1
+thêm	alternator	alternator:S5L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1062	1
+thêm	alternator	alternator:S5L1DF4		bearing	1								Single bearing, Brushless,		fdk-energy	1102	1
+thêm	alternator	alternator:S5L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1026	1
+thêm	alternator	alternator:S5L1DH4		bearing	1								Single bearing, Brushless,		fdk-energy	1103	1
+thêm	alternator	alternator:S5L1DH41		bearing	1								Single bearing, Brushless,		fdk-energy	1027	1
+thêm	alternator	alternator:S6L1DC4		bearing	1								Single bearing, Brushless,		fdk-energy	1104	1
+thêm	alternator	alternator:S6L1DC41		bearing	1								Single bearing, Brushless,		fdk-energy	1029	1
+thêm	alternator	alternator:S6L1DD4		bearing	1								Single bearing, Brushless,		fdk-energy	1105	1
+thêm	alternator	alternator:S6L1DD41		bearing	1								Single bearing, Brushless,		fdk-energy	1030	1
+thêm	alternator	alternator:S6L1DE4		bearing	1								Single bearing, Brushless,		fdk-energy	1106	1
+thêm	alternator	alternator:S6L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1031	1
+thêm	alternator	alternator:S6L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1033	1
+thêm	alternator	alternator:S6L1DG4		bearing	1								Single bearing, Brushless,		fdk-energy	1108	1
+thêm	alternator	alternator:S6L1DG41		bearing	1								Single bearing, Brushless,		fdk-energy	1035	1
+thêm	alternator	alternator:S6L1DH4		bearing	1								Single bearing, Brushless,		fdk-energy	1109	1
+thêm	alternator	alternator:S6L1DH41		bearing	1								Single bearing, Brushless,		fdk-energy	1037	1
+thêm	alternator	alternator:S7L1DC41		bearing	1								Single bearing, Brushless,		fdk-energy	1038	1
+thêm	alternator	alternator:S7L1DD41		bearing	1								Single bearing, Brushless,		fdk-energy	1040	1
+thêm	alternator	alternator:S7L1DE41		bearing	1								Single bearing, Brushless,		fdk-energy	1111	1
+thêm	alternator	alternator:S7L1DF41		bearing	1								Single bearing, Brushless,		fdk-energy	1041	1
+thêm	alternator	alternator:S7L1DG41		bearing	1								Single bearing, Brushless,		fdk-energy	1043	1
+thêm	alternator	alternator:S7L1DH41		bearing	1								Single bearing, Brushless,		fdk-energy	1044	1
+thêm	alternator	alternator:S7L1DJ41		bearing	1								Single bearing, Brushless,		fdk-energy	1046	1
+thêm	alternator	alternator:S7L1DK41		bearing	1								Single bearing, Brushless,		fdk-energy	1048	1
+thêm	alternator	alternator:UCDI274J		bearing	1								Single bearing, Brushless,		fdk-energy	1013	1
+thêm	alternator	alternator:UCDI274K		bearing	1								Single bearing, Brushless,		fdk-energy	1014	1
+thêm	alternator	alternator:UCI224F		bearing	1								Single bearing, Brushless,		fdk-energy	1084	1
+thêm	alternator	alternator:UCI224G		bearing	1								Single bearing, Brushless,		fdk-energy	1006	1
+thêm	alternator	alternator:UCI274C		bearing	1								Single bearing, Brushless,		fdk-energy	1007	1
+thêm	alternator	alternator:UCI274D		bearing	1								Single bearing, Brushless,		fdk-energy	1008	1
+thêm	alternator	alternator:UCI274E		bearing	1								Single bearing, Brushless,		fdk-energy	1009	1
+thêm	alternator	alternator:UCI274F		bearing	1								Single bearing, Brushless,		fdk-energy	1010	1
+thêm	alternator	alternator:UCI274G		bearing	1								Single bearing, Brushless,		fdk-energy	1089	1
+thêm	alternator	alternator:UCI274H		bearing	1								Single bearing, Brushless,		fdk-energy	1011	1
+thêm	engine	engine:1106A70TAG4		power_kwm	{"kwm":196.3,"rating":null,"rpm":1500}	kW	{"rpm":1500}						196.3		hosem-power	112	1
+thêm	engine	engine:12M33D1108E200		power_kwm	{"kwm":1007,"rating":null,"rpm":null}	kW							1007	speed	longkai-power	1149	1
+thêm	engine	engine:16V4000G23F		aspiration	turbo_aftercooled								增压中冷 Turbo-charge		shanhua	1004	1
+thêm	engine	engine:20M33D2210E310		power_kwm	{"kwm":1989,"rating":null,"rpm":null}	kW							1989	speed	longkai-power	1159	1
+thêm	engine	engine:2806CE18TAG1A		governor	mechanical								Electric/Mechanical		fdk-energy	1100	1
+thêm	engine	engine:403D11G		power_kwm	{"kwm":11.2,"rating":null,"rpm":null}	kW							11.2	speed	hosem-power	111	1
+thêm	engine	engine:404D22TG		aspiration	turbo								Turbo-charging		pulita-energy	104	1
+thêm	engine	engine:4B39G11		governor	electronic								Mechanical/Electrical		longkai-power	1047	1
+thêm	engine	engine:4BT39G1		governor	electronic								Mechanical/Electrical		longkai-power	1051	1
+thêm	engine	engine:4BT39G2		governor	mechanical								Mechanical/Electrical		longkai-power	1052	1
+thêm	engine	engine:4D35ZD		governor	electronic								Mechanical/ Electrical		depco-power	2165	1
+thêm	engine	engine:4D35ZD		governor	mechanical								Mechanical/ Electrical		depco-power	2165	1
+thêm	engine	engine:4DW9342D		aspiration	turbo_aftercooled								Turbo & intercool		yongcai-elecmama	145	1
+thêm	engine	engine:4DX2145D		power_kwm	{"kwm":36,"rating":null,"rpm":null}	kW							36	speed	hosem-power	133	1
+thêm	engine	engine:4DX2161D		power_kwm	{"kwm":50,"rating":null,"rpm":null}	kW							50	speed	hosem-power	132	1
+thêm	engine	engine:4M10G2D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1037	1
+thêm	engine	engine:4M10G4D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1038	1
+thêm	engine	engine:4M10G6D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1039	1
+thêm	engine	engine:4M12G1D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1040	1
+thêm	engine	engine:4M12G2D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1041	1
+thêm	engine	engine:4M12G4D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1042	1
+thêm	engine	engine:6CTA83G2		power_kwm	{"kwm":187,"rating":null,"rpm":null}	kW							187	speed	hosem-power	115	1
+thêm	engine	engine:6CTAA83G2		aspiration	turbo_aftercooled								Turbo,		longkai-power	1073	1
+thêm	engine	engine:6CTAA83G9		aspiration	turbo_aftercooled								Turbocharged and Air		aosif	1031	2
+thêm	engine	engine:6DTAA89G24		aspiration	turbo_aftercooled								In-line,4strokes,4valves,water-cooled,Turbo charged with aftercooler		longkai-power	1033	1
+thêm	engine	engine:6LTAA89G2		power_kwm	{"kwm":258.5,"rating":null,"rpm":null}	kW							258.5	speed	hosem-power	121	1
+thêm	engine	engine:6LTAA89G3		aspiration	turbo_aftercooled								Turbo,		longkai-power	1078	1
+thêm	engine	engine:6M12G2D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1043	1
+thêm	engine	engine:6M12G6D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1044	1
+thêm	engine	engine:6M12G8D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1045	1
+thêm	engine	engine:6M16G8D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1046	1
+thêm	engine	engine:6M21G2D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1047	1
+thêm	engine	engine:6M21G6D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1048	1
+thêm	engine	engine:6M21G8D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1049	1
+thêm	engine	engine:6M33D670E200		power_kwm	{"kwm":610,"rating":null,"rpm":null}	kW							610	speed	longkai-power	1145	1
+thêm	engine	engine:6M33G6D3/5		aspiration	turbo_aftercooled								Turbocharged and		voltgent	1050	1
+thêm	engine	engine:A495BD		governor	electronic								Mechanical/ Electrical		depco-power	2169	1
+thêm	engine	engine:A495BD		governor	mechanical								Mechanical/ Electrical		depco-power	2169	1
+thêm	engine	engine:A498BD		governor	electronic								Mechanical/ Electrical		depco-power	2167	1
+thêm	engine	engine:A498BD		governor	mechanical								Mechanical/ Electrical		depco-power	2167	1
+thêm	engine	engine:A498BZD		governor	electronic								Mechanical/ Electrical		depco-power	2572	1
+thêm	engine	engine:A498BZD		governor	mechanical								Mechanical/ Electrical		depco-power	2572	1
+thêm	engine	engine:A4K41ZD		governor	electronic								Mechanical/ Electrical		depco-power	2164	1
+thêm	engine	engine:A4K41ZD		governor	mechanical								Mechanical/ Electrical		depco-power	2164	1
+thêm	engine	engine:BF4M2012		power_kwm	{"kwm":58,"rating":null,"rpm":null}	kW							58	speed	hosem-power	102	1
+thêm	engine	engine:C490BD		governor	electronic								Mechanical/ Electrical		depco-power	2170	1
+thêm	engine	engine:C490BD		governor	mechanical								Mechanical/ Electrical		depco-power	2170	1
+thêm	engine	engine:KTA19G2		power_kwm	{"kwm":448,"rating":null,"rpm":null}	kW							448	speed	hosem-power	123	1
+thêm	engine	engine:KTA19G8A		charge_cooling	Aftercooled								Aftercooled		voltgent	1019	1
+thêm	engine	engine:KTA19G8E		aspiration	turbo_aftercooled								Turbocharged ,		aosif	1051	1
+thêm	engine	engine:KTA19G8E		charge_cooling	Aftercooled								Aftercooled		voltgent	1018	1
+thêm	engine	engine:KTA19G9A		aspiration	turbo_aftercooled								Turbocharged ,		aosif	1054	1
+thêm	engine	engine:KTA19G9A		charge_cooling	Aftercooled								Aftercooled		voltgent	1021	1
+thêm	engine	engine:KTA38G1		aspiration	turbo_aftercooled								Turbo,		longkai-power	1106	1
+thêm	engine	engine:KTA38G9		aspiration	turbo_aftercooled								Turbo,		longkai-power	1115	1
+thêm	engine	engine:KTA50G3E		aspiration	turbo_aftercooled								Turbocharged and		aosif	1057	1
+thêm	engine	engine:KTA50G7E		charge_cooling	Aftercooled								Aftercooled		voltgent	1028	1
 thêm	engine	engine:KTAA19G6		power_kwm	{"kwm":570,"rating":null,"rpm":null}	kW							570	speed	hosem-power	117	1
-mất	engine	engine:LR4A3LD		aspiration	"Turbocharged With After Cooler"			Turbocharged With After Cooler	enum	koten-power	172	1					
-thêm	engine	engine:LR4A3LD		aspiration	"turbo_aftercooled"								Turbocharged With After Cooler		koten-power	172	1
-mất	engine	engine:LR4B5D		aspiration	"Natural Aspiration"			Natural Aspiration	enum	koten-power	159	1					
-đổi	engine	engine:LR4B5D		aspiration	"natural"			Natural		acepow-fuan	128	2	Natural		acepow-fuan	128	3
-mất	engine	engine:LR4M3LD		aspiration	"Turbocharged With After Cooler"			Turbocharged With After Cooler	enum	koten-power	156	1					
-đổi	engine	engine:LR4M3LD		aspiration	"turbo_aftercooled"			Turbo /Inter cooling		acepow-fuan	128	2	Turbo /Inter cooling		acepow-fuan	128	3
-mất	engine	engine:LR4M3LD88		aspiration	"Turbocharged With After Cooler"			Turbocharged With After Cooler	enum	koten-power	168	1					
-thêm	engine	engine:LR4M3LD88		aspiration	"turbo_aftercooled"								Turbocharged With After Cooler		koten-power	168	1
-mất	engine	engine:LR6B3LD		aspiration	"Turbocharged With After Cooler"			Turbocharged With After Cooler	enum	koten-power	156	1					
-đổi	engine	engine:LR6B3LD		aspiration	"turbo_aftercooled"			Turbo /Inter cooling		acepow-fuan	128	1	Turbo /Inter cooling		acepow-fuan	128	2
-mất	engine	engine:N485D		aspiration	"Natural aspiration"			Natural aspiration	enum	yongcai-elecmama	135	1					
-thêm	engine	engine:N485D		aspiration	"natural"								Natural aspiration		yongcai-elecmama	135	1
-mất	engine	engine:NC485BD		governor	"Mechanical/ Electrical"			Mechanical/ Electrical	enum	depco-power	2172	1					
-thêm	engine	engine:NC485BD		governor	"electronic"								Mechanical/ Electrical		depco-power	2172	1
-thêm	engine	engine:NC485BD		governor	"mechanical"								Mechanical/ Electrical		depco-power	2172	1
-mất	engine	engine:QC380D		aspiration	"Natural aspiration"			Natural aspiration	enum	yongcai-elecmama	135	1					
-đổi	engine	engine:QC380D		aspiration	"natural"			Natural intake		quanchai	102	1	Natural intake		quanchai	102	2
-mất	engine	engine:QC385D		aspiration	"Natural aspiration"			Natural aspiration	enum	yongcai-elecmama	135	1					
-thêm	engine	engine:QC385D		aspiration	"natural"								Natural aspiration		yongcai-elecmama	135	1
-mất	engine	engine:QC480D		aspiration	"Natural aspiration"			Natural aspiration	enum	yongcai-elecmama	135	1					
-thêm	engine	engine:QC480D		aspiration	"natural"								Natural aspiration		yongcai-elecmama	135	1
-mất	engine	engine:QSB59G33		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1026	1					
-thêm	engine	engine:QSB59G33		aspiration	"turbo"								Turbocharged and		aosif	1026	1
-mất	engine	engine:QSB67G31		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1032	1					
-thêm	engine	engine:QSB67G31		aspiration	"turbo"								Turbocharged and		aosif	1032	1
-mất	engine	engine:QSK19G14		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1093	1					
-thêm	engine	engine:QSK19G14		aspiration	"turbo"								Turbo,		longkai-power	1093	1
-mất	engine	engine:QSK19G19		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1053	1					
-thêm	engine	engine:QSK19G19		aspiration	"turbo"								Turbocharged and		aosif	1053	1
-mất	engine	engine:QSK23G3		aspiration	"Turbocharged and Air"			Turbocharged and Air	enum	aosif	1090	1					
-đổi	engine	engine:QSK23G3		aspiration	"turbo"			Turbo-charged		fdk-energy	1029	1	Turbocharged and Air		aosif	1090	2
-mất	engine	engine:QSK38G2		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1116	1					
-đổi	engine	engine:QSK38G2		aspiration	"turbo"			Turbo-charged		fdk-energy	1034	1	Turbo-charged		fdk-energy	1034	2
-mất	engine	engine:QSK38G26		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1055	1					
-thêm	engine	engine:QSK38G26		aspiration	"turbo"								Turbocharged and		aosif	1055	1
-mất	engine	engine:QSK38G28		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1056	1					
-thêm	engine	engine:QSK38G28		aspiration	"turbo"								Turbocharged and		aosif	1056	1
-mất	engine	engine:QSK38G29		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1058	1					
-thêm	engine	engine:QSK38G29		aspiration	"turbo"								Turbocharged and		aosif	1058	1
-mất	engine	engine:QSK38G3		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1097	1					
-đổi	engine	engine:QSK38G3		aspiration	"turbo"			Turbo-charged		fdk-energy	1036	1	Turbocharged and		aosif	1097	2
-mất	engine	engine:QSK38G31		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1060	1					
-thêm	engine	engine:QSK38G31		aspiration	"turbo"								Turbocharged and		aosif	1060	1
-mất	engine	engine:QSK60G3		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1101	1					
-đổi	engine	engine:QSK60G3		aspiration	"turbo"			Turbo-charged		fdk-energy	1041	1	Turbocharged and		aosif	1101	2
-mất	engine	engine:QSK60G8		aspiration	"Turbocharged and"			Turbocharged and	enum	aosif	1103	1					
-đổi	engine	engine:QSK60G8		aspiration	"turbo"			Turbo-charged		fdk-energy	1044	1	Turbocharged and		aosif	1103	2
-mất	engine	engine:QSL89G4		aspiration	"Turbocharged &"			Turbocharged &	enum	fdk-energy	1015	1					
-thêm	engine	engine:QSL89G4		aspiration	"turbo"								Turbocharged &		fdk-energy	1015	1
-mất	engine	engine:QSL89G4		governor	"ECM Electronic"			ECM Electronic	enum	fdk-energy	1015	1					
-thêm	engine	engine:QSL89G4		governor	"electronic"								ECM Electronic		fdk-energy	1015	1
-mất	engine	engine:QSZ13G2		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1091	1					
-đổi	engine	engine:QSZ13G2		aspiration	"turbo"			Turbo-charged		fdk-energy	1018	1	Turbo-charged		fdk-energy	1018	2
-mất	engine	engine:QSZ13G3		aspiration	"Turbo,"			Turbo,	enum	longkai-power	1095	1					
-đổi	engine	engine:QSZ13G3		aspiration	"turbo"			Turbo-charged		fdk-energy	1019	1	Turbo-charged		fdk-energy	1019	2
-đổi	engine	engine:SC4H115D2		aspiration	"turbo"			Turbo-charged		fdk-energy	1195	1	Turbo-charged		fdk-energy	1195	2
-mất	engine	engine:SC4H115D2		aspiration	"water-cooled,4 valves, Turbo charged"			water-cooled,4 valves, Turbo charged	enum	longkai-power	1002	1					
-thêm	engine	engine:SC4H160D2		aspiration	"turbo"								water-cooled,4 valves, Turbo charged		longkai-power	1003	1
-mất	engine	engine:SC4H160D2		aspiration	"water-cooled,4 valves, Turbo charged"			water-cooled,4 valves, Turbo charged	enum	longkai-power	1003	1					
-đổi	engine	engine:SC4H95D2		aspiration	"turbo"			Turbo-charged		fdk-energy	1193	1	Turbo-charged		fdk-energy	1193	2
-mất	engine	engine:SC4H95D2		aspiration	"water-cooled,4 valves, Turbo charged"			water-cooled,4 valves, Turbo charged	enum	longkai-power	1001	1					
-mất	engine	engine:WP23D40E200		governor	"Mechanical/Electrical"			Mechanical/Electrical	enum	longkai-power	1125	1					
-đổi	engine	engine:WP23D40E200		governor	"electronic"			Electronic		acepow-fuan	104	3	Electronic		acepow-fuan	104	4
-đổi	engine	engine:WP23D40E200		governor	"mechanical"			Mechanically		acepow-fuan	104	2	Mechanically		acepow-fuan	104	3
-mất	engine	engine:YC12VC2070D31		governor	"Electronic unit pump"			Electronic unit pump	enum	westinpower	1023	1					
-mất	engine	engine:YC12VTD1350D30		governor	"Electronically-control high pressure common"			Electronically-control high pressure common	enum	westinpower	1079	1					
-thêm	engine	engine:YC4D90ZD25		aspiration	"turbo_aftercooled"								增压中冷 Turbo-charge		shanhua	1015	1
-mất	engine	engine:YC4D90ZD25		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1015	1					
-đổi	engine	engine:YC6B180LD20		aspiration	"turbo_aftercooled"			增压中冷		chenxing-weifang	123	1	增压中冷		chenxing-weifang	123	2
-mất	engine	engine:YC6B180LD20		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1021	1					
-mất	engine	engine:YC6C1020D31		governor	"Electronically controlled unit pump"			Electronically controlled unit pump	enum	westinpower	1097	1					
-mất	engine	engine:YC6C1660D30		governor	"Electronically-control high pressure common"			Electronically-control high pressure common	enum	westinpower	1022	1					
-mất	engine	engine:YC6MK350D30		governor	"Electronically-control high pressure common"			Electronically-control high pressure common	enum	westinpower	1106	1					
-đổi	engine	engine:YC6MK350LD20		aspiration	"turbo_aftercooled"			增压中冷		chenxing-weifang	126	2	增压中冷		chenxing-weifang	126	3
-mất	engine	engine:YC6MK350LD20		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1026	1					
-thêm	engine	engine:YC6MK420LD21		aspiration	"turbo_aftercooled"								增压中冷 Turbo-charge		shanhua	1029	1
-mất	engine	engine:YC6MK420LD21		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1029	1					
-thêm	engine	engine:YC6T660LD21		aspiration	"turbo_aftercooled"								增压中冷 Turbo-charge		shanhua	1033	1
-mất	engine	engine:YC6T660LD21		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1033	1					
-thêm	engine	engine:YC6TD840LD31		aspiration	"turbo_aftercooled"								增压中冷 Turbo-charge		shanhua	1037	1
-mất	engine	engine:YC6TD840LD31		aspiration	"增压中冷 Turbo-charge"			增压中冷 Turbo-charge	enum	shanhua	1037	1					
-mất	engine	engine:YT3A2ZD		aspiration	"Turbochcarged"			Turbochcarged	enum	koten-power	160	1					
-mất	engine	engine:YT3B2D		aspiration	"Turbochcarged"			Turbochcarged	enum	koten-power	161	1					
-đổi	engine	engine:YT3B2D		aspiration	"turbo"			Turbocharged		koten-power	161	1	Turbochcarged		koten-power	161	1
+thêm	engine	engine:LR4A3LD		aspiration	turbo_aftercooled								Turbocharged With After Cooler		koten-power	172	1
+thêm	engine	engine:LR4M3LD88		aspiration	turbo_aftercooled								Turbocharged With After Cooler		koten-power	168	1
+thêm	engine	engine:N485D		aspiration	natural								Natural aspiration		yongcai-elecmama	135	1
+thêm	engine	engine:NC485BD		governor	electronic								Mechanical/ Electrical		depco-power	2172	1
+thêm	engine	engine:NC485BD		governor	mechanical								Mechanical/ Electrical		depco-power	2172	1
+thêm	engine	engine:QC385D		aspiration	natural								Natural aspiration		yongcai-elecmama	135	1
+thêm	engine	engine:QC480D		aspiration	natural								Natural aspiration		yongcai-elecmama	135	1
+thêm	engine	engine:QSK19G14		aspiration	turbo_aftercooled								Turbo,		longkai-power	1093	1
+thêm	engine	engine:QSK19G19		aspiration	turbo_aftercooled								Turbocharged and		aosif	1053	1
+thêm	engine	engine:QSK23G3		aspiration	turbo_aftercooled								Turbocharged and Air		aosif	1090	1
+thêm	engine	engine:QSK38G2		aspiration	turbo_aftercooled								Turbo,		longkai-power	1116	1
+thêm	engine	engine:QSK38G26		aspiration	turbo_aftercooled								Turbocharged and		aosif	1055	1
+thêm	engine	engine:QSK38G28		aspiration	turbo_aftercooled								Turbocharged and		aosif	1056	1
+thêm	engine	engine:QSK38G29		aspiration	turbo_aftercooled								Turbocharged and		aosif	1058	1
+thêm	engine	engine:QSK38G3		aspiration	turbo_aftercooled								Turbocharged and		aosif	1097	1
+thêm	engine	engine:QSK38G31		aspiration	turbo_aftercooled								Turbocharged and		aosif	1060	1
+thêm	engine	engine:QSK60G3		aspiration	turbo_aftercooled								Turbocharged and		aosif	1101	1
+thêm	engine	engine:QSK60G8		aspiration	turbo_aftercooled								Turbocharged and		aosif	1103	1
+thêm	engine	engine:QSL89G4		aspiration	turbo_aftercooled								Turbocharged &		fdk-energy	1015	1
+thêm	engine	engine:QSL89G4		governor	electronic								ECM Electronic		fdk-energy	1015	1
+thêm	engine	engine:QSZ13G2		aspiration	turbo_aftercooled								Turbo,		longkai-power	1091	1
+thêm	engine	engine:QSZ13G3		aspiration	turbo_aftercooled								Turbo,		longkai-power	1095	1
+thêm	engine	engine:SC4H160D2		aspiration	turbo								water-cooled,4 valves, Turbo charged		longkai-power	1003	1
+thêm	engine	engine:YC4D90ZD25		aspiration	turbo_aftercooled								增压中冷 Turbo-charge		shanhua	1015	1
+thêm	engine	engine:YC6MK420LD21		aspiration	turbo_aftercooled								增压中冷 Turbo-charge		shanhua	1029	1
+thêm	engine	engine:YC6T660LD21		aspiration	turbo_aftercooled								增压中冷 Turbo-charge		shanhua	1033	1
+thêm	engine	engine:YC6TD840LD31		aspiration	turbo_aftercooled								增压中冷 Turbo-charge		shanhua	1037	1
