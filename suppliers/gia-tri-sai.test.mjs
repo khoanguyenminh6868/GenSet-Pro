@@ -57,24 +57,24 @@ test("nopower: depco DPK-DYM-44 ghi standby 35kW/344kVA", () => {
   for (const r of rs) assert.equal(r.power, null);
 });
 
-test("unsurespec googol: khối lượng giữ, cờ unconfirmed, missing confirm, không so / không absurd", () => {
+test("googol 11 dòng khối lượng: Khoa chốt 30/11/2026 là của ĐỘNG CƠ → bỏ khỏi tổ máy (trước là unsurespec)", () => {
   // googol is a GENSET_TABLES supplier: its set rows come from gensetsOf, where ROW_EXCEPTIONS now apply too.
   const rs = C.gensetsOf(real("googol")).filter((r) => r.n === 109 && r.model === "QTA20V-EG3600C");
   assert.ok(rs.length);
-  for (const r of rs) {
-    const sp = r.specs.find((s) => s.key === "weight");
-    assert.equal(sp.value, "7800");
-    assert.ok(sp.unconfirmed);
-    const n = SN.normalize(sp, { header: r.header || [] });
-    assert.equal(n.num, 7800);
-    assert.ok(n.missing.includes("confirm"));
-    assert.equal(normFig(sp, null, { unit: "kg" }).ok, false);
-    assert.equal(absurdOf(sp, r, null), null);
-  }
+  for (const r of rs) assert.ok(!r.specs.some((s) => s.key === "weight"));
+});
+
+test("cơ chế unsurespec (còn để dùng sau): cờ unconfirmed → missing confirm, không so / không absurd", () => {
+  const sp = { key: "weight", label: "Weight (kg)", value: "7800", unconfirmed: true };
+  const n = SN.normalize(sp, { header: [] });
+  assert.equal(n.num, 7800);
+  assert.ok(n.missing.includes("confirm"));
+  assert.equal(normFig(sp, null, { unit: "kg" }).ok, false);
+  assert.equal(absurdOf(sp, { power: { prime: { kw: 3000 } } }, null), null);
 });
 
 test("dòng KHÔNG có trong danh sách đọc như cũ (googol khối lượng của dòng khác không có cờ)", () => {
   const all = C.gensetsOf(real("googol")).flatMap((r) => r.specs || []).filter((s) => s.key === "weight");
-  assert.equal(all.filter((s) => s.unconfirmed).length, 11);
+  assert.equal(all.filter((s) => s.unconfirmed).length, 0);
   assert.ok(all.some((s) => !s.unconfirmed));
 });

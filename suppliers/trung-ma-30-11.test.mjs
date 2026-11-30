@@ -1,0 +1,73 @@
+// trung-ma-30-11 (Khoa 30/11/2026 "A. 2 B1. gộp B2. ok C1. ok" + "làm cả 3 như đề xuất"): ngoại lệ / gộp TƯỜNG MINH, dữ liệu thật cn/.
+//   A  googol 11 dòng "Weight (kg)" là khối lượng ĐỘNG CƠ → bỏ khỏi khối lượng tổ máy (`dropspec`), hết "cần xác nhận".
+//   B1 6 nhóm đầu phát Mecc Alte chỉ khác "/", "-", "." và dấu cách → một khoá (`ALT_CELL_LIST`).
+//   B2 ettes "※TCG-1000N5" giữ riêng (như "#" của stone-power); rcg "/S" ↔ "-S" Khoa giữ riêng: bộ kiểm trùng mã không còn "khac".
+//   D  genlitec n1016 tỉ số nén 18.3:1 của 1104C-44TAG2 bỏ riêng; comprOff của 1104C44TAG2 chạy như 1104C44TAG1.
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { modelFacts, comprOff } from "./config-bot.mjs";
+import { dupKind, dupCodes } from "./spec-value-check.mjs";
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const C = globalThis.GenbidCatalog;
+const sup = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
+
+test("A: googol 11 tổ máy không còn khối lượng (của động cơ, Khoa chốt 30/11/2026), thông số khác của dòng giữ", () => {
+  const s = sup("googol"), notes = [];
+  const sets = C.gensetsOf(s, notes);
+  const names = ["PTAA10V-EG620C", "PTAA10V-EG690C", "PTAA12V-EG750C", "PTAA12V-EG815C", "PTAA20V-EG1120C", "PTAA20V-EG1225C",
+    "QTA16V-EG2660C", "QTA20V-EG3100D", "QTA20V-EG3200D", "QTA20V-EG3330D", "QTA20V-EG3600C"];
+  for (const m of names) {
+    const rows = sets.filter((g) => g.model === m);
+    assert.ok(rows.length, m);
+    for (const g of rows) {
+      assert.ok(!(g.specs || []).some((x) => x.key === "weight"), `${m} còn khối lượng`);
+      assert.ok(!(g.specs || []).some((x) => x.unconfirmed), `${m} còn cờ cần xác nhận`);
+    }
+  }
+  assert.equal(notes.filter((x) => x.reason === "ngoại lệ theo dòng" && /googol|Weight/.test(JSON.stringify(x))).length >= 11, true);
+});
+
+test("B1: 6 nhóm Mecc Alte về một khoá; ECO40-2L / ECO40-VL (gti, không ghi cực / loại) và ECP32-2SC vẫn riêng", () => {
+  const ids = ["energy-gruppi", "jet-power", "welland-power", "endress-stromerzeuger", "himoinsa-china", "gti-power"];
+  const b = C.build(ids.map(sup));
+  const key = (k) => b.alternators.find((a) => a.key === k);
+  const sups = (k) => [...new Set((key(k)?.uses || []).map((u) => u.supplierId))].sort();
+  for (const k of ["ECO402L/4C", "ECO402S/4C", "ECO403S/4C", "ECO40VL/4C", "ECP282S/4C", "ECP322S/4C"]) assert.equal(key(k), undefined, k);
+  assert.deepEqual(sups("ECO402L4C"), ["energy-gruppi", "jet-power"]);
+  assert.deepEqual(sups("ECO402S4C"), ["energy-gruppi", "jet-power"]);
+  assert.deepEqual(sups("ECO403S4C"), ["energy-gruppi", "jet-power"]);
+  assert.deepEqual(sups("ECO40VL4C"), ["energy-gruppi", "jet-power", "welland-power"]);
+  assert.deepEqual(sups("ECP282S4C"), ["endress-stromerzeuger", "himoinsa-china", "welland-power"]);
+  assert.deepEqual(sups("ECP322S4C"), ["endress-stromerzeuger"]);
+  for (const k of ["ECO402L", "ECO40VL", "ECP322SC"]) assert.ok(key(k), k);
+});
+
+test("B2 + nhóm Khoa giữ riêng: ※ / # là dấu cố ý, rcg /S ↔ -S theo danh sách", () => {
+  assert.equal(dupKind(["TCG-1000N5", "※TCG-1000N5"]), "dau-co-nghia");
+  assert.equal(dupKind(["SC250E5", "SC250E5#"]), "dau-co-nghia");
+  assert.equal(dupKind(["R-C1375D5/S", "R-C1375D5-S"], "genset|rcg-power|RC1375D5S"), "khoa-tach");
+  assert.equal(dupKind(["R-C1375D5/S", "R-C1375D5-S"], "genset|other|RC1375D5S"), "khac");
+  assert.equal(dupKind(["4HTAA4.3*G34", "4HTAA4.3-G34"]), "khac");
+  const docs = [{ part: "genset", supplierId: "rcg-power", models: { a: { model: "R-C1500D5/S" }, b: { model: "R-C1500D5-S" } } }];
+  assert.equal(dupCodes(docs).list[0].kind, "khoa-tach");
+});
+
+test("D: tỉ số nén 1104C-44TAG2 bỏ ô 18.3:1 của genlitec n1016; comprOff như 1104C-44TAG1", () => {
+  const ids = ["genlitec", "depco-power", "fdk-energy", "powerpack", "shanhua", "weiman-fujian", "westinpower"];
+  const list = ids.map(sup), cat = C.build(list);
+  const facts = modelFacts(cat, list);
+  const tag2 = (facts.get("engine:1104C44TAG2") || []).filter((f) => f.key === "compr"), tag1 = (facts.get("engine:1104C44TAG1") || []).filter((f) => f.key === "compr");
+  assert.ok(tag2.length >= 3 && tag1.length >= 1);
+  assert.ok(!tag2.some((f) => f.supplierId === "genlitec"), "còn số của genlitec");
+  assert.ok(!tag2.some((f) => /18\.3/.test(String(f.value))));
+  for (const [k, ff] of [["TAG2", tag2], ["TAG1", tag1]]) {
+    assert.equal(comprOff(ff, 18.2), null, `${k} 18.2`);
+    assert.equal(comprOff(ff, 18.23), null, `${k} 18.23`);
+    assert.ok(comprOff(ff, 18.3), `${k} 18.3 phải loại`);
+    assert.ok(comprOff(ff, 17), `${k} 17 phải loại`);
+  }
+});

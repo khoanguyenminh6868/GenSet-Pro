@@ -47,7 +47,8 @@ test("googol n107: cột 'Engine (Output Power)' là kW ĐỘNG CƠ, công suấ
     rows: ["| PTAA20V-EG1120C | 1120 | 1020 | 1000/1250 | 900/1125 | V20 | 40.7 | 2450 | 238"] }], { role: "engine_maker", names: { en: "Chongqing Googol Engine-Tech Co., Ltd." } });
   const r = one(s, "PTAA20V-EG1120C");
   assert.deepEqual(r.power, { standby: { kW: 1000, kVA: 1250 }, prime: { kW: 900, kVA: 1125 } }); // trước: standby 1.120 kW / 1.250 kVA
-  assert.deepEqual([spec(r, "cyl"), spec(r, "disp"), spec(r, "weight"), spec(r, "fuel")], ["V20", "40.7", "2450", "238"]);
+  // "Weight (kg)" 2450 của dòng này: Khoa chốt 30/11/2026 là khối lượng động cơ → ROW_EXCEPTIONS bỏ khỏi tổ máy (trung-ma-30-11).
+  assert.deepEqual([spec(r, "cyl"), spec(r, "disp"), spec(r, "weight"), spec(r, "fuel")], ["V20", "40.7", undefined, "238"]);
   assert.deepEqual(r.makes.map((m) => [m.name, m.via]), [["Googol", "hãng sản xuất"]]);
 });
 
