@@ -86,7 +86,45 @@ export function enumOf(f, text, next = null) {
     const j = enumMatches(f, `${NFKC(t)} ${nx}`);
     if (j.length === 1) return { value: j[0].value, rule: "ghep-o", joined: nx };
   }
+  const c = cutHead(f, t);
+  if (c) return { value: c.value, rule: "o-cut" };
   return null;
+}
+// Ô bị cắt mà dòng nguồn không có ô kế tiếp để ghép (Khoa 24/11/2026: "chỉ nhận phần chắc chắn"): chữ kết thúc bằng nối từ
+// ("Turbocharged and", "Turbo,"), hoặc chữ là phần đầu (trọn từ) của một cách viết đã biết mà bản thân không là cách viết nào
+// ("Turbocharged and Air" ⊂ "Turbocharged and air-to-air charge cooled"). Chỉ lấy phần TRƯỚC nối từ đầu tiên, và chỉ khi phần đó
+// ra ĐÚNG MỘT giá trị chuẩn: phần còn lại bị cắt nên không suy ra gì từ nó (không suy ra làm mát khí nạp).
+const CUT_JOIN = /\s*(?:\band\b|&|,|\+|\/)/i;
+function cutHead(f, text) {
+  const t = NFKC(text);
+  if (!t || enumMatches(f, t).length) return null;
+  const k = joinKey(t);
+  const spellings = [...(f.values || []), ...Object.values(f.same || {}).flat()].map(joinKey);
+  const cut = /(?:\band\b|&|,|\+|\/)$/i.test(t) || spellings.some((w) => w.length > k.length && w.startsWith(k) && !/[\p{L}\p{N}]/u.test(w[k.length]));
+  if (!cut) return null;
+  const m = CUT_JOIN.exec(t);
+  if (!m || m.index === 0) return null;
+  const head = t.slice(0, m.index).trim();
+  const j = enumMatches(f, head);
+  return j.length === 1 ? { value: j[0].value, head } : null;
+}
+export const cutHeadOf = cutHead;
+// Ô hai phương án cách điện + cấp bảo vệ ("H /IP22 or F/IP21", mingbang-mbkl): mỗi phương án một giá trị cách điện và một giá
+// trị IP, không chọn phương án nào. Chỉ đúng dạng "<cấp> / IP<nn> or <cấp> / IP<nn>" (cấp là giá trị chuẩn của insulation).
+export function insulOptions(f, text) {
+  const m = /^([A-Za-z])\s*\/\s*(IP\s*\d{2})\s+or\s+([A-Za-z])\s*\/\s*(IP\s*\d{2})$/i.exec(NFKC(text));
+  if (!m) return null;
+  const out = [[m[1], m[2]], [m[3], m[4]]].map(([c, ip]) => ({ insulation: enumMatches(f, c)[0]?.value, ip: ip.replace(/\s+/g, "").toUpperCase() }));
+  return out.every((o) => o.insulation) ? out : null;
+}
+// Ô kích từ chỉ ghi ổ đỡ + không chổi than ("Single bearing, Brushless,", fdk-energy "Exciter type"; Khoa 24/11/2026: brushless
+// không phải kích từ): phần còn lại sau khi bỏ chữ brushless đọc bằng bộ đọc ổ đỡ của spec-norm (số ổ). null khi không phải ổ đỡ.
+export function bearingOfExcit(sp) {
+  if (!brushlessOf(sp.value)) return null;
+  const rest = stripBrushless(sp.value);
+  if (!rest || !/bearing|轴承/i.test(rest)) return null;
+  const n = SN.normalize({ key: "bearing", label: sp.label ?? "", value: rest }, {});
+  return n && n.num != null && !(n.missing || []).length ? { num: n.num, rest } : null;
 }
 // The cell that follows `text` on the same source line (`line` = "| a | b | c |"), or null: the next cell only, never another line.
 export function nextCellOf(line, text) {
@@ -127,6 +165,8 @@ export function valueOf(f, n, sp, next = null) {
     return { drop: "exempt" };
   }
   const raw = sp.value;
+  // "Single bearing, Brushless,": no excitation system is written (the bearing and brushless fields take the cell).
+  if (f.id === "excitation" && bearingOfExcit(sp)) return { drop: "o-do-khong-choi-than" };
   if (f.type === "enum") {
     const e = enumOf(f, raw, next);
     if (e) return { value: e.value, unit: null, cond: null, missing: [], rules: e.rule ? [e.rule] : [], ...(e.joined ? { joined: e.joined } : {}) };
@@ -195,25 +235,59 @@ function cellWith(line, num) {
 }
 
 export const flatText = (s) => String(s).normalize("NFKC").replace(/[\s|]+/g, "");
+// The power unit cell of a label-table line "| <label> | <unit> | <value>" (exactly three cells, label and value as the spec
+// has them) for an engine power the normalizer read without unit. Only kW / kWm / HP / BHP / PS, one unit over every such
+// line; never for a cell a listed exception marks unit-less (`unitMissing`, ettes unitspec), never a guess from the figure.
+const POWER_UNIT_CELL = /^(?:kwm?|b?hp|ps)$/i;
+export function unitCellOf(sp, n, lines) {
+  if (!n || n.unit || !(n.missing || []).includes("unit") || sp.unitMissing || sp.unitCell) return null;
+  const L = NFKC(sp.label), V = NFKC(sp.value), units = new Set();
+  for (const line of lines || []) {
+    const c = String(line).split("|").map(NFKC).filter((x, i, a) => !(x === "" && (i === 0 || i === a.length - 1)));
+    if (c.length === 3 && c[0] === L && c[2] === V && POWER_UNIT_CELL.test(c[1])) units.add(c[1]);
+  }
+  const lower = new Set([...units].map((x) => x.toLowerCase()));
+  return lower.size === 1 ? [...units][0] : null;
+}
 // One use of a model: its normalized specs into the bag of `part`.
 function addSpecs(bag, part, u, rows, audit, ctx) {
   const norm = SN.normalizeRecord(u, rows);
   const nOf = new Map();
   for (const n of norm) { const k = `${n.key} ${n.raw.label} ${n.raw.value}`; if (!nOf.has(k)) nOf.set(k, n); }
   for (const sp of u.specs || []) {
-    const n = nOf.get(`${sp.key} ${sp.label ?? ""} ${sp.value ?? ""}`) || null;
+    let n = nOf.get(`${sp.key} ${sp.label ?? ""} ${sp.value ?? ""}`) || null;
     const f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
     // The catalog key aircool holds charge-air AND piston cooling; the field charge_cooling is the charge air only. "Piston Cooling |
     // Oil cooled" (aosif n1086; L1-B4, 24/11/2026) is the pistons', not a value of this field.
     if (f.id === "charge_cooling" && /piston|活塞/i.test(String(sp.label ?? ""))) { audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: "piston" }); continue; }
+    // Engine power of a label table "| Engine Max.Output Power | kW | 58" (hosem), "| Max power(with fan) | Kw | 575" (longkai):
+    // the unit is the cell between label and value of the same source line, which catalog.js does not keep for engPower.
+    let extra = [];
+    const uc = sp.key === "engPower" && n ? unitCellOf(sp, n, [...(u.lines?.rows || []), ...(u.line ? [u.line] : []), ...(rows || [])]) : null;
+    if (uc) { const n2 = SN.normalizeRecord({ ...u, specs: [{ ...sp, unitCell: uc }] }, rows)[0]; if (n2?.unit) { n = n2; extra = ["o-don-vi-cung-dong"]; } }
+    // "H /IP22 or F/IP21": both options, each its insulation class and its IP; raw is the cell.
+    const opts = part === "alternator" && f.id === "insulation" && !n ? insulOptions(f, sp.value) : null;
+    if (opts) {
+      for (const o of opts) for (const [fid, value] of [["insulation", o.insulation], ["ip", o.ip]]) {
+        bag.add(fid, { value, unit: null, cond: null, missing: [], raw: sp.value, rawJoined: !u.line && !flatText([...(u.lines?.rows || []), ...(rows || [])].join("\n")).includes(flatText(sp.value)) }, srcOf(u));
+        audit?.({ part, ...ctx, u, sp, n, fid, value, rules: ["hai-phuong-an"] });
+      }
+      continue;
+    }
     const r = valueOf(f, n, sp, f.type === "enum" && !n ? nextCellOf(u.line, sp.value) : null);
+    if (extra.length) r.rules = [...(r.rules || []), ...extra];
     // A cell of the excitation system that also says brushless: a second value, in its own field; raw is the source text of both.
     if (part === "alternator" && f.id === "excitation" && !n && brushlessOf(sp.value)) {
       const raw = sp.fixed?.from ?? sp.value;
       const rawJoined = !u.line && !sp.fixed && !flatText([...(u.lines?.rows || []), ...(u.lines?.header || []), ...(rows || [])].join("\n")).includes(flatText(raw));
       bag.add("brushless", { value: true, unit: null, cond: null, missing: [], raw, rawJoined }, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n, fid: "brushless", value: true, rules: ["co-chu-khong-choi-than"] });
+      const b = bearingOfExcit(sp);
+      if (b) {
+        bag.add("bearing", { value: b.num, unit: null, cond: null, missing: [], raw, rawJoined }, srcOf(u));
+        audit?.({ part, ...ctx, u, sp, n, fid: "bearing", value: b.num, rules: ["o-do-tu-o-kich-tu"] });
+      }
     }
     if (r.drop) { audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: r.drop }); continue; }
     // A value corrected by a listed exception (fixspec): raw is the text of the source, not the corrected figure.
