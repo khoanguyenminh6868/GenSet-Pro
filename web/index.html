@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script></head><body><title>GenBid Pro</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script></head><body><title>GenBid Pro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -4065,12 +4065,100 @@ const CAT_KEY_SPECS = { engine: ["cyl", "disp", "bore", "speed", "gov", "emissio
 const CAT_SET_SPECS = ["fuel", "fuel75", "fuel50", "noise", "dims", "weight", "tank"];
 const catSpecUnit = (label) => (String(label).match(/[(（]([^()（）]{1,14})[)）]\s*:?$/) || String(label).match(/,\s*([a-z/.·]{1,10})\s*$/i) || [])[1] || "";
 const catSpecText = (v, key) => (key === "cyl" || /[a-z%％一-鿿]/i.test(v.value) || !catSpecUnit(v.label) ? v.value : `${v.value} ${catSpecUnit(v.label)}`);
-const catSpec = (e, k) => e.specs?.find((g) => g.key === k);
+// Bản chuẩn thông số (bước 5 chuẩn hoá datasheet, Khoa chốt 24/11/2026; web/spec-std.js, api/specstd.js, bảng spec_std): nhóm
+// đã chuyển (GenbidSpecStd.GROUPS) hiện số của bản chuẩn thay cho chữ nguyên văn của e.specs. Đường cũ GIỮ làm dự phòng:
+// bản chuẩn chưa tải xong / tải lỗi / tắt bằng localStorage "genbid:specstd" = "0" thì nhóm hiện như trước. Tải một lần mỗi
+// phần cho mỗi lần mở trang, chỉ các trường của nhóm đã chuyển (egress). Bản chuẩn có model mà danh mục trên máy chưa có (hai
+// lần đăng lệch nhau) thì không hiện; danh mục có model mà bản chuẩn không có dòng / không có số thì RIÊNG model đó giữ đường cũ
+// (`if (!ng) continue` ở catGroups; tạm, tới khi làm dấu phiên bản chung Q1 của Khoa 30/11/2026).
+const specStd = {}; // part → Promise (đang tải) | Map key → dòng của api/specstd.js | "error"
+const specStdOn = () => { try { return localStorage.getItem("genbid:specstd") !== "0"; } catch { return true; } };
+function specStdOf(part) {
+  const S = window.GenbidSpecStd;
+  if (!S || !window.genbidSpecStd || !specStdOn()) return null;
+  if (specStd[part] instanceof Map) return specStd[part];
+  if (specStd[part]) return null;
+  const groups = Object.values(S.GROUPS).filter((g) => g.part === part);
+  if (!groups.length) return null;
+  // Mỗi nhóm một lượt tải (chỉ doc có trường `has` của nhóm), rồi gộp trường theo model. Một nhóm lỗi là cả phần lỗi: không
+  // hiện nửa bản chuẩn nửa đường cũ trong cùng một màn.
+  specStd[part] = Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids))).then((lists) => {
+    const m = new Map();
+    for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) Object.assign(cur.fields, r.fields); else m.set(r.key, { ...r, fields: { ...r.fields } }); }
+    specStd[part] = m;
+    catStdRedraw(part);
+  }, () => { specStd[part] = "error"; });
+  return null;
+}
+// Vẽ lại màn đang mở khi bản chuẩn về: chi tiết vẽ lại nhưng giữ chỗ cuộn; danh sách vẽ lại bảng và ô chọn "Thông số" (số đếm
+// theo bản chuẩn), không vẽ lại ô tìm (giữ chữ đang gõ).
+function catStdRedraw(part) {
+  if (!$("#catBody") || catView.kind !== part) return;
+  if (catView.open) {
+    const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0;
+    renderCatalog();
+    const sc2 = $("#catBody .mscroll");
+    if (sc2) sc2.scrollTop = top;
+    return;
+  }
+  const sel = $("#catSpec");
+  if (sel) sel.innerHTML = catSpecOptsHtml(catalog()[CAT_KIND[part].list]);
+  if ($("#catList")) renderCatList();
+}
+// Ô chọn "Thông số": các khoá có ở ít nhất một model, kèm số model (theo catGroups: nhóm đã chuyển đếm theo bản chuẩn).
+function catSpecOptsHtml(all) {
+  const specOpts = Object.entries(all.reduce((m, e) => { for (const g of catGroups(e)) m[g.key] = [g.vi, ((m[g.key] || [])[1] || 0) + 1]; return m; }, {})).map(([k, [vi, n]]) => [k, vi, n]).sort((a, b) => b[2] - a[2]);
+  if (catView.spec && !specOpts.some(([k]) => k === catView.spec)) catView.spec = "";
+  const opt = (v, l) => h`<option value="${v}" ${String(v) === String(catView.spec) ? "selected" : ""}>${l}</option>`;
+  return opt("", "Thông số") + specOpts.map(([k, vi, n]) => opt(k, `Có ${vi.toLowerCase()} (${n})`)).join("");
+}
+// Nhóm thông số của một model: e.specs, nhóm đã chuyển thay bằng nhóm của bản chuẩn ({ key, vi, scope, std, values }).
+// Model mà bản chuẩn đã tải không có giá trị của nhóm: GIỮ đường cũ cho model đó (soát điều phối 30/11/2026). Bản chuẩn trên
+// Supabase có thể cũ hơn danh mục NCC (hai lần đăng lệch nhau, thiết kế Q1 của nghiem-thu/buoc-5-ke-hoach.md): xoá nhóm là làm
+// số biến mất lặng lẽ. Khi có dấu phiên bản (Q1) thì: khác dấu → đường cũ cho cả màn; cùng dấu mà không có giá trị → để trống.
+const catStdMemo = new WeakMap();
+function catGroups(e) {
+  const std = specStdOf(e.kind), S = window.GenbidSpecStd;
+  if (!(std instanceof Map)) return e.specs || [];
+  const memo = catStdMemo.get(e);
+  if (memo?.std === std) return memo.list;
+  const order = Object.keys(window.GenbidCatalog.SPEC), row = std.get(e.key), list = (e.specs || []).slice();
+  for (const [name, g] of Object.entries(S.GROUPS)) {
+    if (g.part !== e.kind) continue;
+    const c = S.groupOf(name, row?.fields, fmtNum);
+    const ng = c && { key: g.catKey, vi: window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
+    const i = list.findIndex((x) => x.key === g.catKey);
+    if (!ng) continue;
+    if (i >= 0) { list[i] = ng; continue; }
+    const at = list.findIndex((x) => order.indexOf(x.key) > order.indexOf(g.catKey));
+    list.splice(at < 0 ? list.length : at, 0, ng);
+  }
+  catStdMemo.set(e, { std, list });
+  return list;
+}
+const CAT_STD_TIP = "Số của bản chuẩn: đọc lại từ bảng của các nhà cung cấp và tờ hãng, cách viết cùng nghĩa gộp làm một, đếm theo nhà cung cấp";
+const catStdTag = () => h` <span class="chip mut" title="${CAT_STD_TIP}">bản chuẩn</span>`;
+// Một giá trị của nhóm bản chuẩn ở chi tiết: số, số nhà cung cấp; giá trị một nguồn internet có nhãn riêng (chỉ hiển thị).
+// Giá trị gộp từ các số chỉ khác độ làm tròn (tỉ số nén, luật roundCompat dùng chung với Gợi ý cấu hình): số đại diện + số NCC
+// (hợp, một NCC ghi hai cách đếm một lần) + các cách nguồn ghi. Thiếu số NCC (bản chuẩn hỏng) thì nói chưa rõ, không gọi là
+// giá trị một nguồn internet.
+const catStdSupText = (v) => (v.oneSource ? "một nguồn internet, chưa nhà cung cấp nào ghi" : v.unknown ? "chưa rõ số nhà cung cấp" : `${v.suppliers} nhà cung cấp`);
+const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""})</span></div>`;
+function catStdGroupHtml(g) {
+  const lay = g.std.layouts || [];
+  return g.values.map(catStdValueHtml).join("")
+    + (g.std.oneOnly ? h`<div class="muted small">Chỉ có giá trị một nguồn internet, chưa nhà cung cấp nào ghi.</div>`
+      : g.std.top.length > 1 ? h`<div class="muted small">Các nguồn ghi khác nhau, ${g.values.filter((v) => !v.oneSource && g.std.top.includes(v.n)).map((v) => v.value).join(" và ")} cùng số nhà cung cấp nhiều nhất.</div>` : "")
+    + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): ${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
+}
+const catSpec = (e, k) => catGroups(e).find((g) => g.key === k);
 function catSpecsCell(e) {
   const key = (CAT_KEY_SPECS[e.kind] || []).map((k) => catSpec(e, k)).filter(Boolean).slice(0, 4);
   const set = CAT_SET_SPECS.map((k) => catSpec(e, k)).filter(Boolean);
   if (!key.length && !set.length) return '<span class="muted">bảng không ghi</span>';
-  return key.map((g) => h`<div>${g.vi}: <b>${catSpecText(g.values[0], g.key)}</b>${raw(g.values.length > 1 ? h` <span class="muted">(+${g.values.length - 1})</span>` : "")}</div>`).join("")
+  return key.map((g) => (g.std
+    ? h`<div>${g.vi}: <b>${g.std.text}</b>${raw(g.values.length > g.std.top.length ? h` <span class="muted">(+${g.values.length - g.std.top.length})</span>` : "")}</div>${raw(window.GenbidSpecStd.layoutText(g.std) ? h`<div>Bố trí xi lanh: <b>${window.GenbidSpecStd.layoutText(g.std)}</b></div>` : "")}`
+    : h`<div>${g.vi}: <b>${catSpecText(g.values[0], g.key)}</b>${raw(g.values.length > 1 ? h` <span class="muted">(+${g.values.length - 1})</span>` : "")}</div>`)).join("")
     + (set.length ? h`<div class="muted">Tổ máy có: ${set.map((g) => g.vi.toLowerCase()).join(", ")}</div>` : "");
 }
 const catMakeHtml = (e) => (e.make ? h`${e.make}<div class="muted small">theo ${catVia(e)}</div>` : '<span class="muted">Nguồn không ghi hãng</span>');
@@ -4123,8 +4211,7 @@ function renderCatalog() {
   const miss = catMissing; catMissing = null;
   if (!all.length) { body.innerHTML = h`<div class="note">Chưa có dữ liệu ${K.one}: danh mục được rút từ bảng thông số của các nhà cung cấp.</div>`; return; }
   const makes = Object.entries(all.reduce((m, e) => { for (const k of (e.make || "—").split(" / ")) m[k] = (m[k] || 0) + 1; return m; }, {})).sort((a, b) => (a[0] === "—") - (b[0] === "—") || b[1] - a[1]);
-  const specOpts = Object.entries(all.reduce((m, e) => { for (const g of e.specs || []) m[g.key] = [g.vi, ((m[g.key] || [])[1] || 0) + 1]; return m; }, {})).map(([k, [vi, n]]) => [k, vi, n]).sort((a, b) => b[2] - a[2]);
-  if (catView.spec && !specOpts.some(([k]) => k === catView.spec)) catView.spec = "";
+  const specOptsHtml = catSpecOptsHtml(all);
   const originOpts = (k) => Object.entries(all.reduce((m, e) => { for (const c of catOriginOf(e)[k]) m[c] = (m[c] || 0) + 1; return m; }, {})).sort((a, b) => (a[0] === "?") - (b[0] === "?") || (b[0] === "CN") - (a[0] === "CN") || b[1] - a[1]);
   const brandOpts = originOpts("brand"), madeOpts = originOpts("made");
   const f = catView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
@@ -4136,7 +4223,7 @@ function renderCatalog() {
       <select id="catBrand" title="Thương hiệu (TH): nước của hãng">${raw(opt("", "Thương hiệu", f.brand) + brandOpts.map(([c, n]) => opt(c, c === "?" ? `TH: không ghi (${n})` : `TH: ${catCountry(c)} (${n})`, f.brand)).join(""))}</select>
       <select id="catMade" title="Nơi sản xuất (SX): Trung Quốc khi hãng Trung Quốc hoặc dòng nguồn ghi nhà máy ở Trung Quốc của hãng ngoại (DCEC, CCEC, Stamford Vô Tích...)">${raw(opt("", "Nơi sản xuất", f.made) + madeOpts.map(([c, n]) => opt(c, c === "?" ? `SX: không ghi (${n})` : `SX: ${catCountry(c)} (${n})`, f.made)).join(""))}</select>
       <select id="catFreq">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
-      <select id="catSpec">${raw(opt("", "Thông số", f.spec) + specOpts.map(([k, vi, n]) => opt(k, `Có ${vi.toLowerCase()} (${n})`, f.spec)).join(""))}</select>
+      <select id="catSpec">${raw(specOptsHtml)}</select>
     </div>
     <div class="row suprow">
       <label class="muted small" for="catPower">Tổ máy cần</label>
@@ -4180,11 +4267,12 @@ function renderCatList() {
     : h`<div class="note">Không có model nào khớp bộ lọc.${raw(Number(catView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;
 }
 function catSpecsDetail(e) {
-  if (!e.specs?.length) return h`<h4>Thông số kỹ thuật</h4><div class="muted small">Các bảng nguồn ghi model này không có thông số nào ngoài công suất.</div>`;
+  const groups = catGroups(e);
+  if (!groups.length) return h`<h4>Thông số kỹ thuật</h4><div class="muted small">Các bảng nguồn ghi model này không có thông số nào ngoài công suất.</div>`;
   const grp = (scope, title, note) => {
-    const gs = e.specs.filter((g) => (scope === "genset" ? g.scope === "genset" : g.scope !== "genset"));
+    const gs = groups.filter((g) => (scope === "genset" ? g.scope === "genset" : g.scope !== "genset"));
     if (!gs.length) return "";
-    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv">${raw(gs.map((g) => h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
+    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv">${raw(gs.map((g) => g.std ? h`<dt>${g.vi}${raw(catStdTag())}</dt><dd>${raw(catStdGroupHtml(g))}</dd>` : h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
   };
   return grp("own", `Thông số ${CAT_KIND[e.kind].one}`, "")
     + grp("genset", "Thông số tổ máy dùng model này", "Tiêu hao nhiên liệu, độ ồn, kích thước, khối lượng... là của từng tổ máy, khác nhau theo công suất và kiểu vỏ: đối chiếu từng dòng bên dưới.");

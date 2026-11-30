@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, FIELDS, readOneSource, checkOneSourceValues } from "./spec-standard.mjs";
+import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, cutHeadOf, cutJoinOf, insulOptions, governorOptions, FIELDS, readOneSource, checkOneSourceValues } from "./spec-standard.mjs";
 import { checkCtlFeatureValues } from "./controllers-features.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -54,7 +54,28 @@ const audit = (a) => {
   // (2) brushless = có, chỉ khi chữ nguồn ghi brushless / brush less / 无刷.
   else if (!a.n && a.fid === "excitation" && rules.includes("tach-khong-choi-than") && /brush\s*-?\s*less|无刷/i.test(tidyText(a.sp.value).text)
     && enumOf(fieldDef(a.part, a.fid), stripBrushless(a.sp.value))?.value === a.value) bump(c.byRule, "enum");
-  else if (a.fid === "brushless" && a.part === "alternator" && rules.includes("co-chu-khong-choi-than") && a.value === true && /brush\s*-?\s*less|无刷/i.test(tidyText(a.sp.value).text)) bump(c.byRule, "bool");
+  else if (a.fid === "brushless" && a.part === "alternator" && rules.includes("co-chu-khong-choi-than") && a.value === true && /brush\s*-?\s*less|无刷|không\s*chổi\s*than/i.test(tidyText(a.sp.value).text)) bump(c.byRule, "bool");
+  // Ô kích từ chỉ ghi ổ đỡ + brushless ("Single bearing, Brushless,"): số ổ đỡ = bộ đọc ổ đỡ của spec-norm trên phần còn lại.
+  else if (a.fid === "bearing" && a.part === "alternator" && !a.n && rules.includes("o-do-tu-o-kich-tu") && /brush\s*-?\s*less|无刷/i.test(tidyText(a.sp.value).text)
+    && globalThis.GenbidSpecNorm.normalize({ key: "bearing", label: "", value: stripBrushless(a.sp.value) }, {})?.num === a.value) bump(c.byRule, "bearing");
+  // Ô hai phương án "H /IP22 or F/IP21": giá trị là cấp / IP của một trong hai phương án ghi trong chữ nguồn.
+  else if (!a.n && rules.includes("hai-phuong-an") && (a.fid === "insulation" || a.fid === "ip")
+    && (insulOptions(fieldDef("alternator", "insulation"), a.sp.value) || []).some((o) => o[a.fid] === a.value)
+    && tidyText(a.sp.value).text.replace(/\s+/g, "").toUpperCase().includes(String(a.value).toUpperCase())) bump(c.byRule, "enum");
+  // Ô điều tốc hai kiểu "A / B": giá trị là MỘT phần tách theo "/" khớp trọn một giá trị chuẩn; phần một chữ cái thì bỏ.
+  else if (!a.n && a.fid === "governor" && (rules.includes("hai-kieu") || rules.includes("bo-chu-tat"))
+    && tidyText(a.sp.value).text.split("/").map((x) => x.trim()).some((p) => enumOf(fieldDef(a.part, a.fid), p)?.value === a.value)
+    && (governorOptions(fieldDef(a.part, a.fid), a.sp.value)?.values || []).includes(a.value)) bump(c.byRule, "enum");
+  // Ô nạp khí bị cắt ghép từ dòng kế của chính tệp nguồn (K1): ô có trong CUT_JOIN_LINES, tệp nguồn còn đúng các dòng đã liệt kê,
+  // giá trị là giá trị chuẩn của trường.
+  else if (!a.n && a.fid === "aspiration" && rules.includes("ghep-dong-ke") && a.joined
+    && cutJoinOf(a.u.supplierId, a.u.n, a.sp.label ?? "", a.sp.value)?.value === a.value && fieldDef(a.part, a.fid).values.includes(a.value)) bump(c.byRule, "enum");
+  // Ô bị cắt không có ô kế tiếp: phần trước nối từ đầu tiên là đúng một giá trị chuẩn. Không cho nạp khí (K1).
+  else if (!a.n && rules.includes("o-cut") && a.fid !== "aspiration") {
+    const m = /^(.+?)\s*(?:\band\b|&|,|\+|\/)/i.exec(tidyText(a.sp.value).text);
+    if (m && enumOf(fieldDef(a.part, a.fid), m[1])?.value === a.value && cutHeadOf(fieldDef(a.part, a.fid), a.sp.value)?.value === a.value) bump(c.byRule, "enum");
+    else { c.unexplained++; if (bad.length < 40) bad.push({ model: a.key, fid: a.fid, raw: a.sp.value, std: v, why: "o-cut" }); }
+  }
   else { c.unexplained++; if (bad.length < 40) bad.push({ model: a.key, fid: a.fid, raw: a.sp.value, norm: from, std: v }); }
   for (const r of rules) bump(c.byRule, `luat:${r}`);
   const raw = a.sp.fixed?.from ?? a.sp.value;

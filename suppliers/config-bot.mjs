@@ -63,6 +63,8 @@ await import(pathToFileURL(path.join(ROOT, "..", "web", "bidprice.js")).href);
 const BP = globalThis.GenbidBidprice;
 await import(pathToFileURL(path.join(ROOT, "..", "web", "spec-norm.js")).href);
 const SN = globalThis.GenbidSpecNorm;
+await import(pathToFileURL(path.join(ROOT, "..", "web", "spec-std.js")).href);
+const STD = globalThis.GenbidSpecStd;
 // ---------- Lớp chuẩn hoá nối vào so số (việc noi-chuan-hoa, 14/11/2026: CHỈ ĐO, cờ mặc định tắt) ----------
 // GENBID_SPEC_NORM=1: every place the code compares a source figure with an HSMT limit (candidates: displacement, cylinders,
 // bore × stroke, fuel; fuelChecks; khoaRules: weight, size, noise; makerSheetChecks: compression, displacement, cylinders;
@@ -186,31 +188,17 @@ export function majorityOf(figs) {
 // Dung tích chỉ khác độ làm tròn là MỘT sự thật (Khoa 19/11/2026, so-dong-dung-tich vòng 3: DP222CB 21.927 / 21.9 là một
 // phiếu, không phải hai phiếu trái nhau). Tương thích: làm tròn số nhiều chữ số thập phân hơn về số chữ số của số kia ra đúng
 // số kia, và lệch ≤ 1 % (4.3 ↔ 4 hay 5.9 ↔ 6, có thể là số xi lanh đọc nhầm, không gộp). Không nhận cắt cụt (37.88 ↛ 37.8).
-const decsOf = (x) => { const s = String(x), i = s.indexOf("."); return i < 0 || /e/i.test(s) ? 0 : s.length - i - 1; };
+// Bản DUY NHẤT của luật ở web/spec-std.js (buoc-5-q2, 30/11/2026: màn Thông số gộp tỉ số nén bằng đúng luật này); ở đây chỉ gọi lại.
 // Số so ngưỡng của nhóm thắng: số CHÍNH XÁC NHẤT (nhiều chữ số thập phân nhất; Khoa 19/11: nguồn chỉ ghi số làm tròn mà HSMT đòi
 // số chính xác hơn thì loại, Y490D 2.67 ↔ ≥ 2.672; nguồn có số chính xác không đạt thì loại dù số làm tròn đạt, SC8D 8.27 / 8.3
 // ↔ ≥ 8.3). Nhiều số cùng độ chính xác (D1146 8.071 / 8.074, WP41D80E200 4.087 / 4.088): số nhiều phiếu hơn; bằng phiếu thì
 // số trượt trước (nhỏ hơn khi so tối thiểu, lớn hơn khi so trần), như Khoa chọn loại khi nguồn không đủ căn cứ.
-export function dispExact(mj, kind) {
-  const d = Math.max(...mj.group.map(decsOf)), p = mj.group.filter((x) => decsOf(x) === d);
-  return p.sort((a, b) => (mj.raw[b] || 0) - (mj.raw[a] || 0) || (kind === "max" ? b - a : a - b))[0];
-}
-export const roundCompat = (x, y) => {
-  if (x === y) return true;
-  const [p, c] = decsOf(x) >= decsOf(y) ? [x, y] : [y, x], d = decsOf(c);
-  if (decsOf(p) === d) return false;
-  const k = 10 ** d;
-  return Math.abs(Math.round(p * k + 1e-9) / k - c) < 1e-9 && Math.abs(p - c) <= Math.abs(c) * 0.01;
-};
+export const dispExact = (mj, kind) => STD.exactOf(mj.group, (x) => mj.raw[x], kind);
+export const roundCompat = (x, y) => STD.roundCompat(x, y);
 // majorityOf trên nhóm giá trị tương thích làm tròn (bắc cầu; đại diện: số nhỏ nhất của nhóm); trả thêm `group` = mọi số của
 // nhóm thắng, `raw` = số người bỏ phiếu (sau gộp NCC) cho từng số của nhóm.
 // Nhóm tương thích làm tròn của các số (bắc cầu): → { vals (tăng dần), find (đại diện = số nhỏ nhất của nhóm) }.
-function roundGroups(xs) {
-  const vals = [...new Set(xs.filter((x) => typeof x === "number" && Number.isFinite(x)))].sort((a, b) => a - b);
-  const root = new Map(vals.map((v) => [v, v])), find = (v) => (root.get(v) === v ? v : find(root.get(v)));
-  for (let i = 0; i < vals.length; i++) for (let j = i + 1; j < vals.length; j++) if (roundCompat(vals[i], vals[j])) { const a = find(vals[i]), b = find(vals[j]); if (a !== b) root.set(Math.max(a, b), Math.min(a, b)); }
-  return { vals, root, find };
-}
+const roundGroups = (xs) => STD.roundGroups(xs);
 export function majorityRound(figs) {
   const { vals, root, find } = roundGroups(figs.map(([, x]) => x));
   const mj = majorityOf(figs.map(([s, x]) => [s, typeof x === "number" && root.has(x) ? find(x) : x]));

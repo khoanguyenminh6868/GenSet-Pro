@@ -516,6 +516,22 @@
     if (!r.ok) throw { message: out.error || `HTTP ${r.status}` };
     return out;
   };
+  // The spec standard (api/specstd.js, table spec_std): every doc of `part` that has `has`, with only `fields`, page by page
+  // (1000 rows, ordered by id). Resolves to [{ id, key, hash, model, make, fields }]; throws { message } on any failure.
+  // `sup`: each value also carries `ids` (the suppliers writing it; groups that merge values need the union).
+  window.genbidSpecStd = async (part, fields, has, sup = false) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    const out = [];
+    for (let from = 0; ; from += 1000) {
+      const q = `part=${encodeURIComponent(part)}&fields=${fields.map(encodeURIComponent).join(",")}${has ? `&has=${encodeURIComponent(has)}` : ""}${sup ? "&sup=1" : ""}&from=${from}`;
+      const r = await fetch(`/api/specstd?${q}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` } });
+      if (!r.ok) throw { message: `specstd ${part}: HTTP ${r.status}` };
+      const rows = await r.json();
+      out.push(...rows);
+      if (rows.length < 1000) return out;
+    }
+  };
   // GET one of this site's files as the signed-in member (a supplier's quote at /_gh/<id>); resolves to the Blob.
   window.genbidFetch = async (path) => {
     await ready;

@@ -636,7 +636,8 @@ export function ctlFeatureFields(fields, items = []) {
     if (e) { e.sup.add(it.src.supplierId); continue; }
     add.set(k, { fid: it.fid, it: { value: it.value, ...(it.cond ? { cond: it.cond } : {}), raw: it.raw, src: it.src, origin: "ctl-sheet" }, sup: new Set([it.src.supplierId]) });
   }
-  for (const { fid, it, sup } of add.values()) (out[fid] ||= []).push({ ...it, suppliers: sup.size });
+  // `ids`: như Bag của spec-standard (Q2 bước 5): id các NCC có tờ ghi giá trị; `suppliers` = số id.
+  for (const { fid, it, sup } of add.values()) (out[fid] ||= []).push({ ...it, suppliers: sup.size, ids: [...sup].sort(cmp) });
   for (const fid of new Set([...add.values()].map((x) => x.fid))) out[fid].sort((a, b) => b.suppliers - a.suppliers || cmp(JSON.stringify(a.value), JSON.stringify(b.value)));
   return Object.fromEntries(Object.keys(out).sort(cmp).map((k) => [k, out[k]]));
 }
