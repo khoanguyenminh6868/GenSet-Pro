@@ -1,5 +1,6 @@
 // Danh mục dựng ở luồng nền (web/catalog-worker.js) và giữ trên máy (IndexedDB "genbid-catalog", catStore của
 // index.html; Khoa 26/11/2026): F5 ở màn Thông số cấu hình đọc bản lưu; hồ sơ nhà cung cấp đổi phiên bản thì dựng lại.
+import fs from "node:fs";
 import { test, expect } from "./fixtures.mjs";
 
 // Đếm số lần dựng: worker = số worker danh mục được tạo; page = số lần trang tự dựng trên luồng của nó (không được có).
@@ -267,6 +268,7 @@ test("không tải được worker: trang tự dựng, danh mục và bộ lọc
   await page.goto("/#dong-co");
   await ready(page);
   const first = await rows(page), filters = await options(page);
+  expect(errors).toEqual([]);
   await context.route("**/catalog-worker.js", (r) => r.fulfill({ status: 404, body: "" }));
   await page.evaluate(() => new Promise((res) => { const d = indexedDB.deleteDatabase("genbid-catalog"); d.onsuccess = d.onerror = d.onblocked = res; }));
   await page.reload();
@@ -274,5 +276,92 @@ test("không tải được worker: trang tự dựng, danh mục và bộ lọc
   expect((await builds(page)).page).toBe(1);
   expect(await rows(page)).toEqual(first);
   expect(await options(page)).toEqual(filters);
-  errors.length = 0; // lỗi tải worker là cố ý
+  dropExpected404(errors);
+});
+
+// Chỉ bỏ lỗi 404 ca tự gây ra; lỗi khác vẫn làm ca đỏ.
+const dropExpected404 = (errors) => errors.splice(0, errors.length, ...errors.filter((e) => !/status of 404/.test(e)));
+
+test("worker không trả lời cũng không báo lỗi: quá hạn thì trang tự dựng", async ({ page }) => {
+  test.setTimeout(120000);
+  await countBuilds(page);
+  await page.addInitScript(() => {
+    const later = window.setTimeout, post = Worker.prototype.postMessage;
+    window.setTimeout = (f, ms, ...a) => later(f, ms === 180000 ? 1000 : ms, ...a); // CAT_BUILD_LIMIT
+    Worker.prototype.postMessage = function (m, ...a) { if (!m.suppliers) post.call(this, m, ...a); }; // mất tin: im lặng
+  });
+  await page.goto("/#dong-co");
+  await ready(page);
+  expect(await builds(page)).toEqual({ worker: 1, page: 1 });
+});
+
+test("deploy sau khi trang mở: bản worker dựng bằng mã khác không được lưu dưới khoá của trang", async ({ page, context }) => {
+  test.setTimeout(120000);
+  await countBuilds(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  const old = await savedKey(page);
+  const next = fs.readFileSync(new URL("../catalog.js", import.meta.url), "utf8") + "\n// bản deploy sau\n";
+  let served = 0;
+  await context.route("**/catalog.js", (r) => { served++; return r.fulfill({ status: 200, contentType: "text/javascript", body: next }); });
+  await touchSupplier(page);
+  await expect.poll(() => builds(page)).toEqual({ worker: 2, page: 0 });
+  await ready(page);
+  await page.waitForTimeout(3000);
+  expect(served, "worker nhận script mới").toBeGreaterThan(0);
+  expect(await savedKey(page)).toBe(old);
+});
+
+test("lần đầu không lấy được script worker để băm: lần sau hỏi lại, danh mục vẫn được lưu", async ({ page, context, errors }) => {
+  test.setTimeout(120000);
+  let asked = 0;
+  await context.route("**/catalog-worker.js", (r) => (++asked === 1 ? r.fulfill({ status: 404, body: "" }) : r.continue()));
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  dropExpected404(errors);
+});
+
+test("hồ sơ trở về bản đã lưu giữa lúc dựng: đọc bản lưu, không dựng thêm", async ({ page }) => {
+  test.setTimeout(120000);
+  await countBuilds(page);
+  await holdWorker(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  const a = await savedKey(page);
+  // Bản ghi đang có trên máy: đọc ra (window.__saved), hoặc ghi lại.
+  const keep = () => page.evaluate(() => new Promise((res) => {
+    const o = indexedDB.open("genbid-catalog");
+    o.onsuccess = () => {
+      const s = o.result.transaction("built").objectStore("built"), k = s.get("key"), c = s.get("cat");
+      s.transaction.oncomplete = () => { window.__saved = { key: k.result, cat: c.result }; o.result.close(); res(); };
+    };
+  }));
+  const putBack = () => page.evaluate(() => new Promise((res) => {
+    const o = indexedDB.open("genbid-catalog");
+    o.onsuccess = () => {
+      const t = o.result.transaction("built", "readwrite"), s = t.objectStore("built");
+      s.put(window.__saved.cat, "cat");
+      s.put(window.__saved.key, "key");
+      t.oncomplete = () => { o.result.close(); res(); };
+    };
+  }));
+  const add = (id) => page.evaluate(async (id) => (await window.claude.use("db")).doc("supplier/" + id).set({ id, name: id }), id);
+  await keep();
+  await add("zz-1"); // trang sang bản B, worker lưu B
+  await expect.poll(() => savedKey(page)).not.toBe(a);
+  await putBack(); // máy giữ lại bản A
+  await page.evaluate(() => { window.__hold = true; });
+  await add("zz-2"); // dựng bản C, chưa xong
+  await held(page);
+  const before = await builds(page);
+  await page.evaluate(async () => {
+    const db = await window.claude.use("db");
+    await Promise.all([db.doc("supplier/zz-2").delete(), db.doc("supplier/zz-1").delete()]);
+  });
+  await ready(page);
+  await page.waitForTimeout(1000);
+  expect(await builds(page)).toEqual(before);
 });
