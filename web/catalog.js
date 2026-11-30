@@ -408,7 +408,9 @@
     for (const [re, name] of list) if (re.test(text) && !hit.includes(name)) hit.push(name);
     return hit;
   };
-  const freqIn = (raw, labelOnly = false) => {
+  const freqIn = (raw, labelOnly = false) => { const { f50, f60 } = freqHits(raw, labelOnly); return f50 && !f60 ? 50 : f60 && !f50 ? 60 : null; };
+  // Which frequencies a text names (freqIn: one of them, else none). verticalSheet uses both hits to tell "none" from "both".
+  const freqHits = (raw, labelOnly = false) => {
     // "1500/1800 RPM SWITCHABLE" (baifa n104, tiêu đề cột của bảng 50 Hz) nêu cả hai tốc độ: không cho tần số nào. Trước đây
     // chỉ "1800 RPM" khớp nên cả bảng thành 60 Hz và luật `freq` loại oan dòng 50 Hz của NCC khác cùng động cơ.
     // "Dual-band 50/60HZ" (awt-aiweite n102), "50/60 Hz" nêu cả hai tần số: cùng nguyên tắc, trước đây chỉ "60HZ" khớp nên thành 60 Hz.
@@ -419,7 +421,7 @@
     // only the figure the label stands next to (a unit in brackets or "Hz" may come between), never one further on.
     const lab = (n) => new RegExp(`(?:frequency|freq\\.?|tần\\s*số|频\\s*率)\\s*(?:[(（\\[]\\s*hz\\s*[)）\\]]|\\bhz\\b)?\\s*[:：=|]?\\s*${n}(?![\\d.,%]|\\s*(?:%|v\\b|kw|kva)|\\s*(?:hz)?\\s*(?:[|/,~–-]\\s*|(?:or|and|hoặc|và|或|和)\\s*|\\s)(?:50|60)(?!\\d))`, "i");
     const f50 = (!labelOnly && /50\s?hz|1500\s?(rpm|r\/min)/i.test(text)) || lab(50).test(text), f60 = (!labelOnly && /60\s?hz|1800\s?(rpm|r\/min)/i.test(text)) || lab(60).test(text);
-    return f50 && !f60 ? 50 : f60 && !f50 ? 60 : null;
+    return { f50, f60 };
   };
   // Genset outputs in a list of cells: pairs "a/b" in one cell, or two neighbouring numbers.
   // strict (a genset row whose column titles could not be laid over it, 2026-11-17): two neighbouring cells are a kVA / kW
@@ -3172,8 +3174,10 @@
   //   astra-fuan: "| Model | AS165W" / "| Standby Power (kW/kVA) | 132/165" / "| Model | WP6D152E200". Out: 4B3.9-G1(MECH.),
   //     4B3.9-G11(MECH.), 4BT3.9-G1(MECH.) ("(MECH.)" written into the cell: no supplier has that key), 8M33D880E200 (no supplier), "8M33D975E310^"
   //     (the "^" mark makes another key; keyOf does not drop it, and near keys are not merged).
-  //   kubota-japan: "| MODEL | Unit | SQ-3200" / "| Model | - | V2203". Out: Z482, D1005, V1305 (no other supplier has them;
-  //     "Kubota" is only in the page title, not in the table).
+  //   kubota-japan: "| MODEL | Unit | SQ-3200" / "| Model | - | V2203". Z482, D1005, V1305 (no other supplier has them; "Kubota"
+  //     is only in the page title "J112 | J Series | 50Hz | Products | Kubota Generator", not in the table): Khoa 25/11/2026 took the
+  //     page title's "Kubota" as their make, for these 12 tables of kubota-japan ONLY (`n` + `titleMake`, an explicit list: not a rule
+  //     "page title = make"). The record's make is then Kubota "tên trang", and only when the title does name Kubota.
   //   dingbo: "Genset Model: DB-329GF" / "| Model: | TAD1344GE-B". The set's own output is "Rated Power" only (no level): no record,
   //     noted "không có công suất prime / standby" (listed so the note says why, not "hai model").
   // Not listed: slong SL390 / SL420 / SL460 / SL550 / GB750 / GB1000 (slong's own keys only), sunkings WP10D238E301NG (no other
@@ -3182,9 +3186,11 @@
   const V_SECOND_ENGINE = [
     { supplierId: "astra-fuan", codes: "4B3.9-G12 4B3.9-G2 4BT3.9-G2 6CTA8.3-G2 6M33D572E200 6M33D633E200 6M33D670E200 6M33D725E310 8M33D800E200 BFM3G1 WP10D200E200 WP10D238E200 WP10D264E200 WP10D320E200 WP12D353E200 WP13D385E200 WP13D405E200 WP13D440E310 WP13D490E310 WP2.3D25E200 WP2.3D33E200 WP2.3D40E200 WP2.3D48E200 WP4.1D113E200 WP4.1D66E200 WP4.1D80E200 WP6D132E200 WP6D152E200 WP6D167E200 YC4A100Z-D20 YC4A140L-D20 YC4A180L-D20 YC4D60-D21 YC4D90Z-D21 YC4V35-D20 YC4V45Z-D20 YC4V55Z-D20 YC6A245L-D21 YC6B205L-D20 YC6MJ500-D30 YC6MJ540-D30 YC6MJ600-D30 YC6MK350L-D20 YC6MK420L-D20" },
     { supplierId: "kubota-japan", codes: "D1703 D722 V2203 V3300" },
+    { supplierId: "kubota-japan", n: [106, 112, 114, 115, 117, 118, 119, 121, 122, 124, 125, 131], codes: "Z482 D1005 V1305", titleMake: "Kubota", khoa: "Khoa 25/11/2026" },
     { supplierId: "dingbo", codes: "1103A-33G 1104A-44TG1 1104C-44TAG2 1106A-70TAG2 1206A-E70TTAG3 403A-11G1 404A-22G1 404D-22TG 6M33D572E200 6M33D633E200 TAD1344GE-B WP13D440E310 WP13D490E310" },
   ];
-  const vSecondEngine = (sid, code) => V_SECOND_ENGINE.some((x) => x.supplierId === sid && x.codes.split(" ").some((c) => keyOf(c) === keyOf(code)));
+  // The entry a second model line's code is on (by supplier, and by table when the entry lists `n`), or undefined.
+  const vSecondEngine = (sid, code, n) => V_SECOND_ENGINE.find((x) => x.supplierId === sid && (!x.n || x.n.includes(+n)) && x.codes.split(" ").some((c) => keyOf(c) === keyOf(code)));
   function verticalRecords(s, already, note) {
     const out = [], tables = s.specTables || [];
     tables.forEach((t, ti) => {
@@ -3212,6 +3218,44 @@
     });
     return out;
   }
+  // The frequency a vertical sheet's own lines write under a label (buoc-3-to-doc, điểm 2 của đo gộp lượt 8: kubota-japan "| Frequency |
+  // Hz | 60" was not read, so 60 Hz sets went into 50 Hz bids). freqIn(…, true) reads a label only right before its figure; a unit
+  // cell between ("| Frequency | Hz | 50") or a speed line was missed. Read here, line by line, only:
+  //   - a frequency label alone ("Frequency", "Rated frequency", "频率", "(Hz)") with ONE value 50 / 60 (a "Hz" unit cell may stand between);
+  //   - a speed label alone ("Speed", "Engine Speed", "Rated speed", "Rated rotation speed", "Engine speed Rated", "转速") with ONE value
+  //     1500 / 1800 and its unit rpm / r/min written (unit cell, value or label): 1500 → 50, 1800 → 60, freqIn's own rule;
+  //   - "Speed / Frequency | RPM / Hz. | 1500/50", "Frequency/Speed | 50Hz/1500rpm": each part read as above, all parts agreeing.
+  // "50/60", "1500/1800", "50Hz | 60Hz" (two values), "Frequency regulation", "Max. stand by power at rated RPM": nothing. Returns the
+  // set of frequencies so written (two of them: the caller leaves the frequency empty).
+  const V_FREQ_LABEL = /^(?:rated\s+|output\s+)?(?:frequency|freq\.?)(?:\s*[(（]\s*hz\s*[)）])?$|^(?:额定)?频率(?:\s*[(（]\s*hz\s*[)）])?$/i;
+  const V_SPEED_LABEL = /^(?:(?:rated|engine|rotation|rotating)\s+)*speed(?:\s+rated)?(?:\s*[(（]\s*(?:rpm|r\/min)\s*[)）])?$|^(?:额定)?转速(?:\s*[(（]\s*(?:rpm|r\/min)\s*[)）])?$/i;
+  const V_BOTH_LABEL = /^(?:speed\s*[/／]\s*frequency|frequency\s*[/／]\s*speed)$/i;
+  const RPM_U = /^(?:rpm|r\/min|r\.p\.m\.?)$/i;
+  function vFreqLines(cs) {
+    const got = new Set();
+    const hz = (v, unit) => { const m = String(v).match(/^(50|60)\s*(hz)?$/i); return m && (m[2] || unit) ? +m[1] : null; };
+    const rpm = (v, unit) => { const m = String(v).match(/^(1500|1800)\s*(rpm|r\/min)?$/i); return m && (m[2] || unit) ? (m[1] === "1500" ? 50 : 60) : null; };
+    for (const c of cs) {
+      const label = String(c[0] || ""), vals = c.slice(1).filter(Boolean);
+      if (V_FREQ_LABEL.test(label)) {
+        const u = vals.filter((x) => /^hz\.?$/i.test(x)), v = vals.filter((x) => !/^hz\.?$/i.test(x));
+        const f = v.length === 1 ? hz(v[0], true) : null; // under its own label the figure is the frequency, as freqIn's "Frequency: 50"
+        if (f) got.add(f);
+      } else if (V_SPEED_LABEL.test(label)) {
+        const u = vals.filter((x) => RPM_U.test(x)), v = vals.filter((x) => !RPM_U.test(x));
+        const f = v.length === 1 ? rpm(v[0], u.length === 1 || /rpm|r\/min/i.test(label)) : null;
+        if (f) got.add(f);
+      } else if (V_BOTH_LABEL.test(label)) {
+        const u = vals.filter((x) => /^(?:rpm|r\/min)\s*[/／]\s*hz\.?$|^hz\.?\s*[/／]\s*(?:rpm|r\/min)$/i.test(x)), v = vals.filter((x) => !u.includes(x));
+        if (v.length !== 1 || u.length > 1) continue;
+        const parts = v[0].split(/\s*[/／]\s*/), units = u.length ? u[0].split(/\s*[/／]\s*/) : [];
+        if (parts.length !== 2 || (units.length && units.length !== 2)) continue;
+        const fs = parts.map((p, i) => { const un = units[i] || ""; return /hz/i.test(un) || /hz$/i.test(p) ? hz(p, /hz/i.test(un)) : rpm(p, RPM_U.test(un)); });
+        if (fs.every((f) => f) && fs[0] === fs[1]) got.add(fs[0]);
+      }
+    }
+    return got;
+  }
   function verticalSheet(s, t, ti, lines, say, col = null) {
     const out = [];
     {
@@ -3221,7 +3265,7 @@
       if (!cs.slice(0, 8).some((c) => V_MODEL.test(c[0]) && c.slice(1).some((x) => vIsCode(x)))) return out;
       const decComma = lines.some((l) => /\d,\d{1,2}(?![\d,])/.test(l));
       const models = new Map(), engines = new Map(), alts = new Map(), levels = { prime: [], standby: [] }, specs = [];
-      let part = null, partSeen = false, engBrand = null, multi = null, ratingCols = null, pendBore = null;
+      let part = null, partSeen = false, engBrand = null, multi = null, ratingCols = null, pendBore = null, titleMake = null;
       cs.forEach((c, li) => {
         if (c.length === 1) { const h = headingOf(c[0]); if (h !== undefined && h !== "keep") { part = h; if (h) partSeen = true; } return; }
         const label = c[0], vals = c.slice(1).filter(Boolean);
@@ -3246,8 +3290,9 @@
           if (codes.length > 1) { multi = lines[li]; return; }
           if (!codes.length) return;
           // V_SECOND_ENGINE: the second bare model line, a code checked as an engine's, is the engine line and opens its part.
-          if (!part && !col && models.size === 1 && !engines.size && !models.has(keyOf(codes[0].code)) && vSecondEngine(s.id, codes[0].code)) {
-            engines.set(keyOf(codes[0].code), codes[0]); part = "engine"; partSeen = true; return;
+          const second = !part && !col && models.size === 1 && !engines.size && !models.has(keyOf(codes[0].code)) && vSecondEngine(s.id, codes[0].code, t.n);
+          if (second) {
+            engines.set(keyOf(codes[0].code), codes[0]); part = "engine"; partSeen = true; if (second.titleMake) titleMake = second.titleMake; return;
           }
           const to = part === "engine" ? engines : part === "alternator" ? alts : models;
           to.set(keyOf(codes[0].code), codes[0]);
@@ -3310,7 +3355,17 @@
       const seen = new Map();
       for (const x of specs) { const k = x.key; if (!seen.has(k)) seen.set(k, x); else if (seen.get(k) && seen.get(k).value !== x.value) { say("thông số ghi hai lần khác số", `${k}: ${seen.get(k).value} / ${x.value}`); seen.set(k, null); } }
       const sp = saneSpecs([...seen.values()].filter(Boolean), power, (x) => say("số vô lý so với công suất", `${x.key}=${x.value}`));
-      const freq = freqIn(lines.join(" "), true);
+      // The frequency the sheet writes: by a label right before the figure (freqIn) or a labelled line of its own (vFreqLines).
+      // Both 50 and 60 written: none (noted).
+      const fh = freqHits(lines.join(" "), true), fset = vFreqLines(cs);
+      if (fh.f50) fset.add(50);
+      if (fh.f60) fset.add(60);
+      if (fset.size > 1) say("tần số / tốc độ ghi cả 50 lẫn 60 Hz: để trống tần số", g.code);
+      // The page title naming the OTHER frequency ("J324 | J Series | 50Hz | … Kubota Generator" over "| Frequency | Hz | 60", kubota-japan
+      // n125): the source contradicts itself, the frequency is left empty (noted). The title never gives a frequency here.
+      const tf = freqIn(base.title), clash = fset.size === 1 && tf && tf !== [...fset][0];
+      if (clash) say("tên trang ghi tần số khác dòng của tờ: để trống tần số", `${base.title} ¦ ${[...fset][0]} Hz`);
+      const freq = fset.size === 1 && !clash ? [...fset][0] : null;
       const titleHead = base.title.split(/\s[|–-]\s|\|/)[0];
       const makesOf = (code, list, brandCell) => {
         const ms = [], cell = brandIn(code.brand, list), b = brandIn(brandCell || "", list), ttl = brandIn(titleHead, list);
@@ -3322,7 +3377,14 @@
       };
       // A column of a table across (columnSheets) keeps the table's own lines (word for word) and says which column it is.
       const common = { ...base, genset: g.code, power, freq, specs: sp, lines: col ? col.src : { header: t.header || [], rows: t.rows }, sheet: "bảng dọc", ...(col ? { column: col.column } : {}) };
-      out.push({ ...common, kind: "engine", model: e.code, makes: makesOf(e, ENGINE_BRANDS, engBrand), other: a ? a.code : null, specs: sp.filter((x) => SPEC[x.key].scope !== "alternator") });
+      // V_SECOND_ENGINE `titleMake` (kubota-japan Z482 / D1005 / V1305, Khoa 25/11/2026): the page title's make, only when the table gave none
+      // and the title does name that make (anywhere in it: "J112 | J Series | 50Hz | Products | Kubota Generator").
+      const engMakes = makesOf(e, ENGINE_BRANDS, engBrand);
+      if (titleMake && !engMakes.length) {
+        if (brandIn(base.title, ENGINE_BRANDS).includes(titleMake)) addMake(engMakes, titleMake, "tên trang");
+        else say("tên trang không ghi hãng của danh sách: để trống hãng", base.title);
+      }
+      out.push({ ...common, kind: "engine", model: e.code, makes: engMakes, other: a ? a.code : null, specs: sp.filter((x) => SPEC[x.key].scope !== "alternator") });
       if (a && !ALT_PREFIX.test(a.code)) out.push({ ...common, kind: "alternator", model: a.code, makes: makesOf(a, ALT_BRANDS, null), other: e.code, specs: sp.filter((x) => SPEC[x.key].scope !== "engine") });
     }
     return out;
@@ -3488,7 +3550,8 @@
   }
   // Genset models of vertical sheets that are an engine's or an alternator's code elsewhere in the catalog (bang-doc-1: the
   // test checks every vertical record against build(); a model found there goes on this list).
-  const V_PART_MODELS = [];
+  // "J320": kubota-japan n118's genset (J Series) is the key of the Jenbacher J320 gas engine (innio-jenbacher); buoc-3-to-doc.
+  const V_PART_MODELS = ["J320"];
   function listedEngineRows(s, already, note) {
     const lays = ENGINE_CELL_TABLES.filter((x) => x.supplierId === s.id), out = [];
     if (!lays.length) return out;

@@ -49,10 +49,19 @@ test("dingbo n102: mã động cơ trong danh sách nhưng tổ máy chỉ ghi '
   assert.ok(notes.some((x) => x.reason === "bảng dọc: không có công suất prime / standby ghi rõ ở phần tổ máy"));
 });
 
-test("mã KHÔNG trong danh sách (kubota n106 Z482: không NCC nào khác có khoá): vẫn là hai model, không ra gì", () => {
-  const { r, notes } = read(sheet("kubota-japan", 106));
-  assert.equal(r.length, 0);
-  assert.ok(notes.some((x) => x.reason === "bảng dọc: bảng ghi từ hai model tổ máy trở lên" && /Z482/.test(x.detail)));
+test("kubota n106 Z482 (không NCC nào khác có khoá): đọc nhờ quyết định Khoa 25/11 (tên trang 'Kubota' là hãng, chỉ n trong danh sách)", () => {
+  const { r } = read(sheet("kubota-japan", 106));
+  assert.deepEqual(r.map((o) => [o.kind, o.genset, o.model]), [["engine", "GL-6000", "Z482"]]);
+  assert.deepEqual(r[0].makes, [{ name: "Kubota", via: "tên trang" }]);
+  // n khác danh sách (cùng NCC, cùng dòng): vẫn là hai model, không ra gì
+  const x = fx("kubota-japan", 106), notes = [];
+  const other = C.fromSupplier({ id: "kubota-japan", country: "JP", sources: [], specTables: [{ n: 999, title: x.title, header: x.header, rows: x.rows }] }, notes);
+  assert.equal(other.length, 0);
+  assert.ok(notes.some((y) => y.reason === "bảng dọc: bảng ghi từ hai model tổ máy trở lên" && /Z482/.test(y.detail)));
+  // tên trang không ghi Kubota: vẫn đọc mã (n trong danh sách) nhưng KHÔNG hãng, có note
+  const n2 = [], noTitle = C.fromSupplier({ id: "kubota-japan", country: "JP", sources: [], specTables: [{ n: 106, title: "GL-6000 | GL Series | 50Hz | Products", header: x.header, rows: x.rows }] }, n2);
+  assert.deepEqual(noTitle.map((o) => [o.model, o.makes]), [["Z482", []]]);
+  assert.ok(n2.some((y) => /tên trang không ghi hãng/.test(y.reason)));
 });
 
 test("danh sách theo NCC: cùng dòng ở NCC khác không đọc; dòng Model thứ hai đứng TRƯỚC model tổ máy không đọc", () => {
@@ -69,6 +78,13 @@ test("toàn bộ cn/: mỗi mã của V_SECOND_ENGINE là khoá động cơ củ
   const eng = new Map(b.engines.map((e) => [e.key.replace(/^.*\|/, ""), new Set(e.suppliers)]));
   const ids = new Set(C.V_SECOND_ENGINE.map((x) => x.supplierId));
   for (const x of C.V_SECOND_ENGINE) for (const code of x.codes.split(" ")) {
+    // Mục `titleMake` (kubota Z482 / D1005 / V1305, Khoa 25/11/2026) kiểm bằng hãng ở tên trang của từng n, không bằng NCC khác.
+    if (x.titleMake) {
+      const s = S.find((y) => y.id === x.supplierId), ts = s.specTables.filter((t) => x.n.includes(t.n));
+      assert.equal(new Set(ts.map((t) => t.n)).size, x.n.length, `${x.supplierId}: có n trong danh sách không còn bảng`);
+      for (const t of ts) assert.ok(new RegExp(`\\b${x.titleMake}\\b`, "i").test(t.title), `${x.supplierId} n${t.n}: tên trang không ghi ${x.titleMake}`);
+      continue;
+    }
     const sup = eng.get(C.keyOf(code)) || new Set();
     assert.ok([...sup].some((y) => y !== x.supplierId), `${x.supplierId} ${code}: không NCC nào khác có khoá động cơ này`);
   }
