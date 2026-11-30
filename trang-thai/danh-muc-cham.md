@@ -1,0 +1,7 @@
+- 2026-12-01 (UTC): XONG điều tra "mở danh mục chậm" (chỉ đọc + đo, không PR). Báo cáo `nghiem-thu/danh-muc-cham.md`, script `dau-vao/danh-muc-cham/`.
+- Nguyên nhân: không có bản lưu khớp khoá → dựng toàn bộ 436 NCC (Edge 37 s; Node 43–47 s máy rảnh, 93–132 s máy bận), 94 % là đọc dòng.
+- 140 s ngày 30/11 ≈ 2 lần dựng: lần 1 bị bỏ ở giây 60 vì khoá NCC đổi (không phải lượt publish), lần 2 ~95 s. 3 mục worker = băm + 2 Worker.
+- Không PR gần đây nào làm chậm rõ (CPU 50–72 s ở 8 commit, trong nhiễu).
+- Đề xuất: (1) bản lưu từng NCC: 4,8 s thay 38–47 s, md5 giống hệt; (2) chờ đồng bộ NCC rồi mới dựng; (3) nhớ 5 hàm chuỗi: −24 %, md5 giống hệt.
+- Chờ Khoa: duyệt 1+3 và 2; giữ luật "NCC đổi thì dựng lại" (đề xuất giữ); dựng sẵn ở máy chủ (đề xuất chưa làm).
+- Chưa đo: trang thật đã đăng nhập, số lần bot ghi NCC/ngày, điện thoại.
