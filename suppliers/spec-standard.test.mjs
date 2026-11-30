@@ -139,6 +139,26 @@ test("ids: mọi giá trị có NCC ghi id NCC thật, sắp xếp, không trùn
   }
   assert.ok(n > 10000 && makers > 100, `${n} giá trị, ${makers} có tờ hãng`);
 });
+// Việc A bước 5: ô dung tích có số mà bộ chuẩn hoá không đọc chắc được ("22,921 L") không là giá trị, chỉ ghi id NCC ở
+// doc.unread.displacement.
+test("unread: NCC bị bỏ vì không đọc chắc được số dung tích ghi ở doc.unread, không vào fields", () => {
+  const engines = docs.filter((d) => d.part === "engine"), by = new Map(engines.map((d) => [d.key, d]));
+  const d = by.get("400623TAG3A");
+  assert.ok(d.unread.displacement.includes("powerpack"), JSON.stringify(d.unread));
+  assert.ok(!(d.fields.displacement || []).some((it) => it.ids?.includes("powerpack")), "không thành giá trị");
+  let n = 0;
+  for (const x of docs) {
+    if (!x.unread) continue;
+    assert.equal(x.part, "engine", x.id);
+    assert.deepEqual(Object.keys(x.unread), ["displacement"], x.id);
+    const ids = x.unread.displacement;
+    assert.deepEqual([...new Set(ids)].sort(), ids, x.id);
+    for (const s of ids) assert.ok(sup.has(s), `${x.id} ${s}`);
+    n++;
+  }
+  assert.ok(n > 0);
+});
+
 test("maker: chỉ NCC role hãng đúng phần VÀ là hãng của chính model", async () => {
   const { isPartMaker } = await import("./spec-standard.mjs");
   const ls = { id: "leroy-somer-fuzhou", role: "alternator_maker", names: { en: "Leroy-Somer Fuzhou" } };

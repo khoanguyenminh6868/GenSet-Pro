@@ -4110,7 +4110,7 @@ function specStdOf(part) {
     const lists = await Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids)));
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();
-    for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) Object.assign(cur.fields, r.fields); else m.set(r.key, { ...r, fields: { ...r.fields } }); }
+    for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) { Object.assign(cur.fields, r.fields); if (r.unread) cur.unread = { ...cur.unread, ...r.unread }; } else m.set(r.key, { ...r, fields: { ...r.fields } }); }
     specStdStamp[part] = { meta, readers, moved: !!meta && (!head || head.at !== meta.at || head.state !== meta.state) };
     specStd[part] = m;
     catStdRedraw(part);
@@ -4187,7 +4187,7 @@ function catGroups(e) {
   const order = Object.keys(window.GenbidCatalog.SPEC), row = std.get(e.key), list = (e.specs || []).slice();
   for (const [name, g] of Object.entries(S.GROUPS)) {
     if (g.part !== e.kind) continue;
-    const c = S.groupOf(name, row?.fields, fmtNum);
+    const c = S.groupOf(name, row?.fields, fmtNum, row?.unread);
     const ng = c && { key: g.catKey, vi: window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
     const i = list.findIndex((x) => x.key === g.catKey);
     if (!ng) continue;
@@ -4211,6 +4211,7 @@ function catStdGroupHtml(g) {
   return g.values.map(catStdValueHtml).join("")
     + (g.std.oneOnly ? h`<div class="muted small">Chỉ có giá trị một nguồn internet, chưa nhà cung cấp nào ghi.</div>`
       : g.std.top.length > 1 ? h`<div class="muted small">Các nguồn ghi khác nhau, ${g.values.filter((v) => !v.oneSource && g.std.top.includes(v.n)).map((v) => v.value).join(" và ")} cùng số nhà cung cấp nhiều nhất.</div>` : "")
+    + (g.std.note ? h`<div class="muted small">${g.std.note}</div>` : "")
     + (lay.length ? h`<div class="small">Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): ${lay.map((l) => `${l.vi} (${l.oneSource ? "một nguồn internet" : `${l.suppliers} nhà cung cấp`})`).join(", ")}</div>` : "");
 }
 const catSpec = (e, k) => catGroups(e).find((g) => g.key === k);

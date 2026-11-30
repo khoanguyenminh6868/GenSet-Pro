@@ -279,8 +279,14 @@ function fieldFor(part, sp, n) {
 // giá trị đó (sắp xếp; không có NCC thì không có khoá), để bên đọc tính được HỢP NCC khi gộp giá trị (một NCC ghi hai cách chỉ
 // đếm một lần) và bỏ phiếu của NCC bị lọc. `suppliers` (= số id) giữ nguyên cho mã đang đọc. Doc tổ máy là của một NCC nên
 // không ghi (`ids` luôn là chính NCC của doc).
+// `unread` (doc động cơ; việc A bước 5, Khoa 30/11/2026): trường ở UNREAD_FIELDS mà ô nguồn có số nhưng bộ chuẩn hoá bỏ hẳn
+// vì không đọc chắc được số ("22,921 L": phẩy là thập phân hay hàng nghìn) → id các NCC bị bỏ, để màn "Thông số" nói còn bao
+// nhiêu nguồn chưa tính. Không phải giá trị (không vào `fields`). Mục thiếu ĐƠN VỊ vẫn nằm trong `fields` với missing "unit".
+export const UNREAD_FIELDS = new Set(["displacement"]);
 class Bag {
-  constructor({ withIds = false } = {}) { this.m = new Map(); this.withIds = withIds; }
+  constructor({ withIds = false } = {}) { this.m = new Map(); this.withIds = withIds; this.skipped = new Map(); }
+  skip(fid, supplierId) { if (supplierId) (this.skipped.get(fid) || this.skipped.set(fid, new Set()).get(fid)).add(supplierId); }
+  unread() { return this.skipped.size ? Object.fromEntries([...this.skipped.keys()].sort(cmp).map((f) => [f, [...this.skipped.get(f)].sort(cmp)])) : null; }
   add(fid, r, src) {
     const key = stable([fid, typeof r.value === "string" ? joinKey(r.value) : r.value, r.unit, r.cond, [...r.missing].sort()]);
     let e = this.m.get(key);
@@ -393,7 +399,10 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
         audit?.({ part, ...ctx, u, sp, n, fid: "bearing", value: b.num, rules: ["o-do-tu-o-kich-tu"] });
       }
     }
-    if (r.drop) { audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: r.drop }); continue; }
+    if (r.drop) {
+      if (UNREAD_FIELDS.has(f.id) && r.drop.split("+").includes("number")) bag.skip(f.id, u.supplierId);
+      audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: r.drop }); continue;
+    }
     // A value corrected by a listed exception (fixspec): raw is the text of the source, not the corrected figure.
     r.raw = sp.fixed?.from ?? sp.value;
     if (sp.fixed) r.rules = [...r.rules, "fixspec"];
@@ -570,6 +579,8 @@ export function standardOf(suppliers, opts = {}) {
       markMaker(fields, part, e, byId);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));
       const doc = { id: `${part}:${e.key}`, part, key: e.key, model: e.model, make: e.make || null, suppliers: [...e.suppliers].sort(), fields };
+      const unread = bag.unread();
+      if (unread) doc.unread = unread;
       doc.hash = hashOf(doc);
       docs.push(doc);
     }

@@ -150,15 +150,43 @@
   const dispLabel = (n, num = String) => `${num(n)} L`;
   const dispText = (c, num) => (c ? c.top.map((n) => dispLabel(n, num)).join(" / ") : "");
 
+  // Số nguồn ghi dung tích mà màn CHƯA TÍNH (việc A, Khoa 30/11/2026): NCC có mục thiếu đơn vị (`missing: unit`) hoặc bị bỏ hẳn
+  // vì số không đọc chắc được (`unread.displacement` của doc, "22,921 L") VÀ không đứng sau giá trị lít nào đang hiện. Giá trị
+  // một nguồn internet thiếu đơn vị tính một nguồn. Một NCC vừa thiếu đơn vị vừa không đọc được số chỉ đếm một lần (ở "đơn vị").
+  // Mục thiếu `ids` (bản chuẩn cũ) → không biết NCC nào đã tính → null (không nói số đoán). → null | { unit, number }.
+  const dispLeftOf = (fields, unread) => {
+    const c = dispOf(fields);
+    if (!c) return null;
+    const counted = new Set();
+    for (const v of c.values) { if (v.oneSource) continue; if (!v.ids) return null; for (const id of v.ids) counted.add(id); }
+    const unit = new Set();
+    let oneSource = 0;
+    for (const it of Array.isArray(fields.displacement) ? fields.displacement : []) {
+      if (!it || !(it.missing || []).includes("unit")) continue;
+      if (isOne(it)) { oneSource++; continue; }
+      if (!Array.isArray(it.ids)) return null;
+      for (const id of it.ids) if (typeof id === "string" && !counted.has(id)) unit.add(id);
+    }
+    const number = new Set((Array.isArray(unread?.displacement) ? unread.displacement : []).filter((id) => typeof id === "string" && !counted.has(id) && !unit.has(id)));
+    const out = { unit: unit.size + oneSource, number: number.size };
+    return out.unit || out.number ? out : null;
+  };
+  // Dòng ghi dưới nhóm; mỗi loại nói đúng lý do ("22,921 L" có đơn vị, chỉ số không đọc chắc được). Không có gì → "".
+  const dispLeftText = (left) => {
+    if (!left) return "";
+    const parts = [left.unit ? `${left.unit} nguồn ghi số không rõ đơn vị` : "", left.number ? `${left.number} nguồn ghi số chưa đọc chắc được` : ""].filter(Boolean);
+    return parts.length ? `Còn ${parts.join(", ")}, chưa tính.` : "";
+  };
+
   // Nhóm gộp làm tròn: nhãn của mỗi giá trị và của các cách nguồn ghi.
   const labelled = (c, label, text, num) => c && { ...c, values: c.values.map((v) => ({ ...v, label: label(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: label(m.n, num), suppliers: m.suppliers })) } : {}) })), text: text(c, num) };
 
   // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
-  // text, layouts? }.
-  function groupOf(name, fields, num = String) {
+  // text, layouts?, note? }. `unread` = khoá `unread` của dòng bản chuẩn (chỉ nhóm dung tích dùng).
+  function groupOf(name, fields, num = String, unread = null) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
-    if (name === "disp") return labelled(dispOf(fields), dispLabel, dispText, num);
+    if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
 
@@ -199,7 +227,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

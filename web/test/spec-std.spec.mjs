@@ -9,7 +9,9 @@ const STD = { engine: [
     // Tỉ số nén 17,3 / 17,34 chỉ khác độ làm tròn: một giá trị (buoc-5-q2), NCC c ghi cả hai cách → 3 NCC, không 4.
     cyl_layout: [{ value: "inline", suppliers: 3 }], compression: [{ value: 17.3, suppliers: 3, ids: ["a", "b", "c"] }, { value: 17.34, suppliers: 1, ids: ["c"] }, { value: 16.5, suppliers: 1, ids: ["d"] }],
     // Dung tích: 3,9 / 3,92 gộp; số thiếu đơn vị và số còn "cc" không hiện.
-    displacement: [{ value: 3.9, unit: "L", suppliers: 2, ids: ["a", "b"] }, { value: 3.92, unit: "L", suppliers: 1, ids: ["b"] }, { value: 39, suppliers: 5, missing: ["unit"], ids: ["e"] }, { value: 3920, unit: "cc", suppliers: 4, ids: ["f"] }] } },
+    displacement: [{ value: 3.9, unit: "L", suppliers: 2, ids: ["a", "b"] }, { value: 3.92, unit: "L", suppliers: 1, ids: ["b"] }, { value: 39, suppliers: 5, missing: ["unit"], ids: ["e"] }, { value: 3920, unit: "cc", suppliers: 4, ids: ["f"] }] },
+    // NCC g và a bị bỏ hẳn vì số không đọc chắc được; a đã tính ở số lít nên chỉ g (và e thiếu đơn vị) là "chưa tính".
+    unread: { displacement: ["a", "g"] } },
   // Chỉ có số thiếu đơn vị: không có số chuẩn, model giữ đường cũ.
   { id: "engine:1104C44TAG2", key: "1104C44TAG2", hash: "h2", model: "1104C-44TAG2", make: "Perkins", fields: { cylinders: [{ value: 4, suppliers: 1 }], displacement: [{ value: 44, suppliers: 1, missing: ["unit"] }] } },
 ] };
@@ -53,8 +55,9 @@ test.describe("có bản chuẩn", () => {
     // Dung tích: một giá trị sau gộp; số thiếu đơn vị / cc không hiện như số chuẩn.
     const dl = page.locator("#catBody dt", { hasText: "Dung tích xi lanh" }).locator("xpath=following-sibling::dd[1]");
     await expect(page.locator("#catBody dt", { hasText: "Dung tích xi lanh" })).toContainText("bản chuẩn");
-    await expect(dl.locator("div")).toHaveCount(1);
+    await expect(dl.locator("div")).toHaveCount(2);
     await expect(dl.locator("div").nth(0)).toHaveText("3,92 L (2 nhà cung cấp; nguồn ghi 3,9 L (2), 3,92 L (1), chỉ khác độ làm tròn)");
+    await expect(dl.locator("div").nth(1)).toHaveText("Còn 1 nguồn ghi số không rõ đơn vị, 1 nguồn ghi số chưa đọc chắc được, chưa tính.");
   });
 });
 
