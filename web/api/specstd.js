@@ -1,10 +1,11 @@
 // Bản chuẩn thông số cho trang (bảng RIÊNG spec_std, suppliers/spec-standard.mjs; bước 5 chuẩn hoá datasheet, Khoa chốt
 // 24/11/2026: không realtime, đọc qua API riêng). Đọc bằng token của thành viên đang đăng nhập: chính sách RLS spec_std_read
 // (web/supabase/schema.sql) quyết ai được đọc, hàm không dùng khoá dịch vụ.
-// GET ?part=engine&fields=cylinders,cyl_layout[&has=cylinders][&from=N][&full=1]
+// GET ?part=engine&fields=cylinders,cyl_layout[&has=cylinders][&sup=1][&from=N][&full=1]
 //   → tối đa 1000 dòng [{ id, key, hash, model, make, fields: { <trường>: [...] } }], thứ tự theo id.
 // Mỗi mục của trường chỉ giữ value / unit / cond / missing / suppliers / origin: `raw` (chữ nguồn) và `src` (vị trí dòng nguồn)
-// trang không dùng (SHOW_SRC = false), chỉ trả khi `full=1`. Bỏ ở đây chỉ bớt phần Vercel → trình duyệt; Supabase → Vercel
+// trang không dùng (SHOW_SRC = false), chỉ trả khi `full=1`. `ids` (id các NCC ghi giá trị, Q2 bước 5) chỉ trả khi `sup=1`
+// (nhóm gộp giá trị cần hợp NCC: tỉ số nén); `maker` (cờ tờ của hãng) trang chưa dùng: chỉ `full=1`. Bỏ ở đây chỉ bớt phần Vercel → trình duyệt; Supabase → Vercel
 // vẫn tải cả mục (PostgREST không cắt khoá con của phần tử mảng JSON), muốn bớt nữa phải có view riêng.
 // Không có lọc theo id: khoá model có "★", "/", "°", dấu phẩy (engine:1104A44TG1★, engine:19,000MAX) mà `in.(…)` của PostgREST
 // tách theo dấu phẩy; trang chưa cần đọc từng model.
@@ -31,12 +32,14 @@ export function queryOf(q) {
   const select = ["id", "hash", "model:data->model", "make:data->make", ...fields.map((f) => `f_${f}:data->fields->${f}`)].join(",");
   let qs = `select=${select}&part=eq.${part}&hash=neq.gone&order=id`;
   if (has) qs += `&data->fields->${has}=not.is.null`;
-  return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1" };
+  return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1", sup: q.sup === "1" };
 }
-const slim = (it) => (it && typeof it === "object" && !Array.isArray(it) ? Object.fromEntries(KEEP.filter((k) => it[k] !== undefined).map((k) => [k, it[k]])) : it);
-export function rowOf(x, fields, full = false) {
+const slim = (it, keep = KEEP) => (it && typeof it === "object" && !Array.isArray(it) ? Object.fromEntries(keep.filter((k) => it[k] !== undefined).map((k) => [k, it[k]])) : it);
+const KEEP_SUP = [...KEEP, "ids"];
+export function rowOf(x, fields, full = false, sup = false) {
   const out = { id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), hash: x.hash, model: x.model ?? null, make: x.make ?? null, fields: {} };
-  for (const f of fields) if (Array.isArray(x[`f_${f}`])) out.fields[f] = full ? x[`f_${f}`] : x[`f_${f}`].map(slim);
+  const keep = sup ? KEEP_SUP : KEEP;
+  for (const f of fields) if (Array.isArray(x[`f_${f}`])) out.fields[f] = full ? x[`f_${f}`] : x[`f_${f}`].map((it) => slim(it, keep));
   return out;
 }
 
@@ -53,5 +56,5 @@ export default async function handler(req, res) {
   const rows = await r.json().catch(() => null);
   if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
   res.setHeader("Cache-Control", "no-store");
-  return res.json(rows.map((x) => rowOf(x, q.fields, q.full)));
+  return res.json(rows.map((x) => rowOf(x, q.fields, q.full, q.sup)));
 }

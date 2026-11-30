@@ -1,53 +1,152 @@
 // Đọc bản chuẩn thông số (bảng spec_std, sinh bởi suppliers/spec-standard.mjs; bước 5 của chuẩn hoá datasheet, Khoa chốt
 // 24/11/2026). Hàm thuần, không gọi mạng: trang web (window.GenbidSpecStd) và Node (suppliers/spec-std-compare.mjs, test)
 // dùng chung, nên số so khớp cũ ↔ mới là đúng số trang hiện.
-// Chuyển TỪNG NHÓM số; nhóm đã chuyển ở GROUPS. Đường đọc cũ (catalog.js e.specs) vẫn giữ: trang dùng khi bản chuẩn chưa
+// Chuyển TỪNG NHÓM số; nhóm đã chuyển ở GROUPS. Đường cũ (catalog.js e.specs) vẫn giữ: trang dùng khi bản chuẩn chưa
 // tải được, hoặc khi người dùng tắt (localStorage "genbid:specstd" = "0").
+// Luật "chỉ khác độ làm tròn" (roundCompat / roundGroups / exactOf) ở ĐÂY là bản DUY NHẤT: suppliers/config-bot.mjs (luật số
+// đông dung tích, tỉ số nén sameCompr) import tệp này, nên Gợi ý cấu hình và màn Thông số gộp số giống nhau.
 (function (root) {
   "use strict";
 
-  // Trường bản chuẩn của mỗi nhóm đã chuyển, theo phần (engine / alternator / controller), và khoá SPECS của catalog.js mà
-  // nhóm thay trên màn "Thông số". `has`: trường mà doc phải có thì mới tải (lọc phía máy chủ, bớt egress).
+  // Mỗi nhóm đã chuyển: phần (engine / alternator / controller), trường bản chuẩn cần tải, `has` = trường doc phải có thì mới
+  // tải (lọc phía máy chủ, bớt egress; mỗi nhóm một lượt tải), `catKey` = khoá SPECS của catalog.js mà nhóm thay trên màn
+  // "Thông số", `ids` = cần danh sách id NCC của từng giá trị (api/specstd.js `sup=1`; tham số `ids=` bị API trả 400; chỉ nhóm gộp giá trị cần, bớt egress).
   const GROUPS = {
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
+    compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
+  const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
   const isOne = (it) => it && it.origin === "one-source";
 
-  // Số xi lanh của một doc động cơ (fields của bản chuẩn) → null | { values: [{ n, suppliers, oneSource, missing }],
-  // layouts: [{ value, vi, suppliers }] }. Giữ thứ tự của bản chuẩn (nhiều nhà cung cấp trước; giá trị một nguồn đứng cuối,
-  // suppliers 0). Chỉ nhận giá trị là số nguyên 1–40: bản chuẩn đã bỏ ô không đọc ra số, đây chỉ là chặn dữ liệu hỏng.
-  function cylOf(fields) {
-    const list = Array.isArray(fields && fields.cylinders) ? fields.cylinders : [];
-    // Một số có thể là nhiều mục của bản chuẩn (khác điều kiện / ghi chú thiếu: QSK50-G17 có hai mục 16): gộp theo số, số NCC
-    // lấy mục lớn nhất (tập NCC của hai mục có thể chồng nhau, cộng là đếm trùng), ghi chú thiếu gộp lại.
-    const values = [];
-    for (const it of list) {
-      if (!(Number.isInteger(it && it.value) && it.value >= 1 && it.value <= 40)) continue;
-      const v = { n: it.value, suppliers: Number(it.suppliers) || 0, oneSource: isOne(it), missing: Array.isArray(it.missing) ? it.missing.slice() : [] };
-      const same = values.find((x) => x.n === v.n && x.oneSource === v.oneSource);
-      if (!same) { values.push(v); continue; }
-      same.suppliers = Math.max(same.suppliers, v.suppliers);
-      for (const m of v.missing) if (!same.missing.includes(m)) same.missing.push(m);
+  // ---------- Chỉ khác độ làm tròn (Khoa 19/11/2026 cho dung tích, 20/11/2026 cho tỉ số nén) ----------
+  // Số chữ số thập phân như số được viết (JS in số ngắn nhất: 18.20 đã là 18.2).
+  const decsOf = (x) => { const s = String(x), i = s.indexOf("."); return i < 0 || /e/i.test(s) ? 0 : s.length - i - 1; };
+  // Tương thích: làm tròn số nhiều chữ số thập phân hơn về số chữ số của số kia ra đúng số kia, VÀ lệch ≤ 1 % (4.3 ↔ 4, 5.9 ↔ 6
+  // không gộp). Không nhận cắt cụt (37.88 ↛ 37.8). KHÔNG bắc cầu: gộp nhóm dùng roundGroups.
+  const roundCompat = (x, y) => {
+    if (x === y) return true;
+    const [p, c] = decsOf(x) >= decsOf(y) ? [x, y] : [y, x], d = decsOf(c);
+    if (decsOf(p) === d) return false;
+    const k = 10 ** d;
+    return Math.abs(Math.round(p * k + 1e-9) / k - c) < 1e-9 && Math.abs(p - c) <= Math.abs(c) * 0.01;
+  };
+  // Nhóm tương thích làm tròn (bắc cầu bằng union-find: 10.3 / 10.338 / 10.34): → { vals (tăng dần), root, find (đại diện =
+  // số nhỏ nhất của nhóm) }.
+  function roundGroups(xs) {
+    const vals = [...new Set(xs.filter((x) => typeof x === "number" && Number.isFinite(x)))].sort((a, b) => a - b);
+    const root = new Map(vals.map((v) => [v, v])), find = (v) => (root.get(v) === v ? v : find(root.get(v)));
+    for (let i = 0; i < vals.length; i++) for (let j = i + 1; j < vals.length; j++) if (roundCompat(vals[i], vals[j])) { const a = find(vals[i]), b = find(vals[j]); if (a !== b) root.set(Math.max(a, b), Math.min(a, b)); }
+    return { vals, root, find };
+  }
+  // Số đại diện của một nhóm (config-bot dispExact): số CHÍNH XÁC NHẤT (nhiều chữ số thập phân nhất); cùng độ chính xác thì số
+  // nhiều phiếu hơn (`count(n)`); bằng phiếu thì số nhỏ hơn (`kind` "min") / lớn hơn ("max").
+  function exactOf(group, count, kind = "min") {
+    const d = Math.max(...group.map(decsOf)), p = group.filter((x) => decsOf(x) === d);
+    return p.sort((a, b) => (count(b) || 0) - (count(a) || 0) || (kind === "max" ? b - a : a - b))[0];
+  }
+
+  // Số NCC của một mục: số id (`ids`, Q2 bước 5) nếu có, không thì `suppliers` (bản chuẩn cũ). Không có cả hai thì 0 và
+  // `unknown` (KHÔNG coi là giá trị một nguồn internet: chỉ `origin` quyết điều đó).
+  const supOf = (it) => {
+    const ids = Array.isArray(it.ids) ? it.ids.filter((x) => typeof x === "string") : null;
+    if (ids) return { suppliers: new Set(ids).size, ids: [...new Set(ids)].sort(), unknown: false };
+    const n = Number(it.suppliers);
+    return Number.isFinite(n) && it.suppliers != null ? { suppliers: n, ids: null, unknown: false } : { suppliers: 0, ids: null, unknown: !isOne(it) };
+  };
+  // Gộp số NCC của nhiều mục: HỢP id khi mọi mục có id (một NCC ghi hai cách chỉ đếm một lần); thiếu id ở một mục thì lấy số
+  // lớn nhất (cộng là đếm trùng, hợp thì không biết được).
+  function joinSup(list) {
+    if (list.every((x) => x.ids)) { const ids = [...new Set(list.flatMap((x) => x.ids))].sort(); return { suppliers: ids.length, ids }; }
+    return { suppliers: Math.max(0, ...list.map((x) => x.suppliers)), ids: null };
+  }
+  const order = (a, b) => a.oneSource - b.oneSource || b.suppliers - a.suppliers || a.n - b.n;
+  function topOf(values) {
+    values.sort(order);
+    // `oneOnly`: mọi giá trị là giá trị một nguồn (origin "one-source"): "bằng phiếu" không có nghĩa.
+    const sup = values.filter((v) => !v.oneSource), best = Math.max(0, ...sup.map((v) => v.suppliers));
+    const pool = sup.length ? sup : values;
+    return { values, top: pool.filter((v) => (sup.length ? v.suppliers === best : true)).map((v) => v.n), oneOnly: !sup.length };
+  }
+
+  // Các số của một trường bản chuẩn → null | { values: [{ n, suppliers, ids, oneSource, missing, unknown }], top: [n], oneOnly }.
+  // `ok(n)` chặn dữ liệu hỏng (bản chuẩn đã bỏ ô không đọc ra số). Một số có thể là nhiều mục của bản chuẩn (khác điều kiện /
+  // ghi chú thiếu: QSK50-G17 có hai mục 16 xi lanh): gộp theo số, số NCC = hợp id (joinSup), ghi chú thiếu gộp lại. Thứ tự:
+  // NCC nhiều trước, bằng nhau thì số nhỏ trước, giá trị một nguồn đứng cuối. `top`: mọi số có nhiều NCC nhất. Bằng phiếu thì
+  // giữ CẢ (Khoa 30/11/2026 câu 3 = a: 18V2000G26F có 12 và 18 mỗi số một NCC, chọn một là đoán). Chỉ có giá trị một nguồn
+  // thì số đó.
+  function numsOf(list, ok) {
+    const parts = [];
+    for (const it of Array.isArray(list) ? list : []) {
+      if (!(it && typeof it.value === "number" && Number.isFinite(it.value) && ok(it.value))) continue;
+      parts.push({ n: it.value, oneSource: isOne(it), missing: Array.isArray(it.missing) ? it.missing.slice() : [], ...supOf(it) });
     }
-    if (!values.length) return null;
-    values.sort((a, b) => a.oneSource - b.oneSource || b.suppliers - a.suppliers || a.n - b.n);
+    if (!parts.length) return null;
+    const values = [];
+    for (const p of parts) {
+      const same = values.find((x) => x.n === p.n && x.oneSource === p.oneSource);
+      if (!same) { values.push({ ...p, _p: [p] }); continue; }
+      same._p.push(p);
+      Object.assign(same, joinSup(same._p));
+      same.unknown = same._p.every((x) => x.unknown);
+      for (const m of p.missing) if (!same.missing.includes(m)) same.missing.push(m);
+    }
+    for (const v of values) delete v._p;
+    return topOf(values);
+  }
+  // Gộp các số chỉ khác độ làm tròn (roundGroups, đúng luật Gợi ý cấu hình) thành MỘT giá trị: n = số đại diện (exactOf, số
+  // NCC của từng số), `members` = các số nguồn ghi [{ n, suppliers }], số NCC = hợp id. Giá trị một nguồn không gộp với số
+  // NCC (spec-standard cũng không gộp chúng). Nhóm một số thì như cũ (không có `members`).
+  function roundJoin(c) {
+    if (!c) return c;
+    const sup = c.values.filter((v) => !v.oneSource), { find } = roundGroups(sup.map((v) => v.n)), groups = new Map();
+    for (const v of sup) { const k = find(v.n); groups.set(k, [...(groups.get(k) || []), v]); }
+    const values = [];
+    for (const list of groups.values()) {
+      if (list.length === 1) { values.push(list[0]); continue; }
+      const by = new Map(list.map((v) => [v.n, v.suppliers]));
+      const missing = [...new Set(list.flatMap((v) => v.missing))];
+      values.push({ n: exactOf(list.map((v) => v.n), (n) => by.get(n)), oneSource: false, missing, unknown: list.every((v) => v.unknown), ...joinSup(list),
+        members: list.map((v) => ({ n: v.n, suppliers: v.suppliers })).sort((a, b) => a.n - b.n) });
+    }
+    return topOf([...values, ...c.values.filter((v) => v.oneSource)]);
+  }
+
+  // Số xi lanh (số nguyên 1–40) + bố trí: { values, top, layouts: [{ value, vi, suppliers, oneSource }] }.
+  function cylOf(fields) {
+    const c = numsOf(fields && fields.cylinders, (n) => Number.isInteger(n) && n >= 1 && n <= 40);
+    if (!c) return null;
     const lay = Array.isArray(fields.cyl_layout) ? fields.cyl_layout : [];
-    const layouts = lay.filter((it) => it && LAYOUT_VI[it.value]).map((it) => ({ value: it.value, vi: LAYOUT_VI[it.value], suppliers: Number(it.suppliers) || 0, oneSource: isOne(it) }));
-    // Số đứng đầu: mọi số có nhiều nhà cung cấp nhất. Bằng phiếu thì giữ CẢ (bản chuẩn xếp bằng phiếu theo giá trị, không
-    // phải theo độ tin: 18V2000G26F có 12 và 18 mỗi số một NCC, chọn một là đoán). Không có số NCC nào (chỉ một nguồn) thì
-    // số đầu là số một nguồn.
-    // `oneOnly`: mọi giá trị là giá trị một nguồn (không NCC nào ghi): "bằng phiếu" không có nghĩa.
-    const best = Math.max(...values.map((v) => v.suppliers));
-    const top = values.filter((v) => v.suppliers === best).map((v) => v.n);
-    return { values, layouts, top, oneOnly: best === 0 };
+    // Chỉ khoá của chính LAYOUT_VI ("constructor" / "toString" của bản ghi hỏng không thành bố trí).
+    c.layouts = lay.filter((it) => it && hasOwn(LAYOUT_VI, it.value)).map((it) => ({ value: it.value, vi: LAYOUT_VI[it.value], suppliers: supOf(it).suppliers, oneSource: isOne(it) }));
+    return c;
   }
   // Chữ ngắn cho ô danh sách: "6" / "12 / 18" (bằng phiếu). KHÔNG nối bố trí vào số (soát điều phối 30/11/2026): bản chuẩn
   // ghi bố trí ở trường riêng `cyl_layout`, không cho biết bố trí đi cùng SỐ nào ("6 ; 12V ; 12" của QSK38-G4 có 6 và 12 bằng
   // phiếu, chữ V chỉ của 12): nối là ghép hai điều nguồn không ghi cùng nhau. Bố trí hiện thành mục riêng (`layoutText`).
   const cylText = (c) => (c ? c.top.join(" / ") : "");
-  const layoutText = (c) => (c && c.layouts.length ? c.layouts.map((l) => l.vi).join(" / ") : "");
+  const layoutText = (c) => (c && c.layouts && c.layouts.length ? c.layouts.map((l) => l.vi).join(" / ") : "");
+  // Tỉ số nén: bản chuẩn ghi số trước ":1" (17.3 = 17,3 : 1). Dải 4–30 chỉ chặn dữ liệu hỏng (diesel ~12–23, máy khí ~9–12).
+  // Số chỉ khác độ làm tròn gộp làm một (Khoa 30/11/2026 "gộp như em đề xuất"); `{ round: false }` = chưa gộp (để đo).
+  const comprOf = (fields, { round = true } = {}) => {
+    const c = numsOf(fields && fields.compression, (n) => n >= 4 && n <= 30);
+    return round ? roundJoin(c) : c;
+  };
+  // "17,3 : 1" theo cách viết số của trang (dấu phẩy thập phân); `num` = hàm định dạng số của trang, mặc định giữ dấu chấm.
+  const comprLabel = (n, num = String) => `${num(n)} : 1`;
+  const comprText = (c, num) => (c ? c.top.map((n) => comprLabel(n, num)).join(" / ") : "");
 
-  const api = { GROUPS, LAYOUT_VI, cylOf, cylText, layoutText };
+  // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
+  // text, layouts? }.
+  function groupOf(name, fields, num = String) {
+    if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
+    if (name === "compr") {
+      const c = comprOf(fields);
+      return c && { ...c, values: c.values.map((v) => ({ ...v, label: comprLabel(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: comprLabel(m.n, num), suppliers: m.suppliers })) } : {}) })), text: comprText(c, num) };
+    }
+    return null;
+  }
+
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, groupOf };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

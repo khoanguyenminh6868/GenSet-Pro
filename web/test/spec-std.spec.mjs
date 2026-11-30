@@ -1,12 +1,13 @@
 // Màn "Thông số" đọc bản chuẩn cho nhóm đã chuyển (bước 5; web/spec-std.js, api/specstd.js qua window.genbidSpecStd).
-// Nhóm đầu: số xi lanh của động cơ. Đường cũ (chữ nguyên văn của catalog.js) giữ làm dự phòng khi bản chuẩn lỗi / tắt.
+// Nhóm đã chuyển: số xi lanh, tỉ số nén của động cơ. Đường cũ (chữ nguyên văn của catalog.js) giữ làm dự phòng khi bản chuẩn lỗi / tắt.
 import { test, expect } from "./fixtures.mjs";
 
 // Bản chuẩn giả: 4BT3.9G2 (dữ liệu mẫu ghi "4") có 4 và 6 bằng phiếu; 1104C-44TAG2 (dữ liệu mẫu không ghi) có 4.
 const STD = { engine: [
   { id: "engine:4BT39G2", key: "4BT39G2", hash: "h1", model: "4BT3.9G2", make: "Cummins", fields: {
     cylinders: [{ value: 4, suppliers: 2, raw: "4" }, { value: 6, suppliers: 2, raw: "6" }, { value: 4, suppliers: 1, cond: { x: 1 } }, { value: 8, suppliers: 0, origin: "one-source" }],
-    cyl_layout: [{ value: "inline", suppliers: 3 }] } },
+    // Tỉ số nén 17,3 / 17,34 chỉ khác độ làm tròn: một giá trị (buoc-5-q2), NCC c ghi cả hai cách → 3 NCC, không 4.
+    cyl_layout: [{ value: "inline", suppliers: 3 }], compression: [{ value: 17.3, suppliers: 3, ids: ["a", "b", "c"] }, { value: 17.34, suppliers: 1, ids: ["c"] }, { value: 16.5, suppliers: 1, ids: ["d"] }] } },
   { id: "engine:1104C44TAG2", key: "1104C44TAG2", hash: "h2", model: "1104C-44TAG2", make: "Perkins", fields: { cylinders: [{ value: 4, suppliers: 1 }] } },
 ] };
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
@@ -24,7 +25,9 @@ test.describe("có bản chuẩn", () => {
     await expect(cell(page, "4BT39G2")).toContainText("Bố trí xi lanh: thẳng hàng");
     await expect(cell(page, "4BT39G2")).not.toContainText("6 thẳng hàng");
     await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
-    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }]);
+    // Mỗi nhóm một lượt tải, chỉ trường của nhóm, chỉ doc có trường đó.
+    // Chỉ nhóm gộp giá trị (tỉ số nén) xin danh sách NCC (`sup`).
+    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }]);
     await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
     const dd = page.locator("#catBody dt", { hasText: "Số xi lanh" }).locator("xpath=following-sibling::dd[1]");
     await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).toContainText("bản chuẩn");
@@ -35,6 +38,13 @@ test.describe("có bản chuẩn", () => {
     await expect(dd).toContainText("4 và 6 cùng số nhà cung cấp nhiều nhất");
     await expect(dd).toContainText("Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): thẳng hàng (3 nhà cung cấp)");
     await expect(dd).not.toContainText("cột \"");
+    // Tỉ số nén: dấu phẩy thập phân của trang, "… : 1".
+    const cr = page.locator("#catBody dt", { hasText: "Tỉ số nén" }).locator("xpath=following-sibling::dd[1]");
+    await expect(page.locator("#catBody dt", { hasText: "Tỉ số nén" })).toContainText("bản chuẩn");
+    // Gộp làm tròn: số chính xác nhất (như Gợi ý cấu hình dispExact), số NCC = hợp, kèm các cách nguồn ghi; không câu trích.
+    await expect(cr.locator("div").nth(0)).toHaveText("17,34 : 1 (3 nhà cung cấp; nguồn ghi 17,3 : 1 (3), 17,34 : 1 (1), chỉ khác độ làm tròn)");
+    await expect(cr.locator("div").nth(1)).toHaveText("16,5 : 1 (1 nhà cung cấp)");
+    await expect(cr).not.toContainText("Các nguồn ghi khác nhau");
   });
 });
 
@@ -45,7 +55,7 @@ test("không có bản chuẩn (API lỗi): giữ chữ nguyên văn như trư�
   await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
   await expect(cell(page, "4BT39G2")).not.toContainText("thẳng hàng");
   await expect(cell(page, "1104C44TAG2")).not.toContainText("Số xi lanh");
-  expect((await calls(page)).length).toBe(1);
+  expect((await calls(page)).length).toBe(2);
 });
 
 test.describe("tắt bằng localStorage genbid:specstd = 0", () => {

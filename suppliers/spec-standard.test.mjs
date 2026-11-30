@@ -116,3 +116,36 @@ test("đăng vào bảng riêng spec_std: dòng id / part / hash / data, doc ngu
   const p = planOf([], new Map([["engine:C", "9"]]));
   assert.deepEqual(rowOf(p.gone[0]), { id: "engine:C", part: "engine", hash: "gone", data: p.gone[0] });
 });
+
+// Q2 bước 5 (Khoa duyệt 30/11/2026): mỗi giá trị của doc động cơ / đầu phát / BĐK ghi `ids` (NCC ghi giá trị) và `maker`.
+test("ids: mọi giá trị có NCC ghi id NCC thật, sắp xếp, không trùng, đúng bằng số đếm suppliers; doc tổ máy không ghi", async () => {
+  const { isPartMaker } = await import("./spec-standard.mjs");
+  let n = 0, makers = 0;
+  for (const d of docs) {
+    if (d.part === "genset") { for (const m of Object.values(d.models)) for (const items of Object.values(m.fields)) for (const it of items) assert.equal(it.ids, undefined); continue; }
+    for (const [id, items] of Object.entries(d.fields)) for (const it of items) {
+      if (it.origin === "one-source") { assert.equal(it.ids, undefined); assert.equal(it.maker, undefined); continue; }
+      if (!it.suppliers) { assert.equal(it.ids, undefined, `${d.id} ${id}`); assert.equal(it.maker, undefined); continue; }
+      assert.ok(Array.isArray(it.ids), `${d.id} ${id}`);
+      assert.equal(it.ids.length, it.suppliers, `${d.id} ${id}`);
+      assert.deepEqual([...it.ids].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0)), it.ids);
+      assert.equal(new Set(it.ids).size, it.ids.length);
+      for (const s of it.ids) assert.ok(sup.has(s), `${d.id} ${id} ${s}`);
+      const e = { make: d.make };
+      assert.equal(!!it.maker, it.ids.some((s) => isPartMaker(d.part, e, sup.get(s))), `${d.id} ${id}`);
+      if (it.maker) { assert.equal(it.maker, true); makers++; }
+      n++;
+    }
+  }
+  assert.ok(n > 10000 && makers > 100, `${n} giá trị, ${makers} có tờ hãng`);
+});
+test("maker: chỉ NCC role hãng đúng phần VÀ là hãng của chính model", async () => {
+  const { isPartMaker } = await import("./spec-standard.mjs");
+  const ls = { id: "leroy-somer-fuzhou", role: "alternator_maker", names: { en: "Leroy-Somer Fuzhou" } };
+  assert.equal(isPartMaker("alternator", { make: "Leroy-Somer" }, ls), true);
+  assert.equal(isPartMaker("alternator", { make: "Stamford" }, ls), false, "hãng ghi model hãng khác");
+  assert.equal(isPartMaker("engine", { make: "Leroy-Somer" }, ls), false, "sai phần");
+  assert.equal(isPartMaker("alternator", { make: null }, ls), false, "model chưa rõ hãng");
+  assert.equal(isPartMaker("engine", { make: "Cummins" }, { id: "acepow-fuan", role: "genset_oem", names: { en: "Acepow" } }), false);
+  assert.equal(isPartMaker("engine", { make: "Cummins" }, sup.get("dcec")), sup.has("dcec") && sup.get("dcec").role === "engine_maker");
+});
