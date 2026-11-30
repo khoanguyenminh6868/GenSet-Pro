@@ -1,0 +1,256 @@
+bang 10585; NCC co bang 329
+## loai	bang	ncc	dong	dong_may_khong_ra	ma_chua_co	o_so	o_so_khong_vao	bang_co_ma_dc
+doc	6715	259	147727	116	101	463602	88933	4704
+zero	3007	186	36019	4226	2202	91865	91865	207
+thieu-o	658	72	18647	20	14	24446	21739	438
+bdk	86	7	59720	0	0	25979	25979	5
+lap	73	30	2607	3	3	15588	15588	73
+thieu-dong	46	13	1877	1005	726	15397	10884	38
+## zero theo ho 24/11
+T1 nhiều cột, nhãn đầu dòng, không dòng Model	266	47	1682	6	3	4552	4552	0
+V6 tờ dọc không có model (thông số rời)	233	35	2906	0	0	2325	2325	5
+L8 dòng chữ thô (pdftotext, ô cách bằng dấu cách)	224	31	2125	0	0	962	962	0
+V1 tờ dọc một máy, có model, KHÔNG ghi mã động cơ	208	23	2316	5	5	2241	2241	17
+Z0 lặp bảng đã đọc (cùng NCC)	205	14	1536	215	102	4701	4701	10
+Z8 mảnh ngắn (≤ 3 dòng, ≤ 3 ô)	195	19	315	0	0	687	687	0
+L1 model xoay ngang theo cột	179	40	2145	102	66	9970	9970	18
+L5 hai cặp nhãn | giá trị một dòng (dọc kép)	171	12	743	0	0	1076	1076	5
+B1 bảng phụ của tờ đã đọc: model ở bảng khác cùng nguồn	158	22	1642	2	2	4257	4257	6
+L4 nhãn và giá trị chung một ô (dấu chấm dẫn ……)	140	2	5670	0	0	755	755	3
+Z1 đọc ở tệp nguồn bằng ratings.mjs (định mức hãng)	136	6	2550	607	98	16528	16528	0
+Z7 khác (chưa xếp)	129	30	1566	7	4	3499	3499	0
+V5 tờ dọc một máy, model chỉ ở tên trang	122	17	2094	0	0	1548	1548	1
+R2 dòng máy không có dòng tiêu đề (bảng tách trang / phần nối)	100	15	2209	1129	657	12295	12295	27
+(mới)	71	9	698	91	91	2020	2020	13
+M1 thông số động cơ không có mã ở dòng	69	15	720	0	0	1476	1476	1
+Z9 máy cũ / trang bán lại	63	3	209	66	49	707	707	3
+V2 tờ dọc một máy: công suất không đọc được / không ghi mức	44	4	708	0	0	621	621	0
+R3 dòng máy dưới tiêu đề nhiều tầng / lệch số ô	42	13	342	204	191	3511	3511	4
+R1 dòng máy dưới tiêu đề một tầng, không có cột động cơ đọc được	38	14	458	336	153	2954	2954	12
+Z0 lặp bảng đã đọc (mã đã có ở NCC, khác chữ / bản dịch)	36	1	717	680	334	6035	6035	36
+R6 bảng đầu phát rời (mỗi dòng một đầu phát)	35	9	800	565	528	5216	5216	0
+V3 tờ dọc nhiều sản phẩm (hai model trở lên)	34	10	655	0	0	564	564	19
+Z2 đọc qua tờ hãng (modelFacts của config-bot, theo model ở tên tờ)	34	2	346	0	0	322	322	0
+L3 nhãn và giá trị chung một ô ("Nhãn: giá trị")	16	2	148	0	0	0	0	0
+R5 bảng động cơ rời (mỗi dòng một động cơ)	15	7	273	211	52	2407	2407	10
+V4 tờ dọc một máy có dòng Model, bộ đọc dọc không chạy	15	5	243	0	0	187	187	3
+K5 dòng tổng quan dòng máy (không là tổ máy)	14	1	98	0	0	366	366	14
+Z0 lặp bảng đã đọc (NCC khác)	10	2	73	0	0	75	75	0
+Z9 không có số (chữ, danh mục)	3	3	26	0	0	0	0	0
+(doc binh thuong 24/11)	2	1	6	0	0	8	8	0
+## thieu-dong theo ho 24/11
+P1 dòng biến thể (vỏ cách âm / trần) không ghi mã động cơ	21	1	643	367	316	5220	4494	19
+P2 ô động cơ / đầu phát viết lạ, dòng bị bỏ không ghi chú	8	7	252	106	89	1916	1025	7
+P4 bảng đầu phát / động cơ rời đọc một phần	6	3	250	153	76	2561	1743	2
+L1 model xoay ngang theo cột (đọc được 1 cột)	6	1	236	73	10	776	661	6
+(doc binh thuong 24/11)	3	1	273	168	123	2939	1100	3
+P6 catalog PDF ghép nhiều cột máy trên một dòng	1	1	201	132	193	1816	1815	0
+P3 dòng con không ghi model tổ máy (phương án động cơ khác)	1	1	22	6	0	169	46	1
+## thieu-o theo ho 24/11
+C2 bảng nhãn đọc ra model, ô thông số không vào trường chuẩn	364	15	12602	2	2	12144	10741	230
+C3 bảng ngang đọc ra model, cột thông số không đọc	111	32	1275	7	4	7329	6638	85
+(doc binh thuong 24/11)	97	18	1965	11	8	2785	2438	59
+C1 tờ một máy chỉ ra công suất (dòng sản phẩm), phần nhãn | giá trị không đọc	80	16	2736	0	0	1931	1701	62
+K4 tổ máy nhiều động cơ (bỏ có chủ đích)	4	1	25	0	0	151	125	0
+P5 model tổ máy không qua isCode ("3.2-2-1/S100")	1	1	10	0	0	60	58	1
+L5 hai cặp nhãn | giá trị một dòng (dọc kép)	1	1	34	0	0	46	38	1
+## zero theo NCC (top 25)
+lees-power	141	1	5598	5	8	792	792	0
+haut-power	139	1	569	0	0	841	841	3
+aosif	133	1	725	0	0	2270	2270	0
+longkai-power	130	1	1215	55	0	1670	1670	0
+perkins	130	1	339	0	0	517	517	0
+koten-power	92	1	1098	0	0	1520	1520	11
+mwm	86	1	1634	428	79	7256	7256	13
+shanhua	84	1	843	0	0	1285	1285	0
+stamford-avk-china	74	1	1031	0	0	3990	3990	0
+genlitec	72	1	572	0	0	951	951	0
+teksan	68	1	318	0	0	609	609	12
+gfe-power	65	1	480	29	2	3067	3067	6
+younes-bros	58	1	163	33	29	594	594	3
+ronsun-power	54	1	743	0	0	479	479	0
+dianbida	53	1	466	0	0	466	466	0
+camda-generator	50	1	399	74	74	929	929	3
+elitech-power	47	1	308	0	0	222	222	0
+lei-shing-hong	47	1	227	0	0	151	151	0
+sincro-soga	45	1	404	112	98	1968	1968	0
+kente-power	44	1	895	858	341	7150	7150	44
+vpower-hk	44	1	640	0	0	782	782	0
+cummins-china-investment	43	1	43	0	0	19	19	0
+baudouin	40	1	441	0	0	133	133	0
+pramac	39	1	252	0	0	8	8	0
+sevenpower-chengdu	39	1	876	0	0	456	456	0
+## thieu-dong theo NCC (top 25)
+green-power-generators	22	1	844	499	463	7036	6309	19
+mwm	6	1	236	73	10	776	661	6
+cgm-italia	4	1	329	200	132	3488	1404	4
+yingtai-jiangsu	3	1	191	119	53	1902	1233	2
+ettes-power	2	1	74	19	10	660	384	2
+keliang-fuan	2	1	44	23	14	539	404	0
+agg-fuzhou	1	1	47	16	14	188	8	1
+conductorjasa	1	1	12	4	4	24	24	0
+fengmao-weifang	1	1	34	24	6	294	277	1
+huadong-yangzhou	1	1	22	6	0	169	46	1
+jianghao-genset	1	1	9	4	4	81	27	1
+lanzhou-electric	1	1	15	11	9	120	106	0
+voltgent	1	1	20	7	7	120	1	1
+## chuyen loai 24/11 -> nay
+doc>doc	6233	239	139079	113	99	447219	81552	4348
+zero>zero	2934	183	35315	4135	2111	89837	89837	194
+cells>thieu-o	555	61	16613	9	6	21404	19080	377
+cells>doc	220	43	5882	0	0	6949	5071	118
+zero>doc	167	21	1899	0	0	4986	1179	143
+doc>thieu-o	97	18	1965	11	8	2785	2438	59
+bdk>bdk	86	7	59720	0	0	25979	25979	5
+(mới)>doc	81	9	603	0	0	2631	739	81
+(mới)>zero	71	9	698	91	91	2020	2020	13
+doc>lap	58	27	1562	1	1	10704	10704	58
+rows>thieu-dong	43	13	1604	837	638	12458	9784	35
+rows>doc	14	9	264	3	2	1817	392	14
+(mới)>lap	14	4	1035	2	2	4814	4814	14
+zero>thieu-o	5	2	59	0	0	197	163	1
+doc>thieu-dong	3	1	273	168	123	2939	1100	3
+doc>zero	2	1	6	0	0	8	8	0
+zero>lap	1	1	10	0	0	70	70	1
+rows>thieu-o	1	1	10	0	0	60	58	1
+## khong thang cot
+khong-thang|doc	1542	44143
+khong-thang|zero	326	20524
+## ghi chu cua bo doc: ly do	muc	bang	ncc
+dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	753	84	36
+bỏ thông số theo bảng	558	59	1
+ngoại lệ theo dòng	388	175	43
+dòng công suất không ghi mức lặp lại với số khác (danh sách máy khác)	342	40	1
+dòng là cặp nhãn | giá trị	297	205	17
+bảng dọc: không có mã động cơ	252	252	24
+dòng điện / điện áp theo vị trí không khớp công suất	222	12	5
+mã ở cột vỏ máy / tủ điều khiển, không phải động cơ: không dựng bản ghi động cơ	197	5	1
+một ô ghi hai mã	195	61	25
+số vô lý so với công suất	135	34	17
+số bằng đúng công suất của dòng, không là khối lượng / độ ồn	95	9	4
+dòng tổng quan dòng máy: một dải công suất, không là một tổ máy	90	14	1
+bảng cột (cột 1): không có mã động cơ	82	82	17
+bảng cột (cột 2): không có mã động cơ	81	81	17
+đầu phát ghép đôi, không dựng bản ghi	63	12	1
+dòng không đúng bố cục cột của bảng tổ máy: không đọc	53	8	2
+công suất kW ghi dưới mục động cơ, không là công suất tổ máy	53	28	1
+bảng dọc: không có công suất prime / standby ghi rõ ở phần tổ máy	45	45	2
+mã đầu phát trùng model tổ máy	37	37	1
+cặp a/b dưới nhãn không ghi mức / đơn vị	34	34	1
+dòng không ghi động cơ (bảng có mã động cơ trong danh sách): không đọc	28	3	2
+thông số không đúng dạng: để trống	26	6	4
+bảng cột (cột 1): dung tích bồn ghi bằng giờ chạy, không đọc	26	26	1
+bảng cột (cột 2): dung tích bồn ghi bằng giờ chạy, không đọc	26	26	1
+bảng dọc: bảng ghi từ hai model tổ máy trở lên	23	23	10
+số bằng đúng công suất của dòng, không là tiêu hao	17	6	4
+ô mã viết dấu － toàn chiều rộng, đọc như '-'	16	8	4
+bảng cột (cột 3): không có mã động cơ	15	15	9
+bảng dọc: công suất có nhãn mức nhưng không đọc được số / đơn vị	15	12	4
+bảng cột (cột 1): bảng ghi từ hai model tổ máy trở lên	15	15	3
+bảng cột (cột 2): bảng ghi từ hai model tổ máy trở lên	15	15	3
+công suất đầu phát không đọc được	15	1	1
+ô động cơ không đọc được, mã ở cột khác	14	8	3
+bảng cột (cột 4): không có mã động cơ	13	13	9
+bảng cột (cột 1): không có công suất prime / standby ghi rõ ở phần tổ máy	12	12	4
+bảng cột (cột 2): không có công suất prime / standby ghi rõ ở phần tổ máy	12	12	4
+bảng dọc: thông số ghi hai lần khác số	11	11	2
+hai model trùng khoá (keyOf bỏ dấu chấm), số khác nhau: không đọc	10	5	4
+dòng không có model đọc được	10	3	2
+bảng dọc: không có model tổ máy	9	9	2
+bảng cột (cột 5): không có mã động cơ	8	8	5
+bảng cột (cột 3): không có công suất prime / standby ghi rõ ở phần tổ máy	8	8	4
+model ghi hai lần với số khác nhau: không đọc	8	3	2
+tổ máy nhiều động cơ	7	5	3
+dòng bảng tổ máy không có model	6	6	1
+điện áp trùng công suất của dòng	6	1	1
+bảng cột (cột 6): không có mã động cơ	5	5	3
+dòng điện tổ máy không khớp công suất	5	5	2
+bảng cột (cột 4): không có công suất prime / standby ghi rõ ở phần tổ máy	5	5	2
+bảng cột (cột 5): không có công suất prime / standby ghi rõ ở phần tổ máy	4	4	1
+số trong model khác công suất 50 Hz của dòng	4	2	1
+dòng máy lẫn với dòng tiêu đề	4	4	2
+công suất prime không đọc được: để trống	4	3	2
+công suất không khớp tiêu đề (bảng có dòng tiêu đề bổ sung): không đọc	3	2	2
+bảng cột (cột 6): không có công suất prime / standby ghi rõ ở phần tổ máy	3	3	1
+bảng cột (cột 1): thông số ghi hai lần khác số	3	3	1
+bảng cột (cột 2): thông số ghi hai lần khác số	3	3	1
+bảng cột (cột 3): thông số ghi hai lần khác số	3	3	1
+bảng cột (cột 4): thông số ghi hai lần khác số	3	3	1
+bảng cột (cột 3): bảng ghi từ hai model tổ máy trở lên	3	3	1
+prime lớn hơn standby: để trống cả hai	3	3	2
+công suất standby không đọc được: để trống	3	3	1
+bảng máy khí: dòng máy trong tiêu đề không đọc thêm	2	2	1
+trang có hai động cơ: số liệu kích cỡ động cơ không rõ của động cơ nào	2	2	1
+bảng cột (cột 7): không có công suất prime / standby ghi rõ ở phần tổ máy	2	2	1
+bảng cột (cột 8): không có công suất prime / standby ghi rõ ở phần tổ máy	2	2	1
+bảng cột (cột 7): không có mã động cơ	2	2	1
+bảng dọc: một dòng Model ghi hai mã: trang nhiều sản phẩm	2	2	2
+kW / kVA của một mức không khớp một tổ máy: để trống mức	2	1	1
+số có dấu phẩy nghìn / thập phân không rõ	2	2	1
+bảng cột (cột 4): bảng ghi từ hai model tổ máy trở lên	2	2	1
+mã ở cột khác cột tiêu đề (bảng có dòng tiêu đề bổ sung): chỉ đọc ô của tiêu đề	1	1	1
+công suất tối đa ghi dưới dòng động cơ, không là công suất tổ máy	1	1	1
+bảng cột (cột 9): không có công suất prime / standby ghi rõ ở phần tổ máy	1	1	1
+bảng cột (cột 10): không có công suất prime / standby ghi rõ ở phần tổ máy	1	1	1
+bảng dọc: model tổ máy trùng / giống mã động cơ hoặc đầu phát	1	1	1
+bảng dọc: tên trang ghi tần số khác dòng của tờ: để trống tần số	1	1	1
+bảng cột (cột 5): bảng ghi từ hai model tổ máy trở lên	1	1	1
+bảng cột (cột 1): không có model tổ máy	1	1	1
+bảng cột (cột 2): không có model tổ máy	1	1	1
+bảng cột (cột 3): không có model tổ máy	1	1	1
+bảng cột (cột 4): không có model tổ máy	1	1	1
+bảng cột (cột 5): không có model tổ máy	1	1	1
+bảng cột (cột 6): không có model tổ máy	1	1	1
+cột trùng model tổ máy, giá trị khác nhau: không gán	1	1	1
+dòng bảng động cơ không có model	1	1	1
+ô dòng điện không đọc được thành số	1	1	1
+## nhan chua-nhan: 2522 nhan, 45948 o bo (33456 o bang da doc), 187 NCC; nhan >=100 o: 71; >=20: 377
+## nhan cau-truc: 1209 nhan, 55178 o bo (36108 o bang da doc), 218 NCC; nhan >=100 o: 116; >=20: 337
+## nhan nhan-duoc: 2154 nhan, 76217 o bo (45943 o bang da doc), 204 NCC; nhan >=100 o: 162; >=20: 526
+## drop cua spec-standard
+o-do-khong-choi-than	191
+exempt	109
+number	80
+value	55
+he-thong-nhien-lieu	30
+ambiguous	7
+chi-khong-choi-than	3
+piston	1
+## to dau phat: tep 571, ra dinh muc 183, khong ra nhung co >=2 dong kVA/kW >=3 so: 65
+eastern-lion-fuan	11	1,101,102,103,104,105,106,142,154,155,156	China's most trusted supplier 6.8–2500 kVA diesel generator sets & 2–2500 kVA AC alternators
+sincro-soga	10	127,133,134,138,1001,1002,1003,1008,1012,1013	| model | frame size mm | kVA (S1) – H class 230V 50 Hz | kVA (S1) – H class 240V 60 Hz | efficiency 4/4 p.f.1 50 Hz | efficiency 4/4 p.f.1 60 Hz
+kwise-generator	8	2001,2002,2003,2004,2005,2006,2007,2008	   Voltage       Δ          220V    230V       240V             220V    230V        240V           功率因素
+faraday-wuxi	6	101,104,105,107,108,109	| FD2A-4 | 额定容量（KVA） | 42.5 | 42.5 | 42.5 | 52.5 | 52.5 | 55.0
+mecc-alte	5	102,1003,1004,1005,1006	The generators of this series are three-phase, with brushes and they are characterised by a compound-type regulation on the 3 phases; they have a high pickup capacity (motors startup: 1 HP X KVA). The
+shangyan-jiangsu	4	111,112,113,117	| GR355C | Rated capacity (KVA) | 455.0 | 500.0 | 455.0 | 375.0 | 477.5 | 512.5 | 477.5 | 500.0 | 520.0 | 500.0 | 525.0 | 550.0 | 594.0 | 550.0 | 581.0 | 625.0 | 569.0 | 600.0 | 644.0
+firstall-power	3	2001,2002,1007	号的发电机标配的 AVR 不同，但所有 AVR 的稳态                                                                                                             发电机在功率因数 0.8 的额定负载时其瞬时电压降小                          •  所有的发电机是 2
+hutai-fujian	3	101,102,104	Prev ：5-6KW风冷柴油发电机组220/380v双电压移动式备用电源小功率
+shengfeng-fuan	3	102,105,110	| Engine Standby Power (LTP) | kW | 26,4 | 30,8
+evotec-power	2	2004,2006	EVO288 Industrial 175 kVA Generator Alternator - 175/420kVA | EVOTEC POWER - EvoTec Power
+gfe-power	2	1007,1040	| STANDBY: | 1760 | kW(2360 HP)@1500 RPM
+linz-electric	2	101,102	Power kVA 50Hz  3,5  5  5,5  6  6,5  7  8  8.5  9  10  10.5  12  12,5  13  14  15  16  16.5  18  20  25  30  35  42  50  60  63  75  85  100  130  150  160  180  200
+nenjo-generator	2	101,111	| HJI 600 | 额定容量 Rated capacity | 710.0 | 750.0 | 750.0 | 687.5 | 730.0 | 775.0 | 775.0 | 745.0 | 790.0 | 790.0 | 812.5 | 855.0 | 938.0 | 840.0 | 889.0 | 970.0 | 849.0 | 898.0 | 980.0
+keliang-fuan	1	101	YH-164A: Prime 6.5 kW (8.1 kVA) / Standby 7.2 kW (9.0 kVA)
+leroy-somer-fuzhou	1	6004	example: S1/40°C = 100 kW - std by/40°C = 105 kW - std by/27°C = 110 kW
+wintpower	1	1001	| kVA BASE RATING FOR | 22.5 | 22.5 | 22.5 | 17.5 | 27.5 | 28.8 | 28.8 | 30
+xinrongbang-fujian	1	101	| Engine Standby Power (LTP) | kW | 26,4 | 30,8
+## bdk: bang 86, 0 dong gan model: 19
+comap	1014	71	Datasheet: CM2-4G-GPS
+comap	1015	37	Datasheet: CM3-Ethernet
+comap	1016	41	Datasheet: CM-RS232-485
+deep-sea-electronics	1012	167	Datasheet: | DSE890 MKII DSEWebNet® / IoT | Gateway
+deep-sea-electronics	1013	153	Datasheet: | DSE891 MKII DSEWebNet® Gateway | -
+deep-sea-electronics	1014	120	Datasheet: | dse855 | SPECIFICATION
+deep-sea-electronics	1015	72	Datasheet: | DSEWebNet® Remote Monitoring | Software
+deep-sea-electronics	1016	106	Options and configuration-dependent lines: Operator Manual 057-253 ISSUE 8
+deep-sea-electronics	1017	342	Datasheet: Series Data Sheet
+deep-sea-electronics	1018	195	Datasheet: | Series | Data
+deep-sea-electronics	1019	190	Datasheet: Series Data Sheet
+deep-sea-electronics	1021	254	Datasheet: Series Data Sheet
+deep-sea-electronics	1022	108	Datasheet: Series Data Sheet
+deep-sea-electronics	1023	142	Datasheet: | DSENet® Data | Sheet
+deep-sea-electronics	1024	130	Datasheet: | DSENet® Data | Sheet
+deep-sea-electronics	1025	290	Datasheet: Series Data Sheet
+deep-sea-electronics	1028	252	Datasheet: Series Data Sheet
+deep-sea-electronics	1029	245	Datasheet: Series Data Sheet
+deep-sea-electronics	1030	192	Datasheet: Series Data Sheet
