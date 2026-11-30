@@ -1,5 +1,21 @@
 # Bước 5: kiểm kê và kế hoạch (web + Gợi ý cấu hình đọc bản chuẩn `spec_std`)
 
+## Tóm tắt (cập nhật 30/11/2026 14:15Z)
+- Kiểm kê 7 nhóm (mục 2): phần số THEO DÒNG NCC (công suất tổ máy, tiêu hao, tần số / tốc độ của dòng, khối lượng, kích thước,
+  độ ồn, ô xi lanh trên dòng) bản chuẩn KHÔNG thay được; hằng số model (xi lanh, dung tích, tỉ số nén, kWm, tốc độ, định mức
+  đầu phát) thay được, nhưng luật số đông của Gợi ý cần danh sách NCC theo giá trị (Q2).
+- Web, PR NHÁP: #1269 xi lanh (2.901 model, mất / thêm 0, đã sửa theo soát điều phối), #1275 tỉ số nén (1.056 model, khớp 805,
+  gộp 180, bằng phiếu 61, đầu khác 10, mất / thêm 0). Đường cũ giữ; model thiếu giá trị giữ đường cũ tới khi có dấu Q1.
+- Khoa trả lời 30/11 (mục 6): Q1 = Gợi ý đọc `spec_std` trên Supabase, dữ liệu một nguồn không lệch; Q2 = có; Q3 = hiện cả số
+  bằng phiếu; Q4 = giữ như hôm nay.
+- Thiết kế Q1 (mục 7, chưa code): dấu phiên bản `meta:current` trong `spec_std` do bước mới cuối workflow ghi; bot đọc qua
+  `/api/requests` bằng ingest token sẵn có; bot / web kiểm dấu, lệch thì chờ rồi xử theo Q1-A, không trộn.
+- Câu chờ Khoa (mục 7.6), kèm đề xuất:
+  - Q1-A: NCC trên web mà bản chuẩn chưa có, hết hạn chờ: (a) dừng lượt / (b) chạy không có các NCC đó + ghi rõ. Đề xuất (b).
+  - Q1-B: kiểm chặt mã đọc của bot = mã dựng bản chuẩn? Đề xuất có.
+  - Q1-C: hạn chờ T. Đề xuất 20 phút.
+- Bị chặn: Q2 chờ #1252 merge (sửa `spec-standard.mjs`); thử với Supabase thật chờ merge #1269.
+
 Phiên con bước 5, 30/11/2026, gốc `origin/main` 2b8fa933. Plan Khoa chốt 24/11/2026 (không hỏi lại): bản chuẩn ở bảng riêng
 `spec_std`, đọc qua API riêng; chuyển TỪNG NHÓM số (công suất, xi lanh, dung tích, tỉ số nén, tiêu hao, tần số, định mức đầu
 phát); mỗi nhóm đường mới khớp đường cũ mới bỏ đường cũ; đo top 30 do điều phối xếp; chấm chức năng BĐK vẫn theo dòng datasheet;
