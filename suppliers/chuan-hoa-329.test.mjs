@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { enumOf, valueOf, bearingOfExcit, insulOptions, unitCellOf, standardOf, FIELDS } from "./spec-standard.mjs";
+import { enumOf, valueOf, bearingOfExcit, insulOptions, governorOptions, unitCellOf, standardOf, FIELDS } from "./spec-standard.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SN = globalThis.GenbidSpecNorm;
@@ -57,10 +57,22 @@ test("điều tốc: 'Electronic ECM', 'ECM Electronic', 'BYC P7100/Electronic' 
   assert.equal(enumVal("engine", "governor", "ECM Electronic"), "electronic"); // fdk-energy n1015
   assert.equal(enumVal("engine", "governor", "BYC P7100/Electronic"), "electronic"); // aosif n1031
 });
-test("điều tốc: ô hai kiểu và chữ hệ thống nhiên liệu CHƯA đổi (chờ Khoa)", () => {
-  for (const t of ["Electronic/M", "Mechanical/ Electrical", "Mechanical/Electrical", "Electronic / Mechanical", "Electric/Mechanical", "Electronic/mechanical",
-    "Electronically Controlled Common Rail System", "Electric Unit Pump System", "Electronically-control high pressure common", "Electronic unit pump",
-    "Electronically controlled unit pump", "G-Drive Governor"]) assert.equal(enumVal("engine", "governor", t), null, t);
+test("điều tốc ô hai kiểu (Khoa 30/11/2026 C1): ghi CẢ HAI giá trị", () => {
+  const gov = F("engine", "governor");
+  for (const t of ["Mechanical/ Electrical", "Mechanical/Electrical", "Electronic / Mechanical", "Electric/Mechanical", "Electronic/mechanical"]) // depco, longkai, fdk, westinpower
+    assert.deepEqual(governorOptions(gov, t).values.slice().sort(), ["electronic", "mechanical"], t);
+  // legapower n110 cột "Gov": "M" không được nguồn giải nghĩa (cùng cột có "M" trơn, trang không ghi Mechanical) → chỉ điện tử.
+  assert.deepEqual(governorOptions(gov, "Electronic/M"), { values: ["electronic"], skipped: ["M"] });
+  assert.equal(governorOptions(gov, "EMS2 / ECU"), null); // cách viết đã có của ecu: đi đường cũ
+  assert.equal(governorOptions(gov, "BYC P7100/Electronic"), null); // đã là cách viết của electronic
+  assert.equal(governorOptions(gov, "Electronic/Hydraulic"), null); // phần lạ: không đoán
+  assert.equal(enumVal("engine", "governor", "G-Drive Governor"), null);
+});
+test("chữ hệ thống nhiên liệu dưới nhãn điều tốc (Khoa 30/11/2026 C2): để trống, không suy ra điện tử", () => {
+  const gov = F("engine", "governor");
+  for (const t of ["Electronically Controlled Common Rail System", "Electric Unit Pump System", "Electronically-control high pressure common", "Electronic unit pump", "Electronically controlled unit pump"])
+    assert.equal(valueOf(gov, null, { key: "gov", label: "Governor Type", value: t }).drop, "he-thong-nhien-lieu", t);
+  assert.equal(valueOf(gov, null, { key: "gov", label: "Governor", value: "Electronic" }).value, "electronic");
 });
 
 // ---------- Nhóm 4: nạp khí ----------

@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, cutHeadOf, insulOptions, FIELDS, readOneSource, checkOneSourceValues } from "./spec-standard.mjs";
+import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, cutHeadOf, insulOptions, governorOptions, FIELDS, readOneSource, checkOneSourceValues } from "./spec-standard.mjs";
 import { checkCtlFeatureValues } from "./controllers-features.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -62,6 +62,10 @@ const audit = (a) => {
   else if (!a.n && rules.includes("hai-phuong-an") && (a.fid === "insulation" || a.fid === "ip")
     && (insulOptions(fieldDef("alternator", "insulation"), a.sp.value) || []).some((o) => o[a.fid] === a.value)
     && tidyText(a.sp.value).text.replace(/\s+/g, "").toUpperCase().includes(String(a.value).toUpperCase())) bump(c.byRule, "enum");
+  // Ô điều tốc hai kiểu "A / B": giá trị là MỘT phần tách theo "/" khớp trọn một giá trị chuẩn; phần một chữ cái thì bỏ.
+  else if (!a.n && a.fid === "governor" && (rules.includes("hai-kieu") || rules.includes("bo-chu-tat"))
+    && tidyText(a.sp.value).text.split("/").map((x) => x.trim()).some((p) => enumOf(fieldDef(a.part, a.fid), p)?.value === a.value)
+    && (governorOptions(fieldDef(a.part, a.fid), a.sp.value)?.values || []).includes(a.value)) bump(c.byRule, "enum");
   // Ô bị cắt không có ô kế tiếp: phần trước nối từ đầu tiên là đúng một giá trị chuẩn.
   else if (!a.n && rules.includes("o-cut")) {
     const m = /^(.+?)\s*(?:\band\b|&|,|\+|\/)/i.exec(tidyText(a.sp.value).text);

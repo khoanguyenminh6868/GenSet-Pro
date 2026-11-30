@@ -117,6 +117,27 @@ export function insulOptions(f, text) {
   const out = [[m[1], m[2]], [m[3], m[4]]].map(([c, ip]) => ({ insulation: enumMatches(f, c)[0]?.value, ip: ip.replace(/\s+/g, "").toUpperCase() }));
   return out.every((o) => o.insulation) ? out : null;
 }
+// Ô điều tốc ghi hai kiểu ("Electronic / Mechanical", "Mechanical/ Electrical"; Khoa 30/11/2026 C1): mỗi phần tách theo "/" là một
+// giá trị chuẩn → ghi CẢ HAI. Phần là MỘT chữ cái mà nguồn không giải nghĩa ("M" trong "Electronic/M" của legapower n110: cùng
+// cột có "M" trơn, trang không ghi M = Mechanical) không đọc: chỉ ghi phần còn lại. Phần khác không khớp → null (không đoán).
+export function governorOptions(f, text) {
+  const t = NFKC(text);
+  if (!t.includes("/") || enumMatches(f, t).length) return null;
+  const parts = t.split("/").map((x) => x.trim()).filter(Boolean);
+  if (parts.length < 2) return null;
+  const values = [], skipped = [];
+  for (const p of parts) {
+    const m = enumMatches(f, p);
+    if (m.length === 1) { if (!values.includes(m[0].value)) values.push(m[0].value); }
+    else if (/^[A-Za-z]$/.test(p)) skipped.push(p);
+    else return null;
+  }
+  return values.length ? { values, skipped } : null;
+}
+// Chữ hệ thống nhiên liệu dưới nhãn điều tốc ("Electronically Controlled Common Rail System", "Electric Unit Pump System",
+// landtop-fuzhou n121; "Electronically-control high pressure common", westinpower; Khoa 30/11/2026 C2 "làm theo 1"): không là
+// giá trị điều tốc → để trống; KHÔNG chuyển sang fuel_system, KHÔNG suy ra "điện tử".
+export const FUEL_SYSTEM_TEXT = /common\s*-?\s*rail|unit\s*-?\s*pump|high\s*-?\s*pressure\s*common/i;
 // Ô kích từ chỉ ghi ổ đỡ + không chổi than ("Single bearing, Brushless,", fdk-energy "Exciter type"; Khoa 24/11/2026: brushless
 // không phải kích từ): phần còn lại sau khi bỏ chữ brushless đọc bằng bộ đọc ổ đỡ của spec-norm (số ổ). null khi không phải ổ đỡ.
 export function bearingOfExcit(sp) {
@@ -167,6 +188,7 @@ export function valueOf(f, n, sp, next = null) {
   const raw = sp.value;
   // "Single bearing, Brushless,": no excitation system is written (the bearing and brushless fields take the cell).
   if (f.id === "excitation" && bearingOfExcit(sp)) return { drop: "o-do-khong-choi-than" };
+  if (f.id === "governor" && FUEL_SYSTEM_TEXT.test(NFKC(raw))) return { drop: "he-thong-nhien-lieu" };
   if (f.type === "enum") {
     const e = enumOf(f, raw, next);
     if (e) return { value: e.value, unit: null, cond: null, missing: [], rules: e.rule ? [e.rule] : [], ...(e.joined ? { joined: e.joined } : {}) };
@@ -272,6 +294,15 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
       for (const o of opts) for (const [fid, value] of [["insulation", o.insulation], ["ip", o.ip]]) {
         bag.add(fid, { value, unit: null, cond: null, missing: [], raw: sp.value, rawJoined: !u.line && !flatText([...(u.lines?.rows || []), ...(rows || [])].join("\n")).includes(flatText(sp.value)) }, srcOf(u));
         audit?.({ part, ...ctx, u, sp, n, fid, value, rules: ["hai-phuong-an"] });
+      }
+      continue;
+    }
+    // "Electronic / Mechanical": both governor kinds, each its own value; raw is the cell.
+    const gov = f.id === "governor" && !n ? governorOptions(f, sp.value) : null;
+    if (gov) {
+      for (const value of gov.values) {
+        bag.add(f.id, { value, unit: null, cond: null, missing: [], raw: sp.value, rawJoined: !u.line && !flatText([...(u.lines?.rows || []), ...(rows || [])].join("\n")).includes(flatText(sp.value)) }, srcOf(u));
+        audit?.({ part, ...ctx, u, sp, n, fid: f.id, value, rules: [gov.values.length > 1 ? "hai-kieu" : "bo-chu-tat"] });
       }
       continue;
     }
