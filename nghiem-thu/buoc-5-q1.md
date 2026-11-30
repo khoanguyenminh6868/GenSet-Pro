@@ -1,7 +1,7 @@
 # Bước 5 Q1: một nguồn, không lệch (dấu phiên bản chung) — phần mã
 
 ## Tóm tắt (01/12/2026)
-- Kết luận: PR NHÁP #PRNUM (nhánh `buoc-5-q1`, gốc 73f41c24) làm phần 1 của thiết kế mục 7: dấu phiên bản được sinh và
+- Kết luận: PR NHÁP #1282 (commit 49c197d9, nhánh `buoc-5-q1`, gốc 73f41c24) làm phần 1 của thiết kế mục 7: dấu phiên bản được sinh và
   đăng cùng bản chuẩn, đọc được qua API (trang + bot), luật so DUY NHẤT `stampCheck` trong `web/spec-std.js`, trang KHÔNG trộn
   khi khác dấu, phần thuần của bot (kiểm `readers`, chờ 20 phút, danh sách NCC bỏ + câu ghi rõ) có test nhưng CHƯA nối vào lượt.
 - `candidates` / `modelFacts` KHÔNG đổi: `config-bot.mjs` không sửa; tệp nó import có sửa là `web/spec-std.js` (chỉ THÊM hàm).
@@ -9,7 +9,7 @@
   ≥ 5,9 + 6 xi lanh thẳng hàng, 60 Hz chữ V): 960 dòng top + mọi dòng bị loại, 6.465.242 byte, GIỐNG TỪNG BYTE. Không cần đo top 30.
 - Test: `suppliers/spec-stamp.test.mjs` 12 / 12; `web/api/test/specstd` + `requests` 40 / 40; Playwright `spec-std.spec.mjs`
   + `cat-saved.spec.mjs` 22 / 22 (6 ca mới về dấu); `cand-*`, `spec-standard*`, `spec-std-compare`, `regress-config`, `config`:
-  KQTEST; `verify.mjs`: KQVERIFY.
+  217 / 217; `verify.mjs`: 436 bản ghi, 0 lỗi.
 - Egress: dấu ~45 KB (436 NCC × ~100 B); trang đọc thêm ~45 KB / lần mở phần + `meta=head` vài chục byte; workflow mỗi lượt đọc
   id + updated_at của NCC (~30 KB) + dấu cũ, tải `data` CHỈ NCC có updated_at khác dấu cũ (lần đầu ~10 MB, một lần).
   Trang băm 4 tệp `web/*` của chính nó (cùng URL thẻ script, thường lấy từ bộ đệm; Vercel, không Supabase).
