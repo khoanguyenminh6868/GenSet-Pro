@@ -795,10 +795,11 @@
   // section (performance, dimensions...), "keep" for a sub-heading that does not change the part ("Cooling system"),
   // undefined when the line is not a heading.
   function headingOf(text) {
-    const s = String(text || "").trim().replace(/[:：]$/, "");
+    // Spaces between two Han characters are layout ("柴 油 机 技 术", senci n113; qua-tai-senci 30/11/2026).
+    const s = String(text || "").trim().replace(/[:：]$/, "").replace(HAN_SP, "$1");
     if (!s || s.length > 50 || /[:：|]/.test(s) || /\d/.test(s) || !/[a-z一-鿿]{3}/i.test(s)) return undefined;
-    if (/^(diesel\s+|gas\s+)?engine(\s+(specifications?|spec|data|parameters?|technical\s+(data|specifications?|parameters?)|details?|information))?$|^(发动机|柴油机)(参数|技术参数|技术规格)?$/i.test(s)) return "engine";
-    if (/^(alternator|generator)(\s+(specifications?|spec|data|parameters?|technical\s+(data|specifications?|parameters?)|details?|information))?$|^(发电机|电球)(参数|技术参数|技术规格)?$/i.test(s)) return "alternator";
+    if (/^(diesel\s+|gas\s+)?engine(\s+(specifications?|spec|data|parameters?|technical\s+(data|specifications?|parameters?)|details?|information))?$|^(发动机|柴油机)(参数|技术参数|技术规格|技术)?$/i.test(s)) return "engine";
+    if (/^(alternator|generator)(\s+(specifications?|spec|data|parameters?|technical\s+(data|specifications?|parameters?)|details?|information))?$|^(发电机|电球)(参数|技术参数|技术规格|技术)?$/i.test(s)) return "alternator";
     if (/^(general|performance|genset|generator\s+set|dimensions?|weights?|canopy|enclosure|control|controller|standards?|package|scope|fuel\s+consumption|机组|外形|控制)/i.test(s)) return null;
     return "keep";
   }
@@ -936,7 +937,10 @@
       // "| 发动机 | 参" / "| 发动机 | 参 数 DIESEL ENGINE SPECIFICATION" (shanhua n1024 / n1028; L1-B8, 24/11/2026): the heading
       // "发动机参数" split by the PDF into two cells, the second starting with "参" (of 参数, parameters). Read as the heading it is.
       const split = c.length === 2 && /^参/.test(c[1]) && /^(发动机|柴油机|发电机|电球)$/.test(c[0]);
-      const head = c.length === 1 ? headingOf(c[0]) : split ? headingOf(c[0]) : undefined;
+      // "| 柴 油 机 技 术 | | |" (senci n113): a Han first cell with every other cell empty is a one-cell line. Not a Latin one:
+      // slong n107 "| Engine | |" heads the first column of a petrol set's sheet, not its engine's lines (qua-tai-senci 30/11/2026).
+      const hanOnly = c.length > 1 && /^[一-鿿\s]+$/.test(c[0] || "") && c.slice(1).every((x) => !x);
+      const head = c.length === 1 || hanOnly ? headingOf(c[0]) : split ? headingOf(c[0]) : undefined;
       if (head !== undefined) { if (head !== "keep") { part = head; splitHead = split; } continue; }
       // "| Noise(LP1m): 100dB(A)": label and value in one cell.
       if (c.length === 1) { const m = c[0].match(/^([^:：]{2,60})[:：]\s*(.+)$/); if (m) c = [m[1].trim(), m[2].trim()]; }
@@ -946,7 +950,7 @@
       const unitCell = c.slice(1).find((v) => /^(kva|kw)$/i.test(v));
       if (!vals.length) continue;
       const L = label.toLowerCase();
-      const bare = L.replace(/[:：\s]+$/, "");
+      const bare = L.replace(/[:：\s]+$/, "").replace(HAN_SP, "$1"); // "型 号" (senci n113)
       if (M && !MODEL_ROW.test(bare) && c.slice(1).filter((v) => v && !UNIT_CELL.test(v)).length !== M) continue;
       if (part && /^(model|model\s*no\.?|type\s*model|型号)$/.test(bare)) {
         // "| Model | LONGKAI | LK444E": the make, then the model (longkai datasheets).
@@ -975,7 +979,10 @@
       const sk = partKey(specKey(label), twoCol ? "unsure" : part, label);
       // The second label | value pair of a line of exactly four cells, on a one-model sheet (buoc-4-h, điều phối 25/11/2026): "| Cooling
       // Method | Water Cooling | Ambient Temp | ≤40 C" (tecgen). Only the keys of buoc-4-h (SECOND_PAIR): the older keys keep their reading.
-      if (c.length === 4 && !M && !W) {
+      // Also a sheet of two label | value pairs on every line (W === 3: senci n113 "| 额定功率（KW） | 300 | 过载能力 | 过载 10%一小时";
+      // qua-tai-senci 30/11/2026), when the first and third cells are labels, not figures or codes (a three-model table's third cell is a value).
+      const isLabel = (x) => !!x && !/^[\d\s.,/%~～±≤≥<>+*×-]+$/.test(x) && !isCode(x);
+      if (c.length === 4 && !M && (!W || (W === 3 && isLabel(c[0]) && isLabel(c[2])))) {
         const k2 = partKey(specKey(c[2]), twoCol ? "unsure" : part, c[2]), v2 = specVal(c[3]);
         if (SECOND_PAIR.has(k2) && v2 && specFits(k2, v2)) { const col = (cols[0] = cols[0] || {}); col.specs = col.specs || []; if (!col.specs.some((x) => x.key === k2 && (!MULTI.has(k2) || x.value === v2))) col.specs.push({ key: k2, label: c[2], value: v2 }); }
       }
