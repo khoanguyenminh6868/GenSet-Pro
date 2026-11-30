@@ -1,0 +1,78 @@
+// Màn "Thông số" đọc bản chuẩn cho nhóm đã chuyển (bước 5; web/spec-std.js, api/specstd.js qua window.genbidSpecStd).
+// Nhóm đầu: số xi lanh của động cơ. Đường cũ (chữ nguyên văn của catalog.js) giữ làm dự phòng khi bản chuẩn lỗi / tắt.
+import { test, expect } from "./fixtures.mjs";
+
+// Bản chuẩn giả: 4BT3.9G2 (dữ liệu mẫu ghi "4") có 4 và 6 bằng phiếu; 1104C-44TAG2 (dữ liệu mẫu không ghi) có 4.
+const STD = { engine: [
+  { id: "engine:4BT39G2", key: "4BT39G2", hash: "h1", model: "4BT3.9G2", make: "Cummins", fields: {
+    cylinders: [{ value: 4, suppliers: 2, raw: "4" }, { value: 6, suppliers: 2, raw: "6" }, { value: 4, suppliers: 1, cond: { x: 1 } }, { value: 8, suppliers: 0, origin: "one-source" }],
+    cyl_layout: [{ value: "inline", suppliers: 3 }] } },
+  { id: "engine:1104C44TAG2", key: "1104C44TAG2", hash: "h2", model: "1104C-44TAG2", make: "Perkins", fields: { cylinders: [{ value: 4, suppliers: 1 }] } },
+] };
+const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
+const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
+const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
+
+test.describe("có bản chuẩn", () => {
+  test.use({ patch: { specstd: STD } });
+  test("danh sách và chi tiết hiện số xi lanh của bản chuẩn; chỉ tải trường của nhóm đã chuyển", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dong-co");
+    await ready(page);
+    // Bố trí là mục riêng, không nối vào số (bản chuẩn không nói thẳng hàng đi cùng 4 hay 6).
+    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4 / 6 (+1)");
+    await expect(cell(page, "4BT39G2")).toContainText("Bố trí xi lanh: thẳng hàng");
+    await expect(cell(page, "4BT39G2")).not.toContainText("6 thẳng hàng");
+    await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
+    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }]);
+    await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
+    const dd = page.locator("#catBody dt", { hasText: "Số xi lanh" }).locator("xpath=following-sibling::dd[1]");
+    await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).toContainText("bản chuẩn");
+    // Hai mục 4 (khác điều kiện) là một giá trị, lấy số NCC lớn hơn; giá trị một nguồn có nhãn riêng, đứng cuối.
+    await expect(dd.locator("div").nth(0)).toHaveText("4 (2 nhà cung cấp)");
+    await expect(dd.locator("div").nth(1)).toHaveText("6 (2 nhà cung cấp)");
+    await expect(dd.locator("div").nth(2)).toHaveText("8 (một nguồn internet, chưa nhà cung cấp nào ghi)");
+    await expect(dd).toContainText("4 và 6 cùng số nhà cung cấp nhiều nhất");
+    await expect(dd).toContainText("Bố trí xi lanh (trường riêng, bản chuẩn không ghi đi cùng số nào): thẳng hàng (3 nhà cung cấp)");
+    await expect(dd).not.toContainText("cột \"");
+  });
+});
+
+test("không có bản chuẩn (API lỗi): giữ chữ nguyên văn như trước", async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
+  await expect(cell(page, "4BT39G2")).not.toContainText("thẳng hàng");
+  await expect(cell(page, "1104C44TAG2")).not.toContainText("Số xi lanh");
+  expect((await calls(page)).length).toBe(1);
+});
+
+test.describe("tắt bằng localStorage genbid:specstd = 0", () => {
+  test.use({ patch: { specstd: STD } });
+  test("không tải bản chuẩn, hiện đường cũ", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.addInitScript(() => localStorage.setItem("genbid:specstd", "0"));
+    await page.goto("/#dong-co");
+    await ready(page);
+    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
+    await expect(cell(page, "4BT39G2")).not.toContainText("4 / 6");
+    expect(await calls(page)).toEqual([]);
+  });
+});
+
+// Soát điều phối 30/11/2026: bản chuẩn trên Supabase có thể cũ hơn danh mục NCC; model không có giá trị trong bản chuẩn thì
+// GIỮ chữ cũ của model đó (không xoá lặng lẽ) cho tới khi có dấu phiên bản (thiết kế Q1).
+test.describe("bản chuẩn thiếu model", () => {
+  test.use({ patch: { specstd: { engine: [STD.engine[1]] } } });
+  test("model không có trong bản chuẩn giữ đường cũ, model có thì theo bản chuẩn", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dong-co");
+    await ready(page);
+    await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
+    await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
+    await expect(cell(page, "4BT39G2")).not.toContainText("Bố trí xi lanh");
+    // 1104C-44TAG2 thêm nhờ bản chuẩn, các model còn lại giữ chữ cũ: số đếm của ô chọn = số model cũ + 1.
+    await expect(page.locator("#catSpec option", { hasText: "Có số xi lanh" })).toHaveText("Có số xi lanh (7)");
+  });
+});
