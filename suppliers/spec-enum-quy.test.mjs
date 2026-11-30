@@ -16,14 +16,19 @@ test("aspiration: cách viết cùng nghĩa về giá trị chuẩn", () => {
   assert.equal(enumOf(asp, "自然吸气")?.value, "natural");
 });
 test("aspiration: dòng 'cần Khoa xem' để nguyên (không đoán)", () => {
-  for (const t of ["Aftercooled", "Supercharged non-intercooled", "Natural Turbocharged & Aftercooled", "Turbocharged and Air", "water-cooled,4 valves, Turbo charged"]) assert.equal(enumOf(asp, t), null, t);
+  for (const t of ["Aftercooled", "Supercharged non-intercooled", "Natural Turbocharged & Aftercooled"]) assert.equal(enumOf(asp, t), null, t);
+  // chuan-hoa-329 (Khoa 24/11/2026): ô cắt không có ô kế tiếp chỉ nhận phần chắc chắn; cách viết khác của giá trị đã có vào `same`.
+  assert.deepEqual(enumOf(asp, "Turbocharged and Air"), { value: "turbo", rule: "o-cut" });
+  assert.equal(enumOf(asp, "water-cooled,4 valves, Turbo charged")?.value, "turbo");
 });
 test("governor: điện tử / cơ khí / ECU; ghi cả hai hoặc mô tả hệ thống phun để nguyên", () => {
   assert.equal(enumOf(gov, "Electric")?.value, "electronic");
   assert.equal(enumOf(gov, "电子调速E")?.value, "electronic");
   assert.equal(enumOf(gov, "Mechanically")?.value, "mechanical");
   assert.equal(enumOf(gov, "EMS2 / ECU")?.value, "ecu");
-  for (const t of ["Electronic/M", "Mechanical/ Electrical", "Electronically Controlled Common Rail System", "G-Drive Governor", "Electronic ECM"]) assert.equal(enumOf(gov, t), null, t);
+  // Ô hai kiểu không qua enumOf (governorOptions ghi cả hai, chuan-hoa-329 Khoa 30/11/2026); chữ hệ thống phun bị bỏ ở valueOf.
+  for (const t of ["Electronic/M", "Mechanical/ Electrical", "Electronically Controlled Common Rail System", "G-Drive Governor"]) assert.equal(enumOf(gov, t), null, t);
+  assert.equal(enumOf(gov, "Electronic ECM")?.value, "electronic"); // chuan-hoa-329 (c): chứa đúng một giá trị chuẩn
 });
 test("insulation: bỏ tiền tố ô dính, 'H class' / 'Class H', H/H", () => {
   assert.deepEqual(enumOf(ins, "| Insulation class | H"), { value: "H", rule: "tien-to-o" });
@@ -46,9 +51,11 @@ test("ghép ô: chữ cắt ở nối từ + ô kế tiếp của cùng dòng, �
 test("ghép ô: không ghép khi không có ô kế tiếp, khi chữ không cắt ở nối từ, hoặc ghép ra chưa chuẩn", () => {
   assert.equal(nextCellOf("| Aspiration | Turbocharged and", "Turbocharged and"), null, "hết dòng: không lấy dòng khác");
   assert.equal(nextCellOf(null, "x"), null);
-  assert.equal(enumOf(asp, "Turbocharged and", null), null);
+  // Không có ô kế tiếp: không ghép, chỉ nhận phần chắc chắn (luật o-cut, Khoa 24/11/2026) — không ra turbo_aftercooled.
+  assert.deepEqual(enumOf(asp, "Turbocharged and", null), { value: "turbo", rule: "o-cut" });
   assert.equal(enumOf(asp, "Turbocharged", "Aftercooled")?.value, "turbo", "không cắt ở nối từ: giữ nghĩa của chính ô");
-  assert.equal(enumOf(asp, "Turbocharged and", "Governor"), null, "ghép ra chữ chưa chuẩn");
+  // Ghép ra chữ chưa chuẩn: không ghép; ô kế tiếp không có phần còn lại thì chỉ nhận phần chắc chắn (Khoa 24/11/2026).
+  assert.deepEqual(enumOf(asp, "Turbocharged and", "Governor"), { value: "turbo", rule: "o-cut" }, "ghép ra chữ chưa chuẩn");
 });
 test("excitation: tự kích chỉ khi nguồn ghi tự kích; 'Brushless' tách sang trường brushless", () => {
   assert.deepEqual(exc.values, ["shunt", "arep", "pmg", "aux_winding", "self_excited"]);
@@ -65,9 +72,11 @@ test("excitation: tự kích chỉ khi nguồn ghi tự kích; 'Brushless' tách
 test("excitation: chỉ ghi Brushless thì KHÔNG suy ra tự kích; phần không quy được giữ nguyên", () => {
   for (const t of ["Brushless", "Brushless,", "brush less", "无刷"]) { assert.equal(enumOf(exc, t), null, t); assert.deepEqual(valueOf(exc, null, { value: t }), { drop: "chi-khong-choi-than" }, t); }
   assert.equal(enumOf(exc, "Single bearing, Brushless,"), null);
-  const r = valueOf(exc, null, { value: "Single bearing, Brushless," });
+  // chuan-hoa-329: ô chỉ có ổ đỡ + brushless → không có giá trị kích từ (ổ đỡ / không chổi than sang trường riêng).
+  assert.deepEqual(valueOf(exc, null, { value: "Single bearing, Brushless," }), { drop: "o-do-khong-choi-than" });
+  const r = valueOf(exc, null, { value: "Brushless, Permanent-Magnet," });
   assert.deepEqual(r.missing, ["enum"]);
-  assert.equal(r.value, "Single bearing, Brushless,");
+  assert.equal(r.value, "Brushless, Permanent-Magnet,");
   assert.equal(enumOf(exc, "Brushless, Permanent-Magnet,"), null, "chưa có luật pmg: không đoán");
 });
 test("brushless: nhận brushless / brush less / 无刷, không nhận chữ khác", () => {
