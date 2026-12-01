@@ -292,13 +292,20 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   assert.ok(a.indexOf("await stdRunOf(suppliers)") >= 0 && a.indexOf("await stdRunOf(suppliers)") < a.indexOf("Promise.all(sizes.map"), "answer quyết trước khi chạy các cỡ");
   assert.match(a, /await prep\([^;]*\{ stdRun \}\)/);
   assert.equal((a.match(/stdRunOf\(/g) || []).length, 1);
-  // find: một lần cho mọi máy tìm; findPrep và mergeFindIntoConfig (→ checkNewConfigs) cùng stdRun.
+  // find: một lần cho mọi máy tìm (findPrep). Đối chiếu cấu hình mới (mergeFindIntoConfig → checkNewConfigs) KHÔNG nhận quyết định
+  // đó: quyết LẠI một lần trên danh sách đã có NCC vừa thêm (A2, soát #1299).
   const f = body("find");
   assert.equal((f.match(/stdRunOf\(/g) || []).length, 1);
   assert.ok(f.indexOf("stdRunOf(") < f.indexOf("for (const engine of FIND_ENGINES)"));
   assert.match(f, /findPrep\(key, dir, req, suppliers, \{ stdRun \}\)/);
-  assert.match(f, /mergeFindIntoConfig\([^)]*stdRun \}\)/);
-  assert.match(body("mergeFindIntoConfig"), /checkNewConfigs\([^;]*\{ stdRun \}\)/);
+  assert.doesNotMatch(f, /mergeFindIntoConfig\([^)]*stdRun/);
+  assert.doesNotMatch(src, /mergeFindIntoConfig\([^)]*stdRun/, "không đường gọi nào truyền quyết định cũ (cả lệnh merge-find)");
+  const m = body("mergeFindIntoConfig");
+  assert.equal((m.match(/stdRunOf\(/g) || []).length, 1);
+  assert.match(m, /stdRunOf\(all\)/);
+  assert.match(m, /all = withFound\(suppliers, records\)/);
+  assert.ok(m.indexOf("stdRunOf(all)") < m.indexOf("checkNewConfigs("), "quyết trước khi đối chiếu");
+  assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
   // Không còn chỗ gọi catalogMd ngoài prep / checkNewConfigs (đường nào thêm thì phải nhận quyết định chung).
   const calls = [...src.matchAll(/[^.\w]catalogMd\(|catalogOf\(/g)].length;
   assert.equal(calls, 3, "định nghĩa catalogMd + prep + checkNewConfigs (catalogOf)");

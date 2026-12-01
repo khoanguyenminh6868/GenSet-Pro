@@ -10,10 +10,12 @@ import os from "node:os";
 import path from "node:path";
 
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), "std-truoc-bat-"));
-// Máy chủ giả: /api/requests?kind=hang → không bao giờ trả lời; kind=ok → [].
+// Máy chủ giả: /api/requests?kind=hang → không bao giờ trả lời; kind=ok → []; kind=stamps&coll=supplier → WEB_STAMPS (đếm lần gọi).
 const sockets = new Set();
+let WEB_STAMPS = [], stampCalls = 0;
 const server = http.createServer((req, res) => {
   if (req.url.includes("kind=ok")) { res.writeHead(200, { "content-type": "application/json", connection: "close" }); res.end("[]"); return; }
+  if (req.url.includes("kind=stamps&coll=supplier")) { stampCalls++; res.writeHead(200, { "content-type": "application/json", connection: "close" }); res.end(JSON.stringify(WEB_STAMPS)); return; }
   // treo: không trả lời
 });
 server.on("connection", (s) => { sockets.add(s); s.on("close", () => sockets.delete(s)); });
@@ -28,7 +30,8 @@ const C = await import("./config-bot.mjs");
 test.after(() => { for (const s of sockets) s.destroy(); server.close(); fs.rmSync(TMP, { recursive: true, force: true }); });
 
 // ---------- mục 3: hạn của mỗi yêu cầu ----------
-test("api(q, { timeoutMs }): máy chủ không trả lời → lỗi TimeoutError đúng hạn; không truyền hạn = như cũ", async () => {
+// B4 (soát #1299): test hạn có `{ timeout }` riêng: bỏ hạn của api thì test ĐỎ sau 10 s thay vì treo tới hạn job CI.
+test("api(q, { timeoutMs }): máy chủ không trả lời → lỗi TimeoutError đúng hạn; không truyền hạn = như cũ", { timeout: 10000 }, async () => {
   assert.equal(C.STD_TIMEOUT_MS, 30 * 1000);
   const t0 = Date.now();
   await assert.rejects(C.api("kind=hang", { timeoutMs: 300 }), (e) => e.name === "TimeoutError");
@@ -37,7 +40,7 @@ test("api(q, { timeoutMs }): máy chủ không trả lời → lỗi TimeoutErro
   assert.deepEqual(await C.api("kind=ok", { timeoutMs: 2000 }), []);
 });
 
-test("stdOfRun với io thật: dấu không trả lời quá hạn → đường cũ, câu tiếng Việt nêu quá hạn, không lọt chữ kỹ thuật", async () => {
+test("stdOfRun với io thật: dấu không trả lời quá hạn → đường cũ, câu tiếng Việt nêu quá hạn, không lọt chữ kỹ thuật", { timeout: 10000 }, async () => {
   // Mọi yêu cầu (dấu, danh sách NCC) treo; hạn 0,3 s; không thử lại (retryMs 0) để test nhanh.
   const real = { stamp: () => C.api("kind=hang&x=meta", { timeoutMs: 300 }), stamps: () => C.api("kind=hang&x=stamps", { timeoutMs: 300 }), readers: async () => ({ "web/catalog.js": "r" }),
     head: () => C.api("kind=hang", { timeoutMs: 300 }), load: async () => new Map(), now: () => Date.now(), sleep: async () => {} };
@@ -50,6 +53,48 @@ test("stdOfRun với io thật: dấu không trả lời quá hạn → đườn
   const io2 = { ...real, stamp: async () => ST, stamps: async () => [{ id: "a", updated_at: "2026-12-01T00:00:00Z" }], load: () => C.api("kind=hang&x=load", { timeoutMs: 300 }) };
   const l = await C.stdOfRun([{ id: "a" }], { io: io2, retryMs: 0, timeoutMs: 30000 });
   assert.equal(l.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: không tải được bản chuẩn từ web (quá 30 giây không trả lời)");
+});
+
+// ---------- A4 / A2 (soát #1299): NCC của lượt so với dấu theo updated_at của CHÍNH bản ghi lượt đã đọc ----------
+const U1 = "2026-12-01T00:00:00Z", U2 = "2026-12-01T05:00:00Z";
+const R = { "web/catalog.js": "r" };
+const META = { v: 1, state: "done", commit: "c", at: "s", readers: R, suppliers: { a: { u: U1 }, b: { u: U1 } }, ahead: [] };
+const fixedIo = { stamp: async () => META, head: async () => ({ state: "done", at: "s" }), readers: async () => R, load: async () => new Map([["K", null]]),
+  now: () => 0, sleep: async () => {} };
+
+test("A4: Tìm thông số / Tìm NCC đăng NCC SAU khi lượt đọc bản ghi → cổng so updated_at của bản ghi lượt dùng, không lấy bản mới trên web", { timeout: 10000 }, async () => {
+  const a = { id: "a" }, b = { id: "b" };
+  C.rememberStamp(a, "a", U1); C.rememberStamp(b, "b", U1);
+  assert.deepEqual(C.readStampOf(a), { id: "a", updated_at: U1 });
+  assert.equal(C.readStampOf({ id: "a" }), null, "bản ghi khác (chưa đọc qua allDocs): không biết");
+  // Trên web, a vừa được đăng lại (U2) và bản chuẩn được dựng lại với a mới; lượt vẫn dùng bản a cũ (U1).
+  WEB_STAMPS = [{ id: "a", updated_at: U2 }, { id: "b", updated_at: U1 }];
+  const newer = { ...META, suppliers: { a: { u: U2 }, b: { u: U1 } } };
+  stampCalls = 0;
+  const r = await C.stdOfRun([a, b], { io: { ...fixedIo, stamp: async () => newer }, retryMs: 0 });
+  assert.equal(r.std, null, "bản ghi lượt cũ hơn bản chuẩn → đường cũ (trước A4 cổng lấy U2 mới từ web nên 'khớp')");
+  assert.match(r.note, /a: sửa sau lần đăng bản chuẩn/);
+  assert.equal(stampCalls, 0, "mọi bản ghi đã biết updated_at: không đọc danh sách từ web");
+  // Bản chuẩn dựng từ đúng bản ghi lượt dùng → dùng được, dù web đã có a mới hơn.
+  const ok = await C.stdOfRun([a, b], { io: fixedIo, retryMs: 0 });
+  assert.ok(ok.std instanceof Map);
+  assert.equal(stampCalls, 0);
+});
+
+test("A2: Tìm NCC thêm NCC mới → đối chiếu cấu hình mới quyết lại trên danh sách có NCC đó (chưa vào bản chuẩn → đường cũ, K4)", { timeout: 10000 }, async () => {
+  const a = { id: "a" }, b = { id: "b" };
+  C.rememberStamp(a, "a", U1); C.rememberStamp(b, "b", U1);
+  const n = { id: "n" }, bNew = { id: "b", v: 2 }; // n: NCC mới (agent thêm, vừa đăng web); bNew: bản mới của b do Tìm NCC đăng lại
+  assert.deepEqual(C.withFound([a, b], [n]).map((s) => s.id), ["a", "b", "n"]);
+  assert.deepEqual(C.withFound([a, b], [bNew]), [a, bNew], "bản Tìm NCC thay bản cũ cùng id");
+  const before = await C.stdOfRun([a, b], { io: fixedIo, retryMs: 0 });
+  assert.ok(before.std instanceof Map, "quyết định của findPrep (trước khi thêm NCC): dùng được");
+  WEB_STAMPS = [{ id: "a", updated_at: U1 }, { id: "b", updated_at: U1 }, { id: "n", updated_at: U2 }];
+  stampCalls = 0;
+  const after = await C.stdOfRun(C.withFound([a, b], [n]), { io: fixedIo, retryMs: 0 });
+  assert.equal(after.std, null);
+  assert.match(after.note, /1 nhà cung cấp chưa vào bản chuẩn \(n: mới trên web, chưa có trong bản chuẩn\)/);
+  assert.equal(stampCalls, 1, "chỉ NCC chưa biết (vừa thêm) mới đọc updated_at từ web");
 });
 
 // ---------- mục 4: số đông, biên "gấp 3 lần" ----------
