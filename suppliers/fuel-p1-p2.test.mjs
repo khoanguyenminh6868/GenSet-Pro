@@ -20,6 +20,8 @@ test("P1: depco n166 \"| Model | 4B3.9-G1 | Fuel | Diesel\" → mọi bản ghi 
 });
 
 test("P1: nhãn viết khác — kubota \"| Fuel | - | Diesel fuel No.2\", hengke \"燃油规格、等级:中国0#(轻柴油)\" một ô, liangdi 燃油规格、等级, yunnei 燃料 | 柴油", () => {
+  // Ngưỡng ≥ 20 / ≥ 10 GIỮ lỏng có chủ ý: số bản ghi của một NCC đổi khi bot cào lại / thêm bảng (PR dữ liệu hằng ngày, tự merge);
+  // điều chặt là MỌI bản ghi diesel của NCC đó đều mức A với đúng chữ nhãn. Số đúng lúc soát 01/12/2026: kubota 27, hengke 12.
   const kub = C.fromSupplier(real("kubota-japan")).filter((x) => x.fuel === "diesel");
   assert.ok(kub.length >= 20 && kub.every((x) => x.fuelFrom === "A" && /Diesel fuel No\.2/.test(x.fuelWhy)));
   const hk = C.fromSupplier(real("hengke-jiangsu")).filter((x) => x.fuel === "diesel");
@@ -59,6 +61,83 @@ test("HFO / dual fuel → trống; \"Diesel/HVO\" → diesel", () => {
   assert.deepEqual(C.fuelOf(t("Technical data - D8", ["| Fuel type | Diesel/HVO | Diesel/HVO"]), ""), { fuel: "diesel", from: "A", why: 'nhãn nhiên liệu của bảng ghi "Fuel type | Diesel/HVO"' });
   // bản ghi thật của gdf-guangzhou (HFO) và wartsila không có diesel
   for (const id of ["gdf-guangzhou", "wartsila"]) assert.ok(C.fromSupplier(real(id)).every((x) => x.fuel !== "diesel"), id);
+});
+
+// Soát PR #1294 (01/12/2026): lỗ hổng tiềm ẩn của luật mức A (0 ca thật lúc soát). Nghi thì để trống.
+test("soát #1294: MỌI ô giá trị của dòng nhãn và MỌI dòng nhãn nhiên liệu của bảng đều được xét", () => {
+  assert.equal(C.fuelOf(t("", ["| Fuel | Diesel | Gas"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["| Fuel | Diesel", "| Fuel | Gas"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["| Fuel | Gas", "| Fuel | Diesel"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["| Fuel type | Diesel", "| Fuel grade | LPG"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["| Fuel | Diesel | Gasoline"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["| Model | X100 | Fuel | Diesel | Option | HFO"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["Kraftstoff: Diesel | Benzin"]), ""), null);
+  // ô "-" vẫn bỏ qua; hai dòng nhãn cùng ghi diesel vẫn diesel
+  assert.deepEqual(C.fuelOf(t("", ["| Fuel | - | Diesel fuel No.2 (ASTM D975)"]), ""), { fuel: "diesel", from: "A", why: 'nhãn nhiên liệu của bảng ghi "Fuel | Diesel fuel No.2 (ASTM D975)"' });
+  assert.equal(C.fuelOf(t("", ["| Fuel | Diesel", "| Fuel type | Diesel"]), "").fuel, "diesel");
+});
+
+test("soát #1294: từ chặn thêm — propane, butane, Erdgas, Flüssiggas, Benzin, kerosene, crude oil; non-diesel / biodiesel không là diesel", () => {
+  for (const w of ["Propane", "Butane", "Erdgas", "Flüssiggas", "Benzin", "Kerosene", "Crude oil"]) {
+    assert.equal(C.fuelOf(t("", [`| Fuel | ${w}`]), ""), null, w);
+    assert.equal(C.fuelOf(t("", [`| Fuel | Diesel / ${w}`]), ""), null, w);
+    assert.equal(C.fuelOf(t("", ["| Fuel | Diesel", `| Option | ${w} kit`]), ""), null, `${w} ở dòng khác của bảng`);
+    assert.equal(C.fuelOf(t(`${w} Generator`, ["| Fuel | Diesel"]), ""), null, `${w} ở tên trang`);
+  }
+  for (const v of ["Non-diesel", "non diesel", "Biodiesel", "Bio-diesel B100", "Diesel / Biodiesel"]) assert.equal(C.fuelOf(t("", [`| Fuel | ${v}`]), ""), null, v);
+  // các từ này chỉ CHẶN diesel, không sinh khí / xăng
+  assert.equal(C.fuelOf(t("Propane Generator", ["| X100 | 20 | 25"]), ""), null);
+  assert.equal(C.fuelOf(t("", ["| Kraftstoff | Benzin"]), ""), null);
+  // không chặn nhầm: "Abgasnorm" (geko, chuẩn khí thải), "Dual Volt" (hgi)
+  assert.equal(C.fuelOf(t("", ["| Kraftstoff | Diesel", "| Abgasnorm | Stage V"]), "").fuel, "diesel");
+  assert.equal(C.fuelOf(t("Dual Volt Generator", ["| Fuel | Diesel"]), "").fuel, "diesel");
+  // bản ghi thật của hai NCC đó vẫn diesel mức A
+  for (const id of ["geko-gemmingen", "hgi-generators"]) assert.ok(C.fromSupplier(real(id)).some((x) => x.fuel === "diesel" && x.fuelFrom === "A"), id);
+});
+
+test("soát #1294: URL / tên trang — bi-fuel, dual-fuel viết rời, propane, gas generator, chữ gas trơ chặn mức A", () => {
+  const row = "| Fuel | Diesel";
+  for (const u of ["https://x.com/products/bi-fuel-kit", "https://x.com/bi_fuel/1", "https://x.com/dual-fuel-generator", "https://x.com/propane-generators/p1", "https://x.com/gas-generator/1.html", "https://x.com/gas/1.html", "https://x.com/products/gas"])
+    assert.equal(C.fuelOf(t("Generator", [row]), u), null, u);
+  for (const ti of ["Bi fuel kit", "Bi-Fuel generator", "Dual Fuel", "Propane", "Gas Generator", "Gas | Products"]) assert.equal(C.fuelOf(t(ti, [row]), ""), null, ti);
+  // "gas" nằm trong từ khác không chặn
+  assert.equal(C.fuelOf(t("Generator", [row]), "https://x.com/gasket-set/las-vegas").fuel, "diesel");
+});
+
+// Bất biến trên TOÀN suppliers/cn (đọc một lần cho hai test dưới).
+let allRecs = null;
+const everyRec = () => allRecs || (allRecs = fs.readdirSync(new URL("./cn/", import.meta.url)).filter((f) => f.endsWith(".json")).map((f) => { const s = real(f.slice(0, -5)); return { s, recs: C.fromSupplier(s) }; }));
+
+test("bất biến cn/: không khoá động cơ / đầu phát nào vừa có bản ghi diesel vừa có bản ghi khí / xăng / dual", () => {
+  const by = new Map();
+  for (const { recs } of everyRec()) for (const o of recs) {
+    if (!o.fuel || (o.kind !== "engine" && o.kind !== "alternator")) continue;
+    const k = `${o.kind}|${C.keyOf(o.model)}`;
+    if (!by.has(k)) by.set(k, { diesel: [], other: [] });
+    by.get(k)[o.fuel === "diesel" ? "diesel" : "other"].push(`${o.supplierId} n${o.n} ${o.fuel}/${o.fuelFrom}`);
+  }
+  const clash = [...by].filter(([, v]) => v.diesel.length && v.other.length).map(([k, v]) => `${k}: ${v.diesel[0]} ↔ ${v.other[0]}`);
+  assert.deepEqual(clash, []);
+});
+
+test("bất biến cn/: không bản ghi mức A nào ở bảng (dòng, tên bảng, URL nguồn) có chữ khí / xăng / nhiên liệu khác", () => {
+  // Danh sách từ viết ĐỘC LẬP với catalog.js (không dùng lại regex của nó).
+  const WORDS = /natural[\s-]*gas|bio[\s-]*gas|(?<![a-z0-9])(?:lpg|cng|lng|ng|gpl|hfo|mdo|ldo|propane|butane|methane|erdgas|fl(?:ü|ue)ssiggas|benzin|benzina|gasoline|gasolina|petrol|kerosene|syngas)(?![a-z0-9])|landfill|crude\s*oil|heavy\s*fuel|fuel\s*oil|dual[\s_-]*fuel|bi[\s_-]*fuel|non[\s_-]*diesel|bio[\s_-]*diesel|hydrogen|methanol|ethanol|ammonia|燃气|燃氣|天然气|沼气|液化气|煤层气|汽油|重油|双燃料|xăng|khí thiên nhiên|khí tự nhiên|khí sinh học/i;
+  const GAS_NAME = /(?<![a-z0-9])gas(?![a-z0-9])/i; // chữ "gas" trơ: chỉ xét ở tên bảng và URL ("Exhaust gas" trong dòng bảng là khí thải)
+  const bad = [];
+  let nA = 0;
+  for (const { s, recs } of everyRec()) for (const o of recs) {
+    if (o.fuelFrom !== "A") continue;
+    nA++;
+    assert.equal(o.fuel, "diesel");
+    const tb = s.specTables[o.table], url = ((s.sources || []).find((x) => x.n === tb.n) || {}).url || "";
+    const path = url.replace(/^[a-z]+:\/\/[^/]+/i, "");
+    const text = [...(tb.header || []), ...(tb.rows || [])].join("\n");
+    const hit = text.match(WORDS) || String(tb.title || "").match(WORDS) || path.match(WORDS) || String(tb.title || "").match(GAS_NAME) || path.match(GAS_NAME);
+    if (hit) bad.push(`${o.supplierId} n${o.n} b${o.table} ${o.model}: "${hit[0]}"`);
+  }
+  assert.ok(nA > 0);
+  assert.deepEqual(bad, []);
 });
 
 test("6 bảng loại trừ (mã động cơ đụng bảng khí yingtai n114 / huayuan n105): TRỐNG", () => {
