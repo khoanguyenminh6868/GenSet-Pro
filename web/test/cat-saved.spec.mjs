@@ -443,3 +443,178 @@ test("hồ sơ trở về bản đã lưu giữa lúc dựng: đọc bản lưu,
   await page.waitForTimeout(1000);
   expect(await builds(page)).toEqual(before);
 });
+
+// Bản đọc từng NCC (danh-muc-nhanh, Khoa 01/12/2026): catalog-worker.js giữ "r:<id>" = { k, r } cạnh danh mục, k = băm hai
+// script + "\n" + id + " " + updated_at; lần dựng sau chỉ đọc lại NCC có k đổi.
+const reads = (page) => page.evaluate(() => new Promise((res) => {
+  const o = indexedDB.open("genbid-catalog");
+  o.onupgradeneeded = () => o.result.createObjectStore("built");
+  o.onsuccess = () => {
+    const range = IDBKeyRange.bound("r:", "r:\uffff"), s = o.result.transaction("built").objectStore("built");
+    const ks = s.getAllKeys(range), vs = s.getAll(range);
+    s.transaction.oncomplete = () => { o.result.close(); res(Object.fromEntries(ks.result.map((k, i) => [k.slice(2), vs.result[i].k]))); };
+  };
+}));
+const putRead = (page, id, v) => page.evaluate(([id, v]) => new Promise((res) => {
+  const o = indexedDB.open("genbid-catalog");
+  o.onsuccess = () => {
+    const s = o.result.transaction("built", "readwrite").objectStore("built"), g = s.get("r:" + id);
+    g.onsuccess = () => { s.put({ k: g.result.k, r: v }, "r:" + id); };
+    s.transaction.oncomplete = () => { o.result.close(); res(); };
+  };
+}), [id, v]);
+// Mọi danh mục worker trả về trong trang này (cả bốn loại, kèm origin), theo thứ tự: window.__cats.
+const captureCats = (page) => page.addInitScript(() => {
+  window.__cats = [];
+  const W = window.Worker;
+  window.Worker = class extends W {
+    constructor(url, o) {
+      super(url, o);
+      this.addEventListener("message", (e) => { if (e.data?.cat) window.__cats.push(JSON.stringify(e.data.cat, (k, v) => (v instanceof Set ? [...v] : v))); });
+    }
+  };
+});
+const cats = (page) => page.evaluate(() => window.__cats);
+const catAt = async (page, i) => { await expect.poll(async () => (await cats(page)).length, { timeout: 90000 }).toBeGreaterThan(i); return (await cats(page))[i]; };
+const readOk = (page, id) => page.evaluate((id) => new Promise((res) => {
+  const o = indexedDB.open("genbid-catalog");
+  o.onsuccess = () => {
+    const g = o.result.transaction("built").objectStore("built").get("r:" + id);
+    g.onsuccess = () => { o.result.close(); const r = g.result?.r; res(!!r && Array.isArray(r.ctrls) && r.rows.length > 0 && r.rows.every(Boolean)); };
+  };
+}), id);
+const withTables = (page) => page.evaluate(() => Object.values(window.__gb.colls.supplier).filter((s) => s.specTables?.length).map((s) => s.id).sort());
+
+test("bản đọc từng NCC: NCC đổi thì chỉ NCC đó đọc lại, danh mục y như dựng từ đầu", async ({ page }) => {
+  test.setTimeout(180000);
+  await countBuilds(page);
+  await captureCats(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  const ids = await withTables(page);
+  expect(ids.length).toBeGreaterThan(1);
+  await expect.poll(async () => Object.keys(await reads(page)).sort()).toEqual(ids);
+  const before = await reads(page), key = await savedKey(page), first = await catAt(page, 0);
+  const code = key.split("\n")[0];
+  for (const id of ids) expect(before[id].startsWith(code + "\n" + id + " ")).toBe(true);
+  const changed = ids[0];
+  await page.evaluate(async (id) => (await window.claude.use("db")).doc("supplier/" + id).update({ testMark: 1 }), changed);
+  await expect.poll(() => savedKey(page)).not.toBe(key);
+  await expect.poll(async () => (await reads(page))[changed]).not.toBe(before[changed]);
+  const after = await reads(page);
+  for (const id of ids.slice(1)) expect(after[id], "NCC không đổi giữ bản đọc cũ").toBe(before[id]);
+  expect(await builds(page)).toEqual({ worker: 2, page: 0 });
+  // testMark không đổi kết quả đọc: danh mục dựng bằng hai bản đọc cũ + một bản đọc mới phải y như bản dựng từ đầu lúc mở.
+  expect(await catAt(page, 1), "y như dựng từ đầu").toBe(first);
+});
+
+test("bản đọc từng NCC: NCC bị xoá thì bỏ bản đọc của nó; NCC mới thì thêm", async ({ page }) => {
+  test.setTimeout(180000);
+  await page.goto("/#dong-co");
+  await ready(page);
+  const ids = await withTables(page);
+  await expect.poll(async () => Object.keys(await reads(page)).sort()).toEqual(ids);
+  const gone = ids[ids.length - 1], key = await savedKey(page);
+  await page.evaluate(async (id) => {
+    const db = await window.claude.use("db"), s = window.__gb.colls.supplier[id];
+    window.__gone = s;
+    await db.doc("supplier/" + id).delete();
+  }, gone);
+  await expect.poll(() => savedKey(page)).not.toBe(key);
+  await expect.poll(async () => Object.keys(await reads(page)).sort()).toEqual(ids.filter((x) => x !== gone));
+  await page.evaluate(async () => (await window.claude.use("db")).doc("supplier/zz-moi").set({ ...window.__gone, id: "zz-moi" }));
+  await expect.poll(async () => Object.keys(await reads(page)).sort()).toEqual([...ids.filter((x) => x !== gone), "zz-moi"].sort());
+});
+
+test("bản đọc từng NCC hỏng (đúng khoá, sai nội dung): dựng lại từ đầu trong worker, ghi đè bản hỏng", async ({ page }) => {
+  test.setTimeout(180000);
+  await countBuilds(page);
+  await captureCats(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  const ids = await withTables(page);
+  await expect.poll(async () => Object.keys(await reads(page)).length).toBe(ids.length);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  const kept = await catAt(page, 0), key = await savedKey(page);
+  // Hai kiểu hỏng: sai dạng (useReads bỏ qua) và đúng dạng nhưng làm build() ném lỗi.
+  await putRead(page, ids[0], { rows: [] });
+  await putRead(page, ids[1], { rows: [null], ctrls: [[]], gensets: [] });
+  expect(await readOk(page, ids[1])).toBe(false);
+  await page.evaluate(async () => (await window.claude.use("db")).doc("supplier/zz-khac").set({ id: "zz-khac", name: "zz" }));
+  await expect.poll(() => readOk(page, ids[1]), { timeout: 90000 }).toBe(true);
+  expect(await readOk(page, ids[0])).toBe(true);
+  expect((await builds(page)).page).toBe(0);
+  // Trở lại bộ hồ sơ ban đầu: dựng bằng các bản đọc đã ghi lại, y như danh mục dựng từ đầu lúc mở trang.
+  const n = (await cats(page)).length;
+  await page.evaluate(async () => (await window.claude.use("db")).doc("supplier/zz-khac").delete());
+  await expect.poll(() => savedKey(page), { timeout: 90000 }).toBe(key);
+  expect(await catAt(page, n)).toBe(kept);
+  expect((await builds(page)).page).toBe(0);
+});
+
+test("bản đọc từng NCC: mã đổi (deploy) thì không bản đọc cũ nào được dùng, mọi bản ghi lại theo mã mới", async ({ page, context }) => {
+  test.setTimeout(180000);
+  await captureCats(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  const ids = await withTables(page);
+  await expect.poll(async () => Object.keys(await reads(page)).length).toBe(ids.length);
+  const kept = await catAt(page, 0), before = await reads(page);
+  const next = fs.readFileSync(new URL("../catalog.js", import.meta.url), "utf8") + "\n// bản deploy sau\n";
+  const code = createHash("sha256").update(next).digest("hex");
+  await context.route("**/catalog.js", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: next }));
+  await page.reload();
+  await ready(page);
+  await expect.poll(async () => Object.values(await reads(page)).every((k) => k.startsWith(code + " "))).toBe(true);
+  const after = await reads(page);
+  for (const id of ids) expect(after[id]).not.toBe(before[id]);
+  expect(await catAt(page, 0), "dựng lại bằng mã mới (chỉ khác một dòng chú thích): y như trước").toBe(kept);
+});
+
+test("ghi bản đọc từng NCC lỗi (hết hạn mức): danh mục vẫn được lưu, F5 đọc bản lưu không dựng lại", async ({ page, context }) => {
+  test.setTimeout(180000);
+  // Giả hết hạn mức: mọi put "r:<id>" làm huỷ giao dịch của nó (như QuotaExceededError). Giao dịch danh mục là giao dịch khác.
+  const patch = `const __put = IDBObjectStore.prototype.put;
+IDBObjectStore.prototype.put = function (v, k) { if (typeof k === "string" && k.startsWith("r:")) { this.transaction.abort(); return; } return __put.call(this, v, k); };
+`;
+  let served = 0;
+  await context.route("**/catalog-worker.js", async (r) => {
+    served++;
+    const res = await r.fetch();
+    await r.fulfill({ response: res, body: patch + (await res.text()) });
+  });
+  await countBuilds(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page), { timeout: 90000 }).not.toBeNull();
+  expect(served, "worker đã vá").toBeGreaterThan(0);
+  await page.waitForTimeout(2000);
+  expect(Object.keys(await reads(page)), "không bản đọc nào ghi được").toEqual([]);
+  const first = await rows(page);
+  await page.reload();
+  await ready(page);
+  expect(await builds(page), "lần mở sau đọc bản lưu, không dựng").toEqual({ worker: 0, page: 0 });
+  expect(await rows(page)).toEqual(first);
+});
+
+test("trang cũ (chỉ gửi suppliers): worker không đọc, không ghi bản đọc từng NCC", async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page)).not.toBeNull();
+  await expect.poll(async () => Object.keys(await reads(page)).length).toBeGreaterThan(0);
+  const before = await reads(page);
+  const born = await page.evaluate(() => new Promise((res) => {
+    const o = indexedDB.open("genbid-catalog");
+    o.onsuccess = () => { const g = o.result.transaction("built").objectStore("built").get("born"); g.onsuccess = () => { o.result.close(); res(g.result); }; };
+  }));
+  const key = await savedKey(page);
+  await page.evaluate(([born, key]) => new Promise((res) => {
+    const w = new Worker("/catalog-worker.js");
+    const sups = Object.values(window.__gb.colls.supplier).map((s) => ({ ...s, specTables: [...(s.specTables || [])].reverse() }));
+    w.onmessage = () => { w.postMessage({ save: { key, born } }); setTimeout(res, 2000); };
+    w.postMessage({ suppliers: sups });
+  }), [born, key]);
+  expect(await reads(page)).toEqual(before);
+});

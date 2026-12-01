@@ -30,10 +30,35 @@
   function watch(c, fn) {
     (listeners[c] ||= new Set()).add(fn);
     seeded.then(() => setTimeout(fn, 0));
+    if (patch.catchUp) seeded.then(() => setTimeout(() => catchUp(c), 0)); // như loadColl: catchUp chạy dù trang có hỏi hay không
     return () => listeners[c].delete(fn);
   }
+  // Như catchUp của shim.js (trang hiện bản trên máy trước, bản mới trên máy chủ về sau): patch.catchUp = { ms, colls,
+  // hang } → sau ms mili giây trộn colls (như patch.colls, đổi updated_at) vào collection rồi báo người nghe, xong mới coi là
+  // đã đồng bộ; hang: true = không bao giờ xong. gb.synced[coll] = số lần trang hỏi db.synced(coll).
+  gb.synced = {};
+  const catchUps = {};
+  const catchUp = (c) => (catchUps[c] ||= seeded.then(() => new Promise((res) => {
+    const cu = patch.catchUp;
+    if (!cu) return res();
+    if (cu.hang) return;
+    setTimeout(() => {
+      const docs = cu.colls?.[c];
+      if (docs) {
+        const next = { ...(gb.colls[c] || {}) };
+        for (const [id, d] of Object.entries(docs)) {
+          if (d === null) { delete next[id]; delete gb.stamps[c]?.[id]; } else { next[id] = d; (gb.stamps[c] ||= {})[id] = now(); }
+        }
+        gb.colls[c] = next;
+        (listeners[c] || new Set()).forEach((fn) => fn()); // như notify của shim.js: báo trước khi coi là xong
+      }
+      res();
+    }, cu.ms || 0);
+  })));
   const db = {
     async refresh() {},
+    // Như shim.js: xong khi collection đã nạp và (nếu hiện từ bản trên máy) đã đồng bộ với máy chủ.
+    synced(c) { gb.synced[c] = (gb.synced[c] || 0) + 1; return catchUp(c); },
     // Như shim.js: chỉ đọc khi tài liệu đang giữ là bản rút gọn; xong thì báo người nghe của collection.
     async full(path) {
       await seeded;

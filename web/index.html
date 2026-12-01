@@ -3927,7 +3927,8 @@ function catReady() {
   catMemo = { ...catMemo, src: state.supplier, del: state.supdeleted };
   return true;
 }
-// The built catalog is kept on this device (IndexedDB "genbid-catalog", one record, removed with the documents when
+// The built catalog is kept on this device (IndexedDB "genbid-catalog": the catalog, and beside it the reading of each
+// supplier, "r:<id>", that catalog-worker.js keeps so a change of one supplier reads only that one; removed with the documents when
 // sign-in fails: shim.js), so a reload reads it instead of building it again. catalog-worker.js writes it, or catalog()
 // when the page had to build; only this store creates the database. Its key: the code of catalog.js and
 // catalog-worker.js, and catSig().
@@ -4055,7 +4056,13 @@ function catWork() {
       if (catTake(data.cat, sig, src, del) && stamp) w.postMessage({ save: stamp }); else w.terminate();
       end();
     };
-    catStore.stamp(sig).then((s) => { if (catJob !== job) return; stamp = s; w.postMessage({ suppliers }); });
+    // With each supplier's updated_at and the scripts' part of the key: the worker keeps the reading of each supplier
+    // and reads again only those that changed (catalog-worker.js).
+    catStore.stamp(sig).then((s) => {
+      if (catJob !== job) return;
+      stamp = s;
+      w.postMessage({ suppliers, stamps: suppliers.map((x) => docStamp.get(x) ?? null), code: s ? s.key.split("\n")[0] : null });
+    });
   });
   return job.p;
 }
@@ -4067,11 +4074,29 @@ function catRecheck() {
   if (catJob.sig ? catJob.sig !== sig : catJob.src !== state.supplier || catJob.del !== state.supdeleted) catJob.stop();
 }
 // The catalog of the suppliers now loaded: the saved one, else built in the worker. Resolves once it is the current one.
+// Before a build: the suppliers caught up with the server (shim.js catchUp of the copy kept on this device), so a build
+// does not start on the older copy only to be stopped when the newer one arrives (danh-muc-nhanh, Khoa 01/12/2026: ~42 s
+// thrown away). Waited for once a page, never longer than CAT_SYNC_WAIT: a request that fails ends the catch-up at once
+// (synced resolves), so the limit only matters for a connection that stalls; then the build starts on the copy held, as
+// before. 90 s: the catch-up observed 30/11 came ~44 s after the build started, a build on a busy PC takes 93–132 s.
+// A change of the suppliers during a build still stops it (catRecheck).
+const CAT_SYNC_WAIT = 90000;
+let catSyncing = null;
+function catSynced() {
+  const db = state.db;
+  if (!db?.synced) return Promise.resolve();
+  return (catSyncing ||= Promise.race([
+    Promise.all(["supplier", "supdeleted"].map((c) => db.synced(c))),
+    new Promise((res) => setTimeout(res, CAT_SYNC_WAIT)),
+  ]).catch(() => {}));
+}
 async function catEnsure(onBuild) {
   while (!catReady()) {
     const sig = catSig();
     if (await catRestore()) return;
     if (catSig() !== sig) continue; // the suppliers changed meanwhile: their saved copy first
+    await catSynced();
+    if (catSig() !== sig) continue; // the newer suppliers arrived while waiting: their saved copy first
     onBuild?.();
     await catWork();
   }
