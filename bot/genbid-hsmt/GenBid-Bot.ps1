@@ -554,13 +554,21 @@ function Wait-Worker($p, [string]$out) {
         return 'Hạn mức API Anthropic tháng này đã hết; bot đã chuyển sang gói tháng. Anh gửi lại yêu cầu.'
     }
     if ($code -ne 0 -and $text -match '(?i)invalid api key|authentication_error') { return 'API key Anthropic không hợp lệ (tệp .anthropic-api-key). Anh kiểm lại khoá rồi gửi lại yêu cầu.' }
-    if ($code -ne 0 -and $text -match '(?i)(hit your [a-z ]*limit|usage limit|rate limit|session limit)') {
-        $reset = if ($text -match '(?i)resets ([^\r\n·]+)') { $Matches[1].Trim() } else { '' }
+    # "hit your 5-hour limit", "hit your weekly limit" (IB2600624517, 01/12/2026: chữ số và gạch ngang làm [a-z ] trượt,
+    # bot báo "lỗi (mã 1)" thay vì hết hạn mức).
+    if ($code -ne 0 -and $text -match '(?i)(hit your [\w -]*limit|usage limit|rate limit|session limit)') {
+        $reset = if ($text -match '(?i)resets ([^\r\n·"]+)') { $Matches[1].Trim() } else { '' }
         # Tạm dừng tới giờ làm mới (vd. "1:30pm"), không đoán được thì $LimitPauseMinutes phút.
         $script:PauseUntil = (Get-Date).AddMinutes($LimitPauseMinutes)
         if ($reset -match '(?i)^(\d{1,2})(?::(\d{2}))?\s*(am|pm)') {
             $hh = [int]$Matches[1] % 12 + $(if ($Matches[3] -ieq 'pm') { 12 } else { 0 }); $mm = if ($Matches[2]) { [int]$Matches[2] } else { 0 }
             $at = (Get-Date).Date.AddHours($hh).AddMinutes($mm); if ($at -lt (Get-Date)) { $at = $at.AddDays(1) }
+            # "resets 7:40am (UTC)": giờ UTC, đổi sang giờ máy (Windows +7).
+            if ($reset -match '(?i)\(UTC\)') {
+                $nowU = (Get-Date).ToUniversalTime()
+                $atU = [datetime]::SpecifyKind($nowU.Date.AddHours($hh).AddMinutes($mm), 'Utc'); if ($atU -lt $nowU) { $atU = $atU.AddDays(1) }
+                $at = $atU.ToLocalTime()
+            }
             $script:PauseUntil = $at
         }
         [IO.File]::WriteAllText($PauseFile, ([ordered]@{ until = $script:PauseUntil.ToString('o'); reason = "Agent tạm hết hạn mức sử dụng$(if ($reset) { " (làm mới lúc $reset)" }). Anh gửi lại yêu cầu sau giờ đó." } | ConvertTo-Json), $Utf8)

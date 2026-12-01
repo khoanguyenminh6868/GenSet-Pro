@@ -265,6 +265,16 @@ Describe 'GenBid-Bot.ps1: hàm' {
             Assert-Match $pz.reason 'Agent tạm hết hạn mức'
             Assert-Eq ([datetime]$pz.until).ToString('HH:mm') '13:30'
         }
+        It '"hit your 5-hour limit · resets 7:40am (UTC)" (dòng result của stream-json, IB2600624517): hết hạn mức, giờ UTC đổi sang giờ máy' {
+            $now = [datetime]'2026-12-01 05:00:00'
+            $res = '{"type":"result","subtype":"success","is_error":true,"result":"You''ve hit your 5-hour limit · resets 7:40am (UTC)"}'
+            $msg = Wait $res 1 $now
+            Assert-Match $msg 'hết hạn mức'
+            $nowU = $now.ToUniversalTime()
+            $want = [datetime]::SpecifyKind($nowU.Date.AddHours(7).AddMinutes(40), 'Utc'); if ($want -lt $nowU) { $want = $want.AddDays(1) }
+            Assert-Eq $global:PauseUntil.ToString('yyyy-MM-dd HH:mm') $want.ToLocalTime().ToString('yyyy-MM-dd HH:mm')
+            Assert-Match (Wait "You've hit your weekly limit" 1 $now) 'hết hạn mức'
+        }
         It 'giờ làm mới đã qua trong ngày thì tạm dừng tới ngày mai; 12am là nửa đêm, 12pm là trưa' {
             Wait "Usage limit reached. resets 9am" 1 ([datetime]'2026-11-13 10:00:00') | Out-Null
             Assert-Eq $global:PauseUntil.ToString('yyyy-MM-dd HH:mm') '2026-11-14 09:00'
