@@ -117,12 +117,15 @@
   // Bản chuẩn (api/specstd.js): ca thử đặt patch.specstd = { engine: [{ id, key, hash, model, make, fields }] }; không đặt thì
   // như API lỗi, trang dùng đường đọc cũ. Mọi lần gọi ghi vào gb.specstd.
   // `sup` như shim.js (ghi vào lần gọi khi bật; dữ liệu giả trả nguyên, có `ids` thì có).
+  window.GENBID_SPECSTD_TIMEOUT_MS = 30000; // như shim.js: câu "quá N giây" của trang đọc hằng này
+  const hung = (what) => new Promise((_, rej) => setTimeout(() => rej({ message: `${what}: quá ${window.GENBID_SPECSTD_TIMEOUT_MS / 1000} giây`, timeout: true }), patch.specstdHangMs || 200));
   window.genbidSpecStd = async (part, fields, has, sup = false) => {
     (gb.specstd ||= []).push({ part, fields: clone(fields), has, ...(sup ? { sup: true } : {}) });
-    // Ca lỗi tải (spec-std-loi.spec.mjs): patch.specstdHang = không bao giờ xong; patch.specstdFailCalls = [chỉ số lần gọi (từ 0)
-    // ném lỗi HTTP như shim.js thật]; patch.specstdFailStatus (mặc định 500) là mã trong câu lỗi.
-    if (patch.specstdHang) return new Promise(() => {});
-    if (patch.specstdFailCalls?.includes(gb.specstd.length - 1)) throw { message: `specstd ${part}: HTTP ${patch.specstdFailStatus || 500}` };
+    // Ca lỗi tải (spec-std-loi.spec.mjs): patch.specstdHang = yêu cầu treo, sau patch.specstdHangMs (mặc định 200) ném lỗi quá hạn
+    // như shim.js thật (hạn thật 30 s ở shim.js, test node shim-specstd.test.mjs; ở đây chỉ mô phỏng thời gian trôi);
+    // patch.specstdFailCalls = [chỉ số lần gọi (từ 0) ném lỗi HTTP như shim.js thật, có `status`]; patch.specstdFailStatus (mặc định 500).
+    if (patch.specstdHang) return hung(`specstd ${part}`);
+    if (patch.specstdFailCalls?.includes(gb.specstd.length - 1)) { const status = patch.specstdFailStatus || 500; throw { message: `specstd ${part}: HTTP ${status}`, status }; }
     const rows = patch.specstd?.[part];
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
     return clone(rows);
@@ -136,6 +139,9 @@
     await seeded;
     (gb.specstdMeta ||= []).push(head ? "head" : "full");
     let m = patch.specstdMeta;
+    // patch.specstdMetaHang: lần đọc dấu đầy đủ treo; patch.specstdHeadHang: lần đọc lại phần đầu treo (cùng cách mô phỏng).
+    if (!head && patch.specstdMetaHang) return hung("specstd meta");
+    if (head && patch.specstdHeadHang) return hung("specstd meta");
     // patch.specstdMetaRaw / specstdHeadRaw: trả NGUYÊN giá trị này (chuỗi, mảng, null…) cho lần đọc đầy đủ / phần đầu, như API trả thân lạ.
     if (head && "specstdHeadRaw" in patch) return clone(patch.specstdHeadRaw);
     if (!head && "specstdMetaRaw" in patch) return clone(patch.specstdMetaRaw);
@@ -149,6 +155,7 @@
     return clone(m);
   };
   window.genbidReaderHashes = async () => {
+    if (patch.readersHang) return hung("web/catalog.js");
     if (patch.readers === "fail") throw { message: "Không băm được mã đọc (server thử)." };
     return patch.readers === undefined ? clone(DEFAULT_READERS) : patch.readers ? clone(patch.readers) : null;
   };

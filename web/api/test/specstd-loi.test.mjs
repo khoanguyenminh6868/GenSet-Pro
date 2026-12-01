@@ -1,7 +1,7 @@
 // Các đường LỖI của api/specstd.js (đọc bản chuẩn / dấu phiên bản): Supabase 500 / 401 / 403, mạng đứt, thân JSON hỏng, mảng
 // rỗng, người chưa đăng nhập. Màn Thông số dựa vào mã trả về (HTTP != 200 → shim ném → đường cũ), nên mã phải ổn định và
 // KHÔNG lộ dữ liệu / lỗi nội bộ. Cùng khung với specstd.test.mjs.
-import { makeDb, installFetch, fresh, mkReq, call } from "./harness.mjs";
+import { makeDb, installFetch, fresh, mkReq, call, SERVICE, ANON, SB, INGEST, GH_TOKEN } from "./harness.mjs";
 import { test, beforeEach, afterEach } from "node:test";
 import assert from "node:assert/strict";
 
@@ -78,11 +78,22 @@ test("Người chưa đăng nhập / token sai dạng: 401 'token' TRƯỚC khi 
   assert.deepEqual((await get(ENGINE, "Bearer khong-la-thanh-vien")).jsonBody, []);
 });
 
-test("Lỗi 502 không lộ khoá / URL Supabase trong thân trả về", async () => {
-  reply = () => { throw new TypeError("connect ECONNREFUSED"); };
-  const r = await get(ENGINE);
-  const s = JSON.stringify(r.jsonBody);
-  assert.ok(!/service-role|anon-key|testref\.supabase/.test(s), s);
+test("Lỗi 502 / 401 không lộ khoá, token, URL Supabase hay thân lỗi của Supabase trong thân trả về", async () => {
+  // Khoá giả đã cấp cho handler (harness.mjs) + token của người gọi + thân lỗi Supabase cố ý chứa chúng: trả về chỉ có `read <mã>`.
+  const secrets = [SERVICE, ANON, SB, "testref.supabase.co", INGEST, GH_TOKEN, "member-token"];
+  const leaky = JSON.stringify({ message: `apikey ${ANON} service ${SERVICE} url ${SB} token member-token` });
+  for (const [name, q] of Object.entries(QUERIES)) {
+    for (const sbStatus of [500, 401, 403]) {
+      reply = () => new Response(leaky, { status: sbStatus });
+      const r = await get(q);
+      const s = JSON.stringify(r.jsonBody) + JSON.stringify(r.headers);
+      for (const k of secrets) assert.ok(!s.includes(k), `${name} ← ${sbStatus}: lộ ${k}`);
+    }
+    reply = () => new Response(leaky, { status: 200 }); // thân 200 không phải mảng
+    const r200 = await get(q);
+    const s200 = JSON.stringify(r200.jsonBody) + JSON.stringify(r200.headers);
+    for (const k of secrets) assert.ok(!s200.includes(k), `${name} ← 200 hỏng: lộ ${k}`);
+  }
 });
 
 // Đường của bot: api/requests.js ?kind=specstd-meta (token ingest, khoá dịch vụ). Bot coi 502 là "không đọc được dấu", khác

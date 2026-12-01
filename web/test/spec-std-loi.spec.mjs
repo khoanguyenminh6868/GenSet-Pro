@@ -43,55 +43,91 @@ for (const status of [500, 502, 401, 403]) {
     test("đường cũ + dòng lý do 'không tải được bản chuẩn', dặn tải lại trang", async ({ page }) => {
       test.setTimeout(120000);
       await open(page);
-      await oldPath(page, { note: [LOAD_NOTE, "tải lại trang để thử lại"] });
+      await oldPath(page, { note: [LOAD_NOTE, `(máy chủ trả ${status})`, "tải lại trang để thử lại"] });
+      await expect(page.locator("#catBody .note").first()).not.toContainText("lỗi mạng hoặc phiên đăng nhập"); // không đoán nguyên nhân
       expect((await calls(page)).length).toBe(3);
     });
   });
 }
-test.describe("không có bản chuẩn nào (mạng đứt / JSON hỏng: shim ném, fake-shim không đặt patch.specstd)", () => {
-  test("đường cũ + dòng lý do", async ({ page }) => {
+test.describe("không có bản chuẩn nào (mạng đứt / JSON hỏng: shim ném không kèm mã, fake-shim không đặt patch.specstd)", () => {
+  test("đường cũ + dòng lý do, KHÔNG in mã HTTP và không đoán nguyên nhân", async ({ page }) => {
     test.setTimeout(120000);
     await open(page);
     await oldPath(page, { note: LOAD_NOTE });
+    await expect(page.locator("#catBody .note").first()).not.toContainText("máy chủ trả");
+    await expect(page.locator("#catBody .note").first()).not.toContainText("lỗi mạng hoặc phiên đăng nhập");
   });
 });
 
-// ---------- 1b. hết giờ: yêu cầu không bao giờ xong ----------
-test.describe("tải treo (không phản hồi)", () => {
-  test.use({ patch: { specstd: STD, specstdHang: true } });
-  test("màn vẫn hiện đường cũ và dùng được; không nhãn bản chuẩn, không dòng lý do giả", async ({ page }) => {
-    test.setTimeout(120000);
-    await open(page);
-    await page.locator("#catSpec").selectOption({ index: 1 }); // bộ lọc Thông số vẫn chạy khi bản chuẩn treo
-    await page.locator("#catSpec").selectOption({ index: 0 });
-    await oldPath(page, { noNote: true });
-    expect((await calls(page)).length).toBe(3);
+// ---------- 1b. quá hạn: yêu cầu treo, shim.js ném { timeout: true } sau 30 s (fake-shim mô phỏng; hạn thật: shim-specstd.test.mjs) ----------
+const TIMEOUT_NOTE = ["Tải bản chuẩn quá 30 giây chưa xong", "tải lại trang để thử lại"];
+const notLoadNote = async (page) => { const n = page.locator("#catBody .note").first(); await expect(n).not.toContainText(LOAD_NOTE); await expect(n).not.toContainText(STAMP_NOTE); };
+for (const [name, patch, nCalls, nMeta] of [
+  ["nhóm tải treo", { specstd: STD, specstdHang: true }, 3, ["full"]],
+  ["đọc dấu đầy đủ treo", { specstd: STD, specstdMetaHang: true }, 0, ["full"]],
+  ["băm mã đọc treo", { specstd: STD, readersHang: true }, 0, ["full"]],
+  ["đọc lại phần đầu của dấu treo", { specstd: STD, specstdHeadHang: true }, 3, ["full", "head"]],
+]) {
+  test.describe(`quá hạn: ${name}`, () => {
+    test.use({ patch });
+    test("đường cũ dùng được, có dòng lý do quá hạn (riêng, không là 'không tải được' / 'không đọc được dấu')", async ({ page }) => {
+      test.setTimeout(120000);
+      await open(page);
+      await page.locator("#catSpec").selectOption({ index: 1 }); // bộ lọc Thông số vẫn chạy khi bản chuẩn quá hạn
+      await page.locator("#catSpec").selectOption({ index: 0 });
+      await oldPath(page, { note: TIMEOUT_NOTE });
+      await notLoadNote(page);
+      expect((await calls(page)).length).toBe(nCalls);
+      expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(nMeta);
+    });
   });
-});
+}
 
 // ---------- 1c. mảng rỗng ----------
+// Tải XONG: đã gọi cả ba nhóm và đã đọc lại phần đầu của dấu (bước cuối của specStdOf), rồi chờ trang vẽ lại.
+const loaded = async (page) => { await expect.poll(async () => (await page.evaluate(() => window.__gb.specstdMeta || [])).join(), { timeout: 60000 }).toBe("full,head"); await page.waitForTimeout(300); };
 test.describe("bản chuẩn là mảng rỗng (dấu khớp)", () => {
   test.use({ patch: { specstd: { engine: [] } } });
   test("mọi model giữ đường cũ, không nhãn bản chuẩn, không dòng cập nhật (cùng dấu, model không có số: quyết định chủ dự án)", async ({ page }) => {
     test.setTimeout(120000);
     await open(page);
+    await loaded(page); // đã tải xong cả ba nhóm + đọc lại dấu (không lỗi: lỗi thì có dòng lý do) rồi mới khẳng định
+    expect((await calls(page)).length).toBe(3);
     await oldPath(page, { noNote: true });
   });
 });
 
+// ---------- 1d. lỗi ném SAU khi tải xong (dòng null trong dữ liệu) ----------
+test.describe("dữ liệu tải xong nhưng có dòng null", () => {
+  test.use({ patch: { specstd: { engine: [...STD.engine, null] } } });
+  test("màn không vỡ, đường cũ, dòng lý do 'đã tải nhưng không đọc được' (không nói là lỗi mạng / máy chủ / dấu)", async ({ page }) => {
+    test.setTimeout(120000);
+    await open(page);
+    await expect(page.locator("#catList .note")).toHaveCount(1, { timeout: 60000 }); // lỗi xảy ra sau khi tải xong nhóm
+    expect((await calls(page)).length).toBe(3);
+    expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(["full", "head"]); // đã đọc lại dấu; lỗi nằm ở bước dựng bảng từ dữ liệu đã tải
+    await oldPath(page, { note: ["Bản chuẩn đã tải về nhưng không đọc được", "tải lại trang để thử lại"] });
+    await expect(page.locator("#catBody .note").first()).not.toContainText("Không tải được");
+    await notLoadNote(page);
+    await expect(page.locator("#catBody .note").first()).not.toContainText("máy chủ");
+  });
+});
+
 // ---------- 2. dấu phiên bản: các dạng thân lạ + NCC đổi / ahead ----------
+// `head`: phần đầu khớp thân (không phải ca "dấu đổi giữa chừng"). Với dấu {} thì phần đầu là dạng API THẬT trả (api/specstd.js
+// ?meta=head: { state: null, at: null, commit: null } khi dòng dấu thiếu trường), không phải {}.
 const STAMP_RAW = [
-  ["dấu là chuỗi", "oops", {}],
-  ["dấu là mảng", [], {}],
-  ["dấu là {} (không suppliers)", {}, {}],
+  ["dấu là chuỗi", "oops", {}, "Chưa có bản chuẩn."],
+  ["dấu là mảng", [], {}, "Chưa có bản chuẩn."],
+  ["dấu là {} (không suppliers), phần đầu như API thật", {}, { state: null, at: null, commit: null }, "Bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong"],
 ];
-for (const [name, raw, head] of STAMP_RAW) { // `head`: phần đầu khớp thân (không phải ca "dấu đổi giữa chừng")
+for (const [name, raw, head, note] of STAMP_RAW) {
   test.describe(`dấu lạ: ${name}`, () => {
     test.use({ patch: { specstd: STD, specstdMetaRaw: raw, specstdHeadRaw: head } });
     test("đường cũ, lý do đúng (không dùng bản chuẩn), không lỗi console", async ({ page }) => {
       test.setTimeout(120000);
       await open(page);
-      await oldPath(page, { note: "Chưa có bản chuẩn." });
+      await oldPath(page, { note });
     });
   });
 }
@@ -142,10 +178,12 @@ test.describe("doc có nhưng thiếu trường đang xem (cùng dấu)", () => 
     await expect(page.locator("#catList .note")).toHaveCount(0);
     await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
     await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).toContainText("bản chuẩn");
-    for (const g of ["Tỉ số nén", "Dung tích xi lanh"]) { // nhóm không có số trong bản chuẩn: không gắn nhãn "bản chuẩn"
-      const dt = page.locator("#catBody dt", { hasText: g });
-      if (await dt.count()) await expect(dt.first()).not.toContainText("bản chuẩn");
-    }
+    // Nhóm không có số trong bản chuẩn giữ đường cũ, KHÔNG gắn nhãn "bản chuẩn". Thực tế của model này (seed): tỉ số nén không có
+    // số ở đường cũ nên nhóm không hiện; dung tích hiện theo đường cũ (một dòng "Dung tích xi lanh", không nhãn).
+    await expect(page.locator("#catBody dt", { hasText: "Tỉ số nén" })).toHaveCount(0);
+    const disp = page.locator("#catBody dt", { hasText: "Dung tích xi lanh" });
+    await expect(disp).toHaveCount(1);
+    await expect(disp).not.toContainText("bản chuẩn");
   });
 });
 

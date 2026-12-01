@@ -23,7 +23,7 @@ function load(fetchImpl, { token = "tok-1" } = {}) {
   const win = {};
   const ctx = vm.createContext({ window: win, supabase, fetch: async (u, o) => (u === "/api/config" ? new Response(JSON.stringify({ url: "https://x.supabase.co", anonKey: "k" })) : fetchImpl(u, o)),
     localStorage: ls, sessionStorage: { getItem: () => "1", setItem() {} }, document: { readyState: "complete", addEventListener() {}, getElementById: () => null, createElement: () => ({}) },
-    navigator: { userAgent: "node", storage: {} }, location: { origin: "http://x", pathname: "/" }, indexedDB: undefined, console, crypto: globalThis.crypto, TextEncoder, Response, setTimeout, clearTimeout,
+    navigator: { userAgent: "node", storage: {} }, location: { origin: "http://x", pathname: "/" }, indexedDB: undefined, console, crypto: globalThis.crypto, TextEncoder, Response, setTimeout, clearTimeout, AbortController,
     Intl, URL, URLSearchParams, JSON });
   vm.runInContext(SRC, ctx);
   return win;
@@ -110,4 +110,84 @@ test("genbidReaderHashes: băm đúng sha256 (16 hex đầu) sau khi đổi CRLF
   assert.equal(await msgOf(w404.genbidReaderHashes(["web/catalog.js"])), "web/catalog.js: HTTP 404");
   const wNet = load(async () => { throw new TypeError("Failed to fetch"); });
   assert.equal(await msgOf(wNet.genbidReaderHashes(["web/catalog.js"])), "Failed to fetch");
+});
+
+// ---------- hạn chờ MỖI yêu cầu (GENBID_SPECSTD_TIMEOUT_MS; test rút ngắn) ----------
+const never = () => new Promise(() => {}); // fetch không bao giờ trả (cũng không nghe signal)
+const later = (ms, make) => new Promise((res) => setTimeout(() => res(make()), ms));
+const errOf = async (p) => { try { await p; return null; } catch (e) { return e; } };
+
+test("hạn mặc định là 30 giây (hằng window.GENBID_SPECSTD_TIMEOUT_MS)", () => {
+  assert.equal(load(never).GENBID_SPECSTD_TIMEOUT_MS, 30000);
+});
+
+test("genbidSpecStd: fetch không bao giờ trả → ném { timeout: true } sau hạn, không treo mãi", async () => {
+  const win = load(never);
+  win.GENBID_SPECSTD_TIMEOUT_MS = 60;
+  const t0 = Date.now();
+  const e = await errOf(win.genbidSpecStd("engine", ["cylinders"], "cylinders"));
+  assert.equal(e?.timeout, true);
+  assert.match(e.message, /^specstd engine: quá 0\.06 giây$/);
+  assert.ok(Date.now() - t0 < 2000);
+});
+
+test("genbidSpecStd: hạn là của TỪNG yêu cầu, không của cả lượt tải (hai trang, mỗi trang dưới hạn, tổng trên hạn → vẫn xong)", async () => {
+  let n = 0;
+  const win = load(() => later(120, () => (n++ === 0 ? ok(Array.from({ length: 1000 }, (_, i) => ({ key: `k${i}` }))) : ok([{ key: "last" }]))));
+  win.GENBID_SPECSTD_TIMEOUT_MS = 200;
+  const t0 = Date.now();
+  const rows = await win.genbidSpecStd("engine", ["cylinders"], "cylinders");
+  assert.equal(rows.length, 1001);
+  assert.ok(Date.now() - t0 > 200, "tổng thời gian vượt hạn mà không lỗi");
+});
+
+test("genbidSpecStd: trang 2 treo → ném timeout, KHÔNG trả 1000 dòng đầu", async () => {
+  let n = 0;
+  const win = load(() => (n++ === 0 ? Promise.resolve(ok(Array.from({ length: 1000 }, (_, i) => ({ key: `k${i}` })))) : never()));
+  win.GENBID_SPECSTD_TIMEOUT_MS = 60;
+  assert.equal((await errOf(win.genbidSpecStd("engine", ["cylinders"], "cylinders")))?.timeout, true);
+  assert.equal(n, 2);
+});
+
+test("genbidSpecStd: thân phản hồi treo (đã có đầu phản hồi, r.json() không xong) cũng quá hạn", async () => {
+  const hungBody = { ok: true, status: 200, json: never };
+  const win = load(async () => hungBody);
+  win.GENBID_SPECSTD_TIMEOUT_MS = 60;
+  assert.equal((await errOf(win.genbidSpecStd("engine", ["cylinders"], "cylinders")))?.timeout, true);
+});
+
+test("genbidSpecStdMeta: fetch không bao giờ trả (cả ?meta=1 lẫn ?meta=head) → ném timeout", async () => {
+  const win = load(never);
+  win.GENBID_SPECSTD_TIMEOUT_MS = 60;
+  for (const head of [false, true]) {
+    const e = await errOf(win.genbidSpecStdMeta(head));
+    assert.equal(e?.timeout, true, String(head));
+    assert.match(e.message, /^specstd meta: quá /);
+  }
+});
+
+test("genbidReaderHashes: tệp thứ hai treo → ném timeout (hạn theo từng tệp)", async () => {
+  let n = 0;
+  const win = load(() => (n++ === 0 ? Promise.resolve(ok("a")) : never()));
+  win.GENBID_SPECSTD_TIMEOUT_MS = 60;
+  const e = await errOf(win.genbidReaderHashes(["web/catalog.js", "web/spec-std.js"]));
+  assert.equal(e?.timeout, true);
+  assert.match(e.message, /^web\/spec-std\.js: quá /);
+});
+
+test("lỗi HTTP mang `status` (trang in mã), lỗi mạng không có; không lỗi nào là timeout", async () => {
+  const w5 = load(async () => ok({ error: "x" }, 502));
+  const e5 = await errOf(w5.genbidSpecStd("engine", ["cylinders"], "cylinders"));
+  assert.equal(e5.status, 502); assert.equal(e5.timeout, undefined);
+  assert.equal((await errOf(w5.genbidSpecStdMeta(false))).status, 502);
+  assert.equal((await errOf(w5.genbidReaderHashes(["web/catalog.js"]))).status, 502);
+  const wNet = load(async () => { throw new TypeError("Failed to fetch"); });
+  const eNet = await errOf(wNet.genbidSpecStd("engine", ["cylinders"], "cylinders"));
+  assert.equal(eNet.status, undefined); assert.equal(eNet.timeout, undefined);
+});
+
+test("hạn chỉ áp cho ba hàm bản chuẩn: genbidApi / genbidFetch không đặt hạn (không đụng đường tải khác)", async () => {
+  const win = load(() => later(150, () => ok({ ok: 1 })));
+  win.GENBID_SPECSTD_TIMEOUT_MS = 30;
+  assert.deepEqual({ ...(await win.genbidApi("/api/x", {})) }, { ok: 1 });
 });
