@@ -28,6 +28,7 @@ import { spawn, execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { norm } from "./verify.mjs";
+import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
 import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
@@ -470,7 +471,7 @@ export const cnSuppliers = (suppliers) => new Set(suppliers.filter((s) => s?.cou
 export const groupSuppliers = (suppliers, origin, open = false, partsOnly = false, brand = false) => (GROUP_ORIGIN.has(origin) && !partsOnly ? new Set([...(suppliers || []).filter((s) => CAT.COUNTRY_GROUP[origin].includes(s?.country)).map((s) => s.id), ...(brand ? brandMakers(suppliers, origin) : [])])
   : (origin === "all" || GROUP_ORIGIN.has(origin)) && !open ? cnSuppliers(suppliers || []) : null);
 // The genset makers outside the group that are of a brand of the group: a genset_oem whose name or brands give a family
-// (web/bidprice.js familyOf) of a make whose country is in the group (catalog.js ENGINE_COUNTRY), AND that its record
+// (supplier-family.mjs familyOf) of a make whose country is in the group (catalog.js ENGINE_COUNTRY), AND that its record
 // links (relatedIds, written with sources by discover) to a supplier of that same family based in the group — the
 // brand's own plant (cat-tianjin → caterpillar / fg-wilson: "Công ty con 100% của Caterpillar"). A Chinese company
 // carrying a foreign make in its name with no such link is an assembler (as in Đồng bộ thương hiệu) and stays out.
@@ -2064,14 +2065,14 @@ export function engineMakerSheets(e, ef, sup) {
   return [...new Set((ef || []).filter((f) => (f.sheet || f.maker) && isEngineMakerOf(e, sup.get(f.supplierId))).map((f) => f.supplierId))];
 }
 // The make of a genset maker for Đồng bộ thương hiệu (syncCheck): a supplier that is no distributor, whose name or id is
-// of a make (web/bidprice.js familyOf). A Chinese company whose name carries a foreign make ("… Cummins Power …") is an
+// of a make (supplier-family.mjs familyOf). A Chinese company whose name carries a foreign make ("… Cummins Power …") is an
 // assembler, not that maker: null, as is an assembler whose name is no make (cgm-italia).
 const CN_FAMILY = new Set(["Weichai", "Yuchai", "SDEC", "Nianfeng", "Bobig", "Jet-Power", "Wintpower", "SmartGen", "Harsen", "Mebay", "Lixise"]);
-// The make a supplier's record gives (web/bidprice.js familyOf of its name / brands / id). A make of Chinese makers
+// The make a supplier's record gives (supplier-family.mjs familyOf of its name / brands / id). A make of Chinese makers
 // (CN_FAMILY) read from a supplier based in another country is an abbreviation that clashes, not that make: Saudi Diesel
 // Equipment Co (SA) writes itself "(SDEC)", which is no Shanghai Diesel (SDEC). Such a supplier has no make (2026-11-12).
 export function supplierFamily(r, withBrands = false) {
-  const f = BP.familyOf(r?.names?.en, ...(withBrands ? r?.names?.brands || [] : []), r?.id);
+  const f = familyOf(r?.names?.en, ...(withBrands ? r?.names?.brands || [] : []), r?.id);
   return f && CN_FAMILY.has(f) && r?.country && r.country !== "CN" ? null : f;
 }
 export function gensetMakerOf(r) {
@@ -4150,14 +4151,14 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // The make of each part: as the configuration writes it, as the catalog reads the model, or from the model code.
       const recMake = (list, m) => (list || []).find((x) => x.key === CAT.keyOf(m || ""))?.make || "";
       const fam = {
-        engine: c.engine && BP.familyOf(c.engine.make, recMake(built.engines, c.engine.model), c.engine.model),
-        alternator: c.alternator && BP.familyOf(c.alternator.make, recMake(built.alternators, c.alternator.model), c.alternator.model),
-        controller: c.controller && BP.familyOf(c.controller.make, c.controller.model, ...CAT.controllersIn(c.controller.model || "").map((x) => x.brand)),
+        engine: c.engine && familyOf(c.engine.make, recMake(built.engines, c.engine.model), c.engine.model),
+        alternator: c.alternator && familyOf(c.alternator.make, recMake(built.alternators, c.alternator.model), c.alternator.model),
+        controller: c.controller && familyOf(c.controller.make, c.controller.model, ...CAT.controllersIn(c.controller.model || "").map((x) => x.brand)),
       };
       // The genset maker: the make the configuration gives its genset, else a genset maker among its suppliers whose
       // name is a make (Cummins Power Generation, Weichai Power...). An assembler or a trader is not one.
       // An assembler (its name is no make) makes at most the parts whose make is not known.
-      const makers = [...(c.genset?.make && BP.familyOf(c.genset.make) ? [{ name: c.genset.make, fam: BP.familyOf(c.genset.make) }] : []),
+      const makers = [...(c.genset?.make && familyOf(c.genset.make) ? [{ name: c.genset.make, fam: familyOf(c.genset.make) }] : []),
         ...(c.suppliers || []).filter((s) => !s.unverified).map((s) => sup.get(s.supplierId)).filter((r) => r && r.role !== "distributor").map((r) => ({ name: r.names?.en || r.id, fam: gensetMakerOf(r) }))];
       c.checks.unshift(syncCheck(sync, fam, makers, { engine: c.engine?.model, alternator: c.alternator?.model, controller: c.controller?.model }));
     }
@@ -5128,7 +5129,7 @@ export function makerAlts(suppliers, RT, need, { all = false, engineFamily = nul
     if (need.origin && mAt === "?") unknown.push("nơi sản xuất (cần NCC xác nhận CO)");
     const named = need.makes.includes(make);
     if (need.makes.length && !need.equivalent && !named) continue;
-    if (engineFamily && BP.familyOf(make) !== engineFamily) continue;
+    if (engineFamily && familyOf(make) !== engineFamily) continue;
     const id = `${make}|${CAT.keyOf(x0.model)}`;
     if (done.has(id)) continue;
     done.add(id);
@@ -5256,7 +5257,7 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
   const reqs = result.requirements || [], need = altNeedOf(reqs, { cap, hsmtText }), on = makerAltOn();
   const syncAlt = !!sync?.parts?.includes("alternator");
   const recMake = (m) => (built.engines || []).find((x) => x.key === CAT.keyOf(m || ""))?.make || "";
-  const list = (c) => (on ? makerAlts(suppliers, RT, need, { all: true, sourcesDir, engineFamily: syncAlt ? BP.familyOf(c.engine?.make, recMake(c.engine?.model), c.engine?.model) : null }) : []);
+  const list = (c) => (on ? makerAlts(suppliers, RT, need, { all: true, sourcesDir, engineFamily: syncAlt ? familyOf(c.engine?.make, recMake(c.engine?.model), c.engine?.model) : null }) : []);
   // An alternator a row names is "below" when its sheet's column is under the kVA needed; with a site above 40 °C / 1 000 m
   // (D2, 21/11/2026), under it after the maker's derating of the sheet that gave the largest figure (makerDerate). No factor
   // in the sources → the column as written (not proven below, the alternator stays).
@@ -5569,7 +5570,7 @@ export const NO_CONTROLLER = "Bộ điều khiển của cấu hình";
 // Đồng bộ thương hiệu (Khoa, 2026-11-06, IB2600594596: HSMT "đồng bộ 02 trong 03 bộ phận chính (động cơ, đầu phát, bộ
 // điều khiển) bởi nhà sản xuất máy phát điện", the suggestion gave Cummins + Nianfeng + SmartGen sets of a Chinese
 // assembler). web/bidprice.js brandSyncOf reads it; the check is the code's: how many of the parts named are of the
-// genset maker's family (web/bidprice.js familyOf). Met: the genset maker is known and makes enough of them. Not met:
+// genset maker's family (supplier-family.mjs familyOf). Met: the genset maker is known and makes enough of them. Not met:
 // even counting every part whose make is unknown as the maker's, no maker reaches the count (three makes for "2 of 3"),
 // or the genset maker is known and cannot reach it. Otherwise unclear (two parts of one make, but whose set it is is not
 // known, or a make not stated). Ranked with the engine and the controller.

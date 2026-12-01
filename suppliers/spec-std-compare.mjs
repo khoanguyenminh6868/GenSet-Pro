@@ -62,7 +62,9 @@ export const GROUP_DEF = {
   cyl: { vi: "Số xi lanh", catKey: "cyl", oldNum: oldCylNum, read: (f) => STD.cylOf(f), text: (c) => STD.cylText(c) },
   compr: { vi: "Tỉ số nén", catKey: "compr", round: true, oldNum: oldComprNum, read: (f, opt) => STD.comprOf(f, opt), text: (c) => STD.comprText(c) },
   disp: { vi: "Dung tích xi lanh", catKey: "disp", round: true, oldNum: oldDispNum, read: (f, opt) => STD.dispOf(f, opt), text: (c) => STD.dispText(c),
-    skipped: (f) => (f?.displacement || []).filter((it) => !STD.isLitre(it)) },
+    skipped: (f) => (f?.displacement || []).filter((it) => !STD.isLitre(it)),
+    // Dòng "còn N nguồn … chưa tính" trang in dưới nhóm (doc.unread: NCC bị bỏ hẳn vì không đọc chắc được số).
+    note: (doc) => STD.dispLeftOf(doc?.fields, doc?.unread) },
 };
 // Các số nguồn ghi của một giá trị bản chuẩn: giá trị gộp làm tròn (Khoa 30/11/2026) mang `members`.
 const numsIn = (v) => (v.members ? v.members.map((m) => m.n) : [v.n]);
@@ -117,7 +119,8 @@ export function compare(group, entries, docs, opt = {}) {
     const g = (e.specs || []).find((x) => x.key === G.catKey);
     const r = classify(group, g, docs.get(e.key)?.fields, opt);
     if (!r) continue;
-    rows.push({ key: e.key, model: e.model, suppliers: e.suppliers.length ?? e.suppliers.size, ...r });
+    const left = G.note ? G.note(docs.get(e.key)) : null;
+    rows.push({ key: e.key, model: e.model, suppliers: e.suppliers.length ?? e.suppliers.size, ...r, ...(left ? { left } : {}) });
     counts[r.kind] = (counts[r.kind] || 0) + 1;
   }
   // Model chỉ có ở bản chuẩn (không có ở danh mục): không thể xảy ra khi cùng đầu vào; đếm để lộ lệch dữ liệu.
@@ -149,6 +152,11 @@ export function mdOf({ group = "cyl", counts, rows }, before = null) {
     const hit = rows.filter((r) => r.skipped?.length), kept = hit.filter((r) => !r.newNums.length);
     lines.push("", `Mục bản chuẩn không phải số lít đã chuẩn hoá (không hiện): ${hit.reduce((m, r) => m + r.skipped.length, 0)} mục ở ${hit.length} model; ${kept.length} model không còn số nào nên giữ đường cũ.`);
     lines.push(`Model đường cũ có chữ không đọc ra số: ${rows.filter((r) => r.unread?.length).length}.`);
+  }
+  if (GROUP_DEF[group].note) {
+    const left = rows.filter((r) => r.left);
+    lines.push("", `Dòng "còn N nguồn … chưa tính": ${left.length} model (nguồn thiếu đơn vị ${left.reduce((m, r) => m + r.left.unit, 0)} ở ${left.filter((r) => r.left.unit).length} model; số chưa đọc chắc được ${left.reduce((m, r) => m + r.left.number, 0)} ở ${left.filter((r) => r.left.number).length} model; lý do khác ${left.reduce((m, r) => m + (r.left.other || 0), 0)} ở ${left.filter((r) => r.left.other).length} model).`);
+    for (const r of left.sort((a, b) => (a.key < b.key ? -1 : 1))) lines.push(`- ${r.model}: ${STD.dispLeftText(r.left)}`);
   }
   if (group === "cyl") {
     const lay = (r) => `${r.oldLay.join("/")}→${r.newLay.join("/")}`;
@@ -185,7 +193,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const before = GROUP_DEF[g].round ? compare(g, built.engines, docs, { round: false }) : null;
     const wasKind = new Map((before?.rows || []).map((r) => [r.key, r.kind]));
     mds.push(mdOf(res, before));
-    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), ["key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu\tcu_bo_tri\tmoi_bo_tri\tgop_lam_tron\tloai_truoc_gop", ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText, r.oldLay.join("/"), r.newLay.join("/"), r.merged || "", wasKind.get(r.key) ?? ""].join("\t"))].join("\n") + "\n");
+    const noted = !!GROUP_DEF[g].note; // thêm hai cột cuối cho nhóm có dòng "chưa tính"
+    if (opt("--out")) fs.writeFileSync(path.join(opt("--out"), `${g}.tsv`), [`key\tmodel\tncc\tloai\tcu_chu\tcu_so\tcu_dau\tmoi_so\tmoi_dau\tmoi_chu\tcu_bo_tri\tmoi_bo_tri\tgop_lam_tron\tloai_truoc_gop${noted ? "\tchua_tinh_don_vi\tchua_tinh_so" : ""}`, ...res.rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.texts.join(" ; "), r.oldNums.join(","), r.oldTop ?? "", r.newNums.join(","), r.newTop.join("/"), r.newText, r.oldLay.join("/"), r.newLay.join("/"), r.merged || "", wasKind.get(r.key) ?? "", ...(noted ? [r.left?.unit ?? "", r.left?.number ?? ""] : [])].join("\t"))].join("\n") + "\n");
   }
   const md = mds.join("\n\n");
   console.log(md);

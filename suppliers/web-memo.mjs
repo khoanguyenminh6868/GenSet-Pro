@@ -14,12 +14,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { familyOf } from "./supplier-family.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
 const CAT = globalThis.GenbidCatalog;
-await import(pathToFileURL(path.join(ROOT, "..", "web", "bidprice.js")).href);
-const BP = globalThis.GenbidBidprice;
 
 export const NEG_DAYS = 90, NEG_MAX = 2000, NEG_BYTES = 1 << 20;
 export const PARTS = ["engine", "alternator", "controller", "genset"];
@@ -40,8 +39,8 @@ export function domainOf(u) {
   return p.slice(sld ? -3 : -2).join(".");
 }
 const MAKER_ROLES = new Set(["engine_maker", "alternator_maker", "controller_maker", "genset_oem"]);
-// The maker family of a record (web/bidprice.js familyOf of its names, brands, id); null for most Chinese makers.
-export const familyOfRec = (r) => BP.familyOf(r?.names?.en, ...(r?.brands || r?.names?.brands || []), r?.id) || null;
+// The maker family of a record (supplier-family.mjs familyOf of its names, brands, id); null for most Chinese makers.
+export const familyOfRec = (r) => familyOf(r?.names?.en, ...(r?.brands || r?.names?.brands || []), r?.id) || null;
 // The official domains of a make: the website of every maker record of that family, and the hosts of their tier A
 // sources (a maker's second site: origin-sea.rehlko.com). A record with no family (a Chinese maker): its own only.
 export function officialDomains(rec, suppliers = []) {
@@ -61,7 +60,7 @@ export function officialDomains(rec, suppliers = []) {
 export const isOfficial = (url, rec, suppliers = []) => !!hostOf(url) && officialDomains(rec, suppliers).has(domainOf(url));
 // The make's official page for a part of a configuration (the make the agent wrote, read through familyOf).
 export function officialForMake(url, make, suppliers = []) {
-  const fam = BP.familyOf(make);
+  const fam = familyOf(make);
   if (!fam || !hostOf(url)) return false;
   const rec = suppliers.find((s) => MAKER_ROLES.has(s?.role) && familyOfRec(s) === fam);
   return !!rec && isOfficial(url, rec, suppliers);
