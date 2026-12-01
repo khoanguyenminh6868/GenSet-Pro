@@ -50,11 +50,13 @@ test("QSB5.9-G31: số 3,9 của dòng tự mâu thuẫn rời lá phiếu → 5
   assert.equal(after.all.length - after.kept.length, 0);
 });
 
-test("QSB5-G3: 4,5 L (dòng yingtai tự khớp, cùng số aosif / tecnogen) thắng khi số của dòng tự mâu thuẫn rời lá phiếu", () => {
-  assert.equal(dispVote("QSB5-G3", false).mj, null);
-  const after = dispVote("QSB5-G3");
+test("QSB5-G3: 4,5 L (dòng yingtai tự khớp, cùng số aosif / tecnogen) thắng; số 3.9 của dòng tự mâu thuẫn đã bỏ ở nguồn", () => {
+  // Trước dung-tich-285: dòng aosif n1068 "3.9L" (107 × 124 × 4 = 4,46 L) chia phiếu, chỉ luật hình học mới cho 4,5 thắng.
+  // Khoa 01/12/2026 (N1): `dropspec` dung tích dòng đó → 4,5 thắng cả khi tắt luật, không còn số nào rời lá phiếu.
+  const before = dispVote("QSB5-G3", false), after = dispVote("QSB5-G3");
+  assert.equal(before.mj?.win, 4.5);
   assert.equal(after.mj?.win, 4.5);
-  assert.ok(after.all.length > after.kept.length);
+  assert.ok(!after.all.some(([, x]) => x === 3.9));
 });
 
 test("WP6D180E201: dòng depco tự mâu thuẫn nhưng ghi 6,75 như dòng jianghao tự khớp → số ở lại, 6,75 vẫn thắng (bỏ hẳn thì mất thắng)", () => {
