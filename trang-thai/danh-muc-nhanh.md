@@ -1,5 +1,6 @@
-- 2026-12-01 (UTC): PR 1 XONG (nháp) https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1291 nhánh `danh-muc-luu-tung-ncc`: bản đọc từng NCC + ghi nhớ 5 hàm chuỗi.
-- Giống hệt: md5 build()+origin 8 ca (trống, đủ, 1 NCC đổi / xoá / mới, lưu thiếu + hỏng, thứ tự ngược) = dựng từ đầu origin/main; spec-diff 0 / 65.000.
-- Đo Edge 436 NCC: 1 NCC đổi 27,6 / 28,3 s → 8,2 / 7,0 s; F5 không đổi (1,7 s); lần đầu không đổi rõ (ghi nhớ trong nhiễu).
-- Đang làm: PR 2 nhánh `danh-muc-cho-dong-bo` (chờ catchUp của shim trước khi dựng).
-- Báo cáo (khi xong cả hai): `nghiem-thu/danh-muc-nhanh.md`. Chưa đo trang thật đăng nhập / điện thoại.
+- 2026-12-01 (UTC): DỪNG giữa chừng vì hết hạn mức phiên. Hai PR nháp đã mở, CHƯA xong việc gộp main.
+- PR 1 #1291 `danh-muc-luu-tung-ncc` (bản đọc từng NCC + ghi nhớ hàm chuỗi): md5 8 ca giống hệt + spec-diff 0 trên gốc 3e058ce1 (TRƯỚC khi #1283 vào main). Đo Edge: 1 NCC đổi 27,6/28,3 s → 8,2/7,0 s; F5 1,7 s không đổi; ghi nhớ không thấy lợi ngoài nhiễu.
+- VIỆC CÒN: gộp main (có #1283 bf96cf2d) vào nhánh PR 1, chạy lại so md5 (script `cmp.cjs` trong scratchpad phiên, chép lại từ PR body) + spec-diff + `node --test suppliers/catalog-luu-ncc.test.mjs`, cập nhật PR body.
+- PR 2 #1292 `danh-muc-cho-dong-bo` (chờ catchUp tối đa 90 s rồi mới dựng): test cat-sync 3/3, spec danh mục 134/134; chưa đo thời gian thật.
+- CHƯA: báo cáo `nghiem-thu/danh-muc-nhanh.md`, gỡ worktree wt-dm-ncc / wt-dm-sync / wt-dm-base, kiểm CI hai PR.
+- Câu chờ Khoa: hạn chờ đồng bộ 90 s (đề xuất giữ); bản đọc từng NCC tốn thêm ~54 MB IndexedDB trên máy.
