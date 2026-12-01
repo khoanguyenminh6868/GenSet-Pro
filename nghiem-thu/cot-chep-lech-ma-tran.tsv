@@ -1,0 +1,650 @@
+ncc	n	bang	dong	to_may	model	tan_so_Hz	cot	gia_tri_ghi	so_model_khac_ho_cung_gia_tri	ncc_khac_ghi_cho_dung_ma	danh_gia	muc_can_cu	da_xu_ly	hanh_dong_de_xuat
+victory-generator	114	b23	0	V22F	D226B-3D	50	cyl	3	2	3×5, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b23	0	V22F	D226B-3D	50	bore	105	12	105×120×4	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	0	V22F	D226B-3D	50	stroke	120	12	105×120×4	dung	-	-	khong doc
+victory-generator	114	b23	0	V22F	D226B-3D	50	disp	3.12	2	3.114×1, 3.12×4	dung	-	-	giu
+victory-generator	114	b23	0	V22F	D226B-3D	50	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b23	0	V22F	D226B-3D	50	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b23	0	V22F	D226B-3D	50	fuel(g/kWh)	239	1	200..220 (5 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	0	V22F	D226B-3D	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	0	V22F	D226B-3D	50	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	0	V22F	D226B-3D	50	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	1	V28F	D226B-3D	50	cyl	3	2	3×5, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b23	1	V28F	D226B-3D	50	bore	105	12	105×120×4	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	1	V28F	D226B-3D	50	stroke	120	12	105×120×4	dung	-	-	khong doc
+victory-generator	114	b23	1	V28F	D226B-3D	50	disp	3.12	2	3.114×1, 3.12×4	dung	-	-	giu
+victory-generator	114	b23	1	V28F	D226B-3D	50	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b23	1	V28F	D226B-3D	50	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b23	1	V28F	D226B-3D	50	fuel(g/kWh)	239	1	200..220 (5 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	1	V28F	D226B-3D	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	1	V28F	D226B-3D	50	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	1	V28F	D226B-3D	50	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	2	V36F	TD226B-3D	50	cyl	3	2	3×4, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b23	2	V36F	TD226B-3D	50	bore	105	12	105×120×3	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	2	V36F	TD226B-3D	50	stroke	120	12	105×120×3	dung	-	-	khong doc
+victory-generator	114	b23	2	V36F	TD226B-3D	50	disp	3.12	2	3.114×1, 3.12×3	dung	-	-	giu
+victory-generator	114	b23	2	V36F	TD226B-3D	50	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b23	2	V36F	TD226B-3D	50	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b23	2	V36F	TD226B-3D	50	fuel(g/kWh)	227	10	200..231 (5 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	2	V36F	TD226B-3D	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	2	V36F	TD226B-3D	50	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	2	V36F	TD226B-3D	50	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	3	V45F	WP4D66E200	50	cyl	4	1	4×7, 4L×2	dung	-	-	giu
+victory-generator	114	b23	3	V45F	WP4D66E200	50	bore	105	12	105×130×6	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	3	V45F	WP4D66E200	50	stroke	120	12	105×130×6	sai	-	-	khong doc
+victory-generator	114	b23	3	V45F	WP4D66E200	50	disp	4.16	1	4.5×4	sai	A	-	bo
+victory-generator	114	b23	3	V45F	WP4D66E200	50	oil	10.25	2	10×2, 18×1, 20×1, 28×1, 7.25×1	dung	-	-	giu
+victory-generator	114	b23	3	V45F	WP4D66E200	50	coolant	16.8	2		khong-du-lieu	-	-	giu
+victory-generator	114	b23	3	V45F	WP4D66E200	50	fuel(g/kWh)	225	1	200..220 (6 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	3	V45F	WP4D66E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	3	V45F	WP4D66E200	50	dims	1950 x 1000 x 1450	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	3	V45F	WP4D66E200	50	weight	1020	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	4	V55F	WP4D66E200	50	cyl	4	1	4×7, 4L×2	dung	-	-	giu
+victory-generator	114	b23	4	V55F	WP4D66E200	50	bore	105	12	105×130×6	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	4	V55F	WP4D66E200	50	stroke	120	12	105×130×6	sai	-	-	khong doc
+victory-generator	114	b23	4	V55F	WP4D66E200	50	disp	4.16	1	4.5×4	sai	A	-	bo
+victory-generator	114	b23	4	V55F	WP4D66E200	50	oil	10.25	2	10×2, 18×1, 20×1, 28×1, 7.25×1	dung	-	-	giu
+victory-generator	114	b23	4	V55F	WP4D66E200	50	coolant	16.8	2		khong-du-lieu	-	-	giu
+victory-generator	114	b23	4	V55F	WP4D66E200	50	fuel(g/kWh)	225	1	200..220 (6 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	4	V55F	WP4D66E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	4	V55F	WP4D66E200	50	dims	1950 x 1000 x 1450	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	4	V55F	WP4D66E200	50	weight	1020	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	5	V64F	WP4D100E200	50	cyl	6	9	4×9, 4L×2	sai	A	PR #1295 (dang mo)	bo (PR #1295)
+victory-generator	114	b23	5	V64F	WP4D100E200	50	bore	105	12	105×130×6, 105×118×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	5	V64F	WP4D100E200	50	stroke	120	12	105×130×6, 105×118×1	sai	-	-	khong doc
+victory-generator	114	b23	5	V64F	WP4D100E200	50	disp	6.25	9	4.5×6, 4.1×1	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	5	V64F	WP4D100E200	50	oil	10.25	2	10×3, 12×1, 13×1, 20×1, 28×1	dung	-	-	giu
+victory-generator	114	b23	5	V64F	WP4D100E200	50	coolant	16.8	2	115×1	khong-du-lieu	-	-	giu
+victory-generator	114	b23	5	V64F	WP4D100E200	50	fuel(g/kWh)	227	10	200..258 (6 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	5	V64F	WP4D100E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	5	V64F	WP4D100E200	50	dims	1950 x 1000 x 1450	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	5	V64F	WP4D100E200	50	weight	1200	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	6	V75F	WP4D100E200	50	cyl	6	9	4×9, 4L×2	sai	A	PR #1295 (dang mo)	bo (PR #1295)
+victory-generator	114	b23	6	V75F	WP4D100E200	50	bore	105	12	105×130×6, 105×118×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	6	V75F	WP4D100E200	50	stroke	120	12	105×130×6, 105×118×1	sai	-	-	khong doc
+victory-generator	114	b23	6	V75F	WP4D100E200	50	disp	6.25	9	4.5×6, 4.1×1	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	6	V75F	WP4D100E200	50	oil	10.25	2	10×3, 12×1, 13×1, 20×1, 28×1	dung	-	-	giu
+victory-generator	114	b23	6	V75F	WP4D100E200	50	coolant	16.8	2	115×1	khong-du-lieu	-	-	giu
+victory-generator	114	b23	6	V75F	WP4D100E200	50	fuel(g/kWh)	227	10	200..258 (6 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	6	V75F	WP4D100E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	6	V75F	WP4D100E200	50	dims	1950 x 1000 x 1450	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	6	V75F	WP4D100E200	50	weight	1200	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	7	V88F	WP4D100E200	50	cyl	6	9	4×9, 4L×2	sai	A	PR #1295 (dang mo)	bo (PR #1295)
+victory-generator	114	b23	7	V88F	WP4D100E200	50	bore	105	12	105×130×6, 105×118×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	7	V88F	WP4D100E200	50	stroke	120	12	105×130×6, 105×118×1	sai	-	-	khong doc
+victory-generator	114	b23	7	V88F	WP4D100E200	50	disp	6.25	9	4.5×6, 4.1×1	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	7	V88F	WP4D100E200	50	oil	14	9	10×3, 12×1, 13×1, 20×1, 28×1	sai	A	-	bo
+victory-generator	114	b23	7	V88F	WP4D100E200	50	coolant	25.8	9	115×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	7	V88F	WP4D100E200	50	fuel(g/kWh)	227	10	200..258 (6 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	7	V88F	WP4D100E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	7	V88F	WP4D100E200	50	dims	2300 x 1000 x 1600	4		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	7	V88F	WP4D100E200	50	weight	1200	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	8	V100F	WP4D118E200	50	cyl	6	9	4L×1	sai	A	PR #1295 (dang mo)	bo (PR #1295)
+victory-generator	114	b23	8	V100F	WP4D118E200	50	bore	105	12	105×130×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	8	V100F	WP4D118E200	50	stroke	120	12	105×130×1	sai	-	-	khong doc
+victory-generator	114	b23	8	V100F	WP4D118E200	50	disp	6.25	9	6.75×1	sai	A1	PR #1293 (da bo)	giu
+victory-generator	114	b23	8	V100F	WP4D118E200	50	oil	14	9		sai-theo-khoi	A2	-	bo
+victory-generator	114	b23	8	V100F	WP4D118E200	50	coolant	25.8	9		nghi-theo-khoi	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	8	V100F	WP4D118E200	50	fuel(g/kWh)	227	10	200..200 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	8	V100F	WP4D118E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	8	V100F	WP4D118E200	50	dims	2300 x 1000 x 1600	4		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	8	V100F	WP4D118E200	50	weight	1450	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	9	V110F	WP6D132E200	50	cyl	6	9	6×14, 6L×4, 6 in line×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b23	9	V110F	WP6D132E200	50	bore	105	12	105×130×16	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	9	V110F	WP6D132E200	50	stroke	120	12	105×130×16	sai	-	-	khong doc
+victory-generator	114	b23	9	V110F	WP6D132E200	50	disp	6.25	9	6.8×1, 6.75L×1, 6.75×7	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	9	V110F	WP6D132E200	50	oil	14	9	18×5, 22×1, 35×1	sai	A	-	bo
+victory-generator	114	b23	9	V110F	WP6D132E200	50	coolant	25.8	9	148×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	9	V110F	WP6D132E200	50	fuel(g/kWh)	227	10	200..231 (7 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	9	V110F	WP6D132E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	9	V110F	WP6D132E200	50	dims	2300 x 1000 x 1600	4		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	9	V110F	WP6D132E200	50	weight	1560	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	10	V132F	WP6D152E200	50	cyl	6	9	6×14, 6L×4, 6 in line×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b23	10	V132F	WP6D152E200	50	bore	105	12	105×130×15, 126×130×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	10	V132F	WP6D152E200	50	stroke	120	12	105×130×15, 126×130×1	sai	-	-	khong doc
+victory-generator	114	b23	10	V132F	WP6D152E200	50	disp	6.25	9	6.8×1, 6.75L×1, 6.75×9	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	10	V132F	WP6D152E200	50	oil	14	9	16×2, 18×5, 22×1, 35×1, 39×1	sai	A	-	bo
+victory-generator	114	b23	10	V132F	WP6D152E200	50	coolant	25.8	9	160×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	10	V132F	WP6D152E200	50	fuel(g/kWh)	227	10	199..231 (9 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	10	V132F	WP6D152E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	10	V132F	WP6D152E200	50	dims	2300 x 1000 x 1600	4		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	10	V132F	WP6D152E200	50	weight	1700	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	11	V176F	WP10D200E200	50	cyl	6	9	6×15, 6L×3, 6 Inline×1, 6 in line×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b23	11	V176F	WP10D200E200	50	bore	105	12	126×130×18	sai	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	11	V176F	WP10D200E200	50	stroke	120	12	126×130×18	sai	-	-	khong doc
+victory-generator	114	b23	11	V176F	WP10D200E200	50	disp	6.25	9	9.7×1, 9.7L×1, 9.726×7, 9.73×2, 9.72×1, 9.726L×1	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	11	V176F	WP10D200E200	50	oil	14	9	20×1, 22×1, 23×1, 24×4, 35×1	sai	A	-	bo
+victory-generator	114	b23	11	V176F	WP10D200E200	50	coolant	25.8	9	160×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	11	V176F	WP10D200E200	50	fuel(g/kWh)	227	10	194..220 (8 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	11	V176F	WP10D200E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	11	V176F	WP10D200E200	50	dims	2500 x 1000 x 1600	1		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	11	V176F	WP10D200E200	50	weight	2000	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	12	V220F	WP10D238E200	50	cyl	6	9	6×15, 6L×4, 6 Inline×1, 6 in line×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b23	12	V220F	WP10D238E200	50	bore	105	12	126×130×18	sai	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	12	V220F	WP10D238E200	50	stroke	120	12	126×130×18	sai	-	-	khong doc
+victory-generator	114	b23	12	V220F	WP10D238E200	50	disp	6.25	9	9.7×1, 9.7L×1, 9.726×7, 9.73×2, 9.72×1, 9.726L×2	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	12	V220F	WP10D238E200	50	oil	14	9	22×2, 23×1, 24×4, 35×1	sai	A	-	bo
+victory-generator	114	b23	12	V220F	WP10D238E200	50	coolant	25.8	9	210×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	12	V220F	WP10D238E200	50	fuel(g/kWh)	227	10	198..218 (6 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	12	V220F	WP10D238E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	12	V220F	WP10D238E200	50	dims	2800 x 1100 x 1800	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	12	V220F	WP10D238E200	50	weight	2300	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	13	V240F	WP10D264E200	50	cyl	6	9	6×15, 6L×1, 6 Inline×1, 6 in line×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b23	13	V240F	WP10D264E200	50	bore	105	12	126×130×16	sai	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	13	V240F	WP10D264E200	50	stroke	120	12	126×130×16	sai	-	-	khong doc
+victory-generator	114	b23	13	V240F	WP10D264E200	50	disp	6.25	9	9.7L×1, 9.726×6, 9.72×1, 9.726L×1, 9.73×1	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	13	V240F	WP10D264E200	50	oil	14	9	22×2, 23×1, 24×3, 35×1	sai	A	-	bo
+victory-generator	114	b23	13	V240F	WP10D264E200	50	coolant	25.8	9	210×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	13	V240F	WP10D264E200	50	fuel(g/kWh)	227	10	199..218 (6 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	13	V240F	WP10D264E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	13	V240F	WP10D264E200	50	dims	2800 x 1100 x 1800	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	13	V240F	WP10D264E200	50	weight	2400	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	14	V280F	WP12D317E200	50	cyl	6	9	6×10, 6L×3, 6 in line×1	dung	-	-	giu
+victory-generator	114	b23	14	V280F	WP12D317E200	50	bore	105	12	126×155×8, 126×130×2, 125×155×1	sai	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	14	V280F	WP12D317E200	50	stroke	120	12	126×155×8, 126×130×2, 125×155×1	sai	-	-	khong doc
+victory-generator	114	b23	14	V280F	WP12D317E200	50	disp	6.25	9	9.726×1, 9.73×1, 11.59×1, 11.596×3	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	14	V280F	WP12D317E200	50	oil	14	9	22×1, 24×3, 28×1, 38×1	sai	A	-	bo
+victory-generator	114	b23	14	V280F	WP12D317E200	50	coolant	25.8	9	230×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	14	V280F	WP12D317E200	50	fuel(g/kWh)	227	10	198..220 (6 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	14	V280F	WP12D317E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	14	V280F	WP12D317E200	50	dims	2900 x 1100 x 1800	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	14	V280F	WP12D317E200	50	weight	2500	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b23	15	V350F	WP13D385E200	50	cyl	6	9	6×15, 6L×3, 6 in line×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b23	15	V350F	WP13D385E200	50	bore	105	12	127×165×15, 126×155×1	sai	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b23	15	V350F	WP13D385E200	50	stroke	120	12	127×165×15, 126×155×1	sai	-	-	khong doc
+victory-generator	114	b23	15	V350F	WP13D385E200	50	disp	6.25	9	12.5×1, 12.54L×2, 12.54×9, 12.54 L×1	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b23	15	V350F	WP13D385E200	50	oil	14	9	28×1, 33×1, 36×5, 48×1	sai	A	-	bo
+victory-generator	114	b23	15	V350F	WP13D385E200	50	coolant	25.8	9	230×1	nghi-sai	B	-	tuy-chon (can Khoa)
+victory-generator	114	b23	15	V350F	WP13D385E200	50	fuel(g/kWh)	227	10	197..230 (8 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b23	15	V350F	WP13D385E200	50	start	24 V	12		lap-hop-le	-	-	giu
+victory-generator	114	b23	15	V350F	WP13D385E200	50	dims	2900 x 1100 x 1800	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b23	15	V350F	WP13D385E200	50	weight	2650	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	0	V22F	D226B-3D	60	cyl	3	2	3×5, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b24	0	V22F	D226B-3D	60	bore	105	8	105×120×4	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	0	V22F	D226B-3D	60	stroke	120	8	105×120×4	dung	-	-	khong doc
+victory-generator	114	b24	0	V22F	D226B-3D	60	disp	3.12	2	3.114×1, 3.12×4	dung	-	-	giu
+victory-generator	114	b24	0	V22F	D226B-3D	60	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b24	0	V22F	D226B-3D	60	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b24	0	V22F	D226B-3D	60	fuel(g/kWh)	239	1	200..220 (5 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	0	V22F	D226B-3D	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	0	V22F	D226B-3D	60	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	0	V22F	D226B-3D	60	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	1	V28F	D226B-3D	60	cyl	3	2	3×5, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b24	1	V28F	D226B-3D	60	bore	105	8	105×120×4	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	1	V28F	D226B-3D	60	stroke	120	8	105×120×4	dung	-	-	khong doc
+victory-generator	114	b24	1	V28F	D226B-3D	60	disp	3.12	2	3.114×1, 3.12×4	dung	-	-	giu
+victory-generator	114	b24	1	V28F	D226B-3D	60	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b24	1	V28F	D226B-3D	60	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b24	1	V28F	D226B-3D	60	fuel(g/kWh)	239	1	200..220 (5 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	1	V28F	D226B-3D	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	1	V28F	D226B-3D	60	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	1	V28F	D226B-3D	60	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	2	V33F	D226B-3D	60	cyl	3	2	3×5, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b24	2	V33F	D226B-3D	60	bore	105	8	105×120×4	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	2	V33F	D226B-3D	60	stroke	120	8	105×120×4	dung	-	-	khong doc
+victory-generator	114	b24	2	V33F	D226B-3D	60	disp	3.12	2	3.114×1, 3.12×4	dung	-	-	giu
+victory-generator	114	b24	2	V33F	D226B-3D	60	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b24	2	V33F	D226B-3D	60	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b24	2	V33F	D226B-3D	60	fuel(g/kWh)	239	1	200..220 (5 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	2	V33F	D226B-3D	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	2	V33F	D226B-3D	60	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	2	V33F	D226B-3D	60	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	3	V45F	TD226B-3D	60	cyl	3	2	3×4, 4×1, 3L×3	dung	-	-	giu
+victory-generator	114	b24	3	V45F	TD226B-3D	60	bore	105	8	105×120×3	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	3	V45F	TD226B-3D	60	stroke	120	8	105×120×3	dung	-	-	khong doc
+victory-generator	114	b24	3	V45F	TD226B-3D	60	disp	3.12	2	3.114×1, 3.12×3	dung	-	-	giu
+victory-generator	114	b24	3	V45F	TD226B-3D	60	oil	7.75	2	10×1, 11×1, 18×1, 7.25×2	dung	-	-	giu
+victory-generator	114	b24	3	V45F	TD226B-3D	60	coolant	15.5	2		khong-du-lieu	-	-	giu
+victory-generator	114	b24	3	V45F	TD226B-3D	60	fuel(g/kWh)	227	6	200..231 (5 gia tri)	dung	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	3	V45F	TD226B-3D	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	3	V45F	TD226B-3D	60	dims	1650 x 900 x 1400	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	3	V45F	TD226B-3D	60	weight	780	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	4	V55F	WP4D66E201	60	cyl	4	1	4×1	dung	-	-	giu
+victory-generator	114	b24	4	V55F	WP4D66E201	60	bore	105	8	105×130×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	4	V55F	WP4D66E201	60	stroke	120	8	105×130×1	sai	-	-	khong doc
+victory-generator	114	b24	4	V55F	WP4D66E201	60	disp	4.16	1	4.5×1	sai	A1	-	bo
+victory-generator	114	b24	4	V55F	WP4D66E201	60	oil	10.25	1	10×1	dung	-	-	giu
+victory-generator	114	b24	4	V55F	WP4D66E201	60	coolant	16.8	1		khong-du-lieu	-	-	giu
+victory-generator	114	b24	4	V55F	WP4D66E201	60	fuel(g/kWh)	225	1	210..210 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	4	V55F	WP4D66E201	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	4	V55F	WP4D66E201	60	dims	1950 x 1000 x 1450	1		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	4	V55F	WP4D66E201	60	weight	1150	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	5	V88F	WP4D100E201	60	cyl	6	5	4×1	sai	A	PR #1295 (dang mo)	bo (PR #1295)
+victory-generator	114	b24	5	V88F	WP4D100E201	60	bore	105	8	105×130×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	5	V88F	WP4D100E201	60	stroke	120	8	105×130×1	sai	-	-	khong doc
+victory-generator	114	b24	5	V88F	WP4D100E201	60	disp	6.25	5	4.5×1	sai	A1	PR #1293 (da bo)	giu
+victory-generator	114	b24	5	V88F	WP4D100E201	60	oil	14	5	10×1	sai	A1	-	bo
+victory-generator	114	b24	5	V88F	WP4D100E201	60	coolant	25.8	5		nghi-theo-khoi	B	-	tuy-chon (can Khoa)
+victory-generator	114	b24	5	V88F	WP4D100E201	60	fuel(g/kWh)	227	6	205..205 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	5	V88F	WP4D100E201	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	5	V88F	WP4D100E201	60	dims	2300 x 1000 x 1600	3		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	5	V88F	WP4D100E201	60	weight	1450	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	6	V110F	WP4D118E201	60	cyl	6	5	4×1	sai	A	PR #1295 (dang mo)	bo (PR #1295)
+victory-generator	114	b24	6	V110F	WP4D118E201	60	bore	105	8	105×130×1	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	6	V110F	WP4D118E201	60	stroke	120	8	105×130×1	sai	-	-	khong doc
+victory-generator	114	b24	6	V110F	WP4D118E201	60	disp	6.25	5	4.5×1	sai	A1	PR #1293 (da bo)	giu
+victory-generator	114	b24	6	V110F	WP4D118E201	60	oil	14	5	10×1	sai	A1	-	bo
+victory-generator	114	b24	6	V110F	WP4D118E201	60	coolant	25.8	5		nghi-theo-khoi	B	-	tuy-chon (can Khoa)
+victory-generator	114	b24	6	V110F	WP4D118E201	60	fuel(g/kWh)	227	6	205..205 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	6	V110F	WP4D118E201	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	6	V110F	WP4D118E201	60	dims	2300 x 1000 x 1600	3		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	6	V110F	WP4D118E201	60	weight	1450	2		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	7	V120F	WP6D132E201	60	cyl	6	5	6×4, 6L×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b24	7	V120F	WP6D132E201	60	bore	105	8	105×130×5	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	7	V120F	WP6D132E201	60	stroke	120	8	105×130×5	sai	-	-	khong doc
+victory-generator	114	b24	7	V120F	WP6D132E201	60	disp	6.25	5	6.8×1, 6.75×3	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b24	7	V120F	WP6D132E201	60	oil	14	5	18×1	sai	A1	-	bo
+victory-generator	114	b24	7	V120F	WP6D132E201	60	coolant	25.8	5		nghi-theo-khoi	B	-	tuy-chon (can Khoa)
+victory-generator	114	b24	7	V120F	WP6D132E201	60	fuel(g/kWh)	227	6	205..205 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	7	V120F	WP6D132E201	60	start	24 V	6		lap-hop-le	-	-	giu
+victory-generator	114	b24	7	V120F	WP6D132E201	60	dims	2300 x 1000 x 1600	3		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	7	V120F	WP6D132E201	60	weight	1600	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	8	V140F	WP6D158E201	60	cyl	6	5	6×4, 6L×1, 6 L×1	dung	-	-	giu
+victory-generator	114	b24	8	V140F	WP6D158E201	60	bore	105	8	105×130×5	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	8	V140F	WP6D158E201	60	stroke	120	8	105×130×5	sai	-	-	khong doc
+victory-generator	114	b24	8	V140F	WP6D158E201	60	disp	6.25	5	6.8×1, 6.75×3	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b24	8	V140F	WP6D158E201	60	oil	14	5	18×1	sai	A1	-	bo
+victory-generator	114	b24	8	V140F	WP6D158E201	60	coolant	25.8	5		nghi-theo-khoi	B	-	tuy-chon (can Khoa)
+victory-generator	114	b24	8	V140F	WP6D158E201	60	fuel(g/kWh)	227	6	205..205 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	8	V140F	WP6D158E201	60	start	24V	2		lap-hop-le	-	-	giu
+victory-generator	114	b24	8	V140F	WP6D158E201	60	dims	2300x 1000 x 1600	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	8	V140F	WP6D158E201	60	weight	1750	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+victory-generator	114	b24	9	V160F	WP6D180E201	60	cyl	6	5	6×4, 6L×1	dung	-	-	giu
+victory-generator	114	b24	9	V160F	WP6D180E201	60	bore	105	8	105×130×5	dung	-	-	khong doc (khong co khoa 'bore' trong ban doc)
+victory-generator	114	b24	9	V160F	WP6D180E201	60	stroke	120	8	105×130×5	sai	-	-	khong doc
+victory-generator	114	b24	9	V160F	WP6D180E201	60	disp	6.25	5	6.8×1, 6.75×2	sai	A	PR #1293 (da bo)	giu
+victory-generator	114	b24	9	V160F	WP6D180E201	60	oil	14	5	18×1	sai	A1	-	bo
+victory-generator	114	b24	9	V160F	WP6D180E201	60	coolant	25.8	5		nghi-theo-khoi	B	-	tuy-chon (can Khoa)
+victory-generator	114	b24	9	V160F	WP6D180E201	60	fuel(g/kWh)	227	6	210..210 (1 gia tri)	lech-nhe	C	-	giu (thieu can cu: g/kWh gan nhau giua dong co cung ho la hop le)
+victory-generator	114	b24	9	V160F	WP6D180E201	60	start	24V	2		lap-hop-le	-	-	giu
+victory-generator	114	b24	9	V160F	WP6D180E201	60	dims	2300x 1000 x 1600	2		khong-co-can-cu-sai	-	-	giu (doi theo nhom khung 1650/1950/2300/2500/2800/2900, tang theo cong suat)
+victory-generator	114	b24	9	V160F	WP6D180E201	60	weight	1800	1		khong-co-can-cu-sai	-	-	giu (tang theo cong suat; 3 dong V64F/V75F/V88F cung 1200 la cung khung)
+agestar	104	b5	0	GC30(S)	4B3.9-G1	60	disp	3.9		3.9×11, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	0	GC30(S)	4B3.9-G1	60	alt	ASG184G			khong-co-can-cu-sai	-	giong dong 0 b4	giu
+agestar	104	b5	0	GC30(S)	4B3.9-G1	60	dims	2150*1000*1250			khong-co-can-cu-sai	-	giong dong 0 b4	giu
+agestar	104	b5	0	GC30(S)	4B3.9-G1	60	weight	1000			khong-co-can-cu-sai	-	giong dong 0 b4	giu
+agestar	104	b5	1	GC30(S)	4B3.9-G2	60	disp	3.9		3.9×15, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	1	GC30(S)	4B3.9-G2	60	alt	ASG184G			khong-co-can-cu-sai	-	giong dong 1 b4	giu
+agestar	104	b5	1	GC30(S)	4B3.9-G2	60	dims	2250*1000*1250			khong-co-can-cu-sai	-	giong dong 1 b4	giu
+agestar	104	b5	1	GC30(S)	4B3.9-G2	60	weight	1000			khong-co-can-cu-sai	-	giong dong 1 b4	giu
+agestar	104	b5	2	GC34(S)	4B3.9-G1	60	disp	3.9		3.9×11, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	2	GC34(S)	4B3.9-G1	60	alt	ASG184H			trung-dong-khac	B	giong dong 2 b4	giu
+agestar	104	b5	2	GC34(S)	4B3.9-G1	60	dims	2250*1000*1250			trung-dong-khac	B	giong dong 2 b4	giu
+agestar	104	b5	2	GC34(S)	4B3.9-G1	60	weight	1330			trung-dong-khac	B	giong dong 2 b4	giu
+agestar	104	b5	3	GC34(S)	4B3.9-G2	60	disp	3.9		3.9×15, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	3	GC34(S)	4B3.9-G2	60	alt	ASG184H			trung-dong-khac	B	giong dong 3 b4	giu
+agestar	104	b5	3	GC34(S)	4B3.9-G2	60	dims	2250*1000*1250			trung-dong-khac	B	giong dong 3 b4	giu
+agestar	104	b5	3	GC34(S)	4B3.9-G2	60	weight	1330			trung-dong-khac	B	giong dong 3 b4	giu
+agestar	104	b5	4	GC50(S)	4BT3.9-G1	60	disp	3.9		3.9×10, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	4	GC50(S)	4BT3.9-G1	60	alt	ASG224D			khong-co-can-cu-sai	-	giong dong 4 b4	giu
+agestar	104	b5	4	GC50(S)	4BT3.9-G1	60	dims	2250*1000*1250			khong-co-can-cu-sai	-	giong dong 4 b4	giu
+agestar	104	b5	4	GC50(S)	4BT3.9-G1	60	weight	1450			khong-co-can-cu-sai	-	giong dong 4 b4	giu
+agestar	104	b5	5	GC50(S)	4BT3.9-G2	60	disp	3.9		3.9×16, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	5	GC50(S)	4BT3.9-G2	60	alt	ASG224E			trung-dong-khac	B	giong dong 5 b4	giu
+agestar	104	b5	5	GC50(S)	4BT3.9-G2	60	dims	2250*1000*1250			trung-dong-khac	B	giong dong 5 b4	giu
+agestar	104	b5	5	GC50(S)	4BT3.9-G2	60	weight	1450			trung-dong-khac	B	giong dong 5 b4	giu
+agestar	104	b5	6	GC55(S)	4BT3.9-G 1	60	disp	3.9		3.9×10, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	6	GC55(S)	4BT3.9-G 1	60	alt	ASG224F			khong-co-can-cu-sai	-	giong dong 6 b4	giu
+agestar	104	b5	6	GC55(S)	4BT3.9-G 1	60	dims	2400*1000*1250			khong-co-can-cu-sai	-	giong dong 6 b4	giu
+agestar	104	b5	6	GC55(S)	4BT3.9-G 1	60	weight	1550			khong-co-can-cu-sai	-	giong dong 6 b4	giu
+agestar	104	b5	7	GC55(S)	4BT3.9-G2	60	disp	3.9		3.9×16, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	7	GC55(S)	4BT3.9-G2	60	alt	ASG224G			trung-dong-khac	B	giong dong 7 b4	giu
+agestar	104	b5	7	GC55(S)	4BT3.9-G2	60	dims	2400*1000*1250			trung-dong-khac	B	giong dong 7 b4	giu
+agestar	104	b5	7	GC55(S)	4BT3.9-G2	60	weight	1650			trung-dong-khac	B	giong dong 7 b4	giu
+agestar	104	b5	8	GC66(S)	4BTA3.9-G2	60	disp	5.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	8	GC66(S)	4BTA3.9-G2	60	alt	ASG224G			khong-co-can-cu-sai	-	giong dong 8 b4	giu
+agestar	104	b5	8	GC66(S)	4BTA3.9-G2	60	dims	2750*1020*1550			khong-co-can-cu-sai	-	giong dong 8 b4	giu
+agestar	104	b5	8	GC66(S)	4BTA3.9-G2	60	weight	1830			khong-co-can-cu-sai	-	giong dong 8 b4	giu
+agestar	104	b5	9	GC75(S)	4BTA3.9-G2	60	disp	5.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	9	GC75(S)	4BTA3.9-G2	60	alt	ASG274C			nghi-chep	A2	giong dong 9 b4	bo
+agestar	104	b5	9	GC75(S)	4BTA3.9-G2	60	dims	2750*1020*1550			nghi-chep	A2	giong dong 9 b4	bo
+agestar	104	b5	9	GC75(S)	4BTA3.9-G2	60	weight	1830			nghi-chep	A2	giong dong 9 b4	bo
+agestar	104	b5	10	GC94(S)	6BT5.9-G1	60	disp	5.9		5.9×7, 5.9L×1, 5.88×2, 5.88L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	10	GC94(S)	6BT5.9-G1	60	alt	ASG274C			khong-co-can-cu-sai	-	giong dong 10 b4	giu
+agestar	104	b5	10	GC94(S)	6BT5.9-G1	60	dims	2750*1020*1550			khong-co-can-cu-sai	-	giong dong 10 b4	giu
+agestar	104	b5	10	GC94(S)	6BT5.9-G1	60	weight	1860			khong-co-can-cu-sai	-	giong dong 10 b4	giu
+agestar	104	b5	11	GC110(S)	6BT5.9-G1	60	disp	5.9		5.9×7, 5.9L×1, 5.88×2, 5.88L×1	dung	-	da bo (#1293)	-
+agestar	104	b5	11	GC110(S)	6BT5.9-G1	60	alt	ASG274C			khong-co-can-cu-sai	-	giong dong 11 b4	giu
+agestar	104	b5	11	GC110(S)	6BT5.9-G1	60	dims	2750*1020*1550			khong-co-can-cu-sai	-	giong dong 11 b4	giu
+agestar	104	b5	11	GC110(S)	6BT5.9-G1	60	weight	1860			khong-co-can-cu-sai	-	giong dong 11 b4	giu
+agestar	104	b5	12	GC121(S)	6BT5.9-G2	60	disp	5.9		5.9×17, 5.9L×1, 5.88×2, 5.88L×1	dung	-	con trong ban doc	-
+agestar	104	b5	12	GC121(S)	6BT5.9-G2	60	alt	ASG274D			trung-dong-khac	B	giong dong 12 b4	giu
+agestar	104	b5	12	GC121(S)	6BT5.9-G2	60	dims	2800*1020*1550			trung-dong-khac	B	giong dong 12 b4	giu
+agestar	104	b5	12	GC121(S)	6BT5.9-G2	60	weight	1900			trung-dong-khac	B	giong dong 12 b4	giu
+agestar	104	b5	13	GC138(S)	6BTA5.9-G2	60	disp	8.3		5.9×19, 5.9L×1, 5.88×1, 5.88L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	13	GC138(S)	6BTA5.9-G2	60	alt	ASG274E			nghi-chep	A2	giong dong 13 b4	bo
+agestar	104	b5	13	GC138(S)	6BTA5.9-G2	60	dims	3200*1130*1600			nghi-chep	A2	giong dong 13 b4	bo
+agestar	104	b5	13	GC138(S)	6BTA5.9-G2	60	weight	2000			nghi-chep	A2	giong dong 13 b4	bo
+agestar	104	b5	14	GC151(S)	6BT AA5.9-G2	60	disp	8.3		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	14	GC151(S)	6BT AA5.9-G2	60	alt	ASG274F			nghi-chep	A2	giong dong 14 b4	bo
+agestar	104	b5	14	GC151(S)	6BT AA5.9-G2	60	dims	3250*1130*1600			nghi-chep	A2	giong dong 14 b4	bo
+agestar	104	b5	14	GC151(S)	6BT AA5.9-G2	60	weight	2150			nghi-chep	A2	giong dong 14 b4	bo
+agestar	104	b5	15	GC162(S)	6BTAA5.9-G2	60	disp	8.3		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	15	GC162(S)	6BTAA5.9-G2	60	alt	ASG274G			nghi-chep	A2	giong dong 15 b4	bo
+agestar	104	b5	15	GC162(S)	6BTAA5.9-G2	60	dims	3300*1150*1650			nghi-chep	A2	giong dong 15 b4	bo
+agestar	104	b5	15	GC162(S)	6BTAA5.9-G2	60	weight	2250			nghi-chep	A2	giong dong 15 b4	bo
+agestar	104	b5	16	GC186(S)	6CTA8.3-G2	60	disp	8.9		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	16	GC186(S)	6CTA8.3-G2	60	alt	ASG274G			nghi-chep	A2	giong dong 16 b4	bo
+agestar	104	b5	16	GC186(S)	6CTA8.3-G2	60	dims	3300*1150*1650			nghi-chep	A2	giong dong 16 b4	bo
+agestar	104	b5	16	GC186(S)	6CTA8.3-G2	60	weight	2350			nghi-chep	A2	giong dong 16 b4	bo
+agestar	104	b5	17	GC198(S)	6CTA8.3-G2	60	disp	8.9		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	17	GC198(S)	6CTA8.3-G2	60	alt	ASG274H			sai	A	giong dong 17 b4	bo
+agestar	104	b5	17	GC198(S)	6CTA8.3-G2	60	dims	3300*1150*1650			sai	A	giong dong 17 b4	bo
+agestar	104	b5	17	GC198(S)	6CTA8.3-G2	60	weight	2400			sai	A	giong dong 17 b4	bo
+agestar	104	b5	18	GC220(S)	6CTA8.3-G2	60	disp	13		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	18	GC220(S)	6CTA8.3-G2	60	alt	ASG274J			nghi-chep	A2	giong dong 18 b4	bo
+agestar	104	b5	18	GC220(S)	6CTA8.3-G2	60	dims	3700*1300*1900			nghi-chep	A2	giong dong 18 b4	bo
+agestar	104	b5	18	GC220(S)	6CTA8.3-G2	60	weight	2690			nghi-chep	A2	giong dong 18 b4	bo
+agestar	104	b5	19	GC248(S)	6CTAA8.3-G2	60	disp	14		8.3×20, 8.3L×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	19	GC248(S)	6CTAA8.3-G2	60	alt	ASG274K			nghi-chep	A2	giong dong 19 b4	bo
+agestar	104	b5	19	GC248(S)	6CTAA8.3-G2	60	dims	3800*1300*1950			nghi-chep	A2	giong dong 19 b4	bo
+agestar	104	b5	19	GC248(S)	6CTAA8.3-G2	60	weight	3000			nghi-chep	A2	giong dong 19 b4	bo
+agestar	104	b5	20	GC309(S)	6LT AA8.9-G2	60	disp	14		8.9×18, 8.9L×2, 8.3×3, 8.90L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	20	GC309(S)	6LT AA8.9-G2	60	alt	ASG274K			nghi-chep	A2	giong dong 20 b4	bo
+agestar	104	b5	20	GC309(S)	6LT AA8.9-G2	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 20 b4	bo
+agestar	104	b5	20	GC309(S)	6LT AA8.9-G2	60	weight	3000			nghi-chep	A2	giong dong 20 b4	bo
+agestar	104	b5	21	GC330(S)	NTA855-G1	60	disp	13		14×9	sai	-	da bo (#1293)	-
+agestar	104	b5	21	GC330(S)	NTA855-G1	60	alt	ASG274K			nghi-chep	A2	giong dong 21 b4	bo
+agestar	104	b5	21	GC330(S)	NTA855-G1	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 21 b4	bo
+agestar	104	b5	21	GC330(S)	NTA855-G1	60	weight	3500			nghi-chep	A2	giong dong 21 b4	bo
+agestar	104	b5	22	GC385(S)	NTA855-G1B	60	disp	13		14×16, 14.0×3, 10.8×1	sai	-	da bo (#1293)	-
+agestar	104	b5	22	GC385(S)	NTA855-G1B	60	alt	ASG444D			nghi-chep	A2	giong dong 22 b4	bo
+agestar	104	b5	22	GC385(S)	NTA855-G1B	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 22 b4	bo
+agestar	104	b5	22	GC385(S)	NTA855-G1B	60	weight	3700			nghi-chep	A2	giong dong 22 b4	bo
+agestar	104	b5	23	GC440(S)	NTA855-G3	60	disp	13		14×7	sai	-	da bo (#1293)	-
+agestar	104	b5	23	GC440(S)	NTA855-G3	60	alt	ASG444D			nghi-chep	A2	giong dong 23 b4	bo
+agestar	104	b5	23	GC440(S)	NTA855-G3	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 23 b4	bo
+agestar	104	b5	23	GC440(S)	NTA855-G3	60	weight	3700			nghi-chep	A2	giong dong 23 b4	bo
+agestar	104	b5	24	GC413(S)	KTA19-G2	60	disp	13		19×3, 18.9×7, 14.5L×1, 14.0×1	sai	-	da bo (#1293)	-
+agestar	104	b5	24	GC413(S)	KTA19-G2	60	alt	ASG444D			sai	A	giong dong 24 b4	bo
+agestar	104	b5	24	GC413(S)	KTA19-G2	60	dims	4600*1630*2350			sai	A	giong dong 24 b4	bo
+agestar	104	b5	24	GC413(S)	KTA19-G2	60	weight	3750			sai	A	giong dong 24 b4	bo
+agestar	104	b5	25	GC500(S)	KTA19-G3	60	disp	13		19×9, 18.9×15, 19 L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	25	GC500(S)	KTA19-G3	60	alt	ASG444E			sai	A	giong dong 25 b4	bo
+agestar	104	b5	25	GC500(S)	KTA19-G3	60	dims	4600*1630*2350			sai	A	giong dong 25 b4	bo
+agestar	104	b5	25	GC500(S)	KTA19-G3	60	weight	3800			sai	A	giong dong 25 b4	bo
+agestar	104	b5	26	GC578(S)	KTA19-G3	60	disp	13		19×9, 18.9×15, 19 L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	26	GC578(S)	KTA19-G3	60	alt	ASG444FS			nghi-chep	A2	giong dong 26 b4	bo
+agestar	104	b5	26	GC578(S)	KTA19-G3	60	dims	4600*1630*2350			nghi-chep	A2	giong dong 26 b4	bo
+agestar	104	b5	26	GC578(S)	KTA19-G3	60	weight	4200			nghi-chep	A2	giong dong 26 b4	bo
+agestar	104	b5	27	GC624(S)	KTA19-G3A	60	disp	13		19×10, 18.9×10, 19L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	27	GC624(S)	KTA19-G3A	60	alt	ASG444F			nghi-chep	A2	giong dong 27 b4	bo
+agestar	104	b5	27	GC624(S)	KTA19-G3A	60	dims	4700*1630*2400			nghi-chep	A2	giong dong 27 b4	bo
+agestar	104	b5	27	GC624(S)	KTA19-G3A	60	weight	4450			nghi-chep	A2	giong dong 27 b4	bo
+agestar	104	b5	28	GC624(S)	KTA19-G4	60	disp	13		13×1, 19×6, 18.9×9, 19L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	28	GC624(S)	KTA19-G4	60	alt	ASG544C			nghi-chep	A2	giong dong 28 b4	bo
+agestar	104	b5	28	GC624(S)	KTA19-G4	60	dims	4700*1630*2400			nghi-chep	A2	giong dong 28 b4	bo
+agestar	104	b5	28	GC624(S)	KTA19-G4	60	weight	4600			nghi-chep	A2	giong dong 28 b4	bo
+agestar	104	b5	29	GC718(S)	KTAA19-G5	60	disp	18.9		19×8, 18.9×10	dung	-	con trong ban doc	-
+agestar	104	b5	29	GC718(S)	KTAA19-G5	60	alt	ASG544D			trung-dong-khac	B	giong dong 29 b4	giu
+agestar	104	b5	29	GC718(S)	KTAA19-G5	60	dims	4700*1630*2400			trung-dong-khac	B	giong dong 29 b4	giu
+agestar	104	b5	29	GC718(S)	KTAA19-G5	60	weight	4700			trung-dong-khac	B	giong dong 29 b4	giu
+agestar	104	b5	30	GC749(S)	KTAA19-G6A	60	disp	18.9		19×9, 18.9×12, 19L×1	dung	-	con trong ban doc	-
+agestar	104	b5	30	GC749(S)	KTAA19-G6A	60	alt	ASG544D			khong-co-can-cu-sai	-	giong dong 30 b4	giu
+agestar	104	b5	30	GC749(S)	KTAA19-G6A	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	30	GC749(S)	KTAA19-G6A	60	weight	4850			khong-co-can-cu-sai	-	giong dong 30 b4	giu
+agestar	104	b5	31	GC825(S)	KT38-G	60	disp	18.9		38×3, 37.8×6, 18.9×1	sai	-	da bo (#1293)	-
+agestar	104	b5	31	GC825(S)	KT38-G	60	alt	ASG544E			khong-co-can-cu-sai	-	giong dong 31 b4	giu
+agestar	104	b5	31	GC825(S)	KT38-G	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	31	GC825(S)	KT38-G	60	weight	5050			khong-co-can-cu-sai	-	giong dong 31 b4	giu
+agestar	104	b5	32	GC941(S)	KTA38-G2	60	disp	18.9		38×9, 37.8×11	sai	-	da bo (#1293)	-
+agestar	104	b5	32	GC941(S)	KTA38-G2	60	alt	ASG544E			khong-co-can-cu-sai	-	giong dong 32 b4	giu
+agestar	104	b5	32	GC941(S)	KTA38-G2	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	32	GC941(S)	KTA38-G2	60	weight	8860			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	33	GC1018(S)	KTA38-G2	60	disp	18.9		38×9, 37.8×11	sai	-	da bo (#1293)	-
+agestar	104	b5	33	GC1018(S)	KTA38-G2	60	alt	ASG544FS			khong-co-can-cu-sai	-	giong dong 33 b4	giu
+agestar	104	b5	33	GC1018(S)	KTA38-G2	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	33	GC1018(S)	KTA38-G2	60	weight	9000			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	34	GC1148(S)	KTA38-G2A	60	disp	18.9		38×9, 37.8×14, 37.8L×1, 38L×1	sai	-	da bo (#1293)	-
+agestar	104	b5	34	GC1148(S)	KTA38-G2A	60	alt	ASG544FS			khong-co-can-cu-sai	-	giong dong 34 b4	giu
+agestar	104	b5	34	GC1148(S)	KTA38-G2A	60	dims	6060*2238*2595			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	34	GC1148(S)	KTA38-G2A	60	weight	10600			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	35	GC1547(S)	KTA50-G3	60	disp	18.9		50×11, 50000×1, 50.3×12, 50.3 L×1, 50.8×1, 37.8×1	sai	-	da bo (#1293)	-
+agestar	104	b5	35	GC1547(S)	KTA50-G3	60	alt	ASG634BS			khong-co-can-cu-sai	-	giong dong 35 b4	giu
+agestar	104	b5	35	GC1547(S)	KTA50-G3	60	dims	6060*2238*2595			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	35	GC1547(S)	KTA50-G3	60	weight	13000			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	36	GC1877(S)	KTA50-G9	60	disp	37.8		50×3, 50.3×4, 50.8×1	sai	-	da bo (#1293)	-
+agestar	104	b5	36	GC1877(S)	KTA50-G9	60	alt	ASG634B			khong-co-can-cu-sai	-	giong dong 36 b4	giu
+agestar	104	b5	36	GC1877(S)	KTA50-G9	60	dims	6360*2438*2600			khong-co-can-cu-sai	-	-	giu
+agestar	104	b5	36	GC1877(S)	KTA50-G9	60	weight	14200			khong-co-can-cu-sai	-	-	giu
+agestar	104	b4	0	GC-30(S)	4B3.9-G 1	50	disp	3.9		3.9×11, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	1	GC-30(S)	4B3.9-G2	50	disp	3.9		3.9×15, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	2	GC-44(S)	4BT3.9-G1	50	disp	3.9		3.9×10, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	3	GC-44(S)	4BT3.9-G2	50	disp	3.9		3.9×16, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	4	GC-50(S)	40TA3.9-G2	50	disp	3.9			khong-du-lieu	-	da bo (#1293)	-
+agestar	104	b4	5	GC-55(S)	4BTA3.9-G2	50	disp	3.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	6	GC-70(S)	4BTA3.9-G2	50	disp	3.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	7	GC-80(S)	4BTA3.9-G11	50	disp	3.9		3.9×12, 3.9L×3	dung	-	da bo (#1293)	-
+agestar	104	b4	8	GC-94(S)	68T5.9-G1	50	disp	5.9			khong-du-lieu	-	da bo (#1293)	-
+agestar	104	b4	9	GC-110(S)	6BT5.9-G2	50	disp	5.9		5.9×17, 5.9L×1, 5.88×2, 5.88L×1	dung	-	da bo (#1293)	-
+agestar	104	b4	10	GC-125(S)	6BTA5.9-G2	50	disp	5.9		5.9×19, 5.9L×1, 5.88×1, 5.88L×1	dung	-	con trong ban doc	-
+agestar	104	b4	11	GC-138(S)	6BTAA5.9-G2	50	disp	5.9		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	dung	-	con trong ban doc	-
+agestar	104	b4	12	GC-150(S)	6BTAA5.9-G2	50	disp	5.9		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	dung	-	con trong ban doc	-
+agestar	104	b4	13	GC-175(S)	6BTAA5.9-G12	50	disp	8.3		6.7×1, 5.9×16, 5.9L×2, 5.9 L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	14	GC-175(S)	6CTA8.3-G2	50	disp	8.3		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	dung	-	con trong ban doc	-
+agestar	104	b4	15	GC-198(S)	6CTA8.3-G2	50	disp	8.3		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	dung	-	con trong ban doc	-
+agestar	104	b4	16	GC-215(S)	6CT AA8.3-G2	50	disp	8.9		8.3×20, 8.3L×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	17	GC-275(S)	6LTAA8.9-G2	50	disp	8.9		8.9×18, 8.9L×2, 8.3×3, 8.90L×1	dung	-	con trong ban doc	-
+agestar	104	b4	18	GC-440(S)	6ZTAA13-G3	50	disp	13		13×9, 13.0L×1, 13.0×2	dung	-	con trong ban doc	-
+agestar	104	b4	19	GC-480(S)	6ZTAA13-G2	50	disp	14		13×10, 13.0L×1, 13.0×2, 13L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	20	GC-495(S)	6ZTAA13-G4	50	disp	14		13×8, 13.0L×1, 13.0×1, 8.3L×1, 19L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	21	GC-313(S)	NTA855-G1A	50	disp	13		14×13, 14.0×2, 10.8×1	sai	-	da bo (#1293)	-
+agestar	104	b4	22	GC-350(S)	NTA855-G1B	50	disp	13		14×16, 14.0×3, 10.8×1	sai	-	da bo (#1293)	-
+agestar	104	b4	23	GC-350(S)	MTAA11-G3	50	disp	13		11×2, 14×1, 10.8×8	sai	-	da bo (#1293)	-
+agestar	104	b4	24	GC-388(S)	NTA855-G2A	50	disp	13		14×15, 14.0×3, 14L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	25	GC-388(S)	NTA855-G4	50	disp	13		14×12, 14.0×3	sai	-	da bo (#1293)	-
+agestar	104	b4	26	GC-413(S)	NTAA855-G7	50	disp	13		14×15, 14.0×2, 14 L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	27	GC-413(S)	KTA19-G2	50	disp	13		19×3, 18.9×7, 14.5L×1, 14.0×1	sai	-	da bo (#1293)	-
+agestar	104	b4	28	GC-450(S)	NTAA855-G7A	50	disp	13		14×14, 18.9×2, 14.0×3	sai	-	da bo (#1293)	-
+agestar	104	b4	29	GC-500(S)	KTA19-G3	50	disp	18.9		19×9, 18.9×15, 19 L×1	dung	-	con trong ban doc	-
+agestar	104	b4	30	GC-550(S)	KTA19-G4	50	disp	18.9		13×1, 19×6, 18.9×9, 19L×1	dung	-	con trong ban doc	-
+agestar	104	b4	31	GC-600(S)	KTAA19-G5	50	disp	18.9		19×8, 18.9×10	dung	-	con trong ban doc	-
+agestar	104	b4	32	GC-633(S)	KTAA19-G6	50	disp	18.9		19×9, 18.9×7	dung	-	con trong ban doc	-
+agestar	104	b4	33	GC-688(S)	KTAA19-G6A	50	disp	18.9		19×9, 18.9×12, 19L×1	dung	-	con trong ban doc	-
+agestar	104	b4	34	GC-688(S)	KTAA19-G7	50	disp	18.9		19×3, 18.9×3	dung	-	con trong ban doc	-
+agestar	104	b4	35	GC-688(S)	KT38-G	50	disp	18.9		38×3, 37.8×6, 18.9×1	sai	-	da bo (#1293)	-
+agestar	104	b4	36	GC-825(S)	KTA38-G2	50	disp	37.8		38×9, 37.8×11	dung	-	con trong ban doc	-
+agestar	104	b4	37	GC-900(S)	KTA38-G2B	50	disp	37.8		38×9, 37.8×10	dung	-	con trong ban doc	-
+agestar	104	b4	38	GC-1000(S)	KTA38-G2A	50	disp	37.8		38×9, 37.8×14, 37.8L×1, 38L×1	dung	-	con trong ban doc	-
+agestar	104	b4	39	GC-1100(S)	KTA38-G5	50	disp	37.8		38×8, 37800×1, 37.8×13, 38L×1, 37.8 L×1	dung	-	con trong ban doc	-
+agestar	104	b4	40	GC-1238(S)	KTA38-G9	50	disp	37.8		38×7, 37.8×13, 38L×1, 38.0×1	dung	-	con trong ban doc	-
+agestar	104	b4	41	GC-1400(S)	KTA50-G3	50	disp	50.3		50×11, 50000×1, 50.3×12, 50.3 L×1, 50.8×1, 37.8×1	dung	-	con trong ban doc	-
+agestar	104	b4	42	GC-1512(S)	KTA50-G8	50	disp	50.3		50×6, 50000×1, 50.3×14, 50.3L×1, 37.8×1	dung	-	con trong ban doc	-
+agestar	104	b4	43	GC-1650(S)	KTA50-GS8	50	disp	50.3		50×8, 50300×1, 37.8×2, 50.3×12, 50L×1	dung	-	con trong ban doc	-
+agestar	104	b4	44	GC-2035(S)	QSK60-G3	50	disp	50.3		60×3, 60200×1, 50.3×1, 60.2×3, 60.2 L×1	sai	-	da bo (#1293)	-
+agestar	104	b4	45	GC-2200(S)	QSK60-G4	50	disp	50.3		60×3, 60200×1, 50.3×1, 60.2×3, 60.2 L×1, 60.2L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	0	GC30(S)	4B3.9-G1	60	disp	3.9		3.9×11, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	0	GC30(S)	4B3.9-G1	60	alt	ASG184G			khong-co-can-cu-sai	-	giong dong 0 b28	giu
+agestar	118	b29	0	GC30(S)	4B3.9-G1	60	dims	2150*1000*1250			khong-co-can-cu-sai	-	giong dong 0 b28	giu
+agestar	118	b29	0	GC30(S)	4B3.9-G1	60	weight	920			khong-co-can-cu-sai	-	giong dong 0 b28	giu
+agestar	118	b29	1	GC30(S)	4B3.9-G2	60	disp	3.9		3.9×15, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	1	GC30(S)	4B3.9-G2	60	alt	ASG184G			khong-co-can-cu-sai	-	giong dong 1 b28	giu
+agestar	118	b29	1	GC30(S)	4B3.9-G2	60	dims	2250*1000*1250			khong-co-can-cu-sai	-	giong dong 1 b28	giu
+agestar	118	b29	1	GC30(S)	4B3.9-G2	60	weight	920			khong-co-can-cu-sai	-	giong dong 1 b28	giu
+agestar	118	b29	2	GC34(S)	4B3.9-G1	60	disp	3.9		3.9×11, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	2	GC34(S)	4B3.9-G1	60	alt	ASG184H			trung-dong-khac	B	giong dong 2 b28	giu
+agestar	118	b29	2	GC34(S)	4B3.9-G1	60	dims	2250*1000*1250			trung-dong-khac	B	giong dong 2 b28	giu
+agestar	118	b29	2	GC34(S)	4B3.9-G1	60	weight	1120			trung-dong-khac	B	giong dong 2 b28	giu
+agestar	118	b29	3	GC34(S)	4B3.9-G2	60	disp	3.9		3.9×15, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	3	GC34(S)	4B3.9-G2	60	alt	ASG184H			trung-dong-khac	B	giong dong 3 b28	giu
+agestar	118	b29	3	GC34(S)	4B3.9-G2	60	dims	2250*1000*1250			trung-dong-khac	B	giong dong 3 b28	giu
+agestar	118	b29	3	GC34(S)	4B3.9-G2	60	weight	1120			trung-dong-khac	B	giong dong 3 b28	giu
+agestar	118	b29	4	GC50(S)	4BT3.9-G1	60	disp	3.9		3.9×10, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	4	GC50(S)	4BT3.9-G1	60	alt	ASG224D			khong-co-can-cu-sai	-	giong dong 4 b28	giu
+agestar	118	b29	4	GC50(S)	4BT3.9-G1	60	dims	2250*1000*1250			khong-co-can-cu-sai	-	giong dong 4 b28	giu
+agestar	118	b29	4	GC50(S)	4BT3.9-G1	60	weight	1350			khong-co-can-cu-sai	-	giong dong 4 b28	giu
+agestar	118	b29	5	GC50(S)	4BT3.9-G2	60	disp	3.9		3.9×16, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	5	GC50(S)	4BT3.9-G2	60	alt	ASG224E			trung-dong-khac	B	giong dong 5 b28	giu
+agestar	118	b29	5	GC50(S)	4BT3.9-G2	60	dims	2250*1000*1250			trung-dong-khac	B	giong dong 5 b28	giu
+agestar	118	b29	5	GC50(S)	4BT3.9-G2	60	weight	1350			trung-dong-khac	B	giong dong 5 b28	giu
+agestar	118	b29	6	GC55(S)	4BT3.9-G 1	60	disp	3.9		3.9×10, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	6	GC55(S)	4BT3.9-G 1	60	alt	ASG224F			khong-co-can-cu-sai	-	giong dong 6 b28	giu
+agestar	118	b29	6	GC55(S)	4BT3.9-G 1	60	dims	2400*1000*1250			khong-co-can-cu-sai	-	giong dong 6 b28	giu
+agestar	118	b29	6	GC55(S)	4BT3.9-G 1	60	weight	1450			khong-co-can-cu-sai	-	giong dong 6 b28	giu
+agestar	118	b29	7	GC55(S)	4BT3.9-G2	60	disp	3.9		3.9×16, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	7	GC55(S)	4BT3.9-G2	60	alt	ASG224G			trung-dong-khac	B	giong dong 7 b28	giu
+agestar	118	b29	7	GC55(S)	4BT3.9-G2	60	dims	2400*1000*1250			trung-dong-khac	B	giong dong 7 b28	giu
+agestar	118	b29	7	GC55(S)	4BT3.9-G2	60	weight	1550			trung-dong-khac	B	giong dong 7 b28	giu
+agestar	118	b29	8	GC66(S)	4BTA3.9-G2	60	disp	5.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	8	GC66(S)	4BTA3.9-G2	60	alt	ASG224G			khong-co-can-cu-sai	-	giong dong 8 b28	giu
+agestar	118	b29	8	GC66(S)	4BTA3.9-G2	60	dims	2750*1020*1550			khong-co-can-cu-sai	-	giong dong 8 b28	giu
+agestar	118	b29	8	GC66(S)	4BTA3.9-G2	60	weight	1730			khong-co-can-cu-sai	-	giong dong 8 b28	giu
+agestar	118	b29	9	GC75(S)	4BTA3.9-G2	60	disp	5.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	9	GC75(S)	4BTA3.9-G2	60	alt	ASG274C			nghi-chep	A2	giong dong 9 b28	bo
+agestar	118	b29	9	GC75(S)	4BTA3.9-G2	60	dims	2750*1020*1550			nghi-chep	A2	giong dong 9 b28	bo
+agestar	118	b29	9	GC75(S)	4BTA3.9-G2	60	weight	1730			nghi-chep	A2	giong dong 9 b28	bo
+agestar	118	b29	10	GC94(S)	6BT5.9-G1	60	disp	5.9		5.9×7, 5.9L×1, 5.88×2, 5.88L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	10	GC94(S)	6BT5.9-G1	60	alt	ASG274C			khong-co-can-cu-sai	-	giong dong 10 b28	giu
+agestar	118	b29	10	GC94(S)	6BT5.9-G1	60	dims	2750*1020*1550			khong-co-can-cu-sai	-	giong dong 10 b28	giu
+agestar	118	b29	10	GC94(S)	6BT5.9-G1	60	weight	1760			khong-co-can-cu-sai	-	giong dong 10 b28	giu
+agestar	118	b29	11	GC110(S)	6BT5.9-G1	60	disp	5.9		5.9×7, 5.9L×1, 5.88×2, 5.88L×1	dung	-	da bo (#1293)	-
+agestar	118	b29	11	GC110(S)	6BT5.9-G1	60	alt	ASG274C			khong-co-can-cu-sai	-	giong dong 11 b28	giu
+agestar	118	b29	11	GC110(S)	6BT5.9-G1	60	dims	2750*1020*1550			khong-co-can-cu-sai	-	giong dong 11 b28	giu
+agestar	118	b29	11	GC110(S)	6BT5.9-G1	60	weight	1760			khong-co-can-cu-sai	-	giong dong 11 b28	giu
+agestar	118	b29	12	GC121(S)	6BT5.9-G2	60	disp	5.9		5.9×17, 5.9L×1, 5.88×2, 5.88L×1	dung	-	con trong ban doc	-
+agestar	118	b29	12	GC121(S)	6BT5.9-G2	60	alt	ASG274D			trung-dong-khac	B	giong dong 12 b28	giu
+agestar	118	b29	12	GC121(S)	6BT5.9-G2	60	dims	2800*1020*1550			trung-dong-khac	B	giong dong 12 b28	giu
+agestar	118	b29	12	GC121(S)	6BT5.9-G2	60	weight	1800			trung-dong-khac	B	giong dong 12 b28	giu
+agestar	118	b29	13	GC138(S)	6BTA5.9-G2	60	disp	8.3		5.9×19, 5.9L×1, 5.88×1, 5.88L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	13	GC138(S)	6BTA5.9-G2	60	alt	ASG274E			nghi-chep	A2	giong dong 13 b28	bo
+agestar	118	b29	13	GC138(S)	6BTA5.9-G2	60	dims	3200*1130*1600			nghi-chep	A2	giong dong 13 b28	bo
+agestar	118	b29	13	GC138(S)	6BTA5.9-G2	60	weight	1900			nghi-chep	A2	giong dong 13 b28	bo
+agestar	118	b29	14	GC151(S)	6BT AA5.9-G2	60	disp	8.3		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	14	GC151(S)	6BT AA5.9-G2	60	alt	ASG274F			nghi-chep	A2	giong dong 14 b28	bo
+agestar	118	b29	14	GC151(S)	6BT AA5.9-G2	60	dims	3250*1130*1600			nghi-chep	A2	giong dong 14 b28	bo
+agestar	118	b29	14	GC151(S)	6BT AA5.9-G2	60	weight	2000			nghi-chep	A2	giong dong 14 b28	bo
+agestar	118	b29	15	GC162(S)	6BTAA5.9-G2	60	disp	8.3		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	15	GC162(S)	6BTAA5.9-G2	60	alt	ASG274G			nghi-chep	A2	giong dong 15 b28	bo
+agestar	118	b29	15	GC162(S)	6BTAA5.9-G2	60	dims	3300*1150*1650			nghi-chep	A2	giong dong 15 b28	bo
+agestar	118	b29	15	GC162(S)	6BTAA5.9-G2	60	weight	2130			nghi-chep	A2	giong dong 15 b28	bo
+agestar	118	b29	16	GC186(S)	6CTA8.3-G2	60	disp	8.9		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	16	GC186(S)	6CTA8.3-G2	60	alt	ASG274G			nghi-chep	A2	giong dong 16 b28	bo
+agestar	118	b29	16	GC186(S)	6CTA8.3-G2	60	dims	3300*1150*1650			nghi-chep	A2	giong dong 16 b28	bo
+agestar	118	b29	16	GC186(S)	6CTA8.3-G2	60	weight	2200			nghi-chep	A2	giong dong 16 b28	bo
+agestar	118	b29	17	GC198(S)	6CTA8.3-G2	60	disp	8.9		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	17	GC198(S)	6CTA8.3-G2	60	alt	ASG274H			sai	A	giong dong 17 b28	bo
+agestar	118	b29	17	GC198(S)	6CTA8.3-G2	60	dims	3300*1150*1650			sai	A	giong dong 17 b28	bo
+agestar	118	b29	17	GC198(S)	6CTA8.3-G2	60	weight	2300			sai	A	giong dong 17 b28	bo
+agestar	118	b29	18	GC220(S)	6CTA8.3-G2	60	disp	13		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	18	GC220(S)	6CTA8.3-G2	60	alt	ASG274J			nghi-chep	A2	giong dong 18 b28	bo
+agestar	118	b29	18	GC220(S)	6CTA8.3-G2	60	dims	3700*1300*1900			nghi-chep	A2	giong dong 18 b28	bo
+agestar	118	b29	18	GC220(S)	6CTA8.3-G2	60	weight	2590			nghi-chep	A2	giong dong 18 b28	bo
+agestar	118	b29	19	GC248(S)	6CTAA8.3-G2	60	disp	14		8.3×20, 8.3L×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	19	GC248(S)	6CTAA8.3-G2	60	alt	ASG274K			nghi-chep	A2	giong dong 19 b28	bo
+agestar	118	b29	19	GC248(S)	6CTAA8.3-G2	60	dims	3800*1300*1950			nghi-chep	A2	giong dong 19 b28	bo
+agestar	118	b29	19	GC248(S)	6CTAA8.3-G2	60	weight	2860			nghi-chep	A2	giong dong 19 b28	bo
+agestar	118	b29	20	GC309(S)	6LT AA8.9-G2	60	disp	14		8.9×18, 8.9L×2, 8.3×3, 8.90L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	20	GC309(S)	6LT AA8.9-G2	60	alt	ASG274K			nghi-chep	A2	giong dong 20 b28	bo
+agestar	118	b29	20	GC309(S)	6LT AA8.9-G2	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 20 b28	bo
+agestar	118	b29	20	GC309(S)	6LT AA8.9-G2	60	weight	2860			nghi-chep	A2	giong dong 20 b28	bo
+agestar	118	b29	21	GC330(S)	NTA855-G1	60	disp	13		14×9	sai	-	da bo (#1293)	-
+agestar	118	b29	21	GC330(S)	NTA855-G1	60	alt	ASG274K			nghi-chep	A2	giong dong 21 b28	bo
+agestar	118	b29	21	GC330(S)	NTA855-G1	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 21 b28	bo
+agestar	118	b29	21	GC330(S)	NTA855-G1	60	weight	3386			nghi-chep	A2	giong dong 21 b28	bo
+agestar	118	b29	22	GC385(S)	NTA855-G1B	60	disp	13		14×16, 14.0×3, 10.8×1	sai	-	da bo (#1293)	-
+agestar	118	b29	22	GC385(S)	NTA855-G1B	60	alt	ASG444D			nghi-chep	A2	giong dong 22 b28	bo
+agestar	118	b29	22	GC385(S)	NTA855-G1B	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 22 b28	bo
+agestar	118	b29	22	GC385(S)	NTA855-G1B	60	weight	3590			nghi-chep	A2	giong dong 22 b28	bo
+agestar	118	b29	23	GC440(S)	NTA855-G3	60	disp	13		14×7	sai	-	da bo (#1293)	-
+agestar	118	b29	23	GC440(S)	NTA855-G3	60	alt	ASG444D			nghi-chep	A2	giong dong 23 b28	bo
+agestar	118	b29	23	GC440(S)	NTA855-G3	60	dims	4300*1430*2160			nghi-chep	A2	giong dong 23 b28	bo
+agestar	118	b29	23	GC440(S)	NTA855-G3	60	weight	3590			nghi-chep	A2	giong dong 23 b28	bo
+agestar	118	b29	24	GC413(S)	KTA19-G2	60	disp	13		19×3, 18.9×7, 14.5L×1, 14.0×1	sai	-	da bo (#1293)	-
+agestar	118	b29	24	GC413(S)	KTA19-G2	60	alt	ASG444D			sai	A	giong dong 24 b28	bo
+agestar	118	b29	24	GC413(S)	KTA19-G2	60	dims	4600*1630*2350			sai	A	giong dong 24 b28	bo
+agestar	118	b29	24	GC413(S)	KTA19-G2	60	weight	3590			sai	A	giong dong 24 b28	bo
+agestar	118	b29	25	GC500(S)	KTA19-G3	60	disp	13		19×9, 18.9×15, 19 L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	25	GC500(S)	KTA19-G3	60	alt	ASG444E			sai	A	giong dong 25 b28	bo
+agestar	118	b29	25	GC500(S)	KTA19-G3	60	dims	4600*1630*2350			sai	A	giong dong 25 b28	bo
+agestar	118	b29	25	GC500(S)	KTA19-G3	60	weight	3700			sai	A	giong dong 25 b28	bo
+agestar	118	b29	26	GC578(S)	KTA19-G3	60	disp	13		19×9, 18.9×15, 19 L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	26	GC578(S)	KTA19-G3	60	alt	ASG444FS			nghi-chep	A2	giong dong 26 b28	bo
+agestar	118	b29	26	GC578(S)	KTA19-G3	60	dims	4600*1630*2350			nghi-chep	A2	giong dong 26 b28	bo
+agestar	118	b29	26	GC578(S)	KTA19-G3	60	weight	4130			nghi-chep	A2	giong dong 26 b28	bo
+agestar	118	b29	27	GC624(S)	KTA19-G3A	60	disp	13		19×10, 18.9×10, 19L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	27	GC624(S)	KTA19-G3A	60	alt	ASG444F			khong-co-can-cu-sai	-	giong dong 27 b28	giu
+agestar	118	b29	27	GC624(S)	KTA19-G3A	60	dims	4700*1630*2400			khong-co-can-cu-sai	-	giong dong 27 b28	giu
+agestar	118	b29	27	GC624(S)	KTA19-G3A	60	weight	5200			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	28	GC624(S)	KTA19-G4	60	disp	13		13×1, 19×6, 18.9×9, 19L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	28	GC624(S)	KTA19-G4	60	alt	ASG544C			khong-co-can-cu-sai	-	giong dong 28 b28	giu
+agestar	118	b29	28	GC624(S)	KTA19-G4	60	dims	4700*1630*2400			khong-co-can-cu-sai	-	giong dong 28 b28	giu
+agestar	118	b29	28	GC624(S)	KTA19-G4	60	weight	5500			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	29	GC718(S)	KTAA19-G5	60	disp	18.9		19×8, 18.9×10	dung	-	con trong ban doc	-
+agestar	118	b29	29	GC718(S)	KTAA19-G5	60	alt	ASG544D			khong-co-can-cu-sai	-	giong dong 29 b28	giu
+agestar	118	b29	29	GC718(S)	KTAA19-G5	60	dims	4700*1630*2400			khong-co-can-cu-sai	-	giong dong 29 b28	giu
+agestar	118	b29	29	GC718(S)	KTAA19-G5	60	weight	5750			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	30	GC749(S)	KTAA19-G6A	60	disp	18.9		19×9, 18.9×12, 19L×1	dung	-	con trong ban doc	-
+agestar	118	b29	30	GC749(S)	KTAA19-G6A	60	alt	ASG544D			khong-co-can-cu-sai	-	giong dong 30 b28	giu
+agestar	118	b29	30	GC749(S)	KTAA19-G6A	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	30	GC749(S)	KTAA19-G6A	60	weight	5600			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	31	GC825(S)	KT38-G	60	disp	18.9		38×3, 37.8×6, 18.9×1	sai	-	da bo (#1293)	-
+agestar	118	b29	31	GC825(S)	KT38-G	60	alt	ASG544E			khong-co-can-cu-sai	-	giong dong 31 b28	giu
+agestar	118	b29	31	GC825(S)	KT38-G	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	31	GC825(S)	KT38-G	60	weight	5600			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	32	GC941(S)	KTA38-G2	60	disp	18.9		38×9, 37.8×11	sai	-	da bo (#1293)	-
+agestar	118	b29	32	GC941(S)	KTA38-G2	60	alt	ASG544E			khong-co-can-cu-sai	-	giong dong 32 b28	giu
+agestar	118	b29	32	GC941(S)	KTA38-G2	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	32	GC941(S)	KTA38-G2	60	weight	7896			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	33	GC1018(S)	KTA38-G2	60	disp	18.9		38×9, 37.8×11	sai	-	da bo (#1293)	-
+agestar	118	b29	33	GC1018(S)	KTA38-G2	60	alt	ASG544FS			khong-co-can-cu-sai	-	giong dong 33 b28	giu
+agestar	118	b29	33	GC1018(S)	KTA38-G2	60	dims	4900*1830*2500			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	33	GC1018(S)	KTA38-G2	60	weight	8810			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	34	GC1148(S)	KTA38-G2A	60	disp	18.9		38×9, 37.8×14, 37.8L×1, 38L×1	sai	-	da bo (#1293)	-
+agestar	118	b29	34	GC1148(S)	KTA38-G2A	60	alt	ASG544FS			khong-co-can-cu-sai	-	giong dong 34 b28	giu
+agestar	118	b29	34	GC1148(S)	KTA38-G2A	60	dims	6060*2238*2595			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	34	GC1148(S)	KTA38-G2A	60	weight	8796			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	35	GC1547(S)	KTA50-G3	60	disp	18.9		50×11, 50000×1, 50.3×12, 50.3 L×1, 50.8×1, 37.8×1	sai	-	da bo (#1293)	-
+agestar	118	b29	35	GC1547(S)	KTA50-G3	60	alt	ASG634BS			khong-co-can-cu-sai	-	giong dong 35 b28	giu
+agestar	118	b29	35	GC1547(S)	KTA50-G3	60	dims	6060*2238*2595			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	35	GC1547(S)	KTA50-G3	60	weight	14000			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	36	GC1877(S)	KTA50-G9	60	disp	37.8		50×3, 50.3×4, 50.8×1	sai	-	da bo (#1293)	-
+agestar	118	b29	36	GC1877(S)	KTA50-G9	60	alt	ASG634B			khong-co-can-cu-sai	-	giong dong 36 b28	giu
+agestar	118	b29	36	GC1877(S)	KTA50-G9	60	dims	6360*2438*2600			khong-co-can-cu-sai	-	-	giu
+agestar	118	b29	36	GC1877(S)	KTA50-G9	60	weight	14190			khong-co-can-cu-sai	-	-	giu
+agestar	118	b28	0	GC-30	4B3.9-G 1	50	disp	3.9		3.9×11, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	1	GC-30	4B3.9-G2	50	disp	3.9		3.9×15, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	2	GC-44	4BT3.9-G1	50	disp	3.9		3.9×10, 3.9L×1, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	3	GC-44	4BT3.9-G2	50	disp	3.9		3.9×16, 3.9L×3, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	4	GC-50	40TA3.9-G2	50	disp	3.9			khong-du-lieu	-	da bo (#1293)	-
+agestar	118	b28	5	GC-55	4BTA3.9-G2	50	disp	3.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	6	GC-70	4BTA3.9-G2	50	disp	3.9		3.9×17, 3.9L×2, 3.92×1, 3.92L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	7	GC-80	4BTA3.9-G11	50	disp	3.9		3.9×12, 3.9L×3	dung	-	da bo (#1293)	-
+agestar	118	b28	8	GC-94	68T5.9-G1	50	disp	5.9			khong-du-lieu	-	da bo (#1293)	-
+agestar	118	b28	9	GC-110	6BT5.9-G2	50	disp	5.9		5.9×17, 5.9L×1, 5.88×2, 5.88L×1	dung	-	da bo (#1293)	-
+agestar	118	b28	10	GC-125	6BTA5.9-G2	50	disp	5.9		5.9×19, 5.9L×1, 5.88×1, 5.88L×1	dung	-	con trong ban doc	-
+agestar	118	b28	11	GC-138	6BTAA5.9-G2	50	disp	5.9		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	dung	-	con trong ban doc	-
+agestar	118	b28	12	GC-150	6BTAA5.9-G2	50	disp	5.9		5.9×17, 5.9L×1, 5.88×1, 5.88L×1	dung	-	con trong ban doc	-
+agestar	118	b28	13	GC-175	6BTAA5.9-G 12	50	disp	8.3		6.7×1, 5.9×16, 5.9L×2, 5.9 L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	14	GC-175	6CTA8.3-G2	50	disp	8.3		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	dung	-	con trong ban doc	-
+agestar	118	b28	15	GC-198	6CTA8.3-G2	50	disp	8.3		8.3×19, 8.3L×2, 5.9×1, 8.30L×1	dung	-	con trong ban doc	-
+agestar	118	b28	16	GC-215	6CT AA8.3-G2	50	disp	8.9		8.3×20, 8.3L×1, 8.30L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	17	GC-275	6LTAA8.9-G2	50	disp	8.9		8.9×18, 8.9L×2, 8.3×3, 8.90L×1	dung	-	con trong ban doc	-
+agestar	118	b28	18	GC-440	6ZTAA13-G3	50	disp	13		13×9, 13.0L×1, 13.0×2	dung	-	con trong ban doc	-
+agestar	118	b28	19	GC-480	6ZTAA13-G2	50	disp	14		13×10, 13.0L×1, 13.0×2, 13L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	20	GC-495	6ZTAA13-G4	50	disp	14		13×8, 13.0L×1, 13.0×1, 8.3L×1, 19L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	21	GC-313	NTA855-G1A	50	disp	13		14×13, 14.0×2, 10.8×1	sai	-	da bo (#1293)	-
+agestar	118	b28	22	GC-350	NTA855-G1B	50	disp	13		14×16, 14.0×3, 10.8×1	sai	-	da bo (#1293)	-
+agestar	118	b28	23	GC-350	MTAA11-G3	50	disp	13		11×2, 14×1, 10.8×8	sai	-	da bo (#1293)	-
+agestar	118	b28	24	GC-388	NTA855-G2A	50	disp	13		14×15, 14.0×3, 14L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	25	GC-388	NTA855-G4	50	disp	13		14×12, 14.0×3	sai	-	da bo (#1293)	-
+agestar	118	b28	26	GC-413	NTAA855-G7	50	disp	13		14×15, 14.0×2, 14 L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	27	GC-413	KTA19-G2	50	disp	13		19×3, 18.9×7, 14.5L×1, 14.0×1	sai	-	da bo (#1293)	-
+agestar	118	b28	28	GC-450	NT AA855-G7 A	50	disp	13		14×14, 18.9×2, 14.0×3	sai	-	da bo (#1293)	-
+agestar	118	b28	29	GC-500	KTA19-G3	50	disp	18.9		19×9, 18.9×15, 19 L×1	dung	-	con trong ban doc	-
+agestar	118	b28	30	GC-550	KTA19-G4	50	disp	18.9		13×1, 19×6, 18.9×9, 19L×1	dung	-	con trong ban doc	-
+agestar	118	b28	31	GC-600	KTAA19-G5	50	disp	18.9		19×8, 18.9×10	dung	-	con trong ban doc	-
+agestar	118	b28	32	GC-633	KTAA19-G6	50	disp	18.9		19×9, 18.9×7	dung	-	con trong ban doc	-
+agestar	118	b28	33	GC-688	KTAA19-G6A	50	disp	18.9		19×9, 18.9×12, 19L×1	dung	-	con trong ban doc	-
+agestar	118	b28	34	GC-688	KTAA19-G7	50	disp	18.9		19×3, 18.9×3	dung	-	con trong ban doc	-
+agestar	118	b28	35	GC-688	KT38-G	50	disp	18.9		38×3, 37.8×6, 18.9×1	sai	-	da bo (#1293)	-
+agestar	118	b28	36	GC-825	KTA38-G2	50	disp	37.8		38×9, 37.8×11	dung	-	con trong ban doc	-
+agestar	118	b28	37	GC-900	KTA38-G2B	50	disp	37.8		38×9, 37.8×10	dung	-	con trong ban doc	-
+agestar	118	b28	38	GC-1000	KTA38-G2A	50	disp	37.8		38×9, 37.8×14, 37.8L×1, 38L×1	dung	-	con trong ban doc	-
+agestar	118	b28	39	GC-1100	KTA38-G5	50	disp	37.8		38×8, 37800×1, 37.8×13, 38L×1, 37.8 L×1	dung	-	con trong ban doc	-
+agestar	118	b28	40	GC-1238	KTA38-G9	50	disp	37.8		38×7, 37.8×13, 38L×1, 38.0×1	dung	-	con trong ban doc	-
+agestar	118	b28	41	GC-1400	KTA50-G3	50	disp	50.3		50×11, 50000×1, 50.3×12, 50.3 L×1, 50.8×1, 37.8×1	dung	-	con trong ban doc	-
+agestar	118	b28	42	GC-1512	KTA50-G8	50	disp	50.3		50×6, 50000×1, 50.3×14, 50.3L×1, 37.8×1	dung	-	con trong ban doc	-
+agestar	118	b28	43	GC-1650	KTA50-GS8	50	disp	50.3		50×8, 50300×1, 37.8×2, 50.3×12, 50L×1	dung	-	con trong ban doc	-
+agestar	118	b28	44	GC-2035	QSK60-G3	50	disp	50.3		60×3, 60200×1, 50.3×1, 60.2×3, 60.2 L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	45	GC-2200	QSK60-G4	50	disp	50.3		60×3, 60200×1, 50.3×1, 60.2×3, 60.2 L×1, 60.2L×1	sai	-	da bo (#1293)	-
+agestar	118	b28	46			50	disp				khong-du-lieu	-	da bo (#1293)	-
