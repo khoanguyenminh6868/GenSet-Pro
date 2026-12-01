@@ -1,0 +1,5 @@
+- 2026-12-01 (UTC): PR 1 XONG (nháp) https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1291 nhánh `danh-muc-luu-tung-ncc`: bản đọc từng NCC + ghi nhớ 5 hàm chuỗi.
+- Giống hệt: md5 build()+origin 8 ca (trống, đủ, 1 NCC đổi / xoá / mới, lưu thiếu + hỏng, thứ tự ngược) = dựng từ đầu origin/main; spec-diff 0 / 65.000.
+- Đo Edge 436 NCC: 1 NCC đổi 27,6 / 28,3 s → 8,2 / 7,0 s; F5 không đổi (1,7 s); lần đầu không đổi rõ (ghi nhớ trong nhiễu).
+- Đang làm: PR 2 nhánh `danh-muc-cho-dong-bo` (chờ catchUp của shim trước khi dựng).
+- Báo cáo (khi xong cả hai): `nghiem-thu/danh-muc-nhanh.md`. Chưa đo trang thật đăng nhập / điện thoại.
