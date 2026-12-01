@@ -15,7 +15,8 @@ Describe 'GenBid-Bot.ps1: Send-RunLog' {
         $global:LogDir = "$r/logs"; New-Item -ItemType Directory -Force $global:LogDir | Out-Null
         $global:Sent = "$r/sent"
         $global:PostDocs = "$r/fake-post.ps1"
-        Write-BotText $global:PostDocs ('param([string]$Dir) Copy-Item -Recurse $Dir "' + $global:Sent + '"; exit 0')
+        # Chép nội dung thư mục gửi (ghi đè lần trước): gọi nhiều lần trong một giây thì tên thư mục post-* trùng nhau.
+        Write-BotText $global:PostDocs ('param([string]$Dir) $to = Join-Path "' + $global:Sent + '" botrun; New-Item -ItemType Directory -Force $to | Out-Null; Get-ChildItem (Join-Path $Dir botrun) -File | Copy-Item -Destination $to -Force; exit 0')
         $global:Endpoint = 'https://x/api/requests?kind=all&host=sandbox'
     }
 

@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-11-30T14:40:35.044Z
+  modified: 2026-12-01T00:12:01.173Z
 ---
 
 Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, kỹ thuật): phân rã, viết brief, kiểm kết quả, quyết định. Việc thực thi giao session khác với model theo độ khó.
@@ -27,6 +27,7 @@ Khoa 18/11/2026 nhắc lại ("vì sao em không điều phối cho các model k
 - **Một việc (một PR) một session mới** (Khoa 12/11/2026 hỏi vì phiên Sonnet lên 70% context): không giao nhiều việc nối tiếp cho một phiên; việc sau trỏ tới tệp nghiệm thu của việc trước. Context >~25% hoặc đã xong 2 PR → bàn giao, mở phiên mới. Áp dụng cả phiên điều phối: mỗi ngày/đợt việc một phiên mới.
 - **Kiểm bắt buộc** (Khoa 10/11/2026): session con KHÔNG tự merge, không tự thay tệp bot đang chạy ([[bot-ops]]); gửi nghiệm thu gồm link PR, lệnh kiểm + đầu ra thật, số đo trước/sau, rủi ro + cách quay lui. Phiên điều phối kiểm ĐỘC LẬP: CI, diff đúng phạm vi, chạy lại lệnh kiểm chính, đối chiếu ngẫu nhiên vài mẫu với nguồn, kiểm quy tắc trong bộ nhớ, đo hiệu quả bằng chỉ số của việc. PR lớn/rủi ro cao: thêm một session review độc lập (model khác tác giả, chỉ đọc). Đạt mới merge ([[git-workflow]]) rồi kiểm lại sau merge.
 
+- **Máy đã đủ tải thì hỏi Khoa cho việc sang cloud** (Khoa 01/12/2026, nguyên văn "Ok giao thêm trên cloud", khi em báo máy KhoaMiniPC N100 đã chạy 3 phiên con và đề nghị chạy việc 6 bước 5 trên cloud): đó là cho phép cho lần đó (em đã giao việc 6 + điều tra nhiên liệu), luật hạn chế cloud 30/11 vẫn là mặc định. **How to apply:** máy còn chỗ (≤ 2 phiên) thì giao trên máy; hết chỗ mà còn việc không đụng tệp của phiên nào thì nêu việc + đề nghị cloud, chờ Khoa gật.
 - **Đo top 30 trên cloud** (Khoa 19/11/2026 "ok, làm thử đi", thử đạt): thay cho đo trên máy. Phiên con Sonnet tạo với `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2` (GenSet-Cloud) + `source_url` repo; chạy `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs` cho từng commit (~35 phút / lượt, chạy song song được), đẩy kết quả nén lên nhánh `...-ket-qua` (chỉ số thông báo, khoá dòng, điểm: repo public, không đẩy bidhist). Phiên cloud không đọc ổ C:, không nhắn về được → brief tự đủ, điều phối fetch nhánh về rồi so ĐA TẬP. Không so với tệp gop cũ trên máy (bidhist khác ngày).
 - **Giao phiên đo cloud thì HẸN GIỜ tự kiểm ngay lúc giao** (Khoa 22/11/2026: "vì sao em không phát hiện được các phiên đo cloud làm xong, cần khắc phục"): phiên cloud thường không nhắn về được (401), phiên điều phối chỉ thức khi có tin, nên ba lượt đo xong 35–45 phút mà nằm chờ vài giờ tới khi Khoa nhắc. Cùng lượt gọi `create_session` phải gọi `send_later` 45–50 phút (lần đo thật mất 35–45 phút, không phải 95) ghi tên nhánh kết quả cần `git ls-remote`; chưa có thì hẹn lại 30 phút. Mỗi lần Khoa hỏi "tình hình" cũng `git ls-remote origin 'refs/heads/do-gop-*'` trước khi trả lời.
 - **Xem phiên con đang làm gì** (bẫy 19/11/2026): KHÔNG gọi `list_events` với `kinds: ["assistant"]` và limit lớn (đổ cả transcript, hàng chục nghìn token, làm phiên điều phối phải compact). Dùng `get_session` (status_bucket), xem tệp nghiệm thu / log nó ghi, tiến trình trên máy; cần thì nhắn hỏi, nó trả ≤5 dòng. So kết quả đo: đếm theo LẦN và theo KHOÁ KHÁC NHAU ra số khác nhau, ghi rõ đang đếm kiểu nào trước khi bảo phiên con sai.

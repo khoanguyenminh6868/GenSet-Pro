@@ -88,5 +88,7 @@ test("missedAuto: bản phân tích bọc lớp, có công suất, chưa có G�
 test("không phải bản phân tích: báo lỗi", () => {
   assert.match(P.unwrapAnalysis([]).error, /không phải một đối tượng/);
   assert.match(P.unwrapAnalysis({ status: "done", notes: [] }).error, /không có trường nào/);
-  assert.equal(P.unwrapAnalysis({ summary: "x" }).error, "");
+  // Chỉ có tóm tắt là bản rỗng (phan-tich-rong.test.mjs, 01/12/2026); có một giá trị keyInfo là dùng được.
+  assert.match(P.unwrapAnalysis({ summary: "x" }).error, /bản phân tích rỗng/);
+  assert.equal(P.unwrapAnalysis({ summary: "x", keyInfo: { budget: "1 tỷ" } }).error, "");
 });
