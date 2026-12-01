@@ -14,7 +14,7 @@ const eng = (id, n) => C.fromSupplier(real(id)).filter((r) => r.kind === "engine
 test("keyOf: bốn mã Caterpillar giữ dấu chấm, mọi dấu chấm khác vẫn bỏ", () => {
   const cases = [
     ["CAT C1.5", "CATC1.5"], ["CAT C15", "CATC15"], ["CAT C1.1", "CATC1.1"], ["C1.1", "C1.1"], ["C4.4", "C4.4"], ["C7.1", "C7.1"],
-    ["c 1.5", "C1.5"], ["C-4.4 DITA", "C4.4DITA"], ["C7.1 ACERT", "C7.1ACERT"], ["Caterpillar C4.4", "CATERPILLARC4.4"], ["C1.5*", "C1.5"],
+    ["c 1.5", "C1.5"], ["C–1.5", "C1.5"], ["CAT—C1.5", "CATC1.5"], ["CAT–C4.4", "CATC4.4"], ["C—7.1", "C7.1"], ["C–15", "C15"],["C-4.4 DITA", "C4.4DITA"], ["C7.1 ACERT", "C7.1ACERT"], ["Caterpillar C4.4", "CATERPILLARC4.4"], ["C1.5*", "C1.5"],
     // không đổi: mã hãng khác, mã Caterpillar khác danh sách, mã có chữ / số dính trước C, số thập phân dài hơn
     ["WP4.1D100E200", "WP41D100E200"], ["C13ETVP03.A363", "C13ETVP03A363"], ["DE13.5E3", "DE135E3"], ["C2.2", "C22"], ["C3.3", "C33"],
     ["C1.15", "C115"], ["XC1.5", "XC15"], ["C71", "C71"], ["C15", "C15"], ["C13", "C13"],

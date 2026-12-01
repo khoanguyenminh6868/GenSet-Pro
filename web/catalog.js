@@ -4394,7 +4394,7 @@
   // the dot gone "CAT C1.5" (1,5 L, 3 cyl) and "CAT C15" (15,2 L, 6 cyl) of rise-power n108 were one key. Only the code
   // standing alone (no letter / digit before the C, or "CAT" / "CATERPILLAR" before it) and not followed by a digit or dot;
   // every other dot is still dropped (WP4.1D100E200 = WP41D100E200). "\u0001" holds the dot through the strip.
-  const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_]*)?C[\s\-_]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
+  const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_–—]*)?C[\s\-_–—]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
   const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(CAT_DOT, (x, c, d) => c + d.replace(".", "\u0001")).replace(/[\s\-_.·–—]/g, "").replace(/\u0001/g, ".").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
   const MARK_TAIL = /\s*[*＊†‡★☆×]+$/;
   // A mark a supplier's note gives a meaning that tells the model apart (catalog-b, not merged with the bare model): ettes-power
