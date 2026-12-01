@@ -52,11 +52,10 @@ test("hai cột, tiêu đề khác độ rộng dòng (lượt đi theo tiêu đ
   const j = recs("jichai", 101).find((x) => x.model === "6190ZLC");
   assert.deepEqual(one(j), { key: "bore", label: "Cylinders bore,mm × Piston stroke,mm", value: "190 × 210" });
   assert.ok(Math.abs((Math.PI / 4) * 190 * 190 * 210 * 6 / 1e6 - 35.73) < 0.01);
-  // Lượt đi DỪNG ở cột đường kính như trước (đi tiếp thì thêm dung tích / dầu / nước / kích thước của 7 NCC: việc khác, chưa duyệt):
-  // spec-diff git:origin/main ↔ nhánh chỉ có khoá `bore` đổi (báo cáo nghiem-thu/duong-kinh-hanh-trinh.md). victory V24L: dầu 8.1 L
-  // ("LUB-OIL CAPACITY") đứng SAU cột hành trình nên vẫn không đọc, như trước.
+  // Khoa 01/12/2026 câu 1 (duong-kinh-hanh-trinh-2): lượt đi ĐỌC TIẾP sau cặp, chỉ thêm khoá chưa ai đọc. victory V24L: dầu 8.1 L
+  // ("LUB-OIL CAPACITY") đứng SAU cột hành trình nay đọc (test suppliers/duong-kinh-hanh-trinh-2.test.mjs).
   const v = recs("victory-generator", 104).find((x) => x.kind === "engine" && x.genset === "V24L");
-  assert.equal((v.specs || []).find((x) => x.key === "oil"), undefined);
+  assert.equal((v.specs || []).find((x) => x.key === "oil")?.value, "8.1");
 });
 
 test("hai dòng nhãn liền nhau (bảng nhãn): đơn vị ô 'mm' hoặc trong ô số; nhiều cột ghép theo từng cột", () => {
