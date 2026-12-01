@@ -2469,6 +2469,13 @@
   // passes it over, so the alternator "STC-5-4" of the next cell was read as the ENGINE (role swap, 6 rows). An explicit list
   // (supplier + n + the header titles of the two cells): the bare number of `engCell` is the engine model as written, the code
   // of `altCell` the alternator. Khoa's rule for "ZS195 / 195": no make (none looked up), no code made up ("195" stays "195").
+  // A vertical sheet whose page title names the OTHER frequency (verticalSheet leaves the frequency empty, noted): the sheet's
+  // own line is trusted, one sheet at a time (dung-tich-cot-nham, Khoa 30/11/2026 "ok"). Hit only when supplier, n, genset model,
+  // the frequency read from the sheet and the line word for word all match. The rule itself does not change.
+  const SHEET_FREQ_TRUST = [
+    { supplierId: "kubota-japan", n: 125, genset: "J324", freq: 60, line: "| Frequency | Hz | 60", khoa: "Khoa 30/11/2026",
+      why: "kubota n125 J324: tin bảng thông số (\"| Frequency | Hz | 60\"), chữ \"50Hz\" trên tên trang không tính" },
+  ];
   const BARE_ENGINE_CELLS = [{ supplierId: "zhengdian-zhengzhou", n: [107], engCell: 3, altCell: 4, code: /^\d{3,4}$/, header: "柴油机型号 | 发电机型号", why: "điều phối 21/11/2026 (S6-4)" }];
   // Twin-engine sets read as ONE engine record carrying `units` (baifa n101–n106 TWIN, "2*TAD1355GE"; catalog-doc-4, điều phối 24/11/2026).
   // An explicit list: tecnogen and green-power still give no record for "2 x …" cells (their own tests say so).
@@ -2553,6 +2560,9 @@
     "ECO40-2L/4 C=ECO40 2L4C", "ECO40-2S/4 C=ECO40 2S4C", "ECO40-3S/4 C=ECO40 3S4C", "ECO40-VL/4 C=ECO40 VL4C", "ECP 28-2S/4C=ECP28.2S4C", "ECP32-2S/4C=ECP32 2S4 C"];
   // Cells of ALT_CELL_LIST whose code also replaces an engine record's `other` (splitEngineCells): the six B1 groups only.
   const ALT_OTHER_CELLS = ["ECO40-2L/4 C", "ECO40-2S/4 C", "ECO40-3S/4 C", "ECO40-VL/4 C", "ECP 28-2S/4C", "ECP32-2S/4C"];
+  // The same for ONE supplier's tables only ("supplierId:n:cell"): jinlongteng-fujian n101's 4 rows "UCI274C(80KW)" (JDC105, JDC110,
+  // JDC103, JDC94) find the alternator UCI274C-80KW (Khoa 30/11/2026 22:20Z "ok", dung-tich-cot-nham). Not a rule: no other cell.
+  const ALT_OTHER_SUP_CELLS = ["jinlongteng-fujian:101:UCI274C(80KW)"];
   // The genset code of a row written two ways inside one supplier (gop-trung-ma, Khoa 24/11/2026, trung-ma-28.md nhóm 21): kaihua-genset
   // n111 r40 "KH*2000GF" (the only "*" of that table, between KH-1800GF and KH-2200GF; 2750/2500 kVA/kW as in the 5 tables that write "KH-2000GF").
   // "supplierId:cell=code"; the field `genset` of the row's records only. KH-2000GF2 (n109) is another code and stays apart.
@@ -2570,10 +2580,10 @@
       // The engine record's `other` (the row's alternator cell, word for word: labelAltLines, horizontal tables) takes the same
       // ALT_CELL_LIST code as the row's alternator record, so config-bot altOf finds the joined key (trung-ma-30-11 B1: energy-gruppi
       // n2008–n2011 "ECO40-2S/4 C" lost its alternator once the record became "ECO40 2S4C"). ONLY the six B1 Mecc Alte cells
-      // (ALT_OTHER_CELLS). Not "UCI274C(80KW)": jinlongteng n101's `other` stays as written (its 4 rows have not found the alternator
-      // since 24/11/2026; making them find it changes their score: waits for Khoa, điều phối 01/12/2026). "ECP 28-M/4C": no engine
-      // record carries it in `other`.
-      const oc = o.kind === "engine" && o.other && altOtherKeys.has(keyOf(o.other)) ? altCellCodes.get(keyOf(o.other)) : null;
+      // (ALT_OTHER_CELLS) and jinlongteng n101 "UCI274C(80KW)" (ALT_OTHER_SUP_CELLS, Khoa 30/11/2026 22:20Z: its 4 rows find the
+      // alternator UCI274C-80KW). "ECP 28-M/4C": no engine record carries it in `other`.
+      const supCell = o.kind === "engine" && o.other && ALT_OTHER_SUP_CELLS.some((x) => { const [sid, n, cell] = x.split(":"); return sid === s.id && +n === o.n && keyOf(cell) === keyOf(o.other); });
+      const oc = o.kind === "engine" && o.other && (altOtherKeys.has(keyOf(o.other)) || supCell) ? altCellCodes.get(keyOf(o.other)) : null;
       if (oc?.length === 1) o = { ...o, other: oc[0] };
       const codes = o.kind === "engine" ? engineCellCodes.get(keyOf(o.model)) : o.kind === "alternator" ? altCellCodes.get(keyOf(o.model)) : null;
       if (!codes) { out.push(o); continue; }
@@ -2600,6 +2610,74 @@
       return { ...o, specs: o.specs.filter((sp) => !d.keys.includes(sp.key)) };
     });
   }
+  // dung-tich-cot-nham (Khoa 30/11/2026 (9) "tìm cách đọc hết thông số", (10) QSL9-G2 / G3): ROW_EXCEPTIONS entries of the
+  // displacement review (buoc-5-disp), kept apart from ROW_EXCEPTIONS only so the two lists are edited without clashing; applied
+  // right after it, same matching. Report: dieu-phoi nghiem-thu/dung-tich-cot-nham.md. Test: suppliers/dung-tich-cot-nham.test.mjs.
+  //
+  // (1) bdadl n129 and fukangsi n2009 (the same table, 14 Mitsubishi rows): header and row both have 12 cells and line up, but the
+  // PAGE writes the cylinder count again under "排量L" and the displacement under "机油容积L" (the oil capacity is missing). So
+  // the oil spec is dropped on every row, and the displacement is `fixspec` "cylinders" → the figure under 机油容积L ONLY where
+  // (a) bore × stroke × cylinders of the row itself gives it within 2 % and (b) ≥ 2 other suppliers write it; else `dropspec`:
+  // S6R-PTA (the row repeats S6R2's 170 × 220 and 29.96; 24.5 L elsewhere), S12A2-PTA2 and S16R2-PTAW-E (one other supplier
+  // only), S12H-PTA (bore 157 gives 40.66 L, not 37.10; others write 150 × 175: the bore goes too).
+  const MITSU_129 = [
+    // [engine, cells after the engine model (bdadl), the same for fukangsi (fuel cell without "≤"), fix to | null, sources (b)]
+    ["S6R-PTA", "BDA-SL500 | 450 /500", "FKS-SL500 | 450 /500", "6 | 170 | 220 | 6 | 29.96 | ≤205 | 3600×1550×2300 | 4600", null, "hàng lặp 170 × 220 và 29.96 của S6R2; depco n2252, jinjia n108, wintpower n102 ghi 24.5 / 24.51"],
+    ["S6R2-PTA", "BDA-SL600 | 540 /600", "FKS-SL600 | 540 /600", "6 | 170 | 220 | 6 | 29.96 | ≤205 | 3600×1550×2300 | 4600", "29.96", "170 × 220 × 6 = 29.96 L; depco n2251 29.96, jinjia n108 29.96, wintpower n102 30"],
+    ["S6R2-PTAA", "BDA-SL660 | 600 /660", "FKS-SL660 | 600 /660", "6 | 170 | 220 | 6 | 29.96 | ≤211 | 4275×1752×2500 | 6600", "29.96", "170 × 220 × 6 = 29.96 L; depco n2250 29.96, jinjia n108 30"],
+    ["S12A2-PTA", "BDA-SL700 | 600 /660", "FKS-SL700 | 600 /660", "12 | 150 | 160 | 12 | 33.93 | ≤217 | 4275×1752×2500 | 6600", "33.93", "150 × 160 × 12 = 33.93 L; depco n2121 / n2249 33.93, wintpower n102 33.9"],
+    ["S12A2-PTA2", "BDA-SL710 | 640 /710", "FKS-SL710 | 640 /710", "12 | 150 | 160 | 12 | 33.93 | ≤224 | 4275×1752×2500 | 6600", null, "150 × 160 × 12 = 33.93 L nhưng chỉ depco n2120 / n2247 ghi (một NCC khác)"],
+    ["S12H-PTA", "BDA-SL880 | 800 /880", "FKS-SL880 | 800 /880", "12 | 157 | 175 | 12 | 37.10 | ≤209 | 4300×2056×2358 | 7200", null, "157 × 175 × 12 = 40.66 L ≠ 37.10; depco n2246, jianghao n108 ghi 150 × 175 (bỏ cả đường kính)"],
+    ["S12R-PTA", "BDA-SL1100 | 1000/1100", "FKS-SL1100 | 1000/1100", "12 | 170 | 180 | 12 | 49.03 | ≤197 | 4300×1950×2350 | 7100", "49.03", "170 × 180 × 12 = 49.03 L; depco n2118 / n2245 49.03, jinjia n108 49.03, wintpower n102 49"],
+    ["S12R-PTA2", "BDA-SL1200 | 1100/1200", "FKS-SL1200 | 1100/1200", "12 | 170 | 180 | 12 | 49.03 | ≤207 | 5000×2000×2500 | 9500", "49.03", "170 × 180 × 12 = 49.03 L; depco n2117 / n2244 49.03, jinjia n108 49, wintpower n102 49"],
+    ["S12R-PTAA2", "BDA-SL1320 | 1200/1320", "FKS-SL1320 | 1200/1320", "12 | 170 | 180 | 12 | 49.03 | ≤199 | 5763×2138×2530 | 11100", "49.03", "170 × 180 × 12 = 49.03 L; depco n2116 / n2243 49.03, jinjia n108 49.03, wintpower n102 49"],
+    ["S16R-PTA", "BDA-SL1500 | 1350/1500", "FKS-SL1500 | 1350/1500", "16 | 170 | 180 | 16 | 65.37 | ≤200 | 5700×2220×2610 | 14300", "65.37", "170 × 180 × 16 = 65.37 L; depco n2115 / n2242 65.37, jinjia n108 65.4, wintpower n102 65.4"],
+    ["S16R-PTA2", "BDA-SL1650 | 1500/1650", "FKS-SL1650 | 1500/1650", "16 | 170 | 180 | 16 | 65.37 | ≤208 | 5730×2670×2930 | 14900", "65.37", "170 × 180 × 16 = 65.37 L; depco n2114 / n2241 65.37, jinjia n108 65.37, wintpower n102 65.4"],
+    ["S16R-PTAA2", "BDA-SL1760 | 1600/1760", "FKS-SL1760 | 1600/1760", "16 | 170 | 180 | 16 | 65.37 | ≤199 | 5830×2670×2998 | 16200", "65.37", "170 × 180 × 16 = 65.37 L; depco n2113 / n2240 65.37, jinjia n108 65.4, wintpower n102 65.4"],
+    ["S16R2-PTAW", "BDA-SL2000 | 1800/2000", "FKS-SL2000 | 1800/2000", "16 | 170 | 220 | 16 | 79.9 | ≤210 | 6700×2715×3234 | 19600", "79.9", "170 × 220 × 16 = 79.90 L; depco n2239 79.9, jinjia n108 79.9, wintpower n102 79.9"],
+    ["S16R2-PTAW-E", "BDA-SL2100 | 1900/2100", "FKS-SL2100 | 1900/2100", "16 | 170 | 220 | 16 | 79.9 | ≤223 | 6700×2715×3234 | 19600", null, "170 × 220 × 16 = 79.90 L nhưng chỉ depco n2238 ghi (một NCC khác)"],
+  ];
+  const DISP_EXCEPTIONS = [
+    ...MITSU_129.flatMap(([model, bda, fks, rest, to, src]) => [["bdadl-shanghai", 129, bda, rest], ["fukangsi-yangzhou", 2009, fks, rest.replace(/≤/, "")]].flatMap(([supplierId, n, head, cells]) => {
+      const genset = head.split("|")[0].trim(), line = `| ${head} | 日本三菱 | ${model} | ${cells}`, from = cells.split("|")[3].trim();
+      const base = { supplierId, n, genset, line, khoa: "Khoa 30/11/2026" };
+      return [
+        { ...base, act: "dropspec", keys: to ? ["oil"] : model === "S12H-PTA" ? ["oil", "disp", "bore"] : ["oil", "disp"],
+          why: `trang ghi số xi lanh dưới 排量L, dung tích dưới 机油容积L (cả bảng): bỏ dung tích dầu${to ? "" : `, bỏ dung tích${model === "S12H-PTA" ? " và đường kính" : ""} (${src})`}` },
+        ...(to ? [{ ...base, act: "fixspec", fixes: [{ key: "disp", from, to, why: "trang ghi số xi lanh dưới 排量L, dung tích ở ô 机油容积L của chính dòng", src }],
+          why: `dung tích ${from} → ${to} (ô 机油容积L): ${src}` }] : []),
+      ];
+    })),
+    // (2) Displacement equal to the row's cylinder count, the page's own figure (cells line up): no bore × stroke on the row to
+    // check a figure against (aoke, wintpower) or the row repeats another engine's cells (mingbang), so `dropspec`.
+    ...[134, 136].map((n) => ({ supplierId: "aoke-yangzhou", n, genset: "AOKE-P160", line: `| AOKE-P160 | 145KW | 160KW | 珀金斯 | 1106A-70TAG3 | 6 | 6 | ${n === 134 ? "2419" : "19"} | 200 | 2500×1120×1470 | 1602 | | 详细参数`,
+      act: "dropspec", keys: n === 134 ? ["disp", "oil"] : ["disp"], khoa: "Khoa 30/11/2026",
+      why: `nguồn ghi 6 L cho 1106A-70TAG3 (25 / 26 NCC khác ghi 7 / 7.01)${n === 134 ? "; dung tích dầu 2419 L vô lý (n136 cùng dòng ghi 19)" : ""}` })),
+    ...[["WT-P138", "| WT-P138 | 137.5/110 | 125/100 | 29.9 | 1106A-70TG1 | 6L | 6 | 12 | 137 | Mech. | 2620*770*1570 | 1416"],
+      ["WT-P150", "| WT-P150 | 150/120 | 135/108 | 29.9 | 1106A-70TG1 | 6L | 6 | 12 | 137 | Mech. | 2620*770*1570 | 1416"],
+      ["WT-P165", "| WT-P165 | 165/132 | 150/120 | 45.8 | 1106A-70TAG2 | 6L | 6 | 12 | 153.6 | Elec. | 2800*790*1650 | 1699"]].map(([genset, line]) => (
+      { supplierId: "wintpower", n: 109, genset, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
+        why: "nguồn ghi 6 L cho 1106A-70 (bảng khác cùng trang ghi 7.01; 20 / 24 NCC ghi 7 / 7.01)" })),
+    // mingbang n126 1106C-E66TAG2 ("6 | 6.0 | 100*127": 100 × 127 × 6 = 5.98 L) is NOT listed: the row matches its own geometry, so it is
+    // read as on main (soát độc lập 01/12/2026: no dropping a figure only because the sibling models TAG3 / TAG4 differ).
+    ...[["MB-P120", "| 18 | MB-P120 | 150 | 120 | 165 | 132 | 1106C-E66TAG3 | 6 | 6.0 | 105*127 | 209.4 | 3000×1200×1740"],
+      ["MB-P144", "| 19 | MB-P144 | 180 | 144 | 200 | 160 | 1106C-E66TAG4 | 6 | 6.0 | 105*127 | 206.9 | 3300×1400×1940"]].map(([genset, line]) => (
+      { supplierId: "mingbang-mbkl", n: 126, genset, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
+        why: "nguồn ghi 6.0 L, hình học 105 × 127 × 6 của chính dòng ra 6.60 L (không có số 6.6 trong dòng: không sửa)" })),
+    // (3) huachai-deutz n112 F3L912D "2.282L": 100 × 120 × 3 of the sheet = 2.83 L; only victory n125 writes 2.828 for F3L912D, and
+    // 2.282 is not a lost decimal point: `dropspec`, not `fixspec`.
+    { supplierId: "huachai-deutz", n: 112, model: "F3L912D", line: "| Dimension (mm) | 1350×770×1100 | Displacement | 2.282L", act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
+      why: "nguồn ghi 2.282 L, hình học 100 × 120 × 3 của tờ ra 2.83 L; một NCC khác (victory n125) ghi 2.828: bỏ riêng dung tích" },
+    // (4) QSL9-G2 / G3 "8.8": 114 × 145 × 6 = 8.88 L, Cummins writes 8.9; 8.8 is the truncation (same as tecnogen n2002 / yingtai QSL9G7).
+    ...[[1020, "FDK-CG250/H1"], [1021, "FDK-CG275/H1"]].map(([n, genset]) => (
+      { supplierId: "fdk-energy", n, genset, line: "| Displacement | 8.8L", act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
+        why: "nguồn ghi 8.8 L cho QSL9 (114 × 145 × 6 = 8.88 L, Cummins ghi 8.9; 8.8 là cắt cụt): bỏ riêng dung tích" })),
+    ...[101, 2003].flatMap((n) => [
+      ["QSL9G2", "| QSL9G2 | 206 | 239 | 6 | 114X145 | 8.8 | 17.8:1 | 24 | 220 | 62 | 电喷 | 28.5 | 国三"],
+      ["QSL9G3", "| QSL9G3 | 227 | 257 | 6 | 114X145 | 8.8 | 17.8:1 | 24 | 221 | 59 | 电喷 | 28.5 | 国三"],
+    ].map(([model, line]) => ({ supplierId: "yingtai-jiangsu", n, model, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 30/11/2026",
+      why: "nguồn ghi 8.8 L cho QSL9 (114 × 145 × 6 = 8.88 L, Cummins ghi 8.9; 8.8 là cắt cụt): bỏ riêng dung tích" }))),
+  ];
   // Rows Khoa decided one by one (not a rule: no other row changes). A record is hit only when supplier, source n,
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is
   // re-crawled. `nopower`: the record stays, its power is left empty; `drop`: the row gives no record. Each hit is
@@ -3086,7 +3164,7 @@
       { supplierId: "googol", n, genset, line, act: "dropspec", keys: ["weight"], from, khoa: "Khoa chốt 30/11/2026", why: `[googol n${n}] cột "Weight (kg)" là khối lượng ĐỘNG CƠ (Khoa chốt 30/11/2026, K4), không phải tổ máy; bộ trường chưa có khối lượng động cơ nên bỏ khỏi khối lượng tổ máy` })),
   ];
   function rowExceptions(s, list, note) {
-    const ex = ROW_EXCEPTIONS.filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -3537,7 +3615,9 @@
       if (fset.size > 1) say("tần số / tốc độ ghi cả 50 lẫn 60 Hz: để trống tần số", g.code);
       // The page title naming the OTHER frequency ("J324 | J Series | 50Hz | … Kubota Generator" over "| Frequency | Hz | 60", kubota-japan
       // n125): the source contradicts itself, the frequency is left empty (noted). The title never gives a frequency here.
-      const tf = freqIn(base.title), clash = fset.size === 1 && tf && tf !== [...fset][0];
+      const tf = freqIn(base.title), trust = fset.size === 1 && tf && tf !== [...fset][0] && SHEET_FREQ_TRUST.find((x) => x.supplierId === s.id && x.n === t.n && x.genset === g.code && x.freq === [...fset][0] && lines.some((l) => String(l).trim() === x.line));
+      const clash = fset.size === 1 && tf && tf !== [...fset][0] && !trust;
+      if (trust) say("ngoại lệ tần số theo tờ", `${trust.khoa}, ${trust.why}`);
       if (clash) say("tên trang ghi tần số khác dòng của tờ: để trống tần số", `${base.title} ¦ ${[...fset][0]} Hz`);
       const freq = fset.size === 1 && !clash ? [...fset][0] : null;
       const titleHead = base.title.split(/\s[|–-]\s|\|/)[0];
