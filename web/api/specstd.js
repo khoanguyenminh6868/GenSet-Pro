@@ -1,7 +1,7 @@
 // Bản chuẩn thông số cho trang (bảng RIÊNG spec_std, suppliers/spec-standard.mjs; bước 5 chuẩn hoá datasheet, Khoa chốt
 // 24/11/2026: không realtime, đọc qua API riêng). Đọc bằng token của thành viên đang đăng nhập: chính sách RLS spec_std_read
 // (web/supabase/schema.sql) quyết ai được đọc, hàm không dùng khoá dịch vụ.
-// GET ?part=engine&fields=cylinders,cyl_layout[&has=cylinders][&sup=1][&from=N][&full=1]
+// GET ?part=engine&fields=cylinders,cyl_layout[&has=cylinders][&sup=1][&vote=1][&from=N][&full=1]
 //   → tối đa 1000 dòng [{ id, key, hash, model, make, fields: { <trường>: [...] } }], thứ tự theo id.
 // Mỗi mục của trường chỉ giữ value / unit / cond / missing / suppliers / origin: `raw` (chữ nguồn) và `src` (vị trí dòng nguồn)
 // trang không dùng (SHOW_SRC = false), chỉ trả khi `full=1`. `ids` (id các NCC ghi giá trị, Q2 bước 5) chỉ trả khi `sup=1`
@@ -36,13 +36,16 @@ export function queryOf(q) {
     ...(q.sup === "1" ? fields.filter((f) => UNREAD.has(f)).map((f) => `u_${f}:data->unread->${f}`) : [])].join(",");
   let qs = `select=${select}&part=eq.${part}&hash=neq.gone&order=id`;
   if (has) qs += `&data->fields->${has}=not.is.null`;
-  return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1", sup: q.sup === "1" };
+  return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1", sup: q.sup === "1", vote: q.vote === "1" };
 }
 const slim = (it, keep = KEEP) => (it && typeof it === "object" && !Array.isArray(it) ? Object.fromEntries(keep.filter((k) => it[k] !== undefined).map((k) => [k, it[k]])) : it);
 const KEEP_SUP = [...KEEP, "ids"];
-export function rowOf(x, fields, full = false, sup = false) {
+// `vote=1` (K2 bước 5, Khoa 01/12/2026): cờ của lá phiếu Gợi ý cấu hình — `copy` (nhóm NCC chép chung bảng mẫu), `geoBad` /
+// `geoOk` (dòng tự mâu thuẫn / tự khớp hình học). Chỉ bot (Gợi ý, sau cờ GENBID_STD_ENGINE) xin; trang không dùng.
+const VOTE_KEYS = ["copy", "geoBad", "geoOk"];
+export function rowOf(x, fields, full = false, sup = false, vote = false) {
   const out = { id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), hash: x.hash, model: x.model ?? null, make: x.make ?? null, fields: {} };
-  const keep = sup ? KEEP_SUP : KEEP;
+  const keep = [...(sup ? KEEP_SUP : KEEP), ...(vote ? VOTE_KEYS : [])];
   for (const f of fields) if (Array.isArray(x[`f_${f}`])) out.fields[f] = full ? x[`f_${f}`] : x[`f_${f}`].map((it) => slim(it, keep));
   for (const f of fields) if (sup && Array.isArray(x[`u_${f}`])) (out.unread ||= {})[f] = x[`u_${f}`];
   return out;
@@ -88,5 +91,5 @@ export default async function handler(req, res) {
   const rows = await r.json().catch(() => null);
   if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
   res.setHeader("Cache-Control", "no-store");
-  return res.json(rows.map((x) => rowOf(x, q.fields, q.full, q.sup)));
+  return res.json(rows.map((x) => rowOf(x, q.fields, q.full, q.sup, q.vote)));
 }

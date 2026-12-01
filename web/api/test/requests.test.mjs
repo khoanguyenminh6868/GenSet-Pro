@@ -335,3 +335,27 @@ test("kind=specstd-meta (bot, Q1 bước 5): đọc spec_std meta:current bằng
   rows = [];
   assert.equal((await get(h, { kind: "specstd-meta" })).jsonBody, null);
 });
+
+test("kind=specstd (bot, Gợi ý đọc bản chuẩn): cùng queryOf / rowOf với api/specstd.js, khoá dịch vụ, trang theo from, ids khi sup=1", async () => {
+  const item = { value: 6, unit: null, cond: null, missing: [], suppliers: 2, ids: ["a", "b"], raw: "6", src: { n: 1 }, maker: true };
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? Response.json([{ id: "engine:QSZ13G3", hash: "h", model: "QSZ13-G3", make: "Cummins", f_cylinders: [item] }]) : null);
+  const h = await fresh("requests.js");
+  assert.equal((await call(h, mkReq({ query: { kind: "specstd", part: "engine", fields: "cylinders" } }))).statusCode, 401);
+  assert.equal((await get(h, { kind: "specstd", part: "x", fields: "cylinders" })).statusCode, 400);
+  assert.equal((await get(h, { kind: "specstd", part: "engine", fields: "cylinders", ids: "a" })).statusCode, 400);
+  let r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders", sup: "1", from: "1000" });
+  assert.equal(r.statusCode, 200);
+  assert.deepEqual(r.jsonBody, [{ id: "engine:QSZ13G3", key: "QSZ13G3", hash: "h", model: "QSZ13-G3", make: "Cummins", fields: { cylinders: [{ value: 6, unit: null, cond: null, missing: [], suppliers: 2, ids: ["a", "b"] }] } }]);
+  const c = db.calls.filter((x) => x.path === "/rest/v1/spec_std").at(-1);
+  assert.equal(c.headers.Range, "1000-1999");
+  assert.match(c.headers.Authorization, /service-role-key-for-tests/);
+  assert.equal(new URLSearchParams(c.search).get("part"), "eq.engine");
+  r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders" });
+  assert.equal(r.jsonBody[0].fields.cylinders[0].ids, undefined, "không sup=1 thì không trả ids");
+  // vote=1 (K2): cờ lá phiếu của Gợi ý (copy / geoBad / geoOk), không thì không trả.
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? Response.json([{ id: "engine:K", hash: "h", f_cylinders: [{ ...item, geoBad: ["a"], geoOk: ["b"] }] }]) : null);
+  r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders", sup: "1", vote: "1" });
+  assert.deepEqual(r.jsonBody[0].fields.cylinders[0], { value: 6, unit: null, cond: null, missing: [], suppliers: 2, ids: ["a", "b"], geoBad: ["a"], geoOk: ["b"] });
+  r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders", sup: "1" });
+  assert.equal(r.jsonBody[0].fields.cylinders[0].geoBad, undefined);
+});
