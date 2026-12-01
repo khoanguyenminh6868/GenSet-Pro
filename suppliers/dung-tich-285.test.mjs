@@ -15,7 +15,7 @@ const swap = (o, from, to) => (typeof o === "string" ? (o === from ? to : o) : A
 
 test("N1: dung tích lệch hình học của CHÍNH dòng, không NCC khác ghi → bỏ riêng dung tích; đường kính, xi lanh giữ", () => {
   const h = eng("huipu-power", 101);
-  for (const [genset, model, disp] of [["HP-Z200", "HP9D310D2", "2.88"], ["HP-Z640", "HPV660D", "28.7"]]) {
+  for (const [genset, model, disp] of [["HP-Z200", "HP9D310D2", "2.88"]]) {
     const e = h.find((r) => r.genset === genset && r.model === model);
     assert.ok(e, genset);
     const cells = e.line.split("|").map((x) => x.trim());
@@ -95,6 +95,22 @@ test("Không bỏ: dòng tự khớp hình học (N3), không chắc ô nào sai
   assert.equal(spec(eng("mingbang-mbkl", 126).find((r) => r.model === "1006TAG2"), "disp"), "6.0"); // cờ A: số thật
 });
 
+test("Gỡ sau soát độc lập (#1293): 29 dòng N1 đọc như main, dung tích GIỮ nguyên", () => {
+  // 10 mục dung tích của dòng mới là ô đúng (đường kính × hành trình nghi sai, để lượt sau); 19 mục thiếu căn cứ
+  const keep = [["depco-power", 2165, "DPK-DX-60", "4D35ZD"], ["depco-power", 2574, "DPK-DX-28", "A495BD"], ["huipu-power", 103, "HP-C2000", "OSK60G21"],
+    ["kangwo-guangdong", 104, "GKW-80GF", "110AC-44TAG2"], ["yunding-jiangsu", 2007, "YDS-64GF", "4ZTAA3.5-G31"], ["haifeng-taizhou", 2010, "HF-30GF", "WP2.3D36E200"],
+    ["huipu-power", 101, "HP-Z640", "HPV660D"], ["huipu-power", 104, "HP-W50", "WP4.1D50E2"], ["kangwo-guangdong", 110, "GKW-10GF", "S1100M"], ["hanyang-weifang", 120, "HY-150GF", "R6108ZLD"]];
+  for (const [id, n, g, m] of keep) {
+    const e = eng(id, n).find((r) => r.genset === g && r.model === m);
+    assert.ok(e, `${id} ${g}`);
+    assert.ok(spec(e, "disp"), `${id} n${n} ${g}: dung tích còn`);
+  }
+  const v = (id, n, g, m) => spec(eng(id, n).find((r) => r.genset === g && r.model === m), "disp");
+  assert.equal(v("depco-power", 2165, "DPK-DX-60", "4D35ZD"), "3.47");
+  assert.equal(v("huipu-power", 103, "HP-C2000", "OSK60G21"), "60.2");
+  assert.equal(v("kangwo-guangdong", 104, "GKW-80GF", "110AC-44TAG2"), "4.41");
+});
+
 test("đổi một ký tự trong dòng nguồn → ngoại lệ không còn trúng (đọc như cũ)", () => {
   const line = "| HP-Z200 | 180 | 200 | HP9D310D2 | 6 | 135*150 | 2.88 | 47.7 | 78 | 22 | 2950*980*1650 | 2050";
   const s = real("huipu-power");
@@ -114,9 +130,9 @@ test("đổi một ký tự trong dòng nguồn → ngoại lệ không còn tr�
 });
 
 test("mỗi mục DISP_285 trúng đúng một dòng (ghi note), không dòng nào ngoài danh sách", () => {
-  const want = { agestar: 73, aosif: 2, "bdadl-shanghai": 1, "depco-power": 11, "fengfa-taizhou": 2, "fukangsi-yangzhou": 1, genlitec: 2, "haifeng-taizhou": 3,
-    "hanyang-weifang": 5, "huatai-yangzhou": 1, "huipu-power": 15, "jianghao-genset": 1, "jiuan-power": 0, "kangwo-guangdong": 6, "mingbang-mbkl": 17,
-    powerpack: 1, "superwatt-swt": 1, "taihai-taizhou": 2, "victory-generator": 17, "yunding-jiangsu": 3 };
+  const want = { agestar: 73, aosif: 2, "bdadl-shanghai": 1, "depco-power": 6, "fengfa-taizhou": 2, "fukangsi-yangzhou": 1, genlitec: 2, "haifeng-taizhou": 1,
+    "hanyang-weifang": 2, "huatai-yangzhou": 1, "huipu-power": 2, "jianghao-genset": 1, "jiuan-power": 0, "kangwo-guangdong": 1, "mingbang-mbkl": 17,
+    powerpack: 1, "superwatt-swt": 1, "taihai-taizhou": 2, "victory-generator": 17, "yunding-jiangsu": 2 };
   let total = 0;
   for (const [id, n] of Object.entries(want)) {
     const notes = [];
@@ -126,5 +142,5 @@ test("mỗi mục DISP_285 trúng đúng một dòng (ghi note), không dòng n�
     assert.equal(hit.size, n, `${id}: số dòng trúng`);
     total += hit.size;
   }
-  assert.equal(total, 164);
+  assert.equal(total, 135);
 });
