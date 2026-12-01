@@ -3330,11 +3330,11 @@
       ["A", "yunding-jiangsu", 2008, "g:YDW-132GF", "| YDW-132GF | 132 | 165 | 237.6 | WP6D152E310 | 9 | 105*130 | 6.75 | 16 | 195 | 2420*930*1550 | 1500",
         "dòng ghi 9 xi lanh; 105 × 130 × 6 = 6.75 L = dung tích ghi; WP6D152E310 ở hanyang-weifang n113 và fukangsi-yangzhou n2004 ghi 6"],
       ["A", "victory-generator", 114, "g:V64F", "| V64F | 50 | 58 | 73 | 64 | 80 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1200",
-        "khối ô \"6 | 105 | 120\" chép từ dòng khác (web/catalog.js DISP_285_TABLES victory); WP4D100E200 ở 15 NCC khác (huipu, jianghao, yunding, kangwo, ...) ghi 4"],
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác (web/catalog.js DISP_285_TABLES victory); WP4D100E200 ở 14 NCC khác (huipu, jianghao, yunding, kangwo, ...) ghi 4"],
       ["A", "victory-generator", 114, "g:V75F", "| V75F | 50 | 68 | 85 | 75 | 93 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1200",
-        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 15 NCC khác ghi 4"],
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 14 NCC khác ghi 4"],
       ["A", "victory-generator", 114, "g:V88F", "| V88F | 50 | 80 | 100 | 88 | 110 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1200",
-        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 15 NCC khác ghi 4"],
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 14 NCC khác ghi 4"],
       ["A", "victory-generator", 114, "g:V88F", "| V88F | 60 | 80 | 100 | 88 | 110 | WP4D100E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
         "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E201 ở jianghao-genset n109 ghi 4"],
       ["A", "victory-generator", 114, "g:V100F", "| V100F | 50 | 90 | 113 | 100 | 125 | WP4D118E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
@@ -3342,7 +3342,7 @@
       ["A", "victory-generator", 114, "g:V110F", "| V110F | 60 | 100 | 125 | 110 | 138 | WP4D118E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
         "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D118E201 ở jianghao-genset n109 ghi 4"],
       ["B", "genlitec", 145, "m:V1505-E2BG-CHN", "| Cylinder Number | 3",
-        "dòng tự mâu thuẫn: 78 × 78.4 × 3 = 1.12 L nhưng ghi 1.498 L = 78 × 78.4 × 4 (khớp đến chữ số thứ 4), không dòng nào khác của dòng nói 3 xi lanh"]
+        "dòng tự mâu thuẫn: 78 × 78.4 × 3 = 1.12 L nhưng ghi 1.498 L = 78 × 78.4 × 4 (khớp đến chữ số thứ 4), không dòng nào khác của dòng nói 3 xi lanh; cùng bảng ghi \"Rated Power 11.1KW\" và dung tích 1.498 L; chủ dự án quyết GIỮ mục này 01/12/2026"]
     ].map(([group, supplierId, n, who, line, why]) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"],
       khoa: "chủ dự án duyệt 01/12/2026 (dropspec-cyl)", group, why: `[${group}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
@@ -4649,6 +4649,22 @@
     }
     return rowsMemo.get(s);
   };
+  // A supplier's reading (rowsOf: rows, ctrls, gensets) depends on that record and this script alone, never on the other
+  // suppliers given to build(): fromSupplier, controllersIn and gensetsOf read the record and constant tables (and the
+  // cache of the pure specKey: specKeys); they do not read `madeFrom` (useManufacturing), which only madeIn reads. So a
+  // reading kept from an earlier build of the same record and script (catalog-worker.js keeps one per supplier on the
+  // device, danh-muc-nhanh 01/12/2026) is handed back with useReads before build(): only changed suppliers are read
+  // again. Across suppliers (not kept): the entries of builder() (models joined over suppliers, makes and figures voted
+  // in `finish`), the sort, and the places of manufacture (useManufacturing, madeOf). Test suppliers/catalog-luu-ncc.test.mjs.
+  // readsOf(s): the reading of s, null when build() reads nothing of it (no specTables).
+  const readsOf = (s) => (s && typeof s === "object" && s.specTables?.length ? rowsOf(s) : null);
+  // useReads(s, r): r (what readsOf gave for the same record, e.g. a structured clone) stands as the reading of s. false
+  // (and nothing kept) when r is not of that shape.
+  const useReads = (s, r) => {
+    const ok = !!(s && typeof s === "object" && s.specTables?.length && r && Array.isArray(r.rows) && Array.isArray(r.ctrls) && Array.isArray(r.gensets) && r.ctrls.length === r.rows.length);
+    if (ok) rowsMemo.set(s, r);
+    return ok;
+  };
   // All suppliers → { engines, alternators, controllers }: one entry per model, with every row that names it.
   // What the catalog does not read (chat-luong-3, Khoa 18/11/2026): every note of fromSupplier (a row, figure or value
   // left out by a guard, with its reason) and every table with rows that gave no record at all (a layout not understood,
@@ -5119,7 +5135,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

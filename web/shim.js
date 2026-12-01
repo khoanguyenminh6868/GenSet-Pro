@@ -435,6 +435,9 @@
     },
     // Whether this device holds a copy of a collection (null when it cannot tell): without one the first read is the whole collection.
     async hasCopy(coll) { const n = await local.count(coll); return n == null ? null : n > 0; },
+    // Resolves once a collection is loaded and, when it was shown from this device's copy first, caught up with the
+    // server (listeners already told); also when loading or catching up failed. index.html catSynced waits for it.
+    async synced(coll) { try { await loadColl(coll); } catch {} await syncs.get(coll); },
     // The whole document behind a light copy (the open tender's analysis); listeners hear when it arrives.
     full(path) {
       const [coll, id] = split(path);
