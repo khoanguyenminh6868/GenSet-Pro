@@ -1,0 +1,14 @@
+ncc	n	bang	model	vai	truong	nhan	so_doc	o_cung_vi_tri	vi_tri_model	vi_tri_so	dong_model	dong_so
+# nhánh: 0 lệch. Dưới đây là 12 lệch của main (origin/main 155604fa)
+mhiet	105	13	S6A3-PTA	engine	disp	Displacement	14.60	18.56	3	2	| Engine Model Name |  | S6B3-PTA | S6A3-PTA | S6R-PTA | S12A2-PTA	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92
+mhiet	105	13	S6A3-PTA	engine	genset		SEP475	SEP570	3	2	| Engine Model Name |  | S6B3-PTA | S6A3-PTA | S6R-PTA | S12A2-PTA	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000
+mhiet	105	13	S6R-PTA	engine	disp	Displacement	18.56	24.51	4	3	| Engine Model Name |  | S6B3-PTA | S6A3-PTA | S6R-PTA | S12A2-PTA	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92
+mhiet	105	13	S6R-PTA	engine	genset		SEP570	SEP730	4	3	| Engine Model Name |  | S6B3-PTA | S6A3-PTA | S6R-PTA | S12A2-PTA	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000
+mhiet	105	13	S12A2-PTA	engine	disp	Displacement	24.51	33.92	5	4	| Engine Model Name |  | S6B3-PTA | S6A3-PTA | S6R-PTA | S12A2-PTA	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92
+mhiet	105	13	S12A2-PTA	engine	genset		SEP730	SEP1000	5	4	| Engine Model Name |  | S6B3-PTA | S6A3-PTA | S6R-PTA | S12A2-PTA	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000
+mwm	1040	85	TCG 2020	engine	bore	Bore/stroke	170/195	mm	1	2	| Engine type | TCG 2020 | V12 | V12 K1 | V12 K | V12 | V16 K | V16	| Bore/stroke | mm | 170/195 | 170/195 | 170/195 | 170/195 | 170/195 | 170/195
+mwm	1040	85	TCG 2020	engine	weight	Dry weight genset	11,200	kg	1	2	| Engine type | TCG 2020 | V12 | V12 K1 | V12 K | V12 | V16 K | V16	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300
+mwm	1040	85	V12 K1	engine	weight	Dry weight genset	11,700	11,200	3	4	| Engine type | TCG 2020 | V12 | V12 K1 | V12 K | V12 | V16 K | V16	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300
+mwm	1040	87	TCG 2020	engine	bore	Bore/stroke	170/195	mm	1	2	| Engine type | TCG 2020 | V12 | V12 K1 | V12 K | V12 | V16 K | V16	| Bore/stroke | mm | 170/195 | 170/195 | 170/195 | 170/195 | 170/195 | 170/195
+mwm	1040	87	TCG 2020	engine	weight	Dry weight genset	11,200	kg	1	2	| Engine type | TCG 2020 | V12 | V12 K1 | V12 K | V12 | V16 K | V16	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300
+mwm	1040	87	V12 K1	engine	weight	Dry weight genset	11,700	11,200	3	4	| Engine type | TCG 2020 | V12 | V12 K1 | V12 K | V12 | V16 K | V16	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300

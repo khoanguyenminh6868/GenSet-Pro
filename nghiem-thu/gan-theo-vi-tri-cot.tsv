@@ -1,0 +1,305 @@
+ncc	n	bang	vai	model	ban_ghi	truong	main	nhanh	loai	dong_nguon_main	dong_nguon_nhanh	ly_do
+bison-zhejiang	1002	28	engine	B5178F(E)	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	genset	8S186FA(E)		mất	| Model | 8S178F(E) | BS186F(E) | 8S186FA(E) | 8S188F(E) | BS290F(E) | BS292F(E)		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	power.standby.kW	5		mất	| Rated frequency(Hz) | 50/60 | 50/60 | 50/60 | 50/60 | 50/60 | 50/60		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	power.rated.kW	6.3		mất	| Output(kw) | 2.5 | 4.0 | 6.3 | 6.3		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	1002	28	engine	B5178F(E)	0	spec.voltage	110/220/380		mất	| Rated voltage(V) | 110/220/380 | 110/220/380 | 110/220/380 | 110/220/380 | 110/220/380 | 11 0/220/380		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	spec.tank	16		mất	| Fuel tank volume(L) | 16 | 16 | 16 | 16 | 60 | 60		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	spec.bore	86*72		mất	| Bore x stroke(mm) | 70*55 | 78*62 | 86*70 | 86*72		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	1002	28	engine	B5178F(E)	0	spec.compr	19:1		mất	| Compression ratio | 20:1 | 19: 1 | 19:1 | 19: 1 | 19: 1 | 21.5:1		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	spec.noise	68-78		mất	| Noise level(dB) | 68-78 | 68-78 | 68-78 | 68-78 | 68-78 | 68-78		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5178F(E)	0	spec.speed	3000/3600		mất	| Rated speed(RPM) | 3000/3600 | 3000/3600 | 3000/3600 | 3000/3600		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	1002	28	engine	B5186F(E)	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	genset	8S188F(E)		mất	| Model | 8S178F(E) | BS186F(E) | 8S186FA(E) | 8S188F(E) | BS290F(E) | BS292F(E)		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	power.standby.kW	6		mất	| Rated frequency(Hz) | 50/60 | 50/60 | 50/60 | 50/60 | 50/60 | 50/60		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	power.rated.kW	7.1		mất	| Output(KW) | 4.1 | 6.3 | 6.3 | 7.1 | 13.2 | 15.5		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	spec.voltage	110/220/380		mất	| Rated voltage(V) | 110/220/380 | 110/220/380 | 110/220/380 | 110/220/380 | 110/220/380 | 11 0/220/380		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	spec.tank	16		mất	| Fuel tank volume(L) | 16 | 16 | 16 | 16 | 60 | 60		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	spec.bore	88*75		mất	| Bore x stroke(mm) | 78*62 | 86*70 | 86*72 | 88*75 | 90*75 | 92*75		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	spec.compr	19: 1		mất	| Compression ratio | 20:1 | 19: 1 | 19:1 | 19: 1 | 19: 1 | 21.5:1		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	spec.noise	68-78		mất	| Noise level(dB) | 68-78 | 68-78 | 68-78 | 68-78 | 68-78 | 68-78		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186F(E)	0	spec.speed	3000/3600		mất	| Rated speed(RPM) | 3000/3600 | 3000/3600 | 3000/3600 | 3000/3600		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	1002	28	engine	B5186FA	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	genset	BS290F(E)		mất	| Model | 8S178F(E) | BS186F(E) | 8S186FA(E) | 8S188F(E) | BS290F(E) | BS292F(E)		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	power.standby.kW	10.5		mất	| Max power(KW) | 3.0 | 4.5 | 5.0 | 6.0 | 10.5 | 12		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	power.rated.kW	13.2		mất	| Output(KW) | 4.1 | 6.3 | 6.3 | 7.1 | 13.2 | 15.5		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	spec.voltage	110/220/380		mất	| Rated voltage(V) | 110/220/380 | 110/220/380 | 110/220/380 | 110/220/380 | 110/220/380 | 11 0/220/380		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	spec.tank	60		mất	| Fuel tank volume(L) | 16 | 16 | 16 | 16 | 60 | 60		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	spec.bore	90*75		mất	| Bore x stroke(mm) | 78*62 | 86*70 | 86*72 | 88*75 | 90*75 | 92*75		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	spec.compr	19: 1		mất	| Compression ratio | 20:1 | 19: 1 | 19:1 | 19: 1 | 19: 1 | 21.5:1		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	1002	28	engine	B5186FA	0	spec.noise	68-78		mất	| Noise level(dB) | 68-78 | 68-78 | 68-78 | 68-78 | 68-78 | 68-78		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+bison-zhejiang	113	15	engine	1100F	0	power.rated.kW	5.5		mất	| Max.output(KW) | 5 | 5.5 | 5.5 | 6 | 8.5		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	113	15	engine	1100F	0	spec.speed	3000		mất	| Engine speed(R.P.M) | 3000 | 3600 | 3000 | 3600 | 3000		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	113	15	engine	HP186FAE	0	power.rated.kW	5		mất	| Max.output(KW) | 5 | 5.5 | 5.5 | 6 | 8.5		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	113	15	engine	HP186FAE	0	spec.speed	3000		mất	| Engine speed(R.P.M) | 3000 | 3600 | 3000 | 3600 | 3000		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	113	15	engine	HP188FAE	0	power.rated.kW	5.5		mất	| Max.output(KW) | 5 | 5.5 | 5.5 | 6 | 8.5		Q3b dòng khác số ô với số cột model, không đọc
+bison-zhejiang	113	15	engine	HP188FAE	0	spec.speed	3600		mất	| Engine speed(R.P.M) | 3000 | 3600 | 3000 | 3600 | 3000		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	292FE	0	spec.fuel	≤3.5		mất	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	292FE	0	spec.runtime	7.9		mất	| Runtime(H) | 9.3 | 8.4 | 7.9 | 6.5 | 6.8 | 5.6 | 6.5 | 5.5 | 5.1 | 4.5		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	294FE	0	spec.fuel	≤4.2		mất	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	294FE	0	spec.runtime	6.5		mất	| Runtime(H) | 9.3 | 8.4 | 7.9 | 6.5 | 6.8 | 5.6 | 6.5 | 5.5 | 5.1 | 4.5		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	294FE	0	spec.dims	1250*650*770	1250*650*765	đổi	| Product Dimensions(L×W×H)mm | | 1250*650*765 | 1250*650*765 | 1250*650*765 | 1250*650*770	| Product Dimensions(L×W×H)mm | | 1250*650*765 | 1250*650*765 | 1250*650*765 | 1250*650*770	theo vị trí: giá trị về cột của chính nó
+cameo-power	124	14	engine	2V88B	0	spec.fuel	≤3.1		mất	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	2V88B	0	spec.runtime	8.4		mất	| Runtime(H) | 9.3 | 8.4 | 7.9 | 6.5 | 6.8 | 5.6 | 6.5 | 5.5 | 5.1 | 4.5		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	2V98FE	0	spec.fuel	≤3.8		mất	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	2V98FE	0	spec.runtime	6.8		mất	| Runtime(H) | 9.3 | 8.4 | 7.9 | 6.5 | 6.8 | 5.6 | 6.5 | 5.5 | 5.1 | 4.5		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	2V98FE	0	spec.dims	1250*660*780	1250*650*770	đổi	| Packing Size(L×W×H)mm | 1050*690*890 | 1330*730*925 | 1330*730*925 | 1330*730*925 | 1250*660*780	| Product Dimensions(L×W×H)mm | | 1250*650*765 | 1250*650*765 | 1250*650*765 | 1250*650*770	theo vị trí: giá trị về cột của chính nó
+cameo-power	124	14	engine	CP1103FE	0	spec.fuel	≤2.8		mất	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	CP1103FE	0	spec.runtime	9.3		mất	| Runtime(H) | 9.3 | 8.4 | 7.9 | 6.5 | 6.8 | 5.6 | 6.5 | 5.5 | 5.1 | 4.5		Q3b dòng khác số ô với số cột model, không đọc
+cameo-power	124	14	engine	CP1103FE	0	spec.dims	1250*650*765	1050*690*890	đổi	| Product Dimensions(L×W×H)mm | | 1250*650*765 | 1250*650*765 | 1250*650*765 | 1250*650*770	| Packing Size(L×W×H)mm | 1050*690*890 | 1330*730*925 | 1330*730*925 | 1330*730*925 | 1250*660*780	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	alternator	162G	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	0	genset	CC32GS		mất	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	0	other	M403TC		mất	| 发动机 | 发动机型号 | M403 | M403TC | M403 | M403TC | M403TCl		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	0	spec.voltage	230		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	162G	0	spec.current	87		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	162G	0	spec.pf	1		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	162G	0	spec.engPower	33 /3000		mất	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	0	spec.asp	增压中冷		mất	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	0	spec.dims	1450X660X900		mất	| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	0	spec.weight	330		mất	| 重量(干)kg | 270 | 280 | 280 | 310 | 330		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	1	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	162G	1	spec.voltage	400		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	162G	1	spec.current	45.1		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	162G	1	spec.pf	0.8		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164C	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164C	0	genset	CC15GS		mất	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164C	0	other	M403		mất	| 发动机 | 发动机型号 | M403 | M403TC | M403 | M403TC | M403TCl		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164C	0	spec.voltage	230		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164C	0	spec.current	52.2		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164C	0	spec.pf	1		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164C	0	spec.engPower	15.5/1500		mất	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164C	0	spec.asp	增压		mất	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164C	0	spec.compr	17.5:1		mất	| 压缩比 | 19:1 | 17.5:1 | 19:1 | 17.5:1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164C	0	spec.weight	280		mất	| 重量(干)kg | 270 | 280 | 280 | 310 | 330		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	genset	CC18GS		mất	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	other	M403TC		mất	| 发动机 | 发动机型号 | M403 | M403TC | M403 | M403TC | M403TCl		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	spec.voltage	230		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164D	0	spec.current	65.2		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164D	0	spec.pf	1		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164D	0	spec.engPower	18.5 /3000		mất	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	spec.asp	自然吸气		mất	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	spec.compr	19:1		mất	| 压缩比 | 19:1 | 17.5:1 | 19:1 | 17.5:1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	164D	0	spec.dims	1450X660X840		mất	| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	164D	0	spec.weight	280		mất	| 重量(干)kg | 270 | 280 | 280 | 310 | 330		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	182J	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	182K	0	(bản ghi)	có		mất bản ghi			bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	182K	0	other	M403TCl		mất	| 发动机 | 发动机型号 | M403 | M403TC | M403 | M403TC | M403TCl		bản ghi mất: dòng mã của nó khác số ô với dòng model (Q3b), không xếp được vào cột
+changchai	2001	0	alternator	182K	0	spec.voltage	400		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	182K	0	spec.current	36.1		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	alternator	182K	0	spec.pf	0.8		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	0	genset	CC15GS	CC12GS	đổi	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	0	other	164C		mất	| 发电机 | 发电机型号 | 164C | 164D | 182H | 162G | 182K | 162G | 182J		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	0	spec.voltage	230		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	0	spec.current	52.2		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	0	spec.pf	1		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	0	spec.engPower	15.5/1500	11.5/1500	đổi	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	0	spec.asp	增压	自然吸气	đổi	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	0	spec.compr	17.5:1		mất	| 压缩比 | 19:1 | 17.5:1 | 19:1 | 17.5:1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	0	spec.weight	280	270	đổi	| 重量(干)kg | 270 | 280 | 280 | 310 | 330	| 重量(干)kg | 270 | 280 | 280 | 310 | 330	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	0	spec.fuel		≤3.2	thêm		| 100%负载燃油消耗量L/h | ≤3.2 | ≤4.2 | ≤5.5 | ≤7.6 | ≤10	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	1	genset	CC25GS	CC18GS	đổi	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	1	other	182H		mất	| 发电机 | 发电机型号 | 164C | 164D | 182H | 162G | 182K | 162G | 182J		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	1	spec.voltage	400		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	1	spec.current	27.1		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	1	spec.pf	0.8		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	1	spec.engPower	27 /3000	18.5 /3000	đổi	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	1	spec.asp	增压	自然吸气	đổi	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	1	spec.compr	17.5:1		mất	| 压缩比 | 19:1 | 17.5:1 | 19:1 | 17.5:1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403	1	spec.dims	1450X660X900	1450X660X840	đổi	| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900	| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403	1	spec.weight	310	280	đổi	| 重量(干)kg | 270 | 280 | 280 | 310 | 330	| 重量(干)kg | 270 | 280 | 280 | 310 | 330	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	0	genset	CC18GS	CC15GS	đổi	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	0	other	164D		mất	| 发电机 | 发电机型号 | 164C | 164D | 182H | 162G | 182K | 162G | 182J		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	0	spec.voltage	230		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	0	spec.current	65.2		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	0	spec.pf	1		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	0	spec.engPower	18.5 /3000	15.5/1500	đổi	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	0	spec.asp	自然吸气	增压	đổi	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	0	spec.compr	19:1		mất	| 压缩比 | 19:1 | 17.5:1 | 19:1 | 17.5:1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	0	spec.dims	1450X660X840		mất	| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900		theo vị trí: bản ghi về đúng cột (tổ máy) của nó; giá trị cũ là của cột bên cạnh
+changchai	2001	0	engine	M403TC	1	genset	CC32GS	CC25GS	đổi	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	1	other	162G		mất	| 发电机 | 发电机型号 | 164C | 164D | 182H | 162G | 182K | 162G | 182J		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	1	spec.voltage	230		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	1	spec.current	87		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	1	spec.pf	1		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TC	1	spec.engPower	33 /3000	27 /3000	đổi	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	1	spec.asp	增压中冷	增压	đổi	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TC	1	spec.weight	330	310	đổi	| 重量(干)kg | 270 | 280 | 280 | 310 | 330	| 重量(干)kg | 270 | 280 | 280 | 310 | 330	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TCl	0	genset		CC32GS	thêm		| 机组型号 | CC12GS | CC15GS | CC18GS | CC25GS | CC32GS	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TCl	0	other	182K		mất	| 发电机 | 发电机型号 | 164C | 164D | 182H | 162G | 182K | 162G | 182J		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TCl	0	spec.voltage	400		mất	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TCl	0	spec.current	36.1		mất	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TCl	0	spec.pf	0.8		mất	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2001	0	engine	M403TCl	0	spec.engPower		33 /3000	thêm		| 额定功率/转速kW/rpm | 11.5/1500 | 15.5/1500 | 18.5 /3000 | 27 /3000 | 33 /3000	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TCl	0	spec.asp		增压中冷	thêm		| 进气方式 | 自然吸气 | 增压 | 自然吸气 | 增压 | 增压中冷	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TCl	0	spec.dims		1450X660X900	thêm		| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900	theo vị trí: giá trị về cột của chính nó
+changchai	2001	0	engine	M403TCl	0	spec.weight		330	thêm		| 重量(干)kg | 270 | 280 | 280 | 310 | 330	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	genset	CC40ES	CC30ES	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	other	4G33TC	4G33	đổi	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	power.standby.kW	35		mất	| 备用功率(Kw) | 28 | 35 | 44 | 55 | 66 | 88		theo vị trí: bản ghi về đúng cột (tổ máy) của nó; giá trị cũ là của cột bên cạnh
+changchai	2003	2	alternator	DAC184G	0	power.standby.kVA	44	33	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	power.rated.kW	32	25	đổi	| 额定功率((Kw) | 25 | 32 | 40 | 50 | 60 | 80	| 额定功率((Kw) | 25 | 32 | 40 | 50 | 60 | 80	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	spec.current	46.2	36.1	đổi	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	spec.asp	涡轮增压		mất	| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	alternator	DAC184G	0	spec.disp	4.4		mất	| 排量(L) | 3.26 | 4.4		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	alternator	DAC184G	0	spec.oil	10		mất	| 润滑油容量(L) | 9 | 10 | 12		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	alternator	DAC184G	0	spec.weight	590	525	đổi	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184G	0	spec.fuel		≤7.8	thêm		| 100%满载油耗(L/h) | ≤7.8 | ≤10.3 | ≤12.3 | ≤15.2 | ≤18.1 | ≤23.3	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	genset	CC50ES	CC40ES	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	other	4G33TCl	4G33TC	đổi	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	power.standby.kW	44	35	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kw) | 28 | 35 | 44 | 55 | 66 | 88	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	power.standby.kVA	55	44	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	power.rated.kW	40	32	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 额定功率((Kw) | 25 | 32 | 40 | 50 | 60 | 80	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	spec.current	57.7	46.2	đổi	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC184J	0	spec.asp	增压中冷		mất	| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	alternator	DAC184J	0	spec.oil	12		mất	| 润滑油容量(L) | 9 | 10 | 12		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	alternator	DAC184J	0	spec.weight	625	590	đổi	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	genset	CC60ES	CC50ES	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	other	4G33V16	4G33TCl	đổi	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	power.standby.kW	55	44	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	power.standby.kVA	70	55	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	power.rated.kW	50	40	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	spec.current	72.2	57.7	đổi	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224D	0	spec.weight	668	625	đổi	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	genset	CC75ES	CC60ES	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	other	4H11	4G33V16	đổi	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	power.standby.kW	66	55	đổi	| 备用功率(Kw) | 28 | 35 | 44 | 55 | 66 | 88	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	power.standby.kVA	82	70	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	power.rated.kW	60	50	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	spec.current	86.6	72.2	đổi	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224E	0	spec.weight	700	668	đổi	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	genset	CC95ES	CC75ES	đổi	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	other	4H11V16	4H11	đổi	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	power.standby.kW	88	66	đổi	| 备用功率(Kw) | 28 | 35 | 44 | 55 | 66 | 88	| 备用功率(Kw) | 28 | 35 | 44 | 55 | 66 | 88	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	power.standby.kVA	110	82	đổi	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	power.rated.kW	80	60	đổi	| 额定功率((Kw) | 25 | 32 | 40 | 50 | 60 | 80	| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	spec.current	115.5	86.6	đổi	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC224F	0	spec.weight	900	700	đổi	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	genset		CC95ES	thêm		| 机组型号 | CC30ES | CC40ES | CC50ES | CC60ES | CC75ES | CC95ES	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	other	91/1500	4H11V16	đổi	| 发动机 | 额定功率/转速(Kw)/(rpm) | 32/1500 | 42/1500 | 50/1500 | 62/1500 | 75/1500 | 91/1500	| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	power.standby.kW		88	thêm		| 备用功率(Kw) | 28 | 35 | 44 | 55 | 66 | 88	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	power.standby.kVA		110	thêm		| 备用功率(Kva) | 33 | 44 | 55 | 70 | 82 | 110	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	power.rated.kW		80	thêm		| 额定功率((Kw) | 25 | 32 | 40 | 50 | 60 | 80	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	spec.current		115.5	thêm		| 额定电流A) | 36.1 | 46.2 | 57.7 | 72.2 | 86.6 | 115.5	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	alternator	DAC274C	0	spec.weight		900	thêm		| 开架机组重量(kg) | 525 | 590 | 625 | 668 | 700 | 900	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33	0	other		DAC184G	thêm		| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33	0	spec.voltage	400/230		mất	| 额定电压(V) | 400/230		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.pf	0.8		mất	| 功率因数(cOsφ) | 0.8		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.noise	≤68		mất	| 静音机组噪音dB(A) | ≤68		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.asp	自然吸气		mất	| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33	0	spec.emission	国Ⅱ(可选国Ⅲ、国IV)		mất	| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.compr	18.5		mất	| 压缩比 | 18.5		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.gov	电子		mất	| 调速方式 | 电子		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.disp	3.26		mất	| 排量(L) | 3.26 | 4.4		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33	0	spec.oil	9		mất	| 润滑油容量(L) | 9 | 10 | 12		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33	0	spec.insul	H		mất	| 绝缘等级 | H		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.ip	IP23		mất	| 防护等级 | IP23		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.excit	无刷自励		mất	| 励磁方式 | 无刷自励		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33	0	spec.dims	2100×850×1150	1600×600×1000	đổi	| 静音外形尺寸 | 2100×850×1150 | 2100×850×1150 | 2300×950×1200 | 2350×950×1250 | 2800×1050×1200 | 2800×1050×1250	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33	0	spec.tank	满载使用≥10h		mất	| 油箱容量(L) | 满载使用≥10h		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+changchai	2003	2	engine	4G33TC	0	other	DAC184G	DAC184J	đổi	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33TC	0	spec.asp	涡轮增压		mất	| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33TC	0	spec.disp	4.4		mất	| 排量(L) | 3.26 | 4.4		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33TC	0	spec.oil	10		mất	| 润滑油容量(L) | 9 | 10 | 12		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33TCl	0	other	DAC184J	DAC224D	đổi	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33TCl	0	spec.asp	增压中冷		mất	| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33TCl	0	spec.oil	12		mất	| 润滑油容量(L) | 9 | 10 | 12		Q3b dòng khác số ô với số cột model, không đọc
+changchai	2003	2	engine	4G33TCl	0	spec.dims	1600×600×1000	1700×600×1100	đổi	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33V16	0	other	DAC224D	DAC224E	đổi	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4G33V16	0	spec.dims	1700×600×1100	800×750×1100	đổi	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4H11	0	other	DAC224E	DAC224F	đổi	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4H11	0	spec.dims	800×750×1100	2000×850×1100	đổi	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4H11V16	0	other	DAC224F	DAC274C	đổi	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C	theo vị trí: giá trị về cột của chính nó
+changchai	2003	2	engine	4H11V16	0	spec.dims	2000×850×1100	2050×850×100	đổi	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	| 尺寸、重量 | 外形尺寸(mm) | 1600×600×1000 | 1600×600×1000 | 1700×600×1100 | 800×750×1100 | 2000×850×1100 | 2050×850×100	theo vị trí: giá trị về cột của chính nó
+genlitec	166	65	engine	DE2V1000 (2V92)	0	power.rated.kW	11.5		mất	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	166	65	engine	DE2V1000 (2V92)	0	spec.speed	3600		mất	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	166	65	engine	DE2V1250 (2V95)	0	power.rated.kW	11.5		mất	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	166	65	engine	DE2V1250 (2V95)	0	spec.speed	3000		mất	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	166	65	engine	DE2V920 (2V88)	0	power.rated.kW	10.5		mất	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	166	65	engine	DE2V920 (2V88)	0	spec.speed	3000		mất	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	168	66	engine	DE2V1000 (2V92)	0	power.rated.kW	11.5		mất	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	168	66	engine	DE2V1000 (2V92)	0	spec.speed	3600		mất	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	168	66	engine	DE2V1250 (2V95)	0	power.rated.kW	11.5		mất	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	168	66	engine	DE2V1250 (2V95)	0	spec.speed	3000		mất	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	168	66	engine	DE2V920 (2V88)	0	power.rated.kW	10.5		mất	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5		Q3b dòng khác số ô với số cột model, không đọc
+genlitec	168	66	engine	DE2V920 (2V88)	0	spec.speed	3000		mất	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600		Q3b dòng khác số ô với số cột model, không đọc
+gtl-power	105	7	engine	404D-22(EPA/EU IIIA)	0	power.prime.kW	15		mất	| Prime Power (kw) | 15		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+gtl-power	105	7	engine	404D-22(EPA/EU IIIA)	0	spec.voltage	460		mất	| Rated Voltage (V) | 460		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+gtl-power	105	7	engine	404D-22(EPA/EU IIIA)	0	spec.weight	705		mất	| Weight (kg) | 705		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+kanpor-fuan	101	0	engine	KTA50-G3	0	spec.cyl		16	thêm		| 缸数 | QTY | 16 | 16 | 16 | 16	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	102	1	engine	6LTAA8.9-G2	0	spec.cyl		6	thêm		| 缸数 | QTY | 6 | 6 | 6 | 6 | 6	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	103	2	engine	6BTA5.9-G2	0	spec.cyl		6	thêm		| 缸数 | QTY | 6 | 6 | 6 | 6 | 6	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	104	3	engine	4B3.9-G1	0	spec.cyl		4	thêm		| 缸数 | QTY | 4 | 4 | 4 | 4 | 4	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	106	4	engine	KTA38-GA	0	spec.cyl		12	thêm		| 缸数 | QTY | 12 | 12 | 12 | 12 | 12	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	114	5	engine	KTA19-G3A	0	spec.cyl		6	thêm		| 缸数 | QTY | 6 | 6 | 6 | 6 | 6	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	120	9	engine	BF6M1013EC	0	spec.cyl		6	thêm		| 缸数 | QTY | 6 | 6 | 6 | 6	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	121	10	engine	BF4M2012	0	spec.cyl		4	thêm		| 缸数 | QTY | 4 | 4 | 4 | 4	theo vị trí: giá trị về cột của chính nó
+kanpor-fuan	122	11	engine	BF6M1013FCG3	0	spec.cyl		6	thêm		| 缸数 | QTY | 6 | 6 | 6 | 6	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S12A2-PTA	0	genset	SEP730	SEP1000	đổi	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S12A2-PTA	0	spec.disp	24.51	33.92	đổi	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S6A3-PTA	0	genset	SEP475	SEP570	đổi	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S6A3-PTA	0	spec.disp	14.60	18.56	đổi	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S6B3-PTA	0	genset		SEP475	thêm		| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S6B3-PTA	0	spec.disp		14.60	thêm		| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S6R-PTA	0	genset	SEP570	SEP730	đổi	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	| Model | Unit | SEP475 | SEP570 | SEP730 | SEP1000	theo vị trí: giá trị về cột của chính nó
+mhiet	105	13	engine	S6R-PTA	0	spec.disp	18.56	24.51	đổi	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	| Displacement | Litre | 14.60 | 18.56 | 24.51 | 33.92	theo vị trí: giá trị về cột của chính nó
+mingbang-mbkl	102	1	engine	178F	0	spec.compr	19:1		mất	| Compression Ratio | 20:1 | 19:1 | 20:1		Q3b dòng khác số ô với số cột model, không đọc
+mingbang-mbkl	102	1	engine	178F	0	spec.oil	1.1		mất	| Lubrication Capacity（L） | 0.75 | 1.1 | 1.65 | 3		Q3b dòng khác số ô với số cột model, không đọc
+mingbang-mbkl	102	1	engine	186FA	0	spec.compr	20:1		mất	| Compression Ratio | 20:1 | 19:1 | 20:1		Q3b dòng khác số ô với số cột model, không đọc
+mingbang-mbkl	102	1	engine	186FA	0	spec.oil	1.65		mất	| Lubrication Capacity（L） | 0.75 | 1.1 | 1.65 | 3		Q3b dòng khác số ô với số cột model, không đọc
+mingbang-mbkl	102	1	engine	192FB	0	spec.compr	20:1		mất	| Compression Ratio | 20:1 | 19:1 | 20:1		Q3b dòng khác số ô với số cột model, không đọc
+mingbang-mbkl	102	1	engine	192FB	0	spec.oil	0.75		mất	| Lubrication Capacity（L） | 0.75 | 1.1 | 1.65 | 3		Q3b dòng khác số ô với số cột model, không đọc
+mingbang-mbkl	102	1	engine	192FC	0	spec.oil	3		mất	| Lubrication Capacity（L） | 0.75 | 1.1 | 1.65 | 3		Q3b dòng khác số ô với số cột model, không đọc
+mwm	1040	85	engine	TCG 2020	0	power.rated.kW	1000		mất			mã đứng trên cột đơn vị (mm / dm3 / kg): không là cột model, ô dưới nó là đơn vị
+mwm	1040	85	engine	TCG 2020	0	spec.bore	170/195		mất	| Bore/stroke | mm | 170/195 | 170/195 | 170/195 | 170/195 | 170/195 | 170/195		mã đứng trên cột đơn vị (mm / dm3 / kg): không là cột model, ô dưới nó là đơn vị
+mwm	1040	85	engine	TCG 2020	0	spec.weight	11,200		mất	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300		mã đứng trên cột đơn vị (mm / dm3 / kg): không là cột model, ô dưới nó là đơn vị
+mwm	1040	85	engine	V12 K	0	power.rated.kW	1200	1125	đổi			theo vị trí: giá trị về cột của chính nó
+mwm	1040	85	engine	V12 K1	0	power.rated.kW	1125	1000	đổi			theo vị trí: giá trị về cột của chính nó
+mwm	1040	85	engine	V12 K1	0	spec.weight	11,700	11,200	đổi	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300	theo vị trí: giá trị về cột của chính nó
+mwm	1040	85	engine	V16 K	0	power.rated.kW	1560	1500	đổi			theo vị trí: giá trị về cột của chính nó
+mwm	1040	87	engine	TCG 2020	0	power.rated.kW	1000		mất			mã đứng trên cột đơn vị (mm / dm3 / kg): không là cột model, ô dưới nó là đơn vị
+mwm	1040	87	engine	TCG 2020	0	spec.bore	170/195		mất	| Bore/stroke | mm | 170/195 | 170/195 | 170/195 | 170/195		Q3b dòng khác số ô với số cột model, không đọc
+mwm	1040	87	engine	TCG 2020	0	spec.weight	11,200		mất	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300		mã đứng trên cột đơn vị (mm / dm3 / kg): không là cột model, ô dưới nó là đơn vị
+mwm	1040	87	engine	V12 K1	0	power.rated.kW	1560		mất			theo vị trí: bản ghi về đúng cột (tổ máy) của nó; giá trị cũ là của cột bên cạnh
+mwm	1040	87	engine	V12 K1	0	spec.weight	11,700	11,200	đổi	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300	| Dry weight genset | kg | 11,200 | 11,200 | 11,700 | 11,700 | 13,300 | 13,300	theo vị trí: giá trị về cột của chính nó
+slong-power	106	5	engine	SL390	0	spec.voltage	110 / 120 / 220 / 230V		mất	| Rated Voltage | 110 / 120 / 220 / 230V		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+slong-power	106	5	engine	SL390	0	spec.avr	AVR		mất	| Voltage Regulator | AVR		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+xinhengxin-fujian	101	0	engine	186FAE	0	spec.compr	19.5		mất	| Compression Ratio | 19.5 | 20		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	101	0	engine	186FAE	0	spec.oil	1.65		mất	| Lube [L] | 1.65 | 2.5 | 2.5 | 2.5		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	101	0	engine	188FAE	0	spec.compr	20		mất	| Compression Ratio | 19.5 | 20		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	101	0	engine	188FAE	0	spec.oil	2.5		mất	| Lube [L] | 1.65 | 2.5 | 2.5 | 2.5		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	101	0	engine	192FE	0	spec.oil	2.5		mất	| Lube [L] | 1.65 | 2.5 | 2.5 | 2.5		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	101	0	engine	195FE	0	spec.oil	2.5		mất	| Lube [L] | 1.65 | 2.5 | 2.5 | 2.5		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	102	1	engine	170FE	0	spec.voltage	220,230,240,110/220,115/230,120/240		mất	| Rated Voltage [v] | 220,230,240,110/220,115/230,120/240 | 220,230,240,110/220,115/230,120/240,220/380,230/400,240/415		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	102	1	engine	170FE	0	spec.pf	1		mất	| Power Factor Cos Φ | 1 | 1.0(0.8)		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	102	1	engine	178FE	0	spec.voltage	220,230,240,110/220,115/230,120/240,220/380,230/400,240/415		mất	| Rated Voltage [v] | 220,230,240,110/220,115/230,120/240 | 220,230,240,110/220,115/230,120/240,220/380,230/400,240/415		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	102	1	engine	178FE	0	spec.pf	1.0(0.8)		mất	| Power Factor Cos Φ | 1 | 1.0(0.8)		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	104	3	engine	192F	0	power.rated.kW	6		mất	| Rated output(KW) | 6 | 6.5 | 7 | 7.5		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	104	3	engine	192F	0	spec.altType	Self-excited		mất	| Alternator Type | Self-excited		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+xinhengxin-fujian	104	3	engine	192F	0	spec.speed	3000		mất	| Engine Speed (rpm) | 3000 | 3600 | 3600 | 3000		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	104	3	engine	195F	0	power.rated.kW	6.5		mất	| Rated output(KW) | 6 | 6.5 | 7 | 7.5		Q3b dòng khác số ô với số cột model, không đọc
+xinhengxin-fujian	104	3	engine	195F	0	spec.speed	3600		mất	| Engine Speed (rpm) | 3000 | 3600 | 3600 | 3000		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	N485D	0	power.standby.kW	13.2		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	N485D	0	spec.speed	1800		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	QC380D	0	power.standby.kW	10		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	QC380D	0	spec.speed	1500		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	QC385D	0	power.standby.kW	12		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	QC385D	0	spec.speed	1800		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	QC480D	0	power.standby.kW	11		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	135	34	engine	QC480D	0	spec.speed	1500		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	N485D	0	power.standby.kW	13.2		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	N485D	0	spec.speed	1800		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	QC380D	0	power.standby.kW	10		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	QC380D	0	spec.speed	1500		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	QC385D	0	power.standby.kW	12		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	QC385D	0	spec.speed	1800		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	QC480D	0	power.standby.kW	11		mất	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	143	35	engine	QC480D	0	spec.speed	1500		mất	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	145	36	engine	4DW81-23D	0	spec.bore	85×100		mất	| Bore × Stroke (mm） | 85×100 | 90×100		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	145	36	engine	4DW81-23D	0	spec.disp	2.27		mất	| Displacement (L) | 2.27 | 2.54		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	145	36	engine	4DW91-29D	0	spec.bore	90×100		mất	| Bore × Stroke (mm） | 85×100 | 90×100		Q3b dòng khác số ô với số cột model, không đọc
+yongcai-elecmama	145	36	engine	4DW91-29D	0	spec.disp	2.54		mất	| Displacement (L) | 2.27 | 2.54		Q3b dòng khác số ô với số cột model, không đọc
+yunnei-power	104	3	engine	YN25PLUS	0	spec.bore	90×98.2		mất	| 缸径×行程（mm） | 90×98.2		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+yunnei-power	104	3	engine	YN25PLUS	0	spec.disp	2.499		mất	| 排量（L） | 2.499		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+yunnei-power	106	5	engine	D30TCIF	0	spec.bore	95×105		mất	| 缸径×行程（mm） | 95×105		Q3a ô gộp: một giá trị cho cả dòng, không đọc
+yunnei-power	106	5	engine	D30TCIF	0	spec.disp	2.977		mất	| 排量（L） | 2.977		Q3a ô gộp: một giá trị cho cả dòng, không đọc

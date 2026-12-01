@@ -1,0 +1,341 @@
+ncc	n	bang	loai	so_o_gia_tri	so_gia_tri_main_mat	dong_nguon
+acepow-fuan	108	11	Q3a ô gộp một giá trị	1	0	| Number of cylinders | 4 | | |
+acepow-fuan	108	11	Q3a ô gộp một giá trị	1	0	| Bore×Stroke | 93×102 | | |
+acepow-fuan	108	11	Q3b khác số ô	2	0	| Oil consumption rate g/kW.h | ≤190 | ≤185
+acepow-fuan	108	11	Q3b khác số ô	2	0	| Overall dimension (mm) | 856×601×810 | 860×610×810
+acepow-fuan	108	11	Q3b khác số ô	2	0	| Net mass (kg) | 230 | 240
+acepow-fuan	111	17	Q3a ô gộp một giá trị	1	0	| Number of cylinders | 4 | |
+acepow-fuan	111	17	Q3a ô gộp một giá trị	1	0	| Bore×Stroke | 93×102 | |
+acepow-fuan	111	17	Q3b khác số ô	2	0	| Oil consumption rate g/kW.h | ≤190 | ≤185
+acepow-fuan	111	17	Q3b khác số ô	2	0	| Overall dimension (mm) | 856×601×810 | 860×610×810
+acepow-fuan	111	17	Q3b khác số ô	2	0	| Net mass (kg) | 230 | 240
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Rated voltage(V) | 110/220 230/400 |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Phase | single/three |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Rated frequency(Hz) | 50/60 |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Factor | 1/0.8 |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Insulation grade | F |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Type | 4-stroke, two cylinder, air cooled, direct injection |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Rated speed(RPM) | 3000/3600 |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Compression ratio | 21.5:1 |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Ignition system | Compression Combustion |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Starting system | Electric starting |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| Fuel tank volume(L) | 34 |
+bison-zhejiang	106	5	Q3a ô gộp một giá trị	1	0	| 20GP | 40 |
+bison-zhejiang	108	7	Q3b khác số ô	3	0	| Max. output(KW) | 5 | 5.5 | 6
+bison-zhejiang	108	7	Q3b khác số ô	3	0	| Rated output(KW) | 4.5 | 5 | 5.5
+bison-zhejiang	108	7	Q3b khác số ô	3	0	| Frequency (HZ) | 50 | 60 | 60
+bison-zhejiang	108	7	Q3b khác số ô	3	0	| Engine speed(R.P.M) | 3000 | 3600 | 3600
+bison-zhejiang	113	15	Q3b khác số ô	5	3	| Max.output(KW) | 5 | 5.5 | 5.5 | 6 | 8.5
+bison-zhejiang	113	15	Q3b khác số ô	5	0	| Rated output(KW) | 4.5 | 5 | 5 | 5.5 | 8
+bison-zhejiang	113	15	Q3b khác số ô	5	0	| Frequency (HZ) | 50 | 60 | 50 | 60 | 50
+bison-zhejiang	113	15	Q3b khác số ô	5	3	| Engine speed(R.P.M) | 3000 | 3600 | 3000 | 3600 | 3000
+bison-zhejiang	1002	25	Q3b khác số ô	4	0	| Output(kw) | 2.5 | 4.0 | 6.3 | 6.3
+bison-zhejiang	1002	25	Q3b khác số ô	3	0	| NV | 4.0 | 6.3 | 6.3
+bison-zhejiang	1002	25	Q3b khác số ô	5	0	| NW | Displacement(cc) | 211 | 296 | 406 | 406
+bison-zhejiang	1002	25	Q3b khác số ô	3	0	| �w | 296 | 406 | 406
+bison-zhejiang	1002	25	Q3b khác số ô	6	0	| 20:1 | 20:1 | 19: 1 | 19: 1 | 20:1 | 19: 1 | 19:1
+bison-zhejiang	1002	25	Q3b khác số ô	4	0	| Rated speed(RPM) | 3000/3600 | 3000/3600 | 3000/3600 | 3000/3600
+bison-zhejiang	1002	25	Q3b khác số ô	3	0	| ws | 3000/3600 | 3000/3600 | 3000/3600
+bison-zhejiang	1002	28	Q3b khác số ô	2	0	| 。FOUR-STROKE | ．LOWOPERATING | 。DUAL AC 120/230V
+bison-zhejiang	1002	28	Q3b khác số ô	2	0	| ENGINE | NOISE | 12V DC RECEPTACLE
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Starting system | Key start
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Key start | Key start
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Alternator | Copper
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Phase | Three Phase
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| 。 ．－ FOUR-STROKE | WFITE� PUMP
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| 。 AIR COOLED ENGINE | KEY START OPTIONAL
+bison-zhejiang	1002	28	Q3b khác số ô	7	0	| In/outlet size(mm) | 50(2") | 80(3") | 100(4") | 100(4") | 40(1.5") | 50(2") | 80(3")
+bison-zhejiang	1002	28	Q3b khác số ô	7	0	| Model | BS170F(E) | BS178F(E) | BS186F(E) | 8S186F(E) | BS178F(E) | B8186F(E) | BS186F(E)
+bison-zhejiang	1002	28	Q3b khác số ô	4	1	| Output(kw) | 2.5 | 4.0 | 6.3 | 6.3
+bison-zhejiang	1002	28	Q3b khác số ô	7	0	| BoreXstroke(mm) | 70*55 | 78*62 | 86*70 | 86*70 | 78*62 | 86*70 | 86*70
+bison-zhejiang	1002	28	Q3b khác số ô	4	2	| Rated speed(RPM) | 3000/3600 | 3000/3600 | 3000/3600 | 3000/3600
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Starting system | Recoil start I Key start
+bison-zhejiang	1002	28	Q3b khác số ô	7	0	| Fuel tank | 2.5 | 3.5 | 5.5 | 5.5 | 3.5 | 5.5 | 5.5
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| •• FOUR·STROKE | 。lrnn pump body
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| OHV ENGINE | NOISE
+bison-zhejiang	1002	28	Q3b khác số ô	4	0	| Inlet/outlet size(mm) | 40(1.5") | 50(2") | 50(2") | 80(3")
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Model | BS178F(E)
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Starting system | Recoil/Electric Starting
+bison-zhejiang	1002	28	Q3b khác số ô	4	0	| Fuel tank volume(L) | 3.5 | 5.5 | 5.5 | 5.5
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Powerful and durable air-cooled | 4-stroke engine;
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Compact & light-weight, smooth | running with minimal
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Easy start, fuel-efficient provide | smooth, clean power;
+bison-zhejiang	1002	28	Q3a ô gộp một giá trị	1	0	| Electric start, color & other OEM | service optional.
+bison-zhejiang	1002	28	Q3b khác số ô	5	0	| DIESEL ENGINE | I | B5170F(E) | B5178F(E) | B5186F(E) | B5186FA
+bison-zhejiang	1002	28	Q3b khác số ô	4	0	| Output(kw) | 2.8 | 4.0 | 6.3 | 8.2
+bison-zhejiang	1002	28	Q3b khác số ô	4	1	| Bore x stroke(mm) | 70*55 | 78*62 | 86*70 | 86*72
+bison-zhejiang	1002	28	Q3b khác số ô	4	0	| Rated speed(RPM) | 3000 I 3600 | 3000/3600 | 3000/3600 | 3000/3600
+bison-zhejiang	1002	28	Q3b khác số ô	4	0	| Fuel tank capacity(L) | 2.5 | 3.5 | 5.5 | 5.5
+cameo-power	122	13	Q3b khác số ô	9	0	| Generator | Frequency | 50 | 60 | 50 | 60 | 50 | 60 | 50 | 60
+cameo-power	122	13	Q3b khác số ô	8	0	| Rated power(kW) | 6.5 | 7.2 | 7.6 | 8.2 | 8.1 | 8.5 | 11.2 | 12.7
+cameo-power	122	13	Q3b khác số ô	8	0	| Fuel consumption (L/h) | ≤2.0 | ≤2.3 | ≤2.1 | ≤2.4 | ≤2.2 | ≤2.5 | ≤2.8 | ≤3.1
+cameo-power	122	13	Q3b khác số ô	8	0	| Runtime(H) | 9 | 7.8 | 8.5 | 7.5 | 8 | 7.2 | 6.5 | 5.8
+cameo-power	124	14	Q3b khác số ô	11	0	| Generator | Frequency | 50 | 60 | 50 | 60 | 50 | 60 | 50 | 60 | 50 | 60
+cameo-power	124	14	Q3b khác số ô	10	0	| Rated power(kW) | 11.2 | 12.5 | 13 | 14 | 14 | 15 | 16 | 17 | 20 | 20
+cameo-power	124	14	Q3b khác số ô	10	5	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8
+cameo-power	124	14	Q3b khác số ô	10	5	| Runtime(H) | 9.3 | 8.4 | 7.9 | 6.5 | 6.8 | 5.6 | 6.5 | 5.5 | 5.1 | 4.5
+changchai	2001	0	Q3b khác số ô	8	0	| 机组参数 | 额定功率KVA | 10 | 12 | 15 | 18.75 | 20 | 25 | 31.25
+changchai	2001	0	Q3b khác số ô	7	0	| 额定功率kW | 10 | 12 | 15 | 15 | 20 | 20 | 25
+changchai	2001	0	Q3b khác số ô	7	0	| 最大功率KVA | 11 | 15 | 16.5 | 20.6 | 22 | 27.5 | 34.4
+changchai	2001	0	Q3b khác số ô	7	0	| 最大功率kW | 11 | 13.2 | 16.5 | 16.5 | 22 | 22 | 27.5
+changchai	2001	0	Q3b khác số ô	7	10	| 额定电压V | 230 | 230 | 230 | 400 | 230 | 400 | 400
+changchai	2001	0	Q3b khác số ô	7	10	| 额定电流A | 43.5 | 52.2 | 65.2 | 27.1 | 87 | 36.1 | 45.1
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 额定频率Hz | 50
+changchai	2001	0	Q3b khác số ô	7	10	| 功率因数cos | 1 | 1 | 1 | 0.8 | 1 | 0.8 | 0.8
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 噪音dB(A) | ≤63
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 燃油系统 | 电控高压共轨
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 气缸数/缸径X行程mm | 3-78X85
+changchai	2001	0	Q3b khác số ô	4	5	| 压缩比 | 19:1 | 17.5:1 | 19:1 | 17.5:1
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 调速方式 | 电控
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 发动机排量L | 1.218
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 排放标准 | 非道路国Ⅲ/国IV
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 润滑油容量L | 3.2
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 启动系统 | 12V电启动
+changchai	2001	0	Q3b khác số ô	8	5	| 发电机 | 发电机型号 | 164C | 164D | 182H | 162G | 182K | 162G | 182J
+changchai	2001	0	Q3b khác số ô	7	0	| 发电机容量KVA/kW | 12/10 | 15/12 | 20/16 | 25/20 | 25/20 | 25/20 | 35/28
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 绝缘等级 | H
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 防护等级 | IP34
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 励磁方式 | 无刷自励
+changchai	2001	0	Q3a ô gộp một giá trị	1	0	| 底座油箱容量L | 100
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 额定电压(V) | 400/230
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 额定频率(Hz) | 50
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 功率因数(cOsφ) | 0.8
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 控制系统 | 电子控制
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 无线控制 | 可选
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| ATS | 可选
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 接线方式 | 三相四线
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	Q3b khác số ô	7	0	| 发动机 | 额定功率/转速(Kw)/(rpm) | 32/1500 | 42/1500 | 50/1500 | 62/1500 | 75/1500 | 91/1500
+changchai	2003	2	Q3b khác số ô	3	5	| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	Q3b khác số ô	2	0	| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 压缩比 | 18.5
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 调速方式 | 电子
+changchai	2003	2	Q3b khác số ô	2	3	| 排量(L) | 3.26 | 4.4
+changchai	2003	2	Q3b khác số ô	3	5	| 润滑油容量(L) | 9 | 10 | 12
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 启动系统 | DC12V电启动
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 绝缘等级 | H
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 防护等级 | IP23
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 励磁方式 | 无刷自励
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 电压调整范围 | ≥5%
+changchai	2003	2	Q3a ô gộp một giá trị	1	0	| 类型 | 开架/静音，可选移动拖车型
+changchai	2003	2	Q3a ô gộp một giá trị	1	1	| 油箱容量(L) | 满载使用≥10h
+genlitec	166	65	Q3b khác số ô	7	0	| GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60
+genlitec	166	65	Q3b khác số ô	6	3	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5
+genlitec	166	65	Q3b khác số ô	6	0	| Rated Output (KW) | 10 | 11 | 11 | 12 | 15 | 16
+genlitec	166	65	Q3b khác số ô	6	3	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600
+genlitec	166	65	Q3b khác số ô	6	0	| Power (KW) | 13.8 | 14.8 | 14.8 | 16 | 18 | 19
+genlitec	168	66	Q3b khác số ô	7	0	| GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60
+genlitec	168	66	Q3b khác số ô	6	3	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5
+genlitec	168	66	Q3b khác số ô	6	0	| Rated Output (KW) | 10 | 11 | 11 | 12 | 15 | 16
+genlitec	168	66	Q3b khác số ô	6	3	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600
+genlitec	168	66	Q3b khác số ô	6	0	| Power (KW) | 13.8 | 14.8 | 14.8 | 16 | 18 | 19
+gtl-power	105	7	Q3a ô gộp một giá trị	1	1	| Prime Power (kw) | 15
+gtl-power	105	7	Q3a ô gộp một giá trị	1	1	| Rated Voltage (V) | 460
+gtl-power	105	7	Q3a ô gộp một giá trị	1	0	| Rated Frequency (Hz) | 60
+gtl-power	105	7	Q3a ô gộp một giá trị	1	0	| W (mm) | 1550
+gtl-power	105	7	Q3a ô gộp một giá trị	1	0	| H (mm) | 800
+gtl-power	105	7	Q3a ô gộp một giá trị	1	1	| Weight (kg) | 705
+gtl-power	105	7	Q3a ô gộp một giá trị	1	0	| Type | Direct-injection,4-stroke,4-cylinder, water-cooled, diesel engine
+huayuan-weifang	107	7	Q3a ô gộp một giá trị	1	0	| 接线方式 Phase and connection | 三相四线 3 phase 4 wire |
+huayuan-weifang	107	7	Q3a ô gộp một giá trị	1	0	| 发电机励磁方式 Excitation | 无刷AVR Brushless , AVR |
+huayuan-weifang	108	8	Q3a ô gộp một giá trị	1	0	| 接线方式 Phase and connection | 三相四线 3 phase 4 wire
+huayuan-weifang	108	8	Q3a ô gộp một giá trị	1	0	| 发电机励磁方式 Excitation | 无刷AVR Brushless , AVR
+koten-power	174	91	Q3b khác số ô	4	0	| Prime Power | 80kW | 100kVA | 94kW | 118kVA
+koten-power	174	91	Q3b khác số ô	4	0	| Standby Power | 88kW | 110kVA | 103kW | 129kVA
+koten-power	175	92	Q3b khác số ô	4	0	| Prime Power | 32kW | 40kVA | 40kW | 50kVA
+koten-power	175	92	Q3b khác số ô	4	0	| Standby Power | 35kW | 44kVA | 44kW | 55kVA
+koten-power	176	93	Q3b khác số ô	4	0	| Prime Power | 40kW | 50kVA | 50kW | 63kVA
+koten-power	176	93	Q3b khác số ô	4	0	| Standby Power | 44kW | 55kVA | 55kW | 69kVA
+koten-power	177	94	Q3b khác số ô	4	0	| Prime Power | 24kW | 30kVA | 26kW | 33kVA
+koten-power	177	94	Q3b khác số ô	4	0	| Standby Power | 26kW | 33kVA | 29kW | 36kVA
+koten-power	178	95	Q3b khác số ô	4	0	| Prime Power | 20kW | 25kVA | 24kW | 30kVA
+koten-power	178	95	Q3b khác số ô	4	0	| Standby Power | 22kW | 28kVA | 26kW | 33kVA
+koten-power	179	96	Q3b khác số ô	4	0	| Prime Power | 16kW | 20kVA | 18kW | 23kVA
+koten-power	179	96	Q3b khác số ô	4	0	| Standby Power | 18kW | 22kVA | 20kW | 25kVA
+koten-power	186	97	Q3b khác số ô	4	0	| Prime Power | 68kW | 85kVA | 80kW | 100kVA
+koten-power	186	97	Q3b khác số ô	4	0	| Standby Power | 75kW | 94kVA | 88kW | 110kVA
+koten-power	188	98	Q3b khác số ô	4	0	| Prime Power | 58kW | 73kVA | 64kW | 80kVA
+koten-power	188	98	Q3b khác số ô	4	0	| Standby Power | 64kW | 80kVA | 70kW | 88kVA
+koten-power	190	99	Q3b khác số ô	4	0	| Prime Power | 48kW | 60kVA | 56kW | 70kVA
+koten-power	190	99	Q3b khác số ô	4	0	| Standby Power | 53kW | 66kVA | 62kW | 77kVA
+koten-power	192	100	Q3b khác số ô	4	0	| Prime Power | 48kW | 60kVA | 56kW | 70kVA
+koten-power	192	100	Q3b khác số ô	4	0	| Standby Power | 53kW | 66kVA | 62kW | 77kVA
+koten-power	193	101	Q3b khác số ô	4	0	| Prime Power | 20kW | 25kVA | 24kW | 30kVA
+koten-power	193	101	Q3b khác số ô	4	0	| Standby Power | 22kW | 28kVA | 26.4kW | 33kVA
+koten-power	194	102	Q3b khác số ô	4	0	| Prime Power | 25kW | 31kVA | 32kW | 40kVA
+koten-power	194	102	Q3b khác số ô	4	0	| Standby Power | 28kW | 34kVA | 35kW | 44kVA
+koten-power	195	103	Q3b khác số ô	4	0	| Prime Power | 16kW | 20kVA | 20kW | 25kVA
+koten-power	195	103	Q3b khác số ô	4	0	| Standby Power | 18kW | 22kVA | 22kW | 27.5kVA
+koten-power	196	104	Q3b khác số ô	4	0	| Prime Power | 12kW | 15kVA | 13kW | 16kVA
+koten-power	196	104	Q3b khác số ô	4	0	| Standby Power | 13kW | 16kVA | 14kW | 18kVA
+koten-power	197	105	Q3b khác số ô	4	0	| Prime Power | 8kW | 10kVA | 10kW | 13kVA
+koten-power	197	105	Q3b khác số ô	4	0	| Standby Power | 9kW | 11kVA | 11kW | 14kVA
+koten-power	204	106	Q3b khác số ô	4	0	| Prime Power | 40kW | 50kVA | 44kW | 55kVA
+koten-power	204	106	Q3b khác số ô	4	0	| Standby Power | 44kW | 55kVA | 48kW | 61kVA
+koten-power	206	107	Q3b khác số ô	4	0	| Prime Power | 38kW | 48kVA | 42kW | 53kVA
+koten-power	206	107	Q3b khác số ô	4	0	| Standby Power | 42kW | 52kVA | 46kW | 58kVA
+koten-power	208	108	Q3b khác số ô	4	0	| Prime Power | 32kW | 40kVA | 38kW | 48kVA
+koten-power	208	108	Q3b khác số ô	4	0	| Standby Power | 35.2kW | 44kVA | 42kW | 52kVA
+koten-power	210	109	Q3b khác số ô	4	0	| Prime Power | 100kW | 125kVA | 116kW | 145kVA
+koten-power	210	109	Q3b khác số ô	4	0	| Standby Power | 110kW | 138kVA | 128kW | 160kVA
+koten-power	211	110	Q3b khác số ô	4	0	| Prime Power | 24kW | 30kVA | 32kW | 40kVA
+koten-power	211	110	Q3b khác số ô	4	0	| Standby Power | 26kW | 33kVA | 35kW | 44kVA
+koten-power	212	111	Q3b khác số ô	4	0	| Prime Power | 32kW | 40kVA | 36kW | 45kVA
+koten-power	212	111	Q3b khác số ô	4	0	| Standby Power | 35kW | 44kVA | 40kW | 50kVA
+koten-power	213	112	Q3b khác số ô	4	0	| Prime Power | 20kW | 25kVA | 24kW | 30kVA
+koten-power	213	112	Q3b khác số ô	4	0	| Standby Power | 22kW | 28kVA | 26.4kW | 33kVA
+koten-power	214	113	Q3b khác số ô	4	0	| Prime Power | 16kW | 20kVA | 22kW | 28kVA
+koten-power	214	113	Q3b khác số ô	4	0	| Standby Power | 18kW | 22kVA | 24kW | 30kVA
+koten-power	215	114	Q3b khác số ô	4	0	| Prime Power | 12kW | 15kVA | 16kW | 20kVA
+koten-power	215	114	Q3b khác số ô	4	0	| Standby Power | 13kW | 17kVA | 18kW | 22kVA
+koten-power	222	115	Q3b khác số ô	4	0	| Prime Power | 80kW | 100kVA | 85kW | 106kVA
+koten-power	222	115	Q3b khác số ô	4	0	| Standby Power | 88kW | 110kVA | 94kW | 117kVA
+koten-power	224	116	Q3b khác số ô	4	0	| Prime Power | 48kW | 60kVA | 48kW | 60kVA
+koten-power	224	116	Q3b khác số ô	4	0	| Standby Power | 53kW | 66kVA | 53kW | 66kVA
+koten-power	226	117	Q3b khác số ô	4	0	| Prime Power | 40kW | 50kVA | 44kW | 55kVA
+koten-power	226	117	Q3b khác số ô	4	0	| Standby Power | 44kW | 55kVA | 48kW | 60kVA
+koten-power	228	118	Q3b khác số ô	4	0	| Prime Power | 32kW | 40kVA | 36kW | 45kVA
+koten-power	228	118	Q3b khác số ô	4	0	| Standby Power | 35kW | 44kVA | 40kW | 50kVA
+koten-power	229	119	Q3b khác số ô	4	0	| Prime Power | 24kW | 30kVA | 28kW | 35kVA
+koten-power	229	119	Q3b khác số ô	4	0	| Standby Power | 26kW | 33kVA | 31kW | 39kVA
+koten-power	230	120	Q3b khác số ô	4	0	| Prime Power | 20kW | 25kVA | 24kW | 30kVA
+koten-power	230	120	Q3b khác số ô	4	0	| Standby Power | 22kW | 28kVA | 26kW | 33kVA
+koten-power	231	121	Q3b khác số ô	4	0	| Prime Power | 16kW | 20kVA | 20kW | 25kVA
+koten-power	231	121	Q3b khác số ô	4	0	| Standby Power | 18kW | 22kVA | 22kW | 28kVA
+koten-power	236	122	Q3b khác số ô	4	0	| Prime Power | 22kW | 28kVA | 24kW | 30kVA
+koten-power	236	122	Q3b khác số ô	4	0	| Standby Power | 24kW | 30kVA | 26kW | 33kVA
+koten-power	237	123	Q3b khác số ô	4	0	| Prime Power | 24kW | 30kVA | 28kW | 35kVA
+koten-power	237	123	Q3b khác số ô	4	0	| Standby Power | 26kW | 33kVA | 31kW | 39kVA
+koten-power	239	125	Q3b khác số ô	4	0	| Prime Power | 12kW | 15kVA | 14kW | 18kVA
+koten-power	239	125	Q3b khác số ô	4	0	| Standby Power | 13kW | 17kVA | 16kW | 20kVA
+man-engines	1005	13	Q3b khác số ô	5	0	| Rated speed | rpm (Hz) | 1,500 (50) | 1,800 (60) | 1,500 (50) | 1,800 (60)
+man-engines	1005	13	Q3b khác số ô	5	0	| Displacement | l | 24.24 | 24.24 | 24.24 | 24.24
+man-engines	1005	13	Q3b khác số ô	5	0	| Nominal rating 1) | kW (hp) | 600 (816) | 700 (952) | 700 (952) | 800 (1088)
+man-engines	1005	14	Q3b khác số ô	8	0	| Nominal rating 1) | kW (hp) | 800 (1,088) | 840 (1,142) | 840 | (1,142) | 960 (1,305) | 960 (1,305) | 960 (1,305)
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| temperature protection and has a built- | 3 PH
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Fixed Speed Alternative | Optional F [fixed speed DC without inverter]
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Efficiency | 80% to 94% (depending on model)
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Voltage Regulation | +/-2%
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Ph / Voltage | 1p
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Insulation | Class H
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Protection | IP23
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| ˭ Auto-start with mains failure detection | Inverter 15-20kW
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Power Supply | Directly from A.C.
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Speed Control Module | 9
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| can be fixed to optimise engine | removing traditional excitation
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| power, fuel consumption and | windings
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Model | PM3G-Fisso / PM5G-Fisso / PM7G-Fisso
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| rpm | Fixed speed (determinable)
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Output Voltage | DC (various voltages and current levels are
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Efficiency | Approx. 80% to 94% depending on model
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| PMG-DC Variable Speed | 10
+mecc-alte	1001	5	Q3b khác số ô	2	0	| Variable speed benefits: | Model | PM3G-Variabile / PM5G-Variabile /
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| ˭ PMG output voltage is stable across load range | rpm
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| GEN OUTPUT (DC VOLT) | F
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| SPEED LOAD CONTROL | H
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| MODEL: MEC 12-75 VDC | J
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| DC SPEED CONTROLLER POWERED BY GAC | MADE IN AGAWAM, MA USA
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| RPM | Voltage
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| POWER PRODUCTS | ALTERNATORI
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Mecc Alte Alternator Haimen | LTD
+mecc-alte	1001	5	Q3a ô gộp một giá trị	1	0	| Mecc Alte Alternators PTY LTD | aftersales@meccalte.in
+mingbang-mbkl	102	1	Q3b khác số ô	3	3	| Compression Ratio | 20:1 | 19:1 | 20:1
+mingbang-mbkl	102	1	Q3b khác số ô	4	4	| Lubrication Capacity（L） | 0.75 | 1.1 | 1.65 | 3
+mingbang-mbkl	102	1	Q3b khác số ô	3	0	| Genset | Fuel Tank capacity(L) | 15 | 36
+mingbang-mbkl	102	1	Q3b khác số ô	6	0	| Noise（7m） | 77dB(A) | 77dB(A) | 80dB(A) | 80dB(A) | 80dB(A) | 85dB(A) |
+mwm	1020	58	Q3b khác số ô	9	0	| 排量 | dm3 | 53.0 | 53.0 | 71.0 | 71.0 | 89.0 | 89.0 | 89.0 | 89.0
+mwm	1020	58	Q3b khác số ô	2	0	| 发动机转速 | 分钟-1 | 1,500
+mwm	1020	58	Q3b khác số ô	2	0	| 宽度 6) | mm | 1,815
+mwm	1020	58	Q3a ô gộp một giá trị	1	0	| 热输出 8) | ±8 %
+mwm	1020	60	Q3b khác số ô	9	0	| 排量 | dm3 | 53.0 | 53.0 | 71.0 | 71.0 | 89.0 | 89.0 | 89.0 | 89.0
+mwm	1020	60	Q3b khác số ô	2	0	| 发动机转速 | 分钟-1 | 1,500
+mwm	1020	60	Q3b khác số ô	2	0	| 宽度 6) | mm | 1,815
+mwm	1020	60	Q3a ô gộp một giá trị	1	0	| 热输出 8) | ±8 %
+mwm	1040	87	Q3b khác số ô	5	0	| Engine type | TCG 2020 | V12 K | V12 | V16 K | V16
+mwm	1040	87	Q3b khác số ô	5	1	| Bore/stroke | mm | 170/195 | 170/195 | 170/195 | 170/195
+mwm	1040	87	Q3b khác số ô	5	0	| Displacement | dm3 | 53.1 | 53.1 | 70.8 | 70.8
+mwm	1040	87	Q3b khác số ô	5	0	| Speed | min-1 | 1,500 | 1,500 | 1,500 | 1,500
+mwm	1040	87	Q3b khác số ô	5	0	| Mean piston speed | m/s | 9.8 | 9.8 | 9.8 | 9.8
+mwm	1040	87	Q3b khác số ô	5	0	| Dry weight genset | kg | 13,000 | 13,000 | 14,900 | 14,900
+mwm	1040	87	Q3b khác số ô	6	0	| Engine type | TCG | 2020 | V12 K | V12 | V16 K | V16
+mwm	1040	87	Q3a ô gộp một giá trị	1	0	| Thermal output4) | ±8 %
+mwm	1040	87	Q3b khác số ô	5	0	| Engine type | TCG | 2020 | V12 | V12 | V16
+mwm	1040	87	Q3b khác số ô	4	0	| Engine type | TCG | 2020 | V12 | V16
+mwm	1040	87	Q3b khác số ô	5	0	| Electrical power3) | kW | 1,000 | 1,200 | 1,560 | Electrical power3)
+mwm	1040	87	Q3b khác số ô	5	0	| Electrical efficiency3) | % | 42.6 | 43.0 | 42.7 | Electrical efficiency3)
+mwm	1040	87	Q3b khác số ô	5	0	| Thermal efficiency3) | % | 44.1 | 42.7 | 42.9 | Thermal efficiency3)
+mwm	1040	87	Q3b khác số ô	5	0	| Total efficiency3) | % | 86.7 | 85.7 | 85.6 | Total efficiency3)
+mwm	1040	87	Q3b khác số ô	2	0	| Transport dimensions for gensets, components set up | 4) | Exhaust gas cooled to 120 °C for natural gas and
+mwm	1040	87	Q3b khác số ô	4	0	| for robustness and low CAPEX at requested power. | The values given on these datasheets are for information | 3) | According to ISO 3046-1 at U = 0.48kV, cosphi = 1.0 for | 6)
+mwm	1040	87	Q3a ô gộp một giá trị	1	0	| R = High Response. Optimized for high total efficiency. | purposes only and not binding. The information given in the
+mwm	1043	90	Q3b khác số ô	5	0	| Motortype | TCG 2020 | V12 K | V12 | V16 K | V16
+mwm	1043	90	Q3b khác số ô	5	0	| Boring/Slag | mm | 170/195 | 170/195 | 170/195 | 170/195
+mwm	1043	90	Q3b khác số ô	5	0	| Slagvolume | dm3 | 53,1 | 53,1 | 70,8 | 70,8
+mwm	1043	90	Q3b khác số ô	5	0	| Toerental | min-1 | 1.500 | 1.500 | 1.500 | 1.500
+mwm	1043	90	Q3b khác số ô	5	0	| Gemiddelde zuigersnelheid | m/s | 9,8 | 9,8 | 9,8 | 9,8
+mwm	1043	90	Q3b khác số ô	8	0	| Lengte 1) | mm | 4.660 | 4.660 | 4.790 | 4.790 | 5.430 | 5.430 | Lengte 1)
+mwm	1043	90	Q3b khác số ô	4	0	| mm | 5.970 | 5.970 | 6.640 | 6.640
+mwm	1043	90	Q3b khác số ô	8	0	| Breedte 1) | mm | 1.810 | 1.810 | 1.810 | 1.810 | 1.810 | 1.810 | Breedte 1)
+mwm	1043	90	Q3b khác số ô	4	0	| mm | 1.790 | 1.790 | 1.790 | 1.790
+mwm	1043	90	Q3b khác số ô	8	0	| Hoogte 1) | mm | 2.210 | 2.210 | 2.210 | 2.210 | 2.210 | 2.210 | Hoogte 1)
+mwm	1043	90	Q3b khác số ô	4	0	| mm | 2.210 | 2.210 | 2.210 | 2.210
+mwm	1043	90	Q3b khác số ô	5	0	| Drooggewicht generatorset | kg | 13.000 | 13.000 | 14.900 | 14.900
+mwm	1043	90	Q3b khác số ô	6	0	| Motortype | TCG | 2020 | V12 K | V12 | V16 K | V16
+mwm	1043	90	Q3b khác số ô	6	0	| Configuratie | RW5) | KW6) | K7) | R8) | K7) | R8)
+mwm	1043	90	Q3b khác số ô	4	0	| Configuratie | K5) | R6) | K5) | R6)
+mwm	1043	90	Q3b khác số ô	8	0	| Elektrisch vermogen3) | kW | 1.000 | 1.000 | 1.125 | 1.200 | 1.500 | 1.560 | Elektrisch vermogen3)
+mwm	1043	90	Q3b khác số ô	4	0	| kW | 1.125 | 1.200 | 1.500 | 1.560
+mwm	1043	90	Q3b khác số ô	5	0	| Gemiddelde effectieve druk | bar | 17,4 | 18,7 | 17,6 | 18,3
+mwm	1043	90	Q3b khác số ô	8	0	| kW | 1.056 | 1.191 | 1.267 | 1.189 | 1.688 | 1.576 | Thermisch vermogen4) | ±8 %
+mwm	1043	90	Q3b khác số ô	4	0	| kW | 1.274 | 1.196 | 1.703 | 1.589
+mwm	1043	90	Q3b khác số ô	8	0	| Elektrisch rendement3) | % | 43,0 | 40,0 | 40,7 | 43,7 | 40,8 | 43,3 | Elektrisch rendement3)
+mwm	1043	90	Q3b khác số ô	4	0	| % | 40,4 | 43,4 | 40,4 | 43,0
+mwm	1043	90	Q3b khác số ô	8	0	| Thermisch rendement3) | % | 45,4 | 47,6 | 45,8 | 43,3 | 45,9 | 43,8 | Thermisch rendement3)
+mwm	1043	90	Q3b khác số ô	4	0	| % | 45,8 | 43,2 | 45,9 | 43,8
+mwm	1043	90	Q3b khác số ô	8	0	| Totaal rendement3) | % | 88,4 | 87,6 | 86,6 | 87,0 | 86,7 | 87,1 | Totaal rendement3)
+mwm	1043	90	Q3b khác số ô	4	0	| % | 86,2 | 86,6 | 86,3 | 86,8
+rise-power	114	18	Q3b khác số ô	3	0	| Rated output/ Rated speed(kw/r/min) | 21/1500 | 25/1800 | 21/1800
+rise-power	114	19	Q3b khác số ô	3	0	| Rated output/ Rated speed(kw/r/min) | 28/1500 | 33/1800 | 28/1800
+shangyan-jiangsu	111	9	Q3b khác số ô	19	0	| Voltage | 380 | 400 | 415 | 600 | 380 | 400 | 415 | 380 | 400 | 415 | 416 | 440 | 480 | 416 | 440 | 480 | 416 | 440 | 480
+shangyan-jiangsu	111	9	Q3b khác số ô	20	0	| GR355C | Rated capacity (KVA) | 455.0 | 500.0 | 455.0 | 375.0 | 477.5 | 512.5 | 477.5 | 500.0 | 520.0 | 500.0 | 525.0 | 550.0 | 594.0 | 550.0 | 581.0 | 625.0 | 569.0 | 600.0 | 644.0
+shangyan-jiangsu	111	9	Q3b khác số ô	19	0	| Rated power (KW) | 364.0 | 400.0 | 364.0 | 300.0 | 382.0 | 410.0 | 382.0 | 400.0 | 416.0 | 400.0 | 420.0 | 440.0 | 475.2 | 440.0 | 464.8 | 500.0 | 455.2 | 480.0 | 515.2
+shangyan-jiangsu	111	9	Q3b khác số ô	10	0	| Efficiency (%) | 94.0 | 93.8 | 94.4 | 94.5 | 93.8 | 93.7 | 94.2 | 93.6 | 93.6 | | 94.1
+slong-power	102	1	Q3b khác số ô	6	0	| Frequency (hz) | 50 | 60 | 50 | 60 | 50 | 60
+slong-power	102	1	Q3b khác số ô	6	0	| Voltage (v) | 220 / 380 | 127 / 220 | 220 / 380 | 127 / 220 | 220 / 380 | 127 / 220
+slong-power	102	1	Q3b khác số ô	6	0	| Rated Output LPG (kw) | 15.0 | 16.0 | 17.0 | 18.0 | 17.0 | 18.7
+slong-power	102	1	Q3b khác số ô	6	0	| Rated Output NG (kw) | 15.0 | 16.0 | 15.1 | 16.6 | 15.1 | 16.6
+slong-power	102	1	Q3b khác số ô	6	0	| Rated current LPG (A) | 28.5 | 52.5 | 32.3 | 59.0 | 32.3 | 61.3
+slong-power	102	1	Q3b khác số ô	6	0	| Rated current NG (A) | 28.5 | 52.5 | 28.7 | 54.4 | 28.7 | 54.4
+slong-power	106	5	Q3a ô gộp một giá trị	1	0	| Type | Brush,Single Phase
+slong-power	106	5	Q3a ô gộp một giá trị	1	1	| Rated Voltage | 110 / 120 / 220 / 230V
+slong-power	106	5	Q3a ô gộp một giá trị	1	1	| Voltage Regulator | AVR
+slong-power	125	9	Q3b khác số ô	6	0	| Frequency | 50hz | 60hz | 50hz | 60hz | 50hz | 60hz
+slong-power	125	9	Q3b khác số ô	6	0	| Voltage | 220v | 110/220v | 220v | 110/220v | 220v | 110/220v
+slong-power	125	9	Q3b khác số ô	4	0	| Rated output | 12 kw | 15kw | 17 kw | 18 kw
+slong-power	125	9	Q3b khác số ô	4	0	| Max output | 13kw | 17kw | 19 kw | 20kw
+xinhengxin-fujian	101	0	Q3b khác số ô	2	2	| Compression Ratio | 19.5 | 20
+xinhengxin-fujian	101	0	Q3b khác số ô	4	4	| Lube [L] | 1.65 | 2.5 | 2.5 | 2.5
+xinhengxin-fujian	102	1	Q3b khác số ô	2	2	| Rated Voltage [v] | 220,230,240,110/220,115/230,120/240 | 220,230,240,110/220,115/230,120/240,220/380,230/400,240/415
+xinhengxin-fujian	102	1	Q3b khác số ô	2	2	| Power Factor Cos Φ | 1 | 1.0(0.8)
+xinhengxin-fujian	104	3	Q3a ô gộp một giá trị	1	1	| Alternator Type | Self-excited
+xinhengxin-fujian	104	3	Q3b khác số ô	4	0	| Frequency (Hz) | 50 | 60 | 50 | 60
+xinhengxin-fujian	104	3	Q3b khác số ô	4	2	| Rated output(KW) | 6 | 6.5 | 7 | 7.5
+xinhengxin-fujian	104	3	Q3b khác số ô	4	0	| Max.output(KW) | 6.5 | 7 | 7.5 | 8
+xinhengxin-fujian	104	3	Q3b khác số ô	4	2	| Engine Speed (rpm) | 3000 | 3600 | 3600 | 3000
+yongcai-elecmama	135	34	Q3b khác số ô	8	4	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20
+yongcai-elecmama	135	34	Q3b khác số ô	8	4	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800
+yongcai-elecmama	135	34	Q3b khác số ô	8	0	| Standby Power Output (kw) | 22 | 26 | 25 | 30 | 33 | 39.6 | 38 | 45
+yongcai-elecmama	143	35	Q3b khác số ô	8	4	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20
+yongcai-elecmama	143	35	Q3b khác số ô	8	4	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800
+yongcai-elecmama	145	36	Q3b khác số ô	2	2	| Bore × Stroke (mm） | 85×100 | 90×100
+yongcai-elecmama	145	36	Q3b khác số ô	2	2	| Displacement (L) | 2.27 | 2.54
+yunnei-power	102	1	Q3a ô gộp một giá trị	1	0	| 燃料 | 柴油
+yunnei-power	103	2	Q3a ô gộp một giá trị	1	0	| 燃料 | 汽油
+yunnei-power	104	3	Q3a ô gộp một giá trị	1	0	| 燃料 | 柴油
+yunnei-power	104	3	Q3a ô gộp một giá trị	1	1	| 缸径×行程（mm） | 90×98.2
+yunnei-power	104	3	Q3a ô gộp một giá trị	1	1	| 排量（L） | 2.499
+yunnei-power	105	4	Q3a ô gộp một giá trị	1	0	| 燃料 | 柴油
+yunnei-power	106	5	Q3a ô gộp một giá trị	1	0	| 燃料 | 柴油
+yunnei-power	106	5	Q3a ô gộp một giá trị	1	1	| 缸径×行程（mm） | 95×105
+yunnei-power	106	5	Q3a ô gộp một giá trị	1	1	| 排量（L） | 2.977

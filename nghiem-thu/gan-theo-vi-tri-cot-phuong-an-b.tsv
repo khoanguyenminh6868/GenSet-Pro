@@ -1,0 +1,192 @@
+ncc	n	bang	vai	model	ban_ghi	truong	main	nhanh	loai	dong_nguon_main	dong_nguon_nhanh
+changchai	2001	0	engine	M403	0	spec.noise		≤63	thêm		| 噪音dB(A) | ≤63
+changchai	2001	0	engine	M403	0	spec.disp		1.218	thêm		| 发动机排量L | 1.218
+changchai	2001	0	engine	M403	0	spec.emission		非道路国Ⅲ/国IV	thêm		| 排放标准 | 非道路国Ⅲ/国IV
+changchai	2001	0	engine	M403	0	spec.oil		3.2	thêm		| 润滑油容量L | 3.2
+changchai	2001	0	engine	M403	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2001	0	engine	M403	0	spec.ip		IP34	thêm		| 防护等级 | IP34
+changchai	2001	0	engine	M403	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2001	0	engine	M403	0	spec.tank		100	thêm		| 底座油箱容量L | 100
+changchai	2001	0	engine	M403	1	spec.noise		≤63	thêm		| 噪音dB(A) | ≤63
+changchai	2001	0	engine	M403	1	spec.disp		1.218	thêm		| 发动机排量L | 1.218
+changchai	2001	0	engine	M403	1	spec.emission		非道路国Ⅲ/国IV	thêm		| 排放标准 | 非道路国Ⅲ/国IV
+changchai	2001	0	engine	M403	1	spec.oil		3.2	thêm		| 润滑油容量L | 3.2
+changchai	2001	0	engine	M403	1	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2001	0	engine	M403	1	spec.ip		IP34	thêm		| 防护等级 | IP34
+changchai	2001	0	engine	M403	1	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2001	0	engine	M403	1	spec.tank		100	thêm		| 底座油箱容量L | 100
+changchai	2001	0	engine	M403TC	0	spec.noise		≤63	thêm		| 噪音dB(A) | ≤63
+changchai	2001	0	engine	M403TC	0	spec.disp		1.218	thêm		| 发动机排量L | 1.218
+changchai	2001	0	engine	M403TC	0	spec.emission		非道路国Ⅲ/国IV	thêm		| 排放标准 | 非道路国Ⅲ/国IV
+changchai	2001	0	engine	M403TC	0	spec.oil		3.2	thêm		| 润滑油容量L | 3.2
+changchai	2001	0	engine	M403TC	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2001	0	engine	M403TC	0	spec.ip		IP34	thêm		| 防护等级 | IP34
+changchai	2001	0	engine	M403TC	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2001	0	engine	M403TC	0	spec.tank		100	thêm		| 底座油箱容量L | 100
+changchai	2001	0	engine	M403TC	1	spec.noise		≤63	thêm		| 噪音dB(A) | ≤63
+changchai	2001	0	engine	M403TC	1	spec.disp		1.218	thêm		| 发动机排量L | 1.218
+changchai	2001	0	engine	M403TC	1	spec.emission		非道路国Ⅲ/国IV	thêm		| 排放标准 | 非道路国Ⅲ/国IV
+changchai	2001	0	engine	M403TC	1	spec.oil		3.2	thêm		| 润滑油容量L | 3.2
+changchai	2001	0	engine	M403TC	1	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2001	0	engine	M403TC	1	spec.ip		IP34	thêm		| 防护等级 | IP34
+changchai	2001	0	engine	M403TC	1	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2001	0	engine	M403TC	1	spec.tank		100	thêm		| 底座油箱容量L | 100
+changchai	2001	0	engine	M403TCl	0	spec.noise		≤63	thêm		| 噪音dB(A) | ≤63
+changchai	2001	0	engine	M403TCl	0	spec.disp		1.218	thêm		| 发动机排量L | 1.218
+changchai	2001	0	engine	M403TCl	0	spec.emission		非道路国Ⅲ/国IV	thêm		| 排放标准 | 非道路国Ⅲ/国IV
+changchai	2001	0	engine	M403TCl	0	spec.oil		3.2	thêm		| 润滑油容量L | 3.2
+changchai	2001	0	engine	M403TCl	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2001	0	engine	M403TCl	0	spec.ip		IP34	thêm		| 防护等级 | IP34
+changchai	2001	0	engine	M403TCl	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2001	0	engine	M403TCl	0	spec.tank		100	thêm		| 底座油箱容量L | 100
+changchai	2003	2	alternator	DAC184G	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	alternator	DAC184G	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	alternator	DAC184G	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	alternator	DAC184G	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	alternator	DAC184G	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	alternator	DAC184G	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	alternator	DAC184G	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	alternator	DAC184G	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	alternator	DAC184G	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	alternator	DAC184G	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	alternator	DAC184J	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	alternator	DAC184J	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	alternator	DAC184J	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	alternator	DAC184J	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	alternator	DAC184J	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	alternator	DAC184J	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	alternator	DAC184J	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	alternator	DAC184J	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	alternator	DAC184J	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	alternator	DAC184J	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	alternator	DAC224D	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	alternator	DAC224D	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	alternator	DAC224D	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	alternator	DAC224D	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	alternator	DAC224D	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	alternator	DAC224D	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	alternator	DAC224D	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	alternator	DAC224D	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	alternator	DAC224D	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	alternator	DAC224D	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	alternator	DAC224E	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	alternator	DAC224E	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	alternator	DAC224E	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	alternator	DAC224E	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	alternator	DAC224E	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	alternator	DAC224E	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	alternator	DAC224E	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	alternator	DAC224E	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	alternator	DAC224E	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	alternator	DAC224E	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	alternator	DAC224F	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	alternator	DAC224F	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	alternator	DAC224F	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	alternator	DAC224F	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	alternator	DAC224F	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	alternator	DAC224F	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	alternator	DAC224F	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	alternator	DAC224F	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	alternator	DAC224F	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	alternator	DAC224F	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	alternator	DAC274C	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	alternator	DAC274C	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	alternator	DAC274C	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	alternator	DAC274C	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	alternator	DAC274C	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	alternator	DAC274C	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	alternator	DAC274C	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	alternator	DAC274C	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	alternator	DAC274C	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	alternator	DAC274C	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	engine	4G33	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	engine	4G33	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	engine	4G33	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	engine	4G33	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	engine	4G33	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	engine	4G33	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	engine	4G33	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	engine	4G33	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	engine	4G33	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	engine	4G33	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	engine	4G33TC	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	engine	4G33TC	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	engine	4G33TC	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	engine	4G33TC	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	engine	4G33TC	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	engine	4G33TC	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	engine	4G33TC	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	engine	4G33TC	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	engine	4G33TC	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	engine	4G33TC	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	engine	4G33TCl	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	engine	4G33TCl	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	engine	4G33TCl	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	engine	4G33TCl	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	engine	4G33TCl	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	engine	4G33TCl	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	engine	4G33TCl	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	engine	4G33TCl	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	engine	4G33TCl	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	engine	4G33TCl	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	engine	4G33V16	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	engine	4G33V16	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	engine	4G33V16	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	engine	4G33V16	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	engine	4G33V16	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	engine	4G33V16	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	engine	4G33V16	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	engine	4G33V16	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	engine	4G33V16	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	engine	4G33V16	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	engine	4H11	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	engine	4H11	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	engine	4H11	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	engine	4H11	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	engine	4H11	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	engine	4H11	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	engine	4H11	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	engine	4H11	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	engine	4H11	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	engine	4H11	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+changchai	2003	2	engine	4H11V16	0	spec.voltage		400/230	thêm		| 额定电压(V) | 400/230
+changchai	2003	2	engine	4H11V16	0	spec.pf		0.8	thêm		| 功率因数(cOsφ) | 0.8
+changchai	2003	2	engine	4H11V16	0	spec.noise		≤68	thêm		| 静音机组噪音dB(A) | ≤68
+changchai	2003	2	engine	4H11V16	0	spec.emission		国Ⅱ(可选国Ⅲ、国IV)	thêm		| 排放标准 | 国Ⅱ(可选国Ⅲ、国IV)
+changchai	2003	2	engine	4H11V16	0	spec.compr		18.5	thêm		| 压缩比 | 18.5
+changchai	2003	2	engine	4H11V16	0	spec.gov		电子	thêm		| 调速方式 | 电子
+changchai	2003	2	engine	4H11V16	0	spec.insul		H	thêm		| 绝缘等级 | H
+changchai	2003	2	engine	4H11V16	0	spec.ip		IP23	thêm		| 防护等级 | IP23
+changchai	2003	2	engine	4H11V16	0	spec.excit		无刷自励	thêm		| 励磁方式 | 无刷自励
+changchai	2003	2	engine	4H11V16	0	spec.tank		满载使用≥10h	thêm		| 油箱容量(L) | 满载使用≥10h
+gtl-power	105	7	alternator	RF-15	0	power.prime.kW		15	thêm		| Model | PWUG15 | FWUG15
+gtl-power	105	7	alternator	RF-15	0	spec.voltage		460	thêm		| Rated Voltage (V) | 460
+gtl-power	105	7	alternator	RF-15	0	spec.weight		705	thêm		| Weight (kg) | 705
+gtl-power	105	7	engine	404D-22(EPA/EU IIIA)	0	power.prime.kW		15	thêm		| Model | PWUG15 | FWUG15
+gtl-power	105	7	engine	404D-22(EPA/EU IIIA)	0	spec.voltage		460	thêm		| Rated Voltage (V) | 460
+gtl-power	105	7	engine	404D-22(EPA/EU IIIA)	0	spec.weight		705	thêm		| Weight (kg) | 705
+gtl-power	105	7	engine	404D-24G3	0	power.prime.kW		15	thêm		| Model | PWUG15 | FWUG15
+gtl-power	105	7	engine	404D-24G3	0	spec.voltage		460	thêm		| Rated Voltage (V) | 460
+gtl-power	105	7	engine	404D-24G3	0	spec.weight		705	thêm		| Weight (kg) | 705
+slong-power	106	5	engine	SL390	0	spec.voltage		110 / 120 / 220 / 230V	thêm		| Rated Voltage | 110 / 120 / 220 / 230V
+slong-power	106	5	engine	SL390	0	spec.avr		AVR	thêm		| Voltage Regulator | AVR
+slong-power	106	5	engine	SL420	0	spec.voltage		110 / 120 / 220 / 230V	thêm		| Rated Voltage | 110 / 120 / 220 / 230V
+slong-power	106	5	engine	SL420	0	spec.avr		AVR	thêm		| Voltage Regulator | AVR
+slong-power	106	5	engine	SL440	0	spec.voltage		110 / 120 / 220 / 230V	thêm		| Rated Voltage | 110 / 120 / 220 / 230V
+slong-power	106	5	engine	SL440	0	spec.avr		AVR	thêm		| Voltage Regulator | AVR
+slong-power	106	5	engine	SL460	0	spec.voltage		110 / 120 / 220 / 230V	thêm		| Rated Voltage | 110 / 120 / 220 / 230V
+slong-power	106	5	engine	SL460	0	spec.avr		AVR	thêm		| Voltage Regulator | AVR
+xinhengxin-fujian	104	3	engine	192F	0	spec.altType		Self-excited	thêm		| Alternator Type | Self-excited
+xinhengxin-fujian	104	3	engine	195F	0	spec.altType		Self-excited	thêm		| Alternator Type | Self-excited
+yunnei-power	104	3	engine	YN25PLUS	0	spec.bore		90×98.2	thêm		| 缸径×行程（mm） | 90×98.2
+yunnei-power	104	3	engine	YN25PLUS	0	spec.disp		2.499	thêm		| 排量（L） | 2.499
+yunnei-power	104	3	engine	YN25PLUS160	0	spec.bore		90×98.2	thêm		| 缸径×行程（mm） | 90×98.2
+yunnei-power	104	3	engine	YN25PLUS160	0	spec.disp		2.499	thêm		| 排量（L） | 2.499
+yunnei-power	104	3	engine	YN25PLUS170	0	spec.bore		90×98.2	thêm		| 缸径×行程（mm） | 90×98.2
+yunnei-power	104	3	engine	YN25PLUS170	0	spec.disp		2.499	thêm		| 排量（L） | 2.499
+yunnei-power	106	5	engine	D30TCIF	0	spec.bore		95×105	thêm		| 缸径×行程（mm） | 95×105
+yunnei-power	106	5	engine	D30TCIF	0	spec.disp		2.977	thêm		| 排量（L） | 2.977
+yunnei-power	106	5	engine	D30TCIF-180	0	spec.bore		95×105	thêm		| 缸径×行程（mm） | 95×105
+yunnei-power	106	5	engine	D30TCIF-180	0	spec.disp		2.977	thêm		| 排量（L） | 2.977
+yunnei-power	106	5	engine	D30TCIF200	0	spec.bore		95×105	thêm		| 缸径×行程（mm） | 95×105
+yunnei-power	106	5	engine	D30TCIF200	0	spec.disp		2.977	thêm		| 排量（L） | 2.977
