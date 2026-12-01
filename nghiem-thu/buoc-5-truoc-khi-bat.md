@@ -1,6 +1,6 @@
 # Bước 5 — việc trước khi bật cờ GENBID_STD_ENGINE (01/12/2026)
 
-- PR NHÁP #1299, nhánh `buoc-5-truoc-khi-bat` (đầu b3466723; mã đo c5522527), từ main 18fce841. CI xanh (server, suppliers). Không merge.
+- PR NHÁP #1299, nhánh `buoc-5-truoc-khi-bat`, đầu 0eace628 (đã gộp main 155604fa: #1294, #1296), CI xanh. Không merge.
   Cờ KHÔNG bật ở đâu; không sửa `web/catalog.js`. `verify.mjs` 436 bản ghi 0 lỗi; test liên quan 452 / 452.
 - **1. Cổng**: chỉ CHỜ (≤ 20 phút) khi dấu `writing` của lượt đăng đang chạy; mọi lý do khác → đường cũ sau MỘT lần thử lại 1 phút (bảng mục A).
   Nhớ kết quả trong lượt bot (khoá = NCC + updated_at + mã đọc); gói / cỡ song song chung một lần chờ, ngân sách 20 phút cho cả tiến trình.
@@ -11,8 +11,8 @@
   một cột. Quét vị trí 2.451 nhóm bảng cột: lệch thật chỉ mhiet n105 (6 giá trị) và mwm n1040 (1 khối lượng). Đề xuất: gán theo VỊ TRÍ (mục C).
 - **5b. C6**: mô tả + 2 phương án ở mục D. Phương án 2 đúng chữ ("doc có cờ hình học xấu") đổi **0 dòng** (dòng kanpor không có xi lanh / đơn vị
   đường kính nên không có cờ); muốn lấy lại 31 dòng C6 phải là luật khác (mục D).
-- **6. Đo lại trên main 18fce841 (đã có #1293)**, bidhist 01/12 09:34Z (877 gói, 996 lượt, 436 NCC):
-  - Cờ TẮT = main TỪNG BYTE: 125.438.949 byte, sha256 `aa615112c09a6f3b32c3b2e804ad934618f2641d5054998017985427a62bcf99` cả hai.
+- **6. Đo trên main mới nhất 155604fa (có #1293, #1294, #1296)**, nhánh 0eace628, bidhist 01/12 09:34Z (877 gói, 996 lượt, 436 NCC):
+  - Cờ TẮT = main TỪNG BYTE: 125.354.811 byte, sha256 `60cd35630fe5c56fb409540616996a4ecdc084507e0fa0046884c6c34c6f55b1` cả hai.
   - Cờ BẬT: 133 / 996 lượt đổi; `all` **1.115** dòng (1.053 ra, 62 vào, 0 đổi điểm); top 30: 71 lượt, **139 ra / 136 vào**, 1.064 đổi hạng.
   - Theo cơ chế (`all` | top 30): C7 454 ra | 34 ra; D1 444 ra + 31 vào | 55 ra + 8 vào; D5 155 ra | 38 ra; C6 31 vào | 2 vào; hệ quả top 30 12 ra / 126
     vào. **Chưa giải thích: 0** (lá phiếu tái dựng khớp 2.789 / 2.789 quyết định). Giống báo cáo trước (1.115 / 139 / 136).
@@ -86,8 +86,10 @@ chờ `writing` của tiến trình ≤ 20 phút ("lượt bot này đã chờ �
   chưa viết. Đề xuất: giữ K3.
 
 ## E. Mục 6 — đo (chi tiết)
-- Bốn lượt `do-gop` cùng bidhist (09:34Z, ngoài repo), cùng `cn/`: main 18fce841 (2.619 s), nhánh c5522527 cờ tắt (2.630 s), cờ bật (741 s), bản
-  chẩn đoán cờ bật (ngoài repo, ghi thêm lá phiếu hai bên ở mỗi chỗ luật dùng bản chuẩn; đầu ra sha256 `6f918792…` = lượt cờ bật).
+- Bốn lượt `do-gop` cùng bidhist (09:34Z, ngoài repo), cùng `cn/`: main 155604fa (3.210 s), nhánh 0eace628 cờ tắt (3.154 s), cờ bật (814 s), bản
+  chẩn đoán cờ bật (ngoài repo, ghi thêm lá phiếu hai bên ở mỗi chỗ luật dùng bản chuẩn; đầu ra sha256 `0681a05b…` = lượt cờ bật).
+- Lần đo đầu trên main 18fce841 (nhánh c5522527) cho CÙNG mọi số cờ bật ↔ cờ tắt (1.115 / 139 / 136, cùng từng nhóm); cờ tắt = main sha256
+  `aa615112…`. #1294 (nhiên liệu) đổi đầu ra main nhưng không đổi phần chênh do cờ.
 - Phân loại mỗi dòng `all` đổi theo bản ghi chẩn đoán của CHÍNH dòng đó (NCC | động cơ | chữ dòng), đổi dần lá phiếu cũ → mới tới khi quyết định
   lật: C6 (đường cũ tính từ hình học) → C7 (bỏ phiếu BLOCK) → D1 (thêm NCC chỉ bản chuẩn có, trừ powerpack) → D5 (thêm powerpack) → D2 (bỏ NCC chỉ
   đường cũ có) → D3 (số khác) → D4 (người bỏ phiếu / hình học). D2–D4: 0. Dòng top 30 không tự đổi mà lượt có dòng gốc đổi = hệ quả.
