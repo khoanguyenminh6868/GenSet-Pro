@@ -1,0 +1,157 @@
+[
+ {
+  "t": "Số xi lanh: ≥ 8\n50 Hz",
+  "all": [
+   "f5|KTA19G3A|86",
+   "f6|KTA19G3A|86"
+  ],
+  "top": [
+   "f5|KTA19G3A",
+   "f6|KTA19G3A"
+  ],
+  "dropped": [
+   "f1|QSZ13G3|cyl",
+   "f1|TAD1341GE|cyl",
+   "f2|6LTAA89G2|cyl",
+   "f2|QSZ13G3|cyl",
+   "f3|QSZ13G3|cyl",
+   "f3|TAD1341GE|cyl",
+   "f4|6LTAA89G2|cyl",
+   "f4|QSZ13G3|cyl",
+   "f5|QSZ13G3|cyl",
+   "f6|QSZ13G3|cyl",
+   "f7|6LTAA89G2|cyl",
+   "f7|QSZ13G3|cyl",
+   "f8|QSZ13G3|cyl",
+   "f8|TAD1341GE|cyl"
+  ]
+ },
+ {
+  "t": "Động cơ 6 xy lanh thẳng hàng\n50 Hz",
+  "all": [
+   "f3|QSZ13G3|94",
+   "f3|TAD1341GE|94",
+   "f5|QSZ13G3|94",
+   "f4|QSZ13G3|94",
+   "f1|QSZ13G3|94",
+   "f8|TAD1341GE|94",
+   "f1|TAD1341GE|94",
+   "f6|QSZ13G3|94",
+   "f4|6LTAA89G2|94",
+   "f7|6LTAA89G2|94",
+   "f2|QSZ13G3|94",
+   "f2|6LTAA89G2|94"
+  ],
+  "top": [
+   "f3|QSZ13G3",
+   "f3|TAD1341GE",
+   "f5|QSZ13G3",
+   "f4|QSZ13G3",
+   "f8|TAD1341GE",
+   "f1|TAD1341GE",
+   "f4|6LTAA89G2",
+   "f7|6LTAA89G2",
+   "f2|6LTAA89G2"
+  ],
+  "dropped": [
+   "f5|KTA19G3A|cyl",
+   "f6|KTA19G3A|cyl",
+   "f7|QSZ13G3|cyl",
+   "f8|QSZ13G3|cyl"
+  ]
+ },
+ {
+  "t": "Dung tích xi lanh ≥ 12 lít\n50 Hz",
+  "all": [
+   "f3|QSZ13G3|94",
+   "f3|TAD1341GE|94",
+   "f5|QSZ13G3|94",
+   "f4|QSZ13G3|94",
+   "f1|QSZ13G3|94",
+   "f8|TAD1341GE|94",
+   "f1|TAD1341GE|94",
+   "f6|QSZ13G3|94",
+   "f8|QSZ13G3|94",
+   "f7|QSZ13G3|94",
+   "f2|QSZ13G3|94",
+   "f5|KTA19G3A|86",
+   "f6|KTA19G3A|86"
+  ],
+  "top": [
+   "f3|QSZ13G3",
+   "f3|TAD1341GE",
+   "f5|QSZ13G3",
+   "f4|QSZ13G3",
+   "f8|TAD1341GE",
+   "f1|TAD1341GE",
+   "f5|KTA19G3A",
+   "f6|KTA19G3A"
+  ],
+  "dropped": [
+   "f2|6LTAA89G2|disp",
+   "f4|6LTAA89G2|disp",
+   "f7|6LTAA89G2|disp"
+  ]
+ },
+ {
+  "t": "Dung tích xi lanh không quá 12,9 lít\n50 Hz",
+  "all": [
+   "f3|TAD1341GE|94",
+   "f8|TAD1341GE|94",
+   "f1|TAD1341GE|94",
+   "f4|6LTAA89G2|94",
+   "f7|6LTAA89G2|94",
+   "f2|6LTAA89G2|94"
+  ],
+  "top": [
+   "f3|TAD1341GE",
+   "f8|TAD1341GE",
+   "f1|TAD1341GE",
+   "f4|6LTAA89G2",
+   "f7|6LTAA89G2",
+   "f2|6LTAA89G2"
+  ],
+  "dropped": [
+   "f1|QSZ13G3|maxDisp",
+   "f2|QSZ13G3|maxDisp",
+   "f3|QSZ13G3|maxDisp",
+   "f4|QSZ13G3|maxDisp",
+   "f5|KTA19G3A|maxDisp",
+   "f5|QSZ13G3|maxDisp",
+   "f6|KTA19G3A|maxDisp",
+   "f6|QSZ13G3|maxDisp",
+   "f7|QSZ13G3|maxDisp",
+   "f8|QSZ13G3|maxDisp"
+  ]
+ },
+ {
+  "t": "Tỉ số nén 17,3:1\n50 Hz",
+  "all": [
+   "f4|6LTAA89G2|94",
+   "f7|6LTAA89G2|94",
+   "f2|6LTAA89G2|94",
+   "f5|KTA19G3A|86",
+   "f6|KTA19G3A|86"
+  ],
+  "top": [
+   "f4|6LTAA89G2",
+   "f7|6LTAA89G2",
+   "f2|6LTAA89G2",
+   "f5|KTA19G3A",
+   "f6|KTA19G3A"
+  ],
+  "dropped": [
+   "f1|QSZ13G3|compr",
+   "f1|TAD1341GE|compr",
+   "f2|QSZ13G3|compr",
+   "f3|QSZ13G3|compr",
+   "f3|TAD1341GE|compr",
+   "f4|QSZ13G3|compr",
+   "f5|QSZ13G3|compr",
+   "f6|QSZ13G3|compr",
+   "f7|QSZ13G3|compr",
+   "f8|QSZ13G3|compr",
+   "f8|TAD1341GE|compr"
+  ]
+ }
+]

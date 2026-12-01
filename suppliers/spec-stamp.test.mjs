@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { stampOf, knownOf, writingOf, webSuppliers, run, recHash, stable, gitRecords, metaRow, META_ID } from "./spec-stamp.mjs";
-import { READERS, readersOf, textHash, gateOf, noteOf, waitGate, WAIT_MS } from "./stamp-gate.mjs";
+import { READERS, readersOf, textHash, gateOf, noteOf, waitGate, WAIT_MS, RETRY_MS, STUCK_MS, stuckOf } from "./stamp-gate.mjs";
 import { planOf } from "./spec-standard.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -216,18 +216,74 @@ test("waitGate: chờ tới khi workflow đăng xong (khớp ở vòng 3), khôn
   assert.equal(c.now(), 2 * 60 * 1000);
 });
 
-test("waitGate hết hạn: NCC lệch → danh sách bỏ + câu ghi rõ; đọc lỗi mọi vòng → không dùng được bản chuẩn", async () => {
+test("waitGate: NCC lệch khi dấu đã done / đọc lỗi KHÔNG tự hết → không chờ 20 phút, thử lại MỘT lần sau 1 phút (buoc-5-truoc-khi-bat mục 1)", async () => {
   let c = clock();
   const r = await waitGate({ ...c, stamp: async () => STAMP, stamps: async () => [{ id: "a", updated_at: T2 }], readers: async () => R_OK });
   assert.equal(r.ok, false);
-  assert.equal(r.timedOut, true);
-  assert.ok(c.now() <= WAIT_MS);
+  assert.equal(r.timedOut, false);
+  assert.equal(c.now(), 60 * 1000, "chỉ một lần thử lại ngắn");
+  assert.equal(r.rounds, 2);
   assert.deepEqual(r.gate.drop, ["a"]);
   assert.match(r.note, /a \(sửa sau lần đăng bản chuẩn\)/);
   c = clock();
   const e = await waitGate({ ...c, stamp: async () => { throw new Error("HTTP 502"); }, stamps: async () => [], readers: async () => R_OK });
   assert.equal(e.gate.drop, null);
   assert.equal(e.gate.error, "HTTP 502");
-  assert.equal(e.timedOut, true, "hết hạn chờ thì trả kết quả, không ném lỗi, không dừng lượt (quyết định 2 của Khoa 30/11)");
-  assert.match(e.note, /chạy đường cũ: không đọc được dấu phiên bản của bản chuẩn/);
+  assert.equal(e.timedOut, false, "trả kết quả, không ném lỗi, không dừng lượt (quyết định 2 của Khoa 30/11)");
+  assert.equal(c.now(), 60 * 1000);
+  assert.equal(e.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: không đọc được dấu phiên bản của bản chuẩn", "không lọt chữ kỹ thuật");
+});
+
+// ---------- Bảng lý do → hành vi của cổng (buoc-5-truoc-khi-bat mục 1, 01/12/2026) ----------
+// Mỗi lý do: dấu / NCC / mã đọc / lỗi KHÔNG đổi suốt lượt (ca xấu nhất). Chỉ "writing" của lượt đăng đang chạy được chờ đủ 20 phút;
+// mọi lý do khác về đường cũ sau MỘT lần thử lại 1 phút.
+test("waitGate theo từng lý do: chờ bao lâu, câu ghi chú tiếng Việt không có chữ kỹ thuật", async () => {
+  assert.equal(RETRY_MS, 60 * 1000);
+  assert.equal(STUCK_MS, 30 * 60 * 1000);
+  const now0 = Date.parse("2026-12-01T10:00:00Z");
+  const sup = async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T1 }];
+  const ok = async () => R_OK;
+  const timeout = () => Object.assign(new Error("The operation was aborted due to timeout"), { name: "TimeoutError" });
+  const cases = [
+    // [lý do, io (stamp, stamps, readers), thời gian chờ mong đợi, câu ghi chú (regex), timedOut]
+    ["writing (đang đăng)", { stamp: async () => ({ ...STAMP, state: "writing", at: "2026-12-01T09:59:00Z" }) }, 20 * 60 * 1000, /bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong; chờ 20 phút vẫn chưa xong$/, true],
+    ["writing kẹt (> 30 phút)", { stamp: async () => ({ ...STAMP, state: "writing", at: "2026-12-01T09:00:00Z" }) }, 60 * 1000, /lần đăng bản chuẩn gần nhất dừng giữa chừng \(bắt đầu 2026-12-01 09:00 UTC, quá 30 phút chưa xong\)$/, false],
+    ["readers", { readers: async () => ({ ...R_OK, "web/catalog.js": "x" }) }, 60 * 1000, /máy bot và bản chuẩn khác phiên bản mã \(web\/catalog\.js\)$/, false],
+    ["none", { stamp: async () => null }, 60 * 1000, /chưa có bản chuẩn$/, false],
+    ["reader-empty", { stamps: async () => [] }, 60 * 1000, /không so được mã đọc/, false],
+    ["error", { stamp: async () => { throw new Error("kind=specstd-meta: HTTP 502"); } }, 60 * 1000, /: không đọc được dấu phiên bản của bản chuẩn$/, false],
+    ["error quá hạn", { stamp: async () => { throw timeout(); } }, 60 * 1000, /không đọc được dấu phiên bản của bản chuẩn \(quá 30 giây không trả lời\)$/, false],
+    ["suppliers changed (dấu done)", { stamps: async () => [{ id: "a", updated_at: T2 }, { id: "b", updated_at: T1 }] }, 60 * 1000, /a \(sửa sau lần đăng/, false],
+    ["suppliers new (dấu done)", { stamps: async () => [{ id: "a", updated_at: T1 }, { id: "n", updated_at: T1 }] }, 60 * 1000, /n \(mới trên web/, false],
+    ["suppliers ahead (dấu done)", { stamps: async () => [{ id: "a", updated_at: T1 }, { id: "c", updated_at: T2 }] }, 60 * 1000, /c \(bản trên web khác bản trong git\)/, false],
+  ];
+  for (const [name, over, wait, note, timedOut] of cases) {
+    let t = now0;
+    const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; }, stamp: async () => STAMP, stamps: sup, readers: ok, ...over });
+    assert.equal(r.ok, false, name);
+    assert.equal(t - now0, wait, `${name}: thời gian chờ`);
+    assert.equal(r.timedOut, timedOut, name);
+    assert.match(r.note, note, name);
+    assert.doesNotMatch(r.note, /HTTP|kind=|aborted|Error/, `${name}: không lọt chữ kỹ thuật`);
+  }
+});
+
+test("waitGate: lần thử lại thấy workflow vừa bắt đầu (writing) thì chờ tiếp như thường; khớp thì dùng", async () => {
+  let t = 0, n = 0;
+  // Vòng 1: mã đọc khác (main vừa merge, workflow chưa tới bước bắt đầu); vòng 2: writing; vòng 4: done với mã mới.
+  const NEW = { ...R_OK, "web/catalog.js": "r9" };
+  const stamp = async () => { n++; return n === 1 ? STAMP : n < 4 ? { ...STAMP, state: "writing" } : { ...STAMP, readers: NEW }; };
+  const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; }, stamp, stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => NEW });
+  assert.equal(r.ok, true);
+  assert.equal(r.rounds, 4);
+  assert.equal(r.waitedMs, 2 * 60 * 1000, "thời gian chờ writing không tính lần thử lại");
+  assert.equal(t, 3 * 60 * 1000);
+});
+
+test("stuckOf: dấu writing có `at` quá 30 phút; không có / không đọc được `at` → chưa coi là kẹt", () => {
+  const now = Date.parse("2026-12-01T10:00:00Z");
+  assert.equal(stuckOf({ at: "2026-12-01T09:29:59Z" }, now), true);
+  assert.equal(stuckOf({ at: "2026-12-01T09:31:00Z" }, now), false);
+  assert.equal(stuckOf({ at: "x" }, now), false);
+  assert.equal(stuckOf(null, now), false);
 });
