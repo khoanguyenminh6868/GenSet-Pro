@@ -1,0 +1,7 @@
+- 01/12/2026 ~05:50Z (UTC). XONG, phiên dừng. PR NHÁP #1290 `buoc-5-goi-y-doc-chuan`, đầu 8fc16de0 (đã gộp main ae8f5e26 / #1289), CI xanh. Không merge, cờ vẫn TẮT.
+- Làm theo K1–K4: luật loại MỘT bản ở `web/spec-std.js` (đường cũ cũng gọi); doc động cơ thêm `copy` / `geoBad` / `geoOk` (+39.911 byte, API chỉ trả khi `vote=1`); bỏ hẳn `drop` / `GENBID_STD_STALE`.
+- Cờ tắt = main từng byte (do-gop 996 lượt + JSON đầy đủ 40 lượt); doc bỏ khoá mới = main 9.851 / 9.851.
+- Cờ bật: `all` 1.115 dòng đổi (trước 11.568), top 30 139 ra / 136 vào; C1–C5 = 0; còn C7 454 (chỉ jlmech-wuhan), D1 475, D5 155 (powerpack tờ dọc), C6 31 vào; chưa giải thích 0.
+- Báo cáo: `nghiem-thu/buoc-5-goi-y-doc-chuan-2.md` + 3 TSV `buoc-5-goi-y-doc-chuan-2*.tsv`.
+- Chờ Khoa: Q1 chấp nhận D5 như D1 (đề xuất: có); Q2 C7 tăng 17 → 454 (đề xuất: giữ như K3). Bật cờ thật: điều kiện mục D báo cáo.
+- Bị chặn: không. Supabase thật chưa thử (cloud không có key).

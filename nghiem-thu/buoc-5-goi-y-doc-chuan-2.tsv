@@ -1,0 +1,44 @@
+ekey	mech	dong	ra	vao	doi_diem	luot	vi_du_doi	vi_du_ghi_chu
+SC9D340D2	C7	243	243	0	0	8	disp:11.051:null→8.82	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+N485D	D1	90	90	0	0	23	disp:2.5:null→2.156	NCC chỉ bản chuẩn có (bảng nhiều model): yongcai-elecmama
+N4105ZDS	D5	80	80	0	0	7	disp:4.33:null→4.15	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+NTA855GA	D1	69	69	0	0	10	compr:17:null→[15]	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+YC6A245LD21	C7	62	62	0	0	6	disp:8.3:null→7.25	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+QC480D	D1	55	55	0	0	15	disp:2.5:null→1.809	NCC chỉ bản chuẩn có (bảng nhiều model): yongcai-elecmama
+QC385D	D1	48	48	0	0	13	disp:1.6:null→1.532	NCC chỉ bản chuẩn có (bảng nhiều model): yongcai-elecmama
+F2L912	D1	48	48	0	0	4	maxDisp:1.826:null→1.88	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+YC6TD780LD20	C7	43	43	0	0	4	maxDisp:12.5:null→16.35	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+YC6B205LD20	C7	41	41	0	0	2	disp:8.3:null→6.87	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+KTA50G9	D1	32	32	0	0	1	compr:13.5:null→[13.9]	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+404D22G1	D1	29	29	0	0	22	disp:2.5:null→2.21	NCC chỉ bản chuẩn có (bảng nhiều model): koten-power
+YC6TD840LD20	C7	29	29	0	0	7	maxDisp:12.5:null→19.598	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+F4L912	C6	29	0	29	0	2	disp:3.8:3.77→null	cũ tính dung tích từ đường kính × hành trình; bản chuẩn có số nguồn ghi
+N4105ZLDS	D5	25	25	0	0	6	disp:4.33:null→4.15	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+F4L912T	D1	19	19	0	0	3	disp:3.8:null→3.77	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+YC4D90ZD20	C7	17	17	0	0	4	disp:4.837:null→4.21	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+YC6C1020D31	C7	17	17	0	0	1	maxDisp:15.2:null→39.584	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+2V88	D1	16	16	0	0	16	disp:1.6:null→0.87	NCC chỉ bản chuẩn có (bảng nhiều model): mingbang-mbkl
+CA4DF212D	D1	14	0	14	0	2	compr:16.1:[17.5]→null	NCC chỉ bản chuẩn có (bảng nhiều model): acepow-fuan
+NEF67TM7S502	D5	12	12	0	0	6	disp:7.15:null→6.7	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+6BTAA59G12	D1	10	0	10	0	3	compr:17.5:[17.3]→null	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+CURSOR87TE4S550	D5	10	10	0	0	10	disp:11.05:null→8.7	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+R24MSFS0140A01	D5	10	10	0	0	8	disp:2.9:null→2.4	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+4DX2365D	D1	9	9	0	0	2	compr:18:null→[17]	NCC chỉ bản chuẩn có (bảng nhiều model): acepow-fuan
+R24MSFS0131A01	D5	9	9	0	0	7	disp:2.9:null→2.4	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+2V92	D1	7	7	0	0	7	disp:1.7:null→0.996 ; disp:1.7:null→0.996	NCC chỉ bản chuẩn có (bảng nhiều model): jet-power, cameo-power ; NCC chỉ bản chuẩn có (bảng nhiều model): jet-power, cameo-power
+S6RPTA	D1	7	0	7	0	1	maxDisp:19:29.96→null	NCC chỉ bản chuẩn có (bảng nhiều model): mhiet
+BF6L913CADG	D1	6	6	0	0	3	disp:8.07:null→6.128	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+CA4DF109D	D1	4	4	0	0	4	compr:16:null→[17]	NCC chỉ bản chuẩn có (bảng nhiều model): acepow-fuan
+R38MSNS0166A02	D5	4	4	0	0	2	disp:4.3:null→3.76	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+R24MAFS0123A01	D5	3	3	0	0	3	disp:2.9:null→2.4	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+QSKTAA19G3	D1	3	3	0	0	2	disp:23.15:null→18.9	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+F3L912	C6	2	0	2	0	2	disp:2.9:2.83→null	cũ tính dung tích từ đường kính × hành trình; bản chuẩn có số nguồn ghi
+R38MSNS0155A02	D5	2	2	0	0	1	disp:4.3:null→3.76	NCC chỉ bản chuẩn có (khác bảng nhiều model: powerpack:lines1)
+YC2115ZD	C7	2	2	0	0	1	disp:3.568:null→2.493	cũ có ô không so được (phiếu chống / tỉ số nén không đọc được); bản chuẩn bỏ ô đó
+BF6L913ADG	D1	2	2	0	0	1	disp:6.494:null→6.128	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+192F(E)	D1	2	2	0	0	2	compr:15.7:null→[19]	NCC chỉ bản chuẩn có (bảng nhiều model): zc-power
+F4L912	D1	1	1	0	0	1	maxDisp:3.045:null→4.086	NCC chỉ bản chuẩn có (bảng nhiều model): kanpor-fuan
+4G33	D1	1	1	0	0	1	compr:17:null→[18.5]	NCC chỉ bản chuẩn có (bảng nhiều model): changchai
+186FA(E)	D1	1	1	0	0	1	compr:15.7:null→[19]	NCC chỉ bản chuẩn có (bảng nhiều model): zc-power
+B5186F(E)	D1	1	1	0	0	1	compr:15.7:null→[19]	NCC chỉ bản chuẩn có (bảng nhiều model): bison-zhejiang
+192F	D1	1	1	0	0	1	compr:15.7:null→[19.5]	NCC chỉ bản chuẩn có (bảng nhiều model): xinhengxin-fujian
