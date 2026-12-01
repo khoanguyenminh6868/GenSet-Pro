@@ -3051,6 +3051,33 @@
     ...DISP_285.filter(([group, supplierId]) => group === "N2" && supplierId === "victory-generator").map(([group, supplierId, n, who, , line, why]) => ({
       supplierId, n, genset: who.slice(2), line, act: "dropspec", keys: ["bore"], khoa: "Khoa 01/12/2026 (duong-kinh-hanh-trinh-2, câu 5)", group,
       why: `[${group}] ${DISP_285_TABLES[why]}: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay` })),
+    // duong-kinh-hanh-trinh-3 (chủ dự án quyết 01/12/2026, báo cáo dieu-phoi nghiem-thu/duong-kinh-hanh-trinh-2.md mục "Giá trị nghi sai" 1, 2, 5, 6, 8):
+    // từng dòng nguồn nguyên văn, bỏ riêng số nghi sai, giữ dòng và các số khác, không ghi số thay. Nhóm 3, 4, 7: giữ, không có mục nào.
+    // Nhóm 1 + 2: wintpower n103, dung tích của dòng mâu thuẫn hình học của CHÍNH dòng, không NCC khác ghi số đó.
+    ...[
+      ["WT-R220", "| WT-R220 | 220/176 | 200/160 | ≤215 | 6126-42DE | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42DE"],
+      ["WT-R250", "| WT-R250 | 250/200 | 225/180 | ≤215 | 6126-42DE | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42DE"],
+      ["WT-R275", "| WT-R275 | 275/220 | 250/200 | ≤215 | 6126-42DE | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42DE"],
+      ["WT-R242", "| WT-R242 | 242/194 | 220/176 | ≤215 | 6126-68D | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-68D"],
+      ["WT-R275", "| WT-R275 | 275/220 | 250/200 | ≤215 | 6126-42D | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42D"],
+      ["WT-R303", "| WT-R303 | 303/242 | 275/220 | ≤206 | 6126-42D | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42D"],
+      ["WT-R100", "| WT-R100 | 100/80 | 90/72 | ≤218 | 4RT55-88D | 4 | 105 | 125 | 6.49 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.49 L; powerpack / waeta ghi 5,32 L"],
+      ["WT-R110", "| WT-R110 | 110/88 | 100/80 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.75 L; powerpack / waeta ghi 5,32 L"],
+      ["WT-R120", "| WT-R120 | 120/96 | 110/88 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.75 L; powerpack / waeta ghi 5,32 L"],
+    ].map(([genset, line, why]) => ({ supplierId: "wintpower", n: 103, genset, line, act: "dropspec", keys: ["disp"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 1, 2)", why: `[wintpower n103] ${why}: bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
+    // Nhóm 5: jinlongteng n101 KTA38-GA, ô gộp "6×159×159": số xi lanh 6 trái 12 của 7 NCC (KTA38 = 12 xi lanh) và dòng tự mâu thuẫn (18,9 ↔ 37,8 L) → bỏ riêng xi lanh, giữ đường kính 159 × 159.
+    { supplierId: "jinlongteng-fujian", n: 101, genset: "JCC798", line: "| JCC798 | 580 | 725 | 638 | 798 | KTA38-GA | 647 | 711 | 211 | 161 | 6×159×159 | 37.8 | 14.5:1 | 135 | 200 | JLT634B(600KW) | S5L1D-H4(600KW) | 6200*2200*2550 (No fuel tank) | 9500 | 4550*1700*2320 (No fuel tank) | 6750",
+      act: "dropspec", keys: ["cyl"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 5)", why: "[jinlongteng n101] ô gộp \"6×159×159\" cho 6 xi lanh, 7 NCC ghi 12 xi lanh cho KTA38-GA, 6 × 159 × 159 = 18,9 L trái 37,8 L của chính dòng: bỏ riêng số xi lanh, giữ đường kính × hành trình 159 × 159" },
+    // Nhóm 6: weiman n110 QSKT19-G3, ô gộp "6×170×170": 170 × 170 × 6 = 23,15 L lệch 21,9 % so với 19.0 L của dòng; QSK19 các NCC khác 159 × 159.
+    { supplierId: "weiman-fujian", n: 110, genset: "WT-C729", line: "| WT-C729 | 530 | 663 | 583 | 729 | QSKT19-G3 | 574 | 634 | 206 | 139.11 | 6×170×170 | 19.0 | 16.0:1 | TC | More data",
+      act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 6)", why: "[weiman n110] ô gộp \"6×170×170\": 6 × 170 × 170 = 23,15 L lệch 21,9 % so với 19.0 L của chính dòng, QSK19 các NCC khác ghi 159 × 159: bỏ riêng đường kính × hành trình, giữ dòng" },
+    // Nhóm 8: victory n114 ba dòng WP4D66 ngoài N2: "105 | 120" từ lượt trước, NCC khác (6) ghi WP4D66 thật 105 × 130 → bỏ riêng bore, như câu 5.
+    ...[
+      ["V45F", "| V45F | 50 | 40 | 50 | 45 | 56 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020"],
+      ["V55F", "| V55F | 50 | 50 | 63 | 55 | 69 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020"],
+      ["V55F", "| V55F | 60 | 50 | 63 | 55 | 69 | WP4D66E201 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1150"],
+    ].map(([genset, line]) => ({ supplierId: "victory-generator", n: 114, genset, line, act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 8)",
+      why: "[victory n114] đường kính × hành trình \"105 × 120\" của WP4D66 (cùng chỗ với khối N2 câu 5): 6 NCC ghi WP4D66 thật 105 × 130: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay" })),
   ];
   // Rows Khoa decided one by one (not a rule: no other row changes). A record is hit only when supplier, source n,
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is

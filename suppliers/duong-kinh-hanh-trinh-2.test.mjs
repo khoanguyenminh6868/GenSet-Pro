@@ -142,8 +142,65 @@ test("(5) victory n114 khối chép N2: không `bore` (như không dung tích); 
   assert.deepEqual(val(v, "disp"), []);
   const v2 = row("victory-generator", 114, "| V350F | 50 | 320 | 400 | 350 | 438 | WP13D385E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2900 x 1100 x 1800 | 2650");
   assert.deepEqual(val(v2, "bore"), []);
+  // WP4D66: từ chủ dự án quyết 01/12/2026 (nhóm 8) cũng bỏ bore: ca ở cuối tệp này.
   const k = row("victory-generator", 114, "| V45F | 50 | 40 | 50 | 45 | 56 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020");
-  assert.deepEqual(val(k, "bore"), ["105 × 120"]);
+  assert.deepEqual(val(k, "bore"), []);
   const d = row("victory-generator", 114, "| V22F | 50 | 20 | 25 | 22 | 27.5 | D226B-3D | 239 | 3 | 105 | 120 | 3.12 | 7.75 | 15.5 | 24 V | 1650 x 900 x 1400 | 780");
   assert.deepEqual(val(d, "bore"), ["105 × 120"]);
+});
+
+// Chủ dự án quyết 01/12/2026 cho 5 nhóm "giá trị nghi sai" (báo cáo -2): ngoại lệ tường minh `dropspec`, các số khác của dòng GIỮ.
+test("(nhóm 1) wintpower n103 6126-42DE / 6126-42D / 6126-68D: bỏ dung tích 9.73, giữ xi lanh và 136 × 130", () => {
+  for (const [g, m] of [["WT-R220", "6126-42DE"], ["WT-R250", "6126-42DE"], ["WT-R275", "6126-42DE"], ["WT-R242", "6126-68D"], ["WT-R275", "6126-42D"], ["WT-R303", "6126-42D"]]) {
+    const r = recs("wintpower", 103).find((x) => x.kind === "engine" && x.genset === g && x.model === m);
+    assert.ok(r, g + m);
+    assert.deepEqual(val(r, "disp"), [], g + m);
+    assert.deepEqual(val(r, "cyl"), ["6"]);
+    assert.deepEqual(val(r, "bore"), ["136 × 130"]);
+  }
+});
+
+test("(nhóm 2) wintpower n103 4RT55-88D / 4RT55-110D: bỏ dung tích 6.49 / 6.75, giữ 4 xi lanh và 105 × 125; R6105ZDS cùng ô 6.49 GIỮ", () => {
+  for (const [g, m] of [["WT-R100", "4RT55-88D"], ["WT-R110", "4RT55-110D"], ["WT-R120", "4RT55-110D"]]) {
+    const r = recs("wintpower", 103).find((x) => x.kind === "engine" && x.genset === g && x.model === m);
+    assert.ok(r, g + m);
+    assert.deepEqual(val(r, "disp"), []);
+    assert.deepEqual(val(r, "cyl"), ["4"]);
+    assert.deepEqual(val(r, "bore"), ["105 × 125"]);
+  }
+  const keep = row("wintpower", 103, "| WT-R100 | 100/80 | 90/72 | ≤218 | R6105ZDS | 6 | 105 | 125 | 6.49 | Mechinical | 2500*980*1450 | 1050");
+  assert.deepEqual(val(keep, "disp"), ["6.49"]);
+});
+
+test("(nhóm 5) jinlongteng n101 KTA38-GA ô gộp '6×159×159': bỏ xi lanh, GIỮ bore 159 × 159 và dung tích 37.8", () => {
+  const r = row("jinlongteng-fujian", 101, "| JCC798 | 580 | 725 | 638 | 798 | KTA38-GA | 647 | 711 | 211 | 161 | 6×159×159 | 37.8 | 14.5:1 | 135 | 200 | JLT634B(600KW) | S5L1D-H4(600KW) | 6200*2200*2550 (No fuel tank) | 9500 | 4550*1700*2320 (No fuel tank) | 6750");
+  assert.deepEqual(val(r, "cyl"), []);
+  assert.deepEqual(val(r, "bore"), ["159 × 159"]);
+  assert.deepEqual(val(r, "disp"), ["37.8"]);
+});
+
+test("(nhóm 6) weiman n110 QSKT19-G3 ô gộp '6×170×170': bỏ bore, GIỮ xi lanh 6 và dung tích 19.0", () => {
+  const r = row("weiman-fujian", 110, "| WT-C729 | 530 | 663 | 583 | 729 | QSKT19-G3 | 574 | 634 | 206 | 139.11 | 6×170×170 | 19.0 | 16.0:1 | TC | More data");
+  assert.deepEqual(val(r, "bore"), []);
+  assert.deepEqual(val(r, "cyl"), ["6"]);
+  assert.deepEqual(val(r, "disp"), ["19.0"]);
+});
+
+test("(nhóm 8) victory n114 ba dòng WP4D66: bỏ bore, GIỮ 4 xi lanh và 4.16 L", () => {
+  for (const line of [
+    "| V45F | 50 | 40 | 50 | 45 | 56 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020",
+    "| V55F | 50 | 50 | 63 | 55 | 69 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020",
+    "| V55F | 60 | 50 | 63 | 55 | 69 | WP4D66E201 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1150"]) {
+    const r = row("victory-generator", 114, line);
+    assert.deepEqual(val(r, "bore"), []);
+    assert.deepEqual(val(r, "cyl"), ["4"]);
+    assert.deepEqual(val(r, "disp"), ["4.16"]);
+  }
+});
+
+test("(nhóm 3, 4, 7) giữ nguyên: wintpower 6126A-260DE, N4105ZDS, 4YT23-20D vẫn có dung tích", () => {
+  const w = row("wintpower", 103, "| WT-R17 | 17/13 | 15/12 | ≤247 | 4YT23-20D | 4 | 85 | 90 | 2.04 | Mechinical | 2000*950*1450 | 680");
+  assert.deepEqual(val(w, "disp"), ["2.04"]);
+  const g = recs("wintpower", 103).filter((x) => x.kind === "engine" && /6126A-260DE|N4105ZDS/.test(x.model || ""));
+  assert.ok(g.length && g.every((x) => val(x, "disp").length === 1));
 });
