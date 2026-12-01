@@ -87,7 +87,7 @@ test("Không bỏ: dòng tự khớp hình học (N3), không chắc ô nào sai
   const c = eng("depco-power", 2273).find((r) => r.model === "CURSOR13TE3A.S551");     // 12.88 khớp 1 NCC khác: không chắc
   assert.equal(spec(c, "disp"), "12.88"); assert.equal(spec(c, "bore"), "130 X 150");
   const y = eng("yunding-jiangsu", 2008).find((r) => r.model === "WP6D152E310");       // sai xi lanh (9): ghi nhận, không sửa ở PR này
-  assert.equal(spec(y, "disp"), "6.75"); assert.equal(spec(y, "cyl"), "9");
+  assert.equal(spec(y, "disp"), "6.75"); assert.equal(spec(y, "cyl"), undefined); // 9 xi lanh đã bỏ ở dropspec-cyl (suppliers/dropspec-cyl.test.mjs)
   const f = eng("fukangsi-yangzhou", 2002).find((r) => r.model === "YC6TD780L-D20");   // 16.35 ↔ 152 × 180 (5 NCC): không chắc
   assert.equal(spec(f, "disp"), "16.35"); assert.ok(spec(f, "bore"));
   const b = eng("bdadl-shanghai", 128).find((r) => r.model === "6M33D506E310");        // chỉ khác số đông
