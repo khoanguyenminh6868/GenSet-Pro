@@ -1,0 +1,8 @@
+ncc	n	bang	model	vai	truong	nhan	so_doc	so_o_cot_cua_model	cot_model	cot_so_doc
+mhiet	105	13	S6A3-PTA	engine	disp	Displacement	14.60	18.56	3	2
+mhiet	105	13	S6A3-PTA	engine	genset	Model	SEP475	SEP570	3	2
+mhiet	105	13	S6R-PTA	engine	disp	Displacement	18.56	24.51	4	3
+mhiet	105	13	S6R-PTA	engine	genset	Model	SEP570	SEP730	4	3
+mhiet	105	13	S12A2-PTA	engine	disp	Displacement	24.51	33.92	5	4
+mhiet	105	13	S12A2-PTA	engine	genset	Model	SEP730	SEP1000	5	4
+mwm	1040	87	V12 K1	engine	weight	Dry weight genset	11,700	11,200	3	4
