@@ -593,6 +593,8 @@ function Invoke-Job {
     $j = [IO.File]::ReadAllText($Job, $Utf8) | ConvertFrom-Json
     $script:Lane = $j.lane
     $sigs = @($j.sigs)
+    # Gán ngay: lượt ném lỗi giữa chừng vẫn có danh sách yêu cầu trong tóm tắt (Send-RunLog).
+    $script:RunSigs = $sigs
     $reqs = try { Get-Requests (Get-PendingRetry) } catch { Log "Không đọc được hàng chờ: $($_.Exception.Message)"; [ordered]@{} }
     $mine = [ordered]@{}; foreach ($s in $sigs) { if ($reqs.Contains($s)) { $mine[$s] = $reqs[$s] } }
     $code = 0
@@ -622,7 +624,7 @@ function Invoke-Job {
         }
     }
     if ($mine.Count) { try { Send-Unanswered $mine $reason } catch { Log "Không báo được lỗi về web: $($_.Exception.Message)" } }
-    $script:RunSigs = $sigs; $script:RunReason = [string]$reason
+    $script:RunReason = [string]$reason
     return [int]$code
 }
 
