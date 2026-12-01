@@ -155,7 +155,7 @@ export function mdOf({ group = "cyl", counts, rows }, before = null) {
   }
   if (GROUP_DEF[group].note) {
     const left = rows.filter((r) => r.left);
-    lines.push("", `Dòng "còn N nguồn … chưa tính": ${left.length} model (nguồn thiếu đơn vị ${left.reduce((m, r) => m + r.left.unit, 0)} ở ${left.filter((r) => r.left.unit).length} model; số chưa đọc chắc được ${left.reduce((m, r) => m + r.left.number, 0)} ở ${left.filter((r) => r.left.number).length} model).`);
+    lines.push("", `Dòng "còn N nguồn … chưa tính": ${left.length} model (nguồn thiếu đơn vị ${left.reduce((m, r) => m + r.left.unit, 0)} ở ${left.filter((r) => r.left.unit).length} model; số chưa đọc chắc được ${left.reduce((m, r) => m + r.left.number, 0)} ở ${left.filter((r) => r.left.number).length} model; lý do khác ${left.reduce((m, r) => m + (r.left.other || 0), 0)} ở ${left.filter((r) => r.left.other).length} model).`);
     for (const r of left.sort((a, b) => (a.key < b.key ? -1 : 1))) lines.push(`- ${r.model}: ${STD.dispLeftText(r.left)}`);
   }
   if (group === "cyl") {

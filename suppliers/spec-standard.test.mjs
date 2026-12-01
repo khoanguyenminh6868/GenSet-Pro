@@ -119,8 +119,8 @@ test("đăng vào bảng riêng spec_std: dòng id / part / hash / data, doc ngu
 
 // Q2 bước 5 (Khoa duyệt 30/11/2026): mỗi giá trị của doc động cơ / đầu phát / BĐK ghi `ids` (NCC ghi giá trị) và `maker`.
 test("ids: mọi giá trị có NCC ghi id NCC thật, sắp xếp, không trùng, đúng bằng số đếm suppliers; doc tổ máy không ghi", async () => {
-  const { isPartMaker } = await import("./spec-standard.mjs");
-  let n = 0, makers = 0;
+  const { isPartMaker, MAKER_EXCLUDE } = await import("./spec-standard.mjs");
+  let n = 0, makers = 0, excluded = 0;
   for (const d of docs) {
     if (d.part === "genset") { for (const m of Object.values(d.models)) for (const items of Object.values(m.fields)) for (const it of items) assert.equal(it.ids, undefined); continue; }
     for (const [id, items] of Object.entries(d.fields)) for (const it of items) {
@@ -132,12 +132,16 @@ test("ids: mọi giá trị có NCC ghi id NCC thật, sắp xếp, không trùn
       assert.equal(new Set(it.ids).size, it.ids.length);
       for (const s of it.ids) assert.ok(sup.has(s), `${d.id} ${id} ${s}`);
       const e = { make: d.make };
-      assert.equal(!!it.maker, it.ids.some((s) => isPartMaker(d.part, e, sup.get(s))), `${d.id} ${id}`);
+      const want = it.ids.some((s) => isPartMaker(d.part, e, sup.get(s)));
+      // Ngoại lệ tường minh MAKER_EXCLUDE (01/12/2026): luật chung nói có cờ nhưng chỉ nguồn bị loại là của NCC hãng → không cờ.
+      if (want && !it.maker && it.ids.some((s) => MAKER_EXCLUDE.some((x) => x.part === d.part && x.id === s))) { excluded++; continue; }
+      assert.equal(!!it.maker, want, `${d.id} ${id}`);
       if (it.maker) { assert.equal(it.maker, true); makers++; }
       n++;
     }
   }
   assert.ok(n > 10000 && makers > 100, `${n} giá trị, ${makers} có tờ hãng`);
+  assert.equal(excluded, 19, "19 giá trị không cờ vì MAKER_EXCLUDE: shengdong-dongying n101 (12) + cameo-power n108 / n110 (7)");
 });
 // Việc A bước 5: ô dung tích có số mà bộ chuẩn hoá không đọc chắc được ("22,921 L") không là giá trị, chỉ ghi id NCC ở
 // doc.unread.displacement.

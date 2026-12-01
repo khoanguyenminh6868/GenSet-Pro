@@ -57,7 +57,7 @@ test.describe("có bản chuẩn", () => {
     await expect(page.locator("#catBody dt", { hasText: "Dung tích xi lanh" })).toContainText("bản chuẩn");
     await expect(dl.locator("div")).toHaveCount(2);
     await expect(dl.locator("div").nth(0)).toHaveText("3,92 L (2 nhà cung cấp; nguồn ghi 3,9 L (2), 3,92 L (1), chỉ khác độ làm tròn)");
-    await expect(dl.locator("div").nth(1)).toHaveText("Còn 1 nguồn ghi số không rõ đơn vị, 1 nguồn ghi số chưa đọc chắc được, chưa tính.");
+    await expect(dl.locator("div").nth(1)).toHaveText("Còn 1 nguồn ghi số mà bộ đọc chưa xác định được đơn vị, 1 nguồn ghi số chưa đọc chắc được, 1 nguồn khác, chưa tính.");
   });
 });
 

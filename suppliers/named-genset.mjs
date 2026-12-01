@@ -5,9 +5,9 @@
 // Every function here returns null / leaves a result untouched when the HSMT names no genset make or model: a tender
 // that names none is as before.
 import { norm } from "./verify.mjs";
+import { familyOf } from "./supplier-family.mjs";
 
 const CAT = () => globalThis.GenbidCatalog;
-const BP = () => globalThis.GenbidBidprice;
 
 // ---------- makes ----------
 // Genset makes besides the engine makes of catalog.js (ENGINE_BRANDS): the names HSMT write for the set.
@@ -316,7 +316,7 @@ export function markNamed(result, named, { supOf = () => null, srcText = () => n
     if (hit) c.named = hit;
     else {
       const sup = c.genset?.src?.supplierId ? supOf(c.genset.src.supplierId) : null;
-      const make = c.genset?.make || (sup && sup.role !== "distributor" ? BP()?.familyOf(sup.names?.en, sup.id) : null) || "";
+      const make = c.genset?.make || (sup && sup.role !== "distributor" ? familyOf(sup.names?.en, sup.id) : null) || "";
       c.equivalent = { make, model: c.genset?.model || "" };
     }
     return true;

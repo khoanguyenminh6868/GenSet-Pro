@@ -168,13 +168,26 @@
       for (const id of it.ids) if (typeof id === "string" && !counted.has(id)) unit.add(id);
     }
     const number = new Set((Array.isArray(unread?.displacement) ? unread.displacement : []).filter((id) => typeof id === "string" && !counted.has(id) && !unit.has(id)));
-    const out = { unit: unit.size + oneSource, number: number.size };
-    return out.unit || out.number ? out : null;
+    // Mục bị bỏ vì lý do KHÁC (đơn vị không phải L mà không ghi "thiếu đơn vị", số ngoài dải, lý do mới sau này): không im lặng,
+    // đếm vào loại chung `other` (mục nào đã ở `unit` / `number` không đếm lại). Hôm nay không có ca nào.
+    const other = new Set();
+    let otherOne = 0;
+    for (const it of Array.isArray(fields.displacement) ? fields.displacement : []) {
+      if (!it || (it.missing || []).includes("unit")) continue;
+      if (isLitre(it) && typeof it.value === "number" && Number.isFinite(it.value) && it.value > 0 && it.value <= 400) continue;
+      if (isOne(it)) { otherOne++; continue; }
+      if (!Array.isArray(it.ids)) return null;
+      for (const id of it.ids) if (typeof id === "string" && !counted.has(id) && !unit.has(id) && !number.has(id)) other.add(id);
+    }
+    const out = { unit: unit.size + oneSource, number: number.size, other: other.size + otherOne };
+    return out.unit || out.number || out.other ? out : null;
   };
-  // Dòng ghi dưới nhóm; mỗi loại nói đúng lý do ("22,921 L" có đơn vị, chỉ số không đọc chắc được). Không có gì → "".
+  // Dòng ghi dưới nhóm; mỗi loại nói đúng lý do: bộ đọc chưa xác định được đơn vị (nhiều trang CÓ ghi "L" nhưng lệch cột),
+  // số chưa đọc chắc được ("22,921 L"), hoặc lý do khác (chung). Không có gì → "".
   const dispLeftText = (left) => {
     if (!left) return "";
-    const parts = [left.unit ? `${left.unit} nguồn ghi số không rõ đơn vị` : "", left.number ? `${left.number} nguồn ghi số chưa đọc chắc được` : ""].filter(Boolean);
+    const parts = [left.unit ? `${left.unit} nguồn ghi số mà bộ đọc chưa xác định được đơn vị` : "", left.number ? `${left.number} nguồn ghi số chưa đọc chắc được` : "",
+      left.other ? `${left.other} nguồn khác` : ""].filter(Boolean);
     return parts.length ? `Còn ${parts.join(", ")}, chưa tính.` : "";
   };
 
@@ -196,9 +209,10 @@
   // CHUNG luật so dưới đây; khác dấu thì không trộn bản chuẩn với đường cũ.
   // READERS: mọi tệp mã quyết nội dung bản chuẩn (cùng danh sách `paths` của workflow, test giữ khớp). `web/` là phần trang tự
   // kiểm được (tệp nó tải); bot kiểm cả danh sách trên checkout của nó (Q1-B: kiểm chặt). Test suppliers/spec-readers.test.mjs
-  // tính bao đóng import và đo hàm được gọi khi dựng bản chuẩn: tệp trên đường tính mà thiếu ở đây thì đỏ. web/bidprice.js ở
-  // đây vì familyOf của nó quyết NCC là hãng nào (isEngineMakerOf → cờ `maker`, thông số tờ hãng).
-  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "web/bidprice.js",
+  // tính bao đóng import và đo hàm được gọi khi dựng bản chuẩn: tệp trên đường tính mà thiếu ở đây thì đỏ. suppliers/supplier-family.mjs
+  // ở đây vì familyOf quyết NCC là hãng nào (isEngineMakerOf → cờ `maker`, thông số tờ hãng); hàm này tách khỏi web/bidprice.js
+  // (tệp tính giá, nằm ngoài dấu) để sửa giá không làm lệch dấu.
+  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "suppliers/supplier-family.mjs",
     "suppliers/spec-standard.mjs", "suppliers/spec-fields.json", "suppliers/ratings.mjs", "suppliers/config-bot.mjs", "suppliers/ctl-module.mjs",
     "suppliers/controllers-features.mjs", "suppliers/controllers-features-loai.json", "suppliers/one-source.json", "suppliers/one-source-rules.mjs",
     "suppliers/verify.mjs"];

@@ -394,8 +394,8 @@ test("uncoveredSpecs: analysis lines whose topic no requirement mentions", async
 
 test("syncCheck: Kohler codes (APM403, KH alternators); a Doosan set of an assembler with nothing else named fails", async () => {
   const { syncCheck } = await import("./config-bot.mjs");
-  const BP = globalThis.GenbidBidprice, s = { need: 2, parts: ["engine", "alternator", "controller"], quote: "q" };
-  const fam = { engine: BP.familyOf("Doosan"), alternator: BP.familyOf("KH01721T"), controller: BP.familyOf("APM403") };
+  const { familyOf } = await import("./supplier-family.mjs"), s = { need: 2, parts: ["engine", "alternator", "controller"], quote: "q" };
+  const fam = { engine: familyOf("Doosan"), alternator: familyOf("KH01721T"), controller: familyOf("APM403") };
   assert.deepEqual(fam, { engine: "Doosan", alternator: "Kohler", controller: "Kohler" });
   assert.equal(syncCheck(s, fam, [{ name: "Rehlko", fam: "Kohler" }]).status, "met");
   assert.equal(syncCheck(s, { engine: "Doosan", alternator: null, controller: null }, [{ name: "Xinhengxin", fam: null }]).status, "not_met");

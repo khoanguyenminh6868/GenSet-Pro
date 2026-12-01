@@ -40,6 +40,7 @@ const SKIP = {
   "suppliers/engine-variant.mjs": "gom biến thể động cơ khi xếp cấu hình (lượt Gợi ý)",
   "suppliers/one-source-check.mjs": "bộ kiểm one-source.json; verify.mjs chỉ nạp khi chạy dòng lệnh",
   "bot/genbid-hsmt/sync-pure.js": "hàm thuần của bot đồng bộ (api-budget nạp)",
+  "web/bidprice.js": "tệp tính giá; config-bot nạp để gọi capPick / kvaOf / brandSyncOf… trong lượt Gợi ý. Bản chuẩn KHÔNG gọi hàm nào của nó (familyOf đã tách ra suppliers/supplier-family.mjs, READERS); test chạy thật dưới đây đỏ nếu sau này có hàm của nó được gọi khi dựng bản chuẩn",
 };
 
 // Bao đóng: đi theo `from "x"`, `import "x"` và MỌI tên tệp mã viết trên dòng có import( / require( / createRequire( (gồm
@@ -99,7 +100,8 @@ test("bao đóng của spec-standard.mjs: mỗi tệp ở READERS hoặc ở dan
   }
   // Bộ dò còn thấy những đường nạp đã biết (hỏng bộ dò thì phép kiểm trên thành xanh giả).
   for (const f of ["suppliers/config-bot.mjs", "suppliers/ratings.mjs", "suppliers/spec-fields.json", "suppliers/controllers-features-loai.json", "suppliers/one-source.json",
-    "web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "web/bidprice.js", "bot/genbid-hsmt/sync-pure.js"]) assert.ok(closure.includes(f), f);
+    "web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "suppliers/supplier-family.mjs", "bot/genbid-hsmt/sync-pure.js"]) assert.ok(closure.includes(f), f);
+  assert.ok(closure.includes("web/bidprice.js"), "web/bidprice.js còn trong bao đóng (ở SKIP)");
 });
 
 // Tệp trang nạp (đọc bản chuẩn chạy trong cùng trang) mà không quyết nội dung bản chuẩn.
@@ -107,6 +109,7 @@ const PAGE_SKIP = {
   "web/busy.js": "vòng xoay chờ",
   "web/shim.js": "đăng nhập, đọc / ghi Supabase; chỉ chuyển dòng của api/specstd.js cho trang",
   "web/catalog-worker.js": "dựng danh mục (đường cũ) ở luồng nền; mã đọc nó chạy là web/catalog.js",
+  "web/bidprice.js": "màn Giá gợi ý / giá vốn; bản chuẩn không gọi hàm nào của nó (familyOf đã tách ra suppliers/supplier-family.mjs)",
 };
 
 test("tệp script / worker web/index.html nạp: ở READERS hoặc ở danh sách bỏ qua có lý do", () => {
@@ -147,7 +150,7 @@ test("chạy thật: mọi tệp có hàm được gọi khi dựng bản chuẩ
     if (rel.startsWith("..") || path.isAbsolute(rel) || rel.endsWith(".test.mjs")) continue;
     called.add(rel);
   }
-  // Phép đo còn thấy đường đã biết, kể cả đường qua web/bidprice.js (isEngineMakerOf → supplierFamily → familyOf).
-  for (const f of ["suppliers/spec-standard.mjs", "suppliers/config-bot.mjs", "web/catalog.js", "web/spec-norm.js", "web/bidprice.js"]) assert.ok(called.has(f), `không đo được ${f}`);
+  // Phép đo còn thấy đường đã biết, kể cả đường qua tệp nhỏ supplier-family.mjs (isEngineMakerOf → supplierFamily → familyOf).
+  for (const f of ["suppliers/spec-standard.mjs", "suppliers/config-bot.mjs", "web/catalog.js", "web/spec-norm.js", "suppliers/supplier-family.mjs"]) assert.ok(called.has(f), `không đo được ${f}`);
   assert.deepEqual([...called].filter((f) => !READERS.includes(f)).sort(), [], "tệp trên đường tính bản chuẩn mà thiếu ở READERS");
 });
