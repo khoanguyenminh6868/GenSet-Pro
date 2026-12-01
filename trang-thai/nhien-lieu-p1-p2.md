@@ -1,0 +1,7 @@
+- 2026-12-01 (UTC): XONG phần mã P1 + P2 nhiên liệu diesel. PR NHÁP #1294 (nhánh `nhien-lieu-p1-p2`, đầu 7e1dcd48, đã gộp main ae8f5e26). Không merge.
+- Kết quả: +1.777 bản ghi `fuel: "diesel"` (A 952 = 892 báo cáo + 60 supermaly; D 825 đúng báo cáo); 0 bản ghi khí / xăng đổi; spec-diff 0 đổi ngoài fuel; verify 0 lỗi; quality --check không xấu đi.
+- Bản chuẩn `genset.fuel` 665 → 1.858 doc (7 doc kaihua thành "diesel + gas").
+- Báo cáo: `nghiem-thu/nhien-lieu-p1-p2.md` + `nhien-lieu-p1-p2.tsv` + `nhien-lieu-p1-p2-ban-chuan.tsv`.
+- CI PR #1294: suppliers / web / spec-diff / server đều pass. Worktree `wt-nhien-lieu` đã gỡ.
+- Cần điều phối: đo top 30 (kỳ vọng P1 ra 3 / vào 2 ở gói xăng; gói diesel 0).
+- Chờ Khoa: kaihua 7 doc "diesel + gas" (đề xuất giữ); supermaly +60 (đề xuất giữ); 5 cột Volvo có tần số dính mã (đề xuất chưa thêm).
