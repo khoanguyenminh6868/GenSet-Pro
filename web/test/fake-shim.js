@@ -119,6 +119,10 @@
   // `sup` như shim.js (ghi vào lần gọi khi bật; dữ liệu giả trả nguyên, có `ids` thì có).
   window.genbidSpecStd = async (part, fields, has, sup = false) => {
     (gb.specstd ||= []).push({ part, fields: clone(fields), has, ...(sup ? { sup: true } : {}) });
+    // Ca lỗi tải (spec-std-loi.spec.mjs): patch.specstdHang = không bao giờ xong; patch.specstdFailCalls = [chỉ số lần gọi (từ 0)
+    // ném lỗi HTTP như shim.js thật]; patch.specstdFailStatus (mặc định 500) là mã trong câu lỗi.
+    if (patch.specstdHang) return new Promise(() => {});
+    if (patch.specstdFailCalls?.includes(gb.specstd.length - 1)) throw { message: `specstd ${part}: HTTP ${patch.specstdFailStatus || 500}` };
     const rows = patch.specstd?.[part];
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
     return clone(rows);
@@ -132,6 +136,9 @@
     await seeded;
     (gb.specstdMeta ||= []).push(head ? "head" : "full");
     let m = patch.specstdMeta;
+    // patch.specstdMetaRaw / specstdHeadRaw: trả NGUYÊN giá trị này (chuỗi, mảng, null…) cho lần đọc đầy đủ / phần đầu, như API trả thân lạ.
+    if (head && "specstdHeadRaw" in patch) return clone(patch.specstdHeadRaw);
+    if (!head && "specstdMetaRaw" in patch) return clone(patch.specstdMetaRaw);
     if (m === "fail" || (head && patch.specstdHeadFail)) throw { message: "Không đọc được dấu bản chuẩn (server thử)." };
     const auto = () => Object.fromEntries(Object.keys(gb.colls.supplier || {}).map((id) => [id, { u: gb.stamps.supplier?.[id] }]));
     if (m === undefined) m = { v: 1, state: "done", at: "auto", readers: DEFAULT_READERS, ahead: [], suppliers: "auto" };

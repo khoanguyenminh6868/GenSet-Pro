@@ -4164,13 +4164,13 @@ function specStdOf(part) {
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();
     for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) { Object.assign(cur.fields, r.fields); if (r.unread) cur.unread = { ...cur.unread, ...r.unread }; } else m.set(r.key, { ...r, fields: { ...r.fields } }); }
-    specStdStamp[part] = { meta, readers, moved: !!meta && (!head || head.at !== meta.at || head.state !== meta.state) };
+    specStdStamp[part] = { meta, readers, moved: !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state) };
     specStd[part] = m;
     catStdRedraw(part);
-  })().catch(() => { specStd[part] = "error"; if (specStdErr[part]) catStdRedraw(part); });
+  })().catch(() => { specStd[part] = "error"; specStdErr[part] ||= "load"; catStdRedraw(part); });
   return null;
 }
-const specStdErr = {}; // part → "stamp" khi lỗi nằm ở việc đọc dấu / băm mã đọc
+const specStdErr = {}; // part → "stamp" khi lỗi nằm ở việc đọc dấu / băm mã đọc, "load" khi lỗi ở việc tải nhóm
 // Dấu của lần tải mỗi phần: { meta, readers, moved }. Kiểm theo luật CHUNG GenbidSpecStd.stampCheck (bot dùng cùng luật) với
 // NCC trang đang có (supAll + updated_at, như catSig): NCC đổi sau lần đăng bản chuẩn (Tìm NCC ghi lên web, lượt đăng dở), mã
 // đọc web/* khác mã đã dựng bản chuẩn, dấu đang "writing" / chưa có → KHÔNG dùng bản chuẩn cho cả màn (không trộn hai đường).
@@ -4195,7 +4195,8 @@ const SPEC_STD_WHY = { none: "Chưa có bản chuẩn.", writing: "Bản chuẩn
 const SPEC_STD_TAIL = "Màn hiện số chép nguyên văn từ bảng của nhà cung cấp, chưa gộp theo bản chuẩn. Tải lại trang để kiểm lại.";
 // Dòng ghi rõ khi bản chuẩn khác dấu hoặc không đọc được dấu (màn hiện số nguyên văn như trước).
 function catStdNoteHtml(part) {
-  if (specStd[part] === "error") return specStdErr[part] ? h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>` : "";
+  if (specStd[part] === "error") return specStdErr[part] === "stamp" ? h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`
+    : h`<div class="note">Không tải được bản chuẩn từ máy chủ (lỗi mạng hoặc phiên đăng nhập); màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
   const c = specStd[part] instanceof Map ? specStdCheck(part) : null;
   if (!c || c.ok) return "";
   const n = c.stale.length;
