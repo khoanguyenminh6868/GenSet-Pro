@@ -1,6 +1,7 @@
 import { makeDb, installFetch, fresh, mkReq, call } from "./harness.mjs";
 import { test, mock, beforeEach, afterEach } from "node:test";
 import assert from "node:assert/strict";
+import { createRequire } from "node:module";
 
 let db, undo;
 beforeEach(() => { db = makeDb(); undo = installFetch(db); mock.method(console, "warn", () => {}); });
@@ -62,6 +63,29 @@ test("Gói không có technicalSpecs (chưa phân tích, lỗi) vẫn được g
   assert.deepEqual(rows.find((r) => r.id === "E1").data, { status: "error", error: "hết hạn", _lite: true });
   assert.deepEqual(rows.find((r) => r.id === "E2").data, { status: "done", result: { keyFacts: {} }, _lite: true });
   assert.deepEqual(rows.find((r) => r.id === "E3").data.result.technicalSpecs, []);
+});
+
+test("Không có dòng công suất: giữ dòng đầu có chữ để bản _lite kết luận rỗng / không rỗng giống bản đầy đủ", async () => {
+  const P = createRequire(import.meta.url)("../../../bot/genbid-hsmt/sync-pure.js");
+  const mk = (technicalSpecs, keyInfo = { bidName: "Gói máy phát", notifyNo: "IB1" }) => ({ status: "done", result: { keyInfo, technicalSpecs } });
+  const cases = {
+    cheXuong: mk(specs(["Điện áp", "400/230 V"], ["Tần số", "50 Hz"])),     // có chữ, không phải công suất
+    toanTrong: mk(specs(["", null], [" ", "-"])),                              // không có chữ nào
+    chiMotDong: mk([{}, null, { item: "Động cơ", requirement: "Diesel" }]),   // dòng có chữ đứng sau dòng rỗng
+    mangRong: mk([]),
+    congSuat: mk(specs(["Công suất", "500 kVA"], ["Điện áp", "400 V"])),
+  };
+  for (const [id, d] of Object.entries(cases)) db.put("analysis", id, d);
+  const rows = (await get(await fresh("lite.js"), { coll: "analysis" })).jsonBody;
+  for (const [id, d] of Object.entries(cases)) {
+    const lite = rows.find((r) => r.id === id).data;
+    assert.equal(!!P.analysisEmpty(lite.result), !!P.analysisEmpty(d.result), `${id}: _lite và bản đầy đủ phải cùng kết luận`);
+  }
+  const keep = (id) => rows.find((r) => r.id === id).data.result.technicalSpecs;
+  assert.deepEqual(keep("cheXuong"), specs(["Điện áp", "400/230 V"]), "chỉ một dòng, không phải cả bảng");
+  assert.deepEqual(keep("toanTrong"), []);
+  assert.deepEqual(keep("chiMotDong"), [{ item: "Động cơ", requirement: "Diesel" }]);
+  assert.deepEqual(keep("congSuat"), specs(["Công suất", "500 kVA"]), "có dòng công suất thì giữ như cũ, không thêm dòng khác");
 });
 
 test("Phần tử technicalSpecs null / thiếu trường không làm hỏng cả trang", async () => {

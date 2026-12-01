@@ -1150,7 +1150,8 @@ function unwrapAnalysis(raw) {
 }
 
 // ---------- Bản phân tích RỖNG (Khoa 01/12/2026: "Đã phân tích" mà 0 mục, 0 thông số thì là lỗi) ----------
-// Rỗng = đúng dạng ANALYSIS_SHAPE nhưng không có gì đọc từ hồ sơ: keyInfo không có giá trị nào, generatorSets không có số
+// Rỗng = đúng dạng ANALYSIS_SHAPE nhưng không có gì đọc từ hồ sơ: keyInfo không có giá trị nào (ngoài bidName, notifyNo,
+// investor, procuringEntity chép từ đề bài), generatorSets không có số
 // công suất nào, và mọi danh sách (technicalSpecs, contractTerms, qualificationRequirements, highlights, requiredDocuments,
 // restrictiveClauses, questionsForClarification) không có mục nào có chữ. Một mình summary KHÔNG đủ (agent hay viết
 // "không đọc được tệp..." vào đó). Kiểm TRƯỚC khi bot tự thêm highlights (withNormHighlights).
@@ -1162,9 +1163,12 @@ const hasText = (v) => typeof v === "string" ? v.trim() !== "" && !/^(null|undef
   : Array.isArray(v) ? v.some(hasText)
   : isPlainObj(v) ? Object.values(v).some(hasText) : false;
 const POWER_KEYS = ["primeKva", "standbyKva", "primeKw", "standbyKw"];
+// Bốn trường định danh của keyInfo là thứ agent chép được từ đề bài mà không đọc hồ sơ: một mình chúng không tính là nội dung
+// (đo 01/12/2026 trên 1.300 bản done của doc-cache: 0 bản đổi từ có nội dung sang rỗng). web/index.html ANA_IDENT_KEYS: sửa cả hai.
+const IDENT_KEYS = new Set(["bidName", "notifyNo", "investor", "procuringEntity"]);
 function analysisEmpty(r) {
   if (!isPlainObj(r)) return "result.json không phải một đối tượng phân tích";
-  if (isPlainObj(r.keyInfo) && Object.values(r.keyInfo).some(hasText)) return "";
+  if (isPlainObj(r.keyInfo) && Object.entries(r.keyInfo).some(([k, v]) => !IDENT_KEYS.has(k) && hasText(v))) return "";
   if ([].concat(r.generatorSets || []).some((g) => isPlainObj(g) && POWER_KEYS.some((k) => Number(g[k]) > 0))) return "";
   if (ANALYSIS_LISTS.some((k) => Array.isArray(r[k]) && r[k].some(hasText))) return "";
   const s = typeof r.summary === "string" ? r.summary.trim().replace(/\s+/g, " ") : "";

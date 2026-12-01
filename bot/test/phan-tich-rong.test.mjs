@@ -37,6 +37,14 @@ test("không rỗng: một giá trị bất kỳ là đủ (bản thiếu một 
   assert.equal(P.analysisEmpty({ ...EMPTY, questionsForClarification: ["Hỏi bên mời thầu"] }), "");
 });
 
+test("rỗng: keyInfo chỉ có bốn trường định danh (chép từ đề bài) vẫn là rỗng; thêm trường khác có chữ thì không", () => {
+  const id = { bidName: "Mua máy phát điện", notifyNo: "IB0000000001", investor: "Ban A", procuringEntity: "Bên B" };
+  assert.match(P.analysisEmpty({ ...EMPTY, keyInfo: id }), /bản phân tích rỗng/);
+  assert.match(P.unwrapAnalysis({ ...EMPTY, keyInfo: id }).error, /bản phân tích rỗng/);
+  assert.equal(P.analysisEmpty({ ...EMPTY, keyInfo: { ...id, closingTime: "10:00 ngày 10/12/2026" } }), "");
+  assert.equal(P.analysisEmpty({ ...EMPTY, keyInfo: id, requiredDocuments: ["Giấy phép"] }), "", "mục khác có chữ thì vẫn có nội dung");
+});
+
 test("bọc lớp + rỗng bên trong: gỡ lớp rồi vẫn báo rỗng", () => {
   const u = P.unwrapAnalysis({ status: "done", result: EMPTY, notes: [], analyzedAt: "x", by: "hsmt-worker" });
   assert.equal(u.wrapped, 1);

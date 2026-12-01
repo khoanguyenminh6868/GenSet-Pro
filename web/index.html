@@ -925,14 +925,20 @@ const anaHasText = (v) => typeof v === "string" ? v.trim() !== "" && !/^(null|un
   : typeof v === "number" ? Number.isFinite(v)
   : Array.isArray(v) ? v.some(anaHasText)
   : isObjAnalysis(v) ? Object.values(v).some(anaHasText) : false;
+// keyInfo's four identity fields are what the agent can copy from the tender's title without reading the files: they are
+// not content on their own (same set as IDENT_KEYS in sync-pure.js).
+const ANA_IDENT_KEYS = new Set(["bidName", "notifyNo", "investor", "procuringEntity"]);
+const ANA_EMPTY = "Bản phân tích rỗng: Agent không ghi thông tin chung, thông số, yêu cầu hay điểm cần chú ý nào.";
 function analysisEmptyWhy(a) {
   const r = a?.result;
-  if (!isObjAnalysis(r) || (a._lite && a.basis === "specs")) return "";
-  if (isObjAnalysis(r.keyInfo) && Object.values(r.keyInfo).some(anaHasText)) return "";
+  // A result that is not an object (null, [], "", 0) is as unusable as the bot's check says (analysisEmpty).
+  if (!isObjAnalysis(r)) return "Kết quả phân tích không hợp lệ: result.json không phải một đối tượng phân tích.";
+  if (a._lite && a.basis === "specs") return "";
+  if (isObjAnalysis(r.keyInfo) && Object.entries(r.keyInfo).some(([k, v]) => !ANA_IDENT_KEYS.has(k) && anaHasText(v))) return "";
   if ([].concat(r.generatorSets || []).some((g) => isObjAnalysis(g) && ["primeKva", "standbyKva", "primeKw", "standbyKw"].some((k) => Number(g[k]) > 0))) return "";
   // Highlights the bot adds itself (noise / fuel limits) need figures from the tender, so they are content too.
   if (ANA_LISTS.some((k) => Array.isArray(r[k]) && r[k].some(anaHasText))) return "";
-  return "Bản phân tích rỗng: Agent không ghi thông tin chung, thông số, yêu cầu hay điểm cần chú ý nào.";
+  return ANA_EMPTY;
 }
 const unwrapMemo = new WeakMap();
 function analysisOf(key) {
@@ -2635,6 +2641,7 @@ async function openBcdgFile(path, name) {
 const actBar = (label, info, btns, id = "", cls = "ok", row = "") => h`<div class="row actbar ${row}"><span class="chip ${cls}">${label}</span><span class="muted small"${raw(id ? ` id="${id}"` : "")}>${info}</span><div class="spacer"></div>${raw(btns)}</div>`;
 function analysisTabHtml(t) {
   const s = analysisState(t), a = analysisOf(t._key);
+  const reqErr0 = s !== "requested" && analysisReqError(t._key);
   const head = s === "done"
     ? h`<div class="row"><span class="chip ok">Đã phân tích</span>${raw(a.basis === "notice" ? '<span class="chip warn">Sơ bộ, từ thông báo mời thầu</span>' : a.basis === "specs" ? '<span class="chip warn">Chỉ thông số kỹ thuật (Chương V)</span>' : "")}<span class="muted small">lúc ${fmtDate(a.analyzedAt)}</span><div class="spacer"></div><button class="btn sm primary" data-act="reanalyze" data-key="${t._key}">Phân tích lại</button></div>`
     : s === "running" ? progress("AI đang đọc hồ sơ và phân tích. Hồ sơ dài có thể mất vài phút.")
@@ -2642,13 +2649,14 @@ function analysisTabHtml(t) {
       ? h`<div class="note row">${raw(progress(""))}<span style="flex:1;min-width:200px">Đã gửi yêu cầu phân tích</span></div>`
       : waitHtml("Đang chờ Agent phân tích...", state.analysisreq[t._key].requestedAt))
     : s === "error" ? (a?.status === "done"
-      ? h`<div class="note err row"><span style="flex:1;min-width:200px">${analysisEmptyWhy(a)} (lúc ${fmtDate(a.analyzedAt)}). Bấm Phân tích lại để Agent đọc lại hồ sơ.</span><button class="btn sm primary" data-act="reanalyze" data-key="${t._key}">Phân tích lại</button></div>`
+      // One line: the last failed request's reason when there is one (it already says why the new result was refused), else why the saved one is empty.
+      ? h`<div class="note err row"><span style="flex:1;min-width:200px">${reqErr0 ? `Agent chưa phân tích được: ${reqErr0}` : `${analysisEmptyWhy(a)} (lúc ${fmtDate(a.analyzedAt)})`}. Bấm Phân tích lại để Agent đọc lại hồ sơ.</span><button class="btn sm primary" data-act="reanalyze" data-key="${t._key}">Phân tích lại</button></div>`
       : h`<div class="note err row"><span style="flex:1;min-width:200px">Phân tích lần đầu bị lỗi: ${a.error || ""}</span><button class="btn sm primary" data-act="retry" data-key="${t._key}">Retry</button></div>`)
     : s === "nodocs" ? h`<div class="row"><span class="muted small">Gói này chưa có hồ sơ mời thầu.</span><div class="spacer"></div><button class="btn primary" data-act="reanalyze" data-key="${t._key}">Phân tích ngay</button></div>`
     : s === "skip" ? h`<div class="row"><div class="spacer"></div><button class="btn primary" data-act="reanalyze" data-key="${t._key}">Phân tích ngay</button></div>`
     : h`<div class="note">${a?.basis === "notice" ? "Đã có tệp HSMT. Gói này đang chờ đến lượt phân tích lại đầy đủ; bên dưới là bản sơ bộ từ thông báo mời thầu." : "Gói này chưa được phân tích."}</div>`;
-  const reqErr = s !== "requested" && analysisReqError(t._key);
-  const errNote = reqErr ? h`<div class="note warn">Agent chưa phân tích được: ${reqErr}</div>` : "";
+  const reqErr = reqErr0 && !(s === "error" && a?.status === "done") ? reqErr0 : "";
+  const errNote = reqErr ?h`<div class="note warn">Agent chưa phân tích được: ${reqErr}</div>` : "";
   // What the analysis could not read (scanned pages left out, missing chapters) and what the worker's check of the
   // quotes found: shown, so a partial analysis does not look complete (Khoa, 2026-10-27).
   const notes = [].concat(a?.notes || []).filter(Boolean);
