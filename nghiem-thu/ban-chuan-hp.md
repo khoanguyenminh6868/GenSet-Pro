@@ -1,7 +1,7 @@
 # Bản chuẩn ghi số HP của ô kW/Hp và cặp kW / tốc độ (ban-chuan-hp)
 
 ## Tóm tắt (01/12/2026 UTC)
-- **XONG, chờ CI.** PR NHÁP #1307, nhánh `ban-chuan-hp` (gốc `origin/main` 440913c3, đầu d98b2160). Không merge.
+- **XONG, CI xanh** (suppliers + server, 21:51Z). PR NHÁP #1307, nhánh `ban-chuan-hp` (gốc `origin/main` 440913c3, đầu d98b2160). Không merge.
 - Sửa `suppliers/spec-standard.mjs` (+ `spec-standard-check.mjs`, test mới `suppliers/ban-chuan-hp.test.mjs`, một dòng
   `suppliers/CLAUDE.md`). KHÔNG sửa `web/spec-norm.js`, `catalog.js`, `config-bot.mjs`, `std-engine.mjs`, `stamp-gate.mjs`, tệp màn
   Thông số. config-bot không import spec-standard → `normFig` / `modelFacts` / `candidates` không chạm.
