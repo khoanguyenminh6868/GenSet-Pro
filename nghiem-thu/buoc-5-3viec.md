@@ -20,7 +20,7 @@
 
 ## CI
 
-(đang chờ)
+Đọc lúc khoảng 00:30Z ngày 01/12/2026, head `6c94e26a`: **4 qua, 0 đỏ, 1 bỏ qua, 2 còn đang chạy (`web`, `suppliers`)**. Đã qua: `api`, `server`, Vercel (Ignored Build Step), Vercel Preview Comments. Kết quả hai job còn lại CHƯA biết; job `suppliers` chạy cả `spec-readers.test.mjs` (test chạy thật chậm), lần đầu trên Linux, cần xem cả thời gian.
 
 ## Việc A: chi tiết
 - Mã: `spec-standard.mjs` (`UNREAD_FIELDS`, `Bag.skip` / `unread`, `doc.unread.displacement`), `spec-std.js` (`dispLeftOf`, `dispLeftText`, `groupOf` trả `note`), `api/specstd.js` (cột `unread` chỉ khi `sup=1`), `index.html` (gộp `unread` giữa các lượt tải, in dòng), `spec-std-compare.mjs` (2 cột TSV mới).
