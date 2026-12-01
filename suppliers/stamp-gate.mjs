@@ -6,8 +6,9 @@
 //   Q1-C = 20 phút: chờ bản chuẩn mới đăng xong.
 // Module nhẹ, KHÔNG import config-bot / spec-standard (config-bot sẽ import tệp này; spec-stamp.mjs dùng readersOf).
 // Nối vào lượt bot qua std-engine.mjs stdForRun / config-bot prep (buoc-5-goi-y-doc-chuan), CHỈ khi cờ GENBID_STD_ENGINE=1
-// (mặc định tắt: không có gì ở đây chạy khi bot chạy). Ca chỉ lệch NCC: Q1-A (bỏ NCC) mâu thuẫn câu Khoa 30/11 ~22:20Z ("dấu
-// vẫn lệch → chạy đường cũ") nên là lựa chọn GENBID_STD_STALE (mặc định "old" = đường cũ cả lượt; "drop" = Q1-A), chờ Khoa.
+// (mặc định tắt: không có gì ở đây chạy khi bot chạy). Ca chỉ lệch NCC: K4 (Khoa 01/12/2026) = cả lượt chạy đường cũ, không bỏ
+// NCC, không trộn; bot KHÔNG dùng `gate.drop` / câu "chạy không có N nhà cung cấp" của noteOf (giữ ở đây vì spec-stamp.test
+// kiểm luật so dấu; lựa chọn GENBID_STD_STALE "drop" đã bỏ hẳn ở std-engine.mjs).
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";

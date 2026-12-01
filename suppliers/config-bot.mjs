@@ -2135,7 +2135,8 @@ function twinFacts(e, ef, facts) {
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
-  // std: Map khoá động cơ → SE.engineStd (bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null = như main.
+  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null =
+  // như main. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
   const inRange = (x) => x != null && x >= cap.value * band.low && x <= cap.value * band.high + 1e-9;
@@ -2303,7 +2304,6 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         const cnt = (v) => { const m = String(v ?? "").match(/\d{1,2}/); return m ? Number(m[0]) : null; };
         const ownC = [...(u.specs || []).filter((f) => f.key === "cyl").map((f) => cnt(f.value)), ...(u.line ? CAT.cellsOf(u.line).filter((c) => /^\s*(?:\d{1,2}\s*[.\-]\s*[VL]|[VL]\s*-?\s*\d{1,2})\s*$/i.test(c)).map(cnt) : [])].filter((x) => x != null);
         // No cell of its own: the engine's count the suppliers agree on by the majority rule, when there is one.
-        // Cờ BẬT + model có số xi lanh trong bản chuẩn: giá trị đứng đầu của bản chuẩn thay số đông / mọi nguồn.
         // Cờ BẬT + model có số xi lanh trong bản chuẩn: lá phiếu từ doc (stdVotes), CÙNG luật (số đông, không có thì mọi số).
         const sdCyl = ownC.length || !sx?.cyl ? null : stdAll("cyl");
         const eMaj = ownC.length ? null : sdCyl ? stdMaj(sdCyl, "cyl") : majOf(rf.filter((f) => f.key === "cyl").map((f) => [f, cylOf(f.value, f)]));
