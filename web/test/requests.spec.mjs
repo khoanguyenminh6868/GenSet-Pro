@@ -31,11 +31,12 @@ test.describe("gói có tệp HSMT, bot đang chạy", () => {
     await openApp(page, "#goi/" + RICH);
     await openTab(page, "analysis");
     await page.locator('#dbody [data-act="reanalyze"]').click();
+    // Chữ "Đã gửi yêu cầu phân tích" chỉ hiện 3 giây sau khi bấm: kiểm TRƯỚC khi đi một vòng oneReq (đi qua webreq.js thật).
+    await expect(page.locator("#dbody")).toContainText("Đã gửi yêu cầu phân tích");
     const { item, saved } = await oneReq(page, "analysisreq");
     expect(item).toEqual({ key: RICH, notifyNo: RICH, bidName: tender(RICH).bidName });
     expect(saved).toMatchObject({ notifyNo: RICH, bidName: tender(RICH).bidName, from: "web" });
     expect(Date.parse(saved.requestedAt)).toBeGreaterThan(0);
-    await expect(page.locator("#dbody")).toContainText("Đã gửi yêu cầu phân tích");
     // Sau 3 giây: "Đang chờ Agent phân tích..." kèm thời gian chờ.
     await expect(page.locator("#dbody")).toContainText("Đang chờ Agent phân tích", { timeout: 8000 });
     await expect(page.locator("#dbody [data-since]")).toHaveText("(vừa gửi)");

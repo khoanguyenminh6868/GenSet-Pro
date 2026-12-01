@@ -6,12 +6,20 @@ import { SB_URL } from "./_supabase.js";
 
 // Spec rows that name the power: capacityOf in index.html reads the tender's power from them.
 const POWER = /công suất|capacity|power|kva|kw/i, POWER_N = /\d\s*(kva|kw)\b/i;
+// Same test as the page's anaHasText (index.html) and the bot's hasText: does a value hold any text or number.
+const hasText = (v) => typeof v === "string" ? v.trim() !== "" && !/^(null|undefined|n\/a|-+)$/i.test(v.trim())
+  : typeof v === "number" ? Number.isFinite(v)
+  : Array.isArray(v) ? v.some(hasText)
+  : v && typeof v === "object" ? Object.values(v).some(hasText) : false;
 const LITE = {
   analysis(d) {
     // Marked _lite even with nothing left out, so the page keeps it on the device like the others.
     const specs = d?.result?.technicalSpecs;
     if (!Array.isArray(specs)) return { ...d, _lite: true };
-    const keep = specs.filter((x) => POWER.test(`${x?.item || ""} ${x?.requirement || ""}`) && POWER_N.test(String(x?.requirement || ""))).slice(0, 3);
+    let keep = specs.filter((x) => POWER.test(`${x?.item || ""} ${x?.requirement || ""}`) && POWER_N.test(String(x?.requirement || ""))).slice(0, 3);
+    // No power row: keep the first row that holds any text, so the page still sees that the analysis is not empty
+    // (it calls an analysis with no value anywhere an error; the whole copy must give the same answer as the full one).
+    if (!keep.length) { const one = specs.find(hasText); if (one) keep = [one]; }
     return { ...d, _lite: true, result: { ...d.result, technicalSpecs: keep } };
   },
 };

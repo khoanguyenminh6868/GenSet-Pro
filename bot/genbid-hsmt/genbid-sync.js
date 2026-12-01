@@ -2215,7 +2215,8 @@ async function runFinish() {
       await post(rows);
       lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: ${rows.length > 1 ? "đã gửi" : err ? "lỗi: " + err : "không có kết quả"}`);
     } catch (e) {
-      await post([reqDoc(`Kết quả không hợp lệ: ${e.message}`)]).catch(() => {});
+      // Agent ghi cả error.txt lẫn result.json không dùng được: result.json được xét trước, nên câu lý do của agent đi kèm.
+      await post([reqDoc(`Kết quả không hợp lệ: ${e.message}${err ? ` (agent ghi: ${err})` : ""}`)]).catch(() => {});
       lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: lỗi ${e.message}`);
     }
   }
