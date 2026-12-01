@@ -6,7 +6,19 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { records, diff, fullText, swaps, verify, checkSpec, markdown, loadSide, run, briefOf } from "./spec-diff.mjs";
+import { records, diff, fullText, swaps, verify, checkSpec, markdown, loadSide, run, briefOf, fuelDiff, fuelLine } from "./spec-diff.mjs";
+
+test("fuelDiff: đếm riêng bản ghi đổi fuel / fuelFrom, không đụng số \"khác\" của diff", () => {
+  const rec = (model, fuel, fuelFrom) => ({ supplierId: "s", n: 1, table: 0, row: 0, kind: "engine", model, ...(fuel ? { fuel, fuelFrom } : {}) });
+  const a = new Map([["k1", rec("A")], ["k2", rec("B")], ["k3", rec("C", "gas", "T")], ["k4", rec("D", "gas", "B")], ["k5", rec("E")]]);
+  const b = new Map([["k1", rec("A", "diesel", "A")], ["k2", rec("B", "diesel", "D")], ["k3", rec("C")], ["k4", rec("D", "gas", "B")], ["k6", rec("F", "diesel", "A")]]);
+  const fd = fuelDiff([a, b]);
+  assert.deepEqual(fd, { n: 3, moves: { "∅→diesel/A": 1, "∅→diesel/D": 1, "gas/T→∅": 1 } });
+  assert.match(fuelLine(fd), /^- fuel đổi: 3 bản ghi \(∅→diesel 2, khác 1\)/);
+  assert.equal(fuelLine(fuelDiff([a, a])), "");
+  assert.equal(diff(a, a).changed, 0);
+  assert.equal(diff(new Map([["k1", rec("A")]]), new Map([["k1", rec("A", "diesel", "A")]])).changed, 0);
+});
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), REPO = path.join(HERE, "..");
 // Bên giả: fromSupplier trả đúng danh sách bản ghi đã cho của NCC.
