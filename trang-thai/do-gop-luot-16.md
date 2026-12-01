@@ -1,0 +1,6 @@
+- 01/12/2026 ~14:50 UTC: XONG đo gộp lượt 16 cho PR nháp #1297 (tach-khoa-caterpillar), đầu nhánh 416dd3b1 (khớp đầu khoá), gốc main 155604fa (main nay ada98bd4, chỉ đường cờ / bot, không đo lại; merge-tree sạch).
+- Kết luận về số đo: MERGE ĐƯỢC. Sau ghép theo khoá bỏ dấu chấm: 0 đổi điểm, 0 dòng vào `all`, 0 chưa giải thích, 0 lượt lỗi (996 lượt).
+- `all`: 18 dòng RA, cả 18 là rise-power n108: C1.5 (DE13.5E3) 14, C15 LC6115F 3, C15 LC6114D 1; loại bởi luật dung tích / xi lanh, đúng với thông số thật (1,5 L 3 xi lanh; 15,2 L 6 xi lanh). `dropped` +18 khớp.
+- Top 30: 50 lượt, 17 ra / 17 vào (16 hệ quả dòng C1.5 / C15 ra, 1 hoà biên hạng 30 IB2400110579#0), 0 đổi điểm; còn lại chỉ đổi thứ tự hoà (250 lượt `all`, 33 lượt top).
+- `modelFacts`: chỉ 3 khoá đổi tên + CATC15 tách đôi; còn lại y hệt.
+- Báo cáo: `nghiem-thu/do-gop-luot-16.md` + `-pr.tsv` + `-all.tsv`. Không có câu chờ Khoa; không bị chặn.
