@@ -8,24 +8,11 @@
   - (4) ô gộp: **333 giá trị `bore` + 333 `cyl`** (gordon 55, jinlongteng 128, weiman 140, changchai 6, jet n109 4); 0 dòng mâu thuẫn ô xi lanh riêng (không dòng nào có ô riêng).
   - (5) victory n114: **16 bản ghi** khối N2 không còn `bore` 105 × 120 (so với lượt trước; main vốn không có).
   - Phần lượt trước giữ nguyên: 361 cặp hoàn tất (số đường kính cũ giữ), 495 cặp thêm (511 − 16 của mục 5).
-- **Soát mục 1 theo trường (TSV `duong-kinh-hanh-trinh-2.tsv`, 258 dòng):**
-
-  | trường | khớp | lệch | không kiểm được |
-  |---|--:|--:|--:|
-  | dầu (ô nguồn, đúng cột, "(L)") | 78 | 0 | 0 |
-  | nước làm mát (ô nguồn, "(L)") | 78 | 0 | 0 |
-  | kích thước (ô nguồn, "(mm)" dòng đơn vị) | 30 | 0 | 0 |
-  | tốc độ (ô nguồn "RPM,r/min") | 2 | 0 | 0 |
-  | dung tích (hình học dòng + NCC khác đúng mã) | 54 (24 hình học + NCC khác, 30 chỉ hình học) | 16 (9 lệch hình học > 5 %, 7 mâu thuẫn NCC khác) | 0 |
-
-  Khối chép victory n114: 0 giá trị mục 1 lọt vào (lượt đi n114 không qua cột tách đôi nào mới; dầu / nước / dung tích của n114 là số main đã đọc, ngoài phạm vi, xem nhánh `cot-chep-lech`).
+- **Soát mục 1 theo trường** (`duong-kinh-hanh-trinh-2.tsv`, 258 dòng; khớp / lệch / không kiểm được): dầu 78 / 0 / 0, nước 78 / 0 / 0, kích thước 30 / 0 / 0, tốc độ 2 / 0 / 0 (đúng ô dưới đúng tiêu đề, đúng đơn vị); dung tích 54 / 16 / 0 (khớp = 24 hình học + NCC khác, 30 chỉ hình học; lệch = 9 hình học > 5 %, 7 mâu thuẫn NCC khác). Khối chép victory n114: 0 giá trị mục 1 lọt vào.
 - **Giá trị cũ đổi: 0.** `cmp.mjs` so từng spec: 361 "đổi" đều là cặp hoàn tất của lượt trước (số đầu = số cũ; 6 dòng koten / repower chỉ khác chữ "mm"). Chuẩn hoá: 1.676 thông số đổi đều là spec mới / cặp hoàn tất.
 - **`build()` (khoá động cơ, số qua spec-norm, `-build.tsv`):** 6.314 → 6.314 khoá. Lần đầu có số: bore 143, xi lanh 28, dung tích 19. Kết luận số đông đổi: bore 42 (đa số từ "1 NCC" → thắng, cùng số), xi lanh 2 (6126-68DE, BF6M1015C-G2A: thêm phiếu cùng số). Thành mâu thuẫn: dung tích 5 (N4105ZDS, N4105ZLDS, 4RT55-88D, 4RT55-110D, 4YT23-20D: đều là số wintpower ở danh sách nghi), bore 14 (13 của lượt trước). `win` chữ: xi lanh 23 khoá, bore 58, dung tích 1 đổi (đếm theo chữ, `candidates` đếm theo số).
 - **Cờ hình học:** `geoKeep` đổi ở 10 khoá có cả dòng tốt lẫn xấu: KTA38-GA 2/0 → 2/1, 4RT55-88D 1/0 → 1/1, 4RT55-110D 1/0 → 1/2 (mới của lượt này) + 7 của lượt trước. `calcL`: 152 → 158 khoá (lượt trước 159; L12V200ZLT-2 nay có dung tích ghi 96,1 nên không tính nữa).
-- **Kỳ vọng đo top 30** (thử `candidates` 12 gói giả, KHÔNG đo toàn bộ): G1, G2, G4, G6, W2, W3, W4: top 30 / dropped giống main. Đổi:
-  - gói "≥ 12 L" quanh 250 kVA: dòng 6126A-260DE (7 dòng) và 6126-42DE (5 dòng) mới bị `ruled: disp` (−600) vì wintpower ghi 10,09 / 11,97 và 9,73 (nghi sai, câu 1, 2 dưới); top 30 thử không đổi.
-  - gói "4 xi lanh": weiman D226B-3 / TD226B-3 thêm `ruled: cyl` (ô gộp ghi 3 xi lanh, đúng). Gói "≥ 6 L": 4RT55-88D vẫn bị loại (cyl), không còn `disp`.
-  - Còn lại chỉ đổi điểm ≤ 2 dòng / gói, thứ tự top 30 có thể đảo ở dòng hoà. Lượt đo của điều phối: soi gói ≥ 10–12 L dải 200–300 kVA (Ricardo/Kofo 6126), gói ghi số xi lanh đúng (weiman, jinlongteng, gordon), gói Cummins KTA38 12 xi lanh.
+- **Kỳ vọng đo top 30** (thử `candidates` 12 gói giả, KHÔNG đo toàn bộ; 7 gói y main): gói "≥ 12 L" ~250 kVA: 6126A-260DE (7 dòng) và 6126-42DE (5 dòng) mới `ruled: disp` −600 vì số wintpower (câu 1, 3 dưới), top 30 thử không đổi; gói "4 xi lanh": weiman D226B-3 / TD226B-3 thêm `ruled: cyl` (đúng, 3 xi lanh); gói "≥ 6 L": 4RT55-88D vẫn loại (cyl). Còn lại đổi điểm ≤ 2 dòng / gói. Soi: gói 10–12 L 200–300 kVA (Kofo 6126), gói số xi lanh có weiman / jinlongteng / gordon, gói KTA38 12 xi lanh.
 - **Kiểm đã chạy:** `verify.mjs` 436 hồ sơ 0 lỗi; `quality --check` đạt, baseline KHÔNG đổi; `node --test suppliers/*.test.mjs` 2.165 / 2.167 (2 skip); `web/test/*.test.mjs` 238 / 238; `bot/test` 183 / 183; test mới `suppliers/duong-kinh-hanh-trinh-2.test.mjs` 11 test (dòng thật mỗi mục + ca âm); `spec-readers.test.mjs` đạt (conversions.js / spec-norm.js / catalog.js đã ở READERS, dấu phiên bản đổi theo băm tệp, không thêm tệp mới). **Chưa chạy:** CI (chưa PR), `spec-diff.yml`, Playwright, dựng `spec_std` thật, đo top 30.
 - **Giá trị nghi sai, chờ Khoa quyết** (đều ĐANG được đọc như nguồn ghi, không tự bỏ):
   1. wintpower n103 6126-42DE / 6126-42D / 6126-68D dung tích 9.73 (6 bản ghi): 6 × 136 × 130 của chính dòng = 11,33 L (lệch 16,5 %), không NCC khác ghi dung tích. → Đề xuất `dropspec` disp (như N1 của dung-tich-285).
