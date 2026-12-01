@@ -69,10 +69,12 @@ test("mecca: nhãn tab 'rời' 50HZ | 60HZ của trang, 'Both 50Hz and 60Hz', tr
   assert.deepEqual(f(5001, "MC138D"), [null]); // "trang 14 trái" không có (50Hz) / (60Hz)
 });
 
-test("gtl-power n105: 'Maximum Power (kw)' của động cơ không thành standby của tổ máy; prime 15 kW của tổ máy giữ nguyên", () => {
+test("gtl-power n105: 'Maximum Power (kw)' của động cơ không thành standby của tổ máy; prime 15 kW một ô cho hai model không gán (Q3a)", () => {
   const rs = recs("gtl-power", 105);
   assert.ok(rs.length >= 3);
-  assert.deepEqual(rs.find((r) => r.genset === "PWUG15" && r.kind === "engine").power, { prime: { kW: 15 } });
+  // gan-theo-vi-tri-cot (Khoa 01/12/2026 Q3a, phương án mặc định "không đọc"): "| Prime Power (kw) | 15" là MỘT ô dưới dòng model hai cột
+  // "| Model | PWUG15 | FWUG15": nguồn không nói ô đó của cột nào, nên không gán (trước đây gán cho cột đầu PWUG15).
+  assert.equal(rs.find((r) => r.genset === "PWUG15" && r.kind === "engine").power, null);
   for (const r of rs) assert.equal(r.power?.standby, undefined, `${r.genset} ${r.model}`);
 });
 
