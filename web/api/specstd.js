@@ -17,6 +17,9 @@ const PARTS = new Set(["engine", "alternator", "controller", "genset"]);
 const FIELD_RE = /^[a-z][a-z0-9_]{0,39}$/;
 export const PAGE = 1000, MAX_FIELDS = 12, MAX_FROM = 100000;
 const KEEP = ["value", "unit", "cond", "missing", "suppliers", "origin"];
+// Trường mà doc có thể mang `unread.<trường>` (id NCC bị bỏ hẳn vì không đọc chắc được số; spec-standard.mjs UNREAD_FIELDS):
+// chỉ trả cùng `sup=1` (cùng loại thông tin với `ids`) và chỉ khi dòng có.
+const UNREAD = new Set(["displacement"]);
 
 export function queryOf(q) {
   const part = String(q.part || "");
@@ -29,7 +32,8 @@ export function queryOf(q) {
   const from = Math.max(0, parseInt(q.from, 10) || 0);
   if (from > MAX_FROM) return { error: "from" };
   // Bí danh f_<trường> để khỏi đụng các cột id / hash / model / make.
-  const select = ["id", "hash", "model:data->model", "make:data->make", ...fields.map((f) => `f_${f}:data->fields->${f}`)].join(",");
+  const select = ["id", "hash", "model:data->model", "make:data->make", ...fields.map((f) => `f_${f}:data->fields->${f}`),
+    ...(q.sup === "1" ? fields.filter((f) => UNREAD.has(f)).map((f) => `u_${f}:data->unread->${f}`) : [])].join(",");
   let qs = `select=${select}&part=eq.${part}&hash=neq.gone&order=id`;
   if (has) qs += `&data->fields->${has}=not.is.null`;
   return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1", sup: q.sup === "1" };
@@ -40,6 +44,7 @@ export function rowOf(x, fields, full = false, sup = false) {
   const out = { id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), hash: x.hash, model: x.model ?? null, make: x.make ?? null, fields: {} };
   const keep = sup ? KEEP_SUP : KEEP;
   for (const f of fields) if (Array.isArray(x[`f_${f}`])) out.fields[f] = full ? x[`f_${f}`] : x[`f_${f}`].map((it) => slim(it, keep));
+  for (const f of fields) if (sup && Array.isArray(x[`u_${f}`])) (out.unread ||= {})[f] = x[`u_${f}`];
   return out;
 }
 

@@ -279,16 +279,25 @@ function fieldFor(part, sp, n) {
 // giá trị đó (sắp xếp; không có NCC thì không có khoá), để bên đọc tính được HỢP NCC khi gộp giá trị (một NCC ghi hai cách chỉ
 // đếm một lần) và bỏ phiếu của NCC bị lọc. `suppliers` (= số id) giữ nguyên cho mã đang đọc. Doc tổ máy là của một NCC nên
 // không ghi (`ids` luôn là chính NCC của doc).
+// `unread` (doc động cơ; việc A bước 5, Khoa 30/11/2026): trường ở UNREAD_FIELDS mà ô nguồn có số nhưng bộ chuẩn hoá bỏ hẳn
+// vì không đọc chắc được số ("22,921 L": phẩy là thập phân hay hàng nghìn) → id các NCC bị bỏ, để màn "Thông số" nói còn bao
+// nhiêu nguồn chưa tính. Không phải giá trị (không vào `fields`). Mục thiếu ĐƠN VỊ vẫn nằm trong `fields` với missing "unit".
+export const UNREAD_FIELDS = new Set(["displacement"]);
 class Bag {
-  constructor({ withIds = false } = {}) { this.m = new Map(); this.withIds = withIds; }
+  // `excl(supplierId, n)` (chỉ doc có danh sách loại trừ cờ `maker`, MAKER_EXCLUDE): nguồn bị loại không tính vào cờ; mỗi giá trị
+  // mang `_mk` (id NCC còn nguồn không bị loại) tới `markMaker`, nơi xoá nó trước khi tính băm.
+  constructor({ withIds = false, excl = null } = {}) { this.m = new Map(); this.withIds = withIds; this.excl = excl; this.skipped = new Map(); }
+  skip(fid, supplierId) { if (supplierId) (this.skipped.get(fid) || this.skipped.set(fid, new Set()).get(fid)).add(supplierId); }
+  unread() { return this.skipped.size ? Object.fromEntries([...this.skipped.keys()].sort(cmp).map((f) => [f, [...this.skipped.get(f)].sort(cmp)])) : null; }
   add(fid, r, src) {
     const key = stable([fid, typeof r.value === "string" ? joinKey(r.value) : r.value, r.unit, r.cond, [...r.missing].sort()]);
     let e = this.m.get(key);
-    if (!e) this.m.set(key, (e = { fid, value: r.value, unit: r.unit, cond: r.cond, missing: [...r.missing].sort(), first: null, suppliers: new Set() }));
+    if (!e) this.m.set(key, (e = { fid, value: r.value, unit: r.unit, cond: r.cond, missing: [...r.missing].sort(), first: null, suppliers: new Set(), mk: new Set() }));
     const pos = src ? stable([src.supplierId, src.n, src.table, src.row]) : "";
     if (src && (!e.first || pos < e.first.pos)) e.first = { pos, raw: r.raw ?? null, src, rawJoined: !!r.rawJoined, joinedLines: r.joinedLines ?? null };
     if (!src && !e.first) e.first = { pos: "", raw: r.raw ?? null, src: null };
     if (src?.supplierId) e.suppliers.add(src.supplierId);
+    if (src?.supplierId && !(this.excl && this.excl(src.supplierId, src.n))) e.mk.add(src.supplierId);
   }
   fields() {
     const out = {};
@@ -307,6 +316,7 @@ class Bag {
         if (e.first?.src) o.src = e.first.src;
         o.suppliers = e.suppliers.size;
         if (this.withIds && e.suppliers.size) o.ids = [...e.suppliers].sort(cmp);
+        if (this.excl) o._mk = [...e.mk].sort(cmp);
         return o;
       }).sort((a, b) => b.suppliers - a.suppliers || cmp(stable(a.value), stable(b.value)) || cmp(stable(a.cond), stable(b.cond)) || cmp(stable(a.missing), stable(b.missing)));
     }
@@ -393,7 +403,10 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
         audit?.({ part, ...ctx, u, sp, n, fid: "bearing", value: b.num, rules: ["o-do-tu-o-kich-tu"] });
       }
     }
-    if (r.drop) { audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: r.drop }); continue; }
+    if (r.drop) {
+      if (UNREAD_FIELDS.has(f.id) && r.drop.split("+").includes("number")) bag.skip(f.id, u.supplierId);
+      audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: r.drop }); continue;
+    }
     // A value corrected by a listed exception (fixspec): raw is the text of the source, not the corrected figure.
     r.raw = sp.fixed?.from ?? sp.value;
     if (sp.fixed) r.rules = [...r.rules, "fixspec"];
@@ -519,18 +532,41 @@ function addOneSource(fields, picked) {
 }
 
 // Cờ "có tờ của hãng ghi" (Q2 của bước 5, Khoa duyệt 30/11/2026): `maker: true` khi một NCC của `ids` là HÃNG của chính
-// phần đó: role engine_maker / alternator_maker / controller_maker đúng phần VÀ hãng của model có trong tên / thương hiệu / id
-// của NCC (cùng luật `isEngineMakerOf` của config-bot, luật A; dấu "-" trong tên hãng coi như dấu cách: "Leroy-Somer" ↔
-// leroy-somer-fuzhou). NCC tổ máy / lắp ráp (kể cả bảng "Datasheet: …" họ lưu), hãng ghi model hãng khác, model chưa rõ
-// hãng: không tính. Không có cờ = không có tờ của hãng (khoá chỉ ghi khi đúng, bớt dung lượng).
+// phần đó: role engine_maker / alternator_maker / controller_maker đúng loại của doc, VÀ model chưa rõ hãng (`make` rỗng,
+// Khoa 30/11/2026) hoặc hãng của model có trong tên / thương hiệu / id của NCC (cùng luật `isEngineMakerOf` của config-bot,
+// luật A; dấu "-" trong tên hãng coi như dấu cách: "Leroy-Somer" ↔ leroy-somer-fuzhou). NCC tổ máy / lắp ráp (kể cả bảng
+// "Datasheet: …" họ lưu) và hãng ghi model ĐÃ RÕ là của hãng khác: không tính. Không có cờ = không có tờ của hãng (khoá chỉ
+// ghi khi đúng, bớt dung lượng).
 const MAKER_ROLE = { engine: "engine_maker", alternator: "alternator_maker", controller: "controller_maker" };
 export function isPartMaker(part, e, s) {
-  if (!s || s.role !== MAKER_ROLE[part]) return false;
-  return isEngineMakerOf({ make: String(e?.make || "").replace(/[-_]+/g, " ") }, { ...s, role: "engine_maker" });
+  if (!s || !MAKER_ROLE[part] || s.role !== MAKER_ROLE[part]) return false;
+  const make = String(e?.make || "").replace(/[-_]+/g, " ");
+  if (!make.split(" / ").some((m) => m.trim())) return true;
+  return isEngineMakerOf({ make }, { ...s, role: "engine_maker" });
 }
+// Ngoại lệ TƯỜNG MINH của cờ `maker` (Khoa 01/12/2026, soát độc lập PR #1289; luật chung `isPartMaker` giữ nguyên): nguồn
+// (NCC + số nguồn n + loại doc) mà NCC vai hãng nhưng trang là trang của THỨ KHÁC, nên giá trị đọc từ nguồn đó KHÔNG tính vào cờ
+// (giá trị vẫn ở bản chuẩn và vẫn có `ids`; chỉ không có `maker`). Giá trị còn nguồn khác của NCC đó không bị loại thì vẫn có cờ.
+// Thêm mục: mở nguồn `suppliers/sources/<id>/<n>.md`, dán dòng nguyên văn, ghi ngày Khoa chốt. Test `maker-exclude.test.mjs`.
+export const MAKER_EXCLUDE = [
+  { id: "shengdong-dongying", n: 101, part: "engine", rows: "1FC6 455-6, 1FC6 457-6, JFG700-6 … JFG2000-6 (6300 / 10500 V)",
+    quote: "1FC6系列、JFG系列三相交流同步发电机", why: "bảng của tờ ĐẦU PHÁT (máy phát điện đồng bộ ba pha 1FC6 / JFG) bị đọc thành động cơ; NCC vai engine_maker nhưng đây không phải thông số động cơ của hãng" },
+  { id: "cameo-power", n: 108, part: "engine", rows: "WP2.3D33E20",
+    quote: "Engine Model | WP2.3D33E20 | WP2.3D40E200 | WP2.3D48E200", why: "trang tổ máy 30 kVA (\"30 Kva Diesel Generator\", SC-28WC): cột Engine Model là động cơ WP của hãng khác, không phải động cơ của cameo" },
+  { id: "cameo-power", n: 110, part: "engine", rows: "D2203, D3300",
+    quote: "Engine Model | D2203 | D1703 | D3300", why: "trang tổ máy 20 kVA (\"20kva Diesel Generator\", SC20JS): cột Engine Model là động cơ của hãng khác, không phải động cơ của cameo" },
+];
+const makerExcl = (part) => {
+  const list = MAKER_EXCLUDE.filter((x) => x.part === part);
+  return list.length ? (sid, n) => list.some((x) => x.id === sid && x.n === n) : null;
+};
 export function markMaker(fields, part, e, byId) {
   const memo = new Map(), isMaker = (id) => (memo.has(id) ? memo.get(id) : memo.set(id, isPartMaker(part, e, byId.get(id))).get(id));
-  for (const items of Object.values(fields)) for (const it of items) if (it.ids?.some(isMaker)) it.maker = true;
+  for (const items of Object.values(fields)) for (const it of items) {
+    const ids = it._mk ?? it.ids; // `_mk`: chỉ nguồn không bị MAKER_EXCLUDE loại (Bag có `excl`)
+    delete it._mk;
+    if (ids?.some(isMaker)) it.maker = true;
+  }
   return fields;
 }
 
@@ -560,7 +596,7 @@ export function standardOf(suppliers, opts = {}) {
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
-      const bag = new Bag({ withIds: true });
+      const bag = new Bag({ withIds: true, excl: makerExcl(part) });
       brandFields(bag, e);
       for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key));
@@ -570,6 +606,8 @@ export function standardOf(suppliers, opts = {}) {
       markMaker(fields, part, e, byId);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));
       const doc = { id: `${part}:${e.key}`, part, key: e.key, model: e.model, make: e.make || null, suppliers: [...e.suppliers].sort(), fields };
+      const unread = bag.unread();
+      if (unread) doc.unread = unread;
       doc.hash = hashOf(doc);
       docs.push(doc);
     }

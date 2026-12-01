@@ -184,6 +184,36 @@ test("dispOf gộp làm tròn: 12,78 / 12,8; 45,8 / 45,84 / 45,842; số NCC = h
   assert.deepEqual(S.GROUPS.disp, { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true });
 });
 
+test("dispLeftOf: NCC thiếu đơn vị / số không đọc chắc được mà chưa tính; mỗi NCC một lần, đã tính thì không đếm", () => {
+  const f = disp([12.78, ["a", "b"]]);
+  f.displacement.push({ value: 12, missing: ["unit"], suppliers: 2, ids: ["b", "c"] }, { value: 13, missing: ["unit"], suppliers: 2, ids: ["c", "d"] });
+  const unread = { displacement: ["a", "d", "e"] };
+  assert.deepEqual(S.dispLeftOf(f, unread), { unit: 2, number: 1, other: 0 }, "c, d thiếu đơn vị; e chỉ không đọc được; a, b đã tính");
+  assert.equal(S.groupOf("disp", f, String, unread).note, "Còn 2 nguồn ghi số mà bộ đọc chưa xác định được đơn vị, 1 nguồn ghi số chưa đọc chắc được, chưa tính.");
+  assert.equal(S.groupOf("disp", f).note, "Còn 2 nguồn ghi số mà bộ đọc chưa xác định được đơn vị, chưa tính.");
+  assert.equal(S.groupOf("disp", disp([12.78, ["a"]]), String, { displacement: ["e"] }).note, "Còn 1 nguồn ghi số chưa đọc chắc được, chưa tính.");
+  // Không có gì bị bỏ, hay mọi NCC bị bỏ đều đã tính: không có dòng, nhóm y như cũ.
+  assert.equal("note" in S.groupOf("disp", disp([12.78, ["a"]]), String, { displacement: ["a"] }), false);
+  // Một nguồn internet thiếu đơn vị là một nguồn chưa tính.
+  const o = disp([12.78, ["a"]]);
+  o.displacement.push({ value: 12, missing: ["unit"], suppliers: 0, origin: "one-source" });
+  assert.deepEqual(S.dispLeftOf(o), { unit: 1, number: 0, other: 0 });
+  // Lý do KHÁC (hôm nay 0 ca): mục không thiếu đơn vị mà cũng không hiện (đơn vị khác L, lý do mới, số ngoài dải) không được im lặng;
+  // đếm vào loại chung "nguồn khác", mỗi NCC một lần, NCC đã tính / đã ở loại khác không đếm lại.
+  const x = disp([12.78, ["a"]]);
+  x.displacement.push({ value: 12, unit: "L", missing: ["lydo-moi"], suppliers: 2, ids: ["a", "p", "q"] }, { value: 5000, unit: "cc", suppliers: 1, ids: ["q", "r"] },
+    { value: 900, unit: "L", suppliers: 1, ids: ["s"] }, { value: 11, missing: ["unit"], suppliers: 1, ids: ["p"] }, { value: 9, unit: "L", missing: ["lydo-moi"], suppliers: 0, origin: "one-source" });
+  assert.deepEqual(S.dispLeftOf(x, { displacement: ["r", "t"] }), { unit: 1, number: 2, other: 3 }, "p thiếu đơn vị; r, t không đọc được; q, s khác; a đã tính; một nguồn internet khác");
+  assert.equal(S.groupOf("disp", x, String, { displacement: ["r", "t"] }).note, "Còn 1 nguồn ghi số mà bộ đọc chưa xác định được đơn vị, 2 nguồn ghi số chưa đọc chắc được, 3 nguồn khác, chưa tính.");
+  assert.equal(S.dispLeftText({ unit: 0, number: 0, other: 2 }), "Còn 2 nguồn khác, chưa tính.");
+  // Mục khác không có ids (bản chuẩn cũ): không đoán số.
+  assert.equal(S.dispLeftOf({ displacement: [{ value: 12.78, unit: "L", suppliers: 1, ids: ["a"] }, { value: 5000, unit: "cc", suppliers: 1 }] }), null);
+  // Bản chuẩn cũ không có ids: không đoán số.
+  assert.equal(S.dispLeftOf({ displacement: [{ value: 12.78, unit: "L", suppliers: 1 }] }, { displacement: ["e"] }), null);
+  // Không còn số lít (trang giữ đường cũ): không có dòng.
+  assert.equal(S.dispLeftOf({ displacement: [{ value: 12, missing: ["unit"], suppliers: 1, ids: ["c"] }] }, unread), null);
+});
+
 test("oldDispNum đọc số lít từ chữ nguyên văn và nhãn cột", () => {
   for (const [t, l, n] of [["12.78", "Displacement (L)", 12.78], ["3,3 L", "Displacement", 3.3], ["22,921 L", "Displacement", 22.921], ["8.9L", "", 8.9],
     ["418cc", "Displacement", 0.418], ["660 cc", "", 0.66], ["50000", "cm3", 50], ["2,156", "Displacement (cc)", 2.156], ["296", "Displacement (cc)", 0.296], ["2.5 L", "cm3", 2.5],
