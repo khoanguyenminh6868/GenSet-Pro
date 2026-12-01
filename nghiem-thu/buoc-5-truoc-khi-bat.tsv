@@ -1,0 +1,44 @@
+co_che	dong_co	truong	all_ra	all_vao	so_luot	top30_ra	top30_vao	ncc_ban_chuan_them
+C7	SC9D340D2	disp	243	0	8	12	0	jlmech-wuhan
+D1	N485D	disp	90	0	23	6	0	yongcai-elecmama=2.156
+D5	N4105ZDS	disp	80	0	7	11	0	powerpack=4.15
+D1	NTA855GA	compr	69	0	10	2	0	kanpor-fuan=15
+C7	YC6A245LD21	disp	62	0	6	2	0	jlmech-wuhan
+D1	QC480D	disp	55	0	15	9	0	yongcai-elecmama=1.809
+D1	QC385D	disp	48	0	13	24	0	yongcai-elecmama=1.532
+D1	F2L912	disp	48	0	4	2	0	kanpor-fuan=1.88
+C7	YC6TD780LD20	disp	43	0	4	7	0	jlmech-wuhan
+C7	YC6B205LD20	disp	41	0	2	4	0	jlmech-wuhan
+D1	KTA50G9	compr	32	0	1	2	0	kanpor-fuan=13.9
+D1	404D22G1	disp	29	0	22	2	0	koten-power=2.21
+C7	YC6TD840LD20	disp	29	0	7	4	0	jlmech-wuhan
+C6	F4L912	disp	0	29	2	0	2	
+D5	N4105ZLDS	disp	25	0	6	5	0	powerpack=4.15
+D1	F4L912T	disp	19	0	3	0	0	kanpor-fuan=3.77
+C7	YC4D90ZD20	disp	17	0	4	1	0	jlmech-wuhan
+C7	YC6C1020D31	disp	17	0	1	3	0	jlmech-wuhan
+D1	2V88	disp	16	0	16	1	0	mingbang-mbkl=0.87
+D1	CA4DF212D	compr	0	14	2	0	3	acepow-fuan=17
+D5	NEF67TM7S502	disp	12	0	6	2	0	powerpack=6.7
+D1	6BTAA59G12	compr	0	10	3	0	4	kanpor-fuan=17
+D5	CURSOR87TE4S550	disp	10	0	10	10	0	powerpack=8.7
+D5	R24MSFS0140A01	disp	10	0	8	5	0	powerpack=2.4
+D1	4DX2365D	compr	9	0	2	2	0	acepow-fuan=17
+D5	R24MSFS0131A01	disp	9	0	7	3	0	powerpack=2.4
+D1	2V92	disp	7	0	7	0	0	jet-power=0.996 cameo-power=0.997
+D1	S6RPTA	disp	0	7	1	0	1	mhiet=18.56
+D1	BF6L913CADG	disp	6	0	3	1	0	kanpor-fuan=6.128
+D1	CA4DF109D	compr	4	0	4	0	0	acepow-fuan=17
+D5	R38MSNS0166A02	disp	4	0	2	2	0	powerpack=3.76
+D5	R24MAFS0123A01	disp	3	0	3	0	0	powerpack=2.4
+D1	QSKTAA19G3	disp	3	0	2	1	0	kanpor-fuan=18.9
+C6	F3L912	disp	0	2	2	0	0	
+D5	R38MSNS0155A02	disp	2	0	1	0	0	powerpack=3.76
+C7	YC2115ZD	disp	2	0	1	1	0	jlmech-wuhan
+D1	BF6L913ADG	disp	2	0	1	0	0	kanpor-fuan=6.128
+D1	192F(E)	compr	2	0	2	2	0	zc-power=19
+D1	F4L912	disp	1	0	1	0	0	kanpor-fuan=4.086
+D1	4G33	compr	1	0	1	0	0	changchai=18.5
+D1	186FA(E)	compr	1	0	1	1	0	zc-power=19
+D1	B5186F(E)	compr	1	0	1	0	0	bison-zhejiang=19
+D1	192F	compr	1	0	1	0	0	xinhengxin-fujian=19.5
