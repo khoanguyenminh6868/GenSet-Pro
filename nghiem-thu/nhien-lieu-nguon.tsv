@@ -1,0 +1,1248 @@
+ncc	n	dong	cls	inTab	label	val	kinds	text
+bertoli	101	69	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	diesel	diesel	Fuel: diesel
+bertoli	101	343	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Methane / GPL /	gas+lpg	Fuel: Methane / GPL /
+bertoli	102	67	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Petrol or Diesel	diesel+gasoline	Fuel : Petrol or Diesel
+bison-zhejiang	101	99	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	102	103	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	103	112	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0# or -10# light diesel oil 0#	diesel	| Fuel Type | 0# or -10# light diesel oil 0#
+bison-zhejiang	104	106	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	105	100	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	107	103	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	108	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#(summer), -10#(winter), diesel oil	diesel	| Fuel type | 0#(summer), -10#(winter), diesel oil
+bison-zhejiang	109	100	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	110	103	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+bison-zhejiang	113	104	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#(summer), -10#(winter), diesel oil	diesel	| Fuel type | 0#(summer), -10#(winter), diesel oil
+byc-power	101	131	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0# (summer) -10# (winter) -35# (cold) diesel	diesel	| Fuel Type | 0# (summer) -10# (winter) -35# (cold) diesel
+calsion-hefei	101	117	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	123	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	129	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	135	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	141	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	147	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	153	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	159	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	101	165	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	117	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	123	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	129	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	135	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	141	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	147	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	153	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+calsion-hefei	103	159	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+camda-generator	101	260	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Biogas	biogas	| Fuel Type | Biogas
+camda-generator	102	257	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Biogas	biogas	| Fuel Type | Biogas
+camda-generator	103	240	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Natural Gas / LPG / Biogas	biogas+gas+lpg	| Fuel Type | Natural Gas / LPG / Biogas
+camda-generator	104	187	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Natural gas / Biogas / LPG	biogas+gas+lpg	| Fuel Type | Natural gas / Biogas / LPG
+camda-generator	108	159	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel | Cummins Engine Technical Manual	diesel	| Fuel Type | Diesel | Cummins Engine Technical Manual
+camda-generator	109	153	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel | Cummins Engine Technical Manual	diesel	| Fuel Type | Diesel | Cummins Engine Technical Manual
+camda-generator	141	122	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Natural Gas	gas	| Fuel | Natural Gas
+cameo-power	127	128	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Gasoline | Gasoline | Gasoline	gasoline	| Fuel Type | Gasoline | Gasoline | Gasoline
+cooltech-shanghai	2001	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2002	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2003	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2004	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2005	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2006	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2007	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2008	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2009	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2010	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2011	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2012	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2013	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2014	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cooltech-shanghai	2015	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+cummins-inc	2002	6	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+depco-power	166	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4B3.9-G1 | Fuel | Diesel
+depco-power	167	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	168	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HT4.3-G22 | Fuel | Diesel
+depco-power	169	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	170	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2206C-E13TAG2 | Fuel | Diesel
+depco-power	2001	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G3 | Fuel | Diesel
+depco-power	2002	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G3 | Fuel | Diesel
+depco-power	2011	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DPC-DE883 | Fuel | Diesel
+depco-power	2012	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DPC-DE881 | Fuel | Diesel
+depco-power	2013	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4TNV98T-GGE | Fuel | Diesel
+depco-power	2014	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4TNV98-GGE | Fuel | Diesel
+depco-power	2015	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4TNV84T-GGE | Fuel | Diesel
+depco-power	2016	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4TNV88-GGE | Fuel | Diesel
+depco-power	2017	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D510E311 | Fuel | Diesel
+depco-power	2018	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D510E311 | Fuel | Diesel
+depco-power	2019	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D385E201 | Fuel | Diesel
+depco-power	2020	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP12D317E201 | Fuel | Diesel
+depco-power	2021	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D288E201 | Fuel | Diesel
+depco-power	2022	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D264E201 | Fuel | Diesel
+depco-power	2023	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D238E201 | Fuel | Diesel
+depco-power	2024	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D200E201 | Fuel | Diesel
+depco-power	2025	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP6D180E201 | Fuel | Diesel
+depco-power	2026	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP6D158E201 | Fuel | Diesel
+depco-power	2027	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP6D132E201 | Fuel | Diesel
+depco-power	2028	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP4.1D115E201 | Fuel | Diesel
+depco-power	2029	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP4.1D95E201 | Fuel | Diesel
+depco-power	2030	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP4.1D80E201 | Fuel | Diesel
+depco-power	2031	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D58E201 | Fuel | Diesel
+depco-power	2032	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D47E201 | Fuel | Diesel
+depco-power	2033	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D41E201 | Fuel | Diesel
+depco-power	2034	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D30E201 | Fuel | Diesel
+depco-power	2035	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9LF-DA | Fuel | Diesel
+depco-power	2036	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9LF-D | Fuel | Diesel
+depco-power	2037	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9L-DB | Fuel | Diesel
+depco-power	2038	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9L-D | Fuel | Diesel
+depco-power	2039	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S4LF-D | Fuel | Diesel
+depco-power	2040	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S4L-D | Fuel | Diesel
+depco-power	2041	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6H4LF-D | Fuel | Diesel
+depco-power	2042	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6H4L-D | Fuel | Diesel
+depco-power	2043	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6M3L-D | Fuel | Diesel
+depco-power	2044	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6B3L-D | Fuel | Diesel
+depco-power	2045	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6A3L-D | Fuel | Diesel
+depco-power	2046	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4N5LP-D | Fuel | Diesel
+depco-power	2047	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6A3Z-D | Fuel | Diesel
+depco-power	2048	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4M3L-D | Fuel | Diesel
+depco-power	2049	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4B3Z-D | Fuel | Diesel
+depco-power	2050	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YT4B2Z-D | Fuel | Diesel
+depco-power	2051	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4B5-D | Fuel | Diesel
+depco-power	2052	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YT3A2Z-D | Fuel | Diesel
+depco-power	2053	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YT3B2-D | Fuel | Diesel
+depco-power	2054	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9LF-DA | Fuel | Diesel
+depco-power	2055	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9LF-D | Fuel | Diesel
+depco-power	2056	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9L-DB | Fuel | Diesel
+depco-power	2057	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S9L-D | Fuel | Diesel
+depco-power	2058	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S4LF-D | Fuel | Diesel
+depco-power	2059	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6S4L-D | Fuel | Diesel
+depco-power	2060	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6H4LF-D | Fuel | Diesel
+depco-power	2061	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YM6H4L-D | Fuel | Diesel
+depco-power	2062	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6M3L-D | Fuel | Diesel
+depco-power	2063	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6B3L-D | Fuel | Diesel
+depco-power	2064	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6A3L-D | Fuel | Diesel
+depco-power	2065	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4M3L-D88 | Fuel | Diesel
+depco-power	2066	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4M3L-DA | Fuel | Diesel
+depco-power	2067	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR6A3Z-D | Fuel | Diesel
+depco-power	2068	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4M3L-D | Fuel | Diesel
+depco-power	2069	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33D1108E200 | Fuel | Diesel
+depco-power	2070	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26D968E200 | Fuel | Diesel
+depco-power	2071	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 8M33D890E200 | Fuel | Diesel
+depco-power	2072	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26D902E200 | Fuel | Diesel
+depco-power	2073	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26D792E200 | Fuel | Diesel
+depco-power	2074	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33D725E310 | Fuel | Diesel
+depco-power	2075	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33D670E200 | Fuel | Diesel
+depco-power	2076	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33D633E200 | Fuel | Diesel
+depco-power	2077	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33D572E200 | Fuel | Diesel
+depco-power	2078	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D490E310 | Fuel | Diesel
+depco-power	2079	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D440E310 | Fuel | Diesel
+depco-power	2080	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D405E200 | Fuel | Diesel
+depco-power	2081	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP13D385E200 | Fuel | Diesel
+depco-power	2082	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP12D317E200 | Fuel | Diesel
+depco-power	2083	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D320E200 | Fuel | Diesel
+depco-power	2084	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D264E200 | Fuel | Diesel
+depco-power	2085	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D238E200 | Fuel | Diesel
+depco-power	2086	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP10D200E200 | Fuel | Diesel
+depco-power	2087	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP6D167E200 | Fuel | Diesel
+depco-power	2088	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP6D152E200 | Fuel | Diesel
+depco-power	2089	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP6D132E200 | Fuel | Diesel
+depco-power	2090	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP4.1D100E200 | Fuel | Diesel
+depco-power	2091	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222CC | Fuel | Diesel
+depco-power	2092	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222CB | Fuel | Diesel
+depco-power	2093	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222CA | Fuel | Diesel
+depco-power	2094	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222LC | Fuel | Diesel
+depco-power	2095	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222LB | Fuel | Diesel
+depco-power	2096	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222LA | Fuel | Diesel
+depco-power	2097	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP180LB | Fuel | Diesel
+depco-power	2098	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP180LA | Fuel | Diesel
+depco-power	2099	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP158LD | Fuel | Diesel
+depco-power	2100	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP158LC | Fuel | Diesel
+depco-power	2101	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P158LE | Fuel | Diesel
+depco-power	2102	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P158LE-1 | Fuel | Diesel
+depco-power	2103	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP126LB | Fuel | Diesel
+depco-power	2104	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP126CA | Fuel | Diesel
+depco-power	2105	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P126TI-II | Fuel | Diesel
+depco-power	2106	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P126TI | Fuel | Diesel
+depco-power	2107	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P126TI | Fuel | Diesel
+depco-power	2108	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP086LA | Fuel | Diesel
+depco-power	2109	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P086TI | Fuel | Diesel
+depco-power	2110	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P086TI-1 | Fuel | Diesel
+depco-power	2111	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | D1146T | Fuel | Diesel
+depco-power	2112	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | D1146 | Fuel | Diesel
+depco-power	2113	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R-PTAA2 | Fuel | Diesel
+depco-power	2114	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R-PTA2 | Fuel | Diesel
+depco-power	2115	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R-PTA | Fuel | Diesel
+depco-power	2116	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12R-PTAA2 | Fuel | Diesel
+depco-power	2117	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12R-PTA2 | Fuel | Diesel
+depco-power	2118	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12R-PTA | Fuel | Diesel
+depco-power	2119	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12H-PTA | Fuel | Diesel
+depco-power	2120	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12A2-PTA2 | Fuel | Diesel
+depco-power	2121	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12A2-PTA | Fuel | Diesel
+depco-power	2122	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6R-PTA | Fuel | Diesel
+depco-power	2123	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6A3-PTA | Fuel | Diesel
+depco-power	2124	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6A3-PTA | Fuel | Diesel
+depco-power	2125	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6B3-PTA | Fuel | Diesel
+depco-power	2126	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6B-PTA2 | Fuel | Diesel
+depco-power	2127	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6B-PTA | Fuel | Diesel
+depco-power	2128	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6D24TC | Fuel | Diesel
+depco-power	2129	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6D24T | Fuel | Diesel
+depco-power	2130	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6D16T | Fuel | Diesel
+depco-power	2131	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6K-DT | Fuel | Diesel
+depco-power	2132	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4K-DT | Fuel | Diesel
+depco-power	2133	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4S-DT | Fuel | Diesel
+depco-power	2134	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4S | Fuel | Diesel
+depco-power	2135	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4Q2 | Fuel | Diesel
+depco-power	2136	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4L2 | Fuel | Diesel
+depco-power	2137	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G31.1 | Fuel | Diesel
+depco-power	2138	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G32.1 | Fuel | Diesel
+depco-power	2139	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G33.1 | Fuel | Diesel
+depco-power	2140	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G33.1 | Fuel | Diesel
+depco-power	2141	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G34.1 | Fuel | Diesel
+depco-power	2142	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G35.1 | Fuel | Diesel
+depco-power	2143	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G36.1 | Fuel | Diesel
+depco-power	2144	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA12.8-G310.1 | Fuel | Diesel
+depco-power	2145	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA12.8-G31.1 | Fuel | Diesel
+depco-power	2146	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA12.8-G32.1 | Fuel | Diesel
+depco-power	2147	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA11.8-G31 | Fuel | Diesel
+depco-power	2148	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA11.8-G21 | Fuel | Diesel
+depco-power	2149	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA10.4-G22 | Fuel | Diesel
+depco-power	2150	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA10.4-G21 | Fuel | Diesel
+depco-power	2151	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G23 | Fuel | Diesel
+depco-power	2152	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G24 | Fuel | Diesel
+depco-power	2153	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G21 | Fuel | Diesel
+depco-power	2154	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6HTAA6.5-G23 | Fuel | Diesel
+depco-power	2155	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6HTAA6.5-G22 | Fuel | Diesel
+depco-power	2156	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6HTAA6.5-G21 | Fuel | Diesel
+depco-power	2157	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HTAA4.3-G23 | Fuel | Diesel
+depco-power	2158	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HTAA4.3-G22 | Fuel | Diesel
+depco-power	2159	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HTAA4.3-G21 | Fuel | Diesel
+depco-power	2160	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HT4.3-G23 | Fuel | Diesel
+depco-power	2161	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HT4.3-G22 | Fuel | Diesel
+depco-power	2162	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A4K41LD31 | Fuel | Diesel
+depco-power	2163	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A4K41LD | Fuel | Diesel
+depco-power	2164	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A4K41ZD | Fuel | Diesel
+depco-power	2165	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4D35ZD | Fuel | Diesel
+depco-power	2166	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4D35ZD | Fuel | Diesel
+depco-power	2167	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A498BD | Fuel | Diesel
+depco-power	2168	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A498BD | Fuel | Diesel
+depco-power	2169	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A495BD | Fuel | Diesel
+depco-power	2170	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | C490BD | Fuel | Diesel
+depco-power	2171	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | C490BD | Fuel | Diesel
+depco-power	2172	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NC485BD | Fuel | Diesel
+depco-power	2173	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222CC | Fuel | Diesel
+depco-power	2174	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222CB | Fuel | Diesel
+depco-power	2175	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222CA | Fuel | Diesel
+depco-power	2176	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222LC | Fuel | Diesel
+depco-power	2177	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP222LB | Fuel | Diesel
+depco-power	2178	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP180LB | Fuel | Diesel
+depco-power	2179	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP180LA | Fuel | Diesel
+depco-power	2180	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP158LD | Fuel | Diesel
+depco-power	2181	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP158LC | Fuel | Diesel
+depco-power	2182	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P158LE | Fuel | Diesel
+depco-power	2183	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP126LB | Fuel | Diesel
+depco-power	2184	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P126TI-II | Fuel | Diesel
+depco-power	2185	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P126TI | Fuel | Diesel
+depco-power	2186	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P126TI | Fuel | Diesel
+depco-power	2187	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP086LA | Fuel | Diesel
+depco-power	2188	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P086TI | Fuel | Diesel
+depco-power	2189	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | P086TI-1 | Fuel | Diesel
+depco-power	2190	129	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | DP086TA | Fuel | Diesel
+depco-power	2191	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6WTAA35.1-G31 | Fuel | Diesel
+depco-power	2192	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6WTAA35.1-G32 | Fuel | Diesel
+depco-power	2193	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC33W1150D2 | Fuel | Diesel
+depco-power	2194	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G31 | Fuel | Diesel
+depco-power	2195	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G32 | Fuel | Diesel
+depco-power	2196	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC33W990D2 | Fuel | Diesel
+depco-power	2197	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G33 | Fuel | Diesel
+depco-power	2198	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G38 | Fuel | Diesel
+depco-power	2199	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G34 | Fuel | Diesel
+depco-power	2200	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G39 | Fuel | Diesel
+depco-power	2201	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC27G830D2 | Fuel | Diesel
+depco-power	2202	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G310 | Fuel | Diesel
+depco-power	2203	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC27G755D2 | Fuel | Diesel
+depco-power	2204	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G311 | Fuel | Diesel
+depco-power	2205	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6KTAA25-G36 | Fuel | Diesel
+depco-power	2206	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC25G690D2 | Fuel | Diesel
+depco-power	2207	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA12.8-G31 | Fuel | Diesel
+depco-power	2208	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC25G610D2 | Fuel | Diesel
+depco-power	2209	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA12.8-G32 | Fuel | Diesel
+depco-power	2210	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA11.8-G31 | Fuel | Diesel
+depco-power	2211	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA11.8-G31 | Fuel | Diesel
+depco-power	2212	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC15G500D2 | Fuel | Diesel
+depco-power	2213	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC12E460D2 | Fuel | Diesel
+depco-power	2214	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ETAA11.8-G21 | Fuel | Diesel
+depco-power	2215	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC12E460D2 | Fuel | Diesel
+depco-power	2216	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC13G420D2 | Fuel | Diesel
+depco-power	2217	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC10E380D2 | Fuel | Diesel
+depco-power	2218	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G23 | Fuel | Diesel
+depco-power	2219	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G22 | Fuel | Diesel
+depco-power	2220	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC9D310D2 | Fuel | Diesel
+depco-power	2221	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G24 | Fuel | Diesel
+depco-power	2222	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6DTAA8.9-G21 | Fuel | Diesel
+depco-power	2223	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6HTAA6.5-G23 | Fuel | Diesel
+depco-power	2224	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC7H250D2 | Fuel | Diesel
+depco-power	2225	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC7H205D2 | Fuel | Diesel
+depco-power	2226	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC7H230D2 | Fuel | Diesel
+depco-power	2227	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC7H220D2 | Fuel | Diesel
+depco-power	2228	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC7H230D2 | Fuel | Diesel
+depco-power	2229	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6HTAA6.5-G22 | Fuel | Diesel
+depco-power	2230	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6HTAA6.5-G21 | Fuel | Diesel
+depco-power	2231	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HTAA4.3-G22 | Fuel | Diesel
+depco-power	2232	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC4H180D2 | Fuel | Diesel
+depco-power	2233	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC4H180D2 | Fuel | Diesel
+depco-power	2234	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC4H140D2 | Fuel | Diesel
+depco-power	2235	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HTAA4.3-G23 | Fuel | Diesel
+depco-power	2236	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC4H160D2 | Fuel | Diesel
+depco-power	2237	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HTAA4.3-G21 | Fuel | Diesel
+depco-power	2238	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R2-PTAW-E | Fuel | Diesel
+depco-power	2239	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R2-PTAW | Fuel | Diesel
+depco-power	2240	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R-PTAA2 | Fuel | Diesel
+depco-power	2241	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R-PTA2 | Fuel | Diesel
+depco-power	2242	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S16R-PTA | Fuel | Diesel
+depco-power	2243	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12R-PTAA2 | Fuel | Diesel
+depco-power	2244	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12R-PTA2 | Fuel | Diesel
+depco-power	2245	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12R-PTA | Fuel | Diesel
+depco-power	2246	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12H-PTA | Fuel | Diesel
+depco-power	2247	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12A2-PTA2 | Fuel | Diesel
+depco-power	2248	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | HC12V132ZL-LAG1B | Fuel | Diesel
+depco-power	2249	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S12A2-PTA | Fuel | Diesel
+depco-power	2250	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6R2-PTAA | Fuel | Diesel
+depco-power	2251	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6R2-PTA | Fuel | Diesel
+depco-power	2252	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6R-PTA | Fuel | Diesel
+depco-power	2253	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6A3-PTAA | Fuel | Diesel
+depco-power	2254	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6A3-PTA | Fuel | Diesel
+depco-power	2255	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6B3-PTA | Fuel | Diesel
+depco-power	2256	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6B-PTA2 | Fuel | Diesel
+depco-power	2257	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S6B-PTA | Fuel | Diesel
+depco-power	2258	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4S-DT | Fuel | Diesel
+depco-power	2259	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4S | Fuel | Diesel
+depco-power	2260	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4L2 | Fuel | Diesel
+depco-power	2261	135	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S4L2 | Fuel | Diesel
+depco-power	2262	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V3300-T | Fuel | Diesel
+depco-power	2263	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V3300-T | Fuel | Diesel
+depco-power	2264	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V3300 | Fuel | Diesel
+depco-power	2265	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V2003-T | Fuel | Diesel
+depco-power	2266	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V2203 | Fuel | Diesel
+depco-power	2267	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | D1703 | Fuel | Diesel
+depco-power	2268	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V1505 | Fuel | Diesel
+depco-power	2269	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | D1105 | Fuel | Diesel
+depco-power	2270	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CR16TE1W.S550 | Fuel | Diesel
+depco-power	2271	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CR13TE7W. S550 | Fuel | Diesel
+depco-power	2272	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CR13TE6W. S550 | Fuel | Diesel
+depco-power	2273	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR13TE3A.S551 | Fuel | Diesel
+depco-power	2274	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR13TE2A.S551 | Fuel | Diesel
+depco-power	2275	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR87TE4 | Fuel | Diesel
+depco-power	2276	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF67TE8W.S550 | Fuel | Diesel
+depco-power	2277	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF67TM7.S500 | Fuel | Diesel
+depco-power	2278	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45TM3.S500 | Fuel | Diesel
+depco-power	2279	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45TM2A.S500 | Fuel | Diesel
+depco-power	2280	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45SM2A.S500 | Fuel | Diesel
+depco-power	2281	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45SM1A.S500 | Fuel | Diesel
+depco-power	2282	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S8000AM1.S500 | Fuel | Diesel
+depco-power	2283	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CR16TE1W.S550 | Fuel | Diesel
+depco-power	2284	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CR13TE7W. S550 | Fuel | Diesel
+depco-power	2285	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CR13TE6W. S550 | Fuel | Diesel
+depco-power	2286	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR13TE3A.S551 | Fuel | Diesel
+depco-power	2287	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR13TE2A.S551 | Fuel | Diesel
+depco-power	2288	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR87TE4 | Fuel | Diesel
+depco-power	2289	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CURSOR87TE3 | Fuel | Diesel
+depco-power	2290	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF67TM7.S500 | Fuel | Diesel
+depco-power	2291	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF67TM4.S500 | Fuel | Diesel
+depco-power	2292	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF67TM4.S500 | Fuel | Diesel
+depco-power	2293	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF67TM3A.S500 | Fuel | Diesel
+depco-power	2294	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45TM3.S500 | Fuel | Diesel
+depco-power	2295	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45TM2A.S500 | Fuel | Diesel
+depco-power	2296	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DN1J-45D | Fuel | Diesel
+depco-power	2297	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DM2J-42D | Fuel | Diesel
+depco-power	2298	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DL2-32D | Fuel | Diesel
+depco-power	2299	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DL1-27D | Fuel | Diesel
+depco-power	2300	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DF2-21D | Fuel | Diesel
+depco-power	2301	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DF2-18D | Fuel | Diesel
+depco-power	2302	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DF2D-16D | Fuel | Diesel
+depco-power	2303	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA4DF2-14D | Fuel | Diesel
+depco-power	2304	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4110/125Z-11D | Fuel | Diesel
+depco-power	2305	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX23-90D-HMS20W | Fuel | Diesel
+depco-power	2306	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX22-75D-HMS20W | Fuel | Diesel
+depco-power	2307	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX23-82D | Fuel | Diesel
+depco-power	2308	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX22-75D-HMS20W | Fuel | Diesel
+depco-power	2309	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX21-61D-HMS20W | Fuel | Diesel
+depco-power	2310	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX21-61D-HMS20W | Fuel | Diesel
+depco-power	2311	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX22-60D | Fuel | Diesel
+depco-power	2312	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW92-45D-HMS20W | Fuel | Diesel
+depco-power	2313	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX21-53D | Fuel | Diesel
+depco-power	2314	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW92-42D | Fuel | Diesel
+depco-power	2315	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW91-38D | Fuel | Diesel
+depco-power	2316	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW91-38D | Fuel | Diesel
+depco-power	2317	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW81-28D | Fuel | Diesel
+depco-power	2318	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW81-28D | Fuel | Diesel
+depco-power	2319	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DN1J-45D | Fuel | Diesel
+depco-power	2320	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DM2J-41D | Fuel | Diesel
+depco-power	2321	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DM2J-39D | Fuel | Diesel
+depco-power	2322	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DL2-30D | Fuel | Diesel
+depco-power	2323	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DL2-27D | Fuel | Diesel
+depco-power	2324	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DL1-24D | Fuel | Diesel
+depco-power	2325	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DF2-19D | Fuel | Diesel
+depco-power	2326	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DF2-17D | Fuel | Diesel
+depco-power	2327	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA6DF2D-14D | Fuel | Diesel
+depco-power	2328	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | HC12V132ZL-LAG2B | Fuel | Diesel
+depco-power	2329	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G3B | Fuel | Diesel
+depco-power	2330	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G2B | Fuel | Diesel
+depco-power	2331	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G1A | Fuel | Diesel
+depco-power	2332	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015C-LA G1B | Fuel | Diesel
+depco-power	2333	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015CP-G2B | Fuel | Diesel
+depco-power	2334	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015CP-G1B | Fuel | Diesel
+depco-power	2335	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G3B | Fuel | Diesel
+depco-power	2336	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G2B | Fuel | Diesel
+depco-power	2337	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G1B | Fuel | Diesel
+depco-power	2338	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015-LA GB | Fuel | Diesel
+depco-power	2339	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013FC G3 | Fuel | Diesel
+depco-power	2340	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013EC G2 | Fuel | Diesel
+depco-power	2341	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013EC G1 | Fuel | Diesel
+depco-power	2342	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013FC | Fuel | Diesel
+depco-power	2343	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013EC G2 | Fuel | Diesel
+depco-power	2344	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013EC G1 | Fuel | Diesel
+depco-power	2345	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012C G2 | Fuel | Diesel
+depco-power	2346	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012C G1 | Fuel | Diesel
+depco-power	2347	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012 | Fuel | Diesel
+depco-power	2348	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3C | Fuel | Diesel
+depco-power	2349	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3T | Fuel | Diesel
+depco-power	2350	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3 G2 | Fuel | Diesel
+depco-power	2351	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3 G1 | Fuel | Diesel
+depco-power	2352	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | HC12V132ZL-LAG2 | Fuel | Diesel
+depco-power	2353	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | HC12V132ZL-LAG1 | Fuel | Diesel
+depco-power	2354	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G5 | Fuel | Diesel
+depco-power	2355	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G4 | Fuel | Diesel
+depco-power	2356	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G3 | Fuel | Diesel
+depco-power	2357	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G2 | Fuel | Diesel
+depco-power	2358	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015CP-LA G1A | Fuel | Diesel
+depco-power	2359	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015C-LA G2 | Fuel | Diesel
+depco-power	2360	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF8M1015C-LA G1A | Fuel | Diesel
+depco-power	2361	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015CP-LA G | Fuel | Diesel
+depco-power	2362	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015CP-LA G | Fuel | Diesel
+depco-power	2363	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G4 | Fuel | Diesel
+depco-power	2364	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G4 | Fuel | Diesel
+depco-power	2365	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G3A | Fuel | Diesel
+depco-power	2366	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G2A | Fuel | Diesel
+depco-power	2367	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015C-LA G1A | Fuel | Diesel
+depco-power	2368	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | TCD8.0 | Fuel | Diesel
+depco-power	2369	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1015-LA GA | Fuel | Diesel
+depco-power	2370	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013FC G3 | Fuel | Diesel
+depco-power	2371	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013FC G2 | Fuel | Diesel
+depco-power	2372	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013EC G2 | Fuel | Diesel
+depco-power	2373	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF6M1013EC G1 | Fuel | Diesel
+depco-power	2374	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013FC | Fuel | Diesel
+depco-power	2375	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013EC G1 | Fuel | Diesel
+depco-power	2376	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013EC G2 | Fuel | Diesel
+depco-power	2377	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012C G2 | Fuel | Diesel
+depco-power	2378	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M1013EC G1 | Fuel | Diesel
+depco-power	2379	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1320/6 | Fuel | Diesel
+depco-power	2380	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1200/6 | Fuel | Diesel
+depco-power	2381	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1100/6 | Fuel | Diesel
+depco-power	2382	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26G900/6 | Fuel | Diesel
+depco-power	2383	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 8M33G800/6 | Fuel | Diesel
+depco-power	2384	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26G800/6 | Fuel | Diesel
+depco-power	2385	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33G660/6 | Fuel | Diesel
+depco-power	2386	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33G633/6 | Fuel | Diesel
+depco-power	2387	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33G600/6 | Fuel | Diesel
+depco-power	2388	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33G575/6 | Fuel | Diesel
+depco-power	2389	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M26G500/6 | Fuel | Diesel
+depco-power	2390	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G460/6 | Fuel | Diesel
+depco-power	2391	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G400/6 | Fuel | Diesel
+depco-power	2392	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G390/6 | Fuel | Diesel
+depco-power	2393	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G330/6 | Fuel | Diesel
+depco-power	2394	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G308/6 | Fuel | Diesel
+depco-power	2395	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G250/6 | Fuel | Diesel
+depco-power	2396	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G220/6 | Fuel | Diesel
+depco-power	2397	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G200/6 | Fuel | Diesel
+depco-power	2398	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G176/6 | Fuel | Diesel
+depco-power	2399	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G160/6 | Fuel | Diesel
+depco-power	2400	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G135/6 | Fuel | Diesel
+depco-power	2401	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G110/6 | Fuel | Diesel
+depco-power	2402	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1650/5 | Fuel | Diesel
+depco-power	2403	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1500/5 | Fuel | Diesel
+depco-power	2404	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1400/5 | Fuel | Diesel
+depco-power	2405	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M33G1250/5 | Fuel | Diesel
+depco-power	2406	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26G1100/5 | Fuel | Diesel
+depco-power	2407	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 8M33G1000/5 | Fuel | Diesel
+depco-power	2408	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 12M26G1000/5 | Fuel | Diesel
+depco-power	2409	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M33G660/5 | Fuel | Diesel
+depco-power	2410	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G550/5 | Fuel | Diesel
+depco-power	2411	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G500/5 | Fuel | Diesel
+depco-power	2412	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G440/5 | Fuel | Diesel
+depco-power	2413	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M21G385/5 | Fuel | Diesel
+depco-power	2414	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G350/5 | Fuel | Diesel
+depco-power	2415	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G275/5 | Fuel | Diesel
+depco-power	2416	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G250/5 | Fuel | Diesel
+depco-power	2417	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M16G220/5 | Fuel | Diesel
+depco-power	2418	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G188/5 | Fuel | Diesel
+depco-power	2419	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G165/5 | Fuel | Diesel
+depco-power	2420	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6M11G150/5 | Fuel | Diesel
+depco-power	2421	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M10G125/5 | Fuel | Diesel
+depco-power	2422	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M10G110/5 | Fuel | Diesel
+depco-power	2423	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2206C-E13TAG3 | Fuel | Diesel
+depco-power	2424	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2206C-E13TAG2 | Fuel | Diesel
+depco-power	2425	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1506A-E88TAG5 | Fuel | Diesel
+depco-power	2426	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1506A-E88TAG3 | Fuel | Diesel
+depco-power	2427	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1506A-E88TAG2 | Fuel | Diesel
+depco-power	2428	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TAG3 | Fuel | Diesel
+depco-power	2429	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TAG2 | Fuel | Diesel
+depco-power	2430	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TG1 | Fuel | Diesel
+depco-power	2431	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104C-44TAG2 | Fuel | Diesel
+depco-power	2432	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104A-44TG2 | Fuel | Diesel
+depco-power	2433	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104C-44TAG1 | Fuel | Diesel
+depco-power	2434	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104A-44TG1 | Fuel | Diesel
+depco-power	2435	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1103A-33TG2 | Fuel | Diesel
+depco-power	2436	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1103A-33TG1 | Fuel | Diesel
+depco-power	2437	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1103A-33G | Fuel | Diesel
+depco-power	2438	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 404A-22G | Fuel | Diesel
+depco-power	2439	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 404D-22G | Fuel | Diesel
+depco-power	2440	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 403D-15G | Fuel | Diesel
+depco-power	2441	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 403D-11G | Fuel | Diesel
+depco-power	2442	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4016TAG2A | Fuel | Diesel
+depco-power	2443	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4016TAG1A | Fuel | Diesel
+depco-power	2444	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4012-46TAG3A | Fuel | Diesel
+depco-power	2445	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4012-46TAG2A | Fuel | Diesel
+depco-power	2446	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4012-46TWG2A | Fuel | Diesel
+depco-power	2447	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4008-30TAG3 | Fuel | Diesel
+depco-power	2448	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4006-23TAG3A | Fuel | Diesel
+depco-power	2449	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4006-23TAG2A | Fuel | Diesel
+depco-power	2450	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2806C-E18TAG1A | Fuel | Diesel
+depco-power	2451	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2506C-E15TAG2 | Fuel | Diesel
+depco-power	2452	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G4 | Fuel | Diesel
+depco-power	2453	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G2A | Fuel | Diesel
+depco-power	2454	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G2 | Fuel | Diesel
+depco-power	2455	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G1 | Fuel | Diesel
+depco-power	2456	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G | Fuel | Diesel
+depco-power	2457	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTAA19-G6A | Fuel | Diesel
+depco-power	2458	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTAA19-G5 | Fuel | Diesel
+depco-power	2459	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G4 | Fuel | Diesel
+depco-power	2460	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G3A | Fuel | Diesel
+depco-power	2461	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G3 | Fuel | Diesel
+depco-power	2462	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G3 | Fuel | Diesel
+depco-power	2463	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G2 | Fuel | Diesel
+depco-power	2464	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G2 | Fuel | Diesel
+depco-power	2465	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ZTAA13-G2 | Fuel | Diesel
+depco-power	2466	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ZTAA13-G3 | Fuel | Diesel
+depco-power	2467	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G3 | Fuel | Diesel
+depco-power	2468	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G1 | Fuel | Diesel
+depco-power	2469	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA8.9-G3 | Fuel | Diesel
+depco-power	2470	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA8.9-G2 | Fuel | Diesel
+depco-power	2471	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6CTAA8.3-G2 | Fuel | Diesel
+depco-power	2472	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6CTA8.3-G2 | Fuel | Diesel
+depco-power	2473	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6CTA8.3-G2 | Fuel | Diesel
+depco-power	2474	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTAA5.9-G12 | Fuel | Diesel
+depco-power	2475	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTAA5.9-G2 | Fuel | Diesel
+depco-power	2476	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTA5.9-G2 | Fuel | Diesel
+depco-power	2477	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BT5.9-G2 | Fuel | Diesel
+depco-power	2478	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BT5.9-G2 | Fuel | Diesel
+depco-power	2479	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G11 | Fuel | Diesel
+depco-power	2480	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	2481	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	2482	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BT3.9-G2 | Fuel | Diesel
+depco-power	2483	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4B3.9-G2 | Fuel | Diesel
+depco-power	2484	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G5 | Fuel | Diesel
+depco-power	2485	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G2A | Fuel | Diesel
+depco-power	2486	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G2B | Fuel | Diesel
+depco-power	2487	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA38-G2 | Fuel | Diesel
+depco-power	2488	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KT38-GA | Fuel | Diesel
+depco-power	2489	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSK19-G4 | Fuel | Diesel
+depco-power	2490	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTAA19-G7 | Fuel | Diesel
+depco-power	2491	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTAA19-G6A | Fuel | Diesel
+depco-power	2492	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KT38-G | Fuel | Diesel
+depco-power	2493	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTAA19-G6 | Fuel | Diesel
+depco-power	2494	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTAA19-G5 | Fuel | Diesel
+depco-power	2495	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G4 | Fuel | Diesel
+depco-power	2496	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G3A | Fuel | Diesel
+depco-power	2497	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G3 | Fuel | Diesel
+depco-power	2498	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G2 | Fuel | Diesel
+depco-power	2499	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTAA855-G7A | Fuel | Diesel
+depco-power	2500	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ZTAA13-G2 | Fuel | Diesel
+depco-power	2501	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTAA855-G7 | Fuel | Diesel
+depco-power	2502	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA19-G2 | Fuel | Diesel
+depco-power	2503	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6ZTAA13-G3 | Fuel | Diesel
+depco-power	2504	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G4 | Fuel | Diesel
+depco-power	2505	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G2A | Fuel | Diesel
+depco-power	2506	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G2 | Fuel | Diesel
+depco-power	2507	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G1B | Fuel | Diesel
+depco-power	2508	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G1A | Fuel | Diesel
+depco-power	2509	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA9.5-G1 | Fuel | Diesel
+depco-power	2510	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G1A | Fuel | Diesel
+depco-power	2511	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA8.9-G3 | Fuel | Diesel
+depco-power	2512	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA9.5-G3 | Fuel | Diesel
+depco-power	2513	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2506C-E15TAG1 | Fuel | Diesel
+depco-power	2514	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2206C-E13TAG3 | Fuel | Diesel
+depco-power	2515	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 2206C-E13TAG2 | Fuel | Diesel
+depco-power	2516	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1706A-E93TAG2 | Fuel | Diesel
+depco-power	2517	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1706A-E93TAG1 | Fuel | Diesel
+depco-power	2518	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1206A-E70TTAG3 | Fuel | Diesel
+depco-power	2519	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1206A-E70TTAG2 | Fuel | Diesel
+depco-power	2520	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1206A-E70TTAG1 | Fuel | Diesel
+depco-power	2521	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TAG2 | Fuel | Diesel
+depco-power	2522	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TAG2 | Fuel | Diesel
+depco-power	2523	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TAG2 | Fuel | Diesel
+depco-power	2524	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1106A-70TG1 | Fuel | Diesel
+depco-power	2525	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104A-44TAG2 | Fuel | Diesel
+depco-power	2526	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NTA855-G1 | Fuel | Diesel
+depco-power	2527	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NT855-GA | Fuel | Diesel
+depco-power	2528	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | MTA11-G2 | Fuel | Diesel
+depco-power	2529	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA8.9-G3 | Fuel | Diesel
+depco-power	2530	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6LTAA8.9-G2 | Fuel | Diesel
+depco-power	2531	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6CTA8.3-G1 | Fuel | Diesel
+depco-power	2532	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6CTAA8.3-G2 | Fuel | Diesel
+depco-power	2533	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6CTA8.3-G2 | Fuel | Diesel
+depco-power	2534	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTAA5.9-G12 | Fuel | Diesel
+depco-power	2535	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTAA5.9-G2 | Fuel | Diesel
+depco-power	2536	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTA5.9-G2 | Fuel | Diesel
+depco-power	2537	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BTA5.9-G2 | Fuel | Diesel
+depco-power	2538	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BT5.9-G2 | Fuel | Diesel
+depco-power	2539	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BT5.9-G1 | Fuel | Diesel
+depco-power	2540	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4A3L-D | Fuel | Diesel
+depco-power	2541	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4B3Z-D | Fuel | Diesel
+depco-power	2542	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YT4B2Z-D | Fuel | Diesel
+depco-power	2543	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | LR4B5-D | Fuel | Diesel
+depco-power	2544	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YT3A2Z-D | Fuel | Diesel
+depco-power	2545	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YT3B2-D | Fuel | Diesel
+depco-power	2546	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP4.1D80E200 | Fuel | Diesel
+depco-power	2547	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP4.1D66E200 | Fuel | Diesel
+depco-power	2548	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D48E200 | Fuel | Diesel
+depco-power	2549	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D40E200 | Fuel | Diesel
+depco-power	2550	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D33E200 | Fuel | Diesel
+depco-power	2551	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | WP2.3D25E200 | Fuel | Diesel
+depco-power	2552	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4110ZLD | Fuel | Diesel
+depco-power	2553	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YD4EZLD | Fuel | Diesel
+depco-power	2554	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4105ZLD | Fuel | Diesel
+depco-power	2555	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4102ZLD | Fuel | Diesel
+depco-power	2556	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4102ZD | Fuel | Diesel
+depco-power	2557	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4105D | Fuel | Diesel
+depco-power	2558	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4102D | Fuel | Diesel
+depco-power	2559	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y4100D | Fuel | Diesel
+depco-power	2560	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y495D | Fuel | Diesel
+depco-power	2561	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | Y490D | Fuel | Diesel
+depco-power	2562	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YSD490D | Fuel | Diesel
+depco-power	2563	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YND485D | Fuel | Diesel
+depco-power	2564	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YD480D | Fuel | Diesel
+depco-power	2565	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YD385D | Fuel | Diesel
+depco-power	2566	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | YD380D | Fuel | Diesel
+depco-power	2567	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A4K41LD31 | Fuel | Diesel
+depco-power	2568	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A4K41LD | Fuel | Diesel
+depco-power	2569	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A4K41ZD | Fuel | Diesel
+depco-power	2570	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4D35ZD | Fuel | Diesel
+depco-power	2571	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4D35ZD | Fuel | Diesel
+depco-power	2572	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A498BZD | Fuel | Diesel
+depco-power	2573	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A498BD | Fuel | Diesel
+depco-power	2574	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | A495BD | Fuel | Diesel
+depco-power	2575	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | C490BD | Fuel | Diesel
+depco-power	2576	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NC485BD | Fuel | Diesel
+depco-power	2577	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HT4.3-G23 | Fuel | Diesel
+depco-power	2578	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC4H115D2 | Fuel | Diesel
+depco-power	2579	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4HT4.3-G22 | Fuel | Diesel
+depco-power	2580	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | SC4H95D2 | Fuel | Diesel
+depco-power	2581	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | CA4DF2-12D | Fuel | Diesel
+depco-power	2582	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4110/125Z-09D | Fuel | Diesel
+depco-power	2583	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX23-78D | Fuel | Diesel
+depco-power	2584	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX22-65D | Fuel | Diesel
+depco-power	2585	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DX21-53D | Fuel | Diesel
+depco-power	2586	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW92-39D | Fuel | Diesel
+depco-power	2587	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW92-35D | Fuel | Diesel
+depco-power	2588	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW91-29D | Fuel | Diesel
+depco-power	2589	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4DW81-23D | Fuel | Diesel
+depco-power	2590	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45TM1A.S500 | Fuel | Diesel
+depco-power	2591	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45SM3.S500 | Fuel | Diesel
+depco-power	2592	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45SM1A.S500 | Fuel | Diesel
+depco-power	2593	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45AM2.S500 | Fuel | Diesel
+depco-power	2594	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | NEF45AM1A.S500 | Fuel | Diesel
+depco-power	2595	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | S8000AM1.S550 | Fuel | Diesel
+depco-power	2596	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012C G2 | Fuel | Diesel
+depco-power	2597	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012C G1 | Fuel | Diesel
+depco-power	2598	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BF4M2012 | Fuel | Diesel
+depco-power	2599	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3C | Fuel | Diesel
+depco-power	2600	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3T | Fuel | Diesel
+depco-power	2601	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3 G2 | Fuel | Diesel
+depco-power	2602	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | BFM3 G1 | Fuel | Diesel
+depco-power	2603	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M10G100/6 | Fuel | Diesel
+depco-power	2604	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M10G83/6 | Fuel | Diesel
+depco-power	2605	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G55/6 | Fuel | Diesel
+depco-power	2606	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G50/6 | Fuel | Diesel
+depco-power	2607	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G41/6 | Fuel | Diesel
+depco-power	2608	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G33/6 | Fuel | Diesel
+depco-power	2609	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G25/6 | Fuel | Diesel
+depco-power	2610	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G20/6 | Fuel | Diesel
+depco-power	2611	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104A-44TAG1 | Fuel | Diesel
+depco-power	2612	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104A-44TG1 | Fuel | Diesel
+depco-power	2613	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1104A-44TG1 | Fuel | Diesel
+depco-power	2614	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1103A-33G2 | Fuel | Diesel
+depco-power	2615	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1103A-33G1 | Fuel | Diesel
+depco-power	2616	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 1103A-33G | Fuel | Diesel
+depco-power	2617	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 6BT5.9-G1 | Fuel | Diesel
+depco-power	2618	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G11 | Fuel | Diesel
+depco-power	2619	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	2620	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	2621	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V3300-T | Fuel | Diesel
+depco-power	2622	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V3300 | Fuel | Diesel
+depco-power	2623	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V2003-T | Fuel | Diesel
+depco-power	2624	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | V2203 | Fuel | Diesel
+depco-power	2625	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | D1703 | Fuel | Diesel
+depco-power	2626	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | D1505 | Fuel | Diesel
+depco-power	2627	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M10G88/5 | Fuel | Diesel
+depco-power	2628	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M10G70/5 | Fuel | Diesel
+depco-power	2629	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G55/5 | Fuel | Diesel
+depco-power	2630	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G50/5 | Fuel | Diesel
+depco-power	2631	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G44/5 | Fuel | Diesel
+depco-power	2632	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G35/5 | Fuel | Diesel
+depco-power	2633	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G25/5 | Fuel | Diesel
+depco-power	2634	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4M06G20/5 | Fuel | Diesel
+depco-power	2635	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4008-TAG1A | Fuel | Diesel
+depco-power	2636	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4006-23TAG3A | Fuel | Diesel
+depco-power	2637	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA50-G8 | Fuel | Diesel
+depco-power	2638	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA50-G15 | Fuel | Diesel
+depco-power	2639	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA50-GS8 | Fuel | Diesel
+depco-power	2640	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 404D-22G | Fuel | Diesel
+depco-power	2641	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 403D-15G | Fuel | Diesel
+depco-power	2642	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 404A-22G1 | Fuel | Diesel
+depco-power	2643	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 403A-15G2 | Fuel | Diesel
+depco-power	2644	134	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 403A-15G1 | Fuel | Diesel
+depco-power	2645	137	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | KTA50-G3 | Fuel | Diesel
+depco-power	2646	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BTA3.9-G2 | Fuel | Diesel
+depco-power	2647	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BT3.9-G1 | Fuel | Diesel
+depco-power	2648	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4BT3.9-G2 | Fuel | Diesel
+depco-power	2649	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4B3.9-G2 | Fuel | Diesel
+depco-power	2650	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 4B3.9-G1 | Fuel | Diesel
+endress-stromerzeuger	1001	73	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1002	72	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1003	71	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1004	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1005	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1012	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1013	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1014	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1015	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1016	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1017	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1019	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1020	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1021	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	1024	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	109	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	110	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	112	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	113	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	114	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	117	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	118	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	119	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	120	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	123	66	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	124	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	125	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	126	73	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	127	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	128	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	129	59	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	130	59	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	133	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	134	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	135	66	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	136	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	137	59	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	140	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	141	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	142	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	143	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	144	67	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	145	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	146	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	147	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	148	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	149	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	150	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+endress-stromerzeuger	151	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+fengmao-weifang	101	140	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+fengmao-weifang	102	138	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+gdf-guangzhou	103	49	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	180cSt/50 °C HFO 、 MDO 、 MGO 、生物油 | 180cSt/50°C HFO、MDO、MGO	hfo	| Fuel type | | 180cSt/50 °C HFO 、 MDO 、 MGO 、生物油 | 180cSt/50°C HFO、MDO、MGO
+gdf-guangzhou	114	50	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	180cSt/50 °C HFO 、 MDO 、 MGO	hfo	| Fuel type | | 180cSt/50 °C HFO 、 MDO 、 MGO
+gdf-guangzhou	115	50	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	380cSt/50°C HFO	hfo	| Fuel type | | 380cSt/50°C HFO
+gdf-guangzhou	116	50	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO	hfo	| Fuel type | | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO
+gdf-guangzhou	118	50	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	轻油 | 180cSt/50°C HFO	hfo	| Fuel type | | 轻油 | 180cSt/50°C HFO
+gdf-guangzhou	119	49	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO	hfo	| Fuel type | | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO
+gdf-guangzhou	120	49	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO 	hfo	| Fuel type | | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO | 380cSt/50°C HFO
+gdf-guangzhou	121	50	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	LDO/MDO 、 180-380cSt/50 °C HFO | LDO/MDO 、 180-380cSt/50 °C HFO | LDO/	hfo	| Fuel type | | LDO/MDO 、 180-380cSt/50 °C HFO | LDO/MDO 、 180-380cSt/50 °C HFO | LDO/MDO 、 180-380cSt/50 °C HFO | LDO/MDO 、 180-380cSt/50 °
+geko-gemmingen	2001	111	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2001	147	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2002	111	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2002	149	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2003	120	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2003	169	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2004	115	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2004	155	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2005	115	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+geko-gemmingen	2005	158	X dòng chữ 'nhãn: giá trị' ngoài bảng	1	kraftstoff	Diesel	diesel	Kraftstoff: Diesel
+generac	102	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	103	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	104	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	105	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	106	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	107	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	108	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	109	91	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	110	91	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+generac	111	92	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, 	diesel	Fuel Type: Ultra-Low Sulfur Diesel (ASTM Specification) for a cleaner operation, regulatory compliance and equipment protection.
+genlitec	166	100	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0# (Summer); -10# (Winter) Diesel Oil	diesel	| Fuel Type | 0# (Summer); -10# (Winter) Diesel Oil
+genlitec	168	100	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0# (Summer); -10# (Winter) Diesel Oil	diesel	| Fuel Type | 0# (Summer); -10# (Winter) Diesel Oil
+gfe-power	1019	101	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel Fuel	diesel	| Fuel | Diesel Fuel
+googol	107	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+googol	109	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+googol	111	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+googol	113	84	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+googol	115	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+googol	116	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+googol	117	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+gordon-power	103	75	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel grade	Diesel: 0# (summer), -10# (winter) Use 0# diesel in summer and -10# or	diesel	| Fuel Grade | Diesel: 0# (summer), -10# (winter) Use 0# diesel in summer and -10# or -20# diesel in winter.
+grupel	108	85	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel: Diesel
+grupel	111	85	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel: Diesel
+grupel	114	85	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel: Diesel
+grupel	117	85	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel: Diesel
+gtl-power	106	46	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Biogas	biogas	| Fuel | | Biogas | | | | | | |
+gtl-power	131	47	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Natural Gas	gas	| Fuel | | | Natural Gas | | | | | | |
+hgi-generators	2001	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hgi-generators	2002	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hgi-generators	2003	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hgi-generators	2004	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hgi-generators	2005	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hgi-generators	2006	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hgi-generators	2007	54	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hosem-power	1001	86	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+hosem-power	101	140	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel Fuel	diesel	| Fuel Type: | Diesel Fuel
+hosem-power	109	131	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hosem-power	126	150	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel Fuel	diesel	| Fuel Type | Diesel Fuel
+hosem-power	127	109	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel Oil	diesel	| Fuel Type | Diesel Oil
+hosem-power	129	147	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hosem-power	130	191	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hosem-power	134	171	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hosem-power	3002	110	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hosem-power	3002	122	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+hyundai-power-products	5001	77	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel type | Diesel
+hyundai-power-products	5001	241	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel	diesel	| Fuel type | Diesel
+innio-jenbacher	2004	471	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Natural Gas	gas	Fuel: Natural Gas
+innio-jenbacher	2004	478	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Natural Gas	gas	Fuel: Natural Gas
+innio-jenbacher	2004	486	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Sewage Gas	gas	Fuel: Sewage Gas
+innio-jenbacher	2004	493	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Biogas	biogas	Fuel: Biogas
+innio-jenbacher	2004	500	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Biogas	biogas	Fuel: Biogas
+innio-jenbacher	2005	471	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Natural Gas	gas	Fuel: Natural Gas
+innio-jenbacher	2005	478	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Natural Gas	gas	Fuel: Natural Gas
+innio-jenbacher	2005	486	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Sewage Gas	gas	Fuel: Sewage Gas
+innio-jenbacher	2005	493	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Biogas	biogas	Fuel: Biogas
+innio-jenbacher	2005	500	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Biogas	biogas	Fuel: Biogas
+kaichen-genset-jiangsu	101	65	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃油牌号	柴油:0#(夏),-10#(冬)	diesel	| 燃油牌号 | 柴油:0#(夏),-10#(冬)
+kaichen-genset-jiangsu	102	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃油牌号	柴油:0#(夏),-10#(冬)	diesel	| 燃油牌号 | 柴油:0#(夏),-10#(冬)
+kaichen-genset-jiangsu	103	65	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃油牌号	柴油:0#(夏),-10#(冬)	diesel	| 燃油牌号 | 柴油:0#(夏),-10#(冬)
+kaichen-genset-jiangsu	106	65	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃油牌号	柴油:0#(夏),-10#(冬)	diesel	| 燃油牌号 | 柴油:0#(夏),-10#(冬)
+kaichen-genset-jiangsu	108	68	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃油牌号	柴油:0#(夏),-10#(冬)	diesel	| 燃油牌号 | 柴油:0#(夏),-10#(冬)
+kaichen-genset-jiangsu	110	65	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃油牌号	柴油:0#(夏),-10#(冬)	diesel	| 燃油牌号 | 柴油:0#(夏),-10#(冬)
+kaichen-jiangsu	102	148	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Fuel Type | Diesel
+kanpor-fuan	133	62	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料	0(夏季)或-10(冬季)-35(寒冷)柴油	diesel	| 燃料 | 0(夏季)或-10(冬季)-35(寒冷)柴油
+kanpor-fuan	134	55	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料	0(夏季)或-10(冬季)-35(寒冷)柴油	diesel	| 燃料 | 0(夏季)或-10(冬季)-35(寒冷)柴油
+kanpor-fuan	135	55	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料	0(夏季)或-10(冬季)-35(寒冷)柴油	diesel	| 燃料 | 0(夏季)或-10(冬季)-35(寒冷)柴油
+kanpor-fuan	136	50	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料	0(夏季)或10(冬季)轻(冷)柴油	diesel	| 燃料 | 0(夏季)或10(冬季)轻(冷)柴油
+kena-chongqing	101	164	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | 618ZLD | Fuel | Diesel
+kena-chongqing	103	153	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | PHF4056ZD1 | Fuel | Diesel
+kena-chongqing	108	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	90# Unleaded Gasoline	diesel+gasoline	| Fuel Type | 90# Unleaded Gasoline
+kingway-power	102	67	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	LPG	lpg	| Fuel | LPG
+kingway-power	117	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Biogas	biogas	| Fuel | Biogas
+kingway-power	118	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Biogas	biogas	| Fuel | Biogas
+kingway-power	119	70	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Biogas	biogas	| Fuel | Biogas
+kingway-power	125	178	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Natural Gas / Biogas / LPG	biogas+gas+lpg	| Fuel Type | Natural Gas / Biogas / LPG
+kubota-japan	101	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	102	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	103	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	104	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	105	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	106	84	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	107	84	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	108	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	109	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	111	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	112	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	113	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	114	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	115	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	116	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	117	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	118	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	119	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	120	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	121	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	122	82	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	123	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	124	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	125	83	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	126	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	127	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	128	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	131	85	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	132	85	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	133	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+kubota-japan	2001	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	- | Diesel fuel No.2 (ASTM D975)	diesel	| Fuel | - | Diesel fuel No.2 (ASTM D975)
+lees-power	1093	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1100	73	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1101	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1102	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1103	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1104	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1105	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1106	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1107	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1108	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1109	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1110	75	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1111	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1112	75	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1113	75	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1114	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1115	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1116	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1117	75	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1118	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1122	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1123	77	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1124	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-10#(Winter),-35#(Cold)	diesel	| Fuel Type | Diesel:0#(Summer),-10#(Winter),-35#(Cold)
+lees-power	1155	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1156	77	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1157	77	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1158	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1159	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1160	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1161	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1162	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1163	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1164	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1166	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1167	81	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1168	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1169	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1170	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1171	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1172	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1173	81	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1174	79	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1175	77	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1186	100	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-	diesel	| Fuel Type | Diesel:0#(Summer),-
+lees-power	1187	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-	diesel	| Fuel Type | Diesel:0#(Summer),-
+lees-power	1188	100	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-	diesel	| Fuel Type | Diesel:0#(Summer),-
+lees-power	1189	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-	diesel	| Fuel Type | Diesel:0#(Summer),-
+lees-power	1190	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel:0#(Summer),-	diesel	| Fuel Type | Diesel:0#(Summer),-
+lees-power	1193	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1197	76	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1198	77	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1199	78	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+lees-power	1200	81	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#	diesel	| Fuel Type | 0#
+leton-power	101	108	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	102	111	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	103	109	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	104	105	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer),-10#(Winter),- 35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer),-10#(Winter),- 35#(Extremely cold) Diesel
+leton-power	105	105	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer),-10#(Winter),- 35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer),-10#(Winter),- 35#(Extremely cold) Diesel
+leton-power	108	105	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	109	105	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	112	106	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	113	108	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+leton-power	117	107	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel	diesel	| Fuel Type | 0#(Summer), -10#(Winter), -35#(Extremely cold) Diesel
+liangdi-fujian	101	233	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃油规格、等级	国标0#柴油	diesel	| 型号 | KTA38-G2A | 燃油规格、等级 | 国标0#柴油
+liangdi-fujian	102	233	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃油规格、等级	国标0#柴油	diesel	| 型号 | KTA19-G4 | 燃油规格、等级 | 国标0#柴油
+liangdi-fujian	103	233	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃油规格、等级	国标0#柴油	diesel	| 型号 | NTAA855-G7 | 燃油规格、等级 | 国标0#柴油
+liangdi-fujian	104	233	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃油规格、等级	国标0#柴油	diesel	| 型号 | 6BTAA5.9-G2 | 燃油规格、等级 | 国标0#柴油
+naipute-weifang	2001	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/Biogas	biogas+gas	| Fuel Type | Natural gas/Biogas
+naipute-weifang	2002	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Biogas / Natural gas	biogas+gas	| Fuel Type | Biogas / Natural gas
+naipute-weifang	2003	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/Biogas	biogas+gas	| Fuel Type | Natural gas/Biogas
+naipute-weifang	2004	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/ Biogas	biogas+gas	| Fuel Type | Natural gas/ Biogas
+naipute-weifang	2005	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/Biogas	biogas+gas	| Fuel Type | Natural gas/Biogas
+naipute-weifang	2006	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/ Biogas	biogas+gas	| Fuel Type | Natural gas/ Biogas
+naipute-weifang	2007	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/Biogas	biogas+gas	| Fuel Type | Natural gas/Biogas
+naipute-weifang	2008	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/Biogas	biogas+gas	| Fuel Type | Natural gas/Biogas
+naipute-weifang	2009	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas/ Biogas	biogas+gas	| Fuel Type | Natural gas/ Biogas
+naipute-weifang	2010	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	LPG	lpg	| Fuel Type | LPG
+naipute-weifang	2011	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	LPG	lpg	| Fuel Type | LPG
+naipute-weifang	2012	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Biomass gas	biogas+gas	| Fuel Type | Biomass gas
+naipute-weifang	2013	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Biomass gas	biogas+gas	| Fuel Type | Biomass gas
+naipute-weifang	2014	74	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Biomass gas	biogas+gas	| Fuel Type | Biomass gas
+owell-generators	101	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	102	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	103	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	104	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	105	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	106	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	107	102	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	0# or -10# light diesel oil	diesel	| Fuel | 0# or -10# light diesel oil
+owell-generators	108	104	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# Or -10# Light Diesel Oil	diesel	| Fuel | 0# Or -10# Light Diesel Oil
+owell-generators	109	104	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# Or -10# Light Diesel Oil	diesel	| Fuel | 0# Or -10# Light Diesel Oil
+panda-power	101	48	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel Engine	diesel	Fuel Type: Diesel Engine
+penlucky	107	177	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	The primary factor to weigh when purchasing a gaseous generator set re	biogas+gas+lpg	Fuel Type: The primary factor to weigh when purchasing a gaseous generator set revolves around the fuel it utilizes. Gaseous generators are 
+power-hf	108	109	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃气种类	沼气、天然气、液化气	biogas+gas+lpg	| 燃气种类 | 沼气、天然气、液化气
+quanchai	105	117	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料 fuel	DIESEL 柴油	diesel	| 燃料 FUEL | DIESEL 柴油
+quanchai	106	117	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料 fuel	DIESEL 柴油	diesel	| 燃料 FUEL | DIESEL 柴油
+quanchai	107	118	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料 fuel	DIESEL 柴油	diesel	| 燃料 FUEL | DIESEL 柴油
+senci-jiangsu	101	65	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料类型	0#(夏天)、-10#(冬天)、-35#(严寒)柴油	diesel	| 燃料类型 | 0#(夏天)、-10#(冬天)、-35#(严寒)柴油
+sevenpower-chengdu	101	181	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	103	174	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	104	176	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | NG	gas	| fuel | — | NG
+sevenpower-chengdu	105	161	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	106	171	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	— | NG	gas	| | fuel | — | NG
+sevenpower-chengdu	107	177	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	108	173	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	109	168	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	111	184	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	112	169	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | NG	gas	| fuel | — | NG
+sevenpower-chengdu	114	178	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	115	169	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	116	179	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	117	184	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	118	172	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	119	187	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	120	180	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	121	168	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	122	174	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	123	176	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	124	165	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	125	176	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	126	192	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	127	183	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	128	163	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | LPG	lpg	| fuel | — | LPG
+sevenpower-chengdu	130	165	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | LPG	lpg	| fuel | — | LPG
+sevenpower-chengdu	134	173	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	135	173	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+sevenpower-chengdu	136	168	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	137	162	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	138	161	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	139	165	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Biogas	biogas	| fuel | — | Biogas
+sevenpower-chengdu	140	179	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Biogas	biogas	| | fuel | — | Biogas
+sevenpower-chengdu	141	165	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Biogas	biogas	| fuel | — | Biogas
+sevenpower-chengdu	142	162	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Biogas	biogas	| fuel | — | Biogas
+sevenpower-chengdu	143	173	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Biogas	biogas	| | fuel | — | Biogas
+sevenpower-chengdu	144	173	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| fuel | — | Natural Gas
+sevenpower-chengdu	145	163	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	— | Natural Gas	gas	| | fuel | — | Natural Gas
+shanhua	101	156	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, Natural Gas	diesel+gas	| Fuel Type | Diesel, Natural Gas
+shanhua	104	153	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, natural gas, propane	diesel+gas+lpg	| Fuel Type | Diesel, natural gas, propane
+shanhua	105	156	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, Natural Gas	diesel+gas	| Fuel Type | Diesel, Natural Gas
+shanhua	106	156	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, Natural Gas	diesel+gas	| Fuel Type | Diesel, Natural Gas
+shanhua	111	153	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, natural gas, propane	diesel+gas+lpg	| Fuel Type | Diesel, natural gas, propane
+shanhua	112	156	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, Natural Gas	diesel+gas	| Fuel Type | Diesel, Natural Gas
+shanhua	113	156	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel, Natural Gas	diesel+gas	| Fuel Type | Diesel, Natural Gas
+shunfeng-changzhou	106	87	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	燃料	——— | 轻质柴油	diesel	| 燃料 | ——— | 轻质柴油
+slong-power	102	150	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	LPG, NG | LPG, NG | LPG, NG	gas+lpg	| Fuel Type | LPG, NG | LPG, NG | LPG, NG
+slong-power	104	139	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG 	gas+gasoline+lpg	| Fuel Type | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasol
+slong-power	105	154	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Gasoline , LPG , NG | Gasoline , LPG , NG | Gasoline , LPG , NG	gas+gasoline+lpg	| Fuel Type | Gasoline , LPG , NG | Gasoline , LPG , NG | Gasoline , LPG , NG
+slong-power	125	159	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	1) GASOLINE &LPG 2) GASOLINE & CNG 3)LPG /Natural Gas	gas+gasoline+lpg	| Fuel | 1) GASOLINE &LPG 2) GASOLINE & CNG 3)LPG /Natural Gas
+slong-power	143	141	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG 	gas+gasoline+lpg	| Fuel Type | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasoline | LPG & NG / Gasol
+stone-power	106	117	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel | Alternator Brand:: | Stamford	diesel	| Fuel:: | Diesel | Alternator Brand:: | Stamford
+stone-power	108	117	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel | Alternator Brand:: | Stamford	diesel	| Fuel:: | Diesel | Alternator Brand:: | Stamford
+stone-power	118	117	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Frequency:: | 50 | Fuel:: | Diesel
+stone-power	128	138	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# light diesel	diesel	| Fuel | 0# light diesel
+stone-power	129	138	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# light diesel	diesel	| Fuel | 0# light diesel
+stone-power	130	138	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	0# light diesel	diesel	| Fuel | 0# light diesel
+stone-power	131	116	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Frequency:: | 50HZ | Fuel:: | Diesel
+stone-power	131	122	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Frequency: | 50 | Fuel: | Diesel
+stone-power	134	117	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Frequency:: | 50 | Fuel:: | Diesel
+sunkings	109	190	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Asociated Gas | Speed governor | Electronic governor	gas	| Fuel type | Asociated Gas | Speed governor | Electronic governor
+sunkings	109	330	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Asociated Gas | Speed governor | Electronic governor	gas	| Fuel type | Asociated Gas | Speed governor | Electronic governor
+sunkings	117	166	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G3 | Fuel | Diesel
+sunkings	117	276	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Diesel	diesel	| Model | QSZ13-G3 | Fuel | Diesel
+superwatt-swt	109	56	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	LPG | NG、LNG	gas+lpg	| Fuel | LPG | NG、LNG
+sutong-fujian	101	87	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+taylor-power	101	64	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel: Diesel
+taylor-power	102	64	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel: Diesel
+taylor-power	103	64	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel, NG, LP	diesel+gas	Fuel: Diesel, NG, LP
+taylor-power	104	64	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel, NG, LP	diesel+gas	Fuel: Diesel, NG, LP
+tecgen-fujian	112	105	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel	diesel	| Cooling System | Water Cooled | Fuel Type | Diesel
+tecgen-fujian	112	166	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type: Diesel
+tecgen-fujian	113	99	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel | Frequency | 50/60Hz	diesel	| Fuel Type | Diesel | Frequency | 50/60Hz
+tecgen-fujian	114	106	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	Diesel | Maintenance | Easy	diesel	| Fuel Type | Diesel | Maintenance | Easy
+volvo-penta	101	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	102	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	103	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	105	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diese	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	106	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diese	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	107	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	108	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	109	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO
+volvo-penta	110	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO | Diesel/HVO	diesel	| Fuel type | Diesel/HVO | Diesel/HVO
+volvo-penta	111	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO	diesel	| Fuel type | Diesel/HVO
+volvo-penta	112	14	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Diesel/HVO	diesel	| Fuel type | Diesel/HVO
+volvo-penta	113	11	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel type	Natural gas	gas	| Fuel type | Natural gas
+wagna-power	101	58	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	DIESEL	diesel	FUEL TYPE : DIESEL
+wagna-power	102	50	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Natural gas	gas	Fuel: Natural gas
+wagna-power	103	61	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	diesel	diesel	Fuel type: diesel
+wagna-power	103	85	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Natural Gas	gas	Fuel Type : Natural Gas
+wartsila	101	39	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil	hfo	| Cylinder output | 160, 195 kW/cyl | Fuel specification: | Fuel oil
+wartsila	101	65	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil	hfo	| Cylinder output | 315 / 345 kW/cyl | Fuel specification | Fuel oil
+wartsila	101	114	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil	hfo	| Cylinder output | 480, 500 kW/cyl | Fuel specification: | Fuel oil
+wartsila	101	149	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil	hfo	| Cylinder output | 185, 200 kW/cyl | Fuel specification | Fuel oil
+wartsila	101	173	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil	hfo	| Cylinder output | 345 / 375 kW/cyl | Fuel specification | Fuel oil
+wartsila	101	221	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil	hfo	| Cylinder output | 560, 580 kW/cyl | Fuel specification: | Fuel oil
+wartsila	101	249	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel specification	Fuel oil, Ammonia	hfo	| Cylinder output | 280 / 305 kW/cyl | Fuel specification | Fuel oil, Ammonia
+westinpower	101	43	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	101	53	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	101	62	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	101	71	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	101	80	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	101	89	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	43	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	54	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	65	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	76	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	86	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	95	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	104	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	111	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	122	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	133	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	144	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	155	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	165	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	175	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	185	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	195	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	205	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	214	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	223	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	231	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	240	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	249	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	102	258	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	43	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	54	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	65	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	75	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	85	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	94	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	103	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	112	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	103	122	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	43	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	54	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	65	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	76	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	87	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	93	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	102	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	111	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	117	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	123	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	104	129	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	43	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	54	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	65	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	71	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	77	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	86	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	95	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	105	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	114	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	105	120	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	43	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	54	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	68	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	74	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	80	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	89	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	99	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	108	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	106	116	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	42	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	56	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	67	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	78	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	89	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	100	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	106	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	112	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	119	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	107	128	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	41	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	48	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	55	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	62	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	69	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	76	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	82	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	88	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	95	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	102	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	108	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	115	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	122	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	128	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	134	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	140	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	147	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	154	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	160	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	166	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	173	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	179	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	186	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	193	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	200	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	207	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	213	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	220	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	226	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	233	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	240	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	246	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	252	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	258	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	264	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	271	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	278	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	285	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	292	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	299	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	306	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	313	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	320	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	327	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	334	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	341	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	348	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	355	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	361	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	367	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	373	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	379	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	385	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	392	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	398	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	404	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	410	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	416	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	422	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	428	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	434	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	440	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	446	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	452	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	458	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	464	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	470	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	476	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	482	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	488	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	494	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	500	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	506	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	512	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	518	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	524	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	530	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+westinpower	118	536	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Diesel	diesel	Fuel Type : Diesel
+winco	105	109	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Diesel	diesel	| Fuel | Diesel
+xinhengxin-fujian	101	80	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#(summer), -10#(winter), diesel oil	diesel	| Fuel Type | 0#(summer), -10#(winter), diesel oil
+xinhengxin-fujian	102	85	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel type	0#(summer), -10#(winter), Diesel oil	diesel	| Fuel Type | 0#(summer), -10#(winter), Diesel oil
+yanmar	108	28	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	fuel	Natural gas / M.D.O | Natural gas / M.D.O / [H.F.O]	gas	| Fuel | Natural gas / M.D.O | Natural gas / M.D.O / [H.F.O]
+yanmar	108	39	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	0	fuel	Natural gas / M.D.O / [H.F.O]	gas	| Fuel | Natural gas / M.D.O / [H.F.O]
+yingtai-jiangsu	102	125	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	燃油规格	0#、180cst/50°C	diesel+hfo	燃油规格:0#、180cst/50°C
+yingtai-jiangsu	102	141	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	燃油规格	0#、180cst/50°C	diesel+hfo	燃油规格:0#、180cst/50°C
+yingtai-jiangsu	102	157	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	燃油规格	0#、180cst/50°C、380cst/50°C	diesel+hfo	燃油规格:0#、180cst/50°C、380cst/50°C
+yingtai-jiangsu	2010	125	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	燃油规格	0#、180cst/50°C	diesel+hfo	燃油规格:0#、180cst/50°C
+yingtai-jiangsu	2010	141	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	燃油规格	0#、180cst/50°C	diesel+hfo	燃油规格:0#、180cst/50°C
+yingtai-jiangsu	2010	157	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	燃油规格	0#、180cst/50°C、380cst/50°C	diesel+hfo	燃油规格:0#、180cst/50°C、380cst/50°C
+yongcai-elecmama	171	333	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel	Diesel	diesel	Fuel : Diesel
+yunnei-power	102	119	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃料	柴油	diesel	| 燃料 | 柴油
+yunnei-power	103	116	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃料	汽油	gasoline	| 燃料 | 汽油
+yunnei-power	104	115	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃料	柴油	diesel	| 燃料 | 柴油
+yunnei-power	105	115	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃料	柴油	diesel	| 燃料 | 柴油
+yunnei-power	106	116	Q ô nhãn nhiên liệu trong dòng bảng của tệp nguồn	1	燃料	柴油	diesel	| 燃料 | 柴油
+zichai	101	70	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Natural Gas/LNG	gas	Fuel Type: Natural Gas/LNG
+zichai	101	82	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Biogas	biogas	Fuel Type: Biogas
+zichai	101	93	X dòng chữ 'nhãn: giá trị' ngoài bảng	0	fuel type	Coke Oven Gas/ Coke Gas/ Semi-Coke Gas	gas	Fuel Type: Coke Oven Gas/ Coke Gas/ Semi-Coke Gas

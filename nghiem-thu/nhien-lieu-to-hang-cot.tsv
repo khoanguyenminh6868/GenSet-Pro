@@ -1,0 +1,64 @@
+hang	n	bang	model	khoa	gia_tri
+cameo-power	127	16	CMG7000S-B	CMG7000SB	Gasoline
+cameo-power	127	16	CMG9000S-B	CMG9000SB	Gasoline
+cameo-power	127	16	CMG13000SDE-B	CMG13000SDEB	Gasoline
+gdf-guangzhou	116	12			
+gdf-guangzhou	116	12	CCFJ2750J-W	CCFJ2750JW	380cSt/50°C HFO
+gdf-guangzhou	116	12	CCFJ3380J-W	CCFJ3380JW	380cSt/50°C HFO
+gdf-guangzhou	116	12	CCFJ37000J-W	CCFJ37000JW	380cSt/50°C HFO
+gdf-guangzhou	116	12	CCFJ4180J-W	CCFJ4180JW	380cSt/50°C HFO
+gdf-guangzhou	118	13			
+gdf-guangzhou	118	13	6CS21/32CR	6CS21/32CR	轻油
+gdf-guangzhou	118	13	8 CS21/32	8CS21/32	180cSt/50°C HFO
+gdf-guangzhou	120	15			
+gdf-guangzhou	120	15	G32	G32	380cSt/50°C HFO
+gdf-guangzhou	120	15			380cSt/50°C HFO
+gdf-guangzhou	120	15			380cSt/50°C HFO
+gdf-guangzhou	120	15			380cSt/50°C HFO
+gdf-guangzhou	120	15			380cSt/50°C HFO
+gdf-guangzhou	121	16			
+gdf-guangzhou	121	16	CCFJ550J-W	CCFJ550JW	LDO/MDO 、 180-380cSt/50 °C HFO
+gdf-guangzhou	121	16	CCFJ660J-W	CCFJ660JW	LDO/MDO 、 180-380cSt/50 °C HFO
+gdf-guangzhou	121	16	CCFJ750J-W	CCFJ750JW	LDO/MDO 、 180-380cSt/50 °C HFO
+gdf-guangzhou	121	16	CCFJ704J-W	CCFJ704JW	LDO/MDO 、 180-380cSt/50 °C HFO
+gdf-guangzhou	121	16	CCFJ880J-W	CCFJ880JW	LDO/MDO 、 180-380cSt/50 °C HFO
+gdf-guangzhou	121	16	CCFJ944J-W	CCFJ944JW	LDO/MDO 、 180-380cSt/50 °C HFO
+gdf-guangzhou	121	16	CCFJ960J-W	CCFJ960JW	LDO/MDO 、 180-380cSt/50 °C HFO
+volvo-penta	101	0	TAD840GE-B	TAD840GEB	Diesel/HVO
+volvo-penta	101	0	TAD841GE	TAD841GE	Diesel/HVO
+volvo-penta	101	0	TAD842GE	TAD842GE	Diesel/HVO
+volvo-penta	101	0	TAD843GE	TAD843GE	Diesel/HVO
+volvo-penta	102	1	TAD851GE	TAD851GE	Diesel/HVO
+volvo-penta	102	1	TAD852GE	TAD852GE	Diesel/HVO
+volvo-penta	102	1	TAD853GE	TAD853GE	Diesel/HVO
+volvo-penta	103	2	TAD880GE	TAD880GE	Diesel/HVO
+volvo-penta	103	2	TAD881GE	TAD881GE	Diesel/HVO
+volvo-penta	103	2	TAD882GE	TAD882GE	Diesel/HVO
+volvo-penta	105	4	TAD1341GE-B	TAD1341GEB	Diesel/HVO
+volvo-penta	105	4	TAD1342GE-B	TAD1342GEB	Diesel/HVO
+volvo-penta	105	4	TAD1343GE-B	TAD1343GEB	Diesel/HVO
+volvo-penta	105	4	TAD1344GE-B	TAD1344GEB	Diesel/HVO
+volvo-penta	105	4	TAD1345GE-B	TAD1345GEB	Diesel/HVO
+volvo-penta	105	4	TAD1346GE	TAD1346GE	Diesel/HVO
+volvo-penta	106	5			Diesel/HVO
+volvo-penta	106	5	TAD1351GE	TAD1351GE	Diesel/HVO
+volvo-penta	106	5	TAD1352GE	TAD1352GE	Diesel/HVO
+volvo-penta	106	5			Diesel/HVO
+volvo-penta	106	5	TAD1354GE	TAD1354GE	Diesel/HVO
+volvo-penta	106	5	TAD1355GE	TAD1355GE	Diesel/HVO
+volvo-penta	107	6	TAD1380GE	TAD1380GE	Diesel/HVO
+volvo-penta	107	6	TAD1381GE	TAD1381GE	Diesel/HVO
+volvo-penta	107	6	TAD1382GE	TAD1382GE	Diesel/HVO
+volvo-penta	108	7	TAD1641GE	TAD1641GE	Diesel/HVO
+volvo-penta	108	7	TAD1642GE	TAD1642GE	Diesel/HVO
+volvo-penta	108	7	TWD1644GE	TWD1644GE	Diesel/HVO
+volvo-penta	108	7	TWD1645GE	TWD1645GE	Diesel/HVO
+volvo-penta	109	8	TAD1650GE	TAD1650GE	Diesel/HVO
+volvo-penta	109	8	TAD1651GE	TAD1651GE	Diesel/HVO
+volvo-penta	109	8			Diesel/HVO
+volvo-penta	109	8			Diesel/HVO
+volvo-penta	110	9			Diesel/HVO
+volvo-penta	110	9	TWD1683GE	TWD1683GE	Diesel/HVO
+volvo-penta	111	10	TWD1683GE	TWD1683GE	Diesel/HVO
+volvo-penta	112	11	TWD1744GE	TWD1744GE	Diesel/HVO
+volvo-penta	113	12	TWG1781GE	TWG1781GE	Natural gas
