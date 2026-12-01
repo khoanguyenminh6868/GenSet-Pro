@@ -34,7 +34,8 @@ test("N1b: dung tích của dòng khớp ≥ 2 NCC khác, đường kính của 
   assert.equal(spec(p, "bore"), undefined); assert.equal(spec(p, "disp"), "2,216 L"); assert.equal(spec(p, "cyl"), "4");
   const s = eng("superwatt-swt", 103).find((r) => r.model === "1206D-E70TTAG1");
   assert.equal(spec(s, "bore"), undefined); assert.equal(spec(s, "disp"), "7.01 L");
-  for (const n of [119, 145]) { const j = eng("jiuan-power", n).find((r) => r.model === "6LTAA9.5-G1"); assert.equal(spec(j, "bore"), undefined, n); assert.equal(spec(j, "disp"), "9.5L", n); }
+  // 6LTAA9.5-G1 / G3: Khoa 24/11/2026 để nguyên (chờ tab "Giá trị nghi sai", bo-o-lech-126) → không đụng
+  for (const n of [119, 145]) { const j = eng("jiuan-power", n).find((r) => r.model === "6LTAA9.5-G1"); assert.equal(spec(j, "bore"), "114 × 145mm", n); assert.equal(spec(j, "disp"), "9.5L", n); }
 });
 
 test("N2 mingbang n124: cột dung tích trượt 4 dòng → bỏ cả 11 dòng; xi lanh, đường kính giữ", () => {
@@ -113,8 +114,8 @@ test("đổi một ký tự trong dòng nguồn → ngoại lệ không còn tr�
 });
 
 test("mỗi mục DISP_285 trúng đúng một dòng (ghi note), không dòng nào ngoài danh sách", () => {
-  const want = { agestar: 73, aosif: 2, "bdadl-shanghai": 1, "depco-power": 12, "fengfa-taizhou": 2, "fukangsi-yangzhou": 1, genlitec: 2, "haifeng-taizhou": 3,
-    "hanyang-weifang": 7, "huatai-yangzhou": 1, "huipu-power": 15, "jianghao-genset": 1, "jiuan-power": 2, "kangwo-guangdong": 6, "mingbang-mbkl": 17,
+  const want = { agestar: 73, aosif: 2, "bdadl-shanghai": 1, "depco-power": 11, "fengfa-taizhou": 2, "fukangsi-yangzhou": 1, genlitec: 2, "haifeng-taizhou": 3,
+    "hanyang-weifang": 5, "huatai-yangzhou": 1, "huipu-power": 15, "jianghao-genset": 1, "jiuan-power": 0, "kangwo-guangdong": 6, "mingbang-mbkl": 17,
     powerpack: 1, "superwatt-swt": 1, "taihai-taizhou": 2, "victory-generator": 17, "yunding-jiangsu": 3 };
   let total = 0;
   for (const [id, n] of Object.entries(want)) {
@@ -125,5 +126,5 @@ test("mỗi mục DISP_285 trúng đúng một dòng (ghi note), không dòng n�
     assert.equal(hit.size, n, `${id}: số dòng trúng`);
     total += hit.size;
   }
-  assert.equal(total, 169);
+  assert.equal(total, 164);
 });
