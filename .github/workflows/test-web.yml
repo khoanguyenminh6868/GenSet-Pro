@@ -27,7 +27,7 @@ jobs:
           cache: npm
           cache-dependency-path: web/test/package-lock.json
       # Kiểm tĩnh index.html (hàm trùng tên, navSnap/navRestore): không cần trình duyệt.
-      - run: node --test static.test.mjs
+      - run: node --test static.test.mjs shim-specstd.test.mjs
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       # Test khói: web/index.html thật + DB giả (fake-shim.js, fixtures/seed.json), không mạng ngoài.

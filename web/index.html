@@ -4155,22 +4155,35 @@ function specStdOf(part) {
   // hiện nửa bản chuẩn nửa đường cũ trong cùng một màn.
   // Dấu phiên bản chung (Q1, Khoa 30/11/2026 "dữ liệu chỉ là 1, không được lệch"): đọc dấu TRƯỚC, tải nhóm, rồi đọc lại phần
   // đầu của dấu; dấu đổi giữa chừng (workflow đang đăng) → coi như khác dấu (`moved`), không dùng bản chuẩn của lần tải này.
+  let fetched = false; // đã tải xong mọi nhóm: lỗi sau đó là lỗi ĐỌC dữ liệu, không phải lỗi tải
   specStd[part] = (async () => {
     // Lỗi đọc dấu / băm mã đọc (khác lỗi tải nhóm) được ghi lại để màn hiện dòng ghi chú, không im lặng (`specStdErr`).
-    const stamp = async (fn) => { try { return await fn(); } catch (e) { specStdErr[part] = "stamp"; throw e; } };
+    // Quá hạn (shim ném `timeout`) luôn là "timeout", dù ở bước nào.
+    const stamp = async (fn) => { try { return await fn(); } catch (e) { specStdErr[part] = e && e.timeout ? "timeout" : "stamp"; throw e; } };
     const meta = window.genbidSpecStdMeta ? await stamp(() => window.genbidSpecStdMeta(false)) : null;
     const readers = window.genbidReaderHashes ? await stamp(() => window.genbidReaderHashes(S.WEB_READERS)) : null;
     const lists = await Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids)));
+    fetched = true;
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();
     for (const r of lists.flat()) { const cur = m.get(r.key); if (cur) { Object.assign(cur.fields, r.fields); if (r.unread) cur.unread = { ...cur.unread, ...r.unread }; } else m.set(r.key, { ...r, fields: { ...r.fields } }); }
-    specStdStamp[part] = { meta, readers, moved: !!meta && (!head || head.at !== meta.at || head.state !== meta.state) };
+    specStdStamp[part] = { meta, readers, moved: !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state) };
     specStd[part] = m;
     catStdRedraw(part);
-  })().catch(() => { specStd[part] = "error"; if (specStdErr[part]) catStdRedraw(part); });
+  })().catch((e) => {
+    specStd[part] = "error";
+    if (!specStdErr[part]) {
+      specStdErr[part] = e && e.timeout ? "timeout" : fetched ? "read" : "load";
+      if (e && Number.isInteger(e.status)) specStdHttp[part] = e.status; // mã HTTP của lỗi tải (chỉ khi shim ném có mã)
+    }
+    catStdRedraw(part);
+  });
   return null;
 }
-const specStdErr = {}; // part → "stamp" khi lỗi nằm ở việc đọc dấu / băm mã đọc
+// part → "stamp" khi lỗi nằm ở việc đọc dấu / băm mã đọc, "load" khi lỗi ở việc tải nhóm, "timeout" khi một yêu cầu quá hạn
+// (shim.js GENBID_SPECSTD_TIMEOUT_MS), "read" khi đã tải xong mà dữ liệu nhận về không đọc được (ném sau lúc tải).
+const specStdErr = {};
+const specStdHttp = {};
 // Dấu của lần tải mỗi phần: { meta, readers, moved }. Kiểm theo luật CHUNG GenbidSpecStd.stampCheck (bot dùng cùng luật) với
 // NCC trang đang có (supAll + updated_at, như catSig): NCC đổi sau lần đăng bản chuẩn (Tìm NCC ghi lên web, lượt đăng dở), mã
 // đọc web/* khác mã đã dựng bản chuẩn, dấu đang "writing" / chưa có → KHÔNG dùng bản chuẩn cho cả màn (không trộn hai đường).
@@ -4195,7 +4208,14 @@ const SPEC_STD_WHY = { none: "Chưa có bản chuẩn.", writing: "Bản chuẩn
 const SPEC_STD_TAIL = "Màn hiện số chép nguyên văn từ bảng của nhà cung cấp, chưa gộp theo bản chuẩn. Tải lại trang để kiểm lại.";
 // Dòng ghi rõ khi bản chuẩn khác dấu hoặc không đọc được dấu (màn hiện số nguyên văn như trước).
 function catStdNoteHtml(part) {
-  if (specStd[part] === "error") return specStdErr[part] ? h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>` : "";
+  if (specStd[part] === "error") {
+    const why = specStdErr[part];
+    if (why === "stamp") return h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
+    if (why === "timeout") return h`<div class="note">Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
+    if (why === "read") return h`<div class="note">Bản chuẩn đã tải về nhưng không đọc được; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
+    const code = specStdHttp[part] ? ` (máy chủ trả ${specStdHttp[part]})` : ""; // chỉ in mã khi shim ném có mã HTTP
+    return h`<div class="note">Không tải được bản chuẩn từ máy chủ${code}; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
+  }
   const c = specStd[part] instanceof Map ? specStdCheck(part) : null;
   if (!c || c.ok) return "";
   const n = c.stale.length;

@@ -39,6 +39,8 @@ const SKIP = {
   "suppliers/engine-traits.mjs": "từ đặc thù hãng động cơ trong HSMT (lượt Gợi ý)",
   "suppliers/engine-variant.mjs": "gom biến thể động cơ khi xếp cấu hình (lượt Gợi ý)",
   "suppliers/one-source-check.mjs": "bộ kiểm one-source.json; verify.mjs chỉ nạp khi chạy dòng lệnh",
+  "suppliers/std-engine.mjs": "Gợi ý cấu hình ĐỌC bản chuẩn (cờ GENBID_STD_ENGINE, config-bot nạp); dựng bản chuẩn không gọi (luật lá phiếu nằm ở web/spec-std.js, đã ở READERS)",
+  "suppliers/stamp-gate.mjs": "bot chờ / so dấu phiên bản trước khi đọc bản chuẩn (std-engine nạp); dựng bản chuẩn không gọi",
   "bot/genbid-hsmt/sync-pure.js": "hàm thuần của bot đồng bộ (api-budget nạp)",
   "web/bidprice.js": "tệp tính giá; config-bot nạp để gọi capPick / kvaOf / brandSyncOf… trong lượt Gợi ý. Bản chuẩn KHÔNG gọi hàm nào của nó (familyOf đã tách ra suppliers/supplier-family.mjs, READERS); test chạy thật dưới đây đỏ nếu sau này có hàm của nó được gọi khi dựng bản chuẩn",
 };

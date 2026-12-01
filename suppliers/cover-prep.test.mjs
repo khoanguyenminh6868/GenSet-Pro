@@ -211,6 +211,32 @@ test("prep: ghi hsmt.txt đúng chữ HSMT, specs.json từ phân tích, read-or
   assert.equal(info.reused, false);
   assert.match(read(dir, "input.md"), /## Xuất xứ động cơ: Trung Quốc/);
 });
+// ---------- prep + bản chuẩn (cờ GENBID_STD_ENGINE, mặc định TẮT; buoc-5-goi-y-doc-chuan) ----------
+test("prep cờ TẮT: không đọc dấu / bản chuẩn (io.std không được gọi), meta.json như cũ", async () => {
+  delete process.env.GENBID_STD_ENGINE;
+  const dir = tmpDir("std-off");
+  const boom = async () => { throw new Error("không được gọi khi cờ tắt"); };
+  await C.prep("IB0000000016", dir, { origin: "cn" }, [BAND], null, io0({ io: { std: { stamp: boom, head: boom, stamps: boom, readers: boom, load: boom } } }));
+  assert.deepEqual(readJ(dir, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" } });
+});
+test("prep cờ BẬT: dấu khớp → meta.std; bản chuẩn đang ghi dở quá 20 phút → đường cũ, câu ghi rõ ở meta.stdNote (lượt không dừng)", async () => {
+  process.env.GENBID_STD_ENGINE = "1";
+  try {
+    const R = { "web/catalog.js": "r" }, ST = { v: 1, state: "done", at: "s", readers: R, suppliers: { "cn-band": { u: "2026-12-01T00:00:00Z" } }, ahead: [] };
+    let t = 0;
+    const base = { now: () => t, sleep: async (ms) => { t += ms; }, stamp: async () => ST, head: async () => ({ state: "done", at: "s" }), stamps: async () => [{ id: "cn-band", updated_at: "2026-12-01T00:00:00Z" }], readers: async () => R, load: async () => new Map() };
+    const ok = tmpDir("std-on");
+    await C.prep("IB0000000017", ok, { origin: "cn" }, [BAND], null, io0({ io: { std: base } }));
+    assert.deepEqual(readJ(ok, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" }, std: true });
+    const old = tmpDir("std-writing");
+    await C.prep("IB0000000018", old, { origin: "cn" }, [BAND], null, io0({ io: { std: { ...base, stamp: async () => ({ ...ST, state: "writing" }) } } }));
+    const m = readJ(old, "meta.json");
+    assert.equal(m.std, undefined);
+    assert.match(m.stdNote, /^Không dùng được bản chuẩn, lượt này chạy đường cũ: bản chuẩn đang được đăng lại/);
+    assert.ok(t >= 20 * 60 * 1000 - 60 * 1000, "đã chờ tới hạn 20 phút (đồng hồ giả)");
+    assert.ok(fs.existsSync(path.join(old, "catalog.md")), "lượt vẫn chạy (đường cũ)");
+  } finally { delete process.env.GENBID_STD_ENGINE; }
+});
 test("prep: Gợi ý lại khi HSMT + Yêu cầu khác không đổi (cùng reqHash) → dùng lại requirements đã đọc (Khoa 02/11), bỏ dòng byCode", async () => {
   const dir = tmpDir("reuse");
   const req = { code: "power_prime", item: "Công suất", requirement: "400 kVA", quote: "400 kVA", part: "genset", level: "must" };
