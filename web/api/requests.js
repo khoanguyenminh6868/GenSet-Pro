@@ -6,6 +6,7 @@
 import { SB_URL } from "./_supabase.js";
 import { authorized } from "./ingest.js";
 import { sandboxOn, tick, background } from "./_sandbox.js";
+import { queryOf as stdQueryOf, rowOf as stdRowOf } from "./specstd.js";
 
 const SERVICE = process.env.SUPABASE_SERVICE_ROLE_KEY;
 // tracked travels without notes and bid prices: those stay on the web.
@@ -50,6 +51,20 @@ export default async function handler(req, res) {
   }
   // ?kind=specstd-meta[&head=1]: dấu phiên bản chung của bản chuẩn (spec_std meta:current, suppliers/spec-stamp.mjs) cho bot
   // (suppliers/stamp-gate.mjs, Q1 bước 5). Cùng ingest token; đọc bằng khoá dịch vụ như kind=docs. Chưa có dấu → null.
+  // ?kind=specstd&part=engine&fields=a,b[&has=a][&sup=1][&from=N]: doc bản chuẩn cho bot (suppliers/std-engine.mjs remoteSource,
+  // Gợi ý cấu hình đọc bản chuẩn sau cờ GENBID_STD_ENGINE). CÙNG luật truy vấn / cắt mục với api/specstd.js của trang (queryOf,
+  // rowOf; không `full`), đọc bằng khoá dịch vụ như kind=docs; trang 1000 dòng theo id.
+  if (req.query?.kind === "specstd") {
+    const q = stdQueryOf(req.query);
+    if (q.error) return res.status(400).json({ error: q.error });
+    try {
+      const r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: SERVICE, Authorization: `Bearer ${SERVICE}`, Range: q.range } });
+      if (!r.ok) throw new Error(`read ${r.status}`);
+      const rows = await r.json();
+      if (!Array.isArray(rows)) throw new Error("read body");
+      return res.json(rows.map((x) => stdRowOf(x, q.fields, false, q.sup)));
+    } catch (e) { return res.status(502).json({ error: e.message }); }
+  }
   if (req.query?.kind === "specstd-meta") {
     const sel = req.query.head === "1" ? "state:data->state,at:data->at,commit:data->commit" : "data";
     try {

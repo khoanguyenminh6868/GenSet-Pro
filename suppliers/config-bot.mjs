@@ -43,6 +43,7 @@ import * as ET from "./engine-traits.mjs";
 import { variantFamily } from "./engine-variant.mjs";
 import * as CM from "./ctl-module.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
+import * as SE from "./std-engine.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SCRIPT = fileURLToPath(import.meta.url);
@@ -2149,7 +2150,8 @@ function twinFacts(e, ef, facts) {
   const own = new Set([...ef, ...e.uses.flatMap((u) => u.specs || [])].map((f) => f.key));
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
-export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP } = {}) {
+export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
+  // std: Map khoá động cơ → SE.engineStd (bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null = như main.
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
   const inRange = (x) => x != null && x >= cap.value * band.low && x <= cap.value * band.high + 1e-9;
@@ -2162,6 +2164,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
     if (focus && !focus.has(e.key)) continue;
     const viaCn = origin === "cn" && CAT.originOf(e) === "other";
     const ef = facts.get(`engine:${e.key}`) || [], eKeys = new Set(ef.map((f) => f.key));
+    // Số của bản chuẩn cho model này (null: không cờ / không doc; từng nhóm null: nhóm đó giữ đường cũ, Khoa 30/11/2026).
+    const sx = std ? std.get(e.key) || null : null;
     // Số dùng cho luật loại: của khoá + số mượn từ khoá X ↔ X^ (twinFacts).
     const borrowed = twinFacts(e, ef, facts), rf = borrowed.length ? [...ef, ...borrowed] : ef, twinUses = engineByKey.get(caretTwin(e.key))?.uses || [];
     // Displacement voters of this engine (dispVoters), built once when a row needs them.
@@ -2266,7 +2270,11 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         // Dung tích: các số chỉ khác độ làm tròn là một phiếu (majorityRound), so ngưỡng bằng số chính xác nhất (dispExact).
         return key === "disp" ? majorityRound(figs) : majorityOf(figs);
       };
-      const below = (key, min, read) => { const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]), fs = all.filter(([, x]) => x != null && x !== BLOCK), v = fs.map(([, x]) => x);
+      const below = (key, min, read) => {
+        // Bản chuẩn (cờ BẬT, model có số của nhóm): giá trị đứng đầu của web/spec-std.js thay lá phiếu số đông.
+        const sg = sx && min ? (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null) : null;
+        if (sg) { const x = SE.stdBelow(sg, min); if (x != null) srcOf[key] = { std: true, win: x, votes: SE.votesOf(sg) }; return x; }
+        const all =[...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]), fs = all.filter(([, x]) => x != null && x !== BLOCK), v = fs.map(([, x]) => x);
         const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null;
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
         if (mj) { const x = mj.group ? dispExact(mj, "min") : mj.win, lo = x < min; if (lo) srcOf[key] = { n: v.length, win: mj.win, votes: mj.votes, ...(mj.group ? { group: mj.group, exact: x } : {}) }; return lo ? x : null; }
@@ -2283,7 +2291,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const nread = (f, want, get) => { const x = normFig(f, ctxOf(f), want); if (x.ok) return get(x.r) ?? null; normSkip.push({ key: f.key, label: f.label, value: f.value, why: x.why, supplierId: f.supplierId ?? u.supplierId, line: f.line ?? u.line }); return x.why.includes("value") ? null : BLOCK; };
       const dispOf = ND ? (v, f) => nread(f, { unit: "L" }, (r) => r.num) : (v, f) => dispLitres(f);
       const cylOf = NC ? (v, f) => nread(f, {}, (r) => r.count) : (v) => numbersIn(v)[0] ?? null;
-      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
+      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!sx?.disp && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
       // Below a minimum of the HSMT (displacement, cylinders, prime) or past its largest displacement: the row is left out,
       // unless the HSMT names its engine model (`named`): then its sources disagree with the HSMT's own choice, and it
       // stays with 600 points off and the reason, for the agent to see.
@@ -2292,7 +2300,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // sources agree on, is left out (the engine model the HSMT names stays, as for every rule here).
       const traitMake = hints.trait?.engineMake;
       if (traitMake && !(e.make || "").split(" / ").includes(traitMake)) { ruled.push("trait"); why.push(`HSMT ghi ${hints.trait.engineTerms.map((x) => x.term).join(", ")} (đặc thù động cơ ${traitMake}), động cơ ${e.make ? `hãng ${e.make}` : "chưa rõ hãng"}`); }
-      const byMaj = (k) => (srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
+      const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c} NCC`).join(", ")})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp:${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
       if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}`); }
       // Past the largest displacement the HSMT allows: by the value the suppliers agree on (majority, voters merged as for
       // the minimum; Khoa 19/11/2026 "có"), else by every source as before.
@@ -2300,8 +2308,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const mjMax = dhF.length && MAJ_KEYS.has("disp") ? majOf(dhF, "disp") : null;
       // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng.
       const xMax = mjMax ? dispExact(mjMax, "max") : null;
-      const overMax = mjMax ? xMax > hints.maxDisp * 1.005 : dh.length && !dh0.includes(BLOCK) && dh.every((x) => x > hints.maxDisp * 1.005);
-      if (overMax) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: xMax }; why.push(`dung tích ${mjMax ? xMax : dh[0]} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
+      // Bản chuẩn (cờ BẬT, model có số dung tích): mọi giá trị đứng đầu quá trần.
+      const sgMax = sx?.disp && hints.maxDisp ? sx.disp : null, xStd = sgMax ? SE.stdOver(sgMax, hints.maxDisp) : null;
+      const overMax = sgMax ? xStd != null : mjMax ? xMax > hints.maxDisp * 1.005 : dh.length && !dh0.includes(BLOCK) && dh.every((x) => x > hints.maxDisp * 1.005);
+      if (overMax) { score -= 600; ruled.push("maxDisp"); if (sgMax) srcOf.maxDisp = { std: true, win: xStd, votes: SE.votesOf(sgMax) }; else if (mjMax) srcOf.maxDisp = { win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: xMax }; why.push(`dung tích ${sgMax ? xStd : mjMax ? xMax : dh[0]} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
       if (cl != null) { score -= 600; ruled.push("cyl"); why.push(`${cl} xi lanh < ${hints.minCyl} HSMT yêu cầu${byMaj("cyl")}`); }
       // The HSMT gives the bare count (cylExact, Khoa 2026-11-17): another count by every source that gives one, the
       // row's own cell first ("12V", "12.V"), is left out too (a 12-cylinder engine for "6 xy lanh"). Sources that
@@ -2310,9 +2320,14 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         const cnt = (v) => { const m = String(v ?? "").match(/\d{1,2}/); return m ? Number(m[0]) : null; };
         const ownC = [...(u.specs || []).filter((f) => f.key === "cyl").map((f) => cnt(f.value)), ...(u.line ? CAT.cellsOf(u.line).filter((c) => /^\s*(?:\d{1,2}\s*[.\-]\s*[VL]|[VL]\s*-?\s*\d{1,2})\s*$/i.test(c)).map(cnt) : [])].filter((x) => x != null);
         // No cell of its own: the engine's count the suppliers agree on by the majority rule, when there is one.
+        // Cờ BẬT + model có số xi lanh trong bản chuẩn: giá trị đứng đầu của bản chuẩn thay số đông / mọi nguồn.
+        const sCyl = ownC.length ? null : sx?.cyl || null, offStd = sCyl ? SE.stdCylOff(sCyl, hints.minCyl) : null;
+        if (sCyl) { if (offStd != null) { srcOf.cyl = { std: true, win: offStd, votes: SE.votesOf(sCyl) }; score -= 600; ruled.push("cyl"); why.push(`${offStd} xi lanh, HSMT ghi ${hints.minCyl} xi lanh${byMaj("cyl")}`); } }
+        else {
         const eMaj = ownC.length ? null : majOf(rf.filter((f) => f.key === "cyl").map((f) => [f, cylOf(f.value, f)]));
         const cs = ownC.length ? ownC : eMaj ? [eMaj.win] : rf.filter((f) => f.key === "cyl").map((f) => cnt(f.value)).filter((x) => x != null);
         if (cs.length && cs.every((x) => x !== hints.minCyl)) { if (eMaj) srcOf.cyl = { win: eMaj.win, votes: eMaj.votes }; score -= 600; ruled.push("cyl"); why.push(`${cs[0]} xi lanh, HSMT ghi ${hints.minCyl} xi lanh${byMaj("cyl")}`); }
+        }
       }
       // The row's prime output (catalog.js reads it from the column titles) below the prime the HSMT asks for.
       const pr = u.power?.prime, mp = hints.minPrime;
@@ -2398,7 +2413,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const hzV = hints.freq ? freqVerdict(e, u, hints.freq, { twinUses, sup, sheets: freqSheets }) : null;
       if (hzV?.out) { score -= 600; ruled.push("freq"); why.push(hzV.why); }
       else if (hzV?.ask) why.push(hzV.why);
-      const byTwin = (ruled.includes("cyl") && borrowed.some((f) => f.key === "cyl")) || ((ruled.includes("disp") || ruled.includes("maxDisp")) && borrowed.some((f) => f.key === "disp" || f.key === "bore")) || ((hzV?.kind === "makerList" || hzV?.kind === "only50") && twinUses.some(hzOfRow));
+      const byTwin = (ruled.includes("cyl") && !srcOf.cyl?.std && borrowed.some((f) => f.key === "cyl")) || ((ruled.includes("disp") || ruled.includes("maxDisp")) && !srcOf.disp?.std && !srcOf.maxDisp?.std && borrowed.some((f) => f.key === "disp" || f.key === "bore")) || ((hzV?.kind === "makerList" || hzV?.kind === "only50") && twinUses.some(hzOfRow));
       if (byTwin) why.push(`có dùng số của mã ${caretTwin(e.key)} (mã cùng gốc, khác dấu "^")`);
       if (cap && cap.rating !== "standby" && isEspCode(e)) { score -= 600; ruled.push("esp"); why.push(`mã "^": tờ hãng ghi chủ yếu cho dự phòng (ESP), HSMT đòi công suất liên tục`); }
       // Tỉ số nén HSMT ghi trơ là số chính xác (Khoa 21/11/2026, IB2600603983: "cần phải khớp với yêu cầu của hsmt"): cùng
@@ -2406,7 +2421,11 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // xét: comprOf đọc cả HSMT, chưa biết con số thuộc cỡ nào.
       if (hints.comprExact && hints.compr != null && !hints.multiSize) {
         // Mã có tiền tố nước ("UK 4006-23TAG2A") là mã gốc do NCC ghi kèm nơi sản xuất: dùng số của mã gốc.
-        const off = comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
+        // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): giá trị đứng
+        // đầu của bản chuẩn thay luật "mọi nguồn một số".
+        const sC = sx?.compr && !COMPR_SAME.has(e.key) ? sx.compr : null, offStd = sC ? SE.stdComprOff(sC, hints.compr, sameCompr) : null;
+        const off = sC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
+        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn: ${Object.entries(SE.votesOf(sC)).map(([v, c]) => `${v} × ${c} NCC`).join(", ")}), HSMT ghi ${hints.compr}:1`); }
         if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
       }
       // NCC tự ghi nước sản xuất ngay trước mã động cơ ("India 4006-23TAG2A", kaihua n122; Khoa 21/11/2026): nước ngoài nhóm
@@ -3065,6 +3084,23 @@ export async function rowFlagsOf(read) {
     throw new Error("chưa có doc");
   } catch (e) { console.error(`CẢNH BÁO: không đọc được rowflags/current (${e?.message || e}): tự tính cờ dòng`); return null; }
 }
+// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE=1). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
+// lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
+// hạn mà lệch → đường cũ; ca chỉ lệch NCC theo GENBID_STD_STALE, mặc định "old"). `io` thay mọi lần gọi mạng (test).
+// → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
+export async function stdOfRun(all, { local = false, io = null, mode = SE.staleMode(), waitMs, everyMs } = {}) {
+  try {
+    if (local && !io) return { std: await SE.localSource(all), suppliers: all, note: "" };
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const real = { stamp: () => api("kind=specstd-meta"), head: () => api("kind=specstd-meta&head=1"), stamps: () => api("kind=stamps&coll=supplier"), readers: async () => SE.readersOf(),
+      load: (stamp) => SE.remoteSource(api, { cacheFile: path.join(DOC_CACHE, "specstd-engine.json"), stamp }), now: () => Date.now(), sleep };
+    const r = await SE.stdForRun(all, { ...real, ...(io || {}) }, { mode, ...(waitMs != null ? { waitMs } : {}), ...(everyMs != null ? { everyMs } : {}) });
+    if (r.note) console.error(`Bản chuẩn: ${r.note}`);
+    return { std: r.std, suppliers: r.suppliers, note: r.note };
+  } catch (e) {
+    return { std: null, suppliers: all, note: `Không dùng được bản chuẩn, lượt này chạy đường cũ: lỗi ${e?.message || e}` };
+  }
+}
 export async function prep(key, dir, reqData = {}, given = null, multi = null, io = {}) {
   const { doc: read = doc, allDocs: readAll = allDocs, supDir = path.join(ROOT, "cn"), local = !!process.env.GENBID_LOCAL_SUPPLIERS, memoDir = WEB_MEMO_DIR, today = new Date().toISOString().slice(0, 10) } = io;
   fs.mkdirSync(path.join(dir, "web"), { recursive: true });
@@ -3078,7 +3114,12 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   fs.writeFileSync(path.join(dir, "hsmt.txt"), text, "utf8");
   const a = analysis?.result;
   const cap = multi ? multi.size.cap : capacity([reqData.bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
-  const all = suppliers.map((d) => d.data), hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
+  let all = suppliers.map((d) => d.data);
+  const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
+  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE=1, MẶC ĐỊNH TẮT; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
+  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt: std null, y như main.
+  let std = null, stdNote = "";
+  if (SE.stdEngineOn()) ({ std, suppliers: all, note: stdNote } = await stdOfRun(all, { local, io: io.std }));
   // Xuất xứ: "Tất cả" (the web's default) and a request from Sync follow the HSMT: the G7 / G20 it requires, else every
   // origin (Khoa, 2026-11-04). Trung Quốc, G7, G20 or Khác chosen on the web stays.
   const fromHsmt = reqData.from === "sync" || originOfReq(reqData.origin) === "all", asked = fromHsmt ? "all" : originOfReq(reqData.origin);
@@ -3101,7 +3142,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // Đầu phát theo datasheet hãng (dau-phat-hang B): what the HSMT asks of the alternator, from the analysis' lines here (check
   // reads it again from the agent's requirements), and the models of the makers' sheets that meet it.
   const altMakers = makerAltOn() ? makerAltsOf(all, (a?.technicalSpecs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) })), { cap, hsmtText: text }) : null;
-  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: all, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}) });
+  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: all, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}) });
   // What earlier runs searched on the internet and did not find, for the models of this run (web-memo.mjs, Khoa 2026-11-12).
   const runList = runModels(top), negMd = MEMO.negativesMd(MEMO.loadNeg(memoDir), runList, today, { origin, hsmtText: text });
   // catalog.md whole for the code and grep; parts under the Read limit for the agent (writeForRead, read-order.json).
@@ -3114,7 +3155,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // What of the HSMT text may be missing (hsmtGaps): a section of input.md and, after the run, the result's notes.
   const gaps = hsmtGaps({ hsmt, parts, notice, text });
   // cap: the size of this run, for check to hold an internet configuration to the power band (Khoa 18/11/2026, điều 2).
-  fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin, ...(cap ? { cap } : {}), ...(auto && GROUP_ORIGIN.has(origin) ? { basis: brand ? "brand" : "origin" } : {}), ...(multi ? { sized: true } : {}), ...(gaps.length ? { hsmtGaps: gaps.map((g) => g.why) } : {}) }), "utf8");
+  fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin, ...(cap ? { cap } : {}), ...(auto && GROUP_ORIGIN.has(origin) ? { basis: brand ? "brand" : "origin" } : {}), ...(multi ? { sized: true } : {}), ...(gaps.length ? { hsmtGaps: gaps.map((g) => g.why) } : {}), ...(std ? { std: true } : {}), ...(stdNote ? { stdNote } : {}) }), "utf8");
   // The analysis' technical lines, for check to list the ones no requirement covers (uncoveredSpecs).
   fs.writeFileSync(path.join(dir, "specs.json"), JSON.stringify((a?.technicalSpecs || []).map(({ item, requirement }) => ({ item, requirement }))), "utf8");
   // The requirements read last time, when the HSMT and Yêu cầu khác are the same (Khoa, 2026-11-02): Gợi ý lại only
@@ -6924,6 +6965,9 @@ ${r.stderr || ""}`, "utf8");
           // What of the HSMT text may be missing before the agent read it (prep, hsmtGaps).
           const hm = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")).hsmtGaps || [] : [];
           for (const why of hm) cov.unshift(capNote(`Văn bản HSMT có thể thiếu: ${why}.`));
+          // Bản chuẩn không dùng được / bỏ NCC (cờ GENBID_STD_ENGINE, prep stdOfRun): ghi rõ vào kết quả lượt.
+          const sn = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")).stdNote : "";
+          if (sn) cov.unshift(sn);
           result.notes = [...(result.notes || []), ...g.notes, ...cov];
           if (g.notes.length) console.log(`${key}${size ? ` máy ${size.label}` : ""}: CHỐT ĐỌC — ${g.notes.join(" | ")}`);
           if (cov.length) console.log(`${key}${size ? ` máy ${size.label}` : ""}: độ phủ yêu cầu — ${cov.length} ghi chú`);
