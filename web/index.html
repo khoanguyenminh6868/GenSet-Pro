@@ -4278,7 +4278,9 @@ const catStdTag = () => h` <span class="chip mut" title="${CAT_STD_TIP}">bản c
 // (hợp, một NCC ghi hai cách đếm một lần) + các cách nguồn ghi. Thiếu số NCC (bản chuẩn hỏng) thì nói chưa rõ, không gọi là
 // giá trị một nguồn internet.
 const catStdSupText = (v) => (v.oneSource ? "một nguồn internet, chưa nhà cung cấp nào ghi" : v.unknown ? "chưa rõ số nhà cung cấp" : `${v.suppliers} nhà cung cấp`);
-const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""})</span></div>`;
+// Công suất động cơ: điều kiện nguồn ghi (loại liên tục / dự phòng, tốc độ) và số NCC từng điều kiện; chỉ in khi có điều kiện.
+const catStdCondText = (v) => (v.conds && v.conds.some((c) => c.label) ? `; điều kiện nguồn ghi: ${v.conds.map((c) => `${c.label || "không ghi điều kiện"} (${c.suppliers})`).join(", ")}` : "");
+const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""}${catStdCondText(v)})</span></div>`;
 function catStdGroupHtml(g) {
   const lay = g.std.layouts || [];
   return g.values.map(catStdValueHtml).join("")

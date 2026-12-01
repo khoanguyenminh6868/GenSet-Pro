@@ -90,7 +90,9 @@ export function oldPowerNums(text, label = "") {
     const n = Number(/^\d{1,3},\d{3}$/.test(m[1]) ? m[1].replace(",", "") : m[1].replace(",", "."));
     if (!Number.isFinite(n) || n <= 0) continue;
     if (/@\s*$/.test(t.slice(0, m.index))) continue;
-    if (SPEED_SET.has(n) &&/(?:[@/]|\bat)\s*$/i.test(t.slice(0, m.index))) continue;
+    // "746/1000" (kW / HP, tỉ số 1,30–1,37): số sau "/" là HP, không phải tốc độ (KT38-G, K38-DM: ô nhãn kW/Hp của ettes).
+    const before = t.slice(0, m.index), kwBefore = /(\d+(?:[.,]\d+)?)\s*\/\s*$/.exec(before), hpOfKw = kwBefore && n / Number(kwBefore[1].replace(",", ".")) >= 1.3 && n / Number(kwBefore[1].replace(",", ".")) <= 1.37;
+    if (SPEED_SET.has(n) && !hpOfKw && /(?:[@/]|\bat)\s*$/i.test(before)) continue;
     if (rpmLabel && n >= 1000 && /\/\s*$/.test(t.slice(0, m.index)) && !/^\s*\//.test(t.slice(m.index + m[0].length))) continue;
     out.push(n);
   }
@@ -111,7 +113,8 @@ export const GROUP_DEF = {
   // khác nhau là bình thường), nên không xếp loại theo số đầu (`noTop`). `skipped`: mục bản chuẩn trang không hiện (ô khoảng chữ,
   // ô quá hai số).
   power: { vi: "Công suất động cơ", catKey: "engPower", noTop: true, oldNum: oldPowerNums, read: (f) => STD.powerOf(f), text: (c) => STD.powerText(c),
-    skipped: (f) => [...(f?.power_kwm || []), ...(f?.power_hp || [])].filter((it) => !STD.powerEntries({ power_kwm: [it] }).length) },
+    // Mục không hiện được (bản trùng của ô cặp kW / tốc độ không tính): model có mục như vậy giữ đường cũ cả model (`powerOf` null).
+    skipped: (f) => STD.powerSkipped(f || {}).map((x) => x.it), skippedVi: "không hiện được (ô khoảng, ô quá hai số, mục hỏng)" },
   speed: { vi: "Tốc độ quay", catKey: "speed", oldNum: oldSpeedNum, read: (f) => STD.speedOf(f), text: (c) => STD.speedText(c),
     // Mục không phải số đơn (ô hai tốc độ) hoặc số ngoài 300–6000; model có mục như vậy giữ đường cũ cả model (`speedOf` null).
     skipped: (f) => (f?.speed || []).filter((it) => typeof it.value !== "number" || !STD.speedOf({ speed: [it] })), skippedVi: "không phải số rpm đơn (ô hai tốc độ / số ngoài 300–6000)" },

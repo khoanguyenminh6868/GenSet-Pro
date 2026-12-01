@@ -15,8 +15,10 @@
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
     compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
     disp: { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true },
-    // Tốc độ quay. Công suất động cơ (`powerOf` dưới đây) CHƯA chuyển: bản chuẩn thiếu số (nghiem-thu/man-thong-so-kwm-toc-do.md).
     speed: { part: "engine", fields: ["speed"], has: "speed", catKey: "speed", ids: true },
+    // Công suất động cơ (man-thong-so-cong-suat, Khoa 01/12/2026): kWm + HP, mỗi số một giá trị kèm điều kiện (`powerOf`). `has`
+    // = power_kwm: model chỉ có power_hp (7 model) không được tải nên giữ đường cũ.
+    power: { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", catKey: "engPower", ids: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
@@ -264,8 +266,8 @@
   const speedLabel = (n) => `${n} rpm`;
   const speedText = (c) => (c ? c.top.map(speedLabel).join(" / ") : "");
 
-  // Công suất động cơ (Khoa 01/12/2026) — CHƯA nối vào GROUPS / màn Thông số: so cũ ↔ mới còn 126 model mất số (bản chuẩn không
-  // ghi HP của ô "kW/Hp", không ghi số thứ hai của "11/1500 13/1800", bỏ ô khoảng); chỉ `spec-std-compare.mjs` dùng. Bản chuẩn ghi bảng { rating, rpm, kwm | hp | figure } (`power_kwm`, `power_hp`). Mỗi SỐ
+  // Công suất động cơ (Khoa 01/12/2026), đã nối vào GROUPS sau #1307 (bản chuẩn ghi HP của ô "kW/Hp" và từng cặp kW / tốc độ).
+  // Bản chuẩn ghi bảng { rating, rpm, kwm | hp | figure } (`power_kwm`, `power_hp`). Mỗi SỐ
   // là một giá trị (cột + số), kèm các điều kiện nguồn ghi (loại prime / standby, tốc độ) và số NCC từng điều kiện; KHÔNG so
   // prime với standby (chỉ khác loại, không là "số đầu") nên không có `top`. HP chỉ hiện số nguồn ghi, không quy đổi sang kWm.
   // Số không ghi đơn vị (cột `figure`) hiện kèm lời nói rõ, không coi là kWm. Hai số một ô ("4,9kW prp ; 5,4kW standby" có
@@ -293,15 +295,35 @@
     }
     return out;
   }
+  // Mục bản chuẩn KHÔNG ra số nào trên màn và không phải bản trùng của số đã hiện: ô khoảng ("618-680", lưu chuỗi), ô quá hai số
+  // chưa tách ("13 . 5/3000 15/3600", "36/49/1500"), mục hỏng. Bản trùng (bỏ khi hiện, #1307): mục `options` cả ô "11/1500
+  // 13/1800" ([11, 1500, 13, 1800]) mà từng cặp đã có mục kWm riêng kèm tốc độ. (Mục kW mang `cond.hp` KHÔNG là bản trùng:
+  // `powerEntries` không đọc `cond.hp`, HP chỉ hiện từ mục `power_hp`, nên mỗi số hiện một lần.)
+  function powerSkipped(fields, entries = powerEntries(fields)) {
+    const out = [];
+    for (const key of ["power_kwm", "power_hp"]) for (const it of Array.isArray(fields && fields[key]) ? fields[key] : []) {
+      if (powerEntries({ [key]: [it] }).length) continue;
+      const x = it && it.value && typeof it.value === "object" ? it.value.kwm : null;
+      const pairs = key === "power_kwm" && Array.isArray(x) && x.length >= 4 && x.length % 2 === 0 ? x.map((_, i) => (i % 2 ? null : [x[i], x[i + 1]])).filter(Boolean) : null;
+      if (pairs && pairs.every(([a, r]) => entries.some((e) => e.col === "kwm" && e.nums.length === 1 && e.nums[0] === a && e.rpm === r))) continue;
+      out.push({ key, it });
+    }
+    return out;
+  }
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : ""].filter(Boolean).join(", ");
   const powerLabel = (e) => {
     const n = e.nums.map(vnum).join(" / ");
     return e.col === "hp" ? `${n} HP` : e.col === "kwm" ? `${n} kWm${e.nums.length > 1 ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
   };
   // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
+  // Model có BẤT KỲ mục không hiện được (`powerSkipped`) thì giữ đường cũ cho CẢ model (Khoa 01/12/2026, như tốc độ): hiện riêng
+  // các số còn lại sẽ làm mất số của ô khoảng / ô quá hai số. Không có `power_kwm` thì null (đúng `has` của GROUPS.power).
   function powerOf(fields) {
+    if (!(Array.isArray(fields && fields.power_kwm) && fields.power_kwm.length)) return null;
+    const entries = powerEntries(fields);
+    if (powerSkipped(fields, entries).length) return null;
     const by = new Map();
-    for (const e of powerEntries(fields)) {
+    for (const e of entries) {
       const k = `${e.col}|${e.oneSource ? 1 : 0}|${e.nums.join(",")}`;
       by.set(k, [...(by.get(k) || []), e]);
     }
@@ -367,6 +389,7 @@
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
     if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
+    if (name === "power") return powerOf(fields);
     if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
@@ -411,7 +434,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerOf, powerText, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;
