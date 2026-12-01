@@ -23,7 +23,8 @@ test("powerpack: 126 trang → 126 bản ghi động cơ, mỗi bản có công 
     assert.equal(r.sheet, "bảng dọc");
     assert.ok(r.power.prime && r.power.standby, r.model);
     // bo-o-lech-126 (Khoa 24/11/2026): Y4105D ghi "Displacement | lt | 4,33" cho 4 xi lanh 80 × 90 (1,81 L) → `dropspec` disp.
-    for (const k of ["compr", "cyl", "disp", "bore"]) assert.ok(spec(r, k) || (r.model === "Y4105D" && k === "disp"), `${r.model} thiếu ${k}`);
+    // dung-tich-285 (Khoa 01/12/2026, N1b): 404A-22G1 ghi "84 × 90" (2,00 L) cạnh 2,216 L của 15 NCC khác (84 × 100) → `dropspec` bore.
+    for (const k of ["compr", "cyl", "disp", "bore"]) assert.ok(spec(r, k) || (r.model === "Y4105D" && k === "disp") || (r.model === "404A-22G1" && k === "bore"), `${r.model} thiếu ${k}`);
   }
 });
 
