@@ -1,0 +1,5 @@
+- 01/12/2026 ~09:30 UTC: XONG đo gộp lượt 14 cho PR nháp #1294 (nhien-lieu-p1-p2), đầu nhánh 6c5dcdc8 (khớp đầu khoá), gốc main 5e5aafa2.
+- Kết luận về số đo: MERGE ĐƯỢC. Gói diesel (949 lượt) và hỗn hợp (15 lượt): 0 dòng đổi; 0 chưa giải thích; 0 lượt lỗi.
+- Gói xăng (32 lượt; không có gói khí): top 30 đổi 4 dòng (2 ra D722 kubota, 2 vào), `all` rời 92 dòng (depco 83, supermaly 4, kubota 4, tecgen 1), 0 đổi điểm; `dropped` +92 khớp.
+- Bản ghi: 1.777 đổi fuel → diesel (A 952, D 825), 0 bản ghi khác đổi. Volvo (D) 0 dòng ảnh hưởng.
+- Báo cáo: `nghiem-thu/do-gop-luot-14.md` + `-pr.tsv` + `-all.tsv`. Không có câu chờ Khoa; không bị chặn.
