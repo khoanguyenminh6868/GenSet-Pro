@@ -306,6 +306,9 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   assert.match(m, /all = withFound\(suppliers, records\)/);
   assert.ok(m.indexOf("stdRunOf(all)") < m.indexOf("checkNewConfigs("), "quyết trước khi đối chiếu");
   assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
+  // N5 (soát #1305): đường cũ của quyết định lại → câu ghi chú vào result.notes của cỡ máy, trước khi đối chiếu.
+  assert.match(m, /if \(stdRun\?\.note && !result\.notes\.includes\(stdRun\.note\)\) result\.notes\.push\(stdRun\.note\);/);
+  assert.ok(m.indexOf("result.notes.push(stdRun.note)") > m.indexOf("stdRunOf(all)") && m.indexOf("result.notes.push(stdRun.note)") < m.indexOf("checkNewConfigs("));
   // Không còn chỗ gọi catalogMd ngoài prep / checkNewConfigs (đường nào thêm thì phải nhận quyết định chung).
   const calls = [...src.matchAll(/[^.\w]catalogMd\(|catalogOf\(/g)].length;
   assert.equal(calls, 3, "định nghĩa catalogMd + prep + checkNewConfigs (catalogOf)");

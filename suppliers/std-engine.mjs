@@ -72,7 +72,13 @@ export async function remoteSource(get, { cacheFile = null, stamp = null } = {})
 // liệu → Promise kết quả (gói chạy song song cùng dữ liệu dùng chung MỘT lần chờ / tải), `waitedMs` = tổng thời gian đã chờ
 // "writing" của lượt (cả lượt chờ tối đa WAIT_MS, không chờ lại từ đầu cho mỗi gói / cỡ máy). Chỉ kết quả DÙNG ĐƯỢC được nhớ hết
 // lượt; kết quả đường cũ chỉ được dùng chung trong lúc đang quyết (A1, soát #1299).
-export const runMemo = () => ({ gates: new Map(), waitedMs: 0 });
+// N2 (soát #1305): ngân sách chờ tính theo ĐỒNG HỒ trên hợp các khoảng chờ: `busy` = số gói đang chờ "writing", `since` = lúc gói
+// đầu tiên bắt đầu chờ trong đợt đang mở; gói song song cùng chờ chỉ tiêu ngân sách một lần, và gói bắt đầu chờ ở phút 10 chỉ
+// còn 10 phút. `waitedMs` = phần đã đóng.
+// N1 (soát #1305): `retried` = khoá dữ liệu đã THỬ LẠI một lần trong lượt mà vẫn không dùng được vì lý do không tự hết (mã đọc
+// khác, NCC lệch khi dấu "done", chưa có bản chuẩn, lỗi đọc…): gói sau cùng khoá đọc lại MỘT lần, không ngủ thử lại 1 phút nữa.
+export const runMemo = () => ({ gates: new Map(), waitedMs: 0, busy: 0, since: 0, retried: new Set() });
+const spentOf = (memo, now) => memo.waitedMs + (memo.busy ? Math.max(0, now - memo.since) : 0);
 // Khoá dữ liệu: NCC lượt dùng (id + updated_at trên web) + băm mã đọc của checkout. Cùng khoá = cùng dữ liệu đầu vào của bản chuẩn.
 export const gateKeyOf = (stamps, readers) => crypto.createHash("sha256")
   .update(JSON.stringify([stamps.map((s) => `${s.id}|${s.updated_at}`).sort(), Object.entries(readers || {}).sort()])).digest("hex");
@@ -86,10 +92,15 @@ export const gateKeyOf = (stamps, readers) => crypto.createHash("sha256")
 export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 * 1000, retryMs = RETRY_MS, timeoutS = 30, memo = null } = {}) {
   const ids = new Set(suppliers.map((s) => s.id));
   const log = io.log || (() => {});
-  // Chỉ NCC lượt dùng: bản ghi "incomplete" / loại trừ trên web không vào bản chuẩn, cũng không vào lượt.
-  const mine = async () => (await io.stamps()).filter((s) => s && ids.has(s.id));
-  if (!memo) return decide();
+  // Chỉ NCC lượt dùng: bản ghi "incomplete" / loại trừ trên web không vào bản chuẩn, cũng không vào lượt. NCC của lượt không có
+  // dấu (không có trong danh sách trên web) → mục `updated_at: null`, cổng coi là lệch (N3, soát #1305; trước đây bị bỏ qua lặng lẽ).
+  const mine = async () => {
+    const got = (await io.stamps()).filter((s) => s && ids.has(s.id));
+    const seen = new Set(got.map((s) => s.id));
+    return [...got, ...[...ids].filter((id) => typeof id === "string" && !seen.has(id)).map((id) => ({ id, updated_at: null }))];
+  };
   let key = null;
+  if (!memo) return decide();
   try { key = gateKeyOf(await mine(), await io.readers()); } catch (e) { log(`bản chuẩn: không lập được khoá nhớ (${e?.message || e})`); }
   if (key && memo.gates.has(key)) return memo.gates.get(key);
   const p = decide();
@@ -106,15 +117,23 @@ export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 
   async function decide() {
     let last = null;
     const gio = { ...io, stamp: async () => (last = await io.stamp()), stamps: mine };
-    const prior = memo ? memo.waitedMs : 0;
-    const left = Math.max(0, waitMs - prior);
-    const w = await waitGate(gio, { waitMs: left, everyMs, retryMs, timeoutS, priorMs: prior, budgetMs: waitMs });
-    if (memo) memo.waitedMs += w.waitedMs;
+    const prior = memo ? spentOf(memo, io.now()) : 0;
+    // N1: khoá này đã thử lại trong lượt (gói trước) → không ngủ thử lại nữa.
+    const again = !!(memo && key && memo.retried?.has(key));
+    const budget = memo ? {
+      begin: () => { if (memo.busy++ === 0) memo.since = io.now(); },
+      end: () => { if (--memo.busy === 0) memo.waitedMs += Math.max(0, io.now() - memo.since); },
+      spentMs: () => spentOf(memo, io.now()),
+      leftMs: () => waitMs - spentOf(memo, io.now()),
+    } : null;
+    const w = await waitGate(gio, { waitMs, everyMs, retryMs: again ? 0 : retryMs, timeoutS, priorMs: prior, budgetMs: waitMs, budget });
+    if (memo && key && w.retried && !w.ok) (memo.retried ||= new Set()).add(key);
     if (w.gate?.error) log(`bản chuẩn: đọc dấu lỗi: ${w.gate.error}`);
     const old = (why) => ({ std: null, suppliers, note: `Không dùng được bản chuẩn, lượt này chạy đường cũ: ${why}`, gate: w.gate });
     if (!w.ok) {
       if (w.gate?.reason !== "suppliers" || !w.gate.drop?.length) return { std: null, suppliers, note: w.note || noteOf(w.gate), gate: w.gate };
-      return old(`${w.gate.drop.length} nhà cung cấp chưa vào bản chuẩn (${w.gate.stale.map((s) => `${s.id}: ${WHY_VI[s.why] || s.why}`).join("; ")}); không có lượt đăng bản chuẩn nào đang chạy, kiểm lại sau ${Math.round(retryMs / 60000)} phút vẫn lệch`);
+      const recheck = w.retried ? `kiểm lại sau ${Math.round(retryMs / 60000)} phút vẫn lệch` : again ? "đã kiểm lại ở gói trước trong lượt bot này, vẫn lệch" : "không kiểm lại";
+      return old(`${w.gate.drop.length} nhà cung cấp chưa vào bản chuẩn (${w.gate.stale.map((s) => `${s.id}: ${WHY_VI[s.why] || s.why}`).join("; ")}); không có lượt đăng bản chuẩn nào đang chạy, ${recheck}`);
     }
     const late = (e) => (isTimeout(e) ? ` (quá ${timeoutS} giây không trả lời)` : "");
     let std;
