@@ -3563,6 +3563,31 @@
       [115, "QTA10V-EG1490C", "| QTA10V-EG1490C | 1490 | 1345 | 1320/1650 | 1200/1500 | V10 | 53.8 | 4732 | 302", "4732"],
       [115, "QTA10V-EG1670C", "| QTA10V-EG1670C | 1670 | 1520 | 1500/1875 | 1350/1688 | V10 | 53.8 | 4732 | 344", "4732"]].map(([n, genset, line, from]) => (
       { supplierId: "googol", n, genset, line, act: "dropspec", keys: ["weight"], from, khoa: "Khoa chốt 30/11/2026", why: `[googol n${n}] cột "Weight (kg)" là khối lượng ĐỘNG CƠ (Khoa chốt 30/11/2026, K4), không phải tổ máy; bộ trường chưa có khối lượng động cơ nên bỏ khỏi khối lượng tổ máy` })),
+    // dropspec-cyl (lượt riêng sau #1293, chủ dự án duyệt 01/12/2026): DÒNG NGUỒN ghi SAI số xi lanh. Chỉ bỏ ô xi lanh của đúng dòng, giữ mọi số khác.
+    // Luật căn cứ: bỏ khi (A) NCC khác ghi số khác cho ĐÚNG mã model (không gộp mã gần giống) hoặc (B) dòng tự mâu thuẫn mà số đúng làm khớp.
+    // Khớp theo dòng nguồn nguyên văn (nguồn đổi chữ thì hết hiệu lực). Báo cáo: dieu-phoi nghiem-thu/dropspec-cyl.md.
+    ...[["A", "depco-power", 2358, "g:DPK-DDE-510", "| Cylinder | 6 | Cooling system | Water-cooling",
+        "dòng ghi 6 xi lanh nhưng cùng bảng ghi Arrangement V8 và 132 × 145 × 8 = 15.87 L = dung tích ghi; BF8M1015CP-LA G1A ở huatai n104, liangzi n113, world-power n103 ghi 8"],
+      ["A", "depco-power", 2302, "g:DPK-DFAW-130", "| Cylinder | 4 | Cooling system | Water-cooling",
+        "dòng ghi 4 xi lanh nhưng cùng bảng ghi Arrangement 6L; CA6DF2D-16D ở waeta-fujian n112 ghi 6 xi lanh / 6.55 L (110 × 115 × 6)"],
+      ["A", "yunding-jiangsu", 2008, "g:YDW-132GF", "| YDW-132GF | 132 | 165 | 237.6 | WP6D152E310 | 9 | 105*130 | 6.75 | 16 | 195 | 2420*930*1550 | 1500",
+        "dòng ghi 9 xi lanh; 105 × 130 × 6 = 6.75 L = dung tích ghi; WP6D152E310 ở hanyang-weifang n113 và fukangsi-yangzhou n2004 ghi 6"],
+      ["A", "victory-generator", 114, "g:V64F", "| V64F | 50 | 58 | 73 | 64 | 80 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1200",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác (web/catalog.js DISP_285_TABLES victory); WP4D100E200 ở 14 NCC khác (huipu, jianghao, yunding, kangwo, ...) ghi 4"],
+      ["A", "victory-generator", 114, "g:V75F", "| V75F | 50 | 68 | 85 | 75 | 93 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1200",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 14 NCC khác ghi 4"],
+      ["A", "victory-generator", 114, "g:V88F", "| V88F | 50 | 80 | 100 | 88 | 110 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1200",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 14 NCC khác ghi 4"],
+      ["A", "victory-generator", 114, "g:V88F", "| V88F | 60 | 80 | 100 | 88 | 110 | WP4D100E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E201 ở jianghao-genset n109 ghi 4"],
+      ["A", "victory-generator", 114, "g:V100F", "| V100F | 50 | 90 | 113 | 100 | 125 | WP4D118E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D118E200 ở haifeng-taizhou n2010 ghi 4"],
+      ["A", "victory-generator", 114, "g:V110F", "| V110F | 60 | 100 | 125 | 110 | 138 | WP4D118E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D118E201 ở jianghao-genset n109 ghi 4"],
+      ["B", "genlitec", 145, "m:V1505-E2BG-CHN", "| Cylinder Number | 3",
+        "dòng tự mâu thuẫn: 78 × 78.4 × 3 = 1.12 L nhưng ghi 1.498 L = 78 × 78.4 × 4 (khớp đến chữ số thứ 4), không dòng nào khác của dòng nói 3 xi lanh; cùng bảng ghi \"Rated Power 11.1KW\" và dung tích 1.498 L; chủ dự án quyết GIỮ mục này 01/12/2026"]
+    ].map(([group, supplierId, n, who, line, why]) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"],
+      khoa: "chủ dự án duyệt 01/12/2026 (dropspec-cyl)", group, why: `[${group}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
   function rowExceptions(s, list, note) {
     const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS].filter((x) => x.supplierId === s.id);
@@ -4539,7 +4564,12 @@
   // is the same engine as "-II" (Khoa duyệt 20/11/2026). NFKC already makes "-Ⅰ" / "-Ⅱ" "-I" / "-II". "-1" / "-2" stay apart
   // ("P222LE-2", "P126TI-2" of huatai n108 are not "-II"); no other maker's code is touched.
   const DOOSAN_II = /^(P\d{3}(?:TI|LE))(?:11|IL)$/;
-  const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(/[\s\-_.·–—]/g, "").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
+  // Caterpillar C1.1 / C1.5 / C4.4 / C7.1 keep their dot (Khoa duyệt 01/12/2026, tach-khoa-caterpillar; explicit list): with
+  // the dot gone "CAT C1.5" (1,5 L, 3 cyl) and "CAT C15" (15,2 L, 6 cyl) of rise-power n108 were one key. Only the code
+  // standing alone (no letter / digit before the C, or "CAT" / "CATERPILLAR" before it) and not followed by a digit or dot;
+  // every other dot is still dropped (WP4.1D100E200 = WP41D100E200). "\u0001" holds the dot through the strip.
+  const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_–—]*)?C[\s\-_–—]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
+  const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(CAT_DOT, (x, c, d) => c + d.replace(".", "\u0001")).replace(/[\s\-_.·–—]/g, "").replace(/\u0001/g, ".").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
   const MARK_TAIL = /\s*[*＊†‡★☆×]+$/;
   // A mark a supplier's note gives a meaning that tells the model apart (catalog-b, not merged with the bare model): ettes-power
   // n146 "Models with mark of "★" means the engine made by Perkins China, other models are made in UK" (the place of

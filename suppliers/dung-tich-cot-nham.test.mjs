@@ -94,7 +94,7 @@ test("F3L912D huachai n112 '2.282L' và QSL9-G2 / G3 8.8 (fdk-energy, yingtai): 
   assert.equal(spec(y.find((r) => r.model === "QSL9G4"), "disp"), "8.8");                           // G4 không có trong quyết định (10): giữ
 });
 
-test("rise-power CAT C1.5 / C15 không đổi (hai động cơ khác nhau cùng khoá keyOf: chờ Khoa)", () => {
+test("rise-power CAT C1.5 / C15 không đổi (hai động cơ khác nhau; khoá tách ở tach-khoa-caterpillar.test.mjs)", () => {
   const r = eng("rise-power", 108).filter((x) => /C1\.?5$/.test(x.model));
   assert.deepEqual(r.map((x) => [x.model, spec(x, "disp")]).sort(), [["CAT C1.5", "1.5"], ["CAT C15", "15.2"], ["CAT C15", "15.2"]].sort());
 });
