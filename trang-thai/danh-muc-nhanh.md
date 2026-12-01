@@ -1,6 +1,7 @@
-- 2026-12-01 (UTC): DỪNG giữa chừng vì hết hạn mức phiên. Hai PR nháp đã mở, CHƯA xong việc gộp main.
-- PR 1 #1291 `danh-muc-luu-tung-ncc` (bản đọc từng NCC + ghi nhớ hàm chuỗi): md5 8 ca giống hệt + spec-diff 0 trên gốc 3e058ce1 (TRƯỚC khi #1283 vào main). Đo Edge: 1 NCC đổi 27,6/28,3 s → 8,2/7,0 s; F5 1,7 s không đổi; ghi nhớ không thấy lợi ngoài nhiễu.
-- VIỆC CÒN: gộp main (có #1283 bf96cf2d) vào nhánh PR 1, chạy lại so md5 (script `cmp.cjs` trong scratchpad phiên, chép lại từ PR body) + spec-diff + `node --test suppliers/catalog-luu-ncc.test.mjs`, cập nhật PR body.
-- PR 2 #1292 `danh-muc-cho-dong-bo` (chờ catchUp tối đa 90 s rồi mới dựng): test cat-sync 3/3, spec danh mục 134/134; chưa đo thời gian thật.
-- CHƯA: báo cáo `nghiem-thu/danh-muc-nhanh.md`, gỡ worktree wt-dm-ncc / wt-dm-sync / wt-dm-base, kiểm CI hai PR.
-- Câu chờ Khoa: hạn chờ đồng bộ 90 s (đề xuất giữ); bản đọc từng NCC tốn thêm ~54 MB IndexedDB trên máy.
+- 2026-12-01 (UTC): XONG. Hai PR nháp, báo cáo `nghiem-thu/danh-muc-nhanh.md`, script `dau-vao/danh-muc-nhanh/`.
+- PR #1291 `danh-muc-luu-tung-ncc` (d66e2664, đã gộp main bf96cf2d): bản đọc từng NCC; 1 NCC đổi 27,6–30,1 s → 7,0–9,7 s (Edge).
+  md5 8 ca = dựng từ đầu trên main mới; spec-diff 0 / 65.000; cand 120 / 120; verify 0 lỗi.
+- Ghi nhớ hàm chuỗi: đo không thấy lợi ngoài nhiễu → đã BỎ khỏi PR 1.
+- PR #1292 `danh-muc-cho-dong-bo` (9fbbdc88, đã gộp main): chờ catchUp ≤ 90 s; ca bản mới về sau 15 s: 48,1 / 50,3 s → 38,9 / 45,8 s, 0 bản dựng bỏ.
+- Chờ Khoa: hạn 90 s (đề xuất giữ); +~54 MB IndexedDB mỗi máy (đề xuất chấp nhận).
+- Chưa kiểm: trang thật đăng nhập, điện thoại. Worktree đã gỡ.
