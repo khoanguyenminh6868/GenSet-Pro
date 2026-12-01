@@ -1,0 +1,7 @@
+- 01/12/2026 UTC: XONG điều tra A–H (chỉ đọc, không sửa mã, không PR, 0 commit lên nhánh mã).
+- Báo cáo: `nghiem-thu/dong-nghi-sai.md` (30 dòng đầu tóm tắt) + `.tsv` (113 mục, cột nhom / muc / de_xuat / anh_huong_candidates).
+- A–D: 27 dòng → A 13 / B 9 / C 5; đề xuất dropspec bore 13, cyl+bore 2, cyl 2, disp 2, cyl+disp 1, fixspec 1, để lại 5.
+- E/F/G/H đã đo trước ↔ sau trên 65.000 bản ghi: E 7 bản ghi (JUNK_CELL, 0 thêm), G 12 bản ghi (0 thêm), F vantek 16–17 / luật chung 130, H koop 22 ∅→diesel.
+- Phát hiện thêm: depco n2299–2303 lỗi hành trình 115; aosif n1060 cũng 16 xi lanh; kangwo n110 cột dung tích lặp.
+- Chờ Khoa 9 câu Q1–Q9 (đề xuất kèm trong báo cáo). Chưa chạy candidates thật: ảnh hưởng là DỰ KIẾN.
+- Bị chặn: không.
