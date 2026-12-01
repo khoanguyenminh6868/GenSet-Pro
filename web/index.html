@@ -3927,7 +3927,8 @@ function catReady() {
   catMemo = { ...catMemo, src: state.supplier, del: state.supdeleted };
   return true;
 }
-// The built catalog is kept on this device (IndexedDB "genbid-catalog", one record, removed with the documents when
+// The built catalog is kept on this device (IndexedDB "genbid-catalog": the catalog, and beside it the reading of each
+// supplier, "r:<id>", that catalog-worker.js keeps so a change of one supplier reads only that one; removed with the documents when
 // sign-in fails: shim.js), so a reload reads it instead of building it again. catalog-worker.js writes it, or catalog()
 // when the page had to build; only this store creates the database. Its key: the code of catalog.js and
 // catalog-worker.js, and catSig().
@@ -4055,7 +4056,13 @@ function catWork() {
       if (catTake(data.cat, sig, src, del) && stamp) w.postMessage({ save: stamp }); else w.terminate();
       end();
     };
-    catStore.stamp(sig).then((s) => { if (catJob !== job) return; stamp = s; w.postMessage({ suppliers }); });
+    // With each supplier's updated_at and the scripts' part of the key: the worker keeps the reading of each supplier
+    // and reads again only those that changed (catalog-worker.js).
+    catStore.stamp(sig).then((s) => {
+      if (catJob !== job) return;
+      stamp = s;
+      w.postMessage({ suppliers, stamps: suppliers.map((x) => docStamp.get(x) ?? null), code: s ? s.key.split("\n")[0] : null });
+    });
   });
   return job.p;
 }

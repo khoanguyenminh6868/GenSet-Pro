@@ -4466,6 +4466,22 @@
     }
     return rowsMemo.get(s);
   };
+  // A supplier's reading (rowsOf: rows, ctrls, gensets) depends on that record and this script alone, never on the other
+  // suppliers given to build(): fromSupplier, controllersIn and gensetsOf read the record and constant tables (and the
+  // cache of the pure specKey: specKeys); they do not read `madeFrom` (useManufacturing), which only madeIn reads. So a
+  // reading kept from an earlier build of the same record and script (catalog-worker.js keeps one per supplier on the
+  // device, danh-muc-nhanh 01/12/2026) is handed back with useReads before build(): only changed suppliers are read
+  // again. Across suppliers (not kept): the entries of builder() (models joined over suppliers, makes and figures voted
+  // in `finish`), the sort, and the places of manufacture (useManufacturing, madeOf). Test suppliers/catalog-luu-ncc.test.mjs.
+  // readsOf(s): the reading of s, null when build() reads nothing of it (no specTables).
+  const readsOf = (s) => (s && typeof s === "object" && s.specTables?.length ? rowsOf(s) : null);
+  // useReads(s, r): r (what readsOf gave for the same record, e.g. a structured clone) stands as the reading of s. false
+  // (and nothing kept) when r is not of that shape.
+  const useReads = (s, r) => {
+    const ok = !!(s && typeof s === "object" && s.specTables?.length && r && Array.isArray(r.rows) && Array.isArray(r.ctrls) && Array.isArray(r.gensets) && r.ctrls.length === r.rows.length);
+    if (ok) rowsMemo.set(s, r);
+    return ok;
+  };
   // All suppliers → { engines, alternators, controllers }: one entry per model, with every row that names it.
   // What the catalog does not read (chat-luong-3, Khoa 18/11/2026): every note of fromSupplier (a row, figure or value
   // left out by a guard, with its reason) and every table with rows that gave no record at all (a layout not understood,
@@ -4936,7 +4952,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
