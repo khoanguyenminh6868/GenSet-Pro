@@ -1,0 +1,8 @@
+- 2026-12-01 (UTC): XONG đo gộp lượt 15 cho PR nháp #1295 (nhánh `dropspec-cyl`, đầu nhánh bce2b597, gốc main 155604fa); không sửa mã, không merge.
+- Kết luận: KHÔNG ĐẠT tiêu chí "lượt không đòi xi lanh 0 dòng đổi": 35 lượt có 1 dòng genlitec V1505E2BGCHN −8 điểm (+244 dòng đổi hạng theo).
+- Cơ chế: V1505 chỉ có 1 nguồn xi lanh, bỏ ra là mất 1 loại thông số (`candidates` +8 mỗi loại). 9 ngoại lệ nhóm A còn lại sạch.
+- Số đo: top 30 đổi 55 dòng / 6 lượt (đều lượt đòi xi lanh); `all` đổi 17.193 dòng / 95 lượt; chưa giải thích 0; lượt lỗi 0; Δdropped khớp 43/43.
+- Chiều đổi: 0 dòng ra sai; 2 dòng vào (genlitec, lượt đòi đúng 2) máy thật 4 xi lanh nhưng hết số nên giữ. ≥ 8 và đúng 8: không có dòng để đo.
+- Báo cáo: `nghiem-thu/do-gop-luot-15.md` (+ `-pr.tsv`, `-all.tsv`).
+- Chờ Khoa: giữ hay gỡ riêng ngoại lệ genlitec n145 (đề xuất gỡ, rồi đo lại).
+- Không bị chặn.
