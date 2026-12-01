@@ -1,7 +1,7 @@
 // web/spec-std.js (cylOf / cylText, hàm trang web dùng) và phân loại so khớp cũ ↔ mới của spec-std-compare.mjs (bước 5).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { oldCylNum, oldComprNum, oldDispNum, oldSpeedNum, oldPowerNums, classify, classifyCyl, compareCyl, mdOf, compare } from "./spec-std-compare.mjs";
+import { oldCylNum, oldComprNum, oldDispNum, oldSpeedNum, oldPowerNums, classify, classifyCyl, compareCyl, mdOf, compare, GROUP_DEF } from "./spec-std-compare.mjs";
 
 const S = globalThis.GenbidSpecStd;
 const cyl = (...v) => ({ cylinders: v.map(([value, suppliers, extra]) => ({ value, suppliers, ...extra })) });
@@ -236,12 +236,17 @@ test("classify / mdOf nhóm dung tích: đọc nhãn cột, mục bị bỏ, nh�
   assert.match(md, /không hiện\): 1 mục ở 1 model; 0 model/);
 });
 
-test("speedOf: số 300–6000, mục thiếu đơn vị vẫn tính, gộp theo hợp id; chữ hai tốc độ / khoảng không là số", () => {
+test("speedOf: số 300–6000, mục thiếu đơn vị vẫn tính, gộp theo hợp id; model có mục chữ / mảng giữ đường cũ cả model", () => {
   const sp = (...v) => ({ speed: v.map(([value, ids, extra]) => ({ value, suppliers: ids.length, ids, ...extra })) });
-  const c = S.speedOf(sp([1500, ["a", "b"], { unit: "rpm" }], [1500, ["b", "c"], { missing: ["unit"] }], [1800, ["d"], { unit: "rpm" }], ["3000,3600", ["e"]], ["3000-3600", ["f"]], [50, ["g"]], [9000, ["h"]]));
+  const c = S.speedOf(sp([1500, ["a", "b"], { unit: "rpm" }], [1500, ["b", "c"], { missing: ["unit"] }], [1800, ["d"], { unit: "rpm" }], [50, ["g"]], [9000, ["h"]]));
   assert.deepEqual(c.values.map((v) => [v.n, v.suppliers]), [[1500, 3], [1800, 1]]);
   assert.deepEqual(c.top, [1500]);
   assert.equal(S.speedOf(sp(["3000,3600", ["e"]])), null, "chỉ có chữ hai tốc độ: model giữ đường cũ");
+  // Ca trộn (soát #1304): có số đơn VÀ ô hai tốc độ (chuỗi hoặc mảng) → null cho cả model, không hiện số đơn một mình.
+  assert.equal(S.speedOf(sp([3000, ["a"]], ["3000 3600", ["b"]])), null, "186FA: 3000 + chuỗi");
+  assert.equal(S.speedOf(sp([1500, ["a"]], [[1500, 1800], ["b"]])), null, "mảng hai tốc độ");
+  assert.equal(S.speedOf(sp([1500, ["a"]], ["1500/1800rpm", ["b"]])), null, "S16R-PTA2-C");
+  assert.equal(S.groupOf("speed", sp([3000, ["a"]], ["3000~3600", ["b"]])), null);
   const tie = S.groupOf("speed", sp([1500, ["a"]], [1800, ["b"]]));
   assert.equal(tie.text, "1500 rpm / 1800 rpm", "bằng phiếu giữ cả hai");
   assert.deepEqual(tie.values.map((v) => v.label), ["1500 rpm", "1800 rpm"]);
@@ -249,8 +254,31 @@ test("speedOf: số 300–6000, mục thiếu đơn vị vẫn tính, gộp theo
   assert.equal(S.GROUPS.power, undefined, "công suất chưa chuyển");
 });
 
-test("oldSpeedNum: một số 300–6000 (+ rpm), hai tốc độ / khoảng → null", () => {
-  for (const [t, n] of [["1500", 1500], ["1500 rpm", 1500], ["1800 RPM", 1800], ["1500 r/min", 1500], ["1,500", 1500], ["3600 RPM", 3600], ["3000/3600", null], ["3000 3600", null], ["1500 rpm / 1800 rpm", null], ["50 Hz / 1500 rpm, 60 Hz / 1800 rpm", null], ["3000~3600", null], ["50", null]]) assert.equal(oldSpeedNum(t), n, t);
+test("oldSpeedNum: một số → số; ô hai tốc độ / khoảng → MẢNG mọi số 300–6000; không có số → null", () => {
+  for (const [t, n] of [["1500", 1500], ["1500 rpm", 1500], ["1800 RPM", 1800], ["1500 r/min", 1500], ["1,500", 1500], ["3600 RPM", 3600], ["50", null], ["", null]]) assert.equal(oldSpeedNum(t), n, t);
+  for (const [t, a] of [["3000/3600", [3000, 3600]], ["3000 3600", [3000, 3600]], ["1500 rpm / 1800 rpm", [1500, 1800]], ["50 Hz / 1500 rpm, 60 Hz / 1800 rpm", [1500, 1800]], ["3000~3600", [3000, 3600]],
+    ["1500/1800rpm", [1500, 1800]], ["1000 rpm / 1500 rpm (Adjustable)", [1000, 1500]]]) assert.deepEqual(oldSpeedNum(t), a, t);
+});
+
+test("speed: ca trộn — màn mới không được mất số của ô hai tốc độ cũ; model trộn giữ đường cũ (chi-cu), không 'moi-thieu'", () => {
+  const old = { values: [{ value: "3000 rpm", label: "" }, { value: "3000 3600", label: "" }] };
+  const fields = { speed: [{ value: 3000, suppliers: 1, ids: ["a"] }, { value: "3000 3600", suppliers: 1, ids: ["b"] }] };
+  const r = classify("speed", old, fields);
+  assert.equal(r.kind, "chi-cu", "model trộn: đường cũ cả model");
+  assert.deepEqual(r.oldNums, [3000, 3600], "tập cũ có cả 3600");
+  // Nếu màn mới chỉ hiện 3000 (bộ đọc cũ), tập 'mất' PHẢI bắt được 3600.
+  const lost = classify("speed", old, { speed: [{ value: 3000, suppliers: 1, ids: ["a"] }] });
+  assert.equal(lost.kind, "moi-thieu");
+  assert.deepEqual(lost.lost, [3600]);
+});
+
+test("GROUP_DEF.speed.skipped: khoá đột biến — mục chữ / số ngoài dải phải nằm trong skipped, câu mdOf không nói 'số lít'", () => {
+  const sk = GROUP_DEF.speed.skipped;
+  assert.equal(sk({ speed: [{ value: 1500 }, { value: "3000 3600" }, { value: [1500, 1800] }, { value: 50 }] }).length, 3);
+  assert.equal(sk({ speed: [{ value: 1500 }] }).length, 0);
+  const md = mdOf({ group: "speed", counts: {}, rows: [{ skipped: [{}], newNums: [], unread: [] }] });
+  assert.match(md, /Mục bản chuẩn không phải số rpm đơn/);
+  assert.doesNotMatch(md, /số lít/);
 });
 
 test("oldPowerNums: mọi số kW / HP của ô, trừ số là tốc độ; ô khoảng → rỗng", () => {

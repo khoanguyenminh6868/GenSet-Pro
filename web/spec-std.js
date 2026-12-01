@@ -257,7 +257,10 @@
 
   // Tốc độ quay (rpm): số 300–6000 của bản chuẩn, mục thiếu đơn vị vẫn tính (trường này chỉ có đơn vị rpm). Ô ghi hai tốc độ /
   // khoảng ("3000,3600", "3000-3600" là chữ, không phải số) không hiện ở đây: model chỉ có chữ như vậy giữ đường cũ.
-  const speedOf = (fields) => numsOf(fields && fields.speed, (n) => n >= 300 && n <= 6000);
+  // Model có BẤT KỲ mục `speed` nào không phải số đơn (mảng / chuỗi: ô hai tốc độ "3000 3600", "1500/1800rpm") thì giữ đường cũ
+  // cho cả model (Khoa 01/12/2026: ô hai tốc độ giữ đường cũ); hiện riêng số đơn sẽ làm mất tốc độ thứ hai (soát #1304: 9 model).
+  const speedMixed = (fields) => Array.isArray(fields && fields.speed) && fields.speed.some((it) => it && typeof it.value !== "number" && it.value != null);
+  const speedOf = (fields) => (speedMixed(fields) ? null : numsOf(fields && fields.speed, (n) => n >= 300 && n <= 6000));
   const speedLabel = (n) => `${n} rpm`;
   const speedText = (c) => (c ? c.top.map(speedLabel).join(" / ") : "");
 

@@ -55,13 +55,23 @@ export function oldDispNum(text, label = "") {
   return litres > 0 && litres <= 400 ? litres : null;
 }
 
-// Tốc độ quay đọc từ CHỮ cũ: ô chỉ là MỘT số 300–6000 (dấu phẩy / chấm hàng nghìn "1,500"), đơn vị rpm / r/min / 转 (hoặc không
-// đơn vị). Ô hai tốc độ ("3000/3600", "1500 rpm / 1800 rpm", "50 Hz / 1500 rpm, 60 Hz / 1800 rpm") và khoảng → null.
+// Tốc độ quay đọc từ CHỮ cũ → số (ô chỉ MỘT số 300–6000; dấu phẩy / chấm hàng nghìn "1,500"; đơn vị rpm / r/min / 转 hoặc không
+// đơn vị) hoặc MẢNG số khi ô ghi nhiều tốc độ ("3000/3600", "3000 3600", "3000~3600", "1500 rpm / 1800 rpm", "50 Hz / 1500 rpm,
+// 60 Hz / 1800 rpm"): mọi số 300–6000 của ô, trừ số kèm Hz / kW / kVA / V / HP. Để tập "mất" bắt được số của ô hai tốc độ (soát #1304).
 export function oldSpeedNum(text) {
   const t = String(text ?? "").normalize("NFKC").trim();
   const m = t.match(/^(\d{1,2}[.,]\d{3}|\d{3,4})\s*(?:rpm|r\/min|r\/m|r\.p\.m\.?|转\/分|转)?$/i);
-  const n = m ? Number(m[1].replace(/[.,](?=\d{3}$)/, "")) : null;
-  return n >= 300 && n <= 6000 ? n : null;
+  if (m) {
+    const n = Number(m[1].replace(/[.,](?=\d{3}$)/, ""));
+    return n >= 300 && n <= 6000 ? n : null;
+  }
+  const out = [];
+  for (const x of t.matchAll(/(\d{1,2}[.,]\d{3}|\d{3,4}|\d{1,2})\s*(hz|kw|kva|kwm|hp|ps|v\b)?/gi)) {
+    if (x[2]) continue;
+    const n = Number(x[1].replace(/[.,](?=\d{3}$)/, ""));
+    if (n >= 300 && n <= 6000) out.push(n);
+  }
+  return out.length ? out : null;
 }
 
 // Công suất động cơ đọc từ CHỮ cũ → MẢNG số (kW hoặc HP, không quy đổi; không so đơn vị): mọi số trong ô trừ số là tốc độ (kèm
@@ -94,7 +104,7 @@ export const GROUP_DEF = {
   cyl: { vi: "Số xi lanh", catKey: "cyl", oldNum: oldCylNum, read: (f) => STD.cylOf(f), text: (c) => STD.cylText(c) },
   compr: { vi: "Tỉ số nén", catKey: "compr", round: true, oldNum: oldComprNum, read: (f, opt) => STD.comprOf(f, opt), text: (c) => STD.comprText(c) },
   disp: { vi: "Dung tích xi lanh", catKey: "disp", round: true, oldNum: oldDispNum, read: (f, opt) => STD.dispOf(f, opt), text: (c) => STD.dispText(c),
-    skipped: (f) => (f?.displacement || []).filter((it) => !STD.isLitre(it)),
+    skipped: (f) => (f?.displacement || []).filter((it) => !STD.isLitre(it)), skippedVi: "không phải số lít đã chuẩn hoá",
     // Dòng "còn N nguồn … chưa tính" trang in dưới nhóm (doc.unread: NCC bị bỏ hẳn vì không đọc chắc được số).
     note: (doc) => STD.dispLeftOf(doc?.fields, doc?.unread) },
   // Công suất động cơ: một ô cũ có thể ghi nhiều số (kW và HP) nên `oldNum` trả mảng; không có "số đầu" (prime / standby / HP
@@ -103,7 +113,8 @@ export const GROUP_DEF = {
   power: { vi: "Công suất động cơ", catKey: "engPower", noTop: true, oldNum: oldPowerNums, read: (f) => STD.powerOf(f), text: (c) => STD.powerText(c),
     skipped: (f) => [...(f?.power_kwm || []), ...(f?.power_hp || [])].filter((it) => !STD.powerEntries({ power_kwm: [it] }).length) },
   speed: { vi: "Tốc độ quay", catKey: "speed", oldNum: oldSpeedNum, read: (f) => STD.speedOf(f), text: (c) => STD.speedText(c),
-    skipped: (f) => (f?.speed || []).filter((it) => typeof it.value !== "number" || !STD.speedOf({ speed: [it] })) },
+    // Mục không phải số đơn (ô hai tốc độ) hoặc số ngoài 300–6000; model có mục như vậy giữ đường cũ cả model (`speedOf` null).
+    skipped: (f) => (f?.speed || []).filter((it) => typeof it.value !== "number" || !STD.speedOf({ speed: [it] })), skippedVi: "không phải số rpm đơn (ô hai tốc độ / số ngoài 300–6000)" },
 };
 // Các số nguồn ghi của một giá trị bản chuẩn: giá trị gộp làm tròn (Khoa 30/11/2026) mang `members`; giá trị công suất mang `nums`.
 const numsIn = (v) => (v.members ? v.members.map((m) => m.n) : v.nums || [v.n]);
@@ -190,7 +201,7 @@ export function mdOf({ group = "cyl", counts, rows }, before = null) {
   }
   if (GROUP_DEF[group].skipped) {
     const hit = rows.filter((r) => r.skipped?.length), kept = hit.filter((r) => !r.newNums.length);
-    lines.push("", `Mục bản chuẩn không phải số lít đã chuẩn hoá (không hiện): ${hit.reduce((m, r) => m + r.skipped.length, 0)} mục ở ${hit.length} model; ${kept.length} model không còn số nào nên giữ đường cũ.`);
+    lines.push("", `Mục bản chuẩn ${GROUP_DEF[group].skippedVi || "không đọc được"} (không hiện): ${hit.reduce((m, r) => m + r.skipped.length, 0)} mục ở ${hit.length} model; ${kept.length} model không còn số nào nên giữ đường cũ.`);
     lines.push(`Model đường cũ có chữ không đọc ra số: ${rows.filter((r) => r.unread?.length).length}.`);
   }
   if (GROUP_DEF[group].note) {
