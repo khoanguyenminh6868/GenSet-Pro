@@ -4415,7 +4415,12 @@
   // is the same engine as "-II" (Khoa duyệt 20/11/2026). NFKC already makes "-Ⅰ" / "-Ⅱ" "-I" / "-II". "-1" / "-2" stay apart
   // ("P222LE-2", "P126TI-2" of huatai n108 are not "-II"); no other maker's code is touched.
   const DOOSAN_II = /^(P\d{3}(?:TI|LE))(?:11|IL)$/;
-  const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(/[\s\-_.·–—]/g, "").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
+  // Caterpillar C1.1 / C1.5 / C4.4 / C7.1 keep their dot (Khoa duyệt 01/12/2026, tach-khoa-caterpillar; explicit list): with
+  // the dot gone "CAT C1.5" (1,5 L, 3 cyl) and "CAT C15" (15,2 L, 6 cyl) of rise-power n108 were one key. Only the code
+  // standing alone (no letter / digit before the C, or "CAT" / "CATERPILLAR" before it) and not followed by a digit or dot;
+  // every other dot is still dropped (WP4.1D100E200 = WP41D100E200). "\u0001" holds the dot through the strip.
+  const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_–—]*)?C[\s\-_–—]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
+  const keyOf = (m) => String(m).normalize("NFKC").toUpperCase().replace(CAT_DOT, (x, c, d) => c + d.replace(".", "\u0001")).replace(/[\s\-_.·–—]/g, "").replace(/\u0001/g, ".").replace(/[*†‡×]+$/, "").replace(DOOSAN_II, "$1II");
   const MARK_TAIL = /\s*[*＊†‡★☆×]+$/;
   // A mark a supplier's note gives a meaning that tells the model apart (catalog-b, not merged with the bare model): ettes-power
   // n146 "Models with mark of "★" means the engine made by Perkins China, other models are made in UK" (the place of

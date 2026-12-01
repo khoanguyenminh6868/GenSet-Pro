@@ -11,8 +11,10 @@
 //   number, a power written after "/"); a rating suffix (G3 / G4, TAG2A / TAG3A, K3A…) stays, so QSK60-G3 and QSK60-G4
 //   are two engines.
 export const SCOPES = ["all", "version"];
-// web/catalog.js keyOf: upper case, no space / hyphen / underscore / dot, no footnote mark at the end.
-export const keyOf = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(/[\s\-_.·]/g, "").replace(/[*†‡]+$/, "");
+// web/catalog.js keyOf: upper case, no space / hyphen / underscore / dot, no footnote mark at the end. Caterpillar C1.1 / C1.5 /
+// C4.4 / C7.1 keep their dot as in catalog.js CAT_DOT (tach-khoa-caterpillar, Khoa 01/12/2026): C1.5 and C15 are two engines.
+const CAT_DOT = /(?<![A-Z0-9])((?:CAT(?:ERPILLAR)?[\s\-_–—]*)?C[\s\-_–—]*)(1\.1|1\.5|4\.4|7\.1)(?![\d.])/g;
+export const keyOf = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(CAT_DOT, (x, c, d) => c + d.replace(".", "\u0001")).replace(/[\s\-_.·–—]/g, "").replace(/\u0001/g, ".").replace(/[*†‡]+$/, "");
 // A version / market / emission-stage segment (Kubota "-BG", "-E2BG", "-E3BG", "-CHN", "-1"; "-EU"). Not a rating: two
 // digits are one (ZCDL-15 / -18 / -21, N4105DS-38 / -46, JE493ZDB-03 / -04 of the catalog), so a bare number is one digit.
 const VERSION_SEG = /^(?:E\d{0,2}B?G\d{0,2}|BG\d{0,2}|CHN|EU|E\d{1,2}|\d)$/i;
