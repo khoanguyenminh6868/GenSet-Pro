@@ -66,6 +66,18 @@ test("cờ lá phiếu K2 (copy / geoBad / geoOk) chỉ trả khi vote=1", async
   assert.deepEqual((await get({ part: "engine", fields: "displacement", vote: "1" })).jsonBody[0].fields.displacement[0], { value: 9.36, unit: "L", suppliers: 3, copy: [["a", "b"]], geoBad: ["c"], geoOk: ["a"] });
 });
 
+test("unread (NCC bị bỏ vì không đọc chắc được số): chỉ trường dung tích, chỉ khi sup=1; dòng không có thì không có khoá", async () => {
+  const select = async (query) => { db.calls.length = 0; await get(query); return new URLSearchParams(reads()[0].search).get("select"); };
+  rows = [{ id: "engine:A", hash: "h", f_displacement: [], u_displacement: ["powerpack"] }, { id: "engine:B", hash: "h", f_displacement: [], u_displacement: null }];
+  const r = await get({ part: "engine", fields: "displacement", sup: "1" });
+  assert.deepEqual(r.jsonBody.map((x) => x.unread), [{ displacement: ["powerpack"] }, undefined]);
+  assert.equal("unread" in r.jsonBody[1], false);
+  assert.equal((await get({ part: "engine", fields: "displacement" })).jsonBody[0].unread, undefined);
+  assert.equal(await select({ part: "engine", fields: "displacement", sup: "1" }), "id,hash,model:data->model,make:data->make,f_displacement:data->fields->displacement,u_displacement:data->unread->displacement");
+  assert.equal(await select({ part: "engine", fields: "displacement" }), "id,hash,model:data->model,make:data->make,f_displacement:data->fields->displacement");
+  assert.equal(await select({ part: "engine", fields: "compression", sup: "1" }), "id,hash,model:data->model,make:data->make,f_compression:data->fields->compression");
+});
+
 test("Supabase 401 → 401; lỗi khác hay thân không phải mảng → 502", async () => {
   status = 401; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 401);
   status = 500; assert.equal((await get({ part: "engine", fields: "cylinders" })).statusCode, 502);
