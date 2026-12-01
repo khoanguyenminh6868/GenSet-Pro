@@ -1,0 +1,5 @@
+- 01/12/2026 UTC: XONG áp `dong-nghi-sai` (48 ngoại lệ + luật E / G / H), PR NHÁP #1300, đầu nhánh `sua-dong-nghi-sai` 26aaa40c.
+- Báo cáo: `nghiem-thu/sua-dong-nghi-sai.md` (30 dòng đầu tóm tắt). spec-diff 49 khác, 19 mất, 0 thêm; verify 0 lỗi; test suppliers xanh cục bộ.
+- Chờ: CI của PR #1300 (chưa kiểm xanh); điều phối đo top 30.
+- Chờ Khoa: kangwo S1100M / S1110M bỏ dung tích (mâu thuẫn danh sách giữ của #1293); aosif G31 dropspec thay fixspec (chỉ 2 NCC).
+- Bị chặn: không.
