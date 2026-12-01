@@ -16,4 +16,6 @@
 - [Repo public tạm, private lại 01/12](repo-public-khong-hoi.md) — hết phút Actions tháng 11; tác vụ hẹn giờ tự chuyển private; CI chỉ chạy trên PR
 - [Gọi Gemini 4 Argon](argon-delegate.md) — CHỈ khi Khoa bảo; qua OpenRouter, script `genbid-work\argon`, quy trình rẻ, giá, bẫy
 - [Compact ở 55%](compact-50.md) — context quá 55% (Khoa đặt 24/11): ghi bộ nhớ, compact, làm tiếp; cấu hình trong ~/.claude/settings.json
+- [Gọi Codex CLI](codex-cli.md) — việc dài giao Codex: script `genbid-work\codex` tự chờ reset token / mất mạng rồi resume, chạy nền, bẫy sandbox Windows
 - [Argon qua Gemini web](argon-gemini-web.md) — Edge + extension, tải tệp tự động (Khoa cho phép); LiteLLM đang tắt
+- [Mở sandbox tự do](sandbox-mo-tu-do.md) — Khoa 01/12: được nối vào Vercel Sandbox bất cứ lúc nào để đọc log, không hỏi
