@@ -1,0 +1,29 @@
+ncc	n	bang	dong	loai	model	khoa_cu	khoa_moi	disp	cyl
+cat-tianjin	2002	1	4	engine	C4.4	C44	C4.4		
+cat-tianjin	2003	2	4	engine	C7.1	C71	C7.1		
+cat-tianjin	2004	3	0	engine	C7.1	C71	C7.1		
+caterpillar	2001	0	0	engine	C1.1	C11	C1.1		
+rise-power	108	6	0	engine	CAT C1.1	CATC11	CATC1.1	1.1	3
+rise-power	108	6	0	alternator.other	CAT C1.1	CATC11	CATC1.1	1.1	3
+rise-power	108	6	1	engine	CAT C1.5	CATC15	CATC1.5	1.5	3
+rise-power	108	6	1	alternator.other	CAT C1.5	CATC15	CATC1.5	1.5	3
+rise-power	108	6	9	engine	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	9	alternator.other	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	11	engine	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	11	alternator.other	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	12	engine	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	12	alternator.other	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	13	engine	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	13	alternator.other	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	14	engine	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	14	alternator.other	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	15	engine	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	15	alternator.other	CAT C4.4	CATC44	CATC4.4	4.4	4
+rise-power	108	6	16	engine	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	16	alternator.other	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	17	engine	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	17	alternator.other	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	18	engine	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	18	alternator.other	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	19	engine	CAT C7.1	CATC71	CATC7.1	7	6
+rise-power	108	6	19	alternator.other	CAT C7.1	CATC71	CATC7.1	7	6
