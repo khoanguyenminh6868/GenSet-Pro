@@ -15,6 +15,8 @@
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
     compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
     disp: { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true },
+    // Tốc độ quay. Công suất động cơ (`powerOf` dưới đây) CHƯA chuyển: bản chuẩn thiếu số (nghiem-thu/man-thong-so-kwm-toc-do.md).
+    speed: { part: "engine", fields: ["speed"], has: "speed", catKey: "speed", ids: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
@@ -253,6 +255,68 @@
   const dispLabel = (n, num = String) => `${num(n)} L`;
   const dispText = (c, num) => (c ? c.top.map((n) => dispLabel(n, num)).join(" / ") : "");
 
+  // Tốc độ quay (rpm): số 300–6000 của bản chuẩn, mục thiếu đơn vị vẫn tính (trường này chỉ có đơn vị rpm). Ô ghi hai tốc độ /
+  // khoảng ("3000,3600", "3000-3600" là chữ, không phải số) không hiện ở đây: model chỉ có chữ như vậy giữ đường cũ.
+  // Model có BẤT KỲ mục `speed` nào không phải số đơn (mảng / chuỗi: ô hai tốc độ "3000 3600", "1500/1800rpm") thì giữ đường cũ
+  // cho cả model (Khoa 01/12/2026: ô hai tốc độ giữ đường cũ); hiện riêng số đơn sẽ làm mất tốc độ thứ hai (soát #1304: 9 model).
+  const speedMixed = (fields) => Array.isArray(fields && fields.speed) && fields.speed.some((it) => it && typeof it.value !== "number" && it.value != null);
+  const speedOf = (fields) => (speedMixed(fields) ? null : numsOf(fields && fields.speed, (n) => n >= 300 && n <= 6000));
+  const speedLabel = (n) => `${n} rpm`;
+  const speedText = (c) => (c ? c.top.map(speedLabel).join(" / ") : "");
+
+  // Công suất động cơ (Khoa 01/12/2026) — CHƯA nối vào GROUPS / màn Thông số: so cũ ↔ mới còn 126 model mất số (bản chuẩn không
+  // ghi HP của ô "kW/Hp", không ghi số thứ hai của "11/1500 13/1800", bỏ ô khoảng); chỉ `spec-std-compare.mjs` dùng. Bản chuẩn ghi bảng { rating, rpm, kwm | hp | figure } (`power_kwm`, `power_hp`). Mỗi SỐ
+  // là một giá trị (cột + số), kèm các điều kiện nguồn ghi (loại prime / standby, tốc độ) và số NCC từng điều kiện; KHÔNG so
+  // prime với standby (chỉ khác loại, không là "số đầu") nên không có `top`. HP chỉ hiện số nguồn ghi, không quy đổi sang kWm.
+  // Số không ghi đơn vị (cột `figure`) hiện kèm lời nói rõ, không coi là kWm. Hai số một ô ("4,9kW prp ; 5,4kW standby" có
+  // `cond.ratings` → mỗi số một loại; "185,8 / 204,2" không rõ loại → một giá trị hai số). Ô khoảng (chữ "65-72") và ô quá hai số
+  // không hiện: model không còn số nào giữ đường cũ.
+  const RATING_VI = { prime: "liên tục (prime)", standby: "dự phòng (standby)" };
+  const POWER_COLS = ["kwm", "hp", "figure"];
+  const powerOk = (n) => typeof n === "number" && Number.isFinite(n) && n > 0 && n <= 20000;
+  const vnum = (n) => String(n).replace(".", ",");
+  function powerEntries(fields) {
+    const out = [];
+    for (const key of ["power_kwm", "power_hp"]) for (const it of Array.isArray(fields && fields[key]) ? fields[key] : []) {
+      const v = it && it.value;
+      if (!v || typeof v !== "object" || Array.isArray(v)) continue;
+      const col = POWER_COLS.find((c) => hasOwn(v, c));
+      if (!col) continue;
+      const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
+      const base = { col, rpm, oneSource: isOne(it), ...supOf(it) };
+      if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
+      else if (Array.isArray(x) && x.length === 2 && x.every(powerOk)) {
+        const rs = it.cond && Array.isArray(it.cond.ratings) && it.cond.ratings.length === 2 ? it.cond.ratings.map(rating) : null;
+        if (rs && rs[0] && rs[1] && rs[0] !== rs[1]) x.forEach((n, i) => out.push({ ...base, nums: [n], rating: rs[i] }));
+        else out.push({ ...base, nums: x, rating: rating(v.rating) });
+      }
+    }
+    return out;
+  }
+  const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : ""].filter(Boolean).join(", ");
+  const powerLabel = (e) => {
+    const n = e.nums.map(vnum).join(" / ");
+    return e.col === "hp" ? `${n} HP` : e.col === "kwm" ? `${n} kWm${e.nums.length > 1 ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
+  };
+  // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
+  function powerOf(fields) {
+    const by = new Map();
+    for (const e of powerEntries(fields)) {
+      const k = `${e.col}|${e.oneSource ? 1 : 0}|${e.nums.join(",")}`;
+      by.set(k, [...(by.get(k) || []), e]);
+    }
+    if (!by.size) return null;
+    const order = (a, b) => a.oneSource - b.oneSource || POWER_COLS.indexOf(a.col) - POWER_COLS.indexOf(b.col) || a.n - b.n || a.nums.length - b.nums.length;
+    const values = [...by.values()].map((list) => {
+      const conds = new Map();
+      for (const e of list) { const k = powerCond(e); conds.set(k, [...(conds.get(k) || []), e]); }
+      return { n: list[0].nums[0], nums: list[0].nums, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
+        conds: [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
+    }).sort(order);
+    return { values, top: [], oneOnly: false, text: values.map((v) => v.label).join(" / ") };
+  }
+  const powerText = (c) => (c ? c.text : "");
+
   // Số nguồn ghi dung tích mà màn CHƯA TÍNH (việc A, Khoa 30/11/2026): NCC có mục thiếu đơn vị (`missing: unit`) hoặc bị bỏ hẳn
   // vì số không đọc chắc được (`unread.displacement` của doc, "22,921 L") VÀ không đứng sau giá trị lít nào đang hiện. Giá trị
   // một nguồn internet thiếu đơn vị tính một nguồn. Một NCC vừa thiếu đơn vị vừa không đọc được số chỉ đếm một lần (ở "đơn vị").
@@ -302,6 +366,7 @@
   function groupOf(name, fields, num = String, unread = null) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
+    if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
     if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
@@ -346,7 +411,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerOf, powerText, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;
