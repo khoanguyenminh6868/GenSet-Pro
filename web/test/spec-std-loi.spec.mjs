@@ -39,13 +39,13 @@ const open = async (page) => { await page.goto("/#dong-co"); await ready(page); 
 // ---------- 1. /api/specstd lỗi: 500 / 401 / 403 / mạng / JSON hỏng đều tới màn thành "shim ném" ----------
 for (const status of [500, 502, 401, 403]) {
   test.describe(`nhóm tải lỗi HTTP ${status}`, () => {
-    test.use({ patch: { specstd: STD, specstdFailCalls: [0, 1, 2, 3], specstdFailStatus: status } });
+    test.use({ patch: { specstd: STD, specstdFailCalls: [0, 1, 2, 3, 4], specstdFailStatus: status } });
     test("đường cũ + dòng lý do 'không tải được bản chuẩn', dặn tải lại trang", async ({ page }) => {
       test.setTimeout(120000);
       await open(page);
       await oldPath(page, { note: [LOAD_NOTE, `(máy chủ trả ${status})`, "tải lại trang để thử lại"] });
       await expect(page.locator("#catBody .note").first()).not.toContainText("lỗi mạng hoặc phiên đăng nhập"); // không đoán nguyên nhân
-      expect((await calls(page)).length).toBe(4);
+      expect((await calls(page)).length).toBe(5);
     });
   });
 }
@@ -63,10 +63,10 @@ test.describe("không có bản chuẩn nào (mạng đứt / JSON hỏng: shim 
 const TIMEOUT_NOTE = ["Tải bản chuẩn quá 30 giây chưa xong", "tải lại trang để thử lại"];
 const notLoadNote = async (page) => { const n = page.locator("#catBody .note").first(); await expect(n).not.toContainText(LOAD_NOTE); await expect(n).not.toContainText(STAMP_NOTE); };
 for (const [name, patch, nCalls, nMeta] of [
-  ["nhóm tải treo", { specstd: STD, specstdHang: true }, 4, ["full"]],
+  ["nhóm tải treo", { specstd: STD, specstdHang: true }, 5, ["full"]],
   ["đọc dấu đầy đủ treo", { specstd: STD, specstdMetaHang: true }, 0, ["full"]],
   ["băm mã đọc treo", { specstd: STD, readersHang: true }, 0, ["full"]],
-  ["đọc lại phần đầu của dấu treo", { specstd: STD, specstdHeadHang: true }, 4, ["full", "head"]],
+  ["đọc lại phần đầu của dấu treo", { specstd: STD, specstdHeadHang: true }, 5, ["full", "head"]],
 ]) {
   test.describe(`quá hạn: ${name}`, () => {
     test.use({ patch });
@@ -92,7 +92,7 @@ test.describe("bản chuẩn là mảng rỗng (dấu khớp)", () => {
     test.setTimeout(120000);
     await open(page);
     await loaded(page); // đã tải xong cả ba nhóm + đọc lại dấu (không lỗi: lỗi thì có dòng lý do) rồi mới khẳng định
-    expect((await calls(page)).length).toBe(4);
+    expect((await calls(page)).length).toBe(5);
     await oldPath(page, { noNote: true });
   });
 });
@@ -104,7 +104,7 @@ test.describe("dữ liệu tải xong nhưng có dòng null", () => {
     test.setTimeout(120000);
     await open(page);
     await expect(page.locator("#catList .note")).toHaveCount(1, { timeout: 60000 }); // lỗi xảy ra sau khi tải xong nhóm
-    expect((await calls(page)).length).toBe(4);
+    expect((await calls(page)).length).toBe(5);
     expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(["full", "head"]); // đã đọc lại dấu; lỗi nằm ở bước dựng bảng từ dữ liệu đã tải
     await oldPath(page, { note: ["Bản chuẩn đã tải về nhưng không đọc được", "tải lại trang để thử lại"] });
     await expect(page.locator("#catBody .note").first()).not.toContainText("Không tải được");
@@ -188,14 +188,14 @@ test.describe("doc có nhưng thiếu trường đang xem (cùng dấu)", () => 
 });
 
 // ---------- 4. tải một phần ----------
-for (const [name, failCalls, nMeta] of [["nhóm 1 lỗi, 2 nhóm 200", [0], ["full"]], ["nhóm 2 lỗi", [1], ["full"]], ["nhóm 3 lỗi", [2], ["full"]], ["nhóm cuối (tốc độ) lỗi", [3], ["full"]]]) {
+for (const [name, failCalls, nMeta] of [["nhóm 1 lỗi, 2 nhóm 200", [0], ["full"]], ["nhóm 2 lỗi", [1], ["full"]], ["nhóm 3 lỗi", [2], ["full"]], ["nhóm 4 (tốc độ) lỗi", [3], ["full"]], ["nhóm cuối (công suất) lỗi", [4], ["full"]]]) {
   test.describe(`tải một phần: ${name}`, () => {
     test.use({ patch: { specstd: STD, specstdFailCalls: failCalls } });
     test("không trộn: MỌI model theo đường cũ (kể cả nhóm tải được), có dòng lý do; không đọc lại phần đầu dấu", async ({ page }) => {
       test.setTimeout(120000);
       await open(page);
       await oldPath(page, { note: LOAD_NOTE });
-      expect((await calls(page)).length).toBe(4); // cả bốn nhóm đã gọi song song
+      expect((await calls(page)).length).toBe(5); // cả năm nhóm đã gọi song song
       expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(nMeta);
       // Nhóm nén / dung tích (đã tải được ở ca nhóm 1 lỗi) cũng không lộ ra từ bản chuẩn.
       await expect(page.locator("#catBody dd", { hasText: "nhà cung cấp)" })).toHaveCount(0);
@@ -216,7 +216,7 @@ test.describe("tải một phần rồi tải lại trang", () => {
     // Chuyển màn đi rồi về trong cùng lần mở: không gọi lại.
     await page.goto("/#nha-cung-cap"); await page.goto("/#dong-co");
     await page.waitForTimeout(500);
-    expect((await calls(page)).length).toBe(4);
+    expect((await calls(page)).length).toBe(5);
     await page.reload();
     await ready(page);
     await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4 / 6");
