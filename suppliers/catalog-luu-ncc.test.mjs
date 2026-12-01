@@ -1,4 +1,4 @@
-// node --test suppliers/catalog-luu-ncc.test.mjs — bản đọc từng NCC và ghi nhớ hàm chuỗi của web/catalog.js
+// node --test suppliers/catalog-luu-ncc.test.mjs — bản đọc từng NCC của web/catalog.js
 // (danh-muc-nhanh, Khoa 01/12/2026 "việc chậm: làm 3 cải tiến như em đề xuất"). catalog-worker.js giữ kết quả đọc của
 // từng NCC (readsOf) trên máy và trả lại bằng useReads; danh mục phải y như dựng từ đầu. Phép so đủ 436 NCC (md5 mọi ca)
 // chạy ngoài CI, xem PR; ở đây một nhóm NCC thật.
@@ -81,28 +81,4 @@ test("dựng bằng bản đọc đã lưu (structuredClone) = dựng từ đầ
   const b = run(read(IDS), bad);
   assert.equal(b.cat, want);
   assert.equal(b.used, saved.size - 2);
-});
-
-test("ghi nhớ hàm chuỗi: mảng trả về là bản sao, kết quả như hàm gốc", () => {
-  const C = fresh();
-  const line = "| Model | 4BTA3.9-G2 | 50 | 40 |";
-  const a = C.cellsOf(line);
-  a.push("x");
-  a[0] = "y";
-  assert.deepEqual(C.cellsOf(line), ["Model", "4BTA3.9-G2", "50", "40"]);
-  assert.notEqual(C.cellsOf(line), C.cellsOf(line));
-  // Khoá là đúng chuỗi hàm đọc: undefined / null / "" / 0 như nhau với isCode (String(c || "")).
-  assert.equal(C.isCode(undefined), false);
-  assert.equal(C.isCode("6BTA5.9-G2"), true);
-  assert.equal(C.isCode(" 6BTA5.9-G2 "), true);
-  assert.deepEqual(C.cellsOf(undefined), ["undefined"]);
-});
-
-test("ghi nhớ có giới hạn: quá MEMO_MAX chuỗi thì xoá, kết quả vẫn đúng", () => {
-  const m = SRC.match(/const MEMO_MAX = (\d+);/);
-  assert.ok(m && +m[1] <= 50000);
-  const C = fresh(), probe = ["QSK60-G4", "X1", "12", "XA12", "6BTA5.9-G2"], before = probe.map(C.isCode);
-  for (let i = 0; i < +m[1] + 10; i++) C.isCode("XA" + i);
-  assert.deepEqual(probe.map(C.isCode), before);
-  assert.deepEqual(before, [true, false, false, true, true]);
 });

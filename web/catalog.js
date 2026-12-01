@@ -11,29 +11,6 @@
 (function (root) {
   "use strict";
 
-  // A pure function of one string, its results kept by that string (danh-muc-nhanh, Khoa 01/12/2026: the header cells of a
-  // table are read again for each of its rows). `keyOf` must give the exact string the function reads its input as, so the
-  // kept result is the one a new call would give. An array is handed out as a copy (callers may change it). Bounded: at
-  // MEMO_MAX strings the kept results are dropped and kept again from there.
-  // Measured 01/12/2026 on suppliers/cn (one full build): 112k distinct strings to cellsOf (~46 MB kept unbounded), 97k to
-  // isCode; at 20000 each map holds at most ~9 MB (cellsOf) and the build is as fast.
-  const MEMO_MAX = 20000;
-  const memoOf = (f, keyOf, copy = false) => {
-    const m = new Map();
-    return (x) => {
-      const k = keyOf(x);
-      let r;
-      if (m.has(k)) r = m.get(k);
-      else {
-        r = f(x);
-        if (m.size >= MEMO_MAX) m.clear();
-        m.set(k, r);
-      }
-      return copy ? r.slice() : r;
-    };
-  };
-  const strOf = (x) => String(x), strOr = (x) => String(x || "");
-
   const ENGINE_BRANDS = [
     [/\bcummins\b|康明斯/i, "Cummins"], [/\bperkins\b|珀金斯/i, "Perkins"], [/\bbaudouin\b|博杜安/i, "Baudouin"],
     [/\bweichai\b|潍柴/i, "Weichai"], [/\byuchai\b|玉柴/i, "Yuchai"], [/\b(sdec|shangchai)\b|上柴/i, "SDEC"],
@@ -447,12 +424,12 @@
   // them the walk along a row stopped at those columns and lost the figures after them (kaichen n5002 tank / weight / size).
   const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key));
 
-  const cellsOf = memoOf((line) => {
+  const cellsOf = (line) => {
     const s = String(line).trim();
     if (s.startsWith("|")) return s.split("|").slice(1).map((c) => c.trim()).filter((c, i, a) => c || i < a.length - 1);
     const m = s.match(/^([^:：]{2,60})[:：]\s*(.+)$/);
     return m ? [m[1].trim(), ...m[2].split("|").map((c) => c.trim()).filter(Boolean)] : [s];
-  }, strOf, true);
+  };
   const NUM = /^\d+(?:[.,]\d+)?$/;
   const num = (c) => {
     const t = String(c).replace(/\s+/g, "").replace(/(kva|kw|kwe|kwm)$/i, "");
@@ -464,8 +441,7 @@
     return r >= 1.15 && r <= 1.35 ? { kVA: Math.max(a, b), kW: Math.min(a, b) } : null;
   };
   // A model code: letters and digits, at most one space, not a size, unit, emission level or cylinder layout.
-  function isCode(c) { return codeMemo(c); }
-  const codeMemo = memoOf((c) => {
+  function isCode(c) {
     const s = String(c || "").trim();
     if (s.length < 3 || s.length > 32 || !/[a-z]/i.test(s) || !/\d/.test(s)) return false;
     // A note mark after the code ("QSK38- G26 *", tellhow n103) is not a word of it (buoc-3-p2).
@@ -493,7 +469,7 @@
     if (/^[≤≥<>~]|%|[\[\]]|cylinder|\bin-?\s?line\b|container|\bm3\/s$|\bno rad\b|\bqty\b|\bcst\b|\bgal\/h/i.test(s)) return false;
     if (/^\d+(?:[.,]\d+)?\s*(?:[+/]\s*\d+(?:[.,]\d+)?\s*)*\(?\s*(k\s?w|w|g\s?\/\s?k?w\s?\.?h|kg\/h|hz|v)\s*\)?$/i.test(s) || /^\d+(?:[.,]\d+)?\s?(hz|v)\s?\//i.test(s)) return false;
     return true;
-  }, strOr);
+  }
   const brandIn = (text, list) => {
     const hit = [];
     for (const [re, name] of list) if (re.test(text) && !hit.includes(name)) hit.push(name);
@@ -578,21 +554,21 @@
   // neither prime nor standby (Khoa, sheetPowerOf).
   const RATE_PR = /prime|primary|\bprp\b|常用|主用|servicio\s+principal/i, RATE_SB = /st(?:an|na)d?[\s-]?y?by|\bstyb\b|\besp\b|\bltp\b|backup|备用|emergencia|secours|max(imum)?\s*power/i;
   const RATE_OTHER = /continuous|\bcop\b|持续|连续|过载|overload/i;
-  const undot = memoOf((x) => String(x || "").replace(/(?<=\b[a-z])\.(?=[a-z]\b)/gi, "").replace(/(?<=[一-鿿])\s+(?=[一-鿿])/g, ""), strOr);
+  const undot = (x) => String(x || "").replace(/(?<=\b[a-z])\.(?=[a-z]\b)/gi, "").replace(/(?<=[一-鿿])\s+(?=[一-鿿])/g, "");
   // A sub-title made only of units and rating words: "KW", "(kVA)", "Standby", "Standby KVA", "COP/Prime", "主用",
   // "Prime Power (KW)", "额定功率".
   const PW_TOKEN = /^(?:[\s()（）\/.:-]*(?:kva|kwe?|st(?:an|na)d?[\s-]?y?by|styb|prime|rated|esp|prp|ltp|cop|master|backup|continuous|power|output|备用|主用|常用|额定|功率))+[\s()（）\/.:-]*$/i;
-  const unitsOfTitle = memoOf((x) => {
+  const unitsOfTitle = (x) => {
     const s = String(x || "").replace(/g\s*\/\s*kw|kw\s*\.?\s*h|kwm|kwt/gi, " ");
     const dual = s.match(/(kva|kwe?)(?:\s*[\/／\\,-]\s*|\s+)(kva|kwe?)(?![a-z])/i);
     if (dual && /kva/i.test(dual[1]) !== /kva/i.test(dual[2])) return [/kva/i.test(dual[1]) ? "kVA" : "kW", /kva/i.test(dual[2]) ? "kVA" : "kW"];
     const a = /kva/i.test(s), w = /kwe?(?![a-z])/i.test(s);
     return a && !w ? ["kVA"] : w && !a ? ["kW"] : [];
-  }, strOr, true);
-  const rateOfTitle = memoOf((x) => {
+  };
+  const rateOfTitle = (x) => {
     const s = undot(x), pr = RATE_PR.test(s), sb = RATE_SB.test(s);
     return pr && !sb ? "prime" : sb && !pr ? "standby" : pr && sb ? "mixed" : RATE_OTHER.test(s) ? "other" : null;
-  }, strOr);
+  };
   const orderOfTitle = (x) => { const m = String(x || "").match(/(prime|主用|常用|standby|备用)\s*[\/／]\s*(prime|主用|常用|standby|备用)/i); if (!m) return null; const k = (w) => (RATE_SB.test(w) ? "standby" : "prime"); return k(m[1]) !== k(m[2]) ? [k(m[1]), k(m[2])] : null; };
   const FIG_CELL = /^\d+(?:[.,]\d+)?(?:kva|kwe?)?$/i, PAIR_CELL = /^(\d+(?:[.,]\d+)?)(kva|kwe?)?[\/／](\d+(?:[.,]\d+)?)(kva|kwe?)?$/i, NO_CELL = /^[-–—/]*$/;
   // Two figures under one title that names both units ("Prime (KVA/KW)" over "2750/2200" or over "20 | 16"): the larger
@@ -4491,8 +4467,8 @@
     return rowsMemo.get(s);
   };
   // A supplier's reading (rowsOf: rows, ctrls, gensets) depends on that record and this script alone, never on the other
-  // suppliers given to build(): fromSupplier, controllersIn and gensetsOf read the record and constant tables (and caches
-  // of pure functions: specKeys, memoOf); they do not read `madeFrom` (useManufacturing), which only madeIn reads. So a
+  // suppliers given to build(): fromSupplier, controllersIn and gensetsOf read the record and constant tables (and the
+  // cache of the pure specKey: specKeys); they do not read `madeFrom` (useManufacturing), which only madeIn reads. So a
   // reading kept from an earlier build of the same record and script (catalog-worker.js keeps one per supplier on the
   // device, danh-muc-nhanh 01/12/2026) is handed back with useReads before build(): only changed suppliers are read
   // again. Across suppliers (not kept): the entries of builder() (models joined over suppliers, makes and figures voted
