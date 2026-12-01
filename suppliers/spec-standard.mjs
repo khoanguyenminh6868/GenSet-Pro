@@ -414,6 +414,8 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
     // text is not verbatim. Marked, and the check requires each of its figures in the table.
     if (!u.line && !sp.fixed) r.rawJoined = !flatText([...(u.lines?.rows || []), ...(u.lines?.header || []), ...(rows || [])].join("\n")).includes(flatText(r.raw));
     if (r.joined) r.rawJoined = true;
+    // Bore and stroke written in two cells, joined by the catalog (boreStroke, duong-kinh-hanh-trinh): each figure stands in the table.
+    if (sp.joinedCells && !sp.fixed) r.rawJoined = true;
     if (f.cond?.includes("rating") && !n?.cond?.rating && !n?.cond?.ratings && !r.missing.includes("rating")) r.missing.push("rating");
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
     bag.add(f.id, r, srcOf(u));
