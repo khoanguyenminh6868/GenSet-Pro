@@ -1,0 +1,234 @@
+doc	truong	gia_tri	don_vi	dieu_kien	thieu	o_nguon	nguon	ncc
+engine:2100D	power_hp	20	hp	{"rpm":1500}		15/20/1500	ricardo-weifang n107 b6 dnull	ricardo-weifang
+engine:2110D	power_hp	24	hp	{"rpm":1500}		18/24/1500	ricardo-weifang n106 b5 dnull	ricardo-weifang
+engine:295D	power_hp	18.4	hp	{"rpm":1500}		13.5/18.4/1500	ricardo-weifang n108 b7 dnull	ricardo-weifang
+engine:490D	power_hp	28.5	hp	{"rpm":1500}		21/28.5/1500	ricardo-weifang n105 b4 dnull	ricardo-weifang
+engine:495D	power_hp	36	hp	{"rpm":1500}		26.5/36/1500	ricardo-weifang n104 b3 dnull	ricardo-weifang
+engine:4B39G	power_hp	36	hp		speed	27/36	ettes-power n144 b46 d1	ettes-power
+engine:4B39G	power_hp	40	hp		speed	30/40	ettes-power n144 b47 d0	ettes-power
+engine:4B39G11	power_hp	30	hp		speed	22/30	ettes-power n144 b46 d0	ettes-power
+engine:4B39G12	power_hp	40	hp		speed	30/40	ettes-power n144 b46 d3	ettes-power
+engine:4BT39G	power_hp	54	hp		speed	40/54	ettes-power n144 b46 d4	ettes-power
+engine:4BT39G	power_hp	59	hp		speed	44/59	ettes-power n144 b47 d2	ettes-power
+engine:4BTA39G	power_hp	88	hp		speed	66/88	ettes-power n144 b47 d4	ettes-power
+engine:4BTA39G	power_hp	99	hp		speed	74/99	ettes-power n144 b47 d5	ettes-power
+engine:4BTA39G11	power_hp	107	hp		speed	80/107	ettes-power n144 b46 d8	ettes-power
+engine:4BTA39G11	power_hp	121	hp		speed	90/121	ettes-power n144 b47 d6	ettes-power
+engine:4BTA39G2	power_hp	74	hp		speed	55/74	ettes-power n144 b46 d5	ettes-power
+engine:4BTA39G2	power_hp	86	hp		speed	64/86	ettes-power n144 b46 d7	ettes-power
+engine:4BTA39GM47	power_hp	63	hp		speed	47/63	ettes-power n145 b48 d0	ettes-power
+engine:4BTA39GM65	power_hp	87	hp		speed	65/87	ettes-power n145 b49 d0	ettes-power
+engine:4L68	power_kwm	24	kW	{"rpm":1500}		24/1500 29/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:4L68	power_kwm	29	kW	{"rpm":1800}		24/1500 29/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:6190ZLC	power_hp	610	hp		speed	450/610	jichai n101 b0 d0	jichai
+engine:6BT59G	power_hp	123	hp		speed	92/123	ettes-power n144 b46 d10	ettes-power
+engine:6BT59G	power_hp	147	hp		speed	110/147	ettes-power n144 b47 d8	ettes-power
+engine:6BT59G	power_hp	170	hp		speed	127/170	ettes-power n144 b47 d10	ettes-power
+engine:6BT59GM83	power_hp	111	hp		speed	83/111	ettes-power n145 b48 d1	ettes-power
+engine:6BTA59G	power_hp	155	hp		speed	116/155	ettes-power n144 b46 d12	ettes-power
+engine:6BTA59G	power_hp	177	hp		speed	132/177	ettes-power n144 b47 d11	ettes-power
+engine:6BTA59GM100	power_hp	134	hp		speed	100/134	ettes-power n145 b48 d3	ettes-power
+engine:6BTAA59G	power_hp	177	hp		speed	132/177	ettes-power n144 b46 d14	ettes-power
+engine:6BTAA59G	power_hp	194	hp		speed	145/194	ettes-power n144 b47 d12	ettes-power
+engine:6BTAA59G12	power_hp	208	hp		speed	155/208	ettes-power n144 b46 d15	ettes-power
+engine:6BTAA59G12	power_hp	221	hp		speed	165/221	ettes-power n144 b47 d13	ettes-power
+engine:6CT83GM115	power_hp	154	hp		speed	115/154	ettes-power n145 b48 d5	ettes-power
+engine:6CT83GM120	power_hp	161	hp		speed	120/161	ettes-power n145 b49 d5	ettes-power
+engine:6CTA83G	power_hp	241	hp		speed	180/241	ettes-power n144 b46 d16	ettes-power
+engine:6CTA83G	power_hp	251	hp		speed	187/251	ettes-power n144 b47 d14	ettes-power
+engine:6CTA83GM155	power_hp	208	hp		speed	155/208	ettes-power n145 b48 d6	ettes-power
+engine:6CTA83GM175	power_hp	235	hp		speed	175/235	ettes-power n145 b49 d6	ettes-power
+engine:6CTAA83G	power_hp	272	hp		speed	203/272	ettes-power n144 b46 d17	ettes-power
+engine:6CTAA83G	power_hp	281	hp		speed	210/281	ettes-power n144 b47 d15	ettes-power
+engine:6L2632	power_hp	2837	hp		speed	2085/2837	jichai n106 b4 d0	jichai
+engine:6LTAA89G	power_hp	326	hp		speed	243/326	ettes-power n144 b46 d18	ettes-power
+engine:6LTAA89G	power_hp	346	hp		speed	258/346	ettes-power n144 b47 d16	ettes-power
+engine:6LTAA89G	power_hp	355	hp		speed	265/355	ettes-power n144 b47 d19	ettes-power
+engine:6LTAA89G3	power_hp	389	hp		speed	290/389	ettes-power n144 b47 d20	ettes-power
+engine:6LTAA89GM200	power_hp	268	hp		speed	200/268	ettes-power n145 b48 d8	ettes-power
+engine:6LTAA95G3	power_hp	375	hp		speed	280/375	ettes-power n144 b46 d21	ettes-power
+engine:6ZTAA13G2	power_hp	556	hp		speed	415/556	ettes-power n144 b47 d29	ettes-power
+engine:6ZTAA13G3	power_hp	509	hp		speed	380/509	ettes-power n144 b46 d29	ettes-power
+engine:6ZTAA13G4	power_hp	556	hp		speed	415/556	ettes-power n144 b46 d35	ettes-power
+engine:A12V190ZLC	power_hp	1630	hp		speed	1200/1630	jichai n102 b1 d0	jichai
+engine:A495BPG	power_kwm	39	kW	{"rpm":2500}		39 kW / 2500 rpm, 42 kW / 2650 rpm	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:A495BPG	power_kwm	42	kW	{"rpm":2650}		39 kW / 2500 rpm, 42 kW / 2650 rpm	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:CHD314V8	power_hp	442	hp		speed	330/442	ettes-power n148 b54 d5	ettes-power
+engine:CHD314V8	power_hp	486	hp		speed	363/486	ettes-power n148 b55 d5	ettes-power
+engine:CHD620L6	power_hp	871	hp		speed	650/871	ettes-power n148 b54 d13	ettes-power
+engine:CHD620L6	power_hp	925	hp		speed	690/925	ettes-power n148 b55 d10	ettes-power
+engine:CHD622V16	power_hp	3002	hp		speed	2240/3002	ettes-power n148 b54 d21	ettes-power
+engine:CHD622V16	power_hp	3109	hp		speed	2320/3109	ettes-power n148 b55 d14	ettes-power
+engine:CHD622V20	power_hp	3618	hp		speed	2700/3618	ettes-power n148 b55 d15	ettes-power
+engine:CHD622V20	power_hp	3752	hp		speed	2800/3752	ettes-power n148 b54 d22	ettes-power
+engine:CHD622V20CR	power_hp	4020	hp		speed	3000/4020	ettes-power n148 b55 d16	ettes-power
+engine:CHD622V20CR	power_hp	4200	hp		speed	3200/4200	ettes-power n148 b55 d17	ettes-power
+engine:CZ480Q	power_kwm	15	kW	{"rpm":1500}		15/1500 18/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:CZ480Q	power_kwm	18	kW	{"rpm":1800}		15/1500 18/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:H16V190ZLC	power_hp	2993	hp		speed	2200/2993	jichai n104 b3 d8	jichai
+engine:H8L190ZLC	power_hp	1361	hp		speed	1000/1361	jichai n104 b3 d0	jichai
+engine:K19DM	power_hp	480	hp		speed	358/480	ettes-power n145 b48 d12	ettes-power
+engine:K19DM	power_hp	550	hp		speed	410/550	ettes-power n145 b48 d13	ettes-power
+engine:K19DM	power_hp	570	hp		speed	425/570	ettes-power n145 b49 d10	ettes-power
+engine:K19DM	power_hp	600	hp		speed	448/600	ettes-power n145 b48 d14	ettes-power
+engine:K19DM	power_hp	650	hp		speed	485/650	ettes-power n145 b49 d11	ettes-power
+engine:K38DM	power_hp	1000	hp		speed	746/1000	ettes-power n145 b48 d15	ettes-power
+engine:K38DM	power_hp	1100	hp		speed	821/1100	ettes-power n145 b49 d13	ettes-power
+engine:K38DM	power_hp	1180	hp		speed	880/1180	ettes-power n145 b48 d18	ettes-power
+engine:K38DM	power_hp	1300	hp		speed	970/1300	ettes-power n145 b49 d16	ettes-power
+engine:K4100D	power_hp	40	hp	{"rpm":1500}		30.1/40/1500	ricardo-weifang n102 b1 dnull	ricardo-weifang
+engine:K4100ZD	power_hp	56	hp	{"rpm":1500}		41/56/1500	ricardo-weifang n101 b0 dnull	ricardo-weifang
+engine:K4102D	power_hp	44	hp	{"rpm":1500}		33/44/1500	ricardo-weifang n109 b8 dnull	ricardo-weifang
+engine:K4102ZD	power_hp	59	hp	{"rpm":1500}		44/59/1500	ricardo-weifang n110 b9 dnull	ricardo-weifang
+engine:K50DM	power_hp	1471	hp		speed	1097/1471	ettes-power n145 b48 d19	ettes-power
+engine:K50DM	power_hp	1731	hp		speed	1291/1731	ettes-power n145 b49 d17	ettes-power
+engine:KD2V80	power_kwm	12	kW	{"rpm":3000}		12/3000 13/3600	koop-changzhou n101 b0 dnull	koop-changzhou
+engine:KD2V80	power_kwm	13	kW	{"rpm":3600}		12/3000 13/3600	koop-changzhou n101 b0 dnull	koop-changzhou
+engine:KT38G	power_hp	1000	hp		speed	746/1000	ettes-power n144 b47 d42	ettes-power
+engine:KT38G	power_hp	824	hp		speed	615/824	ettes-power n144 b46 d46	ettes-power
+engine:KT38GA	power_hp	953	hp		speed	711/953	ettes-power n144 b46 d50	ettes-power
+engine:KTA19G2	power_hp	494	hp		speed	369/494	ettes-power n144 b46 d30	ettes-power
+engine:KTA19G2	power_hp	600	hp		speed	448/600	ettes-power n144 b47 d31	ettes-power
+engine:KTA19G3	power_hp	600	hp		speed	448/600	ettes-power n144 b46 d37	ettes-power
+engine:KTA19G3	power_hp	685	hp		speed	511/685	ettes-power n144 b47 d35	ettes-power
+engine:KTA19G3A	power_hp	675	hp		speed	504/675	ettes-power n144 b46 d40	ettes-power
+engine:KTA19G3A	power_hp	754	hp		speed	563/754	ettes-power n144 b47 d36	ettes-power
+engine:KTA19G4	power_hp	675	hp		speed	504/675	ettes-power n144 b46 d41	ettes-power
+engine:KTA19G4	power_hp	754	hp		speed	563/754	ettes-power n144 b47 d37	ettes-power
+engine:KTA19G8	power_hp	771	hp		speed	575/771	ettes-power n144 b46 d44	ettes-power
+engine:KTA38G1	power_hp	1135	hp		speed	847/1135	ettes-power n144 b47 d43	ettes-power
+engine:KTA38G1	power_hp	939	hp		speed	701/939	ettes-power n144 b46 d49	ettes-power
+engine:KTA38G2	power_hp	1199	hp		speed	895/1199	ettes-power n144 b47 d44	ettes-power
+engine:KTA38G2	power_hp	980	hp		speed	731/980	ettes-power n144 b46 d51	ettes-power
+engine:KTA38G2A	power_hp	1201	hp		speed	896/1201	ettes-power n144 b46 d53	ettes-power
+engine:KTA38G2A	power_hp	1349	hp		speed	1007/1349	ettes-power n144 b47 d46	ettes-power
+engine:KTA38G2B	power_hp	1059	hp		speed	790/1059	ettes-power n144 b46 d52	ettes-power
+engine:KTA38G2B	power_hp	1233	hp		speed	920/1233	ettes-power n144 b47 d45	ettes-power
+engine:KTA38G4	power_hp	1490	hp		speed	1112/1490	ettes-power n144 b47 d47	ettes-power
+engine:KTA38G5	power_hp	1300	hp		speed	970/1300	ettes-power n144 b46 d54	ettes-power
+engine:KTA38G9	power_hp	1459	hp		speed	1089/1459	ettes-power n144 b46 d55	ettes-power
+engine:KTA38G9	power_hp	1635	hp		speed	1220/1635	ettes-power n144 b47 d48	ettes-power
+engine:KTA50G15	power_hp	2219	hp		speed	1656/2219	ettes-power n144 b46 d61	ettes-power
+engine:KTA50G2X	power_hp	1635	hp		speed	1220/1635	ettes-power n144 b46 d57	ettes-power
+engine:KTA50G3	power_hp	1644	hp		speed	1227/1644	ettes-power n144 b46 d58	ettes-power
+engine:KTA50G3	power_hp	1849	hp		speed	1380/1849	ettes-power n144 b47 d50	ettes-power
+engine:KTA50G8	power_hp	1915	hp		speed	1429/1915	ettes-power n144 b46 d59	ettes-power
+engine:KTA50G9	power_hp	2219	hp		speed	1656/2219	ettes-power n144 b47 d52	ettes-power
+engine:KTA50GS8	power_hp	1915	hp		speed	1429/1915	ettes-power n144 b46 d60	ettes-power
+engine:KTAA19G5	power_hp	744	hp		speed	555/744	ettes-power n144 b46 d42	ettes-power
+engine:KTAA19G5	power_hp	811	hp		speed	605/811	ettes-power n144 b47 d38	ettes-power
+engine:KTAA19G6	power_hp	764	hp		speed	570/764	ettes-power n144 b46 d43	ettes-power
+engine:KTAA19G6A	power_hp	817	hp		speed	610/817	ettes-power n144 b46 d45	ettes-power
+engine:KTAA19G6A	power_hp	890	hp		speed	664/890	ettes-power n144 b47 d41	ettes-power
+engine:L12V190ZLC1	power_hp	1633	hp		speed	1200/1633	jichai n103 b2 d6	jichai
+engine:L8190ZLC	power_hp	1129	hp		speed	830/1129	jichai n103 b2 d0	jichai
+engine:MTAA11G2A	power_hp	344	hp		speed	257/344	ettes-power n144 b46 d20	ettes-power
+engine:MTAA11G3	power_hp	415	hp		speed	310/415	ettes-power n144 b46 d24	ettes-power
+engine:N485D	power_kwm	17	kW	{"rpm":1500}		17/1500 20/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:N485D	power_kwm	20	kW	{"rpm":1800}		17/1500 20/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:N855DM	power_hp	322	hp		speed	240/322	ettes-power n145 b48 d9	ettes-power
+engine:N855DM	power_hp	381	hp		speed	284/381	ettes-power n145 b48 d10	ettes-power
+engine:N855DM	power_hp	385	hp		speed	287/385	ettes-power n145 b49 d8	ettes-power
+engine:N855DM	power_hp	420	hp		speed	313/420	ettes-power n145 b49 d9	ettes-power
+engine:N855DM	power_hp	425	hp		speed	317/425	ettes-power n145 b48 d11	ettes-power
+engine:NT855GA	power_hp	340	hp		speed	254/340	ettes-power n144 b46 d19	ettes-power
+engine:NT855GA	power_hp	344	hp		speed	257/344	ettes-power n144 b47 d18	ettes-power
+engine:NTA855G1	power_hp	425	hp		speed	317/425	ettes-power n144 b47 d21	ettes-power
+engine:NTA855G1A	power_hp	390	hp		speed	291/390	ettes-power n144 b46 d22	ettes-power
+engine:NTA855G1B	power_hp	430	hp		speed	321/430	ettes-power n144 b46 d25	ettes-power
+engine:NTA855G1B	power_hp	465	hp		speed	347/465	ettes-power n144 b47 d22	ettes-power
+engine:NTA855G2	power_hp	465	hp		speed	347/465	ettes-power n144 b47 d23	ettes-power
+engine:NTA855G2A	power_hp	460	hp		speed	343/460	ettes-power n144 b46 d26	ettes-power
+engine:NTA855G3	power_hp	535	hp		speed	399/535	ettes-power n144 b47 d25	ettes-power
+engine:NTA855G4	power_hp	470	hp		speed	351/470	ettes-power n144 b46 d27	ettes-power
+engine:NTAA855G7	power_hp	505	hp		speed	377/505	ettes-power n144 b46 d28	ettes-power
+engine:NTAA855G7A	power_hp	545	hp		speed	407/545	ettes-power n144 b46 d33	ettes-power
+engine:QC380D	power_kwm	10	kW	{"rpm":1500}		10/1500 12/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC380D	power_kwm	12	kW	{"rpm":1800}		10/1500 12/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC385D	power_kwm	11	kW	{"rpm":1500}		11/1500 13/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC385D	power_kwm	13	kW	{"rpm":1800}		11/1500 13/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC4102D	power_kwm	33	kW	{"rpm":1500}		33/1500 39.6/1800	yongcai-elecmama n172 b61 dnull	yongcai-elecmama
+engine:QC4102D	power_kwm	39.6	kW	{"rpm":1800}		33/1500 39.6/1800	yongcai-elecmama n172 b61 dnull	yongcai-elecmama
+engine:QC4105D	power_kwm	38	kW	{"rpm":1500}		38/1500 45/1800	yongcai-elecmama n172 b61 dnull	yongcai-elecmama
+engine:QC4105D	power_kwm	45	kW	{"rpm":1800}		38/1500 45/1800	yongcai-elecmama n172 b61 dnull	yongcai-elecmama
+engine:QC480D	power_kwm	14	kW	{"rpm":1500}		14/1500 17/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC480D	power_kwm	17	kW	{"rpm":1800}		14/1500 17/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC490D	power_kwm	22	kW	{"rpm":1500}		22/1500 26/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QC490D	power_kwm	26	kW	{"rpm":1800}		22/1500 26/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:QSK19G11X	power_hp	894	hp		speed	667/894	ettes-power n144 b46 d48	ettes-power
+engine:QSK19G4	power_hp	850	hp		speed	634/850	ettes-power n144 b46 d47	ettes-power
+engine:QSK19G5	power_hp	896	hp		speed	669/896	ettes-power n144 b47 d40	ettes-power
+engine:QSK38G5	power_hp	1640	hp		speed	1224/1640	ettes-power n144 b46 d56	ettes-power
+engine:QSK38G5	power_hp	1714	hp		speed	1279/1714	ettes-power n144 b47 d49	ettes-power
+engine:QSNTG3	power_hp	525	hp		speed	392/525	ettes-power n144 b46 d32	ettes-power
+engine:QSNTG4X	power_hp	600	hp		speed	448/600	ettes-power n144 b46 d38	ettes-power
+engine:QSZ13G2	power_hp	536	hp		speed	400/536	ettes-power n144 b46 d34	ettes-power
+engine:QSZ13G2	power_hp	547	hp		speed	408/547	ettes-power n144 b47 d28	ettes-power
+engine:QSZ13G2	power_hp	590	hp		speed	440/590	ettes-power n144 b47 d32	ettes-power
+engine:QSZ13G2	power_hp	600	hp		speed	440/600	ettes-power n144 b46 d36	ettes-power
+engine:QSZ13G3	power_hp	630	hp		speed	470/630	ettes-power n144 b46 d39	ettes-power
+engine:QSZ13G3	power_hp	670	hp		speed	500/670	ettes-power n144 b47 d34	ettes-power
+engine:QSZ13G6	power_hp	550	hp		speed	410/550	ettes-power n144 b47 d26	ettes-power
+engine:QSZ13G7	power_hp	626	hp		speed	467/626	ettes-power n144 b47 d33	ettes-power
+engine:S6190ZLC1	power_hp	1225	hp		speed	900/1225	jichai n101 b0 d20	jichai
+engine:S8190ZLC1	power_hp	1633	hp		speed	1200/1633	jichai n101 b0 d26	jichai
+engine:TBD234V12	power_hp	500	hp		speed	373/500	ettes-power n148 b54 d6	ettes-power
+engine:TBD234V12	power_hp	595	hp		speed	444/595	ettes-power n148 b55 d7	ettes-power
+engine:TBD234V6	power_hp	249	hp		speed	186/249	ettes-power n148 b54 d0	ettes-power
+engine:TBD234V6	power_hp	297	hp		speed	222/297	ettes-power n148 b55 d0	ettes-power
+engine:TBD234V8	power_hp	297	hp		speed	222/297	ettes-power n148 b55 d1	ettes-power
+engine:TBD234V8	power_hp	334	hp		speed	249/334	ettes-power n148 b54 d2	ettes-power
+engine:TBD234V8	power_hp	366	hp		speed	273/366	ettes-power n148 b54 d4	ettes-power
+engine:TBD234V8	power_hp	397	hp		speed	296/397	ettes-power n148 b55 d2	ettes-power
+engine:TBD234V8	power_hp	406	hp		speed	303/406	ettes-power n148 b55 d4	ettes-power
+engine:TBD604BL6	power_hp	536	hp		speed	400/536	ettes-power n148 b54 d8	ettes-power
+engine:TBD604BL6	power_hp	603	hp		speed	450/603	ettes-power n148 b54 d9	ettes-power
+engine:TBD604BL6	power_hp	670	hp		speed	500/670	ettes-power n148 b54 d10	ettes-power
+engine:TBD604BL6	power_hp	710	hp		speed	530/710	ettes-power n148 b54 d11	ettes-power
+engine:TBD604BL6	power_hp	737	hp		speed	550/737	ettes-power n148 b54 d12	ettes-power
+engine:TBD604BL6	power_hp	804	hp		speed	600/804	ettes-power n148 b55 d9	ettes-power
+engine:TBD620V12	power_hp	1676	hp		speed	1251/1676	ettes-power n148 b54 d16	ettes-power
+engine:TBD620V12	power_hp	1769	hp		speed	1320/1769	ettes-power n148 b54 d18	ettes-power
+engine:TBD620V12	power_hp	1828	hp		speed	1364/1828	ettes-power n148 b55 d12	ettes-power
+engine:TBD620V16	power_hp	2235	hp		speed	1668/2235	ettes-power n148 b54 d19	ettes-power
+engine:TBD620V16	power_hp	2358	hp		speed	1760/2358	ettes-power n148 b54 d20	ettes-power
+engine:TBD620V16	power_hp	2437	hp		speed	1819/2437	ettes-power n148 b55 d13	ettes-power
+engine:TBD620V8	power_hp	1118	hp		speed	834/1118	ettes-power n148 b54 d14	ettes-power
+engine:TBD620V8	power_hp	1179	hp		speed	880/1179	ettes-power n148 b54 d15	ettes-power
+engine:TBD620V8	power_hp	1219	hp		speed	910/1219	ettes-power n148 b55 d11	ettes-power
+engine:Y4100D	power_kwm	30	kW	{"rpm":1500}		30/1500 33/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4100D	power_kwm	33	kW	{"rpm":1800}		30/1500 33/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4102D	power_kwm	33	kW	{"rpm":1500}		33/1500 36/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4102D	power_kwm	36	kW	{"rpm":1800}		33/1500 36/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4102G	power_hp	86	hp		speed	63/86	yangdong n118 b11 dnull	yangdong
+engine:Y4102ZLD	power_kwm	48	kW	{"rpm":1500}		48/1500 53/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4102ZLD	power_kwm	53	kW	{"rpm":1800}		48/1500 53/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4105D	power_kwm	38	kW	{"rpm":1500}		38/1500 45/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4105D	power_kwm	45	kW	{"rpm":1800}		38/1500 45/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4105ZLD	power_kwm	55	kW	{"rpm":1500}		55/1500 60/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4105ZLD	power_kwm	60	kW	{"rpm":1800}		55/1500 60/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4110ZLD	power_kwm	80	kW	{"rpm":1500}		80/1500 85/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y4110ZLD	power_kwm	85	kW	{"rpm":1800}		80/1500 85/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y490D	power_kwm	24	kW	{"rpm":1500}		24/1500 28/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y490D	power_kwm	28	kW	{"rpm":1800}		24/1500 28/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y495D	power_kwm	27	kW	{"rpm":1500}		27/1500 30/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:Y495D	power_kwm	30	kW	{"rpm":1800}		27/1500 30/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD380D	power_kwm	10	kW	{"rpm":1500}		10/1500 12/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD380D	power_kwm	12	kW	{"rpm":1800}		10/1500 12/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD385D	power_kwm	11	kW	{"rpm":1500}		11/1500 13/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD385D	power_kwm	13	kW	{"rpm":1800}		11/1500 13/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD480D	power_kwm	14	kW	{"rpm":1500}		14/1500 16/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD480D	power_kwm	16	kW	{"rpm":1800}		14/1500 16/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD4EZLD	power_kwm	63	kW	{"rpm":1500}		63/1500 70/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD4EZLD	power_kwm	70	kW	{"rpm":1800}		63/1500 70/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD4KD	power_kwm	15	kW	{"rpm":1500}		15/1500 18/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YD4KD	power_kwm	18	kW	{"rpm":1800}		15/1500 18/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YND485D	power_kwm	17	kW	{"rpm":1500}		17/1500 20/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YND485D	power_kwm	20	kW	{"rpm":1800}		17/1500 20/1800	yongcai-elecmama n171 b60 dnull	yongcai-elecmama
+engine:YSD490D	power_kwm	21	kW	{"rpm":1500}		21/1500 25/1800	yongcai-elecmama n101 b0 dnull	yongcai-elecmama
+engine:YSD490D	power_kwm	25	kW	{"rpm":1800}		21/1500 25/1800	yongcai-elecmama n101 b0 dnull	yongcai-elecmama
+engine:ZH4105ZLD	power_hp	75	hp	{"rpm":1500}		55/75/1500	ricardo-weifang n111 b10 dnull	ricardo-weifang
+engine:ZN485Q	power_kwm	18	kW	{"rpm":1500}		18/1500 20/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:ZN485Q	power_kwm	20	kW	{"rpm":1800}		18/1500 20/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:ZN490B	power_kwm	21	kW	{"rpm":1500}		21/1500 24/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
+engine:ZN490B	power_kwm	24	kW	{"rpm":1800}		21/1500 24/1800	yongcai-elecmama n170 b59 dnull	yongcai-elecmama
