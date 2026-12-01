@@ -287,3 +287,35 @@ test("stuckOf: dấu writing có `at` quá 30 phút; không có / không đọc 
   assert.equal(stuckOf({ at: "x" }, now), false);
   assert.equal(stuckOf(null, now), false);
 });
+
+// B1 (soát #1299): lỗi đọc ghi đúng chỗ lỗi (dấu / danh sách NCC trên web / mã đọc của máy bot), chữ kỹ thuật chỉ ở gate.error.
+test("waitGate B1: câu lỗi nêu đúng chỗ đọc lỗi", async () => {
+  const ok = { stamp: async () => STAMP, stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => R_OK };
+  const cases = [
+    ["stamp", { stamp: async () => { throw new Error("kind=specstd-meta: HTTP 502"); } }, /: không đọc được dấu phiên bản của bản chuẩn$/],
+    ["stamps", { stamps: async () => { throw new Error("kind=stamps&coll=supplier: HTTP 502"); } }, /: không đọc được danh sách nhà cung cấp trên web để so với bản chuẩn$/],
+    ["readers", { readers: () => { throw new Error("ENOENT web/catalog.js"); } }, /: không đọc được mã đọc trên máy bot để so với bản chuẩn$/],
+  ];
+  for (const [what, over, note] of cases) {
+    const r = await waitGate({ ...clock(), ...ok, ...over });
+    assert.equal(r.gate.reason, "error", what);
+    assert.equal(r.gate.what, what);
+    assert.match(r.note, note, what);
+    assert.doesNotMatch(r.note, /HTTP|kind=|ENOENT/, what);
+    assert.match(r.gate.error, /HTTP 502|ENOENT/, "chi tiết kỹ thuật giữ ở gate.error (log)");
+  }
+  const t = await waitGate({ ...clock(), ...ok, stamps: async () => { throw Object.assign(new Error("aborted"), { name: "TimeoutError" }); } }, { timeoutS: 30 });
+  assert.match(t.note, /danh sách nhà cung cấp trên web để so với bản chuẩn \(quá 30 giây không trả lời\)$/);
+});
+
+// B2 (soát #1299): thời gian chờ "writing" đo bằng đồng hồ, gồm cả thời gian mỗi lần đọc dấu (tới 30 s / yêu cầu), không chỉ đếm sleep.
+test("waitGate B2: mỗi vòng đọc mất 30 s → vẫn dừng trong 20 phút thật (trước: ~30 phút)", async () => {
+  let t = 0;
+  const slow = (v) => async () => { t += 30 * 1000; return v; };
+  const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; }, stamp: slow({ ...STAMP, state: "writing" }), stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => R_OK });
+  assert.equal(r.ok, false);
+  assert.equal(r.timedOut, true);
+  assert.ok(t <= 20 * 60 * 1000 + 30 * 1000, `đồng hồ ${t / 60000} phút: không quá 20 phút + một lần đọc`);
+  assert.ok(r.waitedMs <= 20 * 60 * 1000 && r.waitedMs > 19 * 60 * 1000);
+  assert.match(r.note, /chờ (19|20) phút vẫn chưa xong$/);
+});
