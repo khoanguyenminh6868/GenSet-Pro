@@ -70,7 +70,8 @@ export async function remoteSource(get, { cacheFile = null, stamp = null } = {})
 // ---------- Lượt bot (cờ BẬT) ----------
 // Nhớ kết quả cổng trong MỘT lượt bot (một tiến trình `config-bot.mjs run` / lệnh; buoc-5-truoc-khi-bat mục 1): `gates` = khoá dữ
 // liệu → Promise kết quả (gói chạy song song cùng dữ liệu dùng chung MỘT lần chờ / tải), `waitedMs` = tổng thời gian đã chờ
-// "writing" của lượt (cả lượt chờ tối đa WAIT_MS, không chờ lại từ đầu cho mỗi gói / cỡ máy).
+// "writing" của lượt (cả lượt chờ tối đa WAIT_MS, không chờ lại từ đầu cho mỗi gói / cỡ máy). Chỉ kết quả DÙNG ĐƯỢC được nhớ hết
+// lượt; kết quả đường cũ chỉ được dùng chung trong lúc đang quyết (A1, soát #1299).
 export const runMemo = () => ({ gates: new Map(), waitedMs: 0 });
 // Khoá dữ liệu: NCC lượt dùng (id + updated_at trên web) + băm mã đọc của checkout. Cùng khoá = cùng dữ liệu đầu vào của bản chuẩn.
 export const gateKeyOf = (stamps, readers) => crypto.createHash("sha256")
@@ -92,14 +93,22 @@ export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 
   try { key = gateKeyOf(await mine(), await io.readers()); } catch (e) { log(`bản chuẩn: không lập được khoá nhớ (${e?.message || e})`); }
   if (key && memo.gates.has(key)) return memo.gates.get(key);
   const p = decide();
-  if (key) memo.gates.set(key, p);
+  if (key) {
+    // A1 (soát #1299): chỉ NHỚ kết quả dùng được. Lúc đang quyết, gói cùng khoá dùng chung Promise này (một lần chờ / tải); quyết
+    // xong mà không dùng được (đọc lỗi thoáng qua, "writing" chưa xong…) thì xoá, gói sau trong lượt quyết lại (ngân sách chờ
+    // `memo.waitedMs` vẫn cộng dồn nên không chờ lại từ đầu).
+    memo.gates.set(key, p);
+    const drop = () => { if (memo.gates.get(key) === p) memo.gates.delete(key); };
+    p.then((r) => { if (!r?.std) drop(); }, drop);
+  }
   return p;
 
   async function decide() {
     let last = null;
     const gio = { ...io, stamp: async () => (last = await io.stamp()), stamps: mine };
-    const left = memo ? Math.max(0, waitMs - memo.waitedMs) : waitMs;
-    const w = await waitGate(gio, { waitMs: left, everyMs, retryMs, timeoutS });
+    const prior = memo ? memo.waitedMs : 0;
+    const left = Math.max(0, waitMs - prior);
+    const w = await waitGate(gio, { waitMs: left, everyMs, retryMs, timeoutS, priorMs: prior, budgetMs: waitMs });
     if (memo) memo.waitedMs += w.waitedMs;
     if (w.gate?.error) log(`bản chuẩn: đọc dấu lỗi: ${w.gate.error}`);
     const old = (why) => ({ std: null, suppliers, note: `Không dùng được bản chuẩn, lượt này chạy đường cũ: ${why}`, gate: w.gate });
