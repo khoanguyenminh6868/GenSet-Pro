@@ -13,7 +13,9 @@
   Phân tích, vẫn tối đa 2 lần / gói / máy (không vòng lặp tốn hạn mức). Web: bản rỗng = trạng thái lỗi, tab Phân tích hiện lý do +
   "Phân tích lại", danh sách nhãn "Lỗi phân tích" + Retry, cột Công Suất "Phân tích lỗi" thay "Chưa rõ".
 - **Kiểm:** bot 178/178, web api + static 218/218, Playwright (Edge) 36/37 lần đầu (ca `requests.spec.mjs:30` mốc 3 giây trượt khi
-  chạy song song, chạy riêng 3/3 qua). CI PR: xem `trang-thai/phan-tich-rong.md`.
+  chạy song song, chạy riêng 3/3 qua). CI PR: bot, web, server qua; bot-ps / bot-ps-win TRƯỢT 1 test mỗi job
+  (`GenBid-Bot.RunLog.Tests.ps1` của #1284: "mỗi lượt con gửi tóm tắt botrun/", "chỉ giữ 30 lượt gần nhất"), y hệt lượt CI của
+  nhánh #1284 trước khi merge → lỗi CÓ SẴN trên main, không do #1286; cần phiên riêng sửa test / `Send-RunLog`.
 - **Nguyên nhân gốc, mức chứng minh:** ĐÃ CHỨNG MINH bằng dữ liệu thật (không chỉ suy từ mã), theo đính chính của
   `goi-IB2600601829-khong-phan-tich.md`: log sandbox `bot-2026-11.log` dòng 563–577 (lượt ai chạy 20:37:12Z → xong 1007 s, "không gửi
   Gợi ý cấu hình tự động (Phân tích không nêu công suất máy phát)", đã gửi analysis + analysisreq 20:54:12Z) và bản ghi web
