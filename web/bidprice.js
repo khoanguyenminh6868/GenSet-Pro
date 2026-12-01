@@ -215,24 +215,8 @@
     }
     return null;
   }
-  // The maker family of a make or model named in a text: a genset maker's alternators and controllers carry its own
-  // brand or one of its group (Stamford / AvK and PowerCommand are Cummins; Perkins, FG Wilson, Olympian and EMCP are
-  // Caterpillar; SDMO and Decision-Maker are Kohler / Rehlko). null when no make is named.
-  const FAMILY = [
-    ["Cummins", /cummins|stamford|\bavk\b|power\s*command|\bDCEC\b|\bCCEC\b|康明斯|斯坦福/i], ["Caterpillar", /caterpillar|\bcat\b|perkins|fg\s*wilson|olympian|\bemcp\b|卡特|珀金斯/i],
-    ["Kohler", /kohler|rehlko|\bsdmo\b|decision[\s-]*maker|^\s*APM\s?\d{3}|^\s*KH\d{4,5}|科勒/i], ["MTU", /\bmtu\b|rolls[\s-]*royce/i], ["Mitsubishi", /mitsubishi|三菱/i],
-    ["Denyo", /denyo/i], ["Doosan", /doosan|斗山/i], ["Volvo Penta", /volvo/i], ["Weichai", /weichai|潍柴/i], ["Yuchai", /yuchai|玉柴/i],
-    ["SDEC", /\bsdec\b|shangchai|上柴/i], ["Leroy-Somer", /leroy[\s-]*somer|\bleroy\b/i], ["Mecc Alte", /mecc[\s-]*alte|meccalte/i],
-    ["Marathon", /marathon/i], ["Engga", /engga/i], ["Nianfeng", /nianfeng|^\s*NFS?\d/i], ["Bobig", /bobig|^\s*BW-?\d/i], ["Jet-Power", /jet[\s-]*power|^\s*JET\d/i],
-    ["Wintpower", /wintpower|^\s*WT\d/i], ["Deep Sea", /deep\s*-?sea|\bDSE\s?\d/i], ["SmartGen", /smart\s*gen|\bHGM\s?\d/i], ["ComAp", /comap|inteli\s?(lite|gen|sys|compact)|\b(AMF|MRS)\s?\d/i],
-    ["DEIF", /\bdeif\b/i], ["Datakom", /datakom|\bDKG/i], ["Woodward", /woodward|easy\s?gen/i], ["Harsen", /harsen/i], ["Mebay", /mebay/i], ["Lixise", /lixise/i], ["Emko", /emko/i],
-  ];
-  const familyOf = (...texts) => {
-    for (const t of texts) { const s = String(t || ""); if (!s.trim()) continue; const f = FAMILY.find(([, re]) => re.test(s)); if (f) return f[0]; }
-    const C = root.GenbidCatalog, s = texts.join(" ");
-    const b = C && [...C.ENGINE_BRANDS, ...C.ALT_BRANDS].find(([re]) => re.test(s));
-    return b ? b[1] : null;
-  };
+  // familyOf (họ hãng của một hãng / model nêu trong chữ) đã chuyển sang suppliers/supplier-family.mjs (Khoa 01/12/2026): trang
+  // web không gọi, và dấu phiên bản bản chuẩn chỉ cần tệp nhỏ đó chứ không cần cả tệp tính giá này.
   function profileOf(text, model = "") {
     const t = String(text || "").normalize("NFC"), C = root.GenbidCatalog, tags = [];
     const named = (list) => (list || []).filter(([re]) => re.test(t)).map(([, n]) => n);
@@ -1018,5 +1002,5 @@
     return { list: list.slice(0, limit), total: list.length, basis: { investor: !!inv, province: prov || "", kva: K, tol: RIVAL_TOL, min: RIVAL_MIN } };
   }
 
-  root.GenbidBidprice = { CALIB, calibLevels, wQuantile, engineWords, engineGroup, groupPrices, costHints, COST_HINTS, monthsIn, readTerms, financeCost, feasibility, rivalsOf, STALE_DAYS, quoteStale, conflict, wonSets, wonEvidence, nbForecast, winCurve, profitTable, compRows, lockStats, provinceOf, invKeyOf, nbBucket, NB_LABELS, quoteCost, quoteLedger, CURRENCIES, supWon, wonTokens, wonSetRow, SYNC_TAG, VN_WORD, vnMadeSet, brandSyncOf, familyOf, kvaOf, kvaRated, powerMatch, unitsOf, placeOf, keyText, capPick, isGensetName, isGensetRow, bidKind, movesOldSet, cfgKva, cfgPower, taxKey, bdPrice, afterDiscount, lotGoods, LINE_OVER, profileOf, goodsGroup, compareCfg, candidates, sampleText, cfgLine, suggest, GROUP, LEVELS, MAX, POWER_TOL, SYNC_POWER_TOL, WIDE_TOL, STANDBY_FACTOR };
+  root.GenbidBidprice = { CALIB, calibLevels, wQuantile, engineWords, engineGroup, groupPrices, costHints, COST_HINTS, monthsIn, readTerms, financeCost, feasibility, rivalsOf, STALE_DAYS, quoteStale, conflict, wonSets, wonEvidence, nbForecast, winCurve, profitTable, compRows, lockStats, provinceOf, invKeyOf, nbBucket, NB_LABELS, quoteCost, quoteLedger, CURRENCIES, supWon, wonTokens, wonSetRow, SYNC_TAG, VN_WORD, vnMadeSet, brandSyncOf, kvaOf, kvaRated, powerMatch, unitsOf, placeOf, keyText, capPick, isGensetName, isGensetRow, bidKind, movesOldSet, cfgKva, cfgPower, taxKey, bdPrice, afterDiscount, lotGoods, LINE_OVER, profileOf, goodsGroup, compareCfg, candidates, sampleText, cfgLine, suggest, GROUP, LEVELS, MAX, POWER_TOL, SYNC_POWER_TOL, WIDE_TOL, STANDBY_FACTOR };
 })(typeof window !== "undefined" ? window : globalThis);
