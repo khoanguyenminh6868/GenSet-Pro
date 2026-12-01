@@ -1,0 +1,6 @@
+- 2026-12-01 (UTC): XONG. PR NHÁP #1303 (https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1303), CI xanh (web, server, suppliers, spec-diff).
+- Đầu nhánh `duong-kinh-hanh-trinh`: f349c65b (merge commit origin/main 6d17a4fa vào 2013305b; không rebase / force-push).
+- Xung đột: 1 chỗ, `web/CLAUDE.md` đoạn "Dung tích ghi nhầm ô": giữ cả hai (bẫy 2 = "đã sửa ở duong-kinh-hanh-trinh", bẫy 3 = "đã tách, tach-khoa-caterpillar"). `web/catalog.js` tự gộp.
+- spec-diff git:origin/main: 65.000 → 65.000, 1.238 bản ghi đổi, chỉ cũ 0, chỉ mới 0, đảo vai 0 → 0 (đúng báo cáo -3).
+- verify 0 lỗi (436); quality --check đạt; node --test suppliers 2.207/2.209 pass (2 skip), 0 fail; spec-norm 207 pass.
+- Chưa đo top 30 (theo brief). Chưa merge. Câu chờ Khoa: không.
