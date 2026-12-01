@@ -593,6 +593,8 @@ function Invoke-Job {
     $j = [IO.File]::ReadAllText($Job, $Utf8) | ConvertFrom-Json
     $script:Lane = $j.lane
     $sigs = @($j.sigs)
+    # Gán ngay: lượt ném lỗi giữa chừng vẫn có danh sách yêu cầu trong tóm tắt (Send-RunLog).
+    $script:RunSigs = $sigs
     $reqs = try { Get-Requests (Get-PendingRetry) } catch { Log "Không đọc được hàng chờ: $($_.Exception.Message)"; [ordered]@{} }
     $mine = [ordered]@{}; foreach ($s in $sigs) { if ($reqs.Contains($s)) { $mine[$s] = $reqs[$s] } }
     $code = 0
@@ -622,7 +624,7 @@ function Invoke-Job {
         }
     }
     if ($mine.Count) { try { Send-Unanswered $mine $reason } catch { Log "Không báo được lỗi về web: $($_.Exception.Message)" } }
-    $script:RunSigs = $sigs; $script:RunReason = [string]$reason
+    $script:RunReason = [string]$reason
     return [int]$code
 }
 
@@ -654,7 +656,9 @@ function Send-RunLog([string]$lane, [string[]]$sigs, [int]$code, [string]$text) 
     $ps = if ($OnLinux) { 'pwsh' } else { 'powershell' }
     $pol = if ($ps -eq 'powershell') { @('-ExecutionPolicy', 'Bypass') } else { @() }
     $poster = if ($script:PostDocs) { $script:PostDocs } else { Join-Path $PSScriptRoot 'Post-GenBidDocs.ps1' } # test: tệp giả
-    $outp = & $ps -NoProfile @pol -File $poster -Dir $dir 2>&1
+    # 2>&1 dưới $ErrorActionPreference = 'Stop' (PowerShell 5.1) biến stderr của tệp gửi thành lỗi dừng và bỏ sót Remove-Item: như Invoke-Node.
+    $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try { $outp = & $ps -NoProfile @pol -File $poster -Dir $dir 2>&1 | ForEach-Object { "$_" } } finally { $ErrorActionPreference = $eap }
     if ($LASTEXITCODE) { Log "Không gửi được tóm tắt lượt lên web: $(($outp | Select-Object -Last 1))" }
     Remove-Item -Recurse -Force $dir -ErrorAction SilentlyContinue
 }

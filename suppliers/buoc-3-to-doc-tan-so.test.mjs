@@ -14,7 +14,7 @@ const vert = (id, notes = []) => C.fromSupplier(cn(id), notes).filter((o) => o.s
 const one = (id, n, over = {}) => { const s = cn(id); return { ...s, specTables: s.specTables.filter((t) => t.n === n).map((t) => ({ ...t, ...over })) }; };
 const has = (id, n, line) => assert.ok(cn(id).specTables.some((t) => t.n === n && [...(t.header || []), ...t.rows].includes(line)), `${id} n${n}: không còn dòng ${line}`);
 
-test("kubota-japan: '| Frequency | Hz | 50 / 60' (ô đơn vị chen giữa) cho tần số của cả 27 bản ghi trừ n125", () => {
+test("kubota-japan: '| Frequency | Hz | 50 / 60' (ô đơn vị chen giữa) cho tần số của cả 27 bản ghi (n125: ngoại lệ Khoa 30/11/2026)", () => {
   has("kubota-japan", 123, "| Frequency | Hz | 60");
   has("kubota-japan", 104, "| Frequency | Hz | 50");
   const r = vert("kubota-japan");
@@ -23,15 +23,23 @@ test("kubota-japan: '| Frequency | Hz | 50 / 60' (ô đơn vị chen giữa) cho
   // ba máy 60 Hz của đo gộp lượt 8 (J313, SQ-1140, SQ-1200)
   assert.equal(by[123], 60); assert.equal(by[126], 60); assert.equal(by[127], 60);
   assert.equal(by[104], 50); assert.equal(by[101], 50);
-  assert.deepEqual(r.filter((o) => !o.freq).map((o) => o.n), [125]);
+  assert.deepEqual(r.filter((o) => !o.freq).map((o) => o.n), []);
 });
 
-test("kubota-japan n125: tên trang '50Hz' mâu thuẫn '| Frequency | Hz | 60' của tờ → để trống, có note", () => {
+test("kubota-japan n125: tên trang '50Hz' mâu thuẫn '| Frequency | Hz | 60' của tờ → luật chung để trống, có note; riêng J324 n125 tin tờ (SHEET_FREQ_TRUST, Khoa 30/11/2026)", () => {
   has("kubota-japan", 125, "| Frequency | Hz | 60");
   assert.match(cn("kubota-japan").specTables.find((t) => t.n === 125).title, /\b50Hz\b/);
+  // Luật chung không đổi: dòng tần số không còn y chữ của danh sách (thêm một dấu cách trong dòng) → để trống + note.
+  const s0 = one("kubota-japan", 125);
+  s0.specTables = s0.specTables.map((t) => ({ ...t, rows: t.rows.map((l) => (l === "| Frequency | Hz | 60" ? "| Frequency |  Hz | 60" : l)) }));
+  const n0 = [], r0 = C.fromSupplier(s0, n0);
+  assert.deepEqual(r0.map((o) => [o.genset, o.freq]), [["J324", null]]);
+  assert.ok(n0.some((x) => /tên trang ghi tần số khác/.test(x.reason)));
+  // Ngoại lệ tường minh: kubota-japan n125 J324 → 60 Hz, note "ngoại lệ tần số theo tờ".
   const notes = [], r = C.fromSupplier(one("kubota-japan", 125), notes);
-  assert.deepEqual(r.map((o) => [o.genset, o.model, o.freq]), [["J324", "V1305", null]]);
-  assert.ok(notes.some((x) => /tên trang ghi tần số khác/.test(x.reason)));
+  assert.deepEqual(r.map((o) => [o.genset, o.model, o.freq]), [["J324", "V1305", 60]]);
+  assert.ok(notes.some((x) => /ngoại lệ tần số theo tờ/.test(x.reason)));
+  assert.ok(!notes.some((x) => /tên trang ghi tần số khác/.test(x.reason)));
 });
 
 test("kubota-japan 12 bảng Z482 / D1005 / V1305: hãng Kubota 'tên trang' (11 bản ghi; n118 J320 trùng khoá Jenbacher); 16 bảng khác giữ như cũ (không hãng)", () => {

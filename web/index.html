@@ -916,6 +916,30 @@ function unwrapAnalysisResult(r) {
   for (let i = 0; i < 3 && isObjAnalysis(r) && !isObjAnalysis(r.keyInfo) && isObjAnalysis(r.result) && Object.keys(r).every((k) => ANALYSIS_WRAP.has(k)); i++) r = r.result;
   return r;
 }
+// An analysis posted with nothing in it (Khoa, 2026-12-01: "Đã phân tích" with 0 items and 0 specs is an error): the same
+// rule as analysisEmpty in bot/genbid-hsmt/sync-pure.js, which since then refuses such a result (change both). Returns the
+// reason, or "" when anything was read. The light copy (_lite) keeps only the power rows of technicalSpecs, so a Chương V
+// only analysis (basis "specs") is never called empty from it.
+const ANA_LISTS = ["technicalSpecs", "contractTerms", "qualificationRequirements", "highlights", "requiredDocuments", "restrictiveClauses", "questionsForClarification"];
+const anaHasText = (v) => typeof v === "string" ? v.trim() !== "" && !/^(null|undefined|n\/a|-+)$/i.test(v.trim())
+  : typeof v === "number" ? Number.isFinite(v)
+  : Array.isArray(v) ? v.some(anaHasText)
+  : isObjAnalysis(v) ? Object.values(v).some(anaHasText) : false;
+// keyInfo's four identity fields are what the agent can copy from the tender's title without reading the files: they are
+// not content on their own (same set as IDENT_KEYS in sync-pure.js).
+const ANA_IDENT_KEYS = new Set(["bidName", "notifyNo", "investor", "procuringEntity"]);
+const ANA_EMPTY = "Bản phân tích rỗng: Agent không ghi thông tin chung, thông số, yêu cầu hay điểm cần chú ý nào.";
+function analysisEmptyWhy(a) {
+  const r = a?.result;
+  // A result that is not an object (null, [], "", 0) is as unusable as the bot's check says (analysisEmpty).
+  if (!isObjAnalysis(r)) return "Kết quả phân tích không hợp lệ: result.json không phải một đối tượng phân tích.";
+  if (a._lite && a.basis === "specs") return "";
+  if (isObjAnalysis(r.keyInfo) && Object.entries(r.keyInfo).some(([k, v]) => !ANA_IDENT_KEYS.has(k) && anaHasText(v))) return "";
+  if ([].concat(r.generatorSets || []).some((g) => isObjAnalysis(g) && ["primeKva", "standbyKva", "primeKw", "standbyKw"].some((k) => Number(g[k]) > 0))) return "";
+  // Highlights the bot adds itself (noise / fuel limits) need figures from the tender, so they are content too.
+  if (ANA_LISTS.some((k) => Array.isArray(r[k]) && r[k].some(anaHasText))) return "";
+  return ANA_EMPTY;
+}
 const unwrapMemo = new WeakMap();
 function analysisOf(key) {
   const a = state.analysis[key];
@@ -937,7 +961,7 @@ const isGenset = (t) => window.GenbidBidprice.isGensetName(t.bidName);
 function analysisState(t) {
   const a = analysisOf(t._key);
   if (analysisReqPending(t._key)) return "requested";
-  if (a?.status === "done") return "done";
+  if (a?.status === "done") return analysisEmptyWhy(a) ? "error" : "done";
   if (a?.status === "running" && Date.now() - new Date(a.startedAt).getTime() < RUN_STALE) return "running";
   if (a?.status === "error") return "error";
   // Nothing is analysed automatically (Khoa, 2026-10-24): analysis starts only from the Phân tích button.
@@ -1434,7 +1458,7 @@ const COLS = [
       <div class="src num">Đăng ${fmtDate(pubOf(t)) || "—"}</div><div class="src num closed-at">Đóng ${fmtDate(t.bidCloseDate) || "—"}</div>${raw(isCancelled(t) ? '<div class="tleft closed-at">Đã hủy TBMT</div>' : stageOf(t) === "dropped" ? "" : tl ? h`<div class="tleft ${tl.urgent ? "urgent" : ""}">${tl.text}</div>` : "")}`; } },
   { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
   { k: "offerer", label: "Chủ Đầu Tư", pick: true, cls: "org", val: (t) => t.investorName || offererOf(t)?.text || "", cell: (t) => { const v = t.investorName || offererOf(t)?.text; return (v ? h`${v}` : '<span class="muted">Chưa có</span>') + mForm(t); } },
-  { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); if (c) return h`<span class="cap">${c.text}</span>`; if (capScan.pending.has(t._key)) return '<span class="muted small">Đang đọc HSMT...</span>'; const ae = analysisReqError(t._key); return ae ? h`<span class="chip warn" title="${ae}">Phân tích lỗi</span>` : '<span class="muted">Chưa rõ</span>'; } },
+  { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); if (c) return h`<span class="cap">${c.text}</span>`; if (capScan.pending.has(t._key)) return '<span class="muted small">Đang đọc HSMT...</span>'; const ae = analysisReqError(t._key) || analysisEmptyWhy(analysisOf(t._key)); return ae ? h`<span class="chip warn" title="${ae}">Phân tích lỗi</span>` : '<span class="muted">Chưa rõ</span>'; } },
   { k: "stage", label: "Trạng thái", pick: true, val: (t) => TABS.find((x) => x.key === tabOf(t))?.label, cell: (t) => { const st = stageOf(t), p = stepPrev(t), n = stepNext(t), drop = movesOf(t).includes("dropped");
     // Only moves that are allowed get a button.
     const btns = (p ? stepBtn(t, p, "prev", `Chuyển về ${stageLabel(p)}`) : "")
@@ -2617,18 +2641,22 @@ async function openBcdgFile(path, name) {
 const actBar = (label, info, btns, id = "", cls = "ok", row = "") => h`<div class="row actbar ${row}"><span class="chip ${cls}">${label}</span><span class="muted small"${raw(id ? ` id="${id}"` : "")}>${info}</span><div class="spacer"></div>${raw(btns)}</div>`;
 function analysisTabHtml(t) {
   const s = analysisState(t), a = analysisOf(t._key);
+  const reqErr0 = s !== "requested" && analysisReqError(t._key);
   const head = s === "done"
     ? h`<div class="row"><span class="chip ok">Đã phân tích</span>${raw(a.basis === "notice" ? '<span class="chip warn">Sơ bộ, từ thông báo mời thầu</span>' : a.basis === "specs" ? '<span class="chip warn">Chỉ thông số kỹ thuật (Chương V)</span>' : "")}<span class="muted small">lúc ${fmtDate(a.analyzedAt)}</span><div class="spacer"></div><button class="btn sm primary" data-act="reanalyze" data-key="${t._key}">Phân tích lại</button></div>`
     : s === "running" ? progress("AI đang đọc hồ sơ và phân tích. Hồ sơ dài có thể mất vài phút.")
     : s === "requested" ? (Date.now() < areqNoteUntil
       ? h`<div class="note row">${raw(progress(""))}<span style="flex:1;min-width:200px">Đã gửi yêu cầu phân tích</span></div>`
       : waitHtml("Đang chờ Agent phân tích...", state.analysisreq[t._key].requestedAt))
-    : s === "error" ? h`<div class="note err row"><span style="flex:1;min-width:200px">Phân tích lần đầu bị lỗi: ${a.error || ""}</span><button class="btn sm primary" data-act="retry" data-key="${t._key}">Retry</button></div>`
+    : s === "error" ? (a?.status === "done"
+      // One line: the last failed request's reason when there is one (it already says why the new result was refused), else why the saved one is empty.
+      ? h`<div class="note err row"><span style="flex:1;min-width:200px">${reqErr0 ? `Agent chưa phân tích được: ${reqErr0}` : `${analysisEmptyWhy(a)} (lúc ${fmtDate(a.analyzedAt)})`}. Bấm Phân tích lại để Agent đọc lại hồ sơ.</span><button class="btn sm primary" data-act="reanalyze" data-key="${t._key}">Phân tích lại</button></div>`
+      : h`<div class="note err row"><span style="flex:1;min-width:200px">Phân tích lần đầu bị lỗi: ${a.error || ""}</span><button class="btn sm primary" data-act="retry" data-key="${t._key}">Retry</button></div>`)
     : s === "nodocs" ? h`<div class="row"><span class="muted small">Gói này chưa có hồ sơ mời thầu.</span><div class="spacer"></div><button class="btn primary" data-act="reanalyze" data-key="${t._key}">Phân tích ngay</button></div>`
     : s === "skip" ? h`<div class="row"><div class="spacer"></div><button class="btn primary" data-act="reanalyze" data-key="${t._key}">Phân tích ngay</button></div>`
     : h`<div class="note">${a?.basis === "notice" ? "Đã có tệp HSMT. Gói này đang chờ đến lượt phân tích lại đầy đủ; bên dưới là bản sơ bộ từ thông báo mời thầu." : "Gói này chưa được phân tích."}</div>`;
-  const reqErr = s !== "requested" && analysisReqError(t._key);
-  const errNote = reqErr ? h`<div class="note warn">Agent chưa phân tích được: ${reqErr}</div>` : "";
+  const reqErr = reqErr0 && !(s === "error" && a?.status === "done") ? reqErr0 : "";
+  const errNote = reqErr ?h`<div class="note warn">Agent chưa phân tích được: ${reqErr}</div>` : "";
   // What the analysis could not read (scanned pages left out, missing chapters) and what the worker's check of the
   // quotes found: shown, so a partial analysis does not look complete (Khoa, 2026-10-27).
   const notes = [].concat(a?.notes || []).filter(Boolean);

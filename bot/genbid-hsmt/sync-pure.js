@@ -1145,8 +1145,34 @@ function unwrapAnalysis(raw) {
   }
   const error = !isPlainObj(result) ? "result.json không phải một đối tượng phân tích"
     : !ANALYSIS_FIELDS.some((k) => k !== "generatorSets" && k !== "highlights" && result[k] != null) ? "result.json không có trường nào của bản phân tích (keyInfo, summary, technicalSpecs...)"
-    : "";
+    : analysisEmpty(result);
   return { result, notes, wrapped, error };
+}
+
+// ---------- Bản phân tích RỖNG (Khoa 01/12/2026: "Đã phân tích" mà 0 mục, 0 thông số thì là lỗi) ----------
+// Rỗng = đúng dạng ANALYSIS_SHAPE nhưng không có gì đọc từ hồ sơ: keyInfo không có giá trị nào (ngoài bidName, notifyNo,
+// investor, procuringEntity chép từ đề bài), generatorSets không có số
+// công suất nào, và mọi danh sách (technicalSpecs, contractTerms, qualificationRequirements, highlights, requiredDocuments,
+// restrictiveClauses, questionsForClarification) không có mục nào có chữ. Một mình summary KHÔNG đủ (agent hay viết
+// "không đọc được tệp..." vào đó). Kiểm TRƯỚC khi bot tự thêm highlights (withNormHighlights).
+// -> "" (có nội dung) hoặc lý do lỗi (ghi lên analysisreq.error, web hiện lỗi + nút thử lại).
+// web/index.html analysisEmptyWhy là bản sao của luật này: sửa cả hai.
+const ANALYSIS_LISTS = ["technicalSpecs", "contractTerms", "qualificationRequirements", "highlights", "requiredDocuments", "restrictiveClauses", "questionsForClarification"];
+const hasText = (v) => typeof v === "string" ? v.trim() !== "" && !/^(null|undefined|n\/a|-+)$/i.test(v.trim())
+  : typeof v === "number" ? Number.isFinite(v)
+  : Array.isArray(v) ? v.some(hasText)
+  : isPlainObj(v) ? Object.values(v).some(hasText) : false;
+const POWER_KEYS = ["primeKva", "standbyKva", "primeKw", "standbyKw"];
+// Bốn trường định danh của keyInfo là thứ agent chép được từ đề bài mà không đọc hồ sơ: một mình chúng không tính là nội dung
+// (đo 01/12/2026 trên 1.300 bản done của doc-cache: 0 bản đổi từ có nội dung sang rỗng). web/index.html ANA_IDENT_KEYS: sửa cả hai.
+const IDENT_KEYS = new Set(["bidName", "notifyNo", "investor", "procuringEntity"]);
+function analysisEmpty(r) {
+  if (!isPlainObj(r)) return "result.json không phải một đối tượng phân tích";
+  if (isPlainObj(r.keyInfo) && Object.entries(r.keyInfo).some(([k, v]) => !IDENT_KEYS.has(k) && hasText(v))) return "";
+  if ([].concat(r.generatorSets || []).some((g) => isPlainObj(g) && POWER_KEYS.some((k) => Number(g[k]) > 0))) return "";
+  if (ANALYSIS_LISTS.some((k) => Array.isArray(r[k]) && r[k].some(hasText))) return "";
+  const s = typeof r.summary === "string" ? r.summary.trim().replace(/\s+/g, " ") : "";
+  return `bản phân tích rỗng: agent không ghi thông tin chung, thông số, yêu cầu hay điểm cần chú ý nào${s ? ` (tóm tắt của agent: "${s.slice(0, 160)}")` : ""}`;
 }
 
 // ---------- Lưới an toàn của chuỗi tự động sau Sync (Khoa 01/12/2026, IB2600601829) ----------
@@ -1179,6 +1205,12 @@ function missedAuto(tenders, docs, { nowMs, isAuto, skip = new Set(), tries = {}
       continue;
     }
     const u = unwrapAnalysis(a.result);
+    // Bản đã đăng mà rỗng (trước 01/12/2026 bot đăng cả bản rỗng): như Phân tích lỗi, gửi lại sau errorWaitMs.
+    if (u.error) {
+      const since = Math.max(at(a.analyzedAt) || 0, at(req?.doneAt) || 0);
+      if (since && nowMs - since >= errorWaitMs) out.push({ key, tender: t, action: "analysis", why: `bản phân tích đã đăng không dùng được: ${u.error.slice(0, 120)}` });
+      continue;
+    }
     if (u.wrapped && !u.error && !docs.configreq?.[key] && autoConfigSkip(t.bidName, u.result) === "")
       out.push({ key, tender: t, action: "config", why: "bản phân tích bọc lớp nên Gợi ý cấu hình tự động bị bỏ" });
   }
@@ -1186,7 +1218,7 @@ function missedAuto(tenders, docs, { nowMs, isAuto, skip = new Set(), tries = {}
 }
 
 module.exports = {
-  ANALYSIS_FIELDS, unwrapAnalysis, missedAuto,
+  ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
   NORM_BANDS, normPower, noiseLimits, fuelLimits, normHighlights, withNormHighlights,
   feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, FIELDS, FIELD_DEFAULT, fieldsOf, searchTermsOf, mergeFound, API_PRICE, usageUsd, spendMeter,
