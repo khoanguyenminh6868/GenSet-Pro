@@ -572,6 +572,32 @@ test("bản đọc từng NCC: mã đổi (deploy) thì không bản đọc cũ 
   expect(await catAt(page, 0), "dựng lại bằng mã mới (chỉ khác một dòng chú thích): y như trước").toBe(kept);
 });
 
+test("ghi bản đọc từng NCC lỗi (hết hạn mức): danh mục vẫn được lưu, F5 đọc bản lưu không dựng lại", async ({ page, context }) => {
+  test.setTimeout(180000);
+  // Giả hết hạn mức: mọi put "r:<id>" làm huỷ giao dịch của nó (như QuotaExceededError). Giao dịch danh mục là giao dịch khác.
+  const patch = `const __put = IDBObjectStore.prototype.put;
+IDBObjectStore.prototype.put = function (v, k) { if (typeof k === "string" && k.startsWith("r:")) { this.transaction.abort(); return; } return __put.call(this, v, k); };
+`;
+  let served = 0;
+  await context.route("**/catalog-worker.js", async (r) => {
+    served++;
+    const res = await r.fetch();
+    await r.fulfill({ response: res, body: patch + (await res.text()) });
+  });
+  await countBuilds(page);
+  await page.goto("/#dong-co");
+  await ready(page);
+  await expect.poll(() => savedKey(page), { timeout: 90000 }).not.toBeNull();
+  expect(served, "worker đã vá").toBeGreaterThan(0);
+  await page.waitForTimeout(2000);
+  expect(Object.keys(await reads(page)), "không bản đọc nào ghi được").toEqual([]);
+  const first = await rows(page);
+  await page.reload();
+  await ready(page);
+  expect(await builds(page), "lần mở sau đọc bản lưu, không dựng").toEqual({ worker: 0, page: 0 });
+  expect(await rows(page)).toEqual(first);
+});
+
 test("trang cũ (chỉ gửi suppliers): worker không đọc, không ghi bản đọc từng NCC", async ({ page }) => {
   test.setTimeout(120000);
   await page.goto("/#dong-co");

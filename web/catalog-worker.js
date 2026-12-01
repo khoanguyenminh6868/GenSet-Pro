@@ -18,7 +18,8 @@ const sha = (url) => fetch(url, { cache: "force-cache" })
 const code = Promise.all([sha("/catalog.js"), sha(self.location.href)]).then((h) => h.join(" "), () => null);
 // The hash before a build starts (to read the kept readings): not waited for longer than this.
 const CODE_WAIT = 5000;
-const READS = IDBKeyRange.bound("r:", "r:\uffff");
+// Built where used (inside the try of its caller): a worker without IDBKeyRange still builds, as before.
+const reads = () => IDBKeyRange.bound("r:", "r:\uffff");
 
 // The database as catStore made it, never created here (gone = wiped: see save). null when it cannot be opened.
 const open = () => new Promise((done) => {
@@ -35,7 +36,7 @@ const kept = () => open().then((db) => new Promise((done) => {
   const out = new Map();
   if (!db) return done(out);
   try {
-    const t = db.transaction("built", "readonly"), s = t.objectStore("built"), ks = s.getAllKeys(READS), vs = s.getAll(READS);
+    const t = db.transaction("built", "readonly"), s = t.objectStore("built"), ks = s.getAllKeys(reads()), vs = s.getAll(reads());
     t.oncomplete = () => {
       db.close();
       ks.result.forEach((key, i) => { const v = vs.result[i]; if (v && typeof v.k === "string") out.set(key.slice(2), v); });
@@ -45,27 +46,36 @@ const kept = () => open().then((db) => new Promise((done) => {
   } catch { db.close(); done(out); }
 }));
 
-const save = ({ key, born }, cat, reads, ids) => open().then((db) => new Promise((done) => {
-  if (!db) return done();
+// Two transactions, the catalog first: the readings are far larger, so a quota that runs out on them must not take the
+// catalog with it. A readings transaction that fails leaves the saved catalog as it is; the next build then finds the
+// readings missing (or the old ones, whose k differs) and reads those suppliers again.
+const saveStep = (db, born, work) => new Promise((done) => {
   try {
     const t = db.transaction("built", "readwrite"), s = t.objectStore("built"), g = s.get("born");
+    let ok = false;
     // The page creates the database before a build starts (catStore). Gone now = wiped meanwhile (shim.js, sign-in
     // failed): it is not made again (open). Made again by another page since: its `born` differs. Either way nothing is saved.
-    g.onsuccess = () => {
-      if (g.result !== born) return;
-      s.put(cat, "cat");
-      s.put(key, "key");
-      // A build without keys (an older page) leaves the kept readings as they are.
-      if (!ids) return;
-      for (const [id, v] of reads) s.put(v, "r:" + id);
+    g.onsuccess = () => { if (g.result === born) { work(s); ok = true; } };
+    t.oncomplete = () => done(ok);
+    t.onerror = t.onabort = () => done(false);
+  } catch { done(false); }
+});
+
+const save = ({ key, born }, cat, fresh, ids) => open().then(async (db) => {
+  if (!db) return;
+  try {
+    const stored = await saveStep(db, born, (s) => { s.put(cat, "cat"); s.put(key, "key"); });
+    // A build without keys (an older page) leaves the kept readings as they are.
+    if (!stored || !ids) return;
+    await saveStep(db, born, (s) => {
+      for (const [id, v] of fresh) s.put(v, "r:" + id);
       // Every other kept reading is dropped: of a supplier no longer loaded (deleted, incomplete), with no tables now, or
       // of older code / versions.
-      const all = s.getAllKeys(READS);
+      const all = s.getAllKeys(reads());
       all.onsuccess = () => { for (const k of all.result) if (!ids.has(k.slice(2))) s.delete(k); };
-    };
-    t.oncomplete = t.onerror = t.onabort = () => { db.close(); done(); };
-  } catch { db.close(); done(); }
-}));
+    });
+  } finally { db.close(); }
+});
 
 // The readings to save: suppliers read anew by this build, with their k; `ids`: the suppliers whose kept reading stands
 // after the save (taken from it, or in `fresh`), null for a build without keys.
