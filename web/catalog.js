@@ -3429,6 +3429,31 @@
       [115, "QTA10V-EG1490C", "| QTA10V-EG1490C | 1490 | 1345 | 1320/1650 | 1200/1500 | V10 | 53.8 | 4732 | 302", "4732"],
       [115, "QTA10V-EG1670C", "| QTA10V-EG1670C | 1670 | 1520 | 1500/1875 | 1350/1688 | V10 | 53.8 | 4732 | 344", "4732"]].map(([n, genset, line, from]) => (
       { supplierId: "googol", n, genset, line, act: "dropspec", keys: ["weight"], from, khoa: "Khoa chốt 30/11/2026", why: `[googol n${n}] cột "Weight (kg)" là khối lượng ĐỘNG CƠ (Khoa chốt 30/11/2026, K4), không phải tổ máy; bộ trường chưa có khối lượng động cơ nên bỏ khỏi khối lượng tổ máy` })),
+    // dropspec-cyl (lượt riêng sau #1293, chủ dự án duyệt 01/12/2026): DÒNG NGUỒN ghi SAI số xi lanh. Chỉ bỏ ô xi lanh của đúng dòng, giữ mọi số khác.
+    // Luật căn cứ: bỏ khi (A) NCC khác ghi số khác cho ĐÚNG mã model (không gộp mã gần giống) hoặc (B) dòng tự mâu thuẫn mà số đúng làm khớp.
+    // Khớp theo dòng nguồn nguyên văn (nguồn đổi chữ thì hết hiệu lực). Báo cáo: dieu-phoi nghiem-thu/dropspec-cyl.md.
+    ...[["A", "depco-power", 2358, "g:DPK-DDE-510", "| Cylinder | 6 | Cooling system | Water-cooling",
+        "dòng ghi 6 xi lanh nhưng cùng bảng ghi Arrangement V8 và 132 × 145 × 8 = 15.87 L = dung tích ghi; BF8M1015CP-LA G1A ở huatai n104, liangzi n113, world-power n103 ghi 8"],
+      ["A", "depco-power", 2302, "g:DPK-DFAW-130", "| Cylinder | 4 | Cooling system | Water-cooling",
+        "dòng ghi 4 xi lanh nhưng cùng bảng ghi Arrangement 6L; CA6DF2D-16D ở waeta-fujian n112 ghi 6 xi lanh / 6.55 L (110 × 115 × 6)"],
+      ["A", "yunding-jiangsu", 2008, "g:YDW-132GF", "| YDW-132GF | 132 | 165 | 237.6 | WP6D152E310 | 9 | 105*130 | 6.75 | 16 | 195 | 2420*930*1550 | 1500",
+        "dòng ghi 9 xi lanh; 105 × 130 × 6 = 6.75 L = dung tích ghi; WP6D152E310 ở hanyang-weifang n113 và fukangsi-yangzhou n2004 ghi 6"],
+      ["A", "victory-generator", 114, "g:V64F", "| V64F | 50 | 58 | 73 | 64 | 80 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1200",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác (web/catalog.js DISP_285_TABLES victory); WP4D100E200 ở 14 NCC khác (huipu, jianghao, yunding, kangwo, ...) ghi 4"],
+      ["A", "victory-generator", 114, "g:V75F", "| V75F | 50 | 68 | 85 | 75 | 93 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1200",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 14 NCC khác ghi 4"],
+      ["A", "victory-generator", 114, "g:V88F", "| V88F | 50 | 80 | 100 | 88 | 110 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1200",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E200 ở 14 NCC khác ghi 4"],
+      ["A", "victory-generator", 114, "g:V88F", "| V88F | 60 | 80 | 100 | 88 | 110 | WP4D100E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D100E201 ở jianghao-genset n109 ghi 4"],
+      ["A", "victory-generator", 114, "g:V100F", "| V100F | 50 | 90 | 113 | 100 | 125 | WP4D118E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D118E200 ở haifeng-taizhou n2010 ghi 4"],
+      ["A", "victory-generator", 114, "g:V110F", "| V110F | 60 | 100 | 125 | 110 | 138 | WP4D118E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450",
+        "khối ô \"6 | 105 | 120\" chép từ dòng khác; WP4D118E201 ở jianghao-genset n109 ghi 4"],
+      ["B", "genlitec", 145, "m:V1505-E2BG-CHN", "| Cylinder Number | 3",
+        "dòng tự mâu thuẫn: 78 × 78.4 × 3 = 1.12 L nhưng ghi 1.498 L = 78 × 78.4 × 4 (khớp đến chữ số thứ 4), không dòng nào khác của dòng nói 3 xi lanh; cùng bảng ghi \"Rated Power 11.1KW\" và dung tích 1.498 L; chủ dự án quyết GIỮ mục này 01/12/2026"]
+    ].map(([group, supplierId, n, who, line, why]) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"],
+      khoa: "chủ dự án duyệt 01/12/2026 (dropspec-cyl)", group, why: `[${group}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
   // dong-nghi-sai (chủ dự án quyết 01/12/2026, báo cáo `dieu-phoi\nghiem-thu\dong-nghi-sai.md` + `.tsv`, Q2 / Q4 / Q6 / Q7 / Q8;
   // test `suppliers/dong-nghi-sai.test.mjs`, báo cáo `sua-dong-nghi-sai.md`): block of its own, applied after ROW_EXCEPTIONS and
@@ -3437,7 +3462,7 @@
   // n2166 4D35ZD (Q1), depco n2595 S8000AM1.S550 (Q3), huipu n101 HP425D / HP441D (Q5).
   const DONG_NGHI_SAI = (() => {
     const K = "chủ dự án 01/12/2026";
-    const dep = (n, genset, model, bore, stroke, keys, why) => ({ supplierId: "depco-power", n, genset, line: `| Cylider arrangemant | IN-LINE | Bore and Stroke(mm) | ${bore} X ${stroke}`, act: "dropspec", keys, khoa: K, why: `[depco-power n${n} ${model}] ${why}: bỏ riêng ${keys.includes("cyl") ? "số xi lanh và " : ""}đường kính × hành trình, giữ dòng` });
+    const dep = (n, genset, model, bore, stroke, keys, why) => ({ supplierId: "depco-power", n, genset, line: `| Cylider arrangemant | IN-LINE | Bore and Stroke(mm) | ${bore} X ${stroke}`, act: "dropspec", keys, khoa: K, why: `[depco-power n${n} ${model}] ${why}: bỏ riêng ${[keys.includes("cyl") && "số xi lanh", keys.includes("bore") && "đường kính × hành trình"].filter(Boolean).join(" và ")}, giữ dòng` });
     const drop = (supplierId, n, who, line, keys, why) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys, khoa: K, why: `[${supplierId} n${n}] ${why}` });
     const mb = (line, keys, why) => ({ supplierId: "mingbang-mbkl", n: 125, genset: line.split("|")[2].trim(), line, act: "dropspec", keys, khoa: `${K} (Q4)`, why: `[mingbang-mbkl n125] ${why}` });
     const mbBore = "nguồn ghi 105*127 / 100*127 (4 xi lanh, 3,3–6,0 L) cho Volvo Penta 6 xi lanh 12,8–16,1 L; cyl và disp của dòng đã bỏ (quyết định 20/11/2026), đường kính × hành trình cùng khối số sai: bỏ riêng đường kính × hành trình";
@@ -3460,11 +3485,12 @@
       dep(2300, "DPK-DFAW-180", "CA6DF2-21D", "110", "115", ["bore"], dn),
       dep(2303, "DPK-DFAW-120", "CA4DF2-14D", "110", "115", ["bore"], "nguồn ghi 110 X 115 × 4 = 4,38 L nhưng dung tích 4,75 L (uleengen n135 / n138 ghi 110*125, 4 xi lanh, 4.75 L cho CA4DF2-14D): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303"),
       dep(2301, "DPK-DFAW-150", "CA6DF2-18D", "110", "115", ["cyl", "bore"], `${dn}; ô Cylinder ghi 4 cho động cơ 6 xi lanh (dung tích 7,13 L)`),
-      dep(2302, "DPK-DFAW-130", "CA6DF2D-16D", "110", "115", ["cyl", "bore"], `${dn}; ô Cylinder ghi 4 cho CA6DF2D-16D (6 xi lanh: mecca-power ghi 6,560 L)`),
+      // n2302 giữ bore: 110 × 115 × 6 = 6,557 L khớp hai NCC khác cho đúng mã, chỉ uleengen ghi 110*125 / 7.13 → không biết ô nào sai.
+      dep(2302, "DPK-DFAW-130", "CA6DF2D-16D", "110", "115", ["cyl"], "ô Cylinder ghi 4 cho CA6DF2D-16D (6 xi lanh: waeta-fujian n112 ghi 6 L, 6.55; uleengen n135 / n138 ghi 6). Đường kính × hành trình 110 X 115 để lại: × 6 = 6,56 L khớp waeta-fujian 6.55 và mecca-power n112 6.560, chỉ uleengen ghi 110*125 / 7.13 L cho đúng mã nên không biết ô nào sai"),
       dep(2299, "DPK-DFAW-227", "CA6DL1-27D", "110", "115", ["bore"], "nguồn ghi 110 X 115 × 6 = 6,56 L nhưng dung tích 7,13 L (uleengen n135 / n138 ghi 110*135, 6 xi lanh, 7.7 L cho đúng mã): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303"),
       dep(2312, "DPK-DFAW-44", "4DW92-45D-HMS20W", "102", "118", ["bore"], "nguồn ghi 102 X 118 × 4 = 3,86 L nhưng dung tích 2,54 L (đường kính × hành trình chép từ nhóm 4DX2x)"),
       dep(2383, "DPK-DB-1000", "8M33G800/6", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (weichai-power n132 / weichai-heavy-machinery n118 ghi 150×185, 8 xi lanh)"),
-      dep(2407, "DPK-DB-1000", "8M33G1000/5", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (cùng bảng với n2383)"),
+      dep(2407, "DPK-DB-1000", "8M33G1000/5", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (weichai-power n132 / weichai-heavy-machinery n118 ghi 150×185, 8 xi lanh cho đúng mã)"),
       drop("haifeng-taizhou", 2010, "g:HF-30GF", "| HF-30GF | 37.5 | 30 | WP2.3D36E200 | 4L | 102/118 | 2.3 | 235 | 1600*650*1180 | 800", ["bore"], "nguồn ghi 102/118 × 4 = 3,86 L nhưng dung tích 2,3 L: bỏ riêng đường kính × hành trình"),
       drop("haifeng-taizhou", 2010, "g:HF-50GF", "| HF-50GF | 62.5 | 50 | WP2.3D58E200 | 4L | 105/118 | 2.3 | 210 | 2000*800*1600 | 1050", ["bore"], "nguồn ghi 105/118 × 4 = 4,09 L nhưng dung tích 2,3 L: bỏ riêng đường kính × hành trình"),
       // Q6: 4L, 105/130 = 4,50 L, dung tích ghi 6,75 L (số của hàng HF-125GF 6L kề trên); không bỏ xi lanh.

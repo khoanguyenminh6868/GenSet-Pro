@@ -13,7 +13,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { waitGate, readersOf, noteOf, gateOf, WAIT_MS } from "./stamp-gate.mjs";
+import crypto from "node:crypto";
+import { waitGate, readersOf, noteOf, gateOf, isTimeout, WHY_VI, WAIT_MS, RETRY_MS } from "./stamp-gate.mjs";
 
 const REPO = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 await import(pathToFileURL(path.join(REPO, "web", "spec-std.js")).href);
@@ -67,29 +68,54 @@ export async function remoteSource(get, { cacheFile = null, stamp = null } = {})
 }
 
 // ---------- Lượt bot (cờ BẬT) ----------
+// Nhớ kết quả cổng trong MỘT lượt bot (một tiến trình `config-bot.mjs run` / lệnh; buoc-5-truoc-khi-bat mục 1): `gates` = khoá dữ
+// liệu → Promise kết quả (gói chạy song song cùng dữ liệu dùng chung MỘT lần chờ / tải), `waitedMs` = tổng thời gian đã chờ
+// "writing" của lượt (cả lượt chờ tối đa WAIT_MS, không chờ lại từ đầu cho mỗi gói / cỡ máy).
+export const runMemo = () => ({ gates: new Map(), waitedMs: 0 });
+// Khoá dữ liệu: NCC lượt dùng (id + updated_at trên web) + băm mã đọc của checkout. Cùng khoá = cùng dữ liệu đầu vào của bản chuẩn.
+export const gateKeyOf = (stamps, readers) => crypto.createHash("sha256")
+  .update(JSON.stringify([stamps.map((s) => `${s.id}|${s.updated_at}`).sort(), Object.entries(readers || {}).sort()])).digest("hex");
+
 // Quyết lượt có dùng bản chuẩn không. io: { stamp(), head(), stamps() → [{ id, updated_at }], readers(), load(stamp) → Map,
-// now(), sleep(ms) }. suppliers = bản ghi NCC lượt đang dùng (đã bỏ incomplete / loại trừ).
+// now(), sleep(ms), log?(chữ kỹ thuật) }. suppliers = bản ghi NCC lượt đang dùng (đã bỏ incomplete / loại trừ).
 // → { std: Map | null, suppliers (luôn đủ, không bỏ NCC nào), note: "" | câu ghi vào kết quả lượt, gate }.
-// KHÔNG BAO GIỜ dừng lượt (Khoa 30/11): mọi lỗi → đường cũ + câu ghi rõ. Hết 20 phút mà dấu vẫn lệch, KỂ CẢ ca chỉ lệch vài
-// NCC → cả lượt đường cũ, không bỏ NCC, không trộn (K4, Khoa 01/12/2026; lựa chọn "drop" / GENBID_STD_STALE đã bỏ hẳn).
-export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 * 1000 } = {}) {
+// KHÔNG BAO GIỜ dừng lượt (Khoa 30/11): mọi lỗi → đường cũ + câu ghi rõ bằng tiếng Việt (chữ kỹ thuật chỉ vào `log`). Dấu lệch,
+// KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn (K4, Khoa 01/12/2026). Chỉ chờ khi lý do tự hết
+// (stamp-gate.mjs waitGate). `memo` (runMemo) = nhớ trong lượt; null = không nhớ (test).
+export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 * 1000, retryMs = RETRY_MS, timeoutS = 30, memo = null } = {}) {
   const ids = new Set(suppliers.map((s) => s.id));
+  const log = io.log || (() => {});
   // Chỉ NCC lượt dùng: bản ghi "incomplete" / loại trừ trên web không vào bản chuẩn, cũng không vào lượt.
-  let last = null;
-  const gio = { ...io, stamp: async () => (last = await io.stamp()), stamps: async () => (await io.stamps()).filter((s) => s && ids.has(s.id)) };
-  const w = await waitGate(gio, { waitMs, everyMs });
-  const old = (why) => ({ std: null, suppliers, note: `Không dùng được bản chuẩn, lượt này chạy đường cũ: ${why}`, gate: w.gate });
-  if (!w.ok) {
-    if (w.gate?.reason !== "suppliers" || !w.gate.drop?.length) return { std: null, suppliers, note: w.note || noteOf(w.gate), gate: w.gate };
-    return old(`${w.gate.drop.length} nhà cung cấp chưa vào bản chuẩn (${w.gate.stale.map((s) => s.id).join(", ")}); chờ ${Math.round(waitMs / 60000)} phút vẫn lệch`);
+  const mine = async () => (await io.stamps()).filter((s) => s && ids.has(s.id));
+  if (!memo) return decide();
+  let key = null;
+  try { key = gateKeyOf(await mine(), await io.readers()); } catch (e) { log(`bản chuẩn: không lập được khoá nhớ (${e?.message || e})`); }
+  if (key && memo.gates.has(key)) return memo.gates.get(key);
+  const p = decide();
+  if (key) memo.gates.set(key, p);
+  return p;
+
+  async function decide() {
+    let last = null;
+    const gio = { ...io, stamp: async () => (last = await io.stamp()), stamps: mine };
+    const left = memo ? Math.max(0, waitMs - memo.waitedMs) : waitMs;
+    const w = await waitGate(gio, { waitMs: left, everyMs, retryMs, timeoutS });
+    if (memo) memo.waitedMs += w.waitedMs;
+    if (w.gate?.error) log(`bản chuẩn: đọc dấu lỗi: ${w.gate.error}`);
+    const old = (why) => ({ std: null, suppliers, note: `Không dùng được bản chuẩn, lượt này chạy đường cũ: ${why}`, gate: w.gate });
+    if (!w.ok) {
+      if (w.gate?.reason !== "suppliers" || !w.gate.drop?.length) return { std: null, suppliers, note: w.note || noteOf(w.gate), gate: w.gate };
+      return old(`${w.gate.drop.length} nhà cung cấp chưa vào bản chuẩn (${w.gate.stale.map((s) => `${s.id}: ${WHY_VI[s.why] || s.why}`).join("; ")}); không có lượt đăng bản chuẩn nào đang chạy, kiểm lại sau ${Math.round(retryMs / 60000)} phút vẫn lệch`);
+    }
+    const late = (e) => (isTimeout(e) ? ` (quá ${timeoutS} giây không trả lời)` : "");
+    let std;
+    try { std = await io.load(last); } catch (e) { log(`bản chuẩn: tải lỗi: ${e?.message || e}`); return old(`không tải được bản chuẩn từ web${late(e)}`); }
+    // Bản chuẩn có thể được đăng lại trong lúc tải: đọc lại đầu dấu, khác thì không trộn.
+    try {
+      const h = await io.head();
+      if (!h || h.state !== "done" || h.at !== last?.at) return old("bản chuẩn được đăng lại trong lúc máy bot đang tải");
+    } catch (e) { log(`bản chuẩn: đọc lại dấu lỗi: ${e?.message || e}`); return old(`không đọc lại được dấu phiên bản sau khi tải bản chuẩn${late(e)}`); }
+    return { std, suppliers, note: "", gate: w.gate };
   }
-  let std;
-  try { std = await io.load(last); } catch (e) { return old(`không đọc được bản chuẩn (${e?.message || e})`); }
-  // Bản chuẩn có thể được đăng lại trong lúc tải: đọc lại đầu dấu, khác thì không trộn.
-  try {
-    const h = await io.head();
-    if (!h || h.state !== "done" || h.at !== last?.at) return old("bản chuẩn đổi trong lúc tải");
-  } catch (e) { return old(`không đọc lại được dấu phiên bản (${e?.message || e})`); }
-  return { std, suppliers, note: "", gate: w.gate };
 }
 export { gateOf, readersOf };

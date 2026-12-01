@@ -237,6 +237,72 @@ test("prep cờ BẬT: dấu khớp → meta.std; bản chuẩn đang ghi dở q
     assert.ok(fs.existsSync(path.join(old, "catalog.md")), "lượt vẫn chạy (đường cũ)");
   } finally { delete process.env.GENBID_STD_ENGINE; }
 });
+
+// ---------- Một gói, MỘT quyết định bản chuẩn (buoc-5-truoc-khi-bat mục 2) ----------
+const BOOM_STD = (() => { const boom = async () => { throw new Error("prep không được tự quyết khi gói đã quyết"); }; return { stamp: boom, head: boom, stamps: boom, readers: boom, load: boom }; })();
+test("prep cờ BẬT nhận quyết định của gói (io.stdRun): mọi cỡ máy cùng quyết định, prep không tự đọc dấu / bản chuẩn", async () => {
+  process.env.GENBID_STD_ENGINE = "1";
+  try {
+    const sizes = C.sizesOf([TWO, ""], "");
+    for (const stdRun of [{ std: new Map(), suppliers: [BAND, SMALL], note: "" }, { std: null, suppliers: [BAND, SMALL], note: "Không dùng được bản chuẩn, lượt này chạy đường cũ: chưa có bản chuẩn" }]) {
+      const metas = [];
+      for (const size of sizes) {
+        const dir = tmpDir("pkg");
+        await C.prep("IB0000000019", dir, { origin: "cn" }, [BAND, SMALL], { size, sizes }, io0({ capText: TWO, io: { std: BOOM_STD, stdRun } }));
+        const m = readJ(dir, "meta.json");
+        metas.push([m.std ?? null, m.stdNote ?? null]);
+      }
+      assert.equal(metas.length, 2);
+      assert.deepEqual(metas[0], metas[1], "hai cỡ máy của một gói cùng một quyết định");
+      assert.deepEqual(metas[0], stdRun.std ? [true, null] : [null, stdRun.note]);
+    }
+  } finally { delete process.env.GENBID_STD_ENGINE; }
+});
+test("prep cờ TẮT bỏ qua io.stdRun (y main): meta.json không có std / stdNote", async () => {
+  delete process.env.GENBID_STD_ENGINE;
+  const dir = tmpDir("pkg-off");
+  await C.prep("IB0000000020", dir, { origin: "cn" }, [BAND], null, io0({ io: { std: BOOM_STD, stdRun: { std: new Map(), note: "x" } } }));
+  assert.deepEqual(readJ(dir, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" } });
+});
+test("stdRunOf: cờ tắt → null, không gọi mạng (y main)", async () => {
+  delete process.env.GENBID_STD_ENGINE;
+  assert.equal(await C.stdRunOf([BAND]), null);
+});
+
+test("checkNewConfigs (Tìm NCC → đối chiếu cấu hình mới) dùng CÙNG quyết định bản chuẩn của lượt; cờ tắt / đường cũ không truyền std", async () => {
+  const result = { requirements: [{ item: "Công suất", requirement: "400 kVA" }], configs: [{ rank: 1, engine: { model: "NTA855-G4" } }] };
+  const STD = new Map([["x", { cyl: null, compr: null, disp: null }]]);
+  const seen = [];
+  const io = (stdRun) => ({ stdRun, hsmtTextOf: async () => ({ text: HSMT }), catalogMd: (cat, cap, hints, opts) => { seen.push(opts.std ?? null); throw new Error("dừng sau catalogMd"); } });
+  process.env.GENBID_STD_ENGINE = "1";
+  try {
+    await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io({ std: STD, note: "" })), /dừng sau catalogMd/);
+    await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io({ std: null, note: "Không dùng được…" })), /dừng/);
+    await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io(null)), /dừng/);
+  } finally { delete process.env.GENBID_STD_ENGINE; }
+  await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io({ std: STD, note: "" })), /dừng/);
+  assert.deepEqual(seen, [STD, null, null, null], "cờ bật + bản chuẩn dùng được → std; đường cũ / không quyết định / cờ tắt → không std");
+});
+
+test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot truyền quyết định chung (dò mã config-bot.mjs)", () => {
+  const src = fs.readFileSync(path.join(HERE, "config-bot.mjs"), "utf8");
+  const body = (name) => { const i = src.indexOf(`async function ${name}(`); assert.ok(i >= 0, name); return src.slice(i, src.indexOf("\n}\n", i)); };
+  // answer: quyết MỘT lần trước Promise.all của các cỡ máy, rồi truyền cho prep.
+  const a = body("answer");
+  assert.ok(a.indexOf("await stdRunOf(suppliers)") >= 0 && a.indexOf("await stdRunOf(suppliers)") < a.indexOf("Promise.all(sizes.map"), "answer quyết trước khi chạy các cỡ");
+  assert.match(a, /await prep\([^;]*\{ stdRun \}\)/);
+  assert.equal((a.match(/stdRunOf\(/g) || []).length, 1);
+  // find: một lần cho mọi máy tìm; findPrep và mergeFindIntoConfig (→ checkNewConfigs) cùng stdRun.
+  const f = body("find");
+  assert.equal((f.match(/stdRunOf\(/g) || []).length, 1);
+  assert.ok(f.indexOf("stdRunOf(") < f.indexOf("for (const engine of FIND_ENGINES)"));
+  assert.match(f, /findPrep\(key, dir, req, suppliers, \{ stdRun \}\)/);
+  assert.match(f, /mergeFindIntoConfig\([^)]*stdRun \}\)/);
+  assert.match(body("mergeFindIntoConfig"), /checkNewConfigs\([^;]*\{ stdRun \}\)/);
+  // Không còn chỗ gọi catalogMd ngoài prep / checkNewConfigs (đường nào thêm thì phải nhận quyết định chung).
+  const calls = [...src.matchAll(/[^.\w]catalogMd\(|catalogOf\(/g)].length;
+  assert.equal(calls, 3, "định nghĩa catalogMd + prep + checkNewConfigs (catalogOf)");
+});
 test("prep: Gợi ý lại khi HSMT + Yêu cầu khác không đổi (cùng reqHash) → dùng lại requirements đã đọc (Khoa 02/11), bỏ dòng byCode", async () => {
   const dir = tmpDir("reuse");
   const req = { code: "power_prime", item: "Công suất", requirement: "400 kVA", quote: "400 kVA", part: "genset", level: "must" };

@@ -16,7 +16,7 @@ const eng = (id, n, who) => recs(id).filter((r) => r.kind === "engine" && r.n ==
 const one = (id, n, who) => { const l = eng(id, n, who); assert.equal(l.length, 1, `${id} n${n} ${who}: ${l.length} bản ghi`); return l[0]; };
 const geo = (b, s, z) => (Math.PI / 4) * b * b * s * z / 1e6;
 
-test("depco n2299–n2303 / n2312 / n2383 / n2407 / n2574: bỏ riêng đường kính × hành trình (+ xi lanh n2301, n2302), giữ phần còn lại của dòng", () => {
+test("depco n2299–n2301 / n2303 / n2312 / n2383 / n2407 / n2574: bỏ riêng đường kính × hành trình (+ xi lanh n2301); n2302 chỉ bỏ xi lanh; giữ phần còn lại của dòng", () => {
   for (const [n, genset, cyl, disp] of [[2574, "DPK-DX-28", "4", "2.98"], [2300, "DPK-DFAW-180", "6", "7.13"], [2303, "DPK-DFAW-120", "4", "4.75"],
     [2299, "DPK-DFAW-227", "6", undefined], [2312, "DPK-DFAW-44", "4", "2.54"], [2383, "DPK-DB-1000", "8", undefined], [2407, "DPK-DB-1000", "8", undefined]]) {
     const e = one("depco-power", n, genset);
@@ -24,12 +24,17 @@ test("depco n2299–n2303 / n2312 / n2383 / n2407 / n2574: bỏ riêng đường
     assert.equal(spec(e, "cyl"), cyl, `n${n} xi lanh giữ`);
     assert.equal(spec(e, "disp"), disp, `n${n} dung tích`);
   }
-  for (const [n, genset, disp] of [[2301, "DPK-DFAW-150", "7.13"], [2302, "DPK-DFAW-130", undefined]]) {
+  for (const [n, genset, bore, disp] of [[2301, "DPK-DFAW-150", undefined, "7.13"], [2302, "DPK-DFAW-130", "110 X 115", undefined]]) {
     const e = one("depco-power", n, genset);
-    assert.equal(spec(e, "bore"), undefined, `n${n}`);
+    assert.equal(spec(e, "bore"), bore, `n${n}`);
     assert.equal(spec(e, "cyl"), undefined, `n${n} ô Cylinder ghi 4 cho 6 xi lanh`);
     assert.equal(spec(e, "disp"), disp, `n${n}`);
   }
+  // n2302 (CA6DF2D-16D): 110 × 115 × 6 khớp dung tích NCC khác ghi cho đúng mã (không biết ô nào sai → giữ), build() còn bore
+  assert.ok(Math.abs(geo(110, 115, 6) - 6.55) < 0.02);
+  assert.equal(spec(one("waeta-fujian", 112, "CA6DF2D-16D"), "disp"), "6.55");
+  const built = C.build(["depco-power", "waeta-fujian"].map(real)).engines.find((x) => x.key === C.keyOf("CA6DF2D-16D"));
+  assert.ok(built.specs.some((x) => x.key === "bore"), JSON.stringify(built.specs));
   // dòng gốc còn nguyên chữ nguồn: hành trình 115 thật sự có trong bảng
   assert.ok(one("depco-power", 2300, "DPK-DFAW-180").line || true);
   // mã khác cùng khối không bị chạm: depco n2169 A495BD ghi 95 X 105 (bằng chứng của A03) vẫn đọc
