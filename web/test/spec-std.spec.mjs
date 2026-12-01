@@ -9,11 +9,15 @@ const STD = { engine: [
     // Tỉ số nén 17,3 / 17,34 chỉ khác độ làm tròn: một giá trị (buoc-5-q2), NCC c ghi cả hai cách → 3 NCC, không 4.
     cyl_layout: [{ value: "inline", suppliers: 3 }], compression: [{ value: 17.3, suppliers: 3, ids: ["a", "b", "c"] }, { value: 17.34, suppliers: 1, ids: ["c"] }, { value: 16.5, suppliers: 1, ids: ["d"] }],
     // Dung tích: 3,9 / 3,92 gộp; số thiếu đơn vị và số còn "cc" không hiện.
-    displacement: [{ value: 3.9, unit: "L", suppliers: 2, ids: ["a", "b"] }, { value: 3.92, unit: "L", suppliers: 1, ids: ["b"] }, { value: 39, suppliers: 5, missing: ["unit"], ids: ["e"] }, { value: 3920, unit: "cc", suppliers: 4, ids: ["f"] }] },
+    displacement: [{ value: 3.9, unit: "L", suppliers: 2, ids: ["a", "b"] }, { value: 3.92, unit: "L", suppliers: 1, ids: ["b"] }, { value: 39, suppliers: 5, missing: ["unit"], ids: ["e"] }, { value: 3920, unit: "cc", suppliers: 4, ids: ["f"] }],
+    // Tốc độ: 1500 ghi rpm và 1500 thiếu đơn vị là MỘT giá trị (3 NCC), 1800 một NCC.
+    speed: [{ value: 1500, unit: "rpm", suppliers: 2, ids: ["a", "b"] }, { value: 1500, missing: ["unit"], suppliers: 1, ids: ["c"] }, { value: 1800, unit: "rpm", suppliers: 1, ids: ["d"] }] },
     // NCC g và a bị bỏ hẳn vì số không đọc chắc được; a đã tính ở số lít nên chỉ g (và e thiếu đơn vị) là "chưa tính".
     unread: { displacement: ["a", "g"] } },
   // Chỉ có số thiếu đơn vị: không có số chuẩn, model giữ đường cũ.
-  { id: "engine:1104C44TAG2", key: "1104C44TAG2", hash: "h2", model: "1104C-44TAG2", make: "Perkins", fields: { cylinders: [{ value: 4, suppliers: 1 }], displacement: [{ value: 44, suppliers: 1, missing: ["unit"] }] } },
+  { id: "engine:1104C44TAG2", key: "1104C44TAG2", hash: "h2", model: "1104C-44TAG2", make: "Perkins", fields: { cylinders: [{ value: 4, suppliers: 1 }], displacement: [{ value: 44, suppliers: 1, missing: ["unit"] }],
+    // Ca trộn: có số đơn 1800 VÀ ô hai tốc độ (chữ) → giữ đường cũ cho cả model, không hiện "1800 rpm" một mình (soát #1304).
+    speed: [{ value: 1800, unit: "rpm", suppliers: 1, ids: ["a"] }, { value: "3000 3600", unit: "rpm", suppliers: 1, ids: ["b"] }] } },
 ] };
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
@@ -32,7 +36,11 @@ test.describe("có bản chuẩn", () => {
     await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
     // Mỗi nhóm một lượt tải, chỉ trường của nhóm, chỉ doc có trường đó.
     // Chỉ nhóm gộp giá trị (tỉ số nén, dung tích) xin danh sách NCC (`sup`).
-    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }]);
+    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }, { part: "engine", fields: ["speed"], has: "speed", sup: true }]);
+    await expect(cell(page, "4BT39G2")).toContainText("Tốc độ quay: 1500 rpm (+1)");
+    // Model có cả số đơn lẫn ô hai tốc độ trong bản chuẩn: giữ chữ nguyên văn của đường cũ ("1500 RPM"), không hiện "1800 rpm".
+    await expect(cell(page, "1104C44TAG2")).toContainText("Tốc độ quay: 1500 RPM");
+    await expect(cell(page, "1104C44TAG2")).not.toContainText("1800");
     await expect(cell(page, "4BT39G2")).toContainText("Dung tích xi lanh: 3,92 L");
     await expect(cell(page, "1104C44TAG2")).not.toContainText("44 L");
     await page.locator('#catBody tr[data-catitem="4BT39G2"]').click();
@@ -58,6 +66,12 @@ test.describe("có bản chuẩn", () => {
     await expect(dl.locator("div")).toHaveCount(2);
     await expect(dl.locator("div").nth(0)).toHaveText("3,92 L (2 nhà cung cấp; nguồn ghi 3,9 L (2), 3,92 L (1), chỉ khác độ làm tròn)");
     await expect(dl.locator("div").nth(1)).toHaveText("Còn 1 nguồn ghi số mà bộ đọc chưa xác định được đơn vị, 1 nguồn ghi số chưa đọc chắc được, 1 nguồn khác, chưa tính.");
+    // Tốc độ: một giá trị 1500 (hợp NCC a, b, c), 1800.
+    const sp = page.locator("#catBody dt", { hasText: "Tốc độ quay" }).locator("xpath=following-sibling::dd[1]");
+    await expect(page.locator("#catBody dt", { hasText: "Tốc độ quay" })).toContainText("bản chuẩn");
+    await expect(sp.locator("div").nth(0)).toHaveText("1500 rpm (3 nhà cung cấp)");
+    await expect(sp.locator("div").nth(1)).toHaveText("1800 rpm (1 nhà cung cấp)");
+    await expect(sp).not.toContainText("3000");
   });
 });
 
@@ -68,7 +82,7 @@ test("không có bản chuẩn (API lỗi): giữ chữ nguyên văn như trư�
   await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
   await expect(cell(page, "4BT39G2")).not.toContainText("thẳng hàng");
   await expect(cell(page, "1104C44TAG2")).not.toContainText("Số xi lanh");
-  expect((await calls(page)).length).toBe(3);
+  expect((await calls(page)).length).toBe(4);
 });
 
 test.describe("tắt bằng localStorage genbid:specstd = 0", () => {
@@ -131,7 +145,7 @@ for (const [name, patch, why] of STAMP_CASES) {
       await page.goto("/#dong-co");
       await ready(page);
       await oldPath(page, why);
-      expect((await calls(page)).length).toBe(3);
+      expect((await calls(page)).length).toBe(4);
     });
   });
 }
@@ -139,7 +153,7 @@ for (const [name, patch, why] of STAMP_CASES) {
 const ERR_CASES = [
   ["API dấu lỗi", { specstdMeta: "fail" }, 0],
   ["băm mã đọc lỗi", { readers: "fail" }, 0],
-  ["đọc lại phần đầu của dấu lỗi", { specstdHeadFail: true }, 3],
+  ["đọc lại phần đầu của dấu lỗi", { specstdHeadFail: true }, 4],
 ];
 for (const [name, patch, nCalls] of ERR_CASES) {
   test.describe(`lỗi dấu: ${name}`, () => {
