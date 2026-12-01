@@ -1,0 +1,6 @@
+# dung-tich-285 — DỪNG GIỮA CHỪNG (hết hạn mức sử dụng), 2026-12-01 UTC
+- Đã làm: đọc PHIEN-CON.md, CLAUDE.md, web/CLAUDE.md, báo cáo dung-tich-cot-nham.md, DISP_EXCEPTIONS + test #1283; tạo worktree `C:\Projects\GenSet Pro\wt-dung-tich-285` (nhánh `dung-tich-285` từ origin/main bf96cf2d, CHƯA sửa gì, chưa commit, chưa PR).
+- Đã xem 285 dòng TSV; phân loại sơ bộ (CHƯA kiểm từng nguồn, chưa ghi): agestar n104/n118 (42 dòng) nghi N2 lệch nhóm; mingbang n124 (11) nghi N2; nhiều dòng B của depco / jiuan / hanyang / fengfa có dung tích KHỚP số đông nhưng đường kính sai (không bỏ dung tích; cân nhắc bỏ `bore` khi ≥ 2 NCC khác ghi đường kính khớp); yunding WP6D152E310 sai xi lanh (9), không phải dung tích; các dòng C không có hình học (victory n114, sanq n114, wintpower n111…) là N3 trừ khi chứng minh được quy luật bảng.
+- Script số đông của phiên trước còn ở `...\746766f0-...\scratchpad\win.mjs` (dùng lại được, đổi KEYS).
+- Chưa làm: mở nguồn từng dòng, xếp N1–N4, ngoại lệ trong web/catalog.js, test, spec-diff, báo cáo `nghiem-thu/dung-tich-285.md` + TSV, PR nháp.
+- Chặn: hết hạn mức sử dụng của phiên. Cần giao lại cho phiên mới (worktree có thể dùng tiếp hoặc gỡ: `git worktree remove ..\wt-dung-tich-285`).
