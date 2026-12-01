@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { norm } from "./verify.mjs";
@@ -289,10 +289,18 @@ class Bag {
   constructor({ withIds = false, excl = null } = {}) { this.m = new Map(); this.withIds = withIds; this.excl = excl; this.skipped = new Map(); }
   skip(fid, supplierId) { if (supplierId) (this.skipped.get(fid) || this.skipped.set(fid, new Set()).get(fid)).add(supplierId); }
   unread() { return this.skipped.size ? Object.fromEntries([...this.skipped.keys()].sort(cmp).map((f) => [f, [...this.skipped.get(f)].sort(cmp)])) : null; }
-  add(fid, r, src) {
+  // `geo` (K2, chỉ số xi lanh / dung tích của động cơ có cả dòng tự khớp lẫn dòng tự mâu thuẫn): "bad" | "good" | null của dòng
+  // góp mục này; undefined = không ghi.
+  add(fid, r, src, geo = undefined) {
     const key = stable([fid, typeof r.value === "string" ? joinKey(r.value) : r.value, r.unit, r.cond, [...r.missing].sort()]);
     let e = this.m.get(key);
     if (!e) this.m.set(key, (e = { fid, value: r.value, unit: r.unit, cond: r.cond, missing: [...r.missing].sort(), first: null, suppliers: new Set(), mk: new Set() }));
+    if (geo !== undefined && src?.supplierId) {
+      const g = (e.geo ||= new Map()).get(src.supplierId) || { keep: false, good: false };
+      if (geo !== "bad") g.keep = true;
+      if (geo === "good") g.good = true;
+      e.geo.set(src.supplierId, g);
+    }
     const pos = src ? stable([src.supplierId, src.n, src.table, src.row]) : "";
     if (src && (!e.first || pos < e.first.pos)) e.first = { pos, raw: r.raw ?? null, src, rawJoined: !!r.rawJoined, joinedLines: r.joinedLines ?? null };
     if (!src && !e.first) e.first = { pos: "", raw: r.raw ?? null, src: null };
@@ -316,6 +324,13 @@ class Bag {
         if (e.first?.src) o.src = e.first.src;
         o.suppliers = e.suppliers.size;
         if (this.withIds && e.suppliers.size) o.ids = [...e.suppliers].sort(cmp);
+        // K2 (luật hình học 24/11/2026, geoKeep): `geoBad` = NCC mà MỌI dòng góp số này tự mâu thuẫn; `geoOk` = NCC có dòng tự
+        // khớp ghi số này. Bên đọc (web/spec-std.js stdVotes) áp đúng geoKeep: chỉ khi các số mâu thuẫn.
+        if (e.geo) {
+          const bad = [...e.geo].filter(([, g]) => !g.keep).map(([s]) => s).sort(cmp), ok = [...e.geo].filter(([, g]) => g.good).map(([s]) => s).sort(cmp);
+          if (bad.length) o.geoBad = bad;
+          if (ok.length) o.geoOk = ok;
+        }
         if (this.excl) o._mk = [...e.mk].sort(cmp);
         return o;
       }).sort((a, b) => b.suppliers - a.suppliers || cmp(stable(a.value), stable(b.value)) || cmp(stable(a.cond), stable(b.cond)) || cmp(stable(a.missing), stable(b.missing)));
@@ -348,7 +363,10 @@ export function unitCellOf(sp, n, lines) {
   return lower.size === 1 ? [...units][0] : null;
 }
 // One use of a model: its normalized specs into the bag of `part`.
-function addSpecs(bag, part, u, rows, audit, ctx) {
+// `geo` (K2): "bad" / "good" / null = dòng u tự mâu thuẫn hình học / tự khớp (geoRows của config-bot), chỉ truyền khi động cơ có
+// cả hai loại dòng; ghi theo NCC cho số xi lanh / dung tích (Bag.add).
+const GEO_FIELDS = new Set(["cylinders", "displacement"]);
+function addSpecs(bag, part, u, rows, audit, ctx, geo = undefined) {
   const norm = SN.normalizeRecord(u, rows);
   const nOf = new Map();
   for (const n of norm) { const k = `${n.key} ${n.raw.label} ${n.raw.value}`; if (!nOf.has(k)) nOf.set(k, n); }
@@ -416,7 +434,7 @@ function addSpecs(bag, part, u, rows, audit, ctx) {
     if (r.joined) r.rawJoined = true;
     if (f.cond?.includes("rating") && !n?.cond?.rating && !n?.cond?.ratings && !r.missing.includes("rating")) r.missing.push("rating");
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
-    bag.add(f.id, r, srcOf(u));
+    bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
     audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
     if (part === "engine" && f.id === "cylinders" && r.layout) bag.add("cyl_layout", { value: LAYOUT[r.layout] || r.layout, unit: null, cond: null, missing: [], raw: sp.value }, srcOf(u));
   }
@@ -570,6 +588,23 @@ export function markMaker(fields, part, e, byId) {
   return fields;
 }
 
+// K2 (luật 19/11/2026, dispVoters của config-bot): NCC chép chung một bảng mẫu (cùng ô kích thước tổ máy + cùng tập dung tích)
+// là MỘT phiếu. Mục dung tích ghi `copy` = các nhóm (≥ 2 NCC, đủ thành viên, sắp xếp) có thành viên trong `ids` của mục; bên
+// đọc lấy NCC nhỏ nhất của nhóm làm người bỏ phiếu (như dispVoters). `votersOf()` → Map NCC → gốc nhóm; chỉ gọi khi ≥ 2 NCC.
+export function markCopies(fields, votersOf) {
+  const items = fields.displacement || [];
+  if (new Set(items.flatMap((it) => it.ids || [])).size < 2) return fields;
+  const groups = new Map();
+  for (const [s, r] of votersOf()) groups.set(r, [...(groups.get(r) || []), s]);
+  const multi = [...groups.values()].filter((g) => g.length > 1).map((g) => g.slice().sort(cmp));
+  if (!multi.length) return fields;
+  for (const it of items) {
+    const ids = new Set(it.ids || []), gs = multi.filter((g) => g.some((s) => ids.has(s)));
+    if (gs.length) it.copy = gs.sort((a, b) => cmp(a[0], b[0]));
+  }
+  return fields;
+}
+
 // standardOf(suppliers): every doc, sorted by id. engine / alternator / controller: one doc per model. genset: one doc per
 // supplier (its models inside), so a supplier's change never rewrites another supplier's genset rows.
 // opts.oneSource: the bản ghi of one-source.json (default: read the file); opts.oneSourceReport: an object filled with
@@ -582,12 +617,15 @@ export function standardOf(suppliers, opts = {}) {
   const rowsOf = (u) => byId.get(u.supplierId)?.specTables?.[u.table]?.rows;
   const audit = opts.audit;
   const docs = [];
+  // modelFacts (luật tờ hãng của one-source; người bỏ phiếu dung tích K2) và bảng dòng: tính một lần, khi cần.
+  let factsMemo = null, rowsMemo = null;
+  const factsOf = () => (factsMemo ||= opts.facts || modelFacts(built, list)), rowsMap = () => (rowsMemo ||= rowsMapOf(list));
   const oneRecords = opts.oneSource ?? readOneSource();
   const partList = { engine: built.engines, alternator: built.alternators, controller: built.controllers };
   const keysOf = Object.fromEntries(Object.entries(partList).map(([p, l]) => [p, new Set(l.map((e) => e.key))]));
   const one = oneSourcePick(oneRecords, {
     has: (part, key) => !!keysOf[part]?.has(key),
-    makerCtx: () => ({ facts: opts.facts || modelFacts(built, list), altRatings: rt.alt, altAttrs: rt.attr, engRatings: rt.eng, suppliers: new Map((suppliers || []).filter(Boolean).map((s) => [s.id, { role: s.role }])) }),
+    makerCtx: () => ({ facts: factsOf(), altRatings: rt.alt, altAttrs: rt.attr, engRatings: rt.eng, suppliers: new Map((suppliers || []).filter(Boolean).map((s) => [s.id, { role: s.role }])) }),
   });
   const oneByDoc = new Map();
   for (const x of one.keep) { const id = `${x.rec.part}:${x.rec.key}`; oneByDoc.set(id, [...(oneByDoc.get(id) || []), x]); }
@@ -598,10 +636,13 @@ export function standardOf(suppliers, opts = {}) {
     for (const e of entries) {
       const bag = new Bag({ withIds: true, excl: makerExcl(part) });
       brandFields(bag, e);
-      for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
+      // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
+      const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
+      for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
       if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key));
       let fields = bag.fields();
       if (part === "engine") moveEnginePower(fields);
+      if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
       if (part === "controller" && ctl.byModel.has(e.key)) fields = ctlFeatureFields(fields, ctl.byModel.get(e.key));
       markMaker(fields, part, e, byId);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));

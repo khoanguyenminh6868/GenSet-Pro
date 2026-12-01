@@ -38,7 +38,9 @@ test("ranh giới theo mã: phần đọc từng NCC không đọc trạng thái
   for (const w of ["madeFrom", "madeIn(", "madeAt(", "madeOf(", "brandOf(", "useManufacturing("]) assert.ok(!reading.includes(w), w);
   // Trạng thái biến chung của module: thêm cái mới thì phải xét lại ranh giới này (và test này).
   const lets = [...SRC.matchAll(/^  let ([^=;]+)/gm)].map((m) => m[1].trim());
-  assert.deepEqual(lets, ["engineCellCodes"]);
+  // fuelEngineKeys (nhien-lieu-p1-p2): bảng tra dựng lười từ HẰNG FUEL_ENGINES + keyOf, không nạp gì từ hồ sơ NCC nào → đọc
+  // từng NCC vẫn độc lập.
+  assert.deepEqual(lets, ["fuelEngineKeys", "engineCellCodes"]);
   const maps = [...SRC.matchAll(/^  const (\w+) = new (?:Map|WeakMap)\(\);/gm)].map((m) => m[1]);
   assert.deepEqual(maps, ["specKeys", "rowsMemo", "madeFrom", "madeRe"]);
 });

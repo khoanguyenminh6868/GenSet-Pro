@@ -68,6 +68,11 @@ console.error(`blocked: ${blocked ? blocked.size : "không có"} (${Date.now() -
 const hist = Object.values(docs).map((x) => x.d).filter((d) => d && BP.isGensetName(d.bidName) && BP.bidKind(d.bidName) === "supply" && d.config?.text);
 console.error(`code: ${commit}\nbidhist tải lúc: ${fetchedAt} (${Object.keys(docs).length} doc)\ngói: ${hist.length}, NCC: ${sups.length}`);
 const full = CAT.build(sups), cn = B.cnSuppliers(sups), cache = new Map();
+// Cờ GENBID_STD_ENGINE=1 (bước 5, buoc-5-goi-y-doc-chuan): candidates đọc 3 nhóm số động cơ từ bản chuẩn DỰNG TẠI CHỖ bằng
+// spec-standard.mjs của cùng cây code, trên cùng `sups` (không mạng). Tắt: không truyền gì, y như trước.
+const STDE = process.env.GENBID_STD_ENGINE === "1" ? await import(pathToFileURL(path.join(WT, "suppliers", "std-engine.mjs")).href) : null;
+const stdMap = STDE ? await STDE.localSource(sups) : null;
+if (stdMap) console.error(`bản chuẩn dựng tại chỗ: ${stdMap.size} động cơ`);
 function catFor(origin, sync, partsOnly, brand) {
   const k = [origin, !!sync, partsOnly, brand].join("|");
   if (!cache.has(k)) {
@@ -81,7 +86,7 @@ function catFor(origin, sync, partsOnly, brand) {
 const rowKey = (r) => `${r.u.supplierId}|${r.e.key}|${r.a?.key || ""}|${CAT.keyOf(r.u.line || (r.u.lines?.rows || []).join(" "))}`;
 const out = {};
 // ---- lưu tiến độ / chạy tiếp (xem đầu tệp) ----
-const PART = `${OUT}.part.jsonl`, FP = { v: 1, commit, dirty, cn: cnHash, bidhist: bidHash };
+const PART = `${OUT}.part.jsonl`, FP = { v: 1, commit, dirty, cn: cnHash, bidhist: bidHash, ...(stdMap ? { std: 1 } : {}) };
 const done = new Map(); let resumes = 0, partReason = "", resumed = false;
 function loadPart() {
   if (FRESH) return "--fresh";
@@ -140,7 +145,7 @@ for (let gi = 0; gi < hist.length; gi++) {
       const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text), origin = auto?.origin || "all", sync = BP.brandSyncOf(text);
       const partsOnly = B.partsOnlyOf(origin, text), brand = auto?.basis === "brand" && !partsOnly;
       const { cat, facts } = catFor(origin, sync, partsOnly, brand);
-      const R = B.candidates(cat, rn.cap, hints0, { suppliers: sups, origin, cn, sync, facts, ...(blocked ? { blocked } : {}) });
+      const R = B.candidates(cat, rn.cap, hints0, { suppliers: sups, origin, cn, sync, facts, ...(blocked ? { blocked } : {}), ...(stdMap ? { std: stdMap } : {}) });
       val = {
         top: R.top.map(rowKey), topScore: R.top.map((r) => r.score), all: R.all.map((r) => [rowKey(r), r.score]),
         dropped: R.dropped.length, rowflag: R.dropped.filter((x) => x.ruled.includes("rowflag")).map((x) => `${x.u.supplierId}|${x.e.key}|${CAT.keyOf(x.u.line || (x.u.lines?.rows || []).join(" "))}`),

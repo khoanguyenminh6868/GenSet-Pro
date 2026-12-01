@@ -2001,7 +2001,7 @@ async function runPrep() {
 // Measured 2026-10-26 on Phân tích IB2600574589 (Opus): same time as the agent (~150 s, writing the JSON is most of it)
 // but 34k instead of 288k input tokens. Folders marked AGENT, or whose answer is not valid JSON, are left for the agent.
 const claudeExe = PLAT.claudeExe; // platform.js: the Claude Code of the Claude app on Windows, `claude` on PATH on Linux
-const LIMIT = /hit your [a-z ]*limit|usage limit|rate limit|session limit|credit balance is too low/i;
+const LIMIT = /hit your [\w -]*limit|usage limit|rate limit|session limit|credit balance is too low/i;
 // Khoa 11/11/2026: gọi Claude trả bằng API key (tệp .anthropic-api-key) thay vì hạn mức tháng; cả khi chạy tay (specs,
 // history-config). Bot đã đặt sẵn biến này cho lượt AI; không có tệp thì như cũ (đăng nhập /login).
 // Khoa 12/11/2026: API key được 100 USD/tháng, làm mới ngày 2. Mỗi lần gọi bằng API key ghi chi phí (total_cost_usd)
