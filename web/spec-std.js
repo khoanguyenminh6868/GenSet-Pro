@@ -47,6 +47,109 @@
     return p.sort((a, b) => (count(b) || 0) - (count(a) || 0) || (kind === "max" ? b - a : a - b))[0];
   }
 
+  // ---------- Luật LOẠI của Gợi ý cấu hình (bản DUY NHẤT; K1, Khoa 01/12/2026 "làm như đề xuất") ----------
+  // config-bot.mjs `candidates` gọi các hàm dưới đây cho CẢ đường cũ (lá phiếu từ modelFacts + dòng) lẫn đường bản chuẩn (lá
+  // phiếu dựng từ `ids` của doc bằng stdVotes, cờ GENBID_STD_ENGINE), nên hai đường chỉ khác DỮ LIỆU, không khác luật. Màn
+  // Thông số KHÔNG dùng các hàm này (nó hiện giá trị nhiều NCC nhất, bằng phiếu giữ cả).
+  // `tally` = GenbidCatalog.tally (một NCC một phiếu; NCC ghi hai số lấy số trùng giá trị thắng, không có thì không phiếu), truyền
+  // vào vì tệp này không nạp catalog.js.
+  // Số không so được (ô có số mà lớp chuẩn hoá không so được: thiếu đơn vị, cc…): BLOCK. NCC chỉ có BLOCK là phiếu chống.
+  const BLOCK = Symbol("chưa so được");
+  // Số đông (Khoa 16/11/2026): giá trị thắng khi ≥ 3 phiếu và gấp ≥ 3 lần mỗi giá trị khác (+ phiếu BLOCK). figs:
+  // [người bỏ phiếu, số | BLOCK | null]. → { win, votes, blocked } | null.
+  function majorityOf(figs, tally) {
+    const by = new Map(), blocked = new Set();
+    for (const [s, x] of figs) {
+      if (x === BLOCK) { blocked.add(s ?? ""); continue; }
+      if (x == null || !Number.isFinite(x)) continue;
+      by.set(s ?? "", [...(by.get(s ?? "") || []), x]);
+    }
+    const t = tally(by);
+    if (t.win == null) return null;
+    const extra = [...blocked].filter((s) => !by.has(s)).length, won = t.votes.get(t.win).length;
+    const next = Math.max(0, ...[...t.votes].filter(([v]) => v !== t.win).map(([, ss]) => ss.length)) + extra;
+    if (won < 3 * next) return null;
+    return { win: t.win, votes: Object.fromEntries([...t.votes].map(([v, ss]) => [v, ss.length])), blocked: extra };
+  }
+  // majorityOf trên nhóm tương thích làm tròn (dung tích, Khoa 19/11/2026): + `group` (mọi số của nhóm thắng), `raw` (số người
+  // bỏ phiếu cho từng số của nhóm).
+  function majorityRound(figs, tally) {
+    const { vals, root, find } = roundGroups(figs.map(([, x]) => x));
+    const mj = majorityOf(figs.map(([s, x]) => [s, typeof x === "number" && root.has(x) ? find(x) : x]), tally);
+    if (!mj) return null;
+    const group = vals.filter((v) => find(v) === mj.win), raw = {};
+    for (const v of group) raw[v] = new Set(figs.filter(([, x]) => x === v).map(([s]) => s)).size;
+    return { ...mj, group, raw };
+  }
+  // Số so ngưỡng của nhóm thắng (dispExact): số chính xác nhất (exactOf); không có nhóm thì chính số thắng.
+  const majExact = (mj, kind) => (mj.group ? exactOf(mj.group, (x) => mj.raw[x], kind) : mj.win);
+  // Luật hình học (Khoa 24/11/2026): `all` = [fact, số | BLOCK | null] của một khoá (cyl / disp); `geo` = { bad, good, of(f,
+  // own) → "bad" | "good" | null }. Khi các số mâu thuẫn (xi lanh: hai số; dung tích: hai nhóm làm tròn) và có số của dòng tự
+  // khớp: bỏ số của dòng tự mâu thuẫn mà không dòng tự khớp nào ghi cùng số (cùng nhóm làm tròn).
+  function geoKeep(all, key, geo, ownOf = () => null) {
+    if (!geo || !geo.bad || !geo.good) return all;
+    const nums = all.map(([, x]) => x).filter((x) => typeof x === "number" && Number.isFinite(x));
+    const rg = key === "disp" ? roundGroups(nums) : null;
+    const split = rg ? new Set(rg.vals.map(rg.find)).size > 1 : new Set(nums).size > 1;
+    if (!split) return all;
+    const tag = all.map(([f]) => geo.of(f, ownOf(f))), grp = (x) => (typeof x !== "number" ? null : rg ? rg.find(x) : x);
+    const goodVals = new Set(all.filter(([, x], i) => tag[i] === "good" && typeof x === "number").map(([, x]) => grp(x)));
+    if (!goodVals.size) return all;
+    return all.filter(([, x], i) => tag[i] !== "bad" || goodVals.has(grp(x)));
+  }
+  // Lá phiếu số đông của một khoá: hình học → người bỏ phiếu (dung tích: NCC chép chung bảng mẫu = một phiếu, `voter`) →
+  // majorityRound (dung tích) / majorityOf. opts: { geo, ownOf, sid(f) → id NCC, voter(id) → người bỏ phiếu, tally }.
+  function voteOf(all0, key, { geo = null, ownOf, sid = (f) => f.supplierId, voter = (s) => s, tally }) {
+    const all = geoKeep(all0, key, geo, ownOf);
+    const figs = all.map(([f, x]) => { const s = sid(f); return [key === "disp" ? voter(s) : s, x]; });
+    return key === "disp" ? majorityRound(figs, tally) : majorityOf(figs, tally);
+  }
+  // Dưới tối thiểu (xi lanh, dung tích): có giá trị thắng → theo nó (dung tích: số chính xác nhất); không có → chỉ khi MỌI số
+  // dưới ngưỡng và không số nào BLOCK (nguồn mâu thuẫn quanh ngưỡng / bằng phiếu → giữ dòng). → { x, mj?, fs? } | null.
+  function lowOf(all, min, mj) {
+    if (mj) { const x = majExact(mj, "min"); return x < min ? { x, mj } : null; }
+    const fs = all.filter(([, x]) => x != null && x !== BLOCK), v = fs.map(([, x]) => x);
+    return min && v.length && !all.some(([, x]) => x === BLOCK) && v.every((x) => x < min) ? { x: v[0], fs } : null;
+  }
+  // Quá trần dung tích (× 1,005): như lowOf, chiều ngược.
+  function overOf(all, max, mj) {
+    if (mj) { const x = majExact(mj, "max"); return x > max * 1.005 ? { x, mj } : null; }
+    const xs = all.map(([, x]) => x), v = xs.filter((x) => x != null && x !== BLOCK);
+    return v.length && !xs.includes(BLOCK) && v.every((x) => x > max * 1.005) ? { x: v[0] } : null;
+  }
+  // Số xi lanh HSMT ghi trơ (cylExact): mọi số đang xét (ô của dòng / giá trị thắng / mọi nguồn) khác số HSMT.
+  const exactOff = (cs, exact) => cs.length > 0 && cs.every((x) => x !== exact);
+  // Tỉ số nén HSMT ghi trơ (Khoa 21/11/2026): loại chỉ khi MỌI số nguồn ghi là MỘT số đến độ làm tròn (roundCompat) và số đó khác
+  // số HSMT; có số không đọc được (null) hoặc các số mâu thuẫn → giữ dòng.
+  function comprOffOf(xs, exact) {
+    if (!xs.length || xs.some((v) => v == null)) return false;
+    const vals = [...new Set(xs)];
+    if (vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
+    return !vals.some((v) => roundCompat(v, exact));
+  }
+  // Lá phiếu từ doc bản chuẩn (đường bản chuẩn của Gợi ý): `items` = mục của một trường (cylinders / displacement /
+  // compression, đã bỏ giá trị một nguồn), `read(it)` → số | null (cùng bộ lọc của cylOf / dispOf / comprOf), `keep(id)` = NCC
+  // được bỏ phiếu ở lượt này (nhóm xuất xứ). Mỗi id của mục là một fact { supplierId, geo }; cờ hình học `geoBad` / `geoOk` và
+  // nhóm chép bảng `copy` do spec-standard.mjs ghi (K2) từ CHÍNH geoRows / dispVoters của config-bot.
+  // → { all: [[fact, số | null]], geo: null | { bad, good, of }, voter }.
+  function stdVotes(items, read, keep = () => true) {
+    const all = [], root = new Map();
+    let flagged = false;
+    for (const it of Array.isArray(items) ? items : []) {
+      if (!it || !Array.isArray(it.ids)) continue;
+      const x = read(it), bad = new Set(it.geoBad || []), ok = new Set(it.geoOk || []);
+      if (bad.size || ok.size) flagged = true;
+      for (const g of Array.isArray(it.copy) ? it.copy : []) { const r = [...g].sort()[0]; for (const id of g) root.set(id, r); }
+      for (const id of it.ids) if (keep(id)) all.push([{ supplierId: id, geo: bad.has(id) ? "bad" : ok.has(id) ? "good" : null }, x]);
+    }
+    return { all, geo: flagged ? { bad: 1, good: 1, of: (f) => f.geo } : null, voter: (s) => root.get(s) ?? s };
+  }
+  // Bộ đọc số của từng trường cho stdVotes (cùng bộ lọc với màn Thông số).
+  const READ_CYL = (it) => (typeof it.value === "number" && Number.isInteger(it.value) && it.value >= 1 && it.value <= 40 ? it.value : null);
+  const READ_DISP = (it) => (typeof it.value === "number" && Number.isFinite(it.value) && it.value > 0 && it.value <= 400 && isLitreItem(it) ? it.value : null);
+  const READ_COMPR = (it) => (typeof it.value === "number" && Number.isFinite(it.value) && it.value >= 4 && it.value <= 30 ? it.value : null);
+  const isLitreItem = (it) => !!it && it.unit === "L" && !(it.missing || []).length;
+
   // Số NCC của một mục: số id (`ids`, Q2 bước 5) nếu có, không thì `suppliers` (bản chuẩn cũ). Không có cả hai thì 0 và
   // `unknown` (KHÔNG coi là giá trị một nguồn internet: chỉ `origin` quyết điều đó).
   const supOf = (it) => {
@@ -200,6 +303,7 @@
   }
 
   const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, groupOf,
-    READERS, WEB_READERS, STAMP_ID, stampCheck };
+    READERS, WEB_READERS, STAMP_ID, stampCheck,
+    BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

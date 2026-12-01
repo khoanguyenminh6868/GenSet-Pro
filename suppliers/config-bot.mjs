@@ -125,7 +125,7 @@ export function normFig(s, ctx, want = {}) {
   if (want.enclosure && r.missing.includes("enclosure") && !why.includes("enclosure")) why.push("enclosure");
   return { r, ok: !why.length, why };
 }
-export const BLOCK = Symbol("chưa so được");
+export const BLOCK = STD.BLOCK;
 // The value of one engine constant the suppliers agree on by the majority rule (Khoa 16/11/2026: 3 suppliers or more and 3
 // times as many as each other value; one supplier one vote, CAT.tally), counted on the figures as read (6 and "6L" are one
 // value; catalog.js's `win` counts the text as written, so "6" / "6L" / "V 12" of QSK19-G4 split and give none). `figs`:
@@ -170,22 +170,22 @@ export function dispVoters(e, ef, { suppliers = new Map(), read, rowsMap } = {})
   }
   return new Map(sids.map((s) => [s, find(s)]));
 }
+// Người bỏ phiếu dung tích của một động cơ với bộ đọc số của `candidates` (lớp chuẩn hoá, lít; BLOCK khi có số mà không so
+// được). Một chỗ cho `candidates` và `spec-standard.mjs` (K2: doc ghi nhóm chép bảng từ CHÍNH hàm này).
+export function engineDispVoters(e, ef, sup, rowsMap) {
+  const read = specNormOn("disp") ? (f, ctx) => { const x = normFig(f, ctx ?? NORM_CTX.get(f), { unit: "L" }); return x.ok ? x.r.num ?? null : x.why.includes("value") ? null : BLOCK; } : (f) => dispLitres(f);
+  return dispVoters(e, ef, { suppliers: sup, read, rowsMap });
+}
+// Bảng dòng của mọi NCC theo `${id}|${bảng}` mà KHÔNG đụng bộ nhớ đệm NORM_ROWS (spec-standard dựng bản chuẩn cạnh lượt bot).
+export function rowsMapOf(suppliers) {
+  const map = new Map();
+  for (const s of suppliers || []) (s?.specTables || []).forEach((t, i) => map.set(`${s.id}|${i}`, t.rows || []));
+  return map;
+}
 // row-flags-lib.mjs dùng các hàm này (nó không import ngược config-bot: vòng import + top-level await làm node thoát 13).
 rowFlagsUse({ majorityOf, BLOCK, normFig, useNormCtx });
-export function majorityOf(figs) {
-  const by = new Map(), blocked = new Set();
-  for (const [s, x] of figs) {
-    if (x === BLOCK) { blocked.add(s ?? ""); continue; }
-    if (x == null || !Number.isFinite(x)) continue;
-    by.set(s ?? "", [...(by.get(s ?? "") || []), x]);
-  }
-  const t = CAT.tally(by);
-  if (t.win == null) return null;
-  const extra = [...blocked].filter((s) => !by.has(s)).length, won = t.votes.get(t.win).length;
-  const next = Math.max(0, ...[...t.votes].filter(([v]) => v !== t.win).map(([, ss]) => ss.length)) + extra;
-  if (won < 3 * next) return null;
-  return { win: t.win, votes: Object.fromEntries([...t.votes].map(([v, ss]) => [v, ss.length])), blocked: extra };
-}
+// Bản DUY NHẤT của luật ở web/spec-std.js (K1, Khoa 01/12/2026: đường cũ và đường bản chuẩn cùng luật); ở đây chỉ gọi lại.
+export function majorityOf(figs) { return STD.majorityOf(figs, CAT.tally); }
 // Dung tích chỉ khác độ làm tròn là MỘT sự thật (Khoa 19/11/2026, so-dong-dung-tich vòng 3: DP222CB 21.927 / 21.9 là một
 // phiếu, không phải hai phiếu trái nhau). Tương thích: làm tròn số nhiều chữ số thập phân hơn về số chữ số của số kia ra đúng
 // số kia, và lệch ≤ 1 % (4.3 ↔ 4 hay 5.9 ↔ 6, có thể là số xi lanh đọc nhầm, không gộp). Không nhận cắt cụt (37.88 ↛ 37.8).
@@ -200,14 +200,7 @@ export const roundCompat = (x, y) => STD.roundCompat(x, y);
 // nhóm thắng, `raw` = số người bỏ phiếu (sau gộp NCC) cho từng số của nhóm.
 // Nhóm tương thích làm tròn của các số (bắc cầu): → { vals (tăng dần), find (đại diện = số nhỏ nhất của nhóm) }.
 const roundGroups = (xs) => STD.roundGroups(xs);
-export function majorityRound(figs) {
-  const { vals, root, find } = roundGroups(figs.map(([, x]) => x));
-  const mj = majorityOf(figs.map(([s, x]) => [s, typeof x === "number" && root.has(x) ? find(x) : x]));
-  if (!mj) return null;
-  const group = vals.filter((v) => find(v) === mj.win), raw = {};
-  for (const v of group) raw[v] = new Set(figs.filter(([, x]) => x === v).map(([s]) => s)).size;
-  return { ...mj, group, raw };
-}
+export function majorityRound(figs) { return STD.majorityRound(figs, CAT.tally); }
 // Luật hình học trong lá phiếu số đông (Khoa 24/11/2026, thay cho danh sách ngoại lệ 198 ca `hinh-hoc` của
 // spec-value-check): một dòng nguồn mà xi lanh × π/4 × bore² × hành trình lệch dung tích của CHÍNH dòng > 5 % (SN.selfCheck,
 // cùng hàm của quality.mjs và luật hinh-hoc; `useGeo` là MỘT nơi gọi cho config-bot và spec-value-check) không biết ô nào sai,
@@ -235,19 +228,10 @@ export function geoRows(uses, rowsMap) {
 // `all`: [fact, số | BLOCK | null] của một khoá (cyl / disp). Khi các số mâu thuẫn (xi lanh: hai số khác nhau; dung tích: hai
 // nhóm không tương thích làm tròn) và có số của dòng tốt: bỏ số (kể cả BLOCK) của dòng xấu mà không dòng tốt nào ghi cùng số.
 // `ownOf(f)` → dòng nếu f là spec của chính dòng.
-export function geoKeep(all, key, geo, ownOf = () => null) {
-  if (!geo || !geo.bad || !geo.good) return all;
-  const nums = all.map(([, x]) => x).filter((x) => typeof x === "number" && Number.isFinite(x));
-  const rg = key === "disp" ? roundGroups(nums) : null;
-  const split = rg ? new Set(rg.vals.map(rg.find)).size > 1 : new Set(nums).size > 1;
-  if (!split) return all;
-  const tag = all.map(([f]) => geo.of(f, ownOf(f))), grp = (x) => (typeof x !== "number" ? null : rg ? rg.find(x) : x);
-  const goodVals = new Set(all.filter(([, x], i) => tag[i] === "good" && typeof x === "number").map(([, x]) => grp(x)));
-  if (!goodVals.size) return all;
-  // Số của dòng xấu mà một dòng tự khớp cũng ghi (cùng số; dung tích: cùng nhóm làm tròn) ở lại: bỏ nó chỉ làm mất phiếu của
-  // số dòng tự khớp ghi (đo 24/11/2026: bỏ hẳn làm 4 mã mất giá trị thắng, WP6D180E201 6.75, YC6C1070L-D20 39.58...).
-  return all.filter(([, x], i) => tag[i] !== "bad" || goodVals.has(grp(x)));
-}
+// Số của dòng xấu mà một dòng tự khớp cũng ghi (cùng số; dung tích: cùng nhóm làm tròn) ở lại: bỏ nó chỉ làm mất phiếu của
+// số dòng tự khớp ghi (đo 24/11/2026: bỏ hẳn làm 4 mã mất giá trị thắng, WP6D180E201 6.75, YC6C1070L-D20 39.58...).
+// Bản DUY NHẤT ở web/spec-std.js (K1/K2, Khoa 01/12/2026).
+export function geoKeep(all, key, geo, ownOf = () => null) { return STD.geoKeep(all, key, geo, ownOf); }
 const normWhyVi = (why) => [...new Set(why.map((w) => NORM_VI[w] || w))].join(", ");
 export const ORIGIN = { cn: "Trung Quốc", g7: "G7 (Mỹ, Anh, Đức, Pháp, Ý, Nhật, Canada)", g20: "G20 (các nước thành viên trừ Trung Quốc)", other: "Khác (không phải Trung Quốc)", all: "Tất cả",
   // Only read from the HSMT ("G7, EU"), never chosen on the web (Khoa, 2026-11-10).
@@ -2171,12 +2155,13 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
     // Displacement voters of this engine (dispVoters), built once when a row needs them.
     let voters = null;
     const dispVoter = (s) => {
-      if (!voters) {
-        const read = specNormOn("disp") ? (f, ctx) => { const x = normFig(f, ctx ?? NORM_CTX.get(f), { unit: "L" }); return x.ok ? x.r.num ?? null : x.why.includes("value") ? null : BLOCK; } : (f) => dispLitres(f);
-        voters = dispVoters(e, ef, { suppliers: sup, read, rowsMap });
-      }
+      if (!voters) voters = engineDispVoters(e, ef, sup, rowsMap);
       return voters.get(s) ?? s;
     };
+    // Cờ BẬT: NCC được bỏ phiếu ở lượt này = NCC của lá phiếu đường cũ (facts + dòng của nhóm xuất xứ); `ids` của bản chuẩn
+    // lọc theo đó (bản chuẩn dựng trên mọi NCC).
+    let runIds = null;
+    const inRun = (id) => (runIds ||= new Set([...ef.map((f) => f.supplierId), ...e.uses.map((x) => x.supplierId)])).has(id);
     // Dòng tự mâu thuẫn hình học của động cơ (và của khoá X ↔ X^ mượn số), tính một lần khi lá phiếu cần (geoKeep).
     let geo;
     const geoOf = () => (geo === undefined ? (geo = geoVoteOn() ? geoRows([...e.uses, ...twinUses], rowsMap) : null) : geo);
@@ -2263,24 +2248,23 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // judged by it alone (longkai's "No. cylinders | V 12" for the 6-cylinder QSK19-G4 no longer keeps it for "≥ 12 xi
       // lanh"). No such value: as before. The displacement too (MAJ_KEYS, Khoa 19/11/2026), its voters merged by dispVoters:
       // Chinese suppliers copy one template table, so counting each made a copied error win (MTU 1600 ×6, TAD1341GE).
-      const majOf = (all0, key) => {
-        // Luật hình học (geoKeep): số của dòng tự mâu thuẫn rời lá phiếu khi nguồn mâu thuẫn và còn dòng tự khớp.
-        const all = geoKeep(all0, key, geoOf(), (f) => ((u.specs || []).includes(f) ? u : null));
-        const figs = all.map(([f, x]) => { const s = f.supplierId ?? u.supplierId; return [key === "disp" ? dispVoter(s) : s, x]; });
-        // Dung tích: các số chỉ khác độ làm tròn là một phiếu (majorityRound), so ngưỡng bằng số chính xác nhất (dispExact).
-        return key === "disp" ? majorityRound(figs) : majorityOf(figs);
-      };
+      // Luật (hình học geoKeep → người bỏ phiếu → số đông) là của web/spec-std.js voteOf: một bản cho cả hai đường.
+      const majOf = (all0, key) => STD.voteOf(all0, key, { geo: geoOf(), ownOf: (f) => ((u.specs || []).includes(f) ? u : null), sid: (f) => f.supplierId ?? u.supplierId, voter: dispVoter, tally: CAT.tally });
+      // Đường bản chuẩn (cờ BẬT, K1 Khoa 01/12/2026): SỐ + `ids` từ doc, cờ hình học + nhóm chép bảng từ doc (K2), CÙNG luật.
+      const stdAll = (key) => STD.stdVotes(key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : sx.compr, key === "cyl" ? STD.READ_CYL : key === "disp" ? STD.READ_DISP : STD.READ_COMPR, inRun);
+      const stdMaj = (d, key) => STD.voteOf(d.all, key, { geo: geoVoteOn() ? d.geo : null, voter: d.voter, tally: CAT.tally });
       const below = (key, min, read) => {
-        // Bản chuẩn (cờ BẬT, model có số của nhóm): giá trị đứng đầu của web/spec-std.js thay lá phiếu số đông.
-        const sg = sx && min ? (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null) : null;
-        if (sg) { const x = SE.stdBelow(sg, min); if (x != null) srcOf[key] = { std: true, win: x, votes: SE.votesOf(sg) }; return x; }
-        const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]), fs = all.filter(([, x]) => x != null && x !== BLOCK), v = fs.map(([, x]) => x);
-        const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null;
+        if (sx && (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null)) {
+          const d = stdAll(key), mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
+          if (r) srcOf[key] = { std: true, ...(r.mj ? { win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : {}) };
+          return r ? r.x : null;
+        }
+        const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null, r = STD.lowOf(all, min, mj);
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
-        if (mj) { const x = mj.group ? dispExact(mj, "min") : mj.win, lo = x < min; if (lo) srcOf[key] = { n: v.length, win: mj.win, votes: mj.votes, ...(mj.group ? { group: mj.group, exact: x } : {}) }; return lo ? x : null; }
         // Normalized: a source giving a figure the layer cannot compare (no unit, cc...) is "Chưa rõ": the row is not left out.
-        const hit = min && v.length && !all.some(([, x]) => x === BLOCK) && v.every((x) => x < min); if (hit) srcOf[key] = { n: v.length, sources: new Set(fs.map(([f]) => `${f.supplierId ?? ""}#${f.n ?? ""}`)).size, ofRow: fs.filter(([f]) => (u.specs || []).includes(f)).length };
-        return hit ? v[0] : null; };
+        if (r) { const fs = all.filter(([, x]) => x != null && x !== BLOCK); srcOf[key] = r.mj ? { n: fs.length, win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : { n: fs.length, sources: new Set(fs.map(([f]) => `${f.supplierId ?? ""}#${f.n ?? ""}`)).size, ofRow: fs.filter(([f]) => (u.specs || []).includes(f)).length }; }
+        return r ? r.x : null; };
       // No displacement given: bore × stroke × cylinders (web/conversions.js displacement), when the sources give them.
       const given = [...rf, ...(u.specs || [])], bs = given.find((f) => f.key === "bore"), z = given.find((f) => f.key === "cyl");
       const nbs = ND && bs && hints.minDisp && !given.some((f) => f.key === "disp") ? nfig(bs, { unit: "mm" }) : null, nz = ND && z && nbs ? nfig(z, {}) : null;
@@ -2300,18 +2284,17 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // sources agree on, is left out (the engine model the HSMT names stays, as for every rule here).
       const traitMake = hints.trait?.engineMake;
       if (traitMake && !(e.make || "").split(" / ").includes(traitMake)) { ruled.push("trait"); why.push(`HSMT ghi ${hints.trait.engineTerms.map((x) => x.term).join(", ")} (đặc thù động cơ ${traitMake}), động cơ ${e.make ? `hãng ${e.make}` : "chưa rõ hãng"}`); }
-      const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c} NCC`).join(", ")})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
+      const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn${srcOf[k].win != null ? `, số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")}` : ""})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
       if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}`); }
       // Past the largest displacement the HSMT allows: by the value the suppliers agree on (majority, voters merged as for
       // the minimum; Khoa 19/11/2026 "có"), else by every source as before.
-      const dhF = hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [], dh0 = dhF.map(([, x]) => x), dh = dh0.filter((x) => x != null && x !== BLOCK);
-      const mjMax = dhF.length && MAJ_KEYS.has("disp") ? majOf(dhF, "disp") : null;
-      // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng.
-      const xMax = mjMax ? dispExact(mjMax, "max") : null;
-      // Bản chuẩn (cờ BẬT, model có số dung tích): mọi giá trị đứng đầu quá trần.
-      const sgMax = sx?.disp && hints.maxDisp ? sx.disp : null, xStd = sgMax ? SE.stdOver(sgMax, hints.maxDisp) : null;
-      const overMax = sgMax ? xStd != null : mjMax ? xMax > hints.maxDisp * 1.005 : dh.length && !dh0.includes(BLOCK) && dh.every((x) => x > hints.maxDisp * 1.005);
-      if (overMax) { score -= 600; ruled.push("maxDisp"); if (sgMax) srcOf.maxDisp = { std: true, win: xStd, votes: SE.votesOf(sgMax) }; else if (mjMax) srcOf.maxDisp = { win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: xMax }; why.push(`dung tích ${sgMax ? xStd : mjMax ? xMax : dh[0]} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
+      // Cờ BẬT + model có số dung tích trong bản chuẩn: lá phiếu từ doc (stdVotes), CÙNG luật.
+      const sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
+      const dhF = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      const mjMax = dhF.length && MAJ_KEYS.has("disp") ? (sdMax ? stdMaj(sdMax, "disp") : majOf(dhF, "disp")) : null;
+      // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng (web/spec-std.js overOf).
+      const over = hints.maxDisp ? STD.overOf(dhF, hints.maxDisp, mjMax) : null;
+      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
       if (cl != null) { score -= 600; ruled.push("cyl"); why.push(`${cl} xi lanh < ${hints.minCyl} HSMT yêu cầu${byMaj("cyl")}`); }
       // The HSMT gives the bare count (cylExact, Khoa 2026-11-17): another count by every source that gives one, the
       // row's own cell first ("12V", "12.V"), is left out too (a 12-cylinder engine for "6 xy lanh"). Sources that
@@ -2321,13 +2304,11 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         const ownC = [...(u.specs || []).filter((f) => f.key === "cyl").map((f) => cnt(f.value)), ...(u.line ? CAT.cellsOf(u.line).filter((c) => /^\s*(?:\d{1,2}\s*[.\-]\s*[VL]|[VL]\s*-?\s*\d{1,2})\s*$/i.test(c)).map(cnt) : [])].filter((x) => x != null);
         // No cell of its own: the engine's count the suppliers agree on by the majority rule, when there is one.
         // Cờ BẬT + model có số xi lanh trong bản chuẩn: giá trị đứng đầu của bản chuẩn thay số đông / mọi nguồn.
-        const sCyl = ownC.length ? null : sx?.cyl || null, offStd = sCyl ? SE.stdCylOff(sCyl, hints.minCyl) : null;
-        if (sCyl) { if (offStd != null) { srcOf.cyl = { std: true, win: offStd, votes: SE.votesOf(sCyl) }; score -= 600; ruled.push("cyl"); why.push(`${offStd} xi lanh, HSMT ghi ${hints.minCyl} xi lanh${byMaj("cyl")}`); } }
-        else {
-        const eMaj = ownC.length ? null : majOf(rf.filter((f) => f.key === "cyl").map((f) => [f, cylOf(f.value, f)]));
-        const cs = ownC.length ? ownC : eMaj ? [eMaj.win] : rf.filter((f) => f.key === "cyl").map((f) => cnt(f.value)).filter((x) => x != null);
-        if (cs.length && cs.every((x) => x !== hints.minCyl)) { if (eMaj) srcOf.cyl = { win: eMaj.win, votes: eMaj.votes }; score -= 600; ruled.push("cyl"); why.push(`${cs[0]} xi lanh, HSMT ghi ${hints.minCyl} xi lanh${byMaj("cyl")}`); }
-        }
+        // Cờ BẬT + model có số xi lanh trong bản chuẩn: lá phiếu từ doc (stdVotes), CÙNG luật (số đông, không có thì mọi số).
+        const sdCyl = ownC.length || !sx?.cyl ? null : stdAll("cyl");
+        const eMaj = ownC.length ? null : sdCyl ? stdMaj(sdCyl, "cyl") : majOf(rf.filter((f) => f.key === "cyl").map((f) => [f, cylOf(f.value, f)]));
+        const cs = ownC.length ? ownC : eMaj ? [eMaj.win] : sdCyl ? sdCyl.all.map(([, x]) => x).filter((x) => x != null) : rf.filter((f) => f.key === "cyl").map((f) => cnt(f.value)).filter((x) => x != null);
+        if (STD.exactOff(cs, hints.minCyl)) { if (eMaj) srcOf.cyl = { ...(sdCyl ? { std: true } : {}), win: eMaj.win, votes: eMaj.votes }; else if (sdCyl) srcOf.cyl = { std: true }; score -= 600; ruled.push("cyl"); why.push(`${cs[0]} xi lanh, HSMT ghi ${hints.minCyl} xi lanh${byMaj("cyl")}`); }
       }
       // The row's prime output (catalog.js reads it from the column titles) below the prime the HSMT asks for.
       const pr = u.power?.prime, mp = hints.minPrime;
@@ -2423,9 +2404,12 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         // Mã có tiền tố nước ("UK 4006-23TAG2A") là mã gốc do NCC ghi kèm nơi sản xuất: dùng số của mã gốc.
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): giá trị đứng
         // đầu của bản chuẩn thay luật "mọi nguồn một số".
-        const sC = sx?.compr && !COMPR_SAME.has(e.key) ? sx.compr : null, offStd = sC ? SE.stdComprOff(sC, hints.compr, sameCompr) : null;
-        const off = sC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
-        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn: ${Object.entries(SE.votesOf(sC)).map(([v, c]) => `${v} × ${c} NCC`).join(", ")}), HSMT ghi ${hints.compr}:1`); }
+        // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): số của doc (NCC
+        // của lượt), CÙNG luật comprOffOf "mọi số là một số đến độ làm tròn, khác số HSMT".
+        const sdC = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
+        const offStd = sdC && STD.comprOffOf(sdC, hints.compr) ? [...new Set(sdC)] : null;
+        const off = sdC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
+        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1`); }
         if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
       }
       // NCC tự ghi nước sản xuất ngay trước mã động cơ ("India 4006-23TAG2A", kaihua n122; Khoa 21/11/2026): nước ngoài nhóm
@@ -3086,15 +3070,15 @@ export async function rowFlagsOf(read) {
 }
 // Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE=1). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
 // lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
-// hạn mà lệch → đường cũ; ca chỉ lệch NCC theo GENBID_STD_STALE, mặc định "old"). `io` thay mọi lần gọi mạng (test).
-// → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
-export async function stdOfRun(all, { local = false, io = null, mode = SE.staleMode(), waitMs, everyMs } = {}) {
+// hạn mà lệch, KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn: K4, Khoa 01/12/2026). `io` thay mọi lần
+// gọi mạng (test). → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
+export async function stdOfRun(all, { local = false, io = null, waitMs, everyMs } = {}) {
   try {
     if (local && !io) return { std: await SE.localSource(all), suppliers: all, note: "" };
     const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const real = { stamp: () => api("kind=specstd-meta"), head: () => api("kind=specstd-meta&head=1"), stamps: () => api("kind=stamps&coll=supplier"), readers: async () => SE.readersOf(),
       load: (stamp) => SE.remoteSource(api, { cacheFile: path.join(DOC_CACHE, "specstd-engine.json"), stamp }), now: () => Date.now(), sleep };
-    const r = await SE.stdForRun(all, { ...real, ...(io || {}) }, { mode, ...(waitMs != null ? { waitMs } : {}), ...(everyMs != null ? { everyMs } : {}) });
+    const r = await SE.stdForRun(all, { ...real, ...(io || {}) }, { ...(waitMs != null ? { waitMs } : {}), ...(everyMs != null ? { everyMs } : {}) });
     if (r.note) console.error(`Bản chuẩn: ${r.note}`);
     return { std: r.std, suppliers: r.suppliers, note: r.note };
   } catch (e) {
@@ -6392,11 +6376,8 @@ export function placesInRow(e, u) {
 export function comprOff(facts, exact) {
   const list = (facts || []).filter((f) => f.key === "compr");
   if (!list.length) return null;
-  const xs = list.map((f) => comprFig(f.value));
-  if (xs.some((v) => v == null)) return null;
-  const vals = [...new Set(xs)];
-  if (vals.some((a) => vals.some((b) => !sameCompr(a, b)))) return null;
-  return vals.some((v) => sameCompr(v, exact)) ? null : list;
+  // Luật ở web/spec-std.js comprOffOf (bản duy nhất, cùng cho đường bản chuẩn của candidates).
+  return STD.comprOffOf(list.map((f) => comprFig(f.value)), exact) ? list : null;
 }
 export function comprChecks(c, reqs, facts = [], { hsmtCompr = null } = {}) {
   for (const r of reqs) {

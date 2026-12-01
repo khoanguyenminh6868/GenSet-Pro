@@ -51,7 +51,7 @@ export default async function handler(req, res) {
   }
   // ?kind=specstd-meta[&head=1]: dấu phiên bản chung của bản chuẩn (spec_std meta:current, suppliers/spec-stamp.mjs) cho bot
   // (suppliers/stamp-gate.mjs, Q1 bước 5). Cùng ingest token; đọc bằng khoá dịch vụ như kind=docs. Chưa có dấu → null.
-  // ?kind=specstd&part=engine&fields=a,b[&has=a][&sup=1][&from=N]: doc bản chuẩn cho bot (suppliers/std-engine.mjs remoteSource,
+  // ?kind=specstd&part=engine&fields=a,b[&has=a][&sup=1][&vote=1][&from=N]: doc bản chuẩn cho bot (suppliers/std-engine.mjs remoteSource,
   // Gợi ý cấu hình đọc bản chuẩn sau cờ GENBID_STD_ENGINE). CÙNG luật truy vấn / cắt mục với api/specstd.js của trang (queryOf,
   // rowOf; không `full`), đọc bằng khoá dịch vụ như kind=docs; trang 1000 dòng theo id.
   if (req.query?.kind === "specstd") {
@@ -62,7 +62,7 @@ export default async function handler(req, res) {
       if (!r.ok) throw new Error(`read ${r.status}`);
       const rows = await r.json();
       if (!Array.isArray(rows)) throw new Error("read body");
-      return res.json(rows.map((x) => stdRowOf(x, q.fields, false, q.sup)));
+      return res.json(rows.map((x) => stdRowOf(x, q.fields, false, q.sup, q.vote)));
     } catch (e) { return res.status(502).json({ error: e.message }); }
   }
   if (req.query?.kind === "specstd-meta") {

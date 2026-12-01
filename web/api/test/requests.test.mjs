@@ -352,4 +352,10 @@ test("kind=specstd (bot, Gợi ý đọc bản chuẩn): cùng queryOf / rowOf v
   assert.equal(new URLSearchParams(c.search).get("part"), "eq.engine");
   r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders" });
   assert.equal(r.jsonBody[0].fields.cylinders[0].ids, undefined, "không sup=1 thì không trả ids");
+  // vote=1 (K2): cờ lá phiếu của Gợi ý (copy / geoBad / geoOk), không thì không trả.
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? Response.json([{ id: "engine:K", hash: "h", f_cylinders: [{ ...item, geoBad: ["a"], geoOk: ["b"] }] }]) : null);
+  r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders", sup: "1", vote: "1" });
+  assert.deepEqual(r.jsonBody[0].fields.cylinders[0], { value: 6, unit: null, cond: null, missing: [], suppliers: 2, ids: ["a", "b"], geoBad: ["a"], geoOk: ["b"] });
+  r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders", sup: "1" });
+  assert.equal(r.jsonBody[0].fields.cylinders[0].geoBad, undefined);
 });
