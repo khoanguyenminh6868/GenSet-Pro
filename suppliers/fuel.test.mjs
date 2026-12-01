@@ -86,9 +86,11 @@ test("fuel đi tới uses của build() ở mức DÒNG", () => {
   const uses = cat.engines.flatMap((e) => e.uses).filter((u) => u.n >= 115 && u.n <= 118);
   assert.equal(uses.length, 42);
   assert.ok(uses.every((u) => u.fuel === "gas" && u.fuelFrom === "M" && typeof u.fuelWhy === "string"));
-  // bảng khác của cùng NCC (diesel, không dấu hiệu): uses không có trường
+  // bảng khác của cùng NCC (diesel, không dấu hiệu): uses không có trường, trừ động cơ Volvo Penta có trong tờ hãng ghi
+  // "Fuel type | Diesel/HVO" theo cột (nhien-lieu-p1-p2, Khoa 01/12/2026: diesel mức D)
   const other = cat.engines.flatMap((e) => e.uses).filter((u) => u.n < 115);
-  assert.ok(other.length && other.every((u) => u.fuel === undefined));
+  assert.ok(other.length && other.every((u) => u.fuel === undefined || u.fuel === "diesel" && u.fuelFrom === "D" && /Volvo Penta/.test(u.fuelWhy)));
+  assert.ok(other.some((u) => u.fuel === undefined));
 });
 
 test("COP / Continuous không là prime (agg-fuzhou n115–118: cột \"COP (kVA/kW)\"; hosem-power n112: dòng nhãn \"Continuous Power\")", () => {
