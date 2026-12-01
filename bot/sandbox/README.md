@@ -25,6 +25,10 @@ Tệp: `setup-sandbox.sh` (Wine + VNeGP Agent bản Windows, Chrome, pwsh, Claud
   `ANTHROPIC_API_KEY`, `GITHUB_TOKEN` (hoặc `GH_BOT_TOKEN` nếu đặt). Thêm `CLAUDE_CODE_OAUTH_TOKEN` (gói tháng) và
   `FIRECRAWL_KEY` trên Vercel nếu muốn bot sandbox dùng (Khoa đặt; Claude không đặt token). `FIRECRAWL_KEY_2` (Khoa
   24/11/2026) là khoá dự phòng của tài khoản Firecrawl khác: chỉ dùng khi khoá chính trả 402 (hết credit).
+- Cờ `GENBID_STD_ENGINE` (Gợi ý cấu hình đọc bản chuẩn, bước 5; soát #1299 A5): sandbox chạy cùng `config-bot.mjs` với máy
+  Windows nên phải cùng cờ, kẻo cùng gói ra kết quả khác tuỳ máy. `_sandbox.js botEnv` truyền biến Vercel cùng tên khi có;
+  `start-bot.sh` mặc định `0` = TẮT (như máy Windows chưa đặt biến người dùng). Bật cờ ở máy Windows thì đặt cả biến Vercel
+  `GENBID_STD_ENGINE=1` (chưa ai đặt; bật là việc của Khoa). `start-bot.sh` mới chạy từ lần khởi động sandbox sau (mục dưới).
 - Gemini cho bản dịch (Khoa 17/11): `start-bot.sh` cài `agy` nếu chưa có. Đăng nhập Google MỘT LẦN trong sandbox (đang chạy):
   `vercel sandbox connect genbid-bot --project genset-pro-web --scope khoanguyenminh6868-3812`, chạy `~/.local/bin/agy`, mở link
   đăng nhập, xong thì thoát. Lưu ở `~/.config/antigravity` (tệp, không keyring), giữ qua snapshot. Chép `~/.gemini/oauth_creds.json`

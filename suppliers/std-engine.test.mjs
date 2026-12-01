@@ -295,5 +295,47 @@ test("lượt: nhớ kết quả cổng (mục 1) — cùng dữ liệu thì kh�
   const second = await stdOfRun(SUPS, { io: iw2, memo: w });
   assert.equal(second.std, null);
   assert.equal(iw.elapsed(), 20 * 60 * 1000, "hết ngân sách của lượt: không chờ thêm");
-  assert.match(second.note, /đang được đăng lại hoặc lần đăng gần nhất chưa xong; lượt bot này đã chờ đủ 20 phút ở gói trước nên không chờ thêm$/);
+  assert.match(second.note, /đang được đăng lại hoặc lần đăng gần nhất chưa xong; lượt bot này đã chờ 20 phút ở gói trước \(tối đa 20 phút mỗi lượt bot\) nên không chờ thêm$/);
+});
+
+// A1 (soát #1299, 01/12/2026): kết quả KHÔNG dùng được không được nhớ cho cả lượt bot. Gói sau (cùng dữ liệu) quyết lại; gói chạy
+// song song trong lúc đang quyết vẫn dùng chung MỘT Promise; ngân sách chờ vẫn cộng dồn.
+test("lượt (A1): đọc dấu lỗi thoáng qua ở gói 1 → gói 2, 3 cùng dữ liệu đọc lại và dùng được bản chuẩn", async () => {
+  const memo = SE.runMemo();
+  let n = 0, loads = 0;
+  const io = fakeIo({ stamp: async () => { if (++n <= 2) throw new Error("kind=specstd-meta: HTTP 502"); return STAMP; }, load: async () => { loads++; return STD; } });
+  const one = await stdOfRun(SUPS, { io, memo });
+  assert.equal(one.std, null, "gói 1: đọc lỗi cả lần thử lại → đường cũ");
+  assert.equal(n, 2);
+  const [two, three] = await Promise.all([stdOfRun(SUPS, { io, memo }), stdOfRun(SUPS, { io, memo })]);
+  assert.equal(two.std, STD, "gói 2: không dùng lại kết quả lỗi đã nhớ");
+  assert.equal(three.std, STD);
+  assert.equal(n, 3, "gói 2 và 3 chạy song song: MỘT lần đọc dấu");
+  assert.equal(loads, 1);
+  // Kết quả dùng được thì vẫn nhớ: gói 4 không đọc lại.
+  const four = await stdOfRun(SUPS, { io, memo });
+  assert.equal(four.std, STD);
+  assert.equal(n, 3);
+});
+
+test("lượt (A1): 'writing' 20 phút ở gói 1, đăng xong sau đó → gói sau dùng bản chuẩn; câu 'chờ … vẫn chưa xong' không lặp cho gói không chờ", async () => {
+  const memo = SE.runMemo();
+  let done = false;
+  const io = fakeIo({ stamp: async () => (done ? STAMP : { ...STAMP, state: "writing" }) });
+  const one = await stdOfRun(SUPS, { io, memo });
+  assert.equal(one.std, null);
+  assert.match(one.note, /chờ 20 phút vẫn chưa xong$/);
+  assert.equal(io.elapsed(), 20 * 60 * 1000);
+  // Gói 2, vẫn writing: không chờ thêm (hết ngân sách), câu nói đúng là đã chờ ở gói trước.
+  const two = await stdOfRun(SUPS, { io, memo });
+  assert.equal(two.std, null);
+  assert.equal(io.elapsed(), 20 * 60 * 1000);
+  assert.doesNotMatch(two.note, /vẫn chưa xong$/);
+  assert.match(two.note, /đã chờ 20 phút ở gói trước/);
+  // Lượt đăng xong: gói 3 đọc lại, dùng bản chuẩn, không chờ.
+  done = true;
+  const three = await stdOfRun(SUPS, { io, memo });
+  assert.equal(three.std, STD);
+  assert.equal(three.note, "");
+  assert.equal(io.elapsed(), 20 * 60 * 1000);
 });
