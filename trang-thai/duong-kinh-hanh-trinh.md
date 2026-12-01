@@ -1,8 +1,8 @@
-- 01/12/2026 12:50 UTC: XONG luật chung đường kính × hành trình ghi hai cột / hai dòng nhãn (`boreStroke`, web/catalog.js).
-- Nhánh `duong-kinh-hanh-trinh`, đầu nhánh fc73d31b (từ main 86ae259a), đã push, CHƯA mở PR (chờ điều phối báo; khi mở phải gộp lại main vì #1294 / #1295 / #1297 cùng sửa catalog.js).
-- Đo mọi bản ghi: 872 đổi (511 ∅ → cặp, 361 đường kính đơn → cặp), 19 NCC, 0 giá trị cũ đổi / mất, đảo vai 0 → 0.
+- 01/12/2026 13:05 UTC: XONG luật chung đường kính × hành trình ghi hai cột / hai dòng nhãn (`boreStroke`, web/catalog.js); đã gộp main mới theo tin điều phối.
+- Nhánh `duong-kinh-hanh-trinh`, đầu nhánh f7d4569a (đã gộp origin/main 155604fa: #1294, #1290, #1296, không xung đột), đã push, CHƯA mở PR (còn #1295 / #1297 cùng sửa catalog.js).
+- Đo lại trên main 155604fa, mọi bản ghi: 872 đổi (511 ∅ → cặp, 361 đường kính đơn → cặp), 19 NCC, 0 giá trị cũ đổi / mất, đảo vai 0 → 0 (y hệt lần đo trước).
 - Hình học 724 động cơ: khớp 315, lệch > 5 % 7 (nguồn sai, chỉ báo), thiếu 402. build(): 93 khoá mới có số; candidates 6 gói giả không đổi.
-- Kiểm: verify 0 lỗi, quality --check đạt (chỉ sửa mục bore baseline), spec-standard-check 0 lỗi, test suppliers 2.129/2.131 (2 skip), web 220/220, bot 183/183. Chưa CI.
+- Kiểm sau gộp: verify 0 lỗi, quality --check đạt (chỉ sửa mục bore baseline), spec-standard-check 0 lỗi, test suppliers 2.165/2.167 (2 skip), web + bot 421/421. Chưa CI.
 - Báo cáo: `nghiem-thu/duong-kinh-hanh-trinh.md` + `.tsv` + `-build.tsv` + `-dang.tsv`; script `dau-vao/duong-kinh-hanh-trinh/`.
 - Chờ Khoa 5 câu (đề xuất trong báo cáo): lượt đi đi tiếp sau cột đường kính; inch trơn (công thức mới); ô mm + inch; ô "xi lanh-d×s"; bỏ bore khối victory n114.
 - Cần đo top 30 khi mở PR (kỳ vọng đổi rất ít, chỉ 12 khoá nêu trong báo cáo). Bị chặn: không.
