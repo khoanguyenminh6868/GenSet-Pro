@@ -26,7 +26,7 @@ test("N1: dung tích lệch hình học của CHÍNH dòng, không NCC khác ghi
   }
   // depco n2383 (bảng nhãn): 8 xi lanh × 150 × 150 = 21.21 L, ghi 31.8; NCC khác ghi 8 xi lanh (không phải ô xi lanh sai)
   const d = eng("depco-power", 2383).find((r) => r.model === "8M33G800/6");
-  assert.equal(spec(d, "disp"), undefined); assert.equal(spec(d, "cyl"), "8"); assert.equal(spec(d, "bore"), "150 X 150");
+  assert.equal(spec(d, "disp"), undefined); assert.equal(spec(d, "cyl"), "8"); assert.equal(spec(d, "bore"), undefined); // bore bỏ thêm 01/12/2026 (dong-nghi-sai B01)
 });
 
 test("N1b: dung tích của dòng khớp ≥ 2 NCC khác, đường kính của dòng sai → bỏ riêng đường kính, giữ dung tích", () => {
@@ -99,7 +99,7 @@ test("Gỡ sau soát độc lập (#1293): 29 dòng N1 đọc như main, dung t�
   // 10 mục dung tích của dòng mới là ô đúng (đường kính × hành trình nghi sai, để lượt sau); 19 mục thiếu căn cứ
   const keep = [["depco-power", 2165, "DPK-DX-60", "4D35ZD"], ["depco-power", 2574, "DPK-DX-28", "A495BD"], ["huipu-power", 103, "HP-C2000", "OSK60G21"],
     ["kangwo-guangdong", 104, "GKW-80GF", "110AC-44TAG2"], ["yunding-jiangsu", 2007, "YDS-64GF", "4ZTAA3.5-G31"], ["haifeng-taizhou", 2010, "HF-30GF", "WP2.3D36E200"],
-    ["huipu-power", 101, "HP-Z640", "HPV660D"], ["huipu-power", 104, "HP-W50", "WP4.1D50E2"], ["kangwo-guangdong", 110, "GKW-10GF", "S1100M"], ["hanyang-weifang", 120, "HY-150GF", "R6108ZLD"]];
+    ["huipu-power", 101, "HP-Z640", "HPV660D"], ["huipu-power", 104, "HP-W50", "WP4.1D50E2"], ["hanyang-weifang", 120, "HY-150GF", "R6108ZLD"]];
   for (const [id, n, g, m] of keep) {
     const e = eng(id, n).find((r) => r.genset === g && r.model === m);
     assert.ok(e, `${id} ${g}`);

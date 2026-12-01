@@ -470,6 +470,11 @@
     if (/^\d+(?:[.,]\d+)?\s*(?:[+/]\s*\d+(?:[.,]\d+)?\s*)*\(?\s*(k\s?w|w|g\s?\/\s?k?w\s?\.?h|kg\/h|hz|v)\s*\)?$/i.test(s) || /^\d+(?:[.,]\d+)?\s?(hz|v)\s?\//i.test(s)) return false;
     return true;
   }
+  // dong-nghi-sai (Khoa 01/12/2026, Q9 luật E; test `suppliers/dong-nghi-sai.test.mjs`): a cell of a spec table that is an API oil
+  // grade / viscosity ("CF-40 15W", "15W-40"), a figure with a pressure or voltage unit ("10 KPa", "1-4bar") or a supply
+  // ("DC 24V") is never a model. Used ONLY where the row-table branch of `fromSupplier` picks the model cells (`codes`): liangdi n101–
+  // n104 (the label | value rows of the table hold "润滑油规格、等级 | CF-40 15W"), repower-gas "1-4bar", sunkings n109 "DC 24V".
+  const JUNK_CELL = /^C[DEFHIJK][-\s]?\d{1,2}(?:\s+\d{1,2}W(?:-\d{1,2})?)?$|^S[JLMN]\s+\d{1,2}W(?:-\d{1,2})?$|^\d{1,2}W(?:-\d{1,2})?$|^\d+(?:\.\d+)?\s*(?:kpa|mpa|bar|psi|v|vdc)$|^(?:dc|ac)\s?\d+\s?v$|^\d+\s*-\s*\d+\s*bar$/i;
   const brandIn = (text, list) => {
     const hit = [];
     for (const [re, name] of list) if (re.test(text) && !hit.includes(name)) hit.push(name);
@@ -1253,7 +1258,7 @@
   // no heavy fuel / dual fuel ("380cSt HFO", "LDO/MDO", "Dual fuel"), no consumption / tank / level words. HVO counts as diesel
   // ("Diesel/HVO"). Used ONLY to give diesel when the table bears no gas / gasoline sign at all (`gasSign`); the old reading of
   // `fuelCells` (a diesel value only cancels gas) is untouched. A title "Diesel Generator" (level T) is NOT a source of diesel.
-  const FUEL_KIND_LABEL = /^(?:fuel(?:\s*(?:type|grade|spec(?:ification)?s?))?|type\s*of\s*fuel|燃料(?:种类|类型)?|燃油(?:种类|类型|规格|牌号|标号|等级|规格、等级)|kraftstoff(?:art)?|nhiên liệu|loại nhiên liệu|carburante\s*fuel|combustible)$/i;
+  const FUEL_KIND_LABEL = /^(?:fuel(?:\s*(?:type|grade|brand|spec(?:ification)?s?))?|type\s*of\s*fuel|燃料(?:种类|类型)?|燃油(?:种类|类型|规格|牌号|标号|等级|规格、等级)|kraftstoff(?:art)?|nhiên liệu|loại nhiên liệu|carburante\s*fuel|combustible)$/i;
   // "bi fuel" / "dual fuel" written apart too: `urlText` turns "-" into a space (".../bi-fuel-kit" -> "bi fuel kit").
   const F_OTHER_FUEL = /\bHFO\b|heavy\s*fuel|fuel\s*oil|\b(?:MDO|LDO|M\.D\.O|H\.F\.O)\b|\bcSt\b|dual[\s-]*fuel|\bbi[\s-]*fuel|双燃料|两用燃料|重油|hydrogen|ammonia|methanol|ethanol|kerosene|crude\s*oil/i;
   const F_NOT_KIND = /consum|耗|\bl\s*\/\s*h|g\s*\/\s*kw|\btank\b|\blevel\b|\bpump\b|\bfilter\b|\brelay\b|system|injection|箱|泵|滤|%/i;
@@ -1814,6 +1819,12 @@
         });
         return;
       }
+      // dong-nghi-sai (Khoa 01/12/2026, Q9 luật G; shengdong-dongying n101 "1FC6系列、JFG系列三相交流同步发电机"): an engine maker's table whose
+      // title names an alternator (发电机 / alternator) and says nothing of an engine / set (柴油机 / 发动机 / engine / 机组 / genset)
+      // is the maker's alternator list: its first cell is an alternator, not an engine, so no record is read from it.
+      if (s.role === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
+        note(t, ti, null, "bảng đầu phát của hãng động cơ: không đọc như động cơ", titleHead); return;
+      }
       const makesFor = (kind, rowText, brandCell, model = "") => {
         const list = kind === "engine" ? ENGINE_BRANDS : ALT_BRANDS, makes = [];
         const cell = brandCell ? brandIn(brandCell, kind === "engine" ? list : ALT_CELL_BRANDS) : [];
@@ -1989,7 +2000,7 @@
         const twinRow = cells.some((c) => twinCell(c));
         if (twinRow && TWIN_ENGINE_SUPPLIERS.includes(s.id)) cells.forEach((c, i) => { const m = twinCell(c); if (m) { twin.push({ i, units: +m[1], text: c }); cells[i] = m[2]; } });
         // A kVA / kW misread with a look-alike letter ("3S0", "312.S" in vantek) is a figure, not a model (ocrFig).
-        const codes = cells.map((c, i) => (!ocrFig(cells, i) && (isCode(c) || brandedCode(c, ENGINE_BRANDS) || brandedCode(c, ALT_BRANDS)) ? i : -1)).filter((i) => i >= 0);
+        const codes = cells.map((c, i) => (!ocrFig(cells, i) && !JUNK_CELL.test(c.trim()) && (isCode(c) || brandedCode(c, ENGINE_BRANDS) || brandedCode(c, ALT_BRANDS)) ? i : -1)).filter((i) => i >= 0);
         if (!codes.length) return;
         // Other suppliers (tecnogen "2 x TAD1641GE", green-power "2X DC13 505A AE"): the row gives nothing, as before (tests s6-tecnogen-cyl, bang-r1).
         if (twinRow && !twin.length) { note(t, ti, ri, "tổ máy nhiều động cơ", line); return; }
@@ -3419,8 +3430,77 @@
       [115, "QTA10V-EG1670C", "| QTA10V-EG1670C | 1670 | 1520 | 1500/1875 | 1350/1688 | V10 | 53.8 | 4732 | 344", "4732"]].map(([n, genset, line, from]) => (
       { supplierId: "googol", n, genset, line, act: "dropspec", keys: ["weight"], from, khoa: "Khoa chốt 30/11/2026", why: `[googol n${n}] cột "Weight (kg)" là khối lượng ĐỘNG CƠ (Khoa chốt 30/11/2026, K4), không phải tổ máy; bộ trường chưa có khối lượng động cơ nên bỏ khỏi khối lượng tổ máy` })),
   ];
+  // dong-nghi-sai (chủ dự án quyết 01/12/2026, báo cáo `dieu-phoi\nghiem-thu\dong-nghi-sai.md` + `.tsv`, Q2 / Q4 / Q6 / Q7 / Q8;
+  // test `suppliers/dong-nghi-sai.test.mjs`, báo cáo `sua-dong-nghi-sai.md`): block of its own, applied after ROW_EXCEPTIONS and
+  // DISP_EXCEPTIONS with the same matching (NCC + n + genset / model + a line of the source word for word). Not a rule.
+  // Left as the source has it, on purpose (a row that contradicts itself with no cell known to be the wrong one): depco n2165 /
+  // n2166 4D35ZD (Q1), depco n2595 S8000AM1.S550 (Q3), huipu n101 HP425D / HP441D (Q5).
+  const DONG_NGHI_SAI = (() => {
+    const K = "chủ dự án 01/12/2026";
+    const dep = (n, genset, model, bore, stroke, keys, why) => ({ supplierId: "depco-power", n, genset, line: `| Cylider arrangemant | IN-LINE | Bore and Stroke(mm) | ${bore} X ${stroke}`, act: "dropspec", keys, khoa: K, why: `[depco-power n${n} ${model}] ${why}: bỏ riêng ${keys.includes("cyl") ? "số xi lanh và " : ""}đường kính × hành trình, giữ dòng` });
+    const drop = (supplierId, n, who, line, keys, why) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys, khoa: K, why: `[${supplierId} n${n}] ${why}` });
+    const mb = (line, keys, why) => ({ supplierId: "mingbang-mbkl", n: 125, genset: line.split("|")[2].trim(), line, act: "dropspec", keys, khoa: `${K} (Q4)`, why: `[mingbang-mbkl n125] ${why}` });
+    const mbBore = "nguồn ghi 105*127 / 100*127 (4 xi lanh, 3,3–6,0 L) cho Volvo Penta 6 xi lanh 12,8–16,1 L; cyl và disp của dòng đã bỏ (quyết định 20/11/2026), đường kính × hành trình cùng khối số sai: bỏ riêng đường kính × hành trình";
+    const dn = "nguồn ghi 110 X 115 × 6 = 6,56 L nhưng dung tích 7,13 L (uleengen n135 / n138 ghi 110*125, 6 xi lanh, 7.13 L cho CA6DF2-21D): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303";
+    const honto = (supplierId, n, genset, line, from, to) => ({ supplierId, n, genset, line, act: "fixspec", khoa: `${K} (Q7)`,
+      why: `nguồn ghi ${from} cho Perkins 1104C-44TAG1 (4 xi lanh, 4,4 L): 105×127×4 = 4,40 L và 4 NCC khác ghi 105×127 cho đúng mã: sửa thành ${to}`,
+      fixes: [{ key: "bore", from, to, why: "1104C-44TAG1: 105×127×4 = 4,40 L khớp 4.4 của dòng; hanyang-weifang n101, mingbang-mbkl n126, weiman-fujian n111, yingtai-jiangsu n104 ghi 105*127 / 105×127 / 105x127 cho đúng mã, không NCC nào ngoài ba bảng chép nhau (honto n101, jianghao n101, kangwo n104) ghi 100×127", src: "suppliers/cn: hanyang-weifang n101 '| HY-64 | 1104C-44TAG1 | 72 | 79 | 4 | 105*127 | 4.4', mingbang-mbkl n126 '| 13 | MB-P64 | 80 | 64 | 88 | 70 | 1104C-44TAG1 | 4 | 4.4 | 105*127', weiman-fujian n111, yingtai-jiangsu n104 '| 1104C-44TAG1 | 4 | 105x127 | 4.4'" }] });
+    const vp = ["| TPD86V6 | 86 | 69 | 95 | 75 | TAD530GE | 2080×940×1550 | 1290", "| TPD105V6 | 105 | 84 | 115 | 92 | TAD531GE | 2080×940×1550 | 1350",
+      "| TPD131V6-1 | 131 | 105 | 144 | 116 | TAD532GE | 2080×940×1550 | 1350", "| TPD131V6-2 | 131 | 105 | 144 | 116 | TAD730GE | 2410×930×1550 | 1720",
+      "| TPD160V6 | 160 | 128 | 176 | 140 | TAD731GE | 2410×930×1550 | 1760", "| TPD198V6 | 198 | 159 | 218 | 175 | TAG732GE | 2410×930×1550 | 1760",
+      "| TPD224V6 | 224 | 179 | 246 | 197 | TAD733GE | 2600×1050×1670 | 1800", "| TPD258V6 | 258 | 207 | 285 | 228 | TAD734GE | 2650×1120×1670 | 2000",
+      "| TPD340V6 | 340 | 273 | 375 | 300 | TAD1341GE | 2950×1120×1788 | 2500", "| TPD400V6 | 400 | 321 | 440 | 353 | TAD1342GE | 3130×1120×1850 | 2900",
+      "| TPD410V6 | 410 | 328 | 451 | 360 | TAD1343GE | 3130×1120×1788 | 3050", "| TPD455V6 | 455 | 364 | 500 | 400 | TAD1344GE | 3130×1120×1788 | 3100",
+      "| TPD460V6 | 460 | 368 | 506 | 404 | TAD1345GE | 3205×1120×1850 | 3300", "| TPD505V6 | 505 | 404 | 555 | 444 | TAD1640GE | 3300×1275×2050 | 3700",
+      "| TPD570V6 | 570 | 456 | 627 | 501 | TAD1641GE | 3300×1275×2050 | 3700", "| TPD625V6 | 625 | 500 | 688 | 550 | TAD1642GE | 3300×1275×2050 | 3880",
+      "| TPD688V6 | 688 | 550 | 756 | 605 | TWD1643GE | 3410×1400×2100 | 4400"];
+    return [
+      // Q4 / depco / haifeng / huipu / yunding / kangwo: `dropspec` of the figure that contradicts the row itself (A, B groups of the report).
+      dep(2574, "DPK-DX-28", "A495BD", "90", "105", ["bore"], "90 X 105 × 4 = 2,67 L nhưng dung tích 2,98 L; depco n2169 (cùng NCC, cùng mã) ghi 95 X 105, 4 xi lanh, 2,98 L"),
+      dep(2300, "DPK-DFAW-180", "CA6DF2-21D", "110", "115", ["bore"], dn),
+      dep(2303, "DPK-DFAW-120", "CA4DF2-14D", "110", "115", ["bore"], "nguồn ghi 110 X 115 × 4 = 4,38 L nhưng dung tích 4,75 L (uleengen n135 / n138 ghi 110*125, 4 xi lanh, 4.75 L cho CA4DF2-14D): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303"),
+      dep(2301, "DPK-DFAW-150", "CA6DF2-18D", "110", "115", ["cyl", "bore"], `${dn}; ô Cylinder ghi 4 cho động cơ 6 xi lanh (dung tích 7,13 L)`),
+      dep(2302, "DPK-DFAW-130", "CA6DF2D-16D", "110", "115", ["cyl", "bore"], `${dn}; ô Cylinder ghi 4 cho CA6DF2D-16D (6 xi lanh: mecca-power ghi 6,560 L)`),
+      dep(2299, "DPK-DFAW-227", "CA6DL1-27D", "110", "115", ["bore"], "nguồn ghi 110 X 115 × 6 = 6,56 L nhưng dung tích 7,13 L (uleengen n135 / n138 ghi 110*135, 6 xi lanh, 7.7 L cho đúng mã): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303"),
+      dep(2312, "DPK-DFAW-44", "4DW92-45D-HMS20W", "102", "118", ["bore"], "nguồn ghi 102 X 118 × 4 = 3,86 L nhưng dung tích 2,54 L (đường kính × hành trình chép từ nhóm 4DX2x)"),
+      dep(2383, "DPK-DB-1000", "8M33G800/6", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (weichai-power n132 / weichai-heavy-machinery n118 ghi 150×185, 8 xi lanh)"),
+      dep(2407, "DPK-DB-1000", "8M33G1000/5", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (cùng bảng với n2383)"),
+      drop("haifeng-taizhou", 2010, "g:HF-30GF", "| HF-30GF | 37.5 | 30 | WP2.3D36E200 | 4L | 102/118 | 2.3 | 235 | 1600*650*1180 | 800", ["bore"], "nguồn ghi 102/118 × 4 = 3,86 L nhưng dung tích 2,3 L: bỏ riêng đường kính × hành trình"),
+      drop("haifeng-taizhou", 2010, "g:HF-50GF", "| HF-50GF | 62.5 | 50 | WP2.3D58E200 | 4L | 105/118 | 2.3 | 210 | 2000*800*1600 | 1050", ["bore"], "nguồn ghi 105/118 × 4 = 4,09 L nhưng dung tích 2,3 L: bỏ riêng đường kính × hành trình"),
+      // Q6: 4L, 105/130 = 4,50 L, dung tích ghi 6,75 L (số của hàng HF-125GF 6L kề trên); không bỏ xi lanh.
+      drop("haifeng-taizhou", 2010, "g:HF-100GF", "| HF-100GF | 125 | 100 | WP4D118E200 | 4L | 105/130 | 6.75 | 200 | 2350*900*1800 | 1640", ["disp"], "(Q6) nguồn ghi 4L, 105/130 (= 4,50 L) và 6,75 L (= số của 6 xi lanh): chỉ bỏ dung tích, giữ xi lanh và đường kính × hành trình"),
+      drop("yunding-jiangsu", 2007, "g:YDS-64GF", "| YDS-64GF | 64 | 80 | 115.2 | 4ZTAA3.5-G31 | 4 | 98*105 | 3.5 | 7 | 217 | 1700*600*1200 | 800", ["bore"], "nguồn ghi 98*105 × 4 = 3,17 L nhưng dung tích 3,5 L: bỏ riêng đường kính × hành trình"),
+      // Q2: huipu OSK60G21 159*159 × 16 = 50,5 L, ghi 60,2 L (cùng bảng G3 / G4 ghi 159*190); không fixspec thành 159*190.
+      drop("huipu-power", 103, "g:HP-C2000", "| HP-C2000 | 1700 | 2000 | OSK60G21 | 16 | 159*159 | 60.2 | 412 | 420 | 378.5 | 6175*2286*2537 | 16210", ["bore"], "(Q2) nguồn ghi 159*159 × 16 = 50,5 L nhưng dung tích 60,2 L; không NCC nào khác ghi đúng mã OSK60G21: bỏ riêng đường kính × hành trình, không sửa thành 159*190"),
+      // kangwo n110: cột dung tích lặp 1.63 (S195M 0,82 L, S1100M 0,90 L, S1110M 1,09 L theo hình học).
+      drop("kangwo-guangdong", 110, "g:GKW-8GF", "| GKW-8GF | 8 | 10 | 14.4 | S195M | 1 | 95/115 | 1.63 | 265.2 | 1150*650*900 | 330", ["disp"], "cột dung tích ghi 1.63 lặp cho ba động cơ: 95/115 × 1 = 0,82 L: bỏ riêng dung tích"),
+      drop("kangwo-guangdong", 110, "g:GKW-10GF", "| GKW-10GF | 10 | 12.5 | 18 | S1100M | 1 | 100/115 | 1.63 | 265.2 | 1200*650*900 | 340", ["disp"], "cột dung tích ghi 1.63 lặp cho ba động cơ: 100/115 × 1 = 0,90 L: bỏ riêng dung tích"),
+      drop("kangwo-guangdong", 110, "g:GKW-12GF", "| GKW-12GF | 12 | 15 | 21.6 | S1110M | 1 | 110/115 | 1.63 | 265.2 | 1200*650*900 | 350", ["disp"], "cột dung tích ghi 1.63 lặp cho ba động cơ: 110/115 × 1 = 1,09 L: bỏ riêng dung tích"),
+      // Q4 mingbang n125: MB-V150 (TAG732GE, 3 xi lanh theo 3,3 L nhưng 4 ô) bỏ cyl + disp + bore; hàng 8–15 bỏ bore (cyl / disp đã bỏ 20/11/2026).
+      mb("| 5 | MB-V150 | 188 | 150 | 206 | 165 | TAG732GE | 4 | 3.3 | 105*127 | 37.7 | 3300×1400×1940", ["cyl", "disp", "bore"], "nguồn ghi 4 xi lanh, 3,3 L (= 3 xi lanh × 105*127) cho Volvo Penta TAG732GE: bỏ xi lanh, dung tích, đường kính × hành trình"),
+      mb("| 8 | MB-V252 | 315 | 252 | 347 | 277 | TAD1341GE | 4 | 3.3 | 105*127 | 61.7 | 4000×1800×2300", ["bore"], mbBore),
+      mb("| 9 | MB-V280 | 350 | 280 | 385 | 308 | TAD1342GE | 4 | 3.3 | 105*127 | 76.9 | 4000×1800×2300", ["bore"], mbBore),
+      mb("| 10 | MB-V300 | 375 | 300 | 413 | 330 | TAD1343GE | 4 | 4.4 | 105*127 | 69.9 | 4000×1800×2300", ["bore"], mbBore),
+      mb("| 11 | MB-V320 | 400 | 320 | 440 | 352 | TAD1344GE | 4 | 4.4 | 105*127 | 76.9 | 4300×2100×2500", ["bore"], mbBore),
+      mb("| 12 | MB-V360 | 450 | 360 | 495 | 396 | TAD1345GE | 4 | 4.4 | 105*127 | 93.2 | 4300×2100×2500", ["bore"], mbBore),
+      mb("| 13 | MB-V400 | 500 | 400 | 550 | 440 | TAD1641GE | 4 | 4.4 | 105*127 | 91.9 | 4500×2100×2600", ["bore"], mbBore),
+      mb("| 14 | MB-V480 | 600 | 480 | 660 | 528 | TAD1642GE | 4 | 4.4 | 105*127 | 118.4 | 4700×2100×2600", ["bore"], mbBore),
+      mb("| 15 | MB-V500 | 625 | 500 | 688 | 550 | TWD1643GE | 4 | 6.0 | 100*127 | 69.9 | 4700×2100×2600", ["bore"], mbBore),
+      // Q7 aosif QSK38-G29 / G31: 159x159 × 12 = 37,88 L khớp 37,7 / 38 L; ô xi lanh ghi 16. Chỉ tide-power và voltgent (2 NCC khác) ghi 12 cho
+      // đúng mã G31, không đủ ≥ 3 để `fixspec` → `dropspec` xi lanh cả ba dòng.
+      drop("aosif", 1058, "m:QSK38-G29", "| No. of cylinder | 16", ["cyl"], "(Q7) nguồn ghi 16 xi lanh, 159x159 (= 12 xi lanh 37,88 L khớp 37.7 L): bỏ riêng số xi lanh"),
+      drop("aosif", 102, "g:AC1400", "| AC1400 | 1273/1018 | 1400/1120 | QSK38-G29 | 273 | 16V | 38 |", ["cyl"], "(Q7) nguồn ghi 16V cho QSK38-G29 dung tích 38 L (= 12 xi lanh × 159 × 159): bỏ riêng số xi lanh"),
+      drop("aosif", 1060, "m:QSK38-G31", "| No. of cylinder | 16", ["cyl"], "(Q7) nguồn ghi 16 xi lanh, 159x159, 37.7L (= 12 xi lanh): chỉ 2 NCC khác (tide-power n2001 '12V/TCW', voltgent n1029 '12-V') ghi 12 cho đúng mã, không đủ 3 để sửa: bỏ riêng số xi lanh"),
+      // Q7 fixspec: honto BC-64GF / jianghao JHP-64GF 1104C-44TAG1, 100×127 → 105×127 (4 NCC khác ghi đúng mã). kangwo n104 đã có dropspec bore (N1b).
+      honto("honto-power", 101, "BC-64GF", "| BC-64GF | 64 | 80 | 115.2 | 1104C-44TAG1 | 4 | 100×127 | 4.4 | 205 | 2480×760×1600 | 1250", "100×127", "105×127"),
+      honto("jianghao-genset", 101, "JHP-64GF", "| JHP-64GF | 64 | 80 | 115.2 | 1104C-44TAG1 | 4 | 100*127 | 4.4 | 205 | 2480*760*1600 | 1250 | Click", "100*127", "105*127"),
+      // Q8 vantek-jiangsu n105: 17 hàng mã Volvo Penta trong bảng có tên trang "玉柴发电机组-…": hãng "Yuchai" lấy từ tên trang, không từ dòng.
+      ...vp.map((line) => ({ supplierId: "vantek-jiangsu", n: 105, genset: line.split("|")[1].trim(), line, act: "dropmake", via: "tên trang", khoa: `${K} (Q8)`,
+        why: `[vantek-jiangsu n105] hãng Yuchai lấy từ tên trang "玉柴发电机组-…", dòng ghi mã Volvo Penta ${line.split("|")[6].trim()} (≥ 8 NCC khác ghi Volvo Penta): bỏ hãng "tên trang" của dòng, không đoán hãng` })),
+    ];
+  })();
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...DONG_NGHI_SAI].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -3446,6 +3526,8 @@
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
       else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key)) };
+      // dong-nghi-sai (Q8): the make the row got from the PAGE TITLE only (`via` "tên trang") is left out; makes read from the row, a header or the maker itself stay.
+      else if (x.act === "dropmake") return { ...o, makes: (o.makes || []).filter((m) => m.via !== x.via) };
       else if (x.act === "unitspec") {
         // Only a spec whose value is word for word `from` (the source changed → read as before).
         const specs = (o.specs || []).map((sp) => (x.keys.includes(sp.key) && String(sp.value).trim() === x.from ? { ...sp, unitMissing: { why: x.why, khoa: x.khoa } } : sp));
