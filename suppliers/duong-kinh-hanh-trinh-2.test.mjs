@@ -44,6 +44,21 @@ test("(1) ca âm: số đọc sau cặp không THAY số đã đọc ở lượt
   assert.equal(SN.normalizeRecord(r, real("kente-power").specTables[r.table].rows).find((x) => x.key === "dims").unit, "mm");
 });
 
+// sua-1303 (soát độc lập #1303 "NÊN SỬA 3", ô giả của bản soát, dựng theo victory n104): số sau cặp chỉ giữ khi lượt đi chứng tỏ dòng
+// không lệch ô (đi hết tiêu đề, dừng ở ô chữ, hoặc bảng một dòng tiêu đề và dòng đúng số ô).
+test("(1) ca âm (dựng): dòng thiếu một ô sau cặp không đọc số lệch ô (oil = 21 là số nước); dòng đủ ô vẫn đọc", () => {
+  const H = ["| Genset Model | Frequency (HZ) | Prime Power | Standby Power | Engine Model | Fuel consumption (g/kw.h) | NO. OF CYCLINDER | BORE (mm) | STROKE (mm) | LUB-OIL CAPACITY (L) | COOLANT CAPACITY (L) | Open type Dimensions L*W*H", "| KW | KVA | KW | KVA | (mm) | (kg)"];
+  const R = "| V24L | 50 | 22 | 27.5 | 24 | 30 | 1003G | 210 | 3 | 100 | 127 | 8.1 | 21 | 2000*750*1530 | 710";
+  const one = (row) => C.fromSupplier({ id: "thu-soat", country: "CN", status: "partial", names: { en: "Thu" }, specTables: [{ n: 101, title: "dựng", header: H, rows: [row] }] }).find((x) => x.kind === "engine");
+  const ok = one(R);
+  assert.deepEqual([val(ok, "oil"), val(ok, "coolant"), val(ok, "dims"), val(ok, "bore")], [["8.1"], ["21"], ["2000*750*1530"], ["100 × 127"]]);
+  const short = one(R.replace("| 8.1 | 21 |", "| 21 |")); // thiếu ô DẦU
+  assert.deepEqual(val(short, "bore"), ["100 × 127"]);
+  assert.deepEqual([val(short, "oil"), val(short, "coolant"), val(short, "dims")], [[], [], []]);
+  const noCool = one(R.replace("| 8.1 | 21 |", "| 8.1 |")); // thiếu ô NƯỚC: kích thước rơi dưới tiêu đề nước, không giữ gì sau cặp
+  assert.deepEqual([val(noCool, "oil"), val(noCool, "coolant"), val(noCool, "dims")], [[], [], []]);
+});
+
 test("(2) mm_from_in: 1 in = 25,4 mm, đúng chữ số (5.67 in = 144.018 mm, không đuôi dấu phẩy động)", () => {
   assert.equal(CV.compute({ formula: "mm_from_in", inputs: [{ name: "L_in", value: 5.67 }] }).value, 144.018);
   assert.equal(CV.compute({ formula: "mm_from_in", inputs: [{ name: "L_in", value: 6.5 }] }).value, 165.1);
@@ -150,11 +165,14 @@ test("(5) victory n114 khối chép N2: không `bore` (như không dung tích); 
 });
 
 // Chủ dự án quyết 01/12/2026 cho 5 nhóm "giá trị nghi sai" (báo cáo -2): ngoại lệ tường minh `dropspec`, các số khác của dòng GIỮ.
-test("(nhóm 1) wintpower n103 6126-42DE / 6126-42D / 6126-68D: bỏ dung tích 9.73, giữ xi lanh và 136 × 130", () => {
+// Nhóm 1: Khoa 01/12/2026 đổi quyết định sau soát độc lập #1303: GIỮ dung tích 9.73 (gordon n101 ghi "6-126×130 | 9.73" cho đúng mã,
+// luật DISP_285 không bỏ dung tích khớp đường kính NCC khác ghi) và GIỮ 136 × 130 (1 NCC ↔ 1 NCC). Không còn mục dropspec nào.
+test("(nhóm 1) wintpower n103 6126-42DE / 6126-42D / 6126-68D: GIỮ dung tích 9.73, xi lanh 6 và 136 × 130", () => {
+  assert.ok(hasLine("gordon-power", 101, "| GD-W250 | 180 | 225 | 200 | 250 | 6126-42DE | 1500 | 210 | 53.12 | 6-126×130 | 9.73 | 279×105×172 | 395×112×190"), "gordon n101: dòng nguồn đổi");
   for (const [g, m] of [["WT-R220", "6126-42DE"], ["WT-R250", "6126-42DE"], ["WT-R275", "6126-42DE"], ["WT-R242", "6126-68D"], ["WT-R275", "6126-42D"], ["WT-R303", "6126-42D"]]) {
     const r = recs("wintpower", 103).find((x) => x.kind === "engine" && x.genset === g && x.model === m);
     assert.ok(r, g + m);
-    assert.deepEqual(val(r, "disp"), [], g + m);
+    assert.deepEqual(val(r, "disp"), ["9.73"], g + m);
     assert.deepEqual(val(r, "cyl"), ["6"]);
     assert.deepEqual(val(r, "bore"), ["136 × 130"]);
   }

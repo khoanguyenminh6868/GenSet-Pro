@@ -1780,7 +1780,8 @@
         // `past`: the walk went over a bore × stroke pair (boreStroke); what it reads from there on only ADDS a key no other read has
         // (duong-kinh-hanh-trinh-2: never replaces, never makes a conflict that drops a figure read before this change).
         let anchored = !edge, skips = 0, keep = 0, miss = false, cut = null, lost = 0, past = false;
-        for (let j = j0, c = c0; j >= 0 && j < h.length && c >= 0 && c < cells.length; j += d, c += d) {
+        let j = j0, c = c0, wordStop = false;
+        for (; j >= 0 && j < h.length && c >= 0 && c < cells.length; j += d, c += d) {
           const x = h[j];
           // A title of the engine or alternator over another cell: a title before it spans two cells; what came before stays.
           if ((engT(x) && c !== ei) || (altT(x) && c !== ai)) break;
@@ -1819,7 +1820,7 @@
           // header names the engine's make and model apart ("Engine | Model", sr-genset: a kVA was read as the voltage).
           if (!key && d === 1 && c0 === 0 && cells.length > h.length && POWER_TITLE.test(x) && !/电流|current|amp|\(A\)/i.test(x)) { if (!onePair(cells[c], cells[c + 1])) { miss = true; if (!power && ++lost >= 2 && cut == null) cut = mine.length; } else { if (!skips++) keep = mine.length; c++; } }
           if (!val) continue;
-          if (!specFits(key, val) || !likely(key, val, kW)) { if (softKey(key, x)) continue; break; }
+          if (!specFits(key, val) || !likely(key, val, kW)) { if (softKey(key, x)) continue; wordStop = !/\d/.test(String(cells[c] ?? "")); break; }
           // Two columns of one kind (open and silent size, weight): the one further left.
           const same = mine.findIndex((m) => m.key === key);
           if (same >= 0) { if (c < mine[same].c && (past || !mine[same].past)) mine[same] = { key, label: x, value: val, c, ...(past ? { past } : {}) }; }
@@ -1836,7 +1837,16 @@
         // A pair past which the walk went (past) or a "cylinders - bore × stroke" cell (comboCyl) does not count: the edge walk keeps what
         // it kept before them (duong-kinh-hanh-trinh-2).
         if (!anchored && mine.filter((m) => !m.past && !m.comboCyl).length < 2) continue;
-        for (const m of mine) { if (m.past) { pastReads.push(m); continue; } reads.push({ ...m, edge: !!edge }); const g = got.get(m.key); if (g && g.c !== m.c) bad.add(m.key); else if (!g) got.set(m.key, m); }
+        // Lệch ô (sua-1303, soát độc lập #1303 "NÊN SỬA 3"): a row one cell short after the pair ("| 100 | 127 | 21 | 2000*750*1530"
+        // under DẦU | NƯỚC | KÍCH THƯỚC) puts the coolant under the oil title. Reads past the pair stand only when the walk went
+        // through every title on its side to the end of the header line (victory n104 / n112), or stopped at a cell of words that
+        // does not fit its title ("Mechinical" / "Elec." under Governor: wintpower, kente), or the table has ONE header line and the
+        // row has exactly as many cells as it (jichai n113: no title can span two cells). A walk that ended on a figure that does
+        // not fit its title, on a title of the engine / alternator over another cell, or on the end of a row shorter than the
+        // titles keeps none of them. Two header lines and a row as wide as the top line plus the cells the walk stepped over
+        // proves nothing: the soát's row one cell short is that wide because the last title spans "(mm) | (kg)".
+        const whole = (d === 1 ? j >= h.length : j < 0) || wordStop || (hs.length === 1 && cells.length === h.length && c - j === c0 - j0);
+        for (const m of mine) { if (m.past) { if (whole) pastReads.push(m); continue; } reads.push({ ...m, edge: !!edge }); const g = got.get(m.key); if (g && g.c !== m.c) bad.add(m.key); else if (!g) got.set(m.key, m); }
       }
     }
     // One cell read under two titles by two walks (a row with a cell left out: yingtai-jiangsu "… | 115.2 | 1200 |
@@ -3051,20 +3061,17 @@
     ...DISP_285.filter(([group, supplierId]) => group === "N2" && supplierId === "victory-generator").map(([group, supplierId, n, who, , line, why]) => ({
       supplierId, n, genset: who.slice(2), line, act: "dropspec", keys: ["bore"], khoa: "Khoa 01/12/2026 (duong-kinh-hanh-trinh-2, câu 5)", group,
       why: `[${group}] ${DISP_285_TABLES[why]}: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay` })),
-    // duong-kinh-hanh-trinh-3 (chủ dự án quyết 01/12/2026, báo cáo dieu-phoi nghiem-thu/duong-kinh-hanh-trinh-2.md mục "Giá trị nghi sai" 1, 2, 5, 6, 8):
+    // duong-kinh-hanh-trinh-3 (chủ dự án quyết 01/12/2026, báo cáo dieu-phoi nghiem-thu/duong-kinh-hanh-trinh-2.md mục "Giá trị nghi sai" 2, 5, 6, 8):
     // từng dòng nguồn nguyên văn, bỏ riêng số nghi sai, giữ dòng và các số khác, không ghi số thay. Nhóm 3, 4, 7: giữ, không có mục nào.
-    // Nhóm 1 + 2: wintpower n103, dung tích của dòng mâu thuẫn hình học của CHÍNH dòng, không NCC khác ghi số đó.
+    // Nhóm 1 (wintpower n103 6126-42DE / 42D / 68D, 9.73 L): KHÔNG có mục (Khoa 01/12/2026 đổi quyết định sau soát độc lập #1303):
+    // gordon n101 ghi "6-126×130 | 9.73" cho đúng mã (6 × 126 × 130 = 9,73 L), luật DISP_285 không bỏ dung tích khớp đường kính NCC
+    // khác ghi; 136 × 130 của wintpower cũng giữ (1 NCC ↔ 1 NCC).
+    // Nhóm 2: wintpower n103 4RT55, dung tích của dòng mâu thuẫn hình học của CHÍNH dòng, không NCC khác ghi số đó.
     ...[
-      ["WT-R220", "| WT-R220 | 220/176 | 200/160 | ≤215 | 6126-42DE | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42DE"],
-      ["WT-R250", "| WT-R250 | 250/200 | 225/180 | ≤215 | 6126-42DE | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42DE"],
-      ["WT-R275", "| WT-R275 | 275/220 | 250/200 | ≤215 | 6126-42DE | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42DE"],
-      ["WT-R242", "| WT-R242 | 242/194 | 220/176 | ≤215 | 6126-68D | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-68D"],
-      ["WT-R275", "| WT-R275 | 275/220 | 250/200 | ≤215 | 6126-42D | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42D"],
-      ["WT-R303", "| WT-R303 | 303/242 | 275/220 | ≤206 | 6126-42D | 6 | 136 | 130 | 9.73 | Mechinical | 3500*1300*1900 | 1850", "6 × 136 × 130 của chính dòng = 11,33 L, lệch 16,5 % so với 9.73 L; không NCC khác ghi dung tích 6126-42D"],
       ["WT-R100", "| WT-R100 | 100/80 | 90/72 | ≤218 | 4RT55-88D | 4 | 105 | 125 | 6.49 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.49 L; powerpack / waeta ghi 5,32 L"],
       ["WT-R110", "| WT-R110 | 110/88 | 100/80 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.75 L; powerpack / waeta ghi 5,32 L"],
       ["WT-R120", "| WT-R120 | 120/96 | 110/88 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.75 L; powerpack / waeta ghi 5,32 L"],
-    ].map(([genset, line, why]) => ({ supplierId: "wintpower", n: 103, genset, line, act: "dropspec", keys: ["disp"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 1, 2)", why: `[wintpower n103] ${why}: bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
+    ].map(([genset, line, why]) => ({ supplierId: "wintpower", n: 103, genset, line, act: "dropspec", keys: ["disp"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 2)", why: `[wintpower n103] ${why}: bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
     // Nhóm 5: jinlongteng n101 KTA38-GA, ô gộp "6×159×159": số xi lanh 6 trái 12 của 7 NCC (KTA38 = 12 xi lanh) và dòng tự mâu thuẫn (18,9 ↔ 37,8 L) → bỏ riêng xi lanh, giữ đường kính 159 × 159.
     { supplierId: "jinlongteng-fujian", n: 101, genset: "JCC798", line: "| JCC798 | 580 | 725 | 638 | 798 | KTA38-GA | 647 | 711 | 211 | 161 | 6×159×159 | 37.8 | 14.5:1 | 135 | 200 | JLT634B(600KW) | S5L1D-H4(600KW) | 6200*2200*2550 (No fuel tank) | 9500 | 4550*1700*2320 (No fuel tank) | 6750",
       act: "dropspec", keys: ["cyl"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 5)", why: "[jinlongteng n101] ô gộp \"6×159×159\" cho 6 xi lanh, 7 NCC ghi 12 xi lanh cho KTA38-GA, 6 × 159 × 159 = 18,9 L trái 37,8 L của chính dòng: bỏ riêng số xi lanh, giữ đường kính × hành trình 159 × 159" },
