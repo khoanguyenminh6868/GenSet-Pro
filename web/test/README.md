@@ -18,6 +18,7 @@
   - `file-transfer.spec.mjs` — tệp báo giá NCC (Upload, mở / tải về, xoá) và tệp HSMT / dự án (tải về, xem PDF, tải tay lên, bỏ tệp); `genbidFetch`, kho tạm, `/api/quote`, kho `assets` đều giả dựng trong ca.
   - `cat-saved.spec.mjs` — danh mục dựng ở luồng nền (`catalog-worker.js`) và giữ trên máy: F5 không dựng lại, NCC đổi thì dựng lại, không có worker thì trang tự dựng.
   - `misc.spec.mjs` — bộ lọc cột / thứ tự tạm, xoá gói, tạo dự án, chi tiết Danh mục, giao diện sáng / tối, `_lite` + `db.full`.
+  - `spec-std-loi.spec.mjs` — màn Thông số khi bản chuẩn (spec_std) không dùng được: tải lỗi 401 / 403 / 500 / 502 (in mã), quá hạn 30 s (nhóm / dấu / mã đọc, fake-shim mô phỏng), lỗi ném sau khi tải xong, mảng rỗng, dấu lạ / đổi / ahead, tải một phần, tải lại trang thử lại; mỗi ca đòi đường cũ + câu lý do đúng. `shim-specstd.test.mjs` (node, không trình duyệt) chạy ba hàm tải của `shim.js` THẬT với fetch giả (kể cả hạn chờ từng yêu cầu, hằng rút ngắn); `api/test/specstd-loi.test.mjs` các đường lỗi của `api/specstd.js` và `?kind=specstd-meta`.
 - `serve.mjs` — server thử: phục vụ `web/`, thay `/shim.js` (Supabase) bằng `fake-shim.js` (DB trong bộ nhớ, ghi lại mọi lần
   ghi ở `window.__gb.writes`, yêu cầu gửi bot ở `window.__gb.api`), nạp `fixtures/seed.json`, bỏ thẻ script supabase-js.
 

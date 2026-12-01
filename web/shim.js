@@ -556,21 +556,36 @@
     const out = [];
     for (let from = 0; ; from += 1000) {
       const q = `part=${encodeURIComponent(part)}&fields=${fields.map(encodeURIComponent).join(",")}${has ? `&has=${encodeURIComponent(has)}` : ""}${sup ? "&sup=1" : ""}&from=${from}`;
-      const r = await fetch(`/api/specstd?${q}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` } });
-      if (!r.ok) throw { message: `specstd ${part}: HTTP ${r.status}` };
-      const rows = await r.json();
+      const rows = await specStdTimed(`specstd ${part}`, async (signal) => {
+        const r = await fetch(`/api/specstd?${q}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+        if (!r.ok) throw { message: `specstd ${part}: HTTP ${r.status}`, status: r.status };
+        return r.json();
+      });
       out.push(...rows);
       if (rows.length < 1000) return out;
     }
   };
+  // Hạn chờ của MỖI yêu cầu tải bản chuẩn (một trang của một nhóm, một lần đọc dấu, một tệp mã đọc), KHÔNG của cả lượt tải (một
+  // nhóm có nhiều trang tuần tự). Quá hạn: huỷ yêu cầu và ném { message, timeout: true } (màn Thông số giữ số đọc tại chỗ và nói
+  // đúng lý do). Hằng số đặt ở window để test rút ngắn được; chỉ ba hàm tải bản chuẩn dưới đây dùng, các đường tải khác không đụng.
+  window.GENBID_SPECSTD_TIMEOUT_MS = 30000;
+  function specStdTimed(what, work) {
+    const ms = Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000;
+    const ctl = new AbortController();
+    let timer;
+    const late = new Promise((_, rej) => { timer = setTimeout(() => { ctl.abort(); rej({ message: `${what}: quá ${ms / 1000} giây`, timeout: true }); }, ms); });
+    return Promise.race([work(ctl.signal), late]).finally(() => clearTimeout(timer));
+  }
   // The shared version stamp of the spec standard (api/specstd.js ?meta=1 | head; Q1 bước 5): the stamp object, or null when
   // there is none yet; throws { message } on any failure.
   window.genbidSpecStdMeta = async (head = false) => {
     await ready;
     const { data: { session } } = await sb.auth.getSession();
-    const r = await fetch(`/api/specstd?meta=${head ? "head" : "1"}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` } });
-    if (!r.ok) throw { message: `specstd meta: HTTP ${r.status}` };
-    return r.json();
+    return specStdTimed("specstd meta", async (signal) => {
+      const r = await fetch(`/api/specstd?meta=${head ? "head" : "1"}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+      if (!r.ok) throw { message: `specstd meta: HTTP ${r.status}`, status: r.status };
+      return r.json();
+    });
   };
   // sha256 (first 16 hex) of the page's own reader files, CRLF → LF, the way suppliers/stamp-gate.mjs textHash hashes them:
   // { "web/catalog.js": hash, … } for `paths` (GenbidSpecStd.WEB_READERS). `cache: "force-cache"` like catStore.sha in index.html:
@@ -578,9 +593,12 @@
   window.genbidReaderHashes = async (paths) => {
     const out = {};
     for (const p of paths) {
-      const r = await fetch(`/${p.replace(/^web\//, "")}`, { cache: "force-cache" });
-      if (!r.ok) throw { message: `${p}: HTTP ${r.status}` };
-      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode((await r.text()).replace(/\r\n/g, "\n")));
+      const text = await specStdTimed(p, async (signal) => {
+        const r = await fetch(`/${p.replace(/^web\//, "")}`, { cache: "force-cache", signal });
+        if (!r.ok) throw { message: `${p}: HTTP ${r.status}`, status: r.status };
+        return r.text();
+      });
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text.replace(/\r\n/g, "\n")));
       out[p] = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
     }
     return out;

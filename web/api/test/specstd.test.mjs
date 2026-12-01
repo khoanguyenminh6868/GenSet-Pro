@@ -58,6 +58,14 @@ test("ids (Q2 bước 5) chỉ trả khi sup=1; maker chỉ full=1", async () =>
   assert.deepEqual((await get({ part: "engine", fields: "compression", full: "1" })).jsonBody[0].fields.compression[0], item);
 });
 
+test("cờ lá phiếu K2 (copy / geoBad / geoOk) chỉ trả khi vote=1", async () => {
+  const item = { value: 9.36, unit: "L", suppliers: 3, ids: ["a", "b", "c"], copy: [["a", "b"]], geoBad: ["c"], geoOk: ["a"], raw: "9.36" };
+  rows = [{ id: "engine:A", hash: "h", f_displacement: [item] }];
+  assert.deepEqual((await get({ part: "engine", fields: "displacement", sup: "1" })).jsonBody[0].fields.displacement[0], { value: 9.36, unit: "L", suppliers: 3, ids: ["a", "b", "c"] });
+  assert.deepEqual((await get({ part: "engine", fields: "displacement", sup: "1", vote: "1" })).jsonBody[0].fields.displacement[0], { value: 9.36, unit: "L", suppliers: 3, ids: ["a", "b", "c"], copy: [["a", "b"]], geoBad: ["c"], geoOk: ["a"] });
+  assert.deepEqual((await get({ part: "engine", fields: "displacement", vote: "1" })).jsonBody[0].fields.displacement[0], { value: 9.36, unit: "L", suppliers: 3, copy: [["a", "b"]], geoBad: ["c"], geoOk: ["a"] });
+});
+
 test("unread (NCC bị bỏ vì không đọc chắc được số): chỉ trường dung tích, chỉ khi sup=1; dòng không có thì không có khoá", async () => {
   const select = async (query) => { db.calls.length = 0; await get(query); return new URLSearchParams(reads()[0].search).get("select"); };
   rows = [{ id: "engine:A", hash: "h", f_displacement: [], u_displacement: ["powerpack"] }, { id: "engine:B", hash: "h", f_displacement: [], u_displacement: null }];

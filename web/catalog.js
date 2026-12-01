@@ -1246,10 +1246,57 @@
     }
     return r;
   }
-  // The model code of a gas set written by the row itself: "DC260G6-NG", "PG…*7NG", "…-LPG", "…-BG1".
+  // Diesel by the table's OWN fuel label (level A, nhien-lieu-p1-p2, Khoa 01/12/2026 "nới luật 24/11"): a label cell of the fuel
+  // KIND ("Fuel", "Fuel type", "Fuel grade", "Fuel specification", "燃料", "燃油规格、等级", "Kraftstoff"…), alone in its cell or
+  // "label: value" in one cell (hengke "燃油规格、等级:中国0#(轻柴油)", geko "Kraftstoff: Diesel"), whose value (the first non-empty
+  // cell after it, "-" skipped: kubota "| Fuel | - | Diesel fuel No.2") names diesel and nothing else: no gas / gasoline word,
+  // no heavy fuel / dual fuel ("380cSt HFO", "LDO/MDO", "Dual fuel"), no consumption / tank / level words. HVO counts as diesel
+  // ("Diesel/HVO"). Used ONLY to give diesel when the table bears no gas / gasoline sign at all (`gasSign`); the old reading of
+  // `fuelCells` (a diesel value only cancels gas) is untouched. A title "Diesel Generator" (level T) is NOT a source of diesel.
+  const FUEL_KIND_LABEL = /^(?:fuel(?:\s*(?:type|grade|spec(?:ification)?s?))?|type\s*of\s*fuel|燃料(?:种类|类型)?|燃油(?:种类|类型|规格|牌号|标号|等级|规格、等级)|kraftstoff(?:art)?|nhiên liệu|loại nhiên liệu|carburante\s*fuel|combustible)$/i;
+  // "bi fuel" / "dual fuel" written apart too: `urlText` turns "-" into a space (".../bi-fuel-kit" -> "bi fuel kit").
+  const F_OTHER_FUEL = /\bHFO\b|heavy\s*fuel|fuel\s*oil|\b(?:MDO|LDO|M\.D\.O|H\.F\.O)\b|\bcSt\b|dual[\s-]*fuel|\bbi[\s-]*fuel|双燃料|两用燃料|重油|hydrogen|ammonia|methanol|ethanol|kerosene|crude\s*oil/i;
+  const F_NOT_KIND = /consum|耗|\bl\s*\/\s*h|g\s*\/\s*kw|\btank\b|\blevel\b|\bpump\b|\bfilter\b|\brelay\b|system|injection|箱|泵|滤|%/i;
+  // Words that only STOP diesel (soát PR #1294, 01/12/2026); never a source of `gas` / `gasoline` (F_GAS / F_GASOLINE are untouched,
+  // so no record gets gas or gasoline from them). Whole words: "Abgasnorm" (geko, exhaust norm) is no gas word.
+  //   gas: propane, butane, Erdgas, Flüssiggas;  gasoline: Benzin.  (Other fuels, kerosene / crude oil: F_OTHER_FUEL.)
+  const F_GAS_STOP = /(?<![\p{L}\p{N}])(?:propane|butane|erdgas|fl(?:ü|ue)ssiggas)(?![\p{L}\p{N}])/iu;
+  const F_GASOLINE_STOP = /(?<![\p{L}\p{N}])benzin(?![\p{L}\p{N}])/iu;
+  // "non-diesel", "biodiesel": the word diesel is in them, the fuel is not (plain) diesel -> no fuel.
+  const F_NOT_DIESEL = /non[\s-]*diesel|bio[\s-]*diesel|生物柴油/i;
+  // Gas words beyond F_GAS for the value of a fuel label: "NG", "Gas", "LPG" alone.
+  const F_GAS_LOOSE = /(?<![\p{L}\p{N}])(?:NG|LPG|CNG|LNG|gas)(?![\p{L}\p{N}])|燃气|天然气|液化|沼气/iu;
+  const stopsDiesel = (text) => F_OTHER_FUEL.test(text) || F_GAS_STOP.test(text) || F_GASOLINE_STOP.test(text);
+  // A value cell of a fuel label that names anything but plain diesel.
+  const notDieselCell = (v) => { const k = fuelKinds(v); return !!(k.gas || k.tank || k.gasoline) || F_GAS_LOOSE.test(v) || stopsDiesel(v) || F_NOT_DIESEL.test(v); };
+  // EVERY value cell after the label and EVERY fuel label line of the table is looked at: one cell naming gas / gasoline / another
+  // fuel ("| Fuel | Diesel | Gas", or "| Fuel | Diesel" + "| Fuel | Gas" on two lines) = no diesel for the table. The diesel
+  // itself is still read from the FIRST value cell only ("-" skipped), as before.
+  function dieselLabel(lines) {
+    let got = null;
+    for (const l of lines) {
+      const cs = cellsOf(l).map((c) => String(c).trim());
+      for (let i = 0; i < cs.length; i++) {
+        let lab = cs[i].replace(/\s*[:：]\s*$/, "");
+        const one = cs[i].match(/^([^:：]{2,30}?)\s*[:：]\s*(\S.*)$/); // "label: value" in one cell
+        const rest = cs.slice(i + 1).filter((c) => c && !/^[-–—/]+$/.test(c));
+        let vals;
+        if (FUEL_KIND_LABEL.test(lab)) vals = rest;
+        else if (one && FUEL_KIND_LABEL.test(one[1].trim())) { lab = one[1].trim(); vals = [one[2], ...rest]; }
+        else continue;
+        if (vals.some(notDieselCell)) return null;
+        const v = vals[0];
+        if (!got && v && fuelKinds(v).diesel && !F_NOT_KIND.test(v)) got = `${lab} | ${v.slice(0, 60)}`;
+        break;
+      }
+    }
+    return got;
+  }
   const NG_MODEL = /(?:-|[0-9*])(?:NG|LPG|BG)[0-9]?$/i;
   const rowNg = (line) => { const c = cellsOf(line)[0] || ""; return NG_MODEL.test(c.trim()) && /\d/.test(c) ? c.trim() : null; };
   const urlText = (url) => String(url || "").replace(/^[a-z]+:\/\/[^/]+/i, "").replace(/[-_/.+%=&?]+/g, " ");
+  // The bare word "gas" in the page's name or URL (".../gas/…", "Gas | …"): stops diesel only (it gives no gas: F_GAS wants "gas generator").
+  const F_GAS_BARE = /(?<![\p{L}\p{N}])gas(?![\p{L}\p{N}])/iu;
   // The sign of a table, before the row: { B, T, M? } each a { gas?, gasoline?, diesel? } of the words read.
   function fuelSigns(t, url) {
     const lines = [...(t.header || []), ...(t.rows || [])];
@@ -1260,8 +1307,15 @@
     const T = fuelKinds(String(t.title || ""), { company: true });
     const U = fuelKinds(urlText(url));
     const litre = F_LITRE.test(text);
-    return { B, T, U, litre, lines };
+    // For diesel (level A / D) only: the label's diesel value, other fuels named anywhere, a row's own gas model code.
+    const dl = dieselLabel(lines);
+    const other = stopsDiesel(`${text}\n${t.title || ""}\n${urlText(url)}`) || F_GAS_BARE.test(`${t.title || ""}\n${urlText(url)}`);
+    const ngRow = (t.rows || []).some((l) => rowNg(l));
+    return { B, T, U, litre, lines, dl, other, ngRow };
   }
+  // Any gas / gasoline sign of the table (its cells, title, URL, a gas storage tank, a row coded -NG / -LPG) or another fuel
+  // (HFO, dual fuel…): no diesel is written then, from its label (A) or from an engine maker's sheet (D).
+  const gasSign = (sg) => [sg.B, sg.T, sg.U].some((k) => k.gas || k.gasoline || k.tank) || sg.ngRow || sg.other;
   // Combine the signs for one row (`line`; null = the table, no row): { fuel, from, why } or null.
   function fuelFrom(sg, line) {
     const src = []; // [level, kinds, words]
@@ -1280,7 +1334,8 @@
       if (from.gasoline) k.gasoline = from.gasoline;
     }
     add("T", tk, "tên trang"); add("T", uk, "URL");
-    if (!src.length) return null;
+    // Level A: the table's own fuel label says diesel, and nothing of the table / page says gas, gasoline or another fuel.
+    if (!src.length) return sg.dl && !gasSign(sg) ? { fuel: "diesel", from: "A", why: `nhãn nhiên liệu của bảng ghi "${sg.dl}"` } : null;
     // diesel named beside gas / gasoline, in the same source or in another one of the page (a "Diesel Twin-cylinder" title over a
     // "Gasoline" row of another product): mixed, no fuel.
     if ([sg.B, sg.T, sg.U].some((k) => k.diesel)) return null;
@@ -1336,6 +1391,46 @@
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
   ];
+  // Tables whose own label says diesel (level A) but whose engine code is written by ANOTHER supplier for a gas set
+  // (nghiem-thu/nhien-lieu.md mục 3; Khoa 01/12/2026: để TRỐNG, no majority, no supplier preferred): yingtai-jiangsu n114
+  // "燃气发电机组" lists KTA50-G3 / KTA50-G8 / KTAA19G6 / NT855GA; huayuan-weifang n105 (gas, "燃气消耗(m3/kw.h)") lists KTA38G.
+  // KTA38-G, second ground: ettes-power n105 "Cummins Series Natural Gas Power Generator, CHP, Cogeneration" lists KTA38-G on
+  // 4 rows (EC-450N5 / EC-500N5 / EC-450N6 / EC-500N6).
+  // Key: supplier + n + the label line verbatim (the source changes -> the exception lapses, the label rule applies again).
+  const FUEL_A_SKIP = [
+    { supplierId: "depco-power", n: 2645, line: "| Model | KTA50-G3 | Fuel | Diesel", why: "KTA50-G3 ↔ yingtai-jiangsu n114 (khí)" },
+    { supplierId: "depco-power", n: 2637, line: "| Model | KTA50-G8 | Fuel | Diesel", why: "KTA50-G8 ↔ yingtai-jiangsu n114 (khí)" },
+    { supplierId: "depco-power", n: 2493, line: "| Model | KTAA19-G6 | Fuel | Diesel", why: "KTAA19G6 ↔ yingtai-jiangsu n114 (khí)" },
+    { supplierId: "depco-power", n: 2527, line: "| Model | NT855-GA | Fuel | Diesel", why: "NT855GA ↔ yingtai-jiangsu n114 (khí)" },
+    { supplierId: "depco-power", n: 2456, line: "| Model | KTA38-G | Fuel | Diesel", why: "KTA38G ↔ huayuan-weifang n105 (khí), ettes-power n105 (4 dòng Natural Gas)" },
+    { supplierId: "hengke-jiangsu", n: 2012, line: "燃油规格、等级：中国0#(轻柴油)", why: "KTA50-G3 ↔ yingtai-jiangsu n114 (khí)" },
+  ];
+  const fuelASkip = (id, t) => FUEL_A_SKIP.some((x) => x.supplierId === id && x.n === +t.n && [...(t.header || []), ...(t.rows || [])].some((l) => String(l).trim() === x.line));
+  // Engine maker's sheet that writes the fuel by COLUMN (level D, "datasheet hãng động cơ", the 24/11 rule; P2 of nhien-lieu.md,
+  // Khoa 01/12/2026): Volvo Penta "Technical data" tables (sources/volvo-penta/<n>.md) have a header row of engine codes and a
+  // row "| Fuel type | Diesel/HVO | …" with one cell under each code. Explicit list of the codes (keyOf of the header cell) whose
+  // cell says "Diesel/HVO"; test fuel-p1-p2.test.mjs re-reads the column from suppliers/cn/volvo-penta.json. Header cells with
+  // a frequency glued on ("TAD1350GE 60 Hz", "TWD1652GE 50 Hz", "TWD1682GE 60 Hz") are not codes and not listed. G17 TWG1781GE
+  // (Natural gas, n113) and the "Dual fuel ready" TADH88x (n104, no Fuel type row) are not listed. Only ENGINE records get it,
+  // and not in a table with any gas / gasoline / other-fuel sign (`gasSign`).
+  const FUEL_ENGINES = [
+    { maker: "volvo-penta", n: 101, fuel: "diesel", codes: ["TAD840GE-B", "TAD841GE", "TAD842GE", "TAD843GE"] },
+    { maker: "volvo-penta", n: 102, fuel: "diesel", codes: ["TAD851GE", "TAD852GE", "TAD853GE"] },
+    { maker: "volvo-penta", n: 103, fuel: "diesel", codes: ["TAD880GE", "TAD881GE", "TAD882GE"] },
+    { maker: "volvo-penta", n: 105, fuel: "diesel", codes: ["TAD1341GE-B", "TAD1342GE-B", "TAD1343GE-B", "TAD1344GE-B", "TAD1345GE-B", "TAD1346GE"] },
+    { maker: "volvo-penta", n: 106, fuel: "diesel", codes: ["TAD1351GE", "TAD1352GE", "TAD1354GE", "TAD1355GE"] },
+    { maker: "volvo-penta", n: 107, fuel: "diesel", codes: ["TAD1380GE", "TAD1381GE", "TAD1382GE"] },
+    { maker: "volvo-penta", n: 108, fuel: "diesel", codes: ["TAD1641GE", "TAD1642GE", "TWD1644GE", "TWD1645GE"] },
+    { maker: "volvo-penta", n: 109, fuel: "diesel", codes: ["TAD1650GE", "TAD1651GE"] },
+    { maker: "volvo-penta", n: 110, fuel: "diesel", codes: ["TWD1683GE"] },
+    { maker: "volvo-penta", n: 112, fuel: "diesel", codes: ["TWD1744GE"] },
+  ];
+  let fuelEngineKeys = null; // built on first use (keyOf is declared further down)
+  const fuelEngine = (o) => {
+    if (!fuelEngineKeys) { fuelEngineKeys = new Map(); for (const e of FUEL_ENGINES) for (const c of e.codes) if (!fuelEngineKeys.has(keyOf(c))) fuelEngineKeys.set(keyOf(c), { fuel: e.fuel, why: `tờ hãng động cơ Volvo Penta (volvo-penta n${e.n}) ghi "Fuel type | Diesel/HVO" dưới cột ${c}` }); }
+    const e = o.kind === "engine" && fuelEngineKeys.get(keyOf(o.model));
+    return e ? { ...e, from: "D" } : null;
+  };
   // The fuel of record `o` (of `fromSupplier`, or `part` "genset" = of `gensetsOf`) by FUEL_PAGES, or null.
   // `h0`: the first header line of the SAVED table (s.specTables, before tidyTable joins the spaces between Han characters).
   const fuelPage = (id, o, h0, part = "row") => {
@@ -2042,7 +2137,10 @@
     const fuelSg = new Map();
     for (const o of out) {
       if (!fuelSg.has(o.table)) { const t0 = s.specTables[o.table]; fuelSg.set(o.table, fuelSigns(t0, ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "")); }
-      const f = fuelFrom(fuelSg.get(o.table), o.line || `| ${o.genset || ""}`) || fuelPage(s.id, o, s.specTables[o.table]?.header?.[0]);
+      const sg = fuelSg.get(o.table);
+      let f = fuelFrom(sg, o.line || `| ${o.genset || ""}`);
+      if (f && f.from === "A" && fuelASkip(s.id, s.specTables[o.table])) f = null; // engine code clashing with a gas set elsewhere: empty
+      f = f || fuelPage(s.id, o, s.specTables[o.table]?.header?.[0]) || (!gasSign(sg) && fuelEngine(o));
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);

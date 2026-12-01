@@ -294,18 +294,39 @@ export function unreadLine(un) {
 export function gensetLine(gd) {
   return gd && (gd.nA || gd.nB) ? `- Tổ máy bảng không ghi mã động cơ (\`gensetsOf\`, chưa nối Gợi ý): ${gd.nA.toLocaleString("vi-VN")} → ${gd.nB.toLocaleString("vi-VN")}; ${gd.changed} đổi, ${gd.onlyA} mất, ${gd.onlyB} thêm (bản đầy đủ: phần "tổ máy" của artifact)` : "";
 }
-export function markdown({ d, swA, swB, ver, norm, un, gd, labels = ["cũ", "mới"], maxSup = 40, maxKinds = 30 }) {
+// Nhiên liệu (`fuel` / `fuelFrom`) KHÔNG nằm trong `diff` (con số "khác" giữ nguyên nghĩa cũ): đếm riêng, một dòng tổng kết.
+// Mọi bản ghi có ở cả hai bên (fromSupplier + gensetsOf); `moves` = "cũ/mức → mới/mức": số bản ghi.
+export function fuelDiff(...pairs) {
+  const moves = {};
+  let n = 0;
+  const f = (o) => (o.fuel ? `${o.fuel}/${o.fuelFrom || "?"}` : "∅");
+  for (const [a, b] of pairs) for (const [k, o] of a) {
+    const p = b.get(k);
+    if (!p || (o.fuel === p.fuel && o.fuelFrom === p.fuelFrom)) continue;
+    n++;
+    const m = `${f(o)}→${f(p)}`;
+    moves[m] = (moves[m] || 0) + 1;
+  }
+  return { n, moves };
+}
+export function fuelLine(fd) {
+  if (!fd || !fd.n) return "";
+  const toDiesel = Object.entries(fd.moves).filter(([m]) => /^∅→diesel\//.test(m)).reduce((t, [, v]) => t + v, 0);
+  return `- fuel đổi: ${fd.n.toLocaleString("vi-VN")} bản ghi (∅→diesel ${toDiesel.toLocaleString("vi-VN")}, khác ${(fd.n - toDiesel).toLocaleString("vi-VN")}): ${Object.entries(fd.moves).sort((x, y) => y[1] - x[1]).map(([m, v]) => `${m} ${v}`).join("; ")} — không tính trong số "đổi" ở trên`;
+}
+export function markdown({ d, swA, swB, ver, norm, un, gd, fd, labels = ["cũ", "mới"], maxSup = 40, maxKinds = 30 }) {
   const out = ["<!-- spec-diff -->", `## Kiểm chéo danh mục (spec-diff): ${labels[0]} ↔ ${labels[1]}`, ""];
   const swapUp = swB.n > swA.n;
   const ul = unreadLine(un);
   out.push(`- Bản ghi: ${d.nA.toLocaleString("vi-VN")} → ${d.nB.toLocaleString("vi-VN")}; **${d.changed}** đổi, ${d.onlyA} mất, ${d.onlyB} thêm, ở ${d.tabs.size} bảng của ${d.bySup.size} NCC`);
   if (gensetLine(gd)) out.push(gensetLine(gd));
+  if (fuelLine(fd)) out.push(fuelLine(fd));
   out.push(`- Đảo vai động cơ ↔ đầu phát (mã mà ≥ 3 NCC khác đọc ở vai kia): ${swA.n} → **${swB.n}**${swapUp ? " ❌ TĂNG (chặn)" : " ✅"}`);
   out.push(`- Tự kiểm số với công suất của dòng: ${ver.fails.length} giá trị đổi / thêm không tự xác nhận được (soát tay)`);
   if (!norm.skipped) out.push(`- Lớp chuẩn hoá (spec-norm): ${norm.changes.length} thông số đổi kết quả`);
   if (ul) out.push(ul);
   out.push("- Thay đổi là chủ ý thì không chặn; vẫn phải soát MỌI dạng và đo top 30 ứng viên bằng tay (bộ nhớ kiem-cheo-toan-bo). Bản đầy đủ: artifact `spec-diff` của lượt chạy.", "");
-  if (!d.changes.length && !norm.changes.length && swA.n === swB.n) { out.push("Không có bản ghi nào đổi."); return out.join("\n"); }
+  if (!d.changes.length && !norm.changes.length && swA.n === swB.n) { out.push(fd && fd.n ? "Không có bản ghi nào đổi ngoài `fuel` / `fuelFrom` (dòng \"fuel đổi\" ở trên)." : "Không có bản ghi nào đổi."); return out.join("\n"); }
   if (d.bySup.size) {
     out.push("### Theo NCC", "", "| NCC | dòng đổi | đổi | mất | thêm |", "|---|--:|--:|--:|--:|");
     const sups = [...d.bySup].sort((x, y) => y[1].rows - x[1].rows);
@@ -345,8 +366,10 @@ export function run(sa, sb) {
   const ver = verify(a, b);
   const norm = sa.normText === sb.normText ? { kinds: {}, changes: [], skipped: true } : normDiff(sa, sb, a, b);
   const un = { a: sa.C.unread ? unreadSummary(sa.C.unread(sa.S)) : null, b: sb.C.unread ? unreadSummary(sb.C.unread(sb.S)) : null };
-  const gd = diff(gensetRecords(sa), gensetRecords(sb));
-  return { a, b, d, swA, swB, ver, norm, un, gd };
+  const ga = gensetRecords(sa), gb = gensetRecords(sb);
+  const gd = diff(ga, gb);
+  const fd = fuelDiff([a, b], [ga, gb]);
+  return { a, b, d, swA, swB, ver, norm, un, gd, fd };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
@@ -362,6 +385,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   console.log(`đảo vai: ${r.swA.n} → ${r.swB.n} | tự kiểm: cần soát tay ${r.ver.fails.length}${r.norm.skipped ? "" : ` | chuẩn hoá: ${r.norm.changes.length} thông số đổi`}`);
   if (unreadLine(r.un)) console.log(unreadLine(r.un).slice(2));
   if (gensetLine(r.gd)) console.log(gensetLine(r.gd).slice(2));
+  if (fuelLine(r.fd)) console.log(fuelLine(r.fd).slice(2));
   if (out) fs.writeFileSync(out, fullText(r.d) + "\n\n==== tự kiểm số (verSpec) ====\n" + r.ver.text + (r.norm.skipped ? "" : "\n\n==== chuẩn hoá ====\n" + r.norm.changes.map((c) => `${c.kind} | ${where(c.o)} ${c.o.model}: ${c.txt}`).join("\n")) + (r.gd.nA || r.gd.nB ? "\n\n==== tổ máy (gensetsOf) ====\n" + fullText(r.gd) : ""), "utf8");
   if (swapList) fs.writeFileSync(swapList, r.swB.text, "utf8");
   if (md) fs.writeFileSync(md, markdown({ ...r, labels: [labels[0] || A, labels[1] || B] }), "utf8");
