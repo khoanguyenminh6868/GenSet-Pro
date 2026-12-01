@@ -2274,7 +2274,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         // Bản chuẩn (cờ BẬT, model có số của nhóm): giá trị đứng đầu của web/spec-std.js thay lá phiếu số đông.
         const sg = sx && min ? (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null) : null;
         if (sg) { const x = SE.stdBelow(sg, min); if (x != null) srcOf[key] = { std: true, win: x, votes: SE.votesOf(sg) }; return x; }
-        const all =[...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]), fs = all.filter(([, x]) => x != null && x !== BLOCK), v = fs.map(([, x]) => x);
+        const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]), fs = all.filter(([, x]) => x != null && x !== BLOCK), v = fs.map(([, x]) => x);
         const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null;
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
         if (mj) { const x = mj.group ? dispExact(mj, "min") : mj.win, lo = x < min; if (lo) srcOf[key] = { n: v.length, win: mj.win, votes: mj.votes, ...(mj.group ? { group: mj.group, exact: x } : {}) }; return lo ? x : null; }
@@ -2300,7 +2300,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // sources agree on, is left out (the engine model the HSMT names stays, as for every rule here).
       const traitMake = hints.trait?.engineMake;
       if (traitMake && !(e.make || "").split(" / ").includes(traitMake)) { ruled.push("trait"); why.push(`HSMT ghi ${hints.trait.engineTerms.map((x) => x.term).join(", ")} (đặc thù động cơ ${traitMake}), động cơ ${e.make ? `hãng ${e.make}` : "chưa rõ hãng"}`); }
-      const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c} NCC`).join(", ")})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp:${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
+      const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c} NCC`).join(", ")})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
       if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}`); }
       // Past the largest displacement the HSMT allows: by the value the suppliers agree on (majority, voters merged as for
       // the minimum; Khoa 19/11/2026 "có"), else by every source as before.
