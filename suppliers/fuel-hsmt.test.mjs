@@ -62,7 +62,8 @@ test("candidates: HSMT diesel (hoặc không nêu) loại dòng máy khí agg-fu
 test("candidates: HSMT khí giữ dòng máy khí; HSMT xăng loại dòng khí; HSMT hỗn hợp không loại ai", () => {
   const g = run("Nhiên liệu: khí thiên nhiên\n50 Hz");
   assert.ok(gasRows(g).length >= 1);
-  assert.equal(g.dropped.filter((x) => x.ruled.includes("fuel")).length, 0);
+  // từ nhien-lieu-p1-p2 (01/12/2026) chỉ dòng ghi diesel (động cơ Volvo Penta của agg-fuzhou, mức D) bị loại; dòng khí không
+  assert.ok(g.dropped.filter((x) => x.ruled.includes("fuel")).every((x) => x.u.fuel === "diesel"));
   const x = run("Máy chạy xăng\n50 Hz");
   assert.equal(gasRows(x).length, 0);
   const m = run("Nhiên liệu: Dầu Diesel hoặc xăng\n50 Hz");
