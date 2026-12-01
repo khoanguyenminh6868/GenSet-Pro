@@ -4,6 +4,7 @@
 import { INGEST, makeDb, installFetch, fresh, mkReq, call } from "./harness.mjs";
 import { test, mock, beforeEach, afterEach } from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { shouldWake } from "../_wake.js";
 import * as S from "../_sandbox.js";
 
@@ -225,6 +226,14 @@ test("botEnv: GH_BOT_TOKEN ưu tiên hơn GITHUB_TOKEN; không mang biến Supab
 test("botEnv: khoá Firecrawl chính và dự phòng (Khoa 24/11/2026) đi vào sandbox khi có", () => {
   assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", FIRECRAWL_KEY: "k1", FIRECRAWL_KEY_2: "k2" }), { GENBID_INGEST_TOKEN: "i", FIRECRAWL_KEY: "k1", FIRECRAWL_KEY_2: "k2" });
   assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", FIRECRAWL_KEY: "k1" }), { GENBID_INGEST_TOKEN: "i", FIRECRAWL_KEY: "k1" });
+});
+
+test("botEnv (A5 soát #1299): cờ GENBID_STD_ENGINE của Vercel đi vào sandbox khi có; không đặt thì không truyền (start-bot.sh mặc định 0 = tắt)", () => {
+  assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", GENBID_STD_ENGINE: "1" }), { GENBID_INGEST_TOKEN: "i", GENBID_STD_ENGINE: "1" });
+  assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i" }), { GENBID_INGEST_TOKEN: "i" });
+  const sh = fs.readFileSync(new URL("../../../bot/sandbox/start-bot.sh", import.meta.url), "utf8");
+  assert.match(sh, /export GENBID_STD_ENGINE="\$\{GENBID_STD_ENGINE:-0\}"/);
+  assert.doesNotMatch(sh.match(/unset [^\n]*/)[0], /GENBID_STD_ENGINE/, "cờ không bị unset cùng các bí mật");
 });
 
 // Sync theo lịch khi mọi máy Windows tắt (Khoa 18/11/2026): Vercel Cron 10:10 / 14:10 / 18:10 giờ VN, thứ Hai–thứ Sáu.

@@ -50,18 +50,25 @@ const REASON_VI = {
   "reader-empty": "không so được mã đọc hoặc danh sách nhà cung cấp của máy bot với bản chuẩn",
   error: "không đọc được dấu phiên bản của bản chuẩn",
 };
+// Lỗi đọc theo ĐÚNG chỗ lỗi (B1, soát #1299): dấu phiên bản, danh sách NCC trên web, hay mã đọc của máy bot. Không rõ chỗ → câu chung.
+const ERROR_VI = { stamp: REASON_VI.error, stamps: "không đọc được danh sách nhà cung cấp trên web để so với bản chuẩn", readers: "không đọc được mã đọc trên máy bot để so với bản chuẩn" };
+// Số phút làm tròn XUỐNG: câu không bao giờ nói đã chờ lâu hơn thật (B3).
+const mins = (ms) => Math.floor(ms / 60000 + 1e-9);
 // Lỗi quá hạn của fetch (AbortSignal.timeout → TimeoutError; bản node cũ → AbortError).
 export const isTimeout = (e) => e?.name === "TimeoutError" || e?.name === "AbortError" || e?.timeout === true;
 const hhmm = (iso) => { const t = Date.parse(iso || ""); return Number.isFinite(t) ? `${new Date(t).toISOString().slice(0, 16).replace("T", " ")} UTC` : "không rõ giờ"; };
 // Câu ghi vào kết quả (Q1-A: ghi rõ, không lặng lẽ). x (bot, buoc-5-truoc-khi-bat mục 1): { waitedMs } = đã chờ "writing" bao lâu;
-// { stuck: at } = dấu "writing" từ lúc at, quá STUCK_MS (lượt đăng dừng giữa chừng); { timeoutS } = đọc dấu quá hạn.
+// { stuck: at } = dấu "writing" từ lúc at, quá STUCK_MS (lượt đăng dừng giữa chừng); { timeoutS } = đọc dấu quá hạn;
+// { priorMs, budgetMs } = lượt bot đã chờ bao lâu ở gói trước / ngân sách chờ của cả lượt (B3: câu nói đúng số phút đã chờ).
 export function noteOf(g, x = {}) {
   if (g.ok) return "";
   if (g.drop) return `Có nhà cung cấp vừa sửa trên web, bản chuẩn chưa tính tới; lượt này chạy không có ${g.drop.length} nhà cung cấp đó: ${g.stale.map((s) => `${s.id} (${WHY_VI[s.why] || s.why})`).join(", ")}`;
-  let why = `${REASON_VI[g.reason] || g.reason}${g.readers.length ? ` (${g.readers.join(", ")})` : ""}`;
-  if (g.reason === "writing" && x.stuck) why = `lần đăng bản chuẩn gần nhất dừng giữa chừng (bắt đầu ${hhmm(x.stuck)}, quá ${Math.round(STUCK_MS / 60000)} phút chưa xong)`;
-  else if (g.reason === "writing" && x.waitedMs != null) why += `; chờ ${Math.round(x.waitedMs / 60000)} phút vẫn chưa xong`;
-  else if (g.reason === "writing" && x.budgetGone) why += `; lượt bot này đã chờ đủ ${Math.round(WAIT_MS / 60000)} phút ở gói trước nên không chờ thêm`;
+  let why = `${(g.reason === "error" && ERROR_VI[g.what]) || REASON_VI[g.reason] || g.reason}${g.readers.length ? ` (${g.readers.join(", ")})` : ""}`;
+  const prior = x.priorMs || 0, cap = `tối đa ${mins(x.budgetMs || WAIT_MS)} phút mỗi lượt bot`;
+  if (g.reason === "writing" && x.stuck) why = `lần đăng bản chuẩn gần nhất dừng giữa chừng (bắt đầu ${hhmm(x.stuck)}, quá ${mins(STUCK_MS)} phút chưa xong)`;
+  else if (g.reason === "writing" && x.waitedMs) why += `; chờ ${mins(x.waitedMs)} phút vẫn chưa xong${prior ? ` (cả lượt bot đã chờ ${mins(prior + x.waitedMs)} phút, ${cap})` : ""}`;
+  else if (g.reason === "writing" && prior) why += `; lượt bot này đã chờ ${mins(prior)} phút ở gói trước (${cap}) nên không chờ thêm`;
+  else if (g.reason === "writing" && x.budgetGone) why += "; không còn thời gian chờ trong lượt bot này";
   if (g.reason === "error" && g.timeout) why += ` (quá ${x.timeoutS || 30} giây không trả lời)`;
   return `Không dùng được bản chuẩn, lượt này chạy đường cũ: ${why}`;
 }
@@ -79,30 +86,36 @@ export const STUCK_MS = 30 * 60 * 1000;
 export const stuckOf = (stamp, now) => { const t = Date.parse(stamp?.at || ""); return Number.isFinite(t) && now - t > STUCK_MS; };
 
 // Chờ tới khi khớp, tối đa `waitMs` (Q1-C), CHỈ khi lý do tự hết (trên). io: { stamp() → dấu, stamps() → [{ id, updated_at }],
-// readers() → {…}, now(), sleep(ms) }, mỗi vòng đọc lại cả ba. Đọc lỗi = lý do "error" (không chờ, thử lại một lần).
+// readers() → {…}, now(), sleep(ms) }, mỗi vòng đọc lại cả ba. Đọc lỗi = lý do "error" (không chờ, thử lại một lần); `gate.what`
+// = chỗ lỗi ("stamp" / "stamps" / "readers", B1).
+// Thời gian chờ "writing" đo bằng ĐỒNG HỒ (`now()`, gồm cả thời gian đọc dấu mỗi vòng), không cộng số lần `sleep` (B2, soát #1299:
+// mỗi vòng đọc tới 3 yêu cầu × 30 s nên đếm `sleep` thì chờ thật tới ~30 phút). priorMs / budgetMs chỉ để câu ghi chú (B3).
 // → { ok, timedOut, gate, note, rounds, waitedMs (thời gian chờ "writing", không tính lần thử lại), stuck }.
-export async function waitGate(io, { waitMs = WAIT_MS, everyMs = 60 * 1000, retryMs = RETRY_MS, timeoutS = 30 } = {}) {
-  const t0 = io.now();
-  let g = null, rounds = 0, retried = false, waitedMs = 0;
+export async function waitGate(io, { waitMs = WAIT_MS, everyMs = 60 * 1000, retryMs = RETRY_MS, timeoutS = 30, priorMs = 0, budgetMs = WAIT_MS } = {}) {
+  let g = null, rounds = 0, retried = false, waitStart = null;
+  const waited = () => (waitStart == null ? 0 : Math.max(0, io.now() - waitStart));
+  const part = (what, f) => Promise.resolve().then(f).catch((e) => { throw { what, e }; });
   for (;;) {
     rounds++;
     let stamp = null;
     try {
-      const [s, stamps, readers] = await Promise.all([io.stamp(), io.stamps(), io.readers()]);
+      const [s, stamps, readers] = await Promise.all([part("stamp", () => io.stamp()), part("stamps", () => io.stamps()), part("readers", () => io.readers())]);
       stamp = s;
       g = gateOf(s, stamps, readers);
-    } catch (e) {
-      g = { ok: false, reason: "error", readers: [], stale: [], drop: null, error: String(e?.message || e), ...(isTimeout(e) ? { timeout: true } : {}) };
+    } catch (x) {
+      const e = x && x.what ? x.e : x;
+      g = { ok: false, reason: "error", readers: [], stale: [], drop: null, error: String(e?.message || e), ...(x?.what ? { what: x.what } : {}), ...(isTimeout(e) ? { timeout: true } : {}) };
     }
-    if (g.ok) return { ok: true, timedOut: false, gate: g, note: "", rounds, waitedMs, stuck: false };
+    if (g.ok) return { ok: true, timedOut: false, gate: g, note: "", rounds, waitedMs: waited(), stuck: false };
     const stuck = g.reason === "writing" && stuckOf(stamp, io.now());
     if (g.reason === "writing" && !stuck) {
-      if (waitedMs + everyMs > waitMs) return { ok: false, timedOut: true, gate: g, note: noteOf(g, waitedMs ? { waitedMs } : { budgetGone: true }), rounds, waitedMs, stuck: false };
+      if (waitStart == null) waitStart = io.now();
+      const w = waited();
+      if (w + everyMs > waitMs) return { ok: false, timedOut: true, gate: g, note: noteOf(g, w ? { waitedMs: w, priorMs, budgetMs } : { priorMs, budgetMs, budgetGone: true }), rounds, waitedMs: w, stuck: false };
       await io.sleep(everyMs);
-      waitedMs += everyMs;
       continue;
     }
     if (!retried && retryMs > 0) { retried = true; await io.sleep(retryMs); continue; }
-    return { ok: false, timedOut: false, gate: g, note: noteOf(g, { ...(stuck ? { stuck: stamp.at } : {}), timeoutS }), rounds, waitedMs, stuck };
+    return { ok: false, timedOut: false, gate: g, note: noteOf(g, { ...(stuck ? { stuck: stamp.at } : {}), timeoutS }), rounds, waitedMs: waited(), stuck };
   }
 }
