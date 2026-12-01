@@ -195,8 +195,10 @@
   // đang đăng được dựng từ ĐÚNG những bản ghi NCC nào (updated_at trên web) và mã đọc nào (sha256 từng tệp). Trang và bot dùng
   // CHUNG luật so dưới đây; khác dấu thì không trộn bản chuẩn với đường cũ.
   // READERS: mọi tệp mã quyết nội dung bản chuẩn (cùng danh sách `paths` của workflow, test giữ khớp). `web/` là phần trang tự
-  // kiểm được (tệp nó tải); bot kiểm cả danh sách trên checkout của nó (Q1-B: kiểm chặt).
-  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js",
+  // kiểm được (tệp nó tải); bot kiểm cả danh sách trên checkout của nó (Q1-B: kiểm chặt). Test suppliers/spec-readers.test.mjs
+  // tính bao đóng import và đo hàm được gọi khi dựng bản chuẩn: tệp trên đường tính mà thiếu ở đây thì đỏ. web/bidprice.js ở
+  // đây vì familyOf của nó quyết NCC là hãng nào (isEngineMakerOf → cờ `maker`, thông số tờ hãng).
+  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "web/bidprice.js",
     "suppliers/spec-standard.mjs", "suppliers/spec-fields.json", "suppliers/ratings.mjs", "suppliers/config-bot.mjs", "suppliers/ctl-module.mjs",
     "suppliers/controllers-features.mjs", "suppliers/controllers-features-loai.json", "suppliers/one-source.json", "suppliers/one-source-rules.mjs",
     "suppliers/verify.mjs"];
