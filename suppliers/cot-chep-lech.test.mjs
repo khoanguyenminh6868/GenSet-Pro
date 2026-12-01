@@ -49,7 +49,7 @@ test("C2 victory n114: dầu bôi trơn 14 của khối chép (WP4D100 … WP13D
   assert.equal(n, 14);
   assert.equal(spec(row(b23, 3), "oil"), "10.25");               // WP4D66E200: 10.25 đúng (NCC khác ghi 10)
   assert.equal(spec(row(b23, 0), "oil"), "7.75");
-  assert.ok(spec(row(b23, 8), "coolant") || spec(row(b23, 8), "cool") !== null, "nước làm mát (mức B) để lại, không đụng");
+  assert.equal(spec(row(b23, 8), "coolant"), "25.8", "nước làm mát (mức B) để lại, không đụng");
   assert.ok(spec(row(b23, 8), "weight"), "khối lượng giữ");
   // WP4D118E200 không NCC nào khác ghi dầu → khoá mất số dầu
   const e = full().engines.find((x) => x.key === "WP4D118E200");
@@ -80,8 +80,9 @@ test("C4 agestar n110 b15: kích thước của bản có vỏ cách âm (n121 b
   for (const r of alt) assert.equal(spec(r, "dims"), undefined, r.model);
 });
 
-test("C5 agestar n103 b3, n107 b10 / b11: khối lượng GW344 / GW413 → bỏ 5 ô; dòng GW495 và bảng 50 Hz giữ", () => {
-  for (const [n, t, idx] of [[103, 3, [10, 11]], [107, 10, [11]], [107, 11, [10, 11]]]) for (const i of idx) assert.equal(spec(row(at("agestar", n, t), i), "weight"), undefined, `n${n} b${t} ${i}`);
+test("C5 agestar n107 b10: khối lượng GW413 → bỏ 1 ô; 4 ô GW344 / GW413 của n103 b3 và n107 b11 (nguồn tự mâu thuẫn, không biết ô nào sai) GIỮ khối lượng; dòng GW495 và bảng 50 Hz giữ", () => {
+  assert.equal(spec(row(at("agestar", 107, 10), 11), "weight"), undefined, "n107 b10 GW413");
+  for (const [n, t, idx] of [[103, 3, [10, 11]], [107, 11, [10, 11]]]) for (const i of idx) assert.ok(spec(row(at("agestar", n, t), i), "weight"), `n${n} b${t} ${i} giữ khối lượng`);
   assert.ok(spec(row(at("agestar", 103, 3), 12), "weight"));     // GW495(S) 3860
   assert.equal(spec(row(at("agestar", 103, 2), 10), "weight"), "3000");
   assert.equal(spec(row(at("agestar", 107, 10), 10), "weight"), "2870");
@@ -110,10 +111,10 @@ test("C6 dropalt: 6 dòng mức A mất mã đầu phát (engine `other` = null,
   assert.ok(pair("6CTA83G2", "ASG274G") > 0 && pair("KTA19G2", "ASG444F") > 0);
 });
 
-test("số mục khớp: mỗi mục trúng đúng bản ghi (agestar 70 mục dropspec + 6 dropalt, mỗi mục engine + alternator; victory 17 mục)", () => {
+test("số mục khớp: mỗi mục trúng đúng bản ghi (agestar 66 mục dropspec + 6 dropalt, mỗi mục engine + alternator; victory 17 mục)", () => {
   const ag = hits("agestar"), vi = hits("victory-generator");
   // GR138 "R6 l 05AZLDS1" (n110 b15 dòng 25): ô động cơ không phải mã nên main đọc ASG274E làm động cơ, dòng chỉ có 1 bản ghi (đọc như main)
-  assert.equal(ag.filter((x) => /dropspec/.test(x.detail)).length, 70 * 2 - 1);
+  assert.equal(ag.filter((x) => /dropspec/.test(x.detail)).length, 66 * 2 - 1);
   assert.equal(ag.filter((x) => /dropalt/.test(x.detail)).length, 6 * 2);
   assert.equal(vi.length, 17);
 });

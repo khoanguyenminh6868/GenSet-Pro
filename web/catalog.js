@@ -2939,9 +2939,10 @@
   // n114 và agestar (n104 / n118 / n110 / n103 / n107). Cùng khuôn DISP_285: khớp dòng nguồn NGUYÊN VĂN + tổ máy, `dropspec` bỏ riêng ô
   // sai (một mục khoá cả bản engine lẫn alternator của dòng), giữ dòng, không ghi số thay. Chỉ mức căn cứ A / A1 / A2 của báo cáo.
   // Mỗi mục: [nhóm, NCC, n, "g:<tổ máy>", khoá bỏ (nối "+"), dòng nguồn NGUYÊN VĂN, lý do | khoá nhóm COT_CHEP_WHY]. Để lại (chưa áp):
-  // victory nước làm mát (mức B), agestar b4 / b28 dòng GC-440 / 480 / 495 (mức C), victory tiêu hao 227 g/kWh, 26 dòng đầu phát mức A2.
+  // victory nước làm mát (mức B), agestar b4 / b28 dòng GC-440 / 480 / 495 (mức C), victory tiêu hao 227 g/kWh, 26 dòng đầu phát mức A2,
+  // agestar khối lượng GW344(S) / GW413(S) n103 b3 và GW344 / GW413 n107 b11 (nguồn tự mâu thuẫn, không biết ô nào sai: không bỏ).
   const COT_CHEP_WHY = {
-    C1: "victory n114 b23 / b24: khối ô \"6 | 105 | 120 | 6.25 | 14 | 25.8\" của D226B / TD226B chép sang động cơ khác; dòng WP4D66 ghi 4.16 = 105 × 120 × 4, NCC khác ghi 4.5 L (105 × 130 × 4)",
+    C1: "victory n114 b23 / b24: khối ô \"6 | 105 | 120 | 6.25 | 14 | 25.8\" (6 xi lanh, của động cơ 226B 6 xi lanh, không phải D226B-3D / TD226B-3D 3 xi lanh của cùng bảng) chép sang động cơ khác; dòng WP4D66 ghi 4.16 = 105 × 120 × 4, NCC khác ghi 4.5 L (105 × 130 × 4)",
     C2: "victory n114 b23 / b24: ô dầu bôi trơn \"14\" của khối chép lặp ở WP4D100 … WP13D (NCC khác ghi 10, 18, 20–24, 22–28, 33–36 L; WP4D118E200 không NCC nào ghi nhưng nằm trong khối chép)",
     C3: "agestar n104 b5 / n118 b29 chép phần phải (điều tốc, dung tích, đầu phát, kích thước, khối lượng) từ dòng cùng chỉ số của b4 / b28 dù tổ máy khác: phần phải của dòng giống hệt dòng đó",
     C4: "agestar n110 b15 (60 Hz, bản mở) ghi kích thước 2050*850*1150 = của bản có vỏ cách âm n121 b33 ở 33 / 33 dòng; bảng 50 Hz b14 cùng tổ máy, cùng động cơ, cùng khối lượng ghi kích thước bản mở khác",
@@ -3030,11 +3031,7 @@
     ["C4", "agestar", 110, "g:GR275", "dims", "| GR275 | 275 | 220 | 250 | 200 | 6126-260D | 8.9 | Electrical | ASG274K | 3600*1240*1800 | 1700", "C4"],
     ["C4", "agestar", 110, "g:GR303", "dims", "| GR303 | 303 | 242 | 275 | 220 | 6126-275D | 9.3 | Electrical | ASG314C | 3900*1240*1800 | 2400", "C4"],
     ["C4", "agestar", 110, "g:GR358", "dims", "| GR358 | 358 | 286 | 325 | 260 | STD12D-308 | 10.6 | Electrical | ASG314D | 4400*1450*2250 | 2450", "C4"],
-    ["C5", "agestar", 103, "g:GW344(S)", "weight", "| GW344(S) | 344 | 275 | 313 | 250 | WP12D317E201 | 59.3 | Electrical | ASG314D | 4600*1630*2350 | 4980", "cùng mã tổ máy GW344(S), cùng công suất: n103 b2 (50 Hz) ghi 3000 kg, b3 (60 Hz) ghi 4980 kg, nặng bằng GW413(S) công suất lớn hơn cùng bảng"],
-    ["C5", "agestar", 103, "g:GW413(S)", "weight", "| GW413(S) | 413 | 330 | 375 | 300 | WP13D385E201 | 71.1 | Electrical | ASG314F | 4600*1630*2350 | 4980", "cùng mã tổ máy GW413(S), cùng công suất: n103 b2 (50 Hz) ghi 3300 kg, b3 (60 Hz) ghi 4980 kg, bằng GW344(S) công suất nhỏ hơn cùng bảng"],
     ["C5", "agestar", 107, "g:GW413", "weight", "| GW413 | 413 | 330 | 375 | 300 | WP13D385E200 | 71.1 | Electrical | ASG314F | 4400*1430*2250 | 4850", "bản mở GW413 ghi 4850 kg, nặng hơn bản có vỏ cách âm cùng mã GW413(S) ở n103 b2 (3300 kg)"],
-    ["C5", "agestar", 107, "g:GW344", "weight", "| GW344 | 344 | 275 | 313 | 250 | WP12D317E201 | 59.3 | Electrical | ASG314D | 4400*1430*2300 | 4850", "cùng mã tổ máy GW344, cùng công suất: n107 b10 (50 Hz) ghi 2870 kg, b11 (60 Hz) ghi 4850 kg, nặng bằng GW413 công suất lớn hơn cùng bảng"],
-    ["C5", "agestar", 107, "g:GW413", "weight", "| GW413 | 413 | 330 | 375 | 300 | WP13D385E201 | 71.1 | Electrical | ASG314F | 4460*1530*2320 | 4850", "cùng mã tổ máy GW413, cùng công suất: n107 b10 ghi 4850 kg, b11 ghi 4850 kg, nặng hơn GW495 (3730 kg) công suất lớn hơn cùng bảng"],
     // Đầu phát mức A (Khoa 01/12/2026: 6 dòng, 3 cặp động cơ → đầu phát; 26 dòng mức A2 CHƯA làm). `dropalt`: bản engine của dòng mất `other`
     // (mã đầu phát), bản alternator của dòng không còn; mọi thứ khác của dòng giữ. Phải đo `candidates` (điểm đầu phát) trước khi PR sẵn sàng.
     ["C6", "agestar", 104, "g:GC198(S)", "alt", "| GC198(S) | 198 | 158 | 180 | 144 | 6CTA8.3-G2 | 40 | Electrical | 8.9 | ASG274H | 3300*1150*1650 | 2400", "C6"],
