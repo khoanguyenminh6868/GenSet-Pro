@@ -150,15 +150,56 @@
   const dispLabel = (n, num = String) => `${num(n)} L`;
   const dispText = (c, num) => (c ? c.top.map((n) => dispLabel(n, num)).join(" / ") : "");
 
+  // Số nguồn ghi dung tích mà màn CHƯA TÍNH (việc A, Khoa 30/11/2026): NCC có mục thiếu đơn vị (`missing: unit`) hoặc bị bỏ hẳn
+  // vì số không đọc chắc được (`unread.displacement` của doc, "22,921 L") VÀ không đứng sau giá trị lít nào đang hiện. Giá trị
+  // một nguồn internet thiếu đơn vị tính một nguồn. Một NCC vừa thiếu đơn vị vừa không đọc được số chỉ đếm một lần (ở "đơn vị").
+  // Mục thiếu `ids` (bản chuẩn cũ) → không biết NCC nào đã tính → null (không nói số đoán). → null | { unit, number }.
+  const dispLeftOf = (fields, unread) => {
+    const c = dispOf(fields);
+    if (!c) return null;
+    const counted = new Set();
+    for (const v of c.values) { if (v.oneSource) continue; if (!v.ids) return null; for (const id of v.ids) counted.add(id); }
+    const unit = new Set();
+    let oneSource = 0;
+    for (const it of Array.isArray(fields.displacement) ? fields.displacement : []) {
+      if (!it || !(it.missing || []).includes("unit")) continue;
+      if (isOne(it)) { oneSource++; continue; }
+      if (!Array.isArray(it.ids)) return null;
+      for (const id of it.ids) if (typeof id === "string" && !counted.has(id)) unit.add(id);
+    }
+    const number = new Set((Array.isArray(unread?.displacement) ? unread.displacement : []).filter((id) => typeof id === "string" && !counted.has(id) && !unit.has(id)));
+    // Mục bị bỏ vì lý do KHÁC (đơn vị không phải L mà không ghi "thiếu đơn vị", số ngoài dải, lý do mới sau này): không im lặng,
+    // đếm vào loại chung `other` (mục nào đã ở `unit` / `number` không đếm lại). Hôm nay không có ca nào.
+    const other = new Set();
+    let otherOne = 0;
+    for (const it of Array.isArray(fields.displacement) ? fields.displacement : []) {
+      if (!it || (it.missing || []).includes("unit")) continue;
+      if (isLitre(it) && typeof it.value === "number" && Number.isFinite(it.value) && it.value > 0 && it.value <= 400) continue;
+      if (isOne(it)) { otherOne++; continue; }
+      if (!Array.isArray(it.ids)) return null;
+      for (const id of it.ids) if (typeof id === "string" && !counted.has(id) && !unit.has(id) && !number.has(id)) other.add(id);
+    }
+    const out = { unit: unit.size + oneSource, number: number.size, other: other.size + otherOne };
+    return out.unit || out.number || out.other ? out : null;
+  };
+  // Dòng ghi dưới nhóm; mỗi loại nói đúng lý do: bộ đọc chưa xác định được đơn vị (nhiều trang CÓ ghi "L" nhưng lệch cột),
+  // số chưa đọc chắc được ("22,921 L"), hoặc lý do khác (chung). Không có gì → "".
+  const dispLeftText = (left) => {
+    if (!left) return "";
+    const parts = [left.unit ? `${left.unit} nguồn ghi số mà bộ đọc chưa xác định được đơn vị` : "", left.number ? `${left.number} nguồn ghi số chưa đọc chắc được` : "",
+      left.other ? `${left.other} nguồn khác` : ""].filter(Boolean);
+    return parts.length ? `Còn ${parts.join(", ")}, chưa tính.` : "";
+  };
+
   // Nhóm gộp làm tròn: nhãn của mỗi giá trị và của các cách nguồn ghi.
   const labelled = (c, label, text, num) => c && { ...c, values: c.values.map((v) => ({ ...v, label: label(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: label(m.n, num), suppliers: m.suppliers })) } : {}) })), text: text(c, num) };
 
   // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
-  // text, layouts? }.
-  function groupOf(name, fields, num = String) {
+  // text, layouts?, note? }. `unread` = khoá `unread` của dòng bản chuẩn (chỉ nhóm dung tích dùng).
+  function groupOf(name, fields, num = String, unread = null) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
-    if (name === "disp") return labelled(dispOf(fields), dispLabel, dispText, num);
+    if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
 
@@ -167,8 +208,11 @@
   // đang đăng được dựng từ ĐÚNG những bản ghi NCC nào (updated_at trên web) và mã đọc nào (sha256 từng tệp). Trang và bot dùng
   // CHUNG luật so dưới đây; khác dấu thì không trộn bản chuẩn với đường cũ.
   // READERS: mọi tệp mã quyết nội dung bản chuẩn (cùng danh sách `paths` của workflow, test giữ khớp). `web/` là phần trang tự
-  // kiểm được (tệp nó tải); bot kiểm cả danh sách trên checkout của nó (Q1-B: kiểm chặt).
-  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js",
+  // kiểm được (tệp nó tải); bot kiểm cả danh sách trên checkout của nó (Q1-B: kiểm chặt). Test suppliers/spec-readers.test.mjs
+  // tính bao đóng import và đo hàm được gọi khi dựng bản chuẩn: tệp trên đường tính mà thiếu ở đây thì đỏ. suppliers/supplier-family.mjs
+  // ở đây vì familyOf quyết NCC là hãng nào (isEngineMakerOf → cờ `maker`, thông số tờ hãng); hàm này tách khỏi web/bidprice.js
+  // (tệp tính giá, nằm ngoài dấu) để sửa giá không làm lệch dấu.
+  const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "suppliers/supplier-family.mjs",
     "suppliers/spec-standard.mjs", "suppliers/spec-fields.json", "suppliers/ratings.mjs", "suppliers/config-bot.mjs", "suppliers/ctl-module.mjs",
     "suppliers/controllers-features.mjs", "suppliers/controllers-features-loai.json", "suppliers/one-source.json", "suppliers/one-source-rules.mjs",
     "suppliers/verify.mjs"];
@@ -199,7 +243,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
