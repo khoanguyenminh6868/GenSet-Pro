@@ -74,6 +74,8 @@ test("N2 victory n114: khối \"6 | 105 | 120 | 6.25\" từ V64F / V88F → bỏ
     for (const r of rs) {
       const cells = r.line.split("|").map((x) => x.trim());
       if (r.row >= from) { assert.ok(cells.join("|").includes("6|105|120|6.25"), r.genset); assert.equal(spec(r, "disp"), undefined, r.genset); }
+      // 3 dòng WP4D66 (4.16 = khối D226B nhân 4 xi lanh) đã bỏ ở cot-chep-lech (Khoa 01/12/2026), xem suppliers/cot-chep-lech.test.mjs
+      else if (/^WP4D66/.test(r.model)) assert.equal(spec(r, "disp"), undefined, r.genset);
       else assert.ok(spec(r, "disp"), r.genset);
     }
   }
