@@ -1,0 +1,329 @@
+doc	field	side	kind	value	cond	raw
+engine|engine:3M78|	power_kwm	main	so-vo-dau-cach	{"kwm":[10,6,1500,12,8,1800,18,5,3000,18,5,3600],"rating":null,"rpm":null}	null	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600
+engine|engine:3M78|	power_kwm	branch	so-vo-dau-cach	{"kwm":10.6,"rating":null,"rpm":1500}	{"rpm":1500}	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600
+engine|engine:3M78|	power_kwm	branch	so-vo-dau-cach	{"kwm":12.8,"rating":null,"rpm":1800}	{"rpm":1800}	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600
+engine|engine:3M78|	power_kwm	branch	so-vo-dau-cach	{"kwm":18.5,"rating":null,"rpm":3000}	{"rpm":3000}	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600
+engine|engine:3M78|	power_kwm	branch	so-vo-dau-cach	{"kwm":18.5,"rating":null,"rpm":3600}	{"rpm":3600}	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600
+engine|engine:3M78|	@hash	main	ngoai-co-che	"039faa5bfe2460e6"	null	
+engine|engine:3M78|	@hash	branch	ngoai-co-che	"456aa289f7897be3"	null	
+engine|engine:4110/125Z09D|	power_kwm	main	o-khoang	{"kwm":"65-72","rating":null,"rpm":null}	null	65-72kw
+engine|engine:4110/125Z09D|	power_kwm	branch	o-khoang	{"kwm":{"max":72,"min":65},"rating":null,"rpm":null}	null	65-72kw
+engine|engine:4110/125Z09D|	@hash	main	ngoai-co-che	"6690ce1db07a15a8"	null	
+engine|engine:4110/125Z09D|	@hash	branch	ngoai-co-che	"d3e26a98d98c65e4"	null	
+engine|engine:4DW9239DHMS20W|	power_kwm	main	o-khoang	{"kwm":"29-32","rating":null,"rpm":null}	null	29-32kw
+engine|engine:4DW9239DHMS20W|	power_kwm	branch	o-khoang	{"kwm":{"max":32,"min":29},"rating":null,"rpm":null}	null	29-32kw
+engine|engine:4DW9239DHMS20W|	@hash	main	ngoai-co-che	"9a3773edf2459333"	null	
+engine|engine:4DW9239DHMS20W|	@hash	branch	ngoai-co-che	"9e523f8ef10de6a0"	null	
+engine|engine:4DX2145D|	power_kwm	main	o-khoang	{"kwm":"33-36","rating":null,"rpm":null}	null	33-36kw
+engine|engine:4DX2145D|	power_kwm	branch	o-khoang	{"kwm":{"max":36,"min":33},"rating":null,"rpm":null}	null	33-36kw
+engine|engine:4DX2145D|	@hash	main	ngoai-co-che	"23ea87ed5482671b"	null	
+engine|engine:4DX2145D|	@hash	branch	ngoai-co-che	"54e4f7251b6f0f18"	null	
+engine|engine:4DX2153DHMS20W|	power_kwm	main	o-khoang	{"kwm":"39-43","rating":null,"rpm":null}	null	39-43kw
+engine|engine:4DX2153DHMS20W|	power_kwm	branch	o-khoang	{"kwm":{"max":43,"min":39},"rating":null,"rpm":null}	null	39-43kw
+engine|engine:4DX2153DHMS20W|	@hash	main	ngoai-co-che	"f8119c0fb9fb8fde"	null	
+engine|engine:4DX2153DHMS20W|	@hash	branch	ngoai-co-che	"d7431364a33c3c54"	null	
+engine|engine:4DX2250D|	power_kwm	main	o-khoang	{"kwm":"37-41","rating":null,"rpm":null}	null	37-41kw
+engine|engine:4DX2250D|	power_kwm	branch	o-khoang	{"kwm":{"max":41,"min":37},"rating":null,"rpm":null}	null	37-41kw
+engine|engine:4DX2250D|	@hash	main	ngoai-co-che	"bf5c5df2dab6f906"	null	
+engine|engine:4DX2250D|	@hash	branch	ngoai-co-che	"03c644f1032a89f7"	null	
+engine|engine:4DX2265DHMS20W|	power_kwm	main	o-khoang	{"kwm":"48-53","rating":null,"rpm":null}	null	48-53kw
+engine|engine:4DX2265DHMS20W|	power_kwm	branch	o-khoang	{"kwm":{"max":53,"min":48},"rating":null,"rpm":null}	null	48-53kw
+engine|engine:4DX2265DHMS20W|	@hash	main	ngoai-co-che	"71bd6a41a54789c5"	null	
+engine|engine:4DX2265DHMS20W|	@hash	branch	ngoai-co-che	"c84717c535cafaa9"	null	
+engine|engine:4DX2365D|	power_kwm	main	o-khoang	{"kwm":"48-53","rating":null,"rpm":null}	null	48-53kw
+engine|engine:4DX2365D|	power_kwm	branch	o-khoang	{"kwm":{"max":53,"min":48},"rating":null,"rpm":null}	null	48-53kw
+engine|engine:4DX2365D|	@hash	main	ngoai-co-che	"97c872890da8e762"	null	
+engine|engine:4DX2365D|	@hash	branch	ngoai-co-che	"a41bec5bf92559a1"	null	
+engine|engine:4DX2378DHMS20W|	power_kwm	main	o-khoang	{"kwm":"57-63","rating":null,"rpm":null}	null	57-63kw
+engine|engine:4DX2378DHMS20W|	power_kwm	branch	o-khoang	{"kwm":{"max":63,"min":57},"rating":null,"rpm":null}	null	57-63kw
+engine|engine:4DX2378DHMS20W|	@hash	main	ngoai-co-che	"4e461530c327da2c"	null	
+engine|engine:4DX2378DHMS20W|	@hash	branch	ngoai-co-che	"ea20dccb1d289999"	null	
+engine|engine:CA4DF212D|	power_kwm	main	o-khoang	{"kwm":"84-92","rating":null,"rpm":null}	null	84-92kw
+engine|engine:CA4DF212D|	power_kwm	branch	o-khoang	{"kwm":{"max":92,"min":84},"rating":null,"rpm":null}	null	84-92kw
+engine|engine:CA4DF212D|	@hash	main	ngoai-co-che	"83aa8025ce1ce95a"	null	
+engine|engine:CA4DF212D|	@hash	branch	ngoai-co-che	"450faf27bc631601"	null	
+engine|engine:CA6DF217D|	power_kwm	main	o-khoang	{"kwm":"125-138","rating":null,"rpm":null}	null	125-138kw
+engine|engine:CA6DF217D|	power_kwm	branch	o-khoang	{"kwm":{"max":138,"min":125},"rating":null,"rpm":null}	null	125-138kw
+engine|engine:CA6DF217D|	@hash	main	ngoai-co-che	"1564f193c0294788"	null	
+engine|engine:CA6DF217D|	@hash	branch	ngoai-co-che	"905b5219c3033563"	null	
+engine|engine:CA6DF219D|	power_kwm	main	o-khoang	{"kwm":"140-154","rating":null,"rpm":null}	null	140-154kw
+engine|engine:CA6DF219D|	power_kwm	branch	o-khoang	{"kwm":{"max":154,"min":140},"rating":null,"rpm":null}	null	140-154kw
+engine|engine:CA6DF219D|	@hash	main	ngoai-co-che	"2dc4b1938bcb6ebf"	null	
+engine|engine:CA6DF219D|	@hash	branch	ngoai-co-che	"f48c279b4e775110"	null	
+engine|engine:CA6DF2D14D|	power_kwm	main	o-khoang	{"kwm":"96-105","rating":null,"rpm":null}	null	96-105kw
+engine|engine:CA6DF2D14D|	power_kwm	branch	o-khoang	{"kwm":{"max":105,"min":96},"rating":null,"rpm":null}	null	96-105kw
+engine|engine:CA6DF2D14D|	@hash	main	ngoai-co-che	"c85e0d42dca7ad64"	null	
+engine|engine:CA6DF2D14D|	@hash	branch	ngoai-co-che	"55fbf4b7eaf87627"	null	
+engine|engine:CA6DL124D|	power_kwm	main	o-khoang	{"kwm":"176-194","rating":null,"rpm":null}	null	176-194kw
+engine|engine:CA6DL124D|	power_kwm	branch	o-khoang	{"kwm":{"max":194,"min":176},"rating":null,"rpm":null}	null	176-194kw
+engine|engine:CA6DL124D|	@hash	main	ngoai-co-che	"1ae19bb1ef9bfcf9"	null	
+engine|engine:CA6DL124D|	@hash	branch	ngoai-co-che	"de5e3fd4ed8bef34"	null	
+engine|engine:CA6DL227D|	power_kwm	main	o-khoang	{"kwm":"205-226","rating":null,"rpm":null}	null	205-226kw
+engine|engine:CA6DL227D|	power_kwm	branch	o-khoang	{"kwm":{"max":226,"min":205},"rating":null,"rpm":null}	null	205-226kw
+engine|engine:CA6DL227D|	@hash	main	ngoai-co-che	"f1ab9ba2b8f76809"	null	
+engine|engine:CA6DL227D|	@hash	branch	ngoai-co-che	"3060698df7206ef5"	null	
+engine|engine:CA6DL230|	power_kwm	main	o-khoang	{"kwm":"227-251","rating":null,"rpm":null}	null	227-251kw
+engine|engine:CA6DL230|	power_kwm	branch	o-khoang	{"kwm":{"max":251,"min":227},"rating":null,"rpm":null}	null	227-251kw
+engine|engine:CA6DL230|	@hash	main	ngoai-co-che	"96559b9e31a8ce19"	null	
+engine|engine:CA6DL230|	@hash	branch	ngoai-co-che	"ec625217edac9edf"	null	
+engine|engine:CA6DM239D|	power_kwm	main	o-khoang	{"kwm":"287-316","rating":null,"rpm":null}	null	287-316kw
+engine|engine:CA6DM239D|	power_kwm	branch	o-khoang	{"kwm":{"max":316,"min":287},"rating":null,"rpm":null}	null	287-316kw
+engine|engine:CA6DM239D|	@hash	main	ngoai-co-che	"83e510704a5b778b"	null	
+engine|engine:CA6DM239D|	@hash	branch	ngoai-co-che	"c19b30625fce8dbd"	null	
+engine|engine:CA6DM241D|	power_kwm	main	o-khoang	{"kwm":"300-330","rating":null,"rpm":null}	null	300-330kw
+engine|engine:CA6DM241D|	power_kwm	branch	o-khoang	{"kwm":{"max":330,"min":300},"rating":null,"rpm":null}	null	300-330kw
+engine|engine:CA6DM241D|	@hash	main	ngoai-co-che	"702c337e0dd319c4"	null	
+engine|engine:CA6DM241D|	@hash	branch	ngoai-co-che	"2007b3a5eaa27a3c"	null	
+engine|engine:CA6DM2J39D|	power_kwm	main	o-khoang	{"kwm":"287-316","rating":null,"rpm":null}	null	287-316kw
+engine|engine:CA6DM2J39D|	power_kwm	branch	o-khoang	{"kwm":{"max":316,"min":287},"rating":null,"rpm":null}	null	287-316kw
+engine|engine:CA6DM2J39D|	@hash	main	ngoai-co-che	"97b10e8271eea980"	null	
+engine|engine:CA6DM2J39D|	@hash	branch	ngoai-co-che	"a1827416fdf0225a"	null	
+engine|engine:CA6DM2J41D|	power_kwm	main	o-khoang	{"kwm":"300-330","rating":null,"rpm":null}	null	300-330kw
+engine|engine:CA6DM2J41D|	power_kwm	branch	o-khoang	{"kwm":{"max":330,"min":300},"rating":null,"rpm":null}	null	300-330kw
+engine|engine:CA6DM2J41D|	@hash	main	ngoai-co-che	"e74b5d9121cf1048"	null	
+engine|engine:CA6DM2J41D|	@hash	branch	ngoai-co-che	"5eb8afd11262374b"	null	
+engine|engine:CA6DN145D|	power_kwm	main	o-khoang	{"kwm":"332-365","rating":null,"rpm":null}	null	332-365kw
+engine|engine:CA6DN145D|	power_kwm	branch	o-khoang	{"kwm":{"max":365,"min":332},"rating":null,"rpm":null}	null	332-365kw
+engine|engine:CA6DN145D|	@hash	main	ngoai-co-che	"1b1bd90a367c7f74"	null	
+engine|engine:CA6DN145D|	@hash	branch	ngoai-co-che	"9c31301996325036"	null	
+engine|engine:CA6DN1J45D|	power_kwm	main	o-khoang	{"kwm":"332-365","rating":null,"rpm":null}	null	332-365kw
+engine|engine:CA6DN1J45D|	power_kwm	branch	o-khoang	{"kwm":{"max":365,"min":332},"rating":null,"rpm":null}	null	332-365kw
+engine|engine:CA6DN1J45D|	@hash	main	ngoai-co-che	"2a44a23d5cd367fb"	null	
+engine|engine:CA6DN1J45D|	@hash	branch	ngoai-co-che	"398e27a4c4dd8980"	null	
+engine|engine:D25PRO|	power_kwm	main	o-khoang	{"kwm":"118-125","rating":null,"rpm":3000}	{"rpm":3000}	118-125/3000
+engine|engine:D25PRO|	power_kwm	branch	o-khoang	{"kwm":{"max":125,"min":118},"rating":null,"rpm":3000}	{"rpm":3000}	118-125/3000
+engine|engine:D25PRO|	@hash	main	ngoai-co-che	"2bf59d127956ac28"	null	
+engine|engine:D25PRO|	@hash	branch	ngoai-co-che	"0288f389e829a985"	null	
+engine|engine:D30TCIF|	power_kwm	main	o-khoang	{"kwm":"93-125","rating":null,"rpm":2800}	{"rpm":2800}	93-125/2800
+engine|engine:D30TCIF|	power_kwm	branch	o-khoang	{"kwm":{"max":125,"min":93},"rating":null,"rpm":2800}	{"rpm":2800}	93-125/2800
+engine|engine:D30TCIF|	@hash	main	ngoai-co-che	"3fee0accb61155a9"	null	
+engine|engine:D30TCIF|	@hash	branch	ngoai-co-che	"ce9eae4cd86c1f8c"	null	
+engine|engine:D30TCIF200|	power_kwm	main	o-khoang	{"kwm":"125-147","rating":null,"rpm":2800}	{"rpm":2800}	125 -147 /2800
+engine|engine:D30TCIF200|	power_kwm	branch	o-khoang	{"kwm":{"max":147,"min":125},"rating":null,"rpm":2800}	{"rpm":2800}	125 -147 /2800
+engine|engine:D30TCIF200|	@hash	main	ngoai-co-che	"eb4f45768445dda4"	null	
+engine|engine:D30TCIF200|	@hash	branch	ngoai-co-che	"7e1afae6f018bbb6"	null	
+engine|engine:D40TCIF|	power_kwm	main	o-khoang	{"kwm":"95-147","rating":null,"rpm":2300}	{"rpm":2300}	95-147/2300
+engine|engine:D40TCIF|	power_kwm	branch	o-khoang	{"kwm":{"max":147,"min":95},"rating":null,"rpm":2300}	{"rpm":2300}	95-147/2300
+engine|engine:D40TCIF|	@hash	main	ngoai-co-che	"679a42ce8f7bbc84"	null	
+engine|engine:D40TCIF|	@hash	branch	ngoai-co-che	"908a4ae5ba0f361a"	null	
+engine|engine:D43TCIF|	power_kwm	main	o-khoang	{"kwm":"121-162","rating":null,"rpm":2300}	{"rpm":2300}	121-162/2300
+engine|engine:D43TCIF|	power_kwm	branch	o-khoang	{"kwm":{"max":162,"min":121},"rating":null,"rpm":2300}	{"rpm":2300}	121-162/2300
+engine|engine:D43TCIF|	@hash	main	ngoai-co-che	"16f2acdbc6f35213"	null	
+engine|engine:D43TCIF|	@hash	branch	ngoai-co-che	"fd3cce38e17a068d"	null	
+engine|engine:D45TCIF|	power_kwm	main	o-khoang	{"kwm":"140-176","rating":null,"rpm":2300}	{"rpm":2300}	140-176/2300
+engine|engine:D45TCIF|	power_kwm	branch	o-khoang	{"kwm":{"max":176,"min":140},"rating":null,"rpm":2300}	{"rpm":2300}	140-176/2300
+engine|engine:D45TCIF|	@hash	main	ngoai-co-che	"ba2cef2e72b3e8cb"	null	
+engine|engine:D45TCIF|	@hash	branch	ngoai-co-che	"4ab690e034131182"	null	
+engine|engine:D47TCIF|	power_kwm	main	o-khoang	{"kwm":"147-180","rating":null,"rpm":2300}	{"rpm":2300}	147-180/2300
+engine|engine:D47TCIF|	power_kwm	branch	o-khoang	{"kwm":{"max":180,"min":147},"rating":null,"rpm":2300}	{"rpm":2300}	147-180/2300
+engine|engine:D47TCIF|	@hash	main	ngoai-co-che	"0b5e87d3ab56213a"	null	
+engine|engine:D47TCIF|	@hash	branch	ngoai-co-che	"ef466e7c715b1ac8"	null	
+engine|engine:EV80|	power_kwm	main	so-vo-dau-cach	{"kwm":[13,5,3000,15,3600],"rating":null,"rpm":null}	null	13 . 5/3000 15/3600
+engine|engine:EV80|	power_kwm	branch	so-vo-dau-cach	{"kwm":13.5,"rating":null,"rpm":3000}	{"rpm":3000}	13 . 5/3000 15/3600
+engine|engine:EV80|	power_kwm	branch	so-vo-dau-cach	{"kwm":15,"rating":null,"rpm":3600}	{"rpm":3600}	13 . 5/3000 15/3600
+engine|engine:EV80|	@hash	main	ngoai-co-che	"af92bbb8f19f0f86"	null	
+engine|engine:EV80|	@hash	branch	ngoai-co-che	"6f434d2ce34aca59"	null	
+engine|engine:WD129TAD23|	power_kwm	main	o-khoang	{"kwm":"235-259","rating":null,"rpm":null}	null	235-259
+engine|engine:WD129TAD23|	power_kwm	branch	o-khoang	{"kwm":{"max":259,"min":235},"rating":null,"rpm":null}	null	235-259
+engine|engine:WD129TAD23|	@hash	main	ngoai-co-che	"8eccd0327d1841ed"	null	
+engine|engine:WD129TAD23|	@hash	branch	ngoai-co-che	"b06806ed4f44e984"	null	
+engine|engine:WD129TAD2310|	power_kwm	main	o-khoang	{"kwm":"235-259","rating":null,"rpm":null}	null	235-259
+engine|engine:WD129TAD2310|	power_kwm	branch	o-khoang	{"kwm":{"max":259,"min":235},"rating":null,"rpm":null}	null	235-259
+engine|engine:WD129TAD2310|	@hash	main	ngoai-co-che	"51b2ee1617293c3c"	null	
+engine|engine:WD129TAD2310|	@hash	branch	ngoai-co-che	"5f1e0a4cf62e7da6"	null	
+engine|engine:WD129TAD25|	power_kwm	main	o-khoang	{"kwm":"258-284","rating":null,"rpm":null}	null	258-284
+engine|engine:WD129TAD25|	power_kwm	branch	o-khoang	{"kwm":{"max":284,"min":258},"rating":null,"rpm":null}	null	258-284
+engine|engine:WD129TAD25|	@hash	main	ngoai-co-che	"12dfa6fd4b92fc2e"	null	
+engine|engine:WD129TAD25|	@hash	branch	ngoai-co-che	"ed2ae4aaa4ec0595"	null	
+engine|engine:WD129TAD2510|	power_kwm	main	o-khoang	{"kwm":"258-284","rating":null,"rpm":null}	null	258-284
+engine|engine:WD129TAD2510|	power_kwm	branch	o-khoang	{"kwm":{"max":284,"min":258},"rating":null,"rpm":null}	null	258-284
+engine|engine:WD129TAD2510|	@hash	main	ngoai-co-che	"6494396ac902c43d"	null	
+engine|engine:WD129TAD2510|	@hash	branch	ngoai-co-che	"8e3cbe296b086d86"	null	
+engine|engine:WD135TAD28|	power_kwm	main	o-khoang	{"kwm":"280-308","rating":null,"rpm":null}	null	280-308
+engine|engine:WD135TAD28|	power_kwm	branch	o-khoang	{"kwm":{"max":308,"min":280},"rating":null,"rpm":null}	null	280-308
+engine|engine:WD135TAD28|	@hash	main	ngoai-co-che	"7d829a2e204bb98d"	null	
+engine|engine:WD135TAD28|	@hash	branch	ngoai-co-che	"606c67dee9907643"	null	
+engine|engine:WD135TAD2810|	power_kwm	main	o-khoang	{"kwm":"280-308","rating":null,"rpm":null}	null	280-308
+engine|engine:WD135TAD2810|	power_kwm	branch	o-khoang	{"kwm":{"max":308,"min":280},"rating":null,"rpm":null}	null	280-308
+engine|engine:WD135TAD2810|	@hash	main	ngoai-co-che	"d2778ebf1969d378"	null	
+engine|engine:WD135TAD2810|	@hash	branch	ngoai-co-che	"eb0555ac6f971561"	null	
+engine|engine:WD145TAD30|	power_kwm	main	o-khoang	{"kwm":"309-340","rating":null,"rpm":null}	null	309-340
+engine|engine:WD145TAD30|	power_kwm	branch	o-khoang	{"kwm":{"max":340,"min":309},"rating":null,"rpm":null}	null	309-340
+engine|engine:WD145TAD30|	@hash	main	ngoai-co-che	"509103b50edced9c"	null	
+engine|engine:WD145TAD30|	@hash	branch	ngoai-co-che	"6c8ef1aaad44c626"	null	
+engine|engine:WD145TAD3010|	power_kwm	main	o-khoang	{"kwm":"309-340","rating":null,"rpm":null}	null	309-340
+engine|engine:WD145TAD3010|	power_kwm	branch	o-khoang	{"kwm":{"max":340,"min":309},"rating":null,"rpm":null}	null	309-340
+engine|engine:WD145TAD3010|	@hash	main	ngoai-co-che	"6dd543b97ea3c0a8"	null	
+engine|engine:WD145TAD3010|	@hash	branch	ngoai-co-che	"0e8944bce4ff03a5"	null	
+engine|engine:WD145TAD3310|	power_kwm	main	o-khoang	{"kwm":"339-373","rating":null,"rpm":null}	null	339-373
+engine|engine:WD145TAD3310|	power_kwm	branch	o-khoang	{"kwm":{"max":373,"min":339},"rating":null,"rpm":null}	null	339-373
+engine|engine:WD145TAD3310|	@hash	main	ngoai-co-che	"788a76c3d0dd2b5a"	null	
+engine|engine:WD145TAD3310|	@hash	branch	ngoai-co-che	"c3e46cc0729c5aae"	null	
+engine|engine:WD145TAD33L|	power_kwm	main	o-khoang	{"kwm":"339-373","rating":null,"rpm":null}	null	339-373
+engine|engine:WD145TAD33L|	power_kwm	branch	o-khoang	{"kwm":{"max":373,"min":339},"rating":null,"rpm":null}	null	339-373
+engine|engine:WD145TAD33L|	@hash	main	ngoai-co-che	"c16b8ab297d344b6"	null	
+engine|engine:WD145TAD33L|	@hash	branch	ngoai-co-che	"0a5b2dfd50306877"	null	
+engine|engine:WD145TAD35|	power_kwm	main	o-khoang	{"kwm":"353-388","rating":null,"rpm":null}	null	353-388
+engine|engine:WD145TAD35|	power_kwm	branch	o-khoang	{"kwm":{"max":388,"min":353},"rating":null,"rpm":null}	null	353-388
+engine|engine:WD145TAD35|	@hash	main	ngoai-co-che	"98701d29a6375b5e"	null	
+engine|engine:WD145TAD35|	@hash	branch	ngoai-co-che	"c62cb4a8b211eb0e"	null	
+engine|engine:WD145TAD3510|	power_kwm	main	o-khoang	{"kwm":"353-388","rating":null,"rpm":null}	null	353-388
+engine|engine:WD145TAD3510|	power_kwm	branch	o-khoang	{"kwm":{"max":388,"min":353},"rating":null,"rpm":null}	null	353-388
+engine|engine:WD145TAD3510|	@hash	main	ngoai-co-che	"10b9e4f3e8555206"	null	
+engine|engine:WD145TAD3510|	@hash	branch	ngoai-co-che	"37a3ebbaf92daa22"	null	
+engine|engine:WD164TAD43|	power_kwm	main	o-khoang	{"kwm":"430-473","rating":null,"rpm":null}	null	430-473
+engine|engine:WD164TAD43|	power_kwm	branch	o-khoang	{"kwm":{"max":473,"min":430},"rating":null,"rpm":null}	null	430-473
+engine|engine:WD164TAD43|	@hash	main	ngoai-co-che	"38690cdc22885868"	null	
+engine|engine:WD164TAD43|	@hash	branch	ngoai-co-che	"2fddb5d9c34d80b2"	null	
+engine|engine:WD164TAD45|	power_kwm	main	o-khoang	{"kwm":"450-495","rating":null,"rpm":null}	null	450-495
+engine|engine:WD164TAD45|	power_kwm	branch	o-khoang	{"kwm":{"max":495,"min":450},"rating":null,"rpm":null}	null	450-495
+engine|engine:WD164TAD45|	@hash	main	ngoai-co-che	"4436eb21ea3d4fa9"	null	
+engine|engine:WD164TAD45|	@hash	branch	ngoai-co-che	"63a31c4c12ff73da"	null	
+engine|engine:WD180TAD61|	power_kwm	main	o-khoang	{"kwm":"618-680","rating":null,"rpm":null}	null	618-680
+engine|engine:WD180TAD61|	power_kwm	branch	o-khoang	{"kwm":{"max":680,"min":618},"rating":null,"rpm":null}	null	618-680
+engine|engine:WD180TAD61|	@hash	main	ngoai-co-che	"e998d80df9ca7ef0"	null	
+engine|engine:WD180TAD61|	@hash	branch	ngoai-co-che	"be5d50402f45f22f"	null	
+engine|engine:WD269TAD38|	power_kwm	main	o-khoang	{"kwm":"382-420","rating":null,"rpm":null}	null	382-420
+engine|engine:WD269TAD38|	power_kwm	branch	o-khoang	{"kwm":{"max":420,"min":382},"rating":null,"rpm":null}	null	382-420
+engine|engine:WD269TAD38|	@hash	main	ngoai-co-che	"0164b4ff956c6f8f"	null	
+engine|engine:WD269TAD38|	@hash	branch	ngoai-co-che	"2b2826ac3c910ac7"	null	
+engine|engine:WD269TAD3810|	power_kwm	main	o-khoang	{"kwm":"382-420","rating":null,"rpm":null}	null	382-420
+engine|engine:WD269TAD3810|	power_kwm	branch	o-khoang	{"kwm":{"max":420,"min":382},"rating":null,"rpm":null}	null	382-420
+engine|engine:WD269TAD3810|	@hash	main	ngoai-co-che	"4a9148b0c1cec539"	null	
+engine|engine:WD269TAD3810|	@hash	branch	ngoai-co-che	"fb9d97e14de25d92"	null	
+engine|engine:WD269TAD41|	power_kwm	main	o-khoang	{"kwm":"418-460","rating":null,"rpm":null}	null	418-460
+engine|engine:WD269TAD41|	power_kwm	branch	o-khoang	{"kwm":{"max":460,"min":418},"rating":null,"rpm":null}	null	418-460
+engine|engine:WD269TAD41|	@hash	main	ngoai-co-che	"47eb09b2dc46971b"	null	
+engine|engine:WD269TAD41|	@hash	branch	ngoai-co-che	"0a9fdff495775bdd"	null	
+engine|engine:WD269TAD4110|	power_kwm	main	o-khoang	{"kwm":"418-460","rating":null,"rpm":null}	null	418-460
+engine|engine:WD269TAD4110|	power_kwm	branch	o-khoang	{"kwm":{"max":460,"min":418},"rating":null,"rpm":null}	null	418-460
+engine|engine:WD269TAD4110|	@hash	main	ngoai-co-che	"4aac490d7395f98b"	null	
+engine|engine:WD269TAD4110|	@hash	branch	ngoai-co-che	"f35995ba3ae12559"	null	
+engine|engine:WD269TAD43|	power_kwm	main	o-khoang	{"kwm":"432-475","rating":null,"rpm":null}	null	432-475
+engine|engine:WD269TAD43|	power_kwm	branch	o-khoang	{"kwm":{"max":475,"min":432},"rating":null,"rpm":null}	null	432-475
+engine|engine:WD269TAD43|	@hash	main	ngoai-co-che	"4a3ec91873b9cfc7"	null	
+engine|engine:WD269TAD43|	@hash	branch	ngoai-co-che	"19f1604cc7dcffd6"	null	
+engine|engine:WD269TAD4310|	power_kwm	main	o-khoang	{"kwm":"432-475","rating":null,"rpm":null}	null	432-475
+engine|engine:WD269TAD4310|	power_kwm	branch	o-khoang	{"kwm":{"max":475,"min":432},"rating":null,"rpm":null}	null	432-475
+engine|engine:WD269TAD4310|	@hash	main	ngoai-co-che	"bd375a98643c8190"	null	
+engine|engine:WD269TAD4310|	@hash	branch	ngoai-co-che	"1496765145966a31"	null	
+engine|engine:WD269TAD45|	power_kwm	main	o-khoang	{"kwm":"465-512","rating":null,"rpm":null}	null	465-512
+engine|engine:WD269TAD45|	power_kwm	branch	o-khoang	{"kwm":{"max":512,"min":465},"rating":null,"rpm":null}	null	465-512
+engine|engine:WD269TAD45|	@hash	main	ngoai-co-che	"c8fe2fa05336e21c"	null	
+engine|engine:WD269TAD45|	@hash	branch	ngoai-co-che	"f72a01c253b6286f"	null	
+engine|engine:WD269TAD4510|	power_kwm	main	o-khoang	{"kwm":"465-512","rating":null,"rpm":null}	null	465-512
+engine|engine:WD269TAD4510|	power_kwm	branch	o-khoang	{"kwm":{"max":512,"min":465},"rating":null,"rpm":null}	null	465-512
+engine|engine:WD269TAD4510|	@hash	main	ngoai-co-che	"a000e5e867248239"	null	
+engine|engine:WD269TAD4510|	@hash	branch	ngoai-co-che	"8e05d31b734cd360"	null	
+engine|engine:WD269TAD48|	power_kwm	main	o-khoang	{"kwm":"482-530","rating":null,"rpm":null}	null	482-530
+engine|engine:WD269TAD48|	power_kwm	branch	o-khoang	{"kwm":{"max":530,"min":482},"rating":null,"rpm":null}	null	482-530
+engine|engine:WD269TAD48|	@hash	main	ngoai-co-che	"2800cb917aa05e55"	null	
+engine|engine:WD269TAD48|	@hash	branch	ngoai-co-che	"d8b2ed911084d229"	null	
+engine|engine:WD269TAD4810|	power_kwm	main	o-khoang	{"kwm":"482-530","rating":null,"rpm":null}	null	482-530
+engine|engine:WD269TAD4810|	power_kwm	branch	o-khoang	{"kwm":{"max":530,"min":482},"rating":null,"rpm":null}	null	482-530
+engine|engine:WD269TAD4810|	@hash	main	ngoai-co-che	"f064d64fd59dfb37"	null	
+engine|engine:WD269TAD4810|	@hash	branch	ngoai-co-che	"95195b7be837e52d"	null	
+engine|engine:WD269TAD50|	power_kwm	main	o-khoang	{"kwm":"506-556","rating":null,"rpm":null}	null	506-556
+engine|engine:WD269TAD50|	power_kwm	branch	o-khoang	{"kwm":{"max":556,"min":506},"rating":null,"rpm":null}	null	506-556
+engine|engine:WD269TAD50|	@hash	main	ngoai-co-che	"086b9fffefcb8162"	null	
+engine|engine:WD269TAD50|	@hash	branch	ngoai-co-che	"1166f6bfb3a66b6a"	null	
+engine|engine:WD269TAD5010|	power_kwm	main	o-khoang	{"kwm":"506-556","rating":null,"rpm":null}	null	506-556
+engine|engine:WD269TAD5010|	power_kwm	branch	o-khoang	{"kwm":{"max":556,"min":506},"rating":null,"rpm":null}	null	506-556
+engine|engine:WD269TAD5010|	@hash	main	ngoai-co-che	"d9a6596ffea8d513"	null	
+engine|engine:WD269TAD5010|	@hash	branch	ngoai-co-che	"e000e2ccbcf79ccc"	null	
+engine|engine:WD269TAD56|	power_kwm	main	o-khoang	{"kwm":"562-618","rating":null,"rpm":null}	null	562-618
+engine|engine:WD269TAD56|	power_kwm	branch	o-khoang	{"kwm":{"max":618,"min":562},"rating":null,"rpm":null}	null	562-618
+engine|engine:WD269TAD56|	@hash	main	ngoai-co-che	"25efd512d6c79c11"	null	
+engine|engine:WD269TAD56|	@hash	branch	ngoai-co-che	"12068898ba2d675b"	null	
+engine|engine:WD269TAD5610|	power_kwm	main	o-khoang	{"kwm":"562-618","rating":null,"rpm":null}	null	562-618
+engine|engine:WD269TAD5610|	power_kwm	branch	o-khoang	{"kwm":{"max":618,"min":562},"rating":null,"rpm":null}	null	562-618
+engine|engine:WD269TAD5610|	@hash	main	ngoai-co-che	"124e0d93987671c6"	null	
+engine|engine:WD269TAD5610|	@hash	branch	ngoai-co-che	"bf8717dfc7f3af15"	null	
+engine|engine:WD287TAD58|	power_kwm	main	o-khoang	{"kwm":"588-647","rating":null,"rpm":null}	null	588-647
+engine|engine:WD287TAD58|	power_kwm	branch	o-khoang	{"kwm":{"max":647,"min":588},"rating":null,"rpm":null}	null	588-647
+engine|engine:WD287TAD58|	@hash	main	ngoai-co-che	"22be1ff78097ac0b"	null	
+engine|engine:WD287TAD58|	@hash	branch	ngoai-co-che	"3fcea4e3151f1c44"	null	
+engine|engine:WD287TAD5810|	power_kwm	main	o-khoang	{"kwm":"588-647","rating":null,"rpm":null}	null	588-647
+engine|engine:WD287TAD5810|	power_kwm	branch	o-khoang	{"kwm":{"max":647,"min":588},"rating":null,"rpm":null}	null	588-647
+engine|engine:WD287TAD5810|	@hash	main	ngoai-co-che	"2ea34c46eaa9eeec"	null	
+engine|engine:WD287TAD5810|	@hash	branch	ngoai-co-che	"cf02a86205ee591b"	null	
+engine|engine:WD287TAD61L|	power_kwm	main	o-khoang	{"kwm":"618-680","rating":null,"rpm":null}	null	618-680
+engine|engine:WD287TAD61L|	power_kwm	branch	o-khoang	{"kwm":{"max":680,"min":618},"rating":null,"rpm":null}	null	618-680
+engine|engine:WD287TAD61L|	@hash	main	ngoai-co-che	"da1987238f03ec01"	null	
+engine|engine:WD287TAD61L|	@hash	branch	ngoai-co-che	"5f63f014ffbaeed9"	null	
+engine|engine:WD287TAD61L10|	power_kwm	main	o-khoang	{"kwm":"618-680","rating":null,"rpm":null}	null	618-680
+engine|engine:WD287TAD61L10|	power_kwm	branch	o-khoang	{"kwm":{"max":680,"min":618},"rating":null,"rpm":null}	null	618-680
+engine|engine:WD287TAD61L10|	@hash	main	ngoai-co-che	"b31c7a9621049475"	null	
+engine|engine:WD287TAD61L10|	@hash	branch	ngoai-co-che	"18a75a773497fe56"	null	
+engine|engine:WD327TAD68|	power_kwm	main	o-khoang	{"kwm":"682-750","rating":null,"rpm":null}	null	682-750
+engine|engine:WD327TAD68|	power_kwm	branch	o-khoang	{"kwm":{"max":750,"min":682},"rating":null,"rpm":null}	null	682-750
+engine|engine:WD327TAD68|	@hash	main	ngoai-co-che	"2fe7097f4c31f74d"	null	
+engine|engine:WD327TAD68|	@hash	branch	ngoai-co-che	"a7ad89baae48262c"	null	
+engine|engine:WD327TAD6810|	power_kwm	main	o-khoang	{"kwm":"682-750","rating":null,"rpm":null}	null	682-750
+engine|engine:WD327TAD6810|	power_kwm	branch	o-khoang	{"kwm":{"max":750,"min":682},"rating":null,"rpm":null}	null	682-750
+engine|engine:WD327TAD6810|	@hash	main	ngoai-co-che	"5a3ea4d5221e3cf4"	null	
+engine|engine:WD327TAD6810|	@hash	branch	ngoai-co-che	"2ed49f58956cd395"	null	
+engine|engine:WD327TAD73|	power_kwm	main	o-khoang	{"kwm":"730-803","rating":null,"rpm":null}	null	730-803
+engine|engine:WD327TAD73|	power_kwm	branch	o-khoang	{"kwm":{"max":803,"min":730},"rating":null,"rpm":null}	null	730-803
+engine|engine:WD327TAD73|	@hash	main	ngoai-co-che	"9a11b0ebc6066fd8"	null	
+engine|engine:WD327TAD73|	@hash	branch	ngoai-co-che	"436feab37c80f49d"	null	
+engine|engine:WD327TAD78|	power_kwm	main	o-khoang	{"kwm":"780-858","rating":null,"rpm":null}	null	780-858
+engine|engine:WD327TAD78|	power_kwm	branch	o-khoang	{"kwm":{"max":858,"min":780},"rating":null,"rpm":null}	null	780-858
+engine|engine:WD327TAD78|	@hash	main	ngoai-co-che	"c56e19801503073b"	null	
+engine|engine:WD327TAD78|	@hash	branch	ngoai-co-che	"f584cc18d9670470"	null	
+engine|engine:WD327TAD7810|	power_kwm	main	o-khoang	{"kwm":"780-858","rating":null,"rpm":null}	null	780-858
+engine|engine:WD327TAD7810|	power_kwm	branch	o-khoang	{"kwm":{"max":858,"min":780},"rating":null,"rpm":null}	null	780-858
+engine|engine:WD327TAD7810|	@hash	main	ngoai-co-che	"d5f2222c8f3f972a"	null	
+engine|engine:WD327TAD7810|	@hash	branch	ngoai-co-che	"f808b1d1eb6b3666"	null	
+engine|engine:WD327TAD82|	power_kwm	main	o-khoang	{"kwm":"820-902","rating":null,"rpm":null}	null	820-902
+engine|engine:WD327TAD82|	power_kwm	branch	o-khoang	{"kwm":{"max":902,"min":820},"rating":null,"rpm":null}	null	820-902
+engine|engine:WD327TAD82|	@hash	main	ngoai-co-che	"bdbf7e578657b93c"	null	
+engine|engine:WD327TAD82|	@hash	branch	ngoai-co-che	"e9cd976db12b3517"	null	
+engine|engine:WD327TAD8210|	power_kwm	main	o-khoang	{"kwm":"820-902","rating":null,"rpm":null}	null	820-902
+engine|engine:WD327TAD8210|	power_kwm	branch	o-khoang	{"kwm":{"max":902,"min":820},"rating":null,"rpm":null}	null	820-902
+engine|engine:WD327TAD8210|	@hash	main	ngoai-co-che	"913f5f1ee2e72666"	null	
+engine|engine:WD327TAD8210|	@hash	branch	ngoai-co-che	"803c703326aa04dd"	null	
+engine|engine:WD327TAD88|	power_kwm	main	o-khoang	{"kwm":"882-970","rating":null,"rpm":null}	null	882-970
+engine|engine:WD327TAD88|	power_kwm	branch	o-khoang	{"kwm":{"max":970,"min":882},"rating":null,"rpm":null}	null	882-970
+engine|engine:WD327TAD88|	@hash	main	ngoai-co-che	"d0c8b6e284f34d4f"	null	
+engine|engine:WD327TAD88|	@hash	branch	ngoai-co-che	"287d191f20a5c82e"	null	
+engine|engine:WJ43D6|	power_kwm	main	o-khoang	{"kwm":"56-61.6","rating":null,"rpm":null}	null	56-61.6
+engine|engine:WJ43D6|	power_kwm	branch	o-khoang	{"kwm":{"max":61.6,"min":56},"rating":null,"rpm":null}	null	56-61.6
+engine|engine:WJ43D6|	@hash	main	ngoai-co-che	"0a373d61235ac777"	null	
+engine|engine:WJ43D6|	@hash	branch	ngoai-co-che	"0ff96ee79fa0882a"	null	
+engine|engine:WJ45TAD7|	power_kwm	main	o-khoang	{"kwm":"66-72.6","rating":null,"rpm":null}	null	66-72.6
+engine|engine:WJ45TAD7|	power_kwm	branch	o-khoang	{"kwm":{"max":72.6,"min":66},"rating":null,"rpm":null}	null	66-72.6
+engine|engine:WJ45TAD7|	@hash	main	ngoai-co-che	"d35ba71d0508ddc4"	null	
+engine|engine:WJ45TAD7|	@hash	branch	ngoai-co-che	"7213ca63aa7b6289"	null	
+engine|engine:WJ65TD8|	power_kwm	main	o-khoang	{"kwm":"84-92.4","rating":null,"rpm":null}	null	84-92.4
+engine|engine:WJ65TD8|	power_kwm	branch	o-khoang	{"kwm":{"max":92.4,"min":84},"rating":null,"rpm":null}	null	84-92.4
+engine|engine:WJ65TD8|	@hash	main	ngoai-co-che	"49d3ac9d5ea2df85"	null	
+engine|engine:WJ65TD8|	@hash	branch	ngoai-co-che	"6ea65b8bce3e9342"	null	
+engine|engine:WJ68TAD11|	power_kwm	main	o-khoang	{"kwm":"110-121","rating":null,"rpm":null}	null	110-121
+engine|engine:WJ68TAD11|	power_kwm	branch	o-khoang	{"kwm":{"max":121,"min":110},"rating":null,"rpm":null}	null	110-121
+engine|engine:WJ68TAD11|	@hash	main	ngoai-co-che	"f61bf69d9ac74e1c"	null	
+engine|engine:WJ68TAD11|	@hash	branch	ngoai-co-che	"26daad74bc3e7347"	null	
+engine|engine:WJ78TAD17|	power_kwm	main	o-khoang	{"kwm":"170-187","rating":null,"rpm":null}	null	170-187
+engine|engine:WJ78TAD17|	power_kwm	branch	o-khoang	{"kwm":{"max":187,"min":170},"rating":null,"rpm":null}	null	170-187
+engine|engine:WJ78TAD17|	@hash	main	ngoai-co-che	"9d0643f38a2c3b30"	null	
+engine|engine:WJ78TAD17|	@hash	branch	ngoai-co-che	"9f956d9a3a05fdd3"	null	
+engine|engine:WJ97TAD21|	power_kwm	main	o-khoang	{"kwm":"215-236","rating":null,"rpm":null}	null	215-236
+engine|engine:WJ97TAD21|	power_kwm	branch	o-khoang	{"kwm":{"max":236,"min":215},"rating":null,"rpm":null}	null	215-236
+engine|engine:WJ97TAD21|	@hash	main	ngoai-co-che	"83c44a51be16c70a"	null	
+engine|engine:WJ97TAD21|	@hash	branch	ngoai-co-che	"16129dd5851aca6e"	null	
+engine|engine:WJ97TAD24|	power_kwm	main	o-khoang	{"kwm":"240-264","rating":null,"rpm":null}	null	240-264
+engine|engine:WJ97TAD24|	power_kwm	branch	o-khoang	{"kwm":{"max":264,"min":240},"rating":null,"rpm":null}	null	240-264
+engine|engine:WJ97TAD24|	@hash	main	ngoai-co-che	"bd9e809ffad3c1be"	null	
+engine|engine:WJ97TAD24|	@hash	branch	ngoai-co-che	"1cd22cf6a50b480f"	null	
+engine|engine:WX287TAD68|	power_kwm	main	o-khoang	{"kwm":"682-750","rating":null,"rpm":null}	null	682-750
+engine|engine:WX287TAD68|	power_kwm	branch	o-khoang	{"kwm":{"max":750,"min":682},"rating":null,"rpm":null}	null	682-750
+engine|engine:WX287TAD68|	@hash	main	ngoai-co-che	"8b0754ae29c1b71e"	null	
+engine|engine:WX287TAD68|	@hash	branch	ngoai-co-che	"95a6084b57b66540"	null	
+engine|engine:YN25PLUS|	power_kwm	main	o-khoang	{"kwm":"75-118","rating":null,"rpm":3000}	{"rpm":3000}	75-118/3000
+engine|engine:YN25PLUS|	power_kwm	branch	o-khoang	{"kwm":{"max":118,"min":75},"rating":null,"rpm":3000}	{"rpm":3000}	75-118/3000
+engine|engine:YN25PLUS|	@hash	main	ngoai-co-che	"b08954cbf120fd16"	null	
+engine|engine:YN25PLUS|	@hash	branch	ngoai-co-che	"72303d3f1979da5a"	null	
+engine|engine:YN25PLUS160|	power_kwm	main	o-khoang	{"kwm":"101-118","rating":null,"rpm":3000}	{"rpm":3000}	101-118/3000
+engine|engine:YN25PLUS160|	power_kwm	branch	o-khoang	{"kwm":{"max":118,"min":101},"rating":null,"rpm":3000}	{"rpm":3000}	101-118/3000
+engine|engine:YN25PLUS160|	@hash	main	ngoai-co-che	"6e1f48eefc7cde0e"	null	
+engine|engine:YN25PLUS160|	@hash	branch	ngoai-co-che	"e529151b605f689b"	null	
