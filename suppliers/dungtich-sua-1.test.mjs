@@ -54,7 +54,7 @@ test("mingbang n125: 7 dòng Volvo TAD13xx / TAD16xx / TWD1643GE bỏ xi lanh + 
   for (const g of ["MB-V252", "MB-V280", "MB-V300", "MB-V320", "MB-V360", "MB-V400", "MB-V500"]) {
     const r = e.find((x) => x.genset === g);
     assert.equal(spec(r, "cyl"), undefined, g); assert.equal(spec(r, "disp"), undefined, g);
-    assert.equal(spec(r, "bore") != null, true, g);
+    assert.equal(spec(r, "bore"), undefined, g); // bore bỏ thêm 01/12/2026 (dong-nghi-sai, Q4)
   }
   // MB-V160 mất cả xi lanh ở bo-o-lech-126 (TAD733GE: cyl + bore + disp); MB-V68 / MB-V120 vẫn còn xi lanh.
   for (const g of ["MB-V68", "MB-V120"]) assert.equal(spec(e.find((x) => x.genset === g), "cyl"), "4", g);

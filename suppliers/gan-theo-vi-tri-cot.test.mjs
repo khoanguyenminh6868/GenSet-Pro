@@ -60,8 +60,12 @@ test("changchai n2003 (4G33): ô gộp '| 压缩比 | 18.5' và dòng ít ô hơ
   const rs = recs("changchai", 2003, notes);
   const e = (m) => rs.find((o) => o.kind === "engine" && o.model === m);
   assert.deepEqual(spec(e("4G33"), "compr"), [], "Q3a: một ô cho sáu model");
-  assert.deepEqual(spec(e("4G33"), "disp"), [], "Q3b: '| 排量(L) | 3.26 | 4.4' hai ô cho sáu model");
-  assert.deepEqual(spec(e("4G33TC"), "disp"), []);
+  // '| 排量(L) | 3.26 | 4.4' hai ô cho sáu model: luật chung không đọc (Q3b); ô đầu cho 4G33 qua MERGED_CELL_TO (quyết định CHANGCHAI_COT
+  // của main, Khoa 02/12/2026: chỉ model đứng đầu giữ xi lanh / đường kính × hành trình / dung tích / dầu).
+  assert.deepEqual(spec(e("4G33"), "disp"), ["3.26"]);
+  assert.deepEqual(spec(e("4G33"), "cyl"), ["4"]);
+  assert.deepEqual(spec(e("4G33"), "oil"), ["9"]);
+  for (const m of ["4G33TC", "4G33TCl", "4G33V16", "4H11", "4H11V16"]) for (const k of ["disp", "cyl", "bore", "oil"]) assert.deepEqual(spec(e(m), k), [], `${m} ${k}`);
   assert.deepEqual(spec(e("4G33"), "asp"), [], "Q3b: '| 进气方式 | 自然吸气 | 涡轮增压 | 增压中冷'");
   // "| 发电机 | 电机型号 | DAC184G | DAC184J | DAC224D | DAC224E | DAC224F | DAC274C": tiêu đề phần + nhãn rồi sáu mã (trước đây lệch một cột).
   assert.deepEqual(rs.filter((o) => o.kind === "engine").map((o) => [o.model, o.genset, o.other]), [
@@ -124,4 +128,31 @@ test("ca âm: tờ một tổ máy có hai biến thể trên dòng model (genli
 test("ca âm: dòng hai cặp nhãn | giá trị (tecgen n125) không bị cắt ô", () => {
   const rs = recs("tecgen-fujian", 125).filter((o) => o.kind === "engine");
   assert.deepEqual(spec(rs[0], "cooling"), ["Water Cooled"]);
+});
+
+// gan-theo-vi-tri-cot-2 (Khoa 02/12/2026 K1): ô gộp không gán theo luật chung; MERGED_CELL_TO là danh sách tường minh NCC + n + dòng nguyên văn + model.
+test("yunnei n104 / n106: ô gộp đường kính × hành trình / dung tích chỉ về model cột đầu (ngoại lệ tường minh), model khác không nhận", () => {
+  const notes = [];
+  for (const [n, first, others, bore, disp] of [[104, "YN25PLUS", ["YN25PLUS160", "YN25PLUS170"], "90×98.2", "2.499"], [106, "D30TCIF", ["D30TCIF-180", "D30TCIF200"], "95×105", "2.977"]]) {
+    const rs = recs("yunnei-power", n, notes).filter((o) => o.kind === "engine");
+    const by = Object.fromEntries(rs.map((o) => [o.model, o]));
+    assert.deepEqual(spec(by[first], "bore"), [bore], first);
+    assert.deepEqual(spec(by[first], "disp"), [disp], first);
+    for (const m of others) { assert.ok(by[m], m); assert.deepEqual(spec(by[m], "bore"), [], m); assert.deepEqual(spec(by[m], "disp"), [], m); }
+  }
+  assert.equal(notes.filter((x) => x.reason === "ngoại lệ ô gộp").length, 4);
+});
+
+test("ca âm: dòng ô gộp khác chữ nguyên văn (nguồn đổi) không được ngoại lệ, vẫn không đọc", () => {
+  const s = cn("yunnei-power"), t = s.specTables.find((x) => +x.n === 104);
+  const t2 = { ...t, header: t.header.map((l) => (l.startsWith("| 排量") ? "| 排量（L） | 2.50" : l)) };
+  const rs = C.fromSupplier({ ...s, specTables: [t2] }).filter((o) => o.kind === "engine");
+  for (const o of rs) assert.deepEqual(spec(o, "disp"), [], o.model);
+  assert.deepEqual(spec(rs.find((o) => o.model === "YN25PLUS"), "bore"), ["90×98.2"]);
+});
+
+test("ca âm: dòng ô gộp cùng chữ ở NCC khác không được ngoại lệ", () => {
+  const t = cn("yunnei-power").specTables.find((x) => +x.n === 104);
+  const rs = C.fromSupplier({ id: "x", country: "CN", role: "engine_maker", specTables: [t] }).filter((o) => o.kind === "engine");
+  for (const o of rs) { assert.deepEqual(spec(o, "disp"), [], o.model); assert.deepEqual(spec(o, "bore"), [], o.model); }
 });

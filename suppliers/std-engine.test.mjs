@@ -235,27 +235,211 @@ test("lượt: mã đọc khác (Q1-B) / không có dấu / đọc dấu lỗi �
   assert.match(c.note, /không đọc được dấu phiên bản/);
 });
 
-test("lượt: CHỈ lệch vài NCC, hết 20 phút → cả lượt đường cũ, đủ NCC, không bỏ NCC, không trộn (K4); không còn lựa chọn 'drop'", async () => {
+test("lượt: CHỈ lệch vài NCC (dấu done, không lượt đăng nào chạy) → không chờ 20 phút, thử lại một lần rồi cả lượt đường cũ, đủ NCC (K4)", async () => {
   const stale = () => fakeIo({ stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T2 }] });
-  const o = await stdOfRun(SUPS, { io: stale() });
+  const io = stale();
+  const o = await stdOfRun(SUPS, { io });
   assert.equal(o.std, null);
   assert.equal(o.suppliers, SUPS);
-  assert.match(o.note, /chạy đường cũ: 1 nhà cung cấp chưa vào bản chuẩn \(b\); chờ 20 phút vẫn lệch/);
+  assert.equal(io.elapsed(), 60 * 1000, "một lần thử lại 1 phút, không chờ 20 phút");
+  assert.equal(o.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: 1 nhà cung cấp chưa vào bản chuẩn (b: sửa sau lần đăng bản chuẩn); không có lượt đăng bản chuẩn nào đang chạy, kiểm lại sau 1 phút vẫn lệch");
   const d = await stdOfRun(SUPS, { io: stale(), mode: "drop" });
   assert.equal(d.std, null, "tham số mode cũ bị bỏ qua");
   assert.equal(d.suppliers, SUPS);
 });
 
-test("lượt: tải bản chuẩn lỗi / bản chuẩn đổi trong lúc tải / lỗi bất kỳ → đường cũ + ghi rõ, không ném lỗi", async () => {
-  const a = await stdOfRun(SUPS, { io: fakeIo({ load: async () => { throw new Error("HTTP 502"); } }) });
+test("lượt: tải bản chuẩn lỗi / quá hạn / đổi trong lúc tải / lỗi bất kỳ → đường cũ + câu tiếng Việt, chữ kỹ thuật chỉ ở log (mục 3)", async () => {
+  const logs = [];
+  const a = await stdOfRun(SUPS, { io: fakeIo({ load: async () => { throw new Error("kind=specstd&part=engine&from=0: HTTP 502"); }, log: (s) => logs.push(s) }) });
   assert.equal(a.std, null);
-  assert.match(a.note, /không đọc được bản chuẩn \(HTTP 502\)/);
+  assert.equal(a.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: không tải được bản chuẩn từ web");
+  assert.match(logs.join("\n"), /HTTP 502/, "chi tiết kỹ thuật vào log");
+  const to = Object.assign(new Error("The operation was aborted due to timeout"), { name: "TimeoutError" });
+  const t = await stdOfRun(SUPS, { io: fakeIo({ load: async () => { throw to; } }) });
+  assert.equal(t.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: không tải được bản chuẩn từ web (quá 30 giây không trả lời)");
   const b = await stdOfRun(SUPS, { io: fakeIo({ head: async () => ({ state: "writing", at: "s2" }) }) });
   assert.equal(b.std, null);
-  assert.match(b.note, /bản chuẩn đổi trong lúc tải/);
+  assert.match(b.note, /bản chuẩn được đăng lại trong lúc máy bot đang tải$/);
   const c = await stdOfRun(SUPS, { io: fakeIo({ head: async () => { throw new Error("x"); } }) });
-  assert.match(c.note, /không đọc lại được dấu phiên bản/);
+  assert.match(c.note, /không đọc lại được dấu phiên bản sau khi tải bản chuẩn$/);
   const d = await stdOfRun(null, { io: fakeIo() });
   assert.equal(d.std, null);
-  assert.match(d.note, /^Không dùng được bản chuẩn, lượt này chạy đường cũ: lỗi/);
+  assert.equal(d.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: lỗi trong máy bot khi chuẩn bị bản chuẩn");
+  for (const r of [a, t, b, c, d]) assert.doesNotMatch(r.note, /HTTP|kind=|TypeError|Cannot|aborted/);
+});
+
+test("lượt: nhớ kết quả cổng (mục 1) — cùng dữ liệu thì không chờ / không tải lại; gói song song dùng chung MỘT lần chờ; cả lượt chờ tối đa 20 phút", async () => {
+  const memo = SE.runMemo();
+  let n = 0, loads = 0;
+  const io = fakeIo({ stamp: async () => (++n < 4 ? { ...STAMP, state: "writing" } : STAMP), load: async () => { loads++; return STD; } });
+  // Ba cỡ máy / gói cùng lúc: một lần chờ (3 phút), một lần tải.
+  const rs = await Promise.all([stdOfRun(SUPS, { io, memo }), stdOfRun(SUPS, { io, memo }), stdOfRun(SUPS, { io, memo })]);
+  assert.ok(rs.every((r) => r.std === STD));
+  assert.equal(io.elapsed(), 3 * 60 * 1000);
+  assert.equal(loads, 1);
+  // Gói sau trong lượt, cùng dữ liệu: không chờ, không tải.
+  const again = await stdOfRun(SUPS, { io, memo });
+  assert.equal(again.std, STD);
+  assert.equal(io.elapsed(), 3 * 60 * 1000);
+  assert.equal(loads, 1);
+  // NCC đổi updated_at (Tìm NCC vừa đăng) → khoá khác → kiểm lại (lệch, đường cũ), không dùng kết quả nhớ.
+  const io2 = { ...io, stamps: async () => [{ id: "a", updated_at: T2 }, { id: "b", updated_at: T1 }] };
+  const changed = await stdOfRun(SUPS, { io: io2, memo });
+  assert.equal(changed.std, null);
+  // Ngân sách chờ của lượt: đã chờ 3 phút; writing mãi ở dữ liệu khác chỉ còn chờ 17 phút.
+  const w = SE.runMemo(), iw = fakeIo({ stamp: async () => ({ ...STAMP, state: "writing" }) });
+  const first = await stdOfRun(SUPS, { io: iw, memo: w });
+  assert.equal(first.std, null);
+  assert.equal(iw.elapsed(), 20 * 60 * 1000);
+  const iw2 = { ...iw, stamps: async () => [{ id: "a", updated_at: T2 }, { id: "b", updated_at: T2 }] };
+  const second = await stdOfRun(SUPS, { io: iw2, memo: w });
+  assert.equal(second.std, null);
+  assert.equal(iw.elapsed(), 20 * 60 * 1000, "hết ngân sách của lượt: không chờ thêm");
+  assert.match(second.note, /đang được đăng lại hoặc lần đăng gần nhất chưa xong; lượt bot này đã chờ 20 phút ở gói khác \(tối đa 20 phút mỗi lượt bot\) nên không chờ thêm$/);
+});
+
+// A1 (soát #1299, 01/12/2026): kết quả KHÔNG dùng được không được nhớ cho cả lượt bot. Gói sau (cùng dữ liệu) quyết lại; gói chạy
+// song song trong lúc đang quyết vẫn dùng chung MỘT Promise; ngân sách chờ vẫn cộng dồn.
+test("lượt (A1): đọc dấu lỗi thoáng qua ở gói 1 → gói 2, 3 cùng dữ liệu đọc lại và dùng được bản chuẩn", async () => {
+  const memo = SE.runMemo();
+  let n = 0, loads = 0;
+  const io = fakeIo({ stamp: async () => { if (++n <= 2) throw new Error("kind=specstd-meta: HTTP 502"); return STAMP; }, load: async () => { loads++; return STD; } });
+  const one = await stdOfRun(SUPS, { io, memo });
+  assert.equal(one.std, null, "gói 1: đọc lỗi cả lần thử lại → đường cũ");
+  assert.equal(n, 2);
+  const [two, three] = await Promise.all([stdOfRun(SUPS, { io, memo }), stdOfRun(SUPS, { io, memo })]);
+  assert.equal(two.std, STD, "gói 2: không dùng lại kết quả lỗi đã nhớ");
+  assert.equal(three.std, STD);
+  assert.equal(n, 3, "gói 2 và 3 chạy song song: MỘT lần đọc dấu");
+  assert.equal(loads, 1);
+  // Kết quả dùng được thì vẫn nhớ: gói 4 không đọc lại.
+  const four = await stdOfRun(SUPS, { io, memo });
+  assert.equal(four.std, STD);
+  assert.equal(n, 3);
+});
+
+test("lượt (A1): 'writing' 20 phút ở gói 1, đăng xong sau đó → gói sau dùng bản chuẩn; câu 'chờ … vẫn chưa xong' không lặp cho gói không chờ", async () => {
+  const memo = SE.runMemo();
+  let done = false;
+  const io = fakeIo({ stamp: async () => (done ? STAMP : { ...STAMP, state: "writing" }) });
+  const one = await stdOfRun(SUPS, { io, memo });
+  assert.equal(one.std, null);
+  assert.match(one.note, /chờ 20 phút vẫn chưa xong$/);
+  assert.equal(io.elapsed(), 20 * 60 * 1000);
+  // Gói 2, vẫn writing: không chờ thêm (hết ngân sách), câu nói đúng là đã chờ ở gói trước.
+  const two = await stdOfRun(SUPS, { io, memo });
+  assert.equal(two.std, null);
+  assert.equal(io.elapsed(), 20 * 60 * 1000);
+  assert.doesNotMatch(two.note, /vẫn chưa xong$/);
+  assert.match(two.note, /đã chờ 20 phút ở gói khác/);
+  // Lượt đăng xong: gói 3 đọc lại, dùng bản chuẩn, không chờ.
+  done = true;
+  const three = await stdOfRun(SUPS, { io, memo });
+  assert.equal(three.std, STD);
+  assert.equal(three.note, "");
+  assert.equal(io.elapsed(), 20 * 60 * 1000);
+});
+
+// ---------- Soát #1305: N1, N2, N3 ----------
+// N1: lý do không tự hết (NCC lệch khi dấu "done", mã đọc khác, chưa có bản chuẩn) — gói đầu thử lại MỘT lần (1 phút), gói sau
+// cùng dữ liệu trong lượt đọc lại một lần, không ngủ. Trước sửa: 5 gói nối tiếp mất 5 phút, 10 lần đọc dấu.
+test("N1: lý do không tự hết → chỉ gói đầu của lượt thử lại 1 phút; gói sau cùng dữ liệu đọc một lần, không ngủ; câu ghi đúng", async () => {
+  const memo = SE.runMemo();
+  let reads = 0;
+  const io = fakeIo({ stamp: async () => { reads++; return STAMP; }, stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T2 }] });
+  const rs = [];
+  for (let i = 0; i < 5; i++) rs.push(await stdOfRun(SUPS, { io, memo }));
+  assert.ok(rs.every((r) => r.std === null && r.suppliers === SUPS));
+  assert.equal(io.elapsed(), 60 * 1000, "chỉ một lần thử lại 1 phút cho cả lượt");
+  assert.equal(reads, 6, "gói 1: 2 lần đọc; gói 2–5: mỗi gói 1 lần");
+  assert.match(rs[0].note, /kiểm lại sau 1 phút vẫn lệch$/);
+  for (const r of rs.slice(1)) assert.match(r.note, /b: sửa sau lần đăng bản chuẩn\); không có lượt đăng bản chuẩn nào đang chạy, đã kiểm lại ở gói trước trong lượt bot này, vẫn lệch$/);
+  // Mã đọc khác / chưa có bản chuẩn: cùng cách.
+  const m2 = SE.runMemo(), io2 = fakeIo({ readers: async () => ({ "web/catalog.js": "khac" }) });
+  for (let i = 0; i < 3; i++) assert.equal((await stdOfRun(SUPS, { io: io2, memo: m2 })).std, null);
+  assert.equal(io2.elapsed(), 60 * 1000);
+  const m3 = SE.runMemo(), io3 = fakeIo({ stamp: async () => null });
+  for (let i = 0; i < 3; i++) assert.match((await stdOfRun(SUPS, { io: io3, memo: m3 })).note, /chưa có bản chuẩn$/);
+  assert.equal(io3.elapsed(), 60 * 1000);
+  // Lượt đăng chạy xong giữa chừng (dấu khớp lại, cùng dữ liệu của lượt): gói sau đọc một lần và dùng được bản chuẩn.
+  let fixed = false;
+  const m4 = SE.runMemo(), io4 = fakeIo({ stamp: async () => (fixed ? STAMP : { ...STAMP, readers: { "web/catalog.js": "khac" } }) });
+  assert.equal((await stdOfRun(SUPS, { io: io4, memo: m4 })).std, null);
+  fixed = true;
+  assert.equal((await stdOfRun(SUPS, { io: io4, memo: m4 })).std, STD);
+  // "writing" vẫn chờ như thường dù khoá đã thử lại (lần thử lại thấy writing thì chờ).
+  let w = false;
+  const m5 = SE.runMemo(), io5 = fakeIo({ stamp: async () => (w ? { ...STAMP, state: "writing" } : null) });
+  assert.equal((await stdOfRun(SUPS, { io: io5, memo: m5 })).std, null);
+  w = true;
+  const r5 = await stdOfRun(SUPS, { io: io5, memo: m5 });
+  assert.equal(r5.std, null);
+  assert.equal(io5.elapsed(), 60 * 1000 + 20 * 60 * 1000, "thử lại 1 phút ở gói 1, rồi chờ writing đủ 20 phút ở gói 2");
+});
+
+// Đồng hồ ảo cho các gói chạy SONG SONG: sleep đăng ký hẹn, `run` đẩy đồng hồ tới hẹn gần nhất khi mọi gói đang chờ.
+function vclock() {
+  let t = 0;
+  const timers = [];
+  const sleep = (ms) => new Promise((r) => timers.push({ at: t + ms, r }));
+  async function run(p) {
+    let done = false;
+    p.then(() => { done = true; }, () => { done = true; });
+    for (let i = 0; i < 100000; i++) {
+      await new Promise((r) => setImmediate(r));
+      if (done) return p;
+      if (!timers.length) continue;
+      timers.sort((a, b) => a.at - b.at);
+      const x = timers.shift();
+      t = x.at;
+      x.r();
+    }
+    throw new Error("vclock: không xong");
+  }
+  return { now: () => t, sleep, run };
+}
+
+// N2: hai gói khác khoá chờ "writing" song song — ngân sách 20 phút là của CẢ lượt theo đồng hồ. Trước sửa: gói 2 bắt đầu phút 10
+// vẫn chờ đủ 20 phút (xong phút 30), memo.waitedMs = 40, câu "đã chờ 40 phút (tối đa 20 phút)".
+test("N2: hai gói khác khoá chờ song song → cả lượt dừng ở phút 20; câu ghi chú không tự mâu thuẫn", async () => {
+  const vc = vclock(), memo = SE.runMemo();
+  const writing = async () => ({ ...STAMP, state: "writing" });
+  const ioA = fakeIo({ now: vc.now, sleep: vc.sleep, stamp: writing });
+  const ioB = fakeIo({ now: vc.now, sleep: vc.sleep, stamp: writing, stamps: async () => [{ id: "a", updated_at: T2 }, { id: "b", updated_at: T2 }] });
+  const ends = {};
+  const a = stdOfRun(SUPS, { io: ioA, memo }).then((r) => { ends.a = vc.now(); return r; });
+  const b = vc.sleep(10 * 60 * 1000).then(() => stdOfRun(SUPS, { io: ioB, memo })).then((r) => { ends.b = vc.now(); return r; });
+  const [ra, rb] = await vc.run(Promise.all([a, b]));
+  assert.equal(ra.std, null);
+  assert.equal(rb.std, null);
+  assert.equal(ends.a, 20 * 60 * 1000);
+  assert.equal(ends.b, 20 * 60 * 1000, "gói 2 bắt đầu phút 10 chỉ còn 10 phút");
+  assert.equal(memo.waitedMs, 20 * 60 * 1000, "ngân sách đã dùng = 20 phút đồng hồ, không 30 / 40");
+  assert.equal(memo.busy, 0);
+  assert.match(ra.note, /; chờ 20 phút vẫn chưa xong$/);
+  assert.match(rb.note, /; chờ 10 phút vẫn chưa xong \(cả lượt bot đã chờ 20 phút, tối đa 20 phút mỗi lượt bot\)$/);
+  for (const r of [ra, rb]) {
+    const m = r.note.match(/đã chờ (\d+) phút, tối đa (\d+) phút/);
+    if (m) assert.ok(Number(m[1]) <= Number(m[2]), `câu tự mâu thuẫn: ${r.note}`);
+  }
+  // Gói 3 sau đó (khoá khác, vẫn writing): hết ngân sách, không chờ.
+  const ioC = fakeIo({ now: vc.now, sleep: vc.sleep, stamp: writing, stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T2 }] });
+  const rc = await vc.run(stdOfRun(SUPS, { io: ioC, memo }));
+  assert.equal(vc.now(), 20 * 60 * 1000);
+  assert.match(rc.note, /lượt bot này đã chờ 20 phút ở gói khác \(tối đa 20 phút mỗi lượt bot\) nên không chờ thêm$/);
+});
+
+// N3: NCC của lượt KHÔNG có dấu trên web (không có trong kind=stamps) → lệch, đường cũ. Trước sửa: bị bỏ qua, lượt dùng bản chuẩn.
+test("N3: NCC của lượt thiếu dấu trên web → coi là lệch (như NCC mới), cả lượt đường cũ, câu nêu NCC đó", async () => {
+  const sups = [...SUPS, { id: "c" }];
+  const r = await stdOfRun(sups, { io: fakeIo() });
+  assert.equal(r.std, null);
+  assert.equal(r.suppliers, sups);
+  assert.match(r.note, /1 nhà cung cấp chưa vào bản chuẩn \(c: không có trong danh sách nhà cung cấp trên web, không biết bản chuẩn đã tính chưa\)/);
+  // Kể cả khi bản chuẩn có c (c bị gỡ khỏi web sau lần đăng).
+  const r2 = await stdOfRun(sups, { io: fakeIo({ stamp: async () => ({ ...STAMP, suppliers: { ...STAMP.suppliers, c: { u: T1 } } }) }) });
+  assert.equal(r2.std, null);
+  assert.match(r2.note, /c: không có trong danh sách nhà cung cấp trên web/);
+  // Đủ dấu thì như cũ.
+  assert.equal((await stdOfRun(SUPS, { io: fakeIo() })).std, STD);
 });

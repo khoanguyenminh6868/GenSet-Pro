@@ -378,8 +378,9 @@ const extraOf = (req) => String(req?.extra || "").trim().slice(0, 2000);
 export const REQ_VERSION = 5; // 4: requirement codes (reqcodes.mjs, Khoa 2026-11-06); 5: alt_excitation, alt_short_circuit (2026-11-10)
 export const reqHashOf = (text, extra) => createHash("sha1").update(`${text}\n--extra--\n${extra || ""}${REQ_VERSION > 1 ? `\n--v${REQ_VERSION}--` : ""}`).digest("hex").slice(0, 16);
 
-export async function api(q) {
-  const r = await fetch(`${WEB}/api/requests?${q}`, { headers: { Authorization: `Bearer ${token()}` } });
+// timeoutMs: hạn của MỘT yêu cầu (cả phần đọc thân trả lời); quá hạn → lỗi TimeoutError. Không truyền = như cũ (không hạn).
+export async function api(q, { timeoutMs = 0 } = {}) {
+  const r = await fetch(`${WEB}/api/requests?${q}`, { headers: { Authorization: `Bearer ${token()}` }, ...(timeoutMs > 0 ? { signal: AbortSignal.timeout(timeoutMs) } : {}) });
   if (!r.ok) throw new Error(`${q}: HTTP ${r.status}`);
   return r.json();
 }
@@ -388,6 +389,12 @@ export const doc = async (coll, id) => (await api(`kind=docs&coll=${coll}&id=${e
 // again and again (supplier and bidhist, ~10 MB each) are kept on this PC; each call lists (id, updated_at) and reads
 // only the new or changed documents (Supabase egress, 2026-11-06). Any problem: the whole collection, as before.
 const DOC_CACHE = process.env.GENBID_DOC_CACHE || path.join(path.dirname(TOKEN_FILE), "genbid-work", "doc-cache");
+// updated_at của CHÍNH bản ghi lượt đã đọc (data object → { id, u }), để cổng bản chuẩn so dấu với bản ghi lượt dùng chứ không với
+// bản mới trên web lúc quyết (A4, soát #1299). Chỉ ghi nhận; không đổi gì allDocs trả về.
+const READ_STAMP = new WeakMap();
+export const rememberStamp = (data, id, u) => { if (data && typeof data === "object" && id && u) READ_STAMP.set(data, { id, u }); };
+// [{ id, updated_at }] cho các bản ghi đã biết updated_at lúc đọc; bản ghi chưa biết (đọc cả collection, NCC Tìm NCC vừa thêm) → null.
+export const readStampOf = (data) => { const s = data && typeof data === "object" ? READ_STAMP.get(data) : null; return s ? { id: s.id, updated_at: s.u } : null; };
 export async function allDocs(coll) {
   const whole = () => api(`kind=docs&coll=${coll}`);
   const file = path.join(DOC_CACHE, `${coll}.json`);
@@ -412,6 +419,7 @@ export async function allDocs(coll) {
   for (const s of stamps) {
     const data = fresh.has(s.id) ? fresh.get(s.id) : saved[s.id].d;
     out.push({ id: s.id, data });
+    rememberStamp(data, s.id, s.updated_at);
     next[s.id] = { u: s.updated_at, d: data };
   }
   // Written whole and renamed, so a run reading it at the same time never sees half a file.
@@ -3073,18 +3081,41 @@ export async function rowFlagsOf(read) {
 // lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
 // hạn mà lệch, KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn: K4, Khoa 01/12/2026). `io` thay mọi lần
 // gọi mạng (test). → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
-export async function stdOfRun(all, { local = false, io = null, waitMs, everyMs } = {}) {
+// Mỗi lần tải dấu / bản chuẩn của bot có hạn riêng (buoc-5-truoc-khi-bat mục 3): quá hạn = lỗi tải → đường cũ cả lượt.
+export const STD_TIMEOUT_MS = 30 * 1000;
+// Nhớ kết quả cổng trong lượt bot này (một tiến trình): các gói / cỡ máy cùng dữ liệu không chờ, không tải lại (mục 1).
+const STD_MEMO = SE.runMemo();
+// memo: mặc định nhớ trong tiến trình khi chạy thật; test truyền `io` thì không nhớ trừ khi truyền `memo` (SE.runMemo()).
+export async function stdOfRun(all, { local = false, io = null, waitMs, everyMs, retryMs, memo = io ? null : STD_MEMO, timeoutMs = STD_TIMEOUT_MS } = {}) {
   try {
     if (local && !io) return { std: await SE.localSource(all), suppliers: all, note: "" };
     const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-    const real = { stamp: () => api("kind=specstd-meta"), head: () => api("kind=specstd-meta&head=1"), stamps: () => api("kind=stamps&coll=supplier"), readers: async () => SE.readersOf(),
-      load: (stamp) => SE.remoteSource(api, { cacheFile: path.join(DOC_CACHE, "specstd-engine.json"), stamp }), now: () => Date.now(), sleep };
-    const r = await SE.stdForRun(all, { ...real, ...(io || {}) }, { ...(waitMs != null ? { waitMs } : {}), ...(everyMs != null ? { everyMs } : {}) });
+    const get = (q) => api(q, { timeoutMs });
+    // A4: so dấu với updated_at của CHÍNH bản ghi lượt đã đọc (allDocs). Chỉ bản ghi chưa biết (NCC Tìm NCC vừa thêm, đọc cả
+    // collection) mới lấy updated_at mới từ web; mọi bản ghi đã biết thì không gọi mạng.
+    const stamps = async () => {
+      const own = (all || []).map(readStampOf), known = new Map(own.filter(Boolean).map((s) => [s.id, s]));
+      if (own.length && own.every(Boolean)) return own;
+      const web = await get("kind=stamps&coll=supplier");
+      return Array.isArray(web) ? [...known.values(), ...web.filter((s) => !(s && known.has(s.id)))] : web;
+    };
+    const real = { stamp: () => get("kind=specstd-meta"), head: () => get("kind=specstd-meta&head=1"), stamps, readers: async () => SE.readersOf(),
+      load: (stamp) => SE.remoteSource(get, { cacheFile: path.join(DOC_CACHE, "specstd-engine.json"), stamp }), now: () => Date.now(), sleep, log: (s) => console.error(s) };
+    const r = await SE.stdForRun(all, { ...real, ...(io || {}) }, { ...(waitMs != null ? { waitMs } : {}), ...(everyMs != null ? { everyMs } : {}), ...(retryMs != null ? { retryMs } : {}), memo, timeoutS: timeoutMs / 1000 });
     if (r.note) console.error(`Bản chuẩn: ${r.note}`);
     return { std: r.std, suppliers: r.suppliers, note: r.note };
   } catch (e) {
-    return { std: null, suppliers: all, note: `Không dùng được bản chuẩn, lượt này chạy đường cũ: lỗi ${e?.message || e}` };
+    // Chữ kỹ thuật chỉ vào log; ghi chú kết quả là câu tiếng Việt cho người đọc (mục 3).
+    console.error(`Bản chuẩn: lỗi ${e?.stack || e}`);
+    return { std: null, suppliers: all, note: "Không dùng được bản chuẩn, lượt này chạy đường cũ: lỗi trong máy bot khi chuẩn bị bản chuẩn" };
   }
+}
+// Quyết định bản chuẩn của MỘT gói / lượt (mục 2): gọi MỘT lần trước khi chạy các cỡ máy, truyền xuống prep (io.stdRun) và
+// checkNewConfigs, để một gói không nửa cũ nửa mới. Cờ tắt → null (prep y như main). GENBID_LOCAL_SUPPLIERS: null (prep dựng tại
+// chỗ từ cn/ của checkout, không phải bản ghi web của gói).
+export async function stdRunOf(suppliers) {
+  if (!SE.stdEngineOn() || process.env.GENBID_LOCAL_SUPPLIERS) return null;
+  return stdOfRun(suppliers);
 }
 export async function prep(key, dir, reqData = {}, given = null, multi = null, io = {}) {
   const { doc: read = doc, allDocs: readAll = allDocs, supDir = path.join(ROOT, "cn"), local = !!process.env.GENBID_LOCAL_SUPPLIERS, memoDir = WEB_MEMO_DIR, today = new Date().toISOString().slice(0, 10) } = io;
@@ -3103,8 +3134,10 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
   // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE=1, MẶC ĐỊNH TẮT; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
   // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt: std null, y như main.
+  // io.stdRun: quyết định của cả gói (answer / find gọi stdRunOf MỘT lần rồi truyền cho mọi cỡ máy, mục 2); không có thì tự quyết
+  // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
-  if (SE.stdEngineOn()) ({ std, suppliers: all, note: stdNote } = await stdOfRun(all, { local, io: io.std }));
+  if (SE.stdEngineOn()) ({ std, note: stdNote } = io.stdRun || await stdOfRun(all, { local, io: io.std }));
   // Xuất xứ: "Tất cả" (the web's default) and a request from Sync follow the HSMT: the G7 / G20 it requires, else every
   // origin (Khoa, 2026-11-04). Trung Quốc, G7, G20 or Khác chosen on the web stays.
   const fromHsmt = reqData.from === "sync" || originOfReq(reqData.origin) === "all", asked = fromHsmt ? "all" : originOfReq(reqData.origin);
@@ -6906,11 +6939,13 @@ async function answer(req, suppliers) {
     }
     const prev = (await doc("configmatch", key).catch(() => null))?.result;
     const found = await sizesFor(key, req.bidName), sizes = found.length > 1 ? found.slice(0, MAX_SIZES) : [null];
+    // Bản chuẩn: MỘT quyết định cho cả gói, trước khi các cỡ máy chạy song song (buoc-5-truoc-khi-bat mục 2).
+    const stdRun = await stdRunOf(suppliers);
     const runs = await Promise.all(sizes.map(async (size, i) => {
       const dir = size ? path.join(base, String(i + 1)) : base, tag = size ? `${key}-${i + 1}` : key;
       // Gợi ý lại reuses the requirements read last time for the same size (prep, requirements.json).
       const prevResult = size ? prev?.sizes?.find((x) => sameSize(x, size))?.result : prev?.sizes ? null : prev;
-      const info = await prep(key, dir, { ...req, prevResult }, suppliers, size && { size, sizes: found });
+      const info = await prep(key, dir, { ...req, prevResult }, suppliers, size && { size, sizes: found }, { stdRun });
       const r = await runClaude(dir, agentInput(dir), "config");
       fs.writeFileSync(path.join(os.tmpdir(), `genbid-config-${tag}.log`), `${r.stdout || ""}
 ${r.stderr || ""}`, "utf8");
@@ -7257,13 +7292,19 @@ export function mergeFind(result, records, { cap, origin, max = 5 } = {}) {
   return out;
 }
 // Reads configmatch/<key> and posts it back with the new suppliers merged in. No configmatch yet: nothing to merge into.
+// Danh sách NCC sau khi Tìm NCC thêm `records` (bản mới thay bản cũ cùng id): đầu vào của đối chiếu cấu hình mới VÀ của quyết định
+// bản chuẩn cho bước đó.
+export const withFound = (suppliers, records) => [...suppliers.filter((s) => !records.some((r) => r.id === s.id)), ...records];
+// Bản chuẩn của bước đối chiếu cấu hình mới: quyết LẠI trên danh sách đã có NCC vừa thêm (A2, soát #1299), không dùng quyết định
+// của lượt Tìm NCC lập TRƯỚC khi agent thêm NCC (NCC mới chưa vào bản chuẩn → cổng báo "new" → đường cũ, K4). Cờ tắt: null như main.
 async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = records }) {
   const prev = await doc("configmatch", key);
   if (!prev?.result) return null;
   const whole = JSON.parse(JSON.stringify(prev.result));
   // A tender of several sizes: each size's suggestion with its own power (Gợi ý nhiều cỡ máy).
   const parts = whole.sizes ? whole.sizes.filter((x) => x.result).map((x) => ({ result: x.result, cap: x.cap, label: x.label, size: x })) : [{ result: whole, cap: Array.isArray(cap) ? null : cap }];
-  const outs = [];
+  const outs = [], all = withFound(suppliers, records);
+  let stdRun;
   for (const part of parts) {
     const result = part.result, out = mergeFind(result, records, { cap: part.cap, origin: result.origin || whole.origin || origin });
     // The same object: out.checked is set below, after the push (it was lost in a copy, 2026-11-06).
@@ -7273,8 +7314,12 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
     result.notes = [...(result.notes || []), `Tìm NCC lúc ${at} UTC: ${mergeText(out)}, bằng code từ dòng bảng của nhà cung cấp.`];
     // The new configurations are checked against the stored requirements by a small agent (Khoa, 2026-11-02).
     if (out.created.length) {
-      const all = [...suppliers.filter((s) => !records.some((r) => r.id === s.id)), ...records];
-      out.checked = await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null).catch((e) => ({ error: e.message }));
+      // MỘT quyết định cho mọi cỡ máy của gói, lập khi có cấu hình mới cần đối chiếu.
+      if (stdRun === undefined) stdRun = await stdRunOf(all);
+      // N5 (soát #1305): quyết định lại ra đường cũ thì câu ghi chú vào kết quả của cỡ máy này (như stdNote của lượt Gợi ý), không
+      // chỉ vào log. Cờ tắt: stdRun null, không ghi gì.
+      if (stdRun?.note && !result.notes.includes(stdRun.note)) result.notes.push(stdRun.note);
+      out.checked =await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun }).catch((e) => ({ error: e.message }));
       result.notes.push(out.checked.error ? `Chưa đối chiếu được cấu hình mới với HSMT: ${out.checked.error}` : `Đã đối chiếu ${out.checked.checked} cấu hình mới với ${result.requirements.length} yêu cầu của HSMT${out.checked.problems ? `, ${out.checked.problems} điểm chưa khớp nguồn` : ""}.`);
       // Read guard of the check run (catalog parts read whole, a run stopped half-way).
       for (const n of out.checked.readNotes || []) result.notes.push(`Đối chiếu cấu hình Tìm NCC: ${n}`);
@@ -7289,17 +7334,21 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
 // Tìm NCC: the configurations made in code for the suppliers found have only their power read. A small agent
 // (check-prompt.md) checks each against the requirements stored with the suggestion, reading only those
 // configurations and the figures of their models; check() verifies its answer as for Gợi ý.
-async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing = null) {
+// io: { stdRun } = quyết định bản chuẩn của lượt (cùng quyết định với prep của lượt đó, mục 2 buoc-5-truoc-khi-bat; null / cờ tắt =
+// đường cũ như main), { hsmtTextOf, catalogMd } để test thay.
+export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing = null, io = {}) {
+  const { stdRun = null, hsmtTextOf: readHsmt = hsmtTextOf, catalogMd: catalogOf = catalogMd } = io;
+  const std = SE.stdEngineOn() && stdRun?.std ? stdRun.std : null;
   const mine = (result.configs || []).filter((c) => ranks.includes(c.rank) && c.engine?.model);
   if (!mine.length) return { checked: 0 };
   if (!result.requirements?.length) throw new Error("gợi ý trước không có danh sách yêu cầu");
   const dir = path.join(os.tmpdir(), "genbid-findcheck", key);
   fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(path.join(dir, "web"), { recursive: true });
   try {
-    const { text } = await hsmtTextOf(key);
+    const { text } = await readHsmt(key);
     fs.writeFileSync(path.join(dir, "hsmt.txt"), text, "utf8");
     const cat = CAT.build(suppliers), focus = new Set(mine.map((c) => CAT.keyOf(c.engine.model)));
-    const { md, ctlMd, shown } = catalogMd(cat, cap, hintsOf(text, result.extra || "", sizing), { suppliers, origin: "all", focus });
+    const { md, ctlMd, shown } = catalogOf(cat, cap, hintsOf(text, result.extra || "", sizing), { suppliers, origin: "all", focus, ...(std ? { std } : {}) });
     // Parts under the Read limit and the order to read them, as for Gợi ý (read guard 2026-11-12: this catalog.md was
     // written whole, 100–150 thousand characters, over the limit).
     const catFiles = writeForRead(dir, "catalog.md", md + "\n\n" + suppliersMd(suppliers.filter((s) => shown.has(s.id))));
@@ -7572,11 +7621,14 @@ async function find(req, suppliers) {
     return post([...(result ? [{ coll: "findmatch", id: key, data: { at, result } }] : []), { coll: "findreq", id: key, data: JSON.parse(JSON.stringify(reqData)) }]);
   };
   try {
+    // Bản chuẩn: MỘT quyết định cho mọi máy tìm của lượt Tìm NCC (buoc-5-truoc-khi-bat mục 2). Đối chiếu cấu hình mới sau khi agent
+    // thêm NCC quyết lại trên danh sách có NCC mới (mergeFindIntoConfig, A2 soát #1299).
+    const stdRun = await stdRunOf(suppliers);
     for (const engine of FIND_ENGINES) {
       const dir = path.join(os.tmpdir(), "genbid-find", `${key}-${engine}`);
       fs.rmSync(dir, { recursive: true, force: true });
       try {
-        const { cap, origin } = await findPrep(key, dir, req, suppliers);
+        const { cap, origin } = await findPrep(key, dir, req, suppliers, { stdRun });
         const r = await (engine === "gemini" ? runGemini(dir, FIND_INPUT) : runClaude(dir, FIND_INPUT));
         fs.writeFileSync(path.join(os.tmpdir(), `genbid-find-${key}-${engine}.log`), `${r.stdout || ""}\n${r.stderr || ""}`, "utf8");
         if (r.error && !fs.existsSync(path.join(dir, "newCatalog.json"))) { tried.push({ engine: ENGINE[engine], error: r.error }); continue; }
@@ -7590,6 +7642,7 @@ async function find(req, suppliers) {
         const { added, records } = await addToCatalog(dir, key, suppliers, { branch: `ncc/${key.toLowerCase()}-${engine}`, title: `Nhà cung cấp: Tìm NCC gói ${key} (${ENGINE[engine]})`,
           body: `Nút Tìm NCC ở tab Cấu hình gợi ý gói ${key}: ${ENGINE[engine]} tìm trên internet nhà cung cấp phù hợp yêu cầu kỹ thuật${cap ? ` (${capStr(cap)})` : ""}. Bản ghi đã qua verify.mjs và đã đăng lên web.` });
         if (!added.some((a) => !a.error)) { tried.push({ engine: ENGINE[engine], error: "bản ghi không qua được verify.mjs của repo", dropped: added }); continue; }
+        // Đối chiếu cấu hình mới quyết bản chuẩn LẠI trên danh sách có NCC vừa thêm (A2), không dùng stdRun của findPrep.
         const merged = await mergeFindIntoConfig(key, records, { cap, origin, suppliers }).catch((e) => ({ error: e.message }));
         const configMerge = merged?.error ? `chưa bổ sung được vào cấu hình gợi ý: ${merged.error}` : mergeText(merged);
         await done({ result: { engine: ENGINE[engine], cap, ...(req.target ? { target: req.target } : {}), ...(extraOf(req) ? { extra: extraOf(req) } : {}), summary: info.summary || "", added: [...added, ...dropped], skipped: info.skipped || [], notes: info.notes || [], tried, configMerge } });

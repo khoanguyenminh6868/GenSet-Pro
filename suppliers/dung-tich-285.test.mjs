@@ -26,7 +26,7 @@ test("N1: dung tích lệch hình học của CHÍNH dòng, không NCC khác ghi
   }
   // depco n2383 (bảng nhãn): 8 xi lanh × 150 × 150 = 21.21 L, ghi 31.8; NCC khác ghi 8 xi lanh (không phải ô xi lanh sai)
   const d = eng("depco-power", 2383).find((r) => r.model === "8M33G800/6");
-  assert.equal(spec(d, "disp"), undefined); assert.equal(spec(d, "cyl"), "8"); assert.equal(spec(d, "bore"), "150 X 150");
+  assert.equal(spec(d, "disp"), undefined); assert.equal(spec(d, "cyl"), "8"); assert.equal(spec(d, "bore"), undefined); // bore bỏ thêm 01/12/2026 (dong-nghi-sai B01)
 });
 
 test("N1b: dung tích của dòng khớp ≥ 2 NCC khác, đường kính của dòng sai → bỏ riêng đường kính, giữ dung tích", () => {
@@ -74,6 +74,8 @@ test("N2 victory n114: khối \"6 | 105 | 120 | 6.25\" từ V64F / V88F → bỏ
     for (const r of rs) {
       const cells = r.line.split("|").map((x) => x.trim());
       if (r.row >= from) { assert.ok(cells.join("|").includes("6|105|120|6.25"), r.genset); assert.equal(spec(r, "disp"), undefined, r.genset); }
+      // 3 dòng WP4D66 (4.16 = khối D226B nhân 4 xi lanh) đã bỏ ở cot-chep-lech (Khoa 01/12/2026), xem suppliers/cot-chep-lech.test.mjs
+      else if (/^WP4D66/.test(r.model)) assert.equal(spec(r, "disp"), undefined, r.genset);
       else assert.ok(spec(r, "disp"), r.genset);
     }
   }
@@ -85,7 +87,7 @@ test("Không bỏ: dòng tự khớp hình học (N3), không chắc ô nào sai
   const c = eng("depco-power", 2273).find((r) => r.model === "CURSOR13TE3A.S551");     // 12.88 khớp 1 NCC khác: không chắc
   assert.equal(spec(c, "disp"), "12.88"); assert.equal(spec(c, "bore"), "130 X 150");
   const y = eng("yunding-jiangsu", 2008).find((r) => r.model === "WP6D152E310");       // sai xi lanh (9): ghi nhận, không sửa ở PR này
-  assert.equal(spec(y, "disp"), "6.75"); assert.equal(spec(y, "cyl"), "9");
+  assert.equal(spec(y, "disp"), "6.75"); assert.equal(spec(y, "cyl"), undefined); // 9 xi lanh đã bỏ ở dropspec-cyl (suppliers/dropspec-cyl.test.mjs)
   const f = eng("fukangsi-yangzhou", 2002).find((r) => r.model === "YC6TD780L-D20");   // 16.35 ↔ 152 × 180 (5 NCC): không chắc
   assert.equal(spec(f, "disp"), "16.35"); assert.ok(spec(f, "bore"));
   const b = eng("bdadl-shanghai", 128).find((r) => r.model === "6M33D506E310");        // chỉ khác số đông
@@ -99,7 +101,7 @@ test("Gỡ sau soát độc lập (#1293): 29 dòng N1 đọc như main, dung t�
   // 10 mục dung tích của dòng mới là ô đúng (đường kính × hành trình nghi sai, để lượt sau); 19 mục thiếu căn cứ
   const keep = [["depco-power", 2165, "DPK-DX-60", "4D35ZD"], ["depco-power", 2574, "DPK-DX-28", "A495BD"], ["huipu-power", 103, "HP-C2000", "OSK60G21"],
     ["kangwo-guangdong", 104, "GKW-80GF", "110AC-44TAG2"], ["yunding-jiangsu", 2007, "YDS-64GF", "4ZTAA3.5-G31"], ["haifeng-taizhou", 2010, "HF-30GF", "WP2.3D36E200"],
-    ["huipu-power", 101, "HP-Z640", "HPV660D"], ["huipu-power", 104, "HP-W50", "WP4.1D50E2"], ["kangwo-guangdong", 110, "GKW-10GF", "S1100M"], ["hanyang-weifang", 120, "HY-150GF", "R6108ZLD"]];
+    ["huipu-power", 101, "HP-Z640", "HPV660D"], ["huipu-power", 104, "HP-W50", "WP4.1D50E2"], ["hanyang-weifang", 120, "HY-150GF", "R6108ZLD"]];
   for (const [id, n, g, m] of keep) {
     const e = eng(id, n).find((r) => r.genset === g && r.model === m);
     assert.ok(e, `${id} ${g}`);

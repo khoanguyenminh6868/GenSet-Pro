@@ -348,11 +348,34 @@
     return Math.abs(c.value * 1000 - +b) <= half ? { in3: +a, cc: +b } : null;
   }
 
+  // duong-kinh-hanh-trinh-2 (Khoa 01/12/2026): a mm pair with the inch pair in brackets ("87.0 x 92.4 (3.43 x 3.64)" under the unit
+  // cell "mm (in.)", kubota; "110 mm / 132 mm (4,33in / 5,20in)", agco): the mm part as written, no conversion (câu 3). An inch pair
+  // with the unit written in the cell and no mm anywhere ("5.67 x 6.5 in", hipower): converted with mm_from_in (câu 2). An inch pair
+  // with no unit written is not guessed: it is read as before (no unit).
+  const BORE_TWO = /^(.*?\d(?:\s*mm)?)\s*\(\s*(\d+(?:[.,]\d+)?\s*(?:in)?\s*[*×x/]\s*\d+(?:[.,]\d+)?\s*(?:in)?)\s*\)$/i;
+  const BORE_IN = /^\d+(?:\.\d+)?\s*[*×x]\s*\d+(?:\.\d+)?\s*(?:in|inch|inches)\.?$/i;
   function bore(spec, ctx, r) {
-    const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
-    r.unit = /mm|毫米/i.test(V) || /mm|毫米/i.test(L) || /mm/i.test(H) ? "mm" : null;
+    const L = nf(spec.label), H = ctx.hUnit || "";
+    let V = nf(spec.value);
+    const two = V.match(BORE_TWO);
+    if (two && (/\din\b/i.test(two[2]) || /\(\s*in\b/i.test(H) || /\(\s*in\b/i.test(L)) && (/mm/i.test(two[1]) || /mm|毫米/i.test(L) || /mm/i.test(H))) V = two[1].trim();
+    // An inch pair under a label / unit cell that says mm: two units for one figure, neither is taken.
+    const inchCell = BORE_IN.test(V), inch = inchCell && !/mm|毫米/i.test(L) && !/mm/i.test(H);
+    r.unit = inch ? "in" : inchCell ? null : /mm|毫米/i.test(V) || /mm|毫米/i.test(L) || /mm/i.test(H) ? "mm" : null;
     if (!r.unit) miss(r, "unit");
     const ns = numsIn(V);
+    if (inch && ns.length === 2 && !ns.some((x) => x.amb) && conv()?.FORMULAS?.mm_from_in) {
+      const mm = ns.map((x) => conv().compute({ formula: "mm_from_in", inputs: [{ name: "L_in", value: x.n }] }));
+      if (!mm.some((c) => c.error)) {
+        const sFirst = /stroke|storke|strock|行程/i.test(L) && /bore|缸径|broke/i.test(L) && L.search(/stroke|storke|strock|行程/i) < L.search(/bore|缸径|broke/i);
+        const [b, s] = sFirst ? [1, 0] : [0, 1];
+        r.bore = { bore: mm[b].value, stroke: mm[s].value };
+        r.conv = { formula: "mm_from_in", from: { bore: ns[b].n, stroke: ns[s].n, unit: "in" } };
+        r.unit = "mm";
+        if (!/bore|缸径|cylinder\s*diameter|broke/i.test(L) && !/stroke|storke|strock|行程/i.test(L)) miss(r, "order");
+        return r;
+      }
+    }
     if (!ns.length) return miss(r, "value");
     if (ns.some((x) => x.amb)) return miss(r, "number");
     const hasB = /bore|缸径|cylinder\s*diameter|broke/i.test(L), hasS = /stroke|storke|strock|行程/i.test(L);

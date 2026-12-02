@@ -26,7 +26,9 @@ test("P1: nhãn viết khác — kubota \"| Fuel | - | Diesel fuel No.2\", hengk
   assert.ok(kub.length >= 20 && kub.every((x) => x.fuelFrom === "A" && /Diesel fuel No\.2/.test(x.fuelWhy)));
   const hk = C.fromSupplier(real("hengke-jiangsu")).filter((x) => x.fuel === "diesel");
   assert.ok(hk.length >= 10 && hk.every((x) => x.fuelFrom === "A" && /燃油规格、等级 \| 中国0#\(轻柴油\)/.test(x.fuelWhy)));
-  assert.ok(C.fromSupplier(real("liangdi-fujian")).some((x) => x.fuel === "diesel" && /国标0#柴油/.test(x.fuelWhy)));
+  // liangdi: bản ghi "CF-40 15W" / "10 KPa" (ô cấp dầu, áp suất) bị luật JUNK_CELL chặn 01/12/2026 nên bảng không còn bản ghi nào mang nhãn;
+  // nhãn 燃油规格、等级 của bảng vẫn cho diesel mức A (fuelOf trên bảng).
+  assert.ok(real("liangdi-fujian").specTables.some((tb) => { const f = C.fuelOf(tb); return f?.fuel === "diesel" && f.from === "A" && /国标0#柴油/.test(f.why); }));
   assert.ok(C.fromSupplier(real("yunnei-power")).some((x) => x.fuel === "diesel" && /燃料 \| 柴油/.test(x.fuelWhy)));
   // cùng NCC: bảng ghi 燃料 | 汽油 vẫn là xăng như cũ
   assert.ok(C.fromSupplier(real("yunnei-power")).some((x) => x.fuel === "gasoline"));

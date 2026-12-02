@@ -15,6 +15,15 @@
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
     compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
     disp: { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true },
+    speed: { part: "engine", fields: ["speed"], has: "speed", catKey: "speed", ids: true },
+    // Công suất động cơ (man-thong-so-cong-suat, Khoa 01/12/2026): kWm + HP, mỗi số một giá trị kèm điều kiện (`powerOf`). `has`
+    // = power_kwm: model chỉ có power_hp (7 model) không được tải nên giữ đường cũ.
+    power: { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", catKey: "engPower", ids: true },
+    // Định mức đầu phát theo điện áp (man-thong-so-dau-phat, Khoa duyệt 02/12/2026): nhóm ĐẦU TIÊN của phần đầu phát. `catKey` là khoá
+    // ẢO (catalog.js không có khoá này): `vi` đặt tên, `add: true` = nhóm THÊM vào đầu danh sách, không thay nhóm cũ nào (số cũ của
+    // đầu phát: hiệu suất, cách điện, IP… giữ nguyên, mất 0 theo cấu tạo). Không `ids`: mỗi dòng định mức là một giá trị riêng,
+    // số NCC của dòng là `suppliers` (bớt egress).
+    ratings: { part: "alternator", fields: ["ratings"], has: "ratings", catKey: "altRatings", vi: "Định mức theo điện áp", add: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
@@ -253,6 +262,130 @@
   const dispLabel = (n, num = String) => `${num(n)} L`;
   const dispText = (c, num) => (c ? c.top.map((n) => dispLabel(n, num)).join(" / ") : "");
 
+  // Tốc độ quay (rpm): số 300–6000 của bản chuẩn, mục thiếu đơn vị vẫn tính (trường này chỉ có đơn vị rpm). Ô ghi hai tốc độ /
+  // khoảng ("3000,3600", "3000-3600" là chữ, không phải số) không hiện ở đây: model chỉ có chữ như vậy giữ đường cũ.
+  // Model có BẤT KỲ mục `speed` nào không phải số đơn (mảng / chuỗi: ô hai tốc độ "3000 3600", "1500/1800rpm") thì giữ đường cũ
+  // cho cả model (Khoa 01/12/2026: ô hai tốc độ giữ đường cũ); hiện riêng số đơn sẽ làm mất tốc độ thứ hai (soát #1304: 9 model).
+  const speedMixed = (fields) => Array.isArray(fields && fields.speed) && fields.speed.some((it) => it && typeof it.value !== "number" && it.value != null);
+  const speedOf = (fields) => (speedMixed(fields) ? null : numsOf(fields && fields.speed, (n) => n >= 300 && n <= 6000));
+  const speedLabel = (n) => `${n} rpm`;
+  const speedText = (c) => (c ? c.top.map(speedLabel).join(" / ") : "");
+
+  // Công suất động cơ (Khoa 01/12/2026), đã nối vào GROUPS sau #1307 (bản chuẩn ghi HP của ô "kW/Hp" và từng cặp kW / tốc độ).
+  // Bản chuẩn ghi bảng { rating, rpm, kwm | hp | figure } (`power_kwm`, `power_hp`). Mỗi SỐ
+  // là một giá trị (cột + số), kèm các điều kiện nguồn ghi (loại prime / standby, tốc độ) và số NCC từng điều kiện; KHÔNG so
+  // prime với standby (chỉ khác loại, không là "số đầu") nên không có `top`. HP chỉ hiện số nguồn ghi, không quy đổi sang kWm.
+  // Số không ghi đơn vị (cột `figure`) hiện kèm lời nói rõ, không coi là kWm. Hai số một ô ("4,9kW prp ; 5,4kW standby" có
+  // `cond.ratings` → mỗi số một loại; "185,8 / 204,2" không rõ loại → một giá trị hai số). Ô khoảng (chữ "65-72") và ô quá hai số
+  // không hiện: model không còn số nào giữ đường cũ.
+  const RATING_VI = { prime: "liên tục (prime)", standby: "dự phòng (standby)" };
+  const POWER_COLS = ["kwm", "hp", "figure"];
+  const powerOk = (n) => typeof n === "number" && Number.isFinite(n) && n > 0 && n <= 20000;
+  const vnum = (n) => String(n).replace(".", ",");
+  function powerEntries(fields) {
+    const out = [];
+    for (const key of ["power_kwm", "power_hp"]) for (const it of Array.isArray(fields && fields[key]) ? fields[key] : []) {
+      const v = it && it.value;
+      if (!v || typeof v !== "object" || Array.isArray(v)) continue;
+      const col = POWER_COLS.find((c) => hasOwn(v, c));
+      if (!col) continue;
+      const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
+      const base = { col, rpm, oneSource: isOne(it), ...supOf(it) };
+      if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
+      else if (Array.isArray(x) && x.length === 2 && x.every(powerOk)) {
+        const rs = it.cond && Array.isArray(it.cond.ratings) && it.cond.ratings.length === 2 ? it.cond.ratings.map(rating) : null;
+        if (rs && rs[0] && rs[1] && rs[0] !== rs[1]) x.forEach((n, i) => out.push({ ...base, nums: [n], rating: rs[i] }));
+        else out.push({ ...base, nums: x, rating: rating(v.rating) });
+      }
+    }
+    return out;
+  }
+  // Mục bản chuẩn KHÔNG ra số nào trên màn và không phải bản trùng của số đã hiện: ô khoảng ("618-680", lưu chuỗi), ô quá hai số
+  // chưa tách ("13 . 5/3000 15/3600", "36/49/1500"), mục hỏng. Bản trùng (bỏ khi hiện, #1307): mục `options` cả ô "11/1500
+  // 13/1800" ([11, 1500, 13, 1800]) mà từng cặp đã có mục kWm riêng kèm tốc độ. (Mục kW mang `cond.hp` KHÔNG là bản trùng:
+  // `powerEntries` không đọc `cond.hp`, HP chỉ hiện từ mục `power_hp`, nên mỗi số hiện một lần.)
+  function powerSkipped(fields, entries = powerEntries(fields)) {
+    const out = [];
+    for (const key of ["power_kwm", "power_hp"]) for (const it of Array.isArray(fields && fields[key]) ? fields[key] : []) {
+      if (powerEntries({ [key]: [it] }).length) continue;
+      const x = it && it.value && typeof it.value === "object" ? it.value.kwm : null;
+      const pairs = key === "power_kwm" && Array.isArray(x) && x.length >= 4 && x.length % 2 === 0 ? x.map((_, i) => (i % 2 ? null : [x[i], x[i + 1]])).filter(Boolean) : null;
+      if (pairs && pairs.every(([a, r]) => entries.some((e) => e.col === "kwm" && e.nums.length === 1 && e.nums[0] === a && e.rpm === r))) continue;
+      out.push({ key, it });
+    }
+    return out;
+  }
+  const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : ""].filter(Boolean).join(", ");
+  const powerLabel = (e) => {
+    const n = e.nums.map(vnum).join(" / ");
+    return e.col === "hp" ? `${n} HP` : e.col === "kwm" ? `${n} kWm${e.nums.length > 1 ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
+  };
+  // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
+  // Model có BẤT KỲ mục không hiện được (`powerSkipped`) thì giữ đường cũ cho CẢ model (Khoa 01/12/2026, như tốc độ): hiện riêng
+  // các số còn lại sẽ làm mất số của ô khoảng / ô quá hai số. Không có `power_kwm` thì null (đúng `has` của GROUPS.power).
+  function powerOf(fields) {
+    if (!(Array.isArray(fields && fields.power_kwm) && fields.power_kwm.length)) return null;
+    const entries = powerEntries(fields);
+    if (powerSkipped(fields, entries).length) return null;
+    const by = new Map();
+    for (const e of entries) {
+      const k = `${e.col}|${e.oneSource ? 1 : 0}|${e.nums.join(",")}`;
+      by.set(k, [...(by.get(k) || []), e]);
+    }
+    if (!by.size) return null;
+    const order = (a, b) => a.oneSource - b.oneSource || POWER_COLS.indexOf(a.col) - POWER_COLS.indexOf(b.col) || a.n - b.n || a.nums.length - b.nums.length;
+    const values = [...by.values()].map((list) => {
+      const conds = new Map();
+      for (const e of list) { const k = powerCond(e); conds.set(k, [...(conds.get(k) || []), e]); }
+      return { n: list[0].nums[0], nums: list[0].nums, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
+        conds: [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
+    }).sort(order);
+    return { values, top: [], oneOnly: false, text: values.map((v) => v.label).join(" / ") };
+  }
+  const powerText = (c) => (c ? c.text : "");
+
+  // Định mức đầu phát (man-thong-so-dau-phat): bản chuẩn `ratings` = mỗi mục MỘT dòng định mức { voltage, connection, phases, hz,
+  // duty, insulation_rise, ambient_c?, kva, kw, efficiency_pct } theo tờ hãng (ratings.mjs), điều kiện nguồn không ghi là `null`.
+  // Hiện từng dòng đúng như bản chuẩn: KHÔNG nội suy, KHÔNG quy đổi kW ↔ kVA, KHÔNG gộp điện áp, KHÔNG mặc định chế độ /
+  // nhiệt độ / hệ số công suất cho điều kiện null (màn nói "nguồn không ghi"). `insulation_rise` giữ chữ nguồn ("125/40°C",
+  // "H:150K Stand-by/ 40°C"), không tách. Model có BẤT KỲ mục hỏng (kVA không là số, chế độ lạ, điện áp / tần số / pha ngoài dải)
+  // thì null = giữ đường cũ cho CẢ model (như tốc độ / công suất: hiện một phần bảng làm người đọc tưởng đó là hết).
+  // → null | { rows: [{ voltage, connection, phases, hz, duty, rise, ambient, kva, kw, eff, oneSource, suppliers, unknown, label }],
+  //   values: rows, top: [], oneOnly: false, text, absent: [cột mọi dòng đều null] }.
+  const RATING_DUTY = { continuous: "liên tục (continuous)", standby: "dự phòng (standby)" };
+  const RATING_COLS = [["voltage", "điện áp"], ["connection", "cách nối"], ["phases", "số pha"], ["hz", "tần số"], ["duty", "chế độ"], ["rise", "cấp / độ tăng nhiệt"],
+    ["ambient", "nhiệt độ môi trường"], ["kw", "kW"], ["eff", "hiệu suất"]];
+  const ratingStr = (x) => (typeof x === "string" && x.trim() && x.length <= 80 ? x.trim() : x == null ? null : NaN);
+  const ratingNum = (x, hi) => (x == null ? null : typeof x === "number" && Number.isFinite(x) && x > 0 && x <= hi ? x : NaN);
+  function ratingsOf(fields) {
+    const list = fields && fields.ratings;
+    if (!Array.isArray(list) || !list.length) return null;
+    const rows = [];
+    for (const it of list) {
+      const v = it && it.value;
+      if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+      const duty = v.duty == null ? null : hasOwn(RATING_DUTY, v.duty) ? v.duty : NaN;
+      const r = { voltage: ratingNum(v.voltage, 20000), connection: ratingStr(v.connection), phases: v.phases == null ? null : v.phases === 1 || v.phases === 3 ? v.phases : NaN,
+        hz: v.hz == null ? null : v.hz === 50 || v.hz === 60 ? v.hz : NaN, duty, rise: ratingStr(v.insulation_rise), ambient: ratingNum(v.ambient_c, 100),
+        kva: ratingNum(v.kva, 100000), kw: ratingNum(v.kw, 100000), eff: ratingNum(v.efficiency_pct, 100) };
+      if (r.kva == null || Object.values(r).some((x) => typeof x === "number" && Number.isNaN(x))) return null;
+      rows.push({ ...r, oneSource: isOne(it), ...supOf(it) });
+    }
+    const na = (a, b) => (a == null) - (b == null) || (a == null ? 0 : a < b ? -1 : a > b ? 1 : 0);
+    rows.sort((a, b) => a.oneSource - b.oneSource || na(a.hz, b.hz) || na(a.rise, b.rise) || na(a.duty, b.duty) || (b.phases || 0) - (a.phases || 0) || na(a.voltage, b.voltage) || na(a.connection, b.connection) || na(a.ambient, b.ambient) || a.kva - b.kva);
+    // Dòng cùng MỌI điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp / độ tăng nhiệt, nhiệt độ) mà khác kVA / kW (soát #1309 L3,
+    // Khoa chốt 02/12/2026 "cách 1"): KHÔNG gộp, KHÔNG chọn số; đánh dấu `dup` để màn thêm một câu ghi chú. Chỉ xét dòng của nhà cung
+    // cấp (giá trị một nguồn đã có nhãn riêng). Nhóm chỉ khác hiệu suất (cùng kVA / kW) thì không đánh dấu.
+    const groups = new Map();
+    for (const r of rows) if (!r.oneSource) { const k = JSON.stringify([r.hz, r.voltage, r.phases, r.duty, r.connection, r.rise, r.ambient]); groups.set(k, [...(groups.get(k) || []), r]); }
+    let dupGroups = 0;
+    for (const g of groups.values()) if (new Set(g.map((r) => `${r.kva}|${r.kw}`)).size > 1) { dupGroups++; for (const r of g) r.dup = true; }
+    for (const r of rows) r.label =[r.voltage == null ? "điện áp nguồn không ghi" : `${vnum(r.voltage)} V`, r.hz == null ? "tần số nguồn không ghi" : `${r.hz} Hz`, `${vnum(r.kva)} kVA`].join(", ");
+    return { rows, values: rows, top: [], oneOnly: false, dupGroups, text: `${rows.length} dòng định mức`, absent: RATING_COLS.filter(([k]) => rows.every((r) => r[k] == null)).map(([k]) => k) };
+  }
+  const ratingDutyText = (d) => (d == null ? "nguồn không ghi" : RATING_DUTY[d]);
+  const ratingsText = (c) => (c ? c.text : "");
+
   // Số nguồn ghi dung tích mà màn CHƯA TÍNH (việc A, Khoa 30/11/2026): NCC có mục thiếu đơn vị (`missing: unit`) hoặc bị bỏ hẳn
   // vì số không đọc chắc được (`unread.displacement` của doc, "22,921 L") VÀ không đứng sau giá trị lít nào đang hiện. Giá trị
   // một nguồn internet thiếu đơn vị tính một nguồn. Một NCC vừa thiếu đơn vị vừa không đọc được số chỉ đếm một lần (ở "đơn vị").
@@ -302,6 +435,9 @@
   function groupOf(name, fields, num = String, unread = null) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
+    if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
+    if (name === "power") return powerOf(fields);
+    if (name === "ratings") return ratingsOf(fields);
     if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
@@ -346,7 +482,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;

@@ -63,7 +63,7 @@ test("mingbang n125 MB-V480: xi lanh + dung tích bỏ, đường kính × hành
   const e = eng("mingbang-mbkl", 125);
   const r = e.find((x) => x.genset === "MB-V480");
   assert.equal(spec(r, "cyl"), undefined); assert.equal(spec(r, "disp"), undefined);
-  assert.equal(spec(r, "bore"), "105*127");
+  assert.equal(spec(r, "bore"), undefined); // bore bỏ thêm 01/12/2026 (dong-nghi-sai, Q4)
   assert.equal(spec(e.find((x) => x.genset === "MB-V500"), "disp"), undefined);
   // MB-V68 (TAD530GE, 77*81, 1.1 L) lại bị bỏ ở bo-o-lech-126 (Khoa 24/11/2026): bore + disp; MB-V120 (cùng bảng, chưa đụng) còn dung tích.
   assert.equal(spec(e.find((x) => x.genset === "MB-V68"), "disp"), undefined);

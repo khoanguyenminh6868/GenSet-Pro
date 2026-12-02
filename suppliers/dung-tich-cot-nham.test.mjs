@@ -35,7 +35,8 @@ for (const [id, n] of [["bdadl-shanghai", 129], ["fukangsi-yangzhou", 2009]]) {
       assert.equal(spec(e, "oil"), undefined, `${model} oil`);
       assert.equal(spec(e, "disp"), disp, `${model} disp`);
       assert.equal(spec(e, "cyl"), line[5], `${model} cyl giữ`);
-      assert.equal(spec(e, "bore"), noBore ? undefined : line[6], `${model} bore`);
+      // Hai cột "缸径mm | 行程mm": một số đường kính × hành trình từ duong-kinh-hanh-trinh (Khoa 01/12/2026); trước đó chỉ ô đường kính.
+      assert.equal(spec(e, "bore"), noBore ? undefined : `${line[6]} × ${line[7]}`, `${model} bore`);
       if (disp) {
         assert.equal(disp, line[9], `${model}: số sửa là ô 机油容积L của chính dòng`);
         const [b, s, z] = [+line[6], +line[7], +line[5]], geo = (Math.PI / 4) * b * b * s * z / 1e6;
@@ -93,7 +94,7 @@ test("F3L912D huachai n112 '2.282L' và QSL9-G2 / G3 8.8 (fdk-energy, yingtai): 
   assert.equal(spec(y.find((r) => r.model === "QSL9G4"), "disp"), "8.8");                           // G4 không có trong quyết định (10): giữ
 });
 
-test("rise-power CAT C1.5 / C15 không đổi (hai động cơ khác nhau cùng khoá keyOf: chờ Khoa)", () => {
+test("rise-power CAT C1.5 / C15 không đổi (hai động cơ khác nhau; khoá tách ở tach-khoa-caterpillar.test.mjs)", () => {
   const r = eng("rise-power", 108).filter((x) => /C1\.?5$/.test(x.model));
   assert.deepEqual(r.map((x) => [x.model, spec(x, "disp")]).sort(), [["CAT C1.5", "1.5"], ["CAT C15", "15.2"], ["CAT C15", "15.2"]].sort());
 });
