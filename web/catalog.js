@@ -3086,6 +3086,30 @@
     ].map(([genset, line]) => ({ supplierId: "victory-generator", n: 114, genset, line, act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 8)",
       why: "[victory n114] đường kính × hành trình \"105 × 120\" của WP4D66 (cùng chỗ với khối N2 câu 5): 6 NCC ghi WP4D66 thật 105 × 130: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay" })),
   ];
+  // changchai n2002 / n2003 (Khoa 02/12/2026, đo lượt 17: ZN390 đọc 4 xi lanh, nguồn ghi 3): bảng dọc mà dòng "发动机 | 柴油机型号" có HAI ô nhãn
+  // còn dòng số liệu chỉ MỘT ô nhãn → số của cột đứng sau bị gán cho model đứng trước (lệch một cột). Số đúng lấy từ chính ô nguồn,
+  // đối chiếu tên model (ZN390 = 3-90) và hình học (xi lanh × π/4 × bore² × hành trình = dung tích của cột). n2003 chỉ có 2 / 3 ô cho
+  // 6 model (ô gộp): chỉ model đứng đầu giữ, model sau bỏ (không đoán ô nào của model nào). 4L68 không có số đọc nên không đổi.
+  const CHANGCHAI_COT = (() => {
+    const K = "Khoa 02/12/2026 (đo lượt 17)", L2002 = "| 发动机 | 柴油机型号 | ZN390 | ZN485 | 7N490B | 4L68", L2003 = "| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16";
+    const src = "sources/changchai/2002.md (缸数-缸径×行程, 排量(L), 润滑油容量(L), cột của model)";
+    const fx = (model, list) => ({ supplierId: "changchai", n: 2002, model, line: L2002, act: "fixspec", khoa: K,
+      fixes: list.map(([key, from, to]) => ({ key, from, to, why: `bảng dọc lệch một cột: số của model ${model} là ô của chính cột model, bộ đọc lấy ô kế tiếp`, src })),
+      why: `[changchai n2002] ${model}: ${list.map(([key, from, to]) => `${key} ${from} → ${to}`).join(", ")} (số nguồn của chính cột model)` });
+    return [
+      fx("ZN390", [["cyl", "4", "3"], ["bore", "85 × 95", "90 × 95"], ["disp", "2.156", "1.813"], ["oil", "6.2", "3.5"]]),
+      fx("ZN485", [["bore", "90 × 100", "85 × 95"], ["disp", "2.545", "2.156"], ["oil", "6.5", "6.2"]]),
+      fx("7N490B", [["disp", "2.834", "2.545"], ["oil", "7", "6.5"]]),
+      // 7N490B: số đúng là "4-90×100" nhưng số đọc lệch "95 × 100" là ô "4-95x100" (chữ x thường): `fixspec` đòi `from` có nguyên văn trong bảng
+      // (spec-standard.test), nên đường kính × hành trình của 7N490B chỉ BỎ, không thay.
+      { supplierId: "changchai", n: 2002, model: "7N490B", line: L2002, act: "dropspec", keys: ["bore"], khoa: K,
+        why: "[changchai n2002] 7N490B: đường kính × hành trình đọc lệch một cột (95 × 100 là ô của 4L68; số đúng 90 × 100): bỏ" },
+      { supplierId: "changchai", n: 2003, model: "4G33TC", line: L2003, act: "dropspec", keys: ["bore", "disp", "oil", "cyl"], khoa: K,
+        why: "[changchai n2003] bảng 6 model nhưng số xi lanh / đường kính × hành trình / dung tích chỉ 2 ô, dầu 3 ô (ô gộp): không biết ô nào của 4G33TC, bỏ" },
+      { supplierId: "changchai", n: 2003, model: "4G33TCl", line: L2003, act: "dropspec", keys: ["oil"], khoa: K,
+        why: "[changchai n2003] dầu 3 ô cho 6 model (ô gộp): không biết ô nào của 4G33TCl, bỏ" },
+    ];
+  })();
   // Rows Khoa decided one by one (not a rule: no other row changes). A record is hit only when supplier, source n,
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is
   // re-crawled. `nopower`: the record stays, its power is left empty; `drop`: the row gives no record. Each hit is
@@ -3597,7 +3621,7 @@
       khoa: "chủ dự án duyệt 01/12/2026 (dropspec-cyl)", group, why: `[${group}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {

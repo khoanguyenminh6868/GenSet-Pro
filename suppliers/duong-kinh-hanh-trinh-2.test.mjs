@@ -204,7 +204,7 @@ test("(nhóm 6) weiman n110 QSKT19-G3 ô gộp '6×170×170': bỏ bore, GIỮ x
   assert.deepEqual(val(r, "disp"), ["19.0"]);
 });
 
-test("(nhóm 8) victory n114 ba dòng WP4D66: bỏ bore, GIỮ 4 xi lanh và 4.16 L", () => {
+test("(nhóm 8) victory n114 ba dòng WP4D66: bỏ bore, GIỮ 4 xi lanh (disp 4.16 do #1302 quyết)", () => {
   for (const line of [
     "| V45F | 50 | 40 | 50 | 45 | 56 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020",
     "| V55F | 50 | 50 | 63 | 55 | 69 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020",
@@ -212,7 +212,7 @@ test("(nhóm 8) victory n114 ba dòng WP4D66: bỏ bore, GIỮ 4 xi lanh và 4.1
     const r = row("victory-generator", 114, line);
     assert.deepEqual(val(r, "bore"), []);
     assert.deepEqual(val(r, "cyl"), ["4"]);
-    assert.deepEqual(val(r, "disp"), ["4.16"]);
+    // `disp` 4.16 KHÔNG assert (điều phối 02/12/2026): #1302 bỏ số này (WP4 là 105×130 = 4,5 L); test chỉ giữ bỏ bore + 4 xi lanh.
   }
 });
 
