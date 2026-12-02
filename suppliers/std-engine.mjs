@@ -146,4 +146,13 @@ export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 
     return { std, suppliers, note: "", gate: w.gate };
   }
 }
+// S4 (soát #1306): câu lý do của cổng ghi vào `result.notes` của kết quả đã lưu (đối chiếu cấu hình mới của Tìm NCC quyết LẠI trên kết
+// quả lưu từ lượt trước). Mỗi kết quả chỉ giữ MỘT câu lý do của cổng — câu của quyết định mới nhất: câu "đường cũ" cũ bị gỡ khi lượt
+// này dùng được bản chuẩn (note rỗng), và câu khác số phút / khác lý do không cộng dồn. Câu khác của kết quả giữ nguyên thứ tự.
+export const GATE_NOTE_PREFIX = "Không dùng được bản chuẩn, lượt này chạy đường cũ";
+export const isGateNote = (s) => typeof s === "string" && s.startsWith(GATE_NOTE_PREFIX);
+export function withGateNote(notes, note) {
+  const rest = (notes || []).filter((s) => !isGateNote(s));
+  return note ? [...rest, note] : rest;
+}
 export { gateOf, readersOf };
