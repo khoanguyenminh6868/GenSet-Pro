@@ -148,3 +148,11 @@ test("M3: vòng chờ 'writing' luôn dừng trong hạn 20 phút", async () => 
   assert.ok(io.elapsed() >= 19 * 60 * 1000 && io.elapsed() <= 20 * 60 * 1000, `chờ ${io.elapsed()} ms`);
   assert.match(r.note, /chờ (19|20) phút vẫn chưa xong/);
 });
+
+test("M9: bản chuẩn đăng lại (đầu dấu vẫn 'done' nhưng `at` khác) trong lúc tải → đường cũ, không trộn", async () => {
+  const r = await stdOfRun(SUPS, { io: fakeIo({ head: async () => ({ state: "done", at: "s2", commit: "c" }) }) });
+  assert.equal(r.std, null);
+  assert.match(r.note, /bản chuẩn được đăng lại trong lúc máy bot đang tải$/);
+  const ok = await stdOfRun(SUPS, { io: fakeIo() });
+  assert.equal(ok.std, STD, "cùng `at` thì dùng");
+});
