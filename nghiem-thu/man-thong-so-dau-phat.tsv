@@ -1,0 +1,3053 @@
+key	model	ncc	loai	ly_do_duong_cu	dong_dinh_muc	tan_so	dong_che_do_null	so_cu	so_cu_mat	so_chuan_thieu_tren_bang	so_cu_trung_dinh_muc
+UCI274C	UCI274C	21	moi		43	50/60	0	102			11
+UCI274F	UCI274F	21	moi		63	50/60	0	107			6
+UCI224G	UCI224G	21	moi		47	50/60	0	96			8
+UCI274H	UCI274H	20	moi		88	50/60	0	120			7
+UCI274G	UCI 274G	20	moi		78	50/60	0	94			9
+UCI274E	UCI274E	20	moi		53	50/60	0	99			7
+UCI224F	UCI 224F	20	moi		72	50/60	0	92			6
+UCI224D	UCI22 4D	17	moi		92	50/60	0	64			9
+UCDI274J	UCDI274J	16	moi		78	50/60	0	100			9
+HCI544C	HCI544C	15	moi		76	50/60	0	135			6
+UCI274D	UCI274D	15	moi		32	50/60	0	50			3
+HCI544FS	HCI544FS	15	cu	khong-co-ratings	0			77			0
+UCDI274K	UCDI274K	14	moi		68	50/60	0	94			5
+S1L2Y1	S1L2-Y1	13	cu	khong-co-ratings	0			65			0
+HCI544E	HCI544E	13	moi		81	50/60	0	80			2
+LSA502M6	LSA50.2M6	13	moi		32	50/60	0	44			1
+HCI444E	HCI444E	13	moi		76	50/60	0	69			4
+HCI444FS	HCI444FS	13	cu	khong-co-ratings	0			58			0
+HCI544F	HCI544F	13	moi		76	50/60	0	75			3
+UCI224E	UCI224E	13	moi		87	50/60	0	55			3
+HCI544D	HCI544D	12	moi		81	50/60	0	85			4
+HCI444F	HCI444F	12	moi		81	50/60	0	59			3
+PI734C	PI734C	12	moi		92	50/60	0	65			0
+HCI444ES	HCI444ES	12	cu	khong-co-ratings	0			51			0
+LSA502L8	LSA50.2L8	12	moi		32	50/60	0	30			1
+S1L2K1	S1L2-K1	12	cu	khong-co-ratings	0			52			0
+HCI444D	HCI444D	11	moi		81	50/60	0	76			3
+S0L2P1	S0L2-P1	11	cu	khong-co-ratings	0			51			0
+S1L2N1	S1L2-N1	11	cu	khong-co-ratings	0			32			0
+S4L1DF41	S4L1D-F41	10	moi		32	50/60	0	62			3
+S7L1DF41	S7L1D-F41	10	cu	khong-co-ratings	0			50			0
+S6L1DC4	S6L1D-C4	10	moi		32	50/60	0	51			5
+S0L2M1	S0L2-M1	10	cu	khong-co-ratings	0			39			0
+S6L1DE4	S6L1D-E4	10	moi		32	50/60	0	39			4
+PI734B	PI734B	10	moi		77	50/60	0	53			4
+PI734E	PI734E	10	moi		92	50/60	0	56			2
+S6L1DD4	S6L1D-D4	10	moi		32	50/60	0	34			5
+PI734F	PI734F	10	moi		64	50/60	0	46			6
+LVI634B	LVI634B	10	cu	khong-co-ratings	0			30			0
+PI144G	PI144G	10	moi		55	50/60	0	40			2
+PI144D	PI144D	10	moi		55	50/60	0	35			3
+S0L1P1	S0L1-P1	10	cu	khong-co-ratings	0			41			0
+S4L1DE41	S4L1D-E41	9	moi		32	50/60	0	35			2
+S4L1DG41	S4L1D-G41	9	cu	khong-co-ratings	0			51			0
+S7L1DG41	S7L1D-G41	9	cu	khong-co-ratings	0			42			0
+S1L2J1	S1L2-J1	9	cu	khong-co-ratings	0			38			0
+S6L1DG4	S6L1D-G4	9	moi		32	50/60	0	40			3
+S5L1DH4	S5L1D-H4	9	moi		32	50/60	0	47			2
+S0L2G1	S0L2-G1	9	cu	khong-co-ratings	0			35			0
+S0L1H1	S0L1-H1	9	cu	khong-co-ratings	0			33			0
+LSA523S6	LSA52.3S6	9	moi		20	50/60	0	20			2
+S6L1DH4	S6L1D-H4	9	moi		32	50/60	0	35			3
+PI734D	PI734D	9	moi		92	50/60	0	35			8
+UCD274K	UCD274K	9	cu	khong-co-ratings	0			25			0
+PI144E	PI144E	8	moi		55	50/60	0	35			1
+LSA523S5	LSA52.3S5	8	moi		20	50/60	0	21			5
+S0L1L1	S0L1-L1	8	cu	khong-co-ratings	0			42			0
+S6L1DF4	S6L1D-F4	8	moi		32	50/60	0	37			3
+PI144F	PI144F	8	moi		55	50/60	0	23			2
+LSA502L7	LSA50.2L7	8	moi		32	50/60	0	17			4
+LSA523L12	LSA 52.3 L12	8	moi		20	50/60	0	35			2
+S1L2R1	S1L2-R1	8	cu	khong-co-ratings	0			33			0
+S4L1DD41	S4L1D-D41	7	moi		32	50/60	0	30			2
+S7L1DC41	S7L1D-C41	7	cu	khong-co-ratings	0			45			0
+S5L1DC4	S5L1D-C4	7	moi		32	50/60	0	22			4
+TALA49C	TAL-A49-C	7	moi		32	50/60	0	41			0
+S5L1DH41	S5L1D-H41	7	cu	khong-co-ratings	0			48			0
+TALA44D	TAL-A44-D	7	moi		36	50/60	0	25			1
+TALA46D	TAL-A46-D	7	moi		40	50/60	0	21			4
+S7L1DH41	S7L1D-H41	7	cu	khong-co-ratings	0			36			0
+TALA46H	TAL-A46-H	7	moi		40	50/60	0	32			4
+UCI274ES	UCI274ES	7	cu	khong-co-ratings	0			36			0
+S5L1DE4	S5L1D-E4	7	moi		33	50/60	0	28			3
+TALA42H	TAL-A42-H	7	moi		36	50/60	0	36			4
+TALA44M	TAL-A44-M	7	moi		20	50	0	44			3
+PI044F	PI044F	7	moi		71	50/60	0	33			7
+TALA44C	TAL-A44-C	7	moi		36	50/60	0	34			3
+PI144J	PI144J	7	moi		55	50/60	0	25			5
+LVI634G	LVI634G	7	cu	khong-co-ratings	0			31			0
+PI044E	PI044E	7	moi		55	50/60	0	30			4
+S6L1DG41	S6L1D-G41	6	cu	khong-co-ratings	0			44			0
+TALA49B	TAL-A49-B	6	moi		32	50/60	0	25			3
+HCI634G	HCI634G	6	moi		40	50/60	0	59			0
+S5L1DE41	S5L1D-E41	6	cu	khong-co-ratings	0			27			0
+TALA473A	TAL-A473-A	6	moi		32	50/60	0	36			1
+S5L1DF4	S5L1D-F4	6	moi		32	50/60	0	35			3
+HCI634J	HCI634J	6	moi		60	50/60	0	45			2
+TALA473F	TAL-A473-F	6	moi		32	50/60	0	35			0
+S7L1DD41	S7L1D-D41	6	cu	khong-co-ratings	0			28			0
+S7L1DE41	S7L1D-E41	6	cu	khong-co-ratings	0			24			0
+TALA473B	TAL-A473-B	6	moi		32	50/60	0	34			3
+PI144H	PI144H	6	moi		71	50/60	0	23			1
+S7L1DJ41	S7L1D-J41	6	cu	khong-co-ratings	0			27			0
+LSA523S7	LSA52.3S7	6	moi		20	50/60	0	18			1
+TALA44J	TAL-A44-J	6	moi		16	50	0	17			0
+TALA46F	TAL-A46-F	6	moi		40	50/60	0	21			4
+S7L1DG4	S7L1D-G4	6	moi		32	50/60	0	27			7
+LVI634C	LVI634C	6	cu	khong-co-ratings	0			26			0
+PI144K	PI144K	6	moi		55	50/60	0	16			1
+S5L1DG4	S5L1D-G4	6	moi		32	50/60	0	15			2
+LSA502VL10	LSA 50.2 VL10	6	moi		32	50/60	0	9			2
+PI044G	PI 044G	6	moi		67	50/60	0	14			2
+PI734H	PI734H	6	moi		40	50/60	0	12			5
+S6L1DH41	S6L1D-H41	5	cu	khong-co-ratings	0			28			0
+S6L1DE41	S6L1D-E41	5	cu	khong-co-ratings	0			38			0
+S5L1DC41	S5L1D-C41	5	cu	khong-co-ratings	0			38			0
+S4L1DD4	S4L1D-D4	5	cu	khong-co-ratings	0			26			0
+S6L1DC41	S6L1D-C41	5	cu	khong-co-ratings	0			39			0
+HCI634H	HCI634H	5	moi		40	50/60	0	34			3
+S5L1DF41	S5L1D-F41	5	cu	khong-co-ratings	0			24			0
+TALA49D	TAL-A49-D	5	moi		32	50/60	0	23			2
+TALA473C	TAL-A473-C	5	moi		32	50/60	0	25			3
+TALA46G	TAL-A46-G	5	moi		40	50/60	0	27			1
+S4L1DG4	S4L1D-G4	5	moi		32	50/60	0	33			5
+TALA42C	TAL-A42-C	5	moi		36	50/60	0	14			1
+LSA463L11	LSA 46.3 L11	5	moi		40	50/60	0	26			5
+TALA44E	TAL-A44-E	5	moi		16	50	0	27			3
+TALA46C	TAL-A46-C	5	moi		40	50/60	0	13			2
+TALA473E	TAL-A473-E	5	moi		32	50/60	0	18			0
+TALA40F	TAL-A40-F	5	moi		36	50/60	0	21			5
+LSA532M9	LSA 53.2M9	5	moi		12	50	0	15			1
+TALA42E	TAL-A42-E	5	moi		36	50/60	0	29			3
+TALA44H	TAL-A44-H	5	moi		16	50	0	14			1
+LSA523UL16	LSA52.3 UL16	5	moi		20	50/60	0	21			1
+S0L2F1	S0L2.F1	5	cu	khong-co-ratings	0			21			0
+S4L1DC41	S4L1D-C41	5	moi		32	50/60	0	14			2
+LSA443M6	LSA 44.3 M6	5	moi		40	50/60	0	27			4
+TALA473D	TAL-A473-D	5	moi		32	50/60	0	13			4
+PI734A	PI734A	5	moi		60	50/60	0	25			0
+UCD274J	UCD274J	5	cu	khong-co-ratings	0			8			0
+LSA463S5	LSA 46.3 S5	5	moi		40	50/60	0	25			5
+PI734G	PI734G	5	moi		55	50/60	0	21			6
+LSA443S5	LSA 44.3 S5	5	moi		40	50/60	0	24			6
+LVI634E	LVI634E	5	cu	khong-co-ratings	0			17			0
+LVI634F	LVI634F	5	cu	khong-co-ratings	0			10			0
+S6L1DD41	S6L1D-D41	4	cu	khong-co-ratings	0			35			0
+S4L1DF4	S4L1D-F4	4	cu	khong-co-ratings	0			28			0
+S6L1DF41	S6L1D-F41	4	cu	khong-co-ratings	0			40			0
+274C	274C	4	cu	khong-co-ratings	0			23			0
+S5L1DD41	S5L1D-D41	4	cu	khong-co-ratings	0			14			0
+TALA49E	TAL-A49-E	4	moi		32	50/60	0	30			4
+UCI274H1	UCI 274H1	4	cu	khong-co-ratings	0			15			0
+UCDI274K1	UCDI 274K1	4	cu	khong-co-ratings	0			12			0
+224F	224F	4	cu	khong-co-ratings	0			20			0
+HCI634K	HCI634K	4	moi		92	50/60	0	37			2
+S7L1DF4	S7L1D-F4	4	moi		32	50/60	0	15			4
+UCI224G1	UCI 224G1	4	cu	khong-co-ratings	0			10			0
+UCI274C1	UCI 274C1	4	cu	khong-co-ratings	0			14			0
+TALA44K	TAL-A44-K	4	moi		16	50	0	27			3
+UCI274E1	UCI 274E1	4	cu	khong-co-ratings	0			16			0
+UCI274F1	UCI 274F1	4	cu	khong-co-ratings	0			13			0
+HCI544D1	HCI544D1	4	cu	khong-co-ratings	0			13			0
+S7L1DC4	S7L1D-C4	4	moi		32	50/60	0	11			0
+TALA40G	TAL-A40-G	4	moi		36	50/60	0	15			3
+LSA472M7	LSA 47.2 m7	4	moi		28	50/60	0	22			5
+LSA472S5	LSA 47.2 S5	4	moi		28	50/60	0	24			4
+LSA493S4	LSA49.3 S4	4	cu	khong-co-ratings	0			13			0
+P126TI	P126TI	4	cu	khong-co-ratings	0			21			0
+TALA44L	TAL-A44-L	4	moi		20	50	0	13			2
+LSA443S2	LSA 44.3 S2	4	moi		40	50/60	0	19			5
+LSA443L10	LSA44.3 L10	4	moi		40	50/60	0	15			3
+PI044H	PI044H	4	moi		55	50/60	0	20			4
+TALA42F	TAL-A42-F	4	moi		36	50/60	0	8			1
+LVI634D	LVI634D	4	cu	khong-co-ratings	0			12			0
+HCI544C1	HCI544C1	4	cu	khong-co-ratings	0			16			0
+HCI544F1	HCI544F1	4	cu	khong-co-ratings	0			14			0
+LSA423VS3	LSA 42.3 VS3	4	moi		40	50/60	0	19			7
+S7L1DJ4	S7L1D-J4	4	moi		32	50/60	0	17			3
+TALA42G	TAL-A42-G	4	moi		36	50/60	0	16			2
+LSA423L9	LSA 42.3 L9	4	moi		40	50/60	0	20			6
+MX6004	MX-600-4	4	cu	khong-co-ratings	0			14			0
+UCI274J	UCI274J	4	cu	khong-co-ratings	0			23			0
+MX8504	MX-850-4	4	cu	khong-co-ratings	0			14			0
+224E	224E	3	cu	khong-co-ratings	0			23			0
+S4L1DE4	S4L1D-E4	3	cu	khong-co-ratings	0			12			0
+274K	274K	3	cu	khong-co-ratings	0			23			0
+164D	164D	3	cu	khong-co-ratings	0			26			0
+LSA472VS2	LSA 47.2 VS2	3	moi		28	50/60	0	26			2
+HCI544E1	HCI 544E1	3	cu	khong-co-ratings	0			13			0
+TALA46E	TAL-A46-E	3	moi		40	50/60	0	13			3
+UCI274D1	UCI 274D1	3	cu	khong-co-ratings	0			16			0
+UCI274G1	UCI 274G1	3	cu	khong-co-ratings	0			16			0
+164C	164C	3	cu	khong-co-ratings	0			17			0
+224G	224G	3	cu	khong-co-ratings	0			12			0
+LSA40M7	LSA40 M7	3	cu	khong-co-ratings	0			11			0
+LSA423M8	LSA42.3 M8	3	moi		40	50/60	0	9			3
+LSA443VL14	LSA44.3 VL14	3	moi		40	50/60	0	17			3
+S5L1DD4	S5L1D-D4	3	moi		32	50/60	0	11			0
+UCDI274J1	UCDI 274J1	3	cu	khong-co-ratings	0			15			0
+HCI544FS1	HCI544FS1	3	cu	khong-co-ratings	0			16			0
+LSA473M7	LSA47.3 M7	3	moi		32	50/60	0	11			3
+LSA493L10	LSA49.3 L10	3	moi		32	50/60	0	10			2
+LSA493M8	LSA49.3 M8	3	moi		32	50/60	0	11			1
+WT274K	WT-274K	3	moi		28	50/60	0	28			2
+LSA463S4	LSA46.3 S4	3	moi		40	50/60	0	15			1
+LSA473S4	LSA47.3 S4	3	moi		32	50/60	0	13			2
+LSA491M6	LSA49.1M6	3	cu	khong-co-ratings	0			16			0
+LSA491M75	LSA49.1M75	3	cu	khong-co-ratings	0			13			0
+LSA493L9	LSA49.3 L9	3	moi		32	50/60	0	10			2
+S4L1SD4	S4L1S-D4	3	cu	khong-co-ratings	0			21			0
+S4L1SE4	S4L1S-E4	3	moi		32	50/60	0	27			2
+S7L1DD4	S7L1D-D4	3	moi		32	50/60	0	8			2
+UC224F	UC224F	3	cu	khong-co-ratings	0			18			0
+WT274C	WT-274C	3	moi		28	50/60	0	19			2
+ECP282S4C	ECP28.2S4C	3	moi		35	50/60	0	21			4
+HCI444C	HCI444C	3	moi		65	50/60	0	15			3
+HCI444FS1	HCI444FS1	3	cu	khong-co-ratings	0			21			0
+LSA473M8	LSA47.3 M8	3	moi		32	50/60	0	13			3
+LSA512M60	LSA51.2M60	3	moi		12	50/60	0	10			0
+MP4004	MP-400-4	3	cu	khong-co-ratings	0			9			0
+MP4804	MP-480-4	3	cu	khong-co-ratings	0			9			0
+MP5004	MP-500-4	3	cu	khong-co-ratings	0			14			0
+S7L1DH4	S7L1D-H4	3	moi		32	50/60	0	7			3
+TALA40C	TAL A40 C	3	moi		36	50/60	0	7			2
+WT224F	WT-224F	3	cu	khong-co-ratings	0			12			0
+WT274G	WT-274G	3	cu	khong-co-ratings	0			19			0
+WT274H	WT-274H	3	cu	khong-co-ratings	0			25			0
+LSA473L9	LSA47.3 L9	3	moi		32	50/60	0	9			4
+LSA493M65	LSA49.3 M65	3	cu	khong-co-ratings	0			18			0
+P086TI	P086TI	3	cu	khong-co-ratings	0			11			0
+P086TI1	P086TI-1	3	cu	khong-co-ratings	0			8			0
+PI734C1	PI734C1	3	cu	khong-co-ratings	0			11			0
+STC30	STC30	3	cu	khong-co-ratings	0			7			0
+TALA40D	TAL-A40-D	3	moi		36	50/60	0	10			3
+UCI224F1	UCI 224F1	3	cu	khong-co-ratings	0			5			0
+WT274D	WT-274D	3	cu	khong-co-ratings	0			16			0
+LSA472S4	LSA 47.2 S4	3	moi		28	50/60	0	18			2
+LSA523L9	LSA52.3 L9	3	moi		20	50/60	0	4			1
+MX10304	MX-1030-4	3	cu	khong-co-ratings	0			16			0
+PI734ES	PI734ES	3	cu	khong-co-ratings	0			8			0
+S4L1DC4	S4L1D-C4	3	cu	khong-co-ratings	0			4			0
+WT184H	WT-184H	3	cu	khong-co-ratings	0			11			0
+WT274F	WT-274F	3	moi		28	50/60	0	18			3
+ECO40VL4C	ECO40 VL4C	3	moi		40	50/60	0	4			4
+STC12	STC-12	3	cu	khong-co-ratings	0			6			0
+STC20	STC20	3	cu	khong-co-ratings	0			6			0
+STC24	STC24	3	cu	khong-co-ratings	0			6			0
+STC40	STC40	3	cu	khong-co-ratings	0			6			0
+STC50	STC50	3	cu	khong-co-ratings	0			7			0
+TALA40E	TAL A40 E	3	moi		36	50/60	0	7			3
+224D	224D	2	cu	khong-co-ratings	0			18			0
+184G	184G	2	cu	khong-co-ratings	0			26			0
+HC434F	HC434F	2	cu	khong-co-ratings	0			10			0
+184E	184E	2	cu	khong-co-ratings	0			18			0
+184ES	184ES	2	cu	khong-co-ratings	0			16			0
+274G	274G	2	cu	khong-co-ratings	0			19			0
+UC274H	UC274H	2	cu	khong-co-ratings	0			9			0
+ECP281S4C	ECP28.1S4C	2	moi		35	50/60	0	25			2
+274E	274E	2	cu	khong-co-ratings	0			15			0
+274F	274F	2	cu	khong-co-ratings	0			17			0
+LSA462L6	LSA46.2L6	2	moi		16	50/60	0	12			1
+UC274K	UC274K	2	cu	khong-co-ratings	0			12			0
+HC534C	HC534C	2	cu	khong-co-ratings	0			14			0
+HC534D	HC534D	2	cu	khong-co-ratings	0			8			0
+LV634B	LV634B	2	cu	khong-co-ratings	0			4			0
+S5L1DG41	S5L1D-G41	2	cu	khong-co-ratings	0			4			0
+TAL049C	TAL049C	2	moi		38	50/60	0	2			1
+164B	164B	2	cu	khong-co-ratings	0			9			0
+LSA523UL16C6S/4	LSA52.3 UL16 C6S/4	2	cu	khong-co-ratings	0			7			0
+TAL049B	TAL049B	2	moi		36	50/60	0	2			1
+LSA462VL12	LSA46.2VL12	2	moi		16	50/60	0	11			3
+LV634C	LV634C	2	cu	khong-co-ratings	0			3			0
+LV634D	LV634D	2	cu	khong-co-ratings	0			4			0
+274D	274D	2	cu	khong-co-ratings	0			12			0
+ECP282VS4C	ECP28.2VS4C	2	moi		35	50/60	0	14			2
+ECP283S4C	ECP28.3S4C	2	moi		40	50/60	0	11			2
+HC534FS	HC534FS	2	cu	khong-co-ratings	0			15			0
+LL5114H	LL5114H	2	cu	khong-co-ratings	0			9			0
+LSA462L9	LSA46.2L9	2	moi		16	50/60	0	13			0
+LSA491S4	LSA49.1S4	2	cu	khong-co-ratings	0			15			0
+MP1604A	MP-160-4A	2	cu	khong-co-ratings	0			9			0
+PI044D	PI044D	2	moi		55	50/60	0	5			2
+TAL044M	TAL044M	2	moi		40	50/60	0	2			1
+GP20504P	GP2050-4P	2	cu	khong-co-ratings	0			12			0
+GP22504P	GP2250-4P	2	cu	khong-co-ratings	0			11			0
+HC434FS	HC434FS	2	cu	khong-co-ratings	0			12			0
+LSA442M95	LSA44.2M95	2	moi		16	50/60	0	11			1
+LSA462M5	LSA46.2M5	2	moi		16	50/60	0	11			0
+LV634G	LV634G	2	cu	khong-co-ratings	0			4			0
+MPH1004	MP-H-100-4	2	cu	khong-co-ratings	0			12			0
+MPH1504	MP-H-150-4	2	cu	khong-co-ratings	0			14			0
+MPH2004	MP-H-200-4	2	cu	khong-co-ratings	0			13			0
+MPH2504	MP-H-250-4	2	cu	khong-co-ratings	0			15			0
+MPH3004	MP-H-300-4	2	cu	khong-co-ratings	0			14			0
+MPH754	MP-H-75-4	2	cu	khong-co-ratings	0			14			0
+MX5604	MX-560-4	2	cu	khong-co-ratings	0			10			0
+TAL042C	TAL042C	2	moi		40	50/60	0	3			2
+TAL046D	TAL046D	2	moi		45	50/60	0	2			1
+TAL046F	TAL046F	2	moi		51	50/60	0	2			1
+UCI274C80KW	UCI274C-80KW	2	cu	khong-co-ratings	0			25			0
+UCI274K	UCI274K	2	cu	khong-co-ratings	0			15			0
+WTC4ES	WT-C4ES	2	cu	khong-co-ratings	0			20			0
+ECO403S4C	ECO40 3S4C	2	moi		40	50/60	0	4			4
+GP15004P	GP1500-4P	2	cu	khong-co-ratings	0			11			0
+GP30004P	GP3000-4P	2	cu	khong-co-ratings	0			10			0
+HCI444D1	HCI444D1	2	cu	khong-co-ratings	0			12			0
+HLF30	HLF30	2	cu	khong-co-ratings	0			18			0
+LSA40M5	LSA 40 M5	2	moi		40	50/60	0	8			4
+LSA423S5	LSA 42.3 S5	2	moi		40	50/60	0	7			3
+LSA532M12	LSA 53.2M12	2	moi		12	50	0	2			0
+LSA442S7	LSA44.2S7	2	moi		16	50/60	0	12			1
+LSA442VS45	LSA44.2VS45	2	moi		16	50/60	0	11			0
+LSA472L9	LSA47.2L9	2	moi		28	50/60	0	8			3
+LSA491L11	LSA49.1L11	2	cu	khong-co-ratings	0			7			0
+LSA512S55	LSA51.2S55	2	moi		12	50/60	0	9			0
+LSA542M102736KW	LSA54.2M10 2736KW	2	cu	khong-co-ratings	0			7			0
+MP1204	MP-120-4	2	cu	khong-co-ratings	0			9			0
+MPH404	MP-H-40-4	2	cu	khong-co-ratings	0			10			0
+P126TIII	P126TI-II	2	cu	khong-co-ratings	0			12			0
+P158LE	P158LE	2	cu	khong-co-ratings	0			8			0
+S1L2Y	S1L2-Y	2	moi		38	50/60	0	4			3
+TAL040D	TAL040D	2	moi		40	50/60	0	3			2
+TAL042H	TAL042H	2	moi		40	50/60	0	3			2
+TAL044B	TAL044B	2	moi		40	50/60	0	3			2
+TAL044D	TAL044D	2	moi		40	50/60	0	3			2
+TAL046H	TAL046H	2	moi		49	50/60	0	2			1
+TAL049D	TAL049D	2	moi		36	50/60	0	2			1
+TAL049E	TAL049E	2	moi		38	50/60	0	2			1
+UC224C	UC224C	2	cu	khong-co-ratings	0			14			0
+WT184F	WT-184F	2	cu	khong-co-ratings	0			19			0
+WT184G	WT-184G	2	cu	khong-co-ratings	0			16			0
+WT224D	WT-224D	2	moi		32	50/60	0	19			3
+WT224E	WT-224E	2	moi		32	50/60	0	16			2
+WTC4D	WT-C4D	2	cu	khong-co-ratings	0			15			0
+734F	734F	2	cu	khong-co-ratings	0			4			0
+ECO402L4C	ECO40 2L4C	2	moi		40	50/60	0	4			0
+ECO402S4C	ECO40 2S4C	2	moi		40	50/60	0	4			4
+ECO462L	ECO46-2L	2	cu	khong-co-ratings	0			5			0
+FGL70030	FGL70030	2	cu	khong-co-ratings	0			15			0
+GP16884P	GP1688-4P	2	cu	khong-co-ratings	0			10			0
+GP18754P	GP1875-4P	2	cu	khong-co-ratings	0			10			0
+GP25004P	GP2500-4P	2	cu	khong-co-ratings	0			10			0
+GP27504P	GP2750-4P	2	cu	khong-co-ratings	0			10			0
+GP31254P	GP3125-4P	2	cu	khong-co-ratings	0			10			0
+GP32504P	GP3250-4P	2	cu	khong-co-ratings	0			10			0
+HLF400	HLF-400	2	cu	khong-co-ratings	0			22			0
+HLF200	HLF200	2	cu	khong-co-ratings	0			21			0
+LSA40S3	LSA 40 S3	2	moi		40	50/60	0	8			4
+LSA40VS2	LSA 40 VS2	2	moi		40	50/60	0	8			3
+LSA463L10	LSA 46.3 L10	2	moi		40	50/60	0	18			3
+LSA542L14	LSA 54.2L14	2	cu	khong-co-ratings	0			2			0
+LSA432S1	LSA43.2S1	2	moi		40	50/60	0	7			3
+LSA443S4	LSA44.3 S4	2	moi		40	50/60	0	11			2
+LSA493M6	LSA49.3 M6	2	moi		32	50/60	0	12			3
+LSA502S4	LSA50.2S4	2	cu	khong-co-ratings	0			12			0
+LV634E	LV634E	2	cu	khong-co-ratings	0			4			0
+LV634F	LV634F	2	cu	khong-co-ratings	0			4			0
+MP1044	MP-104-4	2	cu	khong-co-ratings	0			9			0
+MP1804A	MP-180-4A	2	cu	khong-co-ratings	0			9			0
+MP2004A	MP-200-4A	2	cu	khong-co-ratings	0			9			0
+MP2804A	MP-280-4A	2	cu	khong-co-ratings	0			9			0
+MP3004A	MP-300-4A	2	cu	khong-co-ratings	0			9			0
+MP504	MP-50-4	2	cu	khong-co-ratings	0			9			0
+MX12404	MX-1240-4	2	cu	khong-co-ratings	0			18			0
+MX16004	MX-1600-4	2	cu	khong-co-ratings	0			14			0
+MX7504	MX-750-4	2	cu	khong-co-ratings	0			9			0
+MXH4004	MX-H-400-4	2	cu	khong-co-ratings	0			6			0
+MXH5004	MX-H-500-4	2	cu	khong-co-ratings	0			6			0
+PI734ES1	PI 734ES1	2	cu	khong-co-ratings	0			8			0
+PI734E1	PI734E1	2	cu	khong-co-ratings	0			14			0
+S4L1SF4	S4L1S-F4	2	moi		32	50/60	0	17			5
+S7L1DE4	S7L1D-E4	2	moi		32	50/60	0	9			5
+S7L1DK41	S7L1D-K41	2	cu	khong-co-ratings	0			18			0
+TAL040F	TAL040F	2	moi		40	50/60	0	2			1
+TAL042F	TAL042F	2	moi		40	50/60	0	2			1
+TAL044A	TAL044A	2	moi		40	50/60	0	2			1
+TAL044J	TAL044J	2	moi		40	50/60	0	2			1
+TAL046G	TAL046G	2	moi		52	50/60	0	1			1
+WT274FS	WT-274FS	2	cu	khong-co-ratings	0			13			0
+274FS	274FS	2	cu	khong-co-ratings	0			4			0
+444F	444F	2	cu	khong-co-ratings	0			4			0
+544D	544D	2	cu	khong-co-ratings	0			14			0
+544F	544F	2	cu	khong-co-ratings	0			4			0
+634G	634G	2	cu	khong-co-ratings	0			4			0
+734C	734C	2	cu	khong-co-ratings	0			4			0
+ECP341L4C	ECP34 1L4C	2	moi		40	50/60	0	13			5
+FG26A250	FG26A250	2	cu	khong-co-ratings	0			5			0
+HCI444ES1	HCI444ES1	2	cu	khong-co-ratings	0			18			0
+HCI4E	HCI4E	2	cu	khong-co-ratings	0			17			0
+HCI5C	HCI5C	2	cu	khong-co-ratings	0			15			0
+HLF1000	HLF1000	2	cu	khong-co-ratings	0			13			0
+HLF300	HLF300	2	cu	khong-co-ratings	0			17			0
+HLF50	HLF50	2	cu	khong-co-ratings	0			16			0
+LL7224J	LL7224J	2	cu	khong-co-ratings	0			5			0
+LL7224L	LL7224L	2	cu	khong-co-ratings	0			5			0
+LSA443L12	LSA 44.3 L12	2	moi		40	50/60	0	18			5
+LSA422L9	LSA42.2L9	2	cu	khong-co-ratings	0			8			0
+LSA432L65	LSA43.2L65	2	moi		40	50/60	0	8			4
+LSA432S25	LSA43.2S25	2	moi		40	50/60	0	8			3
+LSA512VL90	LSA51.2VL90	2	moi		12	50/60	0	8			1
+LSA542UL143456KW	LSA54.2UL14 3456KW	2	cu	khong-co-ratings	0			7			0
+LVSI804R	LVSI804R	2	cu	khong-co-ratings	0			13			0
+LVSI804T	LVSI804T	2	cu	khong-co-ratings	0			13			0
+MP1404A	MP-140-4A	2	cu	khong-co-ratings	0			9			0
+MPH3504	MP-H-350-4	2	cu	khong-co-ratings	0			6			0
+MX6404	MX-640-4	2	cu	khong-co-ratings	0			9			0
+MXH6304	MX-H-630-4	2	cu	khong-co-ratings	0			6			0
+PI734B1	PI734B1	2	cu	khong-co-ratings	0			11			0
+S0L2N1	S0L2-N1	2	cu	khong-co-ratings	0			11			0
+S4L1DG	S4L1D-G	2	moi		40	50/60	0	5			0
+S4L1SD	S4L1S.D	2	moi		60	50/60	0	15			2
+STC10	STC-10	2	cu	khong-co-ratings	0			6			0
+STC15	STC-15	2	cu	khong-co-ratings	0			6			0
+STC5	STC-5	2	cu	khong-co-ratings	0			6			0
+STC8	STC-8	2	cu	khong-co-ratings	0			6			0
+TALA46B	TAL-A46-B	2	cu	khong-co-ratings	0			12			0
+TALA47C	TAL-A47-C	2	cu	khong-co-ratings	0			5			0
+TAL044H	TAL044H	2	moi		40	50/60	0	2			1
+TAL044L	TAL044L	2	moi		40	50/60	0	2			1
+TFW22004	TFW2-200-4	2	cu	khong-co-ratings	0			13			0
+TFW22504	TFW2-250-4	2	cu	khong-co-ratings	0			13			0
+TFW23004	TFW2-300-4	2	cu	khong-co-ratings	0			13			0
+UCI224C1	UCI 224C1	2	cu	khong-co-ratings	0			8			0
+UCI224C	UCI22 4C	2	moi		60	50/60	0	17			8
+UCI274C14	UCI274C14	2	cu	khong-co-ratings	0			17			0
+UCI274F14	UCI274F14	2	cu	khong-co-ratings	0			16			0
+WT224G	WT-224G	2	cu	khong-co-ratings	0			11			0
+WT274E	WT-274E	2	moi		28	50/60	0	8			4
+CSAC222100,AS1359	CSAC22.2-100, AS1359	1	cu	khong-co-ratings	0			5			0
+ASG274C	ASG274C	1	cu	khong-co-ratings	0			71			0
+EL224E	EL 224E	1	cu	khong-co-ratings	0			5			0
+ASG314F	ASG314F	1	cu	khong-co-ratings	0			78			0
+EL184G	EL 184G	1	cu	khong-co-ratings	0			5			0
+EL274C	EL 274C	1	cu	khong-co-ratings	0			5			0
+EL274K	EL 274K	1	cu	khong-co-ratings	0			5			0
+ASG224E	ASG224E	1	cu	khong-co-ratings	0			39			0
+EL274F	EL 274F	1	cu	khong-co-ratings	0			5			0
+ASG184F	ASG184F	1	cu	khong-co-ratings	0			55			0
+ASG184G	ASG184G	1	cu	khong-co-ratings	0			49			0
+EL224G	EL 224G	1	cu	khong-co-ratings	0			5			0
+ASG224G	ASG224G	1	cu	khong-co-ratings	0			51			0
+EL224F	EL 224F	1	cu	khong-co-ratings	0			5			0
+EL314E	EL 314E	1	cu	khong-co-ratings	0			5			0
+ASG224D	ASG224D	1	cu	khong-co-ratings	0			44			0
+ASG224F	ASG224F	1	cu	khong-co-ratings	0			39			0
+ASG274G	ASG274G	1	cu	khong-co-ratings	0			58			0
+ASG274K	ASG274K	1	cu	khong-co-ratings	0			52			0
+EL274J	EL 274J	1	cu	khong-co-ratings	0			5			0
+EL354C	EL 354C	1	cu	khong-co-ratings	0			5			0
+EL314D	EL 314D	1	cu	khong-co-ratings	0			5			0
+ASG274F	ASG274F	1	cu	khong-co-ratings	0			51			0
+EL274H	EL 274H	1	cu	khong-co-ratings	0			5			0
+EL354D	EL 354D	1	cu	khong-co-ratings	0			5			0
+UC224E	UC224E	1	cu	khong-co-ratings	0			11			0
+UC274C	UC274C	1	cu	khong-co-ratings	0			5			0
+ASG274D	ASG274D	1	cu	khong-co-ratings	0			59			0
+ASG274E	ASG274E	1	cu	khong-co-ratings	0			58			0
+BC184G	BC184G	1	cu	khong-co-ratings	0			5			0
+EL184E	EL 184E	1	cu	khong-co-ratings	0			5			0
+EL184F	EL 184F	1	cu	khong-co-ratings	0			5			0
+EL184H	EL 184H	1	cu	khong-co-ratings	0			5			0
+EL224D	EL 224D	1	cu	khong-co-ratings	0			5			0
+EL274E	EL 274E	1	cu	khong-co-ratings	0			5			0
+EL314G	EL 314G	1	cu	khong-co-ratings	0			5			0
+EL224C	EL 224C	1	cu	khong-co-ratings	0			5			0
+EL274D	EL 274D	1	cu	khong-co-ratings	0			5			0
+EL274G	EL 274G	1	cu	khong-co-ratings	0			5			0
+EL314F	EL 314F	1	cu	khong-co-ratings	0			5			0
+EL314FS	EL 314FS	1	cu	khong-co-ratings	0			5			0
+EL404C	EL 404C	1	cu	khong-co-ratings	0			5			0
+EL404D	EL 404D	1	cu	khong-co-ratings	0			5			0
+ASG224C	ASG224C	1	cu	khong-co-ratings	0			39			0
+LTP274S200	LTP274S-200	1	cu	khong-co-ratings	0			4			0
+ASG274J	ASG274J	1	cu	khong-co-ratings	0			44			0
+EL354FS	EL 354FS	1	cu	khong-co-ratings	0			5			0
+SYA224D	SY-A 224D	1	cu	khong-co-ratings	0			4			0
+184J	184J	1	cu	khong-co-ratings	0			18			0
+ASG184H	ASG184H	1	cu	khong-co-ratings	0			33			0
+SYA184G	SY-A 184G	1	cu	khong-co-ratings	0			3			0
+ASG164D	ASG164D	1	cu	khong-co-ratings	0			54			0
+ASG314D	ASG314D	1	cu	khong-co-ratings	0			48			0
+BC184H	BC184H	1	cu	khong-co-ratings	0			5			0
+LTP184S32	LTP184S-32	1	cu	khong-co-ratings	0			4			0
+UC224D	UC224D	1	cu	khong-co-ratings	0			8			0
+BC184ES	BC184ES	1	cu	khong-co-ratings	0			4			0
+LTP274S80	LTP274S-80	1	cu	khong-co-ratings	0			4			0
+ASG354C	ASG354C	1	cu	khong-co-ratings	0			41			0
+EL184J	EL 184J	1	cu	khong-co-ratings	0			5			0
+EL354E	EL 354E	1	cu	khong-co-ratings	0			5			0
+EL354H	EL 354H	1	cu	khong-co-ratings	0			5			0
+LTP184S25	LTP184S-25	1	cu	khong-co-ratings	0			4			0
+SYA184E	SY-A 184E	1	cu	khong-co-ratings	0			4			0
+BC184E	BC184E	1	cu	khong-co-ratings	0			4			0
+LTP184S30	LTP184S-30	1	cu	khong-co-ratings	0			4			0
+LTP314S300	LTP314S-300	1	cu	khong-co-ratings	0			4			0
+ASG274H	ASG274H	1	cu	khong-co-ratings	0			29			0
+ASG544E	ASG544E	1	cu	khong-co-ratings	0			32			0
+EL164D	EL 164D	1	cu	khong-co-ratings	0			5			0
+EL404E	EL 404E	1	cu	khong-co-ratings	0			5			0
+EL404G	EL 404G	1	cu	khong-co-ratings	0			5			0
+LTP274S100	LTP274S-100	1	cu	khong-co-ratings	0			4			0
+LTP274S160	LTP274S-160	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF354H	NIANFENG NF354H	1	cu	khong-co-ratings	0			17			0
+SYA274C	SY-A 274C	1	cu	khong-co-ratings	0			3			0
+BW314F	BW-314F	1	cu	khong-co-ratings	0			18			0
+LTP184S20	LTP184S-20	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF274H	NIANFENG NF274H	1	cu	khong-co-ratings	0			17			0
+SYA274G	SY-A 274G	1	cu	khong-co-ratings	0			4			0
+ASG314E	ASG314E	1	cu	khong-co-ratings	0			30			0
+ASG444D	ASG444D	1	cu	khong-co-ratings	0			15			0
+ASG634G	ASG634G	1	cu	khong-co-ratings	0			38			0
+EL164C	El 164C	1	cu	khong-co-ratings	0			5			0
+EL354ES	EL 354ES	1	cu	khong-co-ratings	0			5			0
+EL354F	EL 354F	1	cu	khong-co-ratings	0			5			0
+EL404F	EL 404F	1	cu	khong-co-ratings	0			5			0
+ELS224E	ELS 224E	1	cu	khong-co-ratings	0			5			0
+JET224E	JET224E	1	cu	khong-co-ratings	0			6			0
+JET224G	JET224G	1	cu	khong-co-ratings	0			6			0
+JET274C	JET274C	1	cu	khong-co-ratings	0			5			0
+LTP184S22	LTP184S-22	1	cu	khong-co-ratings	0			4			0
+LTP314S320	LTP314S-320	1	cu	khong-co-ratings	0			4			0
+LTP354S400	LTP354S-400	1	cu	khong-co-ratings	0			4			0
+SYA184H	SY-A 184H	1	cu	khong-co-ratings	0			4			0
+SYA224E	SY-A 224E	1	cu	khong-co-ratings	0			3			0
+SYA274F	SY-A 274F	1	cu	khong-co-ratings	0			4			0
+UC274F	UC274F	1	cu	khong-co-ratings	0			5			0
+ASG544C	ASG544C	1	cu	khong-co-ratings	0			33			0
+BW274C	BW-274C	1	cu	khong-co-ratings	0			16			0
+JET274F	JET274F	1	cu	khong-co-ratings	0			6			0
+JET274J	JET274J	1	cu	khong-co-ratings	0			6			0
+JET444E	JET444E	1	cu	khong-co-ratings	0			6			0
+JET444FS	JET444FS	1	cu	khong-co-ratings	0			6			0
+JET634D	JET634D	1	cu	khong-co-ratings	0			6			0
+LTP274S180	LTP274S-180	1	cu	khong-co-ratings	0			4			0
+LTP314S250	LTP314S-250	1	cu	khong-co-ratings	0			4			0
+LTP314S280	LTP314S-280	1	cu	khong-co-ratings	0			4			0
+LTP404S800	LTP404S-800	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF454E	NIANFENG NF454E	1	cu	khong-co-ratings	0			22			0
+SYA184ES	SY-A 184ES	1	cu	khong-co-ratings	0			4			0
+SYA224G	SY-A 224G	1	cu	khong-co-ratings	0			4			0
+UC274D	UC274D	1	cu	khong-co-ratings	0			5			0
+4ES	4ES	1	cu	khong-co-ratings	0			22			0
+ASG164B	ASG164B	1	cu	khong-co-ratings	0			30			0
+ASG164C	ASG164C	1	cu	khong-co-ratings	0			27			0
+ASG184E	ASG184E	1	cu	khong-co-ratings	0			32			0
+ASG314C	ASG314C	1	cu	khong-co-ratings	0			26			0
+ASG634B	ASG634B	1	cu	khong-co-ratings	0			32			0
+BW274D	BW-274D	1	cu	khong-co-ratings	0			12			0
+BW274E	BW-274E	1	cu	khong-co-ratings	0			14			0
+BW354C	BW-354C	1	cu	khong-co-ratings	0			15			0
+EL354G	EL 354G	1	cu	khong-co-ratings	0			5			0
+ELS184G	ELS 184G	1	cu	khong-co-ratings	0			5			0
+ELS314G	ELS 314G	1	cu	khong-co-ratings	0			5			0
+JET274G	JET274G	1	cu	khong-co-ratings	0			5			0
+JET274K	JET274K	1	cu	khong-co-ratings	0			6			0
+JET544D	JET544D	1	cu	khong-co-ratings	0			7			0
+JET634E	JET634E	1	cu	khong-co-ratings	0			6			0
+LK274D	LK274D	1	cu	khong-co-ratings	0			41			0
+LTP184S16	LTP184S-16	1	cu	khong-co-ratings	0			4			0
+LTP224S50	LTP224S-50	1	cu	khong-co-ratings	0			4			0
+LTP274S120	LTP274S-120	1	cu	khong-co-ratings	0			4			0
+SYA224C	SY-A 224C	1	cu	khong-co-ratings	0			4			0
+SYA274H	SY-A 274H	1	cu	khong-co-ratings	0			4			0
+SYA314E	SY-A 314E	1	cu	khong-co-ratings	0			4			0
+SYA354F	SY-A 354F	1	cu	khong-co-ratings	0			4			0
+UC274J	UC274J	1	cu	khong-co-ratings	0			5			0
+WR274H	WR274H	1	cu	khong-co-ratings	0			4			0
+274ES	274ES	1	cu	khong-co-ratings	0			19			0
+BC164D	BC164D	1	cu	khong-co-ratings	0			10			0
+BW224E	BW-224E	1	cu	khong-co-ratings	0			17			0
+JET184D	JET184D	1	cu	khong-co-ratings	0			12			0
+JET184G	JET184G	1	cu	khong-co-ratings	0			6			0
+JET224D	JET224D	1	cu	khong-co-ratings	0			6			0
+LK444E	LK444E	1	cu	khong-co-ratings	0			30			0
+LTP184S18	LTP184S-18	1	cu	khong-co-ratings	0			4			0
+LTP184S24	LTP184S-24	1	cu	khong-co-ratings	0			4			0
+LTP224S40	LTP224S-40	1	cu	khong-co-ratings	0			4			0
+LTP224S60	LTP224S-60	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF224G	NIANFENG NF224G	1	cu	khong-co-ratings	0			18			0
+NIANFENGNF274C	NIANFENG NF274C	1	cu	khong-co-ratings	0			20			0
+NIANFENGNF274E	NIANFENG NF274E	1	cu	khong-co-ratings	0			25			0
+NIANFENGNF354D	NIANFENG NF354D	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF404G	NIANFENG NF404G	1	cu	khong-co-ratings	0			16			0
+SG274C	SG274C	1	cu	khong-co-ratings	0			6			0
+SG274K	SG274K	1	cu	khong-co-ratings	0			7			0
+SG314FS	SG314FS	1	cu	khong-co-ratings	0			6			0
+SYA224F	SY-A 224F	1	cu	khong-co-ratings	0			4			0
+SYA274D	SY-A 274D	1	cu	khong-co-ratings	0			4			0
+SYA274J	SY-A 274J	1	cu	khong-co-ratings	0			4			0
+SYA314F	SY-A 314F	1	cu	khong-co-ratings	0			4			0
+SYA354C	SY-A 354C	1	cu	khong-co-ratings	0			4			0
+SYA354D	SY-A 354D	1	cu	khong-co-ratings	0			2			0
+UC224G	UC224G	1	cu	khong-co-ratings	0			10			0
+WR544C	WR544C	1	cu	khong-co-ratings	0			4			0
+ASG544D	ASG544D	1	cu	khong-co-ratings	0			18			0
+ASG544FS	ASG544FS	1	cu	khong-co-ratings	0			20			0
+ASG634C	ASG634C	1	cu	khong-co-ratings	0			29			0
+ASG634E	ASG634E	1	cu	khong-co-ratings	0			28			0
+ASG734A	ASG734A	1	cu	khong-co-ratings	0			21			0
+BC164C	BC164C	1	cu	khong-co-ratings	0			4			0
+DPC314F	DPC314F	1	cu	khong-co-ratings	0			29			0
+ECP28M4C	ECP28 M4C	1	moi		40	50/60	0	41			2
+EL314C	EL 314C	1	cu	khong-co-ratings	0			5			0
+EL404I	EL 404I	1	cu	khong-co-ratings	0			5			0
+ELS224F	ELS 224F	1	cu	khong-co-ratings	0			5			0
+ELS274C	ELS 274C	1	cu	khong-co-ratings	0			5			0
+ELS274D	ELS 274D	1	cu	khong-co-ratings	0			5			0
+ELS274E	ELS 274E	1	cu	khong-co-ratings	0			5			0
+ELS274F	ELS 274F	1	cu	khong-co-ratings	0			5			0
+ELS314D	ELS 314D	1	cu	khong-co-ratings	0			5			0
+JET184H	JET184H	1	cu	khong-co-ratings	0			10			0
+JET274D	JET274D	1	cu	khong-co-ratings	0			6			0
+JET444F	JET444F	1	cu	khong-co-ratings	0			5			0
+JET544C	JET544C	1	cu	khong-co-ratings	0			6			0
+JET634B	JET634B	1	cu	khong-co-ratings	0			6			0
+JET634C	JET634C	1	cu	khong-co-ratings	0			6			0
+LK274K	LK274K	1	cu	khong-co-ratings	0			33			0
+LK544C	LK544C	1	cu	khong-co-ratings	0			31			0
+LK544E	LK544E	1	cu	khong-co-ratings	0			27			0
+LTP224S48	LTP224S-48	1	cu	khong-co-ratings	0			4			0
+LTP404S720	LTP404S-720	1	cu	khong-co-ratings	0			4			0
+MA1114C2	MA1114C2	1	cu	khong-co-ratings	0			2			0
+NIANFENGNF224F	NIANFENG NF224F	1	cu	khong-co-ratings	0			16			0
+NIANFENGNF314E	NIANFENG NF314E	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF314G	NIANFENG NF314G	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF354F	NIANFENG NF354F	1	cu	khong-co-ratings	0			13			0
+NIANFENGNFS5D	NIANFENG NFS5-D	1	cu	khong-co-ratings	0			4			0
+SG314CL	SG314CL	1	cu	khong-co-ratings	0			5			0
+SG314DL	SG314DL	1	cu	khong-co-ratings	0			6			0
+SG354C	SG354C	1	cu	khong-co-ratings	0			6			0
+SYA184F	SY-A 184F	1	cu	khong-co-ratings	0			4			0
+SYA274E	SY-A 274E	1	cu	khong-co-ratings	0			4			0
+SYA274K	SY-A 274K	1	cu	khong-co-ratings	0			4			0
+SYA314D	SY-A 314D	1	cu	khong-co-ratings	0			4			0
+SYA354E	SY-A 354E	1	cu	khong-co-ratings	0			4			0
+SYA404G	SY-A 404G	1	cu	khong-co-ratings	0			4			0
+UC274E	UC274E	1	cu	khong-co-ratings	0			5			0
+WR544F	WR544F	1	cu	khong-co-ratings	0			4			0
+BC164E	BC164E	1	cu	khong-co-ratings	0			4			0
+BC184F	BC184F	1	cu	khong-co-ratings	0			4			0
+BW184G	BW-184G	1	cu	khong-co-ratings	0			15			0
+BW274G	BW-274G	1	cu	khong-co-ratings	0			17			0
+BW274K	BW-274K	1	cu	khong-co-ratings	0			11			0
+HC434DS	HC434DS	1	cu	khong-co-ratings	0			5			0
+HC434ES	HC434ES	1	cu	khong-co-ratings	0			5			0
+JET164D	JET164D	1	cu	khong-co-ratings	0			9			0
+JET184E	JET184E	1	cu	khong-co-ratings	0			5			0
+JET184F	JET184F	1	cu	khong-co-ratings	0			10			0
+JET224F	JET224F	1	cu	khong-co-ratings	0			5			0
+JET274H	JET274H	1	cu	khong-co-ratings	0			6			0
+JET544FS	JET544FS	1	cu	khong-co-ratings	0			6			0
+JET734E	JET734E	1	cu	khong-co-ratings	0			5			0
+LK274G	LK274G	1	cu	khong-co-ratings	0			29			0
+LK444F	LK444F	1	cu	khong-co-ratings	0			35			0
+LK544B	LK544B	1	cu	khong-co-ratings	0			30			0
+LK544F	LK544F	1	cu	khong-co-ratings	0			27			0
+LTP314S350	LTP314S-350	1	cu	khong-co-ratings	0			4			0
+LTP354S450	LTP354S-450	1	cu	khong-co-ratings	0			4			0
+LTP354S500	LTP354S-500	1	cu	khong-co-ratings	0			4			0
+LTP354S600	LTP354S-600	1	cu	khong-co-ratings	0			4			0
+LTP404S1000	LTP404S-1000	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF274FS	NIANFENG NF274FS	1	cu	khong-co-ratings	0			15			0
+NIANFENGNF274K	NIANFENG NF274K	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF314H	NIANFENG NF314H	1	cu	khong-co-ratings	0			12			0
+NIANFENGNF314J	NIANFENG NF314J	1	cu	khong-co-ratings	0			12			0
+NIANFENGNF404E	NIANFENG NF404E	1	cu	khong-co-ratings	0			16			0
+NIANFENGNFS224H	NIANFENG NFS224-H	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS4G	NIANFENG NFS4-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS5F	NIANFENG NFS5-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS5G	NIANFENG NFS5-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS6G	NIANFENG NFS6-G	1	cu	khong-co-ratings	0			4			0
+SG224E	SG224E	1	cu	khong-co-ratings	0			6			0
+SG314FL	SG314FL	1	cu	khong-co-ratings	0			7			0
+SYA404C	SY-A 404C	1	cu	khong-co-ratings	0			2			0
+SYA404E	SY-A 404E	1	cu	khong-co-ratings	0			2			0
+WR224E	WR224E	1	cu	khong-co-ratings	0			4			0
+WR274C	WR274C	1	cu	khong-co-ratings	0			4			0
+WR544FL	WR544FL	1	cu	khong-co-ratings	0			4			0
+WR734E	WR734E	1	cu	khong-co-ratings	0			4			0
+5FS	5FS	1	cu	khong-co-ratings	0			12			0
+ASG164A	ASG164A	1	cu	khong-co-ratings	0			28			0
+ASG184ES	ASG184ES	1	cu	khong-co-ratings	0			19			0
+ASG634D	ASG634D	1	cu	khong-co-ratings	0			21			0
+BS164B	BS164B	1	cu	khong-co-ratings	0			7			0
+BS184E	BS184E	1	cu	khong-co-ratings	0			8			0
+BS184H	BS184H	1	cu	khong-co-ratings	0			9			0
+BW274J	BW-274J	1	cu	khong-co-ratings	0			14			0
+BW314D	BW-314D	1	cu	khong-co-ratings	0			11			0
+BW404E	BW-404E	1	cu	khong-co-ratings	0			12			0
+ECO275C	ECO275C	1	cu	khong-co-ratings	0			4			0
+ECP321S4C	ECP32 -1S4C	1	moi		40	50/60	0	34			4
+EL164B	EL 164B	1	cu	khong-co-ratings	0			5			0
+EL404H	EL 404H	1	cu	khong-co-ratings	0			5			0
+EL504F	EL 504F	1	cu	khong-co-ratings	0			5			0
+ELS184E	ELS 184E	1	cu	khong-co-ratings	0			5			0
+ELS184F	ELS 184F	1	cu	khong-co-ratings	0			5			0
+ELS184H	ELS 184H	1	cu	khong-co-ratings	0			5			0
+ELS184J	ELS 184J	1	cu	khong-co-ratings	0			5			0
+ELS224D	ELS 224D	1	cu	khong-co-ratings	0			5			0
+ELS224G	ELS 224G	1	cu	khong-co-ratings	0			5			0
+ELS354C	ELS 354C	1	cu	khong-co-ratings	0			5			0
+GPH22504P	GPH-2250-4P	1	cu	khong-co-ratings	0			9			0
+HC434CS	HC434CS	1	cu	khong-co-ratings	0			5			0
+JET224C	JET224C	1	cu	khong-co-ratings	0			5			0
+JET274D1	JET274D1	1	cu	khong-co-ratings	0			5			0
+JET444D	JET444D	1	cu	khong-co-ratings	0			5			0
+JET544F	JET544F	1	cu	khong-co-ratings	0			4			0
+JET634G	JET634G	1	cu	khong-co-ratings	0			6			0
+LK224F	LK224F	1	cu	khong-co-ratings	0			32			0
+LK274C	LK274C	1	cu	khong-co-ratings	0			32			0
+LK274H	LK274H	1	cu	khong-co-ratings	0			23			0
+LK634B	LK634B	1	cu	khong-co-ratings	0			21			0
+LK734B	LK734B	1	cu	khong-co-ratings	0			22			0
+LTG180	LTG-180	1	cu	khong-co-ratings	0			21			0
+LTG300	LTG-300	1	cu	khong-co-ratings	0			20			0
+LTG400	LTG-400	1	cu	khong-co-ratings	0			18			0
+LTP224S64	LTP224S-64	1	cu	khong-co-ratings	0			4			0
+LTP274S90	LTP274S-90	1	cu	khong-co-ratings	0			4			0
+LTP314S220	LTP314S-220	1	cu	khong-co-ratings	0			4			0
+LTP314S360	LTP314S-360	1	cu	khong-co-ratings	0			4			0
+LTP354S360	LTP354S -360	1	cu	khong-co-ratings	0			4			0
+LTP404S900	LTP404S-900	1	cu	khong-co-ratings	0			4			0
+MA1114B	MA1114B	1	cu	khong-co-ratings	0			2			0
+MPH504	MP-H-50-4	1	cu	khong-co-ratings	0			18			0
+MPH644	MP-H-64-4	1	cu	khong-co-ratings	0			17			0
+NIANFENGNF404C	NIANFENG NF404C	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF404F	NIANFENG NF404F	1	cu	khong-co-ratings	0			17			0
+NIANFENGNF454C	NIANFENG NF454C	1	cu	khong-co-ratings	0			17			0
+NIANFENGNF454F	NIANFENG NF454F	1	cu	khong-co-ratings	0			17			0
+NIANFENGNFL6G	NIANFENG NFL6-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS4J	NIANFENG NFS4-J	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS5H	NIANFENG NFS5-H	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS6E	NIANFENG NFS6-E	1	cu	khong-co-ratings	0			4			0
+SG274D	SG274D	1	cu	khong-co-ratings	0			6			0
+SG274J	SG274J	1	cu	khong-co-ratings	0			6			0
+SG314E	SG314E	1	cu	khong-co-ratings	0			6			0
+SG354D	SG354D	1	cu	khong-co-ratings	0			6			0
+SYA164D	SY-A 164D	1	cu	khong-co-ratings	0			3			0
+SYA354FS	SY-A 354FS	1	cu	khong-co-ratings	0			4			0
+SYA404D	SY-A 404D	1	cu	khong-co-ratings	0			2			0
+SYA404F	SY-A 404F	1	cu	khong-co-ratings	0			2			0
+TCU318E	TCU318E	1	cu	khong-co-ratings	0			6			0
+TCU428C	TCU428C	1	cu	khong-co-ratings	0			11			0
+WR274K	WR274K	1	cu	khong-co-ratings	0			4			0
+WR444ES	WR444ES	1	cu	khong-co-ratings	0			4			0
+WR444FL	WR444FL	1	cu	khong-co-ratings	0			4			0
+WR444FS	WR444FS	1	cu	khong-co-ratings	0			4			0
+WR634D	WR634D	1	cu	khong-co-ratings	0			4			0
+WR634E	WR634E	1	cu	khong-co-ratings	0			4			0
+WTC4FS	WT-C4FS	1	cu	khong-co-ratings	0			27			0
+WT184G18	WT184G18	1	cu	khong-co-ratings	0			4			0
+WT184G22	WT184G22	1	cu	khong-co-ratings	0			4			0
+184FS	184FS	1	cu	khong-co-ratings	0			11			0
+315C	315C	1	cu	khong-co-ratings	0			4			0
+BC184J	BC184J	1	cu	khong-co-ratings	0			4			0
+BS164D	BS164D	1	cu	khong-co-ratings	0			9			0
+BW184H	BW-184H	1	cu	khong-co-ratings	0			10			0
+BW314DS	BW-314DS	1	cu	khong-co-ratings	0			11			0
+BW354F	BW-354F	1	cu	khong-co-ratings	0			10			0
+DPC184H	DPC184H	1	cu	khong-co-ratings	0			24			0
+DPC274D	DPC274D	1	cu	khong-co-ratings	0			25			0
+DPC274E	DPC274E	1	cu	khong-co-ratings	0			22			0
+DPC274J	DPC274J	1	cu	khong-co-ratings	0			24			0
+ECO350C	ECO350C	1	cu	khong-co-ratings	0			4			0
+ECO401S4C	ECO40 1S4C	1	moi		40	50/60	0	4			2
+ECO40VL	ECO40-VL	1	cu	khong-co-ratings	0			1			0
+ECO750C	ECO750C	1	cu	khong-co-ratings	0			4			0
+ECP322S4C	ECP32 2S4 C	1	moi		40	50/60	0	27			3
+ELECMAMA164B	Elecmama-164B	1	cu	khong-co-ratings	0			9			0
+ELECMAMA184G	Elecmama-184G	1	cu	khong-co-ratings	0			11			0
+ELECMAMA184H	Elecmama-184H	1	cu	khong-co-ratings	0			13			0
+JET164B	JET164B	1	cu	khong-co-ratings	0			9			0
+JET164C	JET164C	1	cu	khong-co-ratings	0			9			0
+JET184H/30KW	JET184H/30KW	1	cu	khong-co-ratings	0			14			0
+JET184J	JET184J	1	cu	khong-co-ratings	0			9			0
+JET544E	JET544E	1	cu	khong-co-ratings	0			4			0
+JET544ES	JET544ES	1	cu	khong-co-ratings	0			5			0
+JET634F	JET634F	1	cu	khong-co-ratings	0			6			0
+JET734B	JET734B	1	cu	khong-co-ratings	0			5			0
+JET734C	JET734C	1	cu	khong-co-ratings	0			5			0
+LK224G	LK224G	1	cu	khong-co-ratings	0			28			0
+LK274F/S	LK274F/S	1	cu	khong-co-ratings	0			21			0
+LK274J	LK274J	1	cu	khong-co-ratings	0			27			0
+LK444ES	LK444ES	1	cu	khong-co-ratings	0			25			0
+LTG250	LTG-250	1	cu	khong-co-ratings	0			10			0
+LTG800	LTG-800	1	cu	khong-co-ratings	0			19			0
+LTP164S12	LTP164S-12	1	cu	khong-co-ratings	0			4			0
+LTP184S35	LTP184S-35	1	cu	khong-co-ratings	0			4			0
+LTP224S34	LTP224S-34	1	cu	khong-co-ratings	0			4			0
+LTP224S45	LTP224S-45	1	cu	khong-co-ratings	0			4			0
+LTP224S55	LTP224S-55	1	cu	khong-co-ratings	0			4			0
+LTP274S128	LTP274S-128	1	cu	khong-co-ratings	0			4			0
+LTP274S150	LTP274S-150	1	cu	khong-co-ratings	0			4			0
+LTP314S260	LTP314S-260	1	cu	khong-co-ratings	0			4			0
+MA2114C	MA2114C	1	cu	khong-co-ratings	0			2			0
+MA2114D	MA2114D	1	cu	khong-co-ratings	0			2			0
+MA7014D	MA7014D	1	cu	khong-co-ratings	0			2			0
+NIANFENGNF184G	NIANFENG NF184G	1	cu	khong-co-ratings	0			16			0
+NIANFENGNF184H	NIANFENG NF184H	1	cu	khong-co-ratings	0			14			0
+NIANFENGNF224D	NIANFENG NF224D	1	cu	khong-co-ratings	0			12			0
+NIANFENGNF354E	NIANFENG NF354E	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF404D	NIANFENG NF404D	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF404H	NIANFENG NF404H	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF454H	NIANFENG NF454H	1	cu	khong-co-ratings	0			16			0
+NIANFENGNFS4ES	NIANFENG NFS4-ES	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS4H	NIANFENG NFS4-H	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS5E	NIANFENG NFS5-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS6C	NIANFENG NFS6-C	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS6D	NIANFENG NFS6-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS6F	NIANFENG NFS6-F	1	cu	khong-co-ratings	0			4			0
+SG274E	SG274E	1	cu	khong-co-ratings	0			6			0
+SG274G	SG274G	1	cu	khong-co-ratings	0			6			0
+SG354GS	SG354GS	1	cu	khong-co-ratings	0			5			0
+SG404D	SG404D	1	cu	khong-co-ratings	0			4			0
+SYA164B	SY-A 164B	1	cu	khong-co-ratings	0			4			0
+TAL0473A	TAL0473A	1	moi		32	50/60	0	1			1
+WR184ES	WR184ES	1	cu	khong-co-ratings	0			3			0
+WR184G	WR184G	1	cu	khong-co-ratings	0			4			0
+WR274DL	WR274DL	1	cu	khong-co-ratings	0			4			0
+WR444E	WR444E	1	cu	khong-co-ratings	0			4			0
+WR634F	WR634F	1	cu	khong-co-ratings	0			4			0
+WR634G	WR634G	1	cu	khong-co-ratings	0			4			0
+WR734C	WR734C	1	cu	khong-co-ratings	0			4			0
+WTC5C	WT-C5C	1	cu	khong-co-ratings	0			18			0
+1FC22834	1FC2 283-4	1	cu	khong-co-ratings	0			12			0
+ASG354F	ASG354F	1	cu	khong-co-ratings	0			18			0
+ASG444E	ASG444E	1	cu	khong-co-ratings	0			10			0
+ASG444F	ASG444F	1	cu	khong-co-ratings	0			11			0
+ASG444FS	ASG444FS	1	cu	khong-co-ratings	0			10			0
+ASG634BS	ASG634BS	1	cu	khong-co-ratings	0			15			0
+BC184FS	BC184FS	1	cu	khong-co-ratings	0			5			0
+BS184F	BS184F	1	cu	khong-co-ratings	0			8			0
+BS184G	BS184G	1	cu	khong-co-ratings	0			8			0
+BS224E	BS224E	1	cu	khong-co-ratings	0			8			0
+BW184F	BW-184F	1	cu	khong-co-ratings	0			10			0
+BW224D	BW-224D	1	cu	khong-co-ratings	0			10			0
+BW224F	BW-224F	1	cu	khong-co-ratings	0			12			0
+BW224G	BW-224G	1	cu	khong-co-ratings	0			13			0
+BW274H	BW-274H	1	cu	khong-co-ratings	0			16			0
+BW354D	BW-354D	1	cu	khong-co-ratings	0			12			0
+BW404C	BW-404C	1	cu	khong-co-ratings	0			10			0
+BW404D	BW-404D	1	cu	khong-co-ratings	0			7			0
+C274G120	C274G120	1	cu	khong-co-ratings	0			1			0
+DPC224G	DPC224G	1	cu	khong-co-ratings	0			23			0
+DPC224G/UCI224G/TALA44C	DPC224G/UCI224G/ TAL-A44-C	1	cu	khong-co-ratings	0			22			0
+DPC314D	DPC314D	1	cu	khong-co-ratings	0			24			0
+ECO28VL/4C	ECO28 VL/4C	1	cu	khong-co-ratings	0			15			0
+ECO500C	ECO500C	1	cu	khong-co-ratings	0			4			0
+ECO550C	ECO550C	1	cu	khong-co-ratings	0			4			0
+EL504D	EL 504D	1	cu	khong-co-ratings	0			5			0
+EL504E	EL 504E	1	cu	khong-co-ratings	0			5			0
+EL504G	EL 504G	1	cu	khong-co-ratings	0			5			0
+ELECMAMA164C	Elecmama-164C	1	cu	khong-co-ratings	0			12			0
+ELECMAMA184F	Elecmama-184F	1	cu	khong-co-ratings	0			10			0
+ELS164C	ELS 164C	1	cu	khong-co-ratings	0			4			0
+ELS224C	ELS 224C	1	cu	khong-co-ratings	0			4			0
+ELS274G	ELS 274G	1	cu	khong-co-ratings	0			5			0
+ELS274H	ELS 274H	1	cu	khong-co-ratings	0			5			0
+ELS274J	ELS 274J	1	cu	khong-co-ratings	0			5			0
+ELS274K	ELS 274K	1	cu	khong-co-ratings	0			5			0
+ELS314E	ELS 314E	1	cu	khong-co-ratings	0			5			0
+ELS314F	ELS 314F	1	cu	khong-co-ratings	0			5			0
+ELS314FS	ELS 314FS	1	cu	khong-co-ratings	0			5			0
+ELS354D	ELS 354D	1	cu	khong-co-ratings	0			5			0
+ELS354FS	ELS 354FS	1	cu	khong-co-ratings	0			5			0
+ELS404C	ELS 404C	1	cu	khong-co-ratings	0			5			0
+ELS404D	ELS 404D	1	cu	khong-co-ratings	0			5			0
+ELS404F	ELS 404F	1	cu	khong-co-ratings	0			5			0
+ELS404G	ELS 404G	1	cu	khong-co-ratings	0			5			0
+FGL30120	FGL30120	1	cu	khong-co-ratings	0			9			0
+GPH32504P	GPH-3250-4P	1	cu	khong-co-ratings	0			8			0
+HC434D	HC434D	1	cu	khong-co-ratings	0			5			0
+HC434E	HC434E	1	cu	khong-co-ratings	0			5			0
+HC534E	HC534E	1	cu	khong-co-ratings	0			4			0
+HC534ES	HC534ES	1	cu	khong-co-ratings	0			5			0
+HC634C	HC634C	1	cu	khong-co-ratings	0			5			0
+nenjo-generator|HJI1120	HJI-1120	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI18	HJI-18	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI34	HJI-34	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI360	HJI-360	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI65	HJI-6.5	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI600	HJI-600	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI80	HJI-80	1	cu	khong-co-ratings	0			2			0
+JET164A	JET164A	1	cu	khong-co-ratings	0			10			0
+JET184FS	JET184FS	1	cu	khong-co-ratings	0			5			0
+JET184G/25KW	JET184G/25KW	1	cu	khong-co-ratings	0			10			0
+JET274DM	JET274DM	1	cu	khong-co-ratings	0			5			0
+JET274E	JET274E	1	cu	khong-co-ratings	0			4			0
+JET544FM	JET544FM	1	cu	khong-co-ratings	0			5			0
+JET734F	JET734F	1	cu	khong-co-ratings	0			5			0
+JET734G	JET734G	1	cu	khong-co-ratings	0			5			0
+K224E	K224E	1	cu	khong-co-ratings	0			4			0
+KH44014	KH440-1-4	1	cu	khong-co-ratings	0			2			0
+KH9014	KH90-1-4	1	cu	khong-co-ratings	0			2			0
+LK184E	LK184E	1	cu	khong-co-ratings	0			19			0
+LK224E	LK224E	1	cu	khong-co-ratings	0			22			0
+LK544D	LK544D	1	cu	khong-co-ratings	0			22			0
+LK544FS	LK544FS	1	cu	khong-co-ratings	0			26			0
+LK634C	LK634C	1	cu	khong-co-ratings	0			20			0
+LK634D	LK634D	1	cu	khong-co-ratings	0			23			0
+LK634E	LK634E	1	cu	khong-co-ratings	0			19			0
+LK634F	LK634F	1	cu	khong-co-ratings	0			17			0
+LK634G	LK634G	1	cu	khong-co-ratings	0			19			0
+LTG320	LTG-320	1	cu	khong-co-ratings	0			15			0
+LTG360	LTG-360	1	cu	khong-co-ratings	0			18			0
+LTG550	LTG-550	1	cu	khong-co-ratings	0			13			0
+LTG600	LTG-600	1	cu	khong-co-ratings	0			18			0
+LTP164S10	LTP164S-10	1	cu	khong-co-ratings	0			4			0
+LTP164S11	LTP164S-11	1	cu	khong-co-ratings	0			4			0
+LTP164S128	LTP164S-12.8	1	cu	khong-co-ratings	0			4			0
+LTP164S13	LTP164S-13	1	cu	khong-co-ratings	0			4			0
+LTP164S9	LTP164S-9	1	cu	khong-co-ratings	0			4			0
+LTP184S15	LTP184S-15	1	cu	khong-co-ratings	0			4			0
+LTP184S28	LTP184S-28	1	cu	khong-co-ratings	0			4			0
+LTP224S52	LTP224S -52	1	cu	khong-co-ratings	0			4			0
+LTP224S38	LTP224S-38	1	cu	khong-co-ratings	0			4			0
+LTP224S68	LTP224S-68	1	cu	khong-co-ratings	0			4			0
+LTP274S110	LTP274S-110	1	cu	khong-co-ratings	0			4			0
+LTP274S144	LTP274S-144	1	cu	khong-co-ratings	0			4			0
+LTP274S145	LTP274S-145	1	cu	khong-co-ratings	0			4			0
+LTP314S240	LTP314S-240	1	cu	khong-co-ratings	0			4			0
+LTP404S600	LTP404S -600	1	cu	khong-co-ratings	0			4			0
+LTP404S640	LTP404S -640	1	cu	khong-co-ratings	0			4			0
+LTP404S1100	LTP404S-1100	1	cu	khong-co-ratings	0			4			0
+LTP454S1500	LTP454S-1500	1	cu	khong-co-ratings	0			4			0
+MA1114G	MA1114G	1	cu	khong-co-ratings	0			2			0
+MA2114A	MA2114A	1	cu	khong-co-ratings	0			2			0
+MA2114F	MA2114F	1	cu	khong-co-ratings	0			2			0
+MA3114B	MA3114B	1	cu	khong-co-ratings	0			2			0
+MA4114FS4L1DE	MA4114F S4L1D-E	1	cu	khong-co-ratings	0			2			0
+MA7014A	MA7014A	1	cu	khong-co-ratings	0			2			0
+MPH1204	MP-H-120-4	1	cu	khong-co-ratings	0			12			0
+N250G4	N250G4	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF184D	NIANFENG NF184D	1	cu	khong-co-ratings	0			12			0
+NIANFENGNF314F	NIANFENG NF314F	1	cu	khong-co-ratings	0			13			0
+NIANFENGNFL224E	NIANFENG NFL224-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL274C	NIANFENG NFL274-C	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL274D	NIANFENG NFL274-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL274F	NIANFENG NFL274-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL274G	NIANFENG NFL274-G	1	cu	khong-co-ratings	0			3			0
+NIANFENGNFL274J	NIANFENG NFL274-J	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL6D	NIANFENG NFL6-D	1	cu	khong-co-ratings	0			2			0
+NIANFENGNFL6F	NIANFENG NFL6-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL7C	NIANFENG NFL7-C	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274FS	NIANFENG NFS274-FS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274G	NIANFENG NFS274-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274K	NIANFENG NFS274-K	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS4DS	NIANFENG NFS4-DS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS6H	NIANFENG NFS6-H	1	cu	khong-co-ratings	0			4			0
+S4L1DG4(360KW)	S4L1D-G4(360KW)	1	cu	khong-co-ratings	0			12			0
+S4L1SF4(320KW)	S4L1S-F4(320KW)	1	cu	khong-co-ratings	0			15			0
+SG184FS	SG184FS	1	cu	khong-co-ratings	0			4			0
+SG274DS	SG274DS	1	cu	khong-co-ratings	0			6			0
+SG274H	SG274H	1	cu	khong-co-ratings	0			5			0
+SG314F	SG314F	1	cu	khong-co-ratings	0			5			0
+SG354EL	SG354EL	1	cu	khong-co-ratings	0			5			0
+SYA164C	SY-A 164C	1	cu	khong-co-ratings	0			4			0
+TAL0473F	TAL0473F	1	moi		32	50/60	0	1			1
+TCU318B	TCU318B	1	cu	khong-co-ratings	0			6			0
+TCU368D	TCU368D	1	cu	khong-co-ratings	0			6			0
+TCU368G	TCU368G	1	cu	khong-co-ratings	0			6			0
+TCU428E	TCU428E	1	cu	khong-co-ratings	0			11			0
+TCU468B	TCU468B	1	cu	khong-co-ratings	0			9			0
+UC274DS	UC274DS	1	cu	khong-co-ratings	0			4			0
+UCDI274K(200KW)	UCDI274K(200KW)	1	cu	khong-co-ratings	0			13			0
+WR184FS	WR184FS	1	cu	khong-co-ratings	0			4			0
+WR184H	WR184H	1	cu	khong-co-ratings	0			4			0
+WR274EL	WR274EL	1	cu	khong-co-ratings	0			4			0
+WR274J	WR274J	1	cu	khong-co-ratings	0			4			0
+WR544FS	WR544FS	1	cu	khong-co-ratings	0			4			0
+WR634C	WR634C	1	cu	khong-co-ratings	0			4			0
+WTC5D	WT-C5D	1	cu	khong-co-ratings	0			10			0
+WT164G88	WT164G8.8	1	cu	khong-co-ratings	0			0			0
+224C	224C	1	cu	khong-co-ratings	0			7			0
+5ES	5ES	1	cu	khong-co-ratings	0			12			0
+BS164C	BS164C	1	cu	khong-co-ratings	0			7			0
+BS274C	BS274C	1	cu	khong-co-ratings	0			7			0
+BS274D	BS274D	1	cu	khong-co-ratings	0			7			0
+BS274F	BS274F	1	cu	khong-co-ratings	0			7			0
+BW184ES	BW-184ES	1	cu	khong-co-ratings	0			9			0
+BW354FS	BW-354FS	1	cu	khong-co-ratings	0			9			0
+BW404B	BW-404B	1	cu	khong-co-ratings	0			10			0
+BW404G	BW-404G	1	cu	khong-co-ratings	0			7			0
+BW404H	BW-404H	1	cu	khong-co-ratings	0			7			0
+C314G320	C314G320	1	cu	khong-co-ratings	0			1			0
+DPC184F	DPC184F	1	cu	khong-co-ratings	0			19			0
+DPC224D	DPC224D	1	cu	khong-co-ratings	0			23			0
+DPC224E	DPC224E	1	cu	khong-co-ratings	0			19			0
+DPC224F	DPC224F	1	cu	khong-co-ratings	0			22			0
+DPC224F/UCI224F/TALA44C	DPC224F/UCI224F/ TAL-A44-C	1	cu	khong-co-ratings	0			18			0
+DPC274C	DPC274C	1	cu	khong-co-ratings	0			22			0
+DPC274F	DPC274F	1	cu	khong-co-ratings	0			21			0
+DPC274G	DPC274G	1	cu	khong-co-ratings	0			21			0
+DPC274K	DPC274K	1	cu	khong-co-ratings	0			17			0
+DPC354C	DPC354C	1	cu	khong-co-ratings	0			17			0
+ECO28L4C	ECO 28 L4C	1	cu	khong-co-ratings	0			14			0
+ECO1000C	ECO1000C	1	cu	khong-co-ratings	0			4			0
+ECO1250C	ECO1250C	1	cu	khong-co-ratings	0			4			0
+ECO1375C	ECO1375C	1	cu	khong-co-ratings	0			4			0
+ECO313C	ECO313C	1	cu	khong-co-ratings	0			4			0
+ECO382L4C	ECO38 2L4C	1	moi		40	50/60	0	4			2
+ECO381LC	ECO38-1LC	1	cu	khong-co-ratings	0			1			0
+ECO382LC	ECO38-2LC	1	cu	khong-co-ratings	0			1			0
+ECO403L4C	ECO40 3L4C	1	moi		40	50/60	0	4			1
+ECO401S	ECO40-1S	1	cu	khong-co-ratings	0			1			0
+ECO55P	ECO55P	1	cu	khong-co-ratings	0			4			0
+ECO625C	ECO625C	1	cu	khong-co-ratings	0			4			0
+ECP28VL4C	ECP28.VL4C	1	moi		35	50/60	0	10			2
+ELECMAMA164D	Elecmama-164D	1	cu	khong-co-ratings	0			9			0
+ELECMAMA184E	Elecmama-184E	1	cu	khong-co-ratings	0			9			0
+ELECMAMA224D	Elecmama-224D	1	cu	khong-co-ratings	0			10			0
+GP12504P	GP1250-4P	1	cu	khong-co-ratings	0			7			0
+GP13754P	GP1375-4P	1	cu	khong-co-ratings	0			7			0
+GPH12504P	GPH-1250-4P	1	cu	khong-co-ratings	0			7			0
+GPH13754P	GPH-1375-4P	1	cu	khong-co-ratings	0			7			0
+GPH15004P	GPH-1500-4P	1	cu	khong-co-ratings	0			7			0
+GPH25004P	GPH-2500-4P	1	cu	khong-co-ratings	0			6			0
+GPH30004P	GPH-3000-4P	1	cu	khong-co-ratings	0			7			0
+HC534G	HC534G	1	cu	khong-co-ratings	0			4			0
+HCI444C1	HCI444C1	1	cu	khong-co-ratings	0			15			0
+nenjo-generator|HJI108	HJI-10.8	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI1000	HJI-1000	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI112	HJI-112	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI1240	HJI-1240	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI1320	HJI-1320	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI144	HJI-144	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI160	HJI-160	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI1664	HJI-1664	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI1760	HJI-1760	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI180	HJI-180	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI2000	HJI-2000	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI22	HJI-22	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI240	HJI-240	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI25	HJI-25	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI260	HJI-260	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI280	HJI-280	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI30	HJI-30	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI300	HJI-300	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI320	HJI-320	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI40	HJI-40	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI400	HJI-400	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI450	HJI-450	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI48	HJI-48	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI500	HJI-500	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI550	HJI-550	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI58	HJI-58	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI640	HJI-640	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI68	HJI-68	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI728	HJI-728	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI88	HJI-8.8	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI800	HJI-800	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI904	HJI-904	1	cu	khong-co-ratings	0			2			0
+nenjo-generator|HJI96	HJI-96	1	cu	khong-co-ratings	0			2			0
+JET164B/88KW	JET164B/8.8KW	1	cu	khong-co-ratings	0			12			0
+JET184E/18KW	JET184E/18KW	1	cu	khong-co-ratings	0			14			0
+JET184F/22KW	JET184F/22KW	1	cu	khong-co-ratings	0			12			0
+JET224D/40KW	JET224D/40KW	1	cu	khong-co-ratings	0			12			0
+JET734D	JET734D	1	cu	khong-co-ratings	0			5			0
+JET734H	JET734H	1	cu	khong-co-ratings	0			4			0
+K184C	K184C	1	cu	khong-co-ratings	0			4			0
+K184H	K184H	1	cu	khong-co-ratings	0			4			0
+K274C	K274C	1	cu	khong-co-ratings	0			4			0
+K274G	K274G	1	cu	khong-co-ratings	0			4			0
+K274H	K274H	1	cu	khong-co-ratings	0			4			0
+K314G	K314G	1	cu	khong-co-ratings	0			4			0
+KH11014	KH110-1-4	1	cu	khong-co-ratings	0			2			0
+KH22014	KH220-1-4	1	cu	khong-co-ratings	0			2			0
+KH3014	KH30-1-4	1	cu	khong-co-ratings	0			2			0
+KH33014	KH330-1-4	1	cu	khong-co-ratings	0			2			0
+KH35014	KH350-1-4	1	cu	khong-co-ratings	0			2			0
+KH66014	KH660-1-4	1	cu	khong-co-ratings	0			2			0
+KH90014	KH900-1-4	1	cu	khong-co-ratings	0			2			0
+KT224F	KT224F	1	cu	khong-co-ratings	0			4			0
+KT274G	KT274G	1	cu	khong-co-ratings	0			4			0
+KT544C	KT544C	1	cu	khong-co-ratings	0			4			0
+LK184F	LK184F	1	cu	khong-co-ratings	0			18			0
+LK184J	LK184J	1	cu	khong-co-ratings	0			18			0
+LK274E	LK274E	1	cu	khong-co-ratings	0			19			0
+LK444DS	LK444DS	1	cu	khong-co-ratings	0			20			0
+LK734C	LK734C	1	cu	khong-co-ratings	0			14			0
+LK734D	LK734D	1	cu	khong-co-ratings	0			15			0
+LK734E	LK734E	1	cu	khong-co-ratings	0			13			0
+LK734HG	LK734HG	1	cu	khong-co-ratings	0			16			0
+LSA472VS1	LSA47.2VS1	1	cu	khong-co-ratings	0			4			0
+LSA473S5	LSA47.3 S5	1	moi		32	50/60	0	10			3
+LSA491L10	LSA49.1L10	1	cu	khong-co-ratings	0			2			0
+LSA491M65	LSA49.1M65	1	cu	khong-co-ratings	0			4			0
+LSA491S4A	LSA49.1S4A	1	cu	khong-co-ratings	0			4			0
+LSA531UL70/1600KW	LSA53.1UL70/1600KW	1	cu	khong-co-ratings	0			0			0
+LSA531UL70/1680KW	LSA53.1UL70/1680KW	1	cu	khong-co-ratings	0			0			0
+LSA54XL75/2440KW	LSA54XL75/2440KW	1	cu	khong-co-ratings	0			0			0
+LTG100	LTG-100	1	cu	khong-co-ratings	0			10			0
+LTG1000	LTG-1000	1	cu	khong-co-ratings	0			16			0
+LTG120	LTG-120	1	cu	khong-co-ratings	0			11			0
+LTG150	LTG-150	1	cu	khong-co-ratings	0			11			0
+LTG200	LTG-200	1	cu	khong-co-ratings	0			11			0
+LTG240	LTG-240	1	cu	khong-co-ratings	0			10			0
+LTG280	LTG-280	1	cu	khong-co-ratings	0			14			0
+LTG450	LTG-450	1	cu	khong-co-ratings	0			9			0
+LTG50	LTG-50	1	cu	khong-co-ratings	0			11			0
+LTG500	LTG-500	1	cu	khong-co-ratings	0			12			0
+LTG728	LTG-728	1	cu	khong-co-ratings	0			13			0
+LTP164S7	LTP164S-7	1	cu	khong-co-ratings	0			4			0
+LTP184S26	LTP184S-26	1	cu	khong-co-ratings	0			4			0
+LTP184S36	LTP184S-36	1	cu	khong-co-ratings	0			4			0
+LTP224S36	LTP224S-36	1	cu	khong-co-ratings	0			4			0
+LTP224S58	LTP224S-58	1	cu	khong-co-ratings	0			4			0
+LTP224S65	LTP224S-65	1	cu	khong-co-ratings	0			4			0
+LTP274S105	LTP274S-105	1	cu	khong-co-ratings	0			4			0
+LTP274S125	LTP274S-125	1	cu	khong-co-ratings	0			4			0
+LTP274S75	LTP274S-75	1	cu	khong-co-ratings	0			4			0
+LTP274S85	LTP274S-85	1	cu	khong-co-ratings	0			4			0
+LTP274S8200	LTP274S8-200	1	cu	khong-co-ratings	0			4			0
+LTP314S256	LTP314S -256	1	cu	khong-co-ratings	0			4			0
+LTP314S270	LTP314S-270	1	cu	khong-co-ratings	0			4			0
+LTP314S275	LTP314S-275	1	cu	khong-co-ratings	0			4			0
+LTP354S480	LTP354S -480	1	cu	khong-co-ratings	0			4			0
+LTP354S520	LTP354S -520	1	cu	khong-co-ratings	0			4			0
+LTP354S550	LTP354S-550	1	cu	khong-co-ratings	0			4			0
+LTP354S560	LTP354S-560	1	cu	khong-co-ratings	0			4			0
+LTP404S1200	LTP404S -1200	1	cu	khong-co-ratings	0			4			0
+LTP454S1600	LTP454S-1600	1	cu	khong-co-ratings	0			4			0
+MA1114E	MA1114E	1	cu	khong-co-ratings	0			2			0
+MA1114F	MA1114F	1	cu	khong-co-ratings	0			2			0
+MA2114E	MA2114E	1	cu	khong-co-ratings	0			2			0
+MA4114B	MA4114B	1	cu	khong-co-ratings	0			2			0
+MA4114D	MA4114D	1	cu	khong-co-ratings	0			2			0
+MA4114ES4L1DD	MA4114E S4L1D-D	1	cu	khong-co-ratings	0			2			0
+MA5114AS4L1DF	MA5114A S4L1D-F	1	cu	khong-co-ratings	0			2			0
+MA5114G	MA5114G	1	cu	khong-co-ratings	0			2			0
+MA6014A	MA6014A	1	cu	khong-co-ratings	0			2			0
+MA6014D	MA6014D	1	cu	khong-co-ratings	0			2			0
+MA7014B	MA7014B	1	cu	khong-co-ratings	0			2			0
+MA7014C	MA7014C	1	cu	khong-co-ratings	0			2			0
+MA7014E	MA7014E	1	cu	khong-co-ratings	0			2			0
+MBC200	MB-C200	1	cu	khong-co-ratings	0			16			0
+MP2504A	MP-250-4A	1	cu	khong-co-ratings	0			5			0
+MPH304	MP-H-30-4	1	cu	khong-co-ratings	0			11			0
+MPH904	MP-H-90-4	1	cu	khong-co-ratings	0			11			0
+N300G4	N300G4	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF274J	NIANFENG NF274J	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184GS	NIANFENG NFS184-GS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184H	NIANFENG NFS184-H	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS224E	NIANFENG NFS224-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274D	NIANFENG NFS274-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274DS	NIANFENG NFS274-DS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274H	NIANFENG NFS274-H	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS4F	NIANFENG NFS4-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS7C	NIANFENG NFS7-C	1	cu	khong-co-ratings	0			4			0
+PI734D1	PI734D1	1	cu	khong-co-ratings	0			5			0
+S0L2J1(24KW)	S0L2-J1(24KW)	1	cu	khong-co-ratings	0			9			0
+S164G108	S164G10.8	1	cu	khong-co-ratings	0			10			0
+S4L1SE4(280KW)	S4L1S-E4(280KW)	1	cu	khong-co-ratings	0			11			0
+S5L1DE	S5L1D-E	1	moi		45	50/60	0	6			2
+S5L1DH4(600KW)	S5L1D-H4(600KW)	1	cu	khong-co-ratings	0			8			0
+S5L1SC4(400KW)	S5L1S-C4(400KW)	1	cu	khong-co-ratings	0			12			0
+SG184E	SG184E	1	cu	khong-co-ratings	0			4			0
+SG184G	SG184G	1	cu	khong-co-ratings	0			4			0
+SG224DL	SG224DL	1	cu	khong-co-ratings	0			4			0
+SG224G	SG224G	1	cu	khong-co-ratings	0			6			0
+SG224GS	SG224GS	1	cu	khong-co-ratings	0			4			0
+SG274EL	SG274EL	1	cu	khong-co-ratings	0			5			0
+SG274GS	SG274GS	1	cu	khong-co-ratings	0			7			0
+SG274HS	SG274HS	1	cu	khong-co-ratings	0			4			0
+SG354FS	SG354FS	1	cu	khong-co-ratings	0			5			0
+SG354G	SG354G	1	cu	khong-co-ratings	0			5			0
+SG404C	SG404C	1	cu	khong-co-ratings	0			4			0
+SG404E	SG404E	1	cu	khong-co-ratings	0			4			0
+SYA224CS	SY-A 224CS	1	cu	khong-co-ratings	0			2			0
+SYA314C	SY-A 314C	1	cu	khong-co-ratings	0			4			0
+SYA314FS	SY-A 314FS	1	cu	khong-co-ratings	0			2			0
+SYA404H	SY-A 404H	1	cu	khong-co-ratings	0			2			0
+TAL042A	TAL042A	1	moi		40	50/60	0	2			2
+TAL0473B	TAL0473B	1	moi		32	50/60	0	1			1
+TAL0473C	TAL0473C	1	moi		32	50/60	0	1			1
+TAL0473E	TAL0473E	1	moi		32	50/60	0	1			1
+TAL047A	TAL047A	1	moi		32	50/60	0	1			0
+TCU318D	TCU318D	1	cu	khong-co-ratings	0			6			0
+TGI184S16	TGI184S-16	1	cu	khong-co-ratings	0			8			0
+WR164D	WR164D	1	cu	khong-co-ratings	0			4			0
+WR224D	WR224D	1	cu	khong-co-ratings	0			4			0
+WR224G	WR224G	1	cu	khong-co-ratings	0			4			0
+WR274D	WR274D	1	cu	khong-co-ratings	0			4			0
+WR274E	WR274E	1	cu	khong-co-ratings	0			4			0
+WR444F	WR444F	1	cu	khong-co-ratings	0			4			0
+WR544DL	WR544DL	1	cu	khong-co-ratings	0			4			0
+WR734B	WR734B	1	cu	khong-co-ratings	0			4			0
+WR734F	WR734F	1	cu	khong-co-ratings	0			4			0
+WT224C	WT-224C	1	cu	khong-co-ratings	0			15			0
+WTC4E	WT-C4E	1	cu	khong-co-ratings	0			8			0
+WT184G25	WT184G25	1	cu	khong-co-ratings	0			4			0
+WT184G30	WT184G30	1	cu	khong-co-ratings	0			4			0
+WT224G58	WT224G58	1	cu	khong-co-ratings	0			4			0
+162G	162G	1	cu	khong-co-ratings	0			10			0
+184EF	184EF	1	cu	khong-co-ratings	0			6			0
+184F	184F	1	cu	khong-co-ratings	0			9			0
+1FC22814	1FC2 281-4	1	cu	khong-co-ratings	0			9			0
+1FC22824	1FC2 282-4	1	cu	khong-co-ratings	0			8			0
+1FC23514	1FC2 351-4	1	cu	khong-co-ratings	0			8			0
+1FC23554	1FC2 355-4	1	cu	khong-co-ratings	0			12			0
+1FC24514	1FC2 451-4	1	cu	khong-co-ratings	0			11			0
+274DD	274DD	1	cu	khong-co-ratings	0			6			0
+544C	544C	1	cu	khong-co-ratings	0			4			0
+634E	634E	1	cu	khong-co-ratings	0			4			0
+634F	634F	1	cu	khong-co-ratings	0			4			0
+734G	734G	1	cu	khong-co-ratings	0			4			0
+APS164D	APS164D	1	cu	khong-co-ratings	0			4			0
+APS184E	APS184E	1	cu	khong-co-ratings	0			4			0
+APS184F	APS184F	1	cu	khong-co-ratings	0			4			0
+APS184J	APS184J	1	cu	khong-co-ratings	0			4			0
+APS224E	APS224E	1	cu	khong-co-ratings	0			4			0
+ASG184J	ASG184J	1	cu	khong-co-ratings	0			11			0
+ASG354D	ASG354D	1	cu	khong-co-ratings	0			11			0
+ASG354E	ASG354E	1	cu	khong-co-ratings	0			13			0
+ASG544F	ASG544F	1	cu	khong-co-ratings	0			13			0
+ASG634F	ASG634F	1	cu	khong-co-ratings	0			10			0
+ASG634H	ASG634H	1	cu	khong-co-ratings	0			11			0
+ASG734C	ASG734C	1	cu	khong-co-ratings	0			13			0
+ASG734E	ASG734E	1	cu	khong-co-ratings	0			13			0
+ASG734F	ASG734F	1	cu	khong-co-ratings	0			13			0
+ASG734G	ASG734G	1	cu	khong-co-ratings	0			9			0
+BC164B	BC164B	1	cu	khong-co-ratings	0			4			0
+BS184J	BS184J	1	cu	khong-co-ratings	0			6			0
+BS224C	BS224C	1	cu	khong-co-ratings	0			6			0
+BS224D	BS224D	1	cu	khong-co-ratings	0			6			0
+BS224F	BS224F	1	cu	khong-co-ratings	0			6			0
+BS274G	BS274G	1	cu	khong-co-ratings	0			6			0
+BS274H	BS274H	1	cu	khong-co-ratings	0			4			0
+BS274K	BS274K	1	cu	khong-co-ratings	0			4			0
+BW224C	BW-224C	1	cu	khong-co-ratings	0			9			0
+BW314E	BW-314E	1	cu	khong-co-ratings	0			4			0
+BW354DS	BW-354DS	1	cu	khong-co-ratings	0			10			0
+BW354E	BW-354E	1	cu	khong-co-ratings	0			7			0
+BW404J	BW-404J	1	cu	khong-co-ratings	0			7			0
+BW454C	BW-454C	1	cu	khong-co-ratings	0			7			0
+BW454E	BW-454E	1	cu	khong-co-ratings	0			7			0
+BW454H	BW-454H	1	cu	khong-co-ratings	0			7			0
+BWLV6G	BW-LV6G	1	cu	khong-co-ratings	0			7			0
+BWP7E	BW-P7E	1	cu	khong-co-ratings	0			7			0
+BWP7F	BW-P7F	1	cu	khong-co-ratings	0			7			0
+C184G28	C184G28	1	cu	khong-co-ratings	0			1			0
+C224G40	C224G40	1	cu	khong-co-ratings	0			1			0
+C224G50	C224G50	1	cu	khong-co-ratings	0			1			0
+C224G64	C224G64	1	cu	khong-co-ratings	0			1			0
+CLG274H	CLG-274H	1	cu	khong-co-ratings	0			16			0
+DPC560	DPC-560	1	cu	khong-co-ratings	0			15			0
+DPC164B	DPC164B	1	cu	khong-co-ratings	0			13			0
+DPC164C/PI044F/TALA40C	DPC164C/PI 044F/TAL-A40-C	1	cu	khong-co-ratings	0			14			0
+DPC184E/PI144D/TALA40F	DPC184E/PI 144D/TAL-A40-F	1	cu	khong-co-ratings	0			18			0
+DPC184G/S1L2J1/TALA42E	DPC184G/S1L2-J1/TAL-A42-E	1	cu	khong-co-ratings	0			17			0
+DPC184J	DPC184J	1	cu	khong-co-ratings	0			18			0
+DPC224D/S1L2R1/TALA42G	DPC224D/S1L2-R1/TAL-A42-G	1	cu	khong-co-ratings	0			17			0
+DPC224E/TALA42H/S1L2Y1	DPC224E/TAL-A42-H/ S1L2-Y1	1	cu	khong-co-ratings	0			17			0
+DPC274C/UCI274C/TALA44D	DPC274C/UCI274C/ TAL-A44-D	1	cu	khong-co-ratings	0			18			0
+DPC274D/TALA44E/ECP341M4C	DPC274D/TAL-A44-E/ECP34 1M4C	1	cu	khong-co-ratings	0			14			0
+DPC314E/TALA46G	DPC314E/TAL-A46-G	1	cu	khong-co-ratings	0			14			0
+DPC354C/S5L1DC4	DPC354C/ S5L1D-C4	1	cu	khong-co-ratings	0			14			0
+DPC354D	DPC354D	1	cu	khong-co-ratings	0			17			0
+DPC354F	DPC354F	1	cu	khong-co-ratings	0			14			0
+DPC404E/TALA49D	DPC404E/TAL-A49-D	1	cu	khong-co-ratings	0			13			0
+ECO1100C	ECO1100C	1	cu	khong-co-ratings	0			4			0
+ECO1382SL	ECO1382SL	1	cu	khong-co-ratings	0			4			0
+ECO1415SL	ECO1415SL	1	cu	khong-co-ratings	0			4			0
+ECO143C	ECO143C	1	cu	khong-co-ratings	0			4			0
+ECO1540SL	ECO1540SL	1	cu	khong-co-ratings	0			4			0
+ECO1650C	ECO1650C	1	cu	khong-co-ratings	0			4			0
+ECO1650SL	ECO1650SL	1	cu	khong-co-ratings	0			4			0
+ECO1815SL	ECO1815SL	1	cu	khong-co-ratings	0			4			0
+ECO1875C	ECO1875C	1	cu	khong-co-ratings	0			4			0
+ECO1925SL	ECO1925SL	1	cu	khong-co-ratings	0			4			0
+ECO2090SL	ECO2090SL	1	cu	khong-co-ratings	0			4			0
+ECO2200SL	ECO2200SL	1	cu	khong-co-ratings	0			4			0
+ECO2475SL	ECO2475SL	1	cu	khong-co-ratings	0			4			0
+ECO28C	ECO28C	1	cu	khong-co-ratings	0			4			0
+ECO381L4C	ECO38 1L4C	1	moi		40	50/60	0	4			4
+ECO382M4C	ECO38 2M4C	1	moi		40	50/60	0	4			4
+ECO382MC	ECO38-2MC	1	cu	khong-co-ratings	0			1			0
+ECO382SC	ECO38-2SC	1	cu	khong-co-ratings	0			1			0
+ECO38K	ECO38K	1	cu	khong-co-ratings	0			4			0
+ECO402L	ECO40-2L	1	cu	khong-co-ratings	0			1			0
+ECO402S	ECO40-2S	1	cu	khong-co-ratings	0			1			0
+ECO403L	ECO40-3L	1	cu	khong-co-ratings	0			1			0
+ECO403S	ECO40-3S	1	cu	khong-co-ratings	0			1			0
+ECO41P	ECO41P	1	cu	khong-co-ratings	0			4			0
+ECO42C	ECO42C	1	cu	khong-co-ratings	0			4			0
+ECO438C	ECO438C	1	cu	khong-co-ratings	0			4			0
+ECO461L	ECO46-1L	1	cu	khong-co-ratings	0			0			0
+ECO475C	ECO475C	1	cu	khong-co-ratings	0			4			0
+ECO47P	ECO47P	1	cu	khong-co-ratings	0			4			0
+ECO650C	ECO650C	1	cu	khong-co-ratings	0			4			0
+ECO688C	ECO688C	1	cu	khong-co-ratings	0			4			0
+ECO69C	ECO69C	1	cu	khong-co-ratings	0			4			0
+ECO737SL	ECO737SL	1	cu	khong-co-ratings	0			4			0
+ECO825C	ECO825C	1	cu	khong-co-ratings	0			4			0
+ECO825SL	ECO825SL	1	cu	khong-co-ratings	0			4			0
+ECO850C	ECO850C	1	cu	khong-co-ratings	0			4			0
+ECO888C	ECO888C	1	cu	khong-co-ratings	0			4			0
+ECO94C	ECO94C	1	cu	khong-co-ratings	0			4			0
+ECP322M/4C	ECP 32-2M/4C	1	cu	khong-co-ratings	0			12			0
+ECP342S/4A	ECP34-2S/4A	1	cu	khong-co-ratings	0			13			0
+EL164A	EL 164A	1	cu	khong-co-ratings	0			4			0
+EL224GS	EL 224GS	1	cu	khong-co-ratings	0			4			0
+EL314DS	EL 314DS	1	cu	khong-co-ratings	0			5			0
+EL354GS	EL 354GS	1	cu	khong-co-ratings	0			5			0
+EL404B	EL 404B	1	cu	khong-co-ratings	0			4			0
+ELECMAMA224E	Elecmama-224E	1	cu	khong-co-ratings	0			9			0
+ELECMAMA224F	Elecmama-224F	1	cu	khong-co-ratings	0			8			0
+ELECMAMA224G	Elecmama-224G	1	cu	khong-co-ratings	0			9			0
+ELECMAMA444E	Elecmama-444E	1	cu	khong-co-ratings	0			6			0
+ELECMAMA444ES	Elecmama-444ES	1	cu	khong-co-ratings	0			6			0
+ELECMAMA444FS	Elecmama-444FS	1	cu	khong-co-ratings	0			6			0
+ELS164B	ELS 164B	1	cu	khong-co-ratings	0			5			0
+ELS164D	ELS 164D	1	cu	khong-co-ratings	0			5			0
+ELS354E	ELS 354E	1	cu	khong-co-ratings	0			5			0
+ELS354ES	ELS 354ES	1	cu	khong-co-ratings	0			5			0
+ELS354G	ELS 354G	1	cu	khong-co-ratings	0			5			0
+FG33A450	FG33A450	1	cu	khong-co-ratings	0			4			0
+FGL20030	FGL20030	1	cu	khong-co-ratings	0			10			0
+FGL20060	FGL20060	1	cu	khong-co-ratings	0			10			0
+FGL20080	FGL20080	1	cu	khong-co-ratings	0			9			0
+FGL30020	FGL30020	1	cu	khong-co-ratings	0			9			0
+FGL30040	FGL30040	1	cu	khong-co-ratings	0			8			0
+FGL30080	FGL30080	1	cu	khong-co-ratings	0			8			0
+FGL30100	FGL30100	1	cu	khong-co-ratings	0			8			0
+GP35004P	GP3500-4P	1	cu	khong-co-ratings	0			6			0
+GP37504P	GP3750-4P	1	cu	khong-co-ratings	0			6			0
+GPE125EH	GPE-125EH	1	cu	khong-co-ratings	0			4			0
+GPE75EH	GPE-75EH	1	cu	khong-co-ratings	0			4			0
+GPH17504P	GPH-1750-4P	1	cu	khong-co-ratings	0			6			0
+GPH18754P	GPH-1875-4P	1	cu	khong-co-ratings	0			6			0
+GPH20004P	GPH-2000-4P	1	cu	khong-co-ratings	0			6			0
+GPH27504P	GPH-2750-4P	1	cu	khong-co-ratings	0			6			0
+GPH35004P	GPH-3500-4P	1	cu	khong-co-ratings	0			6			0
+GPH37504P	GPH-3750-4P	1	cu	khong-co-ratings	0			6			0
+GRM400728	GRM400-728	1	cu	khong-co-ratings	0			2			0
+HC534DS	HC534DS	1	cu	khong-co-ratings	0			4			0
+HC534F	HC534F	1	cu	khong-co-ratings	0			4			0
+HLF100	HLF-100	1	cu	khong-co-ratings	0			14			0
+HLF240	HLF-240	1	cu	khong-co-ratings	0			17			0
+JET164C/108KW	JET164C/10.8KW	1	cu	khong-co-ratings	0			12			0
+JET164D/128KW	JET164D/12.8KW	1	cu	khong-co-ratings	0			12			0
+JET184FS/20KW	JET184FS/20KW	1	cu	khong-co-ratings	0			4			0
+JET444C	JET444C	1	cu	khong-co-ratings	0			4			0
+K184A	K184A	1	cu	khong-co-ratings	0			4			0
+K184E	K184E	1	cu	khong-co-ratings	0			4			0
+K224J	K224J	1	cu	khong-co-ratings	0			4			0
+K274A	K274A	1	cu	khong-co-ratings	0			4			0
+K274E	K274E	1	cu	khong-co-ratings	0			4			0
+K274I	K274I	1	cu	khong-co-ratings	0			4			0
+K404F	K404F	1	cu	khong-co-ratings	0			4			0
+K454F	K454F	1	cu	khong-co-ratings	0			4			0
+KH100014	KH1000-1-4	1	cu	khong-co-ratings	0			2			0
+KH110014	KH1100-1-4	1	cu	khong-co-ratings	0			2			0
+KH120014	KH1200-1-4	1	cu	khong-co-ratings	0			2			0
+KH14014	KH140-1-4	1	cu	khong-co-ratings	0			2			0
+KH150014	KH1500-1-4	1	cu	khong-co-ratings	0			2			0
+KH16514	KH165-1-4	1	cu	khong-co-ratings	0			2			0
+KH28014	KH280-1-4	1	cu	khong-co-ratings	0			2			0
+KH4014	KH40-1-4	1	cu	khong-co-ratings	0			2			0
+KH42014	KH420-1-4	1	cu	khong-co-ratings	0			2			0
+KH5514	KH55-1-4	1	cu	khong-co-ratings	0			2			0
+KH60014	KH600-1-4	1	cu	khong-co-ratings	0			2			0
+KH80014	KH800-1-4	1	cu	khong-co-ratings	0			2			0
+KT184E	KT184E	1	cu	khong-co-ratings	0			4			0
+KT184F	KT184F	1	cu	khong-co-ratings	0			4			0
+KT184H	KT184H	1	cu	khong-co-ratings	0			4			0
+KT224C	KT224C	1	cu	khong-co-ratings	0			4			0
+KT224D	KT224D	1	cu	khong-co-ratings	0			3			0
+KT224E	KT224E	1	cu	khong-co-ratings	0			3			0
+KT224G	KT224G	1	cu	khong-co-ratings	0			4			0
+KT274C	KT274C	1	cu	khong-co-ratings	0			4			0
+KT274D	KT274D	1	cu	khong-co-ratings	0			4			0
+KT274H	KT274H	1	cu	khong-co-ratings	0			3			0
+KT274J	KT274J	1	cu	khong-co-ratings	0			4			0
+KT274K	KT274K	1	cu	khong-co-ratings	0			4			0
+KT444F	KT444F	1	cu	khong-co-ratings	0			2			0
+LC1514F	LC1514F	1	cu	khong-co-ratings	0			10			0
+LC1514L	LC1514L	1	cu	khong-co-ratings	0			11			0
+LC1514N	LC1514N	1	cu	khong-co-ratings	0			11			0
+LC1514P	LC1514P	1	cu	khong-co-ratings	0			11			0
+LC3114D	LC3114D	1	cu	khong-co-ratings	0			13			0
+LC3114F	LC3114F	1	cu	khong-co-ratings	0			12			0
+LC5014H	LC5014H	1	cu	khong-co-ratings	0			10			0
+LC5014J	LC5014J	1	cu	khong-co-ratings	0			10			0
+LC7024F	LC7024F	1	cu	khong-co-ratings	0			10			0
+LK184G	LK184G	1	cu	khong-co-ratings	0			15			0
+LK184H	LK184H	1	cu	khong-co-ratings	0			12			0
+LK224D	LK224D	1	cu	khong-co-ratings	0			12			0
+LK274F	LK274F	1	cu	khong-co-ratings	0			14			0
+LK444D	LK444D	1	cu	khong-co-ratings	0			12			0
+LK444FS	LK444FS	1	cu	khong-co-ratings	0			12			0
+LK544G	LK544G	1	cu	khong-co-ratings	0			10			0
+LK734H	LK734H	1	cu	khong-co-ratings	0			11			0
+LL8224H	LL8224H	1	cu	khong-co-ratings	0			5			0
+LL9324F	LL9324F	1	cu	khong-co-ratings	0			5			0
+LPG11000	LPG11000	1	cu	khong-co-ratings	0			9			0
+LPG2500	LPG2500	1	cu	khong-co-ratings	0			8			0
+LPG6500	LPG6500	1	cu	khong-co-ratings	0			8			0
+LSA40VS0	LSA 40 VS0	1	cu	khong-co-ratings	0			2			0
+LSA40VS1	LSA 40 VS1	1	moi		40	50/60	0	8			3
+LSA502M8	LSA 50.2 M8	1	cu	khong-co-ratings	0			5			0
+LSA432S35	LSA43.2S35	1	moi		40	50/60	0	7			2
+LSA442S75	LSA44.2S75	1	moi		16	50/60	0	9			0
+LSA442VS3	LSA44.2VS3	1	moi		16	50/60	0	7			2
+LSA443M8	LSA44.3 M8	1	moi		40	50/60	0	8			1
+LSA443VL13	LSA44.3 VL13	1	moi		40	50/60	0	8			2
+LSA462VL12/350KW	LSA46.2VL12/350KW	1	cu	khong-co-ratings	0			0			0
+LSA472M8/552KW	LSA47.2M8/552KW	1	cu	khong-co-ratings	0			0			0
+LSA491L9	LSA49.1L9	1	cu	khong-co-ratings	0			8			0
+LSA493S4A	LSA49.3 S4A	1	cu	khong-co-ratings	0			11			0
+LSA493S4/528KW	LSA49.3S4/528KW	1	cu	khong-co-ratings	0			0			0
+LTG1120	LTG-1120	1	cu	khong-co-ratings	0			12			0
+LTG128	LTG-128	1	cu	khong-co-ratings	0			9			0
+LTG144	LTG-144	1	cu	khong-co-ratings	0			10			0
+LTG480	LTG-480	1	cu	khong-co-ratings	0			12			0
+LTG60	LTG-60	1	cu	khong-co-ratings	0			10			0
+LTG640	LTG-640	1	cu	khong-co-ratings	0			12			0
+LTG660	LTG-660	1	cu	khong-co-ratings	0			6			0
+LTG75	LTG-75	1	cu	khong-co-ratings	0			6			0
+LTG904	LTG-904	1	cu	khong-co-ratings	0			11			0
+LTG96	LTG-96	1	cu	khong-co-ratings	0			9			0
+LTP164S14	LTP164S-14	1	cu	khong-co-ratings	0			4			0
+LTP164S16	LTP164S-16	1	cu	khong-co-ratings	0			4			0
+LTP18430	LTP184-30	1	cu	khong-co-ratings	0			4			0
+LTP184S23	LTP184S -23	1	cu	khong-co-ratings	0			4			0
+LTP184S17	LTP184S-17	1	cu	khong-co-ratings	0			4			0
+LTP184S38	LTP184S-38	1	cu	khong-co-ratings	0			4			0
+LTP224S42	LTP224S-42	1	cu	khong-co-ratings	0			4			0
+LTP224S54	LTP224S-54	1	cu	khong-co-ratings	0			4			0
+LTP224S70	LTP224S-70	1	cu	khong-co-ratings	0			4			0
+LTP224S72	LTP224S-72	1	cu	khong-co-ratings	0			4			0
+LTP224S350	LTP224S3-50	1	cu	khong-co-ratings	0			4			0
+LTP274100	LTP274-100	1	cu	khong-co-ratings	0			4			0
+LTP274120	LTP274-120	1	cu	khong-co-ratings	0			4			0
+LTP274136	LTP274-136	1	cu	khong-co-ratings	0			4			0
+LTP274200	LTP274-200	1	cu	khong-co-ratings	0			4			0
+LTP274S108	LTP274S -108	1	cu	khong-co-ratings	0			4			0
+LTP274S135	LTP274S -135	1	cu	khong-co-ratings	0			4			0
+LTP274S104	LTP274S-104	1	cu	khong-co-ratings	0			4			0
+LTP274S112	LTP274S-112	1	cu	khong-co-ratings	0			4			0
+LTP274S130	LTP274S-130	1	cu	khong-co-ratings	0			4			0
+LTP274S168	LTP274S-168	1	cu	khong-co-ratings	0			4			0
+LTP274S220	LTP274S-220	1	cu	khong-co-ratings	0			4			0
+LTP274S72	LTP274S-72	1	cu	khong-co-ratings	0			4			0
+LTP274S88	LTP274S-88	1	cu	khong-co-ratings	0			4			0
+LTP274S92	LTP274S-92	1	cu	khong-co-ratings	0			4			0
+LTP274S2100	LTP274S2-100	1	cu	khong-co-ratings	0			4			0
+LTP314250	LTP314-250	1	cu	khong-co-ratings	0			4			0
+LTP314300	LTP314-300	1	cu	khong-co-ratings	0			4			0
+LTP314S236	LTP314S-236	1	cu	khong-co-ratings	0			4			0
+LTP314S290	LTP314S-290	1	cu	khong-co-ratings	0			4			0
+LTP314S310	LTP314S-310	1	cu	khong-co-ratings	0			4			0
+LTP314S330	LTP314S-330	1	cu	khong-co-ratings	0			4			0
+LTP314S380	LTP314S-380	1	cu	khong-co-ratings	0			4			0
+LTP314S400	LTP314S-400	1	cu	khong-co-ratings	0			4			0
+LTP354550	LTP354-550	1	cu	khong-co-ratings	0			4			0
+LTP354S380	LTP354S-380	1	cu	khong-co-ratings	0			4			0
+LTP354S460	LTP354S-460	1	cu	khong-co-ratings	0			4			0
+LTP354S570	LTP354S-570	1	cu	khong-co-ratings	0			4			0
+LTP354S700	LTP354S-700	1	cu	khong-co-ratings	0			4			0
+LTP354S720	LTP354S-720	1	cu	khong-co-ratings	0			4			0
+LTP404720	LTP404-720	1	cu	khong-co-ratings	0			4			0
+LTP404800	LTP404-800	1	cu	khong-co-ratings	0			4			0
+LTP404S1080	LTP404S-1080	1	cu	khong-co-ratings	0			4			0
+LTP454S1800	LTP454S-1800	1	cu	khong-co-ratings	0			4			0
+LVI634B1	LVI634B1	1	cu	khong-co-ratings	0			8			0
+LVI644B	LVI644B	1	cu	khong-co-ratings	0			8			0
+MA2114B	MA2114B	1	cu	khong-co-ratings	0			2			0
+MA3114C2	MA3114C2	1	cu	khong-co-ratings	0			2			0
+MA3114D	MA3114D	1	cu	khong-co-ratings	0			2			0
+MA4114A	MA4114A	1	cu	khong-co-ratings	0			2			0
+MA4114DS4L1DC	MA4114D S4L1D-C	1	cu	khong-co-ratings	0			2			0
+MA5114BS4L1DF	MA5114B S4L1D-F	1	cu	khong-co-ratings	0			2			0
+MA5114EHCI544E	MA5114E HCI544E	1	cu	khong-co-ratings	0			2			0
+MA6014C2	MA6014C2	1	cu	khong-co-ratings	0			2			0
+MA6014E	MA6014E	1	cu	khong-co-ratings	0			2			0
+MBC150	MB-C150	1	cu	khong-co-ratings	0			17			0
+MBC160	MB-C160	1	cu	khong-co-ratings	0			16			0
+MBC20	MB-C20	1	cu	khong-co-ratings	0			13			0
+MBC250	MB-C250	1	cu	khong-co-ratings	0			17			0
+MBC30	MB-C30	1	cu	khong-co-ratings	0			13			0
+MBC360	MB-C360	1	cu	khong-co-ratings	0			13			0
+MBC50	MB-C50	1	cu	khong-co-ratings	0			16			0
+MBC75	MB-C75	1	cu	khong-co-ratings	0			11			0
+MP2204A	MP-220-4A	1	cu	khong-co-ratings	0			5			0
+MP3604	MP-360-4	1	cu	khong-co-ratings	0			6			0
+MP704	MP-70-4	1	cu	khong-co-ratings	0			6			0
+MP804	MP-80-4	1	cu	khong-co-ratings	0			5			0
+MP904	MP-90-4	1	cu	khong-co-ratings	0			5			0
+MPH1804	MP-H-180-4	1	cu	khong-co-ratings	0			6			0
+MPH204	MP-H-20-4	1	cu	khong-co-ratings	0			6			0
+MPH244	MP-H-24-4	1	cu	khong-co-ratings	0			6			0
+MPH4004	MP-H-400-4	1	cu	khong-co-ratings	0			10			0
+MXH3504	MX-H-350-4	1	cu	khong-co-ratings	0			6			0
+N200G4	N200G4	1	cu	khong-co-ratings	0			5			0
+NIANFENGNF184F	NIANFENG NF184F	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF274DS	NIANFENG NF274DS	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF4541	NIANFENG NF4541	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF454D	NIANFENG NF454D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF564D	NIANFENG NF564D	1	cu	khong-co-ratings	0			13			0
+NIANFENGNF564E	NIANFENG NF564E	1	cu	khong-co-ratings	0			13			0
+NIANFENGNFL184D	NIANFENG NFL184-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL184H	NIANFENG NFL184-H	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL224C	NIANFENG NFL224-C	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL224F	NIANFENG NFL224-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL224G	NIANFENG NFL224-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL274DS	NIANFENG NFL274-DS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL4E	NIANFENG NFL4-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL4F	NIANFENG NFL4-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL5C	NIANFENG NFL5-C	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL5D	NIANFENG NFL5-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL5E	NIANFENG NFL5-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL5F	NIANFENG NFL5-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL5G	NIANFENG NFL5-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL6C	NIANFENG NFL6-C	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL6E	NIANFENG NFL6-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL7D	NIANFENG NFL7-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL7E	NIANFENG NFL7-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL7F	NIANFENG NFL7-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFL7G	NIANFENG NFL7-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184D	NIANFENG NFS184-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184FS	NIANFENG NFS184-FS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184G	NIANFENG NFS184-G	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS224D	NIANFENG NFS224-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS224F	NIANFENG NFS224-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS7E	NIANFENG NFS7-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS7ES	NIANFENG NFS7-ES	1	cu	khong-co-ratings	0			4			0
+P126TI/241KW	P126TI/241KW	1	cu	khong-co-ratings	0			9			0
+P80LVSI804T	P80 LVSI804T	1	cu	khong-co-ratings	0			4			0
+PI734D/1650KVA	PI734D/1650KVA	1	cu	khong-co-ratings	0			17			0
+PI734F1	PI734F1	1	cu	khong-co-ratings	0			8			0
+PI734H/LVSI804R	PI734H/L- VSI804R	1	cu	khong-co-ratings	0			8			0
+PT044E	PT044E	1	cu	khong-co-ratings	0			4			0
+PT044F	PT044F	1	cu	khong-co-ratings	0			4			0
+PT144D	PT144D	1	cu	khong-co-ratings	0			4			0
+QYI564B	QYI564B	1	cu	khong-co-ratings	0			4			0
+QYI564C	QYI564C	1	cu	khong-co-ratings	0			4			0
+RC184H	RC184H	1	cu	khong-co-ratings	0			4			0
+RC224D	RC224D	1	cu	khong-co-ratings	0			3			0
+RC224E	RC224E	1	cu	khong-co-ratings	0			4			0
+RC274D	RC274D	1	cu	khong-co-ratings	0			4			0
+RC274H	RC274H	1	cu	khong-co-ratings	0			4			0
+RC274J	RC274J	1	cu	khong-co-ratings	0			4			0
+RC444ES	RC444ES	1	cu	khong-co-ratings	0			4			0
+S164G128	S164G12.8	1	cu	khong-co-ratings	0			9			0
+S164G88	S164G8.8	1	cu	khong-co-ratings	0			10			0
+S1L2K1(32KW)	S1L2-K1(32KW)	1	cu	khong-co-ratings	0			8			0
+S4L1DD4(248KW)	S4L1D-D4(248KW)	1	cu	khong-co-ratings	0			8			0
+S4L1DE	S4L1D-E	1	moi		45	50/60	0	5			1
+S4L1SC	S4L1S-C	1	moi		65	50/60	0	20			7
+S4L1SD4(240KW)	S4L1S-D4(240KW)	1	cu	khong-co-ratings	0			11			0
+S4L1SD41	S4L1S-D41	1	cu	khong-co-ratings	0			2			0
+S4LIDF41	S4LID-F41	1	cu	khong-co-ratings	0			5			0
+S5L1DH1	S5L1D-H1	1	cu	khong-co-ratings	0			5			0
+S5L1SE4(488KW)	S5L1S-E4(488KW)	1	cu	khong-co-ratings	0			8			0
+S5L1SF4(536KW)	S5L1S-F4(536KW)	1	cu	khong-co-ratings	0			8			0
+S5L1SE4	S5L1S.E4	1	moi		32	50/60	0	5			0
+S5L1SF4	S5L1S.F4	1	moi		32	50/60	0	5			0
+S5LIDC4	S5LID-C4	1	cu	khong-co-ratings	0			0			0
+S5LIDE4	S5LID-E4	1	cu	khong-co-ratings	0			5			0
+S6L1DG4(1008KW)	S6L1D-G4(1008KW)	1	cu	khong-co-ratings	0			12			0
+S6L1DH4(1120KW)	S6L1D-H4(1120KW)	1	cu	khong-co-ratings	0			10			0
+SA274216	SA274-216	1	cu	khong-co-ratings	0			10			0
+SG184H	SG184H	1	cu	khong-co-ratings	0			3			0
+SG184J	SG184J	1	cu	khong-co-ratings	0			4			0
+SG314D	SG314D	1	cu	khong-co-ratings	0			5			0
+SG314G	SG314G	1	cu	khong-co-ratings	0			4			0
+SG354E	SG354E	1	cu	khong-co-ratings	0			5			0
+SG404B	SG404B	1	cu	khong-co-ratings	0			4			0
+SG404G	SG404G	1	cu	khong-co-ratings	0			4			0
+SG454B	SG454B	1	cu	khong-co-ratings	0			4			0
+SLW12	SLW-12	1	cu	khong-co-ratings	0			9			0
+SLW16	SLW-16	1	cu	khong-co-ratings	0			10			0
+SLW18	SLW-18	1	cu	khong-co-ratings	0			12			0
+SLW22	SLW-22	1	cu	khong-co-ratings	0			9			0
+SLW25	SLW-25	1	cu	khong-co-ratings	0			10			0
+SLW30	SLW-30	1	cu	khong-co-ratings	0			9			0
+SLW34	SLW-34	1	cu	khong-co-ratings	0			9			0
+SLW40	SLW-40	1	cu	khong-co-ratings	0			12			0
+SLW50	SLW-50	1	cu	khong-co-ratings	0			12			0
+STAFMORDPI144K	STAFMORD PI144K	1	cu	khong-co-ratings	0			12			0
+eastern-lion-fuan|STC10	STC-10	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC12	STC-12	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC14	STC-14	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC15	STC-15	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC20	STC-20	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC24	STC-24	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC25	STC-25	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC30	STC-30	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC40	STC-40	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC50	STC-50	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC60	STC-60	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|STC8	STC-8	1	cu	khong-co-ratings	0			4			0
+SYA184EL	SY-A 184EL	1	cu	khong-co-ratings	0			2			0
+SYA184J	SY-A 184J	1	cu	khong-co-ratings	0			4			0
+SYA274CS	SY-A 274CS	1	cu	khong-co-ratings	0			2			0
+SYA354ES	SY-A 354ES	1	cu	khong-co-ratings	0			4			0
+SYA404J	SY-A 404J	1	cu	khong-co-ratings	0			2			0
+SYA404K	SY-A 404K	1	cu	khong-co-ratings	0			2			0
+TALA44F	TAL A44 F	1	cu	khong-co-ratings	0			8			0
+TALA47A	TAL-A47-A	1	cu	khong-co-ratings	0			5			0
+TALA47F	TAL-A47-F	1	cu	khong-co-ratings	0			5			0
+TAL042D	TAL042D	1	moi		40	50/60	0	1			1
+TAL046C	TAL046C	1	moi		45	50/60	0	1			1
+TAL047B	TAL047B	1	moi		32	50/60	0	1			0
+TAL047C	TAL047C	1	moi		32	50/60	0	1			0
+TAL047E	TAL047E	1	moi		32	50/60	0	1			0
+TAL047F	TAL047F	1	moi		32	50/60	0	1			0
+TCU368H	TCU368H	1	cu	khong-co-ratings	0			6			0
+TCU428B	TCU428B	1	cu	khong-co-ratings	0			6			0
+TCU428F	TCU428F	1	cu	khong-co-ratings	0			6			0
+TCU468G	TCU468G	1	cu	khong-co-ratings	0			6			0
+TCU528C	TCU528C	1	cu	khong-co-ratings	0			6			0
+TCU568D	TCU568D	1	cu	khong-co-ratings	0			6			0
+TFW21204A	TFW2-120-4A	1	cu	khong-co-ratings	0			8			0
+TFW24004	TFW2-400-4	1	cu	khong-co-ratings	0			9			0
+TGI184S30	TGI184S30	1	cu	khong-co-ratings	0			13			0
+TGI224S44	TGI224S-44	1	cu	khong-co-ratings	0			8			0
+TGI274S90	TGI274S90	1	cu	khong-co-ratings	0			10			0
+eastern-lion-fuan|TZH100	TZH-100	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH120	TZH-120	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH150	TZH-150	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH190	TZH-190	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH200	TZH-200	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH250	TZH-250	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH300	TZH-300	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH350	TZH-350	1	cu	khong-co-ratings	0			4			0
+eastern-lion-fuan|TZH75	TZH-75	1	cu	khong-co-ratings	0			4			0
+UC274G	UC274G	1	cu	khong-co-ratings	0			4			0
+UCI274D(96KW)	UCI274D(96KW)	1	cu	khong-co-ratings	0			9			0
+UCI274G(145KW)	UCI274G(145KW)	1	cu	khong-co-ratings	0			9			0
+VDG12	VDG12	1	cu	khong-co-ratings	0			7			0
+VDG123	VDG12-3	1	cu	khong-co-ratings	0			16			0
+VDG12S	VDG12S	1	cu	khong-co-ratings	0			7			0
+VDG12S3	VDG12S-3	1	cu	khong-co-ratings	0			16			0
+VT10000CL	VT10000CL	1	cu	khong-co-ratings	0			8			0
+VT11000S	VT11000S	1	cu	khong-co-ratings	0			8			0
+VT11000S3	VT11000S-3	1	cu	khong-co-ratings	0			16			0
+VT2500CL	VT2500CL	1	cu	khong-co-ratings	0			9			0
+VT3000CL	VT3000CL	1	cu	khong-co-ratings	0			9			0
+VT3800CL	VT3800CL	1	cu	khong-co-ratings	0			9			0
+VT5000CL	VT5000CL	1	cu	khong-co-ratings	0			9			0
+VT6500CL	VT6500CL	1	cu	khong-co-ratings	0			9			0
+VT6500S	VT6500S	1	cu	khong-co-ratings	0			8			0
+VT7500CL	VT7500CL	1	cu	khong-co-ratings	0			9			0
+VT7500S	VT7500S	1	cu	khong-co-ratings	0			11			0
+VT9000CL	VT9000CL	1	cu	khong-co-ratings	0			8			0
+WHI164D	WHI164D	1	cu	khong-co-ratings	0			18			0
+WR184J	WR184J	1	cu	khong-co-ratings	0			4			0
+WR224F	WR224F	1	cu	khong-co-ratings	0			4			0
+WR274G	WR274G	1	cu	khong-co-ratings	0			4			0
+WR544E	WR544E	1	cu	khong-co-ratings	0			4			0
+WR734D	WR734D	1	cu	khong-co-ratings	0			4			0
+WR734G	WR734G	1	cu	khong-co-ratings	0			4			0
+WT274J	WT-274J	1	cu	khong-co-ratings	0			13			0
+WTC5E	WT-C5E	1	cu	khong-co-ratings	0			11			0
+WTC5F	WT-C5F	1	cu	khong-co-ratings	0			11			0
+WTLV6B	WT-LV6B	1	cu	khong-co-ratings	0			8			0
+WTLV6C	WT-LV6C	1	cu	khong-co-ratings	0			8			0
+WTLV6D	WT-LV6D	1	cu	khong-co-ratings	0			8			0
+WTLV6E	WT-LV6E	1	cu	khong-co-ratings	0			9			0
+WTLV6F	WT-LV6F	1	cu	khong-co-ratings	0			8			0
+WTPI7B	WT-PI7B	1	cu	khong-co-ratings	0			7			0
+WT164G128	WT164G12.8	1	cu	khong-co-ratings	0			0			0
+WT274G80	WT274G80	1	cu	khong-co-ratings	0			4			0
+WT544C	WT544C	1	moi		32	50/60	0	4			4
+ZL314D	ZL314D	1	cu	khong-co-ratings	0			11			0
+164D/128KW	164D/12.8KW	1	cu	khong-co-ratings	0			8			0
+182J	182J	1	cu	khong-co-ratings	0			0			0
+182K	182K	1	cu	khong-co-ratings	0			3			0
+184GS	184GS	1	cu	khong-co-ratings	0			4			0
+1FC22214	1FC2 221-4	1	cu	khong-co-ratings	0			8			0
+1FC22234	1FC2 223-4	1	cu	khong-co-ratings	0			8			0
+1FC22844	1FC2 284-4	1	cu	khong-co-ratings	0			8			0
+1FC23534	1FC2 353-4	1	cu	khong-co-ratings	0			8			0
+1FC23544	1FC2 354-4	1	cu	khong-co-ratings	0			8			0
+1FC24534	1FC2 453-4	1	cu	khong-co-ratings	0			6			0
+1FC6SERIES	1FC6 series	1	cu	khong-co-ratings	0			10			0
+224GS	224GS	1	cu	khong-co-ratings	0			4			0
+274HS	274HS	1	cu	khong-co-ratings	0			4			0
+274J	274J	1	cu	khong-co-ratings	0			6			0
+314D	314D	1	cu	khong-co-ratings	0			4			0
+314F	314F	1	cu	khong-co-ratings	0			4			0
+315D	315D	1	cu	khong-co-ratings	0			4			0
+444DL	444DL	1	cu	khong-co-ratings	0			4			0
+444FS	444FS	1	cu	khong-co-ratings	0			4			0
+4FS	4FS	1	cu	khong-co-ratings	0			6			0
+544CS	544CS	1	cu	khong-co-ratings	0			4			0
+544FS	544FS	1	cu	khong-co-ratings	0			4			0
+6116GD	6116GD	1	cu	khong-co-ratings	0			5			0
+634B	634B	1	cu	khong-co-ratings	0			4			0
+634C	634C	1	cu	khong-co-ratings	0			4			0
+634D	634D	1	cu	khong-co-ratings	0			4			0
+6WH25LD135072	6WH25LD1350-7.2	1	cu	khong-co-ratings	0			2			0
+6WH25LD16209	6WH25LD1620-9	1	cu	khong-co-ratings	0			2			0
+6WH25LD18001	6WH25LD1800-1	1	cu	khong-co-ratings	0			2			0
+734B	734B	1	cu	khong-co-ratings	0			4			0
+734D	734D	1	cu	khong-co-ratings	0			4			0
+734E	734E	1	cu	khong-co-ratings	0			4			0
+862FDMC434	862FDMC434	1	cu	khong-co-ratings	0			10			0
+8WH25LD180072	8WH25LD1800-7.2	1	cu	khong-co-ratings	0			2			0
+8WH25LD22009	8WH25LD2200-9	1	cu	khong-co-ratings	0			2			0
+8WH25LD24501	8WH25LD2450-1	1	cu	khong-co-ratings	0			2			0
+AXC50HS	A-XC50HS	1	cu	khong-co-ratings	0			7			0
+APS164B	APS164B	1	cu	khong-co-ratings	0			4			0
+APS164C	APS164C	1	cu	khong-co-ratings	0			4			0
+APS184G	APS184G	1	cu	khong-co-ratings	0			4			0
+APS184H	APS184H	1	cu	khong-co-ratings	0			4			0
+APS224D	APS224D	1	cu	khong-co-ratings	0			4			0
+APS224F	APS224F	1	cu	khong-co-ratings	0			4			0
+ASF184G	ASF184G	1	cu	khong-co-ratings	0			12			0
+BC164A	BC164A	1	cu	khong-co-ratings	0			4			0
+BC164ES	BC164ES	1	cu	khong-co-ratings	0			4			0
+BC184GS	BC184GS	1	cu	khong-co-ratings	0			4			0
+BDI72A	BDI72A	1	cu	khong-co-ratings	0			3			0
+BK314FS	BK314FS	1	cu	khong-co-ratings	0			7			0
+BS184ES	BS184ES	1	cu	khong-co-ratings	0			3			0
+BS274J	BS274J	1	cu	khong-co-ratings	0			3			0
+BS314D	BS314D	1	cu	khong-co-ratings	0			3			0
+BS314ES	BS314ES	1	cu	khong-co-ratings	0			3			0
+BS314F	BS314F	1	cu	khong-co-ratings	0			3			0
+BS314FS	BS314FS	1	cu	khong-co-ratings	0			3			0
+BS354C	BS354C	1	cu	khong-co-ratings	0			3			0
+BW164B	BW-164B	1	cu	khong-co-ratings	0			7			0
+BW164C	BW-164C	1	cu	khong-co-ratings	0			7			0
+BW164D	BW-164D	1	cu	khong-co-ratings	0			7			0
+BW184D	BW-184D	1	cu	khong-co-ratings	0			7			0
+BW184E	BW-184E	1	cu	khong-co-ratings	0			7			0
+BW274F	BW-274F	1	cu	khong-co-ratings	0			4			0
+BW274FS	BW-274FS	1	cu	khong-co-ratings	0			7			0
+BW354ES	BW-354ES	1	cu	khong-co-ratings	0			4			0
+BW404F	BW-404F	1	cu	khong-co-ratings	0			4			0
+BW454B	BW-454B	1	cu	khong-co-ratings	0			4			0
+BW454D	BW-454D	1	cu	khong-co-ratings	0			7			0
+BW454F	BW-454F	1	cu	khong-co-ratings	0			7			0
+BWC4D	BW-C4D	1	cu	khong-co-ratings	0			7			0
+BWC4DS	BW-C4DS	1	cu	khong-co-ratings	0			7			0
+BWC4E	BW-C4E	1	cu	khong-co-ratings	0			7			0
+BWC4F	BW-C4F	1	cu	khong-co-ratings	0			7			0
+BWC5C	BW-C5C	1	cu	khong-co-ratings	0			7			0
+BWC5D	BW-C5D	1	cu	khong-co-ratings	0			7			0
+BWC5E	BW-C5E	1	cu	khong-co-ratings	0			7			0
+BWC5F	BW-C5F	1	cu	khong-co-ratings	0			7			0
+BWLV6B	BW-LV6B	1	cu	khong-co-ratings	0			7			0
+BWLV6C	BW-LV6C	1	cu	khong-co-ratings	0			7			0
+BWLV6D	BW-LV6D	1	cu	khong-co-ratings	0			7			0
+BWLV6E	BW-LV6E	1	cu	khong-co-ratings	0			7			0
+BWP7C	BW-P7C	1	cu	khong-co-ratings	0			7			0
+BWP7D	BW-P7D	1	cu	khong-co-ratings	0			7			0
+BWP7G	BW-P7G	1	cu	khong-co-ratings	0			7			0
+C184G20	C184G20	1	cu	khong-co-ratings	0			1			0
+C274G160	C274G160	1	cu	khong-co-ratings	0			1			0
+C274G200	C274G200	1	cu	khong-co-ratings	0			1			0
+C274G80	C274G80	1	cu	khong-co-ratings	0			1			0
+C354G400	C354G400	1	cu	khong-co-ratings	0			1			0
+CLG224F	CLG-224F	1	cu	khong-co-ratings	0			8			0
+CLG224G	CLG-224G	1	cu	khong-co-ratings	0			8			0
+CLG274D	CLG-274D	1	cu	khong-co-ratings	0			8			0
+CLG274E	CLG-274E	1	cu	khong-co-ratings	0			8			0
+CLG274F	CLG-274F	1	cu	khong-co-ratings	0			8			0
+CLG274G	CLG-274G	1	cu	khong-co-ratings	0			8			0
+CLG274J	CLG-274J	1	cu	khong-co-ratings	0			8			0
+CLG274K	CLG-274K	1	cu	khong-co-ratings	0			8			0
+CLG314C	CLG-314C	1	cu	khong-co-ratings	0			8			0
+CLG314D	CLG-314D	1	cu	khong-co-ratings	0			8			0
+CLG314E	CLG-314E	1	cu	khong-co-ratings	0			8			0
+CLG314ES	CLG-314ES	1	cu	khong-co-ratings	0			8			0
+CLG314F	CLG-314F	1	cu	khong-co-ratings	0			8			0
+CLG314FS	CLG-314FS	1	cu	khong-co-ratings	0			8			0
+CLG354C	CLG-354C	1	cu	khong-co-ratings	0			7			0
+CLG354D	CLG-354D	1	cu	khong-co-ratings	0			7			0
+CLG354E	CLG-354E	1	cu	khong-co-ratings	0			8			0
+CLG354FS	CLG-354FS	1	cu	khong-co-ratings	0			8			0
+CLG634B	CLG-634B	1	cu	khong-co-ratings	0			8			0
+DAC184G	DAC184G	1	cu	khong-co-ratings	0			8			0
+DAC184J	DAC184J	1	cu	khong-co-ratings	0			8			0
+DAC224D	DAC224D	1	cu	khong-co-ratings	0			8			0
+DAC224E	DAC224E	1	cu	khong-co-ratings	0			8			0
+DAC224F	DAC224F	1	cu	khong-co-ratings	0			8			0
+DAC274C	DAC274C	1	cu	khong-co-ratings	0			3			0
+DC24V	DC24V	1	cu	khong-co-ratings	0			5			0
+DPC164C	DPC164C	1	cu	khong-co-ratings	0			14			0
+DPC164C/S0L1L1	DPC164C/ S0L1-L1	1	cu	khong-co-ratings	0			14			0
+DPC164D	DPC164D	1	cu	khong-co-ratings	0			14			0
+DPC164D/PI044G/TALA40D	DPC164D/PI 044G/TAL-A40-D	1	cu	khong-co-ratings	0			13			0
+DPC164D/TALA40D/S0L1P1	DPC164D/TAL-A40-D/ S0L1-P1	1	cu	khong-co-ratings	0			13			0
+DPC184E	DPC184E	1	cu	khong-co-ratings	0			14			0
+DPC184E/S0L2G1/TALA40F	DPC184E/S0L2-G1/TAL-A40-F	1	cu	khong-co-ratings	0			14			0
+DPC184E/S0L2M1/TALA40G	DPC184E/S0L2-M1/TAL-A40-G	1	cu	khong-co-ratings	0			13			0
+DPC184E/TALA40F	DPC184E/TAL-A40-F	1	cu	khong-co-ratings	0			14			0
+DPC184E/TALA40F/S0L2G1	DPC184E/TAL-A40-F/ S0L2-G1	1	cu	khong-co-ratings	0			14			0
+DPC184F/TALA40G/S0L2M1	DPC184F/TAL-A40-G/ S0L2-M1	1	cu	khong-co-ratings	0			14			0
+DPC184G	DPC184G	1	cu	khong-co-ratings	0			14			0
+DPC184G/TALA42C	DPC184G/TAL-A42-C	1	cu	khong-co-ratings	0			14			0
+DPC184G/TALA42C/S0L2P1	DPC184G/TAL-A42-C/ S0L2-P1	1	cu	khong-co-ratings	0			14			0
+DPC184H/S1L2J1	DPC184H/S1L2-J1	1	cu	khong-co-ratings	0			14			0
+DPC184H/TALA42E	DPC184H/TAL-A42-E	1	cu	khong-co-ratings	0			14			0
+DPC184H/TALA42E/S1L2J1	DPC184H/TAL-A42-E/ S1L2-J1	1	cu	khong-co-ratings	0			14			0
+DPC184J/PI144J/TALA42F	DPC184J/PI 144J/TAL-A42-F	1	cu	khong-co-ratings	0			13			0
+DPC184J/S1L2N1	DPC184J/S1L2-N1	1	cu	khong-co-ratings	0			14			0
+DPC184J/TALA42F/S1L2N1	DPC184J/TAL-A42-F/ S1L2-N1	1	cu	khong-co-ratings	0			14			0
+DPC224D/S1L2Y1/TALA42H	DPC224D/S1L2-Y1/ TAL-A42-H	1	cu	khong-co-ratings	0			14			0
+DPC224D/TALA42G	DPC224D/TAL-A42-G	1	cu	khong-co-ratings	0			14			0
+DPC224D/TALA42G/S1L2R1	DPC224D/TAL-A42-G/ S1L2-R1	1	cu	khong-co-ratings	0			14			0
+DPC224D/UCI224D/TALA42H	DPC224D/UCI224D/TAL-A42-H	1	cu	khong-co-ratings	0			14			0
+DPC224E/TALA42H	DPC224E/TAL-A42-H	1	cu	khong-co-ratings	0			14			0
+DPC224E/UCI224E/TALA42H	DPC224E/UCI224E/TAL-A42-H	1	cu	khong-co-ratings	0			14			0
+DPC224F/TALA42H/ECP322M4C	DPC224F/TAL-A42-H/ECP32 2M4C	1	cu	khong-co-ratings	0			14			0
+DPC224F/TALA44C/UCI224F	DPC224F/TAL-A44-C/ UCI224F	1	cu	khong-co-ratings	0			14			0
+DPC224F/UCI224F/TALA42C	DPC224F/UCI224F/TAL-A42-C	1	cu	khong-co-ratings	0			14			0
+DPC224G/TALA44C	DPC224G/TAL-A44-C	1	cu	khong-co-ratings	0			14			0
+DPC224G/TALA44C/ECP321L4C	DPC224G/TAL-A44-C/ECP32 1L4C	1	cu	khong-co-ratings	0			14			0
+DPC274C/TALA44D	DPC274c/TAL-A44-d	1	cu	khong-co-ratings	0			14			0
+DPC274D/TALA44D/ECP342S4C	DPC274D/TAL-A44-D/ECP34 2S4C	1	cu	khong-co-ratings	0			14			0
+DPC274D/TALA44E	DPC274D/TAL-A44-E	1	cu	khong-co-ratings	0			14			0
+DPC274E/TALA44E/ECP341M4C	DPC274E/TAL-A44-E/ECP34 1M4C	1	cu	khong-co-ratings	0			14			0
+DPC274F/TALA44H/ECP342M4C	DPC274F/TAL-A44-H/ECP34 2M4C	1	cu	khong-co-ratings	0			14			0
+DPC274F/TALA44J	DPC274F/TAL-A44-J	1	cu	khong-co-ratings	0			14			0
+DPC274F/TALA44J/ECP341L4C	DPC274F/TAL-A44-J/ECP34 1L4C	1	cu	khong-co-ratings	0			14			0
+DPC274G/TALA44K	DPC274G/TAL-A44-K	1	cu	khong-co-ratings	0			14			0
+DPC274G/TALA44K/ECP342L4C	DPC274G/TAL-A44-K/ECP34 2L4C	1	cu	khong-co-ratings	0			14			0
+DPC274H	DPC274H	1	cu	khong-co-ratings	0			14			0
+DPC274H/TALA46C	DPC274H/TAL-A46-C	1	cu	khong-co-ratings	0			14			0
+DPC274J/TALA46C	DPC274J/TAL-A46-C	1	cu	khong-co-ratings	0			14			0
+DPC274K/N250G4	DPC274K/N250G4	1	cu	khong-co-ratings	0			14			0
+DPC274K/TALA46D	DPC274K/TAL-A46-D	1	cu	khong-co-ratings	0			14			0
+DPC314E	DPC314E	1	cu	khong-co-ratings	0			14			0
+DPC314EL/S4L1SE4	DPC314EL/ S4L1S-E4	1	cu	khong-co-ratings	0			14			0
+DPC314F/S4L1SF4	DPC314F/ S4L1S-F4	1	cu	khong-co-ratings	0			14			0
+DPC314F/TALA46H	DPC314F/TAL-A46-H	1	cu	khong-co-ratings	0			14			0
+DPC354C/TALA473A	DPC354C/TAL-A473-A	1	cu	khong-co-ratings	0			14			0
+DPC354C/TALA473B	DPC354C/TAL-A473-B	1	cu	khong-co-ratings	0			14			0
+DPC354D/TALA473C	DPC354D/TAL-A473-C	1	cu	khong-co-ratings	0			14			0
+DPC354E	DPC354E	1	cu	khong-co-ratings	0			14			0
+DPC354E/TALA473E	DPC354E/TAL-A473-E	1	cu	khong-co-ratings	0			14			0
+DPC354F/TALA473E	DPC354F/ TAL-A473-E	1	cu	khong-co-ratings	0			14			0
+DPC354F/TALA473F	DPC354F/TAL-A473-F	1	cu	khong-co-ratings	0			14			0
+DPC354F/TALA49B	DPC354F/TAL-A49-B	1	cu	khong-co-ratings	0			14			0
+DPC404C/TALA49B	DPC404C/TAL-A49-B	1	cu	khong-co-ratings	0			14			0
+DPC404D/TALA49C	DPC404D/TAL-A49-C	1	cu	khong-co-ratings	0			14			0
+DPC404F/TALA49E	DPC404F/TAL-A49-E	1	cu	khong-co-ratings	0			13			0
+ECO100P	ECO100P	1	cu	khong-co-ratings	0			4			0
+ECO1038C	ECO1038C	1	cu	khong-co-ratings	0			4			0
+ECO105C	ECO105C	1	cu	khong-co-ratings	0			4			0
+ECO107P	ECO107P	1	cu	khong-co-ratings	0			4			0
+ECO1100SL	ECO1100SL	1	cu	khong-co-ratings	0			4			0
+ECO110C	ECO110C	1	cu	khong-co-ratings	0			4			0
+ECO110P	ECO110P	1	cu	khong-co-ratings	0			4			0
+ECO1125C	ECO1125C	1	cu	khong-co-ratings	0			4			0
+ECO1133SL	ECO1133SL	1	cu	khong-co-ratings	0			4			0
+ECO1155SL	ECO1155SL	1	cu	khong-co-ratings	0			4			0
+ECO115C	ECO115C	1	cu	khong-co-ratings	0			4			0
+ECO11K	ECO11K	1	cu	khong-co-ratings	0			4			0
+ECO120C	ECO120C	1	cu	khong-co-ratings	0			4			0
+ECO125C	ECO125C	1	cu	khong-co-ratings	0			4			0
+ECO125P	ECO125P	1	cu	khong-co-ratings	0			4			0
+ECO1279SL	ECO1279SL	1	cu	khong-co-ratings	0			4			0
+ECO12K	ECO12K	1	cu	khong-co-ratings	0			4			0
+ECO130P	ECO130P	1	cu	khong-co-ratings	0			4			0
+ECO138C	ECO138C	1	cu	khong-co-ratings	0			4			0
+ECO1438C	ECO1438C	1	cu	khong-co-ratings	0			4			0
+ECO14K	ECO14K	1	cu	khong-co-ratings	0			4			0
+ECO1500C	ECO1500C	1	cu	khong-co-ratings	0			4			0
+ECO150P	ECO150P	1	cu	khong-co-ratings	0			4			0
+ECO1513SL	ECO1513SL	1	cu	khong-co-ratings	0			4			0
+ECO151P	ECO151P	1	cu	khong-co-ratings	0			4			0
+ECO1550C	ECO1550C	1	cu	khong-co-ratings	0			4			0
+ECO1575C	ECO1575C	1	cu	khong-co-ratings	0			4			0
+ECO15K	ECO15K	1	cu	khong-co-ratings	0			4			0
+ECO160C	ECO160C	1	cu	khong-co-ratings	0			4			0
+ECO165C	ECO165C	1	cu	khong-co-ratings	0			4			0
+ECO165P	ECO165P	1	cu	khong-co-ratings	0			4			0
+ECO1678SL	ECO1678SL	1	cu	khong-co-ratings	0			4			0
+ECO175C	ECO175C	1	cu	khong-co-ratings	0			4			0
+ECO177P	ECO177P	1	cu	khong-co-ratings	0			4			0
+ECO17K	ECO17K	1	cu	khong-co-ratings	0			4			0
+ECO180P	ECO180P	1	cu	khong-co-ratings	0			4			0
+ECO1856SL	ECO1856SL	1	cu	khong-co-ratings	0			4			0
+ECO185C	ECO185C	1	cu	khong-co-ratings	0			4			0
+ECO193P	ECO193P	1	cu	khong-co-ratings	0			4			0
+ECO200C	ECO200C	1	cu	khong-co-ratings	0			4			0
+ECO200P	ECO200P	1	cu	khong-co-ratings	0			4			0
+ECO2024SL	ECO2024SL	1	cu	khong-co-ratings	0			4			0
+ECO20K	ECO20K	1	cu	khong-co-ratings	0			4			0
+ECO210C	ECO210C	1	cu	khong-co-ratings	0			4			0
+ECO216P	ECO216P	1	cu	khong-co-ratings	0			4			0
+ECO220C	ECO220C	1	cu	khong-co-ratings	0			4			0
+ECO2255SL	ECO2255SL	1	cu	khong-co-ratings	0			4			0
+ECO230C	ECO230C	1	cu	khong-co-ratings	0			4			0
+ECO23K	ECO23K	1	cu	khong-co-ratings	0			4			0
+ECO24K	ECO24K	1	cu	khong-co-ratings	0			4			0
+ECO2500SL	ECO2500SL	1	cu	khong-co-ratings	0			4			0
+ECO250C	ECO250C	1	cu	khong-co-ratings	0			2			0
+ECO2750SL	ECO2750SL	1	cu	khong-co-ratings	0			4			0
+ECO275SL	ECO275SL	1	cu	khong-co-ratings	0			4			0
+ECO28K	ECO28K	1	cu	khong-co-ratings	0			4			0
+ECO290C	ECO290C	1	cu	khong-co-ratings	0			4			0
+ECO300C	ECO300C	1	cu	khong-co-ratings	0			4			0
+ECO30K	ECO30K	1	cu	khong-co-ratings	0			4			0
+ECO30P	ECO30P	1	cu	khong-co-ratings	0			4			0
+ECO325C	ECO325C	1	cu	khong-co-ratings	0			4			0
+ECO325SL	ECO325SL	1	cu	khong-co-ratings	0			4			0
+ECO344C	ECO344C	1	cu	khong-co-ratings	0			4			0
+ECO34P	ECO34P	1	cu	khong-co-ratings	0			4			0
+ECO35C	ECO35C	1	cu	khong-co-ratings	0			4			0
+ECO375C	ECO375C	1	cu	khong-co-ratings	0			4			0
+ECO37P	ECO37P	1	cu	khong-co-ratings	0			4			0
+ECO382S4C	ECO38 2S4C	1	moi		40	50/60	0	4			4
+ECO381SC	ECO38-1SC	1	cu	khong-co-ratings	0			0			0
+ECO385C	ECO385C	1	cu	khong-co-ratings	0			4			0
+ECO388C	ECO388C	1	cu	khong-co-ratings	0			4			0
+ECO4015L4B	ECO40 1.5L4B	1	cu	khong-co-ratings	0			14			0
+ECO401L4C	ECO40 1L4 C	1	moi		40	50/60	0	8			0
+ECO412C	ECO412C	1	cu	khong-co-ratings	0			4			0
+ECO413SL	ECO413SL	1	cu	khong-co-ratings	0			4			0
+ECO418C	ECO418C	1	cu	khong-co-ratings	0			4			0
+ECO425C	ECO425C	1	cu	khong-co-ratings	0			4			0
+ECO431M4A	ECO43 1M4 A	1	moi		40	50/60	0	1			1
+ECO431M	ECO43-1M	1	cu	khong-co-ratings	0			0			0
+ECO431S	ECO43-1S	1	cu	khong-co-ratings	0			0			0
+ECO431SN/4	ECO43-1SN/4	1	cu	khong-co-ratings	0			11			0
+ECO432LN	ECO43-2LN	1	cu	khong-co-ratings	0			0			0
+ECO432M	ECO43-2M	1	cu	khong-co-ratings	0			0			0
+ECO432S	ECO43-2S	1	cu	khong-co-ratings	0			0			0
+ECO432S/4	ECO43-2S/4	1	cu	khong-co-ratings	0			1			0
+ECO43VL	ECO43-VL	1	cu	khong-co-ratings	0			0			0
+ECO440C	ECO440C	1	cu	khong-co-ratings	0			4			0
+ECO450C	ECO450C	1	cu	khong-co-ratings	0			2			0
+ECO4615L	ECO46-1.5L	1	cu	khong-co-ratings	0			0			0
+ECO461S	ECO46-1S	1	cu	khong-co-ratings	0			0			0
+ECO462S	ECO46-2S	1	cu	khong-co-ratings	0			0			0
+ECO46VL(MECCALTE)	ECO46-VL (Mecc Alte)	1	cu	khong-co-ratings	0			5			0
+ECO468C	ECO468C	1	cu	khong-co-ratings	0			4			0
+ECO47K	ECO47K	1	cu	khong-co-ratings	0			4			0
+ECO495SL	ECO495SL	1	cu	khong-co-ratings	0			4			0
+ECO50C	ECO50C	1	cu	khong-co-ratings	0			4			0
+ECO50P	ECO50P	1	cu	khong-co-ratings	0			4			0
+ECO51P	ECO51P	1	cu	khong-co-ratings	0			4			0
+ECO563C	ECO563C	1	cu	khong-co-ratings	0			4			0
+ECO63C	ECO63C	1	cu	khong-co-ratings	0			4			0
+ECO651SL	ECO651SL	1	cu	khong-co-ratings	0			4			0
+ECO668C	ECO668C	1	cu	khong-co-ratings	0			4			0
+ECO66P	ECO66P	1	cu	khong-co-ratings	0			4			0
+ECO69P	ECO69P	1	cu	khong-co-ratings	0			4			0
+ECO715C	ECO715C	1	cu	khong-co-ratings	0			4			0
+ECO756SL	ECO756SL	1	cu	khong-co-ratings	0			4			0
+ECO77P	ECO77P	1	cu	khong-co-ratings	0			4			0
+ECO788C	ECO788C	1	cu	khong-co-ratings	0			4			0
+ECO853SL	ECO853SL	1	cu	khong-co-ratings	0			4			0
+ECO85C	ECO85C	1	cu	khong-co-ratings	0			2			0
+ECO88C	ECO88C	1	cu	khong-co-ratings	0			4			0
+ECO89P	ECO89P	1	cu	khong-co-ratings	0			4			0
+ECO95P	ECO95P	1	cu	khong-co-ratings	0			4			0
+ECO963SL	ECO963SL	1	cu	khong-co-ratings	0			4			0
+ECO97C	ECO97C	1	cu	khong-co-ratings	0			4			0
+ECP28MC	ECP28-MC	1	cu	khong-co-ratings	0			0			0
+ECP28VLC	ECP28-VLC	1	cu	khong-co-ratings	0			0			0
+ECP321LC	ECP32-1LC	1	cu	khong-co-ratings	0			0			0
+ECP322LC	ECP32-2LC	1	cu	khong-co-ratings	0			0			0
+ECP322MC	ECP32-2MC	1	cu	khong-co-ratings	0			0			0
+ECP322SC	ECP32-2SC	1	cu	khong-co-ratings	0			0			0
+ECP341LC	ECP34-1LC	1	cu	khong-co-ratings	0			0			0
+ECP342MC	ECP34-2MC	1	cu	khong-co-ratings	0			0			0
+ECP342SC	ECP34-2SC	1	cu	khong-co-ratings	0			0			0
+EG280160N/160KW	EG280-160N/160KW	1	cu	khong-co-ratings	0			4			0
+ELECMAMA164A	Elecmama-164A	1	cu	khong-co-ratings	0			4			0
+ELECMAMA184J	Elecmama-184J	1	cu	khong-co-ratings	0			6			0
+ELECMAMA274C	Elecmama-274C	1	cu	khong-co-ratings	0			5			0
+ELECMAMA274D	Elecmama-274D	1	cu	khong-co-ratings	0			5			0
+ELECMAMA274F	Elecmama-274F	1	cu	khong-co-ratings	0			5			0
+ELECMAMA274G	Elecmama-274G	1	cu	khong-co-ratings	0			5			0
+ELECMAMA274J	Elecmama-274J	1	cu	khong-co-ratings	0			5			0
+ELECMAMA274K	Elecmama-274K	1	cu	khong-co-ratings	0			5			0
+EVTD65EK	EVTD-65EK	1	cu	khong-co-ratings	0			0			0
+FD7G	FD7G	1	cu	khong-co-ratings	0			4			0
+FD7H	FD7H	1	cu	khong-co-ratings	0			4			0
+FG26A230	FG26A230	1	cu	khong-co-ratings	0			5			0
+FG29A280	FG29A280	1	cu	khong-co-ratings	0			4			0
+FG29A320	FG29A320	1	cu	khong-co-ratings	0			4			0
+FG29A360	FG29A360	1	cu	khong-co-ratings	0			4			0
+FG29A400	FG29A400	1	cu	khong-co-ratings	0			4			0
+FG33A560	FG33A560	1	cu	khong-co-ratings	0			4			0
+FGL70040	FGL70040	1	cu	khong-co-ratings	0			5			0
+FGL70050	FGL70050	1	cu	khong-co-ratings	0			5			0
+FLD634D	FLD634D	1	cu	khong-co-ratings	0			9			0
+FLD634G	FLD634G	1	cu	khong-co-ratings	0			5			0
+GFE124A	GFE124A	1	cu	khong-co-ratings	0			6			0
+GFE350A	GFE350A	1	cu	khong-co-ratings	0			6			0
+GM244	GM-24-4	1	cu	khong-co-ratings	0			8			0
+GM304	GM-30-4	1	cu	khong-co-ratings	0			8			0
+GP10004P	GP1000-4P	1	cu	khong-co-ratings	0			6			0
+GP11254P	GP1125-4P	1	cu	khong-co-ratings	0			6			0
+GP33754P	GP3375-4P	1	cu	khong-co-ratings	0			8			0
+GP5004P	GP500-4P	1	cu	khong-co-ratings	0			6			0
+GP5634P	GP563-4P	1	cu	khong-co-ratings	0			6			0
+GP62504P	GP6250-4P	1	cu	khong-co-ratings	0			6			0
+GP7004P	GP700-4P	1	cu	khong-co-ratings	0			6			0
+GP7504P	GP750-4P	1	cu	khong-co-ratings	0			6			0
+GP8004P	GP800-4P	1	cu	khong-co-ratings	0			6			0
+GP9004P	GP900-4P	1	cu	khong-co-ratings	0			6			0
+GP95A/V	GP95 A/V	1	cu	khong-co-ratings	0			0			0
+GPED65EK3	GPED-65EK-3	1	cu	khong-co-ratings	0			4			0
+GPH10004P	GPH-1000-4P	1	cu	khong-co-ratings	0			6			0
+GPH11254P	GPH-1125-4P	1	cu	khong-co-ratings	0			6			0
+GRM270120	GRM270-120	1	cu	khong-co-ratings	0			1			0
+GRM270150	GRM270-150	1	cu	khong-co-ratings	0			1			0
+GRM270180	GRM270-180	1	cu	khong-co-ratings	0			1			0
+GRM314200	GRM314-200	1	cu	khong-co-ratings	0			1			0
+GRM314260	GRM314-260	1	cu	khong-co-ratings	0			1			0
+GRM314280	GRM314-280	1	cu	khong-co-ratings	0			1			0
+GRM314300	GRM314-300	1	cu	khong-co-ratings	0			1			0
+GRM355450	GRM355-450	1	cu	khong-co-ratings	0			1			0
+GRM355500	GRM355-500	1	cu	khong-co-ratings	0			1			0
+GRM400550	GRM400-550	1	cu	khong-co-ratings	0			1			0
+GRM400600	GRM400-600	1	cu	khong-co-ratings	0			1			0
+GSC300S5	GSC300S5	1	cu	khong-co-ratings	0			4			0
+HE444ES	H E444ES	1	cu	khong-co-ratings	0			8			0
+HI444D	H I444D	1	cu	khong-co-ratings	0			8			0
+HI444E	H I444E	1	cu	khong-co-ratings	0			8			0
+HI444F	H I444F	1	cu	khong-co-ratings	0			8			0
+HI444FS	H I444FS	1	cu	khong-co-ratings	0			8			0
+HI544	H I544	1	cu	khong-co-ratings	0			8			0
+HI544D	H I544D	1	cu	khong-co-ratings	0			8			0
+HI544FS	H I544FS	1	cu	khong-co-ratings	0			8			0
+HI634G	H I634G	1	cu	khong-co-ratings	0			8			0
+HI634H	H I634H	1	cu	khong-co-ratings	0			8			0
+HI634J	H I634J	1	cu	khong-co-ratings	0			8			0
+HI634K	H I634K	1	cu	khong-co-ratings	0			8			0
+HC434DH	HC434DH	1	cu	khong-co-ratings	0			8			0
+HC4D	HC4D	1	cu	khong-co-ratings	0			11			0
+HC5F	HC5F	1	cu	khong-co-ratings	0			9			0
+HC634D	HC634D	1	cu	khong-co-ratings	0			7			0
+HC6H	HC6H	1	cu	khong-co-ratings	0			11			0
+HCI444E1	HCI444E1	1	cu	khong-co-ratings	0			8			0
+HCI4C	HCI4C	1	cu	khong-co-ratings	0			8			0
+HCI4D	HCI4D	1	cu	khong-co-ratings	0			9			0
+HCI4ES	HCI4ES	1	cu	khong-co-ratings	0			11			0
+HCI4FS	HCI4FS	1	cu	khong-co-ratings	0			11			0
+HCI534E	HCI534E	1	moi		16	50	0	8			4
+HCI5444FS1	HCI5444FS1	1	cu	khong-co-ratings	0			3			0
+HCI544FS2	HCI544F-S2	1	cu	khong-co-ratings	0			7			0
+HCI544F/570KVA	HCI544F/570KVA	1	cu	khong-co-ratings	0			9			0
+HCI5E	HCI5E	1	cu	khong-co-ratings	0			11			0
+HCI5FS	HCI5FS	1	cu	khong-co-ratings	0			10			0
+HCI634G/800KVA	HCI634G/800KVA	1	cu	khong-co-ratings	0			9			0
+HCI6K	HCI6K	1	cu	khong-co-ratings	0			9			0
+HCL544D2	HCL544D2	1	cu	khong-co-ratings	0			7			0
+HLF120	HLF-120	1	cu	khong-co-ratings	0			10			0
+HLF24	HLF-24	1	cu	khong-co-ratings	0			10			0
+HLF500	HLF-500	1	cu	khong-co-ratings	0			10			0
+HLF630	HLF-630	1	cu	khong-co-ratings	0			8			0
+HLF80	HLF-80	1	cu	khong-co-ratings	0			10			0
+HLF1200	HLF1200	1	cu	khong-co-ratings	0			9			0
+HLF150	HLF150	1	cu	khong-co-ratings	0			10			0
+HLF1500	HLF1500	1	cu	khong-co-ratings	0			10			0
+HLF600	HLF600	1	cu	khong-co-ratings	0			9			0
+HLF800	HLF800	1	cu	khong-co-ratings	0			9			0
+HLG1200	HLG-1200	1	cu	khong-co-ratings	0			9			0
+HOSEMASF224GM	Hosem ASF224GM	1	cu	khong-co-ratings	0			6			0
+IFC25614LB42	IFC2 561-4LB42	1	cu	khong-co-ratings	0			8			0
+JI274K	J I274K	1	cu	khong-co-ratings	0			8			0
+JET274F1	JET 274F1	1	cu	khong-co-ratings	0			4			0
+JET164A/68KW	JET164A/6.8KW	1	cu	khong-co-ratings	0			8			0
+JET164A1/55KW	JET164A1/5.5KW	1	cu	khong-co-ratings	0			8			0
+JET164C/11KW	JET164C/11KW	1	cu	khong-co-ratings	0			8			0
+JET164D/13KW	JET164D/13KW	1	cu	khong-co-ratings	0			8			0
+JET164D/16KW	JET164D/16KW	1	cu	khong-co-ratings	0			8			0
+JET184D/16KW	JET184D/16KW	1	cu	khong-co-ratings	0			4			0
+JET184E/20KW	JET184E/20KW	1	cu	khong-co-ratings	0			8			0
+JET184F/24KW	JET184F/24KW	1	cu	khong-co-ratings	0			7			0
+JET184G/30KW	JET184G/30KW	1	cu	khong-co-ratings	0			8			0
+JET184J/40KW	JET184J/40KW	1	cu	khong-co-ratings	0			8			0
+JET224C/40KW	JET224C/40KW	1	cu	khong-co-ratings	0			4			0
+JET224E/48KW	JET224E/48KW	1	cu	khong-co-ratings	0			8			0
+JET224E/50KW	JET224E/50KW	1	cu	khong-co-ratings	0			4			0
+JET224F/58KW	JET224F/58KW	1	cu	khong-co-ratings	0			8			0
+JET224G/68KW	JET224G/68KW	1	cu	khong-co-ratings	0			8			0
+JET224G1	JET224G1	1	cu	khong-co-ratings	0			5			0
+JET274C/80KW	JET274C/80KW	1	cu	khong-co-ratings	0			8			0
+JET274D1/100KW	JET274D1/100KW	1	cu	khong-co-ratings	0			8			0
+JET274E/112KW	JET274E/112KW	1	cu	khong-co-ratings	0			8			0
+JET274F/128KW	JET274F/128KW	1	cu	khong-co-ratings	0			8			0
+JET274H/160KW	JET274H/160KW	1	cu	khong-co-ratings	0			8			0
+JET274J/180KW	JET274J/180KW	1	cu	khong-co-ratings	0			8			0
+JET274J/184KW	JET274J/184KW	1	cu	khong-co-ratings	0			8			0
+JET274K/200KW	JET274K/200KW	1	cu	khong-co-ratings	0			8			0
+JET444D/236KW	JET444D/236KW	1	cu	khong-co-ratings	0			8			0
+JET444E/260KW	JET444E/260KW	1	cu	khong-co-ratings	0			8			0
+JET444EM	JET444EM	1	cu	khong-co-ratings	0			4			0
+JET444FS/304KW	JET444FS/304KW	1	cu	khong-co-ratings	0			8			0
+JET444FS1	JET444FS1	1	cu	khong-co-ratings	0			4			0
+JET504B	JET504B	1	cu	khong-co-ratings	0			4			0
+JET504D	JET504D	1	cu	khong-co-ratings	0			4			0
+JET544C/360KW	JET544C/360KW	1	cu	khong-co-ratings	0			8			0
+JET544D/400KW	JET544D/400KW	1	cu	khong-co-ratings	0			8			0
+JET544E/480KW	JET544E/480KW	1	cu	khong-co-ratings	0			8			0
+JET544F/536KW	JET544F/536KW	1	cu	khong-co-ratings	0			7			0
+JET544FS/500KW	JET544FS/500KW	1	cu	khong-co-ratings	0			8			0
+JET564C	JET564C	1	cu	khong-co-ratings	0			4			0
+JET634B/600KW	JET634B/600KW	1	cu	khong-co-ratings	0			8			0
+K184G	K184G	1	cu	khong-co-ratings	0			4			0
+K224G	K224G	1	cu	khong-co-ratings	0			4			0
+K224H	K224H	1	cu	khong-co-ratings	0			4			0
+K274B	K274B	1	cu	khong-co-ratings	0			4			0
+K274D	K274D	1	cu	khong-co-ratings	0			4			0
+K274K	K274K	1	cu	khong-co-ratings	0			4			0
+K314D	K314D	1	cu	khong-co-ratings	0			4			0
+K314F	K314F	1	cu	khong-co-ratings	0			4			0
+K314H	K314H	1	cu	khong-co-ratings	0			4			0
+K314I	K314I	1	cu	khong-co-ratings	0			4			0
+K354B	K354B	1	cu	khong-co-ratings	0			4			0
+K354D	K354D	1	cu	khong-co-ratings	0			4			0
+K354F	K354F	1	cu	khong-co-ratings	0			4			0
+K354I	K354I	1	cu	khong-co-ratings	0			4			0
+K354J	K354J	1	cu	khong-co-ratings	0			4			0
+K404B	K404B	1	cu	khong-co-ratings	0			4			0
+K404C	K404C	1	cu	khong-co-ratings	0			4			0
+K404D	K404D	1	cu	khong-co-ratings	0			4			0
+K404E	K404E	1	cu	khong-co-ratings	0			4			0
+K404H	K404H	1	cu	khong-co-ratings	0			4			0
+K454C	K454C	1	cu	khong-co-ratings	0			4			0
+K454D	K454D	1	cu	khong-co-ratings	0			4			0
+KAL184E3	KAL184E3	1	moi		16	50/60	0	4			3
+KCC350GF	KCC-350GF	1	cu	khong-co-ratings	0			5			0
+KCC375GF	KCC-375GF	1	cu	khong-co-ratings	0			6			0
+KH12014	KH120-1-4	1	cu	khong-co-ratings	0			2			0
+KH165014	KH1650-14	1	cu	khong-co-ratings	0			2			0
+KH180014	KH1800-1-4	1	cu	khong-co-ratings	0			2			0
+KH20014	KH200-1-4	1	cu	khong-co-ratings	0			2			0
+KH200014	KH2000-1-4	1	cu	khong-co-ratings	0			2			0
+KH220014	KH2200-14	1	cu	khong-co-ratings	0			2			0
+KH240014	KH2400-1-4	1	cu	khong-co-ratings	0			2			0
+KH286014	KH2860-1-4	1	cu	khong-co-ratings	0			2			0
+KH50014	KH500-1-4	1	cu	khong-co-ratings	0			2			0
+KH55014	KH550-1-4	1	cu	khong-co-ratings	0			2			0
+KINGWAYKAI250	Kingway KAI250	1	cu	khong-co-ratings	0			7			0
+KINGWAYKAI2500	Kingway KAI2500	1	cu	khong-co-ratings	0			8			0
+KINGWAYKAI313	Kingway KAI313	1	cu	khong-co-ratings	0			8			0
+KINGWAYKAI6250	Kingway KAI6250	1	cu	khong-co-ratings	0			7			0
+KT164C	KT164C	1	cu	khong-co-ratings	0			2			0
+KT164D	KT164D	1	cu	khong-co-ratings	0			2			0
+KT184ES	KT184ES	1	cu	khong-co-ratings	0			2			0
+KT184G	KT184G	1	cu	khong-co-ratings	0			2			0
+KT274E	KT274E	1	cu	khong-co-ratings	0			2			0
+KT274F	KT274F	1	cu	khong-co-ratings	0			2			0
+KT444C	KT444C	1	cu	khong-co-ratings	0			2			0
+KT444D	KT444D	1	cu	khong-co-ratings	0			2			0
+KT444ES	KT444ES	1	cu	khong-co-ratings	0			2			0
+L50L78	L50L78	1	cu	khong-co-ratings	0			9			0
+LC1114B	LC1114B	1	cu	khong-co-ratings	0			9			0
+LC1114D	LC1114D	1	cu	khong-co-ratings	0			9			0
+LC1114H	LC1114H	1	cu	khong-co-ratings	0			9			0
+LC1114M	LC1114M	1	cu	khong-co-ratings	0			9			0
+LC3114H	LC3114H	1	cu	khong-co-ratings	0			9			0
+LC3114J	LC3114J	1	cu	khong-co-ratings	0			9			0
+LC5014D	LC5014D	1	cu	khong-co-ratings	0			9			0
+LC5014F	LC5014F	1	cu	khong-co-ratings	0			9			0
+LC5014L	LC5014L	1	cu	khong-co-ratings	0			9			0
+LC6114B	LC6114B	1	cu	khong-co-ratings	0			9			0
+LC6114C	LC6114C	1	cu	khong-co-ratings	0			9			0
+LC6114D	LC6114D	1	cu	khong-co-ratings	0			9			0
+LC6115F	LC6115F	1	cu	khong-co-ratings	0			9			0
+LC7024H	LC7024H	1	cu	khong-co-ratings	0			9			0
+LK164A	LK164A	1	cu	khong-co-ratings	0			1			0
+LK164B	LK164B	1	cu	khong-co-ratings	0			1			0
+LK164C	LK164C	1	cu	khong-co-ratings	0			1			0
+LK164D	LK164D	1	cu	khong-co-ratings	0			1			0
+LK184E/S	LK184E/S	1	cu	khong-co-ratings	0			1			0
+LK184F/S	LK184F/S	1	cu	khong-co-ratings	0			1			0
+LK224C	LK224C	1	cu	khong-co-ratings	0			1			0
+LK224G/S	LK224G/S	1	cu	khong-co-ratings	0			14			0
+LK274C/S	LK274C/S	1	cu	khong-co-ratings	0			1			0
+LK274D/S	LK274D/S	1	cu	khong-co-ratings	0			1			0
+LK274E/S	LK274E/S	1	cu	khong-co-ratings	0			1			0
+LK444C	LK444C	1	cu	khong-co-ratings	0			1			0
+LK544E/S	LK544E/S	1	cu	khong-co-ratings	0			1			0
+LK634B/S	LK634B/S	1	cu	khong-co-ratings	0			13			0
+LK734A	LK734A	1	cu	khong-co-ratings	0			1			0
+LK734F	LK734F	1	cu	khong-co-ratings	0			1			0
+LK734G	LK734G	1	cu	khong-co-ratings	0			1			0
+LK734HM	LK734HM	1	cu	khong-co-ratings	0			10			0
+LL8224L	LL8224L	1	cu	khong-co-ratings	0			5			0
+LL8224N	LL8224N	1	cu	khong-co-ratings	0			5			0
+LL9324H	LL9324H	1	cu	khong-co-ratings	0			5			0
+LL9324P	LL9324P	1	cu	khong-co-ratings	0			5			0
+LL9324R	LL9324R	1	cu	khong-co-ratings	0			3			0
+LSA422M7	LSA 42.2 M7	1	cu	khong-co-ratings	0			2			0
+LSA423M7	LSA 42.3 M7	1	moi		40	50/60	0	7			4
+LSA432L6	LSA 43.2 L6	1	cu	khong-co-ratings	0			12			0
+LSA432S15	LSA 43.2 S15	1	moi		40	50/60	0	2			2
+LSA442L12	LSA 44.2 L12	1	moi		16	50/60	0	2			0
+LSA463S2	LSA 46.3 S2	1	cu	khong-co-ratings	0			14			0
+LSA502M7	LSA 50.2 M7	1	cu	khong-co-ratings	0			5			0
+LSA40S4	LSA40 S4	1	moi		40	50/60	0	8			4
+LSA423VS2	LSA42.3 VS2	1	moi		40	50/60	0	8			4
+LSA432L68	LSA43.2L68	1	cu	khong-co-ratings	0			7			0
+LSA432L8	LSA43.2L8	1	moi		40	50/60	0	7			3
+LSA443L13	LSA44.3 L13	1	cu	khong-co-ratings	0			8			0
+LSA443L14	LSA44.3 L14	1	cu	khong-co-ratings	0			8			0
+LSA443S3	LSA44.3 S3	1	moi		40	50/60	0	8			3
+LSA462L9/224KW	LSA46.2L9/224KW	1	cu	khong-co-ratings	0			0			0
+LSA462L9/275KW	LSA46.2L9/275KW	1	cu	khong-co-ratings	0			0			0
+LSA462M3	LSA46.2M3	1	moi		16	50/60	0	7			0
+LSA462VL12/252KW	LSA46.2VL12/252KW	1	cu	khong-co-ratings	0			0			0
+LSA472L9/480KW	LSA47.2L9/480KW	1	cu	khong-co-ratings	0			0			0
+LSA472M7/400KW	LSA47.2M7/400KW	1	cu	khong-co-ratings	0			0			0
+LSA472M7/500KW	LSA47.2M7/500KW	1	cu	khong-co-ratings	0			0			0
+LSA472M8	LSA47.2M8	1	moi		28	50/60	0	8			2
+LSA472S4/328KW	LSA47.2S4/328KW	1	cu	khong-co-ratings	0			0			0
+LSA472S5/364KW	LSA47.2S5/364KW	1	cu	khong-co-ratings	0			0			0
+LSA472S5/456KW	LSA47.2S5/456KW	1	cu	khong-co-ratings	0			0			0
+LSA472VS2/300KW	LSA47.2VS2/300KW	1	cu	khong-co-ratings	0			0			0
+LSA472VS2/365KW	LSA47.2VS2/365KW	1	cu	khong-co-ratings	0			0			0
+LSA473L10	LSA47.3 L10	1	moi		32	50/60	0	8			4
+LSA493L10/1000KW	LSA49.3L10/1000KW	1	cu	khong-co-ratings	0			0			0
+LSA493L10/808KW	LSA49.3L10/808KW	1	cu	khong-co-ratings	0			0			0
+LSA493L9/728KW	LSA49.3L9/728KW	1	cu	khong-co-ratings	0			0			0
+LSA493L9/910KW	LSA49.3L9/910KW	1	cu	khong-co-ratings	0			0			0
+LSA493M6/730KW	LSA49.3M6/730KW	1	cu	khong-co-ratings	0			0			0
+LSA493M8/656KW	LSA49.3M8/656KW	1	cu	khong-co-ratings	0			0			0
+LSA493M8/820KW	LSA49.3M8/820KW	1	cu	khong-co-ratings	0			0			0
+LSA493S4/660KW	LSA49.3S4/660KW	1	cu	khong-co-ratings	0			0			0
+LSA501VL10	LSA50.1VL10	1	cu	khong-co-ratings	0			8			0
+LSA502M6/1000KW	LSA50.2M6/1000KW	1	cu	khong-co-ratings	0			0			0
+LSA512S6)	LSA51.2S6)	1	cu	khong-co-ratings	0			14			0
+LSA512VL85	LSA51.2VL85	1	cu	khong-co-ratings	0			2			0
+LSA522ZL60/1000KW	LSA52.2ZL60/1000KW	1	cu	khong-co-ratings	0			0			0
+LSA522ZL70/1200KW	LSA52.2ZL70/1200KW	1	cu	khong-co-ratings	0			0			0
+LSA531UL80/1800KW	LSA53.1UL80/1800KW	1	cu	khong-co-ratings	0			0			0
+LSA531UL80/1890KW	LSA53.1UL80/1890KW	1	cu	khong-co-ratings	0			0			0
+LSA531UL85/2000KW	LSA53.1UL85/2000KW	1	cu	khong-co-ratings	0			0			0
+LSA531UL85/2100KW	LSA53.1UL85/2100KW	1	cu	khong-co-ratings	0			0			0
+LSA54XL75/2320KW	LSA54XL75/2320KW	1	cu	khong-co-ratings	0			0			0
+LSA54XL85/2560KW	LSA54XL85/2560KW	1	cu	khong-co-ratings	0			0			0
+LTG1240	LTG-1240	1	cu	khong-co-ratings	0			6			0
+LTG1320	LTG-1320	1	cu	khong-co-ratings	0			6			0
+LTG1520	LTG-1520	1	cu	khong-co-ratings	0			6			0
+LTG20	LTG-20	1	cu	khong-co-ratings	0			6			0
+LTG220	LTG-220	1	cu	khong-co-ratings	0			6			0
+LTG25	LTG-25	1	cu	khong-co-ratings	0			6			0
+LTG30	LTG-30	1	cu	khong-co-ratings	0			6			0
+LTG40	LTG-40	1	cu	khong-co-ratings	0			6			0
+LTG440	LTG-440	1	cu	khong-co-ratings	0			6			0
+LTP164S15	LTP164S-15	1	cu	khong-co-ratings	0			4			0
+LTP164S8	LTP164S-8	1	cu	khong-co-ratings	0			4			0
+LTP18418	LTP184-18	1	cu	khong-co-ratings	0			4			0
+LTP18420	LTP184-20	1	cu	khong-co-ratings	0			4			0
+LTP18426	LTP184-26	1	cu	khong-co-ratings	0			4			0
+LTP18435	LTP184-35	1	cu	khong-co-ratings	0			4			0
+LTP184S27	LTP184S -27	1	cu	khong-co-ratings	0			4			0
+LTP184S37	LTP184S -37	1	cu	khong-co-ratings	0			4			0
+LTP184S19	LTP184S-19	1	cu	khong-co-ratings	0			4			0
+LTP184S21	LTP184S-21	1	cu	khong-co-ratings	0			4			0
+LTP184S40	LTP184S-40	1	cu	khong-co-ratings	0			4			0
+LTP184S1S18	LTP184S1S-18	1	cu	khong-co-ratings	0			4			0
+LTP184S430	LTP184S4-30	1	cu	khong-co-ratings	0			4			0
+LTP184S532	LTP184S5-32	1	cu	khong-co-ratings	0			4			0
+LTP184S534	LTP184S5-34	1	cu	khong-co-ratings	0			4			0
+LTP22436	LTP224-36	1	cu	khong-co-ratings	0			4			0
+LTP22440	LTP224-40	1	cu	khong-co-ratings	0			4			0
+LTP22450	LTP224-50	1	cu	khong-co-ratings	0			4			0
+LTP22460	LTP224-60	1	cu	khong-co-ratings	0			4			0
+LTP22465	LTP224-65	1	cu	khong-co-ratings	0			4			0
+LTP22475	LTP224-75	1	cu	khong-co-ratings	0			4			0
+LTP224S75	LTP224S -75	1	cu	khong-co-ratings	0			4			0
+LTP224S43	LTP224S-43	1	cu	khong-co-ratings	0			4			0
+LTP224S51	LTP224S-5 1	1	cu	khong-co-ratings	0			4			0
+LTP224S56	LTP224S-56	1	cu	khong-co-ratings	0			4			0
+LTP224S66	LTP224S-66	1	cu	khong-co-ratings	0			4			0
+LTP224S76	LTP224S-76	1	cu	khong-co-ratings	0			4			0
+LTP224S248	LTP224S2-48	1	cu	khong-co-ratings	0			4			0
+LTP224S358	LTP224S3-58	1	cu	khong-co-ratings	0			4			0
+LTP224S460	LTP224S4-60	1	cu	khong-co-ratings	0			4			0
+LTP224S572	LTP224S5-72	1	cu	khong-co-ratings	0			4			0
+LTP274150	LTP274-150	1	cu	khong-co-ratings	0			4			0
+LTP274160	LTP274-160	1	cu	khong-co-ratings	0			4			0
+LTP274180	LTP274-180	1	cu	khong-co-ratings	0			4			0
+LTP274185	LTP274-185	1	cu	khong-co-ratings	0			4			0
+LTP27480	LTP274-80	1	cu	khong-co-ratings	0			4			0
+LTP27490	LTP274-90	1	cu	khong-co-ratings	0			4			0
+LTP274S184	LTP274S -184	1	cu	khong-co-ratings	0			4			0
+LTP274S227	LTP274S -227	1	cu	khong-co-ratings	0			4			0
+LTP274S91	LTP274S -91	1	cu	khong-co-ratings	0			4			0
+LTP274S116	LTP274S-116	1	cu	khong-co-ratings	0			4			0
+LTP274S121	LTP274S-121	1	cu	khong-co-ratings	0			4			0
+LTP274S134	LTP274S-134	1	cu	khong-co-ratings	0			4			0
+LTP274S152	LTP274S-152	1	cu	khong-co-ratings	0			4			0
+LTP274S165	LTP274S-165	1	cu	khong-co-ratings	0			4			0
+LTP274S176	LTP274S-176	1	cu	khong-co-ratings	0			4			0
+LTP274S182	LTP274S-182	1	cu	khong-co-ratings	0			4			0
+LTP274S190	LTP274S-190	1	cu	khong-co-ratings	0			4			0
+LTP274S196	LTP274S-196	1	cu	khong-co-ratings	0			4			0
+LTP274S210	LTP274S-210	1	cu	khong-co-ratings	0			4			0
+LTP274S212	LTP274S-212	1	cu	khong-co-ratings	0			4			0
+LTP274S225	LTP274S-225	1	cu	khong-co-ratings	0			4			0
+LTP274S76	LTP274S-76	1	cu	khong-co-ratings	0			4			0
+LTP274S95	LTP274S-95	1	cu	khong-co-ratings	0			4			0
+LTP274S1S80	LTP274S1S-80	1	cu	khong-co-ratings	0			4			0
+LTP274S3120	LTP274S3-120	1	cu	khong-co-ratings	0			4			0
+LTP274S4120	LTP274S4-120	1	cu	khong-co-ratings	0			4			0
+LTP274S5150	LTP274S5-150	1	cu	khong-co-ratings	0			4			0
+LTP274S6150	LTP274S6-150	1	cu	khong-co-ratings	0			4			0
+LTP274S7200	LTP274S7-200	1	cu	khong-co-ratings	0			4			0
+LTP314280	LTP314-280	1	cu	khong-co-ratings	0			4			0
+LTP314320	LTP314-320	1	cu	khong-co-ratings	0			4			0
+LTP314400	LTP314-400	1	cu	khong-co-ratings	0			4			0
+LTP314S120	LTP314S-120	1	cu	khong-co-ratings	0			4			0
+LTP314S210	LTP314S-2 1 0	1	cu	khong-co-ratings	0			4			0
+LTP314S230	LTP314S-2 30	1	cu	khong-co-ratings	0			4			0
+LTP314S200	LTP314S-200	1	cu	khong-co-ratings	0			4			0
+LTP314S315	LTP314S-315	1	cu	khong-co-ratings	0			4			0
+LTP314S374	LTP314S-374	1	cu	khong-co-ratings	0			4			0
+LTP314S440	LTP314S-440	1	cu	khong-co-ratings	0			4			0
+LTP314S2240	LTP314S2-240	1	cu	khong-co-ratings	0			4			0
+LTP314S3250	LTP314S3-250	1	cu	khong-co-ratings	0			4			0
+LTP314S6300	LTP314S6-300	1	cu	khong-co-ratings	0			4			0
+LTP314S6320	LTP314S6-320	1	cu	khong-co-ratings	0			4			0
+LTP314S8350	LTP314S8-350	1	cu	khong-co-ratings	0			4			0
+LTP354350	LTP354-350	1	cu	khong-co-ratings	0			4			0
+LTP354400	LTP354-400	1	cu	khong-co-ratings	0			4			0
+LTP354520	LTP354-520	1	cu	khong-co-ratings	0			4			0
+LTP354575	LTP354-575	1	cu	khong-co-ratings	0			4			0
+LTP354600	LTP354-600	1	cu	khong-co-ratings	0			4			0
+LTP354S544	LTP354S -544	1	cu	khong-co-ratings	0			4			0
+LTP354S556	LTP354S -556	1	cu	khong-co-ratings	0			4			0
+LTP354S575	LTP354S -575	1	cu	khong-co-ratings	0			4			0
+LTP354S370	LTP354S-370	1	cu	khong-co-ratings	0			4			0
+LTP354S410	LTP354S-410	1	cu	khong-co-ratings	0			4			0
+LTP354S420	LTP354S-420	1	cu	khong-co-ratings	0			4			0
+LTP354S430	LTP354S-430	1	cu	khong-co-ratings	0			4			0
+LTP354S470	LTP354S-470	1	cu	khong-co-ratings	0			4			0
+LTP354S580	LTP354S-580	1	cu	khong-co-ratings	0			4			0
+LTP354S620	LTP354S-620	1	cu	khong-co-ratings	0			4			0
+LTP354S660	LTP354S-660	1	cu	khong-co-ratings	0			4			0
+LTP354S1400	LTP354S1-400	1	cu	khong-co-ratings	0			4			0
+LTP354S2400	LTP354S2-400	1	cu	khong-co-ratings	0			4			0
+LTP404600	LTP404-600	1	cu	khong-co-ratings	0			4			0
+LTP404650	LTP404-650	1	cu	khong-co-ratings	0			4			0
+LTP404S1092	LTP404S -1092	1	cu	khong-co-ratings	0			4			0
+LTP404S1176	LTP404S -1176	1	cu	khong-co-ratings	0			4			0
+LTP404S652	LTP404S -652	1	cu	khong-co-ratings	0			4			0
+LTP404S700	LTP404S -700	1	cu	khong-co-ratings	0			4			0
+LTP404S816	LTP404S -816	1	cu	khong-co-ratings	0			4			0
+LTP404S920	LTP404S -920	1	cu	khong-co-ratings	0			4			0
+LTP404S1130	LTP404S-1130	1	cu	khong-co-ratings	0			4			0
+LTP404S1180	LTP404S-1180	1	cu	khong-co-ratings	0			4			0
+LTP404S1260	LTP404S-1260	1	cu	khong-co-ratings	0			4			0
+LTP404S660	LTP404S-660	1	cu	khong-co-ratings	0			4			0
+LTP404S675	LTP404S-675	1	cu	khong-co-ratings	0			4			0
+LTP404S707	LTP404S-707	1	cu	khong-co-ratings	0			4			0
+LTP404S728	LTP404S-728	1	cu	khong-co-ratings	0			4			0
+LTP404S750	LTP404S-750	1	cu	khong-co-ratings	0			4			0
+LTP454S1400	LTP454S -1400	1	cu	khong-co-ratings	0			4			0
+LTP454S1650	LTP454S -1650	1	cu	khong-co-ratings	0			4			0
+LTP454S1080	LTP454S-1080	1	cu	khong-co-ratings	0			4			0
+LTP454S1200	LTP454S-1200	1	cu	khong-co-ratings	0			4			0
+LTP454S1250	LTP454S-1250	1	cu	khong-co-ratings	0			4			0
+LTP454S1320	LTP454S-1320	1	cu	khong-co-ratings	0			4			0
+LTP454S1340	LTP454S-1340	1	cu	khong-co-ratings	0			4			0
+LTP454S1350	LTP454S-1350	1	cu	khong-co-ratings	0			4			0
+LTP454S1360	LTP454S-1360	1	cu	khong-co-ratings	0			4			0
+LTP454S1364	LTP454S-1364	1	cu	khong-co-ratings	0			4			0
+LTP454S1476	LTP454S-1476	1	cu	khong-co-ratings	0			4			0
+LTP454S1640	LTP454S-1640	1	cu	khong-co-ratings	0			4			0
+LVI634C1	LVI634C1	1	cu	khong-co-ratings	0			6			0
+LVI634D1	LVI634D1	1	cu	khong-co-ratings	0			8			0
+LVI634E800KW	LVI634E-800kw	1	cu	khong-co-ratings	0			4			0
+LVI634E1	LVI634E1	1	cu	khong-co-ratings	0			8			0
+LVI634F1	LVI634F1	1	cu	khong-co-ratings	0			8			0
+LVI634G1	LVI634G1	1	cu	khong-co-ratings	0			8			0
+LVI6B	LVI6B	1	cu	khong-co-ratings	0			8			0
+LVSI804S	LVSI804S	1	cu	khong-co-ratings	0			9			0
+LVSI804T2	LVSI804T2	1	cu	khong-co-ratings	0			9			0
+LVSI804W	LVSI804W	1	cu	khong-co-ratings	0			8			0
+MA3114C1	MA3114C1	1	cu	khong-co-ratings	0			2			0
+MA3114E	MA3114E	1	cu	khong-co-ratings	0			2			0
+MA4114E	MA4114E	1	cu	khong-co-ratings	0			2			0
+MA4114ES4L1DC	MA4114E S4L1D-C	1	cu	khong-co-ratings	0			2			0
+MA4114FS4L1DD	MA4114F S4L1D-D	1	cu	khong-co-ratings	0			2			0
+MA5114BS4L1DG	MA5114B S4L1D-G	1	cu	khong-co-ratings	0			2			0
+MA5114CHCI544D	MA5114C HCI544D	1	cu	khong-co-ratings	0			2			0
+MA5114EHCI544F	MA5114E HCI544F	1	cu	khong-co-ratings	0			2			0
+MA5114FHCI544F	MA5114F HCI544F	1	cu	khong-co-ratings	0			2			0
+MA5114GS4L1DF	MA5114G S4L1D-F	1	cu	khong-co-ratings	0			2			0
+MA5114GS5L1DG	MA5114G S5L1D-G	1	cu	khong-co-ratings	0			2			0
+MA6014B	MA6014B	1	cu	khong-co-ratings	0			2			0
+MA6014C1	MA6014C1	1	cu	khong-co-ratings	0			2			0
+MBC100	MB-C100	1	cu	khong-co-ratings	0			13			0
+MBC120	MB-C120	1	cu	khong-co-ratings	0			13			0
+MBC18	MB-C18	1	cu	khong-co-ratings	0			13			0
+MBC24	MB-C24	1	cu	khong-co-ratings	0			13			0
+MBC260	MB-C260	1	cu	khong-co-ratings	0			13			0
+MBC380	MB-C380	1	cu	khong-co-ratings	0			12			0
+MBC400	MB-C400	1	cu	khong-co-ratings	0			12			0
+MBC45	MB-C45	1	cu	khong-co-ratings	0			13			0
+MBC475	MB-C475	1	cu	khong-co-ratings	0			13			0
+MBC80	MB-C80	1	cu	khong-co-ratings	0			11			0
+MBC96	MB-C96	1	cu	khong-co-ratings	0			13			0
+MP1404	MP-140-4	1	cu	khong-co-ratings	0			5			0
+MP2004	MP-200-4	1	cu	khong-co-ratings	0			0			0
+MP2204	MP-220-4	1	cu	khong-co-ratings	0			0			0
+MP2404A	MP-240-4A	1	cu	khong-co-ratings	0			8			0
+MP2504	MP-250-4	1	cu	khong-co-ratings	0			0			0
+MP2804	MP-280-4	1	cu	khong-co-ratings	0			0			0
+MP3204	MP-320-4	1	cu	khong-co-ratings	0			0			0
+MP3204A	MP-320-4A	1	cu	khong-co-ratings	0			5			0
+MP3504	MP-350-4	1	cu	khong-co-ratings	0			0			0
+MP3604A	MP-360-4A	1	cu	khong-co-ratings	0			8			0
+MP404	MP-40-4	1	cu	khong-co-ratings	0			5			0
+MP484	MP-48-4	1	cu	khong-co-ratings	0			8			0
+MP644	MP-64-4	1	cu	khong-co-ratings	0			8			0
+MP754	MP-75-4	1	cu	khong-co-ratings	0			7			0
+MPH10004	MP-H-1000-4	1	cu	khong-co-ratings	0			6			0
+MPH2804	MP-H-280-4	1	cu	khong-co-ratings	0			0			0
+MPH6004	MP-H-600-4	1	cu	khong-co-ratings	0			6			0
+MX13604	MX-1360-4	1	cu	khong-co-ratings	0			7			0
+MX15404	MX-1540-4	1	cu	khong-co-ratings	0			7			0
+MX18004	MX-1800-4	1	cu	khong-co-ratings	0			7			0
+MXH8004	MX-H-800-4	1	cu	khong-co-ratings	0			0			0
+MXH8304	MX-H-830-4	1	cu	khong-co-ratings	0			6			0
+NIANFENGFD7H4	NIANFENG FD7H-4	1	cu	khong-co-ratings	0			4			0
+NIANFENGNF184E	NIANFENG NF184E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184E	NIANFENG NFS184-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS184F	NIANFENG NFS184-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS224DS	NIANFENG NFS224-DS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS224GS	NIANFENG NFS224-GS	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274E	NIANFENG NFS274-E	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS274J	NIANFENG NFS274-J	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS7D	NIANFENG NFS7-D	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS7F	NIANFENG NFS7-F	1	cu	khong-co-ratings	0			4			0
+NIANFENGNFS7H	NIANFENG NFS7-H	1	cu	khong-co-ratings	0			4			0
+P086TII/149KW	P086TI-I/149KW	1	cu	khong-co-ratings	0			8			0
+P086TI/177KW	P086TI/177KW	1	cu	khong-co-ratings	0			8			0
+P126TIII/265KW	P126TI-II/265KW	1	cu	khong-co-ratings	0			8			0
+P158LEI/327KW	P158LE-I/327KW	1	cu	khong-co-ratings	0			8			0
+P158LE/363KW	P158LE/363KW	1	cu	khong-co-ratings	0			8			0
+P80LVSI804W	P80 LVSI804W	1	cu	khong-co-ratings	0			4			0
+P80LVSI804S	P80LVSI804S	1	cu	khong-co-ratings	0			4			0
+PI734E/1900KVA	PI 734E/1900KVA	1	cu	khong-co-ratings	0			9			0
+PI734F/2080KVA	PI 734F/2080KVA	1	cu	khong-co-ratings	0			9			0
+PI044E/10KVA	PI044E/10KVA	1	cu	khong-co-ratings	0			8			0
+PI044F/125KVA	PI044F/12.5KVA	1	cu	khong-co-ratings	0			8			0
+PI044G/15KVA	PI044G/15KVA	1	cu	khong-co-ratings	0			8			0
+PI044H/175KVA	PI044H/17.5KVA	1	cu	khong-co-ratings	0			8			0
+PI144D/20KVA	PI144D/20KVA	1	cu	khong-co-ratings	0			8			0
+PI144E/25KVA	PI144E/25KVA	1	cu	khong-co-ratings	0			8			0
+PI144F1	PI144F1	1	cu	khong-co-ratings	0			8			0
+PI144G/30KVA	PI144G/30KVA	1	cu	khong-co-ratings	0			8			0
+PI144J/40KVA	PI144J/40KVA	1	cu	khong-co-ratings	0			8			0
+PI144J1	PI144J1	1	cu	khong-co-ratings	0			8			0
+PI374A	PI374A	1	cu	khong-co-ratings	0			8			0
+PI374C	PI374C	1	cu	khong-co-ratings	0			8			0
+PI734	PI734	1	cu	khong-co-ratings	0			8			0
+PI734A/1260KVA	PI734A/1260KVA	1	cu	khong-co-ratings	0			9			0
+PI734B/1400KVA	PI734B/1400KVA	1	cu	khong-co-ratings	0			9			0
+PI734C/1550KVA	PI734C/1550KVA	1	cu	khong-co-ratings	0			9			0
+PI734E/1850KVA	PI734E/1850KVA	1	cu	khong-co-ratings	0			12			0
+PI734E1ORS7L1DJ4	PI734E1 OR S7L1D-J4	1	cu	khong-co-ratings	0			5			0
+PI734ES/1775KVA	PI734ES/1775KVA	1	cu	khong-co-ratings	0			9			0
+PI734G/2200KVA	PI734G/2200KVA	1	cu	khong-co-ratings	0			9			0
+PI734G/2250KVA	PI734G/2250KVA	1	cu	khong-co-ratings	0			13			0
+PI734G1	PI734G1	1	cu	khong-co-ratings	0			5			0
+PM144K	PM 144K	1	cu	khong-co-ratings	0			7			0
+PRO18LG/4	PRO18L G/4	1	moi		32	50/60	16	1			1
+PRO18SC/4	PRO18S C/4	1	moi		32	50/60	16	1			1
+PRO22MF/4	PRO22M F/4	1	moi		32	50/60	16	1			1
+PRO22SD/4	PRO22S D/4	1	moi		32	50/60	16	1			1
+PRO28MF/4	PRO28M F/4	1	moi		32	50/60	16	1			1
+PRO28SB/4	PRO28S B/4	1	moi		32	50/60	16	1			1
+PRO28SD/4	PRO28S D/4	1	moi		32	50/60	16	1			1
+PT144F	PT144F	1	cu	khong-co-ratings	0			4			0
+PT144G	PT144G	1	cu	khong-co-ratings	0			4			0
+QYI504B	QYI504B	1	cu	khong-co-ratings	0			4			0
+R1004	R-100-4	1	cu	khong-co-ratings	0			4			0
+R10004	R-1000-4	1	cu	khong-co-ratings	0			4			0
+R11004	R-1100-4	1	cu	khong-co-ratings	0			4			0
+R1204	R-120-4	1	cu	khong-co-ratings	0			4			0
+R12004	R-1200-4	1	cu	khong-co-ratings	0			4			0
+R13604	R-1360-4	1	cu	khong-co-ratings	0			4			0
+R15004	R-1500-4	1	cu	khong-co-ratings	0			4			0
+R1604	R-160-4	1	cu	khong-co-ratings	0			4			0
+R16004	R-1600-4	1	cu	khong-co-ratings	0			4			0
+R18004	R-1800-4	1	cu	khong-co-ratings	0			4			0
+R2004	R-200-4	1	cu	khong-co-ratings	0			4			0
+R20004	R-2000-4	1	cu	khong-co-ratings	0			4			0
+R22004	R-2200-4	1	cu	khong-co-ratings	0			4			0
+R24004	R-2400-4	1	cu	khong-co-ratings	0			4			0
+R2504	R-250-4	1	cu	khong-co-ratings	0			4			0
+R304	R-30-4	1	cu	khong-co-ratings	0			4			0
+R3004	R-300-4	1	cu	khong-co-ratings	0			4			0
+R3204	R-320-4	1	cu	khong-co-ratings	0			4			0
+R3604	R-360-4	1	cu	khong-co-ratings	0			4			0
+R404	R-40-4	1	cu	khong-co-ratings	0			4			0
+R4004	R-400-4	1	cu	khong-co-ratings	0			4			0
+R4504	R-450-4	1	cu	khong-co-ratings	0			4			0
+R504	R-50-4	1	cu	khong-co-ratings	0			4			0
+R5004	R-500-4	1	cu	khong-co-ratings	0			4			0
+R5504	R-550-4	1	cu	khong-co-ratings	0			4			0
+R6004	R-600-4	1	cu	khong-co-ratings	0			4			0
+R644	R-64-4	1	cu	khong-co-ratings	0			4			0
+R6404	R-640-4	1	cu	khong-co-ratings	0			4			0
+R7204	R-720-4	1	cu	khong-co-ratings	0			4			0
+R804	R-80-4	1	cu	khong-co-ratings	0			4			0
+R8004	R-800-4	1	cu	khong-co-ratings	0			4			0
+R9004	R-900-4	1	cu	khong-co-ratings	0			4			0
+RC224F	RC224F	1	cu	khong-co-ratings	0			4			0
+RC224G	RC224G	1	cu	khong-co-ratings	0			4			0
+RC224GL	RC224GL	1	cu	khong-co-ratings	0			4			0
+RC274C	RC274C	1	cu	khong-co-ratings	0			4			0
+RC274DL	RC274DL	1	cu	khong-co-ratings	0			4			0
+RC274EL	RC274EL	1	cu	khong-co-ratings	0			4			0
+RC274F	RC274F	1	cu	khong-co-ratings	0			4			0
+RC274K	RC274K	1	cu	khong-co-ratings	0			4			0
+RC444D	RC444D	1	cu	khong-co-ratings	0			4			0
+RC444F	RC444F	1	cu	khong-co-ratings	0			4			0
+RC444FS	RC444FS	1	cu	khong-co-ratings	0			4			0
+RC544C	RC544C	1	cu	khong-co-ratings	0			4			0
+RF15	RF-15	1	cu	khong-co-ratings	0			0			0
+S0L2G1(16KW)	S0L2-G1(16KW)	1	cu	khong-co-ratings	0			8			0
+S184G16	S184G16	1	cu	khong-co-ratings	0			9			0
+S184G20	S184G20	1	cu	khong-co-ratings	0			8			0
+S184G22	S184G22	1	cu	khong-co-ratings	0			8			0
+S1L2J	S1L2-J	1	moi		42	50/60	0	2			2
+S1L2Y1ALTERNATOR	S1L2-Y1Alternator	1	cu	khong-co-ratings	0			0			0
+S274G120	S274G120	1	cu	khong-co-ratings	0			9			0
+S4G	S4G	1	cu	khong-co-ratings	0			11			0
+S4L1D41	S4L1-D41	1	cu	khong-co-ratings	0			5			0
+S4L1DC	S4L1D-C	1	moi		45	50/60	0	5			4
+S4L1DD	S4L1D-D	1	moi		40	50/60	0	5			1
+S4L1DF	S4L1D-F	1	moi		45	50/60	0	5			2
+S4L1SE41	S4L1S-E41	1	cu	khong-co-ratings	0			2			0
+S54D	S54D	1	cu	khong-co-ratings	0			9			0
+S5E	S5E	1	cu	khong-co-ratings	0			10			0
+S5L1DC	S5L1D-C	1	moi		45	50/60	0	4			4
+S5L1DF	S5L1D-F	1	moi		35	50/60	0	5			2
+S5L1DG41(560KW)	S5L1D-G41(560KW)	1	cu	khong-co-ratings	0			8			0
+S5L1DH	S5L1D-H	1	moi		20	50/60	0	5			2
+S5L1SD4(440KW)	S5L1S-D4(440KW)	1	cu	khong-co-ratings	0			8			0
+S6E	S6E	1	cu	khong-co-ratings	0			9			0
+S6F	S6F	1	cu	khong-co-ratings	0			9			0
+S6G	S6G	1	cu	khong-co-ratings	0			9			0
+S6L1C41	S6L1-C41	1	cu	khong-co-ratings	0			9			0
+S6L1DC4(648KW)	S6L1D-C4(648KW)	1	cu	khong-co-ratings	0			8			0
+S6L1DD4(752KW)	S6L1D-D4(752KW)	1	cu	khong-co-ratings	0			8			0
+S6L1DE4(840KW)	S6L1D-E4(840KW)	1	cu	khong-co-ratings	0			8			0
+S6L1DE5	S6L1D-E5	1	cu	khong-co-ratings	0			5			0
+S6L1DF4(920KW)	S6L1D-F4(920KW)	1	cu	khong-co-ratings	0			8			0
+S6L1DG	S6L1DG	1	moi		60	50/60	0	11			3
+S6LIDE4	S6LID-E4	1	cu	khong-co-ratings	0			1			0
+S7L1DC4(1240KW)	S7L1D-C4(1240KW)	1	cu	khong-co-ratings	0			8			0
+S7L1DD4(1320KW)	S7L1D-D4(1320KW)	1	cu	khong-co-ratings	0			8			0
+S7L1DF4(1520KW)	S7L1D-F4(1520KW)	1	cu	khong-co-ratings	0			8			0
+S7L1DG4(1664KW)	S7L1D-G4(1664KW)	1	cu	khong-co-ratings	0			8			0
+SA16416	SA164-16	1	cu	khong-co-ratings	0			6			0
+SA18420	SA184-20	1	cu	khong-co-ratings	0			6			0
+SA18424	SA184-24	1	cu	khong-co-ratings	0			7			0
+SA184336	SA184-33.6	1	cu	khong-co-ratings	0			6			0
+SA18436	SA184-36	1	cu	khong-co-ratings	0			7			0
+SA22454	SA224-54	1	cu	khong-co-ratings	0			6			0
+SA22460	SA224-60	1	cu	khong-co-ratings	0			6			0
+SA22465	SA224-65	1	cu	khong-co-ratings	0			6			0
+SA22470	SA224-70	1	cu	khong-co-ratings	0			6			0
+SA22490	SA224-90	1	cu	khong-co-ratings	0			7			0
+SA22496	SA224-96	1	cu	khong-co-ratings	0			6			0
+SA274120	SA274-120	1	cu	khong-co-ratings	0			6			0
+SA274134	SA274-134	1	cu	khong-co-ratings	0			7			0
+SA274168	SA274-168	1	cu	khong-co-ratings	0			7			0
+SA274180	SA274-180	1	cu	khong-co-ratings	0			7			0
+SA314288	SA314-288	1	cu	khong-co-ratings	0			7			0
+SA314336	SA314-336	1	cu	khong-co-ratings	0			7			0
+SA314360	SA314-360	1	cu	khong-co-ratings	0			7			0
+SA314432	SA314-432	1	cu	khong-co-ratings	0			6			0
+SA354480	SA354-480	1	cu	khong-co-ratings	0			7			0
+SA354540	SA354-540	1	cu	khong-co-ratings	0			6			0
+SA354576	SA354-576	1	cu	khong-co-ratings	0			7			0
+SA354600	SA354-600	1	cu	khong-co-ratings	0			6			0
+SA354672	SA354-672	1	cu	khong-co-ratings	0			7			0
+SA354720	SA354-720	1	cu	khong-co-ratings	0			7			0
+SA404874	SA404-874	1	cu	khong-co-ratings	0			6			0
+SAL164D2	SAL164D2	1	cu	khong-co-ratings	0			4			0
+SAL184A1	SAL184A1	1	cu	khong-co-ratings	0			4			0
+SAL184B1	SAL184B1	1	cu	khong-co-ratings	0			4			0
+SAL184C2	SAL184C2	1	cu	khong-co-ratings	0			4			0
+SAL184D2	SAL184D2	1	cu	khong-co-ratings	0			4			0
+SAL184E3	SAL184E3	1	cu	khong-co-ratings	0			4			0
+SAL184G	SAL184G	1	cu	khong-co-ratings	0			4			0
+SAL224C1	SAL224C1	1	cu	khong-co-ratings	0			4			0
+SAL224E2	SAL224E2	1	cu	khong-co-ratings	0			4			0
+SAL224H4	SAL224H4	1	cu	khong-co-ratings	0			4			0
+SAL224L5	SAL224L5	1	cu	khong-co-ratings	0			4			0
+SAL274C2	SAL274C2	1	cu	khong-co-ratings	0			4			0
+SC274DS	SC274DS	1	cu	khong-co-ratings	0			5			0
+SC314G300D7	SC314G300D7	1	cu	khong-co-ratings	0			13			0
+SG224D	SG224D	1	cu	khong-co-ratings	0			5			0
+SG224F	SG224F	1	cu	khong-co-ratings	0			4			0
+SG274F	SG274F	1	cu	khong-co-ratings	0			4			0
+SG354CL	SG354CL	1	cu	khong-co-ratings	0			4			0
+SG354ES	SG354ES	1	cu	khong-co-ratings	0			4			0
+SG354F	SG354F	1	cu	khong-co-ratings	0			5			0
+SG454C	SG454C	1	cu	khong-co-ratings	0			4			0
+SG454D	SG454D	1	cu	khong-co-ratings	0			4			0
+SLW60	SLW-60	1	cu	khong-co-ratings	0			8			0
+SLW88	SLW-8.8	1	cu	khong-co-ratings	0			8			0
+SOL2P1	SOL2-P1	1	cu	khong-co-ratings	0			4			0
+gordon-power|ST10	ST-10	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST10	ST-10	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST10	ST-10	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST10	ST-10	1	cu	khong-co-ratings	0			1			0
+yingtai-jiangsu|ST10	ST-10	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST12	ST-12	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST12	ST-12	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST12	ST-12	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST12	ST-12	1	cu	khong-co-ratings	0			1			0
+yingtai-jiangsu|ST12	ST-12	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST15	ST-15	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST15	ST-15	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST15	ST-15	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST15	ST-15	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST2	ST-2	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST2	ST-2	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST2	ST-2	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST2	ST-2	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST20	ST-20	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST20	ST-20	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST20	ST-20	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST20	ST-20	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST24	ST-24	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST24	ST-24	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST24	ST-24	1	cu	khong-co-ratings	0			1			0
+yingtai-jiangsu|ST24	ST-24	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST3	ST-3	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST3	ST-3	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST3	ST-3	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST3	ST-3	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST30	ST-30	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST30	ST-30	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST40	ST-40	1	cu	khong-co-ratings	0			2			0
+gordon-power|ST5	ST-5	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST5	ST-5	1	cu	khong-co-ratings	0			1			0
+landtop-fuzhou|ST5	ST-5	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST5	ST-5	1	cu	khong-co-ratings	0			1			0
+yingtai-jiangsu|ST5	ST-5	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST50	ST-50	1	cu	khong-co-ratings	0			2			0
+gordon-power|ST75	ST-7.5	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|ST75	ST-7.5	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|ST75	ST-7.5	1	cu	khong-co-ratings	0			1			0
+gordon-power|ST8	ST-8	1	cu	khong-co-ratings	0			2			0
+STAFMORD224E	STAFMORD 224E	1	cu	khong-co-ratings	0			12			0
+STAFMORDLVI634E	STAFMORD LVI634E	1	cu	khong-co-ratings	0			12			0
+STAFMORDLVI634G/1250KVA	STAFMORD LVI634G/1250KVA	1	cu	khong-co-ratings	0			12			0
+STAFMORDPI144D	STAFMORD PI144D	1	cu	khong-co-ratings	0			11			0
+STAFMORDUCI224D	STAFMORD UCI224D	1	cu	khong-co-ratings	0			12			0
+gordon-power|STC10	STC-10	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC10	STC-10	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC10	STC-10	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC10	STC-10	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC10	STC-10	1	cu	khong-co-ratings	0			2			0
+STC104	STC-10-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC12	STC-12	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC12	STC-12	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC12	STC-12	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC12	STC-12	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC12	STC-12	1	cu	khong-co-ratings	0			2			0
+STC124	STC-12-4	1	cu	khong-co-ratings	0			7			0
+STC1204	STC-120-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC15	STC-15	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC15	STC-15	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC15	STC-15	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC15	STC-15	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC15	STC-15	1	cu	khong-co-ratings	0			2			0
+STC154	STC-15-4	1	cu	khong-co-ratings	0			6			0
+STC1504	STC-150-4	1	cu	khong-co-ratings	0			6			0
+STC16	STC-16	1	cu	khong-co-ratings	0			2			0
+gordon-power|STC2	STC-2	1	cu	khong-co-ratings	0			2			0
+gordon-power|STC20	STC-20	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC20	STC-20	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC20	STC-20	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC20	STC-20	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC20	STC-20	1	cu	khong-co-ratings	0			2			0
+STC204	STC-20-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC24	STC-24	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC24	STC-24	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC24	STC-24	1	cu	khong-co-ratings	0			2			0
+STC244	STC-24-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC3	STC-3	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC3	STC-3	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC3	STC-3	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC3	STC-3	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC3	STC-3	1	cu	khong-co-ratings	0			2			0
+gordon-power|STC30	STC-30	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC30	STC-30	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC30	STC-30	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC30	STC-30	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC30	STC-30	1	cu	khong-co-ratings	0			2			0
+STC304	STC-30-4	1	cu	khong-co-ratings	0			5			0
+gordon-power|STC40	STC-40	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC40	STC-40	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC40	STC-40	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC40	STC-40	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC40	STC-40	1	cu	khong-co-ratings	0			2			0
+STC404	STC-40-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC5	STC-5	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC5	STC-5	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC5	STC-5	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC5	STC-5	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC5	STC-5	1	cu	khong-co-ratings	0			2			0
+STC54	STC-5-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC50	STC-50	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC50	STC-50	1	cu	khong-co-ratings	0			2			0
+landtop-fuzhou|STC50	STC-50	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|STC50	STC-50	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC50	STC-50	1	cu	khong-co-ratings	0			2			0
+STC504	STC-50-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC64	STC-64	1	cu	khong-co-ratings	0			2			0
+keliang-fuan|STC64	STC-64	1	cu	khong-co-ratings	0			2			0
+STC644	STC-64-4	1	cu	khong-co-ratings	0			7			0
+shengfeng-fuan|STC75	STC-7.5	1	cu	khong-co-ratings	0			2			0
+xinhengxin-fujian|STC75	STC-7.5	1	cu	khong-co-ratings	0			2			0
+STC754	STC-75-4	1	cu	khong-co-ratings	0			7			0
+gordon-power|STC8	STC-8	1	cu	khong-co-ratings	0			2			0
+STC84	STC-8-4	1	cu	khong-co-ratings	0			7			0
+STC904	STC-90-4	1	cu	khong-co-ratings	0			7			0
+yingtai-jiangsu|STC10	STC10	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC100	STC100	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC12	STC12	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC120	STC120	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC15	STC15	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC20	STC20	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC24	STC24	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC30	STC30	1	cu	khong-co-ratings	0			2			0
+STC36	STC36	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC40	STC40	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC5	STC5	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC50	STC50	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC64	STC64	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|STC90	STC90	1	cu	khong-co-ratings	0			2			0
+SYA164A	SY-A 164A	1	cu	khong-co-ratings	0			2			0
+SYA314ES	SY-A 314ES	1	cu	khong-co-ratings	0			2			0
+SYA454D	SY-A 454D	1	cu	khong-co-ratings	0			2			0
+SYA454E	SY-A 454E	1	cu	khong-co-ratings	0			2			0
+SYA454F	SY-A 454F	1	cu	khong-co-ratings	0			2			0
+TALA49A	TAL A49 A	1	cu	khong-co-ratings	0			5			0
+TALA4973F	TAL A4973 F	1	cu	khong-co-ratings	0			5			0
+TAL44B	TAL-44-B	1	cu	khong-co-ratings	0			1			0
+TAL44D	TAL-44-D	1	cu	khong-co-ratings	0			1			0
+TAL473F	TAL-473-F	1	cu	khong-co-ratings	0			4			0
+TALA47D	TAL-A47-D	1	cu	khong-co-ratings	0			1			0
+TALA49B1	TAL-A49-B1	1	cu	khong-co-ratings	0			2			0
+TAL040B	TAL040B	1	moi		40	50/60	0	1			1
+TAL040C	TAL040C	1	moi		40	50/60	0	1			0
+TAL042G	TAL042G	1	moi		40	50/60	0	1			1
+TAL046E	TAL046E	1	moi		43	50/60	0	1			1
+TCU428G	TCU428G	1	cu	khong-co-ratings	0			6			0
+TCU468C	TCU468C	1	cu	khong-co-ratings	0			6			0
+TFW1004	TFW-100-4	1	cu	khong-co-ratings	0			6			0
+TFW1204	TFW-120-4	1	cu	khong-co-ratings	0			6			0
+TFW1504	TFW-150-4	1	cu	khong-co-ratings	0			6			0
+TFW754	TFW-75-4	1	cu	khong-co-ratings	0			6			0
+TFW904	TFW-90-4	1	cu	khong-co-ratings	0			6			0
+shengfeng-fuan|TFW210	TFW2-10	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2100	TFW2-100	1	cu	khong-co-ratings	0			2			0
+TFW21004A	TFW2-100-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW21000	TFW2-1000	1	cu	khong-co-ratings	0			2			0
+TFW210004A	TFW2-1000-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW212	TFW2-12	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2120	TFW2-120	1	cu	khong-co-ratings	0			2			0
+TFW212004A	TFW2-1200-4A	1	cu	khong-co-ratings	0			8			0
+TFW21404A	TFW2-140-4A	1	cu	khong-co-ratings	0			8			0
+TFW214004	TFW2-1400-4	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2150	TFW2-150	1	cu	khong-co-ratings	0			2			0
+TFW21504A	TFW2-150-4A	1	cu	khong-co-ratings	0			8			0
+TFW215004	TFW2-1500-4	1	cu	khong-co-ratings	0			8			0
+TFW215004A	TFW2-1500-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW216	TFW2-16	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2160	TFW2-160	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2180	TFW2-180	1	cu	khong-co-ratings	0			2			0
+TFW218004	TFW2-1800-4	1	cu	khong-co-ratings	0			8			0
+TFW218004A	TFW2-1800-4A	1	cu	khong-co-ratings	0			8			0
+TFW219004	TFW2-1900-4	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW220	TFW2-20	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2200	TFW2-200	1	cu	khong-co-ratings	0			2			0
+TFW22004A	TFW2-200-4A	1	cu	khong-co-ratings	0			8			0
+TFW220004A	TFW2-2000-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2220	TFW2-220	1	cu	khong-co-ratings	0			2			0
+TFW222004	TFW2-2200-4	1	cu	khong-co-ratings	0			8			0
+TFW222004A	TFW2-2200-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW224	TFW2-24	1	cu	khong-co-ratings	0			2			0
+TFW224004	TFW2-2400-4	1	cu	khong-co-ratings	0			7			0
+shengfeng-fuan|TFW2250	TFW2-250	1	cu	khong-co-ratings	0			2			0
+TFW22504A	TFW2-250-4A	1	cu	khong-co-ratings	0			7			0
+TFW225004	TFW2-2500-4	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2280	TFW2-280	1	cu	khong-co-ratings	0			2			0
+TFW22804A	TFW2-280-4A	1	cu	khong-co-ratings	0			7			0
+shengfeng-fuan|TFW230	TFW2-30	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2300	TFW2-300	1	cu	khong-co-ratings	0			2			0
+TFW23004A	TFW2-300-4A	1	cu	khong-co-ratings	0			7			0
+shengfeng-fuan|TFW2320	TFW2-320	1	cu	khong-co-ratings	0			2			0
+TFW23204A	TFW2-320-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2350	TFW2-350	1	cu	khong-co-ratings	0			2			0
+TFW23504	TFW2-350-4	1	cu	khong-co-ratings	0			8			0
+TFW23504A	TFW2-350-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW240	TFW2-40	1	cu	khong-co-ratings	0			2			0
+TFW2404A	TFW2-40-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2400	TFW2-400	1	cu	khong-co-ratings	0			2			0
+TFW24004A	TFW2-400-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2420	TFW2-420	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2450	TFW2-450	1	cu	khong-co-ratings	0			2			0
+TFW24504	TFW2-450-4	1	cu	khong-co-ratings	0			8			0
+TFW24504A	TFW2-450-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW250	TFW2-50	1	cu	khong-co-ratings	0			2			0
+TFW2504A	TFW2-50-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2500	TFW2-500	1	cu	khong-co-ratings	0			2			0
+TFW25004	TFW2-500-4	1	cu	khong-co-ratings	0			8			0
+TFW25004A	TFW2-500-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2520	TFW2-520	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW2550	TFW2-550	1	cu	khong-co-ratings	0			2			0
+TFW25504A	TFW2-550-4A	1	cu	khong-co-ratings	0			8			0
+TFW2604A	TFW2-60-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2600	TFW2-600	1	cu	khong-co-ratings	0			2			0
+TFW26004	TFW2-600-4	1	cu	khong-co-ratings	0			8			0
+TFW26004A	TFW2-600-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW264	TFW2-64	1	cu	khong-co-ratings	0			2			0
+TFW26504A	TFW2-650-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2720	TFW2-720	1	cu	khong-co-ratings	0			2			0
+shengfeng-fuan|TFW275	TFW2-75	1	cu	khong-co-ratings	0			2			0
+TFW2754A	TFW2-75-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2750	TFW2-750	1	cu	khong-co-ratings	0			2			0
+TFW27504A	TFW2-750-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW2800	TFW2-800	1	cu	khong-co-ratings	0			2			0
+TFW28004A	TFW2-800-4A	1	cu	khong-co-ratings	0			8			0
+shengfeng-fuan|TFW290	TFW2-90	1	cu	khong-co-ratings	0			2			0
+TFW2904A	TFW2-90-4A	1	cu	khong-co-ratings	0			8			0
+yihua-fujian|TFX10	TFX-10	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX12	TFX-12	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX120	TFX-120	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX150	TFX-150	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX16	TFX-16	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX20	TFX-20	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX24	TFX-24	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX30	TFX-30	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX40	TFX-40	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX50	TFX-50	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX64	TFX-64	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX75	TFX-75	1	cu	khong-co-ratings	0			2			0
+yihua-fujian|TFX90	TFX-90	1	cu	khong-co-ratings	0			2			0
+TG164S11	TG164S-11	1	cu	khong-co-ratings	0			4			0
+TG164S13	TG164S-13	1	cu	khong-co-ratings	0			4			0
+TG164S7	TG164S-7	1	cu	khong-co-ratings	0			4			0
+TG164S9	TG164S-9	1	cu	khong-co-ratings	0			4			0
+TG184S16	TG184S-16	1	cu	khong-co-ratings	0			4			0
+TG184S18	TG184S-18	1	cu	khong-co-ratings	0			4			0
+TG184S20	TG184S-20	1	cu	khong-co-ratings	0			4			0
+TG184S24	TG184S-24	1	cu	khong-co-ratings	0			4			0
+TG184S25	TG184S-25	1	cu	khong-co-ratings	0			4			0
+TG184S30	TG184S-30	1	cu	khong-co-ratings	0			4			0
+TG184S32	TG184S-32	1	cu	khong-co-ratings	0			4			0
+TG224S40	TG224S-40	1	cu	khong-co-ratings	0			4			0
+TG224S44	TG224S-44	1	cu	khong-co-ratings	0			4			0
+TG224S50	TG224S-50	1	cu	khong-co-ratings	0			4			0
+TG224S60	TG224S-60	1	cu	khong-co-ratings	0			4			0
+TGI164S7	TGI164S7	1	cu	khong-co-ratings	0			8			0
+TGI164S8	TGI164S8	1	cu	khong-co-ratings	0			5			0
+TGI184S20	TGI184S-20	1	cu	khong-co-ratings	0			7			0
+TGI184S22	TGI184S-22	1	cu	khong-co-ratings	0			0			0
+TGI184S32	TGI184S-32	1	cu	khong-co-ratings	0			0			0
+TGI184S25	TGI184S25	1	cu	khong-co-ratings	0			8			0
+TGI274S120	TGI274S120	1	cu	khong-co-ratings	0			11			0
+TGI314S280	TGI314S-280	1	cu	khong-co-ratings	0			7			0
+TGI314S320	TGI314S-320	1	cu	khong-co-ratings	0			7			0
+TGI314S250	TGI314S250	1	cu	khong-co-ratings	0			13			0
+TGI354S360	TGI354S-360	1	cu	khong-co-ratings	0			8			0
+lanzhou-electric|TZH180S4TH	TZH-180S4-TH	1	cu	khong-co-ratings	0			2			0
+lanzhou-electric|TZH200AA4TH	TZH-200AA4-TH	1	cu	khong-co-ratings	0			2			0
+lanzhou-electric|TZH225L4TH	TZH-225L4-TH	1	cu	khong-co-ratings	0			2			0
+UI224D	U I224D	1	cu	khong-co-ratings	0			8			0
+UI224E	U I224E	1	cu	khong-co-ratings	0			8			0
+UI224F	U I224F	1	cu	khong-co-ratings	0			8			0
+UI224G	U I224G	1	cu	khong-co-ratings	0			8			0
+UI274	U I274	1	cu	khong-co-ratings	0			8			0
+UI274D	U I274D	1	cu	khong-co-ratings	0			8			0
+UI274E	U I274E	1	cu	khong-co-ratings	0			8			0
+UI274F	U I274F	1	cu	khong-co-ratings	0			8			0
+UI274G	U I274G	1	cu	khong-co-ratings	0			8			0
+UI274H	U I274H	1	cu	khong-co-ratings	0			8			0
+UI274J	U I274J	1	cu	khong-co-ratings	0			8			0
+UC274ES	UC274ES	1	cu	khong-co-ratings	0			4			0
+UCDI274H1	UCDI 274H1	1	cu	khong-co-ratings	0			2			0
+UCDI274F1	UCDI274F1	1	cu	khong-co-ratings	0			5			0
+UCDI274J(184KW)	UCDI274J(184KW)	1	cu	khong-co-ratings	0			7			0
+UCDI274K14	UCDI274K14	1	cu	khong-co-ratings	0			9			0
+UCI274ES1	UCI 274ES1	1	cu	khong-co-ratings	0			2			0
+UCI444E	UCI 444 E	1	cu	khong-co-ratings	0			8			0
+UCI224D/50KVA	UCI224D/50KVA	1	cu	khong-co-ratings	0			8			0
+UCI224D1	UCI224D1	1	cu	khong-co-ratings	0			5			0
+UCI224D14	UCI224D14	1	cu	khong-co-ratings	0			10			0
+UCI224E(48KW)	UCI224E(48KW)	1	cu	khong-co-ratings	0			8			0
+UCI224E1	UCI224E1	1	cu	khong-co-ratings	0			5			0
+UCI224E14	UCI224E14	1	cu	khong-co-ratings	0			8			0
+UCI224F(58KW)	UCI224F(58KW)	1	cu	khong-co-ratings	0			8			0
+UCI224G(68KW)	UCI224G(68KW)	1	cu	khong-co-ratings	0			8			0
+UCI224G14	UCI224G14	1	cu	khong-co-ratings	0			8			0
+UCI244F	UCI244F	1	cu	khong-co-ratings	0			8			0
+UCI274D14	UCI274D14	1	cu	khong-co-ratings	0			8			0
+UCI274E(112KW)	UCI274E(112KW)	1	cu	khong-co-ratings	0			8			0
+UCI274E14	UCI274E14	1	cu	khong-co-ratings	0			10			0
+UCI274ES14	UCI274ES14	1	cu	khong-co-ratings	0			8			0
+UCI274F(128KW)	UCI274F(128KW)	1	cu	khong-co-ratings	0			9			0
+UCI274G14	UCI274G14	1	cu	khong-co-ratings	0			8			0
+UCI274H(160KW)	UCI274H(160KW)	1	cu	khong-co-ratings	0			8			0
+UCI274H14	UCI274H14	1	cu	khong-co-ratings	0			8			0
+WHI164B	WHI164B	1	cu	khong-co-ratings	0			8			0
+WHI164C	WHI164C	1	cu	khong-co-ratings	0			8			0
+WHI184ES	WHI184ES	1	cu	khong-co-ratings	0			8			0
+WHI184F	WHI184F	1	cu	khong-co-ratings	0			8			0
+WHI184G	WHI184G	1	cu	khong-co-ratings	0			8			0
+WHI184H	WHI184H	1	cu	khong-co-ratings	0			8			0
+WHI224D	WHI224D	1	cu	khong-co-ratings	0			7			0
+WHI224E	WHI224E	1	cu	khong-co-ratings	0			8			0
+WHI224F	WHI224F	1	cu	khong-co-ratings	0			8			0
+WHI274C	WHI274C	1	cu	khong-co-ratings	0			8			0
+WHI274D	WHI274D	1	cu	khong-co-ratings	0			8			0
+WHI274E	WHI274E	1	cu	khong-co-ratings	0			8			0
+WHI274ES	WHI274ES	1	cu	khong-co-ratings	0			8			0
+WHI274F	WHI274F	1	cu	khong-co-ratings	0			8			0
+WHI274G	WHI274G	1	cu	khong-co-ratings	0			7			0
+WHI274H	WHI274H	1	cu	khong-co-ratings	0			8			0
+WHI274J	WHI274J	1	cu	khong-co-ratings	0			8			0
+WHI274K	WHI274K	1	cu	khong-co-ratings	0			8			0
+WHI4D	WHI4D	1	cu	khong-co-ratings	0			8			0
+WHI4F	WHI4F	1	cu	khong-co-ratings	0			8			0
+WHI4FS	WHI4FS	1	cu	khong-co-ratings	0			8			0
+WHI4G	WHI4G	1	cu	khong-co-ratings	0			8			0
+WHI5C	WHI5C	1	cu	khong-co-ratings	0			8			0
+WHI5D	WHI5D	1	cu	khong-co-ratings	0			8			0
+WHI5ES	WHI5ES	1	cu	khong-co-ratings	0			8			0
+WHI5F	WHI5F	1	cu	khong-co-ratings	0			8			0
+WHI5FS	WHI5FS	1	cu	khong-co-ratings	0			8			0
+WHI6B	WHI6B	1	cu	khong-co-ratings	0			8			0
+WHI6C	WHI6C	1	cu	khong-co-ratings	0			7			0
+WHI6D	WHI6D	1	cu	khong-co-ratings	0			7			0
+WHI6E	WHI6E	1	cu	khong-co-ratings	0			7			0
+WHI6G	WHI6G	1	cu	khong-co-ratings	0			7			0
+WR184E	WR184E	1	cu	khong-co-ratings	0			4			0
+WR274ELL	WR274ELL	1	cu	khong-co-ratings	0			4			0
+WR274F	WR274F	1	cu	khong-co-ratings	0			4			0
+WR444D	WR444D	1	cu	khong-co-ratings	0			4			0
+WR734H	WR734H	1	cu	khong-co-ratings	0			4			0
+WR734J	WR734J	1	cu	khong-co-ratings	0			4			0
+WR734K	WR734K	1	cu	khong-co-ratings	0			4			0
+WT164D	WT-164D	1	cu	khong-co-ratings	0			15			0
+WT184E	WT-184E	1	cu	khong-co-ratings	0			8			0
+WT184HS	WT-184HS	1	cu	khong-co-ratings	0			8			0
+WT224B	WT-224B	1	cu	khong-co-ratings	0			8			0
+WT274DS	WT-274DS	1	cu	khong-co-ratings	0			8			0
+WTC4C	WT-C4C	1	cu	khong-co-ratings	0			8			0
+WTC4F	WT-C4F	1	cu	khong-co-ratings	0			8			0
+WTC5ES	WT-C5ES	1	cu	khong-co-ratings	0			8			0
+WTC5FS	WT-C5FS	1	cu	khong-co-ratings	0			8			0
+WTLV6G	WT-LV6G	1	cu	khong-co-ratings	0			7			0
+WTPI7A	WT-PI7A	1	cu	khong-co-ratings	0			7			0
+WTPI7C	WT-PI7C	1	cu	khong-co-ratings	0			7			0
+WT164G108	WT164G10.8	1	cu	khong-co-ratings	0			0			0
+WT184G32	WT184G32	1	cu	khong-co-ratings	0			4			0
+WT224G40	WT224G40	1	cu	khong-co-ratings	0			4			0
+WT224G45	WT224G45	1	cu	khong-co-ratings	0			4			0
+WT224G68	WT224G68	1	cu	khong-co-ratings	0			4			0
+WT444D	WT444D	1	moi		32	50/60	0	4			4
+WT444E	WT444E	1	moi		32	50/60	0	4			2
+WT444F	WT444F	1	moi		32	50/60	0	4			0
+WT544D	WT544D	1	moi		32	50/60	0	2			2
+WT544E	WT544E	1	moi		32	50/60	0	4			2
+WT544F	WT544F	1	moi		32	50/60	0	4			3
+WT544G	WT544G	1	cu	khong-co-ratings	0			4			0
+WT634C	WT634C	1	cu	khong-co-ratings	0			4			0
+WT634F	WT634F	1	cu	khong-co-ratings	0			4			0
+xinhengxin-fujian|XHX10	XHX-10	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX100	XHX-100	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX1000	XHX-1000	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX112	XHX-112	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX12	XHX-12	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX128	XHX-128	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX13	XHX-13	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX144	XHX-144	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX15	XHX-15	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX150	XHX-150	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX16	XHX-16	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX160	XHX-160	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX18	XHX-18	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX180	XHX-180	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX20	XHX-20	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX200	XHX-200	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX22	XHX-22	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX24	XHX-24	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX240	XHX-240	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX25	XHX-25	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX260	XHX-260	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX280	XHX-280	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX30	XHX-30	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX304	XHX-304	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX320	XHX-320	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX34	XHX-34	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX40	XHX-40	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX400	XHX-400	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX450	XHX-450	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX48	XHX-48	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX500	XHX-500	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX550	XHX-550	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX58	XHX-58	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX65	XHX-6.5	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX600	XHX-600	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX640	XHX-640	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX68	XHX-68	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX75	XHX-7.5	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX728	XHX-728	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX80	XHX-80	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX800	XHX-800	1	cu	khong-co-ratings	0			1			0
+xinhengxin-fujian|XHX912	XHX-91.2	1	cu	khong-co-ratings	0			1			0
+XSA200	XSA-200	1	cu	khong-co-ratings	0			3			0
+XSA300	XSA-300	1	cu	khong-co-ratings	0			3			0
+YTW6304	YTW-630-4	1	cu	khong-co-ratings	0			7			0
+YTW8504	YTW-850-4	1	cu	khong-co-ratings	0			7			0
+yingtai-jiangsu|YTW1000	YTW1000	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1008	YTW1008	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW11	YTW11	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1120	YTW1120	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1240	YTW1240	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW13	YTW13	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1320	YTW1320	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1520	YTW1520	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1664	YTW1664	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW1760	YTW1760	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW18	YTW18	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW200	YTW200	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW2000	YTW2000	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW2200	YTW2200	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW235	YTW235	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW2500	YTW2500	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW268	YTW268	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW300	YTW300	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW3000	YTW3000	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW400	YTW400	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW440	YTW440	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW488	YTW488	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW536	YTW536	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW65	YTW6.5	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW600	YTW600	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW640	YTW640	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW728	YTW728	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW800	YTW800	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW9	YTW9	1	cu	khong-co-ratings	0			2			0
+yingtai-jiangsu|YTW904	YTW904	1	cu	khong-co-ratings	0			2			0
+ZL274K	ZL274K	1	cu	khong-co-ratings	0			7			0
+ZL314E	ZL314E	1	cu	khong-co-ratings	0			7			0
+ZL314F	ZL314F	1	cu	khong-co-ratings	0			7			0
+ZL354C	ZL354C	1	cu	khong-co-ratings	0			7			0
+ZL354D	ZL354D	1	cu	khong-co-ratings	0			7			0
+ZL354E	ZL354E	1	cu	khong-co-ratings	0			7			0
+ZL354F	ZL354F	1	cu	khong-co-ratings	0			7			0
+ZL404C	ZL404C	1	cu	khong-co-ratings	0			7			0
+ZL404D	ZL404D	1	cu	khong-co-ratings	0			7			0
+ZL404E	ZL404E	1	cu	khong-co-ratings	0			7			0
+ZL404F	ZL404F	1	cu	khong-co-ratings	0			7			0
