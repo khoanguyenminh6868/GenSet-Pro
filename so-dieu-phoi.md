@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**02/12 04:35Z UTC: PHÂN LOẠI 67 CA SAI XONG** (nghiem-thu/gia-tri-sai-67.md + tsv, main 9a50a9e4; điều phối tự đếm TSV khớp: (1) lỗi bộ đọc 3 / (2) có số đúng 3 / (3) để tab 27 / (4) đã để lại có chủ đích 34); phiên đã đóng. CHỜ KHOA: Q1 3 fixspec depco (V3300 bore, LR4B5-D bore, WP12D317E201 cyl; đề xuất có); Q2 trang chị em cùng NCC làm căn cứ thứ hai cho 12 ca (đề xuất không); Q3 giao phiên sửa 3 lỗi bộ đọc (đề xuất có). Q-a #1313 changchai 4G33 (đề xuất giữ).
+
 **02/12 04:31Z UTC:** gan-theo-vi-tri-cot = PR nháp #1313 (8b55919b; 28 bảng / 12 NCC, 59 đổi / 9 mất, build 2 khoá đổi số thắng; thêm ngoài brief ngoại lệ changchai n2003 4G33 để giữ CHANGCHAI_COT, câu Q-a chờ Khoa, đề xuất giữ); phiên tác giả đã đóng; soát độc lập máy Opus session_011tAj4PXqjkCsMskoz8yYTF → nghiem-thu/soat-1313.md; đạt → đo top 30 cloud. Supplier publish 1e24892b (#1312) THÀNH CÔNG. PR #1314 màn BĐK đã mở (cloud session_011tAj4SZS4h64XqYiWLgQ7J chưa ghi trạng thái). Cloud winding = session_011tAj4Mxy37pxpzbrWcj16c.
 
 **02/12 04:19Z UTC: KHOA 'A'** → winding + tờ hãng TAL + gộp ≤ 1 % + raw 9 dòng: cloud Opus (xem id dòng sau) → PR nháp, nghiem-thu/ban-chuan-winding.md, trang-thai/ban-chuan-winding.md; xong → soát độc lập (máy, Opus) → merge → Supplier publish.
