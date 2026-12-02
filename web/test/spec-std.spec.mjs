@@ -211,3 +211,76 @@ test.describe("cùng dấu, mã đọc khớp", () => {
     expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(["full", "head"]);
   });
 });
+
+// ---------- Đầu phát: định mức theo điện áp (man-thong-so-dau-phat) ----------
+// TGI184S16: 50 Hz hai điện áp + một dòng không ghi chế độ + một giá trị một nguồn; 60 Hz một dòng; nguồn không ghi cách nối / nhiệt độ môi
+// trường / hiệu suất của dòng nào cũng được. UCI274G có một dòng hỏng (kVA là chữ) nên giữ đường cũ cho cả model. TG184S16 có 30 dòng (thu gọn).
+const rt = (voltage, hz, duty, kva, kw, extra = {}) => ({ value: { voltage, connection: null, phases: 3, hz, duty, insulation_rise: "125/40°C", kva, kw, efficiency_pct: null, ...extra }, suppliers: 2 });
+const many = Array.from({ length: 30 }, (_, i) => rt(380 + i, 50, "continuous", 100 + i, 80 + i));
+const ALT = { alternator: [
+  { id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null, fields: { ratings: [
+    rt(415, 50, "standby", 440, 352), rt(380, 50, "continuous", 400, 320, { efficiency_pct: 93.5 }), rt(380, 50, null, 410, null), rt(400, 60, "continuous", 380, 304),
+    { value: { voltage: 440, connection: null, phases: 3, hz: 50, duty: "continuous", insulation_rise: "H/125 K", ambient_c: 40, kva: 135, kw: null, efficiency_pct: null }, suppliers: 0, origin: "one-source" }] } },
+  { id: "alternator:UCI274G", key: "UCI274G", hash: "a2", model: "UCI274G", make: null, fields: { ratings: [rt(400, 50, "continuous", 200, 160), { value: { voltage: 400, hz: 50, phases: 3, duty: "continuous", kva: "200" }, suppliers: 1 }] } },
+  { id: "alternator:TG184S16", key: "TG184S16", hash: "a3", model: "TG184S16", make: null, fields: { ratings: many } },
+] };
+test.describe("đầu phát có định mức theo bản chuẩn", () => {
+  test.use({ patch: { specstd: ALT } });
+  test("bảng mỗi dòng một điện áp, điều kiện null là 'nguồn không ghi'; số cũ giữ; model hỏng / không có giữ đường cũ", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dau-phat");
+    await ready(page);
+    // Một lượt tải, chỉ trường `ratings`, không xin danh sách NCC.
+    expect(await calls(page)).toEqual([{ part: "alternator", fields: ["ratings"], has: "ratings" }]);
+    // Số cũ trong danh sách (cấp bảo vệ) còn nguyên.
+    await expect(cell(page, "TGI184S16")).toContainText("Cấp bảo vệ: IP");
+    await page.locator('#catBody tr[data-catitem="TGI184S16"]').click();
+    const dt = page.locator("#catBody dt", { hasText: "Định mức theo điện áp" });
+    await expect(dt).toContainText("bản chuẩn");
+    await expect(page.locator("#catBody dt", { hasText: "Cấp bảo vệ" })).toBeVisible();
+    const dd = dt.locator("xpath=following-sibling::dd[1]");
+    const t50 = dd.locator("details").nth(0), t60 = dd.locator("details").nth(1);
+    await expect(t50.locator("summary")).toContainText("50 Hz · 4 dòng định mức");
+    await expect(t60.locator("summary")).toContainText("60 Hz · 1 dòng định mức");
+    await expect(dd.locator("details[open]")).toHaveCount(2); // ít dòng: mở sẵn
+    const heads = await t50.locator("th").allTextContents();
+    expect(heads).toEqual(["Điện áp (V)", "Số pha", "Chế độ", "Cấp / độ tăng nhiệt (chữ nguồn)", "Nhiệt độ môi trường (°C)", "kVA", "kW", "Hiệu suất (%)", "Nguồn"]); // cột "Cách nối" bỏ vì mọi dòng không ghi
+    const rows = t50.locator("tbody tr");
+    // Sắp xếp: nguồn nhà cung cấp trước, một nguồn sau; chế độ liên tục, dự phòng, rồi "nguồn không ghi".
+    await expect(rows.nth(0)).toHaveText(/^380\s*3\s*liên tục \(continuous\)\s*125\/40°C\s*nguồn không ghi\s*400\s*320\s*93,5\s*2 nhà cung cấp$/);
+    await expect(rows.nth(1)).toContainText("dự phòng (standby)");
+    await expect(rows.nth(2)).toContainText("nguồn không ghi"); // chế độ null không mặc định "liên tục"
+    await expect(rows.nth(2)).not.toContainText("liên tục");
+    await expect(rows.nth(3)).toContainText("một nguồn internet, chưa nhà cung cấp nào ghi");
+    await expect(rows.nth(3)).toContainText("H/125 K");
+    await expect(rows.nth(3)).toContainText("40");
+    await expect(dd).toContainText("Mọi dòng của model này nguồn không ghi: cách nối.");
+    await expect(dd).toContainText("không nội suy, không quy đổi kW ↔ kVA");
+    // Model có dòng hỏng: đường cũ cho cả model (không nhãn bản chuẩn, không bảng).
+    await page.locator("#catBack").click();
+    await ready(page);
+    await page.locator('#catBody tr[data-catitem="UCI274G"]').click();
+    await expect(page.locator("#catBody dt", { hasText: "Định mức theo điện áp" })).toHaveCount(0);
+    await expect(page.locator("#catBody dt", { hasText: "Ổn định điện áp" })).toBeVisible();
+    // Model không có trong bản chuẩn: đường cũ.
+    await page.locator("#catBack").click();
+    await ready(page);
+    await page.locator('#catBody tr[data-catitem="TG164S11"]').click();
+    await expect(page.locator("#catBody dt", { hasText: "Định mức theo điện áp" })).toHaveCount(0);
+    // 30 dòng: thu gọn, mở ra thì đủ 30 dòng.
+    await page.locator("#catBack").click();
+    await ready(page);
+    await page.locator('#catBody tr[data-catitem="TG184S16"]').click();
+    const big = page.locator("#catBody dt", { hasText: "Định mức theo điện áp" }).locator("xpath=following-sibling::dd[1]");
+    await expect(big.locator("details")).toHaveCount(1);
+    await expect(big.locator("details[open]")).toHaveCount(0);
+    await big.locator("summary").click();
+    await expect(big.locator("tbody tr")).toHaveCount(30);
+  });
+  test("ô chọn 'Thông số' đếm model có định mức theo bản chuẩn", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dau-phat");
+    await ready(page);
+    await expect(page.locator("#catSpec option", { hasText: "Có định mức theo điện áp (2)" })).toHaveCount(1); // TGI184S16 + TG184S16; UCI274G hỏng
+  });
+});

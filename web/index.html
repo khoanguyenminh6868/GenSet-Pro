@@ -4261,9 +4261,11 @@ function catGroups(e) {
   for (const [name, g] of Object.entries(S.GROUPS)) {
     if (g.part !== e.kind) continue;
     const c = S.groupOf(name, row?.fields, fmtNum, row?.unread);
-    const ng = c && { key: g.catKey, vi: window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
+    const ng = c && { key: g.catKey, vi: g.vi || window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
     const i = list.findIndex((x) => x.key === g.catKey);
     if (!ng) continue;
+    // `add`: nhóm mới của bản chuẩn (khoá ảo, catalog.js không có), đứng ĐẦU danh sách; không thay nhóm cũ nào (đầu phát: định mức).
+    if (g.add) { list.unshift(ng); continue; }
     if (i >= 0) { list[i] = ng; continue; }
     const at = list.findIndex((x) => order.indexOf(x.key) > order.indexOf(g.catKey));
     list.splice(at < 0 ? list.length : at, 0, ng);
@@ -4281,7 +4283,28 @@ const catStdSupText = (v) => (v.oneSource ? "một nguồn internet, chưa nhà 
 // Công suất động cơ: điều kiện nguồn ghi (loại liên tục / dự phòng, tốc độ) và số NCC từng điều kiện; chỉ in khi có điều kiện.
 const catStdCondText = (v) => (v.conds && v.conds.some((c) => c.label) ? `; điều kiện nguồn ghi: ${v.conds.map((c) => `${c.label || "không ghi điều kiện"} (${c.suppliers})`).join(", ")}` : "");
 const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""}${catStdCondText(v)})</span></div>`;
+// Định mức đầu phát theo bản chuẩn (man-thong-so-dau-phat): bảng MỖI DÒNG một điện áp, mỗi dòng đủ điều kiện nguồn ghi; điều kiện
+// null hiện "nguồn không ghi" (không mặc định liên tục / 40 °C / hệ số công suất). Cột mà mọi dòng của model đều null không vẽ,
+// nói một câu dưới bảng. Chia theo tần số, mỗi tần số một khối thu gọn; model ≤ 24 dòng mở sẵn, nhiều hơn thì thu gọn (bảng có thể
+// tới 92 dòng). Không có câu trích nguồn (SHOW_SRC).
+const CAT_RATING_OPEN = 24;
+function catStdRatingsHtml(g) {
+  const c = g.std, S = window.GenbidSpecStd, na = h`<span class="muted">nguồn không ghi</span>`, absent = new Set(c.absent), vn = (n) => fmtNum(n);
+  const cols = [["voltage", "Điện áp (V)", (r) => vn(r.voltage)], ["connection", "Cách nối", (r) => r.connection], ["phases", "Số pha", (r) => String(r.phases)], ["duty", "Chế độ", (r) => S.ratingDutyText(r.duty)],
+    ["rise", "Cấp / độ tăng nhiệt (chữ nguồn)", (r) => r.rise], ["ambient", "Nhiệt độ môi trường (°C)", (r) => vn(r.ambient)], ["kva", "kVA", (r) => vn(r.kva)], ["kw", "kW", (r) => vn(r.kw)],
+    ["eff", "Hiệu suất (%)", (r) => vn(r.eff)]].filter(([k]) => !absent.has(k));
+  const cell = (r, k, f) => (k === "duty" ? (r.duty == null ? na : f(r)) : r[k] == null ? na : h`${f(r)}`);
+  const by = new Map();
+  for (const r of c.rows) by.set(r.hz, [...(by.get(r.hz) || []), r]);
+  const open = c.rows.length <= CAT_RATING_OPEN;
+  const blocks = [...by].map(([hz, rows]) => h`<details ${open ? "open" : ""}><summary><b>${hz == null ? "Tần số nguồn không ghi" : `${hz} Hz`}</b> · ${rows.length} dòng định mức</summary>
+    <div class="tablewrap"><table class="suptable"><thead><tr>${raw(cols.map(([, t]) => h`<th>${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f]) => h`<td>${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}</td></tr>`).join(""))}</tbody></table></div></details>`);
+  const none = S.RATING_COLS.filter(([k]) => absent.has(k) && k !== "hz").map(([, t]) => t);
+  return blocks.join("")
+    + h`<div class="muted small">Mỗi dòng là một điện áp của tờ hãng, không nội suy, không quy đổi kW ↔ kVA, không gộp điện áp; điều kiện nguồn không ghi hiện là "nguồn không ghi".${none.length ? ` Mọi dòng của model này nguồn không ghi: ${none.join(", ")}.` : ""}</div>`;
+}
 function catStdGroupHtml(g) {
+  if (g.std.rows) return catStdRatingsHtml(g);
   const lay = g.std.layouts || [];
   return g.values.map(catStdValueHtml).join("")
     + (g.std.oneOnly ? h`<div class="muted small">Chỉ có giá trị một nguồn internet, chưa nhà cung cấp nào ghi.</div>`
