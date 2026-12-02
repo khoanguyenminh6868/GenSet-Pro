@@ -1,7 +1,7 @@
-# man-thong-so-dau-phat (phiên con) — cập nhật 2026-12-02 01:15Z
-- Xong mã: PR NHÁP #1309, nhánh `man-thong-so-dau-phat`, đầu aabc7ed7 (gốc origin/main dc9c026c). Không merge. CI XANH (server, suppliers, web).
-- Màn Thông số đầu phát: bảng định mức theo điện áp từ bản chuẩn (274 / 3.052 model, 10.725 dòng); nhóm THÊM, số cũ mất 0; điều kiện null = "nguồn không ghi".
-- 5 nhóm động cơ main ↔ nhánh: 31.575 cặp, 0 khác. API ~1,90 MB mỗi lần mở màn đầu phát (trước: 0).
-- Báo cáo: `nghiem-thu/man-thong-so-dau-phat.md` (+ `.tsv` mọi model đầu phát).
-- Chờ Khoa: bảng dài thu gọn theo tần số (giữ?); giữ eff / insul cũ cạnh bảng (giữ?); egress 1,90 MB (chấp nhận?). Đề xuất: giữ / giữ / chấp nhận.
-- Bị chặn: không. Chưa kiểm Supabase thật (cấm gọi). Sai quy trình: có dùng heredoc / python thêm test (đã ghi trong báo cáo). Thân PR kết đúng dòng 🤖 Generated with [Claude Code].
+# man-thong-so-dau-phat (phiên con) — cập nhật 2026-12-02 (sau soát #1309)
+- PR NHÁP #1309, nhánh `man-thong-so-dau-phat`, đầu d89fc2bd (đã gộp origin/main c989c48c). Không merge. CI XANH trên d89fc2bd (server, suppliers, web: success).
+- Đã sửa theo `soat-1309.md`: L1 số xuống dòng, L2 mobile (bảng rộng hết hàng, kVA / kW lên đầu), L3 (ghi chú dòng cùng điều kiện khác kVA / kW: 290 nhóm / 49 model, không gộp, không chọn số).
+- Test: Playwright `spec-std` + `spec-std-loi` 47 ca qua (L1, L2 desktop + mobile, L3); node 490 qua. Ảnh trước / sau: `nghiem-thu/man-thong-so-dau-phat-anh/`.
+- Báo cáo: `nghiem-thu/man-thong-so-dau-phat.md` (+ `.tsv` mọi model đầu phát, thêm cột nhóm khác số).
+- Khoa đã chốt 3 câu (giữ thu gọn / giữ eff, insul / chấp nhận 1,90 MB) và L3 = cách 1. Chờ Khoa: không. Bị chặn: không.
+- Sai quy trình (đã ghi trong báo cáo): có dùng heredoc / python khi thêm test; một lệnh `git checkout -- .` thừa tôi gõ nhầm đã bị chặn, không chạy.
