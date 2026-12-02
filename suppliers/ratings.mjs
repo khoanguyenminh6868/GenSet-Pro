@@ -35,11 +35,23 @@ export function stamfordRatings(text) {
     const hm = h && h.replace(/^\|\s*/, "").match(/^(.+?)\s*(?:-\s*Technical Data Sheet|\|\s*WDG\s*\d+)/i);
     return hm ? hm[1].replace(/\s+/g, "") : first;
   };
+  // The winding (cuộn dây, ban-chuan-winding, Khoa 02/12/2026) the sheet is of, from the title lines: "UCI274H - Winding 311",
+  // "S6L1D-C4 Wdg.311/312", "S1L2-Y Winding 311 / 711", "| PI734F - Technical Data Sheet | Winding 07", "| LV 804 S | WDG 12 -
+  // Technical Data Sheet", "| Winding 14 / 0.8 Power | Factor" (the "/ 0.8" is the power factor, not a winding), "| Hz | Winding
+  // 311" (Wintpower curve pages) → "311", "311/312", "311/711", "07", "12", "14" (spaces around "/" taken out). The nearest such
+  // line above the block, else the first in the sheet (as modelAt). A sheet that names no winding (WT734C) → null.
+  const WDG = /(?:-\s*Winding|Wdg\.|^\|?\s*[A-Z][A-Z0-9/-]*\d[A-Z0-9/-]*\s+Winding|\|\s*Winding|\|\s*WDG)\s*(\d+(?:\s*\/\s*\d+(?![.\d]))*)\b/i;
+  const wdgOf = (l) => { const m = String(l).match(WDG); return m ? m[1].replace(/\s+/g, "") : null; };
+  const windingAt = (i) => {
+    for (let j = i - 1; j >= 0 && j >= i - 4; j--) { const w = wdgOf(L[j]); if (w) return w; }
+    for (let k = 2; k < L.length; k++) { const w = wdgOf(L[k]); if (w) return w; }
+    return null;
+  };
   L.forEach((l, i) => {
     // "RATINGS" alone, "| 60Hz | RATINGS" (Winding 14 sheets: the frequency of the whole block on that line), or
     // "RATINGS AT 0.8 POWER FACTOR" (S-range sheets).
     if (!/^(\|\s*(50|60)\s*Hz\s*\|\s*)?RATINGS(\s+AT\s+0\.8\s+POWER\s+FACTOR)?\s*$/i.test(l.trim())) return;
-    const model = modelAt(i);
+    const model = modelAt(i), winding = windingAt(i);
     const hzHead = Number((l.match(/(50|60)\s*Hz/) || [])[1]) || null;
     // Rises in the order the header gives them, and the duty written before each (Cont. / Standby; "C | nt. H" in a
     // Wintpower sheet the PDF cut).
@@ -79,7 +91,7 @@ export function stamfordRatings(text) {
       volts.forEach((v, c) => {
         const g = groups[Math.floor(c / per)], val = (k2) => (rows[k2] && rows[k2][c] !== "N/A" ? num(rows[k2][c]) : null);
         if (v == null || val("kVA") == null) return;
-        out.push({ part: "alternator", model, hz, duty: g.duty, rise: g.rise, phase: 3, volt: v, kVA: val("kVA"), kW: val("kW"), eff: val("eff"), pf: 0.8,
+        out.push({ part: "alternator", model, hz, duty: g.duty, rise: g.rise, phase: 3, volt: v, kVA: val("kVA"), kW: val("kW"), eff: val("eff"), pf: 0.8, winding, kWText: val("kW") == null ? null : rows.kW[c],
           lines: [...headLines, ...used.volts, ...(used.kVA || []), ...(used.kW || []), ...(used.eff || [])] });
       });
     }
@@ -92,8 +104,18 @@ export function stamfordRatings(text) {
 // Factor", "TEMPERATURE RISE", "Standby Standby Continuous Continuous Continuous", "163/27 150/40 125/40 (H) 105/40 (F)
 // 80/40 (B)", "Model kVA kW …", then one row per model ("HCI544C  631.0 504.8 613.0 490.4 …"; a footnote number may
 // follow the model). Three-phase tables only; a row whose figures are not two per rise is left out; no efficiency here.
+// The winding (cuộn dây, ban-chuan-winding, Khoa 02/12/2026): each table is of one winding, written under the label "Winding"
+// ("Winding" alone, "Winding  TEMPERATURE RISE" or "Winding  Standby …"), its number the first item of the next line ("311/312/12
+// Standby …", "13/14 Standby …", "25/26/65  163/27 …", "51 (2/3 Pitch) Standby …"): two tables of the same model, voltage and
+// frequency are two windings, not two figures for one condition. A table with no "Winding" label → winding null. The book's
+// advice "*  Winding 13/14  is  the recommended  option for  380V (60Hz)" is kept, spaces collapsed, as `windingNote` of the rows
+// of that winding, voltage and frequency (never used to choose or leave out a row). `kWText` (here and in stamfordRatings): the kW
+// figure as the source writes it ("409.6", "410"), so the standard's rounding merge (addRatings) counts the digits written.
+const BOOK_WDG = /^\s*(\d{2,3}(?:\/\d{2,3})*(?:\s*\(\d\/\d Pitch\))?)(?=\s|$)/;
+const BOOK_ADVICE = /^\s*\*?\s*(Winding\s+(\d{2,3}(?:\/\d{2,3})*)\s+is\s+the\s+recommended\s+option\s+for\s+(\d{3})V\s*\((50|60)Hz\))\s*$/i;
 export function stamfordBookRatings(text) {
   const L = String(text).split("\n"), out = [];
+  const advice = L.map((l) => l.match(BOOK_ADVICE)).filter(Boolean).map((m) => ({ text: m[1].replace(/\s+/g, " "), winding: m[2], volt: Number(m[3]), hz: Number(m[4]) }));
   L.forEach((l, i) => {
     if (!/TEMPERATURE RISE/.test(l)) return;
     const back = L.slice(Math.max(0, i - 25), i);
@@ -108,6 +130,10 @@ export function stamfordBookRatings(text) {
     const duty = [...between.matchAll(/\b(Standby|Continuous)\b/g)].map((m) => (m[1] === "Standby" ? "Standby" : "Cont."));
     const rises = [...between.matchAll(/\b(\d{2,3})\/(27|40)\b/g)].map((m) => `${m[1]}/${m[2]}°C`);
     if (!rises.length || duty.length !== rises.length) return;
+    let winding = null;
+    const wl = head.slice(0, -1).findIndex((x) => /^\s*Winding\b/.test(x));
+    if (wl >= 0) { const nx = head.slice(wl + 1, -1).find((x) => x.trim()); const wm = nx && nx.match(BOOK_WDG); if (wm) winding = wm[1].replace(/\s+/g, " "); }
+    const note = winding && advice.find((a) => a.winding === winding && a.volt === volt && a.hz === hz);
     for (let r = i + 2 + mi; r < L.length && r < i + mi + 60; r++) {
       if (/TEMPERATURE RISE|^\s*1\.\s|Ratings Book/.test(L[r])) break;
       const m = L[r].match(/^([A-Z][A-Z0-9-]*\d[A-Z0-9-]*)\s+(?:(\d(?:,\d)*)\s+)?((?:[\d.]+|N\/A)(?:\s+(?:[\d.]+|N\/A))*)\s*$/);
@@ -117,7 +143,9 @@ export function stamfordBookRatings(text) {
       rises.forEach((rise, k) => {
         const kva = t[2 * k] === "N/A" ? null : Number(t[2 * k]), kw = t[2 * k + 1] === "N/A" ? null : Number(t[2 * k + 1]);
         if (kva == null) return;
-        out.push({ part: "alternator", model: m[1], hz, duty: duty[k], rise, phase: 3, volt, kVA: kva, kW: kw, eff: null, pf: 0.8, lines: [sec, hzL, starL, ...head, L[r]] });
+        const row = { part: "alternator", model: m[1], hz, duty: duty[k], rise, phase: 3, volt, kVA: kva, kW: kw, eff: null, pf: 0.8, winding, kWText: kw == null ? null : t[2 * k + 1], lines: [sec, hzL, starL, ...head, L[r]] };
+        if (note) row.windingNote = note.text;
+        out.push(row);
       });
     }
   });

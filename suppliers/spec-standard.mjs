@@ -545,11 +545,51 @@ function brandFields(bag, e) {
   if (country) bag.add("brand_country", { value: { country, groups: CAT.NO_GROUP.has(make) ? [] : groupsOf(country) }, unit: null, cond: null, missing: [], raw: make }, null);
   for (const at of CAT.madeOf(e).filter(Boolean).sort()) bag.add("made_in", { value: at, unit: null, cond: null, missing: [], raw: null }, null);
 }
-function addRatings(bag, list, attrs) {
-  for (const x of list || []) {
-    const raw = (x.lines || []).find((l) => String(l).includes(String(x.kVA))) || null;
+// Ratings (ban-chuan-winding, Khoa duyệt 02/12/2026 "Ok"):
+// - `winding`: cuộn dây của bảng / tờ (ratings.mjs: hàng "Winding" của Ratings Book, tiêu đề tờ riêng "PI044G - Winding 14"), null khi
+//   nguồn không ghi; `winding_note` chỉ có khi nguồn ghi lời khuyên cho đúng cuộn dây / điện áp / tần số đó ("Winding 13/14 is the
+//   recommended option for 380V (60Hz)"), chữ nguồn, không dùng để chọn hay bỏ dòng.
+// - RATING_COPY_OVER: tờ hãng thắng bản chép của NCC khác, CHỈ các cặp liệt kê (không luật chung): dòng của bản chép mà cùng điều
+//   kiện với một dòng tờ hãng và khác kVA / kW thì bỏ; dòng bản chép không có dòng tờ hãng cùng điều kiện, hay cùng số, giữ.
+// - Gộp làm tròn: hai dòng cùng điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp nhiệt, cuộn dây chung ít nhất một số), cùng kVA,
+//   kW lệch ≤ 1 % (so với số lớn hơn): bỏ dòng có kW ghi ÍT chữ số hơn (đếm chữ số nguồn ghi: `kWText` của tờ Stamford, "409.6" > "410");
+//   ghi cùng số chữ số thì giữ cả hai (không có luật chọn).
+// - `raw`: dòng model của Ratings Book (phần tử cuối của `lines`, bắt đầu bằng tên model) khi có; còn lại dòng đầu tiên chứa số kVA.
+export const RATING_COPY_OVER = [
+  { copy: { id: "gfe-power", n: [1025] }, maker: { id: "leroy-somer-fuzhou", n: [1018, 1020] },
+    quote: "TAL046 - TAL047 - TAL049 Elec Mech Data.pdf", at: "Khoa 02/12/2026",
+    why: "gfe-power 1025 là bản chép trên Shopify của tờ Leroy-Somer TAL046 / 047 / 049; leroy-somer-fuzhou 1018 / 1020 là tờ hãng (leroy-somer.com 5675 / 5677); 60 dòng cùng điều kiện khác số (điều tra L3 nhóm C2)" },
+];
+const wdgSet = (w) => (w == null ? null : /\(/.test(w) ? [w] : String(w).split("/"));
+// Hai cuộn dây cùng điều kiện: một bên không ghi, hoặc chung ít nhất một số ("311" và "311/312/12", "14" và "13/14").
+export const windingMeets = (a, b) => { const x = wdgSet(a), y = wdgSet(b); return !x || !y || x.some((w) => y.includes(w)); };
+const ratingCond = (x) => stable([x.hz ?? null, x.volt ?? null, x.phase ?? null, x.duty == null ? null : /standb/i.test(x.duty) ? "standby" : "continuous", x.conn ?? null, x.rise ?? null]);
+const digitsOf = (x) => (String(x.kWText ?? x.kW).match(/\d/g) || []).length;
+export function ratingRows(list) {
+  const rows = (list || []).slice();
+  const inPair = (x, side) => side.id === x.supplierId && side.n.includes(x.n);
+  const copyDrop = new Set();
+  for (const p of RATING_COPY_OVER) for (const x of rows) if (inPair(x, p.copy)) {
+    if (rows.some((y) => inPair(y, p.maker) && ratingCond(y) === ratingCond(x) && windingMeets(y.winding, x.winding) && (y.kVA !== x.kVA || y.kW !== x.kW))) copyDrop.add(x);
+  }
+  const left = rows.filter((x) => !copyDrop.has(x));
+  const roundDrop = new Set();
+  for (const x of left) {
+    if (x.kVA == null || x.kW == null) continue;
+    if (left.some((y) => y !== x && y.kVA === x.kVA && y.kW != null && y.kW !== x.kW && ratingCond(y) === ratingCond(x) && windingMeets(y.winding, x.winding)
+      && Math.abs(y.kW - x.kW) <= 0.01 * Math.max(y.kW, x.kW) && digitsOf(y) > digitsOf(x))) roundDrop.add(x);
+  }
+  return { rows: left.filter((x) => !roundDrop.has(x)), copyDrop: [...copyDrop], roundDrop: [...roundDrop] };
+}
+function addRatings(bag, list, attrs, report) {
+  const kept = ratingRows(list);
+  if (report) for (const k of ["copyDrop", "roundDrop"]) report[k].push(...kept[k].map((x) => ({ key: report.key, ...x })));
+  for (const x of kept.rows) {
+    const last = (x.lines || []).at(-1), modelLine = last != null && String(last).trim().startsWith(x.model) && String(last).includes(String(x.kVA));
+    const raw = modelLine ? last : (x.lines || []).find((l) => String(l).includes(String(x.kVA))) || null;
     const value = { voltage: x.volt ?? null, connection: x.conn ?? null, phases: x.phase ?? null, hz: x.hz ?? null, duty: x.duty == null ? null : /standb/i.test(x.duty) ? "standby" : "continuous", // tờ không ghi chế độ (Linz cấp H / F, Firstall): để trống
-      insulation_rise: x.rise ?? null, kva: x.kVA ?? null, kw: x.kW ?? null, efficiency_pct: x.eff ?? null };
+      insulation_rise: x.rise ?? null, kva: x.kVA ?? null, kw: x.kW ?? null, efficiency_pct: x.eff ?? null, winding: x.winding ?? null };
+    if (x.windingNote) value.winding_note = x.windingNote;
     bag.add("ratings", { value, unit: null, cond: null, missing: [], raw }, { supplierId: x.supplierId, n: x.n, table: null, row: null });
   }
   for (const a of attrs || []) if (a.key === "insulation" && typeof a.value === "string") {
@@ -678,8 +718,10 @@ export function markCopies(fields, votersOf) {
 // standardOf(suppliers): every doc, sorted by id. engine / alternator / controller: one doc per model. genset: one doc per
 // supplier (its models inside), so a supplier's change never rewrites another supplier's genset rows.
 // opts.oneSource: the bản ghi of one-source.json (default: read the file); opts.oneSourceReport: an object filled with
-// { records, used, skipped } (see oneSourcePick); opts.facts: modelFacts for the maker-sheet rule (default: computed).
+// { records, used, skipped } (see oneSourcePick); opts.facts: modelFacts for the maker-sheet rule (default: computed);
+// opts.ratingsReport: an object filled with { copyDrop: [dòng], roundDrop: [dòng] } of every alternator doc (see ratingRows).
 export function standardOf(suppliers, opts = {}) {
+  const rReport = opts.ratingsReport ? Object.assign(opts.ratingsReport, { copyDrop: [], roundDrop: [] }) : null;
   const list = (suppliers || []).filter((s) => s && s.status !== "incomplete").slice().sort((a, b) => cmp(a.id, b.id));
   const byId = new Map(list.map((s) => [s.id, s]));
   const built = opts.built || CAT.build(list);
@@ -709,7 +751,7 @@ export function standardOf(suppliers, opts = {}) {
       // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
       const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
       for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
-      if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key));
+      if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key });
       let fields = bag.fields();
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));

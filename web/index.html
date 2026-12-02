@@ -4294,16 +4294,19 @@ function catStdRatingsHtml(g) {
   const c = g.std, S = window.GenbidSpecStd, na = h`<span class="muted">nguồn không ghi</span>`, absent = new Set(c.absent), vn = (n) => fmtNum(n);
   // Điện áp, kVA, kW đứng đầu: màn hẹp (điện thoại) cuộn ngang trong khung thì ba số chính vẫn thấy ngay.
   const cols = [["voltage", "Điện áp (V)", (r) => vn(r.voltage), 1], ["kva", "kVA", (r) => vn(r.kva), 1], ["kw", "kW", (r) => vn(r.kw), 1], ["phases", "Số pha", (r) => String(r.phases), 1],
-    ["duty", "Chế độ", (r) => S.ratingDutyText(r.duty)], ["rise", "Cấp / độ tăng nhiệt (chữ nguồn)", (r) => r.rise], ["connection", "Cách nối", (r) => r.connection],
+    ["duty", "Chế độ", (r) => S.ratingDutyText(r.duty)], ["rise", "Cấp / độ tăng nhiệt (chữ nguồn)", (r) => r.rise], ["winding", "Cuộn dây (chữ nguồn)", (r) => r.winding], ["connection", "Cách nối", (r) => r.connection],
     ["ambient", "Nhiệt độ môi trường (°C)", (r) => vn(r.ambient), 1], ["eff", "Hiệu suất (%)", (r) => vn(r.eff), 1]].filter(([k]) => !absent.has(k));
-  const cell = (r, k, f) => (k === "duty" ? (r.duty == null ? na : f(r)) : r[k] == null ? na : h`${f(r)}`);
+  // Cuộn dây (ban-chuan-winding): lời khuyên nguồn ghi cho cuộn dây đó (winding_note) đánh dấu "*" và in nguyên văn dưới bảng.
+  const notes = [...new Set(c.rows.map((r) => r.windingNote).filter(Boolean))];
+  const cell = (r, k, f) => (k === "duty" ? (r.duty == null ? na : f(r)) : r[k] == null ? na : k === "winding" && r.windingNote ? h`${f(r)} <span class="muted" title="${r.windingNote}">*${notes.length > 1 ? notes.indexOf(r.windingNote) + 1 : ""}</span>` : h`${f(r)}`);
   const by = new Map();
   for (const r of c.rows) by.set(r.hz, [...(by.get(r.hz) || []), r]);
   const open = c.rows.length <= CAT_RATING_OPEN;
   const blocks = [...by].map(([hz, rows]) => h`<details ${open ? "open" : ""}><summary><b>${hz == null ? "Tần số nguồn không ghi" : `${hz} Hz`}</b> · ${rows.length} dòng định mức</summary>
-    <div class="tablewrap"><table class="suptable rtable"><thead><tr>${raw(cols.map(([, t, , n]) => h`<th class="${n ? "num" : ""}">${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f, n]) => h`<td class="${n ? "num" : ""}">${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}${raw(r.dup ? h` <span class="chip mut" title="Cùng điều kiện, khác kVA / kW">cùng điều kiện, khác số</span>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(rows.some((r) => r.dup) ? h`<div class="muted small rdupnote">Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu "cùng điều kiện, khác số"), có thể khác cách nối; xem tài liệu gốc.</div>` : "")}</details>`);
+    <div class="tablewrap"><table class="suptable rtable"><thead><tr>${raw(cols.map(([, t, , n]) => h`<th class="${n ? "num" : ""}">${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f, n]) => h`<td class="${n ? "num" : ""}">${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}${raw(r.dup ? h` <span class="chip mut" title="Cùng điều kiện, khác kVA / kW">cùng điều kiện, khác số</span>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(rows.some((r) => r.dup) ? h`<div class="muted small rdupnote">Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu "cùng điều kiện, khác số"), có thể khác cách nối hoặc hai tài liệu làm tròn khác nhau; xem tài liệu gốc.</div>` : "")}</details>`);
   const none = S.RATING_COLS.filter(([k]) => absent.has(k) && k !== "hz").map(([, t]) => t);
   return blocks.join("")
+    + (notes.length ? notes.map((t, i) => h`<div class="muted small rwdgnote">*${notes.length > 1 ? i + 1 : ""} Cuộn dây: nguồn ghi "${t}".</div>`).join("") : "")
     + h`<div class="muted small">Mỗi dòng là một điện áp của tờ hãng, không nội suy, không quy đổi kW ↔ kVA, không gộp điện áp; điều kiện nguồn không ghi hiện là "nguồn không ghi".${none.length ? ` Mọi dòng của model này nguồn không ghi: ${none.join(", ")}.` : ""}</div>`;
 }
 function catStdGroupHtml(g) {
