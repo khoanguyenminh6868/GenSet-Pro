@@ -19,7 +19,9 @@ const STD = { engine: [
       { value: { rating: null, rpm: null, kwm: [11, 1500, 13, 1800] }, unit: "kW", suppliers: 1, ids: ["c"], missing: ["ambiguous", "speed"] },
       { value: { rating: null, rpm: 1500, kwm: 11 }, unit: "kW", suppliers: 1, ids: ["c"], cond: { rpm: 1500 } },
       { value: { rating: null, rpm: 1800, kwm: 13 }, unit: "kW", suppliers: 1, ids: ["c"], cond: { rpm: 1800 } },
-      { value: { rating: null, rpm: 1500, kwm: 15 }, unit: "kW", suppliers: 1, ids: ["d"], cond: { hp: 20, rpm: 1500 } }],
+      { value: { rating: null, rpm: 1500, kwm: 15 }, unit: "kW", suppliers: 1, ids: ["d"], cond: { hp: 20, rpm: 1500 } },
+      // Ô khoảng "70-75" (ban-chuan-khoang): hai đầu { min, max }, hiện "70-75 kWm" như nguồn, không trung bình, không chọn một đầu.
+      { value: { rating: null, rpm: null, kwm: { min: 70, max: 75 } }, unit: "kW", suppliers: 1, ids: ["f"], missing: ["speed"], raw: "70-75" }],
     power_hp: [{ value: { rating: null, rpm: 1500, hp: 20 }, unit: "hp", suppliers: 1, ids: ["d"], cond: { rpm: 1500 } }, { value: { rating: null, rpm: null, hp: 20 }, unit: "hp", suppliers: 1, ids: ["e"] }] },
     // NCC g và a bị bỏ hẳn vì số không đọc chắc được; a đã tính ở số lít nên chỉ g (và e thiếu đơn vị) là "chưa tính".
     unread: { displacement: ["a", "g"] } },
@@ -88,12 +90,15 @@ test.describe("có bản chuẩn", () => {
     const pw = page.locator("#catBody dt", { hasText: "Công suất động cơ" });
     await expect(pw).toContainText("bản chuẩn");
     const pd = pw.locator("xpath=following-sibling::dd[1]");
-    await expect(pd.locator("div")).toHaveCount(5);
+    await expect(pd.locator("div")).toHaveCount(6);
     await expect(pd.locator("div").nth(0)).toHaveText("11 kWm (1 nhà cung cấp; điều kiện nguồn ghi: 1500 rpm (1))");
     await expect(pd.locator("div").nth(1)).toHaveText("13 kWm (1 nhà cung cấp; điều kiện nguồn ghi: 1800 rpm (1))");
     await expect(pd.locator("div").nth(2)).toHaveText("15 kWm (1 nhà cung cấp; điều kiện nguồn ghi: 1500 rpm (1))");
-    await expect(pd.locator("div").nth(3)).toHaveText("80 kWm (2 nhà cung cấp; điều kiện nguồn ghi: liên tục (prime), 1500 rpm (2))");
-    await expect(pd.locator("div").nth(4)).toHaveText("20 HP (2 nhà cung cấp; điều kiện nguồn ghi: không ghi điều kiện (1), 1500 rpm (1))");
+    // Ô khoảng hiện đúng chữ nguồn "70-75" (hai đầu), không "72,5", không chỉ "70" hay "75".
+    await expect(pd.locator("div").nth(3)).toHaveText("70-75 kWm (1 nhà cung cấp)");
+    await expect(pd).not.toContainText("72,5");
+    await expect(pd.locator("div").nth(4)).toHaveText("80 kWm (2 nhà cung cấp; điều kiện nguồn ghi: liên tục (prime), 1500 rpm (2))");
+    await expect(pd.locator("div").nth(5)).toHaveText("20 HP (2 nhà cung cấp; điều kiện nguồn ghi: không ghi điều kiện (1), 1500 rpm (1))");
     await expect(pd).not.toContainText("1500 kWm");
     await expect(pd).not.toContainText("1800 kWm");
     // Ca trộn: model có số đơn + ô khoảng giữ đường cũ cho cả model → không nhãn "bản chuẩn" ở mục công suất, không "60 kWm".

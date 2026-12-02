@@ -240,6 +240,8 @@ export function valueOf(f, n, sp, next = null) {
     // Engine power written in HP / PS: spec-norm turns it into kW; the standard keeps the source's figure (field power_hp).
     if (f.id === "power_kwm" && n.conv?.from) return { ...out(n.conv.from.num, ["hp-giu-nguyen"]), unit: n.conv.from.unit };
     if (n.num != null) return out(n.num, Number(n.raw.value) === n.num && String(n.num) === NFKC(n.raw.value) ? [] : ["so"]);
+    // Ô khoảng công suất động cơ ("618-680"): HAI ĐẦU có cấu trúc, điều kiện nguồn ghi giữ nguyên; không trung bình, không chọn một đầu.
+    if (n.range && f.id === "power_kwm" && n.range[0] > 0 && n.range[0] < n.range[1]) return out({ min: n.range[0], max: n.range[1] }, ["khoang-hai-dau"]);
     if (n.range) return out(`${n.range[0]}-${n.range[1]}`);
     if (n.options) return out(n.options);
     return { drop: "exempt" };
@@ -382,22 +384,37 @@ export function hpOfPower(n) {
 //     đọc lại bằng CHÍNH spec-norm (cùng nhãn): phải ra một số kW và tốc độ = số sau "/" (nhãn hay ô ghi rpm), tốc độ các cặp
 //     khác nhau. Một cặp không đọc được thì cả ô không ghi. "10 . 6/1500 …" (3M78), khoảng, "a/b" trơ: không phải dạng này.
 const PAIR = /(\d+(?:[.,]\d+)?)\s*(?:kwm?)?\s*\/\s*(\d{3,4})\s*(?:rpm|r\/min)?/gi;
-export function speedPairsOf(sp, n) {
-  if (!n || !n.options || !(n.missing || []).includes("ambiguous")) return null;
-  const V = NFKC(sp.value), segs = [...V.matchAll(PAIR)];
-  if (segs.length < 2 || !/^#(?:\s*[,;]?\s*#)+$/.test(V.replace(PAIR, "#"))) return null;
+function pairsIn(label, V, min) {
+  const segs = [...V.matchAll(PAIR)];
+  if (segs.length < min || !/^#(?:\s*[,;]?\s*#)+$|^#$/.test(V.replace(PAIR, "#"))) return null;
   const out = [];
   for (const m of segs) {
-    const n2 = SN.normalize({ key: "engPower", label: sp.label ?? "", value: m[0] }, {});
+    const n2 = SN.normalize({ key: "engPower", label: label ?? "", value: m[0] }, {});
     if (!n2 || n2.num == null || n2.unit !== "kW" || n2.cond?.rpm !== Number(m[2]) || (n2.missing || []).length) return null;
     out.push(n2);
   }
   return new Set(out.map((x) => x.cond.rpm)).size === out.length ? out : null;
 }
+export function speedPairsOf(sp, n) {
+  if (!n || !n.options || !(n.missing || []).includes("ambiguous")) return null;
+  return pairsIn(sp.label, NFKC(sp.value), 2);
+}
+// (c) Số vỡ dấu cách: "10 . 6/1500 12 . 8/1800" (yongcai-elecmama 3M78), "13 . 5/3000 15/3600" (EV80): trang ghi dấu chấm thập phân
+//     giữa hai khoảng trắng nên spec-norm tách "10" và "6". `dotted(v)` = ô có "chữ số, cách, chấm, cách, chữ số". Chỉ khi CẢ Ô sau
+//     khi gộp "N . N" thành "N.N" là các cặp "kW / tốc độ" rõ ràng (cùng luật `pairsIn`: mỗi cặp đọc lại bằng spec-norm cùng nhãn, ra
+//     một số kW + tốc độ = số sau "/", tốc độ các cặp khác nhau) mới ghi, mỗi cặp một mục kWm kèm rpm. Không thì KHÔNG ghi gì cho ô:
+//     mục đọc sẵn của ô ([10, 6, 1500, …]) là số sai nên bị bỏ (`so-vo-dau-cach`).
+const DOT_GAP = /(\d)[\s ]+\.[\s ]+(\d)/;
+export const dotted = (v) => DOT_GAP.test(NFKC(v));
+export function dotPairsOf(sp) {
+  if (!dotted(sp.value)) return undefined;
+  return pairsIn(sp.label, NFKC(sp.value).replace(new RegExp(DOT_GAP.source, "g"), "$1.$2"), 1);
+}
 // The extra engine power items of one reading, each { r, n } (n: the reading that gives the figure, for the audit).
-function extraPower(f, n, sp, r) {
+function extraPower(f, n, sp, r, dot) {
   const need = (m, nn) => { if (f.cond?.includes("rating") && !nn?.cond?.rating && !nn?.cond?.ratings && !m.includes("rating")) m.push("rating"); return m; };
   const base = { raw: r.raw, rawJoined: r.rawJoined };
+  if (dot) return dot.map((n2) => ({ n: n2, r: { value: n2.num, unit: "kW", cond: condOf(n2), missing: need([...(n2.missing || [])], n2), rules: ["cap-theo-toc-do", "so-vo-dau-cach"], ...base } }));
   const hp = hpOfPower(n);
   if (hp) return [{ n, r: { ...hp, missing: [...r.missing], rules: ["hp-tu-o-kw-hp"], ...base } }];
   return (speedPairsOf(sp, n) || []).map((n2) => ({ n: n2, r: { value: n2.num, unit: "kW", cond: condOf(n2), missing: need([...(n2.missing || [])], n2), rules: ["cap-theo-toc-do"], ...base } }));
@@ -461,6 +478,11 @@ function addSpecs(bag, part, u, rows, audit, ctx, geo = undefined) {
         audit?.({ part, ...ctx, u, sp, n, fid: "bearing", value: b.num, rules: ["o-do-tu-o-kich-tu"] });
       }
     }
+    // Số vỡ dấu cách ("10 . 6/1500 …"): ô đọc sẵn của spec-norm là số sai. Công suất động cơ đọc lại bằng `dotPairsOf` (chỉ cặp kW /
+    // tốc độ rõ ràng, thay cho mục đọc sẵn); mọi trường số khác có ô dạng này, hoặc ô không rõ, thì KHÔNG ghi gì.
+    const isDot = !!n && dotted(sp.value);
+    const dot = isDot && part === "engine" && f.id === "power_kwm" ? dotPairsOf(sp) : undefined;
+    if (isDot && !dot) { audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: "so-vo-dau-cach" }); continue; }
     if (r.drop) {
       if (UNREAD_FIELDS.has(f.id) && r.drop.split("+").includes("number")) bag.skip(f.id, u.supplierId);
       audit?.({ part, ...ctx, u, sp, n, fid: f.id, drop: r.drop }); continue;
@@ -474,9 +496,11 @@ function addSpecs(bag, part, u, rows, audit, ctx, geo = undefined) {
     if (r.joined) r.rawJoined = true;
     if (f.cond?.includes("rating") && !n?.cond?.rating && !n?.cond?.ratings && !r.missing.includes("rating")) r.missing.push("rating");
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
-    bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
-    audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
-    if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r)) {
+    if (!dot) {
+      bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
+      audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
+    }
+    if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r, dot)) {
       bag.add(f.id, x.r, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
     }
