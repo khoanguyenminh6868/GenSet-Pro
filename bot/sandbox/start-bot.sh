@@ -18,6 +18,9 @@ main() {
   local KIT="$ROOT/genbid-hsmt"
   export PATH="$HOME/.npm-global/bin:/usr/local/bin:$PATH"
   export GENBID_ROOT="$ROOT" WINEPREFIX="${WINEPREFIX:-$HOME/.wine}" WINEDEBUG=-all DISPLAY=:99 GENBID_SPEC_NORM="${GENBID_SPEC_NORM:-1}"
+  # Cờ Gợi ý cấu hình đọc bản chuẩn (GENBID_STD_ENGINE, bước 5): giống máy Windows, MẶC ĐỊNH TẮT; web/api/_sandbox.js truyền biến
+  # Vercel cùng tên khi có. Chỉ "1" là bật (std-engine.mjs stdEngineOn); mọi giá trị khác (kể cả không đặt) = tắt.
+  export GENBID_STD_ENGINE="${GENBID_STD_ENGINE:-0}"
 
   [ -n "${GENBID_INGEST_TOKEN:-}" ] || [ -s "$ROOT/.genbid-ingest-token" ] || { echo "Thiếu GENBID_INGEST_TOKEN" >&2; return 2; }
   umask 077
