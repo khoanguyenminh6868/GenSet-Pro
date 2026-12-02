@@ -141,7 +141,7 @@ test("ids: mọi giá trị có NCC ghi id NCC thật, sắp xếp, không trùn
     }
   }
   assert.ok(n > 10000 && makers > 100, `${n} giá trị, ${makers} có tờ hãng`);
-  assert.equal(excluded, 19, "19 giá trị không cờ vì MAKER_EXCLUDE: shengdong-dongying n101 (12) + cameo-power n108 / n110 (7)");
+  assert.equal(excluded, 7, "7 giá trị không cờ vì MAKER_EXCLUDE: cameo-power n108 / n110 (7); shengdong-dongying n101 (12) không còn bản ghi từ 01/12/2026 (luật G dong-nghi-sai)");
 });
 // Việc A bước 5: ô dung tích có số mà bộ chuẩn hoá không đọc chắc được ("22,921 L") không là giá trị, chỉ ghi id NCC ở
 // doc.unread.displacement.

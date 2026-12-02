@@ -41,7 +41,7 @@ test("standardOf: giá trị chỉ đọc từ nguồn bị loại không có c�
   const makerOf = (id) => Object.entries(docs.get(id)?.fields || {}).flatMap(([f, items]) => items.filter((i) => i.maker).map((i) => `${f}`));
   const idsOf = (id) => Object.values(docs.get(id).fields).flat().flatMap((i) => i.ids || []);
   // Nguồn bị loại: các giá trị vẫn có (ids) nhưng không có cờ.
-  for (const id of ["engine:1FC64556", "engine:1FC64576", "engine:JFG7006/6300", "engine:D2203", "engine:D3300", "engine:WP23D33E20"]) {
+  for (const id of ["engine:D2203", "engine:D3300", "engine:WP23D33E20"]) {
     assert.ok(docs.has(id), `${id}: mất doc`);
     assert.ok(idsOf(id).length > 0, `${id}: mất ids`);
     assert.deepEqual(makerOf(id), [], `${id}: còn cờ maker`);
