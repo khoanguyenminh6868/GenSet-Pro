@@ -203,7 +203,9 @@ test("gateOf: chỉ lệch NCC thì có danh sách bỏ (Q1-A b); mã khác / wr
   assert.deepEqual(gateOf(STAMP, [{ id: "a", updated_at: T1 }], R_OK).drop, []);
 });
 
-function clock() { let t = 0; return { now: () => t, sleep: async (ms) => { t += ms; } }; }
+// S5 (soát #1306): vòng chờ không dừng (đột biến M3 / M11) làm test ĐỎ, không treo: đồng hồ ảo quá 3 giờ → ném lỗi.
+const guard = (t) => { if (t > 3 * 60 * 60 * 1000) throw new Error("đồng hồ ảo quá 3 giờ: vòng chờ không dừng"); };
+function clock() { let t = 0; return { now: () => t, sleep: async (ms) => { t += ms; guard(t); } }; }
 
 test("waitGate: chờ tới khi workflow đăng xong (khớp ở vòng 3), không quá 20 phút (Q1-C)", async () => {
   assert.equal(WAIT_MS, 20 * 60 * 1000);
@@ -259,7 +261,7 @@ test("waitGate theo từng lý do: chờ bao lâu, câu ghi chú tiếng Việt 
   ];
   for (const [name, over, wait, note, timedOut] of cases) {
     let t = now0;
-    const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; }, stamp: async () => STAMP, stamps: sup, readers: ok, ...over });
+    const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; guard(t - now0); }, stamp: async () => STAMP, stamps: sup, readers: ok, ...over });
     assert.equal(r.ok, false, name);
     assert.equal(t - now0, wait, `${name}: thời gian chờ`);
     assert.equal(r.timedOut, timedOut, name);
@@ -273,7 +275,7 @@ test("waitGate: lần thử lại thấy workflow vừa bắt đầu (writing) t
   // Vòng 1: mã đọc khác (main vừa merge, workflow chưa tới bước bắt đầu); vòng 2: writing; vòng 4: done với mã mới.
   const NEW = { ...R_OK, "web/catalog.js": "r9" };
   const stamp = async () => { n++; return n === 1 ? STAMP : n < 4 ? { ...STAMP, state: "writing" } : { ...STAMP, readers: NEW }; };
-  const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; }, stamp, stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => NEW });
+  const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; guard(t); }, stamp, stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => NEW });
   assert.equal(r.ok, true);
   assert.equal(r.rounds, 4);
   assert.equal(r.waitedMs, 2 * 60 * 1000, "thời gian chờ writing không tính lần thử lại");
@@ -312,7 +314,7 @@ test("waitGate B1: câu lỗi nêu đúng chỗ đọc lỗi", async () => {
 test("waitGate B2: mỗi vòng đọc mất 30 s → vẫn dừng trong 20 phút thật (trước: ~30 phút)", async () => {
   let t = 0;
   const slow = (v) => async () => { t += 30 * 1000; return v; };
-  const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; }, stamp: slow({ ...STAMP, state: "writing" }), stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => R_OK });
+  const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; guard(t); }, stamp: slow({ ...STAMP, state: "writing" }), stamps: async () => [{ id: "a", updated_at: T1 }], readers: async () => R_OK });
   assert.equal(r.ok, false);
   assert.equal(r.timedOut, true);
   assert.ok(t <= 20 * 60 * 1000 + 30 * 1000, `đồng hồ ${t / 60000} phút: không quá 20 phút + một lần đọc`);

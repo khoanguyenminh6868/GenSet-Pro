@@ -224,7 +224,8 @@ test("prep cờ BẬT: dấu khớp → meta.std; bản chuẩn đang ghi dở q
   try {
     const R = { "web/catalog.js": "r" }, ST = { v: 1, state: "done", at: "s", readers: R, suppliers: { "cn-band": { u: "2026-12-01T00:00:00Z" } }, ahead: [] };
     let t = 0;
-    const base = { now: () => t, sleep: async (ms) => { t += ms; }, stamp: async () => ST, head: async () => ({ state: "done", at: "s" }), stamps: async () => [{ id: "cn-band", updated_at: "2026-12-01T00:00:00Z" }], readers: async () => R, load: async () => new Map() };
+    // S5: vòng chờ không dừng (đột biến M3) → ném lỗi (test đỏ), không treo.
+    const base = { now: () => t, sleep: async (ms) => { t += ms; if (t > 3 * 60 * 60 * 1000) throw new Error("đồng hồ ảo quá 3 giờ: vòng chờ không dừng"); }, stamp: async () => ST, head: async () => ({ state: "done", at: "s" }), stamps: async () => [{ id: "cn-band", updated_at: "2026-12-01T00:00:00Z" }], readers: async () => R, load: async () => new Map() };
     const ok = tmpDir("std-on");
     await C.prep("IB0000000017", ok, { origin: "cn" }, [BAND], null, io0({ io: { std: base } }));
     assert.deepEqual(readJ(ok, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" }, std: true });
@@ -307,8 +308,9 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   assert.ok(m.indexOf("stdRunOf(all)") < m.indexOf("checkNewConfigs("), "quyết trước khi đối chiếu");
   assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
   // N5 (soát #1305): đường cũ của quyết định lại → câu ghi chú vào result.notes của cỡ máy, trước khi đối chiếu.
-  assert.match(m, /if \(stdRun\?\.note && !result\.notes\.includes\(stdRun\.note\)\) result\.notes\.push\(stdRun\.note\);/);
-  assert.ok(m.indexOf("result.notes.push(stdRun.note)") > m.indexOf("stdRunOf(all)") && m.indexOf("result.notes.push(stdRun.note)") < m.indexOf("checkNewConfigs("));
+  // S4: câu cũ của cổng được gỡ (SE.withGateNote, hành vi thật được test ở std-engine.test.mjs).
+  assert.match(m, /if \(stdRun\) result\.notes = SE\.withGateNote\(result\.notes, stdRun\.note\);/);
+  assert.ok(m.indexOf("SE.withGateNote(") > m.indexOf("stdRunOf(all)") && m.indexOf("SE.withGateNote(") < m.indexOf("checkNewConfigs("));
   // Không còn chỗ gọi catalogMd ngoài prep / checkNewConfigs (đường nào thêm thì phải nhận quyết định chung).
   const calls = [...src.matchAll(/[^.\w]catalogMd\(|catalogOf\(/g)].length;
   assert.equal(calls, 3, "định nghĩa catalogMd + prep + checkNewConfigs (catalogOf)");

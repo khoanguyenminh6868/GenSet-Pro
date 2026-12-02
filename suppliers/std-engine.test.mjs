@@ -197,7 +197,8 @@ const SUPS = [{ id: "a" }, { id: "b" }];
 const STD = new Map([["K", SE.engineStd({ cylinders: [it(6, ["a"])] })]]);
 function fakeIo(over = {}) {
   let t = 0;
-  return { now: () => t, sleep: async (ms) => { t += ms; }, stamp: async () => STAMP, head: async () => ({ state: "done", at: "s1", commit: "c" }), stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T1 }],
+  // S5: vòng chờ không dừng (đột biến M3) phải làm test ĐỎ chứ không treo: đồng hồ ảo quá 3 giờ → ném lỗi.
+  return { now: () => t, sleep: async (ms) => { t += ms; if (t > 3 * 60 * 60 * 1000) throw new Error("đồng hồ ảo quá 3 giờ: vòng chờ không dừng"); }, stamp: async () => STAMP, head: async () => ({ state: "done", at: "s1", commit: "c" }), stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T1 }],
     readers: async () => R_OK, load: async () => STD, elapsed: () => t, ...over };
 }
 
