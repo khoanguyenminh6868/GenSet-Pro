@@ -16,6 +16,9 @@ let WEB_STAMPS = [], stampCalls = 0;
 const server = http.createServer((req, res) => {
   if (req.url.includes("kind=ok")) { res.writeHead(200, { "content-type": "application/json", connection: "close" }); res.end("[]"); return; }
   if (req.url.includes("kind=stamps&coll=supplier")) { stampCalls++; res.writeHead(200, { "content-type": "application/json", connection: "close" }); res.end(JSON.stringify(WEB_STAMPS)); return; }
+  // N4: allDocs đọc bản ghi theo ids (kind=docs&coll=supplier&ids=a,b).
+  const ids = new URL(req.url, "http://x").searchParams.get("ids");
+  if (req.url.includes("kind=docs&coll=supplier") && ids) { res.writeHead(200, { "content-type": "application/json", connection: "close" }); res.end(JSON.stringify(ids.split(",").map((id) => ({ id, data: { id } })))); return; }
   // treo: không trả lời
 });
 server.on("connection", (s) => { sockets.add(s); s.on("close", () => sockets.delete(s)); });
@@ -95,6 +98,38 @@ test("A2: Tìm NCC thêm NCC mới → đối chiếu cấu hình mới quyết 
   assert.equal(after.std, null);
   assert.match(after.note, /1 nhà cung cấp chưa vào bản chuẩn \(n: mới trên web, chưa có trong bản chuẩn\)/);
   assert.equal(stampCalls, 1, "chỉ NCC chưa biết (vừa thêm) mới đọc updated_at từ web");
+});
+
+// ---------- N4 (soát #1305): khoá đột biến M6 (bỏ rememberStamp trong allDocs) và M5 (danh sách biết một phần mà lấy hết từ web) ----------
+test("N4/M6: bản ghi đọc qua allDocs mang dấu của lần đọc; web đăng lại sau đó → cổng vẫn so dấu lúc đọc, không gọi web", { timeout: 10000 }, async () => {
+  WEB_STAMPS = [{ id: "a", updated_at: U1 }, { id: "b", updated_at: U1 }];
+  stampCalls = 0;
+  const docs = await C.allDocs("supplier");
+  assert.deepEqual(docs.map((d) => d.id), ["a", "b"]);
+  assert.equal(stampCalls, 1, "allDocs đọc danh sách dấu một lần");
+  assert.deepEqual(docs.map((d) => C.readStampOf(d.data)), [{ id: "a", updated_at: U1 }, { id: "b", updated_at: U1 }]);
+  // Sau khi lượt đọc: a được đăng lại (U2) và bản chuẩn dựng lại với a mới.
+  WEB_STAMPS = [{ id: "a", updated_at: U2 }, { id: "b", updated_at: U1 }];
+  const newer = { ...META, suppliers: { a: { u: U2 }, b: { u: U1 } } };
+  const r = await C.stdOfRun(docs.map((d) => d.data), { io: { ...fixedIo, stamp: async () => newer }, retryMs: 0 });
+  assert.equal(r.std, null, "lượt dùng a cũ (U1), bản chuẩn có a mới → đường cũ");
+  assert.match(r.note, /a: sửa sau lần đăng bản chuẩn/);
+  assert.equal(stampCalls, 1, "không đọc lại danh sách dấu từ web");
+  const ok = await C.stdOfRun(docs.map((d) => d.data), { io: fixedIo, retryMs: 0 });
+  assert.ok(ok.std instanceof Map, "bản chuẩn dựng từ đúng bản ghi lượt đọc → dùng được");
+});
+
+test("N4/M5: danh sách biết một phần → chỉ NCC chưa biết lấy dấu từ web; NCC đã biết giữ dấu lúc đọc dù web có bản mới hơn", { timeout: 10000 }, async () => {
+  const a = { id: "a" }, b = { id: "b" }, n = { id: "n" };
+  C.rememberStamp(a, "a", U1); C.rememberStamp(b, "b", U1);
+  // Web: a vừa đăng lại (U2), n mới (U2); bản chuẩn dựng từ đúng trạng thái web đó.
+  WEB_STAMPS = [{ id: "a", updated_at: U2 }, { id: "b", updated_at: U1 }, { id: "n", updated_at: U2 }];
+  const newer = { ...META, suppliers: { a: { u: U2 }, b: { u: U1 }, n: { u: U2 } } };
+  stampCalls = 0;
+  const r = await C.stdOfRun([a, b, n], { io: { ...fixedIo, stamp: async () => newer }, retryMs: 0 });
+  assert.equal(stampCalls, 1);
+  assert.equal(r.std, null, "lấy hết dấu từ web thì a 'khớp' (U2) và lượt dùng nhầm bản chuẩn");
+  assert.match(r.note, /1 nhà cung cấp chưa vào bản chuẩn \(a: sửa sau lần đăng bản chuẩn\)/);
 });
 
 // ---------- mục 4: số đông, biên "gấp 3 lần" ----------
