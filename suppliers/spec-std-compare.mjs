@@ -79,9 +79,14 @@ export function oldSpeedNum(text) {
 // = 1097 (phẩy + đúng ba chữ số là hàng nghìn), "12,2kW" = 12,2. Ô khoảng ("618-680") → rỗng (bản chuẩn cũng không coi là số).
 const SPEED_SET = new Set([1000, 1200, 1500, 1800, 3000, 3600]);
 export function oldPowerNums(text, label = "") {
-  const t = String(text ?? "").normalize("NFKC").trim();
+  // Số vỡ dấu cách "10 . 6/1500" (yongcai 3M78 / EV80): người đọc chữ cũ hiểu 10,6, nên bộ đọc cũ gộp "N . N" thành một số.
+  const t = String(text ?? "").normalize("NFKC").trim().replace(/(\d)[\s ]+\.[\s ]+(\d)/g, "$1.$2");
   // Nhãn cột ghi tốc độ (rpm / r/min / 转速 / speed): số ≥ 1000 đứng ngay sau "/" và là số CUỐI của chuỗi "a/b" là tốc độ ("93/3200").
   const rpmLabel = /rpm|r\/min|转速|speed/i.test(String(label ?? "").normalize("NFKC"));
+  // Ô khoảng "618-680" / "287-316kw" / "75-118/3000": hai đầu khoảng là hai số nguồn ghi (ban-chuan-khoang: bản chuẩn lưu {min, max});
+  // số sau "/" là tốc độ. Chuỗi khác có "số-số" (mã, ngày) vẫn không đọc.
+  const rg = /^(\d+(?:[.,]\d+)?)\s*(?:kwm?|hp|ps)?\s*[-~–—]\s*(\d+(?:[.,]\d+)?)\s*(?:kwm?|hp|ps)?(?:\s*\/\s*\d+)?$/i.exec(t);
+  if (rg) return [rg[1], rg[2]].map((x) => Number(x.replace(",", "."))).filter((x) => x > 0);
   if (/\d\s*[-~–—]\s*\d/.test(t)) return [];
   const out = [];
   for (const m of t.matchAll(/(\d+(?:[.,]\d+)*)\s*(kwm|kw|hp|ps|bhp|rpm|r\/min|转|hz|kva)?/gi)) {

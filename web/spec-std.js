@@ -292,6 +292,8 @@
       const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
       const base = { col, rpm, oneSource: isOne(it), ...supOf(it) };
       if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
+      // Ô khoảng ("618-680"): hai đầu { min, max } (ban-chuan-khoang), hiện đúng như nguồn; chuỗi cũ "618-680" không đọc ở đây (skipped).
+      else if (x && typeof x === "object" && !Array.isArray(x) && powerOk(x.min) && powerOk(x.max) && x.min < x.max) out.push({ ...base, nums: [x.min, x.max], range: true, rating: rating(v.rating) });
       else if (Array.isArray(x) && x.length === 2 && x.every(powerOk)) {
         const rs = it.cond && Array.isArray(it.cond.ratings) && it.cond.ratings.length === 2 ? it.cond.ratings.map(rating) : null;
         if (rs && rs[0] && rs[1] && rs[0] !== rs[1]) x.forEach((n, i) => out.push({ ...base, nums: [n], rating: rs[i] }));
@@ -317,8 +319,8 @@
   }
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : ""].filter(Boolean).join(", ");
   const powerLabel = (e) => {
-    const n = e.nums.map(vnum).join(" / ");
-    return e.col === "hp" ? `${n} HP` : e.col === "kwm" ? `${n} kWm${e.nums.length > 1 ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
+    const n = e.range ? e.nums.map(vnum).join("-") : e.nums.map(vnum).join(" / ");
+    return e.col === "hp" ? `${n} HP` : e.col === "kwm" ? `${n} kWm${e.nums.length > 1 && !e.range ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
   };
   // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
   // Model có BẤT KỲ mục không hiện được (`powerSkipped`) thì giữ đường cũ cho CẢ model (Khoa 01/12/2026, như tốc độ): hiện riêng
@@ -329,7 +331,7 @@
     if (powerSkipped(fields, entries).length) return null;
     const by = new Map();
     for (const e of entries) {
-      const k = `${e.col}|${e.oneSource ? 1 : 0}|${e.nums.join(",")}`;
+      const k = `${e.col}|${e.oneSource ? 1 : 0}|${e.range ? "khoang|" : ""}${e.nums.join(",")}`;
       by.set(k, [...(by.get(k) || []), e]);
     }
     if (!by.size) return null;
@@ -337,7 +339,7 @@
     const values = [...by.values()].map((list) => {
       const conds = new Map();
       for (const e of list) { const k = powerCond(e); conds.set(k, [...(conds.get(k) || []), e]); }
-      return { n: list[0].nums[0], nums: list[0].nums, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
+      return { n: list[0].nums[0], nums: list[0].nums, range: !!list[0].range, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
         conds: [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
     }).sort(order);
     return { values, top: [], oneOnly: false, text: values.map((v) => v.label).join(" / ") };
