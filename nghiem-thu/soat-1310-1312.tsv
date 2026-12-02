@@ -1,0 +1,167 @@
+key	dau	loai	cot	gia_tri	rpm	muc	missing	ids	raw	khop
+3M78	-	mang-cu	kwm	[10,6,1500,12,8,1800,18,5,3000,18,5,3600]			ambiguous,speed	yongcai-elecmama	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600	
+3M78	+	vo-dau-cach	kwm	10.6	1500			yongcai-elecmama	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600	KHOP
+3M78	+	vo-dau-cach	kwm	12.8	1800			yongcai-elecmama	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600	KHOP
+3M78	+	vo-dau-cach	kwm	18.5	3000			yongcai-elecmama	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600	KHOP
+3M78	+	vo-dau-cach	kwm	18.5	3600			yongcai-elecmama	10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600	KHOP
+4110/125Z09D	-	chuoi-cu	kwm	"65-72"			speed	yongcai-elecmama	65-72kw	
+4110/125Z09D	+	khoang	kwm	65-72			speed	yongcai-elecmama	65-72kw	KHOP
+4DW9239DHMS20W	-	chuoi-cu	kwm	"29-32"			speed	yongcai-elecmama	29-32kw	
+4DW9239DHMS20W	+	khoang	kwm	29-32			speed	yongcai-elecmama	29-32kw	KHOP
+4DX2145D	-	chuoi-cu	kwm	"33-36"			speed	yongcai-elecmama	33-36kw	
+4DX2145D	+	khoang	kwm	33-36			speed	yongcai-elecmama	33-36kw	KHOP
+4DX2153DHMS20W	-	chuoi-cu	kwm	"39-43"			speed	yongcai-elecmama	39-43kw	
+4DX2153DHMS20W	+	khoang	kwm	39-43			speed	yongcai-elecmama	39-43kw	KHOP
+4DX2250D	-	chuoi-cu	kwm	"37-41"			speed	yongcai-elecmama	37-41kw	
+4DX2250D	+	khoang	kwm	37-41			speed	yongcai-elecmama	37-41kw	KHOP
+4DX2265DHMS20W	-	chuoi-cu	kwm	"48-53"			speed	yongcai-elecmama	48-53kw	
+4DX2265DHMS20W	+	khoang	kwm	48-53			speed	yongcai-elecmama	48-53kw	KHOP
+4DX2365D	-	chuoi-cu	kwm	"48-53"			speed	yongcai-elecmama	48-53kw	
+4DX2365D	+	khoang	kwm	48-53			speed	yongcai-elecmama	48-53kw	KHOP
+4DX2378DHMS20W	-	chuoi-cu	kwm	"57-63"			speed	yongcai-elecmama	57-63kw	
+4DX2378DHMS20W	+	khoang	kwm	57-63			speed	yongcai-elecmama	57-63kw	KHOP
+CA4DF212D	-	chuoi-cu	kwm	"84-92"			speed	yongcai-elecmama	84-92kw	
+CA4DF212D	+	khoang	kwm	84-92			speed	yongcai-elecmama	84-92kw	KHOP
+CA6DF217D	-	chuoi-cu	kwm	"125-138"			speed	yongcai-elecmama	125-138kw	
+CA6DF217D	+	khoang	kwm	125-138			speed	yongcai-elecmama	125-138kw	KHOP
+CA6DF219D	-	chuoi-cu	kwm	"140-154"			speed	yongcai-elecmama	140-154kw	
+CA6DF219D	+	khoang	kwm	140-154			speed	yongcai-elecmama	140-154kw	KHOP
+CA6DF2D14D	-	chuoi-cu	kwm	"96-105"			speed	yongcai-elecmama	96-105kw	
+CA6DF2D14D	+	khoang	kwm	96-105			speed	yongcai-elecmama	96-105kw	KHOP
+CA6DL124D	-	chuoi-cu	kwm	"176-194"			speed	yongcai-elecmama	176-194kw	
+CA6DL124D	+	khoang	kwm	176-194			speed	yongcai-elecmama	176-194kw	KHOP
+CA6DL227D	-	chuoi-cu	kwm	"205-226"			speed	yongcai-elecmama	205-226kw	
+CA6DL227D	+	khoang	kwm	205-226			speed	yongcai-elecmama	205-226kw	KHOP
+CA6DL230	-	chuoi-cu	kwm	"227-251"			speed	yongcai-elecmama	227-251kw	
+CA6DL230	+	khoang	kwm	227-251			speed	yongcai-elecmama	227-251kw	KHOP
+CA6DM239D	-	chuoi-cu	kwm	"287-316"			speed	yongcai-elecmama	287-316kw	
+CA6DM239D	+	khoang	kwm	287-316			speed	yongcai-elecmama	287-316kw	KHOP
+CA6DM241D	-	chuoi-cu	kwm	"300-330"			speed	yongcai-elecmama	300-330kw	
+CA6DM241D	+	khoang	kwm	300-330			speed	yongcai-elecmama	300-330kw	KHOP
+CA6DM2J39D	-	chuoi-cu	kwm	"287-316"			speed	yongcai-elecmama	287-316kw	
+CA6DM2J39D	+	khoang	kwm	287-316			speed	yongcai-elecmama	287-316kw	KHOP
+CA6DM2J41D	-	chuoi-cu	kwm	"300-330"			speed	yongcai-elecmama	300-330kw	
+CA6DM2J41D	+	khoang	kwm	300-330			speed	yongcai-elecmama	300-330kw	KHOP
+CA6DN145D	-	chuoi-cu	kwm	"332-365"			speed	yongcai-elecmama	332-365kw	
+CA6DN145D	+	khoang	kwm	332-365			speed	yongcai-elecmama	332-365kw	KHOP
+CA6DN1J45D	-	chuoi-cu	kwm	"332-365"			speed	yongcai-elecmama	332-365kw	
+CA6DN1J45D	+	khoang	kwm	332-365			speed	yongcai-elecmama	332-365kw	KHOP
+D25PRO	-	chuoi-cu	kwm	"118-125"	3000			yunnei-power	118-125/3000	
+D25PRO	+	khoang	kwm	118-125	3000			yunnei-power	118-125/3000	KHOP
+D30TCIF	-	chuoi-cu	kwm	"93-125"	2800			yunnei-power	93-125/2800	
+D30TCIF	+	khoang	kwm	93-125	2800			yunnei-power	93-125/2800	KHOP
+D30TCIF200	-	chuoi-cu	kwm	"125-147"	2800			yunnei-power	125 -147 /2800	
+D30TCIF200	+	khoang	kwm	125-147	2800			yunnei-power	125 -147 /2800	KHOP
+D40TCIF	-	chuoi-cu	kwm	"95-147"	2300			yunnei-power	95-147/2300	
+D40TCIF	+	khoang	kwm	95-147	2300			yunnei-power	95-147/2300	KHOP
+D43TCIF	-	chuoi-cu	kwm	"121-162"	2300			yunnei-power	121-162/2300	
+D43TCIF	+	khoang	kwm	121-162	2300			yunnei-power	121-162/2300	KHOP
+D45TCIF	-	chuoi-cu	kwm	"140-176"	2300			yunnei-power	140-176/2300	
+D45TCIF	+	khoang	kwm	140-176	2300			yunnei-power	140-176/2300	KHOP
+D47TCIF	-	chuoi-cu	kwm	"147-180"	2300			yunnei-power	147-180/2300	
+D47TCIF	+	khoang	kwm	147-180	2300			yunnei-power	147-180/2300	KHOP
+EV80	-	mang-cu	kwm	[13,5,3000,15,3600]			ambiguous,speed	yongcai-elecmama	13 . 5/3000 15/3600	
+EV80	+	vo-dau-cach	kwm	13.5	3000			yongcai-elecmama	13 . 5/3000 15/3600	KHOP
+EV80	+	vo-dau-cach	kwm	15	3600			yongcai-elecmama	13 . 5/3000 15/3600	KHOP
+WD129TAD23	-	chuoi-cu	kwm	"235-259"			speed	eastern-lion-fuan	235-259	
+WD129TAD23	+	khoang	kwm	235-259			speed	eastern-lion-fuan	235-259	KHOP
+WD129TAD2310	-	chuoi-cu	kwm	"235-259"			speed	eastern-lion-fuan	235-259	
+WD129TAD2310	+	khoang	kwm	235-259			speed	eastern-lion-fuan	235-259	KHOP
+WD129TAD25	-	chuoi-cu	kwm	"258-284"			speed	eastern-lion-fuan	258-284	
+WD129TAD25	+	khoang	kwm	258-284			speed	eastern-lion-fuan	258-284	KHOP
+WD129TAD2510	-	chuoi-cu	kwm	"258-284"			speed	eastern-lion-fuan	258-284	
+WD129TAD2510	+	khoang	kwm	258-284			speed	eastern-lion-fuan	258-284	KHOP
+WD135TAD28	-	chuoi-cu	kwm	"280-308"			speed	eastern-lion-fuan	280-308	
+WD135TAD28	+	khoang	kwm	280-308			speed	eastern-lion-fuan	280-308	KHOP
+WD135TAD2810	-	chuoi-cu	kwm	"280-308"			speed	eastern-lion-fuan	280-308	
+WD135TAD2810	+	khoang	kwm	280-308			speed	eastern-lion-fuan	280-308	KHOP
+WD145TAD30	-	chuoi-cu	kwm	"309-340"			speed	eastern-lion-fuan	309-340	
+WD145TAD30	+	khoang	kwm	309-340			speed	eastern-lion-fuan	309-340	KHOP
+WD145TAD3010	-	chuoi-cu	kwm	"309-340"			speed	eastern-lion-fuan	309-340	
+WD145TAD3010	+	khoang	kwm	309-340			speed	eastern-lion-fuan	309-340	KHOP
+WD145TAD3310	-	chuoi-cu	kwm	"339-373"			speed	eastern-lion-fuan	339-373	
+WD145TAD3310	+	khoang	kwm	339-373			speed	eastern-lion-fuan	339-373	KHOP
+WD145TAD33L	-	chuoi-cu	kwm	"339-373"			speed	eastern-lion-fuan	339-373	
+WD145TAD33L	+	khoang	kwm	339-373			speed	eastern-lion-fuan	339-373	KHOP
+WD145TAD35	-	chuoi-cu	kwm	"353-388"			speed	eastern-lion-fuan	353-388	
+WD145TAD35	+	khoang	kwm	353-388			speed	eastern-lion-fuan	353-388	KHOP
+WD145TAD3510	-	chuoi-cu	kwm	"353-388"			speed	eastern-lion-fuan	353-388	
+WD145TAD3510	+	khoang	kwm	353-388			speed	eastern-lion-fuan	353-388	KHOP
+WD164TAD43	-	chuoi-cu	kwm	"430-473"			speed	eastern-lion-fuan	430-473	
+WD164TAD43	+	khoang	kwm	430-473			speed	eastern-lion-fuan	430-473	KHOP
+WD164TAD45	-	chuoi-cu	kwm	"450-495"			speed	eastern-lion-fuan	450-495	
+WD164TAD45	+	khoang	kwm	450-495			speed	eastern-lion-fuan	450-495	KHOP
+WD180TAD61	-	chuoi-cu	kwm	"618-680"			speed	eastern-lion-fuan	618-680	
+WD180TAD61	+	khoang	kwm	618-680			speed	eastern-lion-fuan	618-680	KHOP
+WD269TAD38	-	chuoi-cu	kwm	"382-420"			speed	eastern-lion-fuan	382-420	
+WD269TAD38	+	khoang	kwm	382-420			speed	eastern-lion-fuan	382-420	KHOP
+WD269TAD3810	-	chuoi-cu	kwm	"382-420"			speed	eastern-lion-fuan	382-420	
+WD269TAD3810	+	khoang	kwm	382-420			speed	eastern-lion-fuan	382-420	KHOP
+WD269TAD41	-	chuoi-cu	kwm	"418-460"			speed	eastern-lion-fuan	418-460	
+WD269TAD41	+	khoang	kwm	418-460			speed	eastern-lion-fuan	418-460	KHOP
+WD269TAD4110	-	chuoi-cu	kwm	"418-460"			speed	eastern-lion-fuan	418-460	
+WD269TAD4110	+	khoang	kwm	418-460			speed	eastern-lion-fuan	418-460	KHOP
+WD269TAD43	-	chuoi-cu	kwm	"432-475"			speed	eastern-lion-fuan	432-475	
+WD269TAD43	+	khoang	kwm	432-475			speed	eastern-lion-fuan	432-475	KHOP
+WD269TAD4310	-	chuoi-cu	kwm	"432-475"			speed	eastern-lion-fuan	432-475	
+WD269TAD4310	+	khoang	kwm	432-475			speed	eastern-lion-fuan	432-475	KHOP
+WD269TAD45	-	chuoi-cu	kwm	"465-512"			speed	eastern-lion-fuan	465-512	
+WD269TAD45	+	khoang	kwm	465-512			speed	eastern-lion-fuan	465-512	KHOP
+WD269TAD4510	-	chuoi-cu	kwm	"465-512"			speed	eastern-lion-fuan	465-512	
+WD269TAD4510	+	khoang	kwm	465-512			speed	eastern-lion-fuan	465-512	KHOP
+WD269TAD48	-	chuoi-cu	kwm	"482-530"			speed	eastern-lion-fuan	482-530	
+WD269TAD48	+	khoang	kwm	482-530			speed	eastern-lion-fuan	482-530	KHOP
+WD269TAD4810	-	chuoi-cu	kwm	"482-530"			speed	eastern-lion-fuan	482-530	
+WD269TAD4810	+	khoang	kwm	482-530			speed	eastern-lion-fuan	482-530	KHOP
+WD269TAD50	-	chuoi-cu	kwm	"506-556"			speed	eastern-lion-fuan	506-556	
+WD269TAD50	+	khoang	kwm	506-556			speed	eastern-lion-fuan	506-556	KHOP
+WD269TAD5010	-	chuoi-cu	kwm	"506-556"			speed	eastern-lion-fuan	506-556	
+WD269TAD5010	+	khoang	kwm	506-556			speed	eastern-lion-fuan	506-556	KHOP
+WD269TAD56	-	chuoi-cu	kwm	"562-618"			speed	eastern-lion-fuan	562-618	
+WD269TAD56	+	khoang	kwm	562-618			speed	eastern-lion-fuan	562-618	KHOP
+WD269TAD5610	-	chuoi-cu	kwm	"562-618"			speed	eastern-lion-fuan	562-618	
+WD269TAD5610	+	khoang	kwm	562-618			speed	eastern-lion-fuan	562-618	KHOP
+WD287TAD58	-	chuoi-cu	kwm	"588-647"			speed	eastern-lion-fuan	588-647	
+WD287TAD58	+	khoang	kwm	588-647			speed	eastern-lion-fuan	588-647	KHOP
+WD287TAD5810	-	chuoi-cu	kwm	"588-647"			speed	eastern-lion-fuan	588-647	
+WD287TAD5810	+	khoang	kwm	588-647			speed	eastern-lion-fuan	588-647	KHOP
+WD287TAD61L	-	chuoi-cu	kwm	"618-680"			speed	eastern-lion-fuan	618-680	
+WD287TAD61L	+	khoang	kwm	618-680			speed	eastern-lion-fuan	618-680	KHOP
+WD287TAD61L10	-	chuoi-cu	kwm	"618-680"			speed	eastern-lion-fuan	618-680	
+WD287TAD61L10	+	khoang	kwm	618-680			speed	eastern-lion-fuan	618-680	KHOP
+WD327TAD68	-	chuoi-cu	kwm	"682-750"			speed	eastern-lion-fuan	682-750	
+WD327TAD68	+	khoang	kwm	682-750			speed	eastern-lion-fuan	682-750	KHOP
+WD327TAD6810	-	chuoi-cu	kwm	"682-750"			speed	eastern-lion-fuan	682-750	
+WD327TAD6810	+	khoang	kwm	682-750			speed	eastern-lion-fuan	682-750	KHOP
+WD327TAD73	-	chuoi-cu	kwm	"730-803"			speed	eastern-lion-fuan	730-803	
+WD327TAD73	+	khoang	kwm	730-803			speed	eastern-lion-fuan	730-803	KHOP
+WD327TAD78	-	chuoi-cu	kwm	"780-858"			speed	eastern-lion-fuan	780-858	
+WD327TAD78	+	khoang	kwm	780-858			speed	eastern-lion-fuan	780-858	KHOP
+WD327TAD7810	-	chuoi-cu	kwm	"780-858"			speed	eastern-lion-fuan	780-858	
+WD327TAD7810	+	khoang	kwm	780-858			speed	eastern-lion-fuan	780-858	KHOP
+WD327TAD82	-	chuoi-cu	kwm	"820-902"			speed	eastern-lion-fuan	820-902	
+WD327TAD82	+	khoang	kwm	820-902			speed	eastern-lion-fuan	820-902	KHOP
+WD327TAD8210	-	chuoi-cu	kwm	"820-902"			speed	eastern-lion-fuan	820-902	
+WD327TAD8210	+	khoang	kwm	820-902			speed	eastern-lion-fuan	820-902	KHOP
+WD327TAD88	-	chuoi-cu	kwm	"882-970"			speed	eastern-lion-fuan	882-970	
+WD327TAD88	+	khoang	kwm	882-970			speed	eastern-lion-fuan	882-970	KHOP
+WJ43D6	-	chuoi-cu	kwm	"56-61.6"			speed	eastern-lion-fuan	56-61.6	
+WJ43D6	+	khoang	kwm	56-61.6			speed	eastern-lion-fuan	56-61.6	KHOP
+WJ45TAD7	-	chuoi-cu	kwm	"66-72.6"			speed	eastern-lion-fuan	66-72.6	
+WJ45TAD7	+	khoang	kwm	66-72.6			speed	eastern-lion-fuan	66-72.6	KHOP
+WJ65TD8	-	chuoi-cu	kwm	"84-92.4"			speed	eastern-lion-fuan	84-92.4	
+WJ65TD8	+	khoang	kwm	84-92.4			speed	eastern-lion-fuan	84-92.4	KHOP
+WJ68TAD11	-	chuoi-cu	kwm	"110-121"			speed	eastern-lion-fuan	110-121	
+WJ68TAD11	+	khoang	kwm	110-121			speed	eastern-lion-fuan	110-121	KHOP
+WJ78TAD17	-	chuoi-cu	kwm	"170-187"			speed	eastern-lion-fuan	170-187	
+WJ78TAD17	+	khoang	kwm	170-187			speed	eastern-lion-fuan	170-187	KHOP
+WJ97TAD21	-	chuoi-cu	kwm	"215-236"			speed	eastern-lion-fuan	215-236	
+WJ97TAD21	+	khoang	kwm	215-236			speed	eastern-lion-fuan	215-236	KHOP
+WJ97TAD24	-	chuoi-cu	kwm	"240-264"			speed	eastern-lion-fuan	240-264	
+WJ97TAD24	+	khoang	kwm	240-264			speed	eastern-lion-fuan	240-264	KHOP
+WX287TAD68	-	chuoi-cu	kwm	"682-750"			speed	eastern-lion-fuan	682-750	
+WX287TAD68	+	khoang	kwm	682-750			speed	eastern-lion-fuan	682-750	KHOP
+YN25PLUS	-	chuoi-cu	kwm	"75-118"	3000			yunnei-power	75-118/3000	
+YN25PLUS	+	khoang	kwm	75-118	3000			yunnei-power	75-118/3000	KHOP
+YN25PLUS160	-	chuoi-cu	kwm	"101-118"	3000			yunnei-power	101-118/3000	
+YN25PLUS160	+	khoang	kwm	101-118	3000			yunnei-power	101-118/3000	KHOP
