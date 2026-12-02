@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**02/12 06:43Z UTC: ĐO LƯỢT 19 XONG** (#1313 @8b55919b ↔ 16e7dff5; điều phối tự đếm TSV khớp: top 30 0 đổi, all 152 lượt 211 ra / 141 vào, mọi dòng trực tiếp; 70 ra thuần: 49 số cũ sai nguồn, 21 số cũ đúng mất do K2 = genlitec DE2V920/1000, xinhengxin 192F, yongcai QC380D → K2 sẽ lấy lại); phiên đo đã đóng. #1313 đang gộp main + CI → merge. Soát 1314/1315 đang chạy, đã thấy lỗi #1315: WT734C 'WINDING 312' đọc null, HCI634K n1070 'Winding 311 and 312' đọc '311', HCI634K 904↔908 bị gộp dù không phải làm tròn.
+
 **02/12 05:46Z UTC: KHOA 'Ok làm đi' Q4 #1314**: cột Thông số ở danh sách BĐK = tóm tắt bản chuẩn (cổng giao tiếp, tự khởi động / mất lưới, ECU, hoà đồng bộ); model không dữ liệu giữ 'Dòng nguồn'; chưa làm ô lọc. Làm CHUNG với phiên sửa #1314 theo soát (cùng tệp), giao khi soát 1314/1315 xong.
 
 **02/12 05:42Z UTC: KHOA '1,2,3,5 làm như đề xuất'** (bộ nhớ chuan-hoa-datasheet): #1315 giữ Ratings Book khi hoà chữ số; không gộp khi dòng bỏ có hiệu suất; winding_note khoá riêng. #1314 khối Bảo vệ / hiển thị: có, sau khi duyệt protections/alarms (việc sau). Q4 cột Thông số danh sách BĐK: đang giải thích. → Khi soát 1314/1315 xong: một phiên sửa #1315 (Q1, Q2 + lỗi soát) và sửa #1314 theo soát.
