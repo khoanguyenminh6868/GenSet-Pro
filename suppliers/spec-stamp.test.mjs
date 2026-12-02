@@ -261,7 +261,7 @@ test("waitGate theo từng lý do: chờ bao lâu, câu ghi chú tiếng Việt 
   ];
   for (const [name, over, wait, note, timedOut] of cases) {
     let t = now0;
-    const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; guard(t); }, stamp: async () => STAMP, stamps: sup, readers: ok, ...over });
+    const r = await waitGate({ now: () => t, sleep: async (ms) => { t += ms; guard(t - now0); }, stamp: async () => STAMP, stamps: sup, readers: ok, ...over });
     assert.equal(r.ok, false, name);
     assert.equal(t - now0, wait, `${name}: thời gian chờ`);
     assert.equal(r.timedOut, timedOut, name);
