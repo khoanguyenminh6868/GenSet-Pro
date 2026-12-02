@@ -224,7 +224,8 @@ test("prep cờ BẬT: dấu khớp → meta.std; bản chuẩn đang ghi dở q
   try {
     const R = { "web/catalog.js": "r" }, ST = { v: 1, state: "done", at: "s", readers: R, suppliers: { "cn-band": { u: "2026-12-01T00:00:00Z" } }, ahead: [] };
     let t = 0;
-    const base = { now: () => t, sleep: async (ms) => { t += ms; }, stamp: async () => ST, head: async () => ({ state: "done", at: "s" }), stamps: async () => [{ id: "cn-band", updated_at: "2026-12-01T00:00:00Z" }], readers: async () => R, load: async () => new Map() };
+    // S5: vòng chờ không dừng (đột biến M3) → ném lỗi (test đỏ), không treo.
+    const base = { now: () => t, sleep: async (ms) => { t += ms; if (t > 3 * 60 * 60 * 1000) throw new Error("đồng hồ ảo quá 3 giờ: vòng chờ không dừng"); }, stamp: async () => ST, head: async () => ({ state: "done", at: "s" }), stamps: async () => [{ id: "cn-band", updated_at: "2026-12-01T00:00:00Z" }], readers: async () => R, load: async () => new Map() };
     const ok = tmpDir("std-on");
     await C.prep("IB0000000017", ok, { origin: "cn" }, [BAND], null, io0({ io: { std: base } }));
     assert.deepEqual(readJ(ok, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" }, std: true });
