@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**02/12 05:46Z UTC: KHOA 'Ok làm đi' Q4 #1314**: cột Thông số ở danh sách BĐK = tóm tắt bản chuẩn (cổng giao tiếp, tự khởi động / mất lưới, ECU, hoà đồng bộ); model không dữ liệu giữ 'Dòng nguồn'; chưa làm ô lọc. Làm CHUNG với phiên sửa #1314 theo soát (cùng tệp), giao khi soát 1314/1315 xong.
+
 **02/12 05:42Z UTC: KHOA '1,2,3,5 làm như đề xuất'** (bộ nhớ chuan-hoa-datasheet): #1315 giữ Ratings Book khi hoà chữ số; không gộp khi dòng bỏ có hiệu suất; winding_note khoá riêng. #1314 khối Bảo vệ / hiển thị: có, sau khi duyệt protections/alarms (việc sau). Q4 cột Thông số danh sách BĐK: đang giải thích. → Khi soát 1314/1315 xong: một phiên sửa #1315 (Q1, Q2 + lỗi soát) và sửa #1314 theo soát.
 
 **02/12 05:09Z UTC: SOÁT #1313 ĐẠT** (nghiem-thu/soat-1313.md: 0 trước đúng nay sai, 20 trước đúng nay mất theo K1–K3, 42 gán mới đúng, 13 ô giả không lệch; ngoại lệ changchai 4G33 cần, Khoa đã chốt giữ); phiên soát đã đóng. ĐO LƯỢT 19 cloud Sonnet (xem id dòng sau) khoá 8b55919b, gốc merge-base → nghiem-thu/do-gop-luot-19.md. Sau merge #1313: PR 15 fixspec + 3 lỗi bộ đọc (gia-tri-sai-67), K2.
