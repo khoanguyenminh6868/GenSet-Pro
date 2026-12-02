@@ -210,6 +210,16 @@
   // lays "Coolant capacity" over the size cell (victory-generator n112).
   const SIZE3 = "\\d\\s*[*×xX]\\s*\\d+\\s*[*×xX]\\s*\\d";
   const NO_SIZE_NUM_FIRST = new RegExp(`^(?![\\s\\S]*${SIZE3})\\d`), NO_SIZE_ANY_NUM = new RegExp(`^(?![\\s\\S]*${SIZE3})[\\s\\S]*\\d`);
+  // A bore × stroke value. The first shape is the one read before 01/12/2026. Then (duong-kinh-hanh-trinh-2, Khoa 01/12/2026 câu 2, 3):
+  // a pair in inches with the unit written in the cell ("5.67 x 6.5 in", hipower; spec-norm converts it with mm_from_in), and a pair in
+  // mm with the same pair in inches in brackets ("87.0 x 92.4 (3.43 x 3.64)" under "mm (in.)", kubota; "110 mm / 132 mm (4,33in / 5,20in)",
+  // agco; spec-norm reads the mm part as written, no conversion). Kept verbatim: spec-norm decides the unit from the cell, label, unit cell.
+  const BORE_TWO_UNIT = /^mm\s*\(\s*in\.?\s*\)$/i;
+  const BORE_VALUE = new RegExp([
+    String.raw`^\d+(\.\d+)?(\s*(mm)?\s*[*×xX/]\s*\d+(\.\d+)?)?\s*[(（]?(mm)?[)）]?$`,
+    String.raw`^\d+(\.\d+)?\s*[*×xX]\s*\d+(\.\d+)?\s*(in|inch|inches)\.?$`,
+    String.raw`^\d+(\.\d+)?\s*(mm)?\s*[*×xX/]\s*\d+(\.\d+)?\s*(mm)?\s*[(（]\s*\d+([.,]\d+)?\s*(in)?\s*[*×xX/]\s*\d+([.,]\d+)?\s*(in)?\s*[)）]$`,
+  ].join("|"), "i");
   const N = /\d/, TXT = /[a-z一-鿿]{3}/i, BY = /\d\s*[*×xX/]\s*\d/;
   // A fuel figure: "35L/h", "199g/KW.h", "0.191", "31,5".
   const FUEL_OK = /^[≤<~≈]?\s*\d[\d.,\s/~-]*\s*(l\s*\/\s*h(r|our)?|l\s*\/\s*jam|lph|g\/kw\.?h|g\/\(kw\.?h\)|g\/kwh|kg\/kw\w*[·.-]?h\w*|l|g|kg\/h|m³\/h|m3\/h|nm3\/h|nm³\/h|litres?\/h(our)?|gal\/h)?\s*$/i, NOT_FUEL = /lub|oil\s*consum|air\s*consum|fan|run(ning)?\s*(time|hours?)/i;
@@ -246,7 +256,7 @@
     ["battery", "genset", "Ắc quy", /^\s*batter(y|ies)\s*(capacity|qty|quantity|type)?\s*[:：]?\s*$|number\s*of\s*batter|^\s*(蓄电池|电瓶)(容量|规格|数量)?\s*$/i, /volt|charg|alarm|under|over|negative|positive|monitor|recommend|port|pin/i, /\d\s*(a\s?h|a\.h|安时)\b|\d\s*[×x*]\s*\d|^\s*\d{1,2}\s*$/i],
     ["standards", "genset", "Tiêu chuẩn, chứng nhận", /^\s*(standards|certifications?|certificates?|compl(y|ies|iance)\s*with|执行标准|产品标准|认证)\s*[:：]?\s*$/i, null, /\biso\s?-?\d|\biec\s?\d|\ben\s?\d|\bgb\s?\/?\s?t?\s?\d|\bbs\s?\d|\bce\b|\bcsa\b|\bul\s?\d|\bnema\b|\bdin\b|\bvde\b|\bjis\b|\bas\s?\d|\bccs\b|\bepa\b|\bcarb\b/i],
     ["overload", "genset", "Khả năng quá tải", /overload\s*(capa\w*|capabil\w*|ability)|过载能力|^\s*overload\s*[:：]?\s*$/i, /protect|timeout|alarm|trip|relay|action|measur|current|power|功率|load\s*shed|保护/i, /\d\s*(%|％|倍)|\d\s*(h|hrs?|hours?|min|mins?|minutes?|s|sec|seconds?|小时|分钟|秒)\b|\d\s*(小时|分钟|秒)/i],
-    ["bore", "engine", "Đường kính × hành trình", /bore|stroke|storke|strock|cylinder\s*diameter|缸径|行程/i, null, /^\d+(\.\d+)?(\s*(mm)?\s*[*×xX/]\s*\d+(\.\d+)?)?\s*[(（]?(mm)?[)）]?$/i],
+    ["bore", "engine", "Đường kính × hành trình", /bore|stroke|storke|strock|cylinder\s*diameter|缸径|行程/i, null, BORE_VALUE],
     ["disp", "engine", "Dung tích xi lanh", /displace|swept|\bdisp\b|排量|排气量/i, null, /^\d+([.,]\d+)?\s*(l|ltr|litres?|cc|ml)?$/i],
     ["cyl", "engine", "Số xi lanh", /cylinder|^cyl|^cil|气缸|缸数/i, /air\s*flow/i, /^(\d{1,2}|\d{1,2}\s*[-–]?\s*(l|v|in\s*-?\s*line|cyl\w*)\b.*|\d{1,2}\s*缸.*|[lv]\s?-?\d{1,2}|in-?line.*|vertical.*|v-?type.*)$/i],
     // ^ "6 in line" / "6in line" (longkai, xinhengxin), "12缸V型水冷" (lees): a count before the layout (bo-doc-tieu-hao).
@@ -342,6 +352,46 @@
     const L = String(label || "").trim();
     if (!specKeys.has(L)) { const k = specKeyOf(L); specKeys.set(L, k && NOT_OF[k]?.test(L) ? null : k); }
     return specKeys.get(L);
+  }
+  // Bore and stroke written apart (duong-kinh-hanh-trinh, Khoa 01/12/2026 "sửa luật chung, có đo"): two columns "| 缸径mm | 行程mm"
+  // (bdadl, zhengdian, sanq, xinzhengfa...) or two label lines "| Bore | mm | 90" + "| Stroke | mm | 105" (xinrongbang, shanhua,
+  // koten, repower...). The `bore` key is bore × stroke; read apart, the stroke cell was dropped (its title has the same key) and the
+  // bore stood alone. Joined into one figure "90 × 105" ONLY when the bore title names the bore alone, the title RIGHT after it (next
+  // column of the same row, next line of the same column) names the stroke alone, and both cells are one number of 50-400, with "mm"
+  // or no unit written (inch, cm: not converted, left as before). Not a stroke count ("4-stroke", 冲程数), nor a stroke of another
+  // thing (intake / pump / injection / valve stroke). Anything else: the bore alone, as before.
+  const BORE_W = /bore|缸径|cylinder\s*diameter/i, STROKE_W = /stroke|storke|strock|stoke|行程|冲程/i;
+  const STROKE_NOT = /intake|exhaust|compress|power|pump|inject|valve|suction|吸气|进气|排气|压缩|做功|泵|喷油|气门|[二四两]|(?<![\d.])[24](?![\d.])|four|two|数|no\.?\s*of|number|cycle|ratio|比/i;
+  const BS_UNIT_NOT = /(?<![a-z])(in|inch|inches|cm)(?![a-z])|″|"/i;
+  const boreOnly = (L) => BORE_W.test(L) && !STROKE_W.test(L) && !/ratio|比|pipe|exhaust|管|bearing|轴|valve|pump|泵/i.test(L) && !BS_UNIT_NOT.test(L);
+  const strokeOnly = (L) => STROKE_W.test(L) && !BORE_W.test(L) && !STROKE_NOT.test(L) && !BS_UNIT_NOT.test(L);
+  // → { key, label, value, joinedCells } or null. bl / sl: the two titles as written (with their unit), bv / sv: the two cells.
+  // `joinedCells`: the two cells as written; the value is not verbatim in the source (spec-standard marks it rawJoined, so its
+  // check looks for each figure in the table, as for the cells a vertical sheet joins).
+  function boreStroke(bl, bv, sl, sv) {
+    const m = [bv, sv].map((v) => String(v ?? "").trim().match(/^(\d{2,3}(?:\.\d+)?)\s*(mm)?$/i));
+    if (!m[0] || !m[1] || !boreOnly(bl) || !strokeOnly(sl)) return null;
+    const b = +m[0][1], s = +m[1][1];
+    if (!(b >= 50 && b <= 400 && s >= 50 && s <= 400)) return null;
+    const value = `${m[0][1]} × ${m[1][1]}${m[0][2] || m[1][2] ? " mm" : ""}`;
+    return specFits("bore", value) ? { key: "bore", label: `${bl} × ${sl}`, value, joinedCells: [String(bv).trim(), String(sv).trim()] } : null;
+  }
+  // One cell "cylinders - bore × stroke" ("4-80×90", "12×135×150", "3-78X85"; duong-kinh-hanh-trinh-2, Khoa 01/12/2026 câu 4): read ONLY
+  // when the label names the three in that order (a count of cylinders, then the bore, then the stroke: "Cylinder- Bore×Stroke",
+  // "Cylinder *Bore*Stroke (Qty*mm*mm)", "缸数*缸径*行程", "气缸数/缸径X行程mm", "Number of cylinders, Bore×Stroke"). "Cylinder bore x
+  // stroke", "Cylinder diameter*stroke", "缸径*行程" with a cell "2-88*72" name no count: not read. → one `bore` spec "d × s" carrying
+  // the count as `comboCyl` (checked against the row's own cylinder cell at the end of fromSupplier, comboCyls), or null.
+  const COMBO_COUNT = /缸数|气缸数|cylinders?\s*(no\b|no\.|number|qty)|(no\.?|number)\s*of\s*cylinders?|^\s*cylinders?\s*(?=[-*×x/,]|\s+[-*×x/])/i;
+  const COMBO_BORE = /bore|缸径/i, COMBO_STROKE = /stroke|storke|行程/i;
+  const COMBO_VAL = /^(\d{1,2})\s*[-－×xX*]\s*(\d{2,3}(?:\.\d+)?)\s*[×xX*-]\s*(\d{2,3}(?:\.\d+)?)$/;
+  function comboSpecs(label, cell) {
+    const L = String(label || ""), v = String(cell ?? "").normalize("NFKC").trim(), m = v.match(COMBO_VAL);
+    if (!m) return null;
+    const ci = L.search(COMBO_COUNT), bi = L.search(COMBO_BORE), si = L.search(COMBO_STROKE);
+    if (ci < 0 || bi < 0 || si < 0 || !(ci < bi && bi < si) || /cylinder\s*diameter/i.test(L)) return null;
+    const z = +m[1], b = +m[2], s = +m[3];
+    if (!(z >= 1 && z <= 20 && b >= 50 && b <= 400 && s >= 50 && s <= 400)) return null;
+    return { key: "bore", label: L, value: `${m[2]} × ${m[3]}`, joinedCells: [String(cell).trim()], comboCyl: m[1] };
   }
   // The key of a label read under a part heading of a label sheet (buoc-4-h, 25/11/2026). The set's site conditions (`ambient`) and its
   // overload capability are the SET's only outside the engine's and the alternator's parts. Under "Alternator" an altitude is the
@@ -872,7 +922,7 @@
     // the genset model) and "| QSK50-G17 | S7L1D-G41" (models): stack counts the lines read after that heading.
     let stack = 0, engBlock = false;
     // The cells of the last line of fuel units ("| Rating | gr/kWh | L/hr"): the unit of each column of the fuel lines below.
-    let fuelUnits = null;
+    let fuelUnits = null, pendBS = null;
     // Models running across line up at the right: a row with a second label cell ("| Engine | Engine Model | LPG210 |
     // LPG420 | LPG620" beside "| Frequency (Hz) | 50 | 50 | 50") has its extra cells joined to the label (2026-11-03:
     // LPG420 took the 8.5 kVA of LPG620).
@@ -1034,6 +1084,14 @@
         }
         continue;
       }
+      // A stroke line right under a bore line (boreStroke, duong-kinh-hanh-trinh): the bore of each column becomes bore × stroke, every
+      // column or none (one figure per column on both lines; "mm" in a unit cell of either line is their unit).
+      if (pendBS && pendBS.li === li - 1 && strokeOnly(label)) {
+        const mm = c.slice(1).some((x) => /^mm$/i.test(x)), sv2 = c.slice(1).filter((v) => v && !UNIT_CELL.test(v));
+        const u = (v) => (mm || pendBS.mm) && !/mm$/i.test(String(v).trim()) ? `${v} mm` : v;
+        const both = sv2.length === pendBS.items.length ? pendBS.items.map((it, j) => boreStroke(pendBS.label, u(it.v), label, u(sv2[j]))) : [];
+        if (both.length && both.every(Boolean)) { pendBS.items.forEach((it, j) => Object.assign(it.spec, both[j])); pendBS = null; continue; }
+      }
       if (sk) {
         const sv = c.slice(1).filter((v) => v && !UNIT_CELL.test(v));
         // "| N° of Cylinders / Valves | 6 / 24" (Baudouin [1021]): the label names the order, the first figure is the count.
@@ -1041,6 +1099,13 @@
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
           sv.forEach((v, j) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}) }); } });
+        // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
+        if (sk === "bore") sv.forEach((v, j) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
+        // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
+        if (sk === "bore" && boreOnly(label)) {
+          const items = sv.map((v) => ({ v: specVal(v) })).map((it, j) => ({ ...it, spec: cols[j]?.specs?.find((x) => x.key === "bore" && x.label === label && x.value === it.v) }));
+          pendBS = items.length && items.every((x) => x.spec) ? { li, label, items, mm: c.slice(1).some((x) => /^mm$/i.test(x)) } : null;
+        }
         // "Engine type" is the engine model on some sites: read it as before too. So is "Alternator type" (buoc-4-h): endress "| Alternator
         // type | ECP32 2S4 C" is the alternator's code, and the line went on to the alternator's model before the key existed (victory
         // "Self-excited,2-pole,single phase" stays the record's `other` as before: no record, and `other` feeds config-bot's candidates).
@@ -1564,6 +1629,11 @@
         // The engine's (alternator's) title over another cell: a title spans two cells, the row does not line up.
         if ((at.ei >= 0 && engTitle(ttl) && i + shift !== at.ei) || (at.ai >= 0 && altTitle(ttl) && i + shift !== at.ai)) return null;
         if (!key || !val) continue;
+        // "| 缸径mm | 行程mm": one bore × stroke figure (boreStroke); the stroke column is used up.
+        if (key === "bore" && i + 1 < titles.length) {
+          const sl = units[i + 1] ? `${titles[i + 1]} (${units[i + 1]})` : titles[i + 1], bs = boreStroke(label, val, sl, specVal(cells[i + 1 + shift]));
+          if (bs) { if (!out.some((x) => x.key === "bore")) out.push(bs); i++; continue; }
+        }
         if (!specFits(key, val) || (kW !== undefined && !likely(key, val, kW))) { if (softKey(key, ttl)) continue; return null; }
         // Two engine power columns, one standby and one not ("额定功率/转速 | 备用功率/转速", dcec; nenjo "Engine prime
         // power | Engine standby power"): both, each with its title. Other keys: the first column.
@@ -1697,7 +1767,7 @@
     const figOf = (v) => { const t = String(v ?? "").replace(/\s+/g, "").replace(/(kva|kwe?)$/i, "").replace(",", "."); return /^\d+(\.\d+)?$/.test(t) ? +t : null; };
     const onePair = (a, b) => { const x = figOf(a), y = figOf(b); return x != null && y != null && Object.values(power || {}).some((p) => p && ((p.kVA === x && p.kW === y) || (p.kVA === y && p.kW === x))); };
     const engT = engTitle, altT = altTitle;
-    const got = new Map(), bad = new Set(), reads = [];
+    const got = new Map(), bad = new Set(), reads = [], pastReads = [];
     for (const h of hs) {
       const starts = [], named = h.some((x) => engT(x) || altT(x));
       h.forEach((x, j) => {
@@ -1712,8 +1782,11 @@
       starts.push([h.length - 1, cells.length - 1, -1, true]);
       for (const [j0, c0, d, edge] of starts) {
         const mine = [];
-        let anchored = !edge, skips = 0, keep = 0, miss = false, cut = null, lost = 0;
-        for (let j = j0, c = c0; j >= 0 && j < h.length && c >= 0 && c < cells.length; j += d, c += d) {
+        // `past`: the walk went over a bore × stroke pair (boreStroke); what it reads from there on only ADDS a key no other read has
+        // (duong-kinh-hanh-trinh-2: never replaces, never makes a conflict that drops a figure read before this change).
+        let anchored = !edge, skips = 0, keep = 0, miss = false, cut = null, lost = 0, past = false;
+        let j = j0, c = c0, wordStop = false;
+        for (; j >= 0 && j < h.length && c >= 0 && c < cells.length; j += d, c += d) {
           const x = h[j];
           // A title of the engine or alternator over another cell: a title before it spans two cells; what came before stays.
           if ((engT(x) && c !== ei) || (altT(x) && c !== ai)) break;
@@ -1725,6 +1798,25 @@
           if ((c === ei && !engT(x)) || (c === ai && !altT(x))) { if (named || specKey(x) || POWER_TITLE.test(x) ||/^\s*l\s*[x×*]\s*l?\s*w\s*[x×*]\s*h/i.test(x)) break; }
           if (c === ei || c === ai) { anchored = true; continue; }
           const key = specKey(x), val = key && specVal(cells[c]);
+          // Bore and stroke in two columns ("| 缸径 | 行程", "| BORE (mm) | STROKE (mm)"; boreStroke): one figure, kept at the bore's
+          // cell, met from either side. The walk steps over the partner cell (the next one on its way) and goes on (duong-kinh-hanh-
+          // trinh-2, Khoa 01/12/2026 "sửa đọc cho đầy đủ"): the columns past the pair are read as any other column.
+          const bsAt = boreOnly(x) ? [j + 1, c + 1, x, h[j + 1], cells[c], cells[c + 1], c] : strokeOnly(x) ? [j - 1, c - 1, h[j - 1], x, cells[c - 1], cells[c], c - 1] : null;
+          if (bsAt && bsAt[0] >= 0 && bsAt[0] < h.length && bsAt[1] !== ei && bsAt[1] !== ai) {
+            const bs = boreStroke(bsAt[2], specVal(bsAt[4]), String(bsAt[3]), specVal(bsAt[5]));
+            if (bs) {
+              if (!mine.some((m) => m.key === "bore")) mine.push({ ...bs, c: bsAt[6] });
+              // The partner behind the walk (a walk that started between them): it ends there, as before.
+              if (bsAt[1] !== c + d) break;
+              j += d; c += d; past = true; continue;
+            }
+          }
+          // "cylinders - bore × stroke" in one cell under a label naming the three in order (comboSpecs): the bore × stroke and the count,
+          // kept at this cell; the walk ends there as it did when the cell did not fit the bore.
+          if (key === "bore" && val && !specFits(key, val)) {
+            const cb = comboSpecs(x, cells[c]);
+            if (cb) { if (!mine.some((m) => m.key === "bore")) mine.push({ ...cb, c }); break; }
+          }
           // A genset power title in a row wider than this header line spans two cells ("输出功率" over "KVA | KW",
           // "主用功率" over "KW | KVA"): every title after it lay one cell off, and a current or a standby kW was read as
           // the weight (yingtai-jiangsu "净重" = 36 on a 710 kg set; rà soát 17/11/2026). The title covers its cell and
@@ -1733,11 +1825,11 @@
           // header names the engine's make and model apart ("Engine | Model", sr-genset: a kVA was read as the voltage).
           if (!key && d === 1 && c0 === 0 && cells.length > h.length && POWER_TITLE.test(x) && !/电流|current|amp|\(A\)/i.test(x)) { if (!onePair(cells[c], cells[c + 1])) { miss = true; if (!power && ++lost >= 2 && cut == null) cut = mine.length; } else { if (!skips++) keep = mine.length; c++; } }
           if (!val) continue;
-          if (!specFits(key, val) || !likely(key, val, kW)) { if (softKey(key, x)) continue; break; }
+          if (!specFits(key, val) || !likely(key, val, kW)) { if (softKey(key, x)) continue; wordStop = !/\d/.test(String(cells[c] ?? "")); break; }
           // Two columns of one kind (open and silent size, weight): the one further left.
           const same = mine.findIndex((m) => m.key === key);
-          if (same >= 0) { if (c < mine[same].c) mine[same] = { key, label: x, value: val, c }; }
-          else mine.push({ key, label: x, value: val, c });
+          if (same >= 0) { if (c < mine[same].c && (past || !mine[same].past)) mine[same] = { key, label: x, value: val, c, ...(past ? { past } : {}) }; }
+          else mine.push({ key, label: x, value: val, c, ...(past ? { past } : {}) });
         }
         // Every power title of the line must cover such a pair: a row where one was not read (yingtai-jiangsu
         // "64 | 75 | 88 | 88", "330 | 375 | 380 | 475") is still a cell off after it, so nothing past the first pair
@@ -1747,8 +1839,19 @@
         // the current 115.2 read as the weight), so only what stood before that title is kept (lech-cot-11).
         if (miss) mine.length = Math.min(mine.length, cut ?? Infinity, skips ? keep : Infinity);
         // From the last cell alone, with no known cell on the way: only when two figures or more fit.
-        if (!anchored && mine.length < 2) continue;
-        for (const m of mine) { reads.push({ ...m, edge: !!edge }); const g = got.get(m.key); if (g && g.c !== m.c) bad.add(m.key); else if (!g) got.set(m.key, m); }
+        // A pair past which the walk went (past) or a "cylinders - bore × stroke" cell (comboCyl) does not count: the edge walk keeps what
+        // it kept before them (duong-kinh-hanh-trinh-2).
+        if (!anchored && mine.filter((m) => !m.past && !m.comboCyl).length < 2) continue;
+        // Lệch ô (sua-1303, soát độc lập #1303 "NÊN SỬA 3"): a row one cell short after the pair ("| 100 | 127 | 21 | 2000*750*1530"
+        // under DẦU | NƯỚC | KÍCH THƯỚC) puts the coolant under the oil title. Reads past the pair stand only when the walk went
+        // through every title on its side to the end of the header line (victory n104 / n112), or stopped at a cell of words that
+        // does not fit its title ("Mechinical" / "Elec." under Governor: wintpower, kente), or the table has ONE header line and the
+        // row has exactly as many cells as it (jichai n113: no title can span two cells). A walk that ended on a figure that does
+        // not fit its title, on a title of the engine / alternator over another cell, or on the end of a row shorter than the
+        // titles keeps none of them. Two header lines and a row as wide as the top line plus the cells the walk stepped over
+        // proves nothing: the soát's row one cell short is that wide because the last title spans "(mm) | (kg)".
+        const whole = (d === 1 ? j >= h.length : j < 0) || wordStop || (hs.length === 1 && cells.length === h.length && c - j === c0 - j0);
+        for (const m of mine) { if (m.past) { if (whole) pastReads.push(m); continue; } reads.push({ ...m, edge: !!edge }); const g = got.get(m.key); if (g && g.c !== m.c) bad.add(m.key); else if (!g) got.set(m.key, m); }
       }
     }
     // One cell read under two titles by two walks (a row with a cell left out: yingtai-jiangsu "… | 115.2 | 1200 |
@@ -1763,7 +1866,11 @@
     }
     const at = new Map();
     for (const m of [...got.values()].filter((m) => !bad.has(m.key))) { const k = at.get(m.c); if (k && k !== m.key) { bad.add(k); bad.add(m.key); } else at.set(m.c, m.key); }
-    return [...got.values()].filter((m) => !bad.has(m.key)).map(({ key, label, value }) => ({ key, label, value }));
+    // Reads past a bore × stroke pair: a key no other walk read (nor dropped), one cell for all such reads, a cell no read above uses.
+    const pastAt = new Map();
+    for (const m of pastReads) { if (got.has(m.key) || bad.has(m.key)) continue; const p = pastAt.get(m.key); if (!p) pastAt.set(m.key, m); else if (p.c !== m.c) p.off = true; }
+    for (const [k, m] of pastAt) if (!m.off && !at.has(m.c) && ![...pastAt.values()].some((o) => o !== m && o.c === m.c)) got.set(k, m);
+    return [...got.values()].filter((m) => !bad.has(m.key)).map(({ key, label, value, joinedCells, comboCyl }) => ({ key, label, value, ...(joinedCells ? { joinedCells } : {}), ...(comboCyl ? { comboCyl } : {}) }));
   }
 
   function addMake(list, name, via) { if (name && !list.some((m) => m.name === name)) list.push({ name, via }); }
@@ -2155,7 +2262,7 @@
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, columnSpecs(s, out, note), note), note), note), note))));
+    return meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, columnSpecs(s, out, note), note), note), note), note), note))));
   }
   // A machine row (a code cell + at least two figures) of a table that DID give records, which gave none and was not said anywhere
   // (buoc-3-p2, "dòng bị bỏ phải ghi note": kaihua "P086T1-1", fengmao "U I224D", ettes "1104C-44TAG1/ 1104D-E44TAG 1 ★", jianghao
@@ -2502,6 +2609,22 @@
       titles: [[0, 7, "Cylinder"], [0, 8, "cm3"], [0, 9, "kWm 1500 rpm"], [0, 10, "kWm 1800 rpm"], [1, 5, "Engine"]], engCell: 5,
       specs: [["cyl", 7, "Cylinder"], ["disp", 8, "cm3"], ["engPower", 9, "kWm 1500 rpm"], ["engPower", 10, "kWm 1800 rpm"]] },
   ];
+  // The count of a "cylinders - bore × stroke" cell (comboSpecs, duong-kinh-hanh-trinh-2): a `cyl` of the record when the row gives no
+  // cylinder cell of its own; the same count there → nothing more; another count → neither the count nor the bore × stroke of the cell
+  // is read (note; Khoa 01/12/2026: "mâu thuẫn → không đọc từ ô gộp, liệt kê").
+  function comboCyls(s, list, note) {
+    return list.map((o) => {
+      const sp = (o.specs || []).find((x) => x.comboCyl);
+      if (!sp) return o;
+      const own = o.specs.filter((x) => x.key === "cyl"), z = +sp.comboCyl;
+      const { comboCyl, ...bore } = sp;
+      if (own.length && own.some((x) => (String(x.value).match(/\d{1,2}/) || [])[0] !== String(z))) {
+        note(s.specTables[o.table] || { n: o.n, title: o.title }, o.table, o.row ?? null, "ô gộp xi lanh-đường kính×hành trình: số xi lanh khác ô xi lanh của dòng, không đọc ô gộp", `${sp.joinedCells[0]} ↔ ${own.map((x) => x.value).join(" / ")}`);
+        return { ...o, specs: o.specs.filter((x) => x !== sp) };
+      }
+      return { ...o, specs: [...o.specs.map((x) => (x === sp ? bore : x)), ...(own.length ? [] : [{ key: "cyl", label: sp.label, value: String(z), joinedCells: sp.joinedCells }])] };
+    });
+  }
   function columnSpecs(s, list, note) {
     const ex = COLUMN_SPECS.filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
@@ -2944,7 +3067,60 @@
       why: "nguồn ghi 8.8 L cho QSL9 (114 × 145 × 6 = 8.88 L, Cummins ghi 8.9; 8.8 là cắt cụt): bỏ riêng dung tích" }))),
     ...DISP_285.map(([group, supplierId, n, who, keys, line, why]) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec",
       keys: keys.split("+"), khoa: "Khoa 01/12/2026 (dung-tich-285)", group, why: `[${group}] ${group === "N2" ? DISP_285_TABLES[why] : why}${keys === "bore" ? "" : ": bỏ riêng dung tích, giữ dòng, không ghi số thay"}` })),
+    // duong-kinh-hanh-trinh-2 (Khoa 01/12/2026 câu 5): cùng các dòng N2 của victory n114, đường kính × hành trình "105 × 120" (đọc từ hai cột
+    // từ boreStroke) cũng là của khối chép, không phải của WP4D…WP13D → bỏ cả `bore`. Dòng WP4D66 (4 xi lanh, 4.16 L) không thuộc N2: để nguyên.
+    ...DISP_285.filter(([group, supplierId]) => group === "N2" && supplierId === "victory-generator").map(([group, supplierId, n, who, , line, why]) => ({
+      supplierId, n, genset: who.slice(2), line, act: "dropspec", keys: ["bore"], khoa: "Khoa 01/12/2026 (duong-kinh-hanh-trinh-2, câu 5)", group,
+      why: `[${group}] ${DISP_285_TABLES[why]}: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay` })),
+    // duong-kinh-hanh-trinh-3 (chủ dự án quyết 01/12/2026, báo cáo dieu-phoi nghiem-thu/duong-kinh-hanh-trinh-2.md mục "Giá trị nghi sai" 2, 5, 6, 8):
+    // từng dòng nguồn nguyên văn, bỏ riêng số nghi sai, giữ dòng và các số khác, không ghi số thay. Nhóm 3, 4, 7: giữ, không có mục nào.
+    // Nhóm 1 (wintpower n103 6126-42DE / 42D / 68D, 9.73 L): KHÔNG có mục (Khoa 01/12/2026 đổi quyết định sau soát độc lập #1303):
+    // gordon n101 ghi "6-126×130 | 9.73" cho đúng mã (6 × 126 × 130 = 9,73 L), luật DISP_285 không bỏ dung tích khớp đường kính NCC
+    // khác ghi; 136 × 130 của wintpower cũng giữ (1 NCC ↔ 1 NCC).
+    // Nhóm 2: wintpower n103 4RT55, dung tích của dòng mâu thuẫn hình học của CHÍNH dòng, không NCC khác ghi số đó.
+    ...[
+      ["WT-R100", "| WT-R100 | 100/80 | 90/72 | ≤218 | 4RT55-88D | 4 | 105 | 125 | 6.49 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.49 L; powerpack / waeta ghi 5,32 L"],
+      ["WT-R110", "| WT-R110 | 110/88 | 100/80 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.75 L; powerpack / waeta ghi 5,32 L"],
+      ["WT-R120", "| WT-R120 | 120/96 | 110/88 | ≤215 | 4RT55-110D | 4 | 105 | 125 | 6.75 | Mechinical | 2500*980*1450 | 1050", "4 × 105 × 125 của chính dòng = 4,33 L, lệch 33–36 % so với 6.75 L; powerpack / waeta ghi 5,32 L"],
+    ].map(([genset, line, why]) => ({ supplierId: "wintpower", n: 103, genset, line, act: "dropspec", keys: ["disp"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 2)", why: `[wintpower n103] ${why}: bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
+    // Nhóm 5: jinlongteng n101 KTA38-GA, ô gộp "6×159×159": số xi lanh 6 trái 12 của 7 NCC (KTA38 = 12 xi lanh) và dòng tự mâu thuẫn (18,9 ↔ 37,8 L) → bỏ riêng xi lanh, giữ đường kính 159 × 159.
+    { supplierId: "jinlongteng-fujian", n: 101, genset: "JCC798", line: "| JCC798 | 580 | 725 | 638 | 798 | KTA38-GA | 647 | 711 | 211 | 161 | 6×159×159 | 37.8 | 14.5:1 | 135 | 200 | JLT634B(600KW) | S5L1D-H4(600KW) | 6200*2200*2550 (No fuel tank) | 9500 | 4550*1700*2320 (No fuel tank) | 6750",
+      act: "dropspec", keys: ["cyl"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 5)", why: "[jinlongteng n101] ô gộp \"6×159×159\" cho 6 xi lanh, 7 NCC ghi 12 xi lanh cho KTA38-GA, 6 × 159 × 159 = 18,9 L trái 37,8 L của chính dòng: bỏ riêng số xi lanh, giữ đường kính × hành trình 159 × 159" },
+    // Nhóm 6: weiman n110 QSKT19-G3, ô gộp "6×170×170": 170 × 170 × 6 = 23,15 L lệch 21,9 % so với 19.0 L của dòng; QSK19 các NCC khác 159 × 159.
+    { supplierId: "weiman-fujian", n: 110, genset: "WT-C729", line: "| WT-C729 | 530 | 663 | 583 | 729 | QSKT19-G3 | 574 | 634 | 206 | 139.11 | 6×170×170 | 19.0 | 16.0:1 | TC | More data",
+      act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 6)", why: "[weiman n110] ô gộp \"6×170×170\": 6 × 170 × 170 = 23,15 L lệch 21,9 % so với 19.0 L của chính dòng, QSK19 các NCC khác ghi 159 × 159: bỏ riêng đường kính × hành trình, giữ dòng" },
+    // Nhóm 8: victory n114 ba dòng WP4D66 ngoài N2: "105 | 120" từ lượt trước, NCC khác (6) ghi WP4D66 thật 105 × 130 → bỏ riêng bore, như câu 5.
+    ...[
+      ["V45F", "| V45F | 50 | 40 | 50 | 45 | 56 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020"],
+      ["V55F", "| V55F | 50 | 50 | 63 | 55 | 69 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020"],
+      ["V55F", "| V55F | 60 | 50 | 63 | 55 | 69 | WP4D66E201 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1150"],
+    ].map(([genset, line]) => ({ supplierId: "victory-generator", n: 114, genset, line, act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 8)",
+      why: "[victory n114] đường kính × hành trình \"105 × 120\" của WP4D66 (cùng chỗ với khối N2 câu 5): 6 NCC ghi WP4D66 thật 105 × 130: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay" })),
   ];
+  // changchai n2002 / n2003 (Khoa 02/12/2026, đo lượt 17: ZN390 đọc 4 xi lanh, nguồn ghi 3): bảng dọc mà dòng "发动机 | 柴油机型号" có HAI ô nhãn
+  // còn dòng số liệu chỉ MỘT ô nhãn → số của cột đứng sau bị gán cho model đứng trước (lệch một cột). Số đúng lấy từ chính ô nguồn,
+  // đối chiếu tên model (ZN390 = 3-90) và hình học (xi lanh × π/4 × bore² × hành trình = dung tích của cột). n2003 chỉ có 2 / 3 ô cho
+  // 6 model (ô gộp): chỉ model đứng đầu giữ, model sau bỏ (không đoán ô nào của model nào). 4L68 không có số đọc nên không đổi.
+  const CHANGCHAI_COT = (() => {
+    const K = "Khoa 02/12/2026 (đo lượt 17)", L2002 = "| 发动机 | 柴油机型号 | ZN390 | ZN485 | 7N490B | 4L68", L2003 = "| 柴油机型号 | 4G33 | 4G33TC | 4G33TCl | 4G33V16 | 4H11 | 4H11V16";
+    const src = "sources/changchai/2002.md (缸数-缸径×行程, 排量(L), 润滑油容量(L), cột của model)";
+    const fx = (model, list) => ({ supplierId: "changchai", n: 2002, model, line: L2002, act: "fixspec", khoa: K,
+      fixes: list.map(([key, from, to]) => ({ key, from, to, why: `bảng dọc lệch một cột: số của model ${model} là ô của chính cột model, bộ đọc lấy ô kế tiếp`, src })),
+      why: `[changchai n2002] ${model}: ${list.map(([key, from, to]) => `${key} ${from} → ${to}`).join(", ")} (số nguồn của chính cột model)` });
+    return [
+      fx("ZN390", [["cyl", "4", "3"], ["bore", "85 × 95", "90 × 95"], ["disp", "2.156", "1.813"], ["oil", "6.2", "3.5"]]),
+      fx("ZN485", [["bore", "90 × 100", "85 × 95"], ["disp", "2.545", "2.156"], ["oil", "6.5", "6.2"]]),
+      fx("7N490B", [["disp", "2.834", "2.545"], ["oil", "7", "6.5"]]),
+      // 7N490B: số đúng là "4-90×100" nhưng số đọc lệch "95 × 100" là ô "4-95x100" (chữ x thường): `fixspec` đòi `from` có nguyên văn trong bảng
+      // (spec-standard.test), nên đường kính × hành trình của 7N490B chỉ BỎ, không thay.
+      { supplierId: "changchai", n: 2002, model: "7N490B", line: L2002, act: "dropspec", keys: ["bore"], khoa: K,
+        why: "[changchai n2002] 7N490B: đường kính × hành trình đọc lệch một cột (95 × 100 là ô của 4L68; số đúng 90 × 100): bỏ" },
+      { supplierId: "changchai", n: 2003, model: "4G33TC", line: L2003, act: "dropspec", keys: ["bore", "disp", "oil", "cyl"], khoa: K,
+        why: "[changchai n2003] bảng 6 model nhưng số xi lanh / đường kính × hành trình / dung tích chỉ 2 ô, dầu 3 ô (ô gộp): không biết ô nào của 4G33TC, bỏ" },
+      { supplierId: "changchai", n: 2003, model: "4G33TCl", line: L2003, act: "dropspec", keys: ["oil"], khoa: K,
+        why: "[changchai n2003] dầu 3 ô cho 6 model (ô gộp): không biết ô nào của 4G33TCl, bỏ" },
+    ];
+  })();
   // cot-chep-lech (Khoa 01/12/2026 "gói 2" + đầu phát mức A; báo cáo dieu-phoi nghiem-thu/cot-chep-lech.md + .tsv; báo cáo sửa
   // nghiem-thu/sua-cot-chep-lech.md; test suppliers/cot-chep-lech.test.mjs): khối ô bị CHÉP sang dòng khác trong bảng của victory-generator
   // n114 và agestar (n104 / n118 / n110 / n103 / n107). Cùng khuôn DISP_285: khớp dòng nguồn NGUYÊN VĂN + tổ máy, `dropspec` bỏ riêng ô
@@ -3636,7 +3812,7 @@
     ];
   })();
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -4036,14 +4212,18 @@
         if (!sk) return;
         const scope = SPEC[sk].scope;
         if (part === "alternator" ? scope !== "alternator" : part === "engine" ? scope === "alternator" : false) return;
-        const sv = vals.filter((x) => !UNIT_CELL.test(x) && !V_UNIT_MORE.test(x)), val = specVal(sv[0]);
+        // "| Bore x Stroke | mm (in.) | 87.0 x 92.4 (3.43 x 3.64)" (kubota; duong-kinh-hanh-trinh-2 câu 3): the unit cell of a bore line in two
+        // units is the unit cell, kept on the spec (`unitCell`) for spec-norm to read the mm part as written.
+        const twoUnit = sk === "bore" ? vals.find((x) => BORE_TWO_UNIT.test(x)) : null;
+        const sv = vals.filter((x) => !UNIT_CELL.test(x) && !V_UNIT_MORE.test(x) && x !== twoUnit), val = specVal(sv[0]);
         // A unit cell only V_UNIT_MORE knows ("| Displacement | lt | 19,6") goes back after the figure ("19,6 lt"), so the figure keeps its unit.
         const mu = vals.filter((x) => V_UNIT_MORE.test(x) && !UNIT_CELL.test(x));
         const withUnit = val && mu.length === 1 && /^\d+(?:[.,]\d+)?$/.test(val) ? `${val} ${mu[0].replace(/^ltr?(?=\/|$)/i, "L")}` : null; // "lt" is the Turkish litre mark: "lt/h" is written L/h (same unit, no conversion)
         const value = withUnit && specFits(sk, withUnit) ? withUnit : val; // a key whose pattern does not take a unit (disp) keeps the bare figure
         // A table across (buoc-3-l1): "| Fuel Tank Capacity | 8hrs | 8hrs" (koten) is a running time, not a capacity: left out.
         if (col && sk === "tank" && /^\d+(?:\.\d+)?\s*(h|hrs?|hours?)$/i.test(String(value || ""))) { say("dung tích bồn ghi bằng giờ chạy, không đọc", lines[li]); return; }
-        if (sv.length === 1 && value && specFits(sk, value)) specs.push({ key: sk, label, value });
+        if (sv.length === 1 && value && specFits(sk, value)) specs.push({ key: sk, label, value, ...(twoUnit ? { unitCell: twoUnit } : {}) });
+        else if (sk === "bore" && sv.length === 1 && value) { const cb = comboSpecs(label, sv[0]); if (cb) specs.push(cb); } // comboSpecs
       });
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "") };
       if (multi) { say("một dòng Model ghi hai mã: trang nhiều sản phẩm", multi); return; }

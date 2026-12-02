@@ -21,6 +21,9 @@
     // Khoa 22/11/2026 (S8-1): cc / cm³ / ml → L. Chia cho 1000 (không nhân 0,001) để 2156 → 2.156 đúng chữ số, không đuôi
     // số học dấu phẩy động (2156 × 0,001 = 2.1560000000000001): dispExact đếm chữ số thập phân của số.
     l_from_cc: { label: "V (L) = V (cm³) / 1000", basis: "1 L = 1 dm³ = 1000 cm³ (định nghĩa lít, SI); 1 cc = 1 ml = 1 cm³", inputs: ["V_cc"], unit: "L", calc: (x) => x.V_cc / 1000 },
+    // Khoa 01/12/2026 (duong-kinh-hanh-trinh-2 câu 2): inch → mm cho đường kính × hành trình ghi inch CÓ đơn vị ("5.67 x 6.5 in"). Tích đúng
+    // có (số chữ số thập phân của số inch + 1) chữ số thập phân: làm tròn đúng chừng ấy để bỏ đuôi dấu phẩy động (5.67 × 25.4 = 144.01799…).
+    mm_from_in: { label: "L (mm) = L (in) × 25,4", basis: "1 in = 25,4 mm (định nghĩa, thoả thuận quốc tế về yard và pound 1959; NIST SP 811)", inputs: ["L_in"], unit: "mm", calc: (x) => Number((x.L_in * 25.4).toFixed(((String(x.L_in).split(".")[1] || "").length) + 1)) },
     // Kiểm tra tổ hợp (2026-11-10): công suất điện đầu phát cho ra từ công suất cơ động cơ, và áp suất có ích trung bình.
     kwe_from_kwm: { label: "Pₑ (kWe) = Pₘ (kWm) × η (%) / 100", basis: "Hiệu suất đầu phát η = công suất điện ra / công suất cơ vào trục (IEC 60034-2-1)", inputs: ["P_kWm", "eff_pct"], unit: "kWe", calc: (x) => (x.P_kWm * x.eff_pct) / 100 },
     bmep_4s: { label: "BMEP (bar) = 1200 × P (kW) / (V (L) × n (v/p))", basis: "Động cơ 4 kỳ: một chu trình công tác mỗi 2 vòng quay, P = BMEP × V × n / 2 → BMEP[Pa] = 2P[W] / (V[m³] × n[v/s])", inputs: ["P_kW", "V_L", "n_rpm"], unit: "bar", calc: (x) => (1200 * x.P_kW) / (x.V_L * x.n_rpm) },

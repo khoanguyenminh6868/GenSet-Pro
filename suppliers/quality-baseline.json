@@ -73,11 +73,11 @@
    }
   },
   "bore": {
-   "n": 8474,
+   "n": 9096,
    "valuePct": 100,
    "missingPct": {
-    "stroke": 5.1,
-    "unit": 20.8,
+    "stroke": 1.1,
+    "unit": 23,
     "ambiguous": 0.1
    }
   },
@@ -169,9 +169,9 @@
    "loose": 191
   },
   "bore": {
-   "before": 204,
-   "strict": 36,
-   "loose": 53
+   "before": 203,
+   "strict": 54,
+   "loose": 78
   },
   "compr": {
    "before": 75,
