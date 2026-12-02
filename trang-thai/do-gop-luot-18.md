@@ -1,0 +1,5 @@
+- 02/12/2026: PHẦN 1–2 XONG trên nhánh `duong-kinh-hanh-trinh` (#1303), đầu nhánh 19ca6622 (từ 6f33e082), nháp, chưa merge. PHẦN 3–4 CHỜ: main mới có #1300 (628b68ca), CHƯA có #1302.
+- (1) changchai n2002: ngoại lệ tường minh `CHANGCHAI_COT` (web/catalog.js): ZN390 cyl 4→3, bore →90×95, disp 2.156→1.813, oil 6.2→3.5; ZN485 bore →85×95, disp →2.156, oil →6.2; 7N490B disp →2.545, oil →6.5, bore BỎ (fixspec đòi `from` nguyên văn trong bảng, ô nguồn "4-95x100" chữ x thường; spec-standard.test); 4L68 không có số. n2003: 4G33 giữ, 4G33TC bỏ bore/disp/oil/cyl, 4G33TCl bỏ oil (ô gộp, không biết ô nào). Test mới `suppliers/changchai-cot.test.mjs`; bẫy ghi `web/CLAUDE.md`.
+- (2) Test nhóm 8 (`duong-kinh-hanh-trinh-2.test.mjs`): bỏ assert disp 4.16, giữ bỏ bore + 4 xi lanh.
+- Test trên nhánh (chưa gộp main): suppliers/*.test.mjs 2.458, 0 đỏ sau sửa (1 đỏ ở spec-standard.test do fixspec bore 7N490B đã xử lý trên).
+- Chưa làm: gộp origin/main (cần #1302), `node --test` sau gộp, spec-diff, đo lại top 30 (`nghiem-thu/do-gop-luot-18.md`). Chưa sửa: `current` / `noise` engine changchai n2002 cũng lệch một cột (ngoài phạm vi, nêu ở web/CLAUDE.md).
