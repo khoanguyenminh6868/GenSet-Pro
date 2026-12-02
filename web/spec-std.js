@@ -19,6 +19,11 @@
     // Công suất động cơ (man-thong-so-cong-suat, Khoa 01/12/2026): kWm + HP, mỗi số một giá trị kèm điều kiện (`powerOf`). `has`
     // = power_kwm: model chỉ có power_hp (7 model) không được tải nên giữ đường cũ.
     power: { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", catKey: "engPower", ids: true },
+    // Định mức đầu phát theo điện áp (man-thong-so-dau-phat, Khoa duyệt 02/12/2026): nhóm ĐẦU TIÊN của phần đầu phát. `catKey` là khoá
+    // ẢO (catalog.js không có khoá này): `vi` đặt tên, `add: true` = nhóm THÊM vào đầu danh sách, không thay nhóm cũ nào (số cũ của
+    // đầu phát: hiệu suất, cách điện, IP… giữ nguyên, mất 0 theo cấu tạo). Không `ids`: mỗi dòng định mức là một giá trị riêng,
+    // số NCC của dòng là `suppliers` (bớt egress).
+    ratings: { part: "alternator", fields: ["ratings"], has: "ratings", catKey: "altRatings", vi: "Định mức theo điện áp", add: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
@@ -339,6 +344,48 @@
   }
   const powerText = (c) => (c ? c.text : "");
 
+  // Định mức đầu phát (man-thong-so-dau-phat): bản chuẩn `ratings` = mỗi mục MỘT dòng định mức { voltage, connection, phases, hz,
+  // duty, insulation_rise, ambient_c?, kva, kw, efficiency_pct } theo tờ hãng (ratings.mjs), điều kiện nguồn không ghi là `null`.
+  // Hiện từng dòng đúng như bản chuẩn: KHÔNG nội suy, KHÔNG quy đổi kW ↔ kVA, KHÔNG gộp điện áp, KHÔNG mặc định chế độ /
+  // nhiệt độ / hệ số công suất cho điều kiện null (màn nói "nguồn không ghi"). `insulation_rise` giữ chữ nguồn ("125/40°C",
+  // "H:150K Stand-by/ 40°C"), không tách. Model có BẤT KỲ mục hỏng (kVA không là số, chế độ lạ, điện áp / tần số / pha ngoài dải)
+  // thì null = giữ đường cũ cho CẢ model (như tốc độ / công suất: hiện một phần bảng làm người đọc tưởng đó là hết).
+  // → null | { rows: [{ voltage, connection, phases, hz, duty, rise, ambient, kva, kw, eff, oneSource, suppliers, unknown, label }],
+  //   values: rows, top: [], oneOnly: false, text, absent: [cột mọi dòng đều null] }.
+  const RATING_DUTY = { continuous: "liên tục (continuous)", standby: "dự phòng (standby)" };
+  const RATING_COLS = [["voltage", "điện áp"], ["connection", "cách nối"], ["phases", "số pha"], ["hz", "tần số"], ["duty", "chế độ"], ["rise", "cấp / độ tăng nhiệt"],
+    ["ambient", "nhiệt độ môi trường"], ["kw", "kW"], ["eff", "hiệu suất"]];
+  const ratingStr = (x) => (typeof x === "string" && x.trim() && x.length <= 80 ? x.trim() : x == null ? null : NaN);
+  const ratingNum = (x, hi) => (x == null ? null : typeof x === "number" && Number.isFinite(x) && x > 0 && x <= hi ? x : NaN);
+  function ratingsOf(fields) {
+    const list = fields && fields.ratings;
+    if (!Array.isArray(list) || !list.length) return null;
+    const rows = [];
+    for (const it of list) {
+      const v = it && it.value;
+      if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+      const duty = v.duty == null ? null : hasOwn(RATING_DUTY, v.duty) ? v.duty : NaN;
+      const r = { voltage: ratingNum(v.voltage, 20000), connection: ratingStr(v.connection), phases: v.phases == null ? null : v.phases === 1 || v.phases === 3 ? v.phases : NaN,
+        hz: v.hz == null ? null : v.hz === 50 || v.hz === 60 ? v.hz : NaN, duty, rise: ratingStr(v.insulation_rise), ambient: ratingNum(v.ambient_c, 100),
+        kva: ratingNum(v.kva, 100000), kw: ratingNum(v.kw, 100000), eff: ratingNum(v.efficiency_pct, 100) };
+      if (r.kva == null || Object.values(r).some((x) => typeof x === "number" && Number.isNaN(x))) return null;
+      rows.push({ ...r, oneSource: isOne(it), ...supOf(it) });
+    }
+    const na = (a, b) => (a == null) - (b == null) || (a == null ? 0 : a < b ? -1 : a > b ? 1 : 0);
+    rows.sort((a, b) => a.oneSource - b.oneSource || na(a.hz, b.hz) || na(a.rise, b.rise) || na(a.duty, b.duty) || (b.phases || 0) - (a.phases || 0) || na(a.voltage, b.voltage) || na(a.connection, b.connection) || na(a.ambient, b.ambient) || a.kva - b.kva);
+    // Dòng cùng MỌI điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp / độ tăng nhiệt, nhiệt độ) mà khác kVA / kW (soát #1309 L3,
+    // Khoa chốt 02/12/2026 "cách 1"): KHÔNG gộp, KHÔNG chọn số; đánh dấu `dup` để màn thêm một câu ghi chú. Chỉ xét dòng của nhà cung
+    // cấp (giá trị một nguồn đã có nhãn riêng). Nhóm chỉ khác hiệu suất (cùng kVA / kW) thì không đánh dấu.
+    const groups = new Map();
+    for (const r of rows) if (!r.oneSource) { const k = JSON.stringify([r.hz, r.voltage, r.phases, r.duty, r.connection, r.rise, r.ambient]); groups.set(k, [...(groups.get(k) || []), r]); }
+    let dupGroups = 0;
+    for (const g of groups.values()) if (new Set(g.map((r) => `${r.kva}|${r.kw}`)).size > 1) { dupGroups++; for (const r of g) r.dup = true; }
+    for (const r of rows) r.label =[r.voltage == null ? "điện áp nguồn không ghi" : `${vnum(r.voltage)} V`, r.hz == null ? "tần số nguồn không ghi" : `${r.hz} Hz`, `${vnum(r.kva)} kVA`].join(", ");
+    return { rows, values: rows, top: [], oneOnly: false, dupGroups, text: `${rows.length} dòng định mức`, absent: RATING_COLS.filter(([k]) => rows.every((r) => r[k] == null)).map(([k]) => k) };
+  }
+  const ratingDutyText = (d) => (d == null ? "nguồn không ghi" : RATING_DUTY[d]);
+  const ratingsText = (c) => (c ? c.text : "");
+
   // Số nguồn ghi dung tích mà màn CHƯA TÍNH (việc A, Khoa 30/11/2026): NCC có mục thiếu đơn vị (`missing: unit`) hoặc bị bỏ hẳn
   // vì số không đọc chắc được (`unread.displacement` của doc, "22,921 L") VÀ không đứng sau giá trị lít nào đang hiện. Giá trị
   // một nguồn internet thiếu đơn vị tính một nguồn. Một NCC vừa thiếu đơn vị vừa không đọc được số chỉ đếm một lần (ở "đơn vị").
@@ -390,6 +437,7 @@
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
     if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
     if (name === "power") return powerOf(fields);
+    if (name === "ratings") return ratingsOf(fields);
     if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
@@ -434,7 +482,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;
