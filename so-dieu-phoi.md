@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**02/12 04:19Z UTC: KHOA 'A'** → winding + tờ hãng TAL + gộp ≤ 1 % + raw 9 dòng: cloud Opus (xem id dòng sau) → PR nháp, nghiem-thu/ban-chuan-winding.md, trang-thai/ban-chuan-winding.md; xong → soát độc lập (máy, Opus) → merge → Supplier publish.
+
 **02/12 04:17Z UTC: ĐÃ MERGE #1312 = 1e24892b** (soát đạt, gộp main fd4f9185, CI xanh). Supplier publish trên 1e24892b đang chạy → kiểm lượt dò sau. Việc winding / tờ hãng TAL / gộp ≤ 1 % đã mở khoá nhưng máy đủ 2 phiên: đã hỏi Khoa chạy cloud hay chờ slot máy.
 
 **02/12 04:14Z UTC: KHOA 'Làm 1-3 như đề xuất trên cloud. Tab giá trị ghi sai: làm B trước'.** (a) Màn Thông số BĐK = MỤC MỚI từ bản chuẩn (79/256 model; nhóm Giao tiếp / Điện-cơ / Chức năng; chưa làm protections/alarms/io/max_sets; model trống không vẽ mục, không hiện 'Không') → cloud Sonnet session_011tAj4SZS4h64XqYiWLgQ7J, nghiem-thu/man-thong-so-bdk-2.md; phiên khảo sát trước đã đóng. (b) Bộ kiểm giá trị trên 16e7dff5: 340.918 giá trị, 67 sai (63 dung tích hình học / 13 NCC, 4 lẻ), 95 chưa chuẩn, 0 cần xác nhận → phân loại 67 ca: máy Sonnet session_011tAj4Q1BHPgQMPFWHV9nYu → nghiem-thu/gia-tri-sai-67.md; tab làm sau. ĐÃ MERGE #1310 = 493f7949, #1311 = 9a50a9e4; #1312 gộp main (fd4f9185) đang CI; phiên soát 1310–1312 đã đóng. Máy: gan-theo-vi-tri-cot + gia-tri-sai-67.
