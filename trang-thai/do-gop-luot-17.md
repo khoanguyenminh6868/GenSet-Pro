@@ -1,0 +1,6 @@
+- 02/12/2026 ~06:40 UTC: XONG đo gộp lượt 17: #1300 (A, 5c545920 + main → 5c7d5a6c cục bộ), #1302 (B, f52834d8), #1303 (C, 6f33e082), T = main + A + B + C (bfae19c4), gốc main 440913c3. Đầu nhánh đều đúng SHA khoá.
+- A: MERGE ĐƯỢC về số đo (0 chưa giải thích, 0 ra / vào sai; vantek +360 ở 2 gói Volvo Penta, +60 ở 69 lượt khác). B: MERGE ĐƯỢC về số đo nhưng lệch kỳ vọng (47 dòng WP4D118E200 −8 do mất `oil`; 6 dòng agestar toàn −40). C: KHÔNG MERGE ĐƯỢC, 1 dòng ra sai (changchai ZN390 IB2300026252#0; bộ đọc lệch một cột bảng changchai n2002, gốc cũng lệch `disp`).
+- T: merge xung đột `web/catalog.js` 2 chỗ (giữ cả hai); `node --test suppliers/*.test.mjs` 1 ĐỎ (B ↔ C trên 3 dòng victory WP4D66: B bỏ disp 4.16, C đòi giữ). Số đo T = hợp đúng A + B + C, 0 dòng chỉ đổi khi gộp.
+- Top 30 / `all` (lượt / ra / vào / điểm): A 6 / 2 / 2 / 4 và 348 / 12 / 49 / 1.345; B 0 và 61 / 34 / 34 / 47; C 374 / 182 / 181 / 600 và 836 / 547 / 0 / 23.731; T 376 / 184 / 183 / 604 và 840 / 593 / 83 / 25.076. 0 chưa giải thích, 0 lượt lỗi.
+- Báo cáo: `nghiem-thu/do-gop-luot-17.md` (+ `-pr.tsv`, `-all.tsv`, `-modelfacts.tsv`, `-danhmuc.tsv`, `-co-che.tsv`, `-ra-theo-dong-co.tsv`).
+- Câu chờ Khoa (4, trong báo cáo): sửa changchai trước khi merge C; chọn B hay C cho 3 dòng WP4D66; chấp nhận 47 dòng −8 của B; kangwo S1100M / vantek +60 của A. Không bị chặn.
