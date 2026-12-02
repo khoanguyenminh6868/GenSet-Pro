@@ -362,6 +362,46 @@ export function unitCellOf(sp, n, lines) {
   const lower = new Set([...units].map((x) => x.toLowerCase()));
   return lower.size === 1 ? [...units][0] : null;
 }
+// ---------- Công suất động cơ: số HP của ô "kW/Hp", cặp kW / tốc độ (ban-chuan-hp, Khoa duyệt 01/12/2026) ----------
+// Các mục THÊM vào power_kwm (moveEnginePower chuyển mục HP sang power_hp); mục đọc sẵn của ô không đổi.
+// (a) Ô spec-norm đã đọc là kW + HP ("1380/1849" dưới nhãn "kW/Hp", "30.1/40/1500" dưới "kw/hp/rpm", "100kW/134hp"): `cond.hp` /
+//     `cond.PS` là số NGUỒN GHI, ghi thêm một mục HP / PS đúng số đó (không quy đổi kW ↔ HP). Chỉ khi HP / kW trong 1,30–1,37
+//     (1 kW = 1,341 hp, 1,360 PS): ô không chắc là cặp kW / HP thì không ghi. Điều kiện còn lại (mức, tốc độ) như mục kW.
+export const HP_PER_KW = [1.3, 1.37];
+export function hpOfPower(n) {
+  if (!n || n.num == null || n.unit !== "kW" || n.conv) return null;
+  const unit = n.cond?.hp != null ? "hp" : n.cond?.PS != null ? "PS" : null;
+  if (!unit) return null;
+  const hp = n.cond[unit], k = hp / n.num;
+  if (!(typeof hp === "number" && n.num > 0 && k >= HP_PER_KW[0] && k <= HP_PER_KW[1])) return null;
+  const cond = Object.fromEntries(Object.entries(condOf(n) || {}).filter(([c]) => c !== "hp" && c !== "PS"));
+  return { value: hp, unit, cond: Object.keys(cond).length ? cond : null };
+}
+// (b) Ô nhiều cặp "kW / tốc độ" ("11/1500 13/1800" dưới "Rated power ( KW/rpm )", "39 kW / 2500 rpm, 42 kW / 2650 rpm"):
+//     spec-norm đọc cả ô thành `options` + "ambiguous". Cả ô phải là ≥ 2 cặp "số / số" cách nhau bằng dấu cách / "," / ";"; mỗi cặp
+//     đọc lại bằng CHÍNH spec-norm (cùng nhãn): phải ra một số kW và tốc độ = số sau "/" (nhãn hay ô ghi rpm), tốc độ các cặp
+//     khác nhau. Một cặp không đọc được thì cả ô không ghi. "10 . 6/1500 …" (3M78), khoảng, "a/b" trơ: không phải dạng này.
+const PAIR = /(\d+(?:[.,]\d+)?)\s*(?:kwm?)?\s*\/\s*(\d{3,4})\s*(?:rpm|r\/min)?/gi;
+export function speedPairsOf(sp, n) {
+  if (!n || !n.options || !(n.missing || []).includes("ambiguous")) return null;
+  const V = NFKC(sp.value), segs = [...V.matchAll(PAIR)];
+  if (segs.length < 2 || !/^#(?:\s*[,;]?\s*#)+$/.test(V.replace(PAIR, "#"))) return null;
+  const out = [];
+  for (const m of segs) {
+    const n2 = SN.normalize({ key: "engPower", label: sp.label ?? "", value: m[0] }, {});
+    if (!n2 || n2.num == null || n2.unit !== "kW" || n2.cond?.rpm !== Number(m[2]) || (n2.missing || []).length) return null;
+    out.push(n2);
+  }
+  return new Set(out.map((x) => x.cond.rpm)).size === out.length ? out : null;
+}
+// The extra engine power items of one reading, each { r, n } (n: the reading that gives the figure, for the audit).
+function extraPower(f, n, sp, r) {
+  const need = (m, nn) => { if (f.cond?.includes("rating") && !nn?.cond?.rating && !nn?.cond?.ratings && !m.includes("rating")) m.push("rating"); return m; };
+  const base = { raw: r.raw, rawJoined: r.rawJoined };
+  const hp = hpOfPower(n);
+  if (hp) return [{ n, r: { ...hp, missing: [...r.missing], rules: ["hp-tu-o-kw-hp"], ...base } }];
+  return (speedPairsOf(sp, n) || []).map((n2) => ({ n: n2, r: { value: n2.num, unit: "kW", cond: condOf(n2), missing: need([...(n2.missing || [])], n2), rules: ["cap-theo-toc-do"], ...base } }));
+}
 // One use of a model: its normalized specs into the bag of `part`.
 // `geo` (K2): "bad" / "good" / null = dòng u tự mâu thuẫn hình học / tự khớp (geoRows của config-bot), chỉ truyền khi động cơ có
 // cả hai loại dòng; ghi theo NCC cho số xi lanh / dung tích (Bag.add).
@@ -438,6 +478,10 @@ function addSpecs(bag, part, u, rows, audit, ctx, geo = undefined) {
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
     bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
     audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
+    if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r)) {
+      bag.add(f.id, x.r, srcOf(u));
+      audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
+    }
     if (part === "engine" && f.id === "cylinders" && r.layout) bag.add("cyl_layout", { value: LAYOUT[r.layout] || r.layout, unit: null, cond: null, missing: [], raw: sp.value }, srcOf(u));
   }
 }

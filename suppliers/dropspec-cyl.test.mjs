@@ -63,13 +63,13 @@ test("genlitec n145 V1505-E2BG-CHN: 78 x 78.4 x 4 = 1.498 L (dòng ghi 3 xi lanh
   assert.ok(Math.abs((Math.PI / 4) * 78 * 78 * 78.4 * 4 / 1e6 - 1.498) < 0.002);
 });
 
-test("để lại (không bỏ xi lanh): aosif n1058, depco n2595, huipu n101 HP425D / HP441D, kangwo n110 S195M, mingbang n125 TAG732GE", () => {
-  assert.equal(spec(eng("aosif", 1058, "QSK38-G29")[0], "cyl"), "16");
+test("để lại (không bỏ xi lanh): depco n2595, huipu n101 HP425D / HP441D, kangwo n110 S195M; aosif n1058 và mingbang n125 TAG732GE đã bỏ ở dong-nghi-sai (Q7 / Q4)", () => {
+  assert.equal(spec(eng("aosif", 1058, "QSK38-G29")[0], "cyl"), undefined);
   assert.equal(spec(eng("depco-power", 2595, "S8000AM1.S550")[0], "cyl"), "3");
   assert.equal(spec(eng("huipu-power", 101, "HP425D")[0], "cyl"), "6");
   assert.equal(spec(eng("huipu-power", 101, "HP441D")[0], "cyl"), "6");
   assert.equal(spec(eng("kangwo-guangdong", 110, "S195M")[0], "cyl"), "1");
-  assert.equal(spec(eng("mingbang-mbkl", 125, "TAG732GE")[0], "cyl"), "4");
+  assert.equal(spec(eng("mingbang-mbkl", 125, "TAG732GE")[0], "cyl"), undefined);
 });
 
 test("nguồn đổi chữ thì ngoại lệ hết hiệu lực (khớp dòng nguyên văn)", () => {

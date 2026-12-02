@@ -520,6 +520,11 @@
     if (/^\d+(?:[.,]\d+)?\s*(?:[+/]\s*\d+(?:[.,]\d+)?\s*)*\(?\s*(k\s?w|w|g\s?\/\s?k?w\s?\.?h|kg\/h|hz|v)\s*\)?$/i.test(s) || /^\d+(?:[.,]\d+)?\s?(hz|v)\s?\//i.test(s)) return false;
     return true;
   }
+  // dong-nghi-sai (Khoa 01/12/2026, Q9 luật E; test `suppliers/dong-nghi-sai.test.mjs`): a cell of a spec table that is an API oil
+  // grade / viscosity ("CF-40 15W", "15W-40"), a figure with a pressure or voltage unit ("10 KPa", "1-4bar") or a supply
+  // ("DC 24V") is never a model. Used ONLY where the row-table branch of `fromSupplier` picks the model cells (`codes`): liangdi n101–
+  // n104 (the label | value rows of the table hold "润滑油规格、等级 | CF-40 15W"), repower-gas "1-4bar", sunkings n109 "DC 24V".
+  const JUNK_CELL = /^C[DEFHIJK][-\s]?\d{1,2}(?:\s+\d{1,2}W(?:-\d{1,2})?)?$|^S[JLMN]\s+\d{1,2}W(?:-\d{1,2})?$|^\d{1,2}W(?:-\d{1,2})?$|^\d+(?:\.\d+)?\s*(?:kpa|mpa|bar|psi|v|vdc)$|^(?:dc|ac)\s?\d+\s?v$|^\d+\s*-\s*\d+\s*bar$/i;
   const brandIn = (text, list) => {
     const hit = [];
     for (const [re, name] of list) if (re.test(text) && !hit.includes(name)) hit.push(name);
@@ -1318,7 +1323,7 @@
   // no heavy fuel / dual fuel ("380cSt HFO", "LDO/MDO", "Dual fuel"), no consumption / tank / level words. HVO counts as diesel
   // ("Diesel/HVO"). Used ONLY to give diesel when the table bears no gas / gasoline sign at all (`gasSign`); the old reading of
   // `fuelCells` (a diesel value only cancels gas) is untouched. A title "Diesel Generator" (level T) is NOT a source of diesel.
-  const FUEL_KIND_LABEL = /^(?:fuel(?:\s*(?:type|grade|spec(?:ification)?s?))?|type\s*of\s*fuel|燃料(?:种类|类型)?|燃油(?:种类|类型|规格|牌号|标号|等级|规格、等级)|kraftstoff(?:art)?|nhiên liệu|loại nhiên liệu|carburante\s*fuel|combustible)$/i;
+  const FUEL_KIND_LABEL = /^(?:fuel(?:\s*(?:type|grade|brand|spec(?:ification)?s?))?|type\s*of\s*fuel|燃料(?:种类|类型)?|燃油(?:种类|类型|规格|牌号|标号|等级|规格、等级)|kraftstoff(?:art)?|nhiên liệu|loại nhiên liệu|carburante\s*fuel|combustible)$/i;
   // "bi fuel" / "dual fuel" written apart too: `urlText` turns "-" into a space (".../bi-fuel-kit" -> "bi fuel kit").
   const F_OTHER_FUEL = /\bHFO\b|heavy\s*fuel|fuel\s*oil|\b(?:MDO|LDO|M\.D\.O|H\.F\.O)\b|\bcSt\b|dual[\s-]*fuel|\bbi[\s-]*fuel|双燃料|两用燃料|重油|hydrogen|ammonia|methanol|ethanol|kerosene|crude\s*oil/i;
   const F_NOT_KIND = /consum|耗|\bl\s*\/\s*h|g\s*\/\s*kw|\btank\b|\blevel\b|\bpump\b|\bfilter\b|\brelay\b|system|injection|箱|泵|滤|%/i;
@@ -1921,6 +1926,12 @@
         });
         return;
       }
+      // dong-nghi-sai (Khoa 01/12/2026, Q9 luật G; shengdong-dongying n101 "1FC6系列、JFG系列三相交流同步发电机"): an engine maker's table whose
+      // title names an alternator (发电机 / alternator) and says nothing of an engine / set (柴油机 / 发动机 / engine / 机组 / genset)
+      // is the maker's alternator list: its first cell is an alternator, not an engine, so no record is read from it.
+      if (s.role === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
+        note(t, ti, null, "bảng đầu phát của hãng động cơ: không đọc như động cơ", titleHead); return;
+      }
       const makesFor = (kind, rowText, brandCell, model = "") => {
         const list = kind === "engine" ? ENGINE_BRANDS : ALT_BRANDS, makes = [];
         const cell = brandCell ? brandIn(brandCell, kind === "engine" ? list : ALT_CELL_BRANDS) : [];
@@ -2096,7 +2107,7 @@
         const twinRow = cells.some((c) => twinCell(c));
         if (twinRow && TWIN_ENGINE_SUPPLIERS.includes(s.id)) cells.forEach((c, i) => { const m = twinCell(c); if (m) { twin.push({ i, units: +m[1], text: c }); cells[i] = m[2]; } });
         // A kVA / kW misread with a look-alike letter ("3S0", "312.S" in vantek) is a figure, not a model (ocrFig).
-        const codes = cells.map((c, i) => (!ocrFig(cells, i) && (isCode(c) || brandedCode(c, ENGINE_BRANDS) || brandedCode(c, ALT_BRANDS)) ? i : -1)).filter((i) => i >= 0);
+        const codes = cells.map((c, i) => (!ocrFig(cells, i) && !JUNK_CELL.test(c.trim()) && (isCode(c) || brandedCode(c, ENGINE_BRANDS) || brandedCode(c, ALT_BRANDS)) ? i : -1)).filter((i) => i >= 0);
         if (!codes.length) return;
         // Other suppliers (tecnogen "2 x TAD1641GE", green-power "2X DC13 505A AE"): the row gives nothing, as before (tests s6-tecnogen-cyl, bang-r1).
         if (twinRow && !twin.length) { note(t, ti, ri, "tổ máy nhiều động cơ", line); return; }
@@ -3110,6 +3121,116 @@
         why: "[changchai n2003] dầu 3 ô cho 6 model (ô gộp): không biết ô nào của 4G33TCl, bỏ" },
     ];
   })();
+  // cot-chep-lech (Khoa 01/12/2026 "gói 2" + đầu phát mức A; báo cáo dieu-phoi nghiem-thu/cot-chep-lech.md + .tsv; báo cáo sửa
+  // nghiem-thu/sua-cot-chep-lech.md; test suppliers/cot-chep-lech.test.mjs): khối ô bị CHÉP sang dòng khác trong bảng của victory-generator
+  // n114 và agestar (n104 / n118 / n110 / n103 / n107). Cùng khuôn DISP_285: khớp dòng nguồn NGUYÊN VĂN + tổ máy, `dropspec` bỏ riêng ô
+  // sai (một mục khoá cả bản engine lẫn alternator của dòng), giữ dòng, không ghi số thay. Chỉ mức căn cứ A / A1 / A2 của báo cáo.
+  // Mỗi mục: [nhóm, NCC, n, "g:<tổ máy>", khoá bỏ (nối "+"), dòng nguồn NGUYÊN VĂN, lý do | khoá nhóm COT_CHEP_WHY]. Để lại (chưa áp):
+  // victory nước làm mát (mức B), agestar b4 / b28 dòng GC-440 / 480 / 495 (mức C), victory tiêu hao 227 g/kWh, 26 dòng đầu phát mức A2,
+  // agestar khối lượng GW344(S) / GW413(S) n103 b3 và GW344 / GW413 n107 b11 (nguồn tự mâu thuẫn, không biết ô nào sai: không bỏ).
+  const COT_CHEP_WHY = {
+    C1: "victory n114 b23 / b24: khối ô \"6 | 105 | 120 | 6.25 | 14 | 25.8\" (6 xi lanh, của động cơ 226B 6 xi lanh, không phải D226B-3D / TD226B-3D 3 xi lanh của cùng bảng) chép sang động cơ khác; dòng WP4D66 ghi 4.16 = 105 × 120 × 4, NCC khác ghi 4.5 L (105 × 130 × 4)",
+    C2: "victory n114 b23 / b24: ô dầu bôi trơn \"14\" của khối chép lặp ở WP4D100 … WP13D (NCC khác ghi 10, 18, 20–24, 22–28, 33–36 L; WP4D118E200 không NCC nào ghi nhưng nằm trong khối chép)",
+    C3: "agestar n104 b5 / n118 b29 chép phần phải (điều tốc, dung tích, đầu phát, kích thước, khối lượng) từ dòng cùng chỉ số của b4 / b28 dù tổ máy khác: phần phải của dòng giống hệt dòng đó",
+    C4: "agestar n110 b15 (60 Hz, bản mở) ghi kích thước 2050*850*1150 = của bản có vỏ cách âm n121 b33 ở 33 / 33 dòng; bảng 50 Hz b14 cùng tổ máy, cùng động cơ, cùng khối lượng ghi kích thước bản mở khác",
+    C6: "agestar n104 b5 / n118 b29: đầu phát chép từ dòng cùng chỉ số của b4 / b28 (cùng mã tổ máy, cùng công suất, cùng động cơ nhưng b4 / b28 ghi đầu phát khác)",
+  };
+  const COT_CHEP = [
+    ["C1", "victory-generator", 114, "g:V45F", "disp", "| V45F | 50 | 40 | 50 | 45 | 56 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020", "C1"],
+    ["C1", "victory-generator", 114, "g:V55F", "disp", "| V55F | 50 | 50 | 63 | 55 | 69 | WP4D66E200 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1020", "C1"],
+    ["C1", "victory-generator", 114, "g:V55F", "disp", "| V55F | 60 | 50 | 63 | 55 | 69 | WP4D66E201 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1150", "C1"],
+    ["C2", "victory-generator", 114, "g:V88F", "oil", "| V88F | 50 | 80 | 100 | 88 | 110 | WP4D100E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1200", "C2"],
+    ["C2", "victory-generator", 114, "g:V100F", "oil", "| V100F | 50 | 90 | 113 | 100 | 125 | WP4D118E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450", "C2"],
+    ["C2", "victory-generator", 114, "g:V110F", "oil", "| V110F | 50 | 100 | 125 | 110 | 138 | WP6D132E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1560", "C2"],
+    ["C2", "victory-generator", 114, "g:V132F", "oil", "| V132F | 50 | 120 | 150 | 132 | 165 | WP6D152E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1700", "C2"],
+    ["C2", "victory-generator", 114, "g:V176F", "oil", "| V176F | 50 | 160 | 200 | 176 | 220 | WP10D200E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2500 x 1000 x 1600 | 2000", "C2"],
+    ["C2", "victory-generator", 114, "g:V220F", "oil", "| V220F | 50 | 200 | 250 | 220 | 275 | WP10D238E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2800 x 1100 x 1800 | 2300", "C2"],
+    ["C2", "victory-generator", 114, "g:V240F", "oil", "| V240F | 50 | 220 | 275 | 240 | 300 | WP10D264E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2800 x 1100 x 1800 | 2400", "C2"],
+    ["C2", "victory-generator", 114, "g:V280F", "oil", "| V280F | 50 | 250 | 313 | 280 | 350 | WP12D317E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2900 x 1100 x 1800 | 2500", "C2"],
+    ["C2", "victory-generator", 114, "g:V350F", "oil", "| V350F | 50 | 320 | 400 | 350 | 438 | WP13D385E200 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2900 x 1100 x 1800 | 2650", "C2"],
+    ["C2", "victory-generator", 114, "g:V88F", "oil", "| V88F | 60 | 80 | 100 | 88 | 110 | WP4D100E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450", "C2"],
+    ["C2", "victory-generator", 114, "g:V110F", "oil", "| V110F | 60 | 100 | 125 | 110 | 138 | WP4D118E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1450", "C2"],
+    ["C2", "victory-generator", 114, "g:V120F", "oil", "| V120F | 60 | 110 | 138 | 120 | 150 | WP6D132E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24 V | 2300 x 1000 x 1600 | 1600", "C2"],
+    ["C2", "victory-generator", 114, "g:V140F", "oil", "| V140F | 60 | 128 | 160 | 140 | 175 | WP6D158E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24V | 2300x 1000 x 1600 | 1750", "C2"],
+    ["C2", "victory-generator", 114, "g:V160F", "oil", "| V160F | 60 | 145 | 181 | 160 | 200 | WP6D180E201 | 227 | 6 | 105 | 120 | 6.25 | 14 | 25.8 | 24V | 2300x 1000 x 1600 | 1800", "C2"],
+    ["C3", "agestar", 104, "g:GC75(S)", "dims+weight", "| GC75(S) | 75 | 60 | 68 | 54 | 4BTA3.9-G2 | 11.28 | Electrical | 5.9 | ASG274C | 2750*1020*1550 | 1830", "C3"],
+    ["C3", "agestar", 104, "g:GC138(S)", "dims+weight", "| GC138(S) | 138 | 110 | 125 | 100 | 6BTA5.9-G2 | 21 | Electrical | 8.3 | ASG274E | 3200*1130*1600 | 2000", "C3"],
+    ["C3", "agestar", 104, "g:GC151(S)", "dims+weight", "| GC151(S) | 151 | 121 | 138 | 110 | 6BT AA5.9-G2 | 24 | Electrical | 8.3 | ASG274F | 3250*1130*1600 | 2150", "C3"],
+    ["C3", "agestar", 104, "g:GC162(S)", "dims+weight", "| GC162(S) | 162 | 130 | 148 | 118 | 6BTAA5.9-G2 | 24 | Electrical | 8.3 | ASG274G | 3300*1150*1650 | 2250", "C3"],
+    ["C3", "agestar", 104, "g:GC186(S)", "dims+weight", "| GC186(S) | 186 | 149 | 169 | 135 | 6CTA8.3-G2 | 32 | Electrical | 8.9 | ASG274G | 3300*1150*1650 | 2350", "C3"],
+    ["C3", "agestar", 104, "g:GC198(S)", "dims+weight", "| GC198(S) | 198 | 158 | 180 | 144 | 6CTA8.3-G2 | 40 | Electrical | 8.9 | ASG274H | 3300*1150*1650 | 2400", "C3"],
+    ["C3", "agestar", 104, "g:GC220(S)", "dims+weight", "| GC220(S) | 220 | 176 | 200 | 160 | 6CTA8.3-G2 | 40 | Electrical | 13 | ASG274J | 3700*1300*1900 | 2690", "C3"],
+    ["C3", "agestar", 104, "g:GC248(S)", "dims+weight", "| GC248(S) | 248 | 198 | 225 | 180 | 6CTAA8.3-G2 | 45 | Electrical | 14 | ASG274K | 3800*1300*1950 | 3000", "C3"],
+    ["C3", "agestar", 104, "g:GC309(S)", "dims+weight", "| GC309(S) | 309 | 248 | 281 | 225 | 6LT AA8.9-G2 | 62 | Electrical | 14 | ASG274K | 4300*1430*2160 | 3000", "C3"],
+    ["C3", "agestar", 104, "g:GC330(S)", "dims+weight", "| GC330(S) | 330 | 264 | 300 | 240 | NTA855-G1 | 67 | Electrical | 13 | ASG274K | 4300*1430*2160 | 3500", "C3"],
+    ["C3", "agestar", 104, "g:GC385(S)", "dims+weight", "| GC385(S) | 385 | 308 | 350 | 280 | NTA855-G1B | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3700", "C3"],
+    ["C3", "agestar", 104, "g:GC440(S)", "dims+weight", "| GC440(S) | 440 | 352 | 400 | 320 | NTA855-G3 | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3700", "C3"],
+    ["C3", "agestar", 104, "g:GC413(S)", "dims+weight", "| GC413(S) | 413 | 330 | 375 | 300 | KTA19-G2 | 111 | Electrical | 13 | ASG444D | 4600*1630*2350 | 3750", "C3"],
+    ["C3", "agestar", 104, "g:GC500(S)", "dims+weight", "| GC500(S) | 500 | 400 | 450 | 360 | KTA19-G3 | 135 | Electrical | 13 | ASG444E | 4600*1630*2350 | 3800", "C3"],
+    ["C3", "agestar", 104, "g:GC578(S)", "dims+weight", "| GC578(S) | 578 | 462 | 525 | 420 | KTA19-G3 | 135 | Electrical | 13 | ASG444FS | 4600*1630*2350 | 4200", "C3"],
+    ["C3", "agestar", 104, "g:GC624(S)", "dims+weight", "| GC624(S) | 624 | 499 | 568 | 454 | KTA19-G3A | 135 | Electrical | 13 | ASG444F | 4700*1630*2400 | 4450", "C3"],
+    ["C3", "agestar", 104, "g:GC624(S)", "dims+weight", "| GC624(S) | 624 | 499 | 568 | 454 | KTA19-G4 | 148 | Electrical | 13 | ASG544C | 4700*1630*2400 | 4600", "C3"],
+    ["C3", "agestar", 118, "g:GC75(S)", "dims+weight", "| GC75(S) | 75 | 60 | 68 | 54 | 4BTA3.9-G2 | 11.28 | Electrical | 5.9 | ASG274C | 2750*1020*1550 | 1730", "C3"],
+    ["C3", "agestar", 118, "g:GC138(S)", "dims+weight", "| GC138(S) | 138 | 110 | 125 | 100 | 6BTA5.9-G2 | 21 | Electrical | 8.3 | ASG274E | 3200*1130*1600 | 1900", "C3"],
+    ["C3", "agestar", 118, "g:GC151(S)", "dims+weight", "| GC151(S) | 151 | 121 | 138 | 110 | 6BT AA5.9-G2 | 24 | Electrical | 8.3 | ASG274F | 3250*1130*1600 | 2000", "C3"],
+    ["C3", "agestar", 118, "g:GC162(S)", "dims+weight", "| GC162(S) | 162 | 130 | 148 | 118 | 6BTAA5.9-G2 | 24 | Electrical | 8.3 | ASG274G | 3300*1150*1650 | 2130", "C3"],
+    ["C3", "agestar", 118, "g:GC186(S)", "dims+weight", "| GC186(S) | 186 | 149 | 169 | 135 | 6CTA8.3-G2 | 32 | Electrical | 8.9 | ASG274G | 3300*1150*1650 | 2200", "C3"],
+    ["C3", "agestar", 118, "g:GC198(S)", "dims+weight", "| GC198(S) | 198 | 158 | 180 | 144 | 6CTA8.3-G2 | 40 | Electrical | 8.9 | ASG274H | 3300*1150*1650 | 2300", "C3"],
+    ["C3", "agestar", 118, "g:GC220(S)", "dims+weight", "| GC220(S) | 220 | 176 | 200 | 160 | 6CTA8.3-G2 | 40 | Electrical | 13 | ASG274J | 3700*1300*1900 | 2590", "C3"],
+    ["C3", "agestar", 118, "g:GC248(S)", "dims+weight", "| GC248(S) | 248 | 198 | 225 | 180 | 6CTAA8.3-G2 | 45 | Electrical | 14 | ASG274K | 3800*1300*1950 | 2860", "C3"],
+    ["C3", "agestar", 118, "g:GC309(S)", "dims+weight", "| GC309(S) | 309 | 248 | 281 | 225 | 6LT AA8.9-G2 | 62 | Electrical | 14 | ASG274K | 4300*1430*2160 | 2860", "C3"],
+    ["C3", "agestar", 118, "g:GC330(S)", "dims+weight", "| GC330(S) | 330 | 264 | 300 | 240 | NTA855-G1 | 67 | Electrical | 13 | ASG274K | 4300*1430*2160 | 3386", "C3"],
+    ["C3", "agestar", 118, "g:GC385(S)", "dims+weight", "| GC385(S) | 385 | 308 | 350 | 280 | NTA855-G1B | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3590", "C3"],
+    ["C3", "agestar", 118, "g:GC440(S)", "dims+weight", "| GC440(S) | 440 | 352 | 400 | 320 | NTA855-G3 | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3590", "C3"],
+    ["C3", "agestar", 118, "g:GC413(S)", "dims+weight", "| GC413(S) | 413 | 330 | 375 | 300 | KTA19-G2 | 111 | Electrical | 13 | ASG444D | 4600*1630*2350 | 3590", "C3"],
+    ["C3", "agestar", 118, "g:GC500(S)", "dims+weight", "| GC500(S) | 500 | 400 | 450 | 360 | KTA19-G3 | 135 | Electrical | 13 | ASG444E | 4600*1630*2350 | 3700", "C3"],
+    ["C3", "agestar", 118, "g:GC578(S)", "dims+weight", "| GC578(S) | 578 | 462 | 525 | 420 | KTA19-G3 | 135 | Electrical | 13 | ASG444FS | 4600*1630*2350 | 4130", "C3"],
+    ["C4", "agestar", 110, "g:GR11", "dims", "| GR11 | 11 | 9 | 10 | 8 | Y480BD | 1.81 | Mechanical | ASG164B | 2050*850*1150 | 359", "C4"],
+    ["C4", "agestar", 110, "g:GR14", "dims", "| GR14 | 14 | 11 | 13 | 10 | Y480BD | 1.81 | Mechanical | ASG164C | 2050*850*1150 | 380", "C4"],
+    ["C4", "agestar", 110, "g:GR17", "dims", "| GR17 | 17 | 13 | 15 | 12 | Y480BD | 1.81 | Mechanical | ASG164D | 2050*850*1150 | 390", "C4"],
+    ["C4", "agestar", 110, "g:GR21", "dims", "| GR21 | 21 | 16 | 19 | 15 | Y485BD | 3.61 | Mechanical | ASG184ES | 2030*9000*1150 | 467", "C4"],
+    ["C4", "agestar", 110, "g:GR25", "dims", "| GR25 | 25 | 20 | 23 | 18 | Y485BZD | 3.61 | Mechanical | ASG184E | 2030*9000*1150 | 487", "C4"],
+    ["C4", "agestar", 110, "g:GR28", "dims", "| GR28 | 28 | 22 | 25 | 20 | Y485BZD | 3.61 | Mechanical | ASG184F | 2030*9000*1150 | 490", "C4"],
+    ["C4", "agestar", 110, "g:GR28", "dims", "| GR28 | 28 | 22 | 25 | 20 | Y485BZLD | 3.85 | Mechanical | ASG184F | 2030*9000*1150 | 490", "C4"],
+    ["C4", "agestar", 110, "g:GR33", "dims", "| GR33 | 33 | 26 | 30 | 24 | Y485BZLD | 3.85 | Mechanical | ASG184G | 2280*1000*1250 | 700", "C4"],
+    ["C4", "agestar", 110, "g:GR28", "dims", "| GR28 | 28 | 22 | 25 | 20 | N4100DS-26 | 3.85 | Mechanical | ASG184F | 2030*9000*1150 | 490", "C4"],
+    ["C4", "agestar", 110, "g:GR33", "dims", "| GR33 | 33 | 26 | 30 | 24 | N4100DS-30 | 3.85 | Mechanical | ASG184G | 2280*1000*1250 | 700", "C4"],
+    ["C4", "agestar", 110, "g:GR41", "dims", "| GR41 | 41 | 33 | 38 | 30 | N41050S-38 | 3.85 | Mechanical | ASG184H | 2290*1030*1260 | 790", "C4"],
+    ["C4", "agestar", 110, "g:GR55", "dims", "| GR55 | 55 | 44 | 50 | 40 | N4105DS-46 | 3.85 | Mechanical | ASG224D | 2290*1050*1280 | 840", "C4"],
+    ["C4", "agestar", 110, "g:GR55", "dims", "| GR55 | 55 | 44 | 50 | 40 | N4105ZD | 3.85 | Mechanical | ASG224D | 2290*1050*1280 | 840", "C4"],
+    ["C4", "agestar", 110, "g:GR69", "dims", "| GR69 | 69 | 55 | 62 | 50 | N4105ZD | 4.33 | Electrical | ASG224E | 2600*1000*1250 | 900", "C4"],
+    ["C4", "agestar", 110, "g:GR69", "dims", "| GR69 | 69 | 55 | 62 | 50 | N4105ZLD | 4.33 | Mechanical | ASG224E | 2600*1000*1250 | 900", "C4"],
+    ["C4", "agestar", 110, "g:GR83", "dims", "| GR83 | 83 | 66 | 75 | 60 | N4105ZLD | 4.95 | Electrical | ASG224F | 2600*1000*1250 | 920", "C4"],
+    ["C4", "agestar", 110, "g:GR55", "dims", "| GR55 | 55 | 44 | 50 | 40 | R4105ZD1 | 4.95 | Mechanical | ASG224D | 2290*1050*1280 | 840", "C4"],
+    ["C4", "agestar", 110, "g:GR69", "dims", "| GR69 | 69 | 55 | 62 | 50 | R4105ZD1 | 4.85 | Electrical | ASG224E | 2600*1000*1250 | 900", "C4"],
+    ["C4", "agestar", 110, "g:GR69", "dims", "| GR69 | 69 | 55 | 62 | 50 | R4105ZLDS1 | 4.85 | Mechanical | ASG224E | 2600*1000*1250 | 900", "C4"],
+    ["C4", "agestar", 110, "g:GR83", "dims", "| GR83 | 83 | 66 | 75 | 60 | R4105ZLDS1 | 4.95 | Electrical | ASG224F | 2600*1000*1250 | 920", "C4"],
+    ["C4", "agestar", 110, "g:GR69", "dims", "| GR69 | 69 | 55 | 62 | 50 | R4105BZDS1 | 4.85 | Mechanical | ASG224E | 2600*1000*1250 | 900", "C4"],
+    ["C4", "agestar", 110, "g:GR83", "dims", "| GR83 | 83 | 66 | 75 | 60 | R4105BZLDS1 | 4.95 | Electrical | ASG224F | 2600*1000*1250 | 920", "C4"],
+    ["C4", "agestar", 110, "g:GR88", "dims", "| GR88 | 88 | 70 | 80 | 64 | R6105ZDS1 | 4.95 | Electrical | ASG224G | 2600*1000*1250 | 920", "C4"],
+    ["C4", "agestar", 110, "g:GR103", "dims", "| GR103 | 103 | 82 | 94 | 75 | R6105ZDS1 | 7 | Electrical | ASG274C | 2900*1080*1650 | 1150", "C4"],
+    ["C4", "agestar", 110, "g:GR124", "dims", "| GR124 | 124 | 99 | 113 | 90 | R6105ZLDS1 | 6.75 | Electrical | ASG274D | 2930*1090*1680 | 1190", "C4"],
+    ["C4", "agestar", 110, "g:GR138", "dims", "| GR138 | 138 | 110 | 125 | 100 | R6 l 05AZLDS1 | 6.75 | Electrical | ASG274E | 3120*1130*1750 | 1300", "C4"],
+    ["C4", "agestar", 110, "g:GR165", "dims", "| GR165 | 165 | 132 | 150 | 120 | R6105BZLDS1 | 7 | Electrical | ASG274F | 3120*1130*1750 | 1400", "C4"],
+    ["C4", "agestar", 110, "g:GR206", "dims", "| GR206 | 206 | 165 | 188 | 150 | R6110ZLDS | 7.41 | Electrical | ASG274G | 3190*1130*1780 | 1580", "C4"],
+    ["C4", "agestar", 110, "g:GR220", "dims", "| GR220 | 220 | 176 | 200 | 160 | 6126-68D | 7.8 | Electrical | ASG274H | 3300*1130*1800 | 1580", "C4"],
+    ["C4", "agestar", 110, "g:GR248", "dims", "| GR248 | 248 | 198 | 225 | 180 | 6126-42D | 8.1 | Electrical | ASG274J | 3300*1240*1800 | 1650", "C4"],
+    ["C4", "agestar", 110, "g:GR275", "dims", "| GR275 | 275 | 220 | 250 | 200 | 6126-260D | 8.9 | Electrical | ASG274K | 3600*1240*1800 | 1700", "C4"],
+    ["C4", "agestar", 110, "g:GR303", "dims", "| GR303 | 303 | 242 | 275 | 220 | 6126-275D | 9.3 | Electrical | ASG314C | 3900*1240*1800 | 2400", "C4"],
+    ["C4", "agestar", 110, "g:GR358", "dims", "| GR358 | 358 | 286 | 325 | 260 | STD12D-308 | 10.6 | Electrical | ASG314D | 4400*1450*2250 | 2450", "C4"],
+    ["C5", "agestar", 107, "g:GW413", "weight", "| GW413 | 413 | 330 | 375 | 300 | WP13D385E200 | 71.1 | Electrical | ASG314F | 4400*1430*2250 | 4850", "bản mở GW413 ghi 4850 kg, nặng hơn bản có vỏ cách âm cùng mã GW413(S) ở n103 b2 (3300 kg)"],
+    // Đầu phát mức A (Khoa 01/12/2026: 6 dòng, 3 cặp động cơ → đầu phát; 26 dòng mức A2 CHƯA làm). `dropalt`: bản engine của dòng mất `other`
+    // (mã đầu phát), bản alternator của dòng không còn; mọi thứ khác của dòng giữ. Phải đo `candidates` (điểm đầu phát) trước khi PR sẵn sàng.
+    ["C6", "agestar", 104, "g:GC198(S)", "alt", "| GC198(S) | 198 | 158 | 180 | 144 | 6CTA8.3-G2 | 40 | Electrical | 8.9 | ASG274H | 3300*1150*1650 | 2400", "C6"],
+    ["C6", "agestar", 104, "g:GC413(S)", "alt", "| GC413(S) | 413 | 330 | 375 | 300 | KTA19-G2 | 111 | Electrical | 13 | ASG444D | 4600*1630*2350 | 3750", "C6"],
+    ["C6", "agestar", 104, "g:GC500(S)", "alt", "| GC500(S) | 500 | 400 | 450 | 360 | KTA19-G3 | 135 | Electrical | 13 | ASG444E | 4600*1630*2350 | 3800", "C6"],
+    ["C6", "agestar", 118, "g:GC198(S)", "alt", "| GC198(S) | 198 | 158 | 180 | 144 | 6CTA8.3-G2 | 40 | Electrical | 8.9 | ASG274H | 3300*1150*1650 | 2300", "C6"],
+    ["C6", "agestar", 118, "g:GC413(S)", "alt", "| GC413(S) | 413 | 330 | 375 | 300 | KTA19-G2 | 111 | Electrical | 13 | ASG444D | 4600*1630*2350 | 3590", "C6"],
+    ["C6", "agestar", 118, "g:GC500(S)", "alt", "| GC500(S) | 500 | 400 | 450 | 360 | KTA19-G3 | 135 | Electrical | 13 | ASG444E | 4600*1630*2350 | 3700", "C6"],
+  ];
+  const COT_CHEP_LECH = COT_CHEP.map(([group, supplierId, n, who, keys, line, why]) => ({ supplierId, n, genset: who.slice(2), line, khoa: "Khoa 01/12/2026 (cot-chep-lech)", group,
+    ...(keys === "alt" ? { act: "dropalt", why: `[${group}] ${COT_CHEP_WHY[why]}: bỏ riêng mã đầu phát của dòng (bản engine không còn \`other\`, bản alternator bỏ), giữ dòng` }
+      : { act: "dropspec", keys: keys.split("+"), why: `[${group}] ${COT_CHEP_WHY[why] || why}: bỏ riêng ${keys.replace("+", " + ")}, giữ dòng, không ghi số thay` }) }));
   // Rows Khoa decided one by one (not a rule: no other row changes). A record is hit only when supplier, source n,
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is
   // re-crawled. `nopower`: the record stays, its power is left empty; `drop`: the row gives no record. Each hit is
@@ -3620,8 +3741,78 @@
     ].map(([group, supplierId, n, who, line, why]) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"],
       khoa: "chủ dự án duyệt 01/12/2026 (dropspec-cyl)", group, why: `[${group}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
+  // dong-nghi-sai (chủ dự án quyết 01/12/2026, báo cáo `dieu-phoi\nghiem-thu\dong-nghi-sai.md` + `.tsv`, Q2 / Q4 / Q6 / Q7 / Q8;
+  // test `suppliers/dong-nghi-sai.test.mjs`, báo cáo `sua-dong-nghi-sai.md`): block of its own, applied after ROW_EXCEPTIONS and
+  // DISP_EXCEPTIONS with the same matching (NCC + n + genset / model + a line of the source word for word). Not a rule.
+  // Left as the source has it, on purpose (a row that contradicts itself with no cell known to be the wrong one): depco n2165 /
+  // n2166 4D35ZD (Q1), depco n2595 S8000AM1.S550 (Q3), huipu n101 HP425D / HP441D (Q5).
+  const DONG_NGHI_SAI = (() => {
+    const K = "chủ dự án 01/12/2026";
+    const dep = (n, genset, model, bore, stroke, keys, why) => ({ supplierId: "depco-power", n, genset, line: `| Cylider arrangemant | IN-LINE | Bore and Stroke(mm) | ${bore} X ${stroke}`, act: "dropspec", keys, khoa: K, why: `[depco-power n${n} ${model}] ${why}: bỏ riêng ${[keys.includes("cyl") && "số xi lanh", keys.includes("bore") && "đường kính × hành trình"].filter(Boolean).join(" và ")}, giữ dòng` });
+    const drop = (supplierId, n, who, line, keys, why) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys, khoa: K, why: `[${supplierId} n${n}] ${why}` });
+    const mb = (line, keys, why) => ({ supplierId: "mingbang-mbkl", n: 125, genset: line.split("|")[2].trim(), line, act: "dropspec", keys, khoa: `${K} (Q4)`, why: `[mingbang-mbkl n125] ${why}` });
+    const mbBore = "nguồn ghi 105*127 / 100*127 (4 xi lanh, 3,3–6,0 L) cho Volvo Penta 6 xi lanh 12,8–16,1 L; cyl và disp của dòng đã bỏ (quyết định 20/11/2026), đường kính × hành trình cùng khối số sai: bỏ riêng đường kính × hành trình";
+    const dn = "nguồn ghi 110 X 115 × 6 = 6,56 L nhưng dung tích 7,13 L (uleengen n135 / n138 ghi 110*125, 6 xi lanh, 7.13 L cho CA6DF2-21D): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303";
+    const honto = (supplierId, n, genset, line, from, to) => ({ supplierId, n, genset, line, act: "fixspec", khoa: `${K} (Q7)`,
+      why: `nguồn ghi ${from} cho Perkins 1104C-44TAG1 (4 xi lanh, 4,4 L): 105×127×4 = 4,40 L và 4 NCC khác ghi 105×127 cho đúng mã: sửa thành ${to}`,
+      fixes: [{ key: "bore", from, to, why: "1104C-44TAG1: 105×127×4 = 4,40 L khớp 4.4 của dòng; hanyang-weifang n101, mingbang-mbkl n126, weiman-fujian n111, yingtai-jiangsu n104 ghi 105*127 / 105×127 / 105x127 cho đúng mã, không NCC nào ngoài ba bảng chép nhau (honto n101, jianghao n101, kangwo n104) ghi 100×127", src: "suppliers/cn: hanyang-weifang n101 '| HY-64 | 1104C-44TAG1 | 72 | 79 | 4 | 105*127 | 4.4', mingbang-mbkl n126 '| 13 | MB-P64 | 80 | 64 | 88 | 70 | 1104C-44TAG1 | 4 | 4.4 | 105*127', weiman-fujian n111, yingtai-jiangsu n104 '| 1104C-44TAG1 | 4 | 105x127 | 4.4'" }] });
+    const vp = ["| TPD86V6 | 86 | 69 | 95 | 75 | TAD530GE | 2080×940×1550 | 1290", "| TPD105V6 | 105 | 84 | 115 | 92 | TAD531GE | 2080×940×1550 | 1350",
+      "| TPD131V6-1 | 131 | 105 | 144 | 116 | TAD532GE | 2080×940×1550 | 1350", "| TPD131V6-2 | 131 | 105 | 144 | 116 | TAD730GE | 2410×930×1550 | 1720",
+      "| TPD160V6 | 160 | 128 | 176 | 140 | TAD731GE | 2410×930×1550 | 1760", "| TPD198V6 | 198 | 159 | 218 | 175 | TAG732GE | 2410×930×1550 | 1760",
+      "| TPD224V6 | 224 | 179 | 246 | 197 | TAD733GE | 2600×1050×1670 | 1800", "| TPD258V6 | 258 | 207 | 285 | 228 | TAD734GE | 2650×1120×1670 | 2000",
+      "| TPD340V6 | 340 | 273 | 375 | 300 | TAD1341GE | 2950×1120×1788 | 2500", "| TPD400V6 | 400 | 321 | 440 | 353 | TAD1342GE | 3130×1120×1850 | 2900",
+      "| TPD410V6 | 410 | 328 | 451 | 360 | TAD1343GE | 3130×1120×1788 | 3050", "| TPD455V6 | 455 | 364 | 500 | 400 | TAD1344GE | 3130×1120×1788 | 3100",
+      "| TPD460V6 | 460 | 368 | 506 | 404 | TAD1345GE | 3205×1120×1850 | 3300", "| TPD505V6 | 505 | 404 | 555 | 444 | TAD1640GE | 3300×1275×2050 | 3700",
+      "| TPD570V6 | 570 | 456 | 627 | 501 | TAD1641GE | 3300×1275×2050 | 3700", "| TPD625V6 | 625 | 500 | 688 | 550 | TAD1642GE | 3300×1275×2050 | 3880",
+      "| TPD688V6 | 688 | 550 | 756 | 605 | TWD1643GE | 3410×1400×2100 | 4400"];
+    return [
+      // Q4 / depco / haifeng / huipu / yunding / kangwo: `dropspec` of the figure that contradicts the row itself (A, B groups of the report).
+      dep(2574, "DPK-DX-28", "A495BD", "90", "105", ["bore"], "90 X 105 × 4 = 2,67 L nhưng dung tích 2,98 L; depco n2169 (cùng NCC, cùng mã) ghi 95 X 105, 4 xi lanh, 2,98 L"),
+      dep(2300, "DPK-DFAW-180", "CA6DF2-21D", "110", "115", ["bore"], dn),
+      dep(2303, "DPK-DFAW-120", "CA4DF2-14D", "110", "115", ["bore"], "nguồn ghi 110 X 115 × 4 = 4,38 L nhưng dung tích 4,75 L (uleengen n135 / n138 ghi 110*125, 4 xi lanh, 4.75 L cho CA4DF2-14D): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303"),
+      dep(2301, "DPK-DFAW-150", "CA6DF2-18D", "110", "115", ["cyl", "bore"], `${dn}; ô Cylinder ghi 4 cho động cơ 6 xi lanh (dung tích 7,13 L)`),
+      // n2302 giữ bore: 110 × 115 × 6 = 6,557 L khớp hai NCC khác cho đúng mã, chỉ uleengen ghi 110*125 / 7.13 → không biết ô nào sai.
+      dep(2302, "DPK-DFAW-130", "CA6DF2D-16D", "110", "115", ["cyl"], "ô Cylinder ghi 4 cho CA6DF2D-16D (6 xi lanh: waeta-fujian n112 ghi 6 L, 6.55; uleengen n135 / n138 ghi 6). Đường kính × hành trình 110 X 115 để lại: × 6 = 6,56 L khớp waeta-fujian 6.55 và mecca-power n112 6.560, chỉ uleengen ghi 110*125 / 7.13 L cho đúng mã nên không biết ô nào sai"),
+      dep(2299, "DPK-DFAW-227", "CA6DL1-27D", "110", "115", ["bore"], "nguồn ghi 110 X 115 × 6 = 6,56 L nhưng dung tích 7,13 L (uleengen n135 / n138 ghi 110*135, 6 xi lanh, 7.7 L cho đúng mã): hành trình 115 là số chép xuống cột của cả khối depco n2299–n2303"),
+      dep(2312, "DPK-DFAW-44", "4DW92-45D-HMS20W", "102", "118", ["bore"], "nguồn ghi 102 X 118 × 4 = 3,86 L nhưng dung tích 2,54 L (đường kính × hành trình chép từ nhóm 4DX2x)"),
+      dep(2383, "DPK-DB-1000", "8M33G800/6", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (weichai-power n132 / weichai-heavy-machinery n118 ghi 150×185, 8 xi lanh)"),
+      dep(2407, "DPK-DB-1000", "8M33G1000/5", "150", "150", ["bore"], "nguồn ghi 150 X 150 × 8 = 21,2 L nhưng dung tích 31,8 L (weichai-power n132 / weichai-heavy-machinery n118 ghi 150×185, 8 xi lanh cho đúng mã)"),
+      drop("haifeng-taizhou", 2010, "g:HF-30GF", "| HF-30GF | 37.5 | 30 | WP2.3D36E200 | 4L | 102/118 | 2.3 | 235 | 1600*650*1180 | 800", ["bore"], "nguồn ghi 102/118 × 4 = 3,86 L nhưng dung tích 2,3 L: bỏ riêng đường kính × hành trình"),
+      drop("haifeng-taizhou", 2010, "g:HF-50GF", "| HF-50GF | 62.5 | 50 | WP2.3D58E200 | 4L | 105/118 | 2.3 | 210 | 2000*800*1600 | 1050", ["bore"], "nguồn ghi 105/118 × 4 = 4,09 L nhưng dung tích 2,3 L: bỏ riêng đường kính × hành trình"),
+      // Q6: 4L, 105/130 = 4,50 L, dung tích ghi 6,75 L (số của hàng HF-125GF 6L kề trên); không bỏ xi lanh.
+      drop("haifeng-taizhou", 2010, "g:HF-100GF", "| HF-100GF | 125 | 100 | WP4D118E200 | 4L | 105/130 | 6.75 | 200 | 2350*900*1800 | 1640", ["disp"], "(Q6) nguồn ghi 4L, 105/130 (= 4,50 L) và 6,75 L (= số của 6 xi lanh): chỉ bỏ dung tích, giữ xi lanh và đường kính × hành trình"),
+      drop("yunding-jiangsu", 2007, "g:YDS-64GF", "| YDS-64GF | 64 | 80 | 115.2 | 4ZTAA3.5-G31 | 4 | 98*105 | 3.5 | 7 | 217 | 1700*600*1200 | 800", ["bore"], "nguồn ghi 98*105 × 4 = 3,17 L nhưng dung tích 3,5 L: bỏ riêng đường kính × hành trình"),
+      // Q2: huipu OSK60G21 159*159 × 16 = 50,5 L, ghi 60,2 L (cùng bảng G3 / G4 ghi 159*190); không fixspec thành 159*190.
+      drop("huipu-power", 103, "g:HP-C2000", "| HP-C2000 | 1700 | 2000 | OSK60G21 | 16 | 159*159 | 60.2 | 412 | 420 | 378.5 | 6175*2286*2537 | 16210", ["bore"], "(Q2) nguồn ghi 159*159 × 16 = 50,5 L nhưng dung tích 60,2 L; không NCC nào khác ghi đúng mã OSK60G21: bỏ riêng đường kính × hành trình, không sửa thành 159*190"),
+      // kangwo n110: cột dung tích lặp 1.63 (S195M 0,82 L, S1100M 0,90 L, S1110M 1,09 L theo hình học).
+      drop("kangwo-guangdong", 110, "g:GKW-8GF", "| GKW-8GF | 8 | 10 | 14.4 | S195M | 1 | 95/115 | 1.63 | 265.2 | 1150*650*900 | 330", ["disp"], "cột dung tích ghi 1.63 lặp cho ba động cơ: 95/115 × 1 = 0,82 L: bỏ riêng dung tích"),
+      drop("kangwo-guangdong", 110, "g:GKW-10GF", "| GKW-10GF | 10 | 12.5 | 18 | S1100M | 1 | 100/115 | 1.63 | 265.2 | 1200*650*900 | 340", ["disp"], "cột dung tích ghi 1.63 lặp cho ba động cơ: 100/115 × 1 = 0,90 L: bỏ riêng dung tích"),
+      drop("kangwo-guangdong", 110, "g:GKW-12GF", "| GKW-12GF | 12 | 15 | 21.6 | S1110M | 1 | 110/115 | 1.63 | 265.2 | 1200*650*900 | 350", ["disp"], "cột dung tích ghi 1.63 lặp cho ba động cơ: 110/115 × 1 = 1,09 L: bỏ riêng dung tích"),
+      // Q4 mingbang n125: MB-V150 (TAG732GE, 3 xi lanh theo 3,3 L nhưng 4 ô) bỏ cyl + disp + bore; hàng 8–15 bỏ bore (cyl / disp đã bỏ 20/11/2026).
+      mb("| 5 | MB-V150 | 188 | 150 | 206 | 165 | TAG732GE | 4 | 3.3 | 105*127 | 37.7 | 3300×1400×1940", ["cyl", "disp", "bore"], "nguồn ghi 4 xi lanh, 3,3 L (= 3 xi lanh × 105*127) cho Volvo Penta TAG732GE: bỏ xi lanh, dung tích, đường kính × hành trình"),
+      mb("| 8 | MB-V252 | 315 | 252 | 347 | 277 | TAD1341GE | 4 | 3.3 | 105*127 | 61.7 | 4000×1800×2300", ["bore"], mbBore),
+      mb("| 9 | MB-V280 | 350 | 280 | 385 | 308 | TAD1342GE | 4 | 3.3 | 105*127 | 76.9 | 4000×1800×2300", ["bore"], mbBore),
+      mb("| 10 | MB-V300 | 375 | 300 | 413 | 330 | TAD1343GE | 4 | 4.4 | 105*127 | 69.9 | 4000×1800×2300", ["bore"], mbBore),
+      mb("| 11 | MB-V320 | 400 | 320 | 440 | 352 | TAD1344GE | 4 | 4.4 | 105*127 | 76.9 | 4300×2100×2500", ["bore"], mbBore),
+      mb("| 12 | MB-V360 | 450 | 360 | 495 | 396 | TAD1345GE | 4 | 4.4 | 105*127 | 93.2 | 4300×2100×2500", ["bore"], mbBore),
+      mb("| 13 | MB-V400 | 500 | 400 | 550 | 440 | TAD1641GE | 4 | 4.4 | 105*127 | 91.9 | 4500×2100×2600", ["bore"], mbBore),
+      mb("| 14 | MB-V480 | 600 | 480 | 660 | 528 | TAD1642GE | 4 | 4.4 | 105*127 | 118.4 | 4700×2100×2600", ["bore"], mbBore),
+      mb("| 15 | MB-V500 | 625 | 500 | 688 | 550 | TWD1643GE | 4 | 6.0 | 100*127 | 69.9 | 4700×2100×2600", ["bore"], mbBore),
+      // Q7 aosif QSK38-G29 / G31: 159x159 × 12 = 37,88 L khớp 37,7 / 38 L; ô xi lanh ghi 16. Chỉ tide-power và voltgent (2 NCC khác) ghi 12 cho
+      // đúng mã G31, không đủ ≥ 3 để `fixspec` → `dropspec` xi lanh cả ba dòng.
+      drop("aosif", 1058, "m:QSK38-G29", "| No. of cylinder | 16", ["cyl"], "(Q7) nguồn ghi 16 xi lanh, 159x159 (= 12 xi lanh 37,88 L khớp 37.7 L): bỏ riêng số xi lanh"),
+      drop("aosif", 102, "g:AC1400", "| AC1400 | 1273/1018 | 1400/1120 | QSK38-G29 | 273 | 16V | 38 |", ["cyl"], "(Q7) nguồn ghi 16V cho QSK38-G29 dung tích 38 L (= 12 xi lanh × 159 × 159): bỏ riêng số xi lanh"),
+      drop("aosif", 1060, "m:QSK38-G31", "| No. of cylinder | 16", ["cyl"], "(Q7) nguồn ghi 16 xi lanh, 159x159, 37.7L (= 12 xi lanh): chỉ 2 NCC khác (tide-power n2001 '12V/TCW', voltgent n1029 '12-V') ghi 12 cho đúng mã, không đủ 3 để sửa: bỏ riêng số xi lanh"),
+      // Q7 fixspec: honto BC-64GF / jianghao JHP-64GF 1104C-44TAG1, 100×127 → 105×127 (4 NCC khác ghi đúng mã). kangwo n104 đã có dropspec bore (N1b).
+      honto("honto-power", 101, "BC-64GF", "| BC-64GF | 64 | 80 | 115.2 | 1104C-44TAG1 | 4 | 100×127 | 4.4 | 205 | 2480×760×1600 | 1250", "100×127", "105×127"),
+      honto("jianghao-genset", 101, "JHP-64GF", "| JHP-64GF | 64 | 80 | 115.2 | 1104C-44TAG1 | 4 | 100*127 | 4.4 | 205 | 2480*760*1600 | 1250 | Click", "100*127", "105*127"),
+      // Q8 vantek-jiangsu n105: 17 hàng mã Volvo Penta trong bảng có tên trang "玉柴发电机组-…": hãng "Yuchai" lấy từ tên trang, không từ dòng.
+      ...vp.map((line) => ({ supplierId: "vantek-jiangsu", n: 105, genset: line.split("|")[1].trim(), line, act: "dropmake", via: "tên trang", khoa: `${K} (Q8)`,
+        why: `[vantek-jiangsu n105] hãng Yuchai lấy từ tên trang "玉柴发电机组-…", dòng ghi mã Volvo Penta ${line.split("|")[6].trim()} (≥ 8 NCC khác ghi Volvo Penta): bỏ hãng "tên trang" của dòng, không đoán hãng` })),
+    ];
+  })();
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -3647,6 +3838,11 @@
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
       else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key)) };
+      // `dropalt` (cot-chep-lech): the alternator code of the row is not trusted: the engine record keeps the row without `other`, the
+      // alternator record of the row gives nothing (no alternator code, no alternator make from it).
+      else if (x.act === "dropalt") return o.kind === "alternator" ? null : { ...o, other: null };
+      // dong-nghi-sai (Q8): the make the row got from the PAGE TITLE only (`via` "tên trang") is left out; makes read from the row, a header or the maker itself stay.
+      else if (x.act === "dropmake") return { ...o, makes: (o.makes || []).filter((m) => m.via !== x.via) };
       else if (x.act === "unitspec") {
         // Only a spec whose value is word for word `from` (the source changed → read as before).
         const specs = (o.specs || []).map((sp) => (x.keys.includes(sp.key) && String(sp.value).trim() === x.from ? { ...sp, unitMissing: { why: x.why, khoa: x.khoa } } : sp));

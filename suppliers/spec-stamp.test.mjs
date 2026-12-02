@@ -319,3 +319,15 @@ test("waitGate B2: mỗi vòng đọc mất 30 s → vẫn dừng trong 20 phút
   assert.ok(r.waitedMs <= 20 * 60 * 1000 && r.waitedMs > 19 * 60 * 1000);
   assert.match(r.note, /chờ (19|20) phút vẫn chưa xong$/);
 });
+
+// N4/M12 (soát #1305): số phút làm tròn XUỐNG ở mọi chỗ của câu (B3): làm tròn gần nhất thì 1,5 phút thành "2 phút", câu nói chờ
+// lâu hơn thật.
+test("noteOf N4/M12: số phút làm tròn xuống (1,5 → 1; 19,9 → 19), không bao giờ nói đã chờ lâu hơn thật", () => {
+  const w = gateOf({ ...STAMP, state: "writing" }, [{ id: "a", updated_at: T1 }], R_OK);
+  assert.match(noteOf(w, { waitedMs: 90 * 1000 }), /; chờ 1 phút vẫn chưa xong$/);
+  assert.match(noteOf(w, { waitedMs: 19.9 * 60 * 1000 }), /; chờ 19 phút vẫn chưa xong$/);
+  assert.match(noteOf(w, { waitedMs: 10.6 * 60 * 1000, totalMs: 19.7 * 60 * 1000, budgetMs: 20 * 60 * 1000 }), /; chờ 10 phút vẫn chưa xong \(cả lượt bot đã chờ 19 phút, tối đa 20 phút mỗi lượt bot\)$/);
+  assert.match(noteOf(w, { priorMs: 2.5 * 60 * 1000, budgetMs: 20 * 60 * 1000, budgetGone: true }), /đã chờ 2 phút ở gói khác/);
+  // Cả lượt bằng đúng thời gian gói này chờ (không gói nào khác chờ): không lặp con số trong ngoặc.
+  assert.match(noteOf(w, { waitedMs: 20 * 60 * 1000, totalMs: 20 * 60 * 1000 }), /; chờ 20 phút vẫn chưa xong$/);
+});
