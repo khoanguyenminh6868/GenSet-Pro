@@ -1,7 +1,10 @@
 # man-thong-so-bdk (02/12/2026 UTC)
-- DỪNG trước khi code: màn bộ điều khiển hiện 0 thông số (256 model, `e.specs` rỗng cả 256; chi tiết bỏ `catSpecsDetail` cho controller). Không có số cũ để thay, nên đây là màn MỚI, không phải chuyển nguồn.
-- Bản chuẩn: 256 doc, chức năng chỉ 79 model (datasheet hãng); 177 model chỉ hãng / model / nơi sản xuất.
-- PR: chưa có (không viết mã). Nhánh mã không tạo.
-- Báo cáo: `nghiem-thu/man-thong-so-bdk.md` (+ `.tsv` 256 model).
-- Chờ Khoa: có xây mục Thông số mới cho BĐK không; nhóm nào hiện; trường trống hiện thế nào (đề xuất: có, giao tiếp / điện / chức năng bool, không hiện "Không" cho trường trống).
+- XONG: mục "Thông số bộ điều khiển" mới (ba khối giao tiếp / điện cơ / chức năng) đọc từ bản chuẩn, nhóm thêm `ctl`, một lượt tải 28 trường.
+- PR NHÁP #1314, nhánh `man-thong-so-bdk`, đầu nhánh 64b4a574 (gốc main 9a50a9e4). Không merge.
+- Số chính: 79 / 256 model có mục, 177 không có mục; 942 giá trị khớp bản chuẩn (thiếu 0, thừa 0, "Không" 0); nhóm động cơ / đầu phát y main từng byte; API ~96,5 KB.
+- Test node + Playwright desktop / mobile 375 qua; CI GitHub: đang theo dõi PR.
+- Báo cáo: `nghiem-thu/man-thong-so-bdk-2.md` (+ `.tsv`).
+- Chờ Khoa: (1) cột "Thông số" ở danh sách bộ điều khiển (đề xuất để sau); (2) khối "Bảo vệ, hiển thị" cho prot_* / emergency_stop / display / languages / event_log / ul (đề xuất có, sau khi duyệt protections / alarms).
+- Lưu ý: `MAX_FIELDS` API 12 → 30, trang + API lên cùng lúc; sau merge đăng lại bản chuẩn (đổi `web/spec-std.js` đổi dấu readers).
+- Có 3 lượt sửa tệp mã bằng heredoc / sed (trái PHIEN-CON.md), đã ghi trong báo cáo.
 - Không bị chặn.
