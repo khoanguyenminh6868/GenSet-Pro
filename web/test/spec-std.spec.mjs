@@ -244,10 +244,10 @@ test.describe("đầu phát có định mức theo bản chuẩn", () => {
     await expect(t60.locator("summary")).toContainText("60 Hz · 1 dòng định mức");
     await expect(dd.locator("details[open]")).toHaveCount(2); // ít dòng: mở sẵn
     const heads = await t50.locator("th").allTextContents();
-    expect(heads).toEqual(["Điện áp (V)", "Số pha", "Chế độ", "Cấp / độ tăng nhiệt (chữ nguồn)", "Nhiệt độ môi trường (°C)", "kVA", "kW", "Hiệu suất (%)", "Nguồn"]); // cột "Cách nối" bỏ vì mọi dòng không ghi
+    expect(heads).toEqual(["Điện áp (V)", "kVA", "kW", "Số pha", "Chế độ", "Cấp / độ tăng nhiệt (chữ nguồn)", "Nhiệt độ môi trường (°C)", "Hiệu suất (%)", "Nguồn"]); // cột "Cách nối" bỏ vì mọi dòng không ghi
     const rows = t50.locator("tbody tr");
     // Sắp xếp: nguồn nhà cung cấp trước, một nguồn sau; chế độ liên tục, dự phòng, rồi "nguồn không ghi".
-    await expect(rows.nth(0)).toHaveText(/^380\s*3\s*liên tục \(continuous\)\s*125\/40°C\s*nguồn không ghi\s*400\s*320\s*93,5\s*2 nhà cung cấp$/);
+    await expect(rows.nth(0)).toHaveText(/^380\s*400\s*320\s*3\s*liên tục \(continuous\)\s*125\/40°C\s*nguồn không ghi\s*93,5\s*2 nhà cung cấp$/);
     await expect(rows.nth(1)).toContainText("dự phòng (standby)");
     await expect(rows.nth(2)).toContainText("nguồn không ghi"); // chế độ null không mặc định "liên tục"
     await expect(rows.nth(2)).not.toContainText("liên tục");
@@ -284,3 +284,44 @@ test.describe("đầu phát có định mức theo bản chuẩn", () => {
     await expect(page.locator("#catSpec option", { hasText: "Có định mức theo điện áp (2)" })).toHaveCount(1); // TGI184S16 + TG184S16; UCI274G hỏng
   });
 });
+
+// Giao diện bảng định mức (soát #1309 L1, L2): số không bị xuống dòng giữa chừng ("33,6" thành "33," / "6"), và trên điện thoại bảng
+// rộng hết hàng, kVA / kW thấy ngay không cần cuộn ngang. Cả desktop 1280 và mobile 375 (trang không tràn ngang).
+const rowsUi = [];
+for (const v of [380, 415]) for (const [d, k] of [["continuous", 33.6], ["standby", 36.9]]) for (let i = 0; i < 4; i++) rowsUi.push(rt(v, 50, d, +(k + i * 1.1).toFixed(1), +(26.9 + i).toFixed(1), { insulation_rise: "H:150K Stand-by/ 40°C", ...(i === 2 ? { efficiency_pct: 93.5 } : {}) }));
+const ALT_UI = { alternator: [{ id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null, fields: { ratings: rowsUi } }] };
+for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobile 375", { width: 375, height: 800 }]]) {
+  test.describe(`đầu phát: bảng định mức ${name}`, () => {
+    test.use({ patch: { specstd: ALT_UI }, viewport: vp });
+    test("số và chữ không xuống dòng; kVA / kW trong tầm nhìn; trang không tràn ngang", async ({ page }) => {
+      test.setTimeout(120000);
+      await page.goto("/#dau-phat");
+      await ready(page);
+      await page.locator('#catBody tr[data-catitem="TGI184S16"]').click();
+      const dt = page.locator("#catBody dt", { hasText: "Định mức theo điện áp" }), dd = dt.locator("xpath=following-sibling::dd[1]");
+      await expect(dd.locator("tbody tr")).toHaveCount(16);
+      await expect(dd.locator("td", { hasText: /^33,6$/ })).toHaveCount(2);
+      // L1: mọi ô một dòng (các hộp chữ của ô cùng một độ cao) và white-space: nowrap.
+      const wrapped = await dd.locator("td, th").evaluateAll((els) => els.filter((e) => {
+        const r = document.createRange(); r.selectNodeContents(e);
+        return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size > 1 || getComputedStyle(e).whiteSpace !== "nowrap";
+      }).map((e) => e.textContent));
+      expect(wrapped).toEqual([]);
+      // L2: nhãn nhóm đứng trên, bảng rộng gần hết màn; kVA, kW (cột 2, 3) thấy ngay trong khung, không cần cuộn ngang.
+      const m = await dd.evaluate((e) => {
+        const w = e.querySelector(".tablewrap").getBoundingClientRect(), th = [...e.querySelectorAll("thead th")], at = (i) => th[i].getBoundingClientRect();
+        return { ddW: e.getBoundingClientRect().width, wrapW: w.width, wrapRight: w.right, kva: th[1].textContent, kw: th[2].textContent, kvaRight: at(1).right, kwRight: at(2).right, page: document.documentElement.scrollWidth, vw: innerWidth };
+      });
+      expect([m.kva, m.kw]).toEqual(["kVA", "kW"]);
+      expect(m.wrapW).toBeGreaterThanOrEqual(Math.min(m.vw - 100, 900)); // trước sửa: 171 px trên điện thoại, 647 px trên desktop
+      expect(m.wrapW).toBeGreaterThanOrEqual(m.ddW - 2); // bảng rộng hết dd
+      expect(m.kvaRight).toBeLessThanOrEqual(m.wrapRight);
+      expect(m.kwRight).toBeLessThanOrEqual(m.wrapRight);
+      expect(m.page).toBeLessThanOrEqual(m.vw);
+      // Nhãn nhóm đứng trên hàng riêng (dt và dd cùng cột trái).
+      const pos = await page.evaluate(() => { const d = [...document.querySelectorAll("#catBody dt.rt")][0], v = d.nextElementSibling; return { dtX: d.getBoundingClientRect().left, ddX: v.getBoundingClientRect().left, dtBottom: d.getBoundingClientRect().bottom, ddTop: v.getBoundingClientRect().top }; });
+      expect(Math.abs(pos.dtX - pos.ddX)).toBeLessThan(2);
+      expect(pos.ddTop).toBeGreaterThanOrEqual(pos.dtBottom - 1);
+    });
+  });
+}
