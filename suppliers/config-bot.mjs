@@ -7318,8 +7318,9 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
       if (stdRun === undefined) stdRun = await stdRunOf(all);
       // N5 (soát #1305): quyết định lại ra đường cũ thì câu ghi chú vào kết quả của cỡ máy này (như stdNote của lượt Gợi ý), không
       // chỉ vào log. Cờ tắt: stdRun null, không ghi gì.
-      if (stdRun?.note && !result.notes.includes(stdRun.note)) result.notes.push(stdRun.note);
-      out.checked =await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun }).catch((e) => ({ error: e.message }));
+      // S4: câu lý do của cổng ở kết quả đã lưu được thay bằng câu của quyết định này (gỡ câu "đường cũ" cũ khi nay dùng được bản chuẩn).
+      if (stdRun) result.notes = SE.withGateNote(result.notes, stdRun.note);
+      out.checked = await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun }).catch((e) => ({ error: e.message }));
       result.notes.push(out.checked.error ? `Chưa đối chiếu được cấu hình mới với HSMT: ${out.checked.error}` : `Đã đối chiếu ${out.checked.checked} cấu hình mới với ${result.requirements.length} yêu cầu của HSMT${out.checked.problems ? `, ${out.checked.problems} điểm chưa khớp nguồn` : ""}.`);
       // Read guard of the check run (catalog parts read whole, a run stopped half-way).
       for (const n of out.checked.readNotes || []) result.notes.push(`Đối chiếu cấu hình Tìm NCC: ${n}`);
