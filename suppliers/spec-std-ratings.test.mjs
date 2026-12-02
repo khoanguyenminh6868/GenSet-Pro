@@ -68,3 +68,23 @@ test("so cũ ↔ mới: nhóm cũ giữ nguyên, mất 0 số cũ; mọi số c�
   assert.equal(classifyAlt(e, { fields: {} }).why, "khong-co-ratings");
   assert.equal(classifyAlt(e, undefined).kind, "cu");
 });
+
+test("soát #1309 L3: dòng cùng MỌI điều kiện mà khác kVA / kW được đánh dấu `dup` (không gộp, không chọn số); chỉ khác hiệu suất thì không", () => {
+  const hci = { hz: 60, voltage: 380, duty: "continuous", insulation_rise: "105/40°C" };
+  const c = S.ratingsOf({ ratings: [
+    it({ ...hci, kva: 240, kw: 192 }), it({ ...hci, kva: 275, kw: 220 }), // HCI444C 380 V 60 Hz: hai số cho cùng điều kiện
+    it({ ...hci, voltage: 415, kva: 300, kw: 240 }), it({ ...hci, voltage: 415, kva: 300, kw: 240, efficiency_pct: 94 }), // chỉ khác hiệu suất
+    it({ ...hci, voltage: 440, kva: 320, kw: 256 }), // một dòng
+    it({ ...hci, voltage: 380, duty: "standby", kva: 400, kw: 320 }), // khác chế độ: không cùng điều kiện
+    it({ ...hci, kva: 250, kw: 200 }, { origin: "one-source", suppliers: 0 }), // giá trị một nguồn có nhãn riêng, không tính vào nhóm
+  ] });
+  assert.equal(c.rows.length, 7); // không gộp, không bỏ dòng nào
+  assert.equal(c.dupGroups, 1);
+  assert.deepEqual(c.rows.filter((r) => r.dup).map((r) => r.kva).sort(), [240, 275]);
+  assert.equal(c.rows.filter((r) => r.oneSource && r.dup).length, 0);
+  assert.equal(c.rows.find((r) => r.voltage === 415 && r.eff === 94).dup, undefined);
+  // Cùng nhóm nhưng khác nhiệt độ môi trường / cách nối thì không phải cùng điều kiện.
+  const d = S.ratingsOf({ ratings: [it({ kva: 100, kw: 80, ambient_c: 40 }), it({ kva: 110, kw: 88, ambient_c: 50 }), it({ kva: 120, kw: 96, connection: "Y" })] });
+  assert.equal(d.dupGroups, 0);
+  assert.equal(d.rows.some((r) => r.dup), false);
+});

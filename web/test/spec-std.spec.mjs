@@ -290,6 +290,32 @@ test.describe("đầu phát có định mức theo bản chuẩn", () => {
 const rowsUi = [];
 for (const v of [380, 415]) for (const [d, k] of [["continuous", 33.6], ["standby", 36.9]]) for (let i = 0; i < 4; i++) rowsUi.push(rt(v, 50, d, +(k + i * 1.1).toFixed(1), +(26.9 + i).toFixed(1), { insulation_rise: "H:150K Stand-by/ 40°C", ...(i === 2 ? { efficiency_pct: 93.5 } : {}) }));
 const ALT_UI = { alternator: [{ id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null, fields: { ratings: rowsUi } }] };
+// Soát #1309 L3 (Khoa chốt 02/12/2026): dòng cùng MỌI điều kiện mà khác kVA / kW hiện cả hai, đánh dấu + một câu ghi chú; không gộp, không chọn số.
+// HCI444C 380 V 60 Hz liên tục 105/40°C có 240 và 275 kVA; cặp 415 V chỉ khác hiệu suất thì không ghi chú.
+const hciC = { insulation_rise: "105/40°C" };
+const ALT_DUP = { alternator: [{ id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null, fields: { ratings: [
+  rt(380, 60, "continuous", 240, 192, hciC), rt(380, 60, "continuous", 275, 220, hciC), rt(415, 60, "continuous", 300, 240, hciC), rt(415, 60, "continuous", 300, 240, { ...hciC, efficiency_pct: 94 }),
+  rt(380, 50, "continuous", 200, 160, hciC)] } }] };
+test.describe("đầu phát: dòng cùng điều kiện khác kVA / kW", () => {
+  test.use({ patch: { specstd: ALT_DUP } });
+  test("hiện cả hai dòng, đánh dấu, một câu ghi chú cạnh khối 60 Hz; cặp chỉ khác hiệu suất và khối 50 Hz không ghi chú", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dau-phat");
+    await ready(page);
+    await page.locator('#catBody tr[data-catitem="TGI184S16"]').click();
+    const dd = page.locator("#catBody dt", { hasText: "Định mức theo điện áp" }).locator("xpath=following-sibling::dd[1]");
+    const b60 = dd.locator("details", { hasText: "60 Hz ·" }), b50 = dd.locator("details", { hasText: "50 Hz ·" });
+    await expect(b60.locator("tbody tr")).toHaveCount(4); // không gộp, không chọn số
+    await expect(b60.locator("tbody tr").nth(0)).toContainText("240");
+    await expect(b60.locator("tbody tr").nth(1)).toContainText("275");
+    await expect(b60.locator(".chip", { hasText: "cùng điều kiện, khác số" })).toHaveCount(2);
+    await expect(b60.locator("tbody tr").nth(0)).toContainText("cùng điều kiện, khác số");
+    await expect(b60.locator("tbody tr").nth(2)).not.toContainText("cùng điều kiện, khác số"); // 415 V chỉ khác hiệu suất
+    await expect(b60.locator(".rdupnote")).toHaveCount(1);
+    await expect(b60.locator(".rdupnote")).toHaveText("Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu \"cùng điều kiện, khác số\"), có thể khác cách nối; xem tài liệu gốc.");
+    await expect(b50.locator(".chip, .rdupnote")).toHaveCount(0);
+  });
+});
 for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobile 375", { width: 375, height: 800 }]]) {
   test.describe(`đầu phát: bảng định mức ${name}`, () => {
     test.use({ patch: { specstd: ALT_UI }, viewport: vp });
@@ -303,9 +329,11 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await expect(dd.locator("td", { hasText: /^33,6$/ })).toHaveCount(2);
       // L1: mọi ô một dòng (các hộp chữ của ô cùng một độ cao) và white-space: nowrap.
       const wrapped = await dd.locator("td, th").evaluateAll((els) => els.filter((e) => {
+        // Xuống dòng làm các hộp chữ lệch nhau cả dòng chữ (≥ 12 px); hộp chữ của chip khác cỡ nên lệch vài px là bình thường.
         const r = document.createRange(); r.selectNodeContents(e);
-        return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size > 1 || getComputedStyle(e).whiteSpace !== "nowrap";
-      }).map((e) => e.textContent));
+        const tops = [...r.getClientRects()].map((x) => x.top);
+        return (tops.length && Math.max(...tops) - Math.min(...tops) > 8) || getComputedStyle(e).whiteSpace !== "nowrap";
+      }).map((e) => `${e.textContent} | white-space ${getComputedStyle(e).whiteSpace} | ${e.getBoundingClientRect().height} px`));
       expect(wrapped).toEqual([]);
       // L2: nhãn nhóm đứng trên, bảng rộng gần hết màn; kVA, kW (cột 2, 3) thấy ngay trong khung, không cần cuộn ngang.
       const m = await dd.evaluate((e) => {

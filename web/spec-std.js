@@ -372,9 +372,16 @@
       rows.push({ ...r, oneSource: isOne(it), ...supOf(it) });
     }
     const na = (a, b) => (a == null) - (b == null) || (a == null ? 0 : a < b ? -1 : a > b ? 1 : 0);
-    rows.sort((a, b) => a.oneSource - b.oneSource || na(a.hz, b.hz) || na(a.rise, b.rise) || na(a.duty, b.duty) || (b.phases || 0) - (a.phases || 0) || na(a.voltage, b.voltage) || na(a.connection, b.connection) || a.kva - b.kva);
-    for (const r of rows) r.label = [r.voltage == null ? "điện áp nguồn không ghi" : `${vnum(r.voltage)} V`, r.hz == null ? "tần số nguồn không ghi" : `${r.hz} Hz`, `${vnum(r.kva)} kVA`].join(", ");
-    return { rows, values: rows, top: [], oneOnly: false, text: `${rows.length} dòng định mức`, absent: RATING_COLS.filter(([k]) => rows.every((r) => r[k] == null)).map(([k]) => k) };
+    rows.sort((a, b) => a.oneSource - b.oneSource || na(a.hz, b.hz) || na(a.rise, b.rise) || na(a.duty, b.duty) || (b.phases || 0) - (a.phases || 0) || na(a.voltage, b.voltage) || na(a.connection, b.connection) || na(a.ambient, b.ambient) || a.kva - b.kva);
+    // Dòng cùng MỌI điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp / độ tăng nhiệt, nhiệt độ) mà khác kVA / kW (soát #1309 L3,
+    // Khoa chốt 02/12/2026 "cách 1"): KHÔNG gộp, KHÔNG chọn số; đánh dấu `dup` để màn thêm một câu ghi chú. Chỉ xét dòng của nhà cung
+    // cấp (giá trị một nguồn đã có nhãn riêng). Nhóm chỉ khác hiệu suất (cùng kVA / kW) thì không đánh dấu.
+    const groups = new Map();
+    for (const r of rows) if (!r.oneSource) { const k = JSON.stringify([r.hz, r.voltage, r.phases, r.duty, r.connection, r.rise, r.ambient]); groups.set(k, [...(groups.get(k) || []), r]); }
+    let dupGroups = 0;
+    for (const g of groups.values()) if (new Set(g.map((r) => `${r.kva}|${r.kw}`)).size > 1) { dupGroups++; for (const r of g) r.dup = true; }
+    for (const r of rows) r.label =[r.voltage == null ? "điện áp nguồn không ghi" : `${vnum(r.voltage)} V`, r.hz == null ? "tần số nguồn không ghi" : `${r.hz} Hz`, `${vnum(r.kva)} kVA`].join(", ");
+    return { rows, values: rows, top: [], oneOnly: false, dupGroups, text: `${rows.length} dòng định mức`, absent: RATING_COLS.filter(([k]) => rows.every((r) => r[k] == null)).map(([k]) => k) };
   }
   const ratingDutyText = (d) => (d == null ? "nguồn không ghi" : RATING_DUTY[d]);
   const ratingsText = (c) => (c ? c.text : "");

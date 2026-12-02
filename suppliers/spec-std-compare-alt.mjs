@@ -59,17 +59,17 @@ export function classifyAlt(e, doc) {
     if (c.rows.filter((r) => r[key] == null).length !== src) missing.push(`null-${k}-lech`);
   }
   const overlap = [...old].filter((n) => onTable.has(n)).sort((a, b) => a - b);
-  return { ...row, kind: "moi", why: "", lost, missing, overlap, rows: c.rows.length, hz: [...new Set(c.rows.map((r) => r.hz))].join("/"), nullDuty: c.rows.filter((r) => r.duty == null).length };
+  return { ...row, kind: "moi", why: "", lost, missing, overlap, rows: c.rows.length, hz: [...new Set(c.rows.map((r) => r.hz))].join("/"), nullDuty: c.rows.filter((r) => r.duty == null).length, dupGroups: c.dupGroups, dupRows: c.rows.filter((r) => r.dup).length };
 }
 
 export function compareAlt(entries, docs) {
   const rows = entries.map((e) => classifyAlt(e, docs.get(e.key)));
-  const counts = { moi: 0, cu: 0, "khong-co-ratings": 0, "muc-hong": 0, lost: 0, missing: 0 };
-  for (const r of rows) { counts[r.kind]++; if (r.why) counts[r.why]++; counts.lost += r.lost.length; counts.missing += r.missing.length; }
+  const counts = { moi: 0, cu: 0, "khong-co-ratings": 0, "muc-hong": 0, lost: 0, missing: 0, dupGroups: 0, dupModels: 0 };
+  for (const r of rows) { counts[r.kind]++; if (r.why) counts[r.why]++; counts.lost += r.lost.length; counts.missing += r.missing.length; counts.dupGroups += r.dupGroups || 0; if (r.dupGroups) counts.dupModels++; }
   return { rows, counts };
 }
-export const tsvOf = ({ rows }) => ["key\tmodel\tncc\tloai\tly_do_duong_cu\tdong_dinh_muc\ttan_so\tdong_che_do_null\tso_cu\tso_cu_mat\tso_chuan_thieu_tren_bang\tso_cu_trung_dinh_muc",
-  ...rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.why, r.rows, r.hz ?? "", r.nullDuty ?? "", r.oldCount, r.lost.join(","), r.missing.join(","), (r.overlap || []).length].join("\t"))].join("\n") + "\n";
+export const tsvOf = ({ rows }) => ["key\tmodel\tncc\tloai\tly_do_duong_cu\tdong_dinh_muc\ttan_so\tdong_che_do_null\tso_cu\tso_cu_mat\tso_chuan_thieu_tren_bang\tso_cu_trung_dinh_muc\tnhom_cung_dieu_kien_khac_so\tdong_trong_nhom",
+  ...rows.map((r) => [r.key, r.model, r.suppliers, r.kind, r.why, r.rows, r.hz ?? "", r.nullDuty ?? "", r.oldCount, r.lost.join(","), r.missing.join(","), (r.overlap || []).length, r.dupGroups ?? "", r.dupRows ?? ""].join("\t"))].join("\n") + "\n";
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const argv = process.argv.slice(2), opt = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null; };
@@ -82,7 +82,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const known = new Set(built.alternators.map((e) => e.key)), orphan = [...docs.keys()].filter((k) => !known.has(k) && STD.ratingsOf(docs.get(k).fields)).length;
   const c = res.counts;
   const md = [`Đầu phát, ${res.rows.length} model trong danh mục:`, "", "| loại | số model |", "|---|---:|", `| màn mới có bảng định mức | ${c.moi} |`, `| giữ đường cũ: không có ratings | ${c["khong-co-ratings"]} |`,
-    `| giữ đường cũ: có mục hỏng | ${c["muc-hong"]} |`, `| số cũ MẤT (tổng số, mọi model) | ${c.lost} |`, `| số của bản chuẩn không có trên bảng | ${c.missing} |`, `| doc ratings không có ở danh mục | ${orphan} |`].join("\n");
+    `| giữ đường cũ: có mục hỏng | ${c["muc-hong"]} |`, `| số cũ MẤT (tổng số, mọi model) | ${c.lost} |`, `| số của bản chuẩn không có trên bảng | ${c.missing} |`, `| doc ratings không có ở danh mục | ${orphan} |`,
+    `| nhóm dòng CÙNG điều kiện mà khác kVA / kW (màn ghi chú; không gộp, không chọn số) | ${c.dupGroups} nhóm / ${c.dupModels} model |`].join("\n");
   console.log(md);
   if (opt("--out")) fs.writeFileSync(opt("--out"), tsvOf(res));
   if (opt("--md")) fs.writeFileSync(opt("--md"), `${md}\n`);

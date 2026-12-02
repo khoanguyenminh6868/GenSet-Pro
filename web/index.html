@@ -305,7 +305,7 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 table.spec1 thead{display:none}table.spec1,table.spec1 tbody,table.spec1 tr,table.spec1 td{display:block;width:auto}table.spec1 tr{padding:10px 12px;border-bottom:1px solid var(--line)}table.spec1 tr:last-child{border-bottom:0}table.spec1 td{border:0;padding:2px 0}table.spec1 td.s-item{font-weight:600}table.spec1 td.s-ref:empty{display:none}table.spec1 td.s-ref:not(:empty)::before{content:"Nguồn: "}}
 .kv dt{color:var(--muted)}.kv dd{margin:0;overflow-wrap:anywhere}
 /* Bảng định mức đầu phát (catStdRatingsHtml): nhãn đứng trên, bảng rộng hết hàng; ô không xuống dòng (số "33,6" không bị cắt thành "33," / "6"), bảng quá rộng thì cuộn ngang trong khung. */
-.kv dt.rt,.kv dd.rt{grid-column:1/-1}.kv dd.rt{margin-bottom:6px}.rtable th,.rtable td{white-space:nowrap}.rtable td.num{text-align:right;font-variant-numeric:tabular-nums}.rtable th.num{text-align:right}
+.kv dt.rt,.kv dd.rt{grid-column:1/-1}.kv dd.rt{margin-bottom:6px}.rtable th,.rtable td{white-space:nowrap}.rtable td .chip{white-space:nowrap!important;max-width:none!important;overflow-wrap:normal!important}.rtable td.num{text-align:right;font-variant-numeric:tabular-nums}.rtable th.num{text-align:right}
 .kv dd.hl-price{color:var(--mint);font-weight:600}.kv dd.hl-qty,.pline .qty{color:var(--amber);font-weight:600}.kv dd.hl-close{color:var(--rose);font-weight:600}
 .doclist{display:flex;flex-direction:column;gap:6px}
 .docrow{display:flex;gap:10px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 10px;flex-wrap:wrap}
@@ -4301,7 +4301,7 @@ function catStdRatingsHtml(g) {
   for (const r of c.rows) by.set(r.hz, [...(by.get(r.hz) || []), r]);
   const open = c.rows.length <= CAT_RATING_OPEN;
   const blocks = [...by].map(([hz, rows]) => h`<details ${open ? "open" : ""}><summary><b>${hz == null ? "Tần số nguồn không ghi" : `${hz} Hz`}</b> · ${rows.length} dòng định mức</summary>
-    <div class="tablewrap"><table class="suptable rtable"><thead><tr>${raw(cols.map(([, t, , n]) => h`<th class="${n ? "num" : ""}">${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f, n]) => h`<td class="${n ? "num" : ""}">${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}</td></tr>`).join(""))}</tbody></table></div></details>`);
+    <div class="tablewrap"><table class="suptable rtable"><thead><tr>${raw(cols.map(([, t, , n]) => h`<th class="${n ? "num" : ""}">${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f, n]) => h`<td class="${n ? "num" : ""}">${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}${raw(r.dup ? h` <span class="chip mut" title="Cùng điều kiện, khác kVA / kW">cùng điều kiện, khác số</span>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(rows.some((r) => r.dup) ? h`<div class="muted small rdupnote">Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu "cùng điều kiện, khác số"), có thể khác cách nối; xem tài liệu gốc.</div>` : "")}</details>`);
   const none = S.RATING_COLS.filter(([k]) => absent.has(k) && k !== "hz").map(([, t]) => t);
   return blocks.join("")
     + h`<div class="muted small">Mỗi dòng là một điện áp của tờ hãng, không nội suy, không quy đổi kW ↔ kVA, không gộp điện áp; điều kiện nguồn không ghi hiện là "nguồn không ghi".${none.length ? ` Mọi dòng của model này nguồn không ghi: ${none.join(", ")}.` : ""}</div>`;
