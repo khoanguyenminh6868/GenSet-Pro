@@ -43,6 +43,8 @@ const audit = (a) => {
   if (JSON.stringify(a.value).includes("[object ")) { c.unexplained++; c.objectText = (c.objectText || 0) + 1; if (bad.length < 40) bad.push({ model: a.key, fid: a.fid, raw: a.sp.value, std: v, why: "[object …]" }); }
   // Số HP của ô "kW/Hp" (ban-chuan-hp): đúng số HP / PS spec-norm đọc từ chính ô (cond.hp / cond.PS), qua chốt tỉ số của hpOfPower.
   else if (rules.includes("hp-tu-o-kw-hp") && a.fid === "power_kwm" && a.n && hpOfPower(a.n)?.value === a.value && (a.n.cond.hp ?? a.n.cond.PS) === a.value) bump(c.byRule, "hp");
+  // Ô khoảng công suất động cơ (ban-chuan-khoang): hai đầu {min, max} đúng hai số spec-norm đọc từ chính ô.
+  else if (rules.includes("khoang-hai-dau") && a.fid === "power_kwm" && a.n?.range && a.value?.min === a.n.range[0] && a.value?.max === a.n.range[1]) bump(c.byRule, "khoang");
   else if (v === from) { if (!a.n && from === String(a.sp.value)) c.identical++; else if (a.n) c.identical++; else bump(c.byRule, "gon-khoang-trang"); }
   else if (!a.n && a.value === Number(tidyText(a.sp.value).text)) c.identical++;
   else if (!a.n && (rules.includes("same") || rules.includes("hoa-thuong"))) bump(c.byRule, "enum");

@@ -281,9 +281,9 @@ test("GROUP_DEF.speed.skipped: khoá đột biến — mục chữ / số ngoài
   assert.doesNotMatch(md, /số lít/);
 });
 
-test("oldPowerNums: mọi số kW / HP của ô, trừ số là tốc độ; ô khoảng → rỗng", () => {
+test("oldPowerNums: mọi số kW / HP của ô, trừ số là tốc độ; ô khoảng → hai đầu", () => {
   for (const [t, a] of [["412kw/1500", [412]], ["1380/1849", [1380, 1849]], ["1,097 kWm at 1,500 rpm", [1097]], ["17/1500 20/1800", [17, 20]], ["12,2kW prp ; 13,2kW standby", [12.2, 13.2]],
-    ["56KW/1500转", [56]], ["115@1500", [115]], ["618-680", []], ["287-316kw", []], ["24KW", [24]], ["30.1/40/1500", [30.1, 40]]]) assert.deepEqual(oldPowerNums(t), a, t);
+    ["56KW/1500转", [56]], ["115@1500", [115]], ["618-680", [618, 680]], ["287-316kw", [287, 316]], ["75-118/3000", [75, 118]], ["10 . 6/1500 12 . 8/1800 18 . 5/3000 18 . 5/3600", [10.6, 12.8, 18.5, 18.5]], ["13 . 5/3000 15/3600", [13.5, 15]], ["SC12-2D", []], ["24KW", [24]], ["30.1/40/1500", [30.1, 40]]]) assert.deepEqual(oldPowerNums(t), a, t);
   assert.deepEqual(oldPowerNums("93/3200", "额定功率 / 转速 （kw/rpm）"), [93], "nhãn tốc độ: số ≥ 1000 sau / là tốc độ");
   assert.deepEqual(oldPowerNums("800/1073/1500", "kw/hp/rpm"), [800, 1073]);
 });
@@ -351,6 +351,25 @@ test("classify power: ca trộn — model có số + ô khoảng giữ đường
   const full = classify("power", pairOld, { power_kwm: [pit({ rating: null, rpm: 1500, kwm: 17 }, ["a"]), pit({ rating: null, rpm: 1800, kwm: 20 }, ["a"])] });
   assert.ok(["khop", "gop-cach-viet"].includes(full.kind), full.kind);
   assert.match(mdOf({ group: "power", counts: {}, rows: [{ skipped: [{}], newNums: [], unread: [] }] }), /Mục bản chuẩn không hiện được/);
+});
+
+test("powerOf: ô khoảng { min, max } (ban-chuan-khoang) hiện đúng như nguồn, kèm điều kiện; chuỗi cũ vẫn giữ đường cũ", () => {
+  const it = pit;
+  const f = { power_kwm: [it({ rating: null, rpm: 1500, kwm: 396 }, ["a"]), it({ rating: null, rpm: null, kwm: { min: 618, max: 680 } }, ["b", "c"]), it({ rating: "prime", rpm: 3000, kwm: { min: 75, max: 118 } }, ["d"]),
+    it({ rating: null, rpm: null, kwm: [618, 680] }, ["e"], { missing: ["ambiguous"] })] };
+  assert.deepEqual(S.powerSkipped(f), []);
+  const c = S.powerOf(f);
+  assert.deepEqual(c.values.map((v) => v.label).sort(), ["396 kWm", "618 / 680 kWm (nguồn ghi hai số, chưa rõ loại)", "618-680 kWm", "75-118 kWm"].sort(), "nhãn");
+  assert.ok(c.values.some((v) => v.label === "618-680 kWm" && v.range === true && v.suppliers === 2), "618-680 một giá trị, hai NCC");
+  assert.ok(c.values.some((v) => v.label === "618 / 680 kWm (nguồn ghi hai số, chưa rõ loại)" && !v.range), "ô hai số không lẫn với ô khoảng");
+  assert.deepEqual(c.values.find((v) => v.label === "75-118 kWm").conds.map((x) => x.label), ["liên tục (prime), 3000 rpm"]);
+  assert.equal(S.powerText(c).includes("618-680 kWm"), true);
+  for (const bad of [{ min: 680, max: 618 }, { min: 618, max: 618 }, { min: 0, max: 5 }, { min: "a", max: 9 }]) assert.equal(S.powerOf({ power_kwm: [it({ rating: null, rpm: null, kwm: bad }, ["x"])] }), null, JSON.stringify(bad));
+  // Bộ đọc cũ đọc hai đầu: model hiện cả hai đầu → khớp, không mất.
+  const old = { values: [{ value: "396", label: "" }, { value: "618-680", label: "" }] };
+  const k = classify("power", old, { power_kwm: [f.power_kwm[0], f.power_kwm[1]] });
+  assert.ok(["khop", "gop-cach-viet"].includes(k.kind), k.kind);
+  assert.deepEqual(k.lost || [], []);
 });
 
 test("oldPowerNums: '746/1000' nhãn kW/Hp (HP/kW 1,30–1,37) là kW + HP, không bỏ 1000 như tốc độ", () => {

@@ -20,6 +20,7 @@ const fieldDef = (part, id) => FIELDS.parts[part].find((f) => f.id === id);
 export function numsOf(v) {
   if (typeof v === "number") return [v];
   if (Array.isArray(v)) return v.flatMap(numsOf);
+  if (v && typeof v === "object" && "min" in v && "max" in v) return [v.min, v.max].flatMap(numsOf); // ô khoảng: hai đầu
   if (v == null || typeof v === "object") return [];
   return (String(v).normalize("NFKC").match(/\d+(?:[.,]\d+)*/g) || []).map((x) => (/^\d{1,3}(,\d{3})+$/.test(x) ? +x.replace(/,/g, "") : +x.replace(",", "."))).filter(Number.isFinite);
 }
