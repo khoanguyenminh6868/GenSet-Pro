@@ -225,3 +225,29 @@ test.describe("tải một phần rồi tải lại trang", () => {
     await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).toContainText("bản chuẩn");
   });
 });
+
+// ---------- Đầu phát: định mức theo điện áp (man-thong-so-dau-phat) ----------
+// Lỗi tải / quá hạn / dấu lệch: màn đầu phát giữ đường cũ (không bảng định mức, không nhãn "bản chuẩn"), có dòng lý do, mở chi tiết được.
+const ALT = { alternator: [{ id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null,
+  fields: { ratings: [{ value: { voltage: 380, connection: null, phases: 3, hz: 50, duty: "continuous", insulation_rise: "125/40°C", kva: 400, kw: 320, efficiency_pct: null }, suppliers: 2 }] } }] };
+const altOld = async (page, note) => {
+  await page.goto("/#dau-phat");
+  await expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
+  await expect(page.locator("#catList .note")).toContainText(note);
+  await page.locator('#catBody tr[data-catitem="TGI184S16"]').click();
+  await expect(page.locator("#catBody dt", { hasText: "Cấp bảo vệ" })).toBeVisible();
+  await expect(page.locator("#catBody dt", { hasText: "Định mức theo điện áp" })).toHaveCount(0);
+  await expect(page.locator("#catBody .chip", { hasText: "bản chuẩn" })).toHaveCount(0);
+};
+test.describe("đầu phát: tải lỗi HTTP 500", () => {
+  test.use({ patch: { specstd: ALT, specstdFailCalls: [0] } });
+  test("đường cũ + dòng lý do", async ({ page }) => { test.setTimeout(120000); await altOld(page, LOAD_NOTE); });
+});
+test.describe("đầu phát: quá hạn", () => {
+  test.use({ patch: { specstd: ALT, specstdHang: true } });
+  test("đường cũ + câu quá 30 giây", async ({ page }) => { test.setTimeout(120000); await altOld(page, "Tải bản chuẩn quá 30 giây chưa xong"); });
+});
+test.describe("đầu phát: dấu đang writing", () => {
+  test.use({ patch: { specstd: ALT, specstdMeta: { v: 1, state: "writing", at: "t", readers: { "web/catalog.js": "a" }, ahead: [], suppliers: "auto" }, readers: { "web/catalog.js": "a" } } });
+  test("đường cũ + câu dấu", async ({ page }) => { test.setTimeout(120000); await altOld(page, "đang được đăng lại"); });
+});
