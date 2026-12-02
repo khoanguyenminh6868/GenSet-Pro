@@ -9,7 +9,7 @@ Nhánh `ban-chuan-winding` (commit c0f1a190, từ main 1e24892). PR nháp #1315,
 | `raw` | 158 dòng Ratings Book đổi từ dòng tiêu đề sang dòng model (mọi dòng mới chứa đúng kVA và kW) | 9 trong 290 nhóm; chưa đo toàn bộ |
 Tổng dòng `ratings` 10.725 → 10.639 (−86). Chỉ `ratings` (+ hash) đổi ở 260 doc đầu phát; động cơ 6.299, BĐK 256, tổ máy 229: 0 doc đổi. 0 mục nhiều NCC bị mất.
 Nhóm `dup` (luật web/spec-std.js trên bản chuẩn dựng lại): main 290 nhóm / 49 model (khớp điều tra) → nhánh 14 nhóm / 8 model (danh sách ở dưới).
-Test: `node --test suppliers/*.test.mjs` 2295 pass / 0 fail (test mới `ban-chuan-winding.test.mjs`); `verify.mjs` 436 bản ghi 0 lỗi; web node test xanh; Playwright `spec-std` + `mobile` (desktop 1280 + mobile 375) 29/29 xanh; toàn bộ Playwright 222 pass / 4 fail — 4 ca `file-transfer.spec.mjs` cũng đỏ y vậy trên main ở máy cloud (môi trường, không do nhánh); CI: xem PR.
+Test: `node --test suppliers/*.test.mjs` 2295 pass / 0 fail (test mới `ban-chuan-winding.test.mjs`); `verify.mjs` 436 bản ghi 0 lỗi; web node test xanh; Playwright `spec-std` + `mobile` (desktop 1280 + mobile 375) 29/29 xanh; toàn bộ Playwright 222 pass / 4 fail — 4 ca `file-transfer.spec.mjs` cũng đỏ y vậy trên main ở máy cloud (môi trường, không do nhánh); CI trên PR: web, suppliers, server XANH.
 
 ## CÂU CẦN KHOA QUYẾT
 1. **14 nhóm hoà chữ số** (vd PI044F 50 Hz 440 V standby 163/27: tờ riêng 10.5 kW ↔ Ratings Book 10.4 kW, cùng 13.1 kVA): luật đã duyệt không chọn được → hiện cả hai + nhãn "cùng điều kiện, khác số". Lựa chọn: (a) giữ như vậy; (b) hoà thì giữ Ratings Book n2001; (c) hoà thì giữ tờ riêng. ĐỀ XUẤT (b): n2001 là bảng tổng của hãng in đều một chữ số thập phân, 13/14 nhóm là tờ riêng ↔ n2001 (nhóm còn lại: PI044G 13/14 n2001 ↔ tờ riêng 14).
