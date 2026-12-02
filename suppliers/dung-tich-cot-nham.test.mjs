@@ -35,7 +35,8 @@ for (const [id, n] of [["bdadl-shanghai", 129], ["fukangsi-yangzhou", 2009]]) {
       assert.equal(spec(e, "oil"), undefined, `${model} oil`);
       assert.equal(spec(e, "disp"), disp, `${model} disp`);
       assert.equal(spec(e, "cyl"), line[5], `${model} cyl giữ`);
-      assert.equal(spec(e, "bore"), noBore ? undefined : line[6], `${model} bore`);
+      // Hai cột "缸径mm | 行程mm": một số đường kính × hành trình từ duong-kinh-hanh-trinh (Khoa 01/12/2026); trước đó chỉ ô đường kính.
+      assert.equal(spec(e, "bore"), noBore ? undefined : `${line[6]} × ${line[7]}`, `${model} bore`);
       if (disp) {
         assert.equal(disp, line[9], `${model}: số sửa là ô 机油容积L của chính dòng`);
         const [b, s, z] = [+line[6], +line[7], +line[5]], geo = (Math.PI / 4) * b * b * s * z / 1e6;
