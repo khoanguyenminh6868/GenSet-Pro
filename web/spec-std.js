@@ -11,6 +11,20 @@
   // Mỗi nhóm đã chuyển: phần (engine / alternator / controller), trường bản chuẩn cần tải, `has` = trường doc phải có thì mới
   // tải (lọc phía máy chủ, bớt egress; mỗi nhóm một lượt tải), `catKey` = khoá SPECS của catalog.js mà nhóm thay trên màn
   // "Thông số", `ids` = cần danh sách id NCC của từng giá trị (api/specstd.js `sup=1`; tham số `ids=` bị API trả 400; chỉ nhóm gộp giá trị cần, bớt egress).
+  // Ba nhóm của màn "Thông số" bộ điều khiển (Khoa 02/12/2026): [tên nhóm, [[trường bản chuẩn, nhãn, kiểu]]]; kiểu "b" = bool (nguồn
+  // ghi true thì hiện "Có"), "t" = chữ ngắn nguồn ghi. CHƯA làm (Khoa): protections / alarms, io, max_sets; các trường còn lại của
+  // spec-fields.json (prot_*, emergency_stop, display, languages, event_log, ul, cellular_sms, governor_avr_control) chưa được duyệt.
+  const CTL_SECTIONS = [
+    ["Giao tiếp", [["usb", "USB", "b"], ["rs232", "RS232", "b"], ["rs485", "RS485", "b"], ["ethernet", "Ethernet", "b"], ["can", "CAN", "b"], ["modbus_rtu", "Modbus RTU", "b"],
+      ["modbus_tcp", "Modbus TCP", "b"], ["snmp", "SNMP", "b"], ["remote_monitoring", "Giám sát từ xa", "b"]]],
+    ["Điện / cơ", [["dc_supply", "Nguồn DC", "t"], ["front_ip", "Cấp bảo vệ mặt trước", "t"], ["operating_temp", "Nhiệt độ làm việc", "t"], ["dimensions", "Kích thước", "t"],
+      ["measure_voltage", "Dải đo điện áp", "t"], ["measure_frequency", "Dải đo tần số", "t"], ["measure_current", "Dải đo dòng điện", "t"], ["accuracy", "Độ chính xác đo", "t"]]],
+    ["Chức năng", [["auto_start_stop", "Tự khởi động / dừng theo lưới", "b"], ["mains_failure", "Phát hiện mất lưới (AMF)", "b"], ["remote_start", "Khởi động từ xa", "b"],
+      ["scheduler", "Hẹn giờ chạy", "b"], ["ecu_support", "Hỗ trợ động cơ điện tử (ECU, J1939)", "b"], ["synchronising", "Hoà đồng bộ", "b"], ["load_sharing", "Chia tải", "b"],
+      ["load_demand", "Chạy theo nhu cầu tải", "b"], ["dead_bus", "Đóng thanh cái chết", "b"], ["data_logging", "Ghi dữ liệu", "b"], ["plc", "PLC lập trình", "b"]]],
+  ];
+  const CTL_FIELDS = CTL_SECTIONS.flatMap(([, items]) => items.map(([k]) => k));
+
   const GROUPS = {
     cyl: { part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", catKey: "cyl" },
     compr: { part: "engine", fields: ["compression"], has: "compression", catKey: "compr", ids: true },
@@ -24,6 +38,11 @@
     // đầu phát: hiệu suất, cách điện, IP… giữ nguyên, mất 0 theo cấu tạo). Không `ids`: mỗi dòng định mức là một giá trị riêng,
     // số NCC của dòng là `suppliers` (bớt egress).
     ratings: { part: "alternator", fields: ["ratings"], has: "ratings", catKey: "altRatings", vi: "Định mức theo điện áp", add: true },
+    // Thông số bộ điều khiển (man-thong-so-bdk, Khoa chốt 02/12/2026 "1-3 như đề xuất"): bộ điều khiển KHÔNG có số cũ (e.specs rỗng,
+    // màn không hiện thông số nào) nên đây là nhóm THÊM (`add: true`, khoá ảo `ctlSpecs`), một lượt tải mọi trường của `CTL_SECTIONS`.
+    // KHÔNG `has`: một trường `has` không đại diện được cho 28 trường (model chỉ có một vài trường vẫn phải được tải); doc không có
+    // trường nào (177 / 256 model) trả `fields: {}` nhỏ. Không `ids`.
+    ctl: { part: "controller", fields: CTL_FIELDS, catKey: "ctlSpecs", vi: "Chức năng, giao tiếp, điện / cơ", add: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
@@ -383,6 +402,41 @@
     for (const r of rows) r.label =[r.voltage == null ? "điện áp nguồn không ghi" : `${vnum(r.voltage)} V`, r.hz == null ? "tần số nguồn không ghi" : `${r.hz} Hz`, `${vnum(r.kva)} kVA`].join(", ");
     return { rows, values: rows, top: [], oneOnly: false, dupGroups, text: `${rows.length} dòng định mức`, absent: RATING_COLS.filter(([k]) => rows.every((r) => r[k] == null)).map(([k]) => k) };
   }
+  // Thông số bộ điều khiển (man-thong-so-bdk): mỗi trường của `CTL_SECTIONS` có trong bản chuẩn → một dòng; mỗi GIÁ TRỊ KHÁC NHAU
+  // nguồn ghi một dòng con (bool true → "Có", chữ ngắn hiện nguyên chữ nguồn), kèm số nhà cung cấp. KHÔNG suy ra: trường bản chuẩn
+  // không có thì không dòng nào, KHÔNG "Không" cho bool thiếu (nguồn không ghi ≠ không có); bool false chỉ hiện khi nguồn ghi false
+  // (hôm nay 0 ca). Model có BẤT KỲ mục hỏng (bool không phải boolean, chữ rỗng / quá 200 ký tự / không phải chuỗi) → null = không
+  // vẽ mục cho CẢ model (như tốc độ / định mức: hiện một phần làm người đọc tưởng đó là hết). Model không có trường nào → null.
+  // → null | { sections: [{ vi, rows: [{ key, label, section, values: [{ text, oneSource, suppliers, unknown }] }] }], values: rows
+  //   (mỗi dòng kèm `label`, để màn đếm / lọc), top: [], oneOnly: false, text }.
+  const CTL_TEXT_MAX = 200;
+  function ctlOf(fields) {
+    if (!fields || typeof fields !== "object") return null;
+    const sections = [];
+    for (const [vi, items] of CTL_SECTIONS) {
+      const rows = [];
+      for (const [key, label, kind] of items) {
+        const list = hasOwn(fields, key) ? fields[key] : null;
+        if (list == null || (Array.isArray(list) && !list.length)) continue;
+        if (!Array.isArray(list)) return null;
+        const by = new Map();
+        for (const it of list) {
+          const v = it && typeof it === "object" ? it.value : undefined;
+          const text = kind === "b" ? (v === true ? "Có" : v === false ? "Không" : null) : typeof v === "string" && v.trim() && v.length <= CTL_TEXT_MAX ? v.trim() : null;
+          if (text == null) return null;
+          by.set(text, [...(by.get(text) || []), it]);
+        }
+        const values = [...by].map(([text, its]) => ({ text, oneSource: its.every(isOne), unknown: its.every((x) => supOf(x).unknown), ...joinSup(its.map(supOf)) }))
+          .sort((a, b) => a.oneSource - b.oneSource || b.suppliers - a.suppliers || a.text.localeCompare(b.text));
+        rows.push({ key, label, section: vi, values });
+      }
+      if (rows.length) sections.push({ vi, rows });
+    }
+    if (!sections.length) return null;
+    const rows = sections.flatMap((s) => s.rows);
+    return { sections, values: rows, top: [], oneOnly: false, text: `${rows.length} thông số` };
+  }
+
   const ratingDutyText = (d) => (d == null ? "nguồn không ghi" : RATING_DUTY[d]);
   const ratingsText = (c) => (c ? c.text : "");
 
@@ -438,6 +492,7 @@
     if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
     if (name === "power") return powerOf(fields);
     if (name === "ratings") return ratingsOf(fields);
+    if (name === "ctl") return ctlOf(fields);
     if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
@@ -482,7 +537,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, CTL_SECTIONS, CTL_FIELDS, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;
