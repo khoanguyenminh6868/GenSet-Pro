@@ -786,7 +786,10 @@ test("catalog: a second label cell is joined to the label, figures per frequency
   assert.deepEqual(eng(lpg, "LPG420").power.rated, { kVA: 5 });
   const xh = [{ id: "x", country: "CN", specTables: [{ n: 1, title: "Gasoline", header: ["| Model | DG8500SE | DG9500SE"], rows: [
     "| Frequency (Hz) | 50 | 60 | 50 | 60", "| Rated output(KW) | 6 | 6.5 | 7 | 7.5", "| Engine Model | 192F | 195F", "| Bore*stroke(mm) | 92*75 | 95*75"] }] }];
-  assert.equal(eng(xh, "192F").power.rated.kW, 6);
+  // gan-theo-vi-tri-cot (Khoa 01/12/2026 Q3b): "| Rated output(KW) | 6 | 6.5 | 7 | 7.5" ghi 4 số cho 2 model (50 / 60 Hz mỗi model) không
+  // nói số nào của cột nào: không đọc. Trước đây gán theo thứ tự (192F 6 đúng nhờ may, 195F 6,5 = số 60 Hz của DG8500SE, sai).
+  assert.equal(eng(xh, "192F").power, null);
+  assert.equal(eng(xh, "195F").power, null);
 });
 
 test("the genset's capacity, not a transformer's or a UPS's in the same name (2026-11-04 regression over 1,241 HSMT)", () => {
