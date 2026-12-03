@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**03/12 ~02:00Z UTC: 2 PHIÊN CLOUD KHẢO SÁT XONG, ĐÃ ĐÓNG.** (1) nghiem-thu/chua-chuan-95.md: 95 ca / 10 nhóm; 3 đề xuất sửa 43 ca (P1 xinhengxin n105 ngoại lệ tường minh kW 41; A3 "Supercharged non-intercooled"→turbo 1; I1 "H 级"→H 1), 52 để lại; 5 câu chờ Khoa. (2) nghiem-thu/bdk-bao-ve-de-xuat.md: khối "Bảo vệ, hiển thị" dùng 13 trường đã có, 74/256 model; (A) chỉ web 1 phiên, không đo top 30; (B) bộ đọc SmartGen/DSE đợt sau; 10 câu chờ Khoa. Dọn worktree xong (sub agent): xoá 170 wt-*, còn 8 (nghiem-thu/don-worktree-2026-12-03.md).
+
 **03/12 ~01:55Z UTC: KHOA ĐÃ CHẠY SQL tạo bảng spec_flag** (thiết kế nghiem-thu/tab-gia-tri-nghi-sai.md mục 4.3). Tab "Giá trị nghi sai" PR 1 giao phiên máy khi có chỗ trống (máy đang đủ 2 phiên).
 
 **03/12 01:50Z UTC: KHOA: "giao cloud làm 3,6"; "9 bỏ qua"; "10 dọn wt-sua-1300 cùng mọi thư mục rác đã xong việc"; "5 ghi lại nội dung SQL".** Mở cloud: khảo sát 95 chưa chuẩn `session_011tAj4Rdaq37M2a7bkJuiMT` (→ nghiem-thu/chua-chuan-95.md) và khảo sát trường bảo vệ / cảnh báo BĐK `session_011tAj4Rhj7KCBswCnUxJKsR` (→ nghiem-thu/bdk-bao-ve-de-xuat.md). Dọn worktree wt-* giao sub agent (chỉ xoá khi sạch + đã lên GitHub / PR merged; giữ wt-sua-67, wt-sua-67-base, wt-sua-1315) → nghiem-thu/don-worktree-2026-12-03.md. Mục 9 (3 phiên Khoa tự mở: Codex bước 0, regex 5/2 gói, MCP RAG) BỎ QUA. SQL spec_flag đã gửi Khoa (thiết kế mục 4.3), chờ Khoa chạy.
