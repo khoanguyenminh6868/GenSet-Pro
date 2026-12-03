@@ -1,0 +1,534 @@
+hang	model	dong	nhom_con	chu_hien	ten_chuan_id	ten_nguon	truong_nguon	so_ncc
+DEIF	AGC150	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+DEIF	AGC150	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+DEIF	AGC150	Bảo vệ	Máy phát	Thấp áp (ANSI 27P)	undervoltage	Under-voltage (ANSI 27P)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Over-voltage (ANSI 59)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Under-frequency (ANSI 81U)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Over-frequency (ANSI 81O)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Quá dòng (ANSI 50P / 50TD / 50V)	overcurrent	Fast over-current (ANSI 50P) | Over-current (ANSI 50TD) | Voltage dependent over-current (ANSI 50V)	prot_overcurrent,protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Chạm đất (ANSI 50G / 50N / 51N)	earth_fault	Inverse time earth over-current (ANSI 50G) | Inverse time neutral over-current (ANSI 50N) | Neutral inverse time over-current (4th CT) (ANSI 51N)	prot_earth_fault,protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Quá tải (ANSI 32F)	overload	Overload (ANSI 32F)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Unbalanced current (ANSI 46)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Unbalanced voltage (ANSI 47)	protections	1
+DEIF	AGC150	Bảo vệ	Máy phát	Sai thứ tự pha (ANSI 47)	phase_sequence	Phase sequence error (ANSI 47)	protections	1
+DEIF	AGC150	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF df/dt (ANSI 81R)	prot_mains_decoupling,protections	1
+DEIF	AGC150	Bảo vệ	Thanh cái / lưới	Thấp áp thanh cái / lưới (ANSI 27P)	bus_undervoltage	Busbar/mains under-voltage (ANSI 27P)	protections	1
+DEIF	AGC150	Bảo vệ	Thanh cái / lưới	Quá áp thanh cái / lưới (ANSI 59P)	bus_overvoltage	Busbar/mains over-voltage (ANSI 59P)	protections	1
+DEIF	AGC150	Bảo vệ	Thanh cái / lưới	Thấp tần thanh cái / lưới (ANSI 81U)	bus_underfrequency	Busbar/mains under-frequency (ANSI 81U)	protections	1
+DEIF	AGC150	Bảo vệ	Thanh cái / lưới	Quá tần thanh cái / lưới (ANSI 81O)	bus_overfrequency	Busbar/mains over-frequency (ANSI 81O)	protections	1
+DEIF	AGC150	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27DC)	aux_undervoltage	Low auxiliary supply (ANSI 27DC)	protections	1
+DEIF	AGC150	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59DC)	aux_overvoltage	High auxiliary supply (ANSI 59DC)	protections	1
+DEIF	AGC150	Màn hình		240 x 128 pixels			display	1
+DEIF	AGC150	Màn hình		240 x 128 px			display	1
+DEIF	AGC150	Màn hình		Graphical display screen (monochrome)			display	1
+DEIF	AGC150	Ngôn ngữ		Multi-language display			languages	1
+DEIF	AGC150	Ngôn ngữ		Supports multiple languages			languages	1
+DEIF	AGC150	Nhật ký sự kiện		500 sự kiện			event_log	1
+DEIF	AGC4	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+DEIF	AGC4	Bảo vệ	Máy phát	Thấp áp (ANSI 27P)	undervoltage	Under-voltage (according to IEC 60255-127) (ANSI 27P)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Quá áp (ANSI 59P)	overvoltage	Over-voltage (according to IEC 60255-127) (ANSI 59P)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Under-frequency (according to IEC 60255-181) (ANSI 81U)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Over-frequency (according to IEC 60255-181) (ANSI 81O)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Quá dòng (ANSI 50P / 50V / 51)	overcurrent	Fast over-current (Short circuit) (ANSI 50P) | IEC/IEEE inverse time over-current (ANSI 51) | Over-current (ANSI 51) | Voltage-dependent over-current (ANSI 50V)	prot_overcurrent,protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Quá dòng có hướng (ANSI 67)	directional_oc	Directional over-current (ANSI 67)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Quá tải (ANSI 32F)	overload	Overload (ANSI 32F)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Unbalanced current (ANSI 46)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Negative sequence voltage (ANSI 47) | Unbalanced voltage (ANSI 47)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Sai thứ tự pha (ANSI 47)	phase_sequence	Phase sequence error (ANSI 47)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 32RV)	loss_excitation	Under-excitation or var import (ANSI 32RV)	protections	1
+DEIF	AGC4	Bảo vệ	Máy phát	Quá kích từ / phát công suất phản kháng (ANSI 32FV)	over_excitation	Over-excitation or var export (ANSI 32FV)	protections	1
+DEIF	AGC4	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+DEIF	AGC4	Bảo vệ	Thanh cái / lưới	Thấp áp thanh cái / lưới (ANSI 27P)	bus_undervoltage	Busbar/mains under-voltage (ANSI 27P)	protections	1
+DEIF	AGC4	Bảo vệ	Thanh cái / lưới	Quá áp thanh cái / lưới (ANSI 59P)	bus_overvoltage	Busbar/mains over-voltage (ANSI 59P)	protections	1
+DEIF	AGC4	Bảo vệ	Thanh cái / lưới	Thấp tần thanh cái / lưới (ANSI 81U)	bus_underfrequency	Busbar/mains under-frequency (ANSI 81U)	protections	1
+DEIF	AGC4	Bảo vệ	Thanh cái / lưới	Quá tần thanh cái / lưới (ANSI 81O)	bus_overfrequency	Busbar/mains over-frequency (ANSI 81O)	protections	1
+DEIF	AGC4	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27DC)	aux_undervoltage	Low auxiliary supply (ANSI 27DC)	protections	1
+DEIF	AGC4	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59DC)	aux_overvoltage	High auxiliary supply (ANSI 59DC)	protections	1
+DEIF	AGC4	Hoà tối đa		32 tổ máy — Island power management			max_sets	1
+DEIF	AGC4	Hoà tối đa		127 tổ máy — Load sharing, with bus tie breakers (CANshare)			max_sets	1
+DEIF	AGC4	Hoà tối đa		254 tổ máy — gensets and/or bus tie breakers, all controllers must have software version 6.23 or later			max_sets	1
+Datakom	DKG116	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Datakom	DKG307	Bảo vệ	Động cơ	Khởi động không thành	fail_to_start	START FAIL	protections	1
+Datakom	DKG307	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Datakom	DKG307	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+Datakom	DKG307	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Datakom	DKG307	Bảo vệ	Máy phát	Quá tải	overload	EXCESS POWER | OVERLOAD	protections	1
+Datakom	DKG307	Cảnh báo	Động cơ	Dừng không thành	fail_to_stop	STOP FAIL	alarms	1
+Datakom	DKG307	Cảnh báo	Động cơ	Nhiệt độ thấp	low_temperature	LOW TEMPERATURE	alarms	1
+Datakom	DKG307	Cảnh báo	Nguồn phụ	Thấp áp nguồn phụ / ắc quy	aux_undervoltage	LOW BATTERY VOLTAGE	alarms	1
+Datakom	DKG307	Chứng nhận UL		Có			ul	1
+Datakom	DKG309	Bảo vệ	Động cơ	Khởi động không thành	fail_to_start	START FAIL	protections	1
+Datakom	DKG309	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Datakom	DKG309	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+Datakom	DKG309	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Datakom	DKG309	Bảo vệ	Máy phát	Quá tải	overload	EXCESS POWER | OVERLOAD	protections	1
+Datakom	DKG309	Cảnh báo	Động cơ	Dừng không thành	fail_to_stop	STOP FAIL	alarms	1
+Datakom	DKG309	Cảnh báo	Động cơ	Nhiệt độ thấp	low_temperature	LOW TEMPERATURE	alarms	1
+Datakom	DKG309	Cảnh báo	Thanh cái / lưới	Sai thứ tự pha lưới	mains_phase_order	MAINS PHASE ORDER FAIL	alarms	1
+Datakom	DKG309	Cảnh báo	Nguồn phụ	Thấp áp nguồn phụ / ắc quy	aux_undervoltage	LOW BATTERY VOLTAGE	alarms	1
+Datakom	DKG309	Ngôn ngữ		multiple language support			languages	1
+Datakom	DKG309	Ngôn ngữ		Multiple language support			languages	1
+Datakom	DKG309	Chứng nhận UL		Có			ul	1
+Deep Sea	DSE3110	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE3110	Ngõ vào / ra		Vào số 6 · Ra số 4			io	1
+Deep Sea	DSE4520MKII	Nhật ký sự kiện		50 sự kiện			event_log	1
+Deep Sea	DSE4610	Nhật ký sự kiện		50 sự kiện			event_log	1
+Deep Sea	DSE6010MKII	Nhật ký sự kiện		50 sự kiện			event_log	1
+Deep Sea	DSE6110MKIII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE6110MKIII	Màn hình		Enhanced 4-line text display			display	1
+Deep Sea	DSE6110MKIII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE6110MKIII	Ngõ vào / ra		Vào số 8 · Vào tương tự 4			io	1
+Deep Sea	DSE6110MKIII	Chứng nhận UL		Có			ul	1
+Deep Sea	DSE6120MKIII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE6120MKIII	Màn hình		Enhanced 4-line text display			display	1
+Deep Sea	DSE6120MKIII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE6120MKIII	Chứng nhận UL		Có			ul	1
+Deep Sea	DSE7210	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Deep Sea	DSE7210	Màn hình		4-Line back-lit LCD text display			display	1
+Deep Sea	DSE7210	Ngôn ngữ		Configurable display languages			languages	1
+Deep Sea	DSE7210	Nhật ký sự kiện		100 sự kiện			event_log	1
+Deep Sea	DSE7310MKII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE7310MKII	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+Deep Sea	DSE7310MKII	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Deep Sea	DSE7310MKII	Màn hình		Enhanced 4-line text display			display	1
+Deep Sea	DSE7310MKII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE7310MKII	Ngõ vào / ra		Vào số 8 · Ra số 10 · Vào tương tự 6			io	1
+Deep Sea	DSE7320MKII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE7320MKII	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+Deep Sea	DSE7320MKII	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Deep Sea	DSE7320MKII	Màn hình		Enhanced 4-line text display			display	1
+Deep Sea	DSE7320MKII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE7320MKII	Ngõ vào / ra		Vào số 8 · Ra số 10 · Vào tương tự 6			io	1
+Deep Sea	DSE7410MKII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE7410MKII	Màn hình		Enhanced 4-line text display			display	1
+Deep Sea	DSE7410MKII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE7410MKII	Ngõ vào / ra		Vào số 8 · Ra số 10 · Vào tương tự 6			io	1
+Deep Sea	DSE7420MKII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE7420MKII	Màn hình		Enhanced 4-line text display			display	1
+Deep Sea	DSE7420MKII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE7420MKII	Ngõ vào / ra		Vào số 8 · Ra số 10 · Vào tương tự 6			io	1
+Deep Sea	DSE8610MKII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE8610MKII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE8610MKII	Ngõ vào / ra		Vào số 12			io	1
+Deep Sea	DSE8620MKII	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+Deep Sea	DSE8620MKII	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Deep Sea	DSE8620MKII	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+Deep Sea	DSE8620MKII	Màn hình		4-Line back-lit LCD text display			display	1
+Deep Sea	DSE8620MKII	Ngôn ngữ		Multiple Display Languages			languages	1
+Deep Sea	DSE8660MKII	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+Deep Sea	DSE8660MKII	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE8660MKII	Ngôn ngữ		multiple languages			languages	1
+Deep Sea	DSE8660MKII	Nhật ký sự kiện		250 sự kiện			event_log	1
+Deep Sea	DSE8660MKII	Ngõ vào / ra		Vào số 12 · Ra số 8			io	1
+Deep Sea	DSE8660MKII	Chứng nhận UL		Có			ul	1
+Deep Sea	DSE8680	Ngôn ngữ		Multiple language support			languages	1
+Deep Sea	DSE8680	Ngõ vào / ra		Vào số 11			io	1
+Deep Sea	DSE8680	Chứng nhận UL		Có			ul	1
+SICES	DST4602EVOLUTION	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SICES	DST4602EVOLUTION	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SICES	DST4602EVOLUTION	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SICES	DST4602EVOLUTION	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SICES	DST4602EVOLUTION	Ngôn ngữ		multilanguage device			languages	1
+SICES	DST4602EVOLUTION	Hoà tối đa		24 tổ máy			max_sets	1
+Woodward	EASYGEN1400	Ngôn ngữ		Multilingual customizable user interface			languages	1
+Woodward	EASYGEN1600	Ngôn ngữ		Multilingual customizable user interface			languages	1
+Woodward	EASYGEN1700	Ngôn ngữ		Multilingual customizable user interface			languages	1
+Woodward	EASYGEN1800	Ngôn ngữ		Multilingual customizable user interface			languages	1
+Woodward	EASYGEN3100	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+Woodward	EASYGEN3100	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+Woodward	EASYGEN3100	Hoà tối đa		32 tổ máy			max_sets	1
+Woodward	EASYGEN3400	Chứng nhận UL		Có			ul	1
+Woodward	EASYGEN3500	Chứng nhận UL		Có			ul	1
+SICES	GC600	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SICES	GC600	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SICES	GC600	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SICES	GC600	Hoà tối đa		16 tổ máy			max_sets	1
+SmartGen	HGM4020T	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM4020T	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM4020T	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM4020T	Ngôn ngữ		Chinese and English			languages	1
+SmartGen	HGM4020T	Nhật ký sự kiện		99 sự kiện			event_log	1
+SmartGen	HGM410	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM410	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM410	Ngôn ngữ		Chinese, English, Spanish, Turkish and Russian			languages	1
+SmartGen	HGM420	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM420	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM420	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM420	Ngôn ngữ		Chinese, English, Spanish, Turkish and Russian			languages	1
+SmartGen	HGM6110CAN	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6110CAN	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6110CAN	Ngôn ngữ		Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			languages	1
+SmartGen	HGM6110N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6110N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6110N	Ngôn ngữ		Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			languages	1
+SmartGen	HGM6110NC	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6110NC	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6110NC	Ngôn ngữ		Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			languages	1
+SmartGen	HGM6110U	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6110U	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6110UC	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6110UC	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6120CAN	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6120CAN	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6120CAN	Ngôn ngữ		Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			languages	1
+SmartGen	HGM6120N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6120N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6120N	Ngôn ngữ		Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			languages	1
+SmartGen	HGM6120NC	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6120NC	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6120NC	Ngôn ngữ		Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			languages	1
+SmartGen	HGM6120U	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6120U	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM6120UC	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM6120UC	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7110N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM7110N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7110N	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM7110N	Ngôn ngữ		Chinese, English and other languages			languages	1
+SmartGen	HGM7120N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM7120N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7120N	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM7120N	Ngôn ngữ		Chinese, English and other languages			languages	1
+SmartGen	HGM7210	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM7210	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7210	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM7210	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM7210	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM7210	Ngõ vào / ra		Vào số 7 · Ra số 8			io	1
+SmartGen	HGM7210CAN	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM7210CAN	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7210CAN	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM7210CAN	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM7210CAN	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM7210CAN	Ngõ vào / ra		Vào số 7 · Ra số 8			io	1
+SmartGen	HGM7220	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM7220	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7220	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM7220	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM7220	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM7220	Ngõ vào / ra		Vào số 7 · Ra số 8			io	1
+SmartGen	HGM7220CAN	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM7220CAN	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM7220CAN	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM7220CAN	Màn hình		132x64 LCD with backlight			display	1
+SmartGen	HGM7220CAN	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM7220CAN	Ngõ vào / ra		Vào số 7 · Ra số 8			io	1
+SmartGen	HGM9310	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9310	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9310	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9310	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9310	Màn hình		480x272 TFT LCD with backlight			display	1
+SmartGen	HGM9310	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM9310	Ngôn ngữ		multilingual			languages	1
+SmartGen	HGM9320	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9320	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9320	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9320	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9320	Màn hình		480x272 TFT LCD with backlight			display	1
+SmartGen	HGM9320	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM9320	Ngôn ngữ		multilingual			languages	1
+SmartGen	HGM9420N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9420N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9420N	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9420N	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9420N	Màn hình		240x128 LCD with backlight			display	1
+SmartGen	HGM9420N	Ngôn ngữ		multilingual interface (including English, Chinese or other languages)			languages	1
+SmartGen	HGM9510	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9510	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9510	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9510	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9510	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SmartGen	HGM9510	Màn hình		480x272 LCD with backlight			display	1
+SmartGen	HGM9510	Ngôn ngữ		multilingual interface (including English, Chinese or other languages)			languages	1
+SmartGen	HGM9510N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9510N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9510N	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9510N	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9510N	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SmartGen	HGM9510N	Màn hình		240x128 LCD with backlight			display	1
+SmartGen	HGM9510N	Ngôn ngữ		multilingual interface (including English, Chinese or other languages)			languages	1
+SmartGen	HGM9520	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9520	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9520	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9520	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9520	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SmartGen	HGM9530	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9530	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9530	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9530	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9530	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SmartGen	HGM9530	Ngôn ngữ		multilingual interface (including English, Chinese or other languages)			languages	1
+SmartGen	HGM9530N	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9530N	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9530N	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9530N	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9530N	Bảo vệ	Hoà lưới	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	mains_decoupling		prot_mains_decoupling	1
+SmartGen	HGM9530N	Màn hình		240x128 LCD with backlight			display	1
+SmartGen	HGM9530N	Ngôn ngữ		multilingual interface (including English, Chinese or other languages)			languages	1
+SmartGen	HGM9610	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9610	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9610	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9610	Màn hình		480x272 LCD with backlight			display	1
+SmartGen	HGM9610	Ngôn ngữ		Chinese, English or other languages			languages	1
+SmartGen	HGM9620	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+SmartGen	HGM9620	Bảo vệ	Máy phát	Quá dòng	overcurrent		prot_overcurrent	1
+SmartGen	HGM9620	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+SmartGen	HGM9620	Bảo vệ	Máy phát	Công suất ngược	reverse_power		prot_reverse_power	1
+SmartGen	HGM9620	Màn hình		480x272 LCD with backlight			display	1
+SmartGen	HGM9620	Ngôn ngữ		Chinese, English or other languages			languages	1
+ComAp	INTELIDRIVE	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+ComAp	INTELIDRIVE	Chứng nhận UL		Có			ul	1
+ComAp	INTELIGEN1000	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Quá tần (ANSI 81H)	overfrequency	Overfrequency (ANSI 81H)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Quá tải (ANSI 32)	overload	Overload (ANSI 32)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Thấp dòng (ANSI 37)	undercurrent	Undercurrent (ANSI 37)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance (ANSI 47)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Máy phát	Nhiệt độ (giám sát nhiệt) (ANSI 49T)	thermal	Temperature monitoring (ANSI 49T)	protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELIGEN1000	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELIGEN1000	Hoà tối đa		64 tổ máy			max_sets	1
+ComAp	INTELIGEN4	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Chạm đất (ANSI 50G)	earth_fault	Earth fault (ANSI 50G)	prot_earth_fault,protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Thấp dòng (ANSI 37)	undercurrent	Undercurrent (ANSI 37)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance / Negative sequence voltage (ANSI 47)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Nhiệt độ (giám sát nhiệt) (ANSI 49T)	thermal	Temperature monitoring (ANSI 49T)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELIGEN4	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELIGEN4	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Overvoltage (ANSI 59X)	protections	1
+ComAp	INTELIGEN4	Màn hình		132 × 64 px			display	1
+ComAp	INTELIGEN4	Màn hình		Build-in monochromatic 3.2"			display	1
+ComAp	INTELIGEN500	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51 / 51V)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51) | Voltage-restrained time overcurrent (ANSI 51V)	prot_overcurrent,protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Chạm đất (ANSI 50G)	earth_fault	Earth fault (ANSI 50G)	prot_earth_fault,protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Thấp dòng (ANSI 37)	undercurrent	Undercurrent (ANSI 37)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance / Negative sequence voltage (ANSI 47)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Nhiệt độ (giám sát nhiệt) (ANSI 49T)	thermal	Temperature monitoring (ANSI 49T)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELIGEN500	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELIGEN500	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Overvoltage (ANSI 59X)	protections	1
+ComAp	INTELIGEN500	Màn hình		800 × 480 px			display	1
+ComAp	INTELIGEN500	Màn hình		Build-in colour TFT 5"			display	1
+ComAp	INTELIGEN500	Chứng nhận UL		Có			ul	1
+ComAp	INTELIGENNT	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Thấp tần (ANSI 81L / 81U)	underfrequency	Underfrequency (ANSI 81L) | Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Quá tần (ANSI 81H / 81O)	overfrequency	Overfrequaency (ANSI 81O) | Overfrequency (ANSI 81H)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent (IDMT) (ANSI 51) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Chạm đất (ANSI 50G)	earth_fault	Earth fault (ANSI 50G)	prot_earth_fault,protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Quá tải (ANSI 32 / 32P)	overload	Overload (ANSI 32) | Overload(real power) (ANSI 32P)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Thấp dòng (ANSI 37)	undercurrent	Undercurrent (ANSI 37)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance (ANSI 47)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Máy phát	Nhiệt độ (giám sát nhiệt) (ANSI 49T)	thermal	Temperature (ANSI 49T)	protections	1
+ComAp	INTELIGENNT	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELIGENNT	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELIGENNT	Hoà tối đa		32 tổ máy			max_sets	1
+ComAp	INTELIGENNTC	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Thấp tần (ANSI 81L / 81U)	underfrequency	Underfrequency (ANSI 81L) | Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Quá tần (ANSI 81H / 81O)	overfrequency	Overfrequaency (ANSI 81O) | Overfrequency (ANSI 81H)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent (IDMT) (ANSI 51) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Chạm đất (ANSI 50G)	earth_fault	Earth fault (ANSI 50G)	prot_earth_fault,protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Quá tải (ANSI 32 / 32P)	overload	Overload (ANSI 32) | Overload(real power) (ANSI 32P)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Thấp dòng (ANSI 37)	undercurrent	Undercurrent (ANSI 37)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance (ANSI 47)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Máy phát	Nhiệt độ (giám sát nhiệt) (ANSI 49T)	thermal	Temperature (ANSI 49T)	protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELIGENNTC	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELIGENNTC	Hoà tối đa		32 tổ máy			max_sets	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELILITE4AMF20	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Over Voltage (ANSI 59X)	protections	1
+ComAp	INTELILITE4AMF20	Màn hình		132 × 64 px			display	1
+ComAp	INTELILITE4AMF20	Màn hình		Build-in monochromatic 3.2"			display	1
+ComAp	INTELILITE4AMF20	Ngôn ngữ		Up to 5 languages in one configuration, over 20 default languages available			languages	1
+ComAp	INTELILITE4AMF20	Nhật ký sự kiện		150 sự kiện			event_log	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance / Negative sequence voltage (ANSI 47)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELILITE4AMF25	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Over Voltage (ANSI 59X)	protections	1
+ComAp	INTELILITE4AMF25	Màn hình		132 × 64 px			display	1
+ComAp	INTELILITE4AMF25	Màn hình		Build-in monochromatic 3.2"			display	1
+ComAp	INTELILITE4AMF25	Ngôn ngữ		Up to 5 languages in one configuration, over 20 default languages available			languages	1
+ComAp	INTELILITE4AMF25	Nhật ký sự kiện		350 sự kiện			event_log	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD)	overcurrent	Overcurrent (ANSI 50/50TD)	prot_overcurrent,protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Negative sequence voltage (ANSI 47)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELILITE4AMF8	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Over Voltage (ANSI 59X)	protections	1
+ComAp	INTELILITE4AMF8	Màn hình		132 × 64 px			display	1
+ComAp	INTELILITE4AMF8	Màn hình		Build-in monochromatic 3.2"			display	1
+ComAp	INTELILITE4AMF8	Ngôn ngữ		Up to 5 languages in one configuration, over 20 default languages available			languages	1
+ComAp	INTELILITE4AMF8	Nhật ký sự kiện		150 sự kiện			event_log	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance/Negative sequence voltage (ANSI 47)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELILITE4AMF9	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Over Voltage (ANSI 59X)	protections	1
+ComAp	INTELILITE4AMF9	Màn hình		132 × 64 px			display	1
+ComAp	INTELILITE4AMF9	Màn hình		Build-in monochromatic 3.2"			display	1
+ComAp	INTELILITE4AMF9	Ngôn ngữ		Up to 5 languages in one configuration, over 20 default languages available			languages	1
+ComAp	INTELILITE4AMF9	Nhật ký sự kiện		150 sự kiện			event_log	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELILITE4MRS16	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Over Voltage (ANSI 59X)	protections	1
+ComAp	INTELILITE4MRS16	Màn hình		132 × 64 px			display	1
+ComAp	INTELILITE4MRS16	Màn hình		Build-in monochromatic 3.2"			display	1
+ComAp	INTELILITE4MRS16	Ngôn ngữ		Up to 5 languages in one configuration, over 20 default languages available			languages	1
+ComAp	INTELILITE4MRS16	Nhật ký sự kiện		350 sự kiện			event_log	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequaency (ANSI 81O)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload(real power) (ANSI 32P)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance (ANSI 47)	protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELIMAINSNTC	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Động cơ	Dừng khẩn	emergency_stop		emergency_stop	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequency (ANSI 81O)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD)	overcurrent	Overcurrent (ANSI 50/50TD)	prot_overcurrent,protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse Power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload (real power) (ANSI 32P)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Negative sequence voltage (ANSI 47)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Máy phát	Hỏng máy cắt (ANSI 50BF)	breaker_fail	Breaker failure (ANSI 50BF)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Nguồn phụ	Thấp áp nguồn phụ / ắc quy (ANSI 27X)	aux_undervoltage	Aux Battery Under Voltage (ANSI 27X)	protections	1
+ComAp	INTELINANOAMF5	Bảo vệ	Nguồn phụ	Quá áp nguồn phụ / ắc quy (ANSI 59X)	aux_overvoltage	Aux Over Voltage (ANSI 59X)	protections	1
+ComAp	INTELINANOAMF5	Màn hình		132 × 64 px			display	1
+ComAp	INTELINANOAMF5	Màn hình		Graphical backlighted monochromatic			display	1
+ComAp	INTELINANOAMF5	Nhật ký sự kiện		100 sự kiện			event_log	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Thấp tần (ANSI 81L)	underfrequency	Underfrequency (ANSI 81L)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Quá tần (ANSI 81H)	overfrequency	Overfrequency (ANSI 81H)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 51)	overcurrent	Generator overcurrent (ANSI 50) | Overcurrent (IDMT) (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Chạm đất	earth_fault		prot_earth_fault	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Quá tải (ANSI 32)	overload	Overload (ANSI 32)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Thấp dòng (ANSI 37)	undercurrent	Undercurrent (ANSI 37)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Máy phát	Nhiệt độ (giám sát nhiệt) (ANSI 49T)	thermal	Temperature monitoring (ANSI 49T)	protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELISYSGAS	Bảo vệ	Hoà lưới	Nhảy pha (vector shift) (ANSI 78)	vector_shift	Vector shift (ANSI 78)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Overspeed (ANSI 12)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Underspeed (ANSI 14)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Thấp áp (ANSI 27)	undervoltage	Undervoltage (ANSI 27)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Overvoltage (ANSI 59)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Underfrequency (ANSI 81U)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Overfrequaency (ANSI 81O)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Quá dòng (ANSI 50 / 50TD / 51)	overcurrent	Overcurrent (ANSI 50/50TD) | Overcurrent IDMT (ANSI 51)	prot_overcurrent,protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Chạm đất (ANSI 50G)	earth_fault	Earth fault (ANSI 50G)	prot_earth_fault,protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Quá tải (ANSI 32P)	overload	Overload(real power) (ANSI 32P)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Lệch dòng / dòng thứ tự nghịch (ANSI 46)	current_unbalance	Current unbalance (ANSI 46)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Lệch áp / áp thứ tự nghịch (ANSI 47)	voltage_unbalance	Voltage unbalance (ANSI 47)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Máy phát	Mất kích từ / nhận công suất phản kháng (ANSI 40)	loss_excitation	Excitation loss (ANSI 40)	protections	1
+ComAp	INTELISYSNTC	Bảo vệ	Hoà lưới	Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)	rocof	ROCOF (ANSI 81R)	prot_mains_decoupling,protections	1
+ComAp	INTELISYSNTC	Hoà tối đa		32 tổ máy			max_sets	1
+DEIF	SGC420	Bảo vệ	Động cơ	Quá tốc độ (ANSI 12)	overspeed	Over-speed (ANSI 12)	protections	1
+DEIF	SGC420	Bảo vệ	Động cơ	Thấp tốc độ (ANSI 14)	underspeed	Under-speed (ANSI 14)	protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Thấp áp (ANSI 27P)	undervoltage	Under-voltage (ANSI 27P)	protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Quá áp (ANSI 59)	overvoltage	Over-voltage (ANSI 59)	protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Thấp tần (ANSI 81U)	underfrequency	Under-frequency (ANSI 81U)	protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Quá tần (ANSI 81O)	overfrequency	Over-frequency (ANSI 81O)	protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Quá dòng (ANSI 50TD)	overcurrent	Over-current (ANSI 50TD)	prot_overcurrent,protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Công suất ngược (ANSI 32R)	reverse_power	Reverse power (ANSI 32R)	prot_reverse_power,protections	1
+DEIF	SGC420	Bảo vệ	Máy phát	Quá tải (ANSI 32F)	overload	Overload (ANSI 32F)	protections	1
+DEIF	SGC420	Ngôn ngữ		Supports multiple languages, for example, English, Chinese and Spanish			languages	1
