@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**03/12 01:14Z UTC: ĐÃ MERGE #1313 = 9d54d808** (CI xanh trên c6ecdb34 từ 02/12; lệnh chờ CI của điều phối bị ngắt khi phiên khởi động lại nên merge trễ ~18 giờ). Soát #1314/#1315 (session_011tAj4Nz9zupbtx3YNjX577) chưa ghi báo cáo → đã nhắn ghi ngay. Mở khoá: PR 15 fixspec + 3 lỗi bộ đọc (gia-tri-sai-67), K2 (cặp tần số) — cùng web/catalog.js, làm nối tiếp.
+
 **02/12 06:43Z UTC: ĐO LƯỢT 19 XONG** (#1313 @8b55919b ↔ 16e7dff5; điều phối tự đếm TSV khớp: top 30 0 đổi, all 152 lượt 211 ra / 141 vào, mọi dòng trực tiếp; 70 ra thuần: 49 số cũ sai nguồn, 21 số cũ đúng mất do K2 = genlitec DE2V920/1000, xinhengxin 192F, yongcai QC380D → K2 sẽ lấy lại); phiên đo đã đóng. #1313 đang gộp main + CI → merge. Soát 1314/1315 đang chạy, đã thấy lỗi #1315: WT734C 'WINDING 312' đọc null, HCI634K n1070 'Winding 311 and 312' đọc '311', HCI634K 904↔908 bị gộp dù không phải làm tròn.
 
 **02/12 05:46Z UTC: KHOA 'Ok làm đi' Q4 #1314**: cột Thông số ở danh sách BĐK = tóm tắt bản chuẩn (cổng giao tiếp, tự khởi động / mất lưới, ECU, hoà đồng bộ); model không dữ liệu giữ 'Dòng nguồn'; chưa làm ô lọc. Làm CHUNG với phiên sửa #1314 theo soát (cùng tệp), giao khi soát 1314/1315 xong.
