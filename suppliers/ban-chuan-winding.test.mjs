@@ -109,13 +109,12 @@ test("bản chuẩn stamford-avk-china: cột winding, lời khuyên, raw là d�
     [["13/14", 275, 220, "Winding 13/14 is the recommended option for 380V (60Hz)"], ["311/312/12", 240, 192, null]]);
   // raw: dòng model của bảng (trước là "Star 380V 60Hz/1800rpm" khi kVA = 380).
   for (const it of d.fields.ratings.filter((x) => x.src?.n === 2001)) assert.ok(it.raw.trim().startsWith("HCI444C"), it.raw);
-  // Gộp làm tròn: dòng tờ riêng HCI544C (n1049, 3 dòng) và HCI634K (n1070, 12 dòng), không dòng nào của Ratings Book.
-  const by = (key) => rr.roundDrop.filter((x) => x.key === key);
-  assert.deepEqual([by("HCI544C").length, by("HCI634K").length], [3, 12]);
-  assert.ok(rr.roundDrop.every((x) => x.n !== 2001 && x.eff != null));
+  // Gộp làm tròn (sửa #1315, Khoa chốt 02/12/2026): mọi dòng tờ riêng lệch làm tròn với Ratings Book (HCI544C n1049, HCI634K n1070)
+  // đều mang hiệu suất mà Ratings Book không ghi → KHÔNG gộp dòng nào; hai dòng ở lại thành nhóm "cùng điều kiện, khác số".
+  assert.deepEqual(rr.roundDrop, []);
   assert.deepEqual(rr.copyDrop, []);
   const k = docs.find((x) => x.id === "alternator:HCI634K").fields.ratings.filter((it) => it.value.hz === 50 && it.value.voltage === 400 && it.value.insulation_rise === "125/40°C" && it.value.duty === "continuous");
-  assert.deepEqual(k.map((it) => [it.value.kva, it.value.kw, it.src.n]), [[1135, 908, 2001]]);
+  assert.deepEqual(k.map((it) => [it.value.kva, it.value.kw, it.value.efficiency_pct, it.value.winding, it.src.n]).sort(), [[1135, 904, 95.5, "311/312", 1070], [1135, 908, null, "311/312/12", 2001]]);
 });
 
 test("bản chuẩn TAL046 / 049: dòng gfe-power 1025 lệch tờ Leroy-Somer bị bỏ (65), dòng cùng số giữ", () => {
