@@ -1,0 +1,33 @@
+loai	khoa	chi_tiet
+doi	depco-power|rec|2020|engine|WP12D317E201|DPK-DW-350|24||60|#0	spec.cyl: "4" -> "6" ; fixed: undefined -> [{"key":"cyl","from":"4","to":"6","why":"WP12D317E201: jianghao-genset n109 ghi 
+doi	depco-power|rec|2020|alternator|DPC314D|DPK-DW-350|24||60|#0	spec.cyl: "4" -> "6" ; fixed: undefined -> [{"key":"cyl","from":"4","to":"6","why":"WP12D317E201: jianghao-genset n109 ghi 
+doi	depco-power|rec|2051|engine|LR4B5-D|DPK-DTY-55|55||60|#0	spec.bore: "105 X 120" -> "108 X 135" ; fixed: undefined -> [{"key":"bore","from":"105 X 120","to":"108 X 135","why":"LR4B5-D: yto n102 (hãn
+doi	depco-power|rec|2051|alternator|DPC224D|DPK-DTY-55|55||60|#0	spec.bore: "105 X 120" -> "108 X 135" ; fixed: undefined -> [{"key":"bore","from":"105 X 120","to":"108 X 135","why":"LR4B5-D: yto n102 (hãn
+doi	depco-power|rec|2064|engine|LR6A3L-D|DPK-DTY-150S|68||50|#0	spec.bore: "110 X 125" -> "105 X 125" ; fixed: undefined -> [{"key":"bore","from":"110 X 125","to":"105 X 125","why":"LR6A3L-D: trang chị em
+doi	depco-power|rec|2165|engine|4D35ZD|DPK-DX-60|169||60|#0	spec.bore: "98 X 105" -> "98 X 115" ; fixed: undefined -> [{"key":"bore","from":"98 X 105","to":"98 X 115","why":"4D35ZD: trang chị em dep
+doi	depco-power|rec|2166|engine|4D35ZD|DPK-DX-55|170||60|#0	spec.bore: "98 X 105" -> "98 X 115" ; fixed: undefined -> [{"key":"bore","from":"98 X 105","to":"98 X 115","why":"4D35ZD: trang chị em dep
+doi	depco-power|rec|2265|engine|V2003-T|DPK-DKBT-28|269||60|#0	spec.bore: "87 X 92.4" -> "83 X 92.4" ; fixed: undefined -> [{"key":"bore","from":"87 X 92.4","to":"83 X 92.4","why":"V2003-T: trang chị em 
+doi	depco-power|rec|2270|engine|CR16TE1W.S550|DPK-DFPT-688|274||60|#0	spec.bore: "130 X 150" -> "141 X 170" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"141 X 170","why":"CR16TE1W: trang chị em
+doi	depco-power|rec|2270|alternator|LSA 47.2 m7|DPK-DFPT-688|274||60|#0	spec.bore: "130 X 150" -> "141 X 170" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"141 X 170","why":"CR16TE1W: trang chị em
+doi	depco-power|rec|2271|engine|CR13TE7W. S550|DPK-DFPT-560|275||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CR13TE7W: trang chị em
+doi	depco-power|rec|2271|alternator|LSA 47.2 S5|DPK-DFPT-560|275||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CR13TE7W: trang chị em
+doi	depco-power|rec|2272|engine|CR13TE6W. S550|DPK-DFPT-530|276||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CR13TE6W: trang chị em
+doi	depco-power|rec|2272|alternator|LSA 47.2 S4|DPK-DFPT-530|276||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CR13TE6W: trang chị em
+doi	depco-power|rec|2273|engine|CURSOR13TE3A.S551|DPK-DFPT-465|277||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CURSOR13TE3A: trang ch
+doi	depco-power|rec|2273|alternator|LSA 47.2 VS2|DPK-DFPT-465|277||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CURSOR13TE3A: trang ch
+doi	depco-power|rec|2274|engine|CURSOR13TE2A.S551|DPK-DFPT-420|278||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CURSOR13TE2A: trang ch
+doi	depco-power|rec|2274|alternator|LSA 46.3 L11|DPK-DFPT-420|278||60|#0	spec.bore: "130 X 150" -> "135 X 150" ; fixed: undefined -> [{"key":"bore","from":"130 X 150","to":"135 X 150","why":"CURSOR13TE2A: trang ch
+doi	depco-power|rec|2341|engine|BF6M1013EC G1|DPK-DDE-200|345||60|#0	spec.cyl: "4" -> "6" ; fixed: undefined -> [{"key":"cyl","from":"4","to":"6","why":"BF6M1013EC G1: mã BF6M là 6 xi lanh; tr
+doi	depco-power|rec|2544|engine|YT3A2Z-D|DPK-DTY-45S|548||50|#0	spec.bore: "108 X 120" -> "105 X 120" ; fixed: undefined -> [{"key":"bore","from":"108 X 120","to":"105 X 120","why":"YT3A2Z-D: trang chị em
+doi	depco-power|rec|2544|alternator|DPC184J/S1L2-N1|DPK-DTY-45S|548||50|#0	spec.bore: "108 X 120" -> "105 X 120" ; fixed: undefined -> [{"key":"bore","from":"108 X 120","to":"105 X 120","why":"YT3A2Z-D: trang chị em
+doi	depco-power|rec|2621|engine|V3300-T|DPK-DKBT-33|625||50|#0	spec.bore: "98 X 100" -> "98 X 110" ; fixed: undefined -> [{"key":"bore","from":"98 X 100","to":"98 X 110","why":"V3300-T: trang chị em de
+doi	depco-power|rec|2622|engine|V3300|DPK-DKBT-30|626||50|#0	spec.bore: "98 X 100" -> "98 X 110" ; fixed: undefined -> [{"key":"bore","from":"98 X 100","to":"98 X 110","why":"V3300: tờ hãng kubota-ja
+mat	tecgen-fujian|rec|127|engine|Y4105D|TG34YDS|24||50|#0	
+mat	tecgen-fujian|rec|127|alternator|TGI184S30|TG34YDS|24||50|#0	
+doi	wintpower|rec|105|engine|YM6H4LF-18|WT-YTO261|10|| WT-YTO261 | 209/261 | 190/248 | YM6H4LF-18 | YM6H4LF-D119EF-U2 | WT274G160|60|#0	spec.fuel: "190/248" -> undefined
+them	tecgen-fujian|rec|127|engine|Y4102D|TG34YDS|24||50|#0	{"tank":"70L"} {"prime":{"kW":25,"kVA":31},"standby":{"kW":28,"kVA":34}}
+them	tecgen-fujian|rec|127|alternator|TGI184S25|TG34YDS|24||50|#0	{"tank":"70L"} {"prime":{"kW":25,"kVA":31},"standby":{"kW":28,"kVA":34}}
+them	tecgen-fujian|rec|127|engine|Y4105D|TG41YD|24||50|#0	{"tank":"90L"} {"prime":{"kW":30,"kVA":38},"standby":{"kW":33,"kVA":34}}
+them	tecgen-fujian|rec|127|alternator|TGI184S30|TG41YD|24||50|#0	{"tank":"90L"} {"prime":{"kW":30,"kVA":38},"standby":{"kW":33,"kVA":34}}
+them	tecgen-fujian|rec|127|engine|Y4105D|TG41YDS|24||50|#0	{"tank":"90L"} {"prime":{"kW":30,"kVA":38},"standby":{"kW":33,"kVA":34}}
+them	tecgen-fujian|rec|127|alternator|TGI184S30|TG41YDS|24||50|#0	{"tank":"90L"} {"prime":{"kW":30,"kVA":38},"standby":{"kW":33,"kVA":34}}
