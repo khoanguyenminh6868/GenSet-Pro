@@ -4337,6 +4337,29 @@ function catSpecsCell(e) {
     : h`<div>${g.vi}: <b>${catSpecText(g.values[0], g.key)}</b>${raw(g.values.length > 1 ? h` <span class="muted">(+${g.values.length - 1})</span>` : "")}</div>`)).join("")
     + (set.length ? h`<div class="muted">Tổ máy có: ${set.map((g) => g.vi.toLowerCase()).join(", ")}</div>` : "");
 }
+// Ô "Thông số" của danh sách bộ điều khiển (cot-thong-so-bdk, điều phối 03/12/2026): tóm tắt từ bản chuẩn (nhóm `ctlSpecs` của
+// catGroups, CÙNG dữ liệu mục Thông số ở chi tiết): cổng giao tiếp, tự khởi động / mất lưới, ECU, hoà đồng bộ. Chỉ trường nguồn ghi:
+// trường trống không có chữ (KHÔNG "Không"); trường mà mọi nguồn ghi false mới in "không có …" (hôm nay 0 ca). Model không có bản
+// chuẩn / không có trường nào trong bốn nhóm này → null, ô giữ "Dòng nguồn" như trước. Chưa có ô lọc theo các trường này.
+const CAT_CTL_PORTS = ["usb", "rs232", "rs485", "ethernet", "can", "modbus_rtu", "modbus_tcp", "snmp"];
+const CAT_CTL_FNS = [["auto_start_stop", "Tự khởi động / dừng theo lưới"], ["mains_failure", "Phát hiện mất lưới (AMF)"], ["ecu_support", "ECU (J1939)"], ["synchronising", "Hoà đồng bộ"]];
+function catCtlSummary(e) {
+  const g = catSpec(e, "ctlSpecs");
+  if (!g?.std?.sections) return null;
+  const rows = new Map(g.std.values.map((r) => [r.key, r]));
+  // Có = ít nhất một nguồn ghi true; Không = mọi nguồn ghi false; trường không có trong bản chuẩn = không in gì.
+  const state = (k) => { const r = rows.get(k); if (!r) return null; return r.values.some((v) => v.text === "Có") ? "yes" : r.values.every((v) => v.text === "Không") ? "no" : null; };
+  const yes = CAT_CTL_PORTS.filter((k) => state(k) === "yes").map((k) => rows.get(k).label), no = CAT_CTL_PORTS.filter((k) => state(k) === "no").map((k) => rows.get(k).label);
+  const out = (yes.length || no.length ? h`<div>Cổng giao tiếp: <b>${yes.join(", ")}</b>${raw(no.length ? h`${yes.length ? "; " : ""}<span class="muted">nguồn ghi không có ${no.join(", ")}</span>` : "")}</div>` : "")
+    + CAT_CTL_FNS.map(([k, t]) => (state(k) === "yes" ? h`<div>${t}: <b>Có</b></div>` : state(k) === "no" ? h`<div>${t}: <span class="muted">nguồn ghi không có</span></div>` : "")).join("");
+  return out || null;
+}
+function catCtlCell(e) {
+  const s = catCtlSummary(e);
+  if (s) return { label: "Thông số", html: s };
+  const line = String(e.uses[0]?.line || "");
+  return { label: "Dòng nguồn", html: h`<span class="muted">${line.slice(0, 140)}${line.length > 140 ? "…" : ""}</span>` };
+}
 const catMakeHtml = (e) => (e.make ? h`${e.make}<div class="muted small">theo ${catVia(e)}</div>` : '<span class="muted">Nguồn không ghi hãng</span>');
 // The supplier whose page an engine / alternator / controller was opened from: its detail gets a button back there (Khoa, 2026-11-02).
 let catFrom = null;
@@ -4432,11 +4455,16 @@ function renderCatList() {
   if ($("#catCount")) $("#catCount").textContent = `${list.length} model`;
   filtNote("catFilt", [catView.q.trim(), catView.make, catView.brand, catView.made, catView.freq, catView.spec, Number(catView.power) > 0].filter(Boolean).length, `${list.length} model`);
   const shown = list.slice(0, catView.limit);
-  $("#catList").innerHTML = catStdNoteHtml(catView.kind) + (list.length ? h`<div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Model</th><th>Hãng</th><th>Tổ máy dùng model này</th><th>${catView.kind === "controller" ? "Dòng nguồn" : "Thông số"}</th><th>Tần số</th><th>Nhà cung cấp</th></tr></thead><tbody>${raw(shown.map((e) => h`<tr data-catitem="${e.key}">
+  // Bộ điều khiển: ô "Thông số" là tóm tắt bản chuẩn (catCtlCell); model chưa có thì giữ dòng nguồn như trước. Cột tên "Thông số" khi
+  // ít nhất một model đang hiện có tóm tắt (ô dòng nguồn khi đó ghi rõ "Dòng nguồn:"), không thì "Dòng nguồn" như trước.
+  const ctlCells = catView.kind === "controller" ? new Map(shown.map((e) => [e, catCtlCell(e)])) : null;
+  const ctlHead = ctlCells && [...ctlCells.values()].some((c) => c.label === "Thông số") ? "Thông số" : "Dòng nguồn";
+  const ctlTd = (e) => { const c = ctlCells.get(e); return c.label !== ctlHead ? h`<span class="muted small">${c.label}:</span> ${raw(c.html)}` : c.html; };
+  $("#catList").innerHTML = catStdNoteHtml(catView.kind) + (list.length ? h`<div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Model</th><th>Hãng</th><th>Tổ máy dùng model này</th><th>${catView.kind === "controller" ? ctlHead : "Thông số"}</th><th>Tần số</th><th>Nhà cung cấp</th></tr></thead><tbody>${raw(shown.map((e) => h`<tr data-catitem="${e.key}">
       <td><b class="hlname">${e.model}</b>${raw(e.names.length > 1 ? h`<div class="muted small">cũng ghi: ${e.names.filter((x) => x !== e.model).slice(0, 3).join(", ")}</div>` : "")}</td>
       <td data-l="Hãng">${raw(catMakeHtml(e))}</td>
       <td data-l="Tổ máy" class="small">${raw([catRange(e.kva, "kVA"), catRange(e.kw, "kW")].filter(Boolean).map((x) => h`<div>${x}</div>`).join("") || '<span class="muted">bảng không ghi công suất</span>')}</td>
-      <td data-l="${e.kind === "controller" ? "Dòng nguồn" : "Thông số"}" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(e.kind === "controller" ? h`<span class="muted">${String(e.uses[0]?.line || "").slice(0, 140)}${String(e.uses[0]?.line || "").length > 140 ? "…" : ""}</span>` : catSpecsCell(e))}</td>
+      <td data-l="${e.kind === "controller" ? ctlHead : "Thông số"}" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(e.kind === "controller" ? ctlTd(e) : catSpecsCell(e))}</td>
       <td data-l="Tần số" class="small">${e.freq.map((x) => x + " Hz").join(", ") || "—"}</td>
       <td data-l="Nhà cung cấp" class="small">${e.suppliers.length} · ${e.uses.length} dòng</td></tr>`).join(""))}</tbody></table></div>
     ${raw(list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")}`
