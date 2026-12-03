@@ -447,6 +447,26 @@
   // "mm*mm" (kanpor "| 缸径*行程 | mm*mm | 114×135 | …"; L1-B9, 24/11/2026): the unit of a bore × stroke column. Read as a value it
   // took the first model's place and every bore moved one model to the right (NTA855-GA got 114×135 for 140×152).
   const UNIT_CELL = /^\(?(kva|kw|kw\/kva|kva\/kw|v|hz|db\(?a?\)?|l\/h|l\/hr|mm|mm\s*[*×x]\s*mm|kg|kgs|l|rpm|r\/min|g\/kw\.?h|g\/kwh|%|a|cm|m)\)?$/i;
+  // fromLabelTable: share of a table's value lines that must have a value per model column for the table to be read model by model
+  // only (gan-theo-vi-tri-cot): see `strict` there.
+  const STRICT_SHARE = 0.2;
+  // Ô gộp đọc cho MỘT model (gan-theo-vi-tri-cot-2, Khoa 02/12/2026 K1): luật chung KHÔNG gán ô gộp (một giá trị dưới nhiều model) cho model
+  // nào; danh sách TƯỜNG MINH này (NCC + n + dòng nguồn NGUYÊN VĂN + model) gán giá trị của đúng dòng đó cho đúng cột model đó, như main
+  // trước luật vị trí cột (số đúng, khớp tên dòng). Nguồn đổi chữ dòng → hết hiệu lực, dòng lại không đọc. Model khác của dòng không nhận gì.
+  const MERGED_CELL_TO = [
+    ...[["| 缸径×行程（mm） | 90×98.2", "đường kính × hành trình"], ["| 排量（L） | 2.499", "dung tích"]].map(([line, what]) => ({ supplierId: "yunnei-power", n: 104, line, model: "YN25PLUS",
+      why: `[yunnei-power n104] ${what} ghi một ô dưới ba model YN25PLUS / YN25PLUS160 / YN25PLUS170: chỉ YN25PLUS (cột đầu, tên dòng YN25PLUS) nhận` })),
+    ...[["| 缸径×行程（mm） | 95×105", "đường kính × hành trình"], ["| 排量（L） | 2.977", "dung tích"]].map(([line, what]) => ({ supplierId: "yunnei-power", n: 106, line, model: "D30TCIF",
+      why: `[yunnei-power n106] ${what} ghi một ô dưới ba model D30TCIF / D30TCIF-180 / D30TCIF200: chỉ D30TCIF (cột đầu) nhận` })),
+    { supplierId: "gtl-power", n: 105, line: "| Prime Power (kw) | 15", model: "PWUG15",
+      why: "[gtl-power n105] công suất prime 15 kW ghi một ô dưới PWUG15 / FWUG15 (tờ máy lạnh container, tên trang PWUG15): chỉ PWUG15 nhận; điện áp, khối lượng, kích thước của dòng khác vẫn không đọc" },
+  ].map((x) => ({ ...x, khoa: "Khoa 02/12/2026 (K1, gan-theo-vi-tri-cot)" })).concat(
+    // changchai n2003: quyết định của CHANGCHAI_COT (Khoa 02/12/2026, đo lượt 17) "chỉ model đứng đầu (4G33) giữ số" cho dòng 2 / 3 ô dưới 6 động cơ,
+    // giữ khi gộp với luật vị trí cột (dòng đó luật chung không đọc): ô ĐẦU (`cell` 0) cho 4G33. 4 × π/4 × 95² × 115 = 3,26 L của chính bảng.
+    // Chỉ xi lanh / đường kính × hành trình / dung tích / dầu như CHANGCHAI_COT; nạp khí "自然吸气" (3 ô) không có mục, không đọc.
+    [["| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127", "xi lanh + đường kính × hành trình 4-95×115"], ["| 排量(L) | 3.26 | 4.4", "dung tích 3.26"], ["| 润滑油容量(L) | 9 | 10 | 12", "dầu bôi trơn 9"]].map(([line, what]) => ({
+      supplierId: "changchai", n: 2003, line, model: "4G33", cell: 0, khoa: "Khoa 02/12/2026 (đo lượt 17, CHANGCHAI_COT)",
+      why: `[changchai n2003] ${what}: ô đầu của dòng ít ô hơn 6 động cơ, chỉ 4G33 (đứng đầu) nhận; 4G33TC… không nhận` })));
   // A cell that is itself a label ("(瞬态电压偏差):", "Exciter Type") is not a value.
   // A cell that is only a fuel unit ("L/h", "L/hr", "L/H", "lph", "g/kWh", "gr/kWh", "g/kW.h", "升/小时"), read as written.
   const FUEL_UNIT_CELL = /^[(（]?\s*(gr?\s*\/\s*\(?\s*kw\s*[.·-]?\s*h\)?|l\s*\/\s*h(r|our)?|l\s*\/\s*jam|lph|lit(re|er)s?\s*\/\s*h(our)?|kg\s*\/\s*h|升\s*\/\s*小?时)\s*[)）]?$/i;
@@ -884,7 +904,7 @@
     }
     return out;
   }
-  function fromLabelTable(lines0, { bareModel = false, engineModel = false, note = () => {} } = {}) {
+  function fromLabelTable(lines0, { bareModel = false, engineModel = false, note = () => {}, merged = [] } = {}) {
     // "| Engine Model: | 404A-22G1 | Alternator Model: | TAL-A40-F" (acepow): two "label: | value" pairs on one line are two
     // lines; read as one, the second label and its value became more values of the first (TAL-A40-F an engine).
     const lines = unpairDetails(lines0).flatMap((l) => { const c = cellsOf(l); return l !== undefined && c.length === 4 && /[:：]$/.test(c[0]) && /[:：]$/.test(c[2]) ? [`| ${c[0]} | ${c[1]}`, `| ${c[2]} | ${c[3]}`] : [l]; });
@@ -931,19 +951,79 @@
     const all = lines.map((l) => cellsOf(l).length - 1).filter((n) => n >= 1), widths = all.filter((n) => n >= 2), count = new Map();
     for (const n of widths) count.set(n, (count.get(n) || 0) + 1);
     const W = widths.length >= all.length * 0.6 ? [...count].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0]?.[0] : null;
+    // Only label words are joined; numbers there are a second figure per model (50 / 60 Hz columns).
+    const wjoin = (c) => (W && c.length - 1 > W && c.length - 1 <= W + 2 && !c.slice(1, c.length - W).some((x) => /\d/.test(x)) ? [c.slice(0, c.length - W).filter(Boolean).join(" "), ...c.slice(c.length - W)] : c);
     // Engines side by side: a row that does not have exactly one value per model (cells merged over several models in
     // the source) cannot be laid over the columns, so none of it is used.
     const MODEL_ROW = /^(model|model\s*series|models?|型号)$/;
     const M = engineModel ? (lines.map((l) => cellsOf(l)).find((c) => c.length > 2 && MODEL_ROW.test(c[0].replace(/[:：\s]+$/, "").toLowerCase())) || []).slice(1).filter(Boolean).length : 0;
+    // Models side by side (gan-theo-vi-tri-cot, Khoa 01/12/2026 Q1 / Q3): a value is the model's whose column it STANDS in, not the
+    // model's of the same rank among the cells left after dropping empty and unit cells. mhiet n105 "| Model | Unit | SEP475 | …",
+    // "| Engine Model Name | | S6B3-PTA | …", "| Displacement | Litre | 14.60 | …": "Unit" / "Litre" are not dropped while "kW" / "mm"
+    // are, so the displacements and the genset models went one model to the right (S6R-PTA took 18,56 of S6A3-PTA).
+    // The columns are those of the first model line (label "model / type / 型号", two different codes or more): `refCells` its value
+    // cells, `refCode` the positions of its codes; a column is the POSITION of a cell in that line. Each line (`cellsAt`):
+    //   - as many value cells as the model line, none of them a unit cell where the model line has a code: cell by cell, same positions;
+    //   - else, in a table laid out model by model (`strict`: at least STRICT_SHARE of its value lines have as many cells as the model
+    //     line and two values or more): when its cells left after dropping empty and unit cells are exactly one per code, the i-th goes
+    //     to the i-th code's column; any other line (a cell merged over several models, "| 压缩比 | 18.5" under six, changchai n2003;
+    //     a line of another block, six cells under four models, bison n1002) does not say which model a value is for: nothing (note);
+    //   - else (not `strict`), as before this rule: the i-th cell kept goes where the model line's i-th non-empty cell stands.
+    // A one-model datasheet with its open / silent variants on the model line ("| Model | GPC150S5 | GPC150D5", then one value per
+    // line, genlitec: 9–13 % of its lines have two values) is not `strict`: its one-value lines stay the first model's, as before.
+    let refCells = null, refCode = null, strict = false;
+    if (!twoCol && !details) for (const l of lines) {
+      const c = wjoin(cellsOf(l));
+      if (c.length < 3 || !/model|型号|机型|type/i.test(c[0] || "")) continue;
+      const raw = c.slice(1), ps = raw.map((v, p) => (isCode(v) ? p : -1)).filter((p) => p >= 0);
+      if (ps.length < 2 || new Set(ps.map((p) => keyOf(raw[p]))).size < 2) continue;
+      refCells = raw; refCode = ps; break;
+    }
+    // A code standing over the unit column ("| Engine type | TCG 2020 | V12 | V12 K1 | …" over "| Dry weight genset | kg | 11,200 | …",
+    // mwm n1040: the series' name above "mm", "dm3", "kg") is no model column: a position where the lines as wide as the model line
+    // write a unit cell and never a figure.
+    let unitCols = new Set();
+    if (refCells) {
+      const same = lines.map((l) => wjoin(cellsOf(l))).filter((c) => c.length - 1 === refCells.length);
+      unitCols = new Set(refCode.filter((p) => same.some((c) => UNIT_CELL.test(c[p + 1] || "")) && !same.some((c) => /^\d/.test(c[p + 1] || ""))));
+      refCode = refCode.filter((p) => !unitCols.has(p));
+      if (refCode.length < 2) { refCells = null; refCode = null; }
+    }
+    // A line with label cells before as many value cells as the model line ("| 发电机 | 电机型号 | DAC184G | …", a part heading then
+    // the label, changchai n2003), in a `strict` table only: the extra label cells (words: no digit, no "/", not a unit cell) are left
+    // out, so the values stand at the model line's positions. The line keeps its first cell as its label, as before (only where the
+    // values go changes, not which lines are read). Not in other tables: "| Cooling System | Water Cooled | Warranty | 1500 Hours"
+    // (tecgen n125, two pairs on a line) has a value there.
+    const rjoin = (c) => { const n = strict ? refCells.length : 0, x = c.length - 1 - n; return n && x > 0 && x <= 2 && c.slice(1, 1 + x).every((v) => !/[\d/]/.test(v) && !UNIT_CELL.test(v)) ? [c[0], ...c.slice(1 + x)] : c; };
+    const refFilled = refCells ? refCells.map((v, p) => (v && !unitCols.has(p) ? p : -1)).filter((p) => p >= 0) : [];
+    const sameCols = (c) => c.length - 1 === refCells.length && !refCode.some((p) => c[p + 1] && UNIT_CELL.test(c[p + 1]));
+    const fitOf = (c) => { const f = c.slice(1).filter((v) => v && !UNIT_CELL.test(v)); return f.length === refCode.length ? f : null; };
+    if (refCells) {
+      const vl = lines.map((l) => wjoin(cellsOf(l))).filter((c) => c.length >= 2 && c.slice(1).some(Boolean));
+      const full = vl.filter((c) => sameCols(c) && c.slice(1).filter((v) => v && !UNIT_CELL.test(v)).length >= 2);
+      strict = full.length >= STRICT_SHARE * vl.length;
+    }
+    // A line that the columns cannot be laid over in a `strict` table.
+    const unplaced = (c) => strict && !sameCols(c) && !fitOf(c);
+    // The [column, value] pairs of a line's value cells that `keep` passes (column = position in the model line; without a model line,
+    // the rank among the cells kept, as before).
+    const cellsAt = (c, keep) => {
+      const raw = c.slice(1);
+      if (!refCells) return raw.filter((v) => v && keep(v)).map((v, j) => [j, v]);
+      if (sameCols(c)) return raw.map((v, p) => [p, v]).filter(([, v]) => v && keep(v));
+      if (strict) { const f = fitOf(c); return f ? f.map((v, i) => [refCode[i], v]).filter(([, v]) => keep(v)) : []; }
+      // As before: the i-th cell kept goes where the model line's i-th non-empty cell stands (past them, to no model's column).
+      return raw.filter((v) => v && keep(v)).map((v, i) => [refFilled[i], v]).filter(([j]) => j != null);
+    };
     // A generating set runs at 1000-1800 rpm (3000 / 3600 for two poles): a column whose rated speed is written and is another
     // (Yuchai "Rated power/Speed | 176/2200": a vehicle engine) is not read; a column with no rated speed stays.
     const badCol = new Set();
     if (M) for (const l of lines) {
       const c = cellsOf(l), lb = (c[0] || "").toLowerCase();
       if (!/(rated|power|kw)[^|]*(speed|rpm|r\/min)|rated\s*(speed|rpm)|额定转速/.test(lb) || /over|idle|max|torque/.test(lb)) continue;
-      const v = c.slice(1).filter((x) => x && !UNIT_CELL.test(x));
-      if (v.length !== M) continue;
-      v.forEach((x, j) => { const r = Number(((/power|kw/.test(lb) && x.includes("/") ? x.split("/")[1] : x).match(/\d{3,4}/) || [])[0]); if (r && ![1000, 1200, 1500, 1800, 3000, 3600].includes(r)) badCol.add(j); });
+      const v0 = c.slice(1).filter((x) => x && !UNIT_CELL.test(x));
+      if (v0.length !== M && !(refCells && sameCols(rjoin(wjoin(c))))) continue;
+      (refCells ? cellsAt(rjoin(wjoin(c)), (x) => !UNIT_CELL.test(x)) : v0.map((x, j) => [j, x])).forEach(([j, x]) => { const r = Number(((/power|kw/.test(lb) && x.includes("/") ? x.split("/")[1] : x).match(/\d{3,4}/) || [])[0]); if (r && ![1000, 1200, 1500, 1800, 3000, 3600].includes(r)) badCol.add(j); });
     }
     // The label of a line ("Engine Type: 4-stroke diesel", "| Rated Engine Output | …"): what stands before the value.
     const labelOf = (x) => String(x || "").replace(/^\|\s*/, "").split(/[:：|]/)[0];
@@ -970,9 +1050,7 @@
       if (named) for (const [k, vs] of seen) if (vs.size >= 2 && /kva\s*\/\s*kw|kw\s*\/\s*kva/i.test(k)) listedOut.add(k);
     }
     for (const [li, l] of lines.entries()) {
-      let c = cellsOf(l);
-      // Only label words are joined; numbers there are a second figure per model (50 / 60 Hz columns).
-      if (W && c.length - 1 > W && c.length - 1 <= W + 2 && !c.slice(1, c.length - W).some((x) => /\d/.test(x))) c = [c.slice(0, c.length - W).filter(Boolean).join(" "), ...c.slice(c.length - W)];
+      let c = wjoin(cellsOf(l));
       if (c.length === 2 && /^engine$/i.test(c[0]) && /^alternator$/i.test(c[1])) { stack = 1; continue; }
       if (stack === 1 && c.length >= 2 && c.length <= 3 && !c.slice(0, 2).some((x) => /\d/.test(x))) {
         put(0, "engineBrand", c[0]); put(0, "altBrand", c[1]); if (c[2] && isCode(c[2])) put(0, "genset", c[2]); stack = 2; continue;
@@ -1000,13 +1078,27 @@
       // "| Noise(LP1m): 100dB(A)": label and value in one cell.
       if (c.length === 1) { const m = c[0].match(/^([^:：]{2,60})[:：]\s*(.+)$/); if (m) c = [m[1].trim(), m[2].trim()]; }
       if (c.length < 2) continue;
+      c = rjoin(c);
       const label = c[0];
       let vals = c.slice(1).filter((v) => v && !/^(kva|kw|kw\/kva|kva\/kw|v|hz)$/i.test(v));
       const unitCell = c.slice(1).find((v) => /^(kva|kw)$/i.test(v));
       if (!vals.length) continue;
       const L = label.toLowerCase();
       const bare = L.replace(/[:：\s]+$/, "").replace(HAN_SP, "$1"); // "型 号" (senci n113)
-      if (M && !MODEL_ROW.test(bare) && c.slice(1).filter((v) => v && !UNIT_CELL.test(v)).length !== M) continue;
+      if (M && !(refCells && sameCols(c)) && !MODEL_ROW.test(bare) && c.slice(1).filter((v) => v && !UNIT_CELL.test(v)).length !== M) continue;
+      if (unplaced(c)) {
+        // MERGED_CELL_TO: one listed line's one value goes to one listed model's column (the line then reads as a line of the model line's width).
+        // The model's column: where a line as wide as the model line (a genset or an engine model line) has the model.
+        const mx = merged.find((x) => x.line.trim() === String(l).trim()), cs = c.slice(1).filter((v) => v && !UNIT_CELL.test(v));
+        const pos = mx ? lines.map((x) => rjoin(wjoin(cellsOf(x)))).filter(sameCols).map((x) => x.slice(1).findIndex((v) => keyOf(v) === keyOf(mx.model))).find((p) => p >= 0 && refCode.includes(p)) ?? -1 : -1;
+        // `cell`: the listed value cell of a line with fewer cells than models; none: the line's only value cell.
+        const one = mx && (mx.cell != null ? cs[mx.cell] : cs.length === 1 ? cs[0] : null);
+        if (!mx || pos < 0 || !one) { note("bảng nhiều model: dòng không xếp được vào cột model (ô gộp nhiều cột / khác số ô), không gán", l); continue; }
+        note("ngoại lệ ô gộp", `${mx.khoa}, ${mx.why}`);
+        c = [c[0], ...refCells.map((_, p) => (p === pos ? one : ""))];
+        vals = [one];
+      }
+      const valsAt = cellsAt(c, (v) => !/^(kva|kw|kw\/kva|kva\/kw|v|hz)$/i.test(v));
       if (part && /^(model|model\s*no\.?|type\s*model|型号)$/.test(bare)) {
         // "| Model | LONGKAI | LK444E": the make, then the model (longkai datasheets).
         const mv = vals.length === 2 && !/\d/.test(vals[0]) && /^[a-z][a-z .&-]+$/i.test(vals[0]) && isCode(vals[1]) ? vals[1] : vals[0];
@@ -1087,23 +1179,24 @@
       // A stroke line right under a bore line (boreStroke, duong-kinh-hanh-trinh): the bore of each column becomes bore × stroke, every
       // column or none (one figure per column on both lines; "mm" in a unit cell of either line is their unit).
       if (pendBS && pendBS.li === li - 1 && strokeOnly(label)) {
-        const mm = c.slice(1).some((x) => /^mm$/i.test(x)), sv2 = c.slice(1).filter((v) => v && !UNIT_CELL.test(v));
+        // Column by column (gan-theo-vi-tri-cot): each stroke stands in the column of its bore.
+        const mm = c.slice(1).some((x) => /^mm$/i.test(x)), sv2 = cellsAt(c, (v) => !UNIT_CELL.test(v));
         const u = (v) => (mm || pendBS.mm) && !/mm$/i.test(String(v).trim()) ? `${v} mm` : v;
-        const both = sv2.length === pendBS.items.length ? pendBS.items.map((it, j) => boreStroke(pendBS.label, u(it.v), label, u(sv2[j]))) : [];
+        const both = sv2.length === pendBS.items.length && sv2.every(([j], i) => j === pendBS.items[i].j) ? pendBS.items.map((it, i) => boreStroke(pendBS.label, u(it.v), label, u(sv2[i][1]))) : [];
         if (both.length && both.every(Boolean)) { pendBS.items.forEach((it, j) => Object.assign(it.spec, both[j])); pendBS = null; continue; }
       }
       if (sk) {
-        const sv = c.slice(1).filter((v) => v && !UNIT_CELL.test(v));
+        const svAt = cellsAt(c, (v) => !UNIT_CELL.test(v));
         // "| N° of Cylinders / Valves | 6 / 24" (Baudouin [1021]): the label names the order, the first figure is the count.
         const cylValves = sk === "cyl" && /cylinders?\s*\/\s*valves/i.test(label);
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
-          sv.forEach((v, j) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}) }); } });
+          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}) }); } });
         // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
-        if (sk === "bore") sv.forEach((v, j) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
+        if (sk === "bore") svAt.forEach(([j, v]) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
         // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
         if (sk === "bore" && boreOnly(label)) {
-          const items = sv.map((v) => ({ v: specVal(v) })).map((it, j) => ({ ...it, spec: cols[j]?.specs?.find((x) => x.key === "bore" && x.label === label && x.value === it.v) }));
+          const items = svAt.map(([j, v]) => ({ j, v: specVal(v) })).map((it) => ({ ...it, spec: cols[it.j]?.specs?.find((x) => x.key === "bore" && x.label === label && x.value === it.v) }));
           pendBS = items.length && items.every((x) => x.spec) ? { li, label, items, mm: c.slice(1).some((x) => /^mm$/i.test(x)) } : null;
         }
         // "Engine type" is the engine model on some sites: read it as before too. So is "Alternator type" (buoc-4-h): endress "| Alternator
@@ -1113,12 +1206,12 @@
       }
       // "Engine ref." is the engine model on Kohler-SDMO sheets ("| Engine ref. | 4045TSG20 *", * = a footnote).
       // "Power model" (动力型号) is the engine on Koop pages ("| Power model | KD292F").
-      if (/^engine\s+ref\.?$|^power\s+model$/.test(bare)) { vals.forEach((v, j) => isCode(v.replace(/\s*\*$/, "")) && put(j, "engine", v.replace(/\s*\*$/, ""))); continue; }
+      if (/^engine\s+ref\.?$|^power\s+model$/.test(bare)) { valsAt.forEach(([j, v]) => isCode(v.replace(/\s*\*$/, "")) && put(j, "engine", v.replace(/\s*\*$/, ""))); continue; }
       if (ENGINE_LBL.test(L) && /model|type|型号|^\s*(diesel\s*)?engine\s*$|发动机$|柴油机$/i.test(L) && !/brand|make|manufactur|speed|power|output|cylinder|displace|bore|governor|consum|oil|cool|start|origin|品牌|厂家/i.test(L))
-        vals.forEach((v, j) => !(STROKE_VAL.test(v) && !String(v).split(/[\s,]+/).some((w) => /[a-z]/i.test(w) && /\d/.test(w) && !/stroke|cycle|冲程/i.test(w))) && put(j, "engine", v)); // "Engine Type: 4-stroke diesel" names no model
-      else if (ENGINE_LBL.test(L) && /brand|make|manufactur|品牌|厂家/i.test(L)) vals.forEach((v, j) => put(j, "engineBrand", v));
-      else if (ALT_LBL.test(L) && /brand|make|manufactur|品牌|厂家/i.test(L)) vals.forEach((v, j) => put(j, "altBrand", v));
-      else if (ALT_LBL.test(L) && !/power|output|efficien|insulat|protect|voltage|regulat|excit|bearing|winding|pitch|temp|speed|frequency|cool/i.test(L)) vals.forEach((v, j) => /\d/.test(v) && put(j, "alternator", v)); // a model has a digit: "| Alternator | Control system" is two headings
+        valsAt.forEach(([j, v]) => !(STROKE_VAL.test(v) && !String(v).split(/[\s,]+/).some((w) => /[a-z]/i.test(w) && /\d/.test(w) && !/stroke|cycle|冲程/i.test(w))) && put(j, "engine", v)); // "Engine Type: 4-stroke diesel" names no model
+      else if (ENGINE_LBL.test(L) && /brand|make|manufactur|品牌|厂家/i.test(L)) valsAt.forEach(([j, v]) => put(j, "engineBrand", v));
+      else if (ALT_LBL.test(L) && /brand|make|manufactur|品牌|厂家/i.test(L)) valsAt.forEach(([j, v]) => put(j, "altBrand", v));
+      else if (ALT_LBL.test(L) && !/power|output|efficien|insulat|protect|voltage|regulat|excit|bearing|winding|pitch|temp|speed|frequency|cool/i.test(L)) valsAt.forEach(([j, v]) => /\d/.test(v) && put(j, "alternator", v)); // a model has a digit: "| Alternator | Control system" is two headings
       // "Starting power: 1,4 kW" is the starter motor's, a heater's or a charger's power is its own: not the genset's.
       else if (OUT_LINE(L)) {
         const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated";
@@ -1133,7 +1226,7 @@
         // Output Power (kW) | 240" under "| 发动机 | 参", shanhua; L1-B8) is the engine's, not the set's. Only after such a heading:
         // two-column PDFs set "Engine" before lines of the set ("| Stand by Power | 22KVA/18KW", aosif), so a plain heading is no sign.
         if (part === "engine" && splitHead && /\bkw\b/i.test(L) && !/kva/i.test(L + " " + vals.join(" ")) && vals.length === 1 && /^\d+(\.\d+)?$/.test(vals[0])) { note("công suất kW ghi dưới mục động cơ, không là công suất tổ máy", l); continue; }
-        vals.forEach((v, j) => {
+        valsAt.forEach(([j, v]) => {
           const both = String(v).match(/(\d+(?:[.,]\d+)?)\s*(kva|kw)\s*[/／]\s*(\d+(?:[.,]\d+)?)\s*(kva|kw)/i);
           if (both) {
             const a = fnum(both[1]), b = fnum(both[3]); if (!(a > 0) || !(b > 0)) return;
@@ -1166,8 +1259,8 @@
             if (p) merge(j, kind, p);
           }
         });
-      } else if (engineModel && /^(model|model\s*series|models?|型号)$/.test(bare)) vals.forEach((v, j) => isCode(v) && !badCol.has(j) && put(j, "engine", v));
-      else if (/^(genset\s*)?model|机组型号|型号$/i.test(L) && !ENGINE_LBL.test(L) && !ALT_LBL.test(L)) vals.forEach((v, j) => isCode(v) && put(j, "genset", v));
+      } else if (engineModel && /^(model|model\s*series|models?|型号)$/.test(bare)) valsAt.forEach(([j, v]) => isCode(v) && !badCol.has(j) && put(j, "engine", v));
+      else if (/^(genset\s*)?model|机组型号|型号$/i.test(L) && !ENGINE_LBL.test(L) && !ALT_LBL.test(L)) valsAt.forEach(([j, v]) => isCode(v) && put(j, "genset", v));
     }
     // A page that lists several products takes the first line of each label, so a rating can come from another product
     // (hosem "Buy 500kva diesel generator": "Prime Power 500kVA" with "Standby Power 22kW"). When the kVA of one rating and
@@ -1993,7 +2086,8 @@
         // "Engine Model: X" lines of related products after a page's own table (acepow) has none.
         const multiEng = !engSplit && famKinds.size >= 2 && eStarts.some((i, k) => k > 0 && (eStarts[k + 1] ?? t.rows.length) - i - 1 >= 3 && !eStarts.slice(0, k).some((j) => engLine(t.rows[j]) === engLine(t.rows[i])));
         const blocks = sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
-        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
+        const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
+        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
           // The alternator's "Model" of a section sheet repeating the genset's ("型号 | 30GF" under 发电机参数, chenxing): no alternator.
