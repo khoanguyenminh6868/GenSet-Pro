@@ -18,19 +18,22 @@ test("Chỉ GET; part / fields / has / ids sai thì 400; thiếu token thì 401 
   assert.equal((await call(await fresh("specstd.js"), mkReq({ method: "POST", query: { part: "engine", fields: "cylinders" } }))).statusCode, 405);
   for (const query of [{ part: "x", fields: "cylinders" }, { part: "engine" }, { part: "engine", fields: "Cylinders" }, { part: "engine", fields: "a,a" },
     { part: "engine", fields: "a->b" }, { part: "engine", fields: "cylinders", has: "bore_stroke" }, { part: "engine", fields: "cylinders", ids: "engine:X" }, { part: "engine", fields: "cylinders", from: "100001" },
-    { part: "engine", fields: Array.from({ length: 31 }, (_, i) => `f${i}`).join(",") }]) assert.equal((await get(query)).statusCode, 400, JSON.stringify(query));
+    { part: "engine", fields: Array.from({ length: 45 }, (_, i) => `f${i}`).join(",") }]) assert.equal((await get(query)).statusCode, 400, JSON.stringify(query));
   assert.equal((await get({ part: "engine", fields: "cylinders" }, null)).statusCode, 401);
   assert.equal(reads().length, 0);
 });
 
-test("Bộ điều khiển: 28 trường của nhóm Thông số, không `has`, nhận một lượt (man-thong-so-bdk)", async () => {
+test("Bộ điều khiển: 41 trường của nhóm Thông số (28 + 13 khối Bảo vệ, hiển thị), không `has`, nhận một lượt (man-thong-so-bdk, bdk-web-a)", async () => {
   const fields = ["usb", "rs232", "rs485", "ethernet", "can", "modbus_rtu", "modbus_tcp", "snmp", "remote_monitoring", "dc_supply", "front_ip", "operating_temp", "dimensions", "measure_voltage",
-    "measure_frequency", "measure_current", "accuracy", "auto_start_stop", "mains_failure", "remote_start", "scheduler", "ecu_support", "synchronising", "load_sharing", "load_demand", "dead_bus", "data_logging", "plc"];
-  assert.equal(fields.length, 28);
-  rows = [{ id: "controller:DSE7320", hash: "h", model: "DSE7320", make: null, f_usb: [{ value: true, suppliers: 1, raw: "x", ids: ["a"] }], f_plc: null }];
+    "measure_frequency", "measure_current", "accuracy", "auto_start_stop", "mains_failure", "remote_start", "scheduler", "ecu_support", "synchronising", "load_sharing", "load_demand", "dead_bus", "data_logging", "plc",
+    "protections", "prot_overcurrent", "prot_earth_fault", "prot_reverse_power", "prot_mains_decoupling", "emergency_stop", "alarms", "display", "languages", "event_log", "io", "max_sets", "ul"];
+  assert.equal(fields.length, 41);
+  rows = [{ id: "controller:DSE7320", hash: "h", model: "DSE7320", make: null, f_usb: [{ value: true, suppliers: 1, raw: "x", ids: ["a"] }], f_plc: null,
+    f_max_sets: [{ value: 32, cond: { application: "Island power management" }, suppliers: 1, raw: "x", src: { n: 1 } }], f_io: [{ value: { kind: "digital_in", count: 8 }, suppliers: 1, raw: "x" }] }];
   const r = await get({ part: "controller", fields: fields.join(",") });
   assert.equal(r.statusCode, 200);
-  assert.deepEqual(r.jsonBody, [{ id: "controller:DSE7320", key: "DSE7320", hash: "h", model: "DSE7320", make: null, fields: { usb: [{ value: true, suppliers: 1 }] } }]);
+  assert.deepEqual(r.jsonBody, [{ id: "controller:DSE7320", key: "DSE7320", hash: "h", model: "DSE7320", make: null, fields: { usb: [{ value: true, suppliers: 1 }],
+    max_sets: [{ value: 32, cond: { application: "Island power management" }, suppliers: 1 }], io: [{ value: { kind: "digital_in", count: 8 }, suppliers: 1 }] } }]);
 });
 
 test("Truy vấn: chỉ các trường xin, bỏ doc gone, lọc has phía máy chủ, theo id, trang 1000; token của thành viên + khoá anon", async () => {
