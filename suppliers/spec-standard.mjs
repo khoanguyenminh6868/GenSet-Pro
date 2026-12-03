@@ -553,7 +553,9 @@ function brandFields(bag, e) {
 //   kiện với một dòng tờ hãng và khác kVA / kW thì bỏ; dòng bản chép không có dòng tờ hãng cùng điều kiện, hay cùng số, giữ.
 // - Gộp làm tròn: hai dòng cùng điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp nhiệt, cuộn dây chung ít nhất một số), cùng kVA,
 //   kW lệch ≤ 1 % (so với số lớn hơn): bỏ dòng có kW ghi ÍT chữ số hơn (đếm chữ số nguồn ghi: `kWText` của tờ Stamford, "409.6" > "410");
-//   ghi cùng số chữ số thì giữ cả hai (không có luật chọn).
+//   ghi cùng số chữ số thì giữ số của Ratings Book n2001 (`RATING_BOOK`), không có Ratings Book thì giữ cả hai (Khoa chốt 02/12/2026).
+//   KHÔNG gộp khi dòng bị bỏ có hiệu suất mà dòng giữ không có (Khoa chốt 02/12/2026: giữ số hiệu suất có nguồn; hai dòng ở lại
+//   thành nhóm "cùng điều kiện, khác số"; gồm HCI634K 904 ↔ 908.0).
 // - `raw`: dòng model của Ratings Book (phần tử cuối của `lines`, bắt đầu bằng tên model) khi có; còn lại dòng đầu tiên chứa số kVA.
 export const RATING_COPY_OVER = [
   { copy: { id: "gfe-power", n: [1025] }, maker: { id: "leroy-somer-fuzhou", n: [1018, 1020] },
@@ -565,6 +567,9 @@ const wdgSet = (w) => (w == null ? null : /\(/.test(w) ? [w] : String(w).split("
 export const windingMeets = (a, b) => { const x = wdgSet(a), y = wdgSet(b); return !x || !y || x.some((w) => y.includes(w)); };
 const ratingCond = (x) => stable([x.hz ?? null, x.volt ?? null, x.phase ?? null, x.duty == null ? null : /standb/i.test(x.duty) ? "standby" : "continuous", x.conn ?? null, x.rise ?? null]);
 const digitsOf = (x) => (String(x.kWText ?? x.kW).match(/\d/g) || []).length;
+// Ratings Book của Stamford (stamford-avk-china n2001): hoà chữ số thì giữ số của nó (Khoa chốt 02/12/2026).
+export const RATING_BOOK = { id: "stamford-avk-china", n: 2001 };
+const isBook = (x) => x.supplierId === RATING_BOOK.id && x.n === RATING_BOOK.n;
 export function ratingRows(list) {
   const rows = (list || []).slice();
   const inPair = (x, side) => side.id === x.supplierId && side.n.includes(x.n);
@@ -577,7 +582,9 @@ export function ratingRows(list) {
   for (const x of left) {
     if (x.kVA == null || x.kW == null) continue;
     if (left.some((y) => y !== x && y.kVA === x.kVA && y.kW != null && y.kW !== x.kW && ratingCond(y) === ratingCond(x) && windingMeets(y.winding, x.winding)
-      && Math.abs(y.kW - x.kW) <= 0.01 * Math.max(y.kW, x.kW) && digitsOf(y) > digitsOf(x))) roundDrop.add(x);
+      && Math.abs(y.kW - x.kW) <= 0.01 * Math.max(y.kW, x.kW)
+      && (digitsOf(y) > digitsOf(x) || (digitsOf(y) === digitsOf(x) && isBook(y) && !isBook(x)))
+      && !(x.eff != null && y.eff == null))) roundDrop.add(x);
   }
   return { rows: left.filter((x) => !roundDrop.has(x)), copyDrop: [...copyDrop], roundDrop: [...roundDrop] };
 }

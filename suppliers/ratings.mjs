@@ -40,8 +40,13 @@ export function stamfordRatings(text) {
   // Technical Data Sheet", "| Winding 14 / 0.8 Power | Factor" (the "/ 0.8" is the power factor, not a winding), "| Hz | Winding
   // 311" (Wintpower curve pages) → "311", "311/312", "311/711", "07", "12", "14" (spaces around "/" taken out). The nearest such
   // line above the block, else the first in the sheet (as modelAt). A sheet that names no winding (WT734C) → null.
-  const WDG = /(?:-\s*Winding|Wdg\.|^\|?\s*[A-Z][A-Z0-9/-]*\d[A-Z0-9/-]*\s+Winding|\|\s*Winding|\|\s*WDG)\s*(\d+(?:\s*\/\s*\d+(?![.\d]))*)\b/i;
-  const wdgOf = (l) => { const m = String(l).match(WDG); return m ? m[1].replace(/\s+/g, "") : null; };
+  // "N and M" (HCI634K n1070: "HCI634K - Winding 311 and 312", "| Winding 311 | and 312 | 0.8 Power Factor") → "311/312", both
+  // windings (sửa #1315, soát 03/12/2026 lỗi A). A line that is only "WINDING 312" / "Winding 312" (WT734C wintpower n1015, lỗi C)
+  // is a title too; "ends (Winding 312) or 12 ends (Winding 311)" (prose) is not.
+  const NUM = String.raw`(\d+(?:(?:\s*\/\s*|\s*\|?\s*and\s*\|?\s*)\d+(?![.\d]))*)`;
+  const WDG = new RegExp(String.raw`(?:-\s*Winding|Wdg\.|^\|?\s*[A-Z][A-Z0-9/-]*\d[A-Z0-9/-]*\s+Winding|\|\s*Winding|\|\s*WDG)\s*${NUM}\b`, "i");
+  const WDG_LINE = new RegExp(String.raw`^\s*Winding\s+${NUM}\s*$`, "i");
+  const wdgOf = (l) => { const m = String(l).match(WDG) || String(l).match(WDG_LINE); return m ? m[1].replace(/\s*\|?\s*and\s*\|?\s*/gi, "/").replace(/\s+/g, "") : null; };
   const windingAt = (i) => {
     for (let j = i - 1; j >= 0 && j >= i - 4; j--) { const w = wdgOf(L[j]); if (w) return w; }
     for (let k = 2; k < L.length; k++) { const w = wdgOf(L[k]); if (w) return w; }

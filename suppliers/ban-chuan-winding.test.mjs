@@ -38,7 +38,12 @@ test("tờ riêng: cuộn dây từ tiêu đề; '/ 0.8 Power Factor' không ph�
   assert.deepEqual(w("stamford-avk-china", 1021), ["311/312"]); // "S6L1D-C4 Wdg.311/312"
   assert.deepEqual(w("stamford-avk-china", 1065), ["12"]); // "| LV 804 S | WDG 12 - Technical Data Sheet"
   assert.deepEqual(w("stamford-avk-china", 1055), ["311/711"]); // "S1L2-J Winding 311 / 711"
-  assert.deepEqual(w("wintpower", 1015), [null]); // WT734C: tờ không ghi cuộn dây
+  // Sửa #1315 (soát 03/12/2026): "HCI634K - Winding 311 and 312" / "| Winding 311 | and 312 | 0.8 Power Factor" là HAI cuộn dây (lỗi A);
+  // WT734C chỉ ghi "WINDING 312" trên một dòng riêng (lỗi C, trước đọc null); "ends (Winding 312) or 12 ends (Winding 311)" là câu, không đọc.
+  assert.deepEqual(w("stamford-avk-china", 1070), ["311/312"]);
+  assert.equal(stamfordRatings(src("stamford-avk-china", 1070)).length, 32); // số dòng không đổi, chỉ cột cuộn dây
+  assert.deepEqual(w("wintpower", 1015), ["312"]);
+  assert.equal(windingMeets("311/312", "311/312/12"), true);
   const k = stamfordRatings(src("stamford-avk-china", 1049)).find((x) => x.hz === 50 && x.volt === 400 && x.rise === "150/40°C");
   assert.deepEqual([k.kVA, k.kW, k.kWText], [512, 410, "410"]);
 });
@@ -58,16 +63,31 @@ test("tờ hãng thắng bản chép: chỉ cặp liệt kê, chỉ dòng cùng 
   assert.deepEqual(ratingRows([{ ...ls, supplierId: "x" }, gfeBad]).copyDrop, []);
 });
 
-test("gộp làm tròn: cùng kVA, kW lệch ≤ 1 %, giữ số ghi nhiều chữ số hơn; cùng số chữ số hay khác cuộn dây thì giữ cả hai", () => {
+test("gộp làm tròn: cùng kVA, kW lệch ≤ 1 %, giữ số ghi nhiều chữ số hơn; hoà thì Ratings Book; dòng bỏ có hiệu suất thì không gộp", () => {
   const book = row({ n: 2001, kW: 409.6, kWText: "409.6", winding: "311/312/12" }), sheet = row({ n: 1049, kW: 410, kWText: "410", eff: 93.7, winding: "311" });
   let r = ratingRows([sheet, book]);
-  assert.deepEqual(r.rows, [book]);
-  assert.deepEqual(r.roundDrop, [sheet]);
-  // "908.0" (Ratings Book) và "904" (tờ riêng): 0,44 %, bốn chữ số thắng ba.
+  assert.deepEqual(r.rows, [sheet, book]); // tờ riêng có hiệu suất 93.7, Ratings Book không ghi: KHÔNG gộp (Khoa chốt 02/12/2026)
+  assert.deepEqual(r.roundDrop, []);
+  r = ratingRows([{ ...sheet, eff: null }, book]);
+  assert.deepEqual(r.rows, [book]); // không hiệu suất: gộp, giữ số nhiều chữ số hơn
+  assert.equal(r.roundDrop.length, 1);
+  // Dòng giữ cũng có hiệu suất: vẫn gộp.
+  assert.equal(ratingRows([sheet, { ...book, eff: 93.8 }]).rows.length, 1);
+  // "908.0" (Ratings Book) và "904" (tờ riêng, hiệu suất 95.5): HCI634K, không gộp vì hiệu suất; không hiệu suất thì 908 thắng.
+  r = ratingRows([row({ kVA: 1135, kW: 904, kWText: "904", eff: 95.5 }), row({ n: 2001, supplierId: "stamford-avk-china", kVA: 1135, kW: 908, kWText: "908.0" })]);
+  assert.deepEqual(r.rows.map((x) => x.kW), [904, 908]);
   r = ratingRows([row({ kVA: 1135, kW: 904, kWText: "904" }), row({ kVA: 1135, kW: 908, kWText: "908.0" })]);
   assert.deepEqual(r.rows.map((x) => x.kW), [908]);
-  // Cùng số chữ số ("10.5" và "10.4"): không có luật chọn, giữ cả hai.
+  // Cùng số chữ số ("10.5" và "10.4"): giữ số của Ratings Book n2001 (Khoa chốt 02/12/2026); không có Ratings Book thì giữ cả hai.
   assert.equal(ratingRows([row({ kVA: 13.1, kW: 10.5, kWText: "10.5" }), row({ kVA: 13.1, kW: 10.4, kWText: "10.4" })]).rows.length, 2);
+  const bk = row({ supplierId: "stamford-avk-china", n: 2001, kVA: 13.1, kW: 10.4, kWText: "10.4" });
+  assert.deepEqual(ratingRows([row({ supplierId: "stamford-avk-china", n: 1005, kVA: 13.1, kW: 10.5, kWText: "10.5" }), bk]).rows, [bk]);
+  assert.deepEqual(ratingRows([bk, row({ kVA: 13.1, kW: 10.5, kWText: "10.5" })]).rows, [bk]);
+  // Hoà chữ số mà tờ riêng có hiệu suất: không gộp.
+  assert.equal(ratingRows([row({ kVA: 13.1, kW: 10.5, kWText: "10.5", eff: 88 }), bk]).rows.length, 2);
+  // Ratings Book số ít chữ số hơn: tờ riêng thắng như cũ (luật chữ số trước luật nguồn).
+  const bk2 = row({ supplierId: "stamford-avk-china", n: 2001, kW: 410, kWText: "410" });
+  assert.deepEqual(ratingRows([bk2, row({ kW: 409.6, kWText: "409.6" })]).rows.map((x) => x.kW), [409.6]);
   // Lệch > 1 %, khác kVA, khác điều kiện, khác cuộn dây: không gộp.
   assert.equal(ratingRows([row({ kW: 400, kWText: "400" }), row({ kW: 409.6, kWText: "409.6" })]).rows.length, 2);
   assert.equal(ratingRows([row({ kVA: 513, kWText: "410" }), row({ kW: 409.6, kWText: "409.6" })]).rows.length, 2);
