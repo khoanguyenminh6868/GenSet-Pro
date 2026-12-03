@@ -1,0 +1,90 @@
+loai	ket_luan	doc	nguon	hz	dien_ap	che_do	cap_nhiet	kva/kw	cuon_day	chi_tiet	dong_con_lai
+copyDrop	DUNG	TAL049C	gfe-power#1025	60	380	continuous	F:105K Continuous/ 40°C	735/588		maker-khac-so=1	740/592[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049C	gfe-power#1025	60	416	continuous	F:105K Continuous/ 40°C	805/644		maker-khac-so=1	810/648[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049C	gfe-power#1025	60	440	continuous	F:105K Continuous/ 40°C	850/680		maker-khac-so=1	855/684[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049C	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	925/740		maker-khac-so=1	935/748[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049C	gfe-power#1025	60	440	standby	H:150K Stand-by/ 40°C	1000/800		maker-khac-so=1	995/796[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049C	gfe-power#1025	60	480	standby	H:150K Stand-by/ 40°C	1090/872		maker-khac-so=1	1085/868[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049B	gfe-power#1025	60	380	continuous	F:105K Continuous/ 40°C	655/524		maker-khac-so=1	660/528[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049B	gfe-power#1025	60	416	continuous	F:105K Continuous/ 40°C	715/572		maker-khac-so=1	725/580[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049B	gfe-power#1025	60	440	continuous	F:105K Continuous/ 40°C	760/608		maker-khac-so=1	765/612[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049B	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	825/660		maker-khac-so=1	835/668[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL046D	gfe-power#1025	50	440	continuous	F:105K Continuous/ 40°C	216/173		maker-khac-so=1	217/174[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046D	gfe-power#1025	50	380	standby	H:150K Stand-by/ 40°C	254/204		maker-khac-so=1	254/203[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046D	gfe-power#1025	50	440	standby	H:163K Stand-by/ 27°C	261/209		maker-khac-so=1	262/210[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046D	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	284/227		maker-khac-so=1	285/228[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046D	gfe-power#1025	60	480	standby	H:150K Stand-by/ 40°C	331/265		maker-khac-so=1	332/266[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	50	440	standby	H:163K Stand-by/ 27°C	313/250		maker-khac-so=1	314/251[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	50		standby	H:163K Stand-by/ 27°C	200/160		maker-khac-so=1	198/158[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60	480	continuous	H:125K Continuous/ 40°C	375/300		maker-khac-so=1	360/288[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	337/270		maker-khac-so=1	328/262[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60		continuous	F:105K Continuous/ 40°C	180/144		maker-khac-so=1	182/146[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60	480	standby	H:150K Stand-by/ 40°C	395/316		maker-khac-so=1	382/306[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60		standby	H:150K Stand-by/ 40°C	210/168		maker-khac-so=1	212/170[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60	380	standby	H:163K Stand-by/ 27°C	319/255		maker-khac-so=1	320/256[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60	440	standby	H:163K Stand-by/ 27°C	375/300		maker-khac-so=1	374/299[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60	480	standby	H:163K Stand-by/ 27°C	412/330		maker-khac-so=1	400/320[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046F	gfe-power#1025	60		standby	H:163K Stand-by/ 27°C	218/174		maker-khac-so=1	220/176[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	50	440	continuous	H:125K Continuous/ 40°C	347/277		maker-khac-so=1	347/278[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	50	380	continuous	F:105K Continuous/ 40°C	319/255		maker-khac-so=1	318/254[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	50		standby	H:150K Stand-by/ 40°C	225/180		maker-khac-so=1	223/178[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	50	440	standby	H:163K Stand-by/ 27°C	380/304		maker-khac-so=1	382/306[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	60	480	continuous	H:125K Continuous/ 40°C	456/365		maker-khac-so=1	438/350[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	415/332		maker-khac-so=1	399/319[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	60	480	standby	H:150K Stand-by/ 40°C	483/386		maker-khac-so=1	464/371[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	60		standby	H:150K Stand-by/ 40°C	250/200		maker-khac-so=1	245/196[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046H	gfe-power#1025	60	480	standby	H:163K Stand-by/ 27°C	502/402		maker-khac-so=1	480/384[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL049D	gfe-power#1025	60	380	continuous	F:105K Continuous/ 40°C	815/652		maker-khac-so=1	825/660[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049D	gfe-power#1025	60	416	continuous	F:105K Continuous/ 40°C	895/716		maker-khac-so=1	900/720[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049D	gfe-power#1025	60	440	continuous	F:105K Continuous/ 40°C	940/752		maker-khac-so=1	950/760[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049D	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	1025/820		maker-khac-so=1	1035/828[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049E	gfe-power#1025	60	380	continuous	F:105K Continuous/ 40°C	891/713		maker-khac-so=1	900/720[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049E	gfe-power#1025	60	416	continuous	F:105K Continuous/ 40°C	975/780		maker-khac-so=1	985/788[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049E	gfe-power#1025	60	440	continuous	F:105K Continuous/ 40°C	1031/825		maker-khac-so=1	1045/836[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049E	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	1125/900		maker-khac-so=1	1140/912[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049E	gfe-power#1025	60	380	standby	H:150K Stand-by/ 40°C	1049/839		maker-khac-so=1	1050/840[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL049E	gfe-power#1025	60	416	standby	H:150K Stand-by/ 40°C	1148/918		maker-khac-so=1	1150/920[null]eff=null@leroy-somer-fuzhou#1020
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	380	continuous	F:105K Continuous/ 40°C	300/240		maker-khac-so=1	296/237[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	400	continuous	F:105K Continuous/ 40°C	300/240		maker-khac-so=1	296/237[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	415	continuous	F:105K Continuous/ 40°C	300/240		maker-khac-so=1	296/237[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	440	standby	H:150K Stand-by/ 40°C	327/262		maker-khac-so=1	328/262[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	380	standby	H:163K Stand-by/ 27°C	360/286		maker-khac-so=1	360/288[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	400	standby	H:163K Stand-by/ 27°C	360/286		maker-khac-so=1	360/288[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	50	415	standby	H:163K Stand-by/ 27°C	360/286		maker-khac-so=1	360/288[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	60	480	continuous	F:105K Continuous/ 40°C	370/296		maker-khac-so=1	369/295[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	60		continuous	F:105K Continuous/ 40°C	195/156		maker-khac-so=1	196/157[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	60	480	standby	H:150K Stand-by/ 40°C	431/345		maker-khac-so=1	430/344[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	60		standby	H:150K Stand-by/ 40°C	227/182		maker-khac-so=1	228/182[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046G	gfe-power#1025	60		standby	H:163K Stand-by/ 27°C	236/189		maker-khac-so=1	237/190[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046C	gfe-power#1025	50	440	continuous	F:105K Continuous/ 40°C	200/160		maker-khac-so=1	199/159[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046C	gfe-power#1025	50	440	standby	H:163K Stand-by/ 27°C	240/192		maker-khac-so=1	241/193[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046C	gfe-power#1025	60	416	continuous	F:105K Continuous/ 40°C	227/182		maker-khac-so=1	228/182[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046C	gfe-power#1025	60	416	standby	H:150K Stand-by/ 40°C	264/211		maker-khac-so=1	265/212[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046C	gfe-power#1025	60	416	standby	H:163K Stand-by/ 27°C	274/219		maker-khac-so=1	275/220[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046E	gfe-power#1025	60		continuous	F:105K Continuous/ 40°C	165/132		maker-khac-so=1	166/133[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046E	gfe-power#1025	60	480	standby	H:150K Stand-by/ 40°C	364/291		maker-khac-so=1	365/292[null]eff=null@leroy-somer-fuzhou#1018
+copyDrop	DUNG	TAL046E	gfe-power#1025	60		standby	H:150K Stand-by/ 40°C	192/154		maker-khac-so=1	193/154[null]eff=null@leroy-somer-fuzhou#1018
+roundDrop	DUNG	HCI544C	stamford-avk-china#1049	50	380	standby	150/40°C	478/382	311	giu=382.4 bo-kwText=382 chu-so=3 lech=0.10% eff-mat=93.8	478/382.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544C	stamford-avk-china#1049	50	400	standby	150/40°C	512/410	311	giu=409.6 bo-kwText=410 chu-so=3 lech=0.10% eff-mat=93.7	512/409.6[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544C	stamford-avk-china#1049	50	415	standby	150/40°C	478/382	311	giu=382.4 bo-kwText=382 chu-so=3 lech=0.10% eff-mat=94.2	478/382.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544E	stamford-avk-china#1010	50	380	standby	150/40°C	636/509	311	giu=508.8 bo-kwText=509 chu-so=3 lech=0.04% eff-mat=94.5	636/508.8[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544E	stamford-avk-china#1010	50	415	standby	150/40°C	636/509	311	giu=508.8 bo-kwText=509 chu-so=3 lech=0.04% eff-mat=94.8	636/508.8[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544E	stamford-avk-china#1010	50	440	standby	150/40°C	636/509	311	giu=508.8 bo-kwText=509 chu-so=3 lech=0.04% eff-mat=95	636/508.8[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544F	stamford-avk-china#1050	50	380	standby	163/27°C	738/590	311	giu=590.4 bo-kwText=590 chu-so=3 lech=0.07% eff-mat=94.4	738/590.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544F	stamford-avk-china#1050	50	400	standby	163/27°C	738/590	311	giu=590.4 bo-kwText=590 chu-so=3 lech=0.07% eff-mat=94.6	738/590.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI544F	stamford-avk-china#1050	50	415	standby	163/27°C	738/590	311	giu=590.4 bo-kwText=590 chu-so=3 lech=0.07% eff-mat=94.8	738/590.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	50	400	continuous	105/40°C	1018/814	311	giu=814.4 bo-kwText=814 chu-so=3 lech=0.05% eff-mat=95.7	1018/814.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	50	400	continuous	125/40°C	1135/904	311	giu=908 bo-kwText=904 chu-so=3 lech=0.44% eff-mat=95.5	1135/908[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	416	continuous	105/40°C	1188/950	311	giu=950.4 bo-kwText=950 chu-so=3 lech=0.04% eff-mat=95.6	1188/950.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	440	continuous	105/40°C	1238/990	311	giu=990.4 bo-kwText=990 chu-so=3 lech=0.04% eff-mat=95.6	1238/990.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	480	continuous	105/40°C	1313/1050	311	giu=1050.4 bo-kwText=1050 chu-so=4 lech=0.04% eff-mat=95.7	1313/1050.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	440	continuous	125/40°C	1338/1070	311	giu=1070.4 bo-kwText=1070 chu-so=4 lech=0.04% eff-mat=95.5	1338/1070.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	460	continuous	125/40°C	1388/1110	311	giu=1110.4 bo-kwText=1110 chu-so=4 lech=0.04% eff-mat=95.5	1388/1110.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	480	continuous	125/40°C	1438/1150	311	giu=1150.4 bo-kwText=1150 chu-so=4 lech=0.03% eff-mat=95.5	1438/1150.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	440	standby	150/40°C	1413/1130	311	giu=1130.4 bo-kwText=1130 chu-so=4 lech=0.04% eff-mat=95.3	1413/1130.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	460	standby	150/40°C	1469/1175	311	giu=1175.2 bo-kwText=1175 chu-so=4 lech=0.02% eff-mat=95.4	1469/1175.2[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	440	standby	163/27°C	1463/1170	311	giu=1170.4 bo-kwText=1170 chu-so=4 lech=0.03% eff-mat=95.2	1463/1170.4[311/312/12]eff=null@stamford-avk-china#2001
+roundDrop	DUNG	HCI634K	stamford-avk-china#1070	60	460	standby	163/27°C	1519/1215	311	giu=1215.2 bo-kwText=1215 chu-so=4 lech=0.02% eff-mat=95.3	1519/1215.2[311/312/12]eff=null@stamford-avk-china#2001
+loi-cuon-day	SAI	HCI634K	stamford-avk-china#1070	50/60	*	*	*	20 dong	311	nguon ghi 'Winding 311 and 312' (dong 4, 206), nhanh doc '311'	
+loi-cuon-day	SAI(chua len man)	WT734C	wintpower#1015	50/60	*	*	*	32 dong doc	null	nguon ghi 'WINDING 312' (dong 60) va 'Winding 312' (dong 119, 126, 131); WT734C chua co doc trong danh muc	
+gop-khong-phai-lam-tron	SAI	HCI634K	stamford-avk-china#1070	50	400	continuous	125/40°C	1135/904	311	904 khong phai so lam tron cua 908.0 (1135 x 0,8 = 908); hai so khac nhau ma bi bo, hieu suat 95.5 mat	Book n2001 1135/908.0
