@@ -1,0 +1,6 @@
+model	truong	gia_tri	ncc	n	dong	dong_nguon	de_muc_nguon	soat	ghi_chu
+EASYGEN3100	protections	"Mains Protection: Over/under frequency (ANSI 81O/U)"	woodward	1003	103	|  | Over/under frequency (ANSI 81O/U)	Mains Protection (Generator Decoupling) (dòng 100)	đúng	phía lưới, Khoa câu 2
+EASYGEN3100	protections	"Mains Protection: Phase Sequence (ANSI 47)"	woodward	1003	102	|  | Phase Sequence (ANSI 47)	Mains Protection (Generator Decoupling) (dòng 100)	đúng	phía lưới, Khoa câu 2
+EASYGEN3100	protections	"Mains Protection: Phase shift (ANSI 78)"	woodward	1003	101	|  | Phase shift (ANSI 78)	Mains Protection (Generator Decoupling) (dòng 100)	đúng	phía lưới, Khoa câu 2
+HGM9510N	protections	"Loss of Speed Signal"	smartgen	1005	911	| 3 | Loss of Speed Signal | When the controller detects the genset speed is 0, it shall issue an	5.5 SAFETY TRIP AND STOP ALARMS (dòng 907)	đúng	Khoa câu 1; trùng giá trị đã có từ SHUTDOWN dòng 1026
+HGM9530N	protections	"Loss of Speed Signal"	smartgen	1005	911	| 3 | Loss of Speed Signal | When the controller detects the genset speed is 0, it shall issue an	5.5 SAFETY TRIP AND STOP ALARMS (dòng 907)	đúng	Khoa câu 1; trùng giá trị đã có từ SHUTDOWN dòng 1026
