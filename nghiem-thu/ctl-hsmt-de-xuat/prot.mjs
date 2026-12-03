@@ -1,0 +1,22 @@
+import fs from "fs";
+export const PROT=[
+ ["ap_cao_thap",/(qu[áa]|cao|th[ấa]p|v[ưư][ợo]t)\s*(\/\s*(cao|th[ấa]p)\s*)?(đi[ệe]n\s*)?[áa]p(?!\s*(su[ấa]t|l[ựu]c))|đi[ệe]n\s*[áa]p\s*(\S+\s*){0,3}(cao|th[ấa]p)|over\s*-?voltage|under\s*-?voltage/i],
+ ["tan_so",/t[ầa]n\s*s[ốo]\s*(\S+\s*){0,3}(cao|th[ấa]p)|(cao|th[ấa]p|qu[áa])\s*(\/\s*(cao|th[ấa]p)\s*)?t[ầa]n\s*s[ốo]|over\s*-?freq|under\s*-?freq/i],
+ ["qua_toc",/qu[áa]\s*t[ốo]c|v[ưư][ợo]t\s*t[ốo]c|t[ốo]c\s*đ[ộo]\s*(\S+\s*){0,3}cao|overspeed|th[ấa]p\s*t[ốo]c|d[ưư][ớo]i\s*t[ốo]c/i],
+ ["ap_dau_thap",/[áa]p\s*(su[ấa]t|l[ựu]c)\s*(d[ầa]u|nh[ớo]t)|oil\s*pressure/i],
+ ["nhiet_nuoc_cao",/nhi[ệe]t\s*đ[ộo]\s*(n[ưư][ớo]c|đ[ộo]ng\s*c[ơo]|l[àa]m\s*m[áa]t)|coolant\s*temp|water\s*temp/i],
+ ["qua_tai",/qu[áa]\s*t[ảa]i|v[ưư][ợo]t\s*c[ôo]ng\s*su[ấa]t|overload/i],
+ ["qua_dong",/qu[áa]\s*d[òo]ng|over\s*-?current/i],
+ ["ngan_mach",/ng[ắa]n\s*m[ạa]ch|short\s*circuit/i],
+ ["cong_suat_nguoc",/(c[ôo]ng\s*su[ấa]t|ph[áa]t)\s*(\S+\s*){0,2}ng[ưư][ợo]c|reverse\s*power/i],
+ ["cham_dat",/ch[ạa]m\s*đ[ấa]t|earth\s*fault|ground\s*fault|r[òo]\s*(đi[ệe]n|r[ỉi])/i],
+ ["mat_lech_pha",/m[ấa]t\s*pha|l[ệe]ch\s*pha|th[ứu]\s*t[ựu]\s*pha|sai\s*l[ệe]ch\s*đi[ệe]n\s*[áa]p|m[ấa]t\s*c[âa]n\s*b[ằa]ng|unbalance|phase\s*(loss|sequence)/i],
+ ["muc_nhien_lieu",/m[ứu]c\s*nhi[êe]n\s*li[ệe]u|h[ếe]t\s*nhi[êe]n\s*li[ệe]u|d[ầa]u\s*th[ấa]p|fuel\s*level/i],
+ ["muc_nuoc",/m[ứu]c\s*n[ưư][ớo]c|thi[ếe]u\s*n[ưư][ớo]c|coolant\s*level/i],
+ ["ac_quy",/[ắa]c\s*-?\s*quy|acquy|accu|battery|s[ạa]c/i],
+ ["khoi_dong_hong",/kh[ởo]i\s*đ[ộo]ng\s*(kh[ôo]ng\s*(th[àa]nh|đ[ưư][ợo]c)|th[ấa]t\s*b[ạa]i|l[ỗo]i)|l[ỗo]i\s*kh[ởo]i\s*đ[ộo]ng|fail\s*to\s*(start|stop)|d[ừu]ng\s*kh[ôo]ng\s*th[àa]nh/i],
+ ["cam_bien_loi",/c[ảa]m\s*bi[ếe]n\s*(\S+\s*){0,4}(l[ỗo]i|h[ỏo]ng|s[ựu]\s*c[ốo]|đ[ứu]t)|(l[ỗo]i|h[ỏo]ng|s[ựu]\s*c[ốo])\s*c[ảa]m\s*bi[ếe]n|sensor\s*(fail|open)/i],
+ ["dung_khan",/d[ừu]ng\s*(m[áa]y\s*)?kh[ẩa]n|emergency\s*stop|e-?stop/i],
+ ["kich_tu",/k[íi]ch\s*t[ừu]|excitation/i],
+ ["ansi",/\bANSI\b|IEEE\s*C37/i],
+];
