@@ -1,0 +1,16 @@
+loai	ncc	so	dong	model	truong	gia_tri_hoac_de_muc	ghi_chu
+them	woodward	1003	101	EASYGEN3100	protections	Mains Protection: Phase shift (ANSI 78)	dưới "Mains Protection (Generator Decoupling)" (dòng 100); đúng luật
+them	woodward	1003	102	EASYGEN3100	protections	Mains Protection: Phase Sequence (ANSI 47)	dưới đề mục lưới; khác "Phase rotation (ANSI 47)" phía máy phát (dòng 91), tiền tố giữ hai giá trị riêng; đúng
+them	woodward	1003	103	EASYGEN3100	protections	Mains Protection: Over/under frequency (ANSI 81O/U)	dưới đề mục lưới; khác "Over/under frequency (ANSI 81 O/U)" phía máy phát (dòng 98); đúng
+khong-doc	woodward	1003	104-105	EASYGEN3100	-	Rate of change of frequency (ANSI 81 + ROCOF)	dòng cụt, đúng luật dòng trọn
+doi-nguon	smartgen	1005	1026->911	HGM9510N	protections	Loss of Speed Signal	cùng giá trị: 1026 "| 4 | Loss of Speed Signal" (SHUTDOWN) và 911 "| 3 | Loss of Speed Signal" (5.5 SAFETY TRIP AND STOP); bản chuẩn giữ dòng đầu; đúng
+doi-nguon	smartgen	1005	1026->911	HGM9530N	protections	Loss of Speed Signal	như trên
+de-muc	smartgen	1005	773	HGM9510N/9530N	alarms	5.3 BLOCK ALARMS	28 dòng đánh số (mục 30–57), mục 1–29 PDF mất tên (85 dòng, chỉ còn câu mô tả); mục đầu 30 > 3 → hết mục ngay; 0 giá trị
+de-muc	smartgen	1005	859	HGM9510N/9530N	protections	5.4 SAFETY TRIP ALARMS	3 dòng đánh số (34 MSC Too Few Sets, 55 Ground, 56 Ground), 27 câu mô tả; mục đầu 34 > 3; 0 giá trị
+de-muc	smartgen	1005	907	HGM9510N/9530N	protections	5.5 SAFETY TRIP AND STOP ALARMS	5 dòng đánh số (3 Loss of Speed Signal; 26/27/28 Flex.; 41 AIN24 Comm. Failure); nhận mục 3, 26 nhảy > 3 → hết; 1 giá trị (trùng SHUTDOWN)
+de-muc	smartgen	1011	1037	HGM9420N	alarms	6.2 BLOCK ALARMS	34 dòng đánh số (mục 24–65), mục 1–23 PDF mất tên; mục đầu 24 > 3; 0 giá trị
+khong-doc	smartgen	1006	1851	-	-	14.1 GSM SHORT MESSAGE ALARM	otherHeads; 0 mục đánh số trong đề mục
+khong-doc	smartgen	1008	1818	-	-	14.1 GSM SHORT MESSAGE ALARM	otherHeads; 0 mục đánh số
+khong-doc	smartgen	1012	1957	-	-	14.1GSM SHORT MESSAGE ALARM	otherHeads (không dấu cách sau số); 0 mục đánh số
+khong-doc	smartgen	1011	2892	-	-	20.1 SMS MESSAGE ALARM	otherHeads; 0 mục đánh số
+bay	smartgen	1011	1121	HGM9420N	-	| 57 | AIN16-M02	khớp NEXT_HEAD (số + chữ HOA) → sẽ cắt đề mục BLOCK nếu sau này nới luật "mục đầu ≤ 3"; hiện không ảnh hưởng
