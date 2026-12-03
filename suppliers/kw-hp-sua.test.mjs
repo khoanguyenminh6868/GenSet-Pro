@@ -71,8 +71,10 @@ test("ricardo: 10 dòng kw/hp/rpm đọc kW, HP, v/p; n103 nhãn kw/rpm giữ ng
     // nhãn "Rated" không nêu prime / standby: Gợi ý (enginePowerOf) vẫn không dùng số này như trước
     assert.equal(enginePowerOf(r), null);
   }
+  // n103 495ZD "36/49/1500" nhãn kw/rpm: từ 02/12/2026 (sua-gia-tri-sai-67) đọc 36 kW + 1500 rpm, số giữa không đơn vị (không hp).
   const r103 = R.find((r) => r.n === 103), x = norm(r103);
-  assert.ok(x.missing.includes("ambiguous"));
+  assert.equal(x.num, 36); assert.equal(x.unit, "kW"); assert.equal(x.cond.rpm, 1500); assert.equal(x.cond.hp, undefined);
+  assert.ok(!x.missing.includes("ambiguous"));
 });
 
 test("ricardo: tỉ số ngoài 1,30–1,37 thì giữ ambiguous", () => {

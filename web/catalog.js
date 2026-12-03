@@ -467,6 +467,13 @@
     [["| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127", "xi lanh + đường kính × hành trình 4-95×115"], ["| 排量(L) | 3.26 | 4.4", "dung tích 3.26"], ["| 润滑油容量(L) | 9 | 10 | 12", "dầu bôi trơn 9"]].map(([line, what]) => ({
       supplierId: "changchai", n: 2003, line, model: "4G33", cell: 0, khoa: "Khoa 02/12/2026 (đo lượt 17, CHANGCHAI_COT)",
       why: `[changchai n2003] ${what}: ô đầu của dòng ít ô hơn 6 động cơ, chỉ 4G33 (đứng đầu) nhận; 4G33TC… không nhận` })));
+  // sua-gia-tri-sai-67 (Khoa duyệt 02/12/2026, lỗi bộ đọc 2): bảng nhãn mà mỗi cột giá trị phủ NHIỀU ô model (dòng model "TG34YD | TG34YDS | TG41YD | TG41YDS"
+  // + dòng "Open | Silent | Open | Silent" nhưng chỉ 2 ô giá trị mỗi dòng): luật chung đưa ô thứ i cho model thứ i nên TG34YDS nhận cột của TG41. Danh sách
+  // TƯỜNG MINH (NCC + n + đúng các model của dòng model + nhóm cột); chỉ dòng có ĐÚNG số ô = số nhóm; dòng một ô (tần số, điện áp, pha) giữ như cũ.
+  const COLUMN_SPAN = [
+    { supplierId: "tecgen-fujian", n: 127, models: ["TG34YD", "TG34YDS", "TG41YD", "TG41YDS"], groups: [[0, 1], [2, 3]],
+      khoa: "Khoa 02/12/2026 (sua-gia-tri-sai-67)", why: "[tecgen-fujian n127] dòng tiêu đề phụ 'Open | Silent | Open | Silent': TG34YD + TG34YDS dùng cột giá trị 1, TG41YD + TG41YDS dùng cột 2" },
+  ];
   // A cell that is itself a label ("(瞬态电压偏差):", "Exciter Type") is not a value.
   // A cell that is only a fuel unit ("L/h", "L/hr", "L/H", "lph", "g/kWh", "gr/kWh", "g/kW.h", "升/小时"), read as written.
   const FUEL_UNIT_CELL = /^[(（]?\s*(gr?\s*\/\s*\(?\s*kw\s*[.·-]?\s*h\)?|l\s*\/\s*h(r|our)?|l\s*\/\s*jam|lph|lit(re|er)s?\s*\/\s*h(our)?|kg\s*\/\s*h|升\s*\/\s*小?时)\s*[)）]?$/i;
@@ -904,7 +911,7 @@
     }
     return out;
   }
-  function fromLabelTable(lines0, { bareModel = false, engineModel = false, note = () => {}, merged = [] } = {}) {
+  function fromLabelTable(lines0, { bareModel = false, engineModel = false, note = () => {}, merged = [], spans = [] } = {}) {
     // "| Engine Model: | 404A-22G1 | Alternator Model: | TAL-A40-F" (acepow): two "label: | value" pairs on one line are two
     // lines; read as one, the second label and its value became more values of the first (TAL-A40-F an engine).
     const lines = unpairDetails(lines0).flatMap((l) => { const c = cellsOf(l); return l !== undefined && c.length === 4 && /[:：]$/.test(c[0]) && /[:：]$/.test(c[2]) ? [`| ${c[0]} | ${c[1]}`, `| ${c[2]} | ${c[3]}`] : [l]; });
@@ -1012,6 +1019,9 @@
       if (!refCells) return raw.filter((v) => v && keep(v)).map((v, j) => [j, v]);
       if (sameCols(c)) return raw.map((v, p) => [p, v]).filter(([, v]) => v && keep(v));
       if (strict) { const f = fitOf(c); return f ? f.map((v, i) => [refCode[i], v]).filter(([, v]) => keep(v)) : []; }
+      // COLUMN_SPAN (sua-gia-tri-sai-67): a listed table whose value columns each cover several model columns (open / silent pairs).
+      const sp = spans.find((x) => x.models.length === refCells.length && x.models.every((m, p) => keyOf(refCells[p]) === keyOf(m)));
+      if (sp) { const kept = raw.filter((v) => v && keep(v)); if (kept.length === sp.groups.length) return kept.flatMap((v, i) => sp.groups[i].map((p) => [p, v])); }
       // As before: the i-th cell kept goes where the model line's i-th non-empty cell stands (past them, to no model's column).
       return raw.filter((v) => v && keep(v)).map((v, i) => [refFilled[i], v]).filter(([j]) => j != null);
     };
@@ -2087,7 +2097,8 @@
         const multiEng = !engSplit && famKinds.size >= 2 && eStarts.some((i, k) => k > 0 && (eStarts[k + 1] ?? t.rows.length) - i - 1 >= 3 && !eStarts.slice(0, k).some((j) => engLine(t.rows[j]) === engLine(t.rows[i])));
         const blocks = sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
         const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
-        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
+        const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
+        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
           // The alternator's "Model" of a section sheet repeating the genset's ("型号 | 30GF" under 发电机参数, chenxing): no alternator.
@@ -3905,8 +3916,47 @@
         why: `[vantek-jiangsu n105] hãng Yuchai lấy từ tên trang "玉柴发电机组-…", dòng ghi mã Volvo Penta ${line.split("|")[6].trim()} (≥ 8 NCC khác ghi Volvo Penta): bỏ hãng "tên trang" của dòng, không đoán hãng` })),
     ];
   })();
+  // sua-gia-tri-sai-67 (Khoa duyệt 02/12/2026 "1,2,3,4: có"; test `suppliers/sua-gia-tri-sai-67.test.mjs`, báo cáo `dieu-phoi\nghiem-thu\gia-tri-sai-67.md` +
+  // `sua-gia-tri-sai-67.md`): 15 `fixspec` TƯỜNG MINH của depco (cùng cách khớp như `DONG_NGHI_SAI`: NCC + n + model tổ máy + dòng nguyên văn). Mỗi ô đã đối
+  // chiếu: hình học bore × stroke × xi lanh = dung tích CỦA CHÍNH dòng (0 – 0,2 %), và (a) 3 ca tờ hãng / ≥ 2 NCC khác (Q1), hoặc (b) 12 ca "trang chị em":
+  // Khoa CHO dùng trang khác của CHÍNH depco làm căn cứ thứ hai khi có thêm 1 NCC khác ghi cùng số (10 ca), riêng 4D35ZD ×2 chỉ có trang chị em depco
+  // (không NCC khác ghi mã, báo cáo Q2 đã nêu rõ). Luật chung "≥ 2 NCC khác" KHÔNG đổi: đây là danh sách từng ca, không là luật.
+  const SUA_GIA_TRI_SAI_67 = (() => {
+    const K = "Khoa 02/12/2026 (sua-gia-tri-sai-67)";
+    const bore = (n, genset, model, from, to, basis, src) => ({ supplierId: "depco-power", n, genset, line: `| Cylider arrangemant | IN-LINE | Bore and Stroke(mm) | ${from}`, act: "fixspec", khoa: K,
+      why: `[depco-power n${n} ${model}] ô đường kính × hành trình ghi ${from} nhưng dung tích của chính dòng khớp ${to}: sửa thành ${to}`,
+      fixes: [{ key: "bore", from, to, why: basis, src }] });
+    const cyl = (n, genset, model, from, to, basis, src) => ({ supplierId: "depco-power", n, genset, line: `| Cylinder | ${from} | Cooling system | Water-cooling`, act: "fixspec", khoa: K,
+      why: `[depco-power n${n} ${model}] ô xi lanh ghi ${from} nhưng dung tích của chính dòng khớp ${to} xi lanh: sửa thành ${to}`,
+      fixes: [{ key: "cyl", from, to, why: basis, src }] });
+    return [
+      // Q1: tờ hãng / ≥ 2 NCC khác.
+      bore(2622, "DPK-DKBT-30", "V3300", "98 X 100", "98 X 110", "V3300: tờ hãng kubota-japan n105 / n111 ghi 98.0 x 110.0 (3.318 L), jet-power n111 ghi 98×110, 3.318; 4 × 98² × 110 × π/4 = 3,318 L (0 %); depco n2264 cùng mã ghi 98 X 110", "kubota-japan n105 / n111 '98.0 x 110.0 (3.86 x 4.33)'; jet-power n111 '98×110'; depco-power n2264 '98 X 110'"),
+      bore(2051, "DPK-DTY-55", "LR4B5-D", "105 X 120", "108 X 135", "LR4B5-D: yto n102 (hãng) ghi 108×135, 4,95 L; acepow-fuan n128 ghi 108x135; 4 × 108² × 135 × π/4 = 4,95 L (0 %); depco n2543 cùng mã ghi 108 X 135", "yto n102 '108×135', 4.95; acepow-fuan n128 '108x135'; depco-power n2543 '108 X 135'"),
+      cyl(2020, "DPK-DW-350", "WP12D317E201", "4", "6", "WP12D317E201: jianghao-genset n109 ghi 6 xi lanh, 125*155, 11.596 L; shanhua n1028 ghi 6 xi lanh, 126 × 155; 6 × 126² × 155 × π/4 = 11,596 L (0 %)", "jianghao-genset n109 '6 | 125*155 | 11.596'; shanhua n1028 '6 | 126 × 155'"),
+      // Q2: trang chị em của chính depco + 1 NCC khác, hình học 0 %.
+      cyl(2341, "DPK-DDE-200", "BF6M1013EC G1", "4", "6", "BF6M1013EC G1: mã BF6M là 6 xi lanh; trang chị em depco n2373 ghi 6 xi lanh, 108 X 130, 7.15; waeta-fujian n105 ghi 6L, 7.14; 6 × 108² × 130 × π/4 = 7,15 L (0 %)", "depco-power n2373 (trang chị em) '6 | 108 X 130 | 7.15'; waeta-fujian n105 '6L | 7.14'"),
+      bore(2064, "DPK-DTY-150S", "LR6A3L-D", "110 X 125", "105 X 125", "LR6A3L-D: trang chị em depco n2045 ghi 105 X 125 (6 xi lanh, 6.49); acepow-fuan n128 ghi 105x125, 6.49; 6 × 105² × 125 × π/4 = 6,49 L (0 %)", "depco-power n2045 (trang chị em) '105 X 125'; acepow-fuan n128 '105x125 | 6.49'"),
+      bore(2544, "DPK-DTY-45S", "YT3A2Z-D", "108 X 120", "105 X 120", "YT3A2Z-D: trang chị em depco n2052 ghi 105 X 120 (3 xi lanh, 3.12); acepow-fuan n128 ghi 105x120, 3.12; 3 × 105² × 120 × π/4 = 3,12 L (0 %)", "depco-power n2052 (trang chị em) '105 X 120'; acepow-fuan n128 '105x120 | 3.12'"),
+      bore(2621, "DPK-DKBT-33", "V3300-T", "98 X 100", "98 X 110", "V3300-T: trang chị em depco n2262 / n2263 ghi 98 X 110; jet-power n111 ghi 98×110, 3.318; 4 × 98² × 110 × π/4 = 3,318 L (0 %)", "depco-power n2262 / n2263 (trang chị em) '98 X 110'; jet-power n111 '98×110'"),
+      bore(2265, "DPK-DKBT-28", "V2003-T", "87 X 92.4", "83 X 92.4", "V2003-T: trang chị em depco n2623 ghi 83 X 92.4; jet-power n111 ghi 83×92.4, 1.999; 4 × 83² × 92,4 × π/4 = 1,999 L (0 %)", "depco-power n2623 (trang chị em) '83 X 92.4'; jet-power n111 '83×92.4'"),
+      bore(2271, "DPK-DFPT-560", "CR13TE7W. S550", "130 X 150", "135 X 150", "CR13TE7W: trang chị em depco n2284 ghi 135 X 150; powerpack n148 ghi 135 × 150, 12,88 L; 6 × 135² × 150 × π/4 = 12,88 L (0 %)", "depco-power n2284 (trang chị em) '135 X 150'; powerpack n148 '135 × 150'"),
+      bore(2273, "DPK-DFPT-465", "CURSOR13TE3A.S551", "130 X 150", "135 X 150", "CURSOR13TE3A: trang chị em depco n2286 ghi 135 X 150; powerpack n145 ghi 135 × 150, 12,88 L; 6 × 135² × 150 × π/4 = 12,88 L (0 %)", "depco-power n2286 (trang chị em) '135 X 150'; powerpack n145 '135 × 150'"),
+      bore(2274, "DPK-DFPT-420", "CURSOR13TE2A.S551", "130 X 150", "135 X 150", "CURSOR13TE2A: trang chị em depco n2287 ghi 135 X 150; powerpack n143 ghi 135 × 150, 12,88 L; 6 × 135² × 150 × π/4 = 12,88 L (0 %)", "depco-power n2287 (trang chị em) '135 X 150'; powerpack n143 '135 × 150'"),
+      bore(2272, "DPK-DFPT-530", "CR13TE6W. S550", "130 X 150", "135 X 150", "CR13TE6W: trang chị em depco n2285 ghi 135 X 150; powerpack n146 ghi 135 × 150, 12,88 L; 6 × 135² × 150 × π/4 = 12,88 L (dòng ghi 12.9, lệch 0,2 %)", "depco-power n2285 (trang chị em) '135 X 150'; powerpack n146 '135 × 150'"),
+      bore(2270, "DPK-DFPT-688", "CR16TE1W.S550", "130 X 150", "141 X 170", "CR16TE1W: trang chị em depco n2283 ghi 141 X 170; powerpack n150 ghi 141 × 170, 15,9 L; 6 × 141² × 170 × π/4 = 15,92 L (dòng ghi 15.9, lệch 0,1 %)", "depco-power n2283 (trang chị em) '141 X 170'; powerpack n150 '141 × 170'"),
+      // Q2, loại 4: 4D35ZD chỉ có trang chị em của chính depco (không NCC khác ghi mã); báo cáo Q2 đã nêu, Khoa duyệt.
+      bore(2165, "DPK-DX-60", "4D35ZD", "98 X 105", "98 X 115", "4D35ZD: trang chị em depco n2570 / n2571 ghi 98 X 115, 4 xi lanh, 3.47; 4 × 98² × 115 × π/4 = 3,47 L (0 %); KHÔNG NCC khác ghi mã này (chỉ trang chị em cùng NCC, Khoa duyệt riêng)", "depco-power n2570 / n2571 (trang chị em) '98 X 115 | 3.47'"),
+      bore(2166, "DPK-DX-55", "4D35ZD", "98 X 105", "98 X 115", "4D35ZD: trang chị em depco n2570 / n2571 ghi 98 X 115, 4 xi lanh, 3.47; 4 × 98² × 115 × π/4 = 3,47 L (0 %); KHÔNG NCC khác ghi mã này (chỉ trang chị em cùng NCC, Khoa duyệt riêng)", "depco-power n2570 / n2571 (trang chị em) '98 X 115 | 3.47'"),
+      // Lỗi bộ đọc 3 (wintpower n105 bảng 10, WT-YTO261): tiêu đề phụ "Prime Power | Standby Power | Cons 100% (L/H)" nhưng mọi dòng chỉ có HAI cặp kW/kVA,
+      // không ô Cons. Cặp thứ hai "190/248" của dòng này (nguồn gõ sai: 248 × 0,8 = 198) không qua kiểm kW/kVA nên rơi xuống nhãn Cons 100% → `fuel` = 190/248.
+      // Chỉ sửa được bằng ngoại lệ tường minh (luật chung "cặp kW/kVA không qua kiểm thì rơi sang ô kế" là cách đọc của MỌI bảng): bỏ riêng `fuel` của dòng này.
+      { supplierId: "wintpower", n: 105, genset: "WT-YTO261", line: "| WT-YTO261 | 209/261 | 190/248 | YM6H4LF-18 | YM6H4LF-D119EF-U2 | WT274G160", act: "dropspec", keys: ["fuel"], khoa: K,
+        why: "[wintpower n105 WT-YTO261] tiêu đề 'Cons 100% (L/H)' không có ô giá trị trong bảng (mọi dòng chỉ có hai cặp kW/kVA); cặp 190/248 là công suất (248 × 0,8 = 198, nguồn gõ 190), không phải tiêu hao: bỏ riêng tiêu hao" },
+    ];
+  })();
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
