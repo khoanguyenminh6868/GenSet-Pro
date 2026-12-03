@@ -306,6 +306,8 @@ table.spec1 thead{display:none}table.spec1,table.spec1 tbody,table.spec1 tr,tabl
 .kv dt{color:var(--muted)}.kv dd{margin:0;overflow-wrap:anywhere}
 /* Bảng định mức đầu phát (catStdRatingsHtml): nhãn đứng trên, bảng rộng hết hàng; ô không xuống dòng (số "33,6" không bị cắt thành "33," / "6"), bảng quá rộng thì cuộn ngang trong khung. */
 .kv dt.rt,.kv dd.rt{grid-column:1/-1}.kv dd.rt{margin-bottom:6px}.rtable th,.rtable td{white-space:nowrap}.rtable td .chip{white-space:nowrap!important;max-width:none!important;overflow-wrap:normal!important}.rtable td.num{text-align:right;font-variant-numeric:tabular-nums}.rtable th.num{text-align:right}
+/* Thông số bộ điều khiển (catStdCtlHtml): ba khối, mỗi khối một lưới nhãn / giá trị; chữ xuống dòng ở khoảng trắng, chỉ cắt giữa từ khi một từ dài hơn cả dòng. */
+.ctlsec{margin:6px 0 10px}.ctlsec>b{display:block;margin-bottom:4px}.kv.ctl{margin-bottom:4px}.kv.ctl dd{overflow-wrap:break-word}
 .kv dd.hl-price{color:var(--mint);font-weight:600}.kv dd.hl-qty,.pline .qty{color:var(--amber);font-weight:600}.kv dd.hl-close{color:var(--rose);font-weight:600}
 .doclist{display:flex;flex-direction:column;gap:6px}
 .docrow{display:flex;gap:10px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 10px;flex-wrap:wrap}
@@ -4207,22 +4209,25 @@ function specStdCheck(part) {
 const SPEC_STD_WHY = { none: "Chưa có bản chuẩn.", writing: "Bản chuẩn đang được đăng lại hoặc lần đăng gần nhất chưa xong.",
   readers: "Web và bản chuẩn khác phiên bản mã.", "reader-empty": "Chưa so được trang với bản chuẩn (thiếu mã đọc hoặc danh sách nhà cung cấp).",
   suppliers: "Có nhà cung cấp vừa sửa trên web, bản chuẩn chưa tính tới" };
+const SPEC_STD_TAIL_CTL = "Mục Thông số bộ điều khiển chưa hiện được. Tải lại trang để kiểm lại.";
 const SPEC_STD_TAIL = "Màn hiện số chép nguyên văn từ bảng của nhà cung cấp, chưa gộp theo bản chuẩn. Tải lại trang để kiểm lại.";
 // Dòng ghi rõ khi bản chuẩn khác dấu hoặc không đọc được dấu (màn hiện số nguyên văn như trước).
 function catStdNoteHtml(part) {
+  // Bộ điều khiển không có số cũ để quay về: không có mục Thông số (man-thong-so-bdk).
+  const fall = part === "controller" ? "mục Thông số bộ điều khiển chưa hiện được" : "màn hiện số từ bảng của nhà cung cấp";
   if (specStd[part] === "error") {
     const why = specStdErr[part];
-    if (why === "stamp") return h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
-    if (why === "timeout") return h`<div class="note">Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
-    if (why === "read") return h`<div class="note">Bản chuẩn đã tải về nhưng không đọc được; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
+    if (why === "stamp") return h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn; ${fall}; tải lại trang để thử lại.</div>`;
+    if (why === "timeout") return h`<div class="note">Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong; ${fall}; tải lại trang để thử lại.</div>`;
+    if (why === "read") return h`<div class="note">Bản chuẩn đã tải về nhưng không đọc được; ${fall}; tải lại trang để thử lại.</div>`;
     const code = specStdHttp[part] ? ` (máy chủ trả ${specStdHttp[part]})` : ""; // chỉ in mã khi shim ném có mã HTTP
-    return h`<div class="note">Không tải được bản chuẩn từ máy chủ${code}; màn hiện số từ bảng của nhà cung cấp; tải lại trang để thử lại.</div>`;
+    return h`<div class="note">Không tải được bản chuẩn từ máy chủ${code}; ${fall}; tải lại trang để thử lại.</div>`;
   }
   const c = specStd[part] instanceof Map ? specStdCheck(part) : null;
   if (!c || c.ok) return "";
   const n = c.stale.length;
   const why = c.reason === "suppliers" ? `${SPEC_STD_WHY.suppliers} (${n} nhà cung cấp).` : (SPEC_STD_WHY[c.reason] || c.reason);
-  return h`<div class="note">${why} ${SPEC_STD_TAIL}</div>`;
+  return h`<div class="note">${why} ${part === "controller" ? SPEC_STD_TAIL_CTL : SPEC_STD_TAIL}</div>`;
 }
 // Vẽ lại màn đang mở khi bản chuẩn về: chi tiết vẽ lại nhưng giữ chỗ cuộn; danh sách vẽ lại bảng và ô chọn "Thông số" (số đếm
 // theo bản chuẩn), không vẽ lại ô tìm (giữ chữ đang gõ).
@@ -4294,19 +4299,29 @@ function catStdRatingsHtml(g) {
   const c = g.std, S = window.GenbidSpecStd, na = h`<span class="muted">nguồn không ghi</span>`, absent = new Set(c.absent), vn = (n) => fmtNum(n);
   // Điện áp, kVA, kW đứng đầu: màn hẹp (điện thoại) cuộn ngang trong khung thì ba số chính vẫn thấy ngay.
   const cols = [["voltage", "Điện áp (V)", (r) => vn(r.voltage), 1], ["kva", "kVA", (r) => vn(r.kva), 1], ["kw", "kW", (r) => vn(r.kw), 1], ["phases", "Số pha", (r) => String(r.phases), 1],
-    ["duty", "Chế độ", (r) => S.ratingDutyText(r.duty)], ["rise", "Cấp / độ tăng nhiệt (chữ nguồn)", (r) => r.rise], ["connection", "Cách nối", (r) => r.connection],
+    ["duty", "Chế độ", (r) => S.ratingDutyText(r.duty)], ["rise", "Cấp / độ tăng nhiệt (chữ nguồn)", (r) => r.rise], ["winding", "Cuộn dây (chữ nguồn)", (r) => r.winding], ["connection", "Cách nối", (r) => r.connection],
     ["ambient", "Nhiệt độ môi trường (°C)", (r) => vn(r.ambient), 1], ["eff", "Hiệu suất (%)", (r) => vn(r.eff), 1]].filter(([k]) => !absent.has(k));
-  const cell = (r, k, f) => (k === "duty" ? (r.duty == null ? na : f(r)) : r[k] == null ? na : h`${f(r)}`);
+  // Cuộn dây (ban-chuan-winding): lời khuyên nguồn ghi cho cuộn dây đó (winding_note) đánh dấu "*" và in nguyên văn dưới bảng.
+  const notes = [...new Set(c.rows.map((r) => r.windingNote).filter(Boolean))];
+  const cell = (r, k, f) => (k === "duty" ? (r.duty == null ? na : f(r)) : r[k] == null ? na : k === "winding" && r.windingNote ? h`${f(r)} <span class="muted" title="${r.windingNote}">*${notes.length > 1 ? notes.indexOf(r.windingNote) + 1 : ""}</span>` : h`${f(r)}`);
   const by = new Map();
   for (const r of c.rows) by.set(r.hz, [...(by.get(r.hz) || []), r]);
   const open = c.rows.length <= CAT_RATING_OPEN;
   const blocks = [...by].map(([hz, rows]) => h`<details ${open ? "open" : ""}><summary><b>${hz == null ? "Tần số nguồn không ghi" : `${hz} Hz`}</b> · ${rows.length} dòng định mức</summary>
-    <div class="tablewrap"><table class="suptable rtable"><thead><tr>${raw(cols.map(([, t, , n]) => h`<th class="${n ? "num" : ""}">${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f, n]) => h`<td class="${n ? "num" : ""}">${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}${raw(r.dup ? h` <span class="chip mut" title="Cùng điều kiện, khác kVA / kW">cùng điều kiện, khác số</span>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(rows.some((r) => r.dup) ? h`<div class="muted small rdupnote">Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu "cùng điều kiện, khác số"), có thể khác cách nối; xem tài liệu gốc.</div>` : "")}</details>`);
+    <div class="tablewrap"><table class="suptable rtable"><thead><tr>${raw(cols.map(([, t, , n]) => h`<th class="${n ? "num" : ""}">${t}</th>`).join(""))}<th>Nguồn</th></tr></thead><tbody>${raw(rows.map((r) => h`<tr>${raw(cols.map(([k, , f, n]) => h`<td class="${n ? "num" : ""}">${raw(cell(r, k, f))}</td>`).join(""))}<td class="small">${catStdSupText(r)}${raw(r.dup ? h` <span class="chip mut" title="Cùng điều kiện, khác kVA / kW">cùng điều kiện, khác số</span>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(rows.some((r) => r.dup) ? h`<div class="muted small rdupnote">Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu "cùng điều kiện, khác số"), có thể khác cách nối hoặc hai tài liệu làm tròn khác nhau; xem tài liệu gốc.</div>` : "")}</details>`);
   const none = S.RATING_COLS.filter(([k]) => absent.has(k) && k !== "hz").map(([, t]) => t);
   return blocks.join("")
+    + (notes.length ? notes.map((t, i) => h`<div class="muted small rwdgnote">*${notes.length > 1 ? i + 1 : ""} Cuộn dây: nguồn ghi "${t}".</div>`).join("") : "")
     + h`<div class="muted small">Mỗi dòng là một điện áp của tờ hãng, không nội suy, không quy đổi kW ↔ kVA, không gộp điện áp; điều kiện nguồn không ghi hiện là "nguồn không ghi".${none.length ? ` Mọi dòng của model này nguồn không ghi: ${none.join(", ")}.` : ""}</div>`;
 }
+// Thông số bộ điều khiển theo bản chuẩn (man-thong-so-bdk): ba nhóm (Giao tiếp, Điện / cơ, Chức năng), mỗi trường nguồn ghi một dòng,
+// mỗi giá trị khác nhau một dòng con. Trường nguồn không ghi: không có dòng (KHÔNG "Không"). Ô giá trị không cắt giữa số / đơn vị.
+function catStdCtlHtml(g) {
+  return g.std.sections.map((s) => h`<div class="ctlsec"><b>${s.vi}</b><dl class="kv kvw ctl">${raw(s.rows.map((r) => h`<dt>${r.label}</dt><dd>${raw(r.values.map((v) => h`<div><b>${v.text}</b> <span class="muted small">(${catStdSupText(v)})</span></div>`).join(""))}</dd>`).join(""))}</dl></div>`).join("")
+    + h`<div class="muted small">Chỉ hiện điều nguồn ghi (chữ nguồn, không suy ra). Mục nguồn không ghi thì không có dòng: không có nghĩa là bộ điều khiển không có chức năng đó.</div>`;
+}
 function catStdGroupHtml(g) {
+  if (g.std.sections) return catStdCtlHtml(g);
   if (g.std.rows) return catStdRatingsHtml(g);
   const lay = g.std.layouts || [];
   return g.values.map(catStdValueHtml).join("")
@@ -4324,6 +4339,29 @@ function catSpecsCell(e) {
     ? h`<div>${g.vi}: <b>${g.std.text}</b>${raw(g.values.length > g.std.top.length ? h` <span class="muted">(+${g.values.length - g.std.top.length})</span>` : "")}</div>${raw(window.GenbidSpecStd.layoutText(g.std) ? h`<div>Bố trí xi lanh: <b>${window.GenbidSpecStd.layoutText(g.std)}</b></div>` : "")}`
     : h`<div>${g.vi}: <b>${catSpecText(g.values[0], g.key)}</b>${raw(g.values.length > 1 ? h` <span class="muted">(+${g.values.length - 1})</span>` : "")}</div>`)).join("")
     + (set.length ? h`<div class="muted">Tổ máy có: ${set.map((g) => g.vi.toLowerCase()).join(", ")}</div>` : "");
+}
+// Ô "Thông số" của danh sách bộ điều khiển (cot-thong-so-bdk, điều phối 03/12/2026): tóm tắt từ bản chuẩn (nhóm `ctlSpecs` của
+// catGroups, CÙNG dữ liệu mục Thông số ở chi tiết): cổng giao tiếp, tự khởi động / mất lưới, ECU, hoà đồng bộ. Chỉ trường nguồn ghi:
+// trường trống không có chữ (KHÔNG "Không"); trường mà mọi nguồn ghi false mới in "không có …" (hôm nay 0 ca). Model không có bản
+// chuẩn / không có trường nào trong bốn nhóm này → null, ô giữ "Dòng nguồn" như trước. Chưa có ô lọc theo các trường này.
+const CAT_CTL_PORTS = ["usb", "rs232", "rs485", "ethernet", "can", "modbus_rtu", "modbus_tcp", "snmp"];
+const CAT_CTL_FNS = [["auto_start_stop", "Tự khởi động / dừng theo lưới"], ["mains_failure", "Phát hiện mất lưới (AMF)"], ["ecu_support", "ECU (J1939)"], ["synchronising", "Hoà đồng bộ"]];
+function catCtlSummary(e) {
+  const g = catSpec(e, "ctlSpecs");
+  if (!g?.std?.sections) return null;
+  const rows = new Map(g.std.values.map((r) => [r.key, r]));
+  // Có = ít nhất một nguồn ghi true; Không = mọi nguồn ghi false; trường không có trong bản chuẩn = không in gì.
+  const state = (k) => { const r = rows.get(k); if (!r) return null; return r.values.some((v) => v.text === "Có") ? "yes" : r.values.every((v) => v.text === "Không") ? "no" : null; };
+  const yes = CAT_CTL_PORTS.filter((k) => state(k) === "yes").map((k) => rows.get(k).label), no = CAT_CTL_PORTS.filter((k) => state(k) === "no").map((k) => rows.get(k).label);
+  const out = (yes.length || no.length ? h`<div>Cổng giao tiếp: <b>${yes.join(", ")}</b>${raw(no.length ? h`${yes.length ? "; " : ""}<span class="muted">nguồn ghi không có ${no.join(", ")}</span>` : "")}</div>` : "")
+    + CAT_CTL_FNS.map(([k, t]) => (state(k) === "yes" ? h`<div>${t}: <b>Có</b></div>` : state(k) === "no" ? h`<div>${t}: <span class="muted">nguồn ghi không có</span></div>` : "")).join("");
+  return out || null;
+}
+function catCtlCell(e) {
+  const s = catCtlSummary(e);
+  if (s) return { label: "Thông số", html: s };
+  const line = String(e.uses[0]?.line || "");
+  return { label: "Dòng nguồn", html: h`<span class="muted">${line.slice(0, 140)}${line.length > 140 ? "…" : ""}</span>` };
 }
 const catMakeHtml = (e) => (e.make ? h`${e.make}<div class="muted small">theo ${catVia(e)}</div>` : '<span class="muted">Nguồn không ghi hãng</span>');
 // The supplier whose page an engine / alternator / controller was opened from: its detail gets a button back there (Khoa, 2026-11-02).
@@ -4420,11 +4458,16 @@ function renderCatList() {
   if ($("#catCount")) $("#catCount").textContent = `${list.length} model`;
   filtNote("catFilt", [catView.q.trim(), catView.make, catView.brand, catView.made, catView.freq, catView.spec, Number(catView.power) > 0].filter(Boolean).length, `${list.length} model`);
   const shown = list.slice(0, catView.limit);
-  $("#catList").innerHTML = catStdNoteHtml(catView.kind) + (list.length ? h`<div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Model</th><th>Hãng</th><th>Tổ máy dùng model này</th><th>${catView.kind === "controller" ? "Dòng nguồn" : "Thông số"}</th><th>Tần số</th><th>Nhà cung cấp</th></tr></thead><tbody>${raw(shown.map((e) => h`<tr data-catitem="${e.key}">
+  // Bộ điều khiển: ô "Thông số" là tóm tắt bản chuẩn (catCtlCell); model chưa có thì giữ dòng nguồn như trước. Cột tên "Thông số" khi
+  // ít nhất một model đang hiện có tóm tắt (ô dòng nguồn khi đó ghi rõ "Dòng nguồn:"), không thì "Dòng nguồn" như trước.
+  const ctlCells = catView.kind === "controller" ? new Map(shown.map((e) => [e, catCtlCell(e)])) : null;
+  const ctlHead = ctlCells && [...ctlCells.values()].some((c) => c.label === "Thông số") ? "Thông số" : "Dòng nguồn";
+  const ctlTd = (e) => { const c = ctlCells.get(e); return c.label !== ctlHead ? h`<span class="muted small">${c.label}:</span> ${raw(c.html)}` : c.html; };
+  $("#catList").innerHTML = catStdNoteHtml(catView.kind) + (list.length ? h`<div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Model</th><th>Hãng</th><th>Tổ máy dùng model này</th><th>${catView.kind === "controller" ? ctlHead : "Thông số"}</th><th>Tần số</th><th>Nhà cung cấp</th></tr></thead><tbody>${raw(shown.map((e) => h`<tr data-catitem="${e.key}">
       <td><b class="hlname">${e.model}</b>${raw(e.names.length > 1 ? h`<div class="muted small">cũng ghi: ${e.names.filter((x) => x !== e.model).slice(0, 3).join(", ")}</div>` : "")}</td>
       <td data-l="Hãng">${raw(catMakeHtml(e))}</td>
       <td data-l="Tổ máy" class="small">${raw([catRange(e.kva, "kVA"), catRange(e.kw, "kW")].filter(Boolean).map((x) => h`<div>${x}</div>`).join("") || '<span class="muted">bảng không ghi công suất</span>')}</td>
-      <td data-l="${e.kind === "controller" ? "Dòng nguồn" : "Thông số"}" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(e.kind === "controller" ? h`<span class="muted">${String(e.uses[0]?.line || "").slice(0, 140)}${String(e.uses[0]?.line || "").length > 140 ? "…" : ""}</span>` : catSpecsCell(e))}</td>
+      <td data-l="${e.kind === "controller" ? ctlHead : "Thông số"}" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(e.kind === "controller" ? ctlTd(e) : catSpecsCell(e))}</td>
       <td data-l="Tần số" class="small">${e.freq.map((x) => x + " Hz").join(", ") || "—"}</td>
       <td data-l="Nhà cung cấp" class="small">${e.suppliers.length} · ${e.uses.length} dòng</td></tr>`).join(""))}</tbody></table></div>
     ${raw(list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")}`
@@ -4436,7 +4479,7 @@ function catSpecsDetail(e) {
   const grp = (scope, title, note) => {
     const gs = groups.filter((g) => (scope === "genset" ? g.scope === "genset" : g.scope !== "genset"));
     if (!gs.length) return "";
-    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv">${raw(gs.map((g) => g.std ? h`<dt class="${g.std.rows ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>` : h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
+    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv">${raw(gs.map((g) => g.std ? h`<dt class="${g.std.rows || g.std.sections ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows || g.std.sections ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>` : h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
   };
   return grp("own", `Thông số ${CAT_KIND[e.kind].one}`, "")
     + grp("genset", "Thông số tổ máy dùng model này", "Tiêu hao nhiên liệu, độ ồn, kích thước, khối lượng... là của từng tổ máy, khác nhau theo công suất và kiểu vỏ: đối chiếu từng dòng bên dưới.");
@@ -4457,7 +4500,7 @@ function catDetailHtml(e) {
       <dt>Tần số</dt><dd>${e.freq.map((x) => x + " Hz").join(", ") || "—"}</dd>
       ${raw(others.length ? h`<dt>${K.other}</dt><dd>${others.map(([m, n]) => `${m}${n > 1 ? ` (${n})` : ""}`).join(", ")}</dd>` : "")}
     </dl>
-    ${raw(e.kind === "controller" ? "" : catSpecsDetail(e))}
+    ${raw(e.kind === "controller" && !catGroups(e).length ? "" : catSpecsDetail(e))}
     <h4>${e.kind === "controller" ? "Các dòng nguồn ghi bộ điều khiển này" : "Các dòng bảng ghi model này"}</h4>
     ${raw(Object.entries(bySup).map(([sid, us]) => h`<details class="supspec" ${Object.keys(bySup).length <= 3 ? "open" : ""}><summary><b>${supName(state.supplier?.[sid]) || sid}</b> · ${us.length} dòng <button class="btn sm" data-supopen="${sid}" style="margin-left:6px">Hồ sơ nhà cung cấp</button></summary>
       <div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Tổ máy</th><th>Công suất tổ máy</th><th>${K.other}</th><th>Thông số trong dòng</th><th>Dòng nguyên văn</th><th>Nguồn</th></tr></thead><tbody>${raw(us.map((u) => h`<tr>
