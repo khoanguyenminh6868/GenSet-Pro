@@ -23,7 +23,7 @@ test("điều kiện null giữ null: không mặc định chế độ / nhiệt
   assert.deepEqual(c.rows.map((r) => r.duty), ["standby", null]); // "nguồn không ghi" xếp sau liên tục / dự phòng
   assert.equal(c.rows.find((r) => r.voltage == null).voltage, null);
   assert.equal(c.rows.find((r) => r.duty == null).kw, null); // không quy đổi kW từ kVA
-  assert.deepEqual(c.absent.sort(), ["ambient", "connection", "eff"]);
+  assert.deepEqual(c.absent.sort(), ["ambient", "connection", "eff", "winding"]);
   assert.equal(S.ratingDutyText(null), "nguồn không ghi");
   assert.equal(S.ratingDutyText("continuous"), "liên tục (continuous)");
 });
@@ -87,4 +87,29 @@ test("soát #1309 L3: dòng cùng MỌI điều kiện mà khác kVA / kW đư�
   const d = S.ratingsOf({ ratings: [it({ kva: 100, kw: 80, ambient_c: 40 }), it({ kva: 110, kw: 88, ambient_c: 50 }), it({ kva: 120, kw: 96, connection: "Y" })] });
   assert.equal(d.dupGroups, 0);
   assert.equal(d.rows.some((r) => r.dup), false);
+});
+
+test("ban-chuan-winding: cuộn dây khác là điều kiện khác (không `dup`); cuộn dây chung một số hay một bên không ghi vẫn cùng điều kiện", () => {
+  const hci = { hz: 60, voltage: 380, duty: "continuous", insulation_rise: "105/40°C" };
+  const note = "Winding 13/14 is the recommended option for 380V (60Hz)";
+  // HCI444C 60 Hz 380 V 105/40: 240 kVA = winding 311/312/12, 275 kVA = winding 13/14 (Ratings Book n2001).
+  const c = S.ratingsOf({ ratings: [it({ ...hci, kva: 240, kw: 192, winding: "311/312/12" }), it({ ...hci, kva: 275, kw: 220, winding: "13/14", winding_note: note })] });
+  assert.equal(c.dupGroups, 0);
+  assert.deepEqual(c.rows.map((r) => r.winding), ["13/14", "311/312/12"]);
+  assert.equal(c.rows.find((r) => r.winding === "13/14").windingNote, note);
+  assert.equal(c.absent.includes("winding"), false);
+  // "311" (tờ riêng) và "311/312/12" (Ratings Book) chung số 311: khác số thì vẫn đánh dấu; một bên không ghi cũng vậy.
+  const d = S.ratingsOf({ ratings: [it({ ...hci, kva: 33.6, kw: 26.9, winding: "311" }), it({ ...hci, kva: 33.6, kw: 26.8, winding: "311/312/12" }),
+    it({ ...hci, voltage: 415, kva: 50, kw: 40, winding: null }), it({ ...hci, voltage: 415, kva: 52, kw: 41.6, winding: "14" }),
+    it({ ...hci, voltage: 440, kva: 50, kw: 40, winding: "14" }), it({ ...hci, voltage: 440, kva: 60, kw: 48, winding: "311/312/12" })] });
+  assert.equal(d.dupGroups, 2);
+  assert.deepEqual(d.rows.filter((r) => r.dup).map((r) => `${r.voltage}/${r.kw}`).sort(), ["380/26.8", "380/26.9", "415/40", "415/41.6"]);
+  assert.equal(S.windingMeets("14", "13/14"), true);
+  assert.equal(S.windingMeets("311/711", "311/312/12"), true);
+  assert.equal(S.windingMeets("14", "311/312/12"), false);
+  assert.equal(S.windingMeets(null, "07"), true);
+  assert.equal(S.windingMeets("51 (2/3 Pitch)", "51 (5/6 Pitch)"), false);
+  // Cuộn dây không phải chữ (số, chuỗi rỗng) → mục hỏng, cả model giữ đường cũ.
+  assert.equal(S.ratingsOf({ ratings: [it({}), it({ winding: 311 })] }), null);
+  assert.equal(S.ratingsOf({ ratings: [it({}), it({ winding: "" })] }), null);
 });
