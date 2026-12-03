@@ -4,6 +4,8 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Viết gọn lại 13/11/2026 (sáng, giờ VN). Cập nhật 16/11: #786 (nối chuẩn hoá) và #813 (gộp dòng lặp) đã khép; PR #787–#812 ngày 14–16/11 không qua sổ. Bản đầy đủ trước đó: cuối `so-dieu-phoi-da-khep.md`. **Chi tiết từng việc mở (quyết định, dữ liệu, script đo, các bước): `chi-tiet-viec-mo.md`** (17/11).
 
+**03/12 01:35Z UTC: ĐÃ MERGE #1314 = e0ba3716** (CI xanh trên 084675dd sau update-branch; bản chuẩn y main nên không cần Supplier publish riêng). Đóng 4 phiên con đã xong còn mở: soát #1313 (PXqjk), phân loại 67 (Q1BHP), gộp main gán cột (P5TyR), soát 1310–1312 (NhRvD). Còn chạy: sửa 67 (Q6QZJ), sửa #1315 + cột BĐK (Qz9Yq, đã báo #1314 merge).
+
 **03/12 01:22Z UTC: SOÁT #1314/#1315 XONG** (nghiem-thu/soat-1314-1315.md). #1314 ĐẠT → ready + update-branch, chờ CI rồi merge (kiểm trực tiếp mỗi lần dò). #1315 KHÔNG ĐẠT: A) HCI634K n1070 đọc "311" thiếu 312; C) WT734C n1015 đọc null; B) 904↔908 — đã giải bằng quyết định Khoa 02/12 "không gộp khi dòng bỏ có hiệu suất", không cần hỏi lại. Phiên soát session_011tAj4Nz9zupbtx3YNjX577 ĐÃ ĐÓNG. Mở phiên sửa `session_011tAj4Qz9YqyGukrsKFetZr` (máy, Opus): việc 1 sửa #1315 (A, C + 2 quyết định); việc 2 PR mới cột "Thông số" danh sách BĐK sau khi #1314 merge. Đang chạy: sửa 67 (session_011tAj4Q6QZJ5ghnuachrZBy) + phiên này.
 
 **03/12 01:14Z UTC: ĐÃ MERGE #1313 = 9d54d808** (CI xanh trên c6ecdb34 từ 02/12; lệnh chờ CI của điều phối bị ngắt khi phiên khởi động lại nên merge trễ ~18 giờ). Soát #1314/#1315 (session_011tAj4Nz9zupbtx3YNjX577) chưa ghi báo cáo → đã nhắn ghi ngay. Mở khoá: PR 15 fixspec + 3 lỗi bộ đọc (gia-tri-sai-67), K2 (cặp tần số) — cùng web/catalog.js, làm nối tiếp.
