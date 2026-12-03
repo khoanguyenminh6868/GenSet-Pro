@@ -433,11 +433,13 @@ const TAGGED = /^([A-Z][A-Z0-9 /&_.-]{2,40}?)\s*\((warning|alarm|load_dump)\)\s*
 
 // ---------- Mục cảnh báo có ĐỀ MỤC LOẠI của manual (bộ đọc B, Khoa duyệt 03/12/2026) ----------
 // Phân loại theo ĐỀ MỤC của nguồn, không tự phân loại: "SHUTDOWN ALARM(S)" / "TRIP AND STOP ALARM(S)" / "TRIP ALARM(S)" /
-// "ELECTRICAL TRIP ALARMS" (DSE) → protections; "WARNING ALARM(S)" / "WARNING(S)" → alarms. Đề mục loại khác viết hoa ("BLOCK
-// ALARMS", "SAFETY TRIP ALARMS", "GSM SHORT MESSAGE ALARM"…) → không đọc, chỉ ghi vào `otherHeads` để hỏi Khoa. Đề mục chỉ nhận
+// "ELECTRICAL TRIP ALARMS" (DSE) → protections; "WARNING ALARM(S)" / "WARNING(S)" → alarms. SmartGen "BLOCK ALARMS" ("only
+// issues warning and the genset does not shut down") → alarms; "SAFETY TRIP ALARMS" / "SAFETY TRIP AND STOP ALARMS" (mở aptomat
+// sau giảm tải, có / không dừng máy) → protections (Khoa duyệt 03/12/2026, đợt thêm). Đề mục loại khác viết hoa ("GSM SHORT
+// MESSAGE ALARM", "SMS MESSAGE ALARM": chức năng nhắn tin, Khoa 03/12/2026: không đọc) → chỉ ghi vào `otherHeads`. Đề mục chỉ nhận
 // khi cả dòng viết HOA (tên mục "Shutdown", "Common Alarm" của bảng ngõ ra không phải đề mục) và không phải dòng mục lục.
 const ALARM_HEAD = /^(?:\|\s*)?(?:\d+(?:\.\d+)*\s*\|?\s*)?((?:[A-Z]+ ){0,4}(?:ALARMS?|WARNINGS?))\s*\|?$/;
-const kindOfHead = (h) => (/^WARNINGS?$|^WARNING ALARMS?$/.test(h) ? "alarms" : /^(?:SHUTDOWN|TRIP AND STOP|TRIP|ELECTRICAL TRIP) ALARMS?$/.test(h) ? "protections" : "other");
+const kindOfHead = (h) => (/^WARNINGS?$|^WARNING ALARMS?$|^BLOCK ALARMS?$/.test(h) ? "alarms" : /^(?:SHUTDOWN|TRIP AND STOP|TRIP|ELECTRICAL TRIP|SAFETY TRIP|SAFETY TRIP AND STOP) ALARMS?$/.test(h) ? "protections" : "other");
 // The next numbered heading ends a section ("| 6 | CONNECTIONS", "| 7 | WIRING CONNECTION", "5.6.2 AUTO CONTROL PROCEDURE",
 // "7.6 | …"): numbers then upper-case words, or a dotted number then a capital.
 const NEXT_HEAD = /^(?:\|\s*)?\d+\s*\|?\s*[A-Z][A-Z0-9 &/,()'.-]{2,}\s*\|?$|^(?:\|\s*)?\d+\.\d+(?:\.\d+)*\s*\|?\s*[A-Z]/;
@@ -484,8 +486,9 @@ const DEVICE_WORD = /Device|Relay|Over|Under|Power|Balance|Sequence|Circuit|Ther
 const ENGINE_NAME = /\b(?:High Coolant Temperature|Low Oil Pressure|Oil Pressure Low|Coolant Temp(?:erature)? High|Low Coolant Level|Coolant Level Low|(?:High|Low) Fuel Level|Fuel Level (?:High|Low))\b/;
 // Woodward easYgen-3100XT: "|  | Engine overspeed and underspeed (ANSI 12 & 14).", "|  | Phase over current with voltage restraint |
 // (ANSI 51V)" under "Engine-Control/Protection" / "Generator Protection". Only a whole name + closed "(ANSI …)" on one row; a row
-// cut by the layout ("Directional power (ANSI 32) and reverse" + "| power (ANSI | 32R)") is not read. Rows under a mains heading
-// ("Mains Protection (Generator Decoupling)") name the mains side without saying so: not read (hỏi Khoa).
+// cut by the layout ("Directional power (ANSI 32) and reverse" + "| power (ANSI | 32R)") is not read. Rows under the mains heading
+// "Mains Protection (Generator Decoupling)" name the mains side without saying so: read with the heading words before the name
+// ("Mains Protection: Phase shift (ANSI 78)", Khoa duyệt 03/12/2026) so the value says it is the mains side.
 // (The bullet cell is the Symbol-font glyph U+F0B7.)
 const ANSI_SENT = /^[|\s•▪]*([A-Z][^()|]{3,70}?)\s*\|?\s*\(ANSI\s+(\d{2}[A-Z]{0,4}(?:\s*(?:&|\/|,)\s*\d{2}[A-Z]{0,4})*(?:\s*[OU]\/[OU])?)\)\.?\s*$/;
 const protHeadOf = (rows, i) => {
@@ -600,10 +603,12 @@ export function alarmSections(t, { supplierId = null } = {}) {
     const l = NFKC(r), m = l.match(ANSI_SENT);
     if (!m || !ANSI_PROT.test(m[2])) return;
     const head = protHeadOf(rows, i);
-    if (!head || !/\bprotection\b/i.test(head) || /\bmains\b/i.test(head)) return;
+    if (!head || !/\bprotection\b/i.test(head)) return;
+    const mains = /\bmains\b/i.test(head);
+    if (mains && !/^Mains Protection\b/.test(head)) return;
     const name = m[1].trim();
     if (NOT_PROT.test(name) || skipOf(name) || DANGLING.test(name)) return;
-    items.push({ from: i, to: i, fid: "protections", value: `${name} (ANSI ${m[2]})`, kw: `protections: ${m[0]}` });
+    items.push({ from: i, to: i, fid: "protections", value: `${mains ? "Mains Protection: " : ""}${name} (ANSI ${m[2]})`, kw: `protections: ${m[0]}` });
   });
   return { items, otherHeads };
 }
