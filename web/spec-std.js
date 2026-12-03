@@ -375,7 +375,11 @@
   //   values: rows, top: [], oneOnly: false, text, absent: [cột mọi dòng đều null] }.
   const RATING_DUTY = { continuous: "liên tục (continuous)", standby: "dự phòng (standby)" };
   const RATING_COLS = [["voltage", "điện áp"], ["connection", "cách nối"], ["phases", "số pha"], ["hz", "tần số"], ["duty", "chế độ"], ["rise", "cấp / độ tăng nhiệt"],
-    ["ambient", "nhiệt độ môi trường"], ["kw", "kW"], ["eff", "hiệu suất"]];
+    ["ambient", "nhiệt độ môi trường"], ["kw", "kW"], ["eff", "hiệu suất"], ["winding", "cuộn dây"]];
+  // Cuộn dây (ban-chuan-winding, Khoa 02/12/2026): chữ nguồn "311/312/12", "13/14", "14"; hai cuộn dây "cùng điều kiện" khi một bên
+  // không ghi hoặc chung ít nhất một số ("311" và "311/312/12") — cùng luật windingMeets của suppliers/spec-standard.mjs.
+  const wdgSet = (w) => (w == null ? null : /\(/.test(w) ? [w] : String(w).split("/"));
+  const windingMeets = (a, b) => { const x = wdgSet(a), y = wdgSet(b); return !x || !y || x.some((w) => y.includes(w)); };
   const ratingStr = (x) => (typeof x === "string" && x.trim() && x.length <= 80 ? x.trim() : x == null ? null : NaN);
   const ratingNum = (x, hi) => (x == null ? null : typeof x === "number" && Number.isFinite(x) && x > 0 && x <= hi ? x : NaN);
   function ratingsOf(fields) {
@@ -388,19 +392,26 @@
       const duty = v.duty == null ? null : hasOwn(RATING_DUTY, v.duty) ? v.duty : NaN;
       const r = { voltage: ratingNum(v.voltage, 20000), connection: ratingStr(v.connection), phases: v.phases == null ? null : v.phases === 1 || v.phases === 3 ? v.phases : NaN,
         hz: v.hz == null ? null : v.hz === 50 || v.hz === 60 ? v.hz : NaN, duty, rise: ratingStr(v.insulation_rise), ambient: ratingNum(v.ambient_c, 100),
-        kva: ratingNum(v.kva, 100000), kw: ratingNum(v.kw, 100000), eff: ratingNum(v.efficiency_pct, 100) };
+        kva: ratingNum(v.kva, 100000), kw: ratingNum(v.kw, 100000), eff: ratingNum(v.efficiency_pct, 100), winding: ratingStr(v.winding), windingNote: ratingStr(v.winding_note) };
       if (r.kva == null || Object.values(r).some((x) => typeof x === "number" && Number.isNaN(x))) return null;
       rows.push({ ...r, oneSource: isOne(it), ...supOf(it) });
     }
     const na = (a, b) => (a == null) - (b == null) || (a == null ? 0 : a < b ? -1 : a > b ? 1 : 0);
-    rows.sort((a, b) => a.oneSource - b.oneSource || na(a.hz, b.hz) || na(a.rise, b.rise) || na(a.duty, b.duty) || (b.phases || 0) - (a.phases || 0) || na(a.voltage, b.voltage) || na(a.connection, b.connection) || na(a.ambient, b.ambient) || a.kva - b.kva);
-    // Dòng cùng MỌI điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp / độ tăng nhiệt, nhiệt độ) mà khác kVA / kW (soát #1309 L3,
-    // Khoa chốt 02/12/2026 "cách 1"): KHÔNG gộp, KHÔNG chọn số; đánh dấu `dup` để màn thêm một câu ghi chú. Chỉ xét dòng của nhà cung
-    // cấp (giá trị một nguồn đã có nhãn riêng). Nhóm chỉ khác hiệu suất (cùng kVA / kW) thì không đánh dấu.
+    rows.sort((a, b) => a.oneSource - b.oneSource || na(a.hz, b.hz) || na(a.rise, b.rise) || na(a.duty, b.duty) || (b.phases || 0) - (a.phases || 0) || na(a.voltage, b.voltage) || na(a.connection, b.connection) || na(a.ambient, b.ambient) || na(a.winding, b.winding) || a.kva - b.kva);
+    // Dòng cùng MỌI điều kiện (tần số, điện áp, pha, chế độ, cách nối, cấp / độ tăng nhiệt, nhiệt độ, cuộn dây theo windingMeets) mà
+    // khác kVA / kW (soát #1309 L3, Khoa chốt 02/12/2026 "cách 1"): KHÔNG gộp, KHÔNG chọn số; đánh dấu `dup` để màn thêm một câu ghi
+    // chú. Chỉ xét dòng của nhà cung cấp (giá trị một nguồn đã có nhãn riêng). Nhóm chỉ khác hiệu suất (cùng kVA / kW) thì không đánh
+    // dấu. Hai cuộn dây khác nhau ("13/14" và "311/312/12") là hai điều kiện, không đánh dấu (ban-chuan-winding).
     const groups = new Map();
     for (const r of rows) if (!r.oneSource) { const k = JSON.stringify([r.hz, r.voltage, r.phases, r.duty, r.connection, r.rise, r.ambient]); groups.set(k, [...(groups.get(k) || []), r]); }
     let dupGroups = 0;
-    for (const g of groups.values()) if (new Set(g.map((r) => `${r.kva}|${r.kw}`)).size > 1) { dupGroups++; for (const r of g) r.dup = true; }
+    for (const g of groups.values()) {
+      let hit = false;
+      for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) {
+        if ((g[i].kva !== g[j].kva || g[i].kw !== g[j].kw) && windingMeets(g[i].winding, g[j].winding)) { g[i].dup = g[j].dup = true; hit = true; }
+      }
+      if (hit) dupGroups++;
+    }
     for (const r of rows) r.label =[r.voltage == null ? "điện áp nguồn không ghi" : `${vnum(r.voltage)} V`, r.hz == null ? "tần số nguồn không ghi" : `${r.hz} Hz`, `${vnum(r.kva)} kVA`].join(", ");
     return { rows, values: rows, top: [], oneOnly: false, dupGroups, text: `${rows.length} dòng định mức`, absent: RATING_COLS.filter(([k]) => rows.every((r) => r[k] == null)).map(([k]) => k) };
   }
@@ -539,7 +550,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, CTL_SECTIONS, CTL_FIELDS, ctlOf, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;

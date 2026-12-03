@@ -613,6 +613,13 @@
     // HP / kW lies in 1.30-1.37 (1 kW = 1.341 HP, 1.36 metric): kW, HP, rpm. Any other ratio stays "ambiguous" as before.
     const t3 = /k\s*w\s*\/\s*hp\s*\/\s*(rpm|r\/min)/i.test(lu) ? V.match(/^\s*(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)\s*$/) : null;
     const t3n = t3 ? [numOf(t3[1]), numOf(t3[2]), numOf(t3[3])] : null;
+    // sua-gia-tri-sai-67 (Khoa duyệt 02/12/2026; ricardo-weifang n103 495ZD "36/49/1500" dưới "Rated Power/Speed(kw/rpm)"): nhãn nêu kW + rpm
+    // nhưng ô có BA số. Chỉ khi số thứ ba là một tốc độ chuẩn (1000 / 1200 / 1500 / 1800 / 3000 / 3600) và số giữa / số đầu trong 1,30-1,37 (cùng
+    // tỉ số kW → mã lực của nhánh kW/hp/rpm): đọc kW + rpm; số giữa KHÔNG có đơn vị trong nguồn nên không vào công suất, không đặt hp.
+    // Ô ba số khác dưới nhãn kw/rpm vẫn "ambiguous". Cả `cn/` hôm nay chỉ có đúng một ô này.
+    const t3b = !t3 && /k\s*w\s*\/\s*(rpm|r\/min)/i.test(lu) && !/hp|ps/i.test(lu) ? V.match(/^\s*(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)\s*$/) : null;
+    const t3bn = t3b ? [numOf(t3b[1]), numOf(t3b[2]), numOf(t3b[3])] : null;
+    const t3bOk = t3bn && !t3bn.some((x) => x.amb) && t3bn[0].n > 0 && [1000, 1200, 1500, 1800, 3000, 3600].includes(t3bn[2].n) && t3bn[1].n / t3bn[0].n >= 1.30 && t3bn[1].n / t3bn[0].n <= 1.37;
     // A speed written beside the power in the cell (L1-B1, 24/11/2026: the speed was read as a second power figure):
     // - "47@1500" under "Rated power output (kW@RPM)" (penlucky): the label names the figure after "@" a speed;
     // - "75-118/3000" under "额定功率/转速（kw/rpm）" (yunnei): a range of power, then "/" and the speed the label names;
@@ -631,6 +638,8 @@
       r.unit = null;
     } else if (t3n && !t3n.some((x) => x.amb) && t3n[0].n > 0 && t3n[1].n / t3n[0].n >= 1.30 && t3n[1].n / t3n[0].n <= 1.37) {
       r.num = t3n[0].n; r.unit = "kW"; r.cond.hp = t3n[1].n; r.cond.rpm = t3n[2].n;
+    } else if (t3bOk) {
+      r.num = t3bn[0].n; r.unit = "kW"; r.cond.rpm = t3bn[2].n;
     } else if (at) {
       const a = numOf(at[1]), b = numOf(at[2]);
       if (a.amb || b.amb) return miss(r, "number");

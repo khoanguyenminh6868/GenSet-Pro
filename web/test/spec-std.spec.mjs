@@ -259,7 +259,7 @@ test.describe("đầu phát có định mức theo bản chuẩn", () => {
     await expect(rows.nth(3)).toContainText("một nguồn internet, chưa nhà cung cấp nào ghi");
     await expect(rows.nth(3)).toContainText("H/125 K");
     await expect(rows.nth(3)).toContainText("40");
-    await expect(dd).toContainText("Mọi dòng của model này nguồn không ghi: cách nối.");
+    await expect(dd).toContainText("Mọi dòng của model này nguồn không ghi: cách nối, cuộn dây.");
     await expect(dd).toContainText("không nội suy, không quy đổi kW ↔ kVA");
     // Model có dòng hỏng: đường cũ cho cả model (không nhãn bản chuẩn, không bảng).
     await page.locator("#catBack").click();
@@ -293,7 +293,8 @@ test.describe("đầu phát có định mức theo bản chuẩn", () => {
 // Giao diện bảng định mức (soát #1309 L1, L2): số không bị xuống dòng giữa chừng ("33,6" thành "33," / "6"), và trên điện thoại bảng
 // rộng hết hàng, kVA / kW thấy ngay không cần cuộn ngang. Cả desktop 1280 và mobile 375 (trang không tràn ngang).
 const rowsUi = [];
-for (const v of [380, 415]) for (const [d, k] of [["continuous", 33.6], ["standby", 36.9]]) for (let i = 0; i < 4; i++) rowsUi.push(rt(v, 50, d, +(k + i * 1.1).toFixed(1), +(26.9 + i).toFixed(1), { insulation_rise: "H:150K Stand-by/ 40°C", ...(i === 2 ? { efficiency_pct: 93.5 } : {}) }));
+for (const v of [380, 415]) for (const [d, k] of [["continuous", 33.6], ["standby", 36.9]]) for (let i = 0; i < 4; i++) rowsUi.push(rt(v, 50, d, +(k + i * 1.1).toFixed(1), +(26.9 + i).toFixed(1), { insulation_rise: "H:150K Stand-by/ 40°C", ...(i === 2 ? { efficiency_pct: 93.5 } : {}),
+  ...(i === 0 ? { winding: "311/312/12" } : i === 1 ? { winding: "13/14", winding_note: "Winding 13/14 is the recommended option for 380V (60Hz)" } : {}) }));
 const ALT_UI = { alternator: [{ id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null, fields: { ratings: rowsUi } }] };
 // Soát #1309 L3 (Khoa chốt 02/12/2026): dòng cùng MỌI điều kiện mà khác kVA / kW hiện cả hai, đánh dấu + một câu ghi chú; không gộp, không chọn số.
 // HCI444C 380 V 60 Hz liên tục 105/40°C có 240 và 275 kVA; cặp 415 V chỉ khác hiệu suất thì không ghi chú.
@@ -317,8 +318,36 @@ test.describe("đầu phát: dòng cùng điều kiện khác kVA / kW", () => {
     await expect(b60.locator("tbody tr").nth(0)).toContainText("cùng điều kiện, khác số");
     await expect(b60.locator("tbody tr").nth(2)).not.toContainText("cùng điều kiện, khác số"); // 415 V chỉ khác hiệu suất
     await expect(b60.locator(".rdupnote")).toHaveCount(1);
-    await expect(b60.locator(".rdupnote")).toHaveText("Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu \"cùng điều kiện, khác số\"), có thể khác cách nối; xem tài liệu gốc.");
+    await expect(b60.locator(".rdupnote")).toHaveText("Nguồn ghi hai số cho cùng điều kiện (các dòng đánh dấu \"cùng điều kiện, khác số\"), có thể khác cách nối hoặc hai tài liệu làm tròn khác nhau; xem tài liệu gốc.");
     await expect(b50.locator(".chip, .rdupnote")).toHaveCount(0);
+  });
+});
+// ban-chuan-winding (Khoa 02/12/2026): HCI444C 380 V 60 Hz liên tục 105/40°C: 240 kVA là cuộn dây 311/312/12, 275 kVA là cuộn dây 13/14
+// (Ratings Book n2001) → hai điều kiện, không đánh dấu; lời khuyên nguồn ghi in nguyên văn dưới bảng. "311" (tờ riêng) và "311/312/12"
+// chung số 311 nên vẫn là cùng điều kiện: khác số thì đánh dấu.
+const WDG_NOTE = "Winding 13/14 is the recommended option for 380V (60Hz)";
+const ALT_WDG = { alternator: [{ id: "alternator:TGI184S16", key: "TGI184S16", hash: "a1", model: "TGI184S16", make: null, fields: { ratings: [
+  rt(380, 60, "continuous", 240, 192, { ...hciC, winding: "311/312/12" }), rt(380, 60, "continuous", 275, 220, { ...hciC, winding: "13/14", winding_note: WDG_NOTE }),
+  rt(440, 50, "continuous", 33.6, 26.9, { ...hciC, winding: "311" }), rt(440, 50, "continuous", 33.6, 26.8, { ...hciC, winding: "311/312/12" })] } }] };
+test.describe("đầu phát: cuộn dây", () => {
+  test.use({ patch: { specstd: ALT_WDG } });
+  test("cột 'Cuộn dây (chữ nguồn)', khác cuộn dây không đánh dấu, lời khuyên nguồn dưới bảng", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#dau-phat");
+    await ready(page);
+    await page.locator('#catBody tr[data-catitem="TGI184S16"]').click();
+    const dd = page.locator("#catBody dt", { hasText: "Định mức theo điện áp" }).locator("xpath=following-sibling::dd[1]");
+    const b60 = dd.locator("details", { hasText: "60 Hz ·" }), b50 = dd.locator("details", { hasText: "50 Hz ·" });
+    expect(await b60.locator("th").allTextContents()).toEqual(["Điện áp (V)", "kVA", "kW", "Số pha", "Chế độ", "Cấp / độ tăng nhiệt (chữ nguồn)", "Cuộn dây (chữ nguồn)", "Nguồn"]);
+    await expect(b60.locator("tbody tr")).toHaveCount(2);
+    await expect(b60.locator("tbody tr").nth(0)).toHaveText(/^380\s*275\s*220\s*3\s*liên tục \(continuous\)\s*105\/40°C\s*13\/14 \*\s*2 nhà cung cấp$/);
+    await expect(b60.locator("tbody tr").nth(1)).toHaveText(/^380\s*240\s*192\s*3\s*liên tục \(continuous\)\s*105\/40°C\s*311\/312\/12\s*2 nhà cung cấp$/);
+    await expect(b60.locator("tbody tr").nth(0).locator("span[title]")).toHaveAttribute("title", WDG_NOTE);
+    await expect(b60.locator(".chip, .rdupnote")).toHaveCount(0);
+    await expect(b50.locator(".chip", { hasText: "cùng điều kiện, khác số" })).toHaveCount(2);
+    await expect(dd.locator(".rwdgnote")).toHaveCount(1);
+    await expect(dd.locator(".rwdgnote")).toHaveText(`* Cuộn dây: nguồn ghi "${WDG_NOTE}".`);
+    await expect(dd).not.toContainText("nguồn không ghi: cách nối, cuộn dây");
   });
 });
 for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobile 375", { width: 375, height: 800 }]]) {

@@ -84,8 +84,8 @@ test("N2 victory n114: khối \"6 | 105 | 120 | 6.25\" từ V64F / V88F → bỏ
 test("Không bỏ: dòng tự khớp hình học (N3), không chắc ô nào sai (N1k), sai số xi lanh (N1z), chỉ khác số đông (N3)", () => {
   const d = eng("depco-power", 2122).find((r) => r.model === "S6R-PTA");               // 170 × 220 × 6 = 29.96: tự khớp (bài học #1283)
   assert.equal(spec(d, "disp"), "29.96");
-  const c = eng("depco-power", 2273).find((r) => r.model === "CURSOR13TE3A.S551");     // 12.88 khớp 1 NCC khác: không chắc
-  assert.equal(spec(c, "disp"), "12.88"); assert.equal(spec(c, "bore"), "130 X 150");
+  const c = eng("depco-power", 2273).find((r) => r.model === "CURSOR13TE3A.S551");     // 12.88 khớp 1 NCC khác: không bỏ dung tích; từ 02/12/2026 bore `fixspec` 130 → 135 (sua-gia-tri-sai-67, trang chị em + powerpack)
+  assert.equal(spec(c, "disp"), "12.88"); assert.equal(spec(c, "bore"), "135 X 150"); assert.equal(c.fixed[0].from, "130 X 150");
   const y = eng("yunding-jiangsu", 2008).find((r) => r.model === "WP6D152E310");       // sai xi lanh (9): ghi nhận, không sửa ở PR này
   assert.equal(spec(y, "disp"), "6.75"); assert.equal(spec(y, "cyl"), undefined); // 9 xi lanh đã bỏ ở dropspec-cyl (suppliers/dropspec-cyl.test.mjs)
   const f = eng("fukangsi-yangzhou", 2002).find((r) => r.model === "YC6TD780L-D20");   // 16.35 ↔ 152 × 180 (5 NCC): không chắc
