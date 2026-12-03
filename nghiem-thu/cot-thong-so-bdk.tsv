@@ -1,0 +1,257 @@
+key	model	o	cong_co	cong_khong	chuc_nang
+DSE7320	DSE7320	Dòng nguồn			
+DSE8610	DSE8610	Dòng nguồn			
+DSE6120	DSE6120	Dòng nguồn			
+HGM6110	HGM6110	Dòng nguồn			
+DSE6020	DSE6020	Dòng nguồn			
+HGM6120N	HGM6120N	Thông số	usb		auto_start_stop=yes,mains_failure=yes
+AMF25	AMF25	Dòng nguồn			
+HGM6120	HGM6120	Dòng nguồn			
+DSE4520	DSE4520	Dòng nguồn			
+DSE7310	DSE7310	Dòng nguồn			
+AMF20	AMF20	Dòng nguồn			
+DSE3110	DSE3110	Thông số	usb,can		auto_start_stop=yes
+DSE7320MKII	DSE7320MKII	Thông số	usb,rs232,rs485,can,modbus_rtu		auto_start_stop=yes,mains_failure=yes,ecu_support=yes
+DSE8610MKII	DSE8610MKII	Thông số	usb,rs232,rs485,ethernet,can,modbus_rtu,modbus_tcp,snmp		auto_start_stop=yes,ecu_support=yes,synchronising=yes
+DSE7420	DSE7420	Dòng nguồn			
+HGM9510	HGM9510	Thông số	usb,rs485,can		auto_start_stop=yes,ecu_support=yes,synchronising=yes
+DSE8620	DSE8620	Dòng nguồn			
+DSE4620	DSE4620	Thông số	usb		auto_start_stop=yes
+DSE6120MKII	DSE6120 MKII	Dòng nguồn			
+DSE7310MKII	DSE7310 MKII	Thông số	usb,rs232,rs485,can,modbus_rtu		auto_start_stop=yes,ecu_support=yes
+HGM6110N	HGM6110N	Thông số	usb		auto_start_stop=yes
+INTELIGEN	InteliGen	Dòng nguồn			
+DSE8660	DSE8660	Dòng nguồn			
+HGM6120CAN	HGM6120CAN	Thông số	usb,can		auto_start_stop=yes,mains_failure=yes,ecu_support=yes
+HGM420	HGM420	Thông số			auto_start_stop=yes,mains_failure=yes
+AGC150	AGC-150	Thông số	usb,rs485,ethernet,can,modbus_rtu,modbus_tcp		auto_start_stop=yes,mains_failure=yes,ecu_support=yes,synchronising=yes
+AMF8	AMF8	Dòng nguồn			
+DSE6110	DSE6110	Dòng nguồn			
+DSE7120	DSE7120	Dòng nguồn			
+DSE7220	DSE7220	Thông số	usb		auto_start_stop=yes,mains_failure=yes
+HGM6120U	HGM6120U	Thông số			auto_start_stop=yes,mains_failure=yes
+APM403	APM403	Dòng nguồn			
+DSE7410	DSE7410	Dòng nguồn			
+IG1000	IG1000	Dòng nguồn			
+APM303	APM303	Dòng nguồn			
+DKG116	DKG-116	Dòng nguồn			
+DKG309	DKG-309	Thông số	rs232,rs485		mains_failure=yes,ecu_support=yes
+DSE4510	DSE4510	Dòng nguồn			
+DSE4520MKII	DSE4520 MKII	Thông số	usb,can		mains_failure=yes,ecu_support=yes
+DSE6010MKII	DSE6010 MKII	Thông số	usb,can		auto_start_stop=yes
+DSE6020MKII	DSE6020 MKII	Thông số	usb,can		auto_start_stop=yes
+DSE6110MKII	DSE6110 MKII	Dòng nguồn			
+DSE6110MKIII	DSE6110 MKIII	Thông số	usb,can		auto_start_stop=yes,ecu_support=yes
+DSE7120MKII	DSE7120MKII	Dòng nguồn			
+DSE8620MKII	DSE8620 MKII	Thông số	rs232,rs485,ethernet,can		mains_failure=yes,synchronising=yes
+DSE8660MKII	DSE8660 MKII	Thông số	usb,rs232,rs485,ethernet,can,modbus_rtu,modbus_tcp,snmp		ecu_support=yes,synchronising=yes
+EASYGEN1800	easYgen-1800	Thông số	usb,rs485,ethernet,can		mains_failure=yes,ecu_support=yes
+HGM4020T	HGM4020T	Thông số	usb,rs485,modbus_rtu		auto_start_stop=yes
+HGM6100N	HGM6100N	Dòng nguồn			
+HGM6110NC	HGM6110NC	Thông số	usb,rs485		auto_start_stop=yes
+HGM6110U	HGM6110U	Thông số			auto_start_stop=yes
+HGM6120UC	HGM6120UC	Thông số	rs485		auto_start_stop=yes,mains_failure=yes
+HGM7210	HGM7210	Thông số	usb,rs232,rs485		auto_start_stop=yes
+HGM9320	HGM9320	Thông số	usb,rs232,rs485		auto_start_stop=yes
+HGM9510N	HGM9510N	Thông số	usb,rs485,ethernet,can		auto_start_stop=yes,ecu_support=yes,synchronising=yes
+HGM9530	HGM9530	Thông số	usb,rs485,can		auto_start_stop=yes,ecu_support=yes,synchronising=yes
+INTELIGENNT	InteliGen NT	Thông số	rs232,can		ecu_support=yes,synchronising=yes
+INTELILITE	InteliLite	Dòng nguồn			
+INTELILITE4MRS16	InteliLite 4 MRS16	Thông số	usb,rs485,can		ecu_support=yes
+MRS10	MRS10	Dòng nguồn			
+MRS16	MRS16	Dòng nguồn			
+POWERCOMMAND33	PowerCommand 3.3	Dòng nguồn			
+SGC420	SGC-420	Thông số	usb,rs485,can		mains_failure=yes,ecu_support=yes
+HGM1375	HGM1375	Dòng nguồn			
+6110K	6110K	Dòng nguồn			
+AMF9	AMF9	Dòng nguồn			
+GCCP13	GCCP 1.3	Dòng nguồn			
+HGM1875	HGM1875	Dòng nguồn			
+PLC920	PLC-920	Dòng nguồn			
+TG350	TG350	Dòng nguồn			
+AC03	AC03	Dòng nguồn			
+AGC	AGC	Dòng nguồn			
+AGC4	AGC-4	Thông số	usb,ethernet,can		mains_failure=yes,synchronising=yes
+AMF5	AMF5	Dòng nguồn			
+AUTMP12	AUT-MP12	Dòng nguồn			
+AUTMP15	AUT-MP15	Dòng nguồn			
+DKG307	DKG-307	Thông số	rs232		mains_failure=yes,ecu_support=yes
+DKG317	DKG-317	Dòng nguồn			
+DSE334	DSE 334	Dòng nguồn			
+DSEG4500	DSE G4500	Dòng nguồn			
+DSE4310	DSE4310	Dòng nguồn			
+DSE4320	DSE4320	Dòng nguồn			
+DSE4410	DSE4410	Dòng nguồn			
+DSE4420	DSE4420	Dòng nguồn			
+DSE4610	DSE4610	Thông số	usb		auto_start_stop=yes
+DSE5500	DSE5500	Dòng nguồn			
+DSE5510	DSE5510	Dòng nguồn			
+DSE6010	DSE6010	Dòng nguồn			
+DSE6120MKIII	DSE6120 MKIII	Thông số	usb		auto_start_stop=yes,mains_failure=yes,ecu_support=yes
+DSE6610	DSE6610	Dòng nguồn			
+DSE6620	DSE6620	Dòng nguồn			
+DSE7000	DSE7000	Dòng nguồn			
+DSE7110	DSE7110	Dòng nguồn			
+DSE7110MKII	DSE7110 MKII	Dòng nguồn			
+DSE7200	DSE7200	Dòng nguồn			
+DSE7210	DSE7210	Thông số	usb,can		auto_start_stop=yes
+DSE7300	DSE7300	Dòng nguồn			
+DSE7410MKII	DSE7410 MKII	Thông số	usb,rs232,rs485,ethernet,can,modbus_rtu,modbus_tcp,snmp		auto_start_stop=yes,ecu_support=yes
+DSE7420MKII	DSE7420 MKII	Thông số	usb,rs232,rs485,ethernet,can,modbus_rtu,modbus_tcp,snmp		auto_start_stop=yes,mains_failure=yes,ecu_support=yes
+DSE7450	DSE7450	Dòng nguồn			
+DSE7500	DSE7500	Dòng nguồn			
+DSE7510	DSE7510	Dòng nguồn			
+DSE7570	DSE7570	Dòng nguồn			
+DSE8000	DSE8000	Dòng nguồn			
+DSE8003	DSE8003	Dòng nguồn			
+DSE8003MKII	DSE8003 MKII	Thông số	usb,rs232,rs485,ethernet		
+DSE8004	DSE8004	Dòng nguồn			
+DSE8005	DSE8005	Dòng nguồn			
+DSE8680	DSE8680	Thông số	usb,rs232,rs485,ethernet,modbus_rtu,modbus_tcp		synchronising=yes
+DSE8710	DSE8710	Dòng nguồn			
+DSE8760	DSE8760	Dòng nguồn			
+DSE8810	DSE8810	Dòng nguồn			
+DSE8860	DSE8860	Dòng nguồn			
+DSE8920	DSE8920	Dòng nguồn			
+DSE8920MKII	DSE8920MKII	Dòng nguồn			
+DST4602EVOLUTION	DST4602Evolution	Thông số	usb,rs232,rs485,ethernet,can,modbus_rtu,modbus_tcp		auto_start_stop=yes,mains_failure=yes,ecu_support=yes,synchronising=yes
+EASYGEN100	easYgen-100	Dòng nguồn			
+EASYGEN1000	easYgen-1000	Dòng nguồn			
+EASYGEN1400	easYgen-1400	Thông số	usb,can		mains_failure=yes,ecu_support=yes
+EASYGEN1600	easYgen-1600	Thông số	usb,rs485,can		mains_failure=yes,ecu_support=yes
+EASYGEN1700	easYgen-1700	Thông số	usb,rs485,can		mains_failure=yes,ecu_support=yes
+EASYGEN3100	easYgen-3100	Thông số	usb,ethernet,can,modbus_rtu		auto_start_stop=yes,mains_failure=yes,ecu_support=yes,synchronising=yes
+EASYGEN3200	easYgen-3200	Dòng nguồn			
+EASYGEN3400	easYgen-3400	Thông số	usb,ethernet,can		synchronising=yes
+EASYGEN3500	easYgen-3500	Thông số	usb,ethernet,can		synchronising=yes
+EASYGEN3500XT	easYgen-3500XT	Dòng nguồn			
+GC310	GC310	Dòng nguồn			
+GC315	GC315	Dòng nguồn			
+GC315PLUS	GC315Plus	Dòng nguồn			
+GC350	GC350	Dòng nguồn			
+GC400	GC400	Dòng nguồn			
+GC500PLUS	GC500Plus	Dòng nguồn			
+GC600	GC600	Thông số	usb,rs232,rs485,ethernet,can,modbus_rtu,snmp		auto_start_stop=yes,ecu_support=yes,synchronising=yes
+GCCP	GCCP	Dòng nguồn			
+GCCP12	GCCP 1.2	Dòng nguồn			
+HGM1000E	HGM1000E	Dòng nguồn			
+HGM1100E	HGM1100E	Dòng nguồn			
+HGM1250E	HGM1250E	Dòng nguồn			
+HGM1500E	HGM1500E	Dòng nguồn			
+HGM1500EA	HGM1500EA	Dòng nguồn			
+HGM1500EB	HGM1500EB	Dòng nguồn			
+HGM1650E	HGM1650E	Dòng nguồn			
+HGM1650EA	HGM1650EA	Dòng nguồn			
+HGM1650EB	HGM1650EB	Dòng nguồn			
+HGM1790	HGM1790	Dòng nguồn			
+HGM2063E	HGM2063E	Dòng nguồn			
+HGM2063EA	HGM2063EA	Dòng nguồn			
+HGM2200E	HGM2200E	Dòng nguồn			
+HGM2200EA	HGM2200EA	Dòng nguồn			
+HGM2250E	HGM2250E	Dòng nguồn			
+HGM2250EA	HGM2250EA	Dòng nguồn			
+HGM2500E	HGM2500E	Dòng nguồn			
+HGM2500EA	HGM2500EA	Dòng nguồn			
+HGM2500EB	HGM2500EB	Dòng nguồn			
+HGM2500EC	HGM2500EC	Dòng nguồn			
+HGM2750E	HGM2750E	Dòng nguồn			
+HGM2750EA	HGM2750EA	Dòng nguồn			
+HGM3000E	HGM3000E	Dòng nguồn			
+HGM3000EA	HGM3000EA	Dòng nguồn			
+HGM3300E	HGM3300E	Dòng nguồn			
+HGM3300EA	HGM3300EA	Dòng nguồn			
+HGM3300EB	HGM3300EB	Dòng nguồn			
+HGM3438E	HGM3438E	Dòng nguồn			
+HGM3438EA	HGM3438EA	Dòng nguồn			
+HGM3575	HGM3575	Dòng nguồn			
+HGM3575E	HGM3575E	Dòng nguồn			
+HGM3750E	HGM3750E	Dòng nguồn			
+HGM3750EA	HGM3750EA	Dòng nguồn			
+HGM410	HGM410	Thông số			auto_start_stop=yes
+HGM4125E	HGM4125E	Dòng nguồn			
+HGM4125EA	HGM4125EA	Dòng nguồn			
+HGM6100CAN	HGM6100CAN	Dòng nguồn			
+HGM6100U	HGM6100U	Dòng nguồn			
+HGM6110CAN	HGM6110CAN	Thông số	usb,can		auto_start_stop=yes,ecu_support=yes
+HGM6110UC	HGM6110UC	Thông số	rs485		auto_start_stop=yes
+HGM6120CAN4G	HGM6120CAN-4G	Dòng nguồn			
+HGM6120NC	HGM6120NC	Thông số	usb,rs485		auto_start_stop=yes,mains_failure=yes
+HGM6500	HGM6500	Dòng nguồn			
+HGM7100A	HGM7100A	Dòng nguồn			
+HGM7100N	HGM7100N	Dòng nguồn			
+HGM7110	HGM7110	Dòng nguồn			
+HGM7110N	HGM7110N	Thông số	usb,rs485,ethernet		auto_start_stop=yes,ecu_support=yes
+HGM7120A	HGM7120A	Dòng nguồn			
+HGM7120N	HGM7120N	Thông số	usb,rs485,ethernet		auto_start_stop=yes,mains_failure=yes,ecu_support=yes
+HGM7120UC	HGM7120UC	Dòng nguồn			
+HGM7200	HGM7200	Dòng nguồn			
+HGM7210CAN	HGM7210CAN	Thông số	usb,rs232,rs485,can		auto_start_stop=yes,ecu_support=yes
+HGM7220	HGM7220	Thông số	usb,rs232,rs485		auto_start_stop=yes
+HGM7220CAN	HGM7220CAN	Thông số	usb,rs232,rs485,can		auto_start_stop=yes,ecu_support=yes
+HGM9210	HGM9210	Dòng nguồn			
+HGM9220	HGM9220	Dòng nguồn			
+HGM9310	HGM9310	Thông số	usb,rs232,rs485		auto_start_stop=yes
+HGM9310CAN	HGM9310CAN	Dòng nguồn			
+HGM9310MPU	HGM9310MPU	Dòng nguồn			
+HGM9320CAN	HGM9320CAN	Dòng nguồn			
+HGM9320MPU	HGM9320MPU	Dòng nguồn			
+HGM9410	HGM9410	Dòng nguồn			
+HGM9420	HGM9420	Dòng nguồn			
+HGM9420LT	HGM9420LT	Dòng nguồn			
+HGM9420N	HGM9420N	Thông số	usb,rs485,ethernet,can		auto_start_stop=yes,mains_failure=yes,ecu_support=yes,synchronising=yes
+HGM9500	HGM9500	Dòng nguồn			
+HGM9520	HGM9520	Thông số	usb,rs485,can		auto_start_stop=yes,mains_failure=yes,ecu_support=yes,synchronising=yes
+HGM9520N	HGM9520N	Dòng nguồn			
+HGM9530N	HGM9530N	Thông số	usb,rs485,ethernet,can		auto_start_stop=yes,ecu_support=yes,synchronising=yes
+HGM9540	HGM9540	Dòng nguồn			
+HGM9600	HGM9600	Dòng nguồn			
+HGM9610	HGM9610	Thông số	usb,rs232,rs485,ethernet,can		auto_start_stop=yes,ecu_support=yes
+HGM9620	HGM9620	Thông số	usb,rs232,rs485,ethernet,can		auto_start_stop=yes,ecu_support=yes
+IGNT	IG-NT	Dòng nguồn			
+IGNTCBB	IG-NTC-BB	Dòng nguồn			
+IG200	IG200	Dòng nguồn			
+IG500	IG500	Dòng nguồn			
+INTELIDRIVE	InteliDrive	Thông số	rs232,can,modbus_rtu,modbus_tcp		ecu_support=yes
+INTELIDRIVEDCUMARINE	InteliDrive DCU Marine	Dòng nguồn			
+INTELIGEN1000	InteliGen 1000	Thông số	usb,rs485,ethernet,can,snmp		ecu_support=yes,synchronising=yes
+INTELIGEN1000MARINE	InteliGen 1000 Marine	Dòng nguồn			
+INTELIGEN4	InteliGen 4	Thông số	usb,rs485,can,modbus_rtu,modbus_tcp,snmp		ecu_support=yes,synchronising=yes
+INTELIGEN500	InteliGen 500	Thông số	usb,rs485,ethernet,can,modbus_rtu,modbus_tcp,snmp		ecu_support=yes,synchronising=yes
+INTELIGENNTC	InteliGen NTC	Thông số	usb,rs232,rs485,ethernet,can,modbus_tcp		ecu_support=yes,synchronising=yes
+INTELILITE4	InteliLite 4	Dòng nguồn			
+INTELILITE4AMF20	InteliLite 4 AMF20	Thông số	usb,can		mains_failure=yes,ecu_support=yes
+INTELILITE4AMF25	InteliLite 4 AMF25	Thông số	usb,rs485,can		mains_failure=yes,ecu_support=yes
+INTELILITE4AMF8	InteliLite 4 AMF8	Thông số	usb,can		mains_failure=yes,ecu_support=yes
+INTELILITE4AMF9	InteliLite 4 AMF9	Thông số	usb,can		mains_failure=yes,ecu_support=yes
+INTELILITEMRS15	InteliLITE MRS15	Dòng nguồn			
+INTELILITENTAMF20	InteliLite NT AMF20	Dòng nguồn			
+INTELILITENTMRS15	InteliLITE NT MRS15	Dòng nguồn			
+INTELIMAINS	InteliMains	Dòng nguồn			
+INTELIMAINSNTC	InteliMains NTC	Thông số	usb,rs232,rs485,ethernet,modbus_tcp		synchronising=yes
+INTELINANO	InteliNano	Dòng nguồn			
+INTELINANOAMF5	InteliNano AMF5	Thông số	usb,can		mains_failure=yes,ecu_support=yes
+INTELISYS	InteliSys	Dòng nguồn			
+INTELISYSGAS	InteliSys Gas	Thông số	usb,rs232,rs485,ethernet,modbus_tcp		synchronising=yes
+INTELISYSNT	InteliSys NT	Dòng nguồn			
+INTELISYSNTC	InteliSys NTC	Thông số	usb,rs232,rs485,ethernet,can,modbus_tcp		ecu_support=yes,synchronising=yes
+INTELIVISION15TOUCH	InteliVision 15 Touch	Dòng nguồn			
+M80D	M80-D	Dòng nguồn			
+MP15	MP15	Dòng nguồn			
+PC12	PC 1.2	Dòng nguồn			
+PLC500	PLC-500	Dòng nguồn			
+POWERCOMMAND11	PowerCommand 1.1	Dòng nguồn			
+POWERCOMMAND12	PowerCommand 1.2	Dòng nguồn			
+POWERCOMMAND22	PowerCommand 2.2	Dòng nguồn			
+POWERSTART0600	PowerStart 0600	Dòng nguồn			
+PS0600	PS0600	Dòng nguồn			
+RGK420SA	RGK420SA	Dòng nguồn			
+BRAND:DEEPSEA	Deep Sea (không ghi model)	Dòng nguồn			
+BRAND:COMAP	ComAp (không ghi model)	Dòng nguồn			
+BRAND:SMARTGEN	SmartGen (không ghi model)	Dòng nguồn			
+BRAND:DEIF	DEIF (không ghi model)	Dòng nguồn			
+BRAND:MEBAY	Mebay (không ghi model)	Dòng nguồn			
+BRAND:HARSEN	Harsen (không ghi model)	Dòng nguồn			
+BRAND:DATAKOM	Datakom (không ghi model)	Dòng nguồn			
+BRAND:WOODWARD	Woodward (không ghi model)	Dòng nguồn			
+BRAND:SHUANGLING	Shuangling (không ghi model)	Dòng nguồn			
+BRAND:XINGNUO	Xingnuo (không ghi model)	Dòng nguồn			

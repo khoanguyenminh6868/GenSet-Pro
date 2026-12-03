@@ -1,0 +1,220 @@
+loai	chi_tiet (cot tuy loai: doc / NCC / n / Hz / V / che do / cap / kVA/kW / hieu suat / cuon day)
+reader-doi	stamford-avk-china#1070.md winding: "311"→"311/312"	32
+reader-doi	wintpower#1015.md winding: null→"312"	32
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	380	continuous	125/40°C	1110/888	95.4	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	60	416	continuous	125/40°C	1275/1020	95.4	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	380	continuous	105/40°C	1000/800	95.6	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	415	continuous	125/40°C	1110/888	95.6	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	440	continuous	125/40°C	1110/888	95.7	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	60	460	continuous	105/40°C	1275/1020	95.7	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	415	continuous	105/40°C	1000/800	95.8	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	440	continuous	105/40°C	1000/800	95.9	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	380	standby	163/27°C	1220/976	95.1	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	60	416	standby	163/27°C	1400/1120	95.1	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	380	standby	150/40°C	1180/944	95.2	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	400	standby	163/27°C	1230/984	95.2	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	400	standby	150/40°C	1190/952	95.3	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	60	416	standby	150/40°C	1350/1080	95.3	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	60	480	standby	163/27°C	1575/1260	95.3	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	415	standby	163/27°C	1220/976	95.4	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	60	480	standby	150/40°C	1525/1220	95.4	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	415	standby	150/40°C	1180/944	95.5	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	440	standby	163/27°C	1220/976	95.5	311	
+ratings-mat	alternator:HCI634K	stamford-avk-china	1070	50	440	standby	150/40°C	1180/944	95.6	311	
+ratings-them	alternator:HCI544C	stamford-avk-china	1049	50	400	standby	150/40°C	512/410	93.7	311	
+ratings-them	alternator:HCI544C	stamford-avk-china	1049	50	380	standby	150/40°C	478/382	93.8	311	
+ratings-them	alternator:HCI544C	stamford-avk-china	1049	50	415	standby	150/40°C	478/382	94.2	311	
+ratings-them	alternator:HCI544E	stamford-avk-china	1010	50	380	standby	150/40°C	636/509	94.5	311	
+ratings-them	alternator:HCI544E	stamford-avk-china	1010	50	415	standby	150/40°C	636/509	94.8	311	
+ratings-them	alternator:HCI544E	stamford-avk-china	1010	50	440	standby	150/40°C	636/509	95	311	
+ratings-them	alternator:HCI544F	stamford-avk-china	1050	50	380	standby	163/27°C	738/590	94.4	311	
+ratings-them	alternator:HCI544F	stamford-avk-china	1050	50	400	standby	163/27°C	738/590	94.6	311	
+ratings-them	alternator:HCI544F	stamford-avk-china	1050	50	415	standby	163/27°C	738/590	94.8	311	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	380	continuous	125/40°C	1110/888	95.4	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	416	continuous	125/40°C	1275/1020	95.4	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	400	continuous	125/40°C	1135/904	95.5	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	440	continuous	125/40°C	1338/1070	95.5	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	460	continuous	125/40°C	1388/1110	95.5	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	480	continuous	125/40°C	1438/1150	95.5	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	380	continuous	105/40°C	1000/800	95.6	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	415	continuous	125/40°C	1110/888	95.6	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	416	continuous	105/40°C	1188/950	95.6	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	440	continuous	105/40°C	1238/990	95.6	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	400	continuous	105/40°C	1018/814	95.7	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	440	continuous	125/40°C	1110/888	95.7	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	460	continuous	105/40°C	1275/1020	95.7	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	480	continuous	105/40°C	1313/1050	95.7	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	415	continuous	105/40°C	1000/800	95.8	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	440	continuous	105/40°C	1000/800	95.9	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	380	standby	163/27°C	1220/976	95.1	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	416	standby	163/27°C	1400/1120	95.1	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	380	standby	150/40°C	1180/944	95.2	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	400	standby	163/27°C	1230/984	95.2	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	440	standby	163/27°C	1463/1170	95.2	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	400	standby	150/40°C	1190/952	95.3	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	416	standby	150/40°C	1350/1080	95.3	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	440	standby	150/40°C	1413/1130	95.3	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	460	standby	163/27°C	1519/1215	95.3	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	480	standby	163/27°C	1575/1260	95.3	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	415	standby	163/27°C	1220/976	95.4	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	460	standby	150/40°C	1469/1175	95.4	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	60	480	standby	150/40°C	1525/1220	95.4	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	415	standby	150/40°C	1180/944	95.5	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	440	standby	163/27°C	1220/976	95.5	311/312	
+ratings-them	alternator:HCI634K	stamford-avk-china	1070	50	440	standby	150/40°C	1180/944	95.6	311/312	
+dup-sau-moi	alternator:HCI544C	50	380	standby	150/40°C	478/382	93.8	311
+dup-sau-moi	alternator:HCI544C	50	380	standby	150/40°C	478/382.4		311/312/12
+dup-sau-moi	alternator:HCI544C	50	400	standby	150/40°C	512/410	93.7	311
+dup-sau-moi	alternator:HCI544C	50	400	standby	150/40°C	512/409.6		311/312/12
+dup-sau-moi	alternator:HCI544C	50	415	standby	150/40°C	478/382	94.2	311
+dup-sau-moi	alternator:HCI544C	50	415	standby	150/40°C	478/382.4		311/312/12
+dup-sau-moi	alternator:HCI544E	50	380	standby	150/40°C	636/509	94.5	311
+dup-sau-moi	alternator:HCI544E	50	380	standby	150/40°C	636/508.8		311/312/12
+dup-sau-moi	alternator:HCI544E	50	415	standby	150/40°C	636/509	94.8	311
+dup-sau-moi	alternator:HCI544E	50	415	standby	150/40°C	636/508.8		311/312/12
+dup-sau-moi	alternator:HCI544E	50	440	standby	150/40°C	636/509	95	311
+dup-sau-moi	alternator:HCI544E	50	440	standby	150/40°C	636/508.8		311/312/12
+dup-sau-moi	alternator:HCI544F	50	380	standby	163/27°C	738/590	94.4	311
+dup-sau-moi	alternator:HCI544F	50	380	standby	163/27°C	738/590.4		311/312/12
+dup-sau-moi	alternator:HCI544F	50	400	standby	163/27°C	738/590	94.6	311
+dup-sau-moi	alternator:HCI544F	50	400	standby	163/27°C	738/590.4		311/312/12
+dup-sau-moi	alternator:HCI544F	50	415	standby	163/27°C	738/590	94.8	311
+dup-sau-moi	alternator:HCI544F	50	415	standby	163/27°C	738/590.4		311/312/12
+dup-sau-moi	alternator:HCI634K	50	400	continuous	105/40°C	1018/814	95.7	311/312
+dup-sau-moi	alternator:HCI634K	50	400	continuous	105/40°C	1018/814.4		311/312/12
+dup-sau-moi	alternator:HCI634K	50	400	continuous	125/40°C	1135/904	95.5	311/312
+dup-sau-moi	alternator:HCI634K	50	400	continuous	125/40°C	1135/908		311/312/12
+dup-sau-moi	alternator:HCI634K	60	416	continuous	105/40°C	1188/950	95.6	311/312
+dup-sau-moi	alternator:HCI634K	60	416	continuous	105/40°C	1188/950.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	440	continuous	105/40°C	1238/990	95.6	311/312
+dup-sau-moi	alternator:HCI634K	60	440	continuous	105/40°C	1238/990.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	480	continuous	105/40°C	1313/1050	95.7	311/312
+dup-sau-moi	alternator:HCI634K	60	480	continuous	105/40°C	1313/1050.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	440	continuous	125/40°C	1338/1070	95.5	311/312
+dup-sau-moi	alternator:HCI634K	60	440	continuous	125/40°C	1338/1070.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	460	continuous	125/40°C	1388/1110	95.5	311/312
+dup-sau-moi	alternator:HCI634K	60	460	continuous	125/40°C	1388/1110.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	480	continuous	125/40°C	1438/1150	95.5	311/312
+dup-sau-moi	alternator:HCI634K	60	480	continuous	125/40°C	1438/1150.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	440	standby	150/40°C	1413/1130	95.3	311/312
+dup-sau-moi	alternator:HCI634K	60	440	standby	150/40°C	1413/1130.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	460	standby	150/40°C	1469/1175	95.4	311/312
+dup-sau-moi	alternator:HCI634K	60	460	standby	150/40°C	1469/1175.2		311/312/12
+dup-sau-moi	alternator:HCI634K	60	440	standby	163/27°C	1463/1170	95.2	311/312
+dup-sau-moi	alternator:HCI634K	60	440	standby	163/27°C	1463/1170.4		311/312/12
+dup-sau-moi	alternator:HCI634K	60	460	standby	163/27°C	1519/1215	95.3	311/312
+dup-sau-moi	alternator:HCI634K	60	460	standby	163/27°C	1519/1215.2		311/312/12
+dup-sau-van-co	alternator:PI044F	50	440	standby	163/27°C	13.1/10.5	82.2	311
+dup-sau-van-co	alternator:PI044F	50	440	standby	163/27°C	13.1/10.4		311/312/12
+dup-sau-van-co	alternator:PI044G	60	380	standby	150/40°C	19.7/15.7		13/14
+dup-sau-van-co	alternator:PI044G	60	380	standby	150/40°C	19.7/15.8	82.9	14
+dup-sau-van-co	alternator:PI144H	50	440	standby	150/40°C	35.6/28.5	87.7	311
+dup-sau-van-co	alternator:PI144H	50	440	standby	150/40°C	35.6/28.4		311/312/12
+dup-sau-van-co	alternator:PI144H	50	440	standby	163/27°C	36.6/29.3	87.5	311
+dup-sau-van-co	alternator:PI144H	50	440	standby	163/27°C	36.6/29.2		311/312/12
+dup-sau-van-co	alternator:S1L2J	50	380	continuous	105/40°C	29.2/23.3		311/312/12
+dup-sau-van-co	alternator:S1L2J	50	380	continuous	105/40°C	29.2/23.4	89.1	311/711
+dup-sau-van-co	alternator:S1L2Y	50	380	continuous	105/40°C	52.1/41.6		311/312/12
+dup-sau-van-co	alternator:S1L2Y	50	380	continuous	105/40°C	52.1/41.7	90.9	311/711
+dup-sau-van-co	alternator:S1L2Y	50	380	continuous	125/40°C	57.2/45.7		311/312/12
+dup-sau-van-co	alternator:S1L2Y	50	380	continuous	125/40°C	57.2/45.8	90.2	311/711
+dup-sau-van-co	alternator:UCI224D	50	440	continuous	105/40°C	33.6/26.9	89.7	311
+dup-sau-van-co	alternator:UCI224D	50	440	continuous	105/40°C	33.6/26.8		311/312/12
+dup-sau-van-co	alternator:UCI224D	50	440	standby	150/40°C	39.1/31.3	89.5	311
+dup-sau-van-co	alternator:UCI224D	50	440	standby	150/40°C	39.1/31.2		311/312/12
+dup-sau-van-co	alternator:UCI224D	50	440	standby	163/27°C	41.2/33	89.4	311
+dup-sau-van-co	alternator:UCI224D	50	440	standby	163/27°C	41.2/32.9		311/312/12
+dup-sau-van-co	alternator:UCI224G	50	440	standby	163/27°C	80.1/64.1	90.7	311
+dup-sau-van-co	alternator:UCI224G	50	440	standby	163/27°C	80.1/64		311/312/12
+dup-sau-van-co	alternator:UCI274G	50	380	continuous	105/40°C	164.6/131.7	92.3	311
+dup-sau-van-co	alternator:UCI274G	50	380	continuous	105/40°C	164.6/131.6		311/312/12
+dup-sau-van-co	alternator:UCI274G	50	400	continuous	105/40°C	164.6/131.7	92.6	311
+dup-sau-van-co	alternator:UCI274G	50	400	continuous	105/40°C	164.6/131.6		311/312/12
+dup-sau-van-co	alternator:UCI274G	60	480	continuous	105/40°C	212.2/169.8	93	311
+dup-sau-van-co	alternator:UCI274G	60	480	continuous	105/40°C	212.2/169.7		311/312/12
+gop-bo-khong-gop-nua	HCI544C	stamford-avk-china	1049	50	380	Standby	150/40°C	478/382	93.8	311
+gop-bo-khong-gop-nua	HCI544C	stamford-avk-china	1049	50	400	Standby	150/40°C	512/410	93.7	311
+gop-bo-khong-gop-nua	HCI544C	stamford-avk-china	1049	50	415	Standby	150/40°C	478/382	94.2	311
+gop-bo-khong-gop-nua	HCI544E	stamford-avk-china	1010	50	380	Standby	150/40°C	636/509	94.5	311
+gop-bo-khong-gop-nua	HCI544E	stamford-avk-china	1010	50	415	Standby	150/40°C	636/509	94.8	311
+gop-bo-khong-gop-nua	HCI544E	stamford-avk-china	1010	50	440	Standby	150/40°C	636/509	95	311
+gop-bo-khong-gop-nua	HCI544F	stamford-avk-china	1050	50	380	Standby	163/27°C	738/590	94.4	311
+gop-bo-khong-gop-nua	HCI544F	stamford-avk-china	1050	50	400	Standby	163/27°C	738/590	94.6	311
+gop-bo-khong-gop-nua	HCI544F	stamford-avk-china	1050	50	415	Standby	163/27°C	738/590	94.8	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	50	400	Cont.	105/40°C	1018/814	95.7	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	50	400	Cont.	125/40°C	1135/904	95.5	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	416	Cont.	105/40°C	1188/950	95.6	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	440	Cont.	105/40°C	1238/990	95.6	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	480	Cont.	105/40°C	1313/1050	95.7	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	440	Cont.	125/40°C	1338/1070	95.5	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	460	Cont.	125/40°C	1388/1110	95.5	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	480	Cont.	125/40°C	1438/1150	95.5	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	440	Standby	150/40°C	1413/1130	95.3	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	460	Standby	150/40°C	1469/1175	95.4	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	440	Standby	163/27°C	1463/1170	95.2	311
+gop-bo-khong-gop-nua	HCI634K	stamford-avk-china	1070	60	460	Standby	163/27°C	1519/1215	95.3	311
+gop-con-lai-copyDrop	TAL049C	gfe-power	1025	TAL 049 C	60	380	Cont.	F:105K Continuous/ 40°C	735	588	
+gop-con-lai-copyDrop	TAL049C	gfe-power	1025	TAL 049 C	60	416	Cont.	F:105K Continuous/ 40°C	805	644	
+gop-con-lai-copyDrop	TAL049C	gfe-power	1025	TAL 049 C	60	440	Cont.	F:105K Continuous/ 40°C	850	680	
+gop-con-lai-copyDrop	TAL049C	gfe-power	1025	TAL 049 C	60	480	Cont.	F:105K Continuous/ 40°C	925	740	
+gop-con-lai-copyDrop	TAL049C	gfe-power	1025	TAL 049 C	60	440	Standby	H:150K Stand-by/ 40°C	1000	800	
+gop-con-lai-copyDrop	TAL049C	gfe-power	1025	TAL 049 C	60	480	Standby	H:150K Stand-by/ 40°C	1090	872	
+gop-con-lai-copyDrop	TAL049B	gfe-power	1025	TAL 049 B	60	380	Cont.	F:105K Continuous/ 40°C	655	524	
+gop-con-lai-copyDrop	TAL049B	gfe-power	1025	TAL 049 B	60	416	Cont.	F:105K Continuous/ 40°C	715	572	
+gop-con-lai-copyDrop	TAL049B	gfe-power	1025	TAL 049 B	60	440	Cont.	F:105K Continuous/ 40°C	760	608	
+gop-con-lai-copyDrop	TAL049B	gfe-power	1025	TAL 049 B	60	480	Cont.	F:105K Continuous/ 40°C	825	660	
+gop-con-lai-copyDrop	TAL046D	gfe-power	1025	TAL 046 D	50	440	Cont.	F:105K Continuous/ 40°C	216	173	
+gop-con-lai-copyDrop	TAL046D	gfe-power	1025	TAL 046 D	50	380	Standby	H:150K Stand-by/ 40°C	254	204	
+gop-con-lai-copyDrop	TAL046D	gfe-power	1025	TAL 046 D	50	440	Standby	H:163K Stand-by/ 27°C	261	209	
+gop-con-lai-copyDrop	TAL046D	gfe-power	1025	TAL 046 D	60	480	Cont.	F:105K Continuous/ 40°C	284	227	
+gop-con-lai-copyDrop	TAL046D	gfe-power	1025	TAL 046 D	60	480	Standby	H:150K Stand-by/ 40°C	331	265	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	50	440	Standby	H:163K Stand-by/ 27°C	313	250	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	50		Standby	H:163K Stand-by/ 27°C	200	160	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60	480	Cont.	H:125K Continuous/ 40°C	375	300	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60	480	Cont.	F:105K Continuous/ 40°C	337	270	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60		Cont.	F:105K Continuous/ 40°C	180	144	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60	480	Standby	H:150K Stand-by/ 40°C	395	316	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60		Standby	H:150K Stand-by/ 40°C	210	168	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60	380	Standby	H:163K Stand-by/ 27°C	319	255	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60	440	Standby	H:163K Stand-by/ 27°C	375	300	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60	480	Standby	H:163K Stand-by/ 27°C	412	330	
+gop-con-lai-copyDrop	TAL046F	gfe-power	1025	TAL 046 F	60		Standby	H:163K Stand-by/ 27°C	218	174	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	50	440	Cont.	H:125K Continuous/ 40°C	347	277	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	50	380	Cont.	F:105K Continuous/ 40°C	319	255	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	50		Standby	H:150K Stand-by/ 40°C	225	180	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	50	440	Standby	H:163K Stand-by/ 27°C	380	304	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	60	480	Cont.	H:125K Continuous/ 40°C	456	365	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	60	480	Cont.	F:105K Continuous/ 40°C	415	332	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	60	480	Standby	H:150K Stand-by/ 40°C	483	386	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	60		Standby	H:150K Stand-by/ 40°C	250	200	
+gop-con-lai-copyDrop	TAL046H	gfe-power	1025	TAL 046 H	60	480	Standby	H:163K Stand-by/ 27°C	502	402	
+gop-con-lai-copyDrop	TAL049D	gfe-power	1025	TAL 049 D	60	380	Cont.	F:105K Continuous/ 40°C	815	652	
+gop-con-lai-copyDrop	TAL049D	gfe-power	1025	TAL 049 D	60	416	Cont.	F:105K Continuous/ 40°C	895	716	
+gop-con-lai-copyDrop	TAL049D	gfe-power	1025	TAL 049 D	60	440	Cont.	F:105K Continuous/ 40°C	940	752	
+gop-con-lai-copyDrop	TAL049D	gfe-power	1025	TAL 049 D	60	480	Cont.	F:105K Continuous/ 40°C	1025	820	
+gop-con-lai-copyDrop	TAL049E	gfe-power	1025	TAL 049 E	60	380	Cont.	F:105K Continuous/ 40°C	891	713	
+gop-con-lai-copyDrop	TAL049E	gfe-power	1025	TAL 049 E	60	416	Cont.	F:105K Continuous/ 40°C	975	780	
+gop-con-lai-copyDrop	TAL049E	gfe-power	1025	TAL 049 E	60	440	Cont.	F:105K Continuous/ 40°C	1031	825	
+gop-con-lai-copyDrop	TAL049E	gfe-power	1025	TAL 049 E	60	480	Cont.	F:105K Continuous/ 40°C	1125	900	
+gop-con-lai-copyDrop	TAL049E	gfe-power	1025	TAL 049 E	60	380	Standby	H:150K Stand-by/ 40°C	1049	839	
+gop-con-lai-copyDrop	TAL049E	gfe-power	1025	TAL 049 E	60	416	Standby	H:150K Stand-by/ 40°C	1148	918	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	380	Cont.	F:105K Continuous/ 40°C	300	240	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	400	Cont.	F:105K Continuous/ 40°C	300	240	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	415	Cont.	F:105K Continuous/ 40°C	300	240	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	440	Standby	H:150K Stand-by/ 40°C	327	262	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	380	Standby	H:163K Stand-by/ 27°C	360	286	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	400	Standby	H:163K Stand-by/ 27°C	360	286	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	50	415	Standby	H:163K Stand-by/ 27°C	360	286	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	60	480	Cont.	F:105K Continuous/ 40°C	370	296	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	60		Cont.	F:105K Continuous/ 40°C	195	156	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	60	480	Standby	H:150K Stand-by/ 40°C	431	345	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	60		Standby	H:150K Stand-by/ 40°C	227	182	
+gop-con-lai-copyDrop	TAL046G	gfe-power	1025	TAL 046 G	60		Standby	H:163K Stand-by/ 27°C	236	189	
+gop-con-lai-copyDrop	TAL046C	gfe-power	1025	TAL 046 C	50	440	Cont.	F:105K Continuous/ 40°C	200	160	
+gop-con-lai-copyDrop	TAL046C	gfe-power	1025	TAL 046 C	50	440	Standby	H:163K Stand-by/ 27°C	240	192	
+gop-con-lai-copyDrop	TAL046C	gfe-power	1025	TAL 046 C	60	416	Cont.	F:105K Continuous/ 40°C	227	182	
+gop-con-lai-copyDrop	TAL046C	gfe-power	1025	TAL 046 C	60	416	Standby	H:150K Stand-by/ 40°C	264	211	
+gop-con-lai-copyDrop	TAL046C	gfe-power	1025	TAL 046 C	60	416	Standby	H:163K Stand-by/ 27°C	274	219	
+gop-con-lai-copyDrop	TAL046E	gfe-power	1025	TAL 046 E	60		Cont.	F:105K Continuous/ 40°C	165	132	
+gop-con-lai-copyDrop	TAL046E	gfe-power	1025	TAL 046 E	60	480	Standby	H:150K Stand-by/ 40°C	364	291	
+gop-con-lai-copyDrop	TAL046E	gfe-power	1025	TAL 046 E	60		Standby	H:150K Stand-by/ 40°C	192	154	

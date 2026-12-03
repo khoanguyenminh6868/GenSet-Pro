@@ -1,0 +1,5 @@
+- 03/12/2026 UTC — XONG cả hai việc, chưa merge (chờ điều phối / Khoa).
+- Việc 1: PR #1315 nháp, nhánh `ban-chuan-winding`, đầu nhánh d9ece2f00b139a7b88618777293b9bb73cbf9318 (đã gộp main e0ba3716). Báo cáo `nghiem-thu/sua-1315.md` + `.tsv`.
+- Việc 2: PR #1317 nháp, nhánh `cot-thong-so-bdk`, đầu nhánh f25c527335612203b49bc4b05ee3493157ee6298. Báo cáo `nghiem-thu/cot-thong-so-bdk.md` + `.tsv` + ảnh.
+- Chờ Khoa: (1315) không bắt buộc — luật hoà → Ratings Book áp 0 dòng, dup 14 → 35 nhóm; (1317) có làm ô lọc không.
+- Bị chặn: không.
