@@ -1,0 +1,627 @@
+truong	hang	model	gia_tri	dieu_kien	ten_chuan_de_xuat	ncc	n	so_ncc	dong_nguon
+protections	DEIF	AGC150	Busbar/mains over-frequency (ANSI 81O)		bus_overfrequency	deif	1001	1	| Busbar/mains over-frequency | 3 | 81O | <50 ms
+protections	DEIF	AGC150	Busbar/mains over-voltage (ANSI 59P)		bus_overvoltage	deif	1001	1	| Busbar/mains over-voltage | 3 | 59P | <50 ms
+protections	DEIF	AGC150	Busbar/mains under-frequency (ANSI 81U)		bus_underfrequency	deif	1001	1	| Busbar/mains under-frequency | 3 | 81U | <50 ms
+protections	DEIF	AGC150	Busbar/mains under-voltage (ANSI 27P)		bus_undervoltage	deif	1001	1	| Busbar/mains under-voltage | 4 | 27P | <50 ms
+protections	DEIF	AGC150	Fast over-current (ANSI 50P)		overcurrent	deif	1001	1	| Fast over-current | 2 | 50P | <40 ms
+protections	DEIF	AGC150	High auxiliary supply (ANSI 59DC)		aux_overvoltage	deif	1001	1	| High auxiliary supply | 1 | 59DC
+protections	DEIF	AGC150	Inverse time earth over-current (ANSI 50G)		earth_fault	deif	1001	1	| Inverse time earth over-current | 1 | 50G | <100 ms
+protections	DEIF	AGC150	Inverse time neutral over-current (ANSI 50N)		earth_fault	deif	1001	1	| Inverse time neutral over-current | 1 | 50N | <100 ms
+protections	DEIF	AGC150	Low auxiliary supply (ANSI 27DC)		aux_undervoltage	deif	1001	1	| Low auxiliary supply | 1 | 27DC
+protections	DEIF	AGC150	Neutral inverse time over-current (4th CT) (ANSI 51N)		earth_fault	deif	1001	1	| Neutral inverse time over-current (4th CT) | 1 | 51N
+protections	DEIF	AGC150	Over-current (ANSI 50TD)		overcurrent	deif	1001	1	| Over-current | 4 | 50TD | <200 ms
+protections	DEIF	AGC150	Over-frequency (ANSI 81O)		overfrequency	deif	1001	1	| Over-frequency | 3 | 81O | <300 ms
+protections	DEIF	AGC150	Over-voltage (ANSI 59)		overvoltage	deif	1001	1	| Over-voltage | 2 | 59 | <200 ms
+protections	DEIF	AGC150	Overload (ANSI 32F)		overload	deif	1001	1	| Overload** | 5 | 32F | <200 ms
+protections	DEIF	AGC150	Overspeed (ANSI 12)		overspeed	deif	1001	1	| Overspeed | 2 | 12 | <400 ms
+protections	DEIF	AGC150	Phase sequence error (ANSI 47)		phase_sequence	deif	1001	1	| Phase sequence error | 1 | 47
+protections	DEIF	AGC150	ROCOF df/dt (ANSI 81R)		rocof	deif	1001	1	| ROCOF df/dt | 1 | 81R | <130 ms
+protections	DEIF	AGC150	Reverse power (ANSI 32R)		reverse_power	deif	1001	1	| Reverse power | 3 | 32R | <200 ms
+protections	DEIF	AGC150	Unbalanced current (ANSI 46)		current_unbalance	deif	1001	1	| Unbalanced current | 1 | 46 | <200 ms
+protections	DEIF	AGC150	Unbalanced voltage (ANSI 47)		voltage_unbalance	deif	1001	1	| Unbalanced voltage | 1 | 47 | <200 ms
+protections	DEIF	AGC150	Under-frequency (ANSI 81U)		underfrequency	deif	1001	1	| Under-frequency | 3 | 81U | <300 ms
+protections	DEIF	AGC150	Under-voltage (ANSI 27P)		undervoltage	deif	1001	1	| Under-voltage | 3 | 27P | <200 ms
+protections	DEIF	AGC150	Voltage dependent over-current (ANSI 50V)		overcurrent	deif	1001	1	| Voltage dependent over-current | 1 | 50V
+protections	DEIF	AGC4	Busbar/mains over-frequency (ANSI 81O)		bus_overfrequency	deif	1004	1	| Busbar/mains over-frequency | 4 | 81O | <50 ms
+protections	DEIF	AGC4	Busbar/mains over-voltage (ANSI 59P)		bus_overvoltage	deif	1004	1	| Busbar/mains over-voltage | 3 | 59P | <50 ms
+protections	DEIF	AGC4	Busbar/mains under-frequency (ANSI 81U)		bus_underfrequency	deif	1004	1	| Busbar/mains under-frequency | 5 | 81U | <50 ms
+protections	DEIF	AGC4	Busbar/mains under-voltage (ANSI 27P)		bus_undervoltage	deif	1004	1	| Busbar/mains under-voltage | 4 | 27P | <50 ms
+protections	DEIF	AGC4	Directional over-current (ANSI 67)		directional_oc	deif	1004	1	| Directional over-current | 2 | 67 | <100 ms
+protections	DEIF	AGC4	Fast over-current (Short circuit) (ANSI 50P)		overcurrent	deif	1004	1	| Fast over-current (Short circuit) | 2 | 50P | <40 ms
+protections	DEIF	AGC4	High auxiliary supply (ANSI 59DC)		aux_overvoltage	deif	1004	1	| High auxiliary supply | 1 | 59DC
+protections	DEIF	AGC4	IEC/IEEE inverse time over-current (ANSI 51)		overcurrent	deif	1004	1	| IEC/IEEE inverse time over-current | 1 | 51
+protections	DEIF	AGC4	Low auxiliary supply (ANSI 27DC)		aux_undervoltage	deif	1004	1	| Low auxiliary supply | 1 | 27DC
+protections	DEIF	AGC4	Negative sequence voltage (ANSI 47)		voltage_unbalance	deif	1004	1	| Negative sequence voltage | 1 | 47 | <200 ms
+protections	DEIF	AGC4	Over-current (ANSI 51)		overcurrent	deif	1004	1	| Over-current | 4 | 51 | <200 ms
+protections	DEIF	AGC4	Over-excitation or var export (ANSI 32FV)		over_excitation	deif	1004	1	| Over-excitation or var export | 1 | 32FV | <200 ms
+protections	DEIF	AGC4	Over-frequency (according to IEC 60255-181) (ANSI 81O)		overfrequency	deif	1004	1	| Over-frequency (according to IEC 60255-181) | 3 | 81O | <200 ms
+protections	DEIF	AGC4	Over-voltage (according to IEC 60255-127) (ANSI 59P)		overvoltage	deif	1004	1	| Over-voltage (according to IEC 60255-127) | 2 | 59P | <200 ms
+protections	DEIF	AGC4	Overload (ANSI 32F)		overload	deif	1004	1	| Overload** | 5 | 32F | <200 ms
+protections	DEIF	AGC4	Phase sequence error (ANSI 47)		phase_sequence	deif	1004	1	| Phase sequence error | 1 | 47
+protections	DEIF	AGC4	Reverse power (ANSI 32R)		reverse_power	deif	1004	1	| Reverse power | 2 | 32R | <200 ms
+protections	DEIF	AGC4	Unbalanced current (ANSI 46)		current_unbalance	deif	1004	1	| Unbalanced current | 1 | 46 | <200 ms
+protections	DEIF	AGC4	Unbalanced voltage (ANSI 47)		voltage_unbalance	deif	1004	1	| Unbalanced voltage | 1 | 47 | <200 ms
+protections	DEIF	AGC4	Under-excitation or var import (ANSI 32RV)		loss_excitation	deif	1004	1	| Under-excitation or var import | 1 | 32RV | <200 ms
+protections	DEIF	AGC4	Under-frequency (according to IEC 60255-181) (ANSI 81U)		underfrequency	deif	1004	1	| Under-frequency (according to IEC 60255-181) | 3 | 81U | <200 ms
+protections	DEIF	AGC4	Under-voltage (according to IEC 60255-127) (ANSI 27P)		undervoltage	deif	1004	1	| Under-voltage (according to IEC 60255-127) | 3 | 27P | <200 ms
+protections	DEIF	AGC4	Voltage-dependent over-current (ANSI 50V)		overcurrent	deif	1004	1	| Voltage-dependent over-current | 1 | 50V | <200 ms
+protections	Datakom	DKG307	EXCESS POWER		overload	datakom	1002	1	EXCESS POWER (load_dump): Set if the genset power (KW) supplied to the load goes over the
+protections	Datakom	DKG307	OVERLOAD		overload	datakom	1002	1	OVERLOAD (load_dump): Set if at least one of the genset phase currents goes over the Overcurrent
+protections	Datakom	DKG307	START FAIL		fail_to_start	datakom	1002	1	START FAIL (alarm): Set if the engine is not running after programmed number of start attempts.
+protections	Datakom	DKG309	EXCESS POWER		overload	datakom	1001	1	EXCESS POWER (load_dump): Set if the genset power (KW) supplied to the load goes over the
+protections	Datakom	DKG309	OVERLOAD		overload	datakom	1001	1	OVERLOAD (load_dump): Set if at least one of the genset phase currents goes over the Overcurrent
+protections	Datakom	DKG309	START FAIL		fail_to_start	datakom	1001	1	START FAIL (alarm): Set if the engine is not running after programmed number of start attempts.
+protections	ComAp	INTELIGEN1000	Current unbalance (ANSI 46)		current_unbalance	comap	1013	1	| Current unbalance | 46
+protections	ComAp	INTELIGEN1000	Excitation loss (ANSI 40)		loss_excitation	comap	1013	1	| Excitation loss | 40
+protections	ComAp	INTELIGEN1000	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1013	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELIGEN1000	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1013	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELIGEN1000	Overfrequency (ANSI 81H)		overfrequency	comap	1013	1	| Overfrequency | 81H
+protections	ComAp	INTELIGEN1000	Overload (ANSI 32)		overload	comap	1013	1	| Overload | 32
+protections	ComAp	INTELIGEN1000	Overspeed (ANSI 12)		overspeed	comap	1013	1	| Overspeed | 12
+protections	ComAp	INTELIGEN1000	Overvoltage (ANSI 59)		overvoltage	comap	1013	1	| Overvoltage | 59
+protections	ComAp	INTELIGEN1000	ROCOF (ANSI 81R)		rocof	comap	1013	1	| ROCOF | 81R
+protections	ComAp	INTELIGEN1000	Reverse power (ANSI 32R)		reverse_power	comap	1013	1	| Reverse power | 32R
+protections	ComAp	INTELIGEN1000	Temperature monitoring (ANSI 49T)		thermal	comap	1013	1	| Temperature monitoring | 49T
+protections	ComAp	INTELIGEN1000	Undercurrent (ANSI 37)		undercurrent	comap	1013	1	| Undercurrent | 37
+protections	ComAp	INTELIGEN1000	Underfrequency (ANSI 81U)		underfrequency	comap	1013	1	| Underfrequency | 81U
+protections	ComAp	INTELIGEN1000	Underspeed (ANSI 14)		underspeed	comap	1013	1	| Underspeed | 14
+protections	ComAp	INTELIGEN1000	Undervoltage (ANSI 27)		undervoltage	comap	1013	1	| Undervoltage | 27
+protections	ComAp	INTELIGEN1000	Vector shift (ANSI 78)		vector_shift	comap	1013	1	| Vector shift | 78
+protections	ComAp	INTELIGEN1000	Voltage unbalance (ANSI 47)		voltage_unbalance	comap	1013	1	| Voltage unbalance | 47
+protections	ComAp	INTELIGEN4	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1009	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELIGEN4	Aux Overvoltage (ANSI 59X)		aux_overvoltage	comap	1009	1	| Aux Overvoltage | 59X
+protections	ComAp	INTELIGEN4	Breaker failure (ANSI 50BF)		breaker_fail	comap	1009	1	| Breaker failure | 50BF
+protections	ComAp	INTELIGEN4	Current unbalance (ANSI 46)		current_unbalance	comap	1009	1	| Current unbalance | 46
+protections	ComAp	INTELIGEN4	Earth fault (ANSI 50G)		earth_fault	comap	1009	1	| Earth fault | 50G
+protections	ComAp	INTELIGEN4	Excitation loss (ANSI 40)		loss_excitation	comap	1009	1	| Excitation loss | 40
+protections	ComAp	INTELIGEN4	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1009	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELIGEN4	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1009	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELIGEN4	Overfrequency (ANSI 81O)		overfrequency	comap	1009	1	| Overfrequency | 81O
+protections	ComAp	INTELIGEN4	Overload (real power) (ANSI 32P)		overload	comap	1009	1	| Overload (real power) | 32P
+protections	ComAp	INTELIGEN4	Overspeed (ANSI 12)		overspeed	comap	1009	1	| Overspeed | 12
+protections	ComAp	INTELIGEN4	Overvoltage (ANSI 59)		overvoltage	comap	1009	1	| Overvoltage | 59
+protections	ComAp	INTELIGEN4	ROCOF (ANSI 81R)		rocof	comap	1009	1	| ROCOF | 81R
+protections	ComAp	INTELIGEN4	Reverse power (ANSI 32R)		reverse_power	comap	1009	1	| Reverse power | 32R
+protections	ComAp	INTELIGEN4	Temperature monitoring (ANSI 49T)		thermal	comap	1009	1	| Temperature monitoring | 49T
+protections	ComAp	INTELIGEN4	Undercurrent (ANSI 37)		undercurrent	comap	1009	1	| Undercurrent | 37
+protections	ComAp	INTELIGEN4	Underfrequency (ANSI 81U)		underfrequency	comap	1009	1	| Underfrequency | 81U
+protections	ComAp	INTELIGEN4	Underspeed (ANSI 14)		underspeed	comap	1009	1	| Underspeed | 14
+protections	ComAp	INTELIGEN4	Undervoltage (ANSI 27)		undervoltage	comap	1009	1	| Undervoltage | 27
+protections	ComAp	INTELIGEN4	Vector shift (ANSI 78)		vector_shift	comap	1009	1	| Vector shift | 78
+protections	ComAp	INTELIGEN4	Voltage unbalance / Negative sequence voltage (ANSI 47)		voltage_unbalance	comap	1009	1	| Voltage unbalance / Negative sequence | voltage | 47
+protections	ComAp	INTELIGEN500	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1008	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELIGEN500	Aux Overvoltage (ANSI 59X)		aux_overvoltage	comap	1008	1	| Aux Overvoltage | 59X
+protections	ComAp	INTELIGEN500	Breaker failure (ANSI 50BF)		breaker_fail	comap	1008	1	| Breaker failure | 50BF
+protections	ComAp	INTELIGEN500	Current unbalance (ANSI 46)		current_unbalance	comap	1008	1	| Current unbalance | 46
+protections	ComAp	INTELIGEN500	Earth fault (ANSI 50G)		earth_fault	comap	1008	1	| Earth fault | 50G
+protections	ComAp	INTELIGEN500	Excitation loss (ANSI 40)		loss_excitation	comap	1008	1	| Excitation loss | 40
+protections	ComAp	INTELIGEN500	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1008	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELIGEN500	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1008	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELIGEN500	Overfrequency (ANSI 81O)		overfrequency	comap	1008	1	| Overfrequency | 81O
+protections	ComAp	INTELIGEN500	Overload (real power) (ANSI 32P)		overload	comap	1008	1	| Overload (real power) | 32P
+protections	ComAp	INTELIGEN500	Overspeed (ANSI 12)		overspeed	comap	1008	1	| Overspeed | 12
+protections	ComAp	INTELIGEN500	Overvoltage (ANSI 59)		overvoltage	comap	1008	1	| Overvoltage | 59
+protections	ComAp	INTELIGEN500	ROCOF (ANSI 81R)		rocof	comap	1008	1	| ROCOF | 81R
+protections	ComAp	INTELIGEN500	Reverse power (ANSI 32R)		reverse_power	comap	1008	1	| Reverse power | 32R
+protections	ComAp	INTELIGEN500	Temperature monitoring (ANSI 49T)		thermal	comap	1008	1	| Temperature monitoring | 49T
+protections	ComAp	INTELIGEN500	Undercurrent (ANSI 37)		undercurrent	comap	1008	1	| Undercurrent | 37
+protections	ComAp	INTELIGEN500	Underfrequency (ANSI 81U)		underfrequency	comap	1008	1	| Underfrequency | 81U
+protections	ComAp	INTELIGEN500	Underspeed (ANSI 14)		underspeed	comap	1008	1	| Underspeed | 14
+protections	ComAp	INTELIGEN500	Undervoltage (ANSI 27)		undervoltage	comap	1008	1	| Undervoltage | 27
+protections	ComAp	INTELIGEN500	Vector shift (ANSI 78)		vector_shift	comap	1008	1	| Vector shift | 78
+protections	ComAp	INTELIGEN500	Voltage unbalance / Negative sequence voltage (ANSI 47)		voltage_unbalance	comap	1008	1	| Voltage unbalance / Negative sequence | voltage | 47
+protections	ComAp	INTELIGEN500	Voltage-restrained time overcurrent (ANSI 51V)		overcurrent	comap	1008	1	| Voltage-restrained time overcurrent | 51V
+protections	ComAp	INTELIGENNT	Current unbalance (ANSI 46)		current_unbalance	comap	1004	1	| Current unbalance | 46
+protections	ComAp	INTELIGENNT	Earth fault (ANSI 50G)		earth_fault	comap	1006	1	| Earth fault | 50G
+protections	ComAp	INTELIGENNT	Excitation loss (ANSI 40)		loss_excitation	comap	1004	1	| Excitation loss | 40
+protections	ComAp	INTELIGENNT	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1006	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELIGENNT	Overcurrent (IDMT) (ANSI 51)		overcurrent	comap	1004	1	| Overcurrent (IDMT) | 51
+protections	ComAp	INTELIGENNT	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1006	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELIGENNT	Overfrequaency (ANSI 81O)		overfrequency	comap	1006	1	| Overfrequaency | 81O
+protections	ComAp	INTELIGENNT	Overfrequency (ANSI 81H)		overfrequency	comap	1004	1	| Overfrequency | 81H
+protections	ComAp	INTELIGENNT	Overload (ANSI 32)		overload	comap	1004	1	| Overload | 32
+protections	ComAp	INTELIGENNT	Overload(real power) (ANSI 32P)		overload	comap	1006	1	| Overload(real power) | 32P
+protections	ComAp	INTELIGENNT	Overspeed (ANSI 12)		overspeed	comap	1006	1	| Overspeed | 12
+protections	ComAp	INTELIGENNT	Overvoltage (ANSI 59)		overvoltage	comap	1004	1	| Overvoltage | 59
+protections	ComAp	INTELIGENNT	ROCOF (ANSI 81R)		rocof	comap	1004	1	| ROCOF | 81R
+protections	ComAp	INTELIGENNT	Reverse power (ANSI 32R)		reverse_power	comap	1004	1	| Reverse power | 32R
+protections	ComAp	INTELIGENNT	Temperature (ANSI 49T)		thermal	comap	1004	1	| Temperature | 49T
+protections	ComAp	INTELIGENNT	Undercurrent (ANSI 37)		undercurrent	comap	1004	1	| Undercurrent | 37
+protections	ComAp	INTELIGENNT	Underfrequency (ANSI 81L)		underfrequency	comap	1004	1	| Underfrequency | 81L
+protections	ComAp	INTELIGENNT	Underfrequency (ANSI 81U)		underfrequency	comap	1006	1	| Underfrequency | 81U
+protections	ComAp	INTELIGENNT	Underspeed (ANSI 14)		underspeed	comap	1006	1	| Underspeed | 14
+protections	ComAp	INTELIGENNT	Undervoltage (ANSI 27)		undervoltage	comap	1004	1	| Undervoltage | 27
+protections	ComAp	INTELIGENNT	Vector shift (ANSI 78)		vector_shift	comap	1004	1	| Vector shift | 78
+protections	ComAp	INTELIGENNT	Voltage unbalance (ANSI 47)		voltage_unbalance	comap	1006	1	| Voltage unbalance | 47
+protections	ComAp	INTELIGENNTC	Current unbalance (ANSI 46)		current_unbalance	comap	1005	1	| Current unbalance | 46
+protections	ComAp	INTELIGENNTC	Earth fault (ANSI 50G)		earth_fault	comap	1007	1	| Earth fault | 50G
+protections	ComAp	INTELIGENNTC	Excitation loss (ANSI 40)		loss_excitation	comap	1005	1	| Excitation loss | 40
+protections	ComAp	INTELIGENNTC	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1007	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELIGENNTC	Overcurrent (IDMT) (ANSI 51)		overcurrent	comap	1005	1	| Overcurrent (IDMT) | 51
+protections	ComAp	INTELIGENNTC	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1007	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELIGENNTC	Overfrequaency (ANSI 81O)		overfrequency	comap	1007	1	| Overfrequaency | 81O
+protections	ComAp	INTELIGENNTC	Overfrequency (ANSI 81H)		overfrequency	comap	1005	1	| Overfrequency | 81H
+protections	ComAp	INTELIGENNTC	Overload (ANSI 32)		overload	comap	1005	1	| Overload | 32
+protections	ComAp	INTELIGENNTC	Overload(real power) (ANSI 32P)		overload	comap	1007	1	| Overload(real power) | 32P
+protections	ComAp	INTELIGENNTC	Overspeed (ANSI 12)		overspeed	comap	1007	1	| Overspeed | 12
+protections	ComAp	INTELIGENNTC	Overvoltage (ANSI 59)		overvoltage	comap	1005	1	| Overvoltage | 59
+protections	ComAp	INTELIGENNTC	ROCOF (ANSI 81R)		rocof	comap	1005	1	| ROCOF | 81R
+protections	ComAp	INTELIGENNTC	Reverse power (ANSI 32R)		reverse_power	comap	1005	1	| Reverse power | 32R
+protections	ComAp	INTELIGENNTC	Temperature (ANSI 49T)		thermal	comap	1005	1	| Temperature | 49T
+protections	ComAp	INTELIGENNTC	Undercurrent (ANSI 37)		undercurrent	comap	1005	1	| Undercurrent | 37
+protections	ComAp	INTELIGENNTC	Underfrequency (ANSI 81L)		underfrequency	comap	1005	1	| Underfrequency | 81L
+protections	ComAp	INTELIGENNTC	Underfrequency (ANSI 81U)		underfrequency	comap	1007	1	| Underfrequency | 81U
+protections	ComAp	INTELIGENNTC	Underspeed (ANSI 14)		underspeed	comap	1007	1	| Underspeed | 14
+protections	ComAp	INTELIGENNTC	Undervoltage (ANSI 27)		undervoltage	comap	1005	1	| Undervoltage | 27
+protections	ComAp	INTELIGENNTC	Vector shift (ANSI 78)		vector_shift	comap	1005	1	| Vector shift | 78
+protections	ComAp	INTELIGENNTC	Voltage unbalance (ANSI 47)		voltage_unbalance	comap	1007	1	| Voltage unbalance | 47
+protections	ComAp	INTELILITE4AMF20	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1002	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELILITE4AMF20	Aux Over Voltage (ANSI 59X)		aux_overvoltage	comap	1002	1	| Aux Over Voltage | 59X
+protections	ComAp	INTELILITE4AMF20	Breaker failure (ANSI 50BF)		breaker_fail	comap	1002	1	| Breaker failure | 50BF
+protections	ComAp	INTELILITE4AMF20	Current unbalance (ANSI 46)		current_unbalance	comap	1002	1	| Current unbalance | 46
+protections	ComAp	INTELILITE4AMF20	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1002	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELILITE4AMF20	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1002	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELILITE4AMF20	Overfrequency (ANSI 81O)		overfrequency	comap	1002	1	| Overfrequency | 81O
+protections	ComAp	INTELILITE4AMF20	Overload (real power) (ANSI 32P)		overload	comap	1002	1	| Overload (real power) | 32P
+protections	ComAp	INTELILITE4AMF20	Overspeed (ANSI 12)		overspeed	comap	1002	1	| Overspeed | 12
+protections	ComAp	INTELILITE4AMF20	Overvoltage (ANSI 59)		overvoltage	comap	1002	1	| Overvoltage | 59
+protections	ComAp	INTELILITE4AMF20	Underfrequency (ANSI 81U)		underfrequency	comap	1002	1	| Underfrequency | 81U
+protections	ComAp	INTELILITE4AMF20	Underspeed (ANSI 14)		underspeed	comap	1002	1	| Underspeed | 14
+protections	ComAp	INTELILITE4AMF20	Undervoltage (ANSI 27)		undervoltage	comap	1002	1	| Undervoltage | 27
+protections	ComAp	INTELILITE4AMF25	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1001	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELILITE4AMF25	Aux Over Voltage (ANSI 59X)		aux_overvoltage	comap	1001	1	| Aux Over Voltage | 59X
+protections	ComAp	INTELILITE4AMF25	Breaker failure (ANSI 50BF)		breaker_fail	comap	1001	1	| Breaker failure | 50BF
+protections	ComAp	INTELILITE4AMF25	Current unbalance (ANSI 46)		current_unbalance	comap	1001	1	| Current unbalance | 46
+protections	ComAp	INTELILITE4AMF25	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1001	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELILITE4AMF25	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1001	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELILITE4AMF25	Overfrequency (ANSI 81O)		overfrequency	comap	1001	1	| Overfrequency | 81O
+protections	ComAp	INTELILITE4AMF25	Overload (real power) (ANSI 32P)		overload	comap	1001	1	| Overload (real power) | 32P
+protections	ComAp	INTELILITE4AMF25	Overspeed (ANSI 12)		overspeed	comap	1001	1	| Overspeed | 12
+protections	ComAp	INTELILITE4AMF25	Reverse power (ANSI 32R)		reverse_power	comap	1001	1	| Reverse power | 32R
+protections	ComAp	INTELILITE4AMF25	Underfrequency (ANSI 81U)		underfrequency	comap	1001	1	| Underfrequency | 81U
+protections	ComAp	INTELILITE4AMF25	Underspeed (ANSI 14)		underspeed	comap	1001	1	| Underspeed | 14
+protections	ComAp	INTELILITE4AMF25	Undervoltage (ANSI 27)		undervoltage	comap	1001	1	| Undervoltage | 27
+protections	ComAp	INTELILITE4AMF25	Voltage unbalance / Negative sequence voltage (ANSI 47)		voltage_unbalance	comap	1001	1	| Voltage unbalance / Negative sequence | voltage | 47
+protections	ComAp	INTELILITE4AMF8	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1011	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELILITE4AMF8	Aux Over Voltage (ANSI 59X)		aux_overvoltage	comap	1011	1	| Aux Over Voltage | 59X
+protections	ComAp	INTELILITE4AMF8	Breaker failure (ANSI 50BF)		breaker_fail	comap	1011	1	| Breaker failure | 50BF
+protections	ComAp	INTELILITE4AMF8	Negative sequence voltage (ANSI 47)		voltage_unbalance	comap	1011	1	| Negative sequence voltage | 47
+protections	ComAp	INTELILITE4AMF8	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1011	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELILITE4AMF8	Overfrequency (ANSI 81O)		overfrequency	comap	1011	1	| Overfrequency | 81O
+protections	ComAp	INTELILITE4AMF8	Overload (real power) (ANSI 32P)		overload	comap	1011	1	| Overload (real power) | 32P
+protections	ComAp	INTELILITE4AMF8	Overspeed (ANSI 12)		overspeed	comap	1011	1	| Overspeed | 12
+protections	ComAp	INTELILITE4AMF8	Overvoltage (ANSI 59)		overvoltage	comap	1011	1	| Overvoltage | 59
+protections	ComAp	INTELILITE4AMF8	Underfrequency (ANSI 81U)		underfrequency	comap	1011	1	| Underfrequency | 81U
+protections	ComAp	INTELILITE4AMF8	Underspeed (ANSI 14)		underspeed	comap	1011	1	| Underspeed | 14
+protections	ComAp	INTELILITE4AMF8	Undervoltage (ANSI 27)		undervoltage	comap	1011	1	| Undervoltage | 27
+protections	ComAp	INTELILITE4AMF9	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1012	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELILITE4AMF9	Aux Over Voltage (ANSI 59X)		aux_overvoltage	comap	1012	1	| Aux Over Voltage | 59X
+protections	ComAp	INTELILITE4AMF9	Breaker failure (ANSI 50BF)		breaker_fail	comap	1012	1	| Breaker failure | 50BF
+protections	ComAp	INTELILITE4AMF9	Current unbalance (ANSI 46)		current_unbalance	comap	1012	1	| Current unbalance | 46
+protections	ComAp	INTELILITE4AMF9	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1012	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELILITE4AMF9	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1012	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELILITE4AMF9	Overfrequency (ANSI 81O)		overfrequency	comap	1012	1	| Overfrequency | 81O
+protections	ComAp	INTELILITE4AMF9	Overload (real power) (ANSI 32P)		overload	comap	1012	1	| Overload (real power) | 32P
+protections	ComAp	INTELILITE4AMF9	Overspeed (ANSI 12)		overspeed	comap	1012	1	| Overspeed | 12
+protections	ComAp	INTELILITE4AMF9	Overvoltage (ANSI 59)		overvoltage	comap	1012	1	| Overvoltage | 59
+protections	ComAp	INTELILITE4AMF9	Reverse power (ANSI 32R)		reverse_power	comap	1012	1	| Reverse power | 32R
+protections	ComAp	INTELILITE4AMF9	Underfrequency (ANSI 81U)		underfrequency	comap	1012	1	| Underfrequency | 81U
+protections	ComAp	INTELILITE4AMF9	Underspeed (ANSI 14)		underspeed	comap	1012	1	| Underspeed | 14
+protections	ComAp	INTELILITE4AMF9	Undervoltage (ANSI 27)		undervoltage	comap	1012	1	| Undervoltage | 27
+protections	ComAp	INTELILITE4AMF9	Voltage unbalance/Negative sequence voltage (ANSI 47)		voltage_unbalance	comap	1012	1	| Voltage unbalance/Negative sequence voltage | 47
+protections	ComAp	INTELILITE4MRS16	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1003	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELILITE4MRS16	Aux Over Voltage (ANSI 59X)		aux_overvoltage	comap	1003	1	| Aux Over Voltage | 59X
+protections	ComAp	INTELILITE4MRS16	Breaker failure (ANSI 50BF)		breaker_fail	comap	1003	1	| Breaker failure ANSI | 50BF
+protections	ComAp	INTELILITE4MRS16	Current unbalance (ANSI 46)		current_unbalance	comap	1003	1	| Current unbalance | 46
+protections	ComAp	INTELILITE4MRS16	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1003	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELILITE4MRS16	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1003	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELILITE4MRS16	Overfrequency (ANSI 81O)		overfrequency	comap	1003	1	| Overfrequency | 81O
+protections	ComAp	INTELILITE4MRS16	Overload (real power) (ANSI 32P)		overload	comap	1003	1	| Overload (real power) | 32P
+protections	ComAp	INTELILITE4MRS16	Overspeed (ANSI 12)		overspeed	comap	1003	1	| Overspeed | 12
+protections	ComAp	INTELILITE4MRS16	Overvoltage (ANSI 59)		overvoltage	comap	1003	1	| Overvoltage | 59
+protections	ComAp	INTELILITE4MRS16	Reverse power (ANSI 32R)		reverse_power	comap	1003	1	| Reverse power | 32R
+protections	ComAp	INTELILITE4MRS16	Underfrequency (ANSI 81U)		underfrequency	comap	1003	1	| Underfrequency | 81U
+protections	ComAp	INTELILITE4MRS16	Underspeed (ANSI 14)		underspeed	comap	1003	1	| Underspeed | 14
+protections	ComAp	INTELILITE4MRS16	Undervoltage (ANSI 27)		undervoltage	comap	1003	1	| Undervoltage | 27
+protections	ComAp	INTELIMAINSNTC	Current unbalance (ANSI 46)		current_unbalance	comap	1019	1	| Current unbalance | 46
+protections	ComAp	INTELIMAINSNTC	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1019	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELIMAINSNTC	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1019	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELIMAINSNTC	Overfrequaency (ANSI 81O)		overfrequency	comap	1019	1	| Overfrequaency | 81O
+protections	ComAp	INTELIMAINSNTC	Overload(real power) (ANSI 32P)		overload	comap	1019	1	| Overload(real power) | 32P
+protections	ComAp	INTELIMAINSNTC	Overvoltage (ANSI 59)		overvoltage	comap	1019	1	| Overvoltage | 59
+protections	ComAp	INTELIMAINSNTC	ROCOF (ANSI 81R)		rocof	comap	1019	1	| ROCOF | 81R
+protections	ComAp	INTELIMAINSNTC	Reverse power (ANSI 32R)		reverse_power	comap	1019	1	| Reverse power | 32R
+protections	ComAp	INTELIMAINSNTC	Underfrequency (ANSI 81U)		underfrequency	comap	1019	1	| Underfrequency | 81U
+protections	ComAp	INTELIMAINSNTC	Undervoltage (ANSI 27)		undervoltage	comap	1019	1	| Undervoltage | 27
+protections	ComAp	INTELIMAINSNTC	Vector shift (ANSI 78)		vector_shift	comap	1019	1	| Vector shift | 78
+protections	ComAp	INTELIMAINSNTC	Voltage unbalance (ANSI 47)		voltage_unbalance	comap	1019	1	| Voltage unbalance | 47
+protections	ComAp	INTELINANOAMF5	Aux Battery Under Voltage (ANSI 27X)		aux_undervoltage	comap	1021	1	| Aux Battery Under Voltage | 27X
+protections	ComAp	INTELINANOAMF5	Aux Over Voltage (ANSI 59X)		aux_overvoltage	comap	1021	1	| Aux Over Voltage | 59X
+protections	ComAp	INTELINANOAMF5	Breaker failure (ANSI 50BF)		breaker_fail	comap	1021	1	| Breaker failure | 50BF
+protections	ComAp	INTELINANOAMF5	Current unbalance (ANSI 46)		current_unbalance	comap	1021	1	| Current unbalance | 46
+protections	ComAp	INTELINANOAMF5	Negative sequence voltage (ANSI 47)		voltage_unbalance	comap	1021	1	| Negative sequence voltage | 47
+protections	ComAp	INTELINANOAMF5	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1021	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELINANOAMF5	Overfrequency (ANSI 81O)		overfrequency	comap	1021	1	| Overfrequency | 81O
+protections	ComAp	INTELINANOAMF5	Overload (real power) (ANSI 32P)		overload	comap	1021	1	| Overload (real power) | 32P
+protections	ComAp	INTELINANOAMF5	Overspeed (ANSI 12)		overspeed	comap	1021	1	| Overspeed | 12
+protections	ComAp	INTELINANOAMF5	Overvoltage (ANSI 59)		overvoltage	comap	1021	1	| Overvoltage | 59
+protections	ComAp	INTELINANOAMF5	Reverse Power (ANSI 32R)		reverse_power	comap	1021	1	| Reverse Power | 32R
+protections	ComAp	INTELINANOAMF5	Underfrequency (ANSI 81U)		underfrequency	comap	1021	1	| Underfrequency | 81U
+protections	ComAp	INTELINANOAMF5	Underspeed (ANSI 14)		underspeed	comap	1021	1	| Underspeed | 14
+protections	ComAp	INTELINANOAMF5	Undervoltage (ANSI 27)		undervoltage	comap	1021	1	| Undervoltage | 27
+protections	ComAp	INTELISYSGAS	Current unbalance (ANSI 46)		current_unbalance	comap	1018	1	| Current unbalance | 46
+protections	ComAp	INTELISYSGAS	Excitation loss (ANSI 40)		loss_excitation	comap	1018	1	| Excitation loss | 40
+protections	ComAp	INTELISYSGAS	Generator overcurrent (ANSI 50)		overcurrent	comap	1018	1	| Generator overcurrent | 50
+protections	ComAp	INTELISYSGAS	Overcurrent (IDMT) (ANSI 51)		overcurrent	comap	1018	1	| Overcurrent (IDMT) | 51
+protections	ComAp	INTELISYSGAS	Overfrequency (ANSI 81H)		overfrequency	comap	1018	1	| Overfrequency | 81H
+protections	ComAp	INTELISYSGAS	Overload (ANSI 32)		overload	comap	1018	1	| Overload | 32
+protections	ComAp	INTELISYSGAS	Overvoltage (ANSI 59)		overvoltage	comap	1018	1	| Overvoltage | 59
+protections	ComAp	INTELISYSGAS	ROCOF (ANSI 81R)		rocof	comap	1018	1	| ROCOF | 81R
+protections	ComAp	INTELISYSGAS	Reverse power (ANSI 32R)		reverse_power	comap	1018	1	| Reverse power | 32R
+protections	ComAp	INTELISYSGAS	Temperature monitoring (ANSI 49T)		thermal	comap	1018	1	| Temperature monitoring | 49T
+protections	ComAp	INTELISYSGAS	Undercurrent (ANSI 37)		undercurrent	comap	1018	1	| Undercurrent | 37
+protections	ComAp	INTELISYSGAS	Underfrequency (ANSI 81L)		underfrequency	comap	1018	1	| Underfrequency | 81L
+protections	ComAp	INTELISYSGAS	Undervoltage (ANSI 27)		undervoltage	comap	1018	1	| Undervoltage | 27
+protections	ComAp	INTELISYSGAS	Vector shift (ANSI 78)		vector_shift	comap	1018	1	| Vector shift | 78
+protections	ComAp	INTELISYSNTC	Current unbalance (ANSI 46)		current_unbalance	comap	1017	1	| Current unbalance | 46
+protections	ComAp	INTELISYSNTC	Earth fault (ANSI 50G)		earth_fault	comap	1017	1	| Earth fault | 50G
+protections	ComAp	INTELISYSNTC	Excitation loss (ANSI 40)		loss_excitation	comap	1017	1	| Excitation loss | 40
+protections	ComAp	INTELISYSNTC	Overcurrent (ANSI 50/50TD)		overcurrent	comap	1017	1	| Overcurrent | 50/50TD
+protections	ComAp	INTELISYSNTC	Overcurrent IDMT (ANSI 51)		overcurrent	comap	1017	1	| Overcurrent IDMT | 51
+protections	ComAp	INTELISYSNTC	Overfrequaency (ANSI 81O)		overfrequency	comap	1017	1	| Overfrequaency | 81O
+protections	ComAp	INTELISYSNTC	Overload(real power) (ANSI 32P)		overload	comap	1017	1	| Overload(real power) | 32P
+protections	ComAp	INTELISYSNTC	Overspeed (ANSI 12)		overspeed	comap	1017	1	| Overspeed | 12
+protections	ComAp	INTELISYSNTC	Overvoltage (ANSI 59)		overvoltage	comap	1017	1	| Overvoltage | 59
+protections	ComAp	INTELISYSNTC	ROCOF (ANSI 81R)		rocof	comap	1017	1	| ROCOF | 81R
+protections	ComAp	INTELISYSNTC	Reverse power (ANSI 32R)		reverse_power	comap	1017	1	| Reverse power | 32R
+protections	ComAp	INTELISYSNTC	Underfrequency (ANSI 81U)		underfrequency	comap	1017	1	| Underfrequency | 81U
+protections	ComAp	INTELISYSNTC	Underspeed (ANSI 14)		underspeed	comap	1017	1	| Underspeed | 14
+protections	ComAp	INTELISYSNTC	Undervoltage (ANSI 27)		undervoltage	comap	1017	1	| Undervoltage | 27
+protections	ComAp	INTELISYSNTC	Voltage unbalance (ANSI 47)		voltage_unbalance	comap	1017	1	| Voltage unbalance | 47
+protections	DEIF	SGC420	Over-current (ANSI 50TD)		overcurrent	deif	1003	1	| Over-current | 1 | 50TD
+protections	DEIF	SGC420	Over-frequency (ANSI 81O)		overfrequency	deif	1003	1	| Over-frequency | 2 | 81O
+protections	DEIF	SGC420	Over-speed (ANSI 12)		overspeed	deif	1003	1	| Over-speed | 1 | 12
+protections	DEIF	SGC420	Over-voltage (ANSI 59)		overvoltage	deif	1003	1	| Over-voltage | 2 | 59
+protections	DEIF	SGC420	Overload (ANSI 32F)		overload	deif	1003	1	| Overload | 1 | 32F
+protections	DEIF	SGC420	Reverse power (ANSI 32R)		reverse_power	deif	1003	1	| Reverse power | 1 | 32R
+protections	DEIF	SGC420	Under-frequency (ANSI 81U)		underfrequency	deif	1003	1	| Under-frequency | 2 | 81U
+protections	DEIF	SGC420	Under-speed (ANSI 14)		underspeed	deif	1003	1	| Under-speed | 1 | 14
+protections	DEIF	SGC420	Under-voltage (ANSI 27P)		undervoltage	deif	1003	1	| Under-voltage | 2 | 27P
+alarms	Datakom	DKG307	LOW BATTERY VOLTAGE		aux_undervoltage	datakom	1002	1	LOW BATTERY VOLTAGE (warning): Set if the battery voltage goes below the programmed limit.
+alarms	Datakom	DKG307	LOW TEMPERATURE		low_temperature	datakom	1002	1	LOW TEMPERATURE (warning) : Set if the coolant temperature value measured from the sender is
+alarms	Datakom	DKG307	STOP FAIL		fail_to_stop	datakom	1002	1	STOP FAIL (warning): Set if the engine has not stopped before the expiration of the Stop Timer.
+alarms	Datakom	DKG309	LOW BATTERY VOLTAGE		aux_undervoltage	datakom	1001	1	LOW BATTERY VOLTAGE (warning): Set if the battery voltage goes below the programmed limit.
+alarms	Datakom	DKG309	LOW TEMPERATURE		low_temperature	datakom	1001	1	LOW TEMPERATURE (warning) : Set if the coolant temperature value measured from the sender is
+alarms	Datakom	DKG309	MAINS PHASE ORDER FAIL		mains_phase_order	datakom	1001	1	MAINS PHASE ORDER FAIL (warning): Set if the mains phase order checking is enabled, mains
+alarms	Datakom	DKG309	STOP FAIL		fail_to_stop	datakom	1001	1	STOP FAIL (warning): Set if the engine has not stopped before the expiration of the Stop Timer.
+prot_overcurrent	DEIF	AGC150	true			deif	1001	1	| Fast over-current | 2 | 50P | <40 ms
+prot_overcurrent	DEIF	AGC4	true			deif	1004	1	| Over-current | 4 | 51 | <200 ms
+prot_overcurrent	Datakom	DKG307	true			datakom	1002	1	OVERLOAD (load_dump): Set if at least one of the genset phase currents goes over the Overcurrent
+prot_overcurrent	Datakom	DKG309	true			datakom	1001	1	OVERLOAD (load_dump): Set if at least one of the genset phase currents goes over the Overcurrent
+prot_overcurrent	Deep Sea	DSE7310MKII	true			deep-sea-electronics	1016	1	Gen Over Current | NOTE: For more details, see section 7.7 entitled Over
+prot_overcurrent	Deep Sea	DSE7320MKII	true			deep-sea-electronics	1016	1	Gen Over Current | NOTE: For more details, see section 7.7 entitled Over
+prot_overcurrent	Deep Sea	DSE8620MKII	true			deep-sea-electronics	1010	1	| Over current protection | KEY BENEFITS
+prot_overcurrent	SICES	DST4602EVOLUTION	true			sices	1004	1	| • | Time dependent overcurrent (51) IDMT.
+prot_overcurrent	Woodward	EASYGEN3100	true			woodward	1003	1	|  | Phase over current instantaneous (ANSI | 50) and time
+prot_overcurrent	SICES	GC600	true			sices	1001	1	| • | Time dependent overcurrent (51) IDMT.
+prot_overcurrent	SmartGen	HGM4020T	true			smartgen	1009	1	over current and over power protection functions;
+prot_overcurrent	SmartGen	HGM410	true			smartgen	1010	1	under frequency and over current detection functions;
+prot_overcurrent	SmartGen	HGM420	true			smartgen	1010	1	under frequency and over current detection functions;
+prot_overcurrent	SmartGen	HGM6110CAN	true			smartgen	1001	1	functions of over/under voltage, over/under frequency, over current and over power;
+prot_overcurrent	SmartGen	HGM6110N	true			smartgen	1001	1	functions of over/under voltage, over/under frequency, over current and over power;
+prot_overcurrent	SmartGen	HGM6110NC	true			smartgen	1001	1	functions of over/under voltage, over/under frequency, over current and over power;
+prot_overcurrent	SmartGen	HGM6110U	true			smartgen	1002	1	of over/under voltage, over/under frequency and over current;
+prot_overcurrent	SmartGen	HGM6110UC	true			smartgen	1002	1	of over/under voltage, over/under frequency and over current;
+prot_overcurrent	SmartGen	HGM6120CAN	true			smartgen	1001	1	functions of over/under voltage, over/under frequency, over current and over power;
+prot_overcurrent	SmartGen	HGM6120N	true			smartgen	1001	1	functions of over/under voltage, over/under frequency, over current and over power;
+prot_overcurrent	SmartGen	HGM6120NC	true			smartgen	1001	1	functions of over/under voltage, over/under frequency, over current and over power;
+prot_overcurrent	SmartGen	HGM6120U	true			smartgen	1002	1	of over/under voltage, over/under frequency and over current;
+prot_overcurrent	SmartGen	HGM6120UC	true			smartgen	1002	1	of over/under voltage, over/under frequency and over current;
+prot_overcurrent	SmartGen	HGM7110N	true			smartgen	1007	1	frequency, over current and over power, reverse power, loss of phase, phase sequence wrong
+prot_overcurrent	SmartGen	HGM7120N	true			smartgen	1007	1	| 4 | Over Current Enable | (0-200)% | 120
+prot_overcurrent	SmartGen	HGM7210	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_overcurrent	SmartGen	HGM7210CAN	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_overcurrent	SmartGen	HGM7220	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_overcurrent	SmartGen	HGM7220CAN	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_overcurrent	SmartGen	HGM9310	true			smartgen	1012	1	wrong, over and reverse power, over current functions;
+prot_overcurrent	SmartGen	HGM9320	true			smartgen	1012	1	wrong, over and reverse power, over current functions;
+prot_overcurrent	SmartGen	HGM9420N	true			smartgen	1011	1	| 8 | Gen Over Current
+prot_overcurrent	SmartGen	HGM9510	true			smartgen	1003	1	generator, controller has over voltage, under voltage, over frequency, under frequency, over current,
+prot_overcurrent	SmartGen	HGM9510N	true			smartgen	1005	1	high total harmonic distortion, over current, earth fault, high unbalanced current, low power factor,
+prot_overcurrent	SmartGen	HGM9520	true			smartgen	1013	1	phase, phase sequence wrong, over and reverse power, over current protection functions;
+prot_overcurrent	SmartGen	HGM9530	true			smartgen	1004	1	controller has over voltage, under voltage, over frequency, under frequency, over current, over
+prot_overcurrent	SmartGen	HGM9530N	true			smartgen	1005	1	high total harmonic distortion, over current, earth fault, high unbalanced current, low power factor,
+prot_overcurrent	SmartGen	HGM9610	true			smartgen	1006	1	under frequency, loss of phase, phase sequence wrong, over and reverse power, over current
+prot_overcurrent	SmartGen	HGM9620	true			smartgen	1006	1	under frequency, loss of phase, phase sequence wrong, over and reverse power, over current
+prot_overcurrent	ComAp	INTELIGEN1000	true			comap	1013	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELIGEN4	true			comap	1009	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELIGEN500	true			comap	1008	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELIGENNT	true			comap	1004	1	| Overcurrent (IDMT) | 51
+prot_overcurrent	ComAp	INTELIGENNTC	true			comap	1005	1	| Overcurrent (IDMT) | 51
+prot_overcurrent	ComAp	INTELILITE4AMF20	true			comap	1002	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELILITE4AMF25	true			comap	1001	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELILITE4AMF8	true			comap	1011	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELILITE4AMF9	true			comap	1012	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELILITE4MRS16	true			comap	1003	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELIMAINSNTC	true			comap	1019	1	| Overcurrent IDMT | 51
+prot_overcurrent	ComAp	INTELINANOAMF5	true			comap	1021	1	| Overcurrent | 50/50TD
+prot_overcurrent	ComAp	INTELISYSGAS	true			comap	1018	1	| Overcurrent (IDMT) | 51
+prot_overcurrent	ComAp	INTELISYSNTC	true			comap	1017	1	| Overcurrent | 50/50TD
+prot_overcurrent	DEIF	SGC420	true			deif	1003	1	| Over-current | 1 | 50TD
+prot_earth_fault	DEIF	AGC150	true			deif	1001	1	| Earth fault inverse time over-current (4th | 1 | 51G
+prot_earth_fault	SICES	DST4602EVOLUTION	true			sices	1004	1	| • | Ground Fault Protection (64) as alternative to neutral protection | (50N).
+prot_earth_fault	SICES	GC600	true			sices	1001	1	| • | Earth fault protection (64).
+prot_earth_fault	SmartGen	HGM9310	true			smartgen	1012	1	If earth fault detection is enabled, when the controller detects
+prot_earth_fault	SmartGen	HGM9320	true			smartgen	1012	1	If earth fault detection is enabled, when the controller detects
+prot_earth_fault	SmartGen	HGM9420N	true			smartgen	1011	1	waveform distortion high, earth fault, unbalanced current high, power factor low, loss of excitation
+prot_earth_fault	SmartGen	HGM9510	true			smartgen	1003	1	If earth fault detection is enabled, when the controller detects that
+prot_earth_fault	SmartGen	HGM9510N	true			smartgen	1005	1	high total harmonic distortion, over current, earth fault, high unbalanced current, low power factor,
+prot_earth_fault	SmartGen	HGM9520	true			smartgen	1013	1	| 35 | Earth Fault
+prot_earth_fault	SmartGen	HGM9530	true			smartgen	1004	1	If earth fault detection is enabled, when the controller detects that the
+prot_earth_fault	SmartGen	HGM9530N	true			smartgen	1005	1	high total harmonic distortion, over current, earth fault, high unbalanced current, low power factor,
+prot_earth_fault	SmartGen	HGM9620	true			smartgen	1006	1	| 35 | Earth Fault
+prot_earth_fault	ComAp	INTELIGEN1000	true			comap	1013	1	| Earth fault current | IDMT | 51+64
+prot_earth_fault	ComAp	INTELIGEN4	true			comap	1009	1	| Earth fault | 50G
+prot_earth_fault	ComAp	INTELIGEN500	true			comap	1008	1	| Earth fault | 50G
+prot_earth_fault	ComAp	INTELIGENNT	true			comap	1004	1	| Earth fault current | 51N+64
+prot_earth_fault	ComAp	INTELIGENNTC	true			comap	1005	1	| Earth fault current | 51N+64
+prot_earth_fault	ComAp	INTELISYSGAS	true			comap	1018	1	| Earth fault current | 51N+64
+prot_earth_fault	ComAp	INTELISYSNTC	true			comap	1017	1	| Earth fault | 50G
+prot_reverse_power	DEIF	AGC150	true			deif	1001	1	| Reverse power | 3 | 32R | <200 ms
+prot_reverse_power	DEIF	AGC4	true			deif	1004	1	| Reverse power | 2 | 32R | <200 ms
+prot_reverse_power	Datakom	DKG307	true			datakom	1002	1	| Reverse power | If the genset power is negative and goes above
+prot_reverse_power	Datakom	DKG309	true			datakom	1001	1	| (2) Reverse power warning | If the genset power is negative and goes above this
+prot_reverse_power	Deep Sea	DSE7210	true			deep-sea-electronics	1011	1	| Reverse power (kW & kV Ar) | accurate event logging | 15 V - 333 V AC (L-N)
+prot_reverse_power	Deep Sea	DSE7310MKII	true			deep-sea-electronics	1016	1	Gen Reverse Power | The module detected that the generator output kW had fallen
+prot_reverse_power	Deep Sea	DSE7320MKII	true			deep-sea-electronics	1016	1	Gen Reverse Power | The module detected that the generator output kW had fallen
+prot_reverse_power	Deep Sea	DSE8620MKII	true			deep-sea-electronics	1010	1	| • Reverse power alarms | Software for simplified configuration | 8 mm
+prot_reverse_power	Woodward	EASYGEN3100	true			woodward	1003	1	| power (ANSI | 32R)
+prot_reverse_power	SmartGen	HGM7110N	true			smartgen	1007	1	frequency, over current and over power, reverse power, loss of phase, phase sequence wrong
+prot_reverse_power	SmartGen	HGM7120N	true			smartgen	1007	1	| 122 | Reverse Power
+prot_reverse_power	SmartGen	HGM7210	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_reverse_power	SmartGen	HGM7210CAN	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_reverse_power	SmartGen	HGM7220	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_reverse_power	SmartGen	HGM7220CAN	true			smartgen	1008	1	under frequency, loss of phase, reverse phase sequence, over and reverse power, over current
+prot_reverse_power	SmartGen	HGM9310	true			smartgen	1012	1	wrong, over and reverse power, over current functions;
+prot_reverse_power	SmartGen	HGM9320	true			smartgen	1012	1	wrong, over and reverse power, over current functions;
+prot_reverse_power	SmartGen	HGM9420N	true			smartgen	1011	1	current, over power, reverse power, loss of phase, reverse phase sequence, unbalanced voltage high,
+prot_reverse_power	SmartGen	HGM9510	true			smartgen	1003	1	over power, reverse power, loss of phase, reverse phase sequence detection functions;
+prot_reverse_power	SmartGen	HGM9510N	true			smartgen	1005	1	over power, reverse power, loss of excitation, loss of phase, reverse phase sequence detection
+prot_reverse_power	SmartGen	HGM9520	true			smartgen	1013	1	phase, phase sequence wrong, over and reverse power, over current protection functions;
+prot_reverse_power	SmartGen	HGM9530	true			smartgen	1004	1	power, reverse power, loss of phase, phase sequence wrong detection functions;
+prot_reverse_power	SmartGen	HGM9530N	true			smartgen	1005	1	over power, reverse power, loss of excitation, loss of phase, reverse phase sequence detection
+prot_reverse_power	SmartGen	HGM9610	true			smartgen	1006	1	under frequency, loss of phase, phase sequence wrong, over and reverse power, over current
+prot_reverse_power	SmartGen	HGM9620	true			smartgen	1006	1	under frequency, loss of phase, phase sequence wrong, over and reverse power, over current
+prot_reverse_power	ComAp	INTELIGEN1000	true			comap	1013	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELIGEN4	true			comap	1009	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELIGEN500	true			comap	1008	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELIGENNT	true			comap	1004	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELIGENNTC	true			comap	1005	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELILITE4AMF25	true			comap	1001	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELILITE4AMF9	true			comap	1012	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELILITE4MRS16	true			comap	1003	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELIMAINSNTC	true			comap	1019	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELINANOAMF5	true			comap	1021	1	| Reverse Power | 32R
+prot_reverse_power	ComAp	INTELISYSGAS	true			comap	1018	1	| Reverse power | 32R
+prot_reverse_power	ComAp	INTELISYSNTC	true			comap	1017	1	| Reverse power | 32R
+prot_reverse_power	DEIF	SGC420	true			deif	1003	1	| Reverse power | 1 | 32R
+prot_mains_decoupling	DEIF	AGC150	true			deif	1001	1	| Vector shift | 1 | 78 | <40 ms
+prot_mains_decoupling	DEIF	AGC4	true			deif	1004	1	| ROCOF (df/dt) | 1 | 81R | <160 ms (4 periods)
+prot_mains_decoupling	Deep Sea	DSE8620MKII	true			deep-sea-electronics	1010	1	| features are included. | • R.O.C.O.F. and vector shift | 5 Hz to 8 Hz at +/-7.5 mm, 8 Hz to 500 Hz
+prot_mains_decoupling	SICES	DST4602EVOLUTION	true			sices	1004	1	| • | Vector shift.
+prot_mains_decoupling	SICES	GC600	true			sices	1001	1	| • | Rate of Change of Frequency (81R ROCOF).
+prot_mains_decoupling	SmartGen	HGM9510	true			smartgen	1003	1	When the controller detects that the ROCOF (rate of change of
+prot_mains_decoupling	SmartGen	HGM9510N	true			smartgen	1005	1	When the controller detects mains ROCOF is above the pre-set value, it
+prot_mains_decoupling	SmartGen	HGM9520	true			smartgen	1013	1	| Rate of Change of Frequency ROCOF | Accumulate total gen power kWh、kVarh、kVAh
+prot_mains_decoupling	SmartGen	HGM9530	true			smartgen	1004	1	When the controller detects that the ROCOF (rate of change of
+prot_mains_decoupling	SmartGen	HGM9530N	true			smartgen	1005	1	When the controller detects mains ROCOF is above the pre-set value, it
+prot_mains_decoupling	ComAp	INTELIGEN1000	true			comap	1013	1	| Vector shift | 78
+prot_mains_decoupling	ComAp	INTELIGEN4	true			comap	1009	1	| Vector shift | 78
+prot_mains_decoupling	ComAp	INTELIGEN500	true			comap	1008	1	| Vector shift | 78
+prot_mains_decoupling	ComAp	INTELIGENNT	true			comap	1004	1	| ROCOF | 81R
+prot_mains_decoupling	ComAp	INTELIGENNTC	true			comap	1005	1	| ROCOF | 81R
+prot_mains_decoupling	ComAp	INTELIMAINSNTC	true			comap	1019	1	| Vector shift | 78
+prot_mains_decoupling	ComAp	INTELISYSGAS	true			comap	1018	1	| ROCOF | 81R
+prot_mains_decoupling	ComAp	INTELISYSNTC	true			comap	1017	1	| ROCOF | 81R
+emergency_stop	DEIF	AGC150	true			deif	1001	1	| Emergency stop | 1 | <200 ms
+emergency_stop	DEIF	AGC4	true			deif	1004	1	| Emergency stop | 1 | <200
+emergency_stop	Datakom	DKG116	true			datakom	1003	1	| Alternator voltage: 15 to 300 V-AC (Ph-N) | Both High Temperature and Emergency Stop
+emergency_stop	Datakom	DKG307	true			datakom	1002	1	| 21 | EMERGENCY STOP
+emergency_stop	Datakom	DKG309	true			datakom	1001	1	| 21 | EMERGENCY STOP
+emergency_stop	Deep Sea	DSE3110	true			deep-sea-electronics	1006	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE6110MKIII	true			deep-sea-electronics	1002	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE6120MKIII	true			deep-sea-electronics	1002	1	| 3 | Emergency Stop | 3
+emergency_stop	Deep Sea	DSE7310MKII	true			deep-sea-electronics	1001	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE7320MKII	true			deep-sea-electronics	1001	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE7410MKII	true			deep-sea-electronics	1003	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE7420MKII	true			deep-sea-electronics	1003	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE8610MKII	true			deep-sea-electronics	1004	1	Emergency Stop Input
+emergency_stop	Deep Sea	DSE8660MKII	true			deep-sea-electronics	1005	1	| at emergency stop | input
+emergency_stop	SICES	DST4602EVOLUTION	true			sices	1004	1	| • | Emergency stop.
+emergency_stop	SmartGen	HGM4020T	true			smartgen	1009	1	| Emergency Stop | When controller detects emergency stop input is active, it will send stop
+emergency_stop	SmartGen	HGM420	true			smartgen	1010	1	the controller. Emergency stop alarm can be displayed if you configure one input port
+emergency_stop	SmartGen	HGM6110CAN	true			smartgen	1001	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6110N	true			smartgen	1001	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6110NC	true			smartgen	1001	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6110U	true			smartgen	1002	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6110UC	true			smartgen	1002	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6120CAN	true			smartgen	1001	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6120N	true			smartgen	1001	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6120NC	true			smartgen	1001	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6120U	true			smartgen	1002	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM6120UC	true			smartgen	1002	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM7110N	true			smartgen	1007	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM7120N	true			smartgen	1007	1	| 3 | Emergency Stop | 2.5mm2
+emergency_stop	SmartGen	HGM7210	true			smartgen	1008	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM7210CAN	true			smartgen	1008	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM7220	true			smartgen	1008	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM7220CAN	true			smartgen	1008	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM9310	true			smartgen	1012	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM9320	true			smartgen	1012	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM9420N	true			smartgen	1011	1	When the controller detects emergency stop signals, it will initiate a
+emergency_stop	SmartGen	HGM9510	true			smartgen	1003	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM9510N	true			smartgen	1005	1	When the controller detects emergency stop signals, it will initiate a
+emergency_stop	SmartGen	HGM9520	true			smartgen	1013	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM9530	true			smartgen	1004	1	| 1 | Emergency Stop
+emergency_stop	SmartGen	HGM9530N	true			smartgen	1005	1	When the controller detects emergency stop signals, it will initiate a
+emergency_stop	SmartGen	HGM9610	true			smartgen	1006	1	| 3 | Emergency Stop | 2.5mm2
+emergency_stop	SmartGen	HGM9620	true			smartgen	1006	1	| 1 | Emergency Stop
+emergency_stop	ComAp	INTELIDRIVE	true			comap	1020	1	| Direct communication with Electronic Control Units | Over-speed and Emergency stop detection
+emergency_stop	ComAp	INTELIGEN1000	true			comap	1013	1	| Dedicated terminal for safe Emergency Stop input. | Measurement | 3 phase Generator voltage
+emergency_stop	ComAp	INTELINANOAMF5	true			comap	1021	1	Emergency Stop functionality (E-Stop)
+display	DEIF	AGC150	240 x 128 pixels			deif	1001	1	| Resolution | 240 x 128 pixels
+display	DEIF	AGC150	240 x 128 px			deif	1001	1	Resolution: 240 x 128 px.
+display	DEIF	AGC150	Graphical display screen (monochrome)			deif	1001	1	| Type | Graphical display screen (monochrome)
+display	Deep Sea	DSE6110MKIII	Enhanced 4-line text display			deep-sea-electronics	1002	1	| • | Enhanced 4-line text display
+display	Deep Sea	DSE6120MKIII	Enhanced 4-line text display			deep-sea-electronics	1002	1	| • | Enhanced 4-line text display
+display	Deep Sea	DSE7210	4-Line back-lit LCD text display			deep-sea-electronics	1011	1	| • 4-Line back-lit LCD text display | •
+display	Deep Sea	DSE7310MKII	Enhanced 4-line text display			deep-sea-electronics	1001	1	| • | Enhanced 4-line text display
+display	Deep Sea	DSE7320MKII	Enhanced 4-line text display			deep-sea-electronics	1001	1	| • | Enhanced 4-line text display
+display	Deep Sea	DSE7410MKII	Enhanced 4-line text display			deep-sea-electronics	1003	1	| • | Enhanced 4-line text display
+display	Deep Sea	DSE7420MKII	Enhanced 4-line text display			deep-sea-electronics	1003	1	| • | Enhanced 4-line text display
+display	Deep Sea	DSE8620MKII	4-Line back-lit LCD text display			deep-sea-electronics	1010	1	| • 4-Line back-lit LCD text display | and load shedding outputs
+display	SmartGen	HGM4020T	132x64 LCD with backlight			smartgen	1009	1	| — | 132x64 LCD with backlight, selectable language interface (Chinese and English), push-button
+display	SmartGen	HGM410	132x64 LCD with backlight			smartgen	1010	1	|  | 132x64 LCD with backlight, selectable language interface (Chinese, English,
+display	SmartGen	HGM420	132x64 LCD with backlight			smartgen	1010	1	|  | 132x64 LCD with backlight, selectable language interface (Chinese, English,
+display	SmartGen	HGM7210	132x64 LCD with backlight			smartgen	1008	1	♦ 132x64 LCD with backlight, multilingual interface (including English,
+display	SmartGen	HGM7210CAN	132x64 LCD with backlight			smartgen	1008	1	♦ 132x64 LCD with backlight, multilingual interface (including English,
+display	SmartGen	HGM7220	132x64 LCD with backlight			smartgen	1008	1	♦ 132x64 LCD with backlight, multilingual interface (including English,
+display	SmartGen	HGM7220CAN	132x64 LCD with backlight			smartgen	1008	1	♦ 132x64 LCD with backlight, multilingual interface (including English,
+display	SmartGen	HGM9310	480x272 TFT LCD with backlight			smartgen	1012	1	| ♦ 480x272 TFT LCD with backlight, multilingual | interface (including English, Chinese
+display	SmartGen	HGM9320	480x272 TFT LCD with backlight			smartgen	1012	1	| ♦ 480x272 TFT LCD with backlight, multilingual | interface (including English, Chinese
+display	SmartGen	HGM9420N	240x128 LCD with backlight			smartgen	1011	1	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+display	SmartGen	HGM9510	480x272 LCD with backlight			smartgen	1003	1	|  | 480x272 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+display	SmartGen	HGM9510N	240x128 LCD with backlight			smartgen	1005	1	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+display	SmartGen	HGM9530N	240x128 LCD with backlight			smartgen	1005	1	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+display	SmartGen	HGM9610	480x272 LCD with backlight			smartgen	1006	1	| ♦ 480x272 LCD with backlight, multilingual interface (including English, Chinese | or
+display	SmartGen	HGM9620	480x272 LCD with backlight			smartgen	1006	1	| ♦ 480x272 LCD with backlight, multilingual interface (including English, Chinese | or
+display	ComAp	INTELIGEN4	132 × 64 px			comap	1009	1	| Resolution | 132 × 64 px
+display	ComAp	INTELIGEN4	Build-in monochromatic 3.2"			comap	1009	1	| Type | Build-in monochromatic 3.2"
+display	ComAp	INTELIGEN500	800 × 480 px			comap	1008	1	| Resolution | 800 × 480 px
+display	ComAp	INTELIGEN500	Build-in colour TFT 5"			comap	1008	1	| Type | Build-in colour TFT 5"
+display	ComAp	INTELILITE4AMF20	132 × 64 px			comap	1002	1	| Resolution | 132 × 64 px
+display	ComAp	INTELILITE4AMF20	Build-in monochromatic 3.2"			comap	1002	1	| Type | Build-in monochromatic 3.2"
+display	ComAp	INTELILITE4AMF25	132 × 64 px			comap	1001	1	| Resolution | 132 × 64 px
+display	ComAp	INTELILITE4AMF25	Build-in monochromatic 3.2"			comap	1001	1	| Type | Build-in monochromatic 3.2"
+display	ComAp	INTELILITE4AMF8	132 × 64 px			comap	1011	1	| Resolution | 132 × 64 px
+display	ComAp	INTELILITE4AMF8	Build-in monochromatic 3.2"			comap	1011	1	| Type | Build-in monochromatic 3.2"
+display	ComAp	INTELILITE4AMF9	132 × 64 px			comap	1012	1	| Resolution | 132 × 64 px
+display	ComAp	INTELILITE4AMF9	Build-in monochromatic 3.2"			comap	1012	1	| Type | Build-in monochromatic 3.2"
+display	ComAp	INTELILITE4MRS16	132 × 64 px			comap	1003	1	| Resolution | 132 × 64 px
+display	ComAp	INTELILITE4MRS16	Build-in monochromatic 3.2"			comap	1003	1	| Type | Build-in monochromatic 3.2"
+display	ComAp	INTELINANOAMF5	132 × 64 px			comap	1021	1	| Resolution | 132 × 64 px
+display	ComAp	INTELINANOAMF5	Graphical backlighted monochromatic			comap	1021	1	| Type | Graphical backlighted monochromatic
+languages	DEIF	AGC150	Multi-language display			deif	1001	1	| Language | Multi-language display
+languages	DEIF	AGC150	Supports multiple languages			deif	1001	1	Supports multiple languages
+languages	Datakom	DKG309	Multiple language support			datakom	1001	1	| event log includes not only the date-time information, | Multiple language support
+languages	Datakom	DKG309	multiple language support			datakom	1001	1	The unit offers multiple language support.
+languages	Deep Sea	DSE6110MKIII	Multiple language support			deep-sea-electronics	1002	1	| • | Multiple language support
+languages	Deep Sea	DSE6120MKIII	Multiple language support			deep-sea-electronics	1002	1	| • | Multiple language support
+languages	Deep Sea	DSE7210	Configurable display languages			deep-sea-electronics	1011	1	| Configurable display languages | MAXIMUM PANEL THICKNESS
+languages	Deep Sea	DSE7310MKII	Multiple language support			deep-sea-electronics	1001	1	| • | Multiple language support
+languages	Deep Sea	DSE7320MKII	Multiple language support			deep-sea-electronics	1001	1	| • | Multiple language support
+languages	Deep Sea	DSE7410MKII	Multiple language support			deep-sea-electronics	1003	1	| • | Multiple language support
+languages	Deep Sea	DSE7420MKII	Multiple language support			deep-sea-electronics	1003	1	| • | Multiple language support
+languages	Deep Sea	DSE8610MKII	Multiple language support			deep-sea-electronics	1004	1	| • | Multiple language support
+languages	Deep Sea	DSE8620MKII	Multiple Display Languages			deep-sea-electronics	1010	1	| • Multiple Display Languages | •
+languages	Deep Sea	DSE8660MKII	Multiple language support			deep-sea-electronics	1005	1	| • | Multiple language support
+languages	Deep Sea	DSE8660MKII	multiple languages			deep-sea-electronics	1005	1	The module can indicate operational status and fault conditions on the LCD screen (multiple languages available), by illuminated LED, audible sounder
+languages	Deep Sea	DSE8680	Multiple language support			deep-sea-electronics	1026	1	| • | Multiple language support
+languages	SICES	DST4602EVOLUTION	multilanguage device			sices	1004	1	DST4602Evolution is a multilanguage device.
+languages	Woodward	EASYGEN1400	Multilingual customizable user interface			woodward	1001	1	| • Multilingual customizable user interface | triggered data log
+languages	Woodward	EASYGEN1600	Multilingual customizable user interface			woodward	1001	1	| • Multilingual customizable user interface | triggered data log
+languages	Woodward	EASYGEN1700	Multilingual customizable user interface			woodward	1001	1	| • Multilingual customizable user interface | triggered data log
+languages	Woodward	EASYGEN1800	Multilingual customizable user interface			woodward	1001	1	| • Multilingual customizable user interface | triggered data log
+languages	SmartGen	HGM4020T	Chinese and English			smartgen	1009	1	| — | 132x64 LCD with backlight, selectable language interface (Chinese and English), push-button
+languages	SmartGen	HGM410	Chinese, English, Spanish, Turkish and Russian			smartgen	1010	1	Chinese, English, Spanish, Turkish and Russian interface can be selected.
+languages	SmartGen	HGM420	Chinese, English, Spanish, Turkish and Russian			smartgen	1010	1	Chinese, English, Spanish, Turkish and Russian interface can be selected.
+languages	SmartGen	HGM6110CAN	Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			smartgen	1001	1	interface including Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French with
+languages	SmartGen	HGM6110N	Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			smartgen	1001	1	interface including Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French with
+languages	SmartGen	HGM6110NC	Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			smartgen	1001	1	interface including Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French with
+languages	SmartGen	HGM6120CAN	Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			smartgen	1001	1	interface including Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French with
+languages	SmartGen	HGM6120N	Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			smartgen	1001	1	interface including Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French with
+languages	SmartGen	HGM6120NC	Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French			smartgen	1001	1	interface including Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French with
+languages	SmartGen	HGM7110N	Chinese, English and other languages			smartgen	1007	1	graphic display, which can display Chinese, English and other languages. It is easy to operate and
+languages	SmartGen	HGM7120N	Chinese, English and other languages			smartgen	1007	1	graphic display, which can display Chinese, English and other languages. It is easy to operate and
+languages	SmartGen	HGM7210	Chinese, English or other languages			smartgen	1008	1	crystal display (LCD) and selectable Chinese, English or other languages interface with easy and
+languages	SmartGen	HGM7210CAN	Chinese, English or other languages			smartgen	1008	1	crystal display (LCD) and selectable Chinese, English or other languages interface with easy and
+languages	SmartGen	HGM7220	Chinese, English or other languages			smartgen	1008	1	crystal display (LCD) and selectable Chinese, English or other languages interface with easy and
+languages	SmartGen	HGM7220CAN	Chinese, English or other languages			smartgen	1008	1	crystal display (LCD) and selectable Chinese, English or other languages interface with easy and
+languages	SmartGen	HGM9310	Chinese, English or other languages			smartgen	1012	1	Chinese, English or other languages interface with easy and reliable operation.
+languages	SmartGen	HGM9310	multilingual			smartgen	1012	1	| ♦ 480x272 TFT LCD with backlight, multilingual | interface (including English, Chinese
+languages	SmartGen	HGM9320	Chinese, English or other languages			smartgen	1012	1	Chinese, English or other languages interface with easy and reliable operation.
+languages	SmartGen	HGM9320	multilingual			smartgen	1012	1	| ♦ 480x272 TFT LCD with backlight, multilingual | interface (including English, Chinese
+languages	SmartGen	HGM9420N	multilingual interface (including English, Chinese or other languages)			smartgen	1011	1	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+languages	SmartGen	HGM9510	multilingual interface (including English, Chinese or other languages)			smartgen	1003	1	|  | 480x272 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+languages	SmartGen	HGM9510N	multilingual interface (including English, Chinese or other languages)			smartgen	1005	1	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+languages	SmartGen	HGM9530	multilingual interface (including English, Chinese or other languages)			smartgen	1004	1	 480x272 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+languages	SmartGen	HGM9530N	multilingual interface (including English, Chinese or other languages)			smartgen	1005	1	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+languages	SmartGen	HGM9610	Chinese, English or other languages			smartgen	1006	1	display (LCD) and selectable Chinese, English or other languages interface with easy and reliable
+languages	SmartGen	HGM9620	Chinese, English or other languages			smartgen	1006	1	display (LCD) and selectable Chinese, English or other languages interface with easy and reliable
+languages	ComAp	INTELILITE4AMF20	Up to 5 languages in one configuration, over 20 default languages available			comap	1002	1	| Key benefits | Up to 5 languages in one configuration, over 20 default languages available
+languages	ComAp	INTELILITE4AMF25	Up to 5 languages in one configuration, over 20 default languages available			comap	1001	1	| Variable predefined configurations tailored for specific applications | Up to 5 languages in one configuration, over 20 default languages available
+languages	ComAp	INTELILITE4AMF8	Up to 5 languages in one configuration, over 20 default languages available			comap	1011	1	| Great flexibility and wide range of application support | Up to 5 languages in one configuration, over 20 default languages available
+languages	ComAp	INTELILITE4AMF9	Up to 5 languages in one configuration, over 20 default languages available			comap	1012	1	| Great flexibility and wide range of application support | Up to 5 languages in one configuration, over 20 default languages available
+languages	ComAp	INTELILITE4MRS16	Up to 5 languages in one configuration, over 20 default languages available			comap	1003	1	| Great flexibility and wide range of application support | Up to 5 languages in one configuration, over 20 default languages available
+languages	DEIF	SGC420	Supports multiple languages, for example, English, Chinese and Spanish			deif	1003	1	Supports multiple languages, for example, English, Chinese and Spanish
+event_log	DEIF	AGC150	500			deif	1001	1	| Event logs with password, up to 500 entries | ● | ● | ●
+event_log	Deep Sea	DSE4520MKII	50			deep-sea-electronics	1008	1	| • 3 phase generator sensing | • | Event log (50)
+event_log	Deep Sea	DSE4610	50			deep-sea-electronics	1009	1	| • | Event log (50) | 140 mm x 113 mm x 43 mm
+event_log	Deep Sea	DSE6010MKII	50			deep-sea-electronics	1007	1	| • | Configurable event log (50) | -40°C to +85°C
+event_log	Deep Sea	DSE7210	100			deep-sea-electronics	1011	1	| • Configurable event log (100) | •
+event_log	Deep Sea	DSE8660MKII	250			deep-sea-electronics	1005	1	integration into building management systems. The comprehensive event log will record up to 250 events to facilitate maintenance.
+event_log	SmartGen	HGM4020T	99			smartgen	1009	1	| — | With event log and real-time clock. Maximum 99 event logs can be memorized (loop save);
+event_log	ComAp	INTELILITE4AMF20	150			comap	1002	1	| Advanced single Gen-set controller for stand-by and prime-power | Detailed history log with up to 150 records, including user logins and configuration
+event_log	ComAp	INTELILITE4AMF25	350			comap	1001	1	| Key benefits | Detailed history log with up to 350 records, including user logins and configuration
+event_log	ComAp	INTELILITE4AMF8	150			comap	1011	1	| applications | Detailed history log with up to 150 records, including user logins and configuration
+event_log	ComAp	INTELILITE4AMF9	150			comap	1012	1	| applications | Detailed history log with up to 150 records, including user logins and configuration
+event_log	ComAp	INTELILITE4MRS16	350			comap	1003	1	| Advanced single Gen-set controller for prime-power applications | Detailed history log with up to 350 records, including user logins and configuration
+event_log	ComAp	INTELINANOAMF5	100			comap	1021	1	| Single Gen-set controller for stand-by and prime-power applications | Detailed history log with up to 100 records
+io	Deep Sea	DSE3110	{"kind":"digital_in","count":6}			deep-sea-electronics	1006	1	| Number | 6
+io	Deep Sea	DSE3110	{"kind":"digital_out","count":4}			deep-sea-electronics	1006	1	| Number | 4
+io	Deep Sea	DSE6110MKIII	{"kind":"analogue_in","count":4}			deep-sea-electronics	1002	1	| Number | 4
+io	Deep Sea	DSE6110MKIII	{"kind":"digital_in","count":8}			deep-sea-electronics	1002	1	| Number | 8
+io	Deep Sea	DSE7310MKII	{"kind":"analogue_in","count":6}			deep-sea-electronics	1001	1	| Number | 6
+io	Deep Sea	DSE7310MKII	{"kind":"digital_in","count":8}			deep-sea-electronics	1001	1	| Number | 8
+io	Deep Sea	DSE7310MKII	{"kind":"digital_out","count":10}			deep-sea-electronics	1001	1	| Number | 10
+io	Deep Sea	DSE7320MKII	{"kind":"analogue_in","count":6}			deep-sea-electronics	1001	1	| Number | 6
+io	Deep Sea	DSE7320MKII	{"kind":"digital_in","count":8}			deep-sea-electronics	1001	1	| Number | 8
+io	Deep Sea	DSE7320MKII	{"kind":"digital_out","count":10}			deep-sea-electronics	1001	1	| Number | 10
+io	Deep Sea	DSE7410MKII	{"kind":"analogue_in","count":6}			deep-sea-electronics	1003	1	| Number | 6
+io	Deep Sea	DSE7410MKII	{"kind":"digital_in","count":8}			deep-sea-electronics	1003	1	| Number | 8
+io	Deep Sea	DSE7410MKII	{"kind":"digital_out","count":10}			deep-sea-electronics	1003	1	| Number | 10
+io	Deep Sea	DSE7420MKII	{"kind":"analogue_in","count":6}			deep-sea-electronics	1003	1	| Number | 6
+io	Deep Sea	DSE7420MKII	{"kind":"digital_in","count":8}			deep-sea-electronics	1003	1	| Number | 8
+io	Deep Sea	DSE7420MKII	{"kind":"digital_out","count":10}			deep-sea-electronics	1003	1	| Number | 10
+io	Deep Sea	DSE8610MKII	{"kind":"digital_in","count":12}			deep-sea-electronics	1004	1	| Number | 12
+io	Deep Sea	DSE8660MKII	{"kind":"digital_in","count":12}			deep-sea-electronics	1005	1	| Number | 12
+io	Deep Sea	DSE8660MKII	{"kind":"digital_out","count":8}			deep-sea-electronics	1005	1	| Number | 8
+io	Deep Sea	DSE8680	{"kind":"digital_in","count":11}			deep-sea-electronics	1026	1	| Number | 11
+io	SmartGen	HGM7210	{"kind":"digital_in","count":7}			smartgen	1008	1	| Digital Input Port | 7 | 7 | 7 | 7
+io	SmartGen	HGM7210	{"kind":"digital_out","count":8}			smartgen	1008	1	| Relay Output port | 8 | 8 | 8 | 8
+io	SmartGen	HGM7210CAN	{"kind":"digital_in","count":7}			smartgen	1008	1	| Digital Input Port | 7 | 7 | 7 | 7
+io	SmartGen	HGM7210CAN	{"kind":"digital_out","count":8}			smartgen	1008	1	| Relay Output port | 8 | 8 | 8 | 8
+io	SmartGen	HGM7220	{"kind":"digital_in","count":7}			smartgen	1008	1	| Digital Input Port | 7 | 7 | 7 | 7
+io	SmartGen	HGM7220	{"kind":"digital_out","count":8}			smartgen	1008	1	| Relay Output port | 8 | 8 | 8 | 8
+io	SmartGen	HGM7220CAN	{"kind":"digital_in","count":7}			smartgen	1008	1	| Digital Input Port | 7 | 7 | 7 | 7
+io	SmartGen	HGM7220CAN	{"kind":"digital_out","count":8}			smartgen	1008	1	| Relay Output port | 8 | 8 | 8 | 8
+max_sets	DEIF	AGC4	127	{"application":"Load sharing, with bus tie breakers (CANshare)"}		deif	1004	1	| Load sharing, with bus tie breakers (CANshare) (up to 127 generators) | ●
+max_sets	DEIF	AGC4	254	{"application":"gensets and/or bus tie breakers, all controllers must have software version 6.23 or later"}		deif	1004	1	| NOTE | For up to 254 gensets and/or bus tie breakers, all controllers must have software version 6.23 or later. For older
+max_sets	DEIF	AGC4	32	{"application":"Island power management"}		deif	1004	1	| The genset has to supply the load while a | Island power management, with up to 32 gensets.
+max_sets	SICES	DST4602EVOLUTION	24			sices	1004	1	DST4602Evolution allows to connect up to 24 gensets on the same bus, working in island mode and in parallel
+max_sets	Woodward	EASYGEN3100	32			woodward	1003	1	|  | Proportional load sharing (isochronous or droop) of up to 32 generators, regardless of KW rating.
+max_sets	SICES	GC600	16			sices	1001	1	| >> | Up to 16 gensets connected together.
+max_sets	ComAp	INTELIGEN1000	64			comap	1013	1	with up to 64 gen-sets/mains/tie controllers
+max_sets	ComAp	INTELIGENNT	32			comap	1004	1	| Parallel operation up to 32 gen-sets | True RMS (TRMS) is used with Voltage, Current
+max_sets	ComAp	INTELIGENNTC	32			comap	1005	1	| Parallel operation up to 32 gen-sets | True RMS (TRMS) is used with Voltage, Current
+max_sets	ComAp	INTELISYSNTC	32			comap	1017	1	| Parallel operation up to 32 gen-sets | Standard protections
+ul	Datakom	DKG307	true			datakom	1002	1	UL 508, Edition 17
+ul	Datakom	DKG309	true			datakom	1001	1	UL 508, Edition 17
+ul	Deep Sea	DSE6110MKIII	true			deep-sea-electronics	1002	1	| • | Customisable module power-up & screen saver screens | + UL Listed: Standard - UL 6200:2nd Edition
+ul	Deep Sea	DSE6120MKIII	true			deep-sea-electronics	1002	1	| • | Customisable module power-up & screen saver screens | + UL Listed: Standard - UL 6200:2nd Edition
+ul	Deep Sea	DSE8660MKII	true			deep-sea-electronics	1005	1	| • | Integrated RS232 and RS485 ports providing Modbus RTU | + UL Listed: Standard - UL 6200:2019
+ul	Deep Sea	DSE8680	true			deep-sea-electronics	1026	1	+ UL Listed: Standard - UL 6200:2019
+ul	Woodward	EASYGEN3400	true			woodward	1002	1	|  | Comprehensive monitoring of all interfaces, loss of redundancy and breaker feedback plausibility check |  UL 61010, UL 6200, CSA,
+ul	Woodward	EASYGEN3500	true			woodward	1002	1	|  | Comprehensive monitoring of all interfaces, loss of redundancy and breaker feedback plausibility check |  UL 61010, UL 6200, CSA,
+ul	ComAp	INTELIDRIVE	true			comap	1020	1	| UL 6200 | C1D2
+ul	ComAp	INTELIGEN500	true			comap	1008	1	| EN | 60068-2-2 (70 °C/16 h) | UL 6200
