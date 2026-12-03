@@ -15,7 +15,7 @@ import { SB_URL } from "./_supabase.js";
 
 const PARTS = new Set(["engine", "alternator", "controller", "genset"]);
 const FIELD_RE = /^[a-z][a-z0-9_]{0,39}$/;
-export const PAGE = 1000, MAX_FIELDS = 12, MAX_FROM = 100000;
+export const PAGE = 1000, MAX_FIELDS = 30, MAX_FROM = 100000;
 const KEEP = ["value", "unit", "cond", "missing", "suppliers", "origin"];
 // Trường mà doc có thể mang `unread.<trường>` (id NCC bị bỏ hẳn vì không đọc chắc được số; spec-standard.mjs UNREAD_FIELDS):
 // chỉ trả cùng `sup=1` (cùng loại thông tin với `ids`) và chỉ khi dòng có.
