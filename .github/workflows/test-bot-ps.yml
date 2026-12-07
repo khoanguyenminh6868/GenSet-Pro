@@ -8,7 +8,7 @@ name: Test bot (PowerShell)
 # Repo private (2.000 phút/tháng, Windows tính x2): chỉ chạy trên PR sửa PowerShell của bot hoặc test của nó.
 on:
   pull_request:
-    paths: ['bot/**/*.ps1', 'bot/**/*.psm1', 'bot/test/**', '.github/workflows/test-bot-ps.yml']
+    paths: ['bot/**/*.ps1', 'bot/**/*.psm1', 'bot/test/**', '.github/workflows/test-bot-ps.yml', '!**/CLAUDE.md']
   workflow_dispatch:
 
 concurrency:
