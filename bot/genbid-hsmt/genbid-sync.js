@@ -38,7 +38,6 @@ const HSDT_DIR = path.join(process.env.USERPROFILE || HOME, "Downloads", "GenBid
 const SEARCH_URL = "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?render=search";
 // New "Máy phát điện" tenders Sync sent to Phân tích on its own, waiting to go on to Gợi ý cấu hình (runFinish).
 const AUTO_FILE = path.join(ROOT, ".genbid-auto.json");
-const AUTO_RE = /m[áa]y\s*ph[áa]t\s*đi[ệe]n/i;
 const SYNC_GAP_MIN = 10; // a Sync pressed again within this many minutes gets the last result instead of a new search
 
 const args = process.argv.slice(2);
@@ -51,7 +50,7 @@ const writeJson = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true })
 // Pure helpers (file choice, sections, Chương V parts and join, quote checks, history rows): sync-pure.js, tested in bot/test.
 const {
   sig, isDecisionFile, has, isGenset, histUrl, histTender, histWinningPrice, histPower, histNeedsConfig, configText, setsOf, histConfigOf, withNormHighlights,
-  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, NOTICE_MAX,
+  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
   GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
@@ -1352,7 +1351,7 @@ async function runSync() {
 }
 
 async function autoRequests(fresh) {
-  const want = fresh.filter((t) => AUTO_RE.test(String(t.bidName || "").normalize("NFC")));
+  const want = fresh.filter((t) => isAutoTender(t.bidName));
   if (!want.length) return "";
   const at = now(), auto = readJson(AUTO_FILE, {});
   await post(want.map((t) => ({ coll: "analysisreq", id: t.notifyNo, data: { notifyNo: t.notifyNo, bidName: t.bidName || "", requestedAt: at, from: "sync", auto: true } })));
@@ -1368,7 +1367,7 @@ const RETRY_FILE = path.join(ROOT, ".genbid-auto-retry.json");
 async function autoRetry(tenders, fresh) {
   if (opt("dry")) return "";
   const nowMs = Date.now();
-  const isAuto = (name) => AUTO_RE.test(String(name || "").normalize("NFC"));
+  const isAuto = isAutoTender;
   const cand = (tenders || []).filter((t) => /^IB/.test(t?.notifyNo || "") && isAuto(t.bidName) && nowMs - Date.parse(t.publicDate || "") <= 7 * 864e5).slice(0, 100);
   if (!cand.length) return "";
   const idList = encodeURIComponent(cand.map((t) => t.notifyNo).join(","));
