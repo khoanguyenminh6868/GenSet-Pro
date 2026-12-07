@@ -38,6 +38,17 @@ test("dòng thiếu ô REG (cột lệch): ô ở vị trí CIL. không là số
   assert.deepEqual(cylOf(r[0]), []);
 });
 
+test("3 dòng ghi sai số xi lanh (Khoa 07/12/2026): bỏ riêng `cyl`, dòng vẫn còn; dòng bên cạnh giữ số", () => {
+  for (const [n, line, model] of [[111, "| GP280 A/S |", "DC09 072A 02 11"], [111, "| GP560 A/S |", "DC13 072A 02 14"], [110, "| GP1000 A/B (*) |", "6M31G1000/5"]]) {
+    const r = eng(n, line);
+    assert.equal(r.length, 1, line);
+    assert.equal(r[0].model, model);
+    assert.deepEqual(cylOf(r[0]), [], line);
+  }
+  assert.deepEqual(cylOf(eng(111, "| GP505 A/S |")[0]), ["6"]);
+  assert.deepEqual(cylOf(eng(110, "| GP1000 A/B |")[0]), ["12"]);
+});
+
 test("bảng ENGINE_CELL_TABLES (n115, n117, n126) không bị đọc hai lần", () => {
   for (const n of [115, 117, 126]) for (const r of recs.filter((r) => r.kind === "engine" && +r.n === n)) assert.ok(cylOf(r).length <= 1, `${n} ${r.model}`);
 });

@@ -3259,6 +3259,20 @@
       ["V55F", "| V55F | 60 | 50 | 63 | 55 | 69 | WP4D66E201 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1150"],
     ].map(([genset, line]) => ({ supplierId: "victory-generator", n: 114, genset, line, act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 8)",
       why: "[victory n114] đường kính × hành trình \"105 × 120\" của WP4D66 (cùng chỗ với khối N2 câu 5): 6 NCC ghi WP4D66 thật 105 × 130: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay" })),
+    // cil-green-power (Khoa 07/12/2026 "1. Ok"): cột CIL. của bảng tổng green-power ghi sai số xi lanh ở 3 dòng → bỏ riêng `cyl`, giữ dòng.
+    // DC09 / DC13: tờ PDF riêng của chính green-power (GP280-SCANIA-ST-0.pdf, GP560-SCANIA-ST-0.pdf) ghi 5 / 6, tecnogen cũng 5 / 6.
+    // 6M31G1000/5: bảng và tờ PDF (GP10006M31-BAUDOUIN-ST-0.pdf, "12 | 31800 cc") chép số của dòng 12M26G1000/5 ngay trên;
+    // Baudouin / Weichai ghi 6 xi lanh, 149 × 177, 18,52 L.
+    ...[
+      [111, "g:GP280 A/S", "| GP280 A/S | O | 250 | 275 | DC09 072A 02 11 | E | 6 | 39 | 150 | 3000 | 1100 | 1750 | 1950 | | | |",
+        "bảng ghi 6 xi lanh cho DC09 072A 02 11; tờ PDF GP280 của chính green-power ghi 5 (9300 cc), tecnogen ghi 5"],
+      [111, "g:GP560 A/S", "| GP560 A/S | O | 500 | 550 | DC13 072A 02 14 | E | 8 | 72 | 170 | 3300 | 1100 | 2200 | 3120 | | | |",
+        "bảng ghi 8 xi lanh cho DC13 072A 02 14; tờ PDF GP560 của chính green-power ghi 6 (12700 cc), tecnogen ghi 6, các dòng DC13 khác của bảng ghi 6"],
+      // Tên tổ máy "GP1000 A/B (*)" không đọc nguyên văn: khớp theo mã động cơ của dòng.
+      [110, "m:6M31G1000/5", "| GP1000 A/B (*) | O | 900 | 1000 | 6M31G1000/5 | E | 12 | 147,2 | 400 | 4500 | 2050 | 2460 | 7700 | | | |",
+        "bảng (và tờ PDF) ghi 12 xi lanh cho 6M31G1000/5, chép \"12 | 147,2\" của dòng 12M26G1000/5 ngay trên; Baudouin / Weichai ghi 6"],
+    ].map(([n, who, line, why]) => ({ supplierId: "green-power-generators", n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"], khoa: "Khoa 07/12/2026 (cil-green-power)",
+      why: `[green-power n${n}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
   // changchai n2002 / n2003 (Khoa 02/12/2026, đo lượt 17: ZN390 đọc 4 xi lanh, nguồn ghi 3): bảng dọc mà dòng "发动机 | 柴油机型号" có HAI ô nhãn
   // còn dòng số liệu chỉ MỘT ô nhãn → số của cột đứng sau bị gán cho model đứng trước (lệch một cột). Số đúng lấy từ chính ô nguồn,
