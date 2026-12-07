@@ -567,7 +567,9 @@
    "| Motore – Engine – Moteur | PERKINS 403A-11G",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 77 x 81",
-   "| Cilindrata – Displacement – Déplacement | 1131"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 1131",
+   "cc"
   ]
  },
  {
@@ -584,7 +586,9 @@
    "| Motore – Engine – Moteur | PERKINS 403A-15G1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 84 x 90",
-   "| Cilindrata – Displacement – Déplacement | 1496"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 1496",
+   "cc"
   ]
  },
  {
@@ -601,7 +605,9 @@
    "| Motore – Engine – Moteur | PERKINS 403A-15G2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 84 x 90",
-   "| Cilindrata – Displacement – Déplacement | 1496"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 1496",
+   "cc"
   ]
  },
  {
@@ -618,7 +624,9 @@
    "| Motore – Engine – Moteur | PERKINS 404A-22G1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 84 x 100",
-   "| Cilindrata – Displacement – Déplacement | 2216"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 2216",
+   "cc"
   ]
  },
  {
@@ -635,7 +643,9 @@
    "| Motore – Engine – Moteur | PERKINS 1103A-33G",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
-   "| Cilindrata – Displacement – Déplacement | 3300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 3300",
+   "cc"
   ]
  },
  {
@@ -652,7 +662,9 @@
    "| Motore – Engine – Moteur | PERKINS 1103A-33TG1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
-   "| Cilindrata – Displacement – Déplacement | 3300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 3300",
+   "cc"
   ]
  },
  {
@@ -669,7 +681,9 @@
    "| Motore – Engine – Moteur | PERKINS 1103A-33TG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
-   "| Cilindrata – Displacement – Déplacement | 3300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 3300",
+   "cc"
   ]
  },
  {
@@ -686,7 +700,9 @@
    "| Motore – Engine – Moteur | PERKINS 1104A-44TG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
-   "| Cilindrata – Displacement – Déplacement | 4410"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 4410",
+   "cc"
   ]
  },
  {
@@ -703,7 +719,9 @@
    "| Motore – Engine – Moteur | PERKINS 1104C-44TAG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
-   "| Cilindrata – Displacement – Déplacement | 4410"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 4410",
+   "cc"
   ]
  },
  {
@@ -720,7 +738,9 @@
    "| Motore – Engine – Moteur | PERKINS 1106A-70TG1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
-   "| Cilindrata – Displacement – Déplacement | 7010"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 7010",
+   "cc"
   ]
  },
  {
@@ -737,7 +757,9 @@
    "| Motore – Engine – Moteur | PERKINS 1106A-70TAG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
-   "| Cilindrata – Displacement – Déplacement | 7010"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 7010",
+   "cc"
   ]
  },
  {
@@ -754,7 +776,9 @@
    "| Motore – Engine – Moteur | PERKINS 1106A-70TAG3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
-   "| Cilindrata – Displacement – Déplacement | 7010"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 7010",
+   "cc"
   ]
  },
  {
@@ -771,7 +795,9 @@
    "| Motore – Engine – Moteur | PERKINS 1106A-70TAG4",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
-   "| Cilindrata – Displacement – Déplacement | 7010"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 7010",
+   "cc"
   ]
  },
  {
@@ -788,7 +814,9 @@
    "| Motore – Engine – Moteur | PERKINS 1206A-E70TTAG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
-   "| Cilindrata – Displacement – Déplacement | 7010"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 7010",
+   "cc"
   ]
  },
  {
@@ -805,7 +833,9 @@
    "| Motore – Engine – Moteur | PERKINS 1206A-E70TTAG3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
-   "| Cilindrata – Displacement – Déplacement | 7010"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 7010",
+   "cc"
   ]
  },
  {
@@ -822,7 +852,9 @@
    "| Motore – Engine – Moteur | PERKINS 1506A-E88TAG4",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 112 x 149",
-   "| Cilindrata – Displacement – Déplacement | 8800"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 8800",
+   "cc"
   ]
  },
  {
@@ -839,7 +871,9 @@
    "| Motore – Engine – Moteur | PERKINS 1506A-E88TAG5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 112 x 149",
-   "| Cilindrata – Displacement – Déplacement | 8800"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 8800",
+   "cc"
   ]
  },
  {
@@ -856,7 +890,9 @@
    "| Motore – Engine – Moteur | PERKINS 2206A-E13TAG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 130 x 157",
-   "| Cilindrata – Displacement – Déplacement | 12500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 12500",
+   "cc"
   ]
  },
  {
@@ -873,7 +909,9 @@
    "| Motore – Engine – Moteur | PERKINS 2206A-E13TAG3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 130 x 157",
-   "| Cilindrata – Displacement – Déplacement | 12500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 12500",
+   "cc"
   ]
  },
  {
@@ -890,7 +928,9 @@
    "| Motore – Engine – Moteur | PERKINS 2506A-E15TAG1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 137 x 171",
-   "| Cilindrata – Displacement – Déplacement | 15200"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 15200",
+   "cc"
   ]
  },
  {
@@ -907,7 +947,9 @@
    "| Motore – Engine – Moteur | PERKINS 2506A-E15TAG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 137 x 171",
-   "| Cilindrata – Displacement – Déplacement | 15200"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 15200",
+   "cc"
   ]
  },
  {
@@ -924,7 +966,9 @@
    "| Motore – Engine – Moteur | PERKINS 2806A-E18TAG1A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 145 x 183",
-   "| Cilindrata – Displacement – Déplacement | 18100"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 18100",
+   "cc"
   ]
  },
  {
@@ -941,7 +985,9 @@
    "| Motore – Engine – Moteur | PERKINS 2806A-E18TAG2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 145 x 183",
-   "| Cilindrata – Displacement – Déplacement | 18100"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 18100",
+   "cc"
   ]
  },
  {
@@ -958,7 +1004,9 @@
    "| Motore – Engine – Moteur | PERKINS 2806A-E18TTAG4",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 145 x 183",
-   "| Cilindrata – Displacement – Déplacement | 18100"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 18100",
+   "cc"
   ]
  },
  {
@@ -975,7 +1023,9 @@
    "| Motore – Engine – Moteur | PERKINS 4006-23TA2A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 22921"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 22921",
+   "cc"
   ]
  },
  {
@@ -992,7 +1042,9 @@
    "| Motore – Engine – Moteur | PERKINS 4006-23TAG3A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 22921"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 22921",
+   "cc"
   ]
  },
  {
@@ -1009,7 +1061,9 @@
    "| Motore – Engine – Moteur | PERKINS 4008-TAG1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 8",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 30561"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 30561",
+   "cc"
   ]
  },
  {
@@ -1026,7 +1080,9 @@
    "| Motore – Engine – Moteur | PERKINS 4008-TAG2A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 8",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 30561"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 30561",
+   "cc"
   ]
  },
  {
@@ -1043,7 +1099,9 @@
    "| Motore – Engine – Moteur | PERKINS 4008-30TAG3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 8",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 30561"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 30561",
+   "cc"
   ]
  },
  {
@@ -1060,7 +1118,9 @@
    "| Motore – Engine – Moteur | PERKINS 4012-46TWG2A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 45842"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 45842",
+   "cc"
   ]
  },
  {
@@ -1077,7 +1137,9 @@
    "| Motore – Engine – Moteur | PERKINS 4012-46TWG3A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 45842"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 45842",
+   "cc"
   ]
  },
  {
@@ -1094,7 +1156,9 @@
    "| Motore – Engine – Moteur | PERKINS 4012-46TAG2A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 45842"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 45842",
+   "cc"
   ]
  },
  {
@@ -1111,7 +1175,9 @@
    "| Motore – Engine – Moteur | PERKINS 4012-46TAG3A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 45842"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 45842",
+   "cc"
   ]
  },
  {
@@ -1128,7 +1194,9 @@
    "| Motore – Engine – Moteur | PERKINS 4016-TAG1A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 61123"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 61123",
+   "cc"
   ]
  },
  {
@@ -1145,7 +1213,9 @@
    "| Motore – Engine – Moteur | PERKINS 4016-TAG2A",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 61123"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 61123",
+   "cc"
   ]
  },
  {
@@ -1162,7 +1232,9 @@
    "| Motore – Engine – Moteur | PERKINS 4016-61TRG3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
-   "| Cilindrata – Displacement – Déplacement | 61123"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 61123",
+   "cc"
   ]
  },
  {
@@ -1178,7 +1250,8 @@
    "| 25 | 20 | 27,5 | 22",
    "| Motore – Engine – Moteur | CUMMINS X2.5-G2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
-   "| Cilindrata – Displacement – Déplacement | 2500"
+   "| Cilindrata – Displacement – Déplacement | 2500",
+   "cc"
   ]
  },
  {
@@ -1194,7 +1267,8 @@
    "| 35 | 28 | 38,5 | 30,8",
    "| Motore – Engine – Moteur | CUMMINS X3.3-G1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
-   "| Cilindrata – Displacement – Déplacement | 3300"
+   "| Cilindrata – Displacement – Déplacement | 3300",
+   "cc"
   ]
  },
  {
@@ -1211,7 +1285,9 @@
    "| Motore – Engine – Moteur | CUMMINS 4BTAA3.3-G13",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 95 x 115",
-   "| Cilindrata – Displacement – Déplacement | 3300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 3300",
+   "cc"
   ]
  },
  {
@@ -1228,7 +1304,9 @@
    "| Motore – Engine – Moteur | CUMMINS 6BTA5.9-G5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
-   "| Cilindrata – Displacement – Déplacement | 5900"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 5900",
+   "cc"
   ]
  },
  {
@@ -1245,7 +1323,9 @@
    "| Motore – Engine – Moteur | CUMMINS 6BTAA5.9-G6",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
-   "| Cilindrata – Displacement – Déplacement | 5900"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 5900",
+   "cc"
   ]
  },
  {
@@ -1261,7 +1341,9 @@
    "| 150 | 120 | 165 | 132 | AGG. FEB 2018",
    "| Motore – Engine – Moteur | CUMMINS 6BTAA5.9-G7",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
-   "| Cilindrata – Displacement – Déplacement | 5900"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 5900",
+   "cc"
   ]
  },
  {
@@ -1278,7 +1360,9 @@
    "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
-   "| Cilindrata – Displacement – Déplacement | 9500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 9500",
+   "cc"
   ]
  },
  {
@@ -1295,7 +1379,9 @@
    "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
-   "| Cilindrata – Displacement – Déplacement | 9500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 9500",
+   "cc"
   ]
  },
  {
@@ -1312,7 +1398,9 @@
    "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
-   "| Cilindrata – Displacement – Déplacement | 9500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 9500",
+   "cc"
   ]
  },
  {
@@ -1329,7 +1417,9 @@
    "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G1",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
-   "| Cilindrata – Displacement – Déplacement | 9500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 9500",
+   "cc"
   ]
  },
  {
@@ -1346,7 +1436,9 @@
    "| Motore – Engine – Moteur | CUMMINS QSG12-G2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 132 x 144",
-   "| Cilindrata – Displacement – Déplacement | 11800"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 11800",
+   "cc"
   ]
  },
  {
@@ -1363,7 +1455,9 @@
    "| Motore – Engine – Moteur | CUMMINS QSX15-G8",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 137 x 169",
-   "| Cilindrata – Displacement – Déplacement | 15000"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 15000",
+   "cc"
   ]
  },
  {
@@ -1380,7 +1474,9 @@
    "| Motore – Engine – Moteur | CUMMINS VTA28-G5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 140 x 152",
-   "| Cilindrata – Displacement – Déplacement | 28000"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 28000",
+   "cc"
   ]
  },
  {
@@ -1397,7 +1493,9 @@
    "| Motore – Engine – Moteur | CUMMINS QSK23-G3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 170",
-   "| Cilindrata – Displacement – Déplacement | 23100"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 23100",
+   "cc"
   ]
  },
  {
@@ -1414,7 +1512,9 @@
    "| Motore – Engine – Moteur | CUMMINS KTA38-G3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 159",
-   "| Cilindrata – Displacement – Déplacement | 38000"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 38000",
+   "cc"
   ]
  },
  {
@@ -1431,7 +1531,9 @@
    "| Motore – Engine – Moteur | CUMMINS KTA50-G3",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 159",
-   "| Cilindrata – Displacement – Déplacement | 50300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 50300",
+   "cc"
   ]
  },
  {
@@ -1448,7 +1550,9 @@
    "| Motore – Engine – Moteur | CUMMINS QSK50-G4",
    "| N. cilindri – Nr. of cylinders – N. cylindres | V16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 159",
-   "| Cilindrata – Displacement – Déplacement | 50300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 50300",
+   "cc"
   ]
  },
  {
@@ -1465,7 +1569,9 @@
    "| Motore – Engine – Moteur | CUMMINS QSK60-G4",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 190",
-   "| Cilindrata – Displacement – Déplacement | 60200"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 60200",
+   "cc"
   ]
  },
  {
@@ -1482,7 +1588,9 @@
    "| Motore – Engine – Moteur | MITSUBISHI S12H-PTA",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 175",
-   "| Cilindrata – Displacement – Déplacement | 37110"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 37110",
+   "cc"
   ]
  },
  {
@@ -1499,7 +1607,9 @@
    "| Motore – Engine – Moteur | MITSUBISHI S12R-PTA",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
-   "| Cilindrata – Displacement – Déplacement | 49030"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 49030",
+   "cc"
   ]
  },
  {
@@ -1516,7 +1626,9 @@
    "| Motore – Engine – Moteur | MITSUBISHI S12R-F1PTAW2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
-   "| Cilindrata – Displacement – Déplacement | 49030"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 49030",
+   "cc"
   ]
  },
  {
@@ -1533,7 +1645,9 @@
    "| Motore – Engine – Moteur | MITSUBISHI S16R-PTA2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
-   "| Cilindrata – Displacement – Déplacement | 65370"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 65370",
+   "cc"
   ]
  },
  {
@@ -1550,7 +1664,9 @@
    "| Motore – Engine – Moteur | MITSUBISHI S16R-PTAA2",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
-   "| Cilindrata – Displacement – Déplacement | 65370"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 65370",
+   "cc"
   ]
  },
  {
@@ -1567,7 +1683,9 @@
    "| Motore – Engine – Moteur | BAUDOUIN 6M33G660/5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 185",
-   "| Cilindrata – Displacement – Déplacement | 19600"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 19600",
+   "cc"
   ]
  },
  {
@@ -1584,7 +1702,9 @@
    "| Motore – Engine – Moteur | BAUDOUIN 6M33G750/5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 185",
-   "| Cilindrata – Displacement – Déplacement | 19600"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 19600",
+   "cc"
   ]
  },
  {
@@ -1601,7 +1721,9 @@
    "| Motore – Engine – Moteur | BAUDOUIN 4M11G90/5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 130",
-   "| Cilindrata – Displacement – Déplacement | 4500"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 4500",
+   "cc"
   ]
  },
  {
@@ -1618,7 +1740,9 @@
    "| Motore – Engine – Moteur | BAUDOUIN 4M06G50/5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 89 x 92",
-   "| Cilindrata – Displacement – Déplacement | 2300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 2300",
+   "cc"
   ]
  },
  {
@@ -1635,7 +1759,9 @@
    "| Motore – Engine – Moteur | BAUDOUIN 16M33G1900/5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 185",
-   "| Cilindrata – Displacement – Déplacement | 52300"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 52300",
+   "cc"
   ]
  },
  {
@@ -1652,7 +1778,9 @@
    "| Motore – Engine – Moteur | BAUDOUIN 12M26G900/5",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 150",
-   "| Cilindrata – Displacement – Déplacement | 31800"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 31800",
+   "cc"
   ]
  },
  {
@@ -1668,7 +1796,9 @@
    "| 200 | 160 | 220 | 176 | AGG. FEB 2018",
    "| Motore – Engine – Moteur | CUMMINS QSB7-G5",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 107 x 124",
-   "| Cilindrata – Displacement – Déplacement | 6690"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 6690",
+   "cc"
   ]
  },
  {
@@ -1685,7 +1815,9 @@
    "| Motore – Engine – Moteur | MITSUBISHI S6A3-PTAA",
    "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
    "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 175",
-   "| Cilindrata – Displacement – Déplacement | 18560"
+   "mm",
+   "| Cilindrata – Displacement – Déplacement | 18560",
+   "cc"
   ]
  }
 ]

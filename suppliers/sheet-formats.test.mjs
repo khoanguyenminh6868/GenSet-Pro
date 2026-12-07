@@ -51,7 +51,9 @@ const CGM80B = [
   "| Motore – Engine – Moteur | BAUDOUIN 4M11G90/5",
   "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
   "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 130",
+  "mm",
   "| Cilindrata – Displacement – Déplacement | 4500",
+  "cc",
 ];
 const CGM1500 = [
   "| CGM | -1500CU",
@@ -94,6 +96,25 @@ test("green-power GP10006M31: dropspec xi lanh + dung tích (Khoa 07/12/2026), g
   assert.equal(spec(other, "disp"), "31800 cc");
 });
 
+test("green-power: dropspec theo tờ hãng động cơ (đo top 30 #1343), chỉ trường lệch", () => {
+  const sheet = (genset, brand, engine, cyl, disp) => GP1000.map((l, i) => (i === 0 ? `| ${genset}` : l === "Baudouin" ? brand : l === "6M31G1000/5" ? engine
+    : l.endsWith("| 12") ? l.replace(/12$/, cyl) : l.endsWith("31800 cc") ? l.replace("31800", disp) : l));
+  const one = (g, b, e, c, d) => read("green-power-generators", `Datasheet: ${g}`, sheet(g, b, e, c, d)).out[0];
+  for (const g of ["GP610 A/B", "GP660 A/B"]) {
+    const o = one(g, "Baudouin", "8M21G660/5", "6", "19600");
+    assert.equal(spec(o, "cyl"), undefined);
+    assert.equal(spec(o, "disp"), undefined);
+  }
+  for (const [g, b, e, c, d] of [["GP 66 A/B", "Baudouin", "4M10G2D0/S", "4", "4500"], ["GP1870 SM/B", "Baudouin", "16M33G1900/5", "16", "45842"],
+    ["GP350 A/V", "VOLVO", "TAD843GE", "6", "12780"], ["GP810 A/V", "VOLVO", "TWD1744GE", "6", "16120"]]) {
+    const o = one(g, b, e, c, d);
+    assert.equal(spec(o, "cyl"), c, g);
+    assert.equal(spec(o, "disp"), undefined, g);
+  }
+  // tờ khác cùng động cơ (đối chứng không phải tờ hãng, chờ Khoa): không bỏ
+  assert.equal(spec(one("GP610 A/H", "DOOSAN", "DP158CC", "10", "18273"), "cyl"), "10");
+});
+
 test("cgm: model tổ máy, prime / standby, động cơ, xi lanh, đường kính × hành trình, dung tích", () => {
   const o = read("cgm-italia", "Datasheet: 80B", CGM80B).out[0];
   assert.equal(o.genset, "80B");
@@ -102,8 +123,17 @@ test("cgm: model tổ máy, prime / standby, động cơ, xi lanh, đường kí
   assert.deepEqual(o.power, { prime: { kVA: 80, kW: 64 }, standby: { kVA: 88, kW: 70.4 } });
   assert.equal(o.freq, 50);
   assert.equal(spec(o, "cyl"), "4");
-  assert.equal(spec(o, "bore"), "105 x 130");
-  assert.equal(spec(o, "disp"), "4500");
+  // đơn vị đứng ở dòng sau của tờ: giá trị mang đơn vị như tờ ghi (đo top 30 #1343: "4500" trơ là BLOCK ở normFig)
+  assert.equal(spec(o, "bore"), "105 x 130 mm");
+  assert.equal(spec(o, "disp"), "4500 cc");
+  // tờ SERIE 4 cũ không ghi đơn vị dung tích ở đâu: không đọc dung tích (không đoán "cc" theo độ lớn), có note
+  const s4b = read("cgm-italia", "Datasheet: 1500CU", CGM1500);
+  assert.equal(spec(s4b.out[0], "disp"), undefined);
+  assert.ok(s4b.notes.some((n) => /dung tích không ghi đơn vị/.test(n.reason)));
+  // green-power: "| Cylindrée totale | Cilindrada | 8800" (không đơn vị) cũng vậy; "1391 cc" đọc như trước
+  const gpBare = read("green-power-generators", "Datasheet: GP11 A/K-SV", GP11.map((l) => l.replace("1391 cc", "1391"))).out[0];
+  assert.equal(spec(gpBare, "disp"), undefined);
+  assert.equal(spec(gpBare, "cyl"), "3");
   const s4 = read("cgm-italia", "Datasheet: 1500CU", CGM1500).out[0];
   assert.equal(s4.genset, "1500CU");
   assert.equal(s4.model, "QSK50-G4");

@@ -2739,15 +2739,27 @@
   //     equivalente", and one sheet is kept per set (ST, else LE / LI / MC: the engine part of the four is the same).
   //   cgm-italia ("it-en-fr-80B.pdf"): "| 80B | 3~ 50 Hz. 400V" (or "| CGM | -150CU" on the older "SERIE 4" sheets), the figures
   //     under "| PRIME POWER | STAND-BY POWER" / "| kVA | kW" (prime kVA, kW, standby kVA, kW), "| Motore – Engine – Moteur |
-  //     BAUDOUIN 4M11G90/5", cylinders, bore × stroke, displacement (its unit "cc" stands on the next line of the sheet and is not
-  //     stored: the value is read with the disp default of spec-norm.js, Khoa 14/11/2026).
+  //     BAUDOUIN 4M11G90/5", cylinders, bore × stroke, displacement (their units "mm" / "cc" stand on the next line
+  //     of the sheet: the value carries its unit as written, "1131 cc", and the unit line is kept in rows; đo top 30 #1343).
   // A value not of its key's shape (SPEC.ok: "6 in linea – in line – en ligne", "91,4 x 127") is left out, not reshaped.
   // `drop`: figures of one sheet Khoa had dropped (word for word: genset + engine), as a dropspec of ROW_EXCEPTIONS.
   const SHEET_FORMATS = [
     { supplierId: "green-power-generators", format: "gp", title: /^Datasheet: GP ?\S+ [A-Z]{1,3}\/[A-Z]+(-[A-Z]+)?$/,
       // GP10006M31-BAUDOUIN-*-0.pdf: the sheet names the set "GP1000 SM/B" (as GP100012M26-*, the 12M26 set).
       drop: [{ genset: "GP1000 SM/B", engine: "6M31G1000/5", keys: ["cyl", "disp"], khoa: "Khoa 07/12/2026 (điều tra IB2600601829)",
-        why: "[green-power GP10006M31] tờ ghi 12 xi lanh / 31800 cc, chép của 12M26G1000/5; 6M31G1000/5 của Baudouin / Weichai là 6 xi lanh, 149 × 177, 18,52 L: bỏ số xi lanh và dung tích, không ghi số thay" }] },
+        why: "[green-power GP10006M31] tờ ghi 12 xi lanh / 31800 cc, chép của 12M26G1000/5; 6M31G1000/5 của Baudouin / Weichai là 6 xi lanh, 149 × 177, 18,52 L: bỏ số xi lanh và dung tích, không ghi số thay" },
+        // Đo top 30 #1343 (điều phối 08/12/2026, theo Khoa 07/12/2026 "tờ hãng đủ để dropspec bỏ ô sai"): the sheet's figure
+        // differs from the ENGINE MAKER's own sheet (stored under sources/): drop only the field that differs, no figure written.
+        ...["GP610 A/B", "GP660 A/B"].map((genset) => ({ genset, engine: "8M21G660/5", keys: ["cyl", "disp"], khoa: "Khoa 07/12/2026 (đo top 30 #1343)",
+          why: "[green-power 8M21G660/5] tờ ghi 6 xi lanh / 19600 cc (số của 6M33); trang 8M21 của Baudouin (sources/baudouin/117.md) ghi 8 xi lanh, 127x165, 16,72 L: bỏ số xi lanh và dung tích" })),
+        { genset: "GP 66 A/B", engine: "4M10G2D0/S", keys: ["disp"], khoa: "Khoa 07/12/2026 (đo top 30 #1343)",
+          why: "[green-power 4M10G2D0/S] tờ ghi 4500 cc; tờ PowerKit 4M10 của Baudouin (sources/baudouin/1008.md) ghi 4,1 L, 105 x 118, 4 xi lanh: bỏ dung tích" },
+        { genset: "GP1870 SM/B", engine: "16M33G1900/5", keys: ["disp"], khoa: "Khoa 07/12/2026 (đo top 30 #1343)",
+          why: "[green-power 16M33G1900/5] tờ ghi 45842 cc; tờ 16M33 của Baudouin (sources/baudouin/1018.md) ghi 52,3 L, 150 x 185, 16 xi lanh: bỏ dung tích" },
+        { genset: "GP350 A/V", engine: "TAD843GE", keys: ["disp"], khoa: "Khoa 07/12/2026 (đo top 30 #1343)",
+          why: "[green-power TAD843GE] tờ ghi 12780 cc (số của TAD13xx); bản tin TAD843GE của Volvo Penta (sources/volvo-penta/1013.md) ghi 7,7 L, in-line 6: bỏ dung tích" },
+        { genset: "GP810 A/V", engine: "TWD1744GE", keys: ["disp"], khoa: "Khoa 07/12/2026 (đo top 30 #1343)",
+          why: "[green-power TWD1744GE] tờ ghi 16120 cc (số của TAD16xx); tờ TWD1744GE của Volvo Penta (sources/volvo-penta/1016.md) ghi 17,26 L, in-line 6: bỏ dung tích" }] },
     { supplierId: "cgm-italia", format: "cgm", title: /^Datasheet: \d+[A-Z]+$/ },
   ];
   const SHEET_PICK = {
@@ -2818,7 +2830,12 @@
       for (const [key, i] of [["cyl", ci], ["bore", bi], ["disp", di]]) {
         if (i < 0) continue;
         const c = cellsOf(L[i]), sp = { key, label: c[c.length - 2], value: c[c.length - 1] };
-        if (SPEC[key].ok.test(sp.value)) { keep(i); o.specs.push(sp); }
+        // The unit stands alone on the next line of the sheet ("| … Displacement … | 1131" then "cc", bore "77 x 81" then "mm"):
+        // the value carries it as written, the source line keeps it (rows), so normFig reads the unit (đo top 30 #1343).
+        const unit = { disp: "cc", bore: "mm" }[key];
+        const withUnit = unit && L[i + 1] === unit;
+        if (withUnit) sp.value = `${sp.value} ${unit}`;
+        if (SPEC[key].ok.test(sp.value)) { keep(i); if (withUnit) keep(i + 1); o.specs.push(sp); }
       }
       o.rows = rows;
       return o;
@@ -2844,6 +2861,11 @@
     const makes = [], b = brandIn(o.brand || "", ENGINE_BRANDS);
     if (b.length === 1) addMake(makes, b[0], "dòng hãng của tờ");
     let specs = o.specs;
+    // A displacement the sheet writes with no unit anywhere (33 green-power sheets "| Cylindrée totale | Cilindrada | 8800",
+    // cgm "SERIE 4" sheets): left out, not given "cc" by its size; a figure normFig cannot compare votes against the majority of
+    // every supplier (đo top 30 #1343).
+    const bare = specs.filter((sp) => sp.key === "disp" && /^\d+([.,]\d+)?$/.test(sp.value));
+    if (bare.length) { note(null, "tờ trong danh sách SHEET_FORMATS: dung tích không ghi đơn vị, không đọc", bare[0].value); specs = specs.filter((sp) => !bare.includes(sp)); }
     for (const d of x.drop || []) {
       if (d.genset !== o.genset || d.engine !== o.engine || !specs.some((sp) => d.keys.includes(sp.key))) continue;
       note(o.rows.indexOf(o.line), "bỏ thông số theo tờ", `${d.keys.join(", ")}: ${d.khoa}, ${d.why}`);
