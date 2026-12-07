@@ -211,6 +211,38 @@ test("lượt: dấu khớp → dùng bản chuẩn, không ghi chú; NCC 'incom
   assert.equal(io.elapsed(), 0, "không chờ");
 });
 
+test("Q1 (Khoa 07/12): lượt truyền cả 4 NCC 'incomplete' chỉ có trên web (dấu `ahead`) → cổng bỏ chúng khi so, dùng bản chuẩn; NCC trả về giữ nguyên", async () => {
+  const INC = ["hichai-power", "kubota", "starlight-power", "yingtai-group"];
+  const sups = [...SUPS, ...INC.map((id) => ({ id, status: "incomplete" }))];
+  const stamp = { ...STAMP, ahead: INC.map((id) => ({ id })) };
+  const webStamps = async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T1 }, ...INC.map((id) => ({ id, updated_at: T2 }))];
+  const io = fakeIo({ stamp: async () => stamp, stamps: webStamps });
+  const r = await stdOfRun(sups, { io });
+  assert.equal(r.std, STD);
+  assert.equal(r.note, "");
+  assert.equal(r.suppliers, sups, "không bỏ NCC nào khỏi lượt");
+  assert.equal(io.elapsed(), 0, "không chờ, không thử lại");
+  // Cùng ca nhưng các bản ghi đó KHÔNG mang status incomplete → vẫn lệch như trước (cổng chỉ bỏ đúng incomplete).
+  const o = await stdOfRun([...SUPS, ...INC.map((id) => ({ id }))], { io: fakeIo({ stamp: async () => stamp, stamps: webStamps }) });
+  assert.equal(o.std, null);
+  assert.match(o.note, /4 nhà cung cấp chưa vào bản chuẩn \(hichai-power: bản trên web khác bản trong git;/);
+});
+
+test("Q1: có NCC incomplete được bỏ qua nhưng một NCC ĐẦY ĐỦ lệch → vẫn cả lượt đường cũ (K4, luật 01/12 không nới)", async () => {
+  const sups = [...SUPS, { id: "kubota", status: "incomplete" }];
+  const io = fakeIo({ stamp: async () => ({ ...STAMP, ahead: [{ id: "kubota" }] }), stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T2 }, { id: "kubota", updated_at: T2 }] });
+  const o = await stdOfRun(sups, { io });
+  assert.equal(o.std, null);
+  assert.equal(o.suppliers, sups);
+  assert.equal(io.elapsed(), 60 * 1000, "một lần thử lại 1 phút");
+  assert.equal(o.note, "Không dùng được bản chuẩn, lượt này chạy đường cũ: 1 nhà cung cấp chưa vào bản chuẩn (b: sửa sau lần đăng bản chuẩn); không có lượt đăng bản chuẩn nào đang chạy, kiểm lại sau 1 phút vẫn lệch");
+  // NCC đầy đủ có trong dấu `ahead` (web khác git) cũng vẫn lệch.
+  const io2 = fakeIo({ stamp: async () => ({ ...STAMP, ahead: [{ id: "a" }, { id: "kubota" }] }), stamps: async () => [{ id: "a", updated_at: T1 }, { id: "b", updated_at: T1 }, { id: "kubota", updated_at: T2 }] });
+  const p = await stdOfRun(sups, { io: io2 });
+  assert.equal(p.std, null);
+  assert.match(p.note, /1 nhà cung cấp chưa vào bản chuẩn \(a: bản trên web khác bản trong git\)/);
+});
+
 test("lượt: bản chuẩn đang ghi dở → chờ, đăng xong trong hạn thì dùng; hết 20 phút vẫn writing → đường cũ + ghi rõ, không dừng lượt", async () => {
   let n = 0;
   const io = fakeIo({ stamp: async () => (++n < 4 ? { ...STAMP, state: "writing" } : STAMP) });
