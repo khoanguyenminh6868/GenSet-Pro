@@ -37,8 +37,13 @@ test("B1: '18kw/1500' dưới 'Engine power (kW)' = 18 kW; 1500 không là công
   assert.ok(norm("engPower", "Engine power (kW)", "1000kw/1200").missing.includes("ambiguous"));
   assert.ok(norm("engPower", "Engine power (kW)", "18kw/22").missing.includes("ambiguous"));
 });
-test("B1 chưa sửa: '36/49/1500' dưới '(kw/rpm)' (ricardo-weifang n103) — nhãn nêu 2 đại lượng, ô 3 số", () => {
-  assert.ok(norm("engPower", "Rated Power/Speed(kw/rpm)", "36/49/1500").missing.includes("ambiguous"));
+test("B1 (sửa ở sua-gia-tri-sai-67, 02/12/2026): '36/49/1500' dưới '(kw/rpm)' (ricardo-weifang n103) = 36 kW, 1500 rpm; số giữa không đơn vị, không vào công suất", () => {
+  const r = norm("engPower", "Rated Power/Speed(kw/rpm)", "36/49/1500");
+  assert.equal(r.num, 36); assert.equal(r.unit, "kW"); assert.equal(r.cond.rpm, 1500); assert.equal(r.cond.hp, undefined);
+  assert.ok(!(r.missing || []).includes("ambiguous"));
+  // Ô ba số khác dưới nhãn kw/rpm (số thứ ba không là tốc độ chuẩn / tỉ số ngoài 1,30–1,37) vẫn ambiguous.
+  assert.ok(norm("engPower", "Rated Power/Speed(kw/rpm)", "36/60/1500").missing.includes("ambiguous"));
+  assert.ok(norm("engPower", "Rated Power/Speed(kw/rpm)", "36/49/1400").missing.includes("ambiguous"));
 });
 
 // ---------- L1-B2: số kích thước có dấu cách lạc ----------

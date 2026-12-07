@@ -42,7 +42,8 @@ test("depco n2299–n2301 / n2303 / n2312 / n2383 / n2407 / n2574: bỏ riêng �
 });
 
 test("Q1 / Q3 / Q5: dòng tự mâu thuẫn mà không biết ô nào sai → ĐỂ LẠI nguyên", () => {
-  for (const g of ["DPK-DX-60", "DPK-DX-55"]) { const e = one("depco-power", g === "DPK-DX-60" ? 2165 : 2166, g); assert.equal(spec(e, "bore"), "98 X 105"); assert.equal(spec(e, "disp"), "3.47"); assert.equal(spec(e, "cyl"), "4"); }
+  // 4D35ZD (n2165 / n2166): từ 02/12/2026 `fixspec` bore 98 X 105 → 98 X 115 (sua-gia-tri-sai-67, Khoa duyệt "1,2,3,4: có"; test sua-gia-tri-sai-67.test.mjs).
+  for (const g of ["DPK-DX-60", "DPK-DX-55"]) { const e = one("depco-power", g === "DPK-DX-60" ? 2165 : 2166, g); assert.equal(spec(e, "bore"), "98 X 115"); assert.equal(e.fixed[0].from, "98 X 105"); assert.equal(spec(e, "disp"), "3.47"); assert.equal(spec(e, "cyl"), "4"); }
   const s = one("depco-power", 2595, "DPK-DFPT-33");
   assert.equal(spec(s, "cyl"), "3"); assert.equal(spec(s, "disp"), "4.5"); assert.ok(spec(s, "bore"));
   for (const [genset, model] of [["HP-Z350", "HP425D"], ["HP-Z400", "HP441D"]]) {
