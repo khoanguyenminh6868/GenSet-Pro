@@ -425,3 +425,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 07/12/2026: #1330 modelFacts bo NCC incomplete = 2e110d7e; #1329 co STD mac dinh bat = 8a74b518 (co-std-mac-dinh-bat.md, soat-1329.md); #1333 changchai n2002 = f14e87bd (soat-1333.md); #1344 bo nho = aede1955.
 - 07/12/2026: #1342 don bo doc BDK sau #1324 = dde43bb9 (bdk-don-1324.md, soat-1342.md).
 - 07/12/2026: #1338 viec C buoc 1 cham yeu cau BDK HSMT = 67ef74bb (ctl-hsmt-c.md, soat-1338.md, soat-1338-lan2.md).
+- 07/12/2026: #1345 to DSE hai cot (6010/20, 4610/20, 7210/20) = e4da5074 (dse-hai-cot.md, soat-1345.md).

@@ -4,16 +4,15 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 20:30Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 21:00Z UTC)
 
-main = 67ef74bb (#1338 việc C bước 1; #1342, #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Publish 67ef74bb đang chạy (publish dde43bb9 hỏng startup_failure Actions, bản sau phủ). Bot máy KHÔNG chạy (không tự bật).
+main = e4da5074 (#1345 DSE hai cột; #1338 việc C bước 1, #1342, #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Publish 67ef74bb thành công. Bot máy KHÔNG chạy (không tự bật).
 
 PR / VIỆC MỞ:
-- #1339: soát lần 3 KHÔNG ĐẠT (1.565 / 9.144 ca ghi chú sai) → điều phối quyết đổi sang danh sách TRẮNG (chỉ so dạng đơn giản, còn lại chỉ ghi số NCC khác) → phiên điều tra sửa + chạy lại probe → soát lần 4.
-- #1340 (02a3437d, thêm dropspec 8M21 theo luật tờ hãng) + #1345 tờ DSE hai cột (9f6b4995): soát `session_011tAj4RXGZN17qNBXkBSc3j` → merge. Tác giả DSE `…Pxv6sdXBVdhHU6LNn`. #1337 sau cùng.
-- #1343 GP-CGM đã sửa (96cf6a95): đo lại + soát phần sửa `session_011tAj4NAXJcSU4WPzEr5ksX` → merge.
-- Việc C bước 2 (nối bản chuẩn BĐK cho lượt bot, cờ riêng mặc định TẮT): `session_011tAj4QEhP9UmcMPuyxdvRf`.
-- B4 "Tên khác" BĐK: `session_011tAj4RT2pJqcr8RJ16nwBn`.
+- #1340 CIL. green-power: soát lần 2 ĐẠT; đo 02a3437d 23 lượt, giải thích hết → update-branch, CI → merge (bản gộp cuối chưa đo riêng). #1337 sau cùng.
+- #1339 danh sách trắng (74df3f76, probe 0 sai) → soát lần 4 `session_011tAj4QCEJ9CDpm6wLbRjxL`.
+- #1343 GP-CGM (96cf6a95): đo lại + soát phần sửa `session_011tAj4NAXJcSU4WPzEr5ksX` → merge. Có thể xung đột dữ liệu green-power với #1340 → update-branch sau khi #1340 merge.
+- #1346 việc C bước 2 (`session_011tAj4QEhP9UmcMPuyxdvRf`), #1347 B4 "Tên khác" (`session_011tAj4RT2pJqcr8RJ16nwBn`): báo cáo xong → giao soát.
 - Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 30 phút.
