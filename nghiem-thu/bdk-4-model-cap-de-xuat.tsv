@@ -1,0 +1,116 @@
+de_xuat	loai	model	truong	gia_tri	nguon	dong_nguon
+E1-HGM9420LT	THEM	HGM9420LT	usb	true	smartgen#1011:122	A majority of parameters can be adjusted from the front panel. All parameters can be adjusted via USB
+E1-HGM9420LT	THEM	HGM9420LT	ecu_support	true	smartgen#1011:123	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+E1-HGM9420LT	THEM	HGM9420LT	rs485	true	smartgen#1011:123	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+E1-HGM9420LT	THEM	HGM9420LT	ethernet	true	smartgen#1011:123	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+E1-HGM9420LT	THEM	HGM9420LT	mains_failure	true	smartgen#1011:134	control (AMF). It is used for single unit automation system formed by one Mains and one Genset. Mains
+E1-HGM9420LT	THEM	HGM9420LT	display	"240x128 LCD with backlight"	smartgen#1011:140	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+E1-HGM9420LT	THEM	HGM9420LT	languages	"multilingual interface (including English, Chinese or other languages)"	smartgen#1011:140	| — | 240x128 LCD with backlight, multilingual interface (including English, Chinese or other languages)
+E1-HGM9420LT	THEM	HGM9420LT	prot_reverse_power	true	smartgen#1011:178	current, over power, reverse power, loss of phase, reverse phase sequence, unbalanced voltage high,
+E1-HGM9420LT	THEM	HGM9420LT	prot_earth_fault	true	smartgen#1011:179	waveform distortion high, earth fault, unbalanced current high, power factor low, loss of excitation
+E1-HGM9420LT	THEM	HGM9420LT	auto_start_stop	true	smartgen#1011:192	| — | Control and protection function: automatic start/stop of the diesel genset, ATS (Auto Transfer
+E1-HGM9420LT	THEM	HGM9420LT	can	true	smartgen#1011:221	| — | Through CAN (2) port or RS485 (2) port cycle start function of two gensets can be realized; master
+E1-HGM9420LT	THEM	HGM9420LT	plc	true	smartgen#1011:228	| — | PLC function is fitted;
+E1-HGM9420LT	THEM	HGM9420LT	front_ip	"IP65"	smartgen#1011:239	| — | IP65 waterproof level is achieved with the help of rubber-ring gasket between shell and control
+E1-HGM9420LT	THEM	HGM9420LT	dimensions	"242mm x 186mm x 49mm"	smartgen#1011:309	| Case Dimensions | 242mm x 186mm x 49mm
+E1-HGM9420LT	THEM	HGM9420LT	remote_start	true	smartgen#1011:476	Records about all start/stop events (manual/auto/remote start/stop), close/open events
+E1-HGM9420LT	THEM	HGM9420LT	scheduler	true	smartgen#1011:523	 Scheduled run setting
+E1-HGM9420LT	THEM	HGM9420LT	synchronising	true	smartgen#1011:700	| 3. | In case of mains on-load, when generator synchronization close
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Over Speed"	smartgen#1011:813	| 1 | Over Speed
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Under Speed"	smartgen#1011:817	| 2 | Under Speed
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Loss of Speed Signal"	smartgen#1011:821	| 3 | Loss of Speed Signal
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Over Frequency"	smartgen#1011:825	| 4 | Gen Over Frequency
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Under Frequency"	smartgen#1011:829	| 5 | Gen Under Frequency
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Over Voltage"	smartgen#1011:832	| 6 | Gen Over Voltage
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Under Voltage"	smartgen#1011:835	| 7 | Gen Under Voltage
+E1-HGM9420LT	THEM	HGM9420LT	prot_overcurrent	true	smartgen#1011:837	| 8 | Gen Over Current
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Over Current"	smartgen#1011:837	| 8 | Gen Over Current
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Unbalanced Current"	smartgen#1011:839	| 9 | Unbalanced Current
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Earth Fault"	smartgen#1011:841	| 10 | Earth Fault
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Reverse Power"	smartgen#1011:844	| 11 | Reverse Power
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Over Power"	smartgen#1011:846	| 12 | Over Power
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Loss Excitation Fault"	smartgen#1011:850	| 13 | Loss Excitation Fault
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"ECU Alarm"	smartgen#1011:853	| 14 | ECU Alarm
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Temp. Sensor Open"	smartgen#1011:856	| 15 | Temp. Sensor Open
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Engine Temp High"	smartgen#1011:858	| 16 | Engine Temp High
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Engine Temp Low"	smartgen#1011:860	| 17 | Engine Temp Low
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Oil Pressure Low"	smartgen#1011:864	| 19 | Oil Pressure Low
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Fuel Level Sensor Open"	smartgen#1011:870	| 21 | Fuel Level Sensor Open
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Fail to Stop"	smartgen#1011:906	| 35 | Fail to Stop
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Battery Over Volt"	smartgen#1011:914	| 37 | Battery Over Volt
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Battery Under Volt"	smartgen#1011:916	| 38 | Battery Under Volt
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Fail to Sync."	smartgen#1011:919	| 39 | Fail to Sync.
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Breaker Alarm"	smartgen#1011:923	| 40 | Gen Breaker Alarm
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Mains C/O Alarm"	smartgen#1011:926	| 41 | Mains C/O Alarm
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Loss of Phase"	smartgen#1011:949	| 46 | Gen Loss of Phase
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Switch Failure"	smartgen#1011:953	| 47 | Switch Failure
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Digital Input Alarm"	smartgen#1011:957	| 48 | Digital Input Alarm
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"PLC Function Alarm"	smartgen#1011:961	| 49 | PLC Function Alarm
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"DIN16 Comm. Fail"	smartgen#1011:965	| 50 | DIN16 Comm. Fail
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"DIN16 Input Alarm"	smartgen#1011:968	| 51 | DIN16 Input Alarm
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"DOUT16 Comm. Fail"	smartgen#1011:972	| 52 | DOUT16 Comm. Fail
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Comm. Fail"	smartgen#1011:974	| 53 | AIN24 Comm. Fail | receive the communication data of AIN24, it will initiate a warning.
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Sensor Open"	smartgen#1011:986	| 57 | AIN24 Sensor Open
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Sensor High"	smartgen#1011:987	| 58 | AIN24 Sensor High
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Sensor Low"	smartgen#1011:989	| 59 | AIN24 Sensor Low
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Power Factor Low"	smartgen#1011:991	| 60 | Power Factor Low
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"THD High"	smartgen#1011:994	| 61 | THD High
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Volt Unbalance"	smartgen#1011:997	| 62 | Gen Volt Unbalance
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Cycle Start Comm. Fail"	smartgen#1011:1001	| 63 | Cycle Start Comm. Fail
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"SGE02-4G Comm. Fail"	smartgen#1011:1006	| 64 | SGE02-4G Comm. Fail
+E1-HGM9420LT	THEM	HGM9420LT	emergency_stop	true	smartgen#1011:1264	When the controller detects emergency stop signals, it will initiate a
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Emergency Stop"	smartgen#1011:1265	| 1 | Emergency Stop
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Over Speed"	smartgen#1011:1267	| 2 | Over Speed
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Under Speed"	smartgen#1011:1268	| 3 | Under Speed
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Loss of Speed Signal"	smartgen#1011:1269	| 4 | Loss of Speed Signal
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Gen Over Frequency"	smartgen#1011:1270	| 5 | Gen Over Frequency
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Gen Under Frequency"	smartgen#1011:1271	| 6 | Gen Under Frequency
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Gen Over Voltage"	smartgen#1011:1272	| 7 | Gen Over Voltage
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Gen Under Voltage"	smartgen#1011:1273	| 8 | Gen Under Voltage
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Gen Over Current"	smartgen#1011:1274	| 9 | Gen Over Current
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Unbalanced Current"	smartgen#1011:1275	| 10 | Unbalanced Current
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Earth Fault"	smartgen#1011:1276	| 11 | Earth Fault
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Reverse Power"	smartgen#1011:1277	| 12 | Reverse Power
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Over Power"	smartgen#1011:1278	| 13 | Over Power
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Loss Excitation Fault"	smartgen#1011:1279	| 14 | Loss Excitation Fault
+E1-HGM9420LT	THEM	HGM9420LT	protections	"ECU Alarm"	smartgen#1011:1280	| 15 | ECU Alarm
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Temp. Sensor Open"	smartgen#1011:1281	| 16 | Temp. Sensor Open
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Engine Temp High"	smartgen#1011:1282	| 17 | Engine Temp High
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Engine Temp Low"	smartgen#1011:1283	| 18 | Engine Temp Low
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Oil Pressure Low"	smartgen#1011:1285	| 20 | Oil Pressure Low
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Fuel Level Sensor Open"	smartgen#1011:1287	| 22 | Fuel Level Sensor Open
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Fuel Level Low"	smartgen#1011:1288	| 23 | Fuel Level Low
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Flex. Sensor 1 Open"	smartgen#1011:1290	| 25 | Flex. Sensor 1 Open
+E1-HGM9420LT	THEM	HGM9420LT	protections	"Flex. Sensor 1 High"	smartgen#1011:1291	| 26 | Flex. Sensor 1 High
+E1-HGM9420LT	THEM	HGM9420LT	remote_monitoring	true	smartgen#1011:1442	Controller address for remote monitoring
+E1-HGM9420LT	THEM	HGM9420LT	cellular_sms	true	smartgen#1011:3260	| HGM9420LT-S04 | Korea/Thailand/Middle | TDD-LTE: B38/B40/B41 | SGE02-4G-S03
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Oil Pressure Sensor Open"	smartgen#1011:861	| Oil Pressure Sensor | When the controller detects the sensor circuit is open, it shall issue a | 18 | Open
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Oil Pressure Sensor Wrong"	smartgen#1011:866	| Oil Pressure Sensor | controller, and the controller detects input signal is abnormal, it shall | 20 | Wrong
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Flex. Sensor 1 Open"	smartgen#1011:877	| 24 | Flex. Sensor 1 | Open | When controller detects sensor is open, it will issue a warning signal;
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Flex. Sensor 1 High"	smartgen#1011:879	| 25 | Flex. Sensor 1 | High | When over high warning is enabled, and the controller detects the
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Flex. Sensor 1 Low"	smartgen#1011:887	| 26 | Flex. | Sensor | 1 | Low | It is detected after “safety on time” before “ETS solenoid hold” when the
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Flex. Sensor 2 Open"	smartgen#1011:893	| 28 | Flex. | Sensor | 2 | Open | warning.
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Charge Alternator Failure"	smartgen#1011:909	| Charge Alternator | When this is enabled and the controller detects that charger voltage is | 36 | Failure
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Maintenance Time 1 Due"	smartgen#1011:930	| 42 | Maintenance | Time | 1 | maintenance 1 countdown A or maintenance 1 countdown B, or | Due | maintenance 1 countdown is 0, controller will issue a warning signal.
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Maintenance Time 2 Due"	smartgen#1011:935	| 43 | Maintenance | Time | 2 | maintenance 2 countdown A or maintenance 2 countdown B, or | Due | maintenance 2 countdown is 0, controller will issue a warning signal;
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Maintenance Time 3 Due"	smartgen#1011:939	| 44 | Maintenance | Time | 3 | maintenance 3 countdown A or maintenance 3 countdown B, or | Due | maintenance 3 countdown is 0, controller will issue a warning signal;
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"Gen Reverse Phase Sequence"	smartgen#1011:943	| Gen | Reverse | Phase | a warning signal. | 45 | Sequence
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Cylinder Temp. High"	smartgen#1011:975	| AIN24 | Cylinder | Temp. | When this is enabled and the controller detects cylinder temperature | 54 | High
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Exhaust Temp. High"	smartgen#1011:979	| AIN24 | Exhaust | Temp. | When this is enabled and the controller detects exhaust temperature | 55 | High
+E1-HGM9420LT	THEM	HGM9420LT	alarms	"AIN24 Cylinder Temp. Difference High"	smartgen#1011:983	| 56 | AIN24 Cylinder Temp. difference has exceeded the pre-set value, it will initiate a warning | Difference High | alarm.
+E2b-GC315	THEM	GC315	auto_start_stop	true	sices#1002:2	AUTO START AND AUTOMATIC
+E2b-GC315	THEM	GC315	mains_failure	true	sices#1002:3	MAINS FAILURE CONTROLLER
+E2b-GC315	THEM	GC315	prot_earth_fault	true	sices#1002:21	| APPLICATIONS | • | 4th CT input for neutral or ground fault protection (50N + 64)
+E2b-GC315	THEM	GC315	ecu_support	true	sices#1002:31	| customised application controls. | • | Interface for traditional MPU, W and J1939 engines
+E2b-GC315	THEM	GC315	can	true	sices#1002:32	| The controller can be used for electronic engines with CAN interface | •
+E2b-GC315	THEM	GC315	usb	true	sices#1002:35	USB serial port for configuration and encrypted FW update
+E2b-GC315	THEM	GC315	front_ip	"IP55"	sices#1002:52	| IP55 Front | Cyber secure
+E2b-GC315	THEM	GC315	accuracy	"Current accuracy: ±0.2% of full-scale reading"	sices#1002:90	| Current accuracy | ±0.2% of full-scale reading
+E2b-GC315	THEM	GC315	modbus_rtu	true	sices#1002:99	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+E2b-GC315	THEM	GC315	display	"LCD, transflective"	sices#1002:129	| Display type | LCD, transflective
+E2b-GC315	THEM	GC315	dimensions	"244 (W) x 178 (H) x 40 (D) mm"	sices#1002:136	| Overall dimensions | 244 (W) x 178 (H) x 40 (D) mm
+E2b-GC315	THEM	GC315	remote_start	true	sices#1002:156	| • | Remote start and stop
+E2b-GC315	THEM	GC315	prot_reverse_power	true	sices#1002:175	| • | 4 alternative configurations | • Reverse power (32R)
+E2b-GC315	THEM	GC315	prot_overcurrent	true	sices#1002:177	• Time dependent overcurrent (51) IDMT
+E2b-GC315	THEM	GC315	event_log	126	sices#1002:178	| • | 126 events log | • Instantaneous overcurrent (50)
+E2b-GC315	THEM	GC315	emergency_stop	true	sices#1002:200	• Emergency stop
