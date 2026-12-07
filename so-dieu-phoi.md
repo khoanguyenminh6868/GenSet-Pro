@@ -23,6 +23,7 @@ Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích m�
 ## VIỆC MỞ KHÁC
 
 - (01/12, chờ Khoa) Codex review toàn mã (336 mục: High 98 / Medium 171 / Low 67): kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC); chờ Khoa bảo "sửa" + 4 câu ở mục 5.
+- Codex + Gemini tìm datasheet HÃNG còn thiếu (Khoa 07/12: động cơ + BĐK + đầu phát): khuôn `dau-vao/datasheet-dong-co/GIAO-VIEC.md`; danh sách động cơ do phiên điều tra lập (sau đo #1340), BĐK + đầu phát `session_011tAj4MroCynfAyHwiLt2HT`. Có danh sách → điều phối khởi động Codex / Gemini TRÊN MÁY. Tải: trực tiếp trước, bị chặn / JS → Firecrawl khoá 1, 402 → khoá 2 (luật sẵn có `suppliers/firecrawl.mjs`).
 - B4 gom tên chung "Tên khác" (Khoa 07/12 ok): GIAO SAU khi việc C ra bản đầu, ưu tiên tên HSMT hay đòi.
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
