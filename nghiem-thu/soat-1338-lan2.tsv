@@ -1,0 +1,90 @@
+nhom	ca	mong_doi	ket_qua_af7c3102	danh_gia	ket_qua_224fe5a8
+Q2	dòng thô có Low Oil Pressure, bản chuẩn không	null	null	OK	null
+Q2	giá trị one-source	null	null	OK	null
+Q2	ngôn ngữ chỉ ở dòng thô	null	null	OK	null
+Q3	đạt agent + bản chuẩn đồng ý	null	null	OK	null
+Q3	không đạt agent giữ	null	null	OK	null
+Q3	đạt agent, ngôn ngữ thiếu Việt (không số)	null	null	OK	null
+Q3	đạt agent, ý thiếu tên trong bản chuẩn	null	null	OK	null
+Q4	A ctl_alarm_log: Dừng máy khi áp dầu thấp, mức nhiên liệu thấp	null	null	OK	met
+Q4	A other: Dừng máy khi áp dầu thấp, mức nhiên liệu thấp	null	null	OK	met
+Q4	B nhóm 'Cảnh báo, dừng máy' alarm_log	null	null	OK	met
+Q4	C nhóm 'Ngừng máy khi sự cố' other	null	null	OK	met
+Q4	đối chứng 'Dừng máy khi mức nhiên liệu thấp'	null	null	OK	null
+Q4	mã ctl_protection, fuel chỉ alarms	null	null	OK	null
+Q4	'Lỗi sạc ắc quy: Cảnh báo' (đuôi cảnh báo) → alarms đủ	met	met	OK	met
+Q4	'Cảnh báo mức nhiên liệu thấp' alarm_log	met	met	OK	met
+Q5	Đầy đủ chức năng bảo vệ thiếu low_oil_pressure	null	null	OK	null
+Q5	Đầy đủ chức năng bảo vệ thiếu high_coolant_temp	null	null	OK	null
+Q5	Đầy đủ chức năng bảo vệ thiếu overspeed	null	null	OK	null
+Q5	Đầy đủ chức năng bảo vệ thiếu overvoltage	null	null	OK	null
+Q5	Đầy đủ chức năng bảo vệ thiếu undervoltage	null	null	OK	null
+Q5	Đầy đủ chức năng bảo vệ thiếu overfrequency	null	null	OK	null
+Q5	Đầy đủ chức năng bảo vệ thiếu underfrequency	null	null	OK	null
+Q5	đủ 7 nhưng chỉ ở alarms	null	null	OK	null
+Q5	Các bảo vệ cần thiết thiếu quá tốc	null	null	OK	null
+Q5	Chức năng bảo vệ cơ bản thiếu áp dầu	null	null	OK	null
+Q6	danh sách đóng thiếu Việt	confirm	confirm	OK	confirm
+Q6	'Việt và Anh' chỉ có English	null	null	OK	null
+Q6	Multiple language support	null	null	OK	null
+Q6	Việt hoặc Anh + English	met	met	OK	met
+Q7	biến thể nhiệt độ -40	confirm	confirm	OK	confirm
+Q7	dòng storage không là biến thể	not_met	not_met	OK	not_met
+Q7	dòng cranking không là biến thể DC	not_met	not_met	OK	not_met
+Q7	IP mặt sau không là biến thể	not_met	not_met	OK	not_met
+Số	tối đa 100 bản ghi không đọc	null	null	OK	null
+Số	nhật ký ≥ 250 sự kiện, hãng 50	not_met	not_met	OK	not_met
+Số	inch kém	not_met	not_met	OK	not_met
+Số	px kém	not_met	not_met	OK	not_met
+Số	IP kém	not_met	not_met	OK	not_met
+Số	io kém	not_met	not_met	OK	not_met
+Số	nhiệt độ kém (bỏ °F)	not_met	not_met	OK	not_met
+Số	nguồn kém	not_met	not_met	OK	not_met
+Số	hoà max_sets kèm điều kiện	confirm	confirm	OK	confirm
+Từ điển	Lệch pha	null	null	OK	null
+Từ điển	Ngắn mạch chỉ bool quá dòng	null	null	OK	null
+Từ điển	Mức nước làm mát thấp ← Low Coolant Warning	null	null	OK	null
+Từ điển	Sự cố cảm biến nhiệt ← Temp Sensor Open Circuit	null	null	OK	null
+Từ điển	Điện áp cao/thấp chỉ có cao	null	null	OK	null
+Từ điển	'Low Pressure' không gom áp dầu	null	null	OK	null
+Từ điển	'High Temp. 1' (cảm biến lập trình) không gom	null	null	OK	null
+Từ điển	vế có ngoặc 'ngưỡng cài đặt được'	null	null	OK	null
+Từ điển	'Mức nhiên liệu thấp / hết nhiên liệu'	null	null	OK	null
+Từ điển	ngôn ngữ + logo	null	null	OK	null
+Từ điển	mã ctl_measure ngoài phạm vi	null	null	OK	null
+Mới ngừng/ngắt	Ngừng máy khi áp dầu thấp, mức nhiên liệu thấp (alarm_log)	null	null	OK	null
+Mới ngừng/ngắt	Ngắt khi áp dầu thấp, mức nhiên liệu thấp (other)	null	null	OK	met
+Mới ngừng/ngắt	Ngừng khi mức nhiên liệu thấp (một vế)	null	null	OK	null
+Mới ngừng/ngắt	đuôi 'Mức nhiên liệu thấp: Ngừng máy'	null	null	OK	null
+Mới ngừng/ngắt	đuôi 'Mức nhiên liệu thấp: Cảnh báo & ngắt'	null	null	OK	null
+Mới ngừng/ngắt	nhóm 'Ngắt máy khi sự cố' + fuel	null	null	OK	met
+Mới ngừng/ngắt	NHÓM VIẾT HOA 'CẢNH BÁO, DỪNG MÁY' + fuel	null	null	OK	met
+Mới ngừng/ngắt	nhóm NFD 'Dừng máy' + fuel	null	null	OK	met
+Mới ngừng/ngắt	Ngừng máy khi áp dầu thấp, quá tốc → met (đúng)	met	met	OK	null
+Mới nhiều vế	Mức nhiên liệu thấp, dừng máy khi áp dầu thấp (chữ dừng ở vế SAU)	null	null	OK	met
+Mới nhiều vế	Dừng máy khi áp dầu thấp; mức nhiên liệu thấp; lỗi sạc	null	null	OK	met
+Mới nhiều vế	Cảnh báo mức nhiên liệu thấp, dừng máy khi áp dầu thấp → met (đúng)	met	met	OK	met
+Mới nhiều vế	Dừng máy khi áp dầu thấp, cảnh báo mức nhiên liệu thấp → met (đúng)	met	met	OK	met
+Mới nhiều vế	Tắt máy khi quá tốc, nhiệt độ nước cao, áp dầu thấp → met (đúng)	met	met	OK	met
+Mới nhiều vế	… mức nhiên liệu thấp v.v. (more) + dừng	null	null	OK	met
+Mới yêu cầu nhóm	nhóm 'Cảnh báo, nhật ký', yc 'Dừng máy khi: …' + fuel	null	null	OK	met
+Mới yêu cầu nhóm	nhóm 'Chức năng', yc 'Ngừng máy khi sự cố' + fuel	null	null	OK	met
+Mới yêu cầu nhóm	nhóm 'Chức năng', yc 'Ngắt khi sự cố' + lỗi sạc	null	null	OK	met
+Mới yêu cầu nhóm	yc nhóm có dừng, phần ở protections → met (không hạ nhầm)	met	met	OK	met
+Mới yêu cầu nhóm	yc nhóm có dừng, phần tự ghi 'Cảnh báo …' → met	met	met	OK	met
+Mới yêu cầu nhóm	nhóm MỘT phần (single), yc 'Dừng máy khi áp dầu thấp, mức nhiên liệu thấp'	null	null	OK	met
+Mới yêu cầu nhóm	nhóm không chữ dừng, yc 'Cảnh báo khi sự cố' + fuel → met (không hạ nhầm)	met	met	OK	met
+Mới ctl_alarm_log	alarm_log, nhóm 'Cảnh báo', fuel → met (không hạ nhầm)	met	met	OK	met
+Mới ctl_alarm_log	alarm_log, check đơn item 'Cảnh báo' yc 'Mức nhiên liệu thấp, lỗi sạc' → met	met	met	OK	met
+Mới ctl_alarm_log	alarm_log, check đơn item 'Cảnh báo và dừng máy' yc 'Mức nhiên liệu thấp'	null	null	OK	met
+Mới ctl_alarm_log	alarm_log, item 'Bảo vệ' + fuel	null	null	OK	met
+Mới ctl_alarm_log	alarm_log, Đầy đủ chức năng cảnh báo, đủ 7 ở alarms → met	met	met	OK	met
+Mới ctl_alarm_log	alarm_log, nhóm 'Cảnh báo, dừng máy', Đầy đủ chức năng cảnh báo, 7 ở alarms	null	null	OK	met
+Mới ctl_alarm_log	protection, ý ở protections → met (không hạ nhầm)	met	met	OK	met
+Mới ctl_alarm_log	dừng khẩn cấp bool, nhóm dừng → met	met	met	OK	met
+Khe đồng nghĩa	nhóm 'Ngưng máy khi sự cố' + fuel (ngưng = ngừng)	null	met	SAI	met
+Khe đồng nghĩa	yc nhóm 'Tự động ngưng máy khi: …' + fuel	null	met	SAI	met
+Khe đồng nghĩa	nhóm 'Cảnh báo / Shutdown' + fuel	null	met	SAI	met
+Khe đồng nghĩa	đuôi 'Mức nhiên liệu thấp: Ngưng máy'	null	null	OK	null
+Chuỗi con	nhóm 'Hiển thị tóm tắt cảnh báo' + fuel (tóm tắt ⊃ tắt)	met	null	SAI	met
+Chuỗi con	nhóm 'Cảnh báo (không dừng máy)' + fuel	met	null	SAI	met
