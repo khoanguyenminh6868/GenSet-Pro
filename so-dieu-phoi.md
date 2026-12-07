@@ -4,19 +4,17 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 17:45Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 18:20Z UTC)
 
-main = aede1955 (#1344 bộ nhớ; #1329 8a74b518 cờ STD mặc định BẬT; #1330 2e110d7e; #1336 afef0d1a). update-bot máy 8a74b518: bot KHÔNG chạy (tác vụ Ready, không tự bật). Kiểm publish sau 8a74b518.
+main = f14e87bd (#1333 changchai; #1344, #1329 8a74b518 cờ STD BẬT, #1330, #1336). Publish 8a74b518 thành công. update-bot máy 8a74b518 xong; bot KHÔNG chạy (tác vụ Ready, không tự bật).
 
 PR MỞ:
-- #1333 changchai: soát ĐẠT → update-branch 0d49eb1f, chờ CI → merge; đóng soát `…Nhhny3uDPxRDMLAgC` + tác giả `…PZpYXznP3pCp6h95Q`.
-- #1342 dọn BĐK (bản chuẩn giống từng byte): `session_011tAj4Mqxr8ZuCiKA6Va3Mv` đo top 30 → giao soát. Sau đó: tờ DSE hai cột.
-- #1338 C chấm BĐK HSMT (DIRTY): `session_011tAj4RV2P3Gjg37EYhSqFK` đo → soát. Sau bản đầu → B4.
-- #1339 / #1340 (phiên điều tra): soát chung `session_011tAj4NmWUvnvzbqj18XFM4`. #1340 đo xong trên 594ec588 (30 lượt có dòng ra / vào, giải thích hết; 4 lượt do 8M21G660/5 chờ Khoa) → sau quyết 8M21 đo lại đầu nhánh. #1337 bộ nhớ: merge sau cùng.
-- #1343 GP-CGM (d63db8bb, 340 bản ghi mới): đo `session_011tAj4S1nYn1Trv8ocahCqL`, soát `session_011tAj4PoEC3hW3wmUbTHN32`; tác giả phiên máy genset-pro-40.
-- Codex datasheet hãng trên máy (`genbid-work\codex\datasheet-2026-12-08`, thread 01a25179…, resume.cmd): 74 / 510 lúc 17:40Z. Tải vào `genbid-work\datasheet-hang\`; nạp vào cn/ là việc sau (kiểm từng tờ). Gemini chưa khởi động.
+- #1342 dọn BĐK (top 30 + bản chuẩn giống từng byte) + #1338 C bước 1 (top 30 0 đổi): soát chung `session_011tAj4NPiJhC41PgFoC1ZzL` → merge. Tác giả `…Mqxr8ZuCiKA6Va3Mv` / `…RV2P3Gjg37EYhSqFK` giữ tới khi soát xong. Sau #1342: tờ DSE hai cột; sau C: B4.
+- #1339 soát KHÔNG ĐẠT (stdOtherCmp: thiếu "trên / dưới / lớn hơn / ít nhất…", "1.500" đọc 1,5) → đã nhắn phiên điều tra sửa → soát lại. #1340 soát ĐẠT; chờ Khoa 8M21; đã nhờ đo lại top 30 trên cd4ec0bc. #1337 merge sau cùng.
+- #1343 GP-CGM: soát ĐẠT (340 / 340 khớp tờ; 19 ô để trống: công suất dính đơn vị, tần số GP…A/B, bore "91,4", "6 in linea" → PR sửa sau merge). Đo `session_011tAj4S1nYn1Trv8ocahCqL` → merge.
+- Codex datasheet: 74 / 510, hết hạn mức, tự chạy tiếp 18:57Z (script chờ).
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
-Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
+Lịch dò: send_later 30 phút.
 
 ## VIỆC MỞ KHÁC
 
