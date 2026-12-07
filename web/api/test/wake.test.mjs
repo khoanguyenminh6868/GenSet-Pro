@@ -228,11 +228,14 @@ test("botEnv: khoá Firecrawl chính và dự phòng (Khoa 24/11/2026) đi vào 
   assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", FIRECRAWL_KEY: "k1" }), { GENBID_INGEST_TOKEN: "i", FIRECRAWL_KEY: "k1" });
 });
 
-test("botEnv (A5 soát #1299): cờ GENBID_STD_ENGINE của Vercel đi vào sandbox khi có; không đặt thì không truyền (start-bot.sh mặc định 0 = tắt)", () => {
+test("botEnv (A5 soát #1299): cờ GENBID_STD_ENGINE của Vercel đi vào sandbox khi có (kể cả \"0\" = tắt khẩn cấp); không đặt thì không truyền và start-bot.sh không ép giá trị (mặc định BẬT trong mã, Khoa 07/12/2026)", () => {
   assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", GENBID_STD_ENGINE: "1" }), { GENBID_INGEST_TOKEN: "i", GENBID_STD_ENGINE: "1" });
+  assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", GENBID_STD_ENGINE: "0" }), { GENBID_INGEST_TOKEN: "i", GENBID_STD_ENGINE: "0" });
   assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i" }), { GENBID_INGEST_TOKEN: "i" });
   const sh = fs.readFileSync(new URL("../../../bot/sandbox/start-bot.sh", import.meta.url), "utf8");
-  assert.match(sh, /export GENBID_STD_ENGINE="\$\{GENBID_STD_ENGINE:-0\}"/);
+  assert.doesNotMatch(sh, /GENBID_STD_ENGINE:-0/, "start-bot.sh không được ép cờ tắt khi biến không đặt");
+  const code = sh.split("\n").filter((l) => !/^\s*#/.test(l)).join("\n");
+  assert.doesNotMatch(code, /GENBID_STD_ENGINE=/, "start-bot.sh không gán giá trị cho cờ (chỉ chuyển tiếp biến khi có)");
   assert.doesNotMatch(sh.match(/unset [^\n]*/)[0], /GENBID_STD_ENGINE/, "cờ không bị unset cùng các bí mật");
 });
 

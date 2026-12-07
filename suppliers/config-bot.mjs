@@ -43,6 +43,7 @@ import { useBot as rowFlagsUse, blockedRows, lineKey } from "./row-flags-lib.mjs
 import * as ET from "./engine-traits.mjs";
 import { variantFamily } from "./engine-variant.mjs";
 import * as CM from "./ctl-module.mjs";
+import * as CR from "./ctl-req.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
 
@@ -890,9 +891,33 @@ export function controllerSheetFacts(s, t) {
   // HGM9610 / HGM7120N / HGM410 lost hundreds of their lines to the model named last. Now a numbered heading that names some
   // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
   // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
-  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
+  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null, onlySec = null;
+  // The sheet's title writes its models as one Deep Sea code "DSE6010/20 MKII" (see `caption` below).
+  const joint = sheet.size > 1 && /\bDSE\s?\d{4}\s?\/\s?\d{2}(?!\d)/i.test(String(t.title || ""));
+  // A key of the panel limited by a tail (bdk-don-1324, soát #1324 lần 2): "| Close | Control close" … "| (unavailable | for" +
+  // "HGM9620)", "| Close | Press this key to control breaker close under manual mode." + "(only suit for HGM7110N)". The tail
+  // is on its own line(s) after the key's row, so the rows of that key (from its "| Key | …" row to the line before the tail)
+  // drop the models "unavailable for" names / keep only the models "only suit for" names. Its twin key right after it ("| Open
+  // | Control open" after "Close": the same key and text with close ↔ open) that has no tail of its own takes the same limit:
+  // the layout left one tail for the pair. The tail line itself stays as before. A row keeps its models when the limit would
+  // leave it none.
+  const TAIL = /\((unavailable|not available|only suit|only suitable|only available) for\s+([^()]+)\)\s*$/i;
+  const flat = (x) => x.replace(/\s*\|\s*/g, " ").replace(/\s+/g, " ").trim();
+  const swap = (x) => x.toLowerCase().replace(/\b(close|open)\b/g, (w) => (w === "close" ? "open" : "close"));
+  let key = null, limited = null;
+  const limit = (a, b, lim) => {
+    const keep = (x) => (lim.only ? lim.models.includes(x.model) : !lim.models.includes(x.model));
+    for (const ln of new Set(out.slice(a, b).map((x) => x.f.line))) {
+      if (!out.slice(a, b).some((x) => x.f.line === ln && keep(x))) continue;
+      for (let j = b - 1; j >= a; j--) if (out[j].f.line === ln && !keep(out[j])) { out.splice(j, 1); b--; if (lastOut && lastOut.from > j) lastOut.from--; }
+    }
+  };
+  const endKey = () => { if (key?.twin && !key.tailed) limit(key.from, out.length, key.twin); key = null; };
   for (const [i, line] of t.rows.entries()) {
     const bare = line.replace(/^[|\s]+/, "");
+    const keyRow = /^\|\s*[A-Z][^|]{0,30}?\s*\|\s*\S/.test(line);
+    // The key's rows go on while a line begins in lower case or "(" ("| breaker | in", "| (unavailable | for") or closes the tail.
+    if (key && (keyRow || !(/^[a-z(]/.test(bare) || TAIL.test(`${key.text} ${flat(bare)}`)))) endKey();
     let names = keysOf(line);
     // "HGM6120N/6120NC/6120CAN: Based on HGM6110N/..., it adds ..." and "DSE7320 MKII: 2" are of the models before the colon.
     const head = bare.match(/^([^:]{2,60}):/);
@@ -907,6 +932,39 @@ export function controllerSheetFacts(s, t) {
         continue;
       }
     }
+    // A model LABEL cell (dse-hai-cot, Khoa 07/12/2026: "tờ DSE hai cột"): a cell that is only some (not all) models of the
+    // sheet, in brackets or with "only" ("DSE6020 MKII", "(DSE6020 MKII)", "(DSE6020 MKII only)", "DSE7220 ONLY"), or such a
+    // line alone ("DSE4610"). In the DSEGenset two-model sheets (DSE6010/20 MKII, DSE4610/20, DSE7210/20) it is a picture
+    // caption or a box label of the left column, glued by the PDF to a line of the right column ("| DSE6020 MKII | MAXIMUM
+    // OPERATING CURRENT", "| DSE6010 MKII | 40 mA at 12 V, 35 mA at 24 V", "| (DSE6020 MKII only) | • Fully configurable via
+    // the fascia"): it labels its own cell only. It neither opens a section (before, "| DSE6010 MKII | 40 mA …" gave the whole
+    // specification and Key Features column to DSE6010 MKII, its AMF twin lost them) nor limits the other cells: the line is
+    // of the models the other cells name, none named = of the section as any line. The title cut over two lines ("| DSE6110
+    // MKIII | Auto Start" + "| & | DSE6120") stays a heading.
+    const cellsL = line.split("|").map((x) => x.trim()).filter(Boolean);
+    const isLabel = (c) => {
+      const ks = keysOf(c);
+      if (!ks.length || ks.length >= sheet.size) return false;
+      let r = c;
+      for (const x of CAT.controllersIn(c)) r = r.split(x.text).join(" ");
+      return !/[A-Za-z0-9]/.test(r.replace(/\bonly\b/gi, ""));
+    };
+    const cutTitle = /^&/.test(String(t.rows[i + 1] || "").replace(/^[|\s]+/, ""));
+    // A line naming every model of the sheet ("| DSE7310 MKII Auto Start | & | DSE7320", the title cut over cells) is not one.
+    // Only in a sheet whose title writes its models as ONE code ("DSE6010/20 MKII"): the sheet is about both together, a
+    // section of one model is written in words ("(DSE6020 MKII only)", "MAINS (UTILITY) DSE4620 ONLY"). Elsewhere a model cell
+    // is a heading ("| HGM410 | Panel Indicators", "| HGM6110UC | Typical" + "Application Diagram") or a column head
+    // ("| easYgen-1600 | easYgen-1800" over the 1800's "USB" / "ETHERNET"), as before.
+    const caption = joint && !head && !cutTitle && keysOf(line).length < sheet.size && cellsL.some(isLabel);
+    if (caption) names = keysOf(cellsL.filter((c) => !isLabel(c)).join(" | "));
+    // A heading in capitals that ends "<model> ONLY" ("MAINS (UTILITY) DSE4620 ONLY", "MAINS (UTILITY) DSE7220 ONLY"): its block
+    // ("VOLTAGE RANGE", "15 V to 415 V AC (Ph to N)", "FREQUENCY RANGE", "3.5 Hz to 75 Hz") is of those models down to the next
+    // heading in capitals ("OUTPUTS"); a "… RANGE" sub-heading of the block does not end it. Before, only the heading and the
+    // short line after it were of the model, the mains (utility) ranges went to the model without mains.
+    const capsHead = (x) => /[A-Z]{3,}/.test(x) && !/[a-z]/.test(x);
+    // The heading that ends it ("OUTPUTS", "OUTPUT A (FUEL)") is short: it does not go on with the block's last line.
+    if (onlySec && (capsHead(flat(bare)) && !/\bRANGE$/.test(flat(bare)) || names.length === sheet.size || numHead(bare))) { onlySec = null; prev = scope; last = "."; }
+    if (!caption && sheet.size > 1 && names.length && names.length < sheet.size && capsHead(flat(bare)) && /\bONLY$/.test(flat(bare))) onlySec = names;
     // "HGM7120N: added Mains monitoring … based on" + "HGM7110N, especially suitable for single unit automation …": a line that
     // begins "MODEL," after a line of some models of the sheet that stops mid-sentence (on a lower-case word) goes on with that
     // sentence, so it is of that line's models. Otherwise "MODEL, …" starts that model's text as before ("HGM9610, used for
@@ -945,7 +1003,7 @@ export function controllerSheetFacts(s, t) {
       const l2 = CAT.controllersIn(marker[1])[0];
       if (l2 && marker[1].indexOf(l2.text) === 0 && /^\s*[:,]/.test(marker[1].slice(l2.text.length))) item = names;
     }
-    const own = carried ? prev : names.length ? names : item ? item : goesOn ? prev : scope;
+    const own = carried ? prev : names.length ? names : onlySec ? onlySec : item ? item : goesOn ? prev : scope;
     // "NOTE: HGM9610 has no mains status screen." / "NOTE: HGM9610 has no this page." after "Status of genset, mains, and ATS." /
     // "★Mains, including as below,": the line before is not of that model.
     if (/^NOTE:/i.test(bare) && /\bhas no\b/i.test(bare) && names.length && names.length < sheet.size && lastOut) {
@@ -954,7 +1012,26 @@ export function controllerSheetFacts(s, t) {
     const from = out.length;
     for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
     prev = own; last = bare; lastOut = { from, line };
+    if (keyRow) {
+      const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
+      key = { from, name: cells[0], text: flat(bare), tailed: false, twin: null };
+      // The twin: the line before closed the tail of a key whose name and text are this key's with close ↔ open.
+      const desc = flat(cells.slice(1).join(" "));
+      if (limited && limited.at === i - 1 && swap(limited.name) === key.name.toLowerCase() && desc.split(" ").length >= 2 && swap(limited.desc).startsWith(desc.toLowerCase())) key.twin = limited;
+    } else if (key) key.text = `${key.text} ${flat(bare)}`;
+    const tail = key && !keyRow ? key.text.match(TAIL) : null;
+    if (tail) {
+      const models = keysOf(tail[2]), only = /only/i.test(tail[1]);
+      if (models.length && models.length < sheet.size) {
+        const lim = { only, models };
+        limit(key.from, from, lim);
+        const text = key.text.slice(0, key.text.length - tail[0].length).trim();
+        limited = { ...lim, at: i, name: key.name, desc: text.slice(key.name.length).trim() };
+      }
+      key.tailed = true;
+    }
   }
+  endKey();
   return out;
 }
 // A model of a frame: TAL-A46 + "C", LSA 44.3 + "S2" … "VL14" (the frame and its size and winding).
@@ -997,7 +1074,14 @@ export function makerConstCells(rows = []) {
   if (b && st) out.push({ key: "bore", label: "Bore × Stroke", value: `${b.value} × ${st.value}`, line: `${b.line} ${st.line}` });
   return out;
 }
+// NCC Gợi ý được dùng (Khoa 07/12/2026 duyệt đề xuất A của soát #1323): `status: "incomplete"` = bot KHÔNG dùng. CAT.build đã bỏ
+// chúng (catalog.js addSupplier), nhưng modelFacts / candidates / check / tờ hãng đọc thẳng bản ghi: NCC đã ở trong bản chuẩn rồi bị
+// ẩn trên web bằng cách đăng lại incomplete vẫn lọt fact (đường cũ, và bản chuẩn qua `inRun`). Lọc ở mọi hàm nhận danh sách NCC cho
+// dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
+// Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
+export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
 export function modelFacts(cat, suppliers = []) {
+  suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
   const add = (k, f) => { const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
@@ -2212,8 +2296,9 @@ function twinFacts(e, ef, facts) {
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
-  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null =
-  // như main. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
+  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
+  // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
+  suppliers = usableSuppliers(suppliers);
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
   const inRange = (x) => x != null && x >= cap.value * band.low && x <= cap.value * band.high + 1e-9;
@@ -2353,7 +2438,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const nread = (f, want, get) => { const x = normFig(f, ctxOf(f), want); if (x.ok) return get(x.r) ?? null; normSkip.push({ key: f.key, label: f.label, value: f.value, why: x.why, supplierId: f.supplierId ?? u.supplierId, line: f.line ?? u.line }); return x.why.includes("value") ? null : BLOCK; };
       const dispOf = ND ? (v, f) => nread(f, { unit: "L" }, (r) => r.num) : (v, f) => dispLitres(f);
       const cylOf = NC ? (v, f) => nread(f, {}, (r) => r.count) : (v) => numbersIn(v)[0] ?? null;
-      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!sx?.disp && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
+      // Bản chuẩn có mục dung tích mà KHÔNG phiếu nào thuộc lượt (`inRun`: mọi `ids` là NCC incomplete / ngoài nhóm xuất xứ) = như
+      // không có số: vẫn tính bore × stroke (S1 soát #1330, Khoa 07/12/2026 "incomplete = bot không dùng"), y như cờ tắt.
+      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!(sx?.disp && stdAll("disp").all.length) && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
       // Below a minimum of the HSMT (displacement, cylinders, prime) or past its largest displacement: the row is left out,
       // unless the HSMT names its engine model (`named`): then its sources disagree with the HSMT's own choice, and it
       // stays with 600 points off and the reason, for the agent to see.
@@ -2774,6 +2861,7 @@ export function oneSourceChecks(c) {
   return c;
 }
 export function catalogMd(cat, cap, hints, opts = {}) {
+  opts = { ...opts, suppliers: usableSuppliers(opts.suppliers) };
   const facts = opts.facts || modelFacts(cat, opts.suppliers || []), { top, all } = candidates(cat, cap, hints, { ...opts, facts });
   const sup = new Map((opts.suppliers || []).map((s) => [s.id, s])), shown = new Set(), headers = new Map(), sheetShown = new Map();
   // A table whose models run across: each row with this model's own cell after it, so no other column is taken; the
@@ -3145,7 +3233,7 @@ export async function rowFlagsOf(read) {
     throw new Error("chưa có doc");
   } catch (e) { console.error(`CẢNH BÁO: không đọc được rowflags/current (${e?.message || e}): tự tính cờ dòng`); return null; }
 }
-// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE=1). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
+// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE bật: mặc định; "0" = tắt). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
 // lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
 // hạn mà lệch, KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn: K4, Khoa 01/12/2026). `io` thay mọi lần
 // gọi mạng (test). → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
@@ -3200,8 +3288,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const cap = multi ? multi.size.cap : capacity([reqData.bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
   let all = suppliers.map((d) => d.data);
   const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
-  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE=1, MẶC ĐỊNH TẮT; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
-  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt: std null, y như main.
+  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE, MẶC ĐỊNH BẬT từ 07/12/2026, "0" = tắt; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
+  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt ("0"): std null, đường cũ.
   // io.stdRun: quyết định của cả gói (answer / find gọi stdRunOf MỘT lần rồi truyền cho mọi cỡ máy, mục 2); không có thì tự quyết
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
@@ -3216,19 +3304,22 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // power band (the model of the other size would come in).
   const namedG = NG.namedGensetOf(text, { reqs: NG.specsAsReqs(a?.technicalSpecs) }) || NG.namedGensetOf(text);
   if (namedG) hints.named = { ...namedG, strict: !(multi && namedG.models.length > 1) };
-  const origin = auto?.origin || asked, full = CAT.build(all), cn = cnSuppliers(all), partsOnly = partsOnlyOf(origin, parts.join("")), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(all, origin, !!sync, partsOnly, brand);
+  // `use`: NCC Gợi ý được dùng (bỏ incomplete, usableSuppliers). `all` (cả incomplete) chỉ còn cho suppliers.json: Tìm NCC liệt kê
+  // mọi NCC trong hệ thống để không gợi ý lại NCC đã ẩn; check() tự lọc lại.
+  const use = usableSuppliers(all);
+  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, parts.join("")), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, origin, !!sync, partsOnly, brand);
   // Its sellers stay whatever the origin rule keeps (Khoa 2026-11-12: "chỉ NCC đặt tại Trung Quốc" never drops the named genset).
-  if (grp && namedG) for (const id of NG.namedSuppliers(all, namedG)) grp.add(id);
+  if (grp && namedG) for (const id of NG.namedSuppliers(use, namedG)) grp.add(id);
   const cat = { ...full, engines: byOrigin(full.engines, origin, cn, grp) };
   // The figures of a model still come from every supplier's row or datasheet that names it (a Perkins 4006-23TAG3A is
   // the same engine in a Chinese table); only the rows offered as configurations are those of the group's suppliers.
-  const facts = grp ? modelFacts({ ...full, engines: byOrigin(full.engines, origin, cn) }, all) : undefined;
+  const facts = grp ? modelFacts({ ...full, engines: byOrigin(full.engines, origin, cn) }, use) : undefined;
   const offGroup = grp ? new Set(byOrigin(full.engines, origin, cn).flatMap((e) => (e.uses || []).map((u) => u.supplierId)).filter((id) => !grp.has(id))).size : 0;
-  const blocked = blockedRows(all, await rowOkOf(readAll), local ? null : await rowFlagsOf(read));
+  const blocked = blockedRows(use, await rowOkOf(readAll), local ? null : await rowFlagsOf(read));
   // Đầu phát theo datasheet hãng (dau-phat-hang B): what the HSMT asks of the alternator, from the analysis' lines here (check
   // reads it again from the agent's requirements), and the models of the makers' sheets that meet it.
-  const altMakers = makerAltOn() ? makerAltsOf(all, (a?.technicalSpecs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) })), { cap, hsmtText: text }) : null;
-  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: all, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}) });
+  const altMakers = makerAltOn() ? makerAltsOf(use, (a?.technicalSpecs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) })), { cap, hsmtText: text }) : null;
+  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}) });
   // What earlier runs searched on the internet and did not find, for the models of this run (web-memo.mjs, Khoa 2026-11-12).
   const runList = runModels(top), negMd = MEMO.negativesMd(MEMO.loadNeg(memoDir), runList, today, { origin, hsmtText: text });
   // catalog.md whole for the code and grep; parts under the Read limit for the agent (writeForRead, read-order.json).
@@ -3531,9 +3622,37 @@ export function webInBand(p, cap) {
 }
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null }) {
+// ctlStd: Map khoá BĐK (CAT.keyOf) → fields của doc bản chuẩn BĐK (việc C, ctl-req.mjs). null (mặc định) = không chấm theo bản
+// chuẩn, y như trước. Nguồn bản chuẩn cho lượt bot là bước sau (đặc tả ctl-hsmt-de-xuat mục 3.2.3); hiện chỉ test / đo truyền.
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, ctlStd = null }) {
+  suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
+  // Một lá check BĐK (phần của nhóm hoặc check đơn) chấm theo doc bản chuẩn của BĐK cấu hình (khoá đúng model, không lấy đời khác).
+  // Kết quả của code thay câu trả lời agent (giữ ở codeWas, commRestore trả lại ở lần check sau); null = giữ nguyên.
+  const tableRows = (id, n) => (sup.get(id)?.specTables || []).find((t) => Number(t.n) === Number(n))?.rows || null;
+  const ctlStdApply = (c, x) => {
+    const key = CAT.keyOf(ctlModelOf(c.controller));
+    // BĐK ghi không đời / tên tắt ("DSE7320", "AMF25"): doc của đời / tên đầy đủ theo GENERATION (như factsFor), CHỈ khi đúng một doc;
+    // mọi kết quả là "cần xác nhận đời", không hạ "đạt" của agent (luật `version`; Khoa 07/12/2026 câu 9, phiên IB2600601829).
+    // Doc đúng khoá mà không có trường nào để chấm (DSE7320 trơn chỉ có hãng / model) cũng coi như không có.
+    const own = CR.hasStdData(ctlStd.get(key)), gens = own ? [] : [...ctlStd.keys()].filter((k) => GENERATION.some((g) => g(key, k)) && CR.hasStdData(ctlStd.get(k)));
+    const docKey = own ? key : gens.length === 1 ? gens[0] : null, fields = docKey ? ctlStd.get(docKey) : null, other = docKey && docKey !== key;
+    if (other && x.status !== "unclear") return;
+    const code = reqs.get(norm(x.group ? x.group.item : x.item))?.code || x.code;
+    const r = fields && CR.ctlStdEval({ name: x.name || x.item, requirement: x.group ? x.group.requirement : x.requirement, status: x.status, grouped: !!x.group, single: !!x.group && (x.group.parts || []).length === 1 },
+      code, fields, { facts: other ? [] : factsOf(c, "controller"), rowsOf: tableRows, groupItem: x.group ? x.group.item : x.item, groupRequirement: x.group ? x.group.requirement : "" });
+    if (!r) return;
+    if (other) { r.notes.unshift(`Bản chuẩn của ${docKey} (${CR.STATUS_VI[r.status]}); cấu hình ghi ${c.controller.model}, cần NCC xác nhận đúng đời / model.`); r.status = "confirm"; }
+    CM.stash(x);
+    if (x.unverified) { x.codeWas.unverifiedWas = true; delete x.unverified; }
+    Object.assign(x, { status: r.status, offered: r.offered, sourceQuote: r.sourceQuote, ctlStd: { key: docKey, ...(other ? { version: docKey } : {}), ...(r.generic ? { generic: true } : {}), ...(r.variant ? { variant: r.variant } : {}) },
+      note: [`Code chấm theo bản chuẩn bộ điều khiển ${c.controller.model}${r.generic ? " (yêu cầu chung: đủ bộ bảo vệ cơ bản)" : ""}.`, ...r.notes].join(" ") });
+    if (r.factSrc) x.factSrc = r.factSrc; else delete x.factSrc;
+    if (r.alsoQuotes.length) x.alsoQuotes = r.alsoQuotes;
+    if (r.status === "confirm") x.confirm = "order"; else delete x.confirm;
+    delete x.hint; delete x.wordsMissing;
+  };
   const inHsmt = (q) => !!q && H.includes(norm(q));
   // Figures of a model from any supplier's row or datasheet (modelFacts); a check may quote one with factSrc.
   const built = CAT.build(suppliers), facts = modelFacts(built, suppliers), altKva = altKvaOf(suppliers, built), RT = sourceRatings(suppliers, sourcesDir), engSheets = engineSheetsOf(built, suppliers);
@@ -4205,6 +4324,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       }
       // Truyền thông (Q5, Khoa 20/11/2026): a part that names 4G / Ethernet / BMS... is met only when its quote says it.
       if (isComm(x)) CM.commWords(x, factsOf(c, "controller"));
+      // Yêu cầu đặc biệt về BĐK chấm theo bản chuẩn (việc C, Khoa duyệt 03/12/2026; ctl-req.mjs): chỉ khi được truyền ctlStd.
+      if (ctlStd && x.part === "controller" && c.controller?.model) ctlStdApply(c, x);
       // An "unclear" whose source has a line about it: the agent wrote "Nguồn không ghi" for the event log of a DSE8610
       // whose datasheet says "The event log records 250 events" (2026-11-03). The code does not judge the line; it
       // names it, the agent reads it (check prints it) and the web shows it.
@@ -4657,7 +4778,8 @@ export function madeChecks(c, reqs, row, built) {
 export function confirmChecks(c, reqs = []) {
   const kinds = new Map(reqs.map((r) => [norm(r.item), confirmKindOf(r)]));
   for (const x of c.checks || []) {
-    if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; }
+    // "Cần xác nhận" do code chấm theo bản chuẩn BĐK (ctlStd, cùng lượt check này) giữ nguyên.
+    if (x.status === "confirm" && !x.ctlStd) { x.status = "unclear"; delete x.confirm; }
     const k = kinds.get(norm(x.item));
     if (x.status !== "unclear" || !k || x.unverified || x.conflict || x.version || x.parts?.length) continue;
     x.status = "confirm"; x.confirm = k;
@@ -5343,7 +5465,7 @@ export function makerDerate({ supplierId, n, model }, site, dir = path.join(ROOT
 }
 // prep: the list for catalog.md from the alternator makers' records only (their sheets; the whole DB is read by check).
 export function makerAltsOf(suppliers, reqs, { cap = null, hsmtText = "", sourcesDir } = {}) {
-  const makers = (suppliers || []).filter((s) => MAKER_ALT_MAKE[s.id] && s.role === "alternator_maker");
+  const makers = usableSuppliers(suppliers).filter((s) => MAKER_ALT_MAKE[s.id] && s.role === "alternator_maker");
   const need = altNeedOf(reqs, { cap, hsmtText }), list = makerAlts(makers, sourceRatings(makers, sourcesDir), need, { sourcesDir });
   return { need, list, md: makerAltMd(list, need) };
 }
@@ -7477,6 +7599,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin }) {
 // the kept configuration says its checks are of the last reading of the HSMT; none is made "met" for it. A second run
 // adds nothing twice. Returns { configs, suppliers, dropped } and changes `result` only when something comes back.
 export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText = "", readWeb = () => null, basis, sized = false, cap = null, reqHash = "" } = {}) {
+  suppliers = usableSuppliers(suppliers);
   const out = { configs: 0, suppliers: 0, dropped: [] };
   const oldCfgs = (prevResult?.configs || []).filter((c) => c && c.engine?.model);
   if (!oldCfgs.some((c) => c.fromFind || isWebCfg(c) || (c.suppliers || []).some((s) => s.fromFind))) return out;

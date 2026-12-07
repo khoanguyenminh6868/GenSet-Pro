@@ -74,7 +74,7 @@ test("HGM9420LT: tiêu đề gạch dưới 'HGM9420N_HGM9420LT' → nhận dòn
   assert.deepEqual(checkCtlFeatureValues(docsOf(byModel, ["HGM9420LT"]), [sg]).bad, []);
 });
 
-test("GC315 gốc: dòng không tên model, không chữ biến thể của datasheet sices 1002; Plus / Link / GC400 không nhận", () => {
+test("GC315 gốc: dòng không tên model, không chữ biến thể của datasheet sices 1002; Plus / Link không nhận; GC400 chỉ từ tờ riêng 1005", () => {
   const sc = read("sices");
   const t1002 = sc.specTables.find((x) => x.n === 1002), t1003 = sc.specTables.find((x) => x.n === 1003);
   assert.ok(baseGC315Line(t1002.title, "GC315", "USB serial port for configuration and encrypted FW update"));
@@ -89,6 +89,14 @@ test("GC315 gốc: dòng không tên model, không chữ biến thể của data
   assert.ok((byModel.get("GC315") || []).every((x) => x.src.n === 1002));
   // modbus_rtu dòng 99 (bảng cổng nối tiếp xen với GC315 Plus) đã soát tay loại.
   assert.ok(!fids("GC315").includes("modbus_rtu"));
-  for (const m of ["GC315PLUS", "GC315LINK", "GC400"]) assert.deepEqual(byModel.get(m) || [], [], m);
+  for (const m of ["GC315PLUS", "GC315LINK"]) assert.deepEqual(byModel.get(m) || [], [], m);
+  // GC400 chỉ nhận từ datasheet riêng [sices 1005] (gc400, 07/12/2026), không từ 1002 / 1003.
+  assert.ok((byModel.get("GC400") || []).every((x) => x.src.n === 1005));
+  // 36 cặp soát tay: 27 đúng; 9 loại (mục GC400 Link, GPRS / REWIND, "AMF active" của câu công suất).
+  assert.deepEqual(fids("GC400"), ["can", "ecu_support", "ethernet", "event_log", "front_ip", "load_sharing", "max_sets", "modbus_rtu", "modbus_tcp",
+    "prot_earth_fault", "remote_start", "rs232", "rs485", "snmp", "synchronising", "usb"]);
+  assert.equal((byModel.get("GC400") || []).length, 27);
+  assert.ok(!(byModel.get("GC400") || []).some((x) => x.src.row >= 72 && x.src.row <= 83), "mục GC400 Link / Options");
+  assert.deepEqual(checkCtlFeatureValues(docsOf(byModel, ["GC400"]), [sc]).bad, []);
   assert.deepEqual(checkCtlFeatureValues(docsOf(byModel, ["GC315"]), [sc]).bad, []);
 });
