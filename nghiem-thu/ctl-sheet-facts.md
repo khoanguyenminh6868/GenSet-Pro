@@ -1,8 +1,23 @@
 # ctl-sheet-facts: controllerSheetFacts gắn dòng tờ BĐK đúng model (07/12/2026)
 
 ## Tóm tắt (30 dòng đầu)
-- **Kết luận:** đã sửa gốc ở `controllerSheetFacts` + `ctlNames` (`suppliers/config-bot.mjs`), theo duyệt của Khoa ngày 07/12. PR nháp **#1324**, nhánh `ctl-sheet-facts` (từ main `a6a01959`), đầu nhánh **`d9b8da10b8806ccf0dd9e6420b7f39266ece4273`** (đã gộp main `dea3adde` có #1321). Chưa merge.
-  - **Đo lại so với main mới `dea3adde`:** bản chuẩn 0 mất, thêm 165 (EASYGEN3200 14 trường ngoài 9 protections #1321 đã cho, HGM9610 62, HGM7120N 65, HGM410 19, DSE6120 MKIII 5; alarms HGM6100U nay #1321 đã có), đổi nguồn 6; 165/165 trùng model anh em. Test toàn bộ 2.341 pass / 0 fail. Một test của #1321 (`bdk-bo-doc-c.test.mjs`: "EASYGEN3200 chỉ có protections") ghi giới hạn cũ mà việc này sửa: đổi thành "cùng bộ trường như EASYGEN3100". Số liệu bên dưới là so với `a6a01959`.
+- **Kết luận:** đã sửa gốc ở `controllerSheetFacts` + `ctlNames` (`suppliers/config-bot.mjs`), theo duyệt của Khoa ngày 07/12. PR nháp **#1324**, nhánh `ctl-sheet-facts` (từ main `a6a01959`), đầu nhánh **`6ab8c04a3e06449c0e357d32247d6b808533d3cf`** (đã gộp main `e1c2d0ba`: #1326 bộ đọc D, #1322, #1320, #1323, #1325, #1331; không xung đột). Chưa merge.
+  - **Sửa theo soát #1324 (`nghiem-thu/soat-1324.md`, bảng B):**
+    - Ba luật mới trong `controllerSheetFacts`:
+      - (a) Mục đánh số có nhãn model ("1) HGM420: …", "| 1. | HGM9620: …", "| 1) | HGM6120UC, …") giữ model đó cho các dòng sau, dù dòng mở đầu bằng chữ hoa hay dấu ngoặc kép. Phạm vi kết thúc ở mục kế hoặc tiêu đề kế.
+      - (b) Dòng mở đầu bằng ký hiệu mục ("| c) | …") không bị coi là dòng nối của dòng trước.
+      - (c) "NOTE: HGM9610 has no … / has no this page." bỏ HGM9610 khỏi dòng ngay trước.
+    - **Cả 33 cặp (22 dòng) của bảng B đã hết.** Test `ctl-sheet-facts.test.mjs` kiểm từng dòng.
+    - So với nhánh trước khi sửa: 69 cặp bỏ, đều là dòng lưới hoặc dòng của mục model khác. 20 cặp thêm cho HGM7120N (1007: 236–251, 267, 296–298), đều là các bước chung c)–g) của trình tự. Trước đó các bước này chỉ thuộc HGM7110N vì "c)" viết chữ thường nên bị coi là dòng nối; lỗi này có sẵn ở main.
+  - **So TOÀN BỘ main `e1c2d0ba` ↔ nhánh `6ab8c04a`:**
+    - Bản chuẩn BĐK (mọi doc controller): **0 mất, 165 thêm, 6 đổi nguồn.** 165/165 trùng model anh em. Cả 171 mục (thêm + đổi nguồn) giống hệt bảng A của bản soát (loại, model, trường, giá trị, dòng nguồn).
+    - Mức dòng: 92.732 → 95.802 cặp, 74 mất / 3.144 thêm. 74 cặp mất đều là dòng về đúng model:
+      - HGM9620: 25, mục 5.6.2 của HGM9610;
+      - HGM7110N: 41, gồm mục 5.1 của HGM7120N và mục "a) HGM7120N";
+      - HGM7120N: 2, mục lục;
+      - HGM6120UC: 6, mục "2) HGM6110UC".
+    - Test toàn bộ `suppliers`: 2.366 pass / 0 fail. Test mới 10/10. `verify.mjs` 0 lỗi. ctlSheetChecked 3.322, ctlSheetBad 0.
+  - **Lần đo trước, so với `dea3adde`:** bản chuẩn 0 mất, thêm 165 (EASYGEN3200 14 trường ngoài 9 protections #1321 đã cho, HGM9610 62, HGM7120N 65, HGM410 19, DSE6120 MKIII 5; alarms HGM6100U nay #1321 đã có), đổi nguồn 6; 165/165 trùng model anh em. Test toàn bộ 2.341 pass / 0 fail. Một test của #1321 (`bdk-bo-doc-c.test.mjs`: "EASYGEN3200 chỉ có protections") ghi giới hạn cũ mà việc này sửa: đổi thành "cùng bộ trường như EASYGEN3100". Số liệu bên dưới là so với `a6a01959`.
 - **Gốc lỗi:** dòng nào bắt đầu bằng mã model là mở một "mục" riêng của model đó, và mục này **không bao giờ đóng**:
   - "HGM9620)" (đuôi của "(unavailable for HGM9620)") mở mục HGM9620 từ dòng 297 tới dòng 797, nên HGM9610 mất 458 dòng, trong đó có cả mục cảnh báo và mục dừng máy.
   - "HGM7110N, especially …" (nửa sau câu mô tả HGM7120N) khiến HGM7120N mất 413 dòng.
