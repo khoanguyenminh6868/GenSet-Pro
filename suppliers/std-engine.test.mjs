@@ -1,5 +1,5 @@
 // node --test suppliers/std-engine.test.mjs — Gợi ý cấu hình đọc 3 nhóm số động cơ từ bản chuẩn (bước 5, cờ GENBID_STD_ENGINE,
-// mặc định TẮT): SỐ + `ids` từ doc, luật loại đã chốt của Gợi ý (K1, web/spec-std.js), cờ hình học + nhóm chép bảng của doc (K2),
+// mặc định BẬT từ 07/12/2026, "0" = tắt): SỐ + `ids` từ doc, luật loại đã chốt của Gợi ý (K1, web/spec-std.js), cờ hình học + nhóm chép bảng của doc (K2),
 // cờ tắt / bật trong candidates, nguồn thật (trang, bộ đệm theo dấu), cổng dấu phiên bản của lượt (chờ, writing, mã đọc khác,
 // NCC lệch → đường cũ cả lượt (K4), lỗi đọc). Không gọi mạng.
 import test from "node:test";
@@ -14,10 +14,12 @@ const C = globalThis.GenbidCatalog;
 const it = (value, ids, extra = {}) => ({ value, unit: null, cond: null, missing: [], suppliers: ids.length, ids, ...extra });
 const L = (value, ids, extra = {}) => it(value, ids, { unit: "L", ...extra });
 
-test("cờ: mặc định TẮT; chỉ '1' là bật; lựa chọn 'drop' / GENBID_STD_STALE đã bỏ (K4)", () => {
-  assert.equal(SE.stdEngineOn({}), false);
+test("cờ: mặc định BẬT (Khoa 07/12/2026); chỉ '0' là tắt; lựa chọn 'drop' / GENBID_STD_STALE đã bỏ (K4)", () => {
+  assert.equal(SE.stdEngineOn({}), true);
+  assert.equal(SE.stdEngineOn({ GENBID_STD_ENGINE: "" }), true);
   assert.equal(SE.stdEngineOn({ GENBID_STD_ENGINE: "0" }), false);
-  assert.equal(SE.stdEngineOn({ GENBID_STD_ENGINE: "true" }), false);
+  assert.equal(SE.stdEngineOn({ GENBID_STD_ENGINE: " 0 " }), false);
+  assert.equal(SE.stdEngineOn({ GENBID_STD_ENGINE: "true" }), true);
   assert.equal(SE.stdEngineOn({ GENBID_STD_ENGINE: "1" }), true);
   assert.equal(SE.staleMode, undefined);
   assert.equal(SE.STALE_ENV, undefined);
