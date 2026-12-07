@@ -24,14 +24,14 @@ Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích m�
 ## VIỆC MỞ KHÁC
 
 - (01/12, chờ Khoa) Codex review toàn mã (336 mục: High 98 / Medium 171 / Low 67): kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC); chờ Khoa bảo "sửa" + 4 câu ở mục 5.
-- B4 gom 282 tên chung (Khoa 03/12 để phiên sau; B3 HGM410 / 9610 / 7120N đã vào #1324).
+- B4 gom tên chung "Tên khác" (Khoa 07/12 ok): GIAO SAU khi việc C ra bản đầu, ưu tiên tên HSMT hay đòi.
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
 - Đừng gọi `Test-GenBidBotGit.ps1` trực tiếp (treo chờ stdin); dùng `Backup-GenBidBot.ps1 -Check`.
 
 ## CẦN XÁC NHẬN
 
-- (trống) — 07/12: 12 dải bộ kiểm Khoa tạm duyệt; googol đã quyết 24/11. Bộ nhớ sửa 07/12 (12 dải) CHƯA Backup → gộp PR bộ nhớ cuối đợt.
+- (trống) — 07/12: 12 dải bộ kiểm Khoa CHỐT; googol đã quyết 24/11. Bộ nhớ sửa 07/12 (12 dải, B4) CHƯA Backup → gộp PR bộ nhớ cuối đợt.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
