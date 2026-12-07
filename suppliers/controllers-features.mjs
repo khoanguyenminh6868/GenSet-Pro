@@ -445,7 +445,21 @@ const kindOfHead = (h) => (/^WARNINGS?$|^WARNING ALARMS?$|^BLOCK ALARMS?$/.test(
 const NEXT_HEAD = /^(?:\|\s*)?\d+\s*\|?\s*[A-Z][A-Z0-9 &/,()'.-]{2,}\s*\|?$|^(?:\|\s*)?\d+\.\d+(?:\.\d+)*\s*\|?\s*[A-Z]/;
 // SmartGen item "| 4 | Over Speed" (+ " | description"); the name may run on in the next rows ("| 10 | Oil Pressure" + "| Sensor |
 // When …" + "| Open | warning …") or start in the row above ("| Negative Sequence | When the controller …" + "| 35 | Current").
-const ITEM_ROW = /^\|\s*(\d{1,2})\s*\|\s*([A-Z][^|]*?)\s*(?:\|.*)?$/;
+// A name may start with a unit number ("| 22 | 1#ATS Fail Warn", HGM4020T: ATS 1 / ATS 2; bộ đọc C, Khoa 03/12/2026).
+const ITEM_ROW = /^\|\s*(\d{1,2})\s*\|\s*((?:\d#)?[A-Z][^|]*?)\s*(?:\|.*)?$/;
+// The caption of the section's own table right under its heading ("5.6 TRIP ALARMS" … "Table 13 Trip Alarms", "6.4 TRIP AND STOP
+// ALARMS" … "Table 10 Trip and Stop Alarms"; bộ đọc C, Khoa 03/12/2026). Such a table is the section's list: its numbers go on
+// from the manual's previous tables or skip items the PDF lost (1005 "5.6 TRIP ALARMS" starts at "| 34 |", 1011 "6.5 SHUTDOWN
+// ALARMS" goes "| 26 |" → "| 35 |"), and a module code is a name ("| 60 | AIN8" + "| Comm. Fail | …"). The next "Table NN"
+// caption (the wiring table "Table 12 Terminal Connection Description") ends it.
+const CAPTION = /^(?:\|\s*)?Table\s+\d+\s*\|?\s*([A-Za-z][A-Za-z ]*?)\s*\|?$/;
+// Only for the headings of brief bộ đọc C (Khoa 03/12/2026: the TRIP / TRIP AND STOP tables of 1005 / 1011, the cut tail of 1011
+// SHUTDOWN). BLOCK / SAFETY TRIP / WARNING tables with a caption are not read this way yet (Khoa to decide: nghiem-thu/bdk-bo-doc-c.md).
+const LATE_HEAD = /^(?:SHUTDOWN|TRIP AND STOP|TRIP) ALARMS?$/;
+const sameHead = (a, b) => a.toUpperCase().replace(/\s+/g, " ").replace(/S$/, "") === b.toUpperCase().replace(/\s+/g, " ").replace(/S$/, "");
+// A module code alone as an item name ("AIN8", "AIN16-M02", "BAC150CAN"): only in a captioned section; it is a piece (one word)
+// unless the rows below give the rest ("| Comm. Fail | …").
+const CODE_NAME = /^[A-Z][A-Z]*\d[A-Z0-9-]*$/;
 const FRAG = /^[A-Z][A-Za-z0-9.]*(?:\s+(?:[A-Z][A-Za-z0-9.]*|\d{1,2}|of|to|and))*$/;
 const DESC = /^(?:[a-z]|When\b|If\b|After\b|The\b|Controller\b|Note\b|NOTE\b)/;
 const fragOf = (cell) => { const c = String(cell ?? "").trim(); return FRAG.test(c) && c.split(/\s+/).length <= 3 && !DESC.test(c) ? c : null; };
@@ -512,14 +526,21 @@ export function alarmSections(t, { supplierId = null } = {}) {
       kind = kindOfHead(h[1].trim());
       last = 0;
       if (kind === "other") { otherHeads.push({ row: i, head: h[1].trim() }); kind = null; }
-      sec = kind ? { kind, items: [], end: rows.length } : null;
+      sec = kind ? { kind, head: h[1].trim(), items: [], end: rows.length, caption: false } : null;
       if (sec) sections.push(sec);
       continue;
     }
     if (!kind) continue;
+    const cap = l.match(CAPTION);
+    if (cap) {
+      if (!sec.items.length && !sec.caption && LATE_HEAD.test(sec.head) && sameHead(cap[1], sec.head)) { sec.caption = true; continue; }
+      if (sec.caption) { sec.end = i; kind = null; sec = null; continue; }
+    }
     const m = supplierId === "smartgen" ? l.match(ITEM_ROW) : null;
-    // Numbers go up by 1–3 (the layout drops some items); an upper-case name ("| 6 | CONNECTIONS") is the next heading.
-    if (m && Number(m[1]) > last && Number(m[1]) <= last + 3 && /[a-z]/.test(m[2])) {
+    // Numbers go up by 1–3 (the layout drops some items); an upper-case name ("| 6 | CONNECTIONS") is the next heading. Under the
+    // caption of the section's own table: any higher number, and a module code as name.
+    const up = m && Number(m[1]) > last && (Number(m[1]) <= last + 3 || sec.caption);
+    if (up && (/[a-z]/.test(m[2]) || (sec.caption && CODE_NAME.test(m[2])))) {
       last = Number(m[1]);
       // Name cells after the first ("| 26 | Flex. | Sensor 1"), then the description cell if any.
       const rest = l.split("|").slice(3).map((x) => x.trim()), more = [];
@@ -863,7 +884,9 @@ export function checkCtlFeatureValues(docs, suppliers = []) {
       const end = it.src.rowEnd ?? it.src.row, span = t.rows.slice(it.src.row, end + 1);
       if (!span.length || span.join(" ") !== it.raw) { bad("raw không phải dòng src.row (… rowEnd) của bảng"); continue; }
       const sh = sheetOf(s, it.src.table);
-      if (otherSheet(t.title) || foreignSheet(t) || span.some((r) => !sh.has.has(`${d.key}\u0000${r}`))) { bad("dòng không thuộc datasheet của chính model"); continue; }
+      // SHARED_ALARM_SHEETS: an item of a typed alarm section (bộ đọc B) of that sheet is of every model listed.
+      const sharedItem = sharedAlarmOf(s.id, t, d.key) && (sh.ctx.itemsAt(it.src.row, end) || []).some((x) => x.fid === fid && x.value === it.value);
+      if (otherSheet(t.title) || foreignSheet(t) || (!sharedItem && span.some((r) => !sh.has.has(`${d.key}\u0000${r}`)))) { bad("dòng không thuộc datasheet của chính model"); continue; }
       if (boolIds.has(fid) && it.value !== true) bad(`trường bool phải là true, có ${JSON.stringify(it.value)}`);
       if (fid === "max_sets" && items.length > 1 && items.some((x) => !x.cond)) bad("nhiều số tổ máy hoà cho một model");
       if (it.cond) { if (fid !== "max_sets" || !condSetsOf(d.key, it)) bad("điều kiện không có ở MAX_SETS_COND"); continue; }
@@ -910,6 +933,18 @@ export const MAX_SETS_COND = [
 export const KHOA_DROP = [
   { model: "HGM9510", fid: "operating_temp", supplierId: "smartgen", n: 1014, value: "(-25~+70)°C", keep: { n: 1003, value: "(-40~+70)°C" } },
 ];
+// Mục cảnh báo có đề mục loại (bộ đọc B) của tờ viết chung cho cả họ — NGOẠI LỆ TƯỜNG MINH (Khoa 03/12/2026, bộ đọc C): tiêu đề tờ
+// nêu mọi model dưới đây, chương bảo vệ / cảnh báo không nêu model nào, nhưng `controllerSheetFacts` (config-bot.mjs, không sửa ở
+// đây) gắn các dòng đó cho model nhắc gần nhất phía trên: Woodward 1003 dòng đầu "easYgen-3100XT/3200XT-P1(-LT)" chỉ nhận ra
+// 3100 nên cả tờ thành của EASYGEN3100 (EASYGEN3200 chỉ được dòng 133); SmartGen 1002 đoạn "| 1) | HGM6120UC, Auto Mode …" làm
+// mục "5.1 WARNINGS" thành của HGM6120UC. Chỉ mục của bộ đọc B (protections / alarms) của đúng tờ (NCC + số nguồn + tiêu đề) được
+// gán thêm cho các model liệt kê; dòng mục nêu tên model khác vẫn theo `ownerOK`. Trường khác của tờ không đổi. KHÔNG áp cho
+// HGM410 / HGM9610 / HGM7120N (model anh em khác chức năng, Khoa để sau: config-bot).
+export const SHARED_ALARM_SHEETS = [
+  { supplierId: "woodward", n: 1003, title: "Datasheet: Woodward easYgen-3100XT / easYgen-3200XT-P1(-LT)", models: ["EASYGEN3100", "EASYGEN3200"] },
+  { supplierId: "smartgen", n: 1002, title: "Datasheet: HGM6100U SERIES (HGM6110U/6110UC/6120U/6120UC)", models: ["HGM6110U", "HGM6110UC", "HGM6120U", "HGM6120UC"] },
+];
+export const sharedAlarmOf = (supplierId, t, model) => SHARED_ALARM_SHEETS.some((e) => e.supplierId === supplierId && e.n === t?.n && e.title === t?.title && e.models.includes(model));
 const condSetsOf =(model, it) => MAX_SETS_COND.find((e) => e.model === model && e.supplierId === it.src?.supplierId && e.n === it.src?.n
   && e.line === NFKC(it.raw) && e.value === it.value && e.cond === it.cond?.application && NFKC(it.raw).includes(e.cond));
 // Every controller maker's sheet → Map(model key →[{ fid, value, raw, src: { supplierId, n, table, row }, kw }]) in the order
@@ -945,10 +980,12 @@ export function controllerFeatures(suppliers = []) {
       // one-row item whose text is repeated higher up in the table (the first copy is the row the loop above reads) is read at
       // its own row, item values only.
       const models = [...new Set(facts.map((x) => x.model))];
+      // A sheet of SHARED_ALARM_SHEETS: its items are also of the listed models the rows were not given to.
       for (const it of ctx.alarmItems) for (const m of models) {
-        if (!all(m, it.from, it.to)) continue;
+        const own = all(m, it.from, it.to);
+        if (!own && !sharedAlarmOf(s.id, t, m)) continue;
         if (it.to > it.from) { take(m, it.from, it.to); continue; }
-        if (rowIdx.get(t.rows[it.from]) === it.from) continue;
+        if (own && rowIdx.get(t.rows[it.from]) === it.from) continue;
         const r = valuesAt(t, ctx, m, it.from), src = { supplierId: s.id, n: t.n, table: ti, row: it.from };
         const vals = r.values.filter((v) => v.fid === it.fid && v.value === it.value);
         if (!vals.length) continue;
