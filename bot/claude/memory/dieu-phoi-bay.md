@@ -1,0 +1,44 @@
+---
+name: dieu-phoi-bay
+description: "Bẫy vận hành của phiên điều phối (công cụ phiên, đo top 30 trên cloud, merge, sổ) em gặp 19/11–03/12/2026; luật ở orchestrator-delegate-by-model"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
+  modified: 2026-12-07T12:48:32.542Z
+---
+
+Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
+
+## Công cụ phiên
+- KHÔNG `list_events` kinds assistant / result với limit lớn, KHÔNG `list_sessions children` limit lớn, không `archive_session` hàng loạt trong một lượt: trả hàng chục nghìn token. Xem phiên con bằng `get_session` (`status_bucket`), tệp `trang-thai/`, `gh pr`; cần thì nhắn hỏi.
+- `status_bucket` BLOCKED / `need_input` = phiên đang đứng chờ; "failed" + "5-hour / weekly limit" = đứng im, xem giờ hồi ở `status_detail`, nhắn lại MỘT lần sau giờ đó. Lỗi `elevated_session_untrusted_device`: không thử lại, báo Khoa tự đóng.
+- Phiên mở bằng `create_session` không thuộc "linked family": không tự báo, phải `send_later` để kiểm. Lượt do tin phiên con khơi lên thì ứng dụng từ chối `start_session` (giới hạn ứng dụng).
+- Phiên CLOUD coi tin điều phối là dữ liệu ngang hàng → có thể từ chối việc ra ngoài (push, comment) và đứng BLOCKED: nhờ Khoa gõ thẳng vào phiên đó. Phiên con local thường không gửi được thông báo kết thúc lượt về điều phối (phiên Remote Control).
+- Phiên đã lưu trữ có thể tự hiện lại ở trạng thái chờ: lưu trữ lại. Lưu trữ phiên `session_…` bằng `mcp__claude-code-remote__archive_session`; phiên `local_…` bằng `mcp__ccd_session_mgmt__archive_session` (gọi hai lần, lần hai đúng input hook trả, một mình trong lượt).
+- Phiên con hay kết thúc lượt khi tiến trình nền còn chạy (idle mà chưa có kết quả) → nhắn "chờ trong cùng lượt".
+- Không tắt được connector từ phiên Remote / điện thoại: Khoa tắt ở menu + của ô nhập.
+
+## Đo top 30 trên cloud
+- Phiên đo Sonnet, cloud `env_01J7VDMwjMHp9EmsKKDVA2k2`; chạy `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs` từng commit, đẩy kết quả nén lên nhánh mồ côi `...-ket-qua` (5 trường `top`, `topScore`, `all`, `dropped`, `rowflag`, không đẩy bidhist, brief ghi "không hỏi lại"); điều phối fetch về so ĐA TẬP. Không so với tệp gộp cũ trên máy (bidhist khác ngày).
+- Gốc = `git merge-base origin/main pr<n>`; fetch PR vào ref riêng `+pull/<n>/head:pr<n>`. Đo nhiều bản mã dùng MỘT phiên chung bidhist; PR cùng đụng `candidates` dựng CHỒNG (base = nhánh PR trước), đo gộp các đầu một lần, mỗi luật có `ruled` riêng.
+- Container cloud 4 lõi / 15 GB RAM; một cây `do-gop.mjs` ~2,7–3,7 GB → tối đa 3 cây một đợt (5 cây thoát mã 137, mất trắng). `<out>.part.jsonl` cho chạy tiếp cùng lệnh (cùng `--bidhist`). Một cây ~55–70 phút; lượt gộp hai lượt song song 2–3 giờ. Khoa 25/11: sự cố công cụ thì dừng lượt, sửa công cụ rồi mới đo lại; hỏi cây nào ĐÃ xong để dùng luôn.
+- Brief đo: in ĐỦ dòng rời / vào `all` ở mọi lượt đổi + cột `ruled` + dòng gốc trong cn/; đối chiếu bản ghi MỚI vào top 30 với dòng nguồn và phân loại theo cơ chế (từng bắt lỗi `comprFig` 123 dòng); ghi báo cáo phần PR đang chờ NGAY khi xong, việc phụ sau.
+- Tin "đổi đầu đo" gửi giữa lượt có thể tới trễ: đọc SHA trong tom-tat.md trước khi tin. Số trong thân PR là phiên con tự báo: nói rõ phần nào em tự kiểm.
+- So kết quả đo: đếm theo LẦN và theo KHOÁ khác nhau ra số khác nhau; script ghép khoá dòng VỚI điểm ("rời N / vào M" có thể là đổi điểm) → muốn biết có mặt / vắng thì đếm theo khoá không kèm điểm. Đừng gọi thay đổi là "nhẹ" trước khi đo. Luôn đòi giải thích từng nhóm dòng, kể cả dòng VÀO.
+- Main đi tiếp lúc đo: `gh pr update-branch <n>` + CI + `git diff --stat origin/main...pr<n>` giống bản đã đo rồi mới merge; ghi rõ bản gộp cuối chưa đo riêng. Sửa nhỏ sau khi đo → phiên chủ chạy lại cục bộ đúng các lượt dính. Một lỗi trong PR chưa giải thích được → `git revert` commit đó, merge phần còn lại.
+
+## Merge, git
+- Vòng merge DỪNG khi `mergeStateStatus` khác CLEAN (sau `gh pr ready` có thể tạm UNKNOWN: kiểm lại). PR nháp phải `gh pr ready` trước `gh pr merge`. `--match-head-commit` cần SHA ĐẦY ĐỦ.
+- Squash bằng `gh pr merge --squash --subject … --body …` tự viết để dòng Co-Authored-By tên model của phiên con không vào main; `--subject` không chứa dấu nháy kép (PowerShell cắt đối số); `gh pr view --jq` nối chuỗi lỗi → `| ConvertFrom-Json`.
+- SHA mới của phiên con có thể chỉ là commit gộp main: `git diff <cũ> <mới>` trước khi tin. Kiểm hàm dung sai / so khớp bằng ô GIẢ (ca âm), không chỉ ô thật.
+- PowerShell giữ thư mục làm việc giữa các lệnh: luôn `cd "C:\Projects\GenSet Pro\GenSet-Pro"` trước lệnh git (từng tạo nhầm worktree trong clone sổ). Checkout chính chỉ fetch `main`; nhánh khác `git fetch origin <nhánh>` + `FETCH_HEAD`; đếm / dọn nhánh bằng `git ls-remote --heads` (máy chỉ fetch một phần). Script `.ps1` tự viết chỉ dùng chữ ASCII (PowerShell 5.1).
+- Phiên con bị chặn force-push sau rebase sẽ đẩy nhánh mới: so nội dung rồi xoá nhánh thừa.
+
+## Sổ, bot, kiểm tra trước khi báo Khoa
+- Phiên con nói "đang để trống" / "chưa có" → MỞ CODE / DỮ LIỆU kiểm trước khi trình Khoa; việc "đã thấy, chưa làm" chép từ sổ cũ → grep main xem còn lỗi không rồi mới giao (21/11 từng báo sai Khoa 3 lần).
+- `Sync-DieuPhoi.ps1` "bỏ lượt" lặp lại = lượt cũ treo giữ mutex `Global\GenBidDieuPhoi`: chỉ dừng khi Khoa bảo (luật ở [[orchestrator-delegate-by-model]]); kiểm không có `.git/*.lock` / merge dở.
+- `Backup -Check` / Stop hook báo khác tệp mà phiên này không sửa: phiên khác đang sửa; Backup sẽ đẩy luôn phần của họ (ghi trong PR); phiên bot khác sửa dở `genbid-hsmt\` thì KHÔNG Backup hộ, báo Khoa.
+- Bot Windows tắt mà không rõ ai tắt: thường là Khoa, KHÔNG tự bật.
+- `C:\Projects\GenSet Pro\CLAUDE.md` (ngoài repo) là bản chép do Install / Update-GenBidBot tạo; lệch tới lần update-bot kế (Khoa 30/11 bảo bỏ qua việc chép tay).
+- Thư mục `wt-*` Windows hay từ chối xoá: `cd` về checkout chính trước, `git worktree prune` là đủ.

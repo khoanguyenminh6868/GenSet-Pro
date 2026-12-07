@@ -1,0 +1,44 @@
+---
+name: config-suggest-bo-phan
+description: "Gợi ý cấu hình theo bộ phận: đầu phát chọn theo datasheet hãng, BĐK + mô-đun truyền thông, mã động cơ trùng, tần số, số pha, nhiên liệu (Khoa 19–24/11/2026)"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
+  modified: 2026-12-07T12:50:04.093Z
+---
+
+Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
+
+## Đầu phát chọn theo datasheet hãng (Khoa 20/11, `nghiem-thu\dau-phat-hang-de-xuat.md`)
+- "miễn sao đạt yêu cầu của hsmt thì cứ gợi ý": không cần NCC ghi đầu phát cùng dòng tổ máy. NCC ghi đầu phát KHÔNG đạt → thay bằng đầu phát hãng đạt, ghi NCC chào gì và vì sao không đạt; NCC ghi mà hệ thống không có số → giữ, chỉ thay khi chứng minh không đạt.
+- So kVA ở cột chạy liên tục (Continuous, cấp H / 125 K / 40 °C, đúng tần số, 3 pha), không dùng Standby. Không phạt điểm cấu hình dùng đầu phát chọn theo datasheet hãng. Kết quả ghi rõ "đầu phát chọn theo datasheet hãng, NCC chưa chào" ([[khong-viet-au]]).
+- HSMT nêu đích danh hãng đầu phát: "Nếu không ghi tương đương thì chỉ chọn hãng đó"; có "tương đương" → hãng khác xếp sau. Nêu model kèm "hoặc tương đương" mà code chọn model khác đạt → check Model đạt.
+- Nơi sản xuất đầu phát: Leroy-Somer trên tờ nhà máy Phúc Châu, Stamford trên tờ stamford-avk-china = Trung Quốc (20/11). Stamford S4–S7 (NCC chào hoặc chọn theo hãng) ở gói đòi NƠI SẢN XUẤT → "chưa rõ, cần NCC xác nhận CO"; gói chỉ đòi thương hiệu vẫn đạt (Khoa 21/11).
+- Suy giảm theo nhiệt độ (45 °C ↔ tờ 40 °C): tìm hệ số của hãng, không có thì "chưa rõ"; bảng suy giảm TAL "040…049" KHÔNG áp cho TAL-A (21/11).
+- Bổ sung dữ liệu Mecc Alte (ECO / NPE) + Stamford trên 750 kVA bằng Firecrawl; Marathon để lại.
+
+## Bộ điều khiển + mô-đun truyền thông (Khoa 20–21/11, `nghiem-thu\bdk-mo-dun-de-xuat.md`)
+- Chấm và xếp theo cặp tốt nhất; cặp khác không có "không đạt" hiện dòng "Phương án khác đạt tương đương" trong cùng cấu hình, không chiếm chỗ.
+- Cổng Ethernet của mô-đun (DSE890 MKII) ĐƯỢC tính đạt mục "Ethernet" của HSMT, ghi chú nằm trên mô-đun (20/11 "có", thay câu trước); RS232 / RS485 / USB / BMS chỉ từ BĐK; 4G / Internet / GSM / SMS / giám sát từ xa tính theo mô-đun.
+- "BMS" trơ → đạt khi nguồn ghi BMS / building management, hoặc Modbus / BACnet / SNMP kèm "BMS qua Modbus/SNMP, cần NCC xác nhận" (vào RFQ). Mục "Cổng kết nối với hệ thống kiểm soát từ xa" không nêu chức năng → đạt khi có RS485 / Modbus, Ethernet, hoặc ghép mô-đun 4G (21/11).
+- Chức năng nhờ mô-đun hệ thống tự thêm là đạt (`viaModule`), nhãn "Mô-đun chọn theo tài liệu hãng, NCC chưa chào" + dòng RFQ chào kèm mô-đun. Code kiểm chữ chức năng con trong câu trích (sửa chấm lỏng). Lưu datasheet BĐK DEIF, Woodward, Datakom, SICES.
+- Đưa BĐK theo datasheet hãng mà NCC chưa chào vào, ghi "NCC chưa chào"; bộ chính = bộ thấp nhất đủ yêu cầu (hạ cả bộ hoà đồng bộ khi HSMT không đòi hoà); bộ NCC chào đạt dưới nửa mục truyền thông thì không sinh bản NCC chào; làm cả chiều ngược (Khoa 20–21/11). Agent chọn bộ chính và chấm lại (#1009).
+- Bản "bộ NCC chào": GIỮ luật cũ (đúng loại HSMT đòi + ≥ nửa mục truyền thông); Khoa 21/11 rút lại điều kiện "chỉ sinh khi đã chấm được" ("nếu không sẽ mất DSE7420"): đừng đề xuất lại khi chưa có manual bộ NCC chào.
+- ATS: chỉ đòi bộ AMF (DSE7320 / 7420, bỏ 7310 / 7410) khi HSMT nói rõ BỘ ĐIỀU KHIỂN MÁY PHÁT phải giám sát lưới / điều khiển ATS; tủ ATS riêng hay gói bảo trì thì không (Khoa 20/11 "ATS: 1"). Luật ATS chỉ kiểm LOẠI bộ.
+- HSMT nêu đích danh BĐK mà cấu hình không có → không đạt, xếp sau, vẫn hiện (18/11).
+
+## Mã động cơ trùng (Khoa 20/11, `nghiem-thu\ma-dong-co-trung-de-xuat.md`)
+- Ô hai mã "X (Y)" / "X / Y" → TÁCH hai bản ghi, dòng NCC tính cho cả hai mã ("gộp đi, cần rà soát lại tất cả các dòng nào giống nhau của tất cả các nhà cung cấp"). Ngoại lệ: ô hai mã khác dung tích kiểu "TAD1650GE(1345GE)" và ô "A 或 B" → không cho bản ghi động cơ, giữ đầu phát (21/11 "A").
+- Perkins đuôi " L" và Cummins đuôi "(M)" để riêng; "Derate" / "Switchable" gộp vào mã gốc; đọc "India" / "UK" trong ô động cơ làm nơi sản xuất (làm sau). Lớp không cần hỏi (công suất / tên hãng / nơi SX dính mã, khác mỗi ngoặc) sửa thẳng ở `web/catalog.js`.
+- Dấu `^` Baudouin / Weichai: tách khoá riêng; `candidates` mượn số xi lanh / dung tích / đường kính của khoá sinh đôi CHỈ ĐỂ LOẠI, tần số tính chung, điểm không mượn (Khoa 21/11 "M").
+
+## Tần số, số pha
+- Động cơ chỉ có dòng tần số kia (Baudouin "/6" = 60 Hz) → loại khi HSMT đòi tần số còn lại. Chỉ LOẠI khi chính dòng ghi tần số trái gói, hoặc mã / tờ hãng trong repo cho thấy trái gói; dòng không ghi mà NCC khác chỉ có 60 Hz → GIỮ, "cần xác nhận tần số" (24/11). Bảng hai tần số không cho tần số. Mọi dòng bị loại có why nêu căn cứ.
+- KHÔNG đối xứng (Khoa 24/11 "ok loại"): gói 60 Hz thì dòng không tự ghi tần số mà động cơ chỉ có dòng 50 Hz vẫn LOẠI.
+- Mã Baudouin có "^" (ESP): gói đòi prime thì loại, gói dự phòng giữ; "áp cho mọi mã" có "^" (Khoa 23/11). Weichai E200 / E201 KHÔNG mã hoá thành quy ước tần số (24/11). NCC ghi tần số trái tờ hãng: giữ dòng, "cần xác nhận tần số", danh sách tường minh, chưa làm luật chung (23/11).
+- Một pha (Khoa 24/11): đọc "một pha" từ tiêu đề bảng của chính dòng; gói đòi ba pha thì loại, không ghi pha thì "cần xác nhận số pha"; không suy pha từ điện áp / công suất. Gói đòi một pha: loại dòng có căn cứ ba pha, còn lại "cần xác nhận". Đuôi "-1P" / tên trang "Single Phase" là căn cứ dự phòng khi dòng không có thông tin pha khác ("nếu không kiếm được thông tin ở đâu… thì cứ tính có"); ca cỡ máy lớn bất thường / tên trang tự mâu thuẫn thì nêu riêng cho Khoa.
+- Đơn vị / tần số đọc theo tiêu đề của chính bảng con, không suy ngược đơn vị từ độ lớn số (23/11). Luật "prime = 0,8 × standby là đặt nhầm" không áp khi cả hai cột tự ghi đơn vị; mã đầu phát tiền tố hãng này dưới cột hãng khác → hãng "cần xác nhận"; dòng không có model tổ máy vẫn làm ứng viên (23/11).
+
+## Nhiên liệu
+- Catalog có trường nhiên liệu (chỉ ghi khi bảng hoặc tên trang ghi rõ; không đủ dấu hiệu thì để trống); Gợi ý có bước kiểm nhiên liệu; HSMT không nêu nhiên liệu → gói diesel, loại khí / xăng / xăng + LPG (Khoa 20/11). Luật đọc mới nhất (01/12): [[chuan-hoa-datasheet]].

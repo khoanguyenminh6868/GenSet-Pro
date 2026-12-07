@@ -51,7 +51,7 @@ function enumMatches(f, text) {
 }
 // Luật có tên (spec-standard-check.mjs phải giải thích được từng cái):
 //   tien-to-o  ô dính cả dòng bảng "| Insulation class | H [| …]" (chỉ trường insulation): lấy ô cạnh nhãn.
-//   chu-class  "H class" / "Class H" (chỉ insulation): chữ cái cấp là giá trị chuẩn.
+//   chu-class  "H class" / "Class H" / "H 级" (chỉ insulation): chữ cái cấp là giá trị chuẩn.
 //   ghep-o     chữ bị cắt ở "and" / "&" / "," / "+" / "/" ghép với ô KẾ TIẾP của cùng dòng nguồn (`next`), chỉ khi ghép ra ĐÚNG MỘT giá trị chuẩn.
 // `joined` = ô kế tiếp đã ghép; `raw` vẫn là chữ nguồn của ô đầu.
 // "Không chổi than" (Khoa 24/11/2026: tách khỏi hệ kích từ): chữ nguồn ghi brushless / brush less / 无刷. Chỉ nhận chữ ghi thẳng.
@@ -82,8 +82,9 @@ export function enumOf(f, text, next = null) {
   const d = enumMatches(f, t)[0];
   if (d) return { value: d.value, rule: pre || d.rule };
   if (f.id === "insulation") {
-    const m = /^(?:class\s+([A-Z])|([A-Z])\s+class)$/i.exec(NFKC(t));
-    const c = m && enumMatches(f, m[1] || m[2])[0];
+    // "H 级" / "H级" (级 = cấp; chua-chuan-95 I1, Khoa 03/12/2026): như "Class H".
+    const m = /^(?:class\s+([A-Z])|([A-Z])\s+class|([A-Z])\s*级)$/i.exec(NFKC(t));
+    const c = m && enumMatches(f, m[1] || m[2] || m[3])[0];
     if (c) return { value: c.value, rule: pre || "chu-class" };
   }
   const nx = NFKC(next);
@@ -364,6 +365,19 @@ export function unitCellOf(sp, n, lines) {
   const lower = new Set([...units].map((x) => x.toLowerCase()));
   return lower.size === 1 ? [...units][0] : null;
 }
+// Đơn vị cột công suất động cơ ghi ở dòng đơn vị của tiêu đề nhiều tầng mà luật chung (`soleUnit` của spec-norm) không gán được: NGOẠI LỆ
+// TƯỜNG MINH từng bảng (NCC + n + nhãn + các dòng tiêu đề NGUYÊN VĂN), không luật chung (chua-chuan-95 P1, Khoa duyệt 03/12/2026). Nguồn đổi
+// chữ tiêu đề → hết hiệu lực, số lại "chưa chuẩn". Chỉ cho số spec-norm đọc ra không đơn vị (`missing: unit`), không ô `unitMissing`.
+export const UNIT_TABLE_EXCEPTIONS = [
+  { supplierId: "xinhengxin-fujian", n: 105, label: "Engine Power", unit: "kW", khoa: "Khoa 03/12/2026 (chua-chuan-95 P1)",
+    header: ["| Model | OUTPUT POWER | Frequency (HZ) | Engine Model | Engine Power | Cylinder No. | Open type | Soundproof type", "| (KW) | (mm/kg) | (mm/kg)"],
+    why: "[xinhengxin-fujian n105] dòng đơn vị \"| (KW) | (mm/kg) | (mm/kg)\" có 3 ô ↔ 3 cột chưa có đơn vị theo thứ tự (Engine Power, Open type, Soundproof type); \"(mm/kg)\" là hai cột kích thước / khối lượng nên \"(KW)\" là của Engine Power. \"KW\" còn ở \"(KW/KVA)\" của Prime / Standby nên `soleUnit` không gán." },
+];
+export function unitTableOf(u, sp, n) {
+  if (!n || n.unit || !(n.missing || []).includes("unit") || sp.unitMissing || sp.unitCell) return null;
+  const head = [...(u.header || []), ...(u.lines?.header || [])].map((x) => NFKC(x));
+  return UNIT_TABLE_EXCEPTIONS.find((x) => x.supplierId === u.supplierId && x.n === u.n && NFKC(sp.label) === x.label && x.header.every((h) => head.includes(NFKC(h)))) || null;
+}
 // ---------- Công suất động cơ: số HP của ô "kW/Hp", cặp kW / tốc độ (ban-chuan-hp, Khoa duyệt 01/12/2026) ----------
 // Các mục THÊM vào power_kwm (moveEnginePower chuyển mục HP sang power_hp); mục đọc sẵn của ô không đổi.
 // (a) Ô spec-norm đã đọc là kW + HP ("1380/1849" dưới nhãn "kW/Hp", "30.1/40/1500" dưới "kw/hp/rpm", "100kW/134hp"): `cond.hp` /
@@ -441,6 +455,8 @@ function addSpecs(bag, part, u, rows, audit, ctx, geo = undefined) {
     let extra = [];
     const uc = sp.key === "engPower" && n ? unitCellOf(sp, n, [...(u.lines?.rows || []), ...(u.line ? [u.line] : []), ...(rows || [])]) : null;
     if (uc) { const n2 = SN.normalizeRecord({ ...u, specs: [{ ...sp, unitCell: uc }] }, rows)[0]; if (n2?.unit) { n = n2; extra = ["o-don-vi-cung-dong"]; } }
+    const ut = !uc && sp.key === "engPower" ? unitTableOf(u, sp, n) : null;
+    if (ut) { const n2 = SN.normalizeRecord({ ...u, specs: [{ ...sp, unitCell: ut.unit }] }, rows)[0]; if (n2?.unit) { n = n2; extra = ["ngoai-le-don-vi-bang"]; } }
     // "H /IP22 or F/IP21": both options, each its insulation class and its IP; raw is the cell.
     const opts = part === "alternator" && f.id === "insulation" && !n ? insulOptions(f, sp.value) : null;
     if (opts) {
