@@ -1,7 +1,7 @@
 // Bộ đọc C (Khoa 03/12/2026, sau soát #1318): mục đánh số còn bỏ sót của bộ đọc B.
 // (1) Đề mục SHUTDOWN / TRIP / TRIP AND STOP có chú thích bảng của chính nó ngay dưới ("Table 13 Trip Alarms"): số mục được bắt đầu
 //     lớn và nhảy số (bản PDF đánh số tiếp / mất mục), mã mô-đun là tên ("| 60 | AIN8" + "| Comm. Fail | …"); chú thích bảng kế
-//     ("Table 12 Terminal Connection Description") hết mục. BLOCK / SAFETY TRIP / WARNING chưa áp (chờ Khoa).
+//     ("Table 12 Terminal Connection Description") hết mục. BLOCK / SAFETY TRIP / WARNING: bộ đọc D (Khoa duyệt 07/12/2026), test `bdk-bo-doc-d.test.mjs`.
 // (2) Tên bắt đầu bằng số hiệu ("| 22 | 1#ATS Fail Warn").
 // (3) SHARED_ALARM_SHEETS: mục cảnh báo của tờ viết chung (Woodward 1003, SmartGen 1002) cho mọi model tiêu đề nêu.
 import test from "node:test";
@@ -39,14 +39,14 @@ test("Đề mục có chú thích bảng của chính nó: số bắt đầu l�
     ["protections=Emergency Stop", "protections=Flex. Sensor 1 High", "protections=Gen Reverse Phase"]);
 });
 
-test("Không chú thích bảng, hoặc chú thích của đề mục khác / BLOCK / WARNING: luật cũ (mục đầu ≤ 3, tăng 1–3)", () => {
+test("Không chú thích bảng, hoặc chú thích của đề mục khác: luật cũ (mục đầu ≤ 3, tăng 1–3)", () => {
   assert.deepEqual(names(["5.6 TRIP ALARMS", "| 34 | Volt. Asynchrony", "| 35 | Freq. Asynchrony"]), []);
   assert.deepEqual(names(["5.6 TRIP ALARMS", "Table 12 Shutdown Alarms", "| 34 | Volt. Asynchrony"]), []);
   assert.deepEqual(names(["6.2 SHUTDOWN ALARM", "| 1 | Over Speed", "| 9 | Fuel Relay Output"]), ["protections=Over Speed"]);
-  // BLOCK / SAFETY TRIP / WARNING có chú thích: chưa đọc kiểu mới (Khoa chưa duyệt).
-  assert.deepEqual(names(["5.3 BLOCK ALARMS", "Table 10 Block Alarms", "| 32 | Battery Under Voltage"]), []);
-  assert.deepEqual(names(["5.4 SAFETY TRIP ALARMS", "Table 11 Safety Trip Alarms", "| 34 | MSC Too Few Sets"]), []);
-  assert.deepEqual(names(["6.1 WARNING ALARMS", "Table 7 Warning Alarms", "| 1 | Over Speed", "| 65 | AIN16-M02", "| Comm. Fail | communication data"]), ["alarms=Over Speed"]);
+  // BLOCK / SAFETY TRIP / WARNING có chú thích: bộ đọc D (Khoa duyệt 07/12/2026) đọc như SHUTDOWN / TRIP, xem bdk-bo-doc-d.test.mjs.
+  // Không chú thích thì vẫn luật cũ.
+  assert.deepEqual(names(["5.3 BLOCK ALARMS", "| 32 | Battery Under Voltage"]), []);
+  assert.deepEqual(names(["6.1 WARNING ALARMS", "| 1 | Over Speed", "| 65 | AIN16-M02", "| Comm. Fail | communication data"]), ["alarms=Over Speed"]);
 });
 
 test("Tên bắt đầu bằng số hiệu '1#ATS'", () => {
@@ -72,8 +72,8 @@ test("Dữ liệu thật: smartgen 1005 / 1011 / 1009, mục cụt bị loại, 
   assert.deepEqual(at("HGM9420N", "protections", 1011, 1253), ["AIN8 Comm. Fail"]);
   for (const v of ["Gen Reverse Phase", "Gen Loss of Phase", "AIN16-M02 Sensor Open", "Maintenance Time 1 Due", "AIN24 Exhaust Temp. High"]) assert.ok(vals("HGM9420N", "protections").has(v), v);
   assert.ok(!vals("HGM9420N", "protections").has("Maintenance Time 1"), "Maintenance Time 1 mất 'Due'");
-  // BLOCK của 1011 (dòng 1037–1135) chưa đọc.
-  assert.ok(!(byModel.get("HGM9420N") || []).some((x) => ["protections", "alarms"].includes(x.fid) && x.src.n === 1011 && x.src.row > 1037 && x.src.row < 1136));
+  // BLOCK của 1011 (dòng 1037–1135): bộ đọc D đọc (bdk-bo-doc-d.test.mjs), chỉ thành alarms.
+  assert.ok(!(byModel.get("HGM9420N") || []).some((x) => x.fid === "protections" && x.src.n === 1011 && x.src.row > 1037 && x.src.row < 1136));
   assert.ok(vals("HGM4020T", "alarms").has("1#ATS Fail Warn") && vals("HGM4020T", "alarms").has("2#ATS Fail Warn"));
 });
 

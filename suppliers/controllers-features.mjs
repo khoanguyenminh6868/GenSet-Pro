@@ -21,6 +21,23 @@ import { fileURLToPath } from "node:url";
 const CAT = globalThis.GenbidCatalog;
 const NFKC = (s) => String(s ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
 
+// Tên model nối bằng gạch dưới (bộ đọc D, Khoa duyệt 07/12/2026; nghiem-thu/bdk-4-model.md A1): tờ smartgen 1011 có tiêu đề
+// "Datasheet: HGM9420N_HGM9420LT" và dòng "HGM9420N_HGM9420LT controller back panel …"; `\b` của CAT.controllersIn không tách
+// "_" nên chỉ ra HGM9420N, HGM9420LT không có dòng nào. Bộ đọc nhận tên trên bản chép đổi "_" giữa hai chữ / số thành cách (cùng
+// độ dài, vị trí giữ nguyên); dòng gốc vẫn là `raw` / `src.row`. Không sửa config-bot.mjs: `sheetFactsOf` gọi controllerSheetFacts
+// trên bản chép rồi trả lại dòng gốc.
+const UNDERSCORE = /(?<=[A-Za-z0-9])_(?=[A-Za-z0-9])/g;
+const spaced = (x) => String(x ?? "").replace(UNDERSCORE, " ");
+export function sheetFactsOf(s, t) {
+  if (![t.title, ...(t.rows || [])].some((x) => spaced(x) !== String(x ?? ""))) return controllerSheetFacts(s, t);
+  const back = new Map();
+  for (const r of t.rows) if (!back.has(spaced(r))) back.set(spaced(r), r);
+  return controllerSheetFacts(s, { ...t, title: spaced(t.title), rows: t.rows.map(spaced) }).map(({ model, f }) => {
+    const line = back.get(f.line) ?? f.line;
+    return { model, f: { ...f, value: line, line, text: line } };
+  });
+}
+
 // Cặp (trường, dòng) đã SOÁT TAY và loại (PR G: soát hết mọi cặp từ khoá → dòng, không lấy mẫu): dòng chuẩn hoá NFKC nguyên
 // văn + lý do. Từ khoá đúng chữ mà dòng không khẳng định chức năng của chính bộ điều khiển (mô-đun, mã đặt hàng, chân dự
 // phòng, "CAN" động từ, biến thể khác...). Đổi `re` / SKIP thì phải soát lại các cặp mới sinh.
@@ -126,7 +143,7 @@ export function skipOf(line) {
 // của config-bot.mjs). Tên họ (HGM6100N SERIES, easYgen-3000 Series) không tính.
 const family = (k) => /^HGM\d{2}00/.test(k) || /^EASYGEN\d000$/.test(k);
 export function mentionsOf(line) {
-  const l = String(line), out = [];
+  const l = spaced(line), out = [];
   for (const c of CAT.controllersIn(l).filter((x) => x.model)) {
     const k = CAT.keyOf(c.model);
     let from = 0, i;
@@ -453,9 +470,9 @@ const ITEM_ROW = /^\|\s*(\d{1,2})\s*\|\s*((?:\d#)?[A-Z][^|]*?)\s*(?:\|.*)?$/;
 // ALARMS" goes "| 26 |" → "| 35 |"), and a module code is a name ("| 60 | AIN8" + "| Comm. Fail | …"). The next "Table NN"
 // caption (the wiring table "Table 12 Terminal Connection Description") ends it.
 const CAPTION = /^(?:\|\s*)?Table\s+\d+\s*\|?\s*([A-Za-z][A-Za-z ]*?)\s*\|?$/;
-// Only for the headings of brief bộ đọc C (Khoa 03/12/2026: the TRIP / TRIP AND STOP tables of 1005 / 1011, the cut tail of 1011
-// SHUTDOWN). BLOCK / SAFETY TRIP / WARNING tables with a caption are not read this way yet (Khoa to decide: nghiem-thu/bdk-bo-doc-c.md).
-const LATE_HEAD = /^(?:SHUTDOWN|TRIP AND STOP|TRIP) ALARMS?$/;
+// For every typed heading: SHUTDOWN / TRIP / TRIP AND STOP (bộ đọc C, Khoa 03/12/2026) and BLOCK / SAFETY TRIP / SAFETY TRIP AND
+// STOP / WARNING (bộ đọc D, Khoa duyệt 07/12/2026: BLOCK of 1005 / 1011, SAFETY TRIP (AND STOP) of 1005, the cut module tail of 1011
+// WARNING). Caption and heading must name the same list ("Table 9 Block Alarms" under "BLOCK ALARMS").
 const sameHead = (a, b) => a.toUpperCase().replace(/\s+/g, " ").replace(/S$/, "") === b.toUpperCase().replace(/\s+/g, " ").replace(/S$/, "");
 // A module code alone as an item name ("AIN8", "AIN16-M02", "BAC150CAN"): only in a captioned section; it is a piece (one word)
 // unless the rows below give the rest ("| Comm. Fail | …").
@@ -533,7 +550,7 @@ export function alarmSections(t, { supplierId = null } = {}) {
     if (!kind) continue;
     const cap = l.match(CAPTION);
     if (cap) {
-      if (!sec.items.length && !sec.caption && LATE_HEAD.test(sec.head) && sameHead(cap[1], sec.head)) { sec.caption = true; continue; }
+      if (!sec.items.length && !sec.caption && sameHead(cap[1], sec.head)) { sec.caption = true; continue; }
       if (sec.caption) { sec.end = i; kind = null; sec = null; continue; }
     }
     const m = supplierId === "smartgen" ? l.match(ITEM_ROW) : null;
@@ -779,6 +796,13 @@ export function rowFeatures(rows, i, model, { mustName = false, ctx = null, line
 // A manual shared by variants that differ in what they have (Mecc Alte "GC315 (GC315Plus, GC315Link)", "GC315-GC400": GC315
 // does not synchronise, only Plus has RS232, only Link has LTE / GPRS; soát PR G): a line gives a value only to a model it names.
 export const sharedManual = (title) => /\bGC315\s*\(GC315Plus,\s*GC315Link\)|\bGC315-GC400\b/i.test(String(title || ""));
+// Hẹp (bộ đọc D, Khoa duyệt 07/12/2026, nghiem-thu/bdk-4-model.md A2 / E2b): CHỈ tờ datasheet "GC315 (GC315Plus, GC315Link)"
+// (sices 1002, tiêu đề, dòng đầu "GC315"), dòng không nêu tên model nào và không có chữ của biến thể / mạng di động (Plus, Link,
+// ETH, GSM, GPRS, LTE, 2G, 5G) là của GC315 gốc. Plus / Link / GC400 không nhận gì từ đây; Technical Manual chung "GC315-GC400"
+// giữ luật cũ (dòng phải nêu tên model).
+const GC315_SHEET = /\bGC315\s*\(GC315Plus,\s*GC315Link\)/i;
+const VARIANT_WORD = /\b(?:Plus|Link|ETH|GSM|GPRS|LTE|2G|5G)\b/i;
+export const baseGC315Line = (title, model, line) => model === "GC315" && GC315_SHEET.test(String(title || "")) && !VARIANT_WORD.test(NFKC(line)) && !mentionsOf(NFKC(line)).length;
 export function featuresOfLine(line, model, { mustName = false, ctx = null, row = null, span = false } = {}) {
   const l = NFKC(line), skip = skipOf(l), values = [], foreign = [], hits = [];
   for (const f of BOOL_FEATURES) {
@@ -810,7 +834,7 @@ export function featuresOfLine(line, model, { mustName = false, ctx = null, row 
 export function valuesAt(t, ctx, model, row, rowEnd = null) {
   const col = ctx.columnOf(row);
   if (col && !(row === col.from && rowEnd === col.to && model === col.owner)) return { values: [], skipped: "cot-bien-the", foreign: [], line: t.rows[row] };
-  const line = rowEnd == null ? t.rows[row] : t.rows.slice(row, rowEnd + 1).join(" "), mustName = sharedManual(t.title);
+  const line = rowEnd == null ? t.rows[row] : t.rows.slice(row, rowEnd + 1).join(" "), mustName = sharedManual(t.title) && !baseGC315Line(t.title, model, line);
   // Items of a typed alarm section (bộ đọc B) whose source is exactly these rows: a name of the section's type.
   const itemVals = () => {
     if (!ctx.itemsAt || col) return [];
@@ -867,7 +891,7 @@ export function checkCtlFeatureValues(docs, suppliers = []) {
   const sheetOf = (s, ti) => {
     const k = `${s.id}|${ti}`;
     if (!sheetCache.has(k)) {
-      const m = new Map(), facts = controllerSheetFacts(s, s.specTables[ti]);
+      const m = new Map(), facts = sheetFactsOf(s, s.specTables[ti]);
       for (const { model, f } of facts) m.set(`${model}\u0000${f.line}`, true);
       sheetCache.set(k, { has: m, ctx: sheetCtx(s.specTables[ti], [...new Set(facts.map((x) => x.model))], { supplierId: s.id }) });
     }
@@ -959,7 +983,7 @@ export function controllerFeatures(suppliers = []) {
       // same model (a row repeated in one table is one source line either way).
       const rowIdx = new Map();
       t.rows.forEach((r, i) => { if (!rowIdx.has(r)) rowIdx.set(r, i); });
-      const facts = controllerSheetFacts(s, t), ctx = sheetCtx(t, [...new Set(facts.map((x) => x.model))], { supplierId: s.id });
+      const facts = sheetFactsOf(s, t), ctx = sheetCtx(t, [...new Set(facts.map((x) => x.model))], { supplierId: s.id });
       const has = new Set(facts.map(({ model, f }) => `${model}\u0000${f.line}`));
       const take = (model, row, rowEnd = null) => {
         const r = valuesAt(t, ctx, model, row, rowEnd);
