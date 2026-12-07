@@ -1,0 +1,16 @@
+bang	ncc	n	bang_so	dong	model	thay_doi	danh_gia	chu_dong
+A-cap-doi	smartgen	1006	5	290	HGM9610	mat (bo model)	dung	| Gen Close/Open | Control gen close/open in manual mode. (unavailable for
+A-cap-doi	smartgen	1006	5	293	HGM9620	mat (bo model)	dung	| Close | Control close
+A-cap-doi	smartgen	1006	5	294	HGM9620	mat (bo model)	dung	| breaker | in
+A-cap-doi	smartgen	1006	5	295	HGM9620	mat (bo model)	dung	| manual | mode.
+A-cap-doi	smartgen	1006	5	296	HGM9620	mat (bo model)	dung	| (unavailable | for
+A-cap-doi	smartgen	1006	5	298	HGM9620	mat (bo model)	dung	| Open | Control open
+A-cap-doi	smartgen	1007	6	194	HGM7110N	mat (bo model)	dung	| C/O | Press this key to control breaker close or open under manual mode.
+A-cap-doi	smartgen	1007	6	196	HGM7120N	mat (bo model)	dung	| Close | Press this key to control breaker close under manual mode.
+A-cap-doi	smartgen	1007	6	198	HGM7120N	mat (bo model)	dung	| Open | Press this key to control breaker open under manual mode.
+B-gc315	sices	1002		53	GC315	baseGC315Line true->false	0 gia tri doi	Ethernet or
+B-gc315	sices	1002		55	GC315	baseGC315Line true->false	0 gia tri doi	GPS
+B-gc315	sices	1002		87	GC315	baseGC315Line true->false	0 gia tri doi	| Measurement details | True RMS. 12-bit resolution. 10 kHz sampling rate | 1 Ethernet port
+B-gc315	sices	1002		98	GC315	baseGC315Line true->false	0 gia tri doi	| 8 DIGITAL INPUTS | RS232
+B-gc315	sices	1002		115	GC315	baseGC315Line true->false	0 gia tri doi	GPS, GLONASS, GALILEO, BeiDou
+B-gc315	sices	1002		194	GC315	baseGC315Line true->false	0 gia tri doi	| • | SMS communication
