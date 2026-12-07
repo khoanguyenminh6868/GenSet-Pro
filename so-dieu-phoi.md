@@ -12,7 +12,7 @@ PR MỞ:
 - #1322 chưa chuẩn 43: soát ĐẠT, đo 22 = 0 đổi (tự đếm khớp). Đã update-branch sau #1320 → CI xanh → merge.
 - #1319 (màn BĐK web, đầu 97b27e24): soát lần 2 `session_011tAj4MnSm7KsnNNgSyez4k` → đạt thì update-branch + merge + Supplier publish → PR nhãn nhóm "Thông số bộ điều khiển" → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
 - #1324 ctl-sheet-facts (d9b8da10): soát `session_011tAj4RmDT8C41vityAvu2Z` + đo 23 `session_011tAj4Q7jSDjpmcGhs6XQ2b` → merge + Supplier publish.
-- #1326 bộ đọc D (64a59642): phiên làm `session_011tAj4Qtw1zWDmethEJzQgn` đang sửa 1 dòng suppliers/CLAUDE.md (đã cho phép); soát `session_011tAj4No9CqJkHzU5hX3KXo` → merge + Supplier publish. GC400: proxy cloud chặn meccalte.com → điều phối tải trên máy Windows.
+- #1326 bộ đọc D (64a59642): phiên làm `session_011tAj4Qtw1zWDmethEJzQgn` đang sửa 1 dòng suppliers/CLAUDE.md (đã cho phép); soát `session_011tAj4No9CqJkHzU5hX3KXo` → merge + Supplier publish. GC400 (Khoa 07/12 ok làm trên máy): phiên máy `session_011tAj4QmbVaeK57gWGNZdWC` → PR nháp → soát. Khoa 07/12: tờ DSE hai cột = OK mở việc riêng (chưa giao). Chờ Khoa: bật cờ bằng mặc định trong mã?; câu 2 / 4 đã giải thích.
 
 Hàng chờ: sau #1322 → giao PR changchai n2002 công suất + model tổ máy lệch cột. #1323 đã merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật) + câu soát-1323: lọc incomplete ở modelFacts (đề xuất A, PR riêng). Câu ctl-sheet-facts chờ Khoa: tờ DSE hai cột (6010/20, 4610/20, 7210/20) việc riêng? bỏ ngoại lệ woodward của #1321 ở PR dọn?
 
