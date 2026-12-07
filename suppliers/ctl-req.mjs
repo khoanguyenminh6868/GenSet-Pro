@@ -102,8 +102,10 @@ const FIXED = [
   [/^(?:lỗi|hỏng|mất) sạc(?: ắc quy)?$|^sạc ắc quy (?:lỗi|hỏng)$|^lỗi máy sạc$/, ["charge_fail"]],
 ];
 // Chữ mức / tác động đầu vế ("Cảnh báo", "Dừng khi", "Tác động nút…") và đuôi sau ":" chỉ toàn chữ mức ("Cảnh báo & tắt máy").
-const LEAD = /^(?:(?:cảnh báo|báo động|báo|bảo vệ|tác động|dừng máy khi|dừng khi|tắt máy khi|ngắt khi|dừng máy|tắt máy)(?:\s*(?:,|&|và|\/)\s*)?)+\s*/;
-const LEVEL_ONLY = /^(?:(?:cảnh báo|báo động|tắt máy|dừng máy|ngắt|bảo vệ|dừng)(?:\s*(?:,|&|và|\/)\s*)?)+$/;
+const LEAD = /^(?:(?:cảnh báo|báo động|báo|bảo vệ|tác động|(?:dừng|ngừng|tắt) máy khi|(?:dừng|ngừng|ngắt|tắt) khi|dừng máy|ngừng máy|tắt máy)(?:\s*(?:,|&|và|\/)\s*)?)+\s*/;
+const LEVEL_ONLY = /^(?:(?:cảnh báo|báo động|tắt máy|dừng máy|ngừng máy|ngắt|bảo vệ|dừng|ngừng)(?:\s*(?:,|&|và|\/)\s*)?)+$/;
+// Chữ mức "tắt / dừng / ngừng / ngắt máy, bảo vệ" (Q4: ý phải ở protections hoặc bool).
+export const STOP_WORDS = /tắt|dừng|ngừng|ngắt|bảo vệ/;
 const TAIL = /(?: (?:dưới|trên) mức cho phép| cho phép| vượt ngưỡng(?: cho phép)?)$/;
 // Ngoặc chỉ là đơn vị / tiếng Anh của chính ý: bỏ. Ngoặc khác (thêm điều kiện "ngưỡng cài đặt được") → vế không đọc được.
 const PAREN_OK = /^\((?:kw|kva|kvar|emergency|e-?stop|emergency stop|ansi \d+[a-z]*)\)$/;
@@ -116,13 +118,13 @@ export function protClause(text) {
   if (colon >= 0) {
     const right = t.slice(colon + 1).trim();
     if (right && !LEVEL_ONLY.test(right)) return null;
-    if (/tắt|dừng|ngắt|bảo vệ/.test(right)) level = "prot"; else if (/cảnh báo|báo động/.test(right)) level = "any";
+    if (STOP_WORDS.test(right)) level = "prot"; else if (/cảnh báo|báo động/.test(right)) level = "any";
     t = t.slice(0, colon).trim();
   }
   const lead = t.match(LEAD);
   if (lead && lead[0].trim()) {
     const w = lead[0];
-    if (/tắt|dừng|ngắt|bảo vệ/.test(w)) level = "prot"; else if (!level && /cảnh báo|báo/.test(w)) level = "any";
+    if (STOP_WORDS.test(w)) level = "prot"; else if (!level && /cảnh báo|báo/.test(w)) level = "any";
     t = t.slice(w.length).trim();
   }
   t = t.replace(/\s*\(([^)]*)\)\s*$/, (m, inner) => (PAREN_OK.test(`(${inner.trim()})`) ? "" : m)).trim();
@@ -337,8 +339,10 @@ export function ctlStdEval(leaf, code, fields, ctx = {}) {
   const text = leaf.grouped && !leaf.single ? leaf.name : (leaf.requirement || leaf.name);
   const { parts, more } = splitClauses(text);
   if (!parts.length) return null;
-  // Mức mặc định: mã bảo vệ hoặc tên nhóm có "bảo vệ" / "dừng" / "tắt" → protections; mã cảnh báo → cả hai (Q4).
-  const level = code === "ctl_protection" || /bảo vệ|dừng|tắt máy/.test(low(ctx.groupItem && code !== "ctl_alarm_log" ? ctx.groupItem : "")) ? "prot" : "any";
+  // Mức mặc định (Q4; sửa sau soát #1338): mã bảo vệ, hoặc chữ "tắt / dừng / ngừng / ngắt / bảo vệ" ở tên nhóm, yêu cầu nhóm hay yêu
+  // cầu của chính check (MỌI mã, kể cả ctl_alarm_log) → mọi vế phải ở protections / bool ("Dừng máy khi áp dầu thấp, mức nhiên liệu
+  // thấp": cả vế sau). Chỉ vế tự ghi "Cảnh báo …" mới được lấy cả alarms.
+  const level = code === "ctl_protection" || STOP_WORDS.test(low([ctx.groupItem, ctx.groupRequirement, text].filter(Boolean).join(" "))) ? "prot" : "any";
   const std = stdIds(fields), res = [];
   for (const p of parts) {
     const g = genericClause(p);

@@ -75,6 +75,16 @@ test("Q4 tắt / dừng máy phải ở protections; chỉ cảnh báo thì prot
   assert.equal(R.ctlStdEval(leaf("Mức nhiên liệu thấp"), "ctl_alarm_log", SG).status, "met");
   assert.equal(R.ctlStdEval(leaf("Lỗi sạc ắc quy: Cảnh báo"), "ctl_protection", SG).status, "met", "đuôi chỉ 'Cảnh báo' → cả alarms");
   assert.equal(R.ctlStdEval(leaf("Nhiệt độ nước làm mát cao: Cảnh báo & tắt máy"), "ctl_alarm_log", SG).status, "met", "High Temp. ở SHUTDOWN");
+  // Soát #1338 (ca A / B / C): mức "tắt / dừng / ngừng máy" của chữ đầu yêu cầu, tên nhóm hay yêu cầu nhóm áp cho MỌI vế, mọi mã.
+  for (const code of ["ctl_alarm_log", "other"]) {
+    const a = R.ctlStdEval({ name: "Bảo vệ động cơ", requirement: "Dừng máy khi áp suất dầu thấp, mức nhiên liệu thấp", status: "unclear" }, code, SG);
+    assert.equal(a, null, `A ${code}: vế sau dấu phẩy vẫn phải ở protections`);
+  }
+  assert.equal(R.ctlStdEval(leaf("Mức nhiên liệu thấp"), "ctl_alarm_log", SG, { groupItem: "Cảnh báo, dừng máy" }), null, "B: tên nhóm có 'dừng máy'");
+  assert.equal(R.ctlStdEval(leaf("Mức nhiên liệu thấp"), "other", SG, { groupItem: "Ngừng máy khi sự cố" }), null, "C: 'ngừng máy'");
+  assert.equal(R.ctlStdEval(leaf("Mức nhiên liệu thấp"), "ctl_alarm_log", SG, { groupItem: "Cảnh báo, nhật ký sự kiện", groupRequirement: "Cảnh báo và tắt máy khi sự cố" }), null, "yêu cầu nhóm có 'tắt máy'");
+  assert.equal(R.ctlStdEval(leaf("Cảnh báo mức nhiên liệu thấp"), "ctl_alarm_log", SG, { groupItem: "Cảnh báo, dừng máy" }).status, "met", "vế tự ghi 'Cảnh báo' thì alarms đủ");
+  assert.equal(R.ctlStdEval({ name: "Bảo vệ động cơ", requirement: "Dừng máy khi áp suất dầu thấp, quá tốc", status: "unclear" }, "ctl_alarm_log", SG).status, "met", "mọi vế ở protections");
   // Bool emergency_stop là bảo vệ.
   assert.equal(R.ctlStdEval(leaf("Nút dừng khẩn cấp"), "ctl_protection", { emergency_stop: SG.emergency_stop }).status, "met");
   // Ngắn mạch: chỉ quá dòng tức thời (ANSI 50 / 50P / chữ short circuit), không lấy bool quá dòng chung.

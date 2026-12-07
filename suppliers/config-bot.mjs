@@ -3565,7 +3565,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     if (other && x.status !== "unclear") return;
     const code = reqs.get(norm(x.group ? x.group.item : x.item))?.code || x.code;
     const r = fields && CR.ctlStdEval({ name: x.name || x.item, requirement: x.group ? x.group.requirement : x.requirement, status: x.status, grouped: !!x.group, single: !!x.group && (x.group.parts || []).length === 1 },
-      code, fields, { facts: other ? [] : factsOf(c, "controller"), rowsOf: tableRows, groupItem: x.group ? x.group.item : x.item });
+      code, fields, { facts: other ? [] : factsOf(c, "controller"), rowsOf: tableRows, groupItem: x.group ? x.group.item : x.item, groupRequirement: x.group ? x.group.requirement : "" });
     if (!r) return;
     if (other) { r.notes.unshift(`Bản chuẩn của ${docKey} (${CR.STATUS_VI[r.status]}); cấu hình ghi ${c.controller.model}, cần NCC xác nhận đúng đời / model.`); r.status = "confirm"; }
     CM.stash(x);
