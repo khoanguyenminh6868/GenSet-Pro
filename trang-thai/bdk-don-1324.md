@@ -1,4 +1,4 @@
-# bdk-don-1324: XONG, cập nhật 2026-12-07 18:05 UTC
+# bdk-don-1324: ĐÃ MERGE (#1342, 19:18 UTC 07/12, Khoa merge)
 - PR nháp #1342, nhánh `bdk-don-1324`, đầu nhánh `72c98a77`. Chưa merge. CI xanh: suppliers, server, Vercel.
 - Bản chuẩn 9.830 doc giống hệt main.
 - Top 30 giống hệt từng byte (875 gói, 995 lượt, 0 lỗi).
