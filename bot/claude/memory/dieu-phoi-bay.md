@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-07T12:48:32.542Z
+  modified: 2026-12-07T16:13:33.466Z
 ---
 
 Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
@@ -15,6 +15,7 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - `status_bucket` BLOCKED / `need_input` = phiên đang đứng chờ; "failed" + "5-hour / weekly limit" = đứng im, xem giờ hồi ở `status_detail`, nhắn lại MỘT lần sau giờ đó. Lỗi `elevated_session_untrusted_device`: không thử lại, báo Khoa tự đóng.
 - Phiên mở bằng `create_session` không thuộc "linked family": không tự báo, phải `send_later` để kiểm. Lượt do tin phiên con khơi lên thì ứng dụng từ chối `start_session` (giới hạn ứng dụng).
 - Phiên CLOUD coi tin điều phối là dữ liệu ngang hàng → có thể từ chối việc ra ngoài (push, comment) và đứng BLOCKED: nhờ Khoa gõ thẳng vào phiên đó. Phiên con local thường không gửi được thông báo kết thúc lượt về điều phối (phiên Remote Control).
+- Trước khi đóng phiên con: xem nó còn đang chạy nền (status_detail "background runs", task_summary đang sửa tệp) hay Khoa đang nói TRỰC TIẾP với nó (list_events kinds user, limit nhỏ) — 07/12 điều phối đóng nhầm phiên điều tra IB2600601829 lúc Khoa đang giao "làm 2 / làm 3" và phiên GC400 lúc đang rebase. Phiên Khoa đã nói trực tiếp thì KHÔNG đóng, ghi vào sổ.
 - Phiên đã lưu trữ có thể tự hiện lại ở trạng thái chờ: lưu trữ lại. Lưu trữ phiên `session_…` bằng `mcp__claude-code-remote__archive_session`; phiên `local_…` bằng `mcp__ccd_session_mgmt__archive_session` (gọi hai lần, lần hai đúng input hook trả, một mình trong lượt).
 - Phiên con hay kết thúc lượt khi tiến trình nền còn chạy (idle mà chưa có kết quả) → nhắn "chờ trong cùng lượt".
 - Không tắt được connector từ phiên Remote / điện thoại: Khoa tắt ở menu + của ô nhập.
