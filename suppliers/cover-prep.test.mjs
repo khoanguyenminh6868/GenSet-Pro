@@ -294,8 +294,11 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   // answer: quyết MỘT lần trước Promise.all của các cỡ máy, rồi truyền cho prep.
   const a = body("answer");
   assert.ok(a.indexOf("await stdRunOf(suppliers)") >= 0 && a.indexOf("await stdRunOf(suppliers)") < a.indexOf("Promise.all(sizes.map"), "answer quyết trước khi chạy các cỡ");
-  assert.match(a, /await prep\([^;]*\{ stdRun \}\)/);
+  assert.match(a, /await prep\([^;]*\{ stdRun, ctlRun \}\)/);
   assert.equal((a.match(/stdRunOf\(/g) || []).length, 1);
+  // Bản chuẩn BĐK (việc C bước 2, cờ GENBID_STD_CTL): cũng MỘT quyết định cho cả gói, trước các cỡ máy.
+  assert.equal((a.match(/ctlRunOf\(/g) || []).length, 1);
+  assert.ok(a.indexOf("await ctlRunOf(suppliers)") >= 0 && a.indexOf("await ctlRunOf(suppliers)") < a.indexOf("Promise.all(sizes.map"));
   // find: một lần cho mọi máy tìm (findPrep). Đối chiếu cấu hình mới (mergeFindIntoConfig → checkNewConfigs) KHÔNG nhận quyết định
   // đó: quyết LẠI một lần trên danh sách đã có NCC vừa thêm (A2, soát #1299).
   const f = body("find");
@@ -309,7 +312,9 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   assert.match(m, /stdRunOf\(all\)/);
   assert.match(m, /all = withFound\(suppliers, records\)/);
   assert.ok(m.indexOf("stdRunOf(all)") < m.indexOf("checkNewConfigs("), "quyết trước khi đối chiếu");
-  assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
+  assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun, ctlRun \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
+  assert.match(m, /ctlRunOf\(all\)/);
+  assert.ok(m.indexOf("ctlRunOf(all)") < m.indexOf("checkNewConfigs("));
   // N5 (soát #1305): đường cũ của quyết định lại → câu ghi chú vào result.notes của cỡ máy, trước khi đối chiếu.
   // S4: câu cũ của cổng được gỡ (SE.withGateNote, hành vi thật được test ở std-engine.test.mjs).
   assert.match(m, /if \(stdRun\) result\.notes = SE\.withGateNote\(result\.notes, stdRun\.note\);/);
@@ -521,4 +526,35 @@ test("specPost: đăng web được nhưng git / gh lỗi → kết quả vẫn 
   assert.equal(calls.post.length, 1);
   assert.match(r.added[0].prError, /Đã đăng lên web nhưng chưa mở được PR vào repo: gh: not logged in/);
   assert.equal(calls.merge.length, 0);
+});
+
+// ---------- prep + bản chuẩn BĐK (việc C bước 2; cờ GENBID_STD_CTL, mặc định TẮT, chỉ "1" bật) ----------
+test("prep bản chuẩn BĐK: cờ tắt → không ctl-std.json, meta như cũ, io.ctl không được gọi; bật + quyết định của gói → tệp + meta.ctlStd; bật mà cổng lệch → không tệp + meta.ctlNote", async () => {
+  STD_OFF();
+  const was = process.env.GENBID_STD_CTL;
+  const boom = async () => { throw new Error("không được gọi khi cờ tắt"); };
+  const BOOM = { stamp: boom, head: boom, stamps: boom, readers: boom, load: boom };
+  const DOC = { protections: [{ value: "Low Oil Pressure", raw: "| 3 | Low Oil Pressure |", src: { supplierId: "smartgen", n: 1001, row: 1 }, origin: "ctl-sheet", suppliers: 1 }] };
+  try {
+    delete process.env.GENBID_STD_CTL;
+    const off = tmpDir("ctl-off");
+    fs.mkdirSync(off, { recursive: true }); fs.writeFileSync(path.join(off, "ctl-std.json"), "[]"); // tệp cũ của lượt trước bị xoá
+    await C.prep("IB0000000031", off, { origin: "cn" }, [BAND], null, io0({ io: { ctl: BOOM } }));
+    assert.equal(fs.existsSync(path.join(off, "ctl-std.json")), false);
+    assert.deepEqual(readJ(off, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" } });
+    process.env.GENBID_STD_CTL = "1";
+    const on = tmpDir("ctl-on");
+    await C.prep("IB0000000032", on, { origin: "cn" }, [BAND], null, io0({ io: { ctl: BOOM, ctlRun: { std: new Map([["HGM6120N", DOC]]), note: "" } } }));
+    assert.deepEqual(readJ(on, "ctl-std.json"), [{ key: "HGM6120N", fields: DOC }]);
+    assert.deepEqual(readJ(on, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" }, ctlStd: true });
+    const R = { "web/catalog.js": "r" }, U = "2026-12-01T00:00:00Z";
+    const lech = { now: () => 0, sleep: async () => {}, stamp: async () => ({ v: 1, state: "done", at: "s", readers: { "web/catalog.js": "khác" }, suppliers: { "cn-band": { u: U } }, ahead: [] }), head: async () => ({ state: "done", at: "s" }),
+      stamps: async () => [{ id: "cn-band", updated_at: U }], readers: async () => R, load: async () => new Map([["HGM6120N", DOC]]) };
+    const bad = tmpDir("ctl-lech");
+    await C.prep("IB0000000033", bad, { origin: "cn" }, [BAND], null, io0({ io: { ctl: lech } }));
+    assert.equal(fs.existsSync(path.join(bad, "ctl-std.json")), false);
+    const m = readJ(bad, "meta.json");
+    assert.equal(m.ctlStd, undefined);
+    assert.match(m.ctlNote, /^Yêu cầu bộ điều khiển chấm như cũ \(không theo bản chuẩn BĐK\): máy bot và bản chuẩn khác phiên bản mã/);
+  } finally { if (was === undefined) delete process.env.GENBID_STD_CTL; else process.env.GENBID_STD_CTL = was; }
 });

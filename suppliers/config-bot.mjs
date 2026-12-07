@@ -46,6 +46,7 @@ import * as CM from "./ctl-module.mjs";
 import * as CR from "./ctl-req.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
+import * as SC from "./std-ctl.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SCRIPT = fileURLToPath(import.meta.url);
@@ -3207,9 +3208,12 @@ export const STD_TIMEOUT_MS = 30 * 1000;
 // Nhớ kết quả cổng trong lượt bot này (một tiến trình): các gói / cỡ máy cùng dữ liệu không chờ, không tải lại (mục 1).
 const STD_MEMO = SE.runMemo();
 // memo: mặc định nhớ trong tiến trình khi chạy thật; test truyền `io` thì không nhớ trừ khi truyền `memo` (SE.runMemo()).
-export async function stdOfRun(all, { local = false, io = null, waitMs, everyMs, retryMs, memo = io ? null : STD_MEMO, timeoutMs = STD_TIMEOUT_MS } = {}) {
+// `src` (việc C bước 2): nguồn bản chuẩn cần tải sau cổng — mặc định động cơ (SE); bản chuẩn BĐK truyền { local, remote, cache }
+// của std-ctl.mjs (ctlOfRun). Cùng cổng dấu, cùng luật đường cũ; nhớ riêng (memo khác) vì khoá nhớ chỉ là dữ liệu đầu vào.
+const ENGINE_SRC_OF = { local: (all) => SE.localSource(all), remote: (get, o) => SE.remoteSource(get, o), cache: "specstd-engine.json" };
+export async function stdOfRun(all, { local = false, io = null, waitMs, everyMs, retryMs, memo = io ? null : STD_MEMO, timeoutMs = STD_TIMEOUT_MS, src = ENGINE_SRC_OF } = {}) {
   try {
-    if (local && !io) return { std: await SE.localSource(all), suppliers: all, note: "" };
+    if (local && !io) return { std: await src.local(all), suppliers: all, note: "" };
     const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const get = (q) => api(q, { timeoutMs });
     // A4: so dấu với updated_at của CHÍNH bản ghi lượt đã đọc (allDocs). Chỉ bản ghi chưa biết (NCC Tìm NCC vừa thêm, đọc cả
@@ -3221,7 +3225,7 @@ export async function stdOfRun(all, { local = false, io = null, waitMs, everyMs,
       return Array.isArray(web) ? [...known.values(), ...web.filter((s) => !(s && known.has(s.id)))] : web;
     };
     const real = { stamp: () => get("kind=specstd-meta"), head: () => get("kind=specstd-meta&head=1"), stamps, readers: async () => SE.readersOf(),
-      load: (stamp) => SE.remoteSource(get, { cacheFile: path.join(DOC_CACHE, "specstd-engine.json"), stamp }), now: () => Date.now(), sleep, log: (s) => console.error(s) };
+      load: (stamp) => src.remote(get, { cacheFile: path.join(DOC_CACHE, src.cache), stamp }), now: () => Date.now(), sleep, log: (s) => console.error(s) };
     const r = await SE.stdForRun(all, { ...real, ...(io || {}) }, { ...(waitMs != null ? { waitMs } : {}), ...(everyMs != null ? { everyMs } : {}), ...(retryMs != null ? { retryMs } : {}), memo, timeoutS: timeoutMs / 1000 });
     if (r.note) console.error(`Bản chuẩn: ${r.note}`);
     return { std: r.std, suppliers: r.suppliers, note: r.note };
@@ -3238,6 +3242,22 @@ export async function stdRunOf(suppliers) {
   if (!SE.stdEngineOn() || process.env.GENBID_LOCAL_SUPPLIERS) return null;
   return stdOfRun(suppliers);
 }
+// Bản chuẩn BỘ ĐIỀU KHIỂN cho `check` (việc C bước 2, std-ctl.mjs): cờ GENBID_STD_CTL MẶC ĐỊNH TẮT (chỉ "1" là bật). Cùng cổng dấu
+// với động cơ (stdOfRun), nguồn `full=1` part controller. → { std: Map | null, note } ("" khi dùng được); cờ tắt → null.
+// GENBID_LOCAL_SUPPLIERS: dựng tại chỗ (prep truyền local). Không bao giờ ném lỗi: lỗi → chấm như cũ + câu ghi rõ.
+const CTL_MEMO = SE.runMemo();
+const CTL_SRC_OF = { local: (all) => SC.localSource(all), remote: (get, o) => SC.remoteSource(get, o), cache: "specstd-ctl.json" };
+export async function ctlOfRun(all, { local = false, io = null, memo = io ? null : CTL_MEMO, ...o } = {}) {
+  const r = await stdOfRun(all, { local, io, memo, ...o, src: CTL_SRC_OF });
+  const std = r.std && r.std.size ? r.std : null;
+  return { std, note: std ? "" : SC.noteOf(r.note || "bản chuẩn không có doc bộ điều khiển nào") };
+}
+export async function ctlRunOf(suppliers, { local = !!process.env.GENBID_LOCAL_SUPPLIERS } = {}) {
+  if (!SC.stdCtlOn()) return null;
+  return ctlOfRun(suppliers, { local });
+}
+// Ghi quyết định vào thư mục lượt (ctl-std.json) cho `check --dir .` của agent và checkDir; null / không dùng được → xoá tệp.
+export function writeCtlRun(dir, ctlRun) { return SC.writeRunFile(dir, ctlRun?.std || null); }
 export async function prep(key, dir, reqData = {}, given = null, multi = null, io = {}) {
   const { doc: read = doc, allDocs: readAll = allDocs, supDir = path.join(ROOT, "cn"), local = !!process.env.GENBID_LOCAL_SUPPLIERS, memoDir = WEB_MEMO_DIR, today = new Date().toISOString().slice(0, 10) } = io;
   fs.mkdirSync(path.join(dir, "web"), { recursive: true });
@@ -3259,6 +3279,11 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
   if (SE.stdEngineOn()) ({ std, note: stdNote } = io.stdRun || await stdOfRun(all, { local, io: io.std }));
+  // Bản chuẩn BĐK cho `check` (việc C bước 2; cờ GENBID_STD_CTL, mặc định TẮT): io.ctlRun = quyết định của cả gói (answer); không có
+  // thì tự quyết khi cờ bật. Ghi ctl-std.json (lệnh check của agent + checkDir đọc); cờ tắt → không tệp, check y main.
+  let ctlRun = null;
+  if (SC.stdCtlOn()) ctlRun = io.ctlRun || await ctlOfRun(all, { local, io: io.ctl });
+  writeCtlRun(dir, ctlRun);
   // Xuất xứ: "Tất cả" (the web's default) and a request from Sync follow the HSMT: the G7 / G20 it requires, else every
   // origin (Khoa, 2026-11-04). Trung Quốc, G7, G20 or Khác chosen on the web stays.
   const fromHsmt = reqData.from === "sync" || originOfReq(reqData.origin) === "all", asked = fromHsmt ? "all" : originOfReq(reqData.origin);
@@ -3297,7 +3322,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // What of the HSMT text may be missing (hsmtGaps): a section of input.md and, after the run, the result's notes.
   const gaps = hsmtGaps({ hsmt, parts, notice, text });
   // cap: the size of this run, for check to hold an internet configuration to the power band (Khoa 18/11/2026, điều 2).
-  fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin, ...(cap ? { cap } : {}), ...(auto && GROUP_ORIGIN.has(origin) ? { basis: brand ? "brand" : "origin" } : {}), ...(multi ? { sized: true } : {}), ...(gaps.length ? { hsmtGaps: gaps.map((g) => g.why) } : {}), ...(std ? { std: true } : {}), ...(stdNote ? { stdNote } : {}) }), "utf8");
+  fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin, ...(cap ? { cap } : {}), ...(auto && GROUP_ORIGIN.has(origin) ? { basis: brand ? "brand" : "origin" } : {}), ...(multi ? { sized: true } : {}), ...(gaps.length ? { hsmtGaps: gaps.map((g) => g.why) } : {}), ...(std ? { std: true } : {}), ...(stdNote ? { stdNote } : {}), ...(ctlRun?.std ? { ctlStd: true } : {}), ...(ctlRun?.note ? { ctlNote: ctlRun.note } : {}) }), "utf8");
   // The analysis' technical lines, for check to list the ones no requirement covers (uncoveredSpecs).
   fs.writeFileSync(path.join(dir, "specs.json"), JSON.stringify((a?.technicalSpecs || []).map(({ item, requirement }) => ({ item, requirement }))), "utf8");
   // The requirements read last time, when the HSMT and Yêu cầu khác are the same (Khoa, 2026-11-02): Gợi ý lại only
@@ -4504,7 +4529,10 @@ function checkDir(dir, suppliers, added = [], origin) {
   const readWeb = (f) => { const p = path.join(dir, f); return p.startsWith(path.join(dir, "web")) && fs.existsSync(p) ? fs.readFileSync(p, "utf8") : null; };
   const hsmtText = fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8");
   const given = (result.configs || []).map((c) => ({ rank: c.rank, key: cfgKey(c), name: cfgName(c) }));
-  const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null });
+  // Bản chuẩn BĐK của lượt (prep ghi ctl-std.json khi cờ GENBID_STD_CTL bật và cổng cho dùng; việc C bước 2): không tệp = như main.
+  const ctlStd = SC.readRunFile(dir);
+  const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, ...(ctlStd ? { ctlStd } : {}) });
+  out.ctlStd = ctlStd;
   rankConfigs(out.result);
   noteDropped(given, out.result, out.problems);
   // The analysis' technical lines the requirements may have missed (Khoa, 2026-11-06), for the agent to read again.
@@ -7096,11 +7124,13 @@ async function answer(req, suppliers) {
     const found = await sizesFor(key, req.bidName), sizes = found.length > 1 ? found.slice(0, MAX_SIZES) : [null];
     // Bản chuẩn: MỘT quyết định cho cả gói, trước khi các cỡ máy chạy song song (buoc-5-truoc-khi-bat mục 2).
     const stdRun = await stdRunOf(suppliers);
+    // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định tắt → null): cũng MỘT quyết định cho cả gói.
+    const ctlRun = await ctlRunOf(suppliers);
     const runs = await Promise.all(sizes.map(async (size, i) => {
       const dir = size ? path.join(base, String(i + 1)) : base, tag = size ? `${key}-${i + 1}` : key;
       // Gợi ý lại reuses the requirements read last time for the same size (prep, requirements.json).
       const prevResult = size ? prev?.sizes?.find((x) => sameSize(x, size))?.result : prev?.sizes ? null : prev;
-      const info = await prep(key, dir, { ...req, prevResult }, suppliers, size && { size, sizes: found }, { stdRun });
+      const info = await prep(key, dir, { ...req, prevResult }, suppliers, size && { size, sizes: found }, { stdRun, ctlRun });
       const r = await runClaude(dir, agentInput(dir), "config");
       fs.writeFileSync(path.join(os.tmpdir(), `genbid-config-${tag}.log`), `${r.stdout || ""}
 ${r.stderr || ""}`, "utf8");
@@ -7125,7 +7155,7 @@ ${r.stderr || ""}`, "utf8");
         const opts = size ? { branch: `catalog/${key.toLowerCase()}-${i + 1}`, title: `Danh mục: bổ sung từ Gợi ý cấu hình ${key} (máy ${size.label})` } : {};
         const { added, records } = await addToCatalog(dir, key, all, opts).catch((e) => ({ added: [{ error: `Chưa bổ sung được vào danh mục: ${e.message}` }], records: [] }));
         all = [...all.filter((s) => !records.some((x) => x.id === s.id)), ...records];
-        const { result, problems, missing, uncovered } = checkDir(dir, all, added, info.origin);
+        const { result, problems, missing, uncovered, ctlStd } = checkDir(dir, all, added, info.origin);
         // Read guard (điều phối 2026-11-12): what the agent really read, from its log, and what of the HSMT no check
         // covers — notes on the result, never trusted from the agent.
         try {
@@ -7140,6 +7170,9 @@ ${r.stderr || ""}`, "utf8");
           // Bản chuẩn không dùng được / bỏ NCC (cờ GENBID_STD_ENGINE, prep stdOfRun): ghi rõ vào kết quả lượt.
           const sn = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")).stdNote : "";
           if (sn) cov.unshift(sn);
+          // Cờ GENBID_STD_CTL bật mà bản chuẩn BĐK không dùng được (prep ctlOfRun): ghi rõ, chấm như cũ.
+          const ctlNote = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")).ctlNote : "";
+          if (ctlNote) cov.unshift(ctlNote);
           result.notes = [...(result.notes || []), ...g.notes, ...cov];
           if (g.notes.length) console.log(`${key}${size ? ` máy ${size.label}` : ""}: CHỐT ĐỌC — ${g.notes.join(" | ")}`);
           if (cov.length) console.log(`${key}${size ? ` máy ${size.label}` : ""}: độ phủ yêu cầu — ${cov.length} ghi chú`);
@@ -7155,7 +7188,7 @@ ${r.stderr || ""}`, "utf8");
         // What Tìm NCC added to the last result of this size comes back (Khoa, 2026-11-12), with no agent.
         try {
           const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
-          const kept = keepFound(result, prevResult, { suppliers: all, origin: info.origin, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, readWeb: savedReader(),
+          const kept = keepFound(result, prevResult, { suppliers: all, origin: info.origin, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, readWeb: savedReader(), ctlStd,
             reqHash: (result.requirements || []).some((x) => x.unverified) ? "" : info.reqHash });
           if (kept.configs || kept.suppliers || kept.web) console.log(`${key}${size ? ` máy ${size.label}` : ""}: giữ lại từ Tìm NCC ${kept.configs} cấu hình, ${kept.suppliers} nhà cung cấp; từ internet ${kept.web || 0} cấu hình`);
         } catch (e) { console.log(`${key}: chưa giữ lại được kết quả Tìm NCC trước (${e.message})`); }
@@ -7459,7 +7492,7 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
   // A tender of several sizes: each size's suggestion with its own power (Gợi ý nhiều cỡ máy).
   const parts = whole.sizes ? whole.sizes.filter((x) => x.result).map((x) => ({ result: x.result, cap: x.cap, label: x.label, size: x })) : [{ result: whole, cap: Array.isArray(cap) ? null : cap }];
   const outs = [], all = withFound(suppliers, records);
-  let stdRun;
+  let stdRun, ctlRun;
   for (const part of parts) {
     const result = part.result, out = mergeFind(result, records, { cap: part.cap, origin: result.origin || whole.origin || origin });
     // The same object: out.checked is set below, after the push (it was lost in a copy, 2026-11-06).
@@ -7471,11 +7504,14 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
     if (out.created.length) {
       // MỘT quyết định cho mọi cỡ máy của gói, lập khi có cấu hình mới cần đối chiếu.
       if (stdRun === undefined) stdRun = await stdRunOf(all);
+      // Bản chuẩn BĐK (cờ GENBID_STD_CTL, mặc định tắt): cũng quyết LẠI trên danh sách có NCC vừa thêm, một lần cho mọi cỡ.
+      if (ctlRun === undefined) ctlRun = await ctlRunOf(all);
+      if (ctlRun?.note) console.log(`${key}: ${ctlRun.note}`);
       // N5 (soát #1305): quyết định lại ra đường cũ thì câu ghi chú vào kết quả của cỡ máy này (như stdNote của lượt Gợi ý), không
       // chỉ vào log. Cờ tắt: stdRun null, không ghi gì.
       // S4: câu lý do của cổng ở kết quả đã lưu được thay bằng câu của quyết định này (gỡ câu "đường cũ" cũ khi nay dùng được bản chuẩn).
       if (stdRun) result.notes = SE.withGateNote(result.notes, stdRun.note);
-      out.checked = await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun }).catch((e) => ({ error: e.message }));
+      out.checked = await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun, ctlRun }).catch((e) => ({ error: e.message }));
       result.notes.push(out.checked.error ? `Chưa đối chiếu được cấu hình mới với HSMT: ${out.checked.error}` : `Đã đối chiếu ${out.checked.checked} cấu hình mới với ${result.requirements.length} yêu cầu của HSMT${out.checked.problems ? `, ${out.checked.problems} điểm chưa khớp nguồn` : ""}.`);
       // Read guard of the check run (catalog parts read whole, a run stopped half-way).
       for (const n of out.checked.readNotes || []) result.notes.push(`Đối chiếu cấu hình Tìm NCC: ${n}`);
@@ -7493,8 +7529,10 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
 // io: { stdRun } = quyết định bản chuẩn của lượt (cùng quyết định với prep của lượt đó, mục 2 buoc-5-truoc-khi-bat; null / cờ tắt =
 // đường cũ như main), { hsmtTextOf, catalogMd } để test thay.
 export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing = null, io = {}) {
-  const { stdRun = null, hsmtTextOf: readHsmt = hsmtTextOf, catalogMd: catalogOf = catalogMd } = io;
+  const { stdRun = null, ctlRun = null, hsmtTextOf: readHsmt = hsmtTextOf, catalogMd: catalogOf = catalogMd } = io;
   const std = SE.stdEngineOn() && stdRun?.std ? stdRun.std : null;
+  // Bản chuẩn BĐK (việc C bước 2): cùng tệp ctl-std.json như lượt Gợi ý, cho `check --dir .` của agent và mergeChecked.
+  const ctlStd = SC.stdCtlOn() && ctlRun?.std ? ctlRun.std : null;
   const mine = (result.configs || []).filter((c) => ranks.includes(c.rank) && c.engine?.model);
   if (!mine.length) return { checked: 0 };
   if (!result.requirements?.length) throw new Error("gợi ý trước không có danh sách yêu cầu");
@@ -7511,6 +7549,7 @@ export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing
     fs.writeFileSync(path.join(dir, "read-order.json"), JSON.stringify(catFiles), "utf8");
     if (ctlMd) fs.writeFileSync(path.join(dir, "controllers.md"), ctlMd, "utf8");
     fs.writeFileSync(path.join(dir, "suppliers.json"), JSON.stringify(suppliers), "utf8");
+    SC.writeRunFile(dir, ctlStd);
     fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin: result.origin || "all", ...(result.originBasis ? { basis: result.originBasis } : {}) }), "utf8");
     fs.writeFileSync(path.join(dir, "result.json"), JSON.stringify({ requirements: result.requirements, configs: mine.map(({ checks, ...c }) => ({ ...c, checks: [] })) }, null, 1), "utf8");
     fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "check-prompt.md"), "utf8").replace("<check>", `node "${SCRIPT}" check --dir .`) + formulasMd(), "utf8");
@@ -7521,7 +7560,7 @@ export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing
     // A run stopped half-way: its checks are not taken (the configurations stay "chưa đối chiếu").
     if (RG.stoppedNote(g.end, r.error?.message || "")) return { checked: 0, problems: 0, readNotes: g.notes };
     const got = JSON.parse(fs.readFileSync(path.join(dir, "result.json"), "utf8"));
-    return { ...mergeChecked(result, got, { hsmtText: text, suppliers, origin: result.origin }), readNotes: g.notes };
+    return { ...mergeChecked(result, got, { hsmtText: text, suppliers, origin: result.origin, ctlStd }), readNotes: g.notes };
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
 // `byCode` marks a requirement / check the CODE wrote (its source is the code's rule, not a quote), so check() does
@@ -7532,7 +7571,7 @@ export function stripAgentCodeFlags(list) {
 }
 // The agent's checks (and controller) for the configurations of `got`, verified by check() and put back by rank.
 // Only checks and the controller are taken: the engine, alternator, genset and suppliers stay as the code made them.
-export function mergeChecked(result, got, { hsmtText, suppliers, origin }) {
+export function mergeChecked(result, got, { hsmtText, suppliers, origin, ctlStd = null }) {
   const byRank = new Map((result.configs || []).map((c) => [c.rank, c]));
   const sub = { requirements: JSON.parse(JSON.stringify(result.requirements || [])), configs: [] };
   for (const g of got.configs || []) {
@@ -7541,7 +7580,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin }) {
     sub.configs.push({ ...JSON.parse(JSON.stringify(c)), checks: stripAgentCodeFlags(g.checks),...(g.controller?.model ? { controller: g.controller } : {}) });
   }
   if (!sub.configs.length) return { checked: 0, problems: 0 };
-  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis });
+  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis, ...(ctlStd ? { ctlStd } : {}) });
   let checked = 0;
   for (const c of done.configs) {
     const old = byRank.get(c.rank);
@@ -7563,7 +7602,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin }) {
 // marked keptFind and is outside the 2-per-make limit of rankConfigs. When the requirements differ from the last run's,
 // the kept configuration says its checks are of the last reading of the HSMT; none is made "met" for it. A second run
 // adds nothing twice. Returns { configs, suppliers, dropped } and changes `result` only when something comes back.
-export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText = "", readWeb = () => null, basis, sized = false, cap = null, reqHash = "" } = {}) {
+export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText = "", readWeb = () => null, basis, sized = false, cap = null, reqHash = "", ctlStd = null } = {}) {
   suppliers = usableSuppliers(suppliers);
   const out = { configs: 0, suppliers: 0, dropped: [] };
   const oldCfgs = (prevResult?.configs || []).filter((c) => c && c.engine?.model);
@@ -7653,7 +7692,8 @@ export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText
   if (keep.length || webKeep.length) {
     const all = [...keep, ...webKeep], web = new Set(webKeep.map((x) => x.rank));
     const sub = { requirements: JSON.parse(JSON.stringify(result.requirements || [])), configs: all };
-    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap });
+    // ctlStd: bản chuẩn BĐK của CÙNG lượt (checkDir, việc C bước 2) để cấu hình giữ lại được chấm cùng thước; null = như main.
+    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap, ...(ctlStd ? { ctlStd } : {}) });
     for (const k of all) if (!done.configs.some((c) => c.rank === k.rank)) out.dropped.push(`cấu hình ${k.engine.model}: bị bỏ khi kiểm lại theo luật của lượt này`);
     for (const c of done.configs) {
       if (web.has(c.rank)) {
