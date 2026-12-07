@@ -1,34 +1,26 @@
 ---
 name: vercel-sandbox
-description: "Bot dự phòng trong Vercel Sandbox: chạy theo nhu cầu khi máy Windows tắt; quyết định của Khoa, cách vận hành, Gemini, việc chưa thử (17/11/2026)"
+description: "Bot dự phòng trong Vercel Sandbox: chạy theo nhu cầu khi máy Windows tắt; quyết định của Khoa, cách vận hành, mở sandbox đọc log không cần hỏi (01/12)"
 metadata:
   node_type: memory
   type: project
   originSessionId: 002f765c-d667-4ca2-b611-252cd3c8bf93
-  modified: 2026-11-19T10:37:10.673Z
+  modified: 2026-12-07T12:51:22.818Z
 ---
 
-Bot GenBid dự phòng chạy trong Vercel Sandbox `genbid-bot` (project genset-pro-web, sin1, image `vercel/sandbox/ubuntu`, persistent). Chi tiết kỹ thuật và bẫy: `bot/sandbox/README.md`. Mã bật/dừng: `web/api/_sandbox.js`, `_wake.js`.
+Bot GenBid dự phòng chạy trong Vercel Sandbox `genbid-bot` (project genset-pro-web, sin1, persistent). Chi tiết kỹ thuật, bẫy: `bot/sandbox/README.md`. Mã bật / dừng: `web/api/_sandbox.js`, `_wake.js`.
 
 **Khoa quyết (17/11/2026):**
-- Chạy THEO NHU CẦU, không 24/7: web có yêu cầu mà không máy Windows nào có nhịp tim 1 phút → web tự bật sandbox (hàm Vercel, OIDC, không token). Rảnh 5 phút hoặc máy Windows bật lại (và sandbox không làm dở) → web dừng. Tắt bằng xoá biến Vercel `SANDBOX_WAKE`.
-- Mốc thời gian (Khoa 17/11 tối, #876 #884): máy im 1 phút = tắt (trước 3 phút; bot ghi nhịp tim ~30 s); trang nhắc đánh thức mỗi 30 s (trước 2 phút); sandbox rảnh 5 phút thì dừng (trước 20 phút).
-- Tắt / bật bot Windows: skill `/tat-bot`, `/bat-bot` (chỉ qua tác vụ "GenBid Bot", xem [[bot-ops]]).
-- Mọi máy Windows ghi chung `botstatus/pc` (KHOAMINIPC, KayenGram): một máy còn bật là sandbox không thức. Máy bản bot cũ ghi tim ~1 phút → web có thể tưởng tắt và bật sandbox thừa: cập nhật bằng `/update-bot`. Sandbox rảnh 5 phút tính từ việc CUỐI (`sandboxbusy`), không từ lúc bật. Máy Windows chỉ nhận việc khi tim sandbox im 2 phút.
-- KHÔNG dùng GitHub Actions cho sandbox (repo private lại từ 01/12, 2.000 phút/tháng; 17/11 Actions còn bị chặn vì thanh toán). Đã bỏ workflow `sandbox-ensure.yml`.
-- Snapshot giữ 5 năm (Khoa 17/11 tối, trước 1 năm; nối lại < 1 giây; mọi thứ đã cài + đăng nhập còn nguyên). Cache OCR đối chiếu HSDT (`Downloads/GenBid-HSDT/.ocr-cache`) không bao giờ xoá, mọi máy (Khoa 17/11). Pro: snapshot $0.08/GB-tháng, không có phần miễn phí; đĩa sandbox 64 GB.
-- Sync theo lịch khi mọi máy Windows tắt (Khoa 18/11/2026): Vercel Cron (KHÔNG dùng Actions) gọi `web/api/cron.js` lúc 10:10 / 14:10 / 18:10 giờ VN, thứ Hai–thứ Sáu, đánh thức sandbox; cần biến Vercel `CRON_SECRET` do Khoa đặt. Chi tiết `bot/sandbox/README.md`.
-- Bot sandbox trả bằng gói tháng: biến Vercel `CLAUDE_CODE_OAUTH_TOKEN` (Khoa đặt).
-- Gemini cho bản dịch: cách 2 = đăng nhập Google như máy Windows, KHÔNG dùng API key. Chép `~/.gemini/oauth_creds.json` không được (agy Windows giữ đăng nhập trong Credential Manager); Khoa đăng nhập agy MỘT LẦN trong sandbox (`vercel sandbox connect genbid-bot --project genset-pro-web --scope khoanguyenminh6868-3812`, chạy `~/.local/bin/agy`). Snapshot hết hạn / xoá sandbox thì phải đăng nhập lại.
+- Chạy THEO NHU CẦU, không 24/7: web có yêu cầu mà không máy Windows nào có nhịp tim 1 phút → web tự bật sandbox (hàm Vercel, OIDC). Rảnh 5 phút (tính từ việc CUỐI, `sandboxbusy`) hoặc máy Windows bật lại → web dừng. Tắt bằng xoá biến Vercel `SANDBOX_WAKE`. Trang nhắc đánh thức mỗi 30 s. Máy Windows chỉ nhận việc khi tim sandbox im 2 phút (giữ mốc này).
+- Mọi máy Windows ghi chung `botstatus/pc`; máy bản bot cũ ghi tim chậm → web bật sandbox thừa: cập nhật bằng `/update-bot`.
+- KHÔNG dùng GitHub Actions cho sandbox (tốn phút, [[repo-public-khong-hoi]]). Sync theo lịch khi mọi máy tắt: Vercel Cron gọi `web/api/cron.js` 10:10 / 14:10 / 18:10 giờ VN, thứ Hai–thứ Sáu (Khoa 18/11; biến `CRON_SECRET` Khoa đặt).
+- Snapshot giữ 5 năm; cache OCR đối chiếu HSDT (`Downloads/GenBid-HSDT/.ocr-cache`) không bao giờ xoá, mọi máy.
+- Bot sandbox trả bằng gói tháng (`CLAUDE_CODE_OAUTH_TOKEN`, Khoa đặt). Gemini cho bản dịch: đăng nhập Google (agy) MỘT LẦN trong sandbox, không dùng API key; snapshot hết hạn thì đăng nhập lại.
+- Claude không đặt / xoá token: Khoa tự làm. Khoa 17/11: không cần xoá secret GitHub / `GEMINI_OAUTH_CREDS`, thu hồi token, Repair KayenGram, bấm lại Gợi ý IB2600612866; Khoa 19/11 bỏ việc chạy thử Tìm thông số trên sandbox: đừng nhắc lại.
+- Không ghi trạng thái tạm (bot máy nào bật / tắt) vào sổ hay bộ nhớ.
 
-**Why:** máy Windows tắt thì yêu cầu trên web treo; chạy 24/7 tốn tiền Vercel; Actions tốn phút / hay bị chặn.
+**Mở sandbox tự do** (Khoa 01/12/2026: "Anh cho em mở sandbox bất cứ lúc nào"): cần log / kiểm trạng thái thì cứ nối vào, không hỏi. Lệnh: `vercel sandbox exec genbid-bot --project genset-pro-web --scope team_8zB3fhM5zT83PRiLbjpUAWQw -- bash -lc '…'` (slug `khoanguyenminh6868-3812` ở `--scope` trả 403 với lệnh sandbox). Log ở `$HOME/genset-pro/genbid-bot-logs/` (`bot-YYYY-MM.log` giờ UTC, `run-*.log`, `sandbox.out`). Log hàm Vercel: `vercel logs --project genset-pro-web --scope khoanguyenminh6868-3812 --since … --json`. Vẫn KHÔNG `stop` khi bot sandbox đang làm dở (kiểm `running` ở `/api/requests?kind=bots`).
 
-**How to apply:**
-- Thử sandbox: tạm dừng bot Windows (đừng dừng giữa lượt), chờ > 3 phút rồi Khoa bấm yêu cầu trên web; xem log qua Vercel MCP `run_session_command` (`$HOME/genset-pro/genbid-bot-logs/sandbox.out`). Đừng `stop_session` khi bot sandbox đang làm (kiểm `running` ở `/api/requests?kind=bots`).
-- Sửa `bot/genbid-hsmt/*` thì bot sandbox tự lấy khi khởi động lại (up() kéo main trước khi chạy start-bot.sh); bot đang chạy giữ mã cũ.
-- Đã thử thật đạt (17/11): Sync, tải HSMT qua Agent/Wine, đăng tệp, Phân tích, dịch, OCR, .doc, Gợi ý cấu hình, Gợi ý giá, Đối chiếu HSDT/TLKT, Tạo HSDT, nút Lấy tệp bấm trực tiếp (Khoa báo), nhường việc khi máy Windows bật lại, tự dừng. Dịch qua Gemini (agy) đã đạt 17/11 14:39 (IB2600612866, gemini-3.8-flash-medium, 53 s). Tìm thông số NCC: Khoa đã đặt `FIRECRAWL_KEY` trên Vercel (19/11) và bảo bỏ việc chạy thử, không theo dõi nữa (chưa ai chạy thử trên Sandbox).
-- Sổ tiền API chung (17/11): mỗi máy vẫn sổ riêng; web cộng qua `botstatus/api-<máy>` và trả `apiOthers` (`.genbid-api-others.json`). Chi tiết `bot/sandbox/README.md`.
-- Không ghi trạng thái tạm (bot máy nào đang bật / tắt) vào sổ điều phối hay bộ nhớ (Khoa 17/11).
-- Claude không được đặt / xoá token: Khoa tự làm. Khoa 17/11 tối: KHÔNG cần xoá 7 secret GitHub / biến `GEMINI_OAUTH_CREDS` hay thu hồi token Vercel / PAT, không cần cập nhật + Repair KayenGram, không bấm lại Gợi ý IB2600612866, giữ mốc nhường 2 phút: đừng nhắc lại.
+**How to apply:** thử sandbox: tạm dừng bot Windows (không dừng giữa lượt), chờ > 3 phút rồi Khoa bấm yêu cầu. Sửa `bot/genbid-hsmt/*` thì sandbox tự lấy main khi khởi động lại; bot đang chạy giữ mã cũ. Sổ tiền API: mỗi máy sổ riêng, web cộng qua `botstatus/api-<máy>`.
 
-Liên quan: [[bot-ops]], [[git-workflow]], [[repo-public-khong-hoi]].
+Liên quan: [[bot-ops]], [[git-workflow]].
