@@ -1,0 +1,97 @@
+lop	doc	truong	mat_them	gia_tri	nguon	ids	giai_thich
+ban-chuan	alternator:SC314G300D7	insulation	mất	"H 级"	senci-jiangsu n113 b11	senci-jiangsu	I1 chu-class "H 级" -> H
+ban-chuan	alternator:SC314G300D7	insulation	thêm	"H"	senci-jiangsu n113 b11	senci-jiangsu	I1 chu-class "H 级" -> H
+ban-chuan	engine:4B39G11	power_kwm	mất	{"figure": 26, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4B39G11	power_kwm	thêm	{"kwm": 26, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4B39G12	power_kwm	mất	{"figure": 36, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4B39G12	power_kwm	thêm	{"kwm": 36, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4B39G2	power_kwm	mất	{"figure": 33, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4B39G2	power_kwm	thêm	{"kwm": 33, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4BT39G2	power_kwm	mất	{"figure": 44, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4BT39G2	power_kwm	thêm	{"kwm": 44, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4BTA39G11	power_kwm	mất	{"figure": 90, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4BTA39G11	power_kwm	thêm	{"kwm": 90, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4BTA39G2	power_kwm	mất	{"figure": 66, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:4BTA39G2	power_kwm	thêm	{"kwm": 66, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BT59G2	power_kwm	mất	{"figure": 110, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BT59G2	power_kwm	thêm	{"kwm": 110, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BTA59G2	power_kwm	mất	{"figure": 132, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BTA59G2	power_kwm	thêm	{"kwm": 132, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BTAA59G12	power_kwm	mất	{"kwm": 140, "rating": null, "rpm": null}	eastern-lion-fuan n108 b7	eastern-lion-fuan,mamo-power	gop: muc kWm san co cua NCC khac cung so voi muc xinhengxin moi thanh kWm; ids them xinhengxin-fujian, khong mat so
+ban-chuan	engine:6BTAA59G12	power_kwm	mất	{"figure": 140, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BTAA59G12	power_kwm	thêm	{"kwm": 140, "rating": null, "rpm": null}	eastern-lion-fuan n108 b7	eastern-lion-fuan,mamo-power,xinhengxin-fujian	gop: muc kWm san co cua NCC khac cung so voi muc xinhengxin moi thanh kWm; ids them xinhengxin-fujian, khong mat so
+ban-chuan	engine:6BTAA59G2	power_kwm	mất	{"figure": 145, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6BTAA59G2	power_kwm	thêm	{"kwm": 145, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6CTA83G1	power_kwm	mất	{"figure": 187, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6CTA83G1	power_kwm	thêm	{"kwm": 187, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6CTAA83G2	power_kwm	mất	{"figure": 210, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6CTAA83G2	power_kwm	thêm	{"kwm": 210, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6CTAA83G9	power_kwm	mất	{"figure": 263, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6CTAA83G9	power_kwm	thêm	{"kwm": 263, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA89G2	power_kwm	mất	{"figure": 258, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA89G2	power_kwm	thêm	{"kwm": 258, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA89G3	power_kwm	mất	{"figure": 282, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA89G3	power_kwm	thêm	{"kwm": 282, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA95G1	power_kwm	mất	{"figure": 310, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA95G1	power_kwm	thêm	{"kwm": 310, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA95G3	power_kwm	mất	{"figure": 290, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6LTAA95G3	power_kwm	thêm	{"kwm": 290, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6ZTAA13G2	power_kwm	mất	{"figure": 415, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6ZTAA13G2	power_kwm	thêm	{"kwm": 415, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6ZTAA13G3	power_kwm	mất	{"figure": 380, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6ZTAA13G3	power_kwm	thêm	{"kwm": 380, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6ZTAA13G4	power_kwm	mất	{"figure": 415, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:6ZTAA13G4	power_kwm	thêm	{"kwm": 415, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KT38G	power_kwm	mất	{"figure": 747, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KT38G	power_kwm	thêm	{"kwm": 747, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G2	power_kwm	mất	{"figure": 448, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G2	power_kwm	mất	{"kwm": 448, "rating": null, "rpm": null}	hosem-power n123 b22	hosem-power	gop: muc kWm san co cua NCC khac cung so voi muc xinhengxin moi thanh kWm; ids them xinhengxin-fujian, khong mat so
+ban-chuan	engine:KTA19G2	power_kwm	thêm	{"kwm": 448, "rating": null, "rpm": null}	hosem-power n123 b22	hosem-power,xinhengxin-fujian	gop: muc kWm san co cua NCC khac cung so voi muc xinhengxin moi thanh kWm; ids them xinhengxin-fujian, khong mat so
+ban-chuan	engine:KTA19G3	power_kwm	mất	{"figure": 511, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G3	power_kwm	thêm	{"kwm": 511, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G3A	power_kwm	mất	{"figure": 563, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G3A	power_kwm	thêm	{"kwm": 563, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G4	power_kwm	mất	{"figure": 563, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA19G4	power_kwm	thêm	{"kwm": 563, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G1	power_kwm	mất	{"figure": 847, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G1	power_kwm	thêm	{"kwm": 847, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G2	power_kwm	mất	{"figure": 895, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G2	power_kwm	thêm	{"kwm": 895, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G2A	power_kwm	mất	{"figure": 1007, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G2A	power_kwm	thêm	{"kwm": 1007, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G2B	power_kwm	mất	{"figure": 920, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G2B	power_kwm	thêm	{"kwm": 920, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G4	power_kwm	mất	{"figure": 1112, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G4	power_kwm	thêm	{"kwm": 1112, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G9	power_kwm	mất	{"figure": 1220, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA38G9	power_kwm	mất	{"kwm": 1220, "rating": null, "rpm": null}	bobig-power n101 b0	bobig-power	gop: muc kWm san co cua NCC khac cung so voi muc xinhengxin moi thanh kWm; ids them xinhengxin-fujian, khong mat so
+ban-chuan	engine:KTA38G9	power_kwm	thêm	{"kwm": 1220, "rating": null, "rpm": null}	bobig-power n101 b0	bobig-power,xinhengxin-fujian	gop: muc kWm san co cua NCC khac cung so voi muc xinhengxin moi thanh kWm; ids them xinhengxin-fujian, khong mat so
+ban-chuan	engine:KTA50G3	power_kwm	mất	{"figure": 1560, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTA50G3	power_kwm	thêm	{"kwm": 1560, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTAA19G5	power_kwm	mất	{"figure": 605, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTAA19G5	power_kwm	thêm	{"kwm": 605, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTAA19G6A	power_kwm	mất	{"figure": 664, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:KTAA19G6A	power_kwm	thêm	{"kwm": 664, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:NTA855G1	power_kwm	mất	{"figure": 317, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:NTA855G1	power_kwm	thêm	{"kwm": 317, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:NTA855G1B	power_kwm	mất	{"figure": 347, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:NTA855G1B	power_kwm	thêm	{"kwm": 347, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:NTA855G3	power_kwm	mất	{"figure": 399, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:NTA855G3	power_kwm	thêm	{"kwm": 399, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G11	power_kwm	mất	{"figure": 563, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G11	power_kwm	thêm	{"kwm": 563, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G2	power_kwm	mất	{"figure": 449, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G2	power_kwm	thêm	{"kwm": 449, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G3	power_kwm	mất	{"figure": 500, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G3	power_kwm	thêm	{"kwm": 500, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G5	power_kwm	mất	{"figure": 500, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:QSZ13G5	power_kwm	thêm	{"kwm": 500, "rating": null, "rpm": null}	xinhengxin-fujian n105 b4	xinhengxin-fujian	P1 ngoai-le-don-vi-bang: figure -> kwm cung so
+ban-chuan	engine:WP23D33E200	aspiration	mất	"Supercharged non-intercooled"	longkai-power n1124 b250	longkai-power	A3 same.turbo; gop voi muc turbo cua shanhua n1005 (ids 1 -> 2), raw dai dien doi sang chu longkai
+ban-chuan	engine:WP23D33E200	aspiration	mất	"turbo"	shanhua n1005 b24	shanhua	A3 same.turbo; gop voi muc turbo cua shanhua n1005 (ids 1 -> 2), raw dai dien doi sang chu longkai
+ban-chuan	engine:WP23D33E200	aspiration	thêm	"turbo"	longkai-power n1124 b250	longkai-power,shanhua	A3 same.turbo; gop voi muc turbo cua shanhua n1005 (ids 1 -> 2), raw dai dien doi sang chu longkai
+danh-muc	Y4105D / TG41YD	power	doi	P 38/30 S 34/33 -> P 38/30 S ·/33	tecgen-fujian n127 b24	tecgen-fujian	droppowerunit standby kVA 34; nguon "| Standby Power | 28kW / 34kVA | 33kW / 34kVA", n130 ghi 33kW / 41kVA
+danh-muc	TGI184S30 / TG41YD	power	doi	P 38/30 S 34/33 -> P 38/30 S ·/33	tecgen-fujian n127 b24	tecgen-fujian	droppowerunit standby kVA 34; nguon "| Standby Power | 28kW / 34kVA | 33kW / 34kVA", n130 ghi 33kW / 41kVA
+danh-muc	Y4105D / TG41YDS	power	doi	P 38/30 S 34/33 -> P 38/30 S ·/33	tecgen-fujian n127 b24	tecgen-fujian	droppowerunit standby kVA 34; nguon "| Standby Power | 28kW / 34kVA | 33kW / 34kVA", n130 ghi 33kW / 41kVA
+danh-muc	TGI184S30 / TG41YDS	power	doi	P 38/30 S 34/33 -> P 38/30 S ·/33	tecgen-fujian n127 b24	tecgen-fujian	droppowerunit standby kVA 34; nguon "| Standby Power | 28kW / 34kVA | 33kW / 34kVA", n130 ghi 33kW / 41kVA
+vi-pham	genset:TG41YD	power	mất (sai nham-muc)	{"rating":"standby","kva":34,"kw":33,"hz":50}	tecgen-fujian n127 b24	tecgen-fujian	het sai nham-muc do bo standby kVA
+vi-pham	genset:TG41YDS	power	mất (sai nham-muc)	{"rating":"standby","kva":34,"kw":33,"hz":50}	tecgen-fujian n127 b24	tecgen-fujian	het sai nham-muc do bo standby kVA
