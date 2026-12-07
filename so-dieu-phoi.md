@@ -4,16 +4,17 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 18:50Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 19:20Z UTC)
 
-main = f14e87bd (#1333; #1344, #1329 8a74b518 cờ STD BẬT, #1330, #1336). Publish 8a74b518 thành công. Bot máy KHÔNG chạy (tác vụ Ready, không tự bật).
+main = dde43bb9 (#1342 dọn BĐK; #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Bot máy KHÔNG chạy (tác vụ Ready, không tự bật).
 
-PR MỞ:
-- #1342 dọn BĐK: soát ĐẠT (soat-1342.md) → update-branch b0c0fa1a, chờ CI → merge → đóng tác giả `…Mqxr8ZuCiKA6Va3Mv`. Sau đó: tờ DSE hai cột.
-- #1338 C bước 1: soát KHÔNG ĐẠT (Q4 mất mức "dừng máy" ở 3 đường, soat-1338.md) → tác giả `session_011tAj4RV2P3Gjg37EYhSqFK` sửa → soát lại. Sau bản đầu → B4.
-- #1339: phiên điều tra đã sửa (48db71f3) → soát lại `session_011tAj4QuSn1mqtJhA2Rm2d4`. #1340 soát ĐẠT, phiên điều tra đo lại top 30 trên cd4ec0bc (~19:25Z), chờ Khoa 8M21. #1337 merge sau cùng.
-- #1343 GP-CGM: soát ĐẠT; đo `session_011tAj4S1nYn1Trv8ocahCqL` → tự đếm TSV → merge. Sau merge: PR bổ sung 19 ô trống.
-- Codex datasheet: 74 / 510, tự chạy tiếp 18:57Z.
+PR / VIỆC MỞ:
+- #1338 C bước 1: đã sửa Q4 (af7c3102) → soát lại `session_011tAj4Nefj2KNyn8jmCW6or` → merge. Tác giả `…RV2P3Gjg37EYhSqFK`. Sau bản đầu → B4.
+- #1339: soát lần 2 KHÔNG ĐẠT (soat-1339-lan2.md: "1,500 rpm", "≈ / ~", "từ X") → đã nhắn phiên điều tra sửa → soát lại.
+- #1340: soát ĐẠT; đo lại trên cd4ec0bc xong (27 lượt; 3 lượt 6M31 hết; pr4.md) → chờ Khoa 8M21, rồi merge. #1337 merge sau cùng.
+- #1343 GP-CGM: soát ĐẠT; đo `session_011tAj4S1nYn1Trv8ocahCqL` → tự đếm → merge. Sau merge: PR bổ sung 19 ô trống.
+- Tờ DSE hai cột: `session_011tAj4Pxv6sdXBVdhHU6LNn` → PR → soát.
+- Codex datasheet: 316 / 510 lúc 19:18Z. Xong lô → giao phiên TRÊN MÁY kiểm từng tờ + nạp cn/ (hãng có hồ sơ trước).
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 30 phút.
 
