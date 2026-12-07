@@ -27,8 +27,8 @@ Tệp: `setup-sandbox.sh` (Wine + VNeGP Agent bản Windows, Chrome, pwsh, Claud
   24/11/2026) là khoá dự phòng của tài khoản Firecrawl khác: chỉ dùng khi khoá chính trả 402 (hết credit).
 - Cờ `GENBID_STD_ENGINE` (Gợi ý cấu hình đọc bản chuẩn, bước 5; soát #1299 A5): sandbox chạy cùng `config-bot.mjs` với máy
   Windows nên phải cùng cờ, kẻo cùng gói ra kết quả khác tuỳ máy. `_sandbox.js botEnv` truyền biến Vercel cùng tên khi có;
-  `start-bot.sh` mặc định `0` = TẮT (như máy Windows chưa đặt biến người dùng). Bật cờ ở máy Windows thì đặt cả biến Vercel
-  `GENBID_STD_ENGINE=1` (chưa ai đặt; bật là việc của Khoa). `start-bot.sh` mới chạy từ lần khởi động sandbox sau (mục dưới).
+  cờ MẶC ĐỊNH BẬT trong mã (Khoa 07/12/2026), `start-bot.sh` không ép giá trị. Tắt khẩn cấp: đặt biến
+  `GENBID_STD_ENGINE=0` ở CẢ máy Windows (biến người dùng, restart bot) và Vercel; chỉ `"0"` là tắt, không đặt / khác = bật. `start-bot.sh` mới chạy từ lần khởi động sandbox sau (mục dưới).
   Đổi biến Vercel chỉ có hiệu lực sau lần deploy kế tiếp của web: cần một commit mới đụng `web/`.
   Bot sandbox ĐANG chạy giữ giá trị cờ cũ tới lần khởi động sau (soát #1305 N6).
 - Gemini cho bản dịch (Khoa 17/11): `start-bot.sh` cài `agy` nếu chưa có. Đăng nhập Google MỘT LẦN trong sandbox (đang chạy):

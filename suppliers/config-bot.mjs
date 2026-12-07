@@ -2219,8 +2219,8 @@ function twinFacts(e, ef, facts) {
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
-  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null =
-  // như main. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
+  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
+  // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
   suppliers = usableSuppliers(suppliers);
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
@@ -3156,7 +3156,7 @@ export async function rowFlagsOf(read) {
     throw new Error("chưa có doc");
   } catch (e) { console.error(`CẢNH BÁO: không đọc được rowflags/current (${e?.message || e}): tự tính cờ dòng`); return null; }
 }
-// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE=1). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
+// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE bật: mặc định; "0" = tắt). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
 // lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
 // hạn mà lệch, KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn: K4, Khoa 01/12/2026). `io` thay mọi lần
 // gọi mạng (test). → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
@@ -3211,8 +3211,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const cap = multi ? multi.size.cap : capacity([reqData.bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
   let all = suppliers.map((d) => d.data);
   const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
-  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE=1, MẶC ĐỊNH TẮT; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
-  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt: std null, y như main.
+  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE, MẶC ĐỊNH BẬT từ 07/12/2026, "0" = tắt; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
+  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt ("0"): std null, đường cũ.
   // io.stdRun: quyết định của cả gói (answer / find gọi stdRunOf MỘT lần rồi truyền cho mọi cỡ máy, mục 2); không có thì tự quyết
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
