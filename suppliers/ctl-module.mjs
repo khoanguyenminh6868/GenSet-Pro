@@ -176,10 +176,16 @@ export function commWords(x, ctlFacts = []) {
 }
 // The agent's own answer, kept once before the code changes a part; restored when check runs again (idempotent).
 const CODE_FIELDS = ["status", "offered", "note", "sourceQuote", "factSrc"];
-function stash(x) { if (!x.codeWas) x.codeWas = Object.fromEntries(CODE_FIELDS.map((k) => [k, x[k] ?? null])); }
+export function stash(x) { if (!x.codeWas) x.codeWas = Object.fromEntries(CODE_FIELDS.map((k) => [k, x[k] ?? null])); }
+// Phần chấm theo bản chuẩn BĐK (ctl-req.mjs, `ctlStd`): code đặt "cần xác nhận" (x.confirm) và gỡ cờ `unverified` của agent
+// (`codeWas.unverifiedWas`): trả lại cả hai.
 export function commRestore(x) {
-  if (x?.codeWas) { for (const k of CODE_FIELDS) { if (x.codeWas[k] == null) delete x[k]; else x[k] = x.codeWas[k]; } }
-  for (const k of ["codeWas", "viaModule", "wordsMissing", "alsoQuotes", "bmsVia", "moduleNote", "ctlOption"]) delete x?.[k];
+  if (x?.codeWas) {
+    for (const k of CODE_FIELDS) { if (x.codeWas[k] == null) delete x[k]; else x[k] = x.codeWas[k]; }
+    if (x.ctlStd) delete x.confirm;
+    if (x.codeWas.unverifiedWas) x.unverified = true;
+  }
+  for (const k of ["codeWas", "viaModule", "wordsMissing", "alsoQuotes", "bmsVia", "moduleNote", "ctlOption", "ctlStd"]) delete x?.[k];
 }
 
 // Chức năng manual ghi là TUỲ CHỌN / tuỳ cấu hình (bdk-manual-2, Khoa 21/11/2026: chỉ chấm đạt phần có sẵn, tuỳ chọn → "cần

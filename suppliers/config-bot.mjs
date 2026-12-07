@@ -43,6 +43,7 @@ import { useBot as rowFlagsUse, blockedRows, lineKey } from "./row-flags-lib.mjs
 import * as ET from "./engine-traits.mjs";
 import { variantFamily } from "./engine-variant.mjs";
 import * as CM from "./ctl-module.mjs";
+import * as CR from "./ctl-req.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
 
@@ -891,8 +892,30 @@ export function controllerSheetFacts(s, t) {
   // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
   // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
   let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
+  // A key of the panel limited by a tail (bdk-don-1324, soát #1324 lần 2): "| Close | Control close" … "| (unavailable | for" +
+  // "HGM9620)", "| Close | Press this key to control breaker close under manual mode." + "(only suit for HGM7110N)". The tail
+  // is on its own line(s) after the key's row, so the rows of that key (from its "| Key | …" row to the line before the tail)
+  // drop the models "unavailable for" names / keep only the models "only suit for" names. Its twin key right after it ("| Open
+  // | Control open" after "Close": the same key and text with close ↔ open) that has no tail of its own takes the same limit:
+  // the layout left one tail for the pair. The tail line itself stays as before. A row keeps its models when the limit would
+  // leave it none.
+  const TAIL = /\((unavailable|not available|only suit|only suitable|only available) for\s+([^()]+)\)\s*$/i;
+  const flat = (x) => x.replace(/\s*\|\s*/g, " ").replace(/\s+/g, " ").trim();
+  const swap = (x) => x.toLowerCase().replace(/\b(close|open)\b/g, (w) => (w === "close" ? "open" : "close"));
+  let key = null, limited = null;
+  const limit = (a, b, lim) => {
+    const keep = (x) => (lim.only ? lim.models.includes(x.model) : !lim.models.includes(x.model));
+    for (const ln of new Set(out.slice(a, b).map((x) => x.f.line))) {
+      if (!out.slice(a, b).some((x) => x.f.line === ln && keep(x))) continue;
+      for (let j = b - 1; j >= a; j--) if (out[j].f.line === ln && !keep(out[j])) { out.splice(j, 1); b--; if (lastOut && lastOut.from > j) lastOut.from--; }
+    }
+  };
+  const endKey = () => { if (key?.twin && !key.tailed) limit(key.from, out.length, key.twin); key = null; };
   for (const [i, line] of t.rows.entries()) {
     const bare = line.replace(/^[|\s]+/, "");
+    const keyRow = /^\|\s*[A-Z][^|]{0,30}?\s*\|\s*\S/.test(line);
+    // The key's rows go on while a line begins in lower case or "(" ("| breaker | in", "| (unavailable | for") or closes the tail.
+    if (key && (keyRow || !(/^[a-z(]/.test(bare) || TAIL.test(`${key.text} ${flat(bare)}`)))) endKey();
     let names = keysOf(line);
     // "HGM6120N/6120NC/6120CAN: Based on HGM6110N/..., it adds ..." and "DSE7320 MKII: 2" are of the models before the colon.
     const head = bare.match(/^([^:]{2,60}):/);
@@ -954,7 +977,26 @@ export function controllerSheetFacts(s, t) {
     const from = out.length;
     for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
     prev = own; last = bare; lastOut = { from, line };
+    if (keyRow) {
+      const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
+      key = { from, name: cells[0], text: flat(bare), tailed: false, twin: null };
+      // The twin: the line before closed the tail of a key whose name and text are this key's with close ↔ open.
+      const desc = flat(cells.slice(1).join(" "));
+      if (limited && limited.at === i - 1 && swap(limited.name) === key.name.toLowerCase() && desc.split(" ").length >= 2 && swap(limited.desc).startsWith(desc.toLowerCase())) key.twin = limited;
+    } else if (key) key.text = `${key.text} ${flat(bare)}`;
+    const tail = key && !keyRow ? key.text.match(TAIL) : null;
+    if (tail) {
+      const models = keysOf(tail[2]), only = /only/i.test(tail[1]);
+      if (models.length && models.length < sheet.size) {
+        const lim = { only, models };
+        limit(key.from, from, lim);
+        const text = key.text.slice(0, key.text.length - tail[0].length).trim();
+        limited = { ...lim, at: i, name: key.name, desc: text.slice(key.name.length).trim() };
+      }
+      key.tailed = true;
+    }
   }
+  endKey();
   return out;
 }
 // A model of a frame: TAL-A46 + "C", LSA 44.3 + "S2" … "VL14" (the frame and its size and winding).
@@ -2219,8 +2261,8 @@ function twinFacts(e, ef, facts) {
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
-  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null =
-  // như main. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
+  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
+  // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
   suppliers = usableSuppliers(suppliers);
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
@@ -3228,7 +3270,7 @@ export async function rowFlagsOf(read) {
     throw new Error("chưa có doc");
   } catch (e) { console.error(`CẢNH BÁO: không đọc được rowflags/current (${e?.message || e}): tự tính cờ dòng`); return null; }
 }
-// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE=1). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
+// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE bật: mặc định; "0" = tắt). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
 // lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
 // hạn mà lệch, KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn: K4, Khoa 01/12/2026). `io` thay mọi lần
 // gọi mạng (test). → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
@@ -3283,8 +3325,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const cap = multi ? multi.size.cap : capacity([reqData.bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
   let all = suppliers.map((d) => d.data);
   const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
-  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE=1, MẶC ĐỊNH TẮT; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
-  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt: std null, y như main.
+  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE, MẶC ĐỊNH BẬT từ 07/12/2026, "0" = tắt; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
+  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt ("0"): std null, đường cũ.
   // io.stdRun: quyết định của cả gói (answer / find gọi stdRunOf MỘT lần rồi truyền cho mọi cỡ máy, mục 2); không có thì tự quyết
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
@@ -3625,10 +3667,37 @@ export function webInBand(p, cap) {
 }
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null }) {
+// ctlStd: Map khoá BĐK (CAT.keyOf) → fields của doc bản chuẩn BĐK (việc C, ctl-req.mjs). null (mặc định) = không chấm theo bản
+// chuẩn, y như trước. Nguồn bản chuẩn cho lượt bot là bước sau (đặc tả ctl-hsmt-de-xuat mục 3.2.3); hiện chỉ test / đo truyền.
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null, ctlStd = null }) {
   suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
+  // Một lá check BĐK (phần của nhóm hoặc check đơn) chấm theo doc bản chuẩn của BĐK cấu hình (khoá đúng model, không lấy đời khác).
+  // Kết quả của code thay câu trả lời agent (giữ ở codeWas, commRestore trả lại ở lần check sau); null = giữ nguyên.
+  const tableRows = (id, n) => (sup.get(id)?.specTables || []).find((t) => Number(t.n) === Number(n))?.rows || null;
+  const ctlStdApply = (c, x) => {
+    const key = CAT.keyOf(ctlModelOf(c.controller));
+    // BĐK ghi không đời / tên tắt ("DSE7320", "AMF25"): doc của đời / tên đầy đủ theo GENERATION (như factsFor), CHỈ khi đúng một doc;
+    // mọi kết quả là "cần xác nhận đời", không hạ "đạt" của agent (luật `version`; Khoa 07/12/2026 câu 9, phiên IB2600601829).
+    // Doc đúng khoá mà không có trường nào để chấm (DSE7320 trơn chỉ có hãng / model) cũng coi như không có.
+    const own = CR.hasStdData(ctlStd.get(key)), gens = own ? [] : [...ctlStd.keys()].filter((k) => GENERATION.some((g) => g(key, k)) && CR.hasStdData(ctlStd.get(k)));
+    const docKey = own ? key : gens.length === 1 ? gens[0] : null, fields = docKey ? ctlStd.get(docKey) : null, other = docKey && docKey !== key;
+    if (other && x.status !== "unclear") return;
+    const code = reqs.get(norm(x.group ? x.group.item : x.item))?.code || x.code;
+    const r = fields && CR.ctlStdEval({ name: x.name || x.item, requirement: x.group ? x.group.requirement : x.requirement, status: x.status, grouped: !!x.group, single: !!x.group && (x.group.parts || []).length === 1 },
+      code, fields, { facts: other ? [] : factsOf(c, "controller"), rowsOf: tableRows, groupItem: x.group ? x.group.item : x.item, groupRequirement: x.group ? x.group.requirement : "" });
+    if (!r) return;
+    if (other) { r.notes.unshift(`Bản chuẩn của ${docKey} (${CR.STATUS_VI[r.status]}); cấu hình ghi ${c.controller.model}, cần NCC xác nhận đúng đời / model.`); r.status = "confirm"; }
+    CM.stash(x);
+    if (x.unverified) { x.codeWas.unverifiedWas = true; delete x.unverified; }
+    Object.assign(x, { status: r.status, offered: r.offered, sourceQuote: r.sourceQuote, ctlStd: { key: docKey, ...(other ? { version: docKey } : {}), ...(r.generic ? { generic: true } : {}), ...(r.variant ? { variant: r.variant } : {}) },
+      note: [`Code chấm theo bản chuẩn bộ điều khiển ${c.controller.model}${r.generic ? " (yêu cầu chung: đủ bộ bảo vệ cơ bản)" : ""}.`, ...r.notes].join(" ") });
+    if (r.factSrc) x.factSrc = r.factSrc; else delete x.factSrc;
+    if (r.alsoQuotes.length) x.alsoQuotes = r.alsoQuotes;
+    if (r.status === "confirm") x.confirm = "order"; else delete x.confirm;
+    delete x.hint; delete x.wordsMissing;
+  };
   const inHsmt = (q) => !!q && H.includes(norm(q));
   // Figures of a model from any supplier's row or datasheet (modelFacts); a check may quote one with factSrc.
   const built = CAT.build(suppliers), facts = modelFacts(built, suppliers), altKva = altKvaOf(suppliers, built), RT = sourceRatings(suppliers, sourcesDir), engSheets = engineSheetsOf(built, suppliers);
@@ -4302,6 +4371,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       }
       // Truyền thông (Q5, Khoa 20/11/2026): a part that names 4G / Ethernet / BMS... is met only when its quote says it.
       if (isComm(x)) CM.commWords(x, factsOf(c, "controller"));
+      // Yêu cầu đặc biệt về BĐK chấm theo bản chuẩn (việc C, Khoa duyệt 03/12/2026; ctl-req.mjs): chỉ khi được truyền ctlStd.
+      if (ctlStd && x.part === "controller" && c.controller?.model) ctlStdApply(c, x);
       // An "unclear" whose source has a line about it: the agent wrote "Nguồn không ghi" for the event log of a DSE8610
       // whose datasheet says "The event log records 250 events" (2026-11-03). The code does not judge the line; it
       // names it, the agent reads it (check prints it) and the web shows it.
@@ -4765,7 +4836,8 @@ export function madeChecks(c, reqs, row, built) {
 export function confirmChecks(c, reqs = []) {
   const kinds = new Map(reqs.map((r) => [norm(r.item), confirmKindOf(r)]));
   for (const x of c.checks || []) {
-    if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; }
+    // "Cần xác nhận" do code chấm theo bản chuẩn BĐK (ctlStd, cùng lượt check này) giữ nguyên.
+    if (x.status === "confirm" && !x.ctlStd) { x.status = "unclear"; delete x.confirm; }
     const k = kinds.get(norm(x.item));
     if (x.status !== "unclear" || !k || x.unverified || x.conflict || x.version || x.parts?.length) continue;
     x.status = "confirm"; x.confirm = k;

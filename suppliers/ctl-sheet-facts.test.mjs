@@ -6,6 +6,8 @@
 // (3) "HGM9620)" (đuôi "(unavailable for HGM9620)") không mở mục; "HGM7110N, especially …" nối câu "HGM7120N: … based on" là của HGM7120N.
 // (4) Soát #1324 (điều phối 07/12): mục đánh số có nhãn model ("1) HGM420: …", "| 1) | HGM6120UC, …") giữ model tới mục kế; mục mới
 //     ("| c) | …") không nối dòng trước; "NOTE: HGM9610 has no …" bỏ HGM9610 khỏi dòng ngay trước.
+// (5) bdk-don-1324 (soát #1324 lần 2): đuôi "(unavailable for X)" / "(only suit for X)" ở dòng sau giới hạn model của phím ngay trên;
+//     phím đôi Close ↔ Open không đuôi nhận cùng giới hạn.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -129,4 +131,26 @@ test("mục đánh số có nhãn model: giữ tới mục kế; mục chữ cá
   ]);
   assert.deepEqual(of(out, "HGM7110N"), ["Auto Start Sequence,", "b) HGM7110N: It enters “start delay” as soon as “Remote Start” is active.", "| c) | Start Delay countdown is shown on LCD.", "NOTE: HGM7110N has no this page.", "★Load, including as below,"]);
   assert.deepEqual(of(out, "HGM7120N"), ["Auto Start Sequence,", "| a) | HGM7120N: When Mains is abnormal, it enters", "“mains abnormal delay”.", "When mains abnormal delay is over, it starts.", "| c) | Start Delay countdown is shown on LCD.", "★Mains, including as below,", "★Load, including as below,"]);
+});
+
+test("bdk-don-1324: phím có đuôi \"(unavailable for X)\" / \"(only suit for X)\" ở dòng sau; phím đôi Close ↔ Open không đuôi nhận cùng giới hạn", () => {
+  const f = facts("smartgen", 1006), g = facts("smartgen", 1007);
+  const at = (ff, re) => [...new Set(ff.filter((x) => re.test(x.f.line)).map((x) => x.model))].sort();
+  // HGM9600 (1006): Close (4 dòng + đuôi "HGM9620)") và Open (đôi của Close) chỉ HGM9610; Gen Close/Open (đuôi "HGM9610)") chỉ HGM9620.
+  for (const re of [/^\| Close \| Control close$/, /^\| breaker \| in$/, /^\| manual \| mode\.$/, /^\| \(unavailable \| for$/, /^\| Open \| Control open$/]) assert.deepEqual(at(f, re), ["HGM9610"], String(re));
+  assert.deepEqual(at(f, /^\| Gen Close\/Open \|/), ["HGM9620"]);
+  // Mains Close/Open: đuôi của nó mất trong bản PDF, không đôi với phím nào → giữ như cũ.
+  assert.deepEqual(at(f, /^\| Mains Close\/Open \|/), ["HGM9610", "HGM9620"]);
+  // Dòng đuôi giữ như cũ; phím sau đó chung.
+  assert.deepEqual(at(f, /^HGM9620\)$/), ["HGM9620"]);
+  assert.deepEqual(at(f, /^\| Up\/Increase \|/), ["HGM9610", "HGM9620"]);
+  // HGM7100N (1007): C/O "(only suit for HGM7120N)"; Close "(only suit for HGM7110N)" và Open (đôi); dòng sau Open chung.
+  assert.deepEqual(at(g, /^\| C\/O \|/), ["HGM7120N"]);
+  assert.deepEqual(at(g, /^\| Close \| Press this key/), ["HGM7110N"]);
+  assert.deepEqual(at(g, /^\| Open \| Press this key/), ["HGM7110N"]);
+  assert.deepEqual(at(g, /^Pressing this key will enter Main Menu;$/), ["HGM7110N", "HGM7120N"]);
+  // Bảng dựng tay: phím không phải đôi (Start sau Stop) không nhận giới hạn; dòng thiếu model nào thì giữ.
+  const out = run("HGM9600 SERIES (HGM9610/9620)", ["| Stop | Control stop", "| (unavailable | for", "HGM9620)", "| Start | Control start", "| Close | Control close", "(only suit for HGM9999)", "| Open | Control open"]);
+  assert.deepEqual(of(out, "HGM9610"), ["| Stop | Control stop", "| (unavailable | for", "| Start | Control start", "| Close | Control close", "| Open | Control open"]);
+  assert.deepEqual(of(out, "HGM9620"), ["HGM9620)", "| Start | Control start", "| Close | Control close", "| Open | Control open"]);
 });

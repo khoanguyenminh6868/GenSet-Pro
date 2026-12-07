@@ -18,6 +18,9 @@ process.env.GENBID_DOC_CACHE = path.join(TMP, "doc-cache");
 process.env.GENBID_WEB_MEMO = path.join(TMP, "web-memo");
 delete process.env.GENBID_LOCAL_SUPPLIERS;
 delete process.env.GENBID_CATALOG_DRY;
+// Cờ bản chuẩn MẶC ĐỊNH BẬT (Khoa 07/12/2026): test prep đường cũ đặt "0" tường minh (không đặt = bật = đọc dấu qua web).
+const STD_OFF = () => { process.env.GENBID_STD_ENGINE = "0"; };
+STD_OFF();
 const C = await import("./config-bot.mjs");
 const realFetch = globalThis.fetch;
 globalThis.fetch = async (url) => { throw new Error(`test gọi mạng: ${url}`); };
@@ -211,16 +214,16 @@ test("prep: ghi hsmt.txt đúng chữ HSMT, specs.json từ phân tích, read-or
   assert.equal(info.reused, false);
   assert.match(read(dir, "input.md"), /## Xuất xứ động cơ: Trung Quốc/);
 });
-// ---------- prep + bản chuẩn (cờ GENBID_STD_ENGINE, mặc định TẮT; buoc-5-goi-y-doc-chuan) ----------
-test("prep cờ TẮT: không đọc dấu / bản chuẩn (io.std không được gọi), meta.json như cũ", async () => {
-  delete process.env.GENBID_STD_ENGINE;
+// ---------- prep + bản chuẩn (cờ GENBID_STD_ENGINE, mặc định BẬT từ 07/12/2026, "0" = tắt; buoc-5-goi-y-doc-chuan) ----------
+test("prep cờ TẮT (GENBID_STD_ENGINE=0): không đọc dấu / bản chuẩn (io.std không được gọi), meta.json như cũ", async () => {
+  STD_OFF();
   const dir = tmpDir("std-off");
   const boom = async () => { throw new Error("không được gọi khi cờ tắt"); };
   await C.prep("IB0000000016", dir, { origin: "cn" }, [BAND], null, io0({ io: { std: { stamp: boom, head: boom, stamps: boom, readers: boom, load: boom } } }));
   assert.deepEqual(readJ(dir, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" } });
 });
-test("prep cờ BẬT: dấu khớp → meta.std; bản chuẩn đang ghi dở quá 20 phút → đường cũ, câu ghi rõ ở meta.stdNote (lượt không dừng)", async () => {
-  process.env.GENBID_STD_ENGINE = "1";
+test("prep cờ BẬT (KHÔNG ĐẶT biến = mặc định bật, 07/12/2026): dấu khớp → meta.std; bản chuẩn đang ghi dở quá 20 phút → đường cũ, câu ghi rõ ở meta.stdNote (lượt không dừng)", async () => {
+  delete process.env.GENBID_STD_ENGINE;
   try {
     const R = { "web/catalog.js": "r" }, ST = { v: 1, state: "done", at: "s", readers: R, suppliers: { "cn-band": { u: "2026-12-01T00:00:00Z" } }, ahead: [] };
     let t = 0;
@@ -236,7 +239,7 @@ test("prep cờ BẬT: dấu khớp → meta.std; bản chuẩn đang ghi dở q
     assert.match(m.stdNote, /^Không dùng được bản chuẩn, lượt này chạy đường cũ: bản chuẩn đang được đăng lại/);
     assert.ok(t >= 20 * 60 * 1000 - 60 * 1000, "đã chờ tới hạn 20 phút (đồng hồ giả)");
     assert.ok(fs.existsSync(path.join(old, "catalog.md")), "lượt vẫn chạy (đường cũ)");
-  } finally { delete process.env.GENBID_STD_ENGINE; }
+  } finally { STD_OFF(); }
 });
 
 // ---------- Một gói, MỘT quyết định bản chuẩn (buoc-5-truoc-khi-bat mục 2) ----------
@@ -257,16 +260,16 @@ test("prep cờ BẬT nhận quyết định của gói (io.stdRun): mọi cỡ 
       assert.deepEqual(metas[0], metas[1], "hai cỡ máy của một gói cùng một quyết định");
       assert.deepEqual(metas[0], stdRun.std ? [true, null] : [null, stdRun.note]);
     }
-  } finally { delete process.env.GENBID_STD_ENGINE; }
+  } finally { STD_OFF(); }
 });
 test("prep cờ TẮT bỏ qua io.stdRun (y main): meta.json không có std / stdNote", async () => {
-  delete process.env.GENBID_STD_ENGINE;
+  STD_OFF();
   const dir = tmpDir("pkg-off");
   await C.prep("IB0000000020", dir, { origin: "cn" }, [BAND], null, io0({ io: { std: BOOM_STD, stdRun: { std: new Map(), note: "x" } } }));
   assert.deepEqual(readJ(dir, "meta.json"), { origin: "cn", cap: { value: 400, unit: "kVA" } });
 });
 test("stdRunOf: cờ tắt → null, không gọi mạng (y main)", async () => {
-  delete process.env.GENBID_STD_ENGINE;
+  STD_OFF();
   assert.equal(await C.stdRunOf([BAND]), null);
 });
 
@@ -280,7 +283,7 @@ test("checkNewConfigs (Tìm NCC → đối chiếu cấu hình mới) dùng CÙN
     await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io({ std: STD, note: "" })), /dừng sau catalogMd/);
     await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io({ std: null, note: "Không dùng được…" })), /dừng/);
     await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io(null)), /dừng/);
-  } finally { delete process.env.GENBID_STD_ENGINE; }
+  } finally { STD_OFF(); }
   await assert.rejects(C.checkNewConfigs("IB0000000021", result, [1], [BAND], { value: 400, unit: "kVA" }, null, io({ std: STD, note: "" })), /dừng/);
   assert.deepEqual(seen, [STD, null, null, null], "cờ bật + bản chuẩn dùng được → std; đường cũ / không quyết định / cờ tắt → không std");
 });
