@@ -1,0 +1,165 @@
+thu_tu	model	khoa	hang	mien_hang	so_ncc	so_dong_bang	id_ncc_ghi_model
+1	DSE7320	DSE7320	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	41	0	acepow-fuan,ade-power,aksa-power,aosif,bobig-power,bspower-guangdong,dagus-fuan,deep-sea-electronics,elcos,elitech-power,fdk-energy,fudiankang-hunan,generatordieselchina,genmac,gti-power,haitai-weifang,hechai-changzhou,hosem-power,huali-shandong,igsa-mexico,interpower-international,jcb-power,jet-power,jinjia-power,jiuan-power,kaihua-genset,kc-generatorset,lance-power,mahindra-powerol,powerco-systems,rise-power,sanq-power,senci,stone-power,sunny-weifang,superwatt-power,superwatt-swt,tecgen-fujian,uleengen,wintpower,zc-power
+2	DSE8610	DSE8610	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	28	0	acepow-fuan,allam-power,cps-generators,deep-sea-electronics,fdk-energy,generatordieselchina,genmac,gti-power,haitai-weifang,huaquan-power,igsa-mexico,interpower-international,jcb-power,jinjia-power,kaihua-genset,kc-generatorset,krauter,powerco-systems,powerzoo,rise-power,sanq-power,senci,superwatt-power,superwatt-swt,uleengen,westinpower,winco,zc-power
+3	DSE6120	DSE6120	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	24	0	acepow-fuan,aksa-power,aosif,bobig-power,camda-generator,deep-sea-electronics,gfe-power,gti-power,hengke-jiangsu,hosem-power,interpower-international,jichai-huanneng,jiuan-power,kaihua-genset,longkai-power,powerco-systems,senci,sinogen,sunny-weifang,superwatt-power,tide-power,uleengen,voltgent,yongcai-elecmama
+4	HGM6110	HGM6110	SmartGen	smartgen https://www.smartgen.cn/	15	0	acepow-fuan,beidou-yangzhou,bobig-power,byc-power,dingbo,fudiankang-hunan,haitai-weifang,hechai-changzhou,hosem-power,kaichen-jiangsu,kc-generatorset,smartgen,stone-power,sunkings,uleengen
+5	DSE6020	DSE6020	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	14	0	bobig-power,camda-generator,dagus-fuan,deep-sea-electronics,hosem-power,huaquan-power,jet-power,kaihua-genset,kc-generatorset,stone-power,superwatt-swt,tecgen-fujian,uleengen,victory-generator
+6	AMF25	AMF25	ComAp	comap https://www.comap-control.com/	11	0	acepow-fuan,bobig-power,elcos,electra-molins,energy-gruppi,genmac,hosem-power,superwatt-power,tecgen-fujian,tide-power,wintpower
+7	DSE4520	DSE4520	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	10	0	bobig-power,cps-generators,deep-sea-electronics,generatordieselchina,gfe-power,huachai-deutz,igsa-mexico,interpower-international,jcb-power,tide-power
+8	HGM6120	HGM6120	SmartGen	smartgen https://www.smartgen.cn/	10	0	acepow-fuan,eastern-lion-fuan,hosem-power,huaquan-power,jiuan-power,plus-power,senci,smartgen,uleengen,victory-generator
+9	AMF20	AMF20	ComAp	comap https://www.comap-control.com/	8	0	acepow-fuan,bobig-power,dagus-fuan,sunny-weifang,superwatt-power,tecgen-fujian,tide-power,victory-generator
+10	DSE7310	DSE7310	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	8	0	blue-star-power,deep-sea-electronics,gfe-power,jcb-power,jinjia-power,krauter,stephill,winco
+11	DSE7420	DSE7420	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	7	0	cps-generators,deep-sea-electronics,gillette-generators,hosem-power,powerlink-shanghai,uleengen,voltgent
+12	DSE8620	DSE8620	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	6	0	deep-sea-electronics,ettes-power,gordon-power,igsa-mexico,superwatt-power,superwatt-swt
+13	DSE6120 MKII	DSE6120MKII	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	5	0	bobig-power,deep-sea-electronics,gordon-power,kaihua-genset,yongcai-elecmama
+14	InteliGen	INTELIGEN	ComAp	comap https://www.comap-control.com/	5	0	comap,comappower,fdk-energy,huaquan-power,kaihua-genset
+15	DSE8660	DSE8660	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	4	0	deep-sea-electronics,igsa-mexico,superwatt-power,superwatt-swt
+16	AMF8	AMF8	ComAp	comap https://www.comap-control.com/	3	0	energy-gruppi,hosem-power,sunny-weifang
+17	DSE6110	DSE6110	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	3	0	deep-sea-electronics,rise-power,stephill
+18	DSE7120	DSE7120	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	3	0	cps-generators,deep-sea-electronics,gti-power
+19	APM303	APM303	Rehlko	cần tạo hồ sơ hãng	2	0	lepron,rehlko
+20	APM403	APM403	Rehlko / Kohler	cần tạo hồ sơ hãng	2	0	lepron,rehlko
+21	DSE4510	DSE4510	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	2	0	deep-sea-electronics,genmac
+22	DSE6110 MKII	DSE6110MKII	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	2	0	deep-sea-electronics,stephill
+23	DSE7120MKII	DSE7120MKII	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	2	0	allam-power,deep-sea-electronics
+24	DSE7410	DSE7410	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	2	0	deep-sea-electronics,voltgent
+25	HGM6100N	HGM6100N	SmartGen	smartgen https://www.smartgen.cn/	2	0	haitai-weifang,smartgen
+26	IG1000	IG1000	ComAp	comap https://www.comap-control.com/	2	0	avs-aggregatebau,elcos
+27	InteliLite	INTELILITE	ComAp	comap https://www.comap-control.com/	2	0	comap,stephill
+28	MRS10	MRS10	ComAp	comap https://www.comap-control.com/	2	0	acepow-fuan,dagus-fuan
+29	MRS16	MRS16	ComAp	comap https://www.comap-control.com/	2	0	acepow-fuan,kingway-power
+30	PowerCommand 3.3	POWERCOMMAND33	Cummins	cần tạo hồ sơ hãng	2	0	ade-power,cummins-china-investment
+31	6110K	6110K	LONGHONG / SmartGen	smartgen https://www.smartgen.cn/	1	0	longhong-foshan
+32	AC03	AC03	ComAp	comap https://www.comap-control.com/	1	0	pramac
+33	AGC	AGC	DEIF	deif https://www.deif.com/	1	0	mpmc-powertech
+34	AMF5	AMF5	ComAp	comap https://www.comap-control.com/	1	0	genmac
+35	AMF9	AMF9	ComAp	comap https://www.comap-control.com/	1	0	hyundai-power-products
+36	AUT-MP12	AUTMP12	Electra Molins	cần tạo hồ sơ hãng	1	0	electra-molins
+37	AUT-MP15	AUTMP15	Electra Molins	cần tạo hồ sơ hãng	1	0	electra-molins
+38	DKG-317	DKG317	Datakom	datakom https://datakom.com.tr/	1	0	datakom
+39	DSE 334	DSE334	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	krauter
+40	DSE4310	DSE4310	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+41	DSE4320	DSE4320	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+42	DSE4410	DSE4410	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+43	DSE4420	DSE4420	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+44	DSE5500	DSE5500	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	winco
+45	DSE5510	DSE5510	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+46	DSE6010	DSE6010	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+47	DSE6610	DSE6610	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+48	DSE6620	DSE6620	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+49	DSE7000	DSE7000	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	winco
+50	DSE7110	DSE7110	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+51	DSE7110 MKII	DSE7110MKII	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+52	DSE7200	DSE7200	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+53	DSE7300	DSE7300	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	winco
+54	DSE7450	DSE7450	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+55	DSE7500	DSE7500	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	winco
+56	DSE7510	DSE7510	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+57	DSE8000	DSE8000	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	winco
+58	DSE8003	DSE8003	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	pramac
+59	DSE8004	DSE8004	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	westinpower
+60	DSE8005	DSE8005	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+61	DSE8710	DSE8710	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+62	DSE8760	DSE8760	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+63	DSE8810	DSE8810	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+64	DSE8860	DSE8860	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+65	DSE8920	DSE8920	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	deep-sea-electronics
+66	DSE8920MKII	DSE8920MKII	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	pramac
+67	DSE G4500	DSEG4500	Deep Sea	deep-sea-electronics https://www.deepseaelectronics.com/	1	0	genmac
+68	easYgen-100	EASYGEN100	Woodward	woodward https://www.woodward.com/	1	0	woodward
+69	easYgen-1000	EASYGEN1000	Woodward	woodward https://www.woodward.com/	1	0	woodward
+70	easYgen-3500XT	EASYGEN3500XT	Woodward	woodward https://www.woodward.com/	1	0	denyo
+71	GC310	GC310	SICES	sices https://www.sices.eu/	1	0	sices
+72	GC315Plus	GC315PLUS	SICES	sices https://www.sices.eu/	1	0	sices
+73	GC350	GC350	SICES	sices https://www.sices.eu/	1	0	sices
+74	GC400	GC400	SICES	sices https://www.sices.eu/	1	0	sices
+75	GC500Plus	GC500PLUS	SICES	sices https://www.sices.eu/	1	0	sices
+76	GCCP	GCCP	Cat	cần tạo hồ sơ hãng	1	0	cat-tianjin
+77	GCCP 1.2	GCCP12	Cat	cần tạo hồ sơ hãng	1	0	cat-tianjin
+78	GCCP 1.3	GCCP13	Cat	cần tạo hồ sơ hãng	1	0	cat-tianjin
+79	HGM1000E	HGM1000E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+80	HGM1100E	HGM1100E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+81	HGM1250E	HGM1250E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+82	HGM1375	HGM1375	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+83	HGM1500E	HGM1500E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+84	HGM1500EA	HGM1500EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+85	HGM1500EB	HGM1500EB	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+86	HGM1650E	HGM1650E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+87	HGM1650EA	HGM1650EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+88	HGM1650EB	HGM1650EB	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+89	HGM1790	HGM1790	SmartGen	smartgen https://www.smartgen.cn/	1	0	superwatt-swt
+90	HGM1875	HGM1875	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+91	HGM2063E	HGM2063E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+92	HGM2063EA	HGM2063EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+93	HGM2200E	HGM2200E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+94	HGM2200EA	HGM2200EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+95	HGM2250E	HGM2250E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+96	HGM2250EA	HGM2250EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+97	HGM2500E	HGM2500E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+98	HGM2500EA	HGM2500EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+99	HGM2500EB	HGM2500EB	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+100	HGM2500EC	HGM2500EC	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+101	HGM2750E	HGM2750E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+102	HGM2750EA	HGM2750EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+103	HGM3000E	HGM3000E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+104	HGM3000EA	HGM3000EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+105	HGM3300E	HGM3300E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+106	HGM3300EA	HGM3300EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+107	HGM3300EB	HGM3300EB	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+108	HGM3438E	HGM3438E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+109	HGM3438EA	HGM3438EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+110	HGM3575	HGM3575	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+111	HGM3575E	HGM3575E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+112	HGM3750E	HGM3750E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+113	HGM3750EA	HGM3750EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+114	HGM4125E	HGM4125E	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+115	HGM4125EA	HGM4125EA	SmartGen	smartgen https://www.smartgen.cn/	1	0	honny-dongguan
+116	HGM6100CAN	HGM6100CAN	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+117	HGM6100U	HGM6100U	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+118	HGM6120CAN-4G	HGM6120CAN4G	SmartGen	smartgen https://www.smartgen.cn/	1	0	jiuan-power
+119	HGM6500	HGM6500	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+120	HGM7100A	HGM7100A	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+121	HGM7100N	HGM7100N	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+122	HGM7110	HGM7110	SmartGen	smartgen https://www.smartgen.cn/	1	0	hosem-power
+123	HGM7120A	HGM7120A	SmartGen	smartgen https://www.smartgen.cn/	1	0	dagus-fuan
+124	HGM7120UC	HGM7120UC	SmartGen	smartgen https://www.smartgen.cn/	1	0	kaihua-genset
+125	HGM7200	HGM7200	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+126	HGM9210	HGM9210	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+127	HGM9220	HGM9220	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+128	HGM9310CAN	HGM9310CAN	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+129	HGM9310MPU	HGM9310MPU	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+130	HGM9320CAN	HGM9320CAN	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+131	HGM9320MPU	HGM9320MPU	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+132	HGM9410	HGM9410	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+133	HGM9420	HGM9420	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+134	HGM9500	HGM9500	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+135	HGM9520N	HGM9520N	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+136	HGM9540	HGM9540	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+137	HGM9600	HGM9600	SmartGen	smartgen https://www.smartgen.cn/	1	0	smartgen
+138	IG200	IG200	ComAp	comap https://www.comap-control.com/	1	0	sr-genset
+139	IG500	IG500	ComAp	comap https://www.comap-control.com/	1	0	genmac
+140	IG-NT	IGNT	ComAp	comap https://www.comap-control.com/	1	0	tide-power
+141	IG-NTC-BB	IGNTCBB	ComAp	comap https://www.comap-control.com/	1	0	elcos
+142	InteliDrive DCU Marine	INTELIDRIVEDCUMARINE	ComAp	comap https://www.comap-control.com/	1	0	genesal-energy
+143	InteliGen 1000 Marine	INTELIGEN1000MARINE	ComAp	comap https://www.comap-control.com/	1	0	nanni-industries
+144	InteliLite 4	INTELILITE4	ComAp	comap https://www.comap-control.com/	1	0	comap
+145	InteliLITE MRS15	INTELILITEMRS15	ComAp	comap https://www.comap-control.com/	1	0	stephill
+146	InteliLite NT AMF20	INTELILITENTAMF20	ComAp	comap https://www.comap-control.com/	1	0	gordon-power
+147	InteliLITE NT MRS15	INTELILITENTMRS15	ComAp	comap https://www.comap-control.com/	1	0	stephill
+148	InteliMains	INTELIMAINS	ComAp	comap https://www.comap-control.com/	1	0	comap
+149	InteliNano	INTELINANO	ComAp	comap https://www.comap-control.com/	1	0	comap
+150	InteliSys	INTELISYS	ComAp	comap https://www.comap-control.com/	1	0	jichai-huanneng
+151	InteliSys NT	INTELISYSNT	ComAp	comap https://www.comap-control.com/	1	0	comap
+152	InteliVision 15 Touch	INTELIVISION15TOUCH	ComAp	comap https://www.comap-control.com/	1	0	avs-aggregatebau
+153	M80-D	M80D	Rehlko	cần tạo hồ sơ hãng	1	0	lepron
+154	MP15	MP15	Electra Molins	cần tạo hồ sơ hãng	1	0	electra-molins
+155	PC 1.2	PC12	Cummins	cần tạo hồ sơ hãng	1	0	cummins-china-investment
+156	PLC-500	PLC500	PowerLink	cần tạo hồ sơ hãng	1	0	powerlink-shanghai
+157	PLC-920	PLC920	PowerLink	cần tạo hồ sơ hãng	1	0	powerlink-shanghai
+158	PowerCommand 1.1	POWERCOMMAND11	Cummins	cần tạo hồ sơ hãng	1	0	ade-power
+159	PowerCommand 1.2	POWERCOMMAND12	Cummins	cần tạo hồ sơ hãng	1	0	ade-power
+160	PowerCommand 2.2	POWERCOMMAND22	Cummins	cần tạo hồ sơ hãng	1	0	ade-power
+161	PowerStart 0600	POWERSTART0600	Cummins	cần tạo hồ sơ hãng	1	0	ade-power
+162	PS0600	PS0600	Cummins	cần tạo hồ sơ hãng	1	0	cummins-china-investment
+163	RGK420SA	RGK420SA	Lovato	cần tạo hồ sơ hãng	1	0	energy-gruppi
+164	TG350	TG350	DynaGen	cần tạo hồ sơ hãng	1	0	aurora-generators

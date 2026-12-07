@@ -30,3 +30,19 @@ trị nào từ tờ của chính hãng (`maker`), xếp theo số lượt Gợi
 - Không bịa, không suy ra, không quy đổi. Model không có trong tờ → "không có", không lấy tờ model gần giống.
 - Không có hồ sơ hãng trong `cn/` (vd. Cummins không có NCC `engine_maker`): ghi "cần tạo hồ sơ hãng", KHÔNG tự tạo.
 - Tệp tải về để ngoài git (`genbid-work\`); không commit token, không commit chữ HSMT.
+
+## Cập nhật 07/12 (điều phối đổi phạm vi): TOÀN BỘ danh mục, xếp theo số NCC
+Ba danh sách cùng thư mục, mỗi tệp = mọi model trong `suppliers/cn/` (bản chuẩn `standardOf`) mà KHÔNG giá trị nào có cờ `maker`
+(tờ của chính hãng): `danh-sach.tsv` (động cơ), `danh-sach-bdk.tsv`, `danh-sach-dau-phat.tsv`. Cột: thu_tu | model | khoa | hang |
+mien_hang (`id website` của hồ sơ hãng cùng vai trò trong cn/, khớp CHÍNH XÁC tên / id; không có = "cần tạo hồ sơ hãng"; hãng trống =
+"(chưa rõ hãng)") | so_ncc | so_dong_bang | id_ncc_ghi_model. Xếp theo so_ncc giảm dần, rồi so_dong_bang. Không còn cột top 30 / gói
+1829 (không chạy do-gop). Khoá đã gộp hoa thường / khoảng trắng / gạch (`CAT.keyOf`), KHÔNG gộp mã gần giống. Bỏ các dòng
+"BRAND:" (NCC chỉ ghi hãng, không ghi model). Tái lập: `node dau-vao/datasheet-dong-co/ds-thieu-toan-bo.mjs <repo> <dong-co.tsv> <bdk.tsv> <dau-phat.tsv>` (chạy trong cây origin/main).
+Tổng: động cơ 6296 model / 514 có tờ hãng / 5782 thiếu / 1305 thiếu mà hãng chưa có hồ sơ; BĐK 246 / 82 / 164 / 20; đầu phát 3049 / 241 / 2808 / 16.
+Lưu ý: "chưa rõ hãng" còn nhiều (động cơ 1404, đầu phát 2378 dòng): hãng chưa gán nên chưa biết miền tìm; xử lý sau, đừng đoán.
+
+### BĐK và đầu phát: cách đọc tờ cho Codex
+- BĐK: tờ hãng = NCC `controller_maker` (smartgen, deep-sea-electronics, comap, deif, datakom, sices, woodward…). Tải tờ, rồi
+  `node suppliers/maker-datasheets.mjs <id NCC hãng> <pdf>` → `datasheets/<id>.json` (bộ đọc: `controllerSheet` của maker-datasheets.mjs; bẫy tiêu đề sai DEIF / Woodward: suppliers/CLAUDE.md mục Datasheet hãng); đọc dòng nguồn sang bản chuẩn bằng `controllerSheetFacts` (config-bot.mjs). Test: `node --test suppliers/ctl-sheet-facts.test.mjs suppliers/controllers-features.test.mjs suppliers/bdk-bo-doc-*.test.mjs`.
+- Đầu phát: tờ hãng = NCC `alternator_maker` (stamford-avk-china, leroy-somer-fuzhou, mecc-alte, marathon-generators…); cùng lệnh `maker-datasheets.mjs <id> <pdf>`; `makerAltsOf` chỉ đọc tờ 1001–1999 của hãng trong `MAKER_ALT_MAKE` (leroy-somer-fuzhou, stamford-avk-china, mecc-alte). Test: `node --test suppliers/dau-phat-hang.test.mjs suppliers/to-hang-ecd.test.mjs`.
+- Sau khi thêm tờ: `merge-specs.mjs <id>` → `node suppliers/verify.mjs` 0 lỗi → test trên. Luật nguồn / không bịa như phần trên.
