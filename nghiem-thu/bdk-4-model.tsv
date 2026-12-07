@@ -1,0 +1,257 @@
+key	model	make	ncc	so_truong_doc	so_cap_datasheet	bang_gan	bang_nhac_ten	phan_loai	deXuat
+6110K	6110K	LONGHONG / SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+AC03	AC03	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+AGC	AGC	DEIF	1	0	không		deif#1001 deif#1002 deif#1004	B2 dạng ngắn, tờ ghi đời / hậu tố (AGC150,AGC4)	
+AGC150	AGC-150	DEIF	3	115	có	deif#1001		D đã có dữ liệu	
+AGC4	AGC-4	DEIF	1	102	có	deif#1004		D đã có dữ liệu	
+AMF20	AMF20	ComAp	8	0	không			C không tờ hãng nào nêu tên	
+AMF25	AMF25	ComAp	11	0	không			C không tờ hãng nào nêu tên	
+AMF5	AMF5	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+AMF8	AMF8	ComAp	3	0	không			C không tờ hãng nào nêu tên	
+AMF9	AMF9	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+APM303	APM303	Rehlko	2	0	không			C không tờ hãng nào nêu tên	
+APM403	APM403	Rehlko / Kohler	2	0	không			C không tờ hãng nào nêu tên	
+AUTMP12	AUT-MP12	Electra Molins	1	0	không			C không tờ hãng nào nêu tên	
+AUTMP15	AUT-MP15	Electra Molins	1	0	không			C không tờ hãng nào nêu tên	
+BRAND:COMAP	ComAp (không ghi model)	ComAp	34	0	không			C không tờ hãng nào nêu tên	
+BRAND:DATAKOM	Datakom (không ghi model)	Datakom	4	0	không			C không tờ hãng nào nêu tên	
+BRAND:DEEPSEA	Deep Sea (không ghi model)	Deep Sea	40	0	không			C không tờ hãng nào nêu tên	
+BRAND:DEIF	DEIF (không ghi model)	DEIF	9	0	không			C không tờ hãng nào nêu tên	
+BRAND:HARSEN	Harsen (không ghi model)	Harsen	6	0	không			C không tờ hãng nào nêu tên	
+BRAND:MEBAY	Mebay (không ghi model)	Mebay	7	0	không			C không tờ hãng nào nêu tên	
+BRAND:SHUANGLING	Shuangling (không ghi model)	Shuangling	1	0	không			C không tờ hãng nào nêu tên	
+BRAND:SMARTGEN	SmartGen (không ghi model)	SmartGen	28	0	không			C không tờ hãng nào nêu tên	
+BRAND:WOODWARD	Woodward (không ghi model)	Woodward	2	0	không			C không tờ hãng nào nêu tên	
+BRAND:XINGNUO	Xingnuo (không ghi model)	Xingnuo	1	0	không			C không tờ hãng nào nêu tên	
+DKG116	DKG-116	Datakom	2	8	có	datakom#1003		D đã có dữ liệu	
+DKG307	DKG-307	Datakom	1	80	có	datakom#1002		D đã có dữ liệu	
+DKG309	DKG-309	Datakom	2	96	có	datakom#1001		D đã có dữ liệu	
+DKG317	DKG-317	Datakom	1	0	không		datakom#1002	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE3110	DSE3110	Deep Sea	8	16	có	deep-sea-electronics#1006		D đã có dữ liệu	
+DSE334	DSE 334	Deep Sea	1	0	không		deep-sea-electronics#1012 deep-sea-electronics#1013	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE4310	DSE4310	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE4320	DSE4320	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE4410	DSE4410	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE4420	DSE4420	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE4510	DSE4510	Deep Sea	2	0	không		deep-sea-electronics#1008 deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE4520	DSE4520	Deep Sea	10	0	không		deep-sea-electronics#1008 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1014	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE4520MKII)	
+DSE4520MKII	DSE4520 MKII	Deep Sea	2	20	có	deep-sea-electronics#1008		D đã có dữ liệu	
+DSE4610	DSE4610	Deep Sea	1	9	có	deep-sea-electronics#1009		D đã có dữ liệu	
+DSE4620	DSE4620	Deep Sea	5	4	có	deep-sea-electronics#1009		D đã có dữ liệu	
+DSE5500	DSE5500	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSE5510	DSE5510	Deep Sea	1	0	có	deep-sea-electronics#1034		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+DSE6010	DSE6010	Deep Sea	1	0	có	deep-sea-electronics#1007		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+DSE6010MKII	DSE6010 MKII	Deep Sea	2	11	có	deep-sea-electronics#1007		D đã có dữ liệu	
+DSE6020	DSE6020	Deep Sea	14	0	không		deep-sea-electronics#1007 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1014	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE6020MKII)	
+DSE6020MKII	DSE6020 MKII	Deep Sea	2	5	có	deep-sea-electronics#1007		D đã có dữ liệu	
+DSE6110	DSE6110	Deep Sea	3	0	không		deep-sea-electronics#1002 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1014	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE6110MKIII)	
+DSE6110MKII	DSE6110 MKII	Deep Sea	2	0	không		deep-sea-electronics#1036	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE6110MKIII)	
+DSE6110MKIII	DSE6110 MKIII	Deep Sea	2	29	có	deep-sea-electronics#1002		D đã có dữ liệu	
+DSE6120	DSE6120	Deep Sea	24	0	không		deep-sea-electronics#1002 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1014	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE6120MKIII)	
+DSE6120MKII	DSE6120 MKII	Deep Sea	5	0	không		deep-sea-electronics#1036	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE6120MKIII)	
+DSE6120MKIII	DSE6120 MKIII	Deep Sea	1	18	có	deep-sea-electronics#1002		D đã có dữ liệu	
+DSE6610	DSE6610	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE6620	DSE6620	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7000	DSE7000	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSE7110	DSE7110	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7110MKII	DSE7110 MKII	Deep Sea	1	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7120	DSE7120	Deep Sea	3	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7120MKII	DSE7120MKII	Deep Sea	2	0	không		deep-sea-electronics#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7200	DSE7200	Deep Sea	1	0	không		deep-sea-electronics#1011	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7210	DSE7210	Deep Sea	1	16	có	deep-sea-electronics#1011		D đã có dữ liệu	
+DSE7220	DSE7220	Deep Sea	3	4	có	deep-sea-electronics#1011		D đã có dữ liệu	
+DSE7300	DSE7300	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSE7310	DSE7310	Deep Sea	8	0	không		deep-sea-electronics#1001 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1014	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE7310MKII)	
+DSE7310MKII	DSE7310 MKII	Deep Sea	5	94	có	deep-sea-electronics#1001,deep-sea-electronics#1016		D đã có dữ liệu	
+DSE7320	DSE7320	Deep Sea	41	0	không		deep-sea-electronics#1001 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1014	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE7320MKII)	
+DSE7320MKII	DSE7320MKII	Deep Sea	8	94	có	deep-sea-electronics#1001,deep-sea-electronics#1016		D đã có dữ liệu	
+DSE7410	DSE7410	Deep Sea	2	0	không		deep-sea-electronics#1001 deep-sea-electronics#1003 deep-sea-electronics#1012 deep-sea-electronics#1013	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE7410MKII)	
+DSE7410MKII	DSE7410 MKII	Deep Sea	1	52	có	deep-sea-electronics#1003		D đã có dữ liệu	
+DSE7420	DSE7420	Deep Sea	7	0	không		deep-sea-electronics#1001 deep-sea-electronics#1003 deep-sea-electronics#1012 deep-sea-electronics#1013	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE7420MKII)	
+DSE7420MKII	DSE7420 MKII	Deep Sea	1	52	có	deep-sea-electronics#1003		D đã có dữ liệu	
+DSE7450	DSE7450	Deep Sea	1	0	không		deep-sea-electronics#1036	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE7500	DSE7500	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSE7510	DSE7510	Deep Sea	1	0	có	deep-sea-electronics#1034		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+DSE7570	DSE7570	Deep Sea	1	4	có	deep-sea-electronics#1027		D đã có dữ liệu	
+DSE8000	DSE8000	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSE8003	DSE8003	Deep Sea	1	0	không		deep-sea-electronics#1004 deep-sea-electronics#1005 deep-sea-electronics#1031	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE8003MKII)	
+DSE8003MKII	DSE8003 MKII	Deep Sea	1	10	có	deep-sea-electronics#1031		D đã có dữ liệu	
+DSE8004	DSE8004	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSE8005	DSE8005	Deep Sea	1	0	không		deep-sea-electronics#1031	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE8610	DSE8610	Deep Sea	28	0	không		deep-sea-electronics#1004 deep-sea-electronics#1005 deep-sea-electronics#1010 deep-sea-electronics#1012	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE8610MKII)	
+DSE8610MKII	DSE8610MKII	Deep Sea	8	51	có	deep-sea-electronics#1004,deep-sea-electronics#1034		D đã có dữ liệu	
+DSE8620	DSE8620	Deep Sea	6	0	không		deep-sea-electronics#1010 deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1035	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE8620MKII)	
+DSE8620MKII	DSE8620 MKII	Deep Sea	2	32	có	deep-sea-electronics#1010		D đã có dữ liệu	
+DSE8660	DSE8660	Deep Sea	4	0	không		deep-sea-electronics#1004 deep-sea-electronics#1005 deep-sea-electronics#1012 deep-sea-electronics#1013	B2 dạng ngắn, tờ ghi đời / hậu tố (DSE8660MKII)	
+DSE8660MKII	DSE8660 MKII	Deep Sea	2	42	có	deep-sea-electronics#1005,deep-sea-electronics#1038,deep-sea-electronics#1039		D đã có dữ liệu	
+DSE8680	DSE8680	Deep Sea	1	29	có	deep-sea-electronics#1020,deep-sea-electronics#1026,deep-sea-electronics#1035,deep-sea-electronics#1036,deep-sea-electronics#1037		D đã có dữ liệu	
+DSE8710	DSE8710	Deep Sea	1	0	không		deep-sea-electronics#1036	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE8760	DSE8760	Deep Sea	1	0	không		deep-sea-electronics#1036	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE8810	DSE8810	Deep Sea	1	0	không		deep-sea-electronics#1036	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE8860	DSE8860	Deep Sea	1	0	không		deep-sea-electronics#1036	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE8920	DSE8920	Deep Sea	1	0	không		deep-sea-electronics#1036	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DSE8920MKII	DSE8920MKII	Deep Sea	1	0	không			C không tờ hãng nào nêu tên	
+DSEG4500	DSE G4500	Deep Sea	1	0	không		deep-sea-electronics#1012 deep-sea-electronics#1013 deep-sea-electronics#1030	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+DST4602EVOLUTION	DST4602Evolution	SICES	1	80	có	sices#1004		D đã có dữ liệu	
+EASYGEN100	easYgen-100	Woodward	1	0	không		woodward#1001	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+EASYGEN1000	easYgen-1000	Woodward	1	0	không		woodward#1001	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+EASYGEN1400	easYgen-1400	Woodward	1	18	có	woodward#1001		D đã có dữ liệu	
+EASYGEN1600	easYgen-1600	Woodward	1	21	có	woodward#1001		D đã có dữ liệu	
+EASYGEN1700	easYgen-1700	Woodward	1	21	có	woodward#1001		D đã có dữ liệu	
+EASYGEN1800	easYgen-1800	Woodward	2	23	có	woodward#1001		D đã có dữ liệu	
+EASYGEN3100	easYgen-3100	Woodward	1	42	có	woodward#1003		D đã có dữ liệu	
+EASYGEN3200	easYgen-3200	Woodward	1	0	có	woodward#1003		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+EASYGEN3400	easYgen-3400	Woodward	1	24	có	woodward#1002		D đã có dữ liệu	
+EASYGEN3500	easYgen-3500	Woodward	1	25	có	woodward#1002		D đã có dữ liệu	
+EASYGEN3500XT	easYgen-3500XT	Woodward	1	0	không		woodward#1002	B3 biến thể mà khoá tờ gộp (EASYGEN3500)	
+GC310	GC310	SICES	1	0	không			C không tờ hãng nào nêu tên	
+GC315	GC315	SICES	1	0	có	sices#1002,sices#1003		A2 tờ chung nhiều model (sharedManual) bỏ dòng không nêu tên	luật hẹp E2b
+GC315PLUS	GC315Plus	SICES	1	0	có	sices#1002		A2 tờ chung nhiều model (sharedManual) bỏ dòng không nêu tên	giữ trống / cần tờ riêng (Khoa)
+GC350	GC350	SICES	1	0	không			C không tờ hãng nào nêu tên	
+GC400	GC400	SICES	1	0	có	sices#1003		A2 tờ chung nhiều model (sharedManual) bỏ dòng không nêu tên	giữ trống / cần tờ riêng (Khoa)
+GC500PLUS	GC500Plus	SICES	1	0	không			C không tờ hãng nào nêu tên	
+GC600	GC600	SICES	1	53	có	sices#1001		D đã có dữ liệu	
+GCCP	GCCP	Cat	1	0	không			C không tờ hãng nào nêu tên	
+GCCP12	GCCP 1.2	Cat	1	0	không			C không tờ hãng nào nêu tên	
+GCCP13	GCCP 1.3	Cat	1	0	không			C không tờ hãng nào nêu tên	
+HGM1000E	HGM1000E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1100E	HGM1100E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1250E	HGM1250E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1375	HGM1375	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1500E	HGM1500E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1500EA	HGM1500EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1500EB	HGM1500EB	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1650E	HGM1650E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1650EA	HGM1650EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1650EB	HGM1650EB	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1790	HGM1790	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM1875	HGM1875	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2063E	HGM2063E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2063EA	HGM2063EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2200E	HGM2200E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2200EA	HGM2200EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2250E	HGM2250E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2250EA	HGM2250EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2500E	HGM2500E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2500EA	HGM2500EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2500EB	HGM2500EB	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2500EC	HGM2500EC	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2750E	HGM2750E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM2750EA	HGM2750EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3000E	HGM3000E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3000EA	HGM3000EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3300E	HGM3300E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3300EA	HGM3300EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3300EB	HGM3300EB	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3438E	HGM3438E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3438EA	HGM3438EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3575	HGM3575	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3575E	HGM3575E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3750E	HGM3750E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM3750EA	HGM3750EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM4020T	HGM4020T	SmartGen	2	100	có	smartgen#1009		D đã có dữ liệu	
+HGM410	HGM410	SmartGen	1	17	có	smartgen#1010		D đã có dữ liệu	
+HGM4125E	HGM4125E	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM4125EA	HGM4125EA	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM420	HGM420	SmartGen	3	38	có	smartgen#1010		D đã có dữ liệu	
+HGM6100CAN	HGM6100CAN	SmartGen	1	0	không		smartgen#1001	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM6100N	HGM6100N	SmartGen	2	0	có	smartgen#1001		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+HGM6100U	HGM6100U	SmartGen	1	0	có	smartgen#1002		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+HGM6110	HGM6110	SmartGen	15	0	không		smartgen#1001	B2 dạng ngắn, tờ ghi đời / hậu tố (HGM6110CAN,HGM6110N)	
+HGM6110CAN	HGM6110CAN	SmartGen	1	100	có	smartgen#1001		D đã có dữ liệu	
+HGM6110N	HGM6110N	SmartGen	5	73	có	smartgen#1001		D đã có dữ liệu	
+HGM6110NC	HGM6110NC	SmartGen	2	78	có	smartgen#1001		D đã có dữ liệu	
+HGM6110U	HGM6110U	SmartGen	2	34	có	smartgen#1002		D đã có dữ liệu	
+HGM6110UC	HGM6110UC	SmartGen	1	41	có	smartgen#1002		D đã có dữ liệu	
+HGM6120	HGM6120	SmartGen	10	0	không		smartgen#1001	B2 dạng ngắn, tờ ghi đời / hậu tố (HGM6120CAN,HGM6120N)	
+HGM6120CAN	HGM6120CAN	SmartGen	4	99	có	smartgen#1001		D đã có dữ liệu	
+HGM6120CAN4G	HGM6120CAN-4G	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM6120N	HGM6120N	SmartGen	12	70	có	smartgen#1001		D đã có dữ liệu	
+HGM6120NC	HGM6120NC	SmartGen	1	77	có	smartgen#1001		D đã có dữ liệu	
+HGM6120U	HGM6120U	SmartGen	3	33	có	smartgen#1002		D đã có dữ liệu	
+HGM6120UC	HGM6120UC	SmartGen	2	42	có	smartgen#1002		D đã có dữ liệu	
+HGM6500	HGM6500	SmartGen	1	0	không		smartgen#1004 smartgen#1013	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM7100A	HGM7100A	SmartGen	1	0	không		smartgen#1008	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM7100N	HGM7100N	SmartGen	1	0	có	smartgen#1007		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+HGM7110	HGM7110	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM7110N	HGM7110N	SmartGen	1	135	có	smartgen#1007		D đã có dữ liệu	
+HGM7120A	HGM7120A	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM7120N	HGM7120N	SmartGen	1	45	có	smartgen#1007		D đã có dữ liệu	
+HGM7120UC	HGM7120UC	SmartGen	1	0	không			C không tờ hãng nào nêu tên	
+HGM7200	HGM7200	SmartGen	1	0	có	smartgen#1008		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+HGM7210	HGM7210	SmartGen	2	133	có	smartgen#1008		D đã có dữ liệu	
+HGM7210CAN	HGM7210CAN	SmartGen	1	135	có	smartgen#1008		D đã có dữ liệu	
+HGM7220	HGM7220	SmartGen	1	133	có	smartgen#1008		D đã có dữ liệu	
+HGM7220CAN	HGM7220CAN	SmartGen	1	135	có	smartgen#1008		D đã có dữ liệu	
+HGM9210	HGM9210	SmartGen	1	0	không		smartgen#1003 smartgen#1004 smartgen#1006 smartgen#1013	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM9220	HGM9220	SmartGen	1	0	không		smartgen#1003 smartgen#1004 smartgen#1006 smartgen#1013	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM9310	HGM9310	SmartGen	1	118	có	smartgen#1012		D đã có dữ liệu	
+HGM9310CAN	HGM9310CAN	SmartGen	1	0	không		smartgen#1012	B3 biến thể mà khoá tờ gộp (HGM9310)	
+HGM9310MPU	HGM9310MPU	SmartGen	1	0	không		smartgen#1012	B3 biến thể mà khoá tờ gộp (HGM9310)	
+HGM9320	HGM9320	SmartGen	2	118	có	smartgen#1012		D đã có dữ liệu	
+HGM9320CAN	HGM9320CAN	SmartGen	1	0	không		smartgen#1012	B3 biến thể mà khoá tờ gộp (HGM9320)	
+HGM9320MPU	HGM9320MPU	SmartGen	1	0	không		smartgen#1012	B3 biến thể mà khoá tờ gộp (HGM9320)	
+HGM9410	HGM9410	SmartGen	1	0	không		smartgen#1003 smartgen#1004 smartgen#1006 smartgen#1013	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM9420	HGM9420	SmartGen	1	0	không		smartgen#1003 smartgen#1004 smartgen#1006 smartgen#1013	B2 dạng ngắn, tờ ghi đời / hậu tố (HGM9420N)	
+HGM9420LT	HGM9420LT	SmartGen	1	0	không		smartgen#1011	A1 tiêu đề viết liền bằng gạch dưới	sửa ctlNames/mentionsOf
+HGM9420N	HGM9420N	SmartGen	1	301	có	smartgen#1011		D đã có dữ liệu	
+HGM9500	HGM9500	SmartGen	1	0	không		smartgen#1003 smartgen#1005 smartgen#1014	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM9510	HGM9510	SmartGen	7	570	có	smartgen#1003,smartgen#1014		D đã có dữ liệu	
+HGM9510N	HGM9510N	SmartGen	2	336	có	smartgen#1005		D đã có dữ liệu	
+HGM9520	HGM9520	SmartGen	1	236	có	smartgen#1013		D đã có dữ liệu	
+HGM9520N	HGM9520N	SmartGen	1	0	không		smartgen#1005	B3 biến thể mà khoá tờ gộp (HGM9520)	
+HGM9530	HGM9530	SmartGen	2	285	có	smartgen#1004		D đã có dữ liệu	
+HGM9530N	HGM9530N	SmartGen	1	336	có	smartgen#1005		D đã có dữ liệu	
+HGM9540	HGM9540	SmartGen	1	0	không		smartgen#1004	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+HGM9600	HGM9600	SmartGen	1	0	có	smartgen#1006		B1 bảng gắn nhưng tên họ / tờ "also allows" (đã soát #1317)	
+HGM9610	HGM9610	SmartGen	1	149	có	smartgen#1006		D đã có dữ liệu	
+HGM9620	HGM9620	SmartGen	1	239	có	smartgen#1006		D đã có dữ liệu	
+IG1000	IG1000	ComAp	2	0	không			C không tờ hãng nào nêu tên	
+IG200	IG200	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+IG500	IG500	ComAp	1	0	không		comap#1008	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+IGNT	IG-NT	ComAp	1	0	không		comap#1004 comap#1006	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+IGNTCBB	IG-NTC-BB	ComAp	1	0	không		comap#1007	B4 chỉ nhắc trong tờ của sản phẩm khác / tên họ	
+INTELIDRIVE	InteliDrive	ComAp	1	16	có	comap#1020		D đã có dữ liệu	
+INTELIDRIVEDCUMARINE	InteliDrive DCU Marine	ComAp	1	0	không		comap#1020	B3 biến thể mà khoá tờ gộp (INTELIDRIVE)	
+INTELIGEN	InteliGen	ComAp	5	0	không		comap#1004 comap#1005 comap#1006 comap#1007	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELIGEN1000,INTELIGEN4)	
+INTELIGEN1000	InteliGen 1000	ComAp	1	43	có	comap#1013		D đã có dữ liệu	
+INTELIGEN1000MARINE	InteliGen 1000 Marine	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+INTELIGEN4	InteliGen 4	ComAp	1	48	có	comap#1009		D đã có dữ liệu	
+INTELIGEN500	InteliGen 500	ComAp	1	52	có	comap#1008		D đã có dữ liệu	
+INTELIGENNT	InteliGen NT	ComAp	2	63	có	comap#1004,comap#1006		D đã có dữ liệu	
+INTELIGENNTC	InteliGen NTC	ComAp	1	71	có	comap#1005,comap#1007		D đã có dữ liệu	
+INTELILITE	InteliLite	ComAp	2	0	không		comap#1001 comap#1002 comap#1003 comap#1011	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELILITE4AMF20,INTELILITE4AMF25)	
+INTELILITE4	InteliLite 4	ComAp	1	0	không		comap#1001 comap#1002 comap#1003 comap#1011	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELILITE4AMF20,INTELILITE4AMF25)	
+INTELILITE4AMF20	InteliLite 4 AMF20	ComAp	1	33	có	comap#1002		D đã có dữ liệu	
+INTELILITE4AMF25	InteliLite 4 AMF25	ComAp	1	37	có	comap#1001		D đã có dữ liệu	
+INTELILITE4AMF8	InteliLite 4 AMF8	ComAp	1	31	có	comap#1011		D đã có dữ liệu	
+INTELILITE4AMF9	InteliLite 4 AMF9	ComAp	1	36	có	comap#1012		D đã có dữ liệu	
+INTELILITE4MRS16	InteliLite 4 MRS16	ComAp	2	35	có	comap#1003		D đã có dữ liệu	
+INTELILITEMRS15	InteliLITE MRS15	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+INTELILITENTAMF20	InteliLite NT AMF20	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+INTELILITENTMRS15	InteliLITE NT MRS15	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+INTELIMAINS	InteliMains	ComAp	1	0	không		comap#1019	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELIMAINSNTC)	
+INTELIMAINSNTC	InteliMains NTC	ComAp	1	30	có	comap#1019		D đã có dữ liệu	
+INTELINANO	InteliNano	ComAp	1	0	không		comap#1021	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELINANOAMF5)	
+INTELINANOAMF5	InteliNano AMF5	ComAp	1	33	có	comap#1021		D đã có dữ liệu	
+INTELISYS	InteliSys	ComAp	1	0	không		comap#1017 comap#1018 comap#1020	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELISYSGAS,INTELISYSNTC)	
+INTELISYSGAS	InteliSys Gas	ComAp	1	36	có	comap#1018		D đã có dữ liệu	
+INTELISYSNT	InteliSys NT	ComAp	1	0	không		comap#1020	B2 dạng ngắn, tờ ghi đời / hậu tố (INTELISYSNTC)	
+INTELISYSNTC	InteliSys NTC	ComAp	1	39	có	comap#1017		D đã có dữ liệu	
+INTELIVISION15TOUCH	InteliVision 15 Touch	ComAp	1	0	không			C không tờ hãng nào nêu tên	
+M80D	M80-D	Rehlko	1	0	không			C không tờ hãng nào nêu tên	
+MP15	MP15	Electra Molins	1	0	không			C không tờ hãng nào nêu tên	
+MRS10	MRS10	ComAp	2	0	không			C không tờ hãng nào nêu tên	
+MRS16	MRS16	ComAp	2	0	không			C không tờ hãng nào nêu tên	
+PC12	PC 1.2	Cummins	1	0	không			C không tờ hãng nào nêu tên	
+PLC500	PLC-500	PowerLink	1	0	không			C không tờ hãng nào nêu tên	
+PLC920	PLC-920	PowerLink	1	0	không			C không tờ hãng nào nêu tên	
+POWERCOMMAND11	PowerCommand 1.1	Cummins	1	0	không			C không tờ hãng nào nêu tên	
+POWERCOMMAND12	PowerCommand 1.2	Cummins	1	0	không			C không tờ hãng nào nêu tên	
+POWERCOMMAND22	PowerCommand 2.2	Cummins	1	0	không			C không tờ hãng nào nêu tên	
+POWERCOMMAND33	PowerCommand 3.3	Cummins	2	0	không			C không tờ hãng nào nêu tên	
+POWERSTART0600	PowerStart 0600	Cummins	1	0	không			C không tờ hãng nào nêu tên	
+PS0600	PS0600	Cummins	1	0	không			C không tờ hãng nào nêu tên	
+RGK420SA	RGK420SA	Lovato	1	0	không			C không tờ hãng nào nêu tên	
+SGC420	SGC-420	DEIF	2	40	có	deif#1003		D đã có dữ liệu	
+TG350	TG350	DynaGen	1	0	không			C không tờ hãng nào nêu tên	
