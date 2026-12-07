@@ -43,6 +43,7 @@ import { useBot as rowFlagsUse, blockedRows, lineKey } from "./row-flags-lib.mjs
 import * as ET from "./engine-traits.mjs";
 import { variantFamily } from "./engine-variant.mjs";
 import * as CM from "./ctl-module.mjs";
+import * as CR from "./ctl-req.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
 
@@ -3586,10 +3587,37 @@ export function webInBand(p, cap) {
 }
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null }) {
+// ctlStd: Map khoá BĐK (CAT.keyOf) → fields của doc bản chuẩn BĐK (việc C, ctl-req.mjs). null (mặc định) = không chấm theo bản
+// chuẩn, y như trước. Nguồn bản chuẩn cho lượt bot là bước sau (đặc tả ctl-hsmt-de-xuat mục 3.2.3); hiện chỉ test / đo truyền.
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, ctlStd = null }) {
   suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
+  // Một lá check BĐK (phần của nhóm hoặc check đơn) chấm theo doc bản chuẩn của BĐK cấu hình (khoá đúng model, không lấy đời khác).
+  // Kết quả của code thay câu trả lời agent (giữ ở codeWas, commRestore trả lại ở lần check sau); null = giữ nguyên.
+  const tableRows = (id, n) => (sup.get(id)?.specTables || []).find((t) => Number(t.n) === Number(n))?.rows || null;
+  const ctlStdApply = (c, x) => {
+    const key = CAT.keyOf(ctlModelOf(c.controller));
+    // BĐK ghi không đời / tên tắt ("DSE7320", "AMF25"): doc của đời / tên đầy đủ theo GENERATION (như factsFor), CHỈ khi đúng một doc;
+    // mọi kết quả là "cần xác nhận đời", không hạ "đạt" của agent (luật `version`; Khoa 07/12/2026 câu 9, phiên IB2600601829).
+    // Doc đúng khoá mà không có trường nào để chấm (DSE7320 trơn chỉ có hãng / model) cũng coi như không có.
+    const own = CR.hasStdData(ctlStd.get(key)), gens = own ? [] : [...ctlStd.keys()].filter((k) => GENERATION.some((g) => g(key, k)) && CR.hasStdData(ctlStd.get(k)));
+    const docKey = own ? key : gens.length === 1 ? gens[0] : null, fields = docKey ? ctlStd.get(docKey) : null, other = docKey && docKey !== key;
+    if (other && x.status !== "unclear") return;
+    const code = reqs.get(norm(x.group ? x.group.item : x.item))?.code || x.code;
+    const r = fields && CR.ctlStdEval({ name: x.name || x.item, requirement: x.group ? x.group.requirement : x.requirement, status: x.status, grouped: !!x.group, single: !!x.group && (x.group.parts || []).length === 1 },
+      code, fields, { facts: other ? [] : factsOf(c, "controller"), rowsOf: tableRows, groupItem: x.group ? x.group.item : x.item, groupRequirement: x.group ? x.group.requirement : "" });
+    if (!r) return;
+    if (other) { r.notes.unshift(`Bản chuẩn của ${docKey} (${CR.STATUS_VI[r.status]}); cấu hình ghi ${c.controller.model}, cần NCC xác nhận đúng đời / model.`); r.status = "confirm"; }
+    CM.stash(x);
+    if (x.unverified) { x.codeWas.unverifiedWas = true; delete x.unverified; }
+    Object.assign(x, { status: r.status, offered: r.offered, sourceQuote: r.sourceQuote, ctlStd: { key: docKey, ...(other ? { version: docKey } : {}), ...(r.generic ? { generic: true } : {}), ...(r.variant ? { variant: r.variant } : {}) },
+      note: [`Code chấm theo bản chuẩn bộ điều khiển ${c.controller.model}${r.generic ? " (yêu cầu chung: đủ bộ bảo vệ cơ bản)" : ""}.`, ...r.notes].join(" ") });
+    if (r.factSrc) x.factSrc = r.factSrc; else delete x.factSrc;
+    if (r.alsoQuotes.length) x.alsoQuotes = r.alsoQuotes;
+    if (r.status === "confirm") x.confirm = "order"; else delete x.confirm;
+    delete x.hint; delete x.wordsMissing;
+  };
   const inHsmt = (q) => !!q && H.includes(norm(q));
   // Figures of a model from any supplier's row or datasheet (modelFacts); a check may quote one with factSrc.
   const built = CAT.build(suppliers), facts = modelFacts(built, suppliers), altKva = altKvaOf(suppliers, built), RT = sourceRatings(suppliers, sourcesDir), engSheets = engineSheetsOf(built, suppliers);
@@ -4261,6 +4289,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       }
       // Truyền thông (Q5, Khoa 20/11/2026): a part that names 4G / Ethernet / BMS... is met only when its quote says it.
       if (isComm(x)) CM.commWords(x, factsOf(c, "controller"));
+      // Yêu cầu đặc biệt về BĐK chấm theo bản chuẩn (việc C, Khoa duyệt 03/12/2026; ctl-req.mjs): chỉ khi được truyền ctlStd.
+      if (ctlStd && x.part === "controller" && c.controller?.model) ctlStdApply(c, x);
       // An "unclear" whose source has a line about it: the agent wrote "Nguồn không ghi" for the event log of a DSE8610
       // whose datasheet says "The event log records 250 events" (2026-11-03). The code does not judge the line; it
       // names it, the agent reads it (check prints it) and the web shows it.
@@ -4713,7 +4743,8 @@ export function madeChecks(c, reqs, row, built) {
 export function confirmChecks(c, reqs = []) {
   const kinds = new Map(reqs.map((r) => [norm(r.item), confirmKindOf(r)]));
   for (const x of c.checks || []) {
-    if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; }
+    // "Cần xác nhận" do code chấm theo bản chuẩn BĐK (ctlStd, cùng lượt check này) giữ nguyên.
+    if (x.status === "confirm" && !x.ctlStd) { x.status = "unclear"; delete x.confirm; }
     const k = kinds.get(norm(x.item));
     if (x.status !== "unclear" || !k || x.unverified || x.conflict || x.version || x.parts?.length) continue;
     x.status = "confirm"; x.confirm = k;
