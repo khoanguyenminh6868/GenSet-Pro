@@ -20,6 +20,8 @@ Phiên đang làm PR: ctl-sheet-facts `session_011tAj4QeufAsSxwzGCqQRSJ` (EASYGE
 
 Hàng chờ sau merge: sau #1320 + #1322 → PR changchai n2002 công suất + model tổ máy lệch cột; sau #1319 → PR nhãn nhóm rồi C chấm BĐK HSMT; sau #1323 → bật cờ.
 
+Repo đã PRIVATE 07/12 (Khoa). DỌN BỘ NHỚ (Khoa 07/12 duyệt theo báo cáo rà của sub agent: gộp luật trùng, xoá mục cũ / đã trả lời, chuyển trạng thái / số đo / bẫy code ra khỏi bộ nhớ, tách dòng dài; 217 → ~100–115 KB): CHỜ #1325 (phiên khác, sửa cả bộ nhớ) merge → sub agent trên máy làm từng tệp trong worktree từ origin/main, Backup sau mỗi tệp; gộp luôn vào PR bộ nhớ cuối đợt.
+
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần). PR bộ nhớ cuối đợt: CHƯA làm (Backup trong worktree từ origin/main mới nhất).
 
 Lịch dò: send_later 12:38Z. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
