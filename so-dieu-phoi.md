@@ -9,7 +9,7 @@ PR MỞ (phiên cloud trừ khi ghi khác):
 - #1324 ctl-sheet-facts (đầu 6ab8c04a, đã sửa 33 cặp): soát lần 2 `session_011tAj4Nzx7M7Ck5g5vwtJey` + đo 24 `session_011tAj4PRvnTmfniAV8J2Eba` → merge + publish → PR bỏ ngoại lệ woodward #1321 (Khoa ok) → tờ DSE hai cột việc riêng (Khoa ok).
 - #1330 modelFacts bỏ NCC incomplete (Khoa ok): `session_011tAj4NQh6SJzuJWaJaygQs` đang đo (cờ 1: 0 đổi) → soát → merge TRƯỚC #1329.
 - #1329 cờ GENBID_STD_ENGINE mặc định BẬT (Khoa ok): `session_011tAj4NWdHT8kH2dMjUfQPf` đang đo cờ tắt → soát → merge sau #1330 → update-bot máy.
-- #1333 changchai n2002: `session_011tAj4PZpYXznP3pCp6h95Q` đang đo. Dùng nopower / dropgenset / dropspec (không gán lại tên tổ máy theo kVA — đề xuất "không", chờ Khoa) → soát → merge.
+- #1333 changchai n2002: `session_011tAj4PZpYXznP3pCp6h95Q` đang đo. Dùng nopower / dropgenset / dropspec + Khoa 07/12 "gán ngoại lệ cho ca này": GÁN tên tổ máy theo kVA (CC12M c1, CC15M/MS c2, CC20M/MS c3, CC25M c4) bằng ngoại lệ tường minh, đã nhắn phiên; đo lại trên đầu mới → soát → merge.
 - #1332 CI bỏ qua PHIEN-CON.md / CLAUDE.md (Khoa ok): diff đã xem đúng; job suppliers xanh → merge.
 - Nhãn nhóm "Thông số bộ điều khiển" (sau #1319): `session_011tAj4SCrKXntRN3Dzfi2co` → PR → xem → merge → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
 - GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` (đã nhắn làm tiếp 13:50Z) → PR nháp → soát.
