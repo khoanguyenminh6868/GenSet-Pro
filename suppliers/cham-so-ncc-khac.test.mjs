@@ -50,6 +50,23 @@ test("yêu cầu có ≥ / tối thiểu: không so, chỉ ghi chú", () => {
   assert.match(x.note, /nguồn của cấu hình không ghi/);
 });
 
+test("soát #1339: chữ so sánh trơn (trên / lớn hơn / ít nhất) không so; dấu chấm nghìn 1.500 = 1500", () => {
+  const O = { ...OTHER, "4M10G4D0": { ...OTHER["4M10G4D0"], oil_capacity: [{ value: 4.5, unit: "L", ids: ["powerpack"] }], cylinders: [{ value: 6, ids: ["powerpack"] }] } };
+  const R = [...REQS, { code: "cylinders", item: "Số xi lanh", requirement: "ít nhất 4 xi lanh", part: "engine" }];
+  for (const req of ["trên 4,5 lít", "lớn hơn 4,5 lít", "nhỏ hơn 4,5 lít", "dưới 4,5 lít"]) {
+    const x = stdOtherChecks(cfg("4M10G4D0", [chk("Dung tích dầu bôi trơn", req)]), REQS, O).checks[0];
+    assert.equal(x.status, "unclear", req);
+    assert.match(x.note, /nguồn của cấu hình không ghi/, req);
+    assert.doesNotMatch(x.note, /khớp yêu cầu|KHÁC/, req);
+  }
+  const cyl = stdOtherChecks(cfg("4M10G4D0", [chk("Số xi lanh", "ít nhất 4 xi lanh")]), R, O).checks[0];
+  assert.equal(cyl.status, "unclear");
+  assert.match(cyl.note, /6 \(powerpack\); nguồn của cấu hình không ghi/);
+  const sp = stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", "1.500 v/p")]), REQS, OTHER).checks[0];
+  assert.equal(sp.status, "confirm");
+  assert.match(sp.note, /khớp yêu cầu HSMT/);
+});
+
 test("không đụng: check có câu trích nguồn, check đạt / không đạt, nhóm, phần khác động cơ, model không có số", () => {
   const keep = [chk("Tốc độ quay", "1500 v/p", { sourceQuote: "| 1500 |" }), chk("Tốc độ quay", "1500 v/p", { status: "met" }),
     chk("Tốc độ quay", "1500 v/p", { parts: [{ item: "a", status: "unclear" }] }), chk("Tốc độ quay", "1500 v/p", { part: "genset" }),
