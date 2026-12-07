@@ -4,17 +4,17 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 19:55Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 20:30Z UTC)
 
-main = dde43bb9 (#1342; #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Bot máy KHÔNG chạy (tác vụ Ready, không tự bật).
+main = 67ef74bb (#1338 việc C bước 1; #1342, #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Publish 67ef74bb đang chạy (publish dde43bb9 hỏng startup_failure Actions, bản sau phủ). Bot máy KHÔNG chạy (không tự bật).
 
 PR / VIỆC MỞ:
-- #1338 C bước 1: soát lần 2 ĐẠT (af7c3102); đầu cbe3eede = chỉ gộp main → chờ CI → merge → đóng tác giả `…RV2P3Gjg37EYhSqFK`. Sau → B4.
-- #1339: đã sửa lần 2 (c09a3a7d) → soát lần 3 `session_011tAj4PZM2bxx4YVTQkKQqw` (≥ 100 ca âm).
-- #1340: soát ĐẠT; đo lại 27 lượt; 8M21: nhắn phiên điều tra áp luật "tờ hãng → dropspec" nếu đối chứng là tờ Baudouin. #1337 sau cùng.
-- #1343 GP-CGM: đo (do-1343.md) 289 lượt đổi, 72 nghi sai: 55 do tờ cgm lưu dung tích KHÔNG đơn vị (luật disp tắt), 17 do số tờ green-power lệch. Đã nhắn tác giả (phiên máy genset-pro-40): ghi đơn vị; dropspec ca có tờ hãng đối chứng (8M21, 4M10G2D0/S, TAD843GE, TWD1744GE, 16M33G1900/5); gộp main (cờ STD bật) → điều phối giao đo lại + soát phần sửa.
-- #1345 tờ DSE hai cột (nháp): `session_011tAj4Pxv6sdXBVdhHU6LNn` đang đo → soát.
-- Codex datasheet: 316 / 510, hết hạn mức, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
+- #1339: soát lần 3 KHÔNG ĐẠT (1.565 / 9.144 ca ghi chú sai) → điều phối quyết đổi sang danh sách TRẮNG (chỉ so dạng đơn giản, còn lại chỉ ghi số NCC khác) → phiên điều tra sửa + chạy lại probe → soát lần 4.
+- #1340 (02a3437d, thêm dropspec 8M21 theo luật tờ hãng) + #1345 tờ DSE hai cột (9f6b4995): soát `session_011tAj4RXGZN17qNBXkBSc3j` → merge. Tác giả DSE `…Pxv6sdXBVdhHU6LNn`. #1337 sau cùng.
+- #1343 GP-CGM đã sửa (96cf6a95): đo lại + soát phần sửa `session_011tAj4NAXJcSU4WPzEr5ksX` → merge.
+- Việc C bước 2 (nối bản chuẩn BĐK cho lượt bot, cờ riêng mặc định TẮT): `session_011tAj4QEhP9UmcMPuyxdvRf`.
+- B4 "Tên khác" BĐK: `session_011tAj4RT2pJqcr8RJ16nwBn`.
+- Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 30 phút.
 
@@ -36,6 +36,8 @@ Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc cò
 - DP158CC / DP158CD (green-power 10 xi lanh 18.273 cc ↔ aosif 8V 15,1 L) và GP250 A/H DP086CB (4 ↔ 6 xi lanh): không có tờ hãng đối chứng → bên nào đúng?
 - #1339: mục "cần xác nhận theo NCC khác" khi XẾP HẠNG cấu hình tính như "chưa rõ" (đề xuất, đúng ý "không tính đạt") hay như hiện tại (không bị trừ)?
 - Bấm Gợi ý lại IB2600601829 sau khi các PR merge?
+- Việc C: câu A (gom tên bảo vệ / cảnh báo, đề xuất giữ chưa rõ) và B (BĐK không ghi đời → "cần xác nhận đúng đời") ở nghiem-thu/ctl-hsmt-c.md mục "Câu cần Khoa". Bước 2 điều phối đã giao (cờ mặc định tắt).
+- green-power: 33 tờ ghi dung tích không đơn vị → để trống (đang làm) hay ngoại lệ "cc"?
 - green-power: 1.296 PDF (4 bản đầu phát ST / LE / LI / MC mỗi tổ máy) > dải 999 → điều phối chọn giữ 1 bản / tổ máy (ST trước); bộ đọc riêng cho tờ green-power + cgm (bộ đọc cũ ra 0 bản ghi). Khoa xem lại.
 - cgm-italia: 15 chỗ bảng tổng ≠ tờ riêng (vd 600B / 800B: bảng 6M31 8 xi lanh, tờ 6M33 6 / 12M26 12) — xử lý từng ca (danh sách trong nghiem-thu/gp-cgm-datasheet.md khi có).
 
