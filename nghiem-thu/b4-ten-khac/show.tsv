@@ -1,0 +1,7 @@
+model	ben	dong
+HGM9420LT	main	Cảnh báo|Máy phát|Lệch áp / áp thứ tự nghịch|src=Gen Volt Unbalance
+HGM9420LT	main	Cảnh báo|Tên khác (nguyên văn nguồn)|Gen Volt Imbalance|src=Gen Volt Imbalance
+HGM9420LT	nhanh	Cảnh báo|Máy phát|Lệch áp / áp thứ tự nghịch|src=Gen Volt Imbalance ; Gen Volt Unbalance
+HGM9420N	main	Cảnh báo|Máy phát|Lệch áp / áp thứ tự nghịch|src=Gen Volt Unbalance
+HGM9420N	main	Cảnh báo|Tên khác (nguyên văn nguồn)|Gen Volt Imbalance|src=Gen Volt Imbalance
+HGM9420N	nhanh	Cảnh báo|Máy phát|Lệch áp / áp thứ tự nghịch|src=Gen Volt Imbalance ; Gen Volt Unbalance

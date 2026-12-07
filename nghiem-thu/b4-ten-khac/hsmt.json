@@ -1,0 +1,200 @@
+{
+ "low_oil_pressure": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 336,
+  "goiMuaMoi": 334,
+  "dong_hoac_ve": 385
+ },
+ "high_coolant_temp": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 320,
+  "goiMuaMoi": 317,
+  "dong_hoac_ve": 374
+ },
+ "overload": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 267,
+  "goiMuaMoi": 267,
+  "dong_hoac_ve": 313
+ },
+ "overspeed": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 245,
+  "goiMuaMoi": 245,
+  "dong_hoac_ve": 265
+ },
+ "underfrequency": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 245,
+  "goiMuaMoi": 245,
+  "dong_hoac_ve": 264
+ },
+ "overfrequency": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 236,
+  "goiMuaMoi": 236,
+  "dong_hoac_ve": 253
+ },
+ "emergency_stop": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 221,
+  "goiMuaMoi": 217,
+  "dong_hoac_ve": 301
+ },
+ "overvoltage": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 208,
+  "goiMuaMoi": 207,
+  "dong_hoac_ve": 230
+ },
+ "undervoltage": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 200,
+  "goiMuaMoi": 199,
+  "dong_hoac_ve": 221
+ },
+ "overcurrent": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 183,
+  "goiMuaMoi": 183,
+  "dong_hoac_ve": 216
+ },
+ "low_fuel_level": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 170,
+  "goiMuaMoi": 170,
+  "dong_hoac_ve": 182
+ },
+ "short_circuit": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 155,
+  "goiMuaMoi": 155,
+  "dong_hoac_ve": 166
+ },
+ "underspeed": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 116,
+  "goiMuaMoi": 116,
+  "dong_hoac_ve": 126
+ },
+ "aux_undervoltage": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 110,
+  "goiMuaMoi": 110,
+  "dong_hoac_ve": 126
+ },
+ "aux_overvoltage": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 75,
+  "goiMuaMoi": 75,
+  "dong_hoac_ve": 80
+ },
+ "fail_to_start": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 70,
+  "goiMuaMoi": 70,
+  "dong_hoac_ve": 74
+ },
+ "maintenance_due": {
+  "how": "từ khoá (trần trên)",
+  "goi": 48,
+  "goiMuaMoi": 46,
+  "dong_hoac_ve": 50
+ },
+ "charge_fail": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 46,
+  "goiMuaMoi": 46,
+  "dong_hoac_ve": 55
+ },
+ "reverse_power": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 38,
+  "goiMuaMoi": 38,
+  "dong_hoac_ve": 41
+ },
+ "low_temperature": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 28,
+  "goiMuaMoi": 28,
+  "dong_hoac_ve": 28
+ },
+ "low_coolant_level": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 28,
+  "goiMuaMoi": 28,
+  "dong_hoac_ve": 29
+ },
+ "sensor_open": {
+  "how": "từ khoá (trần trên)",
+  "goi": 26,
+  "goiMuaMoi": 26,
+  "dong_hoac_ve": 26
+ },
+ "voltage_unbalance": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 12,
+  "goiMuaMoi": 12,
+  "dong_hoac_ve": 12
+ },
+ "breaker_op_fail": {
+  "how": "từ khoá (trần trên)",
+  "goi": 12,
+  "goiMuaMoi": 12,
+  "dong_hoac_ve": 12
+ },
+ "thd_high": {
+  "how": "từ khoá (trần trên)",
+  "goi": 12,
+  "goiMuaMoi": 12,
+  "dong_hoac_ve": 13
+ },
+ "high_oil_temp": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 11,
+  "goiMuaMoi": 11,
+  "dong_hoac_ve": 11
+ },
+ "low_oil_level": {
+  "how": "từ khoá (trần trên)",
+  "goi": 8,
+  "goiMuaMoi": 8,
+  "dong_hoac_ve": 8
+ },
+ "ecu_fault": {
+  "how": "từ khoá (trần trên)",
+  "goi": 5,
+  "goiMuaMoi": 4,
+  "dong_hoac_ve": 6
+ },
+ "loss_of_phase": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 4,
+  "goiMuaMoi": 4,
+  "dong_hoac_ve": 4
+ },
+ "earth_fault": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 3,
+  "goiMuaMoi": 3,
+  "dong_hoac_ve": 3
+ },
+ "phase_sequence": {
+  "how": "vế đọc trọn (ctl-req)",
+  "goi": 2,
+  "goiMuaMoi": 2,
+  "dong_hoac_ve": 2
+ },
+ "sync_fail": {
+  "how": "từ khoá (trần trên)",
+  "goi": 1,
+  "goiMuaMoi": 1,
+  "dong_hoac_ve": 1
+ },
+ "speed_signal_loss": {
+  "how": "từ khoá (trần trên)",
+  "goi": 1,
+  "goiMuaMoi": 1,
+  "dong_hoac_ve": 1
+ }
+}
