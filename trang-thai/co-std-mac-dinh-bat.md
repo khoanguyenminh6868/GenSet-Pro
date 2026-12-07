@@ -1,5 +1,8 @@
 # co-std-mac-dinh-bat
-- 2026-12-07 ~13:20 UTC: mã + test xong, PR NHÁP #1329 (nhánh `co-std-mac-dinh-bat`, đầu 7374055c). KHÔNG merge.
-- Đang đo top 30 cờ tắt (=0) ↔ bật (không đặt) bằng do-gop.mjs trên cùng bidhist 07/12 12:54Z (~1 giờ). Báo cáo: `nghiem-thu/co-std-mac-dinh-bat.md` (chưa có).
-- Cổng bot thật (đã thử): main 0f4da3f5 + 4 NCC incomplete trên web → cổng `ok`, dùng bản chuẩn (6.296 động cơ), không rơi đường cũ.
-- Chờ Khoa: chưa có.
+- 2026-12-07 ~15:35 UTC: XONG. PR NHÁP #1329 (nhánh `co-std-mac-dinh-bat`, đầu 5c8262b9 = main 9210f6b1 + PR), CI xanh. KHÔNG merge.
+- Cờ `GENBID_STD_ENGINE` mặc định BẬT (chỉ "0" tắt); start-bot.sh không ép 0; test sửa theo nghĩa mới.
+- Đo top 30 tắt (=0) ↔ bật (không đặt) trên 5c8262b9: 61 / 995 lượt, 121 ra / 118 vào, 0 đổi điểm; chưa giải thích 0 (trùng 239/239 dòng lần đo 03/12).
+- Cổng bot thật: 4 NCC incomplete trên web không còn đưa lượt về đường cũ (cổng ok, 6.296 động cơ).
+- Báo cáo: `nghiem-thu/co-std-mac-dinh-bat.md` + `.tsv`.
+- Sau merge: bot Windows `update-bot` + restart; sandbox nhận ở lần khởi động sau; workflow Supplier publish tự đăng lại dấu (config-bot.mjs đổi).
+- Chờ Khoa: không có câu mới.
