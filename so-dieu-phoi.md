@@ -36,6 +36,7 @@ Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc cò
 - #1339: mục "cần xác nhận theo NCC khác" khi XẾP HẠNG cấu hình tính như "chưa rõ" (đề xuất, đúng ý "không tính đạt") hay như hiện tại (không bị trừ)?
 - Bấm Gợi ý lại IB2600601829 sau khi các PR merge?
 - Việc C: câu A (gom tên bảo vệ / cảnh báo, đề xuất giữ chưa rõ) và B (BĐK không ghi đời → "cần xác nhận đúng đời") ở nghiem-thu/ctl-hsmt-c.md mục "Câu cần Khoa". Bước 2 điều phối đã giao (cờ mặc định tắt).
+- B4 (#1347, nghiem-thu/b4-ten-khac.md): câu 1 thêm 6 ý động cơ (áp dầu, nhiệt nước, nhiên liệu, sạc, nước làm mát, mất pha) vào màn Thông số BĐK; câu 2 a–d thêm tên chuẩn mới (bảo dưỡng, hở mạch cảm biến, máy cắt đóng / mở không thành, ECU + mất tín hiệu tốc độ) — đề xuất CÓ cả hai.
 - green-power: 33 tờ ghi dung tích không đơn vị → để trống (đang làm) hay ngoại lệ "cc"?
 - green-power: 1.296 PDF (4 bản đầu phát ST / LE / LI / MC mỗi tổ máy) > dải 999 → điều phối chọn giữ 1 bản / tổ máy (ST trước); bộ đọc riêng cho tờ green-power + cgm (bộ đọc cũ ra 0 bản ghi). Khoa xem lại.
 - cgm-italia: 15 chỗ bảng tổng ≠ tờ riêng (vd 600B / 800B: bảng 6M31 8 xi lanh, tờ 6M33 6 / 12M26 12) — xử lý từng ca (danh sách trong nghiem-thu/gp-cgm-datasheet.md khi có).
