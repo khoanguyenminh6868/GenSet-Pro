@@ -14,6 +14,8 @@ PR MỞ:
 - #1322 chưa chuẩn 43: soát ĐẠT, chờ đo 22 `session_011tAj4R7a39fyPg1qRTw61W`. #1320 và #1322 cùng `catalog.js`: merge một, PR kia update-branch + CI.
 - #1323 cổng bỏ NCC incomplete (4cbe783f; chỉ `std-engine.mjs`, cờ tắt không đổi): soát `session_011tAj4P7Lr7bKPaJPaGcA8V`; đạt → merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật; N1 Khoa đã chấp nhận).
 
+- #1325 (gỡ lớp bọc phân tích, sửa `genbid-sync.js` + config-bot + bộ nhớ): của PHIÊN KHÁC (worktree `wt-unwrap-analysis`), không phải điều phối; Stop hook báo genbid-sync.js khác main tới khi #1325 merge.
+
 Phiên đang làm PR: ctl-sheet-facts `session_011tAj4QeufAsSxwzGCqQRSJ` (EASYGEN3200 + HGM410/9610/7120N → soát + ĐO TOP 30); bộ đọc D `session_011tAj4Qtw1zWDmethEJzQgn` (luật chú thích BLOCK/SAFETY/WARNING + HGM9420LT + GC315 + loại cellular_sms LT + tìm GC400 → soát).
 
 Hàng chờ sau merge: sau #1320 + #1322 → PR changchai n2002 công suất + model tổ máy lệch cột; sau #1319 → PR nhãn nhóm rồi C chấm BĐK HSMT; sau #1323 → bật cờ.
