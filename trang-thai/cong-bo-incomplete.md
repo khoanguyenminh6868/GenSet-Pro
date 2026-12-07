@@ -1,0 +1,7 @@
+- 2026-12-07 11:50 UTC — XONG. Cổng bản chuẩn bỏ NCC incomplete khi so dấu (Q1 / K4).
+- PR nháp #1323, nhánh `cong-bo-incomplete`, đầu nhánh 4cbe783f61ba23b19e80b9aa4f7b109262595330. Chưa merge (chờ điều phối).
+- Chỉ đổi suppliers/std-engine.mjs + test; không đụng config-bot.mjs; không lệch READERS. Cờ mặc định tắt → kết quả hiện nay không đổi.
+- Test 127/127 xanh. Web thật: main → đường cũ (4 NCC ahead); nhánh → cổng ok.
+- Báo cáo: nghiem-thu/cong-bo-incomplete.md.
+- Câu cho Khoa (không chặn): `modelFacts` không lọc incomplete (hiện vô hại); đề xuất để nguyên.
+- Bị chặn: không.
