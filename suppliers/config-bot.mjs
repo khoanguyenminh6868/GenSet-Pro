@@ -891,8 +891,30 @@ export function controllerSheetFacts(s, t) {
   // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
   // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
   let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
+  // A key of the panel limited by a tail (bdk-don-1324, soát #1324 lần 2): "| Close | Control close" … "| (unavailable | for" +
+  // "HGM9620)", "| Close | Press this key to control breaker close under manual mode." + "(only suit for HGM7110N)". The tail
+  // is on its own line(s) after the key's row, so the rows of that key (from its "| Key | …" row to the line before the tail)
+  // drop the models "unavailable for" names / keep only the models "only suit for" names. Its twin key right after it ("| Open
+  // | Control open" after "Close": the same key and text with close ↔ open) that has no tail of its own takes the same limit:
+  // the layout left one tail for the pair. The tail line itself stays as before. A row keeps its models when the limit would
+  // leave it none.
+  const TAIL = /\((unavailable|not available|only suit|only suitable|only available) for\s+([^()]+)\)\s*$/i;
+  const flat = (x) => x.replace(/\s*\|\s*/g, " ").replace(/\s+/g, " ").trim();
+  const swap = (x) => x.toLowerCase().replace(/\b(close|open)\b/g, (w) => (w === "close" ? "open" : "close"));
+  let key = null, limited = null;
+  const limit = (a, b, lim) => {
+    const keep = (x) => (lim.only ? lim.models.includes(x.model) : !lim.models.includes(x.model));
+    for (const ln of new Set(out.slice(a, b).map((x) => x.f.line))) {
+      if (!out.slice(a, b).some((x) => x.f.line === ln && keep(x))) continue;
+      for (let j = b - 1; j >= a; j--) if (out[j].f.line === ln && !keep(out[j])) { out.splice(j, 1); b--; if (lastOut && lastOut.from > j) lastOut.from--; }
+    }
+  };
+  const endKey = () => { if (key?.twin && !key.tailed) limit(key.from, out.length, key.twin); key = null; };
   for (const [i, line] of t.rows.entries()) {
     const bare = line.replace(/^[|\s]+/, "");
+    const keyRow = /^\|\s*[A-Z][^|]{0,30}?\s*\|\s*\S/.test(line);
+    // The key's rows go on while a line begins in lower case or "(" ("| breaker | in", "| (unavailable | for") or closes the tail.
+    if (key && (keyRow || !(/^[a-z(]/.test(bare) || TAIL.test(`${key.text} ${flat(bare)}`)))) endKey();
     let names = keysOf(line);
     // "HGM6120N/6120NC/6120CAN: Based on HGM6110N/..., it adds ..." and "DSE7320 MKII: 2" are of the models before the colon.
     const head = bare.match(/^([^:]{2,60}):/);
@@ -954,7 +976,26 @@ export function controllerSheetFacts(s, t) {
     const from = out.length;
     for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
     prev = own; last = bare; lastOut = { from, line };
+    if (keyRow) {
+      const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
+      key = { from, name: cells[0], text: flat(bare), tailed: false, twin: null };
+      // The twin: the line before closed the tail of a key whose name and text are this key's with close ↔ open.
+      const desc = flat(cells.slice(1).join(" "));
+      if (limited && limited.at === i - 1 && swap(limited.name) === key.name.toLowerCase() && desc.split(" ").length >= 2 && swap(limited.desc).startsWith(desc.toLowerCase())) key.twin = limited;
+    } else if (key) key.text = `${key.text} ${flat(bare)}`;
+    const tail = key && !keyRow ? key.text.match(TAIL) : null;
+    if (tail) {
+      const models = keysOf(tail[2]), only = /only/i.test(tail[1]);
+      if (models.length && models.length < sheet.size) {
+        const lim = { only, models };
+        limit(key.from, from, lim);
+        const text = key.text.slice(0, key.text.length - tail[0].length).trim();
+        limited = { ...lim, at: i, name: key.name, desc: text.slice(key.name.length).trim() };
+      }
+      key.tailed = true;
+    }
   }
+  endKey();
   return out;
 }
 // A model of a frame: TAL-A46 + "C", LSA 44.3 + "S2" … "VL14" (the frame and its size and winding).
@@ -2219,8 +2260,8 @@ function twinFacts(e, ef, facts) {
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
-  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT, prep / do-gop truyền). null =
-  // như main. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
+  // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
+  // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
   suppliers = usableSuppliers(suppliers);
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
@@ -3156,7 +3197,7 @@ export async function rowFlagsOf(read) {
     throw new Error("chưa có doc");
   } catch (e) { console.error(`CẢNH BÁO: không đọc được rowflags/current (${e?.message || e}): tự tính cờ dòng`); return null; }
 }
-// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE=1). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
+// Bản chuẩn cho một lượt (cờ GENBID_STD_ENGINE bật: mặc định; "0" = tắt). GENBID_LOCAL_SUPPLIERS: dựng tại chỗ từ chính các bản ghi của lượt (không
 // lệch được, không chờ). Thật: dấu meta:current + /api/requests?kind=specstd qua ingest token (SE.stdForRun: chờ 20 phút, hết
 // hạn mà lệch, KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn: K4, Khoa 01/12/2026). `io` thay mọi lần
 // gọi mạng (test). → { std: Map | null, suppliers, note }. Không bao giờ ném lỗi: lỗi → đường cũ + câu ghi rõ.
@@ -3211,8 +3252,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const cap = multi ? multi.size.cap : capacity([reqData.bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
   let all = suppliers.map((d) => d.data);
   const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes });
-  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE=1, MẶC ĐỊNH TẮT; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
-  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt: std null, y như main.
+  // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE, MẶC ĐỊNH BẬT từ 07/12/2026, "0" = tắt; bước 5): chờ dấu phiên bản (tối đa 20 phút), không
+  // dùng được thì đường cũ + câu ghi rõ vào kết quả lượt, KHÔNG dừng lượt (Khoa 30/11/2026). Tắt ("0"): std null, đường cũ.
   // io.stdRun: quyết định của cả gói (answer / find gọi stdRunOf MỘT lần rồi truyền cho mọi cỡ máy, mục 2); không có thì tự quyết
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
