@@ -15,7 +15,7 @@
   về đường cũ (lệch `readers`) tới khi đăng lại. `supplier-publish.yml` có `suppliers/config-bot.mjs` trong `paths` nên push main sẽ tự chạy.
   Nội dung bản chuẩn không đổi: `spec-standard.mjs` đã lọc incomplete trước khi gọi `modelFacts` / `sourceRatings`.
 - Test toàn bộ trên e9b7c9e9: `node --test suppliers/*.test.mjs` 2.350 qua / 0 đỏ / 2 skip; `web/test/spec-norm.test.mjs` 207/207.
-  CI #1330 xanh (suppliers, server) trên e9b7c9e9; sau gộp main (acb685b1) chạy lại 4 tệp test liên quan: 80/80, CI chạy lại sau push.
+  CI #1330 xanh (suppliers, server) trên e9b7c9e9; sau gộp main (acb685b1) chạy lại 4 tệp test liên quan: 80/80, CI xanh trên acb685b1 (suppliers, server).
 - Main đổi trong lúc làm (6 commit, #1319 #1322 #1326 #1327 #1331 #1334): KHÔNG commit nào đụng `config-bot.mjs`; gộp không xung đột. #1324
   (ctl-sheet-facts) và PR cờ mặc định bật chưa vào main lúc gộp: ai merge sau sẽ gộp `config-bot.mjs` (sửa của PR này nằm ở đầu các hàm, ít
   chồng). Số đo ở trên là trên gốc 04758fe9 (trước 6 commit đó), không đo lại trên main mới.
