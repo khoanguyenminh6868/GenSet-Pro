@@ -8,7 +8,7 @@
 - **Nội dung bot sẽ tải = bản dựng tại chỗ:** 256 / 256 doc BĐK, 2.477 / 2.477 giá trị giống hệt API đang chạy (so các khoá rút gọn); mọi giá trị có `raw`.
 - **Chạy lại `check` trên MỌI kết quả Gợi ý đã lưu (configmatch tải 20:37Z, 21 gói / 24 lượt), cờ tắt ↔ bật:** **79 lá đổi ở 4 gói** (IB2600613475 45, IB2600601829 12, IB2600601812 12, IB2600612866 10): 28 chưa rõ → đạt, 2 cần xác nhận → đạt, 49 chưa rõ → cần xác nhận (đời); **0 lá hạ, 0 "không đạt" mới, 0 đổi thứ hạng**. **Giống TỪNG CỘT 79 dòng bước 1** (`ctl-hsmt-c.tsv` bảng A-la-doi: trạng thái, câu chào, câu trích, ghi chú). Tệp bot tải (15 trường) ↔ doc đủ trường: TSV giống từng byte. Lũy đẳng 23/24 (IB2600601812 không lũy đẳng ở cả main, có sẵn).
 - **Top 30:** không đo — PR chỉ đổi `check` (sau agent); `candidates` / `modelFacts` / `catalogMd` không đọc bản chuẩn BĐK (cổng prep chỉ ghi tệp).
-- **Test:** suppliers 2.405 qua / 0 lỗi / 2 bỏ qua; web/api 222 / 222; bot 184 / 184. Mới: `std-ctl.test.mjs` (6), ca cuối `cover-prep.test.mjs`, `requests.test.mjs` (full chỉ controller). CI: web / api / server xanh; suppliers xem trang-thai.
+- **Test:** suppliers 2.405 qua / 0 lỗi / 2 bỏ qua; web/api 222 / 222; bot 184 / 184. Mới: `std-ctl.test.mjs` (6), ca cuối `cover-prep.test.mjs`, `requests.test.mjs` (full chỉ controller). CI trên 02c56e1e: xanh hết (web, api, server, suppliers).
 
 ## Câu cần Khoa
 1. **Bật `GENBID_STD_CTL=1`?** Số: 79 lá đổi trên 24 lượt đã lưu, 0 hạ, 0 đổi hạng, y bước 1 Khoa đã xem. **Đề xuất: merge #1346 trước với cờ TẮT; bật sau khi** (a) Vercel đã deploy (API trả `raw`) và (b) workflow đăng lại dấu cho mã mới — kiểm bằng lệnh thử cổng ở mục 4 (BĐK ra "std 256" thì mở). Bật = đặt biến trên máy Windows (Install-GenBidBot / biến người dùng) và trong sandbox nếu cần.

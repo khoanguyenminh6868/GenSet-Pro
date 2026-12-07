@@ -3,7 +3,7 @@
 - Cờ GENBID_STD_CTL mặc định TẮT (chỉ "1"); cùng cổng dấu stdOfRun; tệp ctl-std.json cho `check --dir .`; API full=1 chỉ part controller.
 - Đo: check lại 21 gói / 24 lượt cờ tắt ↔ bật: 79 lá đổi, 0 hạ, 0 đổi hạng, giống từng cột bước 1. Top 30 không đo (candidates không đổi).
 - Thử cổng thật (chỉ đọc): nhánh → khác phiên bản mã (đúng); băm main → API chưa có full → đường cũ. Bật cờ chỉ sau deploy + đăng lại dấu.
-- Test: suppliers 2.405/0 lỗi, web/api 222, bot 184. CI: web/api/server xanh, suppliers đang chạy lúc ghi.
+- Test: suppliers 2.405/0 lỗi, web/api 222, bot 184. CI trên 02c56e1e: XANH hết (web, api, server, suppliers; 21:15Z), PR không xung đột.
 - Báo cáo: nghiem-thu/ctl-hsmt-c-buoc2.md (+ .tsv, script nghiem-thu/ctl-hsmt-c-buoc2/).
 - Chờ Khoa: bật cờ khi nào (đề xuất merge với cờ tắt, bật sau deploy + dấu mới).
 - Không việc bị chặn.
