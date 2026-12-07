@@ -891,7 +891,9 @@ export function controllerSheetFacts(s, t) {
   // HGM9610 / HGM7120N / HGM410 lost hundreds of their lines to the model named last. Now a numbered heading that names some
   // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
   // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
-  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
+  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null, onlySec = null;
+  // The sheet's title writes its models as one Deep Sea code "DSE6010/20 MKII" (see `caption` below).
+  const joint = sheet.size > 1 && /\bDSE\s?\d{4}\s?\/\s?\d{2}(?!\d)/i.test(String(t.title || ""));
   // A key of the panel limited by a tail (bdk-don-1324, soát #1324 lần 2): "| Close | Control close" … "| (unavailable | for" +
   // "HGM9620)", "| Close | Press this key to control breaker close under manual mode." + "(only suit for HGM7110N)". The tail
   // is on its own line(s) after the key's row, so the rows of that key (from its "| Key | …" row to the line before the tail)
@@ -930,6 +932,39 @@ export function controllerSheetFacts(s, t) {
         continue;
       }
     }
+    // A model LABEL cell (dse-hai-cot, Khoa 07/12/2026: "tờ DSE hai cột"): a cell that is only some (not all) models of the
+    // sheet, in brackets or with "only" ("DSE6020 MKII", "(DSE6020 MKII)", "(DSE6020 MKII only)", "DSE7220 ONLY"), or such a
+    // line alone ("DSE4610"). In the DSEGenset two-model sheets (DSE6010/20 MKII, DSE4610/20, DSE7210/20) it is a picture
+    // caption or a box label of the left column, glued by the PDF to a line of the right column ("| DSE6020 MKII | MAXIMUM
+    // OPERATING CURRENT", "| DSE6010 MKII | 40 mA at 12 V, 35 mA at 24 V", "| (DSE6020 MKII only) | • Fully configurable via
+    // the fascia"): it labels its own cell only. It neither opens a section (before, "| DSE6010 MKII | 40 mA …" gave the whole
+    // specification and Key Features column to DSE6010 MKII, its AMF twin lost them) nor limits the other cells: the line is
+    // of the models the other cells name, none named = of the section as any line. The title cut over two lines ("| DSE6110
+    // MKIII | Auto Start" + "| & | DSE6120") stays a heading.
+    const cellsL = line.split("|").map((x) => x.trim()).filter(Boolean);
+    const isLabel = (c) => {
+      const ks = keysOf(c);
+      if (!ks.length || ks.length >= sheet.size) return false;
+      let r = c;
+      for (const x of CAT.controllersIn(c)) r = r.split(x.text).join(" ");
+      return !/[A-Za-z0-9]/.test(r.replace(/\bonly\b/gi, ""));
+    };
+    const cutTitle = /^&/.test(String(t.rows[i + 1] || "").replace(/^[|\s]+/, ""));
+    // A line naming every model of the sheet ("| DSE7310 MKII Auto Start | & | DSE7320", the title cut over cells) is not one.
+    // Only in a sheet whose title writes its models as ONE code ("DSE6010/20 MKII"): the sheet is about both together, a
+    // section of one model is written in words ("(DSE6020 MKII only)", "MAINS (UTILITY) DSE4620 ONLY"). Elsewhere a model cell
+    // is a heading ("| HGM410 | Panel Indicators", "| HGM6110UC | Typical" + "Application Diagram") or a column head
+    // ("| easYgen-1600 | easYgen-1800" over the 1800's "USB" / "ETHERNET"), as before.
+    const caption = joint && !head && !cutTitle && keysOf(line).length < sheet.size && cellsL.some(isLabel);
+    if (caption) names = keysOf(cellsL.filter((c) => !isLabel(c)).join(" | "));
+    // A heading in capitals that ends "<model> ONLY" ("MAINS (UTILITY) DSE4620 ONLY", "MAINS (UTILITY) DSE7220 ONLY"): its block
+    // ("VOLTAGE RANGE", "15 V to 415 V AC (Ph to N)", "FREQUENCY RANGE", "3.5 Hz to 75 Hz") is of those models down to the next
+    // heading in capitals ("OUTPUTS"); a "… RANGE" sub-heading of the block does not end it. Before, only the heading and the
+    // short line after it were of the model, the mains (utility) ranges went to the model without mains.
+    const capsHead = (x) => /[A-Z]{3,}/.test(x) && !/[a-z]/.test(x);
+    // The heading that ends it ("OUTPUTS", "OUTPUT A (FUEL)") is short: it does not go on with the block's last line.
+    if (onlySec && (capsHead(flat(bare)) && !/\bRANGE$/.test(flat(bare)) || names.length === sheet.size || numHead(bare))) { onlySec = null; prev = scope; last = "."; }
+    if (!caption && sheet.size > 1 && names.length && names.length < sheet.size && capsHead(flat(bare)) && /\bONLY$/.test(flat(bare))) onlySec = names;
     // "HGM7120N: added Mains monitoring … based on" + "HGM7110N, especially suitable for single unit automation …": a line that
     // begins "MODEL," after a line of some models of the sheet that stops mid-sentence (on a lower-case word) goes on with that
     // sentence, so it is of that line's models. Otherwise "MODEL, …" starts that model's text as before ("HGM9610, used for
@@ -968,7 +1003,7 @@ export function controllerSheetFacts(s, t) {
       const l2 = CAT.controllersIn(marker[1])[0];
       if (l2 && marker[1].indexOf(l2.text) === 0 && /^\s*[:,]/.test(marker[1].slice(l2.text.length))) item = names;
     }
-    const own = carried ? prev : names.length ? names : item ? item : goesOn ? prev : scope;
+    const own = carried ? prev : names.length ? names : onlySec ? onlySec : item ? item : goesOn ? prev : scope;
     // "NOTE: HGM9610 has no mains status screen." / "NOTE: HGM9610 has no this page." after "Status of genset, mains, and ATS." /
     // "★Mains, including as below,": the line before is not of that model.
     if (/^NOTE:/i.test(bare) && /\bhas no\b/i.test(bare) && names.length && names.length < sheet.size && lastOut) {
