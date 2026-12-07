@@ -38,7 +38,7 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await page.goto("/#bo-dieu-khien");
       await ready(page);
       await page.locator('#catBody tr[data-catitem="DSE7320"], #catBody [data-catitem="DSE7320"]').first().click();
-      const dt = page.locator("#catBody dt", { hasText: "Chức năng, giao tiếp, điện / cơ" });
+      const dt = page.locator("#catBody dt", { hasText: "Thông số bộ điều khiển" });
       await expect(dt).toHaveCount(1);
       await expect(dt).toContainText("bản chuẩn");
       const dd = dt.locator("xpath=following-sibling::dd[1]");
@@ -79,20 +79,20 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await page.locator("#catBack").click();
       await page.locator('#catBody [data-catitem="DSE6020"]').first().click();
       await expect(page.locator("#catBody .dethead")).toBeVisible();
-      await expect(page.locator("#catBody dt", { hasText: "Chức năng, giao tiếp, điện / cơ" })).toHaveCount(0);
+      await expect(page.locator("#catBody dt", { hasText: "Thông số bộ điều khiển" })).toHaveCount(0);
       await expect(page.locator("#catBody h4", { hasText: "Thông số bộ điều khiển" })).toHaveCount(0);
       await expect(page.locator("#catBody")).not.toContainText("không có thông số nào");
       // Model không có dòng nào trong bản chuẩn: cũng không có mục.
       await page.locator("#catBack").click();
       await page.locator('#catBody [data-catitem="HGM6110"]').first().click();
-      await expect(page.locator("#catBody dt", { hasText: "Chức năng, giao tiếp, điện / cơ" })).toHaveCount(0);
+      await expect(page.locator("#catBody dt", { hasText: "Thông số bộ điều khiển" })).toHaveCount(0);
     });
 
     test("ô chọn Thông số đếm model có mục (2 model), lọc ra đúng hai model đó", async ({ page }) => {
       test.setTimeout(120000);
       await page.goto("/#bo-dieu-khien");
       await ready(page);
-      await expect(page.locator("#catSpec option", { hasText: "Có chức năng, giao tiếp, điện / cơ (2)" })).toHaveCount(1);
+      await expect(page.locator("#catSpec option", { hasText: "Có thông số bộ điều khiển (2)" })).toHaveCount(1);
       await page.locator("#catSpec").selectOption("ctlSpecs");
       await expect(page.locator("#catBody [data-catitem]")).toHaveCount(2);
       expect((await page.locator("#catBody [data-catitem]").evaluateAll((es) => es.map((e) => e.dataset.catitem))).sort()).toEqual(["DSE7320", "DSE7420"]);
@@ -103,7 +103,7 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await page.goto("/#bo-dieu-khien");
       await ready(page);
       await page.locator('#catBody [data-catitem="DSE7420"]').first().click();
-      const dd = page.locator("#catBody dt", { hasText: "Chức năng, giao tiếp, điện / cơ" }).locator("xpath=following-sibling::dd[1]");
+      const dd = page.locator("#catBody dt", { hasText: "Thông số bộ điều khiển" }).locator("xpath=following-sibling::dd[1]");
       await expect(dd.locator(".ctlsec > b")).toHaveText(["Giao tiếp", "Bảo vệ, hiển thị"]);
       const sec = dd.locator(".ctlsec", { has: page.locator("b", { hasText: "Bảo vệ, hiển thị" }) });
       await expect(sec.locator(":scope > dl > dt")).toHaveText(["Bảo vệ", "Dừng khẩn", "Cảnh báo", "Màn hình", "Ngôn ngữ", "Nhật ký sự kiện", "Ngõ vào / ra", "Hoà tối đa", "Chứng nhận UL"]);
@@ -171,6 +171,6 @@ test.describe("bộ điều khiển: bản chuẩn lỗi", () => {
     await page.locator('#catBody [data-catitem="DSE7320"]').first().click();
     await expect(page.locator("#catBody .note", { hasText: "Không tải được bản chuẩn" })).toContainText("mục Thông số bộ điều khiển chưa hiện được");
     await expect(page.locator("#catBody")).not.toContainText("bảng của nhà cung cấp");
-    await expect(page.locator("#catBody dt", { hasText: "Chức năng, giao tiếp, điện / cơ" })).toHaveCount(0);
+    await expect(page.locator("#catBody dt", { hasText: "Thông số bộ điều khiển" })).toHaveCount(0);
   });
 });
