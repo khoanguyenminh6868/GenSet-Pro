@@ -31,7 +31,7 @@ Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích m�
 
 ## CẦN XÁC NHẬN
 
-- 12 dải "cần Khoa xem" của bộ kiểm (`nghiem-thu/spec-value-check.md` mục 7, 24/11): đã giải thích lại 07/12, chờ Khoa. (googol 11 khối lượng: Khoa ĐÃ quyết 24/11 — `unsurespec`, giữ hiện + cờ chưa xác nhận; xem `gia-tri-sai.md`.)
+- (trống) — 07/12: 12 dải bộ kiểm Khoa tạm duyệt; googol đã quyết 24/11. Bộ nhớ sửa 07/12 (12 dải) CHƯA Backup → gộp PR bộ nhớ cuối đợt.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
