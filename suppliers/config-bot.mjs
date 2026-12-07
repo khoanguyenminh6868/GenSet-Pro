@@ -838,6 +838,9 @@ const ctlNames = (line) => {
     const gen = m[4] ? ` ${m[4].trim().replace(/\s+/g, "").toUpperCase()}` : "";
     for (const c of [m[2], ...m[3].split("/").map((x) => x.trim()).filter(Boolean)]) out.push({ key: CAT.keyOf(`DSE${m[1]}${c}${gen}`), model: `DSE${m[1]}${c}${gen}` });
   }
+  // Woodward writes two models of one sheet as "easYgen-3100XT/3200XT-P1(-LT)" or "easYgen-1700/-1800" (ctl-sheet-facts, Khoa
+  // 07/12/2026): CAT.controllersIn reads only the first, so EASYGEN3200 got one line of its own sheet.
+  for (const m of String(line).matchAll(/\beasy\s?gen[\s-]?\d{3,4}[A-Z]*((?:\s?\/\s?-?\d{3,4}[A-Z]*)+)/gi)) for (const d of m[1].match(/\d{3,4}/g)) out.push({ key: CAT.keyOf(`easYgen-${d}`), model: `easYgen-${d}` });
   return out;
 };
 const ctlKeys = (line) => [...new Set(ctlNames(line).map((x) => x.key))];
@@ -873,8 +876,22 @@ export function controllerSheetFacts(s, t) {
     return [...sheet].filter((m) => ks.some((k) => m.startsWith(k) || k.startsWith(m)));
   };
   if (!sheet.size) return out;
-  let scope = [...sheet], prev = scope, last = "";
-  for (const line of t.rows) {
+  // A numbered heading of the manual ("4.3 AUTOMATIC START/STOP OPERATION", "| 5.1 | WARNINGS", "5.6.2 HGM9610 SWITCH CONTROL
+  // PROCEDURES"): its level (number of parts of the number), 0 when the line is not one. Capitals only after the number, the
+  // first a word of 2+ letters, so a table row ("| 42 | Mains Voltage L2", "| 60 | AIN8") or a value ("15 V - 333 V AC (L-N)")
+  // is not one.
+  const numHead = (bare) => {
+    // "4.3AUTOMATIC START/STOP OPERATION" (HGM6100U manual): glued to the text only with a dotted number.
+    const b = bare.replace(/\s*\|\s*/g, " ").trim(), m = b.match(/^(\d{1,2}(?:\.\d{1,2}){0,3})\.?\s+([A-Z]{2}[^a-z]*)$/) || b.match(/^(\d{1,2}(?:\.\d{1,2}){1,3})([A-Z]{2}[^a-z]*)$/);
+    return m && (m[2].match(/[A-Z]/g) || []).length >= 4 ? m[1].split(".").length : 0;
+  };
+  // A section of some models ends (ctl-sheet-facts, Khoa 07/12/2026): before, "HGM9620)" (end of "(unavailable for HGM9620)"),
+  // "HGM7110N, especially suitable …" or "HGM420 Panel Indicators" opened a section that ran to the end of the manual, so
+  // HGM9610 / HGM7120N / HGM410 lost hundreds of their lines to the model named last. Now a numbered heading that names some
+  // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
+  // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
+  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
+  for (const [i, line] of t.rows.entries()) {
     const bare = line.replace(/^[|\s]+/, "");
     let names = keysOf(line);
     // "HGM6120N/6120NC/6120CAN: Based on HGM6110N/..., it adds ..." and "DSE7320 MKII: 2" are of the models before the colon.
@@ -886,22 +903,57 @@ export function controllerSheetFacts(s, t) {
         if (!f.length) continue;
         // Of those models only: the line neither opens a section nor goes back to all.
         for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
-        prev = f; last = bare;
+        prev = f; last = bare; lastOut = null;
         continue;
       }
     }
-    if (names.length === sheet.size || /^(common\b|specifications$)/i.test(bare)) scope = [...sheet];
-    else {
-      // A heading begins with the model ("DSE7320 MKII Automatic ... Key Features"), not with a value ("DSE7320 MKII: 2").
-      const first = CAT.controllersIn(bare)[0];
-      if (names.length && !head && first && bare.indexOf(first.text) === 0 && bare.length <= 120) { scope = prev = names; continue; }
+    // "HGM7120N: added Mains monitoring … based on" + "HGM7110N, especially suitable for single unit automation …": a line that
+    // begins "MODEL," after a line of some models of the sheet that stops mid-sentence (on a lower-case word) goes on with that
+    // sentence, so it is of that line's models. Otherwise "MODEL, …" starts that model's text as before ("HGM9610, used for
+    // single automation …" after "3 PERFORMANCE AND CHARACTERISTICS"; Woodward's two columns "Best in class large liquid" +
+    // "| easYgen-1800, advanced AMF controller …").
+    const lead = CAT.controllersIn(bare)[0], atStart = !!lead && bare.indexOf(lead.text) === 0;
+    const carried = atStart && !head && /^\s*,/.test(bare.slice(lead.text.length)) && /[a-z]$/.test(last) && prev.length < sheet.size;
+    const lv = numHead(bare);
+    if (lv && names.length && names.length < sheet.size) { scope = names; level = lv; }
+    else if (lv && level !== null && (level === 0 || lv <= level)) { scope = [...sheet]; level = null; }
+    if (names.length === sheet.size || /^(common\b|specifications$)/i.test(bare)) { scope = [...sheet]; level = null; }
+    else if (!lv) {
+      // A heading begins with the model ("DSE7320 MKII Automatic ... Key Features"), not with a value ("DSE7320 MKII: 2") nor
+      // with the end of a sentence of the line before ("HGM9620)" of "(unavailable for HGM9620)", `carried`), nor is a sentence
+      // about the series ("HGM6110N series controller can be applicable to (8~35) VDC …", the HGM6100N manual's slip).
+      if (names.length && !head && !carried && atStart && !/^\s*(?:\)|series\b)/i.test(bare.slice(lead.text.length)) && bare.length <= 120) {
+        // A title cut over two lines ("| DSE6110 MKIII | Auto Start" + "| & | DSE6120"): the heading is of the models of both.
+        const nx = String(t.rows[i + 1] || "").replace(/^[|\s]+/, "");
+        const all2 = /^&/.test(nx) ? [...new Set([...names, ...keysOf(nx)])] : names;
+        if (all2.length === sheet.size) { scope = prev = [...sheet]; level = null; } else { scope = prev = all2; level = 0; }
+        item = lastOut = null;
+        continue;
+      }
     }
     // A line that goes on with the sentence before it (it begins in lower case, or is a short piece after a line that
     // did not end the sentence: "... it | adds mains", "AC", "| monitoring ...") is of the same models as that line.
-    const goesOn = /^[a-z]/.test(bare) || (bare.length <= 15 && !/[.;:!?]$/.test(last));
-    const own = names.length ? names : goesOn ? prev : scope;
+    // An item of a numbered list that names its models ("1) HGM420: when mains is abnormal …", "| 1. | HGM9620: When mains
+    // power …", "| 1) | HGM6120UC, Auto Mode is active …") is of those models down to the next item or heading, whatever case
+    // its lines begin with ("“Mains Abnormal Delay” and LCD …", "When mains abnormal delay is over …"): soát #1324 found 22
+    // such lines of the AMF model given to the model without mains once the never-ending sections were closed.
+    // A new item ("| c) | Start Delay countdown …" after "b) HGM7110N: …") does not go on with the line before, lower case or not.
+    const marker = bare.replace(/\s*\|\s*/g, " ").trim().match(/^\(?(?:\d{1,2}|[a-z])[.)]\s+(.*)$/);
+    const goesOn = !marker && (/^[a-z]/.test(bare) || (bare.length <= 15 && !/[.;:!?]$/.test(last)));
+    if (marker || lv || names.length === sheet.size) item = null;
+    if (marker && names.length && names.length < sheet.size) {
+      const l2 = CAT.controllersIn(marker[1])[0];
+      if (l2 && marker[1].indexOf(l2.text) === 0 && /^\s*[:,]/.test(marker[1].slice(l2.text.length))) item = names;
+    }
+    const own = carried ? prev : names.length ? names : item ? item : goesOn ? prev : scope;
+    // "NOTE: HGM9610 has no mains status screen." / "NOTE: HGM9610 has no this page." after "Status of genset, mains, and ATS." /
+    // "★Mains, including as below,": the line before is not of that model.
+    if (/^NOTE:/i.test(bare) && /\bhas no\b/i.test(bare) && names.length && names.length < sheet.size && lastOut) {
+      for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
+    }
+    const from = out.length;
     for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
-    prev = own; last = bare;
+    prev = own; last = bare; lastOut = { from, line };
   }
   return out;
 }
@@ -945,7 +997,14 @@ export function makerConstCells(rows = []) {
   if (b && st) out.push({ key: "bore", label: "Bore × Stroke", value: `${b.value} × ${st.value}`, line: `${b.line} ${st.line}` });
   return out;
 }
+// NCC Gợi ý được dùng (Khoa 07/12/2026 duyệt đề xuất A của soát #1323): `status: "incomplete"` = bot KHÔNG dùng. CAT.build đã bỏ
+// chúng (catalog.js addSupplier), nhưng modelFacts / candidates / check / tờ hãng đọc thẳng bản ghi: NCC đã ở trong bản chuẩn rồi bị
+// ẩn trên web bằng cách đăng lại incomplete vẫn lọt fact (đường cũ, và bản chuẩn qua `inRun`). Lọc ở mọi hàm nhận danh sách NCC cho
+// dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
+// Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
+export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
 export function modelFacts(cat, suppliers = []) {
+  suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
   const add = (k, f) => { const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
@@ -2162,6 +2221,7 @@ function twinFacts(e, ef, facts) {
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
   // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
   // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
+  suppliers = usableSuppliers(suppliers);
   const hints = plausible(hints0, cap), sup = new Map(suppliers.map((s) => [s.id, s])), alts = new Map((cat.alternators || []).map((a) => [a.key, a])), rowsMap = normRowsOf(suppliers);
   const band = bandOf(cap), ruleA = candRuleOn("A"), ruleB = candRuleOn("B");
   const inRange = (x) => x != null && x >= cap.value * band.low && x <= cap.value * band.high + 1e-9;
@@ -2301,7 +2361,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const nread = (f, want, get) => { const x = normFig(f, ctxOf(f), want); if (x.ok) return get(x.r) ?? null; normSkip.push({ key: f.key, label: f.label, value: f.value, why: x.why, supplierId: f.supplierId ?? u.supplierId, line: f.line ?? u.line }); return x.why.includes("value") ? null : BLOCK; };
       const dispOf = ND ? (v, f) => nread(f, { unit: "L" }, (r) => r.num) : (v, f) => dispLitres(f);
       const cylOf = NC ? (v, f) => nread(f, {}, (r) => r.count) : (v) => numbersIn(v)[0] ?? null;
-      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!sx?.disp && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
+      // Bản chuẩn có mục dung tích mà KHÔNG phiếu nào thuộc lượt (`inRun`: mọi `ids` là NCC incomplete / ngoài nhóm xuất xứ) = như
+      // không có số: vẫn tính bore × stroke (S1 soát #1330, Khoa 07/12/2026 "incomplete = bot không dùng"), y như cờ tắt.
+      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!(sx?.disp && stdAll("disp").all.length) && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
       // Below a minimum of the HSMT (displacement, cylinders, prime) or past its largest displacement: the row is left out,
       // unless the HSMT names its engine model (`named`): then its sources disagree with the HSMT's own choice, and it
       // stays with 600 points off and the reason, for the agent to see.
@@ -2722,6 +2784,7 @@ export function oneSourceChecks(c) {
   return c;
 }
 export function catalogMd(cat, cap, hints, opts = {}) {
+  opts = { ...opts, suppliers: usableSuppliers(opts.suppliers) };
   const facts = opts.facts || modelFacts(cat, opts.suppliers || []), { top, all } = candidates(cat, cap, hints, { ...opts, facts });
   const sup = new Map((opts.suppliers || []).map((s) => [s.id, s])), shown = new Set(), headers = new Map(), sheetShown = new Map();
   // A table whose models run across: each row with this model's own cell after it, so no other column is taken; the
@@ -3164,19 +3227,22 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // power band (the model of the other size would come in).
   const namedG = NG.namedGensetOf(text, { reqs: NG.specsAsReqs(a?.technicalSpecs) }) || NG.namedGensetOf(text);
   if (namedG) hints.named = { ...namedG, strict: !(multi && namedG.models.length > 1) };
-  const origin = auto?.origin || asked, full = CAT.build(all), cn = cnSuppliers(all), partsOnly = partsOnlyOf(origin, parts.join("")), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(all, origin, !!sync, partsOnly, brand);
+  // `use`: NCC Gợi ý được dùng (bỏ incomplete, usableSuppliers). `all` (cả incomplete) chỉ còn cho suppliers.json: Tìm NCC liệt kê
+  // mọi NCC trong hệ thống để không gợi ý lại NCC đã ẩn; check() tự lọc lại.
+  const use = usableSuppliers(all);
+  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, parts.join("")), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, origin, !!sync, partsOnly, brand);
   // Its sellers stay whatever the origin rule keeps (Khoa 2026-11-12: "chỉ NCC đặt tại Trung Quốc" never drops the named genset).
-  if (grp && namedG) for (const id of NG.namedSuppliers(all, namedG)) grp.add(id);
+  if (grp && namedG) for (const id of NG.namedSuppliers(use, namedG)) grp.add(id);
   const cat = { ...full, engines: byOrigin(full.engines, origin, cn, grp) };
   // The figures of a model still come from every supplier's row or datasheet that names it (a Perkins 4006-23TAG3A is
   // the same engine in a Chinese table); only the rows offered as configurations are those of the group's suppliers.
-  const facts = grp ? modelFacts({ ...full, engines: byOrigin(full.engines, origin, cn) }, all) : undefined;
+  const facts = grp ? modelFacts({ ...full, engines: byOrigin(full.engines, origin, cn) }, use) : undefined;
   const offGroup = grp ? new Set(byOrigin(full.engines, origin, cn).flatMap((e) => (e.uses || []).map((u) => u.supplierId)).filter((id) => !grp.has(id))).size : 0;
-  const blocked = blockedRows(all, await rowOkOf(readAll), local ? null : await rowFlagsOf(read));
+  const blocked = blockedRows(use, await rowOkOf(readAll), local ? null : await rowFlagsOf(read));
   // Đầu phát theo datasheet hãng (dau-phat-hang B): what the HSMT asks of the alternator, from the analysis' lines here (check
   // reads it again from the agent's requirements), and the models of the makers' sheets that meet it.
-  const altMakers = makerAltOn() ? makerAltsOf(all, (a?.technicalSpecs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) })), { cap, hsmtText: text }) : null;
-  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: all, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}) });
+  const altMakers = makerAltOn() ? makerAltsOf(use, (a?.technicalSpecs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) })), { cap, hsmtText: text }) : null;
+  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}) });
   // What earlier runs searched on the internet and did not find, for the models of this run (web-memo.mjs, Khoa 2026-11-12).
   const runList = runModels(top), negMd = MEMO.negativesMd(MEMO.loadNeg(memoDir), runList, today, { origin, hsmtText: text });
   // catalog.md whole for the code and grep; parts under the Read limit for the agent (writeForRead, read-order.json).
@@ -3480,6 +3546,7 @@ export function webInBand(p, cap) {
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
 export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null }) {
+  suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
   const inHsmt = (q) => !!q && H.includes(norm(q));
@@ -5291,7 +5358,7 @@ export function makerDerate({ supplierId, n, model }, site, dir = path.join(ROOT
 }
 // prep: the list for catalog.md from the alternator makers' records only (their sheets; the whole DB is read by check).
 export function makerAltsOf(suppliers, reqs, { cap = null, hsmtText = "", sourcesDir } = {}) {
-  const makers = (suppliers || []).filter((s) => MAKER_ALT_MAKE[s.id] && s.role === "alternator_maker");
+  const makers = usableSuppliers(suppliers).filter((s) => MAKER_ALT_MAKE[s.id] && s.role === "alternator_maker");
   const need = altNeedOf(reqs, { cap, hsmtText }), list = makerAlts(makers, sourceRatings(makers, sourcesDir), need, { sourcesDir });
   return { need, list, md: makerAltMd(list, need) };
 }
@@ -7425,6 +7492,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin }) {
 // the kept configuration says its checks are of the last reading of the HSMT; none is made "met" for it. A second run
 // adds nothing twice. Returns { configs, suppliers, dropped } and changes `result` only when something comes back.
 export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText = "", readWeb = () => null, basis, sized = false, cap = null, reqHash = "" } = {}) {
+  suppliers = usableSuppliers(suppliers);
   const out = { configs: 0, suppliers: 0, dropped: [] };
   const oldCfgs = (prevResult?.configs || []).filter((c) => c && c.engine?.model);
   if (!oldCfgs.some((c) => c.fromFind || isWebCfg(c) || (c.suppliers || []).some((s) => s.fromFind))) return out;

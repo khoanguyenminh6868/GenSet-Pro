@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b49d0d88-7eb5-4bd3-b8c8-395854537175
-  modified: 2026-12-07T13:10:06.647Z
+  modified: 2026-12-07T14:48:44.752Z
 ---
 
 Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và cả động cơ, đầu phát, bộ điều khiển. Ngoại lệ TỪNG CA (NCC, model, bảng) không ghi ở đây: tra nguyên văn ở `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md` và `ROW_EXCEPTIONS` / `suppliers/CLAUDE.md` / `web/CLAUDE.md`. BĐK: [[chuan-hoa-bdk]]. Giao việc: [[orchestrator-delegate-by-model]].
@@ -57,7 +57,7 @@ Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và c�
 - Việc sau khi chốt trường (24/11): cào lại BĐK các hãng ngoài Deep Sea cho đủ bộ trường; cào lại đầu phát chưa đủ điện theo từng điện áp; `sources/<id>/<n>.md` giữ nguyên chữ nên tờ đã lưu thì đọc lại từ sources.
 
 ## Kiểm trùng / sai (bước 5)
-- Định nghĩa của Khoa (24/11): "trùng là trùng mã. sai là nằm ngoài dải hợp lý hoặc giá trị không đúng với thông số ví dụ ghi nhầm standby qua prime hay tỉ số nén mà ghi là kg hoặc L". Mâu thuẫn giữa NCC KHÔNG thuộc định nghĩa. Mỗi trường của `spec-fields.json` có luật kiểm giá trị riêng (`suppliers/spec-value-check.mjs`), chạy trên MỌI giá trị, báo trường chưa có luật.
+- Định nghĩa của Khoa (24/11): "trùng là trùng mã. sai là nằm ngoài dải hợp lý hoặc giá trị không đúng với thông số ví dụ ghi nhầm standby qua prime hay tỉ số nén mà ghi là kg hoặc L". Mâu thuẫn giữa NCC KHÔNG thuộc định nghĩa. Mỗi trường của `spec-fields.json` có luật kiểm giá trị riêng (`suppliers/spec-value-check.mjs`), chạy trên MỌI giá trị, báo trường chưa có luật. 12 dải "cần Khoa xem" (`nghiem-thu/spec-value-check.md` mục 7): Khoa 07/12 CHỐT 12 khoảng ("chốt luôn, khi nào cần sửa sẽ sửa sau"; dải rộng hơn dữ liệu thật; ngoài dải chỉ báo, xử lý case by case).
 - Bộ kiểm giá trị trong workflow đăng CHỈ CẢNH BÁO Khoa, không chặn đăng, không tự bỏ / sửa (24/11).
 - Trùng mã: soát từng nhóm, chỉ gộp khi có nguồn; gộp tường minh, không đặt luật "bỏ dấu" chung (24/11, 30/11).
 - Nguồn ghi sai: `dropspec` / `fixspec` tường minh từng dòng. Ô lệch đã rõ nhờ tờ hãng hoặc ≥ 3 NCC khác (24/11 nhận cả căn cứ 2 NCC cho đợt đó) → BỎ ô lệch, không sửa số. `fixspec` thành số đúng khi ≥ 2 NCC khác ghi ĐÚNG mã; tờ hãng KHÔNG tính vào số NCC đó (Khoa 07/12 "ít nhất 2; không tính", chốt mâu thuẫn 01/12 "≥ 3" ↔ 02/12 depco "≥ 2"; thay mọi ngưỡng cũ ở [[supplier-db]]). Vai trò tờ hãng (Khoa 07/12 "ok"): một tờ hãng đủ để `dropspec` BỎ ô sai của NCC (bản chuẩn lấy số từ chính tờ hãng); KHÔNG dùng tờ hãng để `fixspec` chép số vào dòng NCC (đếm trùng một nguồn). Dòng tự mâu thuẫn mà không biết ô nào sai → ĐỂ LẠI (01/12). Dòng chỉ khác số đông KHÔNG bỏ (muốn bỏ cần tờ hãng).

@@ -151,7 +151,7 @@
     // màn không hiện thông số nào) nên đây là nhóm THÊM (`add: true`, khoá ảo `ctlSpecs`), một lượt tải mọi trường của `CTL_SECTIONS`.
     // KHÔNG `has`: một trường `has` không đại diện được cho 41 trường (model chỉ có một vài trường vẫn phải được tải); doc không có
     // trường nào (177 / 256 model) trả `fields: {}` nhỏ. Không `ids`. Nhóm thứ tư "Bảo vệ, hiển thị" (03/12/2026) thêm 13 trường: 28 → 41.
-    ctl: { part: "controller", fields: CTL_FIELDS, catKey: "ctlSpecs", vi: "Chức năng, giao tiếp, điện / cơ", add: true },
+    ctl: { part: "controller", fields: CTL_FIELDS, catKey: "ctlSpecs", vi: "Thông số bộ điều khiển", add: true },
   };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);

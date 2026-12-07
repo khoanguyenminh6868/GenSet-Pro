@@ -81,10 +81,12 @@ test("SHARED_ALARM_SHEETS: mục cảnh báo của tờ chung cho mọi model ti
   const sg = read("smartgen"), ww = read("woodward");
   const { byModel } = controllerFeatures([sg, ww]);
   const vals = (m, fid) => [...new Set((byModel.get(m) || []).filter((x) => x.fid === fid).map((x) => x.value))].sort();
-  // Woodward 1003: EASYGEN3200 nhận đúng 9 giá trị protections như EASYGEN3100, không nhận trường khác của tờ.
+  // Woodward 1003: EASYGEN3200 nhận đúng 9 giá trị protections như EASYGEN3100. Từ ctl-sheet-facts (Khoa duyệt 07/12/2026,
+  // controllerSheetFacts tách "easYgen-3100XT/3200XT") EASYGEN3200 nhận cả các trường khác của tờ, cùng bộ trường như EASYGEN3100.
   assert.equal(vals("EASYGEN3200", "protections").length, 9);
   assert.deepEqual(vals("EASYGEN3200", "protections"), vals("EASYGEN3100", "protections"));
-  assert.ok((byModel.get("EASYGEN3200") || []).every((x) => x.fid === "protections"));
+  const fids = (m) => [...new Set((byModel.get(m) || []).map((x) => x.fid))].sort();
+  assert.deepEqual(fids("EASYGEN3200"), fids("EASYGEN3100"));
   // SmartGen 1002 "5.1 WARNINGS": cả bốn model nhận "Fail To Stop" / "Low Fuel Level".
   for (const m of ["HGM6110U", "HGM6110UC", "HGM6120U", "HGM6120UC"]) assert.deepEqual(vals(m, "alarms"), ["Fail To Stop", "Low Fuel Level"], m);
   // Không áp cho tờ / model khác.
