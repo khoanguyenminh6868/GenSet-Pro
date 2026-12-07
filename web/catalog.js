@@ -2763,6 +2763,14 @@
     { supplierId: "tecnogen", n: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], why: "điều phối 21/11/2026 (S6-1, S6-6); Khoa 22/11/2026 (S8-2)",
       titles: [[0, 7, "Cylinder"], [0, 8, "cm3"], [0, 9, "kWm 1500 rpm"], [0, 10, "kWm 1800 rpm"], [1, 5, "Engine"]], engCell: 5,
       specs: [["cyl", 7, "Cylinder"], ["disp", 8, "cm3"], ["engPower", 9, "kWm 1500 rpm"], ["engPower", 10, "kWm 1800 rpm"]] },
+    // green-power-generators (Ý): bảng "MODELLO MODEL | … | MOTORE ENGINE" mà đường chung đã ra bản ghi động cơ nhưng không đọc cột
+    // "CIL." (số xi lanh; tiêu đề ba tầng "CIL." / "N."), Khoa 07/12/2026 (dieu-tra-IB2600601829 mục 4: GP88 A/C ghi 6BTA5.9G5 6 xi
+    // lanh mà Gợi ý không loại ở HSMT đòi đúng 4 xi lanh). Dòng đã lưu không có ô trống đầu: ô 4 = động cơ, ô 5 = REG, ô 6 = CIL.
+    // n115 / n117 / n126 đọc ở ENGINE_CELL_TABLES (đã có cột này), không liệt kê. Dòng thiếu ô REG (cột lệch) thì ô 6 không có dạng
+    // số xi lanh → specFits bỏ, để trống. Cột "REG" (M / E) KHÔNG đọc: trang không chú thích chữ.
+    { supplierId: "green-power-generators", n: [105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 116, 118, 119, 120, 121], why: "Khoa 07/12/2026 (cột CIL.)",
+      titles: [[0, 4, "MOTORE ENGINE"], [1, 2, "REG"], [1, 3, "CIL."]], engCell: 4,
+      specs: [["cyl", 6, "CIL. N."]] },
   ];
   // The count of a "cylinders - bore × stroke" cell (comboSpecs, duong-kinh-hanh-trinh-2): a `cyl` of the record when the row gives no
   // cylinder cell of its own; the same count there → nothing more; another count → neither the count nor the bore × stroke of the cell
