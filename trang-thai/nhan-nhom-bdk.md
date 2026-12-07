@@ -1,0 +1,5 @@
+- 2026-12-07T13:57Z Xong: đổi nhãn nhóm BĐK thành "Thông số bộ điều khiển".
+- PR nháp #1335, nhánh claude/nhan-nhom-bdk, đầu e0c7f941. Chưa merge.
+- Báo cáo: nghiem-thu/nhan-nhom-bdk.md (+ ảnh nghiem-thu/nhan-nhom-bdk/).
+- Test: node 477/477, Playwright 233 qua (file-transfer chập chờn đã biết). CI: đang chờ.
+- Sau merge cần đăng lại bản chuẩn (dấu readers đổi). Không có câu chờ Khoa; không bị chặn.
