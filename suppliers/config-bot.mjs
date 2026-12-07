@@ -1001,7 +1001,8 @@ export function makerConstCells(rows = []) {
 // chúng (catalog.js addSupplier), nhưng modelFacts / candidates / check / tờ hãng đọc thẳng bản ghi: NCC đã ở trong bản chuẩn rồi bị
 // ẩn trên web bằng cách đăng lại incomplete vẫn lọt fact (đường cũ, và bản chuẩn qua `inRun`). Lọc ở mọi hàm nhận danh sách NCC cho
 // dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
-export const usableSuppliers = (list) => (list || []).filter((s) => s?.status !== "incomplete");
+// Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
+export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
 export function modelFacts(cat, suppliers = []) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
@@ -2360,7 +2361,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const nread = (f, want, get) => { const x = normFig(f, ctxOf(f), want); if (x.ok) return get(x.r) ?? null; normSkip.push({ key: f.key, label: f.label, value: f.value, why: x.why, supplierId: f.supplierId ?? u.supplierId, line: f.line ?? u.line }); return x.why.includes("value") ? null : BLOCK; };
       const dispOf = ND ? (v, f) => nread(f, { unit: "L" }, (r) => r.num) : (v, f) => dispLitres(f);
       const cylOf = NC ? (v, f) => nread(f, {}, (r) => r.count) : (v) => numbersIn(v)[0] ?? null;
-      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!sx?.disp && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
+      // Bản chuẩn có mục dung tích mà KHÔNG phiếu nào thuộc lượt (`inRun`: mọi `ids` là NCC incomplete / ngoài nhóm xuất xứ) = như
+      // không có số: vẫn tính bore × stroke (S1 soát #1330, Khoa 07/12/2026 "incomplete = bot không dùng"), y như cờ tắt.
+      const dl = (hints.minDisp ? below("disp", hints.minDisp, dispOf) : null) ?? (!(sx?.disp && stdAll("disp").all.length) && hints.minDisp && calcL != null && calcL < hints.minDisp ? calcL : null), cl = hints.minCyl ? below("cyl", hints.minCyl, cylOf) : null;
       // Below a minimum of the HSMT (displacement, cylinders, prime) or past its largest displacement: the row is left out,
       // unless the HSMT names its engine model (`named`): then its sources disagree with the HSMT's own choice, and it
       // stays with 600 points off and the reason, for the agent to see.

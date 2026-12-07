@@ -34,6 +34,48 @@ test("usableSuppliers: chỉ bỏ status đúng 'incomplete'; verified / partial
   assert.deepEqual(out.map((s) => s.id), ["v", "p", "n", "u"]);
   assert.ok(out[0] === v && out[3] === up);
   assert.deepEqual(usableSuppliers(undefined), []);
+  const all = [v, p, n];
+  assert.equal(usableSuppliers(all), all, "không có incomplete: trả lại chính mảng (normRowsOf nhớ theo danh tính mảng)");
+});
+
+// ---------- Ca biên của soát #1330 (nghiem-thu/soat-1330.md) ----------
+const y = (status, rows = ["| Cylinders | 6 |"]) => ({ id: "y-engine", country: "CN", confidence: "high", role: "engine_maker", ...(status ? { status } : {}),
+  specTables: [{ n: 1001, title: "Datasheet: QSK19-G4", header: [], rows }] });
+
+test("biên: X 'partial' vẫn dùng (đường cũ lẫn bản chuẩn), như 'verified'", () => {
+  const list = [...gensets, maker("partial")];
+  assert.ok(xFacts(list).some((f) => f.key === "cyl"));
+  for (const opts of [{}, { std }]) assert.deepEqual(kept(run(list, opts)), [], JSON.stringify(opts));
+});
+
+test("biên: bản chuẩn `ids` lẫn [X incomplete, Y verified] → phiếu của Y vẫn loại dòng", () => {
+  const list = [...gensets, maker("incomplete"), y("verified")];
+  const both = SE.indexOf([{ key, fields: { cylinders: [it(6, ["x-engine", "y-engine"])] } }]);
+  assert.deepEqual(kept(run(list)), [], "đường cũ: fact của Y");
+  assert.deepEqual(kept(run(list, { std: both })), [], "bản chuẩn: phiếu của Y (stdVotes lọc theo từng id)");
+});
+
+test("biên: NCC tổ máy incomplete không vào candidates (CAT.build và lọc ở candidates)", () => {
+  const list = [...gensets.slice(0, 2), { ...gensets[2], status: "incomplete" }];
+  const r = candidates(C.build(list), { value: 650, unit: "kVA" }, free("50 Hz"), { suppliers: list });
+  assert.ok(!r.all.some((x) => x.u.supplierId === "c-power") && r.all.length === 2);
+});
+
+test("S1 (soát #1330): bản chuẩn có dung tích CHỈ từ NCC incomplete → vẫn tính bore × stroke × xi lanh như cờ tắt", () => {
+  // Y (verified) ghi 159 × 159 mm, 6 xi lanh → 18,9 L; X (incomplete trên web, còn trong bản chuẩn) ghi 25 L. HSMT "≥ 20 lít".
+  const yRows = ["| Cylinders | 6 |", "| Bore x Stroke | 159 x 159 mm |"];
+  const xDisp = { ...maker("incomplete"), specTables: [{ n: 1001, title: "Datasheet: QSK19-G4", header: [], rows: ["| Displacement | 25 L |"] }] };
+  const hd = free("Dung tích xi lanh ≥ 20 lít\n50 Hz");
+  const go = (list, o = {}) => candidates(C.build(list), { value: 650, unit: "kVA" }, hd, { suppliers: list, ...o });
+  const stdD = SE.indexOf([{ key, fields: { displacement: [{ ...it(25, ["x-engine"]), unit: "L" }] } }]);
+  const list = [...gensets, y("verified", yRows), xDisp];
+  const off = go(list);
+  assert.deepEqual(kept(off), [], "cờ tắt: 18,9 L < 20 → loại cả 3 dòng");
+  assert.ok(off.dropped.filter((d) => d.ruled.includes("disp")).length === 3);
+  assert.deepEqual(kept(go(list, { std: stdD })), [], "cờ bật: phiếu X ngoài lượt = không có số → tính bore × stroke như cờ tắt");
+  // X verified: số 25 L của X thuộc lượt → giữ (25 ≥ 20), như trước.
+  const xOk = { ...xDisp, status: "verified" };
+  assert.deepEqual(kept(go([...gensets, y("verified", yRows), xOk], { std: stdD })), ["a-power", "b-power", "c-power"]);
 });
 
 test("X đầy đủ: số của tờ hãng vào facts và loại dòng (đường cũ lẫn bản chuẩn) — y như trước sửa", () => {
