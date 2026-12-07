@@ -25,7 +25,9 @@
    (tải 07/12 16:01Z, 875 gói), cn = `wt-base/suppliers/cn`. Mất thì chạy lại y lệnh trong suppliers/CLAUDE.md mục "Đo top 30 trên cloud".
    Xong: so top 30 (mọi dòng ra / vào, giải thích từng dòng: kỳ vọng là dòng 6BTA5.9 / động cơ có số xi lanh mới bị loại `cyl` ở gói
    đòi đúng N xi lanh), điền `__TOP30__` trong `dau-vao/dieu-tra-1829/pr4.md` rồi sửa thân PR #1340 (`gh api -X PATCH .../pulls/1340`).
-2. Lập danh sách: `node dau-vao/dieu-tra-1829/ds-thieu.mjs <repo main> <main.json> dau-vao/datasheet-dong-co/danh-sach.tsv`.
+2. BỎ (điều phối 07/12 16:33Z): `danh-sach.tsv` do phiên rà toàn bộ danh mục lập; KHÔNG chạy `ds-thieu.mjs` kẻo đè tệp.
+   #1340 CI đỏ do PR: green-power CIL. ghi 6M31G1000/5 = 12 xi lanh, che số 6 mượn của khoá `^` (test tach-mu-muon-so);
+   cùng DC13 (8 ↔ 6), DC09 (6 ↔ 5). Đã bình luận PR; chờ Khoa duyệt `dropspec` cyl 3 dòng đó rồi mới sửa.
 3. Báo cáo: nối `dau-vao/dieu-tra-1829/phan5.md` vào cuối `nghiem-thu/dieu-tra-IB2600601829.md` (thay `__PR3__`=#1339, `__PR4__`=#1340,
    `__KQ4__` = số đo mục 4, `__DS__` = số động cơ thiếu tờ hãng), sửa 30 dòng đầu, cập nhật `trang-thai/dieu-tra-IB2600601829.md`, push
    `dieu-phoi`. Phần (e) đã viết trong phan5.md.
