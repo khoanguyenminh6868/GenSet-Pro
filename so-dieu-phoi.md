@@ -16,7 +16,8 @@ PR MỞ (phiên cloud):
 - Dọn BĐK sau #1324 (6 cặp phím, VARIANT_WORD, bỏ ngoại lệ woodward): `session_011tAj4Mqxr8ZuCiKA6Va3Mv` → PR → soát.
 - C chấm BĐK HSMT: `session_011tAj4RV2P3Gjg37EYhSqFK` → PR + đo → soát. Sau bản đầu → B4.
 - Tờ DSE hai cột (Khoa ok): giao sau PR dọn BĐK.
-- Điều tra IB2600601829 XONG (`nghiem-thu/dieu-tra-IB2600601829.md`): cờ giải 0 / 134 mục chưa rõ; 4 câu chờ Khoa (bấm Gợi ý lại; C chấm cả bản sao BĐK; bước chấm đọc số NCC khác qua bản chuẩn; bộ đọc cột "CIL.").
+- Điều tra IB2600601829 XONG (`nghiem-thu/dieu-tra-IB2600601829.md`): cờ giải 0 / 134. Khoa nói TRỰC TIẾP với phiên `session_011tAj4Q9CzD2smDQYiFUAJK` (KHÔNG đóng phiên này, Khoa đang dùng): "làm 2" (C chấm cả bản sao BĐK, đời không ghi → cần xác nhận; đã nhắn phiên C), "làm 3" (bước chấm ghi số NCC khác qua bản chuẩn, cần xác nhận — phiên đó đang làm), bổ sung tờ hãng động cơ giao Codex + Gemini; PR bộ nhớ #1337 của phiên đó. Câu 1 (bấm Gợi ý lại) và 4 (bộ đọc cột "CIL.") chưa rõ Khoa đã trả lời chưa.
+- 15:25–16:00Z các phiên dừng (nghi hết hạn mức 5 giờ), chạy lại 16:00Z.
 Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
 
 ## VIỆC MỞ KHÁC
