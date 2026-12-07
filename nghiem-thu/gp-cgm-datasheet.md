@@ -36,6 +36,29 @@ CẦN XÁC NHẬN (Khoa)
       MTU GP2310 / 2530 / 3100 kVA lệch; GP50 A/K-SV standby 49,5 ↔ 50.
    f. Tờ GP280-HYUNDAI tự ghi tên "GP280 A/V-SV" (chữ "/V" là Volvo): giữ đúng chữ tờ.
 
+## Sửa sau đo top 30 (`nghiem-thu/do-1343.md`, điều phối 08/12/2026) — đầu nhánh 96cf6a95 (gộp origin/main dde43bb9)
+1. LỖI PR (55 dòng): tờ cgm ghi "cc" / "mm" ở DÒNG SAU số dung tích / đường kính → nay giá trị mang đơn vị như tờ ("1131 cc",
+   "77 x 81 mm"), dòng đơn vị lưu trong `rows` (cn / datasheets cgm sinh lại từ chữ đã tải, 67 tờ, chỉ thêm dòng "mm" / "cc").
+   normFig: "1131" → BLOCK ("đơn vị cc"), "1131 cc" → 1,131 L; "77 x 81" → thiếu đơn vị, "77 x 81 mm" → so được.
+   Rà cả hai mẫu: công suất đọc từ ô có đơn vị / dòng "kVA | kW" (đúng); xi lanh không đơn vị. green-power: 33 tờ ghi dung tích
+   KHÔNG đơn vị ở đâu trên tờ ("| Cylindrée totale | Cilindrada | 8800") → KHÔNG đọc dung tích (không đoán cc theo độ lớn), note
+   "dung tích không ghi đơn vị" (9 bản ghi; 24 tờ còn lại là tờ khí PSI không ra bản ghi). → CẦN XÁC NHẬN 3.
+2. dropspec theo TỜ HÃNG động cơ (Khoa 07/12/2026 "tờ hãng đủ để dropspec"; mục `drop` của `SHEET_FORMATS`, chỉ trường lệch):
+   | tờ | động cơ | tờ GP ghi | tờ hãng | bỏ |
+   |---|---|---|---|---|
+   | GP610 A/B (n1083), GP660 A/B (n1084) | 8M21G660/5 | 6 xi lanh, 19600 cc | Baudouin 8M21 `sources/baudouin/117.md`: 8, 127x165, 16,72 L | cyl, disp |
+   | GP 66 A/B (n1069) | 4M10G2D0/S | 4500 cc | Baudouin PowerKit 4M10 `sources/baudouin/1008.md`: 4,1 L | disp |
+   | GP1870 SM/B (n1096) | 16M33G1900/5 | 45842 cc | Baudouin 16M33 `sources/baudouin/1018.md`: 52,3 L | disp |
+   | GP350 A/V (n1178) | TAD843GE | 12780 cc | Volvo Penta `sources/volvo-penta/1013.md`: 7,7 L | disp |
+   | GP810 A/V (n1187) | TWD1744GE | 16120 cc | Volvo Penta `sources/volvo-penta/1016.md`: 17,26 L | disp |
+   KHÔNG sửa (đối chứng không phải tờ hãng, chờ Khoa): DP158CC GP610 / GP630 A/H, DP158CD GP700 A/H (tờ 10 xi lanh, 18.273 cc
+   ↔ aosif 8V, 15,1 L); GP250 A/H DP086CB (4 ↔ aosif 6L). → CẦN XÁC NHẬN 2d.
+3. Gộp origin/main dde43bb9 (#1329 cờ GENBID_STD_ENGINE mặc định bật, #1342), không xung đột. Test `suppliers/*.test.mjs`
+   2.394 / 2.394 qua; verify 0 lỗi; quality --check không xấu đi; spec-diff (git:origin/main ↔ nhánh): 64.972 → 65.312, khác 0,
+   chỉ mới 340, đảo vai 0 → 0; note mới: "dung tích không ghi đơn vị" 9, "bỏ thông số theo tờ" 7. Chờ điều phối đo lại top 30.
+CẦN XÁC NHẬN 3 (Khoa): 33 tờ green-power ghi dung tích không đơn vị (số rõ là cc: 4087, 18130…) → để trống như hiện nay, hay
+   cho ngoại lệ đọc là cc?
+
 ## Cách làm
 - `suppliers/sheet-datasheets.mjs <id> --urls <tệp> [--text-cache <dir>]`: nhóm link theo tổ máy, đọc PDF bằng pdftotext -table
   (xpdf của Git), chỉ lưu tờ mà tên tổ máy trên tờ khớp tên tệp (tên tệp dính mảnh mã động cơ: phần đó phải nằm trong mã động cơ
