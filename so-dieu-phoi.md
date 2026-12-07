@@ -30,7 +30,7 @@ Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích m�
 
 ## CẦN XÁC NHẬN
 
-- (trống) — 07/12: 12 dải bộ kiểm Khoa CHỐT; googol đã quyết 24/11. Bộ nhớ sửa 07/12 (12 dải, B4) CHƯA Backup → gộp PR bộ nhớ cuối đợt.
+- (trống) — 07/12: 12 dải bộ kiểm Khoa CHỐT; googol đã quyết 24/11. Bộ nhớ 07/12 đã lên GitHub (#1341 = 0d94d1d6).
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
