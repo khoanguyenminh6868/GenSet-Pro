@@ -28,8 +28,8 @@
 - **Kiểm:**
   - `node --test suppliers/*.test.mjs`: 2.376 pass / 0 fail / 2 skip. `bot/test`: 184/184.
   - `verify.mjs`: 436 bản ghi, 0 lỗi; one-source 0 lỗi. `spec-standard-check`: ctlSheetBad 0.
-  - CI: xem PR.
-- **Top 30:** TOP30_TOMTAT
+  - CI của `72c98a77`: suppliers success, server success, Vercel success.
+- **Top 30: giống hệt từng byte** (`cmp` out.json). Main `fd86da63` ↔ nhánh `72c98a77`, cùng một bidhist: 875 gói, 995 lượt, 0 lượt lỗi.
 - Câu cần Khoa quyết: không có.
 
 ## Chi tiết
