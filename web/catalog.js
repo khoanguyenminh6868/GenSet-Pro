@@ -3281,6 +3281,21 @@
         khoa: "điều phối giao 03/12/2026 (k2-cap-tan-so; bẫy web/CLAUDE.md, đo lượt 18)",
         fixes: [{ key: "current", from, to, why: `bảng dọc lệch một cột: dòng điện của model ${model} là ô của chính cột model (${to}), bộ đọc lấy ô kế tiếp (${from})`, src: "sources/changchai/2002.md (额定电流A), cột của model)" }],
         why: `[changchai n2002] ${model}: current ${from} → ${to} (số nguồn của chính cột model)` })),
+      // changchai-n2002 (Khoa 07/12/2026 duyệt Q1 của soát #1320): công suất và model tổ máy cũng lệch. Dòng tổ máy "| 机组型号 | CC12M | CC15M |
+      // CC15MS | CC20M | CC20MS | CC25M" là khung cột (6 mã) nhưng mọi dòng số liệu chỉ 4 ô (một ô / động cơ): ô thứ i rơi vào cột tổ máy thứ i,
+      // còn dòng động cơ (hai ô nhãn) đứng lệch sang phải một cột → ZN390 mang standby 18 kVA / rated 12 kW + CC15M (cột 2; cột của ZN390 ghi
+      // 12 / 13 kVA, 10 / 11 kW). Sửa bộ đọc chung không được: nới `wjoin` cho bảng này đổi 772 dòng-bản ghi ở 5 NCC (genlitec, lees, longkai,
+      // xinhengxin) mà 6 tên tổ máy trên 4 cột vẫn không biết tên nào của cột nào. Không NCC khác ghi các mã này (yongcai n170 ghi 4L68, không
+      // công suất tổ máy) và changchai là hãng → theo luật Khoa chỉ BỎ ô sai, không ghi số thay: `nopower` ba model, `dropgenset` cả bốn
+      // (ánh xạ CC12M / CC15M(S) / CC20M(S) / CC25M theo kVA chỉ là đoán), `dropspec` điện áp ZN390 ("230" là nửa sau của ô "400/230" gộp
+      // trên bốn cột, bị tách làm hai ô).
+      ...[["ZN390", "standby 18 kVA, rated 12 kW (cột 2; cột của ZN390: 12 / 13 kVA, 10 / 11 kW)"], ["ZN485", "standby 18 kW / 22 kVA, rated 16 kW (cột 3; cột của ZN485: 15 / 18 kVA, 12 / 13 kW)"],
+        ["7N490B", "standby 22 kW / 28 kVA, rated 20 kW (cột 4; cột của 7N490B: 20 / 22 kVA, 16 / 18 kW)"]].map(([model, what]) => ({ supplierId: "changchai", n: 2002, model, line: L2002, act: "nopower",
+        khoa: "Khoa 07/12/2026 (changchai-n2002, Q1 soát #1320)", why: `[changchai n2002] ${model}: công suất đọc lệch một cột, ${what}; không NCC khác ghi mã (luật chỉ bỏ): để trống công suất` })),
+      ...[["ZN390", "CC15M"], ["ZN485", "CC15MS"], ["7N490B", "CC20M"], ["4L68", "CC20MS"]].map(([model, g]) => ({ supplierId: "changchai", n: 2002, model, line: L2002, act: "dropgenset", from: g,
+        khoa: "Khoa 07/12/2026 (changchai-n2002, Q1 soát #1320)", why: `[changchai n2002] ${model}: model tổ máy ${g} đọc theo vị trí trong dòng 6 mã trên 4 cột số liệu (không biết mã nào của cột nào): bỏ` })),
+      { supplierId: "changchai", n: 2002, model: "ZN390", line: L2002, act: "dropspec", keys: ["voltage"], khoa: "Khoa 07/12/2026 (changchai-n2002, Q1 soát #1320)",
+        why: "[changchai n2002] ZN390: điện áp \"230\" là nửa sau của ô \"400/230\" (gộp trên bốn cột, bị tách thành \"400/ | 230\") rơi vào cột 2: bỏ" },
     ];
   })();
   // cot-chep-lech (Khoa 01/12/2026 "gói 2" + đầu phát mức A; báo cáo dieu-phoi nghiem-thu/cot-chep-lech.md + .tsv; báo cáo sửa
@@ -4044,6 +4059,8 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `dropgenset` (changchai-n2002): the genset model of the row is not trusted; only when it is `from` (the source changed → kept as read).
+      if (x.act === "dropgenset") return keyOf(o.genset || "") === keyOf(x.from) ? { ...o, genset: null } : o;
       // `droppowerunit` (chua-chuan-43): one unit of one rating, only when its figure is `from` (the source changed → kept as read).
       if (x.act === "droppowerunit") {
         const lv = o.power?.[x.level];
