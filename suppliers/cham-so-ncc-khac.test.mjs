@@ -44,10 +44,19 @@ test("khác yêu cầu (12 L ↔ 12,8 L) → giữ chưa rõ, ghi KHÁC; tỉ s�
   assert.equal(c.checks[1].status, "confirm");
 });
 
-test("yêu cầu có ≥ / tối thiểu: không so, chỉ ghi chú", () => {
-  const x = stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", "≥ 1500 v/p")]), REQS, OTHER).checks[0];
-  assert.equal(x.status, "unclear");
-  assert.match(x.note, /nguồn của cấu hình không ghi/);
+test("danh sách trắng: ≥ / tối thiểu / ≤ / từ X đến Y được so; dạng ngoài danh sách chỉ ghi chú", () => {
+  const sp = (req) => stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", req)]), REQS, OTHER).checks[0];
+  for (const req of ["≥ 1500 v/p", "tối thiểu: 1500 rpm", "không nhỏ hơn 1500 vòng/phút", "≤ 1500", "từ 1500 đến 1800 v/p", "1500 – 1800 rpm"]) {
+    assert.equal(sp(req).status, "confirm", req);
+    assert.match(sp(req).note, /khớp yêu cầu HSMT/, req);
+  }
+  assert.match(sp("≥ 1800 v/p").note, /KHÁC yêu cầu HSMT/);
+  // Ngoài danh sách trắng: không so (không "khớp", không "KHÁC").
+  for (const req of ["1500 v/p hoặc tương đương", "xấp xỉ 1500 v/p", "⩾ 1500 v/p", "above 1500 rpm", "at least 1800 rpm", "1500 v/p trở xuống", "nhỏ nhất 1800 v/p", "1500 v/p (50 Hz)"]) {
+    const x = sp(req);
+    assert.equal(x.status, "unclear", req);
+    assert.match(x.note, /nguồn của cấu hình không ghi/, req);
+  }
 });
 
 test("soát #1339: chữ so sánh trơn (trên / lớn hơn / ít nhất) không so; dấu chấm nghìn 1.500 = 1500", () => {

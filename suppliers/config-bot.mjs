@@ -2828,8 +2828,8 @@ export function oneSourceChecks(c) {
 // ---------- Số của NCC khác qua bản chuẩn (cham-so-ncc-khac, Khoa 07/12/2026 "làm 3") ----------
 // Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi (không câu trích): bản chuẩn (cờ GENBID_STD_ENGINE; prep ghi
 // std-other.json, checkDir chép phần của các cấu hình vào result.stdOther) có số của CÙNG model do NCC khác ghi → ghi số + NCC vào
-// ghi chú. Khoa: "ghi 'theo NCC khác, cần xác nhận' (không tính đạt)": mọi số NCC khác ghi đều khớp yêu cầu (so được: yêu cầu là
-// MỘT số trơn, mục có số, đúng đơn vị) → "cần xác nhận" (document: NCC của cấu hình gửi datasheet); khác yêu cầu / không so được /
+// ghi chú. Khoa: "ghi 'theo NCC khác, cần xác nhận' (không tính đạt)": mọi số NCC khác ghi đều khớp yêu cầu (so được: yêu cầu thuộc
+// danh sách trắng của stdOtherCmp, mục có số, đúng đơn vị) → "cần xác nhận" (document: NCC của cấu hình gửi datasheet); khác yêu cầu / không so được /
 // nhiều số → giữ "chưa rõ" + ghi chú. Không bao giờ "đạt" / "không đạt". Chạy lại check: stdOtherRelease gỡ trước (lũy đẳng).
 const STD_OTHER_FIELD = { engine_power: "power_kwm", cylinders: "cylinders", bore_stroke: "bore_stroke", displacement: "displacement", compression: "compression",
   engine_type: "engine_type", aspiration: "aspiration", governor: "governor", fuel_system: "fuel_system", cooling: "cooling", starting: "starting",
@@ -2851,31 +2851,60 @@ function stdOtherFmt(it) {
   if (it.missing?.includes("unit")) s += " (nguồn không ghi đơn vị)";
   return s;
 }
-// Một mục ↔ yêu cầu: true khớp, false khác, null không so được. Yêu cầu phải là MỘT số trơn (không ≥ ≤ > < ±, tối thiểu / tối đa,
-// khoảng, "a-b"); mục phải là số (không thiếu đơn vị / số), đúng đơn vị của trường.
-// Soát #1339 (07/12/2026): cả "trên / dưới / lớn hơn / nhỏ hơn / hơn / ít nhất / từ", "≈", "~" (chữ trơn, ranh giới theo chữ cái)
-// là yêu cầu so sánh / gần đúng → không so.
-const STD_REQ_CMP = /[≥≤<>±≈~]|t[ốo]i\s*(thi[ểe]u|[đd]a)|kh[ôo]ng\s*(nh[ỏo]|l[ớo]n|d[ưư][ớo]i|qu[áa]|v[ưư][ợo]t|th[ấa]p|cao)|tr[ởo]\s*l[êe]n|kho[ảa]ng|đ[ếe]n|\bmin|\bmax|\d\s*[-–]\s*\d|(?<!\p{L})(tr[êe]n|d[ưu][ớo]i|h[ơo]n|[íi]t\s*nh[ấa]t|t[ừu])(?!\p{L})/iu;
-// Số "a.bbb" / "a,bbb" (1–3 chữ số, rồi từng nhóm ĐÚNG 3 chữ số): mơ hồ giữa dấu nghìn (Việt "1.500", Anh "1,500") và thập phân.
-// `ints` (tốc độ, số xi lanh: luôn số nguyên) → đọc là nghìn; trường khác → NaN (không so).
+// Một mục ↔ yêu cầu: true khớp, false khác, null không so được (chỉ ghi chú). DANH SÁCH TRẮNG (điều phối 07/12/2026 sau soát #1339
+// lần 3: danh sách chữ chặn vá ba lần vẫn hở): yêu cầu (NFC, chữ thường, bỏ khoảng trắng hai đầu) phải khớp TRỌN một dạng dưới đây,
+// mọi dạng khác (hoặc tương đương, xấp xỉ, trở xuống, chữ Anh, inch, ghi thêm điều kiện…) → null.
+//   N [đơn vị]                                         bằng
+//   ≥ | >= | tối thiểu[:] | không nhỏ hơn | không thấp hơn  N [đơn vị]   ≥
+//   ≤ | <= | tối đa[:] | không lớn hơn | không vượt quá    N [đơn vị]   ≤
+//   [từ] N [đơn vị] (đến | - | –) N [đơn vị]            trong khoảng
+// Đơn vị theo trường: tốc độ v/p · v/ph · vòng/phút · rpm (không bắt buộc); xi lanh "xi lanh" (không bắt buộc; dạng bằng nhận thêm
+// "thẳng hàng" / "chữ V", "V8", "V-8", "8V": so theo SỐ); lít l · lít · lit · litre · liter (BẮT BUỘC, mục phải ghi L); tỉ số nén
+// ":1" (không bắt buộc); đường kính × hành trình chỉ dạng bằng "N [mm] x N mm" (mục phải ghi mm).
+// Số: tốc độ / xi lanh nhận dấu nghìn "1.500" / "1,500" / "1 500"; trường khác số "a.bbb" / "a,bbb" mơ hồ (nghìn hay thập phân) → null.
 const AMB_NUM = /^\d{1,3}(?:[.,]\d{3})+$/;
-const reqNums = (s, ints = false) => [...String(s ?? "").normalize("NFC").matchAll(/\d+(?:[.,]\d+)*/g)]
-  .map((m) => (AMB_NUM.test(m[0]) ? (ints ? Number(m[0].replace(/[.,]/g, "")) : NaN) : /^\d+(?:[.,]\d+)?$/.test(m[0]) ? Number(m[0].replace(",", ".")) : NaN));
-function stdOtherCmp(field, req, it) {
-  if (STD_REQ_CMP.test(String(req ?? "").normalize("NFC")) || it.missing?.length) return null;
-  const want = reqNums(req, field === "speed" || field === "cylinders"), v = it.value;
-  if (want.some((n) => Number.isNaN(n))) return null;
-  if (field === "speed" || field === "cylinders") return want.length === 1 && typeof v === "number" ? v === want[0] : null;
-  if (field === "compression") return want.length >= 1 && want.length <= 2 && typeof v === "number" ? sameCompr(v, want[0]) : null;
-  if (field === "displacement" || field === "oil_capacity" || field === "coolant_capacity") {
-    if (want.length !== 1 || typeof v !== "number" || it.unit !== "L" || !/(^|[^\p{L}])(l|lít|lit|litre|liter)(?!\p{L})/iu.test(req)) return null;
-    return v === want[0] || roundCompat(v, want[0]);
-  }
-  if (field === "bore_stroke") {
-    const got = reqNums(v);
-    return want.length === 2 && got.length === 2 && !got.some((n) => Number.isNaN(n)) && it.unit === "mm" ? got[0] === want[0] && got[1] === want[1] : null;
-  }
+const STD_INT = String.raw`\d{1,3}(?:[., ]\d{3})+|\d+`, STD_DEC = String.raw`\d+(?:[.,]\d+)?`;
+const STD_UNIT = { speed: String.raw`(?:v\s*\/\s*ph?|vòng\s*\/\s*phút|rpm)`, cylinders: String.raw`(?:xi\s*lanh|xy\s*lanh|xylanh)`, L: String.raw`(?:l|lít|lit|litre|liter)`, compression: String.raw`(?::\s*1)` };
+const STD_GE = String.raw`(?:≥|>=|tối\s*thiểu\s*:?|không\s*nhỏ\s*hơn|không\s*thấp\s*hơn)`, STD_LE = String.raw`(?:≤|<=|tối\s*đa\s*:?|không\s*lớn\s*hơn|không\s*vượt\s*quá)`;
+function stdReqShape(s, num, unit, unitReq) {
+  const N = `(${num})`, U = unit ? `(?:\\s*${unit})${unitReq ? "" : "?"}` : "", Uo = unit ? `(?:\\s*${unit})?` : "";
+  const m = (re) => s.match(new RegExp(`^${re}$`, "u"));
+  let r;
+  if ((r = m(`${N}${U}`))) return { op: "eq", a: r[1] };
+  if ((r = m(`${STD_GE}\\s*${N}${U}`))) return { op: "ge", a: r[1] };
+  if ((r = m(`${STD_LE}\\s*${N}${U}`))) return { op: "le", a: r[1] };
+  if ((r = m(`(?:từ\\s*)?${N}${Uo}\\s*(?:đến|-|–)\\s*${N}${U}`))) return { op: "range", a: r[1], b: r[2] };
   return null;
+}
+function stdOtherCmp(field, req, it) {
+  const v = it.value;
+  if (it.missing?.length || typeof v !== "number" && field !== "bore_stroke") return null;
+  const s = String(req ?? "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
+  const ints = field === "speed" || field === "cylinders", litre = field === "displacement" || field === "oil_capacity" || field === "coolant_capacity";
+  const num = (t) => (ints ? Number(t.replace(/[., ]/g, "")) : AMB_NUM.test(t) ? NaN : Number(t.replace(",", ".")));
+  let sh = null;
+  if (field === "speed") sh = stdReqShape(s, STD_INT, STD_UNIT.speed, false);
+  else if (field === "cylinders") {
+    sh = stdReqShape(s, STD_INT, STD_UNIT.cylinders, false);
+    const r = !sh && (s.match(new RegExp(`^(\\d+)\\s*${STD_UNIT.cylinders}?\\s*,?\\s*(?:thẳng\\s*hàng|(?:hình\\s*)?chữ\\s*v)$`, "u")) || s.match(/^v\s*-?\s*(\d+)$/u) || s.match(/^(\d+)\s*v$/u));
+    if (r) sh = { op: "eq", a: r[1] };
+  } else if (litre) { if (it.unit !== "L") return null; sh = stdReqShape(s, STD_DEC, STD_UNIT.L, true); }
+  else if (field === "compression") sh = stdReqShape(s, STD_DEC, STD_UNIT.compression, false);
+  else if (field === "bore_stroke") {
+    const r = s.match(new RegExp(`^(${STD_DEC})\\s*(?:mm)?\\s*[x×*]\\s*(${STD_DEC})\\s*mm$`, "u"));
+    const got = String(v ?? "").match(new RegExp(`^\\s*(${STD_DEC})\\s*[x×*]\\s*(${STD_DEC})\\s*$`, "u"));
+    if (!r || !got || it.unit !== "mm") return null;
+    const [a, b, c, d] = [r[1], r[2], got[1], got[2]].map(num);
+    return [a, b, c, d].some(Number.isNaN) ? null : a === c && b === d;
+  }
+  if (!sh) return null;
+  const a = num(sh.a), b = sh.b != null ? num(sh.b) : null;
+  if (Number.isNaN(a) || Number.isNaN(b)) return null;
+  const same = (x, y) => (field === "compression" ? sameCompr(x, y) : litre ? x === y || roundCompat(x, y) : x === y);
+  if (sh.op === "eq") return same(v, a);
+  if (sh.op === "ge") return v >= a || same(v, a);
+  if (sh.op === "le") return v <= a || same(v, a);
+  return a <= b && (v >= a || same(v, a)) && (v <= b || same(v, b));
 }
 export function stdOtherChecks(c, reqs, other) {
   const key = c.engine?.model ? CAT.keyOf(c.engine.model) : null, data = key && other ? other[key] : null;
