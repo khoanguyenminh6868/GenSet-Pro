@@ -3955,8 +3955,14 @@
         why: "[wintpower n105 WT-YTO261] tiêu đề 'Cons 100% (L/H)' không có ô giá trị trong bảng (mọi dòng chỉ có hai cặp kW/kVA); cặp 190/248 là công suất (248 × 0,8 = 198, nguồn gõ 190), không phải tiêu hao: bỏ riêng tiêu hao" },
     ];
   })();
+  // chua-chuan-43 (Khoa duyệt 03/12/2026 ~02:35Z): tecgen n127 cột TG41YD / TG41YDS ghi standby "33kW / 34kVA" (34 kVA < prime 38 kVA; trang n130 của
+  // cùng NCC ghi "| Standby Power | 33kW / 41kVA" cho TG41YD / TG41YDS): nguồn gõ sai kVA. Act `droppowerunit`: bỏ RIÊNG một đơn vị của một mức khi số
+  // đúng bằng `from` (standby kVA 34), giữ standby 33 kW và prime 30 kW / 38 kVA; không ghi số thay. TG34YD / TG34YDS (28 kW / 34 kVA, đúng) không khớp.
+  const CHUA_CHUAN_43 = ["TG41YD", "TG41YDS"].map((genset) => ({ supplierId: "tecgen-fujian", n: 127, genset, line: "| Standby Power | 28kW / 34kVA | 33kW / 34kVA",
+    act: "droppowerunit", level: "standby", unit: "kVA", from: 34, khoa: "Khoa 03/12/2026 (chua-chuan-43)",
+    why: `[tecgen-fujian n127 ${genset}] standby "33kW / 34kVA": 34 kVA < prime 38 kVA, n130 cùng NCC ghi 33kW / 41kVA → nguồn gõ sai, bỏ riêng standby kVA, giữ standby 33 kW và prime 30 kW / 38 kVA` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -3981,6 +3987,14 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `droppowerunit` (chua-chuan-43): one unit of one rating, only when its figure is `from` (the source changed → kept as read).
+      if (x.act === "droppowerunit") {
+        const lv = o.power?.[x.level];
+        if (!lv || lv[x.unit] !== x.from) return o;
+        const { [x.unit]: _gone, ...rest } = lv, power = { ...o.power };
+        if (Object.keys(rest).length) power[x.level] = rest; else delete power[x.level];
+        return { ...o, power: Object.keys(power).length ? power : null };
+      }
       else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key)) };
       // `dropalt` (cot-chep-lech): the alternator code of the row is not trusted: the engine record keeps the row without `other`, the
       // alternator record of the row gives nothing (no alternator code, no alternator make from it).

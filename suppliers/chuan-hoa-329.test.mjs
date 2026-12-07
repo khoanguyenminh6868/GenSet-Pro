@@ -109,7 +109,9 @@ test("ô bị cắt mà dòng có ô kế tiếp: vẫn ghép ô (luật ghep-o)
 });
 test("chữ không bị cắt mà lạ: không cắt lấy phần đầu", () => {
   assert.equal(enumVal("engine", "aspiration", "Natural Turbocharged & Aftercooled"), null); // powerpack n113: tự mâu thuẫn
-  assert.equal(enumVal("engine", "aspiration", "Supercharged non-intercooled"), null); // longkai n1124
+  // longkai n1124 "Supercharged non-intercooled": Khoa 03/12/2026 (chua-chuan-43 A3) thêm đúng chuỗi vào same.turbo; "Supercharged" trơn vẫn không.
+  assert.equal(enumVal("engine", "aspiration", "Supercharged non-intercooled"), "turbo");
+  assert.equal(enumVal("engine", "aspiration", "Supercharged"), null);
   assert.equal(enumVal("engine", "aspiration", "Aftercooled"), null); // voltgent n1019: không ghi tăng áp
   assert.equal(enumVal("engine", "governor", "Electronic/M"), null);
 });
