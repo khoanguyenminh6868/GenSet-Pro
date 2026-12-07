@@ -4,4 +4,4 @@
 - Cặp controllerSheetFacts +239 / −7 chỉ ba tờ đó; features +23 / −0; bản chuẩn 3 doc, +13 giá trị, 0 đổi / mất; top 30 995 lượt 0 đổi (giống từng byte).
 - Test mới dse-hai-cot.test.mjs; suppliers 2.391 đạt / 0 lỗi; verify 0 lỗi.
 - Báo cáo: `nghiem-thu/dse-hai-cot.md` (+ `.tsv`).
-- Chờ Khoa: không. Bị chặn: không. CI PR: đang chờ.
+- Chờ Khoa: không. Bị chặn: không. CI PR #1345 XANH (suppliers, server: success).
