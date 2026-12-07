@@ -16,7 +16,7 @@ PR MỞ:
 
 Hàng chờ: sau #1322 → giao PR changchai n2002 công suất + model tổ máy lệch cột. #1323 đã merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật) + câu soát-1323: lọc incomplete ở modelFacts (đề xuất A, PR riêng). Câu ctl-sheet-facts chờ Khoa: tờ DSE hai cột (6010/20, 4610/20, 7210/20) việc riêng? bỏ ngoại lệ woodward của #1321 ở PR dọn?
 
-DỌN BỘ NHỚ xong: PR #1327 (nhánh `don-bo-nho`, worktree `wt-don-bo-nho`; 226,9 → 115,1 KB; đã thêm quyết định 07/12 commit 8b6237fc). CI xanh → ready + merge → gỡ worktree. Bản gốc: `genbid-work\luu-tru\memory-2026-12-07\` + `nghiem-thu/quyet-dinh-khoa-goc-2026-12-07.md`. Khoa 07/12 đã trả lời fixspec (≥ 2, tờ hãng không tính; ghi bộ nhớ b2632f0a) và bỏ ghi chú quy-tac-luong (đúng). Câu "cgm-italia rời G7": đã giải thích, chờ Khoa.
+DỌN BỘ NHỚ xong: PR #1327 (nhánh `don-bo-nho`, worktree `wt-don-bo-nho`; 226,9 → 115,1 KB; đã thêm quyết định 07/12 commit 8b6237fc). CI xanh → ready + merge → gỡ worktree. Bản gốc: `genbid-work\luu-tru\memory-2026-12-07\` + `nghiem-thu/quyet-dinh-khoa-goc-2026-12-07.md`. Khoa 07/12 đã trả lời fixspec (≥ 2, tờ hãng không tính; ghi bộ nhớ b2632f0a) và bỏ ghi chú quy-tac-luong (đúng). cgm-italia rời G7: Khoa 07/12 giữ như cũ, ĐÓNG. Vai trò tờ hãng trong fixspec: đã giải thích, chờ Khoa xác nhận cách hiểu.
 
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
