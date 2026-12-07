@@ -24,7 +24,10 @@ await import(pathToFileURL(path.join(REPO, "web", "spec-std.js")).href);
 const S = globalThis.GenbidSpecStd;
 
 export const STATUS_VI = { met: "đạt", not_met: "không đạt", confirm: "cần xác nhận", unclear: "chưa rõ" };
-export const CTL_STD_CODES =new Set(["ctl_protection", "ctl_alarm_log", "ctl_display_lang", "other"]);
+// Trường bản chuẩn BĐK mà luật này đọc; doc không có trường nào trong số này = không có dữ liệu để chấm.
+export const STD_FIELDS = ["protections", "alarms", "prot_overcurrent", "prot_reverse_power", "prot_earth_fault", "emergency_stop", "operating_temp", "dc_supply", "front_ip", "display", "languages", "event_log", "max_sets", "io", "ul"];
+export const hasStdData = (fields) => !!fields && STD_FIELDS.some((k) => Array.isArray(fields[k]) && fields[k].length);
+export const CTL_STD_CODES = new Set(["ctl_protection", "ctl_alarm_log", "ctl_display_lang", "other"]);
 const low = (s) => String(s ?? "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
 
 // ---------- Tên nguồn (bản chuẩn) → id ----------
