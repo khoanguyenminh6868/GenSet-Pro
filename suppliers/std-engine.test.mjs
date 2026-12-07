@@ -178,8 +178,9 @@ test("remoteSource: đọc theo trang 1000 dòng (ids + cờ K2); bộ đệm th
   const cacheFile = path.join(dir, "c.json");
   const m = await SE.remoteSource(get, { cacheFile, stamp: { commit: "c1", at: "t1" } });
   assert.equal(m.size, 1001);
-  const q = "kind=specstd&part=engine&fields=cylinders,compression,displacement&sup=1&vote=1";
+  const q = "kind=specstd&part=engine&fields=cylinders,compression,displacement,power_kwm,engine_type,aspiration,governor,fuel_system,cooling,starting,coolant_capacity,oil_capacity,speed,bore_stroke&sup=1&vote=1";
   assert.deepEqual(asked, [`${q}&from=0`, `${q}&from=1000`]);
+  assert.deepEqual(SE.otherOf(m).get("K5"), { cylinders: [{ value: 6, ids: ["a"] }] }, "bảng phụ cho bước chấm");
   await SE.remoteSource(get, { cacheFile, stamp: { commit: "c1", at: "t1" } });
   assert.equal(asked.length, 2, "cùng dấu: đọc bộ đệm, không tải");
   await SE.remoteSource(get, { cacheFile, stamp: { commit: "c1", at: "t2" } });

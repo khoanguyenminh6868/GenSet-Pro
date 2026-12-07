@@ -2861,6 +2861,109 @@ export function oneSourceChecks(c) {
   }
   return c;
 }
+// ---------- Số của NCC khác qua bản chuẩn (cham-so-ncc-khac, Khoa 07/12/2026 "làm 3") ----------
+// Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi (không câu trích): bản chuẩn (cờ GENBID_STD_ENGINE; prep ghi
+// std-other.json, checkDir chép phần của các cấu hình vào result.stdOther) có số của CÙNG model do NCC khác ghi → ghi số + NCC vào
+// ghi chú. Khoa: "ghi 'theo NCC khác, cần xác nhận' (không tính đạt)": mọi số NCC khác ghi đều khớp yêu cầu (so được: yêu cầu thuộc
+// danh sách trắng của stdOtherCmp, mục có số, đúng đơn vị) → "cần xác nhận" (document: NCC của cấu hình gửi datasheet); khác yêu cầu / không so được /
+// nhiều số → giữ "chưa rõ" + ghi chú. Không bao giờ "đạt" / "không đạt". Chạy lại check: stdOtherRelease gỡ trước (lũy đẳng).
+const STD_OTHER_FIELD = { engine_power: "power_kwm", cylinders: "cylinders", bore_stroke: "bore_stroke", displacement: "displacement", compression: "compression",
+  engine_type: "engine_type", aspiration: "aspiration", governor: "governor", fuel_system: "fuel_system", cooling: "cooling", starting: "starting",
+  coolant_capacity: "coolant_capacity", oil_capacity: "oil_capacity", speed: "speed" };
+const STD_OTHER_MARK = "Code ghi: bản chuẩn có số của NCC khác cùng model";
+const STD_OTHER_RE = /\s*Code ghi: bản chuẩn có số của NCC khác cùng model[^]*?(?:cần NCC của cấu hình xác nhận|chưa tính là đạt)\./g;
+export function stdOtherRelease(x) {
+  if (!x?.stdOther) return;
+  if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; }
+  delete x.stdOther;
+  const n = String(x.note ?? "").replace(STD_OTHER_RE, "").trim(); delete x.note; if (n) x.note = n;
+}
+const STD_UNIT_VI = { rpm: "v/p" };
+function stdOtherFmt(it) {
+  const v = it.value;
+  let s;
+  if (v && typeof v === "object" && !Array.isArray(v)) s = v.kwm != null ? `${v.kwm} kWm${v.rpm ? ` ở ${v.rpm} v/p` : ""}${v.rating ? ` (${v.rating})` : ""}` : v.min != null ? `${v.min}-${v.max}${it.unit ? ` ${it.unit}` : ""}` : JSON.stringify(v);
+  else s = `${Array.isArray(v) ? v.join(" / ") : v}${it.unit ? ` ${STD_UNIT_VI[it.unit] || it.unit}` : ""}`;
+  if (it.missing?.includes("unit")) s += " (nguồn không ghi đơn vị)";
+  return s;
+}
+// Một mục ↔ yêu cầu: true khớp, false khác, null không so được (chỉ ghi chú). DANH SÁCH TRẮNG (điều phối 07/12/2026 sau soát #1339
+// lần 3: danh sách chữ chặn vá ba lần vẫn hở): yêu cầu (NFC, chữ thường, bỏ khoảng trắng hai đầu) phải khớp TRỌN một dạng dưới đây,
+// mọi dạng khác (hoặc tương đương, xấp xỉ, trở xuống, chữ Anh, inch, ghi thêm điều kiện…) → null.
+//   N [đơn vị]                                         bằng
+//   ≥ | >= | tối thiểu[:] | không nhỏ hơn | không thấp hơn  N [đơn vị]   ≥
+//   ≤ | <= | tối đa[:] | không lớn hơn | không vượt quá    N [đơn vị]   ≤
+//   [từ] N [đơn vị] (đến | - | –) N [đơn vị]            trong khoảng
+// Đơn vị theo trường: tốc độ v/p · v/ph · vòng/phút · rpm (không bắt buộc); xi lanh "xi lanh" (không bắt buộc; dạng bằng nhận thêm
+// "thẳng hàng" / "chữ V", "V8", "V-8", "8V": so theo SỐ); lít l · lít · lit · litre · liter (BẮT BUỘC, mục phải ghi L); tỉ số nén
+// ":1" (không bắt buộc); đường kính × hành trình chỉ dạng bằng "N [mm] x N mm" (mục phải ghi mm).
+// Số: tốc độ / xi lanh nhận dấu nghìn "1.500" / "1,500" / "1 500"; trường khác số "a.bbb" / "a,bbb" mơ hồ (nghìn hay thập phân) → null.
+const AMB_NUM = /^\d{1,3}(?:[.,]\d{3})+$/;
+const STD_INT = String.raw`\d{1,3}(?:[., ]\d{3})+|\d+`, STD_DEC = String.raw`\d+(?:[.,]\d+)?`;
+const STD_UNIT = { speed: String.raw`(?:v\s*\/\s*ph?|vòng\s*\/\s*phút|rpm)`, cylinders: String.raw`(?:xi\s*lanh|xy\s*lanh|xylanh)`, L: String.raw`(?:l|lít|lit|litre|liter)`, compression: String.raw`(?::\s*1)` };
+const STD_GE = String.raw`(?:≥|>=|tối\s*thiểu\s*:?|không\s*nhỏ\s*hơn|không\s*thấp\s*hơn)`, STD_LE = String.raw`(?:≤|<=|tối\s*đa\s*:?|không\s*lớn\s*hơn|không\s*vượt\s*quá)`;
+function stdReqShape(s, num, unit, unitReq) {
+  const N = `(${num})`, U = unit ? `(?:\\s*${unit})${unitReq ? "" : "?"}` : "", Uo = unit ? `(?:\\s*${unit})?` : "";
+  const m = (re) => s.match(new RegExp(`^${re}$`, "u"));
+  let r;
+  if ((r = m(`${N}${U}`))) return { op: "eq", a: r[1] };
+  if ((r = m(`${STD_GE}\\s*${N}${U}`))) return { op: "ge", a: r[1] };
+  if ((r = m(`${STD_LE}\\s*${N}${U}`))) return { op: "le", a: r[1] };
+  if ((r = m(`(?:từ\\s*)?${N}${Uo}\\s*(?:đến|-|–)\\s*${N}${U}`))) return { op: "range", a: r[1], b: r[2] };
+  return null;
+}
+function stdOtherCmp(field, req, it) {
+  const v = it.value;
+  if (it.missing?.length || typeof v !== "number" && field !== "bore_stroke") return null;
+  const s = String(req ?? "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
+  const ints = field === "speed" || field === "cylinders", litre = field === "displacement" || field === "oil_capacity" || field === "coolant_capacity";
+  const num = (t) => (ints ? Number(t.replace(/[., ]/g, "")) : AMB_NUM.test(t) ? NaN : Number(t.replace(",", ".")));
+  let sh = null;
+  if (field === "speed") { if (it.unit && it.unit !== "rpm") return null; sh = stdReqShape(s, STD_INT, STD_UNIT.speed, false); }
+  else if (field === "cylinders") {
+    sh = stdReqShape(s, STD_INT, STD_UNIT.cylinders, false);
+    const r = !sh && (s.match(new RegExp(`^(\\d+)\\s*${STD_UNIT.cylinders}?\\s*,?\\s*(?:thẳng\\s*hàng|(?:hình\\s*)?chữ\\s*v)$`, "u")) || s.match(/^v\s*-?\s*(\d+)$/u) || s.match(/^(\d+)\s*v$/u));
+    if (r) sh = { op: "eq", a: r[1] };
+  } else if (litre) { if (it.unit !== "L") return null; sh = stdReqShape(s, STD_DEC, STD_UNIT.L, true); }
+  else if (field === "compression") sh = stdReqShape(s, STD_DEC, STD_UNIT.compression, false);
+  else if (field === "bore_stroke") {
+    const r = s.match(new RegExp(`^(${STD_DEC})\\s*(?:mm)?\\s*[x×*]\\s*(${STD_DEC})\\s*mm$`, "u"));
+    const got = String(v ?? "").match(new RegExp(`^\\s*(${STD_DEC})\\s*[x×*]\\s*(${STD_DEC})\\s*$`, "u"));
+    if (!r || !got || it.unit !== "mm") return null;
+    const [a, b, c, d] = [r[1], r[2], got[1], got[2]].map(num);
+    return [a, b, c, d].some(Number.isNaN) ? null : a === c && b === d;
+  }
+  if (!sh) return null;
+  const a = num(sh.a), b = sh.b != null ? num(sh.b) : null;
+  if (Number.isNaN(a) || Number.isNaN(b)) return null;
+  const same = (x, y) => (field === "compression" ? sameCompr(x, y) : litre ? x === y || roundCompat(x, y) : x === y);
+  if (sh.op === "eq") return same(v, a);
+  if (sh.op === "ge") return v >= a || same(v, a);
+  if (sh.op === "le") return v <= a || same(v, a);
+  // Khoảng viết ngược (A > B: "1800 - 1500 v/p", "từ 6 đến 4 lít"; soát #1339 lần 4): mơ hồ (gõ đảo hay gõ nhầm số) → không so.
+  if (a > b) return null;
+  return (v >= a || same(v, a)) && (v <= b || same(v, b));
+}
+export function stdOtherChecks(c, reqs, other) {
+  const key = c.engine?.model ? CAT.keyOf(c.engine.model) : null, data = key && other ? other[key] : null;
+  if (!data) return c;
+  const codeOfItem = new Map((reqs || []).map((r) => [norm(r.item || ""), r.code]));
+  const own = new Set((c.suppliers || []).map((s) => s.supplierId));
+  for (const x of c.checks || []) {
+    if (x.part !== "engine" || x.status !== "unclear" || x.parts?.length || x.unverified || x.conflict || x.version || x.byCode || x.sourceQuote) continue;
+    const field = STD_OTHER_FIELD[x.code || codeOfItem.get(norm(x.item || ""))], list = field ? data[field] : null;
+    if (!list?.length) continue;
+    const cmp = list.map((it) => stdOtherCmp(field, x.requirement || "", it));
+    const agree = cmp.every((r) => r === true), differ = cmp.every((r) => r === false);
+    const vals = list.map((it) => `${stdOtherFmt(it)} (${it.ids.map((id) => (own.has(id) ? `${id}, NCC của cấu hình` : id)).join(", ")})`).join("; ");
+    const tail = agree ? "khớp yêu cầu HSMT; cần NCC của cấu hình xác nhận." : differ ? "KHÁC yêu cầu HSMT; chưa tính là đạt." : "nguồn của cấu hình không ghi; cần NCC của cấu hình xác nhận.";
+    const note = [String(x.note || "").replace(STD_OTHER_RE, "").trim(), `${STD_OTHER_MARK} ${c.engine.model}: ${vals}; ${tail}`].filter(Boolean).join(" ");
+    delete x.note; x.note = note;
+    x.stdOther = { field, agree };
+    if (agree) { x.status = "confirm"; x.confirm = "document"; }
+  }
+  return c;
+}
 export function catalogMd(cat, cap, hints, opts = {}) {
   opts = { ...opts, suppliers: usableSuppliers(opts.suppliers) };
   const facts = opts.facts || modelFacts(cat, opts.suppliers || []), { top, all } = candidates(cat, cap, hints, { ...opts, facts });
@@ -3351,6 +3454,14 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const catFiles = writeForRead(dir, "catalog.md", md + (negMd ? "\n\n" + negMd : "") + "\n\n" + suppliersMd(all.filter((s) => shown.has(s.id))));
   const lookFiles = ctlLookup ? writeForRead(dir, "ctl-lookup.md", ctlLookup) : [];
   fs.writeFileSync(path.join(dir, "models.json"), JSON.stringify(runList), "utf8");
+  // Số của NCC khác trong bản chuẩn cho bước chấm (cham-so-ncc-khac, Khoa 07/12/2026): chỉ khi lượt dùng bản chuẩn (cờ BẬT, cổng
+  // thông); mọi động cơ của danh mục lượt (agent có thể chọn động cơ ngoài top). checkDir chép phần của các cấu hình vào kết quả.
+  const stdOther = SE.otherOf(std);
+  if (stdOther) {
+    const o = {};
+    for (const e of cat.engines || []) if (stdOther.has(e.key)) o[e.key] = stdOther.get(e.key);
+    fs.writeFileSync(path.join(dir, "std-other.json"), JSON.stringify(o), "utf8");
+  }
   if (ctlMd) fs.writeFileSync(path.join(dir, "controllers.md"), ctlMd, "utf8");
   // Lets the agent run `check --dir .` itself, offline, instead of reading this script to check by hand.
   fs.writeFileSync(path.join(dir, "suppliers.json"), JSON.stringify(all), "utf8");
@@ -3649,7 +3760,7 @@ const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
 // ctlStd: Map khoá BĐK (CAT.keyOf) → fields của doc bản chuẩn BĐK (việc C, ctl-req.mjs). null (mặc định) = không chấm theo bản
 // chuẩn, y như trước. Nguồn bản chuẩn cho lượt bot là bước sau (đặc tả ctl-hsmt-de-xuat mục 3.2.3); hiện chỉ test / đo truyền.
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, ctlStd = null }) {
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null, ctlStd = null }) {
   suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
@@ -4234,6 +4345,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     for (const x of c.checks) {
       // A check held for a one-source value by an earlier check of this result: the agent's met / not met again.
       oneSourceRelease(x);
+      // Số của NCC khác (stdOtherChecks) do lượt check trước ghi: gỡ, chấm lại từ đầu.
+      stdOtherRelease(x);
       // "confirm" is the code's (confirmChecks below), never the agent's: one written by the agent, or by an earlier check
       // of this result, is "unclear" again until confirmChecks decides.
       if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; if (x.licensed) { delete x.licensed; delete x.licensedNote; delete x.ask; } }
@@ -4483,6 +4596,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [] });
     // Last of all: a met / not met resting on a one-source value is "cần xác nhận" (Khoa 24/11/2026: never met).
     oneSourceChecks(c);
+    // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
+    stdOtherChecks(c, result.requirements || [], stdOther || result.stdOther || null);
     if (!c.suppliers.length) c.gaps = [...(c.gaps || []), "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này."];
   }
   clarifyOf(result, hsmtText, combo, problems, { scan: !sized });
@@ -4564,6 +4679,15 @@ function checkDir(dir, suppliers, added = [], origin) {
   const readWeb = (f) => { const p = path.join(dir, f); return p.startsWith(path.join(dir, "web")) && fs.existsSync(p) ? fs.readFileSync(p, "utf8") : null; };
   const hsmtText = fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8");
   const given = (result.configs || []).map((c) => ({ rank: c.rank, key: cfgKey(c), name: cfgName(c) }));
+  // Số của NCC khác (prep ghi std-other.json khi lượt dùng bản chuẩn): giữ trong kết quả đúng phần các động cơ của cấu hình, để mọi
+  // lần check sau (keepFound, Tìm NCC, restoreWeb) chấm lại y vậy. Không có tệp (lượt đường cũ): kết quả không mang.
+  delete result.stdOther;
+  const sop = path.join(dir, "std-other.json");
+  if (fs.existsSync(sop)) {
+    const all = JSON.parse(fs.readFileSync(sop, "utf8")), o = {};
+    for (const c of result.configs || []) { const k = c.engine?.model ? CAT.keyOf(c.engine.model) : null; if (k && all[k]) o[k] = all[k]; }
+    if (Object.keys(o).length) result.stdOther = o;
+  }
   // Bản chuẩn BĐK của lượt (prep ghi ctl-std.json khi cờ GENBID_STD_CTL bật và cổng cho dùng; việc C bước 2): không tệp = như main.
   const ctlStd = SC.readRunFile(dir);
   const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, ...(ctlStd ? { ctlStd } : {}) });
@@ -7615,7 +7739,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin, ctlStd 
     sub.configs.push({ ...JSON.parse(JSON.stringify(c)), checks: stripAgentCodeFlags(g.checks),...(g.controller?.model ? { controller: g.controller } : {}) });
   }
   if (!sub.configs.length) return { checked: 0, problems: 0 };
-  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis, ...(ctlStd ? { ctlStd } : {}) });
+  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis, stdOther: result.stdOther || null, ...(ctlStd ? { ctlStd } : {}) });
   let checked = 0;
   for (const c of done.configs) {
     const old = byRank.get(c.rank);
@@ -7728,7 +7852,7 @@ export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText
     const all = [...keep, ...webKeep], web = new Set(webKeep.map((x) => x.rank));
     const sub = { requirements: JSON.parse(JSON.stringify(result.requirements || [])), configs: all };
     // ctlStd: bản chuẩn BĐK của CÙNG lượt (checkDir, việc C bước 2) để cấu hình giữ lại được chấm cùng thước; null = như main.
-    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap, ...(ctlStd ? { ctlStd } : {}) });
+    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap, stdOther: result.stdOther || null, ...(ctlStd ? { ctlStd } : {}) });
     for (const k of all) if (!done.configs.some((c) => c.rank === k.rank)) out.dropped.push(`cấu hình ${k.engine.model}: bị bỏ khi kiểm lại theo luật của lượt này`);
     for (const c of done.configs) {
       if (web.has(c.rank)) {
