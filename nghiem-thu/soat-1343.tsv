@@ -1,0 +1,20 @@
+ncc	n	to_may	dong_co	truong	ban_ghi	nguyen_van_to	ly_do
+green-power-generators	1034	GP280 A/H	DP086CC	prime kW, standby kW	(trống)	| PRP | PRP | PRP | PRP | 200kW / | ESP | ESP | ESP | ESP | 224kW	số dính đơn vị, regex đòi dấu cách: THIẾU, không sai
+green-power-generators	1046	GP810 A/H	DP222LC	prime kVA	(trống)	| PRP | PRP | PRP | PRP | 743kVA	như trên
+green-power-generators	1053	GP810 A/MI	S6R2-PTAA	prime kVA	(trống)	| PRP | PRP | PRP | PRP | 730kVA	như trên
+green-power-generators	1167	GP1380 SM/P	4012-46TWG2A	standby kVA	(trống)	| ESP | ESP | ESP | ESP | 1345kVA	như trên
+green-power-generators	1235	GP44 A/Y-SV	4TNV98CT	prime kW	(trống)	| PRP | PRP | PRP | PRP | 33.6kW	như trên
+green-power-generators	1242	GP220 A/H-SV	DP054CCV	prime kVA	(trống)	| PRP | PRP | PRP | PRP | 200 KVA	"KVA" chữ hoa: THIẾU, không sai
+green-power-generators	1052	GP750 A/MI	S6R2-PTA	công suất cả hai mức	(trống)	PRP 680 kVA / 644 kW; ESP 738 kVA / 590,4 kW	tờ tự mâu thuẫn (prime kW > standby kW): bỏ trống có chủ ý, đúng
+green-power-generators	1091	GP1120 A/B	12M26G1100/5	freq	null	| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz	dòng tên tổ máy (GP1120A/B dính chữ) không khớp → lấy tên ở dòng sau tiêu đề 50Hz, fi > gi trượt: THIẾU tần số
+green-power-generators	1130	GP385 A/I	CURSOR 13TE2A	freq	null	như 1091	như 1091
+green-power-generators	1172	GP2600 A/P	4016-61TRG3X	freq	null	như 1091	như 1091
+green-power-generators	1187	GP810 A/V	TWD1744GE	freq	null	như 1091	như 1091
+green-power-generators	1232	GP44 A/K-SV	KDI 2504TCR	freq	null	như 1091	như 1091
+green-power-generators	1250	GP560 A/S-SV	DC13 505A AE	freq	null	như 1091	như 1091
+green-power-generators	1256	GP220 A/I-SV	N67TEVP05.00	freq	null	như 1091	như 1091
+green-power-generators	1090	GP1000 SM/B	6M31G1000/5	cyl, disp	(trống)	| N. cylindres | N. cilindros | 12 ; 31800 cc	dropspec Khoa đã duyệt 07/12/2026: đúng
+cgm-italia	1038	25CU	X2.5-G2	bore	(trống)	91,4 x 127	SPEC.ok không nhận số lẻ: THIẾU, không sai
+cgm-italia	1039	35CU	X3.3-G1	bore	(trống)	91,4 x 127	như trên
+cgm-italia	1043	150CU	6BTAA5.9-G7	cyl	(trống)	6 in linea – in line – en ligne	không đúng dạng số: THIẾU, không sai
+cgm-italia	1067	200CU	QSB7-G5	cyl	(trống)	6 in linea – in line – en ligne	như trên
