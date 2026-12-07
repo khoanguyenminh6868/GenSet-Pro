@@ -25,6 +25,7 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 - Chức năng nhờ mô-đun hệ thống tự thêm là đạt (`viaModule`), nhãn "Mô-đun chọn theo tài liệu hãng, NCC chưa chào" + dòng RFQ chào kèm mô-đun. Code kiểm chữ chức năng con trong câu trích (sửa chấm lỏng). Lưu datasheet BĐK DEIF, Woodward, Datakom, SICES.
 - Đưa BĐK theo datasheet hãng mà NCC chưa chào vào, ghi "NCC chưa chào"; bộ chính = bộ thấp nhất đủ yêu cầu (hạ cả bộ hoà đồng bộ khi HSMT không đòi hoà); bộ NCC chào đạt dưới nửa mục truyền thông thì không sinh bản NCC chào; làm cả chiều ngược (Khoa 20–21/11). Agent chọn bộ chính và chấm lại (#1009).
 - Bản "bộ NCC chào": GIỮ luật cũ (đúng loại HSMT đòi + ≥ nửa mục truyền thông); Khoa 21/11 rút lại điều kiện "chỉ sinh khi đã chấm được" ("nếu không sẽ mất DSE7420"): đừng đề xuất lại khi chưa có manual bộ NCC chào.
+- Bản sao "BĐK NCC chào" (ctlTwin): luật chấm BĐK mới (việc C, `nghiem-thu\ctl-hsmt-de-xuat.md` câu 9) chấm LUÔN các nhóm ngoài truyền thông, không đổi cách sinh bản sao (Khoa 07/12 "làm 2"). NCC ghi model không đời (DSE7320 trơn) → chấm bằng doc đời có số (MKII) nhưng chỉ "cần xác nhận đời", không đạt.
 - ATS: chỉ đòi bộ AMF (DSE7320 / 7420, bỏ 7310 / 7410) khi HSMT nói rõ BỘ ĐIỀU KHIỂN MÁY PHÁT phải giám sát lưới / điều khiển ATS; tủ ATS riêng hay gói bảo trì thì không (Khoa 20/11 "ATS: 1"). Luật ATS chỉ kiểm LOẠI bộ.
 - HSMT nêu đích danh BĐK mà cấu hình không có → không đạt, xếp sau, vẫn hiện (18/11).
 
