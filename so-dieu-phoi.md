@@ -15,7 +15,7 @@ PR MỞ:
 - #1338 C chấm BĐK HSMT: `session_011tAj4RV2P3Gjg37EYhSqFK` đo → soát. Sau bản đầu → B4.
 - #1337 / #1339 / #1340: phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK` (Khoa trực tiếp, KHÔNG đóng) → soát / merge khi nó báo xong.
 - Datasheet hãng thiếu (danh sách toàn danh mục 3da61de8: động cơ 5.782 / 6.296 thiếu, BĐK 164 / 246, đầu phát 2.808 / 3.049): Codex trên máy `genbid-work\codex\datasheet-2026-12-08\` (lô đầu 60 BĐK + 150 đầu phát + 300 động cơ, chỉ tìm + tải vào `genbid-work\datasheet-hang\`; đưa vào dữ liệu là việc sau, kèm kiểm từng tờ). Gemini: chưa khởi động.
-- Cào toàn bộ datasheet green-power + cgm-italia (Khoa nói với phiên điều tra, `GIAO-VIEC-GP-CGM.md`): phiên trên máy `session_011tAj4NCfJFvuPWDcVwZYum` → PR nháp → đo top 30.
+- Cào toàn bộ datasheet green-power + cgm-italia (Khoa nói với phiên điều tra, `GIAO-VIEC-GP-CGM.md`): PR nháp #1343 (d63db8bb; 340 bản ghi mới, bộ đọc riêng, 58 chỗ khác bảng tổng không sửa). Đo `session_011tAj4S1nYn1Trv8ocahCqL`, soát `session_011tAj4PoEC3hW3wmUbTHN32` → merge. Tác giả: phiên trên máy genset-pro-40 (`session_011tAj4NCfJFvuPWDcVwZYum`) giữ tới khi soát xong.
 Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
 
 ## VIỆC MỞ KHÁC
