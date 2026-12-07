@@ -4,21 +4,19 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 14:30Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 15:00Z UTC)
 
-main = 389a5d2a (07/12 merge: #1320, #1323, #1322, #1326, #1327 bộ nhớ, #1319, #1332 (Khoa tự merge), #1335 nhãn nhóm BĐK). Publish 9210f6b1 thành công; kiểm sau 389a5d2a.
+main = fd86da63 (07/12 merge thêm #1324 fd86da63; trước đó #1335 389a5d2a). Publish 389a5d2a thành công; kiểm sau fd86da63.
 
 PR MỞ (phiên cloud):
-- #1324 ctl-sheet-facts (6ab8c04a): soát lần 2 ĐẠT; chờ đo 24 `session_011tAj4PRvnTmfniAV8J2Eba` → tự đếm TSV → merge + publish → PR nhỏ 6 cặp phím gắn nhầm (1006:293–296 → HGM9620, 1007:196/198 → HGM7120N) + PR bỏ ngoại lệ woodward #1321 (Khoa ok) → tờ DSE hai cột 6010/20, 4610/20, 7210/20 (Khoa ok).
-- #1330 modelFacts bỏ NCC incomplete: đo cờ 0 / 1 = 0 đổi; soát `session_011tAj4RuRKESTjWvi5ziaxq` → merge TRƯỚC #1329 + publish.
-- #1329 cờ GENBID_STD_ENGINE mặc định BẬT: `session_011tAj4NWdHT8kH2dMjUfQPf` còn đo cờ tắt → tự đếm → soát → merge sau #1330 → update-bot máy Windows.
-- #1333 changchai n2002: `session_011tAj4PZpYXznP3pCp6h95Q` gán tên tổ máy theo kVA (Khoa 07/12 "gán ngoại lệ cho ca này") + đo lại → soát → merge.
-- #1336 GC400 (gốc trước #1326): soát `session_011tAj4SYQJr5QqHWJzrPMeG`; cần gộp main thì giao phiên cloud.
-- C chấm BĐK HSMT: `session_011tAj4RV2P3Gjg37EYhSqFK` theo `nghiem-thu/ctl-hsmt-de-xuat.md` → PR + đo → soát.
-- Điều tra IB2600601829 nhiều điểm "chưa rõ" + cờ có cải thiện không (Khoa hỏi 07/12): `session_011tAj4Q9CzD2smDQYiFUAJK` chỉ đọc → trả lời Khoa.
-
-CHƯA GIAO (nhỏ, không chặn): VARIANT_WORD thiếu SMS / Ethernet / RS232 / GPS (nhận xét soát #1326).
-
+- #1330 modelFacts bỏ NCC incomplete: soát KHÔNG ĐẠT vì sót S1 (cờ bật, dung tích bore × stroke) → phiên tác giả `session_011tAj4NQh6SJzuJWaJaygQs` sửa + đo cờ 1 → soát lại → merge TRƯỚC #1329.
+- #1329 cờ mặc định BẬT: `session_011tAj4NWdHT8kH2dMjUfQPf` (kiểm đo cờ tắt xong chưa) → tự đếm → soát → merge sau #1330 → update-bot máy.
+- #1333 changchai n2002 (9110a5d1; đo top 30 0 đổi, all 83 ra, 100 % changchai n2002): soát `session_011tAj4Nhhny3uDPxRDMLAgC` → merge.
+- #1336 GC400: dữ liệu ĐẠT, test bdk-bo-doc-d.test.mjs:77 hỏng sau gộp → `session_011tAj4My1WinS7KcbpedpRW` gộp main + sửa test → merge.
+- Dọn BĐK sau #1324 (6 cặp phím, VARIANT_WORD, bỏ ngoại lệ woodward): `session_011tAj4Mqxr8ZuCiKA6Va3Mv` → PR → soát.
+- C chấm BĐK HSMT: `session_011tAj4RV2P3Gjg37EYhSqFK` → PR + đo → soát. Sau bản đầu → B4.
+- Tờ DSE hai cột (Khoa ok): giao sau PR dọn BĐK.
+- Điều tra IB2600601829 XONG (`nghiem-thu/dieu-tra-IB2600601829.md`): cờ giải 0 / 134 mục chưa rõ; 4 câu chờ Khoa (bấm Gợi ý lại; C chấm cả bản sao BĐK; bước chấm đọc số NCC khác qua bản chuẩn; bộ đọc cột "CIL.").
 Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
 
 ## VIỆC MỞ KHÁC
