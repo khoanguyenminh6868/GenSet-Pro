@@ -6,7 +6,7 @@ name: Test bot
 # Repo private (2.000 phút/tháng): chỉ chạy trên PR, bỏ qua PR chỉ sao lưu bộ nhớ Claude (bot/claude/**).
 on:
   pull_request:
-    paths: ['bot/**', '!bot/claude/**', '.github/workflows/test-bot.yml']
+    paths: ['bot/**', '!bot/claude/**', '!**/CLAUDE.md', '.github/workflows/test-bot.yml']
   workflow_dispatch:
 
 concurrency:

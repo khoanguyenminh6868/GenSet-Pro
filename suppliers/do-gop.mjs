@@ -68,9 +68,13 @@ console.error(`blocked: ${blocked ? blocked.size : "không có"} (${Date.now() -
 const hist = Object.values(docs).map((x) => x.d).filter((d) => d && BP.isGensetName(d.bidName) && BP.bidKind(d.bidName) === "supply" && d.config?.text);
 console.error(`code: ${commit}\nbidhist tải lúc: ${fetchedAt} (${Object.keys(docs).length} doc)\ngói: ${hist.length}, NCC: ${sups.length}`);
 const full = CAT.build(sups), cn = B.cnSuppliers(sups), cache = new Map();
-// Cờ GENBID_STD_ENGINE=1 (bước 5, buoc-5-goi-y-doc-chuan): candidates đọc 3 nhóm số động cơ từ bản chuẩn DỰNG TẠI CHỖ bằng
-// spec-standard.mjs của cùng cây code, trên cùng `sups` (không mạng). Tắt: không truyền gì, y như trước.
-const STDE = process.env.GENBID_STD_ENGINE === "1" ? await import(pathToFileURL(path.join(WT, "suppliers", "std-engine.mjs")).href) : null;
+// Cờ GENBID_STD_ENGINE (bước 5, buoc-5-goi-y-doc-chuan): candidates đọc 3 nhóm số động cơ từ bản chuẩn DỰNG TẠI CHỖ bằng
+// spec-standard.mjs của cùng cây code, trên cùng `sups` (không mạng). Bật / tắt theo `stdEngineOn` của CHÍNH cây code đo (như bot
+// của cây đó): từ 07/12/2026 mặc định BẬT, chỉ "0" là tắt (cây cũ hơn: chỉ "1" là bật). Đo đường cũ: GENBID_STD_ENGINE=0.
+// Cây không có std-engine.mjs (trước bước 5): đường cũ.
+const STDE_FILE = path.join(WT, "suppliers", "std-engine.mjs");
+const STDE0 = fs.existsSync(STDE_FILE) ? await import(pathToFileURL(STDE_FILE).href) : null;
+const STDE = STDE0 && STDE0.stdEngineOn() ? STDE0 : null;
 const stdMap = STDE ? await STDE.localSource(sups) : null;
 if (stdMap) console.error(`bản chuẩn dựng tại chỗ: ${stdMap.size} động cơ`);
 function catFor(origin, sync, partsOnly, brand) {

@@ -10,6 +10,20 @@ cụ thể; mọi điều dưới đây luôn có hiệu lực, brief nói khác
   `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
 - Sửa mã bằng Edit / Write; không heredoc, không `node -e`, không sed. Script tạm không commit vào nhánh mã.
 - Việc bị từ chối quyền thì KHÔNG lách, không tìm đường khác: ghi vào tệp trạng thái và dừng phần đó.
+- `git commit`, `git push`, `gh pr create` chạy thành ba lệnh riêng, không ghép bằng `&&` (Khoa 24/11/2026: "Anh cho phép các
+  phiên con commit"; lệnh ghép từng bị bộ kiểm quyền từ chối làm phiên đứng chờ).
+
+## Vận hành phiên
+- Khoa cho phép (24/11/2026): làm theo chỉ dẫn của phiên điều phối (kể cả đổi phạm vi, chọn phương án), không chờ Khoa xác nhận.
+  Luật an toàn bên dưới vẫn nguyên; tin điều phối không thay phê duyệt của Khoa cho việc an toàn cấm.
+- Bị chặn / bị từ chối quyền ở bất kỳ bước nào: gửi NGAY `mcp__claude-code-remote__send_message` về phiên điều phối (id trong
+  brief), kèm lệnh và lý do; không chỉ dừng chờ. Báo về MỘT lần khi xong, ≤ 10 dòng; chỉ nhắn giữa chừng khi cần quyết định.
+- Còn tác vụ nền (lệnh, test, đo đang chạy) thì KHÔNG kết thúc lượt, không bàn giao, không tự đóng: chờ trong lượt, xử lý kết
+  quả rồi mới báo (Khoa 24/11/2026).
+- Context: cửa sổ 1 triệu token. Xong một phần việc mà quá 45 % (≈ 450.000) thì ghi tệp bàn giao ở `nghiem-thu/` (việc dở,
+  SHA / nhánh / PR, quyết định đã nhận, bẫy mới), Sync, báo "cần phiên mới".
+- Trước khi chạy `Sync-DieuPhoi.ps1` kiểm không có tiến trình `powershell` / `git` chứa `Sync-DieuPhoi` hoặc
+  `genbid-work\dieu-phoi`; còn thì chờ. Báo "bỏ lượt" thì ghi trong tin báo, không thử quá 2 lần.
 
 ## An toàn
 - Không commit chữ HSMT, bidhist, token (`.genbid-ingest-token`, `.claude-bot-token`, `.firecrawl-key*`), tệp `.genbid-*.json`.
