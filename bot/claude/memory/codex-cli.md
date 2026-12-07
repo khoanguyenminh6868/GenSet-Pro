@@ -5,10 +5,10 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: 6dd2b4b3-a212-4a81-a334-618054c1e7a5
-  modified: 2026-11-30T21:27:47.514Z
+  modified: 2026-12-07T12:52:18.258Z
 ---
 
-Rút từ đợt Codex review toàn bộ mã nguồn 27/11–01/12/2026 (Khoa yêu cầu: model `gpt-6.2-astra`, effort medium, hết token thì tự chạy tiếp, xuất ra tệp, phiên Claude không làm gì thêm cho tới khi Khoa hỏi). Khoa gọi đây là cách "vận hành gemini" khi bảo lưu (01/12) trong lúc cả đợt dùng Codex, em hiểu là nói nhầm; Gemini xem [[argon-delegate]], [[argon-gemini-web]].
+Rút từ đợt Codex review toàn bộ mã nguồn 27/11–01/12/2026 (Khoa yêu cầu: model `gpt-6.2-astra`, effort medium, hết token thì tự chạy tiếp, xuất ra tệp, phiên Claude không làm gì thêm cho tới khi Khoa hỏi).
 
 **Script:** `C:\Projects\GenSet Pro\genbid-work\codex\Invoke-CodexRetry.ps1` (ngoài git, chỉ máy này). Tham số: `-PromptFile` (bắt buộc), `-WorkDir`, `-Model`, `-Effort`, `-SessionId` (chạy tiếp phiên cũ), `-ProgressFile` (còn dòng `[ ]` thì resume tiếp, 3 lượt không tiến triển thì dừng mã 2), `-MaxWaits` (mặc định 10, việc dài đặt 100). Hết giới hạn 5 giờ / tuần → chờ tới giờ reset rồi `codex exec resume`; mất mạng → thử lại mỗi 5 phút, tối đa 100 lần liền; lỗi khác → dừng.
 

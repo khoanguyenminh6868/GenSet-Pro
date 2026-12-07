@@ -1,21 +1,24 @@
-- [Reply in English](reply-in-english.md) — mặc định tiếng Anh (26/11); TẠM từ 30/11/2026 trả lời TIẾNG VIỆT tới khi Khoa bảo quay lại tiếng Anh
-- [Quy tắc theo luồng](quy-tac-luong.md) — quyết định của Khoa về Sync, chuỗi tự động, specs, phân tích; vì sao từng bị loại kỹ thuật
-- [Kiểm chéo toàn bộ](kiem-cheo-toan-bo.md) — sửa mã đọc dữ liệu: so mọi bản ghi, giải thích mọi dòng top 30, không lấy mẫu; script sẵn
-- [Không viết ẩu](khong-viet-au.md) — thứ chưa có (màn hình, người xem, quy trình) không được viết như đã có; nói rõ ai, ở đâu, phải làm mới
-- [Quy trình git](git-workflow.md) — pull main trước, làm trong wt-*, tự merge PR (squash), tự xoá worktree của mình
-- [Vận hành bot](bot-ops.md) — sửa genbid-hsmt xong Backup + PR + restart task; thử ở genbid-test; trả bằng API key
-- [Bot dự phòng Vercel Sandbox](vercel-sandbox.md) — chạy theo nhu cầu khi máy Windows tắt; quyết định của Khoa, Gemini, việc chưa thử
-- [Điều phối, giao task theo model](orchestrator-delegate-by-model.md) — phiên chính là kỹ sư trưởng; đầu phiên đọc `genbid-work\dieu-phoi\so-dieu-phoi.md`; 8 luật tiết kiệm token (Khoa 30/11): mỗi việc một phiên rồi đóng, `PHIEN-CON.md`, `trang-thai/`, PR bộ nhớ gộp cuối đợt; việc chạy được trên cloud thì giao cloud luôn, KHÔNG hỏi (Khoa 03/12, thay luật 30/11)
-- [Gợi ý cấu hình](config-suggest.md) — quy tắc Khoa chốt về xếp hạng, xuất xứ, nguồn thông số; nguồn datasheet hãng
-- [Giá gợi ý](bidprice-suggest.md) — quy tắc chọn gói tương tự, báo giá/giá vốn, số liệu thị trường, việc chờ quyết
-- [Chuẩn hoá datasheet](chuan-hoa-datasheet.md) — bộ trường chuẩn cho dòng máy / động cơ / đầu phát / BĐK; thứ tự bước, web chỉ hiện bản chuẩn, chờ Khoa duyệt trường
-- [Supplier DB](supplier-db.md) — không bịa + verify, quy tắc thu thập, mẹo tìm NCC, mức prime/standby (ESP = standby), luật số đông + gán hãng, hãng chưa làm được
+- [Reply in English](reply-in-english.md) — mặc định tiếng Anh (26/11); TẠM từ 30/11/2026 trả lời TIẾNG VIỆT tới khi Khoa bảo quay lại
+- [Quản lý bộ nhớ](quan-ly-bo-nho.md) — cái gì vào bộ nhớ / sổ / nghiem-thu / CLAUDE.md; sửa không cộng dồn; một luật một nơi; ≤ 15 KB / tệp
+- [Điều phối, giao task theo model](orchestrator-delegate-by-model.md) — kỹ sư trưởng: giao phiên con, cloud không hỏi, dò 30 phút, soát độc lập, sổ, 8 luật token
+- [Bẫy điều phối](dieu-phoi-bay.md) — công cụ phiên tốn token, đo top 30 trên cloud, merge / gh, sổ, kiểm trước khi báo Khoa
+- [Quy trình git](git-workflow.md) — pull main trước, làm trong wt-*, tự merge PR (squash), tự xoá worktree, merge chuỗi PR chồng
+- [Kiểm chéo toàn bộ](kiem-cheo-toan-bo.md) — sửa mã đọc dữ liệu: so mọi bản ghi, giải thích mọi dòng top 30, không lấy mẫu
+- [Không viết ẩu](khong-viet-au.md) — thứ chưa có (màn hình, người xem, quy trình) không viết như đã có; nói rõ ai, ở đâu, phải làm mới
+- [Compact ở 55%](compact-50.md) — ngưỡng compact duy nhất 55 %; ghi bộ nhớ ngay khi có quyết định; cấu hình trong ~/.claude/settings.json
+- [Quy tắc theo luồng](quy-tac-luong.md) — Sync, chuỗi tự động, specs, Phân tích, nhà thầu, NCC trên web; vì sao Thảo Nguyên bị loại kỹ thuật
+- [Gợi ý cấu hình](config-suggest.md) — xếp hạng, xuất xứ / thương hiệu / nơi SX, đánh giá thông số, ứng viên, nguồn datasheet hãng
+- [Gợi ý cấu hình: bộ phận](config-suggest-bo-phan.md) — đầu phát theo datasheet hãng, BĐK + mô-đun, mã động cơ trùng, tần số, số pha
+- [Chuẩn hoá datasheet](chuan-hoa-datasheet.md) — bản chuẩn spec_std: trường, luật đọc, nguồn, kiểm trùng / sai, Gợi ý đọc bản chuẩn
+- [Chuẩn hoá BĐK](chuan-hoa-bdk.md) — bảo vệ / cảnh báo BĐK, màn Thông số BĐK, chấm yêu cầu BĐK; mọi quyết định 02–07/12
+- [Supplier DB](supplier-db.md) — không bịa + verify, quy tắc thu thập, luật số đông + gán hãng, số sai nguồn, prime/standby, loại trừ NCC
+- [Giá gợi ý](bidprice-suggest.md) — chọn gói tương tự, báo giá / giá vốn, số liệu thị trường, điều đã thử không hiệu quả
+- [Vận hành bot](bot-ops.md) — sửa genbid-hsmt xong Backup + PR + restart task; chỉ bật/tắt qua tác vụ; thử ở genbid-test; API key
+- [Bot dự phòng Vercel Sandbox](vercel-sandbox.md) — chạy theo nhu cầu khi máy Windows tắt; được mở sandbox đọc log không hỏi (01/12)
+- [Repo private, CI tiết kiệm phút](repo-public-khong-hoi.md) — PRIVATE từ 07/12/2026; CI chỉ chạy trên PR; job bị từ chối → nghi hết phút
 - [Công ty của Khoa](company-thao-nguyen.md) — Thảo Nguyên, MST 4101623015 (vn4101623015 trên muasamcong)
-- [Không dùng bản artifact](no-artifact-version.md) — chỉ web Vercel + bot Windows, bỏ qua nhánh claude.ai
 - [Phân tích: bỏ cảnh báo thủ tục](phan-tich-bo-canh-bao.md) — không cảnh báo đóng thầu, bảo đảm dự thầu, hiệu lực E-HSDT
-- [Repo public tạm, private lại 01/12](repo-public-khong-hoi.md) — hết phút Actions tháng 11; tác vụ hẹn giờ tự chuyển private; CI chỉ chạy trên PR
+- [Không dùng bản artifact](no-artifact-version.md) — chỉ web Vercel + bot Windows, bỏ qua nhánh claude.ai
 - [Gọi Gemini 4 Argon](argon-delegate.md) — CHỈ khi Khoa bảo; qua OpenRouter, script `genbid-work\argon`, quy trình rẻ, giá, bẫy
-- [Compact ở 55%](compact-50.md) — context quá 55% (Khoa đặt 24/11): ghi bộ nhớ, compact, làm tiếp; cấu hình trong ~/.claude/settings.json
-- [Gọi Codex CLI](codex-cli.md) — việc dài giao Codex: script `genbid-work\codex` tự chờ reset token / mất mạng rồi resume, chạy nền, bẫy sandbox Windows
-- [Argon qua Gemini web](argon-gemini-web.md) — Edge + extension, tải tệp tự động (Khoa cho phép); LiteLLM đang tắt
-- [Mở sandbox tự do](sandbox-mo-tu-do.md) — Khoa 01/12: được nối vào Vercel Sandbox bất cứ lúc nào để đọc log, không hỏi
+- [Argon qua Gemini web](argon-gemini-web.md) — Edge + extension, tải tệp tự động (Khoa cho phép); chỉ đính tệp, không nhập repo
+- [Gọi Codex CLI](codex-cli.md) — việc dài giao Codex: script `genbid-work\codex` tự chờ reset token / mất mạng rồi resume, chạy nền
