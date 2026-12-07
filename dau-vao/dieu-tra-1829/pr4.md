@@ -6,6 +6,7 @@ Khoa 07/12/2026 ("làm 4", điều tra IB2600601829 — `nghiem-thu/dieu-tra-IB2
   - DC09 072A 02 11: bảng ghi 6; tờ PDF GP280 của chính green-power ghi 5, tecnogen ghi 5.
   - DC13 072A 02 14: bảng ghi 8; tờ PDF GP560 ghi 6, tecnogen ghi 6.
   - 6M31G1000/5: bảng và tờ PDF ghi 12, chép của dòng 12M26 ngay trên; Baudouin / Weichai ghi 6. Số 12 này làm hỏng `tach-mu-muon-so.test.mjs`, vì khoá có số riêng thì thôi mượn số 6 của khoá `^`.
+- `dropspec` `cyl` cho 8M21G660/5 (GP610 A/B, n110) theo luật chung Khoa 07/12/2026 "một tờ hãng đủ để dropspec bỏ ô sai" (bộ nhớ chuan-hoa-datasheet): bảng và tờ PDF GP610 ghi 6 xi lanh; tờ hãng Baudouin (`sources/baudouin/117.md`, baudouin.com/engine_product/8m21/) ghi 8, 127 × 165, 16,72 L. Bảng không có cột dung tích nên chỉ bỏ `cyl` (02a3437d).
 - Test `suppliers/cil-green-power.test.mjs` (6 ca, dòng thật).
 
 ## Đo
@@ -24,6 +25,8 @@ Khoa 07/12/2026 ("làm 4", điều tra IB2600601829 — `nghiem-thu/dieu-tra-IB2
 
 - **Đo lại trên đầu nhánh cd4ec0bc** (cùng bidhist, cùng main fd86da63): 920 giống hệt, 48 chỉ đổi thứ tự, **27 có dòng ra / vào** — đúng 30 lượt trên trừ 3 lượt 6M31G1000/5. So 594ec588 ↔ cd4ec0bc: chỉ 3 lượt đó đổi (cgm 6M31G1000/5 về như main), 990 giống hệt, 2 chỉ đổi thứ tự. Còn lại: 17 (+8 điểm), 6 (loại đúng theo xi lanh), 4 (8M21G660/5, chờ Khoa).
 
-PR đụng dữ liệu danh mục → để nháp, chờ điều phối soát. Nếu Khoa duyệt 8M21 thì 4 lượt cuối hết, cần đo lại lần nữa.
+- 8M21G660/5: đã `dropspec` ở 02a3437d (luật chung tờ hãng). Đang đo lại top 30 trên 02a3437d; kỳ vọng 23 lượt (17 + 6).
+
+PR đụng dữ liệu danh mục → để nháp, chờ điều phối soát.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
