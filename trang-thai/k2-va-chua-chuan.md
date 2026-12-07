@@ -1,0 +1,6 @@
+- 2026-12-07 ~11:30 UTC (phiên con cloud): XONG cả hai PR nháp, không merge.
+- PR 1 #1320 `k2-cap-tan-so` đầu c9978645e9b7df6eca484f880ed27c3f365bbbb5 (từ main 077717e5; CI xanh): K2 lấy ô 50 Hz theo cặp tần số / tốc độ + current changchai n2002. 24 bản ghi / 38 giá trị đổi, 0 mất / thêm; lấy lại đủ 21 dòng-lượt của đo lượt 19. Báo cáo nghiem-thu/k2-cap-tan-so.md (+ .tsv).
+- PR 2 #1322 `chua-chuan-43` đầu b61fdbfdee1dcbc589e5d45dd1c19bcb8b579c58 (từ main 077717e5, không đụng cùng dòng với #1320): chưa chuẩn 95 → 52, sai 53 → 51, mọi giá trị khác 0 đổi (4 mục gộp với NCC khác). Báo cáo nghiem-thu/chua-chuan-43.md (+ .tsv).
+- Chờ Khoa: (Q1) changchai n2002 công suất + model tổ máy cũng lệch một cột (ngoài brief) — đề xuất PR riêng; (Q2) K2 giữ freq cũ, không bản ghi 60 Hz — đề xuất giữ.
+- Việc sau (không phải phiên này): soát độc lập + đo top 30 cho từng PR.
+- Không việc bị chặn.

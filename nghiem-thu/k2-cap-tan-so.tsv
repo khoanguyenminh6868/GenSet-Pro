@@ -1,0 +1,39 @@
+nguon	ncc	n	bang	loai	model	to_may	truong	truoc	sau	o_nguon_ly_do
+fs	cameo-power	124	14	engine	CP1103FE	CD10000S	spec:fuel		≤2.8	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8 dưới | Generator | Frequency | 50 | 60 | … → ô 50 Hz
+fs	cameo-power	124	14	engine	2V88B	CD12000S	spec:fuel		≤3.5	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8 dưới | Generator | Frequency | 50 | 60 | … → ô 50 Hz
+fs	cameo-power	124	14	engine	292FE	CD14000S	spec:fuel		≤3.8	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8 dưới | Generator | Frequency | 50 | 60 | … → ô 50 Hz
+fs	cameo-power	124	14	engine	294FE	CD15000S	spec:fuel		≤4.0	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8 dưới | Generator | Frequency | 50 | 60 | … → ô 50 Hz
+fs	cameo-power	124	14	engine	2V98FE	CD18000S	spec:fuel		≤5.1	| Fuel consumption (L/h) | ≤2.8 | ≤3.1 | ≤3.5 | ≤4.2 | ≤3.8 | ≤4.5 | ≤4.0 | ≤4.7 | ≤5.1 | ≤5.8 dưới | Generator | Frequency | 50 | 60 | … → ô 50 Hz
+fs	changchai	2002	1	engine	ZN390	CC15M	spec:current	17.3	14.4	| 额定电流A) | 14.4 | 17.3 | 23.1 | 28.9: ô của chính cột model (ZN390 cột 1); trước lấy ô kế tiếp (fixspec CHANGCHAI_COT)
+fs	changchai	2002	1	engine	ZN485	CC15MS	spec:current	23.1	17.3	| 额定电流A) | 14.4 | 17.3 | 23.1 | 28.9: ô của chính cột model (ZN390 cột 1); trước lấy ô kế tiếp (fixspec CHANGCHAI_COT)
+fs	changchai	2002	1	engine	7N490B	CC20M	spec:current	28.9	23.1	| 额定电流A) | 14.4 | 17.3 | 23.1 | 28.9: ô của chính cột model (ZN390 cột 1); trước lấy ô kế tiếp (fixspec CHANGCHAI_COT)
+fs	genlitec	166	65	engine	DE2V920 (2V88)	DG12000E	power.rated.kW		10.5	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5 dưới | GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60 → ô 50 Hz cặp của model (dòng đầu thắng; Rated Output 10/11/15 không đè)
+fs	genlitec	166	65	engine	DE2V920 (2V88)	DG12000E	spec:speed		3000	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600 → ô 50 Hz (3000) cặp của model
+fs	genlitec	166	65	engine	DE2V1000 (2V92)	DG15000E	power.rated.kW		11.5	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5 dưới | GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60 → ô 50 Hz cặp của model (dòng đầu thắng; Rated Output 10/11/15 không đè)
+fs	genlitec	166	65	engine	DE2V1000 (2V92)	DG15000E	spec:speed		3000	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600 → ô 50 Hz (3000) cặp của model
+fs	genlitec	166	65	engine	DE2V1250 (2V95)	DG22000E	power.rated.kW		15.5	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5 dưới | GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60 → ô 50 Hz cặp của model (dòng đầu thắng; Rated Output 10/11/15 không đè)
+fs	genlitec	166	65	engine	DE2V1250 (2V95)	DG22000E	spec:speed		3000	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600 → ô 50 Hz (3000) cặp của model
+fs	genlitec	168	66	engine	DE2V920 (2V88)	DG12000S	power.rated.kW		10.5	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5 dưới | GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60 → ô 50 Hz cặp của model (dòng đầu thắng; Rated Output 10/11/15 không đè)
+fs	genlitec	168	66	engine	DE2V920 (2V88)	DG12000S	spec:speed		3000	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600 → ô 50 Hz (3000) cặp của model
+fs	genlitec	168	66	engine	DE2V1000 (2V92)	DG15000S	power.rated.kW		11.5	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5 dưới | GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60 → ô 50 Hz cặp của model (dòng đầu thắng; Rated Output 10/11/15 không đè)
+fs	genlitec	168	66	engine	DE2V1000 (2V92)	DG15000S	spec:speed		3000	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600 → ô 50 Hz (3000) cặp của model
+fs	genlitec	168	66	engine	DE2V1250 (2V95)	DG22000S	power.rated.kW		15.5	| Max. Output (KW) | 10.5 | 11.5 | 11.5 | 12.5 | 15.5 | 16.5 dưới | GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60 → ô 50 Hz cặp của model (dòng đầu thắng; Rated Output 10/11/15 không đè)
+fs	genlitec	168	66	engine	DE2V1250 (2V95)	DG22000S	spec:speed		3000	| Speed (RPM) | 3000 | 3600 | 3000 | 3600 | 3000 | 3600 → ô 50 Hz (3000) cặp của model
+fs	xinhengxin-fujian	104	3	engine	192F	DG8500SE	power.rated.kW		6	| Rated output(KW) | 6 | 6.5 | 7 | 7.5 dưới | Frequency (Hz) | 50 | 60 | 50 | 60 → 192F 6, 195F 7 (ô 50 Hz)
+fs	xinhengxin-fujian	104	3	engine	195F	DG9500SE	power.rated.kW		7	| Rated output(KW) | 6 | 6.5 | 7 | 7.5 dưới | Frequency (Hz) | 50 | 60 | 50 | 60 → 192F 6, 195F 7 (ô 50 Hz)
+fs	yongcai-elecmama	135	34	engine	QC380D		power.standby.kW		10	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	135	34	engine	QC380D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	135	34	engine	QC385D		power.standby.kW		11	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	135	34	engine	QC385D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	135	34	engine	QC480D		power.standby.kW		14	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	135	34	engine	QC480D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	135	34	engine	N485D		power.standby.kW		17	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	135	34	engine	N485D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	143	35	engine	QC380D		power.standby.kW		10	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	143	35	engine	QC380D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	143	35	engine	QC385D		power.standby.kW		11	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	143	35	engine	QC385D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	143	35	engine	QC480D		power.standby.kW		14	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	143	35	engine	QC480D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
+fs	yongcai-elecmama	143	35	engine	N485D		power.standby.kW		17	| Standby Power Output (kw) | 10 | 12 | 11 | 13.2 | 14 | 17 | 17 | 20 theo cặp | Rated Speed (r/min) | 1500 | 1800 | … → ô 1500 r/min (50 Hz)
+fs	yongcai-elecmama	143	35	engine	N485D		spec:speed		1500	| Rated Speed (r/min) | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 | 1500 | 1800 → ô 1500 cặp của model
