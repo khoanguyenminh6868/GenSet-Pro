@@ -5,13 +5,13 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-07T12:50:51.173Z
+  modified: 2026-12-07T13:11:28.507Z
 ---
 
 Chỉ ghi quyết định của Khoa và hiểu biết nghiệp vụ. Bẫy code ở `web/CLAUDE.md`, `suppliers/CLAUDE.md`; việc dở ở sổ điều phối. Luật chấm Gợi ý cấu hình: [[config-suggest]].
 
 - **Sync:** 10:10, 14:10, 18:10 giờ VN, thứ Hai–thứ Sáu; thứ Bảy, Chủ nhật KHÔNG Sync theo lịch, cả máy Windows lẫn sandbox (Khoa 18/11/2026). Mọi máy Windows tắt thì Vercel Cron đánh thức sandbox ([[vercel-sandbox]]). Chỉ tìm gói "máy phát điện" chưa đóng. Sync KHÔNG cào lịch sử, KHÔNG chạy specs (`genbid-sync.js history` / `history-config` / `specs` chạy tay). Sync theo lịch lỗi thì không tính xong mốc: tự thử lại, lưu ảnh trang lỗi, nhật ký, banner "Sync lỗi" (Khoa 24/11).
-- **Chuỗi tự động sau Sync:** gói MỚI → tải tệp → Phân tích → Gợi ý cấu hình → Giá gợi ý. Bấm Phân tích tay giữa chừng thì chuỗi dừng. Gói dịch vụ (bảo dưỡng, sửa chữa, thuê, di dời, vật tư…) không tự Gợi ý cấu hình (12/11).
+- **Chuỗi tự động sau Sync:** gói MỚI → tải tệp → Phân tích → Gợi ý cấu hình → Giá gợi ý. Bấm Phân tích tay giữa chừng thì chuỗi dừng. Gói dịch vụ (bảo dưỡng, sửa chữa, thuê, di dời, vật tư…) mà không mua máy: KHÔNG tự Phân tích (Khoa 07/12/2026, trước đó 12/11 chỉ bỏ Gợi ý cấu hình); vẫn hiện trong danh sách, bấm Phân tích tay được. Gói ghi "không bao gồm … máy phát điện" và máy phát của nhà máy điện ("tổ máy phát điện số 2") không phải gói máy phát (07/12).
 - **Gói lịch sử và gói hiện tại là MỘT khái niệm** (web gộp theo key; bot vẫn 3 nơi lưu).
 - **Nhà thầu gói Đã đóng** (04/11): lấy biên bản mở thầu / kết quả cho mọi gói Đã đóng và Bỏ qua, trừ Đã hủy, Không trúng, dự án. Thấy công ty mình ([[company-thao-nguyen]]) thì gói tự sang Đã nộp / Trúng / Không trúng.
 - **specs** (03–04/11): có Chương V webform đủ nội dung → không OCR tệp scan; có tệp Chương V / YCKT riêng → không tải E-HSMT cả bộ; tệp trùng MD5 đọc 1 bản; không có tài liệu kỹ thuật → bảng "Danh mục hàng hóa". Không giới hạn dung lượng / số trang. Không nhận ra tệp YCKT riêng thì tải tối đa 4 tệp không phải quyết định phê duyệt (Khoa xác nhận 17/11). Dừng gọn: tạo `genbid-work\specs-stop`.
