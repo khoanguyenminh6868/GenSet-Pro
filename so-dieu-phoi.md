@@ -16,7 +16,7 @@ PR MỞ:
 
 Hàng chờ: sau #1322 → giao PR changchai n2002 công suất + model tổ máy lệch cột. #1323 đã merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật) + câu soát-1323: lọc incomplete ở modelFacts (đề xuất A, PR riêng). Câu ctl-sheet-facts chờ Khoa: tờ DSE hai cột (6010/20, 4610/20, 7210/20) việc riêng? bỏ ngoại lệ woodward của #1321 ở PR dọn?
 
-DỌN BỘ NHỚ (Khoa 07/12 duyệt): sub agent trên máy đang làm (worktree `wt-don-bo-nho`, nhánh `don-bo-nho`, sao lưu `genbid-work\luu-tru\memory-2026-12-07\`) → PR nháp → điều phối xem → merge. Trong lúc đó KHÔNG sửa tệp bộ nhớ.
+DỌN BỘ NHỚ xong: PR #1327 (nhánh `don-bo-nho`, worktree `wt-don-bo-nho`; 226,9 → 115,1 KB; đã thêm quyết định 07/12 commit 8b6237fc). CI xanh → ready + merge → gỡ worktree. Bản gốc: `genbid-work\luu-tru\memory-2026-12-07\` + `nghiem-thu/quyet-dinh-khoa-goc-2026-12-07.md`. Hỏi Khoa: fixspec ≥3 hay ≥2 NCC khác (01/12 vs 02/12 depco); ghi chú quy-tac-luong "nơi SX ngoài nhóm → cần xác nhận" đã bỏ vì trái luật 22/11 (LOẠI); câu treo "cgm-italia rời G7".
 
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
