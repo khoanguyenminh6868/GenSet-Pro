@@ -3,7 +3,8 @@
 //     lớn và nhảy số (bản PDF đánh số tiếp / mất mục), mã mô-đun là tên ("| 60 | AIN8" + "| Comm. Fail | …"); chú thích bảng kế
 //     ("Table 12 Terminal Connection Description") hết mục. BLOCK / SAFETY TRIP / WARNING: bộ đọc D (Khoa duyệt 07/12/2026), test `bdk-bo-doc-d.test.mjs`.
 // (2) Tên bắt đầu bằng số hiệu ("| 22 | 1#ATS Fail Warn").
-// (3) SHARED_ALARM_SHEETS: mục cảnh báo của tờ viết chung (Woodward 1003, SmartGen 1002) cho mọi model tiêu đề nêu.
+// (3) SHARED_ALARM_SHEETS: mục cảnh báo của tờ viết chung (SmartGen 1002) cho mọi model tiêu đề nêu. Woodward 1003 đã bỏ khỏi
+//     danh sách (bdk-don-1324): từ #1324 `controllerSheetFacts` đã gắn cả tờ cho EASYGEN3200, kết quả như cũ.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -91,7 +92,10 @@ test("SHARED_ALARM_SHEETS: mục cảnh báo của tờ chung cho mọi model ti
   for (const m of ["HGM6110U", "HGM6110UC", "HGM6120U", "HGM6120UC"]) assert.deepEqual(vals(m, "alarms"), ["Fail To Stop", "Low Fuel Level"], m);
   // Không áp cho tờ / model khác.
   const t1003 = ww.specTables.find((t) => t.n === 1003);
-  assert.ok(sharedAlarmOf("woodward", t1003, "EASYGEN3200") && !sharedAlarmOf("woodward", { ...t1003, title: "khác" }, "EASYGEN3200") && !sharedAlarmOf("smartgen", t1003, "EASYGEN3200"));
+  // Woodward 1003 không còn là ngoại lệ (EASYGEN3200 nhận đủ 9 protections ở trên nhờ controllerSheetFacts).
+  assert.ok(!sharedAlarmOf("woodward", t1003, "EASYGEN3200") && !SHARED_ALARM_SHEETS.some((e) => e.supplierId === "woodward"));
+  const t1002 = sg.specTables.find((t) => t.n === 1002 && SHARED_ALARM_SHEETS.some((e) => e.title === t.title));
+  assert.ok(sharedAlarmOf("smartgen", t1002, "HGM6110U") && !sharedAlarmOf("smartgen", { ...t1002, title: "khác" }, "HGM6110U") && !sharedAlarmOf("woodward", t1002, "HGM6110U"));
   assert.ok(SHARED_ALARM_SHEETS.every((e) => !e.models.some((m) => ["HGM410", "HGM9610", "HGM7120N"].includes(m))));
   // Kiểm chéo: giá trị gán theo ngoại lệ đọc lại được; giá trị sai thì bị bắt.
   const item = (x) => ({ value: x.value, raw: x.raw, src: x.src, origin: "ctl-sheet" });
