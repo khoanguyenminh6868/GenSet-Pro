@@ -4,17 +4,17 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 19:20Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 19:55Z UTC)
 
-main = dde43bb9 (#1342 dọn BĐK; #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Bot máy KHÔNG chạy (tác vụ Ready, không tự bật).
+main = dde43bb9 (#1342; #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Bot máy KHÔNG chạy (tác vụ Ready, không tự bật).
 
 PR / VIỆC MỞ:
-- #1338 C bước 1: đã sửa Q4 (af7c3102) → soát lại `session_011tAj4Nefj2KNyn8jmCW6or` → merge. Tác giả `…RV2P3Gjg37EYhSqFK`. Sau bản đầu → B4.
-- #1339: soát lần 2 KHÔNG ĐẠT (soat-1339-lan2.md: "1,500 rpm", "≈ / ~", "từ X") → đã nhắn phiên điều tra sửa → soát lại.
-- #1340: soát ĐẠT; đo lại trên cd4ec0bc xong (27 lượt; 3 lượt 6M31 hết; pr4.md) → chờ Khoa 8M21, rồi merge. #1337 merge sau cùng.
-- #1343 GP-CGM: soát ĐẠT; đo `session_011tAj4S1nYn1Trv8ocahCqL` → tự đếm → merge. Sau merge: PR bổ sung 19 ô trống.
-- Tờ DSE hai cột: `session_011tAj4Pxv6sdXBVdhHU6LNn` → PR → soát.
-- Codex datasheet: 316 / 510 lúc 19:18Z. Xong lô → giao phiên TRÊN MÁY kiểm từng tờ + nạp cn/ (hãng có hồ sơ trước).
+- #1338 C bước 1: soát lần 2 ĐẠT (af7c3102); đầu cbe3eede = chỉ gộp main → chờ CI → merge → đóng tác giả `…RV2P3Gjg37EYhSqFK`. Sau → B4.
+- #1339: đã sửa lần 2 (c09a3a7d) → soát lần 3 `session_011tAj4PZM2bxx4YVTQkKQqw` (≥ 100 ca âm).
+- #1340: soát ĐẠT; đo lại 27 lượt; 8M21: nhắn phiên điều tra áp luật "tờ hãng → dropspec" nếu đối chứng là tờ Baudouin. #1337 sau cùng.
+- #1343 GP-CGM: đo (do-1343.md) 289 lượt đổi, 72 nghi sai: 55 do tờ cgm lưu dung tích KHÔNG đơn vị (luật disp tắt), 17 do số tờ green-power lệch. Đã nhắn tác giả (phiên máy genset-pro-40): ghi đơn vị; dropspec ca có tờ hãng đối chứng (8M21, 4M10G2D0/S, TAD843GE, TWD1744GE, 16M33G1900/5); gộp main (cờ STD bật) → điều phối giao đo lại + soát phần sửa.
+- #1345 tờ DSE hai cột (nháp): `session_011tAj4Pxv6sdXBVdhHU6LNn` đang đo → soát.
+- Codex datasheet: 316 / 510, hết hạn mức, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 30 phút.
 
@@ -32,7 +32,8 @@ Lịch dò: send_later 30 phút.
 Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc còn lại (mục tiêu: Gợi ý cấu hình chuẩn theo datasheet chuẩn), merge PR đạt khuôn; câu cần Khoa chốt gom ở đây, sáng 08/12 Khoa chốt.
 
 - Hồ sơ HÃNG cho hãng chưa có trong cn/ (Cummins, Perkins…: 1.305 động cơ thiếu tờ thuộc hãng chưa có hồ sơ; BĐK 20, đầu phát 16): cho phép tạo hồ sơ `engine_maker` để nạp tờ hãng? (luật hiện: không tự tạo). Codex vẫn tìm + tải tờ trong lúc chờ.
-- 8M21G660/5 (GP610 A/B): green-power ghi 6 xi lanh / 19600 cc ở bảng n110 (#1340) và tờ n1083 / n1084 (#1343); Baudouin hãng 8 / 16,72 L; gây 4 lượt top 30 đổi → bỏ cyl + disp ở cả ba như 6M31? (đề xuất có)
+- (Khoa xem lại) Điều phối áp luật Khoa 07/12 "tờ hãng đủ để dropspec" cho số tờ green-power lệch tờ hãng: 8M21G660/5 (6 xi lanh / 19.600 cc ↔ Baudouin 8 / 16,72 L), 4M10G2D0/S, TAD843GE, TWD1744GE, 16M33G1900/5 (#1340, #1343).
+- DP158CC / DP158CD (green-power 10 xi lanh 18.273 cc ↔ aosif 8V 15,1 L) và GP250 A/H DP086CB (4 ↔ 6 xi lanh): không có tờ hãng đối chứng → bên nào đúng?
 - #1339: mục "cần xác nhận theo NCC khác" khi XẾP HẠNG cấu hình tính như "chưa rõ" (đề xuất, đúng ý "không tính đạt") hay như hiện tại (không bị trừ)?
 - Bấm Gợi ý lại IB2600601829 sau khi các PR merge?
 - green-power: 1.296 PDF (4 bản đầu phát ST / LE / LI / MC mỗi tổ máy) > dải 999 → điều phối chọn giữ 1 bản / tổ máy (ST trước); bộ đọc riêng cho tờ green-power + cgm (bộ đọc cũ ra 0 bản ghi). Khoa xem lại.
