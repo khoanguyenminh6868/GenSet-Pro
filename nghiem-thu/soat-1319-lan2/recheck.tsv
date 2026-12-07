@@ -1,0 +1,653 @@
+hang	model	dong	ten_nguon_hoac_chu_cu	truong	co_lan1	ket_qua	hien_nay
+SmartGen	HGM6120N	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM6120N	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current Fault
+SmartGen	HGM6120N	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM6120N	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6120N	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120N	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6120N	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM6120N	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6120N	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM6120N	Bảo vệ	Over Current Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120N	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6120N	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6120N	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6120N	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM6120N	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM6120N	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM6120N	Cảnh báo	Genset Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120N	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+Deep Sea	DSE7320MKII	Bảo vệ	AC Overvoltage (IEEE C37.2 59)	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp (ANSI 59)
+Deep Sea	DSE7320MKII	Bảo vệ	AC Undervoltage (IEEE C37.2 27)	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp (ANSI 27)
+Deep Sea	DSE7320MKII	Bảo vệ	Overspeed Device (IEEE C37.2 12)	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ (ANSI 12)
+Deep Sea	DSE7320MKII	Bảo vệ	Undervoltage (IEEE C37.2 27DC)	protections	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27DC)
+Deep Sea	DSE7320MKII	Cảnh báo	AC Overvoltage (IEEE C37.2 59)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp (ANSI 59)
+Deep Sea	DSE7320MKII	Cảnh báo	AC Undervoltage (IEEE C37.2 27)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp (ANSI 27)
+Deep Sea	DSE7320MKII	Cảnh báo	DC Overvoltage (IEEE 37.2 59)	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy (ANSI 59)
+Deep Sea	DSE7320MKII	Cảnh báo	DC Undervoltage (IEEE 37.2 27)	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27)
+Deep Sea	DSE7320MKII	Cảnh báo	IDMT Overcurrent (IEEE C37.2 51)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng (ANSI 51)
+Deep Sea	DSE7320MKII	Cảnh báo	Overspeed Device (IEEE C37.2 12)	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ (ANSI 12)
+Deep Sea	DSE7320MKII	Cảnh báo	Phase-Balance (IEEE C37.2 46)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch (ANSI 46)
+Deep Sea	DSE7320MKII	Cảnh báo	Underspeed Device (IEEE C37.2 14)	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ (ANSI 14)
+SmartGen	HGM9510	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9510	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9510	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9510	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9510	Bảo vệ	Bus Phase Sequence Wrong; Gen Phase Sequence Wrong	protections	luoi-gop-may-phat	dat	Máy phát: Sai thứ tự pha ← Gen Phase Sequence Wrong + Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới ← Bus Phase Sequence Wrong
+SmartGen	HGM9510	Bảo vệ	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	prot_mains_decoupling	lap-bool	dat	Tốc độ biến thiên tần số (ROCOF) ← Mains ROCOF
+SmartGen	HGM9510	Bảo vệ	Bus Error	protections	luoi-nguyen-van	dat	Tên khác (nguyên văn nguồn): Bus Error
+SmartGen	HGM9510	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9510	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9510	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9510	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9510	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9510	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9510	Bảo vệ	Genset Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9510	Bảo vệ	Loss of Excitation	protections	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9510	Bảo vệ	Mains Over Freq	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Quá tần thanh cái / lưới
+SmartGen	HGM9510	Bảo vệ	Mains Over Voltage	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Quá áp thanh cái / lưới
+SmartGen	HGM9510	Bảo vệ	Mains ROCOF	protections	luoi-nguyen-van	dat	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+SmartGen	HGM9510	Bảo vệ	Mains Under Freq	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp tần thanh cái / lưới
+SmartGen	HGM9510	Bảo vệ	Mains Under Voltage	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp áp thanh cái / lưới
+SmartGen	HGM9510	Bảo vệ	Mains Vector Shift	protections	luoi-nguyen-van	dat	Hoà lưới: Nhảy pha (vector shift)
+SmartGen	HGM9510	Bảo vệ	Negative Sequence Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9510	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9510	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9510	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9510	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9510	Cảnh báo	Battery Over Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9510	Cảnh báo	Battery Under Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9510	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9510	Cảnh báo	Fail To Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9510	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9510	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9510	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9510	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9510	Cảnh báo	Gen Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9510	Cảnh báo	Loss of Excitation	alarms	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9510	Cảnh báo	Negative Sequence Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9510	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9510	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9510	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9510	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+Deep Sea	DSE7310 MKII	Bảo vệ	AC Overvoltage (IEEE C37.2 59)	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp (ANSI 59)
+Deep Sea	DSE7310 MKII	Bảo vệ	AC Undervoltage (IEEE C37.2 27)	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp (ANSI 27)
+Deep Sea	DSE7310 MKII	Bảo vệ	Overspeed Device (IEEE C37.2 12)	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ (ANSI 12)
+Deep Sea	DSE7310 MKII	Bảo vệ	Undervoltage (IEEE C37.2 27DC)	protections	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27DC)
+Deep Sea	DSE7310 MKII	Cảnh báo	AC Overvoltage (IEEE C37.2 59)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp (ANSI 59)
+Deep Sea	DSE7310 MKII	Cảnh báo	AC Undervoltage (IEEE C37.2 27)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp (ANSI 27)
+Deep Sea	DSE7310 MKII	Cảnh báo	DC Overvoltage (IEEE 37.2 59)	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy (ANSI 59)
+Deep Sea	DSE7310 MKII	Cảnh báo	DC Undervoltage (IEEE 37.2 27)	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27)
+Deep Sea	DSE7310 MKII	Cảnh báo	IDMT Overcurrent (IEEE C37.2 51)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng (ANSI 51)
+Deep Sea	DSE7310 MKII	Cảnh báo	Overspeed Device (IEEE C37.2 12)	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ (ANSI 12)
+Deep Sea	DSE7310 MKII	Cảnh báo	Phase-Balance (IEEE C37.2 46)	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch (ANSI 46)
+Deep Sea	DSE7310 MKII	Cảnh báo	Underspeed Device (IEEE C37.2 14)	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ (ANSI 14)
+SmartGen	HGM6110N	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM6110N	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current Fault
+SmartGen	HGM6110N	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM6110N	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6110N	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110N	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6110N	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM6110N	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6110N	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM6110N	Bảo vệ	Over Current Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110N	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6110N	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6110N	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6110N	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM6110N	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM6110N	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM6110N	Cảnh báo	Genset Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110N	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6120CAN	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM6120CAN	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current Fault
+SmartGen	HGM6120CAN	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM6120CAN	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6120CAN	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120CAN	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6120CAN	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM6120CAN	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6120CAN	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM6120CAN	Bảo vệ	Over Current Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120CAN	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6120CAN	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6120CAN	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6120CAN	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM6120CAN	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM6120CAN	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM6120CAN	Cảnh báo	Genset Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120CAN	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM420	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM420	Bảo vệ	Fail To Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM420	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM420	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM420	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM420	Cảnh báo	Battery Over Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM420	Cảnh báo	Battery Under Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM420	Cảnh báo	Fail To Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM420	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120U	Bảo vệ	Fail To Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6120U	Bảo vệ	Over Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6120U	Bảo vệ	Over Speed Shutdown	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6120U	Bảo vệ	Under Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6120U	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM4020T	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current Shutdown; Gen Over Current
+SmartGen	HGM4020T	Bảo vệ	Failed to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM4020T	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM4020T	Bảo vệ	Gen Over Current Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM4020T	Bảo vệ	Gen Over Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM4020T	Bảo vệ	Gen Over Voltage Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM4020T	Bảo vệ	Gen Under Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM4020T	Bảo vệ	Gen Under Voltage Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM4020T	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM4020T	Bảo vệ	Over Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM4020T	Bảo vệ	Over Speed Shutdown	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM4020T	Bảo vệ	Under Speed Shutdown	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM4020T	Cảnh báo	Battery Over Volt Warn	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM4020T	Cảnh báo	Battery Under Volt Warn	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM4020T	Cảnh báo	Failed to Stop Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM4020T	Cảnh báo	Gen Over Current Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM4020T	Cảnh báo	Gen Over Voltage Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM4020T	Cảnh báo	Gen Under Voltage Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM4020T	Cảnh báo	Over Power Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6110NC	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM6110NC	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current Fault
+SmartGen	HGM6110NC	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM6110NC	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6110NC	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110NC	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6110NC	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM6110NC	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6110NC	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM6110NC	Bảo vệ	Over Current Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110NC	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6110NC	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6110NC	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6110NC	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM6110NC	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM6110NC	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM6110NC	Cảnh báo	Genset Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110NC	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6110U	Bảo vệ	Fail To Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6110U	Bảo vệ	Over Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6110U	Bảo vệ	Over Speed Shutdown	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6110U	Bảo vệ	Under Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6110U	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6120UC	Bảo vệ	Fail To Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6120UC	Bảo vệ	Over Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6120UC	Bảo vệ	Over Speed Shutdown	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6120UC	Bảo vệ	Under Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6120UC	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6120UC	Cảnh báo	Fail To Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM7210	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM7210	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Over Current
+SmartGen	HGM7210	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power Shutdown; Reverse Power
+SmartGen	HGM7210	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM7210	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM7210	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7210	Bảo vệ	Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7210	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7210	Bảo vệ	Over Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7210	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7210	Bảo vệ	Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7210	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210	Bảo vệ	Reverse Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210	Bảo vệ	Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7210	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7210	Bảo vệ	Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7210	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM7210	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM7210	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM7210	Cảnh báo	Low Temp. Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM7210	Cảnh báo	Over Current Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7210	Cảnh báo	Over Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7210	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7210	Cảnh báo	Over Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7210	Cảnh báo	Over Voltage Wan	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7210	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210	Cảnh báo	Under Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7210	Cảnh báo	Under Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7210	Cảnh báo	Under Voltage Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9320	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9320	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9320	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9320	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9320	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9320	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9320	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9320	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9320	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9320	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9320	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9320	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9320	Cảnh báo	Battery Over Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9320	Cảnh báo	Battery Under Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9320	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9320	Cảnh báo	Fail To Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9320	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9320	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9320	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9320	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9320	Cảnh báo	Genset Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9320	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9320	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9320	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9320	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9510N	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9510N	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9510N	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9510N	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9510N	Bảo vệ	Battery Under Voltage	protections	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9510N	Bảo vệ	Bus Phase Seq Wrong	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới
+SmartGen	HGM9510N	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9510N	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9510N	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM9510N	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9510N	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9510N	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9510N	Bảo vệ	Gen Phase Seq Wrong	protections	trung-nghia-ten-chuan	dat	Máy phát: Sai thứ tự pha
+SmartGen	HGM9510N	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9510N	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9510N	Bảo vệ	Gen Volt Unbalance	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch áp / áp thứ tự nghịch
+SmartGen	HGM9510N	Bảo vệ	Loss Excitation Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9510N	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9510N	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9510N	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9510N	Bảo vệ	Unbalanced Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9510N	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9510N	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9510N	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9510N	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9510N	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9510N	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9510N	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9510N	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9510N	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9510N	Cảnh báo	Gen Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9510N	Cảnh báo	Gen Volt Unbalance	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch áp / áp thứ tự nghịch
+SmartGen	HGM9510N	Cảnh báo	Loss Excitation Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9510N	Cảnh báo	Mains Over Freq	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Quá tần thanh cái / lưới
+SmartGen	HGM9510N	Cảnh báo	Mains Over Voltage	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Quá áp thanh cái / lưới
+SmartGen	HGM9510N	Cảnh báo	Mains ROCOF	alarms	luoi-nguyen-van	dat	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+SmartGen	HGM9510N	Cảnh báo	Mains Under Freq	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp tần thanh cái / lưới
+SmartGen	HGM9510N	Cảnh báo	Mains Under Voltage	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp áp thanh cái / lưới
+SmartGen	HGM9510N	Cảnh báo	Mains Vector Shift	alarms	luoi-nguyen-van	dat	Hoà lưới: Nhảy pha (vector shift)
+SmartGen	HGM9510N	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9510N	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9510N	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9510N	Cảnh báo	Unbalanced Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9510N	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9530	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9530	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9530	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9530	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9530	Bảo vệ	Bus Phase Sequence; Gen Phase Sequence Wrong	protections	luoi-gop-may-phat	dat	Máy phát: Sai thứ tự pha ← Gen Phase Sequence Wrong + Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới ← Bus Phase Sequence
+SmartGen	HGM9530	Bảo vệ	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	prot_mains_decoupling	lap-bool	dat	Tốc độ biến thiên tần số (ROCOF) ← Mains ROCOF
+SmartGen	HGM9530	Bảo vệ	Bus Error	protections	luoi-nguyen-van	dat	Tên khác (nguyên văn nguồn): Bus Error
+SmartGen	HGM9530	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9530	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9530	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9530	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9530	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9530	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9530	Bảo vệ	Genset Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9530	Bảo vệ	Loss of Excitation	protections	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9530	Bảo vệ	Mains Over Freq	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Quá tần thanh cái / lưới
+SmartGen	HGM9530	Bảo vệ	Mains Over Voltage	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Quá áp thanh cái / lưới
+SmartGen	HGM9530	Bảo vệ	Mains ROCOF	protections	luoi-nguyen-van	dat	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+SmartGen	HGM9530	Bảo vệ	Mains Under Freq	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp tần thanh cái / lưới
+SmartGen	HGM9530	Bảo vệ	Mains Under Voltage	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp áp thanh cái / lưới
+SmartGen	HGM9530	Bảo vệ	Mains Vector Shift	protections	luoi-nguyen-van	dat	Hoà lưới: Nhảy pha (vector shift)
+SmartGen	HGM9530	Bảo vệ	Negative Sequence Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9530	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9530	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9530	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9530	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9530	Cảnh báo	Battery Over Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9530	Cảnh báo	Battery Under Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9530	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9530	Cảnh báo	Fail To Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9530	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9530	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9530	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9530	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9530	Cảnh báo	Genset Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9530	Cảnh báo	Loss of Excitation	alarms	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9530	Cảnh báo	Negative Sequence Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9530	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9530	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9530	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9530	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+Woodward	easYgen-3100	Bảo vệ	Phase rotation (ANSI 47)	protections	sai-ten-chuan	dat	Máy phát: Sai thứ tự pha (ANSI 47)
+Woodward	easYgen-3100	Bảo vệ	Mains Protection: Phase Sequence (ANSI 47)	protections	luoi-gop-may-phat	dat	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới (ANSI 47) ← Mains Protection: Phase Sequence (ANSI 47)
+Woodward	easYgen-3100	Bảo vệ	Mains Protection: Over/under frequency (ANSI 81O/U)	protections	sai-ten-chuan	dat	Thanh cái / lưới: Thấp tần thanh cái / lưới (ANSI 81U) + Thanh cái / lưới: Quá tần thanh cái / lưới (ANSI 81O)
+SmartGen	HGM6110CAN	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM6110CAN	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current Fault
+SmartGen	HGM6110CAN	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM6110CAN	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6110CAN	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110CAN	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6110CAN	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM6110CAN	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6110CAN	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM6110CAN	Bảo vệ	Over Current Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110CAN	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6110CAN	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6110CAN	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6110CAN	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM6110CAN	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM6110CAN	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM6110CAN	Cảnh báo	Genset Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6110CAN	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6110UC	Bảo vệ	Fail To Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6110UC	Bảo vệ	Over Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6110UC	Bảo vệ	Over Speed Shutdown	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6110UC	Bảo vệ	Under Frequency Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6110UC	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6120NC	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM6120NC	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current Fault
+SmartGen	HGM6120NC	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM6120NC	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM6120NC	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120NC	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM6120NC	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM6120NC	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM6120NC	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM6120NC	Bảo vệ	Over Current Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120NC	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM6120NC	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM6120NC	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM6120NC	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM6120NC	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM6120NC	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM6120NC	Cảnh báo	Genset Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM6120NC	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7110N	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM7110N	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen. Over Current; Over Current
+SmartGen	HGM7110N	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power Shutdown; Reverse Power
+SmartGen	HGM7110N	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM7110N	Bảo vệ	Failed to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM7110N	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7110N	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7110N	Bảo vệ	Gen. Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7110N	Bảo vệ	Gen. Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7110N	Bảo vệ	Gen. Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7110N	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7110N	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7110N	Bảo vệ	Over Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7110N	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7110N	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7110N	Bảo vệ	Reverse Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7110N	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7110N	Cảnh báo	Battery High Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM7110N	Cảnh báo	Battery Low Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM7110N	Cảnh báo	Failed to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM7110N	Cảnh báo	Gen. Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7110N	Cảnh báo	Gen. Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7110N	Cảnh báo	Gen. Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7110N	Cảnh báo	Gen. Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7110N	Cảnh báo	Gen. Reverse Phase	alarms	trung-nghia-ten-chuan	dat	Máy phát: Sai thứ tự pha
+SmartGen	HGM7110N	Cảnh báo	Gen. Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7110N	Cảnh báo	Gen. Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7110N	Cảnh báo	Gen. Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7110N	Cảnh báo	Low Temp. Warning	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM7110N	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7110N	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210CAN	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM7210CAN	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Over Current
+SmartGen	HGM7210CAN	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power Shutdown; Reverse Power
+SmartGen	HGM7210CAN	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM7210CAN	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM7210CAN	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7210CAN	Bảo vệ	Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7210CAN	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7210CAN	Bảo vệ	Over Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7210CAN	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7210CAN	Bảo vệ	Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7210CAN	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210CAN	Bảo vệ	Reverse Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210CAN	Bảo vệ	Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7210CAN	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7210CAN	Bảo vệ	Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7210CAN	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM7210CAN	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM7210CAN	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM7210CAN	Cảnh báo	Low Temp. Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM7210CAN	Cảnh báo	Over Current Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7210CAN	Cảnh báo	Over Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7210CAN	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7210CAN	Cảnh báo	Over Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7210CAN	Cảnh báo	Over Voltage Wan	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7210CAN	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7210CAN	Cảnh báo	Under Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7210CAN	Cảnh báo	Under Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7210CAN	Cảnh báo	Under Voltage Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7220	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM7220	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Over Current
+SmartGen	HGM7220	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power Shutdown; Reverse Power
+SmartGen	HGM7220	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM7220	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM7220	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7220	Bảo vệ	Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7220	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7220	Bảo vệ	Over Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7220	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7220	Bảo vệ	Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7220	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7220	Bảo vệ	Reverse Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7220	Bảo vệ	Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7220	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7220	Bảo vệ	Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7220	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM7220	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM7220	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM7220	Cảnh báo	Low Temp. Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM7220	Cảnh báo	Over Current Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7220	Cảnh báo	Over Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7220	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7220	Cảnh báo	Over Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7220	Cảnh báo	Over Voltage Wan	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7220	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7220	Cảnh báo	Under Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7220	Cảnh báo	Under Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7220	Cảnh báo	Under Voltage Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7220CAN	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM7220CAN	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Over Current
+SmartGen	HGM7220CAN	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power Shutdown; Reverse Power
+SmartGen	HGM7220CAN	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM7220CAN	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM7220CAN	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7220CAN	Bảo vệ	Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7220CAN	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7220CAN	Bảo vệ	Over Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7220CAN	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7220CAN	Bảo vệ	Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7220CAN	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7220CAN	Bảo vệ	Reverse Power Shutdown	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7220CAN	Bảo vệ	Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7220CAN	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7220CAN	Bảo vệ	Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM7220CAN	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM7220CAN	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM7220CAN	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM7220CAN	Cảnh báo	Low Temp. Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM7220CAN	Cảnh báo	Over Current Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM7220CAN	Cảnh báo	Over Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM7220CAN	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM7220CAN	Cảnh báo	Over Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM7220CAN	Cảnh báo	Over Voltage Wan	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM7220CAN	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM7220CAN	Cảnh báo	Under Frequency Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM7220CAN	Cảnh báo	Under Speed Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM7220CAN	Cảnh báo	Under Voltage Warn	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9310	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9310	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9310	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9310	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9310	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9310	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9310	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9310	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9310	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9310	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9310	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9310	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9310	Cảnh báo	Battery Over Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9310	Cảnh báo	Battery Under Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9310	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9310	Cảnh báo	Fail To Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9310	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9310	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9310	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9310	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9310	Cảnh báo	Genset Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9310	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9310	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9310	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9310	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9420N	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9420N	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9420N	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9420N	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9420N	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9420N	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9420N	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9420N	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9420N	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9420N	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9420N	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9420N	Bảo vệ	Loss Excitation Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9420N	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9420N	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9420N	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9420N	Bảo vệ	Unbalanced Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9420N	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9420N	Cảnh báo	Battery Over Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9420N	Cảnh báo	Battery Under Volt	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9420N	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9420N	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9420N	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9420N	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9420N	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9420N	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9420N	Cảnh báo	Gen Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9420N	Cảnh báo	Gen Volt Unbalance	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch áp / áp thứ tự nghịch
+SmartGen	HGM9420N	Cảnh báo	Loss Excitation Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9420N	Cảnh báo	Mains C/O Alarm	alarms	luoi-nguyen-van	dat	Tên khác (nguyên văn nguồn): Mains C/O Alarm
+SmartGen	HGM9420N	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9420N	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9420N	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9420N	Cảnh báo	Unbalanced Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9420N	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9520	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9520	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Over Current
+SmartGen	HGM9520	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9520	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9520	Bảo vệ	Bảo vệ mất lưới khi hoà (ROCOF / vector shift)	prot_mains_decoupling	lap-bool	dat	Tốc độ biến thiên tần số (ROCOF) ← Mains ROCOF
+SmartGen	HGM9520	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9520	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9520	Bảo vệ	Fail To Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM9520	Bảo vệ	Loss of Excitation	protections	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9520	Bảo vệ	Mains Over Freq	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Quá tần thanh cái / lưới
+SmartGen	HGM9520	Bảo vệ	Mains Over Voltage	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Quá áp thanh cái / lưới
+SmartGen	HGM9520	Bảo vệ	Mains ROCOF	protections	luoi-nguyen-van	dat	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+SmartGen	HGM9520	Bảo vệ	Mains Under Freq	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp tần thanh cái / lưới
+SmartGen	HGM9520	Bảo vệ	Mains Vector Shift	protections	luoi-nguyen-van	dat	Hoà lưới: Nhảy pha (vector shift)
+SmartGen	HGM9520	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9520	Bảo vệ	Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9520	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9520	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9520	Bảo vệ	Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9520	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9520	Bảo vệ	Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9520	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9520	Bảo vệ	Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9520	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9520	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9520	Cảnh báo	Loss of Excitation	alarms	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9520	Cảnh báo	Low Temp. Warn	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM9520	Cảnh báo	Mains Switch Fail Warn	alarms	luoi-nguyen-van	dat	Tên khác (nguyên văn nguồn): Mains Switch Fail Warn
+SmartGen	HGM9520	Cảnh báo	Negative Sequence Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9520	Cảnh báo	Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9520	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9520	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9520	Cảnh báo	Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9520	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9520	Cảnh báo	Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9520	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9520	Cảnh báo	Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9530N	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9530N	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current
+SmartGen	HGM9530N	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9530N	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9530N	Bảo vệ	Battery Under Voltage	protections	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9530N	Bảo vệ	Bus Phase Seq Wrong	protections	luoi-nguyen-van	dat	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới
+SmartGen	HGM9530N	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9530N	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9530N	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM9530N	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9530N	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9530N	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9530N	Bảo vệ	Gen Phase Seq Wrong	protections	trung-nghia-ten-chuan	dat	Máy phát: Sai thứ tự pha
+SmartGen	HGM9530N	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9530N	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9530N	Bảo vệ	Gen Volt Unbalance	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch áp / áp thứ tự nghịch
+SmartGen	HGM9530N	Bảo vệ	Loss Excitation Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9530N	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9530N	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9530N	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9530N	Bảo vệ	Unbalanced Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9530N	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9530N	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9530N	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9530N	Cảnh báo	Earth Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9530N	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9530N	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9530N	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9530N	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9530N	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9530N	Cảnh báo	Gen Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9530N	Cảnh báo	Gen Volt Unbalance	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch áp / áp thứ tự nghịch
+SmartGen	HGM9530N	Cảnh báo	Loss Excitation Fault	alarms	trung-nghia-ten-chuan	dat	Máy phát: Mất kích từ / nhận công suất phản kháng
+SmartGen	HGM9530N	Cảnh báo	Mains Over Freq	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Quá tần thanh cái / lưới
+SmartGen	HGM9530N	Cảnh báo	Mains Over Voltage	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Quá áp thanh cái / lưới
+SmartGen	HGM9530N	Cảnh báo	Mains ROCOF	alarms	luoi-nguyen-van	dat	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+SmartGen	HGM9530N	Cảnh báo	Mains Under Freq	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp tần thanh cái / lưới
+SmartGen	HGM9530N	Cảnh báo	Mains Under Voltage	alarms	luoi-nguyen-van	dat	Thanh cái / lưới: Thấp áp thanh cái / lưới
+SmartGen	HGM9530N	Cảnh báo	Mains Vector Shift	alarms	luoi-nguyen-van	dat	Hoà lưới: Nhảy pha (vector shift)
+SmartGen	HGM9530N	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9530N	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9530N	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9530N	Cảnh báo	Unbalanced Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Lệch dòng / dòng thứ tự nghịch
+SmartGen	HGM9530N	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9620	Bảo vệ	Dừng khẩn	emergency_stop	lap-bool	dat	[Dừng khẩn] Có ← Emergency Stop
+SmartGen	HGM9620	Bảo vệ	Quá dòng	prot_overcurrent	lap-bool	dat	Quá dòng ← Gen Over Current; Over Current
+SmartGen	HGM9620	Bảo vệ	Chạm đất	prot_earth_fault	lap-bool	dat	Chạm đất ← Earth Fault
+SmartGen	HGM9620	Bảo vệ	Công suất ngược	prot_reverse_power	lap-bool	dat	Công suất ngược ← Reverse Power
+SmartGen	HGM9620	Bảo vệ	Earth Fault	protections	trung-nghia-ten-chuan	dat	Máy phát: Chạm đất
+SmartGen	HGM9620	Bảo vệ	Emergency Stop	protections	trung-nghia-ten-chuan	dat	[Dừng khẩn] : Có
+SmartGen	HGM9620	Bảo vệ	Fail to Start	protections	trung-nghia-ten-chuan	dat	Động cơ: Khởi động không thành
+SmartGen	HGM9620	Bảo vệ	Gen Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9620	Bảo vệ	Gen Over Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9620	Bảo vệ	Gen Over Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9620	Bảo vệ	Gen Under Frequency	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9620	Bảo vệ	Gen Under Voltage	protections	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9620	Bảo vệ	Over Current	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9620	Bảo vệ	Over Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9620	Bảo vệ	Over Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9620	Bảo vệ	Reverse Power	protections	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9620	Bảo vệ	Under Speed	protections	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ
+SmartGen	HGM9620	Cảnh báo	Battery Over Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+SmartGen	HGM9620	Cảnh báo	Battery Under Voltage	alarms	trung-nghia-ten-chuan	dat	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+SmartGen	HGM9620	Cảnh báo	Fail to Stop	alarms	trung-nghia-ten-chuan	dat	Động cơ: Dừng không thành
+SmartGen	HGM9620	Cảnh báo	Gen Over Current	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá dòng
+SmartGen	HGM9620	Cảnh báo	Gen Over Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tần
+SmartGen	HGM9620	Cảnh báo	Gen Over Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá áp
+SmartGen	HGM9620	Cảnh báo	Gen Under Frequency	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp tần
+SmartGen	HGM9620	Cảnh báo	Gen Under Voltage	alarms	trung-nghia-ten-chuan	dat	Máy phát: Thấp áp
+SmartGen	HGM9620	Cảnh báo	Low Temp.	alarms	trung-nghia-ten-chuan	dat	Động cơ: Nhiệt độ thấp
+SmartGen	HGM9620	Cảnh báo	Over Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Quá tải
+SmartGen	HGM9620	Cảnh báo	Over Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Quá tốc độ
+SmartGen	HGM9620	Cảnh báo	Reverse Power	alarms	trung-nghia-ten-chuan	dat	Máy phát: Công suất ngược
+SmartGen	HGM9620	Cảnh báo	Under Speed	alarms	trung-nghia-ten-chuan	dat	Động cơ: Thấp tốc độ

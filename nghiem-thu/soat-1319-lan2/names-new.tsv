@@ -1,0 +1,34 @@
+truong	ten_nguon	hien
+alarms	1#ATS Fail Warn	Tên khác (nguyên văn nguồn): 1#ATS Fail Warn
+alarms	2#ATS Fail Warn	Tên khác (nguyên văn nguồn): 2#ATS Fail Warn
+protections	AIN16-M02 Comm. Fail	Tên khác (nguyên văn nguồn): AIN16-M02 Comm. Fail
+protections	AIN16-M02 Sensor Open	Tên khác (nguyên văn nguồn): AIN16-M02 Sensor Open
+protections	AIN24 Comm. Fail	Tên khác (nguyên văn nguồn): AIN24 Comm. Fail
+protections	AIN24 Cylinder Temp. High	Tên khác (nguyên văn nguồn): AIN24 Cylinder Temp. High
+protections	AIN24 Exhaust Temp. High	Tên khác (nguyên văn nguồn): AIN24 Exhaust Temp. High
+protections	AIN8 Comm. Fail	Tên khác (nguyên văn nguồn): AIN8 Comm. Fail
+protections	Battery Over Volt	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+protections	Battery Under Volt	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+protections	Charge Alternator Failure	Tên khác (nguyên văn nguồn): Charge Alternator Failure
+protections	DIN16 Comm. Fail	Tên khác (nguyên văn nguồn): DIN16 Comm. Fail
+protections	DOUT16 Comm. Fail	Tên khác (nguyên văn nguồn): DOUT16 Comm. Fail
+protections	Flex. Sensor 2 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 2 Low
+protections	Flex. Sensor 3 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 3 Low
+protections	Freq. Asynchrony	Tên khác (nguyên văn nguồn): Freq. Asynchrony
+protections	Gen C/O Alarm	Tên khác (nguyên văn nguồn): Gen C/O Alarm
+protections	Gen Close Failure	Tên khác (nguyên văn nguồn): Gen Close Failure
+protections	Gen Loss of Phase	Tên khác (nguyên văn nguồn): Gen Loss of Phase
+protections	Gen Open Failure	Tên khác (nguyên văn nguồn): Gen Open Failure
+protections	Gen Reverse Phase	Máy phát: Sai thứ tự pha
+protections	Ground Relay Close Failure	Tên khác (nguyên văn nguồn): Ground Relay Close Failure
+protections	MSC Mains Decoupling	Tên khác (nguyên văn nguồn): MSC Mains Decoupling
+protections	Mains C/O Alarm	Tên khác (nguyên văn nguồn): Mains C/O Alarm
+protections	Mains Over Freq.	Thanh cái / lưới: Quá tần thanh cái / lưới
+protections	Mains Under Freq.	Thanh cái / lưới: Thấp tần thanh cái / lưới
+protections	Maintenance Time 1 Due	Tên khác (nguyên văn nguồn): Maintenance Time 1 Due
+protections	Maintenance Time 2 Due	Tên khác (nguyên văn nguồn): Maintenance Time 2 Due
+protections	Maintenance Time 3 Due	Tên khác (nguyên văn nguồn): Maintenance Time 3 Due
+protections	PLC Functions Alarm	Tên khác (nguyên văn nguồn): PLC Functions Alarm
+protections	Phase Asynchrony	Tên khác (nguyên văn nguồn): Phase Asynchrony
+protections	Static Parallel Failure	Tên khác (nguyên văn nguồn): Static Parallel Failure
+protections	Volt. Asynchrony	Tên khác (nguyên văn nguồn): Volt. Asynchrony

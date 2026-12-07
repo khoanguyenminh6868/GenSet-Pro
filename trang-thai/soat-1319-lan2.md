@@ -1,0 +1,8 @@
+- 2026-12-07 ~13:30 UTC: XONG soát độc lập lần 2 PR #1319 (nhánh `bdk-web-a`, đầu `97b27e249c05367e527b1231d2966f0939cffdbf`). Kết luận **ĐẠT**, không có việc phải sửa. Không sửa nhánh, không merge.
+- Gộp thử cục bộ với origin/main `0f4da3f5` (#1321, #1325, #1320, #1323): không xung đột (không push).
+- 4 lỗi lần 1: đã sửa đúng (652 dòng cờ soát lại: 81O/U ra 2 tên, Phase rotation = Sai thứ tự pha, 3 / 3 dòng lưới, bool lặp 68 → 0, 544 / 544 tên cùng nghĩa).
+- Quyết định Khoa: Tên khác + Cảnh báo gập sẵn; "Dừng khẩn: Có" dòng riêng dưới Bảo vệ ở 46 / 46 model; "Emergency Stop" vào dòng đó; dòng tên nguồn giữ.
+- Đo độc lập 256 / 256 model: ba khối cũ giống main; khối mới 0 thiếu / 0 thừa, 0 "Không". 8 model đổi so với trước gộp, đều do dữ liệu main mới; 33 tên mới soát tay đều đúng.
+- Test bản gộp: node 2.562 + 221 + 29 qua, 0 hỏng. Playwright 233 qua; 3 hỏng ở file-transfer, origin/main cũng hỏng ở máy này (môi trường).
+- Báo cáo: `nghiem-thu/soat-1319-lan2.md` (+ `.tsv` 256 model, thư mục `soat-1319-lan2/`).
+- Câu chờ Khoa: không. Việc sau merge: đăng lại bản chuẩn (đổi `web/spec-std.js`).

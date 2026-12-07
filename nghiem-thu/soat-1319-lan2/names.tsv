@@ -1,0 +1,470 @@
+truong	ten_nguon	hien
+alarms	1#ATS Fail Warn	Tên khác (nguyên văn nguồn): 1#ATS Fail Warn
+alarms	2#ATS Fail Warn	Tên khác (nguyên văn nguồn): 2#ATS Fail Warn
+alarms	AC Overvoltage (IEEE C37.2 59)	Máy phát: Quá áp (ANSI 59)
+alarms	AC Undervoltage (IEEE C37.2 27)	Máy phát: Thấp áp (ANSI 27)
+alarms	AIN24 Comm. Fail	Tên khác (nguyên văn nguồn): AIN24 Comm. Fail
+alarms	AIN24 Comm. Failure	Tên khác (nguyên văn nguồn): AIN24 Comm. Failure
+alarms	AIN24 Cylinder Temp. Difference High	Tên khác (nguyên văn nguồn): AIN24 Cylinder Temp. Difference High
+alarms	AIN24 Cylinder Temp. High	Tên khác (nguyên văn nguồn): AIN24 Cylinder Temp. High
+alarms	AIN24 Exhaust Temp. High	Tên khác (nguyên văn nguồn): AIN24 Exhaust Temp. High
+alarms	AIN24 Sensor High	Tên khác (nguyên văn nguồn): AIN24 Sensor High
+alarms	AIN24 Sensor Low	Tên khác (nguyên văn nguồn): AIN24 Sensor Low
+alarms	AIN24 Sensor Open	Tên khác (nguyên văn nguồn): AIN24 Sensor Open
+alarms	AVR Reach Limit	Tên khác (nguyên văn nguồn): AVR Reach Limit
+alarms	Battery High Voltage	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+alarms	Battery Low Voltage	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+alarms	Battery Over Volt Warn	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+alarms	Battery Over Volt	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+alarms	Battery Over Voltage	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+alarms	Battery Under Volt Warn	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+alarms	Battery Under Volt	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+alarms	Battery Under Voltage	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+alarms	Breaker Switch Fail	Tên khác (nguyên văn nguồn): Breaker Switch Fail
+alarms	Charge Alt Fail	Tên khác (nguyên văn nguồn): Charge Alt Fail
+alarms	Charge Alt Failure	Tên khác (nguyên văn nguồn): Charge Alt Failure
+alarms	Charge Alternator Failure	Tên khác (nguyên văn nguồn): Charge Alternator Failure
+alarms	Config. Sensor 1 High	Tên khác (nguyên văn nguồn): Config. Sensor 1 High
+alarms	Config. Sensor 1 Low	Tên khác (nguyên văn nguồn): Config. Sensor 1 Low
+alarms	Config. Sensor 1 Open	Tên khác (nguyên văn nguồn): Config. Sensor 1 Open
+alarms	Config. Sensor 2 High	Tên khác (nguyên văn nguồn): Config. Sensor 2 High
+alarms	Config. Sensor 2 Low	Tên khác (nguyên văn nguồn): Config. Sensor 2 Low
+alarms	Config. Sensor 2 Open	Tên khác (nguyên văn nguồn): Config. Sensor 2 Open
+alarms	Cycle Start Comm. Fail Warning	Tên khác (nguyên văn nguồn): Cycle Start Comm. Fail Warning
+alarms	Cycle Start Comm. Fail	Tên khác (nguyên văn nguồn): Cycle Start Comm. Fail
+alarms	DC Overvoltage (IEEE 37.2 59)	Nguồn phụ: Quá áp nguồn phụ / ắc quy (ANSI 59)
+alarms	DC Undervoltage (IEEE 37.2 27)	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27)
+alarms	DIN16 Comm. Fail	Tên khác (nguyên văn nguồn): DIN16 Comm. Fail
+alarms	DIN16 Comm. Failure	Tên khác (nguyên văn nguồn): DIN16 Comm. Failure
+alarms	DIN16 Input Alarm	Tên khác (nguyên văn nguồn): DIN16 Input Alarm
+alarms	DOUT16 Comm. Fail	Tên khác (nguyên văn nguồn): DOUT16 Comm. Fail
+alarms	DOUT16 Comm. Failure	Tên khác (nguyên văn nguồn): DOUT16 Comm. Failure
+alarms	Digital Input Alarm	Tên khác (nguyên văn nguồn): Digital Input Alarm
+alarms	Digital Input Warn	Tên khác (nguyên văn nguồn): Digital Input Warn
+alarms	Digital Input	Tên khác (nguyên văn nguồn): Digital Input
+alarms	Directional Power (IEEE C37.2 32)	Tên khác (nguyên văn nguồn): Directional Power (IEEE C37.2 32)
+alarms	Door Inhibit Warn	Tên khác (nguyên văn nguồn): Door Inhibit Warn
+alarms	ECU Alarm	Tên khác (nguyên văn nguồn): ECU Alarm
+alarms	ECU Warn	Tên khác (nguyên văn nguồn): ECU Warn
+alarms	Earth Fault	Máy phát: Chạm đất
+alarms	Engine Temp High	Tên khác (nguyên văn nguồn): Engine Temp High
+alarms	Engine Temp Low	Động cơ: Nhiệt độ thấp
+alarms	Fail To Stop	Động cơ: Dừng không thành
+alarms	Fail to Charge	Tên khác (nguyên văn nguồn): Fail to Charge
+alarms	Fail to Stop	Động cơ: Dừng không thành
+alarms	Fail to Sync	Tên khác (nguyên văn nguồn): Fail to Sync
+alarms	Fail to Sync.	Tên khác (nguyên văn nguồn): Fail to Sync.
+alarms	Fail to sync	Tên khác (nguyên văn nguồn): Fail to sync
+alarms	Failed to Charge IN	Tên khác (nguyên văn nguồn): Failed to Charge IN
+alarms	Failed to Charge Warn	Tên khác (nguyên văn nguồn): Failed to Charge Warn
+alarms	Failed to Charge	Tên khác (nguyên văn nguồn): Failed to Charge
+alarms	Failed to Stop Warn	Động cơ: Dừng không thành
+alarms	Failed to Stop	Động cơ: Dừng không thành
+alarms	Flex. Sensor 1 High	Tên khác (nguyên văn nguồn): Flex. Sensor 1 High
+alarms	Flex. Sensor 1 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 1 Low
+alarms	Flex. Sensor 1 Open	Tên khác (nguyên văn nguồn): Flex. Sensor 1 Open
+alarms	Flex. Sensor 1 Wrong	Tên khác (nguyên văn nguồn): Flex. Sensor 1 Wrong
+alarms	Flex. Sensor 2 High	Tên khác (nguyên văn nguồn): Flex. Sensor 2 High
+alarms	Flex. Sensor 2 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 2 Low
+alarms	Flex. Sensor 2 Open	Tên khác (nguyên văn nguồn): Flex. Sensor 2 Open
+alarms	Flexible Sensor 1 High	Tên khác (nguyên văn nguồn): Flexible Sensor 1 High
+alarms	Flexible Sensor 1 Low	Tên khác (nguyên văn nguồn): Flexible Sensor 1 Low
+alarms	Flexible Sensor 1 Open Circuit	Tên khác (nguyên văn nguồn): Flexible Sensor 1 Open Circuit
+alarms	Flexible Sensor 1 Open	Tên khác (nguyên văn nguồn): Flexible Sensor 1 Open
+alarms	Flexible Sensor 2 High	Tên khác (nguyên văn nguồn): Flexible Sensor 2 High
+alarms	Flexible Sensor 2 Low	Tên khác (nguyên văn nguồn): Flexible Sensor 2 Low
+alarms	Flexible Sensor 2 Open	Tên khác (nguyên văn nguồn): Flexible Sensor 2 Open
+alarms	Freq. Error Too High	Tên khác (nguyên văn nguồn): Freq. Error Too High
+alarms	Frequency Relay (IEEE C37.2 81)	Tên khác (nguyên văn nguồn): Frequency Relay (IEEE C37.2 81)
+alarms	Fuel Level Low	Tên khác (nguyên văn nguồn): Fuel Level Low
+alarms	Fuel Level Sensor 2 Open Warn	Tên khác (nguyên văn nguồn): Fuel Level Sensor 2 Open Warn
+alarms	Fuel Level Sensor Open Warn	Tên khác (nguyên văn nguồn): Fuel Level Sensor Open Warn
+alarms	Fuel Level Sensor Open	Tên khác (nguyên văn nguồn): Fuel Level Sensor Open
+alarms	GOV Reach Limit	Tên khác (nguyên văn nguồn): GOV Reach Limit
+alarms	GSM Com Fail	Tên khác (nguyên văn nguồn): GSM Com Fail
+alarms	GSM Comm. Fail	Tên khác (nguyên văn nguồn): GSM Comm. Fail
+alarms	Gen Breaker Alarm	Tên khác (nguyên văn nguồn): Gen Breaker Alarm
+alarms	Gen Loss of Phase	Tên khác (nguyên văn nguồn): Gen Loss of Phase
+alarms	Gen Over Current Warn	Máy phát: Quá dòng
+alarms	Gen Over Current	Máy phát: Quá dòng
+alarms	Gen Over Frequency	Máy phát: Quá tần
+alarms	Gen Over Voltage Warn	Máy phát: Quá áp
+alarms	Gen Over Voltage	Máy phát: Quá áp
+alarms	Gen Phase Sequence Wrong	Máy phát: Sai thứ tự pha
+alarms	Gen Reverse Phase Sequence	Máy phát: Sai thứ tự pha
+alarms	Gen Switch Fail Warn	Tên khác (nguyên văn nguồn): Gen Switch Fail Warn
+alarms	Gen Under Frequency	Máy phát: Thấp tần
+alarms	Gen Under Voltage Warn	Máy phát: Thấp áp
+alarms	Gen Under Voltage	Máy phát: Thấp áp
+alarms	Gen Volt Unbalance	Máy phát: Lệch áp / áp thứ tự nghịch
+alarms	Gen. Loss of Phase	Tên khác (nguyên văn nguồn): Gen. Loss of Phase
+alarms	Gen. Over Current	Máy phát: Quá dòng
+alarms	Gen. Over Frequency	Máy phát: Quá tần
+alarms	Gen. Over Speed	Động cơ: Quá tốc độ
+alarms	Gen. Over Voltage	Máy phát: Quá áp
+alarms	Gen. Reverse Phase	Máy phát: Sai thứ tự pha
+alarms	Gen. Under Frequency	Máy phát: Thấp tần
+alarms	Gen. Under Speed	Động cơ: Thấp tốc độ
+alarms	Gen. Under Voltage	Máy phát: Thấp áp
+alarms	Genset Over Current	Máy phát: Quá dòng
+alarms	Genset Under Voltage	Máy phát: Thấp áp
+alarms	Ground Relay Close Failure	Tên khác (nguyên văn nguồn): Ground Relay Close Failure
+alarms	High Coolant Temperature (IEEE C37.2 26)	Tên khác (nguyên văn nguồn): High Coolant Temperature (IEEE C37.2 26)
+alarms	High Fuel Level (IEEE C37.2 71)	Tên khác (nguyên văn nguồn): High Fuel Level (IEEE C37.2 71)
+alarms	High Temp. Warn	Tên khác (nguyên văn nguồn): High Temp. Warn
+alarms	High Temp. Warning	Tên khác (nguyên văn nguồn): High Temp. Warning
+alarms	High Temp.	Tên khác (nguyên văn nguồn): High Temp.
+alarms	High Temp.1 Warn	Tên khác (nguyên văn nguồn): High Temp.1 Warn
+alarms	High Temp.2 Warn	Tên khác (nguyên văn nguồn): High Temp.2 Warn
+alarms	High Temperature	Tên khác (nguyên văn nguồn): High Temperature
+alarms	IDMT Overcurrent (IEEE C37.2 51)	Máy phát: Quá dòng (ANSI 51)
+alarms	IDMT Short Circuit (IEEE C37.2 51)	Máy phát: Quá dòng (ANSI 51)
+alarms	Input Warn	Tên khác (nguyên văn nguồn): Input Warn
+alarms	Input Warning	Tên khác (nguyên văn nguồn): Input Warning
+alarms	LOW BATTERY VOLTAGE	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+alarms	LOW TEMPERATURE	Động cơ: Nhiệt độ thấp
+alarms	Loss Excitation Fault	Máy phát: Mất kích từ / nhận công suất phản kháng
+alarms	Loss Of Speed Signal Warn	Tên khác (nguyên văn nguồn): Loss Of Speed Signal Warn
+alarms	Loss of Excitation	Máy phát: Mất kích từ / nhận công suất phản kháng
+alarms	Loss of Speed Signal Warn	Tên khác (nguyên văn nguồn): Loss of Speed Signal Warn
+alarms	Loss of Speed Signal	Tên khác (nguyên văn nguồn): Loss of Speed Signal
+alarms	Low Coolant Level	Tên khác (nguyên văn nguồn): Low Coolant Level
+alarms	Low Fuel Level (IEEE C37.2 71)	Tên khác (nguyên văn nguồn): Low Fuel Level (IEEE C37.2 71)
+alarms	Low Fuel Level Warn	Tên khác (nguyên văn nguồn): Low Fuel Level Warn
+alarms	Low Fuel Level	Tên khác (nguyên văn nguồn): Low Fuel Level
+alarms	Low Level Warn	Tên khác (nguyên văn nguồn): Low Level Warn
+alarms	Low Level Warning	Tên khác (nguyên văn nguồn): Low Level Warning
+alarms	Low Level	Tên khác (nguyên văn nguồn): Low Level
+alarms	Low OP Warn	Tên khác (nguyên văn nguồn): Low OP Warn
+alarms	Low Oil Level Warn	Tên khác (nguyên văn nguồn): Low Oil Level Warn
+alarms	Low Oil Pressure 2	Tên khác (nguyên văn nguồn): Low Oil Pressure 2
+alarms	Low Oil Pressure 3	Tên khác (nguyên văn nguồn): Low Oil Pressure 3
+alarms	Low Oil Pressure Warning	Tên khác (nguyên văn nguồn): Low Oil Pressure Warning
+alarms	Low Oil Pressure	Tên khác (nguyên văn nguồn): Low Oil Pressure
+alarms	Low Temp. Warn	Động cơ: Nhiệt độ thấp
+alarms	Low Temp. Warning	Động cơ: Nhiệt độ thấp
+alarms	Low Temp.	Động cơ: Nhiệt độ thấp
+alarms	Low Temperature	Động cơ: Nhiệt độ thấp
+alarms	MAINS PHASE ORDER FAIL	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới
+alarms	MSC Too Few Sets	Tên khác (nguyên văn nguồn): MSC Too Few Sets
+alarms	MSC1 Comm. Failure	Tên khác (nguyên văn nguồn): MSC1 Comm. Failure
+alarms	MSC2 Comm. Failure	Tên khác (nguyên văn nguồn): MSC2 Comm. Failure
+alarms	Mains C/O Alarm	Tên khác (nguyên văn nguồn): Mains C/O Alarm
+alarms	Mains Over Freq	Thanh cái / lưới: Quá tần thanh cái / lưới
+alarms	Mains Over Voltage	Thanh cái / lưới: Quá áp thanh cái / lưới
+alarms	Mains ROCOF	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+alarms	Mains Switch Fail Warn	Tên khác (nguyên văn nguồn): Mains Switch Fail Warn
+alarms	Mains Under Freq	Thanh cái / lưới: Thấp tần thanh cái / lưới
+alarms	Mains Under Voltage	Thanh cái / lưới: Thấp áp thanh cái / lưới
+alarms	Mains Vector Shift	Hoà lưới: Nhảy pha (vector shift)
+alarms	Maintenance Due	Tên khác (nguyên văn nguồn): Maintenance Due
+alarms	Maintenance Time 1 Due	Tên khác (nguyên văn nguồn): Maintenance Time 1 Due
+alarms	Maintenance Time 2 Due	Tên khác (nguyên văn nguồn): Maintenance Time 2 Due
+alarms	Maintenance Time 3 Due	Tên khác (nguyên văn nguồn): Maintenance Time 3 Due
+alarms	Maintenance Time Due	Tên khác (nguyên văn nguồn): Maintenance Time Due
+alarms	Maintenance Time Warn	Tên khác (nguyên văn nguồn): Maintenance Time Warn
+alarms	Negative Sequence Current	Máy phát: Lệch dòng / dòng thứ tự nghịch
+alarms	Oil Pressure Low	Tên khác (nguyên văn nguồn): Oil Pressure Low
+alarms	Oil Pressure Open Circuit	Tên khác (nguyên văn nguồn): Oil Pressure Open Circuit
+alarms	Oil Pressure Sensor Open Circuit	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Open Circuit
+alarms	Oil Pressure Sensor Open Warn	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Open Warn
+alarms	Oil Pressure Sensor Open	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Open
+alarms	Oil Pressure Sensor Wrong	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Wrong
+alarms	Over Current Warn	Máy phát: Quá dòng
+alarms	Over Current	Máy phát: Quá dòng
+alarms	Over Frequency Warn	Máy phát: Quá tần
+alarms	Over Power Warn	Máy phát: Quá tải
+alarms	Over Power	Máy phát: Quá tải
+alarms	Over Speed Warn	Động cơ: Quá tốc độ
+alarms	Over Speed	Động cơ: Quá tốc độ
+alarms	Over Voltage Wan	Máy phát: Quá áp
+alarms	Over Voltage	Máy phát: Quá áp
+alarms	Overspeed Device (IEEE C37.2 12)	Động cơ: Quá tốc độ (ANSI 12)
+alarms	PLC Function Alarm	Tên khác (nguyên văn nguồn): PLC Function Alarm
+alarms	Phase-Balance (IEEE C37.2 46)	Máy phát: Lệch dòng / dòng thứ tự nghịch (ANSI 46)
+alarms	Pile Under Voltage Warn	Tên khác (nguyên văn nguồn): Pile Under Voltage Warn
+alarms	Power Factor Low	Tên khác (nguyên văn nguồn): Power Factor Low
+alarms	Reverse Power	Máy phát: Công suất ngược
+alarms	Room Temp. High Warn	Tên khác (nguyên văn nguồn): Room Temp. High Warn
+alarms	SGE02-4G Comm. Fail	Tên khác (nguyên văn nguồn): SGE02-4G Comm. Fail
+alarms	STOP FAIL	Động cơ: Dừng không thành
+alarms	Switch Fail Warn	Tên khác (nguyên văn nguồn): Switch Fail Warn
+alarms	Switch Failure	Tên khác (nguyên văn nguồn): Switch Failure
+alarms	THD High	Tên khác (nguyên văn nguồn): THD High
+alarms	Temp. Sensor 1 Open Warn	Tên khác (nguyên văn nguồn): Temp. Sensor 1 Open Warn
+alarms	Temp. Sensor Open Circuit	Tên khác (nguyên văn nguồn): Temp. Sensor Open Circuit
+alarms	Temp. Sensor Open	Tên khác (nguyên văn nguồn): Temp. Sensor Open
+alarms	Temperature Sensor Open Circuit	Tên khác (nguyên văn nguồn): Temperature Sensor Open Circuit
+alarms	Transfer Fail Warn	Tên khác (nguyên văn nguồn): Transfer Fail Warn
+alarms	Unbalanced Current	Máy phát: Lệch dòng / dòng thứ tự nghịch
+alarms	Under Frequency Warn	Máy phát: Thấp tần
+alarms	Under Frequency	Máy phát: Thấp tần
+alarms	Under Speed Warn	Động cơ: Thấp tốc độ
+alarms	Under Speed	Động cơ: Thấp tốc độ
+alarms	Under Voltage Warn	Máy phát: Thấp áp
+alarms	Under Voltage	Máy phát: Thấp áp
+alarms	Underspeed Device (IEEE C37.2 14)	Động cơ: Thấp tốc độ (ANSI 14)
+protections	AC Overvoltage (IEEE C37.2 59)	Máy phát: Quá áp (ANSI 59)
+protections	AC Undervoltage (IEEE C37.2 27)	Máy phát: Thấp áp (ANSI 27)
+protections	AIN16-M02 Comm. Fail	Tên khác (nguyên văn nguồn): AIN16-M02 Comm. Fail
+protections	AIN16-M02 Sensor Open	Tên khác (nguyên văn nguồn): AIN16-M02 Sensor Open
+protections	AIN24 Comm. Fail	Tên khác (nguyên văn nguồn): AIN24 Comm. Fail
+protections	AIN24 Comm. Failure	Tên khác (nguyên văn nguồn): AIN24 Comm. Failure
+protections	AIN24 Cylinder Temp. High	Tên khác (nguyên văn nguồn): AIN24 Cylinder Temp. High
+protections	AIN24 Exhaust Temp. High	Tên khác (nguyên văn nguồn): AIN24 Exhaust Temp. High
+protections	AIN24 Sensor High	Tên khác (nguyên văn nguồn): AIN24 Sensor High
+protections	AIN24 Sensor Low	Tên khác (nguyên văn nguồn): AIN24 Sensor Low
+protections	AIN24 Sensor Open	Tên khác (nguyên văn nguồn): AIN24 Sensor Open
+protections	AIN8 Comm. Fail	Tên khác (nguyên văn nguồn): AIN8 Comm. Fail
+protections	AIN8 Comm. Failure	Tên khác (nguyên văn nguồn): AIN8 Comm. Failure
+protections	AIN8 Sensor High	Tên khác (nguyên văn nguồn): AIN8 Sensor High
+protections	AIN8 Sensor Low	Tên khác (nguyên văn nguồn): AIN8 Sensor Low
+protections	AIN8 Sensor Open	Tên khác (nguyên văn nguồn): AIN8 Sensor Open
+protections	Aux Battery Under Voltage (ANSI 27X)	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27X)
+protections	Aux High Temp Alarm	Tên khác (nguyên văn nguồn): Aux High Temp Alarm
+protections	Aux Low OP Alarm	Tên khác (nguyên văn nguồn): Aux Low OP Alarm
+protections	Aux Over Voltage (ANSI 59X)	Nguồn phụ: Quá áp nguồn phụ / ắc quy (ANSI 59X)
+protections	Aux Overvoltage (ANSI 59X)	Nguồn phụ: Quá áp nguồn phụ / ắc quy (ANSI 59X)
+protections	Battery Over Volt	Nguồn phụ: Quá áp nguồn phụ / ắc quy
+protections	Battery Under Volt	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+protections	Battery Under Voltage	Nguồn phụ: Thấp áp nguồn phụ / ắc quy
+protections	Breaker failure (ANSI 50BF)	Máy phát: Hỏng máy cắt (ANSI 50BF)
+protections	Bus Error	Tên khác (nguyên văn nguồn): Bus Error
+protections	Bus Phase Seq Wrong	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới
+protections	Bus Phase Sequence Wrong	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới
+protections	Bus Phase Sequence	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới
+protections	Busbar/mains over-frequency (ANSI 81O)	Thanh cái / lưới: Quá tần thanh cái / lưới (ANSI 81O)
+protections	Busbar/mains over-voltage (ANSI 59P)	Thanh cái / lưới: Quá áp thanh cái / lưới (ANSI 59P)
+protections	Busbar/mains under-frequency (ANSI 81U)	Thanh cái / lưới: Thấp tần thanh cái / lưới (ANSI 81U)
+protections	Busbar/mains under-voltage (ANSI 27P)	Thanh cái / lưới: Thấp áp thanh cái / lưới (ANSI 27P)
+protections	Charge Alternator Failure	Tên khác (nguyên văn nguồn): Charge Alternator Failure
+protections	Config. Sensor 1 High	Tên khác (nguyên văn nguồn): Config. Sensor 1 High
+protections	Config. Sensor 1 Low	Tên khác (nguyên văn nguồn): Config. Sensor 1 Low
+protections	Config. Sensor 1 Open Circuit	Tên khác (nguyên văn nguồn): Config. Sensor 1 Open Circuit
+protections	Config. Sensor 2 High	Tên khác (nguyên văn nguồn): Config. Sensor 2 High
+protections	Config. Sensor 2 Low	Tên khác (nguyên văn nguồn): Config. Sensor 2 Low
+protections	Config. Sensor 2 Open	Tên khác (nguyên văn nguồn): Config. Sensor 2 Open
+protections	Current unbalance (ANSI 46)	Máy phát: Lệch dòng / dòng thứ tự nghịch (ANSI 46)
+protections	DIN16 Comm. Fail	Tên khác (nguyên văn nguồn): DIN16 Comm. Fail
+protections	DIN16 Comm. Failure	Tên khác (nguyên văn nguồn): DIN16 Comm. Failure
+protections	DIN16 Input Alarm	Tên khác (nguyên văn nguồn): DIN16 Input Alarm
+protections	DOUT16 Comm. Fail	Tên khác (nguyên văn nguồn): DOUT16 Comm. Fail
+protections	Detonation Alarm	Tên khác (nguyên văn nguồn): Detonation Alarm
+protections	Detonation Shutdown	Tên khác (nguyên văn nguồn): Detonation Shutdown
+protections	Digital Input Alarm	Tên khác (nguyên văn nguồn): Digital Input Alarm
+protections	Digital Input Port	Tên khác (nguyên văn nguồn): Digital Input Port
+protections	Digital Input Ports	Tên khác (nguyên văn nguồn): Digital Input Ports
+protections	Digital Input	Tên khác (nguyên văn nguồn): Digital Input
+protections	Directional over-current (ANSI 67)	Máy phát: Quá dòng có hướng (ANSI 67)
+protections	ECU Alarm	Tên khác (nguyên văn nguồn): ECU Alarm
+protections	ECU Com Fail	Tên khác (nguyên văn nguồn): ECU Com Fail
+protections	ECU Comm. Fail	Tên khác (nguyên văn nguồn): ECU Comm. Fail
+protections	ECU Comm. Failure	Tên khác (nguyên văn nguồn): ECU Comm. Failure
+protections	ECU Fail	Tên khác (nguyên văn nguồn): ECU Fail
+protections	ECU Shutdown	Tên khác (nguyên văn nguồn): ECU Shutdown
+protections	ECU shutdown	Tên khác (nguyên văn nguồn): ECU shutdown
+protections	EXCESS POWER	Máy phát: Quá tải
+protections	Earth Fault	Máy phát: Chạm đất
+protections	Earth fault (ANSI 50G)	Máy phát: Chạm đất (ANSI 50G)
+protections	Emergency Stop	[Dừng khẩn] : Có
+protections	Engine Temp High	Tên khác (nguyên văn nguồn): Engine Temp High
+protections	Engine Temp Low	Động cơ: Nhiệt độ thấp
+protections	Engine overspeed and underspeed (ANSI 12 & 14)	Động cơ: Quá tốc độ (ANSI 12) + Động cơ: Thấp tốc độ (ANSI 14)
+protections	Excitation loss (ANSI 40)	Máy phát: Mất kích từ / nhận công suất phản kháng (ANSI 40)
+protections	Fail To Start	Động cơ: Khởi động không thành
+protections	Fail to Start	Động cơ: Khởi động không thành
+protections	Fail to Sync.	Tên khác (nguyên văn nguồn): Fail to Sync.
+protections	Failed to Start	Động cơ: Khởi động không thành
+protections	Fast over-current (ANSI 50P)	Máy phát: Quá dòng (ANSI 50P / 50TD / 50V)
+protections	Fast over-current (Short circuit) (ANSI 50P)	Máy phát: Quá dòng (ANSI 50P / 50V / 51)
+protections	Flex. Sensor 1 High	Tên khác (nguyên văn nguồn): Flex. Sensor 1 High
+protections	Flex. Sensor 1 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 1 Low
+protections	Flex. Sensor 1 Open	Tên khác (nguyên văn nguồn): Flex. Sensor 1 Open
+protections	Flex. Sensor 2 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 2 Low
+protections	Flex. Sensor 3 Low	Tên khác (nguyên văn nguồn): Flex. Sensor 3 Low
+protections	Flexible Sensor 1 High	Tên khác (nguyên văn nguồn): Flexible Sensor 1 High
+protections	Flexible Sensor 1 Low	Tên khác (nguyên văn nguồn): Flexible Sensor 1 Low
+protections	Flexible Sensor 1 Open Circuit	Tên khác (nguyên văn nguồn): Flexible Sensor 1 Open Circuit
+protections	Flexible Sensor 1 Open	Tên khác (nguyên văn nguồn): Flexible Sensor 1 Open
+protections	Flexible Sensor 2 High	Tên khác (nguyên văn nguồn): Flexible Sensor 2 High
+protections	Flexible Sensor 2 Low	Tên khác (nguyên văn nguồn): Flexible Sensor 2 Low
+protections	Flexible Sensor 2 Open	Tên khác (nguyên văn nguồn): Flexible Sensor 2 Open
+protections	Freq. Asynchrony	Tên khác (nguyên văn nguồn): Freq. Asynchrony
+protections	Frequency Relay (IEEE C37.2 81)	Tên khác (nguyên văn nguồn): Frequency Relay (IEEE C37.2 81)
+protections	Fuel Level Low	Tên khác (nguyên văn nguồn): Fuel Level Low
+protections	Fuel Level Sensor Open Shutdown	Tên khác (nguyên văn nguồn): Fuel Level Sensor Open Shutdown
+protections	Fuel Level Sensor Open	Tên khác (nguyên văn nguồn): Fuel Level Sensor Open
+protections	Gas Leak Shutdown	Tên khác (nguyên văn nguồn): Gas Leak Shutdown
+protections	Gas Leakage Alarm	Tên khác (nguyên văn nguồn): Gas Leakage Alarm
+protections	Gen C/O Alarm	Tên khác (nguyên văn nguồn): Gen C/O Alarm
+protections	Gen Close Failure	Tên khác (nguyên văn nguồn): Gen Close Failure
+protections	Gen Loss of Phase	Tên khác (nguyên văn nguồn): Gen Loss of Phase
+protections	Gen Open Failure	Tên khác (nguyên văn nguồn): Gen Open Failure
+protections	Gen Over Current Shutdown	Máy phát: Quá dòng
+protections	Gen Over Current	Máy phát: Quá dòng
+protections	Gen Over Frequency Shutdown	Máy phát: Quá tần
+protections	Gen Over Frequency	Máy phát: Quá tần
+protections	Gen Over Voltage Shutdown	Máy phát: Quá áp
+protections	Gen Over Voltage	Máy phát: Quá áp
+protections	Gen Phase Seq Wrong	Máy phát: Sai thứ tự pha
+protections	Gen Phase Sequence Wrong	Máy phát: Sai thứ tự pha
+protections	Gen Reverse Phase	Máy phát: Sai thứ tự pha
+protections	Gen Under Frequency Shutdown	Máy phát: Thấp tần
+protections	Gen Under Frequency	Máy phát: Thấp tần
+protections	Gen Under Voltage Shutdown	Máy phát: Thấp áp
+protections	Gen Under Voltage	Máy phát: Thấp áp
+protections	Gen Volt Unbalance	Máy phát: Lệch áp / áp thứ tự nghịch
+protections	Gen. Over Current	Máy phát: Quá dòng
+protections	Gen. Over Voltage	Máy phát: Quá áp
+protections	Gen. Under Voltage	Máy phát: Thấp áp
+protections	Generator overcurrent (ANSI 50)	Máy phát: Quá dòng (ANSI 50 / 51)
+protections	Genset Failed	Tên khác (nguyên văn nguồn): Genset Failed
+protections	Genset Under Voltage	Máy phát: Thấp áp
+protections	Ground Relay Close Failure	Tên khác (nguyên văn nguồn): Ground Relay Close Failure
+protections	High Coolant Temperature (IEEE C37.2 26)	Tên khác (nguyên văn nguồn): High Coolant Temperature (IEEE C37.2 26)
+protections	High Temp. 1 Shutdown	Tên khác (nguyên văn nguồn): High Temp. 1 Shutdown
+protections	High Temp. 2	Tên khác (nguyên văn nguồn): High Temp. 2
+protections	High Temp. Shutdown	Tên khác (nguyên văn nguồn): High Temp. Shutdown
+protections	High Temp.	Tên khác (nguyên văn nguồn): High Temp.
+protections	High Temperature 2	Tên khác (nguyên văn nguồn): High Temperature 2
+protections	High Temperature	Tên khác (nguyên văn nguồn): High Temperature
+protections	High auxiliary supply (ANSI 59DC)	Nguồn phụ: Quá áp nguồn phụ / ắc quy (ANSI 59DC)
+protections	IEC/IEEE inverse time over-current (ANSI 51)	Máy phát: Quá dòng (ANSI 50P / 50V / 51)
+protections	Input Alarm Shutdown	Tên khác (nguyên văn nguồn): Input Alarm Shutdown
+protections	Input Shutdown	Tên khác (nguyên văn nguồn): Input Shutdown
+protections	Input Trip and Stop	Tên khác (nguyên văn nguồn): Input Trip and Stop
+protections	Input Trip	Tên khác (nguyên văn nguồn): Input Trip
+protections	Inverse time earth over-current (ANSI 50G)	Máy phát: Chạm đất (ANSI 50G / 50N / 51N)
+protections	Inverse time neutral over-current (ANSI 50N)	Máy phát: Chạm đất (ANSI 50G / 50N / 51N)
+protections	Loss Excitation Fault	Máy phát: Mất kích từ / nhận công suất phản kháng
+protections	Loss of Excitation	Máy phát: Mất kích từ / nhận công suất phản kháng
+protections	Loss of Speed Signal	Tên khác (nguyên văn nguồn): Loss of Speed Signal
+protections	Low Coolant Level	Tên khác (nguyên văn nguồn): Low Coolant Level
+protections	Low Fuel Level 2	Tên khác (nguyên văn nguồn): Low Fuel Level 2
+protections	Low Fuel Level 3	Tên khác (nguyên văn nguồn): Low Fuel Level 3
+protections	Low Fuel Level Shutdown	Tên khác (nguyên văn nguồn): Low Fuel Level Shutdown
+protections	Low Fuel Level	Tên khác (nguyên văn nguồn): Low Fuel Level
+protections	Low Level Shutdown	Tên khác (nguyên văn nguồn): Low Level Shutdown
+protections	Low OP Shutdown	Tên khác (nguyên văn nguồn): Low OP Shutdown
+protections	Low Oil Pressure 2	Tên khác (nguyên văn nguồn): Low Oil Pressure 2
+protections	Low Oil Pressure Shutdown	Tên khác (nguyên văn nguồn): Low Oil Pressure Shutdown
+protections	Low Oil Pressure	Tên khác (nguyên văn nguồn): Low Oil Pressure
+protections	Low Pressure 2 Shutdown	Tên khác (nguyên văn nguồn): Low Pressure 2 Shutdown
+protections	Low Pressure 3	Tên khác (nguyên văn nguồn): Low Pressure 3
+protections	Low Water Level	Tên khác (nguyên văn nguồn): Low Water Level
+protections	Low auxiliary supply (ANSI 27DC)	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27DC)
+protections	MSC ID Error	Tên khác (nguyên văn nguồn): MSC ID Error
+protections	MSC Mains Decoupling	Tên khác (nguyên văn nguồn): MSC Mains Decoupling
+protections	MSC Too Few Sets	Tên khác (nguyên văn nguồn): MSC Too Few Sets
+protections	Mains C/O Alarm	Tên khác (nguyên văn nguồn): Mains C/O Alarm
+protections	Mains Over Freq	Thanh cái / lưới: Quá tần thanh cái / lưới
+protections	Mains Over Freq.	Thanh cái / lưới: Quá tần thanh cái / lưới
+protections	Mains Over Voltage	Thanh cái / lưới: Quá áp thanh cái / lưới
+protections	Mains Protection: Over/under frequency (ANSI 81O/U)	Thanh cái / lưới: Thấp tần thanh cái / lưới (ANSI 81U) + Thanh cái / lưới: Quá tần thanh cái / lưới (ANSI 81O)
+protections	Mains Protection: Phase Sequence (ANSI 47)	Thanh cái / lưới: Sai thứ tự pha thanh cái / lưới (ANSI 47)
+protections	Mains Protection: Phase shift (ANSI 78)	Hoà lưới: Nhảy pha (vector shift) (ANSI 78)
+protections	Mains ROCOF	Hoà lưới: Tốc độ biến thiên tần số (ROCOF)
+protections	Mains Under Freq	Thanh cái / lưới: Thấp tần thanh cái / lưới
+protections	Mains Under Freq.	Thanh cái / lưới: Thấp tần thanh cái / lưới
+protections	Mains Under Voltage	Thanh cái / lưới: Thấp áp thanh cái / lưới
+protections	Mains Vector Shift	Hoà lưới: Nhảy pha (vector shift)
+protections	Maintenance Due	Tên khác (nguyên văn nguồn): Maintenance Due
+protections	Maintenance Time 1 Due	Tên khác (nguyên văn nguồn): Maintenance Time 1 Due
+protections	Maintenance Time 2 Due	Tên khác (nguyên văn nguồn): Maintenance Time 2 Due
+protections	Maintenance Time 3 Due	Tên khác (nguyên văn nguồn): Maintenance Time 3 Due
+protections	Maintenance Time Due	Tên khác (nguyên văn nguồn): Maintenance Time Due
+protections	Maintenance Time Shutdown	Tên khác (nguyên văn nguồn): Maintenance Time Shutdown
+protections	Negative Sequence Current	Máy phát: Lệch dòng / dòng thứ tự nghịch
+protections	Negative sequence voltage (ANSI 47)	Máy phát: Lệch áp / áp thứ tự nghịch (ANSI 47)
+protections	Neutral inverse time over-current (4th CT) (ANSI 51N)	Máy phát: Chạm đất (ANSI 50G / 50N / 51N)
+protections	OVERLOAD	Máy phát: Quá tải
+protections	Oil Pressure Low	Tên khác (nguyên văn nguồn): Oil Pressure Low
+protections	Oil Pressure Open Circuit	Tên khác (nguyên văn nguồn): Oil Pressure Open Circuit
+protections	Oil Pressure Sensor Open Circuit	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Open Circuit
+protections	Oil Pressure Sensor Open Shutdown	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Open Shutdown
+protections	Oil Pressure Sensor Open	Tên khác (nguyên văn nguồn): Oil Pressure Sensor Open
+protections	Over Current Fault	Máy phát: Quá dòng
+protections	Over Current	Máy phát: Quá dòng
+protections	Over Frequency Shutdown	Máy phát: Quá tần
+protections	Over Frequency	Máy phát: Quá tần
+protections	Over Power Shutdown	Máy phát: Quá tải
+protections	Over Power	Máy phát: Quá tải
+protections	Over Speed Shutdown	Động cơ: Quá tốc độ
+protections	Over Speed	Động cơ: Quá tốc độ
+protections	Over Voltage	Máy phát: Quá áp
+protections	Over-current (ANSI 50TD)	Máy phát: Quá dòng (ANSI 50TD)
+protections	Over-current (ANSI 51)	Máy phát: Quá dòng (ANSI 50P / 50V / 51)
+protections	Over-excitation or var export (ANSI 32FV)	Máy phát: Quá kích từ / phát công suất phản kháng (ANSI 32FV)
+protections	Over-frequency (ANSI 81O)	Máy phát: Quá tần (ANSI 81O)
+protections	Over-frequency (according to IEC 60255-181) (ANSI 81O)	Máy phát: Quá tần (ANSI 81O)
+protections	Over-speed (ANSI 12)	Động cơ: Quá tốc độ (ANSI 12)
+protections	Over-voltage (ANSI 59)	Máy phát: Quá áp (ANSI 59)
+protections	Over-voltage (according to IEC 60255-127) (ANSI 59P)	Máy phát: Quá áp (ANSI 59P)
+protections	Over/under frequency (ANSI 81 O/U)	Máy phát: Thấp tần (ANSI 81U) + Máy phát: Quá tần (ANSI 81O)
+protections	Over/under voltage (ANSI 27/59)	Máy phát: Thấp áp (ANSI 27) + Máy phát: Quá áp (ANSI 59)
+protections	Overcurrent (ANSI 50/50TD)	Máy phát: Quá dòng (ANSI 50 / 50TD / 51)
+protections	Overcurrent (IDMT) (ANSI 51)	Máy phát: Quá dòng (ANSI 50 / 51)
+protections	Overcurrent IDMT (ANSI 51)	Máy phát: Quá dòng (ANSI 50 / 50TD / 51)
+protections	Overfrequaency (ANSI 81O)	Máy phát: Quá tần (ANSI 81O)
+protections	Overfrequency (ANSI 81H)	Máy phát: Quá tần (ANSI 81H)
+protections	Overfrequency (ANSI 81O)	Máy phát: Quá tần (ANSI 81O)
+protections	Overload (ANSI 32)	Máy phát: Quá tải (ANSI 32)
+protections	Overload (ANSI 32F)	Máy phát: Quá tải (ANSI 32F)
+protections	Overload (real power) (ANSI 32P)	Máy phát: Quá tải (ANSI 32P)
+protections	Overload(real power) (ANSI 32P)	Máy phát: Quá tải (ANSI 32P)
+protections	Overspeed (ANSI 12)	Động cơ: Quá tốc độ (ANSI 12)
+protections	Overspeed Device (IEEE C37.2 12)	Động cơ: Quá tốc độ (ANSI 12)
+protections	Overvoltage (ANSI 59)	Máy phát: Quá áp (ANSI 59)
+protections	PLC Function Alarm	Tên khác (nguyên văn nguồn): PLC Function Alarm
+protections	PLC Functions Alarm	Tên khác (nguyên văn nguồn): PLC Functions Alarm
+protections	Phase Asynchrony	Tên khác (nguyên văn nguồn): Phase Asynchrony
+protections	Phase Sequence (IEEE C37.2 47)	Máy phát: Sai thứ tự pha (ANSI 47)
+protections	Phase over current with voltage restraint (ANSI 51V)	Máy phát: Quá dòng (ANSI 51V)
+protections	Phase rotation (ANSI 47)	Máy phát: Sai thứ tự pha (ANSI 47)
+protections	Phase sequence error (ANSI 47)	Máy phát: Sai thứ tự pha (ANSI 47)
+protections	Power Factor Low	Tên khác (nguyên văn nguồn): Power Factor Low
+protections	ROCOF (ANSI 81R)	Hoà lưới: Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)
+protections	ROCOF df/dt (ANSI 81R)	Hoà lưới: Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)
+protections	Reverse Power (ANSI 32R)	Máy phát: Công suất ngược (ANSI 32R)
+protections	Reverse Power Shutdown	Máy phát: Công suất ngược
+protections	Reverse Power	Máy phát: Công suất ngược
+protections	Reverse power (ANSI 32R)	Máy phát: Công suất ngược (ANSI 32R)
+protections	START FAIL	Động cơ: Khởi động không thành
+protections	Static Parallel Failure	Tên khác (nguyên văn nguồn): Static Parallel Failure
+protections	THD High	Tên khác (nguyên văn nguồn): THD High
+protections	Temp. Sensor 1 Open Shutdown	Tên khác (nguyên văn nguồn): Temp. Sensor 1 Open Shutdown
+protections	Temp. Sensor 2 Open	Tên khác (nguyên văn nguồn): Temp. Sensor 2 Open
+protections	Temp. Sensor Open	Tên khác (nguyên văn nguồn): Temp. Sensor Open
+protections	Temperature (ANSI 49T)	Máy phát: Nhiệt độ (giám sát nhiệt) (ANSI 49T)
+protections	Temperature Sensor Open Circuit	Tên khác (nguyên văn nguồn): Temperature Sensor Open Circuit
+protections	Temperature monitoring (ANSI 49T)	Máy phát: Nhiệt độ (giám sát nhiệt) (ANSI 49T)
+protections	Unbalanced Current	Máy phát: Lệch dòng / dòng thứ tự nghịch
+protections	Unbalanced current (ANSI 46)	Máy phát: Lệch dòng / dòng thứ tự nghịch (ANSI 46)
+protections	Unbalanced load (ANSI 46)	Máy phát: Lệch dòng / dòng thứ tự nghịch (ANSI 46)
+protections	Unbalanced voltage (ANSI 47)	Máy phát: Lệch áp / áp thứ tự nghịch (ANSI 47)
+protections	Under Frequency Shutdown	Máy phát: Thấp tần
+protections	Under Frequency	Máy phát: Thấp tần
+protections	Under Speed Shutdown	Động cơ: Thấp tốc độ
+protections	Under Speed	Động cơ: Thấp tốc độ
+protections	Under Voltage	Máy phát: Thấp áp
+protections	Under-excitation or var import (ANSI 32RV)	Máy phát: Mất kích từ / nhận công suất phản kháng (ANSI 32RV)
+protections	Under-frequency (ANSI 81U)	Máy phát: Thấp tần (ANSI 81U)
+protections	Under-frequency (according to IEC 60255-181) (ANSI 81U)	Máy phát: Thấp tần (ANSI 81U)
+protections	Under-speed (ANSI 14)	Động cơ: Thấp tốc độ (ANSI 14)
+protections	Under-voltage (ANSI 27P)	Máy phát: Thấp áp (ANSI 27P)
+protections	Under-voltage (according to IEC 60255-127) (ANSI 27P)	Máy phát: Thấp áp (ANSI 27P)
+protections	Undercurrent (ANSI 37)	Máy phát: Thấp dòng (ANSI 37)
+protections	Underfrequency (ANSI 81L)	Máy phát: Thấp tần (ANSI 81L)
+protections	Underfrequency (ANSI 81U)	Máy phát: Thấp tần (ANSI 81U)
+protections	Underspeed (ANSI 14)	Động cơ: Thấp tốc độ (ANSI 14)
+protections	Undervoltage (ANSI 27)	Máy phát: Thấp áp (ANSI 27)
+protections	Undervoltage (IEEE C37.2 27DC)	Nguồn phụ: Thấp áp nguồn phụ / ắc quy (ANSI 27DC)
+protections	Vector shift (ANSI 78)	Hoà lưới: Nhảy pha (vector shift) (ANSI 78)
+protections	Volt Bus Error	Tên khác (nguyên văn nguồn): Volt Bus Error
+protections	Volt. Asynchrony	Tên khác (nguyên văn nguồn): Volt. Asynchrony
+protections	Voltage dependent over-current (ANSI 50V)	Máy phát: Quá dòng (ANSI 50P / 50TD / 50V)
+protections	Voltage unbalance (ANSI 47)	Máy phát: Lệch áp / áp thứ tự nghịch (ANSI 47)
+protections	Voltage unbalance / Negative sequence voltage (ANSI 47)	Máy phát: Lệch áp / áp thứ tự nghịch (ANSI 47)
+protections	Voltage unbalance/Negative sequence voltage (ANSI 47)	Máy phát: Lệch áp / áp thứ tự nghịch (ANSI 47)
+protections	Voltage-dependent over-current (ANSI 50V)	Máy phát: Quá dòng (ANSI 50P / 50V / 51)
+protections	Voltage-restrained time overcurrent (ANSI 51V)	Máy phát: Quá dòng (ANSI 50 / 50TD / 51 / 51V)
