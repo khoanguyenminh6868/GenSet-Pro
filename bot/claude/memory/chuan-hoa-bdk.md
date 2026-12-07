@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-07T12:47:22.738Z
+  modified: 2026-12-07T12:54:30.533Z
 ---
 
 Tách từ [[chuan-hoa-datasheet]] ngày 07/12/2026. Nguyên văn đầy đủ: `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -16,6 +16,7 @@ Tách từ [[chuan-hoa-datasheet]] ngày 07/12/2026. Nguyên văn đầy đủ: 
 - Khoa 03/12 ~03:35Z: #1318 merge phần đã đúng; 131 mục đề mục TRIP / TRIP AND STOP chưa đọc (SmartGen 1005, 1011; nhảy số; "1#ATS") + model đọc thiếu so anh em (EASYGEN3200, HGM6110U / 6110UC / 6120U) làm PR RIÊNG sau. DSE "High / Low Fuel Level (IEEE C37.2 71)" TÍNH là bảo vệ động cơ.
 - Model anh em HGM410 / HGM9610 / HGM7120N bị `controllerSheetFacts` gắn mục của HGM420 / HGM9620 / HGM7110N: sửa config-bot → đo top 30 (Khoa 03/12 "note lại làm ở phiên sau"; 07/12 B: EASYGEN3200 sửa `controllerSheetFacts` cùng HGM410 / 9610 / 7120N).
 - Khoa 07/12 ~11:40Z (#1321): A áp luật "bảng có chú thích" cho BLOCK / SAFETY / WARNING (PR sau). Bốn model: sửa HGM9420LT (tiêu đề gạch dưới), sửa hẹp GC315 (16 giá trị datasheet riêng), loại cellular_sms của LT (mô-đun ngoài), tìm datasheet GC400 trên meccalte.com.
+- Khoa 07/12 ~12:50Z: GC400 tải trên máy Windows (proxy cloud chặn meccalte.com); tờ DSE hai cột (6010/20, 4610/20, 7210/20) mở việc riêng (sau #1324 / #1326); bỏ ngoại lệ woodward 1003 của #1321 ở PR dọn sau khi #1324 (sửa gốc controllerSheetFacts) merge.
 - Khoa 25/11 (ca BĐK, giữ nguyên ý): HGM9510 nhiệt độ làm việc lấy bản tài liệu MỚI (−40~+70 °C, ngoại lệ tường minh, không thành luật "bản mới thắng"); EASYGEN1800 reverse power / earth fault, HGM9310 / HGM9320 CAN để trống; AGC4 `max_sets` ghi cả ba (32 / 127 / 254) kèm điều kiện.
 
 ## Màn Thông số BĐK

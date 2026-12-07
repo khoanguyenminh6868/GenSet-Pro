@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b49d0d88-7eb5-4bd3-b8c8-395854537175
-  modified: 2026-12-07T12:46:54.526Z
+  modified: 2026-12-07T12:54:28.323Z
 ---
 
 Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và cả động cơ, đầu phát, bộ điều khiển. Ngoại lệ TỪNG CA (NCC, model, bảng) không ghi ở đây: tra nguyên văn ở `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md` và `ROW_EXCEPTIONS` / `suppliers/CLAUDE.md` / `web/CLAUDE.md`. BĐK: [[chuan-hoa-bdk]]. Giao việc: [[orchestrator-delegate-by-model]].
@@ -15,7 +15,7 @@ Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và c�
 - Bản chuẩn do workflow sinh, đăng BẢNG RIÊNG `spec_std` của Supabase (không realtime, không trigger nhật ký, không commit tệp sinh vào git); git giữ bảng gốc + code đọc (Khoa 24/11). Merge bộ đọc là `spec_std` tự đăng lại.
 - Bộ trường bám bộ mã yêu cầu HSMT `suppliers/reqcodes.mjs`. Thêm TRƯỜNG mới phải trình Khoa; chỉ nối thêm khoá / nhãn cho trường ĐÃ duyệt thì không cần trình (Khoa 24/11 "Làm như đề xuất, không cần trình").
 - Khoa 25/11: trường có trong bộ chuẩn mà chưa đọc thì thêm bộ đọc và lấy lại data ("Thêm các thông số chưa có vào, và lấy lại data").
-- Khoa 01/12: màn Thông số theo bản chuẩn làm SONG SONG với việc bật cờ Gợi ý, mỗi nhóm số một PR. Thứ tự màn (02/12): 5 nhóm động cơ (xong) → định mức đầu phát → bộ điều khiển. Bật cờ `GENBID_STD_ENGINE` thật: chỉ khi Khoa quyết.
+- Khoa 01/12: màn Thông số theo bản chuẩn làm SONG SONG với việc bật cờ Gợi ý, mỗi nhóm số một PR. Thứ tự màn (02/12): 5 nhóm động cơ (xong) → định mức đầu phát → bộ điều khiển. Bật cờ `GENBID_STD_ENGINE`: Khoa 07/12 "sao ko bỏ trong config cho nhanh … ok" → cờ MẶC ĐỊNH BẬT trong mã, đặt biến `=0` để tắt khẩn (một chỗ cho cả máy Windows lẫn sandbox; PR có đo top 30 tắt ↔ bật).
 - Em được chạy lệnh CHỈ ĐỌC từ máy bằng token bot để kiểm dữ liệu web thật (Khoa 02/12/2026).
 
 ## Trường
