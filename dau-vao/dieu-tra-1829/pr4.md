@@ -25,7 +25,7 @@ Khoa 07/12/2026 ("làm 4", điều tra IB2600601829 — `nghiem-thu/dieu-tra-IB2
 
 - **Đo lại trên đầu nhánh cd4ec0bc** (cùng bidhist, cùng main fd86da63): 920 giống hệt, 48 chỉ đổi thứ tự, **27 có dòng ra / vào** — đúng 30 lượt trên trừ 3 lượt 6M31G1000/5. So 594ec588 ↔ cd4ec0bc: chỉ 3 lượt đó đổi (cgm 6M31G1000/5 về như main), 990 giống hệt, 2 chỉ đổi thứ tự. Còn lại: 17 (+8 điểm), 6 (loại đúng theo xi lanh), 4 (8M21G660/5, chờ Khoa).
 
-- 8M21G660/5: đã `dropspec` ở 02a3437d (luật chung tờ hãng). Đang đo lại top 30 trên 02a3437d; kỳ vọng 23 lượt (17 + 6).
+- **Đo lại trên đầu nhánh 02a3437d** (sau `dropspec` 8M21, cùng bidhist / main fd86da63): 923 giống hệt, 49 chỉ đổi thứ tự, **23 có dòng ra / vào** = 17 (+8 điểm) + 6 (loại đúng theo xi lanh), đều đúng. So cd4ec0bc ↔ 02a3437d: chỉ 4 lượt 8M21 đổi (dòng 8M21G660/5 của kaihua / ade ra lại, dòng của main vào lại), 991 giống hệt.
 
 PR đụng dữ liệu danh mục → để nháp, chờ điều phối soát.
 
