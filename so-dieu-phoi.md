@@ -4,27 +4,23 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 12:10Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 12:45Z UTC)
 
-main = dea3adde (#1321 đã merge; Supplier publish trên dea3adde kiểm lần dò sau).
+main = 0f4da3f5 (vừa merge #1320 = 2aef679f, #1323 = 0f4da3f5; #1325 phiên khác = df3271fd). Supplier publish trên dea3adde: thành công; sau 0f4da3f5 kiểm lần dò sau.
 
 PR MỞ:
-- #1319 (màn BĐK web): đang sửa, `session_011tAj4QdCyinyQVTu7FDHB2` → soát lại cloud → merge + Supplier publish → PR nhỏ đổi nhãn nhóm "Thông số bộ điều khiển" → C chấm BĐK HSMT theo `nghiem-thu/ctl-hsmt-de-xuat.md`.
-- #1320 K2: soát ĐẠT, chờ đo 21 `session_011tAj4Pyw8mw46po8RAJpB2`.
-- #1322 chưa chuẩn 43: soát ĐẠT, chờ đo 22 `session_011tAj4R7a39fyPg1qRTw61W`. #1320 và #1322 cùng `catalog.js`: merge một, PR kia update-branch + CI.
-- #1323 cổng bỏ NCC incomplete (4cbe783f; chỉ `std-engine.mjs`, cờ tắt không đổi): soát `session_011tAj4P7Lr7bKPaJPaGcA8V`; đạt → merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật; N1 Khoa đã chấp nhận).
+- #1322 chưa chuẩn 43: soát ĐẠT, đo 22 = 0 đổi (tự đếm khớp). Đã update-branch sau #1320 → CI xanh → merge.
+- #1319 (màn BĐK web, đầu 97b27e24): soát lần 2 `session_011tAj4MnSm7KsnNNgSyez4k` → đạt thì update-branch + merge + Supplier publish → PR nhãn nhóm "Thông số bộ điều khiển" → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
+- #1324 ctl-sheet-facts (d9b8da10): soát `session_011tAj4RmDT8C41vityAvu2Z` + đo 23 `session_011tAj4Q7jSDjpmcGhs6XQ2b` → merge + Supplier publish.
+- #1326 bộ đọc D (64a59642): phiên làm `session_011tAj4Qtw1zWDmethEJzQgn` đang sửa 1 dòng suppliers/CLAUDE.md (đã cho phép); soát `session_011tAj4No9CqJkHzU5hX3KXo` → merge + Supplier publish. GC400: proxy cloud chặn meccalte.com → điều phối tải trên máy Windows.
 
-- #1325 (gỡ lớp bọc phân tích, sửa `genbid-sync.js` + config-bot + bộ nhớ): của PHIÊN KHÁC (worktree `wt-unwrap-analysis`), không phải điều phối; Stop hook báo genbid-sync.js khác main tới khi #1325 merge.
+Hàng chờ: sau #1322 → giao PR changchai n2002 công suất + model tổ máy lệch cột. #1323 đã merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật) + câu soát-1323: lọc incomplete ở modelFacts (đề xuất A, PR riêng). Câu ctl-sheet-facts chờ Khoa: tờ DSE hai cột (6010/20, 4610/20, 7210/20) việc riêng? bỏ ngoại lệ woodward của #1321 ở PR dọn?
 
-Phiên đang làm PR: ctl-sheet-facts `session_011tAj4QeufAsSxwzGCqQRSJ` (EASYGEN3200 + HGM410/9610/7120N → soát + ĐO TOP 30); bộ đọc D `session_011tAj4Qtw1zWDmethEJzQgn` (luật chú thích BLOCK/SAFETY/WARNING + HGM9420LT + GC315 + loại cellular_sms LT + tìm GC400 → soát).
+DỌN BỘ NHỚ (Khoa 07/12 duyệt): sub agent trên máy đang làm (worktree `wt-don-bo-nho`, nhánh `don-bo-nho`, sao lưu `genbid-work\luu-tru\memory-2026-12-07\`) → PR nháp → điều phối xem → merge. Trong lúc đó KHÔNG sửa tệp bộ nhớ.
 
-Hàng chờ sau merge: sau #1320 + #1322 → PR changchai n2002 công suất + model tổ máy lệch cột; sau #1319 → PR nhãn nhóm rồi C chấm BĐK HSMT; sau #1323 → bật cờ.
+Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
-Repo đã PRIVATE 07/12 (Khoa). DỌN BỘ NHỚ (Khoa 07/12 duyệt theo báo cáo rà của sub agent: gộp luật trùng, xoá mục cũ / đã trả lời, chuyển trạng thái / số đo / bẫy code ra khỏi bộ nhớ, tách dòng dài; 217 → ~100–115 KB): CHỜ #1325 (phiên khác, sửa cả bộ nhớ) merge → sub agent trên máy làm từng tệp trong worktree từ origin/main, Backup sau mỗi tệp; gộp luôn vào PR bộ nhớ cuối đợt.
-
-Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần). PR bộ nhớ cuối đợt: CHƯA làm (Backup trong worktree từ origin/main mới nhất).
-
-Lịch dò: send_later 12:38Z. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
+Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
 
 ## VIỆC MỞ KHÁC
 
