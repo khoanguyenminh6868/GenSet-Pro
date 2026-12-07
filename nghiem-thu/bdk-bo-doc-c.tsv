@@ -1,0 +1,207 @@
+loai	model	truong	gia_tri	ncc	n	dong	de_muc	soat	dong_nguon
+cap-moi	HGM6110U	alarms	Fail To Stop	smartgen	1002	268	5.1 WARNINGS (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	| 3 | Fail To Stop
+cap-moi	HGM6110UC	alarms	Fail To Stop	smartgen	1002	268	5.1 WARNINGS (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	| 3 | Fail To Stop
+cap-moi	HGM6120U	alarms	Fail To Stop	smartgen	1002	268	5.1 WARNINGS (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	| 3 | Fail To Stop
+cap-moi	HGM6110U	alarms	Low Fuel Level	smartgen	1002	270	5.1 WARNINGS (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	| 4 | Low Fuel Level
+cap-moi	HGM6110UC	alarms	Low Fuel Level	smartgen	1002	270	5.1 WARNINGS (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	| 4 | Low Fuel Level
+cap-moi	HGM6120U	alarms	Low Fuel Level	smartgen	1002	270	5.1 WARNINGS (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	| 4 | Low Fuel Level
+cap-moi	EASYGEN3200	protections	Engine overspeed and underspeed (ANSI 12 & 14)	woodward	1003	83	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Engine overspeed and underspeed (ANSI 12 & 14).
+cap-moi	EASYGEN3200	protections	Unbalanced load (ANSI 46)	woodward	1003	90	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Unbalanced load (ANSI 46)
+cap-moi	EASYGEN3200	protections	Phase rotation (ANSI 47)	woodward	1003	91	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Phase rotation (ANSI 47)
+cap-moi	EASYGEN3200	protections	Phase over current with voltage restraint (ANSI 51V)	woodward	1003	94	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Phase over current with voltage restraint | (ANSI 51V)
+cap-moi	EASYGEN3200	protections	Over/under voltage (ANSI 27/59)	woodward	1003	97	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Over/under voltage (ANSI 27/59)
+cap-moi	EASYGEN3200	protections	Over/under frequency (ANSI 81 O/U)	woodward	1003	98	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Over/under frequency (ANSI 81 O/U)
+cap-moi	EASYGEN3200	protections	Mains Protection: Phase shift (ANSI 78)	woodward	1003	101	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Phase shift (ANSI 78)
+cap-moi	EASYGEN3200	protections	Mains Protection: Phase Sequence (ANSI 47)	woodward	1003	102	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Phase Sequence (ANSI 47)
+cap-moi	EASYGEN3200	protections	Mains Protection: Over/under frequency (ANSI 81O/U)	woodward	1003	103	Engine/Generator/Mains Protection (tờ chung, SHARED_ALARM_SHEETS)	dung (cùng dòng / giá trị model anh em đã có)	|  | Over/under frequency (ANSI 81O/U)
+cap-moi	HGM9510N	protections	Volt. Asynchrony	smartgen	1005	924	5.6 TRIP ALARMS	dung	| 34 | Volt. Asynchrony
+cap-moi	HGM9530N	protections	Volt. Asynchrony	smartgen	1005	924	5.6 TRIP ALARMS	dung	| 34 | Volt. Asynchrony
+cap-moi	HGM9510N	protections	Freq. Asynchrony	smartgen	1005	929	5.6 TRIP ALARMS	dung	| 35 | Freq. Asynchrony
+cap-moi	HGM9530N	protections	Freq. Asynchrony	smartgen	1005	929	5.6 TRIP ALARMS	dung	| 35 | Freq. Asynchrony
+cap-moi	HGM9510N	protections	Phase Asynchrony	smartgen	1005	932	5.6 TRIP ALARMS	dung	| 36 | Phase Asynchrony
+cap-moi	HGM9530N	protections	Phase Asynchrony	smartgen	1005	932	5.6 TRIP ALARMS	dung	| 36 | Phase Asynchrony
+cap-moi	HGM9510N	protections	Gen Close Failure	smartgen	1005	935	5.6 TRIP ALARMS	dung	| 37 | Gen Close Failure
+cap-moi	HGM9530N	protections	Gen Close Failure	smartgen	1005	935	5.6 TRIP ALARMS	dung	| 37 | Gen Close Failure
+cap-moi	HGM9510N	protections	Gen Open Failure	smartgen	1005	938	5.6 TRIP ALARMS	dung	| 38 | Gen Open Failure
+cap-moi	HGM9530N	protections	Gen Open Failure	smartgen	1005	938	5.6 TRIP ALARMS	dung	| 38 | Gen Open Failure
+cap-moi	HGM9510N	protections	MSC Too Few Sets	smartgen	1005	940	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire
+cap-moi	HGM9530N	protections	MSC Too Few Sets	smartgen	1005	940	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire
+cap-moi	HGM9510N	protections	Maintenance Due	smartgen	1005	941	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 40 | Maintenance Due
+cap-moi	HGM9530N	protections	Maintenance Due	smartgen	1005	941	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 40 | Maintenance Due
+cap-moi	HGM9510N	protections	Digital Input Alarm	smartgen	1005	942	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 41 | Digital Input Alarm
+cap-moi	HGM9530N	protections	Digital Input Alarm	smartgen	1005	942	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 41 | Digital Input Alarm
+cap-moi	HGM9510N	protections	PLC Function Alarm	smartgen	1005	943	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 42 | PLC Function Alarm
+cap-moi	HGM9530N	protections	PLC Function Alarm	smartgen	1005	943	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 42 | PLC Function Alarm
+cap-moi	HGM9510N	protections	DIN16 Comm. Failure	smartgen	1005	944	5.6 TRIP ALARMS	dung	| 43 | DIN16 Comm. Failure
+cap-moi	HGM9530N	protections	DIN16 Comm. Failure	smartgen	1005	944	5.6 TRIP ALARMS	dung	| 43 | DIN16 Comm. Failure
+cap-moi	HGM9510N	protections	DIN16 Input Alarm	smartgen	1005	945	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 44 | DIN16 Input Alarm
+cap-moi	HGM9530N	protections	DIN16 Input Alarm	smartgen	1005	945	5.6 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 44 | DIN16 Input Alarm
+cap-moi	HGM9510N	protections	AIN24 Comm. Failure	smartgen	1005	947	5.6 TRIP ALARMS	dung	| 46 | AIN24 Comm. Failure
+cap-moi	HGM9530N	protections	AIN24 Comm. Failure	smartgen	1005	947	5.6 TRIP ALARMS	dung	| 46 | AIN24 Comm. Failure
+cap-moi	HGM9510N	protections	AIN24 Sensor Open	smartgen	1005	951	5.6 TRIP ALARMS	dung	| 50 | AIN24 Sensor Open
+cap-moi	HGM9530N	protections	AIN24 Sensor Open	smartgen	1005	951	5.6 TRIP ALARMS	dung	| 50 | AIN24 Sensor Open
+cap-moi	HGM9510N	protections	AIN24 Sensor High	smartgen	1005	952	5.6 TRIP ALARMS	dung	| 51 | AIN24 Sensor High
+cap-moi	HGM9530N	protections	AIN24 Sensor High	smartgen	1005	952	5.6 TRIP ALARMS	dung	| 51 | AIN24 Sensor High
+cap-moi	HGM9510N	protections	AIN24 Sensor Low	smartgen	1005	953	5.6 TRIP ALARMS	dung	| 52 | AIN24 Sensor Low
+cap-moi	HGM9530N	protections	AIN24 Sensor Low	smartgen	1005	953	5.6 TRIP ALARMS	dung	| 52 | AIN24 Sensor Low
+cap-moi	HGM9510N	protections	AIN8 Comm. Failure	smartgen	1005	954	5.6 TRIP ALARMS	dung	| 53 | AIN8 Comm. Failure
+cap-moi	HGM9530N	protections	AIN8 Comm. Failure	smartgen	1005	954	5.6 TRIP ALARMS	dung	| 53 | AIN8 Comm. Failure
+cap-moi	HGM9510N	protections	AIN8 Sensor Open	smartgen	1005	955	5.6 TRIP ALARMS	dung	| 54 | AIN8 Sensor Open
+cap-moi	HGM9530N	protections	AIN8 Sensor Open	smartgen	1005	955	5.6 TRIP ALARMS	dung	| 54 | AIN8 Sensor Open
+cap-moi	HGM9510N	protections	AIN8 Sensor High	smartgen	1005	956	5.6 TRIP ALARMS	dung	| 55 | AIN8 Sensor High
+cap-moi	HGM9530N	protections	AIN8 Sensor High	smartgen	1005	956	5.6 TRIP ALARMS	dung	| 55 | AIN8 Sensor High
+cap-moi	HGM9510N	protections	AIN8 Sensor Low	smartgen	1005	957	5.6 TRIP ALARMS	dung	| 56 | AIN8 Sensor Low
+cap-moi	HGM9530N	protections	AIN8 Sensor Low	smartgen	1005	957	5.6 TRIP ALARMS	dung	| 56 | AIN8 Sensor Low
+cap-moi	HGM9510N	protections	Power Factor Low	smartgen	1005	958	5.6 TRIP ALARMS	dung	| 57 | Power Factor Low
+cap-moi	HGM9530N	protections	Power Factor Low	smartgen	1005	958	5.6 TRIP ALARMS	dung	| 57 | Power Factor Low
+cap-moi	HGM9510N	protections	THD High	smartgen	1005	959	5.6 TRIP ALARMS	dung	| 58 | THD High
+cap-moi	HGM9530N	protections	THD High	smartgen	1005	959	5.6 TRIP ALARMS	dung	| 58 | THD High
+cap-moi	HGM9510N	protections	Gen Volt Unbalance	smartgen	1005	960	5.6 TRIP ALARMS	dung	| 59 | Gen Volt Unbalance
+cap-moi	HGM9530N	protections	Gen Volt Unbalance	smartgen	1005	960	5.6 TRIP ALARMS	dung	| 59 | Gen Volt Unbalance
+cap-moi	HGM9510N	protections	Mains Over Freq.	smartgen	1005	972	5.7 TRIP AND STOP ALARM	dung	| 34 | Mains Over Freq.
+cap-moi	HGM9530N	protections	Mains Over Freq.	smartgen	1005	972	5.7 TRIP AND STOP ALARM	dung	| 34 | Mains Over Freq.
+cap-moi	HGM9510N	protections	Mains Under Freq.	smartgen	1005	975	5.7 TRIP AND STOP ALARM	dung	| 35 | Mains Under Freq.
+cap-moi	HGM9530N	protections	Mains Under Freq.	smartgen	1005	975	5.7 TRIP AND STOP ALARM	dung	| 35 | Mains Under Freq.
+cap-moi	HGM9510N	protections	Mains Over Voltage	smartgen	1005	977	5.7 TRIP AND STOP ALARM	dung	| 36 | Mains Over Voltage
+cap-moi	HGM9530N	protections	Mains Over Voltage	smartgen	1005	977	5.7 TRIP AND STOP ALARM	dung	| 36 | Mains Over Voltage
+cap-moi	HGM9510N	protections	Mains Under Voltage	smartgen	1005	979	5.7 TRIP AND STOP ALARM	dung	| 37 | Mains Under Voltage
+cap-moi	HGM9530N	protections	Mains Under Voltage	smartgen	1005	979	5.7 TRIP AND STOP ALARM	dung	| 37 | Mains Under Voltage
+cap-moi	HGM9510N	protections	Mains ROCOF	smartgen	1005	981	5.7 TRIP AND STOP ALARM	dung	| 38 | Mains | ROCOF | issue an alarm signal.
+cap-moi	HGM9530N	protections	Mains ROCOF	smartgen	1005	981	5.7 TRIP AND STOP ALARM	dung	| 38 | Mains | ROCOF | issue an alarm signal.
+cap-moi	HGM9510N	protections	Mains Vector Shift	smartgen	1005	984	5.7 TRIP AND STOP ALARM	dung	| 39 | Mains | Vector Shift | set limit, it shall issue an alarm signal.
+cap-moi	HGM9530N	protections	Mains Vector Shift	smartgen	1005	984	5.7 TRIP AND STOP ALARM	dung	| 39 | Mains | Vector Shift | set limit, it shall issue an alarm signal.
+cap-moi	HGM9510N	protections	MSC Too Few Sets	smartgen	1005	986	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 40 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire
+cap-moi	HGM9530N	protections	MSC Too Few Sets	smartgen	1005	986	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 40 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire
+cap-moi	HGM9510N	protections	Maintenance Due	smartgen	1005	987	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 41 | Maintenance Due
+cap-moi	HGM9530N	protections	Maintenance Due	smartgen	1005	987	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 41 | Maintenance Due
+cap-moi	HGM9510N	protections	Digital Input Alarm	smartgen	1005	988	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 42 | Digital Input Alarm
+cap-moi	HGM9530N	protections	Digital Input Alarm	smartgen	1005	988	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 42 | Digital Input Alarm
+cap-moi	HGM9510N	protections	PLC Function Alarm	smartgen	1005	989	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 43 | PLC Function Alarm
+cap-moi	HGM9530N	protections	PLC Function Alarm	smartgen	1005	989	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 43 | PLC Function Alarm
+cap-moi	HGM9510N	protections	DIN16 Comm. Failure	smartgen	1005	990	5.7 TRIP AND STOP ALARM	dung	| 44 | DIN16 Comm. Failure
+cap-moi	HGM9530N	protections	DIN16 Comm. Failure	smartgen	1005	990	5.7 TRIP AND STOP ALARM	dung	| 44 | DIN16 Comm. Failure
+cap-moi	HGM9510N	protections	DIN16 Input Alarm	smartgen	1005	991	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 45 | DIN16 Input Alarm
+cap-moi	HGM9530N	protections	DIN16 Input Alarm	smartgen	1005	991	5.7 TRIP AND STOP ALARM	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 45 | DIN16 Input Alarm
+cap-moi	HGM9510N	protections	AIN24 Comm. Failure	smartgen	1005	993	5.7 TRIP AND STOP ALARM	dung	| 47 | AIN24 Comm. Failure
+cap-moi	HGM9530N	protections	AIN24 Comm. Failure	smartgen	1005	993	5.7 TRIP AND STOP ALARM	dung	| 47 | AIN24 Comm. Failure
+cap-moi	HGM9510N	protections	AIN24 Sensor Open	smartgen	1005	996	5.7 TRIP AND STOP ALARM	dung	| 51 | AIN24 Sensor Open
+cap-moi	HGM9530N	protections	AIN24 Sensor Open	smartgen	1005	996	5.7 TRIP AND STOP ALARM	dung	| 51 | AIN24 Sensor Open
+cap-moi	HGM9510N	protections	AIN24 Sensor High	smartgen	1005	997	5.7 TRIP AND STOP ALARM	dung	| 52 | AIN24 Sensor High
+cap-moi	HGM9530N	protections	AIN24 Sensor High	smartgen	1005	997	5.7 TRIP AND STOP ALARM	dung	| 52 | AIN24 Sensor High
+cap-moi	HGM9510N	protections	AIN24 Sensor Low	smartgen	1005	998	5.7 TRIP AND STOP ALARM	dung	| 53 | AIN24 Sensor Low
+cap-moi	HGM9530N	protections	AIN24 Sensor Low	smartgen	1005	998	5.7 TRIP AND STOP ALARM	dung	| 53 | AIN24 Sensor Low
+cap-moi	HGM9510N	protections	AIN8 Comm. Failure	smartgen	1005	999	5.7 TRIP AND STOP ALARM	dung	| 54 | AIN8 Comm. Failure
+cap-moi	HGM9530N	protections	AIN8 Comm. Failure	smartgen	1005	999	5.7 TRIP AND STOP ALARM	dung	| 54 | AIN8 Comm. Failure
+cap-moi	HGM9510N	protections	AIN8 Sensor Open	smartgen	1005	1000	5.7 TRIP AND STOP ALARM	dung	| 55 | AIN8 Sensor Open
+cap-moi	HGM9530N	protections	AIN8 Sensor Open	smartgen	1005	1000	5.7 TRIP AND STOP ALARM	dung	| 55 | AIN8 Sensor Open
+cap-moi	HGM9510N	protections	AIN8 Sensor High	smartgen	1005	1001	5.7 TRIP AND STOP ALARM	dung	| 56 | AIN8 Sensor High
+cap-moi	HGM9530N	protections	AIN8 Sensor High	smartgen	1005	1001	5.7 TRIP AND STOP ALARM	dung	| 56 | AIN8 Sensor High
+cap-moi	HGM9510N	protections	AIN8 Sensor Low	smartgen	1005	1002	5.7 TRIP AND STOP ALARM	dung	| 57 | AIN8 Sensor Low
+cap-moi	HGM9530N	protections	AIN8 Sensor Low	smartgen	1005	1002	5.7 TRIP AND STOP ALARM	dung	| 57 | AIN8 Sensor Low
+cap-moi	HGM9510N	protections	Power Factor Low	smartgen	1005	1003	5.7 TRIP AND STOP ALARM	dung	| 58 | Power Factor Low
+cap-moi	HGM9530N	protections	Power Factor Low	smartgen	1005	1003	5.7 TRIP AND STOP ALARM	dung	| 58 | Power Factor Low
+cap-moi	HGM9510N	protections	THD High	smartgen	1005	1004	5.7 TRIP AND STOP ALARM	dung	| 59 | THD High
+cap-moi	HGM9530N	protections	THD High	smartgen	1005	1004	5.7 TRIP AND STOP ALARM	dung	| 59 | THD High
+cap-moi	HGM9510N	protections	Gen Volt Unbalance	smartgen	1005	1005	5.7 TRIP AND STOP ALARM	dung	| 60 | Gen Volt Unbalance
+cap-moi	HGM9530N	protections	Gen Volt Unbalance	smartgen	1005	1005	5.7 TRIP AND STOP ALARM	dung	| 60 | Gen Volt Unbalance
+cap-moi	HGM9510N	protections	MSC Mains Decoupling	smartgen	1005	1007	5.7 TRIP AND STOP ALARM	dung	| 61 | MSC Mains Decoupling
+cap-moi	HGM9530N	protections	MSC Mains Decoupling	smartgen	1005	1007	5.7 TRIP AND STOP ALARM	dung	| 61 | MSC Mains Decoupling
+cap-moi	HGM9510N	protections	Ground Relay Close Failure	smartgen	1005	1008	5.7 TRIP AND STOP ALARM	dung	| 62 | Ground Relay Close When the controller detects that ground relay close failure, that is, | Failure | breaker close input is inactive after ground relay close outputs, and
+cap-moi	HGM9530N	protections	Ground Relay Close Failure	smartgen	1005	1008	5.7 TRIP AND STOP ALARM	dung	| 62 | Ground Relay Close When the controller detects that ground relay close failure, that is, | Failure | breaker close input is inactive after ground relay close outputs, and
+cap-moi	HGM9510N	protections	Static Parallel Failure	smartgen	1005	1014	5.7 TRIP AND STOP ALARM	dung	| 64 | Static Parallel Failure
+cap-moi	HGM9530N	protections	Static Parallel Failure	smartgen	1005	1014	5.7 TRIP AND STOP ALARM	dung	| 64 | Static Parallel Failure
+cap-moi	HGM4020T	alarms	1#ATS Fail Warn	smartgen	1009	473	5.1 WARNINGS (tên 1#ATS)	dung	| 22 | 1#ATS Fail Warn
+cap-moi	HGM4020T	alarms	2#ATS Fail Warn	smartgen	1009	476	5.1 WARNINGS (tên 1#ATS)	dung	| 23 | 2#ATS Fail Warn
+cap-moi	HGM9420N	protections	Flex. Sensor 2 Low	smartgen	1011	1161	6.3 TRIP ALARMS	dung	| 30 | Flex. Sensor 2 Low
+cap-moi	HGM9420N	protections	Flex. Sensor 3 Low	smartgen	1011	1162	6.3 TRIP ALARMS	dung	| 34 | Flex. Sensor 3 Low
+cap-moi	HGM9420N	protections	Charge Alternator Failure	smartgen	1011	1163	6.3 TRIP ALARMS	dung	| 35 | Charge Alternator | Failure | value is below the preset limit, it shall issue an alarm signal.
+cap-moi	HGM9420N	protections	Battery Over Volt	smartgen	1011	1165	6.3 TRIP ALARMS	dung	| 36 | Battery Over Volt
+cap-moi	HGM9420N	protections	Battery Under Volt	smartgen	1011	1166	6.3 TRIP ALARMS	dung	| 37 | Battery Under Volt
+cap-moi	HGM9420N	protections	Fail to Sync.	smartgen	1011	1168	6.3 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 38 | Fail to Sync.
+cap-moi	HGM9420N	protections	Gen C/O Alarm	smartgen	1011	1171	6.3 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 39 | Gen C/O Alarm
+cap-moi	HGM9420N	protections	Mains C/O Alarm	smartgen	1011	1174	6.3 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 40 | Mains C/O Alarm
+cap-moi	HGM9420N	protections	Maintenance Time 1 Due	smartgen	1011	1176	6.3 TRIP ALARMS	dung	| 41 | Maintenance Time 1 | maintenance 1 countdown A or maintenance 1 countdown B, or | Due | maintenance 1 countdown is 0, controller will initiate an alarm signal.
+cap-moi	HGM9420N	protections	Maintenance Time 2 Due	smartgen	1011	1180	6.3 TRIP ALARMS	dung	| 42 | Maintenance Time 2 | maintenance 2 countdown A or maintenance 2 countdown B, or | Due | maintenance 2 countdown is 0, controller will initiate an alarm signal.
+cap-moi	HGM9420N	protections	Maintenance Time 3 Due	smartgen	1011	1183	6.3 TRIP ALARMS	dung	| 43 | Maintenance Time 3 | maintenance 3 countdown A or maintenance 3 countdown B, or | Due | maintenance 3 countdown is 0, controller will initiate an alarm signal.
+cap-moi	HGM9420N	protections	Digital Input Alarm	smartgen	1011	1185	6.3 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 44 | Digital Input Alarm
+cap-moi	HGM9420N	protections	PLC Functions Alarm	smartgen	1011	1187	6.3 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 45 | PLC Functions Alarm
+cap-moi	HGM9420N	protections	DIN16 Comm. Fail	smartgen	1011	1189	6.3 TRIP ALARMS	dung	| 46 | DIN16 Comm. Fail | receive the communication data of DIN16, it will initiate an alarm signal.
+cap-moi	HGM9420N	protections	DIN16 Input Alarm	smartgen	1011	1190	6.3 TRIP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 47 | DIN16 Input Alarm
+cap-moi	HGM9420N	protections	DOUT16 Comm. Fail	smartgen	1011	1191	6.3 TRIP ALARMS	dung	| 48 | DOUT16 Comm. Fail | When DOUT16 communication is enabled and the controller cannot
+cap-moi	HGM9420N	protections	AIN24 Comm. Fail	smartgen	1011	1193	6.3 TRIP ALARMS	dung	| 49 | AIN24 Comm. Fail | receive the communication data of AIN24 module, it will initiate an
+cap-moi	HGM9420N	protections	AIN24 Cylinder Temp. High	smartgen	1011	1194	6.3 TRIP ALARMS	dung	| AIN24 Cylinder Temp. | When this is enabled and the controller detects cylinder temperature | 50 | High
+cap-moi	HGM9420N	protections	AIN24 Sensor Open	smartgen	1011	1200	6.3 TRIP ALARMS	dung	| 53 | AIN24 Sensor Open
+cap-moi	HGM9420N	protections	AIN24 Sensor High	smartgen	1011	1201	6.3 TRIP ALARMS	dung	| 54 | AIN24 Sensor High
+cap-moi	HGM9420N	protections	AIN24 Sensor Low	smartgen	1011	1203	6.3 TRIP ALARMS	dung	| 55 | AIN24 Sensor Low
+cap-moi	HGM9420N	protections	Power Factor Low	smartgen	1011	1204	6.3 TRIP ALARMS	dung	| 56 | Power Factor Low
+cap-moi	HGM9420N	protections	THD High	smartgen	1011	1206	6.3 TRIP ALARMS	dung	| 57 | THD High
+cap-moi	HGM9420N	protections	Gen Volt Unbalance	smartgen	1011	1208	6.3 TRIP ALARMS	dung	| 58 | Gen Volt Unbalance
+cap-moi	HGM9420N	protections	AIN16-M02 Comm. Fail	smartgen	1011	1210	6.3 TRIP ALARMS	dung	| 59 | AIN16-M02 Comm. Fail | communication data of AIN16-M02 module, controller issues an alarm
+cap-moi	HGM9420N	protections	AIN8 Comm. Fail	smartgen	1011	1214	6.3 TRIP ALARMS	dung	| 63 | AIN8 Comm. Fail
+cap-moi	HGM9420N	protections	AIN8 Sensor Open	smartgen	1011	1215	6.3 TRIP ALARMS	dung	| 64 | AIN8 Sensor Open
+cap-moi	HGM9420N	protections	AIN8 Sensor High	smartgen	1011	1216	6.3 TRIP ALARMS	dung	| 65 | AIN8 Sensor High
+cap-moi	HGM9420N	protections	AIN8 Sensor Low	smartgen	1011	1217	6.3 TRIP ALARMS	dung	| 66 | AIN8 Sensor Low
+cap-moi	HGM9420N	protections	Digital Input Alarm	smartgen	1011	1225	6.4 TRIP AND STOP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 41 | Digital Input Alarm
+cap-moi	HGM9420N	protections	PLC Functions Alarm	smartgen	1011	1226	6.4 TRIP AND STOP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 42 | PLC Functions Alarm
+cap-moi	HGM9420N	protections	DIN16 Comm. Fail	smartgen	1011	1227	6.4 TRIP AND STOP ALARMS	dung	| 43 | DIN16 Comm. Fail | receive the communication data of DIN16, it will initiate an alarm signal.
+cap-moi	HGM9420N	protections	DIN16 Input Alarm	smartgen	1011	1228	6.4 TRIP AND STOP ALARMS	dung-nghi-ngo (tên chung, như 282 cặp của #1318)	| 44 | DIN16 Input Alarm
+cap-moi	HGM9420N	protections	DOUT16 Comm. Fail	smartgen	1011	1229	6.4 TRIP AND STOP ALARMS	dung	| 45 | DOUT16 Comm. Fail
+cap-moi	HGM9420N	protections	AIN24 Exhaust Temp. High	smartgen	1011	1235	6.4 TRIP AND STOP ALARMS	dung	| 48 | AIN24 | Exhaust Temp. | When this is enabled and the controller detects exhaust temperature | High | has exceeded the pre-set value, it will initiate an alarm signal.
+cap-moi	HGM9420N	protections	AIN24 Sensor Open	smartgen	1011	1239	6.4 TRIP AND STOP ALARMS	dung	| 50 | AIN24 Sensor Open
+cap-moi	HGM9420N	protections	AIN24 Sensor High	smartgen	1011	1240	6.4 TRIP AND STOP ALARMS	dung	| 51 | AIN24 Sensor High
+cap-moi	HGM9420N	protections	AIN24 Sensor Low	smartgen	1011	1241	6.4 TRIP AND STOP ALARMS	dung	| 52 | AIN24 Sensor Low
+cap-moi	HGM9420N	protections	Power Factor Low	smartgen	1011	1243	6.4 TRIP AND STOP ALARMS	dung	| 53 | Power Factor Low
+cap-moi	HGM9420N	protections	THD High	smartgen	1011	1245	6.4 TRIP AND STOP ALARMS	dung	| 54 | THD High
+cap-moi	HGM9420N	protections	Gen Volt Unbalance	smartgen	1011	1246	6.4 TRIP AND STOP ALARMS	dung	| 55 | Gen Volt Unbalance
+cap-moi	HGM9420N	protections	AIN16-M02 Comm. Fail	smartgen	1011	1247	6.4 TRIP AND STOP ALARMS	dung	| 56 | AIN16-M02 | Comm. Fail | communication data of AIN16-M02 module, controller issues an alarm
+cap-moi	HGM9420N	protections	AIN8 Comm. Fail	smartgen	1011	1253	6.4 TRIP AND STOP ALARMS	dung	| 60 | AIN8 | Comm. Fail | communication data, it will issue alarm signal;
+cap-moi	HGM9420N	protections	AIN8 Sensor Open	smartgen	1011	1255	6.4 TRIP AND STOP ALARMS	dung	| 61 | AIN8 | Sensor Open | When controller detects sensor open, it issues alarm signal;
+cap-moi	HGM9420N	protections	AIN8 Sensor High	smartgen	1011	1257	6.4 TRIP AND STOP ALARMS	dung	| 62 | AIN8 | Sensor High | When sensor type selects temp sensor and pressure sensor, it is
+cap-moi	HGM9420N	protections	AIN8 Sensor Low	smartgen	1011	1259	6.4 TRIP AND STOP ALARMS	dung	| 63 | AIN8 Sensor Low
+cap-moi	HGM9420N	protections	Gen Reverse Phase	smartgen	1011	1300	6.5 SHUTDOWN ALARMS (đuôi sau nhảy số)	dung-nghi-ngo (cảnh báo cùng tờ ghi 'Gen Reverse Phase Sequence'; nguồn dòng này chỉ 3 chữ)	| 42 | Gen Reverse Phase
+cap-moi	HGM9420N	protections	Gen Loss of Phase	smartgen	1011	1304	6.5 SHUTDOWN ALARMS (đuôi sau nhảy số)	dung	| 43 | Gen Loss of Phase | Gen loss of phase is enabled, it is detected when 3P4W or 2P3W phase
+cap-moi	HGM9420N	protections	DIN16 Comm. Fail	smartgen	1011	1305	6.5 SHUTDOWN ALARMS (đuôi sau nhảy số)	dung	| 46 | DIN16 Comm. Fail
+cap-moi	HGM9420N	protections	AIN24 Comm. Fail	smartgen	1011	1306	6.5 SHUTDOWN ALARMS (đuôi sau nhảy số)	dung	| 49 | AIN24 Comm. Fail
+cap-moi	HGM9420N	protections	AIN16-M02 Sensor Open	smartgen	1011	1307	6.5 SHUTDOWN ALARMS (đuôi sau nhảy số)	dung	| 60 | AIN16-M02 | Sensor | When controller detects sensor is open, controller issues an alarm | Open | signal;
+doi-dong-nguon	HGM9510N	protections	AIN24 Comm. Failure	smartgen	1005	947	TRIP (trước: SHUTDOWN dòng 1092)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 46 | AIN24 Comm. Failure
+doi-dong-nguon	HGM9510N	protections	AIN24 Sensor High	smartgen	1005	952	TRIP (trước: SHUTDOWN dòng 1097)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 51 | AIN24 Sensor High
+doi-dong-nguon	HGM9510N	protections	AIN24 Sensor Low	smartgen	1005	953	TRIP (trước: SHUTDOWN dòng 1098)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 52 | AIN24 Sensor Low
+doi-dong-nguon	HGM9510N	protections	AIN24 Sensor Open	smartgen	1005	951	TRIP (trước: SHUTDOWN dòng 1096)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 50 | AIN24 Sensor Open
+doi-dong-nguon	HGM9510N	protections	AIN8 Comm. Failure	smartgen	1005	954	TRIP (trước: SHUTDOWN dòng 1099)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 53 | AIN8 Comm. Failure
+doi-dong-nguon	HGM9510N	protections	AIN8 Sensor High	smartgen	1005	956	TRIP (trước: SHUTDOWN dòng 1101)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 55 | AIN8 Sensor High
+doi-dong-nguon	HGM9510N	protections	AIN8 Sensor Low	smartgen	1005	957	TRIP (trước: SHUTDOWN dòng 1102)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 56 | AIN8 Sensor Low
+doi-dong-nguon	HGM9510N	protections	AIN8 Sensor Open	smartgen	1005	955	TRIP (trước: SHUTDOWN dòng 1100)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 54 | AIN8 Sensor Open
+doi-dong-nguon	HGM9510N	protections	DIN16 Comm. Failure	smartgen	1005	944	TRIP (trước: SHUTDOWN dòng 1089)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 43 | DIN16 Comm. Failure
+doi-dong-nguon	HGM9510N	protections	DIN16 Input Alarm	smartgen	1005	945	TRIP (trước: SHUTDOWN dòng 1090)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 44 | DIN16 Input Alarm
+doi-dong-nguon	HGM9510N	protections	Digital Input Alarm	smartgen	1005	942	TRIP (trước: SHUTDOWN dòng 1087)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 41 | Digital Input Alarm
+doi-dong-nguon	HGM9510N	protections	Gen Volt Unbalance	smartgen	1005	960	TRIP (trước: SHUTDOWN dòng 1105)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 59 | Gen Volt Unbalance
+doi-dong-nguon	HGM9510N	protections	MSC Too Few Sets	smartgen	1005	940	TRIP (trước: SHUTDOWN dòng 1077)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire
+doi-dong-nguon	HGM9510N	protections	Maintenance Due	smartgen	1005	941	TRIP (trước: SHUTDOWN dòng 1078)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 40 | Maintenance Due
+doi-dong-nguon	HGM9510N	protections	PLC Function Alarm	smartgen	1005	943	TRIP (trước: SHUTDOWN dòng 1088)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 42 | PLC Function Alarm
+doi-dong-nguon	HGM9510N	protections	Power Factor Low	smartgen	1005	958	TRIP (trước: SHUTDOWN dòng 1103)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 57 | Power Factor Low
+doi-dong-nguon	HGM9510N	protections	THD High	smartgen	1005	959	TRIP (trước: SHUTDOWN dòng 1104)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 58 | THD High
+doi-dong-nguon	HGM9530N	protections	AIN24 Comm. Failure	smartgen	1005	947	TRIP (trước: SHUTDOWN dòng 1092)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 46 | AIN24 Comm. Failure
+doi-dong-nguon	HGM9530N	protections	AIN24 Sensor High	smartgen	1005	952	TRIP (trước: SHUTDOWN dòng 1097)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 51 | AIN24 Sensor High
+doi-dong-nguon	HGM9530N	protections	AIN24 Sensor Low	smartgen	1005	953	TRIP (trước: SHUTDOWN dòng 1098)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 52 | AIN24 Sensor Low
+doi-dong-nguon	HGM9530N	protections	AIN24 Sensor Open	smartgen	1005	951	TRIP (trước: SHUTDOWN dòng 1096)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 50 | AIN24 Sensor Open
+doi-dong-nguon	HGM9530N	protections	AIN8 Comm. Failure	smartgen	1005	954	TRIP (trước: SHUTDOWN dòng 1099)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 53 | AIN8 Comm. Failure
+doi-dong-nguon	HGM9530N	protections	AIN8 Sensor High	smartgen	1005	956	TRIP (trước: SHUTDOWN dòng 1101)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 55 | AIN8 Sensor High
+doi-dong-nguon	HGM9530N	protections	AIN8 Sensor Low	smartgen	1005	957	TRIP (trước: SHUTDOWN dòng 1102)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 56 | AIN8 Sensor Low
+doi-dong-nguon	HGM9530N	protections	AIN8 Sensor Open	smartgen	1005	955	TRIP (trước: SHUTDOWN dòng 1100)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 54 | AIN8 Sensor Open
+doi-dong-nguon	HGM9530N	protections	DIN16 Comm. Failure	smartgen	1005	944	TRIP (trước: SHUTDOWN dòng 1089)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 43 | DIN16 Comm. Failure
+doi-dong-nguon	HGM9530N	protections	DIN16 Input Alarm	smartgen	1005	945	TRIP (trước: SHUTDOWN dòng 1090)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 44 | DIN16 Input Alarm
+doi-dong-nguon	HGM9530N	protections	Digital Input Alarm	smartgen	1005	942	TRIP (trước: SHUTDOWN dòng 1087)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 41 | Digital Input Alarm
+doi-dong-nguon	HGM9530N	protections	Gen Volt Unbalance	smartgen	1005	960	TRIP (trước: SHUTDOWN dòng 1105)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 59 | Gen Volt Unbalance
+doi-dong-nguon	HGM9530N	protections	MSC Too Few Sets	smartgen	1005	940	TRIP (trước: SHUTDOWN dòng 1077)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire
+doi-dong-nguon	HGM9530N	protections	Maintenance Due	smartgen	1005	941	TRIP (trước: SHUTDOWN dòng 1078)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 40 | Maintenance Due
+doi-dong-nguon	HGM9530N	protections	PLC Function Alarm	smartgen	1005	943	TRIP (trước: SHUTDOWN dòng 1088)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 42 | PLC Function Alarm
+doi-dong-nguon	HGM9530N	protections	Power Factor Low	smartgen	1005	958	TRIP (trước: SHUTDOWN dòng 1103)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 57 | Power Factor Low
+doi-dong-nguon	HGM9530N	protections	THD High	smartgen	1005	959	TRIP (trước: SHUTDOWN dòng 1104)	chữ giữ nguyên; bản chuẩn giữ dòng đầu trong bảng	| 58 | THD High
+loai-ten-cut		protections		smartgen	1005	1005 TRIP 950 / 1011 T&S 1238		loại (controllers-features-loai.json)	| 49 | Difference High
+loai-ten-cut		protections		smartgen	1005	1005 T&S 995		loại (controllers-features-loai.json)	| 50 | Difference High
+loai-ten-cut		protections		smartgen	1011	1011 TRIP 1198		loại (controllers-features-loai.json)	| 52 | Difference High
+loai-ten-cut		protections		smartgen	1005	1005 TRIP 961		loại (controllers-features-loai.json)	| 60 | Ground Relay Close
+loai-ten-cut		protections		smartgen	1005	1005 TRIP 964		loại (controllers-features-loai.json)	| 61 | Ground Relay Open
+loai-ten-cut		protections		smartgen	1005	1005 T&S 1012		loại (controllers-features-loai.json)	| 63 | Ground Relay Open
+loai-ten-cut		protections		smartgen	1011	1011 T&S 1222-1224		loại (controllers-features-loai.json)	| 38/39/40 | Maintenance Time 1/2/3 | …
+loai-ten-cut		protections		smartgen	1011	1011 SD 1296-1298		loại (controllers-features-loai.json)	| 39/40/41 | Maintenance Time | 1/2/3 | …
