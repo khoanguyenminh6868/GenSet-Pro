@@ -1,0 +1,84 @@
+// node --test suppliers/*.test.mjs — số của NCC khác qua bản chuẩn ở bước chấm (cham-so-ncc-khac, Khoa 07/12/2026 "làm 3").
+// Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi: ghi số + NCC; khớp yêu cầu → "cần xác nhận"; không bao giờ "đạt".
+// Ca theo điều tra IB2600601829 (bản chuẩn 07/12): 6BTA5.9G5 tốc độ 1500 rpm (ade-power), 1104D-E44TAG1 dầu 8 / 8,4 (thiếu đơn vị).
+import test from "node:test";
+import assert from "node:assert/strict";
+import { stdOtherChecks, stdOtherRelease } from "./config-bot.mjs";
+
+const REQS = [
+  { code: "speed", item: "Tốc độ quay", requirement: "1500 v/p", part: "engine" },
+  { code: "oil_capacity", item: "Dung tích dầu bôi trơn", requirement: "12,8 L", part: "engine" },
+  { code: "compression", item: "Tỷ số nén", requirement: "17,5:1", part: "engine" },
+  { code: "governor", item: "Bộ điều tốc", requirement: "Cơ khí", part: "engine" },
+];
+const chk = (item, requirement, extra = {}) => ({ item, part: "engine", status: "unclear", offered: "Nguồn chưa ghi", requirement, ...extra });
+const cfg = (model, checks, sups = ["green-power-generators"]) => ({ engine: { model }, suppliers: sups.map((supplierId) => ({ supplierId })), checks });
+const OTHER = {
+  "6BTA59G5": { speed: [{ value: 1500, unit: "rpm", ids: ["ade-power"], raw: "1500 rpm" }], governor: [{ value: "electronic", ids: ["ade-power"] }] },
+  "1104DE44TAG1": { oil_capacity: [{ value: 8, missing: ["unit"], ids: ["rise-power", "yunding-jiangsu"] }, { value: 8.4, missing: ["unit"], ids: ["jianghao-genset"] }] },
+  "4M10G4D0": { compression: [{ value: 17.5, ids: ["powerpack"] }], oil_capacity: [{ value: 12, unit: "L", ids: ["powerpack"] }] },
+};
+
+test("khớp yêu cầu (1500 v/p ↔ 1500 rpm của NCC khác) → cần xác nhận, ghi số + NCC; không bao giờ đạt", () => {
+  const c = stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", "1500 v/p")]), REQS, OTHER);
+  const x = c.checks[0];
+  assert.equal(x.status, "confirm");
+  assert.equal(x.confirm, "document");
+  assert.match(x.note, /bản chuẩn có số của NCC khác cùng model 6BTA5\.9G5: 1500 v\/p \(ade-power\); khớp yêu cầu HSMT/);
+  assert.deepEqual(x.stdOther, { field: "speed", agree: true });
+});
+
+test("trường chữ (điều tốc) và số thiếu đơn vị: chỉ ghi chú, giữ chưa rõ", () => {
+  const a = stdOtherChecks(cfg("6BTA5.9G5", [chk("Bộ điều tốc", "Cơ khí")]), REQS, OTHER).checks[0];
+  assert.equal(a.status, "unclear");
+  assert.match(a.note, /electronic \(ade-power\); nguồn của cấu hình không ghi; cần NCC của cấu hình xác nhận\./);
+  const b = stdOtherChecks(cfg("1104D-E44TAG1", [chk("Dung tích dầu bôi trơn", "12,8 L")]), REQS, OTHER).checks[0];
+  assert.equal(b.status, "unclear");
+  assert.match(b.note, /8 \(nguồn không ghi đơn vị\) \(rise-power, yunding-jiangsu\); 8\.4 \(nguồn không ghi đơn vị\) \(jianghao-genset\)/);
+});
+
+test("khác yêu cầu (12 L ↔ 12,8 L) → giữ chưa rõ, ghi KHÁC; tỉ số nén cùng số → cần xác nhận", () => {
+  const c = stdOtherChecks(cfg("4M10G4D0", [chk("Dung tích dầu bôi trơn", "12,8 L"), chk("Tỷ số nén", "17,5:1")]), REQS, OTHER);
+  assert.equal(c.checks[0].status, "unclear");
+  assert.match(c.checks[0].note, /12 L \(powerpack\); KHÁC yêu cầu HSMT; chưa tính là đạt\./);
+  assert.equal(c.checks[1].status, "confirm");
+});
+
+test("yêu cầu có ≥ / tối thiểu: không so, chỉ ghi chú", () => {
+  const x = stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", "≥ 1500 v/p")]), REQS, OTHER).checks[0];
+  assert.equal(x.status, "unclear");
+  assert.match(x.note, /nguồn của cấu hình không ghi/);
+});
+
+test("không đụng: check có câu trích nguồn, check đạt / không đạt, nhóm, phần khác động cơ, model không có số", () => {
+  const keep = [chk("Tốc độ quay", "1500 v/p", { sourceQuote: "| 1500 |" }), chk("Tốc độ quay", "1500 v/p", { status: "met" }),
+    chk("Tốc độ quay", "1500 v/p", { parts: [{ item: "a", status: "unclear" }] }), chk("Tốc độ quay", "1500 v/p", { part: "genset" }),
+    chk("Tốc độ quay", "1500 v/p", { unverified: true })];
+  const before = JSON.stringify(keep);
+  stdOtherChecks(cfg("6BTA5.9G5", keep), REQS, OTHER);
+  assert.equal(JSON.stringify(keep), before);
+  const none = [chk("Tốc độ quay", "1500 v/p")];
+  stdOtherChecks(cfg("S6R-PTA", none), REQS, OTHER);
+  assert.equal(none[0].status, "unclear");
+  assert.equal(none[0].note, undefined);
+});
+
+test("NCC của chính cấu hình có trong ids: ghi rõ", () => {
+  const x = stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", "1500 v/p")], ["ade-power"]), REQS, OTHER).checks[0];
+  assert.match(x.note, /\(ade-power, NCC của cấu hình\)/);
+});
+
+test("lũy đẳng: release rồi chấm lại ra đúng JSON; release trả về check gốc (giữ ghi chú của agent)", () => {
+  const orig = chk("Tốc độ quay", "1500 v/p", { note: "Agent ghi." });
+  const x = JSON.parse(JSON.stringify(orig));
+  const c = cfg("6BTA5.9G5", [x]);
+  stdOtherChecks(c, REQS, OTHER);
+  const once = JSON.stringify(c);
+  stdOtherRelease(x);
+  assert.deepEqual(x, orig);
+  stdOtherChecks(c, REQS, OTHER);
+  assert.equal(JSON.stringify(c), once);
+  // chấm hai lần không release: không lặp ghi chú
+  stdOtherChecks(c, REQS, OTHER);
+  assert.equal((c.checks[0].note.match(/bản chuẩn có số/g) || []).length, 1);
+});
