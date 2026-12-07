@@ -43,6 +43,8 @@ metadata:
 - Tiêu hao vượt mức HSMT → loại hẳn khỏi ứng viên, không dung sai, chỉ khi nguồn ghi rõ mức tải trùng; dòng không số dùng số tờ hãng động cơ, vượt thì loại, đạt không cộng điểm (22/11). Máy lớn hơn công suất HSMT so thẳng L/h, không quy tỉ lệ (21/11 "loại như hiện tại"). Số ĐỘNG CƠ theo tờ hãng bằng đúng ngưỡng → "đạt", ghi "số của động cơ theo tờ hãng, dung sai ±5 %" (21/11 "Giữ đạt"). HSMT ghi hai số kiểu MRQ / RQ: tiêu hao lấy RQ; công suất "≥ 12 (MRQ); ≥ 12,5 (RQ)" lấy 12 (21–22/11).
 - Chấm từ tờ hãng (Khoa 21/11): nhiên liệu / tần số tổ máy được đạt từ tờ động cơ / đầu phát, ghi rõ nguồn; lưu operator manual BĐK vào nguồn, chỉ chức năng có sẵn mới đạt, tuỳ chọn → cần xác nhận; web hiện link PDF / trang gốc của hãng cho bộ phận chọn theo tài liệu hãng (ngoại lệ SHOW_SRC).
 - Tờ hãng không ghi model gắn vào model theo tiêu đề tờ, phạm vi HẸP: tờ của chính hãng động cơ, tiêu đề đúng một mã, kiểm chéo toàn bộ fact mới trước merge (Khoa 21/11, 23/11 "làm tiếp").
+- Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi: bước chấm ĐƯỢC ghi số bản chuẩn của NCC KHÁC cùng model, kèm tên NCC, "theo NCC khác, cần xác nhận", KHÔNG BAO GIỜ tính đạt (Khoa 07/12 "làm 3", điều tra IB2600601829). **Why:** 6 / 134 mục chưa rõ của gói đó có số trong bản chuẩn mà Gợi ý không đọc.
+- Bật cờ GENBID_STD_ENGINE KHÔNG giảm "chưa rõ" (cờ chỉ LOẠI ứng viên theo xi lanh / tỉ số nén / dung tích); nguồn "chưa rõ" lớn nhất là thiếu tờ hãng động cơ → cần bổ sung datasheet (Khoa 07/12 giao Codex + Gemini cào phụ).
 
 ## Ứng viên
 - Hoà điểm: điểm → `gap` cỡ máy → băm FNV-1a (NCC, động cơ, đầu phát) (Khoa 21/11 "A"; không xếp theo tên NCC, không giấu ưu tiên verified trong phá hoà).
