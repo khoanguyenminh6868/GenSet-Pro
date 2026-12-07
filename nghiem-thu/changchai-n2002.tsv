@@ -1,0 +1,130 @@
+phan	NCC	n	model_dong_co	truong	main_e1c2d0ba	nhanh_9110a5d1	o_nguon_cot_cua_model	can_cu
+ban ghi	changchai	2002	ZN390	power	{"standby": {"kVA": 18}, "rated": {"kW": 12}}	null	rated 12 kVA / 10 kW; standby 13 kVA / 11 kW	nopower: doc lech mot cot; khong NCC khac ghi ma -> chi bo, khong ghi so thay
+ban ghi	changchai	2002	ZN390	genset	CC15M	CC12M	CC12M (12 kVA)	setgenset (Khoa 07/12/2026 qua dieu phoi): ten ghi dung so kVA o dong "机组参数 | 额定功率(Kva) | 12 | 15 | 20 | 25" cua cot
+ban ghi	changchai	2002	ZN390	voltage	230	(bo)	o goc "400/230" gop tren 4 cot, bi tach "| 400/ | 230"	dropspec voltage
+ban ghi	changchai	2002	ZN485	power	{"standby": {"kW": 18, "kVA": 22}, "rated": {"kW": 16}}	null	rated 15 kVA / 12 kW; standby 18 kVA / 13 kW	nopower: doc lech mot cot; khong NCC khac ghi ma -> chi bo, khong ghi so thay
+ban ghi	changchai	2002	ZN485	genset	CC15MS	CC15M / CC15MS	CC15M / CC15MS (15 kVA)	setgenset (Khoa 07/12/2026 qua dieu phoi): ten ghi dung so kVA o dong "机组参数 | 额定功率(Kva) | 12 | 15 | 20 | 25" cua cot
+ban ghi	changchai	2002	7N490B	power	{"standby": {"kW": 22, "kVA": 28}, "rated": {"kW": 20}}	null	rated 20 kVA / 16 kW; standby 22 kVA / 18 kW	nopower: doc lech mot cot; khong NCC khac ghi ma -> chi bo, khong ghi so thay
+ban ghi	changchai	2002	7N490B	genset	CC20M	CC20M / CC20MS	CC20M / CC20MS (20 kVA)	setgenset (Khoa 07/12/2026 qua dieu phoi): ten ghi dung so kVA o dong "机组参数 | 额定功率(Kva) | 12 | 15 | 20 | 25" cua cot
+ban ghi	changchai	2002	4L68	genset	CC20MS	CC25M	CC25M (25 kVA)	setgenset (Khoa 07/12/2026 qua dieu phoi): ten ghi dung so kVA o dong "机组参数 | 额定功率(Kva) | 12 | 15 | 20 | 25" cua cot
+do top30: all ra	changchai	2002	7N490B	IB2200029929#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2200029929#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2200029975#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2200046063#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2200052716#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2200064629#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2300026252#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300032777#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2300044204#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300046353#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300046353#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300076217#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300076217#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300102941#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300102941#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2300106309#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300108940#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300119789#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300134568#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300135650#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300135650#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2300136320#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300139360#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300139360#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300139646#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300165519#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300165519#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300177056#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300225452#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300229145#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2300232318#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300232318#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300244692#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300244692#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300263757#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300263757#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300296794#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300296794#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300343943#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300363458#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2300372629#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2300372629#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2300379454#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400023840#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400023840#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400023840#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400031785#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400064139#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400064139#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400152304#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400152304#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2400215103#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400232266#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400232266#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400268013#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400268013#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400365763#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400365763#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2400416979#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2400428063#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2400440445#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400440994#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400479497#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400489270#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2400497000#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400497000#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2400497000#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2400514548#2	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2400533348#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2500031588#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN390	IB2500266050#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2500279384#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2500279384#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2500312373#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2500312373#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2500385135#1	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2500430242#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2500430242#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2600064877#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2600064877#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	7N490B	IB2600118095#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2600118095#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: all ra	changchai	2002	ZN485	IB2600457659#0	co	khong		het cong suat (nopower) -> khong con la ung vien
+do top30: dropped ra	changchai	2002	ZN390	IB2200015404#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2200029975#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2200064629#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2200071778#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300032777#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300032777#1	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300046353#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	7N490B	IB2300088930#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300088930#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300102941#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300107769#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300108940#1	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300134568#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300139646#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300163186#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300220876#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300220876#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300222010#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	7N490B	IB2300232850#1	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300281362#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300281362#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300349583#0	loai: disp,cyl,band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2300349583#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2300363623#1	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	7N490B	IB2400024056#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2400054276#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2400090868#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	7N490B	IB2400164837#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2400356423#0	loai: disp,cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2400356423#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN390	IB2400378609#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2400378609#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	7N490B	IB2400440257#0	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2400440994#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	7N490B	IB2400474549#0	loai: cyl	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2400474549#0	loai: cyl,band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2400533348#0	loai: band	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
+do top30: dropped ra	changchai	2002	ZN485	IB2500385135#1	loai: disp	khong con		het cong suat -> khong qua cong dau (gan dai cong suat)
