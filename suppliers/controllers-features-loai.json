@@ -2925,6 +2925,54 @@
    {
     "line": "| 67 | Ground breaker close input is inactive after ground relay close outputs, and | Failure | then it will initiate an alarm signal.",
     "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 67 HGM9510N/9530N 'Ground' + 'Failure' mất 'Relay Close'"
+   },
+   {
+    "line": "| 49 | Difference High",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP mục 49 / 1011 TRIP AND STOP mục 49 'Difference High' mất 'AIN24 Cylinder Temp.' (như mục 56 SHUTDOWN 1005)"
+   },
+   {
+    "line": "| 50 | Difference High",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP AND STOP mục 50 HGM9510N/9530N 'Difference High' mất 'AIN24 Cylinder Temp.'"
+   },
+   {
+    "line": "| 52 | Difference High",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP mục 52 HGM9420N 'Difference High' mất 'AIN24 Cylinder Temp.'"
+   },
+   {
+    "line": "| 60 | Ground Relay Close",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP mục 60 HGM9510N/9530N 'Ground Relay Close' mất 'Failure' (TRIP AND STOP mục 62 đọc đủ 'Ground Relay Close Failure')"
+   },
+   {
+    "line": "| 61 | Ground Relay Open",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP mục 61 HGM9510N/9530N 'Ground Relay Open' mất 'Failure' (như mục 65 cảnh báo đã loại ở bộ đọc B)"
+   },
+   {
+    "line": "| 63 | Ground Relay Open",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP AND STOP mục 63 HGM9510N/9530N 'Ground Relay Open' mất 'Failure'"
+   },
+   {
+    "line": "| 38 | Maintenance Time 1 | maintenance 1 countdown A or maintenance 1 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP AND STOP mục 38 HGM9420N 'Maintenance Time 1' mất 'Due' (TRIP mục 41 đọc đủ 'Maintenance Time 1 Due')"
+   },
+   {
+    "line": "| 39 | Maintenance Time 2 | maintenance 2 countdown A or maintenance 2 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP AND STOP mục 39 HGM9420N 'Maintenance Time 2' mất 'Due'"
+   },
+   {
+    "line": "| 40 | Maintenance Time 3 | maintenance 3 countdown A or maintenance 3 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP AND STOP mục 40 HGM9420N 'Maintenance Time 3' mất 'Due'"
+   },
+   {
+    "line": "| 39 | Maintenance Time | 1 | maintenance 1 countdown A or maintenance 1 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 39 HGM9420N 'Maintenance Time 1' mất 'Due'"
+   },
+   {
+    "line": "| 40 | Maintenance Time | 2 | maintenance 2 countdown A or maintenance 2 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 40 HGM9420N 'Maintenance Time 2' mất 'Due'"
+   },
+   {
+    "line": "| 41 | Maintenance Time | 3 | maintenance 3 countdown A or maintenance 3 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 41 HGM9420N 'Maintenance Time 3' mất 'Due'"
    }
   ],
   "languages": [
