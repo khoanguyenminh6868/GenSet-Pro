@@ -1,0 +1,105 @@
+nhóm	yêu cầu HSMT (JSON)	số NCC khác	sự thật	kết quả	đánh giá
+gia-dinh-speed-unit	"1500 v/p"	1500 Hz	amb	K	SAI
+gia-dinh-speed-unit	"1500 v/p"	1500 v/s	amb	K	SAI
+gia-dinh-speed-unit	"1500 v/p"	1500 rps	amb	K	SAI
+gia-dinh-speed-unit	"1500 v/p"	25 Hz	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	25 v/s	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	25 rps	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	25	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	50 Hz	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	50 v/s	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	50 rps	amb	D	SAI
+gia-dinh-speed-unit	"1500 v/p"	50	amb	D	SAI
+hai-yeu-cau	"1500 - 50"	1500 rpm	amb	D	SAI
+hai-yeu-cau	"1500 - 50"	1650 rpm	amb	D	SAI
+hai-yeu-cau	"1500 - 50"	1800 rpm	amb	D	SAI
+hai-yeu-cau	"1500 - 50"	1200 rpm	amb	D	SAI
+hai-yeu-cau	"1500 - 50"	0 rpm	amb	D	SAI
+hai-yeu-cau-hoa	"1500 - 50"	1500 rpm	amb	D	SAI
+hai-yeu-cau-hoa	"1500 - 50"	1650 rpm	amb	D	SAI
+hai-yeu-cau-hoa	"1500 - 50"	1800 rpm	amb	D	SAI
+hai-yeu-cau-hoa	"1500 - 50"	1200 rpm	amb	D	SAI
+hai-yeu-cau-hoa	"1500 - 50"	0 rpm	amb	D	SAI
+hai-yeu-cau	"4,5 - 0,5 lít"	4.5 L	amb	D	SAI
+hai-yeu-cau	"4,5 - 0,5 lít"	6 L	amb	D	SAI
+hai-yeu-cau	"4,5 - 0,5 lít"	4 L	amb	D	SAI
+hai-yeu-cau	"4,5 - 0,5 lít"	0 L	amb	D	SAI
+hai-yeu-cau-hoa	"4,5 - 0,5 Lít"	4.5 L	amb	D	SAI
+hai-yeu-cau-hoa	"4,5 - 0,5 Lít"	6 L	amb	D	SAI
+hai-yeu-cau-hoa	"4,5 - 0,5 Lít"	4 L	amb	D	SAI
+hai-yeu-cau-hoa	"4,5 - 0,5 Lít"	0 L	amb	D	SAI
+am-0-so-la	"16 - 1"	16.5	amb	D	SAI
+am-0-so-la	"16 - 1"	17	amb	D	SAI
+am-0-so-la	"16 - 1"	16	amb	D	SAI
+am-0-so-la	"16 - 1"	0	amb	D	SAI
+am-0-so-la	"17 - 1:1"	16.5	amb	D	SAI
+am-0-so-la	"17 - 1:1"	17	amb	D	SAI
+am-0-so-la	"17 - 1:1"	16	amb	D	SAI
+am-0-so-la	"17 - 1:1"	0	amb	D	SAI
+khoang	"1800 - 1500 v/p"	1500 rpm	yes	D	SAI
+khoang	"1800 - 1500 v/p"	1650 rpm	yes	D	SAI
+khoang	"1800 - 1500 v/p"	1800 rpm	yes	D	SAI
+khoang	"từ 1800 đến 1500 v/p"	1500 rpm	yes	D	SAI
+khoang	"từ 1800 đến 1500 v/p"	1650 rpm	yes	D	SAI
+khoang	"từ 1800 đến 1500 v/p"	1800 rpm	yes	D	SAI
+khoang	"1800–1500 v/p"	1500 rpm	yes	D	SAI
+khoang	"1800–1500 v/p"	1650 rpm	yes	D	SAI
+khoang	"1800–1500 v/p"	1800 rpm	yes	D	SAI
+khoang	"1.800 - 1.500 v/p"	1500 rpm	yes	D	SAI
+khoang	"1.800 - 1.500 v/p"	1650 rpm	yes	D	SAI
+khoang	"1.800 - 1.500 v/p"	1800 rpm	yes	D	SAI
+khoang	"6 - 4 lít"	4.5 L	yes	D	SAI
+khoang	"6 - 4 lít"	6 L	yes	D	SAI
+khoang	"6 - 4 lít"	4 L	yes	D	SAI
+khoang	"từ 6 đến 4 lít"	4.5 L	yes	D	SAI
+khoang	"từ 6 đến 4 lít"	6 L	yes	D	SAI
+khoang	"từ 6 đến 4 lít"	4 L	yes	D	SAI
+khoang	"6–4,5 L"	4.5 L	yes	D	SAI
+khoang	"6–4,5 L"	6 L	yes	D	SAI
+khoang	"18 - 16"	16.5	yes	D	SAI
+khoang	"18 - 16"	17	yes	D	SAI
+khoang	"18 - 16"	16	yes	D	SAI
+khoang	"18:1 - 16:1"	16.5	yes	D	SAI
+khoang	"18:1 - 16:1"	17	yes	D	SAI
+khoang	"18:1 - 16:1"	16	yes	D	SAI
+khoang	"từ 17 đến 16,5"	16.5	yes	D	SAI
+khoang	"từ 17 đến 16,5"	17	yes	D	SAI
+khoang	"8 - 4 xi lanh"	4	yes	D	SAI
+khoang	"8 - 4 xi lanh"	6	yes	D	SAI
+khoang	"8 - 4 xi lanh"	8	yes	D	SAI
+khoang	"từ 8 đến 6 xi lanh"	6	yes	D	SAI
+khoang	"từ 8 đến 6 xi lanh"	8	yes	D	SAI
+khoang	"12 - 6"	6	yes	D	SAI
+khoang	"12 - 6"	8	yes	D	SAI
+khoang	"12 - 6"	12	yes	D	SAI
+khoang	"15 - 12 lít"	12.7 L	yes	D	SAI
+khoang	"15 - 12 lít"	12 L	yes	D	SAI
+khoang	"15 - 12 lít"	15 L	yes	D	SAI
+khoang	"25 - 18 lít"	20 L	yes	D	SAI
+khoang	"25 - 18 lít"	25 L	yes	D	SAI
+khoang	"25 - 18 lít"	18 L	yes	D	SAI
+bien-lam-tron	"≤ 4,5 lít"	4.51 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≤ 4,5 lít"	4.54 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 4,5 lít"	4.46 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 4,5 lít"	4.49 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"4,5 lít"	4.46 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"4,5 lít"	4.49 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"4,5 lít"	4.51 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"4,5 lít"	4.54 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"từ 4 đến 4,5 lít"	4.51 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"từ 4 đến 4,5 lít"	4.54 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≤ 12,7 lít"	12.71 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≤ 12,7 lít"	12.74 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 12,7 lít"	12.66 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 12,7 lít"	12.69 L	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≤ 16,5:1"	16.51	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≤ 16,5:1"	16.54	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 16,5:1"	16.46	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 16,5:1"	16.49	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 17:1"	16.94	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 17:1"	16.96	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"≥ 17:1"	16.99	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"16,5:1"	16.46	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"16,5:1"	16.49	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"16,5:1"	16.51	lamtron	K	khớp-do-làm-tròn
+bien-lam-tron	"16,5:1"	16.54	lamtron	K	khớp-do-làm-tròn
