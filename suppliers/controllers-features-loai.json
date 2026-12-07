@@ -931,6 +931,14 @@
     "why": "bang tan/ma dat hang mo-dun SGE02-4G ngoai"
    },
    {
+    "line": "| HGM9420LT-S04 | Korea/Thailand/Middle | TDD-LTE: B38/B40/B41 | SGE02-4G-S03",
+    "why": "bộ đọc D (Khoa duyệt 07/12/2026, nghiem-thu/bdk-4-model.md câu 3): bảng 'Table 50 Order Model' smartgen 1011, mã đặt hàng HGM9420LT kèm mô-đun 4G ngoài SGE02-4G, không có sẵn trên bộ điều khiển"
+   },
+   {
+    "line": "| HGM9420LT-S05 | New Zealand | TDD-LTE: B40 | SGE02-4G-S04",
+    "why": "bộ đọc D (Khoa duyệt 07/12/2026, nghiem-thu/bdk-4-model.md câu 3): bảng 'Table 50 Order Model' smartgen 1011, mã đặt hàng HGM9420LT kèm mô-đun 4G ngoài SGE02-4G-S04"
+   },
+   {
     "line": "| ID | sending the SMS message. Any 20 character long",
     "why": "SMS qua modem GSM ngoai"
    },
@@ -1993,6 +2001,10 @@
   ],
   "modbus_rtu": [
    {
+    "line": "| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display",
+    "why": "bộ đọc D (soát tay 07/12/2026, nghiem-thu/bdk-4-model.md E2b): sices 1002 dòng 99, hàng của bảng cổng nối tiếp xen với 'RS232' / 'serial ports' / '| GC315 Plus | RS485' (dòng 98–101), không chắc là của GC315 gốc"
+   },
+   {
     "line": "Galvanic insulated, Modbus Engines, Modbus RTU",
     "why": "bien-the: 'galvanic insulated' = RS485 cua GC315 Plus"
    },
@@ -2891,6 +2903,30 @@
    {
     "line": "| 18 | Gen Phase Sequence",
     "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 18 HGM9600 'Gen Phase Sequence', chữ 'Wrong' ở dòng riêng sau mô tả"
+   },
+   {
+    "line": "| 44 | Difference High",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1005 BLOCK mục 44 HGM9510N/9530N 'Difference High' mất 'AIN24 Cylinder Temp.' (như mục 56 cảnh báo)"
+   },
+   {
+    "line": "| 56 | Ground Relay Open",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1005 BLOCK mục 56 HGM9510N/9530N 'Ground Relay Open' mất 'Failure' (mục 55 cùng bảng 'Ground Relay Close Failure')"
+   },
+   {
+    "line": "| 26 | Flex. | Sensor 1 | Wrong | issue a block alarm, and meanwhile the curve is transferred to | Open | block alarm.",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1011 BLOCK mục 26 HGM9420N ghép thành 'Flex. Sensor 1 Wrong Open': 'Open' là đuôi câu mô tả mục sau, mục 26 không rõ là Low hay Wrong"
+   },
+   {
+    "line": "| 39 | Maintenance | Due | maintenance 1 countdown is 0, controller will issue a block signal.",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1011 BLOCK mục 39 HGM9420N 'Maintenance Due' mất 'Time 1' (WARNING / SHUTDOWN cùng tờ ghi 'Maintenance Time 1 Due')"
+   },
+   {
+    "line": "| 40 | Maintenance | Due | maintenance 2 countdown is 0, controller will issue a block signal;",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1011 BLOCK mục 40 HGM9420N 'Maintenance Due' mất 'Time 2'"
+   },
+   {
+    "line": "| 41 | Maintenance | Due | maintenance 3 countdown is 0, controller will issue a block signal;",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1011 BLOCK mục 41 HGM9420N 'Maintenance Due' mất 'Time 3'"
    }
   ],
   "protections": [
@@ -2973,6 +3009,10 @@
    {
     "line": "| 41 | Maintenance Time | 3 | maintenance 3 countdown A or maintenance 3 countdown B, or",
     "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 41 HGM9420N 'Maintenance Time 3' mất 'Due'"
+   },
+   {
+    "line": "| 55 | Ground | Failure | initiate an alarm signal.",
+    "why": "bộ đọc D (soát tay 07/12/2026): smartgen 1005 SAFETY TRIP mục 55 HGM9510N/9530N 'Ground' + 'Failure' mất 'Relay Close' (BLOCK mục 55 cùng tờ ghi 'Ground Relay Close Failure')"
    }
   ],
   "languages": [

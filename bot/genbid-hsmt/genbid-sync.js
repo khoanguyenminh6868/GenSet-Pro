@@ -38,7 +38,6 @@ const HSDT_DIR = path.join(process.env.USERPROFILE || HOME, "Downloads", "GenBid
 const SEARCH_URL = "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?render=search";
 // New "Máy phát điện" tenders Sync sent to Phân tích on its own, waiting to go on to Gợi ý cấu hình (runFinish).
 const AUTO_FILE = path.join(ROOT, ".genbid-auto.json");
-const AUTO_RE = /m[áa]y\s*ph[áa]t\s*đi[ệe]n/i;
 const SYNC_GAP_MIN = 10; // a Sync pressed again within this many minutes gets the last result instead of a new search
 
 const args = process.argv.slice(2);
@@ -51,7 +50,7 @@ const writeJson = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true })
 // Pure helpers (file choice, sections, Chương V parts and join, quote checks, history rows): sync-pure.js, tested in bot/test.
 const {
   sig, isDecisionFile, has, isGenset, histUrl, histTender, histWinningPrice, histPower, histNeedsConfig, configText, setsOf, histConfigOf, withNormHighlights,
-  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, NOTICE_MAX,
+  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
   GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
@@ -75,7 +74,13 @@ async function apiGet(query) {
   }
 }
 const docs = (coll, id) => apiGet(`?kind=docs&coll=${coll}${id ? `&id=${encodeURIComponent(id)}` : ""}`);
-async function doc(coll, id) { return (await docs(coll, id))[0]?.data; }
+// Bản phân tích đăng trước #1284 có thể còn bọc lớp tài liệu web (IB2600601829): gỡ khi đọc, như web và config-bot.
+async function doc(coll, id) {
+  const d = (await docs(coll, id))[0]?.data;
+  if (coll !== "analysis" || !d?.result) return d;
+  const r = unwrapAnalysis(d.result).result;
+  return r === d.result ? d : { ...d, result: r };
+}
 async function ids(coll) { return new Set((await docs(coll)).map((d) => d.id)); }
 // docs(coll) for the large collections read again and again (supplier, bidhist ~10 MB each): kept on this PC in
 // genbid-work\doc-cache (shared with suppliers/config-bot.mjs allDocs), reading only the new or changed documents
@@ -1346,7 +1351,7 @@ async function runSync() {
 }
 
 async function autoRequests(fresh) {
-  const want = fresh.filter((t) => AUTO_RE.test(String(t.bidName || "").normalize("NFC")));
+  const want = fresh.filter((t) => isAutoTender(t.bidName));
   if (!want.length) return "";
   const at = now(), auto = readJson(AUTO_FILE, {});
   await post(want.map((t) => ({ coll: "analysisreq", id: t.notifyNo, data: { notifyNo: t.notifyNo, bidName: t.bidName || "", requestedAt: at, from: "sync", auto: true } })));
@@ -1362,7 +1367,7 @@ const RETRY_FILE = path.join(ROOT, ".genbid-auto-retry.json");
 async function autoRetry(tenders, fresh) {
   if (opt("dry")) return "";
   const nowMs = Date.now();
-  const isAuto = (name) => AUTO_RE.test(String(name || "").normalize("NFC"));
+  const isAuto = isAutoTender;
   const cand = (tenders || []).filter((t) => /^IB/.test(t?.notifyNo || "") && isAuto(t.bidName) && nowMs - Date.parse(t.publicDate || "") <= 7 * 864e5).slice(0, 100);
   if (!cand.length) return "";
   const idList = encodeURIComponent(cand.map((t) => t.notifyNo).join(","));

@@ -6,6 +6,15 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 const P = createRequire(import.meta.url)("../genbid-hsmt/sync-pure.js");
+// web/bidprice.js đặt GenbidBidprice lên globalThis một lần (import lần sau lấy từ cache): nạp một lần, dùng chung.
+let BPc;
+async function bidpriceJs() {
+  if (BPc) return BPc;
+  const g = globalThis; const keep = g.GenbidBidprice;
+  await import("../../web/catalog.js"); await import("../../web/bidprice.js");
+  BPc = g.GenbidBidprice; g.GenbidBidprice = keep;
+  return BPc;
+}
 const names = (r) => r.map((f) => f.name);
 const pick = (list, web = "") => { const r = P.specsPick(list.map((name) => ({ name })), web); return { pick: names(r.pick), loose: names(r.loose) }; };
 
@@ -111,13 +120,43 @@ test("máy phát điện gió / điện mặt trời / tua-bin gió không là g
     assert.equal(P.isGenset({ bidName: n }), false, n);
   assert.equal(P.isGenset({ bidName: "Hệ thống điện mặt trời và máy phát điện diesel dự phòng 250kVA" }), true);
 });
+// Khoa 07/12/2026: bốn gói không liên quan máy phát mà Sync đã tự gửi Phân tích.
+test("gói tự Phân tích: bỏ 'không bao gồm … máy phát điện', máy phát nhà máy điện, gói dịch vụ", async () => {
+  const BP = await bidpriceJs();
+  // Không là gói máy phát (cả bot lẫn web).
+  for (const n of [
+    "Gói thầu số 12: Thi công xây dựng và cung cấp, lắp đặt thiết bị xây dựng (Không bao gồm thiết bị Trạm biến áp và Máy phát điện)",
+    "Thí nghiệm đo đặc tuyến tổ máy phát điện số 2, 4 Công ty Cổ phần Nhiệt điện Phả Lại-2026",
+  ]) {
+    assert.equal(P.isGenset({ bidName: n }), false, "sync-pure.js: " + n);
+    assert.equal(BP.isGensetName(n), false, "bidprice.js: " + n);
+    assert.equal(P.isAutoTender(n), false, "isAutoTender: " + n);
+  }
+  // Vẫn là gói máy phát (luật mới không được làm rơi).
+  for (const n of [
+    "Mua 02 tổ máy phát điện 250 kW", "Cung cấp máy phát điện (không bao gồm lắp đặt)", "Mua máy phát điện cho tổ máy phát điện số 1 tòa nhà",
+    "Mua máy phát điện dự phòng; không bao gồm hệ thống ATS", "Cung cấp, lắp đặt máy phát điện 500kVA (ngoại trừ phần xây dựng)",
+  ]) {
+    assert.equal(P.isGenset({ bidName: n }), true, "sync-pure.js: " + n);
+    assert.equal(BP.isGensetName(n), true, "bidprice.js: " + n);
+    assert.equal(P.isAutoTender(n), true, "isAutoTender: " + n);
+  }
+  // Gói dịch vụ: vẫn là gói máy phát (hiện trong danh sách) nhưng không tự Phân tích.
+  for (const n of [
+    "Cung cấp vật tư thiết bị, thử nghiệm vật tư thiết bị, thuê máy phát điện, mua bảo hiểm và thi công xây lắp công trình: Cải tạo lưới điện trung thế 22kV vượt sông Kênh Cây Khô xã Nhà Bè",
+    "Cung cấp vật tư thiết bị, thử nghiệm vật tư thiết bị, thuê máy phát điện, mua bảo hiểm và thi công xây lắp công trình: Kiện toàn thiết bị đóng cắt trung thế có chức năng SCADA Công ty Điện lực Tân Thuận năm 2026",
+    "Bảo dưỡng, sửa chữa hệ thống máy phát điện",
+  ]) {
+    assert.equal(P.isGenset({ bidName: n }), true, "sync-pure.js: " + n);
+    assert.equal(P.isAutoTender(n), false, "isAutoTender: " + n);
+  }
+  assert.equal(P.isAutoTender("Mua máy phát điện dự phòng và vật tư kèm theo"), true);
+});
 // Ba nơi giữ cùng luật tên gói: web/bidprice.js (isGensetName), sync-pure.js (isGenset), server/src/muasamcong.ts
 // (isGeneratorTender, nới nhất: "phát điện" đứng riêng cũng giữ). Danh sách dưới đây là tên mà cả ba phải cùng đáp.
 test("ba nơi (bidprice.js, sync-pure.js, muasamcong.ts) cùng kết luận trên danh sách tên gói", async () => {
   const req = createRequire(import.meta.url);
-  const g = globalThis; const keep = g.GenbidBidprice;
-  await import("../../web/catalog.js"); await import("../../web/bidprice.js");
-  const BP = g.GenbidBidprice; g.GenbidBidprice = keep;
+  const BP = await bidpriceJs();
   const src = (await import("node:fs")).readFileSync(new URL("../../server/src/muasamcong.ts", import.meta.url), "utf8");
   const grab = (re) => new RegExp(src.match(re)[1].replace(/\\\\/g, "\\"));
   const MPD = grab(/const MPD_RE = \/(.*)\/;/), RENEW = grab(/const RENEW_RE =\s*\/(.*)\/;/), SET = grab(/const SET_RE = \/(.*)\/;/);

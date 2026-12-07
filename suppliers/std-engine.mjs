@@ -84,13 +84,18 @@ export const gateKeyOf = (stamps, readers) => crypto.createHash("sha256")
   .update(JSON.stringify([stamps.map((s) => `${s.id}|${s.updated_at}`).sort(), Object.entries(readers || {}).sort()])).digest("hex");
 
 // Quyết lượt có dùng bản chuẩn không. io: { stamp(), head(), stamps() → [{ id, updated_at }], readers(), load(stamp) → Map,
-// now(), sleep(ms), log?(chữ kỹ thuật) }. suppliers = bản ghi NCC lượt đang dùng (đã bỏ incomplete / loại trừ).
+// now(), sleep(ms), log?(chữ kỹ thuật) }. suppliers = bản ghi NCC lượt đang dùng (đã bỏ loại trừ; bản ghi incomplete
+// có thể còn, cổng tự bỏ khỏi phép so — Q1).
 // → { std: Map | null, suppliers (luôn đủ, không bỏ NCC nào), note: "" | câu ghi vào kết quả lượt, gate }.
 // KHÔNG BAO GIỜ dừng lượt (Khoa 30/11): mọi lỗi → đường cũ + câu ghi rõ bằng tiếng Việt (chữ kỹ thuật chỉ vào `log`). Dấu lệch,
 // KỂ CẢ ca chỉ lệch vài NCC → cả lượt đường cũ, không bỏ NCC, không trộn (K4, Khoa 01/12/2026). Chỉ chờ khi lý do tự hết
 // (stamp-gate.mjs waitGate). `memo` (runMemo) = nhớ trong lượt; null = không nhớ (test).
 export async function stdForRun(suppliers, io, { waitMs = WAIT_MS, everyMs = 60 * 1000, retryMs = RETRY_MS, timeoutS = 30, memo = null } = {}) {
-  const ids = new Set(suppliers.map((s) => s.id));
+  // Q1 (Khoa 07/12/2026): NCC `status: "incomplete"` KHÔNG vào phép so dấu. Lượt bot thật (answer / find) truyền cả bản ghi
+  // incomplete (allDocs("supplier") không lọc), nhưng Gợi ý không dùng chúng: web/catalog.js builder → addSupplier bỏ
+  // `s.status === "incomplete"`, bản chuẩn cũng bỏ (spec-standard.mjs, upload.mjs không đăng). 4 NCC chỉ có trên web (dấu `ahead`)
+  // từng đưa MỌI lượt về đường cũ. Chỉ bỏ khỏi phép so; `suppliers` trả về giữ nguyên. NCC đầy đủ lệch → vẫn đường cũ cả lượt (K4).
+  const ids = new Set(suppliers.filter((s) => s?.status !== "incomplete").map((s) => s.id));
   const log = io.log || (() => {});
   // Chỉ NCC lượt dùng: bản ghi "incomplete" / loại trừ trên web không vào bản chuẩn, cũng không vào lượt. NCC của lượt không có
   // dấu (không có trong danh sách trên web) → mục `updated_at: null`, cổng coi là lệch (N3, soát #1305; trước đây bị bỏ qua lặng lẽ).

@@ -31,3 +31,18 @@ test.describe("Phân tích lỗi", () => {
     await expect(chip).toHaveAttribute("title", /hết hạn mức/);
   });
 });
+
+// Gói chưa từng được phân tích (không có analysis, không có analysisreq; vd. gói không phải máy phát): "Chưa rõ", không
+// "Phân tích lỗi" (IB2600628036... 07/12/2026: analysisEmptyWhy(null) từng coi "không có bản phân tích" là kết quả hỏng).
+test.describe("chưa phân tích", () => {
+  test.use({ patch: { colls: { analysis: { [RICH]: null }, analysisreq: { [RICH]: null } } } });
+  test("cột Công Suất hiện Chưa rõ", async ({ page }) => {
+    await openApp(page);
+    const row = page.locator(`#grid tbody tr[data-key="${RICH}"]`);
+    await expect(row).toBeVisible();
+    await expect(row.locator(".chip", { hasText: "Phân tích lỗi" })).toHaveCount(0);
+    const hasCapInName = await row.locator(".cap").count();
+    test.skip(hasCapInName > 0, "gói mẫu ghi công suất trong tên hoặc HSMT");
+    await expect(row).toContainText("Chưa rõ");
+  });
+});

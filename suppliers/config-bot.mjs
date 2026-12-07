@@ -384,7 +384,19 @@ export async function api(q, { timeoutMs = 0 } = {}) {
   if (!r.ok) throw new Error(`${q}: HTTP ${r.status}`);
   return r.json();
 }
-export const doc = async (coll, id) => (await api(`kind=docs&coll=${coll}&id=${encodeURIComponent(id)}`))[0]?.data;
+// Bản phân tích bị bọc theo dạng tài liệu web (IB2600601829, 30/11/2026: analysis.result = { status, result: <phân tích>,
+// notes, ... }): bot đã gỡ khi đăng từ #1284, nhưng bản đăng trước đó còn nằm trên web. Không gỡ thì sizesFor không thấy
+// keyInfo.generatorCapacity, gói nhiều cỡ bị Gợi ý cấu hình như một cỡ (IB2600601829 chỉ có máy 80 kVA, Khoa 07/12/2026).
+// Cùng luật với unwrapAnalysisResult của web/index.html và unwrapAnalysis của bot/genbid-hsmt/sync-pure.js: sửa cả ba.
+const ANALYSIS_WRAP = new Set(["status", "result", "notes", "analyzedAt", "by", "highlights", "generatorSets", "basis", "error"]);
+const isObj = (o) => !!o && typeof o === "object" && !Array.isArray(o);
+export function unwrapAnalysisDoc(data) {
+  let r = data?.result;
+  for (let i = 0; i < 3 && isObj(r) && !isObj(r.keyInfo) && isObj(r.result) && Object.keys(r).every((k) => ANALYSIS_WRAP.has(k)); i++) r = r.result;
+  return r === data?.result ? data : { ...data, result: r };
+}
+const docOf = (coll, data) => (coll === "analysis" && data ? unwrapAnalysisDoc(data) : data);
+export const doc = async (coll, id) => docOf(coll, (await api(`kind=docs&coll=${coll}&id=${encodeURIComponent(id)}`))[0]?.data);
 // Every document of a collection, [{ id, data }] as api("kind=docs&coll=<c>") gives them. The large ones the bots read
 // again and again (supplier and bidhist, ~10 MB each) are kept on this PC; each call lists (id, updated_at) and reads
 // only the new or changed documents (Supabase egress, 2026-11-06). Any problem: the whole collection, as before.
@@ -396,6 +408,10 @@ export const rememberStamp = (data, id, u) => { if (data && typeof data === "obj
 // [{ id, updated_at }] cho các bản ghi đã biết updated_at lúc đọc; bản ghi chưa biết (đọc cả collection, NCC Tìm NCC vừa thêm) → null.
 export const readStampOf = (data) => { const s = data && typeof data === "object" ? READ_STAMP.get(data) : null; return s ? { id: s.id, updated_at: s.u } : null; };
 export async function allDocs(coll) {
+  const out = await allDocsRaw(coll);
+  return coll === "analysis" ? out.map((d) => ({ ...d, data: docOf(coll, d.data) })) : out;
+}
+async function allDocsRaw(coll) {
   const whole = () => api(`kind=docs&coll=${coll}`);
   const file = path.join(DOC_CACHE, `${coll}.json`);
   let stamps;

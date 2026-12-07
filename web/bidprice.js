@@ -61,7 +61,9 @@
   }
   // Same name rules as the bot (genbid-sync.js isGenset): a power plant's own generator is not a generator set.
   const GENSET_RE = /m[áa]y\s*ph[áa]t\s*(đi[ệe]n|[dđ]i[eê][sz][eê][ln]|dự\s*phòng)|m[áa]y\s*ph[áa]t[^,;:]{0,30}\d+\s*k[vV]?[aA]\b|\bgenset\b|\bmp[đd]\b/i;
-  const PLANT_RE = /tua\s*bin|turbine|tổ\s*máy\s*(số\s*)?[HS]?\d|nhà\s*máy\s*(thủy|thuỷ|nhiệt)\s*điện/i, SET_RE = /dự\s*phòng|[dđ]i[eê][sz][eê][ln]|\d\s*kva\b/i;
+  // "Tổ máy phát điện số 2, 4" of a power plant (IB2600609524, Khoa 07/12/2026), only when the name says nhiệt / thủy điện
+  // (a building's "tổ máy phát điện số 1", IB2400248942, stays a set). Same as PLANT_RE in sync-pure.js.
+  const PLANT_RE = /tua\s*bin|turbine|tổ\s*máy\s*(số\s*)?[HS]?\d|tổ\s*máy\s*phát\s*điện\s*số\s*[HS]?\d(?=.*(?:nhiệt|thủy|thuỷ)\s*điện)|(?:nhiệt|thủy|thuỷ)\s*điện.*tổ\s*máy\s*phát\s*điện\s*số\s*[HS]?\d|nhà\s*máy\s*(thủy|thuỷ|nhiệt)\s*điện/i, SET_RE = /dự\s*phòng|[dđ]i[eê][sz][eê][ln]|\d\s*kva\b/i;
   // Goods / section lines ("MPĐ diesel - Dây curoa" is a part, not a set): the rule as it was, "MPĐ" not read.
   const isGensetRow = (n) => { n = String(n || "").normalize("NFC"); return GENSET_RE.test(n) && (!PLANT_RE.test(n) || SET_RE.test(n)); };
   // Tender names: same rule in bot/genbid-hsmt/sync-pure.js (isGenset) and server/src/muasamcong.ts (isGeneratorTender),
@@ -74,7 +76,10 @@
   // "Máy nổ phát điện" is a set, and so is "máy phát" followed by its fuel or its power in kW (Khoa, 2026-11-26: only
   // names about a set, not the many "máy phát" parts and repairs of power plants, nor radio / signal transmitters).
   const ENGINE_SET_RE = /m[áa]y\s*n[ổo]\s*ph[áa]t\s*đi[ệe]n|m[áa]y\s*ph[áa]t(?!\s*(?:thanh|hình|sóng|xung|tín|tia|số|fm(?![a-z])|truyền|vô\s*tuyến))(?:\s*(?:xăng|dầu(?!\s*(?:nhớt|bôi)))|[^,;:]{0,30}?(?:chạy\s*(?:xăng|dầu)|\d\s*kw(?![a-z])))/i;
-  const isGensetName = (n) => { n = String(n || "").normalize("NFC"); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
+  // What the name leaves out is not bought: "(Không bao gồm thiết bị Trạm biến áp và Máy phát điện)" (IB2600617248, Khoa
+  // 07/12/2026); the clause runs to the next ")", ";" or the end. Same as NOT_INCL_RE in sync-pure.js.
+  const NOT_INCL_RE = /(?:không\s*(?:bao\s*)?gồm|ngoại\s*trừ)[^();]*/giu;
+  const isGensetName = (n) => { n = String(n || "").normalize("NFC").replace(NOT_INCL_RE, ""); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
   // Repair, upkeep, rental, parts and studies are priced differently from supplying a generator set.
   const SVC_RE = /sửa\s*chữa|bảo\s*dưỡng|bảo\s*trì|đại\s*tu|trung\s*tu|giám\s*sát\s*(thi\s*công|lắp\s*đặt)|thuê|phụ\s*tùng|vật\s*tư|chổi\s*than|thí\s*nghiệm|kiểm\s*định|tư\s*vấn|dầu\s*(nhớt|bôi\s*trơn)/i;
   // Moving or re-installing a set already owned (Khoa, 2026-11-03) is not supplying one either: "Di dời, lắp đặt máy phát

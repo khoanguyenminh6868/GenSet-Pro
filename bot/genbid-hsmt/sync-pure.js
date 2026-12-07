@@ -31,7 +31,9 @@ const has = (v) => v && v !== "undefined";
 const GENSET_RE = /m[áa]y\s*ph[áa]t\s*(đi[ệe]n|[dđ]i[eê][sz][eê][ln]|dự\s*phòng)|m[áa]y\s*ph[áa]t[^,;:]{0,30}\d+\s*k[vV]?[aA]\b|\bgenset\b|\bmp[đd]\b/i;
 // A power plant's own generator (turbine, "tổ máy số 2", thuỷ điện / nhiệt điện) is not a generator set, unless the name
 // says standby, diesel or kVA.
-const PLANT_RE = /tua\s*bin|turbine|tổ\s*máy\s*(số\s*)?[HS]?\d|nhà\s*máy\s*(thủy|thuỷ|nhiệt)\s*điện/i, SET_RE = /dự\s*phòng|[dđ]i[eê][sz][eê][ln]|\d\s*kva\b/i;
+// "Tổ máy phát điện số 2, 4 … Nhiệt điện Phả Lại" (IB2600609524, Khoa 07/12/2026) is a plant unit too, but only when the
+// name says nhiệt / thủy điện: "ắc quy cho tổ máy phát điện số 1 Kawasaki tòa nhà" (IB2400248942) is a building's set.
+const PLANT_RE = /tua\s*bin|turbine|tổ\s*máy\s*(số\s*)?[HS]?\d|tổ\s*máy\s*phát\s*điện\s*số\s*[HS]?\d(?=.*(?:nhiệt|thủy|thuỷ)\s*điện)|(?:nhiệt|thủy|thuỷ)\s*điện.*tổ\s*máy\s*phát\s*điện\s*số\s*[HS]?\d|nhà\s*máy\s*(thủy|thuỷ|nhiệt)\s*điện/i, SET_RE = /dự\s*phòng|[dđ]i[eê][sz][eê][ln]|\d\s*kva\b/i;
 // Tender-name rule, the same as isGensetName in web/bidprice.js and isGeneratorTender in server/src/muasamcong.ts (keep the
 // three alike; bot/test/sync-rules.test.mjs compares them on one list). "MPĐ" alone is a set (JS \b does not see Đ as a
 // letter, hence the lookarounds); wind / solar generators are not, unless the name also says diesel, standby or kVA.
@@ -41,7 +43,10 @@ const RENEW_RE = /máy\s*phát\s*(?:điện\s*)?(?:gió|mặt\s*trời|năng\s*l
 // "Máy nổ phát điện" is a set, and so is "máy phát" followed by its fuel or its power in kW (Khoa, 2026-11-26: only
 // names about a set, not the many "máy phát" parts and repairs of power plants, nor radio / signal transmitters).
 const ENGINE_SET_RE = /m[áa]y\s*n[ổo]\s*ph[áa]t\s*đi[ệe]n|m[áa]y\s*ph[áa]t(?!\s*(?:thanh|hình|sóng|xung|tín|tia|số|fm(?![a-z])|truyền|vô\s*tuyến))(?:\s*(?:xăng|dầu(?!\s*(?:nhớt|bôi)))|[^,;:]{0,30}?(?:chạy\s*(?:xăng|dầu)|\d\s*kw(?![a-z])))/i;
-const isGenset = (c) => { const n = String([].concat(c.bidName || c.pname || "")[0]).normalize("NFC"); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
+// What the name leaves out is not bought: "(Không bao gồm thiết bị Trạm biến áp và Máy phát điện)" (IB2600617248, Khoa
+// 07/12/2026). The clause runs to the next ")", ";" or the end; the rest of the name is read as usual.
+const NOT_INCL_RE = /(?:không\s*(?:bao\s*)?gồm|ngoại\s*trừ)[^();]*/giu;
+const isGenset = (c) => { const n = String([].concat(c.bidName || c.pname || "")[0]).normalize("NFC").replace(NOT_INCL_RE, ""); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
 const vnTime = (s) => (s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00").toISOString() : null);
 function histUrl(t) {
   const kq = has(t.inputResultId), P = HIST_PREFIX;
@@ -236,6 +241,12 @@ function isServiceTender(name, result) {
   if (/kh[ôo]ng\s*mua\s*(t[ổo]\s*)?m[áa]y/i.test(String(result?.keyInfo?.generatorCapacity || "").normalize("NFC"))) return true;
   return SERVICE_RE.test(n) && !BUY_SET_RE.test(n);
 }
+// Gói mà Sync tự gửi Phân tích (chuỗi tự động + lưới an toàn missedAuto): tên có "máy phát điện", qua luật tên gói máy phát
+// (isGenset: không "không bao gồm … máy phát điện", không máy phát của nhà máy điện), và KHÔNG là gói dịch vụ không mua máy
+// (thuê, bảo dưỡng, sửa chữa, vật tư…; Khoa 07/12/2026: IB2600624517 / IB2600624954 "… thuê máy phát điện … thi công
+// xây lắp"). Gói dịch vụ vẫn hiện trong danh sách, Phân tích tay được.
+const AUTO_RE = /m[áa]y\s*ph[áa]t\s*đi[ệe]n/i;
+const isAutoTender = (name) => { const n = String(name || "").normalize("NFC"); return AUTO_RE.test(n) && isGenset({ bidName: n }) && !isServiceTender(n); };
 const NOTICE_MAX = 20000, GOODS_MAX = 30000, WEBFORM_MAX = 50000;
 const KEEP = { analysis: ["II", "III", "V", "VII"], compare: ["II", "III", "V", "VII"], hsdt: ["II", "III", "IV", "V", "VII"], translation: ["V"], tlkt: ["III", "V"] };
 function splitSections(text) {
@@ -1225,7 +1236,7 @@ module.exports = {
   sig, isDecisionFile, isGpkd, HIST_PREFIX, has, GENSET_RE, PLANT_RE, SET_RE, isGenset, vnTime, histUrl, histTender, histWinningPrice,
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
   histConfigOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
-  SERVICE_RE, BUY_SET_RE, isServiceTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
+  SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
   technicalOfIII, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,
   capCompare, SPEC_COMP, specComp, sameItems, reqNear, itemBare, specTwin, specsMerge, specsEmpty, partHead,
