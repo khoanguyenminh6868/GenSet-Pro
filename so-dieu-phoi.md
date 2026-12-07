@@ -4,19 +4,19 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 15:00Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 16:20Z UTC)
 
-main = fd86da63 (07/12 merge thêm #1324 fd86da63; trước đó #1335 389a5d2a). Publish 389a5d2a thành công; kiểm sau fd86da63.
+main = 0d94d1d6 (#1341 bộ nhớ; trước đó #1324 fd86da63). Publish 389a5d2a thành công; kiểm sau fd86da63.
 
 PR MỞ (phiên cloud):
-- #1330 modelFacts bỏ NCC incomplete: soát KHÔNG ĐẠT vì sót S1 (cờ bật, dung tích bore × stroke) → phiên tác giả `session_011tAj4NQh6SJzuJWaJaygQs` sửa + đo cờ 1 → soát lại → merge TRƯỚC #1329.
-- #1329 cờ mặc định BẬT: `session_011tAj4NWdHT8kH2dMjUfQPf` (kiểm đo cờ tắt xong chưa) → tự đếm → soát → merge sau #1330 → update-bot máy.
-- #1333 changchai n2002 (9110a5d1; đo top 30 0 đổi, all 83 ra, 100 % changchai n2002): soát `session_011tAj4Nhhny3uDPxRDMLAgC` → merge.
-- #1336 GC400: dữ liệu ĐẠT, test bdk-bo-doc-d.test.mjs:77 hỏng sau gộp → `session_011tAj4My1WinS7KcbpedpRW` gộp main + sửa test → merge.
-- Dọn BĐK sau #1324 (6 cặp phím, VARIANT_WORD, bỏ ngoại lệ woodward): `session_011tAj4Mqxr8ZuCiKA6Va3Mv` → PR → soát.
-- C chấm BĐK HSMT: `session_011tAj4RV2P3Gjg37EYhSqFK` → PR + đo → soát. Sau bản đầu → B4.
+- #1330 vòng 2 (6c2f96dd, S1 sửa, đo cờ 1 = 0 đổi, CI xanh) + #1329 (5c8262b9; điều phối tự đếm TSV khớp 239 / 121 ra / 118 vào / 61 lượt): soát chung `session_011tAj4R3HKi2qiDY1QDhsWV` → merge #1330 rồi #1329 → update-bot máy. Phiên tác giả xong (`…NQh6SJzuJWaJaygQs`, `…NWdHT8kH2dMjUfQPf`), đóng sau khi soát đạt.
+- #1333 changchai n2002 (9110a5d1; đo top 30 0 đổi, all 83 ra, 100 % changchai n2002): soát `session_011tAj4Nhhny3uDPxRDMLAgC` (đang đo main / gộp thử) → merge.
+- #1336 GC400 (34338429): `session_011tAj4My1WinS7KcbpedpRW` gộp main + sửa test, chờ CI → merge.
+- #1342 dọn BĐK sau #1324: `session_011tAj4Mqxr8ZuCiKA6Va3Mv` đang đo top 30 → soát.
+- #1338 C chấm BĐK HSMT (DIRTY): `session_011tAj4RV2P3Gjg37EYhSqFK` chờ CI + đo → soát. Sau bản đầu → B4.
+- #1339 ("làm 3"), #1340 (cột CIL. green-power), #1337 (bộ nhớ): của phiên điều tra (Khoa trực tiếp) → điều phối soát / merge theo khuôn khi phiên đó báo xong.
 - Tờ DSE hai cột (Khoa ok): giao sau PR dọn BĐK.
-- Điều tra IB2600601829 XONG (`nghiem-thu/dieu-tra-IB2600601829.md`): cờ giải 0 / 134. Khoa nói TRỰC TIẾP với phiên `session_011tAj4Q9CzD2smDQYiFUAJK` (KHÔNG đóng phiên này, Khoa đang dùng): "làm 2" (C chấm cả bản sao BĐK, đời không ghi → cần xác nhận; đã nhắn phiên C), "làm 3" (bước chấm ghi số NCC khác qua bản chuẩn, cần xác nhận — phiên đó đang làm), bổ sung tờ hãng động cơ giao Codex + Gemini; PR bộ nhớ #1337 của phiên đó. Câu 1 (bấm Gợi ý lại) và 4 (bộ đọc cột "CIL.") chưa rõ Khoa đã trả lời chưa.
+- Điều tra IB2600601829 XONG (`nghiem-thu/dieu-tra-IB2600601829.md`): cờ giải 0 / 134. Khoa nói TRỰC TIẾP với phiên `session_011tAj4Q9CzD2smDQYiFUAJK` (KHÔNG đóng phiên này, Khoa đang dùng): "làm 2" (C chấm cả bản sao BĐK, đời không ghi → cần xác nhận; đã nhắn phiên C), "làm 3" (bước chấm ghi số NCC khác qua bản chuẩn, cần xác nhận — phiên đó đang làm), bổ sung tờ hãng động cơ giao Codex + Gemini; PR bộ nhớ #1337 của phiên đó. Câu 4 (cột "CIL.") Khoa đã duyệt → PR #1340; câu 1 (bấm Gợi ý lại) chưa rõ.
 - 15:25–16:00Z các phiên dừng (nghi hết hạn mức 5 giờ), chạy lại 16:00Z.
 Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích mọi dòng top 30.
 
