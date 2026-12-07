@@ -45,12 +45,15 @@ export function shownOf(c) {
     const set = new Set();
     for (const v of r.values) {
       if (r.kind === "io") for (const p of v.parts) for (const n of p.counts) set.add(`${p.kind}=${n}`);
-      else if (r.kind === "p") {
-        for (const t of v.src) set.add(`${r.key}=${t}`);
-        for (const f of v.fields) if (f !== r.key) set.add(`${f}=${/nguồn ghi không có$/.test(v.text) ? "Không" : "Có"}`);
+      else if (r.kind === "p" || r.kind === "es") {
+        // Dòng "Dừng khẩn" (es) tách từ dòng Bảo vệ: tính vào khoá "protections" (tên nguồn + bool emergency_stop).
+        const k = r.kind === "es" ? "protections" : r.key, no = r.kind === "es" ? v.text === "Không" : /nguồn ghi không có$/.test(v.text);
+        for (const t of v.src) set.add(`${k}=${t}`);
+        for (const f of v.fields) if (f !== k) set.add(`${f}=${no ? "Không" : "Có"}`);
       } else set.add(v.text);
     }
-    out.set(r.key, set);
+    const k = r.kind === "es" ? "protections" : r.key;
+    out.set(k, new Set([...(out.get(k) || []), ...set]));
   }
   return out;
 }
@@ -59,10 +62,13 @@ export function canonCheck(c) {
   const bad = [];
   let raw = 0;
   const vi = new Map(STD.PROT_CANON.map(([id, t]) => [id, t]));
-  if (c) for (const s of c.sections) for (const r of s.rows) if (r.kind === "p") for (const v of r.values) {
+  if (c) for (const s of c.sections) for (const r of s.rows) if (r.kind === "p" || r.kind === "es") for (const v of r.values) {
+    if (r.kind === "es") { if (v.id !== "emergency_stop" || !["Có", "Không"].includes(v.text)) bad.push(`dung-khan:${v.text}`); }
+    else if (v.id === "emergency_stop" || (r.key !== "protections" && r.key !== "alarms")) bad.push(`dung-khan-trong-danh-sach:${v.text}`);
     if (!v.id) { raw++; if (v.src.length !== 1 || v.text !== v.src[0] || STD.protCanonOf(v.src[0]).id) bad.push(`nguyen-van:${v.text}`); continue; }
-    if (!v.text.startsWith(vi.get(v.id))) bad.push(`chu:${v.text}`);
-    for (const t of v.src) if (STD.protCanonOf(t).id !== v.id) bad.push(`id:${t}→${v.id}`);
+    if (r.kind === "p" && !v.text.startsWith(vi.get(v.id))) bad.push(`chu:${v.text}`);
+    // Một tên nguồn có thể ra hai tên chuẩn (81O/U): tên nguồn phải có id của dòng trong danh sách id của nó.
+    for (const t of v.src) if (!STD.protCanonOf(t).all.some((x) => x.id === v.id)) bad.push(`id:${t}→${v.id}`);
   }
   return { bad, raw };
 }

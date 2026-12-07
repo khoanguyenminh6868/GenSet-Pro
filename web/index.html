@@ -308,6 +308,8 @@ table.spec1 thead{display:none}table.spec1,table.spec1 tbody,table.spec1 tr,tabl
 .kv dt.rt,.kv dd.rt{grid-column:1/-1}.kv dd.rt{margin-bottom:6px}.rtable th,.rtable td{white-space:nowrap}.rtable td .chip{white-space:nowrap!important;max-width:none!important;overflow-wrap:normal!important}.rtable td.num{text-align:right;font-variant-numeric:tabular-nums}.rtable th.num{text-align:right}
 /* Thông số bộ điều khiển (catStdCtlHtml): ba khối, mỗi khối một lưới nhãn / giá trị; chữ xuống dòng ở khoảng trắng, chỉ cắt giữa từ khi một từ dài hơn cả dòng. */
 .ctlsec{margin:6px 0 10px}.ctlsec>b{display:block;margin-bottom:4px}.kv.ctl{margin-bottom:4px}.kv.ctl dd{overflow-wrap:break-word}.ctlsub{font-size:12px;font-weight:600;color:var(--muted);margin:6px 0 2px}.ctlsub:first-child{margin-top:0}.ctlsrc{margin-left:10px}
+/* Nhóm gập của khối Bảo vệ (Tên khác, Cảnh báo): dòng bấm cao ≥ 28 px cho ngón tay ở mobile; nội dung thụt vào. */
+details.ctlfold{margin:4px 0 2px}details.ctlfold>summary{list-style:none;cursor:pointer;font-size:12px;font-weight:600;color:var(--violet);padding:5px 0;min-height:28px;box-sizing:border-box;display:flex;align-items:center;gap:6px}details.ctlfold>summary::-webkit-details-marker{display:none}details.ctlfold[open]>summary>.chev{transform:rotate(90deg)}details.ctlfold>summary>.chev{display:inline-block;transition:transform .15s}.ctlfoldb{padding-left:10px;border-left:2px solid var(--line)}
 .kv dd.hl-price{color:var(--mint);font-weight:600}.kv dd.hl-qty,.pline .qty{color:var(--amber);font-weight:600}.kv dd.hl-close{color:var(--rose);font-weight:600}
 .doclist{display:flex;flex-direction:column;gap:6px}
 .docrow{display:flex;gap:10px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 10px;flex-wrap:wrap}
@@ -4318,12 +4320,17 @@ function catStdRatingsHtml(g) {
 // mỗi giá trị khác nhau một dòng con. Trường nguồn không ghi: không có dòng (KHÔNG "Không"). Ô giá trị không cắt giữa số / đơn vị.
 // Nhóm thứ tư "Bảo vệ, hiển thị" (Khoa 03/12/2026): dòng Bảo vệ / Cảnh báo (kiểu "p") chia nhóm con (Động cơ · Máy phát · …), mỗi tên
 // chuẩn kèm các tên nguồn gộp vào ở dòng nhỏ "tên nguồn" (bool không có tên nguồn); tên không khớp bảng hiện nguyên văn.
+// sua-1319 (Khoa 07/12/2026): nhóm con "Tên khác" và cả dòng "Cảnh báo" GẬP sẵn (<details>, bấm mới mở, hiện số mục); "Dừng khẩn" là
+// dòng riêng (kiểu "es", ctlOf) ngay dưới dòng Bảo vệ.
 const catStdCtlValHtml = (v) => h`<div><b>${v.text}</b> <span class="muted small">(${catStdSupText(v)})</span>${raw(v.src && v.src.length && !(v.src.length === 1 && v.src[0] === v.text) ? h`<div class="muted small ctlsrc">tên nguồn: ${v.src.join("; ")}</div>` : "")}</div>`;
+const catStdCtlFold = (label, n, body) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>${label}: ${n} mục</summary><div class="ctlfoldb">${raw(body)}</div></details>`;
 function catStdCtlRowHtml(r) {
   if (r.kind !== "p") return r.values.map(catStdCtlValHtml).join("");
   const subs = [];
-  for (const v of r.values) { if (!subs.length || subs[subs.length - 1].vi !== v.subVi) subs.push({ vi: v.subVi, values: [] }); subs[subs.length - 1].values.push(v); }
-  return subs.map((s) => h`<div class="ctlsub">${s.vi}</div>${raw(s.values.map(catStdCtlValHtml).join(""))}`).join("");
+  for (const v of r.values) { if (!subs.length || subs[subs.length - 1].vi !== v.subVi) subs.push({ vi: v.subVi, sub: v.sub, values: [] }); subs[subs.length - 1].values.push(v); }
+  const body = subs.map((s) => (s.sub === "khac" ? catStdCtlFold(s.vi, s.values.length, s.values.map(catStdCtlValHtml).join(""))
+    : h`<div class="ctlsub">${s.vi}</div>${raw(s.values.map(catStdCtlValHtml).join(""))}`)).join("");
+  return r.key === "alarms" ? catStdCtlFold("Cảnh báo", r.values.length, body) : body;
 }
 function catStdCtlHtml(g) {
   return g.std.sections.map((s) => h`<div class="ctlsec"><b>${s.vi}</b><dl class="kv kvw ctl">${raw(s.rows.map((r) => h`<dt>${r.label}</dt><dd>${raw(catStdCtlRowHtml(r))}</dd>`).join(""))}</dl></div>`).join("")

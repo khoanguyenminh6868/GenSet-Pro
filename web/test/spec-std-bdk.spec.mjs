@@ -16,9 +16,12 @@ const STD = { controller: [
   // Chỉ có hãng / model / nơi sản xuất / trường chưa làm (cellular_sms, governor_avr_control): không vẽ mục.
   row("DSE6020", { brand: [it("Deep Sea")], model: [it("DSE6020")], made_in: [it("GB")], cellular_sms: [it(true)], governor_avr_control: [it(true)] }),
   // Có khối "Bảo vệ, hiển thị" (bdk-web-a): tên trùng nghĩa gộp một tên chuẩn, bool đã có trong danh sách không lặp, cảnh báo dòng riêng.
+  // sua-1319: "Gen Over Current" gộp với bool Quá dòng; "Emergency Stop" + bool → dòng riêng "Dừng khẩn"; 81O/U phía lưới ra hai tên chuẩn;
+  // "Maintenance Due" nguyên văn ở nhóm "Tên khác" gập sẵn; cả dòng Cảnh báo gập sẵn.
   row("DSE7420", { usb: [it(true)], protections: [it("Overfrequency (ANSI 81H)"), it("Overfrequaency (ANSI 81O)"), it("Overspeed (ANSI 12)"), it("Reverse power (ANSI 32R)"),
-    it("Busbar/mains under-voltage (ANSI 27P)"), it("Aux Battery Under Voltage (ANSI 27X)")], prot_reverse_power: [it(true)], prot_overcurrent: [it(true)], emergency_stop: [it(true)],
-    alarms: [it("LOW BATTERY VOLTAGE")], display: [it("132 × 64 px"), it("Build-in monochromatic 3.2\"")], languages: [it("Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French")],
+    it("Busbar/mains under-voltage (ANSI 27P)"), it("Aux Battery Under Voltage (ANSI 27X)"), it("Gen Over Current"), it("Emergency Stop"), it("Maintenance Due"),
+    it("Mains Protection: Over/under frequency (ANSI 81O/U)")], prot_reverse_power: [it(true)], prot_overcurrent: [it(true)], emergency_stop: [it(true)],
+    alarms: [it("LOW BATTERY VOLTAGE"), it("Over Speed Warn"), it("Charge Alt Fail")], display: [it("132 × 64 px"), it("Build-in monochromatic 3.2\"")], languages: [it("Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French")],
     event_log: [it(150)], io: [it({ kind: "digital_in", count: 8 }), it({ kind: "digital_out", count: 10 }), it({ kind: "analogue_in", count: 6 })],
     max_sets: [it(254, 1, { cond: { application: "gensets and/or bus tie breakers, all controllers must have software version 6.23 or later" } }), it(32, 1, { cond: { application: "Island power management" } })],
     ul: [it(true)] }),
@@ -103,17 +106,42 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       const dd = page.locator("#catBody dt", { hasText: "Chức năng, giao tiếp, điện / cơ" }).locator("xpath=following-sibling::dd[1]");
       await expect(dd.locator(".ctlsec > b")).toHaveText(["Giao tiếp", "Bảo vệ, hiển thị"]);
       const sec = dd.locator(".ctlsec", { has: page.locator("b", { hasText: "Bảo vệ, hiển thị" }) });
-      await expect(sec.locator(":scope > dl > dt")).toHaveText(["Bảo vệ", "Cảnh báo", "Màn hình", "Ngôn ngữ", "Nhật ký sự kiện", "Ngõ vào / ra", "Hoà tối đa", "Chứng nhận UL"]);
+      await expect(sec.locator(":scope > dl > dt")).toHaveText(["Bảo vệ", "Dừng khẩn", "Cảnh báo", "Màn hình", "Ngôn ngữ", "Nhật ký sự kiện", "Ngõ vào / ra", "Hoà tối đa", "Chứng nhận UL"]);
       const prot = sec.locator(":scope > dl > dt", { hasText: /^Bảo vệ$/ }).locator("xpath=following-sibling::dd[1]");
+      if (process.env.BDK_SHOT) await sec.screenshot({ path: `${process.env.BDK_SHOT}/bdk-bao-ve-${vp.width}-gap.png` });
       await expect(prot.locator(".ctlsub")).toHaveText(["Động cơ", "Máy phát", "Thanh cái / lưới", "Nguồn phụ"]);
-      await expect(prot.locator(":scope > div > b")).toHaveText(["Quá tốc độ (ANSI 12)", "Dừng khẩn", "Quá tần (ANSI 81H / 81O)", "Quá dòng", "Công suất ngược (ANSI 32R)",
-        "Thấp áp thanh cái / lưới (ANSI 27P)", "Thấp áp nguồn phụ / ắc quy (ANSI 27X)"]);
-      // Tên nguồn gộp vào tên chuẩn hiện ở dòng nhỏ; bool (Dừng khẩn, Quá dòng) không có dòng tên nguồn.
+      // "Dừng khẩn" không còn trong nhóm Động cơ; bool Quá dòng gộp với "Gen Over Current" (một dòng, không lặp); 81O/U lưới ra hai tên.
+      await expect(prot.locator(":scope > div > b")).toHaveText(["Quá tốc độ (ANSI 12)", "Quá tần (ANSI 81H / 81O)", "Quá dòng", "Công suất ngược (ANSI 32R)",
+        "Thấp áp thanh cái / lưới (ANSI 27P)", "Thấp tần thanh cái / lưới (ANSI 81U)", "Quá tần thanh cái / lưới (ANSI 81O)", "Thấp áp nguồn phụ / ắc quy (ANSI 27X)"]);
+      // Tên nguồn gộp vào tên chuẩn hiện ở dòng nhỏ.
       await expect(prot.locator(".ctlsrc", { hasText: "Overfrequency (ANSI 81H); Overfrequaency (ANSI 81O)" })).toHaveCount(1);
-      await expect(prot.locator(".ctlsrc")).toHaveCount(5);
+      await expect(prot.locator(".ctlsrc", { hasText: "tên nguồn: Gen Over Current" })).toHaveCount(1);
+      await expect(prot.locator(".ctlsrc")).toHaveCount(8);
+      // "Tên khác" GẬP sẵn: thấy dòng bấm (số mục), không thấy tên; bấm mới mở.
+      const other = prot.locator("details.ctlfold");
+      await expect(other).toHaveCount(1);
+      await expect(other.locator("summary")).toHaveText("▸Tên khác (nguyên văn nguồn): 1 mục");
+      await expect(other).not.toHaveAttribute("open", "");
+      await expect(other.getByText("Maintenance Due")).toBeHidden();
+      await other.locator("summary").click();
+      await expect(other.getByText("Maintenance Due")).toBeVisible();
+      // Dòng riêng "Dừng khẩn: Có" ngay dưới Bảo vệ, tên nguồn "Emergency Stop" ở dòng nhỏ.
+      const es = sec.locator(":scope > dl > dt", { hasText: "Dừng khẩn" }).locator("xpath=following-sibling::dd[1]");
+      await expect(es.locator(":scope > div > b")).toHaveText(["Có"]);
+      await expect(es.locator(".ctlsrc")).toHaveText("tên nguồn: Emergency Stop");
+      // Cảnh báo GẬP sẵn cả dòng; mở ra thì nhóm con + "Tên khác" bên trong cũng gập.
       const cb = sec.locator(":scope > dl > dt", { hasText: "Cảnh báo" }).locator("xpath=following-sibling::dd[1]");
-      await expect(cb.locator(".ctlsub")).toHaveText(["Nguồn phụ"]);
-      await expect(cb.locator(":scope > div > b")).toHaveText(["Thấp áp nguồn phụ / ắc quy"]);
+      const cbf = cb.locator(":scope > details.ctlfold");
+      await expect(cbf.locator(":scope > summary")).toHaveText("▸Cảnh báo: 3 mục");
+      await expect(cb.getByText("Thấp áp nguồn phụ / ắc quy")).toBeHidden();
+      const sum = await cbf.locator(":scope > summary").boundingBox();
+      expect(sum.height).toBeGreaterThanOrEqual(28);
+      await cbf.locator(":scope > summary").click();
+      await expect(cb.locator(".ctlsub")).toHaveText(["Động cơ", "Nguồn phụ"]);
+      await expect(cbf.locator(":scope > .ctlfoldb > div > b")).toHaveText(["Quá tốc độ", "Thấp áp nguồn phụ / ắc quy"]);
+      await expect(cb.getByText("Charge Alt Fail")).toBeHidden();
+      await cb.locator("details.ctlfold details.ctlfold > summary").click();
+      await expect(cb.getByText("Charge Alt Fail")).toBeVisible();
       const text = await sec.innerText();
       for (const t of ["132 × 64 px", "Build-in monochromatic 3.2\"", "Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French", "150 sự kiện",
         "Vào số 8 · Ra số 10 · Vào tương tự 6", "32 tổ máy — Island power management", "254 tổ máy — gensets and/or bus tie breakers, all controllers must have software version 6.23 or later"]) expect(text).toContain(t);
@@ -124,6 +152,7 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       expect(m.right).toBeLessThanOrEqual(m.vw + 1);
       // Ảnh cho báo cáo (chỉ khi đặt BDK_SHOT=<thư mục>): khung nhìn ở đầu khối và ở dòng cuối.
       if (process.env.BDK_SHOT) {
+        await sec.screenshot({ path: `${process.env.BDK_SHOT}/bdk-bao-ve-${vp.width}-mo.png` });
         await sec.evaluate((e) => e.scrollIntoView({ block: "start" }));
         await page.screenshot({ path: `${process.env.BDK_SHOT}/bdk-bao-ve-${m.vw}-1.png` });
         await sec.locator(":scope > dl > dt").last().evaluate((e) => e.scrollIntoView({ block: "end" }));

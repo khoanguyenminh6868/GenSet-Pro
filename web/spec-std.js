@@ -30,32 +30,34 @@
   ];
   const CTL_FIELDS = CTL_SECTIONS.flatMap(([, items]) => items.flatMap(([k, , kind, extra]) => [k, ...(kind === "p" ? extra.map(([b]) => b) : [])]));
 
-  // Tên chuẩn bảo vệ / cảnh báo (bdk-bao-ve-de-xuat mục 2–3, Khoa duyệt 03/12/2026): [id, tên Việt, nhóm con, mã ANSI (regex trên mã nguồn
-  // ghi trong "(ANSI …)"), chữ (regex trên tên, CHỈ cho mục nguồn không ghi mã)]. Thứ tự = thứ tự hiện trong nhóm con. Bảo vệ phía thanh
-  // cái / lưới (chữ "Busbar/mains" + mã 27 / 59 / 81U / 81O) và ANSI 47 có chữ "phase sequence" xếp riêng trước bảng (protCanonOf).
-  // mains_decoupling / emergency_stop chỉ đến từ bool. Tên không khớp mục nào: hiện NGUYÊN VĂN ở nhóm "khac" (không tự gom, không bỏ).
+  // Tên chuẩn bảo vệ / cảnh báo (bdk-bao-ve-de-xuat mục 2–3, Khoa duyệt 03/12/2026): [id, tên Việt, nhóm con, mã ANSI (regex trên MỘT mã
+  // nguồn ghi trong "(ANSI …)" / "(IEEE C37.2 …)"), chữ (regex trên tên ĐÃ CHUẨN HOÁ, CHỈ cho mục nguồn không ghi mã; xem protCore)].
+  // Thứ tự = thứ tự hiện trong nhóm con. Phía thanh cái / lưới (tên có "Busbar" / "Mains" / "Bus") đọc riêng qua PROT_SIDE (protCanonAll).
+  // mains_decoupling chỉ đến từ bool. emergency_stop (bool + tên "Emergency Stop") KHÔNG ở nhóm con nào: ctlOf tách thành dòng riêng
+  // "Dừng khẩn" ngay dưới dòng Bảo vệ (Khoa 07/12/2026). Tên không khớp mục nào: hiện NGUYÊN VĂN ở nhóm "khac" (không tự gom, không bỏ).
+  // Bảng đồng nghĩa (sua-1319, Khoa 07/12/2026 "chỉ khi chắc cùng nghĩa"): thêm tên = thêm vào regex chữ + ca trong spec-std-ctl.test.mjs.
   const PROT_SUBS = [["dong-co", "Động cơ"], ["may-phat", "Máy phát"], ["hoa-luoi", "Hoà lưới"], ["luoi", "Thanh cái / lưới"], ["nguon-phu", "Nguồn phụ"], ["khac", "Tên khác (nguyên văn nguồn)"]];
   const PROT_CANON = [
-    ["overspeed", "Quá tốc độ", "dong-co", /^12$/, /^over-?speed$/i],
-    ["underspeed", "Thấp tốc độ", "dong-co", /^14$/, /^under-?speed$/i],
-    ["fail_to_start", "Khởi động không thành", "dong-co", null, /^start fail$/i],
-    ["fail_to_stop", "Dừng không thành", "dong-co", null, /^stop fail$/i],
-    ["low_temperature", "Nhiệt độ thấp", "dong-co", null, /^low temperature$/i],
-    ["emergency_stop", "Dừng khẩn", "dong-co", null, null],
-    ["undervoltage", "Thấp áp", "may-phat", /^27P?$/, null],
-    ["overvoltage", "Quá áp", "may-phat", /^59P?$/, null],
-    ["underfrequency", "Thấp tần", "may-phat", /^81[UL]$/, null],
-    ["overfrequency", "Quá tần", "may-phat", /^81[OH]$/, null],
-    ["overcurrent", "Quá dòng", "may-phat", /^(50|51)(TD|P|V|C)?(\/(50|51)(TD|P|V)?)*$/, null],
+    ["overspeed", "Quá tốc độ", "dong-co", /^12$/, /^over ?speed$/],
+    ["underspeed", "Thấp tốc độ", "dong-co", /^14$/, /^under ?speed$/],
+    ["fail_to_start", "Khởi động không thành", "dong-co", null, /^(start fail|fail(ed)? to start)$/],
+    ["fail_to_stop", "Dừng không thành", "dong-co", null, /^(stop fail|fail(ed)? to stop)$/],
+    ["low_temperature", "Nhiệt độ thấp", "dong-co", null, /^(low temp(erature)?|engine temp low)$/],
+    ["emergency_stop", "Dừng khẩn", "dong-co", null, /^emergency stop$/],
+    ["undervoltage", "Thấp áp", "may-phat", /^27P?$/, /^under ?voltage$/],
+    ["overvoltage", "Quá áp", "may-phat", /^59P?$/, /^over ?voltage$/],
+    ["underfrequency", "Thấp tần", "may-phat", /^81[UL]$/, /^under ?freq(uency)?$/],
+    ["overfrequency", "Quá tần", "may-phat", /^81[OH]$/, /^over ?freq(uency)?$/],
+    ["overcurrent", "Quá dòng", "may-phat", /^(50|51)(TD|P|V|C)?$/, /^over ?current( fault)?$/],
     ["directional_oc", "Quá dòng có hướng", "may-phat", /^67$/, null],
-    ["earth_fault", "Chạm đất", "may-phat", /^(50G|50N|51N|64)$/, null],
-    ["reverse_power", "Công suất ngược", "may-phat", /^32R$/, null],
-    ["overload", "Quá tải", "may-phat", /^(32|32P|32F)$/, /^(overload|excess power)$/i],
+    ["earth_fault", "Chạm đất", "may-phat", /^(50G|50N|51N|64)$/, /^earth fault$/],
+    ["reverse_power", "Công suất ngược", "may-phat", /^32R$/, /^reverse power$/],
+    ["overload", "Quá tải", "may-phat", /^(32|32P|32F)$/, /^(overload|excess power|over power)$/],
     ["undercurrent", "Thấp dòng", "may-phat", /^37$/, null],
-    ["current_unbalance", "Lệch dòng / dòng thứ tự nghịch", "may-phat", /^46$/, null],
-    ["voltage_unbalance", "Lệch áp / áp thứ tự nghịch", "may-phat", /^47$/, null],
-    ["phase_sequence", "Sai thứ tự pha", "may-phat", null, /phase sequence/i],
-    ["loss_excitation", "Mất kích từ / nhận công suất phản kháng", "may-phat", /^(40|32RV)$/, null],
+    ["current_unbalance", "Lệch dòng / dòng thứ tự nghịch", "may-phat", /^46$/, /^(unbalanced current|negative sequence current)$/],
+    ["voltage_unbalance", "Lệch áp / áp thứ tự nghịch", "may-phat", /^47$/, /^volt(age)? unbalance$/],
+    ["phase_sequence", "Sai thứ tự pha", "may-phat", null, /^(phase seq(uence)?( wrong| error)?|reverse phase( sequence)?)$/],
+    ["loss_excitation", "Mất kích từ / nhận công suất phản kháng", "may-phat", /^(40|32RV)$/, /^loss (of )?excitation( fault)?$/],
     ["over_excitation", "Quá kích từ / phát công suất phản kháng", "may-phat", /^32FV$/, null],
     ["thermal", "Nhiệt độ (giám sát nhiệt)", "may-phat", /^49T?$/, null],
     ["breaker_fail", "Hỏng máy cắt", "may-phat", /^50BF$/, null],
@@ -66,23 +68,69 @@
     ["bus_overvoltage", "Quá áp thanh cái / lưới", "luoi", null, null],
     ["bus_underfrequency", "Thấp tần thanh cái / lưới", "luoi", null, null],
     ["bus_overfrequency", "Quá tần thanh cái / lưới", "luoi", null, null],
-    ["mains_phase_order", "Sai thứ tự pha lưới", "luoi", null, /^mains phase order fail$/i],
-    ["aux_undervoltage", "Thấp áp nguồn phụ / ắc quy", "nguon-phu", /^27(X|DC)$/, /^low battery voltage$/i],
-    ["aux_overvoltage", "Quá áp nguồn phụ / ắc quy", "nguon-phu", /^59(X|DC)$/, null],
+    ["mains_phase_order", "Sai thứ tự pha thanh cái / lưới", "luoi", null, null],
+    ["aux_undervoltage", "Thấp áp nguồn phụ / ắc quy", "nguon-phu", /^27(X|DC)$/, /^(low battery voltage|battery (under volt(age)?|low voltage))$/],
+    ["aux_overvoltage", "Quá áp nguồn phụ / ắc quy", "nguon-phu", /^59(X|DC)$/, /^battery (over volt(age)?|high voltage)$/],
+  ];
+  // Phía thanh cái / lưới: [id, mã, chữ (sau khi bỏ tiền tố Mains / Bus / Busbar)]. ROCOF / vector shift phía lưới giữ tên Hoà lưới.
+  const PROT_SIDE = [
+    ["bus_undervoltage", /^27P?$/, /^under ?voltage$/], ["bus_overvoltage", /^59P?$/, /^over ?voltage$/],
+    ["bus_underfrequency", /^81[UL]$/, /^under ?freq(uency)?$/], ["bus_overfrequency", /^81[OH]$/, /^over ?freq(uency)?$/],
+    ["mains_phase_order", /^47$/, /^phase (order fail|seq(uence)?( wrong| error)?)$/], ["rocof", /^81R$/, /^rocof$/], ["vector_shift", /^78$/, /^vector shift$/],
   ];
   // Bool không thêm dòng khi danh sách đã có một trong các tên chuẩn này (không lặp). Bool khác: cùng tên chuẩn.
   const PROT_COVER = { mains_decoupling: ["rocof", "vector_shift"] };
-  // Tên nguồn → { id, codes }; id null = không khớp bảng (hiện nguyên văn). "Tên (ANSI mã)" là cách bản chuẩn ghi mã.
-  function protCanonOf(name) {
-    const m = String(name).match(/^(.*)\s\(ANSI ([^)]+)\)$/), text = (m ? m[1] : String(name)).trim(), code = m ? m[2].trim() : null;
-    const codes = code ? code.split("/").map((c) => c.trim()).filter(Boolean) : [];
-    if (code && /busbar|mains/i.test(text)) {
-      const id = /^27/.test(code) ? "bus_undervoltage" : /^59/.test(code) ? "bus_overvoltage" : /^81U/.test(code) ? "bus_underfrequency" : /^81O/.test(code) ? "bus_overfrequency" : null;
-      if (id) return { id, codes };
+  // Chuẩn hoá tên nguồn trước khi so chữ: chữ thường, "." / "-" / ":" thành khoảng trắng; bỏ hậu tố mức tác động (Shutdown / Warn /
+  // Warning / "Wan" (gõ sai của Warn, cùng model có "Under Voltage Warn") / Alarm: cùng một bảo vệ, khác mức); phía: "Mains Protection" /
+  // "Mains" / "Busbar" / "Bus" → lưới; "Gen" / "Genset" / "Generator" / "AC" → máy phát (bỏ tiền tố); "DC" → nguồn phụ.
+  function protCore(text) {
+    let t = String(text).toLowerCase().replace(/[.\-:/]/g, " ").replace(/\s+/g, " ").trim().replace(/ (shutdown|warn|warning|wan|alarm)$/, "");
+    let side = null;
+    const p = t.match(/^(mains protection|mains|busbar mains|busbar|bus|genset|generator|gen|ac|dc) (.+)$/);
+    if (p) { side = /^(mains|bus)/.test(p[1]) ? "luoi" : p[1] === "dc" ? "dc" : "gen"; t = p[2]; }
+    return { t, side };
+  }
+  // Mã nguồn → danh sách mã đơn: "50/50TD" → 50, 50TD; "81O/U", "81 O/U" → 81O, 81U; "12 & 14" → 12, 14.
+  function protCodes(code) {
+    const out = [];
+    for (const raw of String(code).split(/\s*(?:\/|&|,)\s*/)) {
+      const c = raw.replace(/\s+/g, "").toUpperCase();
+      if (!c) continue;
+      const prev = out.length ? out[out.length - 1].match(/^\d+/) : null;
+      out.push(/^[A-Z]+$/.test(c) && prev ? prev[0] + c : c);
     }
-    if (code === "47" && /phase sequence/i.test(text)) return { id: "phase_sequence", codes };
-    for (const [id, , , re, tx] of PROT_CANON) if (code ? re && re.test(code) : tx && tx.test(text)) return { id, codes };
-    return { id: null, codes };
+    return out;
+  }
+  // Tên nguồn → [{ id, codes }] (một tên nguồn có thể là HAI bảo vệ: "Over/under frequency (ANSI 81 O/U)" → Quá tần + Thấp tần);
+  // rỗng = không khớp bảng (hiện nguyên văn). "Tên (ANSI mã)" là cách bản chuẩn ghi mã; Deep Sea ghi "(IEEE C37.2 mã)" (cùng số thiết bị).
+  function protCanonAll(name) {
+    const m = String(name).match(/^(.*)\s\((?:ANSI|IEEE (?:C)?37\.2) ([^)]+)\)$/), text = (m ? m[1] : String(name)).trim();
+    const { t, side } = protCore(text);
+    const out = [], put = (id, c) => { let e = out.find((x) => x.id === id); if (!e) out.push((e = { id, codes: [] })); if (c && !e.codes.includes(c)) e.codes.push(c); };
+    if (!m) {
+      if (side === "luoi") { for (const [id, , tx] of PROT_SIDE) if (tx.test(t)) { put(id); break; } return out; }
+      if (side === "dc") { if (/^under ?voltage$/.test(t)) put("aux_undervoltage"); else if (/^over ?voltage$/.test(t)) put("aux_overvoltage"); return out; }
+      for (const [id, , , , tx] of PROT_CANON) if (tx && tx.test(t)) { put(id); break; }
+      // "Overspeed Device" / "Underspeed Device" (Deep Sea) ghi mã nên không tới đây; "Over and under …" không đoán.
+      return out;
+    }
+    const lr = /busbar|mains/i.test(text) || side === "luoi";
+    for (const c of protCodes(m[2])) {
+      if (lr) { const s = PROT_SIDE.find(([, re]) => re.test(c)); if (s) put(s[0], c); continue; }
+      if (side === "dc" && /^(27|59)$/.test(c)) { put(c === "27" ? "aux_undervoltage" : "aux_overvoltage", c); continue; }
+      // ANSI 47 là áp thứ tự nghịch; tên ghi "phase sequence" / "phase rotation" là sai thứ tự pha. 32 "Directional Power" không biết chiều: nguyên văn.
+      if (c === "47" && /phase (sequence|rotation)/i.test(text)) { put("phase_sequence", c); continue; }
+      if (c === "32" && /directional/i.test(text)) continue;
+      const hit = PROT_CANON.find(([, , , re]) => re && re.test(c));
+      if (hit) put(hit[0], c);
+    }
+    // Có mã mà một mã không đọc được: KHÔNG gán một phần (hiện nguyên văn cả tên), trừ khi mọi mã đọc được.
+    return out.reduce((n, e) => n + e.codes.length, 0) === protCodes(m[2]).length ? out : [];
+  }
+  // Tên nguồn → { id (đầu tiên, null = nguyên văn), codes, all }.
+  function protCanonOf(name) {
+    const all = protCanonAll(name);
+    return { id: all.length ? all[0].id : null, codes: all.length ? all[0].codes : [], all };
   }
   const IO_KINDS = [["digital_in", "Vào số"], ["digital_out", "Ra số"], ["analogue_in", "Vào tương tự"], ["analogue_out", "Ra tương tự"]];
 
@@ -504,8 +552,9 @@
     for (const it of list) {
       const v = it && typeof it === "object" ? it.value : undefined;
       if (typeof v !== "string" || !v.trim() || v.length > CTL_TEXT_MAX) return null;
-      const { id, codes } = protCanonOf(v.trim());
-      add(id ? id : `raw:${v.trim()}`, id, it, key, v.trim(), codes);
+      const all = protCanonAll(v.trim());
+      if (!all.length) add(`raw:${v.trim()}`, null, it, key, v.trim(), []);
+      for (const { id, codes } of all) add(id, id, it, key, v.trim(), codes);
     }
     for (const [b, id] of extra) {
       const bl = hasOwn(fields, b) ? fields[b] : null;
@@ -569,7 +618,13 @@
         if (own.some((k) => hasOwn(fields, k) && fields[k] != null && !Array.isArray(fields[k]))) return null;
         const values = ctlValues(fields, key, kind, extra);
         if (values == null) return null;
-        if (values.length) rows.push({ key, label, section: vi, kind, values });
+        // "Dừng khẩn" tách khỏi danh sách Bảo vệ thành dòng riêng ngay dưới (Khoa 07/12/2026): từ bool emergency_stop VÀ tên nguồn
+        // "Emergency Stop" (tên nguồn giữ ở dòng nhỏ). "Không" chỉ khi nguồn ghi false.
+        const es = key === "protections" ? values.filter((v) => v.id === "emergency_stop") : [];
+        const rest = es.length ? values.filter((v) => v.id !== "emergency_stop") : values;
+        if (rest.length) rows.push({ key, label, section: vi, kind, values: rest });
+        if (es.length) rows.push({ key: "emergency_stop", label: "Dừng khẩn", section: vi, kind: "es",
+          values: es.map(({ sub, subVi, ...v }) => ({ ...v, text: /nguồn ghi không có$/.test(v.text) ? "Không" : "Có" })) });
       }
       if (rows.length) sections.push({ vi, rows });
     }
@@ -678,7 +733,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SUBS, IO_KINDS, protCanonOf, ctlOf, groupOf,
+  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;

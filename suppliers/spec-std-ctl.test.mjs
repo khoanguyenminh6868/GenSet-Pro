@@ -112,7 +112,8 @@ test("Bảo vệ: bool prot_* / emergency_stop thêm tên chuẩn KHÔNG mã khi
   const c = S.ctlOf({ protections: [it("Reverse power (ANSI 32R)"), it("ROCOF (ANSI 81R)")], prot_reverse_power: [it(true)], prot_overcurrent: [it(true)],
     prot_mains_decoupling: [it(true)], emergency_stop: [it(true)] });
   const r = rowOf(c, "protections");
-  assert.deepEqual(r.values.map((v) => v.text), ["Dừng khẩn", "Quá dòng", "Công suất ngược (ANSI 32R)", "Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)"]);
+  assert.deepEqual(r.values.map((v) => v.text), ["Quá dòng", "Công suất ngược (ANSI 32R)", "Tốc độ biến thiên tần số (ROCOF) (ANSI 81R)"]);
+  assert.deepEqual(rows(c).map((x) => x.key).slice(0, 2), ["protections", "emergency_stop"]);
   assert.deepEqual(r.values.find((v) => v.id === "reverse_power").fields, ["prot_reverse_power", "protections"]);
   assert.deepEqual(r.values.find((v) => v.id === "rocof").fields, ["prot_mains_decoupling", "protections"]);
   assert.deepEqual(r.values.find((v) => v.id === "overcurrent").src, []);
@@ -129,6 +130,70 @@ test("Bảo vệ / Cảnh báo: tên không khớp bảng hiện NGUYÊN VĂN (n
   assert.deepEqual(p.values.map((v) => `${v.subVi}|${v.text}`), ["Động cơ|Quá tốc độ (ANSI 12)", "Tên khác (nguyên văn nguồn)|Something new (ANSI 99)"]);
   assert.deepEqual(a.values.map((v) => `${v.subVi}|${v.text}`), ["Nguồn phụ|Thấp áp nguồn phụ / ắc quy", "Tên khác (nguyên văn nguồn)|WEIRD ALARM"]);
   assert.equal(a.label, "Cảnh báo");
+});
+
+// ---------- sua-1319 (Khoa 07/12/2026): sửa tên chuẩn, phía lưới, bảng đồng nghĩa, "Dừng khẩn" dòng riêng ----------
+test("sua-1319: tên kép (81O/U, 27/59, 12 & 14) ra CẢ HAI tên chuẩn; Phase rotation = sai thứ tự pha; phía lưới / thanh cái vào nhóm lưới", () => {
+  const all = (n) => S.protCanonAll(n).map((x) => `${x.id}:${x.codes.join("/")}`);
+  assert.deepEqual(all("Mains Protection: Over/under frequency (ANSI 81O/U)"), ["bus_overfrequency:81O", "bus_underfrequency:81U"]);
+  assert.deepEqual(all("Over/under frequency (ANSI 81 O/U)"), ["overfrequency:81O", "underfrequency:81U"]);
+  assert.deepEqual(all("Over/under voltage (ANSI 27/59)"), ["undervoltage:27", "overvoltage:59"]);
+  assert.deepEqual(all("Engine overspeed and underspeed (ANSI 12 & 14)"), ["overspeed:12", "underspeed:14"]);
+  assert.deepEqual(all("Overcurrent (ANSI 50/50TD)"), ["overcurrent:50/50TD"]);
+  const id = (n) => S.protCanonOf(n).id;
+  assert.equal(id("Phase rotation (ANSI 47)"), "phase_sequence");
+  assert.equal(id("Unbalanced voltage (ANSI 47)"), "voltage_unbalance");
+  for (const n of ["Mains Protection: Phase Sequence (ANSI 47)", "Bus Phase Sequence Wrong", "Bus Phase Sequence", "Bus Phase Seq Wrong", "MAINS PHASE ORDER FAIL"]) assert.equal(id(n), "mains_phase_order", n);
+  for (const n of ["Gen Phase Sequence Wrong", "Gen Phase Seq Wrong", "Gen Reverse Phase Sequence", "Gen. Reverse Phase", "Phase Sequence (IEEE C37.2 47)"]) assert.equal(id(n), "phase_sequence", n);
+  assert.equal(id("Mains Protection: Phase shift (ANSI 78)"), "vector_shift");
+  // Một dòng tên kép: tên nguồn nằm ở CẢ HAI tên chuẩn, nhóm Thanh cái / lưới.
+  const p = rowOf(S.ctlOf({ protections: [it("Mains Protection: Over/under frequency (ANSI 81O/U)")] }), "protections");
+  assert.deepEqual(p.values.map((v) => `${v.subVi}|${v.text}|${v.src}`), ["Thanh cái / lưới|Thấp tần thanh cái / lưới (ANSI 81U)|Mains Protection: Over/under frequency (ANSI 81O/U)",
+    "Thanh cái / lưới|Quá tần thanh cái / lưới (ANSI 81O)|Mains Protection: Over/under frequency (ANSI 81O/U)"]);
+});
+
+test("sua-1319: bảng đồng nghĩa (Gen / Genset / Mains / Bus, Shutdown / Warn, dấu cách, mã IEEE C37.2); ca không chắc để nguyên văn", () => {
+  const id = (n) => S.protCanonOf(n).id;
+  const same = { overspeed: ["Over Speed", "Over Speed Shutdown", "Over Speed Warn", "Gen. Over Speed", "Overspeed Device (IEEE C37.2 12)", "Over-speed (ANSI 12)"],
+    underspeed: ["Under Speed", "Under Speed Warn", "Gen. Under Speed", "Underspeed Device (IEEE C37.2 14)"],
+    fail_to_start: ["Fail to Start", "Fail To Start", "Failed to Start", "START FAIL"], fail_to_stop: ["Fail to Stop", "Failed to Stop Warn", "STOP FAIL"],
+    low_temperature: ["Low Temp.", "Low Temp. Warn", "Low Temp. Warning", "Engine Temp Low", "Low Temperature"],
+    emergency_stop: ["Emergency Stop"],
+    undervoltage: ["Gen Under Voltage", "Gen Under Voltage Shutdown", "Genset Under Voltage", "Under Voltage Warn", "AC Undervoltage (IEEE C37.2 27)"],
+    overvoltage: ["Gen Over Voltage", "Gen. Over Voltage", "Over Voltage Wan", "AC Overvoltage (IEEE C37.2 59)"],
+    underfrequency: ["Gen Under Frequency", "Under Frequency Shutdown"], overfrequency: ["Gen Over Frequency", "Over Frequency Warn"],
+    overcurrent: ["Gen Over Current", "Genset Over Current", "Over Current Fault", "Gen Over Current Warn", "IDMT Overcurrent (IEEE C37.2 51)", "IDMT Short Circuit (IEEE C37.2 51)"],
+    earth_fault: ["Earth Fault"], reverse_power: ["Reverse Power", "Reverse Power Shutdown"], overload: ["Over Power", "Over Power Shutdown", "OVERLOAD", "EXCESS POWER"],
+    current_unbalance: ["Unbalanced Current", "Negative Sequence Current", "Phase-Balance (IEEE C37.2 46)"], voltage_unbalance: ["Gen Volt Unbalance"],
+    loss_excitation: ["Loss of Excitation", "Loss Excitation Fault"],
+    bus_undervoltage: ["Mains Under Voltage"], bus_overvoltage: ["Mains Over Voltage"], bus_underfrequency: ["Mains Under Freq"], bus_overfrequency: ["Mains Over Freq"],
+    rocof: ["Mains ROCOF"], vector_shift: ["Mains Vector Shift"],
+    aux_undervoltage: ["Battery Under Voltage", "Battery Under Volt Warn", "Battery Low Voltage", "LOW BATTERY VOLTAGE", "DC Undervoltage (IEEE 37.2 27)", "Undervoltage (IEEE C37.2 27DC)"],
+    aux_overvoltage: ["Battery Over Voltage", "Battery Over Volt", "Battery High Voltage", "DC Overvoltage (IEEE 37.2 59)"] };
+  for (const [k, ns] of Object.entries(same)) for (const n of ns) assert.equal(id(n), k, n);
+  // Không chắc / không có tên chuẩn đã duyệt: nguyên văn.
+  for (const n of ["Directional Power (IEEE C37.2 32)", "Frequency Relay (IEEE C37.2 81)", "High Coolant Temperature (IEEE C37.2 26)", "Low Fuel Level (IEEE C37.2 71)", "Gen Loss of Phase",
+    "Pile Under Voltage Warn", "Freq. Error Too High", "Volt Bus Error", "Bus Error", "Genset Failed", "Gen Breaker Alarm", "High Temp.", "Loss of Speed Signal", "Power Factor Low", "Maintenance Due"])
+    assert.equal(id(n), null, n);
+});
+
+test("sua-1319: bool + tên nguồn cùng nghĩa gộp MỘT dòng (không lặp); 'Dừng khẩn: Có' dòng riêng dưới Bảo vệ, không còn trong nhóm Động cơ", () => {
+  const c = S.ctlOf({ protections: [it("Gen Over Current"), it("Earth Fault"), it("Reverse Power"), it("Emergency Stop"), it("Mains ROCOF"), it("Over Speed")],
+    prot_overcurrent: [it(true)], prot_earth_fault: [it(true)], prot_reverse_power: [it(true)], prot_mains_decoupling: [it(true)], emergency_stop: [it(true)] });
+  const p = rowOf(c, "protections");
+  assert.deepEqual(p.values.map((v) => `${v.subVi}|${v.text}|${v.src}|${v.fields}`), ["Động cơ|Quá tốc độ|Over Speed|protections", "Máy phát|Quá dòng|Gen Over Current|prot_overcurrent,protections",
+    "Máy phát|Chạm đất|Earth Fault|prot_earth_fault,protections", "Máy phát|Công suất ngược|Reverse Power|prot_reverse_power,protections",
+    "Hoà lưới|Tốc độ biến thiên tần số (ROCOF)|Mains ROCOF|prot_mains_decoupling,protections"]);
+  const es = rowOf(c, "emergency_stop");
+  assert.equal(es.label, "Dừng khẩn");
+  assert.equal(es.kind, "es");
+  assert.deepEqual(es.values.map((v) => `${v.text}|${v.src}|${v.fields}`), ["Có|Emergency Stop|emergency_stop,protections"]);
+  assert.deepEqual(secOf(c).rows.map((r) => r.label), ["Bảo vệ", "Dừng khẩn"]);
+  // Chỉ có Dừng khẩn: không còn dòng Bảo vệ.
+  const only = S.ctlOf({ emergency_stop: [it(true)] });
+  assert.deepEqual(secOf(only).rows.map((r) => `${r.label}|${r.values.map((v) => v.text)}`), ["Dừng khẩn|Có"]);
+  // false chỉ khi nguồn ghi false
+  assert.deepEqual(rowOf(S.ctlOf({ emergency_stop: [it(false)] }), "emergency_stop").values.map((v) => v.text), ["Không"]);
 });
 
 test("Màn hình / ngôn ngữ nguyên văn; nhật ký số + 'sự kiện'; io một dòng theo thứ tự cố định; hoà tối đa mỗi số một dòng kèm điều kiện; UL Có", () => {
