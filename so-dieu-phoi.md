@@ -1,22 +1,21 @@
-﻿# Sổ điều phối GenSet-Pro
+# Sổ điều phối GenSet-Pro
 
 Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi cổng duyệt. CHỈ ghi việc đang mở. Việc khép thì xoá dòng ở đây và thêm MỘT dòng (ngày, việc, PR, tệp nghiệm thu) vào cuối `so-dieu-phoi-da-khep.md`; số đo và chi tiết nằm trong `nghiem-thu\`. Quyết định của Khoa ghi vào bộ nhớ, bẫy code ghi vào `CLAUDE.md` của repo. Giữ tệp dưới ~5 KB. Không chèn nhật ký mỗi lần dò; chỉ SỬA mục TRẠNG THÁI HIỆN TẠI (thay, không cộng dồn); chi tiết lần dò ghi trong trang-thai/ hoặc nghiem-thu/.
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 12:45Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 13:20Z UTC)
 
-main = 0f4da3f5 (vừa merge #1320 = 2aef679f, #1323 = 0f4da3f5; #1325 phiên khác = df3271fd). Supplier publish trên dea3adde: thành công; sau 0f4da3f5 kiểm lần dò sau.
+main = 88210c62 (07/12 merge: #1320 2aef679f, #1323 0f4da3f5, #1322 1f6416b4, #1326 88210c62; #1325 phiên khác df3271fd). Supplier publish: kiểm sau 88210c62 (#1326 đổi bộ đọc).
 
-PR MỞ:
-- #1322 chưa chuẩn 43: soát ĐẠT, đo 22 = 0 đổi (tự đếm khớp). Đã update-branch sau #1320 → CI xanh → merge.
-- #1319 (màn BĐK web, đầu 97b27e24): soát lần 2 `session_011tAj4MnSm7KsnNNgSyez4k` → đạt thì update-branch + merge + Supplier publish → PR nhãn nhóm "Thông số bộ điều khiển" → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
-- #1324 ctl-sheet-facts (d9b8da10): soát `session_011tAj4RmDT8C41vityAvu2Z` + đo 23 `session_011tAj4Q7jSDjpmcGhs6XQ2b` → merge + Supplier publish.
-- #1326 bộ đọc D (64a59642): phiên làm `session_011tAj4Qtw1zWDmethEJzQgn` đang sửa 1 dòng suppliers/CLAUDE.md (đã cho phép); soát `session_011tAj4No9CqJkHzU5hX3KXo` → merge + Supplier publish. GC400 (Khoa 07/12 ok làm trên máy): phiên máy `session_011tAj4QmbVaeK57gWGNZdWC` → PR nháp → soát. Khoa 07/12: tờ DSE hai cột = OK mở việc riêng (chưa giao). Khoa 07/12 OK: cờ GENBID_STD_ENGINE mặc định BẬT trong mã (=0 tắt) → `session_011tAj4NWdHT8kH2dMjUfQPf` (PR + đo top 30 tắt↔bật) → soát → merge → update-bot máy; OK bỏ ngoại lệ woodward #1321 sau khi #1324 merge (chưa giao). Đề xuất A (Khoa 07/12 ok): modelFacts bỏ NCC incomplete → `session_011tAj4NQh6SJzuJWaJaygQs` (PR + đo) → soát → merge; nên merge TRƯỚC PR cờ mặc định bật.
-
-Hàng chờ: sau #1322 → giao PR changchai n2002 công suất + model tổ máy lệch cột. #1323 đã merge → báo Khoa bật cờ GENBID_STD_ENGINE (đặt biến Vercel, thử thật) + câu soát-1323: lọc incomplete ở modelFacts (đề xuất A, PR riêng). Câu ctl-sheet-facts chờ Khoa: tờ DSE hai cột (6010/20, 4610/20, 7210/20) việc riêng? bỏ ngoại lệ woodward của #1321 ở PR dọn?
-
-DỌN BỘ NHỚ xong: PR #1327 (nhánh `don-bo-nho`, worktree `wt-don-bo-nho`; 226,9 → 115,1 KB; đã thêm quyết định 07/12 commit 8b6237fc). CI xanh → ready + merge → gỡ worktree. Bản gốc: `genbid-work\luu-tru\memory-2026-12-07\` + `nghiem-thu/quyet-dinh-khoa-goc-2026-12-07.md`. Khoa 07/12 đã trả lời fixspec (≥ 2, tờ hãng không tính; ghi bộ nhớ b2632f0a) và bỏ ghi chú quy-tac-luong (đúng). cgm-italia rời G7: Khoa 07/12 giữ như cũ, ĐÓNG. Vai trò tờ hãng (bỏ được, không sửa): Khoa ok, đã ghi bộ nhớ.
+PR MỞ (phiên cloud trừ khi ghi khác):
+- #1319 màn BĐK web: soát lần 2 ĐẠT; đã update-branch → CI xanh → merge + publish → PR nhãn nhóm "Thông số bộ điều khiển" → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
+- #1324 ctl-sheet-facts: soát KHÔNG ĐẠT (22 dòng / 33 cặp của bản có lưới gắn cho HGM9610 / HGM410 / HGM6110U); phiên làm `session_011tAj4QeufAsSxwzGCqQRSJ` đang sửa + gộp main → soát lại → ĐO TOP 30 (đo 23 cũ đã dừng) → merge → PR dọn bỏ ngoại lệ woodward #1321 (Khoa ok) → tờ DSE hai cột việc riêng (Khoa ok).
+- #1330 modelFacts bỏ NCC incomplete (đề xuất A, Khoa ok): `session_011tAj4NQh6SJzuJWaJaygQs` đang đo → soát → merge TRƯỚC #1329.
+- #1329 cờ GENBID_STD_ENGINE mặc định BẬT (=0 tắt, Khoa ok): `session_011tAj4NWdHT8kH2dMjUfQPf` đang đo tắt↔bật → soát → merge sau #1330 → update-bot máy.
+- #1327 dọn bộ nhớ (226,9 → 115,1 KB; quyết định 07/12 đã thêm tới 1fbbff43): CI xanh → merge → gỡ worktree `wt-don-bo-nho`. Bản gốc `genbid-work\luu-tru\memory-2026-12-07\`.
+- changchai n2002 công suất + tổ máy lệch cột: `session_011tAj4PZpYXznP3pCp6h95Q` (PR + đo).
+- GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` → PR nháp → soát.
 
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
