@@ -3271,7 +3271,13 @@
       // Tên tổ máy "GP1000 A/B (*)" không đọc nguyên văn: khớp theo mã động cơ của dòng.
       [110, "m:6M31G1000/5", "| GP1000 A/B (*) | O | 900 | 1000 | 6M31G1000/5 | E | 12 | 147,2 | 400 | 4500 | 2050 | 2460 | 7700 | | | |",
         "bảng (và tờ PDF) ghi 12 xi lanh cho 6M31G1000/5, chép \"12 | 147,2\" của dòng 12M26G1000/5 ngay trên; Baudouin / Weichai ghi 6"],
-    ].map(([n, who, line, why]) => ({ supplierId: "green-power-generators", n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"], khoa: "Khoa 07/12/2026 (cil-green-power)",
+      // 8M21G660/5: luật chung Khoa 07/12/2026 "một tờ hãng đủ để dropspec bỏ ô sai" (bộ nhớ chuan-hoa-datasheet). Tờ hãng:
+      // sources/baudouin/117.md (baudouin.com/engine_product/8m21/, engine_maker) "Cylinders: 8 | Bore & Stroke 127x165 | 16.72 L".
+      // Bảng (và tờ PDF GP610-BAUDOUIN-ST-0.pdf, "6 | 19600 cc") ghi 6. Bảng không có cột dung tích → chỉ bỏ `cyl`.
+      [110, "g:GP610 A/B", "| GP610 A/B | O | 550 | 600 | 8M21G660/5 | E | 6 | 92,8 | 320 | 3400 | 1400 | 2200 | 4000 | | | |",
+        "bảng (và tờ PDF GP610) ghi 6 xi lanh cho 8M21G660/5; tờ hãng Baudouin (sources/baudouin/117.md) ghi 8 xi lanh, 127 × 165, 16,72 L",
+        "Khoa 07/12/2026 (luật chung tờ hãng → dropspec, chuan-hoa-datasheet)"],
+    ].map(([n, who, line, why, khoa = "Khoa 07/12/2026 (cil-green-power)"]) => ({ supplierId: "green-power-generators", n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"], khoa,
       why: `[green-power n${n}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
   // changchai n2002 / n2003 (Khoa 02/12/2026, đo lượt 17: ZN390 đọc 4 xi lanh, nguồn ghi 3): bảng dọc mà dòng "发动机 | 柴油机型号" có HAI ô nhãn

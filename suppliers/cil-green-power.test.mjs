@@ -39,7 +39,7 @@ test("dòng thiếu ô REG (cột lệch): ô ở vị trí CIL. không là số
 });
 
 test("3 dòng ghi sai số xi lanh (Khoa 07/12/2026): bỏ riêng `cyl`, dòng vẫn còn; dòng bên cạnh giữ số", () => {
-  for (const [n, line, model] of [[111, "| GP280 A/S |", "DC09 072A 02 11"], [111, "| GP560 A/S |", "DC13 072A 02 14"], [110, "| GP1000 A/B (*) |", "6M31G1000/5"]]) {
+  for (const [n, line, model] of [[111, "| GP280 A/S |", "DC09 072A 02 11"], [111, "| GP560 A/S |", "DC13 072A 02 14"], [110, "| GP1000 A/B (*) |", "6M31G1000/5"], [110, "| GP610 A/B |", "8M21G660/5"]]) {
     const r = eng(n, line);
     assert.equal(r.length, 1, line);
     assert.equal(r[0].model, model);
