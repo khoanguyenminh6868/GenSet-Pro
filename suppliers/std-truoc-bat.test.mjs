@@ -27,7 +27,8 @@ process.env.GENBID_WEB = `http://127.0.0.1:${server.address().port}`;
 process.env.GENBID_INGEST_TOKEN_FILE = path.join(TMP, "token");
 fs.writeFileSync(process.env.GENBID_INGEST_TOKEN_FILE, "tok-test\n");
 process.env.GENBID_DOC_CACHE = path.join(TMP, "doc-cache");
-delete process.env.GENBID_STD_ENGINE;
+// Cờ MẶC ĐỊNH BẬT (Khoa 07/12/2026): tệp này khoá đường cũ nên đặt "0" (tắt) tường minh; ca nào cần bật thì truyền std / io riêng.
+process.env.GENBID_STD_ENGINE = "0";
 delete process.env.GENBID_LOCAL_SUPPLIERS;
 const C = await import("./config-bot.mjs");
 test.after(() => { for (const s of sockets) s.destroy(); server.close(); fs.rmSync(TMP, { recursive: true, force: true }); });

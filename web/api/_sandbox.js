@@ -61,7 +61,8 @@ export function botEnv(env = process.env) {
     GH_TOKEN: env.GH_BOT_TOKEN || env.GITHUB_TOKEN, FIRECRAWL_KEY: env.FIRECRAWL_KEY,
     FIRECRAWL_KEY_2: env.FIRECRAWL_KEY_2, // khoá dự phòng khi khoá chính hết credit (Khoa 24/11/2026)
     // Cờ (không phải bí mật): Gợi ý cấu hình đọc bản chuẩn (bước 5). Bot sandbox chạy cùng config-bot.mjs với máy Windows nên phải
-    // mang CÙNG cờ (A5 soát #1299): biến Vercel GENBID_STD_ENGINE; không đặt = TẮT như máy Windows chưa đặt biến. Chỉ "1" là bật.
+    // mang CÙNG cờ (A5 soát #1299): biến Vercel GENBID_STD_ENGINE; không đặt = BẬT (mặc định trong mã, Khoa 07/12/2026) như máy
+    // Windows chưa đặt biến. Chỉ "0" là tắt (tắt khẩn cấp).
     GENBID_STD_ENGINE: env.GENBID_STD_ENGINE,
   };
   return Object.fromEntries(Object.entries(out).filter(([, v]) => v));

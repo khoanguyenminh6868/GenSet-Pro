@@ -1,7 +1,7 @@
 // Gợi ý cấu hình đọc BẢN CHUẨN cho 3 nhóm số động cơ (số xi lanh, tỉ số nén, dung tích) — bước 5, Khoa 30/11/2026: "web và
 // Gợi ý cấu hình chỉ đọc MỘT bản chuẩn, dữ liệu chỉ là 1, không được lệch".
-// CỜ MẶC ĐỊNH TẮT: biến môi trường GENBID_STD_ENGINE=1 (prep của bot, do-gop.mjs khi đo). Tắt thì không có gì ở đây chạy và
-// `candidates` y như main (option `std` không truyền).
+// CỜ MẶC ĐỊNH BẬT (Khoa 07/12/2026): biến môi trường GENBID_STD_ENGINE; chỉ "0" là tắt (tắt khẩn cấp), không đặt / giá trị khác
+// = bật (prep của bot, do-gop.mjs khi đo). Tắt thì không có gì ở đây chạy và `candidates` y đường cũ (option `std` không truyền).
 // K1 (Khoa 01/12/2026 "làm như đề xuất"): bot lấy SỐ + `ids` (NCC ghi từng giá trị) từ bản chuẩn nhưng GIỮ luật loại đã chốt của
 // Gợi ý (xi lanh / dung tích: số đông ≥ 3 NCC và gấp 3 lần; tỉ số nén: mọi số là một số đến độ làm tròn; nguồn mâu thuẫn / bằng
 // phiếu → giữ dòng). Luật là của web/spec-std.js (voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes): ở đây KHÔNG có luật.
@@ -21,7 +21,7 @@ await import(pathToFileURL(path.join(REPO, "web", "spec-std.js")).href);
 const S = globalThis.GenbidSpecStd;
 
 export const ENV = "GENBID_STD_ENGINE";
-export const stdEngineOn = (env = process.env) => String(env[ENV] ?? "").trim() === "1";
+export const stdEngineOn = (env = process.env) => String(env[ENV] ?? "").trim() !== "0";
 export const FIELDS = ["cylinders", "compression", "displacement"];
 
 // ---------- Doc → mục của từng nhóm (không luật) ----------
