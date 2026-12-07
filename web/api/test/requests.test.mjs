@@ -359,3 +359,16 @@ test("kind=specstd (bot, Gợi ý đọc bản chuẩn): cùng queryOf / rowOf v
   r = await get(h, { kind: "specstd", part: "engine", fields: "cylinders", sup: "1" });
   assert.equal(r.jsonBody[0].fields.cylinders[0].geoBad, undefined);
 });
+
+test("kind=specstd full=1 (việc C bước 2, suppliers/std-ctl.mjs): CHỈ part=controller trả cả mục (raw, src); part khác xin full → 400", async () => {
+  const prot = { value: "Low Oil Pressure", suppliers: 1, ids: ["smartgen"], raw: "| 1 | Low Oil Pressure | When …", src: { supplierId: "smartgen", n: 1003, row: 12 }, origin: "ctl-sheet", maker: true };
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? Response.json([{ id: "controller:HGM4020T", hash: "h", model: "HGM4020T", make: "SmartGen", f_protections: [prot] }]) : null);
+  const h = await fresh("requests.js");
+  for (const part of ["engine", "alternator", "genset"]) assert.equal((await get(h, { kind: "specstd", part, fields: "protections", full: "1" })).statusCode, 400, part);
+  let r = await get(h, { kind: "specstd", part: "controller", fields: "protections", full: "1" });
+  assert.equal(r.statusCode, 200);
+  assert.deepEqual(r.jsonBody[0].fields.protections[0], prot, "full: mục nguyên vẹn");
+  assert.equal(r.jsonBody[0].key, "HGM4020T");
+  r = await get(h, { kind: "specstd", part: "controller", fields: "protections" });
+  assert.deepEqual(r.jsonBody[0].fields.protections[0], { value: "Low Oil Pressure", suppliers: 1, origin: "ctl-sheet" }, "không full: như cũ (bỏ raw / src / ids / maker)");
+});

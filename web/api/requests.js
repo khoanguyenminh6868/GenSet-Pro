@@ -53,16 +53,19 @@ export default async function handler(req, res) {
   // (suppliers/stamp-gate.mjs, Q1 bước 5). Cùng ingest token; đọc bằng khoá dịch vụ như kind=docs. Chưa có dấu → null.
   // ?kind=specstd&part=engine&fields=a,b[&has=a][&sup=1][&vote=1][&from=N]: doc bản chuẩn cho bot (suppliers/std-engine.mjs remoteSource,
   // Gợi ý cấu hình đọc bản chuẩn sau cờ GENBID_STD_ENGINE). CÙNG luật truy vấn / cắt mục với api/specstd.js của trang (queryOf,
-  // rowOf; không `full`), đọc bằng khoá dịch vụ như kind=docs; trang 1000 dòng theo id.
+  // rowOf), đọc bằng khoá dịch vụ như kind=docs; trang 1000 dòng theo id.
+  // `full=1` CHỈ cho part=controller (việc C bước 2, suppliers/std-ctl.mjs, cờ GENBID_STD_CTL): chấm yêu cầu BĐK cần `raw` (câu
+  // trích) + `src` của từng giá trị. Part khác xin full → 400 (bot động cơ không cần; giữ egress như cũ).
   if (req.query?.kind === "specstd") {
     const q = stdQueryOf(req.query);
     if (q.error) return res.status(400).json({ error: q.error });
+    if (q.full && q.part !== "controller") return res.status(400).json({ error: "full" });
     try {
       const r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: SERVICE, Authorization: `Bearer ${SERVICE}`, Range: q.range } });
       if (!r.ok) throw new Error(`read ${r.status}`);
       const rows = await r.json();
       if (!Array.isArray(rows)) throw new Error("read body");
-      return res.json(rows.map((x) => stdRowOf(x, q.fields, false, q.sup, q.vote)));
+      return res.json(rows.map((x) => stdRowOf(x, q.fields, q.full, q.sup, q.vote)));
     } catch (e) { return res.status(502).json({ error: e.message }); }
   }
   if (req.query?.kind === "specstd-meta") {

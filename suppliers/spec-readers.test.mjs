@@ -40,6 +40,7 @@ const SKIP = {
   "suppliers/engine-variant.mjs": "gom biến thể động cơ khi xếp cấu hình (lượt Gợi ý)",
   "suppliers/one-source-check.mjs": "bộ kiểm one-source.json; verify.mjs chỉ nạp khi chạy dòng lệnh",
   "suppliers/ctl-req.mjs": "Gợi ý cấu hình CHẤM yêu cầu BĐK theo bản chuẩn (check, ctlStd; việc C); dựng bản chuẩn không gọi",
+  "suppliers/std-ctl.mjs": "Gợi ý cấu hình ĐỌC bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, config-bot nạp; việc C bước 2); dựng bản chuẩn không gọi",
   "suppliers/std-engine.mjs": "Gợi ý cấu hình ĐỌC bản chuẩn (cờ GENBID_STD_ENGINE, config-bot nạp); dựng bản chuẩn không gọi (luật lá phiếu nằm ở web/spec-std.js, đã ở READERS)",
   "suppliers/stamp-gate.mjs": "bot chờ / so dấu phiên bản trước khi đọc bản chuẩn (std-engine nạp); dựng bản chuẩn không gọi",
   "bot/genbid-hsmt/sync-pure.js": "hàm thuần của bot đồng bộ (api-budget nạp)",

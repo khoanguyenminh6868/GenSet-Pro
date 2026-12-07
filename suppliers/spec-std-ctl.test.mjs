@@ -177,6 +177,17 @@ test("sua-1319: bảng đồng nghĩa (Gen / Genset / Mains / Bus, Shutdown / Wa
     assert.equal(id(n), null, n);
 });
 
+test("B4 (07/12/2026): bí danh của tên chuẩn ĐÃ CÓ gom; tên chưa có tên chuẩn đã duyệt / mơ hồ vẫn nguyên văn", () => {
+  const id = (n) => S.protCanonOf(n).id;
+  // SmartGen [1011] "| 56 | Gen Volt Imbalance": "When … the voltage unbalanced value has exceeded the pre-set limit".
+  for (const n of ["Gen Volt Imbalance", "Voltage Imbalance", "Volt Unbalance"]) assert.equal(id(n), "voltage_unbalance", n);
+  // Ý chưa có trong 31 tên Khoa duyệt 03/12 (chỉ đề xuất): áp dầu, nhiệt nước, nhiên liệu, nước làm mát, sạc, mất pha, cảm biến hở,
+  // ECU, bảo dưỡng, hoà không thành, máy cắt đóng / mở không thành (≠ ANSI 50BF), MSC (tín hiệu từ bộ khác), "Imbalance" không kèm "volt".
+  for (const n of ["Low Oil Pressure", "Low OP Warn", "High Temperature", "Engine Temp High", "Fuel Level Low", "Low Water Level", "Charge Alt Fail",
+    "Gen. Loss of Phase", "Temp. Sensor Open", "ECU Warn", "Maintenance Time 1 Due", "Fail to Sync.", "Freq. Asynchrony", "Gen Close Failure",
+    "Gen Open Failure", "Breaker Switch Fail", "MSC Mains Decoupling", "Current Imbalance Something", "Imbalance"]) assert.equal(id(n), null, n);
+});
+
 test("sua-1319: bool + tên nguồn cùng nghĩa gộp MỘT dòng (không lặp); 'Dừng khẩn: Có' dòng riêng dưới Bảo vệ, không còn trong nhóm Động cơ", () => {
   const c = S.ctlOf({ protections: [it("Gen Over Current"), it("Earth Fault"), it("Reverse Power"), it("Emergency Stop"), it("Mains ROCOF"), it("Over Speed")],
     prot_overcurrent: [it(true)], prot_earth_fault: [it(true)], prot_reverse_power: [it(true)], prot_mains_decoupling: [it(true)], emergency_stop: [it(true)] });
