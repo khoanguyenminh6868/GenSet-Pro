@@ -52,7 +52,7 @@ test("danh sách trắng: ≥ / tối thiểu / ≤ / từ X đến Y được s
   }
   assert.match(sp("≥ 1800 v/p").note, /KHÁC yêu cầu HSMT/);
   // Ngoài danh sách trắng: không so (không "khớp", không "KHÁC").
-  for (const req of ["1500 v/p hoặc tương đương", "xấp xỉ 1500 v/p", "⩾ 1500 v/p", "above 1500 rpm", "at least 1800 rpm", "1500 v/p trở xuống", "nhỏ nhất 1800 v/p", "1500 v/p (50 Hz)"]) {
+  for (const req of ["1800 - 1500 v/p", "từ 1800 đến 1500 rpm", "1500 v/p hoặc tương đương", "xấp xỉ 1500 v/p", "⩾ 1500 v/p", "above 1500 rpm", "at least 1800 rpm", "1500 v/p trở xuống", "nhỏ nhất 1800 v/p", "1500 v/p (50 Hz)"]) {
     const x = sp(req);
     assert.equal(x.status, "unclear", req);
     assert.match(x.note, /nguồn của cấu hình không ghi/, req);

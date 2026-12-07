@@ -2883,7 +2883,7 @@ function stdOtherCmp(field, req, it) {
   const ints = field === "speed" || field === "cylinders", litre = field === "displacement" || field === "oil_capacity" || field === "coolant_capacity";
   const num = (t) => (ints ? Number(t.replace(/[., ]/g, "")) : AMB_NUM.test(t) ? NaN : Number(t.replace(",", ".")));
   let sh = null;
-  if (field === "speed") sh = stdReqShape(s, STD_INT, STD_UNIT.speed, false);
+  if (field === "speed") { if (it.unit && it.unit !== "rpm") return null; sh = stdReqShape(s, STD_INT, STD_UNIT.speed, false); }
   else if (field === "cylinders") {
     sh = stdReqShape(s, STD_INT, STD_UNIT.cylinders, false);
     const r = !sh && (s.match(new RegExp(`^(\\d+)\\s*${STD_UNIT.cylinders}?\\s*,?\\s*(?:thẳng\\s*hàng|(?:hình\\s*)?chữ\\s*v)$`, "u")) || s.match(/^v\s*-?\s*(\d+)$/u) || s.match(/^(\d+)\s*v$/u));
@@ -2904,7 +2904,9 @@ function stdOtherCmp(field, req, it) {
   if (sh.op === "eq") return same(v, a);
   if (sh.op === "ge") return v >= a || same(v, a);
   if (sh.op === "le") return v <= a || same(v, a);
-  return a <= b && (v >= a || same(v, a)) && (v <= b || same(v, b));
+  // Khoảng viết ngược (A > B: "1800 - 1500 v/p", "từ 6 đến 4 lít"; soát #1339 lần 4): mơ hồ (gõ đảo hay gõ nhầm số) → không so.
+  if (a > b) return null;
+  return (v >= a || same(v, a)) && (v <= b || same(v, b));
 }
 export function stdOtherChecks(c, reqs, other) {
   const key = c.engine?.model ? CAT.keyOf(c.engine.model) : null, data = key && other ? other[key] : null;
