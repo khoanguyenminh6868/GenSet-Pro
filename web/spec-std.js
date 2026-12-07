@@ -55,7 +55,8 @@
     ["overload", "Quá tải", "may-phat", /^(32|32P|32F)$/, /^(overload|excess power|over power)$/],
     ["undercurrent", "Thấp dòng", "may-phat", /^37$/, null],
     ["current_unbalance", "Lệch dòng / dòng thứ tự nghịch", "may-phat", /^46$/, /^(unbalanced current|negative sequence current)$/],
-    ["voltage_unbalance", "Lệch áp / áp thứ tự nghịch", "may-phat", /^47$/, /^volt(age)? unbalance$/],
+    // "imbalance" (B4, 07/12/2026): SmartGen [1011] "| 56 | Gen Volt Imbalance" + "When … the voltage unbalanced value has exceeded the pre-set limit".
+    ["voltage_unbalance", "Lệch áp / áp thứ tự nghịch", "may-phat", /^47$/, /^volt(age)? (unbalance|imbalance)$/],
     ["phase_sequence", "Sai thứ tự pha", "may-phat", null, /^(phase seq(uence)?( wrong| error)?|reverse phase( sequence)?)$/],
     ["loss_excitation", "Mất kích từ / nhận công suất phản kháng", "may-phat", /^(40|32RV)$/, /^loss (of )?excitation( fault)?$/],
     ["over_excitation", "Quá kích từ / phát công suất phản kháng", "may-phat", /^32FV$/, null],
