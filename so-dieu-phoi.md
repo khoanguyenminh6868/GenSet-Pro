@@ -13,7 +13,6 @@ PR MỞ (phiên cloud trừ khi ghi khác):
 - #1324 ctl-sheet-facts: soát KHÔNG ĐẠT (22 dòng / 33 cặp của bản có lưới gắn cho HGM9610 / HGM410 / HGM6110U); phiên làm `session_011tAj4QeufAsSxwzGCqQRSJ` đang sửa + gộp main → soát lại → ĐO TOP 30 (đo 23 cũ đã dừng) → merge → PR dọn bỏ ngoại lệ woodward #1321 (Khoa ok) → tờ DSE hai cột việc riêng (Khoa ok).
 - #1330 modelFacts bỏ NCC incomplete (đề xuất A, Khoa ok): `session_011tAj4NQh6SJzuJWaJaygQs` đang đo → soát → merge TRƯỚC #1329.
 - #1329 cờ GENBID_STD_ENGINE mặc định BẬT (=0 tắt, Khoa ok): `session_011tAj4NWdHT8kH2dMjUfQPf` đang đo tắt↔bật → soát → merge sau #1330 → update-bot máy.
-- #1327 dọn bộ nhớ (226,9 → 115,1 KB; quyết định 07/12 đã thêm tới 1fbbff43): CI xanh → merge → gỡ worktree `wt-don-bo-nho`. Bản gốc `genbid-work\luu-tru\memory-2026-12-07\`.
 - changchai n2002 công suất + tổ máy lệch cột: `session_011tAj4PZpYXznP3pCp6h95Q` (PR + đo).
 - CI bỏ qua PR chỉ sửa PHIEN-CON.md / CLAUDE.md (Khoa 07/12 ok): `session_011tAj4QK3acGwQ1f7edcu4U` → xem diff → merge.
 - GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` → PR nháp → soát.
