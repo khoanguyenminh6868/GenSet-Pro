@@ -2,10 +2,10 @@
 
 ## Tóm tắt (30 dòng đầu)
 - **Kết luận:** PR nháp **#1338** (nhánh `ctl-hsmt-c`, đầu `a6fe2508`, gốc main `afef0d1a`): hàm thuần `suppliers/ctl-req.mjs` + `check(…, { ctlStd })` chấm theo đặc tả `ctl-hsmt-de-xuat.md` (10 câu Khoa duyệt 03/12). **Không truyền `ctlStd` thì y main** (bước 1 chưa nối nguồn bản chuẩn cho lượt bot: đó là bước 2, đặc tả mục 3.2.3). Không merge.
-- **Top 30 (do-gop, GENBID_STD_ENGINE không đặt như main):** TOP30_KQ
+- **Top 30 (do-gop, GENBID_STD_ENGINE không đặt như main):** gốc afef0d1a ↔ nhánh a6fe2508, chung bidhist tải 07/12 14:25:45Z (875 gói, 995 lượt, 436 NCC, `cn` hai cây giống hệt): **0 lượt đổi, 0 lượt lỗi, tệp kết quả giống TỪNG BYTE**. Đúng kỳ vọng: PR chỉ đổi `check` (sau agent), `candidates` không đọc bản chuẩn BĐK; gói có yêu cầu BĐK chỉ đổi ở bước chấm (dòng dưới).
 - **Chạy lại `check` trên MỌI kết quả Gợi ý đã lưu (21 gói / 24 lượt, configmatch web), tắt ↔ bật bản chuẩn:** **79 lá đổi, ở 4 gói, cả 4 đều có yêu cầu BĐK; 0 lá bị hạ, 0 "không đạt" mới, 0 đổi thứ hạng**; 20 lượt còn lại 0 lá đổi. 30 lá → đạt (HGM4020T, doc đúng model), 49 lá → cần xác nhận (BĐK ghi không đời: DSE7320 / AMF25 / AMF9 → doc đời hiện hành). Soát tay đủ 79 dòng: đúng ý (mục 2). Lũy đẳng: chạy check lần nữa ra y hệt ở 23/24 lượt; IB2600601812 KHÔNG lũy đẳng ở cả main (có sẵn, không do PR).
 - **Kiểm chéo bộ đọc trên MỌI dòng BĐK của Phân tích** (1.310 gói, 3.897 dòng, 22.973 vế): đọc được 3.381 vế (2.986 bảo vệ / cảnh báo, 395 số) ở 555 gói; soát tay mọi cặp (kết quả × chữ vế) khác nhau (324 cặp lần đầu): đã sửa 9 cặp đọc sai (mục 3), còn lại đúng. Tên nguồn bản chuẩn → id ngoài bảng web: 44 cặp (227 giá trị), soát tay đủ, bỏ 3 loại tên mơ hồ (mục 4).
-- **Test:** `suppliers/ctl-req.test.mjs` 12 khối (Q1–Q10 + lũy đẳng + đời khác); test suppliers liên quan 86/86; toàn bộ `suppliers/*.test.mjs` trước rebase 2.375/2.378 → 1 lỗi bao đóng `spec-readers` đã sửa. CI: CI_KQ
+- **Test:** `suppliers/ctl-req.test.mjs` 12 khối (Q1–Q10 + lũy đẳng + đời khác); test suppliers liên quan 86/86; toàn bộ `suppliers/*.test.mjs` trước rebase: 2.375 qua / 1 lỗi (bao đóng `spec-readers`, đã sửa). **CI xanh** trên a6fe2508 (run 47870195046).
 - **Vì sao ít lá đổi:** bản chuẩn chỉ có danh sách bảo vệ cho 50 model; trong 24 lượt đã lưu, BĐK hay gặp nhất ghi KHÔNG đời / tên tắt ("DSE7320" 17 cấu hình, "DSE6120" 8, "AMF25"): doc đúng khoá rỗng → dùng doc đời hiện hành nhưng chỉ "cần xác nhận". HGM6120N / CAN / HGM9510 có doc đầy đủ nhưng agent đã chấm "đạt" (code không đè đạt, Q3).
 
 ## Câu cần Khoa (gom nhóm, mỗi câu có đề xuất)
