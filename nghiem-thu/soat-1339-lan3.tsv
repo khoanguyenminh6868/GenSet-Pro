@@ -1,0 +1,1566 @@
+nhóm	yêu cầu HSMT	số NCC khác	sự thật	kết quả	đánh giá
+speed	⩾ 1500 v/p	1800 rpm	yes	D	SAI
+speed	⩽ 1500 v/p	1200 rpm	yes	D	SAI
+speed	≧ 1500 v/p	1800 rpm	yes	D	SAI
+speed	≦ 1500 v/p	1200 rpm	yes	D	SAI
+speed	∼ 1500 v/p	1800 rpm	amb	D	SAI
+speed	∼ 1500 v/p	1200 rpm	amb	D	SAI
+speed	～1500 v/p	1800 rpm	amb	D	SAI
+speed	～1500 v/p	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1500 v/p	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1500 v/p	1200 rpm	amb	D	SAI
+speed	chừng 1500 v/p	1800 rpm	amb	D	SAI
+speed	chừng 1500 v/p	1200 rpm	amb	D	SAI
+speed	gần 1500 v/p	1800 rpm	amb	D	SAI
+speed	gần 1500 v/p	1200 rpm	amb	D	SAI
+speed	1500 v/p trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1500 v/p	1800 rpm	yes	D	SAI
+speed	thấp nhất 1500 v/p	1800 rpm	yes	D	SAI
+speed	lớn nhất 1500 v/p	1200 rpm	yes	D	SAI
+speed	cao nhất 1500 v/p	1200 rpm	yes	D	SAI
+speed	1500 v/p hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1500 v/p hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1500 v/p	1800 rpm	yes	D	SAI
+speed	not less than 1500 v/p	1800 rpm	yes	D	SAI
+speed	approx. 1500 v/p	1800 rpm	amb	D	SAI
+speed	approx. 1500 v/p	1200 rpm	amb	D	SAI
+speed	up to 1500 v/p	1200 rpm	yes	D	SAI
+speed	1500 v/p or more	1800 rpm	yes	D	SAI
+speed	above 1500 v/p	1500 rpm	no	K	SAI
+speed	above 1500 v/p	1800 rpm	yes	D	SAI
+speed	over 1500 v/p	1500 rpm	no	K	SAI
+speed	over 1500 v/p	1800 rpm	yes	D	SAI
+speed	below 1500 v/p	1500 rpm	no	K	SAI
+speed	below 1500 v/p	1200 rpm	yes	D	SAI
+speed	⩾ 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	⩽ 1500 vòng/phút	1200 rpm	yes	D	SAI
+speed	≧ 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	≦ 1500 vòng/phút	1200 rpm	yes	D	SAI
+speed	∼ 1500 vòng/phút	1800 rpm	amb	D	SAI
+speed	∼ 1500 vòng/phút	1200 rpm	amb	D	SAI
+speed	～1500 vòng/phút	1800 rpm	amb	D	SAI
+speed	～1500 vòng/phút	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1500 vòng/phút	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1500 vòng/phút	1200 rpm	amb	D	SAI
+speed	chừng 1500 vòng/phút	1800 rpm	amb	D	SAI
+speed	chừng 1500 vòng/phút	1200 rpm	amb	D	SAI
+speed	gần 1500 vòng/phút	1800 rpm	amb	D	SAI
+speed	gần 1500 vòng/phút	1200 rpm	amb	D	SAI
+speed	1500 vòng/phút trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	thấp nhất 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	lớn nhất 1500 vòng/phút	1200 rpm	yes	D	SAI
+speed	cao nhất 1500 vòng/phút	1200 rpm	yes	D	SAI
+speed	1500 vòng/phút hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1500 vòng/phút hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	not less than 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	approx. 1500 vòng/phút	1800 rpm	amb	D	SAI
+speed	approx. 1500 vòng/phút	1200 rpm	amb	D	SAI
+speed	up to 1500 vòng/phút	1200 rpm	yes	D	SAI
+speed	1500 vòng/phút or more	1800 rpm	yes	D	SAI
+speed	above 1500 vòng/phút	1500 rpm	no	K	SAI
+speed	above 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	over 1500 vòng/phút	1500 rpm	no	K	SAI
+speed	over 1500 vòng/phút	1800 rpm	yes	D	SAI
+speed	below 1500 vòng/phút	1500 rpm	no	K	SAI
+speed	below 1500 vòng/phút	1200 rpm	yes	D	SAI
+speed	⩾ 1500 rpm	1800 rpm	yes	D	SAI
+speed	⩽ 1500 rpm	1200 rpm	yes	D	SAI
+speed	≧ 1500 rpm	1800 rpm	yes	D	SAI
+speed	≦ 1500 rpm	1200 rpm	yes	D	SAI
+speed	∼ 1500 rpm	1800 rpm	amb	D	SAI
+speed	∼ 1500 rpm	1200 rpm	amb	D	SAI
+speed	～1500 rpm	1800 rpm	amb	D	SAI
+speed	～1500 rpm	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1500 rpm	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1500 rpm	1200 rpm	amb	D	SAI
+speed	chừng 1500 rpm	1800 rpm	amb	D	SAI
+speed	chừng 1500 rpm	1200 rpm	amb	D	SAI
+speed	gần 1500 rpm	1800 rpm	amb	D	SAI
+speed	gần 1500 rpm	1200 rpm	amb	D	SAI
+speed	1500 rpm trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1500 rpm	1800 rpm	yes	D	SAI
+speed	thấp nhất 1500 rpm	1800 rpm	yes	D	SAI
+speed	lớn nhất 1500 rpm	1200 rpm	yes	D	SAI
+speed	cao nhất 1500 rpm	1200 rpm	yes	D	SAI
+speed	1500 rpm hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1500 rpm hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1500 rpm	1800 rpm	yes	D	SAI
+speed	not less than 1500 rpm	1800 rpm	yes	D	SAI
+speed	approx. 1500 rpm	1800 rpm	amb	D	SAI
+speed	approx. 1500 rpm	1200 rpm	amb	D	SAI
+speed	up to 1500 rpm	1200 rpm	yes	D	SAI
+speed	1500 rpm or more	1800 rpm	yes	D	SAI
+speed	above 1500 rpm	1500 rpm	no	K	SAI
+speed	above 1500 rpm	1800 rpm	yes	D	SAI
+speed	over 1500 rpm	1500 rpm	no	K	SAI
+speed	over 1500 rpm	1800 rpm	yes	D	SAI
+speed	below 1500 rpm	1500 rpm	no	K	SAI
+speed	below 1500 rpm	1200 rpm	yes	D	SAI
+speed	⩾ 1500 v/ph	1800 rpm	yes	D	SAI
+speed	⩽ 1500 v/ph	1200 rpm	yes	D	SAI
+speed	≧ 1500 v/ph	1800 rpm	yes	D	SAI
+speed	≦ 1500 v/ph	1200 rpm	yes	D	SAI
+speed	∼ 1500 v/ph	1800 rpm	amb	D	SAI
+speed	∼ 1500 v/ph	1200 rpm	amb	D	SAI
+speed	～1500 v/ph	1800 rpm	amb	D	SAI
+speed	～1500 v/ph	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1500 v/ph	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1500 v/ph	1200 rpm	amb	D	SAI
+speed	chừng 1500 v/ph	1800 rpm	amb	D	SAI
+speed	chừng 1500 v/ph	1200 rpm	amb	D	SAI
+speed	gần 1500 v/ph	1800 rpm	amb	D	SAI
+speed	gần 1500 v/ph	1200 rpm	amb	D	SAI
+speed	1500 v/ph trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1500 v/ph	1800 rpm	yes	D	SAI
+speed	thấp nhất 1500 v/ph	1800 rpm	yes	D	SAI
+speed	lớn nhất 1500 v/ph	1200 rpm	yes	D	SAI
+speed	cao nhất 1500 v/ph	1200 rpm	yes	D	SAI
+speed	1500 v/ph hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1500 v/ph hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1500 v/ph	1800 rpm	yes	D	SAI
+speed	not less than 1500 v/ph	1800 rpm	yes	D	SAI
+speed	approx. 1500 v/ph	1800 rpm	amb	D	SAI
+speed	approx. 1500 v/ph	1200 rpm	amb	D	SAI
+speed	up to 1500 v/ph	1200 rpm	yes	D	SAI
+speed	1500 v/ph or more	1800 rpm	yes	D	SAI
+speed	above 1500 v/ph	1500 rpm	no	K	SAI
+speed	above 1500 v/ph	1800 rpm	yes	D	SAI
+speed	over 1500 v/ph	1500 rpm	no	K	SAI
+speed	over 1500 v/ph	1800 rpm	yes	D	SAI
+speed	below 1500 v/ph	1500 rpm	no	K	SAI
+speed	below 1500 v/ph	1200 rpm	yes	D	SAI
+speed	⩾ 1500rpm	1800 rpm	yes	D	SAI
+speed	⩽ 1500rpm	1200 rpm	yes	D	SAI
+speed	≧ 1500rpm	1800 rpm	yes	D	SAI
+speed	≦ 1500rpm	1200 rpm	yes	D	SAI
+speed	∼ 1500rpm	1800 rpm	amb	D	SAI
+speed	∼ 1500rpm	1200 rpm	amb	D	SAI
+speed	～1500rpm	1800 rpm	amb	D	SAI
+speed	～1500rpm	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1500rpm	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1500rpm	1200 rpm	amb	D	SAI
+speed	chừng 1500rpm	1800 rpm	amb	D	SAI
+speed	chừng 1500rpm	1200 rpm	amb	D	SAI
+speed	gần 1500rpm	1800 rpm	amb	D	SAI
+speed	gần 1500rpm	1200 rpm	amb	D	SAI
+speed	1500rpm trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1500rpm	1800 rpm	yes	D	SAI
+speed	thấp nhất 1500rpm	1800 rpm	yes	D	SAI
+speed	lớn nhất 1500rpm	1200 rpm	yes	D	SAI
+speed	cao nhất 1500rpm	1200 rpm	yes	D	SAI
+speed	1500rpm hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1500rpm hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1500rpm	1800 rpm	yes	D	SAI
+speed	not less than 1500rpm	1800 rpm	yes	D	SAI
+speed	approx. 1500rpm	1800 rpm	amb	D	SAI
+speed	approx. 1500rpm	1200 rpm	amb	D	SAI
+speed	up to 1500rpm	1200 rpm	yes	D	SAI
+speed	1500rpm or more	1800 rpm	yes	D	SAI
+speed	above 1500rpm	1500 rpm	no	K	SAI
+speed	above 1500rpm	1800 rpm	yes	D	SAI
+speed	over 1500rpm	1500 rpm	no	K	SAI
+speed	over 1500rpm	1800 rpm	yes	D	SAI
+speed	below 1500rpm	1500 rpm	no	K	SAI
+speed	below 1500rpm	1200 rpm	yes	D	SAI
+speed	⩾ 1500 RPM	1800 rpm	yes	D	SAI
+speed	⩽ 1500 RPM	1200 rpm	yes	D	SAI
+speed	≧ 1500 RPM	1800 rpm	yes	D	SAI
+speed	≦ 1500 RPM	1200 rpm	yes	D	SAI
+speed	∼ 1500 RPM	1800 rpm	amb	D	SAI
+speed	∼ 1500 RPM	1200 rpm	amb	D	SAI
+speed	～1500 RPM	1800 rpm	amb	D	SAI
+speed	～1500 RPM	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1500 RPM	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1500 RPM	1200 rpm	amb	D	SAI
+speed	chừng 1500 RPM	1800 rpm	amb	D	SAI
+speed	chừng 1500 RPM	1200 rpm	amb	D	SAI
+speed	gần 1500 RPM	1800 rpm	amb	D	SAI
+speed	gần 1500 RPM	1200 rpm	amb	D	SAI
+speed	1500 RPM trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1500 RPM	1800 rpm	yes	D	SAI
+speed	thấp nhất 1500 RPM	1800 rpm	yes	D	SAI
+speed	lớn nhất 1500 RPM	1200 rpm	yes	D	SAI
+speed	cao nhất 1500 RPM	1200 rpm	yes	D	SAI
+speed	1500 RPM hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1500 RPM hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1500 RPM	1800 rpm	yes	D	SAI
+speed	not less than 1500 RPM	1800 rpm	yes	D	SAI
+speed	approx. 1500 RPM	1800 rpm	amb	D	SAI
+speed	approx. 1500 RPM	1200 rpm	amb	D	SAI
+speed	up to 1500 RPM	1200 rpm	yes	D	SAI
+speed	1500 RPM or more	1800 rpm	yes	D	SAI
+speed	above 1500 RPM	1500 rpm	no	K	SAI
+speed	above 1500 RPM	1800 rpm	yes	D	SAI
+speed	over 1500 RPM	1500 rpm	no	K	SAI
+speed	over 1500 RPM	1800 rpm	yes	D	SAI
+speed	below 1500 RPM	1500 rpm	no	K	SAI
+speed	below 1500 RPM	1200 rpm	yes	D	SAI
+speed	⩾ 1.500 v/p	1800 rpm	yes	D	SAI
+speed	⩽ 1.500 v/p	1200 rpm	yes	D	SAI
+speed	≧ 1.500 v/p	1800 rpm	yes	D	SAI
+speed	≦ 1.500 v/p	1200 rpm	yes	D	SAI
+speed	∼ 1.500 v/p	1800 rpm	amb	D	SAI
+speed	∼ 1.500 v/p	1200 rpm	amb	D	SAI
+speed	～1.500 v/p	1800 rpm	amb	D	SAI
+speed	～1.500 v/p	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 v/p	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 v/p	1200 rpm	amb	D	SAI
+speed	chừng 1.500 v/p	1800 rpm	amb	D	SAI
+speed	chừng 1.500 v/p	1200 rpm	amb	D	SAI
+speed	gần 1.500 v/p	1800 rpm	amb	D	SAI
+speed	gần 1.500 v/p	1200 rpm	amb	D	SAI
+speed	1.500 v/p trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1.500 v/p	1800 rpm	yes	D	SAI
+speed	thấp nhất 1.500 v/p	1800 rpm	yes	D	SAI
+speed	lớn nhất 1.500 v/p	1200 rpm	yes	D	SAI
+speed	cao nhất 1.500 v/p	1200 rpm	yes	D	SAI
+speed	1.500 v/p hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1.500 v/p hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1.500 v/p	1800 rpm	yes	D	SAI
+speed	not less than 1.500 v/p	1800 rpm	yes	D	SAI
+speed	approx. 1.500 v/p	1800 rpm	amb	D	SAI
+speed	approx. 1.500 v/p	1200 rpm	amb	D	SAI
+speed	up to 1.500 v/p	1200 rpm	yes	D	SAI
+speed	1.500 v/p or more	1800 rpm	yes	D	SAI
+speed	above 1.500 v/p	1500 rpm	no	K	SAI
+speed	above 1.500 v/p	1800 rpm	yes	D	SAI
+speed	over 1.500 v/p	1500 rpm	no	K	SAI
+speed	over 1.500 v/p	1800 rpm	yes	D	SAI
+speed	below 1.500 v/p	1500 rpm	no	K	SAI
+speed	below 1.500 v/p	1200 rpm	yes	D	SAI
+speed	⩾ 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	⩽ 1.500 vòng/phút	1200 rpm	yes	D	SAI
+speed	≧ 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	≦ 1.500 vòng/phút	1200 rpm	yes	D	SAI
+speed	∼ 1.500 vòng/phút	1800 rpm	amb	D	SAI
+speed	∼ 1.500 vòng/phút	1200 rpm	amb	D	SAI
+speed	～1.500 vòng/phút	1800 rpm	amb	D	SAI
+speed	～1.500 vòng/phút	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 vòng/phút	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 vòng/phút	1200 rpm	amb	D	SAI
+speed	chừng 1.500 vòng/phút	1800 rpm	amb	D	SAI
+speed	chừng 1.500 vòng/phút	1200 rpm	amb	D	SAI
+speed	gần 1.500 vòng/phút	1800 rpm	amb	D	SAI
+speed	gần 1.500 vòng/phút	1200 rpm	amb	D	SAI
+speed	1.500 vòng/phút trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	thấp nhất 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	lớn nhất 1.500 vòng/phút	1200 rpm	yes	D	SAI
+speed	cao nhất 1.500 vòng/phút	1200 rpm	yes	D	SAI
+speed	1.500 vòng/phút hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1.500 vòng/phút hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	not less than 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	approx. 1.500 vòng/phút	1800 rpm	amb	D	SAI
+speed	approx. 1.500 vòng/phút	1200 rpm	amb	D	SAI
+speed	up to 1.500 vòng/phút	1200 rpm	yes	D	SAI
+speed	1.500 vòng/phút or more	1800 rpm	yes	D	SAI
+speed	above 1.500 vòng/phút	1500 rpm	no	K	SAI
+speed	above 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	over 1.500 vòng/phút	1500 rpm	no	K	SAI
+speed	over 1.500 vòng/phút	1800 rpm	yes	D	SAI
+speed	below 1.500 vòng/phút	1500 rpm	no	K	SAI
+speed	below 1.500 vòng/phút	1200 rpm	yes	D	SAI
+speed	⩾ 1.500 rpm	1800 rpm	yes	D	SAI
+speed	⩽ 1.500 rpm	1200 rpm	yes	D	SAI
+speed	≧ 1.500 rpm	1800 rpm	yes	D	SAI
+speed	≦ 1.500 rpm	1200 rpm	yes	D	SAI
+speed	∼ 1.500 rpm	1800 rpm	amb	D	SAI
+speed	∼ 1.500 rpm	1200 rpm	amb	D	SAI
+speed	～1.500 rpm	1800 rpm	amb	D	SAI
+speed	～1.500 rpm	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 rpm	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 rpm	1200 rpm	amb	D	SAI
+speed	chừng 1.500 rpm	1800 rpm	amb	D	SAI
+speed	chừng 1.500 rpm	1200 rpm	amb	D	SAI
+speed	gần 1.500 rpm	1800 rpm	amb	D	SAI
+speed	gần 1.500 rpm	1200 rpm	amb	D	SAI
+speed	1.500 rpm trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1.500 rpm	1800 rpm	yes	D	SAI
+speed	thấp nhất 1.500 rpm	1800 rpm	yes	D	SAI
+speed	lớn nhất 1.500 rpm	1200 rpm	yes	D	SAI
+speed	cao nhất 1.500 rpm	1200 rpm	yes	D	SAI
+speed	1.500 rpm hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1.500 rpm hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1.500 rpm	1800 rpm	yes	D	SAI
+speed	not less than 1.500 rpm	1800 rpm	yes	D	SAI
+speed	approx. 1.500 rpm	1800 rpm	amb	D	SAI
+speed	approx. 1.500 rpm	1200 rpm	amb	D	SAI
+speed	up to 1.500 rpm	1200 rpm	yes	D	SAI
+speed	1.500 rpm or more	1800 rpm	yes	D	SAI
+speed	above 1.500 rpm	1500 rpm	no	K	SAI
+speed	above 1.500 rpm	1800 rpm	yes	D	SAI
+speed	over 1.500 rpm	1500 rpm	no	K	SAI
+speed	over 1.500 rpm	1800 rpm	yes	D	SAI
+speed	below 1.500 rpm	1500 rpm	no	K	SAI
+speed	below 1.500 rpm	1200 rpm	yes	D	SAI
+speed	⩾ 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	⩽ 1.500 v/ph	1200 rpm	yes	D	SAI
+speed	≧ 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	≦ 1.500 v/ph	1200 rpm	yes	D	SAI
+speed	∼ 1.500 v/ph	1800 rpm	amb	D	SAI
+speed	∼ 1.500 v/ph	1200 rpm	amb	D	SAI
+speed	～1.500 v/ph	1800 rpm	amb	D	SAI
+speed	～1.500 v/ph	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 v/ph	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 v/ph	1200 rpm	amb	D	SAI
+speed	chừng 1.500 v/ph	1800 rpm	amb	D	SAI
+speed	chừng 1.500 v/ph	1200 rpm	amb	D	SAI
+speed	gần 1.500 v/ph	1800 rpm	amb	D	SAI
+speed	gần 1.500 v/ph	1200 rpm	amb	D	SAI
+speed	1.500 v/ph trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	thấp nhất 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	lớn nhất 1.500 v/ph	1200 rpm	yes	D	SAI
+speed	cao nhất 1.500 v/ph	1200 rpm	yes	D	SAI
+speed	1.500 v/ph hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1.500 v/ph hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	not less than 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	approx. 1.500 v/ph	1800 rpm	amb	D	SAI
+speed	approx. 1.500 v/ph	1200 rpm	amb	D	SAI
+speed	up to 1.500 v/ph	1200 rpm	yes	D	SAI
+speed	1.500 v/ph or more	1800 rpm	yes	D	SAI
+speed	above 1.500 v/ph	1500 rpm	no	K	SAI
+speed	above 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	over 1.500 v/ph	1500 rpm	no	K	SAI
+speed	over 1.500 v/ph	1800 rpm	yes	D	SAI
+speed	below 1.500 v/ph	1500 rpm	no	K	SAI
+speed	below 1.500 v/ph	1200 rpm	yes	D	SAI
+speed	⩾ 1.500rpm	1800 rpm	yes	D	SAI
+speed	⩽ 1.500rpm	1200 rpm	yes	D	SAI
+speed	≧ 1.500rpm	1800 rpm	yes	D	SAI
+speed	≦ 1.500rpm	1200 rpm	yes	D	SAI
+speed	∼ 1.500rpm	1800 rpm	amb	D	SAI
+speed	∼ 1.500rpm	1200 rpm	amb	D	SAI
+speed	～1.500rpm	1800 rpm	amb	D	SAI
+speed	～1.500rpm	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1.500rpm	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1.500rpm	1200 rpm	amb	D	SAI
+speed	chừng 1.500rpm	1800 rpm	amb	D	SAI
+speed	chừng 1.500rpm	1200 rpm	amb	D	SAI
+speed	gần 1.500rpm	1800 rpm	amb	D	SAI
+speed	gần 1.500rpm	1200 rpm	amb	D	SAI
+speed	1.500rpm trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1.500rpm	1800 rpm	yes	D	SAI
+speed	thấp nhất 1.500rpm	1800 rpm	yes	D	SAI
+speed	lớn nhất 1.500rpm	1200 rpm	yes	D	SAI
+speed	cao nhất 1.500rpm	1200 rpm	yes	D	SAI
+speed	1.500rpm hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1.500rpm hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1.500rpm	1800 rpm	yes	D	SAI
+speed	not less than 1.500rpm	1800 rpm	yes	D	SAI
+speed	approx. 1.500rpm	1800 rpm	amb	D	SAI
+speed	approx. 1.500rpm	1200 rpm	amb	D	SAI
+speed	up to 1.500rpm	1200 rpm	yes	D	SAI
+speed	1.500rpm or more	1800 rpm	yes	D	SAI
+speed	above 1.500rpm	1500 rpm	no	K	SAI
+speed	above 1.500rpm	1800 rpm	yes	D	SAI
+speed	over 1.500rpm	1500 rpm	no	K	SAI
+speed	over 1.500rpm	1800 rpm	yes	D	SAI
+speed	below 1.500rpm	1500 rpm	no	K	SAI
+speed	below 1.500rpm	1200 rpm	yes	D	SAI
+speed	⩾ 1.500 RPM	1800 rpm	yes	D	SAI
+speed	⩽ 1.500 RPM	1200 rpm	yes	D	SAI
+speed	≧ 1.500 RPM	1800 rpm	yes	D	SAI
+speed	≦ 1.500 RPM	1200 rpm	yes	D	SAI
+speed	∼ 1.500 RPM	1800 rpm	amb	D	SAI
+speed	∼ 1.500 RPM	1200 rpm	amb	D	SAI
+speed	～1.500 RPM	1800 rpm	amb	D	SAI
+speed	～1.500 RPM	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 RPM	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1.500 RPM	1200 rpm	amb	D	SAI
+speed	chừng 1.500 RPM	1800 rpm	amb	D	SAI
+speed	chừng 1.500 RPM	1200 rpm	amb	D	SAI
+speed	gần 1.500 RPM	1800 rpm	amb	D	SAI
+speed	gần 1.500 RPM	1200 rpm	amb	D	SAI
+speed	1.500 RPM trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1.500 RPM	1800 rpm	yes	D	SAI
+speed	thấp nhất 1.500 RPM	1800 rpm	yes	D	SAI
+speed	lớn nhất 1.500 RPM	1200 rpm	yes	D	SAI
+speed	cao nhất 1.500 RPM	1200 rpm	yes	D	SAI
+speed	1.500 RPM hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1.500 RPM hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1.500 RPM	1800 rpm	yes	D	SAI
+speed	not less than 1.500 RPM	1800 rpm	yes	D	SAI
+speed	approx. 1.500 RPM	1800 rpm	amb	D	SAI
+speed	approx. 1.500 RPM	1200 rpm	amb	D	SAI
+speed	up to 1.500 RPM	1200 rpm	yes	D	SAI
+speed	1.500 RPM or more	1800 rpm	yes	D	SAI
+speed	above 1.500 RPM	1500 rpm	no	K	SAI
+speed	above 1.500 RPM	1800 rpm	yes	D	SAI
+speed	over 1.500 RPM	1500 rpm	no	K	SAI
+speed	over 1.500 RPM	1800 rpm	yes	D	SAI
+speed	below 1.500 RPM	1500 rpm	no	K	SAI
+speed	below 1.500 RPM	1200 rpm	yes	D	SAI
+speed	⩾ 1,500 v/p	1800 rpm	yes	D	SAI
+speed	⩽ 1,500 v/p	1200 rpm	yes	D	SAI
+speed	≧ 1,500 v/p	1800 rpm	yes	D	SAI
+speed	≦ 1,500 v/p	1200 rpm	yes	D	SAI
+speed	∼ 1,500 v/p	1800 rpm	amb	D	SAI
+speed	∼ 1,500 v/p	1200 rpm	amb	D	SAI
+speed	～1,500 v/p	1800 rpm	amb	D	SAI
+speed	～1,500 v/p	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 v/p	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 v/p	1200 rpm	amb	D	SAI
+speed	chừng 1,500 v/p	1800 rpm	amb	D	SAI
+speed	chừng 1,500 v/p	1200 rpm	amb	D	SAI
+speed	gần 1,500 v/p	1800 rpm	amb	D	SAI
+speed	gần 1,500 v/p	1200 rpm	amb	D	SAI
+speed	1,500 v/p trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1,500 v/p	1800 rpm	yes	D	SAI
+speed	thấp nhất 1,500 v/p	1800 rpm	yes	D	SAI
+speed	lớn nhất 1,500 v/p	1200 rpm	yes	D	SAI
+speed	cao nhất 1,500 v/p	1200 rpm	yes	D	SAI
+speed	1,500 v/p hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1,500 v/p hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1,500 v/p	1800 rpm	yes	D	SAI
+speed	not less than 1,500 v/p	1800 rpm	yes	D	SAI
+speed	approx. 1,500 v/p	1800 rpm	amb	D	SAI
+speed	approx. 1,500 v/p	1200 rpm	amb	D	SAI
+speed	up to 1,500 v/p	1200 rpm	yes	D	SAI
+speed	1,500 v/p or more	1800 rpm	yes	D	SAI
+speed	above 1,500 v/p	1500 rpm	no	K	SAI
+speed	above 1,500 v/p	1800 rpm	yes	D	SAI
+speed	over 1,500 v/p	1500 rpm	no	K	SAI
+speed	over 1,500 v/p	1800 rpm	yes	D	SAI
+speed	below 1,500 v/p	1500 rpm	no	K	SAI
+speed	below 1,500 v/p	1200 rpm	yes	D	SAI
+speed	⩾ 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	⩽ 1,500 vòng/phút	1200 rpm	yes	D	SAI
+speed	≧ 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	≦ 1,500 vòng/phút	1200 rpm	yes	D	SAI
+speed	∼ 1,500 vòng/phút	1800 rpm	amb	D	SAI
+speed	∼ 1,500 vòng/phút	1200 rpm	amb	D	SAI
+speed	～1,500 vòng/phút	1800 rpm	amb	D	SAI
+speed	～1,500 vòng/phút	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 vòng/phút	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 vòng/phút	1200 rpm	amb	D	SAI
+speed	chừng 1,500 vòng/phút	1800 rpm	amb	D	SAI
+speed	chừng 1,500 vòng/phút	1200 rpm	amb	D	SAI
+speed	gần 1,500 vòng/phút	1800 rpm	amb	D	SAI
+speed	gần 1,500 vòng/phút	1200 rpm	amb	D	SAI
+speed	1,500 vòng/phút trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	thấp nhất 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	lớn nhất 1,500 vòng/phút	1200 rpm	yes	D	SAI
+speed	cao nhất 1,500 vòng/phút	1200 rpm	yes	D	SAI
+speed	1,500 vòng/phút hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1,500 vòng/phút hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	not less than 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	approx. 1,500 vòng/phút	1800 rpm	amb	D	SAI
+speed	approx. 1,500 vòng/phút	1200 rpm	amb	D	SAI
+speed	up to 1,500 vòng/phút	1200 rpm	yes	D	SAI
+speed	1,500 vòng/phút or more	1800 rpm	yes	D	SAI
+speed	above 1,500 vòng/phút	1500 rpm	no	K	SAI
+speed	above 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	over 1,500 vòng/phút	1500 rpm	no	K	SAI
+speed	over 1,500 vòng/phút	1800 rpm	yes	D	SAI
+speed	below 1,500 vòng/phút	1500 rpm	no	K	SAI
+speed	below 1,500 vòng/phút	1200 rpm	yes	D	SAI
+speed	⩾ 1,500 rpm	1800 rpm	yes	D	SAI
+speed	⩽ 1,500 rpm	1200 rpm	yes	D	SAI
+speed	≧ 1,500 rpm	1800 rpm	yes	D	SAI
+speed	≦ 1,500 rpm	1200 rpm	yes	D	SAI
+speed	∼ 1,500 rpm	1800 rpm	amb	D	SAI
+speed	∼ 1,500 rpm	1200 rpm	amb	D	SAI
+speed	～1,500 rpm	1800 rpm	amb	D	SAI
+speed	～1,500 rpm	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 rpm	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 rpm	1200 rpm	amb	D	SAI
+speed	chừng 1,500 rpm	1800 rpm	amb	D	SAI
+speed	chừng 1,500 rpm	1200 rpm	amb	D	SAI
+speed	gần 1,500 rpm	1800 rpm	amb	D	SAI
+speed	gần 1,500 rpm	1200 rpm	amb	D	SAI
+speed	1,500 rpm trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1,500 rpm	1800 rpm	yes	D	SAI
+speed	thấp nhất 1,500 rpm	1800 rpm	yes	D	SAI
+speed	lớn nhất 1,500 rpm	1200 rpm	yes	D	SAI
+speed	cao nhất 1,500 rpm	1200 rpm	yes	D	SAI
+speed	1,500 rpm hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1,500 rpm hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1,500 rpm	1800 rpm	yes	D	SAI
+speed	not less than 1,500 rpm	1800 rpm	yes	D	SAI
+speed	approx. 1,500 rpm	1800 rpm	amb	D	SAI
+speed	approx. 1,500 rpm	1200 rpm	amb	D	SAI
+speed	up to 1,500 rpm	1200 rpm	yes	D	SAI
+speed	1,500 rpm or more	1800 rpm	yes	D	SAI
+speed	above 1,500 rpm	1500 rpm	no	K	SAI
+speed	above 1,500 rpm	1800 rpm	yes	D	SAI
+speed	over 1,500 rpm	1500 rpm	no	K	SAI
+speed	over 1,500 rpm	1800 rpm	yes	D	SAI
+speed	below 1,500 rpm	1500 rpm	no	K	SAI
+speed	below 1,500 rpm	1200 rpm	yes	D	SAI
+speed	⩾ 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	⩽ 1,500 v/ph	1200 rpm	yes	D	SAI
+speed	≧ 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	≦ 1,500 v/ph	1200 rpm	yes	D	SAI
+speed	∼ 1,500 v/ph	1800 rpm	amb	D	SAI
+speed	∼ 1,500 v/ph	1200 rpm	amb	D	SAI
+speed	～1,500 v/ph	1800 rpm	amb	D	SAI
+speed	～1,500 v/ph	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 v/ph	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 v/ph	1200 rpm	amb	D	SAI
+speed	chừng 1,500 v/ph	1800 rpm	amb	D	SAI
+speed	chừng 1,500 v/ph	1200 rpm	amb	D	SAI
+speed	gần 1,500 v/ph	1800 rpm	amb	D	SAI
+speed	gần 1,500 v/ph	1200 rpm	amb	D	SAI
+speed	1,500 v/ph trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	thấp nhất 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	lớn nhất 1,500 v/ph	1200 rpm	yes	D	SAI
+speed	cao nhất 1,500 v/ph	1200 rpm	yes	D	SAI
+speed	1,500 v/ph hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1,500 v/ph hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	not less than 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	approx. 1,500 v/ph	1800 rpm	amb	D	SAI
+speed	approx. 1,500 v/ph	1200 rpm	amb	D	SAI
+speed	up to 1,500 v/ph	1200 rpm	yes	D	SAI
+speed	1,500 v/ph or more	1800 rpm	yes	D	SAI
+speed	above 1,500 v/ph	1500 rpm	no	K	SAI
+speed	above 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	over 1,500 v/ph	1500 rpm	no	K	SAI
+speed	over 1,500 v/ph	1800 rpm	yes	D	SAI
+speed	below 1,500 v/ph	1500 rpm	no	K	SAI
+speed	below 1,500 v/ph	1200 rpm	yes	D	SAI
+speed	⩾ 1,500rpm	1800 rpm	yes	D	SAI
+speed	⩽ 1,500rpm	1200 rpm	yes	D	SAI
+speed	≧ 1,500rpm	1800 rpm	yes	D	SAI
+speed	≦ 1,500rpm	1200 rpm	yes	D	SAI
+speed	∼ 1,500rpm	1800 rpm	amb	D	SAI
+speed	∼ 1,500rpm	1200 rpm	amb	D	SAI
+speed	～1,500rpm	1800 rpm	amb	D	SAI
+speed	～1,500rpm	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1,500rpm	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1,500rpm	1200 rpm	amb	D	SAI
+speed	chừng 1,500rpm	1800 rpm	amb	D	SAI
+speed	chừng 1,500rpm	1200 rpm	amb	D	SAI
+speed	gần 1,500rpm	1800 rpm	amb	D	SAI
+speed	gần 1,500rpm	1200 rpm	amb	D	SAI
+speed	1,500rpm trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1,500rpm	1800 rpm	yes	D	SAI
+speed	thấp nhất 1,500rpm	1800 rpm	yes	D	SAI
+speed	lớn nhất 1,500rpm	1200 rpm	yes	D	SAI
+speed	cao nhất 1,500rpm	1200 rpm	yes	D	SAI
+speed	1,500rpm hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1,500rpm hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1,500rpm	1800 rpm	yes	D	SAI
+speed	not less than 1,500rpm	1800 rpm	yes	D	SAI
+speed	approx. 1,500rpm	1800 rpm	amb	D	SAI
+speed	approx. 1,500rpm	1200 rpm	amb	D	SAI
+speed	up to 1,500rpm	1200 rpm	yes	D	SAI
+speed	1,500rpm or more	1800 rpm	yes	D	SAI
+speed	above 1,500rpm	1500 rpm	no	K	SAI
+speed	above 1,500rpm	1800 rpm	yes	D	SAI
+speed	over 1,500rpm	1500 rpm	no	K	SAI
+speed	over 1,500rpm	1800 rpm	yes	D	SAI
+speed	below 1,500rpm	1500 rpm	no	K	SAI
+speed	below 1,500rpm	1200 rpm	yes	D	SAI
+speed	⩾ 1,500 RPM	1800 rpm	yes	D	SAI
+speed	⩽ 1,500 RPM	1200 rpm	yes	D	SAI
+speed	≧ 1,500 RPM	1800 rpm	yes	D	SAI
+speed	≦ 1,500 RPM	1200 rpm	yes	D	SAI
+speed	∼ 1,500 RPM	1800 rpm	amb	D	SAI
+speed	∼ 1,500 RPM	1200 rpm	amb	D	SAI
+speed	～1,500 RPM	1800 rpm	amb	D	SAI
+speed	～1,500 RPM	1200 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 RPM	1800 rpm	amb	D	SAI
+speed	xấp xỉ 1,500 RPM	1200 rpm	amb	D	SAI
+speed	chừng 1,500 RPM	1800 rpm	amb	D	SAI
+speed	chừng 1,500 RPM	1200 rpm	amb	D	SAI
+speed	gần 1,500 RPM	1800 rpm	amb	D	SAI
+speed	gần 1,500 RPM	1200 rpm	amb	D	SAI
+speed	1,500 RPM trở xuống	1200 rpm	yes	D	SAI
+speed	nhỏ nhất 1,500 RPM	1800 rpm	yes	D	SAI
+speed	thấp nhất 1,500 RPM	1800 rpm	yes	D	SAI
+speed	lớn nhất 1,500 RPM	1200 rpm	yes	D	SAI
+speed	cao nhất 1,500 RPM	1200 rpm	yes	D	SAI
+speed	1,500 RPM hoặc tương đương	1800 rpm	amb	D	SAI
+speed	1,500 RPM hoặc tương đương	1200 rpm	amb	D	SAI
+speed	at least 1,500 RPM	1800 rpm	yes	D	SAI
+speed	not less than 1,500 RPM	1800 rpm	yes	D	SAI
+speed	approx. 1,500 RPM	1800 rpm	amb	D	SAI
+speed	approx. 1,500 RPM	1200 rpm	amb	D	SAI
+speed	up to 1,500 RPM	1200 rpm	yes	D	SAI
+speed	1,500 RPM or more	1800 rpm	yes	D	SAI
+speed	above 1,500 RPM	1500 rpm	no	K	SAI
+speed	above 1,500 RPM	1800 rpm	yes	D	SAI
+speed	over 1,500 RPM	1500 rpm	no	K	SAI
+speed	over 1,500 RPM	1800 rpm	yes	D	SAI
+speed	below 1,500 RPM	1500 rpm	no	K	SAI
+speed	below 1,500 RPM	1200 rpm	yes	D	SAI
+oil	⩾ 4,5 L	6 L	yes	D	SAI
+oil	⩽ 4,5 L	4 L	yes	D	SAI
+oil	≧ 4,5 L	6 L	yes	D	SAI
+oil	≦ 4,5 L	4 L	yes	D	SAI
+oil	∼ 4,5 L	6 L	amb	D	SAI
+oil	∼ 4,5 L	4 L	amb	D	SAI
+oil	～4,5 L	6 L	amb	D	SAI
+oil	～4,5 L	4 L	amb	D	SAI
+oil	xấp xỉ 4,5 L	6 L	amb	D	SAI
+oil	xấp xỉ 4,5 L	4 L	amb	D	SAI
+oil	chừng 4,5 L	6 L	amb	D	SAI
+oil	chừng 4,5 L	4 L	amb	D	SAI
+oil	gần 4,5 L	6 L	amb	D	SAI
+oil	gần 4,5 L	4 L	amb	D	SAI
+oil	4,5 L trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5 L	6 L	yes	D	SAI
+oil	thấp nhất 4,5 L	6 L	yes	D	SAI
+oil	lớn nhất 4,5 L	4 L	yes	D	SAI
+oil	cao nhất 4,5 L	4 L	yes	D	SAI
+oil	4,5 L hoặc tương đương	6 L	amb	D	SAI
+oil	4,5 L hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5 L	6 L	yes	D	SAI
+oil	not less than 4,5 L	6 L	yes	D	SAI
+oil	approx. 4,5 L	6 L	amb	D	SAI
+oil	approx. 4,5 L	4 L	amb	D	SAI
+oil	up to 4,5 L	4 L	yes	D	SAI
+oil	4,5 L or more	6 L	yes	D	SAI
+oil	above 4,5 L	4.5 L	no	K	SAI
+oil	above 4,5 L	6 L	yes	D	SAI
+oil	over 4,5 L	4.5 L	no	K	SAI
+oil	over 4,5 L	6 L	yes	D	SAI
+oil	below 4,5 L	4.5 L	no	K	SAI
+oil	below 4,5 L	4 L	yes	D	SAI
+oil	⩾ 4,5 lít	6 L	yes	D	SAI
+oil	⩽ 4,5 lít	4 L	yes	D	SAI
+oil	≧ 4,5 lít	6 L	yes	D	SAI
+oil	≦ 4,5 lít	4 L	yes	D	SAI
+oil	∼ 4,5 lít	6 L	amb	D	SAI
+oil	∼ 4,5 lít	4 L	amb	D	SAI
+oil	～4,5 lít	6 L	amb	D	SAI
+oil	～4,5 lít	4 L	amb	D	SAI
+oil	xấp xỉ 4,5 lít	6 L	amb	D	SAI
+oil	xấp xỉ 4,5 lít	4 L	amb	D	SAI
+oil	chừng 4,5 lít	6 L	amb	D	SAI
+oil	chừng 4,5 lít	4 L	amb	D	SAI
+oil	gần 4,5 lít	6 L	amb	D	SAI
+oil	gần 4,5 lít	4 L	amb	D	SAI
+oil	4,5 lít trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5 lít	6 L	yes	D	SAI
+oil	thấp nhất 4,5 lít	6 L	yes	D	SAI
+oil	lớn nhất 4,5 lít	4 L	yes	D	SAI
+oil	cao nhất 4,5 lít	4 L	yes	D	SAI
+oil	4,5 lít hoặc tương đương	6 L	amb	D	SAI
+oil	4,5 lít hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5 lít	6 L	yes	D	SAI
+oil	not less than 4,5 lít	6 L	yes	D	SAI
+oil	approx. 4,5 lít	6 L	amb	D	SAI
+oil	approx. 4,5 lít	4 L	amb	D	SAI
+oil	up to 4,5 lít	4 L	yes	D	SAI
+oil	4,5 lít or more	6 L	yes	D	SAI
+oil	above 4,5 lít	4.5 L	no	K	SAI
+oil	above 4,5 lít	6 L	yes	D	SAI
+oil	over 4,5 lít	4.5 L	no	K	SAI
+oil	over 4,5 lít	6 L	yes	D	SAI
+oil	below 4,5 lít	4.5 L	no	K	SAI
+oil	below 4,5 lít	4 L	yes	D	SAI
+oil	⩾ 4,5 lit	6 L	yes	D	SAI
+oil	⩽ 4,5 lit	4 L	yes	D	SAI
+oil	≧ 4,5 lit	6 L	yes	D	SAI
+oil	≦ 4,5 lit	4 L	yes	D	SAI
+oil	∼ 4,5 lit	6 L	amb	D	SAI
+oil	∼ 4,5 lit	4 L	amb	D	SAI
+oil	～4,5 lit	6 L	amb	D	SAI
+oil	～4,5 lit	4 L	amb	D	SAI
+oil	xấp xỉ 4,5 lit	6 L	amb	D	SAI
+oil	xấp xỉ 4,5 lit	4 L	amb	D	SAI
+oil	chừng 4,5 lit	6 L	amb	D	SAI
+oil	chừng 4,5 lit	4 L	amb	D	SAI
+oil	gần 4,5 lit	6 L	amb	D	SAI
+oil	gần 4,5 lit	4 L	amb	D	SAI
+oil	4,5 lit trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5 lit	6 L	yes	D	SAI
+oil	thấp nhất 4,5 lit	6 L	yes	D	SAI
+oil	lớn nhất 4,5 lit	4 L	yes	D	SAI
+oil	cao nhất 4,5 lit	4 L	yes	D	SAI
+oil	4,5 lit hoặc tương đương	6 L	amb	D	SAI
+oil	4,5 lit hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5 lit	6 L	yes	D	SAI
+oil	not less than 4,5 lit	6 L	yes	D	SAI
+oil	approx. 4,5 lit	6 L	amb	D	SAI
+oil	approx. 4,5 lit	4 L	amb	D	SAI
+oil	up to 4,5 lit	4 L	yes	D	SAI
+oil	4,5 lit or more	6 L	yes	D	SAI
+oil	above 4,5 lit	4.5 L	no	K	SAI
+oil	above 4,5 lit	6 L	yes	D	SAI
+oil	over 4,5 lit	4.5 L	no	K	SAI
+oil	over 4,5 lit	6 L	yes	D	SAI
+oil	below 4,5 lit	4.5 L	no	K	SAI
+oil	below 4,5 lit	4 L	yes	D	SAI
+oil	⩾ 4,5 l	6 L	yes	D	SAI
+oil	⩽ 4,5 l	4 L	yes	D	SAI
+oil	≧ 4,5 l	6 L	yes	D	SAI
+oil	≦ 4,5 l	4 L	yes	D	SAI
+oil	∼ 4,5 l	6 L	amb	D	SAI
+oil	∼ 4,5 l	4 L	amb	D	SAI
+oil	～4,5 l	6 L	amb	D	SAI
+oil	～4,5 l	4 L	amb	D	SAI
+oil	xấp xỉ 4,5 l	6 L	amb	D	SAI
+oil	xấp xỉ 4,5 l	4 L	amb	D	SAI
+oil	chừng 4,5 l	6 L	amb	D	SAI
+oil	chừng 4,5 l	4 L	amb	D	SAI
+oil	gần 4,5 l	6 L	amb	D	SAI
+oil	gần 4,5 l	4 L	amb	D	SAI
+oil	4,5 l trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5 l	6 L	yes	D	SAI
+oil	thấp nhất 4,5 l	6 L	yes	D	SAI
+oil	lớn nhất 4,5 l	4 L	yes	D	SAI
+oil	cao nhất 4,5 l	4 L	yes	D	SAI
+oil	4,5 l hoặc tương đương	6 L	amb	D	SAI
+oil	4,5 l hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5 l	6 L	yes	D	SAI
+oil	not less than 4,5 l	6 L	yes	D	SAI
+oil	approx. 4,5 l	6 L	amb	D	SAI
+oil	approx. 4,5 l	4 L	amb	D	SAI
+oil	up to 4,5 l	4 L	yes	D	SAI
+oil	4,5 l or more	6 L	yes	D	SAI
+oil	above 4,5 l	4.5 L	no	K	SAI
+oil	above 4,5 l	6 L	yes	D	SAI
+oil	over 4,5 l	4.5 L	no	K	SAI
+oil	over 4,5 l	6 L	yes	D	SAI
+oil	below 4,5 l	4.5 L	no	K	SAI
+oil	below 4,5 l	4 L	yes	D	SAI
+oil	⩾ 4,5L	6 L	yes	D	SAI
+oil	⩽ 4,5L	4 L	yes	D	SAI
+oil	≧ 4,5L	6 L	yes	D	SAI
+oil	≦ 4,5L	4 L	yes	D	SAI
+oil	∼ 4,5L	6 L	amb	D	SAI
+oil	∼ 4,5L	4 L	amb	D	SAI
+oil	～4,5L	6 L	amb	D	SAI
+oil	～4,5L	4 L	amb	D	SAI
+oil	xấp xỉ 4,5L	6 L	amb	D	SAI
+oil	xấp xỉ 4,5L	4 L	amb	D	SAI
+oil	chừng 4,5L	6 L	amb	D	SAI
+oil	chừng 4,5L	4 L	amb	D	SAI
+oil	gần 4,5L	6 L	amb	D	SAI
+oil	gần 4,5L	4 L	amb	D	SAI
+oil	4,5L trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5L	6 L	yes	D	SAI
+oil	thấp nhất 4,5L	6 L	yes	D	SAI
+oil	lớn nhất 4,5L	4 L	yes	D	SAI
+oil	cao nhất 4,5L	4 L	yes	D	SAI
+oil	4,5L hoặc tương đương	6 L	amb	D	SAI
+oil	4,5L hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5L	6 L	yes	D	SAI
+oil	not less than 4,5L	6 L	yes	D	SAI
+oil	approx. 4,5L	6 L	amb	D	SAI
+oil	approx. 4,5L	4 L	amb	D	SAI
+oil	up to 4,5L	4 L	yes	D	SAI
+oil	4,5L or more	6 L	yes	D	SAI
+oil	above 4,5L	4.5 L	no	K	SAI
+oil	above 4,5L	6 L	yes	D	SAI
+oil	over 4,5L	4.5 L	no	K	SAI
+oil	over 4,5L	6 L	yes	D	SAI
+oil	below 4,5L	4.5 L	no	K	SAI
+oil	below 4,5L	4 L	yes	D	SAI
+oil	⩾ 4,5 Lít	6 L	yes	D	SAI
+oil	⩽ 4,5 Lít	4 L	yes	D	SAI
+oil	≧ 4,5 Lít	6 L	yes	D	SAI
+oil	≦ 4,5 Lít	4 L	yes	D	SAI
+oil	∼ 4,5 Lít	6 L	amb	D	SAI
+oil	∼ 4,5 Lít	4 L	amb	D	SAI
+oil	～4,5 Lít	6 L	amb	D	SAI
+oil	～4,5 Lít	4 L	amb	D	SAI
+oil	xấp xỉ 4,5 Lít	6 L	amb	D	SAI
+oil	xấp xỉ 4,5 Lít	4 L	amb	D	SAI
+oil	chừng 4,5 Lít	6 L	amb	D	SAI
+oil	chừng 4,5 Lít	4 L	amb	D	SAI
+oil	gần 4,5 Lít	6 L	amb	D	SAI
+oil	gần 4,5 Lít	4 L	amb	D	SAI
+oil	4,5 Lít trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5 Lít	6 L	yes	D	SAI
+oil	thấp nhất 4,5 Lít	6 L	yes	D	SAI
+oil	lớn nhất 4,5 Lít	4 L	yes	D	SAI
+oil	cao nhất 4,5 Lít	4 L	yes	D	SAI
+oil	4,5 Lít hoặc tương đương	6 L	amb	D	SAI
+oil	4,5 Lít hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5 Lít	6 L	yes	D	SAI
+oil	not less than 4,5 Lít	6 L	yes	D	SAI
+oil	approx. 4,5 Lít	6 L	amb	D	SAI
+oil	approx. 4,5 Lít	4 L	amb	D	SAI
+oil	up to 4,5 Lít	4 L	yes	D	SAI
+oil	4,5 Lít or more	6 L	yes	D	SAI
+oil	above 4,5 Lít	4.5 L	no	K	SAI
+oil	above 4,5 Lít	6 L	yes	D	SAI
+oil	over 4,5 Lít	4.5 L	no	K	SAI
+oil	over 4,5 Lít	6 L	yes	D	SAI
+oil	below 4,5 Lít	4.5 L	no	K	SAI
+oil	below 4,5 Lít	4 L	yes	D	SAI
+oil	⩾ 4,5 litre	6 L	yes	D	SAI
+oil	⩽ 4,5 litre	4 L	yes	D	SAI
+oil	≧ 4,5 litre	6 L	yes	D	SAI
+oil	≦ 4,5 litre	4 L	yes	D	SAI
+oil	∼ 4,5 litre	6 L	amb	D	SAI
+oil	∼ 4,5 litre	4 L	amb	D	SAI
+oil	～4,5 litre	6 L	amb	D	SAI
+oil	～4,5 litre	4 L	amb	D	SAI
+oil	xấp xỉ 4,5 litre	6 L	amb	D	SAI
+oil	xấp xỉ 4,5 litre	4 L	amb	D	SAI
+oil	chừng 4,5 litre	6 L	amb	D	SAI
+oil	chừng 4,5 litre	4 L	amb	D	SAI
+oil	gần 4,5 litre	6 L	amb	D	SAI
+oil	gần 4,5 litre	4 L	amb	D	SAI
+oil	4,5 litre trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,5 litre	6 L	yes	D	SAI
+oil	thấp nhất 4,5 litre	6 L	yes	D	SAI
+oil	lớn nhất 4,5 litre	4 L	yes	D	SAI
+oil	cao nhất 4,5 litre	4 L	yes	D	SAI
+oil	4,5 litre hoặc tương đương	6 L	amb	D	SAI
+oil	4,5 litre hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,5 litre	6 L	yes	D	SAI
+oil	not less than 4,5 litre	6 L	yes	D	SAI
+oil	approx. 4,5 litre	6 L	amb	D	SAI
+oil	approx. 4,5 litre	4 L	amb	D	SAI
+oil	up to 4,5 litre	4 L	yes	D	SAI
+oil	4,5 litre or more	6 L	yes	D	SAI
+oil	above 4,5 litre	4.5 L	no	K	SAI
+oil	above 4,5 litre	6 L	yes	D	SAI
+oil	over 4,5 litre	4.5 L	no	K	SAI
+oil	over 4,5 litre	6 L	yes	D	SAI
+oil	below 4,5 litre	4.5 L	no	K	SAI
+oil	below 4,5 litre	4 L	yes	D	SAI
+oil	⩾ 4.5 L	6 L	yes	D	SAI
+oil	⩽ 4.5 L	4 L	yes	D	SAI
+oil	≧ 4.5 L	6 L	yes	D	SAI
+oil	≦ 4.5 L	4 L	yes	D	SAI
+oil	∼ 4.5 L	6 L	amb	D	SAI
+oil	∼ 4.5 L	4 L	amb	D	SAI
+oil	～4.5 L	6 L	amb	D	SAI
+oil	～4.5 L	4 L	amb	D	SAI
+oil	xấp xỉ 4.5 L	6 L	amb	D	SAI
+oil	xấp xỉ 4.5 L	4 L	amb	D	SAI
+oil	chừng 4.5 L	6 L	amb	D	SAI
+oil	chừng 4.5 L	4 L	amb	D	SAI
+oil	gần 4.5 L	6 L	amb	D	SAI
+oil	gần 4.5 L	4 L	amb	D	SAI
+oil	4.5 L trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5 L	6 L	yes	D	SAI
+oil	thấp nhất 4.5 L	6 L	yes	D	SAI
+oil	lớn nhất 4.5 L	4 L	yes	D	SAI
+oil	cao nhất 4.5 L	4 L	yes	D	SAI
+oil	4.5 L hoặc tương đương	6 L	amb	D	SAI
+oil	4.5 L hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5 L	6 L	yes	D	SAI
+oil	not less than 4.5 L	6 L	yes	D	SAI
+oil	approx. 4.5 L	6 L	amb	D	SAI
+oil	approx. 4.5 L	4 L	amb	D	SAI
+oil	up to 4.5 L	4 L	yes	D	SAI
+oil	4.5 L or more	6 L	yes	D	SAI
+oil	above 4.5 L	4.5 L	no	K	SAI
+oil	above 4.5 L	6 L	yes	D	SAI
+oil	over 4.5 L	4.5 L	no	K	SAI
+oil	over 4.5 L	6 L	yes	D	SAI
+oil	below 4.5 L	4.5 L	no	K	SAI
+oil	below 4.5 L	4 L	yes	D	SAI
+oil	⩾ 4.5 lít	6 L	yes	D	SAI
+oil	⩽ 4.5 lít	4 L	yes	D	SAI
+oil	≧ 4.5 lít	6 L	yes	D	SAI
+oil	≦ 4.5 lít	4 L	yes	D	SAI
+oil	∼ 4.5 lít	6 L	amb	D	SAI
+oil	∼ 4.5 lít	4 L	amb	D	SAI
+oil	～4.5 lít	6 L	amb	D	SAI
+oil	～4.5 lít	4 L	amb	D	SAI
+oil	xấp xỉ 4.5 lít	6 L	amb	D	SAI
+oil	xấp xỉ 4.5 lít	4 L	amb	D	SAI
+oil	chừng 4.5 lít	6 L	amb	D	SAI
+oil	chừng 4.5 lít	4 L	amb	D	SAI
+oil	gần 4.5 lít	6 L	amb	D	SAI
+oil	gần 4.5 lít	4 L	amb	D	SAI
+oil	4.5 lít trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5 lít	6 L	yes	D	SAI
+oil	thấp nhất 4.5 lít	6 L	yes	D	SAI
+oil	lớn nhất 4.5 lít	4 L	yes	D	SAI
+oil	cao nhất 4.5 lít	4 L	yes	D	SAI
+oil	4.5 lít hoặc tương đương	6 L	amb	D	SAI
+oil	4.5 lít hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5 lít	6 L	yes	D	SAI
+oil	not less than 4.5 lít	6 L	yes	D	SAI
+oil	approx. 4.5 lít	6 L	amb	D	SAI
+oil	approx. 4.5 lít	4 L	amb	D	SAI
+oil	up to 4.5 lít	4 L	yes	D	SAI
+oil	4.5 lít or more	6 L	yes	D	SAI
+oil	above 4.5 lít	4.5 L	no	K	SAI
+oil	above 4.5 lít	6 L	yes	D	SAI
+oil	over 4.5 lít	4.5 L	no	K	SAI
+oil	over 4.5 lít	6 L	yes	D	SAI
+oil	below 4.5 lít	4.5 L	no	K	SAI
+oil	below 4.5 lít	4 L	yes	D	SAI
+oil	⩾ 4.5 lit	6 L	yes	D	SAI
+oil	⩽ 4.5 lit	4 L	yes	D	SAI
+oil	≧ 4.5 lit	6 L	yes	D	SAI
+oil	≦ 4.5 lit	4 L	yes	D	SAI
+oil	∼ 4.5 lit	6 L	amb	D	SAI
+oil	∼ 4.5 lit	4 L	amb	D	SAI
+oil	～4.5 lit	6 L	amb	D	SAI
+oil	～4.5 lit	4 L	amb	D	SAI
+oil	xấp xỉ 4.5 lit	6 L	amb	D	SAI
+oil	xấp xỉ 4.5 lit	4 L	amb	D	SAI
+oil	chừng 4.5 lit	6 L	amb	D	SAI
+oil	chừng 4.5 lit	4 L	amb	D	SAI
+oil	gần 4.5 lit	6 L	amb	D	SAI
+oil	gần 4.5 lit	4 L	amb	D	SAI
+oil	4.5 lit trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5 lit	6 L	yes	D	SAI
+oil	thấp nhất 4.5 lit	6 L	yes	D	SAI
+oil	lớn nhất 4.5 lit	4 L	yes	D	SAI
+oil	cao nhất 4.5 lit	4 L	yes	D	SAI
+oil	4.5 lit hoặc tương đương	6 L	amb	D	SAI
+oil	4.5 lit hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5 lit	6 L	yes	D	SAI
+oil	not less than 4.5 lit	6 L	yes	D	SAI
+oil	approx. 4.5 lit	6 L	amb	D	SAI
+oil	approx. 4.5 lit	4 L	amb	D	SAI
+oil	up to 4.5 lit	4 L	yes	D	SAI
+oil	4.5 lit or more	6 L	yes	D	SAI
+oil	above 4.5 lit	4.5 L	no	K	SAI
+oil	above 4.5 lit	6 L	yes	D	SAI
+oil	over 4.5 lit	4.5 L	no	K	SAI
+oil	over 4.5 lit	6 L	yes	D	SAI
+oil	below 4.5 lit	4.5 L	no	K	SAI
+oil	below 4.5 lit	4 L	yes	D	SAI
+oil	⩾ 4.5 l	6 L	yes	D	SAI
+oil	⩽ 4.5 l	4 L	yes	D	SAI
+oil	≧ 4.5 l	6 L	yes	D	SAI
+oil	≦ 4.5 l	4 L	yes	D	SAI
+oil	∼ 4.5 l	6 L	amb	D	SAI
+oil	∼ 4.5 l	4 L	amb	D	SAI
+oil	～4.5 l	6 L	amb	D	SAI
+oil	～4.5 l	4 L	amb	D	SAI
+oil	xấp xỉ 4.5 l	6 L	amb	D	SAI
+oil	xấp xỉ 4.5 l	4 L	amb	D	SAI
+oil	chừng 4.5 l	6 L	amb	D	SAI
+oil	chừng 4.5 l	4 L	amb	D	SAI
+oil	gần 4.5 l	6 L	amb	D	SAI
+oil	gần 4.5 l	4 L	amb	D	SAI
+oil	4.5 l trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5 l	6 L	yes	D	SAI
+oil	thấp nhất 4.5 l	6 L	yes	D	SAI
+oil	lớn nhất 4.5 l	4 L	yes	D	SAI
+oil	cao nhất 4.5 l	4 L	yes	D	SAI
+oil	4.5 l hoặc tương đương	6 L	amb	D	SAI
+oil	4.5 l hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5 l	6 L	yes	D	SAI
+oil	not less than 4.5 l	6 L	yes	D	SAI
+oil	approx. 4.5 l	6 L	amb	D	SAI
+oil	approx. 4.5 l	4 L	amb	D	SAI
+oil	up to 4.5 l	4 L	yes	D	SAI
+oil	4.5 l or more	6 L	yes	D	SAI
+oil	above 4.5 l	4.5 L	no	K	SAI
+oil	above 4.5 l	6 L	yes	D	SAI
+oil	over 4.5 l	4.5 L	no	K	SAI
+oil	over 4.5 l	6 L	yes	D	SAI
+oil	below 4.5 l	4.5 L	no	K	SAI
+oil	below 4.5 l	4 L	yes	D	SAI
+oil	⩾ 4.5L	6 L	yes	D	SAI
+oil	⩽ 4.5L	4 L	yes	D	SAI
+oil	≧ 4.5L	6 L	yes	D	SAI
+oil	≦ 4.5L	4 L	yes	D	SAI
+oil	∼ 4.5L	6 L	amb	D	SAI
+oil	∼ 4.5L	4 L	amb	D	SAI
+oil	～4.5L	6 L	amb	D	SAI
+oil	～4.5L	4 L	amb	D	SAI
+oil	xấp xỉ 4.5L	6 L	amb	D	SAI
+oil	xấp xỉ 4.5L	4 L	amb	D	SAI
+oil	chừng 4.5L	6 L	amb	D	SAI
+oil	chừng 4.5L	4 L	amb	D	SAI
+oil	gần 4.5L	6 L	amb	D	SAI
+oil	gần 4.5L	4 L	amb	D	SAI
+oil	4.5L trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5L	6 L	yes	D	SAI
+oil	thấp nhất 4.5L	6 L	yes	D	SAI
+oil	lớn nhất 4.5L	4 L	yes	D	SAI
+oil	cao nhất 4.5L	4 L	yes	D	SAI
+oil	4.5L hoặc tương đương	6 L	amb	D	SAI
+oil	4.5L hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5L	6 L	yes	D	SAI
+oil	not less than 4.5L	6 L	yes	D	SAI
+oil	approx. 4.5L	6 L	amb	D	SAI
+oil	approx. 4.5L	4 L	amb	D	SAI
+oil	up to 4.5L	4 L	yes	D	SAI
+oil	4.5L or more	6 L	yes	D	SAI
+oil	above 4.5L	4.5 L	no	K	SAI
+oil	above 4.5L	6 L	yes	D	SAI
+oil	over 4.5L	4.5 L	no	K	SAI
+oil	over 4.5L	6 L	yes	D	SAI
+oil	below 4.5L	4.5 L	no	K	SAI
+oil	below 4.5L	4 L	yes	D	SAI
+oil	⩾ 4.5 Lít	6 L	yes	D	SAI
+oil	⩽ 4.5 Lít	4 L	yes	D	SAI
+oil	≧ 4.5 Lít	6 L	yes	D	SAI
+oil	≦ 4.5 Lít	4 L	yes	D	SAI
+oil	∼ 4.5 Lít	6 L	amb	D	SAI
+oil	∼ 4.5 Lít	4 L	amb	D	SAI
+oil	～4.5 Lít	6 L	amb	D	SAI
+oil	～4.5 Lít	4 L	amb	D	SAI
+oil	xấp xỉ 4.5 Lít	6 L	amb	D	SAI
+oil	xấp xỉ 4.5 Lít	4 L	amb	D	SAI
+oil	chừng 4.5 Lít	6 L	amb	D	SAI
+oil	chừng 4.5 Lít	4 L	amb	D	SAI
+oil	gần 4.5 Lít	6 L	amb	D	SAI
+oil	gần 4.5 Lít	4 L	amb	D	SAI
+oil	4.5 Lít trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5 Lít	6 L	yes	D	SAI
+oil	thấp nhất 4.5 Lít	6 L	yes	D	SAI
+oil	lớn nhất 4.5 Lít	4 L	yes	D	SAI
+oil	cao nhất 4.5 Lít	4 L	yes	D	SAI
+oil	4.5 Lít hoặc tương đương	6 L	amb	D	SAI
+oil	4.5 Lít hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5 Lít	6 L	yes	D	SAI
+oil	not less than 4.5 Lít	6 L	yes	D	SAI
+oil	approx. 4.5 Lít	6 L	amb	D	SAI
+oil	approx. 4.5 Lít	4 L	amb	D	SAI
+oil	up to 4.5 Lít	4 L	yes	D	SAI
+oil	4.5 Lít or more	6 L	yes	D	SAI
+oil	above 4.5 Lít	4.5 L	no	K	SAI
+oil	above 4.5 Lít	6 L	yes	D	SAI
+oil	over 4.5 Lít	4.5 L	no	K	SAI
+oil	over 4.5 Lít	6 L	yes	D	SAI
+oil	below 4.5 Lít	4.5 L	no	K	SAI
+oil	below 4.5 Lít	4 L	yes	D	SAI
+oil	⩾ 4.5 litre	6 L	yes	D	SAI
+oil	⩽ 4.5 litre	4 L	yes	D	SAI
+oil	≧ 4.5 litre	6 L	yes	D	SAI
+oil	≦ 4.5 litre	4 L	yes	D	SAI
+oil	∼ 4.5 litre	6 L	amb	D	SAI
+oil	∼ 4.5 litre	4 L	amb	D	SAI
+oil	～4.5 litre	6 L	amb	D	SAI
+oil	～4.5 litre	4 L	amb	D	SAI
+oil	xấp xỉ 4.5 litre	6 L	amb	D	SAI
+oil	xấp xỉ 4.5 litre	4 L	amb	D	SAI
+oil	chừng 4.5 litre	6 L	amb	D	SAI
+oil	chừng 4.5 litre	4 L	amb	D	SAI
+oil	gần 4.5 litre	6 L	amb	D	SAI
+oil	gần 4.5 litre	4 L	amb	D	SAI
+oil	4.5 litre trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4.5 litre	6 L	yes	D	SAI
+oil	thấp nhất 4.5 litre	6 L	yes	D	SAI
+oil	lớn nhất 4.5 litre	4 L	yes	D	SAI
+oil	cao nhất 4.5 litre	4 L	yes	D	SAI
+oil	4.5 litre hoặc tương đương	6 L	amb	D	SAI
+oil	4.5 litre hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4.5 litre	6 L	yes	D	SAI
+oil	not less than 4.5 litre	6 L	yes	D	SAI
+oil	approx. 4.5 litre	6 L	amb	D	SAI
+oil	approx. 4.5 litre	4 L	amb	D	SAI
+oil	up to 4.5 litre	4 L	yes	D	SAI
+oil	4.5 litre or more	6 L	yes	D	SAI
+oil	above 4.5 litre	4.5 L	no	K	SAI
+oil	above 4.5 litre	6 L	yes	D	SAI
+oil	over 4.5 litre	4.5 L	no	K	SAI
+oil	over 4.5 litre	6 L	yes	D	SAI
+oil	below 4.5 litre	4.5 L	no	K	SAI
+oil	below 4.5 litre	4 L	yes	D	SAI
+oil	⩾ 4,50 L	6 L	yes	D	SAI
+oil	⩽ 4,50 L	4 L	yes	D	SAI
+oil	≧ 4,50 L	6 L	yes	D	SAI
+oil	≦ 4,50 L	4 L	yes	D	SAI
+oil	∼ 4,50 L	6 L	amb	D	SAI
+oil	∼ 4,50 L	4 L	amb	D	SAI
+oil	～4,50 L	6 L	amb	D	SAI
+oil	～4,50 L	4 L	amb	D	SAI
+oil	xấp xỉ 4,50 L	6 L	amb	D	SAI
+oil	xấp xỉ 4,50 L	4 L	amb	D	SAI
+oil	chừng 4,50 L	6 L	amb	D	SAI
+oil	chừng 4,50 L	4 L	amb	D	SAI
+oil	gần 4,50 L	6 L	amb	D	SAI
+oil	gần 4,50 L	4 L	amb	D	SAI
+oil	4,50 L trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50 L	6 L	yes	D	SAI
+oil	thấp nhất 4,50 L	6 L	yes	D	SAI
+oil	lớn nhất 4,50 L	4 L	yes	D	SAI
+oil	cao nhất 4,50 L	4 L	yes	D	SAI
+oil	4,50 L hoặc tương đương	6 L	amb	D	SAI
+oil	4,50 L hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50 L	6 L	yes	D	SAI
+oil	not less than 4,50 L	6 L	yes	D	SAI
+oil	approx. 4,50 L	6 L	amb	D	SAI
+oil	approx. 4,50 L	4 L	amb	D	SAI
+oil	up to 4,50 L	4 L	yes	D	SAI
+oil	4,50 L or more	6 L	yes	D	SAI
+oil	above 4,50 L	4.5 L	no	K	SAI
+oil	above 4,50 L	6 L	yes	D	SAI
+oil	over 4,50 L	4.5 L	no	K	SAI
+oil	over 4,50 L	6 L	yes	D	SAI
+oil	below 4,50 L	4.5 L	no	K	SAI
+oil	below 4,50 L	4 L	yes	D	SAI
+oil	⩾ 4,50 lít	6 L	yes	D	SAI
+oil	⩽ 4,50 lít	4 L	yes	D	SAI
+oil	≧ 4,50 lít	6 L	yes	D	SAI
+oil	≦ 4,50 lít	4 L	yes	D	SAI
+oil	∼ 4,50 lít	6 L	amb	D	SAI
+oil	∼ 4,50 lít	4 L	amb	D	SAI
+oil	～4,50 lít	6 L	amb	D	SAI
+oil	～4,50 lít	4 L	amb	D	SAI
+oil	xấp xỉ 4,50 lít	6 L	amb	D	SAI
+oil	xấp xỉ 4,50 lít	4 L	amb	D	SAI
+oil	chừng 4,50 lít	6 L	amb	D	SAI
+oil	chừng 4,50 lít	4 L	amb	D	SAI
+oil	gần 4,50 lít	6 L	amb	D	SAI
+oil	gần 4,50 lít	4 L	amb	D	SAI
+oil	4,50 lít trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50 lít	6 L	yes	D	SAI
+oil	thấp nhất 4,50 lít	6 L	yes	D	SAI
+oil	lớn nhất 4,50 lít	4 L	yes	D	SAI
+oil	cao nhất 4,50 lít	4 L	yes	D	SAI
+oil	4,50 lít hoặc tương đương	6 L	amb	D	SAI
+oil	4,50 lít hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50 lít	6 L	yes	D	SAI
+oil	not less than 4,50 lít	6 L	yes	D	SAI
+oil	approx. 4,50 lít	6 L	amb	D	SAI
+oil	approx. 4,50 lít	4 L	amb	D	SAI
+oil	up to 4,50 lít	4 L	yes	D	SAI
+oil	4,50 lít or more	6 L	yes	D	SAI
+oil	above 4,50 lít	4.5 L	no	K	SAI
+oil	above 4,50 lít	6 L	yes	D	SAI
+oil	over 4,50 lít	4.5 L	no	K	SAI
+oil	over 4,50 lít	6 L	yes	D	SAI
+oil	below 4,50 lít	4.5 L	no	K	SAI
+oil	below 4,50 lít	4 L	yes	D	SAI
+oil	⩾ 4,50 lit	6 L	yes	D	SAI
+oil	⩽ 4,50 lit	4 L	yes	D	SAI
+oil	≧ 4,50 lit	6 L	yes	D	SAI
+oil	≦ 4,50 lit	4 L	yes	D	SAI
+oil	∼ 4,50 lit	6 L	amb	D	SAI
+oil	∼ 4,50 lit	4 L	amb	D	SAI
+oil	～4,50 lit	6 L	amb	D	SAI
+oil	～4,50 lit	4 L	amb	D	SAI
+oil	xấp xỉ 4,50 lit	6 L	amb	D	SAI
+oil	xấp xỉ 4,50 lit	4 L	amb	D	SAI
+oil	chừng 4,50 lit	6 L	amb	D	SAI
+oil	chừng 4,50 lit	4 L	amb	D	SAI
+oil	gần 4,50 lit	6 L	amb	D	SAI
+oil	gần 4,50 lit	4 L	amb	D	SAI
+oil	4,50 lit trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50 lit	6 L	yes	D	SAI
+oil	thấp nhất 4,50 lit	6 L	yes	D	SAI
+oil	lớn nhất 4,50 lit	4 L	yes	D	SAI
+oil	cao nhất 4,50 lit	4 L	yes	D	SAI
+oil	4,50 lit hoặc tương đương	6 L	amb	D	SAI
+oil	4,50 lit hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50 lit	6 L	yes	D	SAI
+oil	not less than 4,50 lit	6 L	yes	D	SAI
+oil	approx. 4,50 lit	6 L	amb	D	SAI
+oil	approx. 4,50 lit	4 L	amb	D	SAI
+oil	up to 4,50 lit	4 L	yes	D	SAI
+oil	4,50 lit or more	6 L	yes	D	SAI
+oil	above 4,50 lit	4.5 L	no	K	SAI
+oil	above 4,50 lit	6 L	yes	D	SAI
+oil	over 4,50 lit	4.5 L	no	K	SAI
+oil	over 4,50 lit	6 L	yes	D	SAI
+oil	below 4,50 lit	4.5 L	no	K	SAI
+oil	below 4,50 lit	4 L	yes	D	SAI
+oil	⩾ 4,50 l	6 L	yes	D	SAI
+oil	⩽ 4,50 l	4 L	yes	D	SAI
+oil	≧ 4,50 l	6 L	yes	D	SAI
+oil	≦ 4,50 l	4 L	yes	D	SAI
+oil	∼ 4,50 l	6 L	amb	D	SAI
+oil	∼ 4,50 l	4 L	amb	D	SAI
+oil	～4,50 l	6 L	amb	D	SAI
+oil	～4,50 l	4 L	amb	D	SAI
+oil	xấp xỉ 4,50 l	6 L	amb	D	SAI
+oil	xấp xỉ 4,50 l	4 L	amb	D	SAI
+oil	chừng 4,50 l	6 L	amb	D	SAI
+oil	chừng 4,50 l	4 L	amb	D	SAI
+oil	gần 4,50 l	6 L	amb	D	SAI
+oil	gần 4,50 l	4 L	amb	D	SAI
+oil	4,50 l trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50 l	6 L	yes	D	SAI
+oil	thấp nhất 4,50 l	6 L	yes	D	SAI
+oil	lớn nhất 4,50 l	4 L	yes	D	SAI
+oil	cao nhất 4,50 l	4 L	yes	D	SAI
+oil	4,50 l hoặc tương đương	6 L	amb	D	SAI
+oil	4,50 l hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50 l	6 L	yes	D	SAI
+oil	not less than 4,50 l	6 L	yes	D	SAI
+oil	approx. 4,50 l	6 L	amb	D	SAI
+oil	approx. 4,50 l	4 L	amb	D	SAI
+oil	up to 4,50 l	4 L	yes	D	SAI
+oil	4,50 l or more	6 L	yes	D	SAI
+oil	above 4,50 l	4.5 L	no	K	SAI
+oil	above 4,50 l	6 L	yes	D	SAI
+oil	over 4,50 l	4.5 L	no	K	SAI
+oil	over 4,50 l	6 L	yes	D	SAI
+oil	below 4,50 l	4.5 L	no	K	SAI
+oil	below 4,50 l	4 L	yes	D	SAI
+oil	⩾ 4,50L	6 L	yes	D	SAI
+oil	⩽ 4,50L	4 L	yes	D	SAI
+oil	≧ 4,50L	6 L	yes	D	SAI
+oil	≦ 4,50L	4 L	yes	D	SAI
+oil	∼ 4,50L	6 L	amb	D	SAI
+oil	∼ 4,50L	4 L	amb	D	SAI
+oil	～4,50L	6 L	amb	D	SAI
+oil	～4,50L	4 L	amb	D	SAI
+oil	xấp xỉ 4,50L	6 L	amb	D	SAI
+oil	xấp xỉ 4,50L	4 L	amb	D	SAI
+oil	chừng 4,50L	6 L	amb	D	SAI
+oil	chừng 4,50L	4 L	amb	D	SAI
+oil	gần 4,50L	6 L	amb	D	SAI
+oil	gần 4,50L	4 L	amb	D	SAI
+oil	4,50L trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50L	6 L	yes	D	SAI
+oil	thấp nhất 4,50L	6 L	yes	D	SAI
+oil	lớn nhất 4,50L	4 L	yes	D	SAI
+oil	cao nhất 4,50L	4 L	yes	D	SAI
+oil	4,50L hoặc tương đương	6 L	amb	D	SAI
+oil	4,50L hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50L	6 L	yes	D	SAI
+oil	not less than 4,50L	6 L	yes	D	SAI
+oil	approx. 4,50L	6 L	amb	D	SAI
+oil	approx. 4,50L	4 L	amb	D	SAI
+oil	up to 4,50L	4 L	yes	D	SAI
+oil	4,50L or more	6 L	yes	D	SAI
+oil	above 4,50L	4.5 L	no	K	SAI
+oil	above 4,50L	6 L	yes	D	SAI
+oil	over 4,50L	4.5 L	no	K	SAI
+oil	over 4,50L	6 L	yes	D	SAI
+oil	below 4,50L	4.5 L	no	K	SAI
+oil	below 4,50L	4 L	yes	D	SAI
+oil	⩾ 4,50 Lít	6 L	yes	D	SAI
+oil	⩽ 4,50 Lít	4 L	yes	D	SAI
+oil	≧ 4,50 Lít	6 L	yes	D	SAI
+oil	≦ 4,50 Lít	4 L	yes	D	SAI
+oil	∼ 4,50 Lít	6 L	amb	D	SAI
+oil	∼ 4,50 Lít	4 L	amb	D	SAI
+oil	～4,50 Lít	6 L	amb	D	SAI
+oil	～4,50 Lít	4 L	amb	D	SAI
+oil	xấp xỉ 4,50 Lít	6 L	amb	D	SAI
+oil	xấp xỉ 4,50 Lít	4 L	amb	D	SAI
+oil	chừng 4,50 Lít	6 L	amb	D	SAI
+oil	chừng 4,50 Lít	4 L	amb	D	SAI
+oil	gần 4,50 Lít	6 L	amb	D	SAI
+oil	gần 4,50 Lít	4 L	amb	D	SAI
+oil	4,50 Lít trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50 Lít	6 L	yes	D	SAI
+oil	thấp nhất 4,50 Lít	6 L	yes	D	SAI
+oil	lớn nhất 4,50 Lít	4 L	yes	D	SAI
+oil	cao nhất 4,50 Lít	4 L	yes	D	SAI
+oil	4,50 Lít hoặc tương đương	6 L	amb	D	SAI
+oil	4,50 Lít hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50 Lít	6 L	yes	D	SAI
+oil	not less than 4,50 Lít	6 L	yes	D	SAI
+oil	approx. 4,50 Lít	6 L	amb	D	SAI
+oil	approx. 4,50 Lít	4 L	amb	D	SAI
+oil	up to 4,50 Lít	4 L	yes	D	SAI
+oil	4,50 Lít or more	6 L	yes	D	SAI
+oil	above 4,50 Lít	4.5 L	no	K	SAI
+oil	above 4,50 Lít	6 L	yes	D	SAI
+oil	over 4,50 Lít	4.5 L	no	K	SAI
+oil	over 4,50 Lít	6 L	yes	D	SAI
+oil	below 4,50 Lít	4.5 L	no	K	SAI
+oil	below 4,50 Lít	4 L	yes	D	SAI
+oil	⩾ 4,50 litre	6 L	yes	D	SAI
+oil	⩽ 4,50 litre	4 L	yes	D	SAI
+oil	≧ 4,50 litre	6 L	yes	D	SAI
+oil	≦ 4,50 litre	4 L	yes	D	SAI
+oil	∼ 4,50 litre	6 L	amb	D	SAI
+oil	∼ 4,50 litre	4 L	amb	D	SAI
+oil	～4,50 litre	6 L	amb	D	SAI
+oil	～4,50 litre	4 L	amb	D	SAI
+oil	xấp xỉ 4,50 litre	6 L	amb	D	SAI
+oil	xấp xỉ 4,50 litre	4 L	amb	D	SAI
+oil	chừng 4,50 litre	6 L	amb	D	SAI
+oil	chừng 4,50 litre	4 L	amb	D	SAI
+oil	gần 4,50 litre	6 L	amb	D	SAI
+oil	gần 4,50 litre	4 L	amb	D	SAI
+oil	4,50 litre trở xuống	4 L	yes	D	SAI
+oil	nhỏ nhất 4,50 litre	6 L	yes	D	SAI
+oil	thấp nhất 4,50 litre	6 L	yes	D	SAI
+oil	lớn nhất 4,50 litre	4 L	yes	D	SAI
+oil	cao nhất 4,50 litre	4 L	yes	D	SAI
+oil	4,50 litre hoặc tương đương	6 L	amb	D	SAI
+oil	4,50 litre hoặc tương đương	4 L	amb	D	SAI
+oil	at least 4,50 litre	6 L	yes	D	SAI
+oil	not less than 4,50 litre	6 L	yes	D	SAI
+oil	approx. 4,50 litre	6 L	amb	D	SAI
+oil	approx. 4,50 litre	4 L	amb	D	SAI
+oil	up to 4,50 litre	4 L	yes	D	SAI
+oil	4,50 litre or more	6 L	yes	D	SAI
+oil	above 4,50 litre	4.5 L	no	K	SAI
+oil	above 4,50 litre	6 L	yes	D	SAI
+oil	over 4,50 litre	4.5 L	no	K	SAI
+oil	over 4,50 litre	6 L	yes	D	SAI
+oil	below 4,50 litre	4.5 L	no	K	SAI
+oil	below 4,50 litre	4 L	yes	D	SAI
+disp	⩾ 12,7 lít	15 L	yes	D	SAI
+disp	⩽ 12,7 lít	12 L	yes	D	SAI
+disp	≧ 12,7 lít	15 L	yes	D	SAI
+disp	≦ 12,7 lít	12 L	yes	D	SAI
+disp	∼ 12,7 lít	12 L	amb	D	SAI
+disp	∼ 12,7 lít	15 L	amb	D	SAI
+disp	～12,7 lít	12 L	amb	D	SAI
+disp	～12,7 lít	15 L	amb	D	SAI
+disp	xấp xỉ 12,7 lít	12 L	amb	D	SAI
+disp	xấp xỉ 12,7 lít	15 L	amb	D	SAI
+disp	chừng 12,7 lít	12 L	amb	D	SAI
+disp	chừng 12,7 lít	15 L	amb	D	SAI
+disp	gần 12,7 lít	12 L	amb	D	SAI
+disp	gần 12,7 lít	15 L	amb	D	SAI
+disp	⩾ 12,7 L	15 L	yes	D	SAI
+disp	⩽ 12,7 L	12 L	yes	D	SAI
+disp	≧ 12,7 L	15 L	yes	D	SAI
+disp	≦ 12,7 L	12 L	yes	D	SAI
+disp	∼ 12,7 L	12 L	amb	D	SAI
+disp	∼ 12,7 L	15 L	amb	D	SAI
+disp	～12,7 L	12 L	amb	D	SAI
+disp	～12,7 L	15 L	amb	D	SAI
+disp	xấp xỉ 12,7 L	12 L	amb	D	SAI
+disp	xấp xỉ 12,7 L	15 L	amb	D	SAI
+disp	chừng 12,7 L	12 L	amb	D	SAI
+disp	chừng 12,7 L	15 L	amb	D	SAI
+disp	gần 12,7 L	12 L	amb	D	SAI
+disp	gần 12,7 L	15 L	amb	D	SAI
+disp	⩾ 12.7 lít	15 L	yes	D	SAI
+disp	⩽ 12.7 lít	12 L	yes	D	SAI
+disp	≧ 12.7 lít	15 L	yes	D	SAI
+disp	≦ 12.7 lít	12 L	yes	D	SAI
+disp	∼ 12.7 lít	12 L	amb	D	SAI
+disp	∼ 12.7 lít	15 L	amb	D	SAI
+disp	～12.7 lít	12 L	amb	D	SAI
+disp	～12.7 lít	15 L	amb	D	SAI
+disp	xấp xỉ 12.7 lít	12 L	amb	D	SAI
+disp	xấp xỉ 12.7 lít	15 L	amb	D	SAI
+disp	chừng 12.7 lít	12 L	amb	D	SAI
+disp	chừng 12.7 lít	15 L	amb	D	SAI
+disp	gần 12.7 lít	12 L	amb	D	SAI
+disp	gần 12.7 lít	15 L	amb	D	SAI
+disp	⩾ 12.7 L	15 L	yes	D	SAI
+disp	⩽ 12.7 L	12 L	yes	D	SAI
+disp	≧ 12.7 L	15 L	yes	D	SAI
+disp	≦ 12.7 L	12 L	yes	D	SAI
+disp	∼ 12.7 L	12 L	amb	D	SAI
+disp	∼ 12.7 L	15 L	amb	D	SAI
+disp	～12.7 L	12 L	amb	D	SAI
+disp	～12.7 L	15 L	amb	D	SAI
+disp	xấp xỉ 12.7 L	12 L	amb	D	SAI
+disp	xấp xỉ 12.7 L	15 L	amb	D	SAI
+disp	chừng 12.7 L	12 L	amb	D	SAI
+disp	chừng 12.7 L	15 L	amb	D	SAI
+disp	gần 12.7 L	12 L	amb	D	SAI
+disp	gần 12.7 L	15 L	amb	D	SAI
+compr	⩾ 16:1	16.5	yes	D	SAI
+compr	⩾ 16:1	17	yes	D	SAI
+compr	≧ 16:1	16.5	yes	D	SAI
+compr	≧ 16:1	17	yes	D	SAI
+compr	∼ 16:1	16.5	amb	D	SAI
+compr	∼ 16:1	17	amb	D	SAI
+compr	～16:1	16.5	amb	D	SAI
+compr	～16:1	17	amb	D	SAI
+compr	xấp xỉ 16:1	16.5	amb	D	SAI
+compr	xấp xỉ 16:1	17	amb	D	SAI
+compr	chừng 16:1	16.5	amb	D	SAI
+compr	chừng 16:1	17	amb	D	SAI
+compr	gần 16:1	16.5	amb	D	SAI
+compr	gần 16:1	17	amb	D	SAI
+compr	nhỏ nhất 16:1	16.5	yes	D	SAI
+compr	nhỏ nhất 16:1	17	yes	D	SAI
+compr	thấp nhất 16:1	16.5	yes	D	SAI
+compr	thấp nhất 16:1	17	yes	D	SAI
+compr	16:1 hoặc tương đương	16.5	amb	D	SAI
+compr	16:1 hoặc tương đương	17	amb	D	SAI
+compr	at least 16:1	16.5	yes	D	SAI
+compr	at least 16:1	17	yes	D	SAI
+compr	not less than 16:1	16.5	yes	D	SAI
+compr	not less than 16:1	17	yes	D	SAI
+compr	approx. 16:1	16.5	amb	D	SAI
+compr	approx. 16:1	17	amb	D	SAI
+compr	16:1 or more	16.5	yes	D	SAI
+compr	16:1 or more	17	yes	D	SAI
+compr	above 16:1	16.5	yes	D	SAI
+compr	above 16:1	17	yes	D	SAI
+compr	above 16:1	16	no	K	SAI
+compr	over 16:1	16.5	yes	D	SAI
+compr	over 16:1	17	yes	D	SAI
+compr	over 16:1	16	no	K	SAI
+compr	below 16:1	16	no	K	SAI
+compr	⩾ 16,5:1	17	yes	D	SAI
+compr	⩽ 16,5:1	16	yes	D	SAI
+compr	≧ 16,5:1	17	yes	D	SAI
+compr	≦ 16,5:1	16	yes	D	SAI
+compr	∼ 16,5:1	17	amb	D	SAI
+compr	∼ 16,5:1	16	amb	D	SAI
+compr	～16,5:1	17	amb	D	SAI
+compr	～16,5:1	16	amb	D	SAI
+compr	xấp xỉ 16,5:1	17	amb	D	SAI
+compr	xấp xỉ 16,5:1	16	amb	D	SAI
+compr	chừng 16,5:1	17	amb	D	SAI
+compr	chừng 16,5:1	16	amb	D	SAI
+compr	gần 16,5:1	17	amb	D	SAI
+compr	gần 16,5:1	16	amb	D	SAI
+compr	16,5:1 trở xuống	16	yes	D	SAI
+compr	nhỏ nhất 16,5:1	17	yes	D	SAI
+compr	thấp nhất 16,5:1	17	yes	D	SAI
+compr	lớn nhất 16,5:1	16	yes	D	SAI
+compr	cao nhất 16,5:1	16	yes	D	SAI
+compr	16,5:1 hoặc tương đương	17	amb	D	SAI
+compr	16,5:1 hoặc tương đương	16	amb	D	SAI
+compr	at least 16,5:1	17	yes	D	SAI
+compr	not less than 16,5:1	17	yes	D	SAI
+compr	approx. 16,5:1	17	amb	D	SAI
+compr	approx. 16,5:1	16	amb	D	SAI
+compr	up to 16,5:1	16	yes	D	SAI
+compr	16,5:1 or more	17	yes	D	SAI
+compr	above 16,5:1	16.5	no	K	SAI
+compr	above 16,5:1	17	yes	D	SAI
+compr	over 16,5:1	16.5	no	K	SAI
+compr	over 16,5:1	17	yes	D	SAI
+compr	below 16,5:1	16.5	no	K	SAI
+compr	below 16,5:1	16	yes	D	SAI
+compr	⩾ 16.5:1	17	yes	D	SAI
+compr	⩽ 16.5:1	16	yes	D	SAI
+compr	≧ 16.5:1	17	yes	D	SAI
+compr	≦ 16.5:1	16	yes	D	SAI
+compr	∼ 16.5:1	17	amb	D	SAI
+compr	∼ 16.5:1	16	amb	D	SAI
+compr	～16.5:1	17	amb	D	SAI
+compr	～16.5:1	16	amb	D	SAI
+compr	xấp xỉ 16.5:1	17	amb	D	SAI
+compr	xấp xỉ 16.5:1	16	amb	D	SAI
+compr	chừng 16.5:1	17	amb	D	SAI
+compr	chừng 16.5:1	16	amb	D	SAI
+compr	gần 16.5:1	17	amb	D	SAI
+compr	gần 16.5:1	16	amb	D	SAI
+compr	16.5:1 trở xuống	16	yes	D	SAI
+compr	nhỏ nhất 16.5:1	17	yes	D	SAI
+compr	thấp nhất 16.5:1	17	yes	D	SAI
+compr	lớn nhất 16.5:1	16	yes	D	SAI
+compr	cao nhất 16.5:1	16	yes	D	SAI
+compr	16.5:1 hoặc tương đương	17	amb	D	SAI
+compr	16.5:1 hoặc tương đương	16	amb	D	SAI
+compr	at least 16.5:1	17	yes	D	SAI
+compr	not less than 16.5:1	17	yes	D	SAI
+compr	approx. 16.5:1	17	amb	D	SAI
+compr	approx. 16.5:1	16	amb	D	SAI
+compr	up to 16.5:1	16	yes	D	SAI
+compr	16.5:1 or more	17	yes	D	SAI
+compr	above 16.5:1	16.5	no	K	SAI
+compr	above 16.5:1	17	yes	D	SAI
+compr	over 16.5:1	16.5	no	K	SAI
+compr	over 16.5:1	17	yes	D	SAI
+compr	below 16.5:1	16.5	no	K	SAI
+compr	below 16.5:1	16	yes	D	SAI
+compr	⩾ 16,5 : 1	17	yes	D	SAI
+compr	⩽ 16,5 : 1	16	yes	D	SAI
+compr	≧ 16,5 : 1	17	yes	D	SAI
+compr	≦ 16,5 : 1	16	yes	D	SAI
+compr	∼ 16,5 : 1	17	amb	D	SAI
+compr	∼ 16,5 : 1	16	amb	D	SAI
+compr	～16,5 : 1	17	amb	D	SAI
+compr	～16,5 : 1	16	amb	D	SAI
+compr	xấp xỉ 16,5 : 1	17	amb	D	SAI
+compr	xấp xỉ 16,5 : 1	16	amb	D	SAI
+compr	chừng 16,5 : 1	17	amb	D	SAI
+compr	chừng 16,5 : 1	16	amb	D	SAI
+compr	gần 16,5 : 1	17	amb	D	SAI
+compr	gần 16,5 : 1	16	amb	D	SAI
+compr	16,5 : 1 trở xuống	16	yes	D	SAI
+compr	nhỏ nhất 16,5 : 1	17	yes	D	SAI
+compr	thấp nhất 16,5 : 1	17	yes	D	SAI
+compr	lớn nhất 16,5 : 1	16	yes	D	SAI
+compr	cao nhất 16,5 : 1	16	yes	D	SAI
+compr	16,5 : 1 hoặc tương đương	17	amb	D	SAI
+compr	16,5 : 1 hoặc tương đương	16	amb	D	SAI
+compr	at least 16,5 : 1	17	yes	D	SAI
+compr	not less than 16,5 : 1	17	yes	D	SAI
+compr	approx. 16,5 : 1	17	amb	D	SAI
+compr	approx. 16,5 : 1	16	amb	D	SAI
+compr	up to 16,5 : 1	16	yes	D	SAI
+compr	16,5 : 1 or more	17	yes	D	SAI
+compr	above 16,5 : 1	16.5	no	K	SAI
+compr	above 16,5 : 1	17	yes	D	SAI
+compr	over 16,5 : 1	16.5	no	K	SAI
+compr	over 16,5 : 1	17	yes	D	SAI
+compr	below 16,5 : 1	16.5	no	K	SAI
+compr	below 16,5 : 1	16	yes	D	SAI
+compr	⩾ 16,5	17	yes	D	SAI
+compr	⩽ 16,5	16	yes	D	SAI
+compr	≧ 16,5	17	yes	D	SAI
+compr	≦ 16,5	16	yes	D	SAI
+compr	∼ 16,5	17	amb	D	SAI
+compr	∼ 16,5	16	amb	D	SAI
+compr	～16,5	17	amb	D	SAI
+compr	～16,5	16	amb	D	SAI
+compr	xấp xỉ 16,5	17	amb	D	SAI
+compr	xấp xỉ 16,5	16	amb	D	SAI
+compr	chừng 16,5	17	amb	D	SAI
+compr	chừng 16,5	16	amb	D	SAI
+compr	gần 16,5	17	amb	D	SAI
+compr	gần 16,5	16	amb	D	SAI
+compr	16,5 trở xuống	16	yes	D	SAI
+compr	nhỏ nhất 16,5	17	yes	D	SAI
+compr	thấp nhất 16,5	17	yes	D	SAI
+compr	lớn nhất 16,5	16	yes	D	SAI
+compr	cao nhất 16,5	16	yes	D	SAI
+compr	16,5 hoặc tương đương	17	amb	D	SAI
+compr	16,5 hoặc tương đương	16	amb	D	SAI
+compr	at least 16,5	17	yes	D	SAI
+compr	not less than 16,5	17	yes	D	SAI
+compr	approx. 16,5	17	amb	D	SAI
+compr	approx. 16,5	16	amb	D	SAI
+compr	up to 16,5	16	yes	D	SAI
+compr	16,5 or more	17	yes	D	SAI
+compr	above 16,5	16.5	no	K	SAI
+compr	above 16,5	17	yes	D	SAI
+compr	over 16,5	16.5	no	K	SAI
+compr	over 16,5	17	yes	D	SAI
+compr	below 16,5	16.5	no	K	SAI
+compr	below 16,5	16	yes	D	SAI
+compr	⩾ 16.5	17	yes	D	SAI
+compr	⩽ 16.5	16	yes	D	SAI
+compr	≧ 16.5	17	yes	D	SAI
+compr	≦ 16.5	16	yes	D	SAI
+compr	∼ 16.5	17	amb	D	SAI
+compr	∼ 16.5	16	amb	D	SAI
+compr	～16.5	17	amb	D	SAI
+compr	～16.5	16	amb	D	SAI
+compr	xấp xỉ 16.5	17	amb	D	SAI
+compr	xấp xỉ 16.5	16	amb	D	SAI
+compr	chừng 16.5	17	amb	D	SAI
+compr	chừng 16.5	16	amb	D	SAI
+compr	gần 16.5	17	amb	D	SAI
+compr	gần 16.5	16	amb	D	SAI
+compr	16.5 trở xuống	16	yes	D	SAI
+compr	nhỏ nhất 16.5	17	yes	D	SAI
+compr	thấp nhất 16.5	17	yes	D	SAI
+compr	lớn nhất 16.5	16	yes	D	SAI
+compr	cao nhất 16.5	16	yes	D	SAI
+compr	16.5 hoặc tương đương	17	amb	D	SAI
+compr	16.5 hoặc tương đương	16	amb	D	SAI
+compr	at least 16.5	17	yes	D	SAI
+compr	not less than 16.5	17	yes	D	SAI
+compr	approx. 16.5	17	amb	D	SAI
+compr	approx. 16.5	16	amb	D	SAI
+compr	up to 16.5	16	yes	D	SAI
+compr	16.5 or more	17	yes	D	SAI
+compr	above 16.5	16.5	no	K	SAI
+compr	above 16.5	17	yes	D	SAI
+compr	over 16.5	16.5	no	K	SAI
+compr	over 16.5	17	yes	D	SAI
+compr	below 16.5	16.5	no	K	SAI
+compr	below 16.5	16	yes	D	SAI
+compr-other	16 ÷ 18	17	yes	D	SAI
+compr-other	16 ÷ 18	18	yes	D	SAI
+compr-other	16 hoặc 18	18	yes	D	SAI
+compr-other	16/18	18	yes	D	SAI
+compr-other	16 tới 18	17	yes	D	SAI
+compr-other	16 tới 18	18	yes	D	SAI
+compr-other	16 hay 18	18	yes	D	SAI
+compr-other	1:16	16	yes	D	SAI
+cyl	6 xi lanh thẳng hàng	6	amb	K	SAI
+cyl	6 xi lanh, thẳng hàng	6	amb	K	SAI
+cyl	V8	8	amb	K	SAI
+cyl	V-8	8	amb	K	SAI
+cyl	8 xi lanh chữ V	8	amb	K	SAI
+cyl	8V	8	amb	K	SAI
+cyl	6 xi lanh trở xuống	4	yes	D	SAI
+cyl	at least 6 cylinders	8	yes	D	SAI
+cyl	4 xi lanh hoặc tương đương	6	amb	D	SAI
+cyl	4 xi lanh hoặc tương đương	8	amb	D	SAI
+bore	4,02 x 4,72 inch	102 x 120 mm	amb	D	SAI
+bore	4,02 x 4,72 inch	105 x 130 mm	amb	D	SAI
+bore	4.02 x 4.72 in	102 x 120 mm	amb	D	SAI
+bore	4.02 x 4.72 in	105 x 130 mm	amb	D	SAI
