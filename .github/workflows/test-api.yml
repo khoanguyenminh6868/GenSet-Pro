@@ -6,6 +6,7 @@ on:
     paths:
       - "web/api/**"
       - ".github/workflows/test-api.yml"
+      - "!**/CLAUDE.md" # tệp hướng dẫn không chạy test (Khoa 07/12/2026)
   workflow_dispatch:
 
 concurrency:

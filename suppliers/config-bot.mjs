@@ -838,6 +838,9 @@ const ctlNames = (line) => {
     const gen = m[4] ? ` ${m[4].trim().replace(/\s+/g, "").toUpperCase()}` : "";
     for (const c of [m[2], ...m[3].split("/").map((x) => x.trim()).filter(Boolean)]) out.push({ key: CAT.keyOf(`DSE${m[1]}${c}${gen}`), model: `DSE${m[1]}${c}${gen}` });
   }
+  // Woodward writes two models of one sheet as "easYgen-3100XT/3200XT-P1(-LT)" or "easYgen-1700/-1800" (ctl-sheet-facts, Khoa
+  // 07/12/2026): CAT.controllersIn reads only the first, so EASYGEN3200 got one line of its own sheet.
+  for (const m of String(line).matchAll(/\beasy\s?gen[\s-]?\d{3,4}[A-Z]*((?:\s?\/\s?-?\d{3,4}[A-Z]*)+)/gi)) for (const d of m[1].match(/\d{3,4}/g)) out.push({ key: CAT.keyOf(`easYgen-${d}`), model: `easYgen-${d}` });
   return out;
 };
 const ctlKeys = (line) => [...new Set(ctlNames(line).map((x) => x.key))];
@@ -873,8 +876,22 @@ export function controllerSheetFacts(s, t) {
     return [...sheet].filter((m) => ks.some((k) => m.startsWith(k) || k.startsWith(m)));
   };
   if (!sheet.size) return out;
-  let scope = [...sheet], prev = scope, last = "";
-  for (const line of t.rows) {
+  // A numbered heading of the manual ("4.3 AUTOMATIC START/STOP OPERATION", "| 5.1 | WARNINGS", "5.6.2 HGM9610 SWITCH CONTROL
+  // PROCEDURES"): its level (number of parts of the number), 0 when the line is not one. Capitals only after the number, the
+  // first a word of 2+ letters, so a table row ("| 42 | Mains Voltage L2", "| 60 | AIN8") or a value ("15 V - 333 V AC (L-N)")
+  // is not one.
+  const numHead = (bare) => {
+    // "4.3AUTOMATIC START/STOP OPERATION" (HGM6100U manual): glued to the text only with a dotted number.
+    const b = bare.replace(/\s*\|\s*/g, " ").trim(), m = b.match(/^(\d{1,2}(?:\.\d{1,2}){0,3})\.?\s+([A-Z]{2}[^a-z]*)$/) || b.match(/^(\d{1,2}(?:\.\d{1,2}){1,3})([A-Z]{2}[^a-z]*)$/);
+    return m && (m[2].match(/[A-Z]/g) || []).length >= 4 ? m[1].split(".").length : 0;
+  };
+  // A section of some models ends (ctl-sheet-facts, Khoa 07/12/2026): before, "HGM9620)" (end of "(unavailable for HGM9620)"),
+  // "HGM7110N, especially suitable …" or "HGM420 Panel Indicators" opened a section that ran to the end of the manual, so
+  // HGM9610 / HGM7120N / HGM410 lost hundreds of their lines to the model named last. Now a numbered heading that names some
+  // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
+  // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
+  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
+  for (const [i, line] of t.rows.entries()) {
     const bare = line.replace(/^[|\s]+/, "");
     let names = keysOf(line);
     // "HGM6120N/6120NC/6120CAN: Based on HGM6110N/..., it adds ..." and "DSE7320 MKII: 2" are of the models before the colon.
@@ -886,22 +903,57 @@ export function controllerSheetFacts(s, t) {
         if (!f.length) continue;
         // Of those models only: the line neither opens a section nor goes back to all.
         for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
-        prev = f; last = bare;
+        prev = f; last = bare; lastOut = null;
         continue;
       }
     }
-    if (names.length === sheet.size || /^(common\b|specifications$)/i.test(bare)) scope = [...sheet];
-    else {
-      // A heading begins with the model ("DSE7320 MKII Automatic ... Key Features"), not with a value ("DSE7320 MKII: 2").
-      const first = CAT.controllersIn(bare)[0];
-      if (names.length && !head && first && bare.indexOf(first.text) === 0 && bare.length <= 120) { scope = prev = names; continue; }
+    // "HGM7120N: added Mains monitoring … based on" + "HGM7110N, especially suitable for single unit automation …": a line that
+    // begins "MODEL," after a line of some models of the sheet that stops mid-sentence (on a lower-case word) goes on with that
+    // sentence, so it is of that line's models. Otherwise "MODEL, …" starts that model's text as before ("HGM9610, used for
+    // single automation …" after "3 PERFORMANCE AND CHARACTERISTICS"; Woodward's two columns "Best in class large liquid" +
+    // "| easYgen-1800, advanced AMF controller …").
+    const lead = CAT.controllersIn(bare)[0], atStart = !!lead && bare.indexOf(lead.text) === 0;
+    const carried = atStart && !head && /^\s*,/.test(bare.slice(lead.text.length)) && /[a-z]$/.test(last) && prev.length < sheet.size;
+    const lv = numHead(bare);
+    if (lv && names.length && names.length < sheet.size) { scope = names; level = lv; }
+    else if (lv && level !== null && (level === 0 || lv <= level)) { scope = [...sheet]; level = null; }
+    if (names.length === sheet.size || /^(common\b|specifications$)/i.test(bare)) { scope = [...sheet]; level = null; }
+    else if (!lv) {
+      // A heading begins with the model ("DSE7320 MKII Automatic ... Key Features"), not with a value ("DSE7320 MKII: 2") nor
+      // with the end of a sentence of the line before ("HGM9620)" of "(unavailable for HGM9620)", `carried`), nor is a sentence
+      // about the series ("HGM6110N series controller can be applicable to (8~35) VDC …", the HGM6100N manual's slip).
+      if (names.length && !head && !carried && atStart && !/^\s*(?:\)|series\b)/i.test(bare.slice(lead.text.length)) && bare.length <= 120) {
+        // A title cut over two lines ("| DSE6110 MKIII | Auto Start" + "| & | DSE6120"): the heading is of the models of both.
+        const nx = String(t.rows[i + 1] || "").replace(/^[|\s]+/, "");
+        const all2 = /^&/.test(nx) ? [...new Set([...names, ...keysOf(nx)])] : names;
+        if (all2.length === sheet.size) { scope = prev = [...sheet]; level = null; } else { scope = prev = all2; level = 0; }
+        item = lastOut = null;
+        continue;
+      }
     }
     // A line that goes on with the sentence before it (it begins in lower case, or is a short piece after a line that
     // did not end the sentence: "... it | adds mains", "AC", "| monitoring ...") is of the same models as that line.
-    const goesOn = /^[a-z]/.test(bare) || (bare.length <= 15 && !/[.;:!?]$/.test(last));
-    const own = names.length ? names : goesOn ? prev : scope;
+    // An item of a numbered list that names its models ("1) HGM420: when mains is abnormal …", "| 1. | HGM9620: When mains
+    // power …", "| 1) | HGM6120UC, Auto Mode is active …") is of those models down to the next item or heading, whatever case
+    // its lines begin with ("“Mains Abnormal Delay” and LCD …", "When mains abnormal delay is over …"): soát #1324 found 22
+    // such lines of the AMF model given to the model without mains once the never-ending sections were closed.
+    // A new item ("| c) | Start Delay countdown …" after "b) HGM7110N: …") does not go on with the line before, lower case or not.
+    const marker = bare.replace(/\s*\|\s*/g, " ").trim().match(/^\(?(?:\d{1,2}|[a-z])[.)]\s+(.*)$/);
+    const goesOn = !marker && (/^[a-z]/.test(bare) || (bare.length <= 15 && !/[.;:!?]$/.test(last)));
+    if (marker || lv || names.length === sheet.size) item = null;
+    if (marker && names.length && names.length < sheet.size) {
+      const l2 = CAT.controllersIn(marker[1])[0];
+      if (l2 && marker[1].indexOf(l2.text) === 0 && /^\s*[:,]/.test(marker[1].slice(l2.text.length))) item = names;
+    }
+    const own = carried ? prev : names.length ? names : item ? item : goesOn ? prev : scope;
+    // "NOTE: HGM9610 has no mains status screen." / "NOTE: HGM9610 has no this page." after "Status of genset, mains, and ATS." /
+    // "★Mains, including as below,": the line before is not of that model.
+    if (/^NOTE:/i.test(bare) && /\bhas no\b/i.test(bare) && names.length && names.length < sheet.size && lastOut) {
+      for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
+    }
+    const from = out.length;
     for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
-    prev = own; last = bare;
+    prev = own; last = bare; lastOut = { from, line };
   }
   return out;
 }
