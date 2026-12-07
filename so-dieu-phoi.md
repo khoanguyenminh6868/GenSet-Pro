@@ -15,6 +15,7 @@ PR MỞ (phiên cloud trừ khi ghi khác):
 - #1329 cờ GENBID_STD_ENGINE mặc định BẬT (=0 tắt, Khoa ok): `session_011tAj4NWdHT8kH2dMjUfQPf` đang đo tắt↔bật → soát → merge sau #1330 → update-bot máy.
 - #1327 dọn bộ nhớ (226,9 → 115,1 KB; quyết định 07/12 đã thêm tới 1fbbff43): CI xanh → merge → gỡ worktree `wt-don-bo-nho`. Bản gốc `genbid-work\luu-tru\memory-2026-12-07\`.
 - changchai n2002 công suất + tổ máy lệch cột: `session_011tAj4PZpYXznP3pCp6h95Q` (PR + đo).
+- CI bỏ qua PR chỉ sửa PHIEN-CON.md / CLAUDE.md (Khoa 07/12 ok): `session_011tAj4QK3acGwQ1f7edcu4U` → xem diff → merge.
 - GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` → PR nháp → soát.
 
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
