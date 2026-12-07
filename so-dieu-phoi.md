@@ -4,16 +4,15 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 21:35Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 22:10Z UTC)
 
-main = a111470c (#1340 CIL. green-power; #1345 DSE hai cột, #1338 C bước 1, #1342, #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Bot máy KHÔNG chạy (không tự bật).
+main = f3facece (#1347 B4, #1346 C bước 2 cờ GENBID_STD_CTL mặc định TẮT, #1343 GP-CGM, #1340, #1345, #1338, #1342, #1333, #1329 cờ STD BẬT, #1330, #1336). #1346 / #1347 merge liền nhau không update-branch → đã chạy CI + test-web trên main f3facece bằng workflow_dispatch: KIỂM KẾT QUẢ. Bot máy KHÔNG chạy (không tự bật). Hạn mức TUẦN của Claude báo gần chạm (allowed_warning): hạn chế mở phiên mới.
 
 PR / VIỆC MỞ:
-- #1343 GP-CGM: đo lại MERGE ĐƯỢC (do-1343-lan2.md: 267 lượt, 1.134 đúng, 2 nghi sai = DP158CC chờ Khoa) → update-branch c0668eac (gộp #1340), chờ CI → merge (bản gộp cuối chưa đo riêng). Tác giả phiên máy genset-pro-40.
-- #1339: soát lần 4 còn 1 lớp (khoảng A > B) → phiên điều tra sửa 1 dòng → soát lần 5 → merge. #1337 sau cùng.
-- #1346 C bước 2 + #1347 B4: soát `session_011tAj4Nzu9L67E2FmPSLLNy` → merge. Tác giả `…QEhP9UmcMPuyxdvRf` / `…RT2pJqcr8RJ16nwBn`.
+- #1339: soát lần 4 còn khoảng A > B → phiên điều tra đã sửa (9ed7950c) → soát lần 5 → merge. #1337 bộ nhớ sau cùng.
+- Trước khi bật GENBID_STD_CTL (soat-1346.md): sửa N1 (ngân sách chờ BĐK), N2 (sandbox chưa truyền GENBID_STD_CTL); deploy web + đăng lại dấu. Việc nhỏ, giao khi còn hạn mức.
 - Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
-- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
+- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp). Phiên máy genset-pro-40 (GP-CGM) xong.
 Lịch dò: send_later 30 phút.
 
 ## VIỆC MỞ KHÁC

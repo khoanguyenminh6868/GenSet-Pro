@@ -427,3 +427,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 07/12/2026: #1338 viec C buoc 1 cham yeu cau BDK HSMT = 67ef74bb (ctl-hsmt-c.md, soat-1338.md, soat-1338-lan2.md).
 - 07/12/2026: #1345 to DSE hai cot (6010/20, 4610/20, 7210/20) = e4da5074 (dse-hai-cot.md, soat-1345.md).
 - 07/12/2026: #1340 cot CIL. 15 bang green-power + dropspec DC09 / DC13 / 6M31 / 8M21 = a111470c (dau-vao/dieu-tra-1829/pr4.md, soat-1340.md, soat-1340-lan2.md).
+- 07/12/2026: #1343 to rieng green-power + cgm-italia = c54c34ca (gp-cgm-datasheet.md, soat-1343.md, do-1343.md, do-1343-lan2.md); #1346 viec C buoc 2 (co GENBID_STD_CTL tat) = f259a67a (ctl-hsmt-c-buoc2.md, soat-1346.md); #1347 B4 = f3facece (b4-ten-khac.md, soat-1347.md).
