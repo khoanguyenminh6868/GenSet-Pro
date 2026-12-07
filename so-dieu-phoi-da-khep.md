@@ -421,3 +421,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 07/12/2026: Khoa "làm tiếp" (hết tạm dừng) và duyệt hết đề xuất (#1319 nhãn nhóm "Thông số bộ điều khiển", "Dừng khẩn: Có" dòng riêng, giữ dòng "tên nguồn"; chấp nhận N1); #1321 bộ đọc C (dea3adde; soát đạt, CI xanh); đo cờ STD_ENGINE `nghiem-thu/do-co-std-engine.md`.
 - 07/12/2026: dọn bộ nhớ Claude 226,9 → 115,1 KB, PR #1327 = 0617bd2d; bản gốc genbid-work\luu-tru\memory-2026-12-07\ + nghiem-thu/quyet-dinh-khoa-goc-2026-12-07.md
 - 07/12/2026: dò lại mục CẦN XÁC NHẬN: #1174 (24/11), #1026 (21/11), #1073 + #1087 (23/11), #1220 (24/11) đều ĐÃ MERGE; nhánh remote còn 76 (không còn ~400).
+- 07/12/2026: GC400 datasheet Mecc Alte [sices 1005], 27 cap / 16 truong — PR #1336 = afef0d1a (nghiem-thu/gc400.md, soat-1336.md). Top 30 khong do: chua NCC nao ghi model SICES.

@@ -1,4 +1,4 @@
-# Sổ điều phối GenSet-Pro
+﻿# Sổ điều phối GenSet-Pro
 
 Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi cổng duyệt. CHỈ ghi việc đang mở. Việc khép thì xoá dòng ở đây và thêm MỘT dòng (ngày, việc, PR, tệp nghiệm thu) vào cuối `so-dieu-phoi-da-khep.md`; số đo và chi tiết nằm trong `nghiem-thu\`. Quyết định của Khoa ghi vào bộ nhớ, bẫy code ghi vào `CLAUDE.md` của repo. Giữ tệp dưới ~5 KB. Không chèn nhật ký mỗi lần dò; chỉ SỬA mục TRẠNG THÁI HIỆN TẠI (thay, không cộng dồn); chi tiết lần dò ghi trong trang-thai/ hoặc nghiem-thu/. Sửa bằng Edit / Write cả tệp, không ghép mảng dòng bằng script (07/12 từng làm lặp nội dung).
 
@@ -6,12 +6,11 @@ Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-ph
 
 ## TRẠNG THÁI HIỆN TẠI (07/12/2026 16:20Z UTC)
 
-main = 0d94d1d6 (#1341 bộ nhớ; trước đó #1324 fd86da63). Publish 389a5d2a thành công; kiểm sau fd86da63.
+main = afef0d1a (#1336 GC400; trước đó #1341 bộ nhớ, #1324). Publish 389a5d2a thành công; kiểm sau fd86da63.
 
 PR MỞ (phiên cloud):
 - #1330 vòng 2 (6c2f96dd, S1 sửa, đo cờ 1 = 0 đổi, CI xanh) + #1329 (5c8262b9; điều phối tự đếm TSV khớp 239 / 121 ra / 118 vào / 61 lượt): soát chung `session_011tAj4R3HKi2qiDY1QDhsWV` → merge #1330 rồi #1329 → update-bot máy. Phiên tác giả xong (`…NQh6SJzuJWaJaygQs`, `…NWdHT8kH2dMjUfQPf`), đóng sau khi soát đạt.
 - #1333 changchai n2002 (9110a5d1; đo top 30 0 đổi, all 83 ra, 100 % changchai n2002): soát `session_011tAj4Nhhny3uDPxRDMLAgC` (đang đo main / gộp thử) → merge.
-- #1336 GC400 (34338429): `session_011tAj4My1WinS7KcbpedpRW` gộp main + sửa test, chờ CI → merge.
 - #1342 dọn BĐK sau #1324: `session_011tAj4Mqxr8ZuCiKA6Va3Mv` đang đo top 30 → soát.
 - #1338 C chấm BĐK HSMT (DIRTY): `session_011tAj4RV2P3Gjg37EYhSqFK` chờ CI + đo → soát. Sau bản đầu → B4.
 - #1339 ("làm 3"), #1340 (cột CIL. green-power), #1337 (bộ nhớ): của phiên điều tra (Khoa trực tiếp) → điều phối soát / merge theo khuôn khi phiên đó báo xong.
