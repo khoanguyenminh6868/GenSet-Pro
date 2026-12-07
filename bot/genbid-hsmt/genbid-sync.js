@@ -75,7 +75,13 @@ async function apiGet(query) {
   }
 }
 const docs = (coll, id) => apiGet(`?kind=docs&coll=${coll}${id ? `&id=${encodeURIComponent(id)}` : ""}`);
-async function doc(coll, id) { return (await docs(coll, id))[0]?.data; }
+// Bản phân tích đăng trước #1284 có thể còn bọc lớp tài liệu web (IB2600601829): gỡ khi đọc, như web và config-bot.
+async function doc(coll, id) {
+  const d = (await docs(coll, id))[0]?.data;
+  if (coll !== "analysis" || !d?.result) return d;
+  const r = unwrapAnalysis(d.result).result;
+  return r === d.result ? d : { ...d, result: r };
+}
 async function ids(coll) { return new Set((await docs(coll)).map((d) => d.id)); }
 // docs(coll) for the large collections read again and again (supplier, bidhist ~10 MB each): kept on this PC in
 // genbid-work\doc-cache (shared with suppliers/config-bot.mjs allDocs), reading only the new or changed documents

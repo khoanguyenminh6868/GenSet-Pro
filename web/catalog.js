@@ -1010,15 +1010,60 @@
       const full = vl.filter((c) => sameCols(c) && c.slice(1).filter((v) => v && !UNIT_CELL.test(v)).length >= 2);
       strict = full.length >= STRICT_SHARE * vl.length;
     }
+    // K2 (k2-cap-tan-so, Khoa 02/12/2026 "đọc cặp theo dòng tần số = luật mới, PR riêng"): a `strict` table whose frequency line writes
+    // TWO cells per model, a 50 Hz and a 60 Hz one ("| GENERATOR | Frequency (Hz) | 50 | 60 | 50 | 60 | 50 | 60" under three models,
+    // genlitec n166 / n168; xinhengxin n104), or, with no frequency line, whose rated speed line does ("| Rated Speed (r/min) | 1500 | 1800
+    // | 1500 | 1800 | …" under four engines, yongcai n135 / n143). `pair50[i]` is the place (0 or 1) of model i's 50 Hz cell in its pair, from
+    // the frequency line (50 ↔ 60), else the speed line (1500 ↔ 1800, 3000 ↔ 3600); every pair of that line must be one, else no pairing.
+    // A line of a frequency-bound figure (power, output, speed, current, consumption) with exactly two value cells per model then gives
+    // model i the 50 Hz cell of pair i (Vietnam's frequency; the 60 Hz cell is not read, the record's `freq` stays as before). A speed
+    // line must agree with the pairs (1500 / 3000 in every 50 Hz place: xinhengxin "3000 | 3600 | 3600 | 3000" does not) or it is not
+    // read. Any other line (one value per pair, five cells under three models: bison n113) stays as before: not read.
+    const PAIR_HEAD = 2, FREQ_BOUND = /power|output|功率|输出|speed|rpm|r\/min|转速|current|电流|consum|油耗|\bkw\b|kva/i;
+    const SPEED_HEAD = /speed|rpm|r\/min|转速/i, FREQ_LINE = /frequency|频率|\bhz\b/i;
+    const pairCells = (c) => {
+      const r = c.slice(1).filter((v) => v && !UNIT_CELL.test(v));
+      let k = 0;
+      while (k < PAIR_HEAD && k < r.length && !/\d/.test(r[k])) k++;
+      return { head: [c[0], ...r.slice(0, k)].join(" "), v: r.slice(k) };
+    };
+    const figOf = (v) => (/^\d+(?:\.\d+)?\s*(?:hz|rpm|r\/min)?$/i.test(String(v).trim()) ? parseFloat(v) : NaN);
+    // The 50 Hz place of each pair of a line, or null when one pair is not (50, 60) / (1500, 1800) / (3000, 3600) in either order.
+    const placesOf = (v, speed) => {
+      const out = [];
+      for (let i = 0; i < v.length; i += 2) {
+        const a = figOf(v[i]), b = figOf(v[i + 1]);
+        const ok = speed ? [[1500, 1800], [3000, 3600]] : [[50, 60]];
+        const hit = ok.find(([x, y]) => (a === x && b === y) || (a === y && b === x));
+        if (!hit) return null;
+        out.push(a === hit[0] ? 0 : 1);
+      }
+      return out;
+    };
+    let pair50 = null;
+    if (strict && refCode.length >= 2) {
+      const N = refCode.length, wide = lines.map((l) => pairCells(wjoin(cellsOf(l)))).filter((x) => x.v.length === 2 * N);
+      const fl = wide.filter((x) => FREQ_LINE.test(x.head) && !SPEED_HEAD.test(x.head)), sl = wide.filter((x) => SPEED_HEAD.test(x.head));
+      if (fl.length) { const ps = fl.map((x) => placesOf(x.v, false)); if (ps.every((p) => p && p.join() === ps[0].join())) pair50 = ps[0]; }
+      else if (sl.length) { const p = placesOf(sl[0].v, true); if (p) pair50 = p; }
+    }
+    // The 50 Hz cell of each model of a pair line: { cells } (one per code, in order), { bad } (a speed line against the pairs), or null.
+    const pairOf50 = (c) => {
+      if (!pair50) return null;
+      const { head, v } = pairCells(c);
+      if (v.length !== 2 * pair50.length || !FREQ_BOUND.test(head)) return null;
+      if (SPEED_HEAD.test(head)) { const p = placesOf(v, true); if (!p || p.join() !== pair50.join()) return { bad: true }; }
+      return { cells: pair50.map((o, i) => v[2 * i + o]) };
+    };
     // A line that the columns cannot be laid over in a `strict` table.
-    const unplaced = (c) => strict && !sameCols(c) && !fitOf(c);
+    const unplaced = (c) => strict && !sameCols(c) && !fitOf(c) && !pairOf50(c)?.cells;
     // The [column, value] pairs of a line's value cells that `keep` passes (column = position in the model line; without a model line,
     // the rank among the cells kept, as before).
     const cellsAt = (c, keep) => {
       const raw = c.slice(1);
       if (!refCells) return raw.filter((v) => v && keep(v)).map((v, j) => [j, v]);
       if (sameCols(c)) return raw.map((v, p) => [p, v]).filter(([, v]) => v && keep(v));
-      if (strict) { const f = fitOf(c); return f ? f.map((v, i) => [refCode[i], v]).filter(([, v]) => keep(v)) : []; }
+      if (strict) { const f = fitOf(c) || pairOf50(c)?.cells; return f ? f.map((v, i) => [refCode[i], v]).filter(([, v]) => keep(v)) : []; }
       // COLUMN_SPAN (sua-gia-tri-sai-67): a listed table whose value columns each cover several model columns (open / silent pairs).
       const sp = spans.find((x) => x.models.length === refCells.length && x.models.every((m, p) => keyOf(refCells[p]) === keyOf(m)));
       if (sp) { const kept = raw.filter((v) => v && keep(v)); if (kept.length === sp.groups.length) return kept.flatMap((v, i) => sp.groups[i].map((p) => [p, v])); }
@@ -1096,6 +1141,11 @@
       const L = label.toLowerCase();
       const bare = L.replace(/[:：\s]+$/, "").replace(HAN_SP, "$1"); // "型 号" (senci n113)
       if (M && !(refCells && sameCols(c)) && !MODEL_ROW.test(bare) && c.slice(1).filter((v) => v && !UNIT_CELL.test(v)).length !== M) continue;
+      if (strict && !sameCols(c) && !fitOf(c) && pair50) {
+        const pr = pairOf50(c);
+        if (pr?.cells) note("cặp tần số 50 / 60 Hz (K2): mỗi model lấy ô 50 Hz của cặp mình", l);
+        else if (pr?.bad) { note("cặp tần số 50 / 60 Hz (K2): dòng tốc độ trái cặp tần số, không gán", l); continue; }
+      }
       if (unplaced(c)) {
         // MERGED_CELL_TO: one listed line's one value goes to one listed model's column (the line then reads as a line of the model line's width).
         // The model's column: where a line as wide as the model line (a genset or an engine model line) has the model.
@@ -3224,6 +3274,13 @@
         why: "[changchai n2003] bảng 6 model nhưng số xi lanh / đường kính × hành trình / dung tích chỉ 2 ô, dầu 3 ô (ô gộp): không biết ô nào của 4G33TC, bỏ" },
       { supplierId: "changchai", n: 2003, model: "4G33TCl", line: L2003, act: "dropspec", keys: ["oil"], khoa: K,
         why: "[changchai n2003] dầu 3 ô cho 6 model (ô gộp): không biết ô nào của 4G33TCl, bỏ" },
+      // Dòng điện cũng lệch một cột (k2-cap-tan-so, điều phối giao 03/12/2026 theo bẫy web/CLAUDE.md, đo lượt 18): "| 额定电流A) | 14.4 | 17.3 | 23.1 |
+      // 28.9" (4 ô ↔ 4 cột động cơ, cùng thứ tự với dòng công suất "额定功率((Kw) | 10 | 12 | 16 | 20": kW ÷ (√3 × 0,4) = 14,4 / 17,3 / 23,1 / 28,9).
+      // Độ ồn "86 ≤69" giống nhau ở cả bốn ô: lệch cột không đổi số, không cần mục. 4L68 không có số đọc nên không thêm (như trên).
+      ...[["ZN390", "17.3", "14.4"], ["ZN485", "23.1", "17.3"], ["7N490B", "28.9", "23.1"]].map(([model, from, to]) => ({ supplierId: "changchai", n: 2002, model, line: L2002, act: "fixspec",
+        khoa: "điều phối giao 03/12/2026 (k2-cap-tan-so; bẫy web/CLAUDE.md, đo lượt 18)",
+        fixes: [{ key: "current", from, to, why: `bảng dọc lệch một cột: dòng điện của model ${model} là ô của chính cột model (${to}), bộ đọc lấy ô kế tiếp (${from})`, src: "sources/changchai/2002.md (额定电流A), cột của model)" }],
+        why: `[changchai n2002] ${model}: current ${from} → ${to} (số nguồn của chính cột model)` })),
     ];
   })();
   // cot-chep-lech (Khoa 01/12/2026 "gói 2" + đầu phát mức A; báo cáo dieu-phoi nghiem-thu/cot-chep-lech.md + .tsv; báo cáo sửa
@@ -3955,8 +4012,14 @@
         why: "[wintpower n105 WT-YTO261] tiêu đề 'Cons 100% (L/H)' không có ô giá trị trong bảng (mọi dòng chỉ có hai cặp kW/kVA); cặp 190/248 là công suất (248 × 0,8 = 198, nguồn gõ 190), không phải tiêu hao: bỏ riêng tiêu hao" },
     ];
   })();
+  // chua-chuan-43 (Khoa duyệt 03/12/2026 ~02:35Z): tecgen n127 cột TG41YD / TG41YDS ghi standby "33kW / 34kVA" (34 kVA < prime 38 kVA; trang n130 của
+  // cùng NCC ghi "| Standby Power | 33kW / 41kVA" cho TG41YD / TG41YDS): nguồn gõ sai kVA. Act `droppowerunit`: bỏ RIÊNG một đơn vị của một mức khi số
+  // đúng bằng `from` (standby kVA 34), giữ standby 33 kW và prime 30 kW / 38 kVA; không ghi số thay. TG34YD / TG34YDS (28 kW / 34 kVA, đúng) không khớp.
+  const CHUA_CHUAN_43 = ["TG41YD", "TG41YDS"].map((genset) => ({ supplierId: "tecgen-fujian", n: 127, genset, line: "| Standby Power | 28kW / 34kVA | 33kW / 34kVA",
+    act: "droppowerunit", level: "standby", unit: "kVA", from: 34, khoa: "Khoa 03/12/2026 (chua-chuan-43)",
+    why: `[tecgen-fujian n127 ${genset}] standby "33kW / 34kVA": 34 kVA < prime 38 kVA, n130 cùng NCC ghi 33kW / 41kVA → nguồn gõ sai, bỏ riêng standby kVA, giữ standby 33 kW và prime 30 kW / 38 kVA` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -3981,6 +4044,14 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `droppowerunit` (chua-chuan-43): one unit of one rating, only when its figure is `from` (the source changed → kept as read).
+      if (x.act === "droppowerunit") {
+        const lv = o.power?.[x.level];
+        if (!lv || lv[x.unit] !== x.from) return o;
+        const { [x.unit]: _gone, ...rest } = lv, power = { ...o.power };
+        if (Object.keys(rest).length) power[x.level] = rest; else delete power[x.level];
+        return { ...o, power: Object.keys(power).length ? power : null };
+      }
       else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key)) };
       // `dropalt` (cot-chep-lech): the alternator code of the row is not trusted: the engine record keeps the row without `other`, the
       // alternator record of the row gives nothing (no alternator code, no alternator make from it).
