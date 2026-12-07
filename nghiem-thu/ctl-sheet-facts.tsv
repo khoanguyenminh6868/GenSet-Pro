@@ -1,0 +1,332 @@
+# A. Bản chuẩn BĐK: mọi giá trị thêm / đổi (main a6a01959 ↔ nhánh 83060918), 0 mất. soat: trùng giá trị model anh em cùng tờ (sib.mjs)
+model	loai	truong	gia_tri	nguon_truoc	nguon_sau	dong_nguon_sau	dong_nguon_truoc	soat
+DSE6120MKIII	changed	emergency_stop	true	deep-sea-electronics 1002 r192	deep-sea-electronics 1002 r107	Emergency Stop Input	| 3 | Emergency Stop | 3	đúng: cùng giá trị, đổi dòng nguồn đại diện
+DSE6120MKIII	added	can	true		deep-sea-electronics 1002 r129	| CAN | 1 Port		đúng: trùng model anh em
+DSE6120MKIII	added	dimensions	"221 mm x 163 mm x 42.5 mm"		deep-sea-electronics 1002 r135	| Overall (W x H x D) | 221 mm x 163 mm x 42.5 mm / 8.70 ” x 6.43 ”		đúng: trùng model anh em
+DSE6120MKIII	added	io	{"count":4,"kind":"analogue_in"}		deep-sea-electronics 1002 r88	| Number | 4		đúng: trùng model anh em
+DSE6120MKIII	added	io	{"count":8,"kind":"digital_in"}		deep-sea-electronics 1002 r102	| Number | 8		đúng: trùng model anh em
+DSE6120MKIII	added	operating_temp	"-30 °C to +70 °C"		deep-sea-electronics 1002 r132	| Operating Temperature | -30 °C to +70 °C / -22 °F to +158 °F		đúng: trùng model anh em
+EASYGEN3200	added	auto_start_stop	true		woodward 1003 r41	|  | Automatically starts and stops generator sets upon utility failure or utility restoration.		đúng: trùng model anh em
+EASYGEN3200	added	can	true		woodward 1003 r66	|  | Externally adjustable load or process references using analog inputs, Ethernet or Serial Modbus RTU (slave), CAN		đúng: trùng model anh em
+EASYGEN3200	added	dead_bus	true		woodward 1003 r53	|  | Dead bus closing logic internal to the controller to ensure multiple units close safely within the synchronization		đúng: trùng model anh em
+EASYGEN3200	added	ecu_support	true		woodward 1003 r82	|  | CAN SAE J1939 network communication/control to engine ECU.		đúng: trùng model anh em
+EASYGEN3200	added	ethernet	true		woodward 1003 r66	|  | Externally adjustable load or process references using analog inputs, Ethernet or Serial Modbus RTU (slave), CAN		đúng: trùng model anh em
+EASYGEN3200	added	load_demand	true		woodward 1003 r45	|  | Automatic load dependent start/stop for improved generator system efficiency with configurable generator priority		đúng: trùng model anh em
+EASYGEN3200	added	load_sharing	true		woodward 1003 r62	|  | Proportional load sharing (isochronous or droop) of up to 32 generators, regardless of KW rating.		đúng: trùng model anh em
+EASYGEN3200	added	mains_failure	true		woodward 1003 r41	|  | Automatically starts and stops generator sets upon utility failure or utility restoration.		đúng: trùng model anh em
+EASYGEN3200	added	max_sets	32		woodward 1003 r62	|  | Proportional load sharing (isochronous or droop) of up to 32 generators, regardless of KW rating.		đúng: trùng model anh em
+EASYGEN3200	added	modbus_rtu	true		woodward 1003 r66	|  | Externally adjustable load or process references using analog inputs, Ethernet or Serial Modbus RTU (slave), CAN		đúng: trùng model anh em
+EASYGEN3200	added	prot_overcurrent	true		woodward 1003 r92	|  | Phase over current instantaneous (ANSI | 50) and time		đúng: trùng model anh em
+EASYGEN3200	added	prot_reverse_power	true		woodward 1003 r89	| power (ANSI | 32R)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Engine overspeed and underspeed (ANSI 12 & 14)"		woodward 1003 r83	|  | Engine overspeed and underspeed (ANSI 12 & 14).		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Mains Protection: Over/under frequency (ANSI 81O/U)"		woodward 1003 r103	|  | Over/under frequency (ANSI 81O/U)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Mains Protection: Phase Sequence (ANSI 47)"		woodward 1003 r102	|  | Phase Sequence (ANSI 47)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Mains Protection: Phase shift (ANSI 78)"		woodward 1003 r101	|  | Phase shift (ANSI 78)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Over/under frequency (ANSI 81 O/U)"		woodward 1003 r98	|  | Over/under frequency (ANSI 81 O/U)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Over/under voltage (ANSI 27/59)"		woodward 1003 r97	|  | Over/under voltage (ANSI 27/59)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Phase over current with voltage restraint (ANSI 51V)"		woodward 1003 r94	|  | Phase over current with voltage restraint | (ANSI 51V)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Phase rotation (ANSI 47)"		woodward 1003 r91	|  | Phase rotation (ANSI 47)		đúng: trùng model anh em
+EASYGEN3200	added	protections	"Unbalanced load (ANSI 46)"		woodward 1003 r90	|  | Unbalanced load (ANSI 46)		đúng: trùng model anh em
+EASYGEN3200	added	synchronising	true		woodward 1003 r35	of multiple units, synchronization, generator and utility breaker control, soft loading and unloading for bumpless transfers, real		đúng: trùng model anh em
+EASYGEN3200	added	usb	true		woodward 1003 r121	|  | Configuration via USB or Ethernet to PC/laptop with Woodward Toolkit service tool.		đúng: trùng model anh em
+HGM410	added	alarms	"Battery Over Volt"		smartgen 1010 r312	| 8 | Battery Over exceeded the pre-set value, it will initiate a warning alarm | Volt | and the corresponding alarm information will be displayed on		đúng: trùng model anh em
+HGM410	added	alarms	"Battery Under Volt"		smartgen 1010 r308	| 7 | Battery | Under | below the pre-set value, it will initiate a warning alarm and | Volt | the corresponding alarm information will be displayed on		đúng: trùng model anh em
+HGM410	added	alarms	"Charge Alt Failure"		smartgen 1010 r304	| 6 | Charge | Alt | below the pre-set value, it will initiate a warning alarm and | Failure | the corresponding alarm information will be displayed on		đúng: trùng model anh em
+HGM410	added	alarms	"Fail To Stop"		smartgen 1010 r297	| 4 | Fail To Stop		đúng: trùng model anh em
+HGM410	added	alarms	"Gen Over Current"		smartgen 1010 r292	| 3 | Gen | Over | exceeded the pre-set value and the over current delay has | Current | expired, it will initiate a warning alarm and the corresponding		đúng: trùng model anh em
+HGM410	added	alarms	"Low Fuel Level"		smartgen 1010 r301	| 5 | Low Fuel Level		đúng: trùng model anh em
+HGM410	added	alarms	"Oil Pressure Sensor Open"		smartgen 1010 r330	| 13 | Oil | Pressure | open circuit and the action select “Warn”, it will initiate a | Sensor Open | warning alarm and the corresponding alarm information will		đúng: trùng model anh em
+HGM410	added	alarms	"Temp. Sensor Open"		smartgen 1010 r325	| 12 | Temp. | Sensor | open circuit and the action select “Warn”, it will initiate a | Open | warning alarm and the corresponding alarm information will		đúng: trùng model anh em
+HGM410	added	protections	"Fail To Start"		smartgen 1010 r403	| 10 | Fail To Start		đúng: trùng model anh em
+HGM410	added	protections	"Gen Over Current"		smartgen 1010 r399	| 9 | Gen | Over | exceeded the pre-set value and delay is not 0, it will initiate a | Current | shutdown alarm and the corresponding alarm information will		đúng: trùng model anh em
+HGM410	added	protections	"Gen Over Voltage"		smartgen 1010 r394	| 7 | Gen | Over | exceeded the pre-set value, it will initiate a shutdown alarm | Voltage | and the corresponding alarm information will be displayed on		đúng: trùng model anh em
+HGM410	added	protections	"High Temperature 2"		smartgen 1010 r433	| 22 | High (sensor type: temperature sensor) has exceeded the pre-set | Temperature 2 | value, it will initiate a shutdown alarm and the corresponding		đúng: trùng model anh em
+HGM410	added	protections	"High Temperature"		smartgen 1010 r380	| 2 | High has exceeded the pre-set value, it will initiate a shutdown | Temperature | alarm and the corresponding alarm information will be		đúng: trùng model anh em
+HGM410	added	protections	"Low Fuel Level"		smartgen 1010 r413	| 14 | Low Fuel Level		đúng: trùng model anh em
+HGM410	added	protections	"Low Oil Pressure 2"		smartgen 1010 r436	| 23 | Low | Oil | (sensor type: oil pressure sensor) has fallen below the | Pressure 2 | pre-set value, it will initiate a shutdown alarm and the		đúng: trùng model anh em
+HGM410	added	protections	"Low Oil Pressure"		smartgen 1010 r383	| 3 | Low | Oil | below the pre-set value, it will initiate a shutdown alarm and | Pressure | the corresponding alarm information will be displayed on		đúng: trùng model anh em
+HGM410	added	protections	"Oil Pressure Sensor Open"		smartgen 1010 r422	| 17 | Oil | Pressure | open circuit and the action select “Shutdown”, it will initiate a | Sensor Open | shutdown alarm and the corresponding alarm information will		đúng: trùng model anh em
+HGM410	added	protections	"Over Speed"		smartgen 1010 r387	| 4 | Over Speed		đúng: trùng model anh em
+HGM410	added	protections	"Temp. Sensor Open"		smartgen 1010 r418	| 16 | Temp. | Sensor | When the controller detects that the temperature sensor is | Open | open circuit and the action select “Shutdown”, it will initiate a		đúng: trùng model anh em
+HGM6110U	added	alarms	"Fail To Stop"		smartgen 1002 r268	| 3 | Fail To Stop		đúng: trùng model anh em
+HGM6110U	added	alarms	"Low Fuel Level"		smartgen 1002 r270	| 4 | Low Fuel Level		đúng: trùng model anh em
+HGM6110UC	added	alarms	"Fail To Stop"		smartgen 1002 r268	| 3 | Fail To Stop		đúng: trùng model anh em
+HGM6110UC	added	alarms	"Low Fuel Level"		smartgen 1002 r270	| 4 | Low Fuel Level		đúng: trùng model anh em
+HGM6120U	added	alarms	"Fail To Stop"		smartgen 1002 r268	| 3 | Fail To Stop		đúng: trùng model anh em
+HGM6120U	added	alarms	"Low Fuel Level"		smartgen 1002 r270	| 4 | Low Fuel Level		đúng: trùng model anh em
+HGM7120N	changed	emergency_stop	true	smartgen 1007 r570	smartgen 1007 r460	| 1 | Emergency Stop	| 3 | Emergency Stop | 2.5mm2	đúng: cùng giá trị, đổi dòng nguồn đại diện
+HGM7120N	changed	ethernet	true	smartgen 1007 r665	smartgen 1007 r121	adjusted via USB by PC, or via RS485 or ETHERNET port;	NOTE: ETHERNET port in controller rear panel is network monitoring port, user can directly monitor the controller via	đúng: cùng giá trị, đổi dòng nguồn đại diện
+HGM7120N	changed	prot_overcurrent	true	smartgen 1007 r921	smartgen 1007 r103	frequency, over current and over power, reverse power, loss of phase, phase sequence wrong	| 4 | Over Current Enable | (0-200)% | 120	đúng: cùng giá trị, đổi dòng nguồn đại diện
+HGM7120N	changed	prot_reverse_power	true	smartgen 1007 r1301	smartgen 1007 r103	frequency, over current and over power, reverse power, loss of phase, phase sequence wrong	| 122 | Reverse Power	đúng: cùng giá trị, đổi dòng nguồn đại diện
+HGM7120N	added	alarms	"Battery High Voltage"		smartgen 1007 r395	| 11 | Battery High Voltage		đúng: trùng model anh em
+HGM7120N	added	alarms	"Battery Low Voltage"		smartgen 1007 r397	| 12 | Battery Low Voltage		đúng: trùng model anh em
+HGM7120N	added	alarms	"Breaker Switch Fail"		smartgen 1007 r415	| 18 | Breaker Switch Fail		đúng: trùng model anh em
+HGM7120N	added	alarms	"Charge Alt Fail"		smartgen 1007 r393	| 10 | Charge Alt Fail		đúng: trùng model anh em
+HGM7120N	added	alarms	"Config. Sensor 1 High"		smartgen 1007 r441	| 27 | Config. Sensor 1 High		đúng: trùng model anh em
+HGM7120N	added	alarms	"Config. Sensor 1 Low"		smartgen 1007 r444	| 28 | Config. | Sensor 1 Low		đúng: trùng model anh em
+HGM7120N	added	alarms	"Config. Sensor 1 Open"		smartgen 1007 r439	| 26 | Config. Sensor 1 Open		đúng: trùng model anh em
+HGM7120N	added	alarms	"Config. Sensor 2 High"		smartgen 1007 r448	| 30 | Config. | Sensor 2 High		đúng: trùng model anh em
+HGM7120N	added	alarms	"Config. Sensor 2 Low"		smartgen 1007 r449	| 31 | Config. Sensor 2 Low		đúng: trùng model anh em
+HGM7120N	added	alarms	"Config. Sensor 2 Open"		smartgen 1007 r447	| 29 | Config. | Sensor 2 Open		đúng: trùng model anh em
+HGM7120N	added	alarms	"Cycle Start Comm. Fail Warning"		smartgen 1007 r453	| 33 | Cycle Start Comm. | Fail | When two gensets, which during in cycle start status, fail to | Warning | communicate, controller will initiate a warning alarm.		đúng: trùng model anh em
+HGM7120N	added	alarms	"Failed to Stop"		smartgen 1007 r390	| 9 | Failed to Stop		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Loss of Phase"		smartgen 1007 r409	| 16 | Gen. | Loss of Phase | When controller detects that the phase of generator is loss, it will		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Over Current"		smartgen 1007 r388	| 8 | Gen. Over Current		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Over Frequency"		smartgen 1007 r379	| 4 | Gen. Over Frequency		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Over Speed"		smartgen 1007 r371	| 1 | Gen. Over Speed		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Over Voltage"		smartgen 1007 r384	| 6 | Gen. Over Voltage		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Reverse Phase"		smartgen 1007 r412	| 17 | Gen. | Reverse Phase | When controller detects that the phase sequence of generator is		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Under Frequency"		smartgen 1007 r381	| 5 | Gen. Under Frequency		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Under Speed"		smartgen 1007 r374	| 2 | Gen. Under Speed		đúng: trùng model anh em
+HGM7120N	added	alarms	"Gen. Under Voltage"		smartgen 1007 r386	| 7 | Gen. Under Voltage		đúng: trùng model anh em
+HGM7120N	added	alarms	"High Temp. Warning"		smartgen 1007 r422	| 20 | High Temp. Warning		đúng: trùng model anh em
+HGM7120N	added	alarms	"Input Warning"		smartgen 1007 r450	| 32 | Input Warning		đúng: trùng model anh em
+HGM7120N	added	alarms	"Loss of Speed Signal"		smartgen 1007 r376	| 3 | Loss of Speed Signal		đúng: trùng model anh em
+HGM7120N	added	alarms	"Low Level Warning"		smartgen 1007 r437	| 25 | Low Level Warning		đúng: trùng model anh em
+HGM7120N	added	alarms	"Low Oil Pressure Warning"		smartgen 1007 r431	| 23 | Low | Oil | Pressure When controller detects that the oil pressure value falls below the | Warning | pre-set value, it will initiate a warning alarm.		đúng: trùng model anh em
+HGM7120N	added	alarms	"Low Temp. Warning"		smartgen 1007 r424	| 21 | Low Temp. Warning		đúng: trùng model anh em
+HGM7120N	added	alarms	"Maintenance Time Due"		smartgen 1007 r400	| 13 | Maintenance Time Due		đúng: trùng model anh em
+HGM7120N	added	alarms	"Oil Pressure Sensor Open Circuit"		smartgen 1007 r427	| 22 | Oil | Pressure | Sensor When controller detects that sensor is open circuit, and action type | Open Circuit | select “Warning”, it will initiate a warning alarm.		đúng: trùng model anh em
+HGM7120N	added	alarms	"Over Power"		smartgen 1007 r407	| 15 | Over | Power | genset exceeds the pre-set value, and action type select “Warning”, it		đúng: trùng model anh em
+HGM7120N	added	alarms	"Reverse Power"		smartgen 1007 r403	| 14 | Reverse Power		đúng: trùng model anh em
+HGM7120N	added	alarms	"Temp. Sensor Open Circuit"		smartgen 1007 r418	| 19 | Temp. | Sensor | Open When controller detects that the temperature sensor is open circuit | Circuit | and action select “Warning”, it will initiate a warning alarm.		đúng: trùng model anh em
+HGM7120N	added	dc_supply	"DC8.0V to DC35.0V, Continuous Power"		smartgen 1007 r148	| Operating Voltage | DC8.0V to DC35.0V, Continuous Power		đúng: trùng model anh em
+HGM7120N	added	dimensions	"209mm x 166mm x 45mm"		smartgen 1007 r167	| Case Dimension | 209mm x 166mm x 45mm		đúng: trùng model anh em
+HGM7120N	added	front_ip	"IP65"		smartgen 1007 r173	| Protection Level | IP65 Front panel		đúng: trùng model anh em
+HGM7120N	added	measure_current	"5A rated"		smartgen 1007 r169	| CT Secondary Current | 5A rated		đúng: trùng model anh em
+HGM7120N	added	operating_temp	"(-25~+70)°C"		smartgen 1007 r170	| Working Temperature | (-25~+70)°C		đúng: trùng model anh em
+HGM7120N	added	protections	"Config. Sensor 1 High"		smartgen 1007 r509	| 21 | Config. Sensor 1 High		đúng: trùng model anh em
+HGM7120N	added	protections	"Config. Sensor 1 Low"		smartgen 1007 r511	| 22 | Config. | Sensor 1 | Low | When controller detects that the sensor value falls below the pre-set		đúng: trùng model anh em
+HGM7120N	added	protections	"Config. Sensor 1 Open Circuit"		smartgen 1007 r505	| 20 | Config. | Sensor | 1 | Open | When controller detects that sensor is open circuit, and action type | Circuit | is select “Shutdown”, it will send stop signals.		đúng: trùng model anh em
+HGM7120N	added	protections	"Config. Sensor 2 High"		smartgen 1007 r516	| 24 | Config. | Sensor 2 | High | When controller detects that the sensor value exceeds the pre-set		đúng: trùng model anh em
+HGM7120N	added	protections	"Config. Sensor 2 Low"		smartgen 1007 r518	| 25 | Config. Sensor 2 Low		đúng: trùng model anh em
+HGM7120N	added	protections	"Config. Sensor 2 Open"		smartgen 1007 r514	| 23 | Config. | Sensor | 2 Open		đúng: trùng model anh em
+HGM7120N	added	protections	"Emergency Stop"		smartgen 1007 r460	| 1 | Emergency Stop		đúng: trùng model anh em
+HGM7120N	added	protections	"Failed to Start"		smartgen 1007 r481	| 9 | Failed to Start		đúng: trùng model anh em
+HGM7120N	added	protections	"Gen Over Frequency"		smartgen 1007 r470	| 5 | Gen Over Frequency		đúng: trùng model anh em
+HGM7120N	added	protections	"Gen Under Frequency"		smartgen 1007 r473	| 6 | Gen Under Frequency		đúng: trùng model anh em
+HGM7120N	added	protections	"Gen. Over Current"		smartgen 1007 r484	| 10 | Gen. Over Current		đúng: trùng model anh em
+HGM7120N	added	protections	"Gen. Over Voltage"		smartgen 1007 r475	| 7 | Gen. Over Voltage		đúng: trùng model anh em
+HGM7120N	added	protections	"Gen. Under Voltage"		smartgen 1007 r478	| 8 | Gen. Under Voltage		đúng: trùng model anh em
+HGM7120N	added	protections	"Input Alarm Shutdown"		smartgen 1007 r519	| 26 | Input Alarm Shutdown		đúng: trùng model anh em
+HGM7120N	added	protections	"Input Trip and Stop"		smartgen 1007 r537	| 5 | Input Trip and Stop		đúng: trùng model anh em
+HGM7120N	added	protections	"Input Trip"		smartgen 1007 r553	| 4 | Input Trip		đúng: trùng model anh em
+HGM7120N	added	protections	"Loss of Speed Signal"		smartgen 1007 r468	| 4 | Loss of Speed Signal | When controller detects speed value equals to 0, and action select		đúng: trùng model anh em
+HGM7120N	added	protections	"Low Level Shutdown"		smartgen 1007 r502	| 19 | Low Level Shutdown		đúng: trùng model anh em
+HGM7120N	added	protections	"Low Oil Pressure Shutdown"		smartgen 1007 r498	| 17 | Low Oil Pressure When controller detects oil pressure is lower than the set value, it will | Shutdown | send stop signals.		đúng: trùng model anh em
+HGM7120N	added	protections	"Maintenance Time Due"		smartgen 1007 r487	| 11 | Maintenance Time Due | When maintenance time countdown equals to 0, and action select		đúng: trùng model anh em
+HGM7120N	added	protections	"Oil Pressure Sensor Open Circuit"		smartgen 1007 r496	| 16 | Oil Pressure Sensor | Open Circuit | “shutdown”, it will send stop signals.		đúng: trùng model anh em
+HGM7120N	added	protections	"Over Current"		smartgen 1007 r527	| 1 | Over Current		đúng: trùng model anh em
+HGM7120N	added	protections	"Over Power Shutdown"		smartgen 1007 r489	| 13 | Over Power Shutdown		đúng: trùng model anh em
+HGM7120N	added	protections	"Over Power"		smartgen 1007 r534	| 4 | Over Power		đúng: trùng model anh em
+HGM7120N	added	protections	"Over Speed"		smartgen 1007 r463	| 2 | Over Speed		đúng: trùng model anh em
+HGM7120N	added	protections	"Reverse Power Shutdown"		smartgen 1007 r488	| 12 | Reverse Power Shutdown		đúng: trùng model anh em
+HGM7120N	added	protections	"Reverse Power"		smartgen 1007 r532	| 3 | Reverse Power		đúng: trùng model anh em
+HGM7120N	added	protections	"Under Speed"		smartgen 1007 r466	| 3 | Under Speed		đúng: trùng model anh em
+HGM9610	changed	emergency_stop	true	smartgen 1006 r807	smartgen 1006 r704	| 1 | Emergency Stop	| 3 | Emergency Stop | 2.5mm2	đúng: cùng giá trị, đổi dòng nguồn đại diện
+HGM9610	added	alarms	"Battery Over Voltage"		smartgen 1006 r646	| 11 | Battery Over Voltage		đúng: trùng model anh em
+HGM9610	added	alarms	"Battery Under Voltage"		smartgen 1006 r648	| 12 | Battery Under Voltage		đúng: trùng model anh em
+HGM9610	added	alarms	"Charge Alt Fail"		smartgen 1006 r643	| 10 | Charge Alt Fail		đúng: trùng model anh em
+HGM9610	added	alarms	"Digital Input"		smartgen 1006 r691	| 33 | Digital Input		đúng: trùng model anh em
+HGM9610	added	alarms	"ECU Warn"		smartgen 1006 r658	| 16 | ECU Warn | When controller gets the alarm signal from engine via J1939, it will		đúng: trùng model anh em
+HGM9610	added	alarms	"Fail to Stop"		smartgen 1006 r641	| 9 | Fail to Stop		đúng: trùng model anh em
+HGM9610	added	alarms	"Flexible Sensor 1 High"		smartgen 1006 r684	| 28 | Flexible Sensor 1 High		đúng: trùng model anh em
+HGM9610	added	alarms	"Flexible Sensor 1 Low"		smartgen 1006 r686	| 29 | Flexible Sensor 1 Low		đúng: trùng model anh em
+HGM9610	added	alarms	"Flexible Sensor 1 Open"		smartgen 1006 r683	| 27 | Flexible Sensor 1 Open		đúng: trùng model anh em
+HGM9610	added	alarms	"Flexible Sensor 2 High"		smartgen 1006 r689	| 31 | Flexible Sensor 2 High		đúng: trùng model anh em
+HGM9610	added	alarms	"Flexible Sensor 2 Low"		smartgen 1006 r690	| 32 | Flexible Sensor 2 Low		đúng: trùng model anh em
+HGM9610	added	alarms	"Flexible Sensor 2 Open"		smartgen 1006 r688	| 30 | Flexible Sensor 2 Open		đúng: trùng model anh em
+HGM9610	added	alarms	"GSM Comm. Fail"		smartgen 1006 r694	| 34 | GSM Comm. Fail		đúng: trùng model anh em
+HGM9610	added	alarms	"Gen Loss of Phase"		smartgen 1006 r659	| 17 | Gen Loss of Phase		đúng: trùng model anh em
+HGM9610	added	alarms	"Gen Over Current"		smartgen 1006 r639	| 8 | Gen Over Current		đúng: trùng model anh em
+HGM9610	added	alarms	"Gen Over Frequency"		smartgen 1006 r630	| 4 | Gen Over Frequency		đúng: trùng model anh em
+HGM9610	added	alarms	"Gen Over Voltage"		smartgen 1006 r635	| 6 | Gen Over Voltage		đúng: trùng model anh em
+HGM9610	added	alarms	"Gen Under Frequency"		smartgen 1006 r633	| 5 | Gen Under Frequency		đúng: trùng model anh em
+HGM9610	added	alarms	"Gen Under Voltage"		smartgen 1006 r637	| 7 | Gen Under Voltage		đúng: trùng model anh em
+HGM9610	added	alarms	"High Temp."		smartgen 1006 r671	| 21 | High Temp.		đúng: trùng model anh em
+HGM9610	added	alarms	"Loss of Speed Signal"		smartgen 1006 r628	| 3 | Loss of Speed Signal | When controller detects the speed is 0 and the action select “Warn”,		đúng: trùng model anh em
+HGM9610	added	alarms	"Low Level"		smartgen 1006 r681	| 26 | Low Level		đúng: trùng model anh em
+HGM9610	added	alarms	"Low Oil Pressure"		smartgen 1006 r678	| 24 | Low Oil Pressure		đúng: trùng model anh em
+HGM9610	added	alarms	"Low Temp."		smartgen 1006 r673	| 22 | Low Temp.		đúng: trùng model anh em
+HGM9610	added	alarms	"Maintenance Due"		smartgen 1006 r650	| 13 | Maintenance Due | When count down time is 0 and the action select “Warn”, it will send		đúng: trùng model anh em
+HGM9610	added	alarms	"Oil Pressure Sensor Open"		smartgen 1006 r675	| 23 | Oil | Pressure | Sensor | Open | select “warn”, it will send warn signal.		đúng: trùng model anh em
+HGM9610	added	alarms	"Over Power"		smartgen 1006 r655	| 15 | Over Power		đúng: trùng model anh em
+HGM9610	added	alarms	"Over Speed"		smartgen 1006 r623	| 1 | Over Speed		đúng: trùng model anh em
+HGM9610	added	alarms	"Reverse Power"		smartgen 1006 r652	| 14 | Reverse Power		đúng: trùng model anh em
+HGM9610	added	alarms	"Switch Fail Warn"		smartgen 1006 r665	| 19 | Switch Fail Warn		đúng: trùng model anh em
+HGM9610	added	alarms	"Temp. Sensor Open"		smartgen 1006 r668	| 20 | Temp. Sensor Open		đúng: trùng model anh em
+HGM9610	added	alarms	"Under Speed"		smartgen 1006 r626	| 2 | Under Speed		đúng: trùng model anh em
+HGM9610	added	prot_earth_fault	true		smartgen 1006 r698	| 35 | Earth Fault		đúng: trùng model anh em
+HGM9610	added	protections	"Digital Input Port"		smartgen 1006 r754	| 27 | Digital Input Port		đúng: trùng model anh em
+HGM9610	added	protections	"Digital Input"		smartgen 1006 r776	| 5 | Digital Input		đúng: trùng model anh em
+HGM9610	added	protections	"ECU Comm. Fail"		smartgen 1006 r730	| 13 | ECU Comm. Fail | When controller NOT gets data from engine via J1939, it will send a		đúng: trùng model anh em
+HGM9610	added	protections	"ECU shutdown"		smartgen 1006 r729	| 12 | ECU shutdown | When controller gets stop signal from engine via J1939, it will send a		đúng: trùng model anh em
+HGM9610	added	protections	"Earth Fault"		smartgen 1006 r757	| 28 | Earth Fault		đúng: trùng model anh em
+HGM9610	added	protections	"Emergency Stop"		smartgen 1006 r704	| 1 | Emergency Stop		đúng: trùng model anh em
+HGM9610	added	protections	"Fail to Start"		smartgen 1006 r722	| 9 | Fail to Start		đúng: trùng model anh em
+HGM9610	added	protections	"Flexible Sensor 1 High"		smartgen 1006 r748	| 22 | Flexible Sensor 1 High		đúng: trùng model anh em
+HGM9610	added	protections	"Flexible Sensor 1 Low"		smartgen 1006 r750	| 23 | Flexible Sensor 1 Low		đúng: trùng model anh em
+HGM9610	added	protections	"Flexible Sensor 1 Open"		smartgen 1006 r747	| 21 | Flexible Sensor 1 Open		đúng: trùng model anh em
+HGM9610	added	protections	"Flexible Sensor 2 High"		smartgen 1006 r752	| 25 | Flexible Sensor 2 High		đúng: trùng model anh em
+HGM9610	added	protections	"Flexible Sensor 2 Low"		smartgen 1006 r753	| 26 | Flexible Sensor 2 Low		đúng: trùng model anh em
+HGM9610	added	protections	"Flexible Sensor 2 Open"		smartgen 1006 r751	| 24 | Flexible Sensor 2 Open		đúng: trùng model anh em
+HGM9610	added	protections	"Gen Over Current"		smartgen 1006 r725	| 10 | Gen Over Current		đúng: trùng model anh em
+HGM9610	added	protections	"Gen Over Frequency"		smartgen 1006 r713	| 5 | Gen Over Frequency		đúng: trùng model anh em
+HGM9610	added	protections	"Gen Over Voltage"		smartgen 1006 r718	| 7 | Gen Over Voltage		đúng: trùng model anh em
+HGM9610	added	protections	"Gen Under Frequency"		smartgen 1006 r716	| 6 | Gen Under Frequency		đúng: trùng model anh em
+HGM9610	added	protections	"Gen Under Voltage"		smartgen 1006 r720	| 8 | Gen Under Voltage		đúng: trùng model anh em
+HGM9610	added	protections	"High Temp."		smartgen 1006 r739	| 17 | High Temp.		đúng: trùng model anh em
+HGM9610	added	protections	"Loss of Speed Signal"		smartgen 1006 r711	| 4 | Loss of Speed Signal | When controller detects speed value equals to 0, and the action		đúng: trùng model anh em
+HGM9610	added	protections	"Low Oil Pressure"		smartgen 1006 r744	| 19 | Low Oil Pressure		đúng: trùng model anh em
+HGM9610	added	protections	"Maintenance Due"		smartgen 1006 r727	| 11 | Maintenance Due | When count down time is 0 and the action select “Shutdown”, it will		đúng: trùng model anh em
+HGM9610	added	protections	"Oil Pressure Sensor Open"		smartgen 1006 r742	| 18 | Oil Pressure Sensor | Open | “shutdown”, it will send a stop signal.		đúng: trùng model anh em
+HGM9610	added	protections	"Over Current"		smartgen 1006 r765	| 1 | Over Current		đúng: trùng model anh em
+HGM9610	added	protections	"Over Power"		smartgen 1006 r775	| 4 | Over Power		đúng: trùng model anh em
+HGM9610	added	protections	"Over Speed"		smartgen 1006 r706	| 2 | Over Speed		đúng: trùng model anh em
+HGM9610	added	protections	"Reverse Power"		smartgen 1006 r771	| 3 | Reverse Power		đúng: trùng model anh em
+HGM9610	added	protections	"Temp. Sensor Open"		smartgen 1006 r737	| 16 | Temp. Sensor Open		đúng: trùng model anh em
+HGM9610	added	protections	"Under Speed"		smartgen 1006 r709	| 3 | Under Speed		đúng: trùng model anh em
+
+# B. 61 cặp (dòng, model) controllerSheetFacts MẤT: dòng về đúng model
+ncc	n	dong	model	chu_nguon	soat
+smartgen	1006	592	HGM9620	Manual control procedures,	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	593	HGM9620	When controller is in Manual mode, manual control will be executive.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	594	HGM9620	Users can control switch on or off by pressing key.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	595	HGM9620	| Press generator switch on key | , generator will output close signal. Press generator switch off key	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	596	HGM9620	generator will output open signal.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	597	HGM9620	Auto control procedures,	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	598	HGM9620	When controller is in auto mode, switch control procedures will start auto transfer.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	599	HGM9620	Generator load is transferred into generator off-load, after the delay of switch off, detecting transfer	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	600	HGM9620	failure while switch off outputs. When detecting time out, if switch off failed, it will wait for switch off.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	601	HGM9620	Otherwise, switch off is completed.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	602	HGM9620	Generator unload is transferred into generator load, after the delay of switch on, detecting transfer	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	603	HGM9620	failure while switch on outputting. When detecting time out, if switch on failed, it will wait for switch on.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	604	HGM9620	Otherwise, switch on is completed.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	605	HGM9620	If transfer failed and warning “SELECT Enable”, there is warning signal whatever switch on or off	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	606	HGM9620	failure.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	607	HGM9620	Generator load is transferred into generator offload, after the delay of switch off, switch off is	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	608	HGM9620	completed.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	609	HGM9620	failure while switch on outputting. When detecting time out, if switch on failed, to wait for switch on.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	610	HGM9620	If transfer failure warning is “SELECT Enable”, there is warning signal that “switch on fail”.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	611	HGM9620	Generator off-load is transferred into generator load, close generator outputs.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	612	HGM9620	Generator load is transferred into generator off-load, open generator outputs.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	613	HGM9620	When using ATS of no interposition, switch off detecting should “SELECT Disable”;	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	614	HGM9620	| When using ATS of having interposition, switch off “SELECT Disable” or “SELECT Enable” both are OK. If choose | “SELECT	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	615	HGM9620	Enable”, switch off output should be configured;	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1006	616	HGM9620	When using AC contactor, switch off “SELECT Enable” is recommended.	mục 5.6.2 HGM9610 SWITCH CONTROL: của HGM9610
+smartgen	1007	32	HGM7110N	5.1.1 MANUAL SWITCHING PROCESS............................................................................................ 11	mục lục: theo đề mục 5.1 HGM7120N / 5.2 HGM7110N
+smartgen	1007	33	HGM7110N	5.1.2 AUTO SWITCHING PROCESS ................................................................................................. 11	mục lục: theo đề mục 5.1 HGM7120N / 5.2 HGM7110N
+smartgen	1007	35	HGM7120N	5.2.1 MANUAL SWITCHING PROCESS............................................................................................ 11	mục lục: theo đề mục 5.1 HGM7120N / 5.2 HGM7110N
+smartgen	1007	36	HGM7120N	5.2.2 AUTO SWITCHING PROCESS ................................................................................................. 12	mục lục: theo đề mục 5.1 HGM7120N / 5.2 HGM7110N
+smartgen	1007	72	HGM7110N	one way Mains.	nối câu HGM7120N (dòng 70-71)
+smartgen	1007	307	HGM7110N	| 5.1.1 | MANUAL SWITCHING PROCESS	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	308	HGM7110N	| When controller is in manual mode, switch control process | executes	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	309	HGM7110N	| manual | transfer	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	310	HGM7110N	process.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	311	HGM7110N	Operators control ATS load transfer by close/open key.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	312	HGM7110N	| If open detection is disabled, press Gen close/open key | ; if Gen takes the load, breaker open	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	313	HGM7110N	outputs; if load is disconnected, then Gen closes; If Mains takes the load, then Mains breaker opens;	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	314	HGM7110N	| when open delay is over, Gen closes; Press Mains close/open | , if Mains takes the load, then	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	315	HGM7110N	breaker open outputs; if load is disconnected, then Mains closes; If Gen takes, when open delay is over,	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	316	HGM7110N	Mains closes.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	317	HGM7110N	If open detection is enabled, for Mains onload transferring to Gen onload, first press Mains open	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	318	HGM7110N	| key | , after open delay, press Gen close key	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	319	HGM7110N	, Gen close (press Gen close key directly, no	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	320	HGM7110N	action). For Gen onload transferring to Mains onload, same procedure as above.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	321	HGM7110N	| 5.1.2 | AUTO SWITCHING PROCESS	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	322	HGM7110N	When controller is in auto or stop mode, switch control procedure executes auto transfer process.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	323	HGM7110N	a) If input port configured as close status auxiliary input	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	324	HGM7110N	| • | If breaker open detection is enabled, for Mains onload transferring to Gen onload, after	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	325	HGM7110N	open delay, and transfer interval delay, at the time when breaker open outputs, transfer	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	326	HGM7110N	failure starts to detect; when detection time is due, if open fails, then Gen doesn't close,	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	327	HGM7110N	otherwise Gen closes, at the time of Gen closes, transfer fail starts to detect; when	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	328	HGM7110N	detection time is due, if close fails, then it waits for Gen close. If transfer failure warning is	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	329	HGM7110N	enabled, close/open failure will issue warning signal. For Gen onload transferring Mains	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	330	HGM7110N	onload, the same procedure as above.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	331	HGM7110N	| • | If breaker open detection is disabled, for Mains onload transferring to Gen onload, after	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	332	HGM7110N	open delay and transfer interval delay, Gen breaker closes, at the time of Gen closes,	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	333	HGM7110N	transfer failure starts to detect; when detection time is due, if close fails, then wait for Gen	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	334	HGM7110N	closes. If transfer failure warning is enabled, warning signal is issued.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	335	HGM7110N	b) If input port not configured as close status auxiliary input	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	336	HGM7110N	For Mains onload transferring to Gen onload, after open delay and transfer interval delay, Gen	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+smartgen	1007	337	HGM7110N	closes; For Gen onload transferring to Mains onload, the same procedure is as above.	mục 5.1 HGM7120N BREAKER CONTROL: của HGM7120N
+
+# C. Cặp (dòng, model) THÊM, gộp theo khối dòng liên tiếp (3.180 cặp); chu_dau = dòng đầu khối
+ncc	n	model	dong	so_cap	chu_dau
+deep-sea-electronics	1002	DSE6120MKIII	85-139	55	| Mains (Utility) Failure | Control
+smartgen	1001	HGM6110CAN	1211-1222	12	1) Speed Sensor Input
+smartgen	1001	HGM6110CAN	1226-1508	283	NOTES: A. Icom must connect to battery cathode of the controller.
+smartgen	1001	HGM6110N	1206-1206	1	HGM6110N series controller can be applicable to (8~35) VDC battery voltage. Battery negative
+smartgen	1001	HGM6110N	1223-1223	1	HGM6110N series controller must externally connect to current transformer; CT secondary current
+smartgen	1001	HGM6110NC	1211-1222	12	1) Speed Sensor Input
+smartgen	1001	HGM6110NC	1226-1508	283	NOTES: A. Icom must connect to battery cathode of the controller.
+smartgen	1001	HGM6120CAN	1211-1222	12	1) Speed Sensor Input
+smartgen	1001	HGM6120CAN	1226-1508	283	NOTES: A. Icom must connect to battery cathode of the controller.
+smartgen	1001	HGM6120N	1211-1222	12	1) Speed Sensor Input
+smartgen	1001	HGM6120N	1226-1508	283	NOTES: A. Icom must connect to battery cathode of the controller.
+smartgen	1001	HGM6120NC	1211-1222	12	1) Speed Sensor Input
+smartgen	1001	HGM6120NC	1226-1508	283	NOTES: A. Icom must connect to battery cathode of the controller.
+smartgen	1002	HGM6110U	190-193	4	4.3AUTOMATIC START/STOP OPERATION
+smartgen	1002	HGM6110U	196-196	1	“Start Delay” begins.
+smartgen	1002	HGM6110U	198-217	20	3) “Count- down” of start delay is displayed in LCD.
+smartgen	1002	HGM6110U	219-219	1	Normal Delay”, when mains indicator illuminates, “Stop Delay” begins.
+smartgen	1002	HGM6110U	221-230	10	| 3) | When “Stop Delay” is over, genset enters into “Cooling Delay”. Closing relay is
+smartgen	1002	HGM6110U	233-241	9	| Press | , then controller enters into “Manual Test Mode” and its indicator is
+smartgen	1002	HGM6110U	243-295	53	, and its indicator is
+smartgen	1002	HGM6110U	1023-1032	10	12 INSTALLATION
+smartgen	1002	HGM6110UC	190-193	4	4.3AUTOMATIC START/STOP OPERATION
+smartgen	1002	HGM6110UC	196-196	1	“Start Delay” begins.
+smartgen	1002	HGM6110UC	198-217	20	3) “Count- down” of start delay is displayed in LCD.
+smartgen	1002	HGM6110UC	219-219	1	Normal Delay”, when mains indicator illuminates, “Stop Delay” begins.
+smartgen	1002	HGM6110UC	221-230	10	| 3) | When “Stop Delay” is over, genset enters into “Cooling Delay”. Closing relay is
+smartgen	1002	HGM6110UC	233-241	9	| Press | , then controller enters into “Manual Test Mode” and its indicator is
+smartgen	1002	HGM6110UC	243-295	53	, and its indicator is
+smartgen	1002	HGM6110UC	1023-1032	10	12 INSTALLATION
+smartgen	1002	HGM6120U	190-193	4	4.3AUTOMATIC START/STOP OPERATION
+smartgen	1002	HGM6120U	196-196	1	“Start Delay” begins.
+smartgen	1002	HGM6120U	198-217	20	3) “Count- down” of start delay is displayed in LCD.
+smartgen	1002	HGM6120U	219-219	1	Normal Delay”, when mains indicator illuminates, “Stop Delay” begins.
+smartgen	1002	HGM6120U	221-230	10	| 3) | When “Stop Delay” is over, genset enters into “Cooling Delay”. Closing relay is
+smartgen	1002	HGM6120U	233-241	9	| Press | , then controller enters into “Manual Test Mode” and its indicator is
+smartgen	1002	HGM6120U	243-295	53	, and its indicator is
+smartgen	1002	HGM6120U	1023-1032	10	12 INSTALLATION
+smartgen	1006	HGM9610	291-291	1	HGM9610)
+smartgen	1006	HGM9610	298-334	37	| Open | Control open
+smartgen	1006	HGM9610	336-344	9	★Engine, including as below,
+smartgen	1006	HGM9610	346-501	156	★Load, including as below,
+smartgen	1006	HGM9610	504-505	2	When mains abnormal delay is over, it enters into “start delay”; it also enters this mode when “remote
+smartgen	1006	HGM9610	507-527	21	| 3. | Start Delay timer is shown on Status page of LCD.
+smartgen	1006	HGM9610	529-530	2	When mains normal delay is over, enter “stop delay”; also can be into this mode when “remote start on
+smartgen	1006	HGM9610	532-555	24	| 3. | When stop delay is over, close generator relay is un-energized; generator enters into “cooling down
+smartgen	1006	HGM9610	592-796	205	Manual control procedures,
+smartgen	1006	HGM9620	292-297	6	| Mains Close/Open | Control mains close/open in manual mode. (unavailable for
+smartgen	1007	HGM7120N	71-194	124	HGM7110N, especially suitable for single unit automation system composed by one way generator and
+smartgen	1007	HGM7120N	196-196	1	| Close | Press this key to control breaker close under manual mode.
+smartgen	1007	HGM7120N	198-211	14	| Open | Press this key to control breaker open under manual mode.
+smartgen	1007	HGM7120N	214-230	17	NOTE: Part of indicator lights illustration:
+smartgen	1007	HGM7120N	234-234	1	(onload) input is active, it enters “start delay”;
+smartgen	1007	HGM7120N	252-262	11	“start idle delay” is initiated (if configured).
+smartgen	1007	HGM7120N	264-265	2	“Normal delay”. After Mains normal status confirmed, Mains status indicator is illuminated and “stop
+smartgen	1007	HGM7120N	268-278	11	After “switch transfer delay”, Mains close relay is energized. Mains is on load and generator indicator
+smartgen	1007	HGM7120N	285-288	4	| Manual Mode, load breaker won’t | transfer
+smartgen	1007	HGM7120N	299-305	7	| 4.5 | EMERGENCY START
+smartgen	1007	HGM7120N	307-337	31	| 5.1.1 | MANUAL SWITCHING PROCESS
+smartgen	1007	HGM7120N	366-555	190	| 6 | PROTECTION
+smartgen	1010	HGM410	206-209	4	4.3 AUTOMATIC START/STOP OPERATION
+smartgen	1010	HGM410	211-212	2	“Mains Abnormal Delay” and LCD displays count down time. “Start Delay” timer is
+smartgen	1010	HGM410	214-236	23	3) “Start Delay” countdown will be displayed on LCD;
+smartgen	1010	HGM410	238-238	1	Normal Delay”. When mains indicator illuminates, “Stop Delay” is initiated.
+smartgen	1010	HGM410	240-249	10	3) Once this “stop delay” has expired, the Generator Breaker will open and the “Cooling
+smartgen	1010	HGM410	259-260	2	Under Test Mode, after genset high speed normal running, no matter mains normal
+smartgen	1010	HGM410	268-448	181	| 3) | Manual stop: pressing
+smartgen	1010	HGM410	1205-1277	73	12 INSTALLATION
+woodward	1001	EASYGEN1700	75-75	1	| Maximum operating current | (All relays closed, LCD bright) | together. (easYgen-1600/1700/1800
+woodward	1001	EASYGEN1800	75-75	1	| Maximum operating current | (All relays closed, LCD bright) | together. (easYgen-1600/1700/1800
+woodward	1001	EASYGEN1800	84-84	1	| Case Dimensions | easYgen-1700/1800: 237 x 172 x 45 mm
+woodward	1001	EASYGEN1800	88-88	1	| Panel Cutout | easYgen-1700/1800: 214.5 x 160.5 mm
+woodward	1001	EASYGEN1800	101-101	1	| Nominal CT secondary rating | 5 A | easYgen-1700/-1800: 0.85 kg
+woodward	1002	EASYGEN3500	24-24	1	| with Woodward’s easYgen-3400XT/3500XT equipped genset controllers. These controllers come with stand- | 
+woodward	1002	EASYGEN3500	42-42	1	| Woodward’s easYgen-3400XT/3500XT K51 is an exceptionally versatile genset control with complete engine- | 
+woodward	1003	EASYGEN3100	0-0	1	easYgen-3100XT/3200XT-P1(-LT)
+woodward	1003	EASYGEN3200	0-132	133	easYgen-3100XT/3200XT-P1(-LT)
+woodward	1003	EASYGEN3200	134-144	11	Mounting Styles
