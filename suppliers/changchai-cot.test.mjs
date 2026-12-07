@@ -41,6 +41,31 @@ test("n2002: 4L68 không có số đọc nên không thêm số nào; n2003: ch�
   assert.deepEqual(val(eng(2003, "4G33TCL"), "oil"), []);
 });
 
+test("changchai-n2002 (Khoa 07/12/2026): công suất, model tổ máy lệch cột bị bỏ; điện áp ZN390 bỏ; số khác giữ", () => {
+  const rows = sup.specTables.filter((t) => t.n === 2002).flatMap((t) => [...(t.header || []), ...(t.rows || [])]).map((x) => x.trim());
+  for (const l of ["| 机组型号 | CC12M | CC15M | CC15MS | CC20M | CC20MS | CC25M", "| 备用功率(Kva) | 13 | 18 | 22 | 28", "| 额定功率((Kw) | 10 | 12 | 16 | 20", "| 备用功率(Kw) | 11 | 13 | 18 | 22", "| 额定电压(V) | 400/ | 230"]) assert.ok(rows.includes(l), l);
+  assert.ok(rows.includes("| 机组参数 | 额定功率(Kva) | 12 | 15 | 20 | 25"));
+  // Tên tổ máy gán theo kVA (Khoa 07/12/2026 "gán ngoại lệ cho ca này"): CCnnM = nn kVA ở cột của động cơ; cột có hai tên → hai bản ghi.
+  const all = C.fromSupplier(sup).filter((r) => r.n === 2002 && r.kind === "engine");
+  assert.deepEqual(all.map((r) => `${r.model}:${r.genset}`), ["ZN390:CC12M", "ZN485:CC15M", "ZN485:CC15MS", "7N490B:CC20M", "7N490B:CC20MS", "4L68:CC25M"]);
+  for (const r of all) assert.equal(r.power, null, `${r.model} power`);
+  const z = all.filter((r) => r.model === "ZN485");
+  assert.deepEqual(z[0].specs, z[1].specs, "hai tên cùng cột: cùng số");
+  assert.deepEqual(val(eng(2002, "ZN390"), "voltage"), []);
+  assert.deepEqual(val(eng(2002, "ZN390"), "current"), ["14.4"]);
+  assert.deepEqual(val(eng(2002, "ZN390"), "noise"), ["86 ≤69"]);
+  // `other` (dòng "| 发电机 | 额定容量(Kw) | 10/11 | …" có hai ô nhãn như dòng động cơ) đúng cột, giữ.
+  assert.deepEqual(["ZN390", "ZN485", "7N490B", "4L68"].map((m) => eng(2002, m).other), ["10/11", "12/13", "16/18", "20/22"]);
+});
+
+test("setgenset chỉ gán khi model tổ máy đọc được đúng là `from` (đọc khác → giữ như đọc)", () => {
+  const edited = JSON.parse(JSON.stringify(sup));
+  for (const t of edited.specTables) if (t.n === 2002) t.header = (t.header || []).map((x) => x.replace("CC15M | CC15MS", "CC15X | CC15MS"));
+  const recs = C.fromSupplier(edited);
+  assert.equal(recs.find((x) => x.n === 2002 && x.kind === "engine" && x.model === "ZN390").genset, "CC15X");
+  assert.equal(recs.find((x) => x.n === 2002 && x.kind === "engine" && x.model === "ZN485").genset, "CC15M");
+});
+
 test("ca âm: nguồn đổi chữ dòng thì ngoại lệ tự hết (không dòng nào khớp → số đọc như cũ)", () => {
   const edited = JSON.parse(JSON.stringify(sup));
   for (const t of edited.specTables) if (t.n === 2002) t.rows = (t.rows || []).map((x) => x.replace("| 发动机 | 柴油机型号 | ZN390", "| 发动机 | 柴油机型号 | ZN390 |"));
