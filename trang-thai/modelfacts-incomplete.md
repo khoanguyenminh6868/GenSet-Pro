@@ -1,7 +1,7 @@
-# modelfacts-incomplete (phiên con) — cập nhật 2026-12-07 14:20Z
-- XONG. PR NHÁP #1330, nhánh `modelfacts-incomplete`, đầu acb685b1 (mã e9b7c9e9 + gộp main 9210f6b1, không xung đột). Không merge.
-- `usableSuppliers` lọc `status === "incomplete"` ở modelFacts, candidates, catalogMd, check, makerAltsOf, keepFound, prep (`use`).
-- Test ca 7 / 8 `suppliers/modelfacts-incomplete.test.mjs`: main đỏ 2 ca, nhánh xanh. Test toàn bộ 2.350 qua; CI XANH trên acb685b1 (14:20Z), mergeable.
-- Đo top 30 gốc 04758fe9 ↔ nhánh: cờ STD_ENGINE 0 và 1 đều 0 lượt đổi (kết quả giống từng byte).
-- config-bot.mjs thuộc READERS → SAU MERGE PHẢI ĐĂNG LẠI bản chuẩn (supplier-publish tự chạy khi push main đổi tệp này).
-- Báo cáo `nghiem-thu/modelfacts-incomplete.md` (+ `.tsv`). Chờ Khoa: không. Bị chặn: không.
+# modelfacts-incomplete (phiên con) — cập nhật 2026-12-07 16:25Z
+- XONG VÒNG 2 (sửa S1 của soát #1330). PR NHÁP #1330, nhánh `modelfacts-incomplete`, đầu 6c2f96dd (gộp main fd86da63 có #1324, không xung đột). Không merge.
+- S1: `candidates` tính dung tích từ bore × stroke khi mục dung tích bản chuẩn có phiếu rỗng (mọi ids ngoài lượt), như cờ tắt.
+- Test `modelfacts-incomplete.test.mjs` 8 ca (+S1, +3 ca biên); trên mã vòng 1 S1 đỏ. Test toàn bộ 2.383 qua / 0 đỏ.
+- Đo top 30 cờ STD_ENGINE=1 gốc fd86da63 ↔ nhánh: 0 lượt đổi, giống từng byte (995 lượt).
+- CI trên 6c2f96dd: đang chạy lúc ghi (xem PR). Sau merge PHẢI đăng lại bản chuẩn (READERS; supplier-publish tự chạy).
+- Báo cáo `nghiem-thu/modelfacts-incomplete.md`. Chờ Khoa: không. Bị chặn: không.
