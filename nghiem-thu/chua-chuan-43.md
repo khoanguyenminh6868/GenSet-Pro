@@ -20,7 +20,7 @@
 - **Test**: `node --test suppliers/*.test.mjs` 2.331, 0 fail sau khi sửa 2 test cũ khẳng định "Supercharged non-intercooled" chưa chuẩn
   (`chuan-hoa-329.test.mjs`, `spec-enum-quy.test.mjs`; thêm khẳng định "Supercharged" trơn vẫn null); test mới `suppliers/chua-chuan-43.test.mjs` 6 / 6
   (ca âm: NCC / n / nhãn / thiếu dòng "(KW)" / `unitMissing` → không áp; tecgen nguồn đổi 41 → đọc như cũ); `web/test` 238 / 0; verify 0 lỗi;
-  quality --check không xấu đi. CI: đang chạy lúc ghi báo cáo.
+  quality --check không xấu đi. CI #1322 xanh (server, suppliers, web, spec-diff) trên đầu nhánh.
 - **Ảnh hưởng điểm**: P1 / A3 / I1 chỉ ở bản chuẩn (`candidates` / `modelFacts` không đọc). tecgen đổi `power` của bản ghi danh mục (đường cũ) →
   có thể đổi dòng gói ~30–40 kVA dùng Y4105D / TGI184S30 của tecgen (mất standby kVA) — điều phối đo top 30.
 - **Câu cần Khoa**: không có câu mới. (Còn để lại theo chua-chuan-95: P2 beidou 17, P3 ettes 4, P4 hanyang 1, G1 legapower 26, G2 1, A1 aosif 2, A2 1 = 52.)
