@@ -22,6 +22,8 @@ Khoa 07/12/2026 ("làm 4", điều tra IB2600601829 — `nghiem-thu/dieu-tra-IB2
   - **3 lượt — do số sai 6M31G1000/5 (12), đã bỏ ở cd4ec0bc:** cgm 6M31G1000/5 ra ở IB2400027592, vào ở IB2600438484 và IB2600472762. Bỏ số 12 thì khoá mượn lại số 6 của khoá `^` như main.
   - **4 lượt — do số sai 8M21G660/5 (6):** kaihua 8M21G660/5 vào ở IB2200083057, IB2300092659, IB2500474803; ade 8M21G660/5 vào ở IB2400453053. Main loại các dòng này; số 6 của green-power mâu thuẫn số 8 của Baudouin nên dòng không còn bị loại. Hết sau `dropspec` 8M21 nếu Khoa duyệt.
 
-PR đụng dữ liệu danh mục → để nháp, chờ điều phối soát. Sau khi có quyết định về 8M21 cần đo lại top 30 trên đầu nhánh.
+- **Đo lại trên đầu nhánh cd4ec0bc** (cùng bidhist, cùng main fd86da63): 920 giống hệt, 48 chỉ đổi thứ tự, **27 có dòng ra / vào** — đúng 30 lượt trên trừ 3 lượt 6M31G1000/5. So 594ec588 ↔ cd4ec0bc: chỉ 3 lượt đó đổi (cgm 6M31G1000/5 về như main), 990 giống hệt, 2 chỉ đổi thứ tự. Còn lại: 17 (+8 điểm), 6 (loại đúng theo xi lanh), 4 (8M21G660/5, chờ Khoa).
+
+PR đụng dữ liệu danh mục → để nháp, chờ điều phối soát. Nếu Khoa duyệt 8M21 thì 4 lượt cuối hết, cần đo lại lần nữa.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
