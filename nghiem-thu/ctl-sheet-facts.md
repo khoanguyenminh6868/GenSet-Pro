@@ -1,7 +1,8 @@
 # ctl-sheet-facts: controllerSheetFacts gắn dòng tờ BĐK đúng model (07/12/2026)
 
 ## Tóm tắt (30 dòng đầu)
-- **Kết luận:** đã sửa gốc ở `controllerSheetFacts` + `ctlNames` (`suppliers/config-bot.mjs`), theo duyệt của Khoa ngày 07/12. PR nháp **#1324**, nhánh `ctl-sheet-facts` (từ main `a6a01959`), đầu nhánh **`83060918cc2637c1ea4a6dfba14ca9d94a4f8a9d`**. Chưa merge.
+- **Kết luận:** đã sửa gốc ở `controllerSheetFacts` + `ctlNames` (`suppliers/config-bot.mjs`), theo duyệt của Khoa ngày 07/12. PR nháp **#1324**, nhánh `ctl-sheet-facts` (từ main `a6a01959`), đầu nhánh **`d9b8da10b8806ccf0dd9e6420b7f39266ece4273`** (đã gộp main `dea3adde` có #1321). Chưa merge.
+  - **Đo lại so với main mới `dea3adde`:** bản chuẩn 0 mất, thêm 165 (EASYGEN3200 14 trường ngoài 9 protections #1321 đã cho, HGM9610 62, HGM7120N 65, HGM410 19, DSE6120 MKIII 5; alarms HGM6100U nay #1321 đã có), đổi nguồn 6; 165/165 trùng model anh em. Test toàn bộ 2.341 pass / 0 fail. Một test của #1321 (`bdk-bo-doc-c.test.mjs`: "EASYGEN3200 chỉ có protections") ghi giới hạn cũ mà việc này sửa: đổi thành "cùng bộ trường như EASYGEN3100". Số liệu bên dưới là so với `a6a01959`.
 - **Gốc lỗi:** dòng nào bắt đầu bằng mã model là mở một "mục" riêng của model đó, và mục này **không bao giờ đóng**:
   - "HGM9620)" (đuôi của "(unavailable for HGM9620)") mở mục HGM9620 từ dòng 297 tới dòng 797, nên HGM9610 mất 458 dòng, trong đó có cả mục cảnh báo và mục dừng máy.
   - "HGM7110N, especially …" (nửa sau câu mô tả HGM7120N) khiến HGM7120N mất 413 dòng.
@@ -30,7 +31,7 @@
    - Hệ quả: DSE6020 MKII / DSE4620 / DSE7220 thiếu các chức năng đó. Đồng thời dòng "MAINS (UTILITY) … ONLY" bị gắn cho model không có lưới.
    - **Đề xuất:** làm việc riêng. Đề mục chữ HOA không đánh số ("MAXIMUM STANDBY CURRENT", "OUTPUTS") đóng mục, kèm soát tay từng dòng, vì hai cột lẫn nhau nên luật nào cũng chỉ gần đúng.
 2. **HGM6100U "HGM6110UC/6120UC is taken as an example":** dòng ghi tên bản UC vẫn chỉ gắn cho UC. PR #1321 (`SHARED_ALARM_SHEETS`) đã lo phần alarms. **Đề xuất:** giữ như hiện tại.
-3. **Quan hệ với PR #1321:** ngoại lệ woodward 1003 của #1321 trở nên thừa sau PR này (cùng giá trị, khử trùng theo giá trị). Hai PR không đụng cùng tệp mã. **Đề xuất:** merge cả hai, rồi bỏ ngoại lệ woodward ở một PR dọn sau.
+3. **Quan hệ với PR #1321:** ngoại lệ woodward 1003 của #1321 trở nên thừa sau PR này (cùng giá trị, khử trùng theo giá trị). #1321 đã merge; nhánh này đã gộp main và sửa test của #1321 như trên. **Đề xuất:** bỏ ngoại lệ woodward ở một PR dọn sau.
 
 ## 1. Luật (mã: `numHead`, `carried`, nhánh đề mục trong `controllerSheetFacts`)
 - `numHead`: dòng (bỏ dấu "|") có dạng `số[.số…] CHỮ HOA…`, không có chữ thường, chữ đầu gồm ≥2 chữ cái, tổng ≥4 chữ cái. Dạng dính như "4.3AUTOMATIC" chỉ nhận khi số có dấu chấm. Không nhận dòng bảng ("| 42 | Mains Voltage L2", "| 60 | AIN8") hay giá trị ("15 V - 333 V AC (L-N)"). Bản thử đầu nhận nhầm dòng giá trị này và làm đổi cả khối DSE7210/20, nên đã siết lại; bản cuối không đổi gì ở DSE7210/20.
