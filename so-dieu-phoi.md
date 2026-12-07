@@ -4,15 +4,14 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 21:00Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 21:35Z UTC)
 
-main = e4da5074 (#1345 DSE hai cột; #1338 việc C bước 1, #1342, #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Publish 67ef74bb thành công. Bot máy KHÔNG chạy (không tự bật).
+main = a111470c (#1340 CIL. green-power; #1345 DSE hai cột, #1338 C bước 1, #1342, #1333, #1344, #1329 cờ STD BẬT, #1330, #1336). Bot máy KHÔNG chạy (không tự bật).
 
 PR / VIỆC MỞ:
-- #1340 CIL. green-power: soát lần 2 ĐẠT; đo 02a3437d 23 lượt, giải thích hết → update-branch, CI → merge (bản gộp cuối chưa đo riêng). #1337 sau cùng.
-- #1339 danh sách trắng (74df3f76, probe 0 sai) → soát lần 4 `session_011tAj4QCEJ9CDpm6wLbRjxL`.
-- #1343 GP-CGM (96cf6a95): đo lại + soát phần sửa `session_011tAj4NAXJcSU4WPzEr5ksX` → merge. Có thể xung đột dữ liệu green-power với #1340 → update-branch sau khi #1340 merge.
-- #1346 việc C bước 2 (`session_011tAj4QEhP9UmcMPuyxdvRf`), #1347 B4 "Tên khác" (`session_011tAj4RT2pJqcr8RJ16nwBn`): báo cáo xong → giao soát.
+- #1343 GP-CGM: đo lại MERGE ĐƯỢC (do-1343-lan2.md: 267 lượt, 1.134 đúng, 2 nghi sai = DP158CC chờ Khoa) → update-branch c0668eac (gộp #1340), chờ CI → merge (bản gộp cuối chưa đo riêng). Tác giả phiên máy genset-pro-40.
+- #1339: soát lần 4 còn 1 lớp (khoảng A > B) → phiên điều tra sửa 1 dòng → soát lần 5 → merge. #1337 sau cùng.
+- #1346 C bước 2 + #1347 B4: soát `session_011tAj4Nzu9L67E2FmPSLLNy` → merge. Tác giả `…QEhP9UmcMPuyxdvRf` / `…RT2pJqcr8RJ16nwBn`.
 - Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 30 phút.
