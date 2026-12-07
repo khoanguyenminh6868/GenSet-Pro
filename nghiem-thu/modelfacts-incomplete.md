@@ -16,7 +16,7 @@
   bản chuẩn có phiếu rỗng (suy ra từ kết quả 0 đổi + mã; không đếm riêng số ca phiếu rỗng).
 - Vòng 1 (giữ nguyên): `usableSuppliers` lọc ở `modelFacts`, `candidates`, `catalogMd`, `check`, `makerAltsOf`, `keepFound`, `prep` (`use`);
   đo cờ 0 / 1 gốc 04758fe9 ↔ e9b7c9e9: 0 đổi, giống từng byte (chi tiết dưới).
-- Test toàn bộ trên 6c2f96dd: `node --test suppliers/*.test.mjs` 2.383 qua / 0 đỏ / 2 bỏ qua; `web/test/spec-norm.test.mjs` 207/207. CI: xem trang-thai.
+- Test toàn bộ trên 6c2f96dd: `node --test suppliers/*.test.mjs` 2.383 qua / 0 đỏ / 2 bỏ qua; `web/test/spec-norm.test.mjs` 207/207. CI xanh trên 6c2f96dd (suppliers, server).
 - **Dấu bản chuẩn: CẦN ĐĂNG LẠI sau merge** (`config-bot.mjs` thuộc `READERS`; `supplier-publish.yml` tự chạy khi push main đổi tệp này).
   Nội dung bản chuẩn không đổi (`spec-standard.mjs` lọc incomplete trước `modelFacts`; `candidates` không dựng bản chuẩn).
 - **Câu cần Khoa quyết: không** (điều phối đã chọn (a) của soát #1330: thêm S1 vào #1330). Đề xuất: điều phối soát lại rồi merge.
