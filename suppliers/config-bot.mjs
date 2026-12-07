@@ -2773,6 +2773,71 @@ export function oneSourceChecks(c) {
   }
   return c;
 }
+// ---------- Số của NCC khác qua bản chuẩn (cham-so-ncc-khac, Khoa 07/12/2026 "làm 3") ----------
+// Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi (không câu trích): bản chuẩn (cờ GENBID_STD_ENGINE; prep ghi
+// std-other.json, checkDir chép phần của các cấu hình vào result.stdOther) có số của CÙNG model do NCC khác ghi → ghi số + NCC vào
+// ghi chú. Khoa: "ghi 'theo NCC khác, cần xác nhận' (không tính đạt)": mọi số NCC khác ghi đều khớp yêu cầu (so được: yêu cầu là
+// MỘT số trơn, mục có số, đúng đơn vị) → "cần xác nhận" (document: NCC của cấu hình gửi datasheet); khác yêu cầu / không so được /
+// nhiều số → giữ "chưa rõ" + ghi chú. Không bao giờ "đạt" / "không đạt". Chạy lại check: stdOtherRelease gỡ trước (lũy đẳng).
+const STD_OTHER_FIELD = { engine_power: "power_kwm", cylinders: "cylinders", bore_stroke: "bore_stroke", displacement: "displacement", compression: "compression",
+  engine_type: "engine_type", aspiration: "aspiration", governor: "governor", fuel_system: "fuel_system", cooling: "cooling", starting: "starting",
+  coolant_capacity: "coolant_capacity", oil_capacity: "oil_capacity", speed: "speed" };
+const STD_OTHER_MARK = "Code ghi: bản chuẩn có số của NCC khác cùng model";
+const STD_OTHER_RE = /\s*Code ghi: bản chuẩn có số của NCC khác cùng model[^]*?(?:cần NCC của cấu hình xác nhận|chưa tính là đạt)\./g;
+export function stdOtherRelease(x) {
+  if (!x?.stdOther) return;
+  if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; }
+  delete x.stdOther;
+  const n = String(x.note ?? "").replace(STD_OTHER_RE, "").trim(); delete x.note; if (n) x.note = n;
+}
+const STD_UNIT_VI = { rpm: "v/p" };
+function stdOtherFmt(it) {
+  const v = it.value;
+  let s;
+  if (v && typeof v === "object" && !Array.isArray(v)) s = v.kwm != null ? `${v.kwm} kWm${v.rpm ? ` ở ${v.rpm} v/p` : ""}${v.rating ? ` (${v.rating})` : ""}` : v.min != null ? `${v.min}-${v.max}${it.unit ? ` ${it.unit}` : ""}` : JSON.stringify(v);
+  else s = `${Array.isArray(v) ? v.join(" / ") : v}${it.unit ? ` ${STD_UNIT_VI[it.unit] || it.unit}` : ""}`;
+  if (it.missing?.includes("unit")) s += " (nguồn không ghi đơn vị)";
+  return s;
+}
+// Một mục ↔ yêu cầu: true khớp, false khác, null không so được. Yêu cầu phải là MỘT số trơn (không ≥ ≤ > < ±, tối thiểu / tối đa,
+// khoảng, "a-b"); mục phải là số (không thiếu đơn vị / số), đúng đơn vị của trường.
+const STD_REQ_CMP = /[≥≤<>±]|t[ốo]i\s*(thi[ểe]u|[đd]a)|kh[ôo]ng\s*(nh[ỏo]|l[ớo]n|d[ưư][ớo]i|qu[áa]|v[ưư][ợo]t|th[ấa]p|cao)|tr[ởo]\s*l[êe]n|kho[ảa]ng|đ[ếe]n|\bmin|\bmax|\d\s*[-–]\s*\d/i;
+const reqNums = (s) => [...String(s ?? "").matchAll(/\d+(?:[.,]\d+)?/g)].map((m) => Number(m[0].replace(",", ".")));
+function stdOtherCmp(field, req, it) {
+  if (STD_REQ_CMP.test(req) || it.missing?.length) return null;
+  const want = reqNums(req), v = it.value;
+  if (field === "speed" || field === "cylinders") return want.length === 1 && typeof v === "number" ? v === want[0] : null;
+  if (field === "compression") return want.length >= 1 && want.length <= 2 && typeof v === "number" ? sameCompr(v, want[0]) : null;
+  if (field === "displacement" || field === "oil_capacity" || field === "coolant_capacity") {
+    if (want.length !== 1 || typeof v !== "number" || it.unit !== "L" || !/(^|[^\p{L}])(l|lít|lit|litre|liter)(?!\p{L})/iu.test(req)) return null;
+    return v === want[0] || roundCompat(v, want[0]);
+  }
+  if (field === "bore_stroke") {
+    const got = reqNums(v);
+    return want.length === 2 && got.length === 2 && it.unit === "mm" ? got[0] === want[0] && got[1] === want[1] : null;
+  }
+  return null;
+}
+export function stdOtherChecks(c, reqs, other) {
+  const key = c.engine?.model ? CAT.keyOf(c.engine.model) : null, data = key && other ? other[key] : null;
+  if (!data) return c;
+  const codeOfItem = new Map((reqs || []).map((r) => [norm(r.item || ""), r.code]));
+  const own = new Set((c.suppliers || []).map((s) => s.supplierId));
+  for (const x of c.checks || []) {
+    if (x.part !== "engine" || x.status !== "unclear" || x.parts?.length || x.unverified || x.conflict || x.version || x.byCode || x.sourceQuote) continue;
+    const field = STD_OTHER_FIELD[x.code || codeOfItem.get(norm(x.item || ""))], list = field ? data[field] : null;
+    if (!list?.length) continue;
+    const cmp = list.map((it) => stdOtherCmp(field, x.requirement || "", it));
+    const agree = cmp.every((r) => r === true), differ = cmp.every((r) => r === false);
+    const vals = list.map((it) => `${stdOtherFmt(it)} (${it.ids.map((id) => (own.has(id) ? `${id}, NCC của cấu hình` : id)).join(", ")})`).join("; ");
+    const tail = agree ? "khớp yêu cầu HSMT; cần NCC của cấu hình xác nhận." : differ ? "KHÁC yêu cầu HSMT; chưa tính là đạt." : "nguồn của cấu hình không ghi; cần NCC của cấu hình xác nhận.";
+    const note = [String(x.note || "").replace(STD_OTHER_RE, "").trim(), `${STD_OTHER_MARK} ${c.engine.model}: ${vals}; ${tail}`].filter(Boolean).join(" ");
+    delete x.note; x.note = note;
+    x.stdOther = { field, agree };
+    if (agree) { x.status = "confirm"; x.confirm = "document"; }
+  }
+  return c;
+}
 export function catalogMd(cat, cap, hints, opts = {}) {
   const facts = opts.facts || modelFacts(cat, opts.suppliers || []), { top, all } = candidates(cat, cap, hints, { ...opts, facts });
   const sup = new Map((opts.suppliers || []).map((s) => [s.id, s])), shown = new Set(), headers = new Map(), sheetShown = new Map();
@@ -3235,6 +3300,14 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const catFiles = writeForRead(dir, "catalog.md", md + (negMd ? "\n\n" + negMd : "") + "\n\n" + suppliersMd(all.filter((s) => shown.has(s.id))));
   const lookFiles = ctlLookup ? writeForRead(dir, "ctl-lookup.md", ctlLookup) : [];
   fs.writeFileSync(path.join(dir, "models.json"), JSON.stringify(runList), "utf8");
+  // Số của NCC khác trong bản chuẩn cho bước chấm (cham-so-ncc-khac, Khoa 07/12/2026): chỉ khi lượt dùng bản chuẩn (cờ BẬT, cổng
+  // thông); mọi động cơ của danh mục lượt (agent có thể chọn động cơ ngoài top). checkDir chép phần của các cấu hình vào kết quả.
+  const stdOther = SE.otherOf(std);
+  if (stdOther) {
+    const o = {};
+    for (const e of cat.engines || []) if (stdOther.has(e.key)) o[e.key] = stdOther.get(e.key);
+    fs.writeFileSync(path.join(dir, "std-other.json"), JSON.stringify(o), "utf8");
+  }
   if (ctlMd) fs.writeFileSync(path.join(dir, "controllers.md"), ctlMd, "utf8");
   // Lets the agent run `check --dir .` itself, offline, instead of reading this script to check by hand.
   fs.writeFileSync(path.join(dir, "suppliers.json"), JSON.stringify(all), "utf8");
@@ -3531,7 +3604,7 @@ export function webInBand(p, cap) {
 }
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null }) {
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null }) {
   const problems = [], H = norm(hsmtText);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
   const inHsmt = (q) => !!q && H.includes(norm(q));
@@ -4090,6 +4163,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     for (const x of c.checks) {
       // A check held for a one-source value by an earlier check of this result: the agent's met / not met again.
       oneSourceRelease(x);
+      // Số của NCC khác (stdOtherChecks) do lượt check trước ghi: gỡ, chấm lại từ đầu.
+      stdOtherRelease(x);
       // "confirm" is the code's (confirmChecks below), never the agent's: one written by the agent, or by an earlier check
       // of this result, is "unclear" again until confirmChecks decides.
       if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; if (x.licensed) { delete x.licensed; delete x.licensedNote; delete x.ask; } }
@@ -4337,6 +4412,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [] });
     // Last of all: a met / not met resting on a one-source value is "cần xác nhận" (Khoa 24/11/2026: never met).
     oneSourceChecks(c);
+    // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
+    stdOtherChecks(c, result.requirements || [], stdOther || result.stdOther || null);
     if (!c.suppliers.length) c.gaps = [...(c.gaps || []), "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này."];
   }
   clarifyOf(result, hsmtText, combo, problems, { scan: !sized });
@@ -4418,6 +4495,15 @@ function checkDir(dir, suppliers, added = [], origin) {
   const readWeb = (f) => { const p = path.join(dir, f); return p.startsWith(path.join(dir, "web")) && fs.existsSync(p) ? fs.readFileSync(p, "utf8") : null; };
   const hsmtText = fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8");
   const given = (result.configs || []).map((c) => ({ rank: c.rank, key: cfgKey(c), name: cfgName(c) }));
+  // Số của NCC khác (prep ghi std-other.json khi lượt dùng bản chuẩn): giữ trong kết quả đúng phần các động cơ của cấu hình, để mọi
+  // lần check sau (keepFound, Tìm NCC, restoreWeb) chấm lại y vậy. Không có tệp (lượt đường cũ): kết quả không mang.
+  delete result.stdOther;
+  const sop = path.join(dir, "std-other.json");
+  if (fs.existsSync(sop)) {
+    const all = JSON.parse(fs.readFileSync(sop, "utf8")), o = {};
+    for (const c of result.configs || []) { const k = c.engine?.model ? CAT.keyOf(c.engine.model) : null; if (k && all[k]) o[k] = all[k]; }
+    if (Object.keys(o).length) result.stdOther = o;
+  }
   const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null });
   rankConfigs(out.result);
   noteDropped(given, out.result, out.problems);
@@ -7454,7 +7540,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin }) {
     sub.configs.push({ ...JSON.parse(JSON.stringify(c)), checks: stripAgentCodeFlags(g.checks),...(g.controller?.model ? { controller: g.controller } : {}) });
   }
   if (!sub.configs.length) return { checked: 0, problems: 0 };
-  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis });
+  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis, stdOther: result.stdOther || null });
   let checked = 0;
   for (const c of done.configs) {
     const old = byRank.get(c.rank);
@@ -7565,7 +7651,7 @@ export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText
   if (keep.length || webKeep.length) {
     const all = [...keep, ...webKeep], web = new Set(webKeep.map((x) => x.rank));
     const sub = { requirements: JSON.parse(JSON.stringify(result.requirements || [])), configs: all };
-    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap });
+    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap, stdOther: result.stdOther || null });
     for (const k of all) if (!done.configs.some((c) => c.rank === k.rank)) out.dropped.push(`cấu hình ${k.engine.model}: bị bỏ khi kiểm lại theo luật của lượt này`);
     for (const c of done.configs) {
       if (web.has(c.rank)) {

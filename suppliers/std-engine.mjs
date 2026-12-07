@@ -34,10 +34,32 @@ export function engineStd(fields) {
 }
 // docs [{ key, fields }] (doc spec_std phần engine) → Map khoá động cơ → engineStd.
 export function indexOf(docs) {
-  const m = new Map();
-  for (const d of docs || []) if (d && typeof d.key === "string") m.set(d.key, engineStd(d.fields));
+  const m = new Map(), other = new Map();
+  for (const d of docs || []) {
+    if (!d || typeof d.key !== "string") continue;
+    m.set(d.key, engineStd(d.fields));
+    const o = otherFields(d.fields);
+    if (o) other.set(d.key, o);
+  }
+  OTHER.set(m, other);
   return m;
 }
+// Số của NCC khác cho bước CHẤM (cham-so-ncc-khac, Khoa 07/12/2026 "làm 3": check "chưa rõ" mà nguồn của cấu hình không ghi thì
+// ghi số bản chuẩn kèm NCC ghi, "theo NCC khác, cần xác nhận", không bao giờ "đạt"). Trường động cơ có mã yêu cầu (`req` của
+// spec-fields.json). Giữ ở bảng phụ (OTHER, theo Map) để Map `std` của candidates y như trước. Giá trị một nguồn internet và mục
+// không có `ids` (không biết NCC nào ghi) bị bỏ.
+export const CHECK_FIELDS = ["power_kwm", "engine_type", "aspiration", "governor", "fuel_system", "cooling", "starting", "coolant_capacity", "oil_capacity", "speed", "bore_stroke"];
+const OTHER = new WeakMap();
+function otherFields(fields) {
+  const out = {};
+  for (const k of [...FIELDS, ...CHECK_FIELDS]) {
+    const list = noOne(fields?.[k]).filter((it) => Array.isArray(it.ids) && it.ids.length);
+    if (list.length) out[k] = list.map(({ value, unit, cond, missing, ids, raw }) => ({ value, ...(unit ? { unit } : {}), ...(cond ? { cond } : {}), ...(missing?.length ? { missing } : {}), ids, ...(raw != null ? { raw } : {}) }));
+  }
+  return Object.keys(out).length ? out : null;
+}
+// Map `std` (indexOf / localSource / remoteSource) → Map khoá động cơ → { trường: [mục] } cho bước chấm; null khi không có.
+export const otherOf = (std) => (std ? OTHER.get(std) || null : null);
 
 // ---------- Nguồn (có thể thay) ----------
 // Dựng tại chỗ trong tiến trình bằng spec-standard.mjs của CÙNG checkout (đo / thử; không mạng).
@@ -50,9 +72,10 @@ export async function localSource(suppliers, opts = {}) {
 // `sup=1` → `ids`; `vote=1` → `copy` / `geoBad` / `geoOk` (K2). Bộ đệm trên máy theo dấu (commit + at của meta:current): cùng
 // dấu thì không tải lại (Supabase egress).
 export const PAGE = 1000;
-export const QUERY = `kind=specstd&part=engine&fields=${FIELDS.join(",")}&sup=1&vote=1`;
+export const QUERY = `kind=specstd&part=engine&fields=${[...FIELDS, ...CHECK_FIELDS].join(",")}&sup=1&vote=1`;
 export async function remoteSource(get, { cacheFile = null, stamp = null } = {}) {
-  const tag = stamp && stamp.at ? `${stamp.commit || ""}|${stamp.at}|vote` : null;
+  // "|other": bộ đệm của bản trước (chỉ 3 nhóm) không dùng lại sau khi thêm CHECK_FIELDS.
+  const tag = stamp && stamp.at ? `${stamp.commit || ""}|${stamp.at}|vote|other` : null;
   if (cacheFile && tag) {
     try { const c = JSON.parse(fs.readFileSync(cacheFile, "utf8")); if (c.tag === tag && Array.isArray(c.docs)) return indexOf(c.docs); } catch {}
   }
