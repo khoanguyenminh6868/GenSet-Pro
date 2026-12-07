@@ -4,6 +4,8 @@
 // (2) Mục của một số model kết thúc ở tiêu đề đánh số của manual ("4.3 AUTOMATIC START/STOP OPERATION"); tiêu đề đánh số nêu
 //     model ("5.6.2 HGM9610 SWITCH CONTROL PROCEDURES") mở mục của model đó tới tiêu đề đánh số cùng / cao cấp hơn.
 // (3) "HGM9620)" (đuôi "(unavailable for HGM9620)") không mở mục; "HGM7110N, especially …" nối câu "HGM7120N: … based on" là của HGM7120N.
+// (4) Soát #1324 (điều phối 07/12): mục đánh số có nhãn model ("1) HGM420: …", "| 1) | HGM6120UC, …") giữ model tới mục kế; mục mới
+//     ("| c) | …") không nối dòng trước; "NOTE: HGM9610 has no …" bỏ HGM9610 khỏi dòng ngay trước.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -100,4 +102,31 @@ test("DSE: tờ hai cột không đổi (đề mục 'DSEnnnn …' không đánh
   const f = facts("deep-sea-electronics", 1001);
   assert.ok(has(f, "DSE7320MKII", /^Features$/) && !has(f, "DSE7310MKII", /^Features$/));
   assert.ok(has(f, "DSE7310MKII", /^\| Number \| DSE7310 MKII: 1$/) && !has(f, "DSE7320MKII", /^\| Number \| DSE7310 MKII: 1$/));
+});
+
+// Soát #1324 bảng B: 22 dòng (33 cặp) riêng của bản có lưới không gắn cho bản không lưới.
+const SOAT_B = [
+  ["smartgen", 1006, ["HGM9610"], [334, 344, 504, 505, 529, 530]],
+  ["smartgen", 1010, ["HGM410"], [211, 212, 238, 259, 260]],
+  ["smartgen", 1002, ["HGM6110U", "HGM6110UC"], [196, 219, 233, 234, 235, 236, 237, 238, 239, 240, 241]],
+];
+test("soát #1324: dòng lưới của mục '1) HGM420: …' / '1. HGM9620: …' / '1) HGM6120UC, …' không thuộc bản không lưới", () => {
+  for (const [id, n, bad, rows] of SOAT_B) {
+    const s = sup(id), t = s.specTables.find((x) => x.n === n && /ata/.test(x.title || "")), f = C.controllerSheetFacts(s, t);
+    for (const r of rows) {
+      const ms = f.filter((x) => x.f.line === t.rows[r]).map((x) => x.model);
+      assert.ok(ms.length, `${id} ${n}:${r} không còn model nào`);
+      for (const m of bad) assert.ok(!ms.includes(m), `${id} ${n}:${r} ${m}: ${t.rows[r]}`);
+    }
+  }
+});
+
+test("mục đánh số có nhãn model: giữ tới mục kế; mục chữ cái mới không nối dòng trước; NOTE 'has no' bỏ model khỏi dòng trước", () => {
+  const out = run("HGM7100N SERIES (HGM7110N/7120N)", [
+    "Auto Start Sequence,", "| a) | HGM7120N: When Mains is abnormal, it enters", "“mains abnormal delay”.", "When mains abnormal delay is over, it starts.",
+    "b) HGM7110N: It enters “start delay” as soon as “Remote Start” is active.", "| c) | Start Delay countdown is shown on LCD.",
+    "★Mains, including as below,", "NOTE: HGM7110N has no this page.", "★Load, including as below,",
+  ]);
+  assert.deepEqual(of(out, "HGM7110N"), ["Auto Start Sequence,", "b) HGM7110N: It enters “start delay” as soon as “Remote Start” is active.", "| c) | Start Delay countdown is shown on LCD.", "NOTE: HGM7110N has no this page.", "★Load, including as below,"]);
+  assert.deepEqual(of(out, "HGM7120N"), ["Auto Start Sequence,", "| a) | HGM7120N: When Mains is abnormal, it enters", "“mains abnormal delay”.", "When mains abnormal delay is over, it starts.", "| c) | Start Delay countdown is shown on LCD.", "★Mains, including as below,", "★Load, including as below,"]);
 });

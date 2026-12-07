@@ -890,7 +890,7 @@ export function controllerSheetFacts(s, t) {
   // HGM9610 / HGM7120N / HGM410 lost hundreds of their lines to the model named last. Now a numbered heading that names some
   // models of the sheet opens a section of those models down to the next numbered heading of the same or a higher level; a
   // section opened by an unnumbered heading ends at the next numbered heading. `level`: null = no section, 0 = unnumbered.
-  let scope = [...sheet], prev = scope, last = "", level = null;
+  let scope = [...sheet], prev = scope, last = "", level = null, item = null, lastOut = null;
   for (const [i, line] of t.rows.entries()) {
     const bare = line.replace(/^[|\s]+/, "");
     let names = keysOf(line);
@@ -903,7 +903,7 @@ export function controllerSheetFacts(s, t) {
         if (!f.length) continue;
         // Of those models only: the line neither opens a section nor goes back to all.
         for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
-        prev = f; last = bare;
+        prev = f; last = bare; lastOut = null;
         continue;
       }
     }
@@ -927,15 +927,33 @@ export function controllerSheetFacts(s, t) {
         const nx = String(t.rows[i + 1] || "").replace(/^[|\s]+/, "");
         const all2 = /^&/.test(nx) ? [...new Set([...names, ...keysOf(nx)])] : names;
         if (all2.length === sheet.size) { scope = prev = [...sheet]; level = null; } else { scope = prev = all2; level = 0; }
+        item = lastOut = null;
         continue;
       }
     }
     // A line that goes on with the sentence before it (it begins in lower case, or is a short piece after a line that
     // did not end the sentence: "... it | adds mains", "AC", "| monitoring ...") is of the same models as that line.
-    const goesOn = /^[a-z]/.test(bare) || (bare.length <= 15 && !/[.;:!?]$/.test(last));
-    const own = carried ? prev : names.length ? names : goesOn ? prev : scope;
+    // An item of a numbered list that names its models ("1) HGM420: when mains is abnormal …", "| 1. | HGM9620: When mains
+    // power …", "| 1) | HGM6120UC, Auto Mode is active …") is of those models down to the next item or heading, whatever case
+    // its lines begin with ("“Mains Abnormal Delay” and LCD …", "When mains abnormal delay is over …"): soát #1324 found 22
+    // such lines of the AMF model given to the model without mains once the never-ending sections were closed.
+    // A new item ("| c) | Start Delay countdown …" after "b) HGM7110N: …") does not go on with the line before, lower case or not.
+    const marker = bare.replace(/\s*\|\s*/g, " ").trim().match(/^\(?(?:\d{1,2}|[a-z])[.)]\s+(.*)$/);
+    const goesOn = !marker && (/^[a-z]/.test(bare) || (bare.length <= 15 && !/[.;:!?]$/.test(last)));
+    if (marker || lv || names.length === sheet.size) item = null;
+    if (marker && names.length && names.length < sheet.size) {
+      const l2 = CAT.controllersIn(marker[1])[0];
+      if (l2 && marker[1].indexOf(l2.text) === 0 && /^\s*[:,]/.test(marker[1].slice(l2.text.length))) item = names;
+    }
+    const own = carried ? prev : names.length ? names : item ? item : goesOn ? prev : scope;
+    // "NOTE: HGM9610 has no mains status screen." / "NOTE: HGM9610 has no this page." after "Status of genset, mains, and ATS." /
+    // "★Mains, including as below,": the line before is not of that model.
+    if (/^NOTE:/i.test(bare) && /\bhas no\b/i.test(bare) && names.length && names.length < sheet.size && lastOut) {
+      for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
+    }
+    const from = out.length;
     for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
-    prev = own; last = bare;
+    prev = own; last = bare; lastOut = { from, line };
   }
   return out;
 }
