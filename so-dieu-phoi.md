@@ -13,6 +13,8 @@ PR MỞ (phiên cloud):
 - #1336 GC400 (gốc 0f4da3f5, trước #1326): soát `session_011tAj4SYQJr5QqHWJzrPMeG` (gộp main thử). Phiên máy làm GC400 đã đóng lúc đang rebase / chạy test nền → nếu soát bảo cần gộp main thì giao phiên cloud gộp.
 - C chấm BĐK HSMT (sau #1319 + #1335): `session_011tAj4RV2P3Gjg37EYhSqFK` theo `nghiem-thu/ctl-hsmt-de-xuat.md` → PR + đo → soát.
 
+- Điều tra IB2600601829 nhiều điểm "chưa rõ" + cờ có cải thiện không (Khoa hỏi 07/12): `session_011tAj4Q9CzD2smDQYiFUAJK` chỉ đọc → trả lời Khoa.
+
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
 Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
@@ -31,6 +33,8 @@ PR MỞ (phiên cloud trừ khi ghi khác):
 - #1332 CI bỏ qua PHIEN-CON.md / CLAUDE.md (Khoa ok): diff đã xem đúng; job suppliers xanh → merge.
 - Nhãn nhóm "Thông số bộ điều khiển" (sau #1319): `session_011tAj4SCrKXntRN3Dzfi2co` → PR → xem → merge → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
 - GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` (đã nhắn làm tiếp 13:50Z) → PR nháp → soát.
+
+- Điều tra IB2600601829 nhiều điểm "chưa rõ" + cờ có cải thiện không (Khoa hỏi 07/12): `session_011tAj4Q9CzD2smDQYiFUAJK` chỉ đọc → trả lời Khoa.
 
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
@@ -53,6 +57,8 @@ PR MỞ (phiên cloud trừ khi ghi khác):
 - changchai n2002 công suất + tổ máy lệch cột: `session_011tAj4PZpYXznP3pCp6h95Q` (PR + đo).
 - CI bỏ qua PR chỉ sửa PHIEN-CON.md / CLAUDE.md (Khoa 07/12 ok): `session_011tAj4QK3acGwQ1f7edcu4U` → xem diff → merge.
 - GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` → PR nháp → soát.
+
+- Điều tra IB2600601829 nhiều điểm "chưa rõ" + cờ có cải thiện không (Khoa hỏi 07/12): `session_011tAj4Q9CzD2smDQYiFUAJK` chỉ đọc → trả lời Khoa.
 
 Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
 
