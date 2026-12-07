@@ -1,4 +1,23 @@
 # Sổ điều phối GenSet-Pro
+Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
+
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 13:55Z UTC)
+
+main = 9210f6b1 (07/12 merge: #1320, #1323, #1322, #1326 88210c62, #1327 bộ nhớ 0617bd2d, #1319 9210f6b1). Supplier publish 88210c62 thành công; kiểm sau 9210f6b1.
+
+PR MỞ (phiên cloud trừ khi ghi khác):
+- #1324 ctl-sheet-facts (đầu 6ab8c04a, đã sửa 33 cặp): soát lần 2 `session_011tAj4Nzx7M7Ck5g5vwtJey` + đo 24 `session_011tAj4PRvnTmfniAV8J2Eba` → merge + publish → PR bỏ ngoại lệ woodward #1321 (Khoa ok) → tờ DSE hai cột việc riêng (Khoa ok).
+- #1330 modelFacts bỏ NCC incomplete (Khoa ok): `session_011tAj4NQh6SJzuJWaJaygQs` đang đo (cờ 1: 0 đổi) → soát → merge TRƯỚC #1329.
+- #1329 cờ GENBID_STD_ENGINE mặc định BẬT (Khoa ok): `session_011tAj4NWdHT8kH2dMjUfQPf` đang đo cờ tắt → soát → merge sau #1330 → update-bot máy.
+- #1333 changchai n2002: `session_011tAj4PZpYXznP3pCp6h95Q` đang đo. Dùng nopower / dropgenset / dropspec (không gán lại tên tổ máy theo kVA — đề xuất "không", chờ Khoa) → soát → merge.
+- #1332 CI bỏ qua PHIEN-CON.md / CLAUDE.md (Khoa ok): diff đã xem đúng; job suppliers xanh → merge.
+- Nhãn nhóm "Thông số bộ điều khiển" (sau #1319): `session_011tAj4SCrKXntRN3Dzfi2co` → PR → xem → merge → C chấm BĐK HSMT (`nghiem-thu/ctl-hsmt-de-xuat.md`).
+- GC400 (máy Windows, bridge): `session_011tAj4QmbVaeK57gWGNZdWC` (đã nhắn làm tiếp 13:50Z) → PR nháp → soát.
+
+Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
+
+Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
+# Sổ điều phối GenSet-Pro
 
 Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi cổng duyệt. CHỈ ghi việc đang mở. Việc khép thì xoá dòng ở đây và thêm MỘT dòng (ngày, việc, PR, tệp nghiệm thu) vào cuối `so-dieu-phoi-da-khep.md`; số đo và chi tiết nằm trong `nghiem-thu\`. Quyết định của Khoa ghi vào bộ nhớ, bẫy code ghi vào `CLAUDE.md` của repo. Giữ tệp dưới ~5 KB. Không chèn nhật ký mỗi lần dò; chỉ SỬA mục TRẠNG THÁI HIỆN TẠI (thay, không cộng dồn); chi tiết lần dò ghi trong trang-thai/ hoặc nghiem-thu/.
 
