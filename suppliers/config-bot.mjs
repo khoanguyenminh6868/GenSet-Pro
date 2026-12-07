@@ -2811,13 +2811,18 @@ function stdOtherFmt(it) {
 }
 // Một mục ↔ yêu cầu: true khớp, false khác, null không so được. Yêu cầu phải là MỘT số trơn (không ≥ ≤ > < ±, tối thiểu / tối đa,
 // khoảng, "a-b"); mục phải là số (không thiếu đơn vị / số), đúng đơn vị của trường.
-// Soát #1339 (07/12/2026): cả "trên / dưới / lớn hơn / nhỏ hơn / hơn / ít nhất" (chữ trơn, ranh giới theo chữ cái) là yêu cầu so sánh → không so.
-const STD_REQ_CMP = /[≥≤<>±]|t[ốo]i\s*(thi[ểe]u|[đd]a)|kh[ôo]ng\s*(nh[ỏo]|l[ớo]n|d[ưư][ớo]i|qu[áa]|v[ưư][ợo]t|th[ấa]p|cao)|tr[ởo]\s*l[êe]n|kho[ảa]ng|đ[ếe]n|\bmin|\bmax|\d\s*[-–]\s*\d|(?<!\p{L})(tr[êe]n|d[ưu][ớo]i|h[ơo]n|[íi]t\s*nh[ấa]t)(?!\p{L})/iu;
-// Dấu chấm nghìn kiểu Việt ("1.500 v/p", "12.700 cc"): "a.bbb" (1–3 chữ số rồi từng nhóm đúng 3) là một số nguyên, không phải 1,5.
-const reqNums = (s) => [...String(s ?? "").normalize("NFC").matchAll(/\d{1,3}(?:\.\d{3})+(?![\d,])|\d+(?:[.,]\d+)?/g)].map((m) => Number(/^\d{1,3}(\.\d{3})+$/.test(m[0]) ? m[0].replace(/\./g, "") : m[0].replace(",", ".")));
+// Soát #1339 (07/12/2026): cả "trên / dưới / lớn hơn / nhỏ hơn / hơn / ít nhất / từ", "≈", "~" (chữ trơn, ranh giới theo chữ cái)
+// là yêu cầu so sánh / gần đúng → không so.
+const STD_REQ_CMP = /[≥≤<>±≈~]|t[ốo]i\s*(thi[ểe]u|[đd]a)|kh[ôo]ng\s*(nh[ỏo]|l[ớo]n|d[ưư][ớo]i|qu[áa]|v[ưư][ợo]t|th[ấa]p|cao)|tr[ởo]\s*l[êe]n|kho[ảa]ng|đ[ếe]n|\bmin|\bmax|\d\s*[-–]\s*\d|(?<!\p{L})(tr[êe]n|d[ưu][ớo]i|h[ơo]n|[íi]t\s*nh[ấa]t|t[ừu])(?!\p{L})/iu;
+// Số "a.bbb" / "a,bbb" (1–3 chữ số, rồi từng nhóm ĐÚNG 3 chữ số): mơ hồ giữa dấu nghìn (Việt "1.500", Anh "1,500") và thập phân.
+// `ints` (tốc độ, số xi lanh: luôn số nguyên) → đọc là nghìn; trường khác → NaN (không so).
+const AMB_NUM = /^\d{1,3}(?:[.,]\d{3})+$/;
+const reqNums = (s, ints = false) => [...String(s ?? "").normalize("NFC").matchAll(/\d+(?:[.,]\d+)*/g)]
+  .map((m) => (AMB_NUM.test(m[0]) ? (ints ? Number(m[0].replace(/[.,]/g, "")) : NaN) : /^\d+(?:[.,]\d+)?$/.test(m[0]) ? Number(m[0].replace(",", ".")) : NaN));
 function stdOtherCmp(field, req, it) {
   if (STD_REQ_CMP.test(String(req ?? "").normalize("NFC")) || it.missing?.length) return null;
-  const want = reqNums(req), v = it.value;
+  const want = reqNums(req, field === "speed" || field === "cylinders"), v = it.value;
+  if (want.some((n) => Number.isNaN(n))) return null;
   if (field === "speed" || field === "cylinders") return want.length === 1 && typeof v === "number" ? v === want[0] : null;
   if (field === "compression") return want.length >= 1 && want.length <= 2 && typeof v === "number" ? sameCompr(v, want[0]) : null;
   if (field === "displacement" || field === "oil_capacity" || field === "coolant_capacity") {
@@ -2826,7 +2831,7 @@ function stdOtherCmp(field, req, it) {
   }
   if (field === "bore_stroke") {
     const got = reqNums(v);
-    return want.length === 2 && got.length === 2 && it.unit === "mm" ? got[0] === want[0] && got[1] === want[1] : null;
+    return want.length === 2 && got.length === 2 && !got.some((n) => Number.isNaN(n)) && it.unit === "mm" ? got[0] === want[0] && got[1] === want[1] : null;
   }
   return null;
 }

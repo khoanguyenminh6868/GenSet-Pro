@@ -67,6 +67,25 @@ test("soát #1339: chữ so sánh trơn (trên / lớn hơn / ít nhất) không
   assert.match(sp.note, /khớp yêu cầu HSMT/);
 });
 
+test("soát #1339 lần 2: 1,500 rpm = 1500; ≈ / ~ / từ không so; số a.bbb / a,bbb ở trường lít không so", () => {
+  const O = { ...OTHER, "4M10G4D0": { oil_capacity: [{ value: 6, unit: "L", ids: ["powerpack"] }], cylinders: [{ value: 6, ids: ["powerpack"] }] } };
+  const R = [...REQS, { code: "cylinders", item: "Số xi lanh", requirement: "từ 4 xi lanh", part: "engine" }];
+  const sp = stdOtherChecks(cfg("6BTA5.9G5", [chk("Tốc độ quay", "1,500 rpm")]), REQS, OTHER).checks[0];
+  assert.equal(sp.status, "confirm");
+  for (const req of ["≈ 4,5 lít", "~4,5 lít", "4.500 L", "12.700 lít", "4,500 L"]) {
+    const x = stdOtherChecks(cfg("4M10G4D0", [chk("Dung tích dầu bôi trơn", req)]), REQS, O).checks[0];
+    assert.equal(x.status, "unclear", req);
+    assert.doesNotMatch(x.note, /khớp yêu cầu|KHÁC/, req);
+  }
+  const cyl = stdOtherChecks(cfg("4M10G4D0", [chk("Số xi lanh", "từ 4 xi lanh")]), R, O).checks[0];
+  assert.equal(cyl.status, "unclear");
+  assert.doesNotMatch(cyl.note, /KHÁC/);
+  // Vẫn so như trước: số trơn có phẩy thập phân, xi lanh cùng số.
+  assert.equal(stdOtherChecks(cfg("4M10G4D0", [chk("Dung tích dầu bôi trơn", "6,0 lít")]), REQS, O).checks[0].status, "confirm");
+  const c6 = stdOtherChecks(cfg("4M10G4D0", [chk("Số xi lanh", "6 xi lanh thẳng hàng")]), [...REQS, { code: "cylinders", item: "Số xi lanh", part: "engine" }], O).checks[0];
+  assert.equal(c6.status, "confirm");
+});
+
 test("không đụng: check có câu trích nguồn, check đạt / không đạt, nhóm, phần khác động cơ, model không có số", () => {
   const keep = [chk("Tốc độ quay", "1500 v/p", { sourceQuote: "| 1500 |" }), chk("Tốc độ quay", "1500 v/p", { status: "met" }),
     chk("Tốc độ quay", "1500 v/p", { parts: [{ item: "a", status: "unclear" }] }), chk("Tốc độ quay", "1500 v/p", { part: "genset" }),
