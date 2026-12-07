@@ -1,0 +1,37 @@
+model	truong	gia_tri	n	dong	ket_luan_soat	dong_nguon
+GC400	can	true	1005	25	dong-y dung	| • | Insulated J1939 and MTU MDEC CAN interface
+GC400	can	true	1005	40	dong-y dung	| • | CAN interface for ECU connection (J1939 and MTU MDEC)
+GC400	can	true	1005	42	dong-y dung	| • | Insulated CAN interface for PMCBUS application (LOAD–SHARING
+GC400	cellular_sms	true	1005	15	dong-y loai	GPRS/GPS tracking (GC400Link) is particularly suited for mobile or
+GC400	cellular_sms	true	1005	83	dong-y loai	• REWIND - GPRS/GSM/GPS device (SMS alarms and warnings)
+GC400	ecu_support	true	1005	25	dong-y dung	| • | Insulated J1939 and MTU MDEC CAN interface
+GC400	ecu_support	true	1005	40	dong-y dung	| • | CAN interface for ECU connection (J1939 and MTU MDEC)
+GC400	ecu_support	true	1005	69	dong-y dung	| • | Insulated CANBUS J1939 and MTU MDEC interface | • Recommended operating temperature -30°C to +70°C
+GC400	ecu_support	true	1005	78	dong-y loai	| • | Insulated CANBUS J1939 interface | • Safety built in conformity to EN61010-1
+GC400	ethernet	true	1005	28	dong-y dung	protocol, ethernet interface with MODBUS TCP protocol
+GC400	ethernet	true	1005	67	dong-y dung	| • | RJ45 Port as Ethernet interface TCP/IP
+GC400	event_log	126	1005	41	dong-y dung	| • | 126 events log
+GC400	front_ip	"IP65"	1005	71	dong-y dung	• Protection degree IP65 (gasket included)
+GC400	load_sharing	true	1005	34	dong-y dung	| • | Internal load-sharing
+GC400	load_sharing	true	1005	6	dong-y dung	and quickly, thanks to an internal load sharing and synchronizer.
+GC400	load_sharing	true	1005	70	dong-y dung	| • | Additional CANBUS (PMCBUS) for the load sharing | • Burn in at 50°C for 48h with test report for each controller
+GC400	mains_failure	true	1005	65	dong-y loai	AMF active, LCD lamp saving active)
+GC400	max_sets	16	1005	46	dong-y dung	| • | Up to 16 gensets connected together
+GC400	modbus_rtu	true	1005	27	dong-y dung	| • | USB, RS232 and insulated RS485 serial port with MODBUS RTU
+GC400	modbus_rtu	true	1005	66	dong-y dung	| • | RS485 Insulated serial port Modbus RTU | • Operating frequency 50Hz or 60Hz
+GC400	modbus_rtu	true	1005	75	dong-y loai	| • | RS232 serial port Modbus RTU
+GC400	modbus_rtu	true	1005	77	dong-y loai	| • | RS485 insulated serial port Modbus RTU | • EMC conforms to EN61326-1
+GC400	modbus_tcp	true	1005	28	dong-y dung	protocol, ethernet interface with MODBUS TCP protocol
+GC400	prot_earth_fault	true	1005	19	dong-y dung	| • | Additional current measurement for neutral or ground fault
+GC400	remote_start	true	1005	45	dong-y dung	| • | Remote start and stop
+GC400	rs232	true	1005	27	dong-y dung	| • | USB, RS232 and insulated RS485 serial port with MODBUS RTU
+GC400	rs232	true	1005	75	dong-y loai	| • | RS232 serial port Modbus RTU
+GC400	rs485	true	1005	27	dong-y dung	| • | USB, RS232 and insulated RS485 serial port with MODBUS RTU
+GC400	rs485	true	1005	66	dong-y dung	| • | RS485 Insulated serial port Modbus RTU | • Operating frequency 50Hz or 60Hz
+GC400	rs485	true	1005	77	dong-y loai	| • | RS485 insulated serial port Modbus RTU | • EMC conforms to EN61326-1
+GC400	snmp	true	1005	57	dong-y dung	| • | DHCP, DNS, NTP and SNMP support are available
+GC400	synchronising	true	1005	36	dong-y dung	| • | Internal synchronizer
+GC400	synchronising	true	1005	6	dong-y dung	and quickly, thanks to an internal load sharing and synchronizer.
+GC400	usb	true	1005	27	dong-y dung	| • | USB, RS232 and insulated RS485 serial port with MODBUS RTU
+GC400	usb	true	1005	62	dong-y dung	| • | USB port
+GC400	usb	true	1005	74	dong-y loai	| • | USB port | • Panel cut-out: 218 (W) x 159 (H) mm
