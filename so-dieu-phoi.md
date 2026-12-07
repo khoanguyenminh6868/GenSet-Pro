@@ -4,16 +4,16 @@ Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi c�
 
 Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (07/12/2026 22:10Z UTC)
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 22:40Z UTC)
 
-main = f3facece (#1347 B4, #1346 C bước 2 cờ GENBID_STD_CTL mặc định TẮT, #1343 GP-CGM, #1340, #1345, #1338, #1342, #1333, #1329 cờ STD BẬT, #1330, #1336). #1346 / #1347 merge liền nhau không update-branch → đã chạy CI + test-web trên main f3facece bằng workflow_dispatch: KIỂM KẾT QUẢ. Bot máy KHÔNG chạy (không tự bật). Hạn mức TUẦN của Claude báo gần chạm (allowed_warning): hạn chế mở phiên mới.
+main = 1a9e2a53 (#1337 bộ nhớ, #1339 chấm số NCC khác; trước: #1347, #1346, #1343, #1340, #1345, #1338, #1342, #1333, #1329, #1330, #1336). CI + test-web trên f3facece XANH; publish f3facece thành công. update-bot máy 1a9e2a53 xong; bot KHÔNG chạy (tác vụ Ready, không tự bật). Không còn PR mở. Hạn mức TUẦN của Claude gần chạm.
 
-PR / VIỆC MỞ:
-- #1339: soát lần 4 còn khoảng A > B → phiên điều tra đã sửa (9ed7950c) → soát lần 5 → merge. #1337 bộ nhớ sau cùng.
-- Trước khi bật GENBID_STD_CTL (soat-1346.md): sửa N1 (ngân sách chờ BĐK), N2 (sandbox chưa truyền GENBID_STD_CTL); deploy web + đăng lại dấu. Việc nhỏ, giao khi còn hạn mức.
-- Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/.
-- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: KHÔNG đóng (Khoa trực tiếp). Phiên máy genset-pro-40 (GP-CGM) xong.
-Lịch dò: send_later 30 phút.
+VIỆC MỞ:
+- Trước khi bật GENBID_STD_CTL (soat-1346.md): sửa N1 (ngân sách chờ BĐK), N2 (sandbox chưa truyền GENBID_STD_CTL); deploy web + đăng lại dấu. Chờ hạn mức / Khoa.
+- Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/ (hãng có hồ sơ trước).
+- PR sau #1343: bổ sung 19 ô trống (soat-1343.md).
+- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: mọi PR đã merge; KHÔNG đóng (Khoa trực tiếp).
+Lịch dò: send_later 90 phút (ít việc chạy).
 
 ## VIỆC MỞ KHÁC
 
