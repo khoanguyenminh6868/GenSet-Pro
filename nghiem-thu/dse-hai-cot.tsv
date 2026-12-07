@@ -1,0 +1,274 @@
+# Phần 1: mọi cặp (dòng → model) controllerSheetFacts đổi, main dde43bb ↔ nhánh 9f6b499 (mọi NCC controller_maker)
+loai	ncc	n	bang	dong	model	dong_nguon
+them	deep-sea-electronics	1007	6	71	DSE6010MKII	| (DSE6020 MKII) | (Flexible with CAN)
+them	deep-sea-electronics	1007	6	88	DSE6010MKII	| DSE6020 MKII | MAXIMUM OPERATING CURRENT
+them	deep-sea-electronics	1007	6	88	DSE6020MKII	| DSE6020 MKII | MAXIMUM OPERATING CURRENT
+them	deep-sea-electronics	1007	6	89	DSE6010MKII	100 mA at 12 V, 105 mA at 24 V
+them	deep-sea-electronics	1007	6	90	DSE6010MKII	MAXIMUM STANDBY CURRENT
+them	deep-sea-electronics	1007	6	91	DSE6010MKII	60 mA at 12 V, 55 mA at 24 V
+them	deep-sea-electronics	1007	6	92	DSE6010MKII	MAXIMUM SLEEP CURRENT
+them	deep-sea-electronics	1007	6	93	DSE6010MKII	| DSE6010 MKII | 40 mA at 12 V, 35 mA at 24 V
+them	deep-sea-electronics	1007	6	93	DSE6020MKII	| DSE6010 MKII | 40 mA at 12 V, 35 mA at 24 V
+them	deep-sea-electronics	1007	6	94	DSE6020MKII	GENERATOR & MAINS (UTILITY)
+them	deep-sea-electronics	1007	6	95	DSE6020MKII	VOLTAGE RANGE
+them	deep-sea-electronics	1007	6	96	DSE6020MKII	15 V to 415 V AC (Ph to N)
+them	deep-sea-electronics	1007	6	97	DSE6020MKII	26 V to 719 V AC (Ph to Ph)
+them	deep-sea-electronics	1007	6	98	DSE6020MKII	FREQUENCY RANGE
+them	deep-sea-electronics	1007	6	99	DSE6020MKII	3.5 Hz to 75 Hz
+them	deep-sea-electronics	1007	6	100	DSE6020MKII	INPUTS
+them	deep-sea-electronics	1007	6	101	DSE6020MKII	DIGITAL INPUTS A to F
+them	deep-sea-electronics	1007	6	102	DSE6020MKII	Negative switching
+them	deep-sea-electronics	1007	6	103	DSE6020MKII	ANALOGUE INPUTS A to C
+them	deep-sea-electronics	1007	6	104	DSE6020MKII	Configurable as:
+them	deep-sea-electronics	1007	6	105	DSE6020MKII	Negative switching digital input
+them	deep-sea-electronics	1007	6	106	DSE6020MKII	0 Ω to 480 Ω
+them	deep-sea-electronics	1007	6	107	DSE6020MKII	ANALOGUE INPUT D
+them	deep-sea-electronics	1007	6	108	DSE6020MKII	| Negative switching digital | input
+them	deep-sea-electronics	1007	6	109	DSE6020MKII	| KEY BENEFITS | KEY FEATURES
+them	deep-sea-electronics	1007	6	110	DSE6020MKII	| • | Support for 0-10 V & 4-20 mA | 0 V to 10 V
+them	deep-sea-electronics	1007	6	111	DSE6020MKII	| • Automatically transfers between | • Large back-lit icon display
+them	deep-sea-electronics	1007	6	112	DSE6020MKII	| oil pressure sensors | 4 mA to 20 mA
+them	deep-sea-electronics	1007	6	113	DSE6020MKII	| mains (utility) and generator | • Heated display option available
+them	deep-sea-electronics	1007	6	114	DSE6020MKII	| • | Configurable staged loading | 0 Ω to 480 Ω
+them	deep-sea-electronics	1007	6	115	DSE6010MKII	| (DSE6020 MKII only) | • Fully configurable via the fascia
+them	deep-sea-electronics	1007	6	116	DSE6010MKII	| outputs | OUTPUTS
+them	deep-sea-electronics	1007	6	117	DSE6020MKII	| • Hours counter provides accurate | or PC using USB
+them	deep-sea-electronics	1007	6	118	DSE6020MKII	| • | CAN, MPU and alternator
+them	deep-sea-electronics	1007	6	119	DSE6020MKII	OUTPUT A (FUEL)
+them	deep-sea-electronics	1007	6	120	DSE6020MKII	| information for monitoring and | communication
+them	deep-sea-electronics	1007	6	121	DSE6020MKII	| speed sensing in one variant | 10 A short term, 5 A continuous,
+them	deep-sea-electronics	1007	6	122	DSE6020MKII	at supply voltage
+them	deep-sea-electronics	1007	6	123	DSE6020MKII	| maintenance periods | • Efficient power save mode
+them	deep-sea-electronics	1007	6	124	DSE6020MKII	| • | 3 engine maintenance alarms
+them	deep-sea-electronics	1007	6	125	DSE6020MKII	| • User-friendly set-up and button | • 3 phase generator sensing
+them	deep-sea-electronics	1007	6	126	DSE6020MKII	| • | Engine speed protection
+them	deep-sea-electronics	1007	6	127	DSE6020MKII	OUTPUT B (START)
+them	deep-sea-electronics	1007	6	128	DSE6020MKII	| layout for ease of use | • 3 phase mains (utility) sensing
+them	deep-sea-electronics	1007	6	129	DSE6020MKII	| • | Engine hours counter | 10 A short term, 5 A continuous,
+them	deep-sea-electronics	1007	6	130	DSE6010MKII	| • Multiple parameters are | (DSE6020 MKII only)
+them	deep-sea-electronics	1007	6	131	DSE6020MKII	| • | Engine pre-heat
+them	deep-sea-electronics	1007	6	132	DSE6020MKII	| monitored simultaneously which | • Generator/load power
+them	deep-sea-electronics	1007	6	133	DSE6020MKII	| • | Engine run-time scheduler
+them	deep-sea-electronics	1007	6	134	DSE6020MKII	AUXILIARY OUTPUTS C, D, E & F
+them	deep-sea-electronics	1007	6	135	DSE6020MKII	| are clearly displayed on a large | monitoring (kW, kV A, kV Ar, pf)
+them	deep-sea-electronics	1007	6	136	DSE6020MKII	| • | Engine idle control for starting & | 2 A DC at supply voltage
+them	deep-sea-electronics	1007	6	137	DSE6020MKII	| back-lit icon display | • Accumulated power monitoring
+them	deep-sea-electronics	1007	6	138	DSE6020MKII	| stopping | DIMENSIONS
+them	deep-sea-electronics	1007	6	139	DSE6020MKII	| • The module can be configured | (kW h, kVA h, kVAr h)
+them	deep-sea-electronics	1007	6	140	DSE6020MKII	| • | Fuel pump control
+them	deep-sea-electronics	1007	6	141	DSE6020MKII	OVERALL
+them	deep-sea-electronics	1007	6	142	DSE6020MKII	| to suit a wide range of | • Generator overload protection
+them	deep-sea-electronics	1007	6	143	DSE6020MKII	| • | Real time clock | 216 mm x 158 mm x 43 mm
+them	deep-sea-electronics	1007	6	144	DSE6020MKII	| applications | (kW)
+them	deep-sea-electronics	1007	6	145	DSE6020MKII	| • | Battery voltage monitoring
+them	deep-sea-electronics	1007	6	146	DSE6020MKII	| • Compatible with a wide range | • Generator/load current
+them	deep-sea-electronics	1007	6	147	DSE6020MKII	| • | Start on low battery voltage
+them	deep-sea-electronics	1007	6	148	DSE6020MKII	PANEL CUT-OUT
+them	deep-sea-electronics	1007	6	149	DSE6020MKII	| of CAN engines, including tier 4 | monitoring and protection
+them	deep-sea-electronics	1007	6	150	DSE6020MKII	| • | Configurable remote start input | 184 mm x 137 mm
+them	deep-sea-electronics	1007	6	151	DSE6020MKII	| engine support | • Breaker control via fascia
+them	deep-sea-electronics	1007	6	152	DSE6020MKII	| • | 1 alternative configuration
+them	deep-sea-electronics	1007	6	153	DSE6020MKII	| • Uses DSE Configuration Suite | buttons
+them	deep-sea-electronics	1007	6	154	DSE6020MKII	| • | Comprehensive warning,
+them	deep-sea-electronics	1007	6	155	DSE6020MKII	MAXIMUM PANEL THICKNESS
+them	deep-sea-electronics	1007	6	156	DSE6020MKII	| PC Software for simplified | • Fuel and start outputs,
+them	deep-sea-electronics	1007	6	157	DSE6020MKII	| electrical trip or shutdown | 8 mm
+them	deep-sea-electronics	1007	6	158	DSE6020MKII	| configuration | configurable when using CAN
+them	deep-sea-electronics	1007	6	159	DSE6020MKII	protection upon fault condition
+them	deep-sea-electronics	1007	6	160	DSE6020MKII	| • Licence-free PC software | • 4 configurable DC outputs
+them	deep-sea-electronics	1007	6	161	DSE6020MKII	| • | LCD and LED alarm indication
+them	deep-sea-electronics	1007	6	162	DSE6020MKII	STORAGE TEMPERATURE RANGE
+them	deep-sea-electronics	1007	6	163	DSE6020MKII	| • IP65 rating (with optional | • 4 configurable analogue/digital
+them	deep-sea-electronics	1007	6	164	DSE6020MKII	| • | Configurable event log (50) | -40°C to +85°C
+them	deep-sea-electronics	1007	6	165	DSE6020MKII	-40 °F to +185 °F
+them	deep-sea-electronics	1007	6	166	DSE6020MKII	| gasket) offers increased | inputs
+them	deep-sea-electronics	1007	6	167	DSE6020MKII	| resistance to water ingress | • 6 configurable digital inputs
+them	deep-sea-electronics	1007	6	168	DSE6020MKII	OPERATING TEMPERATURE RANGE
+them	deep-sea-electronics	1007	6	169	DSE6020MKII	-30°C to +70°C
+them	deep-sea-electronics	1007	6	170	DSE6020MKII	-22 °F to +158 °F
+them	deep-sea-electronics	1007	6	171	DSE6020MKII	| RELATED MATERIALS | HEATED DISPLAY VARIANT
+them	deep-sea-electronics	1007	6	172	DSE6020MKII	| TITLE | PART NO’S | -40 °C to +70 °C
+them	deep-sea-electronics	1009	8	69	DSE4610	| (DSE4620) | 1 OF 2 4610
+them	deep-sea-electronics	1009	8	70	DSE4610	| VOLTS | VOLTS
+them	deep-sea-electronics	1009	8	87	DSE4610	| DSE4620 | 85 mA at 12 V, 96 mA at 24 V
+them	deep-sea-electronics	1009	8	87	DSE4620	| DSE4620 | 85 mA at 12 V, 96 mA at 24 V
+them	deep-sea-electronics	1009	8	88	DSE4610	MAXIMUM STANDBY CURRENT
+them	deep-sea-electronics	1009	8	89	DSE4610	51 mA at 12 V, 47 mA at 24 V
+them	deep-sea-electronics	1009	8	90	DSE4610	MAXIMUM SLEEP CURRENT
+them	deep-sea-electronics	1009	8	91	DSE4610	35 mA at 12 V, 32 mA at 24 V
+them	deep-sea-electronics	1009	8	92	DSE4610	DSE4610
+them	deep-sea-electronics	1009	8	92	DSE4620	DSE4610
+them	deep-sea-electronics	1009	8	93	DSE4620	MAXIMUM DEEP SLEEP CURRENT
+them	deep-sea-electronics	1009	8	94	DSE4620	<10 uA at 12 V, <10 uA at 24 V
+mat	deep-sea-electronics	1009	8	97	DSE4610	15 V to 415 V AC (Ph to N)
+them	deep-sea-electronics	1009	8	97	DSE4620	15 V to 415 V AC (Ph to N)
+mat	deep-sea-electronics	1009	8	98	DSE4610	26 V to 719 V AC (Ph to Ph)
+them	deep-sea-electronics	1009	8	98	DSE4620	26 V to 719 V AC (Ph to Ph)
+mat	deep-sea-electronics	1009	8	99	DSE4610	FREQUENCY RANGE
+them	deep-sea-electronics	1009	8	99	DSE4620	FREQUENCY RANGE
+mat	deep-sea-electronics	1009	8	100	DSE4610	3.5 Hz to 75 Hz
+them	deep-sea-electronics	1009	8	100	DSE4620	3.5 Hz to 75 Hz
+them	deep-sea-electronics	1009	8	101	DSE4620	OUTPUTS
+them	deep-sea-electronics	1009	8	102	DSE4620	OUTPUT A (FUEL)
+them	deep-sea-electronics	1009	8	103	DSE4620	10 A short term, 5 A continuous,
+them	deep-sea-electronics	1009	8	104	DSE4620	at supply voltage
+them	deep-sea-electronics	1009	8	105	DSE4620	OUTPUT B (START)
+them	deep-sea-electronics	1009	8	106	DSE4620	AUXILIARY OUTPUTS C & D
+them	deep-sea-electronics	1009	8	107	DSE4620	2 A DC at supply voltage
+them	deep-sea-electronics	1009	8	108	DSE4620	| KEY BENEFITS | KEY FEATURES
+them	deep-sea-electronics	1009	8	109	DSE4620	| • | 4 configurable digital inputs
+them	deep-sea-electronics	1009	8	110	DSE4620	| • Ultimate size to feature ratio | • Alternator frequency & MPU
+them	deep-sea-electronics	1009	8	112	DSE4620	| • Automatically transfers between | speed sensing in one variant
+them	deep-sea-electronics	1009	8	113	DSE4620	| outputs | 2 A DC at supply voltage
+them	deep-sea-electronics	1009	8	114	DSE4620	| mains (utility) and generator | • Largest back-lit icon display in
+them	deep-sea-electronics	1009	8	115	DSE4620	| • | 3 engine maintainance alarms
+them	deep-sea-electronics	1009	8	116	DSE4620	GENERATOR
+them	deep-sea-electronics	1009	8	117	DSE4610	| (DSE4620 only) | its class
+them	deep-sea-electronics	1009	8	118	DSE4620	| • | Engine speed protection
+them	deep-sea-electronics	1009	8	119	DSE4620	| • Hours counter provides accurate | • Real time clock provides
+them	deep-sea-electronics	1009	8	120	DSE4620	| • | Engine hours counter | 15 V to 415 V AC (Ph to N)
+them	deep-sea-electronics	1009	8	121	DSE4620	| information for monitoring and | accurate event logging
+them	deep-sea-electronics	1009	8	122	DSE4620	| • | Engine pre-heat
+them	deep-sea-electronics	1009	8	123	DSE4620	| maintenance periods | • Fully configurable via the fascia
+them	deep-sea-electronics	1009	8	124	DSE4620	| • | Engine run-time scheduler
+them	deep-sea-electronics	1009	8	125	DSE4620	| • User-friendly set-up and button | or PC using USB
+them	deep-sea-electronics	1009	8	126	DSE4620	| • | Battery voltage monitoring | 3.5 Hz to 75 Hz
+them	deep-sea-electronics	1009	8	127	DSE4620	| layout for ease of use | communication
+them	deep-sea-electronics	1009	8	128	DSE4620	| • | Start on low battery voltage
+them	deep-sea-electronics	1009	8	129	DSE4620	MAGNETIC PICK UP
+them	deep-sea-electronics	1009	8	130	DSE4620	| • Multiple parameters are | • Extremely efficient power save
+them	deep-sea-electronics	1009	8	131	DSE4620	| • | Configurable remote start input
+them	deep-sea-electronics	1009	8	132	DSE4620	| monitored simultaneously which | mode
+them	deep-sea-electronics	1009	8	133	DSE4620	| • | 1 alternative configuration | +/- 0.5 V to 70 V
+them	deep-sea-electronics	1009	8	134	DSE4620	| are clearly displayed on the | • 3 phase generator sensing
+them	deep-sea-electronics	1009	8	135	DSE4620	| • | Comprehensive warning,
+them	deep-sea-electronics	1009	8	136	DSE4620	| largest back-lit icon display in | • 3 phase mains (utility) sensing
+them	deep-sea-electronics	1009	8	137	DSE4620	| electrical trip or shutdown | 10,000 Hz (max)
+them	deep-sea-electronics	1009	8	138	DSE4610	| its class | (DSE4620 only)
+them	deep-sea-electronics	1009	8	139	DSE4610	| protection upon fault condition | DIMENSIONS
+them	deep-sea-electronics	1009	8	140	DSE4620	| • The module can be configured | • Generator/load power
+them	deep-sea-electronics	1009	8	141	DSE4620	| • | LCD alarm indication
+them	deep-sea-electronics	1009	8	142	DSE4620	OVERALL
+them	deep-sea-electronics	1009	8	143	DSE4620	| to suit a wide range of | monitoring (kW, kV A, kV Ar, pf)
+them	deep-sea-electronics	1009	8	144	DSE4620	| • | Event log (50) | 140 mm x 113 mm x 43 mm
+them	deep-sea-electronics	1009	8	145	DSE4620	| applications | • Generator/load current | 5.5’’ x 4.4” x 1.7”
+them	deep-sea-electronics	1009	8	146	DSE4620	| • Uses DSE Configuration Suite | monitoring and protection
+them	deep-sea-electronics	1009	8	147	DSE4620	PANEL CUT-OUT
+them	deep-sea-electronics	1009	8	148	DSE4620	| PC Software for simplified | • Fuel and crank outputs | 118 mm x 92 mm
+them	deep-sea-electronics	1009	8	149	DSE4620	| configuration | • Compatible with 600 V ph to ph | 4.6’’ x 3.6”
+them	deep-sea-electronics	1009	8	150	DSE4620	| • Licence-free PC software | nominal systems
+them	deep-sea-electronics	1009	8	151	DSE4620	MAXIMUM PANEL THICKNESS
+them	deep-sea-electronics	1009	8	152	DSE4620	| • IP65 rating (with optional | • 4 configurable DC outputs | 8 mm
+them	deep-sea-electronics	1009	8	153	DSE4620	| gasket) offers increased | • 3 configurable analogue/digital | 0.3”
+them	deep-sea-electronics	1009	8	154	DSE4620	| resistance to water ingress | inputs
+them	deep-sea-electronics	1009	8	155	DSE4620	STORAGE TEMPERATURE RANGE
+them	deep-sea-electronics	1009	8	156	DSE4620	-40 °C to +85 °C
+them	deep-sea-electronics	1009	8	157	DSE4620	-40 °F to +185 °F
+them	deep-sea-electronics	1009	8	158	DSE4620	| RELATED MATERIALS | OPERATING TEMPERATURE RANGE
+them	deep-sea-electronics	1009	8	159	DSE4620	| TITLE | PART NO’S | -30 °C to +70 °C
+them	deep-sea-electronics	1011	10	71	DSE7210	| DSE7220 ONLY | (Flexible with CAN)
+them	deep-sea-electronics	1011	10	71	DSE7220	| DSE7220 ONLY | (Flexible with CAN)
+them	deep-sea-electronics	1011	10	72	DSE7210	MAGNETIC PICK-UP
+them	deep-sea-electronics	1011	10	73	DSE7210	| VOLTS | CURRENT
+them	deep-sea-electronics	1011	10	74	DSE7210	| VOLTS | D +
+them	deep-sea-electronics	1011	10	75	DSE7210	| 1ph | 1 | 1 | 1ph | 1ph
+them	deep-sea-electronics	1011	10	76	DSE7210	| 2ph | 2ph | 2ph
+them	deep-sea-electronics	1011	10	77	DSE7210	| 3ph | 3ph | 3ph
+them	deep-sea-electronics	1011	10	78	DSE7210	ISSUE 7
+them	deep-sea-electronics	1011	10	90	DSE7210	| DSE7220 | during cranking.
+them	deep-sea-electronics	1011	10	90	DSE7220	| DSE7220 | during cranking.
+them	deep-sea-electronics	1011	10	91	DSE7210	MAXIMUM OPERATING CURRENT
+them	deep-sea-electronics	1011	10	92	DSE7210	340 mA at 12 V, 160 mA at 24 V
+them	deep-sea-electronics	1011	10	93	DSE7210	| DSE7210 | MAXIMUM STANDBY CURRENT
+them	deep-sea-electronics	1011	10	93	DSE7220	| DSE7210 | MAXIMUM STANDBY CURRENT
+them	deep-sea-electronics	1011	10	94	DSE7220	160 mA at 12 V, 80 mA at 24 V
+them	deep-sea-electronics	1011	10	95	DSE7220	CHARGE FAIL/EXCITATION RANGE
+them	deep-sea-electronics	1011	10	96	DSE7220	0 V to 35 V
+mat	deep-sea-electronics	1011	10	99	DSE7210	15 V - 333 V AC (L-N)
+them	deep-sea-electronics	1011	10	99	DSE7220	15 V - 333 V AC (L-N)
+mat	deep-sea-electronics	1011	10	100	DSE7210	FREQUENCY RANGE
+them	deep-sea-electronics	1011	10	100	DSE7220	FREQUENCY RANGE
+mat	deep-sea-electronics	1011	10	101	DSE7210	3.5 Hz to 75 Hz
+them	deep-sea-electronics	1011	10	101	DSE7220	3.5 Hz to 75 Hz
+them	deep-sea-electronics	1011	10	102	DSE7220	OUTPUTS
+them	deep-sea-electronics	1011	10	103	DSE7220	OUTPUT A (FUEL)
+them	deep-sea-electronics	1011	10	104	DSE7220	15 A DC at supply voltage
+them	deep-sea-electronics	1011	10	105	DSE7220	OUTPUT B (START)
+them	deep-sea-electronics	1011	10	106	DSE7220	OUTPUTS C & D
+them	deep-sea-electronics	1011	10	107	DSE7220	8 A 250 V (Volt free)
+them	deep-sea-electronics	1011	10	108	DSE7220	| KEY FEATURES | •
+them	deep-sea-electronics	1011	10	109	DSE7220	| Manual fuel pump control | KEY BENEFITS
+them	deep-sea-electronics	1011	10	110	DSE7220	AUXILIARY OUTPUTS E,F,G,H
+them	deep-sea-electronics	1011	10	111	DSE7220	| • 4-Line back-lit LCD text display | •
+them	deep-sea-electronics	1011	10	112	DSE7220	| Engine exerciser | • 132 x 64 pixel ratio display for | 2 A DC at supply voltage
+them	deep-sea-electronics	1011	10	113	DSE7220	| • Five key menu navigation | •
+them	deep-sea-electronics	1011	10	114	DSE7220	| “Protections disabled” feature | clarity
+them	deep-sea-electronics	1011	10	115	DSE7220	GENERATOR
+them	deep-sea-electronics	1011	10	116	DSE7220	| • Front panel editing with PIN | •
+them	deep-sea-electronics	1011	10	117	DSE7220	| kW & kV Ar overload protection | • Real-time clock provides
+them	deep-sea-electronics	1011	10	118	DSE7220	| protection | •
+them	deep-sea-electronics	1011	10	119	DSE7220	| Reverse power (kW & kV Ar) | accurate event logging | 15 V - 333 V AC (L-N)
+them	deep-sea-electronics	1011	10	120	DSE7220	| • Customisable status screens | protection
+them	deep-sea-electronics	1011	10	121	DSE7220	| • Multiple date and time scheduler | FREQUENCY RANGE
+them	deep-sea-electronics	1011	10	122	DSE7220	| • Power save mode | •
+them	deep-sea-electronics	1011	10	123	DSE7220	| LED and LCD alarm indication | • Set maintenance periods can | 3.5 Hz to 75 Hz
+them	deep-sea-electronics	1011	10	124	DSE7220	| • 6 configurable inputs | •
+them	deep-sea-electronics	1011	10	125	DSE7220	| Power monitoring (kW h, kV Ar, | be configured to maintain
+them	deep-sea-electronics	1011	10	126	DSE7220	MAGNETIC PICK UP
+them	deep-sea-electronics	1011	10	127	DSE7220	| • 8 configurable outputs | kV A h, kV Ar h)
+them	deep-sea-electronics	1011	10	128	DSE7220	| optimum engine performance | VOLTAGE RANGE
+them	deep-sea-electronics	1011	10	129	DSE7220	| • Configurable timers and alarms | •
+them	deep-sea-electronics	1011	10	130	DSE7220	| Load switching (load shedding | • Licence-free PC software | +/- 0.5 V to 70 V
+them	deep-sea-electronics	1011	10	131	DSE7220	| • 3 configurable maintenance | and dummy load outputs) | • IP65 rating (with supplied
+them	deep-sea-electronics	1011	10	134	DSE7220	| • Multiple date and time scheduler | •
+them	deep-sea-electronics	1011	10	135	DSE7220	| Unbalanced load protection | resistance to water ingress
+them	deep-sea-electronics	1011	10	136	DSE7220	| • Configurable event log (100) | •
+them	deep-sea-electronics	1011	10	137	DSE7220	| True dual mutual standby with load | • PLC editor allows user
+them	deep-sea-electronics	1011	10	138	DSE7220	DIMENSIONS
+them	deep-sea-electronics	1011	10	141	DSE7220	240 mm x 181 mm x 42 mm
+them	deep-sea-electronics	1011	10	142	DSE7220	| • Integral PLC editor | •
+them	deep-sea-electronics	1011	10	143	DSE7220	| USB connectivity | specific application | 9.4” x 7.1” x 1.6”
+them	deep-sea-electronics	1011	10	144	DSE7220	| • Easy access diagnostic page | •
+them	deep-sea-electronics	1011	10	145	DSE7220	| Backed up real time clock | requirements
+them	deep-sea-electronics	1011	10	146	DSE7220	PANEL CUT-OUT
+them	deep-sea-electronics	1011	10	147	DSE7220	| • CAN and Magnetic Pick-up/Alt. | •
+them	deep-sea-electronics	1011	10	148	DSE7220	| Fully configurable via DSE | 220 mm x 160 mm
+them	deep-sea-electronics	1011	10	149	DSE7220	| sensing | Configuration Suite PC software | 8.7” x 6.3”
+them	deep-sea-electronics	1011	10	150	DSE7220	| • Fuel usage monitor and low fuel | •
+them	deep-sea-electronics	1011	10	151	DSE7220	| Configurable display languages | MAXIMUM PANEL THICKNESS
+them	deep-sea-electronics	1011	10	152	DSE7220	| alarms | •
+them	deep-sea-electronics	1011	10	153	DSE7220	| Remote SCADA monitoring via | 8 mm
+them	deep-sea-electronics	1011	10	154	DSE7220	| • Charge alternator failure alarm | DSE Configuration Suite PC | 0.3”
+them	deep-sea-electronics	1011	10	155	DSE7220	| • Manual speed control (on | software
+them	deep-sea-electronics	1011	10	156	DSE7220	OPERATING TEMPERATURE RANGE
+them	deep-sea-electronics	1011	10	157	DSE7220	| compatible CAN engines) | -30°C to +70°C
+them	deep-sea-electronics	1011	10	158	DSE7220	STORAGE TEMPERATURE RANGE
+them	deep-sea-electronics	1011	10	159	DSE7220	-40°C to +80°C
+them	deep-sea-electronics	1011	10	160	DSE7220	RELATED MATERIALS
+them	deep-sea-electronics	1011	10	161	DSE7220	| TITLE | PART NO’S
+
+# Phần 2: mọi cặp (model, trường) controllers-features --list đổi
+loai	model	truong	gia_tri	ncc	n	dong	dong_nguon
+them	DSE4620	event_log	50	deep-sea-electronics	1009	144	| • | Event log (50) | 140 mm x 113 mm x 43 mm
+them	DSE4620	remote_start	true	deep-sea-electronics	1009	131	| • | Configurable remote start input
+them	DSE4620	scheduler	true	deep-sea-electronics	1009	124	| • | Engine run-time scheduler
+them	DSE4620	usb	true	deep-sea-electronics	1009	125	| • User-friendly set-up and button | or PC using USB
+them	DSE6020MKII	can	true	deep-sea-electronics	1007	118	| • | CAN, MPU and alternator
+them	DSE6020MKII	can	true	deep-sea-electronics	1007	149	| of CAN engines, including tier 4 | monitoring and protection
+them	DSE6020MKII	can	true	deep-sea-electronics	1007	158	| configuration | configurable when using CAN
+them	DSE6020MKII	event_log	50	deep-sea-electronics	1007	164	| • | Configurable event log (50) | -40°C to +85°C
+them	DSE6020MKII	remote_start	true	deep-sea-electronics	1007	150	| • | Configurable remote start input | 184 mm x 137 mm
+them	DSE6020MKII	scheduler	true	deep-sea-electronics	1007	133	| • | Engine run-time scheduler
+them	DSE6020MKII	usb	true	deep-sea-electronics	1007	117	| • Hours counter provides accurate | or PC using USB
+them	DSE7220	can	true	deep-sea-electronics	1011	147	| • CAN and Magnetic Pick-up/Alt. | •
+them	DSE7220	can	true	deep-sea-electronics	1011	157	| compatible CAN engines) | -30°C to +70°C
+them	DSE7220	display	"4-Line back-lit LCD text display"	deep-sea-electronics	1011	111	| • 4-Line back-lit LCD text display | •
+them	DSE7220	event_log	100	deep-sea-electronics	1011	136	| • Configurable event log (100) | •
+them	DSE7220	languages	"Configurable display languages"	deep-sea-electronics	1011	151	| Configurable display languages | MAXIMUM PANEL THICKNESS
+them	DSE7220	plc	true	deep-sea-electronics	1011	137	| True dual mutual standby with load | • PLC editor allows user
+them	DSE7220	plc	true	deep-sea-electronics	1011	142	| • Integral PLC editor | •
+them	DSE7220	prot_reverse_power	true	deep-sea-electronics	1011	119	| Reverse power (kW & kV Ar) | accurate event logging | 15 V - 333 V AC (L-N)
+them	DSE7220	scheduler	true	deep-sea-electronics	1011	112	| Engine exerciser | • 132 x 64 pixel ratio display for | 2 A DC at supply voltage
+them	DSE7220	scheduler	true	deep-sea-electronics	1011	121	| • Multiple date and time scheduler | FREQUENCY RANGE
+them	DSE7220	scheduler	true	deep-sea-electronics	1011	134	| • Multiple date and time scheduler | •
+them	DSE7220	usb	true	deep-sea-electronics	1011	143	| USB connectivity | specific application | 9.4” x 7.1” x 1.6”
