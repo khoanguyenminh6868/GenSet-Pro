@@ -1,0 +1,330 @@
+loai	n	de_muc	muc	dong	dong_nguon	ket_qua	gia_tri_nhanh	ly_do_con_sot
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	34	924	| 34 | Volt. Asynchrony	doc	Volt. Asynchrony	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	35	929	| 35 | Freq. Asynchrony	doc	Freq. Asynchrony	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	36	932	| 36 | Phase Asynchrony	doc	Phase Asynchrony	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	37	935	| 37 | Gen Close Failure	doc	Gen Close Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	38	938	| 38 | Gen Open Failure	doc	Gen Open Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	39	940	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire	doc	MSC Too Few Sets	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	40	941	| 40 | Maintenance Due	doc	Maintenance Due	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	41	942	| 41 | Digital Input Alarm	doc	Digital Input Alarm	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	42	943	| 42 | PLC Function Alarm	doc	PLC Function Alarm	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	43	944	| 43 | DIN16 Comm. Failure	doc	DIN16 Comm. Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	44	945	| 44 | DIN16 Input Alarm	doc	DIN16 Input Alarm	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	45	946	| 45 | Failure	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	46	947	| 46 | AIN24 Comm. Failure	doc	AIN24 Comm. Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	47	948	| 47 | High	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	48	949	| 48 | High	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	49	950	| 49 | Difference High	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	50	951	| 50 | AIN24 Sensor Open	doc	AIN24 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	51	952	| 51 | AIN24 Sensor High	doc	AIN24 Sensor High	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	52	953	| 52 | AIN24 Sensor Low	doc	AIN24 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	53	954	| 53 | AIN8 Comm. Failure	doc	AIN8 Comm. Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	54	955	| 54 | AIN8 Sensor Open	doc	AIN8 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	55	956	| 55 | AIN8 Sensor High	doc	AIN8 Sensor High	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	56	957	| 56 | AIN8 Sensor Low	doc	AIN8 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	57	958	| 57 | Power Factor Low	doc	Power Factor Low	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	58	959	| 58 | THD High	doc	THD High	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	59	960	| 59 | Gen Volt Unbalance	doc	Gen Volt Unbalance	
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	60	961	| 60 | Ground Relay Close	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1005	5.6 TRIP ALARMS	61	964	| 61 | Ground Relay Open	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	34	972	| 34 | Mains Over Freq.	doc	Mains Over Freq.	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	35	975	| 35 | Mains Under Freq.	doc	Mains Under Freq.	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	36	977	| 36 | Mains Over Voltage	doc	Mains Over Voltage	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	37	979	| 37 | Mains Under Voltage	doc	Mains Under Voltage	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	38	981	| 38 | Mains	doc	Mains ROCOF	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	39	984	| 39 | Mains	doc	Mains Vector Shift	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	40	986	| 40 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire	doc	MSC Too Few Sets	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	41	987	| 41 | Maintenance Due	doc	Maintenance Due	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	42	988	| 42 | Digital Input Alarm	doc	Digital Input Alarm	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	43	989	| 43 | PLC Function Alarm	doc	PLC Function Alarm	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	44	990	| 44 | DIN16 Comm. Failure	doc	DIN16 Comm. Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	45	991	| 45 | DIN16 Input Alarm	doc	DIN16 Input Alarm	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	46	992	| 46 | Failure	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	47	993	| 47 | AIN24 Comm. Failure	doc	AIN24 Comm. Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	49	994	| 49 | High	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	50	995	| 50 | Difference High	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	51	996	| 51 | AIN24 Sensor Open	doc	AIN24 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	52	997	| 52 | AIN24 Sensor High	doc	AIN24 Sensor High	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	53	998	| 53 | AIN24 Sensor Low	doc	AIN24 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	54	999	| 54 | AIN8 Comm. Failure	doc	AIN8 Comm. Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	55	1000	| 55 | AIN8 Sensor Open	doc	AIN8 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	56	1001	| 56 | AIN8 Sensor High	doc	AIN8 Sensor High	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	57	1002	| 57 | AIN8 Sensor Low	doc	AIN8 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	58	1003	| 58 | Power Factor Low	doc	Power Factor Low	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	59	1004	| 59 | THD High	doc	THD High	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	60	1005	| 60 | Gen Volt Unbalance	doc	Gen Volt Unbalance	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	61	1007	| 61 | MSC Mains Decoupling	doc	MSC Mains Decoupling	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	62	1008	| 62 | Ground Relay Close	doc	Ground Relay Close Failure	
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	63	1012	| 63 | Ground Relay Open	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1005	5.7 TRIP AND STOP ALARM	64	1014	| 64 | Static Parallel Failure	doc	Static Parallel Failure	
+muc-131-bo-sot-ten-so	1009	5.1 WARNINGS	22	473	| 22 | 1#ATS Fail Warn	doc	1#ATS Fail Warn	
+muc-131-bo-sot-ten-so	1009	5.1 WARNINGS	23	476	| 23 | 2#ATS Fail Warn	doc	2#ATS Fail Warn	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	30	1161	| 30 | Flex. Sensor 2 Low	doc	Flex. Sensor 2 Low	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	34	1162	| 34 | Flex. Sensor 3 Low	doc	Flex. Sensor 3 Low	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	35	1163	| 35 | Charge Alternator	doc	Charge Alternator Failure	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	36	1165	| 36 | Battery Over Volt	doc	Battery Over Volt	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	37	1166	| 37 | Battery Under Volt	doc	Battery Under Volt	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	38	1168	| 38 | Fail to Sync.	doc	Fail to Sync.	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	39	1171	| 39 | Gen C/O Alarm	doc	Gen C/O Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	40	1174	| 40 | Mains C/O Alarm	doc	Mains C/O Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	41	1176	| 41 | Maintenance Time 1 | maintenance 1 countdown A or maintenance 1 countdown B, or	doc	Maintenance Time 1 Due	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	42	1180	| 42 | Maintenance Time 2 | maintenance 2 countdown A or maintenance 2 countdown B, or	doc	Maintenance Time 2 Due	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	43	1183	| 43 | Maintenance Time 3 | maintenance 3 countdown A or maintenance 3 countdown B, or	doc	Maintenance Time 3 Due	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	44	1185	| 44 | Digital Input Alarm	doc	Digital Input Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	45	1187	| 45 | PLC Functions Alarm	doc	PLC Functions Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	46	1189	| 46 | DIN16 Comm. Fail | receive the communication data of DIN16, it will initiate an alarm signal.	doc	DIN16 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	47	1190	| 47 | DIN16 Input Alarm	doc	DIN16 Input Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	48	1191	| 48 | DOUT16 Comm. Fail | When DOUT16 communication is enabled and the controller cannot	doc	DOUT16 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	49	1193	| 49 | AIN24 Comm. Fail | receive the communication data of AIN24 module, it will initiate an	doc	AIN24 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	50	1195	| 50 | High	doc	AIN24 Cylinder Temp. High	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	51	1197	| 51 | High	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	52	1198	| 52 | Difference High	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	53	1200	| 53 | AIN24 Sensor Open	doc	AIN24 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	54	1201	| 54 | AIN24 Sensor High	doc	AIN24 Sensor High	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	55	1203	| 55 | AIN24 Sensor Low	doc	AIN24 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	56	1204	| 56 | Power Factor Low	doc	Power Factor Low	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	57	1206	| 57 | THD High	doc	THD High	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	58	1208	| 58 | Gen Volt Unbalance	doc	Gen Volt Unbalance	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	59	1210	| 59 | AIN16-M02 Comm. Fail | communication data of AIN16-M02 module, controller issues an alarm	doc	AIN16-M02 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	60	1211	| 60 | Open	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	61	1212	| 61 | High	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	62	1213	| 62 | Low	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	63	1214	| 63 | AIN8 Comm. Fail	doc	AIN8 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	64	1215	| 64 | AIN8 Sensor Open	doc	AIN8 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	65	1216	| 65 | AIN8 Sensor High	doc	AIN8 Sensor High	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	66	1217	| 66 | AIN8 Sensor Low	doc	AIN8 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1011	6.3 TRIP ALARMS	67	1218	| 67 | BAC150CAN	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	38	1222	| 38 | Maintenance Time 1 | maintenance 1 countdown A or maintenance 1 countdown B, or	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	39	1223	| 39 | Maintenance Time 2 | maintenance 2 countdown A or maintenance 2 countdown B, or	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	40	1224	| 40 | Maintenance Time 3 | maintenance 3 countdown A or maintenance 3 countdown B, or	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	41	1225	| 41 | Digital Input Alarm	doc	Digital Input Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	42	1226	| 42 | PLC Functions Alarm	doc	PLC Functions Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	43	1227	| 43 | DIN16 Comm. Fail | receive the communication data of DIN16, it will initiate an alarm signal.	doc	DIN16 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	44	1228	| 44 | DIN16 Input Alarm	doc	DIN16 Input Alarm	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	45	1229	| 45 | DOUT16 Comm. Fail	doc	DOUT16 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	46	1231	| 46 | AIN24	con-sot		hai-nghia: "| 46 | AIN24"+"| Comm. Fail |" rồi "| AIN24 | Cylinder Temp."+"| 47 | High": dòng giữa có thể thuộc 46 hoặc 47 → bỏ cả hai (luật #1318); tên đúng đã có cho HGM9420N từ TRIP 1193 / 1194
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	47	1234	| 47 | High	con-sot		hai-nghia: "| 46 | AIN24"+"| Comm. Fail |" rồi "| AIN24 | Cylinder Temp."+"| 47 | High": dòng giữa có thể thuộc 46 hoặc 47 → bỏ cả hai (luật #1318); tên đúng đã có cho HGM9420N từ TRIP 1193 / 1194
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	48	1235	| 48 | AIN24	doc	AIN24 Exhaust Temp. High	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	49	1238	| 49 | Difference High	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	50	1239	| 50 | AIN24 Sensor Open	doc	AIN24 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	51	1240	| 51 | AIN24 Sensor High	doc	AIN24 Sensor High	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	52	1241	| 52 | AIN24 Sensor Low	doc	AIN24 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	53	1243	| 53 | Power Factor Low	doc	Power Factor Low	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	54	1245	| 54 | THD High	doc	THD High	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	55	1246	| 55 | Gen Volt Unbalance	doc	Gen Volt Unbalance	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	56	1247	| 56 | AIN16-M02	doc	AIN16-M02 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	57	1249	| 57 | Open	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	58	1250	| 58 | High	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	59	1251	| 59 | AIN16-M02	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	60	1253	| 60 | AIN8	doc	AIN8 Comm. Fail	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	61	1255	| 61 | AIN8	doc	AIN8 Sensor Open	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	62	1257	| 62 | AIN8	doc	AIN8 Sensor High	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	63	1259	| 63 | AIN8 Sensor Low	doc	AIN8 Sensor Low	
+muc-131-bo-sot-ca-de-muc	1011	6.4 TRIP AND STOP ALARMS	64	1260	| 64 | BAC150CAN	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	35	1292	| 35 | Flex.	con-sot		manh-ten: PDF mất chữ của tên (chỉ còn High / Open / Failure / mã mô-đun / "Flex."): đọc thì phải đoán
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	39	1296	| 39 | Maintenance Time | 1 | maintenance 1 countdown A or maintenance 1 countdown B, or	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	40	1297	| 40 | Maintenance Time | 2 | maintenance 2 countdown A or maintenance 2 countdown B, or	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	41	1298	| 41 | Maintenance Time | 3 | maintenance 3 countdown A or maintenance 3 countdown B, or	con-sot		loai-ten-cut: tên cụt (thiếu "AIN24 Cylinder Temp." / "Failure" / "Due"), LOẠI tường minh ở controllers-features-loai.json
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	42	1300	| 42 | Gen Reverse Phase	doc	Gen Reverse Phase	
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	43	1304	| 43 | Gen Loss of Phase | Gen loss of phase is enabled, it is detected when 3P4W or 2P3W phase	doc	Gen Loss of Phase	
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	46	1305	| 46 | DIN16 Comm. Fail	doc	DIN16 Comm. Fail	
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	49	1306	| 49 | AIN24 Comm. Fail	doc	AIN24 Comm. Fail	
+muc-131-bo-sot-nhay-so	1011	6.5 SHUTDOWN ALARMS	60	1307	| 60 | AIN16-M02	doc	AIN16-M02 Sensor Open	
+cap-moi	1003		EASYGEN3200 / protections	83	|  | Engine overspeed and underspeed (ANSI 12 & 14).	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Engine overspeed and underspeed (ANSI 12 & 14)	
+cap-moi	1003		EASYGEN3200 / protections	103	|  | Over/under frequency (ANSI 81O/U)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Protection: Over/under frequency (ANSI 81O/U)	
+cap-moi	1003		EASYGEN3200 / protections	102	|  | Phase Sequence (ANSI 47)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Protection: Phase Sequence (ANSI 47)	
+cap-moi	1003		EASYGEN3200 / protections	101	|  | Phase shift (ANSI 78)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Protection: Phase shift (ANSI 78)	
+cap-moi	1003		EASYGEN3200 / protections	98	|  | Over/under frequency (ANSI 81 O/U)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Over/under frequency (ANSI 81 O/U)	
+cap-moi	1003		EASYGEN3200 / protections	97	|  | Over/under voltage (ANSI 27/59)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Over/under voltage (ANSI 27/59)	
+cap-moi	1003		EASYGEN3200 / protections	94	|  | Phase over current with voltage restraint | (ANSI 51V)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Phase over current with voltage restraint (ANSI 51V)	
+cap-moi	1003		EASYGEN3200 / protections	91	|  | Phase rotation (ANSI 47)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Phase rotation (ANSI 47)	
+cap-moi	1003		EASYGEN3200 / protections	90	|  | Unbalanced load (ANSI 46)	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Unbalanced load (ANSI 46)	
+cap-moi	1009		HGM4020T / alarms	473	| 22 | 1#ATS Fail Warn	dung (doi chieu dong nguon, dung de muc + chu thich bang)	1#ATS Fail Warn	
+cap-moi	1009		HGM4020T / alarms	476	| 23 | 2#ATS Fail Warn	dung (doi chieu dong nguon, dung de muc + chu thich bang)	2#ATS Fail Warn	
+cap-moi	1002		HGM6110U / alarms	268	| 3 | Fail To Stop	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Fail To Stop	
+cap-moi	1002		HGM6110U / alarms	270	| 4 | Low Fuel Level	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Low Fuel Level	
+cap-moi	1002		HGM6110UC / alarms	268	| 3 | Fail To Stop	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Fail To Stop	
+cap-moi	1002		HGM6110UC / alarms	270	| 4 | Low Fuel Level	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Low Fuel Level	
+cap-moi	1002		HGM6120U / alarms	268	| 3 | Fail To Stop	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Fail To Stop	
+cap-moi	1002		HGM6120U / alarms	270	| 4 | Low Fuel Level	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Low Fuel Level	
+cap-moi	1011		HGM9420N / protections	1210	| 59 | AIN16-M02 Comm. Fail | communication data of AIN16-M02 module, controller issues an alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN16-M02 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1247	| 56 | AIN16-M02 | Comm. Fail | communication data of AIN16-M02 module, controller issues an alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN16-M02 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1307	| 60 | AIN16-M02 | Sensor | When controller detects sensor is open, controller issues an alarm | Open | signal;	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN16-M02 Sensor Open	
+cap-moi	1011		HGM9420N / protections	1193	| 49 | AIN24 Comm. Fail | receive the communication data of AIN24 module, it will initiate an	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1306	| 49 | AIN24 Comm. Fail	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1194	| AIN24 Cylinder Temp. | When this is enabled and the controller detects cylinder temperature | 50 | High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Cylinder Temp. High	
+cap-moi	1011		HGM9420N / protections	1235	| 48 | AIN24 | Exhaust Temp. | When this is enabled and the controller detects exhaust temperature | High | has exceeded the pre-set value, it will initiate an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Exhaust Temp. High	
+cap-moi	1011		HGM9420N / protections	1201	| 54 | AIN24 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor High	
+cap-moi	1011		HGM9420N / protections	1240	| 51 | AIN24 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor High	
+cap-moi	1011		HGM9420N / protections	1203	| 55 | AIN24 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Low	
+cap-moi	1011		HGM9420N / protections	1241	| 52 | AIN24 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Low	
+cap-moi	1011		HGM9420N / protections	1200	| 53 | AIN24 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Open	
+cap-moi	1011		HGM9420N / protections	1239	| 50 | AIN24 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Open	
+cap-moi	1011		HGM9420N / protections	1214	| 63 | AIN8 Comm. Fail	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1253	| 60 | AIN8 | Comm. Fail | communication data, it will issue alarm signal;	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1216	| 65 | AIN8 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor High	
+cap-moi	1011		HGM9420N / protections	1257	| 62 | AIN8 | Sensor High | When sensor type selects temp sensor and pressure sensor, it is	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor High	
+cap-moi	1011		HGM9420N / protections	1217	| 66 | AIN8 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Low	
+cap-moi	1011		HGM9420N / protections	1259	| 63 | AIN8 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Low	
+cap-moi	1011		HGM9420N / protections	1215	| 64 | AIN8 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Open	
+cap-moi	1011		HGM9420N / protections	1255	| 61 | AIN8 | Sensor Open | When controller detects sensor open, it issues alarm signal;	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Open	
+cap-moi	1011		HGM9420N / protections	1165	| 36 | Battery Over Volt	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Battery Over Volt	
+cap-moi	1011		HGM9420N / protections	1166	| 37 | Battery Under Volt	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Battery Under Volt	
+cap-moi	1011		HGM9420N / protections	1163	| 35 | Charge Alternator | Failure | value is below the preset limit, it shall issue an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Charge Alternator Failure	
+cap-moi	1011		HGM9420N / protections	1189	| 46 | DIN16 Comm. Fail | receive the communication data of DIN16, it will initiate an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1227	| 43 | DIN16 Comm. Fail | receive the communication data of DIN16, it will initiate an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1305	| 46 | DIN16 Comm. Fail	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1190	| 47 | DIN16 Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Input Alarm	
+cap-moi	1011		HGM9420N / protections	1228	| 44 | DIN16 Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Input Alarm	
+cap-moi	1011		HGM9420N / protections	1191	| 48 | DOUT16 Comm. Fail | When DOUT16 communication is enabled and the controller cannot	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DOUT16 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1229	| 45 | DOUT16 Comm. Fail	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DOUT16 Comm. Fail	
+cap-moi	1011		HGM9420N / protections	1185	| 44 | Digital Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Digital Input Alarm	
+cap-moi	1011		HGM9420N / protections	1225	| 41 | Digital Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Digital Input Alarm	
+cap-moi	1011		HGM9420N / protections	1168	| 38 | Fail to Sync.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Fail to Sync.	
+cap-moi	1011		HGM9420N / protections	1161	| 30 | Flex. Sensor 2 Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Flex. Sensor 2 Low	
+cap-moi	1011		HGM9420N / protections	1162	| 34 | Flex. Sensor 3 Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Flex. Sensor 3 Low	
+cap-moi	1011		HGM9420N / protections	1171	| 39 | Gen C/O Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen C/O Alarm	
+cap-moi	1011		HGM9420N / protections	1304	| 43 | Gen Loss of Phase | Gen loss of phase is enabled, it is detected when 3P4W or 2P3W phase	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Loss of Phase	
+cap-moi	1011		HGM9420N / protections	1300	| 42 | Gen Reverse Phase	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Reverse Phase	
+cap-moi	1011		HGM9420N / protections	1208	| 58 | Gen Volt Unbalance	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Volt Unbalance	
+cap-moi	1011		HGM9420N / protections	1246	| 55 | Gen Volt Unbalance	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Volt Unbalance	
+cap-moi	1011		HGM9420N / protections	1174	| 40 | Mains C/O Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains C/O Alarm	
+cap-moi	1011		HGM9420N / protections	1176	| 41 | Maintenance Time 1 | maintenance 1 countdown A or maintenance 1 countdown B, or | Due | maintenance 1 countdown is 0, controller will initiate an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Time 1 Due	
+cap-moi	1011		HGM9420N / protections	1180	| 42 | Maintenance Time 2 | maintenance 2 countdown A or maintenance 2 countdown B, or | Due | maintenance 2 countdown is 0, controller will initiate an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Time 2 Due	
+cap-moi	1011		HGM9420N / protections	1183	| 43 | Maintenance Time 3 | maintenance 3 countdown A or maintenance 3 countdown B, or | Due | maintenance 3 countdown is 0, controller will initiate an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Time 3 Due	
+cap-moi	1011		HGM9420N / protections	1187	| 45 | PLC Functions Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	PLC Functions Alarm	
+cap-moi	1011		HGM9420N / protections	1226	| 42 | PLC Functions Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	PLC Functions Alarm	
+cap-moi	1011		HGM9420N / protections	1204	| 56 | Power Factor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Power Factor Low	
+cap-moi	1011		HGM9420N / protections	1243	| 53 | Power Factor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Power Factor Low	
+cap-moi	1011		HGM9420N / protections	1206	| 57 | THD High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	THD High	
+cap-moi	1011		HGM9420N / protections	1245	| 54 | THD High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	THD High	
+cap-moi	1005		HGM9510N / protections	947	| 46 | AIN24 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Comm. Failure	
+cap-moi	1005		HGM9510N / protections	993	| 47 | AIN24 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Comm. Failure	
+cap-moi	1005		HGM9510N / protections	952	| 51 | AIN24 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor High	
+cap-moi	1005		HGM9510N / protections	997	| 52 | AIN24 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor High	
+cap-moi	1005		HGM9510N / protections	953	| 52 | AIN24 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Low	
+cap-moi	1005		HGM9510N / protections	998	| 53 | AIN24 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Low	
+cap-moi	1005		HGM9510N / protections	951	| 50 | AIN24 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Open	
+cap-moi	1005		HGM9510N / protections	996	| 51 | AIN24 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Open	
+cap-moi	1005		HGM9510N / protections	954	| 53 | AIN8 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Comm. Failure	
+cap-moi	1005		HGM9510N / protections	999	| 54 | AIN8 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Comm. Failure	
+cap-moi	1005		HGM9510N / protections	1001	| 56 | AIN8 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor High	
+cap-moi	1005		HGM9510N / protections	956	| 55 | AIN8 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor High	
+cap-moi	1005		HGM9510N / protections	1002	| 57 | AIN8 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Low	
+cap-moi	1005		HGM9510N / protections	957	| 56 | AIN8 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Low	
+cap-moi	1005		HGM9510N / protections	1000	| 55 | AIN8 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Open	
+cap-moi	1005		HGM9510N / protections	955	| 54 | AIN8 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Open	
+cap-moi	1005		HGM9510N / protections	944	| 43 | DIN16 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Failure	
+cap-moi	1005		HGM9510N / protections	990	| 44 | DIN16 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Failure	
+cap-moi	1005		HGM9510N / protections	945	| 44 | DIN16 Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Input Alarm	
+cap-moi	1005		HGM9510N / protections	991	| 45 | DIN16 Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Input Alarm	
+cap-moi	1005		HGM9510N / protections	942	| 41 | Digital Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Digital Input Alarm	
+cap-moi	1005		HGM9510N / protections	988	| 42 | Digital Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Digital Input Alarm	
+cap-moi	1005		HGM9510N / protections	929	| 35 | Freq. Asynchrony	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Freq. Asynchrony	
+cap-moi	1005		HGM9510N / protections	935	| 37 | Gen Close Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Close Failure	
+cap-moi	1005		HGM9510N / protections	938	| 38 | Gen Open Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Open Failure	
+cap-moi	1005		HGM9510N / protections	1005	| 60 | Gen Volt Unbalance	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Volt Unbalance	
+cap-moi	1005		HGM9510N / protections	960	| 59 | Gen Volt Unbalance	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Volt Unbalance	
+cap-moi	1005		HGM9510N / protections	1008	| 62 | Ground Relay Close When the controller detects that ground relay close failure, that is, | Failure | breaker close input is inactive after ground relay close outputs, and	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Ground Relay Close Failure	
+cap-moi	1005		HGM9510N / protections	1007	| 61 | MSC Mains Decoupling	dung (doi chieu dong nguon, dung de muc + chu thich bang)	MSC Mains Decoupling	
+cap-moi	1005		HGM9510N / protections	940	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire	dung (doi chieu dong nguon, dung de muc + chu thich bang)	MSC Too Few Sets	
+cap-moi	1005		HGM9510N / protections	986	| 40 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire	dung (doi chieu dong nguon, dung de muc + chu thich bang)	MSC Too Few Sets	
+cap-moi	1005		HGM9510N / protections	972	| 34 | Mains Over Freq.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Over Freq.	
+cap-moi	1005		HGM9510N / protections	977	| 36 | Mains Over Voltage	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Over Voltage	
+cap-moi	1005		HGM9510N / protections	981	| 38 | Mains | ROCOF | issue an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains ROCOF	
+cap-moi	1005		HGM9510N / protections	975	| 35 | Mains Under Freq.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Under Freq.	
+cap-moi	1005		HGM9510N / protections	979	| 37 | Mains Under Voltage	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Under Voltage	
+cap-moi	1005		HGM9510N / protections	984	| 39 | Mains | Vector Shift | set limit, it shall issue an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Vector Shift	
+cap-moi	1005		HGM9510N / protections	941	| 40 | Maintenance Due	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Due	
+cap-moi	1005		HGM9510N / protections	987	| 41 | Maintenance Due	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Due	
+cap-moi	1005		HGM9510N / protections	943	| 42 | PLC Function Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	PLC Function Alarm	
+cap-moi	1005		HGM9510N / protections	989	| 43 | PLC Function Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	PLC Function Alarm	
+cap-moi	1005		HGM9510N / protections	932	| 36 | Phase Asynchrony	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Phase Asynchrony	
+cap-moi	1005		HGM9510N / protections	1003	| 58 | Power Factor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Power Factor Low	
+cap-moi	1005		HGM9510N / protections	958	| 57 | Power Factor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Power Factor Low	
+cap-moi	1005		HGM9510N / protections	1014	| 64 | Static Parallel Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Static Parallel Failure	
+cap-moi	1005		HGM9510N / protections	1004	| 59 | THD High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	THD High	
+cap-moi	1005		HGM9510N / protections	959	| 58 | THD High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	THD High	
+cap-moi	1005		HGM9510N / protections	924	| 34 | Volt. Asynchrony	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Volt. Asynchrony	
+cap-moi	1005		HGM9530N / protections	947	| 46 | AIN24 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Comm. Failure	
+cap-moi	1005		HGM9530N / protections	993	| 47 | AIN24 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Comm. Failure	
+cap-moi	1005		HGM9530N / protections	952	| 51 | AIN24 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor High	
+cap-moi	1005		HGM9530N / protections	997	| 52 | AIN24 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor High	
+cap-moi	1005		HGM9530N / protections	953	| 52 | AIN24 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Low	
+cap-moi	1005		HGM9530N / protections	998	| 53 | AIN24 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Low	
+cap-moi	1005		HGM9530N / protections	951	| 50 | AIN24 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Open	
+cap-moi	1005		HGM9530N / protections	996	| 51 | AIN24 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN24 Sensor Open	
+cap-moi	1005		HGM9530N / protections	954	| 53 | AIN8 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Comm. Failure	
+cap-moi	1005		HGM9530N / protections	999	| 54 | AIN8 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Comm. Failure	
+cap-moi	1005		HGM9530N / protections	1001	| 56 | AIN8 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor High	
+cap-moi	1005		HGM9530N / protections	956	| 55 | AIN8 Sensor High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor High	
+cap-moi	1005		HGM9530N / protections	1002	| 57 | AIN8 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Low	
+cap-moi	1005		HGM9530N / protections	957	| 56 | AIN8 Sensor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Low	
+cap-moi	1005		HGM9530N / protections	1000	| 55 | AIN8 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Open	
+cap-moi	1005		HGM9530N / protections	955	| 54 | AIN8 Sensor Open	dung (doi chieu dong nguon, dung de muc + chu thich bang)	AIN8 Sensor Open	
+cap-moi	1005		HGM9530N / protections	944	| 43 | DIN16 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Failure	
+cap-moi	1005		HGM9530N / protections	990	| 44 | DIN16 Comm. Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Comm. Failure	
+cap-moi	1005		HGM9530N / protections	945	| 44 | DIN16 Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Input Alarm	
+cap-moi	1005		HGM9530N / protections	991	| 45 | DIN16 Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	DIN16 Input Alarm	
+cap-moi	1005		HGM9530N / protections	942	| 41 | Digital Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Digital Input Alarm	
+cap-moi	1005		HGM9530N / protections	988	| 42 | Digital Input Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Digital Input Alarm	
+cap-moi	1005		HGM9530N / protections	929	| 35 | Freq. Asynchrony	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Freq. Asynchrony	
+cap-moi	1005		HGM9530N / protections	935	| 37 | Gen Close Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Close Failure	
+cap-moi	1005		HGM9530N / protections	938	| 38 | Gen Open Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Open Failure	
+cap-moi	1005		HGM9530N / protections	1005	| 60 | Gen Volt Unbalance	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Volt Unbalance	
+cap-moi	1005		HGM9530N / protections	960	| 59 | Gen Volt Unbalance	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Gen Volt Unbalance	
+cap-moi	1005		HGM9530N / protections	1008	| 62 | Ground Relay Close When the controller detects that ground relay close failure, that is, | Failure | breaker close input is inactive after ground relay close outputs, and	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Ground Relay Close Failure	
+cap-moi	1005		HGM9530N / protections	1007	| 61 | MSC Mains Decoupling	dung (doi chieu dong nguon, dung de muc + chu thich bang)	MSC Mains Decoupling	
+cap-moi	1005		HGM9530N / protections	940	| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire	dung (doi chieu dong nguon, dung de muc + chu thich bang)	MSC Too Few Sets	
+cap-moi	1005		HGM9530N / protections	986	| 40 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire	dung (doi chieu dong nguon, dung de muc + chu thich bang)	MSC Too Few Sets	
+cap-moi	1005		HGM9530N / protections	972	| 34 | Mains Over Freq.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Over Freq.	
+cap-moi	1005		HGM9530N / protections	977	| 36 | Mains Over Voltage	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Over Voltage	
+cap-moi	1005		HGM9530N / protections	981	| 38 | Mains | ROCOF | issue an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains ROCOF	
+cap-moi	1005		HGM9530N / protections	975	| 35 | Mains Under Freq.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Under Freq.	
+cap-moi	1005		HGM9530N / protections	979	| 37 | Mains Under Voltage	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Under Voltage	
+cap-moi	1005		HGM9530N / protections	984	| 39 | Mains | Vector Shift | set limit, it shall issue an alarm signal.	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Mains Vector Shift	
+cap-moi	1005		HGM9530N / protections	941	| 40 | Maintenance Due	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Due	
+cap-moi	1005		HGM9530N / protections	987	| 41 | Maintenance Due	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Maintenance Due	
+cap-moi	1005		HGM9530N / protections	943	| 42 | PLC Function Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	PLC Function Alarm	
+cap-moi	1005		HGM9530N / protections	989	| 43 | PLC Function Alarm	dung (doi chieu dong nguon, dung de muc + chu thich bang)	PLC Function Alarm	
+cap-moi	1005		HGM9530N / protections	932	| 36 | Phase Asynchrony	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Phase Asynchrony	
+cap-moi	1005		HGM9530N / protections	1003	| 58 | Power Factor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Power Factor Low	
+cap-moi	1005		HGM9530N / protections	958	| 57 | Power Factor Low	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Power Factor Low	
+cap-moi	1005		HGM9530N / protections	1014	| 64 | Static Parallel Failure	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Static Parallel Failure	
+cap-moi	1005		HGM9530N / protections	1004	| 59 | THD High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	THD High	
+cap-moi	1005		HGM9530N / protections	959	| 58 | THD High	dung (doi chieu dong nguon, dung de muc + chu thich bang)	THD High	
+cap-moi	1005		HGM9530N / protections	924	| 34 | Volt. Asynchrony	dung (doi chieu dong nguon, dung de muc + chu thich bang)	Volt. Asynchrony	
+doi-dong-nguon	1005		HGM9510N / protections		(947, '| 46 | AIN24 Comm. Failure')	chu giu nguyen; dong cu [(1092, '| 53 | AIN24 Comm. Failure')]	AIN24 Comm. Failure	
+doi-dong-nguon	1005		HGM9510N / protections		(952, '| 51 | AIN24 Sensor High')	chu giu nguyen; dong cu [(1097, '| 58 | AIN24 Sensor High')]	AIN24 Sensor High	
+doi-dong-nguon	1005		HGM9510N / protections		(953, '| 52 | AIN24 Sensor Low')	chu giu nguyen; dong cu [(1098, '| 59 | AIN24 Sensor Low')]	AIN24 Sensor Low	
+doi-dong-nguon	1005		HGM9510N / protections		(951, '| 50 | AIN24 Sensor Open')	chu giu nguyen; dong cu [(1096, '| 57 | AIN24 Sensor Open')]	AIN24 Sensor Open	
+doi-dong-nguon	1005		HGM9510N / protections		(954, '| 53 | AIN8 Comm. Failure')	chu giu nguyen; dong cu [(1099, '| 60 | AIN8 Comm. Failure')]	AIN8 Comm. Failure	
+doi-dong-nguon	1005		HGM9510N / protections		(956, '| 55 | AIN8 Sensor High')	chu giu nguyen; dong cu [(1101, '| 62 | AIN8 Sensor High')]	AIN8 Sensor High	
+doi-dong-nguon	1005		HGM9510N / protections		(957, '| 56 | AIN8 Sensor Low')	chu giu nguyen; dong cu [(1102, '| 63 | AIN8 Sensor Low')]	AIN8 Sensor Low	
+doi-dong-nguon	1005		HGM9510N / protections		(955, '| 54 | AIN8 Sensor Open')	chu giu nguyen; dong cu [(1100, '| 61 | AIN8 Sensor Open')]	AIN8 Sensor Open	
+doi-dong-nguon	1005		HGM9510N / protections		(944, '| 43 | DIN16 Comm. Failure')	chu giu nguyen; dong cu [(1089, '| 50 | DIN16 Comm. Failure')]	DIN16 Comm. Failure	
+doi-dong-nguon	1005		HGM9510N / protections		(945, '| 44 | DIN16 Input Alarm')	chu giu nguyen; dong cu [(1090, '| 51 | DIN16 Input Alarm | When DIN16 input is set users-defined and if it is active, the controller')]	DIN16 Input Alarm	
+doi-dong-nguon	1005		HGM9510N / protections		(942, '| 41 | Digital Input Alarm')	chu giu nguyen; dong cu [(1087, '| 48 | Digital Input Alarm')]	Digital Input Alarm	
+doi-dong-nguon	1005		HGM9510N / protections		(960, '| 59 | Gen Volt Unbalance')	chu giu nguyen; dong cu [(1105, '| 66 | Gen Volt Unbalance')]	Gen Volt Unbalance	
+doi-dong-nguon	1005		HGM9510N / protections		(940, '| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire')	chu giu nguyen; dong cu [(1077, '| 43 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire')]	MSC Too Few Sets	
+doi-dong-nguon	1005		HGM9510N / protections		(941, '| 40 | Maintenance Due')	chu giu nguyen; dong cu [(1078, '| 44 | Maintenance Due')]	Maintenance Due	
+doi-dong-nguon	1005		HGM9510N / protections		(943, '| 42 | PLC Function Alarm')	chu giu nguyen; dong cu [(1088, '| 49 | PLC Function Alarm')]	PLC Function Alarm	
+doi-dong-nguon	1005		HGM9510N / protections		(958, '| 57 | Power Factor Low')	chu giu nguyen; dong cu [(1103, '| 64 | Power Factor Low')]	Power Factor Low	
+doi-dong-nguon	1005		HGM9510N / protections		(959, '| 58 | THD High')	chu giu nguyen; dong cu [(1104, '| 65 | THD High')]	THD High	
+doi-dong-nguon	1005		HGM9530N / protections		(947, '| 46 | AIN24 Comm. Failure')	chu giu nguyen; dong cu [(1092, '| 53 | AIN24 Comm. Failure')]	AIN24 Comm. Failure	
+doi-dong-nguon	1005		HGM9530N / protections		(952, '| 51 | AIN24 Sensor High')	chu giu nguyen; dong cu [(1097, '| 58 | AIN24 Sensor High')]	AIN24 Sensor High	
+doi-dong-nguon	1005		HGM9530N / protections		(953, '| 52 | AIN24 Sensor Low')	chu giu nguyen; dong cu [(1098, '| 59 | AIN24 Sensor Low')]	AIN24 Sensor Low	
+doi-dong-nguon	1005		HGM9530N / protections		(951, '| 50 | AIN24 Sensor Open')	chu giu nguyen; dong cu [(1096, '| 57 | AIN24 Sensor Open')]	AIN24 Sensor Open	
+doi-dong-nguon	1005		HGM9530N / protections		(954, '| 53 | AIN8 Comm. Failure')	chu giu nguyen; dong cu [(1099, '| 60 | AIN8 Comm. Failure')]	AIN8 Comm. Failure	
+doi-dong-nguon	1005		HGM9530N / protections		(956, '| 55 | AIN8 Sensor High')	chu giu nguyen; dong cu [(1101, '| 62 | AIN8 Sensor High')]	AIN8 Sensor High	
+doi-dong-nguon	1005		HGM9530N / protections		(957, '| 56 | AIN8 Sensor Low')	chu giu nguyen; dong cu [(1102, '| 63 | AIN8 Sensor Low')]	AIN8 Sensor Low	
+doi-dong-nguon	1005		HGM9530N / protections		(955, '| 54 | AIN8 Sensor Open')	chu giu nguyen; dong cu [(1100, '| 61 | AIN8 Sensor Open')]	AIN8 Sensor Open	
+doi-dong-nguon	1005		HGM9530N / protections		(944, '| 43 | DIN16 Comm. Failure')	chu giu nguyen; dong cu [(1089, '| 50 | DIN16 Comm. Failure')]	DIN16 Comm. Failure	
+doi-dong-nguon	1005		HGM9530N / protections		(945, '| 44 | DIN16 Input Alarm')	chu giu nguyen; dong cu [(1090, '| 51 | DIN16 Input Alarm | When DIN16 input is set users-defined and if it is active, the controller')]	DIN16 Input Alarm	
+doi-dong-nguon	1005		HGM9530N / protections		(942, '| 41 | Digital Input Alarm')	chu giu nguyen; dong cu [(1087, '| 48 | Digital Input Alarm')]	Digital Input Alarm	
+doi-dong-nguon	1005		HGM9530N / protections		(960, '| 59 | Gen Volt Unbalance')	chu giu nguyen; dong cu [(1105, '| 66 | Gen Volt Unbalance')]	Gen Volt Unbalance	
+doi-dong-nguon	1005		HGM9530N / protections		(940, '| 39 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire')	chu giu nguyen; dong cu [(1077, '| 43 | MSC Too Few Sets | signal. There are 2 possible reasons: a) the communication wire')]	MSC Too Few Sets	
+doi-dong-nguon	1005		HGM9530N / protections		(941, '| 40 | Maintenance Due')	chu giu nguyen; dong cu [(1078, '| 44 | Maintenance Due')]	Maintenance Due	
+doi-dong-nguon	1005		HGM9530N / protections		(943, '| 42 | PLC Function Alarm')	chu giu nguyen; dong cu [(1088, '| 49 | PLC Function Alarm')]	PLC Function Alarm	
+doi-dong-nguon	1005		HGM9530N / protections		(958, '| 57 | Power Factor Low')	chu giu nguyen; dong cu [(1103, '| 64 | Power Factor Low')]	Power Factor Low	
+doi-dong-nguon	1005		HGM9530N / protections		(959, '| 58 | THD High')	chu giu nguyen; dong cu [(1104, '| 65 | THD High')]	THD High	
