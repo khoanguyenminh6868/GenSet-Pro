@@ -1,0 +1,257 @@
+make	model	so_truong_moi	dong_con	bao_ve	canh_bao	nguyen_van	dau_nhom_con	dong_ten_nguon	bool_rieng
+SmartGen	HGM9510N	9	125	59	64	118	5	0	5
+SmartGen	HGM9530N	9	125	59	64	118	5	0	5
+SmartGen	HGM9420N	8	84	27	55	77	5	1	4
+SmartGen	HGM9510	9	81	43	36	71	7	3	5
+SmartGen	HGM9530	8	80	43	36	71	7	3	5
+SmartGen	HGM9620	8	67	33	32	61	4	0	4
+SmartGen	HGM7210	8	66	31	32	59	5	1	3
+SmartGen	HGM7210CAN	8	66	31	32	59	5	1	3
+SmartGen	HGM7220	8	66	31	32	59	5	1	3
+SmartGen	HGM7220CAN	8	66	31	32	59	5	1	3
+SmartGen	HGM7110N	6	64	31	32	60	4	0	3
+SmartGen	HGM4020T	7	56	28	25	51	4	0	2
+SmartGen	HGM9520	7	52	27	25	47	5	0	5
+SmartGen	HGM9320	8	47	19	25	39	5	1	4
+SmartGen	HGM9310	8	47	19	25	39	5	1	4
+SmartGen	HGM6120N	5	41	25	15	38	4	0	2
+SmartGen	HGM6110N	5	41	25	15	38	4	0	2
+SmartGen	HGM6120CAN	5	41	25	15	38	4	0	2
+SmartGen	HGM6110NC	5	41	25	15	38	4	0	2
+SmartGen	HGM6110CAN	5	41	25	15	38	4	0	2
+SmartGen	HGM6120NC	5	41	25	15	38	4	0	2
+Deep Sea	DSE7320MKII	8	27	10	14	20	4	1	3
+Deep Sea	DSE7310 MKII	8	27	10	14	20	4	1	3
+DEIF	AGC-150	9	26	20	0	0	5	19	1
+DEIF	AGC-4	6	24	21	0	0	5	19	2
+SmartGen	HGM420	6	23	13	8	19	4	0	2
+ComAp	InteliGen 500	7	23	20	0	0	4	20	0
+ComAp	InteliGen 4	6	22	20	0	0	4	20	0
+ComAp	InteliGen 1000	7	19	18	0	0	3	16	2
+ComAp	InteliGen NT	6	18	17	0	0	3	17	0
+ComAp	InteliGen NTC	6	18	17	0	0	3	17	0
+ComAp	InteliLite 4 AMF9	6	18	14	0	0	3	14	0
+ComAp	InteliNano AMF5	6	18	15	0	0	3	14	1
+ComAp	InteliLite 4 MRS16	6	17	13	0	0	3	13	0
+ComAp	InteliLite 4 AMF25	6	17	13	0	0	3	13	0
+ComAp	InteliLite 4 AMF20	5	16	12	0	0	3	12	0
+ComAp	InteliLite 4 AMF8	5	16	12	0	0	3	12	0
+ComAp	InteliSys NTC	6	15	14	0	0	3	14	0
+ComAp	InteliSys Gas	5	14	14	0	0	2	13	1
+SmartGen	HGM6120UC	4	13	11	2	11	4	0	2
+Datakom	DKG-309	7	12	5	4	0	5	6	3
+SmartGen	HGM6120U	3	11	11	0	9	3	0	2
+SmartGen	HGM6110U	3	11	11	0	9	3	0	2
+Woodward	easYgen-3100	4	11	10	0	3	4	6	1
+SmartGen	HGM6110UC	3	11	11	0	9	3	0	2
+ComAp	InteliMains NTC	4	11	11	0	0	2	11	0
+DEIF	SGC-420	4	10	9	0	0	2	9	0
+Datakom	DKG-307	6	9	5	3	0	4	5	3
+Deep Sea	DSE8660 MKII	5	6	1	0	0	1	0	1
+SICES	DST4602Evolution	6	6	4	0	0	3	0	4
+Deep Sea	DSE6110 MKIII	5	5	1	0	0	1	0	1
+Deep Sea	DSE8620 MKII	5	5	3	0	0	2	0	3
+SmartGen	HGM9610	5	5	3	0	0	2	0	3
+Deep Sea	DSE6120 MKIII	4	4	1	0	0	1	0	1
+Deep Sea	DSE7210	4	4	1	0	0	1	0	1
+Deep Sea	DSE7410 MKII	4	4	1	0	0	1	0	1
+Deep Sea	DSE7420 MKII	4	4	1	0	0	1	0	1
+SICES	GC600	4	4	3	0	0	2	0	3
+SmartGen	HGM7120N	4	4	3	0	0	2	0	3
+Deep Sea	DSE8610MKII	3	3	1	0	0	1	0	1
+Deep Sea	DSE8680	3	3	0	0	0	0	0	0
+SmartGen	HGM410	3	3	1	0	0	1	0	1
+Deep Sea	DSE3110	2	2	1	0	0	1	0	1
+ComAp	InteliDrive	2	2	1	0	0	1	0	1
+Datakom	DKG-116	1	1	1	0	0	1	0	1
+Deep Sea	DSE4520 MKII	1	1	0	0	0	0	0	0
+Deep Sea	DSE6010 MKII	1	1	0	0	0	0	0	0
+Woodward	easYgen-1800	1	1	0	0	0	0	0	0
+Deep Sea	DSE4610	1	1	0	0	0	0	0	0
+Woodward	easYgen-1400	1	1	0	0	0	0	0	0
+Woodward	easYgen-1600	1	1	0	0	0	0	0	0
+Woodward	easYgen-1700	1	1	0	0	0	0	0	0
+Woodward	easYgen-3400	1	1	0	0	0	0	0	0
+Woodward	easYgen-3500	1	1	0	0	0	0	0	0
+Deep Sea	DSE7320	0	0	0	0	0	0	0	0
+Deep Sea	DSE8610	0	0	0	0	0	0	0	0
+Deep Sea	DSE6120	0	0	0	0	0	0	0	0
+SmartGen	HGM6110	0	0	0	0	0	0	0	0
+Deep Sea	DSE6020	0	0	0	0	0	0	0	0
+ComAp	AMF25	0	0	0	0	0	0	0	0
+SmartGen	HGM6120	0	0	0	0	0	0	0	0
+Deep Sea	DSE4520	0	0	0	0	0	0	0	0
+Deep Sea	DSE7310	0	0	0	0	0	0	0	0
+ComAp	AMF20	0	0	0	0	0	0	0	0
+Deep Sea	DSE7420	0	0	0	0	0	0	0	0
+Deep Sea	DSE8620	0	0	0	0	0	0	0	0
+Deep Sea	DSE4620	0	0	0	0	0	0	0	0
+Deep Sea	DSE6120 MKII	0	0	0	0	0	0	0	0
+ComAp	InteliGen	0	0	0	0	0	0	0	0
+Deep Sea	DSE8660	0	0	0	0	0	0	0	0
+ComAp	AMF8	0	0	0	0	0	0	0	0
+Deep Sea	DSE6110	0	0	0	0	0	0	0	0
+Deep Sea	DSE7120	0	0	0	0	0	0	0	0
+Deep Sea	DSE7220	0	0	0	0	0	0	0	0
+Rehlko / Kohler	APM403	0	0	0	0	0	0	0	0
+Deep Sea	DSE7410	0	0	0	0	0	0	0	0
+ComAp	IG1000	0	0	0	0	0	0	0	0
+Rehlko	APM303	0	0	0	0	0	0	0	0
+Deep Sea	DSE4510	0	0	0	0	0	0	0	0
+Deep Sea	DSE6020 MKII	0	0	0	0	0	0	0	0
+Deep Sea	DSE6110 MKII	0	0	0	0	0	0	0	0
+Deep Sea	DSE7120MKII	0	0	0	0	0	0	0	0
+SmartGen	HGM6100N	0	0	0	0	0	0	0	0
+ComAp	InteliLite	0	0	0	0	0	0	0	0
+ComAp	MRS10	0	0	0	0	0	0	0	0
+ComAp	MRS16	0	0	0	0	0	0	0	0
+Cummins	PowerCommand 3.3	0	0	0	0	0	0	0	0
+SmartGen	HGM1375	0	0	0	0	0	0	0	0
+LONGHONG / SmartGen	6110K	0	0	0	0	0	0	0	0
+ComAp	AMF9	0	0	0	0	0	0	0	0
+Cat	GCCP 1.3	0	0	0	0	0	0	0	0
+SmartGen	HGM1875	0	0	0	0	0	0	0	0
+PowerLink	PLC-920	0	0	0	0	0	0	0	0
+DynaGen	TG350	0	0	0	0	0	0	0	0
+ComAp	AC03	0	0	0	0	0	0	0	0
+DEIF	AGC	0	0	0	0	0	0	0	0
+ComAp	AMF5	0	0	0	0	0	0	0	0
+Electra Molins	AUT-MP12	0	0	0	0	0	0	0	0
+Electra Molins	AUT-MP15	0	0	0	0	0	0	0	0
+Datakom	DKG-317	0	0	0	0	0	0	0	0
+Deep Sea	DSE 334	0	0	0	0	0	0	0	0
+Deep Sea	DSE G4500	0	0	0	0	0	0	0	0
+Deep Sea	DSE4310	0	0	0	0	0	0	0	0
+Deep Sea	DSE4320	0	0	0	0	0	0	0	0
+Deep Sea	DSE4410	0	0	0	0	0	0	0	0
+Deep Sea	DSE4420	0	0	0	0	0	0	0	0
+Deep Sea	DSE5500	0	0	0	0	0	0	0	0
+Deep Sea	DSE5510	0	0	0	0	0	0	0	0
+Deep Sea	DSE6010	0	0	0	0	0	0	0	0
+Deep Sea	DSE6610	0	0	0	0	0	0	0	0
+Deep Sea	DSE6620	0	0	0	0	0	0	0	0
+Deep Sea	DSE7000	0	0	0	0	0	0	0	0
+Deep Sea	DSE7110	0	0	0	0	0	0	0	0
+Deep Sea	DSE7110 MKII	0	0	0	0	0	0	0	0
+Deep Sea	DSE7200	0	0	0	0	0	0	0	0
+Deep Sea	DSE7300	0	0	0	0	0	0	0	0
+Deep Sea	DSE7450	0	0	0	0	0	0	0	0
+Deep Sea	DSE7500	0	0	0	0	0	0	0	0
+Deep Sea	DSE7510	0	0	0	0	0	0	0	0
+Deep Sea	DSE7570	0	0	0	0	0	0	0	0
+Deep Sea	DSE8000	0	0	0	0	0	0	0	0
+Deep Sea	DSE8003	0	0	0	0	0	0	0	0
+Deep Sea	DSE8003 MKII	0	0	0	0	0	0	0	0
+Deep Sea	DSE8004	0	0	0	0	0	0	0	0
+Deep Sea	DSE8005	0	0	0	0	0	0	0	0
+Deep Sea	DSE8710	0	0	0	0	0	0	0	0
+Deep Sea	DSE8760	0	0	0	0	0	0	0	0
+Deep Sea	DSE8810	0	0	0	0	0	0	0	0
+Deep Sea	DSE8860	0	0	0	0	0	0	0	0
+Deep Sea	DSE8920	0	0	0	0	0	0	0	0
+Deep Sea	DSE8920MKII	0	0	0	0	0	0	0	0
+Woodward	easYgen-100	0	0	0	0	0	0	0	0
+Woodward	easYgen-1000	0	0	0	0	0	0	0	0
+Woodward	easYgen-3200	0	0	0	0	0	0	0	0
+Woodward	easYgen-3500XT	0	0	0	0	0	0	0	0
+SICES	GC310	0	0	0	0	0	0	0	0
+SICES	GC315	0	0	0	0	0	0	0	0
+SICES	GC315Plus	0	0	0	0	0	0	0	0
+SICES	GC350	0	0	0	0	0	0	0	0
+SICES	GC400	0	0	0	0	0	0	0	0
+SICES	GC500Plus	0	0	0	0	0	0	0	0
+Cat	GCCP	0	0	0	0	0	0	0	0
+Cat	GCCP 1.2	0	0	0	0	0	0	0	0
+SmartGen	HGM1000E	0	0	0	0	0	0	0	0
+SmartGen	HGM1100E	0	0	0	0	0	0	0	0
+SmartGen	HGM1250E	0	0	0	0	0	0	0	0
+SmartGen	HGM1500E	0	0	0	0	0	0	0	0
+SmartGen	HGM1500EA	0	0	0	0	0	0	0	0
+SmartGen	HGM1500EB	0	0	0	0	0	0	0	0
+SmartGen	HGM1650E	0	0	0	0	0	0	0	0
+SmartGen	HGM1650EA	0	0	0	0	0	0	0	0
+SmartGen	HGM1650EB	0	0	0	0	0	0	0	0
+SmartGen	HGM1790	0	0	0	0	0	0	0	0
+SmartGen	HGM2063E	0	0	0	0	0	0	0	0
+SmartGen	HGM2063EA	0	0	0	0	0	0	0	0
+SmartGen	HGM2200E	0	0	0	0	0	0	0	0
+SmartGen	HGM2200EA	0	0	0	0	0	0	0	0
+SmartGen	HGM2250E	0	0	0	0	0	0	0	0
+SmartGen	HGM2250EA	0	0	0	0	0	0	0	0
+SmartGen	HGM2500E	0	0	0	0	0	0	0	0
+SmartGen	HGM2500EA	0	0	0	0	0	0	0	0
+SmartGen	HGM2500EB	0	0	0	0	0	0	0	0
+SmartGen	HGM2500EC	0	0	0	0	0	0	0	0
+SmartGen	HGM2750E	0	0	0	0	0	0	0	0
+SmartGen	HGM2750EA	0	0	0	0	0	0	0	0
+SmartGen	HGM3000E	0	0	0	0	0	0	0	0
+SmartGen	HGM3000EA	0	0	0	0	0	0	0	0
+SmartGen	HGM3300E	0	0	0	0	0	0	0	0
+SmartGen	HGM3300EA	0	0	0	0	0	0	0	0
+SmartGen	HGM3300EB	0	0	0	0	0	0	0	0
+SmartGen	HGM3438E	0	0	0	0	0	0	0	0
+SmartGen	HGM3438EA	0	0	0	0	0	0	0	0
+SmartGen	HGM3575	0	0	0	0	0	0	0	0
+SmartGen	HGM3575E	0	0	0	0	0	0	0	0
+SmartGen	HGM3750E	0	0	0	0	0	0	0	0
+SmartGen	HGM3750EA	0	0	0	0	0	0	0	0
+SmartGen	HGM4125E	0	0	0	0	0	0	0	0
+SmartGen	HGM4125EA	0	0	0	0	0	0	0	0
+SmartGen	HGM6100CAN	0	0	0	0	0	0	0	0
+SmartGen	HGM6100U	0	0	0	0	0	0	0	0
+SmartGen	HGM6120CAN-4G	0	0	0	0	0	0	0	0
+SmartGen	HGM6500	0	0	0	0	0	0	0	0
+SmartGen	HGM7100A	0	0	0	0	0	0	0	0
+SmartGen	HGM7100N	0	0	0	0	0	0	0	0
+SmartGen	HGM7110	0	0	0	0	0	0	0	0
+SmartGen	HGM7120A	0	0	0	0	0	0	0	0
+SmartGen	HGM7120UC	0	0	0	0	0	0	0	0
+SmartGen	HGM7200	0	0	0	0	0	0	0	0
+SmartGen	HGM9210	0	0	0	0	0	0	0	0
+SmartGen	HGM9220	0	0	0	0	0	0	0	0
+SmartGen	HGM9310CAN	0	0	0	0	0	0	0	0
+SmartGen	HGM9310MPU	0	0	0	0	0	0	0	0
+SmartGen	HGM9320CAN	0	0	0	0	0	0	0	0
+SmartGen	HGM9320MPU	0	0	0	0	0	0	0	0
+SmartGen	HGM9410	0	0	0	0	0	0	0	0
+SmartGen	HGM9420	0	0	0	0	0	0	0	0
+SmartGen	HGM9420LT	0	0	0	0	0	0	0	0
+SmartGen	HGM9500	0	0	0	0	0	0	0	0
+SmartGen	HGM9520N	0	0	0	0	0	0	0	0
+SmartGen	HGM9540	0	0	0	0	0	0	0	0
+SmartGen	HGM9600	0	0	0	0	0	0	0	0
+ComAp	IG-NT	0	0	0	0	0	0	0	0
+ComAp	IG-NTC-BB	0	0	0	0	0	0	0	0
+ComAp	IG200	0	0	0	0	0	0	0	0
+ComAp	IG500	0	0	0	0	0	0	0	0
+ComAp	InteliDrive DCU Marine	0	0	0	0	0	0	0	0
+ComAp	InteliGen 1000 Marine	0	0	0	0	0	0	0	0
+ComAp	InteliLite 4	0	0	0	0	0	0	0	0
+ComAp	InteliLITE MRS15	0	0	0	0	0	0	0	0
+ComAp	InteliLite NT AMF20	0	0	0	0	0	0	0	0
+ComAp	InteliLITE NT MRS15	0	0	0	0	0	0	0	0
+ComAp	InteliMains	0	0	0	0	0	0	0	0
+ComAp	InteliNano	0	0	0	0	0	0	0	0
+ComAp	InteliSys	0	0	0	0	0	0	0	0
+ComAp	InteliSys NT	0	0	0	0	0	0	0	0
+ComAp	InteliVision 15 Touch	0	0	0	0	0	0	0	0
+Rehlko	M80-D	0	0	0	0	0	0	0	0
+Electra Molins	MP15	0	0	0	0	0	0	0	0
+Cummins	PC 1.2	0	0	0	0	0	0	0	0
+PowerLink	PLC-500	0	0	0	0	0	0	0	0
+Cummins	PowerCommand 1.1	0	0	0	0	0	0	0	0
+Cummins	PowerCommand 1.2	0	0	0	0	0	0	0	0
+Cummins	PowerCommand 2.2	0	0	0	0	0	0	0	0
+Cummins	PowerStart 0600	0	0	0	0	0	0	0	0
+Cummins	PS0600	0	0	0	0	0	0	0	0
+Lovato	RGK420SA	0	0	0	0	0	0	0	0
+Deep Sea	Deep Sea (không ghi model)	0	0	0	0	0	0	0	0
+ComAp	ComAp (không ghi model)	0	0	0	0	0	0	0	0
+SmartGen	SmartGen (không ghi model)	0	0	0	0	0	0	0	0
+DEIF	DEIF (không ghi model)	0	0	0	0	0	0	0	0
+Mebay	Mebay (không ghi model)	0	0	0	0	0	0	0	0
+Harsen	Harsen (không ghi model)	0	0	0	0	0	0	0	0
+Datakom	Datakom (không ghi model)	0	0	0	0	0	0	0	0
+Woodward	Woodward (không ghi model)	0	0	0	0	0	0	0	0
+Shuangling	Shuangling (không ghi model)	0	0	0	0	0	0	0	0
+Xingnuo	Xingnuo (không ghi model)	0	0	0	0	0	0	0	0
