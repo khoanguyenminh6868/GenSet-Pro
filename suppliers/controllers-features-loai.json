@@ -2875,12 +2875,104 @@
    {
     "line": "ECU FAIL (warning): Set when an engine fault code is received from the ECU of the electronic engine.",
     "why": "(ONLY CANBUS VERSIONS): ECU FAIL chỉ của bản CANBUS, không gắn cho model gốc DKG-307 / 309 (soát điều phối PR G phần 2, E)"
+   },
+   {
+    "line": "| 11 | Battery Over When controller detects the battery voltage is higher than the | Voltage | set value, it will send warning signal.",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 11 HGM9520 'Battery' + 'Voltage', chữ 'Over' nằm trong dòng mô tả"
+   },
+   {
+    "line": "| 18 | Gen Phase When controller detects the reverse phase, it will send | Sequence Wrong | warning signal.",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 18 HGM9520 'Gen' + 'Sequence Wrong', chữ 'Phase' nằm trong dòng mô tả"
+   },
+   {
+    "line": "| 65 | Ground | Relay | Open",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 65 HGM9510N/9530N 'Ground Relay Open' mất chữ 'Failure'"
+   },
+   {
+    "line": "| 18 | Gen Phase Sequence",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 18 HGM9600 'Gen Phase Sequence', chữ 'Wrong' ở dòng riêng sau mô tả"
    }
   ],
   "protections": [
    {
     "line": "ECU FAIL (alarm): Set if no information has been received during 3 seconds from the ECU of the",
     "why": "(ONLY CANBUS VERSIONS): ECU FAIL chỉ của bản CANBUS, không gắn cho model gốc DKG-307 / 309 (soát điều phối PR G phần 2, E)"
+   },
+   {
+    "line": "| 24 | Over Speed | Shutdown | When over speed shutdown input is active, controller will send shutdown | Input Alarm | alarm signal and it will be displayed in LCD.",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 24 HGM6100N 'Over Speed' + '| Shutdown |' + '| Input Alarm |' — không chắc tên là 'Over Speed Shutdown Input Alarm' hay 'Over Speed Shutdown Input' (mô tả 'When over speed shutdown input is active'): không đọc"
+   },
+   {
+    "line": "| 11 | Gen | Frequency | and the corresponding alarm information will be displayed on",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 11 HGM400 'Gen' + 'Frequency' mất chữ Over / Under, không biết quá hay thấp tần"
+   },
+   {
+    "line": "| 24 | Low Fuel Level (sensor type: level sensor) has fallen below the pre-set | 2 | value, it will initiate a shutdown alarm and the corresponding | Maintenance | maintenance time and the action select “Shutdown”, it will",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 24 HGM400 'Low Fuel Level' ghép nhầm '| Maintenance |' của mục 25 'Maintenance Due'"
+   },
+   {
+    "line": "| 4 | Loss | of | Speed | When controller detects the generator speed is 0 and the | Signal | action select ―Shutdown‖, it will send a shutdown signal.",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 4 HGM9520 'Loss' + 'Signal', dòng '| of | Speed |' không đọc được"
+   },
+   {
+    "line": "| 8 | Genset | Voltage | below the pre-set value, it will initiate a shutdown alarm.",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 8 HGM93XX 'Genset' + 'Voltage' mất chữ Under"
+   },
+   {
+    "line": "| 56 | Difference High",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 56 HGM9510N/9530N 'Difference High' mất 'AIN24 Cylinder Temp.'"
+   },
+   {
+    "line": "| 67 | Ground breaker close input is inactive after ground relay close outputs, and | Failure | then it will initiate an alarm signal.",
+    "why": "bộ đọc B mục cảnh báo SmartGen (soát tay 03/12/2026): mục 67 HGM9510N/9530N 'Ground' + 'Failure' mất 'Relay Close'"
+   },
+   {
+    "line": "| 49 | Difference High",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP mục 49 / 1011 TRIP AND STOP mục 49 'Difference High' mất 'AIN24 Cylinder Temp.' (như mục 56 SHUTDOWN 1005)"
+   },
+   {
+    "line": "| 50 | Difference High",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP AND STOP mục 50 HGM9510N/9530N 'Difference High' mất 'AIN24 Cylinder Temp.'"
+   },
+   {
+    "line": "| 52 | Difference High",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP mục 52 HGM9420N 'Difference High' mất 'AIN24 Cylinder Temp.'"
+   },
+   {
+    "line": "| 60 | Ground Relay Close",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP mục 60 HGM9510N/9530N 'Ground Relay Close' mất 'Failure' (TRIP AND STOP mục 62 đọc đủ 'Ground Relay Close Failure')"
+   },
+   {
+    "line": "| 61 | Ground Relay Open",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP mục 61 HGM9510N/9530N 'Ground Relay Open' mất 'Failure' (như mục 65 cảnh báo đã loại ở bộ đọc B)"
+   },
+   {
+    "line": "| 63 | Ground Relay Open",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1005 TRIP AND STOP mục 63 HGM9510N/9530N 'Ground Relay Open' mất 'Failure'"
+   },
+   {
+    "line": "| 38 | Maintenance Time 1 | maintenance 1 countdown A or maintenance 1 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP AND STOP mục 38 HGM9420N 'Maintenance Time 1' mất 'Due' (TRIP mục 41 đọc đủ 'Maintenance Time 1 Due')"
+   },
+   {
+    "line": "| 39 | Maintenance Time 2 | maintenance 2 countdown A or maintenance 2 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP AND STOP mục 39 HGM9420N 'Maintenance Time 2' mất 'Due'"
+   },
+   {
+    "line": "| 40 | Maintenance Time 3 | maintenance 3 countdown A or maintenance 3 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 TRIP AND STOP mục 40 HGM9420N 'Maintenance Time 3' mất 'Due'"
+   },
+   {
+    "line": "| 39 | Maintenance Time | 1 | maintenance 1 countdown A or maintenance 1 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 39 HGM9420N 'Maintenance Time 1' mất 'Due'"
+   },
+   {
+    "line": "| 40 | Maintenance Time | 2 | maintenance 2 countdown A or maintenance 2 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 40 HGM9420N 'Maintenance Time 2' mất 'Due'"
+   },
+   {
+    "line": "| 41 | Maintenance Time | 3 | maintenance 3 countdown A or maintenance 3 countdown B, or",
+    "why": "bộ đọc C (soát tay 03/12/2026): smartgen 1011 SHUTDOWN mục 41 HGM9420N 'Maintenance Time 3' mất 'Due'"
    }
   ],
   "languages": [

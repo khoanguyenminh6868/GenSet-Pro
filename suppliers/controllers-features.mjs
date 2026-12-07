@@ -280,7 +280,10 @@ export function sheetCtx(t, models = [], { supplierId = null } = {}) {
   const spanOf = (i, end) => spans.find((x) => x.from === i && x.to === end) || null;
   // (g) Rows of an ANSI table with application columns whose source line is marked in every column (`ansiFullLines`).
   const ansiFull = supplierId && t.n != null ? ansiFullLines(supplierId, t.n) : new Set();
-  return { restrict, block, presence, columns, columnOf, colCell, spans, spanOf, starOpt, optStars, ansiFull };
+  // (h) Items of the typed alarm sections (bộ đọc B): rows from … to of one item.
+  const { items: alarmItems, otherHeads } = alarmSections(t, { supplierId });
+  const itemsAt = (from, to) => alarmItems.filter((x) => x.from === from && x.to === to);
+  return { restrict, block, presence, columns, columnOf, colCell, spans, spanOf, starOpt, optStars, ansiFull, alarmItems, itemsAt, otherHeads };
 }
 
 // ---------- Trường chữ / bảng: đọc theo nhãn ô của chính dòng (PR G phần 2, Khoa 25/11/2026) ----------
@@ -427,6 +430,209 @@ const PROT_WORD = /over|under|reverse|fault|unbalance|asymmetr|sequence|loss|exc
 // ALARMS (stop the engine immediately) and LOAD_DUMPS (stop after cooldown) as fault conditions that stop the set, WARNINGS as
 // indication only: (warning) → alarms, (alarm) / (load_dump) → protections. A name without a tag is not classified.
 const TAGGED = /^([A-Z][A-Z0-9 /&_.-]{2,40}?)\s*\((warning|alarm|load_dump)\)\s*:/;
+
+// ---------- Mục cảnh báo có ĐỀ MỤC LOẠI của manual (bộ đọc B, Khoa duyệt 03/12/2026) ----------
+// Phân loại theo ĐỀ MỤC của nguồn, không tự phân loại: "SHUTDOWN ALARM(S)" / "TRIP AND STOP ALARM(S)" / "TRIP ALARM(S)" /
+// "ELECTRICAL TRIP ALARMS" (DSE) → protections; "WARNING ALARM(S)" / "WARNING(S)" → alarms. SmartGen "BLOCK ALARMS" ("only
+// issues warning and the genset does not shut down") → alarms; "SAFETY TRIP ALARMS" / "SAFETY TRIP AND STOP ALARMS" (mở aptomat
+// sau giảm tải, có / không dừng máy) → protections (Khoa duyệt 03/12/2026, đợt thêm). Đề mục loại khác viết hoa ("GSM SHORT
+// MESSAGE ALARM", "SMS MESSAGE ALARM": chức năng nhắn tin, Khoa 03/12/2026: không đọc) → chỉ ghi vào `otherHeads`. Đề mục chỉ nhận
+// khi cả dòng viết HOA (tên mục "Shutdown", "Common Alarm" của bảng ngõ ra không phải đề mục) và không phải dòng mục lục.
+const ALARM_HEAD = /^(?:\|\s*)?(?:\d+(?:\.\d+)*\s*\|?\s*)?((?:[A-Z]+ ){0,4}(?:ALARMS?|WARNINGS?))\s*\|?$/;
+const kindOfHead = (h) => (/^WARNINGS?$|^WARNING ALARMS?$|^BLOCK ALARMS?$/.test(h) ? "alarms" : /^(?:SHUTDOWN|TRIP AND STOP|TRIP|ELECTRICAL TRIP|SAFETY TRIP|SAFETY TRIP AND STOP) ALARMS?$/.test(h) ? "protections" : "other");
+// The next numbered heading ends a section ("| 6 | CONNECTIONS", "| 7 | WIRING CONNECTION", "5.6.2 AUTO CONTROL PROCEDURE",
+// "7.6 | …"): numbers then upper-case words, or a dotted number then a capital.
+const NEXT_HEAD = /^(?:\|\s*)?\d+\s*\|?\s*[A-Z][A-Z0-9 &/,()'.-]{2,}\s*\|?$|^(?:\|\s*)?\d+\.\d+(?:\.\d+)*\s*\|?\s*[A-Z]/;
+// SmartGen item "| 4 | Over Speed" (+ " | description"); the name may run on in the next rows ("| 10 | Oil Pressure" + "| Sensor |
+// When …" + "| Open | warning …") or start in the row above ("| Negative Sequence | When the controller …" + "| 35 | Current").
+// A name may start with a unit number ("| 22 | 1#ATS Fail Warn", HGM4020T: ATS 1 / ATS 2; bộ đọc C, Khoa 03/12/2026).
+const ITEM_ROW = /^\|\s*(\d{1,2})\s*\|\s*((?:\d#)?[A-Z][^|]*?)\s*(?:\|.*)?$/;
+// The caption of the section's own table right under its heading ("5.6 TRIP ALARMS" … "Table 13 Trip Alarms", "6.4 TRIP AND STOP
+// ALARMS" … "Table 10 Trip and Stop Alarms"; bộ đọc C, Khoa 03/12/2026). Such a table is the section's list: its numbers go on
+// from the manual's previous tables or skip items the PDF lost (1005 "5.6 TRIP ALARMS" starts at "| 34 |", 1011 "6.5 SHUTDOWN
+// ALARMS" goes "| 26 |" → "| 35 |"), and a module code is a name ("| 60 | AIN8" + "| Comm. Fail | …"). The next "Table NN"
+// caption (the wiring table "Table 12 Terminal Connection Description") ends it.
+const CAPTION = /^(?:\|\s*)?Table\s+\d+\s*\|?\s*([A-Za-z][A-Za-z ]*?)\s*\|?$/;
+// Only for the headings of brief bộ đọc C (Khoa 03/12/2026: the TRIP / TRIP AND STOP tables of 1005 / 1011, the cut tail of 1011
+// SHUTDOWN). BLOCK / SAFETY TRIP / WARNING tables with a caption are not read this way yet (Khoa to decide: nghiem-thu/bdk-bo-doc-c.md).
+const LATE_HEAD = /^(?:SHUTDOWN|TRIP AND STOP|TRIP) ALARMS?$/;
+const sameHead = (a, b) => a.toUpperCase().replace(/\s+/g, " ").replace(/S$/, "") === b.toUpperCase().replace(/\s+/g, " ").replace(/S$/, "");
+// A module code alone as an item name ("AIN8", "AIN16-M02", "BAC150CAN"): only in a captioned section; it is a piece (one word)
+// unless the rows below give the rest ("| Comm. Fail | …").
+const CODE_NAME = /^[A-Z][A-Z]*\d[A-Z0-9-]*$/;
+const FRAG = /^[A-Z][A-Za-z0-9.]*(?:\s+(?:[A-Z][A-Za-z0-9.]*|\d{1,2}|of|to|and))*$/;
+const DESC = /^(?:[a-z]|When\b|If\b|After\b|The\b|Controller\b|Note\b|NOTE\b)/;
+const fragOf = (cell) => { const c = String(cell ?? "").trim(); return FRAG.test(c) && c.split(/\s+/).length <= 3 && !DESC.test(c) ? c : null; };
+// A row of name words without its number: { parts, desc } with desc = "lower" (the description cell goes on with the sentence of
+// the rows above: "| Failure | the pre-set value, …"), "start" (it starts a description: "| Sensor | When sensor …") or "none" (only
+// name words: "| Pressure | Sensor", "| Too | Few Sets | …").
+const fragRow = (r) => {
+  const s = NFKC(r);
+  if (!s.startsWith("|")) return null;
+  const cells = s.split("|").slice(1).map((x) => x.trim());
+  const a = fragOf(cells[0]);
+  if (!a || /^\d/.test(cells[0])) return null;
+  const b = cells.length > 1 ? fragOf(cells[1]) ?? (/^\d{1,2}(?:\s+[A-Z][A-Za-z.]*){0,2}$/.test(cells[1]) ? cells[1] : null) : null;
+  const d = cells[b ? 2 : 1];
+  return { parts: b ? [a, b] : [a], desc: !d ? "none" : /^[a-z]/.test(d) ? "lower" : "start" };
+};
+// The name cell of an item as written (no sentence cut: "Temp. Sensor Open", "ECU Comm. Failure").
+const nameCell = (s) => NFKC(s).replace(/[\s;,:]+$/, "");
+// A name that is one word, or starts / ends on a word that needs more ("| 2 | Current", "| 5 | Under", "Voltage Battery Over"): a
+// piece of a name the layout split, not read.
+const PIECE_START = /^(?:Shutdown|Warning|Warn|Alarm|Trip|Current|Voltage|Speed|Signal|Circuit|Open|Sensor|Failure|Fault|Due|Wrong|Sequence|Level|Pressure)\b/;
+const PIECE_END = /\b(?:Over|Under|of|to|and|Battery|Flexible|Gen|Genset|Mains|Bus|Oil|Coolant|Fuel|Loss|Negative|Reverse)$/;
+// "Flex." / "Flexible" without "Sensor N" after it ("Flex. Low", "Flexible High"): the sensor number was lost by the layout.
+// A sensor name without its fault ("Flexible Sensor 2", "Oil Pressure Sensor": "Open" lost) and a word twice ("Flexible Sensor 1
+// Low Flexible Sensor": two items run together) are pieces too.
+const pieceName = (n) => {
+  const w = n.split(" ").filter((x) => /^[A-Z]/.test(x));
+  return n.split(" ").length < 2 || PIECE_START.test(n) || PIECE_END.test(n) || /^(?:Flex\.|Flexible)(?!\s+Sensor\s+\d)/.test(n) || /\bSensor(?:\s+\d)?$/.test(n) || new Set(w).size < w.length;
+};
+// Words that end a name ("| Failure | …", "| Open | …", "| Sensor | 1"): such a row goes with the item above, never starts the next.
+const TAIL = /^(?:(?:Low|High|Open|Close|Circuit|Wrong|Failure|Fault|Sequence|Shutdown|Warning|Warn|Alarm|Signal|Current|Voltage|Frequency|Speed|Due|Input|Sensor|Error|\d{1,2})(?:\s+|$))+$/;
+// DSE manual: "IEEE C37.2 - 12 Overspeed Device | …", "IEEE 37.2 – 27 DC Undervoltage | …" (the source drops the "C" on some rows),
+// "IEEE C37.2 – 27DC Undervoltage". Value = the device words of the line + the code as written. Codes 26 / 63 / 71 (thermal device,
+// pressure switch, level switch) are devices, not protections: taken only when the same line names the engine protection (Khoa
+// 03/12/2026, câu 9), and then that name is the value ("High Coolant Temperature (IEEE C37.2 26)").
+const IEEE_ROW = /\b(IEEE\s+C?37\.2)\s*[-–]\s*(\d{1,2}(?:DC)?)\s+([A-Za-z][A-Za-z -]*?)\s*(?:\||$)/;
+const DEVICE_WORD = /Device|Relay|Over|Under|Power|Balance|Sequence|Circuit|Thermal|Switch|voltage|current/i;
+const ENGINE_NAME = /\b(?:High Coolant Temperature|Low Oil Pressure|Oil Pressure Low|Coolant Temp(?:erature)? High|Low Coolant Level|Coolant Level Low|(?:High|Low) Fuel Level|Fuel Level (?:High|Low))\b/;
+// Woodward easYgen-3100XT: "|  | Engine overspeed and underspeed (ANSI 12 & 14).", "|  | Phase over current with voltage restraint |
+// (ANSI 51V)" under "Engine-Control/Protection" / "Generator Protection". Only a whole name + closed "(ANSI …)" on one row; a row
+// cut by the layout ("Directional power (ANSI 32) and reverse" + "| power (ANSI | 32R)") is not read. Rows under the mains heading
+// "Mains Protection (Generator Decoupling)" name the mains side without saying so: read with the heading words before the name
+// ("Mains Protection: Phase shift (ANSI 78)", Khoa duyệt 03/12/2026) so the value says it is the mains side.
+// (The bullet cell is the Symbol-font glyph U+F0B7.)
+const ANSI_SENT = /^[|\s•▪]*([A-Z][^()|]{3,70}?)\s*\|?\s*\(ANSI\s+(\d{2}[A-Z]{0,4}(?:\s*(?:&|\/|,)\s*\d{2}[A-Z]{0,4})*(?:\s*[OU]\/[OU])?)\)\.?\s*$/;
+const protHeadOf = (rows, i) => {
+  for (let j = i - 1; j >= Math.max(0, i - 25); j--) {
+    const s = NFKC(rows[j]);
+    if (!s || s.startsWith("|") || /^[a-z]/.test(s) || /\.$/.test(s)) continue;
+    return s;
+  }
+  return null;
+};
+// Every item of the typed alarm sections of sheet t → [{ from, to, fid, value, kw }] (rows from … to, joined by " ", are the
+// source), plus `otherHeads` = headings of another type (not read).
+export function alarmSections(t, { supplierId = null } = {}) {
+  const rows = t.rows || [], items = [], otherHeads = [], sections = [];
+  let kind = null, last = 0, sec = null;
+  for (let i = 0; i < rows.length; i++) {
+    const l = NFKC(rows[i]);
+    if (/\.{4,}|…{2,}/.test(l)) continue;
+    const h = l.match(ALARM_HEAD);
+    if (h) {
+      kind = kindOfHead(h[1].trim());
+      last = 0;
+      if (kind === "other") { otherHeads.push({ row: i, head: h[1].trim() }); kind = null; }
+      sec = kind ? { kind, head: h[1].trim(), items: [], end: rows.length, caption: false } : null;
+      if (sec) sections.push(sec);
+      continue;
+    }
+    if (!kind) continue;
+    const cap = l.match(CAPTION);
+    if (cap) {
+      if (!sec.items.length && !sec.caption && LATE_HEAD.test(sec.head) && sameHead(cap[1], sec.head)) { sec.caption = true; continue; }
+      if (sec.caption) { sec.end = i; kind = null; sec = null; continue; }
+    }
+    const m = supplierId === "smartgen" ? l.match(ITEM_ROW) : null;
+    // Numbers go up by 1–3 (the layout drops some items); an upper-case name ("| 6 | CONNECTIONS") is the next heading. Under the
+    // caption of the section's own table: any higher number, and a module code as name.
+    const up = m && Number(m[1]) > last && (Number(m[1]) <= last + 3 || sec.caption);
+    if (up && (/[a-z]/.test(m[2]) || (sec.caption && CODE_NAME.test(m[2])))) {
+      last = Number(m[1]);
+      // Name cells after the first ("| 26 | Flex. | Sensor 1"), then the description cell if any.
+      const rest = l.split("|").slice(3).map((x) => x.trim()), more = [];
+      while (rest.length && (fragOf(rest[0]) || /^\d{1,2}$/.test(rest[0]))) more.push(rest.shift());
+      sec.items.push({ row: i, name: [nameCell(m[2]), ...more].join(" "), desc: rest.some(Boolean) });
+      continue;
+    }
+    if (m || NEXT_HEAD.test(l)) { sec.end = i; kind = null; sec = null; }
+  }
+  // SmartGen items "| 4 | Over Speed": the name may be split over rows by the layout. Rows between item k and item k+1 (`gap`) are
+  // given to an item only when the layout leaves one reading (bộ đọc B, soát tay 03/12/2026); any other name words between two
+  // items make both items uncertain → neither is read.
+  //  1. Rows right above the next item are its first words when the next item's own name is a piece ("| 35 | Current", "| 18 |
+  //     Circuit", "| 55 | High"), its row has no description, and the row is not end words: "| Negative Sequence | When …",
+  //     "| Oil Pressure Sensor | controller, and …", "| AIN24 | Cylinder" + "| Temp. | When …" + "| 55 | High".
+  //  2. The other rows go with the item above: name rows right after the item row ("| 10 | Oil Pressure" + "| Sensor | When …" +
+  //     "| Open | warning …"; "| 29 | Flexible" + "| Sensor | 1"), and a row whose description goes on with the sentence above
+  //     ("| Failure | the pre-set value, …"). A row of name words only ("| Battery | Under") only right after an item whose name is
+  //     one word or end words; after a text row only end words with a running sentence. Anything else → both items uncertain.
+  for (const s of sections) s.items.forEach((it, k) => {
+    const next = s.items[k + 1];
+    let stop = next ? next.row : Math.min(s.end, it.row + 6);
+    it.parts ||= [it.name];
+    it.from ??= it.row;
+    it.to = it.row;
+    if (next && !next.desc && pieceName(next.name)) {
+      let j = next.row - 1;
+      const f = fragRow(rows[j]);
+      // A row whose description goes on with a sentence is the next item's only when that sentence starts below this item's row
+      // ("| 19 | Oil Pressure Low" + "When voltage or current input …" + "| Oil Pressure Sensor | controller, and …" + "| 20 |
+      // Wrong"); a sentence begun above this item's row is this item's ("When controller detects …" + "| 2 | High" + "has exceeded
+      // …" + "| Temperature | alarm and …" + "| 3 | Low").
+      const sentence = (a, b) => rows.slice(a, b).some((r) => /^(?:When|If|After|Within)\b/.test(NFKC(r).replace(/^\|[^|]*\|\s*/, "").replace(/^\|\s*/, "")));
+      if (j > it.row && f && f.desc !== "none" && !TAIL.test(f.parts.join(" ")) && (f.desc === "start" || sentence(it.row + 1, j))) {
+        const pre = [...f.parts];
+        while (j - 1 > it.row && fragRow(rows[j - 1])?.desc === "none" && !TAIL.test(fragRow(rows[j - 1]).parts.join(" "))) { j--; pre.unshift(...fragRow(rows[j]).parts); }
+        next.parts = [...pre, next.name];
+        next.from = j;
+        stop = j;
+      }
+    }
+    let chain = true;
+    for (let j = it.row + 1; j < stop; j++) {
+      const f = fragRow(rows[j]);
+      if (!f) { chain = false; continue; }
+      const tail = TAIL.test(f.parts.join(" "));
+      if (f.desc === "lower" && j - it.to <= 4 && (chain || tail || j === stop - 1 || !fragRow(rows[j + 1]))) { it.parts.push(...f.parts); it.to = j; continue; }
+      if (chain && (f.desc === "start" || tail || it.parts.length > 1 || it.name.split(" ").length === 1)) { it.parts.push(...f.parts); it.to = j; continue; }
+      it.bad = true;
+      if (next) next.bad = true;
+      break;
+    }
+  });
+  for (const s of sections) for (const it of s.items) {
+    if (it.bad) continue;
+    const name = it.parts.join(" ").replace(/\s+/g, " ").trim();
+    if (pieceName(name) || name.split(" ").length > 8 || name.length > 60 || skipOf(name) || !balanced(name)) continue;
+    items.push({ from: it.from, to: it.to, fid: s.kind, value: name, kw: `${s.kind}: ${name}` });
+  }
+  // DSE "IEEE C37.2 - NN …" rows inside a typed section.
+  kind = null;
+  for (let i = 0; i < rows.length; i++) {
+    const l = NFKC(rows[i]);
+    if (/\.{4,}|…{2,}/.test(l)) continue;
+    const h = l.match(ALARM_HEAD);
+    if (h) { kind = kindOfHead(h[1].trim()); if (kind === "other") kind = null; continue; }
+    if (kind && NEXT_HEAD.test(l)) { kind = null; continue; }
+    const m = kind && l.match(IEEE_ROW);
+    if (!m) continue;
+    const code = m[2], dev = m[3].trim();
+    if (/^(?:26|63|71)$/.test(code)) {
+      const e = l.match(ENGINE_NAME);
+      if (e) items.push({ from: i, to: i, fid: kind, value: `${e[0]} (${m[1]} ${code})`, kw: `${kind}: ${m[0]}` });
+      continue;
+    }
+    if (!ANSI_PROT.test(code) || !DEVICE_WORD.test(dev) || DANGLING.test(dev)) continue;
+    items.push({ from: i, to: i, fid: kind, value: `${dev} (${m[1]} ${code})`, kw: `${kind}: ${m[0]}` });
+  }
+  // "Name (ANSI NN)" rows under an engine / generator protection heading.
+  rows.forEach((r, i) => {
+    const l = NFKC(r), m = l.match(ANSI_SENT);
+    if (!m || !ANSI_PROT.test(m[2])) return;
+    const head = protHeadOf(rows, i);
+    if (!head || !/\bprotection\b/i.test(head)) return;
+    const mains = /\bmains\b/i.test(head);
+    if (mains && !/^Mains Protection\b/.test(head)) return;
+    const name = m[1].trim();
+    if (NOT_PROT.test(name) || skipOf(name) || DANGLING.test(name)) return;
+    items.push({ from: i, to: i, fid: "protections", value: `${mains ? "Mains Protection: " : ""}${name} (ANSI ${m[2]})`, kw: `protections: ${m[0]}` });
+  });
+  return { items, otherHeads };
+}
 
 // Every (label, value, pos) pair of a row: consecutive cells ("| Continuous Voltage | Rating | 8 V to 35 V DC") and "label: value"
 // inside one cell ("Operating temp.: -40C …", "| Supply voltage | GC315 Link: 8-32V DC").
@@ -605,6 +811,14 @@ export function valuesAt(t, ctx, model, row, rowEnd = null) {
   const col = ctx.columnOf(row);
   if (col && !(row === col.from && rowEnd === col.to && model === col.owner)) return { values: [], skipped: "cot-bien-the", foreign: [], line: t.rows[row] };
   const line = rowEnd == null ? t.rows[row] : t.rows.slice(row, rowEnd + 1).join(" "), mustName = sharedManual(t.title);
+  // Items of a typed alarm section (bộ đọc B) whose source is exactly these rows: a name of the section's type.
+  const itemVals = () => {
+    if (!ctx.itemsAt || col) return [];
+    const l = NFKC(line), ms = mentionsOf(l);
+    if (mustName && !ms.some((m) => m.keys.some((k) => names(k, model)))) return [];
+    return ctx.itemsAt(row, rowEnd ?? row).filter((x) => !deniedOf(x.fid, l) && ownerOK(l, model, 0, ms)).map(({ fid, value, kw }) => ({ fid, value, kw }));
+  };
+  if (rowEnd != null && !col && ctx.itemsAt?.(row, rowEnd).length) return { values: itemVals(), skipped: null, foreign: [], line };
   if (rowEnd != null && !col) {
     const sp = ctx.spanOf(row, rowEnd);
     if (sp) {
@@ -619,7 +833,9 @@ export function valuesAt(t, ctx, model, row, rowEnd = null) {
     return { values: rowFeatures(t.rows, row, model, { mustName, ctx, line: t.rows.slice(row, rowEnd + 1).join(" / "), rowEnd }), skipped: null, foreign: [], line };
   }
   const r = featuresOfLine(line, model, { mustName, ctx, row });
-  return { ...r, values: [...r.values, ...rowFeatures(t.rows, row, model, { mustName, ctx, line: rowEnd == null ? null : line })], line };
+  const values = [...r.values, ...rowFeatures(t.rows, row, model, { mustName, ctx, line: rowEnd == null ? null : line })];
+  for (const v of rowEnd == null ? itemVals() : []) if (!values.some((x) => x.fid === v.fid && JSON.stringify(x.value) === JSON.stringify(v.value))) values.push(v);
+  return { ...r, values, line };
 }
 
 // ---------- Vào bản chuẩn ----------
@@ -668,7 +884,9 @@ export function checkCtlFeatureValues(docs, suppliers = []) {
       const end = it.src.rowEnd ?? it.src.row, span = t.rows.slice(it.src.row, end + 1);
       if (!span.length || span.join(" ") !== it.raw) { bad("raw không phải dòng src.row (… rowEnd) của bảng"); continue; }
       const sh = sheetOf(s, it.src.table);
-      if (otherSheet(t.title) || foreignSheet(t) || span.some((r) => !sh.has.has(`${d.key}\u0000${r}`))) { bad("dòng không thuộc datasheet của chính model"); continue; }
+      // SHARED_ALARM_SHEETS: an item of a typed alarm section (bộ đọc B) of that sheet is of every model listed.
+      const sharedItem = sharedAlarmOf(s.id, t, d.key) && (sh.ctx.itemsAt(it.src.row, end) || []).some((x) => x.fid === fid && x.value === it.value);
+      if (otherSheet(t.title) || foreignSheet(t) || (!sharedItem && span.some((r) => !sh.has.has(`${d.key}\u0000${r}`)))) { bad("dòng không thuộc datasheet của chính model"); continue; }
       if (boolIds.has(fid) && it.value !== true) bad(`trường bool phải là true, có ${JSON.stringify(it.value)}`);
       if (fid === "max_sets" && items.length > 1 && items.some((x) => !x.cond)) bad("nhiều số tổ máy hoà cho một model");
       if (it.cond) { if (fid !== "max_sets" || !condSetsOf(d.key, it)) bad("điều kiện không có ở MAX_SETS_COND"); continue; }
@@ -715,6 +933,18 @@ export const MAX_SETS_COND = [
 export const KHOA_DROP = [
   { model: "HGM9510", fid: "operating_temp", supplierId: "smartgen", n: 1014, value: "(-25~+70)°C", keep: { n: 1003, value: "(-40~+70)°C" } },
 ];
+// Mục cảnh báo có đề mục loại (bộ đọc B) của tờ viết chung cho cả họ — NGOẠI LỆ TƯỜNG MINH (Khoa 03/12/2026, bộ đọc C): tiêu đề tờ
+// nêu mọi model dưới đây, chương bảo vệ / cảnh báo không nêu model nào, nhưng `controllerSheetFacts` (config-bot.mjs, không sửa ở
+// đây) gắn các dòng đó cho model nhắc gần nhất phía trên: Woodward 1003 dòng đầu "easYgen-3100XT/3200XT-P1(-LT)" chỉ nhận ra
+// 3100 nên cả tờ thành của EASYGEN3100 (EASYGEN3200 chỉ được dòng 133); SmartGen 1002 đoạn "| 1) | HGM6120UC, Auto Mode …" làm
+// mục "5.1 WARNINGS" thành của HGM6120UC. Chỉ mục của bộ đọc B (protections / alarms) của đúng tờ (NCC + số nguồn + tiêu đề) được
+// gán thêm cho các model liệt kê; dòng mục nêu tên model khác vẫn theo `ownerOK`. Trường khác của tờ không đổi. KHÔNG áp cho
+// HGM410 / HGM9610 / HGM7120N (model anh em khác chức năng, Khoa để sau: config-bot).
+export const SHARED_ALARM_SHEETS = [
+  { supplierId: "woodward", n: 1003, title: "Datasheet: Woodward easYgen-3100XT / easYgen-3200XT-P1(-LT)", models: ["EASYGEN3100", "EASYGEN3200"] },
+  { supplierId: "smartgen", n: 1002, title: "Datasheet: HGM6100U SERIES (HGM6110U/6110UC/6120U/6120UC)", models: ["HGM6110U", "HGM6110UC", "HGM6120U", "HGM6120UC"] },
+];
+export const sharedAlarmOf = (supplierId, t, model) => SHARED_ALARM_SHEETS.some((e) => e.supplierId === supplierId && e.n === t?.n && e.title === t?.title && e.models.includes(model));
 const condSetsOf =(model, it) => MAX_SETS_COND.find((e) => e.model === model && e.supplierId === it.src?.supplierId && e.n === it.src?.n
   && e.line === NFKC(it.raw) && e.value === it.value && e.cond === it.cond?.application && NFKC(it.raw).includes(e.cond));
 // Every controller maker's sheet → Map(model key →[{ fid, value, raw, src: { supplierId, n, table, row }, kw }]) in the order
@@ -746,6 +976,24 @@ export function controllerFeatures(suppliers = []) {
       for (const c of ctx.columns) if (t.rows.slice(c.from, c.to + 1).every((r) => has.has(`${c.owner}\u0000${r}`))) take(c.owner, c.from, c.to);
       const all = (m, a, b) => t.rows.slice(a, b + 1).every((r) => has.has(`${m}\u0000${r}`));
       for (const sp of ctx.spans) for (const m of sp.owners) if (all(m, sp.from, sp.to)) take(m, sp.from, sp.to);
+      // Items of typed alarm sections (bộ đọc B): a name over several rows is read once from all of them (src.row … rowEnd); a
+      // one-row item whose text is repeated higher up in the table (the first copy is the row the loop above reads) is read at
+      // its own row, item values only.
+      const models = [...new Set(facts.map((x) => x.model))];
+      // A sheet of SHARED_ALARM_SHEETS: its items are also of the listed models the rows were not given to.
+      for (const it of ctx.alarmItems) for (const m of models) {
+        const own = all(m, it.from, it.to);
+        if (!own && !sharedAlarmOf(s.id, t, m)) continue;
+        if (it.to > it.from) { take(m, it.from, it.to); continue; }
+        if (own && rowIdx.get(t.rows[it.from]) === it.from) continue;
+        const r = valuesAt(t, ctx, m, it.from), src = { supplierId: s.id, n: t.n, table: ti, row: it.from };
+        const vals = r.values.filter((v) => v.fid === it.fid && v.value === it.value);
+        if (!vals.length) continue;
+        audit.push({ model: m, line: r.line, src, values: vals, skipped: null, hits: [], foreign: [] });
+        const l = out.get(m) || [];
+        for (const v of vals) l.push({ fid: v.fid, value: v.value, raw: r.line, src, kw: v.kw });
+        out.set(m, l);
+      }
       // Values that go on in the next rows: read once per model from all the rows (src.row … rowEnd).
       const seen = new Set();
       for (const { model, f } of facts) {
