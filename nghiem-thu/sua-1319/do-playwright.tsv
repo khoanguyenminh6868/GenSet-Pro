@@ -1,0 +1,9 @@
+model	be_rong	cao_gap_px	dong_thay_khi_gap	cao_mo_het_px	dong_khi_mo_het	tran_ngang	phai_nhat_px
+AGC4	1280	963	25	963	25	khong-tran	1134
+AGC4	375	2041	25	2041	25	khong-tran	325
+EASYGEN3100	1280	654	16	654	16	khong-tran	1134
+EASYGEN3100	375	1220	16	1220	16	khong-tran	325
+HGM7210	1280	640	15	1915	62	khong-tran	1134
+HGM7210	375	790	15	3046	62	khong-tran	325
+HGM9510N	1280	1011	23	3518	122	khong-tran	1134
+HGM9510N	375	1355	23	5704	122	khong-tran	325
