@@ -16,7 +16,9 @@ test("aspiration: cách viết cùng nghĩa về giá trị chuẩn", () => {
   assert.equal(enumOf(asp, "自然吸气")?.value, "natural");
 });
 test("aspiration: dòng 'cần Khoa xem' để nguyên (không đoán)", () => {
-  for (const t of ["Aftercooled", "Supercharged non-intercooled", "Natural Turbocharged & Aftercooled"]) assert.equal(enumOf(asp, t), null, t);
+  for (const t of ["Aftercooled", "Natural Turbocharged & Aftercooled"]) assert.equal(enumOf(asp, t), null, t);
+  // "Supercharged non-intercooled": Khoa duyệt 03/12/2026 (chua-chuan-43 A3) → turbo, đúng chuỗi trong same.turbo.
+  assert.equal(enumOf(asp, "Supercharged non-intercooled")?.value, "turbo");
   // K1 (Khoa 30/11/2026): ô nạp khí bị cắt không còn đi luật o-cut (thà thiếu còn hơn sai); ghép dòng kế chỉ theo CUT_JOIN_LINES.
   assert.equal(enumOf(asp, "Turbocharged and Air"), null);
   assert.equal(enumOf(asp, "water-cooled,4 valves, Turbo charged")?.value, "turbo");
