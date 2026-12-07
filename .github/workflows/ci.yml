@@ -1,10 +1,10 @@
 name: CI
 
 # Repo private từ 17/11/2026 (2.000 phút Actions/tháng): chỉ chạy trên PR (bản squash vào main giống PR, không chạy lại),
-# bỏ qua PR chỉ sửa bot/ hay web/api/ (có workflow riêng); PR đẩy thêm commit thì huỷ lượt cũ.
+# bỏ qua PR chỉ sửa bot/ hay web/api/ (có workflow riêng) hoặc chỉ sửa tệp hướng dẫn PHIEN-CON.md / CLAUDE.md (Khoa 07/12/2026); PR đẩy thêm commit thì huỷ lượt cũ.
 on:
   pull_request:
-    paths-ignore: ['bot/**', 'web/api/**', '.github/workflows/test-*.yml']
+    paths-ignore: ['bot/**', 'web/api/**', '.github/workflows/test-*.yml', 'PHIEN-CON.md', 'CLAUDE.md', '**/CLAUDE.md']
   workflow_dispatch:
 
 concurrency:
