@@ -408,3 +408,14 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - **Còn sót, chưa giao:** tiêu hao khí thật của lees-power (bảng lệch cột) chưa đọc được; "model" rác (mục Chưa giao); 1 dòng tecnogen mất số xi lanh sau #784.
 
 - Còn sót trong dữ liệu: ĐÃ GIAO 19/11 (xem "Đang chạy"): `reqLabel` ở hàng hoá lịch sử; Publish chưa đọc .xlsx/.doc/.rar. Tệp HSMT trước 04/11 `hasText` dù scan: Khoa 19/11 bảo BỎ.
+
+## Khép khi dọn sổ 07/12/2026 (bản đầy đủ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`, dòng "Đang chạy" 176/177/181/182)
+
+- 24–25/11/2026: ĐỢT VIỆC TỒN NGOÀI DATASHEET khép: #1183 (spec-diff chịu khác dạng), #1185 sizesOf, #1186 catalog-3-loi, #1187 idle(), #1188 perkins-233, #1189 mk-lap-3 (dọn IB2600601812 / IB2600603983), #1208 cao-lai-83, #1209 catalog-doc-4, #1210 + #1211 pha, #1214 mecca-specs, #1220 specs-dung-lai, #1229 fuel-no-load, #1232, #1236, #1239, #1240 mecca freq. Nghiệm thu: `nghiem-thu/sandbox-ingest-kiem.md`, `idle-edge.md`, `viec-nho-may.md`, `do-gop-luot-4.md`, `do-gop-gop-f/g/i/j-ket-qua`. Khoa 25/11 bỏ: đồng bộ lại chữ bidhist cũ cho dòng pha, theo dõi log Java Agent 60 → 90 s, thử #1187 trên điện thoại thật, 436 mecca freq null, conductorjasa n124 / n125, mục 18 nhánh dieu-phoi KayenGram.
+- 22–23/11/2026: #1062 (lọc tỉ số nén + nước sản xuất NCC ghi), #1084 (ComAp), #1086 (tờ hãng AVR / tần số / nhiên liệu), #1088, #1089 (tần số theo cột tốc độ), #1093 (nhóm A tờ hãng), #1095 (loại dòng NCC tự ghi nhà máy Trung Quốc ở G7 / G7EU). Nghiệm thu: `nghiem-thu/to-hang-ecd.md`, `do-gop-ti-so-nen3-ket-qua`.
+- 24/11/2026: CHUẨN HOÁ DATASHEET bước 1–4 + Khoa chốt danh sách trường (bộ nhớ `chuan-hoa-datasheet.md`); #1117 (Deep Sea); đợt 25/11 bước 3 / 4 (#1196, #1198, #1194 woodstockpower). Hai việc "bấm Gợi ý lại IB2600603983" và Powerpack TR lọt top: Khoa bỏ.
+- 30/11/2026: bước 5 nhóm 1 #1269 (xi lanh, e707521f) và nhóm 2 #1275 (tỉ số nén), soát độc lập lượt hai, `web/CLAUDE.md`.
+- 01/12/2026: #1308 màn Thông số công suất động cơ (dc9c026c), `nghiem-thu/soat-1308.md`.
+- 02/12/2026: #1300, #1302, #1303 (16e7dff5), #1309 màn Thông số đầu phát (3ecbd6e7), #1312 (1e24892b), #1313 gan-theo-vi-tri-cot (9d54d808, đo lượt 19), #1314 màn BĐK (e0ba3716); `nghiem-thu/soat-1313.md`, `soat-1314-1315.md`, `dieu-tra-l3.md`, `gia-tri-sai-67.md`.
+- 03/12/2026: #1315 (5b5b185c), #1316 (077717e5, đo lượt 20), #1317 (30cd17b7), #1318 (a6a01959); Supplier publish #1316 / #1318 thành công. Khoa 03/12: chưa làm tab "Giá trị nghi sai" (xử lý ca sai từng trường hợp); sau đó tạm dừng phiên mới tới 07/12.
+- 07/12/2026: Khoa "làm tiếp" (hết tạm dừng) và duyệt hết đề xuất (#1319 nhãn nhóm "Thông số bộ điều khiển", "Dừng khẩn: Có" dòng riêng, giữ dòng "tên nguồn"; chấp nhận N1); #1321 bộ đọc C (dea3adde; soát đạt, CI xanh); đo cờ STD_ENGINE `nghiem-thu/do-co-std-engine.md`.
