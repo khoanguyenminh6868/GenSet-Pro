@@ -1,4 +1,4 @@
-# changchai-n2002 (phiên con) — cập nhật 2026-12-07 15:10Z
+# changchai-n2002 (phiên con) — cập nhật 2026-12-07 14:46Z
 - XONG. PR NHÁP #1333, nhánh `changchai-n2002`, đầu 9110a5d1 (gốc origin/main e1c2d0ba). Không merge.
 - Sửa: nopower ZN390 / ZN485 / 7N490B, tên tổ máy theo kVA (`setgenset`, lời Khoa qua điều phối), dropspec điện áp ZN390.
 - So mọi bản ghi: chỉ changchai n2002 đổi (4 → 6 bản ghi). Bản chuẩn: chỉ doc genset-changchai đổi.
