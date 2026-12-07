@@ -1,6 +1,24 @@
 # Sổ điều phối GenSet-Pro
 Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
 
+## TRẠNG THÁI HIỆN TẠI (07/12/2026 14:25Z UTC)
+
+main = 389a5d2a (07/12 merge: #1320, #1323, #1322, #1326, #1327 bộ nhớ, #1319 9210f6b1, #1332 CI bỏ qua tệp hướng dẫn 83dce8ef (Khoa tự merge), #1335 nhãn nhóm BĐK 389a5d2a). Publish 9210f6b1 thành công; kiểm sau 389a5d2a.
+
+PR MỞ (phiên cloud):
+- #1324 ctl-sheet-facts (6ab8c04a): soát lần 2 ĐẠT (6 cặp phím gắn nhầm nhẹ 1006:293–296 → HGM9620, 1007:196/198 → HGM7120N: điều phối chọn merge rồi PR sửa nhỏ sau); chờ đo 24 `session_011tAj4PRvnTmfniAV8J2Eba` → tự đếm TSV → merge + publish → PR nhỏ 6 cặp phím + PR bỏ ngoại lệ woodward #1321 (Khoa ok) → tờ DSE hai cột (Khoa ok).
+- #1330 modelFacts bỏ NCC incomplete: đo cờ 0 / 1 = 0 đổi (tự xem TSV khớp); soát `session_011tAj4RuRKESTjWvi5ziaxq` → merge TRƯỚC #1329 + publish (config-bot thuộc READERS).
+- #1329 cờ GENBID_STD_ENGINE mặc định BẬT: `session_011tAj4NWdHT8kH2dMjUfQPf` còn đo cờ tắt → tự đếm → soát → merge sau #1330 → update-bot máy.
+- #1333 changchai n2002: `session_011tAj4PZpYXznP3pCp6h95Q` đang gán tên tổ máy theo kVA (Khoa 07/12 "gán ngoại lệ cho ca này") + đo lại → soát → merge.
+- #1336 GC400 (gốc 0f4da3f5, trước #1326): soát `session_011tAj4SYQJr5QqHWJzrPMeG` (gộp main thử). Phiên máy làm GC400 đã đóng lúc đang rebase / chạy test nền → nếu soát bảo cần gộp main thì giao phiên cloud gộp.
+- C chấm BĐK HSMT (sau #1319 + #1335): `session_011tAj4RV2P3Gjg37EYhSqFK` theo `nghiem-thu/ctl-hsmt-de-xuat.md` → PR + đo → soát.
+
+Việc để sau (Khoa): B4 gom 282 tên chung (#1319 xử lý một phần).
+
+Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
+# Sổ điều phối GenSet-Pro
+Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
+
 ## TRẠNG THÁI HIỆN TẠI (07/12/2026 13:55Z UTC)
 
 main = 9210f6b1 (07/12 merge: #1320, #1323, #1322, #1326 88210c62, #1327 bộ nhớ 0617bd2d, #1319 9210f6b1). Supplier publish 88210c62 thành công; kiểm sau 9210f6b1.
