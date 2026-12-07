@@ -2763,6 +2763,14 @@
     { supplierId: "tecnogen", n: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], why: "điều phối 21/11/2026 (S6-1, S6-6); Khoa 22/11/2026 (S8-2)",
       titles: [[0, 7, "Cylinder"], [0, 8, "cm3"], [0, 9, "kWm 1500 rpm"], [0, 10, "kWm 1800 rpm"], [1, 5, "Engine"]], engCell: 5,
       specs: [["cyl", 7, "Cylinder"], ["disp", 8, "cm3"], ["engPower", 9, "kWm 1500 rpm"], ["engPower", 10, "kWm 1800 rpm"]] },
+    // green-power-generators (Ý): bảng "MODELLO MODEL | … | MOTORE ENGINE" mà đường chung đã ra bản ghi động cơ nhưng không đọc cột
+    // "CIL." (số xi lanh; tiêu đề ba tầng "CIL." / "N."), Khoa 07/12/2026 (dieu-tra-IB2600601829 mục 4: GP88 A/C ghi 6BTA5.9G5 6 xi
+    // lanh mà Gợi ý không loại ở HSMT đòi đúng 4 xi lanh). Dòng đã lưu không có ô trống đầu: ô 4 = động cơ, ô 5 = REG, ô 6 = CIL.
+    // n115 / n117 / n126 đọc ở ENGINE_CELL_TABLES (đã có cột này), không liệt kê. Dòng thiếu ô REG (cột lệch) thì ô 6 không có dạng
+    // số xi lanh → specFits bỏ, để trống. Cột "REG" (M / E) KHÔNG đọc: trang không chú thích chữ.
+    { supplierId: "green-power-generators", n: [105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 116, 118, 119, 120, 121], why: "Khoa 07/12/2026 (cột CIL.)",
+      titles: [[0, 4, "MOTORE ENGINE"], [1, 2, "REG"], [1, 3, "CIL."]], engCell: 4,
+      specs: [["cyl", 6, "CIL. N."]] },
   ];
   // The count of a "cylinders - bore × stroke" cell (comboSpecs, duong-kinh-hanh-trinh-2): a `cyl` of the record when the row gives no
   // cylinder cell of its own; the same count there → nothing more; another count → neither the count nor the bore × stroke of the cell
@@ -3251,6 +3259,26 @@
       ["V55F", "| V55F | 60 | 50 | 63 | 55 | 69 | WP4D66E201 | 225 | 4 | 105 | 120 | 4.16 | 10.25 | 16.8 | 24 V | 1950 x 1000 x 1450 | 1150"],
     ].map(([genset, line]) => ({ supplierId: "victory-generator", n: 114, genset, line, act: "dropspec", keys: ["bore"], khoa: "chủ dự án quyết 01/12/2026 (duong-kinh-hanh-trinh-3, nhóm 8)",
       why: "[victory n114] đường kính × hành trình \"105 × 120\" của WP4D66 (cùng chỗ với khối N2 câu 5): 6 NCC ghi WP4D66 thật 105 × 130: bỏ riêng đường kính × hành trình, giữ dòng, không ghi số thay" })),
+    // cil-green-power (Khoa 07/12/2026 "1. Ok"): cột CIL. của bảng tổng green-power ghi sai số xi lanh ở 3 dòng → bỏ riêng `cyl`, giữ dòng.
+    // DC09 / DC13: tờ PDF riêng của chính green-power (GP280-SCANIA-ST-0.pdf, GP560-SCANIA-ST-0.pdf) ghi 5 / 6, tecnogen cũng 5 / 6.
+    // 6M31G1000/5: bảng và tờ PDF (GP10006M31-BAUDOUIN-ST-0.pdf, "12 | 31800 cc") chép số của dòng 12M26G1000/5 ngay trên;
+    // Baudouin / Weichai ghi 6 xi lanh, 149 × 177, 18,52 L.
+    ...[
+      [111, "g:GP280 A/S", "| GP280 A/S | O | 250 | 275 | DC09 072A 02 11 | E | 6 | 39 | 150 | 3000 | 1100 | 1750 | 1950 | | | |",
+        "bảng ghi 6 xi lanh cho DC09 072A 02 11; tờ PDF GP280 của chính green-power ghi 5 (9300 cc), tecnogen ghi 5"],
+      [111, "g:GP560 A/S", "| GP560 A/S | O | 500 | 550 | DC13 072A 02 14 | E | 8 | 72 | 170 | 3300 | 1100 | 2200 | 3120 | | | |",
+        "bảng ghi 8 xi lanh cho DC13 072A 02 14; tờ PDF GP560 của chính green-power ghi 6 (12700 cc), tecnogen ghi 6, các dòng DC13 khác của bảng ghi 6"],
+      // Tên tổ máy "GP1000 A/B (*)" không đọc nguyên văn: khớp theo mã động cơ của dòng.
+      [110, "m:6M31G1000/5", "| GP1000 A/B (*) | O | 900 | 1000 | 6M31G1000/5 | E | 12 | 147,2 | 400 | 4500 | 2050 | 2460 | 7700 | | | |",
+        "bảng (và tờ PDF) ghi 12 xi lanh cho 6M31G1000/5, chép \"12 | 147,2\" của dòng 12M26G1000/5 ngay trên; Baudouin / Weichai ghi 6"],
+      // 8M21G660/5: luật chung Khoa 07/12/2026 "một tờ hãng đủ để dropspec bỏ ô sai" (bộ nhớ chuan-hoa-datasheet). Tờ hãng:
+      // sources/baudouin/117.md (baudouin.com/engine_product/8m21/, engine_maker) "Cylinders: 8 | Bore & Stroke 127x165 | 16.72 L".
+      // Bảng (và tờ PDF GP610-BAUDOUIN-ST-0.pdf, "6 | 19600 cc") ghi 6. Bảng không có cột dung tích → chỉ bỏ `cyl`.
+      [110, "g:GP610 A/B", "| GP610 A/B | O | 550 | 600 | 8M21G660/5 | E | 6 | 92,8 | 320 | 3400 | 1400 | 2200 | 4000 | | | |",
+        "bảng (và tờ PDF GP610) ghi 6 xi lanh cho 8M21G660/5; tờ hãng Baudouin (sources/baudouin/117.md) ghi 8 xi lanh, 127 × 165, 16,72 L",
+        "Khoa 07/12/2026 (luật chung tờ hãng → dropspec, chuan-hoa-datasheet)"],
+    ].map(([n, who, line, why, khoa = "Khoa 07/12/2026 (cil-green-power)"]) => ({ supplierId: "green-power-generators", n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"], khoa,
+      why: `[green-power n${n}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
   ];
   // changchai n2002 / n2003 (Khoa 02/12/2026, đo lượt 17: ZN390 đọc 4 xi lanh, nguồn ghi 3): bảng dọc mà dòng "发动机 | 柴油机型号" có HAI ô nhãn
   // còn dòng số liệu chỉ MỘT ô nhãn → số của cột đứng sau bị gán cho model đứng trước (lệch một cột). Số đúng lấy từ chính ô nguồn,
