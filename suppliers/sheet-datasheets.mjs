@@ -1,0 +1,120 @@
+// Datasheets of ONE genset each, for the suppliers on web/catalog.js SHEET_FORMATS (gp-cgm-datasheet, Khoa 07/12/2026 "cào tất cả
+// datasheet của green-power và cgm"; điều phối 08/12/2026):
+//   node suppliers/sheet-datasheets.mjs <id> --pages                  links of the specs/<id>.json pages (datasheetLinks)
+//   node suppliers/sheet-datasheets.mjs <id> --urls <file>            one URL per line (first tab-separated cell; second: page)
+//   [--text-cache <dir>]  use <dir>/<file name>.txt as the sheet's text when there (the output of this same reading, saved by
+//                         an earlier download: pdftotext -table + pdfText), else download
+// Each sheet is read as crawl-datasheets.mjs reads a PDF (xpdf pdftotext -table, pdfText) and saved whole as sources/<id>/<n>.md
+// (n from 1001 after the datasheets kept); datasheets/<id>.json gets { n, url, title: "Datasheet: <genset>", from, header: [], rows }
+// with rows = the lines catalog.js SHEET_PICK keeps, word for word. Earlier tables of a listed format are replaced; other
+// datasheet tables (a catalogue, n1001) are kept with their n. Then: merge-specs.mjs <id>, verify.mjs.
+// A sheet is kept only when the genset it names is the one its file name names (green-power "GP280-SCANIA-ST-0.pdf" → a set
+// "GP280 …"; cgm "it-en-fr-80B.pdf" → "80B"): no model is guessed. green-power posts each set four times (ST / LE / LI / MC:
+// Stamford, Leroy-Somer, Linz, Mecc Alte alternators; the engine part is the same): ONE is kept, ST else LE, LI, MC (điều phối
+// 08/12/2026), which also keeps the n inside 1001–1999 (1,296 links; 2001+ are internet finds).
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { pdfText, datasheetLinks } from "./crawl-datasheets.mjs";
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
+const C = globalThis.GenbidCatalog;
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
+const FIRST = 1001, LAST = 1999;
+
+// The genset a file name names, and the variant group of a file (one sheet kept per group).
+const NAMING = {
+  "green-power-generators": (file) => {
+    const m = file.match(/^(GP[^-]+)-([A-Z]+)-(ST|LE|LI|MC)-(.+)\.pdf$/i);
+    // "GP280-SCANIA-…" names the set GP280; "GP10006M31-BAUDOUIN-…" the set GP1000 with engine 6M31 (the sheet: "GP1000 SM/B"),
+    // "GP330TAD1341-VOLVO-…" GP330 with TAD1341GE: the rest of the name must be part of the sheet's engine model.
+    const fits = (g, engine) => {
+      const b = g.replace(/\s+[A-Z]{1,3}\/\S+$/, "").replace(/\s+/g, "").replace(/-[A-Z]+$/, ""), rest = m[1].slice(b.length);
+      return m[1].toUpperCase().startsWith(b.toUpperCase()) && (!rest || C.keyOf(engine || "").includes(C.keyOf(rest)));
+    };
+    // "GP760-BAUDOUIN-LE-0-1.pdf", "GP1460-VOLVO-LI-SV-2.pdf": a re-upload number after the suffix, the same set as "…-ST-0.pdf".
+    return m ? { group: `${m[1]}-${m[2]}-*-${m[4].replace(/^(.+?)-\d+$/, "$1")}`.toUpperCase(), variant: m[3].toUpperCase(), fits } : null;
+  },
+  "cgm-italia": (file) => {
+    const m = file.match(/^it-en-fr-(\d+[A-Z]+)\.pdf$/);
+    return m ? { group: m[1], variant: "", fits: (g) => g === m[1] } : null;
+  },
+};
+const ORDER = ["ST", "LE", "LI", "MC", ""];
+
+export async function sheetText(url, cacheDir) {
+  const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
+  const cached = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, "") + ".txt");
+  if (cached && fs.existsSync(cached)) return { url, text: fs.readFileSync(cached, "utf8") };
+  const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const buf = Buffer.from(await r.arrayBuffer());
+  if (buf.subarray(0, 5).toString("latin1") !== "%PDF-") throw new Error("not a PDF");
+  const tmp = path.join(os.tmpdir(), `sds-${process.pid}-${Math.random().toString(36).slice(2)}.pdf`);
+  fs.writeFileSync(tmp, buf);
+  try { return { url: r.url || url, text: pdfText(execFileSync("pdftotext", ["-table", "-enc", "UTF-8", tmp, "-"], { maxBuffer: 64 << 20, timeout: 60000 }).toString("utf8")) }; }
+  finally { fs.rmSync(tmp, { force: true }); }
+}
+
+async function linksOfPages(id) {
+  const { get, closeBrowser } = await import("./crawl-specs.mjs");
+  const pages = [...new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "specs", `${id}.json`), "utf8")).map((t) => t.url))];
+  const out = new Map();
+  for (const page of pages) {
+    let html; try { ({ html } = await get(page)); } catch (e) { console.log("x trang", page, e.message); continue; }
+    for (const l of datasheetLinks(html, page, new URL(page).hostname.replace(/^www\.|^m\./, ""))) if (!out.has(l.url)) out.set(l.url, page);
+  }
+  await closeBrowser();
+  return [...out].map(([url, from]) => ({ url, from }));
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const args = process.argv.slice(2), id = args[0], opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
+  const fmt = (C.SHEET_FORMATS || []).find((x) => x.supplierId === id);
+  if (!id || !fmt || !NAMING[id] || (!args.includes("--pages") && !opt("--urls"))) { console.error("usage: sheet-datasheets.mjs <id trong SHEET_FORMATS> --pages | --urls <file> [--text-cache <dir>]"); process.exit(2); }
+  let v = ""; try { v = execFileSync("pdftotext", ["-v"], { stdio: ["ignore", "pipe", "pipe"] }).toString(); } catch (e) { v = `${e.stdout || ""}${e.stderr || ""}`; }
+  if (!/xpdf|Glyph & Cog/i.test(v)) { console.error("Cần pdftotext của xpdf (có -table): đặt C:\\Program Files\\Git\\mingw64\\bin đầu PATH."); process.exit(2); }
+  const links = args.includes("--pages") ? await linksOfPages(id)
+    : fs.readFileSync(opt("--urls"), "utf8").split(/\r?\n/).filter(Boolean).map((l) => { const [url, from] = l.split("\t"); return { url, from: from || url }; });
+  // Group the links; the other PDFs (catalogues, welders, pumps...) are counted, not read.
+  const groups = new Map(), other = [];
+  for (const l of links) {
+    const nm = NAMING[id](decodeURIComponent(new URL(l.url).pathname.split("/").pop()));
+    if (!nm) { other.push(l.url); continue; }
+    if (!groups.has(nm.group)) groups.set(nm.group, []);
+    groups.get(nm.group).push({ ...l, ...nm });
+  }
+  const outFile = path.join(ROOT, "datasheets", `${id}.json`), dir = path.join(ROOT, "sources", id);
+  const old = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")) : [];
+  const kept = old.filter((t) => !fmt.title.test(String(t.title || "").trim()));
+  const oldSheets = new Set(old.filter((t) => fmt.title.test(String(t.title || "").trim())).map((t) => t.n));
+  const keptN = new Set(kept.map((t) => t.n));
+  let n = Math.max(FIRST - 1, ...[...keptN].filter((x) => x >= FIRST && x <= LAST)) + 1;
+  const found = [], saved = [], log = { groups: groups.size, other: other.length, read: 0, failed: [], noSheet: [], wrongName: [] };
+  for (const [g, ls] of groups) {
+    ls.sort((a, b) => ORDER.indexOf(a.variant) - ORDER.indexOf(b.variant));
+    let done = false;
+    for (const l of ls) {
+      let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
+      log.read++;
+      const o = C.sheetPick(id, d.text.split("\n"));
+      if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
+      if (!l.fits(o.genset, o.engine)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      if (n > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
+      saved.push({ n, body: `URL: ${d.url}\nAccessed: ${new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
+      found.push({ n, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
+      n++; done = true; break;
+    }
+    if (!done) (log.noGroup = log.noGroup || []).push(g);
+  }
+  if (!found.length) { console.log("Không tờ nào đọc được: không ghi gì.", JSON.stringify(log)); process.exit(1); }
+  fs.mkdirSync(dir, { recursive: true });
+  for (const f of fs.readdirSync(dir)) { const x = parseInt(f, 10); if (/^\d+\.md$/.test(f) && x >= FIRST && x <= LAST && !keptN.has(x) && (oldSheets.has(x) || x >= Math.min(...found.map((t) => t.n)))) fs.rmSync(path.join(dir, f)); }
+  for (const p of saved) fs.writeFileSync(path.join(dir, `${p.n}.md`), p.body, "utf8");
+  fs.writeFileSync(outFile, JSON.stringify([...kept, ...found], null, 1) + "\n", "utf8");
+  console.log(`${id}: ${links.length} link, ${log.other} PDF không phải tờ tổ máy, ${log.groups} tổ máy, ${log.read} tờ đọc, ${found.length} tờ lưu (n ${found[0].n}–${found[found.length - 1].n}), ${log.failed.length} link lỗi, ${log.noSheet.length} tờ không đọc được, ${log.wrongName.length} tên lệch, ${(log.noGroup || []).length} tổ máy không có tờ`);
+  if (opt("--log")) fs.writeFileSync(opt("--log"), JSON.stringify(log, null, 1));
+}

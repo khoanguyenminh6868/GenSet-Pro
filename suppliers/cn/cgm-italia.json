@@ -150,6 +150,676 @@
         "| M/E Engine governor | EU Emission standard | consumo ¾ caricoconsumption 3/4 loadconsommation 3/4 charge"
       ],
       "file": "sources/cgm-italia/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-10P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 10P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-14P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 14P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-15P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 15P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1004.md"
+    },
+    {
+      "n": 1005,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-20P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 20P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1005.md"
+    },
+    {
+      "n": 1006,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-30P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 30P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1006.md"
+    },
+    {
+      "n": 1007,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-45P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 45P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1007.md"
+    },
+    {
+      "n": 1008,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-60P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 60P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1008.md"
+    },
+    {
+      "n": 1009,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-80P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 80P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1009.md"
+    },
+    {
+      "n": 1010,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-100P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 100P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1010.md"
+    },
+    {
+      "n": 1011,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-135P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 135P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1011.md"
+    },
+    {
+      "n": 1012,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-150P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 150P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1012.md"
+    },
+    {
+      "n": 1013,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-180P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 180P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1013.md"
+    },
+    {
+      "n": 1014,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-200P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 200P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1014.md"
+    },
+    {
+      "n": 1015,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-230P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 230P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1015.md"
+    },
+    {
+      "n": 1016,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-250P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 250P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1016.md"
+    },
+    {
+      "n": 1017,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-280P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 280P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1017.md"
+    },
+    {
+      "n": 1018,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-300P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 300P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1018.md"
+    },
+    {
+      "n": 1019,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-350P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 350P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1019.md"
+    },
+    {
+      "n": 1020,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-400P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 400P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1020.md"
+    },
+    {
+      "n": 1021,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-450P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 450P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1021.md"
+    },
+    {
+      "n": 1022,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-500P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 500P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1022.md"
+    },
+    {
+      "n": 1023,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-600P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 600P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1023.md"
+    },
+    {
+      "n": 1024,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-650P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 650P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1024.md"
+    },
+    {
+      "n": 1025,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-700P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 700P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1025.md"
+    },
+    {
+      "n": 1026,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-750P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 750P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1026.md"
+    },
+    {
+      "n": 1027,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-800P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 800P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1027.md"
+    },
+    {
+      "n": 1028,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-900P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 900P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1028.md"
+    },
+    {
+      "n": 1029,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1022P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1022P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1029.md"
+    },
+    {
+      "n": 1030,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1125P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1125P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1030.md"
+    },
+    {
+      "n": 1031,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1250P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1250P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1031.md"
+    },
+    {
+      "n": 1032,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1360P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1360P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1032.md"
+    },
+    {
+      "n": 1033,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1500P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1500P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1033.md"
+    },
+    {
+      "n": 1034,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1700P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1700P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1034.md"
+    },
+    {
+      "n": 1035,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-1850P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1850P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1035.md"
+    },
+    {
+      "n": 1036,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-2000P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 2000P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1036.md"
+    },
+    {
+      "n": 1037,
+      "url": "https://www.cgmitalia.it/pdf/industrial/perkins/it-en-fr-2250P.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 2250P | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1037.md"
+    },
+    {
+      "n": 1038,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-25CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 25CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1038.md"
+    },
+    {
+      "n": 1039,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-35CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 35CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1039.md"
+    },
+    {
+      "n": 1040,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-60CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 60CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1040.md"
+    },
+    {
+      "n": 1041,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-100CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 100CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1041.md"
+    },
+    {
+      "n": 1042,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-140CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 140CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1042.md"
+    },
+    {
+      "n": 1043,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-150CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| CGM | -150CU"
+      ],
+      "file": "sources/cgm-italia/1043.md"
+    },
+    {
+      "n": 1044,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-250CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 250CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1044.md"
+    },
+    {
+      "n": 1045,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-275CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 275CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1045.md"
+    },
+    {
+      "n": 1046,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-300CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 300CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1046.md"
+    },
+    {
+      "n": 1047,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-315CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 315CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1047.md"
+    },
+    {
+      "n": 1048,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-410CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 410CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1048.md"
+    },
+    {
+      "n": 1049,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-500CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 500CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1049.md"
+    },
+    {
+      "n": 1050,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-630CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 630CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1050.md"
+    },
+    {
+      "n": 1051,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-810CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 810CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1051.md"
+    },
+    {
+      "n": 1052,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-910CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 910CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1052.md"
+    },
+    {
+      "n": 1053,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-1275CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1275CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1053.md"
+    },
+    {
+      "n": 1054,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-1500CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| CGM | -1500CU"
+      ],
+      "file": "sources/cgm-italia/1054.md"
+    },
+    {
+      "n": 1055,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-2030CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 2030CU | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1055.md"
+    },
+    {
+      "n": 1056,
+      "url": "https://www.cgmitalia.it/pdf/industrial/mitsubishi/it-en-fr-1050MH.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1050MH | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1056.md"
+    },
+    {
+      "n": 1057,
+      "url": "https://www.cgmitalia.it/pdf/industrial/mitsubishi/it-en-fr-1280MH.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1280MH | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1057.md"
+    },
+    {
+      "n": 1058,
+      "url": "https://www.cgmitalia.it/pdf/industrial/mitsubishi/it-en-fr-1550MH.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1550MH | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1058.md"
+    },
+    {
+      "n": 1059,
+      "url": "https://www.cgmitalia.it/pdf/industrial/mitsubishi/it-en-fr-1900MH.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1900MH | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1059.md"
+    },
+    {
+      "n": 1060,
+      "url": "https://www.cgmitalia.it/pdf/industrial/mitsubishi/it-en-fr-2000MH.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 2000MH | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1060.md"
+    },
+    {
+      "n": 1061,
+      "url": "https://www.cgmitalia.it/pdf/industrial/baudouin/it-en-fr-600B.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 600B | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1061.md"
+    },
+    {
+      "n": 1062,
+      "url": "https://www.cgmitalia.it/pdf/industrial/baudouin/it-en-fr-680B.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 680B | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1062.md"
+    },
+    {
+      "n": 1063,
+      "url": "https://www.cgmitalia.it/pdf/industrial/baudouin/it-en-fr-80B.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 80B | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1063.md"
+    },
+    {
+      "n": 1064,
+      "url": "https://www.cgmitalia.it/pdf/industrial/baudouin/it-en-fr-45B.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 45B | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1064.md"
+    },
+    {
+      "n": 1065,
+      "url": "https://www.cgmitalia.it/pdf/industrial/baudouin/it-en-fr-1750B.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 1750B | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1065.md"
+    },
+    {
+      "n": 1066,
+      "url": "https://www.cgmitalia.it/pdf/industrial/baudouin/it-en-fr-800B.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 800B | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1066.md"
+    },
+    {
+      "n": 1067,
+      "url": "https://www.cgmitalia.it/pdf/industrial/cummins/it-en-fr-200CU.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| CGM | -200CU"
+      ],
+      "file": "sources/cgm-italia/1067.md"
+    },
+    {
+      "n": 1068,
+      "url": "https://www.cgmitalia.it/pdf/industrial/mitsubishi/it-en-fr-500MH.pdf",
+      "accessedAt": "2026-12-07",
+      "tier": "A",
+      "quote": [
+        "| 500MH | 3~ 50 Hz. 400V"
+      ],
+      "file": "sources/cgm-italia/1068.md"
     }
   ],
   "confidence": "medium",
@@ -1137,6 +1807,1007 @@
         "| EN Oversized fuel tank | EN Automatic refueling kit",
         "| FR Réservoir surdimensionné | FR Kit de ravitaillement automatique du",
         "| Trust your power | OPTIONALS / OPTIONALS"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: 10P",
+      "header": [],
+      "rows": [
+        "| 10P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 10 | 8 | 11 | 8,8",
+        "| Motore – Engine – Moteur | PERKINS 403A-11G",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 77 x 81",
+        "| Cilindrata – Displacement – Déplacement | 1131"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: 14P",
+      "header": [],
+      "rows": [
+        "| 14P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 14 | 11,2 | 15,4 | 12,3",
+        "| Motore – Engine – Moteur | PERKINS 403A-15G1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 84 x 90",
+        "| Cilindrata – Displacement – Déplacement | 1496"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: 15P",
+      "header": [],
+      "rows": [
+        "| 15P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 15 | 12 | 16,5 | 13,2",
+        "| Motore – Engine – Moteur | PERKINS 403A-15G2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 84 x 90",
+        "| Cilindrata – Displacement – Déplacement | 1496"
+      ]
+    },
+    {
+      "n": 1005,
+      "title": "Datasheet: 20P",
+      "header": [],
+      "rows": [
+        "| 20P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 20 | 16 | 22 | 17,6",
+        "| Motore – Engine – Moteur | PERKINS 404A-22G1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 84 x 100",
+        "| Cilindrata – Displacement – Déplacement | 2216"
+      ]
+    },
+    {
+      "n": 1006,
+      "title": "Datasheet: 30P",
+      "header": [],
+      "rows": [
+        "| 30P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 30 | 24 | 33 | 26,4",
+        "| Motore – Engine – Moteur | PERKINS 1103A-33G",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
+        "| Cilindrata – Displacement – Déplacement | 3300"
+      ]
+    },
+    {
+      "n": 1007,
+      "title": "Datasheet: 45P",
+      "header": [],
+      "rows": [
+        "| 45P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 45 | 36 | 49,5 | 39,3",
+        "| Motore – Engine – Moteur | PERKINS 1103A-33TG1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
+        "| Cilindrata – Displacement – Déplacement | 3300"
+      ]
+    },
+    {
+      "n": 1008,
+      "title": "Datasheet: 60P",
+      "header": [],
+      "rows": [
+        "| 60P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 60 | 48 | 66 | 52,8",
+        "| Motore – Engine – Moteur | PERKINS 1103A-33TG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
+        "| Cilindrata – Displacement – Déplacement | 3300"
+      ]
+    },
+    {
+      "n": 1009,
+      "title": "Datasheet: 80P",
+      "header": [],
+      "rows": [
+        "| 80P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 80 | 64 | 88 | 70,4",
+        "| Motore – Engine – Moteur | PERKINS 1104A-44TG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
+        "| Cilindrata – Displacement – Déplacement | 4410"
+      ]
+    },
+    {
+      "n": 1010,
+      "title": "Datasheet: 100P",
+      "header": [],
+      "rows": [
+        "| 100P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 100 | 80 | 110 | 88",
+        "| Motore – Engine – Moteur | PERKINS 1104C-44TAG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 127",
+        "| Cilindrata – Displacement – Déplacement | 4410"
+      ]
+    },
+    {
+      "n": 1011,
+      "title": "Datasheet: 135P",
+      "header": [],
+      "rows": [
+        "| 135P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 135 | 108 | 149 | 119,2",
+        "| Motore – Engine – Moteur | PERKINS 1106A-70TG1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
+        "| Cilindrata – Displacement – Déplacement | 7010"
+      ]
+    },
+    {
+      "n": 1012,
+      "title": "Datasheet: 150P",
+      "header": [],
+      "rows": [
+        "| 150P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 150 | 120 | 165 | 132",
+        "| Motore – Engine – Moteur | PERKINS 1106A-70TAG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
+        "| Cilindrata – Displacement – Déplacement | 7010"
+      ]
+    },
+    {
+      "n": 1013,
+      "title": "Datasheet: 180P",
+      "header": [],
+      "rows": [
+        "| 180P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 180 | 144 | 198 | 158,4",
+        "| Motore – Engine – Moteur | PERKINS 1106A-70TAG3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
+        "| Cilindrata – Displacement – Déplacement | 7010"
+      ]
+    },
+    {
+      "n": 1014,
+      "title": "Datasheet: 200P",
+      "header": [],
+      "rows": [
+        "| 200P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 200 | 160 | 220 | 176",
+        "| Motore – Engine – Moteur | PERKINS 1106A-70TAG4",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
+        "| Cilindrata – Displacement – Déplacement | 7010"
+      ]
+    },
+    {
+      "n": 1015,
+      "title": "Datasheet: 230P",
+      "header": [],
+      "rows": [
+        "| 230P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 230 | 184 | 253 | 202",
+        "| Motore – Engine – Moteur | PERKINS 1206A-E70TTAG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
+        "| Cilindrata – Displacement – Déplacement | 7010"
+      ]
+    },
+    {
+      "n": 1016,
+      "title": "Datasheet: 250P",
+      "header": [],
+      "rows": [
+        "| 250P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 250 | 200 | 275 | 220",
+        "| Motore – Engine – Moteur | PERKINS 1206A-E70TTAG3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 135",
+        "| Cilindrata – Displacement – Déplacement | 7010"
+      ]
+    },
+    {
+      "n": 1017,
+      "title": "Datasheet: 280P",
+      "header": [],
+      "rows": [
+        "| 280P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 280 | 224 | 308 | 246",
+        "| Motore – Engine – Moteur | PERKINS 1506A-E88TAG4",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 112 x 149",
+        "| Cilindrata – Displacement – Déplacement | 8800"
+      ]
+    },
+    {
+      "n": 1018,
+      "title": "Datasheet: 300P",
+      "header": [],
+      "rows": [
+        "| 300P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 300 | 240 | 330 | 264",
+        "| Motore – Engine – Moteur | PERKINS 1506A-E88TAG5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 112 x 149",
+        "| Cilindrata – Displacement – Déplacement | 8800"
+      ]
+    },
+    {
+      "n": 1019,
+      "title": "Datasheet: 350P",
+      "header": [],
+      "rows": [
+        "| 350P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 350 | 280 | 385 | 308",
+        "| Motore – Engine – Moteur | PERKINS 2206A-E13TAG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 130 x 157",
+        "| Cilindrata – Displacement – Déplacement | 12500"
+      ]
+    },
+    {
+      "n": 1020,
+      "title": "Datasheet: 400P",
+      "header": [],
+      "rows": [
+        "| 400P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 400 | 320 | 440 | 352",
+        "| Motore – Engine – Moteur | PERKINS 2206A-E13TAG3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 130 x 157",
+        "| Cilindrata – Displacement – Déplacement | 12500"
+      ]
+    },
+    {
+      "n": 1021,
+      "title": "Datasheet: 450P",
+      "header": [],
+      "rows": [
+        "| 450P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 450 | 360 | 495 | 396",
+        "| Motore – Engine – Moteur | PERKINS 2506A-E15TAG1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 137 x 171",
+        "| Cilindrata – Displacement – Déplacement | 15200"
+      ]
+    },
+    {
+      "n": 1022,
+      "title": "Datasheet: 500P",
+      "header": [],
+      "rows": [
+        "| 500P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 500 | 400 | 550 | 440",
+        "| Motore – Engine – Moteur | PERKINS 2506A-E15TAG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 137 x 171",
+        "| Cilindrata – Displacement – Déplacement | 15200"
+      ]
+    },
+    {
+      "n": 1023,
+      "title": "Datasheet: 600P",
+      "header": [],
+      "rows": [
+        "| 600P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 600 | 480 | 660 | 528",
+        "| Motore – Engine – Moteur | PERKINS 2806A-E18TAG1A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 145 x 183",
+        "| Cilindrata – Displacement – Déplacement | 18100"
+      ]
+    },
+    {
+      "n": 1024,
+      "title": "Datasheet: 650P",
+      "header": [],
+      "rows": [
+        "| 650P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 650 | 520 | 715 | 572",
+        "| Motore – Engine – Moteur | PERKINS 2806A-E18TAG2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 145 x 183",
+        "| Cilindrata – Displacement – Déplacement | 18100"
+      ]
+    },
+    {
+      "n": 1025,
+      "title": "Datasheet: 700P",
+      "header": [],
+      "rows": [
+        "| 700P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 700 | 560 | 770 | 616",
+        "| Motore – Engine – Moteur | PERKINS 2806A-E18TTAG4",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 145 x 183",
+        "| Cilindrata – Displacement – Déplacement | 18100"
+      ]
+    },
+    {
+      "n": 1026,
+      "title": "Datasheet: 750P",
+      "header": [],
+      "rows": [
+        "| 750P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 750 | 600 | 825 | 660",
+        "| Motore – Engine – Moteur | PERKINS 4006-23TA2A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 22921"
+      ]
+    },
+    {
+      "n": 1027,
+      "title": "Datasheet: 800P",
+      "header": [],
+      "rows": [
+        "| 800P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 800 | 640 | 880 | 704",
+        "| Motore – Engine – Moteur | PERKINS 4006-23TAG3A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 22921"
+      ]
+    },
+    {
+      "n": 1028,
+      "title": "Datasheet: 900P",
+      "header": [],
+      "rows": [
+        "| 900P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 900 | 720 | 990 | 792",
+        "| Motore – Engine – Moteur | PERKINS 4008-TAG1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 8",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 30561"
+      ]
+    },
+    {
+      "n": 1029,
+      "title": "Datasheet: 1022P",
+      "header": [],
+      "rows": [
+        "| 1022P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1022 | 818 | 1125 | 900",
+        "| Motore – Engine – Moteur | PERKINS 4008-TAG2A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 8",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 30561"
+      ]
+    },
+    {
+      "n": 1030,
+      "title": "Datasheet: 1125P",
+      "header": [],
+      "rows": [
+        "| 1125P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1125 | 900 | 1250 | 1000",
+        "| Motore – Engine – Moteur | PERKINS 4008-30TAG3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 8",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 30561"
+      ]
+    },
+    {
+      "n": 1031,
+      "title": "Datasheet: 1250P",
+      "header": [],
+      "rows": [
+        "| 1250P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1250 | 1000 | 1375 | 1100",
+        "| Motore – Engine – Moteur | PERKINS 4012-46TWG2A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 45842"
+      ]
+    },
+    {
+      "n": 1032,
+      "title": "Datasheet: 1360P",
+      "header": [],
+      "rows": [
+        "| 1360P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1360 | 1088 | 1496 | 1196,8",
+        "| Motore – Engine – Moteur | PERKINS 4012-46TWG3A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 45842"
+      ]
+    },
+    {
+      "n": 1033,
+      "title": "Datasheet: 1500P",
+      "header": [],
+      "rows": [
+        "| 1500P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1500 | 1200 | 1650 | 1320",
+        "| Motore – Engine – Moteur | PERKINS 4012-46TAG2A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 45842"
+      ]
+    },
+    {
+      "n": 1034,
+      "title": "Datasheet: 1700P",
+      "header": [],
+      "rows": [
+        "| 1700P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1700 | 1360 | 1870 | 1496",
+        "| Motore – Engine – Moteur | PERKINS 4012-46TAG3A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 45842"
+      ]
+    },
+    {
+      "n": 1035,
+      "title": "Datasheet: 1850P",
+      "header": [],
+      "rows": [
+        "| 1850P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1850 | 1480 | 2035 | 1628",
+        "| Motore – Engine – Moteur | PERKINS 4016-TAG1A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 61123"
+      ]
+    },
+    {
+      "n": 1036,
+      "title": "Datasheet: 2000P",
+      "header": [],
+      "rows": [
+        "| 2000P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 2000 | 1600 | 2200 | 1760",
+        "| Motore – Engine – Moteur | PERKINS 4016-TAG2A",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 61123"
+      ]
+    },
+    {
+      "n": 1037,
+      "title": "Datasheet: 2250P",
+      "header": [],
+      "rows": [
+        "| 2250P | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 2250 | 1800 | 2500 | 2000",
+        "| Motore – Engine – Moteur | PERKINS 4016-61TRG3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 160 x 190",
+        "| Cilindrata – Displacement – Déplacement | 61123"
+      ]
+    },
+    {
+      "n": 1038,
+      "title": "Datasheet: 25CU",
+      "header": [],
+      "rows": [
+        "| 25CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 25 | 20 | 27,5 | 22",
+        "| Motore – Engine – Moteur | CUMMINS X2.5-G2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Cilindrata – Displacement – Déplacement | 2500"
+      ]
+    },
+    {
+      "n": 1039,
+      "title": "Datasheet: 35CU",
+      "header": [],
+      "rows": [
+        "| 35CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 35 | 28 | 38,5 | 30,8",
+        "| Motore – Engine – Moteur | CUMMINS X3.3-G1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Cilindrata – Displacement – Déplacement | 3300"
+      ]
+    },
+    {
+      "n": 1040,
+      "title": "Datasheet: 60CU",
+      "header": [],
+      "rows": [
+        "| 60CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 60 | 48 | 66 | 52,8",
+        "| Motore – Engine – Moteur | CUMMINS 4BTAA3.3-G13",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 95 x 115",
+        "| Cilindrata – Displacement – Déplacement | 3300"
+      ]
+    },
+    {
+      "n": 1041,
+      "title": "Datasheet: 100CU",
+      "header": [],
+      "rows": [
+        "| 100CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 100 | 80 | 110 | 88",
+        "| Motore – Engine – Moteur | CUMMINS 6BTA5.9-G5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
+        "| Cilindrata – Displacement – Déplacement | 5900"
+      ]
+    },
+    {
+      "n": 1042,
+      "title": "Datasheet: 140CU",
+      "header": [],
+      "rows": [
+        "| 140CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 140 | 112 | 154 | 119",
+        "| Motore – Engine – Moteur | CUMMINS 6BTAA5.9-G6",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
+        "| Cilindrata – Displacement – Déplacement | 5900"
+      ]
+    },
+    {
+      "n": 1043,
+      "title": "Datasheet: 150CU",
+      "header": [],
+      "rows": [
+        "| CGM | -150CU",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 150 | 120 | 165 | 132 | AGG. FEB 2018",
+        "| Motore – Engine – Moteur | CUMMINS 6BTAA5.9-G7",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
+        "| Cilindrata – Displacement – Déplacement | 5900"
+      ]
+    },
+    {
+      "n": 1044,
+      "title": "Datasheet: 250CU",
+      "header": [],
+      "rows": [
+        "| 250CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 250 | 200 | 275 | 220",
+        "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
+        "| Cilindrata – Displacement – Déplacement | 9500"
+      ]
+    },
+    {
+      "n": 1045,
+      "title": "Datasheet: 275CU",
+      "header": [],
+      "rows": [
+        "| 275CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 275 | 220 | 302 | 242",
+        "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
+        "| Cilindrata – Displacement – Déplacement | 9500"
+      ]
+    },
+    {
+      "n": 1046,
+      "title": "Datasheet: 300CU",
+      "header": [],
+      "rows": [
+        "| 300CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 300 | 240 | 330 | 264",
+        "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
+        "| Cilindrata – Displacement – Déplacement | 9500"
+      ]
+    },
+    {
+      "n": 1047,
+      "title": "Datasheet: 315CU",
+      "header": [],
+      "rows": [
+        "| 315CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 315 | 252 | 346,5 | 277,2",
+        "| Motore – Engine – Moteur | CUMMINS 6LTAA9.5-G1",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 116 x 148",
+        "| Cilindrata – Displacement – Déplacement | 9500"
+      ]
+    },
+    {
+      "n": 1048,
+      "title": "Datasheet: 410CU",
+      "header": [],
+      "rows": [
+        "| 410CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 410 | 328 | 451 | 361",
+        "| Motore – Engine – Moteur | CUMMINS QSG12-G2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 132 x 144",
+        "| Cilindrata – Displacement – Déplacement | 11800"
+      ]
+    },
+    {
+      "n": 1049,
+      "title": "Datasheet: 500CU",
+      "header": [],
+      "rows": [
+        "| 500CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 500 | 400 | 550 | 440",
+        "| Motore – Engine – Moteur | CUMMINS QSX15-G8",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 137 x 169",
+        "| Cilindrata – Displacement – Déplacement | 15000"
+      ]
+    },
+    {
+      "n": 1050,
+      "title": "Datasheet: 630CU",
+      "header": [],
+      "rows": [
+        "| 630CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 630 | 504 | 693 | 554",
+        "| Motore – Engine – Moteur | CUMMINS VTA28-G5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 140 x 152",
+        "| Cilindrata – Displacement – Déplacement | 28000"
+      ]
+    },
+    {
+      "n": 1051,
+      "title": "Datasheet: 810CU",
+      "header": [],
+      "rows": [
+        "| 810CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 810 | 648 | 891 | 713",
+        "| Motore – Engine – Moteur | CUMMINS QSK23-G3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 170",
+        "| Cilindrata – Displacement – Déplacement | 23100"
+      ]
+    },
+    {
+      "n": 1052,
+      "title": "Datasheet: 910CU",
+      "header": [],
+      "rows": [
+        "| 910CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 910 | 728 | 1001 | 801",
+        "| Motore – Engine – Moteur | CUMMINS KTA38-G3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 159",
+        "| Cilindrata – Displacement – Déplacement | 38000"
+      ]
+    },
+    {
+      "n": 1053,
+      "title": "Datasheet: 1275CU",
+      "header": [],
+      "rows": [
+        "| 1275CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1275 | 1020 | 1403 | 1122",
+        "| Motore – Engine – Moteur | CUMMINS KTA50-G3",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 159",
+        "| Cilindrata – Displacement – Déplacement | 50300"
+      ]
+    },
+    {
+      "n": 1054,
+      "title": "Datasheet: 1500CU",
+      "header": [],
+      "rows": [
+        "| CGM | -1500CU",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1500 | 1200 | 1650 | 1320 | AGG. FEB 2018",
+        "| Motore – Engine – Moteur | CUMMINS QSK50-G4",
+        "| N. cilindri – Nr. of cylinders – N. cylindres | V16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 159",
+        "| Cilindrata – Displacement – Déplacement | 50300"
+      ]
+    },
+    {
+      "n": 1055,
+      "title": "Datasheet: 2030CU",
+      "header": [],
+      "rows": [
+        "| 2030CU | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 2030 | 1624 | 2233 | 1786",
+        "| Motore – Engine – Moteur | CUMMINS QSK60-G4",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 159 x 190",
+        "| Cilindrata – Displacement – Déplacement | 60200"
+      ]
+    },
+    {
+      "n": 1056,
+      "title": "Datasheet: 1050MH",
+      "header": [],
+      "rows": [
+        "| 1050MH | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1050 | 840 | 1155 | 924",
+        "| Motore – Engine – Moteur | MITSUBISHI S12H-PTA",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 175",
+        "| Cilindrata – Displacement – Déplacement | 37110"
+      ]
+    },
+    {
+      "n": 1057,
+      "title": "Datasheet: 1280MH",
+      "header": [],
+      "rows": [
+        "| 1280MH | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1280 | 1024 | 1408 | 1126",
+        "| Motore – Engine – Moteur | MITSUBISHI S12R-PTA",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
+        "| Cilindrata – Displacement – Déplacement | 49030"
+      ]
+    },
+    {
+      "n": 1058,
+      "title": "Datasheet: 1550MH",
+      "header": [],
+      "rows": [
+        "| 1550MH | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1550 | 1240 | 1705 | 1364",
+        "| Motore – Engine – Moteur | MITSUBISHI S12R-F1PTAW2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
+        "| Cilindrata – Displacement – Déplacement | 49030"
+      ]
+    },
+    {
+      "n": 1059,
+      "title": "Datasheet: 1900MH",
+      "header": [],
+      "rows": [
+        "| 1900MH | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1900 | 1520 | 2090 | 1672",
+        "| Motore – Engine – Moteur | MITSUBISHI S16R-PTA2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
+        "| Cilindrata – Displacement – Déplacement | 65370"
+      ]
+    },
+    {
+      "n": 1060,
+      "title": "Datasheet: 2000MH",
+      "header": [],
+      "rows": [
+        "| 2000MH | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 2000 | 1600 | 2200 | 1760",
+        "| Motore – Engine – Moteur | MITSUBISHI S16R-PTAA2",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 170 x 180",
+        "| Cilindrata – Displacement – Déplacement | 65370"
+      ]
+    },
+    {
+      "n": 1061,
+      "title": "Datasheet: 600B",
+      "header": [],
+      "rows": [
+        "| 600B | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 600 | 480 | 660 | 528",
+        "| Motore – Engine – Moteur | BAUDOUIN 6M33G660/5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 185",
+        "| Cilindrata – Displacement – Déplacement | 19600"
+      ]
+    },
+    {
+      "n": 1062,
+      "title": "Datasheet: 680B",
+      "header": [],
+      "rows": [
+        "| 680B | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 680 | 544 | 748 | 598,4",
+        "| Motore – Engine – Moteur | BAUDOUIN 6M33G750/5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 185",
+        "| Cilindrata – Displacement – Déplacement | 19600"
+      ]
+    },
+    {
+      "n": 1063,
+      "title": "Datasheet: 80B",
+      "header": [],
+      "rows": [
+        "| 80B | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 80 | 64 | 88 | 70,4",
+        "| Motore – Engine – Moteur | BAUDOUIN 4M11G90/5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 105 x 130",
+        "| Cilindrata – Displacement – Déplacement | 4500"
+      ]
+    },
+    {
+      "n": 1064,
+      "title": "Datasheet: 45B",
+      "header": [],
+      "rows": [
+        "| 45B | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 45 | 36 | 49,5 | 39,3",
+        "| Motore – Engine – Moteur | BAUDOUIN 4M06G50/5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 89 x 92",
+        "| Cilindrata – Displacement – Déplacement | 2300"
+      ]
+    },
+    {
+      "n": 1065,
+      "title": "Datasheet: 1750B",
+      "header": [],
+      "rows": [
+        "| 1750B | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 1750 | 1400 | 1925 | 1540",
+        "| Motore – Engine – Moteur | BAUDOUIN 16M33G1900/5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 16",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 185",
+        "| Cilindrata – Displacement – Déplacement | 52300"
+      ]
+    },
+    {
+      "n": 1066,
+      "title": "Datasheet: 800B",
+      "header": [],
+      "rows": [
+        "| 800B | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 800 | 640 | 880 | 704",
+        "| Motore – Engine – Moteur | BAUDOUIN 12M26G900/5",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 12",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 150",
+        "| Cilindrata – Displacement – Déplacement | 31800"
+      ]
+    },
+    {
+      "n": 1067,
+      "title": "Datasheet: 200CU",
+      "header": [],
+      "rows": [
+        "| CGM | -200CU",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 200 | 160 | 220 | 176 | AGG. FEB 2018",
+        "| Motore – Engine – Moteur | CUMMINS QSB7-G5",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 107 x 124",
+        "| Cilindrata – Displacement – Déplacement | 6690"
+      ]
+    },
+    {
+      "n": 1068,
+      "title": "Datasheet: 500MH",
+      "header": [],
+      "rows": [
+        "| 500MH | 3~ 50 Hz. 400V",
+        "| PRIME POWER | STAND-BY POWER",
+        "| kVA | kW",
+        "| 500 | 400 | 550 | 440",
+        "| Motore – Engine – Moteur | MITSUBISHI S6A3-PTAA",
+        "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 6",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 150 x 175",
+        "| Cilindrata – Displacement – Déplacement | 18560"
       ]
     }
   ]
