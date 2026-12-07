@@ -31,6 +31,8 @@ Lịch dò: send_later 30 phút. Khi đo về: tự đếm TSV, giải thích m�
 
 ## CẦN XÁC NHẬN
 
+Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc còn lại (mục tiêu: Gợi ý cấu hình chuẩn theo datasheet chuẩn), merge PR đạt khuôn; câu cần Khoa chốt gom ở đây, sáng 08/12 Khoa chốt.
+
 - (trống) — 07/12: 12 dải bộ kiểm Khoa CHỐT; googol đã quyết 24/11. Bộ nhớ 07/12 đã lên GitHub (#1341 = 0d94d1d6).
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
