@@ -799,9 +799,10 @@ export const sharedManual = (title) => /\bGC315\s*\(GC315Plus,\s*GC315Link\)|\bG
 // Hẹp (bộ đọc D, Khoa duyệt 07/12/2026, nghiem-thu/bdk-4-model.md A2 / E2b): CHỈ tờ datasheet "GC315 (GC315Plus, GC315Link)"
 // (sices 1002, tiêu đề, dòng đầu "GC315"), dòng không nêu tên model nào và không có chữ của biến thể / mạng di động (Plus, Link,
 // ETH, GSM, GPRS, LTE, 2G, 5G) là của GC315 gốc. Plus / Link / GC400 không nhận gì từ đây; Technical Manual chung "GC315-GC400"
-// giữ luật cũ (dòng phải nêu tên model).
+// giữ luật cũ (dòng phải nêu tên model). Thêm SMS, Ethernet, RS232, GPS, 3G, 4G, NB-IoT (soát #1326 mục 5a, bdk-don-1324): chức
+// năng của bản Plus / Link ("| • | SMS communication", "Ethernet or", "… | 1 Ethernet port") bị chặn bằng luật, không nhờ bảng loại.
 const GC315_SHEET = /\bGC315\s*\(GC315Plus,\s*GC315Link\)/i;
-const VARIANT_WORD = /\b(?:Plus|Link|ETH|GSM|GPRS|LTE|2G|5G)\b/i;
+const VARIANT_WORD = /\b(?:Plus|Link|ETH|GSM|GPRS|LTE|2G|3G|4G|5G|SMS|Ethernet|RS232|GPS|NB-IoT)\b/i;
 export const baseGC315Line = (title, model, line) => model === "GC315" && GC315_SHEET.test(String(title || "")) && !VARIANT_WORD.test(NFKC(line)) && !mentionsOf(NFKC(line)).length;
 export function featuresOfLine(line, model, { mustName = false, ctx = null, row = null, span = false } = {}) {
   const l = NFKC(line), skip = skipOf(l), values = [], foreign = [], hits = [];
@@ -964,8 +965,9 @@ export const KHOA_DROP = [
 // mục "5.1 WARNINGS" thành của HGM6120UC. Chỉ mục của bộ đọc B (protections / alarms) của đúng tờ (NCC + số nguồn + tiêu đề) được
 // gán thêm cho các model liệt kê; dòng mục nêu tên model khác vẫn theo `ownerOK`. Trường khác của tờ không đổi. KHÔNG áp cho
 // HGM410 / HGM9610 / HGM7120N (model anh em khác chức năng, Khoa để sau: config-bot).
+// Woodward 1003 đã bỏ (bdk-don-1324, Khoa 07/12/2026): từ #1324 `controllerSheetFacts` tách "easYgen-3100XT/3200XT" nên mọi dòng
+// của tờ đã thuộc cả EASYGEN3200; ngoại lệ thừa, bỏ đi đầu ra giống hệt.
 export const SHARED_ALARM_SHEETS = [
-  { supplierId: "woodward", n: 1003, title: "Datasheet: Woodward easYgen-3100XT / easYgen-3200XT-P1(-LT)", models: ["EASYGEN3100", "EASYGEN3200"] },
   { supplierId: "smartgen", n: 1002, title: "Datasheet: HGM6100U SERIES (HGM6110U/6110UC/6120U/6120UC)", models: ["HGM6110U", "HGM6110UC", "HGM6120U", "HGM6120UC"] },
 ];
 export const sharedAlarmOf = (supplierId, t, model) => SHARED_ALARM_SHEETS.some((e) => e.supplierId === supplierId && e.n === t?.n && e.title === t?.title && e.models.includes(model));
