@@ -111,7 +111,8 @@ test("WD150D15: nguồn tên trang mâu thuẫn (Cummins / Wudong / FAWDE), aoke
   assert.equal(e.make, "无锡动力");
   assert.equal(e.makeConflict, null);
   assert.ok(e.makesAll.some((m) => m.via === "tên trang" && m.name === "Wudong"));
-  assert.equal(C.originOf(e), null);
+  // 无锡动力 có xuất xứ ở MAKE_ORIGIN (wudong-wuxi n1: "地址：中国江苏省无锡市…")
+  assert.equal(C.originOf(e), "cn");
 });
 
 test("nhãn riêng: COMLER… hiện '康姆勒 (nhãn riêng của NCC)', không cho xuất xứ", () => {
@@ -126,12 +127,45 @@ test("nhãn riêng: COMLER… hiện '康姆勒 (nhãn riêng của NCC)', khôn
   assert.equal(find("e", "3D11G3/A").make, "RAYWIN (nhãn riêng của NCC)");
 });
 
-test("tên mới (Yunnei, Hatz…) không cho xuất xứ; tên có trong ENGINE_BRANDS / ALT_BRANDS cho như mọi hãng", () => {
+test("MAKE_ORIGIN: mỗi mục là tên của MODEL_MAKES, có nguồn, câu nguyên văn có trong tệp đã lưu; không mục cho Kaipu / nhãn riêng", () => {
+  const O = C.MAKE_ORIGIN, bad = [];
+  assert.equal(O.length, 22);
+  const keys = O.map((o) => `${o[0]}|${o[1]}`);
+  assert.equal(new Set(keys).size, keys.length);
+  for (const [part, name, country, src, quotes] of O) {
+    if (!L.some((r) => r[0] === part && r[2] === name && !r[8])) bad.push(`${name}: không có trong MODEL_MAKES`);
+    if (!/^[A-Z]{2}$/.test(country)) bad.push(`${name}: nước ${country}`);
+    if (!quotes.length) bad.push(`${name}: không có câu trích`);
+    if (/^https?:\/\//.test(src)) continue;
+    const p = new URL(`./${src}`, root);
+    if (!fs.existsSync(p)) { bad.push(`${name}: không có ${src}`); continue; }
+    const text = fs.readFileSync(p, "utf8");
+    for (const q of quotes) if (!text.includes(q)) bad.push(`${name}: ${src} không có "${q}"`);
+  }
+  assert.deepEqual(bad, []);
+  for (const n of ["Kaipu", "康姆勒", "RAYWIN", "Kingway"]) assert.equal(O.some((o) => o[1] === n), false, n);
+});
+
+test("tên có MAKE_ORIGIN cho xuất xứ như hãng có sẵn; Kaipu và nhãn riêng vẫn không", () => {
   const y = find("e", "YN48GBZ");
   assert.equal(y.make, "Yunnei");
-  // xuất xứ y như khi khoá không có hãng (chỉ theo mẫu mã CN_MODEL / FOREIGN_MODEL như trước)
-  assert.equal(C.originOf(y), C.originOf({ ...y, makes: [] }));
-  assert.deepEqual(C.brandOf(y), []);
+  assert.equal(y.makes[0].origin, undefined);
+  assert.equal(C.originOf(y), "cn");
+  assert.deepEqual(C.brandOf(y), ["CN"]);
+  const h = find("e", "3H50TIC");
+  assert.equal(C.originOf(h), "other");
+  assert.deepEqual(C.brandOf(h), ["DE"]);
+  assert.equal(C.groupOf(h, "g7"), true);
+  const j = find("e", "J208");
+  assert.deepEqual(C.brandOf(j), ["AT"]);
+  assert.equal(C.groupOf(j, "g7"), false);
+  assert.equal(C.groupOf(j, "g7eu"), true);
+  assert.deepEqual(C.brandOf(find("a", "WR444FS")), ["CN"]);
+  const k = find("e", "12VAZD");
+  assert.equal(k.make, "Kaipu");
+  assert.equal(k.makes[0].origin, false);
+  assert.equal(C.originOf(k), C.originOf({ ...k, makes: [] }));
+  assert.deepEqual(C.brandOf(k), []);
   const st = find("a", "UCI274C14");
   assert.equal(st.make, "Stamford");
   assert.deepEqual(C.brandOf(st), ["GB"]);
@@ -139,10 +173,9 @@ test("tên mới (Yunnei, Hatz…) không cho xuất xứ; tên có trong ENGINE
 
 // Soát #1369 lỗi 4: check nhóm G7 / G20 (madeChecks) đọc `p.make || entry.make` thẳng vào `madeIn`, tên ngoài FOREIGN_ENGINE
 // thành "hãng Trung Quốc" → "không đạt". Hãng `origin: false` phải ra "cần xác nhận" như khi chưa rõ hãng.
-test("check nơi SX G7 / G20: tên hãng mới và nhãn riêng ra 'cần xác nhận', không 'không đạt'", () => {
+test("check nơi SX G7 / G20: hãng không xuất xứ (Kaipu, nhãn riêng) ra 'cần xác nhận', không 'không đạt'", () => {
   const req = (q) => [{ code: "engine_origin", item: "Xuất xứ động cơ", requirement: q, quote: q, part: "engine", level: "core" }];
-  const cases = [["3H50TIC", "Hatz"], ["J208", "Jenbacher"], ["6L25", "Wartsila"], ["444 G-TCA-100", "JCB"], ["D703E0.GEN", "VM Motori"],
-    ["YN48GBZ", "Yunnei"], ["COMLER12G312", "康姆勒 (nhãn riêng của NCC)"]];
+  const cases = [["12VAZD", "Kaipu"], ["COMLER12G312", "康姆勒 (nhãn riêng của NCC)"], ["3D11G3/A", "RAYWIN (nhãn riêng của NCC)"]];
   for (const [model, make] of cases) {
     const e = find("e", model);
     assert.equal(e.make, make, model);
@@ -159,6 +192,11 @@ test("check nơi SX G7 / G20: tên hãng mới và nhãn riêng ra 'cần xác n
   assert.equal(f.make, "FPT");
   const c = { engine: { model: f.model, make: "FPT", src: { kind: "catalog", supplierId: f.uses[0].supplierId } }, checks: [] };
   assert.notEqual(madeChecks(c, req("Động cơ: Xuất xứ: EU – G7"), null, built).checks[0].status, "not_met");
+  // Hãng có MAKE_ORIGIN: hãng TQ (Yunnei) → nơi SX G7 không đạt như mọi hãng TQ; Hatz (Đức) đòi nơi SX → chưa rõ nơi, cần CO;
+  // đòi thương hiệu G7 → đạt theo thương hiệu.
+  const one = (model, q) => { const e = find("e", model); return madeChecks({ engine: { model: e.model, make: e.make, src: { kind: "catalog", supplierId: e.uses[0].supplierId } }, checks: [] }, req(q), null, built).checks[0]; };
+  assert.equal(one("YN48GBZ", "Động cơ: Xuất xứ: EU – G7").status, "not_met");
+  assert.equal(one("3H50TIC", "Động cơ: Xuất xứ: EU – G7").status, "confirm");
 });
 
 // Q1 soát #1369, Khoa 08/12/2026: 19 mã kiểu Perkins của changsong khoá theo NCC; huatai-yangzhou / xinzhengfa không nhận 长松.

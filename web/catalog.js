@@ -184,6 +184,40 @@
   const ENGINE_COUNTRY = { Cummins: "US", Perkins: "GB", Baudouin: "FR", Deutz: "DE", "Volvo Penta": "SE", MTU: "DE", Mitsubishi: "JP",
     Doosan: "KR", Hyundai: "KR", Kubota: "JP", Yanmar: "JP", Isuzu: "JP", Scania: "SE", "John Deere": "US", Daewoo: "KR", MWM: "DE",
     Kohler: "US", "Lister Petter": "GB", Honda: "JP", Caterpillar: "US", FPT: "IT", MAN: "DE", "Detroit Diesel": "US" };
+  // Nước thương hiệu của tên hãng MODEL_MAKES ngoài ENGINE_BRANDS / ALT_BRANDS (Khoa 08/12/2026: PR riêng sau #1369). Mỗi mục
+  // [phần "e" | "a", tên đúng chữ MODEL_MAKES, nước, nguồn, câu nguyên văn[]]: nguồn là trang CHÍNH THỨC của hãng (giới thiệu /
+  // trụ sở / pháp lý), hoặc tệp đã lưu `sources/<id>/<n>.md` mà URL là trang của chính hãng (test kiểm câu có trong tệp), hoặc
+  // URL đọc ngày 08/12/2026. Chỉ cho mục MODEL_MAKES có `origin` (không mở nhận diện tên hãng trong chữ nguồn như ENGINE_BRANDS).
+  // Không có nguồn thì không có mục: Kaipu (凯普; kpengine.com trả 403) và ba nhãn riêng của NCC (康姆勒, RAYWIN, Kingway).
+  const MAKE_ORIGIN = [
+    ["e", "Briggs & Stratton", "US", "https://www.briggsandstratton.com/en-us/about-briggs-and-stratton",
+      ["Briggs & Stratton, headquartered in Milwaukee, Wisconsin, provides innovative products and diverse power solutions to help people get work done."]],
+    ["e", "Chongqing Camel Power Machinery Co., Ltd", "CN", "sources/cameo-power/1.md",
+      ["Chongqing Camel Power Machinery Co., Ltd., located in Beibei, Chongqing", "No. 57, Tongyuan Road, Caijiagang Town, Beibei District, Chongqing, China"]],
+    ["e", "Hatz", "DE", "https://hatz.com/en-global/imprint", ["Motorenfabrik Hatz GmbH & Co. KG", "94099 Ruhstorf a. d. Rott", "Germany"]],
+    ["e", "Huafeng", "CN", "sources/power-hf/2.md", ["华丰动力股份有限公司前身创始于1920年，原名为潍县华丰机器厂，是中国最早生产柴油发动机的厂家之一", "安丘地址：山东省潍坊市安丘经济开发区汶水路78号"]],
+    ["e", "JCB", "GB", "https://www.jcb.com/en-GB/explore/corporate/legal-notice/",
+      ["JCB Sales Ltd", "The Site is controlled and operated by us from the United Kingdom and complies with, and shall be governed by, English law."]],
+    ["e", "Jenbacher", "AT", "https://www.jenbacher.com/en/imprint/", ["INNIO Jenbacher GmbH & Co OG", "Achenseestrasse 1-3, 6200 Jenbach, Austria"]],
+    ["e", "VM Motori", "IT", "sources/vm-motori/2001.md", ["44042 Cento (FE)", "Italy"]],
+    ["e", "Wartsila", "FI", "https://www.wartsila.com/contact", ["Wärtsilä Corporation", "FI-00180 Helsinki", "Finland"]],
+    ["e", "Wuxi Huayuan Kama Engine Co., Ltd.", "CN", "sources/hykama-wuxi/2.md", ["无锡华源凯马发动机有限公司成立于2004年9月27日", "公司地处风景秀美的太湖之滨——无锡", "地址：无锡市惠山区阳山镇丁庄路88号"]],
+    ["e", "Xinchai", "CN", "https://www.xinchaipower.com/aboutus.html", ["版权所有©2020浙江新柴股份有限公司版权所有", "公司地址：浙江省新昌县新昌大道西路888号"]],
+    ["e", "Yunnei", "CN", "sources/yunnei-power/2.md", ["昆明云内动力股份有限公司成立于1999年", "公司是中国汽车零部件发动机行业龙头企业"]],
+    ["e", "无锡动力", "CN", "sources/wudong-wuxi/1.md", ["地址：中国江苏省无锡市锡山经济开发区胶阳路2721号"]],
+    ["e", "河南柴油机重工有限责任公司", "CN", "sources/hnd-henan/1.md", ["河南柴油机重工有限责任公司", "公司地址：河南省洛阳市中州西路173号"]],
+    ["e", "潍坊市长松柴油机有限责任公司", "CN", "sources/changsong-weifang/1.md", ["地址： 山东省潍坊市寒亭区潍石路二十五公里处北侧"]],
+    ["a", "Agestar", "CN", "sources/agestar/1.md", ["No.707, Xueyuan Road, Wangjiling Industrial Zone,Fuan,Fujian,China"]],
+    ["a", "Easternlion", "CN", "sources/eastern-lion-fuan/1.md", ["No.36, XiaYang, BanZhong Industry Area, Fuan, Fujian, China"]],
+    ["a", "Keliang", "CN", "sources/keliang-fuan/1.md", ["Fuan, Fujian, China"]],
+    ["a", "Kwise", "CN", "https://kwisegenerator.com/about/",
+      ["FUJIAN KWISE GENERATOR CO.,LTD", "Fuzhou, Fujian, China", "Kwise office headquartered in the Fuzhou High-tech Zone Bang Bang Wealth Center."]],
+    ["a", "Nenjo", "CN", "sources/nenjo-generator/2.md", ["Wuqiao Industrial Park, Jiangdu District, Yangzhou City, Jiangsu Province, China."]],
+    ["a", "Nianfeng", "CN", "https://www.zgnfmotor.com/", ["Copyright © 年丰（福建）电机有限公司", "公司地址：福建省福安市铁湖工业区金信路20号"]],
+    ["a", "Shangyan", "CN", "sources/shangyan-jiangsu/1.md", ["founded in 1993 as a professional Chinese name"]],
+    ["a", "Werna", "CN", "http://www.werna.cn/", ["无锡威而纳电机有限公司 All Right Reserved.", "地址：无锡市锡山经济开发区"]],
+  ];
+  for (const [part, n, c] of MAKE_ORIGIN) if (part === "e" && c !== "CN") { FOREIGN_ENGINE.add(n); ENGINE_COUNTRY[n] = c; }
   const COUNTRY_GROUP = { g7: ["US", "GB", "DE", "FR", "IT", "JP", "CA"],
     g20: ["AR", "AU", "BR", "CA", "FR", "DE", "IN", "ID", "IT", "JP", "MX", "RU", "SA", "ZA", "KR", "TR", "GB", "US"] };
   // "G7, EU" / "G20 hoặc EU" in the HSMT (Khoa, 2026-11-10: "mở luôn cho EU nếu yêu cầu cho phép EU"): the group and
@@ -5906,7 +5940,7 @@
     const [sid, k] = e.key.includes("|") ? e.key.split("|") : [null, e.key];
     const r = modelMakes.get(`${e.kind}|${k}`);
     if (!r || (sid && r[3] !== sid) || (!sid && MAKE_KEYED_SUPPLIERS.has(r[3]))) return null;
-    const known = (e.kind === "engine" ? ENGINE_BRANDS : ALT_BRANDS).some(([, n]) => n === r[2]);
+    const known = (e.kind === "engine" ? ENGINE_BRANDS : ALT_BRANDS).some(([, n]) => n === r[2]) || MAKE_ORIGIN.some((o) => o[0] === r[0] && o[1] === r[2]);
     return { name: r[2], via: "nguồn ngoài bảng", supplierId: r[3], n: r[4], line: r[5], level: r[6], quote: r[7], ...(r[8] ? { own: true } : {}), ...(r[8] || !known ? { origin: false } : {}) };
   };
   const OWN_LABEL = " (nhãn riêng của NCC)";
@@ -6552,6 +6586,7 @@
   // say, and the model is not guessed from).
   const ALT_COUNTRY = { Stamford: "GB", "Leroy-Somer": "FR", "Mecc Alte": "IT", Marathon: "US", Engga: "CN", Faraday: "CN", Siemens: "DE",
     AvK: "DE", "Linz Electric": "IT", Sincro: "IT", WEG: "BR" };
+  for (const [part, n, c] of MAKE_ORIGIN) if (part === "a") ALT_COUNTRY[n] = c;
   const CTRL_COUNTRY = { "Deep Sea": "GB", SmartGen: "CN", ComAp: "CZ", DEIF: "DK", Datakom: "TR", Woodward: "US", Harsen: "CN",
     Mebay: "CN", Lixise: "CN", Emko: "TR" };
   // Fallback only (catalog-manufacturing, Khoa 19/11/2026): the place of a make's own plant now comes from the
@@ -6794,7 +6829,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
