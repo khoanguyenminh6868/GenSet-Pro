@@ -1,7 +1,6 @@
 # Soát độc lập lần 2 PR #1356 (nạp tờ hãng 08/12) — đầu 91f84832 — 08/12/2026
-
 ## Tóm tắt (30 dòng đầu)
-- **KẾT LUẬN: ĐẠT. 0 lỗi chặn.** L1, L2, L3 của lần soát trước đã sửa đúng; 4 tờ BĐK đời cũ đã rút hết; gộp thử origin/main a2d26988 sạch; CI suppliers / server xanh.
+- **KẾT LUẬN: ĐẠT. 0 lỗi chặn; 1 câu cần Khoa (N2, S1L2-R1 một pha, không chặn).** L1, L2, L3 của lần soát trước đã sửa đúng; 4 tờ BĐK đời cũ đã rút hết; gộp thử origin/main a2d26988 sạch; CI suppliers / server xanh.
 - **Sai số liệu trong báo cáo tác giả (không chặn, cần sửa mô tả PR):** tác giả báo check-all BĐK "0 đổi"; đo lại ra **1 lá BĐK đổi** (đúng hướng):
   IB2600617747, cấu hình hạng 3 20V4000G24F | LSA 52.3UL16 | DSE8610, "Bảo vệ, dừng máy / Công suất ngược (kW)": chưa rõ → **đạt**, trích
   "| • Reverse power (kW & kV Ar) | •" [deep-sea-electronics 1041, tờ DSE8610]. Điểm 35 → 34, hạng giữ. Đúng: tờ ghi bảo vệ công suất ngược.
@@ -24,9 +23,10 @@
 - **verify.mjs:** 436 bản ghi, 0 lỗi; one-source 0 lỗi. **Test:** suppliers 2.455 (2.453 qua, 0 lỗi, 2 bỏ qua); web spec-norm 207 / 0 lỗi. GitHub: mergeable clean, CI `suppliers` / `server` success.
 - **(5) Top 30: ĐO ĐƯỢC** (`NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs`, cùng bidhist tải 08:56Z — 1.623 doc, 875 gói / 995 lượt, 0 lượt thiếu; main a2d26988 ↔ main+#1356 e0df86f1):
   **122 lượt đổi; 290 dòng đổi điểm, TẤT CẢ tăng, TẤT CẢ là tổ máy có đầu phát S0L2G1 (+3 ×200), S1L2J1 (+15 ×52), S1L2R1 (+6 ×38)** — trùng từng con số lần soát trước.
-  0 dòng đổi điểm có động cơ Perkins hay BĐK DSE / Datakom; 890 dòng chỉ bị đẩy / đổi hạng; `dropped` / `rowflag` 0 đổi. Bảng từng dòng: `soat-1356-lan2-top30.tsv`.
-- **Câu cần Khoa quyết:** không có câu chặn PR này. Còn mở (đã ghi ở bdk-bac-theo-so-model.md): sửa code xếp bậc BĐK theo số model trước khi nạp lại 4 tờ đã rút — đề xuất giao việc riêng.
-  Đề xuất: tác giả sửa mô tả PR (check-all 1 lá đổi, không phải 0) rồi điều phối cho merge.
+  0 dòng Perkins / DSE / Datakom đổi điểm; `dropped` / `rowflag` 0 đổi. **32 lượt đổi hạng 1** (S0L2G1 25, S1L2J1 7; tác giả 31 / 993 lượt, khác bản bidhist): dòng mới TĂNG vượt, dòng cũ giữ điểm (22 lượt từ hoà điểm).
+  **Điểm tăng KHÔNG xét điện áp / tần số / cấp nhiệt HSMT:** config-bot.mjs:2524 cộng 3 × số KHOÁ fact đầu phát (trần 6). S0L2G1 5→9 khoá, S1L2J1 1→7, S1L2R1 4→8; khoá mới avr / vreg / insul / poles / bearing / eff, nguyên văn tờ đúng model (mục 6).
+  **N2 (cần Khoa):** fact S1L2R1 lấy từ tờ MỘT PHA (1085, Wdg 05/705, "Single Phase Efficiency Curves") nhưng cộng cho tổ máy 3 pha 50 kVA (uleengen, fdk-energy: 38 dòng +6, 0 dòng hạng 1); hiệu suất 81.7 là của bản một pha. Cùng gốc N2 soat-1361. "AVR Power" là rác nhưng không đổi điểm (đã chạm trần 6).
+- **Câu cần Khoa quyết:** Q1 (N2) tờ S1L2-R1 một pha có gắn cho mã S1L2R1 của tổ máy 3 pha không: (a) đề xuất — giữ trong PR này (không đổi hạng 1), PR nhỏ sau tách theo số pha / winding; (b) rút tờ 1085 khỏi PR. Còn mở: sửa code xếp bậc BĐK (bdk-bac-theo-so-model.md) trước khi nạp lại 4 tờ đã rút. Tác giả sửa mô tả PR (check-all 1 lá đổi, không phải 0).
 
 ## 1. L1–L3 (doc bản chuẩn BĐK dựng tại chỗ, `dumpall.mjs`, main ↔ nhánh)
 - 14 doc BĐK đổi (chỉ thêm trường, 0 trường mất): DKG317 (10), DSE6010 (5), DSE6020 (6), DSE7410 (16), DSE7420 (17), DSE7450 (10), DSE7510 (16), DSE8003 (6), DSE8004 (5), DSE8005 (3), DSE8610 (19), DSE8620 (19), DSE8660 (17).
@@ -60,6 +60,17 @@
 - Lệnh: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <cây> <cây>/suppliers/cn <out> --save-bidhist | --bidhist <chung>` (bidhist lưu ngoài repo, không commit). Thời gian 788 s / 869 s.
 - So `top` + `topScore` từng lượt; điểm / hạng của mọi dòng (top cũ ∪ mới) lấy từ `all`. 1.180 dòng: 290 đổi điểm, 890 chỉ đẩy / đổi hạng.
 - Giải thích: tăng điểm là fact đầu phát mới từ tờ Stamford (định mức bản chuẩn + `modelFacts`), đã giải thích ở soat-1356-1357.md; việc rút 4 tờ BĐK và việc động cơ Perkins vào bản chuẩn KHÔNG đổi dòng nào (Gợi ý đã đọc tờ động cơ qua `modelFacts` từ trước).
+
+## 6. Vì sao điểm tăng (bổ sung theo tin điều phối 08:57Z)
+- Điểm đầu phát trong `candidates` (suppliers/config-bot.mjs:2524): +40 có đầu phát, +80 nếu hãng / model HSMT nêu, +3 × min(số khoá fact `alternator:<model>`, 6). Không bước nào so điện áp / Hz / cấp cách điện của HSMT với tờ.
+  Bản chuẩn định mức (ratings) KHÔNG vào điểm top 30; chỉ `modelFacts` (đếm khoá).
+- Fact mới (đo bằng `modelFacts` của do-gop ở hai cây):
+  S0L2G1 [stamford 1082, "S0L2-G1 Winding 311 / 711", 3 pha]: avr "AVR Power", vreg "± 1%", insul "Class H", poles "4", bearing "Single Bearing", eff "84.3" / "85.3". Khoá 5 → 9 (trần 6) → +3.
+  S1L2J1 [1083, "S1L2-J1 Winding 17", "Three Phase Efficiency Curves"]: avr, vreg "± 0.5%", insul, poles, bearing, eff "87.6". 1 → 7 → +15.
+  S1L2R1 [1085, "S1L2-R1 Winding 05 / 705", "Single Phase Efficiency Curves"]: avr, vreg "± 0.5%", insul, poles, bearing, eff "81.7". 4 → 8 → +6. altPhase cũ "3-Phase / 4-Pole" của gfe-power 1038 (N2 soat-1361).
+- Mọi dòng có nguyên văn trong tờ (dòng 14–29, 82–84, bảng hiệu suất). `avr` "AVR Power" là ô tiêu đề (AVR thật ở dòng dưới: AS540 / VITA01): rác, nhưng bỏ đi thì cả ba model vẫn ≥ 6 khoá → điểm như cũ.
+- Dòng S1L2R1 tăng điểm: fdk-energy 4BTA3.9-G2 "CD56/H1" (15), uleengen WP2.3D48E200 "UW50GF" (22), uleengen 4BTA3.9-G2 (1) — tổ máy 50 kVA, trang NCC ghi điện áp 3 pha. Tờ 1085 là bản một pha → fact (nhất là eff 81.7) thuộc winding khác. 0 lượt hạng 1.
+- 32 lượt đổi hạng 1: mọi lượt dòng mới (S0L2G1 / S1L2J1) tăng đúng +3 / +15 và dòng hạng 1 cũ giữ điểm; chênh cũ 0 (3 lượt), 3 (22), 12 (7).
 
 ## Gộp thử
 - main a2d26988 + pr1356 (91f84832): tự động, sạch (gộp `suppliers/CLAUDE.md`, `controllers-features-loai.json`). GitHub: mergeable_state clean.
