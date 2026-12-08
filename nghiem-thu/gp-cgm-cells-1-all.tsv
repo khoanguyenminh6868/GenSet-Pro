@@ -1,0 +1,37 @@
+luot	dong	all_goc	all_moi	bi_loai_goc	bi_loai_moi
+IB2200019427#0	green-power-generators|DP222LC|||GP810A/H|GP810SM/H		125		
+IB2200019427#0	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI		111		
+IB2300146335#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	66	74		
+IB2300230061#0	cgm-italia|6BTAA59G7|||CGM|150CU	407			[["layout"], ["hãng động cơ Cummins HSMT nêu", "xi lanh thẳng hàng, HSMT yêu cầu chữ V"]]
+IB2400058723#0	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI				[["maxDisp"], ["cần xác nhận nơi sản xuất động cơ", "dung tích 29.96 L > 19.6 L HSMT cho phép (bản chuẩn, số đông nhà cung cấp: 29.96 × 4)"]]
+IB2400104800#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	66	74		
+IB2400191798#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	83	91		
+IB2400191798#0	green-power-generators|OC16071A0282|||GP440A/G|GP440S/G	69	77		
+IB2400236068#1	green-power-generators|DP222LC|||GP810A/H|GP810SM/H				[["maxDisp", "cyl"], ["dung tích 21.927 L > 15.2 L HSMT cho phép (bản chuẩn, số đông nhà cung cấp: 21.9 × 10)", "12 xi lanh, HSMT ghi 6 xi lanh"]]
+IB2400236068#1	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI				[["maxDisp"], ["dung tích 29.96 L > 15.2 L HSMT cho phép (bản chuẩn, số đông nhà cung cấp: 29.96 × 4)"]]
+IB2400257900#0	green-power-generators|DP054CCV|||GP220A/HSV|GP220S/HSV				[["cyl"], ["4 xi lanh < 6 HSMT yêu cầu (bản chuẩn)"]]
+IB2400333602#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	74	82		
+IB2400371783#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	66	74		
+IB2400448320#1	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	66			[["maxDisp"], ["dung tích 16.4 L > 8.8 L HSMT cho phép (bản chuẩn)"]]
+IB2400448320#1	green-power-generators|OC16071A0281|||GP385A/G|O|350|/|/|/|OC16071A0281(E)|METAN			[["fuel"], ["nhiên liệu khí (bảng ghi \"METANO\"), HSMT diesel"]]	[["maxDisp", "fuel"], ["dung tích 16.4 L > 8.8 L HSMT cho phép (bản chuẩn)", "nhiên liệu khí (bảng ghi \"METANO\"), HSMT diesel"]]
+IB2400517601#0	green-power-generators|DP222LC|||GP810A/H|GP810SM/H		121		
+IB2400517601#0	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI				[["cyl"], ["6 xi lanh < 12 HSMT yêu cầu (bản chuẩn, số đông nhà cung cấp: 6 × 10)"]]
+IB2400573523#0	green-power-generators|GV222CA|||GP450A/G|GP450S/G	81	89		
+IB2400573523#0	green-power-generators|OC16071A0282|||GP440A/G|GP440S/G	83	91		
+IB2400573523#0	green-power-generators|OC16071A0283|||GP505A/G|GP505S/G	70	78		
+IB2400617546#0	green-power-generators|DP222LC|||GP810A/H|GP810SM/H		121		
+IB2400617546#0	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI				[["cyl"], ["6 xi lanh < 12 HSMT yêu cầu (bản chuẩn, số đông nhà cung cấp: 6 × 10)"]]
+IB2500177769#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	74	82		
+IB2500257276#0	green-power-generators|GV222CA|||GP450A/G|GP450S/G	81	89		
+IB2500327119#3	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	74	82		
+IB2500372309#0	green-power-generators|DP222LC|||GP810A/H|GP810SM/H				[["disp"], ["dung tích 21.927 L < 25 L HSMT yêu cầu (bản chuẩn, số đông nhà cung cấp: 21.9 × 10)"]]
+IB2500372309#0	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI		107		
+IB2500448140#0	green-power-generators|GV222CA|||GP450A/G|GP450S/G	83	91		
+IB2500448140#0	green-power-generators|OC16071A0283|||GP505A/G|GP505S/G	73	81		
+IB2500473200#0	green-power-generators|DP222LC|||GP810A/H|GP810SM/H				[["disp"], ["dung tích 21.927 L < 26.6 L HSMT yêu cầu (bản chuẩn, số đông nhà cung cấp: 21.9 × 10)"]]
+IB2500473200#0	green-power-generators|S6R2PTAA|||GP810A/MI|GP810SM/MI				[["cyl"], ["6 xi lanh < 12 HSMT yêu cầu (bản chuẩn, số đông nhà cung cấp: 6 × 10)"]]
+IB2500597081#1	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	66	74		
+IB2600308125#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	83	91		
+IB2600308125#0	green-power-generators|OC16071A0282|||GP440A/G|GP440S/G	69	77		
+IB2600313010#0	green-power-generators|DP054CCV|||GP220A/HSV|GP220S/HSV		85		
+IB2600448676#0	green-power-generators|OC16071A0281|||GP385A/G|GP385S/G	66	74		
