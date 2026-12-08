@@ -1,0 +1,1375 @@
+pr	luot	dong	diem_cu	diem_moi	hang_cu	hang_moi	khoa_PR	loai
+1356	IB2200004566#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	275	275	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004566#0	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	275	275	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004566#0	fdk-energy|WP23D40E200|NIANFENGNF184H	275	275	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004566#0	wintpower|4TNV98GGE|PI144H	272	272	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004566#0	longkai-power|WP23D40E200|LK184H	271	271	10	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200004566#0	uleengen|WP23D40E200|S1L2J1	263	278	-	5	S1L2J1	điểm đổi, khoá của PR
+1356	IB2200004916#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	275	275	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004916#0	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	275	275	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004916#0	fdk-energy|WP23D40E200|NIANFENGNF184H	275	275	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004916#0	wintpower|4TNV98GGE|PI144H	272	272	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200004916#0	longkai-power|WP23D40E200|LK184H	271	271	10	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200004916#0	uleengen|WP23D40E200|S1L2J1	263	278	-	5	S1L2J1	điểm đổi, khoá của PR
+1356	IB2200011710#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	uleengen|404D22TG|S0L2P1	284	284	9	10	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	uleengen|4BT39G1|S0L2P1	284	284	10	11	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	uleengen|4B39G2|S0L2P1	284	284	11	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	sanq-power|4BT39G1|PI144G	278	278	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	sanq-power|4BT39G2|PI144G	278	278	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	sanq-power|4B39G1|PI144E	278	278	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	wintpower|4DW9239D|PI144G	278	278	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	sanq-power|4TNV98GGE|PI144H	275	275	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	longkai-power|4B39G12|LK184G	274	274	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	jet-power|4B39G12|TALA42C	270	270	18	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	tecgen-fujian|Y4102D|TG184S25	266	266	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200011710#0	acepow-fuan|Y4102D|BC184G	266	266	25	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	wintpower|4DX2145D|PI144H	259	259	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2200011710#0	uleengen|1103A33G|S0L2P1	284	284	-	9	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	camda-generator|4B39G2|PI144E	278	278	-	12	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	jet-power|Y4102D|JET184G/25KW	266	266	-	24	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200011710#0	acepow-fuan|YT3B2D|BC184G	260	260	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200015404#0	acepow-fuan|404A22G1|TALA40F	254	254	10	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200015404#0	wintpower|3TNV88GGE|PI044F	252	252	11	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200015404#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	12	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200015404#0	fdk-energy|4B39G11|S0L2G1	251	254	13	10	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200015404#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	14	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200015404#0	fdk-energy|404A22G1|S0L2G1	251	254	15	11	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200015404#0	uleengen|4B39G2|S0L2G1	251	254	16	13	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200015404#0	bobig-power|4B39G11|BW184ES	236	236	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200015404#0	uleengen|4DW9129D|184ES	236	236	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200015404#0	kaihua-genset|404A22G1|S0L2G1	251	254	-	12	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200015404#0	acepow-fuan|YSD490D|BC184E	236	236	-	29	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200029720#0	sanq-power|4BTA39G2|UCI224D	287	287	16	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200029720#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029720#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029720#0	uleengen|1103A33TG1|S1L2N1	284	284	20	21	1103A33TG1,S1L2N1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029720#0	uleengen|WP23D48E200|S1L2R1	281	287	21	18	S1L2R1	điểm đổi, khoá của PR
+1356	IB2200029720#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	16	S1L2R1	điểm đổi, khoá của PR
+1356	IB2200029929#1	jet-power|4B39G11|TALA40F	284	284	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029929#1	acepow-fuan|404A22G1|TALA40F	284	284	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029929#1	fdk-energy|YC4V35D20|NIANFENGNF184D	281	281	3	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029929#1	fdk-energy|4B39G11|S0L2G1	281	284	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029929#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	281	281	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029929#1	fdk-energy|404A22G1|S0L2G1	281	284	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029929#1	uleengen|4B39G2|S0L2G1	281	284	7	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029929#1	uleengen|WP23D25E200|S0L2M1	255	255	28	29	S0L2M1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029929#1	uleengen|404D22TG|S0L2M1	255	255	29	-	S0L2M1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200029929#1	uleengen|404A22G1|S0L2G1	281	284	-	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029929#1	fdk-energy|4B39G1|S0L2P1	255	255	-	28	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200029975#0	long-gen|V2203E2BGCHN1|S0L2G1	446	449	15	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029975#0	acepow-fuan|404A22G1|TALA40F	287	287	25	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029975#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	26	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200029975#0	fdk-energy|4B39G11|S0L2G1	284	287	27	25	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029975#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	28	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200029975#0	fdk-energy|404A22G1|S0L2G1	284	287	29	26	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029975#0	kaihua-genset|404A22G1|S0L2G1	284	287	30	27	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200029975#0	uleengen|4B39G2|S0L2G1	284	287	-	29	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200040782#0	sanq-power|4BTA39G2|UCI224D	1287	1287	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200040782#0	koten-power|4BTA39G2|UCI224D	1287	1287	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200040782#0	fdk-energy|4BTA39G2|S1L2R1	1281	1287	5	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2200040782#0	uleengen|4BTA39G2|S1L2R1	1281	1287	6	6	S1L2R1	điểm đổi, khoá của PR
+1356	IB2200040782#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200040782#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200040782#0	uleengen|WP23D48E200|S1L2R1	281	287	12	10	S1L2R1	điểm đổi, khoá của PR
+1356	IB2200043601#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200043601#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200043601#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2200044785#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	275	275	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200044785#0	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	275	275	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200044785#0	fdk-energy|WP23D40E200|NIANFENGNF184H	275	275	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200044785#0	wintpower|4TNV98GGE|PI144H	272	272	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200044785#0	longkai-power|WP23D40E200|LK184H	271	271	10	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200044785#0	uleengen|WP23D40E200|S1L2J1	263	278	-	5	S1L2J1	điểm đổi, khoá của PR
+1356	IB2200052716#1	acepow-fuan|404A22G1|TALA40F	254	254	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200052716#1	wintpower|3TNV88GGE|PI044F	252	252	16	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	fdk-energy|4B39G11|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200052716#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200052716#1	kaihua-genset|404A22G1|S0L2G1	251	254	20	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200052716#1	uleengen|4B39G2|S0L2G1	251	254	21	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200052716#1	huaquan-power|YC4D60D21|UC224C	249	249	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	penlucky|WP23D25E200|TALA40D	247	247	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	gb-power|404A22G|STAFMORDPI144D	245	245	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	genlitec|4Z27G11|S184G16	245	245	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	wintpower|V2203|PI144D	242	242	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	jet-power|K4100D|JET184D	242	242	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	wintpower|4TNV84TGGE|PI144D	242	242	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	tecgen-fujian|4B39G11|PI144D	242	242	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	sanq-power|404D22G|PI144D	242	242	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200052716#1	fdk-energy|404A22G1|S0L2G1	251	254	-	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200052716#1	sanq-power|4TNV84TGGE|PI144D	242	242	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200062073#1	fdk-energy|4B39G12|S0L2P1	284	284	6	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200062073#1	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2200064629#0	uleengen|4B39G2|S0L2G1	484	487	1	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200071778#0	fdk-energy|4B39G11|S0L2G1	251	254	1	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200071778#0	uleengen|4B39G2|S0L2G1	251	254	2	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200071778#0	acepow-fuan|4DW8123DYFD10W|BC164D	213	213	17	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200071778#0	bobig-power|4DW8123DYFD10W|BW164D	213	213	18	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2200071778#0	rcg-power|4M08G2D3/5|S0L2F1	212	212	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2200071778#0	rcg-power|4M08G4D3/5|S0L2G1	211	214	20	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2200071778#0	rcg-power|4B39G1|S0L2G1	211	214	-	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300027083#0	wintpower|4DX2265D|UCI224D	487	487	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	koten-power|4BTA39G2|UCI224D	487	487	7	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300027083#0	fdk-energy|YC4D80D34|NIANFENGNF224D	484	484	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	484	484	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	aosif|DP024CAV|	481	481	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	uleengen|WP23D48E200|S1L2R1	481	487	11	8	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300027083#0	fdk-energy|YCD4V33H675|NIANFENGNFS224D	469	469	21	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300027083#0	uleengen|4DX2265D|224D	469	469	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	uleengen|Y4102ZLD|224D	469	469	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	uleengen|1104A44TG1|S1L2Y1	467	467	24	23	1104A44TG1,S1L2Y1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	tecgen-fujian|Y4105ZLD|TGI224S44	462	462	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	acepow-fuan|BFM3C|UC224D	461	461	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	wintpower|4DX2378D|UCI224E	461	461	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	aosif|DP034CAV|	461	461	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	hosem-power|BF4M2012|UCI224E	461	461	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	tecgen-fujian|Y4105ZLD|TG224S44	459	459	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300027083#0	fdk-energy|4BTA39G2|S1L2R1	481	487	-	6	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300027083#0	wintpower|1003TG|UCI224D	455	455	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300032777#1	long-gen|4TNV88GGHWC|S0L2G1	397	400	21	21	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300044204#1	fdk-energy|YC4V55ZD20|NIANFENGNF184H	281	281	3	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	281	281	4	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	fdk-energy|WP23D40E200|NIANFENGNF184H	281	281	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	uleengen|1103A33TG1|S1L2K1	279	279	6	8	1103A33TG1,S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	longkai-power|WP23D40E200|LK184H	277	277	7	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300044204#1	wintpower|4TNV98GGE|PI144H	277	277	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	longkai-power|4M06G44/5|LSA423S5	273	273	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	stone-power|4BT39G2|PI144J	272	272	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	stone-power|4BT39G1|PI144J	272	272	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	gb-power|1103A33TG1|STAFMORDPI144K	270	270	12	13	1103A33TG1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300044204#1	longkai-power|4BT39G1|LK184J	270	270	13	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300044204#1	uleengen|WP23D40E200|S1L2J1	269	284	-	3	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300044204#1	uleengen|4BT39G1|S1L2J1	269	284	-	4	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300046353#0	acepow-fuan|404A22G1|TALA40F	254	254	14	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300046353#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	15	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300046353#0	fdk-energy|4B39G11|S0L2G1	251	254	16	14	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300046353#0	fdk-energy|404A22G1|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#0	kaihua-genset|404A22G1|S0L2G1	251	254	19	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#0	uleengen|4B39G2|S0L2G1	251	254	20	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#1	acepow-fuan|404A22G1|TALA40F	287	287	3	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300046353#1	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	4	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300046353#1	fdk-energy|4B39G11|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	6	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300046353#1	fdk-energy|404A22G1|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#1	kaihua-genset|404A22G1|S0L2G1	284	287	8	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300046353#1	uleengen|4B39G2|S0L2G1	284	287	9	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300076217#0	jet-power|4B39G11|TALA40F	280	280	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300076217#0	acepow-fuan|404A22G1|TALA40F	280	280	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300076217#0	fdk-energy|YC4V35D20|NIANFENGNF184D	277	277	3	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300076217#0	fdk-energy|4B39G11|S0L2G1	277	280	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300076217#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	277	277	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300076217#0	fdk-energy|404A22G1|S0L2G1	277	280	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300076217#0	uleengen|4B39G2|S0L2G1	277	280	7	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300076217#0	uleengen|404A22G1|S0L2G1	277	280	-	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300088930#0	fdk-energy|4B39G11|S0L2G1	284	287	2	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300088930#0	uleengen|4B39G2|S0L2G1	284	287	3	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300088930#0	rcg-power|4M08G4D3/5|S0L2G1	244	247	14	14	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300088930#0	rcg-power|4B39G1|S0L2G1	244	247	15	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#0	acepow-fuan|404A22G1|TALA40F	254	254	14	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300102941#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	15	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300102941#0	fdk-energy|4B39G11|S0L2G1	251	254	16	14	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300102941#0	fdk-energy|404A22G1|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#0	kaihua-genset|404A22G1|S0L2G1	251	254	19	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#0	uleengen|4B39G2|S0L2G1	251	254	20	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#1	acepow-fuan|404A22G1|TALA40F	287	287	3	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300102941#1	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	4	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300102941#1	fdk-energy|4B39G11|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	6	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300102941#1	fdk-energy|404A22G1|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#1	kaihua-genset|404A22G1|S0L2G1	284	287	8	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300102941#1	uleengen|4B39G2|S0L2G1	284	287	9	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300108940#1	jet-power|4B39G11|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	acepow-fuan|404A22G1|TALA40F	287	287	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	4	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	kaihua-genset|404A22G1|S0L2G1	284	287	5	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300108940#1	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300108940#1	uleengen|4B39G2|S0L2G1	284	287	7	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300108940#1	gb-power|404A22G|STAFMORDPI144D	278	278	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	genlitec|4Z27G11|S184G16	278	278	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	sanq-power|404D22G|PI144D	275	275	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	wintpower|4DW9129D|PI144D	275	275	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	tecgen-fujian|YSD490D|TGI184S16	272	272	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	uleengen|404D22G|S0L2F1	272	272	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	jet-power|4DW9129D|JET184E/18KW	269	269	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	acepow-fuan|YSD490D|BC184E	269	269	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	jet-power|4Z23G21|JET164D	269	269	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	jet-power|WP23D25E200|JET184D	269	269	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	longkai-power|WP23D25E200|LK184E	265	265	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	wintpower|V2203|PI144D	262	262	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	acepow-fuan|BFM3G1|BC184E	261	261	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	fdk-energy|4B39G1|S0L2P1	259	259	21	22	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	uleengen|404D22TG|S0L2M1	259	259	22	23	S0L2M1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	wintpower|4DW9138D|PI144D	257	257	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	tecgen-fujian|Y490D|TG184S18	254	254	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	wintpower|4DW9235D|PI144E	253	253	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	gb-power|404D22TG|PI144E	253	253	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	camda-generator|4B39G2|PI144E	253	253	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	stone-power|4B39G1|PI144E	253	253	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	rcg-power|4M08G4D3/5|TALA40F	247	247	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300108940#1	sr-genset|404A22G|TALA40F	247	247	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300108940#1	uleengen|404A22G1|S0L2G1	284	287	-	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300117998#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300117998#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300117998#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300123990#0	camda-generator|4BT39G2|PI144H	461	461	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300123990#0	wintpower|4DX2145D|PI144H	458	458	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300123990#0	jet-power|4DX2145D|JET184G/25KW	453	453	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300123990#0	stone-power|4BT39G2|PI144J	450	450	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300123990#0	stone-power|4BT39G1|PI144J	450	450	10	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300123990#0	uleengen|4BT39G1|S1L2J1	447	462	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300134577#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300134577#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300134577#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300135189#0	fdk-energy|4B39G12|S0L2P1	284	284	6	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300135189#0	wintpower|4DX2145D|PI144H	259	259	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300135189#0	wintpower|V3300T|PI144H	255	255	27	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300135189#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300135189#0	uleengen|WP23D40E200|S1L2J1	245	260	-	26	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300135650#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300135650#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300135650#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300135650#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300135650#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300135650#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300135650#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300136320#0	acepow-fuan|404A22G1|TALA40F	254	254	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300136320#0	wintpower|3TNV88GGE|PI044F	252	252	16	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	fdk-energy|4B39G11|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300136320#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300136320#0	kaihua-genset|404A22G1|S0L2G1	251	254	20	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300136320#0	uleengen|4B39G2|S0L2G1	251	254	21	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300136320#0	huaquan-power|YC4D60D21|UC224C	249	249	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	penlucky|WP23D25E200|TALA40D	247	247	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	gb-power|404A22G|STAFMORDPI144D	245	245	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	genlitec|4Z27G11|S184G16	245	245	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	wintpower|V2203|PI144D	242	242	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	jet-power|K4100D|JET184D	242	242	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	sanq-power|404D22G|PI144D	242	242	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	sanq-power|4TNV84TGGE|PI144D	242	242	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	tecgen-fujian|YSD490D|TGI184S16	239	239	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300136320#0	fdk-energy|404A22G1|S0L2G1	251	254	-	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300136320#0	acepow-fuan|YD4KD|BC164D	237	237	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300139360#0	acepow-fuan|404A22G1|TALA40F	287	287	1	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300139360#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300139360#0	fdk-energy|4B39G11|S0L2G1	284	287	3	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300139360#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300139360#0	uleengen|4B39G2|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300139360#0	kaihua-genset|404A22G1|S0L2G1	284	287	-	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300139580#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300139580#0	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300139580#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300139580#0	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300139646#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300139646#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300139646#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300139646#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300139646#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300139646#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300139646#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300163186#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	4	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163186#0	fdk-energy|4B39G11|S0L2G1	251	254	5	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300163186#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163186#0	uleengen|4B39G2|S0L2G1	251	254	7	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300163186#0	acepow-fuan|4DW8123DYFD10W|BC164D	213	213	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163186#0	bobig-power|4DW8123DYFD10W|BW164D	213	213	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163186#0	elitech-power|4M06G20/5|	213	213	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163186#0	rcg-power|4B39G1|S0L2G1	211	214	28	25	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300163186#1	fdk-energy|4B39G12|S0L2P1	284	284	6	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300163186#1	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300163844#1	fdk-energy|1103A33G|S0L2P1	284	284	1	2	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	kaihua-genset|1103A33G|S0L2P1	284	284	2	3	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	fdk-energy|4B39G12|S0L2P1	284	284	3	4	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	uleengen|1103A33G|S0L2P1	284	284	4	5	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	uleengen|4BT39G1|S0L2P1	284	284	5	6	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	sanq-power|4BT39G1|PI144G	278	278	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	sanq-power|4BT39G2|PI144G	278	278	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	stone-power|4B39G2|PI144E	278	278	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	sanq-power|4TNV98GGE|PI144H	275	275	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	longkai-power|4B39G12|LK184G	274	274	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	acepow-fuan|Y4100D|BC184G	269	269	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	tecgen-fujian|Y4100D|TG184S24	269	269	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	jet-power|4TNV98GGE|PI144G/30KVA	269	269	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	bobig-power|4B39G2|BW184F	269	269	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	jet-power|K4100D|JET184G	269	269	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	uleengen|K4100D|184G	269	269	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	uleengen|Y495D|184G	269	269	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	jet-power|Y4102D|JET184G/25KW	266	266	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	tecgen-fujian|Y4102D|TG184S25	266	266	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	sanq-power|S8000AM1S500|PI144G	262	262	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	acepow-fuan|BFM3G2|BC184G	261	261	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	camda-generator|4BT39G2|PI144H	261	261	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	acepow-fuan|YT3B2D|BC184G	260	260	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	fdk-energy|QSB39G33|S1L2K1	260	260	24	25	S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	wintpower|4DX2145D|PI144H	259	259	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	wintpower|V3300T|PI144H	255	255	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	wintpower|V3300|PI144G	255	255	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	jet-power|4DX2145D|JET184G/25KW	253	253	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	rcg-power|4M08G8D3/5|TALA42C	247	247	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300163844#1	huaquan-power|YC4D60D21|UC224C	246	246	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300163844#1	fdk-energy|4B39G12|S1L2J1	272	287	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300165519#0	acepow-fuan|404A22G1|TALA40F	287	287	1	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300165519#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300165519#0	fdk-energy|4B39G11|S0L2G1	284	287	3	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300165519#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300165519#0	uleengen|4B39G2|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300165519#0	kaihua-genset|404A22G1|S0L2G1	284	287	-	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300222010#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300222010#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300222010#0	uleengen|4B39G2|S0L2G1	251	254	3	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300222010#0	fdk-energy|4B39G11|S0L2G1	251	254	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300222010#0	bobig-power|4DW8123DYFD10W|BW164D	213	213	18	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300222010#0	rcg-power|4M08G2D3/5|S0L2F1	212	212	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300222010#0	rcg-power|4M08G4D3/5|S0L2G1	211	214	20	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300222010#0	rcg-power|4B39G1|S0L2G1	211	214	-	19	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300229145#0	long-gen|4TNV98GGECC|S1L2J1	378	393	21	21	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300232318#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	15	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300232318#0	fdk-energy|4B39G11|S0L2G1	251	254	16	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300232318#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	17	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300232318#0	uleengen|404A22G1|S0L2G1	251	254	18	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300232318#0	uleengen|4B39G2|S0L2G1	251	254	19	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300232318#0	sanq-power|404A22G1|PI144D	242	242	27	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300232318#0	fdk-energy|404A22G1|S0L2G1	251	254	-	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300232318#0	sanq-power|4TNV84TGGE|PI144D	242	242	-	27	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300232850#1	fdk-energy|YCDV254FHZ40|NIANFENGNF184G	273	273	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300232850#1	fdk-energy|WP23D33E200|NIANFENGNF184G	273	273	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300232850#1	fdk-energy|4B39G12|S0L2P1	273	273	8	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300232850#1	fdk-energy|4B39G12|S1L2J1	261	276	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300236743#1	acepow-fuan|404A22G1|TALA40F	276	276	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300236743#1	kaihua-genset|404A22G1|S0L2G1	273	276	2	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300236743#1	uleengen|404A22G1|S0L2G1	273	276	3	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300236743#1	rcg-power|4M06G20/5|TALA40F	231	231	11	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300236743#1	rcg-power|4M06G20/5|S0L2G1	228	231	-	11	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300243166#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	483	483	28	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300243166#0	uleengen|1103A33TG1|S1L2K1	480	480	29	-	1103A33TG1,S1L2K1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300243166#0	stone-power|4BT39G2|PI144J	474	474	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300243166#0	uleengen|WP23D40E200|S1L2J1	471	486	-	28	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300243166#0	uleengen|4BT39G1|S1L2J1	471	486	-	29	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300244692#0	jet-power|4B39G11|TALA40F	287	287	1	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	acepow-fuan|404A22G1|TALA40F	287	287	2	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	fdk-energy|4B39G11|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300244692#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	5	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	fdk-energy|404A22G1|S0L2G1	284	287	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300244692#0	uleengen|4B39G2|S0L2G1	284	287	7	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300244692#0	gb-power|404A22G|STAFMORDPI144D	278	278	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	genlitec|4Z27G11|S184G16	278	278	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	wintpower|4TNV84TGGE|PI144D	275	275	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	sanq-power|404D22G|PI144D	275	275	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	sanq-power|4TNV84TGGE|PI144D	275	275	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	wintpower|4DW9129D|PI144D	275	275	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	tecgen-fujian|YSD490D|TGI184S16	272	272	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	uleengen|404D22G|S0L2F1	272	272	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	wintpower|4TNV88GGE|PI144D	270	270	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	jet-power|YND485D|JET164D/16KW	269	269	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	jet-power|4DW9129D|JET184E/18KW	269	269	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	acepow-fuan|YND485D|APS184E	269	269	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	acepow-fuan|YSD490D|BC184E	269	269	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	jet-power|4Z23G21|JET164D	269	269	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	wintpower|V2003T|PI144E	265	265	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	longkai-power|WP23D25E200|LK184E	265	265	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	sanq-power|4B39G1|PI044H	263	263	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	sanq-power|4B39G2|PI044H	263	263	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	acepow-fuan|BFM3G1|BC184E	261	261	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	uleengen|WP23D25E200|S0L2M1	259	259	27	29	S0L2M1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	uleengen|404D22TG|S0L2M1	259	259	28	-	S0L2M1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300244692#0	tecgen-fujian|Y490D|TG184S18	254	254	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300244692#0	gb-power|404D22TG|PI144E	253	253	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300244692#0	kaihua-genset|404A22G1|S0L2G1	284	287	-	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300244692#0	uleengen|404A22G1|S0L2G1	284	287	-	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300244692#0	fdk-energy|4B39G1|S0L2P1	259	259	-	28	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300263757#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300263757#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300263757#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300263757#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300263757#1	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300263757#1	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300263757#1	acepow-fuan|4B39G12|BC184G	269	269	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300263757#1	acepow-fuan|Y4100D|BC184G	269	269	16	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	tecgen-fujian|Y4100D|TG184S24	269	269	17	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	jet-power|4TNV98GGE|PI144G/30KVA	269	269	18	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	bobig-power|4B39G2|BW184F	269	269	19	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	jet-power|K4100D|JET184G	269	269	20	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	uleengen|K4100D|184G	269	269	21	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	uleengen|Y495D|184G	269	269	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	jet-power|Y4102D|JET184G/25KW	266	266	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	tecgen-fujian|Y4102D|TG184S25	266	266	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	longkai-power|4M06G35/5|LSA423VS3	263	263	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	acepow-fuan|BFM3G2|BC184G	261	261	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	camda-generator|4BT39G2|PI144H	261	261	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	acepow-fuan|YT3B2D|BC184G	260	260	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	wintpower|4DX2145D|PI144H	259	259	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	wintpower|V3300T|PI144H	255	255	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300263757#1	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300263757#1	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300263757#1	wintpower|V3300|PI144G	255	255	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300268623#0	fdk-energy|4B39G12|S0L2P1	279	279	6	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300268623#0	fdk-energy|4B39G12|S1L2J1	267	282	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300284871#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	275	275	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300284871#0	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	275	275	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300284871#0	fdk-energy|WP23D40E200|NIANFENGNF184H	275	275	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300284871#0	wintpower|4TNV98GGE|PI144H	272	272	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300284871#0	longkai-power|WP23D40E200|LK184H	271	271	10	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300284871#0	uleengen|WP23D40E200|S1L2J1	263	278	-	5	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300293753#1	fdk-energy|YC4V55ZD20|NIANFENGNF184H	278	278	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300293753#1	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	278	278	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300293753#1	fdk-energy|WP23D40E200|NIANFENGNF184H	278	278	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300293753#1	longkai-power|WP23D40E200|LK184H	274	274	5	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300293753#1	uleengen|WP23D40E200|S1L2J1	266	281	-	2	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300296794#0	fdk-energy|404A22G1|S0L2G1	864	867	1	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300296794#0	kaihua-genset|404A22G1|S0L2G1	864	867	2	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300296794#0	uleengen|404A22G1|S0L2G1	864	867	3	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300296794#0	fdk-energy|4B39G11|S0L2G1	564	567	23	23	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300296794#0	uleengen|4B39G2|S0L2G1	564	567	24	24	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300296794#0	baifa-power|404J22G|S0L2G1	558	561	25	25	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300301452#0	sr-genset|4B39G12|S0L2P1	231	231	12	13	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	comappower|4B39G2|	229	229	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	wintpower|Y4100D|	229	229	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	acepow-fuan|N4100DS30|BC184G	229	229	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	eastern-lion-fuan|K4100D|EL184G	229	229	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	comappower|Y4100D|	229	229	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	koten-power|4B39G2|	219	219	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300301452#0	rcg-power|4BT39G1|S1L2J1	219	234	19	12	S1L2J1	điểm đổi, khoá của PR
+1356	IB2300327096#0	shanhua|YC4D60D25|HLF30	287	287	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300327096#0	sanq-power|4BTA39G2|UCI224D	287	287	11	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300327096#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300327096#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300327096#0	uleengen|WP23D48E200|S1L2R1	281	287	15	13	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300327096#0	fdk-energy|YCD4V33H675|NIANFENGNFS224D	269	269	28	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300327096#0	yongcai-elecmama|Y4102ZLD|ELECMAMA224D	269	269	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300327096#0	uleengen|4DX2265D|224D	269	269	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300327096#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	10	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300327096#0	uleengen|Y4102ZLD|224D	269	269	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300349583#0	fdk-energy|YC4V35D20|NIANFENGNF184D	273	273	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300349583#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	273	273	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300349583#0	uleengen|4B39G2|S0L2G1	273	276	3	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300349583#0	fdk-energy|4B39G11|S0L2G1	273	276	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300349583#0	rcg-power|4B39G1|S0L2G1	233	236	22	22	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300360864#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300360864#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300360864#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300363458#0	acepow-fuan|4TNV88GGE|BC164ES	265	265	5	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300363458#0	fdk-energy|YC4V35D20|NIANFENGNF184D	265	265	6	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	fdk-energy|4B39G11|S0L2G1	265	268	7	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363458#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	265	265	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	fdk-energy|404A22G1|S0L2G1	265	268	9	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363458#0	uleengen|4B39G2|S0L2G1	265	268	10	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363458#0	gb-power|404A22G|STAFMORDPI144D	259	259	11	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	huaquan-power|YC4D60D21|UC224C	258	258	12	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	jet-power|K4100D|JET184D	258	258	13	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	genlitec|4Z23G21|S164G128	257	257	14	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	wintpower|V2203|PI144D	256	256	15	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	huachai-deutz|F3L912D|PI144D	256	256	16	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	tecgen-fujian|4B39G11|PI144D	256	256	17	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	sanq-power|404D22G|PI144D	256	256	18	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	sanq-power|4TNV84TGGE|PI144D	256	256	19	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	wintpower|4DW9129D|PI144D	256	256	20	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	jet-power|V2203|JET184D	254	254	21	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	wintpower|4TNV84TGGE|PI144D	254	254	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	tecgen-fujian|YSD490D|TGI184S16	253	253	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	jet-power|4DW9129D|JET184E/18KW	250	250	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	acepow-fuan|YSD490D|BC184E	250	250	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	jet-power|WP23D25E200|JET184D	250	250	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	longkai-power|WP23D25E200|LK184E	245	245	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	sr-genset|403A15G2|S0L1P1	243	243	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	rcg-power|4M08G2D3/5|TALA40E	243	243	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	longkai-power|4M06G20/5|LSA40M7	242	242	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#0	uleengen|404A22G1|S0L2G1	265	268	-	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363458#0	acepow-fuan|BFM3G1|BC184E	242	242	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300363458#1	shanhua|YC4D60D25|HLF30	287	287	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#1	sanq-power|4BTA39G2|UCI224D	287	287	4	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2300363458#1	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#1	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363458#1	uleengen|WP23D48E200|S1L2R1	281	287	8	6	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300363458#1	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2300363623#1	acepow-fuan|404A22G1|TALA40F	254	254	14	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363623#1	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	15	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363623#1	fdk-energy|4B39G11|S0L2G1	251	254	16	14	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363623#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300363623#1	fdk-energy|404A22G1|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363623#1	kaihua-genset|404A22G1|S0L2G1	251	254	19	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300363623#1	uleengen|4B39G2|S0L2G1	251	254	20	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300372629#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300372629#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300372629#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2300372629#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300372629#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300372629#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2300372629#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400011202#0	sanq-power|4BTA39G2|UCI224D	867	867	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400011202#0	uleengen|WP23D48E200|S1L2R1	561	567	24	24	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400011202#0	fdk-energy|4BTA39G2|S1L2R1	861	867	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400023840#0	jet-power|4B39G11|TALA40F	287	287	1	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	acepow-fuan|404A22G1|TALA40F	287	287	2	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	fdk-energy|4B39G11|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400023840#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	5	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	fdk-energy|404A22G1|S0L2G1	284	287	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400023840#0	uleengen|4B39G2|S0L2G1	284	287	7	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400023840#0	gb-power|404A22G|STAFMORDPI144D	278	278	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	genlitec|4Z27G11|S184G16	278	278	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	wintpower|4TNV84TGGE|PI144D	275	275	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	sanq-power|404D22G|PI144D	275	275	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	sanq-power|4TNV84TGGE|PI144D	275	275	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	wintpower|4DW9129D|PI144D	275	275	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	tecgen-fujian|YSD490D|TGI184S16	272	272	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	uleengen|404D22G|S0L2F1	272	272	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	wintpower|4TNV88GGE|PI144D	270	270	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	jet-power|YND485D|JET164D/16KW	269	269	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	jet-power|4DW9129D|JET184E/18KW	269	269	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	acepow-fuan|YND485D|APS184E	269	269	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	acepow-fuan|YSD490D|BC184E	269	269	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	jet-power|4Z23G21|JET164D	269	269	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	wintpower|V2003T|PI144E	265	265	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	longkai-power|WP23D25E200|LK184E	265	265	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	sanq-power|4B39G1|PI044H	263	263	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	sanq-power|4B39G2|PI044H	263	263	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	acepow-fuan|BFM3G1|BC184E	261	261	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	uleengen|WP23D25E200|S0L2M1	259	259	27	29	S0L2M1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	uleengen|404D22TG|S0L2M1	259	259	28	-	S0L2M1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400023840#0	tecgen-fujian|Y490D|TG184S18	254	254	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400023840#0	gb-power|404D22TG|PI144E	253	253	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400023840#0	kaihua-genset|404A22G1|S0L2G1	284	287	-	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400023840#0	uleengen|404A22G1|S0L2G1	284	287	-	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400023840#0	fdk-energy|4B39G1|S0L2P1	259	259	-	28	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400024056#0	fdk-energy|1103A33G|S0L2P1	269	269	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400024056#0	uleengen|4BT39G1|S0L2P1	269	269	13	14	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	wintpower|4TNV98GGE|PI144G	266	266	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	acepow-fuan|4B39G1|BC184F	265	265	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	wintpower|V3300|PI144G	265	265	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	sanq-power|4BT39G1|PI144G	263	263	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	sanq-power|4BT39G2|PI144G	263	263	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	sanq-power|4TNV98GGE|PI144H	259	259	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	longkai-power|4B39G12|LK184G	258	258	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	jet-power|V3300|JET184F	255	255	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	acepow-fuan|4B39G12|BC184G	254	254	22	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400024056#0	uleengen|Y490D|184E	254	254	28	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400024056#0	jet-power|Y4102D|JET184G/25KW	250	250	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	tecgen-fujian|Y4102D|TG184S25	250	250	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400024056#0	fdk-energy|4B39G12|S1L2J1	257	272	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400024056#0	uleengen|1103A33G|S0L2P1	269	269	-	13	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400024056#0	acepow-fuan|BFM3G2|BC184G	246	246	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400030247#0	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400030247#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400030247#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400030247#0	uleengen|1103A33TG1|S1L2N1	284	284	7	8	1103A33TG1,S1L2N1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400030247#0	uleengen|WP23D48E200|S1L2R1	281	287	8	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400030247#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400032584#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400032584#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400032584#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400052694#1	fdk-energy|YC4V55ZD20|NIANFENGNF184H	275	275	6	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400052694#1	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	275	275	7	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400052694#1	fdk-energy|WP23D40E200|NIANFENGNF184H	275	275	8	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400052694#1	uleengen|1103A33TG1|S1L2K1	273	273	9	11	1103A33TG1,S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400052694#1	wintpower|4TNV98GGE|PI144H	272	272	10	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400052694#1	longkai-power|WP23D40E200|LK184H	271	271	11	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400052694#1	longkai-power|4M06G44/5|LSA423S5	267	267	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400052694#1	stone-power|4BT39G1|PI144J	266	266	13	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400052694#1	uleengen|WP23D40E200|S1L2J1	263	278	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400052694#1	uleengen|4BT39G1|S1L2J1	263	278	-	7	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400054276#0	fdk-energy|YC4V35D20|NIANFENGNF184D	451	451	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400054276#0	fdk-energy|4B39G11|S0L2G1	451	454	6	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400054276#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	451	451	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400054276#0	uleengen|4B39G2|S0L2G1	451	454	8	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400061965#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400061965#0	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400061965#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400061965#0	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400062394#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400062394#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400062394#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400064139#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400064139#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400064139#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400064139#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400064139#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400064139#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400064139#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400090868#0	fdk-energy|YC4V35D20|NIANFENGNF184D	451	451	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400090868#0	fdk-energy|4B39G11|S0L2G1	451	454	6	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400090868#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	451	451	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400090868#0	uleengen|4B39G2|S0L2G1	451	454	8	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400152304#0	uleengen|4B39G2|S0L2G1	477	480	1	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400162597#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	275	275	6	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400162597#0	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	275	275	7	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400162597#0	fdk-energy|WP23D40E200|NIANFENGNF184H	275	275	8	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400162597#0	uleengen|1103A33TG1|S1L2K1	273	273	9	11	1103A33TG1,S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400162597#0	wintpower|4TNV98GGE|PI144H	272	272	10	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400162597#0	longkai-power|WP23D40E200|LK184H	271	271	11	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400162597#0	longkai-power|4M06G44/5|LSA423S5	267	267	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400162597#0	stone-power|4BT39G1|PI144J	266	266	13	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400162597#0	uleengen|WP23D40E200|S1L2J1	263	278	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400162597#0	uleengen|4BT39G1|S1L2J1	263	278	-	7	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400164837#0	fdk-energy|4B39G12|S0L2P1	254	254	13	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400164837#0	fdk-energy|4B39G12|S1L2J1	242	257	-	13	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400215103#1	wintpower|3TNV88GGE|PI044F	252	252	20	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400215103#1	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	21	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400215103#1	fdk-energy|4B39G11|S0L2G1	251	254	22	20	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400215103#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	23	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400215103#1	kaihua-genset|404A22G1|S0L2G1	251	254	24	22	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400215103#1	uleengen|404A22G1|S0L2G1	251	254	25	23	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400215103#1	uleengen|4B39G2|S0L2G1	251	254	26	24	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400215103#1	fdk-energy|404A22G1|S0L2G1	251	254	-	21	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400218348#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400218348#0	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400218348#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400218348#0	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400232266#0	jet-power|4B39G11|TALA40F	280	280	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400232266#0	acepow-fuan|404A22G1|TALA40F	280	280	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400232266#0	fdk-energy|YC4V35D20|NIANFENGNF184D	277	277	3	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400232266#0	fdk-energy|4B39G11|S0L2G1	277	280	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400232266#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	277	277	5	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400232266#0	fdk-energy|404A22G1|S0L2G1	277	280	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400232266#0	uleengen|4B39G2|S0L2G1	277	280	7	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400232266#0	uleengen|404A22G1|S0L2G1	277	280	-	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400233711#0	sanq-power|4BTA39G2|UCI224D	567	567	16	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400233711#0	uleengen|WP23D48E200|S1L2R1	561	567	18	18	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400233711#0	fdk-energy|4BTA39G2|S1L2R1	561	567	-	16	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400234459#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400234459#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400234459#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400255232#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400255232#0	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400255232#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400255232#0	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400265203#0	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400265203#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400265203#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400265203#0	uleengen|1103A33TG1|S1L2N1	284	284	7	8	1103A33TG1,S1L2N1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400265203#0	uleengen|WP23D48E200|S1L2R1	281	287	8	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400265203#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400268013#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400268013#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400268013#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400268013#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400268013#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400268013#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400268013#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400311120#1	fdk-energy|4B39G12|S0L2P1	284	284	1	2	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	uleengen|4BT39G1|S0L2P1	284	284	2	3	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	sanq-power|4BT39G1|PI144G	278	278	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	sanq-power|4BT39G2|PI144G	278	278	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	stone-power|4B39G2|PI144E	278	278	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	sanq-power|4TNV98GGE|PI144H	275	275	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	longkai-power|4B39G12|LK184G	274	274	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	acepow-fuan|Y4100D|BC184G	269	269	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	tecgen-fujian|Y4100D|TG184S24	269	269	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	jet-power|4TNV98GGE|PI144G/30KVA	269	269	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	bobig-power|4B39G2|BW184F	269	269	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	jet-power|K4100D|JET184G	269	269	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	uleengen|K4100D|184G	269	269	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	jet-power|Y4102D|JET184G/25KW	266	266	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	tecgen-fujian|Y4102D|TG184S25	266	266	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	camda-generator|4BT39G2|PI144H	261	261	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	fdk-energy|QSB39G33|S1L2K1	260	260	17	18	S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	wintpower|V3300T|PI144H	255	255	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	wintpower|V3300|PI144G	255	255	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	jet-power|4DX2145D|JET184G/25KW	253	253	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	huaquan-power|YC4D60D21|UC224C	246	246	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	acepow-fuan|Y4105D|BC184H	245	245	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	acepow-fuan|Y4102ZD|BC184H	245	245	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	tecgen-fujian|Y4105D|TG184S30	242	242	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	wintpower|4TNV98TGGE|PI144J	242	242	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311120#1	sanq-power|X33G1|PI144H	237	237	26	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400311120#1	fdk-energy|4B39G12|S1L2J1	272	287	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400311290#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400311290#0	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400311290#0	acepow-fuan|4B39G12|BC184G	269	269	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400311290#0	acepow-fuan|Y4100D|BC184G	269	269	16	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	tecgen-fujian|Y4100D|TG184S24	269	269	17	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	jet-power|4TNV98GGE|PI144G/30KVA	269	269	18	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	bobig-power|4B39G2|BW184F	269	269	19	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	jet-power|K4100D|JET184G	269	269	20	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	uleengen|K4100D|184G	269	269	21	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	uleengen|Y495D|184G	269	269	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	jet-power|Y4102D|JET184G/25KW	266	266	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	tecgen-fujian|Y4102D|TG184S25	266	266	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	longkai-power|4M06G35/5|LSA423VS3	263	263	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	acepow-fuan|BFM3G2|BC184G	261	261	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	camda-generator|4BT39G2|PI144H	261	261	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	acepow-fuan|YT3B2D|BC184G	260	260	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	wintpower|4DX2145D|PI144H	259	259	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	wintpower|V3300T|PI144H	255	255	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400311290#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400311290#0	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400311290#0	wintpower|V3300|PI144G	255	255	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400313681#0	fdk-energy|1103A33G|S0L2P1	284	284	1	2	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	fdk-energy|YC4V45ZD20|NIANFENGNF184G	284	284	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	kaihua-genset|1103A33G|S0L2P1	284	284	3	4	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	fdk-energy|YCDV254FHZ40|NIANFENGNF184G	284	284	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	fdk-energy|WP23D33E200|NIANFENGNF184G	284	284	5	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400313681#0	tecgen-fujian|Y4100D|TG184S24	269	269	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	jet-power|4TNV98GGE|PI144G/30KVA	269	269	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	bobig-power|4B39G2|BW184F	269	269	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	jet-power|K4100D|JET184G	269	269	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	uleengen|K4100D|184G	269	269	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	jet-power|Y4102D|JET184G/25KW	266	266	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	tecgen-fujian|Y4102D|TG184S25	266	266	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	tecgen-fujian|Y4102D|TGI184S25	266	266	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	longkai-power|4M06G35/5|LSA423VS3	263	263	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	acepow-fuan|BFM3G2|BC184G	261	261	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	camda-generator|4BT39G2|PI144H	261	261	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400313681#0	acepow-fuan|YT3B2D|BC184G	260	260	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400313681#0	fdk-energy|4B39G12|S1L2J1	272	287	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400313681#0	bobig-power|WP23D33E200|BW184G	269	269	-	19	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400337082#0	sanq-power|4BTA39G2|UCI224D	567	567	16	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400337082#0	uleengen|WP23D48E200|S1L2R1	561	567	18	18	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400337082#0	fdk-energy|4BTA39G2|S1L2R1	561	567	-	16	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400356423#0	fdk-energy|YC4V35D20|NIANFENGNF184D	259	259	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400356423#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	259	259	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400356423#0	uleengen|4B39G2|S0L2G1	259	262	3	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400356423#0	rcg-power|4B39G1|S0L2G1	219	222	7	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400356423#0	rcg-power|4M06G20/5|TALA40F	218	218	8	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400356423#0	rcg-power|4M06G20/5|S0L2G1	215	218	-	8	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400365763#0	acepow-fuan|404A22G1|TALA40F	587	587	1	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400365763#0	fdk-energy|404A22G1|S0L2G1	584	587	2	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400365763#0	kaihua-genset|404A22G1|S0L2G1	584	587	3	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400365763#0	rcg-power|4M08G4D3/5|S0L2G1	544	547	14	14	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400365763#0	rcg-power|404D22G|S0L2G1	544	547	15	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400365763#0	depco-power|4M06G44/5|DPC184J/PI144J/TALA42F	479	479	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400365763#0	baifa-power|404J22G|S0L2G1	478	481	30	29	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400416979#0	acepow-fuan|404A22G1|TALA40F	254	254	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400416979#0	wintpower|3TNV88GGE|PI044F	252	252	16	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	fdk-energy|4B39G11|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400416979#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400416979#0	kaihua-genset|404A22G1|S0L2G1	251	254	20	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400416979#0	uleengen|4B39G2|S0L2G1	251	254	21	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400416979#0	huaquan-power|YC4D60D21|UC224C	249	249	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	penlucky|WP23D25E200|TALA40D	247	247	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	gb-power|404A22G|STAFMORDPI144D	245	245	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	genlitec|4Z27G11|S184G16	245	245	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	wintpower|V2203|PI144D	242	242	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	jet-power|K4100D|JET184D	242	242	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	wintpower|4TNV84TGGE|PI144D	242	242	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	tecgen-fujian|4B39G11|PI144D	242	242	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	sanq-power|404D22G|PI144D	242	242	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400416979#0	fdk-energy|404A22G1|S0L2G1	251	254	-	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400416979#0	sanq-power|4TNV84TGGE|PI144D	242	242	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400424576#0	fdk-energy|YC4V55ZD20|NIANFENGNF184H	272	272	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400424576#0	fdk-energy|YCDV254FHZ50|NIANFENGNF184H	272	272	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400424576#0	fdk-energy|WP23D40E200|NIANFENGNF184H	272	272	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400424576#0	uleengen|1103A33TG1|S1L2K1	269	269	10	11	1103A33TG1,S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400424576#0	wintpower|V3300T|PI144H	268	268	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400424576#0	wintpower|V3300|PI144G	268	268	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400424576#0	longkai-power|WP23D40E200|LK184H	268	268	13	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400424576#0	uleengen|WP23D40E200|S1L2J1	260	275	-	7	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400427929#1	uleengen|4B39G2|S0L2G1	284	287	1	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400427929#1	rcg-power|4B39G1|S0L2G1	244	247	7	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400427929#1	mecca-power|V2203E2BG|	133	133	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400427929#1	long-gen|4TNV84TGGFC|S0L2G1	130	133	26	25	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400428063#0	acepow-fuan|404A22G1|TALA40F	254	254	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400428063#0	wintpower|3TNV88GGE|PI044F	252	252	16	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	fdk-energy|4B39G11|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400428063#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400428063#0	kaihua-genset|404A22G1|S0L2G1	251	254	20	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400428063#0	uleengen|4B39G2|S0L2G1	251	254	21	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400428063#0	huaquan-power|YC4D60D21|UC224C	249	249	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	penlucky|WP23D25E200|TALA40D	247	247	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	gb-power|404A22G|STAFMORDPI144D	245	245	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	genlitec|4Z27G11|S184G16	245	245	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	wintpower|V2203|PI144D	242	242	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	jet-power|K4100D|JET184D	242	242	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	tecgen-fujian|4B39G11|PI144D	242	242	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	sanq-power|404D22G|PI144D	242	242	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	sanq-power|4TNV84TGGE|PI144D	242	242	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400428063#0	fdk-energy|404A22G1|S0L2G1	251	254	-	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400428063#0	tecgen-fujian|YSD490D|TGI184S16	239	239	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400440257#0	fdk-energy|4B39G12|S0L2P1	254	254	13	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400440257#0	fdk-energy|4B39G12|S1L2J1	242	257	-	13	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400442989#0	fdk-energy|4B39G12|S0L2P1	284	284	6	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400442989#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400470242#0	stone-power|4BT39G2|PI144J	260	260	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400470242#0	stone-power|4BT39G1|PI144J	260	260	5	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400470242#0	mecca-power|R24MSNS0131A02|	125	125	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400470242#0	mecca-power|R24MSNS0140A02|	113	113	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400470242#0	long-gen|4TNV98GGECC|S1L2J1	112	127	24	22	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400470242#0	uleengen|4BT39G1|S1L2J1	257	272	-	4	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400489270#0	fdk-energy|4B39G12|S0L2P1	254	254	13	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400489270#0	fdk-energy|4B39G12|S1L2J1	242	257	-	13	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400495696#0	fdk-energy|4B39G12|S0L2P1	284	284	1	2	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	uleengen|4BT39G1|S0L2P1	284	284	2	3	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	sanq-power|4BT39G1|PI144G	278	278	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	sanq-power|4BT39G2|PI144G	278	278	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	wintpower|4DW9239D|PI144G	278	278	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	stone-power|4B39G2|PI144E	278	278	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	sanq-power|4TNV98GGE|PI144H	275	275	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	longkai-power|4B39G12|LK184G	274	274	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	acepow-fuan|Y4100D|BC184G	269	269	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	tecgen-fujian|Y4100D|TG184S24	269	269	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	jet-power|4TNV98GGE|PI144G/30KVA	269	269	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	bobig-power|4B39G2|BW184F	269	269	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	jet-power|K4100D|JET184G	269	269	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	uleengen|K4100D|184G	269	269	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	uleengen|Y495D|184G	269	269	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	jet-power|Y4102D|JET184G/25KW	266	266	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	tecgen-fujian|Y4102D|TG184S25	266	266	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	acepow-fuan|BFM3G2|BC184G	261	261	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	camda-generator|4BT39G2|PI144H	261	261	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	fdk-energy|QSB39G33|S1L2K1	260	260	20	21	S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	wintpower|4DX2145D|PI144H	259	259	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	wintpower|V3300T|PI144H	255	255	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	wintpower|V3300|PI144G	255	255	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	jet-power|4DX2145D|JET184G/25KW	253	253	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	rcg-power|4M08G8D3/5|TALA42C	247	247	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	huaquan-power|YC4D60D21|UC224C	246	246	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	acepow-fuan|Y4105D|BC184H	245	245	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	acepow-fuan|Y4102ZD|BC184H	245	245	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	sunny-weifang|495D|STC24	245	245	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400495696#0	tecgen-fujian|Y4105D|TG184S30	242	242	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400495696#0	fdk-energy|4B39G12|S1L2J1	272	287	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2400497000#0	acepow-fuan|404A22G1|TALA40F	254	254	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400497000#0	wintpower|3TNV88GGE|PI044F	252	252	16	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	fdk-energy|YC4V35D20|NIANFENGNF184D	251	251	17	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	fdk-energy|4B39G11|S0L2G1	251	254	18	15	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	251	251	19	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400497000#0	kaihua-genset|404A22G1|S0L2G1	251	254	20	17	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#0	uleengen|4B39G2|S0L2G1	251	254	21	18	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#0	huaquan-power|YC4D60D21|UC224C	249	249	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	penlucky|WP23D25E200|TALA40D	247	247	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	gb-power|404A22G|STAFMORDPI144D	245	245	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	genlitec|4Z27G11|S184G16	245	245	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	wintpower|V2203|PI144D	242	242	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	jet-power|K4100D|JET184D	242	242	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	tecgen-fujian|4B39G11|PI144D	242	242	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	sanq-power|404D22G|PI144D	242	242	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	sanq-power|4TNV84TGGE|PI144D	242	242	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#0	fdk-energy|404A22G1|S0L2G1	251	254	-	16	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#0	tecgen-fujian|YSD490D|TGI184S16	239	239	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400497000#1	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#1	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400497000#1	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#1	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#1	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400497000#1	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2400587900#0	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400587900#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400606080#0	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400606080#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400606080#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400606080#0	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400606080#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2400607862#0	fdk-energy|YC4V45ZD20|NIANFENGNF184G	484	484	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400607862#0	fdk-energy|YCDV254FHZ40|NIANFENGNF184G	484	484	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400607862#0	fdk-energy|WP23D33E200|NIANFENGNF184G	484	484	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2400607862#0	fdk-energy|4B39G12|S0L2P1	484	484	4	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2400607862#0	fdk-energy|4B39G12|S1L2J1	472	487	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2500031588#1	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500031588#1	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500031588#1	uleengen|WP23D48E200|S1L2R1	281	287	7	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2500084609#0	mecca-power|V2203E2BG|	400	400	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500084609#0	long-gen|4TNV84TGGFC|S0L2G1	397	400	10	9	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500084609#0	mecca-power|V2403MDIBG|	392	392	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500084609#0	mecca-power|4TNV84TBGGE|	392	392	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500084609#0	mecca-power|4TNV88BGGE|	392	392	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500084609#0	long-gen|4TNV88GGHWC|S0L2G1	390	393	14	11	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500089757#0	fdk-energy|4B39G12|S0L2P1	284	284	1	2	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	uleengen|4BT39G1|S0L2P1	284	284	2	3	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	sanq-power|4BT39G1|PI144G	278	278	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	sanq-power|4BT39G2|PI144G	278	278	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	wintpower|4DW9239D|PI144G	278	278	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	stone-power|4B39G2|PI144E	278	278	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	sanq-power|4TNV98GGE|PI144H	275	275	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	longkai-power|4B39G12|LK184G	274	274	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	acepow-fuan|Y4100D|BC184G	269	269	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	tecgen-fujian|Y4100D|TG184S24	269	269	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	jet-power|4TNV98GGE|PI144G/30KVA	269	269	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	bobig-power|4B39G2|BW184F	269	269	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	jet-power|K4100D|JET184G	269	269	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	uleengen|K4100D|184G	269	269	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	uleengen|Y495D|184G	269	269	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	jet-power|Y4102D|JET184G/25KW	266	266	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	tecgen-fujian|Y4102D|TG184S25	266	266	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	acepow-fuan|BFM3G2|BC184G	261	261	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	camda-generator|4BT39G2|PI144H	261	261	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	fdk-energy|QSB39G33|S1L2K1	260	260	20	21	S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	wintpower|4DX2145D|PI144H	259	259	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	wintpower|V3300T|PI144H	255	255	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	wintpower|V3300|PI144G	255	255	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	jet-power|4DX2145D|JET184G/25KW	253	253	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	rcg-power|4M08G8D3/5|TALA42C	247	247	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	huaquan-power|YC4D60D21|UC224C	246	246	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	acepow-fuan|Y4105D|BC184H	245	245	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	acepow-fuan|Y4102ZD|BC184H	245	245	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	sunny-weifang|495D|STC24	245	245	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500089757#0	tecgen-fujian|Y4105D|TG184S30	242	242	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500089757#0	fdk-energy|4B39G12|S1L2J1	272	287	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2500198727#0	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500198727#0	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500198727#0	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500198727#0	uleengen|1103A33TG1|S1L2N1	284	284	7	8	1103A33TG1,S1L2N1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500198727#0	uleengen|WP23D48E200|S1L2R1	281	287	8	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2500198727#0	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2500211376#0	mecca-power|V2203E2BG|	400	400	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500211376#0	long-gen|4TNV88GGHWC|S0L2F1	398	398	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500211376#0	long-gen|4TNV84TGGFC|S0L2G1	397	400	-	29	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500271331#1	fdk-energy|1103A33G|S0L2P1	284	284	8	9	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	fdk-energy|YC4V45ZD20|NIANFENGNF184G	284	284	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	kaihua-genset|1103A33G|S0L2P1	284	284	10	11	1103A33G,S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	kaihua-genset|404D22TG|S0L2P1	284	284	11	12	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	fdk-energy|YCDV254FHZ40|NIANFENGNF184G	284	284	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	fdk-energy|4B39G2|S0L2P1	284	284	13	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500271331#1	sanq-power|4B39G1|PI144E	278	278	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	wintpower|4DW9239D|PI144G	278	278	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	sanq-power|4TNV98GGE|PI144H	275	275	23	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500271331#1	acepow-fuan|4B39G12|BC184G	269	269	27	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500271331#1	acepow-fuan|Y4100D|BC184G	269	269	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	bobig-power|WP23D33E200|BW184G	269	269	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	tecgen-fujian|Y4100D|TG184S24	269	269	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500271331#1	fdk-energy|4B39G12|S1L2J1	272	287	-	8	S1L2J1	điểm đổi, khoá của PR
+1356	IB2500271331#1	sanq-power|4B39G2|PI144E	278	278	-	21	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500271331#1	jet-power|Y4100D|JET184F/24KW	269	269	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500279384#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500279384#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500279384#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500279384#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500279384#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500279384#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500279384#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500312373#0	jet-power|4B39G11|TALA40F	287	287	1	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	acepow-fuan|404A22G1|TALA40F	287	287	2	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	fdk-energy|4B39G11|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500312373#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	5	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	fdk-energy|404A22G1|S0L2G1	284	287	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500312373#0	uleengen|4B39G2|S0L2G1	284	287	7	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500312373#0	gb-power|404A22G|STAFMORDPI144D	278	278	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	genlitec|4Z27G11|S184G16	278	278	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	wintpower|4TNV84TGGE|PI144D	275	275	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	sanq-power|404D22G|PI144D	275	275	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	sanq-power|4TNV84TGGE|PI144D	275	275	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	wintpower|4DW9129D|PI144D	275	275	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	tecgen-fujian|YSD490D|TGI184S16	272	272	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	uleengen|404D22G|S0L2F1	272	272	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	wintpower|4TNV88GGE|PI144D	270	270	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	jet-power|YND485D|JET164D/16KW	269	269	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	jet-power|4DW9129D|JET184E/18KW	269	269	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	acepow-fuan|YND485D|APS184E	269	269	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	acepow-fuan|YSD490D|BC184E	269	269	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	jet-power|4Z23G21|JET164D	269	269	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	wintpower|V2003T|PI144E	265	265	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	longkai-power|WP23D25E200|LK184E	265	265	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	sanq-power|4B39G1|PI044H	263	263	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	sanq-power|4B39G2|PI044H	263	263	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	acepow-fuan|BFM3G1|BC184E	261	261	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	uleengen|WP23D25E200|S0L2M1	259	259	27	29	S0L2M1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	uleengen|404D22TG|S0L2M1	259	259	28	-	S0L2M1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500312373#0	tecgen-fujian|Y490D|TG184S18	254	254	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500312373#0	gb-power|404D22TG|PI144E	253	253	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500312373#0	kaihua-genset|404A22G1|S0L2G1	284	287	-	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500312373#0	uleengen|404A22G1|S0L2G1	284	287	-	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500312373#0	fdk-energy|4B39G1|S0L2P1	259	259	-	28	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500337925#1	fdk-energy|4B39G12|S0L2P1	284	284	6	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500337925#1	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2500385135#1	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500385135#1	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500385135#1	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500385135#1	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500385135#1	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500385135#1	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500385135#1	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500410768#0	fdk-energy|4B39G12|S0L2P1	284	284	1	2	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	uleengen|4BT39G1|S0L2P1	284	284	2	3	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	sanq-power|4BT39G1|PI144G	278	278	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	sanq-power|4BT39G2|PI144G	278	278	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	stone-power|4B39G2|PI144E	278	278	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	sanq-power|4TNV98GGE|PI144H	275	275	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	longkai-power|4B39G12|LK184G	274	274	7	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	acepow-fuan|Y4100D|BC184G	269	269	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	tecgen-fujian|Y4100D|TG184S24	269	269	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	jet-power|4TNV98GGE|PI144G/30KVA	269	269	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	bobig-power|4B39G2|BW184F	269	269	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	jet-power|K4100D|JET184G	269	269	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	uleengen|K4100D|184G	269	269	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	jet-power|Y4102D|JET184G/25KW	266	266	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	tecgen-fujian|Y4102D|TG184S25	266	266	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	camda-generator|4BT39G2|PI144H	261	261	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	fdk-energy|QSB39G33|S1L2K1	260	260	17	18	S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	wintpower|4DX2145D|PI144H	259	259	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	wintpower|V3300T|PI144H	255	255	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	wintpower|V3300|PI144G	255	255	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	jet-power|4DX2145D|JET184G/25KW	253	253	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	huaquan-power|YC4D60D21|UC224C	246	246	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	acepow-fuan|Y4105D|BC184H	245	245	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	acepow-fuan|Y4102ZD|BC184H	245	245	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	sunny-weifang|495D|STC24	245	245	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	wintpower|YC4D60D21|WT184H	242	242	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	tecgen-fujian|Y4105D|TG184S30	242	242	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500410768#0	sanq-power|X33G1|PI144H	237	237	28	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2500410768#0	fdk-energy|4B39G12|S1L2J1	272	287	-	1	S1L2J1	điểm đổi, khoá của PR
+1356	IB2500430242#0	acepow-fuan|404A22G1|TALA40F	287	287	1	2	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500430242#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	2	5	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500430242#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2500430242#0	kaihua-genset|404A22G1|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500430242#0	uleengen|404A22G1|S0L2G1	284	287	5	3	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500430242#0	fdk-energy|4B39G11|S0L2G1	284	287	6	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2500430242#0	uleengen|4B39G2|S0L2G1	284	287	7	4	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600064877#0	jet-power|4B39G11|TALA40F	287	287	1	3	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	acepow-fuan|404A22G1|TALA40F	287	287	2	4	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	3	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	fdk-energy|4B39G11|S0L2G1	284	287	4	1	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600064877#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	5	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	fdk-energy|404A22G1|S0L2G1	284	287	6	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600064877#0	uleengen|4B39G2|S0L2G1	284	287	7	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600064877#0	gb-power|404A22G|STAFMORDPI144D	278	278	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	genlitec|4Z27G11|S184G16	278	278	9	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	wintpower|4TNV84TGGE|PI144D	275	275	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	sanq-power|404D22G|PI144D	275	275	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	sanq-power|4TNV84TGGE|PI144D	275	275	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	wintpower|4DW9129D|PI144D	275	275	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	tecgen-fujian|YSD490D|TGI184S16	272	272	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	uleengen|404D22G|S0L2F1	272	272	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	wintpower|4TNV88GGE|PI144D	270	270	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	jet-power|YND485D|JET164D/16KW	269	269	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	jet-power|4DW9129D|JET184E/18KW	269	269	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	acepow-fuan|YND485D|APS184E	269	269	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	acepow-fuan|YSD490D|BC184E	269	269	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	jet-power|4Z23G21|JET164D	269	269	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	wintpower|V2003T|PI144E	265	265	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	longkai-power|WP23D25E200|LK184E	265	265	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	sanq-power|4B39G1|PI044H	263	263	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	sanq-power|4B39G2|PI044H	263	263	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	acepow-fuan|BFM3G1|BC184E	261	261	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	uleengen|WP23D25E200|S0L2M1	259	259	27	29	S0L2M1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	uleengen|404D22TG|S0L2M1	259	259	28	-	S0L2M1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#0	tecgen-fujian|Y490D|TG184S18	254	254	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#0	gb-power|404D22TG|PI144E	253	253	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#0	kaihua-genset|404A22G1|S0L2G1	284	287	-	2	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600064877#0	uleengen|404A22G1|S0L2G1	284	287	-	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600064877#0	fdk-energy|4B39G1|S0L2P1	259	259	-	28	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	uleengen|404D22TG|S0L2P1	284	284	9	10	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	uleengen|4BT39G1|S0L2P1	284	284	10	11	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	uleengen|4B39G2|S0L2P1	284	284	11	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	sanq-power|4BT39G1|PI144G	278	278	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	sanq-power|4BT39G2|PI144G	278	278	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	sanq-power|4B39G1|PI144E	278	278	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	wintpower|4DW9239D|PI144G	278	278	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	sanq-power|4TNV98GGE|PI144H	275	275	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	longkai-power|4B39G12|LK184G	274	274	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	jet-power|4B39G12|TALA42C	270	270	18	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	tecgen-fujian|Y4102D|TG184S25	266	266	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600064877#1	acepow-fuan|Y4102D|BC184G	266	266	25	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	wintpower|4DX2145D|PI144H	259	259	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2600064877#1	uleengen|1103A33G|S0L2P1	284	284	-	9	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	camda-generator|4B39G2|PI144E	278	278	-	12	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	jet-power|Y4102D|JET184G/25KW	266	266	-	24	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600064877#1	acepow-fuan|YT3B2D|BC184G	260	260	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600118095#0	acepow-fuan|404A22G1|TALA40F	287	287	6	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600118095#0	fdk-energy|YC4V35D20|NIANFENGNF184D	284	284	7	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600118095#0	fdk-energy|4B39G11|S0L2G1	284	287	8	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600118095#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	284	284	9	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600118095#0	fdk-energy|404A22G1|S0L2G1	284	287	10	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600118095#0	kaihua-genset|404A22G1|S0L2G1	284	287	11	8	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600118095#0	uleengen|4B39G2|S0L2G1	284	287	12	10	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600245437#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	uleengen|404D22TG|S0L2P1	284	284	9	10	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	uleengen|4BT39G1|S0L2P1	284	284	10	11	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	uleengen|4B39G2|S0L2P1	284	284	11	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	sanq-power|4BT39G1|PI144G	278	278	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	sanq-power|4BT39G2|PI144G	278	278	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	sanq-power|4B39G1|PI144E	278	278	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	wintpower|4DW9239D|PI144G	278	278	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	sanq-power|4TNV98GGE|PI144H	275	275	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	longkai-power|4B39G12|LK184G	274	274	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	jet-power|4B39G12|TALA42C	270	270	18	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	tecgen-fujian|Y4102D|TG184S25	266	266	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600245437#0	acepow-fuan|Y4102D|BC184G	266	266	25	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	wintpower|4DX2145D|PI144H	259	259	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2600245437#0	uleengen|1103A33G|S0L2P1	284	284	-	9	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	camda-generator|4B39G2|PI144E	278	278	-	12	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	jet-power|Y4102D|JET184G/25KW	266	266	-	24	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600245437#0	acepow-fuan|YT3B2D|BC184G	260	260	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600248328#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600248328#0	uleengen|4BT39G1|S0L2P1	284	284	7	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600248328#0	acepow-fuan|4B39G12|BC184G	269	269	15	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600248328#0	acepow-fuan|Y4100D|BC184G	269	269	16	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	tecgen-fujian|Y4100D|TG184S24	269	269	17	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	jet-power|4TNV98GGE|PI144G/30KVA	269	269	18	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	bobig-power|4B39G2|BW184F	269	269	19	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	jet-power|K4100D|JET184G	269	269	20	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	uleengen|K4100D|184G	269	269	21	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	uleengen|Y495D|184G	269	269	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	jet-power|Y4102D|JET184G/25KW	266	266	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	tecgen-fujian|Y4102D|TG184S25	266	266	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	longkai-power|4M06G35/5|LSA423VS3	263	263	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	acepow-fuan|BFM3G2|BC184G	261	261	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	camda-generator|4BT39G2|PI144H	261	261	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	acepow-fuan|YT3B2D|BC184G	260	260	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	wintpower|4DX2145D|PI144H	259	259	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	wintpower|V3300T|PI144H	255	255	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600248328#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2600248328#0	uleengen|1103A33G|S0L2P1	284	284	-	7	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600248328#0	wintpower|V3300|PI144G	255	255	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	fdk-energy|1103A33G|S0L2P1	284	284	6	-	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	uleengen|404D22TG|S0L2P1	284	284	9	10	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	uleengen|4BT39G1|S0L2P1	284	284	10	11	S0L2P1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	uleengen|4B39G2|S0L2P1	284	284	11	-	S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	sanq-power|4BT39G1|PI144G	278	278	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	sanq-power|4BT39G2|PI144G	278	278	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	sanq-power|4B39G1|PI144E	278	278	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	wintpower|4DW9239D|PI144G	278	278	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	sanq-power|4TNV98GGE|PI144H	275	275	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	longkai-power|4B39G12|LK184G	274	274	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	jet-power|4B39G12|TALA42C	270	270	18	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	tecgen-fujian|Y4102D|TG184S25	266	266	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#0	acepow-fuan|Y4102D|BC184G	266	266	25	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	wintpower|4DX2145D|PI144H	259	259	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	fdk-energy|4B39G12|S1L2J1	272	287	-	6	S1L2J1	điểm đổi, khoá của PR
+1356	IB2600341462#0	uleengen|1103A33G|S0L2P1	284	284	-	9	1103A33G,S0L2P1	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	camda-generator|4B39G2|PI144E	278	278	-	12	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	jet-power|Y4102D|JET184G/25KW	266	266	-	24	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#0	acepow-fuan|YT3B2D|BC184G	260	260	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#1	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600341462#1	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#1	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#1	uleengen|1103A33TG1|S1L2N1	284	284	7	8	1103A33TG1,S1L2N1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600341462#1	uleengen|WP23D48E200|S1L2R1	281	287	8	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2600341462#1	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1356	IB2600457659#0	jet-power|4TNV88GGE|PI044H/175KVA	265	265	5	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600457659#0	fdk-energy|YC4V35D20|NIANFENGNF184D	265	265	6	8	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	fdk-energy|4B39G11|S0L2G1	265	268	7	6	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600457659#0	fdk-energy|YCDV254FHZ25|NIANFENGNF184D	265	265	8	9	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	fdk-energy|404A22G1|S0L2G1	265	268	9	-	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600457659#0	uleengen|4B39G2|S0L2G1	265	268	10	7	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600457659#0	gb-power|404A22G|STAFMORDPI144D	259	259	11	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	huaquan-power|YC4D60D21|UC224C	258	258	12	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	jet-power|K4100D|JET184D	258	258	13	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	genlitec|4Z23G21|S164G128	257	257	14	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	wintpower|V2203|PI144D	256	256	15	14	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	huachai-deutz|F3L912D|PI144D	256	256	16	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	tecgen-fujian|4B39G11|PI144D	256	256	17	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	sanq-power|404D22G|PI144D	256	256	18	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	sanq-power|4TNV84TGGE|PI144D	256	256	19	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	jet-power|V2203|JET184D	254	254	20	19	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	wintpower|4TNV84TGGE|PI144D	254	254	21	20	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	tecgen-fujian|YSD490D|TGI184S16	253	253	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	jet-power|4DW9129D|JET184E/18KW	250	250	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	acepow-fuan|YSD490D|BC184E	250	250	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#0	uleengen|404A22G1|S0L2G1	265	268	-	5	S0L2G1	điểm đổi, khoá của PR
+1356	IB2600457659#0	jet-power|WP23D25E200|JET184D	250	250	-	24	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600457659#1	camda-generator|4BT39G2|PI144H	274	274	8	10	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	sanq-power|4BT39G1|PI144H	274	274	9	11	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	sanq-power|4BT39G2|PI144H	274	274	10	12	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	fdk-energy|YC4V55ZD20|NIANFENGNF184H	273	273	11	13	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	uleengen|1103A33TG1|S1L2K1	268	268	12	14	1103A33TG1,S1L2K1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	wintpower|V3300T|PI144H	267	267	13	15	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	longkai-power|WP23D40E200|LK184H	267	267	14	16	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	wintpower|4TNV98GGE|PI144H	267	267	15	17	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	stone-power|4BT39G1|PI144J	264	264	16	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600457659#1	longkai-power|4M06G44/5|LSA423S5	262	262	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600457659#1	uleengen|WP23D40E200|S1L2J1	261	276	18	8	S1L2J1	điểm đổi, khoá của PR
+1356	IB2600457659#1	uleengen|4BT39G1|S1L2J1	261	276	-	9	S1L2J1	điểm đổi, khoá của PR
+1356	IB2600490227#1	sanq-power|4BTA39G2|UCI224D	287	287	3	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1356	IB2600490227#1	fdk-energy|YC4D80D34|NIANFENGNF224D	284	284	5	6	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600490227#1	fdk-energy|YCD4V33H675|NIANFENGNF224D	284	284	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600490227#1	uleengen|1103A33TG1|S1L2N1	284	284	7	8	1103A33TG1,S1L2N1	chỉ đổi hạng (dòng khác vượt)
+1356	IB2600490227#1	uleengen|WP23D48E200|S1L2R1	281	287	8	5	S1L2R1	điểm đổi, khoá của PR
+1356	IB2600490227#1	fdk-energy|4BTA39G2|S1L2R1	281	287	-	3	S1L2R1	điểm đổi, khoá của PR
+1357	IB2200021336#0	sr-genset|1106DE70TAG2|UCI274E	214		26	-	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2200021336#0	aosif|QSB59G31|	214	214	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2200021336#0	longkai-power|YC6B160ZD20|	213	213	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2200021336#0	bobig-power|CA6DF217DYFD10W|BW274D	209	209	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2200021336#0	acepow-fuan|CA6DF217DYFD10W|UC274DS	209	209	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2200021336#0	byc-power|YCA48TAA180G20|274D	209	209	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2200037783#0	taihai-taizhou|P086TI1|	417	425	6	6	P086TI1	điểm đổi, khoá của PR
+1357	IB2200037783#0	haifeng-taizhou|P086TI1|	417	425	7	7	P086TI1	điểm đổi, khoá của PR
+1357	IB2200101576#0	fg-wilson|2506AE15TAG2|	131	139	30	30	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2300031541#0	voltgent|2506AE15TAG2|	521	529	21	21	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2300031541#0	victory-generator|2506AE15TAG2|	521	529	22	22	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2300153051#0	taihai-taizhou|P086TI1|	431	439	14	14	P086TI1	điểm đổi, khoá của PR
+1357	IB2300153051#0	haifeng-taizhou|P086TI1|	431	439	15	15	P086TI1	điểm đổi, khoá của PR
+1357	IB2300153051#1	jet-power|DP054CBV|TALA44K	537	537	3	5	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300153051#1	rcg-power|P086TI1|UCI274F	529	537	4	3	P086TI1	điểm đổi, khoá của PR
+1357	IB2300153051#1	rcg-power|P086TI1|TALA44K	529	537	5	4	P086TI1	điểm đổi, khoá của PR
+1357	IB2300153051#1	longkai-power|DP086TA|	518	518	6	7	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300153051#1	victory-generator|P086TI1|	511	519	7	6	P086TI1	điểm đổi, khoá của PR
+1357	IB2300158312#0	rcg-power|TAD751GE|UCI274F	239	239	28	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2300158312#0	rcg-power|P086TI1|UCI274F	232	240	-	28	P086TI1	điểm đổi, khoá của PR
+1357	IB2300277166#0	sr-genset|1106DE70TAG4|UCI274G	218		23	-	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300277166#0	rise-power|CATC7.1|LC5014D	216	216	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	wintpower|1106A70TAG3|	216	216	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	wintpower|WD129TD16|LSA462M5	216	216	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	minsun-motor|1106A70TAG2|SYA274F	216	216	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	wintpower|1106CPATAG4|UCI274G	209	209	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	fdk-energy|QSB5930|UCI274H	205	205	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	kaihua-genset|TAD840GEB|	203	203	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300277166#0	comappower|YC6A245LD20|	200	200	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2300290906#0	kaihua-genset|6BT59GM83|	187	187	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	ettes-power|6BT59GM83|	187	187	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	ettes-power|6BTA59GM100|	187	187	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	jianghao-genset|4BTA39G2|	186	186	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	jianghao-genset|WP4D66E200|	186	186	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	kente-power|R4105BZLDS|KT224F	186	186	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	kachai-hangzhou|QSB39G2|SG224F	179	179	25	26	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	sr-genset|1104A44TG2|	179	179	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	xingguang-jiangsu|WP4D66E200|	179	179	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	yunding-jiangsu|WP41D80E200|	179	179	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	jianghao-genset|1104C44TAG1|	179	179	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300290906#0	yunding-jiangsu|YC4D90ZD25|	179	179	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2300290906#0	long-gen|1104DE44TG1|LSA443S2	162	194	-	19	1104DE44TG1	điểm đổi, khoá của PR
+1357	IB2300293341#0	sr-genset|1106DE70TAG4|UCI274G	1531	1547	1	1	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	eastern-lion-fuan|1106DE70TAG4|EL274G	1513	1529	2	2	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	comappower|1106DE70TAG4|	1513	1529	3	3	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	ettes-power|1106DE70TAG4|	1513	1529	4	4	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	rise-power|1106DE70TAG4|	1509	1525	5	5	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	superwatt-swt|1106DE70TAG4|	1499	1515	6	6	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	baifa-power|1106DE70TAG4|UCI274G	1481	1497	7	7	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	world-power-fuzhou|1106DE70TAG4|	1473	1489	8	8	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300293341#0	gb-power|1106CE66TAG4|UCI274G	489	489	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300293341#0	shengfeng-fuan|1106CE66TAG4|UCI274G	489	489	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300293341#0	superwatt-swt|1206DE70TTAG1|	486	486	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300293341#0	long-gen|1106DE70TAG3|LSA443L12	475	491	30	27	1106DE70TAG3	điểm đổi, khoá của PR
+1357	IB2300307974#0	sr-genset|1106DE70TAG2|UCI274E	214		25	-	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2300307974#0	aosif|QSB59G31|	214	214	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300307974#0	longkai-power|YC6B160ZD20|	213	213	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300307974#0	sr-genset|6HTAA65G21|SA274120	211	211	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300307974#0	bobig-power|CA6DF217DYFD10W|BW274D	209	209	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300307974#0	acepow-fuan|CA6DF217DYFD10W|UC274DS	209	209	-	29	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2300308988#0	mecca-power|P086TI1|	662	670	6	6	P086TI1	điểm đổi, khoá của PR
+1357	IB2300308988#0	world-power-fuzhou|P086TI1|	662	670	7	7	P086TI1	điểm đổi, khoá của PR
+1357	IB2300308988#0	rcg-power|P086TI1|UCI274F	526	534	11	11	P086TI1	điểm đổi, khoá của PR
+1357	IB2300359120#0	sr-genset|1106DE70TAG4|UCI274G	222		21	-	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2300359120#0	rise-power|CATC7.1|LC5014D	220	220	22	21	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	wintpower|WD129TD16|LSA462M5	220	220	23	22	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	voltgent|BF6M1013ECG1|	219	219	24	23	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	comappower|BF6M1013EC|	219	219	25	24	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	longkai-power|BF6M1013ECG1|	219	219	26	25	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	victory-generator|BF6M1013EC|	215	215	27	26	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	voltgent|BF6M1013ECG2|	212	212	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	wintpower|1106CPATAG4|UCI274G	212	212	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	elitech-power|BF6M1013ECG1|	212	212	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2300359120#0	elitech-power|BF6M1013ECG2|	212	212	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400141856#0	kaihua-genset|1206AE70TTAG1|	727	727	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	camda-generator|1306CE87TAG4|	719	719	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	rise-power|1506AE88TAG1|	718	718	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	sr-genset|1206DE70TTAG2|UCDI274J	710	710	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	sr-genset|1206DE70TTAG3|UCDI274K	701	701	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	longkai-power|1206DE70TTAG1|	697	697	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	ettes-power|1106DE70TAG5|	695	727	24	18	1106DE70TAG5	điểm đổi, khoá của PR
+1357	IB2400141856#0	ettes-power|1306CE87TAG6|	683	683	26	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	longkai-power|1206DE70TTAG3|	683	683	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	camda-generator|1306CE87TAG6|	683	683	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	mingbang-mbkl|1306CE87TAG4|	677	677	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400141856#0	sr-genset|1506AE88TAG2L|UCI274H	670	670	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400141856#0	deman-power|1106DE70TAG5|	655	687	-	26	1106DE70TAG5	điểm đổi, khoá của PR
+1357	IB2400217107#0	victory-generator|D1146T|	229	229	27	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400217107#0	sanq-power|NEF67SM1S500|UCI274E	223	223	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400217107#0	koten-power|6RT80132D|	221	221	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400217107#0	rcg-power|TAD750GE|UCI274ES	221	221	30	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400217107#0	sr-genset|1106DE70TAG2|UCI274E	219	235	-	27	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2400303471#0	sr-genset|1106DE70TAG3|UCI274F	227		27	-	1106DE70TAG3	điểm đổi, khoá của PR
+1357	IB2400303471#0	rcg-power|TAD731GE|UCI274F	223	223	28	27	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400303471#0	comappower|TAD751GE|	221	221	29	28	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400303471#0	aosif|WP6D167E200|	216	216	30	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400303471#0	koten-power|6M11G135/6|	213	213	-	30	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400352866#0	fg-wilson|2506AE15TAG2|	131	139	29	29	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2400362865#0	genmac|1106A70TAG2|	218	218	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	cps-generators|1106A70TAG2|	218	218	4	5	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	genmac|1106DE70TAG2|	209		5	-	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2400362865#0	genmac|1106A70TG1|	229	229	6	3	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	genmac|1106DE70TAG3|	202		7	-	1106DE70TAG3	điểm đổi, khoá của PR
+1357	IB2400362865#0	aj-power|1106A70TG1|MA3114C2	179	179	8	6	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	fg-wilson|1106DE70TAG2|	112		10	-	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2400362865#0	john-deere-power|6068HFG05|	81	81	11	10	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	lister-petter|LP665G1|	73	73	12	11	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	lister-petter|LP665EG1|	73	73	13	12	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	lister-petter|LP443EG6|	73	73	14	13	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	cgm-italia|N67TE1PV|	64	64	15	14	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	lister-petter|LP665EG2|	64	64	16	15	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400362865#0	genmac|NEF67TE1PV|	153	153	-	7	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400362865#0	genmac|6068HFU20|	151	151	-	8	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400448320#0	fg-wilson|1106DE70TAG2|	123	139	30	30	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2400453053#0	interpower-international|6M21G550/5|	226	226	5	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400453053#0	genmac|2506AE15TAG2|	221	229	6	5	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2400453053#0	allam-power|2506AE15TAG2|	221	229	7	6	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2400453053#0	green-power-generators|6M21G8D0/S|	99	99	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400453053#0	cgm-italia|6M21G8D0/S|	99	99	24	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400453053#0	ade-power|6M21G550/5|	214	214	-	7	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400453053#0	tecnogen|2506DE15TAG2|	107	107	-	23	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400481114#0	dingbo|BF6M1015G1A|TFW22004	229	229	13	14	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	longkai-power|1206AE70TTAG2|	229	229	14	15	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	victory-generator|BF6M1013FCG3|	229	229	15	16	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	voltgent|6M12G8D3/5|	229	229	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	sr-genset|TAD734GE|UCDI274K	223	223	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	sanq-power|CURSOR87TE3S550|UCDI274K	223	223	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	voltgent|TCD80|	221	221	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	longkai-power|TCD80|	221	221	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	dingbo|SC9D355D2|1FC22834	221	221	21	22	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	kaihua-genset|TAD841GE|	221	221	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	aosif|DP086CC|	220	220	23	24	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	sr-genset|1206DE70TTAG3|UCDI274K	215	215	24	25	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400481114#0	victory-generator|TAD851GE|	213	213	25	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400481114#0	ettes-power|1106DE70TAG5|	197	229	-	13	1106DE70TAG5	điểm đổi, khoá của PR
+1357	IB2400546306#0	sr-genset|1106DE70TAG2|UCI274E	219		26	-	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2400546306#0	weichai-heavy-machinery|WP6D152E200|	134	134	28	29	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400546306#0	denyo|SAA6D107E1C|	105	105	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2400546306#0	fg-wilson|1106DE70TAG2|	103		30	-	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2400546306#0	jet-power|R6110ZLD|JET274F	217	217	-	26	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2400546306#0	bobig-power|6BT59G2(115)|BW274D	205	205	-	28	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2500124299#0	rcg-power|6BTAA59G12|TALA44H	241	241	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	rcg-power|P086TI1|UCI274F	233	241	11	12	P086TI1	điểm đổi, khoá của PR
+1357	IB2500124299#0	rise-power|1106A70TG1|	228	228	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	sr-genset|1106DE70TAG3|UCI274F	228	244	13	10	1106DE70TAG3	điểm đổi, khoá của PR
+1357	IB2500124299#0	penlucky|6CTA83G1|UCI274F1	223	223	14	16	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	eastern-lion-fuan|QSB67G3|EL274F	223	223	15	17	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	minsun-motor|6BTAA59G2|SYA274E	223	223	16	19	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	voltgent|NEF67TM4S500|	216	216	17	21	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	victory-generator|P086TI1|	215	223	18	18	P086TI1	điểm đổi, khoá của PR
+1357	IB2500124299#0	sr-genset|1106DE70TAG4|UCI274G	212	228	19	14	1106DE70TAG4	điểm đổi, khoá của PR
+1357	IB2500124299#0	penlucky|QSB67G4|UCI274G1	210	210	20	22	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	victory-generator|QSB67G4|	210	210	21	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2500124299#0	rise-power|CATC7.1|LC5014D	210	210	22	23	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500124299#0	rise-power|1106DE70TAG3|	207	223	23	15	1106DE70TAG3	điểm đổi, khoá của PR
+1357	IB2500124299#0	rise-power|1106DE70TAG2|	205	221	-	20	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2500159012#0	interpower-international|6M21G550/5|	226	226	4	6	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500159012#0	genmac|2506AE15TAG2|	221	229	5	4	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2500159012#0	allam-power|2506AE15TAG2|	221	229	6	5	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2500159012#0	cgm-italia|QSX15G8|	123	123	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500159012#0	green-power-generators|S6A3PTAA|	123	123	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500159012#0	tecnogen|2506DE15TAG2|	107	107	19	20	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500159012#0	green-power-generators|M15G8|	107	107	20	21	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500159012#0	green-power-generators|S6RPTA|	105	105	21	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2500159012#0	green-power-generators|2806AE18TAG1A|	129	129	-	17	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2500327119#2	denyo|SAA6D107E1C|	105	105	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500327119#2	fg-wilson|1106DE70TAG2|	103	119	30	29	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2500371475#0	interpower-international|6M21G550/5|	226	226	3	5	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2500371475#0	genmac|2506AE15TAG2|	221	229	4	3	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2500371475#0	allam-power|2506AE15TAG2|	221	229	5	4	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2500371475#0	agg-power|2506CE15TAG2|	139	139	13	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2500371475#0	coelmo|2506AE15TAG2|	131	139	-	13	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2600046158#0	genmac|1106A70TAG2|	229	229	2	3	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600046158#0	cps-generators|1106A70TAG2|	229	229	3	4	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600046158#0	genmac|1106DE70TAG3|	213	229	4	2	1106DE70TAG3	điểm đổi, khoá của PR
+1357	IB2600046158#0	agg-power|6BTAA59G12|	139	139	10	11	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600046158#0	wacker-neuson|QSB5G11|	133	133	11	12	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600046158#0	lepron|KD59L06TAA56|	125	125	12	13	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600046158#0	fg-wilson|1106DE70TAG2|	123	139	13	10	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2600046158#1	interpower-international|6M21G550/5|	226	226	3	5	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600046158#1	genmac|2506AE15TAG2|	221	229	4	3	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2600046158#1	allam-power|2506AE15TAG2|	221	229	5	4	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2600046158#1	agg-power|2506CE15TAG2|	139	139	13	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2600046158#1	coelmo|2506AE15TAG2|	131	139	-	13	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2600164177#0	denyo|SAA6D107E1C|	105	105	29	30	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600164177#0	fg-wilson|1106DE70TAG2|	103	119	30	29	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2600252436#0	fg-wilson|2506AE15TAG2|	131	139	30	30	2506AE15TAG2	điểm đổi, khoá của PR
+1357	IB2600253287#0	fg-wilson|1106DE70TAG2|	123	139	30	30	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2600490077#0	sr-genset|NEF67TE2PV|UCI274G	178	178	16	17	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600490077#0	kachai-hangzhou|QSB67G3|SG274G	173	173	17	18	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600490077#0	awt-aiweite|6M11G188/5|	171	171	18	19	-	chỉ đổi hạng (dòng khác vượt)
+1357	IB2600490077#0	deman-power|1106DE70TAG2|	171	187	19	16	1106DE70TAG2	điểm đổi, khoá của PR
+1357	IB2600490077#0	long-gen|1206FE70TTAG3|LSA443L10	128	128	25	-	-	bị đẩy ra / vào do dòng khác (điểm không đổi)
+1357	IB2600490077#0	yanan-power|1106DE70TAG2|	121	137	-	25	1106DE70TAG2	điểm đổi, khoá của PR
