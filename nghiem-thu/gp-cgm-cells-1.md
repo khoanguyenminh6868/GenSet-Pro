@@ -15,8 +15,7 @@ SỬA SAU SOÁT (đọc trước)
 - Số liệu sau sửa: spec-diff 81 (cyl bỏ 19 = 8 dòng bảng tổng + 11 dòng tờ riêng; disp bỏ 4; model 25; power 26; còn lại như phần 1), 0 mất, 0 thêm, đảo vai 0 → 0;
   verify 436 / 0 lỗi; test 2.650 (2.648 qua, 2 bỏ qua); quality --check không xấu đi; test `gp-cgm-tong.test.mjs` thêm ca 800B giữ 12.
 - Top 30 đo lại (gốc origin/main 5c1d9f12 ↔ nhánh 4c00943e, cùng bidhist 875 gói / 995 lượt, 0 lỗi): 29 lượt top, 76 `all`, 56 `dropped`; 145 dòng top = 39 RA + 37 VÀO + 69 ĐỔI HẠNG
-  (`gp-cgm-cells-1.tsv`: 63 mã động cơ đổi, 58 dịch hạng, 18 dòng gp / cgm đổi số, 6 NCC khác). Giữ 12 xi lanh của 800B KHÔNG đổi tập dòng đổi so với bản trước (800B chỉ đổi hiển thị
-  dòng tờ riêng ↔ bảng tổng cùng khoá).
+  (`gp-cgm-cells-1.tsv`: 63 mã động cơ đổi, 58 dịch hạng, 18 dòng gp / cgm đổi số, 6 NCC khác). Giữ 12 xi lanh của 800B: số dòng và phân loại giống bản đo trước (145; 63 / 58 / 18 / 6); gốc nay là origin/main 5c1d9f12 (bản trước 1a9e2a53).
 - Chờ Khoa (điều phối nhắn): Q1 GP280 A/S, Q2 cgm 600B (đề xuất của soát: giữ 5 / giữ 6 vì khớp tờ hãng); chưa đổi gì cho tới khi có quyết định.
 
 # gp-cgm-cells-1 — dung tích green-power = cc + 17 ô trống #1343 (phiên con, 08/12/2026)
