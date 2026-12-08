@@ -1934,5 +1934,27 @@
    "| Efficiency (%) | 92.1 | 92.5 | 92.7 | 93.2 | 92.3 92.7 | 92.9 | 93.3 | 92.7 | 93.0 | 93.2 | 93.6 | 93.1 | 93.4 | 93.5 | 93.8",
    "| Efficiency (%) | 92.4 | 92.5 | 92.5 | 92.8 | 92.5 | 92.6 | 92.7 | 93.0 | 92.9 | 93.0 | 93.1 | 93.3 | 93.3 | 93.3 | 93.4 | 93.6"
   ]
+ },
+ {
+  "n": 1089,
+  "url": "https://www.stamford-avk.com/sites/stamfordavk/files/ES10457309_Rev_D.pdf",
+  "title": "Datasheet: N250G4 Wdg. 312/311",
+  "from": "https://www.stamford-avk.com/sites/stamfordavk/files/ES10457309_Rev_D.pdf",
+  "header": [],
+  "rows": [
+   "N250G4 Wdg. 312/311",
+   "| Number of Phases | 3",
+   "| Number of Poles | 4",
+   "| Insulation System | Class H",
+   "| Voltage Regulation | ± 1%",
+   "| Total Harmonic Distortion (THD) | No Load < 2.5%; Non-Distorting Balanced Linear Load",
+   "| Excitation System | Brushless, Self-Excited",
+   "| Overspeed | 2250RPM",
+   "| Bearing | Single Bearing",
+   "| Weight | 641kg",
+   "| Overload | 110% of rated power for 1 hour in a 6-hour cycle",
+   "| Voltage | 380 | 400 | 415 | 380 | 400 | 415 | 380 | 400 | 415",
+   "| Voltage | 380 | 416 | 440 | 480 | 380 | 416 | 440 | 480 | 380 | 416 | 440 | 480"
+  ]
  }
 ]

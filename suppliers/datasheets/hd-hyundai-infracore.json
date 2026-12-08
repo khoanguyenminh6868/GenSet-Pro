@@ -141,5 +141,67 @@
    "| 75% load | liters/hr | 6.0 | 7.6 | 5.6 | 7.5",
    "| 100% load | liters/hr | 8.0 | 10.1 | 7.4 | 10.0"
   ]
+ },
+ {
+  "n": 1009,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/21fce73c-2cbd-41b8-b148-6727a75fa49d",
+  "title": "Datasheet: | SP344CB | 50/60Hz",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/21fce73c-2cbd-41b8-b148-6727a75fa49d",
+  "header": [],
+  "rows": [
+   "| SP344CB | 50/60Hz",
+   "| Calculations based on a 0.8 power factor = | kWe/0.8",
+   "| Bore | 98mm",
+   "| Displacement liter | 3.4",
+   "| Starting voltage | 12V",
+   "| Fuel system | Common Rail, Direct Injection Controlled by ECU",
+   "| Lube oil capacity (l) | Max. 12.6 liters , Min. 6 liters",
+   "| Cooling method | Coolant forced circulation by centrifugal"
+  ]
+ },
+ {
+  "n": 1010,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/8b3d3e1d-bb2c-4ae6-9d1e-129682034dda",
+  "title": "Datasheet: | DP086CE | 50/60Hz",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/8b3d3e1d-bb2c-4ae6-9d1e-129682034dda",
+  "header": [],
+  "rows": [
+   "| DP086CE | 50/60Hz",
+   "| Bore | 110mm",
+   "| Starting voltage | 24V",
+   "| Fuel system | Common rail, Direct injection controlled by ECU",
+   "| Lube oil capacity (l) | Max. 35 liters , Min. 18 liters",
+   "| Cooling method | Fresh water forced circulation"
+  ]
+ },
+ {
+  "n": 1011,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/4f66b5c3-3494-4549-a245-23064bc08cd1",
+  "title": "Datasheet: | DP126CAK | ECO",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/4f66b5c3-3494-4549-a245-23064bc08cd1",
+  "header": [],
+  "rows": [
+   "| DP126CAK | ECO",
+   "| Bore | 123mm",
+   "| Starting voltage | 24V",
+   "| Fuel system | Common rail, Direct injection controlled by ECU",
+   "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
+   "| Cooling method | Fresh water forced circulation"
+  ]
+ },
+ {
+  "n": 1012,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/8b87b5b2-ee3c-460a-9e58-e4e5c48005d3",
+  "title": "Datasheet: | DP126CBK | ECO",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/8b87b5b2-ee3c-460a-9e58-e4e5c48005d3",
+  "header": [],
+  "rows": [
+   "| DP126CBK | ECO",
+   "| Bore | 123mm",
+   "| Starting voltage | 24V",
+   "| Fuel system | Common rail, Direct injection controlled by ECU",
+   "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
+   "| Cooling method | Fresh water forced circulation"
+  ]
  }
 ]

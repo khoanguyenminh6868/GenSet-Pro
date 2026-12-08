@@ -1277,6 +1277,10 @@
    {
     "line": "| Start & stop capability via SMS | resistance to water ingress",
     "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Comprehensive paralleling Gen-set controller | Active SMS and emails in different languages",
+    "why": "lo 4: SMS qua mô-đun CM-4G-GPS / CM-GPRS (đặt riêng), không có sẵn"
    }
   ],
   "data_logging": [
@@ -1857,6 +1861,10 @@
    {
     "line": "| the measures and operation | >> | Protection Grade: IP54 (front panel, by means of additional keylock",
     "why": "phu-kien: IP54 nho 'additional keylock'"
+   },
+   {
+    "line": "| EN | 60529 (front panelIP65, backside IP20)",
+    "why": "lo 4: IP20 là mặt sau; mặt trước IP65 đọc ở dòng khác"
    }
   ],
   "load_demand": [
@@ -2589,6 +2597,10 @@
    {
     "line": "| • | RS232 serial port Modbus RTU",
     "why": "bien-the: muc GC400 Link (sices 1005)"
+   },
+   {
+    "line": "for standard RS232 connector and cable).",
+    "why": "lo 4: RS232 là mô-đun cắm thêm CM-RS232-485, không có sẵn"
    }
   ],
   "rs485": [
@@ -3183,6 +3195,12 @@
    {
     "line": "graphical display and text that can configured in 14 languages.",
     "why": "câu chỉ nói về bản gắn cửa có màn hình màu (door mounted … backlit color LCD) của tờ chung 3100XT / 3200XT (soát điều phối PR G phần 2, D)"
+   }
+  ],
+  "measure_voltage": [
+   {
+    "line": "| Measurement range | 346 V / 600 V AC(US/Canada)",
+    "why": "lo 4: tờ có hai dải (277/480 V EU, 346/600 V US); chỉ đọc được một dải"
    }
   ]
  }

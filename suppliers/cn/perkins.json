@@ -1445,6 +1445,46 @@
         "5012AC-E46TAG Electric Power Engines"
       ],
       "file": "sources/perkins/1064.md"
+    },
+    {
+      "n": 1065,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10378942",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 2200 Series 2206A-E13TAG6 Diesel | Engine"
+      ],
+      "file": "sources/perkins/1065.md"
+    },
+    {
+      "n": 1066,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231117-edd24-4ff07",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1706A-E93TAG2 Electric Power Engines"
+      ],
+      "file": "sources/perkins/1066.md"
+    },
+    {
+      "n": 1067,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20171130-29802-11007",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 2200 Series 2206A-E13TAG5 Diesel | Engine"
+      ],
+      "file": "sources/perkins/1067.md"
+    },
+    {
+      "n": 1069,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150115-16496-16601",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK"
+      ],
+      "file": "sources/perkins/1069.md"
     }
   ],
   "confidence": "high",
@@ -4017,6 +4057,73 @@
         "| 5012AC-E46TAG3 | 1500",
         "| 5012AC-E46TAG4 | 1500",
         "| Dry weight, kg | (lb) | 5860 (12919)"
+      ]
+    },
+    {
+      "n": 1065,
+      "title": "Datasheet: | 2200 Series 2206A-E13TAG6 Diesel | Engine",
+      "header": [],
+      "rows": [
+        "| 2200 Series 2206A-E13TAG6 Diesel | Engine",
+        "| Bore and stroke | 130 x 157 mm | 5.1 x 6.1 in",
+        "| Displacement | 12.5 litres | 763 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16.3:1",
+        "| Total lubricating capacity | 40 litres | 10.5 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 51.4 litres | 13.6 US gal",
+        "| Weight | (dry) | 1478 kg | 3258 lb",
+        "| consumption at | 1800",
+        "| consumption | at | 1800"
+      ]
+    },
+    {
+      "n": 1066,
+      "title": "Datasheet: 1706A-E93TAG2 Electric Power Engines",
+      "header": [],
+      "rows": [
+        "1706A-E93TAG2 Electric Power Engines",
+        "| Aspiration | Turbocharged aftercooled",
+        "| Bore and stroke, mm (in) | 115 x 149 (4.5 x 5.9)",
+        "| Compression ratio | 16.5:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity, litres (US gal) | 33 (8.7)",
+        "| Dry weight, kg (lb) | 1183 (2609)"
+      ]
+    },
+    {
+      "n": 1067,
+      "title": "Datasheet: | 2200 Series 2206A-E13TAG5 Diesel | Engine",
+      "header": [],
+      "rows": [
+        "| 2200 Series 2206A-E13TAG5 Diesel | Engine",
+        "| Bore and stroke | 130 x 157 mm | 5.1 x 6.1 in",
+        "| Displacement | 12.5 litres | 763 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16.3:1",
+        "| Total lubricating capacity | 40 litres | 10.5 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 51.4 litres | 13.6 US gal",
+        "| Weight | (dry) | 1478 kg | 3258 lb"
+      ]
+    },
+    {
+      "n": 1069,
+      "title": "Datasheet: | 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK",
+      "header": [],
+      "rows": [
+        "| 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK",
+        "| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in",
+        "| Displacement | 15.2 litres | 927.5 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16:1",
+        "| Total lubricating capacity | 62 litres | 16.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "| Weight | (dry) | 1633 kg | 3600 lb",
+        "| consumption at | 1500",
+        "| consumption | at | 1500"
       ]
     }
   ]
