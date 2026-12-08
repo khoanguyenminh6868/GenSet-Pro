@@ -1128,6 +1128,9 @@ export function modelFacts(cat, suppliers = []) {
         const key = c.length >= 2 ? CAT.specKey(c[0]) : null;
         if (key === "engPower" && kind === "engine") { for (const f of ratedFacts(c[0], c.slice(1).join(" | "), { maker: s.role === "engine_maker" })) for (const m of covered) add(`${kind}:${m}`, { ...f, supplierId: s.id, n: t.n, line, text: line }); continue; }
         if (!key || CAT.SPEC[key]?.scope !== kind || ROW_ONLY.has(key)) continue;
+        // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
+        // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
+        if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v));
         if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
