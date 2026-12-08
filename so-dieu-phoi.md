@@ -43,7 +43,8 @@ PR mở / phiên đang chạy:
   - Brochure nhiều model (Stamford S4 / S7, ~197 dòng, 136 động cơ có công suất chỉ trong brochure) + HD Hyundai bore 123 × 155 / 111 × 139: `session_011tAj4Nk1wTPoaXeq95nPwq`, 2 PR, trang-thai/brochure-nhieu-model.md.
   - Bảng NGANG Yuchai 12 + Weichai 5 trang (#1378), ô gộp hàng: `session_011tAj4SE5F3dY71QPUNrv8Y`, trang-thai/bang-ngang.md.
   - Tách tờ S1L2-R1 (tờ 1085) theo số pha / winding: `session_011tAj4NFPW5dVVMnGJzws3L`, trang-thai/s1l2-r1.md.
-  - N2 soát #1365 (Displacement "9.3 (567.5)" bị catalog.js từ chối): phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` làm PR nhỏ sửa bộ đọc (merge trước bảng ngang).
+  - N2 soát #1365 (Displacement "9.3 (567.5)" bị catalog.js từ chối) + RÚT tờ Perkins 4008TAG allight.com (Khoa 09/12): phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` làm PR nhỏ (merge trước bảng ngang).
+  - Gợi ý PR 3c (Khoa 09/12: thêm đầu phát cho dòng NCC không ghi nếu biết chính xác đầu phát và đạt): `session_011tAj4Mt1dUgz5joNR9CkG7`, trang-thai/goi-y-pr3c.md.
 
 Việc chưa giao (theo thứ tự):
 1. Lô agy CHỈ tìm công suất động cơ (agy hết hạn mức tới ~14/12). Hiện 4.660 / 6.305 động cơ không có kWm / HP.
@@ -61,7 +62,7 @@ Lịch dò: send_later 45–60 phút.
 
 ## VIỆC MỞ KHÁC
 
-- (01/12, chờ Khoa) Codex review toàn mã: 336 mục (High 98 / Medium 171 / Low 67). Kế hoạch ở `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC). Chờ Khoa bảo "sửa" và trả lời 4 câu ở mục 5.
+- Codex review toàn mã: 336 mục (High 98 / Medium 171 / Low 67). Kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC). Khoa 09/12 "sửa đi" → 22:51Z giao BƯỚC 0 (chỉ đọc) 5 phiên MÁY: A web `session_011tAj4RABYZ8QYBroka4XUD`, B bot `session_011tAj4Ru11jm2b9voeXsFXc`, C phân tích `session_011tAj4PENGXXsW3oGuvpDSK`, D config-bot (opus) `session_011tAj4N4W9qYPK5xtff9Zxn`, E NCC `session_011tAj4Sa61WG3S6S67zP3Xs`. Kết quả ở `kiem\<nhóm>.md` trên máy (KHÔNG đưa chi tiết lỗ hổng lên git vì repo public). Xong → gộp danh sách cuối trình Khoa → bước 1 sửa theo chủ đề.
 - Luật tải datasheet: tải trực tiếp trước; bị chặn / cần JS thì dùng Firecrawl khoá 1; gặp 402 thì dùng khoá 2 (`suppliers/firecrawl.mjs`).
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con dùng `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
@@ -69,15 +70,13 @@ Lịch dò: send_later 45–60 phút.
 - Lượt "GenBid DieuPhoi Sync -Quiet" (tác vụ 15 phút) có lúc treo 15–30 phút mà không có tiến trình git con. Nó giữ mutex nên lượt tay chờ 120 giây rồi bỏ lượt. Khoa 08/12 cho điều phối tự dừng lượt treo (Stop-Process). Chưa rõ treo ở bước nào: cần ghi log từng bước trong Sync-DieuPhoi.ps1.
 - Checkout chính GenSet-Pro chậm 19+ commit so với main. Bot máy đang tắt nên chưa sao; trước khi bật lại bot máy phải chạy update-bot.
 
-## CẦN XÁC NHẬN (Khoa chốt sáng 09/12)
+## CẦN XÁC NHẬN
 
-- Codex review 336 mục (01/12).
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- Gợi ý (#1381 đã merge, cờ tắt; PR 3b đang sửa), 2 câu:
-  1. BĐK cấu hình ghép khi NCC KHÁC của lượt (không bán động cơ đó) chào bộ bậc cao hơn bộ thấp nhất đủ của tờ hãng. Ví dụ 601829-80: cả 8 ghép thành DSE7320 của genmac (bậc 73) thay DSE4520 MKII tờ hãng (bậc 45). Soát độc lập + điều phối đề xuất: theo đặc tả, NCC có dòng của chính động cơ chào thì giữ; NCC khác chỉ thắng khi không cao bậc hơn, còn lại lấy tờ hãng + ghi "NCC X chào …". PR 3b đang làm theo đề xuất này (tác giả ban đầu đề xuất ưu tiên NCC chào).
-  2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép. Cả tác giả và soát đề xuất GIỮ. NHƯNG #1382 báo: dù sửa N1, 0/11 động cơ soát nêu có bản ghép, vì số ghép tối đa (câu 7; 603983, 617747 chỉ 2 ghép), trần hãng (601829 Cummins), lượt cũ. Muốn có thì phải nới số ghép / trần hãng — tác giả đề xuất giữ nguyên; chờ soát #1382 rồi Khoa chốt.
-- Tờ Perkins 4008TAG lấy từ allight.com (soát #1365 N1: chưa chứng minh là đại lý / trang hãng; perkins.com chỉ có 4008TAG1A / TAG2, chưa có bản thay). Đang GIỮ nguồn. Khoa: giữ, hay rút tờ đó?
+- Codex review (Khoa 09/12 "sửa đi"; bước 0 đang chạy), 3 câu mục 5 KE-HOACH-SUA.md chưa trả lời: (1) R024 RLS — mọi thành viên tin cậy hay khoá ghi settings / duyệt / kết quả bot cho superadmin ở DB; (2) R188 cách ly agent đọc HSMT (đổi lớn); (3) làm cả Low hay chỉ High + Medium.
 - (Câu mới phát sinh ghi thêm vào đây.)
+
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa (bắt đầu bước 0).
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
