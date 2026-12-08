@@ -15,6 +15,7 @@ import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, 
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { norm } from "./verify.mjs";
+import { hzSpeeds, sheetPoles, rowPoles } from "./ratings.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 for (const f of ["conversions.js", "catalog.js", "spec-norm.js"]) await import(pathToFileURL(path.join(ROOT, "..", "web", f)).href);
@@ -649,16 +650,78 @@ export function ratingRows(list) {
   }
   return { rows: left.filter((x) => !roundDrop.has(x)), copyDrop: [...copyDrop], roundDrop: [...roundDrop] };
 }
-function addRatings(bag, list, attrs, report) {
+// Số cực / tốc độ của tờ đầu phát (so-cuc-dau-phat, điều phối 08/12/2026; chưa nối Gợi ý). Theo TỪNG dòng định mức `rows` của
+// một model, chữ tờ của dòng (`textOf(supplierId, n)`):
+// - tốc độ (`rpm` của dòng ratings): cụm "tần số + tốc độ" (hzSpeeds) trong CHÍNH `lines` của dòng, đúng tần số của dòng, đúng một
+//   số; dòng không mang cụm nào thì cả tờ ghi đúng một tốc độ cho tần số đó (Firstall "50Hz @ 1500rpm/ 60Hz @ 1800rpm"). Hai số
+//   (Ratings Book: 50Hz/1000, /1500, /3000 rpm ở các bảng khác) → không ghi.
+// - số cực (trường `poles`): dòng mục của bảng Ratings Book ("4 POLE Three Phase", rowPoles); không thì cả tờ ghi đúng MỘT số
+//   (sheetPoles; tờ ghi 2, 4, 6 → không ghi).
+// - Tờ ghi cả hai mà lệch n = 120 f / p (conversions rpm_from_poles, chỉ để KIỂM, không sinh số): Shangyan "GR180 4-Pole …" với
+//   "50Hz (3000rpm)", "GR160 2-Pole …" với "50Hz (1500rpm)", Ratings Book "4 POLE High Voltage" với "60Hz/1500rpm" → bỏ cả tốc độ
+//   lẫn số cực của tờ (số cực của bảng: của dòng đó). Không đoán bên nào đúng.
+// Trả { speed: Map dòng → { rpm, line }, poles: [{ value, lines, supplierId, n }], conflicts: [...] }.
+const CONV = globalThis.GenbidConversions;
+const rpmOf = (hz, poles) => CONV.FORMULAS.rpm_from_poles.calc({ f_Hz: hz, poles });
+export function speedPolesOf(rows, textOf) {
+  const speed = new Map(), poles = [], conflicts = [];
+  const bySheet = new Map();
+  for (const x of rows || []) { const k = `${x.supplierId}|${x.n}`; bySheet.set(k, [...(bySheet.get(k) || []), x]); }
+  for (const [k, list] of bySheet) {
+    const { supplierId, n } = list[0];
+    const text = textOf(supplierId, n) || "";
+    const sheetSp = hzSpeeds(text.split("\n"));
+    const pl = sheetPoles(text), plVals = [...new Set(pl.map((p) => p.value))];
+    const sheetPl = plVals.length === 1 ? pl.find((p) => p.lines.length === 1 && /^\|/.test(p.lines[0].trim())) || pl[0] : null;
+    let sheetBad = false;
+    const mine = new Map(), rowPl = new Map();
+    for (const x of list) {
+      const own = hzSpeeds(x.lines).filter((s) => s.hz === x.hz), ownR = [...new Set(own.map((s) => s.rpm))];
+      const all = sheetSp.filter((s) => s.hz === x.hz), allR = [...new Set(all.map((s) => s.rpm))];
+      const sp = x.hz == null ? null : ownR.length === 1 ? own[0] : !own.length && allR.length === 1 ? all[0] : null;
+      const rp = rowPoles(x.lines), p = rp || sheetPl;
+      if (sp && p && rpmOf(x.hz, p.value) !== sp.rpm) {
+        conflicts.push({ key: k, model: x.model, hz: x.hz, rpm: sp.rpm, poles: p.value, rpmLine: sp.line, polesLines: p.lines, scope: rp ? "row" : "sheet" });
+        if (!rp) sheetBad = true;
+        continue;
+      }
+      if (sp) mine.set(x, { rpm: sp.rpm, line: sp.line });
+      if (rp) rowPl.set(x, rp);
+    }
+    if (sheetBad) continue;
+    for (const [x, s] of mine) speed.set(x, s);
+    const seen = new Set();
+    for (const p of [...rowPl.values(), ...(sheetPl && list.some((x) => !rowPl.has(x)) ? [sheetPl] : [])]) {
+      const id = stable([p.value, p.lines]);
+      if (!seen.has(id)) { seen.add(id); poles.push({ ...p, supplierId, n }); }
+    }
+  }
+  return { speed, poles, conflicts };
+}
+function addRatings(bag, list, attrs, report, textOf) {
   const kept = ratingRows(list);
   if (report) for (const k of ["copyDrop", "roundDrop"]) report[k].push(...kept[k].map((x) => ({ key: report.key, ...x })));
-  for (const x of kept.rows) {
+  const sp = textOf ? speedPolesOf(kept.rows, textOf) : { speed: new Map(), poles: [], conflicts: [] };
+  if (report?.conflicts) report.conflicts.push(...sp.conflicts.map((c) => ({ ...c, docKey: report.key })));
+  for (const p of sp.poles) bag.add("poles", { value: p.value, unit: null, cond: null, missing: [], raw: p.lines.join("\n") }, { supplierId: p.supplierId, n: p.n, table: null, row: null });
+  const items = kept.rows.map((x) => {
     const last = (x.lines || []).at(-1), modelLine = last != null && String(last).trim().startsWith(x.model) && String(last).includes(String(x.kVA));
     const raw = modelLine ? last : (x.lines || []).find((l) => String(l).includes(String(x.kVA))) || null;
     const value = { voltage: x.volt ?? null, connection: x.conn ?? null, phases: x.phase ?? null, hz: x.hz ?? null, duty: x.duty == null ? null : /standb/i.test(x.duty) ? "standby" : "continuous", // tờ không ghi chế độ (Linz cấp H / F, Firstall): để trống
       insulation_rise: x.rise ?? null, kva: x.kVA ?? null, kw: x.kW ?? null, efficiency_pct: x.eff ?? null, winding: x.winding ?? null };
     if (x.windingNote) value.winding_note = x.windingNote;
-    bag.add("ratings", { value, unit: null, cond: null, missing: [], raw }, { supplierId: x.supplierId, n: x.n, table: null, row: null });
+    return { x, raw, value, key: stable(value) };
+  });
+  // Tốc độ theo dòng ĐÃ GỘP (cùng giá trị từ nhiều tờ là một dòng): các tờ ghi tốc độ cùng một số → ghi số đó, dòng nguyên văn của
+  // tờ đứng đầu (thứ tự NCC, số nguồn như `src` của Bag); tờ không ghi không cản; hai số khác nhau → không ghi (báo `rpmSplit`).
+  const rpmBy = new Map();
+  for (const it of items) { const s = sp.speed.get(it.x); if (s) rpmBy.set(it.key, [...(rpmBy.get(it.key) || []), { ...s, src: { supplierId: it.x.supplierId, n: it.x.n }, pos: stable([it.x.supplierId, it.x.n]) }]); }
+  for (const it of items) {
+    const ss = rpmBy.get(it.key), rpms = ss ? [...new Set(ss.map((s) => s.rpm))] : [];
+    // `rpm_src`: tờ của `rpm_raw` (có thể khác `src` của dòng khi dòng gộp từ tờ không ghi tốc độ).
+    if (rpms.length === 1) { const s = ss.slice().sort((a, b) => cmp(a.pos, b.pos))[0]; it.value.rpm = s.rpm; it.value.rpm_raw = s.line; it.value.rpm_src = s.src; }
+    else if (rpms.length > 1 && report?.conflicts) report.conflicts.push({ docKey: report.key, rpmSplit: rpms, value: it.key });
+    bag.add("ratings", { value: it.value, unit: null, cond: null, missing: [], raw: it.raw }, { supplierId: it.x.supplierId, n: it.x.n, table: null, row: null });
   }
   for (const a of attrs || []) if (a.key === "insulation" && typeof a.value === "string") {
     bag.add("insulation", { value: a.value, unit: null, cond: null, missing: [], raw: (a.lines || [])[0] ?? null }, { supplierId: a.supplierId, n: a.n, table: null, row: null });
@@ -789,11 +852,14 @@ export function markCopies(fields, votersOf) {
 // { records, used, skipped } (see oneSourcePick); opts.facts: modelFacts for the maker-sheet rule (default: computed);
 // opts.ratingsReport: an object filled with { copyDrop: [dòng], roundDrop: [dòng] } of every alternator doc (see ratingRows).
 export function standardOf(suppliers, opts = {}) {
-  const rReport = opts.ratingsReport ? Object.assign(opts.ratingsReport, { copyDrop: [], roundDrop: [] }) : null;
+  const rReport = opts.ratingsReport ? Object.assign(opts.ratingsReport, { copyDrop: [], roundDrop: [], conflicts: [] }) : null;
   const list = (suppliers || []).filter((s) => s && s.status !== "incomplete").slice().sort((a, b) => cmp(a.id, b.id));
   const byId = new Map(list.map((s) => [s.id, s]));
   const built = opts.built || CAT.build(list);
   const rt = sourceRatings(list, opts.sourcesDir || path.join(ROOT, "sources"));
+  // Chữ tờ đã lưu cho số cực / tốc độ (speedPolesOf), đọc một lần mỗi tệp.
+  const texts = new Map(), srcDir = opts.sourcesDir || path.join(ROOT, "sources");
+  const textOf = (id, n) => { const f = path.join(srcDir, String(id), `${n}.md`); if (!texts.has(f)) texts.set(f, fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""); return texts.get(f); };
   const rowsOf = (u) => byId.get(u.supplierId)?.specTables?.[u.table]?.rows;
   const audit = opts.audit;
   const docs = [];
@@ -821,7 +887,7 @@ export function standardOf(suppliers, opts = {}) {
       for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
       // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
       if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
-      if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key });
+      if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key }, textOf);
       let fields = bag.fields();
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
