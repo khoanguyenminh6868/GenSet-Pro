@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-08T13:41:44.705Z
+  modified: 2026-12-08T13:57:57.525Z
 ---
 
 CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước thật). Mỗi thông tin có nguồn [n] + câu trích nguyên văn trong `sources/<id>/<n>.md`; `verify.mjs` kiểm bằng code; merge vào main thì workflow tự đăng web. Lệnh, cách đọc catalog PDF / OCR, bẫy cào: `suppliers/CLAUDE.md`.
@@ -24,6 +24,7 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 - **Luật số đông (luật duy nhất ở đây; Khoa 16/11 "nên nhớ có luật mới"):** một giá trị được ≥ 3 NCC ghi VÀ gấp ≥ 3 lần mỗi giá trị khác thì lấy; ngang ngửa hơn thì "chưa rõ". Áp cho hãng động cơ / đầu phát (`keptMakes`), dung tích và số xi lanh (cả trần, hãng không gộp).
 - Gán hãng (16/11): chỉ hãng ở mức bằng chứng cao nhất (dòng bảng > tiêu đề cột / hãng tự SX > tên trang); hãng chỉ từ tên trang không dùng khi model đã có hãng mức cao hơn; còn mâu thuẫn → chưa rõ hãng. Cặp cùng hãng giữ cả hai: Doosan / Hyundai / Daewoo, Weichai / Deutz, Kofo / Ricardo, Baudouin / Weichai, FAWDE / Xichai. KHÔNG duyệt: Lovol / Perkins, Ricardo / Huachai / Weichai.
   Khoa 08/12 (nghiem-thu/gan-hang-2.md): hãng có bằng chứng ngoài bảng (mức A + B) ghi vào danh sách tường minh `MODEL_MAKES` (khoá + hãng + NCC + n + nguyên văn, chỉ khi khoá chưa có hãng; mức "chỉ tên trang" để ngoài); hãng do chính NCC ghi cho tổ máy của mình (comler-power 康姆勒, voltgent RAYWIN) giữ, đánh dấu "nhãn riêng của NCC"; tên viết khác của cùng hãng (无锡动力 / Wudong, Kaipu / Kaixun, Huafeng / Weichai…) KHÔNG gộp khi chưa có trang hãng nói rõ. #1369: Easternlion là hãng thật (không phải nhãn riêng); hãng theo nguồn NCC giữ nguyên (LK224F ← Stamford); tên hãng mới (Hatz, Wärtsilä, Jenbacher…) được thêm xuất xứ thương hiệu ở PR riêng, có nguồn.
+- Tên đầu phát / tờ hãng (Khoa 08/12, kiểm agy lô 4): "mã hãng + chú thích kW" (LSA47.2M7/400KW) và "mã NCC / mã hãng" (DPC404F/TAL-A49-E) gán theo mã hãng, công suất lấy từ tờ; tên khác dạng mà tờ không ghi cả hai (TAL-A47-C ↔ TAL 047 C) chờ Khoa; IG500 = InteliGen 500. Nguồn: weichai.com.vn là ĐẠI LÝ (không phải trang hãng); Ghaddar, sdec.vn, yuchaiengine.com không dùng.
 - Dòng nguyên văn lặp ở nhiều bảng cùng NCC → GỘP một bản ghi, cộng dồn hãng + nguồn (14/11). Làm xong đo tắt ↔ bật trên toàn bộ gói.
 - **Số sai của nguồn** (Khoa 19–20/11): trang NCC ghi sai MỘT số → bỏ RIÊNG số đó (`ROW_EXCEPTIONS` `dropspec`), giữ phần còn lại, không đổi luật chung. "đã biết lý do sai sao không sửa lại cho đúng rồi ghi vào?" → số đúng KIỂM ĐƯỢC thì `fixspec` kèm căn cứ (ngưỡng mới nhất: [[chuan-hoa-datasheet]]). Cả CỘT của một NCC lệch NCC khác quá nửa → bỏ cột đó (`TABLE_DROPS`). Trước khi đề xuất mở trang sống xác nhận bản lưu khớp (lỗi đọc thì sửa mã). Đơn vị nguồn không ghi ("1600/1750") → để trống công suất. Lệch ô do mã đọc thì để thiếu.
 - Repo từng public: phần trích manual hãng trong `sources/` Khoa chọn "giữ nguyên" (21/11).
