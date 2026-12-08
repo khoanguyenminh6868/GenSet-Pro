@@ -92,11 +92,13 @@ test("không gộp tên viết khác (Khoa câu 3): 无锡动力 ≠ Wudong, Kai
 
 const built = C.build(all);
 const find = (kind, model) => built[kind === "e" ? "engines" : "alternators"].find((x) => x.key === C.keyOf(model) || x.key.endsWith(`|${C.keyOf(model)}`));
+// Khoá theo NCC của mục ("nenjo-generator|HJI18", "changsong-weifang|T4236") trước khoá chung.
+const findOf = (r) => built[r[0] === "e" ? "engines" : "alternators"].find((x) => x.key === `${r[3]}|${C.keyOf(r[1])}`) || find(r[0], r[1]);
 
 test("dữ liệu thật: mọi mục áp vào khoá chưa có hãng, via 'nguồn ngoài bảng'", () => {
   const miss = [];
   for (const r of L) {
-    const e = find(r[0], r[1]);
+    const e = findOf(r);
     if (!e) { miss.push(`${r[1]}: không có khoá`); continue; }
     const m = e.makes.find((x) => x.via === "nguồn ngoài bảng");
     if (!m || e.makes.length !== 1 || m.name !== r[2] || m.supplierId !== r[3] || m.n !== r[4]) miss.push(`${r[1]}: ${e.make}`);
@@ -157,6 +159,24 @@ test("check nơi SX G7 / G20: tên hãng mới và nhãn riêng ra 'cần xác n
   assert.equal(f.make, "FPT");
   const c = { engine: { model: f.model, make: "FPT", src: { kind: "catalog", supplierId: f.uses[0].supplierId } }, checks: [] };
   assert.notEqual(madeChecks(c, req("Động cơ: Xuất xứ: EU – G7"), null, built).checks[0].status, "not_met");
+});
+
+// Q1 soát #1369, Khoa 08/12/2026: 19 mã kiểu Perkins của changsong khoá theo NCC; huatai-yangzhou / xinzhengfa không nhận 长松.
+test("changsong: mã MODEL_MAKES khoá theo NCC, khoá chung của NCC khác không có hãng", () => {
+  const cs = L.filter((r) => r[3] === "changsong-weifang");
+  assert.equal(cs.length, 19);
+  for (const r of cs) {
+    const k = C.keyOf(r[1]);
+    const own = built.engines.find((x) => x.key === `changsong-weifang|${k}`);
+    assert.ok(own, r[1]);
+    assert.equal(own.make, "潍坊市长松柴油机有限责任公司", r[1]);
+    assert.deepEqual([...own.suppliers], ["changsong-weifang"], r[1]);
+    const shared = built.engines.find((x) => x.key === k);
+    assert.ok(shared, r[1]);
+    assert.equal(shared.uses.some((u) => u.supplierId === "changsong-weifang"), false, r[1]);
+    assert.equal(shared.makes.some((m) => m.via === "nguồn ngoài bảng"), false, r[1]);
+    assert.ok([...shared.suppliers].every((s) => s === "huatai-yangzhou" || s === "xinzhengfa"), r[1]);
+  }
 });
 
 test("không đè hãng nguồn đã ghi; chỉ áp cho động cơ / đầu phát", () => {

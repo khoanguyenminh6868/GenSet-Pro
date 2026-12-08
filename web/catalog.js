@@ -5893,12 +5893,19 @@
     ["a","WR444FS","Werna","werna-alternator",101,342,"A","WERNA Model Number: WR444FS"],
   ];
   let modelMakes = null;
+  // Khoa 08/12/2026 (Q1 soát #1369): mục MODEL_MAKES của các NCC này khoá THEO NCC. changsong-weifang: 19 mã kiểu Perkins
+  // (T4.236, 1006TGA, 1306.9TAG…, mức B "mã nằm trên trang của hãng") mà huatai-yangzhou / xinzhengfa ghi cùng mã, không ghi
+  // hãng: dòng của changsong vào khoá "changsong-weifang|<mã>" (builder) và 长松 chỉ gán cho khoá đó; khoá chung của hai NCC
+  // kia không hãng. Danh sách tường minh, không phải luật "mức B thì khoá theo NCC".
+  const MAKE_KEYED_SUPPLIERS = new Set(["changsong-weifang"]);
+  let makeKeyed = null;
+  const makeKeyedOf = () => makeKeyed || (makeKeyed = new Set(MODEL_MAKES_LIST.filter((r) => MAKE_KEYED_SUPPLIERS.has(r[3])).map((r) => `${r[0] === "e" ? "engine" : "alternator"}|${r[3]}|${keyOf(r[1])}`)));
   const modelMakeOf = (e) => {
     if (!modelMakes) modelMakes = new Map(MODEL_MAKES_LIST.map((r) => [`${r[0] === "e" ? "engine" : "alternator"}|${keyOf(r[1])}`, r]));
     // A series name keyed per supplier ("nenjo-generator|HJI18", LOOSE_TABLES scope "supplier"): only that supplier's entry.
     const [sid, k] = e.key.includes("|") ? e.key.split("|") : [null, e.key];
     const r = modelMakes.get(`${e.kind}|${k}`);
-    if (!r || (sid && r[3] !== sid)) return null;
+    if (!r || (sid && r[3] !== sid) || (!sid && MAKE_KEYED_SUPPLIERS.has(r[3]))) return null;
     const known = (e.kind === "engine" ? ENGINE_BRANDS : ALT_BRANDS).some(([, n]) => n === r[2]);
     return { name: r[2], via: "nguồn ngoài bảng", supplierId: r[3], n: r[4], line: r[5], level: r[6], quote: r[7], ...(r[8] ? { own: true } : {}), ...(r[8] || !known ? { origin: false } : {}) };
   };
@@ -6377,7 +6384,8 @@
         const k0 = keyOf(o.model);
         if (k0.length < 3) return;
         // A series name many factories use ("STC-10", LOOSE_TABLES scope "supplier"): keyed per supplier, never joined.
-        const k = o.keyScope === "supplier" ? `${o.supplierId}|${k0}` : k0;
+        // MODEL_MAKES khoá theo NCC (MAKE_KEYED_SUPPLIERS, Khoa 08/12/2026): dòng của NCC đó tách khỏi khoá chung.
+        const k = o.keyScope === "supplier" || makeKeyedOf().has(`${o.kind}|${o.supplierId}|${k0}`) ? `${o.supplierId}|${k0}` : k0;
         const m = maps[o.kind];
         let e = m.get(k);
         if (!e) { e = { key: k, kind: o.kind, model: o.model, names: new Set(), makes: [], uses: [], suppliers: new Set(), freq: new Set() }; m.set(k, e); }
