@@ -435,3 +435,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 08/12/2026 (dem): #1378 bo doc to hang HTML 37 trang = aa18613a (soat-1378.md).
 - 08/12/2026 (dem): #1381 Goi y PR 3 bo cau hinh tao sau check, S1/S2 (co tat) = 1d4bc562 (soat-1381.md; N1-N5 + Q1 sang PR 3b).
 - 08/12/2026 (dem): #1365 nap to hang lo 2 + #1367 lo 3 = e6c1a2b5 (soat-1365-1367.md).
+- 08/12/2026 (dem): #1383 nap to hang agy lo 4, 13 to = (soat-1383.md); #1382 Goi y PR 3b = 86aae704 (soat-1382.md).

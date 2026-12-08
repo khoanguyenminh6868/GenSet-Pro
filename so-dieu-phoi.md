@@ -13,7 +13,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (08/12/2026 17:10Z UTC = 00:10 09/12 giờ VN)
 
-- main = e6c1a2b5 (#1367 merge 21:56Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378, #1381, #1365, #1367 cùng các PR bộ nhớ.
+- main = 86aae704 (#1382 merge 22:35Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378, #1381, #1365, #1367, #1383, #1382 cùng các PR bộ nhớ.
 - Cờ: GENBID_STD_ENGINE và GENBID_STD_CTL BẬT. GENBID_COMPOSED (cấu hình ghép) TẮT, chưa bật trước khi PR 3 merge (sửa S1, S2 của soat-1372).
 - Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật).
 - Repo PUBLIC lại từ 08/12 (Actions vượt 100 %).
@@ -31,8 +31,8 @@ PR mở / phiên đang chạy:
 - Gợi ý 8 cấu hình PR 3 (phiên `session_011tAj4MzGuKUbhrUxozhodi`):
   - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
   - #1381 ĐÃ MERGE (1d4bc562, soat-1381.md ĐẠT; cờ tắt y main). 19:34Z giao phiên tác giả PR 3b (N1 fixFirst gồm dòng không ghi đầu phát, N2/Q1 tầng BĐK NCC khác theo đặc tả, N3 test makerAltFix, N4–N5) rồi PR 4. Hai câu → mục CẦN XÁC NHẬN.
-  - PR 3b = #1382 (đầu 2857de9b): N2 làm theo đặc tả (601829-80 về DSE4520 MKII / InteliLite tờ hãng). 21:06Z giao soát độc lập `session_011tAj4RPiPwX1Z6tLpM3ZiC` → nghiem-thu/soat-1382.md. Phiên tác giả đã đóng (ngữ cảnh > 45 %).
-  - PR 4 (web): CHƯA làm, bàn giao ở nghiem-thu/goi-y-cau-hinh-ghep-ban-giao-pr4.md → mở PHIÊN MỚI sau khi #1382 merge. Rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
+  - #1382 PR 3b ĐÃ MERGE 22:35Z (soat-1382.md ĐẠT; N1 0/11 đúng, chỉ nới câu 6/7 mới có bản ghép).
+  - PR 4 (web): 22:36Z giao phiên mới `session_011tAj4RJEzA3UU7M8wHMbQo` (kèm R2, R3 soát #1382, S6). Xong → soát → merge → chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
 - #1378 bộ đọc tờ hãng HTML: XONG, merge aa18613a (soat-1378.md ĐẠT; mô tả ghi +102 fact, đúng là +80). Hai phiên đã đóng. Hoãn: HD Hyundai 6 trang, MHI 4 trang → nạp sau #1365 / #1367.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
   - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (20:19Z): 315 / 2.460. HẾT HẠN MỨC MỌI MODEL gemini tới ~14/12 (script tự chờ 478.863 giây, để yên; đừng chạy lại).
