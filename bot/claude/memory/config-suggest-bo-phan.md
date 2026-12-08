@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-08T00:52:36.180Z
+  modified: 2026-12-08T03:04:25.884Z
 ---
 
 Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -26,7 +26,7 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 - Đưa BĐK theo datasheet hãng mà NCC chưa chào vào, ghi "NCC chưa chào"; bộ chính = bộ thấp nhất đủ yêu cầu (hạ cả bộ hoà đồng bộ khi HSMT không đòi hoà); bộ NCC chào đạt dưới nửa mục truyền thông thì không sinh bản NCC chào; làm cả chiều ngược (Khoa 20–21/11). Agent chọn bộ chính và chấm lại (#1009).
 - Bản "bộ NCC chào": GIỮ luật cũ (đúng loại HSMT đòi + ≥ nửa mục truyền thông); Khoa 21/11 rút lại điều kiện "chỉ sinh khi đã chấm được" ("nếu không sẽ mất DSE7420"): đừng đề xuất lại khi chưa có manual bộ NCC chào.
 - Bản sao "BĐK NCC chào" (ctlTwin): luật chấm BĐK mới (việc C, `nghiem-thu\ctl-hsmt-de-xuat.md` câu 9) chấm LUÔN các nhóm ngoài truyền thông, không đổi cách sinh bản sao (Khoa 07/12 "làm 2"). NCC ghi model không đời (DSE7320 trơn) → chấm bằng doc đời có số (MKII) nhưng chỉ "cần xác nhận đời", không đạt.
-- **Mục đích cấu hình tạo thêm (Khoa 08/12):** để có cấu hình ĐÚNG NHẤT với HSMT. Kết quả Gợi ý (Khoa 08/12, sửa lại ý "3 ghép + 5 NCC"): 8 cấu hình ĐÚNG NHẤT với HSMT, KHÔNG bắt buộc là model có sẵn của NCC (ghép từ datasheet động cơ + đầu phát + BĐK được); có model NCC sẵn thì tốt (ưu tiên khi ngang nhau). Cần xem lại cách chấm điểm cấu hình tạo thêm (vd 21 mục tổ máy bản sao IB2600601829 bị để "chưa rõ"). Đặc tả đang làm 08/12, chờ Khoa duyệt trước khi code.
+- **Mục đích cấu hình tạo thêm (Khoa 08/12):** để có cấu hình ĐÚNG NHẤT với HSMT. Kết quả Gợi ý (Khoa 08/12, sửa lại ý "3 ghép + 5 NCC"): 8 cấu hình ĐÚNG NHẤT với HSMT, KHÔNG bắt buộc là model có sẵn của NCC (ghép từ datasheet động cơ + đầu phát + BĐK được); có model NCC sẵn thì tốt (ưu tiên khi ngang nhau). Đặc tả `nghiem-thu/goi-y-8-cau-hinh.md`; Khoa 08/12 duyệt câu 1–5 như đề xuất: (1) cùng mức đúng HSMT thì NCC trọn bộ đứng trước + chip; (2) bằng chứng động cơ đủ công suất = có dòng NCC dùng động cơ đó ở cỡ máy của gói (không quy đổi kWm × hiệu suất); (3) cấu hình ghép ghi "chưa NCC nào chào trọn bộ" + ≤ 3 NCC có dòng cùng động cơ để hỏi chào; (4) ghép dựng ở prep cho agent chính chấm, bản sao / đổi bộ phận sau check → agent nhỏ chấm mục mở, scoreOf bỏ mục "chưa chấm"; (5) khối lượng / kích thước / độ ồn tổ máy ghép = "cần NCC xác nhận". Câu 6–7 (Khoa 08/12 ok đề xuất tối ưu): (6) trần hãng / động cơ MỀM, áp chung ghép + NCC — cấu hình vượt trần vẫn giữ nếu cấu hình thay chỗ nó có thêm "không đạt"; (7) số cấu hình ghép ĐỘNG: đã có ≥ 8 cấu hình NCC trọn bộ 0 "không đạt" (ước từ ứng viên) thì dựng 2, thiếu thì dựng bù tới tối đa 8, mỗi cấu hình một động cơ khác, chỉ động cơ có bằng chứng công suất; đo thời gian thật 2–3 gói trên máy Khoa trước khi chốt mức tối đa.
 - ATS: chỉ đòi bộ AMF (DSE7320 / 7420, bỏ 7310 / 7410) khi HSMT nói rõ BỘ ĐIỀU KHIỂN MÁY PHÁT phải giám sát lưới / điều khiển ATS; tủ ATS riêng hay gói bảo trì thì không (Khoa 20/11 "ATS: 1"). Luật ATS chỉ kiểm LOẠI bộ.
 - HSMT nêu đích danh BĐK mà cấu hình không có → không đạt, xếp sau, vẫn hiện (18/11).
 
