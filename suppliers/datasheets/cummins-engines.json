@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1001,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070366.pdf",
+  "title": "Datasheet: KTA50-G3",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070366.pdf",
+  "header": [],
+  "rows": [
+   "KTA50-G3",
+   "| Cylinder block | 16 cylinder",
+   "| Fuel system | Cummins PT™ direct injection",
+   "| Lube oil capacity (l) | 177",
+   "| Coolant capacity (l) | 152.0",
+   "| Limiting ambient temp.** (°C) | 55.6 (50Hz); 51.0 (60Hz)"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070364.pdf",
+  "title": "Datasheet: KTA38-G5",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070364.pdf",
+  "header": [],
+  "rows": [
+   "KTA38-G5",
+   "| Cylinder block | 12 cylinder",
+   "| Fuel system | Direct Injection Cummins PT",
+   "| Lube oil capacity (l) | 135",
+   "| Coolant capacity (l) | 210",
+   "| Limiting ambient temp.** (°C) | 50"
+  ]
+ },
+ {
+  "n": 1003,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070367.pdf",
+  "title": "Datasheet: KTA50-G8",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070367.pdf",
+  "header": [],
+  "rows": [
+   "KTA50-G8",
+   "| Cylinder block | 16 cylinder",
+   "| Fuel system | Cummins PT™ direct injection",
+   "| Lube oil capacity (l) | 177",
+   "| Coolant capacity (l) | 496",
+   "| Limiting ambient temp.** (°C) | 48"
+  ]
+ },
+ {
+  "n": 1004,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0072237.pdf",
+  "title": "Datasheet: KTA38-G9",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0072237.pdf",
+  "header": [],
+  "rows": [
+   "KTA38-G9",
+   "| Cylinder block | 12 cylinder",
+   "| Fuel system | Direct Injection Cummins PT",
+   "| Lube oil capacity (l) | 135",
+   "| Coolant capacity (l) | 229",
+   "| Limiting ambient temp.** (°C) | 45"
+  ]
+ }
+]
