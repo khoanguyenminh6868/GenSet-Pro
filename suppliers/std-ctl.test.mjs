@@ -1,5 +1,5 @@
 // Việc C bước 2: nguồn bản chuẩn BĐK cho lượt bot (std-ctl.mjs + ctlOfRun / prep / checkDir của config-bot.mjs).
-// Cờ GENBID_STD_CTL mặc định TẮT (chỉ "1" bật); cùng cổng dấu với bản chuẩn động cơ; tệp ctl-std.json trong thư mục lượt cho lệnh
+// Cờ GENBID_STD_CTL mặc định BẬT (chỉ "0" tắt); cùng cổng dấu với bản chuẩn động cơ; tệp ctl-std.json trong thư mục lượt cho lệnh
 // `check --dir .` của agent. Không mạng: io giả.
 import test from "node:test";
 import assert from "node:assert/strict";
