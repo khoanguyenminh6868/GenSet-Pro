@@ -4870,7 +4870,10 @@ export function madeChecks(c, reqs, row, built) {
     const grp = `${/\bG\s?-?20\b/.test(t) ? "g20" : "g7"}${EU_W.test(t) ? "eu" : ""}`, G = GROUP_NAME[grp];
     const list = part === "engine" ? built.engines : part === "alternator" ? built.alternators : built.controllers;
     const entry = (list || []).find((x) => x.key === CAT.keyOf(p.model));
-    const makes = String(p.make || entry?.make || "").split(" / ").filter(Boolean);
+    // MODEL_MAKES (soát #1369, 08/12/2026): hãng `origin: false` (tên ngoài ENGINE_BRANDS / ALT_BRANDS, nhãn riêng của NCC) không
+    // cho xuất xứ, như originOf / brandOf (`entryMakes`); `p.make` của agent không lấp vào, kẻo `makeCountry` coi tên lạ là CN.
+    const noOrigin = (entry?.makes || []).some((m) => m.origin === false);
+    const makes = noOrigin ? [] : String(p.make || entry?.make || "").split(" / ").filter(Boolean);
     const own = p.src?.kind !== "internet" && row ? row : null;
     let m = CAT.madeIn(part, makes, own ? [[own.line, ...(own.lines?.rows || [])].join(" \n "), (own.header || []).join(" "), own.title || ""] : [p.src?.quote || ""], p.model);
     // Nhóm G (Khoa 21/11/2026 "cho đạt theo thương hiệu"): HSMT đòi nhà sản xuất / nhãn hiệu thuộc nhóm → đạt khi MỌI hãng nguồn

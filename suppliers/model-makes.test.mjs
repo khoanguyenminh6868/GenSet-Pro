@@ -6,6 +6,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import "../web/catalog.js";
+import { madeChecks } from "./config-bot.mjs";
 
 const C = globalThis.GenbidCatalog;
 const L = C.MODEL_MAKES;
@@ -40,8 +41,10 @@ const hasMake = (text, kind, name) => {
 const MAKER_ROLE = { e: "engine_maker", a: "alternator_maker" };
 const OWN = [["comler-power", "康姆勒"], ["kingway-power", "Kingway"], ["voltgent", "RAYWIN"]];
 
-test("danh sách: 619 mục, mức A / B, mỗi model một mục", () => {
-  assert.equal(L.length, 619);
+test("danh sách: 616 mục, mức A / B, mỗi model một mục", () => {
+  assert.equal(L.length, 616);
+  // soát #1369 (08/12/2026): R504 là ký hiệu bản vẽ, C13 là động cơ Caterpillar của cat-tianjin, "SDEC Engine Model" là nhãn khuôn mẫu
+  for (const [k, m] of [["a", "R-50-4"], ["e", "C13"], ["e", "YC6C935N-D30"]]) assert.equal(L.some((r) => r[0] === k && C.keyOf(r[1]) === C.keyOf(m)), false, m);
   // câu trích nêu lựa chọn / hãng thứ hai ("Honda or LT420", "Stamford/SURIRELLA 274K") không phải căn cứ hãng
   const alt = L.filter((r) => [].concat(r[7]).some((q) => /\bor\b|或|\/\s*SURIRELLA/i.test(q)));
   assert.deepEqual(alt.map((r) => r[1]), []);
@@ -130,6 +133,30 @@ test("tên mới (Yunnei, Hatz…) không cho xuất xứ; tên có trong ENGINE
   const st = find("a", "UCI274C14");
   assert.equal(st.make, "Stamford");
   assert.deepEqual(C.brandOf(st), ["GB"]);
+});
+
+// Soát #1369 lỗi 4: check nhóm G7 / G20 (madeChecks) đọc `p.make || entry.make` thẳng vào `madeIn`, tên ngoài FOREIGN_ENGINE
+// thành "hãng Trung Quốc" → "không đạt". Hãng `origin: false` phải ra "cần xác nhận" như khi chưa rõ hãng.
+test("check nơi SX G7 / G20: tên hãng mới và nhãn riêng ra 'cần xác nhận', không 'không đạt'", () => {
+  const req = (q) => [{ code: "engine_origin", item: "Xuất xứ động cơ", requirement: q, quote: q, part: "engine", level: "core" }];
+  const cases = [["3H50TIC", "Hatz"], ["J208", "Jenbacher"], ["6L25", "Wartsila"], ["444 G-TCA-100", "JCB"], ["D703E0.GEN", "VM Motori"],
+    ["YN48GBZ", "Yunnei"], ["COMLER12G312", "康姆勒 (nhãn riêng của NCC)"]];
+  for (const [model, make] of cases) {
+    const e = find("e", model);
+    assert.equal(e.make, make, model);
+    assert.ok(e.makes.some((m) => m.origin === false), model);
+    for (const q of ["Động cơ: Xuất xứ: EU – G7", "Động cơ: Xuất xứ: G20"]) for (const pm of [make, undefined]) {
+      const c = { engine: { model: e.model, ...(pm ? { make: pm } : {}), src: { kind: "catalog", supplierId: e.uses[0].supplierId } }, checks: [] };
+      const y = madeChecks(c, req(q), null, built).checks[0];
+      assert.equal(y.status, "confirm", `${model} ${q} make=${pm}`);
+      assert.doesNotMatch(y.note || "", /Trung Quốc/, model);
+    }
+  }
+  // Tên có trong ENGINE_BRANDS vẫn cho xuất xứ như cũ (FPT qua MODEL_MAKES: Ý, thuộc G7).
+  const f = find("e", "NEF45TM2A.A96");
+  assert.equal(f.make, "FPT");
+  const c = { engine: { model: f.model, make: "FPT", src: { kind: "catalog", supplierId: f.uses[0].supplierId } }, checks: [] };
+  assert.notEqual(madeChecks(c, req("Động cơ: Xuất xứ: EU – G7"), null, built).checks[0].status, "not_met");
 });
 
 test("không đè hãng nguồn đã ghi; chỉ áp cho động cơ / đầu phát", () => {

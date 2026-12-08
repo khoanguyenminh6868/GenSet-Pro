@@ -5294,7 +5294,6 @@
     ["e","DP180LAF","Doosan","elcos",2001,679,"A","Doosan    DP180LAF"],
     ["e","DP180LBF","Doosan","elcos",2001,691,"A","Doosan    DP180LBF"],
     ["e","DP222LBF","Doosan","elcos",2001,707,"A","Doosan    DP222LBF"],
-    ["e","C13","FPT","fpt-industrial",1,9,"B","C13"],
     ["e","NEF45TM2A.A96","FPT","fpt-industrial",2001,63,"B","NEF45TM2A.A96"],
     ["e","NEF45TM3.A120","FPT","fpt-industrial",2001,65,"B","NEF45TM3.A120"],
     ["e","NEF67SM1.A125","FPT","fpt-industrial",2001,67,"B","NEF67SM1.A125"],
@@ -5386,7 +5385,6 @@
     ["e","R6105IZLCD","Ricardo","huazhong-weifang",2012,24,"A","R6105IZLCD作为动力，里卡多"],
     ["e","DC09","Scania","agg-fuzhou",102,261,"A","| DC09 072A 02-12 | Scania"],
     ["e","DC16","Scania","agg-fuzhou",102,275,"A","| DC16 093A 02-52 | Scania"],
-    ["e","YC6C935N-D30","SDEC","kingway-power",118,49,"A","| SDEC Engine Model | YC6C935N-D30"],
     ["e","D703E0.GEN","VM Motori","vm-motori",2001,485,"B","D703E0.GEN"],
     ["e","D703TE0.GEN","VM Motori","vm-motori",2002,487,"B","D703TE0.GEN"],
     ["e","D754TPE2.GEN","VM Motori","vm-motori",2003,489,"B","D754TPE2.GEN"],
@@ -5702,7 +5700,6 @@
     ["a","LSA49.1L10","Leroy-Somer","camda-generator",131,126,"A","| Leroy Somer LSA49.1L10"],
     ["a","LSA50.2S4","Leroy-Somer","leroy-somer-fuzhou",6003,872,"B","LSA   50.2  S4"],
     ["a","LSA51.2M60","Leroy-Somer","fdk-energy",3002,70,"A","| Leroy Somer LSA 51.2 M60 C 6/4 |"],
-    ["a","R-50-4","Leroy-Somer","leroy-somer-fuzhou",1014,489,"B","| R504 |"],
     ["a","862FDMC434","Marathon","shanhua",1004,72,"A",["| 制造商 | 上海马拉松","| 862FDMC434"]],
     ["a","HJI-10.8","Nenjo","nenjo-generator",101,203,"B","| HJI-10.8 |"],
     ["a","HJI-1000","Nenjo","nenjo-generator",101,86,"B","| HJI 1000 |"],
@@ -6783,7 +6780,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
