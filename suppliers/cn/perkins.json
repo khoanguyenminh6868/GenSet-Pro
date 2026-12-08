@@ -1105,6 +1105,156 @@
         "| 1706A-E93 TAG1/TAG2 | 1800 | Prime power | 357 | 286 | 325.8 | 436.9 | 310.8 | 416.8"
       ],
       "file": "sources/perkins/1030.md"
+    },
+    {
+      "n": 1031,
+      "url": "https://dbg.co.th/perkins/downloads/ss/1103A-33G.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1103A-33G"
+      ],
+      "file": "sources/perkins/1031.md"
+    },
+    {
+      "n": 1032,
+      "url": "https://dbg.co.th/perkins/downloads/ss/1103A-33TG1.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1103A-33TG1"
+      ],
+      "file": "sources/perkins/1032.md"
+    },
+    {
+      "n": 1033,
+      "url": "https://dbg.co.th/perkins/downloads/ss/1104A-44TG2.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1104A-44TG2"
+      ],
+      "file": "sources/perkins/1033.md"
+    },
+    {
+      "n": 1034,
+      "url": "https://dbg.co.th/perkins/downloads/ss/1103A-33TG2.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1103A-33TG2"
+      ],
+      "file": "sources/perkins/1034.md"
+    },
+    {
+      "n": 1035,
+      "url": "https://dbg.co.th/perkins/downloads/ss/1104C-44TAG2.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1104C-44TAG2"
+      ],
+      "file": "sources/perkins/1035.md"
+    },
+    {
+      "n": 1036,
+      "url": "https://dbg.co.th/perkins/downloads/ss/4012-46TAG2A.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "4012-46TAG2A"
+      ],
+      "file": "sources/perkins/1036.md"
+    },
+    {
+      "n": 1037,
+      "url": "https://dbg.co.th/perkins/downloads/ss/1104A-44TG1.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1104A-44TG1"
+      ],
+      "file": "sources/perkins/1037.md"
+    },
+    {
+      "n": 1038,
+      "url": "https://dbg.co.th/perkins/downloads/ss/2806A-E18TAG2%20%28PN1871%29.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2806A-E18TAG2"
+      ],
+      "file": "sources/perkins/1038.md"
+    },
+    {
+      "n": 1039,
+      "url": "https://dbg.co.th/perkins/downloads/ss/4016TAG2A.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "4016TAG2"
+      ],
+      "file": "sources/perkins/1039.md"
+    },
+    {
+      "n": 1040,
+      "url": "https://dbg.co.th/perkins/downloads/ss/2506C-E15TAG2.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2506C-E15TAG2"
+      ],
+      "file": "sources/perkins/1040.md"
+    },
+    {
+      "n": 1041,
+      "url": "https://dbg.co.th/perkins/downloads/ss/4008TAG1A-2A%20-%201125kVA%20Non-emission%20(pn1832).pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "4008TAG1A/2A"
+      ],
+      "file": "sources/perkins/1041.md"
+    },
+    {
+      "n": 1042,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10378973",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 2800 Series 2806A-E18TAG1A | Diesel Engine – ElectropaK"
+      ],
+      "file": "sources/perkins/1042.md"
+    },
+    {
+      "n": 1043,
+      "url": "https://dbg.co.th/perkins/downloads/ss/2206A-E13TAG2.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2206A-E13TAG2"
+      ],
+      "file": "sources/perkins/1043.md"
+    },
+    {
+      "n": 1044,
+      "url": "https://dbg.co.th/perkins/downloads/ss/2206A-E13TAG3.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2206A-E13TAG3"
+      ],
+      "file": "sources/perkins/1044.md"
+    },
+    {
+      "n": 1045,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10378943",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2500 Series 2506A-E15TAG1"
+      ],
+      "file": "sources/perkins/1045.md"
     }
   ],
   "confidence": "high",
@@ -3122,6 +3272,235 @@
         "| 1706A-E93 TAG1 | 1500 | Standby power | 339 | 220 | 304.0 | 407.7 | 295.0 | 395.6",
         "| 1706A-E93 TAG1/TAG2 | 1800 | Prime power | 357 | 286 | 325.8 | 436.9 | 310.8 | 416.8",
         "| 1706A-E93 TAG1/TAG2 | 1800 | Standby power | 395 | 316 | 358.4 | 480.6 | 343.3 | 460.5"
+      ]
+    },
+    {
+      "n": 1031,
+      "title": "Datasheet: 1103A-33G",
+      "header": [],
+      "rows": [
+        "1103A-33G",
+        "Lubricating oil: 15W40 to API CG4",
+        "| Bore and stroke | 105 x 127 mm",
+        "| Displacement | 3.3 litres",
+        "| Aspiration | Naturally aspirated",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 19.25:1",
+        "| Cooling system | Water-cooled",
+        "| Total lubrication system | capacity | 7.9 litres",
+        "| Total coolant capacity | 10.2 litres",
+        "| Dry Weight (approximately) | 412 kg"
+      ]
+    },
+    {
+      "n": 1032,
+      "title": "Datasheet: 1103A-33TG1",
+      "header": [],
+      "rows": [
+        "1103A-33TG1",
+        "Lubricating oil: 15W40 to API CG4",
+        "| Engine Speed | 1500 rev/min | 1800 rev/min",
+        "| Bore and stroke | 105 x 127 mm",
+        "| Displacement | 3.3 litres",
+        "| Aspiration | Turbocharged",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 17.25:1",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 10.2 litres",
+        "| Dry Weight (approx.) | 420 kg"
+      ]
+    },
+    {
+      "n": 1033,
+      "title": "Datasheet: 1104A-44TG2",
+      "header": [],
+      "rows": [
+        "1104A-44TG2",
+        "| Bore and stroke | 105 x 127 mm",
+        "| Displacement | 4.4 litres",
+        "| Aspiration | Turbocharged",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 17.25:1",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 13.0 litres",
+        "| Dry weight (approx.) | 463 kg"
+      ]
+    },
+    {
+      "n": 1034,
+      "title": "Datasheet: 1103A-33TG2",
+      "header": [],
+      "rows": [
+        "1103A-33TG2",
+        "Lubricating oil: 15W40 to API CG4",
+        "| Bore and stroke | 105 x 127 mm",
+        "| Displacement | 3.3 litres",
+        "| Aspiration | Turbocharged",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 17.25:1",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 10.2 litres",
+        "| Dry weight (approx) | 420 kg"
+      ]
+    },
+    {
+      "n": 1035,
+      "title": "Datasheet: 1104C-44TAG2",
+      "header": [],
+      "rows": [
+        "1104C-44TAG2",
+        "| Engine Speed | 1500 rev/min | 1800 rev/min",
+        "| 50% of prime | 204 | 11.2 | 228 | 14.1",
+        "| Bore and stroke | 105 x 127 mm",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 12.6 litres",
+        "| Dry Weight (ElectropaK) | 550 kg"
+      ]
+    },
+    {
+      "n": 1036,
+      "title": "Datasheet: 4012-46TAG2A",
+      "header": [],
+      "rows": [
+        "4012-46TAG2A",
+        "| Overspeed switch and magnetic pickup | 50% of prime | 206 | 152",
+        "| Displacement | 45.842 litres",
+        "| Total lubrication | 177.6 litres",
+        "| Total coolant | capacity | 216 litres | 198 litres",
+        "| Total weight | 5517 kg | 6026 kg"
+      ]
+    },
+    {
+      "n": 1037,
+      "title": "Datasheet: 1104A-44TG1",
+      "header": [],
+      "rows": [
+        "1104A-44TG1",
+        "Lubricating oil: 15W40 to API CG4",
+        "| Bore and stroke | 105 x 127 mm",
+        "| Displacement | 4.4 litres",
+        "| Aspiration | Turbocharged",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 17.25:1",
+        "| Cooling system | Water-cooled",
+        "| Total lubrication system | capacity | 8.0 litres",
+        "| Total coolant capacity | 13.0 litres",
+        "| Dry Weight (approx.) | 463 kg"
+      ]
+    },
+    {
+      "n": 1038,
+      "title": "Datasheet: 2806A-E18TAG2",
+      "header": [],
+      "rows": [
+        "2806A-E18TAG2",
+        "| Low coolant level switch | 50% of prime | 201 | 65 | 210 | 52",
+        "| Bore and stroke | 145 mm x 183 mm",
+        "| Total coolant capacity | 61 litres"
+      ]
+    },
+    {
+      "n": 1039,
+      "title": "Datasheet: 4016TAG2A",
+      "header": [],
+      "rows": [
+        "4016TAG2",
+        "| 4016 TAG2A | Prime Power | 2058 | 1646 | 1766 | 2367 | 1715 | 2300",
+        "| 4016TAG2A | 3239 mm",
+        "| Electronic governor to ISO 3046 Part 4 class A1 | 4016TAG2 | 4016TAG2A"
+      ]
+    },
+    {
+      "n": 1040,
+      "title": "Datasheet: 2506C-E15TAG2",
+      "header": [],
+      "rows": [
+        "2506C-E15TAG2",
+        "| Cycle | 4 stroke",
+        "| Cooling system | Water-cooled",
+        "| Compression ratio | 16:1"
+      ]
+    },
+    {
+      "n": 1041,
+      "title": "Datasheet: 4008TAG1A/2A",
+      "header": [],
+      "rows": [
+        "4008TAG1A/2A",
+        "| Bore and stroke | 160 mm x 190 mm",
+        "| Displacement | 30.561 litres | 1500 rev/min",
+        "| Aspiration | Turbocharged and air-to-air charge cooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 13.6:1",
+        "| Cooling system | Water-cooled",
+        "| Total lubrication system | capacity | 165.6 litres",
+        "| Ambient coolant clearance TAG1A | 41˚C | 50˚C",
+        "| Ambient coolant clearance TAG2A | 35˚C | 50˚C",
+        "| Total coolant capacity | 143 litres | 149 litres",
+        "| Dry weight | 4270 kg * | 4320 kg *"
+      ]
+    },
+    {
+      "n": 1042,
+      "title": "Datasheet: | 2800 Series 2806A-E18TAG1A | Diesel Engine – ElectropaK",
+      "header": [],
+      "rows": [
+        "| 2800 Series 2806A-E18TAG1A | Diesel Engine – ElectropaK",
+        "| Bore and stroke | 145 x 183 mm | 5.7 x 7.2 in",
+        "| Displacement | 18.1 litres | 1104 in3",
+        "| Aspiration | Turbocharged and air-to-air charge cooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 14.5:1",
+        "| Total lubricating capacity | 62 litres | 16.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 61 litres | 16.1 US gal",
+        "| Weight | (dry) | 2050 kg | 4519 lb",
+        "Part 2 1998 Class A2 or ASTM D975 D2. Lubricating oil: 15W40 to API CG4.",
+        "| consumption at | 1800",
+        "| consumption | at | 1800"
+      ]
+    },
+    {
+      "n": 1043,
+      "title": "Datasheet: 2206A-E13TAG2",
+      "header": [],
+      "rows": [
+        "2206A-E13TAG2",
+        "| 50% prime power | 203 | 37 | 205 | 43",
+        "| Cooling system | Water-cooled",
+        "| Compression ratio | 16.3:1",
+        "| Total dry weight | 1478 kg"
+      ]
+    },
+    {
+      "n": 1044,
+      "title": "Datasheet: 2206A-E13TAG3",
+      "header": [],
+      "rows": [
+        "2206A-E13TAG3",
+        "| 50% prime power | 202 | 42 | 205 | 43",
+        "| Cooling system | Water-cooled",
+        "| Compression ratio | 16.3:1"
+      ]
+    },
+    {
+      "n": 1045,
+      "title": "Datasheet: 2500 Series 2506A-E15TAG1",
+      "header": [],
+      "rows": [
+        "2500 Series 2506A-E15TAG1",
+        "| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in",
+        "| Displacement | 15.2 litres | 927 in3",
+        "| Aspiration | Turbocharged and air-to-air charge cooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16:1",
+        "| Total lubricating capacity | 62 litres | 16.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "| Weight | (dry) | 1633 kg | 3600 lb",
+        "Part 2 1998 Class A2 or ASTM D975 D2. Lubricating oil: 15W40 to API CI4.",
+        "| consumption at | 1500",
+        "| consumption | at | 1500"
       ]
     }
   ]
