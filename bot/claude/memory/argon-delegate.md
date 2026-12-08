@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 502fc1b2-d0ac-4c6f-a0d7-380269edf2f2
-  modified: 2026-12-08T05:29:55.054Z
+  modified: 2026-12-08T05:54:20.811Z
 ---
 
 **Quy tắc gốc (Khoa 13/11/2026):** mặc định Claude tự làm việc; chỉ gọi Gemini 4 Argon khi Khoa nói muốn gọi ("gọi Argon", "giao cho Argon"). Không tự giao, không tự đề xuất giao trừ khi Khoa hỏi.
@@ -28,6 +28,6 @@ metadata:
 
 **Bẫy:** `agy` (Antigravity CLI) không dùng được Argon cho key này: gói Free của key Gemini trực tiếp có hạn mức 0 cho Argon, và đăng nhập `agy` chỉ hiện nhóm Free/Plus (Claude 4.6 và GPT-OSS bị gỡ 18/11/2026). OpenRouter chỉ là API chat, không có agent đọc/sửa tệp. PowerShell 5.1 làm mất dấu nháy kép khi truyền JSON cho lệnh ngoài → đưa JSON qua tệp.
 
-**agy cào datasheet (Khoa 08/12):** "nhờ agy" = Antigravity CLI (`agy -p … --model gemini-4-hydrogen-medium --print-timeout 0s`, có search_web, đăng nhập sẵn); dùng thay Codex khi Codex hết hạn mức. Khoa 08/12 CHO PHÉP Claude tự chạy agy với `--dangerously-skip-permissions` (+ `--add-dir genbid-work\datasheet-hang`) cho việc tìm datasheet; khuôn: `genbid-work\agy\datasheet-lo<N>\` (TASK.md, PROGRESS.txt `[ ]/[x]`, ket-qua-agy.tsv, TONG-KET.txt). Bẫy: agy hay kết luận "không thấy" hàng loạt theo catalog hãng → TASK phải bắt tìm TỪNG model và ghi truy vấn đã thử; chạy nền từ phiên Claude thì đóng phiên / app có thể dừng agy — chạy lại đúng lệnh, agy làm tiếp từ dòng `[ ]`.
+**agy cào datasheet (Khoa 08/12):** "nhờ agy" = Antigravity CLI (`agy -p … --model gemini-4-hydrogen-medium --print-timeout 0s`, có search_web, đăng nhập sẵn); dùng thay Codex khi Codex hết hạn mức. Khoa 08/12 CHO PHÉP Claude tự chạy agy với `--dangerously-skip-permissions` (+ `--add-dir genbid-work\datasheet-hang`) cho việc tìm datasheet; khuôn: `genbid-work\agy\datasheet-lo<N>\` (TASK.md, PROGRESS.txt `[ ]/[x]`, ket-qua-agy.tsv, TONG-KET.txt). Bẫy: agy hay kết luận "không thấy" hàng loạt theo catalog hãng → TASK phải bắt tìm TỪNG model và ghi truy vấn đã thử; chạy nền từ phiên Claude thì đóng phiên / app có thể dừng agy — chạy lại đúng lệnh, agy làm tiếp từ dòng `[ ]`. Hạn mức agy tính RIÊNG cho từng model (08/12: medium + low hết "Individual quota reached", high vẫn chạy) → dùng `genbid-work\agy\Invoke-AgyRetry.ps1 -Dir <lô>`: hết hạn mức thì đổi model (medium → high → xhigh → low), hết cả thì chờ reset.
 
 Liên quan: [[orchestrator-delegate-by-model]] (giao session con theo model Claude, khác với đường này).
