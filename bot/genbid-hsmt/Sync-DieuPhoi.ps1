@@ -38,6 +38,9 @@ function Say($m) {
     if (-not $Quiet) { Write-Host $m }
     Note $m
 }
+# Dòng đầu tiên của mọi lượt (09/12: có tiến trình tác vụ đứng hàng chục phút gần như không dùng CPU, không giữ khoá):
+# không thấy dòng này thì PowerShell kẹt trước cả khi chạy script.
+Note "[$PID] bắt đầu$(if ($Quiet) { ' (tác vụ)' })"
 # Không hộp thoại hỏi mật khẩu nào được đứng chờ trong cửa sổ ẩn.
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:GCM_INTERACTIVE = 'never'
@@ -87,8 +90,9 @@ function Unresolved {
 }
 
 # conhost --headless: powershell -WindowStyle Hidden vẫn nháy cửa sổ console mỗi lần chạy (Khoa 17/11/2026 không muốn thấy).
-$act = New-ScheduledTaskAction -Execute 'conhost.exe' -WorkingDirectory $Root `
-    -Argument "--headless powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$PSCommandPath`" -Quiet"
+# Chỉ -EnsureTask mới đụng tới Task Scheduler (CIM): lượt thường không phải chờ dịch vụ đó.
+$act = if ($EnsureTask) { New-ScheduledTaskAction -Execute 'conhost.exe' -WorkingDirectory $Root `
+    -Argument "--headless powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$PSCommandPath`" -Quiet" }
 $old = if ($EnsureTask) { Get-ScheduledTask $TaskName -ErrorAction SilentlyContinue }
 if ($old -and $old.Actions[0].Execute -ne 'conhost.exe') {
     Set-ScheduledTask -TaskName $TaskName -Action $act | Out-Null
@@ -107,7 +111,6 @@ if ($EnsureTask -and -not $old) {
 $mx = New-Object Threading.Mutex($false, 'Global\GenBidDieuPhoi')
 if (-not $mx.WaitOne(120000)) { Say 'SUMMARY: bỏ lượt, đang có lượt đồng bộ khác'; exit 3 }
 $script:state = ''
-Note "[$PID] bắt đầu$(if ($Quiet) { ' (tác vụ)' })"
 function Sync {
     New-Item -ItemType Directory -Force $Dir | Out-Null
     $renamed = New-Object System.Collections.Generic.List[string]
