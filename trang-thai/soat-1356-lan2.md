@@ -5,3 +5,4 @@
 - Điểm tăng = 3 × số khoá fact đầu phát (trần 6), KHÔNG xét điện áp / Hz / cấp nhiệt HSMT; fact nguyên văn tờ đúng model.
 - Câu chờ Khoa: N2 — fact S1L2R1 từ tờ MỘT PHA 1085 cộng cho tổ máy 3 pha (38 dòng, 0 hạng 1). Đề xuất giữ, PR nhỏ sau tách theo pha / winding.
 - Báo cáo: nghiem-thu/soat-1356-lan2.md (+ .tsv, -top30.tsv). N1 (main): spec-standard.mjs:650 câu trích kVA khớp chuỗi con.
+- Bị chặn: send_message về phiên điều phối bị từ chối (phiên cloud không được nhắn vào phiên trên máy Khoa). Kết quả chỉ ở tệp này + báo cáo.
