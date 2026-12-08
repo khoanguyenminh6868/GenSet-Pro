@@ -5264,6 +5264,10 @@
   // supplier's OWN label for its sets (Khoa câu 2: comler-power 康姆勒, voltgent RAYWIN, kingway-power Kingway): kept, shown as
   // "<make> (nhãn riêng của NCC)", not a real maker. A make that is not a name of ENGINE_BRANDS / ALT_BRANDS (and every own label)
   // gives no country: origin, brandOf and madeOf stay as with no make (a new name is not guessed Chinese or foreign).
+  // Left out on re-reading the lines (not in the list): "Honda or LT420" (victory n119: Honda OR LT420), "Stamford S1L2-R1/SURIRELLA
+  // 184J" and "Stamford/SURIRELLA 274K" (plus-power: the code is SURIRELLA's or the cell names two makes), gb-power "STAFMORD …"
+  // (Stamford only at another code's "Alternator Model | UCI224E"), green-power "KSD 1403 TC" (the key already has Kohler), and a
+  // page <title> line (jenbacher.com "J316 | … | Jenbacher" is the page title, level C; the body line "Jenbacher J316" is used).
   const MODEL_MAKES_LIST = [
     ["e","8M21G5D3/5","Baudouin","baudouin",1005,160,"B","| 8M21G5D3/5 |"],
     ["e","VANGUARD 3564","Briggs & Stratton","winco",1003,45,"A",["| ENGINE BRAND | BRIGGS & STRATTON","| VANGUARD 3564"]],
@@ -5302,7 +5306,6 @@
     ["e","1D81C","Hatz","hatz",1,88,"B","| 1D81C |"],
     ["e","3H50TIC","Hatz","aurora-generators",2012,101,"A","Hatz 3H50TIC"],
     ["e","4H50TIC","Hatz","aurora-generators",2007,101,"A","Hatz 4H50TIC"],
-    ["e","LT420","Honda","victory-generator",119,137,"A","| Honda or LT420 | Honda or LT420 |"],
     ["e","D48-EH4","Huafeng","power-hf",110,106,"B","| D48-EH4 |"],
     ["e","DC48-EH10","Huafeng","power-hf",110,106,"B","| DC48-EH10 |"],
     ["e","DC48-EH2","Huafeng","power-hf",110,106,"B","| DC48-EH2"],
@@ -5865,8 +5868,6 @@
     ["a","GRM400-550","Shangyan","shangyan-jiangsu",101,68,"B","| GRM400-550"],
     ["a","GRM400-600","Shangyan","shangyan-jiangsu",101,69,"B","| GRM400-600"],
     ["a","GRM400-728","Shangyan","shangyan-jiangsu",101,70,"B","| GRM400-728"],
-    ["a","184J","Stamford","plus-power",3001,144,"A","Stamford S1L2-R1/SURIRELLA 184J"],
-    ["a","274K","Stamford","plus-power",2014,141,"A","Stamford/SURIRELLA 274K"],
     ["a","734D","Stamford","younes-bros",108,123,"A","Stamford 734D"],
     ["a","HCI444D1","Stamford","fdk-energy",3002,93,"A","| Stamford HC.I444D1 |"],
     ["a","HCI444FS1","Stamford","shanhua",1032,75,"A",["| 制造商 | 无锡斯坦福","| HCI444FS1"]],

@@ -40,8 +40,11 @@ const hasMake = (text, kind, name) => {
 const MAKER_ROLE = { e: "engine_maker", a: "alternator_maker" };
 const OWN = [["comler-power", "康姆勒"], ["kingway-power", "Kingway"], ["voltgent", "RAYWIN"]];
 
-test("danh sách: 622 mục, mức A / B, mỗi model một mục", () => {
-  assert.equal(L.length, 622);
+test("danh sách: 619 mục, mức A / B, mỗi model một mục", () => {
+  assert.equal(L.length, 619);
+  // câu trích nêu lựa chọn / hãng thứ hai ("Honda or LT420", "Stamford/SURIRELLA 274K") không phải căn cứ hãng
+  const alt = L.filter((r) => [].concat(r[7]).some((q) => /\bor\b|或|\/\s*SURIRELLA/i.test(q)));
+  assert.deepEqual(alt.map((r) => r[1]), []);
   assert.ok(L.every((r) => (r[0] === "e" || r[0] === "a") && (r[6] === "A" || r[6] === "B")));
   const keys = L.map((r) => `${r[0]}|${C.keyOf(r[1])}`);
   assert.equal(new Set(keys).size, keys.length);
