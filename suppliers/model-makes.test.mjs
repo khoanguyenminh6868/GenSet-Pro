@@ -112,6 +112,9 @@ test("nhãn riêng: COMLER… hiện '康姆勒 (nhãn riêng của NCC)', khôn
   assert.equal(e.makes[0].own, true);
   assert.equal(C.originOf(e), null);
   assert.deepEqual(C.brandOf(e), []);
+  // nhóm G7 / G20 y như khi chưa có hãng (RAYWIN 3M18TG7/5: mẫu mã Mitsubishi của FOREIGN_MODEL vẫn quyết)
+  const r = find("e", "3M18TG7/5");
+  for (const g of ["g7", "g20", "g7eu"]) assert.equal(C.groupOf(r, g), C.groupOf({ ...r, makes: [] }, g), g);
   assert.equal(find("e", "3D11G3/A").make, "RAYWIN (nhãn riêng của NCC)");
 });
 

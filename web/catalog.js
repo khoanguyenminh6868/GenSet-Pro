@@ -6530,7 +6530,7 @@
   // A Chinese make the sources name is a licence build ("6M33D670E200 | WEICHAI (China)", a Baudouin design): not of the
   // group, as config-prompt.md says ("kể cả loại sản xuất theo giấy phép"); for Xuất xứ Trung Quốc it stays foreign.
   const cnMade = (names) => names.some((n) => !FOREIGN_ENGINE.has(n));
-  const groupOf = (e, g) => { const names = (e.makes || []).map((m) => m.name); return !cnMade(names) && engineCountries(names, e.model).some((c) => COUNTRY_GROUP[g].includes(c)); };
+  const groupOf = (e, g) => { const names = (e.makes || []).filter((m) => m.origin !== false).map((m) => m.name); return !cnMade(names) && engineCountries(names, e.model).some((c) => COUNTRY_GROUP[g].includes(c)); };
   const groupIn = (text, model, g) => engineCountries(brandIn(String(text || ""), ENGINE_BRANDS), model).some((c) => COUNTRY_GROUP[g].includes(c));
 
   // Thương hiệu and Nơi sản xuất of a catalog entry, apart (Khoa, 2026-11-16: "nên phân biệt rõ thương hiệu và nơi sản
