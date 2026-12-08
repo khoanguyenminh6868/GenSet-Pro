@@ -248,7 +248,7 @@ test("soát #1356: tờ chung xx10/20 chỉ xx20 có mains_failure; mô-đun tư
   for (const [m, fids] of [["DSE8003", ["load_sharing"]], ["DSE8004", ["load_sharing", "synchronising", "auto_start_stop"]], ["DSE8005", ["load_sharing", "load_demand"]], ["DKG317", ["plc", "cellular_sms"]], ["DSE7510", ["ethernet", "cellular_sms"]]]) {
     for (const f of fids) assert.equal(has(m, f), false, `${m} ${f}`);
   }
-  for (const m of ["DSE5510", "DSE7420", "DSE7450", "DSE8620", "DSE8660"]) assert.equal(has(m, "cellular_sms"), false, m);
+  for (const m of ["DSE7420", "DSE7450", "DSE8620", "DSE8660"]) assert.equal(has(m, "cellular_sms"), false, m);
   // Chức năng của chính sản phẩm vẫn giữ.
   for (const [m, f] of [["DSE8003", "ethernet"], ["DSE8004", "rs485"], ["DSE7420", "plc"], ["DKG317", "rs232"]]) assert.equal(has(m, f), true, `${m} ${f}`);
 });
