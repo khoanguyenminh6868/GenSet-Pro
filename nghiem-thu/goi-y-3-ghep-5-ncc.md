@@ -1,3 +1,5 @@
+> THAY BẰNG `goi-y-8-cau-hinh.md` (Khoa 08/12 sửa yêu cầu: 8 cấu hình đúng nhất, NCC sẵn có hoặc ghép). Tệp này chỉ để tham khảo.
+
 # Đặc tả: Gợi ý cấu hình = 3 cấu hình ghép đúng nhất + 5 cấu hình NCC gần đúng nhất (08/12/2026, CHƯA viết code)
 
 **KẾT LUẬN**
@@ -28,7 +30,7 @@
 7. Khối lượng / kích thước / độ ồn tổ máy của cấu hình ghép → **không tính, ghi "cần NCC xác nhận"** (không có trường khối lượng động cơ, Khoa 30/11).
 8. Trần hãng cho 3 ghép → **3 động cơ khác nhau, tối đa 2 cùng hãng; trần hãng hiện hành chỉ áp cho 5 NCC**.
 
-Số liệu đo: `goi-y-3-ghep-5-ncc.tsv` (mỗi cấu hình một dòng). Script đo ngoài git (scratchpad phiên), mô tả ở mục 2.
+Số liệu đo: `goi-y-8-cau-hinh.tsv` (mỗi cấu hình một dòng). Script đo ngoài git (scratchpad phiên), mô tả ở mục 2.
 
 ---
 
