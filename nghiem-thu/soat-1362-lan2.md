@@ -8,13 +8,8 @@
     TAL-A473-C/ ECO40 3S4B".
   - `composeConfigs` chỉ xét `u.line` + `u.other` của `engineUses`, không xét `u.lines` (các dòng của bảng một model). Vì vậy prep
     không thấy cặp này.
-  - 6 ca:
-    - IB2600592658 G1 QSZ13-G3 + S5L1D-D4 [2001, 2002];
-    - IB2600595853 G1 QSZ13-G3 + S5L1D-D4 [2001, 2002];
-    - IB2600592684 500 kVA G1 QSZ13-G3 + LSA 47.2 m7 [2001, 2002];
-    - IB2600581294 G1 KTA19-G3A + LSA 47.2 m7 [2460, 2496];
-    - IB2600586587 G1 6BTAA5.9-G12 + LSA 44.3 L12 [2534];
-    - IB2600601829 15 kVA G7 S4L2 + ECP28 2S4 C [2261].
+  - 6 ca: 592658 G1, 595853 G1, 592684-500 G1 (QSZ13-G3, depco [2001/2002]); 581294 G1 [2460/2496]; 586587 G1 [2534];
+    601829-15 G7 [2261]. Chi tiết mục 2 + tsv.
   - Theo luật Q1(a) của chính PR ("mọi dòng của động cơ trong cả danh mục"), 6 cấu hình này không được thành ghép. Nhãn "chưa NCC nào
     chào trọn bộ" đang sai.
   - Sửa: `allRows` gồm cả chữ của `u.lines` (dòng bảng một model). Thêm test kiểu depco.
@@ -22,24 +17,18 @@
   - IB2600592684 30 kVA: mức ≥ 30 kVA. Ghép KAL184E3 (31 kVA @400 V) / TAL-A42-C (30), ước 7 → 2. Trước đó: LSA 47.2 M7 500 kVA.
   - IB2600594596 300 kVA: HCI444D / TAL-A46-F, 300 kVA @400 V.
   - Các lượt nhiều cỡ khác (592684-500, 594596-400, 601829 ×2, 604739 ×2) giữ nguyên.
-- **L3 ĐẠT:** cờ tắt thì prompt.md giống main từng byte (25 / 25). `config-prompt.md` y main.
-- **L4 ĐẠT:** 49 / 49 đầu phát có kVA ở điện áp HSMT nêu, đúng tần số (tự đọc bảng định mức). Ca HCI634G không còn.
-- **L6 ĐẠT:** agent bỏ sót → problem "Gx … code dựng, agent không đưa vào kết quả nên chưa chấm" (có test).
+- **L3, L4, L6 ĐẠT:** cờ tắt prompt.md giống main 25 / 25; 49 / 49 đầu phát có kVA ở Hz + điện áp HSMT (HCI634G hết); agent bỏ sót →
+  problem "Gx … chưa chấm" (có test).
 - **Cờ tắt:**
   - check + rankConfigs 24 / 24 lượt giống từng byte;
   - prep 25 / 25 lượt: chỉ khác input*.md (đường dẫn repo) và catalog.md / catalog-1.md ở ĐÚNG 2 lượt tác giả nêu;
   - phần khác nằm gọn trong mục "Đầu phát theo datasheet hãng", với mức kVA = cỡ (500 → 30, 400 → 300) và danh sách tờ hãng theo
     mức đó. Đây là thay đổi duy nhất.
-- **Cờ bật (soát TỪNG cấu hình, 49 cấu hình / 25 lượt, prep thật):**
-  - 0 / 49 đầu phát trên cùng MỘT dòng bảng với động cơ: phiên soát dò mọi dòng `specTables` của 436 NCC, độc lập với mã PR;
-  - 0 nguồn sai; số ghép đúng luật động;
-  - danh sách cấu hình giống bảng tác giả.
-- **4 đề xuất điều phối đã duyệt:**
-  - NCC của cấu hình chỉ gồm NCC có dòng động cơ: không thấy ca sai; đầu phát vẫn có nguồn `src` của NCC chào.
-  - So chữ dồn: chỉ loại thừa, không làm sai kết quả. Nhưng nên dùng cách so này cho cả `u.lines` (L2b).
-  - N1 / N2 để PR 2: hiện còn 7 cấu hình IB2600601829 dùng InteliLite 4 AMF20 theo bậc khác hãng; không sai nguồn.
-- **Test và CI:** test 2.445 / 2.445, verify 0 lỗi, CI xanh. Gộp thử main a2d26988 sạch, test liên quan 40 / 40.
-- Danh sách: `soat-1362-lan2.tsv`.
+- **Cờ bật (TỪNG cấu hình, 49 / 25 lượt):** 0 / 49 đầu phát cùng MỘT dòng bảng với động cơ (dò mọi `specTables` của 436 NCC, độc
+  lập mã PR); 0 nguồn sai; số ghép đúng luật động; danh sách giống bảng tác giả.
+- **Đề xuất điều phối đã duyệt:** NCC cấu hình = NCC có dòng động cơ: không ca sai. So chữ dồn: chỉ loại thừa, không sai (dùng cả cho
+  `u.lines`, L2b). N1 / N2 để PR 2 (7 cấu hình 601829 vẫn InteliLite theo bậc khác hãng; không sai nguồn).
+- **Test / CI:** 2.445 / 2.445, verify 0 lỗi, CI xanh; gộp main a2d26988 sạch (40 / 40). Danh sách: `soat-1362-lan2.tsv`.
 
 ---
 
