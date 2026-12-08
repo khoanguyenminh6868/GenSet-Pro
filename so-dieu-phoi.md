@@ -23,7 +23,8 @@ PR mở / phiên đang chạy:
 - Phiên MÁY `session_011tAj4RimNHm6qYPFjuBBpH` (to-hang-0812), chuỗi nạp tờ hãng:
   - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30 (18:14Z báo còn ~50 phút; 19:35Z chưa xong, đã nhắn hỏi + gộp main mới nếu xung đột).
   - Đo xong: giao SOÁT GỘP #1365 + #1367 (lô 3), kiểm cả weichai.com.vn = đại lý, rồi merge.
-  - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu).
+  - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu). Đã có commit cục bộ c866f316 (wt-to-hang-0812-lo4); phiên báo "số động cơ được bù công suất: 0" — khác ước "tối đa 221", hỏi lại khi mở PR.
+  - 20:19Z: #1365 eddd469c đo xong (top 30 40 lượt đổi, 0 hạng 1); #1367 đang đo, xong gộp #1365 vào rồi giao soát gộp.
 - #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
   - Khoa chốt khoá 长松 theo changsong và giữ 6 hãng ghi tỉnh / bang.
   - XONG: #1369 merge c2cabda6, #1377 merge 89e0f791 (điều phối soát nhẹ MAKE_ORIGIN 22 tên, CI xanh). Phiên đã đóng. → chuyển sang sổ đã khép.
@@ -33,7 +34,7 @@ PR mở / phiên đang chạy:
   - PR 3b xong → soát độc lập → merge. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
 - #1378 bộ đọc tờ hãng HTML: XONG, merge aa18613a (soat-1378.md ĐẠT; mô tả ghi +102 fact, đúng là +80). Hai phiên đã đóng. Hoãn: HD Hyundai 6 trang, MHI 4 trang → nạp sau #1365 / #1367.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
-  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (19:31Z): 300 / 2.460, đang chạy.
+  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (20:19Z): 315 / 2.460. HẾT HẠN MỨC MỌI MODEL gemini tới ~14/12 (script tự chờ 478.863 giây, để yên; đừng chạy lại).
   - Chạy nền bằng `Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`. Script dừng thì chạy lại.
   - Xong → giao kiểm như lô 4 (nghiem-thu/kiem-agy-lo4.md).
 
