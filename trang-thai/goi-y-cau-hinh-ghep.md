@@ -5,3 +5,4 @@
 - Báo cáo: nghiem-thu/goi-y-cau-hinh-ghep.md (+ .tsv, script trong nghiem-thu/goi-y-cau-hinh-ghep/).
 - 08:45Z điều phối: đồng ý cả 3 đề xuất; đang soát lại 29067a80; chạy thử agent để sau PR 2 (trước khi bật cờ). CI 29067a80 xanh. Chờ: kết quả soát, đạt thì điều phối merge rồi giao PR 2.
 - Bị chặn: send_message về điều phối bị từ chối (phiên cloud → phiên máy Khoa) → báo qua tệp này.
+- 10:40Z: sửa L2b (soát lần 2): loại đầu phát có trên tờ một tổ máy của chính động cơ (u.lines). Đầu 61f2afd6, test 2445/2445 (thêm ca kiểu depco). 6 ca soát nêu (592658, 595853, 592684-500, 581294, 586587 G1, 601829-15 G7): 0 / 27 cấu hình của 6 lượt còn đầu phát trên dòng / tờ của chính động cơ (same-row.mjs xét cả u.lines). Chỉ sửa trong composeConfigs (cờ bật) → cờ tắt y main như lần trước.

@@ -1,7 +1,7 @@
 # Gợi ý cấu hình ghép — PR 1: prep dựng cấu hình ghép (08/12/2026, PR nháp #1362, sửa sau soát)
 
 **KẾT LUẬN**
-- PR nháp #1362 (nhánh `claude/goi-y-cau-hinh-ghep`, đầu **29067a80**, từ main 5c1d9f12). CHƯA merge. Đã sửa theo `soat-1362.md`.
+- PR nháp #1362 (nhánh `claude/goi-y-cau-hinh-ghep`, đầu **61f2afd6** (L2b sau soát lần 2: xét cả tờ một tổ máy `u.lines`; 6 ca soát nêu nay 0 / 27 cấu hình của 6 lượt), từ main 5c1d9f12). CHƯA merge. Đã sửa theo `soat-1362.md`.
 - Sửa:
   - L1 gói nhiều cỡ lấy mức đầu phát theo `cap` của cỡ (cả danh sách tờ hãng của prep);
   - L2 theo Q1(a): không dùng đầu phát có trên MỘT dòng bất kỳ của chính động cơ (cả danh mục: dòng bị loại, NCC ngoài nhóm);

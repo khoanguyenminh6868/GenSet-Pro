@@ -10,7 +10,7 @@ for (const x of JSON.parse(fs.readFileSync(file, "utf8"))) for (const c of x.con
   n++;
   const em = c.engine.replace(/ \(.*$/, ""), am = c.alternator.replace(/ \[.*$/, "");
   const e = (built.engines || []).find((y) => y.key === C.keyOf(em));
-  const rows = (e?.uses || []).filter((u) => sq([u.line, u.other].join(" ")).includes(sq(am)));
+  const rows = (e?.uses || []).filter((u) => sq([u.line, u.other, ...(u.lines?.rows || [])].join(" ")).includes(sq(am)));
   if (rows.length) hit.push(`${x.key} ${x.size} ${c.id} ${em} + ${am}: ${rows.slice(0, 2).map((u) => `${u.supplierId}[${u.n}]`).join(", ")}`);
 }
 console.log(`${n} cấu hình, ${hit.length} có đầu phát trên một dòng của chính động cơ`); for (const h of hit) console.log(" ", h);
