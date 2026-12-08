@@ -9,12 +9,13 @@ Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-ph
 main = 1a9e2a53 (#1337 bộ nhớ, #1339 chấm số NCC khác; trước: #1347, #1346, #1343, #1340, #1345, #1338, #1342, #1333, #1329, #1330, #1336). CI + test-web trên f3facece XANH; publish f3facece thành công. update-bot máy 1a9e2a53 xong; bot KHÔNG chạy (tác vụ Ready, không tự bật). Không còn PR mở. Hạn mức TUẦN của Claude gần chạm.
 
 VIỆC MỞ:
-- Trước khi bật GENBID_STD_CTL (soat-1346.md): sửa N1 (ngân sách chờ BĐK), N2 (sandbox chưa truyền GENBID_STD_CTL); deploy web + đăng lại dấu. Chờ hạn mức / Khoa.
+- 00:28Z giao phiên cloud `session_011tAj4QRH8BSDt48xsaZPew` (Khoa ok bật GENBID_STD_CTL): sửa N1–N3 (soat-1346.md) + mặc định BẬT, PR nháp; sau merge: deploy web / biến Vercel nếu phiên báo cần + đăng lại dấu.
+- 00:25Z nhắn thêm: green-power phiên `…NDV9wATQvgiWDviEb` làm câu 3 (dropspec DP158CC/CD, DP086CB) + câu 6 (58 chỗ); B4 phiên `…QpjmQ75JbUvkarTuz` làm thêm câu 1 (6 ý động cơ).
 - Codex datasheet XONG 510 (08/12 ~00:00Z): 207 tờ (BĐK 44, đầu phát 30, động cơ 133), 303 không có (125 chỉ có trang bên bán); Firecrawl 93 / 400; chặn: comap-control.com 401, cummins.com 403. TONG-KET.txt trong genbid-work\codex\datasheet-2026-12-08.
 - 00:09Z giao phiên TRÊN MÁY session_011tAj4RimNHm6qYPFjuBBpH (sonnet): kiểm từng tờ → nghiem-thu/to-hang-0812.tsv, nạp cn/ cho hãng đã có hồ sơ, đo top 30, PR nháp. Xong → soát độc lập (Opus) theo khuôn.
 - 00:12Z nhắn phiên kiểm tờ: Khoa cho tạo hồ sơ hãng → PR 2 riêng sau PR 1.
 - 00:17Z giao 3 phiên cloud (sonnet, PR nháp → soát Opus): B4 câu 2 a–d `session_011tAj4QpjmQ75JbUvkarTuz`; xếp hạng "cần xác nhận NCC khác" = chưa rõ `session_011tAj4SPxoN3mR6F9qXN1jj`; green-power cc + 19 ô trống #1343 `session_011tAj4NDV9wATQvgiWDviEb`.
-- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: mọi PR đã merge; KHÔNG đóng (Khoa trực tiếp).
+- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: Khoa 08/12 GIAO cho điều phối. Mọi PR đã merge; còn câu "agent nhỏ Tìm NCC chấm lại 21 mục tổ máy bản sao BĐK NCC chào" — đã hỏi phiên giải thích, trình Khoa; xong thì đóng.
 Lịch dò: send_later 90 phút (ít việc chạy).
 
 ## VIỆC MỞ KHÁC
@@ -31,14 +32,11 @@ Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc cò
 
 Khoa chốt 08/12 sáng (đã ghi bộ nhớ): (1) CHO tạo hồ sơ hãng chưa có trong cn/; (2) ok dropspec 5 động cơ green-power theo tờ hãng; (4) green-power 33 tờ dung tích không đơn vị → NGOẠI LỆ "cc"; (5) ok giữ 1 bản / tổ máy (ST trước); (7) ok: "cần xác nhận theo NCC khác" khi xếp hạng tính như "chưa rõ"; (8B) ok (đã có trong #1338); (9 câu 2 a–d) ok thêm tên chuẩn: bảo dưỡng, hở mạch cảm biến, máy cắt đóng / mở không thành, ECU + mất tín hiệu tốc độ; (10) Khoa tự bấm Gợi ý lại IB2600601829 sau.
 
+Khoa chốt 08/12 lần 2: (3) dropspec xi lanh / dung tích green-power DP158CC/CD + DP086CB, chưa fixspec; (6) mã động cơ theo tờ riêng, xi lanh / dung tích theo tờ hãng (không có → trống), công suất theo tờ riêng; (8A) giữ như đề xuất; (9 câu 1) thêm 6 ý động cơ; (11) KHÔNG bật bot máy — Khoa dùng sandbox; (12) ok bật GENBID_STD_CTL.
+
 Còn chờ Khoa:
-- (3) DP158CC / DP158CD và DP086CB: tra 08/12 — tóm tắt tờ HCE brochure 2025 (bản trên kho bên thứ ba, chưa đọc được bản gốc; trang hãng 403): DP158CC/CD = V8 15,1 L 128×147 (khớp aosif); 10 xi lanh 18.273 cc là số DP180LA/LB (green-power nhầm dòng); DP086CB = 6 xi lanh 7,5 L. Đề xuất: dropspec số xi lanh / dung tích green-power của DP158CC/CD và DP086CB, chưa fixspec tới khi có tờ hãng gốc.
-- (6) 58 chỗ bảng tổng ≠ tờ riêng (nghiem-thu/gp-cgm-datasheet.tsv): đã liệt kê chi tiết cho Khoa 08/12, chờ chốt.
-- (8A) việc C câu A (ctl-hsmt-c.md): Khoa hỏi giải thích thêm — đã giải thích 08/12, chờ chốt.
-- (9 câu 1) thêm 6 ý động cơ vào màn Thông số BĐK: Khoa hỏi vì sao — đã giải thích 08/12, chờ chốt.
-- Bot máy KHOAMINIPC đang tắt (không rõ ai tắt, đã update lên 1a9e2a53): bật lại không?
-- Bật GENBID_STD_CTL sau khi sửa N1 / N2?
-- Codex review 336 mục (01/12): vẫn chờ Khoa.
+- Phiên điều tra: agent nhỏ Tìm NCC chấm lại 21 mục bản sao BĐK NCC chào? (chờ phiên giải thích)
+- Codex review 336 mục (01/12).
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
