@@ -19,6 +19,8 @@ VIỆC MỞ:
 - 00:46Z giao phiên ĐẶC TẢ (opus, không code) `session_011tAj4NHMZwqpDywKvbjLwh`, đã nhắn ý mới → nghiem-thu/goi-y-8-cau-hinh.md + câu cần Khoa.
 Lịch dò: send_later 90 phút (ít việc chạy).
 
+01:00Z: PR nháp #1349 (xếp hạng; đã nhắn đo top 30 + test không heredoc), #1351 (bật GENBID_STD_CTL), #1353 (B4 11 tên), #1355 (green-power cc + 17 ô). Soát #1351 + #1353: `session_011tAj4R2g7ERQKXLc9PaYpD` (opus) → nghiem-thu/soat-1351-1353.md. Phiên kiểm tờ hãng (máy) còn chạy.
+
 ## VIỆC MỞ KHÁC
 
 - (01/12, chờ Khoa) Codex review toàn mã (336 mục: High 98 / Medium 171 / Low 67): kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC); chờ Khoa bảo "sửa" + 4 câu ở mục 5.
