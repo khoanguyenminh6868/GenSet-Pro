@@ -15,7 +15,7 @@
 - [Giá gợi ý](bidprice-suggest.md) — chọn gói tương tự, báo giá / giá vốn, số liệu thị trường, điều đã thử không hiệu quả
 - [Vận hành bot](bot-ops.md) — sửa genbid-hsmt xong Backup + PR + restart task; chỉ bật/tắt qua tác vụ; thử ở genbid-test; API key
 - [Bot dự phòng Vercel Sandbox](vercel-sandbox.md) — chạy theo nhu cầu khi máy Windows tắt; được mở sandbox đọc log không hỏi (01/12)
-- [Repo private, CI tiết kiệm phút](repo-public-khong-hoi.md) — PRIVATE từ 07/12/2026; CI chỉ chạy trên PR; job bị từ chối → nghi hết phút
+- [Repo public / private, CI tiết kiệm phút](repo-public-khong-hoi.md) — PUBLIC lại từ 08/12/2026 (Actions vượt 100 %); đổi chỉ khi Khoa bảo; CI chỉ chạy trên PR
 - [Công ty của Khoa](company-thao-nguyen.md) — Thảo Nguyên, MST 4101623015 (vn4101623015 trên muasamcong)
 - [Phân tích: bỏ cảnh báo thủ tục](phan-tich-bo-canh-bao.md) — không cảnh báo đóng thầu, bảo đảm dự thầu, hiệu lực E-HSDT
 - [Không dùng bản artifact](no-artifact-version.md) — chỉ web Vercel + bot Windows, bỏ qua nhánh claude.ai
