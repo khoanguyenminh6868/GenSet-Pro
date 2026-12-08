@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1001,
+  "url": "https://engine.kubota.com/products/detail?id=24&ln=en",
+  "title": "Datasheet: D1105-E4B | Product Search | Kubota Engine Site",
+  "from": "https://engine.kubota.com/products/detail?id=24&ln=en",
+  "header": [],
+  "rows": [
+   "| Emission Regulation | EPA/CARB Tier 4 (NRTC/NTE test mode) + EU Stage V + India BS V",
+   "| Cylinders | 3",
+   "| Bore and Stroke mm (in) | 78.0 x 78.4 (3.07 x 3.09)",
+   "| Aspiration | Naturally aspirated",
+   "| Rated Output / Speed *1 kW (HP) / rpm | 18.5 (24.8) / 3000",
+   "| Fuel System | In-line pump",
+   "| Dry Weight kg (lb) | 93 (205)"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://engine.kubota.com/products/detail?ln=en&id=14",
+  "title": "Datasheet: D905-E2B | Product Search | Kubota Engine Site",
+  "from": "https://engine.kubota.com/products/detail?ln=en&id=14",
+  "header": [],
+  "rows": [
+   "| Emission Regulation | EPA/CARB Tier 2 level",
+   "| Cylinders | 3",
+   "| Bore and Stroke mm (in) | 72.0 x 73.6 (2.83 x 2.90)",
+   "| Aspiration | Naturally aspirated",
+   "| Rated Output / Speed *1 kW (HP) / rpm | 15.5 (20.8) / 3000",
+   "| Fuel System | In-line pump",
+   "| Dry Weight kg (lb) | 93 (205)"
+  ]
+ }
+]
