@@ -290,6 +290,12 @@
     // (S8-1, điều phối 22/11/2026) cc / ccm / ml viết liền sau số ("2156ml", "2156ccm") cũng nhận; theo sau bởi "/" ("cm3/min",
     // "cc/rev") là lưu lượng / thể tích mỗi vòng, không phải dung tích: không nhận.
     r.unit = u(V) || u(L) || u(H);
+    // Nhãn hai đơn vị "litres (in3)" / "L (cu in)" (soát #1365 N2): số ngoài ngoặc là LÍT như nguồn ghi, số trong ngoặc là inch khối.
+    // Không có luật này thì chữ "in3" của nhãn thắng: "9.3" bị đổi như 9,3 in³. Ô "9.3 (567.5)" lấy số đầu, không quy đổi.
+    if (/(?<![a-z])(?:l|lit(?:re|er)s?)\s*\(\s*(?:cu\.?\s*in\.?|in\s*3)\s*\)/i.test(L) && !/in3|cu\.?\s*in|cc|cm3|ml/i.test(V)) {
+      const two = V.trim().match(/^(\d{1,3}(?:\.\d+)?)\s*(?:\(\s*\d{2,5}(?:\.\d+)?\s*\))?$/);
+      if (two) { r.unit = "L"; r.num = Number(two[1]); return r; }
+    }
     // "cm³" / "in³" thành "cm3" / "in3" sau NFKC: số mũ 3 không phải số thứ hai của ô (S8-1; 0 ô như vậy trong cn/ 22/11/2026).
     const f = figures(V.replace(/(cm|in|dm)\s*3(?![\d.,])/gi, "$1"));
     // Khoa's decision 14/11/2026 ("displacement nên default đơn vị là L hoặc cm³ (cc)"): the ONE exception to "never
