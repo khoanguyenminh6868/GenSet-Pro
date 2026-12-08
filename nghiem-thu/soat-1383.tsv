@@ -1,0 +1,212 @@
+muc	luot_hoac_model	nguon	khoa	gia_tri	dong_nguon_hoac_ly_do
+fact	alternator:N250G4	stamford-avk-china#1089	bearing	"Single Bearing"	| Bearing | Single Bearing
+fact	alternator:N250G4	stamford-avk-china#1089	excit	"Brushless, Self-Excited"	| Excitation System | Brushless, Self-Excited
+fact	alternator:N250G4	stamford-avk-china#1089	insul	"Class H"	| Insulation System | Class H
+fact	alternator:N250G4	stamford-avk-china#1089	overspeed	"2250RPM"	| Overspeed | 2250RPM
+fact	alternator:N250G4	stamford-avk-china#1089	poles	"4"	| Number of Poles | 4
+fact	alternator:N250G4	stamford-avk-china#1089	thd	"No Load < 2.5%; Non-Distorting Balanced Linear Load"	| Total Harmonic Distortion (THD) | No Load < 2.5%; Non-Distorting Balanced Linear Load
+fact	alternator:N250G4	stamford-avk-china#1089	vreg	"± 1%"	| Voltage Regulation | ± 1%
+fact	engine:1706AE93TAG2	perkins#1066	asp	"Turbocharged aftercooled"	| Aspiration | Turbocharged aftercooled
+fact	engine:1706AE93TAG2	perkins#1066	bore	"115 x 149 (4.5 x 5.9)"	| Bore and stroke, mm (in) | 115 x 149 (4.5 x 5.9)
+fact	engine:1706AE93TAG2	perkins#1066	compr	"16.5:1"	| Compression ratio | 16.5:1
+fact	engine:1706AE93TAG2	perkins#1066	cooling	"Liquid"	| Cooling system | Liquid
+fact	engine:1706AE93TAG2	perkins#1066	oil	"26-30 (6.9-7.9)"	| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)
+fact	engine:2206AE13TAG5	perkins#1067	bore	"130 x 157 mm"	| Bore and stroke | 130 x 157 mm | 5.1 x 6.1 in
+fact	engine:2206AE13TAG5	perkins#1067	compr	"16.3:1"	| Compression ratio | 16.3:1
+fact	engine:2206AE13TAG5	perkins#1067	cooling	"Water-cooled"	| Cooling system | Water-cooled
+fact	engine:2206AE13TAG5	perkins#1067	disp	"12.5 litres"	| Displacement | 12.5 litres | 763 in3
+fact	engine:2206AE13TAG5	perkins#1067	engType	"4 stroke"	| Cycle | 4 stroke
+fact	engine:2206AE13TAG5	perkins#1067	oil	"40 litres"	| Total lubricating capacity | 40 litres | 10.5 US gal
+fact	engine:2206AE13TAG6	perkins#1065	bore	"130 x 157 mm"	| Bore and stroke | 130 x 157 mm | 5.1 x 6.1 in
+fact	engine:2206AE13TAG6	perkins#1065	compr	"16.3:1"	| Compression ratio | 16.3:1
+fact	engine:2206AE13TAG6	perkins#1065	cooling	"Water-cooled"	| Cooling system | Water-cooled
+fact	engine:2206AE13TAG6	perkins#1065	disp	"12.5 litres"	| Displacement | 12.5 litres | 763 in3
+fact	engine:2206AE13TAG6	perkins#1065	engType	"4 stroke"	| Cycle | 4 stroke
+fact	engine:2206AE13TAG6	perkins#1065	oil	"40 litres"	| Total lubricating capacity | 40 litres | 10.5 US gal
+fact	engine:2506DE15TAG2	perkins#1069	bore	"137 x 171 mm"	| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in
+fact	engine:2506DE15TAG2	perkins#1069	compr	"16:1"	| Compression ratio | 16:1
+fact	engine:2506DE15TAG2	perkins#1069	cooling	"Water-cooled"	| Cooling system | Water-cooled
+fact	engine:2506DE15TAG2	perkins#1069	disp	"15.2 litres"	| Displacement | 15.2 litres | 927.5 in3
+fact	engine:2506DE15TAG2	perkins#1069	engType	"4 stroke"	| Cycle | 4 stroke
+fact	engine:2506DE15TAG2	perkins#1069	oil	"62 litres"	| Total lubricating capacity | 62 litres | 16.4 US gal
+fact	engine:DP086CE	hd-hyundai-infracore#1010	cooling	"Fresh water forced circulation"	| Cooling method | Fresh water forced circulation
+fact	engine:DP086CE	hd-hyundai-infracore#1010	elecv	"24V"	| Starting voltage | 24V
+fact	engine:DP086CE	hd-hyundai-infracore#1010	fuelsys	"Common rail, Direct injection controlled by ECU"	| Fuel system | Common rail, Direct injection controlled by ECU
+fact	engine:DP086CE	hd-hyundai-infracore#1010	oil	"Max. 35 liters , Min. 18 liters"	| Lube oil capacity (l) | Max. 35 liters , Min. 18 liters
+fact	engine:DP126CAK	hd-hyundai-infracore#1011	cooling	"Fresh water forced circulation"	| Cooling method | Fresh water forced circulation
+fact	engine:DP126CAK	hd-hyundai-infracore#1011	elecv	"24V"	| Starting voltage | 24V
+fact	engine:DP126CAK	hd-hyundai-infracore#1011	fuelsys	"Common rail, Direct injection controlled by ECU"	| Fuel system | Common rail, Direct injection controlled by ECU
+fact	engine:DP126CAK	hd-hyundai-infracore#1011	oil	"Max. 44 liters , Min. 20 liters"	| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters
+fact	engine:DP126CBK	hd-hyundai-infracore#1012	cooling	"Fresh water forced circulation"	| Cooling method | Fresh water forced circulation
+fact	engine:DP126CBK	hd-hyundai-infracore#1012	elecv	"24V"	| Starting voltage | 24V
+fact	engine:DP126CBK	hd-hyundai-infracore#1012	fuelsys	"Common rail, Direct injection controlled by ECU"	| Fuel system | Common rail, Direct injection controlled by ECU
+fact	engine:DP126CBK	hd-hyundai-infracore#1012	oil	"Max. 44 liters , Min. 20 liters"	| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters
+fact	engine:QSB7G5	cummins-engines#1006	fuelsys	"Direct injection"	| Fuel system | Direct injection
+fact	engine:QSB7G5	cummins-engines#1006	oil	"18.9"	| Lube oil capacity (l) | 18.9
+fact	engine:QSK60G6	cummins-engines#1008	bore	"159"	| Bore mm | 159
+fact	engine:QSK60G6	cummins-engines#1008	cyl	"16 cylinder"	| Cylinder block | 16 cylinder
+fact	engine:QSK60G6	cummins-engines#1008	disp	"60.2"	| Displacement litre | 60.2
+fact	engine:QSK60G6	cummins-engines#1008	fuelsys	"Direct Injection Cummins HPI"	| Fuel system | Direct Injection Cummins HPI
+fact	engine:QSK60G6	cummins-engines#1008	oil	"280.1"	| Lube oil capacity (l) | 280.1
+fact	engine:SP344CB	hd-hyundai-infracore#1009	cooling	"Coolant forced circulation by centrifugal"	| Cooling method | Coolant forced circulation by centrifugal
+fact	engine:SP344CB	hd-hyundai-infracore#1009	disp	"3.4"	| Displacement liter | 3.4
+fact	engine:SP344CB	hd-hyundai-infracore#1009	elecv	"12V"	| Starting voltage | 12V
+fact	engine:SP344CB	hd-hyundai-infracore#1009	fuelsys	"Common Rail, Direct Injection Controlled by ECU"	| Fuel system | Common Rail, Direct Injection Controlled by ECU
+fact	engine:SP344CB	hd-hyundai-infracore#1009	oil	"Max. 12.6 liters , Min. 6 liters"	| Lube oil capacity (l) | Max. 12.6 liters , Min. 6 liters
+fact	engine:VTA28G6	cummins-engines#1007	cyl	"12 cylinder"	| Cylinder block | 12 cylinder
+fact	engine:VTA28G6	cummins-engines#1007	fuelsys	"Direct Injection Cummins PT"	| Fuel system | Direct Injection Cummins PT
+fact	engine:VTA28G6	cummins-engines#1007	oil	"83.0"	| Lube oil capacity (l) | 83.0
+bdk	INTELIGEN500	comap#1022	can	true	Load sharing and VAr sharing via CAN
+bdk	INTELIGEN500	comap#1022	can	true	Note: Maximally 5 CAN modules can be connected in the same time.
+bdk	INTELIGEN500	comap#1022	can	true	| IGL-RA15 | CAN remoteannunciator with15LEDs | EM2IGLRABAA
+bdk	INTELIGEN500	comap#1022	can	true	| IGS-PTM | CAN modulewith8binaryinputs,8binaryoutputs,4analoginputsand1analogoutput
+bdk	INTELIGEN500	comap#1022	can	true	| × | 0.5 A BOUT | CAN 1 + CAN 2 | 250 / 50 kbps, isolated, nominal
+bdk	INTELIGEN500	comap#1022	dc_supply	"8-36 VDC"	| Power supply range | 8-36 VDC
+bdk	INTELIGEN500	comap#1022	display	"800 ×480px"	| Resolution | 800 ×480px | Note: *) Ifthedeviceispoweredonabove-30°C
+bdk	INTELIGEN500	comap#1022	ecu_support	true	| Direct communication with ECU | Configurable Modbus (User Modbus)
+bdk	INTELIGEN500	comap#1022	ethernet	true	Integrated Ethernet port
+bdk	INTELIGEN500	comap#1022	ethernet	true	| Ethernet | 10/100 Mbit
+bdk	INTELIGEN500	comap#1022	front_ip	"IP65"	| (front panel) | IP 65
+bdk	INTELIGEN500	comap#1022	languages	"Up to 5 languages in the controller"	| Parallel operation for up to 32 Gen-sets | Up to 5 languages in the controller
+bdk	INTELIGEN500	comap#1022	load_sharing	true	Load sharing and VAr sharing via CAN
+bdk	INTELIGEN500	comap#1022	max_sets	32	| Parallel operation for up to 32 Gen-sets | Up to 5 languages in the controller
+bdk	INTELIGEN500	comap#1022	measure_current	"5A"	| Protection degree | Measurement range | 5A
+bdk	INTELIGEN500	comap#1022	measure_frequency	"40-70 Hz(accuracy0.1 Hz)"	| Frequency range | 40-70 Hz(accuracy0.1 Hz) | R: ±4 % fromvalue for250 Ω-2500 Ω
+bdk	INTELIGEN500	comap#1022	modbus_rtu	true	| Remote control and monitoring | Support of MODBUS RTU/TCP or SNMP v1/v2c
+bdk	INTELIGEN500	comap#1022	modbus_tcp	true	| Remote control and monitoring | Support of MODBUS RTU/TCP or SNMP v1/v2c
+bdk	INTELIGEN500	comap#1022	operating_temp	"-30 °C to +70 °C"	| Rental timers | Operating temperature: -30 °C to +70 °C
+bdk	INTELIGEN500	comap#1022	plc	true	PLC support with PLC Editor and monitor
+bdk	INTELIGEN500	comap#1022	prot_mains_decoupling	true	| ROCOF | 81R
+bdk	INTELIGEN500	comap#1022	prot_mains_decoupling	true	| Vector shift | 78
+bdk	INTELIGEN500	comap#1022	prot_overcurrent	true	| Overcurrent IDMT | 51
+bdk	INTELIGEN500	comap#1022	prot_overcurrent	true	| Overcurrent | 50/50TD
+bdk	INTELIGEN500	comap#1022	prot_reverse_power	true	| Reverse power | 32R
+bdk	INTELIGEN500	comap#1022	protections	"Current unbalance (ANSI 46)"	| Current unbalance | 46
+bdk	INTELIGEN500	comap#1022	protections	"Excitation loss (ANSI 40)"	| Excitation loss | 40
+bdk	INTELIGEN500	comap#1022	protections	"Overcurrent (ANSI 50/50TD)"	| Overcurrent | 50/50TD
+bdk	INTELIGEN500	comap#1022	protections	"Overcurrent IDMT (ANSI 51)"	| Overcurrent IDMT | 51
+bdk	INTELIGEN500	comap#1022	protections	"Overfrequency (ANSI 81O)"	| Overfrequency | 81O
+bdk	INTELIGEN500	comap#1022	protections	"Overload(real power) (ANSI 32P)"	| Overload(real power) | 32P
+bdk	INTELIGEN500	comap#1022	protections	"Overspeed (ANSI 12)"	| Overspeed | 12
+bdk	INTELIGEN500	comap#1022	protections	"Overvoltage (ANSI 59)"	| Overvoltage | 59
+bdk	INTELIGEN500	comap#1022	protections	"ROCOF (ANSI 81R)"	| ROCOF | 81R
+bdk	INTELIGEN500	comap#1022	protections	"Reverse power (ANSI 32R)"	| Reverse power | 32R
+bdk	INTELIGEN500	comap#1022	protections	"Underfrequency (ANSI 81U)"	| Underfrequency | 81U
+bdk	INTELIGEN500	comap#1022	protections	"Underspeed (ANSI 14)"	| Underspeed | 14
+bdk	INTELIGEN500	comap#1022	protections	"Undervoltage (ANSI 27)"	| Undervoltage | 27
+bdk	INTELIGEN500	comap#1022	protections	"Vector shift (ANSI 78)"	| Vector shift | 78
+bdk	INTELIGEN500	comap#1022	protections	"Voltage unbalance (ANSI 47)"	| Voltage unbalance | 47
+bdk	INTELIGEN500	comap#1022	rs485	true	Isolated RS485 port on board for Modbus
+bdk	INTELIGEN500	comap#1022	snmp	true	| Remote control and monitoring | Support of MODBUS RTU/TCP or SNMP v1/v2c
+bdk	INTELIGEN500	comap#1022	synchronising	true	| Comprehensive paralleling Gen-set controller | Active SMS and emails in different languages
+bdk	INTELIGEN500	comap#1022	synchronising	true	| Synchronizing-check | 25
+bdk	INTELIGEN500	comap#1022	usb	true	FW/Configuration with USB key
+bdk	INTELIGEN500	comap#1022	usb	true	Integrated USB Host for uploading/downloading
+bdk	INTELIGEN500	comap#1022	usb	true	Integrated USB for configuration
+top30	IB2200005800#0	dong 		#1 jet-power|DP086CE|TALA46F 573 -> jet-power|DP086CE|TALA46F 581	ra: aosif|DP126CB|@17 | vao: aosif|DP126CAK|@17 | dropped 975->975
+top30	IB2200019427#0	diem 		#1 ade-power|VTA28G6|S6L1DC4 238 -> ade-power|VTA28G6|S6L1DC4 254	ra:  | vao:  | dropped 41->41
+top30	IB2200023019#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|6CTA83G1|UCI274F@7 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 681->681
+top30	IB2200023806#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|DP086LA|UCI274H@9 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 631->631
+top30	IB2200029720#0	diem 		#1 jet-power|DM02VP|TALA42H 547 -> jet-power|DM02VP|TALA42H 547	ra:  | vao:  | dropped 339->339
+top30	IB2200043616#0	dong 		#1 sanq-power|NEF67TM7S500|UCI274H 571 -> sanq-power|NEF67TM7S500|UCI274H 571	ra: sanq-power|6CTAA83G2|UCI274H@19, camda-generator|NT855GA|UCDI274J@30 | vao: sanq-power|QSB7G5|UCI274H@16, stone-power|6CTAA83G2|UCI274G@22 | dropped 631->631
+top30	IB2200067367#0	dong 		#1 fdk-energy|1106A70TAG4|UCI274H 287 -> fdk-energy|1106A70TAG4|UCI274H 287	ra: sanq-power|DP086LA|UCI274H@11 | vao: sanq-power|QSB7G5|UCI274H@4 | dropped 648->648
+top30	IB2200070865#0	thu-tu 		#1 fdk-energy|6CTAA83G2|UCI274H 587 -> fdk-energy|6CTAA83G2|UCI274H 587	ra:  | vao:  | dropped 716->716
+top30	IB2200098082#0	dong 		#1 kaihua-genset|2206CE13TAG3|S4L1DF41 287 -> kaihua-genset|2206CE13TAG3|S4L1DF41 287	ra: uleengen|WP13D440E310|S4L1DG41@30 | vao: uleengen|2206AE13TAG5|HCI444ES@14 | dropped 954->954
+top30	IB2300000816#0	thu-tu HANG1		#1 fdk-energy|QSK23G2|S5L1DH41 587 -> fdk-energy|VTA28G6|S5L1DH41 587	ra:  | vao:  | dropped 643->643
+top30	IB2300010852#0	dong 		#1 sanq-power|D2876LE201|HCI544C 514 -> sanq-power|D2876LE201|HCI544C 514	ra: camda-generator|KTA19G3|HCI544C@30 | vao: uleengen|2206AE13TAG5|HCI444ES@18 | dropped 1411->1411
+top30	IB2300027083#0	diem 		#1 jet-power|DM02VP|TALA42H 747 -> jet-power|DM02VP|TALA42H 747	ra:  | vao:  | dropped 300->300
+top30	IB2300031541#0	thu-tu 		#1 huali-shandong|2506CE15TAG2|HLF400 1587 -> huali-shandong|2506CE15TAG2|HLF400 1587	ra:  | vao:  | dropped 1236->1236
+top30	IB2300054246#0	dong 		#1 kaihua-genset|2206CE13TAG3|S4L1DF41 287 -> kaihua-genset|2206CE13TAG3|S4L1DF41 287	ra: uleengen|WP13D440E310|S4L1DG41@30 | vao: uleengen|2206AE13TAG5|HCI444ES@14 | dropped 933->933
+top30	IB2300083662#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|DP086LA|UCI274H@9 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 631->631
+top30	IB2300147640#0	dong 		#1 fdk-energy|1106A70TAG4|UCI274H 287 -> fdk-energy|1106A70TAG4|UCI274H 287	ra: sanq-power|DP086LA|UCI274H@8, rcg-power|TAD733GE|TALA44M@29, rise-power|NT855GA|@30 | vao: sanq-power|QSB7G5|UCI274H@3, rcg-power|DP086LA|UCDI274J@22, aosif|QSB7G5|@29 | dropped 1285->1285
+top30	IB2300147913#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|6CTAA83G2|UCI274H@5, fdk-energy|6CTAA83G9|UCDI274J@14, longkai-power|6M16G250/5|LSA463S4@27 | vao: sanq-power|QSB7G5|UCI274H@2, fdk-energy|6CTAA83G2|UCI274H@6, ade-power|QSB7G5|UCI274H@18 | dropped 751->751
+top30	IB2300159650#0	dong 		#1 jet-power|DP086CC|TALA46D 657 -> jet-power|DP086CC|TALA46D 657	ra: aosif|DP086CC|@11, aosif|DP126CA|@12 | vao: aosif|DP086CE|@11, aosif|DP086CE|@12 | dropped 1149->1149
+top30	IB2300162912#0	dong 		#1 longkai-power|6M33G825/5|LSA493M65 287 -> longkai-power|6M33G825/5|LSA493M65 287	ra: voltgent|2806AE18TTAG5|LL7224L@30 | vao: sanq-power|VTA28G6|HCI634G@22 | dropped 643->643
+top30	IB2300194512#0	thu-tu 		#1 longkai-power|6M33G825/5|LSA493M65 287 -> longkai-power|6M33G825/5|LSA493M65 287	ra:  | vao:  | dropped 492->492
+top30	IB2300204857#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|DP086LA|UCI274H@9 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 642->642
+top30	IB2300231276#0	dong 		#1 sanq-power|1106A70TAG3|UCI274G 287 -> sanq-power|1106A70TAG3|UCI274G 287	ra: sanq-power|6CTAA83G2|UCI274H@18, wintpower|YC6A245LD21|WT274H@30 | vao: sanq-power|QSB7G5|UCI274H@15, camda-generator|6CTAA83G2|UCI274H@21 | dropped 324->324
+top30	IB2300260615#1	dong 		#1 kaihua-genset|401661TRG2|S7L1DF41 285 -> kaihua-genset|401661TRG2|S7L1DF41 285	ra: stone-power|S16R2PTAW|PI734H@26 | vao: jet-power|QSK60G6|LSA502VL10@22 | dropped 466->466
+top30	IB2300277166#0	dong 		#1 uleengen|6BTAA59G12|UCI274F 287 -> uleengen|6BTAA59G12|UCI274F 287	ra: comappower|YC6A245LD20|@30 | vao: ade-power|QSB7G5|@30 | dropped 1509->1509
+top30	IB2300288169#0	dong 		#1 kaihua-genset|2206CE13TAG3|S4L1DF41 287 -> kaihua-genset|2206CE13TAG3|S4L1DF41 287	ra: rise-power|2206AE13TAG2|@30 | vao: voltgent|2206AE13TAG5|@27 | dropped 2311->2311
+top30	IB2300293753#2	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|DP086LA|UCI274H@9 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 631->631
+top30	IB2300327096#0	diem 		#1 jet-power|DM02VP|TALA42H 547 -> jet-power|DM02VP|TALA42H 547	ra:  | vao:  | dropped 328->328
+top30	IB2300329118#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|6CTA83G1|UCI274F@7 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 681->681
+top30	IB2400032948#1	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|6CTA83G1|UCI274F@7 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 681->681
+top30	IB2400037458#0	dong 		#1 longkai-power|6M33G825/5|LSA493M65 287 -> longkai-power|6M33G825/5|LSA493M65 287	ra: voltgent|2806AE18TTAG5|LL7224L@30 | vao: sanq-power|VTA28G6|HCI634G@22 | dropped 643->643
+top30	IB2400073944#0	thu-tu 		#1 energy-gruppi|4008TAG1A|ECO432S/4 249 -> energy-gruppi|4008TAG1A|ECO432S/4 249	ra:  | vao:  | dropped 25->25
+top30	IB2400202566#0	dong 		#1 longkai-power|6M33G825/5|LSA493M65 281 -> longkai-power|6M33G825/5|LSA493M65 281	ra: jet-power|S6R2PTAAC|HCI634G/800KVA@30 | vao: sanq-power|VTA28G6|HCI634G@27 | dropped 826->826
+top30	IB2400210643#0	dong 		#1 kaihua-genset|2206CE13TAG3|S4L1DF41 287 -> kaihua-genset|2206CE13TAG3|S4L1DF41 287	ra: uleengen|WP13D440E310|S4L1DG41@30 | vao: uleengen|2206AE13TAG5|HCI444ES@14 | dropped 933->933
+top30	IB2400249622#1	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|6CTAA83G2|UCI274H@5, fdk-energy|6CTAA83G9|UCDI274J@15, voltgent|1506AE88TAG2|LL5114H@27 | vao: sanq-power|QSB7G5|UCI274H@2, fdk-energy|6CTAA83G2|UCI274H@6, ade-power|QSB7G5|UCI274H@19 | dropped 641->641
+top30	IB2400257900#0	dong 		#1 jet-power|1106A70TAG3|UCI274G 287 -> jet-power|1106A70TAG3|UCI274G 287	ra: sanq-power|DP086LA|UCI274H@18 | vao: sanq-power|QSB7G5|UCI274H@12 | dropped 396->396
+top30	IB2400258597#0	thu-tu 		#1 fdk-energy|6CTAA83G2|UCI274H 587 -> fdk-energy|6CTAA83G2|UCI274H 587	ra:  | vao:  | dropped 716->716
+top30	IB2400285076#0	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|6CTAA83G2|UCI274H@5, fdk-energy|6CTAA83G9|UCDI274J@14, jet-power|TAD840GEB|ECO382S4C@27 | vao: sanq-power|QSB7G5|UCI274H@2, fdk-energy|6CTAA83G2|UCI274H@6, ade-power|QSB7G5|UCI274H@18 | dropped 726->726
+top30	IB2400377239#0	dong 		#1 kaihua-genset|2206CE13TAG3|S4L1DF41 287 -> kaihua-genset|2206CE13TAG3|S4L1DF41 287	ra: uleengen|WP13D440E310|S4L1DG41@30 | vao: uleengen|2206AE13TAG5|HCI444ES@14 | dropped 933->933
+top30	IB2400448320#1	dong 		#1 gb-power|1606AE93TAG5|HCI444D 284 -> gb-power|1606AE93TAG5|HCI444D 284	ra: wintpower|6R1600G80F|@28 | vao: wintpower|WD258TD30|LSA472VS1@27 | dropped 2614->2614
+top30	IB2400453053#0	thu-tu 		#1 energy-gruppi|2506CE15TAG2|ECO403S4C 269 -> energy-gruppi|2506CE15TAG2|ECO403S4C 269	ra:  | vao:  | dropped 64->64
+top30	IB2400494037#1	diem 		#1 energy-gruppi|1103A33TG2|PRO18LG/4 264 -> energy-gruppi|1103A33TG2|PRO18LG/4 264	ra:  | vao:  | dropped 17->17
+top30	IB2400495696#2	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|DP086LA|UCI274H@9 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 658->658
+top30	IB2400496799#0	dong 		#1 energy-gruppi|1106A70TAG4|PRO28SB/4 284 -> energy-gruppi|1106A70TAG4|PRO28SB/4 284	ra: conductorjasa|6M16G220/5|@25 | vao: conductorjasa|6LTAA89G2|@25 | dropped 14->14
+top30	IB2400509473#0	thu-tu HANG1		#1 tecgen-fujian|1106A70TAG4|UCI274G 287 -> sanq-power|QSB7G5|UCI274H 287	ra:  | vao:  | dropped 363->363
+top30	IB2400517601#0	thu-tu HANG1		#1 ade-power|VTA28G5|HC5F 244 -> ade-power|VTA28G6|S6L1DC4 250	ra:  | vao:  | dropped 103->103
+top30	IB2400533611#0	dong 		#1 fdk-energy|SC27G900D2|NIANFENGNF354H 275 -> fdk-energy|SC27G900D2|NIANFENGNF354H 275	ra: aosif|VTA28G5|@16 | vao: rcg-power|VTA28G6|TALA49B@14 | dropped 2348->2348
+top30	IB2400541628#0	dong 		#1 longkai-power|6M33G825/5|LSA493M65 287 -> longkai-power|6M33G825/5|LSA493M65 287	ra: voltgent|2806AE18TTAG5|LL7224L@30 | vao: sanq-power|VTA28G6|HCI634G@22 | dropped 643->643
+top30	IB2400557793#0	thu-tu 		#1 fdk-energy|1104A44TG1|UCI224F 287 -> fdk-energy|1104A44TG1|UCI224F 287	ra:  | vao:  | dropped 800->800
+top30	IB2400560998#0	thu-tu 		#1 longkai-power|6M16G350/5|LSA463L11 287 -> longkai-power|6M16G350/5|LSA463L11 287	ra:  | vao:  | dropped 975->975
+top30	IB2400584038#0	diem 		#1 jet-power|SP344CB|TALA42H 578 -> jet-power|SP344CB|TALA42H 586	ra:  | vao:  | dropped 293->293
+top30	IB2400596787#0	dong 		#1 fdk-energy|SC27G900D2|NIANFENGNF354H 275 -> fdk-energy|SC27G900D2|NIANFENGNF354H 275	ra: aosif|VTA28G5|@16 | vao: rcg-power|VTA28G6|TALA49B@14 | dropped 2348->2348
+top30	IB2400617546#0	thu-tu HANG1		#1 ade-power|VTA28G5|HC5F 244 -> ade-power|VTA28G6|S6L1DC4 250	ra:  | vao:  | dropped 103->103
+top30	IB2500068327#0	thu-tu 		#1 sanq-power|KTA50G8|PI734C 981 -> sanq-power|KTA50G8|PI734C 981	ra:  | vao:  | dropped 357->357
+top30	IB2500089757#2	dong 		#1 sanq-power|1106A70TAG3|UCI274F 287 -> sanq-power|1106A70TAG3|UCI274F 287	ra: sanq-power|DP086LA|UCI274H@9 | vao: sanq-power|QSB7G5|UCI274H@2 | dropped 631->631
+top30	IB2500159012#0	thu-tu 		#1 energy-gruppi|2506CE15TAG2|ECO403S4C 269 -> energy-gruppi|2506CE15TAG2|ECO403S4C 269	ra:  | vao:  | dropped 15->15
+top30	IB2500360458#0	thu-tu 		#1 ade-power|QSK50G17|S7L1DH41 841 -> ade-power|QSK50G17|S7L1DH41 841	ra:  | vao:  | dropped 42->42
+top30	IB2500371475#0	thu-tu 		#1 energy-gruppi|2506CE15TAG2|ECO403S4C 269 -> energy-gruppi|2506CE15TAG2|ECO403S4C 269	ra:  | vao:  | dropped 5->5
+top30	IB2500372309#0	dong 		#1 longkai-power|6KTAA25G34|LK544FS 280 -> longkai-power|6KTAA25G34|LK544FS 280	ra: stone-power|S6R2PTAA|MX6004@27 | vao: ade-power|VTA28G6|S6L1DC4@24 | dropped 2227->2227
+top30	IB2500394492#0	thu-tu 		#1 sanq-power|D2842LE213|LVI634B 514 -> sanq-power|D2842LE213|LVI634B 514	ra:  | vao:  | dropped 1738->1738
+top30	IB2500405459#0	dong 		#1 ade-power|VTA28G6|S6L1DC4 253 -> ade-power|VTA28G6|S6L1DC4 269	ra: cgm-italia|12M26G900/5|@29 | vao: green-power-generators|VTA28G6|@25 | dropped 40->40
+top30	IB2500422009#0	diem 		#1 energy-gruppi|1103A33TG2|PRO18LG/4 264 -> energy-gruppi|1103A33TG2|PRO18LG/4 264	ra:  | vao:  | dropped 17->17
+top30	IB2500473200#0	thu-tu 		#1 fdk-energy|SC27G900D2|NIANFENGNF354H 275 -> fdk-energy|SC27G900D2|NIANFENGNF354H 275	ra:  | vao:  | dropped 2520->2520
+top30	IB2500570880#0	diem 		#1 ade-power|QSL9G5|UCD274K 255 -> ade-power|QSL9G5|UCD274K 255	ra:  | vao:  | dropped 95->95
+top30	IB2500573995#0	diem 		#1 energy-gruppi|1103A33TG2|PRO18LG/4 264 -> energy-gruppi|1103A33TG2|PRO18LG/4 264	ra:  | vao:  | dropped 15->15
+top30	IB2500600028#0	thu-tu 		#1 fdk-energy|QSK60G4|S7L1DG41 1576 -> fdk-energy|QSK60G4|S7L1DG41 1576	ra:  | vao:  | dropped 432->432
+top30	IB2600046158#1	thu-tu 		#1 energy-gruppi|2506CE15TAG2|ECO403S4C 269 -> energy-gruppi|2506CE15TAG2|ECO403S4C 269	ra:  | vao:  | dropped 5->5
+top30	IB2600313010#0	dong 		#1 sanq-power|1106A70TAG3|UCI274G 284 -> sanq-power|1106A70TAG3|UCI274G 284	ra: sanq-power|6CTAA83G2|UCI274H@17, acepow-fuan|BF6M1013FCG2|UC274G@27 | vao: sanq-power|QSB7G5|UCI274H@14, camda-generator|6CTAA83G2|UCI274H@21 | dropped 470->470
+top30	IB2600347583#0	dong 		#1 longkai-power|6M33G825/5|LSA493M65 287 -> longkai-power|6M33G825/5|LSA493M65 287	ra: voltgent|2806AE18TTAG5|LL7224L@30 | vao: sanq-power|VTA28G6|HCI634G@22 | dropped 671->671
+top30	IB2600365013#0	dong 		#1 sanq-power|1106A70TAG3|UCI274G 287 -> sanq-power|1106A70TAG3|UCI274G 287	ra: sanq-power|6CTAA83G2|UCI274H@17, uleengen|P086TI|274G@30 | vao: sanq-power|QSB7G5|UCI274H@14, camda-generator|6CTAA83G2|UCI274H@20 | dropped 336->336
+top30	luot 995/995; doi 69 = dong 40 + thu tu 20 + chi diem 9; hang 1: 4 IB2300000816#0 IB2400509473#0 IB2400517601#0 IB2400617546#0	 			 |  | 
+dong-bi-loai	IB2200083057#0	awt-aiweite	2506DE15TAG2	HSMT 16.7:1	NCC có hồ sơ bộ điều khiển ComAp, Deep Sea, SmartGen; tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	baifa-power	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	kangwo-guangdong	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	long-gen	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	mamo-power	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	xingguang-jiangsu	2506DE15TAG2	HSMT 16.7:1	NCC có hồ sơ bộ điều khiển Deep Sea, SmartGen; tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	awt-aiweite	2506DE15TAG2	HSMT 16.7:1	NCC có hồ sơ bộ điều khiển ComAp, Deep Sea, SmartGen; tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	baifa-power	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	kangwo-guangdong	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	long-gen	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	mamo-power	2506DE15TAG2	HSMT 16.7:1	tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	xingguang-jiangsu	2506DE15TAG2	HSMT 16.7:1	NCC có hồ sơ bộ điều khiển Deep Sea, SmartGen; tỉ số nén 16:1, HSMT ghi 16.7:1
+dong-bi-loai	IB2300305484#0	jianghao-genset	2206AE13TAG5	HSMT 16.5:1	NCC có hồ sơ bộ điều khiển Deep Sea; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2300305484#0	kaihua-genset	2206AE13TAG5	HSMT 16.5:1	NCC có hồ sơ bộ điều khiển ComAp InteliGen, Deep Sea DSE6020, Deep Sea DSE6120; bộ điều khiển có datasheet hãng; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2300305484#0	landtop-fuzhou	2206AE13TAG5	HSMT 16.5:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2300305484#0	long-gen	2206AE13TAG5	HSMT 16.5:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2300305484#0	mamo-power	2206AE13TAG5	HSMT 16.5:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2300305484#0	voltgent	2206AE13TAG5	HSMT 16.5:1	NCC có hồ sơ bộ điều khiển ComAp, Deep Sea DSE6120, Deep Sea DSE7410; bộ điều khiển có datasheet hãng; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400185291#0	jianghao-genset	2206AE13TAG5	HSMT 16.5:1	NCC có hồ sơ bộ điều khiển Deep Sea; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400185291#0	kaihua-genset	2206AE13TAG5	HSMT 16.5:1	NCC có hồ sơ bộ điều khiển ComAp InteliGen, Deep Sea DSE6020, Deep Sea DSE6120; bộ điều khiển có datasheet hãng; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400185291#0	landtop-fuzhou	2206AE13TAG5	HSMT 16.5:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400185291#0	long-gen	2206AE13TAG5	HSMT 16.5:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400185291#0	mamo-power	2206AE13TAG5	HSMT 16.5:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400185291#0	voltgent	2206AE13TAG5	HSMT 16.5:1	NCC có hồ sơ bộ điều khiển ComAp, Deep Sea DSE6120, Deep Sea DSE7410; bộ điều khiển có datasheet hãng; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 16.5:1
+dong-bi-loai	IB2400371783#0	pauway-tianjin	2206AE13TAG5	HSMT 17:1	cần xác nhận tần số: dòng không ghi tần số; tài liệu hãng (perkins [5001]) chỉ liệt kê 60 Hz, chưa đủ để loại; tỉ số nén 16.3:1, HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	awt-aiweite	2506DE15TAG2	HSMT 17:1	NCC có hồ sơ bộ điều khiển ComAp, Deep Sea, SmartGen; tỉ số nén 16:1, HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	baifa-power	2506DE15TAG2	HSMT 17:1	tỉ số nén 16:1, HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	kangwo-guangdong	2506DE15TAG2	HSMT 17:1	tỉ số nén 16:1, HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	long-gen	2506DE15TAG2	HSMT 17:1	tỉ số nén 16:1, HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	mamo-power	2506DE15TAG2	HSMT 17:1	tỉ số nén 16:1, HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	xingguang-jiangsu	2506DE15TAG2	HSMT 17:1	NCC có hồ sơ bộ điều khiển Deep Sea, SmartGen; tỉ số nén 16:1, HSMT ghi 17:1
+dong-bi-loai	IB2600478079#0	jianghao-genset	2206AE13TAG5	HSMT 17.6:1	NCC có hồ sơ bộ điều khiển Deep Sea; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 17.6:1
+dong-bi-loai	IB2600478079#0	kaihua-genset	2206AE13TAG5	HSMT 17.6:1	NCC có hồ sơ bộ điều khiển ComAp InteliGen, Deep Sea DSE6020, Deep Sea DSE6120; bộ điều khiển có datasheet hãng; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 17.6:1
+dong-bi-loai	IB2600478079#0	landtop-fuzhou	2206AE13TAG5	HSMT 17.6:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 17.6:1
+dong-bi-loai	IB2600478079#0	long-gen	2206AE13TAG5	HSMT 17.6:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 17.6:1
+dong-bi-loai	IB2600478079#0	mamo-power	2206AE13TAG5	HSMT 17.6:1	cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 17.6:1
+dong-bi-loai	IB2600478079#0	voltgent	2206AE13TAG5	HSMT 17.6:1	NCC có hồ sơ bộ điều khiển ComAp, Deep Sea DSE6120, Deep Sea DSE7410; bộ điều khiển có datasheet hãng; cần xác nhận tần số: dòng không ghi tần số; NCC khác chỉ ghi 60 Hz; tỉ số nén 16.3:1, HSMT ghi 17.6:1
