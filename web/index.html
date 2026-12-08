@@ -1990,7 +1990,7 @@ function askQuoteItem(key, rowId, itemId) {
   modal(h`<div class="row"><h2 style="flex:1">${itemId ? "Sửa dòng giá" : "Thêm dòng giá"}</h2>${raw(CLOSE_BTN)}</div>
     <p class="muted small" style="margin:0">${supName(state.supplier?.[row.supplierId]) || row.supplierId}${cap ? ` · gói cần ${cap.text}` : ""}</p>
     ${raw(f("qiDesc", "Hàng báo giá (tên / model tổ máy hoặc hạng mục)", x.desc, 'placeholder="vd Tổ máy 500 kVA có vỏ cách âm"'))}
-    <div class="qgrid">${raw(f("qiKva", "Công suất (kVA)", x.kva, 'inputmode="decimal"'))}${raw(f("qiQty", "Số lượng", x.qty ?? 1, 'inputmode="decimal"'))}</div>
+    <div class="qgrid">${raw(f("qiKva", "Công suất (kVA)", x.kva ? qNum(x.kva) : "", 'inputmode="decimal"'))}${raw(f("qiQty", "Số lượng", qNum(x.qty ?? 1), 'inputmode="decimal"'))}</div>
     <div class="qgrid">${raw(f("qiEng", "Động cơ", x.engine, 'placeholder="hãng + model"'))}${raw(f("qiAlt", "Đầu phát", x.alternator, 'placeholder="hãng + model"'))}</div>
     ${raw(f("qiCtl", "Bộ điều khiển", x.controller, 'placeholder="hãng + model"'))}
     <div class="qgrid">${raw(f("qiPrice", "Đơn giá", x.unitPrice ? qNum(x.unitPrice) : "", 'inputmode="decimal" placeholder="vd 185.000"'))}
