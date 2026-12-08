@@ -34,7 +34,10 @@ test("xi lanh / dung tích lệch giữa bảng tổng và tờ riêng: để tr
   for (const g of ["GP220 A/H", "GP250 A/H", "GP440 A/H", "GP505 A/H", "GP610 A/H", "GP630 A/H", "GP700 A/H"]) assert.equal(spec(one(gp, 108, gsetOf(g)), "cyl"), undefined, g);
   assert.equal(spec(one(gp, 115, gsetOf("GP2800 A/M")), "cyl"), undefined);
   for (const [n, g] of [[1032, "GP220 A/H"], [1033, "GP250 A/H"], [1039, "GP440 A/H"], [1040, "GP505 A/H"], [1042, "GP610 A/H"], [1043, "GP630 A/H"], [1044, "GP700 A/H"], [1063, "GP2800 A/M"], [1103, "GP280 A/S"], [1109, "GP560 A/S"]]) assert.equal(spec(one(gp, n, gsetOf(g)), "cyl"), undefined, `${n} ${g}`);
-  for (const [n, g] of [[1061, "600B"], [1066, "800B"]]) assert.equal(spec(one(cgm, n, gsetOf(g)), "cyl"), undefined, `${n} ${g}`);
+  assert.equal(spec(one(cgm, 1061, gsetOf("600B")), "cyl"), undefined); // 6M33G660/5: chỉ có tờ họ 6M33 (chờ Khoa)
+  // 800B 12M26G900/5: tờ hãng Baudouin (sources/baudouin/1015.md) ghi đúng mã, 12 xi lanh, 31,8 L → giữ số của tờ riêng (điều phối 08/12/2026)
+  assert.equal(spec(one(cgm, 1066, gsetOf("800B")), "cyl"), "12");
+  assert.equal(spec(one(cgm, 1066, gsetOf("800B")), "disp"), "31800 cc");
   // DP158CC / DP158CD / DP086CB: bỏ cả dung tích của tờ (không fixspec)
   for (const [n, g] of [[1033, "GP250 A/H"], [1042, "GP610 A/H"], [1043, "GP630 A/H"], [1044, "GP700 A/H"]]) assert.equal(spec(one(gp, n, gsetOf(g)), "disp"), undefined, `${n} ${g}`);
   // số của tờ không lệch thì giữ: GP220 A/H dung tích 5018 cc của DP054CC
