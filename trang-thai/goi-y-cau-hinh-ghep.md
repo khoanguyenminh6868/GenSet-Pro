@@ -7,3 +7,4 @@
 - Bị chặn: send_message về điều phối bị từ chối (phiên cloud → phiên máy Khoa) → báo qua tệp này.
 - 10:40Z: sửa L2b (soát lần 2): loại đầu phát có trên tờ một tổ máy của chính động cơ (u.lines). Đầu 61f2afd6, test 2445/2445 (thêm ca kiểu depco). 6 ca soát nêu (592658, 595853, 592684-500, 581294, 586587 G1, 601829-15 G7): 0 / 27 cấu hình của 6 lượt còn đầu phát trên dòng / tờ của chính động cơ (same-row.mjs xét cả u.lines). Chỉ sửa trong composeConfigs (cờ bật) → cờ tắt y main như lần trước.
 - 11:25Z: #1362 ĐÃ MERGE (đầu 61f2afd6, cờ GENBID_COMPOSED tắt). Chờ điều phối giao PR 2.
+- 11:35Z: CẦN PHIÊN MỚI cho PR 2–4 (ngữ cảnh phiên > 45 %, PHIEN-CON). Bàn giao: nghiem-thu/goi-y-cau-hinh-ghep-ban-giao.md. Chưa bắt đầu PR 2, không có nhánh dở.
