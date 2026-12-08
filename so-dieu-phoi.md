@@ -21,6 +21,8 @@ Lịch dò: send_later 90 phút (ít việc chạy).
 
 01:00Z: PR nháp #1349 (xếp hạng; đã nhắn đo top 30 + test không heredoc), #1351 (bật GENBID_STD_CTL), #1353 (B4 11 tên), #1355 (green-power cc + 17 ô). Soát #1351 + #1353: `session_011tAj4R2g7ERQKXLc9PaYpD` (opus) → nghiem-thu/soat-1351-1353.md. Phiên kiểm tờ hãng (máy) còn chạy.
 
+- agy (Antigravity CLI, Gemini 4 Hydrogen; Khoa 08/12 "nhờ agy chứ không phải gemini") tìm tiếp 303 model Codex không thấy tờ: việc soạn sẵn ở genbid-work\agy\datasheet-2026-12-08 (TASK.md, PROGRESS.txt, danh-sach.tsv). Lệnh chạy cần --dangerously-skip-permissions → Claude bị chặn chạy; chờ Khoa tự chạy.
+
 ## VIỆC MỞ KHÁC
 
 - (01/12, chờ Khoa) Codex review toàn mã (336 mục: High 98 / Medium 171 / Low 67): kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC); chờ Khoa bảo "sửa" + 4 câu ở mục 5.
