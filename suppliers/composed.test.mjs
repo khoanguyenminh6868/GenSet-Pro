@@ -5,7 +5,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { composeConfigs, composedCount, composedMd, restoreComposed, composedOn, check, rankConfigs, altFit, altNeedOf, altReqsOf, COMPOSED_PROMPT, wholeSupplier, lowCtlNote, altSheetChecks, altSheetRestore } from "./config-bot.mjs";
+import { composeConfigs, composedCount, composedMd, restoreComposed, composedOn, check, rankConfigs, altFit, altNeedOf, altReqsOf, COMPOSED_PROMPT, wholeSupplier, lowCtlNote, altSheetChecks, altSheetRestore, makerAltFix, rowSpell } from "./config-bot.mjs";
 import { runsOf, readBundle, tmpDir } from "./fixtures/runs/regress.mjs";
 
 const row = (key, make, sid, n, { ruled = [], score = 100, alt = null } = {}) => ({ e: { key, model: key, make }, u: { supplierId: sid, n, line: `| ${key} | ${n} |` }, a: alt ? { model: alt } : null, ruled, score });
@@ -363,4 +363,82 @@ test("PR 3 (makerAltFix lên prep): động cơ có dòng trong 30 dòng ghi đ�
   const r = composeConfigs({ rows, top: rows, need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP, max: 8 });
   assert.equal(r.configs[0].engine.model, "E2");
   assert.notEqual(r.configs[0].alternator.model, "LOW1");
+});
+
+// ---------- PR 3b (soát #1381 N1–N4) ----------
+
+test("PR 3b N1: động cơ có dòng trong 30 dòng KHÔNG ghi đầu phát cũng được dựng ghép, sau nhóm 'dưới mức', trước phần còn lại", () => {
+  const rows = [row("E1", "X", "a", 1), row("E2", "Y", "b", 2, { alt: "LOW1" }), row("E3", "Z", "c", 3, { alt: "OWN1" }), row("E4", "W", "d", 4)];
+  // 30 dòng: E1 và E4 không ghi đầu phát, E2 dưới mức, E3 ghi đầu phát đạt.
+  const r = composeConfigs({ rows, top: rows, need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP, max: 8 });
+  assert.deepEqual(r.configs.map((c) => c.engine.model), ["E2", "E1", "E4", "E3"]);
+  // Đầu phát dòng nào không ghi thì cấu hình ghép có đầu phát (NCC khác chào, tờ hãng đạt, hoặc tờ hãng).
+  for (const c of r.configs) assert.ok(c.alternator?.model);
+});
+
+test("PR 3b N2 (đặc tả 3(b)3): BĐK của NCC KHÁC của lượt chỉ thắng khi không cao bậc hơn bộ thấp nhất tờ hãng; có nhãn askBy + gap 'cần hỏi'", () => {
+  const ctl = { names: ["RS485"], need: null, byMake: new Map([["Deep Sea", { rows: [
+    { model: "DSE4520 MKII", kind: "amf", met: 1, total: 1, step: 45, modules: [], unclear: [] },
+    { model: "DSE7320", kind: "amf", met: 1, total: 1, step: 73, modules: [], unclear: [] }], pick: null }]]) };
+  const facts = new Map([["controller:DSE4520MKII", [{ supplierId: "dse", n: 1001, line: "x" }]], ["controller:DSE7320", [{ supplierId: "dse", n: 1016, line: "x" }]]]);
+  // genmac chào DSE7320 (bậc 73) nhưng không có dòng động cơ E1; tờ hãng có DSE4520 MKII (bậc 45) → tờ hãng.
+  const sup = [{ id: "a", controllers: [] }, { id: "genmac", controllers: [{ brand: "Deep Sea", model: "DSE7320", line: "Deep Sea DSE7320", src: [9] }] }, { id: "dse", role: "controller_maker" }];
+  const rows = [row("E1", "X", "a", 1), row("E9", "Y", "genmac", 9)];
+  const r = composeConfigs({ rows, need: NEED, makerList: MAKER, ctlRows: ctl, suppliers: sup, facts });
+  const e1 = r.configs.find((c) => c.engine.model === "E1");
+  assert.deepEqual(e1.controller.src, { kind: "maker", supplierId: "dse", n: 1001 });
+  assert.match(e1.composedWhy.controller, /NCC genmac \(không có dòng động cơ E1\) chào DSE7320, bậc cao hơn/);
+  assert.equal(e1.controller.askBy, undefined);
+  // E9: genmac có dòng của chính động cơ → bộ genmac chào (tầng 1, không nhãn).
+  const e9 = r.configs.find((c) => c.engine.model === "E9");
+  assert.equal(e9.controller.src.supplierId, "genmac"); assert.equal(e9.controller.askBy, undefined);
+  // NCC khác chào bộ KHÔNG cao bậc hơn (chính DSE4520 MKII) → bộ NCC đó, nhãn askBy + gap "cần hỏi"; composed.json giữ (restoreComposed).
+  const sup2 = [{ id: "a", controllers: [] }, { id: "ip", controllers: [{ brand: "Deep Sea", model: "DSE4520 MKII", line: "DSE4520 MKII", src: [7] }] }, { id: "dse", role: "controller_maker" }];
+  const r2 = composeConfigs({ rows: [row("E1", "X", "a", 1), row("E8", "Y", "ip", 8)], need: NEED, makerList: MAKER, ctlRows: ctl, suppliers: sup2, facts });
+  const g = r2.configs.find((c) => c.engine.model === "E1");
+  assert.equal(g.controller.src.supplierId, "ip");
+  assert.deepEqual(g.controller.askBy, { supplierId: "ip", model: "DSE4520 MKII" });
+  assert.ok(g.gaps.some((x) => /^Bộ điều khiển DSE4520 MKII do NCC ip chào .*cần hỏi/.test(x)));
+  const res = { configs: [{ composed: true, composedId: g.composedId, engine: g.engine, alternator: g.alternator, suppliers: g.suppliers }] };
+  restoreComposed(res, structuredClone(r2.configs.map(({ composedWhy, ...x }) => x)));
+  assert.deepEqual(res.configs[0].controller.askBy, { supplierId: "ip", model: "DSE4520 MKII" });
+  assert.ok(res.configs[0].gaps.some((x) => /cần hỏi/.test(x)));
+});
+
+test("PR 3b N3: makerAltFix cờ bật — (a) đầu phát tờ hãng agent chọn → đầu phát dòng ghi; (b) dòng không ghi → trống; (c) dưới mức → sheetBelow; (d) byCode cũ → khôi phục `was` (N4: tên như dòng ghi)", () => {
+  const reqs = altReqsOf([{ item: "Đầu phát", requirement: "Công suất đầu phát liên tục 80 kVA tại 400V" }, { item: "Tần số", requirement: "50Hz" }]);
+  const PW = [{ item: "Công suất đầu phát", requirement: "≥ 80 kVA", code: "alt_power", part: "alternator", level: "core" }];
+  const CAP = { value: 80, unit: "kVA" }, need = altNeedOf(reqs, { cap: CAP });
+  assert.equal(need.kva, 80); assert.equal(need.hz, 50);
+  const built = { engines: [], alternators: [{ key: "LOW1", model: "LOW1", make: "M" }, { key: "OWN1", model: "OWN1", make: "M" }] };
+  const rowsBy = { 1: { line: "| E1 | OWN1 |", other: "OWN1" }, 2: { line: "| E2 |" }, 3: { line: "| E3 | LOW1 |", other: "LOW1" }, 4: { line: "| E4 | LOW 1 |", other: "LOW 1" } };
+  const eng = (n) => ({ model: `E${n}`, src: { kind: "catalog", supplierId: "a", n, line: rowsBy[n].line } });
+  const mk = { model: "ECP32 2L4 C", make: "Mecc Alte", src: { kind: "maker", supplierId: "mecc-alte", n: 1009 } };
+  const altCheck = { item: "Đầu phát", requirement: "x", status: "met", part: "alternator" };
+  const result = { requirements: reqs, configs: [
+    { rank: 1, engine: eng(1), alternator: structuredClone(mk), checks: [structuredClone(altCheck)] },
+    { rank: 2, engine: eng(2), alternator: structuredClone(mk), checks: [structuredClone(altCheck)] },
+    { rank: 3, engine: eng(3), alternator: { model: "LOW1", src: eng(3).src }, checks: [] },
+    { rank: 4, engine: eng(4), alternator: { model: "ECP32 2L4 C", fromMaker: true, byCode: true, was: { model: "LOW-1", src: eng(4).src } }, checks: [] }] };
+  const problems = [];
+  withFlag(true, () => makerAltFix(result, { RT: RT2, built, rowOf: (src) => rowsBy[src?.n] || null, cap: CAP, problems }));
+  const [a, b, c, d] = result.configs;
+  assert.equal(a.alternator.model, "OWN1"); assert.ok(!a.alternator.fromMaker); assert.deepEqual(a.checks, []);
+  assert.ok(problems.some((p) => /^#1 đầu phát ECP32 2L4 C \(datasheet hãng\): đầu phát theo tờ hãng chỉ ở cấu hình ghép, .* \(OWN1\)$/.test(p)));
+  assert.equal(b.alternator, null);
+  assert.ok(problems.some((p) => /^#2 .*\(dòng không ghi\)$/.test(p)));
+  assert.equal(c.alternator.model, "LOW1"); assert.equal(c.alternator.sheetBelow.max, 50); assert.equal(c.alternator.sheetBelow.kva, 80);
+  altSheetChecks(c, PW);
+  assert.equal(c.checks.find((x) => x.altSheet)?.status, "not_met");
+  // (d) + N4: khôi phục `was` "LOW-1" → chữ dòng ghi "LOW 1"; vẫn dưới mức.
+  assert.equal(d.alternator.model, "LOW 1"); assert.ok(!d.alternator.fromMaker); assert.equal(d.alternator.sheetBelow?.max, 50);
+  assert.equal(result.makerAlt.used, 0);
+  // Chạy lại: y nguyên (problems chỉ là chẩn đoán từng lần).
+  const once = JSON.stringify(result.configs);
+  withFlag(true, () => makerAltFix(result, { RT: RT2, built, rowOf: (src) => rowsBy[src?.n] || null, cap: CAP, problems: [] }));
+  for (const x of result.configs) altSheetChecks(x, PW);
+  altSheetRestore(c); altSheetChecks(c, PW);
+  assert.equal(JSON.stringify(result.configs.map((x) => x.alternator)), JSON.stringify(JSON.parse(once).map((x) => x.alternator)));
+  assert.equal(rowSpell(["| G | TAL A42 E | x |"], "TAL-A42-E"), "TAL A42 E");
+  assert.equal(rowSpell(["| G | TAL A44 |"], "TAL-A42-E"), null);
 });

@@ -5757,8 +5757,11 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
   const perMake = new Map(), out = [];
   // PR 3 (makerAltFix lên prep, Khoa 08/12/2026): động cơ mà dòng của nó trong 30 dòng trên ghi đầu phát tờ hãng chứng minh dưới mức
   // (bản makerAltFix từng sửa sau check) dựng trước, để bản sửa có mặt trong cấu hình ghép; còn lại theo thứ tự dòng.
-  const fixFirst = new Set((top || []).filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.a?.model && fit(r.a.model).state === "below").map((r) => r.e.key));
-  const engines = [...byEngine].filter(([k]) => fixFirst.has(k)).concat([...byEngine].filter(([k]) => !fixFirst.has(k)));
+  // PR 3b (soát #1381 N1): cả nửa "thêm" của makerAltFix cũ — động cơ có dòng trong 30 dòng KHÔNG ghi đầu phát — dựng sau nhóm "dưới mức".
+  const topOk = (top || []).filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key);
+  const fixFirst = new Set(topOk.filter((r) => r.a?.model && fit(r.a.model).state === "below").map((r) => r.e.key));
+  const fixNoAlt = new Set(topOk.filter((r) => !r.a?.model && !fixFirst.has(r.e.key)).map((r) => r.e.key));
+  const engines = [...[...byEngine].filter(([k]) => fixFirst.has(k)), ...[...byEngine].filter(([k]) => fixNoAlt.has(k)), ...[...byEngine].filter(([k]) => !fixFirst.has(k) && !fixNoAlt.has(k))];
   // The suppliers of this run (a row in it), for a controller no supplier of the engine offers (PR 3: NCC chào trước tờ hãng).
   const runIds = [...new Set(ok.map((r) => r.u.supplierId))].sort(cmpStr);
   for (const [key, rs] of engines) {
@@ -5800,24 +5803,39 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     const KIND_ORDER = { amf: 0, sync: 1, start: 3 }, kindRank = (r) => KIND_ORDER[r.kind] ?? 2;
     const isPick = (r) => (CAT.keyOf(ctlRows?.byMake.get(r.make)?.pick?.model || "") === CAT.keyOf(r.model) ? 0 : 1);
     const ordered = [...full].sort((a, b) => mkRank(a.make) - mkRank(b.make) || cmpStr(String(a.make || "").toLowerCase(), String(b.make || "").toLowerCase()) || step(a) - step(b) || kindRank(a) - kindRank(b) || isPick(a) - isPick(b) || cmpStr(a.model, b.model));
-    let controller = null, ctlBy = null, ctlWhy = "";
-    // PR 3 (bỏ bản sao "BĐK NCC chào"): BĐK một NCC chào trước tờ hãng — NCC có dòng của động cơ này, rồi NCC khác của lượt.
-    for (const pool of [ids, runIds.filter((x) => !ids.includes(x))]) {
+    let controller = null, ctlBy = null, ctlWhy = "", ctlGap = "";
+    // PR 3 (bỏ bản sao "BĐK NCC chào") + PR 3b (soát #1381 N2, đặc tả 3(b)3): (1) bộ NCC có dòng của động cơ này chào; (2) bộ NCC KHÁC của
+    // lượt chào chỉ khi không cao bậc hơn bộ thấp nhất đủ theo tờ hãng cùng hãng (luật gốc "thấp nhất đủ"), kèm `askBy` + gap "cần hỏi";
+    // (3) còn lại tờ hãng, `composedWhy` ghi NCC khác chào bộ nào.
+    const offeredIn = (pool) => {
       for (const c of ordered) {
         const id = pool.find((x) => (sup.get(x)?.controllers || []).some((y) => y.model && CM.ctlKey(y.model) === CM.ctlKey(c.model)));
-        if (!id) continue;
-        const o = sup.get(id).controllers.find((y) => y.model && CM.ctlKey(y.model) === CM.ctlKey(c.model));
-        controller = { model: o.model, make: c.make, src: { kind: "controller", supplierId: id, ...(o.src?.length ? { n: o.src[0] } : {}), line: o.line } };
-        ctlBy = id; ctlWhy = `NCC ${id} chào${ids.includes(id) ? "" : ` (không có dòng động cơ ${e.model})`}; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu`;
-        break;
+        if (id) return { c, id, o: sup.get(id).controllers.find((y) => y.model && CM.ctlKey(y.model) === CM.ctlKey(c.model)) };
       }
-      if (controller) break;
+      return null;
+    };
+    const take = ({ c, id, o }) => {
+      controller = { model: o.model, make: c.make, src: { kind: "controller", supplierId: id, ...(o.src?.length ? { n: o.src[0] } : {}), line: o.line } };
+      ctlBy = id; ctlWhy = `NCC ${id} chào${ids.includes(id) ? "" : ` (không có dòng động cơ ${e.model})`}; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu`;
+    };
+    let other = null;
+    const own = offeredIn(ids);
+    if (own) take(own);
+    else {
+      other = offeredIn(runIds.filter((x) => !ids.includes(x)));
+      const sheetLow = other && ordered.find((c) => c.make === other.c.make && makerCtl(c.model));
+      if (other && (!sheetLow || step(other.c) <= step(sheetLow))) {
+        take(other);
+        controller.askBy = { supplierId: other.id, model: other.o.model };
+        ctlGap = `Bộ điều khiển ${other.o.model} do NCC ${other.id} chào (NCC này không có dòng động cơ ${e.model}); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được bộ này cho tổ máy không.`;
+        other = null;
+      }
     }
     if (!controller) for (const c of ordered) {
       const f = makerCtl(c.model);
       if (!f) continue;
       controller = { model: c.model, make: c.make, src: { kind: "maker", supplierId: f.supplierId, n: f.n } };
-      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu`;
+      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${other ? `; NCC ${other.id} (không có dòng động cơ ${e.model}) chào ${other.o.model}, bậc cao hơn` : ""}`;
       break;
     }
     // Suppliers: the one offering the alternator / controller first, then the rows' order; up to 3.
@@ -5829,7 +5847,7 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
       engine: { model: e.model, ...(e.make ? { make: e.make } : {}), src: { kind: "catalog", supplierId: r0.u.supplierId, n: r0.u.n, line: r0.u.line } },
       alternator, ...(controller ? { controller } : {}), suppliers: supList,
       composedWhy: { engine: `dòng ${r0.u.supplierId} [${r0.u.n}] qua mọi luật chọn ứng viên (dải công suất ${need?.kva ? `${fmt(need.kva)} kVA` : "của gói"})`, alternator: altWhy, controller: controller ? ctlWhy : "chưa có bộ điều khiển nào đủ mọi chức năng truyền thông HSMT nêu (hoặc HSMT không nêu): agent chọn" },
-      gaps: ["Cấu hình ghép: chưa NCC nào chào trọn bộ; cần NCC xác nhận chào trọn bộ, lắp ghép động cơ – đầu phát (mặt bích SAE, đĩa khớp nối, khung), CO, khối lượng / kích thước / độ ồn tổ máy."] });
+      gaps: ["Cấu hình ghép: chưa NCC nào chào trọn bộ; cần NCC xác nhận chào trọn bộ, lắp ghép động cơ – đầu phát (mặt bích SAE, đĩa khớp nối, khung), CO, khối lượng / kích thước / độ ồn tổ máy.", ...(ctlGap ? [ctlGap] : [])] });
     if (mk) perMake.set(mk, (perMake.get(mk) || 0) + 1);
   }
   return { whole, count, configs: out };
@@ -5920,6 +5938,16 @@ const rowAltOf = (u, built) => {
   return a ? { model: a.model, make: a.make || "", rec: a } : { model: String(u.other).trim(), make: "", rec: null };
 };
 const MAKER_GAP = /^Đầu phát .* chọn theo datasheet hãng/;
+// The words of a row (cells split on "|") that spell `model` as the row writes it ("TAL A42 E" for TAL-A42-E), else null.
+export function rowSpell(texts, model) {
+  const key = CAT.keyOf(model || "");
+  if (!key) return null;
+  for (const t of texts) for (const cell of String(t || "").split("|")) {
+    const w = cell.trim().split(/\s+/).filter(Boolean);
+    for (let i = 0; i < w.length; i++) for (let j = i + 1; j <= Math.min(w.length, i + 6); j++) { const s = w.slice(i, j).join(" "); if (CAT.keyOf(s) === key) return s; }
+  }
+  return null;
+}
 // check: the alternators of the maker list on the configurations (see above). An earlier run's own choice is undone first,
 // so a check run again decides afresh. Returns the need (result.makerAlt) or null.
 export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => null, hsmtText = "", cap = null, sync = null, problems = [], sourcesDir } = {}) {
@@ -5942,7 +5970,8 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
   for (const c of result.configs || []) {
     // A composed configuration's alternator is the code's own choice at prep (kiểm C already made): left as it is.
     if (c.composed) continue;
-    if (c.alternator?.fromMaker && c.alternator.byCode) c.alternator = c.alternator.was ? c.alternator.was : null;
+    let restored = false;
+    if (c.alternator?.fromMaker && c.alternator.byCode) { c.alternator = c.alternator.was ? c.alternator.was : null; restored = !!c.alternator; }
     c.gaps = (c.gaps || []).filter((g) => !MAKER_GAP.test(g));
     altSheetRestore(c);
     if (c.alternator) delete c.alternator.sheetBelow;
@@ -5966,6 +5995,9 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
         c.alternator = rowAlt ? { model: rowAlt.model, ...(rowAlt.make ? { make: rowAlt.make } : {}), src: c.genset?.src || c.engine?.src } : null;
         c.checks = (c.checks || []).filter((x) => x.part !== "alternator");
       }
+      // Soát #1381 N4: đầu phát khôi phục từ `was` của lượt trước giữ chữ agent viết ("TAL-A42-E"); cùng khoá với đầu phát dòng ghi thì
+      // lấy tên như dòng đọc ra, kẻo "model … không có trong nguồn".
+      if (restored && rowAlt && c.alternator && CAT.keyOf(c.alternator.model || "") === CAT.keyOf(rowAlt.model)) c.alternator.model = rowSpell([u?.line, u?.other], rowAlt.model) || rowAlt.model;
       const q = c.alternator, bad = on && q?.model && !q.fromMaker ? below(q.model) : null;
       if (bad) q.sheetBelow = { kva: need.kva, max: bad.derated ?? bad.max, label: bad.label, why: why(bad), lines: bad.lines || [], src: { supplierId: bad.top.supplierId, n: bad.top.n } };
       continue;
