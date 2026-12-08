@@ -5343,6 +5343,11 @@
     { brand: "SICES", word: /\bsices\b|\bmecc\s?-?alte\s+(?=(?:GC\s?-?\d{3}|DST\s?-?4602))/i, models: [
       [/\bGC\s?-?(315|400|600)(Plus|Link|Mains)?(?![\w])/gi, (m) => `GC${m[1]}${m[2] ? m[2][0].toUpperCase() + m[2].slice(1).toLowerCase() : ""}`, true],
       [/\bDST\s?-?4602\s?Evolution(?![\w])/gi, () => "DST4602Evolution", true]] },
+    // to-hang-ban-chuan (08/12/2026): Rehlko (Kohler) APM, only the models a saved datasheet names ([rehlko-controls 1001] APM303,
+    // [1002] APM403). "APM403S" / "APM403P" (the two versions the APM403 sheet names: single set / paralleling) are read as models of
+    // their own, so a line about the paralleling APM403P is not given to APM403. The make word only right before a model ("Rehlko
+    // APM403"), like SICES: no bare "Rehlko" / "Kohler" controller (Kohler is also an engine make in many rows).
+    { brand: "Rehlko", word: /\brehlko\s+(?=APM\s?-?\d)/i, models: [[/\bAPM\s?-?(303|403)([SP])?(?![\w])/gi, (m) => `APM${m[1]}${m[2] ? m[2].toUpperCase() : ""}`]] },
     { brand: "Harsen", word: /\bharsen\b/i, models: [] },
     { brand: "Mebay", word: /\bmebay\b/i, models: [] },
     { brand: "Lixise", word: /\blixise\b/i, models: [] },
