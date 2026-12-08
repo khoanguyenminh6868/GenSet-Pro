@@ -1,0 +1,405 @@
+doc	truong	ncc	n	gia_tri	dong_nguon	o_nguon	gia_tri_kiem
+alternator:S0L1H1	insulation	fdk-energy	1077	H	H	ok	ok
+alternator:S0L1H1	ratings	stamford-avk-china	1081	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 13.6 | 13.1 | 12.5 | 11.3	ok	GIÁ-TRỊ?
+alternator:S0L1H1	ratings	stamford-avk-china	1081	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 13.6 | 13.1 | 12.5 | 11.3	ok	GIÁ-TRỊ?
+alternator:S0L1H1	ratings	stamford-avk-china	1081	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 13.6 | 13.1 | 12.5 | 11.3	ok	GIÁ-TRỊ?
+alternator:S0L1H1	ratings	stamford-avk-china	1081	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 13.6 | 13.1 | 12.5 | 11.3	ok	GIÁ-TRỊ?
+alternator:S0L2G1	insulation	fdk-energy	1080	H	H	ok	ok
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 20.1 | 22.0 | 22.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 20.1 | 22.0 | 22.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 18.3 | 20.0 | 20.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 16.7 | 18.2 | 18.2	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 16.7 | 18.2 | 18.2	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 25.6 | 21.1 | 22.4	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 25.6 | 21.1 | 22.4	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 480, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 23.2 | 24.6	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 16.7 | 18.2 | 18.2	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 24.0 | 19.2 | 20.4	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 24.0 | 19.2 | 20.4	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 480, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 21.8	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 20.1 | 22.0 | 22.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 20.1 | 22.0 | 22.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 19.5 | 21.3 | 21.3	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 20.1 | 22.0 | 22.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 19.5 | 21.3 | 21.3	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| N/A | 19.5 | 21.3 | 21.3	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 23.2 | 24.6	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 480, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 26.4 | 22.6 | 24.0	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 23.2 | 24.6	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 23.2 | 24.6	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 480, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 25.6 | 21.1 | 22.4	ok	GIÁ-TRỊ?
+alternator:S0L2G1	ratings	stamford-avk-china	1082	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| N/A | 26.4 | 22.6 | 24.0	ok	GIÁ-TRỊ?
+alternator:S0L2M1	insulation	fdk-energy	1001	H	H	ok	ok
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 13.1 13.0 12.7 | 14.4 14.3 14.0 | 15.6 15.4 15.1 | 15.9 15.7 15.4	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2M1	ratings	stamford-avk-china	1080	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 14.1 14.6 14.9 | 15.3 15.9 16.2 | 16.5 17.2 17.5 | 16.8 17.5 17.8	ok	GIÁ-TRỊ?
+alternator:S0L2P1	insulation	fdk-energy	1081	H	H	ok	ok
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 15.8 15.6 15.3 | 17.3 17.1 16.8 | 18.7 18.5 18.1 | 19.1 18.8 18.5	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S0L2P1	ratings	stamford-avk-china	1077	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 16.9 17.6 17.9 | 18.4 19.1 19.4 | 19.8 20.6 21.0 | 20.2 21.0 21.4	ok	GIÁ-TRỊ?
+alternator:S1L2J1	insulation	stamford-avk-china	1083	H	| Insulation System | Class H	ok	ok
+alternator:S1L2J1	ratings	stamford-avk-china	1083	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 47.7 | 46.0 | 43.8 | 39.4	ok	GIÁ-TRỊ?
+alternator:S1L2J1	ratings	stamford-avk-china	1083	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 47.7 | 46.0 | 43.8 | 39.4	ok	GIÁ-TRỊ?
+alternator:S1L2J1	ratings	stamford-avk-china	1083	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 47.7 | 46.0 | 43.8 | 39.4	ok	GIÁ-TRỊ?
+alternator:S1L2J1	ratings	stamford-avk-china	1083	{'voltage': 600, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 47.7 | 46.0 | 43.8 | 39.4	ok	GIÁ-TRỊ?
+alternator:S1L2K1	insulation	fdk-energy	1002	H	H	ok	ok
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 20.3 20.4 20.4 | 22.3 22.4 22.4 | 24.1 24.2 24.2 | 24.6 24.6 24.6	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2K1	ratings	stamford-avk-china	1076	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.5 23.0 23.8 | 24.5 25.0 25.9 | 26.4 27.0 28.0 | 26.9 27.5 28.5	ok	GIÁ-TRỊ?
+alternator:S1L2N1	insulation	fdk-energy	1003	H	H	ok	ok
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 22.9 22.9 22.9 | 25.1 25.2 25.2 | 27.1 27.2 27.2 | 27.6 27.7 27.7	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 220, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 230, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2N1	ratings	stamford-avk-china	1078	{'voltage': 240, 'connection': 'Double Delta', 'phases': 1, 	| kVA | 25.3 25.8 26.8 | 27.5 28.1 29.2 | 29.7 30.3 31.5 | 30.3 30.9 32.1	ok	GIÁ-TRỊ?
+alternator:S1L2R1	insulation	gfe-power	1038	H	H	ok	ok
+alternator:S1L2R1	ratings	gfe-power	1040	{'voltage': 230, 'connection': None, 'phases': 1, 'hz': 50, 	| kVA | 33.0 | 35.6 | 32.0 | 34.6 | 30.0 | 32.4 | 27.3 | 29.5	ok	GIÁ-TRỊ?
+alternator:S1L2R1	ratings	gfe-power	1040	{'voltage': 230, 'connection': None, 'phases': 1, 'hz': 50, 	| kVA | 33.0 | 35.6 | 32.0 | 34.6 | 30.0 | 32.4 | 27.3 | 29.5	ok	GIÁ-TRỊ?
+alternator:S1L2R1	ratings	gfe-power	1040	{'voltage': 230, 'connection': None, 'phases': 1, 'hz': 50, 	| kVA | 33.0 | 35.6 | 32.0 | 34.6 | 30.0 | 32.4 | 27.3 | 29.5	ok	GIÁ-TRỊ?
+alternator:S1L2R1	ratings	gfe-power	1040	{'voltage': 230, 'connection': None, 'phases': 1, 'hz': 50, 	| kVA | 33.0 | 35.6 | 32.0 | 34.6 | 30.0 | 32.4 | 27.3 | 29.5	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	insulation	fdk-energy	1004	H	H	ok	ok
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 70.0 | 70.0 | 70.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 70.0 | 70.0 | 70.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 70.0 | 70.0 | 70.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 65.0 | 65.0 | 65.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 65.0 | 65.0 | 65.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 65.0 | 65.0 | 65.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 75.0 | 75.0 | 75.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 73.8 | 73.8 | 73.8	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 75.0 | 75.0 | 75.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| kVA | 75.0 | 75.0 | 75.0	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 73.8 | 73.8 | 73.8	ok	GIÁ-TRỊ?
+alternator:S1L2Y1	ratings	stamford-avk-china	1075	{'voltage': 416, 'connection': None, 'phases': 3, 'hz': 60, 	| - | 73.8 | 73.8 | 73.8	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	insulation	fdk-energy	1018	H	H	ok	ok
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1DG41	ratings	stamford-avk-china	1084	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 475 | 500 | 500 | 475 | 455 | 480 | 480 | 455 | 430 | 450 | 450 | 430 | 390 | 410 | 410 | 390	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	insulation	fdk-energy	1093	H	H	ok	ok
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 380, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 400, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 415, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+alternator:S4L1SD4	ratings	stamford-avk-china	1087	{'voltage': 440, 'connection': None, 'phases': 3, 'hz': 50, 	| kVA | 330 | 330 | 330 | 320 | 320 | 320 | 320 | 310 | 300 | 300 | 300 | 290 | 280 | 280 | 280 | 270	ok	GIÁ-TRỊ?
+controller:DKG317	dc_supply	datakom	1004	9.0 to 33.0 V-DC	| latching and contact type. | DC Supply Range: 9.0 to 33.0 V-DC	ok	ok
+controller:DKG317	dimensions	datakom	1004	172x 134 x 46 mm (WxHxD)	| Using two Relay Expansion Modules, the number of relays | Dimensions: 172x 134 x 46 mm (WxHxD)	ok	ok
+controller:DKG317	ecu_support	datakom	1004	True	| both manually and remotely. The manual control is | J1939 ECU warnings displayed as text	ok	ok
+controller:DKG317	languages	datakom	1004	Multiple language support	| pushbuttons, and do not require an external unit. | Multiple language support	ok	ok
+controller:DKG317	measure_frequency	datakom	1004	0-100 Hz	| configurable with selectable names, alarm type, polling, | Alternator frequency: 0-100 Hz.	ok	ok
+controller:DKG317	operating_temp	datakom	1004	-40°C (-40°F) to 70°C	| The unit provides 4 relay outputs and 2 of them have | Operating temp.: -40°C (-40°F) to 70°C (158°F).	ok	ok
+controller:DKG317	remote_monitoring	datakom	1004	True	| modems. | Free MS-Windows Remote monitoring SW	ok	ok
+controller:DKG317	remote_start	datakom	1004	True	remote control is made via the REMOTE START	ok	ok
+controller:DKG317	rs232	datakom	1004	True	| standard RS-232 serial port, connecting either to a PC, PLC or | UL 2200, 1st Edition.	ok	ok
+controller:DKG317	ul	datakom	1004	True	| The unit provides the user with large telemetry facilities via its | UL 508, Edition 17	ok	ok
+controller:DSE6010	auto_start_stop	deep-sea-electronics	1042	True	| AUTO START & AUTO MAINS FAILURE | BS EN 61000-6-2	ok	ok
+controller:DSE6010	can	deep-sea-electronics	1042	True	| configurable on CAN version) | mains (utility) and generator	ok	ok
+controller:DSE6010	event_log	deep-sea-electronics	1042	5	| • Event Log (5) | information for monitoring and	ok	ok
+controller:DSE6010	remote_start	deep-sea-electronics	1042	True	| • Remote Start input | maintenance periods	ok	ok
+controller:DSE6010	usb	deep-sea-electronics	1042	True	| USB | CONFIGURABLE	ok	ok
+controller:DSE6020	auto_start_stop	deep-sea-electronics	1042	True	| AUTO START & AUTO MAINS FAILURE | BS EN 61000-6-2	ok	ok
+controller:DSE6020	can	deep-sea-electronics	1042	True	| of CAN engines | 215 mm x 158 mm x 42 mm	ok	ok
+controller:DSE6020	event_log	deep-sea-electronics	1042	5	| • Event Log (5) | information for monitoring and	ok	ok
+controller:DSE6020	mains_failure	deep-sea-electronics	1042	True	| is an Auto Mains (Utility) Failure | pick-up/alternator sensing) engine | Ab/Ae Cold Test -30 oC	ok	ok
+controller:DSE6020	remote_start	deep-sea-electronics	1042	True	| • Remote Start input | maintenance periods	ok	ok
+controller:DSE6020	usb	deep-sea-electronics	1042	True	| USB | CONFIGURABLE	ok	ok
+controller:DSE7410	auto_start_stop	deep-sea-electronics	1045	True	| AUTO START & AUTO MAINS FAILURE MODULES | CONTINUOUS VOLTAGE RATING	ok	ok
+controller:DSE7410	can	deep-sea-electronics	1045	True	| • Tier 4 CAN engine support | communications	ok	ok
+controller:DSE7410	data_logging	deep-sea-electronics	1045	True	| • Data logging to assist with fault | 8 mm	ok	ok
+controller:DSE7410	display	deep-sea-electronics	1045	4-Line back-lit LCD text display	| • 4-Line back-lit LCD text display | dummy load outputs)	ok	ok
+controller:DSE7410	ethernet	deep-sea-electronics	1045	True	| Unbalanced load protection | • Built in ethernet communications	ok	ok
+controller:DSE7410	event_log	deep-sea-electronics	1045	250	| • Configurable event log (250) | RS232, RS485 & Ethernet	ok	ok
+controller:DSE7410	front_ip	deep-sea-electronics	1045	IP65	| User selectable simultaneous | • IP65 rating (with supplied gasket) | 240 mm x 181 mm x 42 mm	ok	ok
+controller:DSE7410	languages	deep-sea-electronics	1045	Configurable display languages	| Configurable display languages | • Increased input and output | 10,000 Hz (max)	ok	ok
+controller:DSE7410	modbus_rtu	deep-sea-electronics	1045	True	| MODBUS RTU & TCP support | functions to meet specific | 8.7" x 6.3"	ok	ok
+controller:DSE7410	plc	deep-sea-electronics	1045	True	| • Drag & drop advanced PLC editor | •	ok	ok
+controller:DSE7410	prot_earth_fault	deep-sea-electronics	1045	True	| Independent Earth Fault trip | provides advanced remote | 3.5 Hz to 75 Hz	ok	ok
+controller:DSE7410	prot_reverse_power	deep-sea-electronics	1045	True	| Reverse power (kW) protection | clarity | 15 V to 333 V AC (L-N)	ok	ok
+controller:DSE7410	rs232	deep-sea-electronics	1045	True	| • Configurable event log (250) | RS232, RS485 & Ethernet	ok	ok
+controller:DSE7410	rs485	deep-sea-electronics	1045	True	| • Configurable event log (250) | RS232, RS485 & Ethernet	ok	ok
+controller:DSE7410	scheduler	deep-sea-electronics	1045	True	| • Multiple date and time scheduler | BUS (DSE7410)	ok	ok
+controller:DSE7410	usb	deep-sea-electronics	1045	True	| USB connectivity | monitoring	ok	ok
+controller:DSE7420	auto_start_stop	deep-sea-electronics	1045	True	| AUTO START & AUTO MAINS FAILURE MODULES | CONTINUOUS VOLTAGE RATING	ok	ok
+controller:DSE7420	can	deep-sea-electronics	1045	True	| • Tier 4 CAN engine support | communications	ok	ok
+controller:DSE7420	data_logging	deep-sea-electronics	1045	True	| • Data logging to assist with fault | 8 mm	ok	ok
+controller:DSE7420	display	deep-sea-electronics	1045	4-Line back-lit LCD text display	| • 4-Line back-lit LCD text display | dummy load outputs)	ok	ok
+controller:DSE7420	ethernet	deep-sea-electronics	1045	True	| Unbalanced load protection | • Built in ethernet communications	ok	ok
+controller:DSE7420	event_log	deep-sea-electronics	1045	250	| • Configurable event log (250) | RS232, RS485 & Ethernet	ok	ok
+controller:DSE7420	front_ip	deep-sea-electronics	1045	IP65	| User selectable simultaneous | • IP65 rating (with supplied gasket) | 240 mm x 181 mm x 42 mm	ok	ok
+controller:DSE7420	languages	deep-sea-electronics	1045	Configurable display languages	| Configurable display languages | • Increased input and output | 10,000 Hz (max)	ok	ok
+controller:DSE7420	mains_failure	deep-sea-electronics	1045	True	| AUTO START & AUTO MAINS FAILURE MODULES | CONTINUOUS VOLTAGE RATING	ok	ok
+controller:DSE7420	modbus_rtu	deep-sea-electronics	1045	True	| MODBUS RTU & TCP support | functions to meet specific | 8.7" x 6.3"	ok	ok
+controller:DSE7420	plc	deep-sea-electronics	1045	True	| • Drag & drop advanced PLC editor | •	ok	ok
+controller:DSE7420	prot_earth_fault	deep-sea-electronics	1045	True	| Independent Earth Fault trip | provides advanced remote | 3.5 Hz to 75 Hz	ok	ok
+controller:DSE7420	prot_reverse_power	deep-sea-electronics	1045	True	| Reverse power (kW) protection | clarity | 15 V to 333 V AC (L-N)	ok	ok
+controller:DSE7420	rs232	deep-sea-electronics	1045	True	| • Configurable event log (250) | RS232, RS485 & Ethernet	ok	ok
+controller:DSE7420	rs485	deep-sea-electronics	1045	True	| • Configurable event log (250) | RS232, RS485 & Ethernet	ok	ok
+controller:DSE7420	scheduler	deep-sea-electronics	1045	True	| • Multiple date and time scheduler | •	ok	ok
+controller:DSE7420	usb	deep-sea-electronics	1045	True	| USB connectivity | monitoring	ok	ok
+controller:DSE7450	auto_start_stop	deep-sea-electronics	1056	True	| Fuel usage monitor and low level | • Automatic start/stop according to | 3.5 Hz to 75 Hz	ok	ok
+controller:DSE7450	can	deep-sea-electronics	1056	True	| FLEXIBLE WITH CAN | MAGNETIC	ok	ok
+controller:DSE7450	ethernet	deep-sea-electronics	1056	True	| replacement and fuel usage. | RS485 & Ethernet ports as well as | This data sheet refers to V2+ | BS EN 60068-2-27	ok	ok
+controller:DSE7450	languages	deep-sea-electronics	1056	multiple languages possible	| with multiple languages possible | •	ok	ok
+controller:DSE7450	mains_failure	deep-sea-electronics	1056	True	| • Mains (utility) failure detection | •	ok	ok
+controller:DSE7450	prot_overcurrent	deep-sea-electronics	1056	True	DC alarms for overcurrent &	ok	ok
+controller:DSE7450	remote_monitoring	deep-sea-electronics	1056	True	| • kW overload alarms | SCADA monitoring via DSE	ok	ok
+controller:DSE7450	rs232	deep-sea-electronics	1056	True	| reduce engine maintenance/ | The module includes USB, RS232,	ok	ok
+controller:DSE7450	rs485	deep-sea-electronics	1056	True	| replacement and fuel usage. | RS485 & Ethernet ports as well as | This data sheet refers to V2+ | BS EN 60068-2-27	ok	ok
+controller:DSE7450	usb	deep-sea-electronics	1056	True	| A to B USB cable. | HUMIDITY	ok	ok
+controller:DSE7510	auto_start_stop	deep-sea-electronics	1057	True	| AUTO START & LOAD SHARE CONTROL MODULE | EMC Generic Immunity Standard for	ok	ok
+controller:DSE7510	can	deep-sea-electronics	1057	True	| CAN and Magnetic Pick-up/Alt. | • Real-time clock provides | 3.5 Hz to 75 Hz	ok	ok
+controller:DSE7510	dead_bus	deep-sea-electronics	1057	True	| closing onto dead bus. Direct and | dedicated terminals for system	ok	ok
+controller:DSE7510	display	deep-sea-electronics	1057	4-Line back-lit LCD text display	| • 4-Line back-lit LCD text display | •	ok	ok
+controller:DSE7510	event_log	deep-sea-electronics	1057	25	| • Synchronising up to 16 generators | • | Event log (25)	ok	ok
+controller:DSE7510	languages	deep-sea-electronics	1057	Configurable display languages	| Configurable display languages | • Surplus energy / power can be	ok	ok
+controller:DSE7510	languages	deep-sea-electronics	1057	Multiple display languages	| • Multiple display languages | •	ok	ok
+controller:DSE7510	load_demand	deep-sea-electronics	1057	True	| • Generator load demand | •	ok	ok
+controller:DSE7510	load_sharing	deep-sea-electronics	1057	True	| AUTO START & LOAD SHARE CONTROL MODULE | EMC Generic Immunity Standard for	ok	ok
+controller:DSE7510	max_sets	deep-sea-electronics	1057	16	| functionality for diesel and gas | annunciate engine shutdowns, | • Synchronising up to 16 gen-sets | BS EN 60068-2-1	ok	ok
+controller:DSE7510	prot_earth_fault	deep-sea-electronics	1057	True	| Independent Earth Fault trip | advanced remote monitoring at | Offset Volts + / - 10 V DC	ok	ok
+controller:DSE7510	prot_mains_decoupling	deep-sea-electronics	1057	True	| • R.O.C.O.F & Vector Shift | •	ok	ok
+controller:DSE7510	remote_monitoring	deep-sea-electronics	1057	True	| Engine protection alarms | • Remote monitoring of module	ok	ok
+controller:DSE7510	rs232	deep-sea-electronics	1057	True	| with built-in synchroscope and | RS232 and RS485 ports as well as	ok	ok
+controller:DSE7510	rs485	deep-sea-electronics	1057	True	| with built-in synchroscope and | RS232 and RS485 ports as well as	ok	ok
+controller:DSE7510	scheduler	deep-sea-electronics	1057	True	| Multiple date and time scheduler | • 132 x 64 pixel ratio display for | 15 V - 333 V AC (L-N)	ok	ok
+controller:DSE7510	synchronising	deep-sea-electronics	1057	True	| functionality for diesel and gas | annunciate engine shutdowns, | • Synchronising up to 16 gen-sets | BS EN 60068-2-1	ok	ok
+controller:DSE8003	ethernet	deep-sea-electronics	1058	True	| DC POWER | ETHERNET | RS232 | RS485	ok	ok
+controller:DSE8003	front_ip	deep-sea-electronics	1058	IP65	BS EN 60529 IP65 - Front of module when	ok	ok
+controller:DSE8003	remote_monitoring	deep-sea-electronics	1058	True	• Remote monitoring	ok	ok
+controller:DSE8003	rs232	deep-sea-electronics	1058	True	| DC POWER | ETHERNET | RS232 | RS485	ok	ok
+controller:DSE8003	rs485	deep-sea-electronics	1058	True	| RS485. | BS EN 60068-2-27	ok	ok
+controller:DSE8003	usb	deep-sea-electronics	1058	True	| DC ALARM OUTPUTS | USB HOST*	ok	ok
+controller:DSE8004	ethernet	deep-sea-electronics	1059	True	| • RS232, RS485 and Ethernet | clarity	ok	ok
+controller:DSE8004	front_ip	deep-sea-electronics	1059	IP65	BS EN 60529 IP65 - Front of module when	ok	ok
+controller:DSE8004	rs232	deep-sea-electronics	1059	True	| • RS232, RS485 and Ethernet | clarity	ok	ok
+controller:DSE8004	rs485	deep-sea-electronics	1059	True	| • RS232, RS485 and Ethernet | clarity	ok	ok
+controller:DSE8004	usb	deep-sea-electronics	1059	True	| USB HOST | USB SLAVE	ok	ok
+controller:DSE8005	ethernet	deep-sea-electronics	1060	True	network using Ethernet.	ok	ok
+controller:DSE8005	remote_monitoring	deep-sea-electronics	1060	True	SCADA SUITE PC SOFTWARE	ok	ok
+controller:DSE8005	rs485	deep-sea-electronics	1060	True	RS485 or existing company	ok	ok
+controller:DSE8610	auto_start_stop	deep-sea-electronics	1041	True	| SYNCHRONISING AUTO START LOAD SHARE | ELECTRO MAGNETIC COMPATIBILITY	ok	ok
+controller:DSE8610	can	deep-sea-electronics	1041	True	| CAN, MPU and Frequency speed | KEY BENEFITS	ok	ok
+controller:DSE8610	data_logging	deep-sea-electronics	1041	True	| • Data logging and trending | • DSE2548LEDExpansionModule | 8.7" x 6.3"	ok	ok
+controller:DSE8610	dead_bus	deep-sea-electronics	1041	True	| and audible sounder. | • Dead bus synchronising | BS EN 60529	ok	ok
+controller:DSE8610	ethernet	deep-sea-electronics	1041	True	| ETHERNET | +	ok	ok
+controller:DSE8610	front_ip	deep-sea-electronics	1041	IP65	| • 11 Configurable inputs | scheduler | • IP65 rating (with supplied gasket)	ok	ok
+controller:DSE8610	languages	deep-sea-electronics	1041	Configurable display languages	| Configurable display languages | monitoring.	ok	ok
+controller:DSE8610	load_demand	deep-sea-electronics	1041	True	| The DSE8610 monitors the | • Generator load demand | BS EN 60068-2-30	ok	ok
+controller:DSE8610	load_sharing	deep-sea-electronics	1041	True	| SYNCHRONISING AUTO START LOAD SHARE | ELECTRO MAGNETIC COMPATIBILITY	ok	ok
+controller:DSE8610	plc	deep-sea-electronics	1041	True	| Five key menu navigation | programmable logic control (PLC) | 0 V to 10 V DC	ok	ok
+controller:DSE8610	prot_earth_fault	deep-sea-electronics	1041	True	| • Independent earth fault protection | alarms	ok	ok
+controller:DSE8610	prot_mains_decoupling	deep-sea-electronics	1041	True	• R.O.C.O.F. and vector shift	ok	ok
+controller:DSE8610	prot_reverse_power	deep-sea-electronics	1041	True	| • Reverse power (kW & kV Ar) | •	ok	ok
+controller:DSE8610	remote_monitoring	deep-sea-electronics	1041	True	| • Remote SCADA monitoring via | •	ok	ok
+controller:DSE8610	rs232	deep-sea-electronics	1041	True	| DSENET® | RS232	ok	ok
+controller:DSE8610	rs485	deep-sea-electronics	1041	True	| • User configurable RS232, RS485 | •	ok	ok
+controller:DSE8610	scheduler	deep-sea-electronics	1041	True	| • 11 Configurable inputs | scheduler | • IP65 rating (with supplied gasket)	ok	ok
+controller:DSE8610	synchronising	deep-sea-electronics	1041	True	| SYNCHRONISING AUTO START LOAD SHARE | ELECTRO MAGNETIC COMPATIBILITY	ok	ok
+controller:DSE8610	usb	deep-sea-electronics	1041	True	| AND | USB | USB	ok	ok
+controller:DSE8620	can	deep-sea-electronics	1046	True	| FLEXIBLE WITH CAN | MAGNETIC PICK-UP	ok	ok
+controller:DSE8620	data_logging	deep-sea-electronics	1046	True	| Data logging and trending | • Real-time clock provides accurate	ok	ok
+controller:DSE8620	ethernet	deep-sea-electronics	1046	True	| suitable for paralleling single | RS485 & Ethernet for remote PC | time, the DSE8xxx Series is ideal | BS EN 60068-2-1	ok	ok
+controller:DSE8620	event_log	deep-sea-electronics	1046	250	| • MODBUS RTU & TCP support | • | Configurable event log (250) | • DSE2548LEDExpansionModule	ok	ok
+controller:DSE8620	front_ip	deep-sea-electronics	1046	IP65	| LED and LCD alarm indication | • IP65 rating (with supplied gasket)	ok	ok
+controller:DSE8620	languages	deep-sea-electronics	1046	Configurable display languages	| Configurable display languages | offers increased resistance to water | +/- 10 V DC	ok	ok
+controller:DSE8620	languages	deep-sea-electronics	1046	multiple languages	| (multiple languages available), by | panel. | 15 gn in 11 mS	ok	ok
+controller:DSE8620	load_demand	deep-sea-electronics	1046	True	| • Generator load demand | Db Damp Heat Cyclic 20/55 oC	ok	ok
+controller:DSE8620	load_sharing	deep-sea-electronics	1046	True	| load share applications. | Bb/Be Dry Heat +70 oC	ok	ok
+controller:DSE8620	mains_failure	deep-sea-electronics	1046	True	| SYNCHRONISING AUTO MAINS FAILURE | ELECTRO-MAGNETIC COMPATIBILITY	ok	ok
+controller:DSE8620	modbus_rtu	deep-sea-electronics	1046	True	| • MODBUS RTU & TCP support | • | Configurable event log (250) | • DSE2548LEDExpansionModule	ok	ok
+controller:DSE8620	plc	deep-sea-electronics	1046	True	| Fully configurable using DSE | programmable logic control (PLC) | 1000Ω	ok	ok
+controller:DSE8620	prot_earth_fault	deep-sea-electronics	1046	True	| • Independent earth fault protection | alarms	ok	ok
+controller:DSE8620	prot_mains_decoupling	deep-sea-electronics	1046	True	| • R.O.C.O.F. and vector shift | HUMIDITY	ok	ok
+controller:DSE8620	prot_reverse_power	deep-sea-electronics	1046	True	| • Reverse power (kW & kV Ar) | •	ok	ok
+controller:DSE8620	remote_monitoring	deep-sea-electronics	1046	True	| • Remote SCADA monitoring via | •	ok	ok
+controller:DSE8620	rs232	deep-sea-electronics	1046	True	| (Utility) Failure Control Module | are also available via RS232,	ok	ok
+controller:DSE8620	rs485	deep-sea-electronics	1046	True	| suitable for paralleling single | RS485 & Ethernet for remote PC | time, the DSE8xxx Series is ideal | BS EN 60068-2-1	ok	ok
+controller:DSE8620	synchronising	deep-sea-electronics	1046	True	| SYNCHRONISING AUTO MAINS FAILURE | ELECTRO-MAGNETIC COMPATIBILITY	ok	ok
+controller:DSE8620	usb	deep-sea-electronics	1046	True	| USB | USB	ok	ok
+controller:DSE8660	data_logging	deep-sea-electronics	1047	True	| • Data logging and trending | • Ethernet communication	ok	ok
+controller:DSE8660	display	deep-sea-electronics	1047	4-Line back-lit LCD text display	| • 4-Line back-lit LCD text display | provides built in advanced	ok	ok
+controller:DSE8660	ethernet	deep-sea-electronics	1047	True	| automatic transfer switch capability. | RS485 & Ethernet for remote PC | time, the DSE8xxx Series is ideal | BS EN 60068-2-1	ok	ok
+controller:DSE8660	event_log	deep-sea-electronics	1047	250	| • Positive & negative kVAr export | • | Configurable event log (250)	ok	ok
+controller:DSE8660	front_ip	deep-sea-electronics	1047	IP65	| Multiple entry scheduler | • | IP65 rating (with supplied gasket) | 9.4" x 7.1" x 1.6"	ok	ok
+controller:DSE8660	languages	deep-sea-electronics	1047	Multiple display languages	| • Multiple display languages | remote monitoring.	ok	ok
+controller:DSE8660	languages	deep-sea-electronics	1047	multiple languages	| (multiple languages available), by | • Bus failure detection	ok	ok
+controller:DSE8660	load_demand	deep-sea-electronics	1047	True	| • Generator load demand | Hours	ok	ok
+controller:DSE8660	load_sharing	deep-sea-electronics	1047	True	| load share applications. | Bb/Be Dry Heat +70oC	ok	ok
+controller:DSE8660	mains_failure	deep-sea-electronics	1047	True	| • Mains (utility) failure detection | •	ok	ok
+controller:DSE8660	plc	deep-sea-electronics	1047	True	| Customisable status screens | (PLC) | 2 A DC at supply voltage	ok	ok
+controller:DSE8660	prot_mains_decoupling	deep-sea-electronics	1047	True	| • R.O.C.O.F. and vector shift | Hours	ok	ok
+controller:DSE8660	remote_monitoring	deep-sea-electronics	1047	True	| • Multiple display languages | remote monitoring.	ok	ok
+controller:DSE8660	rs232	deep-sea-electronics	1047	True	| single or multi-mains controller with | are also available via RS232,	ok	ok
+controller:DSE8660	rs485	deep-sea-electronics	1047	True	| automatic transfer switch capability. | RS485 & Ethernet for remote PC | time, the DSE8xxx Series is ideal | BS EN 60068-2-1	ok	ok
+controller:DSE8660	scheduler	deep-sea-electronics	1047	True	| Multiple entry scheduler | • | IP65 rating (with supplied gasket) | 9.4" x 7.1" x 1.6"	ok	ok
+controller:DSE8660	synchronising	deep-sea-electronics	1047	True	| synchronisation with the mains | An extensive number of fixed and	ok	ok
+controller:DSE8660	usb	deep-sea-electronics	1047	True	| AND | USB | USB	ok	ok
+engine:1103A33G	aspiration	fdk-energy	1081	natural	Naturally	ok	GIÁ-TRỊ?
+engine:1103A33G	bore_stroke	cgm-italia	1006	105 × 127	105 x 127 mm	ok	GIÁ-TRỊ?
+engine:1103A33G	compression	depco-power	2437	19.25	19.25:1	ok	ok
+engine:1103A33G	cooling	perkins	1031	Water-cooled	Water-cooled	ok	ok
+engine:1103A33G	displacement	agestar	111	3.3	3.3	ok	ok
+engine:1103A33G	engine_type	perkins	1031	4 stroke	4 stroke	ok	ok
+engine:1103A33G	oil_capacity	perkins	1031	7.9 litres	7.9 litres	ok	ok
+engine:1103A33TG1	aspiration	fdk-energy	1082	turbo	Turbo charged	ok	GIÁ-TRỊ?
+engine:1103A33TG1	bore_stroke	cgm-italia	1007	105 × 127	105 x 127 mm	ok	GIÁ-TRỊ?
+engine:1103A33TG1	compression	depco-power	2436	17.25	17.25:1	ok	ok
+engine:1103A33TG1	cooling	perkins	1032	Water-cooled	Water-cooled	ok	ok
+engine:1103A33TG1	displacement	agestar	111	3.3	3.3	ok	ok
+engine:1103A33TG1	engine_type	perkins	1032	4 stroke	4 stroke	ok	ok
+engine:1103A33TG2	aspiration	fdk-energy	1083	turbo	Turbo charged	ok	GIÁ-TRỊ?
+engine:1103A33TG2	bore_stroke	cgm-italia	1008	105 × 127	105 x 127 mm	ok	GIÁ-TRỊ?
+engine:1103A33TG2	compression	depco-power	2435	17.25	17.25:1	ok	ok
+engine:1103A33TG2	cooling	perkins	1034	Water-cooled	Water-cooled	ok	ok
+engine:1103A33TG2	displacement	agestar	111	3.3	3.3	ok	ok
+engine:1103A33TG2	engine_type	perkins	1034	4 stroke	4 stroke	ok	ok
+engine:1104A44TG1	aspiration	fdk-energy	1084	turbo	Turbo charged	ok	GIÁ-TRỊ?
+engine:1104A44TG1	bore_stroke	depco-power	2434	105 × 127	105 X 127	ok	GIÁ-TRỊ?
+engine:1104A44TG1	compression	depco-power	2434	17.25	17.25:1	ok	ok
+engine:1104A44TG1	cooling	perkins	1037	Water-cooled	Water-cooled	ok	ok
+engine:1104A44TG1	displacement	agestar	111	4.4	4.4	ok	ok
+engine:1104A44TG1	engine_type	perkins	1037	4 stroke	4 stroke	ok	ok
+engine:1104A44TG1	oil_capacity	perkins	1037	8.0 litres	8.0 litres	ok	ok
+engine:1104A44TG2	aspiration	fdk-energy	1085	turbo	Turbo charged	ok	GIÁ-TRỊ?
+engine:1104A44TG2	bore_stroke	cgm-italia	1009	105 × 127	105 x 127 mm	ok	GIÁ-TRỊ?
+engine:1104A44TG2	compression	depco-power	2432	17.25	17.25:1	ok	ok
+engine:1104A44TG2	cooling	perkins	1033	Water-cooled	Water-cooled	ok	ok
+engine:1104A44TG2	displacement	agestar	111	4.4	4.4	ok	ok
+engine:1104A44TG2	engine_type	perkins	1033	4 stroke	4 stroke	ok	ok
+engine:1104C44TAG2	bore_stroke	cgm-italia	1010	105 × 127	105 x 127 mm	ok	GIÁ-TRỊ?
+engine:1104C44TAG2	cooling	perkins	1035	Water-cooled	Water-cooled	ok	ok
+engine:2206AE13TAG2	compression	gb-power	1021	16.3	16.3:1	ok	ok
+engine:2206AE13TAG2	cooling	perkins	1043	Water-cooled	Water-cooled	ok	ok
+engine:2206AE13TAG3	compression	gb-power	1022	16.3	16.3:1	ok	ok
+engine:2206AE13TAG3	cooling	perkins	1044	Water-cooled	Water-cooled	ok	ok
+engine:2506AE15TAG1	aspiration	perkins	1045	turbo_aftercooled	Turbocharged and air-to-air charge cooled	ok	GIÁ-TRỊ?
+engine:2506AE15TAG1	bore_stroke	cgm-italia	1021	137 × 171	137 x 171 mm	ok	GIÁ-TRỊ?
+engine:2506AE15TAG1	compression	perkins	1045	16	16:1	ok	ok
+engine:2506AE15TAG1	cooling	perkins	1045	Water-cooled	Water-cooled	ok	ok
+engine:2506AE15TAG1	displacement	cgm-italia	1021	15.2	15200 cc	ok	ok
+engine:2506AE15TAG1	engine_type	perkins	1045	4 stroke	4 stroke	ok	ok
+engine:2506AE15TAG1	oil_capacity	perkins	1045	62 litres	62 litres	ok	ok
+engine:2506CE15TAG2	compression	depco-power	2451	16	16.0:1	ok	ok
+engine:2506CE15TAG2	cooling	huali-shandong	2008	Water-cooled	Water-cooled	ok	ok
+engine:2506CE15TAG2	engine_type	perkins	1040	4 stroke	4 stroke	ok	ok
+engine:2806AE18TAG1A	aspiration	perkins	1042	turbo_aftercooled	Turbocharged and air-to-air charge cooled	ok	GIÁ-TRỊ?
+engine:2806AE18TAG1A	bore_stroke	cgm-italia	1023	145 × 183	145 x 183 mm	ok	GIÁ-TRỊ?
+engine:2806AE18TAG1A	compression	gb-power	1025	14.5	14.5:1	ok	ok
+engine:2806AE18TAG1A	cooling	perkins	1042	Water-cooled	Water-cooled	ok	ok
+engine:2806AE18TAG1A	displacement	agestar	111	18.1	18.1	ok	ok
+engine:2806AE18TAG1A	engine_type	perkins	1042	4 stroke	4 stroke	ok	ok
+engine:2806AE18TAG1A	oil_capacity	perkins	1042	62 litres	62 litres	ok	ok
+engine:2806AE18TAG2	bore_stroke	cgm-italia	1024	145 × 183	145 x 183 mm	ok	GIÁ-TRỊ?
+engine:4008TAG1A	aspiration	perkins	1041	turbo_aftercooled	Turbocharged and air-to-air charge cooled	ok	GIÁ-TRỊ?
+engine:4008TAG1A	bore_stroke	depco-power	2635	160 × 190	160 X 190	ok	GIÁ-TRỊ?
+engine:4008TAG1A	compression	depco-power	2635	13.6	13.6:1	ok	ok
+engine:4008TAG1A	cooling	perkins	1041	Water-cooled	Water-cooled	ok	ok
+engine:4008TAG1A	displacement	agestar	111	30.561	30.561	ok	ok
+engine:4008TAG1A	engine_type	perkins	1041	4 stroke	4 stroke	ok	ok
+engine:4008TAG1A	oil_capacity	perkins	1041	165.6 litres	165.6 litres	ok	ok
+engine:401246TAG2A	displacement	agestar	111	45.842	45.842	ok	ok
+engine:401246TAG2A	oil_capacity	perkins	1036	177.6 litres	177.6 litres	ok	ok

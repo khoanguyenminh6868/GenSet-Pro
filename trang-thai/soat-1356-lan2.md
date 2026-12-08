@@ -1,0 +1,7 @@
+- 2026-12-08 09:26Z (UTC): XONG soát độc lập lần 2 PR #1356, đầu 91f84832 (gộp thử với main a2d26988 sạch).
+- Kết luận: ĐẠT, 0 lỗi chặn. L1–L3 đã sửa đúng; 4 tờ (DSE4310/20, 4410/20, 4510/20, 5510) đã rút; 24/24 lượt Gợi ý: tập cấu hình và bản sao như main, 0 đổi hạng.
+- check-all BĐK: 1 lá đổi (tác giả báo 0): IB2600617747 DSE8610 "Công suất ngược" chưa rõ → đạt, đúng tờ 1041. Thêm 1 lá đầu phát S0L2-P1 số cực → đạt.
+- Bản chuẩn: 38 doc / 355 giá trị mới, mọi raw nguyên văn. verify 0 lỗi; test suppliers 2.453/0 lỗi.
+- Top 30 tự đo: 122 lượt, 290 dòng tăng, chỉ đầu phát S0L2G1 / S1L2J1 / S1L2R1 (giống lần 1); 0 dòng Perkins / DSE.
+- N1 (có sẵn trên main): spec-standard.mjs:650 tìm câu trích kVA bằng includes ("20" khớp "20.1") → 4 câu trích S0L2-G1 lệch dòng.
+- Báo cáo: nghiem-thu/soat-1356-lan2.md (+ .tsv, -top30.tsv). Không câu chờ Khoa; đề xuất tác giả sửa mô tả PR rồi merge.
