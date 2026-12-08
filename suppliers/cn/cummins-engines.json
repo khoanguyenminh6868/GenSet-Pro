@@ -87,6 +87,36 @@
         "QSK50-G7"
       ],
       "file": "sources/cummins-engines/1005.md"
+    },
+    {
+      "n": 1006,
+      "url": "https://www.cummins.com.br/sites/default/files/2019-06/QSB7G5.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| Inc. | | | QSB7-G5 (4/19)"
+      ],
+      "file": "sources/cummins-engines/1006.md"
+    },
+    {
+      "n": 1007,
+      "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070378.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "VTA28-G6"
+      ],
+      "file": "sources/cummins-engines/1007.md"
+    },
+    {
+      "n": 1008,
+      "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070615.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "QSK60-G6"
+      ],
+      "file": "sources/cummins-engines/1008.md"
     }
   ],
   "confidence": "medium",
@@ -157,6 +187,46 @@
         "| Lube oil capacity (l) | 234.7",
         "| Coolant capacity (l) | 294",
         "| Limiting ambient temp.** (°C) | 50"
+      ]
+    },
+    {
+      "n": 1006,
+      "title": "Datasheet: QSB7-G5",
+      "header": [],
+      "rows": [
+        "| Inc. | | | QSB7-G5 (4/19)",
+        "| Fuel system | Direct injection",
+        "| Lube oil capacity (l) | 18.9",
+        "| Coolant capacity (l) | 26",
+        "| Limiting ambient temp.** (°C) | 60 (50Hz); 60 (60Hz)"
+      ]
+    },
+    {
+      "n": 1007,
+      "title": "Datasheet: VTA28-G6",
+      "header": [],
+      "rows": [
+        "VTA28-G6",
+        "| Cylinder block | 12 cylinder",
+        "| Fuel system | Direct Injection Cummins PT",
+        "| Lube oil capacity (l) | 83.0",
+        "| Coolant capacity (l) | 126",
+        "| Limiting ambient temp.** (°C) | 50 (50 Hz)"
+      ]
+    },
+    {
+      "n": 1008,
+      "title": "Datasheet: QSK60-G6",
+      "header": [],
+      "rows": [
+        "QSK60-G6",
+        "| Bore mm | 159",
+        "| Displacement litre | 60.2",
+        "| Cylinder block | 16 cylinder",
+        "| Fuel system | Direct Injection Cummins HPI",
+        "| Lube oil capacity (l) | 280.1",
+        "| Coolant capacity (l) | 537",
+        "| Limiting ambient temp.** (°C) | 40.7"
       ]
     }
   ]
