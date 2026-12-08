@@ -1,23 +1,29 @@
-# gp-cgm-cells-1 — PHẦN 2 (điều phối 08/12/2026, cùng PR #1355; sửa sau soát `soat-1349-1355.md`, đầu 4c00943e)
-SỬA SAU SOÁT (đọc trước)
-- L1 (lỗi, đã sửa): báo cáo cũ "không mã nào trong 58 dòng có tờ hãng trong cn/" SAI. Rà lại 58 dòng + 3 mã Hyundai theo ĐÚNG MÃ trên mọi `sources/<hãng>/` của 56 NCC
-  engine_maker (script `scan` ở scratchpad, không commit): `12M26G900/5` có ở `sources/baudouin/1015.md` ("| N° of Cylinders | 12", "| Displacement (L) | 31.8", dòng
-  "| 12M26G900/5 | 793 | 725 | …") và `119.md` → cgm 800B n1066 GIỮ 12 xi lanh (bỏ dropspec cyl; dung tích 31800 cc của tờ khớp 31,8 L, vốn đã giữ).
-  Các mã còn lại: Hyundai Doosan DP054CC / DP086CB / DP086CE / DP126CD / CE / DP158CC / CD / DP086CCV chỉ nằm trong dòng liệt kê menu của `hd-hyundai-infracore/2001–2013`
-  (không dòng dữ liệu) → không có; `S16R2-PTAW2-E` chỉ ở `mhiet/101.md` (NCC tổ máy, không ghi xi lanh); KDI2504TM40, 4TNV98T, F36ETVP03.A85, 4006-23TA2A, QSG12-G2,
-  QSX15-G8, QSK50-G4, 4M11G90/5, DC13 072A 02 14: 0 tờ hãng; 1706A-E93TAG1 / TAG2, 2206A-E13TAG2 (`perkins/`): chỉ bảng công suất, không xi lanh / dung tích của mã,
-  mà tờ riêng và bảng tổng không lệch về xi lanh nên không cần. Còn lại 2 ca chờ Khoa, GIỮ NGUYÊN như PR (dropspec): GP280 A/S (tờ n1103 `DC09 072A 02 11` 5 xi lanh;
-  `sources/scania-engines/2003.md` "DC09 072A." 5 xi lanh, 9,3 L, mã tờ có đuôi 0211) và cgm 600B (n1061 `6M33G660/5` 6 xi lanh; tờ họ `baudouin/1012.md` /
-  `116.md` ghi 6 xi lanh, 19,6 L nhưng chỉ liệt kê 6M33G660/6).
-- Sửa câu "mỗi lượt đổi đều có ≥ 1 dòng gp / cgm đổi trong `all`": SAI cho 5 lượt (IB2400275648, IB2400482562, IB2500261097, IB2500472394, IB2500512614): ở đó không dòng gp / cgm nào
-  đổi trong `all` / `dropped` / top; nguyên nhân là DỮ LIỆU của khoá: genmac KDI2504TM30 −8 điểm (dòng bảng tổng green-power rời khoá KDI 2504TM-30 sang -40, mất một NCC ghi)
-  và aosif DP158CC bị luật 8 xi lanh loại (số 10 xi lanh của green-power đã bỏ → hết mâu thuẫn). Giải thích từng dòng trong tsv vẫn đúng.
-- Số liệu sau sửa: spec-diff 81 (cyl bỏ 19 = 8 dòng bảng tổng + 11 dòng tờ riêng; disp bỏ 4; model 25; power 26; còn lại như phần 1), 0 mất, 0 thêm, đảo vai 0 → 0;
-  verify 436 / 0 lỗi; test 2.650 (2.648 qua, 2 bỏ qua); quality --check không xấu đi; test `gp-cgm-tong.test.mjs` thêm ca 800B giữ 12.
-- Top 30 đo lại (gốc origin/main 5c1d9f12 ↔ nhánh 4c00943e, cùng bidhist 875 gói / 995 lượt, 0 lỗi): 29 lượt top, 76 `all`, 56 `dropped`; 145 dòng top = 39 RA + 37 VÀO + 69 ĐỔI HẠNG
-  (`gp-cgm-cells-1.tsv`: 63 mã động cơ đổi, 58 dịch hạng, 18 dòng gp / cgm đổi số, 6 NCC khác). Giữ 12 xi lanh của 800B: số dòng và phân loại giống bản đo trước (145; 63 / 58 / 18 / 6); gốc nay là origin/main 5c1d9f12 (bản trước 1a9e2a53).
-- Chờ Khoa (điều phối nhắn): Q1 GP280 A/S, Q2 cgm 600B (đề xuất của soát: giữ 5 / giữ 6 vì khớp tờ hãng); chưa đổi gì cho tới khi có quyết định.
+# gp-cgm-cells-1 — PHẦN 2 (điều phối 08/12/2026, cùng PR #1355; đầu 189ac914, đã gộp origin/main 1c81434e)
+KHOA CHỐT Q1 / Q2 (08/12/2026) — đã áp
+- Q1 GP280 A/S tờ n1103 "DC09 072A 02 11": đuôi là mã cấu hình của DC09 072A của tờ Scania (`sources/scania-engines/2003.md`, 5 xi lanh) → GIỮ 5 xi lanh (bỏ dropspec cyl).
+- Q2 cgm 600B tờ n1061 "6M33G660/5": tờ họ 6M33 (`baudouin/1012.md`, `116.md`) ghi 6 xi lanh cho cả họ → GIỮ 6 (bỏ dropspec cyl).
+- Còn bỏ xi lanh (không có tờ hãng ghi đúng mã): 17 giá trị (bảng tổng 8 + tờ riêng 9: GP220 / 250 / 440 / 505 / 610 / 630 / 700 A/H, GP2800 A/M, GP560 A/S); dung tích bỏ 4 (DP086CB, DP158CC ×2, DP158CD).
+  800B giữ 12 (L1, `baudouin/1015.md`).
+- Số liệu: spec-diff (origin/main 1c81434e ↔ nhánh) 79 bản ghi đổi (cyl bỏ 17, disp bỏ 4, disp thêm 9, cyl thêm 2, bore thêm 2, freq 7, model 25, power 26), 0 mất, 0 thêm, đảo vai 0 → 0;
+  verify 436 hồ sơ 0 lỗi; test 2.651 (2.649 qua, 2 bỏ qua); quality --check không xấu đi.
+- Top 30 đo lại (gốc origin/main 1c81434e, cùng bidhist, 995 lượt, 0 lỗi, mỗi cây cn/ của nó): 29 lượt top, 76 `all`, 56 `dropped`; 145 dòng (39 RA + 37 VÀO + 69 ĐỔI HẠNG),
+  63 mã động cơ đổi / 58 dịch hạng / 18 dòng gp-cgm đổi số / 6 NCC khác (`gp-cgm-cells-1.tsv`). Áp Q1 / Q2 KHÔNG đổi lượt nào so với bản đo trước (so từng lượt: 0 khác).
 
+SỬA SAU SOÁT (`soat-1349-1355.md`, đã áp trước đó)
+- L1: báo cáo cũ "không mã nào trong 58 dòng có tờ hãng trong cn/" SAI. Rà lại 58 dòng + 3 mã Hyundai theo ĐÚNG MÃ trên mọi `sources/<hãng>/` của 56 NCC engine_maker:
+  `12M26G900/5` có ở `sources/baudouin/1015.md` ("| N° of Cylinders | 12", 31,8 L) và `119.md` → cgm 800B n1066 GIỮ 12 xi lanh. Các mã còn lại: Hyundai DP… chỉ ở dòng liệt kê menu của
+  `hd-hyundai-infracore/2001–2013`; `S16R2-PTAW2-E` chỉ ở `mhiet/101.md` (NCC tổ máy, không ghi xi lanh); KDI2504TM40, 4TNV98T, F36ETVP03.A85, 4006-23TA2A, QSG12-G2, QSX15-G8,
+  QSK50-G4, 4M11G90/5, DC13 072A 02 14: 0 tờ hãng; Perkins 1706A-E93TAG1 / TAG2, 2206A-E13TAG2: chỉ công suất.
+- Câu "mỗi lượt đổi đều có ≥ 1 dòng gp / cgm đổi trong `all`" SAI cho 5 lượt (IB2400275648, IB2400482562, IB2500261097, IB2500472394, IB2500512614): ở đó đổi do dữ liệu của khoá
+  (genmac KDI2504TM30 −8 điểm vì dòng bảng tổng green-power rời khoá KDI 2504TM-30; aosif DP158CC bị luật 8 xi lanh loại vì số 10 xi lanh của green-power đã bỏ).
+
+TÓM TẮT PHẦN 2 (từ lần báo trước)
+- (a) DP158CC / DP158CD / DP086CB: dropspec xi lanh + dung tích của tờ và của dòng bảng tổng cùng tổ máy; không fixspec.
+- (b) 58 / 58 dòng đã xử lý, từng dòng ở `gp-cgm-cells-1-58dong.tsv`: mã động cơ theo tờ riêng 25 dòng; xi lanh / dung tích lệch mà không có tờ hãng ghi đúng mã → trống cả hai bên;
+  công suất theo tờ riêng 24 số (khối `GP_CGM_TONG` + act `setmodel`, `suppliers/gp-cgm-tong.test.mjs`).
+- Cần Khoa lưu ý: theo "mã động cơ theo tờ riêng", cgm 750P thành 4006-23TA2A, 1500CU thành QSK50-G4, 600B / 680B thành 6M33G… (bảng tổng ghi 6M31G…): đúng chữ tờ.
+
+---
 # gp-cgm-cells-1 — dung tích green-power = cc + 17 ô trống #1343 (phiên con, 08/12/2026)
 
 TÓM TẮT (30 dòng đầu cố định)
