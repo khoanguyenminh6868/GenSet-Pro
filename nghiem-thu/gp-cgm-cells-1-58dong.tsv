@@ -15,8 +15,8 @@ green-power-generators	GP630 A/H	1043		động cơ	DP158CC	DP180LA	108	mã độ
 green-power-generators	GP700 A/H	1044		động cơ	DP158CD	DP180LB	108	mã động cơ theo tờ riêng: mã động cơ DP180LB → DP158CD (tờ riêng)
 green-power-generators	GP2800 A/M	1063		động cơ	S16R2PTAW2E	20V4000G14F	115	mã động cơ theo tờ riêng: mã động cơ 20V 4000 G14F → S16R2-PTAW2-E (tờ riêng)
 green-power-generators	GP2800 A/M	1063		xi lanh (specs)	16	20	115	mã động cơ 20V 4000 G14F → S16R2-PTAW2-E (tờ riêng); bỏ cyl ở bảng tổng; bỏ cyl ở tờ riêng
-green-power-generators	GP280 A/S	1103		xi lanh (ô CIL.)	5	6	111	bỏ cyl ở tờ riêng (bảng tổng không có số xi lanh trong danh mục)
-green-power-generators	GP560 A/S	1109		xi lanh (ô CIL.)	6	8	111	bỏ cyl ở tờ riêng (bảng tổng không có số xi lanh trong danh mục)
+green-power-generators	GP280 A/S	1103		xi lanh (ô CIL.)	5	6	111	GIỮ 5 xi lanh của tờ (Khoa 08/12/2026 chốt Q1: DC09 072A 0211 = DC09 072A của tờ Scania, 5 xi lanh)
+green-power-generators	GP560 A/S	1109		xi lanh (ô CIL.)	6	8	111	bỏ cyl ở tờ riêng (bảng tổng 8, tờ 6; cn/ không có tờ hãng Scania DC13 072A 02 14); bảng tổng không có số xi lanh trong danh mục
 green-power-generators	GP330 A/P	1152		động cơ	1706AE93TAG1	1506AE88TAG5	113	mã động cơ theo tờ riêng: mã động cơ 1506A-E88TAG5 → 1706A-E93TAG1 (tờ riêng)
 green-power-generators	GP385 A/P	1153		động cơ	1706AE93TAG2	2206AE13TAG2	113	mã động cơ theo tờ riêng: mã động cơ 2206A-E13TAG2 → 1706A-E93TAG2 (tờ riêng)
 green-power-generators	GP2310 A/M	1198		prime kVA	2080	2100	115	bỏ prime kVA 2100 ở bảng tổng (giữ 2080 của tờ); bỏ standby kVA 2310 ở bảng tổng (giữ 2250 của tờ)
@@ -51,7 +51,7 @@ cgm-italia	1500CU	1054		động cơ	QSK50G4	KTA50GS8	101	mã động cơ theo t�
 cgm-italia	2030CU	1055		standby kW	1786	1786.4	101	bỏ standby kW 1786.4 ở bảng tổng (giữ 1786 của tờ)
 cgm-italia	1280MH	1057		standby kW	1126	1126.4	101	bỏ standby kW 1126.4 ở bảng tổng (giữ 1126 của tờ)
 cgm-italia	600B	1061		động cơ	6M33G660/5	6M31G660/5	101	mã động cơ theo tờ riêng: mã động cơ 6M31G660/5 → 6M33G660/5 (tờ riêng)
-cgm-italia	600B	1061		xi lanh (ô No. of cylinders)	6	8	101	mã động cơ 6M31G660/5 → 6M33G660/5 (tờ riêng); GIỮ xi lanh của tờ (Khoa 08/12/2026 chốt Q1 / Q2)
+cgm-italia	600B	1061		xi lanh (ô No. of cylinders)	6	8	101	mã động cơ 6M31G660/5 → 6M33G660/5 (tờ riêng); GIỮ 6 xi lanh của tờ (Khoa 08/12/2026 chốt Q2: tờ họ 6M33 ghi 6 cho cả họ)
 cgm-italia	680B	1062		động cơ	6M33G750/5	6M31G750/5	101	mã động cơ theo tờ riêng: mã động cơ 6M31G750/5 → 6M33G750/5 (tờ riêng)
 cgm-italia	80B	1063		động cơ	4M11G90/5	4M10G4D0/S	101	mã động cơ theo tờ riêng: mã động cơ 4M10G4D0/S → 4M11G90/5 (tờ riêng)
 cgm-italia	45B	1064		standby kW	39.3	39.6	101	bỏ standby kW 39.6 ở bảng tổng (giữ 39.3 của tờ)
