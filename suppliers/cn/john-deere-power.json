@@ -611,6 +611,26 @@
       ],
       "file": "sources/john-deere-power/2012.md",
       "official": false
+    },
+    {
+      "n": 1001,
+      "url": "https://www.deere.ca/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6068HFG05_PVL.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "6068HFG05 Diesel Engine"
+      ],
+      "file": "sources/john-deere-power/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://www.deere.co.nz/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/4045HFG82_A15.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "4045HFG82 Diesel Engine"
+      ],
+      "file": "sources/john-deere-power/1002.md"
     }
   ],
   "confidence": "medium",
@@ -948,6 +968,33 @@
       "rows": [
         "Model                                          3029HFG89                            Length - mm (in)  to rear of  block                717 (28.2)",
         "60(1800)            42           56  46                     62          88-92  2.6    3                     0.8          34-36         43-45       38-40         48-50"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: 6068HFG05 Diesel Engine",
+      "header": [],
+      "rows": [
+        "6068HFG05 Diesel Engine",
+        "| Number of cylinders | 6",
+        "| Bore and Stroke – mm (in) | 106 x 127 (4.2 x 5.0)",
+        "| Weight, dry – kg (lb) | 770 (1698)",
+        "| Engine Type | In-line, 4-cycle",
+        "| Aspiration | Turbocharged and air-to-air"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: 4045HFG82 Diesel Engine",
+      "header": [],
+      "rows": [
+        "4045HFG82 Diesel Engine",
+        "| Number of cylinders | 4",
+        "| Bore and Stroke-- mm (in) | 106 x 127 (4.17 x 5.00)",
+        "| Weight, dry-- kg (lb) | 491 (1082)",
+        "| Compression Ratio | 19.0 : 1",
+        "| Engine Type | In-line, 4-cycle",
+        "| Aspiration | Turbocharged and air-to-air"
       ]
     }
   ]

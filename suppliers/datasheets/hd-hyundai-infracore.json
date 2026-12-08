@@ -47,5 +47,99 @@
    "| Lube oil capacity (l) | Max. 15.5 liters , Min. 12 liters",
    "| Cooling method | Fresh water forced circulation"
   ]
+ },
+ {
+  "n": 1005,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/6dc42019-2c2f-42c5-bed2-ef534bf918f4",
+  "title": "Datasheet: DP126CA",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/6dc42019-2c2f-42c5-bed2-ef534bf918f4",
+  "header": [],
+  "rows": [
+   "| DP126CA | 50/60Hz",
+   "| Bore | 123mm",
+   "| Starting voltage | 24V",
+   "| Fuel system | Common rail, Direct injection controlled by ECU",
+   "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
+   "| Cooling method | Fresh water forced circulation"
+  ]
+ },
+ {
+  "n": 1006,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/716cf600-60b4-413f-8fd3-9e05755b1ed8",
+  "title": "Datasheet: DM02",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/716cf600-60b4-413f-8fd3-9e05755b1ed8",
+  "header": [],
+  "rows": [
+   "| • Aspiration | Turbocharged and air-to-air aftercooled",
+   "| • Bore x Stroke | 90 x 94 mm",
+   "| • Compression ratio | 17.0 : 1",
+   "| • Dry weight | 250 kg (with after-treatment)",
+   "| • Cooling method | Fresh water forced circulation",
+   "| • Coolant capacity | 3.8 liters (engine only) / 9.3 liters (with",
+   "| • Governor | Controlled by ECU",
+   "| • Frequency regulation, steady state | ±0.5%",
+   "| • Lubrication oil | 10W30/40 (API CJ-4 / ACEA E9)",
+   "| • Voltage regulator | Built-in type IC regulator",
+   "| • Starting motor | 12V x 2.5kW",
+   "| • Emission | Stage V | Tier4F",
+   "| • DPF regeneration speed | rpm | 1500",
+   "| • Gross power output | kWm | 48.1 | 50.0 | 45.8 | 46.4",
+   "| 50% load | liters/hr | 6.0 | 6.9 | 5.7 | 6.2",
+   "| 75% load | liters/hr | 8.9 | 10.3 | 8.4 | 9.1",
+   "| 100% load | liters/hr | 12.1 | 13.8 | 11.3 | 12.2"
+  ]
+ },
+ {
+  "n": 1007,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/882dc436-443b-421e-9123-dae44016c8d3",
+  "title": "Datasheet: DM03",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/882dc436-443b-421e-9123-dae44016c8d3",
+  "header": [],
+  "rows": [
+   "| • Aspiration | Turbocharged and air-to-air aftercooled",
+   "| • Bore x Stroke | 98 x 113 mm",
+   "| • Compression ratio | 18.0 : 1",
+   "| • Dry weight | 493 kg (except for mounting brackets)",
+   "| • Cooling method | Fresh water forced circulation",
+   "| • Coolant capacity | 4.7 liters (engine only) / 12.1 liters",
+   "| • Governor | Controlled by ECU",
+   "| • Frequency regulation, steady state | ±0.5%",
+   "| • Lubrication oil | 10W30/40 (API CJ-4 / ACEA E9)",
+   "| • Voltage regulator | Built-in type IC regulator",
+   "| • Starting motor | 12V x 2.5kW",
+   "| • Emission | Stage V | Tier4F",
+   "| • DPF regeneration speed | rpm | 1500 | 1800 | 1500 | 1800",
+   "| • Gross power output | kWm | 55.4 | 55.4 | 55.4 | 55.4",
+   "| 50% load | liters/hr | 7.3 | 7.6 | 7.3 | 7.6",
+   "| 75% load | liters/hr | 10.6 | 10.5 | 10.6 | 10.5",
+   "| 100% load | liters/hr | 13.9 | 13.6 | 13.9 | 13.6"
+  ]
+ },
+ {
+  "n": 1008,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/4831246a-ffc3-47da-87db-d2748e523850",
+  "title": "Datasheet: DM01",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/4831246a-ffc3-47da-87db-d2748e523850",
+  "header": [],
+  "rows": [
+   "| • Aspiration | Turbocharged and air-to-air aftercooled",
+   "| • Bore x Stroke | 90 x 94 mm",
+   "| • Compression ratio | 17.0 : 1",
+   "| • Dry weight | 220 kg (with after-treatment)",
+   "| • Cooling method | Fresh water forced circulation",
+   "| • Coolant capacity | 3.1 liters (engine only) / 8.4 liters (with",
+   "| • Governor | Controlled by ECU",
+   "| • Frequency regulation, steady state | ±0.5%",
+   "| • Lubrication oil | 10W30/40 (API CJ-4 / ACEA E9)",
+   "| • Voltage regulator | Built-in type IC regulator",
+   "| • Starting motor | 12V x 2.5kW",
+   "| • Emission | Stage V | Tier4F",
+   "| • Engine idle speed | rpm | 1000 | 1000 | 1000 | 1000",
+   "| • DPF regeneration speed | rpm | 1500",
+   "| • Gross power output | kWm | 30.2 | 38.1 | 27.9 | 34.3",
+   "| 50% load | liters/hr | 4.1 | 5.2 | 3.8 | 5.2",
+   "| 75% load | liters/hr | 6.0 | 7.6 | 5.6 | 7.5",
+   "| 100% load | liters/hr | 8.0 | 10.1 | 7.4 | 10.0"
+  ]
  }
 ]
