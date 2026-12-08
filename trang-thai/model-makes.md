@@ -1,9 +1,8 @@
-# model-makes (phiên con cloud: MODEL_MAKES theo 3 câu Khoa duyệt 08/12 của gan-hang-2)
-- 2026-12-08 UTC: XONG. PR NHÁP #1369 (nhánh model-makes, đầu 3c2a6f15), không merge.
-- 619 model có hãng (động cơ 233, đầu phát 386; mức A + B). Mỗi mục kiểm lại trên sources/<id>/<n>.md, test model-makes.test.mjs. Bỏ 8 / 627 sau kiểm (STAFMORD ×4, "Honda or LT420", "Stamford/SURIRELLA" ×2, KSD 1403 TC đã có hãng).
-- "(chưa rõ hãng)": động cơ 1.455 → 1.222, đầu phát 2.415 → 2.029. verify 0 lỗi; test suppliers 2.461 / 0 lỗi, web 238 / 0; quality không xấu đi.
-- check-all 21 gói / 24 lượt: giống từng byte gốc ↔ nhánh. Top 30: 255 / 995 lượt đổi, 281 vào / 279 ra, đều đã giải thích (+60 "có hãng", G7 mới cho Caterpillar / Scania, dồn do trần).
-- Nhãn riêng (康姆勒, RAYWIN, Kingway) hiện "(nhãn riêng của NCC)", tính như chưa rõ hãng ở Gợi ý; tên hãng mới không cho xuất xứ.
-- Báo cáo: nghiem-thu/model-makes.md (+ model-makes.tsv, model-makes-top30.tsv).
-- Chờ Khoa: (1) xuất xứ cho tên mới (Hatz, Wartsila, Jenbacher…) — đề xuất giữ không cho; (2) Easternlion có là nhãn riêng — đề xuất không; (3) LK224F ← Stamford — đề xuất giữ theo nguồn.
-- Sau merge: đăng lại bản chuẩn (dấu readers đổi). Không việc bị chặn.
+# model-makes (phiên con cloud: sửa #1369 theo soat-1369.md + PR riêng xuất xứ tên hãng mới)
+- 2026-12-08 UTC, phần 1 XONG: PR NHÁP #1369 (nhánh model-makes), đầu **761bb94c** (sửa e82c9e4d + gộp main bb6c3265 / #1371). Không merge.
+- Sửa 4 lỗi soát: bỏ R-50-4 ← Leroy-Somer, C13 ← FPT, YC6C935N-D30 ← SDEC (616 mục); madeChecks G7 / G20 bỏ hãng origin:false → "cần xác nhận", không "không đạt" (+ test, đỏ trên mã cũ).
+- verify 0 lỗi; test suppliers 2.484 (0 lỗi, 2 bỏ qua), spec-norm 207 / 207; quality --check không xấu đi.
+- check-all (21 configmatch, mọi check mọi cấu hình): main ↔ PR cũ ↔ PR mới giống từng byte.
+- Top 30 (995 lượt, cùng bidhist 08/12): PR cũ → PR mới đổi đúng 1 lượt (IB2400562787#0: rcg R58GE/R504 230 → 150 ra hạng 23, bobig vào hạng 30); C13 cat-tianjin −60 ở 33 lượt ngoài top 30. main → PR: 250 lượt, 276 vào / 274 ra, hạng 1 đổi 7 (như soát).
+- Phần 2 (PR riêng, nhánh xuat-xu-hang-moi): MAKE_ORIGIN 22 tên có nguồn trang chính thức của hãng; Kaipu không nguồn (kpengine.com 403) → trống; 3 nhãn riêng trống. Đang đo.
+- Chờ Khoa: Q1 soát (19 mã kiểu Perkins của changsong: đề xuất khoá theo NCC) — chưa làm.
