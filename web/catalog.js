@@ -6839,8 +6839,8 @@
   // Chỉ đọc nhãn trong danh sách trắng bên dưới (nhãn khớp TRỌN), không qua specKey: specKey xếp "Number of valves per cylinder" vào
   // `cyl`, "COP/Speed(kW/rpm)" thành prime (COP ≠ PRP), "PRP/Speed(r/min)" vào `speed`, "Recommended Prime Power of the genset (kWe)"
   // là công suất TỔ MÁY. Công suất động cơ chỉ khi nhãn ghi kW ("PRP/Speed(kW/rpm)"; "PRP/Speed(r/min)" không ghi đơn vị công suất →
-  // không đọc, không đoán theo độ lớn), ô đúng "kW/tốc độ" (tốc độ đi kèm số, quyết tần số) hoặc một số trơ (tốc độ để trống); COP / DCP /
-  // ESP… ngoài PRP và ESP / Standby / Prime không đọc. Ô "/" (không có) bỏ.
+  // không đọc, không đoán theo độ lớn), ô phải đúng "kW/tốc độ" (tốc độ đi kèm số, quyết tần số; ô một số không biết tần số → bỏ); COP /
+  // DCP không đọc. Ô "/" (không có) bỏ.
   // Trả [{ model, key, label, value, line, col, rating?, kW?, rpm? }]: `line` là hàng nguồn nguyên văn chứa số, `col` là cột model (0 = cột
   // model đầu), `model` là tên như nguồn ghi. Hàm thuần; `modelFacts` (suppliers/config-bot.mjs) gắn vào khoá động cơ của danh mục.
   const ACROSS_CYL_BORE = /^cylinder\s+quantity\s*-\s*bore\s*\/\s*stroke\s*\(mm\)$/i;
@@ -6861,8 +6861,9 @@
     if (ACROSS_DISP.test(label)) { if (/^\d+(?:\.\d+)?$/.test(x)) out.push({ key: "disp", value: x }); return out; }
     const r = ACROSS_RATED.find(([re]) => re.test(label));
     if (r) {
-      const m = x.match(/^(\d+(?:\.\d+)?)(?:\s*\/\s*(\d{3,4}))?$/);
-      if (m) out.push({ key: "engPower", value: x, rating: r[1], kW: Number(m[1]), rpm: m[2] ? Number(m[2]) : null });
+      // Nhãn nào trong danh sách cũng ghi "kW / tốc độ": ô chỉ một số (Weichai 16M55 "| 2500 |") không cho tốc độ → không biết tần số → bỏ.
+      const m = x.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d{3,4})$/);
+      if (m) out.push({ key: "engPower", value: x, rating: r[1], kW: Number(m[1]), rpm: Number(m[2]) });
     }
     return out;
   };

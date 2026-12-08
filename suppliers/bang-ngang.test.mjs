@@ -77,7 +77,8 @@ test("bảng dòng máy (Weichai): theo tiêu đề cột; kWe tổ máy đề x
   };
   const xs = C.makerAcrossFacts(weichai([t]), t);
   assert.deepEqual(pick(xs, "16M55D2750E310", "disp"), ["87.5"]);
-  assert.deepEqual(pick(xs, "16M55D2750E310", "engPower"), ["prime 2500/null", "standby 2750/null"]);
+  // Nhãn "kWm/rpm" mà ô chỉ một số: không có tốc độ → không biết tần số → không đọc.
+  assert.deepEqual(pick(xs, "16M55D2750E310", "engPower"), []);
   assert.ok(!xs.some((x) => x.value === "2250" || x.label.includes("气门")));
   assert.equal(xs.filter((x) => x.model === "16M55D2900E310").length, 0); // hàng thiếu ô
   const t2 = { n: 1001, title: "20M33", header: ["| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe)"], rows: ["| 20M33G2000/6 | 65.4 | 4 | 2027/1800 | 2230/1800 | 1800"] };
