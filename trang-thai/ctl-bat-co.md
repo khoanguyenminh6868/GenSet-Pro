@@ -6,3 +6,4 @@
 - Báo cáo: nghiem-thu/ctl-bat-co.md (+ .tsv).
 - Việc cho điều phối: merge #1351; bật thực sự cần Vercel deploy (API trả raw) + workflow đăng lại dấu; sandbox đang chạy giữ cờ cũ tới lần khởi động sau.
 - Chờ Khoa: không. Không việc bị chặn.
+- 2026-12-08 01:55Z: K1 (soát #1351) xong: chú thích cờ sửa, đầu nhánh ctl-bat-co = b6c1c87a; K2 ghi vào mô tả PR. Test 75/75 qua. PR vẫn nháp.
