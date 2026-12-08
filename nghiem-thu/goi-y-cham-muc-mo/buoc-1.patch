@@ -1,0 +1,546 @@
+From 445f30e81137e06d14c3716b543312b64fd4f526 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 03:13:04 +0000
+Subject: [PATCH] Goi y: danh dau muc code mo (ban sao BDK, dau phat hang),
+ agent nho cham, scoreOf bo muc chua cham
+
+- twinCopy / makerAltFix danh dau openedByCode; openMark them muc dau phat chua co check, c.openCount
+- scoreOf bo la openedByCode; ban sao con muc mo khong keo cap len
+- answer: checkOpenedConfigs (check-prompt.md, openItems) -> mergeOpened -> recheckDir; loi thi giu chua ro
+- luy dang: giu check openChecked khi bo phan + dong / to khong doi
+- web: chip 'N muc chua cham', nhan 'chua cham' tren dong
+- test open-check.test.mjs; fixture IB2600592684/config-1 them 2 la chua cham
+---
+ suppliers/CLAUDE.md                           |   1 +
+ suppliers/check-prompt.md                     |   3 +
+ suppliers/config-bot.mjs                      | 175 +++++++++++++++++-
+ suppliers/cover-prep.test.mjs                 |   5 +-
+ .../runs/IB2600592684/config-1.expected.json  |   6 +-
+ suppliers/open-check.test.mjs                 | 162 ++++++++++++++++
+ web/index.html                                |   4 +-
+ 7 files changed, 345 insertions(+), 11 deletions(-)
+ create mode 100644 suppliers/open-check.test.mjs
+
+diff --git a/suppliers/CLAUDE.md b/suppliers/CLAUDE.md
+index c1012708..8bfae3c2 100644
+--- a/suppliers/CLAUDE.md
++++ b/suppliers/CLAUDE.md
+@@ -109,6 +109,7 @@
+ - Bộ điều khiển + mô-đun truyền thông (bdk-mo-dun PR 2, Khoa 20/11/2026 trả lời 6 câu, bộ nhớ `config-suggest`; `ctl-module.mjs`, test `ctl-module.test.mjs`): chỉ phần của yêu cầu mã `ctl_comm`. Mô-đun = danh sách cố định `COMM_MODULES` (không đưa vào `controllersIn`); fact mô-đun (`moduleFacts`) = mọi dòng tờ riêng (tiêu đề tên mô-đun) + dòng tên trong datasheet bộ điều khiển. Ghép được khi datasheet bộ điều khiển ghi tên mô-đun hoặc tờ mô-đun ghi tên bộ điều khiển (`compatModules`). (Q5) `commWords`: phần nêu chức năng con (`SUBS`: 5G, 4G, GSM/SMS, Internet, Ethernet, RS485, RS232, USB, BMS, Modbus, SNMP, CAN) chỉ đạt khi câu trích có chữ đó; dòng của mô-đun ("| DSE890 MKII | DSEWebNet® Gateway") và dòng tuỳ chọn mở rộng ("Extendable options including 4G/GPS, Ethernet…") KHÔNG là chữ của bộ điều khiển; chữ thiếu có ở dòng khác của datasheet bộ điều khiển thì giữ đạt (`alsoQuotes`), không thì chưa rõ. "web" trơ (web SCADA), DSEWebNet, WebSupervisor KHÔNG tính Internet. (Q2) RS / USB / BMS / Modbus / SNMP / CAN chỉ từ bộ điều khiển; 4G / 5G / GSM / SMS / Internet được lấy từ mô-đun; Ethernet cũng được lấy từ mô-đun (PR 3, Khoa 20/11/2026 "có") kèm ghi chú "Ethernet nằm trên mô-đun X, không phải trên bộ điều khiển" (`ethNote`), trừ dòng tuỳ chọn mở rộng (`EXT`). (Q3) BMS đạt khi dòng ghi BMS / building management, hoặc Modbus / BACnet / SNMP + ghi chú "BMS qua Modbus/SNMP, cần NCC xác nhận" (`bmsVia`). (Q4) `commModules`: mô-đun ghép được làm phần chưa rõ / không đạt thành đạt khi MỌI chức năng con có dòng (bộ điều khiển hoặc mô-đun) và ít nhất một nhờ mô-đun; tối đa 2; `viaModule`, `c.controller.modules[]` (`order`, `compat`, `offeredBy: null`, `why`), nhãn "Mô-đun chọn theo tài liệu hãng, NCC chưa chào" (PR 4: thẻ web `cfgCtlMoreHtml` hiện mô-đun + mã đặt hàng + nhãn và "Phương án khác"; `rfqOf` thêm dòng tầng 1 hỏi NCC cấp được mô-đun `offeredBy: null` / bộ `fromMaker` không, mã đặt hàng, CO; test `ctl-rfq.test.mjs`, `web/test/cfg-ctl-module.spec.mjs`). Tờ DSE891 có câu "third party 4G / 5G router" (thiết bị khác): `modShows` bỏ dòng "third party / replacement" và dòng nêu mô-đun khác. Chạy lại `check`: phần code đổi giữ bản agent ở `codeWas`, `commRestore` trả lại trước khi chấm (idempotent). (Q1) `controller.alternatives` / `altLine` "Phương án khác đạt tương đương: …": bộ điều khiển cùng hãng khác trên DÒNG bộ điều khiển của cấu hình, có datasheet, chấm bằng code (`bestPair`, không bao giờ "không đạt"), chỉ cặp đạt ≥ (số phần đạt của bộ điều khiển chính + mô-đun tốt nhất, cùng cách chấm) − 1 và ≥ 1 (PR 3, Khoa 20/11/2026), tốt nhất 2. PR 3: `config-prompt.md` nói cùng luật Q2/Q3/Q5 + mô-đun cho agent; BMS vào `CTL_WORDS` (ctl-lookup.md, gợi ý dòng) với từ BMS / Modbus / BACnet / SNMP. `rankConfigs`: hoà điểm thì cấu hình không mô-đun trước. Không đổi `candidates` / prompt (PR 3). Đo: `genbid-work\dieu-phoi\dau-vao\bdk-mo-dun-2\` (`check-all.mjs` gốc ↔ nhánh, `so-ab.mjs`).
+ - bdk-amf (Khoa 20/11/2026, IB2600603983 "1. Có 2. Có"; test `ctl-amf.test.mjs`): (1) phương án khác ba tầng (`ctlCands`): dòng BĐK của cấu hình → `controllers` trong hồ sơ các NCC của cấu hình (`offeredBy`) → datasheet `controller_maker` cùng hãng (`notOffered`, nhãn `CM.CTL_ALT_LABEL` "Bộ điều khiển chọn theo tài liệu hãng, NCC chưa chào"); một model một lần (tên theo datasheet); hoà điểm thì NCC chào trước rồi bậc thấp trước (`CM.ctlStep` = hai số đầu DSE, SUY LUẬN của điều phối). (2) Loại BĐK đọc từ datasheet hãng (`CM.ctlKinds(suppliers, { modelsIn: ctlModelsIn })`, chỉ bảng `controller_maker`, không theo số / tên model; amf > sync > start; khoá `CM.ctlKey`, `kindOf` nhận cả tên tắt "AMF25" của NCC): (a) chữ ngay SAU model tới model kế tiếp (DSE, Woodward "easYgen-1800, advanced AMF controller"); (b) dòng "HGM6110N/6110NC/6110CAN: Automatic Start Module" + tối đa 3 dòng nối (SmartGen); (c) bảng mà tiêu đề nêu model và (a)(b) không ra: cụm chỉ cả máy (`UNIT`: ComAp "applications in 1 HW: AMF / MRS", "paralleling gen-set controller"; Datakom "MAINS FAILURE UNIT", "REMOTE START UNIT"; SmartGen "PARALLEL (WITH GENSET) CONTROLLER"; DEIF "Automatic mains failure (AMF)"; Woodward "Mains parallel"). Đọc được (bdk-loai 21/11/2026): DSE, SmartGen HGM61xxN/U/CAN + HGM9510, ComAp InteliLite 4 AMF 8/9/20/25 + MRS 16 + InteliGen, Datakom DKG-116/307/309, DEIF SGC 420 / AGC 150, Woodward easYgen-1400/1600/1800/3400/3500. CHƯA đọc được (để trống, không bị lọc): DEIF AGC-200 / AGC-4 (tờ nền tảng nhiều chế độ, không cụm nào nói cả máy; tờ AGC 200 ghi "AGC 213 Mains failure…" nhưng PDF vỡ tên model qua ô bảng), easYgen-1000 / 3000 (tên dòng). bdk-ds-3 (22/11/2026) đã đọc thêm: easYgen-1700 amf (bảng tiêu đề nêu 1400 / 1600 / 1700 / 1800, tờ ghi "1000 Series of AMF genset controllers"; (c) áp cho model của tiêu đề mà dòng không nói loại khi model anh em đã có loại), easYgen-3100 / 3200 sync ("peer-to-peer system with up to 32 synchronous"), `kindOf` nhận "easYgen-3500XT" qua khoá easYgen-3500. HSMT có yêu cầu AMF cho BỘ ĐIỀU KHIỂN MÁY PHÁT (`CM.amfWhy` / `needsAmf(technicalPart, { head })`, Khoa 20/11/2026 "ATS: 1") → phương án khác chỉ loại amf (loại không đọc được vẫn giữ): (1) AMF (chữ hoa) / auto mains failure nêu thẳng; (2) ATS / chuyển (đổi) nguồn tự động / mất (điện) lưới trên dòng có chữ bộ / bảng / chức năng / module điều khiển, "controller" (không "tủ điều khiển", không "bộ điều khiển (tủ) ATS", không là mục liệt kê có dấu phẩy ngay sau), dòng ngay trước nó, hoặc trong 8 dòng sau nó tới tiêu đề đánh số kế tiếp; KHÔNG khi tên gói (3.000 ký tự đầu HSMT) bắt đầu bằng sửa chữa / bảo dưỡng / bảo trì / dịch vụ bảo trì / thay vật tư / đại tu / thay thế (trừ "thay thế (lắp đặt) máy phát" = mua máy mới). Đo 21/11 trên 1.499 HSMT `genbid-workspecs`: luật cũ 746 → mới 300 (gói có chữ "bộ điều khiển": 413 → 221; 88 nêu thẳng AMF, 212 qua bộ điều khiển; 446 bỏ: tủ ATS riêng / danh mục / gói sửa chữa, 0 thêm). Bảng dàn thành một dòng dài (> 200 ký tự) đọc theo từng câu; câu về lắp đặt, chi phí, vận chuyển, tủ, cáp, phụ kiện, "tủ ATS," trong danh mục, "ATS) sản xuất", "BỘ ATS 100 A" không tính. Soát 25 gói giữ (mẫu, không phải toàn bộ) đã sửa các nhóm khớp nhầm đó; còn khớp nghi ngờ: câu dài về catalog, "Tủ ats" có chữ AMF trong cùng dòng; IB2600603983 giữ AMF qua "Bộ ATS phải được đấu nối đồng bộ với phần động lực và bộ điều khiển của máy" (`do-amf2.mjs`, `do-amf2.tsv` ở `dieu-phoidau-vaodk-baudouin-dse7320`). `catalogMd`: tiêu đề mỗi datasheet BĐK ghi loại; mục "Bộ điều khiển theo datasheet hãng (NCC chưa chào)" liệt kê BĐK cùng hãng chỉ có datasheet hãng, toàn bộ dòng vào controllers.md. Code KHÔNG thay bộ chính (điều phối 20/11/2026 hướng B: 6/6 cấu hình IB2600603983 bị đổi và check BĐK của agent rơi về chưa rõ; bản thử `ctlswap-wip-9b88e15a.patch` ở thư mục đo). AGENT chọn bộ chính (Khoa 20/11/2026 "2", `config-prompt.md`): bộ THẤP NHẤT cùng hãng đủ yêu cầu HSMT, chấm đủ chức năng trên datasheet của bộ đó; ATS → AMF; HSMT đòi hòa đồng bộ → giữ loại sync, không đòi thì hạ được cả bộ sync (DSE8610 → DSE7320); bộ NCC chào đạt dưới một nửa mục truyền thông (DSE6120 3/7) thì không hạ mà tìm bộ đạt hơn. Bộ không NCC nào của cấu hình chào: `controller.src = { kind: "maker", supplierId: <controller_maker>, n }` → `check` đọc nguồn là bảng datasheet đó (vẫn kiểm model có trong bảng), gắn `fromMaker` + `label` `CM.CTL_ALT_LABEL`, `makerCtlChecks` đặt `ctl_origin` thành confirm (CO) "cần NCC xác nhận xuất xứ"; bộ NCC chào vào "Phương án khác" qua tầng hồ sơ NCC. Phương án khác KHÔNG đưa bộ bậc CAO hơn bộ chính khi chỉ ngang điểm (`up` trong `ctlAlternatives`); `CM.ctlStep`: DSE / SmartGen HGM = hai số đầu, ComAp theo họ InteliNano < InteliLite (AMF9 / AMF25 / MRS) < InteliGen < InteliSys — tất cả là SUY LUẬN từ cách đặt tên của hãng (chưa tìm nguồn hãng xếp bậc; 21/11/2026 không tìm). Bộ chính "thấp nhất đủ" tính theo CẶP bộ điều khiển + mô-đun tốt nhất (điều phối 21/11/2026: IB2600603983 configmatch 00:43:52Z agent giữ DSE7420 MKII vì đọc "datasheet meets" trên tờ bộ điều khiển trơn, trong khi DSE7320 MKII + DSE890 MKII đạt bằng): `catalogMd` in mục "Bộ điều khiển thấp nhất đủ yêu cầu theo code" (`lowestCtlMd`: mỗi bộ có datasheet × `CM.bestPair` trên chức năng truyền thông `hsmtCommNames` đọc từ HSMT, lọc loại AMF / sync HSMT đòi, đánh dấu bậc thấp nhất trong nhóm đạt nhiều nhất của hãng). Mục truyền thông đòi giám sát / kiểm soát / điều khiển từ xa mà không nêu chức năng (`CM.isRemoteGeneric`, "Cổng kết nối với hệ thống kiểm soát từ xa"; Khoa 21/11/2026 "Có"): code tự chấm cùng một thước cho bộ chính và phương án khác (`commEval` / `commWords`): đạt khi RS485 / Modbus ở dòng của bộ điều khiển, hoặc Ethernet / 4G ở bộ điều khiển hay mô-đun, câu trích là dòng datasheet; không cổng nào thì "chưa rõ" dù agent ghi đạt. Mục gắn thứ khác (tiếp điểm, I/O, ứng dụng, tay bấm, bảng điều khiển từ xa, "qua cổng …") không tính. Web (PR 4): chip "NCC chưa chào" cho mọi bộ phận `fromMaker` (cả đầu phát) + chip nguồn "Tài liệu hãng" (`CFG_SRC.maker`).
+ - Hai bản bộ điều khiển (Khoa 21/11/2026 "sửa theo phương án 2", mọi hãng; `ctlTwinOf` trong `check`, test `ctl-twin.test.mjs`): cấu hình có bộ chính theo tài liệu hãng (`src.kind: "maker"`) mà một NCC có dòng cùng động cơ chào bộ khác cùng hãng → code thêm bản sao với bộ NCC chào (`c.ctlTwin = { of, by }`), ngay dưới, TRƯỚC khi cắt `MAX_CONFIGS` (hãng cuối có thể bị đẩy ra, Khoa đã được báo). Điều kiện: đúng loại HSMT đòi (`ctlKindNeed`; HSMT đòi loại mà datasheet không đọc được loại của bộ đó thì không sinh, như "InteliGen" trơn), có datasheet, đạt ≥ nửa mục truyền thông cùng mô-đun tốt nhất (ngưỡng nửa là đề xuất của điều phối); mỗi cấu hình một bản, nhiều bộ thì bộ đạt nhiều nhất rồi bậc thấp. Cấu hình có dòng tổ máy của NCC khác NCC chào (IB2600603983 08:52Z: B825E5 của agg-fuzhou, DSE7420 của voltgent): bản sao lấy dòng tổ máy của chính NCC chào (không có, hoặc dòng đó ghi đầu phát khác, thì bỏ `genset`: `makerAltFix` sẽ đổi đầu phát theo dòng), check phần tổ máy về "chưa rõ" để code chấm lại; đừng lọc NCC theo dòng tổ máy (#1039 lọc nên không sinh bản). Mọi bản sinh (cả hai chiều) chỉ lấy chỗ còn trống của 8, không đẩy cấu hình agent đã chấm (điều phối 21/11/2026, ca 00:43Z); bản không kém bộ chính được xếp chỗ trước, bản `ctlTwin.weaker` sau; hết chỗ thì ghi `controller.offerNote` ở cấu hình gốc. Chỉ NCC trong nhóm xuất xứ của lượt mới sinh bản hay được ghi là bên chào bộ chính (`inTwinGroup`, cùng `groupSuppliers` của `check`). Đừng thêm điều kiện "chỉ sinh khi code chấm được mọi nhóm chức năng" (Khoa 21/11/2026: "Đổi lại luật bộ NCC chào như cũ, nếu không sẽ mất DSE7420"): code chỉ chấm truyền thông, câu trích của DSE7320 MKII phần lớn từ manual [1016] còn DSE7420 / 6120 / 4520 chỉ có datasheet ngắn, nên điều kiện đó chặn mọi bản. Ca DSE4520 (IB2600603983 11:44Z, quyết định của điều phối): NCC có dòng cùng động cơ mà chào chính bộ chính (bỏ qua đời MKII, `CM.ctlKey`) không sinh bản; bộ chính ghi `offeredMain` + nhãn "hồ sơ không ghi đời MKII, cần hỏi" thay "NCC chưa chào". NCC chào nhiều bộ chỉ tính MỘT bộ: đúng loại, đạt nhiều mục truyền thông nhất, ngang thì bậc CAO hơn. Mọi check bộ điều khiển của bản sao bắt đầu "chưa rõ" (agent chưa đọc datasheet bộ đó), code chấm được phần nào thì chấm. `rankConfigs`: cặp là MỘT chỗ của trần mỗi hãng. Chạy lại `check` gỡ bản sao rồi sinh lại. Dòng trong hồ sơ NCC có thể là của động cơ khác (voltgent ghi DSE7420 ở dòng Perkins): `gaps` ghi "cần hỏi NCC". Ngưỡng nửa mục truyền thông: Khoa 21/11/2026 "ok làm theo đề xuất". Chiều ngược (Khoa 21/11/2026 "có"; `ctlLowTwinOf`): bộ chính do NCC chào mà bộ thấp nhất ĐẠT ĐỦ mọi chức năng truyền thông HSMT nêu (`hsmtCommNames`, cùng cách chấm bảng "thấp nhất đủ") là bộ khác → thêm bản đó ngay dưới, theo tài liệu hãng (`fromMaker`) trừ khi NCC của cấu hình chào. Không sinh khi: HSMT không nêu chức năng truyền thông (không có bảng), chưa bộ nào đủ, loại của bộ đó không đọc được mà HSMT đòi loại, hoặc bộ chính đạt đủ mà cùng bậc `CM.ctlStep` (AMF25 ↔ MRS16, HGM6120N ↔ HGM6120UC: bảng chọn một trong các bộ cùng bậc theo thứ tự dữ liệu, không phải "thấp hơn").
++- Mục code mở (goi-y-8-cau-hinh bước 1, Khoa duyệt câu 4 08/12/2026; test `open-check.test.mjs`): `twinCopy` (bản sao BĐK) đánh dấu mọi lá nó để "chưa rõ" `openedByCode`; đầu phát `makerAltFix` thêm (`fromMaker` + `byCode`) nhận check "chưa rõ" `openedByCode` cho mọi yêu cầu đầu phát chưa có check (`openMark`, cuối vòng check; mục code tự chấm được — có trạng thái khác "chưa rõ", `offered`, `byCode` — thì mất dấu). `scoreOf` BỎ lá `openedByCode`; `c.openCount` = số lá còn mở, web hiện "N mục chưa chấm". Bản sao còn mục mở KHÔNG kéo cặp lên (cặp đứng theo bản gốc, `rankConfigsOf`): bỏ mục ra khỏi điểm làm bản sao 40+ lá chưa chấm "đẹp" hơn mọi cấu hình đã chấm. Lượt Gợi ý (`answer`): sau `checkDir`, `checkOpenedConfigs` (agent nhỏ, `check-prompt.md` bước 0 `openItems`) → `mergeOpened` (gắn `openChecked`) → `recheckDir`; lỗi / dừng giữa chừng thì giữ "chưa rõ" + ghi chú; `GENBID_OPEN_CHECK=0` tắt agent nhỏ. Lũy đẳng: check lần sau giữ check `openChecked` khi `openKeyOf` (model + nguồn của cả 4 bộ phận) của bản sao / `srcKeyOf` đầu phát không đổi. Bẫy: (1) `check()` BỎ mọi cấu hình có `ctlTwin` rồi sinh lại, nên phần đã chấm chỉ sống qua `oldTwins` trong `twinCopy`; (2) result.json cho agent nhỏ bỏ `ctlTwin` và `alternator.byCode` (không thì `check --dir .` của nó bỏ bản sao / gỡ đầu phát); (3) `stripAgentCodeFlags` gỡ cả `openChecked` / `openedByCode`: agent không tự gắn được.
+ - Chức năng BĐK manual ghi là tuỳ chọn (bdk-manual-2, Khoa 21/11/2026; `CTL_OPTION_FNS` / `ctlOptions` trong `ctl-module.mjs`, test `ctl-option.test.mjs`): phần "chưa rõ" của nhóm chức năng thành "confirm" kèm đúng dòng của bảng "Options and configuration-dependent lines" cùng số nguồn. Danh sách tường minh, thêm chức năng thì phải đọc manual; hiện có nhiệt độ dầu, hiệu chỉnh tần số qua điều tốc. Chỉ áp cho đúng đời có datasheet (fact có `version` thì không: "DSE7320" trơn không lấy tuỳ chọn của MKII). `scoreOf` vẫn đếm phần này như chưa rõ (`ctlOption`) nên thứ hạng không đổi. Bẫy: `Low Coolant Warning` của DSE là NHIỆT ĐỘ thấp, không phải mức nước; `Engine Coolant Level*` chỉ là số hiển thị, manual không ghi bảo vệ theo mức nước, nên phần "Bảo vệ: Mức nước làm mát thấp" giữ chưa rõ (điều phối 21/11/2026). `check` KHÔNG tự chấm đạt từ dòng datasheet mới: điểm chỉ đổi khi chạy lại agent. Câu trích lưu ở `sourceQuote`, màn hình ẩn theo `SHOW_SRC`.
+ - Dòng datasheet BĐK nêu mã BĐK ngoài sheet (ctl-dong-dung-model, điều phối 24/11/2026; `controllerSheetFacts`, test `ctl-dong-dung-model.test.mjs`, báo cáo `dieu-phoi\nghiem-thu\ctl-dong-dung-model.md`): dòng mà KHÔNG mã nào thuộc sheet và có mã BĐK lạ ("HGM6120:" trong tờ HGM6110N, "DKG-317", "HGM9520N") không còn rơi vào phạm vi model trước: mã là đầu / đuôi khoá model của sheet ("HGM6120" → HGM6120N / NC / CAN, "HGM9320MPU" → HGM9320) thì chỉ gắn model đó (KHÔNG mở phạm vi mới như dòng tiêu đề, kẻo cả khối sau chuyển model: bản đầu làm HGM9310 mất 767 dòng), còn lại bỏ dòng. Chỉ bỏ ĐÚNG dòng đó, không kéo theo dòng nối tiếp (bản kéo làm mất 961 dòng thường). Tên họ (`isSeries`, easYgen-1000…) không tính là mã lạ. Chưa xử lý: "HGM6100CAN" / "HGM6100N" trong tờ HGM6100N là nhánh con của họ (`isSeries` coi cả họ): 14 dòng-model vẫn gắn cho bản không CAN / không N.
+ - Mục của một model trong tờ BĐK nhiều model (ctl-sheet-facts, Khoa 07/12/2026; `controllerSheetFacts`, test `ctl-sheet-facts.test.mjs`): dòng bắt đầu bằng mã model mở mục và trước đây KHÔNG bao giờ đóng ("HGM9620)" đuôi "(unavailable for HGM9620)" làm HGM9610 mất 458 dòng gồm cả mục cảnh báo / dừng máy). Nay tiêu đề đánh số của manual (`numHead`: số + chữ HOA, chữ đầu ≥2 chữ cái, "4.3AUTOMATIC" dính chỉ với số có chấm) đóng mục; tiêu đề đánh số nêu model mở mục tới tiêu đề cùng / cao cấp hơn. "MODEL)" và "MODEL series …" không mở mục; tiêu đề cắt hai dòng ("| DSE6110 MKIII | Auto Start" + "| & | DSE6120") là của model cả hai dòng; "MODEL, …" sau dòng của model khác dừng giữa câu thì nối câu đó (`carried`). Đóng mục làm lộ luật nối câu cũ (soát #1324: 22 dòng lưới của "1) HGM420: …" về cả HGM410): mục đánh số có nhãn model ("1) HGM420: …", "| 1) | HGM6120UC, …") giữ model tới mục / tiêu đề kế (`item`), dòng mở đầu bằng ký hiệu mục ("| c) | …") không phải dòng nối, "NOTE: HGM9610 has no …" bỏ model đó khỏi dòng ngay trước. Phím bảng điều khiển có đuôi ở dòng SAU ("| Close | Control close" … "| (unavailable | for" + "HGM9620)", "(only suit for HGM7110N)"; bdk-don-1324): các dòng của phím (từ "| Phím | …" tới trước dòng đuôi) bỏ / chỉ giữ model đuôi nêu; phím đôi Close ↔ Open ngay sau, không đuôi riêng, nhận cùng giới hạn; dòng đuôi giữ như cũ. "Mains Close/Open" của 1006 mất đuôi trong PDF nên vẫn của cả hai. "easYgen-3100XT/3200XT" tách đủ hai model ở `ctlNames` (`mentionsOf` của `controllers-features.mjs` chưa tách: dòng đó không cho trường). Đừng coi giá trị đơn vị ("15 V - 333 V AC") hay dòng bảng ("| 42 | Mains Voltage L2") là tiêu đề: DSE7210/20 hai cột đổi cả khối. Đổi hàm này: so mọi (NCC, n, dòng, model) trước ↔ sau + bản chuẩn BĐK + đo top 30.
+diff --git a/suppliers/check-prompt.md b/suppliers/check-prompt.md
+index a9a59aea..dced5070 100644
+--- a/suppliers/check-prompt.md
++++ b/suppliers/check-prompt.md
+@@ -13,6 +13,9 @@ the files here; the code verifies it and marks anything it cannot find "chưa kh
+ - `hsmt.txt`: the tender's text. `suppliers.json`, `meta.json`: what the check command reads; do not open them.
+ 
+ ## Steps
++0. A configuration with `openItems` (items the code opened on a controller or alternator it put in, or on another
++   supplier's genset row): write checks ONLY for those items; its other items are already checked elsewhere. Check them on
++   this configuration's own controller / alternator / genset row, exactly as below. Do not remove `openItems`.
+ 1. For every configuration and every requirement write one check, `item` exactly as in `requirements`:
+    `requirement`, `hsmtQuote` (the requirement's `quote`), `offered`, `sourceQuote`, `part`, `status`, `note`.
+    - `sourceQuote`: exact words from the configuration's own row or its table header, or from a "Thông số theo model"
+diff --git a/suppliers/config-bot.mjs b/suppliers/config-bot.mjs
+index bb79f8a3..3c0e905a 100644
+--- a/suppliers/config-bot.mjs
++++ b/suppliers/config-bot.mjs
+@@ -3923,7 +3923,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
+   // The copy of c with another controller: its controller checks all "chưa rõ", its other checks as they are.
+   // `rowOf`: the offering supplier's engine row, when the copy leaves a genset row of another supplier.
+   const twinCopy = (c, { controller, suppliers, note, gap, by, rowOf: u = null, weaker = false }) => {
+-    const blank = (x) => ({ item: x.item, status: "unclear", offered: "", note });
++    // openedByCode (goi-y-8-cau-hinh bước 1, Khoa 08/12/2026): the item the code opened, not yet checked on this copy's
++    // controller / genset row; scoreOf leaves it out, the small agent (checkOpenedConfigs) checks it after the run.
++    const blank = (x) => ({ item: x.item, status: "unclear", offered: "", note, openedByCode: true });
+     const t = structuredClone(c);
+     for (const k of ["rfq", "lossWarn", "won"]) delete t[k];
+     t.controller = controller;
+@@ -3940,6 +3942,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
+     t.gaps = [gap, ...(Array.isArray(c.gaps) ? c.gaps.filter((g) => !/điều khiển|mô-đun/i.test(String(g))) : [])];
+     t.rank = (c.rank ?? 0) + 0.5;
+     t.ctlTwin = { of: ctlModelOf(c.controller), by, ...(weaker ? { weaker: true } : {}) };
++    // Lũy đẳng: what the small agent checked on the copy of an earlier check stays while the copy's parts and rows are the same.
++    const was = oldTwins.get(openKeyOf(t));
++    if (was) t.checks = t.checks.map((x) => { if (!openedLeaves([x]).length) return x; const o = (was.checks || []).find((y) => y.openChecked && norm(y.item) === norm(x.item)); return o ? structuredClone(o) : x; });
+     return t;
+   };
+   // The rows of c's engine, of suppliers inside this run's origin group (the filter below that drops a supplier from a
+@@ -4267,6 +4272,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
+   // IB2600603983 00:43Z: two copies pushed out Baudouin 6M33G825/5 + DSE7420 MKII). Copies that meet as many communication
+   // parts as the main one go first, `weaker` ones after; one with no place is named on its configuration (`offerNote`).
+   // One controller under two names (DSE7320 on a supplier's line, DSE7320 MKII on the maker's sheet) is the same one.
++  const oldTwins = new Map((result.configs || []).filter((c) => c.ctlTwin).map((c) => [openKeyOf(c), c]));
+   const twinBases = (result.configs || []).filter((c) => !c.ctlTwin);
+   const ctlKeysOf = (m) => new Set([CAT.keyOf(m || ""), ...factsFor(facts, "controller", m || "").map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
+   const twinPairs = twinBases.map((c) => {
+@@ -4598,6 +4604,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
+     oneSourceChecks(c);
+     // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
+     stdOtherChecks(c, result.requirements || [], stdOther || result.stdOther || null);
++    // Mục code mở (bản sao BĐK, đầu phát hãng) còn chưa chấm: openedByCode + c.openCount (goi-y-8-cau-hinh bước 1).
++    openMark(c, result.requirements || []);
+     if (!c.suppliers.length) c.gaps = [...(c.gaps || []), "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này."];
+   }
+   clarifyOf(result, hsmtText, combo, problems, { scan: !sized });
+@@ -4766,6 +4774,35 @@ export function uncoveredSpecs(specs, reqs) {
+ // Chinese make first (Khoa, 2026-11-05), then the agent's order.
+ // Đồng bộ thương hiệu weighs with the engine and the controller: it decides their makes (Khoa, 2026-11-06).
+ const groupOf = (x) => (x.level === "option" ? 2 : x.part === "engine" || x.part === "controller" || x.item === SYNC_ITEM ? 0 : 1);
++// ---------- Mục code mở, chưa chấm (goi-y-8-cau-hinh bước 1, Khoa duyệt câu 4 08/12/2026) ----------
++// A copy of the controller (twinCopy) and an alternator the code put from its maker's sheet (makerAltFix) open items the agent
++// has not checked on that part / row: they carry `openedByCode` until the small agent checks them (checkOpenedConfigs), and
++// are left out of scoreOf. The leaves (a check, or each part of a grouped check) still open:
++export const openedLeaves = (checks = []) => checks.flatMap((x) => (x.parts?.length ? x.parts.filter((p) => p.openedByCode).map((p) => ({ x, p })) : x.openedByCode ? [{ x, p: x }] : []));
++// The parts and rows a check of an opened item rests on: an earlier check's answer is kept only while they are the same.
++const srcKeyOf = (p) => (p ? [CAT.keyOf(p.model || ""), p.src?.kind || "", p.src?.supplierId || "", p.src?.n ?? "", norm(p.src?.line || "")].join("~") : "");
++export const openKeyOf = (c) => [srcKeyOf(c.engine), srcKeyOf(c.alternator), srcKeyOf(c.controller), srcKeyOf(c.genset)].join("|");
++// After the code's own checks: an opened item the code decided (a status, an answer, its own rule) is no longer open; an
++// alternator from the maker's sheet gets an open "chưa rõ" for each alternator requirement no check answers. c.openCount = leaves.
++const OPEN_ALT_NOTE = "Đầu phát chọn theo datasheet hãng (code): mục này chưa chấm trên tờ hãng.";
++export function openMark(c, reqs = []) {
++  const done = (q) => q.byCode || q.status !== "unclear" || !!q.offered;
++  for (const x of c.checks || []) {
++    for (const p of x.parts || []) if (p.openedByCode && done(p)) delete p.openedByCode;
++    if (x.parts?.length) { if (x.parts.some((p) => p.openedByCode)) x.openedByCode = true; else delete x.openedByCode; }
++    else if (x.openedByCode && done(x)) delete x.openedByCode;
++  }
++  if (c.alternator?.fromMaker && c.alternator.byCode) {
++    const have = new Set((c.checks || []).map((x) => norm(x.item)));
++    for (const r of reqs) {
++      if (r.part !== "alternator" || r.byCode || !r.item || have.has(norm(r.item))) continue;
++      c.checks = [...(c.checks || []), { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "alternator", level: r.level || "core", ...(r.code ? { code: r.code } : {}), status: "unclear", offered: "", note: OPEN_ALT_NOTE, openedByCode: true }];
++    }
++  }
++  const n = openedLeaves(c.checks).length;
++  if (n) c.openCount = n; else delete c.openCount;
++  return c;
++}
+ export function scoreOf(c, reqs = []) {
+   const n = [[0, 0], [0, 0], [0, 0]], seen = new Set();
+   for (const x of c.checks || []) {
+@@ -4776,6 +4813,8 @@ export function scoreOf(c, reqs = []) {
+     // "confirm" (chosen when ordering / a document to send: confirmChecks) is not an "unclear": the model is not in doubt.
+     // A function the manual lists as optional (ctlOption) still counts as unclear: whether this unit has it is the open point.
+     for (const p of x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x]) {
++      // An item the code opened and nobody checked yet (openedByCode) is not in the score: the card says "N mục chưa chấm".
++      if (p.openedByCode) continue;
+       if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption) && (p.status !== "met" || p.unverified)) n[g][1]++;
+     }
+   }
+@@ -5670,13 +5709,19 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
+   };
+   let used = 0;
+   for (const c of result.configs || []) {
+-    if (c.alternator?.fromMaker && c.alternator.byCode) c.alternator = c.alternator.was ? c.alternator.was : null;
++    // Lũy đẳng (goi-y-8-cau-hinh bước 1): the small agent's checks of the code's alternator stay while it is the same sheet.
++    const prevAlt = c.alternator?.fromMaker && c.alternator.byCode ? c.alternator : null;
++    const graded = prevAlt ? (c.checks || []).filter((x) => x.part === "alternator" && x.openChecked) : [];
++    if (prevAlt) c.alternator = c.alternator.was ? c.alternator.was : null;
+     c.gaps = (c.gaps || []).filter((g) => !MAKER_GAP.test(g));
+     const p = c.alternator, u = rowOf(c.genset?.src || c.engine?.src), rowAlt = rowAltOf(u, built), rowBad = rowAlt && below(rowAlt.model);
+     const fill = (m, mine, was = null, why = "") => {
+       c.alternator = { model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, ...(mine ? { byCode: true } : {}),
+         kva: m.kva, rating: m.label, options: m.options, ...(was ? { was, wasWhy: why } : {}) };
+-      if (mine) c.checks = (c.checks || []).filter((x) => x.part !== "alternator");
++      if (mine) {
++        const same = prevAlt && srcKeyOf(prevAlt) === srcKeyOf(c.alternator);
++        c.checks = [...(c.checks || []).filter((x) => x.part !== "alternator"), ...(same ? graded : [])];
++      }
+       c.gaps = [...(c.gaps || []), `Đầu phát ${m.model} (${m.make}) chọn theo datasheet hãng, NCC chưa chào${was ? ` (NCC chào ${was.model}: ${why})` : ""}: cần NCC xác nhận chào được đầu phát này và lắp ghép với động cơ ${c.engine?.model || ""} (mặt bích SAE, đĩa khớp nối, khung).`];
+       used++;
+     };
+@@ -7066,6 +7111,13 @@ function rankConfigsOf(result) {
+   });
+   // The second of a pair right under the first.
+   for (const [c, mate] of pairOf) {
++    // A copy whose opened items nobody checked yet (openCount, goi-y-8-cau-hinh bước 1) does not lift its pair: its score
++    // leaves those items out, so the pair stands where the configuration it was made from stands, the copy right under it.
++    if (mate.ctlTwin && mate.openCount && !c.ctlTwin) {
++      const at = list.findIndex((x) => x.c === mate), item = list.splice(at, 1)[0];
++      list.splice(list.findIndex((x) => x.c === c) + 1, 0, item);
++      continue;
++    }
+     const from = list.findIndex((x) => x.c === c), item = list.splice(from, 1)[0];
+     // Of the two controller versions, the one the agent checked (the lowest that meets the HSMT) stays above its copy.
+     list.splice(list.findIndex((x) => x.c === mate) + (mate.ctlTwin ? 0 : 1), 0, item);
+@@ -7314,7 +7366,19 @@ ${r.stderr || ""}`, "utf8");
+         const opts = size ? { branch: `catalog/${key.toLowerCase()}-${i + 1}`, title: `Danh mục: bổ sung từ Gợi ý cấu hình ${key} (máy ${size.label})` } : {};
+         const { added, records } = await addToCatalog(dir, key, all, opts).catch((e) => ({ added: [{ error: `Chưa bổ sung được vào danh mục: ${e.message}` }], records: [] }));
+         all = [...all.filter((s) => !records.some((x) => x.id === s.id)), ...records];
+-        const { result, problems, missing, uncovered, ctlStd } = checkDir(dir, all, added, info.origin);
++        let { result, problems, missing, uncovered, ctlStd } = checkDir(dir, all, added, info.origin);
++        // Mục code mở (bản sao BĐK, đầu phát hãng; goi-y-8-cau-hinh bước 1): agent nhỏ chấm, rồi check lại cả kết quả.
++        // Lỗi gì cũng giữ "chưa rõ" + "chưa chấm" (như trước), không chặn lượt.
++        if (openCheckOn() && openedConfigs(result).length) {
++          const label = size ? ` máy ${size.label}` : "";
++          try {
++            const oc = await checkOpenedConfigs(key, result, all, info.cap || null, size && found.length > 1 ? { size, sizes: found } : null, { stdRun, ctlRun, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8") });
++            if (oc.taken) ({ problems } = recheckDir(dir, result, all, info.origin));
++            console.log(`${key}${label}: agent nhỏ chấm ${oc.taken} mục code mở${oc.error ? ` (dừng: ${oc.error})` : ""}`);
++          } catch (e) { console.log(`${key}${label}: chưa chấm được mục code mở (${e.message})`); }
++          const left = (result.configs || []).reduce((a, c) => a + (c.openCount || 0), 0);
++          if (left) result.notes = [...(result.notes || []), `${left} mục code tự mở (bản sao bộ điều khiển / đầu phát theo datasheet hãng) chưa chấm: giữ "chưa rõ", không tính vào xếp hạng.`];
++        }
+         // Read guard (điều phối 2026-11-12): what the agent really read, from its log, and what of the HSMT no check
+         // covers — notes on the result, never trusted from the agent.
+         try {
+@@ -7722,10 +7786,111 @@ export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing
+     return { ...mergeChecked(result, got, { hsmtText: text, suppliers, origin: result.origin, ctlStd }), readNotes: g.notes };
+   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+ }
++// ---------- Agent nhỏ chấm mục code mở (goi-y-8-cau-hinh bước 1, Khoa duyệt câu 4 08/12/2026) ----------
++// After the check of a Gợi ý run: the configurations with items the code opened (openedByCode: a controller copy, an
++// alternator from the maker's sheet) go to the small agent of Tìm NCC (check-prompt.md), which checks only those items
++// (`openItems`). mergeOpened puts its answers in; the caller runs check() again on the whole result (twinCopy / makerAltFix
++// keep what was checked while the parts and rows are the same). Any failure: the items stay "chưa rõ" + "chưa chấm".
++// GENBID_OPEN_CHECK=0: no small agent (y như trước bước này, trừ scoreOf).
++export const openCheckOn = () => process.env.GENBID_OPEN_CHECK !== "0";
++export function openedConfigs(result) {
++  return (result.configs || []).filter((c) => openedLeaves(c.checks).length && c.engine?.model);
++}
++// The folder's result.json: the opened configurations as the agent's check command can take them (no ctlTwin: check() would
++// drop a copy and write it anew; no byCode on the alternator: makerAltFix would undo it), checks empty, `openItems`.
++export function openedInput(result) {
++  const mine = openedConfigs(result), items = new Set();
++  const configs = mine.map(({ checks, openCount, ctlTwin, ...c }) => {
++    const open = [...new Set(openedLeaves(checks).map(({ x }) => x.item))];
++    for (const i of open) items.add(norm(i));
++    const out = structuredClone(c);
++    if (out.alternator) delete out.alternator.byCode;
++    return { ...out, checks: [], openItems: open };
++  });
++  return { requirements: (result.requirements || []).filter((r) => items.has(norm(r.item || ""))), configs };
++}
++// The agent's checks of the opened items only, by rank; each one taken loses openedByCode and carries openChecked.
++export function mergeOpened(result, got) {
++  const byRank = new Map((got?.configs || []).map((g) => [g.rank, g])), ok = (q) => q && ["met", "not_met", "unclear"].includes(q.status);
++  let taken = 0;
++  for (const c of openedConfigs(result)) {
++    const g = byRank.get(c.rank);
++    if (!g || !Array.isArray(g.checks)) continue;
++    const agentChecks = stripAgentCodeFlags(JSON.parse(JSON.stringify(g.checks)));
++    for (const x of c.checks || []) {
++      if (!openedLeaves([x]).length) continue;
++      const gx = agentChecks.find((y) => norm(y.item) === norm(x.item));
++      if (!gx) continue;
++      if (x.parts?.length) {
++        let any = false;
++        x.parts = x.parts.map((p) => {
++          if (!p.openedByCode) return p;
++          const gp = (gx.parts || []).find((q) => norm(q.item) === norm(p.item));
++          if (!ok(gp)) return p;
++          any = true; taken++;
++          const { openedByCode, ...rest } = gp;
++          return { ...rest, item: p.item, openChecked: true };
++        });
++        if (any) { x.openChecked = true; if (!x.parts.some((p) => p.openedByCode)) delete x.openedByCode; }
++        continue;
++      }
++      if (!ok(gx)) continue;
++      const { openedByCode, parts, ...rest } = gx;
++      for (const k of Object.keys(x)) delete x[k];
++      Object.assign(x, rest, { item: rest.item || "", part: rest.part || "", openChecked: true });
++      taken++;
++    }
++  }
++  return taken;
++}
++// check() again on a run's result with the folder's own inputs (as checkDir; the result is already checked, so no flag is stripped).
++export function recheckDir(dir, result, suppliers, origin) {
++  const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
++  const readWeb = (f) => { const p = path.join(dir, f); return p.startsWith(path.join(dir, "web")) && fs.existsSync(p) ? fs.readFileSync(p, "utf8") : null; };
++  const ctlStd = SC.readRunFile(dir);
++  const out = check(result, { hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, ...(ctlStd ? { ctlStd } : {}) });
++  rankConfigs(out.result);
++  return out;
++}
++// The small agent on the opened items of a run's result (a folder of its own, as checkNewConfigs). Returns { taken, error?,
++// readNotes }; the caller rechecks. io as checkNewConfigs (stdRun, ctlRun, hsmtText, catalogMd, run = runClaude).
++export async function checkOpenedConfigs(key, result, suppliers, cap, sizing = null, io = {}) {
++  const { stdRun = null, ctlRun = null, hsmtText = "", catalogMd: catalogOf = catalogMd, run = runClaude } = io;
++  const input = openedInput(result);
++  if (!input.configs.length) return { taken: 0 };
++  const std = SE.stdEngineOn() && stdRun?.std ? stdRun.std : null, ctlStd = SC.stdCtlOn() && ctlRun?.std ? ctlRun.std : null;
++  const dir = path.join(os.tmpdir(), "genbid-opencheck", `${key}-${process.pid}-${Date.now()}`);
++  fs.mkdirSync(path.join(dir, "web"), { recursive: true });
++  try {
++    fs.writeFileSync(path.join(dir, "hsmt.txt"), hsmtText, "utf8");
++    const cat = CAT.build(suppliers), focus = new Set(input.configs.map((c) => CAT.keyOf(c.engine.model)));
++    const { md, ctlMd, shown } = catalogOf(cat, cap, hintsOf(hsmtText, result.extra || "", sizing), { suppliers, origin: "all", focus, ...(std ? { std } : {}) });
++    // The suppliers of the opened configurations (the copy's offering supplier, the genset row's) are always in suppliers.md.
++    for (const c of input.configs) for (const s of c.suppliers || []) shown.add(s.supplierId);
++    for (const id of c0src(input.configs)) shown.add(id);
++    const catFiles = writeForRead(dir, "catalog.md", md + "\n\n" + suppliersMd(suppliers.filter((s) => shown.has(s.id))));
++    fs.writeFileSync(path.join(dir, "read-order.json"), JSON.stringify(catFiles), "utf8");
++    if (ctlMd) fs.writeFileSync(path.join(dir, "controllers.md"), ctlMd, "utf8");
++    fs.writeFileSync(path.join(dir, "suppliers.json"), JSON.stringify(suppliers), "utf8");
++    SC.writeRunFile(dir, ctlStd);
++    fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin: result.origin || "all", ...(result.originBasis ? { basis: result.originBasis } : {}) }), "utf8");
++    fs.writeFileSync(path.join(dir, "result.json"), JSON.stringify(input, null, 1), "utf8");
++    fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "check-prompt.md"), "utf8").replace("<check>", `node "${SCRIPT}" check --dir .`) + formulasMd(), "utf8");
++    const r = await run(dir, agentInput(dir, "điền checks cho các mục openItems của các cấu hình trong result.json, chỉ sửa result.json"), "config");
++    fs.writeFileSync(path.join(os.tmpdir(), `genbid-opencheck-${key}.log`), `${r.stdout || ""}\n${r.stderr || ""}`, "utf8");
++    const g = RG.guardRun(dir, r.stdout || "");
++    if (RG.stoppedNote(g.end, r.error?.message || "")) return { taken: 0, error: RG.stoppedNote(g.end, r.error?.message || ""), readNotes: g.notes };
++    const got = JSON.parse(fs.readFileSync(path.join(dir, "result.json"), "utf8"));
++    return { taken: mergeOpened(result, got), readNotes: g.notes };
++  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
++}
++// The controller / alternator sheets' suppliers of the opened configurations (maker datasheets live in their records).
++const c0src = (configs) => configs.flatMap((c) => [c.controller?.src?.supplierId, c.alternator?.src?.supplierId, c.genset?.src?.supplierId]).filter(Boolean);
+ // `byCode` marks a requirement / check the CODE wrote (its source is the code's rule, not a quote), so check() does
+ // not ask it for a quote. Only the code sets it: whatever the agent wrote (result.json) loses it before check().
+ export function stripAgentCodeFlags(list) {
+-  for (const x of list || []) { delete x.byCode; for (const p of x.parts || []) delete p.byCode; }
++  // openChecked / openedByCode (mục code mở) are the code's marks too.
++  for (const x of list || []) { delete x.byCode; delete x.openChecked; delete x.openedByCode; for (const p of x.parts || []) { delete p.byCode; delete p.openChecked; delete p.openedByCode; } }
+   return list;
+ }
+ // The agent's checks (and controller) for the configurations of `got`, verified by check() and put back by rank.
+diff --git a/suppliers/cover-prep.test.mjs b/suppliers/cover-prep.test.mjs
+index ece528a1..05df5991 100644
+--- a/suppliers/cover-prep.test.mjs
++++ b/suppliers/cover-prep.test.mjs
+@@ -322,7 +322,10 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot
+   assert.ok(m.indexOf("SE.withGateNote(") > m.indexOf("stdRunOf(all)") && m.indexOf("SE.withGateNote(") < m.indexOf("checkNewConfigs("));
+   // Không còn chỗ gọi catalogMd ngoài prep / checkNewConfigs (đường nào thêm thì phải nhận quyết định chung).
+   const calls = [...src.matchAll(/[^.\w]catalogMd\(|catalogOf\(/g)].length;
+-  assert.equal(calls, 3, "định nghĩa catalogMd + prep + checkNewConfigs (catalogOf)");
++  assert.equal(calls, 4, "định nghĩa catalogMd + prep + checkNewConfigs + checkOpenedConfigs (catalogOf)");
++  // Agent nhỏ chấm mục code mở (goi-y-8-cau-hinh bước 1): nhận cùng quyết định của gói từ answer.
++  assert.match(a, /checkOpenedConfigs\([^;]*\{ stdRun, ctlRun,/);
++  assert.equal((src.match(/[^\w]checkOpenedConfigs\(/g) || []).length, 2, "định nghĩa + answer");
+ });
+ test("prep: Gợi ý lại khi HSMT + Yêu cầu khác không đổi (cùng reqHash) → dùng lại requirements đã đọc (Khoa 02/11), bỏ dòng byCode", async () => {
+   const dir = tmpDir("reuse");
+diff --git a/suppliers/fixtures/runs/IB2600592684/config-1.expected.json b/suppliers/fixtures/runs/IB2600592684/config-1.expected.json
+index 625a8f1b..e95b738d 100644
+--- a/suppliers/fixtures/runs/IB2600592684/config-1.expected.json
++++ b/suppliers/fixtures/runs/IB2600592684/config-1.expected.json
+@@ -36,7 +36,7 @@
+    "checks": {
+     "genset": "3/0/4/7",
+     "engine": "6/0/7/0",
+-    "alternator": "4/0/0/2",
++    "alternator": "4/0/2/2",
+     "controller": "5/0/0/0"
+    },
+    "unverifiedChecks": 0,
+@@ -78,7 +78,7 @@
+    "checks": {
+     "genset": "2/0/5/7",
+     "engine": "0/0/13/0",
+-    "alternator": "4/0/0/2",
++    "alternator": "4/0/2/2",
+     "controller": "5/0/0/0"
+    },
+    "unverifiedChecks": 0,
+@@ -97,7 +97,7 @@
+    "checks": {
+     "genset": "2/0/5/7",
+     "engine": "0/0/13/0",
+-    "alternator": "4/0/0/2",
++    "alternator": "4/0/2/2",
+     "controller": "3/0/0/0"
+    },
+    "unverifiedChecks": 0,
+diff --git a/suppliers/open-check.test.mjs b/suppliers/open-check.test.mjs
+new file mode 100644
+index 00000000..9bead4c7
+--- /dev/null
++++ b/suppliers/open-check.test.mjs
+@@ -0,0 +1,162 @@
++// Mục code mở (goi-y-8-cau-hinh bước 1, Khoa duyệt câu 4 08/12/2026): bản sao BĐK (twinCopy) và đầu phát theo datasheet hãng
++// (makerAltFix) đánh dấu mục chúng mở (openedByCode); scoreOf bỏ mục chưa chấm; agent nhỏ (check-prompt.md) chỉ chấm các mục đó
++// (checkOpenedConfigs / mergeOpened), lỗi thì giữ "chưa rõ"; check lần sau giữ phần đã chấm khi bộ phận + dòng / tờ không đổi.
++// Chạy trên lượt thật đóng băng của regress-config (IB2600603983: hai bản sao; IB2600592684 cỡ 30 kVA: đầu phát hãng).
++process.env.GENBID_STD_ENGINE = "0";
++process.env.GENBID_STD_CTL = "0";
++import { test } from "node:test";
++import assert from "node:assert/strict";
++import fs from "node:fs";
++import path from "node:path";
++import { check, rankConfigs, scoreOf, openedLeaves, openedConfigs, openedInput, mergeOpened, checkOpenedConfigs, stripAgentCodeFlags } from "./config-bot.mjs";
++import { runsOf, readBundle, tmpDir } from "./fixtures/runs/regress.mjs";
++
++delete process.env.GENBID_NAMED_SELLER;
++const bundle = (tender, name) => readBundle(runsOf("config").find((r) => r.tender === tender && r.name === name).input);
++function runCheck(b, result, dir) {
++  const out = check(result, { hsmtText: b.hsmtText, suppliers: b.suppliers, readWeb: () => null, origin: b.meta.origin, basis: b.meta.basis, sized: !!b.meta.sized, sourcesDir: dir });
++  rankConfigs(out.result);
++  return out.result;
++}
++function withDir(tag, b, fn) {
++  const dir = tmpDir(tag);
++  try {
++    for (const [f, text] of Object.entries(b.sources || {})) { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.writeFileSync(path.join(dir, f), text); }
++    return fn(dir);
++  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
++}
++const norm = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
++const leafStatus = (c) => (c.checks || []).flatMap((x) => (x.parts?.length ? x.parts : [x]).map((p) => `${x.item}|${x.parts?.length ? p.item : ""}|${p.status}|${p.openedByCode ? "mo" : ""}|${p.openChecked ? "cham" : ""}`));
++// The agent's answer: "unclear" (no source says) for every opened item, the first leaf of each configuration "met" with a quote
++// no source has (check() must still verify it: unverified, not met).
++function fakeAnswer(input) {
++  return { requirements: input.requirements, configs: input.configs.map((c, i) => ({ ...c, checks: c.openItems.map((item, j) => {
++    const r = input.requirements.find((q) => norm(q.item) === norm(item));
++    const leaf = (it) => ({ item: it, status: "unclear", offered: "", sourceQuote: "", note: "Agent nhỏ: nguồn không ghi.", byCode: true, openChecked: true });
++    const x = { ...leaf(item), requirement: r?.requirement || "", hsmtQuote: r?.quote || "", part: r?.part || "genset", ...(r?.parts?.length ? { parts: r.parts.map((p) => leaf(p.item)) } : {}) };
++    if (i === 0 && j === 0 && !x.parts) Object.assign(x, { status: "met", offered: "giả", sourceQuote: "câu này không có trong nguồn nào" });
++    return x;
++  }) })) };
++}
++
++test("bản sao BĐK: mục mở mang openedByCode, scoreOf bỏ chúng, cặp đứng theo bản gốc", () => {
++  const b = bundle("IB2600603983", "config");
++  withDir("open-a", b, (dir) => {
++    const res = runCheck(b, structuredClone(b.result), dir);
++    const twins = res.configs.filter((c) => c.ctlTwin);
++    assert.ok(twins.length >= 1, "fixture phải có bản sao");
++    for (const t of twins) {
++      const open = openedLeaves(t.checks);
++      assert.ok(open.length > 0, "bản sao phải có mục chưa chấm");
++      assert.equal(t.openCount, open.length);
++      // scoreOf without the marks counts every one of them as unclear, as before.
++      const plain = structuredClone(t);
++      for (const x of plain.checks) { delete x.openedByCode; for (const p of x.parts || []) delete p.openedByCode; }
++      const s = scoreOf(t, res.requirements), s0 = scoreOf(plain, res.requirements);
++      assert.ok(s[3] + s[4] < s0[3] + s0[4], "mục chưa chấm không vào bộ số");
++      // The copy stays right under the configuration it was made from.
++      const i = res.configs.indexOf(t), base = res.configs[i - 1];
++      assert.ok(base && !base.ctlTwin && base.engine?.model === t.engine?.model, "bản sao ngay dưới bản gốc");
++    }
++    // The configurations the agent checked carry no mark.
++    for (const c of res.configs.filter((c) => !c.ctlTwin && !c.alternator?.fromMaker)) assert.equal(openedLeaves(c.checks).length, 0);
++  });
++});
++
++test("agent nhỏ: chỉ mục mở, giữ khi check lại (lũy đẳng), mục đã chấm vào bộ số", () => {
++  const b = bundle("IB2600603983", "config");
++  withDir("open-b", b, (dir) => {
++    const res = runCheck(b, structuredClone(b.result), dir);
++    const input = openedInput(res);
++    assert.equal(input.configs.length, openedConfigs(res).length);
++    for (const c of input.configs) { assert.ok(!c.ctlTwin && !c.alternator?.byCode && !c.checks.length && c.openItems.length); }
++    const before = res.configs.map((c) => c.openCount || 0).reduce((a, n) => a + n, 0);
++    const other = res.configs.filter((c) => !openedLeaves(c.checks).length).map(leafStatus);
++    const taken = mergeOpened(res, fakeAnswer(input));
++    assert.ok(taken > 0);
++    const r2 = runCheck(b, res, dir);
++    const after = r2.configs.map((c) => c.openCount || 0).reduce((a, n) => a + n, 0);
++    assert.ok(after < before, `còn ${after} / ${before} mục mở`);
++    // The agent's fake "met" is verified by check(): not a clean met.
++    const fake = r2.configs.flatMap((c) => c.checks).find((x) => x.openChecked && x.sourceQuote === "câu này không có trong nguồn nào");
++    if (fake) assert.ok(fake.status !== "met" || fake.unverified);
++    // The agent's own marks are not trusted: openChecked comes from mergeOpened, byCode never.
++    for (const x of r2.configs.flatMap((c) => c.checks).filter((x) => x.openChecked)) assert.ok(!(x.byCode && x.note === "Agent nhỏ: nguồn không ghi."));
++    // Configurations with nothing opened did not change.
++    assert.deepEqual(r2.configs.filter((c) => !c.ctlTwin && !c.alternator?.fromMaker).map(leafStatus).filter((l) => !l.some((s) => s.includes("|cham"))), other.filter((l) => !l.some((s) => s.includes("|cham"))));
++    // Lũy đẳng: check again gives the same checks, marks and order.
++    const snap = JSON.stringify(r2.configs.map((c) => [c.rank, c.ctlTwin?.of || "", c.openCount || 0, leafStatus(c)]));
++    const r3 = runCheck(b, r2, dir);
++    assert.equal(JSON.stringify(r3.configs.map((c) => [c.rank, c.ctlTwin?.of || "", c.openCount || 0, leafStatus(c)])), snap);
++  });
++});
++
++test("bộ phận đổi thì phần đã chấm không giữ", () => {
++  const b = bundle("IB2600603983", "config");
++  withDir("open-c", b, (dir) => {
++    const res = runCheck(b, structuredClone(b.result), dir);
++    mergeOpened(res, fakeAnswer(openedInput(res)));
++    const r2 = runCheck(b, res, dir);
++    const t = r2.configs.find((c) => c.ctlTwin && c.checks.some((x) => x.openChecked));
++    assert.ok(t);
++    // Another row of the copy's genset / controller: what was checked on the old one is not taken.
++    if (t.controller?.src) t.controller.src.line = `${t.controller.src.line || ""} (khác)`;
++    const n = (r) => r.configs.filter((c) => c.ctlTwin).flatMap((c) => c.checks).filter((x) => x.openChecked).length;
++    const before = n(r2);
++    const r3 = runCheck(b, r2, dir);
++    assert.ok(n(r3) < before);
++  });
++});
++
++test("đầu phát theo datasheet hãng: mục đầu phát không có check thành chưa rõ + chưa chấm", () => {
++  const b = bundle("IB2600592684", "config-1");
++  withDir("open-d", b, (dir) => {
++    const res = runCheck(b, structuredClone(b.result), dir);
++    const alt = res.configs.filter((c) => c.alternator?.fromMaker && c.alternator.byCode);
++    assert.ok(alt.length, "fixture phải có đầu phát code chọn");
++    for (const c of alt) {
++      const open = openedLeaves(c.checks);
++      assert.ok(open.length && open.every(({ x }) => x.part === "alternator" && x.status === "unclear"));
++      for (const r of res.requirements.filter((q) => q.part === "alternator" && !q.byCode)) assert.ok(c.checks.some((x) => norm(x.item) === norm(r.item)), r.item);
++    }
++    mergeOpened(res, fakeAnswer(openedInput(res)));
++    const r2 = runCheck(b, res, dir), snap = JSON.stringify(r2.configs.map(leafStatus));
++    assert.ok(r2.configs.some((c) => c.checks.some((x) => x.openChecked && x.part === "alternator")), "phần đã chấm của đầu phát hãng còn sau check");
++    assert.equal(JSON.stringify(runCheck(b, r2, dir).configs.map(leafStatus)), snap);
++  });
++});
++
++test("checkOpenedConfigs: agent lỗi / không trả gì → giữ chưa rõ, không đổi gì", async () => {
++  const b = bundle("IB2600603983", "config");
++  const dir = tmpDir("open-e");
++  try {
++    for (const [f, text] of Object.entries(b.sources || {})) { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.writeFileSync(path.join(dir, f), text); }
++    const res = runCheck(b, structuredClone(b.result), dir), snap = JSON.stringify(res);
++    const fakeCat = () => ({ md: "", ctlMd: "", shown: new Set() });
++    let seen = null;
++    const OK = '{"type":"result","subtype":"success","is_error":false,"result":"xong"}\n';
++    // Ends normally without writing anything: nothing taken.
++    const noop = async (d) => { seen = JSON.parse(fs.readFileSync(path.join(d, "result.json"), "utf8")); return { stdout: OK, stderr: "" }; };
++    const out = await checkOpenedConfigs("T", res, b.suppliers, null, null, { hsmtText: b.hsmtText, catalogMd: fakeCat, run: noop });
++    assert.equal(out.taken, 0);
++    assert.equal(JSON.stringify(res), snap);
++    // Stopped half-way (no end line): its result.json is not taken, even a written one.
++    const half = async (d) => { fs.writeFileSync(path.join(d, "result.json"), JSON.stringify(fakeAnswer(JSON.parse(fs.readFileSync(path.join(d, "result.json"), "utf8"))))); return { stdout: "", stderr: "" }; };
++    const h = await checkOpenedConfigs("T", res, b.suppliers, null, null, { hsmtText: b.hsmtText, catalogMd: fakeCat, run: half });
++    assert.ok(h.taken === 0 && h.error);
++    assert.equal(JSON.stringify(res), snap);
++    assert.ok(seen.configs.length && seen.configs.every((c) => c.openItems.length));
++    const boom = async () => { throw new Error("agent chết"); };
++    await assert.rejects(checkOpenedConfigs("T", res, b.suppliers, null, null, { hsmtText: b.hsmtText, catalogMd: fakeCat, run: boom }));
++    assert.equal(JSON.stringify(res), snap);
++    // An answer written by the agent is merged.
++    const answer = async (d) => { fs.writeFileSync(path.join(d, "result.json"), JSON.stringify(fakeAnswer(JSON.parse(fs.readFileSync(path.join(d, "result.json"), "utf8"))))); return { stdout: OK, stderr: "" }; };
++    assert.ok((await checkOpenedConfigs("T", res, b.suppliers, null, null, { hsmtText: b.hsmtText, catalogMd: fakeCat, run: answer })).taken > 0);
++  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
++});
++
++test("agent chính không tự gắn được dấu mục mở", () => {
++  const l = [{ openChecked: true, openedByCode: true, parts: [{ openChecked: true, openedByCode: true }] }];
++  stripAgentCodeFlags(l);
++  assert.deepEqual(l, [{ parts: [{}] }]);
++});
+diff --git a/web/index.html b/web/index.html
+index 3b0c6bf7..42eb7c9d 100644
+--- a/web/index.html
++++ b/web/index.html
+@@ -4774,7 +4774,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
+     const rk = c.rank || i + 1, cid = `cfgcard|${key}|${size}|${rk}`, first = i === 0;
+     // Tiêu đề ghi kèm hãng như các dòng bên dưới (Khoa, 2026-11-18): "V2203-K3A (Kubota) + InteliLite 4 MRS16 (ComAp)".
+     const parts = [c.engine, c.alternator, c.controller].filter((p) => p?.model).map((p) => (p.make ? `${p.model} (${p.make})` : p.model)).join(" + ");
+-    return h`<details class="card supcard sizebox cfgcard" data-sizebox="${cid}" data-def="${first ? "open" : ""}" ${boxOpen(cid, first) ? "open" : ""}><summary title="Bấm để thu gọn / mở rộng"><span class="chev" aria-hidden="true">▾</span><b style="font-size:15px">#${rk}</b><span class="chip ${fit[1]}">${fit[0]}</span>${raw(cfgPowerChip(c))}${raw(cfgNamedChip(c))}<span class="small cfgparts">${parts}</span><span class="cfgsupdel">${raw(cfgSups(c).length ? h`<span class="muted small">· ${supName(state.supplier?.[cfgSups(c)[0].supplierId]) || cfgSups(c)[0].supplierId}${cfgSups(c).length > 1 ? ` +${cfgSups(c).length - 1}` : ""}</span>` : "")}${raw(key ? h`<button class="btn sm cfgdelbtn" data-cfgdel="${key}" data-size="${size}" data-rank="${rk}" title="Xoá cấu hình này khỏi danh sách gợi ý" aria-label="Xoá cấu hình">${raw(TRASH_SVG)}</button>` : "")}</span></summary>${raw(c.fromFind ? h`<div class="row">${raw(c.fromFind ? `<span class="chip mut" title="${c.findChecked ? "Thêm từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, đã đối chiếu với các yêu cầu HSMT" : "Thêm bằng code từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, chưa đối chiếu đủ HSMT"}">Bổ sung từ Tìm NCC</span>` : "")}</div>` : "")}
++    return h`<details class="card supcard sizebox cfgcard" data-sizebox="${cid}" data-def="${first ? "open" : ""}" ${boxOpen(cid, first) ? "open" : ""}><summary title="Bấm để thu gọn / mở rộng"><span class="chev" aria-hidden="true">▾</span><b style="font-size:15px">#${rk}</b><span class="chip ${fit[1]}">${fit[0]}</span>${raw(c.openCount ? h`<span class="chip warn" title="Mục code tự mở (bản sao bộ điều khiển NCC chào / đầu phát theo datasheet hãng) chưa được chấm: giữ chưa rõ, không tính vào xếp hạng">${c.openCount} mục chưa chấm</span>` : "")}${raw(cfgPowerChip(c))}${raw(cfgNamedChip(c))}<span class="small cfgparts">${parts}</span><span class="cfgsupdel">${raw(cfgSups(c).length ? h`<span class="muted small">· ${supName(state.supplier?.[cfgSups(c)[0].supplierId]) || cfgSups(c)[0].supplierId}${cfgSups(c).length > 1 ? ` +${cfgSups(c).length - 1}` : ""}</span>` : "")}${raw(key ? h`<button class="btn sm cfgdelbtn" data-cfgdel="${key}" data-size="${size}" data-rank="${rk}" title="Xoá cấu hình này khỏi danh sách gợi ý" aria-label="Xoá cấu hình">${raw(TRASH_SVG)}</button>` : "")}</span></summary>${raw(c.fromFind ? h`<div class="row">${raw(c.fromFind ? `<span class="chip mut" title="${c.findChecked ? "Thêm từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, đã đối chiếu với các yêu cầu HSMT" : "Thêm bằng code từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, chưa đối chiếu đủ HSMT"}">Bổ sung từ Tìm NCC</span>` : "")}</div>` : "")}
+       ${raw(part("Động cơ", c.engine, "engine", ["catalog", "maker"].includes(c.engine?.src?.kind)))}${raw(part("Đầu phát", c.alternator, "alternator", ["catalog", "maker"].includes(c.alternator?.src?.kind)))}${raw(part("Bộ điều khiển", c.controller, "controller", !!c.controller?.model))}${raw(c.genset ? h`<div class="small cfgblk">Tổ máy tham chiếu: <b>${raw(cfgGensetLink(c.genset))}</b>${raw(cfgSrcHtml(c.genset.src))}</div>` : "")}
+       ${raw(cfgWonHtml(c, key, size))}${raw(cfgLossHtml(c))}
+       ${raw(c.checks?.length ? cfgGridBox(`cfggrid|${key}|${size}|${c.rank || i + 1}`, c.checks, h`<div class="tablewrap"><table class="suptable supcards cfgcols"><thead><tr><th>Yêu cầu HSMT</th><th>Cấu hình chào</th><th>Kết quả</th></tr></thead><tbody>${raw(c.checks.map((x) => {
+@@ -4782,7 +4782,7 @@ function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
+         // factSrc: a figure of this engine / alternator model from another supplier's row or datasheet (config-bot.mjs modelFacts).
+         return h`<tr data-st="${cfgGridSt(x)}"><td data-l="Yêu cầu"><b>${x.item || ""}</b> ${x.requirement || ""}${raw(x.level === "option" ? ' <span class="chip mut" title="Nhà cung cấp chọn khi đặt hàng, không đổi model động cơ / đầu phát / bộ điều khiển">Tùy chọn khi đặt hàng</span>' : "")}${raw(SHOW_SRC && x.hsmtQuote ? h`<div class="muted small">HSMT: <q>${x.hsmtQuote}</q></div>` : "")}</td>
+           <td data-l="Chào" class="small">${x.offered || "—"}${raw(SHOW_SRC && x.sourceQuote ? h`<div class="muted small">Nguồn${x.factSrc ? ` (thông số của model, trên trang ${x.factSrc.supplierId})` : ""}: <q>${x.sourceQuote}</q></div>` : cfgOptSrcHtml(x))}${raw(cfgConvHtml(x))}${raw(cfgPartsHtml(x))}${raw(cfgHintHtml(x))}</td>
+-          <td data-l="Kết quả"><span class="chip ${st[1]}">${st[0]}</span>${raw(x.unverified ? '<div><span class="chip warn" title="Code không tìm thấy nguyên văn trích dẫn trong HSMT hoặc trong nguồn">⚠ chưa khớp nguồn</span></div>' : "")}${raw(x.note ? h`<div class="muted small">${x.note}</div>` : "")}</td></tr>`;
++          <td data-l="Kết quả"><span class="chip ${st[1]}">${st[0]}</span>${raw(x.openedByCode ? '<span class="chip mut" title="Code tự mở mục này, chưa chấm">chưa chấm</span>' : "")}${raw(x.unverified ? '<div><span class="chip warn" title="Code không tìm thấy nguyên văn trích dẫn trong HSMT hoặc trong nguồn">⚠ chưa khớp nguồn</span></div>' : "")}${raw(x.note ? h`<div class="muted small">${x.note}</div>` : "")}</td></tr>`;
+       }).join(""))}</tbody></table></div>`) : "")}
+       ${raw(cfgSuppliersHtml(c))}
+       ${raw(key && !cfgSups(c).length && c.engine?.model ? h`<div class="row" style="margin-top:6px"><span class="small muted">Chưa có nhà cung cấp nào trong hệ thống cho cấu hình này.</span><span class="spacer"></span><button class="btn green sm" data-cfgfind="${key}" data-size="${size}" data-rank="${c.rank || i + 1}" ${busy ? "disabled" : ""} title="Tìm trên internet nhà cung cấp chào tổ máy dùng đúng động cơ${c.alternator?.model ? ", đầu phát" : ""}${c.controller?.model ? ", bộ điều khiển" : ""} của cấu hình này">Tìm nhà cung cấp</button></div>` : "")}
+-- 
+2.43.0
+

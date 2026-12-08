@@ -1,0 +1,536 @@
+[
+ {
+  "id": "IB2600574589",
+  "size": "",
+  "n": 4,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "6ETAA12.8-G21|JET444F|",
+   "YC6K520-D30|EL 314G|",
+   "YC6T600L-D22|WT544C|",
+   "WP13D385E200|JET444F|"
+  ],
+  "rb": [
+   "6ETAA12.8-G21|JET444F|",
+   "YC6K520-D30|EL 314G|",
+   "YC6T600L-D22|WT544C|",
+   "WP13D385E200|JET444F|"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600581294",
+  "size": "",
+  "n": 7,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "SC25G690D2|JET544D|",
+   "WP13D490E310|JET544D|",
+   "6ETAA12.8-G310|JET544D|",
+   "WP13D490E310|BW-354D|",
+   "YCT16660-G31|544C|",
+   "YC6T660L-D20|EL 354D|",
+   "YC6T660L-D20|TFW2-400-4A|"
+  ],
+  "rb": [
+   "SC25G690D2|JET544D|",
+   "WP13D490E310|JET544D|",
+   "6ETAA12.8-G310|JET544D|",
+   "WP13D490E310|BW-354D|",
+   "YCT16660-G31|544C|",
+   "YC6T660L-D20|EL 354D|",
+   "YC6T660L-D20|TFW2-400-4A|"
+  ],
+  "leafChanged": 9,
+  "idem": true
+ },
+ {
+  "id": "IB2600581977",
+  "size": "",
+  "n": 4,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "TAD1351GE|HCI444ES|HGM6120N",
+   "P126TI|JET274K/200KW|HGM6120N",
+   "WP12D317E200|BW-314DS|HGM6120U",
+   "BF6M1015C-LA G1|UCDI274K|DSE8610"
+  ],
+  "rb": [
+   "TAD1351GE|HCI444ES|HGM6120N",
+   "P126TI|JET274K/200KW|HGM6120N",
+   "WP12D317E200|BW-314DS|HGM6120U",
+   "BF6M1015C-LA G1|UCDI274K|DSE8610"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600586587",
+  "size": "",
+  "n": 6,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "YC6A245L-D21|NIANFENG NF274H|HGM6120CAN",
+   "YC6A245-D30|NIANFENG NF274H|HGM6120CAN",
+   "6CTA8.3-G2|UCI274H|HGM6120CAN",
+   "WP6D167E200|JET274G|HGM6120N",
+   "1106A-70TAG3|UCI274G|HGM6120N",
+   "TAD752GE|UCI274H|HGM6120N"
+  ],
+  "rb": [
+   "YC6A245L-D21|NIANFENG NF274H|HGM6120CAN",
+   "YC6A245-D30|NIANFENG NF274H|HGM6120CAN",
+   "6CTA8.3-G2|UCI274H|HGM6120CAN",
+   "WP6D167E200|JET274G|HGM6120N",
+   "1106A-70TAG3|UCI274G|HGM6120N",
+   "TAD752GE|UCI274H|HGM6120N"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600592658",
+  "size": "",
+  "n": 1,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "QSZ13-G3|TAL-A473-C|"
+  ],
+  "rb": [
+   "QSZ13-G3|TAL-A473-C|"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600592684",
+  "size": "30",
+  "n": 6,
+  "open": 6,
+  "openCfg": 3,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "4B3.9-G12|TAL-A42-E(hãng)|Deepsea 6120",
+   "4B3.9-G12|S0L2-P1|DSE7320",
+   "4DW93-42D-YFD10W|TAL-A42-E(hãng)|DSE6120",
+   "4DX21-45D-YFD10W|TAL-A42-E(hãng)|DSE6120",
+   "YCV2.5T45-G20|184GS|HGM6110",
+   "DM01VP|TAL-A42-C|DSE6020"
+  ],
+  "rb": [
+   "4B3.9-G12|TAL-A42-E(hãng)|Deepsea 6120",
+   "4B3.9-G12|S0L2-P1|DSE7320",
+   "4DW93-42D-YFD10W|TAL-A42-E(hãng)|DSE6120",
+   "4DX21-45D-YFD10W|TAL-A42-E(hãng)|DSE6120",
+   "YCV2.5T45-G20|184GS|HGM6110",
+   "DM01VP|TAL-A42-C|DSE6020"
+  ],
+  "leafChanged": 6,
+  "idem": true
+ },
+ {
+  "id": "IB2600592684",
+  "size": "500",
+  "n": 2,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "QSZ13-G3|HCI544C|DSE6120",
+   "QSZ13-G3|BW-354D|DSE6120"
+  ],
+  "rb": [
+   "QSZ13-G3|HCI544C|DSE6120",
+   "QSZ13-G3|BW-354D|DSE6120"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600594596",
+  "size": "300",
+  "n": 5,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "QSL9-G5|Stamford HC4D|PowerCommand 1.2",
+   "YC6MK420-D30|NIANFENG NF314E|HGM6120CAN",
+   "YC6MK420L-D20|NIANFENG NF314E|HGM6120CAN",
+   "WP10D320E200|JET444E|HGM6120N",
+   "SC12E460D2|JET444D|HGM6120N"
+  ],
+  "rb": [
+   "QSL9-G5|Stamford HC4D|PowerCommand 1.2",
+   "YC6MK420-D30|NIANFENG NF314E|HGM6120CAN",
+   "YC6MK420L-D20|NIANFENG NF314E|HGM6120CAN",
+   "WP10D320E200|JET444E|HGM6120N",
+   "SC12E460D2|JET444D|HGM6120N"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600594596",
+  "size": "400",
+  "n": 2,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "P158LE|KH01484T|APM403",
+   "P158LE|KH01483TO4D|APM403"
+  ],
+  "rb": [
+   "P158LE|KH01484T|APM403",
+   "P158LE|KH01483TO4D|APM403"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600595853",
+  "size": "",
+  "n": 1,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "QSZ13-G3|TAL-A473-C|"
+  ],
+  "rb": [
+   "QSZ13-G3|TAL-A473-C|"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600599817",
+  "size": "",
+  "n": 0,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [],
+  "rb": [],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600601812",
+  "size": "",
+  "n": 8,
+  "open": 63,
+  "openCfg": 2,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "HY4A140Z-D25|274C|AMF9",
+   "YC4D140-D31|NIANFENG NF274C|HGM6120CAN",
+   "4HTAA4.3-G34|NIANFENG NF274C|HGM6120CAN",
+   "1104C-44TAG2|UCI274C|AMF25",
+   "TAD551GE|UCI274C|DSE7320",
+   "TAD551GE|UCI274C|DSE4520 MKII(bản sao)",
+   "6BT5.9-G2|UCI274C|DSE7320",
+   "6BT5.9-G2|UCI274C|DSE4520 MKII(bản sao)"
+  ],
+  "rb": [
+   "HY4A140Z-D25|274C|AMF9",
+   "YC4D140-D31|NIANFENG NF274C|HGM6120CAN",
+   "4HTAA4.3-G34|NIANFENG NF274C|HGM6120CAN",
+   "1104C-44TAG2|UCI274C|AMF25",
+   "TAD551GE|UCI274C|DSE7320",
+   "TAD551GE|UCI274C|DSE4520 MKII(bản sao)",
+   "6BT5.9-G2|UCI274C|DSE7320",
+   "6BT5.9-G2|UCI274C|DSE4520 MKII(bản sao)"
+  ],
+  "leafChanged": 0,
+  "idem": false
+ },
+ {
+  "id": "IB2600601829",
+  "size": "",
+  "n": 6,
+  "open": 125,
+  "openCfg": 6,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "6BTA5.9G5|LSA 44.3 S3(hãng)|DSE4520 MKII",
+   "6BTA5.9G5|LSA 44.3 S3(hãng)|DSE7320(bản sao)",
+   "1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE4520 MKII",
+   "1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE7320(bản sao)",
+   "4M10G4D0/S|LSA 44.3 S3(hãng)|DSE4520 MKII",
+   "4M10G4D0/S|LSA 44.3 S3(hãng)|DSE7320(bản sao)"
+  ],
+  "rb": [
+   "6BTA5.9G5|LSA 44.3 S3(hãng)|DSE4520 MKII",
+   "6BTA5.9G5|LSA 44.3 S3(hãng)|DSE7320(bản sao)",
+   "1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE4520 MKII",
+   "1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE7320(bản sao)",
+   "4M10G4D0/S|LSA 44.3 S3(hãng)|DSE4520 MKII",
+   "4M10G4D0/S|LSA 44.3 S3(hãng)|DSE7320(bản sao)"
+  ],
+  "leafChanged": 36,
+  "idem": true
+ },
+ {
+  "id": "IB2600602880",
+  "size": "",
+  "n": 1,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "6BTAA5.9-G12|TAL-A44-J(hãng)|DSE6120"
+  ],
+  "rb": [
+   "6BTAA5.9-G12|TAL-A44-J(hãng)|DSE6120"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600603983",
+  "size": "",
+  "n": 7,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "V20 TE2|LSA 49.3 M8(hãng)|DSE7320 MKII",
+   "S6R2-PTAA-C|S5L1D-H41|DSE7320",
+   "12V2000G63|LSA 49.3 M8(hãng)|DSE7320",
+   "DC16 078A 02-43|LSA 49.3 M8(hãng)|Deepsea 7320",
+   "2806A-E18TTAG4|LL7224J|DSE7320",
+   "QSK19-G20|LSA 49.3 M8(hãng)|Deepsea 7320",
+   "6M33G825/5|LSA49.3 M65|DSE7320 MKII"
+  ],
+  "rb": [
+   "V20 TE2|LSA 49.3 M8(hãng)|DSE7320 MKII",
+   "S6R2-PTAA-C|S5L1D-H41|DSE7320",
+   "12V2000G63|LSA 49.3 M8(hãng)|DSE7320",
+   "DC16 078A 02-43|LSA 49.3 M8(hãng)|Deepsea 7320",
+   "2806A-E18TTAG4|LL7224J|DSE7320",
+   "QSK19-G20|LSA 49.3 M8(hãng)|Deepsea 7320",
+   "6M33G825/5|LSA49.3 M65|DSE7320 MKII"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600604739",
+  "size": "250",
+  "n": 1,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "TAD841GE||InteliGen"
+  ],
+  "rb": [
+   "TAD841GE||InteliGen"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600604739",
+  "size": "1000",
+  "n": 1,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "S12H-PTA||DSE8610"
+  ],
+  "rb": [
+   "S12H-PTA||DSE8610"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600607539",
+  "size": "",
+  "n": 0,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [],
+  "rb": [],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600609805",
+  "size": "",
+  "n": 3,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "6BTAA5.9-G12|TAL-A44-J(hãng)|DSE6120MK3",
+   "6BTAA5.9-G12|UC274F|DSE6120",
+   "6BTAA5.9-G12|BW-274E|DSE6120"
+  ],
+  "rb": [
+   "6BTAA5.9-G12|TAL-A44-J(hãng)|DSE6120MK3",
+   "6BTAA5.9-G12|UC274F|DSE6120",
+   "6BTAA5.9-G12|BW-274E|DSE6120"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600612866",
+  "size": "",
+  "n": 4,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "D1105|PI044E|AMF25",
+   "CAT C1.1|LC1114B|DSE7320",
+   "403A-11G1|PI044E|DSE7320",
+   "3TNV76-GGE|PI044E|AMF25"
+  ],
+  "rb": [
+   "D1105|PI044E|AMF25",
+   "CAT C1.1|LC1114B|DSE7320",
+   "403A-11G1|PI044E|DSE7320",
+   "3TNV76-GGE|PI044E|AMF25"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600613475",
+  "size": "",
+  "n": 7,
+  "open": 82,
+  "openCfg": 2,
+  "rankSame": false,
+  "setSame": true,
+  "ra": [
+   "403A-15G2|S0L1-P1|Deepsea 7320",
+   "4Z2.3-G21|S164G12.8|HGM6120N",
+   "4Z2.3-G21|S164G12.8|HGM4020T(bản sao)",
+   "4DW81-23D|BC164D|DSE7320",
+   "4TNV88-GGE|BC164D|DSE7320",
+   "YND485D|TG164S-13|HGM6120N",
+   "YND485D|TG164S-13|HGM4020T(bản sao)"
+  ],
+  "rb": [
+   "403A-15G2|S0L1-P1|Deepsea 7320",
+   "4DW81-23D|BC164D|DSE7320",
+   "4TNV88-GGE|BC164D|DSE7320",
+   "4Z2.3-G21|S164G12.8|HGM6120N",
+   "4Z2.3-G21|S164G12.8|HGM4020T(bản sao)",
+   "YND485D|TG164S-13|HGM6120N",
+   "YND485D|TG164S-13|HGM4020T(bản sao)"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600617248",
+  "size": "",
+  "n": 0,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [],
+  "rb": [],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600617747",
+  "size": "",
+  "n": 6,
+  "open": 0,
+  "openCfg": 0,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "QTA20V-EG2950D|GP3000-4P|HGM9510",
+   "QTA16V-EG2660D|GP2750-4P|HGM9510",
+   "20V4000G24F|LSA 52.3UL16|DSE8610",
+   "QSK78-G9|LSA 52.3 UL16(hãng)|DSE8610 MKII",
+   "16M55D2900E310|LK734HG|DSE8610 MKII",
+   "YC16VC3600-D31|NIANFENG NF564D|HGM9510"
+  ],
+  "rb": [
+   "QTA20V-EG2950D|GP3000-4P|HGM9510",
+   "QTA16V-EG2660D|GP2750-4P|HGM9510",
+   "20V4000G24F|LSA 52.3UL16|DSE8610",
+   "QSK78-G9|LSA 52.3 UL16(hãng)|DSE8610 MKII",
+   "16M55D2900E310|LK734HG|DSE8610 MKII",
+   "YC16VC3600-D31|NIANFENG NF564D|HGM9510"
+  ],
+  "leafChanged": 0,
+  "idem": true
+ },
+ {
+  "id": "IB2600626251",
+  "size": "",
+  "n": 8,
+  "open": 6,
+  "openCfg": 2,
+  "rankSame": true,
+  "setSame": true,
+  "ra": [
+   "4BT3.9-G2|TAL 042 E(hãng)|DSE7320",
+   "4ZT3.2-G21|JET184J|DSE7320",
+   "RDC4-N1|RC184H|DSE7320 MKII",
+   "BFM3T|BC184J|DSE7320",
+   "JE493ZLDB-02|184J|DSE7320",
+   "4DX21-53D|PI144J|DSE7320 MKII",
+   "Y4102ZD|TG184S-32|DSE7320 MKII",
+   "YC4D60-D21|TAL 042 E(hãng)|DSE7320 MKII"
+  ],
+  "rb": [
+   "4BT3.9-G2|TAL 042 E(hãng)|DSE7320",
+   "4ZT3.2-G21|JET184J|DSE7320",
+   "RDC4-N1|RC184H|DSE7320 MKII",
+   "BFM3T|BC184J|DSE7320",
+   "JE493ZLDB-02|184J|DSE7320",
+   "4DX21-53D|PI144J|DSE7320 MKII",
+   "Y4102ZD|TG184S-32|DSE7320 MKII",
+   "YC4D60-D21|TAL 042 E(hãng)|DSE7320 MKII"
+  ],
+  "leafChanged": 6,
+  "idem": true
+ }
+]
