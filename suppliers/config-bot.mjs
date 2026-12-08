@@ -3383,7 +3383,7 @@ export async function stdRunOf(suppliers) {
 // Bản chuẩn BỘ ĐIỀU KHIỂN cho `check` (việc C bước 2, std-ctl.mjs): cờ GENBID_STD_CTL MẶC ĐỊNH TẮT (chỉ "1" là bật). Cùng cổng dấu
 // với động cơ (stdOfRun), nguồn `full=1` part controller. → { std: Map | null, note } ("" khi dùng được); cờ tắt → null.
 // GENBID_LOCAL_SUPPLIERS: dựng tại chỗ (prep truyền local). Không bao giờ ném lỗi: lỗi → chấm như cũ + câu ghi rõ.
-const CTL_MEMO = SE.runMemo();
+const CTL_MEMO = SE.runMemo(STD_MEMO); // gates riêng, ngân sách chờ "writing" CHUNG với động cơ (soát #1346 N1)
 const CTL_SRC_OF = { local: (all) => SC.localSource(all), remote: (get, o) => SC.remoteSource(get, o), cache: "specstd-ctl.json" };
 export async function ctlOfRun(all, { local = false, io = null, memo = io ? null : CTL_MEMO, ...o } = {}) {
   const r = await stdOfRun(all, { local, io, memo, ...o, src: CTL_SRC_OF });
