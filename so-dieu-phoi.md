@@ -82,11 +82,10 @@ Lịch dò: send_later 45–60 phút.
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- #1387 S1L2-R1: giữ luật "tờ đầu phát 3 pha không dùng cho tổ máy 1 pha" không? Giữ thì 38 gói HSMT 1 pha đổi hạng 1 (657 dòng mất fact tờ 3 pha). Đề xuất: giữ.
 - Soát #1390 N1: PR sao lưu bộ nhớ khi squash có commit cùng tệp chen giữa → xung đột giả. Sửa trong mã, hay chỉ ghi quy tắc "PR sao lưu xung đột thì chạy lại Backup, không giải trên GitHub"? Đề xuất: ghi quy tắc.
 - (Câu mới phát sinh ghi thêm vào đây.)
 
-Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa, R024 chỉ superadmin, R188 bỏ, làm cả Low, rồi "làm hết như đề xuất" 10 câu bước 0 (R024 a/b, R334, R230, R240, R244, R250, R249, R237; R246 để sau; R306 Weichai Baudouin không Đạt G7, cần xác nhận) — ghi đủ ở KE-HOACH-SUA.md mục 5.
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa, R024 chỉ superadmin, R188 bỏ, làm cả Low, rồi "làm hết như đề xuất" 10 câu bước 0 (R024 a/b, R334, R230, R240, R244, R250, R249, R237; R246 để sau; R306 Weichai Baudouin không Đạt G7, cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha (#1387, 38 hạng 1 đổi) — ghi đủ ở KE-HOACH-SUA.md mục 5.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
