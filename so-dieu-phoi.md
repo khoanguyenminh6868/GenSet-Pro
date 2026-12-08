@@ -13,7 +13,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (08/12/2026 17:10Z UTC = 00:10 09/12 giờ VN)
 
-- main = c2cabda6 (#1369 merge 17:38Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369 cùng các PR bộ nhớ.
+- main = 89e0f791 (#1377 merge 17:57Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377 cùng các PR bộ nhớ.
 - Cờ: GENBID_STD_ENGINE và GENBID_STD_CTL BẬT. GENBID_COMPOSED (cấu hình ghép) TẮT, chưa bật trước khi PR 3 merge (sửa S1, S2 của soat-1372).
 - Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật).
 - Repo PUBLIC lại từ 08/12 (Actions vượt 100 %).
@@ -26,14 +26,14 @@ PR mở / phiên đang chạy:
   - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu).
 - #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
   - Khoa chốt khoá 长松 theo changsong và giữ 6 hãng ghi tỉnh / bang.
-  - #1369 ĐÃ MERGE (c2cabda6, điều phối kiểm commit changsong 5b74e5aa). #1377 đổi base sang main → CONFLICTING (do squash); 17:38Z đã nhắn phiên đưa nhánh lên main mới, đo lại. Xong → soát nhẹ phần đổi → merge. Trạng thái: trang-thai/model-makes.md.
+  - XONG: #1369 merge c2cabda6, #1377 merge 89e0f791 (điều phối soát nhẹ MAKE_ORIGIN 22 tên, CI xanh). Phiên đã đóng. → chuyển sang sổ đã khép.
 - Gợi ý 8 cấu hình PR 3 (phiên `session_011tAj4MzGuKUbhrUxozhodi`):
   - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
-  - 17:12Z: code + mô tả PR xong, chờ top 30 rồi mở PR. Hai câu đề xuất giữ (BĐK NCC chào ưu tiên hơn BĐK tờ hãng bậc thấp; dòng không ghi đầu phát để trống) → ghi CẦN XÁC NHẬN khi PR mở.
-  - Xong thì giao soát. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
+  - PR nháp #1381 (0bed4b97). 17:57Z giao soát độc lập `session_011tAj4QTbXA5LR8KYLjSBc3` → nghiem-thu/soat-1381.md. Phiên tác giả giữ lại để sửa theo soát. Hai câu → mục CẦN XÁC NHẬN.
+  - Đạt → merge. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
 - Bộ đọc tờ hãng HTML (phiên máy `session_011tAj4Q1wvBo7DWoyR7H613`): PR nháp #1378 (37 trang). 17:39Z giao soát độc lập `session_011tAj4NjVgf5ApiXnqg1SHp` → nghiem-thu/soat-1378.md. Đạt → merge. Trạng thái: trang-thai/to-hang-html.md.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
-  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (17:38Z): 105 / 2.460, đang chạy.
+  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (17:57Z): 120 / 2.460, đang chạy.
   - Chạy nền bằng `Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`. Script dừng thì chạy lại.
   - Xong → giao kiểm như lô 4 (nghiem-thu/kiem-agy-lo4.md).
 
@@ -68,6 +68,9 @@ Lịch dò: send_later 45–60 phút.
 
 - Codex review 336 mục (01/12).
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
+- Gợi ý PR 3 (#1381), tác giả và điều phối đề xuất GIỮ, PR đang làm theo đề xuất:
+  1. BĐK cấu hình ghép: NCC chào bậc cao hơn đứng trước BĐK tờ hãng bậc thấp hơn (601829-80: DSE7320 của genmac thay DSE4520 MKII tờ hãng). Khác: chỉ cho NCC chào thắng khi cùng bậc.
+  2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép.
 - (Câu mới phát sinh đêm 08/12 → 09/12 ghi thêm vào đây.)
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
