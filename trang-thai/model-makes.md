@@ -1,4 +1,5 @@
 # model-makes (phiên con cloud: sửa #1369 theo soat-1369.md + PR riêng xuất xứ tên hãng mới)
+- 2026-12-08 ~17:50 UTC: #1369 đã merge (c2cabda6). #1377 đưa lên main: đầu **c6cffa9d** = c2cabda6 + một commit (patch giống hệt ecdb6bb3), base main, mergeable, NHÁP. Đo lại: verify 439 / 0 lỗi; test 2.492 (0 lỗi); check-all giống từng byte; mã main = 5b74e5aa (chỉ khác 3 tệp bộ nhớ bot) nên top 30 như lần đo trước (17 lượt, giải thích ở nghiem-thu/xuat-xu-hang-moi.md). Không merge.
 - 2026-12-08 ~17:30 UTC: #1369 (nhánh model-makes) đầu **5b74e5aa** = Q1 Khoa 08/12 (19 mã changsong khoá theo NCC, `MAKE_KEYED_SUPPLIERS`) + gộp main 8f1652dd. Không merge.
 - Đo #1369 (cùng bidhist 08/12): verify 439 / 0 lỗi; test 2.491 (0 lỗi), spec-norm 207; quality không xấu đi. check-all 761bb94c ↔ ae6fbf7c (gộp main) ↔ 5b74e5aa giống từng byte.
 - Top 30: ae6fbf7c → 5b74e5aa 0 lượt đổi (huatai / xinzhengfa −60 ngoài top 30, 533 dòng-lượt; changsong giữ điểm). 761bb94c → ae6fbf7c (chỉ main #1357): 73 lượt (51 thứ tự), 24 vào / 25 ra, hạng 1 0 — đều do động cơ có tờ hãng mới của #1357.
