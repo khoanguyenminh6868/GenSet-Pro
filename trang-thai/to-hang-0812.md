@@ -1,6 +1,6 @@
 to-hang-0812 (KhoaMiniPC) 2026-12-08, ĐANG LÀM
-- #1356: soát lần 2 ĐẠT; đã rút tờ 1085 (28b08ed1, chưa push), đang chạy test + top 30 rồi push, báo điều phối.
-- #1357 71bbcf48: chờ merge #1356 rồi rebase (1085 phải mất theo).
-- #1365 3f91c54a (PR 3 lô 2): nháp, đã đo.
-- #1367 ac6981ad (PR 4 lô 3, 7 tờ): nháp, CI xanh; test 2435/2435, top 30 và chấm BĐK 0 đổi.
+- #1356 ĐÃ MERGE (main ca870924); số đo cuối đã ghi vào mô tả.
+- #1357 13887e78 (gộp main 72dcbd46, base main): verify 0 lỗi, test 2468/2468, chấm BĐK 0 đổi, top 30 73 lượt (0 đổi hạng 1). Chờ điều phối kiểm + merge.
+- Sau merge #1357: gộp main vào #1365 (3f91c54a), rồi #1367 (ac6981ad); hai PR này điều phối giao soát gộp.
+- Sau #1367: lô 4 thành PR riêng (nghiem-thu/kiem-agy-lo4.md, câu trích lấy cột cau_trong_tep, ghi số động cơ được bù công suất).
 - Lỗi code chưa sửa (việc riêng): nghiem-thu/bdk-bac-theo-so-model.md.
