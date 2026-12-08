@@ -13,7 +13,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (08/12/2026 17:10Z UTC = 00:10 09/12 giờ VN)
 
-- main = 89e0f791 (#1377 merge 17:57Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377 cùng các PR bộ nhớ.
+- main = aa18613a (#1378 merge 18:46Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378 cùng các PR bộ nhớ.
 - Cờ: GENBID_STD_ENGINE và GENBID_STD_CTL BẬT. GENBID_COMPOSED (cấu hình ghép) TẮT, chưa bật trước khi PR 3 merge (sửa S1, S2 của soat-1372).
 - Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật).
 - Repo PUBLIC lại từ 08/12 (Actions vượt 100 %).
@@ -21,7 +21,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 PR mở / phiên đang chạy:
 - Phiên MÁY `session_011tAj4RimNHm6qYPFjuBBpH` (to-hang-0812), chuỗi nạp tờ hãng:
-  - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30.
+  - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30 (18:14Z báo còn ~50 phút).
   - Đo xong: giao SOÁT GỘP #1365 + #1367 (lô 3), kiểm cả weichai.com.vn = đại lý, rồi merge.
   - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu).
 - #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
@@ -31,9 +31,9 @@ PR mở / phiên đang chạy:
   - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
   - PR nháp #1381 (0bed4b97). 17:57Z giao soát độc lập `session_011tAj4QTbXA5LR8KYLjSBc3` → nghiem-thu/soat-1381.md. Phiên tác giả giữ lại để sửa theo soát. Hai câu → mục CẦN XÁC NHẬN.
   - Đạt → merge. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
-- Bộ đọc tờ hãng HTML (phiên máy `session_011tAj4Q1wvBo7DWoyR7H613`): PR nháp #1378 (37 trang). 17:39Z giao soát độc lập `session_011tAj4NjVgf5ApiXnqg1SHp` → nghiem-thu/soat-1378.md. Đạt → merge. Trạng thái: trang-thai/to-hang-html.md.
+- #1378 bộ đọc tờ hãng HTML: XONG, merge aa18613a (soat-1378.md ĐẠT; mô tả ghi +102 fact, đúng là +80). Hai phiên đã đóng. Hoãn: HD Hyundai 6 trang, MHI 4 trang → nạp sau #1365 / #1367.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
-  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (17:57Z): 120 / 2.460, đang chạy.
+  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (18:44Z): 210 / 2.460, đang chạy.
   - Chạy nền bằng `Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`. Script dừng thì chạy lại.
   - Xong → giao kiểm như lô 4 (nghiem-thu/kiem-agy-lo4.md).
 
@@ -42,6 +42,7 @@ Việc chưa giao (theo thứ tự):
 2. Sửa xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md), sau PR 3 Gợi ý. Xong thì nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ.
 3. Tách tờ S1L2-R1 một pha theo số pha / winding (tờ 1085 đã rút khỏi #1356).
 4. Nhỏ: HD Hyundai mất cặp bore 123 × 155 / 111 × 139 do bỏ dòng Stroke (soat-1357-lan2).
+4b. catalog.js chưa đọc bảng NGANG (model là cột) nên 12 trang Yuchai + 5 Weichai của #1378 chưa ra fact; kèm ô gộp hàng bảng Yuchai (soat-1378.md, bẫy ở suppliers/CLAUDE.md).
 5. Brochure / leaflet nhiều model (Stamford S4 / S7, lô 3–4 có 197 dòng đạt dạng brochure): bộ đọc hiện gắn sai model.
 
 Tờ hãng 08/12 (genbid-work\datasheet-hang\): kiểm từng dòng ở nghiem-thu/to-hang-0812.tsv (Codex lô 1–2, agy lô 1–3) và nghiem-thu/kiem-agy-lo4.tsv.
