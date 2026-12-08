@@ -78,6 +78,11 @@ test("L2 (Q1a): đầu phát trên chính dòng của động cơ không thành 
   assert.equal(e2.alternator.model, "OWN1");
   // No configuration has an alternator on a row of its own engine.
   for (const c of r.configs) assert.ok(!rows.some((x) => x.e.key === c.engine.model && x.a?.model === c.alternator.model));
+  // A row of E1 outside this run (ruled out, or a supplier outside the origin group) naming HCI544D also counts: E1 takes OWN1? no —
+  // OWN1 is on E1's own row too, so the makers' sheet.
+  const uses = new Map([["E1", [{ supplierId: "z", n: 9, line: "| G9 | E1 | Stamford HCI544D |", other: "Stamford HCI544D" }]]]);
+  const r2 = composeConfigs({ rows, need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP, engineUses: uses });
+  assert.equal(r2.configs.find((c) => c.engine.model === "E1").alternator.model, MAKER[0].model);
 });
 
 test("L4: tờ không có điện áp HSMT thì không tính đạt (về tờ hãng); dưới mức vẫn là dưới mức", () => {

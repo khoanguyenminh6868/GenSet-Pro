@@ -3467,7 +3467,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // nhất → cỡ 30 kVA đòi đầu phát ≥ 500 kVA. Mức kVA của lượt nhiều cỡ chỉ lấy từ `cap` của cỡ đó.
   const altMakers = makerAltOn() ? makerAltsOf(use, altReqsOf(a?.technicalSpecs, multi), { cap, hsmtText: text }) : null;
   // Cấu hình ghép (cờ GENBID_COMPOSED, mặc định tắt): cần mức đầu phát HSMT (altMakers.need), định mức tờ hãng của mọi NCC (kiểm C).
-  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], RT: sourceRatings(use) } : null;
+  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], RT: sourceRatings(use), engineUses: new Map((full.engines || []).map((e) => [e.key, e.uses || []])) } : null;
   const { md, ctlMd, shown, top, ctlLookup, composed } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}), ...(compose ? { compose } : {}) });
   fs.rmSync(path.join(dir, "composed.json"), { force: true });
   if (composed?.configs.length) fs.writeFileSync(path.join(dir, "composed.json"), JSON.stringify(composed.configs.map(({ composedWhy, ...c }) => c), null, 1), "utf8");
@@ -5683,7 +5683,9 @@ export function composedCount(top, fit, max = MAX_CONFIGS) {
 // the HSMT names (lowestCtlRows) that a supplier with a row of the engine offers, else the lowest such of the makers' sheets.
 // Nothing is guessed: no sheet → no "ok"; no controller meeting every function → none (the agent may leave it open).
 // suppliers: up to 3 with a row of the engine (the one offering the alternator / controller first). Checks empty: the agent checks.
-export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, need = null, makerList = [], ctlRows = null, facts = new Map(), suppliers = [], sourcesDir, max = MAX_CONFIGS } = {}) {
+// `engineUses`: Map engine key → every row of it in the whole catalog (all suppliers), from prep.
+const squashAlt = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, "");
+export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, need = null, makerList = [], ctlRows = null, facts = new Map(), suppliers = [], sourcesDir, max = MAX_CONFIGS, engineUses = null } = {}) {
   const sup = new Map(suppliers.map((s) => [s.id, s])), fit = (m) => altFit(RT, need, m, sourcesDir);
   const { whole, count } = composedCount(top, fit, max);
   const ok = rows.filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.u?.line);
@@ -5715,11 +5717,15 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     // already sells whole (the supplier branch), not a composed one: never taken. An alternator another supplier offers on a row of
     // another engine, whose maker's sheet proves it meets (altFit "ok"), the closest above the kVA first; else the makers' sheets;
     // none → the next engine.
+    // Every row of the engine in the whole catalog counts, a row ruled out or of a supplier outside the run's origin group too: a supplier
+    // sells that pair, so "chưa NCC nào chào trọn bộ" would be false (đo lại soát #1362: 7 / 49 ca như vậy khi chỉ xét dòng của lượt).
     const onEngineRows = new Set(rs.filter((r) => r.a?.model).map((r) => CAT.keyOf(r.a.model)));
+    const allRows = (engineUses?.get(key) || []).map((u) => squashAlt([u.line, u.other].join(" ")));
+    const onAnyRow = (model) => onEngineRows.has(CAT.keyOf(model)) || allRows.some((t) => t.includes(squashAlt(model)));
     let alternator = null, altBy = null, altWhy = "";
-    const offeredAlt = altPool.filter((p) => !onEngineRows.has(p.key))[0];
+    const offeredAlt = altPool.filter((p) => !onAnyRow(p.r.a.model))[0];
     const belowAlt = rs.find((r) => r.a?.model && fit(r.a.model).state === "below");
-    const maker = makerList.find((m) => !onEngineRows.has(CAT.keyOf(m.model)));
+    const maker = makerList.find((m) => !onAnyRow(m.model));
     if (offeredAlt) {
       const r = offeredAlt.r, f = offeredAlt.f;
       alternator = { model: r.a.model, ...(r.a.make ? { make: r.a.make } : {}), src: { kind: "catalog", supplierId: r.u.supplierId, n: r.u.n, line: r.u.line } };
