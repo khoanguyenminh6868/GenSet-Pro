@@ -13,7 +13,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (08/12/2026 17:10Z UTC = 00:10 09/12 giờ VN)
 
-- main = 1d4bc562 (#1381 merge 19:33Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378, #1381 cùng các PR bộ nhớ.
+- main = e6c1a2b5 (#1367 merge 21:56Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378, #1381, #1365, #1367 cùng các PR bộ nhớ.
 - Cờ: GENBID_STD_ENGINE và GENBID_STD_CTL BẬT. GENBID_COMPOSED (cấu hình ghép) TẮT, chưa bật trước khi PR 3 merge (sửa S1, S2 của soat-1372).
 - Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật).
 - Repo PUBLIC lại từ 08/12 (Actions vượt 100 %).
@@ -24,7 +24,7 @@ PR mở / phiên đang chạy:
   - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30 (18:14Z báo còn ~50 phút; 19:35Z chưa xong, đã nhắn hỏi + gộp main mới nếu xung đột).
   - Đo xong: giao SOÁT GỘP #1365 + #1367 (lô 3), kiểm cả weichai.com.vn = đại lý, rồi merge.
   - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu). = PR #1383 (base lo3, đầu c02dd9e4), 13 tờ, top 30 60 lượt / 4 đổi hạng 1 (37 dòng loại do tỉ số nén tờ Perkins). 21:53Z giao soát `session_011tAj4Q4g8fdTFNPzX5raVc` → soat-1383.md. Bù công suất 0: "221" là số tờ có công suất, 53 đã có, 136 nằm trong BROCHURE NHIỀU MODEL chưa nạp được → nâng ưu tiên việc "brochure nhiều model".
-  - 21:01Z giao SOÁT GỘP `session_011tAj4QCY9runMTZ88Gm2Zf` → nghiem-thu/soat-1365-1367.md: #1365 đầu 65d4aedd (base main), #1367 đầu e59885d9 (base lo2), đều đã gộp main 1d4bc562. Đạt → merge #1365 rồi #1367 (đổi base sang main, có thể phải đưa lên main mới sau squash). Lô 4 (PR 5) đang đo top 30.
+  - #1365 và #1367 ĐÃ MERGE 21:56Z (soat-1365-1367.md ĐẠT). Nên sửa (không chặn): allight.com chưa chứng minh là đại lý Perkins; 9 tờ bỏ sót dòng Displacement (6.72 / 3.62 thay vì 6.8 / 3.6) — đã nhắn phiên máy. #1383 đổi base main → CONFLICTING, phiên máy đang gộp main (merge commit).
 - #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
   - Khoa chốt khoá 长松 theo changsong và giữ 6 hãng ghi tỉnh / bang.
   - XONG: #1369 merge c2cabda6, #1377 merge 89e0f791 (điều phối soát nhẹ MAKE_ORIGIN 22 tên, CI xanh). Phiên đã đóng. → chuyển sang sổ đã khép.
