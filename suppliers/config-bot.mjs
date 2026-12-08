@@ -5720,7 +5720,8 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     // Every row of the engine in the whole catalog counts, a row ruled out or of a supplier outside the run's origin group too: a supplier
     // sells that pair, so "chưa NCC nào chào trọn bộ" would be false (đo lại soát #1362: 7 / 49 ca như vậy khi chỉ xét dòng của lượt).
     const onEngineRows = new Set(rs.filter((r) => r.a?.model).map((r) => CAT.keyOf(r.a.model)));
-    const allRows = (engineUses?.get(key) || []).map((u) => squashAlt([u.line, u.other].join(" ")));
+    // A one-model sheet (u.lines.rows: "GenSet Model DPK-DC-550 … DPC354D/ S5L1D-D4/ HCI544D…", soát lần 2 #1362 L2b) counts as its row.
+    const allRows = (engineUses?.get(key) || []).map((u) => squashAlt([u.line, u.other, ...(u.lines?.rows || [])].join(" ")));
     const onAnyRow = (model) => onEngineRows.has(CAT.keyOf(model)) || allRows.some((t) => t.includes(squashAlt(model)));
     let alternator = null, altBy = null, altWhy = "";
     const offeredAlt = altPool.filter((p) => !onAnyRow(p.r.a.model))[0];

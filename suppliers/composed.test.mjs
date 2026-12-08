@@ -83,6 +83,11 @@ test("L2 (Q1a): đầu phát trên chính dòng của động cơ không thành 
   const uses = new Map([["E1", [{ supplierId: "z", n: 9, line: "| G9 | E1 | Stamford HCI544D |", other: "Stamford HCI544D" }]]]);
   const r2 = composeConfigs({ rows, need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP, engineUses: uses });
   assert.equal(r2.configs.find((c) => c.engine.model === "E1").alternator.model, MAKER[0].model);
+  // L2b (soát lần 2): a one-model sheet (depco-power "GenSet Model DPK-DC-550", rows in u.lines) offering E2 with HCI544D / OWN1 as
+  // options: no row `line`, the sheet's rows say it. E2 then has no offered alternator left → the makers' sheet.
+  const sheet = new Map([["E2", [{ supplierId: "depco", n: 2001, line: "", lines: { rows: ["| GenSet Model | DPK-DC-550 |", "| Engine Model | E2 |", "| Alternator | DPC354D/ OWN1/ HCI544D |"] } }]]]);
+  const r3 = composeConfigs({ rows, need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP, engineUses: sheet });
+  assert.equal(r3.configs.find((c) => c.engine.model === "E2").alternator.model, MAKER[0].model);
 });
 
 test("L4: tờ không có điện áp HSMT thì không tính đạt (về tờ hãng); dưới mức vẫn là dưới mức", () => {
