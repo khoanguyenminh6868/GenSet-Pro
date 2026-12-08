@@ -73,7 +73,7 @@ Lịch dò: send_later 45–60 phút.
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- Codex review (Khoa 09/12 "sửa đi"; bước 0 đang chạy), 3 câu mục 5 KE-HOACH-SUA.md chưa trả lời: (1) R024 RLS — mọi thành viên tin cậy hay khoá ghi settings / duyệt / kết quả bot cho superadmin ở DB; (2) R188 cách ly agent đọc HSMT (đổi lớn); (3) làm cả Low hay chỉ High + Medium.
+- (Codex review: Khoa 09/12 đã chốt 3 câu — R024 chỉ superadmin ghi; R188 không cách ly; làm cả Low. Ghi ở KE-HOACH-SUA.md mục 5.)
 - (Câu mới phát sinh ghi thêm vào đây.)
 
 Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa (bắt đầu bước 0).
