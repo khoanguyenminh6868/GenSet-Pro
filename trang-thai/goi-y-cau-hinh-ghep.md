@@ -1,10 +1,9 @@
-# goi-y-cau-hinh-ghep (phiên con cloud: hướng mới goi-y-8-cau-hinh, PR 1 = prep dựng cấu hình ghép)
-- 2026-12-08 09:00Z: SỬA XONG theo soat-1362 (L1, L2 theo Q1a, L3, L4, L6). PR nháp #1362, đầu 29067a80, không merge. Chờ soát lại.
-- Cờ GENBID_COMPOSED tắt (không bật khi chưa kiểm số cực, Q2). Cờ tắt ↔ main: check 24/24 từng byte; prep 23/25 từng byte, 2 khác = L1 có chủ ý.
-- Test 2445/2445. Cờ bật 25 lượt: 49 ghép / 19 lượt, 0/49 đầu phát trên dòng của chính động cơ (cả danh mục).
-- Báo cáo: nghiem-thu/goi-y-cau-hinh-ghep.md (+ .tsv, script trong nghiem-thu/goi-y-cau-hinh-ghep/).
-- 08:45Z điều phối: đồng ý cả 3 đề xuất; đang soát lại 29067a80; chạy thử agent để sau PR 2 (trước khi bật cờ). CI 29067a80 xanh. Chờ: kết quả soát, đạt thì điều phối merge rồi giao PR 2.
-- Bị chặn: send_message về điều phối bị từ chối (phiên cloud → phiên máy Khoa) → báo qua tệp này.
-- 10:40Z: sửa L2b (soát lần 2): loại đầu phát có trên tờ một tổ máy của chính động cơ (u.lines). Đầu 61f2afd6, test 2445/2445 (thêm ca kiểu depco). 6 ca soát nêu (592658, 595853, 592684-500, 581294, 586587 G1, 601829-15 G7): 0 / 27 cấu hình của 6 lượt còn đầu phát trên dòng / tờ của chính động cơ (same-row.mjs xét cả u.lines). Chỉ sửa trong composeConfigs (cờ bật) → cờ tắt y main như lần trước.
-- 11:25Z: #1362 ĐÃ MERGE (đầu 61f2afd6, cờ GENBID_COMPOSED tắt). Chờ điều phối giao PR 2.
-- 11:35Z: CẦN PHIÊN MỚI cho PR 2–4 (ngữ cảnh phiên > 45 %, PHIEN-CON). Bàn giao: nghiem-thu/goi-y-cau-hinh-ghep-ban-giao.md. Chưa bắt đầu PR 2, không có nhánh dở.
+# goi-y-cau-hinh-ghep (phiên con cloud; PR 1 #1362 đã merge, nay PR 2)
+- 2026-12-08 13:55Z: PR 2 XONG, PR nháp #1372, nhánh `claude/goi-y-8-cau-hinh-pr2`, đầu d5eb5204. Không merge. Đã đăng ký theo dõi PR.
+- Gồm (sau cờ GENBID_COMPOSED): check không cắt 8 → rankConfigs `keepEight` giữ 8; hoà điểm thì NCC trọn bộ trước; trần hãng mềm; N1 ước sau trần; N2 BĐK chọn hãng trước rồi bậc; ghi chú "Danh sách…" / "Không có model NCC nào đạt…".
+- Cờ tắt ↔ main 72dcbd46: check + rankConfigs 24/24 giống từng byte; prep 25/25 mọi tệp; top 30 995 lượt giống từng byte.
+- Cờ bật: 17/24 lượt giữ thứ tự, 7 đổi do trần mềm; "không NCC nào đạt" 10/24 = đúng nhóm E đặc tả. prep: ghép 49 → 77 (N1), BĐK đổi 5 (N2: 601829 ×4 InteliLite → DSE4520 MKII, 626251 InteliGen NT → DSE7310 MKII).
+- Test 2.472 qua / 0 lỗi. Số đo chi tiết trong mô tả #1372; tệp: nghiem-thu/goi-y-cau-hinh-ghep/pr2-co-bat.tsv, pr2-ghep-main-nhanh.txt, script chk-on.mjs / idem.mjs / do-ghep.mjs.
+- Câu cho điều phối: trần mềm khi danh sách DƯỚI 8 — PR giữ cấu hình vượt trần (không ai thay chỗ; 6 lượt). Muốn trần cứng khi dưới 8 thì bỏ một nhánh trong keepEight.
+- Chưa làm (ngoài brief): xếp động cơ ghép theo số yêu cầu bản chuẩn đạt. PR 3 / PR 4 chờ điều phối giao.
+- Bị chặn: không. (send_message về điều phối từng bị từ chối ở phiên trước → báo qua tệp này.)
