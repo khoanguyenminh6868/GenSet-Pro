@@ -4,3 +4,6 @@ to-hang-0812 (KhoaMiniPC) 2026-12-08, ĐANG LÀM
 - Sau merge #1357: gộp main vào #1365 (3f91c54a), rồi #1367 (ac6981ad); hai PR này điều phối giao soát gộp.
 - Sau #1367: lô 4 thành PR riêng (nghiem-thu/kiem-agy-lo4.md, câu trích lấy cột cau_trong_tep, ghi số động cơ được bù công suất).
 - Lỗi code chưa sửa (việc riêng): nghiem-thu/bdk-bac-theo-so-model.md.
+
+## Sửa sau (soát #1357 lần 2, không chặn)
+- Bỏ dòng "Stroke" của tờ HD Hyundai làm mất luôn cặp đường kính x hành trình (123 x 155, 111 x 139) mà makerConstCells ghép được.
