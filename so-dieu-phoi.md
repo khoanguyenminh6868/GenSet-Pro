@@ -19,6 +19,7 @@ VIỆC MỞ:
 - 00:46Z giao phiên ĐẶC TẢ (opus, không code) `session_011tAj4NHMZwqpDywKvbjLwh`, đã nhắn ý mới → nghiem-thu/goi-y-8-cau-hinh.md + câu cần Khoa.
 Lịch dò: send_later 90 phút (ít việc chạy).
 
+05:29Z: Khoa cho điều phối tự chạy agy → agy lô 4 CHẠY (tiến trình 10992, nền từ phiên điều phối; dừng thì chạy lại lệnh trong agy\datasheet-lo4).
 04:49Z: #1355 MERGED e0be656e (soat-1355-lan2.md ĐẠT). Soát #1361 `session_011tAj4QtT16KgdHfdWsfdRt`, soát #1362 `session_011tAj4NTiR84xWXZWt3U2qK`. Phiên máy dừng giữa #1356 top 30 / #1357 push → đã nhắc. agy lô 4 vẫn chưa chạy.
 04:01Z: PR nháp mới #1361 (bộ đọc tờ hãng → bản chuẩn), #1362 (Gợi ý PR 1 cấu hình ghép, cờ GENBID_COMPOSED tắt) — phiên còn đo. #1355 đầu 189ac914 → soát lại (cùng phiên soát). #1356/#1357 phiên máy đang sửa. agy lô 4 chưa chạy (chờ Khoa).
 03:24Z: agy lô 3 XONG 3.477 (10:21 giờ máy): 328 tờ có tệp (BĐK 19, đầu phát 35, động cơ 274), 50 chỉ bên bán, 3.099 không thấy — phần lớn tra theo CATALOG hãng (cùng ghi chú: Weichai 290, Yuchai 257, Ricardo 126, Deutz 109, MTU 98), Cummins 361 + Perkins 141 + SDEC 159 bị chặn → chưa tìm từng model. Giao phiên máy PR 4. Khoa 03:30Z "làm tiếp 1 lô": agy\datasheet-lo4 3.155 dòng (mọi dòng none / not_found lô 2 + lô 3), tìm TỪNG model, ghi truy vấn đã thử; tên viết tắt (IG500 ↔ InteliGen 500) → source_kind "name variant" cho người quyết. Lệnh đưa Khoa chạy. Tổng tờ hãng tìm được 08/12: Codex 207 + 30, agy 54 + 158 + 328.
