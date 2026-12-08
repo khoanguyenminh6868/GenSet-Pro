@@ -31,7 +31,7 @@ import { norm } from "./verify.mjs";
 import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
-import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
+import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs, sheetPhase } from "./ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
 import * as FC from "./firecrawl.mjs";
@@ -1081,6 +1081,27 @@ export function makerConstCells(rows = []) {
 // dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
 // Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
 export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
+// Tờ đầu phát theo số pha (Khoa duyệt N2 soát #1361, 08/12/2026; s1l2-r1 09/12/2026; test `to-dau-phat-so-pha.test.mjs`): một mã
+// đầu phát (S1L2-R1) có bản một pha (Wdg 05 / 705, stamford-avk-china n1085 "Single Phase Efficiency Curves") và bản ba pha. Số pha
+// của TỜ = chữ tờ tự ghi (`sheetPhase`: "Single Phase" / "Three Phase", không cả hai) VÀ mọi dòng định mức `ratingsOf` đọc từ tờ cùng
+// số pha đó; không thì null (tờ không ghi, tờ ghi cả hai, tờ không có định mức đọc được). Không suy từ điện áp.
+const SHEET_PHASE = new Map();
+export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
+  const k = `${dir}|${supplierId}|${n}`;
+  if (SHEET_PHASE.has(k)) return SHEET_PHASE.get(k);
+  const file = path.join(dir, String(supplierId), `${n}.md`);
+  let ph = null;
+  if (supplierId && n != null && fs.existsSync(file)) {
+    const text = fs.readFileSync(file, "utf8"), p = sheetPhase(text.split("\n"));
+    const rs = p ? ratingsOf(text).filter((r) => r.part === "alternator") : [];
+    if (rs.length && rs.every((r) => r.phase === p)) ph = p;
+  }
+  SHEET_PHASE.set(k, ph);
+  return ph;
+}
+// Fact / thuộc tính của tờ một pha chỉ cho tổ máy MỘT pha (số pha của chính dòng, không có thì số pha HSMT nêu); tờ ba pha không
+// cho tổ máy một pha. Tổ máy chưa rõ số pha: tờ một pha KHÔNG dùng (không tách chắc được thì bỏ), tờ ba pha giữ như trước.
+export const phaseFits = (f, phase) => !f?.phase || (f.phase === 1 ? phase === 1 : phase !== 1);
 export function modelFacts(cat, suppliers = []) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
@@ -1121,6 +1142,8 @@ export function modelFacts(cat, suppliers = []) {
       // The part maker's own sheet of exactly this model (not a frame's sheet given to its models, not a genset maker's
       // "Datasheet:"): `sheet`, the source makerSheetChecks follows when the sources disagree (cfg-r4, quy tắc B).
       const sheet = !!own && covered.length === 1 && covered[0] === models[0];
+      // Số pha của tờ đầu phát (sheetPhaseOf): mọi fact của tờ mang `phase`, nơi dùng lọc theo số pha tổ máy (phaseFits).
+      const ph = kind === "alternator" ? sheetPhaseOf(s.id, t.n) : null;
       for (const line of t.rows) {
         // "| Cylinders 6", "| Bore & Stroke (mm) 149x177", "| Cylinders: 4": label and figure in one cell (series pages of a maker).
         let c = CAT.cellsOf(line);
@@ -1132,7 +1155,7 @@ export function modelFacts(cat, suppliers = []) {
         // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
         if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v));
-        if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
+        if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}), ...(ph ? { phase: ph } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
       if (own === "engine") addMakerConst(s, t, models[0]);
     }
@@ -2345,7 +2368,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // "bỏ hẳn" trên màn Nhà cung cấp → cả dòng ra khỏi ứng viên, kể cả model HSMT nêu (dữ liệu dòng sai, không phải
       // động cơ sai). Thông số của dòng vẫn ở `facts` như trước (số đông, chấm đạt), chỉ dòng không được chọn làm cấu hình.
       if (blocked?.size && blocked.has(lineKey(u))) { dropped.push({ e, u, ruled: ["rowflag"], src: {} }); continue; }
-      const a = u.other ? altOf(alts, u.other) : null, af = a ? facts.get(`alternator:${a.key}`) || [] : [];
+      // Fact đầu phát theo số pha tổ máy (phaseFits): số pha của chính dòng, không có thì số pha HSMT nêu.
+      const setPhase = rowPhaseOf(u)?.phase ?? hints.phase ?? null;
+      const a = u.other ? altOf(alts, u.other) : null, af = a ? (facts.get(`alternator:${a.key}`) || []).filter((f) => phaseFits(f, setPhase)) : [];
       const s = sup.get(u.supplierId), rowCtrl = CAT.controllersIn(u.line || (u.lines?.rows || []).join(" "));
       const offers = [...rowCtrl, ...(s?.controllers || [])];
       const ctrlNamed = offers.some((c) => hints.ctrlModels.includes(CAT.keyOf(c.model || "")) || hints.ctrlMakes.includes(c.brand));
@@ -3035,14 +3060,15 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   // One-source values of these models (one-source-4): their own labelled lines after the model's facts, never facts.
   const oneOf = oneSourceOf(opts.oneSource ?? readOneSource(), new Set(models.map(({ kind, x }) => `${kind}:${x.key}`)), { facts, suppliers: opts.suppliers || [], sourcesDir: opts.sourcesDir });
   for (const { kind, x } of models) {
-    const list = facts.get(`${kind}:${x.key}`) || [], bad = factConflicts(list);
+    // Tờ đầu phát theo số pha (phaseFits): HSMT nêu số pha thì bỏ fact của tờ khác số pha; chưa nêu thì fact tờ một pha ghi rõ.
+    const list = (facts.get(`${kind}:${x.key}`) || []).filter((f) => !f.phase || !hints.phase || phaseFits(f, hints.phase)), bad = factConflicts(list);
     out.push(`### ${kind === "engine" ? "Động cơ" : "Đầu phát"} ${x.model}${x.make ? ` — hãng: ${x.make}` : ""}`);
     if (!list.length) out.push("- (chưa có thông số nào có nguồn)");
     for (const key of [...new Set(list.map((f) => f.key))]) {
       if (bad.has(key)) out.push(`- ⚠ ${CAT.SPEC[key]?.vi || RATED_VI[key] || key}: các nguồn ghi khác nhau (${bad.get(key).join(" / ")}) — không dùng làm "met"`);
       // Two sources a figure, the shortest lines first (a datasheet line before a whole row); all of them when they disagree.
       const same = list.filter((g) => g.key === key).sort((a, b) => a.line.length - b.line.length);
-      for (const f of bad.has(key) ? same.slice(0, 4) : same.slice(0, 2)) out.push(`- ${factLine(f)}${webTag(f)}`);
+      for (const f of bad.has(key) ? same.slice(0, 4) : same.slice(0, 2)) out.push(`- ${factLine(f)}${webTag(f)}${f.phase === 1 && hints.phase !== 1 ? " (tờ bản MỘT pha: chỉ dùng cho tổ máy một pha)" : ""}`);
     }
     out.push(...oneSourceMd(oneOf.get(`${kind}:${x.key}`)));
     out.push("");
@@ -3875,7 +3901,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     const e = (part === "engine" ? built.engines : part === "alternator" ? built.alternators : [])?.find((x) => x.key === CAT.keyOf(p.model || ""));
     return !!e?.make && e.make.split(" / ").some((m) => norm(m) === norm(p.make));
   };
-  const factsOf = (c, part) => (["engine", "alternator", "controller"].includes(part) && c[part]?.model ? factsFor(facts, part, part === "controller" ? ctlModelOf(c.controller) : c[part].model) : []);
+  // Số pha của tổ máy trong cấu hình (tờ đầu phát theo số pha, phaseFits): số pha của chính dòng, không có thì số pha HSMT nêu.
+  const hsmtPhase = phaseOf(technicalPart(hsmtText || "") || String(hsmtText || ""));
+  const setPhaseOf = (c) => { const r = rowOf(c.genset?.src || c.engine?.src); return (r ? rowPhaseOf(r)?.phase : null) ?? hsmtPhase ?? null; };
+  const factsOf = (c, part) => {
+    const out = ["engine", "alternator", "controller"].includes(part) && c[part]?.model ? factsFor(facts, part, part === "controller" ? ctlModelOf(c.controller) : c[part].model) : [];
+    if (part !== "alternator" || !out.some((f) => f.phase)) return out;
+    const ph = setPhaseOf(c);
+    return out.filter((f) => phaseFits(f, ph));
+  };
   // Bộ điều khiển + mô-đun truyền thông (bdk-mo-dun PR 2, Khoa 20/11/2026; ctl-module.mjs): the modules' facts, and the modules
   // a controller (its facts) may take.
   const modFacts = CM.moduleFacts(suppliers), ctlOptRows = CM.optionRows(suppliers);
@@ -4565,7 +4599,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       s.hasController = !!ck && (row.includes(squash(c.controller.model)) || (sup.get(s.supplierId).controllers || []).some((x) => x.model && CAT.keyOf(x.model) === ck));
     }
     c.checks = (c.checks || []).filter((x) => !isSyncItem(x.item));
-    const row = rowOf(c.genset?.src || c.engine?.src), altAttrs = ratingsFor(RT.attr, c.alternator?.model);
+    const row = rowOf(c.genset?.src || c.engine?.src), altAttrs = ratingsFor(RT.attr, c.alternator?.model).filter((a) => phaseFits(a, setPhaseOf(c)));
     stdChecks(c, result.requirements || [], row);
     fuelChecks(c, result.requirements || [], row, factsOf(c, "engine"));
     powerChecks(c, result.requirements || [], row);
@@ -5397,7 +5431,8 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       // A technical data sheet of one alternator model (cfg-r3): its attributes (insulation, poles, THD...) by that model.
       const one = [...new Set(stamfordRatings(text).map((r) => r.model))];
       if (one.length === 1 && !rs.some((r) => r.part === "alternator" && r.model !== one[0])) {
-        const at = altSheetAttrs(text).map((a) => ({ ...a, model: one[0], supplierId: s.id, n: src.n, url: src.url }));
+        const ph = sheetPhaseOf(s.id, src.n, dir);
+        const at = altSheetAttrs(text).map((a) => ({ ...a, model: one[0], supplierId: s.id, n: src.n, url: src.url, ...(ph ? { phase: ph } : {}) }));
         for (const k of keysOfModel(one[0])) for (const a of at) add(attr, k, a);
       }
       // A Leroy-Somer range sheet (TAL / LSA, dau-phat-hang B 20/11/2026): its "General characteristics" are of every
