@@ -1,0 +1,135 @@
+// node --test suppliers/model-makes.test.mjs — MODEL_MAKES của web/catalog.js (Khoa duyệt 08/12/2026 cả 3 câu của
+// nghiem-thu/gan-hang-2.md, nhánh dieu-phoi): hãng có nguồn NGOÀI bảng cho model "(chưa rõ hãng)", mức A + B.
+// Mỗi mục phải có y chữ trong sources/<id>/<n>.md ở đúng số dòng ghi; chỉ áp khi khoá chưa có hãng; nhãn riêng của NCC hiện
+// "(nhãn riêng của NCC)"; tên hãng không có trong ENGINE_BRANDS / ALT_BRANDS không cho xuất xứ. Dữ liệu thật: suppliers/cn.
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import "../web/catalog.js";
+
+const C = globalThis.GenbidCatalog;
+const L = C.MODEL_MAKES;
+const root = new URL("./", import.meta.url);
+const dir = new URL("./cn/", import.meta.url);
+const all = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(new URL(f, dir), "utf8")));
+const byId = new Map(all.map((s) => [s.id, s]));
+const files = new Map();
+const lines = (id, n) => {
+  const p = new URL(`./sources/${id}/${n}.md`, root);
+  if (!files.has(p.href)) files.set(p.href, fs.existsSync(p) ? fs.readFileSync(p, "utf8").split(/\r?\n/) : null);
+  return files.get(p.href);
+};
+// Mã có trong chữ: 1–4 từ liền nhau cùng ô ra đúng khoá, hoặc chuỗi mã không dính chữ Latin / số hai bên ("发动机型号：KM292FE").
+const hasModel = (text, model) => {
+  const key = C.keyOf(model);
+  for (const cell of text.split("|")) {
+    const w = cell.split(/\s+/).filter(Boolean);
+    for (let i = 0; i < w.length; i++) for (let j = i; j < Math.min(w.length, i + 4); j++) if (C.keyOf(w.slice(i, j + 1).join(" ")) === key) return true;
+  }
+  const N = text.normalize("NFKC").toUpperCase(), M = model.normalize("NFKC").toUpperCase();
+  for (const v of new Set([M, M.replace(/\s+/g, "")])) { let i = -1; while ((i = N.indexOf(v, i + 1)) >= 0) if (!/[A-Z0-9]/.test(N[i - 1] || " ") && !/[A-Z0-9]/.test(N[i + v.length] || " ")) return true; }
+  return false;
+};
+// Chữ hãng trong câu trích: biểu thức của ENGINE_BRANDS / ALT_BRANDS khi tên có trong danh sách, không thì đúng chữ tên.
+// "Kaipu" là tên báo cáo gan-hang-2 dùng cho chữ "凯普" (không phải gộp hai hãng).
+const ALIAS = { Kaipu: /凯普|kaipu/i };
+const hasMake = (text, kind, name) => {
+  const re = ALIAS[name] || ((kind === "e" ? C.ENGINE_BRANDS : C.ALT_BRANDS).find(([, n]) => n === name) || [])[0];
+  return re ? re.test(text) : text.toLowerCase().includes(name.toLowerCase());
+};
+const MAKER_ROLE = { e: "engine_maker", a: "alternator_maker" };
+const OWN = [["comler-power", "康姆勒"], ["kingway-power", "Kingway"], ["voltgent", "RAYWIN"]];
+
+test("danh sách: 622 mục, mức A / B, mỗi model một mục", () => {
+  assert.equal(L.length, 622);
+  assert.ok(L.every((r) => (r[0] === "e" || r[0] === "a") && (r[6] === "A" || r[6] === "B")));
+  const keys = L.map((r) => `${r[0]}|${C.keyOf(r[1])}`);
+  assert.equal(new Set(keys).size, keys.length);
+});
+
+test("mỗi mục có y chữ ở đúng dòng của tệp nguồn, dòng có mã, mức A có chữ hãng", () => {
+  const bad = [];
+  for (const r of L) {
+    const [kind, model, name, id, n, no, level, q] = r, F = lines(id, n);
+    if (!F) { bad.push(`${model}: không có sources/${id}/${n}.md`); continue; }
+    const line = F[no - 1] || "";
+    if (typeof q === "string") {
+      if (!line.includes(q)) { bad.push(`${model}: dòng ${no} không có "${q}"`); continue; }
+      if (!hasModel(q, model)) bad.push(`${model}: câu trích không có mã`);
+      if (level === "A" && !hasMake(q, kind, name)) bad.push(`${model}: câu trích không có hãng ${name}`);
+    } else {
+      // [dòng ghi hãng (nhãn "制造商" / "Manufacturer" / tiêu đề cột, ≤ 40 dòng trên hoặc 3 dòng quanh), phần dòng có mã]
+      if (!line.includes(q[1]) || !hasModel(q[1], model)) { bad.push(`${model}: dòng ${no} không có mã "${q[1]}"`); continue; }
+      const near = F.slice(Math.max(0, no - 41), no + 3).some((l) => l.trim() === q[0]);
+      if (!near) bad.push(`${model}: không thấy dòng hãng "${q[0]}" gần dòng ${no}`);
+      if (!hasMake(q[0], kind, name)) bad.push(`${model}: dòng hãng không có ${name}`);
+    }
+    if (level === "B" && typeof q === "string" && !hasMake(q, kind, name) && byId.get(id)?.role !== MAKER_ROLE[kind]) bad.push(`${model}: mức B mà ${id} không phải hãng ${kind}`);
+  }
+  assert.deepEqual(bad, []);
+});
+
+test("nhãn riêng của NCC: đúng ba cặp NCC + tên Khoa nêu", () => {
+  const own = [...new Set(L.filter((r) => r[8]).map((r) => `${r[3]}|${r[2]}`))].sort();
+  assert.deepEqual(own, OWN.map((x) => x.join("|")).sort());
+  // mọi mục của ba cặp đó đều là nhãn riêng
+  assert.ok(L.filter((r) => OWN.some(([s, m]) => r[3] === s && r[2] === m)).every((r) => r[8] === 1));
+});
+
+test("không gộp tên viết khác (Khoa câu 3): 无锡动力 ≠ Wudong, Kaipu ≠ Kaixun, Huafeng ≠ Weichai, 磐谷 ≠ 磐古", () => {
+  const names = new Set(L.map((r) => r[2]));
+  assert.ok(names.has("无锡动力") && !names.has("Wudong"));
+  assert.ok(names.has("Kaipu") && !names.has("Kaixun"));
+  assert.ok(names.has("Huafeng"));
+  assert.ok(!names.has("磐谷") && !names.has("磐古"));
+});
+
+const built = C.build(all);
+const find = (kind, model) => built[kind === "e" ? "engines" : "alternators"].find((x) => x.key === C.keyOf(model) || x.key.endsWith(`|${C.keyOf(model)}`));
+
+test("dữ liệu thật: mọi mục áp vào khoá chưa có hãng, via 'nguồn ngoài bảng'", () => {
+  const miss = [];
+  for (const r of L) {
+    const e = find(r[0], r[1]);
+    if (!e) { miss.push(`${r[1]}: không có khoá`); continue; }
+    const m = e.makes.find((x) => x.via === "nguồn ngoài bảng");
+    if (!m || e.makes.length !== 1 || m.name !== r[2] || m.supplierId !== r[3] || m.n !== r[4]) miss.push(`${r[1]}: ${e.make}`);
+  }
+  assert.deepEqual(miss, []);
+});
+
+test("WD150D15: nguồn tên trang mâu thuẫn (Cummins / Wudong / FAWDE), aoke '发动机品牌' ghi 无锡动力 ở dòng → 无锡动力", () => {
+  const e = find("e", "WD150D15");
+  assert.equal(e.make, "无锡动力");
+  assert.equal(e.makeConflict, null);
+  assert.ok(e.makesAll.some((m) => m.via === "tên trang" && m.name === "Wudong"));
+  assert.equal(C.originOf(e), null);
+});
+
+test("nhãn riêng: COMLER… hiện '康姆勒 (nhãn riêng của NCC)', không cho xuất xứ", () => {
+  const e = find("e", "COMLER12G312");
+  assert.equal(e.make, "康姆勒 (nhãn riêng của NCC)");
+  assert.equal(e.makes[0].own, true);
+  assert.equal(C.originOf(e), null);
+  assert.deepEqual(C.brandOf(e), []);
+  assert.equal(find("e", "3D11G3/A").make, "RAYWIN (nhãn riêng của NCC)");
+});
+
+test("tên mới (Yunnei, Hatz…) không cho xuất xứ; tên có trong ENGINE_BRANDS / ALT_BRANDS cho như mọi hãng", () => {
+  const y = find("e", "YN48GBZ");
+  assert.equal(y.make, "Yunnei");
+  // xuất xứ y như khi khoá không có hãng (chỉ theo mẫu mã CN_MODEL / FOREIGN_MODEL như trước)
+  assert.equal(C.originOf(y), C.originOf({ ...y, makes: [] }));
+  assert.deepEqual(C.brandOf(y), []);
+  const st = find("a", "UCI274C14");
+  assert.equal(st.make, "Stamford");
+  assert.deepEqual(C.brandOf(st), ["GB"]);
+});
+
+test("không đè hãng nguồn đã ghi; chỉ áp cho động cơ / đầu phát", () => {
+  const mk = (rows) => ({ id: "x", country: "CN", confidence: "high", role: "genset_oem", specTables: [{ n: 1, title: "", header: ["| Model | Power kVA | Engine"], rows }] });
+  const a = C.build([mk(["| G1 | 60 | Cummins YN48GBZ"])]).engines.find((x) => x.key === "YN48GBZ");
+  if (a) assert.equal(a.makes.some((m) => m.via === "nguồn ngoài bảng"), false);
+  const b = C.build([mk(["| G1 | 60 | YN48GBZ"])]).engines.find((x) => x.key === "YN48GBZ");
+  if (b) assert.equal(b.make, "Yunnei");
+});
