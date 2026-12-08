@@ -43,6 +43,7 @@ PR mở / phiên đang chạy:
   - Brochure nhiều model (Stamford S4 / S7, ~197 dòng, 136 động cơ có công suất chỉ trong brochure) + HD Hyundai bore 123 × 155 / 111 × 139: `session_011tAj4Nk1wTPoaXeq95nPwq`, 2 PR, trang-thai/brochure-nhieu-model.md.
   - Bảng NGANG Yuchai 12 + Weichai 5 trang (#1378), ô gộp hàng: `session_011tAj4SE5F3dY71QPUNrv8Y`, trang-thai/bang-ngang.md.
   - Tách tờ S1L2-R1 (tờ 1085) theo số pha / winding: `session_011tAj4NFPW5dVVMnGJzws3L`, trang-thai/s1l2-r1.md.
+  - N2 soát #1365 (Displacement "9.3 (567.5)" bị catalog.js từ chối): phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` làm PR nhỏ sửa bộ đọc (merge trước bảng ngang).
 
 Việc chưa giao (theo thứ tự):
 1. Lô agy CHỈ tìm công suất động cơ (agy hết hạn mức tới ~14/12). Hiện 4.660 / 6.305 động cơ không có kWm / HP.
@@ -75,7 +76,8 @@ Lịch dò: send_later 45–60 phút.
 - Gợi ý (#1381 đã merge, cờ tắt; PR 3b đang sửa), 2 câu:
   1. BĐK cấu hình ghép khi NCC KHÁC của lượt (không bán động cơ đó) chào bộ bậc cao hơn bộ thấp nhất đủ của tờ hãng. Ví dụ 601829-80: cả 8 ghép thành DSE7320 của genmac (bậc 73) thay DSE4520 MKII tờ hãng (bậc 45). Soát độc lập + điều phối đề xuất: theo đặc tả, NCC có dòng của chính động cơ chào thì giữ; NCC khác chỉ thắng khi không cao bậc hơn, còn lại lấy tờ hãng + ghi "NCC X chào …". PR 3b đang làm theo đề xuất này (tác giả ban đầu đề xuất ưu tiên NCC chào).
   2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép. Cả tác giả và soát đề xuất GIỮ. NHƯNG #1382 báo: dù sửa N1, 0/11 động cơ soát nêu có bản ghép, vì số ghép tối đa (câu 7; 603983, 617747 chỉ 2 ghép), trần hãng (601829 Cummins), lượt cũ. Muốn có thì phải nới số ghép / trần hãng — tác giả đề xuất giữ nguyên; chờ soát #1382 rồi Khoa chốt.
-- (Câu mới phát sinh đêm 08/12 → 09/12 ghi thêm vào đây.)
+- Tờ Perkins 4008TAG lấy từ allight.com (soát #1365 N1: chưa chứng minh là đại lý / trang hãng; perkins.com chỉ có 4008TAG1A / TAG2, chưa có bản thay). Đang GIỮ nguồn. Khoa: giữ, hay rút tờ đó?
+- (Câu mới phát sinh ghi thêm vào đây.)
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
