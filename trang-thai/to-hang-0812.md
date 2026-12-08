@@ -1,4 +1,5 @@
 to-hang-0812 (KhoaMiniPC) 2026-12-08, ĐANG LÀM
-- Kiểm tờ xong: nghiem-thu/to-hang-0812.tsv. PR nháp #1356 (86c7a9eb), #1357 (49a72b2f, xếp chồng).
-- Đang sửa #1356 theo soat-1356-1357.md (L1–L3), rồi #1357 (L4), rồi PR 3 lô 2 (wt-to-hang-0812-lo2, chưa commit; lovato + 21 tờ đã nạp, còn dọn dòng rác).
-- Phiếu đo top 30 #1357 đang chạy (scratchpad after2.json).
+- #1356 (to-hang-0812) 69e5058e đã push: sửa L1–L3, test 2435/2435, verify 0 lỗi; đang đo top 30 + so chấm BĐK, chưa cập nhật mô tả PR.
+- #1357 (to-hang-0812-hang): đã gộp #1356 + sửa L4, verify 0 lỗi; đang chạy test, CHƯA push. Rebase sau khi điều phối merge #1356.
+- PR 3 lô 2 (wt-to-hang-0812-lo2, chưa commit); PR 4 lô 3 (agy 328 tờ) chưa làm.
+- Kiểm tờ: nghiem-thu/to-hang-0812.tsv; đo top 30 #1357 (bản trước L4) đổi 23 lượt so #1356.
