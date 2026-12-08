@@ -24,7 +24,7 @@ PR mở / phiên đang chạy:
   - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30 (18:14Z báo còn ~50 phút; 19:35Z chưa xong, đã nhắn hỏi + gộp main mới nếu xung đột).
   - Đo xong: giao SOÁT GỘP #1365 + #1367 (lô 3), kiểm cả weichai.com.vn = đại lý, rồi merge.
   - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu). Đã có commit cục bộ c866f316 (wt-to-hang-0812-lo4); phiên báo "số động cơ được bù công suất: 0" — khác ước "tối đa 221", hỏi lại khi mở PR.
-  - 20:19Z: #1365 eddd469c đo xong (top 30 40 lượt đổi, 0 hạng 1); #1367 đang đo, xong gộp #1365 vào rồi giao soát gộp.
+  - 21:01Z giao SOÁT GỘP `session_011tAj4QCY9runMTZ88Gm2Zf` → nghiem-thu/soat-1365-1367.md: #1365 đầu 65d4aedd (base main), #1367 đầu e59885d9 (base lo2), đều đã gộp main 1d4bc562. Đạt → merge #1365 rồi #1367 (đổi base sang main, có thể phải đưa lên main mới sau squash). Lô 4 (PR 5) đang đo top 30.
 - #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
   - Khoa chốt khoá 长松 theo changsong và giữ 6 hãng ghi tỉnh / bang.
   - XONG: #1369 merge c2cabda6, #1377 merge 89e0f791 (điều phối soát nhẹ MAKE_ORIGIN 22 tên, CI xanh). Phiên đã đóng. → chuyển sang sổ đã khép.
