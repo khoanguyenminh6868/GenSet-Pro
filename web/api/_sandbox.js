@@ -64,6 +64,8 @@ export function botEnv(env = process.env) {
     // mang CÙNG cờ (A5 soát #1299): biến Vercel GENBID_STD_ENGINE; không đặt = BẬT (mặc định trong mã, Khoa 07/12/2026) như máy
     // Windows chưa đặt biến. Chỉ "0" là tắt (tắt khẩn cấp).
     GENBID_STD_ENGINE: env.GENBID_STD_ENGINE,
+    // Bản chuẩn bộ điều khiển cho `check` (việc C bước 2, soát #1346 N2): cùng luật, mặc định BẬT (Khoa 08/12/2026), chỉ "0" là tắt.
+    GENBID_STD_CTL: env.GENBID_STD_CTL,
   };
   return Object.fromEntries(Object.entries(out).filter(([, v]) => v));
 }
