@@ -433,7 +433,6 @@
   "header": [],
   "rows": [
    "1103A-33G",
-   "Lubricating oil: 15W40 to API CG4",
    "| Bore and stroke | 105 x 127 mm",
    "| Displacement | 3.3 litres",
    "| Aspiration | Naturally aspirated",
@@ -453,7 +452,6 @@
   "header": [],
   "rows": [
    "1103A-33TG1",
-   "Lubricating oil: 15W40 to API CG4",
    "| Engine Speed | 1500 rev/min | 1800 rev/min",
    "| Bore and stroke | 105 x 127 mm",
    "| Displacement | 3.3 litres",
@@ -491,7 +489,6 @@
   "header": [],
   "rows": [
    "1103A-33TG2",
-   "Lubricating oil: 15W40 to API CG4",
    "| Bore and stroke | 105 x 127 mm",
    "| Displacement | 3.3 litres",
    "| Aspiration | Turbocharged",
@@ -511,7 +508,6 @@
   "rows": [
    "1104C-44TAG2",
    "| Engine Speed | 1500 rev/min | 1800 rev/min",
-   "| 50% of prime | 204 | 11.2 | 228 | 14.1",
    "| Bore and stroke | 105 x 127 mm",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 12.6 litres",
@@ -526,7 +522,6 @@
   "header": [],
   "rows": [
    "4012-46TAG2A",
-   "| Overspeed switch and magnetic pickup | 50% of prime | 206 | 152",
    "| Displacement | 45.842 litres",
    "| Total lubrication | 177.6 litres",
    "| Total coolant | capacity | 216 litres | 198 litres",
@@ -541,7 +536,6 @@
   "header": [],
   "rows": [
    "1104A-44TG1",
-   "Lubricating oil: 15W40 to API CG4",
    "| Bore and stroke | 105 x 127 mm",
    "| Displacement | 4.4 litres",
    "| Aspiration | Turbocharged",
@@ -561,7 +555,6 @@
   "header": [],
   "rows": [
    "2806A-E18TAG2",
-   "| Low coolant level switch | 50% of prime | 201 | 65 | 210 | 52",
    "| Bore and stroke | 145 mm x 183 mm",
    "| Total coolant capacity | 61 litres"
   ]
@@ -575,7 +568,6 @@
   "rows": [
    "4016TAG2",
    "| 4016 TAG2A | Prime Power | 2058 | 1646 | 1766 | 2367 | 1715 | 2300",
-   "| 4016TAG2A | 3239 mm",
    "| Electronic governor to ISO 3046 Part 4 class A1 | 4016TAG2 | 4016TAG2A"
   ]
  },
@@ -629,10 +621,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 61 litres | 16.1 US gal",
-   "| Weight | (dry) | 2050 kg | 4519 lb",
-   "Part 2 1998 Class A2 or ASTM D975 D2. Lubricating oil: 15W40 to API CG4.",
-   "| consumption at | 1800",
-   "| consumption | at | 1800"
+   "| Weight | (dry) | 2050 kg | 4519 lb"
   ]
  },
  {
@@ -643,7 +632,6 @@
   "header": [],
   "rows": [
    "2206A-E13TAG2",
-   "| 50% prime power | 203 | 37 | 205 | 43",
    "| Cooling system | Water-cooled",
    "| Compression ratio | 16.3:1",
    "| Total dry weight | 1478 kg"
@@ -657,7 +645,6 @@
   "header": [],
   "rows": [
    "2206A-E13TAG3",
-   "| 50% prime power | 202 | 42 | 205 | 43",
    "| Cooling system | Water-cooled",
    "| Compression ratio | 16.3:1"
   ]
@@ -678,10 +665,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres | 15.3 US gal",
-   "| Weight | (dry) | 1633 kg | 3600 lb",
-   "Part 2 1998 Class A2 or ASTM D975 D2. Lubricating oil: 15W40 to API CI4.",
-   "| consumption at | 1500",
-   "| consumption | at | 1500"
+   "| Weight | (dry) | 1633 kg | 3600 lb"
   ]
  },
  {

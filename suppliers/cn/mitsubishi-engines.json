@@ -116,7 +116,6 @@
         "| Dry weight (kg) | 6750 | Rotation (ISO 1204)",
         "| Aspiration | turbocharged",
         "| Output (bhp) | 2172 | 2132 | 2346 | 2279 | 1984 | 1944 | 2131 | 2064",
-        "| Engine speed (rpm) | 1500 | 1800 | 1500 | 1800",
         "| Fuel consumption 100% load (g/kWh)5 | 194 | 199 | 198 | 203 | 194 | 199 | 197 | 202",
         "| Fuel consumption 75% load (g/kWh)5 | 195 | 200 | 198 | 205 | 195 | 201 | 201 | 207",
         "| Fuel consumption 50% load (g/kWh)5 | 200 | 211 | 211 | 221 | 203 | 215 | 215 | 227"
@@ -136,7 +135,6 @@
         "| Dry weight (kg) | 5350 | Rotation (ISO 1204)",
         "| Aspiration | turbocharged",
         "| Output (bhp) | 1635 | 1595 | 1769 | 1702 | 1488 | 1448 | 1595 | 1528",
-        "| Engine speed (rpm) | 1500 | 1800 | 1500 | 1800",
         "| Fuel consumption 100% load (g/kWh)5 | 196 | 204 | 201 | 209 | 196 | 204 | 201 | 210",
         "| Fuel consumption 75% load (g/kWh)5 | 197 | 208 | 202 | 213 | 198 | 211 | 204 | 217",
         "| Fuel consumption 50% load (g/kWh)5 | 205 | 224 | 214 | 231 | 209 | 230 | 218 | 237"
@@ -176,7 +174,6 @@
         "| Dry weight (kg) | 5400 | Rotation (ISO 1204)",
         "| Aspiration | turbocharged",
         "| Output (bhp) | 1763 | 1723 | 1971 | 1904 | 1602 | 1562 | 1796 | 1729",
-        "| Engine speed (rpm) | 1500 | 1800 | 1500 | 1800",
         "| Fuel consumption 100% load (g/kWh)5 | 199 | 203 | 208 | 216 | 197 | 202 | 206 | 214",
         "| Fuel consumption 75% load (g/kWh)5 | 197 | 203 | 209 | 219 | 198 | 205 | 210 | 221",
         "| Fuel consumption 50% load (g/kWh)5 | 205 | 214 | 218 | 232 | 208 | 218 | 221 | 238"
@@ -196,7 +193,6 @@
         "| Dry weight (kg) | 5520 | Rotation (ISO 1204)",
         "| Aspiration | turbocharged",
         "| Output (bhp) | 1932 | 1882 | 2189 | 2139 | 1761 | 1711 | 1989 | 1939",
-        "| Engine speed (rpm) | 1500 | 1800 | 1500 | 1800",
         "| Fuel consumption 100% load (g/kWh)5 | 207 | 213 | 208 | 213 | 205 | 211 | 208 | 213",
         "| Fuel consumption 75% load (g/kWh)5 | 205 | 211 | 209 | 214 | 206 | 212 | 211 | 217",
         "| Fuel consumption 50% load (g/kWh)5 | 212 | 218 | 219 | 224 | 215 | 221 | 222 | 228"
@@ -216,7 +212,6 @@
         "| Dry weight (kg) | 6850 | Rotation (ISO 1204)",
         "| Aspiration | turbocharged",
         "| Output (bhp) | 2399 | 2359 | 2614 | 2547 | 2185 | 2145 | 2379 | 2312",
-        "| Engine speed (rpm) | 1500 | 1800 | 1500 | 1800",
         "| Fuel consumption 100% load (g/kWh)5 | 203 | 207 | 213 | 216 | 203 | 208 | 212 | 216",
         "| Fuel consumption 75% load (g/kWh)5 | 206 | 210 | 213 | 217 | 208 | 213 | 213 | 219",
         "| Fuel consumption 50% load (g/kWh)5 | 214 | 222 | 220 | 227 | 216 | 225 | 223 | 232"
