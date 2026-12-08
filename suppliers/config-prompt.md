@@ -137,14 +137,6 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    "Ứng viên". What matters most (Khoa, 2026-11-02): the engine and the controller, then the alternator and the genset
    as a whole, then the `option` requirements. Prefer an
    engine and an alternator that appear together in the same genset row (a real configuration a manufacturer sells).
-   Composed configurations (Khoa 2026-12-08, only when catalog.md has a section "Cấu hình ghép (code dựng…)"): the code
-   built them from an engine with a supplier row in the power band, an alternator whose maker sheet meets the kVA and the
-   lowest controller meeting the HSMT's communication functions. Put EVERY one of them in `configs` (in addition to your
-   own, which stay at most 8), copying `composedId`, `composed`, `engine`, `alternator`, `controller`, `suppliers` exactly,
-   and check EVERY requirement on them with the same rules and the same care as any configuration: quotes from their own
-   rows and sheets, `unclear` when no source says. Do not change their parts (the code puts them back); only when one has
-   no `controller` you may choose one as in step 2. Choose your own configurations by how well they meet the HSMT, not
-   because a supplier sells them whole. The weight, size, noise and tank of a composed genset: `unclear`, "cần NCC xác nhận".
    Alternator from its maker's datasheet (Khoa 2026-11-20: "miễn sao đạt yêu cầu của hsmt thì cứ gợi ý"): catalog.md
    section "Đầu phát theo datasheet hãng (NCC chưa chào)" lists the models of the alternator makers' own sheets that the
    code found to meet the HSMT (kVA at the continuous column, not standby; when the HSMT's site is above 40 °C / 1 000 m,

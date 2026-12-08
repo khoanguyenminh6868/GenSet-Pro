@@ -5,7 +5,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { composeConfigs, composedCount, composedMd, restoreComposed, composedOn, check, rankConfigs } from "./config-bot.mjs";
+import { composeConfigs, composedCount, composedMd, restoreComposed, composedOn, check, rankConfigs, altFit, altNeedOf, altReqsOf, COMPOSED_PROMPT } from "./config-bot.mjs";
 import { runsOf, readBundle, tmpDir } from "./fixtures/runs/regress.mjs";
 
 const row = (key, make, sid, n, { ruled = [], score = 100, alt = null } = {}) => ({ e: { key, model: key, make }, u: { supplierId: sid, n, line: `| ${key} | ${n} |` }, a: alt ? { model: alt } : null, ruled, score });
@@ -58,6 +58,62 @@ test("chỉ động cơ có dòng qua mọi luật, trần mỗi hãng, BĐK NCC
   assert.ok(!md.includes("composedWhy"));
 });
 
+// A rating line of a maker's sheet as sourceRatings reads it.
+const rt = (model, volt, kVA) => ({ part: "alternator", hz: 50, duty: "Cont.", phase: 3, rise: "H 125/40 °C", volt, kVA, lines: [`| ${model} | ${volt} | ${kVA}`], supplierId: "mk", n: 1001, model });
+const RT2 = { alt: new Map([["HCI544D", [rt("HCI544D", 400, 100)]], ["OWN1", [rt("OWN1", 400, 120)]], ["HV1", [rt("HV1", 440, 150), rt("HV1", 660, 150)]], ["LOW1", [rt("LOW1", 400, 50)]]]) };
+
+test("L2 (Q1a): đầu phát trên chính dòng của động cơ không thành ghép; đầu phát NCC khác chào (tờ hãng đạt) trước tờ hãng", () => {
+  const rows = [
+    row("E1", "X", "a", 1, { alt: "OWN1" }), // E1 + OWN1 on one row: a supplier's whole configuration
+    row("E2", "Y", "b", 2, { alt: "HCI544D" }), // HCI544D offered by b on E2's row
+  ];
+  const r = composeConfigs({ rows, need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP });
+  const e1 = r.configs.find((c) => c.engine.model === "E1"), e2 = r.configs.find((c) => c.engine.model === "E2");
+  // E1 takes HCI544D of b (another engine's row), the closest proven kVA (100 < 120), never its own OWN1.
+  assert.equal(e1.alternator.model, "HCI544D");
+  assert.deepEqual(e1.alternator.src, { kind: "catalog", supplierId: "b", n: 2, line: "| E2 | 2 |" });
+  assert.match(e1.composedWhy.alternator, /không phải dòng của E1/);
+  assert.ok(e1.suppliers.every((s) => s.supplierId === "a"), "NCC của cấu hình là NCC có dòng của động cơ");
+  // E2: HCI544D is on its own row → OWN1 of a (E1's row).
+  assert.equal(e2.alternator.model, "OWN1");
+  // No configuration has an alternator on a row of its own engine.
+  for (const c of r.configs) assert.ok(!rows.some((x) => x.e.key === c.engine.model && x.a?.model === c.alternator.model));
+});
+
+test("L4: tờ không có điện áp HSMT thì không tính đạt (về tờ hãng); dưới mức vẫn là dưới mức", () => {
+  assert.equal(altFit(RT2, NEED, "HV1").state, "unknown");
+  assert.equal(altFit(RT2, NEED, "HCI544D").state, "ok");
+  assert.equal(altFit(RT2, NEED, "LOW1").state, "below");
+  assert.equal(altFit(RT2, { ...NEED, volts: [] }, "HV1").state, "ok", "HSMT không nêu điện áp: mọi điện áp của tờ");
+  const r = composeConfigs({ rows: [row("E1", "X", "a", 1), row("E2", "Y", "b", 2, { alt: "HV1" })], need: NEED, makerList: MAKER, RT: RT2, suppliers: SUP });
+  assert.equal(r.configs.find((c) => c.engine.model === "E1").alternator.model, MAKER[0].model);
+});
+
+test("L1: gói hai cỡ (kiểu IB2600592684 30 / 500 kVA) lấy mức đầu phát theo đúng cỡ của lượt", () => {
+  // Dòng Phân tích giả theo dạng của gói hai cỡ (không chép chữ HSMT): dòng công suất của cả hai cỡ.
+  const specs = [
+    { item: "Tổ 500kVA - Đầu phát", requirement: "Công suất đầu phát liên tục 500kVA tại 400V" },
+    { item: "Tổ 30kVA - Đầu phát", requirement: "Công suất đầu phát liên tục 30kVA" },
+    { item: "Tần số", requirement: "50Hz" },
+  ];
+  const sizes = [{ label: "30 kVA", cap: { value: 30, unit: "kVA" } }, { label: "500 kVA", cap: { value: 500, unit: "kVA" } }];
+  for (const s of sizes) {
+    const need = altNeedOf(altReqsOf(specs, { size: s, sizes }), { cap: s.cap });
+    assert.equal(need.kva, s.cap.value, `cỡ ${s.label}`);
+  }
+  // One size: the analysis' lines count as before (the largest).
+  const one = altNeedOf(altReqsOf(specs, null), { cap: { value: 30, unit: "kVA" } });
+  assert.equal(one.kva, 500);
+});
+
+test("L3: lời dặn cấu hình ghép chỉ nối vào prompt.md khi lượt có cấu hình ghép; config-prompt.md không nói tới", () => {
+  const p = fs.readFileSync(new URL("./config-prompt.md", import.meta.url), "utf8");
+  assert.ok(!/composed|Cấu hình ghép/i.test(p));
+  assert.match(COMPOSED_PROMPT, /Put EVERY one of them in `configs`/);
+  const src = fs.readFileSync(new URL("./config-bot.mjs", import.meta.url), "utf8");
+  assert.match(src, /config-prompt\.md"\), "utf8"\) \+ \(composed\?\.configs\.length \? COMPOSED_PROMPT : ""\)/);
+});
+
 test("không đầu phát nào (không tờ hãng, NCC không chào) → không ghép; không BĐK đủ → không BĐK", () => {
   const r = composeConfigs({ rows: [row("E1", "X", "a", 1)], need: NEED, makerList: [], ctlRows: null, suppliers: SUP });
   assert.equal(r.configs.length, 0);
@@ -73,6 +129,10 @@ test("restoreComposed: bộ phận đặt lại theo code, cấu hình ghép age
   assert.deepEqual(res.configs.map((c) => c.engine.model), ["K", "E1"]);
   assert.ok(res.configs[1].gaps.includes("agent") && res.configs[1].gaps.some((x) => /trọn bộ/.test(x)));
   assert.ok(problems.some((p) => /G9/.test(p)));
+  // L6: one the code built that the agent left out is named.
+  const p3 = [];
+  restoreComposed({ configs: [{ rank: 1, engine: { model: "K" } }] }, g.map(({ composedWhy, ...c }) => c), p3);
+  assert.ok(p3.some((p) => /G1 .*agent không đưa vào kết quả/.test(p)), p3.join("; "));
   const res2 = { configs: [{ rank: 1, engine: { model: "K" } }, { rank: 2, composed: true, composedId: "G1", engine: { model: "E1" } }] };
   restoreComposed(res2, null, []);
   assert.deepEqual(res2.configs.map((c) => c.engine.model), ["K"]);
