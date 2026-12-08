@@ -958,6 +958,12 @@ export const MAX_SETS_COND = [
 export const KHOA_DROP = [
   { model: "HGM9510", fid: "operating_temp", supplierId: "smartgen", n: 1014, value: "(-25~+70)°C", keep: { n: 1003, value: "(-40~+70)°C" } },
 ];
+// Tờ chung "DSExx10/20" (soát #1356 L1, 08/12/2026): tiêu đề "AUTO START & AUTO MAINS FAILURE MODULES" và các câu về mất lưới là của
+// CẢ TỜ, nhưng chính tờ ghi xx10 là "Auto Start Control Module", chỉ xx20 là "Auto Mains (Utility) Failure". Dòng dùng chung hai
+// model nên không loại theo dòng (controllers-features-loai.json) được: NGOẠI LỆ TƯỜNG MINH theo NCC + số nguồn + model + trường.
+export const SHEET_MODEL_DROP = [
+  { supplierId: "deep-sea-electronics", n: 1045, model: "DSE7410", fid: "mains_failure" },
+];
 // Mục cảnh báo có đề mục loại (bộ đọc B) của tờ viết chung cho cả họ — NGOẠI LỆ TƯỜNG MINH (Khoa 03/12/2026, bộ đọc C): tiêu đề tờ
 // nêu mọi model dưới đây, chương bảo vệ / cảnh báo không nêu model nào, nhưng `controllerSheetFacts` (config-bot.mjs, không sửa ở
 // đây) gắn các dòng đó cho model nhắc gần nhất phía trên: Woodward 1003 dòng đầu "easYgen-3100XT/3200XT-P1(-LT)" chỉ nhận ra
@@ -1043,6 +1049,10 @@ export function controllerFeatures(suppliers = []) {
     const l = out.get(e.model) || [];
     const is = (x, n, v) => x.fid === e.fid && x.src.supplierId === e.supplierId && x.src.n === n && x.value === v;
     if (l.some((x) => is(x, e.keep.n, e.keep.value))) out.set(e.model, l.filter((x) => !is(x, e.n, e.value)));
+  }
+  for (const e of SHEET_MODEL_DROP) {
+    const l = out.get(e.model);
+    if (l) out.set(e.model, l.filter((x) => !(x.fid === e.fid && x.src.supplierId === e.supplierId && x.src.n === e.n)));
   }
   const condModels = new Set(MAX_SETS_COND.map((e) => e.model));
   for (const m of condModels) if (out.has(m)) out.set(m, out.get(m).filter((x) => x.fid !== "max_sets" || x.cond));

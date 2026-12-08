@@ -21,6 +21,10 @@
    {
     "line": "| • | Advanced load demand schemes including automatic start / stop",
     "why": "DSE8660 MKII là bộ điều khiển lưới / ATS: khởi động / dừng các tổ máy theo tải, không phải tự khởi động / dừng tổ máy của chính nó (soát điều phối D)"
+   },
+   {
+    "line": "| Synchronising Auto Start Load | 2 GN",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
    }
   ],
   "can": [
@@ -1197,6 +1201,46 @@
    {
     "line": "• REWIND - GPRS/GSM/GPS device (SMS alarms and warnings)",
     "why": "thiet bi REWIND ngoai, muc Options (sices 1005)"
+   },
+   {
+    "line": "| adjustable timers, threshold levels, input and output | GSM SMS message sending on fault",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Advanced SMS messaging | application requirements",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| points and the built in | SMS text alerts. Parameters can be",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| • USB, RS232, RS485, Ethernet | advanced SMS messaging",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Manual speed control (on | • Sends SMS messages to notify | 10,000 Hz (max)",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| SMS Messaging (additional | gasket) offers advanced | 220 mm x 160 mm",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| and SMS messaging. | PROVIDED BY ENCLOSURES",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Advanced SMS control and fault | GENERATOR & MAINS",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| • Mains (utility) failure detection | messaging (additional GSM",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| • Advanced SMS control and | • 132 x 64 pixel ratio display for",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
    }
   ],
   "data_logging": [
@@ -1729,6 +1773,10 @@
    {
     "line": "• Ethernet switch (Bridged between 2 ports).",
     "why": "mo-ho"
+   },
+   {
+    "line": "| kW overload protection | • Ethernet communications (via | 1000Ω",
+    "why": "soát #1356 (08/12/2026): 'Ethernet communications (via DSE860/865 modules)' là qua mô-đun ngoài"
    }
   ],
   "event_log": [
@@ -1803,6 +1851,10 @@
    {
     "line": "|  | Active and reactive load sharing and load dependent start/stop (LDSS) management of the whole fleet",
     "why": "san pham khac: quan ly ca doi may cua group controller"
+   },
+   {
+    "line": "| and is compatible with Windows 8, | • Load demand priority",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
    }
   ],
   "load_sharing": [
@@ -1857,6 +1909,34 @@
    {
     "line": "|  | Redundant or single load share communication over Ethernet among group controllers",
     "why": "san pham khac: giua cac group controller"
+   },
+   {
+    "line": "| • Multiple modules (up to a | Load Share Modules",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
+   },
+   {
+    "line": "| same load sharing system can | remote system management",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
+   },
+   {
+    "line": "| COMPATIBLE MODULES | DSE87xx & DSE88xx Load Share",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
+   },
+   {
+    "line": "| of 20) within the same load sharing | • Data communication link allows | -22 °F to +158 °F",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
+   },
+   {
+    "line": "| Start Load Share Control Module | Ab/Ae Cold Test -30oC",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
+   },
+   {
+    "line": "| Load Share Control modules*, | status information in a clear image",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
+   },
+   {
+    "line": "and load share systems comprised of DSE8xxx Series modules.",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
    }
   ],
   "mains_failure": [
@@ -2135,6 +2215,10 @@
    {
     "line": "• Modbus to PLC, SCADA, and so on",
     "why": "ben thu ba: noi toi PLC ngoai qua Modbus"
+   },
+   {
+    "line": "| standard RS-232 serial port, connecting either to a PC, PLC or | UL 2200, 1st Edition.",
+    "why": "soát #1356 L3 (08/12/2026): 'connecting … to a PC, PLC or modems' là cổng nối tới PLC, không phải PLC lập trình"
    }
   ],
   "prot_earth_fault": [
@@ -2797,6 +2881,10 @@
    {
     "line": "• NTP time synchronisation with NTP servers",
     "why": "nghia khac: dong bo thoi gian NTP"
+   },
+   {
+    "line": "| Synchronising Auto Start Load | 2 GN",
+    "why": "soát #1356 L2 (08/12/2026): câu của mô-đun tương thích / thiết bị khác, không phải chức năng của màn hình từ xa hay phần mềm SCADA này"
    }
   ],
   "ul": [

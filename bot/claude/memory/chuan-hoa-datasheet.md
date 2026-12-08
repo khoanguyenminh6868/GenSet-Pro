@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b49d0d88-7eb5-4bd3-b8c8-395854537175
-  modified: 2026-12-07T14:48:44.752Z
+  modified: 2026-12-08T13:41:42.901Z
 ---
 
 Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và cả động cơ, đầu phát, bộ điều khiển. Ngoại lệ TỪNG CA (NCC, model, bảng) không ghi ở đây: tra nguyên văn ở `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md` và `ROW_EXCEPTIONS` / `suppliers/CLAUDE.md` / `web/CLAUDE.md`. BĐK: [[chuan-hoa-bdk]]. Giao việc: [[orchestrator-delegate-by-model]].
@@ -28,6 +28,7 @@ Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và c�
 - SCR (tỷ số ngắn mạch) KHÁC dòng ngắn mạch duy trì: không vào `short_circuit` (24/11). Nhãn "Altitude" là môi trường TỔ MÁY (`genset.ambient`). Độ cao / nhiệt độ trong khối đầu phát mà bảng không có tiêu đề phần → tính cho tổ máy (25/11).
 - Cột "Open type / Silent type" / Open / Soundproof / Trailer → một trường kiểu tổ máy `genset_type` chứa các kiểu có, không tách hai dòng (24/11, 30/11).
 - Động cơ thêm điện áp hệ thống điện (VDC), `ambient`. KHÔNG thêm trường khối lượng động cơ (Khoa 30/11).
+- Đầu phát (Khoa 08/12, #1371): `poles` + cột `rpm` trong `ratings` theo tần số, chỉ khi tờ ghi; tờ chỉ ghi số cực thì kiểm ghép được tính n = 120 f / p nhưng không ghi số tính vào bản chuẩn; tờ tự lệch (Shangyan) để trống.
 - `winding` (cuộn dây) trong `ratings` đầu phát, `winding_note` là khoá riêng; nhãn kiểu "Cuộn dây 13/14 (khuyến nghị 380 V 60 Hz)" (02/12).
 - Ô "H /IP22 or F/IP21" ghi hai cấp cách điện + hai IP; "Aftercooled" vào làm mát khí nạp; số ổ đỡ bằng chữ (Single / 单, Two / 双) đổi sang số (30/11).
 
