@@ -203,31 +203,5 @@
    "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
    "| Cooling method | Fresh water forced circulation"
   ]
- },
- {
-  "n": 1013,
-  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
-  "title": "Datasheet: DM03",
-  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
-  "header": [],
-  "rows": [
-   "| • Aspiration | Turbocharged and air-to-air aftercooled",
-   "| • Bore x Stroke | 98 x 113 mm",
-   "| • Compression ratio | 18.0 : 1",
-   "| • Dry weight | 518 kg (except for mounting brackets)",
-   "| • Cooling method | Fresh water forced circulation",
-   "| • Coolant capacity | 4.7 liters (engine only) / 12.1 liters",
-   "| • Governor | Controlled by ECU",
-   "| • Frequency regulation, steady state | ±0.5%",
-   "| • Lubrication oil | 10W30/40 (API CJ-4 / ACEA E9)",
-   "| • Voltage regulator | Built-in type IC regulator",
-   "| • Starting motor | 12V x 2.5kW",
-   "| • Emission | Stage V | Tier4F",
-   "| • DPF regeneration speed | rpm | 1500 | 1800 | 1500 | 1800",
-   "| • Gross power output | kWm | 78.1 | 92.4 | 73.8 | 84.8",
-   "| 50% load | liters/hr | 9.6 | 11.6 | 9.1 | 10.7",
-   "| 75% load | liters/hr | 14.0 | 16.7 | 13.3 | 15.4",
-   "| 100% load | liters/hr | 18.9 | 22.6 | 17.8 | 20.5"
-  ]
  }
 ]

@@ -1936,37 +1936,6 @@
   ]
  },
  {
-  "n": 1088,
-  "url": "https://www.stamford-avk.com/sites/stamfordavk/files/HCI5E-26-TD-EN_Rev_B.pdf",
-  "title": "Datasheet: HCI534E/544E - Winding 26",
-  "from": "https://www.stamford-avk.com/sites/stamfordavk/files/HCI5E-26-TD-EN_Rev_B.pdf",
-  "header": [],
-  "rows": [
-   "HCI534E/544E - Winding 26",
-   "| AVR ensure positive build-up from initial low levels of | half key.",
-   "| MX341 AVR | QUALITY ASSURANCE",
-   "| A.V.R. | MX321 | MX341",
-   "| VOLTAGE REGULATION | ± 0.5 % | ± 1.0 % | With 4% ENGINE GOVERNING",
-   "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVES (page | 6)",
-   "| A.V.R. | AS440",
-   "| VOLTAGE REGULATION | ± 1.0 % | With 4% ENGINE GOVERNING",
-   "| INSULATION SYSTEM | CLASS H",
-   "| PROTECTION | IP23",
-   "| RATED POWER FACTOR | 0.8",
-   "| MAXIMUM OVERSPEED | 2250 Rev/Min",
-   "| 1 BEARING | 2 BEARING",
-   "| WEIGHT COMP. GENERATOR | 1543 kg | 1535 kg",
-   "| WEIGHT WOUND STATOR | 722 kg | 722 kg",
-   "| WEIGHT WOUND ROTOR | 617 kg | 588 kg",
-   "| SHIPPING WEIGHTS in a crate | 1635 kg | 1625 kg",
-   "| PACKING CRATE SIZE | 166 x 87 x 124(cm) | 166 x 87 x 124(cm)",
-   "| VOLTAGE STAR | 660 | 690",
-   "| VOLTAGE DELTA | 380 | 400",
-   "| 3-phase | 2-phase L-L | 1-phase L-N",
-   "| Efficiency (%) | 94.8 | 95.0 | 94.5 | 94.7 | 94.4 | 94.5 | 94.2 | 94.4"
-  ]
- },
- {
   "n": 1089,
   "url": "https://www.stamford-avk.com/sites/stamfordavk/files/ES10457309_Rev_D.pdf",
   "title": "Datasheet: N250G4 Wdg. 312/311",
