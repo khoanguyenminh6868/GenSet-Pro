@@ -78,10 +78,9 @@ Lịch dò: send_later 45–60 phút.
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- Codex R306: model Baudouin mà NCC ghi hãng "Weichai" (潍柴博杜安) có tính G7 ở bước chấm xuất xứ không? Đề xuất KHÔNG (chỉ ghi "Baudouin" mới G7). Lưu ý bộ nhớ: Weichai Baudouin không bị LOẠI ở gói G7 (Khoa 22/11) — câu này là có cho "Đạt G7" hay chỉ "cần xác nhận".
 - (Câu mới phát sinh ghi thêm vào đây.)
 
-Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa, R024 chỉ superadmin, R188 bỏ, làm cả Low, rồi "làm hết như đề xuất" 10 câu bước 0 (R024 a/b, R334, R230, R240, R244, R250, R249, R237; R246 để sau) — ghi đủ ở KE-HOACH-SUA.md mục 5.
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa, R024 chỉ superadmin, R188 bỏ, làm cả Low, rồi "làm hết như đề xuất" 10 câu bước 0 (R024 a/b, R334, R230, R240, R244, R250, R249, R237; R246 để sau; R306 Weichai Baudouin không Đạt G7, cần xác nhận) — ghi đủ ở KE-HOACH-SUA.md mục 5.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
