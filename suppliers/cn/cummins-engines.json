@@ -1,0 +1,138 @@
+{
+  "id": "cummins-engines",
+  "country": "US",
+  "role": "engine_maker",
+  "status": "partial",
+  "names": {
+    "en": "Cummins Inc.",
+    "zh": null,
+    "brands": [
+      "Cummins"
+    ]
+  },
+  "website": "https://www.cummins.com/",
+  "hq": {
+    "province": null,
+    "city": null
+  },
+  "founded": null,
+  "relatedIds": [
+    "cummins-inc",
+    "dcec"
+  ],
+  "strengths": [],
+  "productLines": [],
+  "certifications": [],
+  "exportMarkets": [],
+  "missing": [
+    "Hồ sơ chỉ để chứa tờ động cơ của hãng (Khoa cho tạo 08/12/2026); thông tin công ty và tổ máy xem cummins-inc"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.cummins.com/generators",
+      "accessedAt": "2026-11-01",
+      "tier": "A",
+      "quote": [
+        "from Cummins Inc., and its affiliates"
+      ],
+      "file": "sources/cummins-engines/1.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070366.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "KTA50-G3"
+      ],
+      "file": "sources/cummins-engines/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070364.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "KTA38-G5"
+      ],
+      "file": "sources/cummins-engines/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070367.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "KTA50-G8"
+      ],
+      "file": "sources/cummins-engines/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0072237.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "KTA38-G9"
+      ],
+      "file": "sources/cummins-engines/1004.md"
+    }
+  ],
+  "confidence": "medium",
+  "checkedAt": "2026-12-08",
+  "specTables": [
+    {
+      "n": 1001,
+      "title": "Datasheet: KTA50-G3",
+      "header": [],
+      "rows": [
+        "KTA50-G3",
+        "| Cylinder block | 16 cylinder",
+        "| Fuel system | Cummins PT™ direct injection",
+        "| Lube oil capacity (l) | 177",
+        "| Coolant capacity (l) | 152.0",
+        "| Limiting ambient temp.** (°C) | 55.6 (50Hz); 51.0 (60Hz)"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: KTA38-G5",
+      "header": [],
+      "rows": [
+        "KTA38-G5",
+        "| Cylinder block | 12 cylinder",
+        "| Fuel system | Direct Injection Cummins PT",
+        "| Lube oil capacity (l) | 135",
+        "| Coolant capacity (l) | 210",
+        "| Limiting ambient temp.** (°C) | 50"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: KTA50-G8",
+      "header": [],
+      "rows": [
+        "KTA50-G8",
+        "| Cylinder block | 16 cylinder",
+        "| Fuel system | Cummins PT™ direct injection",
+        "| Lube oil capacity (l) | 177",
+        "| Coolant capacity (l) | 496",
+        "| Limiting ambient temp.** (°C) | 48"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: KTA38-G9",
+      "header": [],
+      "rows": [
+        "KTA38-G9",
+        "| Cylinder block | 12 cylinder",
+        "| Fuel system | Direct Injection Cummins PT",
+        "| Lube oil capacity (l) | 135",
+        "| Coolant capacity (l) | 229",
+        "| Limiting ambient temp.** (°C) | 45"
+      ]
+    }
+  ]
+}

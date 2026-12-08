@@ -1255,6 +1255,56 @@
         "2500 Series 2506A-E15TAG1"
       ],
       "file": "sources/perkins/1045.md"
+    },
+    {
+      "n": 1046,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200428-27388-47363",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "4016-61TRG Electric Power Engines"
+      ],
+      "file": "sources/perkins/1046.md"
+    },
+    {
+      "n": 1047,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180522-38894-37737",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 1200 Series 1206A-E70TTAG3 | Diesel Engine – ElectropaK"
+      ],
+      "file": "sources/perkins/1047.md"
+    },
+    {
+      "n": 1048,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210126-a40e3-cffa5",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 1106D-E70TAG | Electric Power Engines"
+      ],
+      "file": "sources/perkins/1048.md"
+    },
+    {
+      "n": 1049,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10378947",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2500 Series 2506A-E15TAG2"
+      ],
+      "file": "sources/perkins/1049.md"
+    },
+    {
+      "n": 1050,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210210-41e0a-42f1f",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1104D-E44 Electric Power Engines"
+      ],
+      "file": "sources/perkins/1050.md"
     }
   ],
   "confidence": "high",
@@ -3501,6 +3551,106 @@
         "Part 2 1998 Class A2 or ASTM D975 D2. Lubricating oil: 15W40 to API CI4.",
         "| consumption at | 1500",
         "| consumption | at | 1500"
+      ]
+    },
+    {
+      "n": 1046,
+      "title": "Datasheet: 4016-61TRG Electric Power Engines",
+      "header": [],
+      "rows": [
+        "4016-61TRG Electric Power Engines",
+        "| 4016-61TRG1 | 4016-61TRG2 | 4016-61TRG3",
+        "| Aspiration | Quad turbocharged, air-to-water chargecooled",
+        "| Bore and stroke, mm (in) | 160 x 190 (6.3 x 7.5)",
+        "| Compression ratio | 13:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 237 (63)",
+        "| Cooling system | Watercooled",
+        "| Total coolant capacity, litres (US gal) | 270 (71)",
+        "| 4016-61TRG1 | 1500",
+        "| 4016-61TRG2 | 1500",
+        "| 4016-61TRG3 | 1500",
+        "| Temperate dimensions, | 2128 x 3302 x 1723 | 2366 x 4542 x 2185 | 3175 x 4542 x 2185",
+        "| Temperate dry weight, | 5570 (12280)",
+        "| Tropical dimensions, | 2128 x 3302 x 1723 | 3175 x 4542 x 2185 | 3736 x 4562 x 2185",
+        "| Tropical dry weight, | 5570 (12280)"
+      ]
+    },
+    {
+      "n": 1047,
+      "title": "Datasheet: 1200 Series 1206A-E70TTAG3 Diesel Engine – ElectropaK",
+      "header": [],
+      "rows": [
+        "| 1200 Series 1206A-E70TTAG3 | Diesel Engine – ElectropaK",
+        "| Bore and stroke | 105 x 135 mm | 4.13 x 5.3 in",
+        "| Displacement | 7.01 litres | 427.7 in3",
+        "| Aspiration | Series turbocharged aftercooled",
+        "| Cycle | 4 stroke DI",
+        "| Compression ratio | 15.8:1",
+        "| Total lubricating capacity | 13-16 litres | 3.4-4.2 US gal",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity | 25 litres | 6.6 US gal",
+        "| Weight | (dry) | 807.7 kg | 1780.7 lb"
+      ]
+    },
+    {
+      "n": 1048,
+      "title": "Datasheet: 1106D-E70TAG Electric Power Engines",
+      "header": [],
+      "rows": [
+        "| 1106D-E70TAG | Electric Power Engines",
+        "| Emissions | EU Stage IIIA/U.S. EPA Tier 3/China",
+        "Engine power measured per ISO 14396:2002",
+        "| 1106D-E70TAG2 | 1106D-E70TAG3 | 1106D-E70TAG4 | 1106D-E70TAG5",
+        "| Aspiration | Turbocharged aftercooled",
+        "| Bore and stroke, mm (in) | 105 x 135 (4.1 x 5.3)",
+        "| Compression ratio | 16.8:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 16.5 (4.4)",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity, litres (US gal) | 21 (5.5)",
+        "| 1106D-E70TAG2 | Standby | 149 (200) | 143 (192) | 135 | 126",
+        "| 1106D-E70TAG3 | Standby | 163 (219) | 156 (209) | 150 | 138",
+        "| 1106D-E70TAG4 | Standby | 189 (253) | 182 (244) | 200 | 160",
+        "| 1106D-E70TAG5 | 1800",
+        "| Dimensions, H x L x W, mm (in) | 1142 x 1763 x 768 (45 x 69.4 x 30.2)",
+        "| Dry weight, kg (lb) | 788 (1738)"
+      ]
+    },
+    {
+      "n": 1049,
+      "title": "Datasheet: 2500 Series 2506A-E15TAG2",
+      "header": [],
+      "rows": [
+        "2500 Series 2506A-E15TAG2",
+        "| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in",
+        "| Displacement | 15.2 litres | 927 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16:1",
+        "| Total lubricating capacity | 62 litres | 16.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "| Weight | (dry) | 1633 kg | 3600 lb"
+      ]
+    },
+    {
+      "n": 1050,
+      "title": "Datasheet: 1104D-E44 Electric Power Engines",
+      "header": [],
+      "rows": [
+        "1104D-E44 Electric Power Engines",
+        "| Emissions | EU Stage IIIA/US EPA Tier 3",
+        "Engine power measured per ISO 14396:2002",
+        "| 1104D-E44TG1 | 1104D-E44TAG1 | 1104D-E44TAG2",
+        "| Aspiration | Turbocharged",
+        "| Bore and stroke, mm (in) | 105 x 127 (4.1 x 5.0)",
+        "| Compression ratio | 16.7:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 8.4 (2.2)",
+        "| Cooling system | Watercooled",
+        "| Total coolant capacity, litres (US gal) | 16.5 (4.3) | 17 (4.5)",
+        "| 1104D-E44TG1 | 1800",
+        "| 1104D-E44TAG1 | Standby | 86 (115) | 81 (109) | 88 | 70",
+        "| 1104D-E44TAG2 | Standby | 105 (141) | 101 (135) | 110 | 88",
+        "| Dimensions, H x L x W, mm (in) | 967 x 1280 x 717 (38 x 50.4 x 28.2) | 1087 x 1358 x 746 | (42.8 x 53.4 x 29.4)",
+        "| Dry weight, kg (lb) | 439 (968)"
       ]
     }
   ]

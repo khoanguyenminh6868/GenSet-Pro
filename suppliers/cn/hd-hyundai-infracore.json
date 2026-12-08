@@ -292,6 +292,36 @@
       ],
       "file": "sources/hd-hyundai-infracore/2013.md",
       "official": false
+    },
+    {
+      "n": 1001,
+      "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/fae007ca-ccd5-45d2-b1a2-7c6b2d80f64d",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "• Generator efficiency (typical) : 94.0%"
+      ],
+      "file": "sources/hd-hyundai-infracore/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/13f6f47e-0259-4913-abfd-e4ba9d4ea42b",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "• Generator efficiency (typical) : 93.0%"
+      ],
+      "file": "sources/hd-hyundai-infracore/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/c1de1296-20a2-4c7f-a8b2-5af7361b3711",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "P086TI-1"
+      ],
+      "file": "sources/hd-hyundai-infracore/1003.md"
     }
   ],
   "confidence": "medium",
@@ -582,6 +612,52 @@
         "| Dimension (L × W × H) | 3,018 x 2,189 x 2,197 mm (with Radiator)",
         "| Dry Weight | 4,500 kg",
         "| Emissions | Unregulated"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: P126TI",
+      "header": [],
+      "rows": [
+        "• Generator efficiency (typical) : 94.0%",
+        "| Bore | 123mm",
+        "| Stroke | 155mm",
+        "| Displacement liter | 11.05",
+        "| Starting voltage | 24V",
+        "| Fuel system | Mechanical Injection Pump",
+        "| Lube oil capacity (l) | Max. 23 liters , Min. 20 liters",
+        "| Cooling method | Jacket Water and Charge Air Cooled"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: P086TI",
+      "header": [],
+      "rows": [
+        "• Generator efficiency (typical) : 93.0%",
+        "| Bore | 111mm",
+        "| Stroke | 139mm",
+        "| Displacement liter | 8.07",
+        "| Starting voltage | 24V",
+        "| Fuel system | Mechanical Injection Pump",
+        "| Lube oil capacity (l) | Max. 15.5 liters , Min. 12 liters",
+        "| Cooling method | Fresh water forced circulation"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: P086TI-1",
+      "header": [],
+      "rows": [
+        "P086TI-1",
+        "• Generator efficiency (typical) : 93.0%",
+        "| Bore | 111mm",
+        "| Stroke | 139mm",
+        "| Displacement liter | 8.07",
+        "| Starting voltage | 24V",
+        "| Fuel system | Mechanical Injection Pump",
+        "| Lube oil capacity (l) | Max. 15.5 liters , Min. 12 liters",
+        "| Cooling method | Fresh water forced circulation"
       ]
     }
   ]
