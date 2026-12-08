@@ -58,5 +58,25 @@
    "| Coolant capacity (l) | 229",
    "| Limiting ambient temp.** (°C) | 45"
   ]
+ },
+ {
+  "n": 1005,
+  "url": "https://www.cumminsperu.pe/uploads/shares/PDF_FUERA_DE_CARRETERA/MARINO/NTA855.pdf",
+  "title": "Datasheet: N855 CCEC",
+  "from": "https://www.cumminsperu.pe/uploads/shares/PDF_FUERA_DE_CARRETERA/MARINO/NTA855.pdf",
+  "header": [],
+  "rows": [
+   "N855 CCEC",
+   "| Bore & Stroke | 140 X 152 mm (5.5 X 6.0 in)",
+   "| Weight | kg (lb) | 1430 | (3150.0)",
+   "| N855-M | 261 | 355 | 350 | 1800",
+   "| N855-M | 298 | 406 | 400 | 1800",
+   "| N855-M | 298 | 406 | 400 | 2100",
+   "| N855-DM | 240 | 325 | 321 | 1500 | (50",
+   "| N855-DM | 284 | 385 | 380 | 1500 | (50",
+   "| N855-DM | 287 | 390 | 385 | 1800 | (60",
+   "| N855-DM | 313 | 426 | 420 | 1800 | (60",
+   "| N855-DM | 317 | 431 | 425 | 1500 | (50"
+  ]
  }
 ]

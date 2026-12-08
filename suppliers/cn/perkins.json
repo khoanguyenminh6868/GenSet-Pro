@@ -1305,6 +1305,146 @@
         "1104D-E44 Electric Power Engines"
       ],
       "file": "sources/perkins/1050.md"
+    },
+    {
+      "n": 1051,
+      "url": "https://allight.com/wp-content/uploads/2020/03/4008TAG-Electropak.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 4000 Series 4008TAG Diesel | Engine"
+      ],
+      "file": "sources/perkins/1051.md"
+    },
+    {
+      "n": 1052,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10378959",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2500 Series 2506A-E15TAG4"
+      ],
+      "file": "sources/perkins/1052.md"
+    },
+    {
+      "n": 1053,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231117-c9731-c6fb6",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1706J-E93TAG2 Electric Power Engines"
+      ],
+      "file": "sources/perkins/1053.md"
+    },
+    {
+      "n": 1054,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200707-312d7-96661",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "1706J-E93TAG1 Electric Power Engines"
+      ],
+      "file": "sources/perkins/1054.md"
+    },
+    {
+      "n": 1055,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150825-36388-10489",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 2800 Series 2806D-E18TAG1A | Diesel Engine – ElectropaK"
+      ],
+      "file": "sources/perkins/1055.md"
+    },
+    {
+      "n": 1056,
+      "url": "http://s7d2.scene7.com/is/content/Caterpillar/C10378955",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "2500 Series 2506A-E15TAG3"
+      ],
+      "file": "sources/perkins/1056.md"
+    },
+    {
+      "n": 1057,
+      "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20240124-aadb7-93ced",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "403J and 403F Electric Power Engines"
+      ],
+      "file": "sources/perkins/1057.md"
+    },
+    {
+      "n": 1058,
+      "url": "http://s7d2.scene7.com/is/content/Caterpillar/C10378883",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 1200 Series 1206F-E70TTAG3 | Diesel Engine – ElectropaK"
+      ],
+      "file": "sources/perkins/1058.md"
+    },
+    {
+      "n": 1059,
+      "url": "http://s7d2.scene7.com/is/content/Caterpillar/C10378884",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 1200 Series 1206F-E70TTAG4 | Diesel Engine – ElectropaK"
+      ],
+      "file": "sources/perkins/1059.md"
+    },
+    {
+      "n": 1060,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220719-41940-6dd8d",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "5008A-E30TAG Electric Power Engines"
+      ],
+      "file": "sources/perkins/1060.md"
+    },
+    {
+      "n": 1061,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220719-03ef1-922f2",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "5006A-E23TAG Electric Power Engines"
+      ],
+      "file": "sources/perkins/1061.md"
+    },
+    {
+      "n": 1062,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180115-18618-25916",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 2800 Series 2806F-E18TAG1 | Diesel"
+      ],
+      "file": "sources/perkins/1062.md"
+    },
+    {
+      "n": 1063,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230801-46b38-ecbfd",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "904J-E36TAG Electric Power Engines"
+      ],
+      "file": "sources/perkins/1063.md"
+    },
+    {
+      "n": 1064,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240404-41304-ae4e9",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "5012AC-E46TAG Electric Power Engines"
+      ],
+      "file": "sources/perkins/1064.md"
     }
   ],
   "confidence": "high",
@@ -3651,6 +3791,248 @@
         "| 1104D-E44TAG2 | Standby | 105 (141) | 101 (135) | 110 | 88",
         "| Dimensions, H x L x W, mm (in) | 967 x 1280 x 717 (38 x 50.4 x 28.2) | 1087 x 1358 x 746 | (42.8 x 53.4 x 29.4)",
         "| Dry weight, kg (lb) | 439 (968)"
+      ]
+    },
+    {
+      "n": 1051,
+      "title": "Datasheet: 4000 Series 4008TAG Diesel Engine",
+      "header": [],
+      "rows": [
+        "| 4000 Series 4008TAG Diesel | Engine",
+        "| Bore and stroke | 160 x 190 mm | 6.3 x 7.5 in",
+        "| Displacement | 30.561 litres | 1865 in3",
+        "| Aspiration | Turbocharged and air to air charge cooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 13.6:1",
+        "| Total lubricating capacity | 153 litres | 40.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 48 litres | 12.7 US gal",
+        "| Weight | (dry) | 3120 kg | 6878 lb | 3730 kg | 8223 lb",
+        "| consumption | at | 1500"
+      ]
+    },
+    {
+      "n": 1052,
+      "title": "Datasheet: 2500 Series 2506A-E15TAG4",
+      "header": [],
+      "rows": [
+        "2500 Series 2506A-E15TAG4",
+        "| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in",
+        "| Displacement | 15.2 litres | 927 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16:1",
+        "| Total lubricating capacity | 62 litres | 16.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "| Weight | (dry) | 1633 kg | 3600 lb",
+        "| consumption | at | 1800"
+      ]
+    },
+    {
+      "n": 1053,
+      "title": "Datasheet: 1706J-E93TAG2 Electric Power Engines",
+      "header": [],
+      "rows": [
+        "1706J-E93TAG2 Electric Power Engines",
+        "| Emissions | EU Stage V/U.S. EPA Tier 4 Final",
+        "| Aspiration | Turbocharged aftercooled",
+        "| Bore and stroke, mm (in) | 115 x 149 (4.5 x 5.9)",
+        "| Compression ratio | 17.0:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity, litres (US gal) | 38 (10.0)",
+        "| Dry weight, kg (lb) | 1196 (2637)"
+      ]
+    },
+    {
+      "n": 1054,
+      "title": "Datasheet: 1706J-E93TAG1 Electric Power Engines",
+      "header": [],
+      "rows": [
+        "1706J-E93TAG1 Electric Power Engines",
+        "| Emissions | EU Stage V/U.S. EPA Tier 4 Final",
+        "| Aspiration | Turbocharged aftercooled",
+        "| Bore and stroke, mm (in) | 115 x 149 (4.5 x 5.9)",
+        "| Compression ratio | 17.0:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity, litres (US gal) | 38 (10.0)",
+        "| Dry weight, kg (lb) | 1196 (2637)"
+      ]
+    },
+    {
+      "n": 1055,
+      "title": "Datasheet: 2800 Series 2806D-E18TAG1A Diesel Engine – ElectropaK",
+      "header": [],
+      "rows": [
+        "| 2800 Series 2806D-E18TAG1A | Diesel Engine – ElectropaK",
+        "| Bore and stroke | 145 x 183 mm | 5.7 x 7.2 in",
+        "| Displacement | 18.1 litres | 1104 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 18.0:1",
+        "| Total lubricating capacity | 67 litres | 17.7 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 61 litres | 16.1 US gal",
+        "| Weight | (dry) | 2079kg | 4583 lb",
+        "| consumption | at | 1500"
+      ]
+    },
+    {
+      "n": 1056,
+      "title": "Datasheet: 2500 Series 2506A-E15TAG3",
+      "header": [],
+      "rows": [
+        "2500 Series 2506A-E15TAG3",
+        "| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in",
+        "| Displacement | 15.2 litres | 927 in3",
+        "| Aspiration | Turbocharged and air-to-air charge cooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16:1",
+        "| Total lubricating capacity | 62 litres | 16.4 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "| Weight | (dry) | 1633 kg | 3600 lb",
+        "| consumption | at | 1800"
+      ]
+    },
+    {
+      "n": 1057,
+      "title": "Datasheet: 403J and 403F Electric Power Engines",
+      "header": [],
+      "rows": [
+        "403J and 403F Electric Power Engines",
+        "| Emissions | EU Stage V/U.S. EPA Tier 4 Final",
+        "| 403J-07G | 403F-07G | 403J-11G | 403F-11G | 403F-15G",
+        "| Emissions certification | Stage",
+        "| Cylinders | 3 | 3 | 3",
+        "| Aspiration | Naturally aspirated",
+        "| Bore and stroke, mm (in) | 67 x 72 | 77 x 81 | 84 x 90",
+        "| Compression ratio | 23.5:1 | 23:1 | 22.5:1",
+        "| Total lubricating oil capacity, | 3.1 (0.8) | 4.9 | (1.3) | 6.0 | (1.6)",
+        "| Cooling system | Watercooled",
+        "| Total coolant capacity, litres | 2.6 (0.7) | 5.2 | (1.4) | 6.0 | (1.6)",
+        "| 403J-07G | 1500",
+        "| 403J-11G | 1500",
+        "| Dimensions, | 528 x 509 x 376 | 700 x 776 x 449 | 793 x 805 x 473",
+        "| Dry weight, kg (lb) | 71 (157) | 129 (284) | 197 (434)"
+      ]
+    },
+    {
+      "n": 1058,
+      "title": "Datasheet: 1200 Series 1206F-E70TTAG3 Diesel Engine – ElectropaK",
+      "header": [],
+      "rows": [
+        "| 1200 Series 1206F-E70TTAG3 | Diesel Engine – ElectropaK",
+        "| Bore and stroke | 105 x 135 mm | 4.13 x 5.3 in",
+        "| Displacement | 7.01 litres | 427.7 in3",
+        "| Aspiration | Series turbocharged aftercooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16.5:1",
+        "| Total lubricating capacity | 13-16 litres | 3.4-4.2 US gal",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity | 15.2 litres | 4 US gal",
+        "| Weight | (dry) | 1087 kg | 2396"
+      ]
+    },
+    {
+      "n": 1059,
+      "title": "Datasheet: 1200 Series 1206F-E70TTAG4 Diesel Engine – ElectropaK",
+      "header": [],
+      "rows": [
+        "| 1200 Series 1206F-E70TTAG4 | Diesel Engine – ElectropaK",
+        "| Bore and stroke | 105 x 135 mm | 4.13 x 5.3 in",
+        "| Displacement | 7.01 litres | 427.7 in3",
+        "| Aspiration | Series turbocharged aftercooled",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16.5:1",
+        "| Total lubricating capacity | 13-16 litres | 3.4-4.2 US gal",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity | 15.2 litres | 4 US gal",
+        "| Weight | (dry) | 1087 kg | 2396"
+      ]
+    },
+    {
+      "n": 1060,
+      "title": "Datasheet: 5008A-E30TAG Electric Power Engines",
+      "header": [],
+      "rows": [
+        "5008A-E30TAG Electric Power Engines",
+        "| Bore and stroke, mm (in) | 160 x 190 (6.3 x 7.5)",
+        "| Compression ratio | 13.8:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 153 (40)",
+        "| Total coolant capacity, litres (US gal) | 140 (37)",
+        "| 5008A-E30TAG2 | 1500",
+        "| v Dry weight, kg | 5008A-E30TAG"
+      ]
+    },
+    {
+      "n": 1061,
+      "title": "Datasheet: 5006A-E23TAG Electric Power Engines",
+      "header": [],
+      "rows": [
+        "5006A-E23TAG Electric Power Engines",
+        "| Bore and stroke, mm (in) | 160 x 190 (6.3 x 7.5)",
+        "| Compression ratio | 13.8:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 113.4 (30)",
+        "| Total coolant capacity, litres (US gal) | 120 (31.7)",
+        "| v Dry weight, kg | 5006A-E23TAG"
+      ]
+    },
+    {
+      "n": 1062,
+      "title": "Datasheet: 2800 Series 2806F-E18TAG1 Diesel",
+      "header": [],
+      "rows": [
+        "| 2800 Series 2806F-E18TAG1 | Diesel",
+        "| Bore and stroke | 145 x 183 mm | 5.7 x 7.2 in",
+        "| Displacement | 18.1 litres | 1106 in3",
+        "| Cycle | 4 stroke",
+        "| Compression ratio | 16:1",
+        "| Total lubricating capacity | 74 litres | 19.5 US gal",
+        "| Cooling system | Water-cooled",
+        "| Total coolant capacity | 56 litres | 14.8 US gal",
+        "| Weight | 2065 kg | 4552 lb",
+        "| Weight | 263 kg | 580 lb",
+        "| consumption | at | 1800",
+        "| 75% Prime | 213.3 | 96.7",
+        "| 50% Prime | 221.9 | 69.2"
+      ]
+    },
+    {
+      "n": 1063,
+      "title": "Datasheet: 904J-E36TAG Electric Power Engines",
+      "header": [],
+      "rows": [
+        "904J-E36TAG Electric Power Engines",
+        "| Emissions | EU Stage V",
+        "| Cylinders | 4",
+        "| Aspiration | Turbocharged aftercooled",
+        "| Bore and stroke, mm (in) | 98 x 120 (3.9 x 4.7)",
+        "| Compression ratio | 17:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 10.7 (2.8)",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity, litres (US gal) | 15.7 (4.1)",
+        "| 904J-E36TAG3 | Standby | 61 (82) | 58(78) | 66 | 53",
+        "| Dry weight, kg (lb) | 511 (1127)"
+      ]
+    },
+    {
+      "n": 1064,
+      "title": "Datasheet: 5012AC-E46TAG Electric Power Engines",
+      "header": [],
+      "rows": [
+        "5012AC-E46TAG Electric Power Engines",
+        "| Emissions | Equivalent to U.S. EPA Tier 2",
+        "| Aspiration | Turbocharged and air-to-air chargecooled",
+        "| Compression ratio | 13.8:1",
+        "| Total lubricating oil capacity, litres (US | gal) | 157.5 (41.60)",
+        "| Cooling system | Liquid",
+        "| Total coolant capacity, litres (US gal) | 233 (61.55)",
+        "| 5012AC-E46TAG1 | 1500",
+        "| 5012AC-E46TAG2 | 1500",
+        "| 5012AC-E46TAG3 | 1500",
+        "| 5012AC-E46TAG4 | 1500",
+        "| Dry weight, kg | (lb) | 5860 (12919)"
       ]
     }
   ]
