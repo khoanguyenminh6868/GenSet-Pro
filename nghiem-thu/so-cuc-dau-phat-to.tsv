@@ -1,0 +1,195 @@
+to	models	so_cuc	so_cuc_nguyen_van	toc_do	toc_do_nguyen_van	ghi_chu
+firstall-power/1001	1: QYI454G	4	"| Pole极数 | 4"	50Hz→1500, 60Hz→1800	"WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm" ; "WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm"	
+firstall-power/1002	1: QYI454B	4	"| Pole极数 | 4"	50Hz→1500, 60Hz→1800	"WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm" ; "WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm"	
+firstall-power/1003	1: QYI454C	4	"| Pole极数 | 4"	50Hz→1500, 60Hz→1800	"WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm" ; "WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm"	
+firstall-power/1004	1: QYI454D	4	"| Pole极数 | 4"	50Hz→1500, 60Hz→1800	"WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm" ; "WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm"	
+firstall-power/1005	1: QYI454E	4	"| Pole极数 | 4"	50Hz→1500, 60Hz→1800	"WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm" ; "WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm"	
+firstall-power/1006	1: QYI454F	4	"| Pole极数 | 4"	50Hz→1500, 60Hz→1800	"WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm" ; "WINDING QY12 Datasheet for 4 poles -50Hz @ 1500rpm/ 60Hz @ 1800rpm"	
+gfe-power/1008	1: S4L1D-F41	4	"| Number of Poles | 4"	—	—	
+gfe-power/1021	1: S5L1D-E4	4	"| Number of Poles | 4"	—	—	
+gfe-power/1025	19: TAL 046 A, TAL 046 B, TAL 046 C, TAL 046 D…	4	"Low Voltage Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+gfe-power/1030	1: S4L1D-D41	4	"| Number of Poles | 4"	—	—	
+gfe-power/1040	1: S1L2-R1	4	"| Number of Poles | 4"	—	—	
+kwise-generator/1001	5: KAL164A1, KAL164B1, KAL164C2, KAL164D2…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard Winding | / Power Factor 0.8" ; "| 60Hz/1800RPM | Standard Winding | / Power Factor 0.8"	
+kwise-generator/1002	9: KAL184A1, KAL184B1, KAL184C2, KAL184D2…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard Winding | / Power Factor 0.8" ; "| 60Hz/1800RPM | Standard Winding | / Power Factor 0.8"	
+kwise-generator/1003	11: KAL224A1, KAL224B1, KAL224C1, KAL224D2…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard | Winding / Power Factor 0.8" ; "| 60Hz/1800RPM | Standard | Winding / Power Factor 0.8"	
+kwise-generator/1004	11: KAL274A1, KAL274B2, KAL274C2, KAL274D3…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard | Winding / Power Factor 0.8" ; "| 60Hz/1800RPM | Standard | Winding / Power Factor 0.8"	
+kwise-generator/1005	9: KAL314A1, KAL314B1, KAL314C2, KAL314D2…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard Winding / Power | Factor 0.8" ; "| 60Hz/1800RPM | Standard Winding / Power | Factor 0.8"	
+kwise-generator/1006	8: KAL354A1, KAL354B1, KAL354C2, KAL354D3…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard" ; "| 60Hz/1800RPM | Standard"	
+kwise-generator/1007	8: KAL404A1, KAL404B1, KAL404C2, KAL404D2…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard" ; "| 60Hz/1800RPM | Standard"	
+kwise-generator/1008	8: KAL454A1, KAL454B1, KAL454C2, KAL454D2…	4	"| Number of poles | 4"	50Hz→1500, 60Hz→1800	"| 50Hz/1500RPM | Standard" ; "| 60Hz/1800RPM | Standard"	
+leroy-somer-fuzhou/1001	6: TAL-A40-C, TAL A40-D, TAL-A40-D, TAL-A40-E…	4	"| Low | Voltage | Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1500 R.P.M. 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. 12-wire"	
+leroy-somer-fuzhou/1002	5: TAL-A42-C, TAL-A42-E, TAL-A42-F, TAL-A42-G…	4	"| Low | Voltage | Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz | - | 1500 R.P.M. - 6 & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+leroy-somer-fuzhou/1003	8: TAL-A44-C, TAL-A44-D, TAL-A44-E, TAL-A44-H…	4	"| Low | Voltage | Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. - 6 & 12-wire"	
+leroy-somer-fuzhou/1004	6: TAL-A46-C, TAL-A46-D, TAL-A46-E, TAL-A46-F…	4	"| Low | Voltage | Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+leroy-somer-fuzhou/1005	6: TAL-A473-A, TAL-A473-B, TAL-A473-C, TAL-A473-D…	4	"| Low | Voltage Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+leroy-somer-fuzhou/1006	4: TAL-A49-B, TAL-A49-C, TAL-A49-D, TAL-A49-E	4	"| Low | Voltage Alternators - 4 pole"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+leroy-somer-fuzhou/1007	5: LSA 40 VS1, LSA 40 VS2, LSA 40 S3, LSA 40 S4…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1008	8: LSA 42.3 VS1, LSA 42.3 VS2, LSA 42.3 VS3, LSA 42.3 S4…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1009	10: LSA 44.3 S2, LSA 44.3 S3, LSA 44.3 S4, LSA 44.3 S5…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+leroy-somer-fuzhou/1010	6: LSA 46.3 S4, LSA 46.3 S5, LSA 46.3 M7, LSA 46.3 M8…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1011	6: LSA 47.3 S4, LSA 47.3 S5, LSA 47.3 M7, LSA 47.3 M8…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+leroy-somer-fuzhou/1012	4: LSA 49.3 M6, LSA 49.3 M8, LSA 49.3 L9, LSA 49.3 L10	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1013	4: LSA 50.2 M6, LSA 50.2 L7, LSA 50.2 L8, LSA 50.2 VL10	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1014	6: LSA 52.3 S5, LSA 52.3 S6, LSA 52.3 S7, LSA 52.3 L9…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1015	5: TAL 040 B, TAL 040 C, TAL 040 D, TAL 040 E…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1016	9: TAL 042 A, TAL 042 B, TAL 042 C, TAL 042 D…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1017	10: TAL 044 A, TAL 044 B, TAL 044 C, TAL 044 D…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1018	6: TAL 046 C, TAL 046 D, TAL 046 E, TAL 046 F…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"| Ratings | 50 | Hz - 1 500 R.P.M." ; "| Ratings 60 | Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1019	6: TAL 0473 A, TAL 0473 B, TAL 0473 C, TAL 0473 D…	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+leroy-somer-fuzhou/1020	4: TAL 049 B, TAL 049 C, TAL 049 D, TAL 049 E	4	"Low Voltage Alternator - 4 poles"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+leroy-somer-fuzhou/1021	6: LSA 47.2 VS2, LSA 47.2 S4, LSA 47.2 S5, LSA 47.2 M7…	4	"Low Voltage Alternator - 4 pole"	50Hz→1500, 60Hz→1800	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+leroy-somer-fuzhou/1022	7: LSA 43.2 S1, LSA 43.2 S15, LSA 43.2 S25, LSA 43.2 S35…	4	"| LSA | 43.2 - 4 Pole"	50Hz→1500, 60Hz→1800	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+leroy-somer-fuzhou/6003	4: LSA 53.2 M9, LSA 53.2 M12, LSA 54.2 M10, LSA 54.2 UL14	4	"Low Voltage Alternators - 4 poles"	—	—	
+linz-electric/1001	1: PRO18L F/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1002	1: PRO18L G/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1003	1: PRO18M D/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1004	1: PRO18M E/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1005	1: PRO18S A/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+linz-electric/1006	1: PRO18S B/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1007	1: PRO18S C/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1008	1: PRO22M E/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+linz-electric/1009	1: PRO22M F/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+linz-electric/1010	1: PRO22M G/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1011	1: PRO22S A/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1012	1: PRO22S B/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1013	1: PRO22S C/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+linz-electric/1014	1: PRO22S D/4	4	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+linz-electric/1015	1: PRO28L G/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1016	1: PRO28M E/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1017	1: PRO28M F/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1018	1: PRO28S A/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1019	1: PRO28S B/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1020	1: PRO28S C/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1021	1: PRO28S D/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1022	1: PRO35L H/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1023	1: PRO35M E/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1024	1: PRO35M F/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1025	1: PRO35M G/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1026	1: PRO35S B/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1027	1: PRO35S C/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1028	1: PRO35S D/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1029	1: PRO40L E/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1030	1: PRO40M C/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1031	1: PRO40M D/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1032	1: PRO40S A/4	4	"| Three-Phase brushless synchronous alternator with AVR | - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+linz-electric/1033	1: PRO40S B/4	4	"| - | 4 ⏎ poles"	50Hz→1500, 60Hz→1800	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm" ; "| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+mecc-alte/1007	5: ECP3 1S4 C, ECP3 2S4 C, ECP3 1L4 C, ECP3 2L4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1008	7: ECP4 1M4 C, ECP4 2M4 C, ECP4 3M4 C, ECP4 4M4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1009	8: ECP28 1VS4 C, ECP28 2VS4 C, ECP28 1S4 C, ECP28 2S4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1010	6: ECP30 1M4 C, ECP30 2M4 C, ECP30 3M4 C, ECP30 1L4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1011	6: ECP32 1S4 C, ECP32 2S4 C, ECP32 1M4 C, ECP32 2M4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1012	6: ECP34 1S4 C, ECP34 2S4 C, ECP34 1M4 C, ECP34 2M4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1013	7: ECO38 1S4 C, ECO38 2S4 C, ECO38 1M4 C, ECO38 2M4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1014	7: ECO40 1S4 C, ECO40 2S4 C, ECO40 3S4 C, ECO40 1L4 C…	4	"| Pole number | 4"	—	—	
+mecc-alte/1015	6: ECO43 1S4 A, ECO43 2S4 A, ECO43 1M4 A, ECO43 2M4 A…	4	"| Pole number | 4"	—	—	
+mecc-alte/1016	7: ECO46 1S4 A, ECO46 1.5S4 A, ECO46 2S4 A, ECO46 1L4 A…	4	"| Pole number | 4"	—	—	
+shangyan-jiangsu/104	4: GR160-2D, GR160-2E, GR160-2F, GR160-2G	4	"8.4KVA-20.6KVA GR160 4-Pole Single Phase Alternator-SHANGYAN POWER"	50Hz→1500, 60Hz→1800	"| Model | 50Hz (1500rpm) | 60Hz (1800rpm)" ; "| Model | 50Hz (1500rpm) | 60Hz (1800rpm)"	
+shangyan-jiangsu/105	4: GR160-2D, GR160-2E, GR160-2F, GR160-2G	4	"12.5KVA-31.3KVA GR160 4-Pole Three Phase Alternator-SHANGYAN POWER"	50Hz→1500, 60Hz→1800	"| Model | 50Hz (1500rpm) | 60Hz (1800rpm)" ; "| Model | 50Hz (1500rpm) | 60Hz (1800rpm)"	
+shangyan-jiangsu/106	3: GR180-2H, GR180-2J, GR180-2K	—	—	—	—	LỆCH n=120f/p (18 dòng): bỏ
+shangyan-jiangsu/107	3: GR180-2H, GR180-2J, GR180-2K	—	—	—	—	LỆCH n=120f/p (24 dòng): bỏ
+shangyan-jiangsu/108	5: GR225C, GR225D, GR225E, GR225F…	4	"42.5KVA-133KVA GR225 4-Pole Three Phase Alternator-SHANGYAN POWER"	50Hz→1500, 60Hz→1800	"| Model | Frequency | 50Hz(1500rpm) | 60Hz(1800rpm)" ; "| Model | Frequency | 50Hz(1500rpm) | 60Hz(1800rpm)"	
+shangyan-jiangsu/109	12: GR270C, GR270D, GR270DX, GR270E…	4	"100KVA-375KVA GR270 4-Pole Three Phase Alternator-SHANGYAN POWER"	50Hz→1500, 60Hz→1800	"| Model | Frequency | 50Hz(1500rpm) | 60Hz(1800rpm)" ; "| Model | Frequency | 50Hz(1500rpm) | 60Hz(1800rpm)"	
+shangyan-jiangsu/110	8: GR314C, GR314CX, GR314D, GR314ES…	4	"250KVA-600KVA GR314 4-Pole Three Phase Alternator-SHANGYAN POWER"	50Hz→1500, 60Hz→1800	"| Model | Frequency | 50Hz(1500rpm) | 60Hz(1800rpm)" ; "| Model | Frequency | 50Hz(1500rpm) | 60Hz(1800rpm)"	
+shangyan-jiangsu/114	4: GR160A, GR160B, GR160C, GR160D	—	—	—	—	LỆCH n=120f/p (24 dòng): bỏ
+shangyan-jiangsu/115	4: GR160A, GR160B, GR160C, GR160D	—	—	—	—	LỆCH n=120f/p (32 dòng): bỏ
+shangyan-jiangsu/116	6: GR180E, GR180F, GR180G, R180H…	—	—	—	—	LỆCH n=120f/p (36 dòng): bỏ
+stamford-avk-china/1001	1: UCI224F	—	—	—	—	
+stamford-avk-china/1002	1: UCI274C	—	—	—	—	
+stamford-avk-china/1003	1: UCI274D	—	—	—	—	
+stamford-avk-china/1004	1: UCI274F	—	—	—	—	
+stamford-avk-china/1005	1: UCI274G	—	—	—	—	
+stamford-avk-china/1006	1: PI044F	—	—	—	—	
+stamford-avk-china/1007	1: PI044G	—	—	—	—	
+stamford-avk-china/1008	1: PI144H	—	—	—	—	
+stamford-avk-china/1009	1: HCI534D/544D	—	—	—	—	
+stamford-avk-china/1010	1: HCI534E/544E	—	—	—	—	
+stamford-avk-china/1011	1: UCI274E	—	—	—	—	
+stamford-avk-china/1012	1: UCI274H	—	—	—	—	
+stamford-avk-china/1013	1: UCDI274J	—	—	—	—	
+stamford-avk-china/1014	1: UCDI274K	—	—	—	—	
+stamford-avk-china/1015	1: UCI224G	—	—	—	—	
+stamford-avk-china/1016	1: S4L1D-D41	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1017	1: S4L1D-E41	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1018	1: S5L1D-H4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1019	1: S4L1D-C41	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1020	1: S4L1D-G4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1021	1: S6L1D-C4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1022	1: S6L1D-D4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1023	1: S6L1D-E4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1024	1: S6L1D-F4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1025	1: S6L1D-G4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1026	1: S6L1D-H4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1027	1: S7L1D-C4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1028	1: S7L1D-D4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1029	1: S7L1D-E4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1030	1: S7L1D-F4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1031	1: S7L1D-G4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1032	1: S7L1D-H4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1033	1: S7L1D-K4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1034	1: S4L1S-E4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1035	1: S5L1D-G4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1036	1: S5L1D-C4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1037	1: S5L1D-D4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1038	1: S5L1D-E4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1039	1: S5L1D-F4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1040	1: UCI224D	—	—	—	—	
+stamford-avk-china/1041	1: UCI224E	—	—	—	—	
+stamford-avk-china/1042	1: S0L1-H	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1043	1: S0L1-L	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1044	1: S0L1-P	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1045	1: S0L2-P	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1046	1: S0L2-M	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1047	1: S0L2-F	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1048	1: S0L2-G	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1049	1: HCI534C/544C	—	—	—	—	
+stamford-avk-china/1050	1: HCI534F/544F	—	—	—	—	
+stamford-avk-china/1051	1: S1L2-Y	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1052	1: S1L2-R	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1053	1: S1L2-N	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1054	1: S1L2-K	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1055	1: S1L2-J	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1056	1: HCI434E/444E	—	—	—	—	
+stamford-avk-china/1057	1: HCI434F/444F	—	—	—	—	
+stamford-avk-china/1058	1: S7L1D-J4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1059	1: S4L1D-F41	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1060	1: PI734C	—	—	—	—	
+stamford-avk-china/1061	1: PI734B	—	—	—	—	
+stamford-avk-china/1062	1: PI734D	—	—	—	—	
+stamford-avk-china/1063	1: PI734E	—	—	—	—	
+stamford-avk-china/1064	1: PI734F	—	—	—	—	
+stamford-avk-china/1065	1: LV804S	—	—	—	—	
+stamford-avk-china/1066	1: LV804R	—	—	—	—	
+stamford-avk-china/1067	1: LV804T	—	—	—	—	
+stamford-avk-china/1068	1: LV804W	—	—	—	—	
+stamford-avk-china/1069	1: HCI434D/444D	—	—	—	—	
+stamford-avk-china/1070	1: HCI634K	—	—	—	—	
+stamford-avk-china/1071	1: S5L1S-D4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1072	1: S5L1S-E4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1073	1: S5L1S-F4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1074	1: S4L1S-F4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1075	1: S1L2-Y1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1076	1: S1L2-K1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1077	1: S0L2-P1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1078	1: S1L2-N1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1080	1: S0L2-M1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1081	1: S0L1-H1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1082	1: S0L2-G1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1083	1: S1L2-J1	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1084	1: S4L1D-G41	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/1087	1: S4L1S-D4	4	"| Number of Poles | 4"	—	—	
+stamford-avk-china/2001	107: PI042D, PI042E, PI042F, PI042G…	2/4/6	"2 POLE 3 Phase" ; "4 POLE Three Phase"	50Hz→1000, 50Hz→1500, 50Hz→3000, 60Hz→1200, 60Hz→1800, 60Hz→3600	"Star 380V-415V 50Hz/3000rpm" ; "Star 440V-480V 60Hz/3600rpm"	tờ ghi nhiều số cực 2/4/6: theo bảng
+wintpower/1002	1: WT224D	—	—	—	—	
+wintpower/1003	1: WT224E	—	—	—	—	
+wintpower/1004	1: WT274C	—	—	—	—	
+wintpower/1005	1: WT274E	—	—	—	—	
+wintpower/1006	1: WT274F	—	—	—	—	
+wintpower/1007	1: WT274K	—	—	—	—	
+wintpower/1008	1: WT434D/444D	—	—	—	—	
+wintpower/1009	1: WT444E	—	—	—	—	
+wintpower/1010	1: WT444F	—	—	—	—	
+wintpower/1011	1: WT544C	—	—	—	—	
+wintpower/1012	1: WT534D/544D	—	—	—	—	
+wintpower/1013	1: WT544E	—	—	—	—	
+wintpower/1014	1: WT534F/544F	—	—	—	—	
+wintpower/1015	1: WT734C	—	—	—	—	

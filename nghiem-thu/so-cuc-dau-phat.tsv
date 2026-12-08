@@ -1,0 +1,258 @@
+doc	model	so_cuc	so_cuc_nguon	so_cuc_nguyen_van	dong_ratings	dong_co_rpm	tan_so_toc_do	toc_do_nguon	toc_do_nguyen_van_mau	thu_tu_dong_doi
+alternator:ECO381L4C	ECO38 1L4C	4	mecc-alte/1013	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO382L4C	ECO38 2L4C	4	mecc-alte/1013	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO382M4C	ECO38 2M4C	4	mecc-alte/1013	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO382S4C	ECO38 2S4C	4	mecc-alte/1013	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO401L4C	ECO40 1L4 C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO401S4C	ECO40 1S4C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO402L4C	ECO40 2L4C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO402S4C	ECO40 2S4C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO403L4C	ECO40 3L4C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO403S4C	ECO40 3S4C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO40VL4C	ECO40 VL4C	4	mecc-alte/1014	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECO431M4A	ECO43 1M4 A	4	mecc-alte/1015	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECP281S4C	ECP28.1S4C	4	mecc-alte/1009	"| Pole number | 4"	35	0	—	—	—	
+alternator:ECP282S4C	ECP28.2S4C	4	mecc-alte/1009	"| Pole number | 4"	35	0	—	—	—	
+alternator:ECP282VS4C	ECP28.2VS4C	4	mecc-alte/1009	"| Pole number | 4"	35	0	—	—	—	
+alternator:ECP283S4C	ECP28.3S4C	4	mecc-alte/1009	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECP28M4C	ECP28 M4C	4	mecc-alte/1009	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECP28VL4C	ECP28.VL4C	4	mecc-alte/1009	"| Pole number | 4"	35	0	—	—	—	
+alternator:ECP321S4C	ECP32 -1S4C	4	mecc-alte/1011	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECP322S4C	ECP32 2S4 C	4	mecc-alte/1011	"| Pole number | 4"	40	0	—	—	—	
+alternator:ECP341L4C	ECP34 1L4C	4	mecc-alte/1012	"| Pole number | 4"	40	0	—	—	—	
+alternator:HCI444C	HCI444C	4	stamford-avk-china/2001	"4 POLE Three Phase"	65	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:HCI444D	HCI444D	4	stamford-avk-china/2001	"4 POLE Three Phase"	81	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:HCI444E	HCI444E	4	stamford-avk-china/2001	"4 POLE Three Phase"	76	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:HCI444F	HCI444F	4	stamford-avk-china/2001	"4 POLE Three Phase"	81	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	
+alternator:HCI544C	HCI544C	4	stamford-avk-china/2001	"4 POLE Three Phase"	76	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:HCI544D	HCI544D	4	stamford-avk-china/2001	"4 POLE Three Phase"	81	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 415V 50Hz/1500rpm"	
+alternator:HCI544E	HCI544E	4	stamford-avk-china/2001	"4 POLE Three Phase"	81	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:HCI544F	HCI544F	4	stamford-avk-china/2001	"4 POLE Three Phase"	76	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:HCI634G	HCI634G	4	stamford-avk-china/2001	"4 POLE Three Phase"	40	40	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 660V-690V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:HCI634H	HCI634H	4	stamford-avk-china/2001	"4 POLE Three Phase"	40	40	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:HCI634J	HCI634J	4	stamford-avk-china/2001	"4 POLE Three Phase"	60	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:HCI634K	HCI634K	4	stamford-avk-china/2001	"4 POLE Three Phase"	92	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 415V 50Hz/1500rpm"	
+alternator:KAL184E3	KAL184E3	4	kwise-generator/1002	"| Number of poles | 4"	16	16	50Hz→1500, 60Hz→1800	kwise-generator/1002	"| 50Hz/1500RPM | Standard Winding | / Power Factor 0.8" ; "| 60Hz/1800RPM | Standard Winding | / Power Factor 0.8"	
+alternator:LSA40M5	LSA 40 M5	4	leroy-somer-fuzhou/1007	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1007	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA40S3	LSA 40 S3	4	leroy-somer-fuzhou/1007	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1007	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA40S4	LSA40 S4	4	leroy-somer-fuzhou/1007	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1007	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA40VS1	LSA 40 VS1	4	leroy-somer-fuzhou/1007	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1007	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA40VS2	LSA 40 VS2	4	leroy-somer-fuzhou/1007	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1007	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA423L9	LSA 42.3 L9	4	leroy-somer-fuzhou/1008	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1008	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA423M7	LSA 42.3 M7	4	leroy-somer-fuzhou/1008	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1008	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA423M8	LSA42.3 M8	4	leroy-somer-fuzhou/1008	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1008	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA423S5	LSA 42.3 S5	4	leroy-somer-fuzhou/1008	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1008	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA423VS2	LSA42.3 VS2	4	leroy-somer-fuzhou/1008	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1008	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA423VS3	LSA 42.3 VS3	4	leroy-somer-fuzhou/1008	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1008	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA432L65	LSA43.2L65	4	leroy-somer-fuzhou/1022	"| LSA | 43.2 - 4 Pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1022	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA432L8	LSA43.2L8	4	leroy-somer-fuzhou/1022	"| LSA | 43.2 - 4 Pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1022	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA432S1	LSA43.2S1	4	leroy-somer-fuzhou/1022	"| LSA | 43.2 - 4 Pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1022	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA432S15	LSA 43.2 S15	4	leroy-somer-fuzhou/1022	"| LSA | 43.2 - 4 Pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1022	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA432S25	LSA43.2S25	4	leroy-somer-fuzhou/1022	"| LSA | 43.2 - 4 Pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1022	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA432S35	LSA43.2S35	4	leroy-somer-fuzhou/1022	"| LSA | 43.2 - 4 Pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1022	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA443L10	LSA44.3 L10	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443L12	LSA 44.3 L12	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443M6	LSA 44.3 M6	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443M8	LSA44.3 M8	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443S2	LSA 44.3 S2	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443S3	LSA44.3 S3	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443S4	LSA44.3 S4	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443S5	LSA 44.3 S5	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443VL13	LSA44.3 VL13	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA443VL14	LSA44.3 VL14	4	leroy-somer-fuzhou/1009	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1009	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA463L10	LSA 46.3 L10	4	leroy-somer-fuzhou/1010	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1010	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA463L11	LSA 46.3 L11	4	leroy-somer-fuzhou/1010	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1010	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA463S4	LSA46.3 S4	4	leroy-somer-fuzhou/1010	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1010	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA463S5	LSA 46.3 S5	4	leroy-somer-fuzhou/1010	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1010	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA472L9	LSA47.2L9	4	leroy-somer-fuzhou/1021	"Low Voltage Alternator - 4 pole"	28	28	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1021	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA472M7	LSA 47.2 m7	4	leroy-somer-fuzhou/1021	"Low Voltage Alternator - 4 pole"	28	28	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1021	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA472M8	LSA47.2M8	4	leroy-somer-fuzhou/1021	"Low Voltage Alternator - 4 pole"	28	28	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1021	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA472S4	LSA 47.2 S4	4	leroy-somer-fuzhou/1021	"Low Voltage Alternator - 4 pole"	28	28	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1021	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA472S5	LSA 47.2 S5	4	leroy-somer-fuzhou/1021	"Low Voltage Alternator - 4 pole"	28	28	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1021	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA472VS2	LSA 47.2 VS2	4	leroy-somer-fuzhou/1021	"Low Voltage Alternator - 4 pole"	28	28	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1021	"| Ratings 50 Hz - | 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:LSA473L10	LSA47.3 L10	4	leroy-somer-fuzhou/1011	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1011	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA473L9	LSA47.3 L9	4	leroy-somer-fuzhou/1011	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1011	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA473M7	LSA47.3 M7	4	leroy-somer-fuzhou/1011	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1011	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA473M8	LSA47.3 M8	4	leroy-somer-fuzhou/1011	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1011	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA473S4	LSA47.3 S4	4	leroy-somer-fuzhou/1011	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1011	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA473S5	LSA47.3 S5	4	leroy-somer-fuzhou/1011	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1011	"| Ratings 50 | Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:LSA493L10	LSA49.3 L10	4	leroy-somer-fuzhou/1012	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1012	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA493L9	LSA49.3 L9	4	leroy-somer-fuzhou/1012	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1012	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA493M6	LSA49.3 M6	4	leroy-somer-fuzhou/1012	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1012	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA493M8	LSA49.3 M8	4	leroy-somer-fuzhou/1012	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1012	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA502L7	LSA50.2L7	4	leroy-somer-fuzhou/1013	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1013	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA502L8	LSA50.2L8	4	leroy-somer-fuzhou/1013	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1013	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA502M6	LSA50.2M6	4	leroy-somer-fuzhou/1013	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1013	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA502VL10	LSA 50.2 VL10	4	leroy-somer-fuzhou/1013	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1013	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA523L12	LSA 52.3 L12	4	leroy-somer-fuzhou/1014	"Low Voltage Alternator - 4 poles"	20	20	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1014	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA523L9	LSA52.3 L9	4	leroy-somer-fuzhou/1014	"Low Voltage Alternator - 4 poles"	20	20	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1014	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA523S5	LSA52.3S5	4	leroy-somer-fuzhou/1014	"Low Voltage Alternator - 4 poles"	20	20	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1014	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA523S6	LSA52.3S6	4	leroy-somer-fuzhou/1014	"Low Voltage Alternator - 4 poles"	20	20	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1014	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA523S7	LSA52.3S7	4	leroy-somer-fuzhou/1014	"Low Voltage Alternator - 4 poles"	20	20	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1014	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA523UL16	LSA52.3 UL16	4	leroy-somer-fuzhou/1014	"Low Voltage Alternator - 4 poles"	20	20	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1014	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:LSA532M12	LSA 53.2M12	4	leroy-somer-fuzhou/6003	"Low Voltage Alternators - 4 poles"	12	0	—	—	—	
+alternator:LSA532M9	LSA 53.2M9	4	leroy-somer-fuzhou/6003	"Low Voltage Alternators - 4 poles"	12	0	—	—	—	
+alternator:PI044D	PI044D	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI044E	PI044E	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI044F	PI044F	4	stamford-avk-china/2001	"4 POLE Three Phase"	71	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI044G	PI 044G	4	stamford-avk-china/2001	"4 POLE Three Phase"	67	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI044H	PI044H	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144D	PI144D	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144E	PI144E	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144F	PI144F	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144G	PI144G	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144H	PI144H	4	stamford-avk-china/2001	"4 POLE Three Phase"	71	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144J	PI144J	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI144K	PI144K	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI734A	PI734A	4	stamford-avk-china/2001	"4 POLE Three Phase"	60	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:PI734B	PI734B	4	stamford-avk-china/2001	"4 POLE Three Phase"	77	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:PI734C	PI734C	4	stamford-avk-china/2001	"4 POLE Three Phase"	92	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 660V-690V 50Hz/1500rpm"	
+alternator:PI734D	PI734D	4	stamford-avk-china/2001	"4 POLE Three Phase"	92	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:PI734E	PI734E	4	stamford-avk-china/2001	"4 POLE Three Phase"	92	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:PI734F	PI734F	4	stamford-avk-china/2001	"4 POLE Three Phase"	64	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:PI734G	PI734G	4	stamford-avk-china/2001	"4 POLE Three Phase"	55	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 660V-690V 50Hz/1500rpm"	
+alternator:PI734H	PI734H	4	stamford-avk-china/2001	"4 POLE Three Phase"	40	40	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	
+alternator:PRO18LG/4	PRO18L G/4	4	linz-electric/1002	"| Three-Phase brushless synchronous alternator with AVR | - | 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1002	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+alternator:PRO18SC/4	PRO18S C/4	4	linz-electric/1007	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1007	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+alternator:PRO22MF/4	PRO22M F/4	4	linz-electric/1009	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1009	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+alternator:PRO22SD/4	PRO22S D/4	4	linz-electric/1014	"| Three-Phase brushless | synchronous | alternator with AVR - 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1014	"| Frequency | 50Hz - 1500rpm" ; "| Frequency | 60Hz - 1800rpm"	
+alternator:PRO28MF/4	PRO28M F/4	4	linz-electric/1017	"| Three-Phase brushless synchronous alternator with AVR | - | 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1017	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+alternator:PRO28SB/4	PRO28S B/4	4	linz-electric/1019	"| - | 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1019	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+alternator:PRO28SD/4	PRO28S D/4	4	linz-electric/1021	"| Three-Phase brushless synchronous alternator with AVR | - | 4 poles"	32	32	50Hz→1500, 60Hz→1800	linz-electric/1021	"| Frequency | 50Hz - 1500rpm | 60Hz - 1800rpm"	
+alternator:S0L1H1	S0L1-H1	4	stamford-avk-china/1081	"| Number of Poles | 4"	4	0	—	—	—	
+alternator:S0L2G1	S0L2-G1	4	stamford-avk-china/1082	"| Number of Poles | 4"	24	0	—	—	—	
+alternator:S0L2M1	S0L2-M1	4	stamford-avk-china/1080	"| Number of Poles | 4"	24	0	—	—	—	
+alternator:S0L2P1	S0L2-P1	4	stamford-avk-china/1077	"| Number of Poles | 4"	24	0	—	—	—	
+alternator:S1L2J	S1L2-J	4	stamford-avk-china/1055	"| Number of Poles | 4"	42	18	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	
+alternator:S1L2J1	S1L2-J1	4	stamford-avk-china/1083	"| Number of Poles | 4"	4	0	—	—	—	
+alternator:S1L2K1	S1L2-K1	4	stamford-avk-china/1076	"| Number of Poles | 4"	24	0	—	—	—	
+alternator:S1L2N1	S1L2-N1	4	stamford-avk-china/1078	"| Number of Poles | 4"	24	0	—	—	—	
+alternator:S1L2R1	S1L2-R1	4	gfe-power/1040	"| Number of Poles | 4"	4	0	—	—	—	
+alternator:S1L2Y	S1L2-Y	4	stamford-avk-china/1051	"| Number of Poles | 4"	38	14	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 380V 60Hz/1800rpm"	
+alternator:S1L2Y1	S1L2-Y1	4	stamford-avk-china/1075	"| Number of Poles | 4"	12	0	—	—	—	
+alternator:S4L1DC	S4L1D-C	4	stamford-avk-china/2001	"4 POLE Three Phase"	45	45	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:S4L1DC41	S4L1D-C41	4	stamford-avk-china/1019	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S4L1DD	S4L1D-D	4	stamford-avk-china/2001	"4 POLE Three Phase"	40	40	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:S4L1DD41	S4L1D-D41	4	gfe-power/1030	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S4L1DE	S4L1D-E	4	stamford-avk-china/2001	"4 POLE Three Phase"	45	45	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:S4L1DE41	S4L1D-E41	4	stamford-avk-china/1017	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S4L1DF	S4L1D-F	4	stamford-avk-china/2001	"4 POLE Three Phase"	45	45	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:S4L1DF41	S4L1D-F41	4	gfe-power/1008	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S4L1DG	S4L1D-G	4	stamford-avk-china/2001	"4 POLE Three Phase"	40	40	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	
+alternator:S4L1DG4	S4L1D-G4	4	stamford-avk-china/1020	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S4L1DG41	S4L1D-G41	4	stamford-avk-china/1084	"| Number of Poles | 4"	16	0	—	—	—	
+alternator:S4L1SC	S4L1S-C	4	stamford-avk-china/2001	"4 POLE Three Phase"	65	65	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:S4L1SD	S4L1S.D	4	stamford-avk-china/2001	"4 POLE Three Phase"	60	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:S4L1SD4	S4L1S-D4	4	stamford-avk-china/1087	"| Number of Poles | 4"	16	0	—	—	—	
+alternator:S4L1SE4	S4L1S-E4	4	stamford-avk-china/1034	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S4L1SF4	S4L1S-F4	4	stamford-avk-china/1074	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1DC	S5L1D-C	4	stamford-avk-china/2001	"4 POLE Three Phase"	45	45	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 415V 50Hz/1500rpm"	
+alternator:S5L1DC4	S5L1D-C4	4	stamford-avk-china/1036	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1DD4	S5L1D-D4	4	stamford-avk-china/1037	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1DE	S5L1D-E	4	stamford-avk-china/2001	"4 POLE Three Phase"	45	45	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 415V 50Hz/1500rpm"	
+alternator:S5L1DE4	S5L1D-E4	4	gfe-power/1021	"| Number of Poles | 4"	33	0	—	—	—	
+alternator:S5L1DF	S5L1D-F	4	stamford-avk-china/2001	"4 POLE Three Phase"	35	35	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:S5L1DF4	S5L1D-F4	4	stamford-avk-china/1039	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1DG4	S5L1D-G4	4	stamford-avk-china/1035	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1DH	S5L1D-H	4	stamford-avk-china/2001	"4 POLE Three Phase"	20	20	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 60Hz/1800rpm"	
+alternator:S5L1DH4	S5L1D-H4	4	stamford-avk-china/1018	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1SE4	S5L1S.E4	4	stamford-avk-china/1072	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S5L1SF4	S5L1S.F4	4	stamford-avk-china/1073	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S6L1DC4	S6L1D-C4	4	stamford-avk-china/1021	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S6L1DD4	S6L1D-D4	4	stamford-avk-china/1022	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S6L1DE4	S6L1D-E4	4	stamford-avk-china/1023	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S6L1DF4	S6L1D-F4	4	stamford-avk-china/1024	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S6L1DG	S6L1DG	4	stamford-avk-china/2001	"4 POLE Three Phase"	60	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 440V 50Hz/1500rpm"	
+alternator:S6L1DG4	S6L1D-G4	4	stamford-avk-china/1025	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S6L1DH4	S6L1D-H4	4	stamford-avk-china/1026	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DC4	S7L1D-C4	4	stamford-avk-china/1027	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DD4	S7L1D-D4	4	stamford-avk-china/1028	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DE4	S7L1D-E4	4	stamford-avk-china/1029	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DF4	S7L1D-F4	4	stamford-avk-china/1030	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DG4	S7L1D-G4	4	stamford-avk-china/1031	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DH4	S7L1D-H4	4	stamford-avk-china/1032	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:S7L1DJ4	S7L1D-J4	4	stamford-avk-china/1058	"| Number of Poles | 4"	32	0	—	—	—	
+alternator:TAL040B	TAL040B	4	leroy-somer-fuzhou/1015	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1015	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL040C	TAL040C	4	leroy-somer-fuzhou/1015	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1015	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL040D	TAL040D	4	leroy-somer-fuzhou/1015	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1015	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL040F	TAL040F	4	leroy-somer-fuzhou/1015	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1015	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL042A	TAL042A	4	leroy-somer-fuzhou/1016	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1016	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL042C	TAL042C	4	leroy-somer-fuzhou/1016	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1016	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL042D	TAL042D	4	leroy-somer-fuzhou/1016	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1016	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL042F	TAL042F	4	leroy-somer-fuzhou/1016	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1016	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL042G	TAL042G	4	leroy-somer-fuzhou/1016	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1016	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL042H	TAL042H	4	leroy-somer-fuzhou/1016	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1016	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044A	TAL044A	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044B	TAL044B	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044D	TAL044D	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044H	TAL044H	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044J	TAL044J	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044L	TAL044L	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL044M	TAL044M	4	leroy-somer-fuzhou/1017	"Low Voltage Alternator - 4 poles"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1017	"Ratings 50 Hz - 1 500 R.P.M." ; "Ratings 60 Hz - 1 800 R.P.M."	
+alternator:TAL046C	TAL046C	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1018	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+alternator:TAL046D	TAL046D	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1018	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+alternator:TAL046E	TAL046E	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1018	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+alternator:TAL046F	TAL046F	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1018	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+alternator:TAL046G	TAL046G	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1018	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+alternator:TAL046H	TAL046H	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1018	"| Ratings 50 Hz - 1500 R.P.M.- 6 | & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- 6 | & 12-wire"	
+alternator:TAL0473A	TAL0473A	4	leroy-somer-fuzhou/1019	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1019	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:TAL0473B	TAL0473B	4	leroy-somer-fuzhou/1019	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1019	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:TAL0473C	TAL0473C	4	leroy-somer-fuzhou/1019	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1019	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:TAL0473E	TAL0473E	4	leroy-somer-fuzhou/1019	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1019	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:TAL0473F	TAL0473F	4	leroy-somer-fuzhou/1019	"Low Voltage Alternator - 4 poles"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1019	"| Ratings 50 Hz - | 1 500 R.P.M." ; "| Ratings 60 Hz - | 1 800 R.P.M."	
+alternator:TAL047A	TAL047A	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. | - 6 & | 12-wire"	
+alternator:TAL047B	TAL047B	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. | - 6 & | 12-wire"	
+alternator:TAL047C	TAL047C	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. | - 6 & | 12-wire"	
+alternator:TAL047E	TAL047E	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. | - 6 & | 12-wire"	
+alternator:TAL047F	TAL047F	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. | - 6 & | 12-wire"	
+alternator:TAL049B	TAL049B	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1020	"| Ratings 60 Hz - 1800 R.P.M. - 6 | & 12-wire" ; "Ratings 50 Hz - 1 500 R.P.M."	
+alternator:TAL049C	TAL049C	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1020	"| Ratings 60 Hz - 1800 R.P.M. - 6 | & 12-wire" ; "Ratings 50 Hz - 1 500 R.P.M."	
+alternator:TAL049D	TAL049D	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1020	"| Ratings 60 Hz - 1800 R.P.M. - 6 | & 12-wire" ; "Ratings 50 Hz - 1 500 R.P.M."	
+alternator:TAL049E	TAL049E	4	gfe-power/1025	"Low Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	gfe-power/1025, leroy-somer-fuzhou/1020	"| Ratings 60 Hz - 1800 R.P.M. - 6 | & 12-wire" ; "Ratings 50 Hz - 1 500 R.P.M."	
+alternator:TALA40C	TAL A40 C	4	leroy-somer-fuzhou/1001	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1001	"Ratings 50 Hz - 1500 R.P.M. 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. 12-wire"	
+alternator:TALA40D	TAL-A40-D	4	leroy-somer-fuzhou/1001	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1001	"Ratings 50 Hz - 1500 R.P.M. 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. 12-wire"	
+alternator:TALA40E	TAL A40 E	4	leroy-somer-fuzhou/1001	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1001	"Ratings 50 Hz - 1500 R.P.M. 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. 12-wire"	
+alternator:TALA40F	TAL-A40-F	4	leroy-somer-fuzhou/1001	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1001	"Ratings 50 Hz - 1500 R.P.M. 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. 12-wire"	
+alternator:TALA40G	TAL-A40-G	4	leroy-somer-fuzhou/1001	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1001	"Ratings 50 Hz - 1500 R.P.M. 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. 12-wire"	
+alternator:TALA42C	TAL-A42-C	4	leroy-somer-fuzhou/1002	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1002	"| Ratings 50 Hz | - | 1500 R.P.M. - 6 & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA42E	TAL-A42-E	4	leroy-somer-fuzhou/1002	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1002	"| Ratings 50 Hz | - | 1500 R.P.M. - 6 & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA42F	TAL-A42-F	4	leroy-somer-fuzhou/1002	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1002	"| Ratings 50 Hz | - | 1500 R.P.M. - 6 & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA42G	TAL-A42-G	4	leroy-somer-fuzhou/1002	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1002	"| Ratings 50 Hz | - | 1500 R.P.M. - 6 & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA42H	TAL-A42-H	4	leroy-somer-fuzhou/1002	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1002	"| Ratings 50 Hz | - | 1500 R.P.M. - 6 & 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA44C	TAL-A44-C	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. - 6 & 12-wire"	
+alternator:TALA44D	TAL-A44-D	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	36	36	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire" ; "Ratings 60 Hz - 1800 R.P.M. - 6 & 12-wire"	
+alternator:TALA44E	TAL-A44-E	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	16	16	50Hz→1500	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire"	
+alternator:TALA44H	TAL-A44-H	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	16	16	50Hz→1500	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire"	
+alternator:TALA44J	TAL-A44-J	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	16	16	50Hz→1500	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire"	
+alternator:TALA44K	TAL-A44-K	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	16	16	50Hz→1500	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire"	
+alternator:TALA44L	TAL-A44-L	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	20	20	50Hz→1500	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire"	
+alternator:TALA44M	TAL-A44-M	4	leroy-somer-fuzhou/1003	"| Low | Voltage | Alternators - 4 pole"	20	20	50Hz→1500	leroy-somer-fuzhou/1003	"Ratings 50 Hz - 1500 R.P.M. - 6 & 12-wire"	
+alternator:TALA46C	TAL-A46-C	4	leroy-somer-fuzhou/1004	"| Low | Voltage | Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1004	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+alternator:TALA46D	TAL-A46-D	4	leroy-somer-fuzhou/1004	"| Low | Voltage | Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1004	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+alternator:TALA46E	TAL-A46-E	4	leroy-somer-fuzhou/1004	"| Low | Voltage | Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1004	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+alternator:TALA46F	TAL-A46-F	4	leroy-somer-fuzhou/1004	"| Low | Voltage | Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1004	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+alternator:TALA46G	TAL-A46-G	4	leroy-somer-fuzhou/1004	"| Low | Voltage | Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1004	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+alternator:TALA46H	TAL-A46-H	4	leroy-somer-fuzhou/1004	"| Low | Voltage | Alternators - 4 pole"	40	40	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1004	"| Ratings 50 Hz - 1500 R.P.M.- | 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M.- | 6 & | 12-wire"	
+alternator:TALA473A	TAL-A473-A	4	leroy-somer-fuzhou/1005	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1005	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:TALA473B	TAL-A473-B	4	leroy-somer-fuzhou/1005	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1005	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:TALA473C	TAL-A473-C	4	leroy-somer-fuzhou/1005	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1005	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:TALA473D	TAL-A473-D	4	leroy-somer-fuzhou/1005	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1005	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:TALA473E	TAL-A473-E	4	leroy-somer-fuzhou/1005	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1005	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:TALA473F	TAL-A473-F	4	leroy-somer-fuzhou/1005	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1005	"Ratings 50 Hz - 1500 R.P.M." ; "Ratings 60 Hz - 1800 R.P.M."	
+alternator:TALA49B	TAL-A49-B	4	leroy-somer-fuzhou/1006	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1006	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA49C	TAL-A49-C	4	leroy-somer-fuzhou/1006	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1006	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA49D	TAL-A49-D	4	leroy-somer-fuzhou/1006	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1006	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:TALA49E	TAL-A49-E	4	leroy-somer-fuzhou/1006	"| Low | Voltage Alternators - 4 pole"	32	32	50Hz→1500, 60Hz→1800	leroy-somer-fuzhou/1006	"| Ratings 50 Hz - 1500 R.P.M. | - 6 & | 12-wire" ; "| Ratings 60 Hz - 1800 R.P.M. - 6 & | 12-wire"	
+alternator:UCDI274J	UCDI274J	4	stamford-avk-china/2001	"4 POLE Three Phase"	78	50	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	
+alternator:UCDI274K	UCDI274K	4	stamford-avk-china/2001	"4 POLE Three Phase"	68	40	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	
+alternator:UCI224C	UCI22 4C	4	stamford-avk-china/2001	"4 POLE Three Phase"	60	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 660V-690V 50Hz/1500rpm"	
+alternator:UCI224D	UCI22 4D	4	stamford-avk-china/2001	"4 POLE Three Phase"	92	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:UCI224E	UCI224E	4	stamford-avk-china/2001	"4 POLE Three Phase"	87	55	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:UCI224F	UCI 224F	4	stamford-avk-china/2001	"4 POLE Three Phase"	72	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 660V-690V 50Hz/1500rpm"	có (cùng tập dòng)
+alternator:UCI224G	UCI224G	4	stamford-avk-china/2001	"4 POLE Three Phase"	47	15	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 440V 50Hz/1500rpm" ; "Star 660V-690V 50Hz/1500rpm"	
+alternator:UCI274C	UCI274C	4	stamford-avk-china/2001	"4 POLE Three Phase"	43	15	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 460V 60Hz/1800rpm"	
+alternator:UCI274D	UCI274D	4	stamford-avk-china/2001	"4 POLE Three Phase"	32	20	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 416V 60Hz/1800rpm"	
+alternator:UCI274E	UCI274E	4	stamford-avk-china/2001	"4 POLE Three Phase"	53	25	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 416V 60Hz/1800rpm"	
+alternator:UCI274F	UCI274F	4	stamford-avk-china/2001	"4 POLE Three Phase"	63	35	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 380V 60Hz/1800rpm"	
+alternator:UCI274G	UCI 274G	4	stamford-avk-china/2001	"4 POLE Three Phase"	78	50	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 660V-690V 50Hz/1500rpm" ; "Star 380V 50Hz/1500rpm"	
+alternator:UCI274H	UCI274H	4	stamford-avk-china/2001	"4 POLE Three Phase"	88	60	50Hz→1500, 60Hz→1800	stamford-avk-china/2001	"Star 380V 50Hz/1500rpm" ; "Star 400V 50Hz/1500rpm"	có (cùng tập dòng)
