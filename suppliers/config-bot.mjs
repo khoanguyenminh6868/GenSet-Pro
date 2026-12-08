@@ -3156,10 +3156,16 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   }
   const low = opts.hsmtText ? lowestCtlMd([...withSheet], facts, opts.suppliers || [], opts.hsmtText, kinds) : "";
   if (low) out.push("", low);
+  // Cấu hình ghép (cờ GENBID_COMPOSED, prep truyền opts.compose): từ mọi dòng ứng viên (`all`, không chỉ 30 dòng hiện).
+  const composed = opts.compose ? composeConfigs({ rows: all, top, facts, suppliers: opts.suppliers || [], ctlRows: opts.hsmtText ? lowestCtlRows([...withSheet], facts, opts.suppliers || [], opts.hsmtText, kinds) : null, ...opts.compose }) : null;
+  if (composed?.configs.length) {
+    out.push("", composedMd(composed));
+    for (const c of composed.configs) for (const s of c.suppliers) shown.add(s.supplierId);
+  }
   out.push("", controllersMd(cat.controllers || [], shown, withSheet));
   // The controller functions the HSMT names × the datasheets above (ctl-lookup.md), when prep gives the HSMT.
   const ctlLookup = opts.hsmtText ? ctlLookupMd(ctls, (m) => factsFor(facts, "controller", m), opts.hsmtText) : "";
-  return { md: out.join("\n"), ctlMd: ctlOut.join("\n"), shown, top, ctlLookup };
+  return { md: out.join("\n"), ctlMd: ctlOut.join("\n"), shown, top, ctlLookup, ...(composed ? { composed } : {}) };
 }
 // The communication functions the HSMT asks of the controller, read by code from its technical part (one name per function
 // of CM.SUBS: "4G", "Ethernet", "RS485"...): lines that name one and speak of communication / remote / a port.
@@ -3179,8 +3185,25 @@ export function ctlKindNeed(hsmtText) {
   return /h[òo][àa]?\s+đ[ồo]ng\s+b[ộo]|ch[ạa]y\s+song\s+song|h[òo][àa]\s+l[ưu][ớo]i/i.test(tech) ? "sync" : CM.needsAmf(tech, { head: String(hsmtText || "").slice(0, 3000) }) ? "amf" : null;
 }
 export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
+  const L = lowestCtlRows(models, facts, suppliers, hsmtText, kinds);
+  if (!L) return "";
+  const { names, need, byMake } = L;
+  const out = ["## Bộ điều khiển thấp nhất đủ yêu cầu theo code (mỗi hãng)", "",
+    `Code chấm mỗi bộ điều khiển có datasheet ở trên CÙNG mô-đun truyền thông tốt nhất của nó (4G / Internet / Ethernet lấy từ mô-đun được tính, như luật mô-đun) trên các chức năng truyền thông HSMT nêu: ${names.join(", ")}${need ? `; chỉ loại ${CM.KIND_VI[need]} vì HSMT đòi` : ""}. "← thấp nhất đủ" là bộ bậc thấp nhất (bậc suy từ tên model) trong các bộ đạt nhiều nhất của hãng. Chỉ là chỉ dẫn: vẫn chấm mọi yêu cầu bộ điều khiển trên datasheet.`, ""];
+  for (const [make, { rows, pick }] of byMake) {
+    const step = (r) => (r.step == null ? Infinity : r.step);
+    out.push(`### ${make}`);
+    for (const r of [...rows].sort((a, b) => step(a) - step(b) || b.met - a.met)) {
+      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
+    }
+    out.push("");
+  }
+  return out.join("\n");
+}
+// The rows of lowestCtlMd: { names, need, byMake: Map(make → { rows, pick }) } or null (no function named, no datasheet).
+export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
   const names = hsmtCommNames(hsmtText);
-  if (!names.length || !models.length) return "";
+  if (!names.length || !models.length) return null;
   const need = ctlKindNeed(hsmtText);
   const modFacts = CM.moduleFacts(suppliers), byMake = new Map();
   for (const m of models) {
@@ -3194,19 +3217,13 @@ export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
     if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlStep(sheet), ...bp });
     byMake.set(make, rows);
   }
-  if (!byMake.size) return "";
-  const out = ["## Bộ điều khiển thấp nhất đủ yêu cầu theo code (mỗi hãng)", "",
-    `Code chấm mỗi bộ điều khiển có datasheet ở trên CÙNG mô-đun truyền thông tốt nhất của nó (4G / Internet / Ethernet lấy từ mô-đun được tính, như luật mô-đun) trên các chức năng truyền thông HSMT nêu: ${names.join(", ")}${need ? `; chỉ loại ${CM.KIND_VI[need]} vì HSMT đòi` : ""}. "← thấp nhất đủ" là bộ bậc thấp nhất (bậc suy từ tên model) trong các bộ đạt nhiều nhất của hãng. Chỉ là chỉ dẫn: vẫn chấm mọi yêu cầu bộ điều khiển trên datasheet.`, ""];
+  if (!byMake.size) return null;
+  const out = new Map();
   for (const [make, rows] of byMake) {
     const best = Math.max(...rows.map((r) => r.met)), step = (r) => (r.step == null ? Infinity : r.step);
-    const pick = rows.filter((r) => r.met === best).sort((a, b) => step(a) - step(b))[0];
-    out.push(`### ${make}`);
-    for (const r of rows.sort((a, b) => step(a) - step(b) || b.met - a.met)) {
-      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
-    }
-    out.push("");
+    out.set(make, { rows, pick: rows.filter((r) => r.met === best).sort((a, b) => step(a) - step(b))[0] });
   }
-  return out.join("\n");
+  return { names, need, byMake: out };
 }
 // Bộ điều khiển (Khoa, 2026-11-01): the controllers each supplier offers, with the line of its page or genset row that
 // names it; a configuration's controller and its "Bộ điều khiển" check quote one of these lines.
@@ -3449,8 +3466,14 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const blocked = blockedRows(use, await rowOkOf(readAll), local ? null : await rowFlagsOf(read));
   // Đầu phát theo datasheet hãng (dau-phat-hang B): what the HSMT asks of the alternator, from the analysis' lines here (check
   // reads it again from the agent's requirements), and the models of the makers' sheets that meet it.
-  const altMakers = makerAltOn() ? makerAltsOf(use, (a?.technicalSpecs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) })), { cap, hsmtText: text }) : null;
-  const { md, ctlMd, shown, top, ctlLookup } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}) });
+  // Gói nhiều cỡ (soát #1362 L1): dòng công suất của Phân tích là của MỌI cỡ (IB2600592684: "Tổ 500kVA" và "Tổ 30kVA"), altNeedOf lấy số lớn
+  // nhất → cỡ 30 kVA đòi đầu phát ≥ 500 kVA. Mức kVA của lượt nhiều cỡ chỉ lấy từ `cap` của cỡ đó.
+  const altMakers = makerAltOn() ? makerAltsOf(use, altReqsOf(a?.technicalSpecs, multi), { cap, hsmtText: text }) : null;
+  // Cấu hình ghép (cờ GENBID_COMPOSED, mặc định tắt): cần mức đầu phát HSMT (altMakers.need), định mức tờ hãng của mọi NCC (kiểm C).
+  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], RT: sourceRatings(use), engineUses: new Map((full.engines || []).map((e) => [e.key, e.uses || []])) } : null;
+  const { md, ctlMd, shown, top, ctlLookup, composed } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}), ...(compose ? { compose } : {}) });
+  fs.rmSync(path.join(dir, "composed.json"), { force: true });
+  if (composed?.configs.length) fs.writeFileSync(path.join(dir, "composed.json"), JSON.stringify(composed.configs.map(({ composedWhy, ...c }) => c), null, 1), "utf8");
   // What earlier runs searched on the internet and did not find, for the models of this run (web-memo.mjs, Khoa 2026-11-12).
   const runList = runModels(top), negMd = MEMO.negativesMd(MEMO.loadNeg(memoDir), runList, today, { origin, hsmtText: text });
   // catalog.md whole for the code and grep; parts under the Read limit for the agent (writeForRead, read-order.json).
@@ -3533,7 +3556,8 @@ HSMT đòi THƯƠNG HIỆU ${GROUP_NAME[origin]}, không nói nơi sản xuất 
   ].filter((l) => l !== null).join("\n"));
   // What the agent reads, in order, each file whole (agentInput): no file over the Read limit, none read twice.
   fs.writeFileSync(path.join(dir, "read-order.json"), JSON.stringify([...inputFiles, ...catFiles, ...lookFiles]), "utf8");
-  fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "config-prompt.md"), "utf8") + formulasMd(), "utf8");
+  // Cấu hình ghép (cờ GENBID_COMPOSED): lời dặn chỉ có khi lượt có cấu hình ghép (soát #1362 L3: cờ tắt thì prompt.md y main).
+  fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "config-prompt.md"), "utf8") + (composed?.configs.length ? COMPOSED_PROMPT : "") + formulasMd(), "utf8");
   return { cap, size: multi?.size || null, origin, makerAlts: altMakers?.list.map((m) => m.model) || [], originAuto: auto ? { from: asked, origin: auto.origin, quote: auto.quote, ...(GROUP_ORIGIN.has(auto.origin) && !partsOnly ? { basis: brand ? "brand" : "origin" } : {}) } : null, reqHash, reused: !!reuse, candidates: top.length, engines: cat.engines.length, alternators: cat.alternators.length };
 }
 
@@ -3763,9 +3787,12 @@ const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
 // ctlStd: Map khoá BĐK (CAT.keyOf) → fields của doc bản chuẩn BĐK (việc C, ctl-req.mjs). null (mặc định) = không chấm theo bản
 // chuẩn, y như trước. Nguồn bản chuẩn cho lượt bot là bước sau (đặc tả ctl-hsmt-de-xuat mục 3.2.3); hiện chỉ test / đo truyền.
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null, ctlStd = null }) {
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null, ctlStd = null, composed = undefined }) {
   suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
+  // Cấu hình ghép của lượt (composed.json, checkDir): bộ phận và NCC đặt lại theo code; agent không tự tạo cấu hình ghép.
+  // Không truyền (keepFound, restoreWeb chạy lại kết quả đã lưu): giữ nguyên.
+  if (composed !== undefined) restoreComposed(result, composed, problems);
   const sup = new Map(suppliers.map((s) => [s.id, s]));
   // Một lá check BĐK (phần của nhóm hoặc check đơn) chấm theo doc bản chuẩn của BĐK cấu hình (khoá đúng model, không lấy đời khác).
   // Kết quả của code thay câu trả lời agent (giữ ở codeWas, commRestore trả lại ở lần check sau); null = giữ nguyên.
@@ -4270,7 +4297,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // IB2600603983 00:43Z: two copies pushed out Baudouin 6M33G825/5 + DSE7420 MKII). Copies that meet as many communication
   // parts as the main one go first, `weaker` ones after; one with no place is named on its configuration (`offerNote`).
   // One controller under two names (DSE7320 on a supplier's line, DSE7320 MKII on the maker's sheet) is the same one.
-  const twinBases = (result.configs || []).filter((c) => !c.ctlTwin);
+  // Cấu hình ghép (goi-y-8-cau-hinh PR 1): không sinh bản sao, không chiếm chỗ của 8 cấu hình agent (PR 2 gộp một danh sách).
+  const composedList = (result.configs || []).filter((c) => c.composed);
+  const twinBases = (result.configs || []).filter((c) => !c.ctlTwin && !c.composed);
   const ctlKeysOf = (m) => new Set([CAT.keyOf(m || ""), ...factsFor(facts, "controller", m || "").map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
   const twinPairs = twinBases.map((c) => {
     markOfferedMain(c);
@@ -4289,7 +4318,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     else delete p.c.controller.offerNote;
   }
   result.configs = twinPairs.flatMap((p) => (twinKept.has(p) ? [p.c, p.t] : [p.c]));
-  result.configs = result.configs.slice(0, MAX_CONFIGS);
+  result.configs = [...result.configs.slice(0, MAX_CONFIGS), ...composedList];
   for (const c of result.configs) for (const s of c.suppliers || []) if (s.why) s.why = plainWhy(s.why);
   copyModelChecks(result.configs, sourceText);
   // Kiểm tra tổ hợp (2026-11-10): what the HSMT says about site, overload, load step and load types, read once.
@@ -4671,7 +4700,7 @@ export function noteDropped(given, result, problems = []) {
   }
   result.notes = [...(result.notes || []), ...gone.map((g) => `Code đã bỏ cấu hình ${g.name} agent đề xuất: ${why(g)}.`)];
 }
-function checkDir(dir, suppliers, added = [], origin) {
+export function checkDir(dir, suppliers, added = [], origin) {
   const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
   const result = JSON.parse(fs.readFileSync(path.join(dir, "result.json"), "utf8"));
   // result.json is the agent's own answer: `byCode` is the code's flag, never the agent's (see check()).
@@ -4693,7 +4722,9 @@ function checkDir(dir, suppliers, added = [], origin) {
   }
   // Bản chuẩn BĐK của lượt (prep ghi ctl-std.json khi cờ GENBID_STD_CTL bật và cổng cho dùng; việc C bước 2): không tệp = như main.
   const ctlStd = SC.readRunFile(dir);
-  const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, ...(ctlStd ? { ctlStd } : {}) });
+  // Cấu hình ghép của lượt (prep ghi composed.json khi cờ GENBID_COMPOSED bật): không tệp = agent không được viết cấu hình ghép.
+  const cp = path.join(dir, "composed.json"), composed = fs.existsSync(cp) ? JSON.parse(fs.readFileSync(cp, "utf8")) : null;
+  const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, composed, ...(ctlStd ? { ctlStd } : {}) });
   out.ctlStd = ctlStd;
   rankConfigs(out.result);
   noteDropped(given, out.result, out.problems);
@@ -5625,6 +5656,176 @@ export function makerAltsOf(suppliers, reqs, { cap = null, hsmtText = "", source
   const need = altNeedOf(reqs, { cap, hsmtText }), list = makerAlts(makers, sourceRatings(makers, sourcesDir), need, { sourcesDir });
   return { need, list, md: makerAltMd(list, need) };
 }
+// ---------- Cấu hình ghép dựng ở prep (goi-y-8-cau-hinh, Khoa duyệt 08/12/2026; PR 1) ----------
+// Cờ GENBID_COMPOSED ("1" bật; mặc định TẮT tới khi check / rankConfigs gộp một danh sách 8 ở PR 2).
+export const composedOn = () => process.env.GENBID_COMPOSED === "1";
+// An alternator against its maker's sheet (kiểm C): "ok" / "below" at the continuous column of the HSMT's voltage and
+// frequency (the site's derating when the HSMT gives one and the maker's sources have the factor), "unknown" with no sheet.
+export function altFit(RT, need, model, sourcesDir) {
+  const col = need?.kva && model ? contKva(ratingsFor(RT.alt, model), need) : null;
+  if (!col) return { state: "unknown" };
+  const dr = need.site && col.top ? makerDerate(col.top, need.site, sourcesDir) : null;
+  const max = dr?.f ? col.max * dr.f : col.max;
+  // "ok" proves it meets: only at a voltage the HSMT names (soát #1362 L4: HCI634G "800 kVA" at 440 / 660 V for an HSMT of 380 / 400 V).
+  // contKva falls back to every voltage of the sheet when none is the HSMT's: right for "below" (makerAltFix), not for "ok".
+  const atHsmtV = !need.volts?.length || col.volts.some((v) => need.volts.includes(v));
+  const state = max < need.kva - 0.5 ? "below" : atHsmtV ? "ok" : "unknown";
+  return { state, col, max: Number(max.toFixed(1)), ...(dr?.f ? { derate: dr.f } : {}) };
+}
+// How many to build (câu 7, Khoa 08/12/2026 "động"): the configurations a supplier offers whole that may have no "không đạt",
+// estimated before the agent as the distinct engines of the 30 rows that pass every rule of candidates and whose row names an
+// alternator its maker's sheet does not prove below the kVA. ≥ 8 → 2; fewer → up to 8 in all, at least 2.
+export function composedCount(top, fit, max = MAX_CONFIGS) {
+  const whole = new Set((top || []).filter((r) => !r.ruled?.length && r.score >= 0 && r.a?.model && fit(r.a.model).state !== "below").map((r) => r.e.key));
+  return { whole: whole.size, count: whole.size >= max ? 2 : Math.min(max, Math.max(2, max - whole.size)) };
+}
+// The composed configurations (mục 3b của đặc tả): one engine each, an engine only with power evidence — a row of a supplier of
+// this run that passes every rule of candidates (`ruled` empty: band 100–140 % of the size by rowPower, frequency, fuel, made,
+// cylinders / displacement / compression by the majority, phase, ESP "^"…), the per-make ceiling, in the order of candidates' rows.
+// Alternator: one a supplier offers on a row of that engine whose maker's sheet shows it meets (altFit "ok"); else the first of
+// the makers' list (makerAlts, already filtered on the HSMT). Controller: the lowest that meets every communication function
+// the HSMT names (lowestCtlRows) that a supplier with a row of the engine offers, else the lowest such of the makers' sheets.
+// Nothing is guessed: no sheet → no "ok"; no controller meeting every function → none (the agent may leave it open).
+// suppliers: up to 3 with a row of the engine (the one offering the alternator / controller first). Checks empty: the agent checks.
+// `engineUses`: Map engine key → every row of it in the whole catalog (all suppliers), from prep.
+const squashAlt = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, "");
+export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, need = null, makerList = [], ctlRows = null, facts = new Map(), suppliers = [], sourcesDir, max = MAX_CONFIGS, engineUses = null } = {}) {
+  const sup = new Map(suppliers.map((s) => [s.id, s])), fit = (m) => altFit(RT, need, m, sourcesDir);
+  const { whole, count } = composedCount(top, fit, max);
+  const ok = rows.filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.u?.line);
+  const byEngine = new Map();
+  for (const r of ok) { if (!byEngine.has(r.e.key)) byEngine.set(r.e.key, []); byEngine.get(r.e.key).push(r); }
+  // Alternators suppliers offer on the rows of this run that their maker's sheet proves meet: one per model (its first row), the
+  // smallest proven kVA first, then the rows' order.
+  const altPool = [], seenAlt = new Set();
+  for (const r of ok) {
+    const k = r.a?.model ? CAT.keyOf(r.a.model) : "";
+    if (!k || seenAlt.has(k)) continue;
+    seenAlt.add(k);
+    const f = fit(r.a.model);
+    if (f.state === "ok") altPool.push({ key: k, r, f, i: altPool.length });
+  }
+  altPool.sort((a, b) => a.f.max - b.f.max || a.i - b.i);
+  // The controllers meeting every function, lowest step first.
+  const step = (r) => (r.step == null ? Infinity : r.step);
+  const full = ctlRows ? [...ctlRows.byMake.entries()].flatMap(([make, { rows: rr }]) => rr.filter((r) => r.met === r.total).map((r) => ({ ...r, make }))).sort((a, b) => step(a) - step(b) || cmpStr(a.model, b.model)) : [];
+  const makerCtl = (m) => factsFor(facts, "controller", m).find((f) => sup.get(f.supplierId)?.role === "controller_maker");
+  const perMake = new Map(), out = [];
+  for (const [key, rs] of byEngine) {
+    if (out.length >= count) break;
+    const e = rs[0].e, mk = String(e.make || "").split("/")[0].trim().toLowerCase();
+    // The per-make ceiling of rankConfigs (câu 6: one rule for every configuration): 2, Perkins / Volvo / Cummins / Mitsubishi 1, Baudouin 3.
+    if (mk && (perMake.get(mk) || 0) >= perMakeConfigs(mk)) continue;
+    const ids = [...new Set(rs.map((r) => r.u.supplierId))];
+    // Alternator (Q1(a), điều phối 08/12/2026 soát #1362 L2): an alternator on a row of THIS engine makes a configuration a supplier
+    // already sells whole (the supplier branch), not a composed one: never taken. An alternator another supplier offers on a row of
+    // another engine, whose maker's sheet proves it meets (altFit "ok"), the closest above the kVA first; else the makers' sheets;
+    // none → the next engine.
+    // Every row of the engine in the whole catalog counts, a row ruled out or of a supplier outside the run's origin group too: a supplier
+    // sells that pair, so "chưa NCC nào chào trọn bộ" would be false (đo lại soát #1362: 7 / 49 ca như vậy khi chỉ xét dòng của lượt).
+    const onEngineRows = new Set(rs.filter((r) => r.a?.model).map((r) => CAT.keyOf(r.a.model)));
+    // A one-model sheet (u.lines.rows: "GenSet Model DPK-DC-550 … DPC354D/ S5L1D-D4/ HCI544D…", soát lần 2 #1362 L2b) counts as its row.
+    const allRows = (engineUses?.get(key) || []).map((u) => squashAlt([u.line, u.other, ...(u.lines?.rows || [])].join(" ")));
+    const onAnyRow = (model) => onEngineRows.has(CAT.keyOf(model)) || allRows.some((t) => t.includes(squashAlt(model)));
+    let alternator = null, altBy = null, altWhy = "";
+    const offeredAlt = altPool.filter((p) => !onAnyRow(p.r.a.model))[0];
+    const belowAlt = rs.find((r) => r.a?.model && fit(r.a.model).state === "below");
+    const maker = makerList.find((m) => !onAnyRow(m.model));
+    if (offeredAlt) {
+      const r = offeredAlt.r, f = offeredAlt.f;
+      alternator = { model: r.a.model, ...(r.a.make ? { make: r.a.make } : {}), src: { kind: "catalog", supplierId: r.u.supplierId, n: r.u.n, line: r.u.line } };
+      altBy = r.u.supplierId; altWhy = `NCC ${altBy} chào trên dòng động cơ ${r.e.model} (không phải dòng của ${e.model}); tờ hãng: ${fmt(f.max)} kVA ở cột ${f.col.label} ≥ ${fmt(need.kva)} kVA`;
+    } else if (maker) {
+      const m = maker;
+      alternator = { model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, kva: m.kva, rating: m.label, options: m.options };
+      altWhy = `theo datasheet hãng ${m.make}, NCC chưa chào${belowAlt ? ` (NCC chào ${belowAlt.a.model}: tờ hãng ${fmt(fit(belowAlt.a.model).max)} kVA < ${fmt(need.kva)} kVA)` : ""}`;
+    }
+    if (!alternator) continue;
+    // Controller.
+    let controller = null, ctlBy = null, ctlWhy = "";
+    for (const c of full) {
+      const id = ids.find((x) => (sup.get(x)?.controllers || []).some((y) => y.model && CM.ctlKey(y.model) === CM.ctlKey(c.model)));
+      if (!id) continue;
+      const o = sup.get(id).controllers.find((y) => y.model && CM.ctlKey(y.model) === CM.ctlKey(c.model));
+      controller = { model: o.model, make: c.make, src: { kind: "controller", supplierId: id, ...(o.src?.length ? { n: o.src[0] } : {}), line: o.line } };
+      ctlBy = id; ctlWhy = `NCC ${id} chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu`;
+      break;
+    }
+    if (!controller) for (const c of full) {
+      const f = makerCtl(c.model);
+      if (!f) continue;
+      controller = { model: c.model, make: c.make, src: { kind: "maker", supplierId: f.supplierId, n: f.n } };
+      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu`;
+      break;
+    }
+    // Suppliers: the one offering the alternator / controller first, then the rows' order; up to 3.
+    // Only suppliers with a row of this engine (check reads each one's row); the alternator's supplier is named in its `why` otherwise.
+    const order = [...new Set([ids.includes(altBy) ? altBy : null, ctlBy, ...ids].filter(Boolean))].slice(0, 3);
+    const supList = order.map((id) => { const r = rs.find((x) => x.u.supplierId === id); return { supplierId: id, n: r.u.n, line: r.u.line, why: `Có dòng động cơ ${e.model}${id === altBy ? `, chào đầu phát ${alternator.model}` : ""}${id === ctlBy ? `, chào bộ điều khiển ${controller.model}` : ""}` }; });
+    const r0 = rs[0];
+    out.push({ composedId: `G${out.length + 1}`, composed: true,
+      engine: { model: e.model, ...(e.make ? { make: e.make } : {}), src: { kind: "catalog", supplierId: r0.u.supplierId, n: r0.u.n, line: r0.u.line } },
+      alternator, ...(controller ? { controller } : {}), suppliers: supList,
+      composedWhy: { engine: `dòng ${r0.u.supplierId} [${r0.u.n}] qua mọi luật chọn ứng viên (dải công suất ${need?.kva ? `${fmt(need.kva)} kVA` : "của gói"})`, alternator: altWhy, controller: controller ? ctlWhy : "chưa có bộ điều khiển nào đủ mọi chức năng truyền thông HSMT nêu (hoặc HSMT không nêu): agent chọn" },
+      gaps: ["Cấu hình ghép: chưa NCC nào chào trọn bộ; cần NCC xác nhận chào trọn bộ, lắp ghép động cơ – đầu phát (mặt bích SAE, đĩa khớp nối, khung), CO, khối lượng / kích thước / độ ồn tổ máy."] });
+    if (mk) perMake.set(mk, (perMake.get(mk) || 0) + 1);
+  }
+  return { whole, count, configs: out };
+}
+// The analysis' lines as requirements for altNeedOf (prep). A run of one size of several (multi): the power lines are of every
+// size, so they are left out and the kVA comes from that size's `cap` alone (soát #1362 L1).
+const POWER_CODES = new Set(["alt_power", "power_prime", "power_standby"]);
+export function altReqsOf(specs, multi = null) {
+  return (specs || []).map((s) => withCode({ item: s.item, requirement: s.requirement, quote: s.quote || "", ...(/đ[ầa]u\s*ph[áa]t|c[ủu]\s*ph[áa]t|alternator/i.test(s.item || "") ? { part: "alternator" } : {}) }))
+    .filter((r) => !(multi?.sizes?.length > 1 && POWER_CODES.has(r.code)));
+}
+// Appended to prompt.md only for a run with composed configurations (config-prompt.md stays as main's).
+export const COMPOSED_PROMPT = `
+
+## Composed configurations (code built them; Khoa 2026-12-08)
+catalog.md has a section "Cấu hình ghép (code dựng…)": configurations the code built from an engine with a supplier row in the
+power band, an alternator its maker's sheet proves meets the kVA (never one on that engine's own row) and the lowest controller
+meeting the HSMT's communication functions. Put EVERY one of them in \`configs\` (in addition to your own, which stay at most 8),
+copying \`composedId\`, \`composed\`, \`engine\`, \`alternator\`, \`controller\`, \`suppliers\` exactly, and check EVERY requirement
+on them with the same rules and care as any configuration: quotes from their own rows and sheets, \`unclear\` when no source says.
+Do not change their parts (the code puts them back); only when one has no \`controller\` you may choose one as in step 2. The
+weight, size, noise and tank of a composed genset: \`unclear\`, "cần NCC xác nhận". This section is about these configurations
+only; choose your own configurations as the steps above say.
+`;
+export function composedMd(comp) {
+  if (!comp?.configs?.length) return "";
+  const out = [`## Cấu hình ghép (code dựng, chưa NCC nào chào trọn bộ) — ${comp.configs.length} cấu hình`, "",
+    `Code ước ${comp.whole} động cơ có cấu hình NCC chào trọn bộ trong 30 dòng trên nên dựng ${comp.count} cấu hình ghép (Khoa 08/12/2026). Mỗi cấu hình một động cơ có dòng NCC qua mọi luật chọn ứng viên; đầu phát NCC chào chỉ khi tờ hãng chứng minh đạt kVA, không thì theo datasheet hãng; bộ điều khiển thấp nhất đủ chức năng truyền thông HSMT nêu, NCC có dòng cùng động cơ chào trước.`,
+    "- Đưa MỌI cấu hình dưới đây vào `configs` của result.json, chép nguyên `composedId`, `composed`, `engine`, `alternator`, `controller`, `suppliers` (code đặt lại nếu bị sửa), và viết `checks` cho MỌI yêu cầu như cấu hình khác, trên đúng bộ phận và nguồn của nó.",
+    "- KHÔNG sửa bộ phận của cấu hình ghép. Không có `controller` thì được chọn một bộ điều khiển như bước 2 (chỉ trường `controller`).",
+    "- Khối lượng / kích thước / độ ồn / bồn dầu của tổ máy ghép: không cộng từ bộ phận; check `unclear`, ghi \"cần NCC xác nhận\".", ""];
+  for (const c of comp.configs) {
+    out.push(`### ${c.composedId}: ${c.engine.model}${c.engine.make ? ` (${c.engine.make})` : ""} + ${c.alternator.model}${c.alternator.make ? ` (${c.alternator.make})` : ""}${c.controller ? ` + ${c.controller.model}` : ""}`);
+    for (const p of ["engine", "alternator", "controller"]) if (c.composedWhy[p]) out.push(`- ${p}: ${c.composedWhy[p]}`);
+    const { composedWhy, ...json } = c;
+    out.push("```json", JSON.stringify(json), "```", "");
+  }
+  return out.join("\n");
+}
+// check: a composed configuration keeps the parts and suppliers code gave it (composed.json of the run); the agent may only add a
+// controller where none was given. Unknown composedId → dropped (the agent may not make one).
+export function restoreComposed(result, composed, problems = []) {
+  if (!composed?.length) { const n = (result.configs || []).length; result.configs = (result.configs || []).filter((c) => !c.composed && !c.composedId); if (n !== result.configs.length) problems.push("cấu hình ghép không có trong composed.json, đã bỏ"); return; }
+  const by = new Map(composed.map((c) => [c.composedId, c]));
+  result.configs = (result.configs || []).filter((c) => {
+    if (!c.composed && !c.composedId) return true;
+    const g = by.get(c.composedId);
+    if (!g) { problems.push(`#${c.rank}: cấu hình ghép ${c.composedId || "?"} không có trong composed.json, đã bỏ`); return false; }
+    for (const k of ["engine", "alternator", "suppliers"]) c[k] = structuredClone(g[k]);
+    c.gaps = [...new Set([...(g.gaps || []), ...(Array.isArray(c.gaps) ? c.gaps : [])])];
+    if (g.controller) c.controller = structuredClone(g.controller);
+    c.composed = true;
+    return true;
+  });
+  // Soát #1362 L6: one the code built that the agent left out is named, not lost in silence.
+  const got = new Set(result.configs.filter((c) => c.composed).map((c) => c.composedId));
+  for (const g of composed) if (!got.has(g.composedId)) problems.push(`cấu hình ghép ${g.composedId} (${[g.engine?.model, g.alternator?.model, g.controller?.model].filter(Boolean).join(" + ")}) code dựng, agent không đưa vào kết quả nên chưa chấm`);
+}
 // The need as one line of words (catalog.md, result.makerAlt).
 const needText = (need) => [`${need.hz} Hz`, `≥ ${fmt(need.kva)} kVA ở cột chạy liên tục cấp ${need.ins === "F" ? "F 105 K" : "H 125 K"} / 40 °C, 3 pha${need.volts.length ? `, điện áp ${need.volts.join(" / ")} V (lấy số nhỏ nhất)` : ""}, không quá ${Math.round(MAKER_OVER * 100)} %`,
   need.exc.length && `kích từ ${need.exc.join(" / ")}`, need.sc && "ngắn mạch 300 % / 10 s", need.vreg != null && `ổn định điện áp ±${pctVi(need.vreg)} %`,
@@ -5674,6 +5875,8 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
   };
   let used = 0;
   for (const c of result.configs || []) {
+    // A composed configuration's alternator is the code's own choice at prep (kiểm C already made): left as it is.
+    if (c.composed) continue;
     if (c.alternator?.fromMaker && c.alternator.byCode) c.alternator = c.alternator.was ? c.alternator.was : null;
     c.gaps = (c.gaps || []).filter((g) => !MAKER_GAP.test(g));
     const p = c.alternator, u = rowOf(c.genset?.src || c.engine?.src), rowAlt = rowAltOf(u, built), rowBad = rowAlt && below(rowAlt.model);
@@ -7439,7 +7642,7 @@ async function autoBidprice(req) {
 const CLAUDE_TIMEOUT = 40 * 60e3;
 // task: "config" for Gợi ý cấu hình, which Cấu hình hệ thống may put on the monthly plan (taskEnv); "" for Tìm NCC and
 // Tìm Thông Số (the API key while the budget allows).
-function runClaude(dir, input, task = "") {
+export function runClaude(dir, input, task = "") {
   const env = taskEnv(task), api = !!env.ANTHROPIC_API_KEY;
   // The spend book follows the run message by message (a run killed at CLAUDE_TIMEOUT is counted too).
   const meter = apiMeter("config", api);

@@ -4118,6 +4118,12 @@
         "dòng tự mâu thuẫn: 78 × 78.4 × 3 = 1.12 L nhưng ghi 1.498 L = 78 × 78.4 × 4 (khớp đến chữ số thứ 4), không dòng nào khác của dòng nói 3 xi lanh; cùng bảng ghi \"Rated Power 11.1KW\" và dung tích 1.498 L; chủ dự án quyết GIỮ mục này 01/12/2026"]
     ].map(([group, supplierId, n, who, line, why]) => ({ supplierId, n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"],
       khoa: "chủ dự án duyệt 01/12/2026 (dropspec-cyl)", group, why: `[${group}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
+    // soát #1361 N2 (điều phối 08/12/2026, luật Khoa 07/12/2026 "tờ hãng đủ để dropspec bỏ ô sai, không fixspec"): trang tổ máy GFE55BSC
+    // ghi đầu phát S1L2-R1 "| Phase / Poles | 3-Phase / 4-Pole", còn tờ Stamford S1L2-R1 (stamford-avk-china n1085, bản đăng lại nguyên vẹn
+    // gfe-power n1040) ghi "| 50 | Series (V) | 230 …" và "Single Phase Efficiency Curves": bỏ RIÊNG số pha của đầu phát (`altPhase`);
+    // số pha của TỔ MÁY (`phase`) giữ (trường của phần khác, tờ đầu phát không nói về tổ máy). Test `to-hang-n1-n3.test.mjs`.
+    { supplierId: "gfe-power", n: 1038, genset: "GFE55BSC", line: "| Phase / Poles | 3-Phase / 4-Pole", act: "dropspec", keys: ["altPhase"], khoa: "Khoa 07/12/2026 (luật tờ hãng; điều phối 08/12/2026, soát #1361 N2)",
+      why: "[gfe-power n1038 S1L2-R1] tờ hãng S1L2-R1 (stamford-avk-china n1085; gfe-power n1040 \"Single Phase Efficiency Curves\") là đầu phát MỘT pha, trang tổ máy ghi 3-Phase: bỏ riêng số pha của đầu phát, không ghi số thay" },
   ];
   // dong-nghi-sai (chủ dự án quyết 01/12/2026, báo cáo `dieu-phoi\nghiem-thu\dong-nghi-sai.md` + `.tsv`, Q2 / Q4 / Q6 / Q7 / Q8;
   // test `suppliers/dong-nghi-sai.test.mjs`, báo cáo `sua-dong-nghi-sai.md`): block of its own, applied after ROW_EXCEPTIONS and

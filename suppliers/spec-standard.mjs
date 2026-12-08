@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { norm } from "./verify.mjs";
@@ -556,6 +556,7 @@ export function moveEnginePower(fields) {
 // - Khoá bore chỉ nhận ô CẶP (nhãn có cả bore lẫn stroke, hoặc cặp makerConstCells ghép từ hai dòng): "| Stroke | 155mm" không vào.
 // Giá trị mang `ids` = NCC hãng → cờ `maker` theo isPartMaker như mọi giá trị khác (hãng model khớp tên NCC).
 const SAE_GRADE = /^\d+\s*W\s*-?\s*\d+/i; // "15W40 to API CG4": cấp nhớt, không là số của trường
+const RATED_KEYS = new Set(Object.values(RATED_KEY));
 const ENGINE_NUM_KEYS = new Set(FIELDS.parts.engine.filter((f) => f.key && f.type === "number").map((f) => f.key));
 export function makerSheetUses(facts, byId, uses = [], key = null) {
   // Bảng đã có trong e.uses (CAT.build đọc được, như baudouin n1021) không đọc lần hai.
@@ -563,6 +564,9 @@ export function makerSheetUses(facts, byId, uses = [], key = null) {
   for (const f of facts || []) {
     const s = byId.get(f.supplierId);
     if (s?.role !== "engine_maker") continue;
+    // Công suất của tờ (ratedFacts: engPrime / engStandby, soát #1361 N3): lọc TƯỜNG MINH. Hôm nay không có trường nào nhận hai khoá này
+    // (addSpecs bỏ), nhưng khi thêm trường công suất sau này chúng không được tự vào bản chuẩn khi chưa soát (prime / standby, kWm / kWe).
+    if (RATED_KEYS.has(f.key)) continue;
     // A bore × stroke pair of makerConstCells: its line is "<bore line> <stroke line>", two rows of the same table.
     const pairOf = (t) => (t.rows || []).flatMap((a) => (t.rows || []).filter((b) => `${a} ${b}` === f.line).map((b) => [a, b]))[0] || null;
     const ok = (t) => t.n === f.n && /^Datasheet: /.test(t.title || "") && !(t.header || []).length;
@@ -577,8 +581,11 @@ export function makerSheetUses(facts, byId, uses = [], key = null) {
     if (ENGINE_NUM_KEYS.has(f.key) && (!/^\d/.test(String(f.value).trim()) || SAE_GRADE.test(String(f.value).trim()))) continue;
     if (f.key === "bore" && !f.makerConst && !(/bore/i.test(f.label) && /stroke/i.test(f.label))) continue;
     const joined = parts.length > 1;
+    // Cặp makerConstCells ghép từ hai dòng "| Bore | 111mm" + "| Stroke | 139mm" (soát #1361 N1): `sheetMm` chỉ nhận ô ghi mm, nên CẢ HAI ô đã ghi
+    // mm; giá trị ghép mang "mm" như nguồn ghi, để chuẩn hoá ra đơn vị mm và gộp với mục "111 × 139" mm sẵn có (không thành mục thiếu đơn vị).
+    const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p))) ? `${f.value} mm` : f.value;
     out.push({ kind: "engine", supplierId: s.id, n: t.n, table: ti, row, model: null, line: joined ? null : f.line,
-      ...(joined ? { lines: { rows: parts, header: [] } } : {}), specs: [{ key: f.key, label: f.label, value: f.value, ...(joined ? { joinedCells: true } : {}) }], makerSheet: true });
+      ...(joined ? { lines: { rows: parts, header: [] } } : {}), specs: [{ key: f.key, label: f.label, value, ...(joined ? { joinedCells: true } : {}) }], makerSheet: true });
   }
   return out;
 }
