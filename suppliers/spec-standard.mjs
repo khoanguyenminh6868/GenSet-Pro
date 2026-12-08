@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { norm } from "./verify.mjs";
@@ -545,6 +545,51 @@ export function moveEnginePower(fields) {
   if (hp.length) fields.power_hp = hp;
 }
 
+// ---------- Tờ của hãng động cơ (to-hang-ban-chuan, 08/12/2026; soát #1356 / #1357 mục 5) ----------
+// Bảng "Datasheet: <model>" của NCC `engine_maker` không ra bản ghi CAT.build, nên trước đây chỉ vào `modelFacts` (Gợi ý). Bản chuẩn
+// đọc ĐÚNG các fact `modelFacts` đã gắn cho model (cùng luật khoá đúng mã: tiêu đề ghi đúng một model, `titleModelKeys`; tờ dải chỉ cho
+// model chính dòng của tờ liệt kê) và chuẩn hoá như dòng NCC (addSpecs: SN.normalizeRecord, luật gộp). Không bộ đọc nhãn mới.
+// - Tờ một model (`sheet`): mọi fact. Tờ chung nhiều model (fact không `sheet`, "4016-61TRG1 | 4016-61TRG2 | 4016-61TRG3"): CHỈ dòng
+//   đúng hai ô "nhãn | giá trị" (tờ in một giá trị cho cả họ); dòng nhiều ô (giá trị theo cột model, hay nhãn bị tách) bỏ.
+// - Trường số (spec-fields type number) chỉ nhận ô bắt đầu bằng chữ số: "15W40 to API CG4" (cấp dầu dưới nhãn "Lubricating oil",
+//   khoá oil, chặn SAE_GRADE) và "Max. 15.5 liters , Min. 12 liters" (hai số) không là dung tích.
+// - Khoá bore chỉ nhận ô CẶP (nhãn có cả bore lẫn stroke, hoặc cặp makerConstCells ghép từ hai dòng): "| Stroke | 155mm" không vào.
+// Giá trị mang `ids` = NCC hãng → cờ `maker` theo isPartMaker như mọi giá trị khác (hãng model khớp tên NCC).
+const SAE_GRADE = /^\d+\s*W\s*-?\s*\d+/i; // "15W40 to API CG4": cấp nhớt, không là số của trường
+const RATED_KEYS = new Set(Object.values(RATED_KEY));
+const ENGINE_NUM_KEYS = new Set(FIELDS.parts.engine.filter((f) => f.key && f.type === "number").map((f) => f.key));
+export function makerSheetUses(facts, byId, uses = [], key = null) {
+  // Bảng đã có trong e.uses (CAT.build đọc được, như baudouin n1021) không đọc lần hai.
+  const read = new Set(uses.map((u) => `${u.supplierId}|${u.table}`)), out = [];
+  for (const f of facts || []) {
+    const s = byId.get(f.supplierId);
+    if (s?.role !== "engine_maker") continue;
+    // Công suất của tờ (ratedFacts: engPrime / engStandby, soát #1361 N3): lọc TƯỜNG MINH. Hôm nay không có trường nào nhận hai khoá này
+    // (addSpecs bỏ), nhưng khi thêm trường công suất sau này chúng không được tự vào bản chuẩn khi chưa soát (prime / standby, kWm / kWe).
+    if (RATED_KEYS.has(f.key)) continue;
+    // A bore × stroke pair of makerConstCells: its line is "<bore line> <stroke line>", two rows of the same table.
+    const pairOf = (t) => (t.rows || []).flatMap((a) => (t.rows || []).filter((b) => `${a} ${b}` === f.line).map((b) => [a, b]))[0] || null;
+    const ok = (t) => t.n === f.n && /^Datasheet: /.test(t.title || "") && !(t.header || []).length;
+    // Several tables of one source n (Volvo Penta n1010: one table per model, the same "| Compression ratio | 18.1:1" in each): the
+    // table whose title names THIS model first, then (a frame / series sheet) any table of that n holding the line.
+    const has = (t) => ok(t) && ((t.rows || []).includes(f.line) || (f.makerConst && f.key === "bore" && pairOf(t)));
+    const own = (s.specTables || []).findIndex((t) => has(t) && titleModelKeys(t.title, new Set([key])).includes(key));
+    const ti = own >= 0 ? own : (s.specTables || []).findIndex(has);
+    if (ti < 0 || read.has(`${s.id}|${ti}`)) continue;
+    const t = s.specTables[ti], parts = t.rows.includes(f.line) ? [f.line] : pairOf(t), row = t.rows.indexOf(parts[0]);
+    if (!f.sheet && CAT.cellsOf(f.line).length !== 2) continue;
+    if (ENGINE_NUM_KEYS.has(f.key) && (!/^\d/.test(String(f.value).trim()) || SAE_GRADE.test(String(f.value).trim()))) continue;
+    if (f.key === "bore" && !f.makerConst && !(/bore/i.test(f.label) && /stroke/i.test(f.label))) continue;
+    const joined = parts.length > 1;
+    // Cặp makerConstCells ghép từ hai dòng "| Bore | 111mm" + "| Stroke | 139mm" (soát #1361 N1): `sheetMm` chỉ nhận ô ghi mm, nên CẢ HAI ô đã ghi
+    // mm; giá trị ghép mang "mm" như nguồn ghi, để chuẩn hoá ra đơn vị mm và gộp với mục "111 × 139" mm sẵn có (không thành mục thiếu đơn vị).
+    const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p))) ? `${f.value} mm` : f.value;
+    out.push({ kind: "engine", supplierId: s.id, n: t.n, table: ti, row, model: null, line: joined ? null : f.line,
+      ...(joined ? { lines: { rows: parts, header: [] } } : {}), specs: [{ key: f.key, label: f.label, value, ...(joined ? { joinedCells: true } : {}) }], makerSheet: true });
+  }
+  return out;
+}
+
 const groupsOf = (c) => {
   if (!c) return [];
   const g = Object.entries(CAT.COUNTRY_GROUP).filter(([, list]) => list.includes(c)).map(([k]) => k);
@@ -774,6 +819,8 @@ export function standardOf(suppliers, opts = {}) {
       // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
       const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
       for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
+      // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
+      if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key });
       let fields = bag.fields();
       if (part === "engine") moveEnginePower(fields);

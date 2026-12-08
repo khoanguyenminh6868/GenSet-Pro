@@ -2432,6 +2432,8 @@
         "| 25 | 20 | 27,5 | 22",
         "| Motore – Engine – Moteur | CUMMINS X2.5-G2",
         "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 3",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 91,4 x 127",
+        "mm",
         "| Cilindrata – Displacement – Déplacement | 2500",
         "cc"
       ]
@@ -2447,6 +2449,8 @@
         "| 35 | 28 | 38,5 | 30,8",
         "| Motore – Engine – Moteur | CUMMINS X3.3-G1",
         "| ENGINE | N. cilindri – Nr. of cylinders – N. cylindres | 4",
+        "| Alessaggio x corsa – Bore x stroke – Alésage x course | 91,4 x 127",
+        "mm",
         "| Cilindrata – Displacement – Déplacement | 3300",
         "cc"
       ]
@@ -2512,6 +2516,7 @@
         "| kVA | kW",
         "| 150 | 120 | 165 | 132 | AGG. FEB 2018",
         "| Motore – Engine – Moteur | CUMMINS 6BTAA5.9-G7",
+        "| N. cilindri – Nr. of cylinders – N. cylindres | 6 in linea – in line – en ligne",
         "| Alessaggio x corsa – Bore x stroke – Alésage x course | 102 x 120",
         "mm",
         "| Cilindrata – Displacement – Déplacement | 5900",
@@ -2919,6 +2924,7 @@
         "| kVA | kW",
         "| 200 | 160 | 220 | 176 | AGG. FEB 2018",
         "| Motore – Engine – Moteur | CUMMINS QSB7-G5",
+        "| N. cilindri – Nr. of cylinders – N. cylindres | 6 in linea – in line – en ligne",
         "| Alessaggio x corsa – Bore x stroke – Alésage x course | 107 x 124",
         "mm",
         "| Cilindrata – Displacement – Déplacement | 6690",

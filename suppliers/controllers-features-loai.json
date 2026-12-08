@@ -227,6 +227,10 @@
   ],
   "cellular_sms": [
    {
+    "line": "GSM (3G or 4G) communication where user can access the parameters via their mobile devices.",
+    "why": "tuy-chon: Websupervisor cua APM403 'available as an option' (rehlko-controls 1002), cung to ghi '| Optional | Ethernet, GSM, GPRS, Airgate, TCP/IP' (to-hang-ban-chuan 08/12/2026)"
+   },
+   {
     "line": "14 GSM SHORT MESSAGE ALARM AND REMOTE CONTROL",
     "why": "qua mo-dun GSM ngoai (SmartGen GSM module)"
    },

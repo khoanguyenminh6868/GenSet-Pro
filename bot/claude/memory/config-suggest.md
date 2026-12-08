@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-07T12:49:35.590Z
+  modified: 2026-12-08T00:16:19.070Z
 ---
 
 **Luồng:** web `configreq/<TBMT>` → `suppliers/config-bot.mjs run` (agent `claude -p` Opus theo `config-prompt.md`) → `check` kiểm bằng code → `configmatch/<TBMT>`. Code xếp sẵn 30 dòng ứng viên; mọi số / câu trích phải có nguyên văn trong nguồn, sai → "Đạt" thành "Chưa rõ". Yêu cầu theo bộ mã `suppliers/reqcodes.mjs` (thêm mã: dòng `R(...)` đúng thứ tự + test, tăng `REQ_VERSION`). Cách thử, lệnh, bẫy code: `suppliers/CLAUDE.md`. Đầu phát, BĐK, tần số, pha, nhiên liệu, mã động cơ: [[config-suggest-bo-phan]]. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -43,7 +43,7 @@ metadata:
 - Tiêu hao vượt mức HSMT → loại hẳn khỏi ứng viên, không dung sai, chỉ khi nguồn ghi rõ mức tải trùng; dòng không số dùng số tờ hãng động cơ, vượt thì loại, đạt không cộng điểm (22/11). Máy lớn hơn công suất HSMT so thẳng L/h, không quy tỉ lệ (21/11 "loại như hiện tại"). Số ĐỘNG CƠ theo tờ hãng bằng đúng ngưỡng → "đạt", ghi "số của động cơ theo tờ hãng, dung sai ±5 %" (21/11 "Giữ đạt"). HSMT ghi hai số kiểu MRQ / RQ: tiêu hao lấy RQ; công suất "≥ 12 (MRQ); ≥ 12,5 (RQ)" lấy 12 (21–22/11).
 - Chấm từ tờ hãng (Khoa 21/11): nhiên liệu / tần số tổ máy được đạt từ tờ động cơ / đầu phát, ghi rõ nguồn; lưu operator manual BĐK vào nguồn, chỉ chức năng có sẵn mới đạt, tuỳ chọn → cần xác nhận; web hiện link PDF / trang gốc của hãng cho bộ phận chọn theo tài liệu hãng (ngoại lệ SHOW_SRC).
 - Tờ hãng không ghi model gắn vào model theo tiêu đề tờ, phạm vi HẸP: tờ của chính hãng động cơ, tiêu đề đúng một mã, kiểm chéo toàn bộ fact mới trước merge (Khoa 21/11, 23/11 "làm tiếp").
-- Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi: bước chấm ĐƯỢC ghi số bản chuẩn của NCC KHÁC cùng model, kèm tên NCC, "theo NCC khác, cần xác nhận", KHÔNG BAO GIỜ tính đạt (Khoa 07/12 "làm 3", điều tra IB2600601829). **Why:** 6 / 134 mục chưa rõ của gói đó có số trong bản chuẩn mà Gợi ý không đọc.
+- Check động cơ "chưa rõ" mà nguồn của cấu hình không ghi: bước chấm ĐƯỢC ghi số bản chuẩn của NCC KHÁC cùng model, kèm tên NCC, "theo NCC khác, cần xác nhận", KHÔNG BAO GIỜ tính đạt (Khoa 07/12 "làm 3", điều tra IB2600601829). **Why:** 6 / 134 mục chưa rõ của gói đó có số trong bản chuẩn mà Gợi ý không đọc. Khi XẾP HẠNG cấu hình, mục "theo NCC khác, cần xác nhận" tính như "chưa rõ" (Khoa 08/12 "ok").
 - Bật cờ GENBID_STD_ENGINE KHÔNG giảm "chưa rõ" (cờ chỉ LOẠI ứng viên theo xi lanh / tỉ số nén / dung tích); nguồn "chưa rõ" lớn nhất là thiếu tờ hãng động cơ → cần bổ sung datasheet (Khoa 07/12 giao Codex + Gemini cào phụ).
 
 ## Ứng viên
