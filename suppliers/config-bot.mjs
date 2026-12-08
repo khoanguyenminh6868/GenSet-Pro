@@ -4775,8 +4775,9 @@ export function scoreOf(c, reqs = []) {
     // ranked above one meeting 26 of 30, both being one "unclear" group).
     // "confirm" (chosen when ordering / a document to send: confirmChecks) is not an "unclear": the model is not in doubt.
     // A function the manual lists as optional (ctlOption) still counts as unclear: whether this unit has it is the open point.
+    // Số của NCC KHÁC cùng model (stdOther, #1339 "theo NCC khác, cần xác nhận") cũng tính như chưa rõ (Khoa 08/12/2026): nguồn của chính cấu hình chưa ghi.
     for (const p of x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x]) {
-      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption) && (p.status !== "met" || p.unverified)) n[g][1]++;
+      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther) && (p.status !== "met" || p.unverified)) n[g][1]++;
     }
   }
   for (const r of reqs) if (!seen.has(norm(r.item)) && !confirmKindOf(r)) n[groupOf(r)][1] += r.parts?.length || 1;

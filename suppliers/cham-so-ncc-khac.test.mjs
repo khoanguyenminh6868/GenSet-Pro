@@ -127,3 +127,19 @@ test("lũy đẳng: release rồi chấm lại ra đúng JSON; release trả v�
   stdOtherChecks(c, REQS, OTHER);
   assert.equal((c.checks[0].note.match(/bản chuẩn có số/g) || []).length, 1);
 });
+
+test("xếp hạng (Khoa 08/12/2026): mục stdOther 'cần xác nhận' tính như chưa rõ; confirm khác giữ không tính", async () => {
+  const { scoreOf } = await import("./config-bot.mjs");
+  const base = { engine: { model: "6BTA5.9G5" }, suppliers: [{ supplierId: "green-power-generators" }] };
+  const unclear = { ...base, checks: [chk("Tốc độ quay", "1500 v/p")] };
+  const viaOther = stdOtherChecks({ ...base, checks: [chk("Tốc độ quay", "1500 v/p")] }, REQS, OTHER);
+  assert.equal(viaOther.checks[0].status, "confirm");
+  assert.deepEqual(scoreOf(viaOther), scoreOf(unclear));
+  assert.equal(scoreOf(viaOther)[3], 1);
+  // confirm khác (order / document không phải stdOther) vẫn không bị trừ
+  const plain = { ...base, checks: [{ item: "BĐK đời", part: "engine", status: "confirm", confirm: "order" }] };
+  assert.equal(scoreOf(plain)[3], 0);
+  // gỡ stdOther (release) trả về chưa rõ: cùng điểm
+  stdOtherRelease(viaOther.checks[0]);
+  assert.deepEqual(scoreOf(viaOther), scoreOf(unclear));
+});
