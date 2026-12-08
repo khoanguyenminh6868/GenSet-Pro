@@ -10,7 +10,8 @@ main = 1a9e2a53 (#1337 bộ nhớ, #1339 chấm số NCC khác; trước: #1347,
 
 VIỆC MỞ:
 - Trước khi bật GENBID_STD_CTL (soat-1346.md): sửa N1 (ngân sách chờ BĐK), N2 (sandbox chưa truyền GENBID_STD_CTL); deploy web + đăng lại dấu. Chờ hạn mức / Khoa.
-- Codex datasheet: 316 / 510, tự chạy tiếp 23:59Z. Xong lô → phiên TRÊN MÁY kiểm từng tờ + nạp cn/ (hãng có hồ sơ trước).
+- Codex datasheet XONG 510 (08/12 ~00:00Z): 207 tờ (BĐK 44, đầu phát 30, động cơ 133), 303 không có (125 chỉ có trang bên bán); Firecrawl 93 / 400; chặn: comap-control.com 401, cummins.com 403. TONG-KET.txt trong genbid-work\codex\datasheet-2026-12-08.
+- 00:09Z giao phiên TRÊN MÁY session_011tAj4RimNHm6qYPFjuBBpH (sonnet): kiểm từng tờ → nghiem-thu/to-hang-0812.tsv, nạp cn/ cho hãng đã có hồ sơ, đo top 30, PR nháp. Xong → soát độc lập (Opus) theo khuôn.
 - PR sau #1343: bổ sung 19 ô trống (soat-1343.md).
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: mọi PR đã merge; KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 90 phút (ít việc chạy).
