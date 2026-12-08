@@ -172,8 +172,7 @@ test("sua-1319: bảng đồng nghĩa (Gen / Genset / Mains / Bus, Shutdown / Wa
     aux_overvoltage: ["Battery Over Voltage", "Battery Over Volt", "Battery High Voltage", "DC Overvoltage (IEEE 37.2 59)"] };
   for (const [k, ns] of Object.entries(same)) for (const n of ns) assert.equal(id(n), k, n);
   // Không chắc / không có tên chuẩn đã duyệt: nguyên văn.
-  for (const n of ["Directional Power (IEEE C37.2 32)", "Frequency Relay (IEEE C37.2 81)", "High Coolant Temperature (IEEE C37.2 26)", "Low Fuel Level (IEEE C37.2 71)", "Gen Loss of Phase",
-    "Pile Under Voltage Warn", "Freq. Error Too High", "Volt Bus Error", "Bus Error", "Genset Failed", "Gen Breaker Alarm", "High Temp.", "Loss of Speed Signal", "Power Factor Low", "Maintenance Due"])
+  for (const n of ["Directional Power (IEEE C37.2 32)", "Frequency Relay (IEEE C37.2 81)", "Pile Under Voltage Warn", "Freq. Error Too High", "Volt Bus Error", "Bus Error", "Genset Failed", "Power Factor Low", "Low Level", "Low Pressure", "Low Oil Pressure 2", "High Temp. 1", "Aux Low OP Alarm", "Low Coolant Warning"])
     assert.equal(id(n), null, n);
 });
 
@@ -183,9 +182,7 @@ test("B4 (07/12/2026): bí danh của tên chuẩn ĐÃ CÓ gom; tên chưa có 
   for (const n of ["Gen Volt Imbalance", "Voltage Imbalance", "Volt Unbalance"]) assert.equal(id(n), "voltage_unbalance", n);
   // Ý chưa có trong 31 tên Khoa duyệt 03/12 (chỉ đề xuất): áp dầu, nhiệt nước, nhiên liệu, nước làm mát, sạc, mất pha, cảm biến hở,
   // ECU, bảo dưỡng, hoà không thành, máy cắt đóng / mở không thành (≠ ANSI 50BF), MSC (tín hiệu từ bộ khác), "Imbalance" không kèm "volt".
-  for (const n of ["Low Oil Pressure", "Low OP Warn", "High Temperature", "Engine Temp High", "Fuel Level Low", "Low Water Level", "Charge Alt Fail",
-    "Gen. Loss of Phase", "Temp. Sensor Open", "ECU Warn", "Maintenance Time 1 Due", "Fail to Sync.", "Freq. Asynchrony", "Gen Close Failure",
-    "Gen Open Failure", "Breaker Switch Fail", "MSC Mains Decoupling", "Current Imbalance Something", "Imbalance"]) assert.equal(id(n), null, n);
+  for (const n of ["Fail to Sync.", "Freq. Asynchrony", "MSC Mains Decoupling", "Current Imbalance Something", "Imbalance"]) assert.equal(id(n), null, n);
 });
 
 test("sua-1319: bool + tên nguồn cùng nghĩa gộp MỘT dòng (không lặp); 'Dừng khẩn: Có' dòng riêng dưới Bảo vệ, không còn trong nhóm Động cơ", () => {
@@ -242,4 +239,45 @@ test("Mọi model bộ điều khiển: giá trị hiện = giá trị bản chu
   assert.equal(counts.tenChuanSai, 0, rs.filter((r) => r.tenChuanSai.length).map((r) => `${r.key}: ${r.tenChuanSai}`).join("; "));
   assert.equal(counts.moi + counts.khong, counts.models);
   assert.ok(counts.moi > 0 && counts.khong > 0);
+});
+
+test("B4 câu 2 a–d (Khoa duyệt 08/12/2026): 44 tên SmartGen vào 5 tên chuẩn mới, đúng tập tên, không rộng hơn", () => {
+  const id = (n) => S.protCanonOf(n).id;
+  const want = {
+    maintenance_due: ["Maintenance Due", "Maintenance Time 1 Due", "Maintenance Time 2 Due", "Maintenance Time 3 Due", "Maintenance Time Due", "Maintenance Time Shutdown", "Maintenance Time Warn"],
+    sensor_open: ["Temp. Sensor Open", "Oil Pressure Sensor Open", "Fuel Level Sensor Open", "Oil Pressure Sensor Wrong", "Oil Pressure Open Circuit", "Oil Pressure Sensor Open Circuit", "Temp. Sensor Open Circuit",
+      "Temperature Sensor Open Circuit", "Fuel Level Sensor Open Shutdown", "Fuel Level Sensor Open Warn", "Oil Pressure Sensor Open Shutdown", "Oil Pressure Sensor Open Warn"],
+    breaker_op_fail: ["Gen Breaker Alarm", "Switch Fail Warn", "Transfer Fail Warn", "Breaker Switch Fail", "Gen C/O Alarm", "Gen Close Failure", "Gen Open Failure", "Ground Relay Close Failure",
+      "Mains C/O Alarm", "Switch Failure", "1#ATS Fail Warn", "2#ATS Fail Warn", "Gen Switch Fail Warn", "Mains Switch Fail Warn"],
+    ecu_fault: ["ECU Warn", "ECU Shutdown", "ECU Comm. Failure", "ECU shutdown", "ECU Alarm", "ECU Com Fail", "ECU Fail", "ECU Comm. Fail"],
+    speed_signal_loss: ["Loss of Speed Signal", "Loss of Speed Signal Warn", "Loss Of Speed Signal Warn"],
+  };
+  for (const [k, ns] of Object.entries(want)) for (const n of ns) assert.equal(id(n), k, n);
+  // Không rộng hơn: tên gần giống ngoài tập vẫn nguyên văn; 50BF không bị gom.
+  for (const n of ["Maintenance", "Temperature Sensor Open", "Water Temp. Sensor Open", "Speed Signal", "ECU Alarm Output", "Breaker Fail", "Mains Close Failure Something", "Low Oil Pressure Sensor Open"]) assert.equal(id(n) === null || !Object.keys(want).includes(id(n)), true, n);
+  assert.equal(id("Breaker Failure (ANSI 50BF)"), "breaker_fail");
+  const c = S.ctlOf({ alarms: [it("Maintenance Due"), it("Mains C/O Alarm"), it("ECU Warn")] });
+  assert.deepEqual(rowOf(c, "alarms").values.map((v) => `${v.subVi}|${v.text}`), ["Động cơ|Lỗi ECU / mất liên lạc ECU", "Động cơ|Đến hạn bảo dưỡng", "Máy phát|Máy cắt / chuyển nguồn đóng / mở không thành"]);
+});
+
+test("B4 câu 1 (Khoa duyệt 08/12/2026): 6 ý động cơ / máy phát gom đúng tên ENGINE_SRC cũ; mã DSE chỉ khi chính dòng nêu tên", () => {
+  const id = (n) => S.protCanonOf(n).id;
+  const want = {
+    low_oil_pressure: ["Low Oil Pressure", "Low OP Warn", "Oil Pressure Low", "Gen Low Oil Pressure Shutdown"],
+    high_coolant_temp: ["High Temp.", "High Temperature", "Engine Temp High", "High Engine Temp", "High Coolant Temperature", "Coolant Temp High", "High Temp. Shutdown"],
+    low_fuel_level: ["Low Fuel Level", "Fuel Level Low Warn"],
+    low_coolant_level: ["Low Coolant Level", "Low Water Level", "Water Level Low"],
+    charge_fail: ["Charge Alt Fail", "Charge Alternator Failure", "Failed to Charge", "Fail to Charge Warn"],
+    loss_of_phase: ["Loss of Phase", "Gen. Loss of Phase", "Gen Loss of Phase"],
+  };
+  for (const [k, ns] of Object.entries(want)) for (const n of ns) assert.equal(id(n), k, n);
+  // Mã chỉ ghi nhận khi chính dòng nêu tên.
+  assert.deepEqual(S.protCanonAll("High Coolant Temperature (IEEE C37.2 26)").map((x) => `${x.id}:${x.codes}`), ["high_coolant_temp:26"]);
+  assert.deepEqual(S.protCanonAll("Low Fuel Level (IEEE C37.2 71)").map((x) => `${x.id}:${x.codes}`), ["low_fuel_level:71"]);
+  assert.deepEqual(S.protCanonAll("Something (IEEE C37.2 26)"), []);
+  assert.deepEqual(S.protCanonAll("Engine thing (ANSI 26)"), []);
+  // Không gom: tên mơ hồ, số thứ tự, tiền tố Aux / Mains.
+  for (const n of ["Low Level", "Low Pressure", "Low Oil Pressure 2", "High Temp. 1 Shutdown", "Low Fuel Level 2", "Aux Low OP Alarm", "Aux High Temp Alarm", "Low Coolant Warning", "Mains Loss of Phase"]) assert.equal(id(n), null, n);
+  const c = S.ctlOf({ alarms: [it("Gen Loss of Phase"), it("Low OP Warn")] });
+  assert.deepEqual(rowOf(c, "alarms").values.map((v) => `${v.subVi}|${v.text}`), ["Động cơ|Áp suất dầu thấp", "Máy phát|Mất pha"]);
 });

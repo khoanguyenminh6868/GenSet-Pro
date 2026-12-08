@@ -17,11 +17,11 @@ const STD = { controller: [
   row("DSE6020", { brand: [it("Deep Sea")], model: [it("DSE6020")], made_in: [it("GB")], cellular_sms: [it(true)], governor_avr_control: [it(true)] }),
   // Có khối "Bảo vệ, hiển thị" (bdk-web-a): tên trùng nghĩa gộp một tên chuẩn, bool đã có trong danh sách không lặp, cảnh báo dòng riêng.
   // sua-1319: "Gen Over Current" gộp với bool Quá dòng; "Emergency Stop" + bool → dòng riêng "Dừng khẩn"; 81O/U phía lưới ra hai tên chuẩn;
-  // "Maintenance Due" nguyên văn ở nhóm "Tên khác" gập sẵn; cả dòng Cảnh báo gập sẵn.
+  // "Custom Input Alarm" nguyên văn ở nhóm "Tên khác" gập sẵn; cả dòng Cảnh báo gập sẵn.
   row("DSE7420", { usb: [it(true)], protections: [it("Overfrequency (ANSI 81H)"), it("Overfrequaency (ANSI 81O)"), it("Overspeed (ANSI 12)"), it("Reverse power (ANSI 32R)"),
-    it("Busbar/mains under-voltage (ANSI 27P)"), it("Aux Battery Under Voltage (ANSI 27X)"), it("Gen Over Current"), it("Emergency Stop"), it("Maintenance Due"),
+    it("Busbar/mains under-voltage (ANSI 27P)"), it("Aux Battery Under Voltage (ANSI 27X)"), it("Gen Over Current"), it("Emergency Stop"), it("Custom Input Alarm"),
     it("Mains Protection: Over/under frequency (ANSI 81O/U)")], prot_reverse_power: [it(true)], prot_overcurrent: [it(true)], emergency_stop: [it(true)],
-    alarms: [it("LOW BATTERY VOLTAGE"), it("Over Speed Warn"), it("Charge Alt Fail")], display: [it("132 × 64 px"), it("Build-in monochromatic 3.2\"")], languages: [it("Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French")],
+    alarms: [it("LOW BATTERY VOLTAGE"), it("Over Speed Warn"), it("Custom Input 3")], display: [it("132 × 64 px"), it("Build-in monochromatic 3.2\"")], languages: [it("Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French")],
     event_log: [it(150)], io: [it({ kind: "digital_in", count: 8 }), it({ kind: "digital_out", count: 10 }), it({ kind: "analogue_in", count: 6 })],
     max_sets: [it(254, 1, { cond: { application: "gensets and/or bus tie breakers, all controllers must have software version 6.23 or later" } }), it(32, 1, { cond: { application: "Island power management" } })],
     ul: [it(true)] }),
@@ -122,9 +122,9 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await expect(other).toHaveCount(1);
       await expect(other.locator("summary")).toHaveText("▸Tên khác (nguyên văn nguồn): 1 mục");
       await expect(other).not.toHaveAttribute("open", "");
-      await expect(other.getByText("Maintenance Due")).toBeHidden();
+      await expect(other.getByText("Custom Input Alarm")).toBeHidden();
       await other.locator("summary").click();
-      await expect(other.getByText("Maintenance Due")).toBeVisible();
+      await expect(other.getByText("Custom Input Alarm")).toBeVisible();
       // Dòng riêng "Dừng khẩn: Có" ngay dưới Bảo vệ, tên nguồn "Emergency Stop" ở dòng nhỏ.
       const es = sec.locator(":scope > dl > dt", { hasText: "Dừng khẩn" }).locator("xpath=following-sibling::dd[1]");
       await expect(es.locator(":scope > div > b")).toHaveText(["Có"]);
@@ -139,9 +139,9 @@ for (const [name, vp] of [["desktop 1280", { width: 1280, height: 900 }], ["mobi
       await cbf.locator(":scope > summary").click();
       await expect(cb.locator(".ctlsub")).toHaveText(["Động cơ", "Nguồn phụ"]);
       await expect(cbf.locator(":scope > .ctlfoldb > div > b")).toHaveText(["Quá tốc độ", "Thấp áp nguồn phụ / ắc quy"]);
-      await expect(cb.getByText("Charge Alt Fail")).toBeHidden();
+      await expect(cb.getByText("Custom Input 3")).toBeHidden();
       await cb.locator("details.ctlfold details.ctlfold > summary").click();
-      await expect(cb.getByText("Charge Alt Fail")).toBeVisible();
+      await expect(cb.getByText("Custom Input 3")).toBeVisible();
       const text = await sec.innerText();
       for (const t of ["132 × 64 px", "Build-in monochromatic 3.2\"", "Chinese, English, Spanish, Russian, Portuguese, Turkish, Polish and French", "150 sự kiện",
         "Vào số 8 · Ra số 10 · Vào tương tự 6", "32 tổ máy — Island power management", "254 tổ máy — gensets and/or bus tie breakers, all controllers must have software version 6.23 or later"]) expect(text).toContain(t);
