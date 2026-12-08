@@ -3380,10 +3380,10 @@ export async function stdRunOf(suppliers) {
   if (!SE.stdEngineOn() || process.env.GENBID_LOCAL_SUPPLIERS) return null;
   return stdOfRun(suppliers);
 }
-// Bản chuẩn BỘ ĐIỀU KHIỂN cho `check` (việc C bước 2, std-ctl.mjs): cờ GENBID_STD_CTL MẶC ĐỊNH TẮT (chỉ "1" là bật). Cùng cổng dấu
+// Bản chuẩn BỘ ĐIỀU KHIỂN cho `check` (việc C bước 2, std-ctl.mjs): cờ GENBID_STD_CTL MẶC ĐỊNH BẬT (Khoa 08/12/2026; chỉ "0" là tắt). Cùng cổng dấu
 // với động cơ (stdOfRun), nguồn `full=1` part controller. → { std: Map | null, note } ("" khi dùng được); cờ tắt → null.
 // GENBID_LOCAL_SUPPLIERS: dựng tại chỗ (prep truyền local). Không bao giờ ném lỗi: lỗi → chấm như cũ + câu ghi rõ.
-const CTL_MEMO = SE.runMemo();
+const CTL_MEMO = SE.runMemo(STD_MEMO); // gates riêng, ngân sách chờ "writing" CHUNG với động cơ (soát #1346 N1)
 const CTL_SRC_OF = { local: (all) => SC.localSource(all), remote: (get, o) => SC.remoteSource(get, o), cache: "specstd-ctl.json" };
 export async function ctlOfRun(all, { local = false, io = null, memo = io ? null : CTL_MEMO, ...o } = {}) {
   const r = await stdOfRun(all, { local, io, memo, ...o, src: CTL_SRC_OF });
@@ -3417,7 +3417,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
   if (SE.stdEngineOn()) ({ std, note: stdNote } = io.stdRun || await stdOfRun(all, { local, io: io.std }));
-  // Bản chuẩn BĐK cho `check` (việc C bước 2; cờ GENBID_STD_CTL, mặc định TẮT): io.ctlRun = quyết định của cả gói (answer); không có
+  // Bản chuẩn BĐK cho `check` (việc C bước 2; cờ GENBID_STD_CTL, mặc định BẬT, "0" tắt): io.ctlRun = quyết định của cả gói (answer); không có
   // thì tự quyết khi cờ bật. Ghi ctl-std.json (lệnh check của agent + checkDir đọc); cờ tắt → không tệp, check y main.
   let ctlRun = null;
   if (SC.stdCtlOn()) ctlRun = io.ctlRun || await ctlOfRun(all, { local, io: io.ctl });
@@ -7283,7 +7283,7 @@ async function answer(req, suppliers) {
     const found = await sizesFor(key, req.bidName), sizes = found.length > 1 ? found.slice(0, MAX_SIZES) : [null];
     // Bản chuẩn: MỘT quyết định cho cả gói, trước khi các cỡ máy chạy song song (buoc-5-truoc-khi-bat mục 2).
     const stdRun = await stdRunOf(suppliers);
-    // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định tắt → null): cũng MỘT quyết định cho cả gói.
+    // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định bật, "0" tắt → null): cũng MỘT quyết định cho cả gói.
     const ctlRun = await ctlRunOf(suppliers);
     const runs = await Promise.all(sizes.map(async (size, i) => {
       const dir = size ? path.join(base, String(i + 1)) : base, tag = size ? `${key}-${i + 1}` : key;
@@ -7663,7 +7663,7 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
     if (out.created.length) {
       // MỘT quyết định cho mọi cỡ máy của gói, lập khi có cấu hình mới cần đối chiếu.
       if (stdRun === undefined) stdRun = await stdRunOf(all);
-      // Bản chuẩn BĐK (cờ GENBID_STD_CTL, mặc định tắt): cũng quyết LẠI trên danh sách có NCC vừa thêm, một lần cho mọi cỡ.
+      // Bản chuẩn BĐK (cờ GENBID_STD_CTL, mặc định bật, "0" tắt): cũng quyết LẠI trên danh sách có NCC vừa thêm, một lần cho mọi cỡ.
       if (ctlRun === undefined) ctlRun = await ctlRunOf(all);
       if (ctlRun?.note) console.log(`${key}: ${ctlRun.note}`);
       // N5 (soát #1305): quyết định lại ra đường cũ thì câu ghi chú vào kết quả của cỡ máy này (như stdNote của lượt Gợi ý), không

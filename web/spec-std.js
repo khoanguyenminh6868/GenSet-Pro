@@ -42,7 +42,21 @@
     ["underspeed", "Thấp tốc độ", "dong-co", /^14$/, /^under ?speed$/],
     ["fail_to_start", "Khởi động không thành", "dong-co", null, /^(start fail|fail(ed)? to start)$/],
     ["fail_to_stop", "Dừng không thành", "dong-co", null, /^(stop fail|fail(ed)? to stop)$/],
+    // B4 câu 1 (Khoa duyệt 08/12/2026): 6 ý động cơ / máy phát của việc C Q8. id + regex GIỮ y như ENGINE_SRC cũ của suppliers/ctl-req.mjs (nay đọc lại từ đây,
+    // một bảng): lá chấm HSMT không đổi. Không gom "Low Level", "Low Pressure", tên có số thứ tự (cảm biến lập trình), tiền tố Aux / Mains / Bus / DC. Mã DSE
+    // "(IEEE C37.2 26 / 71)" chỉ khi chính dòng nêu tên (PROT_NAMECODE).
+    ["low_oil_pressure", "Áp suất dầu thấp", "dong-co", null, /^(low oil pressure|oil pressure low|low op)$/],
+    ["high_coolant_temp", "Nhiệt độ nước làm mát / động cơ cao", "dong-co", null, /^(high temp(erature)?|engine temp(erature)? high|high engine temp(erature)?|high coolant temp(erature)?|coolant temp(erature)? high)$/],
+    ["low_fuel_level", "Mức nhiên liệu thấp", "dong-co", null, /^(low fuel level|fuel level low)$/],
+    ["low_coolant_level", "Mức nước làm mát thấp", "dong-co", null, /^(low coolant level|coolant level low|low water level|water level low)$/],
+    ["charge_fail", "Lỗi sạc ắc quy", "dong-co", null, /^(charge alt(ernator)? fail(ure)?|fail(ed)? to charge)$/],
     ["low_temperature", "Nhiệt độ thấp", "dong-co", null, /^(low temp(erature)?|engine temp low)$/],
+    // B4 câu 2 a–d (Khoa duyệt 08/12/2026): regex = ĐÚNG tập tên SmartGen trong nghiem-thu/b4-ten-khac.tsv (sau protCore: bỏ hậu tố Warn / Shutdown / Alarm,
+    // tiền tố Gen / Mains). "Hở mạch cảm biến" chỉ là tên hiện trên màn: chấm HSMT "sự cố cảm biến" KHÔNG dùng id này (ctl-req.mjs).
+    ["speed_signal_loss", "Mất tín hiệu tốc độ", "dong-co", null, /^loss of speed signal$/],
+    ["sensor_open", "Hở mạch cảm biến (nhiệt độ / áp dầu / mức nhiên liệu)", "dong-co", null, /^(temp sensor open|temp sensor open circuit|temperature sensor open circuit|oil pressure sensor open|oil pressure sensor open circuit|oil pressure open circuit|fuel level sensor open|oil pressure sensor wrong)$/],
+    ["ecu_fault", "Lỗi ECU / mất liên lạc ECU", "dong-co", null, /^(ecu|ecu fail|ecu com fail|ecu comm fail|ecu comm failure)$/],
+    ["maintenance_due", "Đến hạn bảo dưỡng", "dong-co", null, /^maintenance (due|time|time due|time [123] due)$/],
     ["emergency_stop", "Dừng khẩn", "dong-co", null, /^emergency stop$/],
     ["undervoltage", "Thấp áp", "may-phat", /^27P?$/, /^under ?voltage$/],
     ["overvoltage", "Quá áp", "may-phat", /^59P?$/, /^over ?voltage$/],
@@ -58,10 +72,13 @@
     // "imbalance" (B4, 07/12/2026): SmartGen [1011] "| 56 | Gen Volt Imbalance" + "When … the voltage unbalanced value has exceeded the pre-set limit".
     ["voltage_unbalance", "Lệch áp / áp thứ tự nghịch", "may-phat", /^47$/, /^volt(age)? (unbalance|imbalance)$/],
     ["phase_sequence", "Sai thứ tự pha", "may-phat", null, /^(phase seq(uence)?( wrong| error)?|reverse phase( sequence)?)$/],
+    ["loss_of_phase", "Mất pha", "may-phat", null, /^loss of phase$/],
     ["loss_excitation", "Mất kích từ / nhận công suất phản kháng", "may-phat", /^(40|32RV)$/, /^loss (of )?excitation( fault)?$/],
     ["over_excitation", "Quá kích từ / phát công suất phản kháng", "may-phat", /^32FV$/, null],
     ["thermal", "Nhiệt độ (giám sát nhiệt)", "may-phat", /^49T?$/, null],
     ["breaker_fail", "Hỏng máy cắt", "may-phat", /^50BF$/, null],
+    // KHÔNG gom vào breaker_fail (ANSI 50BF = máy cắt không cắt được dòng sự cố): đây là lệnh đóng / mở / chuyển nguồn không thành (SmartGen 1005: tiếp điểm phụ sau lệnh đóng không đổi trạng thái).
+    ["breaker_op_fail", "Máy cắt / chuyển nguồn đóng / mở không thành", "may-phat", null, /^(breaker|switch fail|switch failure|breaker switch fail|transfer fail|c o|close failure|open failure|ground relay close failure|[12]#ats fail)$/],
     ["rocof", "Tốc độ biến thiên tần số (ROCOF)", "hoa-luoi", /^81R$/, null],
     ["vector_shift", "Nhảy pha (vector shift)", "hoa-luoi", /^78$/, null],
     ["mains_decoupling", "Bảo vệ mất lưới khi hoà (ROCOF / vector shift)", "hoa-luoi", null, null],
@@ -79,6 +96,9 @@
     ["bus_underfrequency", /^81[UL]$/, /^under ?freq(uency)?$/], ["bus_overfrequency", /^81[OH]$/, /^over ?freq(uency)?$/],
     ["mains_phase_order", /^47$/, /^phase (order fail|seq(uence)?( wrong| error)?)$/], ["rocof", /^81R$/, /^rocof$/], ["vector_shift", /^78$/, /^vector shift$/],
   ];
+  const PROT_ANYSIDE = ["breaker_op_fail"];
+  // Mã thiết bị chỉ ghi nhận khi chính dòng nêu tên chuẩn (Deep Sea "High Coolant Temperature (IEEE C37.2 26)", "Low Fuel Level (IEEE C37.2 71)"); mã đứng một mình không gom.
+  const PROT_NAMECODE = { high_coolant_temp: ["26"], low_fuel_level: ["71"] };
   // Bool không thêm dòng khi danh sách đã có một trong các tên chuẩn này (không lặp). Bool khác: cùng tên chuẩn.
   const PROT_COVER = { mains_decoupling: ["rocof", "vector_shift"] };
   // Chuẩn hoá tên nguồn trước khi so chữ: chữ thường, "." / "-" / ":" thành khoảng trắng; bỏ hậu tố mức tác động (Shutdown / Warn /
@@ -109,7 +129,12 @@
     const { t, side } = protCore(text);
     const out = [], put = (id, c) => { let e = out.find((x) => x.id === id); if (!e) out.push((e = { id, codes: [] })); if (c && !e.codes.includes(c)) e.codes.push(c); };
     if (!m) {
-      if (side === "luoi") { for (const [id, , tx] of PROT_SIDE) if (tx.test(t)) { put(id); break; } return out; }
+      if (side === "luoi") {
+        for (const [id, , tx] of PROT_SIDE) if (tx.test(t)) { put(id); break; }
+        // Tên phía lưới của máy cắt / chuyển nguồn ("Mains C/O Alarm", "Mains Switch Fail Warn"): cùng một tên chuẩn, không tách theo phía.
+        if (!out.length) { const h = PROT_CANON.find(([id, , , , tx]) => PROT_ANYSIDE.includes(id) && tx.test(t)); if (h) put(h[0]); }
+        return out;
+      }
       if (side === "dc") { if (/^under ?voltage$/.test(t)) put("aux_undervoltage"); else if (/^over ?voltage$/.test(t)) put("aux_overvoltage"); return out; }
       for (const [id, , , , tx] of PROT_CANON) if (tx && tx.test(t)) { put(id); break; }
       // "Overspeed Device" / "Underspeed Device" (Deep Sea) ghi mã nên không tới đây; "Over and under …" không đoán.
@@ -122,6 +147,8 @@
       // ANSI 47 là áp thứ tự nghịch; tên ghi "phase sequence" / "phase rotation" là sai thứ tự pha. 32 "Directional Power" không biết chiều: nguyên văn.
       if (c === "47" && /phase (sequence|rotation)/i.test(text)) { put("phase_sequence", c); continue; }
       if (c === "32" && /directional/i.test(text)) continue;
+      const nc = PROT_CANON.find(([id, , , , tx]) => tx && PROT_NAMECODE[id] && PROT_NAMECODE[id].includes(c) && tx.test(t));
+      if (nc) { put(nc[0], c); continue; }
       const hit = PROT_CANON.find(([, , , re]) => re && re.test(c));
       if (hit) put(hit[0], c);
     }

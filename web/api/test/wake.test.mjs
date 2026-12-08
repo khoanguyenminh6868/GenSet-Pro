@@ -239,6 +239,17 @@ test("botEnv (A5 soát #1299): cờ GENBID_STD_ENGINE của Vercel đi vào sand
   assert.doesNotMatch(sh.match(/unset [^\n]*/)[0], /GENBID_STD_ENGINE/, "cờ không bị unset cùng các bí mật");
 });
 
+test("botEnv (soát #1346 N2): cờ GENBID_STD_CTL của Vercel đi vào sandbox khi có (kể cả \"0\" = tắt khẩn cấp); không đặt thì không truyền, start-bot.sh chỉ chuyển tiếp, không ép giá trị", () => {
+  assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", GENBID_STD_CTL: "0" }), { GENBID_INGEST_TOKEN: "i", GENBID_STD_CTL: "0" });
+  assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i", GENBID_STD_CTL: "1" }), { GENBID_INGEST_TOKEN: "i", GENBID_STD_CTL: "1" });
+  assert.deepEqual(S.botEnv({ INGEST_TOKEN: "i" }), { GENBID_INGEST_TOKEN: "i" });
+  const sh = fs.readFileSync(new URL("../../../bot/sandbox/start-bot.sh", import.meta.url), "utf8");
+  assert.match(sh, /export GENBID_STD_CTL/);
+  const code = sh.split("\n").filter((l) => !/^\s*#/.test(l)).join("\n");
+  assert.doesNotMatch(code, /GENBID_STD_CTL=/, "start-bot.sh không gán giá trị cho cờ");
+  assert.doesNotMatch(sh.match(/unset [^\n]*/)[0], /GENBID_STD_CTL/, "cờ không bị unset cùng các bí mật");
+});
+
 // Sync theo lịch khi mọi máy Windows tắt (Khoa 18/11/2026): Vercel Cron 10:10 / 14:10 / 18:10 giờ VN, thứ Hai–thứ Sáu.
 const cron = async (env, bearer) => { const r = await call(await fresh("cron.js", env), mkReq({ bearer })); await S.lastBackground; return r; };
 const CENV = { ...ENV, CRON_SECRET: "cs" };
