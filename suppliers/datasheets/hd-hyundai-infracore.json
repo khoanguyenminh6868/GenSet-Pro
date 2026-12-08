@@ -1,0 +1,51 @@
+[
+ {
+  "n": 1001,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/fae007ca-ccd5-45d2-b1a2-7c6b2d80f64d",
+  "title": "Datasheet: P126TI",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/fae007ca-ccd5-45d2-b1a2-7c6b2d80f64d",
+  "header": [],
+  "rows": [
+   "• Generator efficiency (typical) : 94.0%",
+   "| Bore | 123mm",
+   "| Displacement liter | 11.05",
+   "| Starting voltage | 24V",
+   "| Fuel system | Mechanical Injection Pump",
+   "| Lube oil capacity (l) | Max. 23 liters , Min. 20 liters",
+   "| Cooling method | Jacket Water and Charge Air Cooled"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/13f6f47e-0259-4913-abfd-e4ba9d4ea42b",
+  "title": "Datasheet: P086TI",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/13f6f47e-0259-4913-abfd-e4ba9d4ea42b",
+  "header": [],
+  "rows": [
+   "• Generator efficiency (typical) : 93.0%",
+   "| Bore | 111mm",
+   "| Displacement liter | 8.07",
+   "| Starting voltage | 24V",
+   "| Fuel system | Mechanical Injection Pump",
+   "| Lube oil capacity (l) | Max. 15.5 liters , Min. 12 liters",
+   "| Cooling method | Fresh water forced circulation"
+  ]
+ },
+ {
+  "n": 1003,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/c1de1296-20a2-4c7f-a8b2-5af7361b3711",
+  "title": "Datasheet: P086TI-1",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/c1de1296-20a2-4c7f-a8b2-5af7361b3711",
+  "header": [],
+  "rows": [
+   "P086TI-1",
+   "• Generator efficiency (typical) : 93.0%",
+   "| Bore | 111mm",
+   "| Displacement liter | 8.07",
+   "| Starting voltage | 24V",
+   "| Fuel system | Mechanical Injection Pump",
+   "| Lube oil capacity (l) | Max. 15.5 liters , Min. 12 liters",
+   "| Cooling method | Fresh water forced circulation"
+  ]
+ }
+]
