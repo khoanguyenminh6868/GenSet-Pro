@@ -1,9 +1,8 @@
-# goi-y-cau-hinh-ghep (phiên con cloud; PR 1 #1362, PR 2 #1372 đã merge, nay PR 3)
-- 2026-12-08 19:32Z: PR 3 #1381 ĐÃ MERGE (Khoa; CI xanh: suppliers, server). Nhánh `claude/goi-y-8-cau-hinh-pr3`, đầu 0bed4b97 (từ main 8f1652dd). Đã thôi theo dõi PR.
-- Gồm (sau cờ GENBID_COMPOSED): bỏ bản sao BĐK (BĐK ghép: NCC động cơ → NCC khác của lượt → tờ hãng); "BĐK thấp nhất đủ" → ghi chú `offerNote` + `lowCtl`; makerAltFix giữ đầu phát NCC chào + check "không đạt theo tờ hãng", bản sửa là cấu hình ghép (`fixFirst` ở prep); S1 (AMF trước "chỉ tự khởi động", rồi pick); S2 (`wholeSupplier` đủ 3 model).
-- Cờ tắt ↔ main: check + rankConfigs 24/24 giống byte; prep 25/25 (540 tệp); top 30 995 lượt giống byte.
-- Cờ bật ↔ PR 2: 9/24 lượt giống, 15 đổi (bảng ở báo cáo mục 2); NCC trọn bộ 68 → 49 (19 ca S2); prep ghép 77 → 77, BĐK tờ hãng 8 → 0. Lũy đẳng: 19/21 gói 0 khác, 601812 main 107 → 0, 603983 / 612866 lỗi có sẵn.
-- Test 2.483 qua / 0 lỗi / 2 bỏ qua. Báo cáo: nghiem-thu/goi-y-cau-hinh-ghep-pr3.md; script chk-on2.mjs.
-- Câu cho điều phối: (1) BĐK NCC chào bậc cao hơn đứng trước bộ tờ hãng bậc thấp (601829-80: DSE7320 genmac thay DSE4520 MKII) — đề xuất giữ; (2) dòng không ghi đầu phát → cấu hình NCC để trống đầu phát — đề xuất giữ.
-- Chưa làm: S3, S4 (hiếm), S6 → PR 4. PR 4 (web) chờ điều phối giao.
+# goi-y-cau-hinh-ghep (phiên con cloud; PR 1 #1362, PR 2 #1372, PR 3 #1381 đã merge; nay PR 3b, PR 4 cần phiên mới)
+- 2026-12-08 21:00Z: PR 3b XONG, PR nháp #1382, nhánh `claude/goi-y-8-cau-hinh-pr3b`, đầu 2857de9b (từ main 1d4bc562). Không merge. Đang theo dõi PR.
+- Gồm (sau cờ GENBID_COMPOSED): N1 fixFirst gồm động cơ dòng không ghi đầu phát; N2 BĐK NCC khác của lượt chỉ khi không cao bậc hơn tờ hãng (askBy + gap "cần hỏi", composed.json giữ), còn lại tờ hãng + composedWhy; N3 test makerAltFix cờ bật (a–d); N4 tên đầu phát khôi phục như dòng ghi (`rowSpell`).
+- Cờ tắt ↔ main: check + rankConfigs 24/24 giống byte; prep 25/25 (540 tệp); top 30 không đo lại (do-gop không dùng hàm PR sửa).
+- Cờ bật: check 23/24 giống PR 3 (626251 #8 "TAL A42 E", N4). prep ghép 77 → 77; BĐK ghép NCC 23 → 16, tờ hãng 0 → 7 (601829-80 ×5 về DSE4520 MKII / InteliLite tờ hãng). Test 2.502 qua / 0 lỗi / 2 bỏ qua.
+- Câu cho điều phối: N1 không bảo đảm bản ghép cho 11 động cơ soát nêu (0/11): số ghép câu 7 (603983, 617747 chỉ 2), trần hãng (601829 Cummins), lượt cũ. Đề xuất giữ; nới thì phải nới số ghép / trần.
+- PR 4 (web): CHƯA làm. Ngữ cảnh phiên > 45 % → bàn giao `nghiem-thu/goi-y-cau-hinh-ghep-ban-giao-pr4.md`, CẦN PHIÊN MỚI.
 - Bị chặn: không.
