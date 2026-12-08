@@ -3,5 +3,5 @@
 - Cờ GENBID_COMPOSED tắt (không bật khi chưa kiểm số cực, Q2). Cờ tắt ↔ main: check 24/24 từng byte; prep 23/25 từng byte, 2 khác = L1 có chủ ý.
 - Test 2445/2445. Cờ bật 25 lượt: 49 ghép / 19 lượt, 0/49 đầu phát trên dòng của chính động cơ (cả danh mục).
 - Báo cáo: nghiem-thu/goi-y-cau-hinh-ghep.md (+ .tsv, script trong nghiem-thu/goi-y-cau-hinh-ghep/).
-- Chờ điều phối: soát lại #1362; chạy chay-thu.mjs trên máy Khoa; 3 câu đầu báo cáo.
+- 08:45Z điều phối: đồng ý cả 3 đề xuất; đang soát lại 29067a80; chạy thử agent để sau PR 2 (trước khi bật cờ). CI 29067a80 xanh. Chờ: kết quả soát, đạt thì điều phối merge rồi giao PR 2.
 - Bị chặn: send_message về điều phối bị từ chối (phiên cloud → phiên máy Khoa) → báo qua tệp này.
