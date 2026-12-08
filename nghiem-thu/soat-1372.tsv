@@ -1,0 +1,147 @@
+# A. 24 lượt check + rankConfigs (configmatch), main 72dcbd46 cờ tắt ↔ nhánh d5eb5204
+tbmt	luot	co_tat_giong_main	sau_check	main	nhanh_co_bat	dao_diem	ghi_chu_khong_ncc_dat	ncc_tron_bo_0_kd_truoc_giu8	danh_sach_nhanh [không đạt, loại]
+IB2600574589	0	true	5	4	5		false	4	6ETAA12.8-G21|JET444F| [0,NCC] ; YC6K520-D30|EL 314G| [0,NCC] ; YC6T600L-D22|WT544C| [0,NCC] ; YC6T550L-D21|TFW2-320-4A| [0,NCC] ; WP13D385E200|JET444F| [1,NCC]
+IB2600581294	0	true	8	7	8		true	0	SC25G690D2|JET544D| [1,NCC] ; WP13D490E310|JET544D| [1,NCC] ; 6ETAA12.8-G310|JET544D| [1,NCC] ; WP13D490E310|BW-354D| [1,NCC] ; YCT16660-G31|544C| [1,NCC] ; YC6T660L-D20|EL 354D| [1,NCC] ; YC6T660-D31|EL 354D| [1,NCC] ; YC6T660L-D20|TFW2-400-4A| [1,NCC]
+IB2600581977	0	true	5	4	5		false	4	TAD1351GE|HCI444ES|HGM6120N [0,NCC] ; P126TI|JET274K/200KW|HGM6120N [0,NCC] ; WP12D317E200|BW-314DS|HGM6120U [0,NCC] ; BF6M1015C-LA G1|UCDI274K|DSE8610 [0,NCC] ; TAD1352GE|HCI444E|HGM6120N [1,NCC]
+IB2600586587	0	true	6	6	6		false	6	YC6A245L-D21|NIANFENG NF274H|HGM6120CAN [0,NCC] ; YC6A245-D30|NIANFENG NF274H|HGM6120CAN [0,NCC] ; 6CTA8.3-G2|UCI274H|HGM6120CAN [0,NCC] ; WP6D167E200|JET274G|HGM6120N [0,NCC] ; 1106A-70TAG3|UCI274G|HGM6120N [0,NCC] ; TAD752GE|UCI274H|HGM6120N [0,NCC]
+IB2600592658	0	true	1	1	1		false	1	QSZ13-G3|TAL-A473-C| [0,NCC]
+IB2600592684	0	true	6	6	6		false	2	4B3.9-G12|TAL-A42-E(hãng)|Deepsea 6120 [0,ghép] ; 4B3.9-G12|S0L2-P1|DSE7320 [0,NCC] ; 4DW93-42D-YFD10W|TAL-A42-E(hãng)|DSE6120 [0,ghép] ; 4DX21-45D-YFD10W|TAL-A42-E(hãng)|DSE6120 [0,ghép] ; YCV2.5T45-G20|184GS|HGM6110 [0,NCC] ; DM01VP|TAL-A42-C|DSE6020 [3,NCC]
+IB2600592684	1	true	2	2	2		false	2	QSZ13-G3|HCI544C|DSE6120 [0,NCC] ; QSZ13-G3|BW-354D|DSE6120 [0,NCC]
+IB2600594596	0	true	6	5	6		false	1	QSL9-G5|Stamford HC4D|PowerCommand 1.2 [0,NCC] ; YC6MK420-D30|NIANFENG NF314E|HGM6120CAN [1,NCC] ; YC6MK420L-D20|NIANFENG NF314E|HGM6120CAN [1,NCC] ; WP10D320E200|JET444E|HGM6120N [1,NCC] ; SC12E460D2|JET444D|HGM6120N [1,NCC] ; 6LTAA9.5-G1|Stamford S4L1D-E41|HGM6120CAN [1,NCC]
+IB2600594596	1	true	2	2	2		false	1	P158LE|KH01484T|APM403 [0,NCC] ; P158LE|KH01483TO4D|APM403 [2,NCC]
+IB2600595853	0	true	1	1	1		true	1	QSZ13-G3|TAL-A473-C| [1,NCC]
+IB2600599817	0	true	0	0	0		true	0	
+IB2600601812	0	true	8	8	8	#1>2 điểm ngược HY4A140Z-D25|274C|AMF9 [0,0,0,20,2,0,0] trước YC4D140-D31|NIANFENG NF274C|HGM6120CAN [0,0,0,9,7,0,0] | #6>7 điểm ngược TAD551GE|UCI274C|DSE4520 MKII(BĐK hãng)(bản sao) [0,0,0,37,8,0,0] trước 6BT5.9-G2|UCI274C|DSE7320 [0,0,0,28,9,0,0]	false	6	HY4A140Z-D25|274C|AMF9 [0,NCC] ; YC4D140-D31|NIANFENG NF274C|HGM6120CAN [0,NCC] ; 4HTAA4.3-G34|NIANFENG NF274C|HGM6120CAN [0,NCC] ; 1104C-44TAG2|UCI274C|AMF25 [0,NCC] ; TAD551GE|UCI274C|DSE7320 [0,NCC] ; TAD551GE|UCI274C|DSE4520 MKII(BĐK hãng)(bản sao) [0,ghép] ; 6BT5.9-G2|UCI274C|DSE7320 [0,NCC] ; 6BT5.9-G2|UCI274C|DSE4520 MKII(BĐK hãng)(bản sao) [0,ghép]
+IB2600601829	0	true	6	6	6	#4>5 điểm ngược 1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE7320(bản sao) [1,0,0,33,13,0,0] trước 4M10G4D0/S|LSA 44.3 S3(hãng)|DSE4520 MKII(BĐK hãng) [1,0,0,19,11,1,0]	true	0	6BTA5.9G5|LSA 44.3 S3(hãng)|DSE4520 MKII(BĐK hãng) [0,ghép] ; 6BTA5.9G5|LSA 44.3 S3(hãng)|DSE7320(bản sao) [0,ghép] ; 1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE4520 MKII(BĐK hãng) [1,ghép] ; 1104D-E44TAG1|LSA 44.3 S3(hãng)|DSE7320(bản sao) [1,ghép] ; 4M10G4D0/S|LSA 44.3 S3(hãng)|DSE4520 MKII(BĐK hãng) [1,ghép] ; 4M10G4D0/S|LSA 44.3 S3(hãng)|DSE7320(bản sao) [1,ghép]
+IB2600602880	0	true	1	1	1		true	0	6BTAA5.9-G12|TAL-A44-J(hãng)|DSE6120 [0,ghép]
+IB2600603983	0	true	7	7	7		false	2	V20 TE2|LSA 49.3 M8(hãng)|DSE7320 MKII(BĐK hãng) [0,ghép] ; S6R2-PTAA-C|S5L1D-H41|DSE7320 [0,NCC] ; 12V2000G63|LSA 49.3 M8(hãng)|DSE7320 [0,ghép] ; DC16 078A 02-43|LSA 49.3 M8(hãng)|Deepsea 7320 [0,ghép] ; 2806A-E18TTAG4|LL7224J|DSE7320 [0,NCC] ; QSK19-G20|LSA 49.3 M8(hãng)|Deepsea 7320 [1,ghép] ; 6M33G825/5|LSA49.3 M65|DSE7320 MKII(BĐK hãng) [1,ghép]
+IB2600604739	0	true	2	1	2		false	2	TAD841GE||InteliGen [0,NCC] ; TAD734GE||InteliGen [0,NCC]
+IB2600604739	1	true	2	1	2		false	1	S12H-PTA||DSE8610 [0,NCC] ; S12R-PTA|| [1,NCC]
+IB2600607539	0	true	0	0	0		true	0	
+IB2600609805	0	true	3	3	3		true	0	6BTAA5.9-G12|TAL-A44-J(hãng)|DSE6120MK3 [0,ghép] ; 6BTAA5.9-G12|UC274F|DSE6120 [1,NCC] ; 6BTAA5.9-G12|BW-274E|DSE6120 [1,NCC]
+IB2600612866	0	true	4	4	4		false	2	D1105|PI044E|AMF25 [0,NCC] ; CAT C1.1|LC1114B|DSE7320 [0,NCC] ; 403A-11G1|PI044E|DSE7320 [1,NCC] ; 3TNV76-GGE|PI044E|AMF25 [1,NCC]
+IB2600613475	0	true	7	7	7	#2>3 điểm ngược 4Z2.3-G21|S164G12.8|HGM6120N [2,1,0,10,14,0,4] trước 4Z2.3-G21|S164G12.8|HGM4020T(BĐK hãng)(bản sao) [1,1,0,45,14,0,4] | #6>7 điểm ngược YND485D|TG164S-13|HGM6120N [3,0,0,9,16,0,1] trước YND485D|TG164S-13|HGM4020T(BĐK hãng)(bản sao) [2,0,0,44,16,0,1]	true	0	403A-15G2|S0L1-P1|Deepsea 7320 [1,NCC] ; 4Z2.3-G21|S164G12.8|HGM6120N [3,NCC] ; 4Z2.3-G21|S164G12.8|HGM4020T(BĐK hãng)(bản sao) [2,ghép] ; 4DW81-23D|BC164D|DSE7320 [2,NCC] ; 4TNV88-GGE|BC164D|DSE7320 [2,NCC] ; YND485D|TG164S-13|HGM6120N [3,NCC] ; YND485D|TG164S-13|HGM4020T(BĐK hãng)(bản sao) [2,ghép]
+IB2600617248	0	true	0	0	0		true	0	
+IB2600617747	0	true	6	6	6		true	0	QTA20V-EG2950D|GP3000-4P|HGM9510(BĐK hãng) [0,ghép] ; QTA16V-EG2660D|GP2750-4P|HGM9510(BĐK hãng) [0,ghép] ; 20V4000G24F|LSA 52.3UL16|DSE8610 [1,NCC] ; QSK78-G9|LSA 52.3 UL16(hãng)|DSE8610 MKII(BĐK hãng) [1,ghép] ; 16M55D2900E310|LK734HG|DSE8610 MKII(BĐK hãng) [1,ghép] ; YC16VC3600-D31|NIANFENG NF564D|HGM9510 [2,NCC]
+IB2600626251	0	true	9	8	8		false	1	4BT3.9-G2|TAL 042 E(hãng)|DSE7320 [0,ghép] ; 4ZT3.2-G21|JET184J|DSE7320 [0,NCC] ; RDC4-N1|RC184H|DSE7320 MKII(BĐK hãng) [0,ghép] ; BFM3T|BC184J|DSE7320 [1,NCC] ; JE493ZLDB-02|184J|DSE7320 [1,NCC] ; 4DX21-53D|PI144J|DSE7320 MKII(BĐK hãng) [1,ghép] ; 4DX21-53D|PI144J|DSE7410(bản sao) [1,NCC] ; Y4102ZD|TG184S-32|DSE7320 MKII(BĐK hãng) [2,ghép]
+
+# B. Cấu hình ghép do prep dựng (cờ bật, nhánh): 9 thư mục lượt có thay đổi N1 / N2. kiem = nguồn nguyên văn + không cùng dòng động cơ + kVA tờ hãng ≥ cỡ
+tbmt_co	G	dong_co	dau_phat	bdk	kva_to_hang	kiem
+IB2600592684 30 kVA	G1	4B3.9-G12 (Cummins) sr-genset[2002]	KAL184E3 [NCC sr-genset]		31	OK
+IB2600592684 30 kVA	G2	YC4D60-D21 (Yuchai) penlucky[101]	TAL-A42-C [NCC sr-genset]		30	OK
+IB2600592684 30 kVA	G3	WP2.3D33E201 (Weichai) penlucky[103]	PI144G [NCC sanq-power]		30	OK
+IB2600592684 30 kVA	G4	Y4105D (Yangdong) acepow-fuan[114]	TAL-A42-C [NCC sr-genset]		30	OK
+IB2600592684 30 kVA	G5	WP2.3D40E201 (Weichai) penlucky[103]	TAL-A42-C [NCC sr-genset]		30	OK
+IB2600595853 	G1	QSZ13-G3 (Cummins) rcg-power[101]	WT544D [NCC wintpower]		500	OK
+IB2600595853 	G2	WD269TAD43 (Wudong) wintpower[116]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600595853 	G3	WP13D490E310 (Weichai) penlucky[103]	S5L1D-D4 [NCC rcg-power]		500	OK
+IB2600595853 	G4	YC6K660-D30 (Yuchai) penlucky[101]	HCI544D [NCC sanq-power]		500	OK
+IB2600595853 	G5	YC6TD780-D31 (Yuchai) penlucky[101]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600595853 	G6	2506C-E15TAG2 (Perkins) fdk-energy[103]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600595853 	G7	SC25G690D2 (SDEC) fdk-energy[108]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600626251 	G1	RDC4-N1 (Mitsubishi) rcg-power[126]	LSA 42.3 S5 [NCC longkai-power]	DSE7310 MKII [tờ hãng]	40	OK
+IB2600626251 	G2	4M06G44/5 (Baudouin) longkai-power[108]	PI144K [NCC sanq-power]	DSE7320 [NCC elitech-power]	42.5	OK (dòng ghi "DeepSea 7320 MKII"; bộ kiểm so chữ dồn báo nhầm; không đổi trong PR này)
+IB2600592684 500 kVA	G1	QSZ13-G3 (Cummins) rcg-power[101]	ECO40 3S4C [NCC jet-power]		500	OK
+IB2600592684 500 kVA	G2	TAD1651GE (Volvo Penta) dingbo[108]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592684 500 kVA	G3	6M21G550/5 (Baudouin) longkai-power[108]	HCI544C [NCC koten-power]		500	OK
+IB2600592684 500 kVA	G4	WD269TAD43 (Wudong) wintpower[116]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592684 500 kVA	G5	TBD234V12 (Deutz) rise-power[109]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592684 500 kVA	G6	6M33G660/5 (Baudouin) longkai-power[108]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592684 500 kVA	G7	DP158LD (Doosan / Hyundai) sr-genset[2010]	LSA 47.2 m7 [NCC dingbo]		500	OK
+IB2600601829 80 kVA	G1	NEF45SM3 (FPT) genmac[2040]	ECP32 2L4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 80 kVA	G2	4045TFU20 (John Deere) genmac[2058]	ECP32 2L4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 80 kVA	G3	NEF45TE1P (FPT) genmac[2144]	ECP32 2L4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 80 kVA	G4	BI-4HK1X (Isuzu) denyo[2029]	ECP32 2L4 C [tờ hãng]	InteliLite 4 AMF20 [tờ hãng]		OK
+IB2600601829 80 kVA	G5	DD-6BG1T (Isuzu) denyo[2012]	ECP32 2L4 C [tờ hãng]	InteliLite 4 AMF20 [tờ hãng]		OK
+IB2600601829 80 kVA	G6	QSB5-G3 (Cummins) tecnogen[2002]	ECP32 2L4 C [tờ hãng]	DSE4520 MKII [tờ hãng]		OK
+IB2600601829 80 kVA	G7	4M11G90/5 (Baudouin) cgm-italia[101]	ECP32 2L4 C [tờ hãng]	DSE4520 MKII [tờ hãng]		OK
+IB2600601829 80 kVA	G8	4045HFG82 (John Deere) tecnogen[2006]	ECP32 2L4 C [tờ hãng]	DSE4520 MKII [tờ hãng]		OK
+IB2600592658 	G1	QSZ13-G3 (Cummins) rcg-power[101]	ECO40 3S4C [NCC jet-power]		500	OK
+IB2600592658 	G2	TAD1651GE (Volvo Penta) dingbo[108]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592658 	G3	6M21G550/5 (Baudouin) longkai-power[108]	LSA 47.2 m7 [NCC dingbo]		500	OK
+IB2600592658 	G4	WD269TAD43 (Wudong) wintpower[116]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592658 	G5	TBD234V12 (Deutz) rise-power[109]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592658 	G6	6M33G660/5 (Baudouin) longkai-power[108]	TAL-A473-C [NCC rcg-power]		500	OK
+IB2600592658 	G7	DP158LD (Doosan / Hyundai) sr-genset[2010]	LSA 47.2 m7 [NCC dingbo]		500	OK
+IB2600602880 	G1	6BTAA5.9-G12 (Cummins) wintpower[110]	LSA44.3 L10 [NCC dingbo]		150	OK
+IB2600602880 	G2	TAD731GE (Volvo Penta) dingbo[108]	WT-274F [NCC weiman-fujian]		160	OK
+IB2600602880 	G3	1106A-70TAG2 (Perkins) sr-genset[2004]	WT-274F [NCC weiman-fujian]		160	OK
+IB2600602880 	G4	WP6D152E200 (Weichai) penlucky[103]	LSA44.3 L10 [NCC dingbo]		150	OK
+IB2600602880 	G5	R6105IZLD (Ricardo) uleengen[5001]	TAL-A44-J [NCC wintpower]		150	OK
+IB2600602880 	G6	WP6D152E201 (Weichai) penlucky[103]	TAL-A44-J [NCC wintpower]		150	OK
+IB2600602880 	G7	6HTAA6.5-G32 (SDEC) fdk-energy[103]	TAL-A44-J [NCC wintpower]		150	OK
+IB2600601829 15 kVA	G1	404A-22G1 (Perkins) genmac[2006]	ECP28 2S4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 15 kVA	G2	4M06G20/5 (Baudouin) interpower-international[2004]	ECP28 2S4 C [tờ hãng]	DSE4520 [NCC interpower-international]		OK
+IB2600601829 15 kVA	G3	4M06G4D0/S (Baudouin) genmac[2098]	ECP28 2S4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 15 kVA	G4	4TNV88-BIECS (Yanmar) genmac[2152]	ECP28 2S4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 15 kVA	G5	4TNV88-BGMF (Yanmar) genmac[2087]	ECP28 2S4 C [tờ hãng]	DSE7320 [NCC genmac]		OK
+IB2600601829 15 kVA	G6	BV-4LE2 (Isuzu) denyo[2032]	ECP28 2S4 C [tờ hãng]	InteliLite 4 AMF20 [tờ hãng]		OK
+IB2600601829 15 kVA	G7	S4L2 (Mitsubishi) geko-gemmingen[2005]	ECP3 3L4 C [tờ hãng]	DSE4520 MKII [tờ hãng]		OK
+IB2600609805 	G1	6BTAA5.9-G12 (Cummins) wintpower[110]	LSA44.3 L10 [NCC dingbo]		150	OK
+IB2600609805 	G2	TAD731GE (Volvo Penta) dingbo[108]	WT-274F [NCC weiman-fujian]		160	OK
+IB2600609805 	G3	1106A-70TAG2 (Perkins) sr-genset[2004]	WT-274F [NCC weiman-fujian]		160	OK
+IB2600609805 	G4	WP6D152E200 (Weichai) penlucky[103]	LSA44.3 L10 [NCC dingbo]		150	OK
+IB2600609805 	G5	R6105IZLD (Ricardo) uleengen[5001]	TAL-A44-J [NCC wintpower]		150	OK
+IB2600609805 	G6	WP6D152E201 (Weichai) penlucky[103]	TAL-A44-J [NCC wintpower]		150	OK
+IB2600609805 	G7	6HTAA6.5-G32 (SDEC) fdk-energy[103]	TAL-A44-J [NCC wintpower]		150	OK
+
+# C. Số ghép prep main ↔ nhánh (25 lượt)
+IB2600574589  ước 20→10 dựng 2→2  
+IB2600581294  ước 21→9 dựng 2→2  
+IB2600581977  ước 20→11 dựng 2→2  
+IB2600586587  ước 20→13 dựng 2→2  
+IB2600592658  ước 11→1 dựng 2→7 thêm/đổi 5 
+   THÊM 6M21G550/5 (Baudouin) + LSA 47.2 m7 [NCC dingbo] + 
+   THÊM WD269TAD43 (Wudong) + TAL-A473-C [NCC rcg-power] + 
+   THÊM TBD234V12 (Deutz) + TAL-A473-C [NCC rcg-power] + 
+   THÊM 6M33G660/5 (Baudouin) + TAL-A473-C [NCC rcg-power] + 
+   THÊM DP158LD (Doosan / Hyundai) + LSA 47.2 m7 [NCC dingbo] + 
+IB2600592684 30 kVA ước 7→3 dựng 2→5 thêm/đổi 3 
+   THÊM WP2.3D33E201 (Weichai) + PI144G [NCC sanq-power] + 
+   THÊM Y4105D (Yangdong) + TAL-A42-C [NCC sr-genset] + 
+   THÊM WP2.3D40E201 (Weichai) + TAL-A42-C [NCC sr-genset] + 
+IB2600592684 500 kVA ước 11→1 dựng 2→7 thêm/đổi 5 
+   THÊM 6M21G550/5 (Baudouin) + HCI544C [NCC koten-power] + 
+   THÊM WD269TAD43 (Wudong) + TAL-A473-C [NCC rcg-power] + 
+   THÊM TBD234V12 (Deutz) + TAL-A473-C [NCC rcg-power] + 
+   THÊM 6M33G660/5 (Baudouin) + TAL-A473-C [NCC rcg-power] + 
+   THÊM DP158LD (Doosan / Hyundai) + LSA 47.2 m7 [NCC dingbo] + 
+IB2600594596 300 kVA ước 19→13 dựng 2→2  
+IB2600594596 400 kVA ước 13→9 dựng 2→2  
+IB2600595853  ước 8→1 dựng 2→7 thêm/đổi 5 
+   THÊM WP13D490E310 (Weichai) + S5L1D-D4 [NCC rcg-power] + 
+   THÊM YC6K660-D30 (Yuchai) + HCI544D [NCC sanq-power] + 
+   THÊM YC6TD780-D31 (Yuchai) + TAL-A473-C [NCC rcg-power] + 
+   THÊM 2506C-E15TAG2 (Perkins) + TAL-A473-C [NCC rcg-power] + 
+   THÊM SC25G690D2 (SDEC) + TAL-A473-C [NCC rcg-power] + 
+IB2600599817  ước null→null dựng 0→0  
+IB2600601812  ước 18→13 dựng 2→2  
+IB2600601829 15 kVA ước 1→1 dựng 7→7 thêm/đổi 1 mất/đổi 1
+   ĐỔI S4L2 (Mitsubishi) + ECP3 3L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  ECP3 3L4 C [tờ hãng] + DSE4520 MKII [tờ hãng]
+IB2600601829 80 kVA ước 0→0 dựng 8→8 thêm/đổi 3 mất/đổi 3
+   ĐỔI QSB5-G3 (Cummins) + ECP32 2L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  ECP32 2L4 C [tờ hãng] + DSE4520 MKII [tờ hãng]
+   ĐỔI 4M11G90/5 (Baudouin) + ECP32 2L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  ECP32 2L4 C [tờ hãng] + DSE4520 MKII [tờ hãng]
+   ĐỔI 4045HFG82 (John Deere) + ECP32 2L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  ECP32 2L4 C [tờ hãng] + DSE4520 MKII [tờ hãng]
+IB2600602880  ước 8→1 dựng 2→7 thêm/đổi 5 
+   THÊM 1106A-70TAG2 (Perkins) + WT-274F [NCC weiman-fujian] + 
+   THÊM WP6D152E200 (Weichai) + LSA44.3 L10 [NCC dingbo] + 
+   THÊM R6105IZLD (Ricardo) + TAL-A44-J [NCC wintpower] + 
+   THÊM WP6D152E201 (Weichai) + TAL-A44-J [NCC wintpower] + 
+   THÊM 6HTAA6.5-G32 (SDEC) + TAL-A44-J [NCC wintpower] + 
+IB2600603983  ước 9→6 dựng 2→2  
+IB2600604739 250 kVA ước null→null dựng 0→0  
+IB2600604739 1.000 kVA ước null→null dựng 0→0  
+IB2600607539  ước null→null dựng 0→0  
+IB2600609805  ước 8→1 dựng 2→7 thêm/đổi 5 
+   THÊM 1106A-70TAG2 (Perkins) + WT-274F [NCC weiman-fujian] + 
+   THÊM WP6D152E200 (Weichai) + LSA44.3 L10 [NCC dingbo] + 
+   THÊM R6105IZLD (Ricardo) + TAL-A44-J [NCC wintpower] + 
+   THÊM WP6D152E201 (Weichai) + TAL-A44-J [NCC wintpower] + 
+   THÊM 6HTAA6.5-G32 (SDEC) + TAL-A44-J [NCC wintpower] + 
+IB2600612866  ước null→null dựng 0→0  
+IB2600613475  ước 16→12 dựng 2→2  
+IB2600617248  ước null→null dựng 0→0  
+IB2600617747  ước 19→13 dựng 2→2  
+IB2600626251  ước 16→13 dựng 2→2 thêm/đổi 1 mất/đổi 1
+   ĐỔI RDC4-N1 (Mitsubishi) + LSA 42.3 S5 [NCC longkai-power] + InteliGen NT [tờ hãng]  →  LSA 42.3 S5 [NCC longkai-power] + DSE7310 MKII [tờ hãng]
+tổng 49 → 77 lỗi 0 lượt 25
