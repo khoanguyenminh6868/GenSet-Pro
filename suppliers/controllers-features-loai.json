@@ -1237,6 +1237,42 @@
    {
     "line": "| • Advanced SMS control and | • 132 x 64 pixel ratio display for",
     "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| messaging (additional GSM | • DSE2548LEDExpansionModule",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| with single or multiple mains (utility) | and SMS messaging.",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| • Advanced SMS control and fault | • Real-time clock provides",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| messaging (additional GSM | accurate event logging | • DSE2548LEDExpansionModule",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Advanced SMS messaging | ingress | 0 V to 10 V DC",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Start & stop capability via SMS | application requirements",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| and SMS messaging. | control panel with the supplied sealing gasket.",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Advanced SMS messaging | • Licence-free PC software",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
+   },
+   {
+    "line": "| Start & stop capability via SMS | resistance to water ingress",
+    "why": "soát #1356 (08/12/2026): SMS gửi qua modem / mô-đun ngoài, không phải chức năng có sẵn của bộ điều khiển"
    }
   ],
   "data_logging": [

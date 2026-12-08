@@ -58,5 +58,22 @@
    "| Coolant capacity (l) | 229",
    "| Limiting ambient temp.** (°C) | 45"
   ]
+ },
+ {
+  "n": 1005,
+  "url": "https://machinery.fi/wp-content/uploads/qsk50-g7.pdf",
+  "title": "Datasheet: QSK50-G7",
+  "from": "https://machinery.fi/wp-content/uploads/qsk50-g7.pdf",
+  "header": [],
+  "rows": [
+   "QSK50-G7",
+   "| Bore mm | 159",
+   "| Displacement litre | 50.3",
+   "| Cylinder block | 16 cylinder",
+   "| Fuel system | Cummins direct injection MCRS",
+   "| Lube oil capacity (l) | 234.7",
+   "| Coolant capacity (l) | 294",
+   "| Limiting ambient temp.** (°C) | 50"
+  ]
  }
 ]

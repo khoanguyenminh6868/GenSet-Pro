@@ -125,5 +125,27 @@
    "| Fuel consumption 75% load (g/kWh)5 | 206 | 210 | 213 | 217 | 208 | 213 | 213 | 219",
    "| Fuel consumption 50% load (g/kWh)5 | 214 | 222 | 220 | 227 | 216 | 225 | 223 | 232"
   ]
+ },
+ {
+  "n": 1007,
+  "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S6R2-PTA.pdf",
+  "title": "Datasheet: S6R2-PTA",
+  "from": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S6R2-PTA.pdf",
+  "header": [],
+  "rows": [
+   "S6R2-PTA",
+   "| Cooling system | water and charge-air cooling circuits",
+   "| Engine type | 4-stroke, diesel",
+   "| Cylinder configuration | 6 in-line",
+   "| Bore x stroke (mm) | 170 x 220",
+   "| Total displacement (l) | 29.96",
+   "| Electrical system (V) | 24",
+   "| Dry weight (kg) | 2900 | Rotation (ISO 1204)",
+   "| Aspiration | turbocharged",
+   "| Output (bhp) | 878 | 851 | 717 | 697 | 798 | 771 | 650 | 630",
+   "| Fuel consumption 100% load (g/kWh)5 | 194 | 201 | 190 | 192 | 194 | 200 | 190 | 192",
+   "| Fuel consumption 75% load (g/kWh)5 | 197 | 202 | 192 | 195 | 199 | 205 | 193 | 197",
+   "| Fuel consumption 50% load (g/kWh)5 | 207 | 215 | 200 | 205 | 210 | 220 | 203 | 208"
+  ]
  }
 ]
