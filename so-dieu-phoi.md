@@ -62,7 +62,10 @@ Lịch dò: send_later 45–60 phút.
 
 ## VIỆC MỞ KHÁC
 
-- Codex review toàn mã: 336 mục (High 98 / Medium 171 / Low 67). Kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC). Khoa 09/12 "sửa đi" → 22:51Z giao BƯỚC 0 (chỉ đọc) 5 phiên MÁY: A web `session_011tAj4RABYZ8QYBroka4XUD`, B bot `session_011tAj4Ru11jm2b9voeXsFXc`, C phân tích `session_011tAj4PENGXXsW3oGuvpDSK`, D config-bot (opus) `session_011tAj4N4W9qYPK5xtff9Zxn`, E NCC `session_011tAj4Sa61WG3S6S67zP3Xs`. Kết quả ở `kiem\<nhóm>.md` trên máy (KHÔNG đưa chi tiết lỗ hổng lên git vì repo public). Xong → gộp danh sách cuối trình Khoa → bước 1 sửa theo chủ đề.
+- Codex review toàn mã: 336 mục (High 98 / Medium 171 / Low 67). Kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC). Bước 0 (chỉ đọc) A 55 / B 35 / C 21 / D 46 mục XONG (kiem\<nhóm>.md trên máy, KHÔNG đưa chi tiết lỗ hổng lên git vì repo public); E NCC `session_011tAj4Sa61WG3S6S67zP3Xs` còn chạy (thêm R047, R048, R296–R306).
+  - BƯỚC 1 SỬA (23:18Z, phiên MÁY): A web (opus) `session_011tAj4PEN1YJg6HqJ6sdFpX` (R319 trước; R024 sửa schema.sql, KHÔNG tự áp Supabase — hỏi Khoa); B bot `session_011tAj4PeiywfsPMjChCg1mZ` (R030 trước; kèm log Sync-DieuPhoi); C phân tích `session_011tAj4SBFaQvzotPEwcfjii` (R197 trước). Trạng thái trang-thai/codex-sua-{A,B,C}.md.
+  - D config-bot: CHỜ Gợi ý PR 3c merge (cùng tệp config-bot.mjs) rồi mới giao (opus; xuất xứ / R249 / R237 đo top 30). E: giao sau khi bước 0 E xong.
+  - PR mở → soát (độc lập cho PR nghiệp vụ / bảo mật; soát nhẹ cho Low) → merge. Mô tả PR không chi tiết khai thác.
 - Luật tải datasheet: tải trực tiếp trước; bị chặn / cần JS thì dùng Firecrawl khoá 1; gặp 402 thì dùng khoá 2 (`suppliers/firecrawl.mjs`).
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con dùng `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
@@ -73,12 +76,9 @@ Lịch dò: send_later 45–60 phút.
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- (Codex review: Khoa 09/12 đã chốt 3 câu — R024 chỉ superadmin ghi; R188 không cách ly; làm cả Low. Ghi ở KE-HOACH-SUA.md mục 5.)
-- Codex bước 0 nhóm D xong (kiem\D-config.md, 46 mục: 43 đúng, 3 không đáng, 0 sai). 7 câu nghiệp vụ hỏi Khoa: xuất xứ R230, R240, R244, R250; xếp hạng R249, R237, R246 (đề xuất trong báo cáo: làm R249, R237 + đo top 30; R246 để sau).
-- Codex bước 0 A (web, 55 mục), B (35), C (21) xong (kiem\*.md trên máy). Nhóm A hỏi 3 câu: R024 (a) giữ cho thành viên ghi 6 kết quả bot trang ghi hộ (compare, hsdt, translation_edit, configmatch, tlkt, hsmt/hsmttext) — đề xuất giữ; (b) loại trừ / xoá NCC (supexcl / supdeleted) không tính là "duyệt" — đề xuất không; R334 khoá đổi NCC khi dòng giá đã có tệp / giá — đề xuất khoá. Mã chưa nhóm nào nhận (R047, R048, R296–R306) đã giao thêm nhóm E.
 - (Câu mới phát sinh ghi thêm vào đây.)
 
-Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa (bắt đầu bước 0).
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa, R024 chỉ superadmin, R188 bỏ, làm cả Low, rồi "làm hết như đề xuất" 10 câu bước 0 (R024 a/b, R334, R230, R240, R244, R250, R249, R237; R246 để sau) — ghi đủ ở KE-HOACH-SUA.md mục 5.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
