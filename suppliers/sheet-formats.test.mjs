@@ -130,10 +130,16 @@ test("cgm: model tổ máy, prime / standby, động cơ, xi lanh, đường kí
   const s4b = read("cgm-italia", "Datasheet: 1500CU", CGM1500);
   assert.equal(spec(s4b.out[0], "disp"), undefined);
   assert.ok(s4b.notes.some((n) => /dung tích không ghi đơn vị/.test(n.reason)));
-  // green-power: "| Cylindrée totale | Cilindrada | 8800" (không đơn vị) cũng vậy; "1391 cc" đọc như trước
-  const gpBare = read("green-power-generators", "Datasheet: GP11 A/K-SV", GP11.map((l) => l.replace("1391 cc", "1391"))).out[0];
-  assert.equal(spec(gpBare, "disp"), undefined);
+  // green-power: "| Cylindrée totale | Cilindrada | 8800" (không đơn vị): NGOẠI LỆ Khoa 08/12/2026 chỉ cho tờ green-power, đọc là cc
+  // (giá trị "1391" nguyên văn + `unitCell: "cc"`, dòng lưu vẫn là dòng không đơn vị của tờ, có note); cgm SERIE 4 ở trên vẫn không đọc.
+  const gpBareRows = GP11.map((l) => l.replace("1391 cc", "1391")), gpBareR = read("green-power-generators", "Datasheet: GP11 A/K-SV", gpBareRows), gpBare = gpBareR.out[0];
+  assert.equal(spec(gpBare, "disp"), "1391");
+  assert.equal(gpBare.specs.find((x) => x.key === "disp").unitCell, "cc");
   assert.equal(spec(gpBare, "cyl"), "3");
+  assert.ok(gpBare.lines.rows.includes("| Cylindrée totale | Cilindrada | 1391"));
+  assert.ok(gpBareR.notes.some((n) => /đọc là cc theo Khoa 08\/12\/2026/.test(n.reason)));
+  // ngoại lệ không áp cho tờ khí PSI / NCC khác: dropspec theo tờ hãng vẫn đứng sau (GP1000 6M31 bỏ cả cyl và disp)
+  assert.equal(spec(read("green-power-generators", "Datasheet: GP1000 SM/B", GP1000.map((l) => l.replace("31800 cc", "31800"))).out[0], "disp"), undefined);
   const s4 = read("cgm-italia", "Datasheet: 1500CU", CGM1500).out[0];
   assert.equal(s4.genset, "1500CU");
   assert.equal(s4.model, "QSK50-G4");
@@ -145,9 +151,37 @@ test("chỉ đọc khi tiêu đề đúng model của tờ, chỉ dải 1001–1
   assert.equal(read("cgm-italia", "Datasheet: 90B", CGM80B).out.length, 0);
   assert.equal(read("cgm-italia", "Datasheet: 80B", CGM80B, 2001).out.length, 0);
   assert.equal(read("other-supplier", "Datasheet: 80B", CGM80B).out.length, 0);
-  // ô không đúng dạng giá trị bị bỏ, không sửa ("6 in linea – in line – en ligne")
+  // "6 in linea – in line – en ligne": số xi lanh đứng trước, chữ "in line" là của chính tờ → "6 in line"; dạng khác vẫn bị bỏ, không sửa
   const rows = CGM80B.map((l) => (l.endsWith("N. cylindres | 4") ? "| N. cilindri – Nr. of cylinders – N. cylindres | 6 in linea – in line – en ligne" : l));
-  assert.equal(spec(read("cgm-italia", "Datasheet: 80B", rows).out[0], "cyl"), undefined);
+  assert.equal(spec(read("cgm-italia", "Datasheet: 80B", rows).out[0], "cyl"), "6 in line");
+  const odd = CGM80B.map((l) => (l.endsWith("N. cylindres | 4") ? "| N. cilindri – Nr. of cylinders – N. cylindres | a V – 90° en ligne" : l));
+  assert.equal(spec(read("cgm-italia", "Datasheet: 80B", odd).out[0], "cyl"), undefined);
+});
+
+// Ô còn trống của #1343 đọc được (soat-1343, Khoa 08/12/2026): đơn vị dính số, KVA chữ hoa, dòng tần số đứng TRƯỚC dòng tên tổ máy,
+// đường kính "91,4 x 127" dấu phẩy. Chữ đọc từ sources/ (GP280-HYUNDAI, GP1120, 25CU).
+test("green-power: công suất dính đơn vị / KVA chữ hoa, tần số khi dòng PERFORMANCES đứng trước dòng tên", () => {
+  const glued = GP11.map((l) => l.replace("| PRP | PRP | PRP | PRP | 10 kVA", "| PRP | PRP | PRP | PRP | 10KVA").replace("| PRP | PRP | PRP | PRP | 8 kW", "| PRP | PRP | PRP | PRP | 7.6kW").replace("| ESP | ESP | ESP | ESP | 11 kVA", "| ESP | ESP | ESP | ESP | 11 KVA"));
+  assert.deepEqual(read("green-power-generators", "Datasheet: GP11 A/K-SV", glued).out[0].power, { prime: { kVA: 10, kW: 7.6 }, standby: { kVA: 11, kW: 8.8 } });
+  // GP1120-BAUDOUIN: "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz" rồi các dòng PRP / ESP, tên tổ máy "GP1120 A/B" ở dòng trơ SAU
+  const late = [GP11[1], GP11[2], GP11[3], GP11[4], GP11[5], "GP1120 A/B", ...GP11.slice(6)];
+  const o = read("green-power-generators", "Datasheet: GP1120 A/B", late).out[0];
+  assert.equal(o.freq, 50);
+  assert.equal(o.genset, "GP1120 A/B");
+  assert.equal(o.line, "GP1120 A/B"); // dòng tổ máy vẫn đứng đầu `rows`
+  // dòng "| MOTEUR | MOTOR | 50Hz | 60Hz" của phần động cơ KHÔNG phải dòng tần số
+  const noPerf = GP11.filter((l) => !/PERFORMANCES/.test(l)).concat(["| MOTEUR | MOTOR | 50Hz | 60Hz"]);
+  assert.equal(read("green-power-generators", "Datasheet: GP11 A/K-SV", noPerf).out[0].freq, null);
+  // đọc lại trên dòng đã lưu cho cùng kết quả
+  assert.deepEqual(C.sheetPick("green-power-generators", C.sheetPick("green-power-generators", late).rows).rows, C.sheetPick("green-power-generators", late).rows);
+});
+
+test("cgm: đường kính × hành trình ghi dấu phẩy thập phân ('91,4 x 127' + dòng mm)", () => {
+  const rows = CGM80B.map((l) => l.replace("105 x 130", "91,4 x 127"));
+  const o = read("cgm-italia", "Datasheet: 80B", rows).out[0];
+  assert.equal(spec(o, "bore"), "91,4 x 127 mm");
+  // không có dòng "mm" sau: không đoán đơn vị
+  assert.equal(spec(read("cgm-italia", "Datasheet: 80B", rows.filter((l, i) => !(l === "mm" && rows[i - 1].includes("Bore x stroke")))).out[0], "bore"), undefined);
 });
 
 test("sheetPick đọc tờ đầy đủ ra đúng các dòng lưu (đọc lại trên dòng lưu cho cùng kết quả)", () => {

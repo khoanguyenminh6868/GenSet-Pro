@@ -2776,15 +2776,18 @@
       o.genset = cg.find((c) => /^GP ?\S+ A\/[A-Z]+(-[A-Z]+)?$/.test(c)) || cg.find((c) => GSET.test(c));
       if (!o.genset) return null;
       keep(gi);
-      const fi = L.findIndex((l, i) => i > gi && /\| 50Hz \| 60Hz$/.test(l));
+      // The "PERFORMANCES" header may come BEFORE the line naming the set ("GP1120 A/B" written bare after it; the "| MOTEUR | MOTOR |
+      // 50Hz | 60Hz" header is another section's): found by its own first cell, wherever it stands (soat #1343).
+      const fi = L.findIndex((l) => /^\| PERFORMANCES DU GROUP \| .*\| 50Hz \| 60Hz$/.test(l));
       if (fi >= 0 && L.slice(fi + 1).some((l) => /^\| PRP \| PRP \| PRP \| PRP \| /.test(l))) { keep(fi); o.freq = 50; }
       const power = {};
       for (const [lvl, re] of [["prime", /^\| PRP \| PRP \| PRP \| PRP \| /], ["standby", /^\| ESP \| ESP \| ESP \| ESP \| /]]) {
         for (let i = 0; i < L.length; i++) {
           if (!re.test(L[i])) continue;
-          const m = String(cellsOf(L[i])[4] || "").match(/^(\d+(?:[.,]\d+)?) (kVA|kW)$/);
-          if (!m || (power[lvl] || {})[m[2]] != null) continue;
-          (power[lvl] = power[lvl] || {})[m[2]] = +m[1].replace(",", ".");
+          // The unit may stand glued to the figure ("200kW", "743kVA") or in capitals ("200 KVA"): the same unit as written.
+          const m = String(cellsOf(L[i])[4] || "").match(/^(\d+(?:[.,]\d+)?)\s*(kVA|kW)$/i), u = m && (m[2].toLowerCase() === "kva" ? "kVA" : "kW");
+          if (!m || (power[lvl] || {})[u] != null) continue;
+          (power[lvl] = power[lvl] || {})[u] = +m[1].replace(",", ".");
           keep(i);
         }
       }
@@ -2835,7 +2838,12 @@
         const unit = { disp: "cc", bore: "mm" }[key];
         const withUnit = unit && L[i + 1] === unit;
         if (withUnit) sp.value = `${sp.value} ${unit}`;
-        if (SPEC[key].ok.test(sp.value)) { keep(i); if (withUnit) keep(i + 1); o.specs.push(sp); }
+        // "91,4 x 127" (decimal comma, bore): kept as written, spec-norm reads the comma. "6 in linea – in line – en ligne": the sheet's own
+        // English words "in line" after the number (SPEC.cyl.ok has no "linea").
+        const cm = key === "cyl" && sp.value.match(/^(\d{1,2}) in linea – in line – en ligne$/i);
+        if (cm) sp.value = `${cm[1]} in line`;
+        const commaBore = key === "bore" && withUnit && /^\d+,\d+ x \d+(,\d+)? mm$/.test(sp.value);
+        if (commaBore || SPEC[key].ok.test(sp.value)) { keep(i); if (withUnit) keep(i + 1); o.specs.push(sp); }
       }
       o.rows = rows;
       return o;
@@ -2865,7 +2873,12 @@
     // cgm "SERIE 4" sheets): left out, not given "cc" by its size; a figure normFig cannot compare votes against the majority of
     // every supplier (đo top 30 #1343).
     const bare = specs.filter((sp) => sp.key === "disp" && /^\d+([.,]\d+)?$/.test(sp.value));
-    if (bare.length) { note(null, "tờ trong danh sách SHEET_FORMATS: dung tích không ghi đơn vị, không đọc", bare[0].value); specs = specs.filter((sp) => !bare.includes(sp)); }
+    // EXCEPTION for the green-power sheets only (Khoa 08/12/2026: 33 sheets write the displacement with no unit, "8800", "18130"): read as cc,
+    // the value stays the sheet's figure word for word ("8800", it must be in the stored row) and the spec carries `unitCell: "cc"`, which
+    // spec-norm / config-bot / spec-standard already read as the unit cell. Not a rule of spec-norm nor of any other supplier (cgm "SERIE 4"
+    // sheets: still left out).
+    if (bare.length && x.supplierId === "green-power-generators") { specs = specs.map((sp) => (bare.includes(sp) ? { ...sp, unitCell: "cc" } : sp)); note(null, "tờ trong danh sách SHEET_FORMATS: dung tích không ghi đơn vị, đọc là cc theo Khoa 08/12/2026", bare[0].value); }
+    else if (bare.length) { note(null, "tờ trong danh sách SHEET_FORMATS: dung tích không ghi đơn vị, không đọc", bare[0].value); specs = specs.filter((sp) => !bare.includes(sp)); }
     for (const d of x.drop || []) {
       if (d.genset !== o.genset || d.engine !== o.engine || !specs.some((sp) => d.keys.includes(sp.key))) continue;
       note(o.rows.indexOf(o.line), "bỏ thông số theo tờ", `${d.keys.join(", ")}: ${d.khoa}, ${d.why}`);
