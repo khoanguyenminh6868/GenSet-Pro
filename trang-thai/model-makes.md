@@ -4,5 +4,5 @@
 - verify 0 lỗi; test suppliers 2.484 (0 lỗi, 2 bỏ qua), spec-norm 207 / 207; quality --check không xấu đi.
 - check-all (21 configmatch, mọi check mọi cấu hình): main ↔ PR cũ ↔ PR mới giống từng byte.
 - Top 30 (995 lượt, cùng bidhist 08/12): PR cũ → PR mới đổi đúng 1 lượt (IB2400562787#0: rcg R58GE/R504 230 → 150 ra hạng 23, bobig vào hạng 30); C13 cat-tianjin −60 ở 33 lượt ngoài top 30. main → PR: 250 lượt, 276 vào / 274 ra, hạng 1 đổi 7 (như soát).
-- Phần 2 (PR riêng, nhánh xuat-xu-hang-moi): MAKE_ORIGIN 22 tên có nguồn trang chính thức của hãng; Kaipu không nguồn (kpengine.com 403) → trống; 3 nhãn riêng trống. Đang đo.
-- Chờ Khoa: Q1 soát (19 mã kiểu Perkins của changsong: đề xuất khoá theo NCC) — chưa làm.
+- Phần 2 XONG: PR NHÁP #1377 (nhánh xuat-xu-hang-moi, đầu d3efa57d, base model-makes). MAKE_ORIGIN 22 tên có nguồn trang chính hãng; Kaipu (403) và 3 nhãn riêng trống. verify / test / quality sạch, check-all giống byte; top 30: 17 lượt đổi, đều giải thích. Báo cáo nghiem-thu/xuat-xu-hang-moi.md (+ .tsv).
+- Chờ Khoa: Q1 soát #1369 (19 mã kiểu Perkins của changsong: đề xuất khoá theo NCC) — chưa làm; Q1 #1377 (6 hãng trang chỉ ghi tỉnh / bang, không tên nước: đề xuất giữ).
