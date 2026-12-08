@@ -801,6 +801,9 @@ export function isPartMaker(part, e, s) {
   if (!s || !MAKER_ROLE[part] || s.role !== MAKER_ROLE[part]) return false;
   const make = String(e?.make || "").replace(/[-_]+/g, " ");
   if (!make.split(" / ").some((m) => m.trim())) return true;
+  // Hãng "hãng tự SX" của MODEL_MAKES (catalog.js) ghi bằng ĐÚNG tên tiếng Trung của NCC ("潍坊市长松柴油机有限责任公司",
+  // "河南柴油机重工有限责任公司"): vẫn là hãng của chính NCC đó (trước khi có hãng, cờ có nhờ "chưa rõ hãng").
+  if (s.names?.zh && make.split(" / ").some((m) => m.trim() === s.names.zh)) return true;
   return isEngineMakerOf({ make }, { ...s, role: "engine_maker" });
 }
 // Ngoại lệ TƯỜNG MINH của cờ `maker` (Khoa 01/12/2026, soát độc lập PR #1289; luật chung `isPartMaker` giữ nguyên): nguồn
