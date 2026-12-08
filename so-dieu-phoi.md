@@ -32,6 +32,7 @@ PR mở / phiên đang chạy:
   - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
   - #1381 ĐÃ MERGE (1d4bc562, soat-1381.md ĐẠT; cờ tắt y main). 19:34Z giao phiên tác giả PR 3b (N1 fixFirst gồm dòng không ghi đầu phát, N2/Q1 tầng BĐK NCC khác theo đặc tả, N3 test makerAltFix, N4–N5) rồi PR 4. Hai câu → mục CẦN XÁC NHẬN.
   - #1382 PR 3b ĐÃ MERGE 22:35Z (soat-1382.md ĐẠT; N1 0/11 đúng, chỉ nới câu 6/7 mới có bản ghép).
+  - PR 4 = #1391 (7493d99c). 23:31Z giao soát độc lập `session_011tAj4RE2jaNPDBYEgXNGE8` → soat-1391.md. Tác giả hỏi giữ R2 (đề xuất giữ) và "N mục chưa chấm" chưa làm.
   - PR 4 (web): 22:36Z giao phiên mới `session_011tAj4RJEzA3UU7M8wHMbQo` (kèm R2, R3 soát #1382, S6). Xong → soát → merge → chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
 - #1378 bộ đọc tờ hãng HTML: XONG, merge aa18613a (soat-1378.md ĐẠT; mô tả ghi +102 fact, đúng là +80). Hai phiên đã đóng. Hoãn: HD Hyundai 6 trang, MHI 4 trang → nạp sau #1365 / #1367.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
