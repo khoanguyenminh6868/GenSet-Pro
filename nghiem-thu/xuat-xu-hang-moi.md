@@ -2,22 +2,22 @@
 
 **Kết luận:** 22 / 23 tên hãng thật có nguồn trang chính thức của hãng → bảng `MAKE_ORIGIN` (`web/catalog.js`), đưa vào
 `FOREIGN_ENGINE` + `ENGINE_COUNTRY` (động cơ nước ngoài) / `ALT_COUNTRY` (đầu phát) như các hãng có sẵn. Kaipu không có nguồn → trống.
-Ba nhãn riêng (康姆勒, RAYWIN, Kingway) giữ trống (Khoa 08/12). PR #1377 (nhánh `xuat-xu-hang-moi`, đầu d3efa57d), base `model-makes`
-(#1369, đầu 761bb94c): merge #1369 trước rồi đổi base về main. Không merge.
+Ba nhãn riêng (康姆勒, RAYWIN, Kingway) giữ trống (Khoa 08/12). PR #1377 (nhánh `xuat-xu-hang-moi`, đầu ecdb6bb3 sau rebase), base `model-makes`
+(#1369, đầu 5b74e5aa): merge #1369 trước rồi đổi base về main. Không merge.
 
-**Số đo (so với #1369, cùng bidhist 08/12 14:56Z):**
-- verify 436 bản ghi 0 lỗi; test suppliers 2.485 (0 lỗi, 2 bỏ qua); quality --check không xấu đi.
+**Số đo (so với #1369 5b74e5aa, cùng bidhist 08/12 14:56Z; đo lại sau rebase):**
+- verify 439 bản ghi 0 lỗi; test suppliers 2.492 (0 lỗi, 2 bỏ qua); quality --check không xấu đi.
 - check-all (21 configmatch, mọi check mọi cấu hình, có bản chuẩn BĐK): giống từng byte #1369.
-- Top 30 (995 lượt): 17 lượt đổi, 23 vào / 12 ra, hạng 1 không đổi. Giải thích đủ (từng dòng ở `xuat-xu-hang-moi.tsv`):
+- Top 30 (995 lượt): 17 lượt đổi, 22 vào / 11 ra, hạng 1 không đổi. Giải thích đủ (từng dòng ở `xuat-xu-hang-moi.tsv`):
   - 13 lượt (10 gói đòi xuất xứ tổ máy G7 / G7+EU / G20): JCB (GB), VM Motori (IT), Hatz (DE, aurora-generators 3H50TIC)
     nay thuộc nhóm nước → vào tập ứng viên. Bị đẩy (cùng điểm, cuối danh sách): airman 6068HFG06, lister-petter LP443G5, geko N45TE2F.
   - 2 lượt (IB2400362458#0, IB2400495407#0) HSMT đòi đầu phát SX G7 / EU: Agestar / Easternlion / Keliang nay là hãng TQ → −300
     như Engga / Faraday; agestar 4BG1Z ra hạng 28, longkai 4BG1Z vào.
   - 2 lượt (IB2300371456#0, IB2300254479#0): Xinchai / Yunnei / 长松 nay là hãng TQ, tính vào 12 chỗ hãng TQ (`CN_ROWS`):
-    Yangdong (tecgen, eastern-lion, victory) nhường cho Yanmar / CAT C1.5; changsong / huatai 3012TAG3A vào thay mecca.
+    Yangdong (tecgen, eastern-lion, victory) nhường cho Yanmar / CAT C1.5; changsong 3012TAG3A (khoá theo NCC) vào thay mecca 5008ACE30TAG1.
 
-**Câu cần Khoa quyết:**
-- Q1: 6 mục trang chính hãng chỉ ghi địa chỉ tới bang / tỉnh / thành phố, không ghi tên nước: Briggs & Stratton ("headquartered in
+**Khoa 08/12/2026 đã chốt:** GIỮ 6 mục dưới đây.
+- Q1 (đã chốt — giữ): 6 mục trang chính hãng chỉ ghi địa chỉ tới bang / tỉnh / thành phố, không ghi tên nước: Briggs & Stratton ("headquartered in
   Milwaukee, Wisconsin"), Xinchai (浙江省新昌县), Wuxi Huayuan Kama (无锡), 河柴 (河南省洛阳市), 长松 (山东省潍坊市), Werna (无锡市).
   **Đề xuất: giữ** (là địa chỉ trụ sở do chính hãng ghi, không suy từ tên). Không đồng ý thì bỏ 6 mục, các tên đó về trống.
 - Kaipu: kpengine.com (trang chính thức, tìm qua Facebook / LinkedIn của hãng) trả 403 "Your site service has expired". Giữ trống.
