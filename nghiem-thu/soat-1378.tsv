@@ -1,0 +1,191 @@
+loai	model	khoa	gia_tri	ncc	n	dong_nguon
+fact	engine:LP612G3	cooling	Liquid	lister-petter	1014	| Cooling System | Liquid
+fact	engine:LP612G3	cyl	6L	lister-petter	1014	| Number of Cylinders | 6L
+fact	engine:LP612G3	disp	11.8 L	lister-petter	1014	| Displacement | 11.8 L
+fact	engine:LP612G3	gov	Electronic Governor	lister-petter	1014	| Governor | Electronic Governor
+fact	engine:LP612G3	fuelsys	Direct	lister-petter	1014	| Injection | Direct
+fact	engine:LP612G3	asp	Turbo & Air to Air Intercooler	lister-petter	1014	| Aspiration | Turbo & Air to Air Intercooler
+fact	engine:LP612G3	start	Electric	lister-petter	1014	| Starting | Electric
+fact	engine:LP612G3	compr	17:1	lister-petter	1014	| Compression Ratio | 17:1
+fact	engine:LP612G3	emission	Stage II	lister-petter	1014	| Emissions | Stage II
+fact	engine:LP612G3	bore	128 × 153	lister-petter	1014	| Bore | 128 mm | Stroke | 153 mm
+fact	engine:LP625EG3	cooling	Liquid	lister-petter	1015	| Cooling System | Liquid
+fact	engine:LP625EG3	cyl	6L	lister-petter	1015	| Number of Cylinders | 6L
+fact	engine:LP625EG3	disp	25.18 litres	lister-petter	1015	| Displacement | 25.18 litres
+fact	engine:LP625EG3	fuelsys	Liebherr Common Rail with ECU	lister-petter	1015	| Injection | Liebherr Common Rail with ECU
+fact	engine:LP625EG3	asp	Double Turbo & Air to Air Intercooler	lister-petter	1015	| Aspiration | Double Turbo & Air to Air Intercooler
+fact	engine:LP625EG3	start	Electric	lister-petter	1015	| Starting | Electric
+fact	engine:LP625EG3	compr	14.5 : 1	lister-petter	1015	| Compression Ratio | 14.5 : 1
+fact	engine:LP625EG3	emission	Stage III	lister-petter	1015	| Emissions | Stage III
+fact	engine:LP625EG3	bore	170 × 185	lister-petter	1015	| Bore | 170 mm | Stroke | 185 mm
+fact	engine:LP665EG4	cooling	Liquid	lister-petter	1016	| Cooling System | Liquid
+fact	engine:LP665EG4	cyl	6L	lister-petter	1016	| Number of Cylinders | 6L
+fact	engine:LP665EG4	disp	6.5 litres	lister-petter	1016	| Displacement | 6.5 litres
+fact	engine:LP665EG4	fuelsys	Common Rail with ECU	lister-petter	1016	| Injection | Common Rail with ECU
+fact	engine:LP665EG4	asp	Turbo & Air to Air Intercooler	lister-petter	1016	| Aspiration | Turbo & Air to Air Intercooler
+fact	engine:LP665EG4	start	Electric	lister-petter	1016	| Starting | Electric
+fact	engine:LP665EG4	compr	16.0:1	lister-petter	1016	| Compression Ratio | 16.0:1
+fact	engine:LP665EG4	emission	Stage III	lister-petter	1016	| Emissions | Stage III
+fact	engine:LP665EG4	bore	105 × 124	lister-petter	1016	| Bore | 105 mm | Stroke | 124 mm
+fact	engine:TR2	cyl	2L	lister-petter	1017	| Number of Cylinders | 2L
+fact	engine:TR2	disp	1.546 litres	lister-petter	1017	| Displacement | 1.546 litres
+fact	engine:TR2	fuelsys	Direct	lister-petter	1017	| Injection | Direct
+fact	engine:TR2	asp	Natural	lister-petter	1017	| Aspiration | Natural
+fact	engine:TR2	start	Hand (electric)	lister-petter	1017	| Starting | Hand (electric)
+fact	engine:TR2	compr	15.5:1	lister-petter	1017	| Compression Ratio | 15.5:1
+fact	engine:TR2	emission	Stage II	lister-petter	1017	| Emissions | Stage II
+fact	engine:TR2	bore	98.4 × 101.6	lister-petter	1017	| Bore | 98.4 mm | Stroke | 101.6 mm
+fact	engine:4RT5588D	oil	15	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+fact	engine:4RT5588D	disp	5.32	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+fact	engine:4RT55110D	oil	15	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+fact	engine:4RT55110D	disp	5.32	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+fact	engine:4YT2320D	oil	10	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+fact	engine:4YT2320D	disp	2.31	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+fact	engine:6RT80132D	oil	18	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+fact	engine:6RT80132D	disp	7.98	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+fact	engine:6RT80176DE	oil	18	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+fact	engine:6RT80176DE	disp	7.98	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+fact	engine:4YT2330D	oil	10	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+fact	engine:4YT2330D	disp	2.31	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+fact	engine:WT10B231DE	oil	30	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+fact	engine:WT10B231DE	disp	9.72	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+fact	engine:WT10B275DE	oil	30	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+fact	engine:WT10B275DE	disp	9.72	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+fact	engine:WT13B330DE	oil	30	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+fact	engine:WT13B330DE	disp	12.53	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+fact	engine:WT13B308DE	oil	30	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+fact	engine:WT13B308DE	disp	12.53	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+fact	engine:10PT21630D	oil	34	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+fact	engine:10PT21630D	disp	20.8	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+fact	engine:10QT54W1520D	oil	150	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+fact	engine:10QT54W1520D	disp	53.8	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+fact	engine:12QT65W1780D	oil	180	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+fact	engine:12QT65W1780D	disp	64.5	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+fact	engine:16PT33890D	oil	48	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+fact	engine:16PT33890D	disp	33.2	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+fact	engine:16QT86W2220D	oil	240	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
+fact	engine:16QT86W2220D	disp	86.0	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
+fact	engine:6P14450D	oil	18	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+fact	engine:6P14450D	disp	14.3	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+fact	engine:8PT17570D	oil	28	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+fact	engine:8PT17570D	disp	16.6	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+fact	engine:8QT43W1120D	oil	115	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+fact	engine:8QT43W1120D	disp	43	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+fact	engine:MN4100D30	oil	13	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+fact	engine:MN4100D30	disp	3.61	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+fact	engine:MN4105D38	oil	13	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+fact	engine:MN4105D38	disp	4.15	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+fact	engine:MN4105ZD56	oil	13	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+fact	engine:MN4105ZD56	disp	4.15	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+fact	engine:MN4105ZLD66	oil	13	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+fact	engine:MN4105ZLD66	disp	4.15	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+ban-ghi	engine:4YT23-20D	oil	10	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+ban-ghi	engine:4YT23-20D	coolant	12	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+ban-ghi	engine:4YT23-20D	dims	990×602×775	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+ban-ghi	engine:4YT23-20D	weight	210	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+ban-ghi	engine:4YT23-20D	disp	2.31	kofo	1001	| YT | 1 | 4YT23-20D | 4/88*95 | 2.31 | Mechincal | Natural Aspirated | 20/1500 | 210 | 990×602×775 | 12 | 10 | SAE4/7.5 | 12.8/18
+ban-ghi	engine:4YT23-30D	oil	10	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+ban-ghi	engine:4YT23-30D	coolant	12	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+ban-ghi	engine:4YT23-30D	dims	990×602×775	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+ban-ghi	engine:4YT23-30D	weight	230	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+ban-ghi	engine:4YT23-30D	disp	2.31	kofo	1001	| 2 | 4YT23-30D | 4/88*95 | 2.31 | Mechincal | Turbocharged | 30/1500 | 230 | 990×602×775 | 12 | 10 | SAE4/7.5 | 22/25
+ban-ghi	engine:MN4100D-30	oil	13	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+ban-ghi	engine:MN4100D-30	coolant	16	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+ban-ghi	engine:MN4100D-30	dims	1079×615×925	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+ban-ghi	engine:MN4100D-30	weight	350	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+ban-ghi	engine:MN4100D-30	disp	3.61	kofo	1001	| MN | 3 | MN4100D-30 | 4/100*115 | 3.61 | Mechincal | Natural Aspirated | 30/1500 | 350 | 1079×615×925 | 16 | 13 | SAE3/11.5 | 22/25
+ban-ghi	engine:MN4105D-38	oil	13	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+ban-ghi	engine:MN4105D-38	coolant	18	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+ban-ghi	engine:MN4105D-38	dims	1079×585×925	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+ban-ghi	engine:MN4105D-38	weight	360	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+ban-ghi	engine:MN4105D-38	disp	4.15	kofo	1001	| 4 | MN4105D-38 | 4/105*120 | 4.15 | Mechincal | Natural Apirated | 38/1500 | 360 | 1079×585×925 | 18 | 13 | SAE3/11.5 | 30/32/34
+ban-ghi	engine:MN4105ZD-56	oil	13	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+ban-ghi	engine:MN4105ZD-56	coolant	18	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+ban-ghi	engine:MN4105ZD-56	dims	1075×630×938	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+ban-ghi	engine:MN4105ZD-56	weight	370	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+ban-ghi	engine:MN4105ZD-56	disp	4.15	kofo	1001	| 5 | MN4105ZD-56 | 4/105*120 | 4.15 | Mechincal | Turbocharged | 56/1500 | 370 | 1075×630×938 | 18 | 13 | SAE3/11.5 | 40/48/50
+ban-ghi	engine:MN4105ZLD-66	oil	13	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+ban-ghi	engine:MN4105ZLD-66	coolant	18	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+ban-ghi	engine:MN4105ZLD-66	dims	1112×650×943	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+ban-ghi	engine:MN4105ZLD-66	weight	380	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+ban-ghi	engine:MN4105ZLD-66	disp	4.15	kofo	1001	| 6 | MN4105ZLD-66 | 4/105/120 | 4.15 | Mechincal | Turbocharged&Innercooled | 66/1500 | 380 | 1112×650×943 | 18 | 13 | SAE3/11.5 | 48/56/60
+ban-ghi	engine:4RT55-88D	oil	15	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+ban-ghi	engine:4RT55-88D	coolant	23	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+ban-ghi	engine:4RT55-88D	dims	1230×675×1022	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+ban-ghi	engine:4RT55-88D	weight	480	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+ban-ghi	engine:4RT55-88D	disp	5.32	kofo	1001	| RT | 7 | 4RT55-88D | 4/110*140 | 5.32 | Mechincal | Turbocharged | 88/1500 | 480 | 1230×675×1022 | 23 | 15 | SAE3/11.5 | 68/80
+ban-ghi	engine:4RT55-110D	oil	15	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+ban-ghi	engine:4RT55-110D	coolant	27	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+ban-ghi	engine:4RT55-110D	dims	1360×725×1072	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+ban-ghi	engine:4RT55-110D	weight	510	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+ban-ghi	engine:4RT55-110D	disp	5.32	kofo	1001	| 8 | 4RT55-110D | 4/110*140 | 5.32 | Mechincal | Turbocharged&Innercooled | 110/1500 | 510 | 1360×725×1072 | 27 | 15 | SAE3/11.5 | 98
+ban-ghi	engine:6RT80-132D	oil	18	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+ban-ghi	engine:6RT80-132D	coolant	33	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+ban-ghi	engine:6RT80-132D	dims	1525×840×1115	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+ban-ghi	engine:6RT80-132D	weight	660	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+ban-ghi	engine:6RT80-132D	disp	7.98	kofo	1001	| 9 | 6RT80-132D | 6/110*140 | 7.98 | Mechincal | Turbocharged | 132/1500 | 660 | 1525×840×1115 | 33 | 18 | SAE3/11.5 | 112
+ban-ghi	engine:6RT80-176DE	oil	18	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+ban-ghi	engine:6RT80-176DE	coolant	46	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+ban-ghi	engine:6RT80-176DE	dims	1296×931×1181	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+ban-ghi	engine:6RT80-176DE	weight	720	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+ban-ghi	engine:6RT80-176DE	disp	7.98	kofo	1001	| 10 | 6RT80-176DE | 6/110*140 | 7.98 | Mechincal | Turbocharged& A-A Innercooled | 176/1500 | 720 | 1296×931×1181 | 46 | 18 | SAE3/11.5 | 144/160
+ban-ghi	engine:WT10B-231DE	oil	30	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+ban-ghi	engine:WT10B-231DE	coolant	52	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+ban-ghi	engine:WT10B-231DE	dims	1813×906×1242	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+ban-ghi	engine:WT10B-231DE	weight	1040	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+ban-ghi	engine:WT10B-231DE	disp	9.72	kofo	1001	| WT | 11 | WT10B-231DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 231/1500 | 1040 | 1813×906×1242 | 52 | 30 | SAE1/14 | 180/200
+ban-ghi	engine:WT10B-275DE	oil	30	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+ban-ghi	engine:WT10B-275DE	coolant	52	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+ban-ghi	engine:WT10B-275DE	dims	1813×906×1242	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+ban-ghi	engine:WT10B-275DE	weight	1080	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+ban-ghi	engine:WT10B-275DE	disp	9.72	kofo	1001	| 12 | WT10B-275DE | 6/126*130 | 9.72 | Mechincal | Turbocharged& A-A Innercooled | 275/1500 | 1080 | 1813×906×1242 | 52 | 30 | SAE1/14 | 236
+ban-ghi	engine:WT13B-308DE	oil	30	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+ban-ghi	engine:WT13B-308DE	coolant	55	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+ban-ghi	engine:WT13B-308DE	dims	1888×956×1288	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+ban-ghi	engine:WT13B-308DE	weight	1230	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+ban-ghi	engine:WT13B-308DE	disp	12.53	kofo	1001	| 13 | WT13B-308DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 308/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 260
+ban-ghi	engine:WT13B-330DE	oil	30	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+ban-ghi	engine:WT13B-330DE	coolant	55	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+ban-ghi	engine:WT13B-330DE	dims	1888×956×1288	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+ban-ghi	engine:WT13B-330DE	weight	1230	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+ban-ghi	engine:WT13B-330DE	disp	12.53	kofo	1001	| 14 | WT13B-330DE | 6/131*155 | 12.53 | Mechincal | Turbocharged& A-A Innercooled | 330/1500 | 1230 | 1888×956×1288 | 55 | 30 | SAE1/14 | 300
+ban-ghi	engine:6P14-450D	oil	18	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+ban-ghi	engine:6P14-450D	coolant	18	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+ban-ghi	engine:6P14-450D	dims	1720×991×1253	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+ban-ghi	engine:6P14-450D	weight	1025	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+ban-ghi	engine:6P14-450D	disp	14.3	kofo	1001	| PT | 15 | 6P14-450D | 6/132*166 | 14.3 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 450/1500 | 1025 | 1720×991×1253 | 18 | 18 | SAE1-14 | 400
+ban-ghi	engine:8PT17-570D	oil	28	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+ban-ghi	engine:8PT17-570D	coolant	20	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+ban-ghi	engine:8PT17-570D	dims	1333×1401×1549	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+ban-ghi	engine:8PT17-570D	weight	1125	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+ban-ghi	engine:8PT17-570D	disp	16.6	kofo	1001	| 16 | 8PT17-570D | V8/135*145 | 16.6 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 570/1500 | 1125 | 1333×1401×1549 | 20 | 28 | SAE1-14 | 500
+ban-ghi	engine:10PT21-630D	oil	34	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+ban-ghi	engine:10PT21-630D	coolant	21	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+ban-ghi	engine:10PT21-630D	dims	1713×1401×1398	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+ban-ghi	engine:10PT21-630D	weight	1425	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+ban-ghi	engine:10PT21-630D	disp	20.8	kofo	1001	| 17 | 10PT21-630D | V10/135*145 | 20.8 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 660/1500 | 1425 | 1713×1401×1398 | 21 | 34 | SAE1-14 | 600
+ban-ghi	engine:16PT33-890D	oil	48	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+ban-ghi	engine:16PT33-890D	coolant	32	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+ban-ghi	engine:16PT33-890D	dims	2186×1100×1427	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+ban-ghi	engine:16PT33-890D	weight	2250	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+ban-ghi	engine:16PT33-890D	disp	33.2	kofo	1001	| 18 | 16PT33-890D | V16135*145 | 33.2 | CRS(common Rail system) | Turbocharged& A-A Innercooled | 880/1500 | 2250 | 2186×1100×1427 | 32 | 48 | SAE0-18 | 800
+ban-ghi	engine:8QT43W-1120D	oil	115	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+ban-ghi	engine:8QT43W-1120D	coolant	70	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+ban-ghi	engine:8QT43W-1120D	dims	2133×1944×2042	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+ban-ghi	engine:8QT43W-1120D	weight	3400	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+ban-ghi	engine:8QT43W-1120D	disp	43	kofo	1001	| QT | 19 | 8QT43W-1120D | V8/185*200 | 43 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1120/1500 | 3400 | 2133×1944×2042 | 70 | 115 | SAE00-21 | 1000
+ban-ghi	engine:10QT54W-1520D	oil	150	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+ban-ghi	engine:10QT54W-1520D	coolant	85	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+ban-ghi	engine:10QT54W-1520D	dims	2403×1944×2408	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+ban-ghi	engine:10QT54W-1520D	weight	4200	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+ban-ghi	engine:10QT54W-1520D	disp	53.8	kofo	1001	| 20 | 10QT54W-1520D | V10/185*200 | 53.8 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1520/1500 | 4200 | 2403×1944×2408 | 85 | 150 | SAE00-21 | 1200
+ban-ghi	engine:12QT65W-1780D	oil	180	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+ban-ghi	engine:12QT65W-1780D	coolant	100	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+ban-ghi	engine:12QT65W-1780D	dims	2639×1944×2408	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+ban-ghi	engine:12QT65W-1780D	weight	4700	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+ban-ghi	engine:12QT65W-1780D	disp	64.5	kofo	1001	| 21 | 12QT65W-1780D | V12/185*200 | 64.5 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 1780/1500 | 4700 | 2639×1944×2408 | 100 | 180 | SAE00-21 | 1600
+ban-ghi	engine:16QT86W-2220D	oil	240	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
+ban-ghi	engine:16QT86W-2220D	coolant	140	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
+ban-ghi	engine:16QT86W-2220D	dims	3173×1944×2340	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
+ban-ghi	engine:16QT86W-2220D	weight	5900	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
+ban-ghi	engine:16QT86W-2220D	disp	86.0	kofo	1001	| 22 | 16QT86W-2220D | V16/185*200 | 86.0 | CRS(common Rail system) | Turbocharged& Air-Water Innercooled | 2220/1500 | 5900 | 3173×1944×2340 | 140 | 240 | SAE00-21 | 2000
