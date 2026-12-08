@@ -28,7 +28,7 @@ trị nào từ tờ của chính hãng (`maker`), xếp theo số lượt Gợi
 - Không đăng nhập, không CAPTCHA, không điền form, không đổi User-Agent. 401 / 403 / 429 → dừng nguồn đó, ghi lại (đã biết:
   cummins.com, perkins.com trả 403 → không lách; mart.cummins.com đọc được). Deep Sea manual 403 → Khoa tải tay.
 - Không bịa, không suy ra, không quy đổi. Model không có trong tờ → "không có", không lấy tờ model gần giống.
-- Không có hồ sơ hãng trong `cn/` (vd. Cummins không có NCC `engine_maker`): ghi "cần tạo hồ sơ hãng", KHÔNG tự tạo.
+- Không có hồ sơ hãng trong `cn/` (vd. Cummins không có NCC `engine_maker`): Khoa 08/12 CHO tạo hồ sơ hãng (`engine_maker` / `controller_maker` / `alternator_maker`) để nạp tờ hãng — PR RIÊNG, sau PR nạp hãng đã có hồ sơ.
 - Tệp tải về để ngoài git (`genbid-work\`); không commit token, không commit chữ HSMT.
 
 ## Cập nhật 07/12 (điều phối đổi phạm vi): TOÀN BỘ danh mục, xếp theo số NCC

@@ -12,7 +12,8 @@ VIỆC MỞ:
 - Trước khi bật GENBID_STD_CTL (soat-1346.md): sửa N1 (ngân sách chờ BĐK), N2 (sandbox chưa truyền GENBID_STD_CTL); deploy web + đăng lại dấu. Chờ hạn mức / Khoa.
 - Codex datasheet XONG 510 (08/12 ~00:00Z): 207 tờ (BĐK 44, đầu phát 30, động cơ 133), 303 không có (125 chỉ có trang bên bán); Firecrawl 93 / 400; chặn: comap-control.com 401, cummins.com 403. TONG-KET.txt trong genbid-work\codex\datasheet-2026-12-08.
 - 00:09Z giao phiên TRÊN MÁY session_011tAj4RimNHm6qYPFjuBBpH (sonnet): kiểm từng tờ → nghiem-thu/to-hang-0812.tsv, nạp cn/ cho hãng đã có hồ sơ, đo top 30, PR nháp. Xong → soát độc lập (Opus) theo khuôn.
-- PR sau #1343: bổ sung 19 ô trống (soat-1343.md).
+- 00:12Z nhắn phiên kiểm tờ: Khoa cho tạo hồ sơ hãng → PR 2 riêng sau PR 1.
+- 00:17Z giao 3 phiên cloud (sonnet, PR nháp → soát Opus): B4 câu 2 a–d `session_011tAj4QpjmQ75JbUvkarTuz`; xếp hạng "cần xác nhận NCC khác" = chưa rõ `session_011tAj4SPxoN3mR6F9qXN1jj`; green-power cc + 19 ô trống #1343 `session_011tAj4NDV9wATQvgiWDviEb`.
 - Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: mọi PR đã merge; KHÔNG đóng (Khoa trực tiếp).
 Lịch dò: send_later 90 phút (ít việc chạy).
 
@@ -20,7 +21,6 @@ Lịch dò: send_later 90 phút (ít việc chạy).
 
 - (01/12, chờ Khoa) Codex review toàn mã (336 mục: High 98 / Medium 171 / Low 67): kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC); chờ Khoa bảo "sửa" + 4 câu ở mục 5.
 - Luật tải datasheet: trực tiếp trước, bị chặn / JS → Firecrawl khoá 1, 402 → khoá 2 (`suppliers/firecrawl.mjs`).
-- B4 gom tên chung "Tên khác" (Khoa 07/12 ok): GIAO SAU khi việc C ra bản đầu, ưu tiên tên HSMT hay đòi.
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
 - Đừng gọi `Test-GenBidBotGit.ps1` trực tiếp (treo chờ stdin); dùng `Backup-GenBidBot.ps1 -Check`.
@@ -29,17 +29,15 @@ Lịch dò: send_later 90 phút (ít việc chạy).
 
 Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc còn lại (mục tiêu: Gợi ý cấu hình chuẩn theo datasheet chuẩn), merge PR đạt khuôn; câu cần Khoa chốt gom ở đây, sáng 08/12 Khoa chốt.
 
-- Hồ sơ HÃNG cho hãng chưa có trong cn/ (Cummins, Perkins…: 1.305 động cơ thiếu tờ thuộc hãng chưa có hồ sơ; BĐK 20, đầu phát 16): cho phép tạo hồ sơ `engine_maker` để nạp tờ hãng? (luật hiện: không tự tạo). Codex vẫn tìm + tải tờ trong lúc chờ.
-- (Khoa xem lại) Điều phối áp luật Khoa 07/12 "tờ hãng đủ để dropspec" cho số tờ green-power lệch tờ hãng: 8M21G660/5 (6 xi lanh / 19.600 cc ↔ Baudouin 8 / 16,72 L), 4M10G2D0/S, TAD843GE, TWD1744GE, 16M33G1900/5 (#1340, #1343).
-- DP158CC / DP158CD (green-power 10 xi lanh 18.273 cc ↔ aosif 8V 15,1 L) và GP250 A/H DP086CB (4 ↔ 6 xi lanh): không có tờ hãng đối chứng → bên nào đúng?
-- #1339: mục "cần xác nhận theo NCC khác" khi XẾP HẠNG cấu hình tính như "chưa rõ" (đề xuất, đúng ý "không tính đạt") hay như hiện tại (không bị trừ)?
-- Bấm Gợi ý lại IB2600601829 sau khi các PR merge?
-- Việc C: câu A (gom tên bảo vệ / cảnh báo, đề xuất giữ chưa rõ) và B (BĐK không ghi đời → "cần xác nhận đúng đời") ở nghiem-thu/ctl-hsmt-c.md mục "Câu cần Khoa". Bước 2 điều phối đã giao (cờ mặc định tắt).
-- B4 (#1347, nghiem-thu/b4-ten-khac.md): câu 1 thêm 6 ý động cơ (áp dầu, nhiệt nước, nhiên liệu, sạc, nước làm mát, mất pha) vào màn Thông số BĐK; câu 2 a–d thêm tên chuẩn mới (bảo dưỡng, hở mạch cảm biến, máy cắt đóng / mở không thành, ECU + mất tín hiệu tốc độ) — đề xuất CÓ cả hai.
-- green-power: 33 tờ ghi dung tích không đơn vị → để trống (đang làm) hay ngoại lệ "cc"?
-- green-power: 1.296 PDF (4 bản đầu phát ST / LE / LI / MC mỗi tổ máy) > dải 999 → điều phối chọn giữ 1 bản / tổ máy (ST trước); bộ đọc riêng cho tờ green-power + cgm (bộ đọc cũ ra 0 bản ghi). Khoa xem lại.
-- green-power + cgm-italia: 58 chỗ bảng tổng ≠ tờ riêng (vd 600B / 800B: bảng 6M31 8 xi lanh, tờ 6M33 6 / 12M26 12; GP33 A/K-T: bảng KDI2504TM30, tờ KDI2504TM40) — #1343 đang theo TỜ RIÊNG; Khoa chốt có xử lý từng ca không (danh sách nghiem-thu/gp-cgm-datasheet.tsv).
+Khoa chốt 08/12 sáng (đã ghi bộ nhớ): (1) CHO tạo hồ sơ hãng chưa có trong cn/; (2) ok dropspec 5 động cơ green-power theo tờ hãng; (4) green-power 33 tờ dung tích không đơn vị → NGOẠI LỆ "cc"; (5) ok giữ 1 bản / tổ máy (ST trước); (7) ok: "cần xác nhận theo NCC khác" khi xếp hạng tính như "chưa rõ"; (8B) ok (đã có trong #1338); (9 câu 2 a–d) ok thêm tên chuẩn: bảo dưỡng, hở mạch cảm biến, máy cắt đóng / mở không thành, ECU + mất tín hiệu tốc độ; (10) Khoa tự bấm Gợi ý lại IB2600601829 sau.
+
+Còn chờ Khoa:
+- (3) DP158CC / DP158CD và DP086CB: điều phối tra internet (sub agent 08/12) rồi đề xuất.
+- (6) 58 chỗ bảng tổng ≠ tờ riêng (nghiem-thu/gp-cgm-datasheet.tsv): đã liệt kê chi tiết cho Khoa 08/12, chờ chốt.
+- (8A) việc C câu A (ctl-hsmt-c.md): Khoa hỏi giải thích thêm — đã giải thích 08/12, chờ chốt.
+- (9 câu 1) thêm 6 ý động cơ vào màn Thông số BĐK: Khoa hỏi vì sao — đã giải thích 08/12, chờ chốt.
 - Bot máy KHOAMINIPC đang tắt (không rõ ai tắt, đã update lên 1a9e2a53): bật lại không?
+- Bật GENBID_STD_CTL sau khi sửa N1 / N2?
 - Codex review 336 mục (01/12): vẫn chờ Khoa.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
