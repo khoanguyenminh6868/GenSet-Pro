@@ -1,0 +1,32 @@
+== IB2600581977  (stdOther khớp: P126TI:Tỉ số nén)
+   điểm P126TI | JET274K/200KW | HGM6120N: [1,0,0,7,13,0,2] → [1,0,0,8,13,0,2]  hạng 1 → 2
+   ĐỔI HẠNG TAD1351GE | HCI444ES | HGM6120N: #2 → #1  điểm [1,0,0,8,9,0,3]
+   ĐỔI HẠNG P126TI | JET274K/200KW | HGM6120N: #1 → #2  điểm [1,0,0,8,13,0,2]
+== IB2600594596#0  (stdOther khớp: YC6MK420-D30:Tốc độ quay; WP10D320E200:Tỷ số nén; SC12E460D2:Tỷ số nén)
+   điểm YC6MK420-D30 | NIANFENG NF314E | HGM6120CAN: [1,0,0,4,11,0,0] → [1,0,0,5,11,0,0]  hạng 2 → 2
+   điểm WP10D320E200 | JET444E | HGM6120N: [1,0,0,5,14,0,0] → [1,0,0,6,14,0,0]  hạng 3 → 4
+   điểm SC12E460D2 | JET444D | HGM6120N: [1,0,0,6,14,0,0] → [1,0,0,7,14,0,0]  hạng 5 → 5
+   ĐỔI HẠNG YC6MK420L-D20 | NIANFENG NF314E | HGM6120CAN: #4 → #3  điểm [1,0,0,6,11,0,0]
+   ĐỔI HẠNG WP10D320E200 | JET444E | HGM6120N: #3 → #4  điểm [1,0,0,6,14,0,0]
+== IB2600601812  (stdOther khớp: YC4D140-D31:Tốc độ quay)
+   điểm YC4D140-D31 | NIANFENG NF274C | HGM6120CAN: [0,0,0,9,7,0,0] → [0,0,0,10,7,0,0]  hạng 2 → 2
+== IB2600601829  (stdOther khớp: 6BTA5.9G5:Tốc độ quay; 6BTA5.9G5:Tốc độ quay; 1104D-E44TAG1:Tốc độ quay; 1104D-E44TAG1:Tốc độ quay; 4M10G4D0/S:Tốc độ quay; 4M10G4D0/S:Tốc độ quay)
+   điểm 6BTA5.9G5 | LSA 44.3 S3 | DSE4520 MKII: [0,0,0,20,11,1,0] → [0,0,0,21,11,1,0]  hạng 1 → 1
+   điểm 6BTA5.9G5 | LSA 44.3 S3 | DSE7320: [0,0,0,35,13,0,0] → [0,0,0,36,13,0,0]  hạng 2 → 2
+   điểm 1104D-E44TAG1 | LSA 44.3 S3 | DSE4520 MKII: [1,0,0,17,11,1,0] → [1,0,0,18,11,1,0]  hạng 3 → 3
+   điểm 1104D-E44TAG1 | LSA 44.3 S3 | DSE7320: [1,0,0,32,13,0,0] → [1,0,0,33,13,0,0]  hạng 4 → 4
+   điểm 4M10G4D0/S | LSA 44.3 S3 | DSE4520 MKII: [1,0,0,18,11,1,0] → [1,0,0,19,11,1,0]  hạng 5 → 5
+   điểm 4M10G4D0/S | LSA 44.3 S3 | DSE7320: [1,0,0,33,13,0,0] → [1,0,0,34,13,0,0]  hạng 6 → 6
+== IB2600603983  (stdOther khớp: QSK19-G20:Tốc độ quay; S6R2-PTAA-C:Tốc độ quay; 6M33G825/5:Tốc độ quay; 6M33G825/5:Tốc độ quay)
+   điểm QSK19-G20 | LSA 49.3 M8 | Deepsea 7320: [0,0,0,11,6,0,2] → [0,0,0,12,6,0,2]  hạng 1 → 1
+   điểm S6R2-PTAA-C | S5L1D-H41 | DSE7320: [0,0,0,11,11,0,2] → [0,0,0,12,11,0,2]  hạng 2 → 3
+   điểm 6M33G825/5 | LSA49.3 M65 | DSE7320 MKII: [1,0,0,11,12,1,1] → [1,0,0,12,12,1,1]  hạng 7 → 7
+   điểm 6M33G825/5 | LSA49.3 M65 | DSE4520: [1,0,0,48,12,0,1] → [1,0,0,49,12,0,1]  hạng 8 → 8
+   ĐỔI HẠNG V20 TE2 | LSA 49.3 M8 | DSE7320 MKII: #3 → #2  điểm [0,0,0,12,7,0,1]
+   ĐỔI HẠNG S6R2-PTAA-C | S5L1D-H41 | DSE7320: #2 → #3  điểm [0,0,0,12,11,0,2]
+== IB2600613475  (stdOther khớp: 4DW81-23D:Tốc độ quay)
+   điểm 4DW81-23D | BC164D | DSE7320: [2,0,0,33,14,0,5] → [2,0,0,34,14,0,5]  hạng 2 → 2
+== IB2600617747  (stdOther khớp: QSK78-G9:Tốc độ quay; YC16VC3600-D31:Tốc độ quay)
+   điểm QSK78-G9 | LSA 52.3 UL16 | DSE8610 MKII: [1,0,0,47,10,0,0] → [1,0,0,48,10,0,0]  hạng 4 → 4
+   điểm YC16VC3600-D31 | NIANFENG NF564D | HGM9510: [2,0,0,16,12,0,0] → [2,0,0,17,12,0,0]  hạng 6 → 6
+lượt đổi điểm 7, lượt đổi hạng 3 / 24
