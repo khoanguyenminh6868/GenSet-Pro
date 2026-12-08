@@ -74,6 +74,7 @@ Lịch dò: send_later 45–60 phút.
 - Luật tải datasheet: tải trực tiếp trước; bị chặn / cần JS thì dùng Firecrawl khoá 1; gặp 402 thì dùng khoá 2 (`suppliers/firecrawl.mjs`).
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con dùng `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
+- Phiên con sửa bot (Codex B, C…): KHÔNG chép sang genbid-hsmt trước khi PR merge (Stop hook chặn mọi phiên); merge xong mới update-bot. 09/12 điều phối đã trả bản main về máy cho sync-pure.js / genbid-sync.js / GenBid-Bot.ps1 (bản PR #1394 / #1395 cất ở genbid-workbot-pr-ban-may-0912). Soát #1397 `session_011tAj4RTpCxeD42odww3HnP`.
 - Đừng gọi `Test-GenBidBotGit.ps1` trực tiếp (treo chờ stdin); dùng `Backup-GenBidBot.ps1 -Check`.
 - Lượt "GenBid DieuPhoi Sync -Quiet" (tác vụ 15 phút) có lúc treo 15–30 phút mà không có tiến trình git con. Nó giữ mutex nên lượt tay chờ 120 giây rồi bỏ lượt. Khoa 08/12 cho điều phối tự dừng lượt treo (Stop-Process). Chưa rõ treo ở bước nào: cần ghi log từng bước trong Sync-DieuPhoi.ps1.
 - Checkout chính GenSet-Pro chậm 19+ commit so với main. Bot máy đang tắt nên chưa sao; trước khi bật lại bot máy phải chạy update-bot.
