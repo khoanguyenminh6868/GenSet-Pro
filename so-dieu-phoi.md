@@ -19,6 +19,7 @@ VIỆC MỞ:
 - 00:46Z giao phiên ĐẶC TẢ (opus, không code) `session_011tAj4NHMZwqpDywKvbjLwh`, đã nhắn ý mới → nghiem-thu/goi-y-8-cau-hinh.md + câu cần Khoa.
 Lịch dò: send_later 90 phút (ít việc chạy).
 
+05:54Z: Khoa báo agy còn hạn mức → đúng: hạn mức theo TỪNG model (medium / low hết, high còn). Invoke-AgyRetry.ps1 sửa đổi model khi 429; chạy lại lô 4 bằng high từ 12:54 giờ máy (60 → còn 3.095 dòng).
 05:50Z: #1361 MERGED d7a86039 (soat-1361.md ĐẠT; kiểm supplier-publish); N1–N3 giao lại tác giả `session_011tAj4Pnvbif2LqfhWos22f` (N2 dropspec gfe-power phases S1L2-R1 theo luật tờ hãng). Soát #1362: 9/21 gói. Phiên máy: #1356 top 30 sau sửa 0 đổi, đang truy 3/21 (check-all) → xong thì soát phần sửa.
 05:36Z: agy lô 4 43 / 3.155 sau ~65 phút (tìm từng model nên chậm, ước ~80 giờ; BĐK 4 maker + 1 name variant / 40) — 05:4xZ agy hết hạn mức tài khoản (429 "Individual quota reached", reset ~24 phút) ở dòng 60 → chạy song song KHÔNG giúp; chạy lại bằng `genbid-work\agy\Invoke-AgyRetry.ps1 -Dir <lô>` (tự chờ reset, chạy tới khi hết [ ]), nền từ phiên điều phối. Soát #1361 / #1362 chưa xong.
 05:29Z: Khoa cho điều phối tự chạy agy → agy lô 4 CHẠY (tiến trình 10992, nền từ phiên điều phối; dừng thì chạy lại lệnh trong agy\datasheet-lo4).
