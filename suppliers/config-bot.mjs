@@ -2174,6 +2174,10 @@ const fnv1a = (s) => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { 
 // engine): the same engine is "Hyundai / Doosan" or "Doosan / Hyundai" by what the sources say, and the first name used to
 // put it in either group (P126TI, P086TII). Only the group label; `e.make` is not changed. Daewoo is folded in too (Khoa 21/11/2026 "có").
 const makeGroup = (m) => (m === "Hyundai" || m === "Daewoo" ? "Doosan" : m);
+// Hãng dùng để chấm / chia chỗ ở `candidates`: nhãn riêng của NCC (MODEL_MAKES `own` của catalog.js, Khoa 08/12/2026 câu 2: "không coi
+// là hãng sản xuất thật") tính như chưa rõ hãng: không 60 điểm "có hãng", chung nhóm "?" của trần mỗi hãng, không chỗ dành MAKE_ROWS,
+// không vào luật B. `e.make` (chữ hiển thị "<hãng> (nhãn riêng của NCC)") không đổi.
+const realMake = (e) => ((e?.makes || []).some((m) => m.own) ? "" : e?.make || "");
 const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(r.u.other || "")}`;
 // Rows per engine (more for the engine the HSMT names) and per supplier, so other engines and suppliers get a place too.
 // Alternators a supplier sells under its OWN label (Khoa 20/11/2026, #969 "B"): an explicit list of supplier + the code of
@@ -2360,8 +2364,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // 200 points; a row without it stays (the configuration is "không đạt" at the controller, Khoa câu 2 (a)).
       const ctlTerm = (hints.trait?.controllers || []).find((x) => [u.line, ...(u.lines?.rows || []), ...offers.map((c) => `${c.brand || ""} ${c.model || ""} ${c.line || c.text || ""}`)].some((l) => ET.termHit(x.term, l)));
       if (ctlTerm) { score += 200; why.push(`có bộ điều khiển ${ctlTerm.term} HSMT nêu`); }
-      // Nhãn riêng của NCC (MODEL_MAKES `own`, Khoa 08/12/2026 câu 2: "không coi là hãng sản xuất thật") không được điểm "có hãng".
-      if (e.make && !(e.makes || []).some((m) => m.own)) score += 60;
+      if (realMake(e)) score += 60;
       // Xuất xứ Trung Quốc (Khoa, 2026-11-03): an engine of a Chinese make before a foreign one a supplier in China
       // offers. Those had more datasheet figures and filled 20 of the 30 rows; the make the HSMT names (300) still wins.
       if (origin === "cn" && !viaCn) { score += 250; why.push("động cơ hãng Trung Quốc"); }
@@ -2621,7 +2624,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // for "?". `exempt` rows (the places held for the genset makers of Đồng bộ) do not count and are never stopped;
   // `free` ignores the ceiling (the last fill).
   const capOn = makeCap > 0 && !hints.engineMakes.length && !rows.some((r) => r.named), perMake = new Map();
-  const makeOf = (r) => makeGroup((r.e.make || "?").split(" / ")[0]);
+  const makeOf = (r) => makeGroup((realMake(r.e) || "?").split(" / ")[0]);
   const open = (r, exempt, free) => !seen.has(choiceKey(r)) && (perEngine.get(r.e.key) || 0) < (r.named ? PER_NAMED_ENGINE : PER_ENGINE) && (perSupplier.get(r.u.supplierId) || 0) < PER_SUPPLIER
     && !(capOn && !exempt && !free && (perMake.get(makeOf(r)) || 0) >= makeCap);
   const take = (r, exempt) => { if (!exempt) add(perMake, makeOf(r)); seen.add(choiceKey(r)); add(perEngine, r.e.key); add(perSupplier, r.u.supplierId); engSups.set(r.e.key, (engSups.get(r.e.key) || new Set()).add(r.u.supplierId)); out.push(r); };
@@ -2636,10 +2639,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
     }
     while (out.length < n) {
       const avail = list.filter((r) => open(r, exempt, free)), least = new Map();
-      for (const r of avail) if (r.e.make && r.score > 0) { const m = makeOf(r), c = perEngine.get(r.e.key) || 0; if (!least.has(m) || c < least.get(m)) least.set(m, c); }
+      for (const r of avail) if (realMake(r.e) && r.score > 0) { const m = makeOf(r), c = perEngine.get(r.e.key) || 0; if (!least.has(m) || c < least.get(m)) least.set(m, c); }
       // Một model chưa đủ B_MIN_SUPPLIERS NCC nhận ngay dòng của NCC MỚI (dòng thứ hai của cùng NCC vẫn chờ như trên).
       const fresh = (x) => { const s = engSups.get(x.e.key); return (s?.size || 0) < B_MIN_SUPPLIERS && !s?.has(x.u.supplierId); };
-      const r = avail.find((x) => !x.e.make || fresh(x) || (perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity));
+      const r = avail.find((x) => !realMake(x.e) || fresh(x) || (perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity));
       if (!r) break;
       take(r, exempt);
     }
@@ -2678,7 +2681,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   if (patches && GROUP_ORIGIN.has(origin) && !hints.engineMakes.length && !rows.some((r) => r.named)) {
     const byMake = new Map();
     for (const r of rows) {
-      const m = makeGroup((r.e.make || "").split(" / ")[0]);
+      const m = makeGroup(realMake(r.e).split(" / ")[0]);
       if (m && r.score > 0) byMake.set(m, [...(byMake.get(m) || []), r]);
     }
     // Within a make, the size nearest the HSMT's first (gap, in steps of 5%), then the score: Baudouin's 12M26G900/5
