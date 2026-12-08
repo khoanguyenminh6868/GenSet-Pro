@@ -1,5 +1,5 @@
 // Việc C bước 2: nguồn bản chuẩn BĐK cho lượt bot (std-ctl.mjs + ctlOfRun / prep / checkDir của config-bot.mjs).
-// Cờ GENBID_STD_CTL mặc định TẮT (chỉ "1" bật); cùng cổng dấu với bản chuẩn động cơ; tệp ctl-std.json trong thư mục lượt cho lệnh
+// Cờ GENBID_STD_CTL mặc định BẬT (chỉ "0" tắt); cùng cổng dấu với bản chuẩn động cơ; tệp ctl-std.json trong thư mục lượt cho lệnh
 // `check --dir .` của agent. Không mạng: io giả.
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -21,11 +21,11 @@ const DOC = { protections: [v("Low Oil Pressure", "| 3 | Low Oil Pressure | When
   v("Emergency Stop", "| 1 | Emergency Stop |"), v("Gen Loss of Phase", "| 9 | Gen Loss of Phase |"), v("Over Power", "| 10 | Over Power |")],
   alarms: [v("Low Fuel Level", "| 6 | Low Fuel Level | When the fuel level"), v("Charge Alt Fail", "| 4 | Charge Alt Fail |")], emergency_stop: [v(true, "Emergency stop input")] };
 
-test("cờ GENBID_STD_CTL: mặc định TẮT, chỉ \"1\" là bật", () => {
-  assert.equal(SC.stdCtlOn({}), false);
-  for (const x of ["", "0", "true", "yes", "on", "2"]) assert.equal(SC.stdCtlOn({ GENBID_STD_CTL: x }), false, x);
-  assert.equal(SC.stdCtlOn({ GENBID_STD_CTL: "1" }), true);
-  assert.equal(SC.stdCtlOn({ GENBID_STD_CTL: " 1 " }), true);
+test("cờ GENBID_STD_CTL: mặc định BẬT (Khoa 08/12/2026), chỉ \"0\" là tắt (như GENBID_STD_ENGINE)", () => {
+  assert.equal(SC.stdCtlOn({}), true);
+  for (const x of ["", "1", "true", "yes", "on", "2"]) assert.equal(SC.stdCtlOn({ GENBID_STD_CTL: x }), true, x);
+  assert.equal(SC.stdCtlOn({ GENBID_STD_CTL: "0" }), false);
+  assert.equal(SC.stdCtlOn({ GENBID_STD_CTL: " 0 " }), false);
 });
 
 test("remoteSource: part=controller, đúng các trường ctl-req đọc, full=1, trang 1000; thiếu raw (API cũ) → lỗi; bộ đệm theo dấu", async () => {
@@ -88,10 +88,10 @@ test("ctlOfRun: dấu khớp → Map; khác phiên bản mã / tải lỗi / API
   assert.equal(r.std, null); assert.match(r.note, /đăng lại trong lúc máy bot đang tải/);
 });
 
-test("ctlRunOf: cờ tắt → null, không gọi gì (không mạng)", async () => {
+test("ctlRunOf: cờ tắt (\"0\") → null, không gọi gì (không mạng)", async () => {
   const was = process.env.GENBID_STD_CTL;
-  delete process.env.GENBID_STD_CTL;
-  try { assert.equal(await C.ctlRunOf(SUPS), null); process.env.GENBID_STD_CTL = "0"; assert.equal(await C.ctlRunOf(SUPS), null); }
+  process.env.GENBID_STD_CTL = "0";
+  try { assert.equal(await C.ctlRunOf(SUPS), null); }
   finally { if (was === undefined) delete process.env.GENBID_STD_CTL; else process.env.GENBID_STD_CTL = was; }
 });
 

@@ -1128,6 +1128,9 @@ export function modelFacts(cat, suppliers = []) {
         const key = c.length >= 2 ? CAT.specKey(c[0]) : null;
         if (key === "engPower" && kind === "engine") { for (const f of ratedFacts(c[0], c.slice(1).join(" | "), { maker: s.role === "engine_maker" })) for (const m of covered) add(`${kind}:${m}`, { ...f, supplierId: s.id, n: t.n, line, text: line }); continue; }
         if (!key || CAT.SPEC[key]?.scope !== kind || ROW_ONLY.has(key)) continue;
+        // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
+        // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
+        if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v));
         if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
@@ -3380,10 +3383,10 @@ export async function stdRunOf(suppliers) {
   if (!SE.stdEngineOn() || process.env.GENBID_LOCAL_SUPPLIERS) return null;
   return stdOfRun(suppliers);
 }
-// Bản chuẩn BỘ ĐIỀU KHIỂN cho `check` (việc C bước 2, std-ctl.mjs): cờ GENBID_STD_CTL MẶC ĐỊNH TẮT (chỉ "1" là bật). Cùng cổng dấu
+// Bản chuẩn BỘ ĐIỀU KHIỂN cho `check` (việc C bước 2, std-ctl.mjs): cờ GENBID_STD_CTL MẶC ĐỊNH BẬT (Khoa 08/12/2026; chỉ "0" là tắt). Cùng cổng dấu
 // với động cơ (stdOfRun), nguồn `full=1` part controller. → { std: Map | null, note } ("" khi dùng được); cờ tắt → null.
 // GENBID_LOCAL_SUPPLIERS: dựng tại chỗ (prep truyền local). Không bao giờ ném lỗi: lỗi → chấm như cũ + câu ghi rõ.
-const CTL_MEMO = SE.runMemo();
+const CTL_MEMO = SE.runMemo(STD_MEMO); // gates riêng, ngân sách chờ "writing" CHUNG với động cơ (soát #1346 N1)
 const CTL_SRC_OF = { local: (all) => SC.localSource(all), remote: (get, o) => SC.remoteSource(get, o), cache: "specstd-ctl.json" };
 export async function ctlOfRun(all, { local = false, io = null, memo = io ? null : CTL_MEMO, ...o } = {}) {
   const r = await stdOfRun(all, { local, io, memo, ...o, src: CTL_SRC_OF });
@@ -3417,7 +3420,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // (lệnh prep tay; trong lượt bot vẫn dùng chung kết quả cổng đã nhớ). stdForRun không bỏ NCC nào (K4) nên `all` giữ nguyên.
   let std = null, stdNote = "";
   if (SE.stdEngineOn()) ({ std, note: stdNote } = io.stdRun || await stdOfRun(all, { local, io: io.std }));
-  // Bản chuẩn BĐK cho `check` (việc C bước 2; cờ GENBID_STD_CTL, mặc định TẮT): io.ctlRun = quyết định của cả gói (answer); không có
+  // Bản chuẩn BĐK cho `check` (việc C bước 2; cờ GENBID_STD_CTL, mặc định BẬT, "0" tắt): io.ctlRun = quyết định của cả gói (answer); không có
   // thì tự quyết khi cờ bật. Ghi ctl-std.json (lệnh check của agent + checkDir đọc); cờ tắt → không tệp, check y main.
   let ctlRun = null;
   if (SC.stdCtlOn()) ctlRun = io.ctlRun || await ctlOfRun(all, { local, io: io.ctl });
@@ -4775,8 +4778,9 @@ export function scoreOf(c, reqs = []) {
     // ranked above one meeting 26 of 30, both being one "unclear" group).
     // "confirm" (chosen when ordering / a document to send: confirmChecks) is not an "unclear": the model is not in doubt.
     // A function the manual lists as optional (ctlOption) still counts as unclear: whether this unit has it is the open point.
+    // Số của NCC KHÁC cùng model (stdOther, #1339 "theo NCC khác, cần xác nhận") cũng tính như chưa rõ (Khoa 08/12/2026): nguồn của chính cấu hình chưa ghi.
     for (const p of x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x]) {
-      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption) && (p.status !== "met" || p.unverified)) n[g][1]++;
+      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther) && (p.status !== "met" || p.unverified)) n[g][1]++;
     }
   }
   for (const r of reqs) if (!seen.has(norm(r.item)) && !confirmKindOf(r)) n[groupOf(r)][1] += r.parts?.length || 1;
@@ -7283,7 +7287,7 @@ async function answer(req, suppliers) {
     const found = await sizesFor(key, req.bidName), sizes = found.length > 1 ? found.slice(0, MAX_SIZES) : [null];
     // Bản chuẩn: MỘT quyết định cho cả gói, trước khi các cỡ máy chạy song song (buoc-5-truoc-khi-bat mục 2).
     const stdRun = await stdRunOf(suppliers);
-    // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định tắt → null): cũng MỘT quyết định cho cả gói.
+    // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định bật, "0" tắt → null): cũng MỘT quyết định cho cả gói.
     const ctlRun = await ctlRunOf(suppliers);
     const runs = await Promise.all(sizes.map(async (size, i) => {
       const dir = size ? path.join(base, String(i + 1)) : base, tag = size ? `${key}-${i + 1}` : key;
@@ -7663,7 +7667,7 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
     if (out.created.length) {
       // MỘT quyết định cho mọi cỡ máy của gói, lập khi có cấu hình mới cần đối chiếu.
       if (stdRun === undefined) stdRun = await stdRunOf(all);
-      // Bản chuẩn BĐK (cờ GENBID_STD_CTL, mặc định tắt): cũng quyết LẠI trên danh sách có NCC vừa thêm, một lần cho mọi cỡ.
+      // Bản chuẩn BĐK (cờ GENBID_STD_CTL, mặc định bật, "0" tắt): cũng quyết LẠI trên danh sách có NCC vừa thêm, một lần cho mọi cỡ.
       if (ctlRun === undefined) ctlRun = await ctlRunOf(all);
       if (ctlRun?.note) console.log(`${key}: ${ctlRun.note}`);
       // N5 (soát #1305): quyết định lại ra đường cũ thì câu ghi chú vào kết quả của cỡ máy này (như stdNote của lượt Gợi ý), không

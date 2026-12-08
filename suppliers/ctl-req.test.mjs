@@ -153,7 +153,10 @@ test("Q8 tên chuẩn ý động cơ (tên nguồn → id), không gom tên mơ 
   assert.deepEqual(R.srcIds("Charge Alternator Failure"), ["charge_fail"]);
   assert.deepEqual(R.srcIds("Gen Loss of Phase"), ["loss_of_phase"]);
   // Tên có số = cảm biến lập trình được của SmartGen (HGM4020T "| 26 | High Temp. 1 | programmable sensor 1…"): không gom.
-  for (const s of ["Low Oil Pressure 2", "High Temp. 1 Shutdown", "Low Fuel Level 2", "Low Level", "Low Pressure 2 Shutdown", "Temp. Sensor Open", "Aux Low OP Alarm", "Aux High Temp Alarm", "Low Coolant Warning"]) assert.deepEqual(R.srcIds(s), [], s);
+  for (const s of ["Low Oil Pressure 2", "High Temp. 1 Shutdown", "Low Fuel Level 2", "Low Level", "Low Pressure 2 Shutdown", "Aux Low OP Alarm", "Aux High Temp Alarm", "Low Coolant Warning"]) assert.deepEqual(R.srcIds(s), [], s);
+  // B4 (08/12/2026): "Temp. Sensor Open" nay có tên chuẩn trên màn (sensor_open) nhưng KHÔNG có vế HSMT nào đòi id này: "sự cố cảm biến" của HSMT vẫn không chấm (dòng bên dưới).
+  assert.deepEqual(R.srcIds("Temp. Sensor Open"), ["sensor_open"]);
+  assert.equal(R.protClause("Sự cố cảm biến nhiệt độ"), null);
   // Tên bảng web vẫn trước (PROT_CANON).
   assert.deepEqual(R.srcIds("Over Speed"), ["overspeed"]);
   assert.deepEqual(R.srcIds("Over/under frequency (ANSI 81 O/U)"), ["overfrequency", "underfrequency"]);

@@ -100,8 +100,10 @@ export async function remoteSource(get, { cacheFile = null, stamp = null } = {})
 // còn 10 phút. `waitedMs` = phần đã đóng.
 // N1 (soát #1305): `retried` = khoá dữ liệu đã THỬ LẠI một lần trong lượt mà vẫn không dùng được vì lý do không tự hết (mã đọc
 // khác, NCC lệch khi dấu "done", chưa có bản chuẩn, lỗi đọc…): gói sau cùng khoá đọc lại MỘT lần, không ngủ thử lại 1 phút nữa.
-export const runMemo = () => ({ gates: new Map(), waitedMs: 0, busy: 0, since: 0, retried: new Set() });
-const spentOf = (memo, now) => memo.waitedMs + (memo.busy ? Math.max(0, now - memo.since) : 0);
+// `parent` (soát #1346 N1): memo của nguồn khác trong CÙNG lượt (BĐK nhớ riêng `gates` nhưng chung ngân sách chờ với động cơ):
+// phần đã chờ của parent tính vào ngân sách của memo này, nên động cơ chờ 20 phút thì BĐK không chờ thêm 20 phút.
+export const runMemo = (parent = null) => ({ gates: new Map(), waitedMs: 0, busy: 0, since: 0, retried: new Set(), parent });
+const spentOf = (memo, now) => memo.waitedMs + (memo.busy ? Math.max(0, now - memo.since) : 0) + (memo.parent ? spentOf(memo.parent, now) : 0);
 // Khoá dữ liệu: NCC lượt dùng (id + updated_at trên web) + băm mã đọc của checkout. Cùng khoá = cùng dữ liệu đầu vào của bản chuẩn.
 export const gateKeyOf = (stamps, readers) => crypto.createHash("sha256")
   .update(JSON.stringify([stamps.map((s) => `${s.id}|${s.updated_at}`).sort(), Object.entries(readers || {}).sort()])).digest("hex");

@@ -1,6 +1,6 @@
 // Nguồn bản chuẩn BỘ ĐIỀU KHIỂN cho lượt bot (việc C bước 2; đặc tả nghiem-thu/ctl-hsmt-de-xuat.md mục 3.2.3 nhánh dieu-phoi):
 // `check(…, { ctlStd })` (ctl-req.mjs, bước 1 #1338) chấm yêu cầu BĐK của HSMT theo GIÁ TRỊ bản chuẩn; tệp này lấy các giá trị đó.
-// CỜ RIÊNG, MẶC ĐỊNH TẮT: GENBID_STD_CTL, CHỈ "1" là bật (Khoa quyết bật sau khi xem số). Tắt = không gì ở đây chạy, `check` y main.
+// CỜ RIÊNG, MẶC ĐỊNH BẬT (Khoa 08/12/2026): GENBID_STD_CTL, CHỈ "0" là tắt. Tắt = không gì ở đây chạy, `check` y main.
 // Cùng cổng dấu phiên bản với bản chuẩn động cơ (stamp-gate.mjs qua std-engine.mjs stdForRun: bot và bản chuẩn cùng phiên bản mã,
 // cùng updated_at NCC; không thì cả lượt chấm như cũ + câu ghi rõ). Quyết định ghi vào thư mục lượt (`ctl-std.json`) để lệnh
 // `check --dir .` của agent và checkDir của bot sau lượt đọc CÙNG một bản; không có tệp = chấm như cũ.
@@ -14,7 +14,8 @@ import { STD_FIELDS } from "./ctl-req.mjs";
 const REPO = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 export const ENV = "GENBID_STD_CTL";
-export const stdCtlOn = (env = process.env) => String(env[ENV] ?? "").trim() === "1";
+// Mặc định BẬT (Khoa 08/12/2026, như GENBID_STD_ENGINE ở #1329): chỉ "0" là tắt (tắt khẩn cấp), không đặt / giá trị khác = bật.
+export const stdCtlOn = (env = process.env) => String(env[ENV] ?? "").trim() !== "0";
 // Chỉ các trường ctl-req.mjs đọc (hasStdData / ctlStdEval); `full=1` vì luật cần `raw` (câu trích = dòng nguồn nguyên văn) và `src`
 // (factSrc). API chỉ cho `full` ở part controller (web/api/specstd.js queryOf).
 export const FIELDS = STD_FIELDS;

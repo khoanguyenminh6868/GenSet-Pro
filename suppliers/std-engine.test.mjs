@@ -435,6 +435,21 @@ function vclock() {
   return { now: () => t, sleep, run };
 }
 
+// N1 (soát #1346): bản chuẩn BĐK nhớ `gates` riêng nhưng CHUNG ngân sách chờ "writing" với động cơ (runMemo(parent)):
+// động cơ đã chờ 20 phút thì BĐK không chờ thêm 20 phút.
+test("N1 (#1346): memo BĐK có parent = memo động cơ → ngân sách chờ chung; gates riêng", async () => {
+  const eng = SE.runMemo(), ctl = SE.runMemo(eng);
+  const iw = fakeIo({ stamp: async () => ({ ...STAMP, state: "writing" }) });
+  const first = await stdOfRun(SUPS, { io: iw, memo: eng });
+  assert.equal(first.std, null);
+  assert.equal(iw.elapsed(), 20 * 60 * 1000);
+  const second = await stdOfRun(SUPS, { io: iw, memo: ctl });
+  assert.equal(second.std, null);
+  assert.equal(iw.elapsed(), 20 * 60 * 1000, "BĐK không chờ thêm sau khi động cơ đã dùng hết ngân sách");
+  assert.notEqual(eng.gates, ctl.gates);
+  assert.equal(ctl.waitedMs, 0, "phần đã chờ nằm ở memo động cơ");
+});
+
 // N2: hai gói khác khoá chờ "writing" song song — ngân sách 20 phút là của CẢ lượt theo đồng hồ. Trước sửa: gói 2 bắt đầu phút 10
 // vẫn chờ đủ 20 phút (xong phút 30), memo.waitedMs = 40, câu "đã chờ 40 phút (tối đa 20 phút)".
 test("N2: hai gói khác khoá chờ song song → cả lượt dừng ở phút 20; câu ghi chú không tự mâu thuẫn", async () => {
