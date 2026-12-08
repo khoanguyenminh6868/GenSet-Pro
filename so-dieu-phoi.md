@@ -1,44 +1,80 @@
 # Sổ điều phối GenSet-Pro
 
-Phiên điều phối đọc tệp này đầu phiên, cập nhật sau mỗi cổng duyệt. CHỈ ghi việc đang mở. Việc khép thì xoá dòng ở đây và thêm MỘT dòng (ngày, việc, PR, tệp nghiệm thu) vào cuối `so-dieu-phoi-da-khep.md`; số đo và chi tiết nằm trong `nghiem-thu\`. Quyết định của Khoa ghi vào bộ nhớ, bẫy code ghi vào `CLAUDE.md` của repo. Giữ tệp dưới ~5 KB. Không chèn nhật ký mỗi lần dò; chỉ SỬA mục TRẠNG THÁI HIỆN TẠI (thay, không cộng dồn); chi tiết lần dò ghi trong trang-thai/ hoặc nghiem-thu/. Sửa bằng Edit / Write cả tệp, không ghép mảng dòng bằng script (07/12 từng làm lặp nội dung).
+Phiên điều phối đọc tệp này đầu phiên và cập nhật sau mỗi cổng duyệt.
 
-Dọn 07/12/2026 (317 KB → ~5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
+Luật ghi sổ:
+- CHỈ ghi việc đang mở. Việc khép thì xoá dòng ở đây và thêm MỘT dòng (ngày, việc, PR, tệp nghiệm thu) vào cuối `so-dieu-phoi-da-khep.md`.
+- Số đo và chi tiết nằm trong `nghiem-thu\`. Quyết định của Khoa ghi vào bộ nhớ, bẫy code ghi vào `CLAUDE.md` của repo.
+- Giữ tệp dưới khoảng 5 KB.
+- Không chèn nhật ký mỗi lần dò. Chỉ SỬA mục TRẠNG THÁI HIỆN TẠI (thay, không cộng dồn); chi tiết lần dò ghi trong `trang-thai/` hoặc `nghiem-thu/`.
+- Sửa bằng Edit / Write cả tệp, không ghép mảng dòng bằng script (07/12 từng làm lặp nội dung).
 
-## TRẠNG THÁI HIỆN TẠI (08/12/2026 06:00Z UTC)
+Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-main = d7a86039 (08/12 đã merge: #1349, #1351, #1353, #1355, #1361 + bộ nhớ #1348 #1350 #1352 #1354 #1358–#1360 #1363 #1364). Publish d7a86039 xanh. Cờ: GENBID_STD_ENGINE bật, GENBID_STD_CTL BẬT (#1351). Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật). Hạn mức tuần Claude gần chạm.
+## TRẠNG THÁI HIỆN TẠI (08/12/2026 17:10Z UTC = 00:10 09/12 giờ VN)
+
+- main = 8f1652dd. Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372 cùng các PR bộ nhớ.
+- Cờ: GENBID_STD_ENGINE và GENBID_STD_CTL BẬT. GENBID_COMPOSED (cấu hình ghép) TẮT, chưa bật trước khi PR 3 merge (sửa S1, S2 của soat-1372).
+- Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật).
+- Repo PUBLIC lại từ 08/12 (Actions vượt 100 %).
+- Hạn mức tuần Claude gần chạm. Khoa 08/12 đi ngủ: điều phối làm tiếp, câu cần Khoa gom ở mục CẦN XÁC NHẬN.
 
 PR mở / phiên đang chạy:
-- #1356 + #1357 nạp tờ hãng (phiên MÁY `session_011tAj4RimNHm6qYPFjuBBpH`): #1356 đã sửa L1–L3 (69e5058e, top 30 0 đổi), đang truy 3/21 check-all → xong giao soát phần sửa → merge #1356, rồi #1357 (L4 đã sửa) rebase → merge. Sau đó PR 3 (agy lô 2 158 tờ + Codex lô 2 30) và PR 4 (agy lô 3 328 tờ).
-- #1362 Gợi ý PR 1 dựng cấu hình ghép (cờ GENBID_COMPOSED tắt; tác giả `session_011tAj4PeETwq3cVVD3auC8H`): soát `session_011tAj4NTiR84xWXZWt3U2qK` → soat-1362.md. Đạt → merge, tác giả làm PR 2 (danh sách 8, trần mềm, số ghép động), 3 (bỏ ctlTwin / ctlLowTwin → ghi chú / makerAltFix khỏi check), 4 (web). Đo thời gian lượt 2–3 gói trên máy Khoa khi bật cờ.
-- #1361 N1–N3 PR nhỏ (tác giả `session_011tAj4Pnvbif2LqfhWos22f`): bore HD Hyundai mất mm, dropspec phases S1L2-R1 gfe-power, lọc engPrime / engStandby.
-- Gán hãng 1.404 động cơ + 2.312 đầu phát "(chưa rõ hãng)" (`session_011tAj4P6nMT1z2TS7p8Ldxb`, chỉ theo bằng chứng) → nghiem-thu/gan-hang.md + dau-vao/datasheet-dong-co/danh-sach-gan-hang.tsv → lô tìm tờ tiếp.
-- agy lô 4 (genbid-work\agy\datasheet-lo4, 3.155 model tìm lại TỪNG model): chạy nền từ phiên điều phối bằng `genbid-work\agy\Invoke-AgyRetry.ps1 -Dir <lô>` (hạn mức theo từng model, tự đổi model / chờ). Dừng thì chạy lại lệnh (Khoa cho phép điều phối tự chạy agy). Xong → giao phiên máy kiểm + nạp.
+- Phiên MÁY `session_011tAj4RimNHm6qYPFjuBBpH` (to-hang-0812), chuỗi nạp tờ hãng:
+  - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30.
+  - Đo xong: giao SOÁT GỘP #1365 + #1367 (lô 3), kiểm cả weichai.com.vn = đại lý, rồi merge.
+  - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu).
+- #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
+  - Khoa chốt khoá 长松 theo changsong và giữ 6 hãng ghi tỉnh / bang.
+  - Phiên đang sửa và đo. Kiểm phần đổi rồi merge #1369, sau đó #1377 (soát nhẹ). Trạng thái: trang-thai/model-makes.md.
+- Gợi ý 8 cấu hình PR 3 (phiên `session_011tAj4MzGuKUbhrUxozhodi`):
+  - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
+  - Xong thì giao soát. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
+- Bộ đọc tờ hãng HTML (phiên máy `session_011tAj4Q1wvBo7DWoyR7H613`): 35 tài liệu / 151 dòng của lô 3. Trạng thái: trang-thai/to-hang-html.md.
+- agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
+  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối: 75 / 2.460.
+  - Chạy nền bằng `Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`. Script dừng thì chạy lại.
+  - Xong → giao kiểm như lô 4 (nghiem-thu/kiem-agy-lo4.md).
 
-Tờ hãng tìm 08/12 (genbid-work\datasheet-hang\): Codex lô 1 207 + lô 2 30; agy lô 1 54, lô 2 158, lô 3 328. Danh sách gốc: dau-vao/datasheet-dong-co/ (GIAO-VIEC.md). Chặn: cummins.com, perkins.com, regalrexnord.com, yangdong.net 403; comap productfile 401; sdec.com.cn, shmgec.com không kết nối; petersonpower.com 403.
+Việc chưa giao (theo thứ tự):
+1. Lô agy CHỈ tìm công suất động cơ, sau khi nạp lô 4–5. Hiện 4.660 / 6.305 động cơ không có kWm / HP trong bản chuẩn; lô 4 bù tối đa 221.
+2. Sửa xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md), sau PR 3 Gợi ý. Xong thì nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ.
+3. Tách tờ S1L2-R1 một pha theo số pha / winding (tờ 1085 đã rút khỏi #1356).
+4. Nhỏ: HD Hyundai mất cặp bore 123 × 155 / 111 × 139 do bỏ dòng Stroke (soat-1357-lan2).
+5. Brochure / leaflet nhiều model (Stamford S4 / S7, lô 3–4 có 197 dòng đạt dạng brochure): bộ đọc hiện gắn sai model.
 
-Lịch dò: send_later 45 phút.
+Tờ hãng 08/12 (genbid-work\datasheet-hang\): kiểm từng dòng ở nghiem-thu/to-hang-0812.tsv (Codex lô 1–2, agy lô 1–3) và nghiem-thu/kiem-agy-lo4.tsv.
+
+Trang bị chặn:
+- 403: cummins.com, perkins.com, yanmar.com, yangdong.net, techcomm.rehlko.com, regalrexnord.com, petersonpower.com.
+- 406: man.eu.
+- 401: comap productfile.
+- Không kết nối: sdec.com.cn, shmgec.com, en.kofopower.com.
+
+Lịch dò: send_later 45–60 phút.
 
 ## VIỆC MỞ KHÁC
 
-- (01/12, chờ Khoa) Codex review toàn mã (336 mục: High 98 / Medium 171 / Low 67): kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC); chờ Khoa bảo "sửa" + 4 câu ở mục 5.
-- Luật tải datasheet: trực tiếp trước, bị chặn / JS → Firecrawl khoá 1, 402 → khoá 2 (`suppliers/firecrawl.mjs`).
+- (01/12, chờ Khoa) Codex review toàn mã: 336 mục (High 98 / Medium 171 / Low 67). Kế hoạch ở `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC). Chờ Khoa bảo "sửa" và trả lời 4 câu ở mục 5.
+- Luật tải datasheet: tải trực tiếp trước; bị chặn / cần JS thì dùng Firecrawl khoá 1; gặp 402 thì dùng khoá 2 (`suppliers/firecrawl.mjs`).
 - Rà dòng nghi sai hằng tuần: tác vụ hẹn giờ `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc, báo Khoa).
-- Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
+- Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, phiên con dùng `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2`. Chi tiết: bản lưu, mục "Ghi chú vận hành".
 - Đừng gọi `Test-GenBidBotGit.ps1` trực tiếp (treo chờ stdin); dùng `Backup-GenBidBot.ps1 -Check`.
+- Lượt "GenBid DieuPhoi Sync -Quiet" (tác vụ 15 phút) có lúc treo 15–30 phút mà không có tiến trình git con. Nó giữ mutex nên lượt tay chờ 120 giây rồi bỏ lượt. Khoa 08/12 cho điều phối tự dừng lượt treo (Stop-Process). Chưa rõ treo ở bước nào: cần ghi log từng bước trong Sync-DieuPhoi.ps1.
+- Checkout chính GenSet-Pro chậm 19+ commit so với main. Bot máy đang tắt nên chưa sao; trước khi bật lại bot máy phải chạy update-bot.
 
-## CẦN XÁC NHẬN
+## CẦN XÁC NHẬN (Khoa chốt sáng 09/12)
 
-Khoa 07/12 ~16:25Z đi ngủ: điều phối CHỦ ĐỘNG làm hết việc còn lại (mục tiêu: Gợi ý cấu hình chuẩn theo datasheet chuẩn), merge PR đạt khuôn; câu cần Khoa chốt gom ở đây, sáng 08/12 Khoa chốt.
-
-Khoa chốt 08/12 sáng (đã ghi bộ nhớ): (1) CHO tạo hồ sơ hãng chưa có trong cn/; (2) ok dropspec 5 động cơ green-power theo tờ hãng; (4) green-power 33 tờ dung tích không đơn vị → NGOẠI LỆ "cc"; (5) ok giữ 1 bản / tổ máy (ST trước); (7) ok: "cần xác nhận theo NCC khác" khi xếp hạng tính như "chưa rõ"; (8B) ok (đã có trong #1338); (9 câu 2 a–d) ok thêm tên chuẩn: bảo dưỡng, hở mạch cảm biến, máy cắt đóng / mở không thành, ECU + mất tín hiệu tốc độ; (10) Khoa tự bấm Gợi ý lại IB2600601829 sau.
-
-Khoa chốt 08/12 lần 2: (3) dropspec xi lanh / dung tích green-power DP158CC/CD + DP086CB, chưa fixspec; (6) mã động cơ theo tờ riêng, xi lanh / dung tích theo tờ hãng (không có → trống), công suất theo tờ riêng; (8A) giữ như đề xuất; (9 câu 1) thêm 6 ý động cơ; (11) KHÔNG bật bot máy — Khoa dùng sandbox; (12) ok bật GENBID_STD_CTL.
-
-Còn chờ Khoa:
 - Codex review 336 mục (01/12).
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
+- (Câu mới phát sinh đêm 08/12 → 09/12 ghi thêm vào đây.)
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
-Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất: tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case); bấm Gợi ý lại IB2600603983; Powerpack TR lọt top; nối tổ máy không mã động cơ vào Gợi ý; chữ HSMT trên nhánh dieu-phoi "Giữ nguyên".
+Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
+- tab "Giá trị nghi sai" chưa làm (03/12, xử lý case by case);
+- bấm Gợi ý lại IB2600603983;
+- Powerpack TR lọt top;
+- nối tổ máy không mã động cơ vào Gợi ý;
+- chữ HSMT trên nhánh dieu-phoi "Giữ nguyên";
+- đánh dấu số công suất theo tờ hãng trên màn Thông số (08/12 "không cần").
