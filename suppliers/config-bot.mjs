@@ -2360,7 +2360,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // 200 points; a row without it stays (the configuration is "không đạt" at the controller, Khoa câu 2 (a)).
       const ctlTerm = (hints.trait?.controllers || []).find((x) => [u.line, ...(u.lines?.rows || []), ...offers.map((c) => `${c.brand || ""} ${c.model || ""} ${c.line || c.text || ""}`)].some((l) => ET.termHit(x.term, l)));
       if (ctlTerm) { score += 200; why.push(`có bộ điều khiển ${ctlTerm.term} HSMT nêu`); }
-      if (e.make) score += 60;
+      // Nhãn riêng của NCC (MODEL_MAKES `own`, Khoa 08/12/2026 câu 2: "không coi là hãng sản xuất thật") không được điểm "có hãng".
+      if (e.make && !(e.makes || []).some((m) => m.own)) score += 60;
       // Xuất xứ Trung Quốc (Khoa, 2026-11-03): an engine of a Chinese make before a foreign one a supplier in China
       // offers. Those had more datasheet figures and filled 20 of the 30 rows; the make the HSMT names (300) still wins.
       if (origin === "cn" && !viaCn) { score += 250; why.push("động cơ hãng Trung Quốc"); }
