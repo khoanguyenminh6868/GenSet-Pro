@@ -21,6 +21,7 @@ delete process.env.GENBID_CATALOG_DRY;
 // Cờ bản chuẩn MẶC ĐỊNH BẬT (Khoa 07/12/2026): test prep đường cũ đặt "0" tường minh (không đặt = bật = đọc dấu qua web).
 const STD_OFF = () => { process.env.GENBID_STD_ENGINE = "0"; };
 STD_OFF();
+process.env.GENBID_STD_CTL = "0"; // cờ BĐK mặc định BẬT từ 08/12/2026: test không đụng mạng thì tắt tường minh
 const C = await import("./config-bot.mjs");
 const realFetch = globalThis.fetch;
 globalThis.fetch = async (url) => { throw new Error(`test gọi mạng: ${url}`); };
@@ -528,7 +529,7 @@ test("specPost: đăng web được nhưng git / gh lỗi → kết quả vẫn 
   assert.equal(calls.merge.length, 0);
 });
 
-// ---------- prep + bản chuẩn BĐK (việc C bước 2; cờ GENBID_STD_CTL, mặc định TẮT, chỉ "1" bật) ----------
+// ---------- prep + bản chuẩn BĐK (việc C bước 2; cờ GENBID_STD_CTL, mặc định BẬT từ 08/12/2026, "0" tắt) ----------
 test("prep bản chuẩn BĐK: cờ tắt → không ctl-std.json, meta như cũ, io.ctl không được gọi; bật + quyết định của gói → tệp + meta.ctlStd; bật mà cổng lệch → không tệp + meta.ctlNote", async () => {
   STD_OFF();
   const was = process.env.GENBID_STD_CTL;
@@ -536,7 +537,7 @@ test("prep bản chuẩn BĐK: cờ tắt → không ctl-std.json, meta như cũ
   const BOOM = { stamp: boom, head: boom, stamps: boom, readers: boom, load: boom };
   const DOC = { protections: [{ value: "Low Oil Pressure", raw: "| 3 | Low Oil Pressure |", src: { supplierId: "smartgen", n: 1001, row: 1 }, origin: "ctl-sheet", suppliers: 1 }] };
   try {
-    delete process.env.GENBID_STD_CTL;
+    process.env.GENBID_STD_CTL = "0";
     const off = tmpDir("ctl-off");
     fs.mkdirSync(off, { recursive: true }); fs.writeFileSync(path.join(off, "ctl-std.json"), "[]"); // tệp cũ của lượt trước bị xoá
     await C.prep("IB0000000031", off, { origin: "cn" }, [BAND], null, io0({ io: { ctl: BOOM } }));
@@ -556,5 +557,5 @@ test("prep bản chuẩn BĐK: cờ tắt → không ctl-std.json, meta như cũ
     const m = readJ(bad, "meta.json");
     assert.equal(m.ctlStd, undefined);
     assert.match(m.ctlNote, /^Yêu cầu bộ điều khiển chấm như cũ \(không theo bản chuẩn BĐK\): máy bot và bản chuẩn khác phiên bản mã/);
-  } finally { if (was === undefined) delete process.env.GENBID_STD_CTL; else process.env.GENBID_STD_CTL = was; }
+  } finally { process.env.GENBID_STD_CTL = was ?? "0"; }
 });

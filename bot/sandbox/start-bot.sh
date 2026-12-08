@@ -22,6 +22,8 @@ main() {
   # web/api/_sandbox.js truyền biến Vercel cùng tên khi có. Chỉ "0" là tắt (std-engine.mjs stdEngineOn); không đặt / khác = bật.
   # Không ép giá trị mặc định ở đây: chỉ chuyển tiếp biến khi Vercel có đặt (tắt khẩn cấp: biến Vercel GENBID_STD_ENGINE=0).
   [ -z "${GENBID_STD_ENGINE:-}" ] || export GENBID_STD_ENGINE
+  # Cờ bản chuẩn bộ điều khiển cho check (GENBID_STD_CTL, việc C bước 2): cùng cách, mặc định BẬT trong mã (Khoa 08/12/2026), chỉ "0" là tắt.
+  [ -z "${GENBID_STD_CTL:-}" ] || export GENBID_STD_CTL
 
   [ -n "${GENBID_INGEST_TOKEN:-}" ] || [ -s "$ROOT/.genbid-ingest-token" ] || { echo "Thiếu GENBID_INGEST_TOKEN" >&2; return 2; }
   umask 077

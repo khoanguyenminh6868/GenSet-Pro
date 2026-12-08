@@ -20,7 +20,102 @@ const ST_LABEL = { "kVA": "kVA", "kW": "kW", "Efficiency (%)": "eff" };
 // PI7 / LVSI804 sheets (2010–2022, Winding 13 / 312 / 07 / 12): the frequency is the line's first cell ("| 50Hz | Star (V) | 380 …",
 // "| 60Hz | Star (V) | 600 …"); ST_HZ_OWN reads that Hz, only on this layout (the older layouts keep their own Hz reading).
 const ST_HZ_OWN = /^\|\s*(50|60)\s*Hz\s*\|\s*Star \(V\)/;
-const ST_VOLTS = /Series Star \(V\)|^\|\s*Star \(V\)|^\|\s*(?:50|60)\s*Hz\s*\|\s*Star \(V\)/;
+// Tờ một pha mẫu 2024 (S1L2-R1 Winding 05 / 705, stamford-avk-china n1085; to-hang-ban-chuan 08/12/2026): "| 50 | Series (V) | 230 …"
+// (đúng ô thứ hai là "Series (V)", không phải "Series Star") rồi "| Hz | Power Factor | 0.8 | 1.0 …" (mỗi nhóm hai cột 0,8 / 1,0).
+const ST_SERIES = /^\|\s*(?:50|60)\s*\|\s*Series \(V\)/;
+const ST_VOLTS = /Series Star \(V\)|^\|\s*Star \(V\)|^\|\s*(?:50|60)\s*Hz\s*\|\s*Star \(V\)|^\|\s*(?:50|60)\s*\|\s*Series \(V\)/;
+// Heading of the ratings block: "RATINGS", "| 60Hz | RATINGS", "RATINGS AT 0.8 POWER FACTOR", and (2024 sheets, n1081 / n1085)
+// "| RATINGS AT 0.8 POWER | FACTOR" (the PDF cut the words into two cells), "RATINGS AT 0.8/1.0 POWER FACTOR".
+const ST_HEAD = /^(\|\s*(50|60)\s*Hz\s*\|\s*)?RATINGS(\s+AT\s+0\.8(?:\/1\.0)?\s+POWER\s*\|?\s*FACTOR)?\s*$|^\|\s*RATINGS\s+AT\s+0\.8\s+POWER\s*\|\s*FACTOR$/i;
+// The run-on lines of a 2024 sheet (S1L2-Y1 Winding 14, n1075): each rise group on its own line under the label line, opened by
+// "| - |" ("| 60 | Series Star (V) | 380 | 400 | 416" then "| - | 380 | 400 | 416" ×3; "| kVA | 75.0 | 75.0 | 75.0" then "| - |
+// 73.8 …" ×3), in the order of the groups of the heading. `n` lines after `at`, each with `w` figures; else null.
+const dashLines = (L, at, n, w) => {
+  const out = [];
+  for (let q = at + 1; q <= at + n; q++) {
+    if (!/^\|\s*-\s*\|/.test(L[q] || "")) return null;
+    const t = cells(L[q]).slice(1).flatMap((x) => x.split(/\s+/));
+    if (t.length !== w) return null;
+    out.push({ line: L[q], toks: t });
+  }
+  return out;
+};
+// Phase as the sheet itself writes it: "Single Phase" (title "(Single Phase)", "Single Phase Efficiency Curves") and no "Three
+// Phase" → 1; the reverse → 3; neither or both → null (never from the voltages).
+const sheetPhase = (L) => { const t = L.join("\n"), one = /single[\s-]phase/i.test(t), three = /three[\s-]phase/i.test(t); return one && !three ? 1 : three && !one ? 3 : null; };
+const FIG = /^\d+(\.\d+)?$/;
+// The rows of a dashLines block (n1075): group g = heading group g, its voltages the g-th voltage line, its kVA / kW / efficiency
+// the g-th line of each label (the label line, then its "| - |" lines). A label whose lines do not give the same count is not read.
+function dashGroups(L, k, dv, { groups, vtoks, model, hz, winding, headLines }) {
+  const G = groups.length, w = vtoks.length, out = [];
+  const gv = [vtoks, ...dv.map((x) => x.toks)];
+  if (gv.some((t) => t.some((x) => x !== "N/A" && !(FIG.test(x) && num(x) > 0)))) return out;
+  const vLines = [L[k], ...dv.map((x) => x.line)], rows = {}, used = {};
+  for (let r = k + G; r < L.length && r < k + 60; r++) {
+    if (ST_VOLTS.test(L[r]) || /^(DIMENSIONS|De-Rates)/.test(L[r])) break;
+    const c = cells(L[r]), label = ST_LABEL[c[0]];
+    if (!label || rows[label]) continue;
+    const toks = c.slice(1).flatMap((x) => x.split(/\s+/)), d = toks.length === w ? dashLines(L, r, G - 1, w) : null;
+    if (d) { rows[label] = [toks, ...d.map((x) => x.toks)]; used[label] = [L[r], ...d.map((x) => x.line)]; }
+  }
+  if (!rows.kVA) return out;
+  groups.forEach((g, gi) => gv[gi].forEach((vt, c) => {
+    const val = (k2) => { const t = rows[k2]?.[gi]?.[c]; return t != null && FIG.test(t) ? num(t) : null; };
+    if (vt === "N/A" || val("kVA") == null) return;
+    out.push({ part: "alternator", model, hz, duty: g.duty, rise: g.rise, phase: 3, volt: num(vt), kVA: val("kVA"), kW: val("kW"), eff: val("eff"), pf: 0.8, winding, kWText: val("kW") == null ? null : rows.kW[gi][c],
+      lines: [...["kVA", "kW", "eff"].filter((x) => used[x]).map((x) => used[x][gi]), ...headLines, vLines[gi]] }); // kVA line first (raw)
+  }));
+  return out;
+}
+// Single-phase sheets "… (Single Phase) - Technical Data Sheet" (S1L2-K1 n1076, S0L2-P1 n1077, S1L2-N1 n1078, S0L2-M1 n1080):
+// under "RATINGS", per frequency ("50Hz" line) blocks of: heading "| Class - Temp Rise | Cont. F -" / "| Cont. H - | Standby - |
+// Standby -" / "| 105/40°C 0.8pf | 125/40°C 0.8pf | …" (the PDF wrote the duty words of the columns first, the rises after them, in
+// column order), "| Double Delta (V) | 220 | 230 | 240 | …" (three voltages per group), "| Parallel Delta (V) | 110 …", then
+// "| kVA | 20.3 20.4 20.4 | 22.3 …" (each group one cell of three figures), kW, Efficiency (%). Duty of a column = the n-th
+// duty word (Cont. / Standby) for the n-th rise, only when there are as many words as rises; else the block is not read. Only
+// 0.8 pf blocks (the standard has no power-factor column); voltage = the Double Delta voltage (connection "Double Delta", the
+// sheet's word), as the three-phase sheets keep only the Series Star line. null when the block after "RATINGS" is not this layout.
+function stamfordSingle(L, i, model, winding) {
+  let k = i + 1;
+  while (k < L.length && !L[k].trim()) k++;
+  if (!/^(50|60)\s*Hz$/i.test(String(L[k] || "").trim())) return null;
+  if (!L.slice(i, i + 12).some((l) => /^\|\s*Double Delta \(V\)/.test(l))) return null;
+  const out = [], phase = sheetPhase(L.slice(0, 8)) === 1 ? 1 : null;
+  let hz = null;
+  for (let q = k; q < L.length && q < i + 200; q++) {
+    const t = L[q].trim();
+    if (/^De-Rates/i.test(t)) break;
+    const hm = t.match(/^(50|60)\s*Hz$/i);
+    if (hm) { hz = Number(hm[1]); continue; }
+    if (!/^\|\s*Class - Temp Rise\b/.test(t) || !hz) continue;
+    let v = q + 1;
+    while (v < L.length && v < q + 5 && !/^\|\s*Double Delta \(V\)/.test(L[v])) v++;
+    if (!/^\|\s*Double Delta \(V\)/.test(L[v] || "")) continue;
+    const head = L.slice(q, v), flat = head.join(" ");
+    const duties = [...flat.matchAll(/\b(Cont\.|Standby)/g)].map((m) => (m[1] === "Standby" ? "Standby" : "Cont."));
+    const rises = [...flat.matchAll(/(\d{3}\/\d{2})°C\s*([\d.]+)\s*pf/g)].map((m) => ({ rise: `${m[1]}°C`, pf: num(m[2]) }));
+    if (rises.length < 2 || duties.length !== rises.length || rises.some((x) => x.pf !== 0.8)) continue;
+    const vt = cells(L[v]).slice(1);
+    if (!vt.length || vt.length % rises.length || vt.some((x) => !FIG.test(x))) continue;
+    const per = vt.length / rises.length, rows = {}, used = {};
+    for (let r = v + 1; r < L.length && r < v + 8; r++) {
+      if (/^\|\s*Class - Temp Rise\b/.test(L[r]) || /^(50|60)\s*Hz$/i.test(L[r].trim())) break;
+      const c = cells(L[r]), label = ST_LABEL[c[0]];
+      if (!label) continue;
+      // Each group one cell of `per` figures: the cell count must be the group count, each cell `per` figures.
+      const g = c.slice(1).map((x) => x.split(/\s+/));
+      if (g.length === rises.length && g.every((x) => x.length === per && x.every((y) => FIG.test(y)))) { rows[label] = g.flat(); used[label] = L[r]; }
+    }
+    if (!rows.kVA) continue;
+    vt.forEach((x, c) => {
+      const gi = Math.floor(c / per), val = (k2) => (rows[k2] ? num(rows[k2][c]) : null);
+      out.push({ part: "alternator", model, hz, duty: duties[gi], rise: rises[gi].rise, phase, volt: num(x), conn: "Double Delta", kVA: val("kVA"), kW: val("kW"), eff: val("eff"), pf: 0.8, winding,
+        // kVA line first: the Double Delta line "| 220 | 230 | 240" holds "23" (kVA 23.0), so `raw` would be the voltage line.
+        kWText: rows.kW ? rows.kW[c] : null, lines: [...["kVA", "kW", "eff"].filter((y) => used[y]).map((y) => used[y]), ...head, L[v]] });
+    });
+  }
+  return out;
+}
 export function stamfordRatings(text) {
   const L = String(text).split("\n"), out = [];
   const first = (L.find((l, i) => i > 1 && l.trim()) || "").trim().split(/\s+/)[0];
@@ -55,8 +150,11 @@ export function stamfordRatings(text) {
   L.forEach((l, i) => {
     // "RATINGS" alone, "| 60Hz | RATINGS" (Winding 14 sheets: the frequency of the whole block on that line), or
     // "RATINGS AT 0.8 POWER FACTOR" (S-range sheets).
-    if (!/^(\|\s*(50|60)\s*Hz\s*\|\s*)?RATINGS(\s+AT\s+0\.8\s+POWER\s+FACTOR)?\s*$/i.test(l.trim())) return;
+    if (!ST_HEAD.test(l.trim())) return;
     const model = modelAt(i), winding = windingAt(i);
+    // Single-phase sheets (S1L2-K1 / S0L2-P1 / S1L2-N1 / S0L2-M1 "Wdg.311 / 711 (Single Phase)", n1076–n1078 / n1080): own layout.
+    const single = stamfordSingle(L, i, model, winding);
+    if (single) { out.push(...single); return; }
     const hzHead = Number((l.match(/(50|60)\s*Hz/) || [])[1]) || null;
     // Rises in the order the header gives them, and the duty written before each (Cont. / Standby; "C | nt. H" in a
     // Wintpower sheet the PDF cut).
@@ -80,8 +178,22 @@ export function stamfordRatings(text) {
       for (let q = k + 1; q < L.length && /^\|?\s*N\/A\b/.test(L[q].trim()); q++) { vtoks = vtoks.concat(cells(L[q]).flatMap((x) => x.split(/\s+/))); vEnd = q; }
       const volts = vtoks.map((t) => (t === "N/A" ? null : num(t)));
       const hz = Number((`${L[k]} ${L[vEnd + 1] || ""} ${L[k - 1] || ""}`.match(/\|\s*(50|60)\s*\|/) || [])[1]) || Number((L[k].match(ST_HZ_OWN) || [])[1]) || hzHead;
+      // 2024 sheet with one line per rise group (dashLines; n1075): only when the one-line reading cannot split the figures.
+      const G = groups.length, dv = volts.length % G && vEnd === k ? dashLines(L, k, G - 1, vtoks.length) : null;
+      if (dv) { if (hz) out.push(...dashGroups(L, k, dv, { groups, vtoks, model, hz, winding, headLines })); continue; }
       if (!hz || !volts.length || volts.length % groups.length || volts.some((v) => v !== null && !(v > 0))) continue;
-      const per = volts.length / groups.length, rows = {}, used = { volts: L.slice(k, vEnd + 1) };
+      // "| 50 | Series (V)" (n1085): the next line gives the power factor of each column; only the 0.8 columns are read (the standard
+      // has no power-factor column; the 1.0 figures of the same group would read as a second rating of one condition). Phase as the
+      // sheet writes it ("Single Phase Efficiency Curves" → 1), null when it does not say. No power-factor line → nothing read.
+      const series = ST_SERIES.test(L[k]);
+      let pfs = null;
+      if (series) {
+        const pc = cells(L[vEnd + 1] || "");
+        pfs = pc[1] === "Power Factor" ? pc.slice(2).map(num) : null;
+        if (!pfs || pfs.length !== volts.length) continue;
+      }
+      const phaseOf = series ? sheetPhase(L) : 3;
+      const per = volts.length / groups.length, rows = {}, used = { volts: L.slice(k, vEnd + 1 + (series ? 1 : 0)) };
       for (let r = vEnd + 1; r < L.length && r < k + 40; r++) {
         if (ST_VOLTS.test(L[r]) || /^DIMENSIONS/.test(L[r])) break;
         const c = cells(L[r]), label = ST_LABEL[c[0]];
@@ -95,9 +207,11 @@ export function stamfordRatings(text) {
       if (!rows.kVA) continue;
       volts.forEach((v, c) => {
         const g = groups[Math.floor(c / per)], val = (k2) => (rows[k2] && rows[k2][c] !== "N/A" ? num(rows[k2][c]) : null);
-        if (v == null || val("kVA") == null) return;
-        out.push({ part: "alternator", model, hz, duty: g.duty, rise: g.rise, phase: 3, volt: v, kVA: val("kVA"), kW: val("kW"), eff: val("eff"), pf: 0.8, winding, kWText: val("kW") == null ? null : rows.kW[c],
-          lines: [...headLines, ...used.volts, ...(used.kVA || []), ...(used.kW || []), ...(used.eff || [])] });
+        if (v == null || val("kVA") == null || (pfs && pfs[c] !== 0.8)) return;
+        out.push({ part: "alternator", model, hz, duty: g.duty, rise: g.rise, phase: phaseOf, volt: v, kVA: val("kVA"), kW: val("kW"), eff: val("eff"), pf: 0.8, winding, kWText: val("kW") == null ? null : rows.kW[c],
+          // "| 50 | Series (V) | 230 …" holds "30" (kVA 30): on that layout the kVA line comes first, so `raw` (spec-standard addRatings:
+          // first line holding the kVA figure) is the kVA line. Other layouts: order as before.
+          lines: series ? [...(used.kVA || []), ...headLines, ...used.volts, ...(used.kW || []), ...(used.eff || [])] : [...headLines, ...used.volts, ...(used.kVA || []), ...(used.kW || []), ...(used.eff || [])] });
       });
     }
   });

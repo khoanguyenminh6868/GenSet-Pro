@@ -1545,7 +1545,9 @@
    "| GP280 A/H | GP280 S/H",
    "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 250 kVA",
+   "| PRP | PRP | PRP | PRP | 200kW",
    "| ESP | ESP | ESP | ESP | 280 kVA",
+   "| ESP | ESP | ESP | ESP | 224kW",
    "| MOTORE | ENGINE",
    "| Constructeur et modèle | Costructor y tipo",
    "HYUNDAI",
@@ -1794,6 +1796,7 @@
   "rows": [
    "| GP810 A/H | GP810 SM/H",
    "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
+   "| PRP | PRP | PRP | PRP | 743kVA",
    "| PRP | PRP | PRP | PRP | 594,4 kW",
    "| ESP | ESP | ESP | ESP | 818 kVA",
    "| ESP | ESP | ESP | ESP | 654,4 kW",
@@ -1938,6 +1941,7 @@
   "rows": [
    "| GP810 A/MI | GP810 SM/MI",
    "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
+   "| PRP | PRP | PRP | PRP | 730kVA",
    "| PRP | PRP | PRP | PRP | 584 kW",
    "| ESP | ESP | ESP | ESP | 805 kVA",
    "| ESP | ESP | ESP | ESP | 644 kW",
@@ -2732,6 +2736,7 @@
   "header": [],
   "rows": [
    "GP1120 A/B",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 1000 kVA",
    "| PRP | PRP | PRP | PRP | 800 kW",
    "| ESP | ESP | ESP | ESP | 1100 kVA",
@@ -3550,6 +3555,7 @@
   "header": [],
   "rows": [
    "GP385 A/I",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 350 kVA",
    "| PRP | PRP | PRP | PRP | 280 kW",
    "| ESP | ESP | ESP | ESP | 385 kVA",
@@ -4329,6 +4335,7 @@
    "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 1253 kVA",
    "| PRP | PRP | PRP | PRP | 1002,4 kW",
+   "| ESP | ESP | ESP | ESP | 1345kVA",
    "| ESP | ESP | ESP | ESP | 1076 kW",
    "| MOTORE | ENGINE",
    "| Constructeur et modèle | Costructor y tipo",
@@ -4430,6 +4437,7 @@
   "header": [],
   "rows": [
    "GP2600 A/P",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 2500 kVA",
    "| PRP | PRP | PRP | PRP | 2000 kW",
    "| MOTORE | ENGINE",
@@ -4742,6 +4750,7 @@
   "header": [],
   "rows": [
    "GP810 A/V",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 750 kVA",
    "| PRP | PRP | PRP | PRP | 600 kW",
    "| ESP | ESP | ESP | ESP | 825 kVA",
@@ -5668,6 +5677,7 @@
   "header": [],
   "rows": [
    "GP44 A/K-SV",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 40 kVA",
    "| PRP | PRP | PRP | PRP | 32 kW",
    "| ESP | ESP | ESP | ESP | 44 kVA",
@@ -5732,6 +5742,7 @@
    "| GP44 A/Y-SV | GP44 S/Y-SV",
    "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 42 kVA",
+   "| PRP | PRP | PRP | PRP | 33.6kW",
    "| ESP | ESP | ESP | ESP | 46.2 kVA",
    "| ESP | ESP | ESP | ESP | 37 kW",
    "| MOTORE | ENGINE",
@@ -5877,6 +5888,7 @@
   "rows": [
    "| GP220 A/H-SV | GP220 S/H-SV",
    "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz",
+   "| PRP | PRP | PRP | PRP | 200 KVA",
    "| PRP | PRP | PRP | PRP | 160 kW",
    "| ESP | ESP | ESP | ESP | 220 kVA",
    "| ESP | ESP | ESP | ESP | 176 kW",
@@ -6043,6 +6055,7 @@
   "header": [],
   "rows": [
    "GP560 A/S-SV",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DEL GRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 500 kVA",
    "| PRP | PRP | PRP | PRP | 400 kW",
    "| ESP | ESP | ESP | ESP | 520 kVA",
@@ -6168,6 +6181,7 @@
   "header": [],
   "rows": [
    "GP220 A/I-SV",
+   "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 200 kVA",
    "| PRP | PRP | PRP | PRP | 160 kW",
    "| ESP | ESP | ESP | ESP | 220 kVA",
@@ -6560,6 +6574,7 @@
    "| GP44 A/G | GP44 S/G",
    "| PERFORMANCES DU GROUP | PRESTACIÓN DELGRUPO | 50Hz | 60Hz",
    "| PRP | PRP | PRP | PRP | 45 kVA",
+   "| PRP | PRP | PRP | PRP | 36kW",
    "| ESP | ESP | ESP | ESP | 50 kVA",
    "| ESP | ESP | ESP | ESP | 40 kW",
    "| MOTORE | ENGINE",

@@ -19,7 +19,8 @@ const MTU = { n: 115, title: "Gruppi elettrogeni Stazionari Mtu - Green Power Ge
 
 test("green-power n115 (MTU): '12V 1600 G10F' là động cơ của GP610 A/M, PRP / ESP kVA 50 Hz, hãng từ tên trang; dòng bản cách âm không ghi động cơ", () => {
   const notes = [], e = engines(sup("green-power-generators", [MTU]), notes);
-  assert.deepEqual(e.map((r) => [r.model, r.genset]), [["12V 1600 G10F", "GP610 A/M"], ["20V 4000 G14F", "GP2800 A/M"]]);
+  // GP2800 A/M: mã động cơ của dòng bảng tổng theo tờ riêng n1063 (GP_CGM_TONG, Khoa 08/12/2026: S16R2-PTAW2-E, bảng tổng ghi 20V 4000 G14F).
+  assert.deepEqual(e.map((r) => [r.model, r.genset]), [["12V 1600 G10F", "GP610 A/M"], ["S16R2-PTAW2-E", "GP2800 A/M"]]);
   assert.deepEqual(e[0].power, { prime: { kVA: 550 }, standby: { kVA: 600 } });
   assert.equal(e[0].freq, 50);
   assert.deepEqual(e[0].makes.map((m) => [m.name, m.via]), [["MTU", "tên trang"]]);
