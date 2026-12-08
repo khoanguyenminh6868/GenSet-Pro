@@ -1,0 +1,63 @@
+IB2600574589 : ước 20→10, dựng 2→2, có 2→2
+
+IB2600581294 : ước 21→9, dựng 2→2, có 2→2
+
+IB2600581977 : ước 20→11, dựng 2→2, có 2→2
+
+IB2600586587 : ước 20→13, dựng 2→2, có 2→2
+
+IB2600592658 : ước 11→1, dựng 2→7, có 2→7
+  + 6M21G550/5 (Baudouin) + LSA 47.2 m7 [NCC dingbo] + 
+  + WD269TAD43 (Wudong) + TAL-A473-C [NCC rcg-power] + 
+  + TBD234V12 (Deutz) + TAL-A473-C [NCC rcg-power] + 
+  + 6M33G660/5 (Baudouin) + TAL-A473-C [NCC rcg-power] + 
+  + DP158LD (Doosan / Hyundai) + LSA 47.2 m7 [NCC dingbo] + 
+IB2600592684 30 kVA: ước 7→3, dựng 2→5, có 2→5
+  + WP2.3D33E201 (Weichai) + PI144G [NCC sanq-power] + 
+  + Y4105D (Yangdong) + TAL-A42-C [NCC sr-genset] + 
+  + WP2.3D40E201 (Weichai) + TAL-A42-C [NCC sr-genset] + 
+IB2600592684 500 kVA: ước 11→1, dựng 2→7, có 2→7
+  + 6M21G550/5 (Baudouin) + HCI544C [NCC koten-power] + 
+  + WD269TAD43 (Wudong) + TAL-A473-C [NCC rcg-power] + 
+  + TBD234V12 (Deutz) + TAL-A473-C [NCC rcg-power] + 
+  + 6M33G660/5 (Baudouin) + TAL-A473-C [NCC rcg-power] + 
+  + DP158LD (Doosan / Hyundai) + LSA 47.2 m7 [NCC dingbo] + 
+IB2600594596 300 kVA: ước 19→13, dựng 2→2, có 2→2
+
+IB2600594596 400 kVA: ước 13→9, dựng 2→2, có 2→2
+
+IB2600595853 : ước 8→1, dựng 2→7, có 2→7
+  + WP13D490E310 (Weichai) + S5L1D-D4 [NCC rcg-power] + 
+  + YC6K660-D30 (Yuchai) + HCI544D [NCC sanq-power] + 
+  + YC6TD780-D31 (Yuchai) + TAL-A473-C [NCC rcg-power] + 
+  + 2506C-E15TAG2 (Perkins) + TAL-A473-C [NCC rcg-power] + 
+  + SC25G690D2 (SDEC) + TAL-A473-C [NCC rcg-power] + 
+IB2600601812 : ước 18→13, dựng 2→2, có 2→2
+
+IB2600601829 15 kVA: ước 1→1, dựng 7→7, có 7→7
+  ~ S4L2 (Mitsubishi) + ECP3 3L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  DSE4520 MKII [tờ hãng]
+IB2600601829 80 kVA: ước 0→0, dựng 8→8, có 8→8
+  ~ QSB5-G3 (Cummins) + ECP32 2L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  DSE4520 MKII [tờ hãng]
+  ~ 4M11G90/5 (Baudouin) + ECP32 2L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  DSE4520 MKII [tờ hãng]
+  ~ 4045HFG82 (John Deere) + ECP32 2L4 C [tờ hãng] + InteliLite 4 AMF20 [tờ hãng]  →  DSE4520 MKII [tờ hãng]
+IB2600602880 : ước 8→1, dựng 2→7, có 2→7
+  + 1106A-70TAG2 (Perkins) + WT-274F [NCC weiman-fujian] + 
+  + WP6D152E200 (Weichai) + LSA44.3 L10 [NCC dingbo] + 
+  + R6105IZLD (Ricardo) + TAL-A44-J [NCC wintpower] + 
+  + WP6D152E201 (Weichai) + TAL-A44-J [NCC wintpower] + 
+  + 6HTAA6.5-G32 (SDEC) + TAL-A44-J [NCC wintpower] + 
+IB2600603983 : ước 9→6, dựng 2→2, có 2→2
+
+IB2600609805 : ước 8→1, dựng 2→7, có 2→7
+  + 1106A-70TAG2 (Perkins) + WT-274F [NCC weiman-fujian] + 
+  + WP6D152E200 (Weichai) + LSA44.3 L10 [NCC dingbo] + 
+  + R6105IZLD (Ricardo) + TAL-A44-J [NCC wintpower] + 
+  + WP6D152E201 (Weichai) + TAL-A44-J [NCC wintpower] + 
+  + 6HTAA6.5-G32 (SDEC) + TAL-A44-J [NCC wintpower] + 
+IB2600613475 : ước 16→12, dựng 2→2, có 2→2
+
+IB2600617747 : ước 19→13, dựng 2→2, có 2→2
+
+IB2600626251 : ước 16→13, dựng 2→2, có 2→2
+  ~ RDC4-N1 (Mitsubishi) + LSA 42.3 S5 [NCC longkai-power] + InteliGen NT [tờ hãng]  →  DSE7310 MKII [tờ hãng]
+tổng ghép [ 49, 77 ] lượt đổi số 17 BĐK đổi 5 lỗi 0 0

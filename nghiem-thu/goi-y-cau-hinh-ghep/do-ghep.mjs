@@ -23,7 +23,7 @@ for (const key of keys) {
     try {
       const info = await CB.prep(key, dir, { origin: cm?.result?.origin || "all", bidName }, null, size && { size, sizes: found }, { doc: read, allDocs: async () => [], local: true, memoDir: path.join(dir, "memo") });
       const cp = path.join(dir, "composed.json"), comp = fs.existsSync(cp) ? JSON.parse(fs.readFileSync(cp, "utf8")) : [];
-      const md = fs.readFileSync(path.join(dir, "catalog.md"), "utf8"), head = md.match(/Code ước (\d+) động cơ có cấu hình NCC chào trọn bộ trong 30 dòng trên nên dựng (\d+)/);
+      const md = fs.readFileSync(path.join(dir, "catalog.md"), "utf8"), head = md.match(/Code ước (\d+) động cơ có cấu hình NCC chào trọn bộ trong 30 dòng trên (?:\(sau trần mỗi hãng\) )?nên dựng (\d+)/);
       const r = { key, size: size?.label || "", cap: info.cap, ms: Date.now() - t0, whole: head ? +head[1] : null, want: head ? +head[2] : null, n: comp.length,
         configs: comp.map((c) => ({ id: c.composedId, engine: `${c.engine.model} (${c.engine.make || "?"})`, row: `${c.engine.src.supplierId} [${c.engine.src.n}]`, alternator: `${c.alternator.model}${c.alternator.fromMaker ? " [tờ hãng]" : ` [NCC ${c.alternator.src.supplierId}]`}`, controller: c.controller ? `${c.controller.model}${c.controller.src.kind === "maker" ? " [tờ hãng]" : ` [NCC ${c.controller.src.supplierId}]`}` : "", suppliers: c.suppliers.map((s) => s.supplierId) })) };
       out.push(r);

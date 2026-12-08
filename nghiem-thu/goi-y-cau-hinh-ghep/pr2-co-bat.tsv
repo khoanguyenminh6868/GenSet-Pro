@@ -1,0 +1,25 @@
+tbmt	luot	cau_hinh_luu	main	nhanh_co_bat	giu_thu_tu	them	bot	vuot_tran	ncc_tron_bo	khong_ncc_dat	khong_dat_nhanh	khong_dat_main
+IB2600574589	0	5	4	5	false	YC6T550L-D21|TFW2-320-4A|		yuchai 3/2	5	false	0,0,0,0,1	0,0,0,1
+IB2600581294	0	8	7	8	false	YC6T660-D31|EL 354D|		yuchai 3/2	8	true	1,1,1,1,1,1,1,1	1,1,1,1,1,1,1
+IB2600581977	0	5	4	5	false	TAD1352GE|HCI444E|HGM6120N		volvo penta 2/1	5	false	0,0,0,0,1	0,0,0,0
+IB2600586587	0	6	6	6	true				6	false	0,0,0,0,0,0	0,0,0,0,0,0
+IB2600592658	0	1	1	1	true				1	false	0	0
+IB2600592684	0	6	6	6	true			cummins 2/1	3	false	0,0,0,0,0,3	0,0,0,0,0,3
+IB2600592684	1	2	2	2	true				2	false	0,0	0,0
+IB2600594596	0	6	5	6	false	6LTAA9.5-G1|Stamford S4L1D-E41|HGM6120CAN		cummins 2/1	6	false	0,1,1,1,1,1	0,1,1,1,1
+IB2600594596	1	2	2	2	true				2	false	0,2	0,2
+IB2600595853	0	1	1	1	true				1	true	1	1
+IB2600599817	0	0	0	0	true				0	true		
+IB2600601812	0	6	8	8	true			volvo penta 2/1; cummins 2/1	6	false	0,0,0,0,0,0,0,0	0,0,0,0,0,0,0,0
+IB2600601829	0	6	6	6	true			cummins 2/1; perkins 2/1	0	true	0,0,1,1,1,1	0,0,1,1,1,1
+IB2600602880	0	1	1	1	true				0	true	0	0
+IB2600603983	0	8	7	7	true				2	false	0,0,0,0,0,1,1	0,0,0,0,0,1,1
+IB2600604739	0	2	1	2	false	TAD734GE||InteliGen		volvo penta 2/1	2	false	0,0	0
+IB2600604739	1	2	1	2	false	S12R-PTA||		mitsubishi 2/1	2	false	0,1	0
+IB2600607539	0	0	0	0	true				0	true		
+IB2600609805	0	3	3	3	true				2	true	0,1,1	0,1,1
+IB2600612866	0	5	4	4	true				4	false	0,0,1,1	0,0,1,1
+IB2600613475	0	5	7	7	true				5	true	1,3,2,2,2,3,2	1,3,2,2,2,3,2
+IB2600617248	0	0	0	0	true				0	true		
+IB2600617747	0	6	6	6	true				2	true	0,0,1,1,1,2	0,0,1,1,1,2
+IB2600626251	0	8	8	8	false	4DX21-53D|PI144J|DSE7410(bản sao)	YC4D60-D21|TAL 042 E(hãng)|DSE7320 MKII		4	false	0,0,0,1,1,1,1,2	0,0,0,1,1,1,2,2
