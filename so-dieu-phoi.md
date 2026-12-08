@@ -21,7 +21,7 @@ Lịch dò: send_later 90 phút (ít việc chạy).
 
 01:00Z: PR nháp #1349 (xếp hạng; đã nhắn đo top 30 + test không heredoc), #1351 (bật GENBID_STD_CTL), #1353 (B4 11 tên), #1355 (green-power cc + 17 ô). Soát #1351 + #1353: `session_011tAj4R2g7ERQKXLc9PaYpD` (opus) → nghiem-thu/soat-1351-1353.md. Phiên kiểm tờ hãng (máy) còn chạy.
 
-- agy (Antigravity CLI, Gemini 4 Hydrogen; Khoa 08/12 "nhờ agy chứ không phải gemini") tìm tiếp 303 model Codex không thấy tờ: việc soạn sẵn ở genbid-work\agy\datasheet-2026-12-08 (TASK.md, PROGRESS.txt, danh-sach.tsv). Khoa tự chạy 08:10 (tiến trình agy). Lô 2 (Khoa 08/12 "làm đi"): codex\datasheet-lo2 (1000: BĐK 104 + đầu phát rõ hãng 335 + động cơ rõ hãng 561, xếp số NCC) và agy\datasheet-lo2 (1000 động cơ kế tiếp; chạy SAU khi agy lô 1 xong); còn 2517 động cơ rõ hãng + 1404 động cơ / 2312 đầu phát CHƯA RÕ HÃNG (cần phiên gán hãng). Lệnh đưa Khoa chạy.
+- agy (Antigravity CLI, Gemini 4 Hydrogen; Khoa 08/12 "nhờ agy chứ không phải gemini") tìm tiếp 303 model Codex không thấy tờ: việc soạn sẵn ở genbid-work\agy\datasheet-2026-12-08 (TASK.md, PROGRESS.txt, danh-sach.tsv). Khoa tự chạy 08:10; agy lô 1 XONG 303: 54 tờ hãng (BĐK 3, đầu phát 15, động cơ 36), 249 không (11 chỉ bên bán); chặn thêm regalrexnord.com, yangdong.net 403, sdec.com.cn không kết nối. 54 tờ → nhắn phiên kiểm tờ đưa vào PR 2. Codex lô 2 chạy từ 08:29, agy lô 2 Khoa chạy ~08:50. Lô 2 (Khoa 08/12 "làm đi"): codex\datasheet-lo2 (1000: BĐK 104 + đầu phát rõ hãng 335 + động cơ rõ hãng 561, xếp số NCC) và agy\datasheet-lo2 (1000 động cơ kế tiếp; chạy SAU khi agy lô 1 xong); còn 2517 động cơ rõ hãng + 1404 động cơ / 2312 đầu phát CHƯA RÕ HÃNG (cần phiên gán hãng). Lệnh đưa Khoa chạy.
 
 ## VIỆC MỞ KHÁC
 
