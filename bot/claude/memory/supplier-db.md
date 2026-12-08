@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-08T00:28:23.316Z
+  modified: 2026-12-08T03:14:44.850Z
 ---
 
 CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước thật). Mỗi thông tin có nguồn [n] + câu trích nguyên văn trong `sources/<id>/<n>.md`; `verify.mjs` kiểm bằng code; merge vào main thì workflow tự đăng web. Lệnh, cách đọc catalog PDF / OCR, bẫy cào: `suppliers/CLAUDE.md`.
@@ -17,7 +17,7 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 ## Quy tắc Khoa chốt
 - KHÔNG thu thập đơn vị lắp ráp / phân phối Việt Nam (Kibii, Kyopower, VNGPOWER, MPMAX, FADI, Vinagenset, NHSTAR, GenParts…). Trang bên bán (tier C) không vào danh mục. EPA / vecc.org.cn: không nhập.
 - GIỮ bản ghi không có bảng (danh bạ). NCC đã có thì catalog mới chỉ bổ sung thông số thiếu. OCR được, chỉ giữ dòng code kiểm được.
-- Chuẩn hoá `web/spec-norm.js` (Khoa 14/11): "T3" / "Tier 3" / "Stage V" không kèm EPA / EU / China → không gán thang khí thải; "OP" ở ô kích thước không phải máy trần; "1,642" đọc 1642, "0,667 L" giữ thập phân; bảng tự cho thấy phẩy thập phân (Himoinsa) thì để thiếu. Dung tích không đơn vị: 0,4–100 = L, 400–100.000 = cc, ngoài dải để thiếu (ngoại lệ duy nhất của luật không đoán theo độ lớn). Ngoại lệ thứ hai (Khoa 08/12): tờ riêng green-power ghi dung tích không đơn vị (33 tờ) → hiểu là cc. green-power giữ 1 bản tờ / tổ máy (ST → LE → LI → MC); số tờ NCC lệch tờ hãng → dropspec theo tờ hãng (Khoa 08/12 ok 5 động cơ #1340 / #1343). Bảng tổng NCC ≠ tờ riêng (Khoa 08/12): MÃ động cơ theo tờ riêng; xi lanh / dung tích theo tờ hãng, không có tờ hãng thì để trống; công suất theo tờ riêng. Hyundai dòng C (DP158CC/CD, DP086CB…) KHÁC khối máy dòng L cùng số: không lấy số dòng L điền cho dòng C.
+- Chuẩn hoá `web/spec-norm.js` (Khoa 14/11): "T3" / "Tier 3" / "Stage V" không kèm EPA / EU / China → không gán thang khí thải; "OP" ở ô kích thước không phải máy trần; "1,642" đọc 1642, "0,667 L" giữ thập phân; bảng tự cho thấy phẩy thập phân (Himoinsa) thì để thiếu. Dung tích không đơn vị: 0,4–100 = L, 400–100.000 = cc, ngoài dải để thiếu (ngoại lệ duy nhất của luật không đoán theo độ lớn). Ngoại lệ thứ hai (Khoa 08/12): tờ riêng green-power ghi dung tích không đơn vị (33 tờ) → hiểu là cc. green-power giữ 1 bản tờ / tổ máy (ST → LE → LI → MC); số tờ NCC lệch tờ hãng → dropspec theo tờ hãng (Khoa 08/12 ok 5 động cơ #1340 / #1343). Bảng tổng NCC ≠ tờ riêng (Khoa 08/12): MÃ động cơ theo tờ riêng; xi lanh / dung tích theo tờ hãng, không có tờ hãng thì để trống; công suất theo tờ riêng. Hyundai dòng C (DP158CC/CD, DP086CB…) KHÁC khối máy dòng L cùng số: không lấy số dòng L điền cho dòng C. Khoa 08/12: mã tờ NCC có đuôi cấu hình (GP280 "DC09 072A 0211") = cùng động cơ tờ hãng "DC09 072A"; tờ hãng của HỌ động cơ ghi một số xi lanh cho cả họ (Baudouin 6M33) thì áp cho mã trong họ dù tờ không liệt kê đúng mã (6M33G660/5).
 - Hồ sơ HÃNG (`engine_maker` / `controller_maker` / `alternator_maker`) chưa có trong cn/ (Cummins, Perkins…): ĐƯỢC tạo để nạp tờ hãng (Khoa 08/12, thay luật "không tự tạo"). Vẫn chỉ nguồn của hãng / đơn vị cấp phép.
 - Khoa bảo BỎ (14/11): lập bảng chuẩn động cơ / đầu phát từ nguồn hãng để phân xử NCC; gộp model chỉ khác O/0, I/1.
 - **Luật số đông (luật duy nhất ở đây; Khoa 16/11 "nên nhớ có luật mới"):** một giá trị được ≥ 3 NCC ghi VÀ gấp ≥ 3 lần mỗi giá trị khác thì lấy; ngang ngửa hơn thì "chưa rõ". Áp cho hãng động cơ / đầu phát (`keptMakes`), dung tích và số xi lanh (cả trần, hãng không gộp).
