@@ -34,7 +34,7 @@ test("makerSheetUses: tờ một model đọc mọi fact trừ cấp nhớt SAE;
   const uses = makerSheetUses(facts, byId, [], key);
   const by = Object.fromEntries(uses.map((u) => [u.specs[0].key, u]));
   assert.ok(!uses.some((u) => /15W40/.test(u.specs[0].value)), "15W40 to API CG4 không là dung tích dầu");
-  assert.equal(by.bore.specs[0].value, "123 × 155");
+  assert.equal(by.bore.specs[0].value, "123 × 155 mm", "hai ô ghi mm: cặp ghép mang mm (soát #1361 N1)");
   assert.deepEqual(by.bore.lines.rows, ["| Bore | 123mm", "| Stroke | 155mm"]);
   assert.equal(by.bore.row, 0);
   assert.equal(by.disp.line, "| Displacement liter | 11.05");
