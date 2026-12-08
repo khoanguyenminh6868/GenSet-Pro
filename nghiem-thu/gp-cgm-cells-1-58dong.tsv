@@ -56,4 +56,4 @@ cgm-italia	680B	1062		động cơ	6M33G750/5	6M31G750/5	101	mã động cơ theo
 cgm-italia	80B	1063		động cơ	4M11G90/5	4M10G4D0/S	101	mã động cơ theo tờ riêng: mã động cơ 4M10G4D0/S → 4M11G90/5 (tờ riêng)
 cgm-italia	45B	1064		standby kW	39.3	39.6	101	bỏ standby kW 39.6 ở bảng tổng (giữ 39.3 của tờ)
 cgm-italia	800B	1066		động cơ	12M26G900/5	6M31G900/5	101	mã động cơ theo tờ riêng: mã động cơ 6M31G900/5 → 12M26G900/5 (tờ riêng)
-cgm-italia	800B	1066		xi lanh (ô No. of cylinders)	12	8	101	mã động cơ 6M31G900/5 → 12M26G900/5 (tờ riêng); bỏ cyl ở tờ riêng (bảng tổng không có số xi lanh trong danh mục)
+cgm-italia	800B	1066		xi lanh (ô No. of cylinders)	12	8	101	mã động cơ 6M31G900/5 → 12M26G900/5 (tờ riêng); GIỮ 12 xi lanh của tờ (tờ hãng Baudouin sources/baudouin/1015.md ghi đúng mã: 12 xi lanh, 31,8 L)

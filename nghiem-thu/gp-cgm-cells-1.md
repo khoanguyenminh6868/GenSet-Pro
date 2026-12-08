@@ -1,31 +1,24 @@
-# gp-cgm-cells-1 — PHẦN 2 (điều phối 08/12/2026, cùng PR #1355, đầu 67d557bb)
-TÓM TẮT PHẦN 2 (đọc trước)
-- (a) DP158CC / DP158CD / DP086CB của green-power: `dropspec` xi lanh + dung tích của 4 tờ (GP250, GP610, GP630, GP700 A/H) VÀ của dòng bảng tổng cùng
-  tổ máy (số 10 xi lanh là của DP180LA / LB, 4 xi lanh trái 6L của aosif / powerpack); KHÔNG fixspec.
-- (b) 58 dòng bảng tổng ≠ tờ riêng: 58 / 58 đã xử lý, từng dòng ở `gp-cgm-cells-1-58dong.tsv` (cột `xu_ly`). Khối `GP_CGM_TONG` (70 mục, sinh từ dòng nguyên
-  văn của `cn/`, nguồn đổi chữ thì tự hết hiệu lực) + act mới `setmodel`:
-  · MÃ ĐỘNG CƠ theo tờ riêng: 25 dòng bảng tổng đổi mã (green-power 15, cgm 10, gồm n1001 750P và dòng cgm không tổ máy khớp theo mã);
-  · XI LANH / DUNG TÍCH: soát `cn/` — KHÔNG mã nào trong 58 dòng có tờ hãng (hd-hyundai-infracore chỉ có xi lanh + đường kính cho P086TI / DP086LA / P158LE /
-    DP158LC / DP180LA / LB, không có mã của tờ riêng; baudouin, perkins có hồ sơ nhưng không ghi số xi lanh / dung tích cho 6M33G660/5, 12M26G900/5,
-    1706A-E93TAG1…) → lệch thì để TRỐNG cả hai bên: 20 xi lanh + 4 dung tích bỏ (xi lanh: 8 dòng bảng tổng + 12 dòng tờ riêng, GP2800 cả hai; dung tích: 4 tờ riêng); 4 dòng (GP280 / GP560 A/S,
-    cgm 600B / 800B) bảng tổng KHÔNG được danh mục đọc ra số xi lanh nên chỉ bỏ ở tờ riêng;
-  · CÔNG SUẤT theo tờ riêng: 24 số của bảng tổng bỏ (`droppowerunit`), tờ giữ số của nó (làm tròn cgm, 140CU 119 ↔ 123,2, MTU GP2310 / 2530 / 3100, GP50 A/K-SV).
-- Kiểm: verify 0 lỗi; test 2.647 (2.644 qua; 1 test cũ `bang-bo-sot` khẳng định "20V 4000 G14F" của GP2800 A/M → đổi theo quyết định mới, chạy lại qua);
-  `quality --check` không xấu đi; thêm `suppliers/gp-cgm-tong.test.mjs` (4 test trên `cn/` thật + nguồn đổi chữ thì không áp).
-- spec-diff (git:origin/main ↔ nhánh): 65.312 → 65.312; khác 82 bản ghi (bore +2, cyl +2, cyl bỏ 20, disp +9, disp bỏ 4, freq 7, model 25, power 26; một bản ghi có thể đổi nhiều trường); 0 mất, 0 thêm; đảo vai 0 → 0.
-  Tự kiểm "cần soát tay" 35 = 24 giá trị bỏ chủ ý + 11 của phần 1.
-- Đo top 30 lại (cùng bidhist, 995 lượt, 0 lỗi): gốc ↔ nhánh khác **29 lượt top, 76 lượt `all`, 56 lượt `dropped`**; **145 dòng top đổi** = 39 RA + 37 VÀO + 69 ĐỔI HẠNG
-  (so với phần 1: 3 lượt / 11 dòng). Từng dòng ở `gp-cgm-cells-1.tsv` (cột `co_che`): 63 dòng MÃ ĐỘNG CƠ đổi (khoá dòng đổi hoặc dòng nằm dưới khoá bị đổi:
-  vd. cgm 750P 2806A-E18TTAG5 139 điểm → 4006-23TA2A 99 điểm vì khoá mới ít NCC ghi hơn; 800B / 600B / 680B / 80B / 500CU: dòng bảng tổng nay cùng khoá
-  động cơ với dòng tờ riêng nên dòng HIỂN THỊ đổi, hạng và điểm giữ); 58 dòng dịch hạng (điểm giữ, do dòng khác RA / VÀO); 18 dòng gp / cgm đổi số
-  (+8 điểm dung tích 16,4 L của GP385 / GP440 A/G, GP810 A/H vào `all`…); 6 dòng NCC khác chạm khoá dùng chung (ettes-power, aj-power, genmac, agg-power).
-  Mỗi lượt đổi đều có ≥ 1 dòng green-power / cgm đổi thật trong `all` (kiểm tự động); các dòng NCC khác đổi là hệ quả xếp hạng gián tiếp (trần mỗi NCC / động cơ / hãng,
-  hoà điểm theo băm khoá) y như #1343, KHÔNG phải dữ liệu của họ đổi. Giới hạn: tôi phân loại cơ chế ở mức lớp, KHÔNG chạy lại `candidates` với từng ngoại lệ tắt riêng
-  để chỉ ra chính xác dòng nào gây từng dịch hạng; nếu điều phối muốn thì đo thêm 2 cây (bỏ khối `GP_CGM_TONG` / bỏ phần 1).
-- Cần Khoa lưu ý (không phải câu quyết mới): rule (b) làm cgm 750P (Perkins 2806A-E18TTAG5 ở bảng tổng) thành 4006-23TA2A của tờ riêng (tờ 750P ghi mã đó);
-  1500CU thành QSK50-G4, 410CU QSG12-G2, 500CU QSX15-G8, 600B / 680B 6M33G…: mã của tờ có thể là mã sai của hãng (Baudouin 6M33 ↔ 6M31) nhưng đúng chữ tờ.
+# gp-cgm-cells-1 — PHẦN 2 (điều phối 08/12/2026, cùng PR #1355; sửa sau soát `soat-1349-1355.md`, đầu 4c00943e)
+SỬA SAU SOÁT (đọc trước)
+- L1 (lỗi, đã sửa): báo cáo cũ "không mã nào trong 58 dòng có tờ hãng trong cn/" SAI. Rà lại 58 dòng + 3 mã Hyundai theo ĐÚNG MÃ trên mọi `sources/<hãng>/` của 56 NCC
+  engine_maker (script `scan` ở scratchpad, không commit): `12M26G900/5` có ở `sources/baudouin/1015.md` ("| N° of Cylinders | 12", "| Displacement (L) | 31.8", dòng
+  "| 12M26G900/5 | 793 | 725 | …") và `119.md` → cgm 800B n1066 GIỮ 12 xi lanh (bỏ dropspec cyl; dung tích 31800 cc của tờ khớp 31,8 L, vốn đã giữ).
+  Các mã còn lại: Hyundai Doosan DP054CC / DP086CB / DP086CE / DP126CD / CE / DP158CC / CD / DP086CCV chỉ nằm trong dòng liệt kê menu của `hd-hyundai-infracore/2001–2013`
+  (không dòng dữ liệu) → không có; `S16R2-PTAW2-E` chỉ ở `mhiet/101.md` (NCC tổ máy, không ghi xi lanh); KDI2504TM40, 4TNV98T, F36ETVP03.A85, 4006-23TA2A, QSG12-G2,
+  QSX15-G8, QSK50-G4, 4M11G90/5, DC13 072A 02 14: 0 tờ hãng; 1706A-E93TAG1 / TAG2, 2206A-E13TAG2 (`perkins/`): chỉ bảng công suất, không xi lanh / dung tích của mã,
+  mà tờ riêng và bảng tổng không lệch về xi lanh nên không cần. Còn lại 2 ca chờ Khoa, GIỮ NGUYÊN như PR (dropspec): GP280 A/S (tờ n1103 `DC09 072A 02 11` 5 xi lanh;
+  `sources/scania-engines/2003.md` "DC09 072A." 5 xi lanh, 9,3 L, mã tờ có đuôi 0211) và cgm 600B (n1061 `6M33G660/5` 6 xi lanh; tờ họ `baudouin/1012.md` /
+  `116.md` ghi 6 xi lanh, 19,6 L nhưng chỉ liệt kê 6M33G660/6).
+- Sửa câu "mỗi lượt đổi đều có ≥ 1 dòng gp / cgm đổi trong `all`": SAI cho 5 lượt (IB2400275648, IB2400482562, IB2500261097, IB2500472394, IB2500512614): ở đó không dòng gp / cgm nào
+  đổi trong `all` / `dropped` / top; nguyên nhân là DỮ LIỆU của khoá: genmac KDI2504TM30 −8 điểm (dòng bảng tổng green-power rời khoá KDI 2504TM-30 sang -40, mất một NCC ghi)
+  và aosif DP158CC bị luật 8 xi lanh loại (số 10 xi lanh của green-power đã bỏ → hết mâu thuẫn). Giải thích từng dòng trong tsv vẫn đúng.
+- Số liệu sau sửa: spec-diff 81 (cyl bỏ 19 = 8 dòng bảng tổng + 11 dòng tờ riêng; disp bỏ 4; model 25; power 26; còn lại như phần 1), 0 mất, 0 thêm, đảo vai 0 → 0;
+  verify 436 / 0 lỗi; test 2.650 (2.648 qua, 2 bỏ qua); quality --check không xấu đi; test `gp-cgm-tong.test.mjs` thêm ca 800B giữ 12.
+- Top 30 đo lại (gốc origin/main 5c1d9f12 ↔ nhánh 4c00943e, cùng bidhist 875 gói / 995 lượt, 0 lỗi): 29 lượt top, 76 `all`, 56 `dropped`; 145 dòng top = 39 RA + 37 VÀO + 69 ĐỔI HẠNG
+  (`gp-cgm-cells-1.tsv`: 63 mã động cơ đổi, 58 dịch hạng, 18 dòng gp / cgm đổi số, 6 NCC khác). Giữ 12 xi lanh của 800B KHÔNG đổi tập dòng đổi so với bản trước (800B chỉ đổi hiển thị
+  dòng tờ riêng ↔ bảng tổng cùng khoá).
+- Chờ Khoa (điều phối nhắn): Q1 GP280 A/S, Q2 cgm 600B (đề xuất của soát: giữ 5 / giữ 6 vì khớp tờ hãng); chưa đổi gì cho tới khi có quyết định.
 
----
 # gp-cgm-cells-1 — dung tích green-power = cc + 17 ô trống #1343 (phiên con, 08/12/2026)
 
 TÓM TẮT (30 dòng đầu cố định)
