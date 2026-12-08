@@ -4694,7 +4694,7 @@ export function noteDropped(given, result, problems = []) {
   }
   result.notes = [...(result.notes || []), ...gone.map((g) => `Code đã bỏ cấu hình ${g.name} agent đề xuất: ${why(g)}.`)];
 }
-function checkDir(dir, suppliers, added = [], origin) {
+export function checkDir(dir, suppliers, added = [], origin) {
   const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
   const result = JSON.parse(fs.readFileSync(path.join(dir, "result.json"), "utf8"));
   // result.json is the agent's own answer: `byCode` is the code's flag, never the agent's (see check()).
@@ -7584,7 +7584,7 @@ async function autoBidprice(req) {
 const CLAUDE_TIMEOUT = 40 * 60e3;
 // task: "config" for Gợi ý cấu hình, which Cấu hình hệ thống may put on the monthly plan (taskEnv); "" for Tìm NCC and
 // Tìm Thông Số (the API key while the budget allows).
-function runClaude(dir, input, task = "") {
+export function runClaude(dir, input, task = "") {
   const env = taskEnv(task), api = !!env.ANTHROPIC_API_KEY;
   // The spend book follows the run message by message (a run killed at CLAUDE_TIMEOUT is counted too).
   const meter = apiMeter("config", api);
