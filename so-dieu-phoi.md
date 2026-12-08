@@ -31,7 +31,8 @@ PR mở / phiên đang chạy:
 - Gợi ý 8 cấu hình PR 3 (phiên `session_011tAj4MzGuKUbhrUxozhodi`):
   - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
   - #1381 ĐÃ MERGE (1d4bc562, soat-1381.md ĐẠT; cờ tắt y main). 19:34Z giao phiên tác giả PR 3b (N1 fixFirst gồm dòng không ghi đầu phát, N2/Q1 tầng BĐK NCC khác theo đặc tả, N3 test makerAltFix, N4–N5) rồi PR 4. Hai câu → mục CẦN XÁC NHẬN.
-  - PR 3b xong → soát độc lập → merge. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
+  - PR 3b = #1382 (đầu 2857de9b): N2 làm theo đặc tả (601829-80 về DSE4520 MKII / InteliLite tờ hãng). 21:06Z giao soát độc lập `session_011tAj4RPiPwX1Z6tLpM3ZiC` → nghiem-thu/soat-1382.md. Phiên tác giả đã đóng (ngữ cảnh > 45 %).
+  - PR 4 (web): CHƯA làm, bàn giao ở nghiem-thu/goi-y-cau-hinh-ghep-ban-giao-pr4.md → mở PHIÊN MỚI sau khi #1382 merge. Rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
 - #1378 bộ đọc tờ hãng HTML: XONG, merge aa18613a (soat-1378.md ĐẠT; mô tả ghi +102 fact, đúng là +80). Hai phiên đã đóng. Hoãn: HD Hyundai 6 trang, MHI 4 trang → nạp sau #1365 / #1367.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
   - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (20:19Z): 315 / 2.460. HẾT HẠN MỨC MỌI MODEL gemini tới ~14/12 (script tự chờ 478.863 giây, để yên; đừng chạy lại).
@@ -72,7 +73,7 @@ Lịch dò: send_later 45–60 phút.
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
 - Gợi ý (#1381 đã merge, cờ tắt; PR 3b đang sửa), 2 câu:
   1. BĐK cấu hình ghép khi NCC KHÁC của lượt (không bán động cơ đó) chào bộ bậc cao hơn bộ thấp nhất đủ của tờ hãng. Ví dụ 601829-80: cả 8 ghép thành DSE7320 của genmac (bậc 73) thay DSE4520 MKII tờ hãng (bậc 45). Soát độc lập + điều phối đề xuất: theo đặc tả, NCC có dòng của chính động cơ chào thì giữ; NCC khác chỉ thắng khi không cao bậc hơn, còn lại lấy tờ hãng + ghi "NCC X chào …". PR 3b đang làm theo đề xuất này (tác giả ban đầu đề xuất ưu tiên NCC chào).
-  2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép (PR 3b sửa N1 để bản ghép luôn có). Cả tác giả và soát đề xuất GIỮ.
+  2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép. Cả tác giả và soát đề xuất GIỮ. NHƯNG #1382 báo: dù sửa N1, 0/11 động cơ soát nêu có bản ghép, vì số ghép tối đa (câu 7; 603983, 617747 chỉ 2 ghép), trần hãng (601829 Cummins), lượt cũ. Muốn có thì phải nới số ghép / trần hãng — tác giả đề xuất giữ nguyên; chờ soát #1382 rồi Khoa chốt.
 - (Câu mới phát sinh đêm 08/12 → 09/12 ghi thêm vào đây.)
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
