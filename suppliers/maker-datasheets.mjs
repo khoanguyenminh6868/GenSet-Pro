@@ -12,6 +12,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pdfText } from "./crawl-datasheets.mjs";
+import { htmlToText, tablesOf } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
@@ -58,6 +59,43 @@ export function makerSheet(text) {
   return { title, rows };
 }
 
+// A maker's product PAGE (HTML, tờ hãng 08/12): its text as htmlToText gives it (crawl-specs.mjs, fetch-source.mjs), of which
+// only the table lines ("| …") are kept, word for word: they are the source saved, under the page's title.
+//   - one model per page (Lister Petter "Venus Series LP443G1 - Lister Petter", Kubota "D1105-E4B | Product Search"): the
+//     page title names exactly one model and makerSheet finds 3+ "label | value" lines → one sheet "Datasheet: <title>", its
+//     rows given to that model by config-bot.mjs modelFacts, as a PDF datasheet's.
+//   - a table of several models (Yuchai "| Model | YCA4.8140-G30 | YCA4.8155-G30 …" across, Weichai / Kofo one model a row):
+//     each table as crawl-specs.mjs reads a product page (tablesOf: header + rows), under the page title. Each model takes
+//     only its own row or column (web/catalog.js); nothing is split or rewritten here.
+// A page whose title names no model, or two, and has no such table, gives no sheet.
+export function pageSheets(text) {
+  const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  const title = lines[0] || "", table = [...new Set(lines.filter((l) => l.startsWith("|") && l.replace(/[|\s]/g, "")))];
+  const codes = [...new Set(title.split(/[\s|()/]+/).filter((w) => C.isCode(w)).map((w) => C.keyOf(w)))];
+  // Only "label | value" lines: a series page ("20M33 Series …", one model a row) gives makerSheet its frame's rows too.
+  const one = { rows: makerSheet(table.join("\n")).rows.filter((l) => C.specKey(C.cellsOf(l)[0])) };
+  // … nor a table of several models: a row opening with another model, or a line naming two models ("| Model | YC6T660-D31 | …").
+  const machineRows = table.some((l) => { const c = C.cellsOf(l); return (C.isCode(c[0] || "") && C.keyOf(c[0]) !== codes[0]) || c.filter((x) => C.isCode(x)).length >= 2; });
+  if (codes.length === 1 && one.rows.length >= 3 && !machineRows) return { title, table, sheets: [{ title: `Datasheet: ${title}`, header: [], rows: one.rows }] };
+  return { title, table, sheets: tablesOf(table.join("\n")).map((t) => ({ title, header: t.header, rows: t.rows })) };
+}
+
+// The HTML of a page: the file saved on this PC when one is given (agy, 08/12/2026), else fetched once. A refused page
+// (401 / 403 / 429 / sign-in) is left out, never fetched another way.
+function htmlOf(buf, type = "") {
+  const head = buf.subarray(0, 4000).toString("latin1");
+  const cs = (type.match(/charset=([\w-]+)/i) || head.match(/charset=["']?([\w-]+)/i) || [, "utf-8"])[1].toLowerCase();
+  try { return new TextDecoder(cs === "gb2312" || cs === "gbk" ? "gb18030" : cs).decode(buf); } catch { return buf.toString("utf8"); }
+}
+async function pageOf(url, file) {
+  if (file && file !== "-") return { url, text: htmlToText(htmlOf(fs.readFileSync(file))), accessed: fs.statSync(file).mtime.toISOString().slice(0, 10) };
+  const r = await fetch(url, { headers: { "User-Agent": UA, "Accept-Language": "en,zh-CN;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const type = r.headers.get("content-type") || "";
+  if (!/html/i.test(type)) throw new Error("not HTML: " + type);
+  return { url: r.url || url, text: htmlToText(htmlOf(Buffer.from(await r.arrayBuffer()), type)), accessed: new Date().toISOString().slice(0, 10) };
+}
+
 // Leroy-Somer prints two A4 pages side by side on one wide page; each half is read on its own, else pdftotext -table
 // runs the left column's words into the right column's table.
 function pdfTextOf(file) {
@@ -83,13 +121,27 @@ async function pdfOf(url) {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [id, ...urls] = process.argv.slice(2);
-  if (!id || !urls.length || !fs.existsSync(path.join(ROOT, "cn", `${id}.json`))) { console.error("usage: maker-datasheets.mjs <id> <pdf url> ..."); process.exit(2); }
+  // HTML pages: maker-datasheets.mjs <id> --html <page url> <saved .html file, or - to fetch> [<url> <file|-> ...]
+  const html = urls[0] === "--html";
+  if (!id || !urls.length || (html && (urls.length < 3 || urls.length % 2 === 0)) || !fs.existsSync(path.join(ROOT, "cn", `${id}.json`))) { console.error("usage: maker-datasheets.mjs <id> <pdf url> ...\n       maker-datasheets.mjs <id> --html <page url> <file|-> ..."); process.exit(2); }
   const isCtl = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8")).role === "controller_maker";
   const dir = path.join(ROOT, "sources", id), out = path.join(ROOT, "datasheets", `${id}.json`);
   fs.mkdirSync(dir, { recursive: true });
   const found = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")) : [];
   let n = Math.max(1000, ...fs.readdirSync(dir).map((f) => parseInt(f, 10)).filter((x) => x >= 1001 && x < 2000)) + 1;
-  for (const url of urls) {
+  if (html) for (let i = 1; i < urls.length; i += 2) {
+    const [url, file] = [urls[i], urls[i + 1]];
+    if (found.some((t) => t.url === url)) { console.log("đã có", url); continue; }
+    let d; try { d = await pageOf(url, file); } catch (e) { console.log("x", url, e.message); continue; }
+    const { title, table, sheets } = pageSheets(d.text);
+    const rows = sheets.reduce((a, t) => a + t.rows.length, 0);
+    if (rows < 3) { console.log("x", url, `chỉ ${rows} dòng bảng`); continue; }
+    fs.writeFileSync(path.join(dir, `${n}.md`), `URL: ${d.url}\nAccessed: ${d.accessed}\n\n# ${title}\n\n${table.join("\n")}\n`, "utf8");
+    for (const t of sheets) found.push({ n, url: d.url, title: t.title, from: url, header: t.header, rows: t.rows });
+    console.log("+", n, title, sheets.length, "bảng", rows, "dòng");
+    n++;
+  }
+  for (const url of html ? [] : urls) {
     if (found.some((t) => t.url === url)) { console.log("đã có", url); continue; }
     let d; try { d = await pdfOf(url); } catch (e) { console.log("x", url, e.message); continue; }
     const { title, rows } = isCtl ? controllerSheet(d.text) : makerSheet(d.text);

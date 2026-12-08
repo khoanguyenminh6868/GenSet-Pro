@@ -1,0 +1,284 @@
+[
+ {
+  "n": 1001,
+  "url": "https://www.yuchaiglobal.com/product/yca4-8-yc4a/",
+  "title": "YCA4.8 (YC4A) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/yca4-8-yc4a/",
+  "header": [
+   "| Model | YCA4.8140-G30 | YCA4.8155-G30 | YCA4.8165-G30 | YCA4.8190-G30 | YCA4.8205-G32 | YCA4.8T100-G20 | YCA4.8T110-G20 | YCA4.8TAA140-G20 | YCA4.8TAA180-G20",
+   "| (YC4A140-D30) | (YC4A155-D30) | (YC4A165-D30) | (YC4A190-D30) | (YC4A205-D32) | (YC4A100Z-D20) | (YC4A110Z-D20) | (YC4A140L-D20) | (YC4A180L-D20)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 4-108×132 | 4-108×132 | 4-108×132 | 4-108×132 | 4-108×132 | 4-108×132 | 4-108×132 | 4-108×132 | 4-108×132",
+   "| Displacement (L) | 4.84 | 4.84 | 4.84 | 4.84 | 4.84 | 4.84 | 4.84 | 4.84 | 4.84",
+   "| Number of valves per cylinder | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA | T | T | TAA | TAA",
+   "| PRP/Speed(r/min) | 95/1500 | 103/1500 | 110/1500 | 125/1500 | 138/1800 | 70/1500 | 77/1500 | 95/1500 | 120/1500",
+   "| ESP/Speed(r/min) | 105/1500 | 113/1500 | 121/1500 | 138/1500 | 152/1800 | 73.5/1500 | 85/1500 | 105/1500 | 132/1500",
+   "| Fuel System | HPCR | HPCR | HPCR | HPCR | HPCR | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump",
+   "| Generator | PRP(kWe) | 80 | 90 | 90 | 110 | 120 | 58 | 64 | 80 | 100",
+   "| ESP(kWe) | 88 | 100 | 100 | 120 | 132 | 64 | 70 | 88 | 110"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://www.yuchaiglobal.com/product/yca7-3-yc6a/",
+  "title": "YCA7.3 (YC6A) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/yca7-3-yc6a/",
+  "header": [
+   "| Model | YCA7.3190-G30 | YCA7.3205-G30 | YCA7.3230-G30 | YCA7.3245-G30 | YCA7.3275-G30 | YCA7.3245-G32 | YCA7.3285-G32 | YCA7.3305-G32 | YCA7.3TAA245-G20 | YCA7.3TAA245-G21",
+   "| (YC6A190-D30) | (YC6A205-D30) | (YC6A230-D30) | (YC6A245-D30) | (YC6A275-D30) | (YC6A245-D32) | (YC6A285-D32) | (YC6A305-D32) | (YC6A245L-D21) | (YC6A245L-D20)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132",
+   "| Displacement (L) | 7.25 | 7.25 | 7.25 | 7.25 | 7.25 | 7.25 | 7.25 | 7.25 | 7.26 | 7.26",
+   "| Number of valves per cylinder | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA",
+   "| PRP/Speed(kW/rpm) | 125/1500 | 138/1500 | 155/1500 | 165/1500 | 185/1500 | 165/1800 | 190/1800 | 203/1800 | 165/1500 | 165/1800",
+   "| ESP/Speed(kW/rpm) | 138/1500 | 152/1500 | 171/1500 | 181/1500 | 203/1500 | 181/1800 | 209/1800 | 223/1800 | 181/1500 | 181/1800",
+   "| COP/Speed(kW/rpm) | / | 118/1500 | / | / | / | 132/1500 | / | / | / | /",
+   "| DCP/Speed(kW/rpm) | / | / | / | / | / | / | / | / | / | /",
+   "| Fuel System | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | Mechanical pump | Mechanical pump",
+   "| Generator | PRP(kWe) | 108 | 120 | 140 | 144 | 160 | 150 | 160 | 176 | 144 | 144",
+   "| ESP(kWe) | 120 | 132 | 150 | 160 | 180 | 160 | 180 | 190 | 160 | 160",
+   "| COP(kWe) | / | 100 | / | / | / | 112 | / | / | / | /",
+   "| DCP(kWe) | / | / | / | / | / | / | / | / | / | /"
+  ]
+ },
+ {
+  "n": 1003,
+  "url": "https://www.yuchaiglobal.com/product/ycb6-9-yc6b/",
+  "title": "YCB6.9 (YC6B) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycb6-9-yc6b/",
+  "header": [
+   "| Model | YCB6.9TAA180-G20 (YC6B180L-D20) | YCB6.9TAA205-G20 (YC6B205L-D20) | YCB6.9T130-G21 (YC6B130Z-D20) | YCB6.9T160-G21 (YC6B160Z-D20/ YC6B145Z-D20) | YCB6.9TAA210-G21 (YC6B210L-D20)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 6-108×125 | 6-108×125 | 6-108×125 | 6-108×125 | 6-108×125",
+   "| Displacement (L) | 6.87 | 6.87 | 6.87 | 6.87 | 6.87",
+   "| Number of valves per cylinder | 2 | 2 | 2 | 2 | 2",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA",
+   "| PRP/Speed(kW/rpm) | 120/1500 | 138/1500 | 88/1800 | 107/1800 | 140/1800",
+   "| ESP/Speed(kW/rpm) | 132/1500 | 152/1500 | 97/1800 | 118/1800 | 154/1800",
+   "| COP/Speed(kW/rpm) | / | 118/1500 | / | / | 132/1800",
+   "| DCP/Speed (kW/rpm) | / | / | / | / | /",
+   "| Fuel System | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump",
+   "| Generator | PRP(kWe) | 100 | 120 | 75 | 90 | 120",
+   "| ESP(kWe) | 110 | 132 | 80 | 100 | 130",
+   "| COP(kWe) | / | 100 | / | / | 112",
+   "| DCP(kWe) | / | / | / | / | /"
+  ]
+ },
+ {
+  "n": 1004,
+  "url": "https://www.yuchaiglobal.com/product/ycc105-yc16vc/",
+  "title": "YCC105 (YC16VC) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycc105-yc16vc/",
+  "header": [
+   "| Model | YCC105TA3000-G31 (YC16VC3000-D31) | YCC105TA3300-G31 (YC16VC3300-D31) | YCC105TA3600-G31 (YC16VC3600-D31) | YCC105TA4000-G31 (YC16VC4000-D31) | YCC105TA4200-G30 (YC16VC4200-D30) | YCC105TA4500-G30 (YC16VC4500-D30) | YCC105TA4900-G30 (YC16VC4900-D30)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 16-200×210 | 16-200×210 | 16-200×210 | 16-200×210 | 16-200×210 | 16-200×210 | 16-200×210",
+   "| Displacement (L) | 105.56 | 105.56 | 105.56 | 105.56 | 105.56 | 105.56 | 105.56",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAW | TAW | TAW | TAW | TAW | TAW | TAW",
+   "| PRP/Speed(kW/rpm) | 2005/1500 | 2205/1500 | 2405/1500 | 2673/1500 | 2808/1500 | 3010/1500 | 3280/1500",
+   "| ESP/Speed(kW/rpm) | 2206/1500 | 2426/1500 | 2646/1500 | 2940/1500 | 3089/1500 | 3311/1500 | 3608/1500",
+   "| COP/Speed(kW/rpm) | 1806/1500 | / | / | / | / | / | /",
+   "| DCP/Speed(kW/rpm) | 2005/1500 | 2205/1500 | 2405/1500 | 2673/1500 | 2808/1500 | 3010/1500 | 3280/1500",
+   "| Fuel System | EUP | EUP | EUP | EUP | HPCR | HPCR | HPCR",
+   "| Generator | PRP(kWe) | 1800 | 2000 | 2200 | 2400 | 2500 | 2700 | 3000",
+   "| | ESP(kWe) | 2000 | 2200 | 2400 | 2600 | 2800 | 3000 | 3300",
+   "| | DCP(kWe) | 1800 | 2000 | 2200 | 2400 | 2500 | 2700 | 3000"
+  ]
+ },
+ {
+  "n": 1005,
+  "url": "https://www.yuchaiglobal.com/product/ycc40-yc6c/",
+  "title": "YCC40 (YC6C) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycc40-yc6c/",
+  "header": [
+   "| Model | YCC401020-G31 (YC6C1020-D31) | YCC401070-G31 (YC6C1070-D31) | YCC401220-G31 (YC6C1220-D31) | YCC401320-G31 (YC6C1320-D31) | YCC401520-G31 (YC6C1520-D31) | YCC401660-G31 (YC6C1660-D31) | YCC401660-G30 (YC6C1660-D30)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 6-200×210 | 6-200×210 | 6-200×210 | 6-200×210 | 6-200×210 | 6-200×210 | 6-200×210",
+   "| Displacement (L) | 39.58 | 39.58 | 39.58 | 39.58 | 39.58 | 39.58 | 39.58",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA | TAA | TAA",
+   "| PRP/Speed(kW/rpm) | 680/1500 | 715/1500 | 815/1500 | 880/1500 | 1016/1500 | 1110/1500 | 1110/1500",
+   "| ESP/Speed(kW/rpm) | 748/1500 | 787/1500 | 897/1500 | 968/1500 | 1118/1500 | 1221/1500 | 1221/1500",
+   "| COP/Speed(kW/rpm) | / | / | / | / | / | / | /",
+   "| DCP/Speed(kW/rpm) | 680/1500 | 715/1500 | 815/1500 | 880/1500 | 1016/1500 | / | 1110/1500",
+   "| Fuel System | EUP | EUP | EUP | EUP | EUP | EUP | HPCR",
+   "| Generator | PRP(kWe) | 600 | 650 | 730 | 800 | 900 | 1000 | 1000",
+   "| ESP(kWe) | 660 | 710 | 800 | 900 | 1000 | 1100 | 1100",
+   "| COP(kWe) | / | / | / | / | / | / | /",
+   "| DCP(kWe) | 600 | 650 | 730 | 800 | 900 | / | 1000"
+  ]
+ },
+ {
+  "n": 1006,
+  "url": "https://www.yuchaiglobal.com/product/ycc80-yc12vc/",
+  "title": "YCC80 (YC12VC) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycc80-yc12vc/",
+  "header": [
+   "| Model | YCC80TA2070-G31 (YC12VC2070-D31) | YCC80TA2270-G31 (YC12VC2270-D31) | YCC80TA2510-G31 (YC12VC2510-D31) | YCC80TA2700-G31 (YC12VC2700-D31) | YCC80TA3000-G30 (YC12VC3000-D30)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 12-200×210 | 12-200×210 | 12-200×210 | 12-200×210 | 12-200×210",
+   "| Displacement (L) | 79.17 | 79.17 | 79.17 | 79.17 | 79.17",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAW | TAW | TAW | TAW | TAW",
+   "| PRP/Speed(kW/rpm) | 1380/1500 | 1520/1500 | 1680/1500 | 1805/1500 | 2005/1500",
+   "| ESP/Speed(kW/rpm) | 1520/1500 | 1670/1500 | 1850/1500 | 1985/1500 | 2206/1500",
+   "| DCP/Speed(kW/rpm) | 1380/1500 | 1520/1500 | 1680/1500 | 1805/1500 | 2005/1500",
+   "| Fuel System | EUP | EUP | EUP | EUP | HPCR",
+   "| Generator | PRP(kWe) | 1200 | 1350 | 1500 | 1700 | 1800",
+   "| ESP(kWe) | 1350 | 1500 | 1600 | 1800 | 2000",
+   "| COP(kWe) | / | / | / | / | /",
+   "| DCP(kWe) | 1200 | 1350 | 1500 | 1700 | 1800"
+  ]
+ },
+ {
+  "n": 1007,
+  "url": "https://www.yuchaiglobal.com/product/ycd4-2-yc4d/",
+  "title": "YCD4.2 (YC4D) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycd4-2-yc4d/",
+  "header": [
+   "| Model | YCD4.2T80-G30 | YCD4.2T90-G30 | YCD4.2T105-G30 | YCD4.2140-G30 | YCD4.2155-G30 | YCD4.2140-G32 | YCD4.2155-G32 | YCD4.2180-G32 | YCD4.2N60-G20 | YCD4.2T90-G20 | YCD4.2N65-G21 | YCD4.2T80-G21 | YCD4.2T100-G21",
+   "| (YC4D80-D34) | (YC4D90-D34) | (YC4D105-D34) | (YC4D140-D31) | (YC4D155-D31) | (YC4D140-D33) | (YC4D155-D33) | (YC4D180-D33) | (YC4D60-D21) | (YC4D90Z-D21) | (YC4D65-D20) | (YC4D80Z-D20) | (YC4D100Z-D20)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 4-102×118 | 4-102×118 | 4-110×125 | 4-110×125 | 4-108×115 | 4-108×115 | 4-108×115 | 4-108×115 | 4-108×115 | 4-108×115 | 4-108×115 | 4-108×115 | 4-108×115",
+   "| Displacement (L) | 3.86 | 3.86 | 4.75 | 4.75 | 4.21 | 4.21 | 4.21 | 4.21 | 4.21 | 4.21 | 4.21 | 4.21 | 4.21",
+   "| Number of valves per cylinder | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2",
+   "| Aspiration | T | T | T | TAA | TAA | TAA | TAA | TAA | NA | T | NA | T | T",
+   "| PRP/Speed(r/min) | 53/1500 | 60/1500 | 70/1500 | 100/1500 | 103/1500 | 95/1800 | 103/1800 | 120/1800 | 40/1500 | 60/1500 | 44/1800 | 55/1800 | 66/1800",
+   "| ESP/Speed(r/min) | 59/1500 | 66/1500 | 77/1500 | 110/1500 | 113/1500 | 105/1800 | 113/1800 | 132/1800 | 44/1500 | 66/1500 | 48/1800 | 60.5/1800 | 72.6/1800",
+   "| Fuel System | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump",
+   "| Generator | PRP(kWe) | 45 | 50 | 60 | 80 | 90 | 80 | 90 | 100 | 30 | 50 | 30 | 48 | 55",
+   "| ESP(kWe) | 50 | 55 | 64 | 90 | 100 | 90 | 100 | 110 | 32 | 55 | 33 | 50 | 60"
+  ]
+ },
+ {
+  "n": 1008,
+  "url": "https://www.yuchaiglobal.com/product/ycmk10-ycmj12-yc6mk-yc6mj/",
+  "title": "YCMK10/YCMJ12 (YC6MK/YC6MJ) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycmk10-ycmj12-yc6mk-yc6mj/",
+  "header": [
+   "| Model | YCMK10350-G30 | YCMK10420-G30 | YCMK10450-G30 | YCMK10360-G32 | YCMK10420-G32 | YCMK10500-G32 | YCMJ12500-G30 | YCMJ12540-G30 | YCMJ12600-G31 | YCMK10TAA350-G20 | YCMK10TAA420-G20 | YCMJ12TAA500-G20 | YCMK10TAA360-G21 | YCMK10TAA420-G21 | YCMJ12TAA515-G21",
+   "| (YC6MK350-D30) | (YC6MK420-D30) | (YC6MK450-D30) | (YC6MK360-D30) | (YC6MK420-D31) | (YC6MK500-D32) | (YC6MJ500-D30) | (YC6MJ540-D30) | (YC6MJ600-D30) | (YC6MK350L-D20) | (YC6MK420L-D20) | (YC6MJ500L-D21) | (YC6MK360L-D20) | (YC6MK420L-D21) | (YC6MJ515L-D22)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 6-123×145 | 6-123×145 | 6-123×145 | 6-123×145 | 6-123×145 | 6-123×145 | 6-131×145 | 6-131×145 | 6-131×145 | 6-123×145 | 6-123×145 | 6-131×145 | 6-123×145 | 6-123×145 | 6-131×145",
+   "| Displacement (L) | 10.34 | 10.34 | 10.34 | 10.34 | 10.34 | 10.34 | 11.73 | 11.73 | 11.73 | 10.34 | 10.34 | 11.73 | 10.34 | 10.34 | 11.73",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA",
+   "| PRP/Speed(kW/rpm) | 235/1500 | 281/1500 | 301/1500 | 240/1800 | 281/1800 | 335/1800 | 334/1500 | 365/1500 | 401/1500 | 235/1500 | 281/1500 | 334/1500 | 240/1800 | 281/1800 | 346/1800",
+   "| ESP/Speed(kW/rpm) | 259/1500 | 309/1500 | 331/1500 | 264/1800 | 309/1800 | 369/1800 | 367/1500 | 402/1500 | 441/1500 | 259/1500 | 309/1500 | 367/1500 | 264/1800 | 309/1800 | 380/1800",
+   "| COP/Speed(kW/rpm) | 204/1500 | / | / | 204/1800 | / | 287/1800 | / | 303/1500 | / | 204/1500 | 238/1500 | / | / | 204/1800 | 287/1800",
+   "| DCP/Speed(kW/rpm) | / | / | / | / | / | / | / | / | / | / | / | / | / | / | /",
+   "| Fuel System | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump",
+   "| Generator | PRP(kWe) | 200 | 250 | 280 | 200 | 250 | 300 | 300 | 320 | 360 | 200 | 250 | 300 | 200 | 250 | 300",
+   "| ESP(kWe) | 220 | 280 | / | 220 | 275 | 330 | 330 | 360 | 400 | 220 | 280 | 330 | 220 | 280 | 330",
+   "| COP(kWe) | 160 | / | / | 170 | / | 240 | / | 260 | / | 160 | 200 | / | / | 170 | 240",
+   "| DCP(kWe) | / | / | / | / | / | / | / | / | / | / | / | / | / | / | /"
+  ]
+ },
+ {
+  "n": 1009,
+  "url": "https://www.yuchaiglobal.com/product/yct16-yctd20-yc6t-yc6td/",
+  "title": "YC6T/YC6TD - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/yct16-yctd20-yc6t-yc6td/",
+  "header": [
+   "| Model | YC6T660-D31 | YC6TD780-D31 | YC6TD840-D31 | YC6TD900-D31 | YC6TD780-D30 | YC6TD840-D30 | YC6TD900-D30 | YC6TD1000-D30 | YC6TD780-D32 | YC6TD840-D32 | YC6TD940-D32 | YC6TD1020-D32 | YC6T600L-D22 | YC6T660L-D20 | YC6T660L-D21"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 6-145×165 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-152×180 | 6-145×165 | 6-145×165 | 6-145×165",
+   "| Displacement (L) | 16.35 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 19.6 | 16.35 | 16.35 | 16.35",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA | TAA",
+   "| PRP/Speed(kW/rpm) | 441/1500 | 520/1500 | 561/1500 | 605/1500 | 520/1500 | 561/1500 | 605/1500 | 668/1500 | 520/1800 | 561/1800 | 628/1800 | 680/1800 | 401/1500 | 441/1500 | 441/1800",
+   "| ESP/Speed(kW/rpm) | 485/1500 | 572/1500 | 616/1500 | 665/1500 | 572/1500 | 616/1500 | 665/1500 | 735/1500 | 572/1800 | 616/1800 | 691/1800 | 748/1800 | 441/1500 | 485/1500 | 485/1800",
+   "| COP/Speed(kW/rpm) | / | / | / | 460/1500 | / | / | / | / | / | / | 515/1800 | / | / | / | 350/1800",
+   "| DCP/Speed(kW/rpm) | / | 520/1500 | 561/1500 | 605/1500 | 520/1500 | 561/1800 | 605/1500 | 668/1500 | 520/1800 | 561/1800 | 628/1800 | 680/1800 | / | / | /",
+   "| Fuel System | EUP | EUP | EUP | EUP | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | Mechanical pump | Mechanical pump | Mechanical pump",
+   "| Generator | PRP(kWe) | 400 | 450 | 500 | 550 | 450 | 500 | 550 | 600 | 450 | 500 | 550 | 600 | 360 | 400 | 400",
+   "| ESP(kWe) | 440 | 500 | 550 | 600 | 500 | 550 | 600 | 660 | 500 | 550 | 600 | 660 | 400 | 440 | 440",
+   "| COP(kWe) | / | / | / | 400 | / | / | / | / | / | / | 460 | / | / | / | 300",
+   "| DCP(kWe) | / | 450 | 500 | 550 | 450 | 500 | 550 | 600 | 450 | 500 | 550 | 600 | / | / | /"
+  ]
+ },
+ {
+  "n": 1010,
+  "url": "https://www.yuchaiglobal.com/product/yctd40-yc12vtd/",
+  "title": "YC12VTD - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/yctd40-yc12vtd/",
+  "header": [
+   "| Model | YC12VTD1350-D30 | YC12VTD1500-D30 | YC12VTD1680-D30 | YC12VTD1830-D30 | YC12VTD2000-D30 | YC12VTD1350-D32 | YC12VTD1500-D32 | YCTD40TA1680-G32 (YC12VTD1680-D32) | YCTD40TA1860-G32 (YC12VTD1860-D32) | YCTD40TA2070-G32 (YC12VTD2070-D32)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180 | 12- 152×180",
+   "| Displacement (L) | 39.2 | 39.2 | 39.2 | 39.2 | 39.2 | 39.2 | 39.2 | 39.2 | 39.2 | 39.2",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAW | TAW | TAW | TAW | TAW | TAW | TAW | TAW | TAW | TAW",
+   "| PRP/Speed(kW/rpm) | 900/1500 | 1000/1500 | 1120/1500 | 1220/1500 | 1345/1500 | 900/1800 | 1000/1800 | 1120/1800 | 1240/1800 | 1380/1800",
+   "| ESP/Speed(kW/rpm) | 990/1500 | 1100/1500 | 1230/1500 | 1342/1500 | 1480/1500 | 990/1800 | 1100/1800 | 1230/1800 | 1364/1800 | 1520/1800",
+   "| COP/Speed(kW/rpm) | / | / | 895/1500 | / | / | 830/1800 | / | / | 1015/1800 | /",
+   "| DCP/Speed(kW/rpm) | 900/1500 | 1000/1500 | 1120/1500 | 1220/1500 | 1345/1500 | 900/1800 | 1000/1800 | 1120/1800 | 1240/1800 | 1380/1800",
+   "| Fuel System | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR | HPCR",
+   "| Generator | PRP(kWe) | 800 | 900 | 1000 | 1100 | 1200 | 800 | 900 | 1000 | 1100 | 1200",
+   "| ESP(kWe) | 900 | 1000 | 1100 | 1200 | 1300 | 900 | 1000 | 1100 | 1200 | 1300",
+   "| COP(kWe) | / | / | 780 | / | / | 720 | / | / | 900 | /",
+   "| DCP(kWe) | 800 | 900 | 1000 | 1100 | 1200 | 800 | 900 | 1000 | 1100 | 1200"
+  ]
+ },
+ {
+  "n": 1011,
+  "url": "https://www.yuchaiglobal.com/product/yctd52-yc16vtd/",
+  "title": "YC16VTD - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/yctd52-yc16vtd/",
+  "header": [
+   "| Model | YC16VTD2270-D30 | YC16VTD2510-D30 | YC16VTD2270-D32 | YC16VTD2510-D32 | YC16VTD2700-D32"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 16- 152×180 | 16- 152×180 | 16- 152×180 | 16- 152×180 | 16- 152×180",
+   "| Displacement (L) | 52.26 | 52.26 | 52.26 | 52.26 | 52.26",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAW | TAW | TAW | TAW | TAW",
+   "| PRP/Speed(kW/rpm) | 1520/1500 | 1680/1500 | 1520/1800 | 1680/1800 | 1805/1800",
+   "| ESP/Speed(kW/rpm) | 1672/1500 | 1850/1500 | 1672/1800 | 1850/1800 | 1985/1800",
+   "| COP/Speed(kW/rpm) | 1212/1500 | / | / | 1407/1800 | /",
+   "| DCP/Speed(kW/rpm) | 1520/1500 | 1680/1500 | 1520/1800 | 1680/1800 | 1805/1800",
+   "| Fuel System | HPCR | HPCR | HPCR | HPCR | HPCR",
+   "| Generator | PRP(kWe) | 1350 | 1500 | 1350 | 1500 | 1600",
+   "| ESP(kWe) | 1500 | 1650 | 1500 | 1650 | 1800",
+   "| COP(kWe) | 1080 | / | / | 1250 | /",
+   "| DCP(kWe) | 1350 | 1500 | 1350 | 1500 | 1600"
+  ]
+ },
+ {
+  "n": 1012,
+  "url": "https://www.yuchaiglobal.com/product/ycth28-yc6th/",
+  "title": "YCTH28 (YC6TH) - Guangxi Yuchai Machinery Co., Ltd.",
+  "from": "https://www.yuchaiglobal.com/product/ycth28-yc6th/",
+  "header": [
+   "| Model | YCTH281070-G31 (YC6TH1070-D31) | YCTH281220-G31 (YC6TH1220-D31) | YCTH281320-G31 (YC6TH1320-D31) | YCTH281070-G33 (YC6TH1070-D33) | YCTH281220-G33 (YC6TH1220-D33) | YCTH281350-G33 (YC6TH1350-D33)"
+  ],
+  "rows": [
+   "| Cylinder quantity - bore/stroke (mm) | 6-175×195 | 6-175×195 | 6-175×195 | 6-175×195 | 6-175×195 | 6-175×195",
+   "| Displacement (L) | 28.14 | 28.14 | 28.14 | 28.14 | 28.14 | 28.14",
+   "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4",
+   "| Aspiration | TAA | TAA | TAA | TAA | TAA | TAA",
+   "| PRP/Speed(kW/rpm) | 715/1500 | 815/1500 | 880/1500 | 715/1800 | 815/1800 | 900/1800",
+   "| ESP/Speed(kW/rpm) | 787/1500 | 897/1500 | 968/1500 | 787/1800 | 897/1800 | 990/1800",
+   "| COP/Speed(kW/rpm) | / | / | 733/1500 | / | / | /",
+   "| DCP/Speed(kW/rpm) | 715/1500 | 815/1500 | 880/1800 | 715/1800 | 815/1800 | 900/1800",
+   "| Fuel System | EUP | EUP | EUP | EUP | EUP | EUP",
+   "| Generator | PRP(kWe) | 650 | 730 | 800 | 650 | 730 | 800",
+   "| ESP(kWe) | 710 | 800 | 900 | 710 | 800 | 900",
+   "| COP(kWe) | / | / | 652 | / | / | /",
+   "| DCP(kWe) | 650 | 730 | 800 | 650 | 730 | 800"
+  ]
+ }
+]
