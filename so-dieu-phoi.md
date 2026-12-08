@@ -19,7 +19,7 @@ VIỆC MỞ:
 - 00:46Z giao phiên ĐẶC TẢ (opus, không code) `session_011tAj4NHMZwqpDywKvbjLwh`, đã nhắn ý mới → nghiem-thu/goi-y-8-cau-hinh.md + câu cần Khoa.
 Lịch dò: send_later 90 phút (ít việc chạy).
 
-05:36Z: agy lô 4 43 / 3.155 sau ~65 phút (tìm từng model nên chậm, ước ~80 giờ; BĐK 4 maker + 1 name variant / 40) — đã hỏi Khoa chạy song song nhiều agy. Soát #1361 / #1362 chưa xong.
+05:36Z: agy lô 4 43 / 3.155 sau ~65 phút (tìm từng model nên chậm, ước ~80 giờ; BĐK 4 maker + 1 name variant / 40) — 05:4xZ agy hết hạn mức tài khoản (429 "Individual quota reached", reset ~24 phút) ở dòng 60 → chạy song song KHÔNG giúp; chạy lại bằng `genbid-work\agy\Invoke-AgyRetry.ps1 -Dir <lô>` (tự chờ reset, chạy tới khi hết [ ]), nền từ phiên điều phối. Soát #1361 / #1362 chưa xong.
 05:29Z: Khoa cho điều phối tự chạy agy → agy lô 4 CHẠY (tiến trình 10992, nền từ phiên điều phối; dừng thì chạy lại lệnh trong agy\datasheet-lo4).
 04:49Z: #1355 MERGED e0be656e (soat-1355-lan2.md ĐẠT). Soát #1361 `session_011tAj4QtT16KgdHfdWsfdRt`, soát #1362 `session_011tAj4NTiR84xWXZWt3U2qK`. Phiên máy dừng giữa #1356 top 30 / #1357 push → đã nhắc. agy lô 4 vẫn chưa chạy.
 04:01Z: PR nháp mới #1361 (bộ đọc tờ hãng → bản chuẩn), #1362 (Gợi ý PR 1 cấu hình ghép, cờ GENBID_COMPOSED tắt) — phiên còn đo. #1355 đầu 189ac914 → soát lại (cùng phiên soát). #1356/#1357 phiên máy đang sửa. agy lô 4 chưa chạy (chờ Khoa).
