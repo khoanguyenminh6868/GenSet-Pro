@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { featuresOfLine, controllerFeatures, ctlFeatureFields, checkCtlFeatureValues, skipOf, otherSheet, sharedManual, sheetCtx, rowFeatures, foreignSheet, BOOL_FEATURES, REVIEW_FILE, ansiFullLines, MAX_SETS_COND, KHOA_DROP } from "./controllers-features.mjs";
+import { featuresOfLine, controllerFeatures, ctlFeatureFields, checkCtlFeatureValues, skipOf, otherSheet, sharedManual, sheetCtx, rowFeatures, foreignSheet, BOOL_FEATURES, REVIEW_FILE, ansiFullLines, MAX_SETS_COND, KHOA_DROP, SHEET_MODEL_DROP } from "./controllers-features.mjs";
 import { standardOf } from "./spec-standard.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -240,6 +240,18 @@ test("tờ của sản phẩm khác dưới tiêu đề BĐK (Part Number), HGM9
 
 // ---------- Soát độc lập của điều phối cho PR G phần 2 (25/11/2026) ----------
 const vals = (model, fid) => (FEAT.get(model) || []).filter((x) => x.fid === fid);
+
+test("soát #1356: tờ chung xx10/20 chỉ xx20 có mains_failure; mô-đun tương thích / modem ngoài / PC, PLC không là chức năng", () => {
+  for (const e of SHEET_MODEL_DROP) assert.ok(!vals(e.model, e.fid).some((x) => x.src.supplierId === e.supplierId && x.src.n === e.n), `${e.model} ${e.fid}`);
+  for (const m of ["DSE6010", "DSE7410"]) assert.equal(has(m, "mains_failure"), false, m);
+  for (const m of ["DSE6020", "DSE7420"]) assert.equal(has(m, "mains_failure"), true, m);
+  for (const [m, fids] of [["DSE8003", ["load_sharing"]], ["DSE8004", ["load_sharing", "synchronising", "auto_start_stop"]], ["DSE8005", ["load_sharing", "load_demand"]], ["DKG317", ["plc", "cellular_sms"]], ["DSE7510", ["ethernet", "cellular_sms"]]]) {
+    for (const f of fids) assert.equal(has(m, f), false, `${m} ${f}`);
+  }
+  for (const m of ["DSE7420", "DSE7450", "DSE8620", "DSE8660"]) assert.equal(has(m, "cellular_sms"), false, m);
+  // Chức năng của chính sản phẩm vẫn giữ.
+  for (const [m, f] of [["DSE8003", "ethernet"], ["DSE8004", "rs485"], ["DSE7420", "plc"], ["DKG317", "rs232"]]) assert.equal(has(m, f), true, `${m} ${f}`);
+});
 test("A dấu sao chú thích 'Extension module … required': không là có sẵn (ComAp Earth fault**)", () => {
   for (const m of ["INTELILITE4AMF25", "INTELILITE4AMF9", "INTELILITE4MRS16", "INTELIMAINSNTC"]) assert.ok(!vals(m, "protections").some((x) => /Earth fault/.test(x.value)), m);
   // Hàng không dấu sao của cùng bảng vẫn có.
