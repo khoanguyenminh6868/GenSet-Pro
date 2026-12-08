@@ -42,7 +42,8 @@ PR mở / phiên đang chạy:
 
 - 23:21Z PR mở: #1385 bảng ngang (soát `session_011tAj4SNGrHC9JWWhvAr4Qn`), #1386 HD Hyundai + #1387 S1L2-R1 (soát gộp `session_011tAj4QY6eNcyER1UsAEQCq`), #1389 dung tích "a (b)" + rút allight (phiên máy đang đo, xong giao soát). Thứ tự merge: #1389 rồi #1385 (cùng catalog.js).
 - 09/12 Khoa giao (mục chưa giao cũ 1 brochure, 4 bảng ngang, 5 S1L2-R1, 6 HD Hyundai), 22:42Z, cùng vùng mã đọc tờ hãng → PR mở thì soát độc lập, merge lần lượt, phiên sau gộp main trước:
-  - Brochure nhiều model (Stamford S4 / S7, ~197 dòng, 136 động cơ có công suất chỉ trong brochure) + HD Hyundai bore 123 × 155 / 111 × 139: `session_011tAj4Nk1wTPoaXeq95nPwq`, 2 PR, trang-thai/brochure-nhieu-model.md.
+  - Brochure A chuyển lên MÁY 23:40Z `session_011tAj4RUXMuUiaWTVL2fMCf` (cloud bị chặn tải PDF hãng). #1386 HD Hyundai đang soát gộp với #1387. Phiên cloud cũ + phiên PR 4 tác giả đã đóng.
+  - (cũ) Brochure nhiều model (Stamford S4 / S7, ~197 dòng, 136 động cơ có công suất chỉ trong brochure) + HD Hyundai bore 123 × 155 / 111 × 139: `session_011tAj4Nk1wTPoaXeq95nPwq`, 2 PR, trang-thai/brochure-nhieu-model.md.
   - Bảng NGANG Yuchai 12 + Weichai 5 trang (#1378), ô gộp hàng: `session_011tAj4SE5F3dY71QPUNrv8Y`, trang-thai/bang-ngang.md.
   - Tách tờ S1L2-R1 (tờ 1085) theo số pha / winding: `session_011tAj4NFPW5dVVMnGJzws3L`, trang-thai/s1l2-r1.md.
   - N2 soát #1365 (Displacement "9.3 (567.5)" bị catalog.js từ chối) + RÚT tờ Perkins 4008TAG allight.com (Khoa 09/12): phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` làm PR nhỏ (merge trước bảng ngang).
@@ -67,7 +68,7 @@ Lịch dò: send_later 45–60 phút.
 - Codex review toàn mã: 336 mục (High 98 / Medium 171 / Low 67). Kế hoạch `genbid-work\codex\review-2026-11-27\KE-HOACH-SUA.md` (máy KhoaMiniPC). Bước 0 (chỉ đọc) A 55 / B 35 / C 21 / D 46 mục XONG (kiem\<nhóm>.md trên máy, KHÔNG đưa chi tiết lỗ hổng lên git vì repo public); E NCC `session_011tAj4Sa61WG3S6S67zP3Xs` còn chạy (thêm R047, R048, R296–R306).
   - BƯỚC 1 SỬA (23:18Z, phiên MÁY): A web (opus) `session_011tAj4PEN1YJg6HqJ6sdFpX` (R319 trước; R024 sửa schema.sql, KHÔNG tự áp Supabase — hỏi Khoa); B bot `session_011tAj4PeiywfsPMjChCg1mZ` (R030 trước; kèm log Sync-DieuPhoi); C phân tích `session_011tAj4SBFaQvzotPEwcfjii` (R197 trước). Trạng thái trang-thai/codex-sua-{A,B,C}.md.
   - E NCC: bước 0 XONG (143 mã, High R137); 23:20Z giao SỬA `session_011tAj4SPM65MspA9CtfhEWZ` (catalog.js R300–R306 + maker-datasheets chờ các PR đang mở merge; R306 chờ Khoa).
-  - PR Codex: #1392 R319 ĐÃ MERGE 23:36Z; #1394 R201–R212 genbid-sync (soát độc lập `session_011tAj4RvnB2gj3xnRKDEgUQ` → soat-1394.md; đã chép sang genbid-hsmt nên Stop hook báo khác main tới khi merge — bình thường); #1390 R030/R031 Backup bộ nhớ (soát độc lập `session_011tAj4PZEL7rKKMUgjDP34X` → soat-1390.md).
+  - PR Codex: #1390 Backup ĐÃ MERGE 23:41Z (soat-1390.md ĐẠT; N2+N3 giao phiên B làm PR nhỏ; N1 hỏi Khoa); #1395 GenBid-Bot.ps1 (soát `session_011tAj4Ri8ArEbSuLWNr4yVX`); #1392 R319 ĐÃ MERGE 23:36Z; #1394 R201–R212 genbid-sync (soát độc lập `session_011tAj4RvnB2gj3xnRKDEgUQ` → soat-1394.md; đã chép sang genbid-hsmt nên Stop hook báo khác main tới khi merge — bình thường); #1390 R030/R031 Backup bộ nhớ (soát độc lập `session_011tAj4PZEL7rKKMUgjDP34X` → soat-1390.md).
   - D config-bot: CHỜ Gợi ý PR 3c merge (cùng tệp config-bot.mjs) rồi mới giao (opus; xuất xứ / R249 / R237 đo top 30). E: giao sau khi bước 0 E xong.
   - PR mở → soát (độc lập cho PR nghiệp vụ / bảo mật; soát nhẹ cho Low) → merge. Mô tả PR không chi tiết khai thác.
 - Luật tải datasheet: tải trực tiếp trước; bị chặn / cần JS thì dùng Firecrawl khoá 1; gặp 402 thì dùng khoá 2 (`suppliers/firecrawl.mjs`).
@@ -80,6 +81,8 @@ Lịch dò: send_later 45–60 phút.
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
+- #1387 S1L2-R1: giữ luật "tờ đầu phát 3 pha không dùng cho tổ máy 1 pha" không? Giữ thì 38 gói HSMT 1 pha đổi hạng 1 (657 dòng mất fact tờ 3 pha). Đề xuất: giữ.
+- Soát #1390 N1: PR sao lưu bộ nhớ khi squash có commit cùng tệp chen giữa → xung đột giả. Sửa trong mã, hay chỉ ghi quy tắc "PR sao lưu xung đột thì chạy lại Backup, không giải trên GitHub"? Đề xuất: ghi quy tắc.
 - (Câu mới phát sinh ghi thêm vào đây.)
 
 Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa, R024 chỉ superadmin, R188 bỏ, làm cả Low, rồi "làm hết như đề xuất" 10 câu bước 0 (R024 a/b, R334, R230, R240, R244, R250, R249, R237; R246 để sau; R306 Weichai Baudouin không Đạt G7, cần xác nhận) — ghi đủ ở KE-HOACH-SUA.md mục 5.
