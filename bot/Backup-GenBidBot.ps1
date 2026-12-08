@@ -57,10 +57,29 @@ function Test-InGitHistory([string]$RepoRoot, [string]$Rel, [string]$File) {
         [bool]((& git -C $RepoRoot log -1 --format=%h "--find-object=$blob" HEAD -- $Rel 2>$null) | Where-Object { $_ })
     } finally { $ErrorActionPreference = $eap }
 }
+# Commit của main mà worktree đang dựng lên (không phải đỉnh origin/main: phiên khác fetch thì đỉnh đó đã đi xa hơn).
 function Get-MainCommit([string]$RepoRoot) {
     if (-not $RepoRoot) { return '' }
     $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
-    try { "$((& git -C $RepoRoot rev-parse -q --verify origin/main 2>$null) | Select-Object -Last 1)" } finally { $ErrorActionPreference = $eap }
+    try { "$((& git -C $RepoRoot merge-base HEAD origin/main 2>$null) | Select-Object -Last 1)" } finally { $ErrorActionPreference = $eap }
+}
+function Test-ExistsOnMain([string]$RepoRoot, [string]$Rel) {
+    if (-not $RepoRoot) { return $false }
+    $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try { [bool](& git -C $RepoRoot rev-parse -q --verify "origin/main:$Rel" 2>$null) } finally { $ErrorActionPreference = $eap }
+}
+# Chép tệp $Rel của $Commit ra $OutFile, nguyên byte (đường ống PowerShell làm hỏng chữ). Không có thì $false.
+function Copy-GitFile([string]$RepoRoot, [string]$Commit, [string]$Rel, [string]$OutFile) {
+    if (-not $RepoRoot -or -not $Commit) { return $false }
+    $psi = New-Object Diagnostics.ProcessStartInfo
+    $psi.FileName = 'git'; $psi.Arguments = "-C `"$RepoRoot`" cat-file --filters `"${Commit}:$Rel`""
+    $psi.UseShellExecute = $false; $psi.CreateNoWindow = $true; $psi.RedirectStandardOutput = $true; $psi.RedirectStandardError = $true
+    $p = [Diagnostics.Process]::Start($psi)
+    $err = $p.StandardError.ReadToEndAsync()
+    $fs = [IO.File]::Create($OutFile)
+    try { $p.StandardOutput.BaseStream.CopyTo($fs) } finally { $fs.Dispose() }
+    $p.WaitForExit(); $null = $err.Result
+    return ($p.ExitCode -eq 0)
 }
 # Nội dung $File đã lên origin/main chưa: đang là bản trên main, hoặc (nếu có $Since) từng vào main sau commit đó.
 # $Since cần cho ca main đã đi tiếp sau khi bản của máy được merge; chặn theo commit để một bản trùng với lịch sử CŨ
@@ -105,13 +124,21 @@ function Sync-MemoryFile([string]$Name, [string]$LocalDir, [string]$RepoDir, [st
     }
     $hb = Get-Sha $baseFile
     if ($hl -eq $hg) {
-        if (-not $hl) { & $del $b; & $forget }
+        # Xoá rồi chạy lại trong cùng worktree: main còn tệp thì việc xoá chưa xong, giữ bản gốc.
+        if (-not $hl) { if (-not (Test-ExistsOnMain $RepoRoot $Rel)) { & $del $b; & $forget } }
         elseif (Test-OnMain $RepoRoot $Rel $l '') { & $put $l $b; & $forget }
         else { & $note $l }   # giống nhau trong worktree nhưng chưa lên main (chạy lại lần hai, gộp tay)
         return 'same'
     }
     # Repo đang giữ đúng bản máy này đã gửi (chạy lại trong cùng worktree sau khi sửa tiếp): máy mới hơn.
     if ($hl -and $hg -and ($sent | Where-Object { (Get-Sha $_.FullName) -eq $hg })) { & $put $l $g; & $note $l; return 'push' }
+    # Máy đang giữ đúng bản đã gửi mà chưa merge (vd. vừa gộp tay): bản gốc là tệp trên main lúc dựng bản đó, vì bản gửi
+    # đã gồm phần ấy. Lấy bản gốc cũ hơn thì xung đột vừa gỡ lại hiện ra ở worktree mới.
+    $mine = $sent | Where-Object { (Get-Sha $_.FullName) -eq $hl } | Select-Object -First 1
+    if ($hl -and $mine) {
+        $at = Join-Path ([IO.Path]::GetTempPath()) "genbid-mem-base-$Name"
+        if (Copy-GitFile $RepoRoot (($mine.Name -split '-', 2)[1]) $Rel $at) { $baseFile = $at; $hb = Get-Sha $at }
+    }
     if ($hb) {
         if ($hl -eq $hb) { if ($hg) { & $put $g $l; & $put $g $b } else { & $del $l; & $del $b }; & $forget; return 'pull' }
         # Xoá cũng chỉ xong khi main đã xoá: giữ bản gốc, lượt sau thấy cả hai nơi không còn thì dọn.
@@ -124,9 +151,10 @@ function Sync-MemoryFile([string]$Name, [string]$LocalDir, [string]$RepoDir, [st
         if ($rc -ne 0) { Remove-Item -LiteralPath $tmp -Force; return 'conflict' }
         # Bản gốc mới = phần của git (đã trên main), KHÔNG phải bản gộp (bản gộp còn chờ merge).
         if (Test-OnMain $RepoRoot $Rel $g '') { & $put $g $b }
-        & $put $tmp $l; & $put $tmp $g; & $note $tmp
+        # Gộp ra đúng bản của git (máy không có gì thêm): chỉ là kéo về.
+        $act = if ((Get-Sha $tmp) -eq $hg) { & $put $g $l; 'pull' } else { & $put $tmp $l; & $put $tmp $g; & $note $tmp; 'merge' }
         Remove-Item -LiteralPath $tmp -Force
-        return 'merge'
+        return $act
     }
     if (-not $hl) { & $put $g $l; & $put $g $b; return 'pull' }    # tệp mới trên git
     if (-not $hg) { & $put $l $g; & $note $l; return 'push' }      # tệp mới trên máy
