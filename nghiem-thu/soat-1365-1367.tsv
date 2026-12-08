@@ -1,0 +1,604 @@
+muc	khoa	chi_tiet_1	chi_tiet_2	chi_tiet_3	chi_tiet_4
+fact-dong-co	engine:QSK50G7	cummins-engines n1005	bore	159	| Bore mm | 159
+fact-dong-co	engine:QSK50G7	cummins-engines n1005	cyl	16 cylinder	| Cylinder block | 16 cylinder
+fact-dong-co	engine:QSK50G7	cummins-engines n1005	disp	50.3	| Displacement litre | 50.3
+fact-dong-co	engine:QSK50G7	cummins-engines n1005	fuelsys	Cummins direct injection MCRS	| Fuel system | Cummins direct injection MCRS
+fact-dong-co	engine:QSK50G7	cummins-engines n1005	oil	234.7	| Lube oil capacity (l) | 234.7
+fact-dong-co	engine:DP126CA	hd-hyundai-infracore n1005	cooling	Fresh water forced circulation	| Cooling method | Fresh water forced circulation
+fact-dong-co	engine:DP126CA	hd-hyundai-infracore n1005	elecv	24V	| Starting voltage | 24V
+fact-dong-co	engine:DP126CA	hd-hyundai-infracore n1005	fuelsys	Common rail, Direct injection controlled by ECU	| Fuel system | Common rail, Direct injection controlled by ECU
+fact-dong-co	engine:DP126CA	hd-hyundai-infracore n1005	oil	Max. 44 liters , Min. 20 liters	| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters
+fact-dong-co	engine:6068HFG05	john-deere-power n1001	asp	Turbocharged and air-to-air	| Aspiration | Turbocharged and air-to-air
+fact-dong-co	engine:6068HFG05	john-deere-power n1001	bore	106 x 127 (4.2 x 5.0)	| Bore and Stroke – mm (in) | 106 x 127 (4.2 x 5.0)
+fact-dong-co	engine:6068HFG05	john-deere-power n1001	cyl	6	| Number of cylinders | 6
+fact-dong-co	engine:6068HFG05	john-deere-power n1001	engType	In-line, 4-cycle	| Engine Type | In-line, 4-cycle
+fact-dong-co	engine:4045HFG82	john-deere-power n1002	asp	Turbocharged and air-to-air	| Aspiration | Turbocharged and air-to-air
+fact-dong-co	engine:4045HFG82	john-deere-power n1002	bore	106 x 127 (4.17 x 5.00)	| Bore and Stroke-- mm (in) | 106 x 127 (4.17 x 5.00)
+fact-dong-co	engine:4045HFG82	john-deere-power n1002	compr	19.0 : 1	| Compression Ratio | 19.0 : 1
+fact-dong-co	engine:4045HFG82	john-deere-power n1002	cyl	4	| Number of cylinders | 4
+fact-dong-co	engine:4045HFG82	john-deere-power n1002	engType	In-line, 4-cycle	| Engine Type | In-line, 4-cycle
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	asp	turbocharged	| Aspiration | turbocharged
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	bore	170 x 220	| Bore x stroke (mm) | 170 x 220
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	cooling	water and charge-air cooling circuits	| Cooling system | water and charge-air cooling circuits
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	cyl	6 in-line	| Cylinder configuration | 6 in-line
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	disp	29.96	| Total displacement (l) | 29.96
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	elecv	24	| Electrical system (V) | 24
+fact-dong-co	engine:S6R2PTA	mitsubishi-engines n1007	engType	4-stroke, diesel	| Engine type | 4-stroke, diesel
+fact-dong-co	engine:4008TAG	perkins n1051	asp	Turbocharged and air to air charge cooled	| Aspiration | Turbocharged and air to air charge cooled
+fact-dong-co	engine:4008TAG	perkins n1051	bore	160 x 190 mm	| Bore and stroke | 160 x 190 mm | 6.3 x 7.5 in
+fact-dong-co	engine:4008TAG	perkins n1051	compr	13.6:1	| Compression ratio | 13.6:1
+fact-dong-co	engine:4008TAG	perkins n1051	cooling	Water-cooled	| Cooling system | Water-cooled
+fact-dong-co	engine:4008TAG	perkins n1051	disp	30.561 litres	| Displacement | 30.561 litres | 1865 in3
+fact-dong-co	engine:4008TAG	perkins n1051	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:4008TAG	perkins n1051	oil	153 litres	| Total lubricating capacity | 153 litres | 40.4 US gal
+fact-dong-co	engine:2506AE15TAG4	perkins n1052	bore	137 x 171 mm	| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in
+fact-dong-co	engine:2506AE15TAG4	perkins n1052	compr	16:1	| Compression ratio | 16:1
+fact-dong-co	engine:2506AE15TAG4	perkins n1052	cooling	Water-cooled	| Cooling system | Water-cooled
+fact-dong-co	engine:2506AE15TAG4	perkins n1052	disp	15.2 litres	| Displacement | 15.2 litres | 927 in3
+fact-dong-co	engine:2506AE15TAG4	perkins n1052	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:2506AE15TAG4	perkins n1052	oil	62 litres	| Total lubricating capacity | 62 litres | 16.4 US gal
+fact-dong-co	engine:1706JE93TAG2	perkins n1053	asp	Turbocharged aftercooled	| Aspiration | Turbocharged aftercooled
+fact-dong-co	engine:1706JE93TAG2	perkins n1053	bore	115 x 149 (4.5 x 5.9)	| Bore and stroke, mm (in) | 115 x 149 (4.5 x 5.9)
+fact-dong-co	engine:1706JE93TAG2	perkins n1053	compr	17.0:1	| Compression ratio | 17.0:1
+fact-dong-co	engine:1706JE93TAG2	perkins n1053	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:1706JE93TAG2	perkins n1053	emission	EU Stage V/U.S. EPA Tier 4 Final	| Emissions | EU Stage V/U.S. EPA Tier 4 Final
+fact-dong-co	engine:1706JE93TAG2	perkins n1053	oil	26-30 (6.9-7.9)	| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)
+fact-dong-co	engine:1706JE93TAG1	perkins n1054	asp	Turbocharged aftercooled	| Aspiration | Turbocharged aftercooled
+fact-dong-co	engine:1706JE93TAG1	perkins n1054	bore	115 x 149 (4.5 x 5.9)	| Bore and stroke, mm (in) | 115 x 149 (4.5 x 5.9)
+fact-dong-co	engine:1706JE93TAG1	perkins n1054	compr	17.0:1	| Compression ratio | 17.0:1
+fact-dong-co	engine:1706JE93TAG1	perkins n1054	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:1706JE93TAG1	perkins n1054	emission	EU Stage V/U.S. EPA Tier 4 Final	| Emissions | EU Stage V/U.S. EPA Tier 4 Final
+fact-dong-co	engine:1706JE93TAG1	perkins n1054	oil	26-30 (6.9-7.9)	| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)
+fact-dong-co	engine:2806DE18TAG1A	perkins n1055	bore	145 x 183 mm	| Bore and stroke | 145 x 183 mm | 5.7 x 7.2 in
+fact-dong-co	engine:2806DE18TAG1A	perkins n1055	compr	18.0:1	| Compression ratio | 18.0:1
+fact-dong-co	engine:2806DE18TAG1A	perkins n1055	cooling	Water-cooled	| Cooling system | Water-cooled
+fact-dong-co	engine:2806DE18TAG1A	perkins n1055	disp	18.1 litres	| Displacement | 18.1 litres | 1104 in3
+fact-dong-co	engine:2806DE18TAG1A	perkins n1055	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:2806DE18TAG1A	perkins n1055	oil	67 litres	| Total lubricating capacity | 67 litres | 17.7 US gal
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	asp	Turbocharged and air-to-air charge cooled	| Aspiration | Turbocharged and air-to-air charge cooled
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	bore	137 x 171 mm	| Bore and stroke | 137 x 171 mm | 5.4 x 6.7 in
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	compr	16:1	| Compression ratio | 16:1
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	cooling	Water-cooled	| Cooling system | Water-cooled
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	disp	15.2 litres	| Displacement | 15.2 litres | 927 in3
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:2506AE15TAG3	perkins n1056	oil	62 litres	| Total lubricating capacity | 62 litres | 16.4 US gal
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	asp	Series turbocharged aftercooled	| Aspiration | Series turbocharged aftercooled
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	bore	105 x 135 mm	| Bore and stroke | 105 x 135 mm | 4.13 x 5.3 in
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	compr	16.5:1	| Compression ratio | 16.5:1
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	disp	7.01 litres	| Displacement | 7.01 litres | 427.7 in3
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:1206FE70TTAG3	perkins n1058	oil	13-16 litres	| Total lubricating capacity | 13-16 litres | 3.4-4.2 US gal
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	asp	Series turbocharged aftercooled	| Aspiration | Series turbocharged aftercooled
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	bore	105 x 135 mm	| Bore and stroke | 105 x 135 mm | 4.13 x 5.3 in
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	compr	16.5:1	| Compression ratio | 16.5:1
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	disp	7.01 litres	| Displacement | 7.01 litres | 427.7 in3
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:1206FE70TTAG4	perkins n1059	oil	13-16 litres	| Total lubricating capacity | 13-16 litres | 3.4-4.2 US gal
+fact-dong-co	engine:5008AE30TAG2	perkins n1060	bore	160 x 190 (6.3 x 7.5)	| Bore and stroke, mm (in) | 160 x 190 (6.3 x 7.5)
+fact-dong-co	engine:5008AE30TAG2	perkins n1060	compr	13.8:1	| Compression ratio | 13.8:1
+fact-dong-co	engine:5008AE30TAG2	perkins n1060	oil	153 (40)	| Total lubricating oil capacity, litres (US | gal) | 153 (40)
+fact-dong-co	engine:2806FE18TAG1	perkins n1062	bore	145 x 183 mm	| Bore and stroke | 145 x 183 mm | 5.7 x 7.2 in
+fact-dong-co	engine:2806FE18TAG1	perkins n1062	compr	16:1	| Compression ratio | 16:1
+fact-dong-co	engine:2806FE18TAG1	perkins n1062	cooling	Water-cooled	| Cooling system | Water-cooled
+fact-dong-co	engine:2806FE18TAG1	perkins n1062	disp	18.1 litres	| Displacement | 18.1 litres | 1106 in3
+fact-dong-co	engine:2806FE18TAG1	perkins n1062	engType	4 stroke	| Cycle | 4 stroke
+fact-dong-co	engine:2806FE18TAG1	perkins n1062	oil	74 litres	| Total lubricating capacity | 74 litres | 19.5 US gal
+fact-dong-co	engine:904JE36TAG3	perkins n1063	asp	Turbocharged aftercooled	| Aspiration | Turbocharged aftercooled
+fact-dong-co	engine:904JE36TAG3	perkins n1063	bore	98 x 120 (3.9 x 4.7)	| Bore and stroke, mm (in) | 98 x 120 (3.9 x 4.7)
+fact-dong-co	engine:904JE36TAG3	perkins n1063	compr	17:1	| Compression ratio | 17:1
+fact-dong-co	engine:904JE36TAG3	perkins n1063	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:904JE36TAG3	perkins n1063	cyl	4	| Cylinders | 4
+fact-dong-co	engine:904JE36TAG3	perkins n1063	emission	EU Stage V	| Emissions | EU Stage V
+fact-dong-co	engine:904JE36TAG3	perkins n1063	oil	10.7 (2.8)	| Total lubricating oil capacity, litres (US | gal) | 10.7 (2.8)
+fact-dong-co	engine:5012ACE46TAG1	perkins n1064	asp	Turbocharged and air-to-air chargecooled	| Aspiration | Turbocharged and air-to-air chargecooled
+fact-dong-co	engine:5012ACE46TAG1	perkins n1064	compr	13.8:1	| Compression ratio | 13.8:1
+fact-dong-co	engine:5012ACE46TAG1	perkins n1064	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:5012ACE46TAG1	perkins n1064	emission	Equivalent to U.S. EPA Tier 2	| Emissions | Equivalent to U.S. EPA Tier 2
+fact-dong-co	engine:5012ACE46TAG1	perkins n1064	oil	157.5 (41.60)	| Total lubricating oil capacity, litres (US | gal) | 157.5 (41.60)
+fact-dong-co	engine:5012ACE46TAG2	perkins n1064	asp	Turbocharged and air-to-air chargecooled	| Aspiration | Turbocharged and air-to-air chargecooled
+fact-dong-co	engine:5012ACE46TAG2	perkins n1064	compr	13.8:1	| Compression ratio | 13.8:1
+fact-dong-co	engine:5012ACE46TAG2	perkins n1064	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:5012ACE46TAG2	perkins n1064	emission	Equivalent to U.S. EPA Tier 2	| Emissions | Equivalent to U.S. EPA Tier 2
+fact-dong-co	engine:5012ACE46TAG2	perkins n1064	oil	157.5 (41.60)	| Total lubricating oil capacity, litres (US | gal) | 157.5 (41.60)
+fact-dong-co	engine:5012ACE46TAG3	perkins n1064	asp	Turbocharged and air-to-air chargecooled	| Aspiration | Turbocharged and air-to-air chargecooled
+fact-dong-co	engine:5012ACE46TAG3	perkins n1064	compr	13.8:1	| Compression ratio | 13.8:1
+fact-dong-co	engine:5012ACE46TAG3	perkins n1064	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:5012ACE46TAG3	perkins n1064	emission	Equivalent to U.S. EPA Tier 2	| Emissions | Equivalent to U.S. EPA Tier 2
+fact-dong-co	engine:5012ACE46TAG3	perkins n1064	oil	157.5 (41.60)	| Total lubricating oil capacity, litres (US | gal) | 157.5 (41.60)
+fact-dong-co	engine:5012ACE46TAG4	perkins n1064	asp	Turbocharged and air-to-air chargecooled	| Aspiration | Turbocharged and air-to-air chargecooled
+fact-dong-co	engine:5012ACE46TAG4	perkins n1064	compr	13.8:1	| Compression ratio | 13.8:1
+fact-dong-co	engine:5012ACE46TAG4	perkins n1064	cooling	Liquid	| Cooling system | Liquid
+fact-dong-co	engine:5012ACE46TAG4	perkins n1064	emission	Equivalent to U.S. EPA Tier 2	| Emissions | Equivalent to U.S. EPA Tier 2
+fact-dong-co	engine:5012ACE46TAG4	perkins n1064	oil	157.5 (41.60)	| Total lubricating oil capacity, litres (US | gal) | 157.5 (41.60)
+truong-bdk	DSE8710	deep-sea-electronics n1063	auto_start_stop	true	| Synchronising Auto Start Control | the LCD screen (multiple language
+truong-bdk	DSE8710	deep-sea-electronics n1063	can	true	| CAN, MPU and Frequency speed | DSE8xxx series. Contact DSE for | 3.5 Hz to 75 Hz
+truong-bdk	DSE8710	deep-sea-electronics n1063	can	true	| • Comprehensive synchronising & | • | Tier 4 CAN engine support
+truong-bdk	DSE8710	deep-sea-electronics n1063	data_logging	true	| Data logging and trending | containing DSE55xx, DSE75xx and
+truong-bdk	DSE8710	deep-sea-electronics n1063	dead_bus	true	| condition. | • Dead bus sensing | BS EN 60068-2-78
+truong-bdk	DSE8710	deep-sea-electronics n1063	dead_bus	true	| • Dead bus synchronising | Three shocks in each of three major axes
+truong-bdk	DSE8710	deep-sea-electronics n1063	ethernet	true	| ETHERNET | +
+truong-bdk	DSE8710	deep-sea-electronics n1063	ethernet	true	| Front panel editing with PIN | • Ethernet communication, provides
+truong-bdk	DSE8710	deep-sea-electronics n1063	event_log	250	| • MODBUS RTU & TCP support | • | Configurable event log (250)
+truong-bdk	DSE8710	deep-sea-electronics n1063	front_ip	"IP65"	| Five key menu navigation | • IP65 rating (with supplied gasket)
+truong-bdk	DSE8710	deep-sea-electronics n1063	languages	"Configurable display languages"	| Configurable display languages | • Increased input and output
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_demand	true	| • Generator load demand | 5 Hz to 8 Hz at +/-7.5 mm, 8 Hz to 500 Hz at
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	OF LOAD SHARE APPLICATIONS
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| KEY LOAD SHARE FEATURES: | including Electrical Business Equipment
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| LOAD SHARE CONTROL MODULE | BS EN 61000-6-2
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| LOAD SHARE CONTROL MODULE | DC SUPPLY
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| loadsharing capabilities | •
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| multi-generator loadshare system, | and audible sounder.
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| of demanding load share | BS EN 60529
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| • Compatible in load share systems | 15 V to 333 V AC (L-N)
+truong-bdk	DSE8710	deep-sea-electronics n1063	load_sharing	true	| • kW and kV Ar load sharing | BS EN 60068-2-27
+truong-bdk	DSE8710	deep-sea-electronics n1063	modbus_rtu	true	| • MODBUS RTU & TCP support | • | Configurable event log (250)
+truong-bdk	DSE8710	deep-sea-electronics n1063	plc	true	| LED and LCD alarm indication | programmable logic control (PLC)
+truong-bdk	DSE8710	deep-sea-electronics n1063	plc	true	| Multiple date and time run | • Advanced Internal PLC editor allows
+truong-bdk	DSE8710	deep-sea-electronics n1063	plc	true	| • Advanced integral PLC editor | •
+truong-bdk	DSE8710	deep-sea-electronics n1063	prot_earth_fault	true	| • Independent earth fault protection | alarms
+truong-bdk	DSE8710	deep-sea-electronics n1063	prot_reverse_power	true	| • Reverse power (kW & kV Ar) | •
+truong-bdk	DSE8710	deep-sea-electronics n1063	remote_monitoring	true	| • Remote SCADA monitoring via | •
+truong-bdk	DSE8710	deep-sea-electronics n1063	rs232	true	| DSENET® | RS232
+truong-bdk	DSE8710	deep-sea-electronics n1063	rs232	true	| • User configurable RS232, RS485 | •
+truong-bdk	DSE8710	deep-sea-electronics n1063	rs485	true	| • User configurable RS232, RS485 | •
+truong-bdk	DSE8710	deep-sea-electronics n1063	scheduler	true	| • 11 Configurable inputs | scheduler
+truong-bdk	DSE8710	deep-sea-electronics n1063	synchronising	true	| REAR MOUNTED SYNCHRONISING | AUTO
+truong-bdk	DSE8710	deep-sea-electronics n1063	synchronising	true	| Synchronising Auto Start Control | the LCD screen (multiple language
+truong-bdk	DSE8710	deep-sea-electronics n1063	synchronising	true	| designed to synchronise up to 32 | • Manual voltage/frequency | BS EN 60068-2-2
+truong-bdk	DSE8710	deep-sea-electronics n1063	synchronising	true	| • Comprehensive synchronising & | • | Tier 4 CAN engine support
+truong-bdk	DSE8710	deep-sea-electronics n1063	synchronising	true	| • Dead bus synchronising | Three shocks in each of three major axes
+truong-bdk	DSE8710	deep-sea-electronics n1063	usb	true	| AND | USB | USB
+truong-bdk	DSE8710	deep-sea-electronics n1063	usb	true	| protection | via USB
+truong-bdk	DSE8760	deep-sea-electronics n1064	data_logging	true	| • Data logging and trending | monitoring.
+truong-bdk	DSE8760	deep-sea-electronics n1064	ethernet	true	| ETHERNET | +
+truong-bdk	DSE8760	deep-sea-electronics n1064	ethernet	true	| supply or run generators in | RS485 & Ethernet for remote PC
+truong-bdk	DSE8760	deep-sea-electronics n1064	event_log	250	| and loadsharing capabilities | • | Configurable event log (250)
+truong-bdk	DSE8760	deep-sea-electronics n1064	front_ip	"IP65"	| • Mains (utility) power monitoring | • | Configurable outputs (8) | • IP65 rating (with supplied gasket) | -30 oC to +70 oC
+truong-bdk	DSE8760	deep-sea-electronics n1064	languages	"Multiple display languages"	| Multiple display languages | • Can be integrated into building | 2 A DC at supply voltage
+truong-bdk	DSE8760	deep-sea-electronics n1064	languages	"multiple languages"	| Designedtosynchronise single or | (multiple languages available), by | Ab/Ae Cold Test -30 oC
+truong-bdk	DSE8760	deep-sea-electronics n1064	load_demand	true	| • Generator load demand | BS EN 60068-2-27
+truong-bdk	DSE8760	deep-sea-electronics n1064	load_sharing	true	| KEY LOAD SHARE FEATURES | 2 GN
+truong-bdk	DSE8760	deep-sea-electronics n1064	load_sharing	true	| and loadsharing capabilities | • | Configurable event log (250)
+truong-bdk	DSE8760	deep-sea-electronics n1064	load_sharing	true	| load share applications. | Ten sweeps in each of three major axes
+truong-bdk	DSE8760	deep-sea-electronics n1064	load_sharing	true	| • kW & kV Ar load sharing | control panel with the supplied sealing gasket.
+truong-bdk	DSE8760	deep-sea-electronics n1064	mains_failure	true	| • Mains (utility) failure detection | • | Configurable inputs (11)
+truong-bdk	DSE8760	deep-sea-electronics n1064	plc	true	| Front panel editing with PIN | programmable logic control (PLC)
+truong-bdk	DSE8760	deep-sea-electronics n1064	plc	true	| • Advanced Internal PLC editor allows | -40 oC to +85 oC
+truong-bdk	DSE8760	deep-sea-electronics n1064	prot_mains_decoupling	true	| • R.O.C.O.F. and vector shift | Hours
+truong-bdk	DSE8760	deep-sea-electronics n1064	rs232	true	| DSENET® | RS232
+truong-bdk	DSE8760	deep-sea-electronics n1064	rs232	true	| over from mains (utility) to generator | are also available via RS232, | 5 Hz to 8 Hz at +/-7.5 mm, 8 Hz to 500 Hz at
+truong-bdk	DSE8760	deep-sea-electronics n1064	rs232	true	| • User configurable RS232, | KEY BENEFITS
+truong-bdk	DSE8760	deep-sea-electronics n1064	rs485	true	| supply or run generators in | RS485 & Ethernet for remote PC
+truong-bdk	DSE8760	deep-sea-electronics n1064	scheduler	true	| Multiple entry scheduler | ingress
+truong-bdk	DSE8760	deep-sea-electronics n1064	synchronising	true	REAR MOUNTED SYNCHRONISING AUTO TRANSFER
+truong-bdk	DSE8760	deep-sea-electronics n1064	synchronising	true	| REAR MOUNTED SYNCHRONISING AUTO | DC SUPPLY
+truong-bdk	DSE8760	deep-sea-electronics n1064	synchronising	true	| synchronisation with the mains | control and monitoring, and | (WITH DSE8x10) :
+truong-bdk	DSE8760	deep-sea-electronics n1064	synchronising	true	| • Comprehensive synchronising | •
+truong-bdk	DSE8760	deep-sea-electronics n1064	usb	true	USB connectivity
+truong-bdk	DSE8760	deep-sea-electronics n1064	usb	true	| AND | USB | USB
+truong-bdk	DSE8810	deep-sea-electronics n1065	auto_start_stop	true	| COLOUR AUTO START LOAD SHARE MODULE | BS EN 61000-6-2
+truong-bdk	DSE8810	deep-sea-electronics n1065	auto_start_stop	true	| COLOUR AUTO START LOAD SHARE MODULE | DC SUPPLY
+truong-bdk	DSE8810	deep-sea-electronics n1065	can	true	| • CAN and Magnetic Pick-up/Alt. | 9.6” x 7.2” x 2”
+truong-bdk	DSE8810	deep-sea-electronics n1065	data_logging	true	| • Data logging & trending | Fully isolated
+truong-bdk	DSE8810	deep-sea-electronics n1065	dead_bus	true	| the LCD screen (multiple language | • Dead bus sensing | 48 Hours
+truong-bdk	DSE8810	deep-sea-electronics n1065	ethernet	true	| • RS232, RS485 & Ethernet remote | A h, kV Ar h)
+truong-bdk	DSE8810	deep-sea-electronics n1065	event_log	250	| • Configurable event log (250) | •
+truong-bdk	DSE8810	deep-sea-electronics n1065	front_ip	"IP65"	| Fully configurable via DSE | • IP65 rating (with supplied gasket)
+truong-bdk	DSE8810	deep-sea-electronics n1065	languages	"Configurable display languages"	| • Configurable display languages | •
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_demand	true	| • Generator load demand | BS EN 60068-2-30
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	WIDE VARIETY OF LOAD SHARE APPLICATIONS
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| COLOUR AUTO START LOAD SHARE MODULE | BS EN 61000-6-2
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| COLOUR AUTO START LOAD SHARE MODULE | DC SUPPLY
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| fault conditions, automatically starting | KEY LOAD SHARE FEATURES:
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| loadshare module, designed to | Suite Software allows easy alteration
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| loadshare system of up to 32 | and alarms. With all communication
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| to facilitate easy maintenance. An | • kW and kV Ar load sharing | BS EN 60068-2-27
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| wide variety of demanding load share | Bb/Be Dry Heat +70 ºC
+truong-bdk	DSE8810	deep-sea-electronics n1065	load_sharing	true	| • Comprehensive loadshare | •
+truong-bdk	DSE8810	deep-sea-electronics n1065	modbus_rtu	true	| • Modbus RTU/TCP support | dummy load outputs)
+truong-bdk	DSE8810	deep-sea-electronics n1065	modbus_tcp	true	| • Modbus RTU/TCP support | dummy load outputs)
+truong-bdk	DSE8810	deep-sea-electronics n1065	plc	true	| Integral PLC editor | 245 mm x 184 mm x 50 mm
+truong-bdk	DSE8810	deep-sea-electronics n1065	plc	true	| • PLC editor allows user configurable | Fully isolated
+truong-bdk	DSE8810	deep-sea-electronics n1065	prot_earth_fault	true	| Independent Earth Fault trip | building management systems
+truong-bdk	DSE8810	deep-sea-electronics n1065	prot_mains_decoupling	true	| demand or fault condition. | • R.O.C.O.F. and vector shift
+truong-bdk	DSE8810	deep-sea-electronics n1065	prot_reverse_power	true	| Reverse power protection | • High number of inputs and outputs
+truong-bdk	DSE8810	deep-sea-electronics n1065	rs232	true	| • RS232, RS485 & Ethernet remote | A h, kV Ar h)
+truong-bdk	DSE8810	deep-sea-electronics n1065	rs485	true	| • RS232, RS485 & Ethernet remote | A h, kV Ar h)
+truong-bdk	DSE8810	deep-sea-electronics n1065	synchronising	true	| synchronise and work within a | of the operational sequences, timers
+truong-bdk	DSE8810	deep-sea-electronics n1065	usb	true	| USB connectivity | (BMS)
+truong-bdk	DSE8860	deep-sea-electronics n1061	data_logging	true	| Power monitoring (kW h, kV Ar, | • Data logging & trending
+truong-bdk	DSE8860	deep-sea-electronics n1061	ethernet	true	| ETHERNET | +
+truong-bdk	DSE8860	deep-sea-electronics n1061	ethernet	true	| Multiple date and time scheduler | • RS232, RS485 & Ethernet can be | -40 oC to +85 oC
+truong-bdk	DSE8860	deep-sea-electronics n1061	event_log	250	| inputs (2) | • | Configurable event log (250)
+truong-bdk	DSE8860	deep-sea-electronics n1061	languages	"Configurable display languages"	| • Configurable display languages | messaging
+truong-bdk	DSE8860	deep-sea-electronics n1061	languages	"multiple languages"	| (multiple languages available), by | • Volts and frequency matching. | BS EN 60529
+truong-bdk	DSE8860	deep-sea-electronics n1061	load_sharing	true	| KEY LOAD SHARE FEATURES: | 5Hz to 8Hz @ +/-7.5mm, 8Hz to 500Hz @ 2gn
+truong-bdk	DSE8860	deep-sea-electronics n1061	load_sharing	true	| load share applications. | BS EN 60068-2-6
+truong-bdk	DSE8860	deep-sea-electronics n1061	load_sharing	true	| • Comprehensive loadshare | •
+truong-bdk	DSE8860	deep-sea-electronics n1061	modbus_rtu	true	| • Modbus RTU/TCP support | •
+truong-bdk	DSE8860	deep-sea-electronics n1061	modbus_tcp	true	| • Modbus RTU/TCP support | •
+truong-bdk	DSE8860	deep-sea-electronics n1061	plc	true	Integral PLC editor
+truong-bdk	DSE8860	deep-sea-electronics n1061	plc	true	• PLC editor allows user
+truong-bdk	DSE8860	deep-sea-electronics n1061	prot_mains_decoupling	true	| • R.O.C.O.F. and vector shift | Cab Damp Heat Static 40oC @ 93% RH 48
+truong-bdk	DSE8860	deep-sea-electronics n1061	prot_reverse_power	true	| Reverse power protection | • Worldwide language support
+truong-bdk	DSE8860	deep-sea-electronics n1061	rs232	true	| DSENET® | RS232 AND
+truong-bdk	DSE8860	deep-sea-electronics n1061	rs232	true	| Multiple date and time scheduler | • RS232, RS485 & Ethernet can be | -40 oC to +85 oC
+truong-bdk	DSE8860	deep-sea-electronics n1061	rs232	true	| single or multi-mains controller with | are also available via RS232,
+truong-bdk	DSE8860	deep-sea-electronics n1061	rs485	true	| Multiple date and time scheduler | • RS232, RS485 & Ethernet can be | -40 oC to +85 oC
+truong-bdk	DSE8860	deep-sea-electronics n1061	scheduler	true	| Multiple date and time scheduler | • RS232, RS485 & Ethernet can be | -40 oC to +85 oC
+truong-bdk	DSE8860	deep-sea-electronics n1061	synchronising	true	| in synchronisation with the mains | • Manual voltage/frequency
+truong-bdk	DSE8860	deep-sea-electronics n1061	usb	true	| USB connectivity | monitoring
+truong-bdk	DSE8860	deep-sea-electronics n1061	usb	true	| USB | USB
+truong-bdk	DSE8920	deep-sea-electronics n1062	auto_start_stop	true	| Auto Start Control Module. When | to facilitate easy maintenance, and an
+truong-bdk	DSE8920	deep-sea-electronics n1062	auto_start_stop	true	| Auto Start | 0 V to 35 V
+truong-bdk	DSE8920	deep-sea-electronics n1062	can	true	| (800 x 480) | when using CAN
+truong-bdk	DSE8920	deep-sea-electronics n1062	can	true	| CAN, MPU and alternator frequency | • Advanced internal PLC editor
+truong-bdk	DSE8920	deep-sea-electronics n1062	can	true	| • 3 phase mains (utility) & generator | CAN engines, including tier 4F,
+truong-bdk	DSE8920	deep-sea-electronics n1062	can	true	| • Built in governor, AVR & CAN | outputs
+truong-bdk	DSE8920	deep-sea-electronics n1062	data_logging	true	| • Data logging & trending facility | •
+truong-bdk	DSE8920	deep-sea-electronics n1062	ethernet	true	| USB, RS485 & Ethernet | •
+truong-bdk	DSE8920	deep-sea-electronics n1062	ethernet	true	| optically bonded synchronising | also available via RS485 and Ethernet
+truong-bdk	DSE8920	deep-sea-electronics n1062	ethernet	true	| • Ethernet communication, provides | DIGITAL INPUTS A TO L
+truong-bdk	DSE8920	deep-sea-electronics n1062	front_ip	"IP65"	| • Mains (Utility) decoupling protection | • | 12 configurable digital inputs | • IP65 rating (with supplied gasket) | 4 mA to 20 mA sensor
+truong-bdk	DSE8920	deep-sea-electronics n1062	languages	"Multiple display languages"	| • Multiple display languages | control
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| 7” Colour Load Share & Synchronising | CONTINUOUS VOLTAGE RATING
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| 7” Colour Load Share | &
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| KEY LOAD SHARE FEATURES: | BS EN 60950
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| Load Sharing Control | VOLTAGE RANGE
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| load share functionality. | features are included.
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| load sharing capabilities | • | 2 configurable volt-free relay
+truong-bdk	DSE8920	deep-sea-electronics n1062	load_sharing	true	| • kW and kvar load sharing | BS EN 60068-2-30
+truong-bdk	DSE8920	deep-sea-electronics n1062	mains_failure	true	| Auto Mains (Utility) Failure Control | for remote PC control and monitoring
+truong-bdk	DSE8920	deep-sea-electronics n1062	mains_failure	true	| • Mains (Utility) failure detection | • | Configurable 5 stage dummy load
+truong-bdk	DSE8920	deep-sea-electronics n1062	plc	true	| CAN, MPU and alternator frequency | • Advanced internal PLC editor
+truong-bdk	DSE8920	deep-sea-electronics n1062	plc	true	| • Drag & drop advanced PLC editor | communication ports
+truong-bdk	DSE8920	deep-sea-electronics n1062	prot_earth_fault	true	| Independent earth fault protection | KEY BENEFITS
+truong-bdk	DSE8920	deep-sea-electronics n1062	prot_mains_decoupling	true	| • RoCoF and vector shift protection | speed sensing in one variant
+truong-bdk	DSE8920	deep-sea-electronics n1062	prot_mains_decoupling	true	| • RoCoF and vector shift | Bb/Be Dry Heat +70
+truong-bdk	DSE8920	deep-sea-electronics n1062	prot_overcurrent	true	| • Over current protection | MAXIMUM PANEL THICKNESS
+truong-bdk	DSE8920	deep-sea-electronics n1062	prot_reverse_power	true	| • Reverse power alarms | 11.1” x 5.4”
+truong-bdk	DSE8920	deep-sea-electronics n1062	rs485	true	| USB, RS485 & Ethernet | •
+truong-bdk	DSE8920	deep-sea-electronics n1062	rs485	true	| optically bonded synchronising | also available via RS485 and Ethernet
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| 7” Colour Load Share & Synchronising | CONTINUOUS VOLTAGE RATING
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| Designed to synchronise a single | Designed to offer increased built
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| Module suitable for paralleling single | and integration into building
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| Synchronising and | GENERATOR & MAINS (UTILITY)
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| Synchronising | ELECTRO MAGNETIC COMPATIBILITY
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| generator in synchronisation with the | available. | 48 Hours
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| optically bonded synchronising | also available via RS485 and Ethernet
+truong-bdk	DSE8920	deep-sea-electronics n1062	synchronising	true	| • Comprehensive synchronising & | • | 8 configurable DC outputs
+truong-bdk	DSE8920	deep-sea-electronics n1062	usb	true	| USB, RS485 & Ethernet | •
+ban-chuan	controller-DSE8710	auto_start_stop	+	true	raw='| Synchronising Auto Start Control | the LCD screen (multiple language' src={'n': 1063, 'row': 15, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	can	+	true	raw='| CAN, MPU and Frequency speed | DSE8xxx series. Contact DSE for | 3.5 Hz to 75 Hz' src={'n': 1063, 'row': 133, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	data_logging	+	true	raw='| Data logging and trending | containing DSE55xx, DSE75xx and' src={'n': 1063, 'row': 130, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	dead_bus	+	true	raw='| condition. | • Dead bus sensing | BS EN 60068-2-78' src={'n': 1063, 'row': 39, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	ethernet	+	true	raw='| ETHERNET | +' src={'n': 1063, 'row': 75, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	event_log	+	250	raw='| • MODBUS RTU & TCP support | • | Configurable event log (250)' src={'n': 1063, 'row': 185, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	front_ip	+	"IP65"	raw='| Five key menu navigation | • IP65 rating (with supplied gasket)' src={'n': 1063, 'row': 161, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	languages	+	"Configurable display languages"	raw='| Configurable display languages | • Increased input and output' src={'n': 1063, 'row': 154, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	load_demand	+	true	raw='| • Generator load demand | 5 Hz to 8 Hz at +/-7.5 mm, 8 Hz to 500 Hz at' src={'n': 1063, 'row': 29, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	load_sharing	+	true	raw='| LOAD SHARE CONTROL MODULE | BS EN 61000-6-2' src={'n': 1063, 'row': 4, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	modbus_rtu	+	true	raw='| • MODBUS RTU & TCP support | • | Configurable event log (250)' src={'n': 1063, 'row': 185, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	plc	+	true	raw='| LED and LCD alarm indication | programmable logic control (PLC)' src={'n': 1063, 'row': 151, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	prot_earth_fault	+	true	raw='| • Independent earth fault protection | alarms' src={'n': 1063, 'row': 165, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	prot_reverse_power	+	true	raw='| • Reverse power (kW & kV Ar) | •' src={'n': 1063, 'row': 158, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	remote_monitoring	+	true	raw='| • Remote SCADA monitoring via | •' src={'n': 1063, 'row': 182, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	rs232	+	true	raw='| DSENET® | RS232' src={'n': 1063, 'row': 65, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	rs485	+	true	raw='| • User configurable RS232, RS485 | •' src={'n': 1063, 'row': 178, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	scheduler	+	true	raw='| • 11 Configurable inputs | scheduler' src={'n': 1063, 'row': 170, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	synchronising	+	true	raw='| REAR MOUNTED SYNCHRONISING | AUTO' src={'n': 1063, 'row': 2, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8710	usb	+	true	raw='| AND | USB | USB' src={'n': 1063, 'row': 66, 'supplierId': 'deep-sea-electronics', 'table': 50} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	data_logging	+	true	raw='| • Data logging and trending | monitoring.' src={'n': 1064, 'row': 162, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	ethernet	+	true	raw='| supply or run generators in | RS485 & Ethernet for remote PC' src={'n': 1064, 'row': 31, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	event_log	+	250	raw='| and loadsharing capabilities | • | Configurable event log (250)' src={'n': 1064, 'row': 136, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	front_ip	+	"IP65"	raw='| • Mains (utility) power monitoring | • | Configurable outputs (8) | • IP65 rating (with supplied gasket) | -30 oC to +70 oC' src={'n': 1064, 'row': 130, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	languages	+	"Multiple display languages"	raw='| Multiple display languages | • Can be integrated into building | 2 A DC at supply voltage' src={'n': 1064, 'row': 117, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	languages	+	"multiple languages"	raw='| Designedtosynchronise single or | (multiple languages available), by | Ab/Ae Cold Test -30 oC' src={'n': 1064, 'row': 20, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	load_demand	+	true	raw='| • Generator load demand | BS EN 60068-2-27' src={'n': 1064, 'row': 47, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	load_sharing	+	true	raw='| load share applications. | Ten sweeps in each of three major axes' src={'n': 1064, 'row': 29, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	mains_failure	+	true	raw='| • Mains (utility) failure detection | • | Configurable inputs (11)' src={'n': 1064, 'row': 128, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	plc	+	true	raw='| Front panel editing with PIN | programmable logic control (PLC)' src={'n': 1064, 'row': 122, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	prot_mains_decoupling	+	true	raw='| • R.O.C.O.F. and vector shift | Hours' src={'n': 1064, 'row': 43, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	rs232	+	true	raw='| over from mains (utility) to generator | are also available via RS232, | 5 Hz to 8 Hz at +/-7.5 mm, 8 Hz to 500 Hz at' src={'n': 1064, 'row': 30, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	rs485	+	true	raw='| supply or run generators in | RS485 & Ethernet for remote PC' src={'n': 1064, 'row': 31, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	scheduler	+	true	raw='| Multiple entry scheduler | ingress' src={'n': 1064, 'row': 134, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	synchronising	+	true	raw='REAR MOUNTED SYNCHRONISING AUTO TRANSFER' src={'n': 1064, 'row': 2, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8760	usb	+	true	raw='| AND | USB | USB' src={'n': 1064, 'row': 70, 'supplierId': 'deep-sea-electronics', 'table': 51} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	auto_start_stop	+	true	raw='| COLOUR AUTO START LOAD SHARE MODULE | DC SUPPLY' src={'n': 1065, 'row': 2, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	can	+	true	raw='| • CAN and Magnetic Pick-up/Alt. | 9.6” x 7.2” x 2”' src={'n': 1065, 'row': 85, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	data_logging	+	true	raw='| • Data logging & trending | Fully isolated' src={'n': 1065, 'row': 49, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	dead_bus	+	true	raw='| the LCD screen (multiple language | • Dead bus sensing | 48 Hours' src={'n': 1065, 'row': 127, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	ethernet	+	true	raw='| • RS232, RS485 & Ethernet remote | A h, kV Ar h)' src={'n': 1065, 'row': 48, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	event_log	+	250	raw='| • Configurable event log (250) | •' src={'n': 1065, 'row': 81, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	front_ip	+	"IP65"	raw='| Fully configurable via DSE | • IP65 rating (with supplied gasket)' src={'n': 1065, 'row': 65, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	languages	+	"Configurable display languages"	raw='| • Configurable display languages | •' src={'n': 1065, 'row': 57, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	load_demand	+	true	raw='| • Generator load demand | BS EN 60068-2-30' src={'n': 1065, 'row': 125, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	load_sharing	+	true	raw='| COLOUR AUTO START LOAD SHARE MODULE | DC SUPPLY' src={'n': 1065, 'row': 2, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	modbus_rtu	+	true	raw='| • Modbus RTU/TCP support | dummy load outputs)' src={'n': 1065, 'row': 53, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	modbus_tcp	+	true	raw='| • Modbus RTU/TCP support | dummy load outputs)' src={'n': 1065, 'row': 53, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	plc	+	true	raw='| • PLC editor allows user configurable | Fully isolated' src={'n': 1065, 'row': 71, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	prot_earth_fault	+	true	raw='| Independent Earth Fault trip | building management systems' src={'n': 1065, 'row': 58, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	prot_mains_decoupling	+	true	raw='| demand or fault condition. | • R.O.C.O.F. and vector shift' src={'n': 1065, 'row': 123, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	prot_reverse_power	+	true	raw='| Reverse power protection | • High number of inputs and outputs' src={'n': 1065, 'row': 44, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	rs232	+	true	raw='| • RS232, RS485 & Ethernet remote | A h, kV Ar h)' src={'n': 1065, 'row': 48, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	rs485	+	true	raw='| • RS232, RS485 & Ethernet remote | A h, kV Ar h)' src={'n': 1065, 'row': 48, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	synchronising	+	true	raw='| synchronise and work within a | of the operational sequences, timers' src={'n': 1065, 'row': 110, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8810	usb	+	true	raw='| USB connectivity | (BMS)' src={'n': 1065, 'row': 61, 'supplierId': 'deep-sea-electronics', 'table': 52} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	data_logging	+	true	raw='| Power monitoring (kW h, kV Ar, | • Data logging & trending' src={'n': 1061, 'row': 131, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	ethernet	+	true	raw='| ETHERNET | +' src={'n': 1061, 'row': 68, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	event_log	+	250	raw='| inputs (2) | • | Configurable event log (250)' src={'n': 1061, 'row': 122, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	languages	+	"Configurable display languages"	raw='| • Configurable display languages | messaging' src={'n': 1061, 'row': 149, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	languages	+	"multiple languages"	raw='| (multiple languages available), by | • Volts and frequency matching. | BS EN 60529' src={'n': 1061, 'row': 49, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	load_sharing	+	true	raw='| load share applications. | BS EN 60068-2-6' src={'n': 1061, 'row': 22, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	modbus_rtu	+	true	raw='| • Modbus RTU/TCP support | •' src={'n': 1061, 'row': 147, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	modbus_tcp	+	true	raw='| • Modbus RTU/TCP support | •' src={'n': 1061, 'row': 147, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	plc	+	true	raw='• PLC editor allows user' src={'n': 1061, 'row': 150, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	prot_mains_decoupling	+	true	raw='| • R.O.C.O.F. and vector shift | Cab Damp Heat Static 40oC @ 93% RH 48' src={'n': 1061, 'row': 35, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	prot_reverse_power	+	true	raw='| Reverse power protection | • Worldwide language support' src={'n': 1061, 'row': 129, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	rs232	+	true	raw='| single or multi-mains controller with | are also available via RS232,' src={'n': 1061, 'row': 16, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	rs485	+	true	raw='| Multiple date and time scheduler | • RS232, RS485 & Ethernet can be | -40 oC to +85 oC' src={'n': 1061, 'row': 121, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	scheduler	+	true	raw='| Multiple date and time scheduler | • RS232, RS485 & Ethernet can be | -40 oC to +85 oC' src={'n': 1061, 'row': 121, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	synchronising	+	true	raw='| in synchronisation with the mains | • Manual voltage/frequency' src={'n': 1061, 'row': 31, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8860	usb	+	true	raw='| USB | USB' src={'n': 1061, 'row': 62, 'supplierId': 'deep-sea-electronics', 'table': 48} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	auto_start_stop	+	true	raw='| Auto Start | 0 V to 35 V' src={'n': 1062, 'row': 17, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	can	+	true	raw='| (800 x 480) | when using CAN' src={'n': 1062, 'row': 32, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	data_logging	+	true	raw='| • Data logging & trending facility | •' src={'n': 1062, 'row': 73, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	ethernet	+	true	raw='| • Ethernet communication, provides | DIGITAL INPUTS A TO L' src={'n': 1062, 'row': 37, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	front_ip	+	"IP65"	raw='| • Mains (Utility) decoupling protection | • | 12 configurable digital inputs | • IP65 rating (with supplied gasket) | 4 mA to 20 mA sensor' src={'n': 1062, 'row': 48, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	languages	+	"Multiple display languages"	raw='| • Multiple display languages | control' src={'n': 1062, 'row': 64, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	load_sharing	+	true	raw='| 7” Colour Load Share & Synchronising | CONTINUOUS VOLTAGE RATING' src={'n': 1062, 'row': 3, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	mains_failure	+	true	raw='| • Mains (Utility) failure detection | • | Configurable 5 stage dummy load' src={'n': 1062, 'row': 50, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	plc	+	true	raw='| CAN, MPU and alternator frequency | • Advanced internal PLC editor' src={'n': 1062, 'row': 55, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	prot_earth_fault	+	true	raw='| Independent earth fault protection | KEY BENEFITS' src={'n': 1062, 'row': 26, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	prot_mains_decoupling	+	true	raw='| • RoCoF and vector shift protection | speed sensing in one variant' src={'n': 1062, 'row': 57, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	prot_overcurrent	+	true	raw='| • Over current protection | MAXIMUM PANEL THICKNESS' src={'n': 1062, 'row': 100, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	prot_reverse_power	+	true	raw='| • Reverse power alarms | 11.1” x 5.4”' src={'n': 1062, 'row': 99, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	rs485	+	true	raw='| USB, RS485\u2008& Ethernet | •' src={'n': 1062, 'row': 82, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	synchronising	+	true	raw='| 7” Colour Load Share & Synchronising | CONTINUOUS VOLTAGE RATING' src={'n': 1062, 'row': 3, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	controller-DSE8920	usb	+	true	raw='| USB, RS485\u2008& Ethernet | •' src={'n': 1062, 'row': 82, 'supplierId': 'deep-sea-electronics', 'table': 49} ids=['deep-sea-electronics'] maker=True
+ban-chuan	engine-1206FE70TTAG3	aspiration	+	"Series turbocharged aftercooled"	raw='Series turbocharged aftercooled' src={'n': 1058, 'row': 3, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG3	bore_stroke	+	"105 × 135"	raw='105 x 135 mm' src={'n': 1058, 'row': 1, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG3	compression	+	16.5	raw='16.5:1' src={'n': 1058, 'row': 5, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG3	cooling	+	"Liquid"	raw='Liquid' src={'n': 1058, 'row': 7, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG3	displacement	+	7.01	raw='7.01 litres' src={'n': 1058, 'row': 2, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG3	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1058, 'row': 4, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG3	oil_capacity	+	"13-16 litres"	raw='13-16 litres' src={'n': 1058, 'row': 6, 'supplierId': 'perkins', 'table': 206} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	aspiration	+	"Series turbocharged aftercooled"	raw='Series turbocharged aftercooled' src={'n': 1059, 'row': 3, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	bore_stroke	+	"105 × 135"	raw='105 x 135 mm' src={'n': 1059, 'row': 1, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	compression	+	16.5	raw='16.5:1' src={'n': 1059, 'row': 5, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	cooling	+	"Liquid"	raw='Liquid' src={'n': 1059, 'row': 7, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	displacement	+	7.01	raw='7.01 litres' src={'n': 1059, 'row': 2, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1059, 'row': 4, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1206FE70TTAG4	oil_capacity	+	"13-16 litres"	raw='13-16 litres' src={'n': 1059, 'row': 6, 'supplierId': 'perkins', 'table': 207} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG1	aspiration	+	"Turbocharged aftercooled"	raw='Turbocharged aftercooled' src={'n': 1054, 'row': 2, 'supplierId': 'perkins', 'table': 202} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG1	bore_stroke	+	"115 × 149"	raw='115*149' src={'n': 101, 'row': 17, 'supplierId': 'hanyang-weifang', 'table': 1} ids=['hanyang-weifang', 'perkins'] maker=True
+ban-chuan	engine-1706JE93TAG1	bore_stroke	-	"115 × 149"	raw='115*149' src={'n': 101, 'row': 17, 'supplierId': 'hanyang-weifang', 'table': 1} ids=['hanyang-weifang'] maker=None
+ban-chuan	engine-1706JE93TAG1	compression	+	17	raw='17.0:1' src={'n': 1054, 'row': 4, 'supplierId': 'perkins', 'table': 202} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG1	cooling	+	"Liquid"	raw='Liquid' src={'n': 1054, 'row': 6, 'supplierId': 'perkins', 'table': 202} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG1	emission	+	[{"level": "4F", "scale": "EPA Tier"}, {"level": "5", "scale": "EU Stage"}]	raw='EU Stage V/U.S. EPA Tier 4 Final' src={'n': 1054, 'row': 1, 'supplierId': 'perkins', 'table': 202} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG1	oil_capacity	+	"26-30 (6.9-7.9)"	raw='26-30 (6.9-7.9)' src={'n': 1054, 'row': 5, 'supplierId': 'perkins', 'table': 202} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG2	aspiration	+	"Turbocharged aftercooled"	raw='Turbocharged aftercooled' src={'n': 1053, 'row': 2, 'supplierId': 'perkins', 'table': 201} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG2	bore_stroke	+	"115 × 149"	raw='115*149' src={'n': 101, 'row': 18, 'supplierId': 'hanyang-weifang', 'table': 1} ids=['hanyang-weifang', 'perkins'] maker=True
+ban-chuan	engine-1706JE93TAG2	bore_stroke	-	"115 × 149"	raw='115*149' src={'n': 101, 'row': 18, 'supplierId': 'hanyang-weifang', 'table': 1} ids=['hanyang-weifang'] maker=None
+ban-chuan	engine-1706JE93TAG2	compression	+	17	raw='17.0:1' src={'n': 1053, 'row': 4, 'supplierId': 'perkins', 'table': 201} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG2	cooling	+	"Liquid"	raw='Liquid' src={'n': 1053, 'row': 6, 'supplierId': 'perkins', 'table': 201} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG2	emission	+	[{"level": "4F", "scale": "EPA Tier"}, {"level": "5", "scale": "EU Stage"}]	raw='EU Stage V/U.S. EPA Tier 4 Final' src={'n': 1053, 'row': 1, 'supplierId': 'perkins', 'table': 201} ids=['perkins'] maker=True
+ban-chuan	engine-1706JE93TAG2	oil_capacity	+	"26-30 (6.9-7.9)"	raw='26-30 (6.9-7.9)' src={'n': 1053, 'row': 5, 'supplierId': 'perkins', 'table': 201} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG3	aspiration	+	"turbo_aftercooled"	raw='Turbocharged and air-to-air charge cooled' src={'n': 1056, 'row': 3, 'supplierId': 'perkins', 'table': 204} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG3	bore_stroke	+	"137 × 171"	raw='137 x 171 mm' src={'n': 1056, 'row': 1, 'supplierId': 'perkins', 'table': 204} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG3	compression	+	16	raw='16:1' src={'n': 1056, 'row': 5, 'supplierId': 'perkins', 'table': 204} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG3	cooling	+	"Water-cooled"	raw='Water-cooled' src={'n': 1056, 'row': 7, 'supplierId': 'perkins', 'table': 204} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG3	displacement	+	15.2	raw='15.2' src={'n': 107, 'row': 40, 'supplierId': 'legapower', 'table': 17} ids=['legapower', 'perkins', 'rise-power', 'wintpower'] maker=True
+ban-chuan	engine-2506AE15TAG3	displacement	-	15.2	raw='15.2' src={'n': 107, 'row': 40, 'supplierId': 'legapower', 'table': 17} ids=['legapower', 'rise-power', 'wintpower'] maker=None
+ban-chuan	engine-2506AE15TAG3	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1056, 'row': 4, 'supplierId': 'perkins', 'table': 204} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG3	oil_capacity	+	"62 litres"	raw='62 litres' src={'n': 1056, 'row': 6, 'supplierId': 'perkins', 'table': 204} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG4	bore_stroke	+	"137 × 171"	raw='137 x 171 mm' src={'n': 1052, 'row': 1, 'supplierId': 'perkins', 'table': 200} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG4	compression	+	16	raw='16:1' src={'n': 1052, 'row': 4, 'supplierId': 'perkins', 'table': 200} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG4	cooling	+	"Water-cooled"	raw='Water-cooled' src={'n': 1052, 'row': 6, 'supplierId': 'perkins', 'table': 200} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG4	displacement	+	15.2	raw='15.2' src={'n': 107, 'row': 41, 'supplierId': 'legapower', 'table': 17} ids=['legapower', 'perkins', 'rise-power', 'wintpower'] maker=True
+ban-chuan	engine-2506AE15TAG4	displacement	-	15.2	raw='15.2' src={'n': 107, 'row': 41, 'supplierId': 'legapower', 'table': 17} ids=['legapower', 'rise-power', 'wintpower'] maker=None
+ban-chuan	engine-2506AE15TAG4	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1052, 'row': 3, 'supplierId': 'perkins', 'table': 200} ids=['perkins'] maker=True
+ban-chuan	engine-2506AE15TAG4	oil_capacity	+	"62 litres"	raw='62 litres' src={'n': 1052, 'row': 5, 'supplierId': 'perkins', 'table': 200} ids=['perkins'] maker=True
+ban-chuan	engine-2806DE18TAG1A	bore_stroke	+	"145 × 183"	raw='145*183' src={'n': 101, 'row': 24, 'supplierId': 'hanyang-weifang', 'table': 0} ids=['hanyang-weifang', 'kangwo-guangdong', 'perkins'] maker=True
+ban-chuan	engine-2806DE18TAG1A	bore_stroke	-	"145 × 183"	raw='145*183' src={'n': 101, 'row': 24, 'supplierId': 'hanyang-weifang', 'table': 0} ids=['hanyang-weifang', 'kangwo-guangdong'] maker=None
+ban-chuan	engine-2806DE18TAG1A	compression	+	18	raw='18.0:1' src={'n': 1055, 'row': 4, 'supplierId': 'perkins', 'table': 203} ids=['perkins'] maker=True
+ban-chuan	engine-2806DE18TAG1A	cooling	+	"Water-cooled"	raw='Water-cooled' src={'n': 1055, 'row': 6, 'supplierId': 'perkins', 'table': 203} ids=['perkins'] maker=True
+ban-chuan	engine-2806DE18TAG1A	displacement	+	18.1	raw='18.1' src={'n': 101, 'row': 24, 'supplierId': 'hanyang-weifang', 'table': 0} ids=['hanyang-weifang', 'perkins'] maker=True
+ban-chuan	engine-2806DE18TAG1A	displacement	-	18.1	raw='18.1' src={'n': 101, 'row': 24, 'supplierId': 'hanyang-weifang', 'table': 0} ids=['hanyang-weifang'] maker=None
+ban-chuan	engine-2806DE18TAG1A	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1055, 'row': 3, 'supplierId': 'perkins', 'table': 203} ids=['perkins'] maker=True
+ban-chuan	engine-2806DE18TAG1A	oil_capacity	+	"67 litres"	raw='67 litres' src={'n': 1055, 'row': 5, 'supplierId': 'perkins', 'table': 203} ids=['perkins'] maker=True
+ban-chuan	engine-2806FE18TAG1	bore_stroke	+	"145 × 183"	raw='145 x 183 mm' src={'n': 1062, 'row': 1, 'supplierId': 'perkins', 'table': 210} ids=['perkins'] maker=True
+ban-chuan	engine-2806FE18TAG1	compression	+	16	raw='16:1' src={'n': 1062, 'row': 4, 'supplierId': 'perkins', 'table': 210} ids=['perkins'] maker=True
+ban-chuan	engine-2806FE18TAG1	cooling	+	"Water-cooled"	raw='Water-cooled' src={'n': 1062, 'row': 6, 'supplierId': 'perkins', 'table': 210} ids=['perkins'] maker=True
+ban-chuan	engine-2806FE18TAG1	displacement	+	18.1	raw='18.1 litres' src={'n': 1062, 'row': 2, 'supplierId': 'perkins', 'table': 210} ids=['perkins'] maker=True
+ban-chuan	engine-2806FE18TAG1	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1062, 'row': 3, 'supplierId': 'perkins', 'table': 210} ids=['perkins'] maker=True
+ban-chuan	engine-2806FE18TAG1	oil_capacity	+	"74 litres"	raw='74 litres' src={'n': 1062, 'row': 5, 'supplierId': 'perkins', 'table': 210} ids=['perkins'] maker=True
+ban-chuan	engine-4008TAG	aspiration	+	"Turbocharged and air to air charge cooled"	raw='Turbocharged and air to air charge cooled' src={'n': 1051, 'row': 3, 'supplierId': 'perkins', 'table': 199} ids=['perkins'] maker=True
+ban-chuan	engine-4008TAG	bore_stroke	+	"160 × 190"	raw='160×190(MM)' src={'n': 1028, 'row': None, 'supplierId': 'gb-power', 'table': 43} ids=['gb-power', 'perkins', 'victory-generator'] maker=True
+ban-chuan	engine-4008TAG	bore_stroke	-	"160 × 190"	raw='160×190(MM)' src={'n': 1028, 'row': None, 'supplierId': 'gb-power', 'table': 43} ids=['gb-power', 'victory-generator'] maker=None
+ban-chuan	engine-4008TAG	compression	+	13.6	raw='13.6:1' src={'n': 1028, 'row': None, 'supplierId': 'gb-power', 'table': 43} ids=['gb-power', 'perkins'] maker=True
+ban-chuan	engine-4008TAG	compression	-	13.6	raw='13.6:1' src={'n': 1028, 'row': None, 'supplierId': 'gb-power', 'table': 43} ids=['gb-power'] maker=None
+ban-chuan	engine-4008TAG	cooling	+	"Water-cooled"	raw='Water-cooled' src={'n': 1051, 'row': 7, 'supplierId': 'perkins', 'table': 199} ids=['perkins'] maker=True
+ban-chuan	engine-4008TAG	displacement	+	30.561	raw='30.561' src={'n': 107, 'row': 38, 'supplierId': 'legapower', 'table': 16} ids=['legapower', 'perkins'] maker=True
+ban-chuan	engine-4008TAG	displacement	-	30.561	raw='30.561' src={'n': 107, 'row': 38, 'supplierId': 'legapower', 'table': 16} ids=['legapower'] maker=None
+ban-chuan	engine-4008TAG	engine_type	+	"4 stroke"	raw='4 stroke' src={'n': 1051, 'row': 4, 'supplierId': 'perkins', 'table': 199} ids=['perkins'] maker=True
+ban-chuan	engine-4008TAG	oil_capacity	+	"153 litres"	raw='153 litres' src={'n': 1051, 'row': 6, 'supplierId': 'perkins', 'table': 199} ids=['perkins'] maker=True
+ban-chuan	engine-4045HFG82	aspiration	+	"turbo_aftercooled"	raw='Turbocharged and air-to-air' src={'n': 1002, 'row': 6, 'supplierId': 'john-deere-power', 'table': 17} ids=['john-deere-power'] maker=True
+ban-chuan	engine-4045HFG82	bore_stroke	+	"106 × 127"	raw='106 x 127 (4.17 x 5.00)' src={'n': 1002, 'row': 2, 'supplierId': 'john-deere-power', 'table': 17} ids=['john-deere-power'] maker=True
+ban-chuan	engine-4045HFG82	compression	+	19	raw='19.0 : 1' src={'n': 1002, 'row': 4, 'supplierId': 'john-deere-power', 'table': 17} ids=['john-deere-power'] maker=True
+ban-chuan	engine-4045HFG82	cylinders	+	4	raw='4' src={'n': 1002, 'row': 1, 'supplierId': 'john-deere-power', 'table': 17} ids=['john-deere-power', 'tecnogen'] maker=True
+ban-chuan	engine-4045HFG82	cylinders	-	4	raw='4' src={'n': 2006, 'row': 17, 'supplierId': 'tecnogen', 'table': 5} ids=['tecnogen'] maker=None
+ban-chuan	engine-4045HFG82	engine_type	+	"In-line, 4-cycle"	raw='In-line, 4-cycle' src={'n': 1002, 'row': 5, 'supplierId': 'john-deere-power', 'table': 17} ids=['john-deere-power'] maker=True
+ban-chuan	engine-5008AE30TAG2	bore_stroke	+	"160 × 190"	raw='160 x 190 (6.3 x 7.5)' src={'n': 1060, 'row': 1, 'supplierId': 'perkins', 'table': 208} ids=['perkins'] maker=True
+ban-chuan	engine-5008AE30TAG2	compression	+	13.8	raw='13.8:1' src={'n': 1060, 'row': 2, 'supplierId': 'perkins', 'table': 208} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG1	aspiration	+	"Turbocharged and air-to-air chargecooled"	raw='Turbocharged and air-to-air chargecooled' src={'n': 1064, 'row': 2, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG1	compression	+	13.8	raw='13.8:1' src={'n': 1064, 'row': 3, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG1	cooling	+	"Liquid"	raw='Liquid' src={'n': 1064, 'row': 5, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG1	emission	+	[{"level": "2", "scale": "EPA Tier"}]	raw='Equivalent to U.S. EPA Tier 2' src={'n': 1064, 'row': 1, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG2	aspiration	+	"Turbocharged and air-to-air chargecooled"	raw='Turbocharged and air-to-air chargecooled' src={'n': 1064, 'row': 2, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG2	compression	+	13.8	raw='13.8:1' src={'n': 1064, 'row': 3, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG2	cooling	+	"Liquid"	raw='Liquid' src={'n': 1064, 'row': 5, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG2	emission	+	[{"level": "2", "scale": "EPA Tier"}]	raw='Equivalent to U.S. EPA Tier 2' src={'n': 1064, 'row': 1, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG3	aspiration	+	"Turbocharged and air-to-air chargecooled"	raw='Turbocharged and air-to-air chargecooled' src={'n': 1064, 'row': 2, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG3	compression	+	13.8	raw='13.8:1' src={'n': 1064, 'row': 3, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG3	cooling	+	"Liquid"	raw='Liquid' src={'n': 1064, 'row': 5, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG3	emission	+	[{"level": "2", "scale": "EPA Tier"}]	raw='Equivalent to U.S. EPA Tier 2' src={'n': 1064, 'row': 1, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG4	aspiration	+	"Turbocharged and air-to-air chargecooled"	raw='Turbocharged and air-to-air chargecooled' src={'n': 1064, 'row': 2, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG4	compression	+	13.8	raw='13.8:1' src={'n': 1064, 'row': 3, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG4	cooling	+	"Liquid"	raw='Liquid' src={'n': 1064, 'row': 5, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-5012ACE46TAG4	emission	+	[{"level": "2", "scale": "EPA Tier"}]	raw='Equivalent to U.S. EPA Tier 2' src={'n': 1064, 'row': 1, 'supplierId': 'perkins', 'table': 212} ids=['perkins'] maker=True
+ban-chuan	engine-6068HFG05	aspiration	+	"turbo_aftercooled"	raw='Turbocharged and air-to-air' src={'n': 1001, 'row': 5, 'supplierId': 'john-deere-power', 'table': 16} ids=['john-deere-power'] maker=True
+ban-chuan	engine-6068HFG05	bore_stroke	+	"106 × 127"	raw='106 x 127 (4.2 x 5.0)' src={'n': 1001, 'row': 2, 'supplierId': 'john-deere-power', 'table': 16} ids=['john-deere-power'] maker=True
+ban-chuan	engine-6068HFG05	cylinders	+	6	raw='6' src={'n': 1001, 'row': 1, 'supplierId': 'john-deere-power', 'table': 16} ids=['john-deere-power'] maker=True
+ban-chuan	engine-6068HFG05	engine_type	+	"In-line, 4-cycle"	raw='In-line, 4-cycle' src={'n': 1001, 'row': 4, 'supplierId': 'john-deere-power', 'table': 16} ids=['john-deere-power'] maker=True
+ban-chuan	engine-904JE36TAG3	aspiration	+	"Turbocharged aftercooled"	raw='Turbocharged aftercooled' src={'n': 1063, 'row': 3, 'supplierId': 'perkins', 'table': 211} ids=['perkins'] maker=True
+ban-chuan	engine-904JE36TAG3	bore_stroke	+	"98 × 120"	raw='98 x 120 (3.9 x 4.7)' src={'n': 1063, 'row': 4, 'supplierId': 'perkins', 'table': 211} ids=['perkins'] maker=True
+ban-chuan	engine-904JE36TAG3	compression	+	17	raw='17:1' src={'n': 1063, 'row': 5, 'supplierId': 'perkins', 'table': 211} ids=['perkins'] maker=True
+ban-chuan	engine-904JE36TAG3	cooling	+	"Liquid"	raw='Liquid' src={'n': 1063, 'row': 7, 'supplierId': 'perkins', 'table': 211} ids=['perkins'] maker=True
+ban-chuan	engine-904JE36TAG3	cylinders	+	4	raw='4' src={'n': 1063, 'row': 2, 'supplierId': 'perkins', 'table': 211} ids=['perkins'] maker=True
+ban-chuan	engine-904JE36TAG3	emission	+	[{"level": "5", "scale": "EU Stage"}]	raw='EU Stage V' src={'n': 1063, 'row': 1, 'supplierId': 'perkins', 'table': 211} ids=['perkins'] maker=True
+ban-chuan	engine-DP126CA	cooling	+	"Fresh water forced circulation"	raw='Fresh water forced circulation' src={'n': 1005, 'row': 5, 'supplierId': 'hd-hyundai-infracore', 'table': 16} ids=['hd-hyundai-infracore'] maker=True
+ban-chuan	engine-DP126CA	electrical_vdc	+	24	raw='24V' src={'n': 1005, 'row': 2, 'supplierId': 'hd-hyundai-infracore', 'table': 16} ids=['hd-hyundai-infracore'] maker=True
+ban-chuan	engine-DP126CA	fuel_system	+	"Common rail, Direct injection controlled by ECU"	raw='Common rail, Direct injection controlled by ECU' src={'n': 1005, 'row': 3, 'supplierId': 'hd-hyundai-infracore', 'table': 16} ids=['hd-hyundai-infracore'] maker=True
+ban-chuan	engine-QSK50G7	cylinders	+	16	raw='16V' src={'n': 102, 'row': 88, 'supplierId': 'aosif', 'table': 1} ids=['aosif', 'cummins-engines', 'fdk-energy', 'jianghao-genset', 'legapower', 'rise-power', 'tecnogen', 'yingtai-jiangsu'] maker=True
+ban-chuan	engine-QSK50G7	cylinders	-	16	raw='16V' src={'n': 102, 'row': 88, 'supplierId': 'aosif', 'table': 1} ids=['aosif', 'fdk-energy', 'jianghao-genset', 'legapower', 'rise-power', 'tecnogen', 'yingtai-jiangsu'] maker=None
+ban-chuan	engine-QSK50G7	displacement	+	50.3	raw='50.3' src={'n': 1062, 'row': None, 'supplierId': 'aosif', 'table': 143} ids=['aosif', 'cummins-engines', 'fdk-energy', 'tecnogen', 'yingtai-jiangsu'] maker=True
+ban-chuan	engine-QSK50G7	displacement	-	50.3	raw='50.3' src={'n': 1062, 'row': None, 'supplierId': 'aosif', 'table': 143} ids=['aosif', 'fdk-energy', 'tecnogen', 'yingtai-jiangsu'] maker=None
+ban-chuan	engine-QSK50G7	fuel_system	+	"Cummins direct injection MCRS"	raw='Cummins direct injection MCRS' src={'n': 1005, 'row': 4, 'supplierId': 'cummins-engines', 'table': 4} ids=['cummins-engines'] maker=True
+ban-chuan	engine-QSK50G7	oil_capacity	+	234.7	raw='234.7' src={'n': 1005, 'row': 5, 'supplierId': 'cummins-engines', 'table': 4} ids=['cummins-engines'] maker=True
+ban-chuan	engine-S6R2PTA	aspiration	+	"turbo"	raw='turbocharged' src={'n': 1007, 'row': 8, 'supplierId': 'mitsubishi-engines', 'table': 6} ids=['mitsubishi-engines'] maker=True
+ban-chuan	engine-S6R2PTA	bore_stroke	+	"170 × 220"	raw='170 × 220' src={'n': 129, 'row': 1, 'supplierId': 'bdadl-shanghai', 'table': 29} ids=['bdadl-shanghai', 'depco-power', 'fukangsi-yangzhou', 'jianghao-genset', 'mitsubishi-engines'] maker=True
+ban-chuan	engine-S6R2PTA	bore_stroke	-	"170 × 220"	raw='170 × 220' src={'n': 129, 'row': 1, 'supplierId': 'bdadl-shanghai', 'table': 29} ids=['bdadl-shanghai', 'depco-power', 'fukangsi-yangzhou', 'jianghao-genset'] maker=None
+ban-chuan	engine-S6R2PTA	cooling	+	"water and charge-air cooling circuits"	raw='water and charge-air cooling circuits' src={'n': 1007, 'row': 1, 'supplierId': 'mitsubishi-engines', 'table': 6} ids=['mitsubishi-engines'] maker=True
+ban-chuan	engine-S6R2PTA	cyl_layout	+	"inline"	raw='6 in-line' src={'n': 1007, 'row': 3, 'supplierId': 'mitsubishi-engines', 'table': 6} ids=['mitsubishi-engines', 'wintpower'] maker=True
+ban-chuan	engine-S6R2PTA	cyl_layout	-	"inline"	raw='6L' src={'n': 102, 'row': 14, 'supplierId': 'wintpower', 'table': 3} ids=['wintpower'] maker=None
+ban-chuan	engine-S6R2PTA	cylinders	+	6	raw='6' src={'n': 129, 'row': 1, 'supplierId': 'bdadl-shanghai', 'table': 29} ids=['bdadl-shanghai', 'comappower', 'depco-power', 'fukangsi-yangzhou', 'green-power-generators', 'jianghao-genset', 'jinjia-power', 'mingbang-mbkl', 'mitsubishi-engines', 'suneco-linyi', 'wintpower', 'yanan-power'] maker=True
+ban-chuan	engine-S6R2PTA	cylinders	-	6	raw='6' src={'n': 129, 'row': 1, 'supplierId': 'bdadl-shanghai', 'table': 29} ids=['bdadl-shanghai', 'comappower', 'depco-power', 'fukangsi-yangzhou', 'green-power-generators', 'jianghao-genset', 'jinjia-power', 'mingbang-mbkl', 'suneco-linyi', 'wintpower', 'yanan-power'] maker=None
+ban-chuan	engine-S6R2PTA	displacement	+	29.96	raw='6' src={'n': 129, 'row': 1, 'supplierId': 'bdadl-shanghai', 'table': 29} ids=['bdadl-shanghai', 'depco-power', 'fukangsi-yangzhou', 'green-power-generators', 'jinjia-power', 'mitsubishi-engines'] maker=True
+ban-chuan	engine-S6R2PTA	displacement	-	29.96	raw='6' src={'n': 129, 'row': 1, 'supplierId': 'bdadl-shanghai', 'table': 29} ids=['bdadl-shanghai', 'depco-power', 'fukangsi-yangzhou', 'green-power-generators', 'jinjia-power'] maker=None
+ban-chuan	engine-S6R2PTA	electrical_vdc	+	24	raw='24' src={'n': 1007, 'row': 6, 'supplierId': 'mitsubishi-engines', 'table': 6} ids=['mitsubishi-engines'] maker=True
+ban-chuan	engine-S6R2PTA	engine_type	+	"4-stroke, diesel"	raw='4-stroke, diesel' src={'n': 1007, 'row': 2, 'supplierId': 'mitsubishi-engines', 'table': 6} ids=['mitsubishi-engines'] maker=True
+top30	IB2200003043#0	chỉ thứ tự		uleengen|KTA38G2B|S6L1DC41 (287) -> uleengen|KTA38G2B|S6L1DC41 (287)	ĐIỂM gb-power|4008TAG|LVI634C [273]→[281]
+top30	IB2200003383#0	chỉ thứ tự		uleengen|KTA38G2B|S6L1DC41 (287) -> uleengen|KTA38G2B|S6L1DC41 (287)	ĐIỂM gb-power|4008TAG|LVI634C [273]→[281]
+top30	IB2200004914#0	đổi dòng		stone-power|6BTAA59G12|UCI274E (287) -> stone-power|6BTAA59G12|UCI274E (287)	RA #18 long-gen|1206FE70TTAG3|LSA443L10 [124]→mất ; RA #24 mamo-power|1206FE70TTAG3| [69]→mất
+top30	IB2200005800#0	chỉ thứ tự		jet-power|DP086CE|TALA46F (573) -> jet-power|DP086CE|TALA46F (573)	ĐIỂM aosif|DP126CA| [511]→[527] ; ĐIỂM aosif|DP126CA| [511]→[527] ; ĐIỂM rcg-power|DP126CA|S4L1DE4 [511]→[527]
+top30	IB2300031541#0	đổi dòng		huali-shandong|2506CE15TAG2|HLF400 (1587) -> huali-shandong|2506CE15TAG2|HLF400 (1587)	RA #29 eastern-lion-fuan|2506DE15TAG2L|EL354D [497]→[497] ; RA #30 sr-genset|2506CE15TAG1L|S4L1DF4 [497]→[497] ; VÀO #23 rise-power|2506AE15TAG3| [495]→[527] ; VÀO #24 rise-power|2506AE15TAG4| [483]→[515]
+top30	IB2300159650#0	đổi dòng		jet-power|DP086CC|TALA46D (657) -> jet-power|DP086CC|TALA46D (657)	RA #12 aosif|DP086CE| [510]→[510] ; VÀO #12 aosif|DP126CA| [495]→[511] ; ĐIỂM rcg-power|DP126CA|S4L1DE4 [495]→[511]
+top30	IB2300162912#0	chỉ thứ tự		longkai-power|6M33G825/5|LSA493M65 (287) -> longkai-power|6M33G825/5|LSA493M65 (287)	ĐIỂM gb-power|4008TAG|LVI634C [266]→[274]
+top30	IB2300230061#0	chỉ điểm		lepron|KD59L06TAA56| (465) -> lepron|KD59L06TAA56| (465)	ĐIỂM john-deere-power|6068HFG05| [93]→[109]
+top30	IB2300255930#0	chỉ thứ tự		uleengen|KTA38G2B|S6L1DC41 (287) -> uleengen|KTA38G2B|S6L1DC41 (287)	ĐIỂM gb-power|4008TAG|LVI634C [273]→[281]
+top30	IB2300305099#0	đổi dòng		elitech-power|SC4H140D2| (229) -> elitech-power|SC4H140D2| (229)	RA #29 voltgent|DC09320A0262| [163]→[163] ; RA #30 sr-genset|1706AE93TAG1L|TALA46F [163]→[163] ; VÀO #11 awt-aiweite|1706JE93TAG1| [152]→[184] ; VÀO #14 baifa-power|1706JE93TAG1|S4L1DC41 [143]→[175]
+top30	IB2400037458#0	chỉ thứ tự		longkai-power|6M33G825/5|LSA493M65 (287) -> longkai-power|6M33G825/5|LSA493M65 (287)	ĐIỂM gb-power|4008TAG|LVI634C [266]→[274]
+top30	IB2400104800#0	chỉ thứ tự		energy-gruppi|TAD1342GEB|PRO28MF/4 (267) -> energy-gruppi|TAD1342GEB|PRO28MF/4 (267)	ĐIỂM cgm-italia|1706JE93TAG2| [107]→[139]
+top30	IB2400139788#0	chỉ thứ tự		uleengen|KTA38G2B|S6L1DC41 (287) -> uleengen|KTA38G2B|S6L1DC41 (287)	ĐIỂM gb-power|4008TAG|LVI634C [273]→[281]
+top30	IB2400191578#0	chỉ thứ tự		energy-gruppi|1103A33TG2|PRO18LG/4 (264) -> energy-gruppi|1103A33TG2|PRO18LG/4 (264)	ĐIỂM stephill|904JE36TAG3| [149]→[205] ; ĐIỂM aj-power|904JE36TAG3| [55]→[111]
+top30	IB2400202566#0	đổi dòng		longkai-power|6M33G825/5|LSA493M65 (281) -> longkai-power|6M33G825/5|LSA493M65 (281)	RA #30 sanq-power|QSK23G2|HCI634G [263]→[263] ; VÀO #22 gb-power|4008TAG|LVI634C [260]→[268]
+top30	IB2400275648#1	đổi dòng		airman|4JJ1X| (189) -> airman|4JJ1X| (189)	RA #12 aj-power|904JE36TAG3| [75]→mất
+top30	IB2400362865#0	đổi dòng		energy-gruppi|1106A70TAG2|PRO22MF/4 (273) -> energy-gruppi|1106A70TAG2|PRO22MF/4 (273)	RA #10 john-deere-power|6068HFG05| [81]→mất
+top30	IB2400433961#1	đổi dòng		fdk-energy|YC12VTD2000D30|NIANFENGNF454C (284) -> fdk-energy|YC12VTD2000D30|NIANFENGNF454C (284)	RA #30 rise-power|3512B| [165]→[165] ; VÀO #29 mecca-power|5012ACE46TAG3| [125]→[165]
+top30	IB2400493077#0	chỉ thứ tự		genmac|NEF45SM3| (179) -> genmac|NEF45SM3| (179)	ĐIỂM tecnogen|4045HFG82| [91]→[123]
+top30	IB2400494037#1	đổi dòng		energy-gruppi|1103A33TG2|PRO18LG/4 (264) -> energy-gruppi|1103A33TG2|PRO18LG/4 (264)	RA #30 cgm-italia|DM02VP| [99]→[99] ; VÀO #23 aj-power|904JE36TAG3| [55]→[111] ; ĐIỂM stephill|904JE36TAG3| [149]→[205]
+top30	IB2400541628#0	chỉ thứ tự		longkai-power|6M33G825/5|LSA493M65 (287) -> longkai-power|6M33G825/5|LSA493M65 (287)	ĐIỂM gb-power|4008TAG|LVI634C [266]→[274]
+top30	IB2400560982#0	chỉ thứ tự		genmac|1104A44TG2| (229) -> genmac|1104A44TG2| (229)	ĐIỂM tecnogen|4045HFG82| [91]→[123]
+top30	IB2500351271#0	chỉ thứ tự		uleengen|KTA38G2B|S6L1DC41 (287) -> uleengen|KTA38G2B|S6L1DC41 (287)	ĐIỂM gb-power|4008TAG|LVI634C [273]→[281]
+top30	IB2500386455#0	chỉ thứ tự		genmac|R38MSNS0155A02| (213) -> genmac|R38MSNS0155A02| (213)	ĐIỂM stephill|904JE36TAG3| [149]→[205] ; ĐIỂM aj-power|904JE36TAG3| [55]→[111]
+top30	IB2500422009#0	đổi dòng		energy-gruppi|1103A33TG2|PRO18LG/4 (264) -> energy-gruppi|1103A33TG2|PRO18LG/4 (264)	RA #30 cgm-italia|DM02VP| [99]→[99] ; VÀO #23 aj-power|904JE36TAG3| [55]→[111] ; ĐIỂM stephill|904JE36TAG3| [149]→[205]
+top30	IB2500464050#0	chỉ thứ tự		fdk-energy|S6R2PTAAC|S5L1DH41 (287) -> fdk-energy|S6R2PTAAC|S5L1DH41 (287)	ĐIỂM gb-power|4008TAG|LVI634C [266]→[274]
+top30	IB2500472655#0	đổi dòng		energy-gruppi|1103A33TG2|PRO18LG/4 (264) -> energy-gruppi|1103A33TG2|PRO18LG/4 (264)	RA #5 genmac|R38MSNS0166A02| [193]→[193] ; RA #28 green-power-generators|904JE36TA| [71]→[71] ; RA #29 coelmo|NEF45SM3| [71]→[71] ; VÀO #11 genmac|3029HFU20| [147]→[147] ; VÀO #15 aj-power|904JE36TAG3| [55]→[111] ; VÀO #21 green-power-generators|R38MSNS0166A02| [103]→[103] ; ĐIỂM stephill|904JE36TAG3| [149]→[205]
+top30	IB2500531255#1	đổi dòng		genmac|1104A44TG2| (215) -> genmac|1104A44TG2| (215)	RA #18 tecnogen|NEF45SM2A| [84]→[84] ; VÀO #12 tecnogen|4045HFG82| [77]→[109]
+top30	IB2500573995#0	đổi dòng		energy-gruppi|1103A33TG2|PRO18LG/4 (264) -> energy-gruppi|1103A33TG2|PRO18LG/4 (264)	RA #30 cgm-italia|R38MSNS0166A02| [103]→[103] ; VÀO #24 aj-power|904JE36TAG3| [55]→[111] ; ĐIỂM stephill|904JE36TAG3| [149]→[205]
+top30	IB2600020985#0	chỉ thứ tự		genmac|R38MSNS0155A02| (213) -> genmac|R38MSNS0155A02| (213)	ĐIỂM stephill|904JE36TAG3| [149]→[205] ; ĐIỂM aj-power|904JE36TAG3| [55]→[111]
+top30	IB2600027651#1	chỉ thứ tự		genmac|1103A33TG2| (729) -> genmac|1103A33TG2| (729)	ĐIỂM aj-power|904JE36TAG3| [375]→[431]
+top30	IB2600046158#0	chỉ thứ tự		energy-gruppi|1106A70TAG2|PRO22MF/4 (284) -> energy-gruppi|1106A70TAG2|PRO22MF/4 (284)	ĐIỂM john-deere-power|6068HFG05| [93]→[109]
+top30	IB2600075436#0	đổi dòng		energy-gruppi|NEF45TM2A|PRO22SD/4 (236) -> energy-gruppi|NEF45TM2A|PRO22SD/4 (236)	RA #21 tecnogen|4045HFU79| [91]→[91] ; VÀO #14 tecnogen|4045HFG82| [91]→[123]
+top30	IB2600092758#0	chỉ thứ tự		genmac|R38MSNS0155A02| (213) -> genmac|R38MSNS0155A02| (213)	ĐIỂM stephill|904JE36TAG3| [149]→[205] ; ĐIỂM aj-power|904JE36TAG3| [55]→[111]
+top30	IB2600112737#0	đổi dòng		energy-gruppi|NEF45TM2A|PRO22SD/4 (236) -> energy-gruppi|NEF45TM2A|PRO22SD/4 (236)	RA #21 tecnogen|4045HFU79| [91]→[91] ; VÀO #14 tecnogen|4045HFG82| [91]→[123]
+top30	IB2600278676#0	chỉ thứ tự		genmac|1104A44TG2| (229) -> genmac|1104A44TG2| (229)	ĐIỂM tecnogen|4045HFG82| [91]→[123]
+top30	IB2600327799#0	chỉ thứ tự		energy-gruppi|NEF45TM2A|PRO22SD/4 (236) -> energy-gruppi|NEF45TM2A|PRO22SD/4 (236)	ĐIỂM tecnogen|4045HFG82| [91]→[123]
+top30	IB2600327799#2	chỉ thứ tự		genmac|6M16G350/5| (222) -> genmac|6M16G350/5| (222)	ĐIỂM cgm-italia|1706JE93TAG2| [107]→[139]
+top30	IB2600347583#0	chỉ thứ tự		longkai-power|6M33G825/5|LSA493M65 (287) -> longkai-power|6M33G825/5|LSA493M65 (287)	ĐIỂM gb-power|4008TAG|LVI634C [266]→[274]
+top30	IB2600350175#0	chỉ thứ tự		sanq-power|400623TAG3A|LVI634B (275) -> sanq-power|400623TAG3A|LVI634B (275)	ĐIỂM victory-generator|4008TAG| [218]→[226]
+top30	IB2600490077#0	đổi dòng		sanq-power|NEF67TM4S500|UCI274G (284) -> sanq-power|NEF67TM4S500|UCI274G (284)	RA #24 yanan-power|1106DE70TAG2| [137]→[137] ; VÀO #16 long-gen|1206FE70TTAG3|LSA443L10 [128]→[184]
+dong-bi-loai	IB2200004914#0	long-gen|1206FE70TTAG3|LSA443L10	124	maxDisp	dung tích 7.01 L > 5.89 L HSMT cho phép (bản chuẩn)
+dong-bi-loai	IB2200004914#0	mamo-power|1206FE70TTAG3|	69	maxDisp	dung tích 7.01 L > 5.89 L HSMT cho phép (bản chuẩn)
+dong-bi-loai	IB2200015953#0	long-gen|1206FE70TTAG4|LSA463S4	114	disp	dung tích 7.01 L < 7.15 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2200015953#0	mamo-power|1206FE70TTAG4|	62	disp	dung tích 7.01 L < 7.15 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2200067764#0	awt-aiweite|1206FE70TTAG3|	319	disp	có bộ điều khiển hãng HSMT nêu; dung tích 7.01 L < 8.3 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2200067764#0	long-gen|1206FE70TTAG3|LSA443L10	124	disp	dung tích 7.01 L < 8.3 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2200067764#0	mamo-power|1206FE70TTAG3|	69	disp	dung tích 7.01 L < 8.3 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2200069185#0	long-gen|1206FE70TTAG3|LSA443L10	117	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 17.5:1
+dong-bi-loai	IB2200069185#0	mamo-power|1206FE70TTAG3|	62	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 17.5:1
+dong-bi-loai	IB2200083057#0	kangwo-guangdong|2806DE18TAG1A|	87	compr	tỉ số nén 18 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	mamo-power|2806DE18TAG1A|	87	compr	tỉ số nén 18 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	rise-power|2506AE15TAG3|	195	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	rise-power|2506AE15TAG4|	183	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2200083057#0	runda-fujian|2506AE15TAG4|	144	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2200092179#0	long-gen|1206FE70TTAG4|LSA463S4	114	disp	dung tích 7.01 L < 8.3 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2200092179#0	mamo-power|1206FE70TTAG4|	62	disp	dung tích 7.01 L < 8.3 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2300005377#0	agg-fuzhou|5008AE30TAG2|	75	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 13.9:1
+dong-bi-loai	IB2300005377#0	mecca-power|5008AE30TAG2|	124	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 13.9:1
+dong-bi-loai	IB2300089882#0	aj-power|904JE36TAG3|	55	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 18:1
+dong-bi-loai	IB2300089882#0	stephill|904JE36TAG3|	149	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 18:1
+dong-bi-loai	IB2300092659#0	kangwo-guangdong|2806DE18TAG1A|	87	compr	tỉ số nén 18 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	mamo-power|2806DE18TAG1A|	87	compr	tỉ số nén 18 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	rise-power|2506AE15TAG3|	195	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	rise-power|2506AE15TAG4|	183	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2300092659#0	runda-fujian|2506AE15TAG4|	144	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 16.7:1
+dong-bi-loai	IB2300147640#0	long-gen|1206FE70TTAG4|LSA463S4	114	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 16:1
+dong-bi-loai	IB2300147640#0	mamo-power|1206FE70TTAG4|	62	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 16:1
+dong-bi-loai	IB2300158982#0	awt-aiweite|1706JE93TAG1|	352	compr	có bộ điều khiển hãng HSMT nêu; tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2300158982#0	pauway-tianjin|1706JE93TAG1|	102	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2300163186#3	long-gen|1206FE70TTAG4|LSA463S4	114	disp	dung tích 7.01 L < 9.726 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2300163186#3	mamo-power|1206FE70TTAG4|	62	disp	dung tích 7.01 L < 9.726 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2300239791#0	aj-power|904JE36TAG3|	55	disp	dung tích 3.62 L < 4.3 L HSMT yêu cầu
+dong-bi-loai	IB2300239791#0	stephill|904JE36TAG3|	149	disp	dung tích 3.62 L < 4.3 L HSMT yêu cầu
+dong-bi-loai	IB2300335255#0	long-gen|1206FE70TTAG4|LSA463S4	114	disp	dung tích 7.01 L < 8 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2300335255#0	mamo-power|1206FE70TTAG4|	62	disp	dung tích 7.01 L < 8 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2300359120#0	long-gen|1206FE70TTAG3|LSA443L10	128	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 19:1
+dong-bi-loai	IB2300359120#0	mamo-power|1206FE70TTAG3|	73	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 19:1
+dong-bi-loai	IB2300364488#0	long-gen|1206FE70TTAG4|LSA463S4	114	disp,compr	dung tích 7.01 L < 7.98 L HSMT yêu cầu (bản chuẩn); tỉ số nén 16.5 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2300364488#0	mamo-power|1206FE70TTAG4|	62	disp,compr	dung tích 7.01 L < 7.98 L HSMT yêu cầu (bản chuẩn); tỉ số nén 16.5 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2400064176#0	agg-fuzhou|5012ACE46TAG1|	75	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400064176#0	agg-fuzhou|5012ACE46TAG2|	67	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400064176#0	agg-fuzhou|5012ACE46TAG3|	55	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400064176#0	mecca-power|5012ACE46TAG1|	123	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400064176#0	mecca-power|5012ACE46TAG2|	117	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400064176#0	mecca-power|5012ACE46TAG3|	105	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400122841#0	agg-fuzhou|5012ACE46TAG1|	75	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400122841#0	agg-fuzhou|5012ACE46TAG2|	67	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400122841#0	agg-fuzhou|5012ACE46TAG3|	55	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400122841#0	mecca-power|5012ACE46TAG1|	123	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400122841#0	mecca-power|5012ACE46TAG2|	117	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400122841#0	mecca-power|5012ACE46TAG3|	105	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 14:1
+dong-bi-loai	IB2400216393#0	awt-aiweite|1706JE93TAG1|	152	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2400216393#0	baifa-power|1706JE93TAG1|S4L1DC41	143	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2400216393#0	pauway-tianjin|1706JE93TAG1|	102	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2400275648#1	aj-power|904JE36TAG3|	75	disp	dung tích 3.62 L < 4.5 L HSMT yêu cầu
+dong-bi-loai	IB2400303471#0	awt-aiweite|1206FE70TTAG3|	112	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 18:1
+dong-bi-loai	IB2400303471#0	long-gen|1206FE70TTAG3|LSA443L10	117	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 18:1
+dong-bi-loai	IB2400303471#0	mamo-power|1206FE70TTAG3|	62	compr	tỉ số nén 16.5 (bản chuẩn), HSMT ghi 18:1
+dong-bi-loai	IB2400362865#0	john-deere-power|6068HFG05|	81	disp	dung tích 6.72 L < 7.01 L HSMT yêu cầu
+dong-bi-loai	IB2400491226#0	long-gen|1206FE70TTAG4|LSA463S4	114	disp	dung tích 7.01 L < 7.47 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2400491226#0	mamo-power|1206FE70TTAG4|	62	disp	dung tích 7.01 L < 7.47 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2500129189#0	awt-aiweite|1706JE93TAG1|	152	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.5:1
+dong-bi-loai	IB2500129189#0	baifa-power|1706JE93TAG1|S4L1DC41	143	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.5:1
+dong-bi-loai	IB2500129189#0	pauway-tianjin|1706JE93TAG1|	102	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.5:1
+dong-bi-loai	IB2500206907#0	awt-aiweite|1706JE93TAG1|	152	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2500206907#0	pauway-tianjin|1706JE93TAG1|	102	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2500281552#0	agg-fuzhou|5012ACE46TAG3|	75	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 13.5:1
+dong-bi-loai	IB2500281552#0	agg-fuzhou|5012ACE46TAG4|	61	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 13.5:1
+dong-bi-loai	IB2500281552#0	mecca-power|5012ACE46TAG3|	125	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 13.5:1
+dong-bi-loai	IB2500281552#0	mecca-power|5012ACE46TAG4|	111	compr	tỉ số nén 13.8 (bản chuẩn), HSMT ghi 13.5:1
+dong-bi-loai	IB2500410768#2	long-gen|1206FE70TTAG4|LSA463S4	114	disp	dung tích 7.01 L < 9.726 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2500410768#2	mamo-power|1206FE70TTAG4|	62	disp	dung tích 7.01 L < 9.726 L HSMT yêu cầu (bản chuẩn)
+dong-bi-loai	IB2500474803#0	kangwo-guangdong|2806DE18TAG1A|	87	compr	tỉ số nén 18 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	mamo-power|2806DE18TAG1A|	87	compr	tỉ số nén 18 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	rise-power|2506AE15TAG3|	195	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	rise-power|2506AE15TAG4|	183	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2500474803#0	runda-fujian|2506AE15TAG4|	144	compr	tỉ số nén 16 (bản chuẩn), HSMT ghi 17:1
+dong-bi-loai	IB2600072892#0	awt-aiweite|1706JE93TAG1|	152	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2600072892#0	pauway-tianjin|1706JE93TAG1|	102	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2600470479#0	awt-aiweite|1706JE93TAG1|	152	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
+dong-bi-loai	IB2600470479#0	pauway-tianjin|1706JE93TAG1|	102	compr	tỉ số nén 17 (bản chuẩn), HSMT ghi 16.6:1
