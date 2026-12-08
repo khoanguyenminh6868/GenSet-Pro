@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-08T00:28:20.550Z
+  modified: 2026-12-08T17:09:14.629Z
 ---
 
 Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
@@ -38,7 +38,8 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 
 ## Sổ, bot, kiểm tra trước khi báo Khoa
 - Phiên con nói "đang để trống" / "chưa có" → MỞ CODE / DỮ LIỆU kiểm trước khi trình Khoa; việc "đã thấy, chưa làm" chép từ sổ cũ → grep main xem còn lỗi không rồi mới giao (21/11 từng báo sai Khoa 3 lần).
-- `Sync-DieuPhoi.ps1` "bỏ lượt" lặp lại = lượt cũ treo giữ mutex `Global\GenBidDieuPhoi`: chỉ dừng khi Khoa bảo (luật ở [[orchestrator-delegate-by-model]]); kiểm không có `.git/*.lock` / merge dở.
+- `Sync-DieuPhoi.ps1` "bỏ lượt" lặp lại = lượt cũ treo giữ mutex `Global\GenBidDieuPhoi` (lượt tác vụ `-Quiet` treo 15–30 phút, không có git con): Khoa 08/12 CHO điều phối tự `Stop-Process` lượt `-Quiet` treo; kiểm không có `.git/*.lock` / merge dở.
+- Phiên con cloud thường KHÔNG nhắn được về phiên điều phối (cần Khoa duyệt thẻ thiết bị tin cậy): đọc kết quả qua `trang-thai/<việc>.md` + `nghiem-thu/` trên nhánh dieu-phoi mỗi lần dò; không bắt Khoa duyệt thẻ.
 - `Sync-DieuPhoi.ps1` báo "CÒN DẤU XUNG ĐỘT" khi báo cáo TRÍCH một khối xung đột git (dòng bắt đầu `<<<<<<<`): không phải xung đột thật, thụt dòng khối trích rồi chạy lại (07/12 soat-1329.md). Brief soát nên dặn trích khối xung đột có thụt dòng.
 - `Backup -Check` / Stop hook báo khác tệp mà phiên này không sửa: phiên khác đang sửa; Backup sẽ đẩy luôn phần của họ (ghi trong PR); phiên bot khác sửa dở `genbid-hsmt\` thì KHÔNG Backup hộ, báo Khoa.
 - Bot Windows tắt mà không rõ ai tắt: thường là Khoa, KHÔNG tự bật.
