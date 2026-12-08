@@ -15,7 +15,7 @@
   - Điểm đổi chỉ ở 11 động cơ có fact mới: Kofo +8 (2.003 dòng-lượt), Lister +64 (43 dòng-lượt).
   - 19 dòng Lister bị loại thêm vì tờ hãng cho số ngoài ngưỡng HSMT (TR2 1,546 L < 1,64 L; LP665EG4 6,5 L < 8,8 L; LP612G3 11,8 L < 13 L; LP625EG3 25,18 L > trần 19,6 L).
   - 16 lượt đổi tập: 12 do dòng Lister bị loại; 2 Kofo 4YT2320D vào; 1 TR2 vào; 1 (IB2500287209) đổi chỗ chia theo hãng.
-- check-all: bản gốc xong; bản nhánh đang chạy (cập nhật PR khi xong).
+- check-all (configmatch lưu trên máy, 18 kết quả / 21 lượt): gốc ↔ nhánh giống hệt từng byte.
 - Danh sách từng dòng model: `to-hang-html.tsv` (231 dòng). Bảng 35 tài liệu lô 3 bên dưới.
 
 
