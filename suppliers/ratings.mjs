@@ -847,3 +847,42 @@ export function firstallRatings(text) {
 export const sheetRatings = (text) => [...kwiseRatings(text), ...shangyanRatings(text), ...linzRatings(text), ...firstallRatings(text)];
 
 export const ratingsOf = (text) =>[...stamfordRatings(text), ...stamfordBookRatings(text), ...lsRatings(text), ...cumminsRatings(text), ...meccRatings(text), ...sheetRatings(text)];
+
+// ---------- Số cực / tốc độ của tờ đầu phát (so-cuc-dau-phat, điều phối 08/12/2026; đặc tả Gợi ý 3b.2) ----------
+// Chỉ đọc chữ tờ ghi, không suy số cực từ tốc độ hay ngược lại. CHỈ bản chuẩn gọi (spec-standard.mjs speedPolesOf), KHÔNG
+// nằm trong sourceRatings / altSheetAttrs nên Gợi ý (config-bot) không đổi.
+// Tốc độ GẮN tần số trên cùng một cụm chữ: "50Hz/1500rpm" (Stamford Ratings Book, Kwise), "50Hz - 1500rpm" (Linz), "50Hz
+// (1500rpm)" / "50Hz(1500rpm)" (Shangyan), "Ratings 50 Hz - 1500 R.P.M." (Leroy-Somer), "50Hz @ 1500rpm" (Firstall). "4 POLES -
+// 1 500 R.P.M." không ghi tần số → không là tốc độ ở đây. PDF tách ô giữa cụm: "| Ratings 50 Hz - | 1 500 R.P.M.", "| Ratings 50 Hz | - |
+// 1500 R.P.M." (Leroy-Somer LSA 44.3, TAL-A42): tối đa 3 dấu ngăn "|", "/", "@", "(", "-" giữa tần số và tốc độ; "| Ratings | 50 | Hz -
+// 1 500 R.P.M." (TAL 046, LSA 47.3): một "|" giữa số và "Hz".
+const HZ_RPM = /\b(50|60)\s*(?:\|\s*)?Hz\s*(?:[|/@(-]\s*){0,3}(\d\s?\d{3})\s*\)?\s*(?:rpm|R\.\s?P\.\s?M\.?|r\/min)/gi;
+export function hzSpeeds(lines) {
+  const out = [];
+  for (const l of lines || []) for (const m of String(l).matchAll(HZ_RPM)) out.push({ hz: Number(m[1]), rpm: Number(m[2].replace(/\s/g, "")), line: String(l).trim() });
+  return out;
+}
+// Số cực của tờ: nhãn ("| Number of poles | 4", "| Pole number | 4", "| Pole极数 | 4") hay chữ ("Low Voltage Alternators - 4 pole",
+// "LSA 43.2 - 4 Pole", "4-Pole Three Phase Alternator", "Datasheet for 4 poles", "4 POLE Three Phase"); dòng tiêu đề Linz bị cắt
+// "| … alternator with AVR | - | 4" + dòng sau "poles". Bỏ dòng "URL:" / "Accessed:" của tệp lưu và dòng nói thiết bị khác
+// (máy cắt, công tắc). Trả mọi lần ghi [{ value, lines }]; người gọi chỉ nhận khi mọi lần cùng MỘT số.
+const POLE_LABEL = /^\|\s*(?:number of poles|pole number|no\.?\s*of\s*poles|pole\s*极数|极数)\s*\|\s*(\d{1,2})\s*(?:\||$)/i;
+const POLE_TEXT = /(?<![\d./])(\d{1,2})\s*-?\s*poles?\b/gi;
+const POLE_SKIP = /^\s*(?:URL|Accessed)\s*:|breaker|MCCB|switch|contactor|isolator/i;
+export function sheetPoles(text) {
+  const L = String(text).split("\n"), out = [];
+  L.forEach((l, i) => {
+    if (POLE_SKIP.test(l)) return;
+    const lab = l.trim().match(POLE_LABEL);
+    if (lab) { out.push({ value: Number(lab[1]), lines: [l.trim()] }); return; }
+    for (const m of l.matchAll(POLE_TEXT)) out.push({ value: Number(m[1]), lines: [l.trim()] });
+    const cut = /^\s*poles?\s*$/i.test(l) && i > 0 && (L[i - 1].match(/[|-]\s*(\d{1,2})\s*$/) || [])[1];
+    if (cut && !POLE_SKIP.test(L[i - 1])) out.push({ value: Number(cut), lines: [L[i - 1].trim(), l.trim()] });
+  });
+  return out;
+}
+// Số cực ghi ở CHÍNH dòng mục của một bảng Ratings Book ("4 POLE Three Phase", dòng `sec` trong `lines` của bản ghi).
+export function rowPoles(lines) {
+  for (const l of lines || []) { const m = String(l).match(/^\s*(\d{1,2})\s*POLE\b.*\b(?:Three|Single|3|1)\s+Phase\b/i); if (m) return { value: Number(m[1]), lines: [String(l).trim()] }; }
+  return null;
+}
