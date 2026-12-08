@@ -74,6 +74,7 @@ Lịch dò: send_later 45–60 phút.
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
 - (Codex review: Khoa 09/12 đã chốt 3 câu — R024 chỉ superadmin ghi; R188 không cách ly; làm cả Low. Ghi ở KE-HOACH-SUA.md mục 5.)
+- Codex bước 0 nhóm D xong (kiem\D-config.md, 46 mục: 43 đúng, 3 không đáng, 0 sai). 7 câu nghiệp vụ hỏi Khoa: xuất xứ R230, R240, R244, R250; xếp hạng R249, R237, R246 (đề xuất trong báo cáo: làm R249, R237 + đo top 30; R246 để sau).
 - (Câu mới phát sinh ghi thêm vào đây.)
 
 Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất (#1382 đã làm); dòng không ghi đầu phát → thêm đầu phát nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com (phiên máy làm); Codex review → sửa (bắt đầu bước 0).
