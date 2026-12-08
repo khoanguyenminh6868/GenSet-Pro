@@ -33,15 +33,13 @@ const low = (s) => String(s ?? "").normalize("NFC").toLowerCase().replace(/\s+/g
 // ---------- Tên nguồn (bản chuẩn) → id ----------
 // Ý động cơ (Q8) + vài ý điện chưa có trong PROT_CANON. Chữ so trên tên đã chuẩn hoá như protCore của web/spec-std.js (chữ thường,
 // "." "-" ":" "/" thành cách, bỏ hậu tố mức Shutdown / Warn / Warning / Alarm, bỏ tiền tố Gen / Genset / Generator / AC). Tên có tiền tố Aux / Mains / Bus / DC / mô-đun (AIN…) không vào đây.
-// "Low Level", "Low Pressure" (không nói chất gì), "Temp. Sensor Open" (hở mạch cảm biến ≠ "sự cố cảm biến" của HSMT) không nhận.
+// "Low Level", "Low Pressure" (không nói chất gì), "Temp. Sensor Open" (hở mạch cảm biến ≠ "sự cố cảm biến" của HSMT) không nhận vào ENGINE_SRC; từ 08/12/2026 web có id sensor_open (chỉ màn Thông số), vế HSMT không đòi id đó nên lá chấm không đổi.
+// Từ 08/12/2026 (B4 câu 1) sáu ý Q8 nằm ở PROT_CANON của web/spec-std.js (MỘT bảng, id + regex y như bảng cũ): ENGINE_SRC chỉ đọc lại từ đó, thêm high_oil_temp
+// (chưa được duyệt cho màn Thông số). Lá chấm HSMT không đổi.
+const Q8_IDS = ["low_oil_pressure", "high_coolant_temp", "low_fuel_level", "low_coolant_level", "charge_fail", "loss_of_phase"];
 export const ENGINE_SRC = [
-  ["low_oil_pressure", "Áp suất dầu thấp", /^(low oil pressure|oil pressure low|low op)$/],
-  ["high_coolant_temp", "Nhiệt độ nước làm mát / động cơ cao", /^(high temp(erature)?|engine temp(erature)? high|high engine temp(erature)?|high coolant temp(erature)?|coolant temp(erature)? high)$/],
+  ...Q8_IDS.map((id) => { const c = S.PROT_CANON.find((x) => x[0] === id); return [id, c[1], c[4]]; }),
   ["high_oil_temp", "Nhiệt độ dầu cao", /^(high oil temp(erature)?|oil temp(erature)? high)$/],
-  ["low_fuel_level", "Mức nhiên liệu thấp", /^(low fuel level|fuel level low)$/],
-  ["low_coolant_level", "Mức nước làm mát thấp", /^(low coolant level|coolant level low|low water level|water level low)$/],
-  ["charge_fail", "Lỗi sạc ắc quy", /^(charge alt(ernator)? fail(ure)?|fail(ed)? to charge)$/],
-  ["loss_of_phase", "Mất pha", /^loss of phase$/],
 ];
 // Tên tiếng Việt của id (PROT_CANON + ENGINE_SRC + ngắn mạch).
 export const ID_VI = new Map([...S.PROT_CANON.map(([id, vi]) => [id, vi]), ...ENGINE_SRC.map(([id, vi]) => [id, vi]), ["short_circuit", "Ngắn mạch (quá dòng tức thời, ANSI 50)"]]);
