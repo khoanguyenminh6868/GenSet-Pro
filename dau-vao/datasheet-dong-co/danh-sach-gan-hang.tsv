@@ -1,0 +1,751 @@
+type	model	hang	mien_hang	so_ncc
+engine	WD150D15	无锡动力	cần tạo hồ sơ hãng	6
+engine	WD129D11	无锡动力	cần tạo hồ sơ hãng	6
+engine	YN48GBZ	Yunnei	yunnei-power http://www.yunneidongli.com/	5
+engine	YN25GB	Yunnei	yunnei-power http://www.yunneidongli.com/	5
+engine	YN38GBZ	Yunnei	yunnei-power http://www.yunneidongli.com/	5
+engine	YN27GB	Yunnei	yunnei-power http://www.yunneidongli.com/	5
+engine	YN38GB	Yunnei	yunnei-power http://www.yunneidongli.com/	5
+engine	KPV1100	Kaipu	cần tạo hồ sơ hãng	4
+engine	KPV630	Kaipu	cần tạo hồ sơ hãng	4
+engine	KPV780	Kaipu	cần tạo hồ sơ hãng	4
+alternator	HCI444FS1	Stamford	stamford-avk-china https://www.stamford-avk.com/	3
+alternator	LSA51.2M60	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	3
+alternator	WT-274C	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	WT-274F	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	WT-274K	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	274K	Stamford	stamford-avk-china https://www.stamford-avk.com/	3
+alternator	WT-184H	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	WT-224F	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	WT-274D	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	WT-274G	Keliang	keliang-fuan https://motors-world.com/	3
+alternator	WT-274H	Keliang	keliang-fuan https://motors-world.com/	3
+engine	A498BD	Xinchai	xinchai https://www.xinchaipower.com/	3
+engine	C490BD	Xinchai	xinchai https://www.xinchaipower.com/	3
+engine	NC485BD	Xinchai	xinchai https://www.xinchaipower.com/	3
+engine	YN36GB	Yunnei	yunnei-power http://www.yunneidongli.com/	3
+engine	KP425	Kaipu	cần tạo hồ sơ hãng	3
+engine	QN26H612	乾能	cần tạo hồ sơ hãng	3
+engine	QN26H680	乾能	cần tạo hồ sơ hãng	3
+engine	QN28H1100	乾能	cần tạo hồ sơ hãng	3
+engine	QN28H1150	乾能	cần tạo hồ sơ hãng	3
+engine	QN28H843	乾能	cần tạo hồ sơ hãng	3
+engine	QN28H884	乾能	cần tạo hồ sơ hãng	3
+engine	QN28H960	乾能	cần tạo hồ sơ hãng	3
+engine	QN32H1280	乾能	cần tạo hồ sơ hãng	3
+engine	QN32H1340	乾能	cần tạo hồ sơ hãng	3
+engine	QN32H1420	乾能	cần tạo hồ sơ hãng	3
+engine	QN32H1480	乾能	cần tạo hồ sơ hãng	3
+engine	QN8H163	乾能	cần tạo hồ sơ hãng	3
+engine	QSK38-G27	Cummins	cần tạo hồ sơ hãng	3
+engine	YN27GBZ	Yunnei	yunnei-power http://www.yunneidongli.com/	3
+engine	1006TGA	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	1306.9TAG	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	1306.9TAG1	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	1306.9TAG3	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	1306.9TG2	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	2006TAG2	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	2006TTAG	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	2006TWG2	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3008TAG3A	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3008TAG4	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3012TAG2A	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3012TAG2B	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3012TAG3A	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3012TG	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	3012TWG2	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	4012TAG	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	4012TAG1	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	4012TWG2	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+engine	KP350	Kaipu	cần tạo hồ sơ hãng	3
+engine	KP441	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV1300	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV550	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV610	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV720	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV840	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV936	Kaipu	cần tạo hồ sơ hãng	3
+engine	KPV970	Kaipu	cần tạo hồ sơ hãng	3
+engine	T4.236	潍坊市长松柴油机有限责任公司	changsong-weifang http://www.changsongpower.com/	3
+alternator	LSA46.2L9	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	2
+alternator	UCI274C14	Stamford	stamford-avk-china https://www.stamford-avk.com/	2
+alternator	UCI274F14	Stamford	stamford-avk-china https://www.stamford-avk.com/	2
+alternator	WT-224D	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-224E	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-274E	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	HCI444D1	Stamford	stamford-avk-china https://www.stamford-avk.com/	2
+alternator	LSA50.2S4	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	2
+alternator	LSA 54.2L14	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	2
+alternator	LV634C	Stamford	stamford-avk-china https://www.stamford-avk.com/	2
+alternator	LV634D	Stamford	stamford-avk-china https://www.stamford-avk.com/	2
+alternator	WT-184F	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-184G	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-224G	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-274FS	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-C4D	Keliang	keliang-fuan https://motors-world.com/	2
+alternator	WT-C4ES	Keliang	keliang-fuan https://motors-world.com/	2
+engine	4D35ZD	Xinchai	xinchai https://www.xinchaipower.com/	2
+engine	A495BD	Xinchai	xinchai https://www.xinchaipower.com/	2
+engine	A4K41LD31	Xinchai	xinchai https://www.xinchaipower.com/	2
+engine	A4K41ZD	Xinchai	xinchai https://www.xinchaipower.com/	2
+engine	H16V190ZLZ-2	Jichai	jichai https://www.jichai.com/	2
+engine	A498BZD	Xinchai	xinchai https://www.xinchaipower.com/	2
+engine	12VAZD	Kaipu	cần tạo hồ sơ hãng	2
+engine	BF6M 1013 FC	Deutz	deutz-ag https://www.deutz.com/	2
+engine	BF6M1015-LA	Deutz	deutz-ag https://www.deutz.com/	2
+engine	DC09	Scania	scania-engines https://www.scania.com/	2
+engine	DC16	Scania	scania-engines https://www.scania.com/	2
+engine	KP206	Kaipu	cần tạo hồ sơ hãng	2
+engine	KP227	Kaipu	cần tạo hồ sơ hãng	2
+engine	KP250	Kaipu	cần tạo hồ sơ hãng	2
+engine	KP310	Kaipu	cần tạo hồ sơ hãng	2
+engine	KPV1200	Kaipu	cần tạo hồ sơ hãng	2
+engine	KPV420	Kaipu	cần tạo hồ sơ hãng	2
+engine	KPV450	Kaipu	cần tạo hồ sơ hãng	2
+engine	KPV510	Kaipu	cần tạo hồ sơ hãng	2
+engine	KPV660	Kaipu	cần tạo hồ sơ hãng	2
+engine	YN38GBZL	Yunnei	yunnei-power http://www.yunneidongli.com/	2
+alternator	LK224F	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	862FDMC434	Marathon	marathon-generators https://www.marathonelectric.com/	1
+alternator	NIANFENG NF184D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF184F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF184G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF184H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF224D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF224F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF224G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274DS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274FS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274K	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF314E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF314F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF314G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF314H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF314J	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF354D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF354E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF354F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF354H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF404C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF404D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF404E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF404F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF404G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF404H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF4541	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF454C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF454E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF454F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF454H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF564D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF564E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	STAFMORD 224E	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	STAFMORD LVI634E	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	STAFMORD LVI634G/1250KVA	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	STAFMORD UCI224D	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	UCDI274K14	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	UCI274E14	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	184J	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	734D	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	ASG164A	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG164B	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG164C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG164D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG184E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG184ES	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG184F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG184G	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG184J	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG224C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG224D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG224E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG224F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG224G	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG274C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG274F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG274G	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG274H	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG274J	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG274K	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG314C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG314D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG314E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG314F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG354C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG354D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG354E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG354F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG444D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG444E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG444F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG444FS	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG544D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG544E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG544F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG544FS	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634B	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634BS	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634D	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634G	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG634H	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG734A	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG734C	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG734E	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG734F	Agestar	agestar https://www.agestarem.com/	1
+alternator	ASG734G	Agestar	agestar https://www.agestarem.com/	1
+alternator	C184G20	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C184G28	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C224G40	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C224G50	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C224G64	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C274G120	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C274G160	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C274G200	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C274G80	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C314G320	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	C354G400	Kwise	kwise-generator https://kwisegenerator.com/	1
+alternator	EL 164A	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 164B	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	El 164C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 164D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 184E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 184F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 184G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 184H	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 184J	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 224C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 224D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 224E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 224F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 224G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 224GS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274H	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274J	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 274K	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314DS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314FS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 314G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354ES	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354FS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354GS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 354H	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404B	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404H	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 404I	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 504D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 504E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 504F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	EL 504G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 164B	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 164C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 164D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 184E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 184F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 184G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 184H	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 184J	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 224C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 224D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 224E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 224F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 224G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274H	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274J	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 274K	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 314D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 314E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 314F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 314FS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 314G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 354C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 354D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 354E	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 354ES	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 354FS	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 354G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 404C	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 404D	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 404F	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	ELS 404G	Easternlion	eastern-lion-fuan https://easternlion.net/	1
+alternator	GRM270-120	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM270-150	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM270-180	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM314-200	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM314-260	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM314-280	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM314-300	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM355-450	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM355-500	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM400-550	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM400-600	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	GRM400-728	Shangyan	shangyan-jiangsu https://www.sypower.com/	1
+alternator	Kingway KAI250	Kingway	cần tạo hồ sơ hãng	1
+alternator	Kingway KAI2500	Kingway	cần tạo hồ sơ hãng	1
+alternator	Kingway KAI313	Kingway	cần tạo hồ sơ hãng	1
+alternator	Kingway KAI6250	Kingway	cần tạo hồ sơ hãng	1
+alternator	LSA47.2VS1	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	1
+alternator	LSA49.1L10	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	1
+alternator	HJI-1000	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-10.8	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-112	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-1120	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-1240	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-1320	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-144	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-160	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-1664	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-1760	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-18	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-180	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-2000	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-22	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-240	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-25	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-260	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-280	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-30	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-300	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-320	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-34	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-360	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-40	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-400	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-450	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-48	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-500	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-550	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-58	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-600	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-640	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-6.5	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-68	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-728	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-80	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-800	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-8.8	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-904	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	HJI-96	Nenjo	nenjo-generator https://en.nenjo.cn/	1
+alternator	NIANFENG FD7H-4	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF184E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF274J	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NF454D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL184-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL184-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL224-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL224-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL224-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL224-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL274-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL274-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL274-DS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL274-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL274-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL274-J	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL4-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL4-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL5-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL5-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL5-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL5-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL5-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL6-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL6-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL6-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL6-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL6-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL7-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL7-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL7-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL7-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFL7-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-FS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-GS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS184-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS224-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS224-DS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS224-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS224-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS224-GS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS224-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-DS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-FS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-J	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS274-K	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS4-DS	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS4-ES	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS4-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS4-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS4-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS4-J	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS5-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS5-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS5-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS5-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS5-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS6-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS6-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS6-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS6-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS6-G	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS6-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS7-C	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS7-D	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS7-E	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS7-ES	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS7-F	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	NIANFENG NFS7-H	Nianfeng	nianfeng-fujian https://www.zgnfmotor.com/	1
+alternator	P80 LVSI804T	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	P80 LVSI804W	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	PM 144K	Stamford	stamford-avk-china https://www.stamford-avk.com/	1
+alternator	R-50-4	Leroy-Somer	leroy-somer-fuzhou https://www.leroy-somer.com/	1
+alternator	WR164D	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WR184E	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WR184G	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WR184H	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WR184J	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WR224E	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WR444FS	Werna	werna-alternator https://www.brushlessacgenerator.com/	1
+alternator	WT-164D	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-184E	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-184HS	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-224B	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-224C	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-274DS	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-274J	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C4C	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C4E	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C4F	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C4FS	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C5C	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C5D	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C5E	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C5ES	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C5F	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-C5FS	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-LV6B	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-LV6C	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-LV6D	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-LV6E	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-LV6F	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-LV6G	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-PI7A	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-PI7B	Keliang	keliang-fuan https://motors-world.com/	1
+alternator	WT-PI7C	Keliang	keliang-fuan https://motors-world.com/	1
+engine	NT855	Cummins	cần tạo hồ sơ hãng	1
+engine	1D81C	Hatz	hatz https://www.hatz-diesel.com/	1
+engine	6CT	Cummins	cần tạo hồ sơ hãng	1
+engine	A4K41LD	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	LT420	Honda	cần tạo hồ sơ hãng	1
+engine	TCG 2032	MWM	cần tạo hồ sơ hãng	1
+engine	3M78	Changchai	changchai http://www.changchai.com.cn/	1
+engine	495D 6	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	495ZD 1-4	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	4L88	Changchai	changchai http://www.changchai.com.cn/	1
+engine	6BT	Cummins	cần tạo hồ sơ hãng	1
+engine	A495BPG	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	A498BPG	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	C490BPG	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	COMLER12G312	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER12G313.5	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER12G315	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER12G316	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER12G318	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER16G320	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER16G324	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER16G325	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER16G622	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G304	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G305	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G307	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G308	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G31	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G401	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G401.5	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G402	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER4G403	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G310D	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G31.2	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G31.5	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G31.7	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G31.8	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G32	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G32.3	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G32.5	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G32.8	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G33	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G33.3	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G33.6	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G34	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G34.5	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G35	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G35.5	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G36	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G36.6	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G37.3	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G38	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLER6G39D	康姆勒	cần tạo hồ sơ hãng	1
+engine	COMLERG311D	康姆勒	cần tạo hồ sơ hãng	1
+engine	CZ380Q	Changchai	changchai http://www.changchai.com.cn/	1
+engine	CZ480Q	Changchai	changchai http://www.changchai.com.cn/	1
+engine	DP158LCF	Doosan	cần tạo hồ sơ hãng	1
+engine	DP158LDF	Doosan	cần tạo hồ sơ hãng	1
+engine	DP180LAF	Doosan	cần tạo hồ sơ hãng	1
+engine	DP180LBF	Doosan	cần tạo hồ sơ hãng	1
+engine	DP222LBF	Doosan	cần tạo hồ sơ hãng	1
+engine	EV80	Changchai	changchai http://www.changchai.com.cn/	1
+engine	Huafeng HF6105Q	Huafeng	cần tạo hồ sơ hãng	1
+engine	Huafeng HF6105ZQ	Huafeng	cần tạo hồ sơ hãng	1
+engine	K4100D-1	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	K4102D 1-1	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	KP8D280D2	Kaixun	cần tạo hồ sơ hãng	1
+engine	KPV4TDS	Kaixun	cần tạo hồ sơ hãng	1
+engine	KSD 1403 TC	Kohler	cần tạo hồ sơ hãng	1
+engine	N4105DS	Ricardo	ricardo-weifang https://www.ricardoengine.com/	1
+engine	NC485BPG	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	QSZ10-G11	Cummins	cần tạo hồ sơ hãng	1
+engine	QSZ10-G12	Cummins	cần tạo hồ sơ hãng	1
+engine	R4105D 1	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	R4105ZD 1-1	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	R4110D	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	R6105D 1-1	Weichai	weichai-power https://en.weichaipower.com/	1
+engine	TCG 3016	MWM	cần tạo hồ sơ hãng	1
+engine	V16 K	MWM	cần tạo hồ sơ hãng	1
+engine	VANGUARD 3564	Briggs & Stratton	cần tạo hồ sơ hãng	1
+engine	WD269TWD38	无锡动力	cần tạo hồ sơ hãng	1
+engine	YC6C935N-D30	SDEC	sdec http://www.sdec.com.cn	1
+engine	YC6TD840L-D31	Yuchai	yuchai https://en.yuchaidiesel.com/	1
+engine	ZN385Q	Changchai	changchai http://www.changchai.com.cn/	1
+engine	ZN485Q	Changchai	changchai http://www.changchai.com.cn/	1
+engine	ZN490B	Changchai	changchai http://www.changchai.com.cn/	1
+engine	10LT	PSI	cần tạo hồ sơ hãng	1
+engine	12K4300-E1	Kirloskar	cần tạo hồ sơ hãng	1
+engine	12K4300-E2	Kirloskar	cần tạo hồ sơ hãng	1
+engine	12V135AZLD-1	乾能	cần tạo hồ sơ hãng	1
+engine	12V2000G16F	MTU	cần tạo hồ sơ hãng	1
+engine	1B20	Hatz	hatz https://www.hatz-diesel.com/	1
+engine	3285 GM-C2	Mahindra	cần tạo hồ sơ hãng	1
+engine	3445TCIGM-C2	Mahindra	cần tạo hồ sơ hãng	1
+engine	3D11G3/A	RAYWIN	cần tạo hồ sơ hãng	1
+engine	3H50TIC	Hatz	hatz https://www.hatz-diesel.com/	1
+engine	3M18G0/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	3M18TG0/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	3M18TG1/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	3M18TG7/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	3N17D	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	3R1190ETA 4G1	Kirloskar	cần tạo hồ sơ hãng	1
+engine	3R550TA 4G1	Kirloskar	cần tạo hồ sơ hãng	1
+engine	41035 GM-C2	Mahindra	cần tạo hồ sơ hãng	1
+engine	4105ZLD	Ricardo	ricardo-weifang https://www.ricardoengine.com/	1
+engine	444 G-TCA-100	JCB	cần tạo hồ sơ hãng	1
+engine	4D30TIG01/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4D36TIG00/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4D36TIG01/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4D36TIG03/5	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4F24TIG11	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4F24TIG12	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4F24TIG15	RAYWIN	cần tạo hồ sơ hãng	1
+engine	4H50TIC	Hatz	hatz https://www.hatz-diesel.com/	1
+engine	4H50 TICD	Hatz	hatz https://www.hatz-diesel.com/	1
+engine	4K1080ETA 4G1	Kirloskar	cần tạo hồ sơ hãng	1
+engine	4K39D	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	4K41D	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	4K43D	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	4K43ZD	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	4R1190ETA 4G1	Kirloskar	cần tạo hồ sơ hãng	1
+engine	4V33	Xinchai	xinchai https://www.xinchaipower.com/	1
+engine	6135BZLD	乾能	cần tạo hồ sơ hãng	1
+engine	6135CZLD	乾能	cần tạo hồ sơ hãng	1
+engine	672 TA2G-170	JCB	cần tạo hồ sơ hãng	1
+engine	6.7LNA	PSI	cần tạo hồ sơ hãng	1
+engine	6.7LT	PSI	cần tạo hồ sơ hãng	1
+engine	6K1080ETA 4G1	Kirloskar	cần tạo hồ sơ hãng	1
+engine	6K1080ETA 4G2	Kirloskar	cần tạo hồ sơ hãng	1
+engine	6L25	Wartsila	wartsila https://www.wartsila.com/	1
+engine	6L25DF	Wartsila	wartsila https://www.wartsila.com/	1
+engine	6SL90ETA 4G2	Kirloskar	cần tạo hồ sơ hãng	1
+engine	6SL90ETA 4G3	Kirloskar	cần tạo hồ sơ hãng	1
+engine	7L25	Wartsila	wartsila https://www.wartsila.com/	1
+engine	7L25DF	Wartsila	wartsila https://www.wartsila.com/	1
+engine	8.1LT	PSI	cần tạo hồ sơ hãng	1
+engine	8300D/M	Zichai	zichai https://www.zichai.net/	1
+engine	8300D/M-2	Zichai	zichai https://www.zichai.net/	1
+engine	8L25	Wartsila	wartsila https://www.wartsila.com/	1
+engine	8L25DF	Wartsila	wartsila https://www.wartsila.com/	1
+engine	8M21G5D3/5	Baudouin	baudouin https://www.baudouin.com/	1
+engine	9L25	Wartsila	wartsila https://www.wartsila.com/	1
+engine	9L25DF	Wartsila	wartsila https://www.wartsila.com/	1
+engine	BF6L914	Deutz	deutz-ag https://www.deutz.com/	1
+engine	BF6M 1013 FC G1	Deutz	deutz-ag https://www.deutz.com/	1
+engine	BFM3	Deutz	deutz-ag https://www.deutz.com/	1
+engine	C13	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	C15	Caterpillar	cần tạo hồ sơ hãng	1
+engine	C18	Caterpillar	cần tạo hồ sơ hãng	1
+engine	C3.3	Caterpillar	cần tạo hồ sơ hãng	1
+engine	C4.4	Caterpillar	cần tạo hồ sơ hãng	1
+engine	C7.1	Caterpillar	cần tạo hồ sơ hãng	1
+engine	CP186FE	Chongqing Camel Power Machinery Co., Ltd	cameo-power https://www.cameopower.com/	1
+engine	D48-EH4	Huafeng	power-hf http://www.powerhf.com/	1
+engine	D6S246-35CR	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	D6T370-35CR	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	D6T440-35CR	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	D6T489-35CR	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	D703E0.GEN	VM Motori	vm-motori https://www.vmmotori.it/	1
+engine	D703TE0.GEN	VM Motori	vm-motori https://www.vmmotori.it/	1
+engine	D754TPE2.GEN	VM Motori	vm-motori https://www.vmmotori.it/	1
+engine	D756IPE2.GEN	VM Motori	vm-motori https://www.vmmotori.it/	1
+engine	DC48-EH10	Huafeng	power-hf http://www.powerhf.com/	1
+engine	DC48-EH2	Huafeng	power-hf http://www.powerhf.com/	1
+engine	DC48-EH5	Huafeng	power-hf http://www.powerhf.com/	1
+engine	DC48-EH7	Huafeng	power-hf http://www.powerhf.com/	1
+engine	DV10ETA 4G2	Kirloskar	cần tạo hồ sơ hãng	1
+engine	DV12ETA 4G2	Kirloskar	cần tạo hồ sơ hãng	1
+engine	DV16ETA	Kirloskar	cần tạo hồ sơ hãng	1
+engine	DV8ETA 4G2	Kirloskar	cần tạo hồ sơ hãng	1
+engine	DV8ETA 4G3	Kirloskar	cần tạo hồ sơ hãng	1
+engine	H4485G2	Mahindra	cần tạo hồ sơ hãng	1
+engine	H6935G1	Mahindra	cần tạo hồ sơ hãng	1
+engine	HTAA16EG5	磐古	cần tạo hồ sơ hãng	1
+engine	HTAA20EG1	磐谷	cần tạo hồ sơ hãng	1
+engine	HTAA20EG3	磐谷	cần tạo hồ sơ hãng	1
+engine	HTAA20EG5	磐谷	cần tạo hồ sơ hãng	1
+engine	HTAA24EG3	磐谷	cần tạo hồ sơ hãng	1
+engine	HTAA24EG5	磐谷	cần tạo hồ sơ hãng	1
+engine	HTAA40EG1	磐古	cần tạo hồ sơ hãng	1
+engine	HY120	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	HY200	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	HY60	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	HY80	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	J208	Jenbacher	cần tạo hồ sơ hãng	1
+engine	J312	Jenbacher	cần tạo hồ sơ hãng	1
+engine	J316	Jenbacher	cần tạo hồ sơ hãng	1
+engine	J412	Jenbacher	cần tạo hồ sơ hãng	1
+engine	J416	Jenbacher	cần tạo hồ sơ hãng	1
+engine	J420	Jenbacher	cần tạo hồ sơ hãng	1
+engine	KM292FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM295FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM2V100FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM2V105FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM2V88FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM2V92FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM2V95FE	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM375	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM380	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KM480	Wuxi Huayuan Kama Engine Co., Ltd.	hykama-wuxi https://www.hykama.com/	1
+engine	KP13G310D2	Kaipu	cần tạo hồ sơ hãng	1
+engine	KP15G500D2	Kaipu	cần tạo hồ sơ hãng	1
+engine	KP27G755D2	Kaipu	cần tạo hồ sơ hãng	1
+engine	KP27G830D2	Kaipu	cần tạo hồ sơ hãng	1
+engine	KP27G900D2	Kaipu	cần tạo hồ sơ hãng	1
+engine	KP535	Kaipu	cần tạo hồ sơ hãng	1
+engine	KP9D340D2	Kaipu	cần tạo hồ sơ hãng	1
+engine	KT13G310D	卡特	cần tạo hồ sơ hãng	1
+engine	KT15G500D	卡特	cần tạo hồ sơ hãng	1
+engine	KT16G610D	卡特	cần tạo hồ sơ hãng	1
+engine	KT27G700TLD	卡特	cần tạo hồ sơ hãng	1
+engine	KT27G755TLD	卡特	cần tạo hồ sơ hãng	1
+engine	KT29G843TLD	卡特	cần tạo hồ sơ hãng	1
+engine	KT30G1580TLD	卡特	cần tạo hồ sơ hãng	1
+engine	M2155G1	Mahindra	cần tạo hồ sơ hãng	1
+engine	NEF45TM2A.A96	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NEF45TM3.A120	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NEF67SM1.A125	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NEF67TE8P.A263	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NEF67TM3A.A156	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NEF67TM4.A170	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NEF67TM7.A200	FPT	fpt-industrial https://www.fptindustrial.com/	1
+engine	NW52D4	Ricardo	ricardo-weifang https://www.ricardoengine.com/	1
+engine	PHF-10	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF14L400	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF15L440	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF-18	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF-20	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF-26	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF3020ZX1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF3030Z1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF4035ZX1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF4050ZL1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF4075ZLD1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF6070ZL1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF6100ZL1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF6230ZL1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PHF6260ZL1Q1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	PTAA13EG5	磐古	cần tạo hồ sơ hãng	1
+engine	PTAA13EG7	磐古	cần tạo hồ sơ hãng	1
+engine	PTAA15EG3	磐古	cần tạo hồ sơ hãng	1
+engine	PTAA37EG3	磐古	cần tạo hồ sơ hãng	1
+engine	QN28H748	乾能	cần tạo hồ sơ hãng	1
+engine	QND13H280G2	乾能	cần tạo hồ sơ hãng	1
+engine	QND13H420G2	乾能	cần tạo hồ sơ hãng	1
+engine	QND27H755G2	乾能	cần tạo hồ sơ hãng	1
+engine	QND27H830G2	乾能	cần tạo hồ sơ hãng	1
+engine	QND27H900G2	乾能	cần tạo hồ sơ hãng	1
+engine	R3105D1-1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	R4110D40-1	Huafeng	power-hf http://www.powerhf.com/	1
+engine	R6105IZD	Ricardo	ricardo-weifang https://www.ricardoengine.com/	1
+engine	R6105IZLCD	Ricardo	ricardo-weifang https://www.ricardoengine.com/	1
+engine	S6R2-PTA-S	Mitsubishi	cần tạo hồ sơ hãng	1
+engine	SD27G755D2	申动	cần tạo hồ sơ hãng	1
+engine	SDG308	申动	cần tạo hồ sơ hãng	1
+engine	SDG330	申动	cần tạo hồ sơ hãng	1
+engine	SDG515	申动	cần tạo hồ sơ hãng	1
+engine	SDNTV1200	申动	cần tạo hồ sơ hãng	1
+engine	SDV1100	申动	cần tạo hồ sơ hãng	1
+engine	SDV420	申动	cần tạo hồ sơ hãng	1
+engine	SDV450	申动	cần tạo hồ sơ hãng	1
+engine	STA57EG1	磐谷	cần tạo hồ sơ hãng	1
+engine	STA57EG3	磐谷	cần tạo hồ sơ hãng	1
+engine	STA57EG5	磐谷	cần tạo hồ sơ hãng	1
+engine	STA57EG7	磐谷	cần tạo hồ sơ hãng	1
+engine	STA76EG3	磐谷	cần tạo hồ sơ hãng	1
+engine	STA76EG5	磐谷	cần tạo hồ sơ hãng	1
+engine	STA95EG1	磐谷	cần tạo hồ sơ hãng	1
+engine	STA95EG3	磐谷	cần tạo hồ sơ hãng	1
+engine	STAA57EG3	磐谷	cần tạo hồ sơ hãng	1
+engine	STAA57EG7	磐谷	cần tạo hồ sơ hãng	1
+engine	TCG 2020	MWM	cần tạo hồ sơ hãng	1
+engine	TCG3016V16S	MWM	cần tạo hồ sơ hãng	1
+engine	TD234V6	河南柴油机重工有限责任公司	hnd-henan http://www.hnd.com.cn/	1
+engine	TD234V8	河南柴油机重工有限责任公司	hnd-henan http://www.hnd.com.cn/	1
+engine	V2203-K3A	Kubota	kubota-wuxi	1
+engine	YD480G	Yangdong	yangdong http://m.yangdong.net/	1
+engine	YN48GBZL	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	YN4R	Yunnei	yunnei-power http://www.yunneidongli.com/	1
+engine	YN6GL 155	Yunnei	yunnei-power http://www.yunneidongli.com/	1
