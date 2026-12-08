@@ -43,7 +43,7 @@ Khoa chốt 08/12 sáng (đã ghi bộ nhớ): (1) CHO tạo hồ sơ hãng chư
 Khoa chốt 08/12 lần 2: (3) dropspec xi lanh / dung tích green-power DP158CC/CD + DP086CB, chưa fixspec; (6) mã động cơ theo tờ riêng, xi lanh / dung tích theo tờ hãng (không có → trống), công suất theo tờ riêng; (8A) giữ như đề xuất; (9 câu 1) thêm 6 ý động cơ; (11) KHÔNG bật bot máy — Khoa dùng sandbox; (12) ok bật GENBID_STD_CTL.
 
 Còn chờ Khoa:
-- Đặc tả "8 cấu hình đúng nhất" (khi phiên đặc tả xong).
+- Đặc tả "8 cấu hình đúng nhất": Khoa 08/12 duyệt câu 1–5 (bộ nhớ config-suggest-bo-phan); câu 6 (trần hãng) và 7 (số cấu hình ghép) đã giải thích + đề xuất tối ưu, chờ chốt. Bước 1 (chấm mục mở của bản sao, scoreOf bỏ "chưa chấm") giao `session_011tAj4PeETwq3cVVD3auC8H` 08/12 02:59Z.
 - Codex review 336 mục (01/12).
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
