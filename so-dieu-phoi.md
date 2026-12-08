@@ -15,7 +15,8 @@ VIỆC MỞ:
 - 00:09Z giao phiên TRÊN MÁY session_011tAj4RimNHm6qYPFjuBBpH (sonnet): kiểm từng tờ → nghiem-thu/to-hang-0812.tsv, nạp cn/ cho hãng đã có hồ sơ, đo top 30, PR nháp. Xong → soát độc lập (Opus) theo khuôn.
 - 00:12Z nhắn phiên kiểm tờ: Khoa cho tạo hồ sơ hãng → PR 2 riêng sau PR 1.
 - 00:17Z giao 3 phiên cloud (sonnet, PR nháp → soát Opus): B4 câu 2 a–d `session_011tAj4QpjmQ75JbUvkarTuz`; xếp hạng "cần xác nhận NCC khác" = chưa rõ `session_011tAj4SPxoN3mR6F9qXN1jj`; green-power cc + 19 ô trống #1343 `session_011tAj4NDV9wATQvgiWDviEb`.
-- Phiên điều tra `session_011tAj4Q9CzD2smDQYiFUAJK`: Khoa 08/12 GIAO cho điều phối. Mọi PR đã merge; còn câu "agent nhỏ Tìm NCC chấm lại 21 mục tổ máy bản sao BĐK NCC chào" — đã hỏi phiên giải thích, trình Khoa; xong thì đóng.
+- Phiên điều tra IB2600601829: ĐÃ ĐÓNG 08/12 (Khoa giao điều phối). Câu agent nhỏ chấm lại 21 mục → Khoa đổi hướng: cấu hình tạo thêm phải để có cấu hình ĐÚNG NHẤT; Gợi ý cần "không NCC nào phù hợp → 3 cấu hình ghép từ datasheet động cơ + đầu phát + BĐK + 5 cấu hình NCC gần đúng nhất".
+- 00:46Z giao phiên ĐẶC TẢ (opus, không code) `session_011tAj4NHMZwqpDywKvbjLwh` → nghiem-thu/goi-y-3-ghep-5-ncc.md + câu cần Khoa.
 Lịch dò: send_later 90 phút (ít việc chạy).
 
 ## VIỆC MỞ KHÁC
@@ -35,7 +36,7 @@ Khoa chốt 08/12 sáng (đã ghi bộ nhớ): (1) CHO tạo hồ sơ hãng chư
 Khoa chốt 08/12 lần 2: (3) dropspec xi lanh / dung tích green-power DP158CC/CD + DP086CB, chưa fixspec; (6) mã động cơ theo tờ riêng, xi lanh / dung tích theo tờ hãng (không có → trống), công suất theo tờ riêng; (8A) giữ như đề xuất; (9 câu 1) thêm 6 ý động cơ; (11) KHÔNG bật bot máy — Khoa dùng sandbox; (12) ok bật GENBID_STD_CTL.
 
 Còn chờ Khoa:
-- Phiên điều tra: agent nhỏ Tìm NCC chấm lại 21 mục bản sao BĐK NCC chào? (chờ phiên giải thích)
+- Đặc tả "3 cấu hình ghép + 5 NCC" (khi phiên đặc tả xong).
 - Codex review 336 mục (01/12).
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
