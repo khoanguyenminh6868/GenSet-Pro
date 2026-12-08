@@ -1,0 +1,19 @@
+dòng mất 81 tìm được lý do 81 lượt 30
+7 (3 lượt) 1206FE70TTAG3 | compr | tỉ số nén 16.5:1, HSMT ghi 17.5:1 | vd IB2200069185#0
+3 (1 lượt) 1206FE70TTAG3 | disp | có bộ điều khiển hãng HSMT nêu,NCC có hồ sơ bộ điều khiển ComAp, Deep Sea, SmartGen,dung tích 7.01 L < 8.3 L HSMT yêu cầu | vd IB2200067764#0
+2 (1 lượt) 1206FE70TTAG3 | maxDisp | dung tích 7.01 L > 5.89 L HSMT cho phép | vd IB2200004914#0
+2 (1 lượt) 1206FE70TTAG4 | compr | tỉ số nén 16.5:1, HSMT ghi 16:1 | vd IB2300147640#0
+12 (6 lượt) 1206FE70TTAG4 | disp | dung tích 7.01 L < 7.15 L HSMT yêu cầu | vd IB2200015953#0
+2 (1 lượt) 1206FE70TTAG4 | disp,compr | dung tích 7.01 L < 7.98 L HSMT yêu cầu,tỉ số nén 16.5:1, HSMT ghi 17:1 | vd IB2300364488#0
+14 (6 lượt) 1706JE93TAG1 | compr | có bộ điều khiển hãng HSMT nêu,NCC có hồ sơ bộ điều khiển ComAp, Deep Sea, SmartGen,tỉ số nén 17.0:1, HSMT ghi 16.6:1 | vd IB2300158982#0
+3 (3 lượt) 2506AE15TAG3 | compr | NCC có hồ sơ bộ điều khiển Deep Sea DSE6110, Deep Sea DSE7320, Deep Sea DSE8610,bộ điều khiển có datasheet hãng,cần xác nhận tần số: dòng không ghi tần số; NCC  | vd IB2200083057#0
+6 (3 lượt) 2506AE15TAG4 | compr | NCC có hồ sơ bộ điều khiển Deep Sea DSE6110, Deep Sea DSE7320, Deep Sea DSE8610,bộ điều khiển có datasheet hãng,cần xác nhận tần số: dòng không ghi tần số; NCC  | vd IB2200083057#0
+6 (3 lượt) 2806DE18TAG1A | compr | tỉ số nén 18.0:1, HSMT ghi 16.7:1 | vd IB2200083057#0
+2 (1 lượt) 5008AE30TAG2 | compr | tỉ số nén 13.8:1, HSMT ghi 13.9:1 | vd IB2300005377#0
+4 (2 lượt) 5012ACE46TAG1 | compr | tỉ số nén 13.8:1, HSMT ghi 14:1 | vd IB2400064176#0
+4 (2 lượt) 5012ACE46TAG2 | compr | tỉ số nén 13.8:1, HSMT ghi 14:1 | vd IB2400064176#0
+6 (3 lượt) 5012ACE46TAG3 | compr | tỉ số nén 13.8:1, HSMT ghi 14:1 | vd IB2400064176#0
+2 (1 lượt) 5012ACE46TAG4 | compr | tỉ số nén 13.8:1, HSMT ghi 13.5:1 | vd IB2500281552#0
+1 (1 lượt) 6068HFG05 | disp | cần xác nhận nơi sản xuất động cơ,dung tích 6.72 L < 7.01 L HSMT yêu cầu | vd IB2400362865#0
+2 (1 lượt) 904JE36TAG3 | compr | tỉ số nén 17:1, HSMT ghi 18:1 | vd IB2300089882#0
+3 (2 lượt) 904JE36TAG3 | disp | dung tích 3.62 L < 4.3 L HSMT yêu cầu | vd IB2300239791#0
