@@ -13,7 +13,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (08/12/2026 17:10Z UTC = 00:10 09/12 giờ VN)
 
-- main = aa18613a (#1378 merge 18:46Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378 cùng các PR bộ nhớ.
+- main = 1d4bc562 (#1381 merge 19:33Z). Ngày 08/12 đã merge #1356, #1357, #1362, #1366, #1371, #1372, #1369, #1377, #1378, #1381 cùng các PR bộ nhớ.
 - Cờ: GENBID_STD_ENGINE và GENBID_STD_CTL BẬT. GENBID_COMPOSED (cấu hình ghép) TẮT, chưa bật trước khi PR 3 merge (sửa S1, S2 của soat-1372).
 - Bot máy KHOAMINIPC TẮT (Khoa dùng sandbox, đừng hỏi bật).
 - Repo PUBLIC lại từ 08/12 (Actions vượt 100 %).
@@ -21,7 +21,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 PR mở / phiên đang chạy:
 - Phiên MÁY `session_011tAj4RimNHm6qYPFjuBBpH` (to-hang-0812), chuỗi nạp tờ hãng:
-  - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30 (18:14Z báo còn ~50 phút).
+  - #1365 (lô 2) gộp main 5a5e97f4, đang đo top 30 (18:14Z báo còn ~50 phút; 19:35Z chưa xong, đã nhắn hỏi + gộp main mới nếu xung đột).
   - Đo xong: giao SOÁT GỘP #1365 + #1367 (lô 3), kiểm cả weichai.com.vn = đại lý, rồi merge.
   - Sau đó nạp agy lô 4 thành PR riêng (dùng nghiem-thu/kiem-agy-lo4.tsv, Khoa đã chốt 6 câu).
 - #1369 MODEL_MAKES + #1377 xuất xứ tên hãng mới (phiên `session_011tAj4SNQnQMwvVbKihcCuA`):
@@ -29,11 +29,11 @@ PR mở / phiên đang chạy:
   - XONG: #1369 merge c2cabda6, #1377 merge 89e0f791 (điều phối soát nhẹ MAKE_ORIGIN 22 tên, CI xanh). Phiên đã đóng. → chuyển sang sổ đã khép.
 - Gợi ý 8 cấu hình PR 3 (phiên `session_011tAj4MzGuKUbhrUxozhodi`):
   - Nội dung: bỏ ctlTwin / ctlLowTwin thành ghi chú, đưa makerAltFix lên prep, sửa S1 (BĐK cùng bậc thì AMF trước) và S2 (wholeSupplier).
-  - PR nháp #1381 (0bed4b97). 17:57Z giao soát độc lập `session_011tAj4QTbXA5LR8KYLjSBc3` → nghiem-thu/soat-1381.md. Phiên tác giả giữ lại để sửa theo soát. Hai câu → mục CẦN XÁC NHẬN.
-  - Đạt → merge. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
+  - #1381 ĐÃ MERGE (1d4bc562, soat-1381.md ĐẠT; cờ tắt y main). 19:34Z giao phiên tác giả PR 3b (N1 fixFirst gồm dòng không ghi đầu phát, N2/Q1 tầng BĐK NCC khác theo đặc tả, N3 test makerAltFix, N4–N5) rồi PR 4. Hai câu → mục CẦN XÁC NHẬN.
+  - PR 3b xong → soát độc lập → merge. Sau đó PR 4 (web), rồi chạy thử 2–3 gói trên máy Khoa với cờ bật, đo thời gian lượt.
 - #1378 bộ đọc tờ hãng HTML: XONG, merge aa18613a (soat-1378.md ĐẠT; mô tả ghi +102 fact, đúng là +80). Hai phiên đã đóng. Hoãn: HD Hyundai 6 trang, MHI 4 trang → nạp sau #1365 / #1367.
 - agy lô 5 (genbid-work\agy\datasheet-lo5): tìm lại 2.460 dòng "none" của lô 4.
-  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (18:44Z): 210 / 2.460, đang chạy.
+  - Mỗi lượt 15 dòng, tối đa 30 phút. Lần dò cuối (19:31Z): 300 / 2.460, đang chạy.
   - Chạy nền bằng `Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`. Script dừng thì chạy lại.
   - Xong → giao kiểm như lô 4 (nghiem-thu/kiem-agy-lo4.md).
 
@@ -69,9 +69,9 @@ Lịch dò: send_later 45–60 phút.
 
 - Codex review 336 mục (01/12).
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- Gợi ý PR 3 (#1381), tác giả và điều phối đề xuất GIỮ, PR đang làm theo đề xuất:
-  1. BĐK cấu hình ghép: NCC chào bậc cao hơn đứng trước BĐK tờ hãng bậc thấp hơn (601829-80: DSE7320 của genmac thay DSE4520 MKII tờ hãng). Khác: chỉ cho NCC chào thắng khi cùng bậc.
-  2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép.
+- Gợi ý (#1381 đã merge, cờ tắt; PR 3b đang sửa), 2 câu:
+  1. BĐK cấu hình ghép khi NCC KHÁC của lượt (không bán động cơ đó) chào bộ bậc cao hơn bộ thấp nhất đủ của tờ hãng. Ví dụ 601829-80: cả 8 ghép thành DSE7320 của genmac (bậc 73) thay DSE4520 MKII tờ hãng (bậc 45). Soát độc lập + điều phối đề xuất: theo đặc tả, NCC có dòng của chính động cơ chào thì giữ; NCC khác chỉ thắng khi không cao bậc hơn, còn lại lấy tờ hãng + ghi "NCC X chào …". PR 3b đang làm theo đề xuất này (tác giả ban đầu đề xuất ưu tiên NCC chào).
+  2. Dòng NCC không ghi đầu phát → cấu hình NCC để trống đầu phát (trước code tự thêm đầu phát tờ hãng); bản có đầu phát là cấu hình ghép (PR 3b sửa N1 để bản ghép luôn có). Cả tác giả và soát đề xuất GIỮ.
 - (Câu mới phát sinh đêm 08/12 → 09/12 ghi thêm vào đây.)
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
