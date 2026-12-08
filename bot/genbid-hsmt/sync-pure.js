@@ -1130,6 +1130,23 @@ function failShotsToDrop(names, keep = 10) {
   const old = new Set(bases.slice(keep));
   return names.filter((n) => old.has(re.exec(n)?.[1]));
 }
+// A translation request folder: part-<i>.txt written by prep, result-<i>.json by the model. have = the results in part
+// order, missing = the part numbers with no result (a round stopped midway: nothing of it is published).
+function translationParts(names) {
+  const num = (re) => names.map((n) => re.exec(n)?.[1]).filter((x) => x !== undefined).map(Number).sort((a, b) => a - b);
+  const results = num(/^result-(\d+)\.json$/), got = new Set(results);
+  return { have: results.map((i) => `result-${i}.json`), missing: num(/^part-(\d+)\.txt$/).filter((i) => !got.has(i)) };
+}
+// What a Sync still owes the new tenders once the feed lists them (file downloads, automatic Phân tích): kept on this PC
+// until done, so a Sync that stops half way is finished by the next one. files = file requests, auto = tenders (with `at`).
+// A new entry replaces the saved one of the same tender; saved ones older than `days` are dropped.
+function syncTodo(saved, files, auto, nowMs, days = 3) {
+  const merge = (old, add, key, time) => [...(old || []).filter((x) => nowMs - Date.parse(x?.[time] || "") <= days * 864e5 && !add.some((a) => a[key] === x[key])), ...add];
+  return {
+    files: merge(saved?.files, files, "key", "requestedAt"),
+    auto: merge(saved?.auto, auto.map((t) => ({ ...t, at: new Date(nowMs).toISOString() })), "notifyNo", "at"),
+  };
+}
 // The schedule file after a scheduled Sync of `slot` succeeded: that slot needs no more tries (GenBid-Bot.ps1 sets retry first).
 function scheduleAfterOk(s, slot) {
   if (!s?.retry || s.retry.slot !== slot) return s;
@@ -1243,5 +1260,5 @@ module.exports = {
   askCut, askTrace, normTxt, numsOf, sourceOf, found, nearby, scoreItems, checkSupplier, SELF_KINDS,
   SELF_STATUS, subSections, SELF_AS, selfCheckItems, checkSelfChecks, checkResult,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unsafeEntry, unrarList, tarList, archiveRefusal, UNRAR_EXIT, unrarFail, tarFail, isNulFile, pdfNeedsOcr,
-  WRITE_BATCH, batchRows,
+  WRITE_BATCH, batchRows, translationParts, syncTodo,
 };
