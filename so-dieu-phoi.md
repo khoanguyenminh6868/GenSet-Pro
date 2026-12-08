@@ -39,13 +39,14 @@ PR mở / phiên đang chạy:
   - Chạy nền bằng `Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`. Script dừng thì chạy lại.
   - Xong → giao kiểm như lô 4 (nghiem-thu/kiem-agy-lo4.md).
 
+- 09/12 Khoa giao (mục chưa giao cũ 1 brochure, 4 bảng ngang, 5 S1L2-R1, 6 HD Hyundai), 22:42Z, cùng vùng mã đọc tờ hãng → PR mở thì soát độc lập, merge lần lượt, phiên sau gộp main trước:
+  - Brochure nhiều model (Stamford S4 / S7, ~197 dòng, 136 động cơ có công suất chỉ trong brochure) + HD Hyundai bore 123 × 155 / 111 × 139: `session_011tAj4Nk1wTPoaXeq95nPwq`, 2 PR, trang-thai/brochure-nhieu-model.md.
+  - Bảng NGANG Yuchai 12 + Weichai 5 trang (#1378), ô gộp hàng: `session_011tAj4SE5F3dY71QPUNrv8Y`, trang-thai/bang-ngang.md.
+  - Tách tờ S1L2-R1 (tờ 1085) theo số pha / winding: `session_011tAj4NFPW5dVVMnGJzws3L`, trang-thai/s1l2-r1.md.
+
 Việc chưa giao (theo thứ tự):
-1. Lô agy CHỈ tìm công suất động cơ, sau khi nạp lô 4–5. Hiện 4.660 / 6.305 động cơ không có kWm / HP trong bản chuẩn; lô 4 bù tối đa 221.
-2. Sửa xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md), sau PR 3 Gợi ý. Xong thì nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ.
-3. Tách tờ S1L2-R1 một pha theo số pha / winding (tờ 1085 đã rút khỏi #1356).
-4. Nhỏ: HD Hyundai mất cặp bore 123 × 155 / 111 × 139 do bỏ dòng Stroke (soat-1357-lan2).
-4b. catalog.js chưa đọc bảng NGANG (model là cột) nên 12 trang Yuchai + 5 Weichai của #1378 chưa ra fact; kèm ô gộp hàng bảng Yuchai (soat-1378.md, bẫy ở suppliers/CLAUDE.md).
-5. Brochure / leaflet nhiều model (Stamford S4 / S7, lô 3–4 có 197 dòng đạt dạng brochure): bộ đọc hiện gắn sai model.
+1. Lô agy CHỈ tìm công suất động cơ (agy hết hạn mức tới ~14/12). Hiện 4.660 / 6.305 động cơ không có kWm / HP.
+2. Sửa xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md). Xong thì nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ.
 
 Tờ hãng 08/12 (genbid-work\datasheet-hang\): kiểm từng dòng ở nghiem-thu/to-hang-0812.tsv (Codex lô 1–2, agy lô 1–3) và nghiem-thu/kiem-agy-lo4.tsv.
 
