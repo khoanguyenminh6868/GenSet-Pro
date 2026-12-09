@@ -34,6 +34,16 @@ Describe 'Sync-DieuPhoi.ps1' {
         Assert-Match $log 'git add'
         Assert-Match $log 'git push'
     }
+    It 'còn index.lock: báo lỗi và chỉ ra tệp khoá' -Skip:$NotWindows {
+        $p = New-Pair 'khoa'
+        Write-BotText (Dp $p 'A' 'so.md') "một`n"
+        Sync-Dp $p 'A' | Out-Null
+        Write-BotText (Dp $p 'A' 'so.md') "hai`n"
+        Write-BotText (Dp $p 'A' '.git\index.lock') ''
+        $r = Sync-Dp $p 'A'
+        Assert-Eq $r.Code 1
+        Assert-Match $r.Out 'còn tệp khoá git.*index\.lock'
+    }
     It 'xung đột ở tệp .tsv: lượt sau không commit dấu xung đột' -Skip:$NotWindows {
         $p = New-Pair 'tsv'
         Write-BotText (Dp $p 'A' 'do.tsv') "gốc`n"

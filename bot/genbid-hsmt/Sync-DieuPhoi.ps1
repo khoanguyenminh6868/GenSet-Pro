@@ -18,8 +18,10 @@ param(
     [switch]$Quiet,
     [string]$Url = 'https://github.com/khoanguyenminh6868/GenSet-Pro.git',   # khác chỉ để thử
     [string]$Machine = $env:COMPUTERNAME,
-    [int]$GitTimeoutSec = 300
+    [int]$GitTimeoutSec = 300,
+    [int]$RunTimeoutSec = 480   # cả lượt, dưới giới hạn 10 phút của tác vụ
 )
+$Run = [Diagnostics.Stopwatch]::StartNew()
 $ErrorActionPreference = 'Stop'
 $Dir = Join-Path $Root 'genbid-work\dieu-phoi'
 $Br = 'dieu-phoi'
@@ -54,20 +56,24 @@ function G {
     $psi.UseShellExecute = $false; $psi.CreateNoWindow = $true
     $psi.RedirectStandardOutput = $true; $psi.RedirectStandardError = $true
     $psi.StandardOutputEncoding = [Text.Encoding]::UTF8; $psi.StandardErrorEncoding = [Text.Encoding]::UTF8
+    $limit = [Math]::Min($GitTimeoutSec, $RunTimeoutSec - [int]$Run.Elapsed.TotalSeconds)
+    if ($limit -le 0) { throw "cả lượt quá $RunTimeoutSec giây, dừng trước git $($args[0])" }
     Note "[$PID] git $($args[0])"
     $t = [Diagnostics.Stopwatch]::StartNew()
     $p = [Diagnostics.Process]::Start($psi)
     $o = $p.StandardOutput.ReadToEndAsync(); $e = $p.StandardError.ReadToEndAsync()
-    if (-not $p.WaitForExit($GitTimeoutSec * 1000)) {
+    if (-not $p.WaitForExit($limit * 1000)) {
         $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
         try { & taskkill.exe /T /F /PID $p.Id 2>&1 | Out-Null } finally { $ErrorActionPreference = $eap }
-        throw "git $($args[0]) quá $GitTimeoutSec giây, đã tắt"
+        throw "git $($args[0]) quá $limit giây, đã tắt"
     }
     $global:LASTEXITCODE = $p.ExitCode
     # Tiến trình cháu còn giữ ống thì không chờ mãi.
     $err = if ($e.Wait(30000)) { $e.Result } else { '' }
     $out = if ($o.Wait(30000)) { $o.Result } else { throw "git $($args[0]): không đọc được kết quả" }
     if ($t.Elapsed.TotalSeconds -ge 10) { Note "[$PID] git $($args[0]) mất $([int]$t.Elapsed.TotalSeconds) giây" }
+    # Lệnh hỏng: giữ câu lỗi thật của git trong log (grep thoát 1 = không thấy, bình thường).
+    if ($p.ExitCode -and $args[0] -ne 'grep') { Note "[$PID] git $($args[0]) thoát $($p.ExitCode): $(@($err -split "`r?`n" | Where-Object { $_ }) | Select-Object -Last 1)" }
     # stderr trước, stdout sau: nơi gọi lấy dòng cuối làm giá trị (rev-parse, rev-list --count).
     @(($err + "`n" + $out) -split "`r?`n" | Where-Object { $_ })
 }
@@ -189,6 +195,12 @@ function Sync {
     $script:state = "đẩy $($changed.Count) tệp, kéo $pulled commit từ máy khác"
     if ($renamed.Count) { $script:state += "; tệp trên máy khác bản GitHub đã đổi tên, cần gộp tay: $($renamed -join '; ')" }
 }
+$Run.Restart()   # thời hạn cả lượt tính từ lúc giữ được khoá
 try { Sync | Out-Null } catch { $script:state = "lỗi: $($_.Exception.Message)" } finally { $mx.ReleaseMutex() }
+# Git bị tắt giữa chừng để lại tệp khoá: mọi lượt sau hỏng với câu lỗi lạc hướng, nên nói thẳng.
+if ($script:state -match 'lỗi') {
+    $locks = @(Get-ChildItem (Join-Path $Dir '.git') -Recurse -Filter '*.lock' -File -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName })
+    if ($locks.Count) { $script:state += "; còn tệp khoá git, kiểm không còn git chạy rồi xoá: $($locks -join ', ')" }
+}
 Say "SUMMARY: sổ điều phối $Me - $script:state"
 if ($script:state -match 'XUNG ĐỘT|DẤU XUNG|lỗi') { exit 1 }
