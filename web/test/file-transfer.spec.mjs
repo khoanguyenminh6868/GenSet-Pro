@@ -177,6 +177,19 @@ test.describe("tệp báo giá NCC", () => {
     expect(w.data.rows[0].files.map((f) => f.id)).toEqual(["f-pdf"]);
     expect(w.data.memo).toBe("giữ");
   });
+
+  // R318: không lưu được danh sách thì không xoá tệp trên máy chủ, danh sách trên màn hình về như cũ.
+  test.describe("DB không ghi được", () => {
+    test.use({ patch: { colls: { quote: QUOTE }, failSet: ["quote"] } });
+    test("xoá tệp: không gọi /api/quote delete, báo chưa lưu được, tệp còn trong danh sách", async ({ page }) => {
+      await openQuote(page, {});
+      await page.locator('[data-qdel="r1:1"]').click();
+      await page.locator("#qDelOk").click();
+      await expect(toast(page)).toContainText("Chưa lưu được");
+      expect((await net(page)).quote).toEqual([]);
+      await expect(page.locator("#dbody .docrow")).toHaveCount(2);
+    });
+  });
 });
 
 // ---------- Bỏ tệp do bot tải (Khoa 24/11/2026: bỏ được từng tệp, không chỉ tệp tải tay) ----------
@@ -206,6 +219,24 @@ test.describe("bỏ tệp do bot tải", () => {
     expect(t).toContain("--- Tệp: Chương V (webform) ---\nCCC");
     expect(t).toContain("--- Tệp: B (BỊA).pdf ---\nBBB");
     expect(t).not.toContain("AAA");
+  });
+
+  // R322: danh sách tệp được tải lại (bản ghi mới, object mới) khi hộp xác nhận đang mở: vẫn bỏ đúng tệp đã chọn.
+  test("danh sách tải lại lúc hộp xác nhận đang mở: vẫn bỏ đúng tệp", async ({ page }) => {
+    await openApp(page, "#goi/" + KEY);
+    await expect(page.locator("#dbody .docrow")).toHaveCount(2);
+    await page.locator('[data-pdel="0"]').click();
+    await expect(page.locator("#pDelOk")).toBeVisible();
+    await page.evaluate(async (k) => {
+      const db = await window.claude.use("db");
+      const cur = (await db.doc("hsmt/" + k).get()).data();
+      await db.doc("hsmt/" + k).set({ ...cur, updatedAt: new Date().toISOString() });
+    }, KEY);
+    await page.waitForTimeout(100);
+    await page.locator("#pDelOk").click();
+    await expect(toast(page)).toContainText("Đã bỏ tệp");
+    await expect(page.locator("#dbody .docrow .fn")).toHaveText("B (BỊA).pdf");
+    expect((await writesOf(page, "hsmt/" + KEY)).at(-1).data.files.map((f) => f.name)).toEqual(["B (BỊA).pdf"]);
   });
 });
 

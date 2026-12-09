@@ -59,11 +59,14 @@ await (async () => {
   }
   if (!files.size) return { notifyNo, files: [], error: "Không thấy tệp nào trên trang gói thầu." };
   // Tên trùng (thường gặp: "Chuong 5.pdf" ở hai chỗ) được đánh số để không ghi đè nhau.
-  const used = new Map();
+  // So tên đã phát ra, theo đúng tên tệp GenBid-HSMT.ps1 sẽ ghi (Get-SafeName): "Appendix (1).pdf" có sẵn trên trang
+  // không được trùng với bản đánh số của "Appendix.pdf".
+  const used = new Set(), safe = (s) => String(s).replace(/[\\/:*?"<>|]+/g, "_").trim().toLowerCase();
   const out = [...files].map(([id, name]) => {
-    const n = used.get(name.toLowerCase()) || 0;
-    used.set(name.toLowerCase(), n + 1);
-    return { id, name: n ? name.replace(/(\.[^.]*)?$/, ` (${n})$1`) : name };
+    let free = name;
+    for (let n = 1; used.has(safe(free)); n++) free = name.replace(/(\.[^.]*)?$/, ` (${n})$1`);
+    used.add(safe(free));
+    return { id, name: free };
   });
   return { notifyNo, files: out };
 })()

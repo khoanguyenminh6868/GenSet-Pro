@@ -52,9 +52,9 @@ const writeJson = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true })
 const {
   sig, isDecisionFile, has, isGenset, histUrl, histTender, histWinningPrice, histPower, histNeedsConfig, configText, setsOf, histConfigOf, withNormHighlights,
   histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
-  GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, trimHsmt, compact, headCut, noticeBody,
+  GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, chapterRuns, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
-  checkResult, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
+  checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo,
 } = require("./sync-pure.js");
@@ -1911,7 +1911,7 @@ async function prepOne(kind, key, requestedAt, dir) {
   const trimmed = full ? trimHsmt(full, kind) : { text: "", dropped: [] };
   const text = compact(trimmed.text), dropped = trimmed.dropped;
   // Webform chapters already in the HSMT text (same chapter number, a real section) would be read twice: leave them out.
-  const inText = new Set(splitSections(text).filter((x) => /^[IVX]+$/.test(x.chap) && x.text.length > 1500).map((x) => x.chap));
+  const inText = new Set(chapterRuns(text).filter((x) => /^[IVX]+$/.test(x.chap) && x.text.length > 1500).map((x) => x.chap));
   const chapOf = (c) => ((c.name.match(/^Chương\s+([IVX]+)/i) || [])[1] || "").toUpperCase();
   // Đối chiếu TLKT reads only the technical chapters (III, V) of the webform too (Khoa, 2026-10-27: save tokens).
   const webform = (notice?.chapters || []).filter((c) => !inText.has(chapOf(c)) && (kind !== "tlkt" || KEEP.tlkt.includes(chapOf(c))));
@@ -1972,6 +1972,7 @@ async function prepOne(kind, key, requestedAt, dir) {
   } else {
     input += `\n## Hồ sơ mời thầu (đã bỏ các chương mẫu không cần cho việc này)\n${text || "(chưa có chữ của tệp HSMT trên web)"}\n`;
   }
+  for (const v of ownReq ? [] : trimmed.versions || []) input += `\nChương ${v.chap} có ở ${v.files.length} tệp, nội dung không trùng hết (${v.files.join("; ")}): có thể là lô / phần khác nhau, hoặc bản sửa đổi. Bản sửa đổi (tên tệp ghi sửa đổi, điều chỉnh hoặc ngày mới hơn) thay bản cũ ở chỗ khác nhau; không rõ bản nào mới thì nêu cả hai.\n`;
   if (dropped.length) input += `\n## Phần đã bỏ (không gửi kèm; agent đọc lại trong hsmt-full.txt khi thật cần. Điều gì có thể nằm ở đây thì ghi là không có trong tài liệu được cung cấp, không suy đoán)\n${dropped.map((d) => "- " + d).join("\n")}\n`;
   if (scans.length) {
     const rel = path.join(dir, "rel"), scan = path.join(dir, "scan"), render = path.join(KIT, "Render-GenBidScan.ps1");
@@ -2311,6 +2312,7 @@ async function runFinish() {
           if (u.wrapped) log(`    ${meta.key}: result.json bọc ${u.wrapped} lớp theo dạng tài liệu web, đã gỡ`);
           result = u.result; wrapNotes = u.notes;
         }
+        if (comparedNothing(meta, result)) throw new Error("AI không trả mục đối chiếu nào, bấm gửi lại yêu cầu.");
         const checked = meta.translate || meta.kind === "hsdt" ? [] : checkResult(meta, result, dir);
         if (meta.kind === "analysis") result.generatorSets = setsOf(result.generatorSets);
         // Noise and fuel limits outside what diesel sets do become highlights (Khoa, 2026-11-13), after checkResult: they are ours.

@@ -47,7 +47,8 @@ const ENGINE_SET_RE = /m[áa]y\s*n[ổo]\s*ph[áa]t\s*đi[ệe]n|m[áa]y\s*ph[á
 // 07/12/2026). The clause runs to the next ")", ";" or the end; the rest of the name is read as usual.
 const NOT_INCL_RE = /(?:không\s*(?:bao\s*)?gồm|ngoại\s*trừ)[^();]*/giu;
 const isGenset = (c) => { const n = String([].concat(c.bidName || c.pname || "")[0]).normalize("NFC").replace(NOT_INCL_RE, ""); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
-const vnTime = (s) => (s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00").toISOString() : null);
+// A date the portal wrote wrong is null, not a RangeError that stops the whole run.
+const vnTime = (s) => { const d = s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00") : null; return d && !isNaN(d) ? d.toISOString() : null; };
 function histUrl(t) {
   const kq = has(t.inputResultId), P = HIST_PREFIX;
   const q = { p_p_id: P, p_p_lifecycle: 0, p_p_state: "normal", p_p_mode: "view", [`_${P}_render`]: "detail-v2", type: "es-notify-contractor", stepCode: kq ? "notify-contractor-step-4-kqlcnt" : "notify-contractor-step-2-kqmt",
@@ -228,10 +229,9 @@ function specsFinish(t, vals, body, info) {
   fs.writeFileSync(path.join(tmp, "src-req.txt"), body, "utf8");
   const checked = checkResult({ kind: "analysis" }, result, tmp);
   fs.rmSync(tmp, { recursive: true, force: true });
-  if (info) { // a set's quote is not in checkResult: every quote of a joined set is looked for in the whole text
-    const req = sourceOf(body);
-    for (const s of result.generatorSets) if (s.quote && req.usable && !found(s.quote, req)) { checked.push(`Kiểm tra tự động: trích dẫn của máy ${setLabel(s)} không thấy nguyên văn trong Chương V nên đã bỏ.`); s.quote = null; }
-  }
+  // A set's quote is not in checkResult: every quote of a set is looked for in the whole text, read in one call or in parts.
+  const req = sourceOf(body);
+  for (const s of result.generatorSets) if (s.quote && req.usable && !found(s.quote, req)) { checked.push(`Kiểm tra tự động: trích dẫn của máy ${setLabel(s)} không thấy nguyên văn trong Chương V nên đã bỏ.`); s.quote = null; }
   return { result, v: { ...v, _notes: [...notes, ...[].concat(v._notes || [])] }, checked };
 }
 const SERVICE_RE = /b[ảa]o\s*d[ưu][ỡo]ng|b[ảa]o\s*tr[ìi]|s[ửu]a\s*ch[ữu]a|đ[ạa]i\s*tu|(?<!(c[ăa]n\s*h[ộo]|nh[àa](\s*[ởo])?|v[ăa]n\s*ph[òo]ng|m[ặa]t\s*b[ằa]ng)\s*cho\s*)\bthu[êe](?![a-zà-ỹ])|di\s*d[ờo]i|v[ậa]t\s*t[ưu]|ph[ụu]\s*t[ùu]ng|nhi[êe]n\s*li[ệe]u|d[ầa]u\s*nh[ờo]n/i;
@@ -277,19 +277,58 @@ function technicalOfIII(text) {
   if (end < 0) end = lines.length;
   return [lines[0], ...lines.slice(start, end)].join("\n");
 }
+// A page header that repeats "Chương V" starts a new section at every page (IB2400313681: 18 pieces): sections one after
+// the other in the same file with the same chapter number are one chapter. `join` says which chapters: trimHsmt joins only
+// the ones it keeps, so a short piece of a chapter it drops (a line of a kept chapter citing "Chương IV, ...") stays.
+function chapterRuns(text, join = () => true) {
+  const out = [];
+  for (const s of splitSections(text)) {
+    const last = out[out.length - 1];
+    if (last && s.chap && last.chap === s.chap && last.file === s.file && join(s.chap)) last.text += "\n" + s.text;
+    else out.push({ ...s });
+  }
+  return out;
+}
+// The same chapter often comes twice (a .docx and the full E-HSMT PDF), but also as an amended copy (IB2600412115) or as
+// one chapter per lot. A copy is left out only when it says nothing the longer ones do not: nearly all its runs of four
+// words are there (COPY_COVER) and no figure of it stands among other words, or other figures, on both sides.
+const COPY_COVER = 0.9;
+const copyWords = (t) => t.normalize("NFC").toLowerCase().replace(/^[^\S\n]*---[^\S\n]*tệp:.*$/gm, " ").match(/\d+(?:[.,]\d+)*|\p{L}+/gu) || [];
+function repeatedCopies(sections) {
+  const out = new Set(), four = new Set(), words = [new Set(), new Set()], nums = [new Set(), new Set()];
+  const key = (w, a, b) => w.slice(Math.max(0, a), b).join(" ");
+  // The figures of w with a neighbour neither before nor after them known: among its words, or among its figures only
+  // ("... 20 150 21 ..." where the longer copy has "20 120 21": the same words stand around another row's 150).
+  const odd = (w, [before, after]) => w.some((x, i) => /\d/.test(x) && !before.has(key(w, i - 2, i + 1)) && !after.has(key(w, i, i + 3)));
+  const learn = (w, [before, after]) => w.forEach((x, i) => { before.add(key(w, i - 2, i + 1)); after.add(key(w, i, i + 3)); });
+  [...sections].sort((a, b) => b.text.length - a.text.length).forEach((s, n) => {
+    const w = copyWords(s.text), f = w.filter((x) => /\d/.test(x));
+    if (n) {
+      let all = 0, hit = 0;
+      for (let i = 0; i + 4 <= w.length; i++) { all++; if (four.has(key(w, i, i + 4))) hit++; }
+      if (all && hit / all >= COPY_COVER && !odd(w, words) && !odd(f, nums)) { out.add(s); return; }
+    }
+    for (let i = 0; i < w.length; i++) four.add(key(w, i, i + 4));
+    learn(w, words); learn(f, nums);
+  });
+  return out;
+}
 function trimHsmt(text, kind) {
-  const keep = KEEP[kind], secs = splitSections(text), dropped = [];
-  // The same chapter often comes twice (a .docx and the full E-HSMT PDF): keep the longest copy.
-  const best = {};
-  for (const s of secs) if (/^[IVX]+$/.test(s.chap) && s.text.length > 1500 && (!best[s.chap] || s.text.length > best[s.chap].text.length)) best[s.chap] = s;
-  const hasKept = keep.some((k) => best[k]);
+  const keep = KEEP[kind], secs = chapterRuns(text, (c) => keep.includes(c)), dropped = [];
+  const byChap = {};
+  for (const s of secs) if (/^[IVX]+$/.test(s.chap) && s.text.length > 1500) (byChap[s.chap] ||= []).push(s);
+  const repeated = new Set(Object.values(byChap).flatMap((a) => [...repeatedCopies(a)]));
+  // A kept chapter was found: one section of it is long, or its joined pages are (two wrapped table cells of Chương III
+  // saying "Chương V" are not chapter V, IB2400548089).
+  const whole = splitSections(text);
+  const hasKept = keep.some((k) => whole.some((s) => s.chap === k && s.text.length > 1500) || (byChap[k] || []).some((s) => s.text.length > 5000));
   const parts = secs.filter((s) => {
     const small = s.text.length <= 1500;
     let ok;
     if (!hasKept) ok = true;                                        // no chapter headings found: keep everything
     // Phân tích also reads the draft contract (Chương VIII of an E-HSMT, Chương IV of an HSYC: "Dự thảo hợp đồng",
     // "Biểu mẫu hợp đồng") for its penalties and payment terms (Khoa, 2026-11-04); Điều kiện chung stays out.
-    else if (/^[IVX]+$/.test(s.chap)) ok = small || ((keep.includes(s.chap) || (kind === "analysis" && /hop dong/.test(plainVi(s.title)) && !/dieu kien chung|bieu mau du thau/.test(plainVi(s.title)))) && best[s.chap] === s);
+    else if (/^[IVX]+$/.test(s.chap)) ok = small || ((keep.includes(s.chap) || (kind === "analysis" && /hop dong/.test(plainVi(s.title)) && !/dieu kien chung|bieu mau du thau/.test(plainVi(s.title)))) && !repeated.has(s));
     else if (/^P/.test(s.chap)) ok = small || !/^P(3B|4)$/.test(s.chap) || (kind === "analysis" && /hop dong/.test(plainVi(s.title)));
     // File starts (e.g. the approval decision, which Đối chiếu TLKT does not need).
     else ok = small || (kind !== "translation" && !(kind === "tlkt" && /QuyetDinh|PheDuyet/i.test(s.file || "")));
@@ -303,7 +342,13 @@ function trimHsmt(text, kind) {
     lastFile = s.file;
     return head + (kind === "tlkt" && s.chap === "III" ? technicalOfIII(s.text) : s.text);
   }).join("\n");
-  return { text: body, dropped };
+  // A chapter kept from more than one file with other content: the model is told, so an amended copy is not read as an
+  // equal of the one it replaces.
+  const versions = keep.flatMap((k) => {
+    const files = [...new Set(parts.filter((s) => s.chap === k && s.text.length > 1500).map((s) => s.file || "?"))];
+    return files.length > 1 ? [{ chap: k, files }] : [];
+  });
+  return { text: body, dropped, versions };
 }
 // pdftotext -layout pads columns with spaces, which cost tokens: drop indentation and trailing spaces, turn wide gaps
 // (table columns) into " | " and other runs into one space, and keep only the first copy of page headers/footers.
@@ -529,14 +574,26 @@ const askTrace = (j) => `  [ask] num_turns=${j?.num_turns ?? "?"} stop_reason=${
 // A quote counts as found when 80% of its three-word runs and all of its numbers occur in the source, compared on
 // letters and digits only (pdftotext columns, " | " and line breaks differ from what the model copies).
 const normTxt = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-const numsOf = (s) => [...String(s || "").matchAll(/\d+(?:[.,]\d+)*/g)].map((m) => m[0].replace(/[.,]/g, "")).filter((n) => n.length > 1);
+// One spelling per number: "1.500" / "1,500" are thousands (1500), "12,5" / "12.50" a decimal (12.5) and not 125. Single
+// digits are left out: one is always somewhere in the source, so looking for it tells nothing.
+const numKey = (t) => {
+  const m = t.match(/^(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:,\d{3})+|\d+)(?:[.,](\d+))?$/);
+  if (!m) return t.replace(/[.,]/g, ""); // dates, section numbers
+  const whole = m[1].replace(/[.,]/g, ""), frac = (m[2] || "").replace(/0+$/, "");
+  return frac ? `${whole}.${frac}` : whole;
+};
+// "3,6,7,8,18,19" (IB2500344109: item numbers written without spaces) is a list, not one number.
+const isList = (t) => /^\d+(,\d+){2,}$/.test(t) && !/^\d{1,3}(,\d{3})+$/.test(t);
+const numsOf = (s) => [...String(s || "").matchAll(/\d+(?:[.,]\d+)*/g)].flatMap((m) => (isList(m[0]) ? m[0].split(",") : [m[0]]).map(numKey)).filter((n) => n.length > 1);
 function sourceOf(text) {
   const norm = normTxt(text);
   return { norm, nums: new Set(numsOf(text)), usable: norm.length > 300 };
 }
 function found(quote, src) {
   // Several excerpts joined by "…" are checked one by one.
-  return String(quote || "").split(/\s*(?:…|\.\.\.)\s*/).filter((q) => normTxt(q)).every((q) => {
+  const excerpts = String(quote || "").split(/\s*(?:…|\.\.\.)\s*/).filter((q) => normTxt(q));
+  // "…" or "-" alone quotes nothing.
+  return excerpts.length > 0 && excerpts.every((q) => {
     if (!numsOf(q).every((n) => src.nums.has(n))) return false;
     const w = normTxt(q).split(" ");
     if (w.length < 3) return src.norm.includes(w.join(" "));
@@ -565,6 +622,8 @@ function scoreItems(items, extra = []) {
   const verdict = items.some((i) => i.critical && i.status === "not_met") ? "fail" : items.some((i) => i.status !== "met") ? "at_risk" : "pass";
   return { overallScore: all ? Math.round((100 * got) / all) : 0, verdict };
 }
+// Đối chiếu / Đối chiếu TLKT with no item at all compared nothing: scoreItems would call it "pass", so it is an error.
+const comparedNothing = (meta, result) => (meta.kind === "compare" || meta.kind === "tlkt") && !meta.translate && ![].concat(result?.items || []).length;
 // Gợi ý nhà cung cấp: only suppliers that were given; each reason's [n] must be a source of that supplier and its figures
 // must be in those quotes or in the HSMT quote it cites; each HSMT quote must be in the tender's text.
 function checkSupplier(result, dir) {
@@ -632,8 +691,10 @@ function checkSelfChecks(result, req, sub, subText) {
     for (const e of [].concat(c.evidence || [])) {
       if (!e || !String(e.quote || "").trim() || !sub.usable) continue;
       const sec = secs.find((x) => nameKey(x.name) === nameKey(e.file));
-      if (sec && sec.norm.usable && found(e.quote, sec.norm)) ev.push({ file: sec.name, quote: e.quote });
-      else if (found(e.quote, sub)) ev.push({ file: sec ? sec.name : "", quote: e.quote });
+      // The file named is the one the quote is really in: the one the model gave when it is there, else where it was found.
+      // A name that is no file of the bid stays blank, as before.
+      if (found(e.quote, sub)) ev.push({ file: sec ? [sec, ...secs].find((x) => found(e.quote, x.norm))?.name || "" : "", quote: e.quote });
+      else if (sec && sec.norm.usable && found(e.quote, sec.norm)) ev.push({ file: sec.name, quote: e.quote });
     }
     c.evidence = ev;
     if (c.hsmtQuote && req.usable && !found(c.hsmtQuote, req)) c.hsmtQuote = null;
@@ -733,7 +794,9 @@ function feedMerge(feed, found, { newOnly, knownElsewhere, nowMs }) {
           if (by.has(t.notifyNo)) {
             const n = by.get(t.notifyNo);
             if (Number(n.notifyVersion) > Number(t.notifyVersion)) amended.push(n);
-            next.push(n); updated.push(t.notifyNo); by.delete(t.notifyNo);
+            // The portal answering with an older version than the feed holds does not take the newer one back.
+            if (Number(n.notifyVersion) < Number(t.notifyVersion)) next.push(t); else { next.push(n); updated.push(t.notifyNo); }
+            by.delete(t.notifyNo);
           }
           else if (present.has(t.notifyNo) || (t.bidCloseDate && Date.parse(t.bidCloseDate) > nowMs)) next.push(t);
           else dropped.push(t.notifyNo);
@@ -1254,10 +1317,10 @@ module.exports = {
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
   histConfigOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
   SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
-  technicalOfIII, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
+  technicalOfIII, chapterRuns, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,
   capCompare, SPEC_COMP, specComp, sameItems, reqNear, itemBare, specTwin, specsMerge, specsEmpty, partHead,
-  askCut, askTrace, normTxt, numsOf, sourceOf, found, nearby, scoreItems, checkSupplier, SELF_KINDS,
+  askCut, askTrace, normTxt, numsOf, sourceOf, found, nearby, scoreItems, comparedNothing, checkSupplier, SELF_KINDS,
   SELF_STATUS, subSections, SELF_AS, selfCheckItems, checkSelfChecks, checkResult,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unsafeEntry, unrarList, tarList, archiveRefusal, UNRAR_EXIT, unrarFail, tarFail, isNulFile, pdfNeedsOcr,
   WRITE_BATCH, batchRows, translationParts, syncTodo,

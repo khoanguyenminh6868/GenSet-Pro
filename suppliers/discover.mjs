@@ -254,6 +254,7 @@ async function save() {
   const n = Number(opt("n")) || Math.max(0, ...used) + 1;
   if (n > 99) die("đã có 99 nguồn đánh số tay; dùng crawl cho trang thông số");
   for (const f of used) if (head(sourceFile(id, f)).url === url) die(`trang này đã lưu: sources/${id}/${f}.md`);
+  if (used.includes(n)) die(`sources/${id}/${n}.md đã có trang khác: bỏ --n, hoặc xoá tệp đó trước`);
   let file;
   if (args.includes("--firecrawl")) {
     // For public pages that block this PC (cummins.com answers 403 even to Chromium) or build their text with JavaScript;
@@ -274,7 +275,7 @@ async function save() {
     } finally { await closeBrowser(); }
   } else {
     const r = node("fetch-source.mjs", id, String(n), url);
-    if (r.status) {
+    if (r.status !== 0) {
       const out = (r.stderr || r.stdout).trim(), why = (out.match(/code: '(\w+)'|HTTP \d+/) || [out.split("\n").pop()]);
       die(`không lưu được ${url}: ${why[1] || why[0]}${/ENOTFOUND/.test(out) ? " (tên miền không tồn tại — đừng đoán địa chỉ, lấy URL từ kết quả tìm kiếm)" : /HTTP (401|403|429|5\d\d)/.test(out) ? " — trang công khai bị chặn: lưu lại với --firecrawl" : " — thử thêm --render, hoặc --firecrawl"}`);
     }
@@ -328,15 +329,15 @@ function finish() {
   const errs = checkDraft(d, id);
   if (errs.length) { console.log(`✗ drafts/${id}.json: ${errs.length} lỗi — sửa rồi chạy lại finish\n` + errs.map((e) => `  - ${e}`).join("\n")); process.exit(1); }
   const b = node("build.mjs", file);
-  if (b.status) die(`build.mjs: ${b.stderr || b.stdout}`);
+  if (b.status !== 0) die(`build.mjs: ${b.stderr || b.stdout}`);
   if (!args.includes("--no-crawl") && d.web) {
-    const step = (...a) => { const r = node(...a); console.log((r.stdout || r.stderr).trim().split("\n").filter(Boolean).map((l) => `  ${l}`).join("\n")); };
+    const step = (...a) => { const r = node(...a); console.log((r.stdout || r.stderr || "").trim().split("\n").filter(Boolean).map((l) => `  ${l}`).join("\n")); return r.status === 0; };
     console.log("Cào bảng thông số trên website…");
     step("crawl-specs.mjs", id);
     const spec = path.join(ROOT, "specs", `${id}.json`);
     if (!fs.existsSync(spec) || !JSON.parse(fs.readFileSync(spec, "utf8")).length) { console.log("Không có bảng, thử lại bằng Chromium…"); step("crawl-specs.mjs", id, "--render"); }
     if (fs.existsSync(spec) && JSON.parse(fs.readFileSync(spec, "utf8")).length) { console.log("Đọc datasheet…"); step("crawl-datasheets.mjs", id); }
-    step("merge-specs.mjs", id);
+    if (!step("merge-specs.mjs", id)) die(`merge-specs.mjs lỗi, chưa ghi nhật ký "added"; sửa rồi chạy lại finish ${id}`);
   }
   const out = path.join(ROOT, "cn", `${id}.json`), rec = JSON.parse(fs.readFileSync(out, "utf8"));
   const { errors, warnings } = checkRecord(rec, out);
@@ -377,15 +378,19 @@ function status() {
 
 function pr() {
   const v = node("verify.mjs");
-  if (v.status) die(`verify.mjs còn lỗi, chưa mở PR:\n${v.stdout.split("\n").filter((l) => /✗|lỗi:/.test(l)).slice(0, 40).join("\n")}`);
+  if (v.status !== 0) die(`verify.mjs còn lỗi, chưa mở PR:\n${String(v.stdout || "").split("\n").filter((l) => /✗|lỗi:/.test(l)).slice(0, 40).join("\n")}`);
   const { added, modified } = changed();
   if (!added.length && !modified.length) die("không có bản ghi mới hay sửa để mở PR");
   let branch = git("rev-parse", "--abbrev-ref", "HEAD");
   if (branch === "main" || branch === "HEAD") { branch = `discover/${today()}-${Date.now().toString(36).slice(-4)}`; git("switch", "-c", branch); }
-  git("add", "--", "suppliers/cn", "suppliers/sources", "suppliers/drafts", "suppliers/discover-log.json", ...["suppliers/specs", "suppliers/datasheets"].filter((p) => fs.existsSync(path.join(REPO, p))));
+  // Only the files of the records in this PR, and only they are committed: what else is staged or edited stays here.
+  const paths = [...added, ...modified].flatMap((id) => [`suppliers/cn/${id}.json`, `suppliers/sources/${id}`, `suppliers/drafts/${id}.json`, `suppliers/specs/${id}.json`, `suppliers/datasheets/${id}.json`])
+    .concat("suppliers/discover-log.json").filter((p) => git("status", "--porcelain", "--", p));
+  if (!paths.length) die("không có gì mới để commit");
+  git("add", "--", ...paths);
   const summary = [added.length && `thêm ${added.join(", ")}`, modified.length && `sửa ${modified.join(", ")}`].filter(Boolean).join("; ");
   git("-c", `user.name=${process.env.GENBID_GIT_NAME || "GenBid Discover Bot"}`, "-c", `user.email=${process.env.GENBID_GIT_EMAIL || "genbid-bot@users.noreply.github.com"}`,
-    "commit", "-q", "-m", `Nhà cung cấp: ${summary} (discover-bot)`);
+    "commit", "-q", "-m", `Nhà cung cấp: ${summary} (discover-bot)`, "--", ...paths);
   git("push", "-q", "-u", "origin", branch);
   const skips = readLog().filter((x) => x.result === "skip").slice(-20).map((x) => `- ${x.name || x.url}: ${x.reason}`);
   const body = `Bot tìm nhà cung cấp (discover.mjs, agent theo discover-prompt.md).\n\n- Bản ghi mới: ${added.join(", ") || "không có"}\n- Bản ghi sửa: ${modified.join(", ") || "không có"}\n\n`

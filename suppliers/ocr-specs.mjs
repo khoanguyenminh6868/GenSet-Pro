@@ -90,10 +90,10 @@ const today = new Date().toISOString().slice(0, 10);
 const dir = path.join(ROOT, "sources", id);
 fs.mkdirSync(dir, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ocr-specs-"));
-// A run replaces the OCR sources of this record.
+// A run replaces the OCR sources of this record, and only a run that downloaded every file: the old ones stay otherwise.
 rec.sources = rec.sources.filter((s) => s.n < FIRST || s.n >= 5000);
 rec.specTables = (rec.specTables || []).filter((t) => t.n < FIRST || t.n >= 5000);
-for (const p of fs.readdirSync(dir)) if (/^4\d{3}\.md$/.test(p)) fs.rmSync(path.join(dir, p));
+const pages = [], failed = [];
 let n = FIRST, total = 0;
 for (let i = 0; i < pairs.length; i += 2) {
   const page = pairs[i], url = pairs[i + 1];
@@ -103,7 +103,7 @@ for (let i = 0; i < pairs.length; i += 2) {
     try { const r = await fetch(url, { headers: { "User-Agent": UA, Referer: page }, signal: AbortSignal.timeout(120000) }); if (!r.ok) { console.log(`${url}: HTTP ${r.status}`); break; } buf = Buffer.from(await r.arrayBuffer()); }
     catch (e) { if (k === 2) console.log(`${url}: ${e.message}`); }
   }
-  if (!buf) continue;
+  if (!buf) { failed.push(url); continue; }
   // One temp name per picture, not per source number: `n` is used again after a picture with no rows, and the page
   // PNGs of the PDF before it would be read as this one's.
   const img = path.join(tmp, `p${i}${imageExt(url)}`);
@@ -114,11 +114,18 @@ for (let i = 0; i < pairs.length; i += 2) {
   console.log(`${path.basename(url)}: ${rows.length} dòng giữ / ${text.split(/\r?\n/).filter((l) => /\d/.test(l)).length} dòng có số`);
   // The same table under another file name (Koten: "Kofo Series(1).pdf" ... "(11).pdf") is kept once.
   if (!rows.length || rec.specTables.some((t) => t.n >= FIRST && t.n < 5000 && t.rows.join("\n") === rows.join("\n"))) continue;
-  fs.writeFileSync(path.join(dir, `${n}.md`), [`URL: ${url}`, `Accessed: ${today}`, `Via: OCR (Tesseract 5, eng, ảnh trên trang ${page}); chỉ giữ dòng kiểm được bằng code (ocr-specs.mjs)`, "", title, HEADER, ...rows, "", "--- Toàn bộ chữ OCR (chưa kiểm) ---", text].join("\n"), "utf8");
+  pages.push([`${n}.md`, [`URL: ${url}`, `Accessed: ${today}`, `Via: OCR (Tesseract 5, eng, ảnh trên trang ${page}); chỉ giữ dòng kiểm được bằng code (ocr-specs.mjs)`, "", title, HEADER, ...rows, "", "--- Toàn bộ chữ OCR (chưa kiểm) ---", text].join("\n")]);
   rec.sources.push({ n, url, accessedAt: today, tier: "A", quote: [rows[0]], file: `sources/${id}/${n}.md` });
   rec.specTables.push({ n, title, header: [HEADER], rows });
   total += rows.length; n++;
 }
+if (failed.length) {
+  fs.rmSync(tmp, { recursive: true, force: true });
+  console.log(`${id}: không tải được ${failed.length} tệp, không ghi gì (giữ nguồn OCR cũ)`);
+  process.exit(1);
+}
+for (const p of fs.readdirSync(dir)) if (/^4\d{3}\.md$/.test(p)) fs.rmSync(path.join(dir, p));
+for (const [name, body] of pages) fs.writeFileSync(path.join(dir, name), body, "utf8");
 if (!rec.specTables.length) delete rec.specTables;
 fs.writeFileSync(recFile, JSON.stringify(rec, null, 2) + "\n", "utf8");
 fs.rmSync(tmp, { recursive: true, force: true });

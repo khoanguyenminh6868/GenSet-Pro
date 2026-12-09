@@ -59,16 +59,16 @@ test("bản dịch thiếu phần: không đăng gì của bản dịch, yêu c�
 
 test("token hỏng (401): giữ kết quả để gửi lại, không coi là web từ chối", () => {
   const root = setup(), work = path.join(root, "work");
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: 1 } });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: 1 } });
   finish(root, work, { status: 401 });
   assert.equal(unsent(root).length, 1);
 });
 
 test("lượt sau của cùng yêu cầu gửi được: bản cũ chưa gửi bị bỏ, không đè lên bản mới", () => {
   const root = setup(), work = path.join(root, "work");
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: "cũ" } });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: "cũ" } });
   finish(root, work, { status: 503 });
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: "mới" } });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: "mới" } });
   // Bản cũ vẫn chưa gửi được ở đầu lượt này; bản mới gửi được ngay sau đó.
   finish(root, work, { status: 503 });
   assert.equal(unsent(root).length, 1);
@@ -95,7 +95,7 @@ test("bản dịch đủ phần: đăng các phần và done", () => {
 
 test("agent đọc thiếu: một dòng trả lời, có lý do", () => {
   const root = setup(), work = path.join(root, "work");
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: 1 }, "read-guard.json": { incomplete: true, error: "Chưa đọc hết" } });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: 1 }, "read-guard.json": { incomplete: true, error: "Chưa đọc hết" } });
   const r = finish(root, work);
   assert.deepEqual(ids(r.rows), ["comparereq/IB1"]);
   assert.equal(r.rows[0].data.error, "Chưa đọc hết");
@@ -103,7 +103,7 @@ test("agent đọc thiếu: một dòng trả lời, có lý do", () => {
 
 test("web hỏng: giữ kết quả (không giữ thư mục tài liệu), lượt sau gửi lại", () => {
   const root = setup(), work = path.join(root, "work");
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: 1 }, "input.md": "tài liệu riêng" });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: 1 }, "input.md": "tài liệu riêng" });
   const down = finish(root, work, { status: 503 });
   assert.match(down.out, /chưa gửi được/);
   assert.equal(fs.existsSync(work), false);
@@ -115,7 +115,7 @@ test("web hỏng: giữ kết quả (không giữ thư mục tài liệu), lư�
 
 test("gửi lại: yêu cầu đã bấm lại thì bỏ kết quả cũ", () => {
   const root = setup(), work = path.join(root, "work");
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: 1 } });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: 1 } });
   finish(root, work, { status: 503 });
   const up = finish(root, path.join(root, "khong-co"), { docs: { "comparereq/IB1": { requestedAt: "2026-12-02T00:00:00.000Z" } } });
   assert.deepEqual(up.rows, []);
@@ -124,7 +124,7 @@ test("gửi lại: yêu cầu đã bấm lại thì bỏ kết quả cũ", () =>
 
 test("web từ chối nội dung (400): không giữ để gửi mãi", () => {
   const root = setup(), work = path.join(root, "work");
-  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: 1 } });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { items: [{ status: "met" }], a: 1 } });
   finish(root, work, { status: 400 });
   assert.deepEqual(unsent(root), []);
 });

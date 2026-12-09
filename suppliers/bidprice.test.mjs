@@ -178,6 +178,18 @@ test("kvaRated / powerMatch: the rating of a figure and the standby factor (2026
   assert.equal(BP.unitsOf("Mua 20 bộ máy phát điện loại 30kVA nhập kho"), 20);
   assert.equal(BP.unitsOf("Gói thầu số 03: Mua sắm 01 Máy phát điện 400KVA", [{ name: "Máy phát điện 400kVA", qty: 1 }]), 1);
   assert.equal(BP.unitsOf("Mua máy phát điện", [{ name: "Máy phát điện 100kVA", qty: 3 }]), 3);
+  // Two sizes: the sets are added up and so is their kVA; cables and ATS named after the set are not sets.
+  const two = [
+    { name: "Máy phát điện 5KVA", qty: 2, unit: "Bộ", unitPrice: 32e6 }, { name: "Máy phát điện 3KVA", qty: 3, unit: "Bộ", unitPrice: 16e6 },
+    { name: "Cáp nguồn dùng cho máy phát điện 5KVA", qty: 900, unit: "m", unitPrice: 1e5 }, { name: "ATS cho máy phát điện 5KVA", qty: 7, unit: "Tủ", unitPrice: 1e6 },
+  ];
+  assert.deepEqual(BP.setsOf(two, 210e6), { units: 5, kva: 19, unsized: false });
+  // The same row listed twice is one set when the two would cost far more than the winning price.
+  const twice = [{ name: "Máy phát điện 1250 kVA", qty: 1, unit: "Cái", unitPrice: 2.7e9 }, { name: "Máy phát điện 1250 kVA", qty: 1, unit: "Cái", unitPrice: 2.7e9 }];
+  assert.equal(BP.setsOf(twice, 2.7e9).units, 1);
+  assert.equal(BP.setsOf(twice, 5.4e9).units, 2);
+  // Sets of different sizes that cannot all be read give no price per kVA.
+  assert.equal(BP.setsOf([{ name: "Máy phát điện 1 pha", qty: 1, unitPrice: 2.7e8 }, { name: "Máy phát điện 3 pha", qty: 1, unitPrice: 4.6e8 }]).unsized, true);
 });
 
 test("candidates: a lot named at the other rating is found and marked, after an exact one; an HSMT prime figure is not shifted", () => {

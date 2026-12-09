@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { candidates, hintsOf, check, rankConfigs, groupSuppliers, byOrigin } from "./config-bot.mjs";
-import { normMake, sameMake, namesModel, modelKey, namedGensetOf, namedSuppliers, markNamed } from "./named-genset.mjs";
+import { normMake, sameMake, namesModel, modelKey, namedGensetOf, namedSuppliers, markNamed, sellerSrc } from "./named-genset.mjs";
 import { modelKeysOf } from "./web-memo.mjs";
 
 const C = globalThis.GenbidCatalog;
@@ -64,6 +64,28 @@ test("đọc HSMT: tương đương theo từng yêu cầu hoặc câu chung; m�
   assert.equal(namedGensetOf("Tổ máy phát điện\n- Nhà sản xuất: Nêu cụ thể\n- Mã hiệu: Nêu cụ thể"), null);
   assert.equal(namedGensetOf("Bảo dưỡng máy phát điện\n- Nhãn hiệu: Cummins C2250D5 cần phải bảo trì"), null);
   assert.equal(namedGensetOf("Chương V\nCông suất liên tục ≥ 100 kVA\nĐộng cơ: Cummins 6BTA5.9-G2"), null);
+});
+
+test("yêu cầu của agent chỉ có hãng (hoặc chỉ model): phần còn thiếu đọc từ chữ HSMT", () => {
+  const T = "Tổ máy phát điện 500kVA\n- Nhà sản xuất: Cummins\n- Model: C550D5\n";
+  const make = { code: "genset_make", requirement: "Cummins", quote: "Nhà sản xuất: Cummins" };
+  const model = { code: "genset_model", requirement: "C550D5", quote: "Model: C550D5" };
+  for (const reqs of [[make], [model]]) {
+    const n = namedGensetOf(T, { reqs });
+    assert.equal(n.make, "Cummins");
+    assert.deepEqual(n.models, ["C550D5"]);
+  }
+  // The text names another make than the one cited: its model is not taken, and no second make drops the cited one.
+  const other = "Tổ máy phát điện 500kVA\n- Nhà sản xuất: Denyo\n- Model: DCA-500SPK\nHãng sản xuất: Cummins\n";
+  const n = namedGensetOf(other, { reqs: [{ code: "genset_make", requirement: "Cummins", quote: "Hãng sản xuất: Cummins" }] });
+  assert.equal(n.make, "Cummins");
+  assert.deepEqual(n.models, []);
+});
+
+test("bên bán: host mang tên hãng nhưng là đại lý / sàn thì không phải trang hãng", () => {
+  const c = (url) => ({ genset: { src: { kind: "internet", url } } });
+  for (const u of ["https://hyundai-generator-dealer.com/p", "https://hyundai.en.alibaba.com/x", "https://www.hyundaishop.vn/"]) assert.ok(sellerSrc(c(u), "Hyundai"), u);
+  for (const u of ["https://hyundaipower-de.com/p", "https://www.hyundai.com/x"]) assert.ok(!sellerSrc(c(u), "Hyundai"), u);
 });
 
 // The Hyundai Power Products record of #598, made up: a table per part, the genset model in its titles, the engine's
