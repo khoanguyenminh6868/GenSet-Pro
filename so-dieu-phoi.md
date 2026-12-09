@@ -19,17 +19,17 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Git trên máy có lúc rất chậm: đọc trang-thai bằng `gh api repos/khoanguyenminh6868/GenSet-Pro/contents/trang-thai/<x>.md?ref=dieu-phoi --jq .content | base64 -d`.
 
 Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn trước khi bật cờ:
-- PR web nhãn "Đầu phát ghép" (alternator.altFill): `session_011tAj4Q5Ct3g23NTZwQNdLa` (cloud sonnet) → trang-thai/goi-y-web-3d.md → soát → merge.
+- PR web nhãn "Đầu phát ghép" (altFill): #1441 xong (phiên đã đóng) → soát #1441 + #1439 `session_011tAj4RxA2HVqMygzaChUFc` → trang-thai/soat-1441-1439.md → merge.
 - Chạy thử Gợi ý cờ bật 2–3 gói trên máy (đo agent chấm đầu phát ghép, thời gian lượt): CHỜ Khoa (token tuần).
 - Rồi bật cờ. Soát #1430 N1–N3 (không chặn) chưa làm.
 
 PR mở / đang sửa:
-- #1387 đầu phát theo số pha: phiên nối tiếp `session_011tAj4NZxxL5V1LuizoCFaK` (đọc nghiem-thu/ban-giao-s1l2-r1.md) sửa L1 contKva, L2a, L2b (Khoa chốt: vreg 1 pha KHÔNG dùng), N1 → soát lại.
-- #1418 brochure: phiên máy `session_011tAj4RUXMuUiaWTVL2fMCf` (mở lại) sửa L1 Mitsubishi "91% Load" + N1–N3 (Khoa chốt bỏ); đã đẩy 62da4a49 → soát lại.
+- #1387 đầu phát theo số pha: tác giả xong (e4e40e54, lần 5) → soát lần 4 `session_011tAj4Rts6BEwzGugFrNk2s` → trang-thai/soat-1387-lan4.md.
+- #1418 brochure: tác giả đẩy 62da4a49 (CHƯA đo top 30, phiên đã đóng) → soát lần 2 tự đo `session_011tAj4NhZ75PWCHYewwCjgZ` → trang-thai/soat-1418-lan2.md.
 - #1440 (A API), #1442 (A spec-norm; sau merge có thể phải đăng lại bản chuẩn), #1443 (A R024 schema.sql; SQL Khoa tự áp, hỏi trước): soát `session_011tAj4Q4M3FaXRWPg1SKNcF` → trang-thai/soat-nhom-a.md.
 
 Phiên đang chạy khác:
-- Codex (máy): A `session_011tAj4SEMMv9KVFdvXwm9mH` (đang R024, rồi R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Cloud: nên sửa bot #1405 N1 + #1397 `session_011tAj4R2oYBnxgJthDCQcqt` → trang-thai/nen-sua-bot.md.
+- Codex (máy): A `session_011tAj4SEMMv9KVFdvXwm9mH` (đang R024, rồi R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
 - agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 - Lịch dò: send_later 60 phút (`trig_017Ac9bfwc9MHZybVf9Dmjt6` 10:13Z).
 
