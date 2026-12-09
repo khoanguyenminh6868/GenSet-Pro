@@ -34,7 +34,7 @@ Phiên đang chạy khác:
 - Lịch dò: send_later 60 phút (`trig_017Ac9bfwc9MHZybVf9Dmjt6` 10:13Z).
 
 Việc chưa giao (theo thứ tự):
-0. TUẦN SAU (Khoa 09/12, hết token tuần): (a) SDEC 113 model đọc thẳng sdec.vn bằng script; (b) Gemini web cho Perkins 127, Deutz 79, Baudouin 29, Lister-Petter 29, Volvo 27, Scania 19, Deere 18, Isuzu 14 (~340 model, ~9k token / model), mẻ 50, mở trang kiểm tay; hãng TQ để agy. Thử 30 model: genbid-workgygemini-web-thu	ong-ket.md (7 / 30 nguồn hãng).
+0. TUẦN SAU (Khoa 09/12, hết token tuần): (a) SDEC 113 model đọc thẳng sdec.vn bằng script; (b) Gemini web cho Perkins 127, Deutz 79, Baudouin 29, Lister-Petter 29, Volvo 27, Scania 19, Deere 18, Isuzu 14 (~340 model, ~9k token / model), mẻ 50, mở trang kiểm tay; hãng TQ để agy. Thử 30 model: genbid-work/agy/gemini-web-thu/tong-ket.md (7 / 30 nguồn hãng).
 1. Lô agy CHỈ tìm công suất động cơ (sau ~14/12). Hiện 4.660 / 6.305 động cơ không có kWm / HP.
 2. Sửa xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md), rồi nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ.
 
