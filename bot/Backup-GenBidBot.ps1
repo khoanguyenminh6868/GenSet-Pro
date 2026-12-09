@@ -43,6 +43,10 @@ function Keep($f) { $f.Name -notmatch '^\.|\.bak|^New Text Document' }
 #   cả hai khác gốc                  -> merge  (git merge-file; sạch thì ghi cả hai nơi) hoặc conflict (không ghi gì)
 #   chưa có bản gốc, hai bên khác    -> pull nếu bản trên máy là một bản cũ từng có trong git; còn lại conflict
 # conflict: sửa tay cho tệp trên máy và tệp trong repo GIỐNG NHAU (giữ phần của cả hai), rồi chạy lại.
+#
+# BẢN GỐC chỉ được ghi bằng nội dung ĐÃ CÓ trên origin/main. Bản vừa chép vào worktree chưa phải: PR còn có thể chưa
+# merge hay bị bỏ, ghi nó làm gốc thì lượt sau (worktree mới từ main) tưởng "git mới hơn" và kéo bản cũ đè lên máy.
+# Bản đã gửi được giữ ở $BaseDir\.pushed\<tệp>\<thời điểm>-<commit main lúc gửi>; thấy nó trên main thì mới thành bản gốc.
 function Get-Sha([string]$p) { if (Test-Path -LiteralPath $p) { (Get-FileHash -LiteralPath $p).Hash } else { $null } }
 function Test-InGitHistory([string]$RepoRoot, [string]$Rel, [string]$File) {
     if (-not $RepoRoot) { return $false }
@@ -53,27 +57,79 @@ function Test-InGitHistory([string]$RepoRoot, [string]$Rel, [string]$File) {
         [bool]((& git -C $RepoRoot log -1 --format=%h "--find-object=$blob" HEAD -- $Rel 2>$null) | Where-Object { $_ })
     } finally { $ErrorActionPreference = $eap }
 }
+function Get-MainCommit([string]$RepoRoot) {
+    if (-not $RepoRoot) { return '' }
+    $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try { "$((& git -C $RepoRoot rev-parse -q --verify origin/main 2>$null) | Select-Object -Last 1)" } finally { $ErrorActionPreference = $eap }
+}
+# Nội dung $File đã lên origin/main chưa: đang là bản trên main, hoặc (nếu có $Since) từng vào main sau commit đó.
+# $Since cần cho ca main đã đi tiếp sau khi bản của máy được merge; chặn theo commit để một bản trùng với lịch sử CŨ
+# (vd. trả về bản trước) không bị coi là đã merge.
+function Test-OnMain([string]$RepoRoot, [string]$Rel, [string]$File, [string]$Since) {
+    if (-not $RepoRoot) { return $false }
+    $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try {
+        $blob = (& git -C $RepoRoot hash-object "--path=$Rel" $File 2>$null) | Select-Object -Last 1
+        if (-not $blob) { return $false }
+        if ((& git -C $RepoRoot rev-parse -q --verify "origin/main:$Rel" 2>$null) -eq $blob) { return $true }
+        if (-not $Since) { return $false }
+        [bool]((& git -C $RepoRoot log -1 --format=%h "--find-object=$blob" "$Since..origin/main" -- $Rel 2>$null) | Where-Object { $_ })
+    } finally { $ErrorActionPreference = $eap }
+}
 function Sync-MemoryFile([string]$Name, [string]$LocalDir, [string]$RepoDir, [string]$BaseDir, [string]$RepoRoot, [string]$Rel, [bool]$CheckOnly) {
     $l = Join-Path $LocalDir $Name; $g = Join-Path $RepoDir $Name; $b = Join-Path $BaseDir $Name
-    $hl = Get-Sha $l; $hg = Get-Sha $g; $hb = Get-Sha $b
+    $pend = Join-Path (Join-Path $BaseDir '.pushed') $Name
+    $hl = Get-Sha $l; $hg = Get-Sha $g
     $put = { param($from, $to) if (-not $CheckOnly) { New-Item -ItemType Directory -Force (Split-Path $to -Parent) | Out-Null; Copy-Item -LiteralPath $from -Destination $to -Force } }
     $del = { param($p) if (-not $CheckOnly -and (Test-Path -LiteralPath $p)) { Remove-Item -LiteralPath $p -Force } }
-    if ($hl -eq $hg) { if ($hl) { & $put $l $b }; return 'same' }
+    $forget = { if (-not $CheckOnly -and (Test-Path -LiteralPath $pend)) { Remove-Item -LiteralPath $pend -Recurse -Force } }
+    $sent = @(Get-ChildItem -LiteralPath $pend -File -ErrorAction SilentlyContinue | Sort-Object Name -Descending)
+    $note = { param($from)
+        $h = Get-Sha $from
+        if ($sent | Where-Object { (Get-Sha $_.FullName) -eq $h }) { return }
+        $stamp = '{0:D19}-{1}' -f [DateTime]::UtcNow.Ticks, (Get-MainCommit $RepoRoot)
+        & $put $from (Join-Path $pend $stamp)
+    }
+    # Bản gửi mới nhất đã thấy trên main thành bản gốc; bản đó và các bản cũ hơn bỏ khỏi danh sách chờ.
+    $baseFile = $b
+    for ($i = 0; $i -lt $sent.Count; $i++) {
+        $since = ($sent[$i].Name -split '-', 2)[1]
+        if (-not (Test-OnMain $RepoRoot $Rel $sent[$i].FullName $since)) { continue }
+        if ($CheckOnly) { $baseFile = $sent[$i].FullName }
+        else {
+            & $put $sent[$i].FullName $b
+            $sent[$i..($sent.Count - 1)] | ForEach-Object { Remove-Item -LiteralPath $_.FullName -Force }
+            $sent = @($sent | Select-Object -First $i)
+        }
+        break
+    }
+    $hb = Get-Sha $baseFile
+    if ($hl -eq $hg) {
+        if (-not $hl) { & $del $b; & $forget }
+        elseif (Test-OnMain $RepoRoot $Rel $l '') { & $put $l $b; & $forget }
+        else { & $note $l }   # giống nhau trong worktree nhưng chưa lên main (chạy lại lần hai, gộp tay)
+        return 'same'
+    }
+    # Repo đang giữ đúng bản máy này đã gửi (chạy lại trong cùng worktree sau khi sửa tiếp): máy mới hơn.
+    if ($hl -and $hg -and ($sent | Where-Object { (Get-Sha $_.FullName) -eq $hg })) { & $put $l $g; & $note $l; return 'push' }
     if ($hb) {
-        if ($hl -eq $hb) { if ($hg) { & $put $g $l; & $put $g $b } else { & $del $l; & $del $b }; return 'pull' }
-        if ($hg -eq $hb) { if ($hl) { & $put $l $g; & $put $l $b } else { & $del $g; & $del $b }; return 'push' }
+        if ($hl -eq $hb) { if ($hg) { & $put $g $l; & $put $g $b } else { & $del $l; & $del $b }; & $forget; return 'pull' }
+        # Xoá cũng chỉ xong khi main đã xoá: giữ bản gốc, lượt sau thấy cả hai nơi không còn thì dọn.
+        if ($hg -eq $hb) { if ($hl) { & $put $l $g; & $note $l } else { & $del $g }; return 'push' }
         if (-not $hl -or -not $hg) { return 'conflict' }   # một bên xoá, bên kia sửa
         $tmp = Join-Path ([IO.Path]::GetTempPath()) ("genbid-mem-" + [Guid]::NewGuid().ToString('N') + '.md')
         Copy-Item -LiteralPath $l -Destination $tmp -Force
         $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
-        try { & git merge-file -q $tmp $b $g 2>$null | Out-Null; $rc = $LASTEXITCODE } finally { $ErrorActionPreference = $eap }
+        try { & git merge-file -q $tmp $baseFile $g 2>$null | Out-Null; $rc = $LASTEXITCODE } finally { $ErrorActionPreference = $eap }
         if ($rc -ne 0) { Remove-Item -LiteralPath $tmp -Force; return 'conflict' }
-        & $put $tmp $l; & $put $tmp $g; & $put $tmp $b
+        # Bản gốc mới = phần của git (đã trên main), KHÔNG phải bản gộp (bản gộp còn chờ merge).
+        if (Test-OnMain $RepoRoot $Rel $g '') { & $put $g $b }
+        & $put $tmp $l; & $put $tmp $g; & $note $tmp
         Remove-Item -LiteralPath $tmp -Force
         return 'merge'
     }
     if (-not $hl) { & $put $g $l; & $put $g $b; return 'pull' }    # tệp mới trên git
-    if (-not $hg) { & $put $l $g; & $put $l $b; return 'push' }    # tệp mới trên máy
+    if (-not $hg) { & $put $l $g; & $note $l; return 'push' }      # tệp mới trên máy
     if (Test-InGitHistory $RepoRoot $Rel $l) { & $put $g $l; & $put $g $b; return 'pull' }
     return 'conflict'
 }
@@ -83,10 +139,12 @@ $diff = New-Object System.Collections.Generic.List[string]
 $conflicts = New-Object System.Collections.Generic.List[string]
 foreach ($dst in $map.Keys) {
     $src = $map[$dst]; $to = Join-Path $Bot $dst
-    if (-not (Test-Path $src)) { Write-Warning "Không có $src"; continue }
+    if (-not (Test-Path $src)) { Write-Warning "Không có $src"; $diff.Add("$dst (máy thiếu thư mục $src)"); continue }
     New-Item -ItemType Directory -Force $to | Out-Null
     if ($dst -eq 'claude\memory') {
-        $names = @(@(Get-ChildItem $src -File) + @(Get-ChildItem $to -File) | Where-Object { Keep $_ } | ForEach-Object { $_.Name } | Sort-Object -Unique)
+        # Cả tên chỉ còn ở bản gốc: dọn bản gốc khi việc xoá đã lên main (bản gốc thừa làm tệp cùng tên sau này thành xung đột).
+        $names = @(@(Get-ChildItem $src -File) + @(Get-ChildItem $to -File) + @(Get-ChildItem $BaseDir -File -ErrorAction SilentlyContinue) |
+            Where-Object { Keep $_ } | ForEach-Object { $_.Name } | Sort-Object -Unique)
         foreach ($n in $names) {
             $act = Sync-MemoryFile $n $src $to $BaseDir (Split-Path $Bot -Parent) "bot/claude/memory/$n" ([bool]$Check)
             if ($act -eq 'same') { continue }

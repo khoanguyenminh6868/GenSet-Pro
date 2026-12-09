@@ -8,6 +8,7 @@
   "rows": [
    "• Generator efficiency (typical) : 94.0%",
    "| Bore | 123mm",
+   "| Stroke | 155mm",
    "| Displacement liter | 11.05",
    "| Starting voltage | 24V",
    "| Fuel system | Mechanical Injection Pump",
@@ -24,6 +25,7 @@
   "rows": [
    "• Generator efficiency (typical) : 93.0%",
    "| Bore | 111mm",
+   "| Stroke | 139mm",
    "| Displacement liter | 8.07",
    "| Starting voltage | 24V",
    "| Fuel system | Mechanical Injection Pump",
@@ -41,6 +43,7 @@
    "P086TI-1",
    "• Generator efficiency (typical) : 93.0%",
    "| Bore | 111mm",
+   "| Stroke | 139mm",
    "| Displacement liter | 8.07",
    "| Starting voltage | 24V",
    "| Fuel system | Mechanical Injection Pump",
@@ -57,6 +60,7 @@
   "rows": [
    "| DP126CA | 50/60Hz",
    "| Bore | 123mm",
+   "| Stroke | 155mm",
    "| Starting voltage | 24V",
    "| Fuel system | Common rail, Direct injection controlled by ECU",
    "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
@@ -152,6 +156,7 @@
    "| SP344CB | 50/60Hz",
    "| Calculations based on a 0.8 power factor = | kWe/0.8",
    "| Bore | 98mm",
+   "| Stroke | 113mm",
    "| Displacement liter | 3.4",
    "| Starting voltage | 12V",
    "| Fuel system | Common Rail, Direct Injection Controlled by ECU",
@@ -168,6 +173,7 @@
   "rows": [
    "| DP086CE | 50/60Hz",
    "| Bore | 110mm",
+   "| Stroke | 132mm",
    "| Starting voltage | 24V",
    "| Fuel system | Common rail, Direct injection controlled by ECU",
    "| Lube oil capacity (l) | Max. 35 liters , Min. 18 liters",
@@ -183,6 +189,7 @@
   "rows": [
    "| DP126CAK | ECO",
    "| Bore | 123mm",
+   "| Stroke | 155mm",
    "| Starting voltage | 24V",
    "| Fuel system | Common rail, Direct injection controlled by ECU",
    "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
@@ -198,6 +205,7 @@
   "rows": [
    "| DP126CBK | ECO",
    "| Bore | 123mm",
+   "| Stroke | 155mm",
    "| Starting voltage | 24V",
    "| Fuel system | Common rail, Direct injection controlled by ECU",
    "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
