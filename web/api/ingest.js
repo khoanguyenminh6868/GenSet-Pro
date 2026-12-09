@@ -25,8 +25,10 @@ const sbHeaders = { apikey: SERVICE, Authorization: `Bearer ${SERVICE}`, "Conten
 export function authorized(req) {
   const want = process.env.INGEST_TOKEN || "";
   const got = (req.headers.authorization || "").replace(/^Bearer\s+/i, "");
-  if (want.length < 32 || got.length !== want.length) return false;
-  return timingSafeEqual(Buffer.from(got), Buffer.from(want));
+  // So độ dài theo BYTE (R019): chuỗi nhiều byte cùng số ký tự làm timingSafeEqual ném lỗi (500 thay 401).
+  const a = Buffer.from(got), b = Buffer.from(want);
+  if (want.length < 32 || a.length !== b.length) return false;
+  return timingSafeEqual(a, b);
 }
 
 // Postgres jsonb refuses \u0000 in a string (22P05, 24/11/2026: a Sync scraped one and every write failed with 502), so drop it.
@@ -96,7 +98,7 @@ export default async function handler(req, res) {
   // A comparison or a Tạo HSDT tham khảo answered: its uploaded files (HSDT, technical proposal, template HSDT, supplier
   // configuration) are no longer needed in the scratch bucket (Khoa, 2026-11-05: also after Tạo HSDT tham khảo).
   const SCRATCH_DIR = { comparereq: "hsdt", hsdtreq: "hsdt", tlktreq: "tlkt" };
-  await Promise.all(keep.filter((r) => SCRATCH_DIR[r.coll] && r.data.doneAt).map((r) => dropScratch(SCRATCH_DIR[r.coll], r.id, r.coll).catch(() => {})));
+  await Promise.all(keep.filter((r) => SCRATCH_DIR[r.coll] && r.data.doneAt).map((r) => dropScratch(SCRATCH_DIR[r.coll], r.id, r.coll, r.data.requestedAt).catch(() => {})));
   res.json({ written: keep.length, skipped: rows.length - keep.length, ...(joined.length ? { joined } : {}), ...(reopened.length ? { reopened } : {}) });
 }
 
@@ -175,7 +177,11 @@ async function reopenAmended(feed) {
 // a Đối chiếu TLKT (dir "tlkt"). Only called once the latest request of `coll` was answered. Đối chiếu and Tạo HSDT
 // tham khảo share hsdt/<TBMT>/, so the files the other one still waits for are kept.
 const SHARED_REQ = { comparereq: "hsdtreq", hsdtreq: "comparereq" };
-async function dropScratch(dir0, key, coll) {
+// R015: thư mục <time> là Date.now() lúc trang tải tệp lên, TRƯỚC khi lưu yêu cầu; thư mục mới hơn requestedAt của
+// yêu cầu vừa trả lời là của lượt mới (bấm lại khi bot đang làm) nên giữ.
+async function dropScratch(dir0, key, coll, requestedAt) {
+  const asked = Date.parse(requestedAt || "");
+  const newer = (name) => Number.isFinite(asked) && /^\d{10,}$/.test(name) && Number(name) > asked;
   const st = `${SB_URL}/storage/v1/object`;
   const busy = new Set();
   if (SHARED_REQ[coll]) {
@@ -192,6 +198,7 @@ async function dropScratch(dir0, key, coll) {
   const paths = [];
   for (const dir of await list(`${dir0}/${key}`)) {
     if (dir.id) { paths.push(`${dir0}/${key}/${dir.name}`); continue; }
+    if (newer(dir.name)) continue;
     for (const f of await list(`${dir0}/${key}/${dir.name}`)) if (f.id) paths.push(`${dir0}/${key}/${dir.name}/${f.name}`);
   }
   const drop = paths.filter((p) => !busy.has(p));

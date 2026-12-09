@@ -95,14 +95,15 @@ export default async function handler(req, res) {
       // schedule.last: the last scheduled Sync of any machine (synclog/current.slot, "yyyy-MM-dd HH:mm" in Vietnam time), so a
       // machine that comes back on does not run that slot again (GenBid-Bot.ps1; Khoa 2026-11-18: the sandbox Syncs on schedule too).
       // A failed Sync (ok: false) does not count: another machine may still run that slot (Khoa 2026-11-24).
-      const [marks, settings, sbx, synclog] = await Promise.all([pendingMarks(), beat ? aiSettings() : undefined, !sandbox && on ? botDoc("sandbox") : null, beat ? botDoc("current", "synclog") : null]);
+      const [marks, settings, sbx, synclog] = await Promise.all([pendingMarks(), beat ? aiSettings() : undefined, !sandbox && on ? botDoc("sandbox", "botstatus", UNREAD) : null, beat ? botDoc("current", "synclog") : null]);
       const pending = hasPending(marks);
       // apiOthers: what the other machines spent on the shared API key (Windows PCs, sandbox), for the bot's budget.
       const apiOthers = beat ? await heartbeat(req.query.running, req.query.api, sandbox ? "sandbox" : "pc", pending) : null;
       const extra = { ...(settings !== undefined ? { settings } : {}), ...(apiOthers ? { apiOthers } : {}), ...(synclog?.slot && synclog.ok !== false ? { schedule: { last: String(synclog.slot) } } : {}) };
       // Each heartbeat of the sandbox bot decides whether the sandbox stops (idle, or a PC is back) or gets more time.
       if (beat && sandbox && on) await background(sandboxTick(req.query.running === "1", pending));
-      if (sbx && fresh(sbx.lastPollAt, 2 * 60e3)) return res.json({ files: [], analysis: [], sync: { pending: false, requestedAt: null, mode: "" }, translation: [], compare: [], hsdt: [], tlkt: [], supplier: [], config: [], find: [], bidprice: [], spec: [], yieldTo: "sandbox", ...extra });
+      // R021: botstatus/sandbox không đọc được (sandbox đang bật) thì PC cũng nhường lượt này, kẻo hai máy nhận cùng việc.
+      if (sbx === UNREAD || (sbx && fresh(sbx.lastPollAt, 2 * 60e3))) return res.json({ files: [], analysis: [], sync: { pending: false, requestedAt: null, mode: "" }, translation: [], compare: [], hsdt: [], tlkt: [], supplier: [], config: [], find: [], bidprice: [], spec: [], yieldTo: "sandbox", ...extra });
       const [files, analysis, sync, translation, compare, hsdt, tlkt, supplier, config, find, bidprice, spec] = await Promise.all([fileReqs(marks), analysisReqs(marks), syncReq(marks), reqsOf("translationreq", marks), reqsOf("comparereq", marks), reqsOf("hsdtreq", marks), reqsOf("tlktreq", marks), reqsOf("supplierreq", marks), reqsOf("configreq", marks), reqsOf("findreq", marks), reqsOf("bidpricereq", marks), reqsOf("specreq", marks)]);
       return res.json({ files, analysis, sync, translation, compare, hsdt, tlkt, supplier, config, find, bidprice, spec, ...extra });
     }
@@ -181,11 +182,13 @@ export function apiOthersOf(list, me, a) {
   return { usd: Math.round(usd * 100) / 100, exhausted, since: a.since, fixAt: a.fixAt };
 }
 // botstatus/<id>.data (or <coll>/<id>), or null (missing or unreadable: never stops a poll).
-async function botDoc(id, coll = "botstatus") {
+// onError: what a failed read returns (default null; UNREAD where "unknown" must not read as "missing").
+const UNREAD = Symbol("unread");
+async function botDoc(id, coll = "botstatus", onError = null) {
   try {
     const r = await fetch(`${SB_URL}/rest/v1/docs?coll=eq.${coll}&id=eq.${id}&select=data`, { headers: { apikey: SERVICE, Authorization: `Bearer ${SERVICE}` } });
-    return r.ok ? ((await r.json())[0]?.data ?? null) : null;
-  } catch { return null; }
+    return r.ok ? ((await r.json())[0]?.data ?? null) : onError;
+  } catch { return onError; }
 }
 export const fresh = (iso, ms, now = Date.now()) => !!iso && now - new Date(iso).getTime() < ms;
 export const anyPending = async () => hasPending(await pendingMarks());
