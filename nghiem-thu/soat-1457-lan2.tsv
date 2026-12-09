@@ -1,0 +1,152 @@
+loai	model_hoac_nguon	chuc_nang	main	nhanh	trich_main	trich_nhanh
+trang_thai	GC315	BMS	đạt	không	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display	
+trang_thai	GC315	Modbus	đạt	không	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display	
+trang_thai	GC315	Cổng kết nối với hệ thống kiểm soát từ xa	đạt	không	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display	
+trang_thai	GC315LINK	RS485	đạt	không	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+trang_thai	GC315LINK	RS232	đạt	không	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+trang_thai	GC315LINK	BMS	đạt	không	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+trang_thai	GC315LINK	Modbus	đạt	không	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+trang_thai	GC315PLUS	5G	đạt	không	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	
+trang_thai	GC315PLUS	4G	đạt	không	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	
+trang_thai	GC315PLUS	GSM/SMS	đạt	không	| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP	
+trang_thai	HGM6110CAN	BMS	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6110CAN	Modbus	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6110CAN	Cổng kết nối với hệ thống kiểm soát từ xa	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6110N	BMS	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6110N	Modbus	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6110N	Cổng kết nối với hệ thống kiểm soát từ xa	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6120CAN	BMS	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6120CAN	Modbus	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6120CAN	Cổng kết nối với hệ thống kiểm soát từ xa	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6120N	BMS	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6120N	Modbus	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+trang_thai	HGM6120N	Cổng kết nối với hệ thống kiểm soát từ xa	đạt	không	13.5 CUMMINS GCS-MODBUS................................................................................................................38	
+doi_dong_trich	DKG307	CAN	đạt	đạt	7. J1939 ENGINE MONITORING AND CONTROL PORT	WARNING: ELECTRICITY CAN KILL
+doi_dong_trich	GC315LINK	Cổng kết nối với hệ thống kiểm soát từ xa	đạt	đạt	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+doi_dong_trich	GC400	CAN	đạt	đạt	| 5.19.2 | CAN-BUS (JP) connection – only available for GC400x .....................................100	| ST.260 | Only GC400x. CAN 1 BUS-OFF
+doi_dong_trich	HGM6110CAN	CAN	đạt	đạt	| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	HGM6110CAN/6120CAN has CAN port, HGM6110N/6120N and HGM6110NC/6120NC without.
+doi_dong_trich	HGM6110NC	BMS	đạt	đạt	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_dong_trich	HGM6110NC	Modbus	đạt	đạt	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_dong_trich	HGM6120CAN	CAN	đạt	đạt	| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	HGM6110CAN/6120CAN has CAN port, HGM6110N/6120N and HGM6110NC/6120NC without.
+doi_dong_trich	HGM6120NC	BMS	đạt	đạt	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_dong_trich	HGM6120NC	Modbus	đạt	đạt	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_dong_trich	HGM7210	GSM/SMS	đạt	đạt	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_dong_trich	HGM7210	BMS	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7210	Modbus	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7210CAN	GSM/SMS	đạt	đạt	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_dong_trich	HGM7210CAN	BMS	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7210CAN	Modbus	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7210CAN	CAN	đạt	đạt	| 15 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE....................................................................... 43	| CAN (J1939) | ● | ●
+doi_dong_trich	HGM7220	GSM/SMS	đạt	đạt	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_dong_trich	HGM7220	BMS	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7220	Modbus	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7220CAN	GSM/SMS	đạt	đạt	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_dong_trich	HGM7220CAN	BMS	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7220CAN	Modbus	đạt	đạt	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_dong_trich	HGM7220CAN	CAN	đạt	đạt	| 15 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE....................................................................... 43	| CAN (J1939) | ● | ●
+doi_dong_trich	HGM9310	GSM/SMS	đạt	đạt	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL....................................63	| GSM | ● | ● | ● | ●
+doi_dong_trich	HGM9310	BMS	đạt	đạt	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_dong_trich	HGM9310	Modbus	đạt	đạt	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_dong_trich	HGM9320	GSM/SMS	đạt	đạt	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL....................................63	| GSM | ● | ● | ● | ●
+doi_dong_trich	HGM9320	BMS	đạt	đạt	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_dong_trich	HGM9320	Modbus	đạt	đạt	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_dong_trich	HGM9420N	4G	đạt	đạt	19.1.1 4G ANTENNA PORT ............................................................................................................... 102	HGM9420N_HGM9420LT genset controller can connect with SGE02-4G network communication
+doi_dong_trich	HGM9420N	GSM/SMS	đạt	đạt	20 SMS MESSAGE ALARM AND REMOTE CONTROL ............................................................................. 105	Network communication module has SMS message function.
+doi_dong_trich	HGM9420N	Ethernet	đạt	đạt	17 ETHERNET PORT..................................................................................................................................100	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+doi_dong_trich	HGM9420N	BMS	đạt	đạt	| 21.5 | CUMMINS GCS-MODBUS ............................................................................................................. 109	remote communication, and remote adjusting) can be realized by MODBUS protocol;
+doi_dong_trich	HGM9420N	Modbus	đạt	đạt	| 21.5 | CUMMINS GCS-MODBUS ............................................................................................................. 109	remote communication, and remote adjusting) can be realized by MODBUS protocol;
+doi_dong_trich	HGM9420N	CAN	đạt	đạt	21 CONNECTIONS OF CONTROLLER AND J1939 ENGINE.....................................................................107	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+doi_dong_trich	HGM9510	USB	đạt	đạt	17 USB .......................................................................................................................................................... 76	can be configured from front panel, and all parameters can be configured by USB interface (or RS485)
+doi_dong_trich	HGM9510	BMS	đạt	đạt	| 16.5 | CUMMINS GCS-MODBUS ............................................................................................................... 68	ModBus protocol;
+doi_dong_trich	HGM9510	Modbus	đạt	đạt	| 16.5 | CUMMINS GCS-MODBUS ............................................................................................................... 68	ModBus protocol;
+doi_dong_trich	HGM9510	CAN	đạt	đạt	16 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE..................................................................... 66	the exact failure mode information is indicated by the LCD display on the front panel. SAE J1939
+doi_dong_trich	HGM9510N	BMS	đạt	đạt	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_dong_trich	HGM9510N	Modbus	đạt	đạt	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_dong_trich	HGM9510N	CAN	đạt	đạt	22 CONNECTIONS OF CONTROLLER AND J1939 ENGINE.....................................................................118	the LCD. Controller has SAE J1939 port, and can communicate with various ECU (Engine Control Unit)
+doi_dong_trich	HGM9520	USB	đạt	đạt	16 USB....................................................................................................................................69	parameters can be configured from front panel, and all parameters can be configured by USB
+doi_dong_trich	HGM9520	BMS	đạt	đạt	| 15.5 | CUMMINS GCS-MODBUS...................................................................................................................62	communication via ModBus protocol.
+doi_dong_trich	HGM9520	Modbus	đạt	đạt	| 15.5 | CUMMINS GCS-MODBUS...................................................................................................................62	communication via ModBus protocol.
+doi_dong_trich	HGM9520	CAN	đạt	đạt	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.............................................60	the fault condition appears on LCD. HGM9520 controller has SAE J1939 interface that can
+doi_dong_trich	HGM9530	BMS	đạt	đạt	| 16.5 | CUMMINS GCS-MODBUS...................................................................................................... | 58	ModBus protocol.
+doi_dong_trich	HGM9530	Modbus	đạt	đạt	| 16.5 | CUMMINS GCS-MODBUS...................................................................................................... | 58	ModBus protocol.
+doi_dong_trich	HGM9530N	BMS	đạt	đạt	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_dong_trich	HGM9530N	Modbus	đạt	đạt	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_dong_trich	HGM9530N	CAN	đạt	đạt	22 CONNECTIONS OF CONTROLLER AND J1939 ENGINE.....................................................................118	the LCD. Controller has SAE J1939 port, and can communicate with various ECU (Engine Control Unit)
+doi_dong_trich	HGM9610	GSM/SMS	đạt	đạt	14 GSM SHORT MESSAGE ALARM AND REMOTE CONTROL ................................................................. 58	| GSM | ● | ● | ● | ● | ● | ●
+doi_dong_trich	HGM9610	BMS	đạt	đạt	| 15.5 CUMMINS GCS-MODBUS ............................................................................................................... | 62	ModBus protocol;
+doi_dong_trich	HGM9610	Modbus	đạt	đạt	| 15.5 CUMMINS GCS-MODBUS ............................................................................................................... | 62	ModBus protocol;
+doi_dong_trich	HGM9610	CAN	đạt	đạt	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE .................................................................... 60	♦ Equipped with CANBUS port and can communicate with J1939 genset. Not only can you monitor
+doi_dong_trich	HGM9620	GSM/SMS	đạt	đạt	14 GSM SHORT MESSAGE ALARM AND REMOTE CONTROL ................................................................. 58	| GSM | ● | ● | ● | ● | ● | ●
+doi_dong_trich	HGM9620	BMS	đạt	đạt	| 15.5 CUMMINS GCS-MODBUS ............................................................................................................... | 62	ModBus protocol;
+doi_dong_trich	HGM9620	Modbus	đạt	đạt	| 15.5 CUMMINS GCS-MODBUS ............................................................................................................... | 62	ModBus protocol;
+doi_dong_trich	HGM9620	CAN	đạt	đạt	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE .................................................................... 60	♦ Equipped with CANBUS port and can communicate with J1939 genset. Not only can you monitor
+dong_bo_boi_luat_a_b	datakom/1001.md	CAN	đạt	không	7. J1939 ENGINE MONITORING AND CONTROL PORT	
+dong_bo_boi_luat_a_b	datakom/1001.md	BMS	đạt	không	8. MODBUS COMMUNICATION	
+dong_bo_boi_luat_a_b	datakom/1001.md	Modbus	đạt	không	8. MODBUS COMMUNICATION	
+dong_bo_boi_luat_a_b	sices/1003.md	USB	đạt	không	5.18.3 USB (JB)	
+dong_bo_boi_luat_a_b	smartgen/1001.md	CAN	đạt	không	13 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE	
+dong_bo_boi_luat_a_b	smartgen/1001.md	BMS	đạt	không	13.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1001.md	Modbus	đạt	không	13.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1001.md	RS485	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read information of engine.	
+dong_bo_boi_luat_a_b	smartgen/1001.md	BMS	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read information of engine.	
+dong_bo_boi_luat_a_b	smartgen/1001.md	Modbus	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read information of engine.	
+dong_bo_boi_luat_a_b	smartgen/1001.md	BMS	đạt	không	Engine type: Cummins QSK-MODBUS, Cummins QST-MODBUS, Cummins QSX-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1001.md	Modbus	đạt	không	Engine type: Cummins QSK-MODBUS, Cummins QST-MODBUS, Cummins QSX-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1003.md	CAN	đạt	không	16 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE	
+dong_bo_boi_luat_a_b	smartgen/1003.md	BMS	đạt	không	| 16.5 | CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1003.md	Modbus	đạt	không	| 16.5 | CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1003.md	RS485	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read information of engine. Engine	
+dong_bo_boi_luat_a_b	smartgen/1003.md	BMS	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read information of engine. Engine	
+dong_bo_boi_luat_a_b	smartgen/1003.md	Modbus	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read information of engine. Engine	
+dong_bo_boi_luat_a_b	smartgen/1003.md	BMS	đạt	không	Engine type: Cummins QSK-MODBUS, Cummins QST-MODBUS, Cummins QSX-MODBUS.	
+dong_bo_boi_luat_a_b	smartgen/1003.md	Modbus	đạt	không	Engine type: Cummins QSK-MODBUS, Cummins QST-MODBUS, Cummins QSX-MODBUS.	
+dong_bo_boi_luat_a_b	smartgen/1003.md	USB	đạt	không	17 USB	
+dong_bo_boi_luat_a_b	smartgen/1004.md	BMS	đạt	không	| 16.5 | CUMMINS GCS-MODBUS...................................................................................................... | 58	
+dong_bo_boi_luat_a_b	smartgen/1004.md	Modbus	đạt	không	| 16.5 | CUMMINS GCS-MODBUS...................................................................................................... | 58	
+dong_bo_boi_luat_a_b	smartgen/1004.md	BMS	đạt	không	16.5CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1004.md	Modbus	đạt	không	16.5CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1005.md	CAN	đạt	không	22 CONNECTIONS OF CONTROLLER AND J1939 ENGINE	
+dong_bo_boi_luat_a_b	smartgen/1005.md	BMS	đạt	không	22.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1005.md	Modbus	đạt	không	22.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1006.md	BMS	đạt	không	| 15.5 CUMMINS GCS-MODBUS ............................................................................................................... | 62	
+dong_bo_boi_luat_a_b	smartgen/1006.md	Modbus	đạt	không	| 15.5 CUMMINS GCS-MODBUS ............................................................................................................... | 62	
+dong_bo_boi_luat_a_b	smartgen/1006.md	GSM/SMS	đạt	không	14 GSM SHORT MESSAGE ALARM AND REMOTE CONTROL	
+dong_bo_boi_luat_a_b	smartgen/1006.md	GSM/SMS	đạt	không	14.1 GSM SHORT MESSAGE ALARM	
+dong_bo_boi_luat_a_b	smartgen/1006.md	GSM/SMS	đạt	không	14.2 GSM SHORT MESSAGE REMOTE CONTROL	
+dong_bo_boi_luat_a_b	smartgen/1006.md	GSM/SMS	đạt	không	14.3 CONTROLLER AND GSM MODULE CONNECTION	
+dong_bo_boi_luat_a_b	smartgen/1006.md	CAN	đạt	không	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE	
+dong_bo_boi_luat_a_b	smartgen/1006.md	BMS	đạt	không	15.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1006.md	Modbus	đạt	không	15.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1006.md	BMS	đạt	không	| Engine type: | Cummins QSK-MODBUS, Cummins QST-MODBUS,	
+dong_bo_boi_luat_a_b	smartgen/1006.md	Modbus	đạt	không	| Engine type: | Cummins QSK-MODBUS, Cummins QST-MODBUS,	
+dong_bo_boi_luat_a_b	smartgen/1006.md	BMS	đạt	không	Cummins QSX-MODBUS.	
+dong_bo_boi_luat_a_b	smartgen/1006.md	Modbus	đạt	không	Cummins QSX-MODBUS.	
+dong_bo_boi_luat_a_b	smartgen/1006.md	Ethernet	đạt	không	16 ETHERNET PORT	
+dong_bo_boi_luat_a_b	smartgen/1006.md	USB	đạt	không	18 USB	
+dong_bo_boi_luat_a_b	smartgen/1011.md	Ethernet	đạt	không	17 ETHERNET PORT	
+dong_bo_boi_luat_a_b	smartgen/1011.md	USB	đạt	không	18 HOST USB PORT	
+dong_bo_boi_luat_a_b	smartgen/1011.md	4G	đạt	không	19.1.1 4G ANTENNA PORT	
+dong_bo_boi_luat_a_b	smartgen/1011.md	GSM/SMS	đạt	không	20 SMS MESSAGE ALARM AND REMOTE CONTROL	
+dong_bo_boi_luat_a_b	smartgen/1011.md	GSM/SMS	đạt	không	20.1 SMS MESSAGE ALARM	
+dong_bo_boi_luat_a_b	smartgen/1011.md	GSM/SMS	đạt	không	20.2 SMS MESSAGE REMOTE CONTROL	
+dong_bo_boi_luat_a_b	smartgen/1011.md	CAN	đạt	không	21 CONNECTIONS OF CONTROLLER AND J1939 ENGINE	
+dong_bo_boi_luat_a_b	smartgen/1011.md	BMS	đạt	không	21.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1011.md	Modbus	đạt	không	21.5 CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1011.md	BMS	đạt	không	Engine type: Cummins-QSK-MODBUS, Cummins- QST-MODBUS, Cummins-QSX-MODBUS.	
+dong_bo_boi_luat_a_b	smartgen/1011.md	Modbus	đạt	không	Engine type: Cummins-QSK-MODBUS, Cummins- QST-MODBUS, Cummins-QSX-MODBUS.	
+dong_bo_boi_luat_a_b	smartgen/1012.md	BMS	đạt	không	15.5CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1012.md	Modbus	đạt	không	15.5CUMMINS GCS-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1012.md	RS485	đạt	không	| It is suitable for GCS engine control module. Use | RS485-MODBUS to read information of	
+dong_bo_boi_luat_a_b	smartgen/1012.md	BMS	đạt	không	| It is suitable for GCS engine control module. Use | RS485-MODBUS to read information of	
+dong_bo_boi_luat_a_b	smartgen/1012.md	Modbus	đạt	không	| It is suitable for GCS engine control module. Use | RS485-MODBUS to read information of	
+dong_bo_boi_luat_a_b	smartgen/1012.md	BMS	đạt	không	| Cummins | QSK-MODBUS,	
+dong_bo_boi_luat_a_b	smartgen/1012.md	Modbus	đạt	không	| Cummins | QSK-MODBUS,	
+dong_bo_boi_luat_a_b	smartgen/1012.md	BMS	đạt	không	| Cummins | QST-MODBUS,	
+dong_bo_boi_luat_a_b	smartgen/1012.md	Modbus	đạt	không	| Cummins | QST-MODBUS,	
+dong_bo_boi_luat_a_b	smartgen/1012.md	BMS	đạt	không	QSX-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1012.md	Modbus	đạt	không	QSX-MODBUS	
+dong_bo_boi_luat_a_b	smartgen/1013.md	RS485	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read engine information.	
+dong_bo_boi_luat_a_b	smartgen/1013.md	BMS	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read engine information.	
+dong_bo_boi_luat_a_b	smartgen/1013.md	Modbus	đạt	không	It is suitable for GCS engine control module. Use RS485-MODBUS to read engine information.	
+goi_y_da_luu	IB2600601812	YC4D140-D31|NIANFENG NF274C|HGM6120CAN|Truyền thông, giám sát từ xa|Cổng kết nối với hệ thống kiểm soát từ xa	met	unclear	13.5 CUMMINS GCS-MODBUS.................................................................................................	
+goi_y_da_luu	IB2600601812	4HTAA4.3-G34|NIANFENG NF274C|HGM6120CAN|Truyền thông, giám sát từ xa|Cổng kết nối với hệ thống kiểm soát từ xa	met	unclear	13.5 CUMMINS GCS-MODBUS.................................................................................................	
