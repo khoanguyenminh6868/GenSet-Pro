@@ -9,6 +9,10 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
 const C = globalThis.GenbidCatalog;
 
+test("a character reference past the last code point is left as written (R112)", () => {
+  assert.equal(htmlToText("<p>a &#1114112; b &#x110000; &#65;</p>").trim(), "a &#1114112; b &#x110000; A");
+});
+
 // As on cameopower.com: one cell per source line, cell text in <p>, a label over two lines, "&amp;le;".
 const camel = `<table class="table">
 	<tbody>
