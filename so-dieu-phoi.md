@@ -25,7 +25,7 @@ PR mở:
 - Nên sửa nhỏ chưa làm: E gộp (#1421 SET_UNIT, #1422 quoteModel / SELLER_HOST, #1417 R088 / R219, #1428 R124 test, #1355 mất chuẩn hoá green-power, #1426 "6 từ" tiếng Việt, #1433 khoá số "ext"); A (#1435 R330 từ chối hộp thoại tính lỗi).
 
 Phiên đang chạy khác:
-- Codex A, E: phiên ĐÃ ĐÓNG 09/12 15:55 VN (đứng yên từ trưa, tiết kiệm token tuần). Tuần sau mở phiên mới (máy) đọc trang-thai/codex-sua-A.md, codex-sua-E.md. A còn: API + test (wt-a-api chưa có thay đổi), spec-norm, R024 (schema, Khoa áp Supabase), R321 trọn. E còn: R137 High (wt-e-ctl, 1 commit wip chưa push + 1 tệp sửa), R289 (wt-e-volts, 1 commit chưa push), R292 (wt-e-diff), PR gộp nên sửa, R300–R306, R154 + R276. D chưa bắt đầu (sau 3d).
+- Codex (máy, 09/12 16:07 VN): A `session_011tAj4SEMMv9KVFdvXwm9mH` (API, spec-norm, R024, R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273; config-bot.mjs sau #1430). Cloud: nên sửa bot #1405 N1 + #1397 `session_011tAj4R2oYBnxgJthDCQcqt` → trang-thai/nen-sua-bot.md.
 - agy lô 5: tiến trình nền bph3g906z ĐÃ DỪNG (phiên trước tắt); hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 
 "Nên sửa" chưa giao (không chặn): #1391 (N1–N4), #1405 (N1 ocr-pdf --locate báo FAILED sai), #1385, #1397, #1389 (K1–K3), #1417 (R088, R219). Xem nghiem-thu/soat-*.md.
@@ -51,7 +51,6 @@ Trang bị chặn: 403 cummins.com, perkins.com, yanmar.com, yangdong.net, techc
 
 ## CẦN XÁC NHẬN
 
-- Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
 
 Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → ghép BẤT CỨ đầu phát nào đạt HSMT (PR 3d, thay luật "biết chính xác" của 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; R217 sửa; #1418 N1–N3 bỏ (prime "for reference only", "^" Baudouin theo mã, "a" cuối mã); #1387 vreg phần 1 pha không dùng; #1387 tờ ghi cả hai số pha: đặc tính khung dùng mọi tổ máy, công suất đúng cột pha, THD / điều chỉnh áp chỉ tổ máy 3 pha; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
 
@@ -64,3 +63,5 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - nối tổ máy không mã động cơ vào Gợi ý;
 - chữ HSMT trên nhánh dieu-phoi "Giữ nguyên";
 - đánh dấu số công suất theo tờ hãng trên màn Thông số (08/12 "không cần").
+- bấm Gợi ý lại IB2600601829 (09/12 "bỏ qua");
+- cấp quyền cho phiên cloud tự báo về (09/12 "bỏ qua"): vẫn đọc trang-thai/ khi dò.
