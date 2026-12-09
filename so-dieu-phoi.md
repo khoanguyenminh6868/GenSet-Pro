@@ -50,7 +50,8 @@ Trang bị chặn: 403 cummins.com, perkins.com, yanmar.com, yangdong.net, techc
 - Rà dòng nghi sai hằng tuần: `trig_01Q8pWKuYdirxeYLaitqPENJ` (thứ Hai 07:43 VN, chỉ đọc).
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, env `env_01J7VDMwjMHp9EmsKKDVA2k2`.
 - Đừng gọi `Test-GenBidBotGit.ps1` trực tiếp (treo chờ stdin); dùng `Backup-GenBidBot.ps1 -Check`.
-- Lượt "GenBid DieuPhoi Sync -Quiet" có lúc treo; Khoa cho tự Stop-Process. #1398 thêm log từng bước + hạn.
+- Lượt "GenBid DieuPhoi Sync -Quiet" "treo" = git chạy rất chậm (log #1398: fetch 153 s, rev-list 114 s; quá 480 s tự dừng). Chưa rõ vì sao git chậm. Khoa cho tự Stop-Process.
+- Soát nhẹ #1415 (nên sửa #1403 / #1404) `session_011tAj4PLkjuzddz2rr4Db4C`; #1419 A thêm vào phiên soát web.
 
 ## CẦN XÁC NHẬN
 
