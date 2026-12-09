@@ -172,3 +172,18 @@ test.describe("Sổ báo giá", () => {
     await expect(page.locator('#dtabs [data-dt="price"]')).toHaveAttribute("aria-selected", "true");
   });
 });
+
+// R319: mở "Sửa dòng giá" rồi Lưu không đổi gì thì công suất / số lượng thập phân giữ nguyên (12,5 không thành 125).
+test.describe("sửa dòng giá giữ số thập phân", () => {
+  test.use({ patch: { colls: { bidhist: onlyFakeHist(), quote: {
+    [RICH]: { rows: [{ id: "r1", supplierId: "tecgen-fujian", files: [], items: [{ ...ITEM, kva: 12.5, qty: 1.5, unitPrice: 1234.5 }] }], updatedAt: "2026-11-02T00:00:00.000Z" } } } } });
+
+  test("Lưu không sửa: kVA 12,5, số lượng 1,5, đơn giá 1.234,5 giữ nguyên", async ({ page }) => {
+    await openPrice(page);
+    await page.locator('[data-qitem="r1:i1"]').click();
+    await page.locator("#qiOk").click();
+    await expect.poll(async () => (await writesOf(page, "quote/" + RICH)).length).toBe(1);
+    const [w] = await writesOf(page, "quote/" + RICH);
+    expect(w.data.rows[0].items[0]).toMatchObject({ kva: 12.5, qty: 1.5, unitPrice: 1234.5 });
+  });
+});

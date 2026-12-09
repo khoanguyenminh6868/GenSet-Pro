@@ -311,6 +311,22 @@ test("PR 3 S2 (soát #1372): 'NCC chào trọn bộ' phải đủ động cơ, �
   assert.ok(res.notes.some((n) => /^Danh sách 2 cấu hình: 1 NCC chào trọn bộ, 0 cấu hình ghép .*, 1 cấu hình thiếu đầu phát \/ bộ điều khiển\.$/.test(n)), res.notes.join(" | "));
 });
 
+test("PR 4 S6 (soát #1372): cấu hình có bộ phận tìm trên internet không là 'NCC chào trọn bộ', ghi chú đếm riêng", () => {
+  const p = (model, src = { kind: "catalog", supplierId: "a" }) => ({ model, src });
+  const web = { kind: "internet", url: "https://x.example/a", file: "web/1.txt" };
+  assert.equal(wholeSupplier({ engine: p("E", web), alternator: p("A", web), controller: p("C", web) }), false);
+  assert.equal(wholeSupplier({ engine: p("E"), alternator: p("A"), controller: p("C"), genset: p("G", web) }), false, "tổ máy internet");
+  const reqs = [{ item: "Công suất", requirement: "x", part: "genset", level: "core" }];
+  const met = [{ item: "Công suất", status: "met", part: "genset" }];
+  const res = { requirements: reqs, configs: [
+    { rank: 1, engine: p("E1", web), alternator: p("A1", web), controller: p("C1", web), suppliers: [], checks: met },
+    { rank: 2, engine: { ...p("E2"), make: "Y" }, alternator: p("A2"), controller: p("C2"), suppliers: [{ supplierId: "b" }], checks: met }] };
+  withFlag(true, () => rankConfigs(res));
+  assert.ok(res.notes.some((n) => /^Danh sách 2 cấu hình: 1 NCC chào trọn bộ, 0 cấu hình ghép .*, 1 cấu hình tìm trên internet\.$/.test(n)), res.notes.join(" | "));
+  // Cùng điểm: NCC trọn bộ đứng trước cấu hình internet.
+  assert.deepEqual(res.configs.map((c) => c.engine.model), ["E2", "E1"]);
+});
+
 test("PR 3: 'BĐK thấp nhất đủ' thành ghi chú trên thẻ (offerNote + lowCtl), không là cấu hình; chạy lại y nguyên; không có thì xoá", () => {
   const c = { controller: { model: "DSE8610 MKII", src: { kind: "controller", supplierId: "a" }, offerNote: "cũ" } };
   const t = { controller: { model: "DSE7320 MKII", src: { kind: "maker", supplierId: "dse", n: 1016 } }, ctlTwin: { of: "DSE8610 MKII", by: [] } };
@@ -403,6 +419,25 @@ test("PR 3b N2 (đặc tả 3(b)3): BĐK của NCC KHÁC của lượt chỉ th�
   restoreComposed(res, structuredClone(r2.configs.map(({ composedWhy, ...x }) => x)));
   assert.deepEqual(res.configs[0].controller.askBy, { supplierId: "ip", model: "DSE4520 MKII" });
   assert.ok(res.configs[0].gaps.some((x) => /cần hỏi/.test(x)));
+  // Cùng hãng (bộ tờ hãng chọn = bộ thấp nhất cùng hãng): câu không nhắc lại tên.
+  assert.match(e1.composedWhy.controller, /bậc cao hơn$/);
+});
+
+test("PR 4 R3 (soát #1382): bộ tờ hãng chọn KHÁC hãng bộ NCC khác chào → composedWhy ghi bộ thấp nhất tờ hãng cùng hãng để so bậc", () => {
+  const ctl = { names: ["RS485"], need: null, byMake: new Map([
+    ["Deep Sea", { rows: [{ model: "DSE4520 MKII", kind: "amf", met: 1, total: 1, step: 45, modules: [], unclear: [] },
+      { model: "DSE7320", kind: "amf", met: 1, total: 1, step: 73, modules: [], unclear: [] }], pick: null }],
+    ["ComAp", { rows: [{ model: "InteliLite 4 AMF20", kind: "amf", met: 1, total: 1, step: 2, modules: [], unclear: [] }], pick: null }]]) };
+  const facts = new Map([["controller:DSE4520MKII", [{ supplierId: "dse", n: 1001, line: "x" }]], ["controller:DSE7320", [{ supplierId: "dse", n: 1016, line: "x" }]],
+    ["controller:INTELILITE4AMF20", [{ supplierId: "comap", n: 1002, line: "x" }]]]);
+  // a (NCC của E1) chào một bộ ComAp không đủ chức năng → hãng ComAp xếp trước; genmac chào DSE7320 (bậc 73 > DSE4520 MKII 45).
+  const sup = [{ id: "a", controllers: [{ brand: "ComAp", model: "InteliNano NT", line: "ComAp InteliNano NT", src: [1] }] },
+    { id: "genmac", controllers: [{ brand: "Deep Sea", model: "DSE7320", line: "Deep Sea DSE7320", src: [9] }] },
+    { id: "dse", role: "controller_maker" }, { id: "comap", role: "controller_maker" }];
+  const r = composeConfigs({ rows: [row("E1", "X", "a", 1), row("E9", "Y", "genmac", 9)], need: NEED, makerList: MAKER, ctlRows: ctl, suppliers: sup, facts });
+  const e1 = r.configs.find((c) => c.engine.model === "E1");
+  assert.equal(e1.controller.model, "InteliLite 4 AMF20");
+  assert.match(e1.composedWhy.controller, /chào DSE7320, bậc cao hơn DSE4520 MKII \(thấp nhất đủ theo tờ hãng Deep Sea\)$/);
 });
 
 test("PR 3b N3: makerAltFix cờ bật — (a) đầu phát tờ hãng agent chọn → đầu phát dòng ghi; (b) dòng không ghi → trống; (c) dưới mức → sheetBelow; (d) byCode cũ → khôi phục `was` (N4: tên như dòng ghi)", () => {

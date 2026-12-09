@@ -1,0 +1,74 @@
+// Thẻ cấu hình của lượt cờ GENBID_COMPOSED (goi-y-8-cau-hinh PR 4, đặc tả 3(e)): chip loại ("NCC chào trọn bộ" / "Cấu hình ghép" /
+// "Tìm trên internet" / "Thiếu …"), dòng "Lệch HSMT", ghi chú danh sách ở đầu, nhãn "BĐK thấp hơn đủ" (`lowCtl`), "NCC X chào, cần hỏi"
+// (`askBy`), "Không đạt theo tờ hãng" (`sheetBelow`, check `altSheet`). Kết quả cũ (không ghi chú "Danh sách …", không trường mới): như trước.
+import { test, expect, SEED, RICH, openApp, openTab } from "./fixtures.mjs";
+
+const cm = SEED.colls.configmatch[RICH];
+const NEW = ".cfgkind, .cfgdev, .cfglow, .cfgask, .cfgsheet, .cfgsheetchk, .cfgwhole, .cfgnowhole";
+
+test("kết quả cũ: không chip loại, không dòng Lệch HSMT, không nhãn mới", async ({ page }) => {
+  await openApp(page, "#goi/" + RICH);
+  await openTab(page, "config");
+  await expect(page.locator("#dbody .cfgcard").first()).toBeVisible();
+  await expect(page.locator(`#dbody :is(${NEW})`)).toHaveCount(0);
+});
+
+test.describe("lượt cờ bật", () => {
+  const [c0, c1] = cm.result.configs;
+  const cat = (model, supplierId = "ncc-a") => ({ model, src: { kind: "catalog", supplierId, n: 1, line: model } });
+  const web = { kind: "internet", url: "https://x.example/a", file: "web/1.txt" };
+  const bad = { item: "Công suất đầu phát", requirement: "≥ 100 kVA", status: "not_met", part: "alternator" };
+  const whole = { ...c0, rank: 1, engine: cat("E-TRON"), alternator: cat("A-TRON"),
+    controller: { ...cat("DSE8610 MKII"), lowCtl: { model: "DSE7320 MKII", by: [], fromMaker: true },
+      offerNote: "Có bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu: DSE7320 MKII (theo tài liệu hãng, NCC chưa chào); cần xác nhận." },
+    checks: [...(c0.checks || []), { item: "Độ ồn", requirement: "≤ 75 dB", status: "not_met", part: "genset" }] };
+  const composed = { ...c1, rank: 2, composed: true, composedId: "G1", engine: cat("E-GHEP"), alternator: { model: "A-HANG", src: { kind: "maker", supplierId: "leroy", n: 1001 }, fromMaker: true },
+    controller: { ...cat("DSE4520 MKII", "ncc-ip"), src: { kind: "controller", supplierId: "ncc-ip", line: "DSE4520 MKII" }, askBy: { supplierId: "ncc-ip", model: "DSE4520 MKII" } },
+    checks: (c1.checks || []).filter((x) => x.status !== "not_met") };
+  const internet = { ...c1, rank: 3, engine: { model: "E-WEB", src: web }, alternator: { model: "A-WEB", src: web,
+    sheetBelow: { kva: 100, max: 90, label: "400 V 50 Hz", why: "tờ hãng ghi 90 kVA < 100 kVA cần", lines: [], src: { supplierId: "leroy", n: 1002 } } },
+    controller: { model: "C-WEB", src: web },
+    checks: [{ ...bad, offered: "A-WEB: 90 kVA", byCode: true, rule: "dau-phat-to-hang", altSheet: true, note: "Không đạt theo tờ hãng" }] };
+  const lack = { ...c1, rank: 4, engine: cat("E-THIEU"), alternator: cat("A-THIEU"), controller: undefined, checks: [] };
+  const notes = ["Ghi chú cũ giữ nguyên.",
+    "Danh sách 4 cấu hình: 1 NCC chào trọn bộ, 1 cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng), 1 cấu hình tìm trên internet, 1 cấu hình thiếu đầu phát / bộ điều khiển.",
+    "Không có model NCC nào đạt mọi yêu cầu bắt buộc: mọi cấu hình NCC chào trọn bộ đều có điểm không đạt; xem cấu hình ghép."];
+  const doc = { ...cm, result: { ...cm.result, notes, configs: [whole, composed, internet, lack] } };
+  test.use({ patch: { colls: { configmatch: { [RICH]: doc } } } });
+
+  test("chip loại, Lệch HSMT, ghi chú ở đầu, nhãn lowCtl / askBy / tờ hãng", async ({ page }) => {
+    await openApp(page, "#goi/" + RICH);
+    await openTab(page, "config");
+    const cards = page.locator("#dbody .cfgcard");
+    await expect(cards).toHaveCount(4);
+    await expect(cards.nth(0).locator("summary .cfgkind")).toHaveText("NCC chào trọn bộ");
+    await expect(cards.nth(0).locator("summary .cfgkind")).toHaveClass(/\bok\b/);
+    await expect(cards.nth(1).locator("summary .cfgkind")).toHaveText("Cấu hình ghép");
+    await expect(cards.nth(1).locator("summary .cfgkind")).toHaveClass(/\bwarn\b/);
+    await expect(cards.nth(2).locator("summary .cfgkind")).toHaveText("Tìm trên internet");
+    await expect(cards.nth(3).locator("summary .cfgkind")).toHaveText("Thiếu bộ điều khiển");
+    // Lệch HSMT: mọi mục không đạt, chỉ thẻ có.
+    await expect(cards.nth(0).locator(".cfgdev")).toContainText("Lệch HSMT:");
+    await expect(cards.nth(0).locator(".cfgdev")).toContainText("Độ ồn");
+    await expect(cards.nth(1).locator(".cfgdev")).toHaveCount(0);
+    for (const i of [1, 2, 3]) await cards.nth(i).evaluate((d) => { d.open = true; });
+    await expect(cards.nth(2).locator(".cfgdev")).toHaveText("Lệch HSMT: Công suất đầu phát");
+    // lowCtl: nhãn riêng + câu offerNote.
+    await expect(cards.nth(0).locator(".cfglow")).toHaveText("BĐK thấp hơn đủ: DSE7320 MKII");
+    await expect(cards.nth(0).locator(".cfgalt", { has: page.locator(".cfglow") })).toContainText("NCC chưa chào");
+    await expect(cards.nth(0).locator(".cfgalt", { has: page.locator(".cfglow") })).toContainText("cần xác nhận");
+    // askBy.
+    await expect(cards.nth(1).locator(".cfgblk", { hasText: "Bộ điều khiển:" }).first().locator(".cfgask")).toHaveText("NCC ncc-ip chào, cần hỏi");
+    // Đầu phát dưới mức theo tờ hãng: chip ở dòng đầu phát + chip ở ô kết quả của check.
+    await expect(cards.nth(2).locator(".cfgblk", { hasText: "Đầu phát:" }).first().locator(".cfgsheet")).toHaveText("Không đạt theo tờ hãng");
+    await expect(cards.nth(2).locator(".cfgsheet")).toHaveAttribute("title", "tờ hãng ghi 90 kVA < 100 kVA cần");
+    await expect(cards.nth(2).locator(".cfgsheetchk")).toHaveText("theo tờ hãng");
+    // Ghi chú danh sách ở đầu, không lặp ở "Lưu ý"; ghi chú khác vẫn ở dưới.
+    await expect(page.locator("#dbody .cfgnowhole")).toContainText("Không có model NCC nào đạt");
+    await expect(page.locator("#dbody .cfgwhole")).toContainText("Danh sách 4 cấu hình: 1 NCC chào trọn bộ");
+    const tail = page.locator("#dbody .note", { hasText: "Lưu ý về độ tin cậy" });
+    await expect(tail).toContainText("Ghi chú cũ giữ nguyên.");
+    await expect(tail).not.toContainText("Danh sách 4 cấu hình");
+    await expect(tail).not.toContainText("Không có model NCC nào đạt");
+  });
+});

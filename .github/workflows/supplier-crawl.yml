@@ -61,8 +61,11 @@ jobs:
           cat > "$RUNNER_TEMP/commit.sh" <<'EOF'
           set -e
           node suppliers/merge-specs.mjs
-          node suppliers/verify.mjs > "$RUNNER_TEMP/verify.txt" || true
+          ok=1
+          node suppliers/verify.mjs > "$RUNNER_TEMP/verify.txt" || ok=0
           tail -3 "$RUNNER_TEMP/verify.txt"
+          # Trên nhánh khác còn bước duyệt PR và CI; trên main thì đẩy thẳng nên dữ liệu không qua kiểm không được đẩy.
+          if [ "$ok" = 0 ] && [ "$GITHUB_REF_NAME" = main ]; then echo "::error::verify.mjs báo lỗi: không đẩy lên main."; exit 1; fi
           git add -A suppliers
           git diff --cached --quiet && { echo "No changes."; exit 0; }
           git commit -q -m "$1"
