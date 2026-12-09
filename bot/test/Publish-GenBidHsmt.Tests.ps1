@@ -231,7 +231,7 @@ Describe 'Publish-GenBidHsmt.ps1: lượt chạy trọn (gh giả, -NoCommit)' {
         $j = Get-Content -Raw -Encoding UTF8 (InboxFile $clone 'release.json') | ConvertFrom-Json
         Assert-Eq $j.tag 'hsmt-IB1'
         Assert-Eq (@($j.files | ForEach-Object { $_.name }) -join '|') 'A hợp đồng.docx|B Chương V.PDF'
-        Assert-Match (@($j.files | ForEach-Object { $_.assetName }) -join '|') '^\d{12}-01\.docx\|\d{12}-02\.pdf$'
+        Assert-Match (@($j.files | ForEach-Object { $_.assetName }) -join '|') '^\d{15}-01\.docx\|\d{15}-02\.pdf$'
         Assert-Eq (@($j.files | ForEach-Object { [string]$_.asset }) -join '|') '9001|9002'
         Assert-Eq $j.files[1].size 3
         Assert-False (Test-Path (InboxFile $clone 'error.txt'))

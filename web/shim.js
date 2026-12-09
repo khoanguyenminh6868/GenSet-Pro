@@ -12,7 +12,9 @@
     let { data: { session } } = await sb.auth.getSession();
     // Signed out or not a member: this device keeps no copy of the documents.
     if (!session) { local.wipe(); await gate("login"); return new Promise(() => {}); }
-    const { data: rows } = await sb.from("members").select("email,role").eq("email", session.user.email.toLowerCase());
+    const { data: rows, error: memberErr } = await sb.from("members").select("email,role").eq("email", session.user.email.toLowerCase());
+    // R100: không tra được quyền (mất mạng, máy chủ lỗi) không phải "chưa được cấp quyền": giữ bản trên máy, chặn trang, cho thử lại.
+    if (memberErr) { await gate("retry"); return new Promise(() => {}); }
     member = rows?.[0];
     if (!member) { local.wipe(); await gate("denied", session.user.email); return new Promise(() => {}); }
     if (document.readyState === "loading") await new Promise((r) => document.addEventListener("DOMContentLoaded", r, { once: true }));
@@ -40,11 +42,14 @@
       #authGate button{font:600 15px system-ui,sans-serif;padding:12px 16px;border-radius:10px;border:1px solid #c9d1dc;background:#fff;color:#1f2328;cursor:pointer}</style>
       <div class="box"><h1>GenBid Pro</h1>${kind === "login"
         ? `<p>Đăng nhập bằng tài khoản Google đã được cấp quyền.</p><button id="gIn">Đăng nhập bằng Google</button>`
+        : kind === "retry"
+        ? `<p>Chưa kiểm tra được quyền truy cập. Kiểm tra kết nối rồi thử lại.</p><button id="gRetry">Thử lại</button>`
         : `<p>Tài khoản <b></b> chưa được cấp quyền. Hãy nhờ quản trị viên thêm email này.</p><button id="gOut">Đăng xuất</button>`}</div>`;
     if (email) el.querySelector("b").textContent = email;
     document.body.appendChild(el);
     el.querySelector("#gIn")?.addEventListener("click", () => { sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } }); });
     el.querySelector("#gOut")?.addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
+    el.querySelector("#gRetry")?.addEventListener("click", () => location.reload());
   }
   // Sign-out icon next to the theme button in the page banner (bottom-left pill if the banner is missing).
   function accountChip(user) {
@@ -251,6 +256,7 @@
   const syncs = new Map();
   const fulls = new Map();      // "coll/id" -> promise of db.full()      // coll -> promise of the catch-up with the server after starting from this device's copy
   const listeners = new Map();  // coll -> Set(fn)
+  const early = new Map();      // coll -> realtime changes that came during its first read from the server (R099)
   let channel;
   const notify = (coll) => listeners.get(coll)?.forEach((fn) => fn());
   // Remember one document as read from the server (memory, its updated_at, and this device's copy).
@@ -267,8 +273,13 @@
   }
   function ensureChannel() {
     if (channel) return;
-    channel = sb.channel("docs").on("postgres_changes", { event: "*", schema: "public", table: "docs" }, async (p) => {
+    channel = sb.channel("docs").on("postgres_changes", { event: "*", schema: "public", table: "docs" }, onChange).subscribe();
+  }
+  // One realtime change. While a collection's first read from the server runs (no cache yet), keep it and replay it
+  // once the read is in (R099): a change to a page already read would otherwise be lost for the session.
+  async function onChange(p, replay) {
       const row = p.eventType === "DELETE" ? p.old : p.new;
+      if (!replay && row && early.has(row.coll)) { early.get(row.coll).push(p); return; }
       const c = row && cache.get(row.coll);
       if (!c) return;
       touched.add(row.coll + "/" + row.id);
@@ -289,7 +300,6 @@
       }
       keep(row.coll, row.id, data, at);
       notify(row.coll);
-    }).subscribe();
   }
 
   // This device's copy of the documents (IndexedDB), so a reload shows the list at once and then reads only the
@@ -363,10 +373,16 @@
           if (!saved.length) await sync;
           return;
         }
-        const rows = await readAll(coll, "id,data,updated_at");
+        early.set(coll, []);
+        let rows;
+        try { rows = await readAll(coll, "id,data,updated_at"); } catch (e) { early.delete(coll); throw e; }
         cache.set(coll, new Map(rows.map((r) => [r.id, r.data])));
         stamps.set(coll, new Map(rows.map((r) => [r.id, r.updated_at])));
         local.put(rows.map((r) => ({ coll, id: r.id, u: r.updated_at, d: r.data })));
+        // Changes are replayed in the order they came, so the last one wins as it would have live (R099).
+        const late = early.get(coll);
+        while (late.length) await onChange(late.shift(), true).catch(() => {});
+        early.delete(coll);
       })();
       loads.set(coll, p);
       p.catch(() => loads.delete(coll));
@@ -442,13 +458,15 @@
     full(path) {
       const [coll, id] = split(path);
       if (!cache.get(coll)?.get(id)?._lite) return Promise.resolve();
+      // R098: lỗi đọc thì ném (người gọi biết chỉ có bản rút gọn); tài liệu đã xoá trên máy chủ thì bỏ bản rút gọn.
       if (!fulls.has(path)) fulls.set(path, (async () => {
-        const { data, error } = await sb.from("docs").select("data,updated_at").eq("coll", coll).eq("id", id).maybeSingle();
-        fulls.delete(path);
-        if (error || !data) return;
-        touched.add(path);
-        keep(coll, id, data.data, data.updated_at);
-        notify(coll);
+        try {
+          const { data, error } = await sb.from("docs").select("data,updated_at").eq("coll", coll).eq("id", id).maybeSingle();
+          if (error) fail(error);
+          touched.add(path);
+          if (!data) drop(coll, id); else keep(coll, id, data.data, data.updated_at);
+          notify(coll);
+        } finally { fulls.delete(path); }
       })());
       return fulls.get(path);
     },
@@ -461,7 +479,12 @@
         async get({ quiet } = {}) {
           // A collection shown from this device's copy answers once it caught up, so update() never writes over newer data.
           // A light copy is never handed out here, so update() writes the whole document back.
-          if (cache.has(coll)) { await syncs.get(coll); await db.full(path); return snapDoc(id, cache.get(coll).get(id)); }
+          if (cache.has(coll)) {
+            await syncs.get(coll); await db.full(path);
+            const d = cache.get(coll).get(id);
+            if (d?._lite) throw new Error("Chưa tải được bản đầy đủ của tài liệu."); // R098: update() không ghi bản rút gọn đè bản đầy đủ
+            return snapDoc(id, d);
+          }
           let q = sb.from("docs").select("data").eq("coll", coll).eq("id", id);
           if (quiet && window.genbidQuietSignal) q = q.abortSignal(window.genbidQuietSignal());
           const { data, error } = await q.maybeSingle();

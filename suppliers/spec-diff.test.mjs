@@ -6,7 +6,7 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { records, diff, fullText, swaps, verify, checkSpec, markdown, loadSide, run, briefOf, fuelDiff, fuelLine } from "./spec-diff.mjs";
+import { records, diff, fullText, swaps, verify, checkSpec, markdown, loadSide, run, briefOf, fuelDiff, fuelLine, normDiff } from "./spec-diff.mjs";
 
 test("fuelDiff: đếm riêng bản ghi đổi fuel / fuelFrom, không đụng số \"khác\" của diff", () => {
   const rec = (model, fuel, fuelFrom) => ({ supplierId: "s", n: 1, table: 0, row: 0, kind: "engine", model, ...(fuel ? { fuel, fuelFrom } : {}) });
@@ -98,12 +98,13 @@ test("markdown: bảng theo NCC, ví dụ mỗi dạng, đảo vai tăng thì gh
 });
 
 // Bên thật: catalog.js / spec-norm.js của repo trên một NCC; bản spec-norm sửa (đơn vị trống) phải hiện ở phần chuẩn hoá.
-function tmpSide(normPatch) {
+function tmpSide(normPatch, catPatch) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "spec-diff-test-"));
   fs.mkdirSync(path.join(dir, "web")); fs.mkdirSync(path.join(dir, "suppliers", "cn"), { recursive: true });
   for (const f of ["catalog.js", "spec-norm.js", "conversions.js"]) {
     let t = fs.readFileSync(path.join(REPO, "web", f), "utf8");
     if (f === "spec-norm.js" && normPatch) t = normPatch(t);
+    if (f === "catalog.js" && catPatch) t = catPatch(t);
     fs.writeFileSync(path.join(dir, "web", f), t);
   }
   fs.copyFileSync(path.join(HERE, "cn", "kangwo-guangdong.json"), path.join(dir, "suppliers", "cn", "kangwo-guangdong.json"));
@@ -121,6 +122,20 @@ test("run: hai bản spec-norm.js trong cùng tiến trình, đổi kết quả 
   assert.equal(r.norm.skipped, false);
   assert.ok(r.norm.changes.length > 0);
   assert.ok(Object.keys(r.norm.kinds).every((k) => k === "weight đổi số / đơn vị"), JSON.stringify(r.norm.kinds));
+});
+
+test("run: chỉ catalog.js khác cũng so lớp chuẩn hoá (nhãn / ô đơn vị đổi, giá trị giữ nguyên)", () => {
+  const r = run(loadSide(tmpSide()), loadSide(tmpSide(null, (t) => t + "\n// khác")));
+  assert.equal(r.norm.skipped, false);
+  assert.equal(r.norm.changes.length, 0);
+});
+
+test("normDiff: kết quả một bên có hai lần, bên kia một lần thì còn dư một thay đổi", () => {
+  const one = { key: "weight", num: 5, raw: { value: "5" } };
+  const side = (list) => ({ S: [], SN: { normalizeRecord: () => list } });
+  const recs = new Map([["k", { supplierId: "x" }]]);
+  const r = normDiff(side([one, one]), side([one]), recs, recs);
+  assert.deepEqual(r.kinds, { "weight bỏ": 1 });
 });
 
 test("briefOf: giá trị chuẩn hoá khác dạng giữa hai phía thì không sập, vẫn in ra", () => {

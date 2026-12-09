@@ -14,6 +14,8 @@ export * from "./row-flags-lib.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 export const webDoc = (all) => ({ at: new Date().toISOString(), commit: process.env.GITHUB_SHA || "", rows: webRows(all) });
+// jsonb gives the keys back in another order: compare with the keys sorted, or every publish rewrites the doc.
+export const sorted = (v) => JSON.stringify(v, (k, x) => (x && typeof x === "object" && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map((y) => [y, x[y]])) : x));
 // node suppliers/row-flags.mjs --post [--dry] [--out <tệp>]: workflow supplier-publish.yml (SUPABASE_URL +
 // SUPABASE_SERVICE_ROLE_KEY) ghi rowflags/current CHỈ khi danh sách dòng khác bản trên web (đổi updated_at làm mọi trang
 // đang mở tải lại doc). --dry: không ghi; --out: ghi doc ra tệp để xem / thử màn hình.
@@ -27,7 +29,7 @@ export async function post(doc, dry, out) {
   const r0 = await fetch(`${SB}/rest/v1/docs?coll=eq.rowflags&id=eq.current&select=data`, { headers: H });
   if (!r0.ok) { console.error(`Đọc rowflags/current: HTTP ${r0.status}: ${(await r0.text()).slice(0, 300)}`); process.exit(1); }
   const cur = (await r0.json())[0]?.data;
-  if (cur && JSON.stringify(cur.rows) === JSON.stringify(doc.rows)) { console.log("Không đổi so với bản trên web: không ghi."); return; }
+  if (cur && sorted(cur.rows) === sorted(doc.rows)) { console.log("Không đổi so với bản trên web: không ghi."); return; }
   const r = await fetch(`${SB}/rest/v1/docs`, { method: "POST", headers: { ...H, Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify([{ coll: "rowflags", id: "current", data: doc, updated_at: doc.at }]) });
   if (!r.ok) { console.error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`); process.exit(1); }
   console.log("đã ghi rowflags/current");

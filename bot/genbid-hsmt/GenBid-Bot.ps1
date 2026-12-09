@@ -844,6 +844,10 @@ try {
                 $handed = @{}; $state.PSObject.Properties | ForEach-Object { $handed[$_.Name] = $_.Value }
                 # Chỉ giữ chữ ký còn đang chờ, để tệp trạng thái không phình ra.
                 foreach ($k in @($handed.Keys)) { if ($sigs -notcontains $k) { $handed.Remove($k) } }
+                # Hết tạm dừng: yêu cầu chưa trả lời được web (đủ 36 lần) được giao lượt như yêu cầu mới.
+                if ((Get-Date) -ge $script:PauseUntil) {
+                    foreach ($k in @($handed.Keys)) { if ($handed[$k].unanswered) { $handed.Remove($k); $script:PauseRetry.Remove($k) } }
+                }
                 # Mỗi yêu cầu chỉ giao cho một lượt một lần; lượt nào không trả lời được thì báo lỗi về web.
                 # Chữ ký đang chờ trả lời lại (PauseRetry) chưa tới giờ thì chưa tính.
                 $free = { param($s) -not $handed[$s] -and -not ($script:PauseRetry[$s] -and (Get-Date) -lt $script:PauseRetry[$s].at) }
@@ -900,11 +904,11 @@ try {
                         try { Send-Unanswered $dueReqs $script:PauseReason }
                         catch {
                             Log "Không báo được lỗi về web: $($_.Exception.Message)"
-                            # Trả lời lại sau 5 phút, tối đa 36 lần; quá thì để yêu cầu nằm đó, người dùng bấm lại.
+                            # Trả lời lại sau 5 phút, tối đa 36 lần; quá thì thôi trả lời tới khi hết tạm dừng (dấu unanswered).
                             foreach ($s in $ai) {
                                 $n = [int]$script:PauseRetry[$s].n + 1
                                 $script:PauseRetry[$s] = @{ n = $n; at = $now.AddMinutes(5) }
-                                if ($n -lt 36) { $handed.Remove($s) }
+                                if ($n -lt 36) { $handed.Remove($s) } else { $handed[$s] | Add-Member -NotePropertyName unanswered -NotePropertyValue $true }
                             }
                         }
                     } else { Start-Lane 'ai' $ai }
