@@ -66,6 +66,8 @@ export function botEnv(env = process.env) {
     GENBID_STD_ENGINE: env.GENBID_STD_ENGINE,
     // Bản chuẩn bộ điều khiển cho `check` (việc C bước 2, soát #1346 N2): cùng luật, mặc định BẬT (Khoa 08/12/2026), chỉ "0" là tắt.
     GENBID_STD_CTL: env.GENBID_STD_CTL,
+    // Gợi ý 8 cấu hình (cấu hình ghép, đầu phát ghép): cùng luật, mặc định BẬT (Khoa 09/12/2026), chỉ "0" là tắt.
+    GENBID_COMPOSED: env.GENBID_COMPOSED,
   };
   return Object.fromEntries(Object.entries(out).filter(([, v]) => v));
 }

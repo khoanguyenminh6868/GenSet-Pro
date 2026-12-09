@@ -5866,8 +5866,9 @@ export function makerAltsOf(suppliers, reqs, { cap = null, hsmtText = "", source
   return { need, list, md: makerAltMd(list, need) };
 }
 // ---------- Cấu hình ghép dựng ở prep (goi-y-8-cau-hinh, Khoa duyệt 08/12/2026; PR 1) ----------
-// Cờ GENBID_COMPOSED ("1" bật; mặc định TẮT tới khi check / rankConfigs gộp một danh sách 8 ở PR 2).
-export const composedOn = () => process.env.GENBID_COMPOSED === "1";
+// Cờ GENBID_COMPOSED: MẶC ĐỊNH BẬT (Khoa 09/12/2026 "bật cờ GENBID_COMPOSED đi", như GENBID_STD_ENGINE / STD_CTL):
+// chỉ "0" là tắt (tắt khẩn cấp, đặt ở CẢ máy Windows và Vercel), không đặt / giá trị khác = bật.
+export const composedOn = (env = process.env) => String(env.GENBID_COMPOSED ?? "").trim() !== "0";
 // PR 3 (cờ GENBID_COMPOSED, Khoa 08/12/2026): bản "BĐK thấp nhất đủ" (ctlLowTwinOf) thành ghi chú trên thẻ của cấu hình, không là
 // cấu hình riêng. `t`: bản sao ctlLowTwinOf trả (hoặc null). Ghi ở `controller.offerNote` (thẻ web đã hiện trường này) + `lowCtl`.
 // Chạy lại thì ghi lại từ đầu (lũy đẳng).

@@ -1,4 +1,5 @@
 // Trần cấu hình mỗi hãng động cơ (rankConfigs, perMakeConfigs): 2; Perkins, Volvo Penta, Cummins, Mitsubishi 1 (Khoa 17/11/2026);
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 // Baudouin 3 (Khoa 20/11/2026, IB2600603983: "Sửa lại luật để Baudouin được 3 cấu hình").
 import { test } from "node:test";
 import assert from "node:assert/strict";
