@@ -54,4 +54,15 @@ test("SICES GC315 Plus / Link / base: matrix of communication functions", () => 
   for (const k of ["RS232", "RS485", "Ethernet", "CAN", "USB", "Modbus", "SNMP"]) assert.ok(names("GC315PLUS").includes(k), `Plus ${k}`);
   for (const k of ["CAN", "USB", "GSM/SMS", "4G", "5G"]) assert.ok(names("GC315LINK").includes(k), `Link ${k}`);
   assert.ok(names("GC315").includes("CAN"), "GC315 base has CAN");
+  // E1 (soát #1445 lần 2): the sheet says "(Only GC315Plus…)" / "GC315 LINK version with …": the other variants do NOT have it.
+  for (const k of ["RS232", "RS485", "Modbus", "BMS"]) assert.ok(!names("GC315LINK").includes(k), `Link has no ${k}`);
+  for (const k of ["4G", "5G", "GSM/SMS"]) assert.ok(!names("GC315PLUS").includes(k), `Plus has no ${k}`);
+  for (const k of ["RS232", "RS485", "4G", "5G", "GSM/SMS"]) assert.ok(!names("GC315").includes(k), `base has no ${k}`);
+});
+
+// N2: a table-of-contents line ("13.5 CUMMINS GCS-MODBUS ........38") is no evidence of a function.
+test("a table-of-contents line never shows a function", () => {
+  for (const [line, k] of [["13.5 CUMMINS GCS-MODBUS ......................... 38", "Modbus"], ["5.18 Serial port RS485 …… 102", "RS485"]])
+    assert.equal(CM.ctlShows(line, sub(k)), null, line);
+  assert.ok(CM.ctlShows("Modbus RTU on RS485 port, 38 registers", sub("Modbus")), "a real line still shows");
 });

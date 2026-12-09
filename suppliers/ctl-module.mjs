@@ -85,7 +85,8 @@ export function denies(line, re) {
 }
 export function ctlShows(line, sub) {
   const l = String(line || "");
-  if (!l || moduleIn(l).length || EXT.test(l)) return null;
+  // A table-of-contents line (dot leaders + page number) only names a chapter: no evidence (soát #1445 lần 2, N2).
+  if (!l || moduleIn(l).length || EXT.test(l) || /(?:\.{4,}|…+|·{3,})[\s.…·]*\d+\s*$/.test(l)) return null;
   if (sub.src.test(l) && !denies(l, sub.src)) return { line: l, via: null };
   if (sub.via && sub.via.test(l) && !denies(l, sub.via)) return { line: l, via: l.match(sub.via)[0] };
   return null;
@@ -130,6 +131,27 @@ export function withLacks(sheets = []) {
       for (const m of all) if (saysModel(who, m) && !CAN_EXCEPT.some((x) => x.model === m && x.sub === sub.k && x.title.test(t.title || ""))) add(not, m, [sub.k]);
     }
   }
+  // The maker naming which variant HAS a function ("Interface RS232 (Only GC315Plus)", "(Only GC315Plus and GC400x)", "(Only Link LTE)",
+  // "GC315 Plus version with RS232 and RS485 …", "GC315 LINK version with in-built wireless 2G/5G"): the other variants of the same
+  // family do not (soát #1445 lần 2, E1). Only the interface functions, only inside one family (GC315*): a clause that names no
+  // GC315 variant ("(only GC400x)", the garbled "(Only and GC400x)") says nothing about GC315 / Plus / Link.
+  const family = (m) => m.match(/^GC\d{3}/)?.[0];
+  const IFACE = new Set(["RS232", "RS485", "Ethernet", "GSM/SMS", "4G", "5G"]);
+  // A bare "Link" / "Plus" ("(Only Link LTE)") names that variant of the family too.
+  const variantOf = (text) => [...all].filter((m) => family(m) === "GC315" && (saysModel(text, m)
+    || (/(?<![A-Z0-9])LINK(?![A-Z0-9])/.test(said(text)) && /LINK$/.test(m))
+    || (/(?<![A-Z0-9])PLUS(?![A-Z0-9])/.test(said(text)) && /PLUS$/.test(m))));
+  for (const { t } of sheets) for (const row of t.rows || []) {
+    const l = NFKC(row);
+    const only = l.match(/\(\s*only\s+(?:for\s+)?([^)]*)\)/i), ver = l.match(/\b(GC\d{3}\s*(?:Plus|Link|Mains)?)\s+version\s+with\b(.*)$/i);
+    let named = null, rest = l;
+    if (only) { named = variantOf(only[1]); rest = l.slice(0, only.index); } else if (ver) { named = variantOf(ver[1]); rest = ver[2]; }
+    if (!named?.length) continue;
+    for (const sub of SUBS.filter((s) => IFACE.has(s.k))) {
+      if (!sub.src.test(rest) || denies(rest, sub.src)) continue;
+      for (const m of all) if (family(m) === "GC315" && !named.includes(m)) add(not, m, [sub.k]);
+    }
+  }
   return sheets.flatMap(({ t, facts }, i) => facts.map(({ model, f }) => {
     // A manual shared by variants (Mecc Alte GC315 / Plus / Link / GC400): a line gives a function only to a model it names.
     // Plus / Link are not bound by the "line must name the model" rule (soát #1445 C2: the datasheet's broken table puts the model name
@@ -141,7 +163,9 @@ export function withLacks(sheets = []) {
     const base = [...hasNot, ...overIp, ...(here.get(`${i}|${model}`) || [])];
     // No RS485 → what the line says goes over RS485 (Modbus RTU, BMS) is not there either (soát #1445 N2).
     const overRs = base.includes("RS485") && /RS-?485/i.test(f.line) ? ["Modbus", "BMS"] : [];
-    const lacks = shared ? SUBS.map((s) => s.k) : [...new Set([...base, ...overRs])];
+    // Neither RS485 (Modbus RTU) nor Ethernet (Modbus TCP / SNMP): a line about Modbus / SNMP has no port to go over (E1: GC315 Link).
+    const overNone = base.includes("RS485") && base.includes("Ethernet") && /\b(?:modbus|snmp)\b/i.test(f.line) ? ["Modbus", "BMS", "SNMP"] : [];
+    const lacks = shared ? SUBS.map((s) => s.k) : [...new Set([...base, ...overRs, ...overNone])];
     return { model, f: lacks.length ? { ...f, lacks, ...(hasNot.length ? { hasNot } : {}) } : f };
   }));
 }
