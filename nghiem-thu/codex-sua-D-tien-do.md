@@ -1,7 +1,7 @@
 # Codex review nhóm D (config-bot) — tiến độ 09/12/2026
 
 Danh sách mục và chi tiết: `genbid-work\codex\review-2026-11-27\kiem\D-config.md` (chỉ trên máy, không đưa lên git).
-Chưa nhánh nào push / mở PR. KHÔNG merge.
+PR nháp: #1449 (nhánh A, test sau rebase qua), #1451 (vận hành, cả bộ 2.579 qua, đã rebase). Xuất xứ / xếp hạng: đang đo top 30 (3 lượt do-gop song song, ~11 giờ; chạy lại cùng lệnh thì lấy lại phần đã đo). KHÔNG merge.
 
 | Nhánh (worktree) | Mục | Trạng thái |
 |---|---|---|

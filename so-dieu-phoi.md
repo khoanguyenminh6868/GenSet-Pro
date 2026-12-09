@@ -20,14 +20,15 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn trước khi bật cờ:
 - PR web nhãn "Đầu phát ghép" (altFill): #1441 MERGED 10:2xZ. Nên sửa sau merge: cập nhật suppliers/CLAUDE.md.
-- Chạy thử Gợi ý cờ bật 2–3 gói trên máy (đo agent chấm đầu phát ghép, thời gian lượt): CHỜ Khoa (token tuần).
-- Rồi bật cờ. Soát #1430 N1–N3 (không chặn) chưa làm.
+- Cờ GENBID_COMPOSED ĐÃ BẬT (PR #1450 MERGED ~12:50Z, mặc định bật trong mã, chỉ "0" tắt). Gợi ý lại IB2600603983, IB2600601829, IB2600620458 (gói mới, chuỗi tự động chạy lúc 11:28Z bằng mã cờ tắt): Khoa "khoan, hết hạn mức" → CHỜ Khoa báo. Gửi: `node "C:ProjectsGenSet Progenbid-workgoi-y-laigreq.mjs" post <TBMT>...` (configreq qua ingest; sandbox nhận khi thức).
+- Soát #1430 N1–N3 (không chặn) chưa làm.
 
 PR mở / đang sửa:
 - #1387 (tờ đầu phát theo số pha), #1418 (brochure), #1439 (nên sửa bot), #1446 (R321 hsmttext textSet) MERGED ~10:00Z; Update-GenBidBot đã chép 6 tệp bot (main 576690cc). Nhỏ còn: #1387 nhãn cột 1 pha LS thiếu điện áp; #1439 tên phần trong reason có thể khớp regex techOut (bidprice.js); #1446 N2 đoạn mồ côi.
 - #1445 E R137 (BĐK câu phủ định / biến thể): soát KHÔNG ĐẠT (C1 xung đột main, C2 GC315 Plus / Link mất chức năng thật; N1 denies quá rộng, N2 RS485 → Modbus) → trả nhóm E sửa. Top 30 0 đổi, Gợi ý đã lưu 0 đổi. Khoa chốt Q1 (09/12): GC315 gốc CÓ CAN theo datasheet 1002; câu manual 1003 là ngoại lệ tường minh, không áp.
 - Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp).
 Phiên đang chạy khác:
+- Codex D mở #1449 (đọc số / so mã), #1451 (vận hành bot): CHƯA giao soát (Khoa 09/12 ~12:40Z "hết hạn mức", chờ Khoa). #1445 E đã sửa C1 / C2 / N1 / N2 / Q1, chờ soát lại.
 - Codex (máy): nhóm A XONG hết (#1447 MERGED 10:2xZ, Supplier publish tự đăng lại dấu; nit N3 bỏ cụm "theo tài liệu hãng" khi NCC chưa chào); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
 - agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 - Lịch dò: send_later 60 phút (`trig_011Dt6pPDyfM4GV4GiZXh3CA (11:18Z)` 10:13Z).
