@@ -172,8 +172,12 @@
     return [...files].map((f, i) => ({ path: `${dir}/${key}/1/${String(i + 1).padStart(2, "0")}-${f.name}`, name: f.name, size: f.size }));
   };
   // Tải tệp về như shim.js (thẻ <a download>): Playwright bắt được sự kiện download và đọc nội dung.
+  // patch.downloads = "declined": người dùng bấm "Từ chối" hộp thoại tải (claude.ai ném { code: "declined" }); gb.saves đếm lượt gọi.
+  gb.saves = [];
   const downloads = {
     async save({ filename, data }) {
+      gb.saves.push(filename);
+      if (patch.downloads === "declined") throw { code: "declined" };
       const blob = data instanceof Blob ? data : new Blob([data]);
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob); a.download = filename;

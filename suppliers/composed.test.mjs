@@ -327,6 +327,24 @@ test("PR 4 S6 (soát #1372): cấu hình có bộ phận tìm trên internet kh�
   assert.deepEqual(res.configs.map((c) => c.engine.model), ["E2", "E1"]);
 });
 
+test("soát #1391 N1: câu 'Không có model NCC nào đạt…' chỉ nói 'xem cấu hình ghép' khi danh sách có cấu hình ghép", () => {
+  const p = (model, src = { kind: "catalog", supplierId: "a" }) => ({ model, src });
+  const web = { kind: "internet", url: "https://x.example/a", file: "web/1.txt" };
+  const reqs = [{ item: "Công suất", requirement: "x", part: "genset", level: "core" }];
+  const bad = [{ item: "Công suất", status: "not_met", part: "genset" }];
+  const noNote = (configs) => { const res = { requirements: reqs, configs }; withFlag(true, () => rankConfigs(res)); return res.notes.find((n) => /^Không có model NCC/.test(n)); };
+  // Ca 594596 #1: 0 NCC trọn bộ, 0 ghép, 2 internet.
+  assert.equal(noNote([
+    { rank: 1, engine: p("E1", web), alternator: p("A1", web), controller: p("C1", web), suppliers: [], checks: bad },
+    { rank: 2, engine: { ...p("E2", web), make: "Y" }, alternator: p("A2", web), controller: p("C2", web), suppliers: [], checks: bad }]),
+  "Không có model NCC nào đạt mọi yêu cầu bắt buộc: không có cấu hình NCC chào trọn bộ nào.");
+  // NCC trọn bộ không đạt + cấu hình thiếu bộ phận: cũng không có cấu hình ghép.
+  assert.equal(noNote([
+    { rank: 1, engine: p("E1"), alternator: p("A1"), controller: p("C1"), suppliers: [{ supplierId: "a" }], checks: bad },
+    { rank: 2, engine: { ...p("E2"), make: "Y" }, alternator: p("A2"), suppliers: [{ supplierId: "b" }], checks: bad }]),
+  "Không có model NCC nào đạt mọi yêu cầu bắt buộc: mọi cấu hình NCC chào trọn bộ đều có điểm không đạt.");
+});
+
 test("PR 3: 'BĐK thấp nhất đủ' thành ghi chú trên thẻ (offerNote + lowCtl), không là cấu hình; chạy lại y nguyên; không có thì xoá", () => {
   const c = { controller: { model: "DSE8610 MKII", src: { kind: "controller", supplierId: "a" }, offerNote: "cũ" } };
   const t = { controller: { model: "DSE7320 MKII", src: { kind: "maker", supplierId: "dse", n: 1016 } }, ctlTwin: { of: "DSE8610 MKII", by: [] } };
@@ -351,7 +369,10 @@ test("PR 3: đầu phát NCC chào mà tờ hãng chứng minh dưới mức →
   assert.equal(c.checks.length, 1);
   const x = c.checks[0];
   assert.equal(x.status, "not_met"); assert.equal(x.rule, "dau-phat-to-hang"); assert.equal(x.altSheet, true);
-  assert.match(x.note, /^Không đạt theo tờ hãng: 80 kVA ở cột .* < 100 kVA cần \(tờ stamford-avk-china \[1030\]\)/);
+  // Soát #1391 N4: không có số nguồn "[n]" trong chữ hiển thị; số nguồn ở `sheetSrc`.
+  assert.match(x.note, /^Không đạt theo tờ hãng: 80 kVA ở cột .* < 100 kVA cần \(tờ stamford-avk-china\)\./);
+  assert.doesNotMatch(x.note, /\[\d+\]/);
+  assert.equal(x.sheetSrc.n, 1030);
   assert.deepEqual(x.altSheetWas, agent);
   // Chạy lại: khôi phục rồi ghi lại → y nguyên; hết sheetBelow → check của agent.
   const once = JSON.stringify(c);
