@@ -236,4 +236,19 @@ test.describe("Đối chiếu HSDT (gói Chuẩn bị HSDT)", () => {
       expect(await writesOf(page, "comparereq/")).toHaveLength(0);
     });
   });
+
+  // R325: DB không ghi được thì không báo "Đã đánh dấu", không mở nút Nộp.
+  test.describe("DB không ghi được", () => {
+    test.use({ patch: { colls: { hsmt: HSMT(PREP), compare: { [PREP]: { at: AT, result } } }, failSet: ["compare"] } });
+    test("Đánh dấu đã đối chiếu báo chưa lưu được, nút Nộp vẫn khoá", async ({ page }) => {
+      await openApp(page, "#goi/" + PREP);
+      await openTab(page, "compare");
+      await page.locator("#cmAccepted").click();
+      await page.locator("#cmAcceptOk").click();
+      await expect(page.locator(".toast", { hasText: "Chưa lưu được" })).toBeVisible();
+      await expect(page.locator(".toast", { hasText: "Đã đánh dấu" })).toHaveCount(0);
+      await expect(page.locator("#cmAccepted")).toBeVisible();
+      await expect(page.locator("#cmSubmit")).toBeDisabled();
+    });
+  });
 });

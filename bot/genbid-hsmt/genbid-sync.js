@@ -427,6 +427,8 @@ async function fetchFiles(page, req) {
       const tdir = path.join(DOWNLOADS, req.key);
       if (req.fresh) settle = setAside(req.key);
       if (fs.existsSync(tdir)) for (const f of fs.readdirSync(tdir)) if (isDecisionFile(f)) fs.rmSync(path.join(tdir, f), { force: true });
+      // A "short download" mark left by an earlier run does not apply here: no file list is downloaded this time.
+      fs.rmSync(path.join(tdir, ".thieu.part"), { force: true });
       if (await saveTbmtPdf(page, tdir)) {
         const code = ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt], 120);
         settle(!code);

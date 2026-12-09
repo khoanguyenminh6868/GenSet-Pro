@@ -1718,11 +1718,19 @@ function closeDrawer() {
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
 let drawerSig = "";
+const fullFailed = new Set(); // gói đã báo "chưa tải được bản phân tích đầy đủ" (R098)
 function renderDrawer(force = true) {
   needSup();
   // The list holds a light copy of each analysis (shim.js): read the open tender's whole one (again once the
   // analyses arrive, for a tender opened from its URL before they did).
-  if (state.open && state.analysis[state.open]?._lite) state.db?.full?.("analysis/" + state.open);
+  if (state.open && state.analysis[state.open]?._lite) {
+    const k = state.open;
+    // R098: đọc bản đầy đủ lỗi thì báo một lần mỗi gói (tab Phân tích đang hiện bản rút gọn).
+    Promise.resolve(state.db?.full?.("analysis/" + k)).catch(() => {
+      if (fullFailed.has(k)) return;
+      fullFailed.add(k); toast("Chưa tải được bản phân tích đầy đủ, đang hiện bản rút gọn. Kiểm tra kết nối rồi tải lại trang.", 6000);
+    });
+  }
   const key = state.open;
   if (!key) return;
   const t = findTender(key);
@@ -1893,7 +1901,8 @@ async function openQuoteFile(key, rowId, i) {
   // The tab opens before the wait, or the browser blocks it.
   const pdf = /\.pdf$/i.test(f.name), w = pdf ? window.open("", "_blank") : null;
   try {
-    const blob = await window.genbidFetch(f.url), u = URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
+    // R096: chỉ tải đường dẫn của chính trang (fetchSiteFile).
+    const blob = await fetchSiteFile(f.url), u =URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
     if (w) w.location.href = u;
     else { const a = document.createElement("a"); a.href = u; a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); }
     setTimeout(() => URL.revokeObjectURL(u), 60000);
@@ -3206,7 +3215,12 @@ async function acceptCompare(key) {
   const cur = state.compare[key]; if (!cur?.result) return;
   const rec = { ...cur, accepted: true, acceptedAt: new Date().toISOString() };
   state.compare = { ...state.compare, [key]: rec };
-  await dbSet("compare/" + key, rec);
+  if (!(await dbSet("compare/" + key, rec))) {
+    // R325: không ghi được thì không mở nút Nộp, trả màn hình về như trước.
+    state.compare = { ...state.compare, [key]: cur };
+    refreshSubmitBtn(key); toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+    return;
+  }
   refreshSubmitBtn(key); toast("Đã đánh dấu là đã đối chiếu, có thể nộp");
 }
 // A previous comparison exists: confirm before spending another run on it.
