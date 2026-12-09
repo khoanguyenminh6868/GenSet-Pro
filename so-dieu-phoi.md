@@ -30,7 +30,7 @@ PR mở / đang sửa:
 Phiên đang chạy khác:
 - Codex (máy): A cuối xong: #1447 (fix/a-nho f17f4ea5; N4 config-bot trong READERS → sau merge đăng lại dấu) soát `session_011tAj4Qf3MsaNkb6osaNY4p`; E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
 - agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
-- Lịch dò: send_later 60 phút (`trig_017Ac9bfwc9MHZybVf9Dmjt6` 10:13Z).
+- Lịch dò: send_later 60 phút (`trig_011Dt6pPDyfM4GV4GiZXh3CA (11:18Z)` 10:13Z).
 
 Việc chưa giao (theo thứ tự):
 0. TUẦN SAU (Khoa 09/12, hết token tuần): (a) SDEC 113 model đọc thẳng sdec.vn bằng script; (b) Gemini web cho Perkins 127, Deutz 79, Baudouin 29, Lister-Petter 29, Volvo 27, Scania 19, Deere 18, Isuzu 14 (~340 model, ~9k token / model), mẻ 50, mở trang kiểm tay; hãng TQ để agy. Thử 30 model: genbid-work/agy/gemini-web-thu/tong-ket.md (7 / 30 nguồn hãng).
