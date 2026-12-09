@@ -19,7 +19,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 
 PR mở:
-- #1430 Gợi ý 3d KHÔNG ĐẠT nhỏ (L1 câu "785,7 kVA" suy giảm; dành ≥ 1 chỗ ứng viên tờ hãng): tác giả `session_011tAj4RYPmoYFEUZ8oUjYqm` (mở lại) sửa. Q2 giữ. Merge → đo agent trên máy (2–3 gói cờ bật) + giao Codex nhóm D.
+- #1430 Gợi ý 3d ĐÃ MERGE 09/12 16:10 VN (điều phối tự đọc phần sửa 01ee4872; cờ tắt = main byte). Còn: đo agent chấm đầu phát ghép (chạy thử Gợi ý cờ bật 2–3 gói trên máy, chờ Khoa vì token tuần); soát #1430 N1–N3 không chặn; web nhãn altFill (PR sau).
 - #1387 KHÔNG ĐẠT lần 3 (L1 contKva cột 3 pha cho gói 1 pha; L2a thd / vreg nguồn ghi cả hai không đề mục → phase 3): `session_011tAj4NFPW5dVVMnGJzws3L` sửa. L2b chờ Khoa (vreg phần 1 pha dùng cho tổ máy 1 pha? đề xuất không).
 - #1418 brochure KHÔNG ĐẠT (L1 Mitsubishi "91% Load" ghi prime) + N1–N3 (Khoa chốt bỏ): phiên máy `session_011tAj4RUXMuUiaWTVL2fMCf` mở lại sửa. 1.130 / 1.130 số đúng ô; top 30 0 đổi.
 - Nên sửa nhỏ chưa làm: E gộp (#1421 SET_UNIT, #1422 quoteModel / SELLER_HOST, #1417 R088 / R219, #1428 R124 test, #1355 mất chuẩn hoá green-power, #1426 "6 từ" tiếng Việt, #1433 khoá số "ext"); A (#1435 R330 từ chối hộp thoại tính lỗi).
