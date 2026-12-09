@@ -11,7 +11,8 @@
 // - diff: khoá bản ghi = NCC | n | bảng | dòng | loại + số thứ tự trùng; so model, genset, công suất, tần số, other, hãng, specs.
 // - swaps: mã mà ≥ 3 NCC KHÁC đọc ở vai kia (động cơ ↔ đầu phát) và không NCC khác nào đọc ở vai này.
 // - verify: mỗi thông số đổi / thêm tự kiểm bằng quan hệ số với công suất của chính dòng (dòng điện, khối lượng, ...).
-// - norm: khi spec-norm.js hay conversions.js khác nhau, so kết quả normalizeRecord của mọi thông số.
+// - norm: khi catalog.js, spec-norm.js hay conversions.js khác nhau, so kết quả normalizeRecord của mọi thông số (catalog.js
+//   đổi nhãn / ô đơn vị mà giữ nguyên giá trị thì phép diff không thấy).
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -34,7 +35,7 @@ export function loadSide(dir) {
   const cn = path.join(dir, "suppliers", "cn");
   const S = fs.readdirSync(cn).filter((f) => f.endsWith(".json")).sort().map((f) => JSON.parse(fs.readFileSync(path.join(cn, f), "utf8")));
   const text = (f) => (fs.existsSync(path.join(dir, "web", f)) ? fs.readFileSync(path.join(dir, "web", f), "utf8") : "");
-  return { C: win.GenbidCatalog, SN: win.GenbidSpecNorm, S, normText: text("spec-norm.js") + text("conversions.js") };
+  return { C: win.GenbidCatalog, SN: win.GenbidSpecNorm, S, normText: text("spec-norm.js") + text("conversions.js") + text("catalog.js") };
 }
 // `git:<ref>` → thư mục tạm chỉ có các tệp cần (git archive | tar).
 export function checkoutRef(ref, cwd = ROOT) {
@@ -238,7 +239,9 @@ export function normDiff(sa, sb, a, b) {
     // results both sides have are left out and the rest pair by key, in order.
     const keyIn = (e) => (e.r.startsWith("LỖI") ? "?" : JSON.parse(e.r).key);
     if (x.map(keyIn).join() !== y.map(keyIn).join()) {
-      const inX = new Set(x.map((e) => e.r)), inY = new Set(y.map((e) => e.r)), xr = x.filter((e) => !inY.has(e.r)), yr = y.filter((e) => !inX.has(e.r)), px = [], py = [];
+      // One for one: a result a side has twice and the other once leaves one over.
+      const minus = (l, m) => { const c = new Map(); for (const e of m) c.set(e.r, (c.get(e.r) || 0) + 1); return l.filter((e) => { const n = c.get(e.r); if (!n) return true; c.set(e.r, n - 1); return false; }); };
+      const xr = minus(x, y), yr = minus(y, x), px = [], py = [];
       for (const k of new Set([...xr, ...yr].map(keyIn))) {
         const a = xr.filter((e) => keyIn(e) === k), b = yr.filter((e) => keyIn(e) === k);
         for (let i = 0; i < Math.max(a.length, b.length); i++) { px.push(a[i]); py.push(b[i]); }
