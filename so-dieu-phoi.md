@@ -21,7 +21,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 PR mở:
 - #1430 Gợi ý 3d KHÔNG ĐẠT nhỏ (L1 câu "785,7 kVA" suy giảm; dành ≥ 1 chỗ ứng viên tờ hãng): tác giả `session_011tAj4RYPmoYFEUZ8oUjYqm` (mở lại) sửa. Q2 giữ. Merge → đo agent trên máy (2–3 gói cờ bật) + giao Codex nhóm D.
 - #1387 KHÔNG ĐẠT lần 3 (L1 contKva cột 3 pha cho gói 1 pha; L2a thd / vreg nguồn ghi cả hai không đề mục → phase 3): `session_011tAj4NFPW5dVVMnGJzws3L` sửa. L2b chờ Khoa (vreg phần 1 pha dùng cho tổ máy 1 pha? đề xuất không).
-- #1418 brochure KHÔNG ĐẠT (L1 Mitsubishi cột "91% Load" ghi prime, 13 số) + N1–N3 chờ Khoa; phiên tác giả (máy) đã đóng → giao lại khi Khoa trả lời. 1.130 / 1.130 số đúng ô; top 30 0 đổi.
+- #1418 brochure KHÔNG ĐẠT (L1 Mitsubishi "91% Load" ghi prime) + N1–N3 (Khoa chốt bỏ): phiên máy `session_011tAj4RUXMuUiaWTVL2fMCf` mở lại sửa. 1.130 / 1.130 số đúng ô; top 30 0 đổi.
 - Nên sửa nhỏ chưa làm: E gộp (#1421 SET_UNIT, #1422 quoteModel / SELLER_HOST, #1417 R088 / R219, #1428 R124 test, #1355 mất chuẩn hoá green-power, #1426 "6 từ" tiếng Việt, #1433 khoá số "ext"); A (#1435 R330 từ chối hộp thoại tính lỗi).
 
 Phiên đang chạy khác:
@@ -53,7 +53,7 @@ Trang bị chặn: 403 cummins.com, perkins.com, yanmar.com, yangdong.net, techc
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
 
-Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → ghép BẤT CỨ đầu phát nào đạt HSMT (PR 3d, thay luật "biết chính xác" của 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; R217 sửa; #1387 tờ ghi cả hai số pha: đặc tính khung dùng mọi tổ máy, công suất đúng cột pha, THD / điều chỉnh áp chỉ tổ máy 3 pha; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → ghép BẤT CỨ đầu phát nào đạt HSMT (PR 3d, thay luật "biết chính xác" của 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; R217 sửa; #1418 N1–N3 bỏ (prime "for reference only", "^" Baudouin theo mã, "a" cuối mã); #1387 vreg phần 1 pha không dùng; #1387 tờ ghi cả hai số pha: đặc tính khung dùng mọi tổ máy, công suất đúng cột pha, THD / điều chỉnh áp chỉ tổ máy 3 pha; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
