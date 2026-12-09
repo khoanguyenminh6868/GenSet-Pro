@@ -143,28 +143,11 @@ test("Xoá: kho báo lỗi 404 coi như đã xoá; lỗi khác báo 502", async 
   assert.match(r.jsonBody.error, /Không xoá được tệp \(HTTP 500\)/);
 });
 
-// ---------- migrate (một lần) ----------
-test("migrate cần token của bot; thành viên thường 401", async () => {
-  assert.equal((await post({ action: "migrate" }, "tok")).statusCode, 401);
+
+// ---------- migrate đã xoá (R016–R018: mã chết, không còn release ncc-*) ----------
+test("migrate không còn: token bot không mở được thao tác nào, không gọi GitHub", async () => {
+  db.gh.releases = [{ id: 11, tag_name: "ncc-IB1", assets: [] }];
+  assert.equal((await post({ action: "migrate" }, INGEST)).statusCode, 401);
   assert.equal((await post({ action: "migrate" }, null)).statusCode, 401);
   assert.equal(db.where((c) => c.url.includes("api.github.com")).length, 0);
-});
-
-test("migrate: chuyển tệp của release ncc-<TBMT> sang kho, trỏ quote/<TBMT> về kho, rồi xoá release và tag; release khác bỏ qua", async () => {
-  db.gh.releases = [
-    { id: 11, tag_name: "ncc-IB1", assets: [{ id: 501, name: "Báo giá 1.pdf", url: "https://objects.example/file/501", content_type: "application/pdf" }] },
-    { id: 12, tag_name: "hsmt-IB1", assets: [{ id: 502, name: "hsmt.pdf", url: "https://objects.example/file/502" }] },
-    { id: 13, tag_name: "ncc-bad tag", assets: [] },
-  ];
-  db.gh.assets = { 501: { bytes: Buffer.from("PDF501") }, 502: { bytes: Buffer.from("HSMT") } };
-  db.put("quote", "IB1", { rows: [{ ncc: "A", files: [{ id: "501", url: "/old" }, { id: "999", url: "/keep" }] }] });
-  const r = await post({ action: "migrate" }, INGEST);
-  assert.equal(r.statusCode, 200, JSON.stringify(r.jsonBody));
-  assert.deepEqual(r.jsonBody, { moved: [{ key: "IB1", files: 1, doc: true }] });
-  assert.equal(db.files.get("quote/IB1/B_o_gi_1.pdf") === undefined, false, "tên tệp được làm sạch ký tự lạ");
-  const doc = db.get("quote", "IB1").data;
-  assert.deepEqual(doc.rows[0].files, [{ id: "IB1/B_o_gi_1.pdf", url: "/api/quote?id=" + encodeURIComponent("IB1/B_o_gi_1.pdf") }, { id: "999", url: "/keep" }]);
-  assert.equal(db.get("quote", "IB1").updated_at, "2026-11-13T05:00:00.000Z", "ghi quote cũng đổi updated_at");
-  const dels = db.where((c) => c.method === "DELETE" && c.url.includes("api.github.com")).map((c) => c.path);
-  assert.deepEqual(dels, ["/repos/owner/repo/releases/11", "/repos/owner/repo/git/refs/tags/ncc-IB1"], "chỉ xoá release ncc-*, không đụng hsmt-*");
 });

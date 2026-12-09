@@ -32,6 +32,15 @@ main() {
   [ -z "${ANTHROPIC_API_KEY:-}" ]       || printf '%s\n' "$ANTHROPIC_API_KEY"       > "$ROOT/.anthropic-api-key"
   [ -z "${FIRECRAWL_KEY:-}" ]           || printf '%s\n' "$FIRECRAWL_KEY"           > "$KIT/.firecrawl-key"
   [ -z "${FIRECRAWL_KEY_2:-}" ]         || printf '%s\n' "$FIRECRAWL_KEY_2"         > "$KIT/.firecrawl-key-2"
+  # Khoá đã rút trên Vercel (biến rỗng) thì xoá cả tệp còn lại trong snapshot. Chỉ khi chạy từ web (có GENBID_INGEST_TOKEN):
+  # chạy tay trong sandbox không kèm biến thì giữ nguyên.
+  if [ -n "${GENBID_INGEST_TOKEN:-}" ]; then
+    [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ] || rm -f "$ROOT/.claude-bot-token"
+    [ -n "${ANTHROPIC_API_KEY:-}" ]       || rm -f "$ROOT/.anthropic-api-key"
+    [ -n "${FIRECRAWL_KEY:-}" ]           || rm -f "$KIT/.firecrawl-key"
+    [ -n "${FIRECRAWL_KEY_2:-}" ]         || rm -f "$KIT/.firecrawl-key-2"
+    [ -n "${GH_TOKEN:-}" ]                || gh auth logout --hostname github.com </dev/null >/dev/null 2>&1 || true
+  fi
   # Bot tự chọn token / API key theo từng việc (đọc từ các tệp trên): các biến này không được lọt vào tiến trình con
   # (agent Claude có công cụ Bash, đọc tài liệu HSMT của bên thứ ba: biến môi trường là thứ dễ bị lấy nhất).
   # GH_TOKEN: lưu vào cấu hình của gh (gh từ chối `login` khi biến còn trong môi trường) rồi bỏ biến. Dùng PAT hạn chế quyền (README).

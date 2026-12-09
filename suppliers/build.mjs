@@ -44,11 +44,13 @@ for (const r of specs) {
     checkedAt: today,
     checkedBy: r.by || "claude-code",
   };
-  // Spec tables added by merge-specs.mjs (sources 101+) stay.
+  // What the other tools added to the record stays: every key the draft form does not write (specTables, controllers,
+  // manufacturing, contacts, vietnam, otherWebsites, brandLicensed…) and their sources (101+).
   const out = path.join(ROOT, "cn", `${r.id}.json`);
   if (fs.existsSync(out)) {
     const old = JSON.parse(fs.readFileSync(out, "utf8"));
-    if (old.specTables) { rec.specTables = old.specTables; rec.sources.push(...old.sources.filter((x) => x.n >= 101)); }
+    for (const k of Object.keys(old)) if (!(k in rec) && k !== "foundedSrc") rec[k] = old[k];
+    rec.sources.push(...(old.sources || []).filter((x) => x.n >= 101 && !allSrc.includes(x.n)));
   }
   fs.writeFileSync(out, JSON.stringify(rec, null, 2) + "\n", "utf8");
   console.log("wrote", r.id);

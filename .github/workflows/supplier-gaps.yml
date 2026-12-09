@@ -18,6 +18,9 @@ concurrency:
   group: supplier-gaps
   cancel-in-progress: false
 
+permissions:
+  contents: read
+
 jobs:
   gaps:
     runs-on: ubuntu-latest

@@ -50,7 +50,8 @@ await (async () => {
       for (const o of mine) if (!seen.has(o.contractorCode)) bidders.push({ name: o.contractorName || "", taxCode: tax(o.contractorCode), venture: o.ventureName || "",
         bidPrice: num(o.lotPrice), discount: o.discountPercent ? `${o.discountPercent}%` : "", finalPrice: num(o.lotFinalPrice), won: o.succBidderYn === "Y",
         winPrice: num(o.succBidderPrice), reason: o.noSuccBidderRson || o.noPassedRson || "", rank: num(o.ranking) });
-      const winners = cl.filter((c) => c.bidResult === 1).map((c) => c.orgCode);
+      // Chưa có danh sách nhà thầu của phần: người trúng theo biên bản mở thầu (như `bidders` ở trên).
+      const winners = cl.length ? cl.filter((c) => c.bidResult === 1).map((c) => c.orgCode) : mine.filter((o) => o.succBidderYn === "Y").map((o) => o.contractorCode);
       return { lotNo: lot.lotNo || "", lotName: String(lot.lotName || "").replace(/\s+/g, " ").trim(), price: num(lot.lotPrice), estimate: num(lot.lotEstimatePrice),
         status: lot.status ?? null, reason: lot.reason || "", bidders, goods: goodsOf(lot, winners) };
     });

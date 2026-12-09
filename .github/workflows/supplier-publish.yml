@@ -9,14 +9,18 @@ on:
     # The row flags (rowflags/current, step "Row flags") also change when the code that reads the tables changes.
     # The spec standard (spec_std, step "Spec standard") also changes when its own readers change (Khoa 25/11/2026: thêm bộ
     # đọc thì "lấy lại data"): without these paths a PR that only touches a reader left spec_std stale until the next cn/ push.
-    paths: ['suppliers/cn/**', 'suppliers/row-flags.mjs', 'suppliers/spec-diff.mjs', 'web/catalog.js', 'web/spec-norm.js', 'web/conversions.js', 'web/spec-std.js', 'suppliers/supplier-family.mjs',
-            'suppliers/spec-standard.mjs', 'suppliers/spec-fields.json', 'suppliers/ratings.mjs', 'suppliers/config-bot.mjs', 'suppliers/ctl-module.mjs', 'suppliers/ctl-variants.mjs',
+    paths: ['suppliers/cn/**', 'suppliers/row-flags.mjs', 'suppliers/row-flags-lib.mjs', 'suppliers/spec-diff.mjs', 'web/catalog.js', 'web/spec-norm.js', 'web/conversions.js', 'web/spec-std.js', 'suppliers/supplier-family.mjs',
+            'suppliers/spec-standard.mjs', 'suppliers/spec-fields.json', 'suppliers/ratings.mjs', 'suppliers/brochure-ratings.mjs', 'suppliers/config-bot.mjs', 'suppliers/ctl-module.mjs', 'suppliers/ctl-variants.mjs',
             'suppliers/controllers-features.mjs', 'suppliers/controllers-features-loai.json', 'suppliers/one-source.json', 'suppliers/one-source-rules.mjs',
             'suppliers/verify.mjs']
 
 concurrency:
   group: supplier-publish
   cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read   # bước Publish đọc commit của lượt thành công gần nhất
 
 jobs:
   publish:
@@ -46,16 +50,20 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-          BEFORE: ${{ github.event.before }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then echo "Supabase secrets not set; skipping."; exit 0; fi
-          # A push posts only the records it changed: re-posting all of them makes every open page download the
-          # whole supplier set again (~10 MB each time, Supabase egress). A manual run posts everything.
+          # A push posts only the records changed since the last run that SUCCEEDED (not since the previous push: a run
+          # that failed, or was replaced while waiting, would leave its suppliers unposted). Re-posting all of them makes
+          # every open page download the whole supplier set again (~10 MB each time, Supabase egress). A manual run,
+          # or no earlier run to compare with, posts everything.
+          BEFORE=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow supplier-publish.yml --branch main --status success --limit 1 --json headSha --jq '.[0].headSha // ""' || true)
           if [ "${{ github.event_name }}" = "push" ] && [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             changed=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'suppliers/cn/*.json' | paste -sd, -)
             if [ -z "$changed" ]; then echo "No supplier record added or changed."; exit 0; fi
             node suppliers/upload.mjs --only "$changed"
           else
+            if [ "${{ github.event_name }}" = "push" ]; then echo "Không lấy được lượt chạy xanh trước để so: đăng toàn bộ."; fi
             node suppliers/upload.mjs
           fi
       # Row flags (Chất lượng 1): the suspect rows of every supplier as ONE doc rowflags/current, listed in the Nhà cung

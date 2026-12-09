@@ -44,7 +44,7 @@ test("câu trích đúng nhưng ghi sai tên tệp: giữ câu, bỏ tên tệp"
 test("câu trích đặt sai tệp: vẫn thấy trong HSDT nên giữ, tên tệp lấy theo tệp có chữ đó khi khớp", () => {
   const { result } = run([{ kind: "adverse_wording", status: "problem", finding: "x", evidence: [ev("bang-chao.pdf", "Mọi khiếu nại sau đó của chủ đầu tư sẽ không được chấp nhận")] }]);
   assert.equal(result.selfChecks.length, 1);
-  assert.equal(result.selfChecks[0].evidence[0].file, "bang-chao.pdf");
+  assert.equal(result.selfChecks[0].evidence[0].file, "bien-phap.pdf"); // R194: tệp thật có câu đó, không phải tệp bị nêu sai
 });
 test("ok không có câu trích thành unclear; unclear giữ", () => {
   const { result } = run([

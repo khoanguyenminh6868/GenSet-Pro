@@ -599,8 +599,10 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 // A link from stored data (supplier website, source url, tender link...) is opened only when it is http(s) or a path of this
 // site; anything else (javascript:, data:, ...) becomes "#".
 const safeUrl = (u) => { const s = String(u ?? "").trim(); return /^https?:\/\/[^\s]/i.test(s) || /^\/(?![\/\\])/.test(s) ? s : "#"; };
-const h = (strings, ...vals) => strings.reduce((a, s, i) => a + s + (i < vals.length ? (vals[i] && vals[i].__html !== undefined ? vals[i].__html : esc(vals[i])) : ""), "");
-const raw = (s) => ({ __html: s });
+// HTML chèn nguyên văn chỉ là object do raw() tạo (khoá Symbol, R313): object đến từ dữ liệu lưu có khoá "__html" vẫn bị escape.
+const RAW_HTML = Symbol("raw html");
+const h = (strings, ...vals) => strings.reduce((a, s, i) => a + s + (i < vals.length ? (vals[i] && vals[i][RAW_HTML] !== undefined ? vals[i][RAW_HTML] : esc(vals[i])) : ""), "");
+const raw = (s) => ({ [RAW_HTML]: s });
 const CLOSE_ICON = '<svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="xcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#f03e3e"/></linearGradient><clipPath id="xcc"><circle cx="256" cy="256" r="256"/></clipPath></defs><circle cx="256" cy="256" r="256" fill="url(#xcg)"/><path clip-path="url(#xcc)" fill="#000" opacity=".22" d="M380 140L520 280V520H280L140 380L256 256Z"/><path d="M158 158L354 354M354 158L158 354" stroke="#fff" stroke-width="66" stroke-linecap="round"/></svg>';
 const CLOSE_BTN = '<button class="btn sm xclose" type="button" data-close aria-label="Đóng" title="Đóng">' + CLOSE_ICON + '</button>';
 const TAB_ID = "t" + Math.random().toString(36).slice(2, 10);
@@ -990,7 +992,9 @@ function capacityOf(t) {
   const kc = analysisOf(t._key)?.result?.keyInfo?.generatorCapacity;
   if (kc && capFromText(kc)) return { text: kc, n: capFromText(kc).n, src: "phân tích" };
   // The page's own scan of the HSMT text comes after the analysis, which reads the requirement in context (IB2600612866).
-  if (capScan.found[t._key]) return { ...capScan.found[t._key], src: "đọc từ tệp HSMT" };
+  // R317: chỉ dùng kết quả đọc từ đúng bản HSMT đang có (tệp đổi thì đọc lại).
+  const sc = capScan.found[t._key];
+  if (sc && sc.ver === capVer(t._key)) { const { ver: _v, ...c } = sc; return { ...c, src: "đọc từ tệp HSMT" }; }
   // Past tenders: the powers the bot read from the HSMT (bidhist config).
   const hc = state.bidhist?.[t._key]?.config?.kvas;
   if (hc?.length) { const text = hc.slice(0, 4).map((p) => p.v.toLocaleString("vi-VN") + " " + p.u).join(", "), c = capFromText(text); if (c) return { text, n: c.n, src: "HSMT" }; }
@@ -1073,6 +1077,7 @@ async function requestWorker(coll, key, extra, what) {
   } catch (e) { toast(`Không gửi được yêu cầu ${what}${e?.message ? ": " + e.message : "."}`, 6000); return; }
   toast(`Đã gửi yêu cầu ${what}. Agent sẽ làm và kết quả hiện ở đây.`, 4000);
   renderDrawer(false);
+  return true; // đã gửi (các nhánh trên trả undefined)
 }
 // The worker answers analysisreq/<key> with doneAt and, when nothing could be read, an error.
 function analysisReqError(key) {
@@ -1316,14 +1321,20 @@ async function initDb() {
 
 // ---------- HSMT text ----------
 const isDrawing = (f) => /\.(tif|tiff|twf)$/i.test(f.name) || /^\(WCE\)|^1Q\d/.test(f.name);
+// R321: id of a text chunk. A record with `textSet` reads hsmttext/<key>_<textSet>_<i> (every rewrite uses a new set, then
+// saves the record, so a write that stops half way leaves the old record's set whole); without it, the old <key>_<i>.
+// Same rule as `hsmtTextId` of bot/genbid-hsmt/sync-pure.js, suppliers/config-bot.mjs, Publish-GenBidHsmt.ps1.
+const hsmtTextId = (key, d, i) => (d?.textSet ? `${key}_${d.textSet}_${i}` : `${key}_${i}`);
 // opts { quiet: true }: background read (the Công Suất scan), no spinner.
 async function loadAttachedText(key, opts) {
   const d = state.hsmt[key];
   if (!d?.textChunks || !state.db) return "";
   const parts = [];
   for (let i = 0; i < d.textChunks; i++) {
-    const snap = await state.db.doc(`hsmttext/${key}_${i}`).get(opts);
-    if (snap.exists) parts.push(snap.data().text || "");
+    const snap = await state.db.doc("hsmttext/" + hsmtTextId(key, d, i)).get(opts);
+    // R316: thiếu một đoạn thì không ghép phần còn lại như bản đủ (đọc sai yêu cầu, lưu đè bản ngắn hơn).
+    if (!snap.exists) throw new Error(`thiếu đoạn chữ ${i + 1}/${d.textChunks} của hồ sơ, thử lại sau`);
+    parts.push(snap.data().text || "");
   }
   return parts.join("");
 }
@@ -1607,7 +1618,9 @@ const capScan = { done: new Set(), pending: new Set(), found: {}, running: false
 const capSeen = local.get("capScan2", null) || Object.fromEntries(Object.entries(local.get("capScan", {})).filter(([, v]) => v && !v[1]));
 local.set("capScan2", capSeen);
 try { localStorage.removeItem("genbid:capScan"); } catch {}
-for (const [k, [, c]] of Object.entries(capSeen)) if (c) capScan.found[k] = c;
+// Bản HSMT mà một lần đọc dựa vào (R317): kết quả mang `ver`, capacityOf chỉ dùng khi còn đúng bản đó.
+const capVer = (k) => state.hsmt?.[k]?.updatedAt || "";
+for (const [k, [ver, c]] of Object.entries(capSeen)) if (c) capScan.found[k] = { ...c, ver: ver || "" };
 function capFromDocsText(all) {
   all = noTolerance(all);
   const counts = new Map();
@@ -1623,15 +1636,20 @@ function capFromDocsText(all) {
 async function scanCapacities() {
   if (capScan.running || !state.db || !state.loaded.hsmt) return;
   // Only tenders whose power is nowhere else (name, HSMT, analysis, past-tender config): each one reads the whole HSMT text.
-  const todo = allTenders().filter((t) => !capScan.done.has(t._key) && state.hsmt[t._key]?.textChunks && !capacityOf(t)
-    && capSeen[t._key]?.[0] !== (state.hsmt[t._key].updatedAt || ""));
+  const todo = allTenders().filter((t) => !capScan.done.has(t._key + "|" + capVer(t._key)) && state.hsmt[t._key]?.textChunks && !capacityOf(t)
+    && capSeen[t._key]?.[0] !== capVer(t._key));
   if (!todo.length) return;
   capScan.running = true;
   todo.forEach((t) => capScan.pending.add(t._key));
   renderGrid();
   for (const t of todo) {
-    try { const c = capFromDocsText(await loadAttachedText(t._key, { quiet: true })); if (c) capScan.found[t._key] = c; capSeen[t._key] = [state.hsmt[t._key]?.updatedAt || "", c || null]; local.set("capScan2", capSeen); } catch {}
-    capScan.done.add(t._key); capScan.pending.delete(t._key);
+    const ver = capVer(t._key);
+    try {
+      const c = capFromDocsText(await loadAttachedText(t._key, { quiet: true }));
+      if (c) capScan.found[t._key] = { ...c, ver }; else delete capScan.found[t._key];
+      capSeen[t._key] = [ver, c || null]; local.set("capScan2", capSeen);
+    } catch {}
+    capScan.done.add(t._key + "|" + ver); capScan.pending.delete(t._key);
   }
   capScan.running = false;
   renderGrid();
@@ -1715,11 +1733,19 @@ function closeDrawer() {
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
 let drawerSig = "";
+const fullFailed = new Set(); // gói đã báo "chưa tải được bản phân tích đầy đủ" (R098)
 function renderDrawer(force = true) {
   needSup();
   // The list holds a light copy of each analysis (shim.js): read the open tender's whole one (again once the
   // analyses arrive, for a tender opened from its URL before they did).
-  if (state.open && state.analysis[state.open]?._lite) state.db?.full?.("analysis/" + state.open);
+  if (state.open && state.analysis[state.open]?._lite) {
+    const k = state.open;
+    // R098: đọc bản đầy đủ lỗi thì báo một lần mỗi gói (tab Phân tích đang hiện bản rút gọn).
+    Promise.resolve(state.db?.full?.("analysis/" + k)).catch(() => {
+      if (fullFailed.has(k)) return;
+      fullFailed.add(k); toast("Chưa tải được bản phân tích đầy đủ, đang hiện bản rút gọn. Kiểm tra kết nối rồi tải lại trang.", 6000);
+    });
+  }
   const key = state.open;
   if (!key) return;
   const t = findTender(key);
@@ -1771,6 +1797,8 @@ function infoHtml(t) {
 // Shown at the top of tab Giá gợi ý (Khoa, 2026-11-03; was in Tổng quan).
 const quoteUp = {}; // key -> { row, text } while files upload
 const quoteRows = (key) => { const r = state.quote[key]?.rows; return r?.length ? r : [{ id: "r1", supplierId: "", files: [] }]; };
+// R334 (Khoa 09/12/2026): dòng đã có tệp hoặc dòng giá thì không đổi nhà cung cấp (tệp / giá sẽ thành của NCC khác).
+const quoteRowLocked = (r) => !!(r?.supplierId && (r.files?.length || r.items?.length));
 // Màu riêng cho từng nhà cung cấp (Khoa, 2026-11-10: dễ phân biệt các NCC có báo giá). Màu theo mã NCC nên một NCC giữ
 // một màu ở mọi gói và ở Sổ báo giá; trong một gói, NCC trùng màu với NCC phía trên thì lấy màu kế tiếp còn trống.
 // Không dùng đỏ hồng (nút xoá, lỗi) và vàng hổ phách (nhãn cảnh báo, dòng HSMT chỉ định) để màu NCC không bị đọc thành cảnh báo.
@@ -1834,7 +1862,7 @@ function quoteHtml(t) {
     if (r.supplierId && !opts.some((s) => s.id === r.supplierId)) opts.unshift(state.supplier?.[r.supplierId] || { id: r.supplierId });
     const up = quoteUp[key]?.row === r.id ? quoteUp[key].text : "";
     return h`<div class="qrow" data-qrow="${r.id}" ${raw(hues[r.id] ? h`style="--sc:${hues[r.id]}"` : "")}>
-      <div class="row qline">${raw(supDot(r.supplierId, hues[r.id]))}<select data-qsup="${r.id}" aria-label="Nhà cung cấp" ${raw(ro || up ? "disabled" : "")}><option value="">${favN ? "Chọn NCC" : "Chưa có nhà cung cấp yêu thích"}</option>${raw(opts.map((s) => h`<option value="${s.id}" ${s.id === r.supplierId ? "selected" : ""}>${supName(s)}</option>`).join(""))}</select>
+      <div class="row qline">${raw(supDot(r.supplierId, hues[r.id]))}<select data-qsup="${r.id}" aria-label="Nhà cung cấp" ${raw(quoteRowLocked(r) ? 'title="Dòng đã có tệp hoặc giá: muốn đổi nhà cung cấp thì xoá tệp và dòng giá trước, hoặc thêm dòng mới"' : "")} ${raw(ro || up || quoteRowLocked(r) ? "disabled" : "")}><option value="">${favN ? "Chọn NCC" : "Chưa có nhà cung cấp yêu thích"}</option>${raw(opts.map((s) => h`<option value="${s.id}" ${s.id === r.supplierId ? "selected" : ""}>${supName(s)}</option>`).join(""))}</select>
         ${raw(r.supplierId && state.supplier?.[r.supplierId] ? h`<button class="btn sm tint c-cyan" data-supopen="${r.supplierId}" title="Xem thông tin nhà cung cấp">Hồ sơ</button>` : "")}
         ${raw(ro || up ? "" : r.supplierId ? h`<label class="btn sm primary" for="qf-${r.id}">Upload</label><input type="file" id="qf-${r.id}" data-qfiles="${r.id}" multiple hidden>` : '<span class="muted small">Chọn nhà cung cấp để tải tệp</span>')}
         ${raw(ro || up || rows.length < 2 ? "" : h`<button class="btn sm tint c-rose" data-qrowdel="${r.id}" title="Bỏ nhà cung cấp này" aria-label="Bỏ nhà cung cấp này">${raw(TRASH_SVG)}</button>`)}</div>
@@ -1890,7 +1918,8 @@ async function openQuoteFile(key, rowId, i) {
   // The tab opens before the wait, or the browser blocks it.
   const pdf = /\.pdf$/i.test(f.name), w = pdf ? window.open("", "_blank") : null;
   try {
-    const blob = await window.genbidFetch(f.url), u = URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
+    // R096: chỉ tải đường dẫn của chính trang (fetchSiteFile).
+    const blob = await fetchSiteFile(f.url), u =URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
     if (w) w.location.href = u;
     else { const a = document.createElement("a"); a.href = u; a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); }
     setTimeout(() => URL.revokeObjectURL(u), 60000);
@@ -1911,13 +1940,18 @@ function askRemoveQuote(key, rowId, i) {
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="qDelOk" style="color:var(--red)">Xoá</button></div>`, (m, close) => {
     $("#qDelOk", m).addEventListener("click", async () => {
       close();
+      // R318: lưu danh sách trước, xoá tệp sau: không lưu được thì tệp còn nguyên và danh sách về như cũ.
+      const ids = new Set(files.map((x) => x.id)), prev = state.quote[key];
+      const rows = f ? quoteRows(key).map((x) => (x.id === rowId ? { ...x, files: (x.files || []).filter((y) => !ids.has(y.id)) } : x)) : quoteRows(key).filter((x) => x.id !== rowId);
+      if (!(await saveQuote(key, rows))) {
+        state.quote = { ...state.quote, [key]: prev }; renderDrawer(false);
+        toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+        return;
+      }
       try {
         await deleteQuoteAssets(key, files);
-        const ids = new Set(files.map((x) => x.id));
-        const rows = f ? quoteRows(key).map((x) => (x.id === rowId ? { ...x, files: (x.files || []).filter((y) => !ids.has(y.id)) } : x)) : quoteRows(key).filter((x) => x.id !== rowId);
-        if (!(await saveQuote(key, rows))) throw new Error("không lưu được danh sách tệp");
         toast(f ? "Đã xoá tệp" : "Đã bỏ nhà cung cấp");
-      } catch (e) { toast("Không xoá được: " + (e?.message || "lỗi không rõ"), 6000); }
+      } catch (e) { toast("Đã bỏ khỏi danh sách, nhưng tệp trên máy chủ chưa xoá được: " + (e?.message || "lỗi không rõ"), 6000); }
     });
   });
 }
@@ -1990,7 +2024,7 @@ function askQuoteItem(key, rowId, itemId) {
   modal(h`<div class="row"><h2 style="flex:1">${itemId ? "Sửa dòng giá" : "Thêm dòng giá"}</h2>${raw(CLOSE_BTN)}</div>
     <p class="muted small" style="margin:0">${supName(state.supplier?.[row.supplierId]) || row.supplierId}${cap ? ` · gói cần ${cap.text}` : ""}</p>
     ${raw(f("qiDesc", "Hàng báo giá (tên / model tổ máy hoặc hạng mục)", x.desc, 'placeholder="vd Tổ máy 500 kVA có vỏ cách âm"'))}
-    <div class="qgrid">${raw(f("qiKva", "Công suất (kVA)", x.kva, 'inputmode="decimal"'))}${raw(f("qiQty", "Số lượng", x.qty ?? 1, 'inputmode="decimal"'))}</div>
+    <div class="qgrid">${raw(f("qiKva", "Công suất (kVA)", x.kva ? qNum(x.kva) : "", 'inputmode="decimal"'))}${raw(f("qiQty", "Số lượng", qNum(x.qty ?? 1), 'inputmode="decimal"'))}</div>
     <div class="qgrid">${raw(f("qiEng", "Động cơ", x.engine, 'placeholder="hãng + model"'))}${raw(f("qiAlt", "Đầu phát", x.alternator, 'placeholder="hãng + model"'))}</div>
     ${raw(f("qiCtl", "Bộ điều khiển", x.controller, 'placeholder="hãng + model"'))}
     <div class="qgrid">${raw(f("qiPrice", "Đơn giá", x.unitPrice ? qNum(x.unitPrice) : "", 'inputmode="decimal" placeholder="vd 185.000"'))}
@@ -2429,12 +2463,14 @@ function textByFile(all) {
 async function saveProjectFiles(key, files, texts) {
   const cur = state.hsmt[key] || {}, gone = new Set((cur.files || []).filter((f) => !files.includes(f)).map((f) => f.name));
   const all = [...texts].filter(([n]) => files.some((f) => f.name === n) || !gone.has(n)).map(([n, t]) => `--- Tệp: ${n} ---\n${t.trim()}`).join("\n\n");
-  const parts = all ? chunkText(all, 60000) : [], old = cur.textChunks || 0;
-  for (const [i, text] of parts.entries()) if (!(await dbSet(`hsmttext/${key}_${i}`, { text }))) throw new Error("không lưu được nội dung tệp");
-  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
-  const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length };
+  const parts = all ? chunkText(all, 60000) : [];
+  // R321: bộ id MỚI cho bản chữ mới; danh sách cũ vẫn trỏ bộ cũ còn nguyên tới khi danh sách mới lưu xong.
+  const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length, textSet: "t" + Date.now().toString(36) };
+  for (const [i, text] of parts.entries()) if (!(await dbSet("hsmttext/" + hsmtTextId(key, rec, i), { text }))) throw new Error("không lưu được nội dung tệp");
   if (!(await dbSet("hsmt/" + key, rec))) throw new Error("không lưu được danh sách tệp");
   state.hsmt = { ...state.hsmt, [key]: rec };
+  // Đoạn chữ của bản cũ chỉ xoá sau khi danh sách mới đã lưu.
+  for (let i = 0; i < (cur.textChunks || 0); i++) await state.db.doc("hsmttext/" + hsmtTextId(key, cur, i)).delete().catch(() => {});
 }
 async function addProjectFiles(key, list) {
   if (!list.length) return;
@@ -2469,10 +2505,13 @@ function askRemoveProjectFile(key, i) {
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="pDelOk" style="color:var(--red)">Bỏ tệp</button></div>`, (m, close) => {
     $("#pDelOk", m).addEventListener("click", async () => {
       close();
+      // R322: tìm tệp theo tên trong danh sách lúc bấm (danh sách có thể đã được tải lại khi hộp thoại đang mở).
+      const name = f.name, now = state.hsmt[key]?.files || [];
+      if (!now.some((x) => x.name === name)) { toast("Tệp này không còn trong danh sách."); renderDrawer(false); return; }
       try {
         const texts = textByFile(await loadAttachedText(key));
-        texts.delete(f.name);
-        await saveProjectFiles(key, state.hsmt[key].files.filter((x) => x !== f), texts);
+        texts.delete(name);
+        await saveProjectFiles(key, (state.hsmt[key]?.files || now).filter((x) => x.name !== name), texts);
         toast("Đã bỏ tệp"); renderDrawer(false);
       } catch (e) { toast("Không bỏ được tệp: " + (e?.message || "lỗi không rõ"), 6000); }
     });
@@ -2785,11 +2824,17 @@ function edFormat(root, cmd) {
 }
 function edCommand(root, cmd) { if (cmd === "undo" || cmd === "redo") edStep(root, cmd === "undo" ? -1 : 1); else edFormat(root, cmd); }
 let downloadsNs;
+// true = đã lưu; false = lỗi (thử lại có thể được); null = người dùng từ chối hộp thoại tải hoặc chế độ xem không cho tải
+// (thử lại cũng vậy: việc tự tải như checkAutoPdf coi là xong, soát #1435 R330).
 async function saveFile(filename, data) {
   if (downloadsNs === undefined) { try { downloadsNs = (await window.claude?.use?.("downloads")) ?? null; } catch { downloadsNs = null; } }
-  if (!downloadsNs) { toast("Chế độ xem này không cho tải tệp."); return false; }
+  if (!downloadsNs) { toast("Chế độ xem này không cho tải tệp."); return null; }
   try { await downloadsNs.save({ filename, data }); return true; }
-  catch (e) { if (e?.code !== "declined") toast(e?.code === "rate_limited" ? "Đang có một hộp thoại tải tệp, hãy xử lý nó trước." : "Không tải được tệp."); return false; }
+  catch (e) {
+    if (e?.code === "declined") return null;
+    toast(e?.code === "rate_limited" ? "Đang có một hộp thoại tải tệp, hãy xử lý nó trước." : "Không tải được tệp.");
+    return false;
+  }
 }
 const fileSafe = (s) => String(s).replace(/[\\/:*?"<>|]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 120);
 
@@ -2809,19 +2854,22 @@ async function openPdf(key, i) {
   const f = state.hsmt[key].files[i];
   modal(h`<div class="row"><h2 style="flex:1;min-width:0;overflow-wrap:anywhere">${f.name}</h2><button class="btn sm" id="pvSave" style="display:inline-flex;align-items:center;gap:6px">${raw(DL_SVG.replace(/width="20" height="20"/, 'width="16" height="16"'))}Tải về</button>${raw(CLOSE_BTN)}</div>
     <div id="pvBody" class="pv"><div class="loading">${raw(progress("Đang mở tệp..."))}</div></div>`, null, "wide pvdlg");
+  // R324: giữ phần tử của CHÍNH trình xem này; đóng trình xem hay mở tệp khác trong lúc tải thì bỏ kết quả.
+  const body = $("#pvBody"), save = $("#pvSave"), live = () => body.isConnected;
   let blob;
   try {
     blob = await fetchSiteFile(f.url);
-  } catch (e) { $("#pvBody").innerHTML = h`<div class="note err">Không tải được tệp từ kho lưu trữ (${e.message}). Hãy thử lại.</div>`; return; }
+  } catch (e) { if (live()) body.innerHTML = h`<div class="note err">Không tải được tệp từ kho lưu trữ (${e.message}). Hãy thử lại.</div>`; return; }
+  if (!live()) return;
   const pdfName = /\.pdf$/i.test(f.name) ? f.name : f.name.replace(/\.[^.]+$/, "") + ".pdf";
-  $("#pvSave").onclick = () => saveFile(fileSafe(pdfName), blob);
+  save.onclick = () => saveFile(fileSafe(pdfName), blob);
   try {
     const doc = await (await usePdf()).getDocument({ data: new Uint8Array(await blob.arrayBuffer()) }).promise;
-    const body = $("#pvBody"); if (!body) return;
+    if (!live()) return;
     body.innerHTML = h`<div class="muted small">${doc.numPages} trang</div>`;
     const w = Math.min(body.clientWidth || 800, 1000);
     for (let p = 1; p <= doc.numPages; p++) {
-      if (!$("#pvBody")) return;
+      if (!live()) return;
       const page = await doc.getPage(p);
       const vp0 = page.getViewport({ scale: 1 });
       const scale = (w / vp0.width) * (window.devicePixelRatio > 1 ? 1.5 : 1);
@@ -2830,7 +2878,7 @@ async function openPdf(key, i) {
       body.appendChild(c);
       await page.render({ canvasContext: c.getContext("2d"), viewport: vp }).promise;
     }
-  } catch (e) { $("#pvBody") && ($("#pvBody").innerHTML = h`<div class="note err">Không hiển thị được tệp này. Bấm Tải về để mở bằng máy.</div>`); }
+  } catch (e) { if (live()) (body.innerHTML = h`<div class="note err">Không hiển thị được tệp này. Bấm Tải về để mở bằng máy.</div>`); }
 }
 
 // ---------- Technical requirements in English (key points, PDF) ----------
@@ -2897,12 +2945,19 @@ function trFromDoc() {
   }
   return secs.filter((x) => x.heading || x.points.length);
 }
-let trSaveTimer = null;
+// Hẹn giờ theo từng gói (R323): sửa gói khác trong 800 ms không huỷ lượt lưu của gói trước.
+const trSaveTimers = {};
 function saveTrEdit(key, text) {
   if (trCache[key]) trCache[key].text = text;
-  clearTimeout(trSaveTimer);
+  clearTimeout(trSaveTimers[key]);
   $("#trSaved").textContent = "Đang lưu...";
-  trSaveTimer = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); if ($("#trSaved")) $("#trSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  trSaveTimers[key] = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); savedNote("#trSaved", key, ok); }, 800);
+}
+// Dòng "Đã lưu" là của màn đang mở: lượt lưu của gói khác xong thì không ghi lên đó; lỗi của gói đó báo bằng toast.
+function savedNote(sel, key, ok) {
+  const el = state.open === key ? $(sel) : null;
+  if (el) el.textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa.";
+  else if (!ok) toast(`Chưa lưu được chỉnh sửa của gói ${findTender(key)?.notifyNo || key}.`, 6000);
 }
 // Reads the stored brief into trCache and redraws the tab only when it changed (typing is never interrupted).
 async function loadTranslation(key) {
@@ -3063,7 +3118,7 @@ function hsdtHtml(r) {
     <div class="muted small" id="hsSaved"></div>`;
 }
 // One edited field back into the stored reference bid (path like "sections.2.table.rows.0.1").
-let hsSaveTimer = null;
+const hsSaveTimers = {}; // theo từng gói, như trSaveTimers (R323)
 function saveHsEdit(key, path, text) {
   const rec = state.hsdt[key];
   if (!rec?.result) return;
@@ -3071,9 +3126,9 @@ function saveHsEdit(key, path, text) {
   let o = rec.result;
   for (const p of parts) { o = o?.[/^\d+$/.test(p) ? +p : p]; if (o == null) return; }
   o[/^\d+$/.test(last) ? +last : last] = text;
-  clearTimeout(hsSaveTimer);
+  clearTimeout(hsSaveTimers[key]);
   if ($("#hsSaved")) $("#hsSaved").textContent = "Đang lưu...";
-  hsSaveTimer = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); if ($("#hsSaved")) $("#hsSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  hsSaveTimers[key] = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); savedNote("#hsSaved", key, ok); }, 800);
 }
 // The Windows bot drafts it (hsdt-prompt.md).
 // The template and the supplier's configuration, when chosen, go to the scratch bucket (hsdt/<key>/) like an HSDT.
@@ -3194,24 +3249,34 @@ async function acceptCompare(key) {
   const cur = state.compare[key]; if (!cur?.result) return;
   const rec = { ...cur, accepted: true, acceptedAt: new Date().toISOString() };
   state.compare = { ...state.compare, [key]: rec };
-  await dbSet("compare/" + key, rec);
+  if (!(await dbSet("compare/" + key, rec))) {
+    // R325: không ghi được thì không mở nút Nộp, trả màn hình về như trước.
+    // Chỉ trả về khi chưa có bản mới về trong lúc chờ ghi (bản mới thì giữ).
+    if (state.compare[key] === rec) state.compare = { ...state.compare, [key]: cur };
+    refreshSubmitBtn(key); toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+    return;
+  }
   refreshSubmitBtn(key); toast("Đã đánh dấu là đã đối chiếu, có thể nộp");
 }
 // A previous comparison exists: confirm before spending another run on it.
 function askRecompare(key) {
   modal(h`<div class="row"><h2 style="flex:1">Đối chiếu lại?</h2>${raw(CLOSE_BTN)}</div>
-    <p class="small" style="margin:0">Gói này đã có kết quả đối chiếu lúc ${fmtDate(state.compare[key].at)}${state.compare[key].accepted ? " và đã được đánh dấu là đã đối chiếu" : ""}. Đối chiếu lại sẽ xóa ngay kết quả cũ${state.compare[key].accepted ? " và dấu đã đối chiếu" : ""}, rồi chờ kết quả mới.</p>
+    <p class="small" style="margin:0">Gói này đã có kết quả đối chiếu lúc ${fmtDate(state.compare[key].at)}${state.compare[key].accepted ? " và đã được đánh dấu là đã đối chiếu" : ""}. Đối chiếu lại sẽ xóa kết quả cũ${state.compare[key].accepted ? " và dấu đã đối chiếu" : ""} khi đã gửi được yêu cầu mới, rồi chờ kết quả mới.</p>
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn primary" id="cmAgain">Đối chiếu lại</button></div>`, (m, close) => {
     $("#cmAgain", m).addEventListener("click", async () => {
       close();
-      // The old result is deleted and leaves the screen; Nộp stays off until the new comparison comes back.
-      try { if (state.db && !state.readOnly) await state.db.doc("compare/" + key).delete(); }
-      catch { toast("Không xóa được kết quả cũ."); return; }
-      const { [key]: _old, ...rest } = state.compare;
-      state.compare = rest;
-      const out = $("#cmOut"); if (out) out.innerHTML = "";
-      cmBarRedo(key);
-      runCompare(key);
+      // R326: tệp tải lên và yêu cầu gửi được rồi mới xoá kết quả cũ (tải lên lỗi thì kết quả cũ còn nguyên).
+      // Nộp stays off until the new comparison comes back. Kết quả mới đã về (at khác) thì không xoá.
+      const oldAt = state.compare[key]?.at;
+      await runCompare(key, async () => {
+        if (state.compare[key]?.at !== oldAt) return;
+        try { if (state.db && !state.readOnly) await state.db.doc("compare/" + key).delete(); }
+        catch { toast("Đã gửi yêu cầu đối chiếu lại, nhưng chưa xóa được kết quả cũ.", 6000); return; }
+        const { [key]: _old, ...rest } = state.compare;
+        state.compare = rest;
+        const out = $("#cmOut"); if (out) out.innerHTML = "";
+        cmBarRedo(key); refreshSubmitBtn(key);
+      });
     });
   });
 }
@@ -3230,16 +3295,18 @@ function sideBtns(key) {
 function refreshSubmitBtn(key) { const old = $("#cmSide"); if (old) old.outerHTML = sideBtns(key); }
 function mountCompare() { subPick = filePicker("cmFiles", "cmDrop", "cmList"); }
 // The HSDT goes to the private scratch bucket and the Windows bot compares (compare-prompt.md).
-async function runCompare(key) {
+// onSent: chạy sau khi yêu cầu đã gửi được (Đối chiếu lại xoá kết quả cũ ở đó, R326).
+async function runCompare(key, onSent) {
   const out = $("#cmOut"), btn = $("#cmRun");
   if (!subPick?.files.length && !$("#cmText").value.trim()) { out.innerHTML = h`<div class="note">Chọn tệp hồ sơ dự thầu hoặc dán nội dung trước.</div>`; return; }
   btn.disabled = true;
+  const keep = () => (state.compare[key]?.result ? comparisonHtml(state.compare[key].result) : "");
   try {
     out.innerHTML = progress("Đang tải hồ sơ dự thầu lên...");
     const files = subPick?.files.length ? await window.genbidScratch(key, subPick.files) : [];
-    out.innerHTML = "";
-    await requestWorker("comparereq", key, { files, text: $("#cmText").value }, "đối chiếu");
-  } catch (e) { out.innerHTML = h`<div class="note err">${e?.message || "Không gửi được yêu cầu đối chiếu."}</div>`; }
+    out.innerHTML = keep();
+    if ((await requestWorker("comparereq", key, { files, text: $("#cmText").value }, "đối chiếu")) && onSent) await onSent();
+  } catch (e) { out.innerHTML = h`<div class="note err">${e?.message || "Không gửi được yêu cầu đối chiếu."}</div>` + keep(); }
   finally { btn.disabled = false; btn.blur(); }
 }
 
@@ -3832,7 +3899,15 @@ function supModelsLater() {
   }));
 }
 // The model tables of a supplier (crawl-specs.mjs), each line as it is on the supplier's page, with its source [n].
-const supCells = (line) => String(line).split("|").map((c) => c.trim()).slice(1);
+// Dòng bắt đầu bằng "|" bỏ ô rỗng đầu và ô rỗng cuối (dấu "|" đóng dòng); dòng khác (tờ dọc "Nhãn: giá trị", bảng dán thiếu "|"
+// đầu) giữ mọi ô, không mất ô đầu (R327).
+const supCells = (line) => {
+  const s = String(line).trim(), c = s.split("|").map((x) => x.trim());
+  if (!s.startsWith("|")) return c;
+  c.shift();
+  if (c.length > 1 && !c[c.length - 1]) c.pop();
+  return c;
+};
 function supSpecHtml(s) {
   const t = s.specTables || [];
   if (!t.length) return "";
@@ -4540,6 +4615,53 @@ const CFG_STATUS = { met: ["Đạt", "ok"], not_met: ["Không đạt", "bad"], u
 // MCCB, bồn...) hay một chứng từ (ISO, CE, prototype, CO): không phải nghi ngờ về model, màu trung tính, đếm riêng.
 const cfgStOf = (x) => (x.status === "confirm" ? [x.confirm === "document" ? "Cần chứng từ" : "Xác nhận khi đặt hàng", "cfm"] : CFG_STATUS[x.status] || ["", "mut"]);
 const CFG_SRC = { catalog: "Danh mục trong hệ thống", internet: "Tìm trên internet", controller: "Trang của nhà cung cấp", maker: "Tài liệu hãng" };
+// goi-y-8-cau-hinh PR 4 (cờ GENBID_COMPOSED của bot, đặc tả 3(e)): lượt chạy với cờ bật có ghi chú "Danh sách N cấu hình: …"
+// (`wholeNotes` của suppliers/config-bot.mjs). Kết quả cũ / cờ tắt không có ghi chú đó: không chip loại, không dòng "Lệch HSMT".
+const CFG_WHOLE_NOTE = /^Danh sách \d+ cấu hình: \d+ NCC chào trọn bộ/, CFG_NO_WHOLE_NOTE = /^Không có model NCC nào đạt mọi yêu cầu bắt buộc/;
+const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n));
+// Loại cấu hình: "whole" đúng khi `wholeSupplier` của config-bot.mjs đúng (bản sao, web không import config-bot; test
+// suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
+const CFG_PARTS3 = ["engine", "alternator", "controller"];
+function cfgKind(c) {
+  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill)) return "composed";
+  if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
+  return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
+}
+const CFG_KIND_CHIP = { whole: ["NCC chào trọn bộ", "ok", "Động cơ, đầu phát, bộ điều khiển đều do nhà cung cấp trong hệ thống chào"],
+  composed: ["Cấu hình ghép", "warn", "Chưa NCC nào chào trọn bộ: code ghép, hoặc có bộ phận theo tài liệu hãng; cần NCC xác nhận lắp ghép"],
+  internet: ["Tìm trên internet", "mut", "Có bộ phận lấy từ trang tìm trên internet, không phải NCC trong hệ thống chào trọn bộ"] };
+function cfgKindChip(c) {
+  const k = cfgKind(c);
+  const miss = [["alternator", "đầu phát"], ["controller", "bộ điều khiển"]].filter(([p]) => !c[p]?.model).map(([, v]) => v);
+  if (k === "lack") return miss.length ? h`<span class="chip mut cfgkind" title="Nhà cung cấp không ghi bộ phận này trên dòng tổ máy">Thiếu ${miss.join(", ")}</span>` : "";
+  // Soát #1391 N2: chip loại không che bộ phận thiếu ("Cấu hình ghép" không có đầu phát, "Tìm trên internet" không có BĐK).
+  // Chỉ hiển thị, không đổi cách đếm của ghi chú "Danh sách N cấu hình".
+  const [t, cls, title] = CFG_KIND_CHIP[k];
+  return h`<span class="chip ${cls} cfgkind" title="${title}">${t}</span>${raw(miss.length ? h` <span class="chip mut cfgmiss" title="Cấu hình chưa có model cho bộ phận này">Thiếu ${miss.join(", ")}</span>` : "")}`;
+}
+// Dòng "Lệch HSMT" (đặc tả 3(e)): mọi mục "không đạt" của thẻ, chỉ lượt cờ bật.
+function cfgDevHtml(c) {
+  const items = [...new Set((c.checks || []).filter((x) => x.status === "not_met").map((x) => x.item || x.requirement || "").filter(Boolean))];
+  return items.length ? h`<div class="small cfgblk cfgdev"><b>Lệch HSMT:</b> ${items.join("; ")}</div>` : "";
+}
+// PR 3d (cờ GENBID_COMPOSED): đầu phát ghép cho dòng NCC không ghi đầu phát (`alternator.altFill` = { kind: "maker" | "catalog", supplierId, n, sheet }).
+// Nhãn đúng chữ ALT_FILL_LABEL của config-bot.mjs (web không import); nguồn, số kVA ở cột tờ (số IN), số sau suy giảm nếu có (sheet.derated / derate).
+const ALT_FILL_LABEL = "Đầu phát ghép, NCC chưa ghi trên dòng chào";
+const cfgKva = (v) => String(Math.round(Number(v) * 10) / 10).replace(".", ",");
+function cfgAltFillHtml(f) {
+  const nm = (id) => supName(state.supplier?.[id]) || id, sh = f.sheet || {};
+  const src = f.kind === "maker" ? `datasheet hãng ${nm(f.supplierId)} [${f.n}]` : `NCC ${nm(f.supplierId)} chào [${f.n}]`;
+  const sheet = sh.kva != null ? `${f.kind === "maker" ? "" : `; tờ hãng ${nm(sh.supplierId)} [${sh.n}]: `}${cfgKva(sh.kva)} kVA${sh.label ? ` ở cột ${sh.label}` : ""}${sh.derated != null ? `, ${cfgKva(sh.derated)} kVA sau suy giảm${sh.derate != null ? ` (hệ số ${sh.derate})` : ""}` : ""}` : "";
+  return h`<span class="chip warn cfgaltfill" title="${ALT_FILL_LABEL}">${ALT_FILL_LABEL}</span><span class="small muted cfgaltsrc"> ${src}${sheet}</span>`;
+}
+// Nhãn bộ phận (PR 3 / 3b, chỉ có ở lượt cờ bật): BĐK do NCC khác của lượt chào (`askBy`), đầu phát NCC chào mà tờ hãng chứng minh dưới
+// mức kVA (`sheetBelow`, check rule "dau-phat-to-hang").
+function cfgPartFlagsHtml(p, kind) {
+  if (kind === "controller" && p.askBy?.supplierId) return h`<span class="chip warn cfgask" title="Bộ này do NCC khác của lượt chào (NCC đó không có dòng động cơ của cấu hình); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được không">NCC ${supName(state.supplier?.[p.askBy.supplierId]) || p.askBy.supplierId} chào, cần hỏi</span>`;
+  if (kind === "alternator" && p.altFill) return cfgAltFillHtml(p.altFill);
+  if (kind === "alternator" && p.sheetBelow && !p.fromMaker) return h`<span class="chip bad cfgsheet" title="${p.sheetBelow.why || ""}">Không đạt theo tờ hãng</span>`;
+  return "";
+}
 // Bộ điều khiển + mô-đun truyền thông (config-bot.mjs / ctl-module.mjs, Khoa 20/11/2026): mô-đun ghép (controller.modules) và
 // "Phương án khác đạt tương đương" (controller.alternatives). Kết quả cũ không có hai trường này: không vẽ gì thêm.
 const CTL_KIND_VI = { amf: "AMF (tự động khi mất lưới)", sync: "hòa đồng bộ", start: "chỉ tự khởi động" };
@@ -4560,7 +4682,13 @@ function cfgCtlMoreHtml(p) {
   const alts = p.alternatives || [];
   const alt = alts.length ? h`<div class="small cfgblk cfgalt"><b>Phương án khác đạt tương đương:</b><ul class="suplist">${raw(alts.map((a) => h`<li class="small"><b>${[a.model, ...(a.modules || []).map((m) => `${m.model}${m.order ? ` (${m.order})` : ""}`)].join(" + ")}</b>${raw(a.make ? h` <span class="muted">(${a.make})</span>` : "")} ${raw(a.kind ? h`<span class="chip mut">${CTL_KIND_VI[a.kind] || a.kind}</span>` : "")} · truyền thông đạt ${a.met}/${a.total}${a.unclear?.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""} · ${raw(cfgOfferHtml(a.notOffered ? null : a.offeredBy, a.label))}</li>`).join(""))}</ul></div>`
     : p.altLine ? h`<div class="small cfgblk cfgalt">${p.altLine}</div>` : "";
-  const held = p.offerNote ? h`<div class="small cfgblk cfgalt">${p.offerNote}</div>` : "";
+  // PR 4: `lowCtl` (PR 3, cờ GENBID_COMPOSED) = "BĐK thấp hơn đủ" ghi chú trên thẻ, có nhãn riêng; offerNote không có lowCtl hiện như cũ.
+  const low = p.lowCtl?.model ? h`<span class="chip cfm cfglow" title="Bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu; ghi chú, không phải cấu hình">BĐK thấp hơn đủ: ${p.lowCtl.model}</span> ${raw(p.lowCtl.by?.length ? h`<span class="muted">NCC ${raw(p.lowCtl.by.map((id) => supLink(id, supName(state.supplier?.[id]) || id)).join(", "))} chào</span>` : '<span class="chip mut">NCC chưa chào</span>')} ` : "";
+  // Soát #1391 N3: offerNote của lowCtl (`lowCtlNote`) mở đầu bằng đúng điều chip vừa nói (model + NCC chào / chưa chào):
+  // có chip thì chỉ giữ phần sau dấu ";" ("cần xác nhận …"); câu khác dạng thì để nguyên.
+  const rest = low ? String(p.offerNote || "").replace(/^Có bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu: [^;]*;\s*/, "") : p.offerNote;
+  const note = low && rest !== p.offerNote ? rest.charAt(0).toUpperCase() + rest.slice(1) : p.offerNote;
+  const held = p.offerNote ? h`<div class="small cfgblk cfgalt">${raw(low)}${note}</div>` : "";
   return mods + alt + held;
 }
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
@@ -4761,28 +4889,31 @@ const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpow
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
     + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
-  return cfgNamedHtml(r) + (r.summary ? h`<p class="cfgsum">${r.summary}</p>` : "") + '<div class="cfglist">' + r.configs.map((c, i) => {
+  // PR 4: lượt cờ bật — ghi chú "Danh sách …" / "Không có model NCC nào đạt …" đứng đầu danh sách (cfgNotesHtml không lặp lại).
+  const run = cfgComposedRun(r), noWhole = run ? r.notes.find((n) => CFG_NO_WHOLE_NOTE.test(n)) : "";
+  const head = run ? h`${raw(noWhole ? h`<div class="note warn cfgnowhole"><b>${noWhole}</b></div>` : "")}<p class="muted small cfgwhole">${r.notes.find((n) => CFG_WHOLE_NOTE.test(n))}</p>` : "";
+  return cfgNamedHtml(r) + (r.summary ? h`<p class="cfgsum">${r.summary}</p>` : "") + head + '<div class="cfglist">' + r.configs.map((c, i) => {
     const bad = (c.checks || []).some((x) => x.status === "not_met"), unclear = (c.checks || []).some((x) => (x.status !== "met" && x.status !== "confirm") || x.unverified);
     const cfm = (c.checks || []).some((x) => x.status === "confirm");
     const fit = bad ? ["Không đạt đủ", "bad"] : unclear ? ["Còn điểm chưa rõ", "warn"] : cfm ? ["Đạt, còn điểm cần NCC xác nhận", "cfm"] : ["Đạt mọi yêu cầu đã đọc", "ok"];
     // An engine and alternator read from the genset's own row show that row once, under the genset.
     const sameRow = (p) => c.genset?.src?.line && p.src?.line === c.genset.src.line;
     // Tên model mở bảng thông số (Khoa, 2026-11-10: thay các nút Xem động cơ / đầu phát / bộ điều khiển).
-    const part = (label, p, kind, link) => (p ? h`<div class="cfgblk"><b>${label}:</b> ${raw(kind === "controller" ? cfgCtlHtml(p.model) : link ? h`<a href="#" data-catopen="${kind}" data-catkey="${window.GenbidCatalog?.keyOf(p.model) || ""}" data-catname="${p.src?.kind === "maker" ? p.model : ""}" title="Xem thông số">${p.model}</a>` : h`${p.model}`)}${raw(p.make ? h` <span class="muted">(${p.make})</span>` : "")} <span class="chip mut">${CFG_SRC[p.src?.kind] || ""}</span>${raw(p.fromMaker ? h`<span class="chip mut" title="${p.label || `${label} chọn theo tài liệu hãng, NCC chưa chào`}">${p.offeredMain ? "NCC có chào, cần hỏi" : "NCC chưa chào"}</span>` : "")}${raw(p.fromMaker ? cfgMakerLinkHtml(p.src) : "")}${raw(p.unverified ? '<span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(sameRow(p) ? "" : cfgSrcHtml(p.src))}</div>${raw(kind === "controller" ? cfgCtlMoreHtml(p) : "")}` : "");
+    const part = (label, p, kind, link) => (p ? h`<div class="cfgblk"><b>${label}:</b> ${raw(kind === "controller" ? cfgCtlHtml(p.model) : link ? h`<a href="#" data-catopen="${kind}" data-catkey="${window.GenbidCatalog?.keyOf(p.model) || ""}" data-catname="${p.src?.kind === "maker" ? p.model : ""}" title="Xem thông số">${p.model}</a>` : h`${p.model}`)}${raw(p.make ? h` <span class="muted">(${p.make})</span>` : "")} <span class="chip mut">${CFG_SRC[p.src?.kind] || ""}</span>${raw(p.fromMaker ? h`<span class="chip mut" title="${p.label || `${label} chọn theo tài liệu hãng, NCC chưa chào`}">${p.offeredMain ? "NCC có chào, cần hỏi" : "NCC chưa chào"}</span>` : "")}${raw(p.fromMaker ? cfgMakerLinkHtml(p.src) : "")}${raw(p.unverified ? '<span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(cfgPartFlagsHtml(p, kind))}${raw(sameRow(p) ? "" : cfgSrcHtml(p.src))}</div>${raw(kind === "controller" ? cfgCtlMoreHtml(p) : "")}` : "");
     // Mỗi cấu hình thu gọn / mở rộng được (Khoa, 2026-11-10): #1 mở sẵn, các cấu hình sau thu gọn, tiêu đề vẫn đọc được
     // hạng, kết quả, động cơ + đầu phát + bộ điều khiển và nhà cung cấp đầu (+ số còn lại).
     const rk = c.rank || i + 1, cid = `cfgcard|${key}|${size}|${rk}`, first = i === 0;
     // Tiêu đề ghi kèm hãng như các dòng bên dưới (Khoa, 2026-11-18): "V2203-K3A (Kubota) + InteliLite 4 MRS16 (ComAp)".
     const parts = [c.engine, c.alternator, c.controller].filter((p) => p?.model).map((p) => (p.make ? `${p.model} (${p.make})` : p.model)).join(" + ");
-    return h`<details class="card supcard sizebox cfgcard" data-sizebox="${cid}" data-def="${first ? "open" : ""}" ${boxOpen(cid, first) ? "open" : ""}><summary title="Bấm để thu gọn / mở rộng"><span class="chev" aria-hidden="true">▾</span><b style="font-size:15px">#${rk}</b><span class="chip ${fit[1]}">${fit[0]}</span>${raw(cfgPowerChip(c))}${raw(cfgNamedChip(c))}<span class="small cfgparts">${parts}</span><span class="cfgsupdel">${raw(cfgSups(c).length ? h`<span class="muted small">· ${supName(state.supplier?.[cfgSups(c)[0].supplierId]) || cfgSups(c)[0].supplierId}${cfgSups(c).length > 1 ? ` +${cfgSups(c).length - 1}` : ""}</span>` : "")}${raw(key ? h`<button class="btn sm cfgdelbtn" data-cfgdel="${key}" data-size="${size}" data-rank="${rk}" title="Xoá cấu hình này khỏi danh sách gợi ý" aria-label="Xoá cấu hình">${raw(TRASH_SVG)}</button>` : "")}</span></summary>${raw(c.fromFind ? h`<div class="row">${raw(c.fromFind ? `<span class="chip mut" title="${c.findChecked ? "Thêm từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, đã đối chiếu với các yêu cầu HSMT" : "Thêm bằng code từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, chưa đối chiếu đủ HSMT"}">Bổ sung từ Tìm NCC</span>` : "")}</div>` : "")}
-      ${raw(part("Động cơ", c.engine, "engine", ["catalog", "maker"].includes(c.engine?.src?.kind)))}${raw(part("Đầu phát", c.alternator, "alternator", ["catalog", "maker"].includes(c.alternator?.src?.kind)))}${raw(part("Bộ điều khiển", c.controller, "controller", !!c.controller?.model))}${raw(c.genset ? h`<div class="small cfgblk">Tổ máy tham chiếu: <b>${raw(cfgGensetLink(c.genset))}</b>${raw(cfgSrcHtml(c.genset.src))}</div>` : "")}
+    return h`<details class="card supcard sizebox cfgcard" data-sizebox="${cid}" data-def="${first ? "open" : ""}" ${boxOpen(cid, first) ? "open" : ""}><summary title="Bấm để thu gọn / mở rộng"><span class="chev" aria-hidden="true">▾</span><b style="font-size:15px">#${rk}</b><span class="chip ${fit[1]}">${fit[0]}</span>${raw(run ? cfgKindChip(c) : "")}${raw(cfgPowerChip(c))}${raw(cfgNamedChip(c))}<span class="small cfgparts">${parts}</span><span class="cfgsupdel">${raw(cfgSups(c).length ? h`<span class="muted small">· ${supName(state.supplier?.[cfgSups(c)[0].supplierId]) || cfgSups(c)[0].supplierId}${cfgSups(c).length > 1 ? ` +${cfgSups(c).length - 1}` : ""}</span>` : "")}${raw(key ? h`<button class="btn sm cfgdelbtn" data-cfgdel="${key}" data-size="${size}" data-rank="${rk}" title="Xoá cấu hình này khỏi danh sách gợi ý" aria-label="Xoá cấu hình">${raw(TRASH_SVG)}</button>` : "")}</span></summary>${raw(c.fromFind ? h`<div class="row">${raw(c.fromFind ? `<span class="chip mut" title="${c.findChecked ? "Thêm từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, đã đối chiếu với các yêu cầu HSMT" : "Thêm bằng code từ dòng bảng của nhà cung cấp Tìm NCC vừa bổ sung, chưa đối chiếu đủ HSMT"}">Bổ sung từ Tìm NCC</span>` : "")}</div>` : "")}
+      ${raw(run ? cfgDevHtml(c) : "")}${raw(part("Động cơ", c.engine, "engine", ["catalog", "maker"].includes(c.engine?.src?.kind)))}${raw(part("Đầu phát", c.alternator, "alternator", ["catalog", "maker"].includes(c.alternator?.src?.kind)))}${raw(part("Bộ điều khiển", c.controller, "controller", !!c.controller?.model))}${raw(c.genset ? h`<div class="small cfgblk">Tổ máy tham chiếu: <b>${raw(cfgGensetLink(c.genset))}</b>${raw(cfgSrcHtml(c.genset.src))}</div>` : "")}
       ${raw(cfgWonHtml(c, key, size))}${raw(cfgLossHtml(c))}
       ${raw(c.checks?.length ? cfgGridBox(`cfggrid|${key}|${size}|${c.rank || i + 1}`, c.checks, h`<div class="tablewrap"><table class="suptable supcards cfgcols"><thead><tr><th>Yêu cầu HSMT</th><th>Cấu hình chào</th><th>Kết quả</th></tr></thead><tbody>${raw(c.checks.map((x) => {
         const st = cfgStOf(x);
         // factSrc: a figure of this engine / alternator model from another supplier's row or datasheet (config-bot.mjs modelFacts).
         return h`<tr data-st="${cfgGridSt(x)}"><td data-l="Yêu cầu"><b>${x.item || ""}</b> ${x.requirement || ""}${raw(x.level === "option" ? ' <span class="chip mut" title="Nhà cung cấp chọn khi đặt hàng, không đổi model động cơ / đầu phát / bộ điều khiển">Tùy chọn khi đặt hàng</span>' : "")}${raw(SHOW_SRC && x.hsmtQuote ? h`<div class="muted small">HSMT: <q>${x.hsmtQuote}</q></div>` : "")}</td>
           <td data-l="Chào" class="small">${x.offered || "—"}${raw(SHOW_SRC && x.sourceQuote ? h`<div class="muted small">Nguồn${x.factSrc ? ` (thông số của model, trên trang ${x.factSrc.supplierId})` : ""}: <q>${x.sourceQuote}</q></div>` : cfgOptSrcHtml(x))}${raw(cfgConvHtml(x))}${raw(cfgPartsHtml(x))}${raw(cfgHintHtml(x))}</td>
-          <td data-l="Kết quả"><span class="chip ${st[1]}">${st[0]}</span>${raw(x.unverified ? '<div><span class="chip warn" title="Code không tìm thấy nguyên văn trích dẫn trong HSMT hoặc trong nguồn">⚠ chưa khớp nguồn</span></div>' : "")}${raw(x.note ? h`<div class="muted small">${x.note}</div>` : "")}</td></tr>`;
+          <td data-l="Kết quả"><span class="chip ${st[1]}">${st[0]}</span>${raw(x.altSheet ? ' <span class="chip mut cfgsheetchk" title="Code chấm theo datasheet hãng đầu phát (PR 3, cờ GENBID_COMPOSED)">theo tờ hãng</span>' : "")}${raw(x.unverified ? '<div><span class="chip warn" title="Code không tìm thấy nguyên văn trích dẫn trong HSMT hoặc trong nguồn">⚠ chưa khớp nguồn</span></div>' : "")}${raw(x.note ? h`<div class="muted small">${x.note}</div>` : "")}</td></tr>`;
       }).join(""))}</tbody></table></div>`) : "")}
       ${raw(cfgSuppliersHtml(c))}
       ${raw(key && !cfgSups(c).length && c.engine?.model ? h`<div class="row" style="margin-top:6px"><span class="small muted">Chưa có nhà cung cấp nào trong hệ thống cho cấu hình này.</span><span class="spacer"></span><button class="btn green sm" data-cfgfind="${key}" data-size="${size}" data-rank="${c.rank || i + 1}" ${busy ? "disabled" : ""} title="Tìm trên internet nhà cung cấp chào tổ máy dùng đúng động cơ${c.alternator?.model ? ", đầu phát" : ""}${c.controller?.model ? ", bộ điều khiển" : ""} của cấu hình này">Tìm nhà cung cấp</button></div>` : "")}
@@ -4862,7 +4993,9 @@ const cfgReqHtml = (r) => (r.requirements?.length ? h`<details><summary class="s
 const cfgAddedHtml = (r) => (r.catalogAdded?.length ? h`<div class="note"><b>Bổ sung vào danh mục nhà cung cấp từ internet</b><ul class="suplist">${raw(r.catalogAdded.map((a) => a.error
   ? h`<li class="small">${a.supplierId || ""}: chưa bổ sung — ${a.error}</li>`
   : h`<li class="small"><b>${raw(supLink(a.supplierId, a.name))}</b> (${a.isNew ? "nhà cung cấp mới" : "thêm dữ liệu"}, ${a.tables} bảng thông số) <button class="btn sm" data-supopen="${a.supplierId}">Hồ sơ</button>${raw(a.pr ? h` · <a href="${safeUrl(a.pr)}" target="_blank" rel="noopener">PR vào repo</a>` : "")}${raw(a.prError ? h`<div class="muted small">${a.prError}</div>` : "")}</li>`).join(""))}</ul></div>` : "");
-const cfgNotesHtml = (r) => (r.notes?.length ? h`<div class="note warn"><b>Lưu ý về độ tin cậy</b><ul class="suplist">${raw(r.notes.map((n) => h`<li class="small">${n}</li>`).join(""))}</ul></div>` : "");
+// PR 4: hai ghi chú danh sách của lượt cờ bật đã hiện ở đầu danh sách (cfgResultHtml); kết quả cũ không có chúng nên y như trước.
+const cfgNotesList = (r) => (r.notes || []).filter((n) => !(r.configs?.length && cfgComposedRun(r) && (CFG_WHOLE_NOTE.test(n) || CFG_NO_WHOLE_NOTE.test(n))));
+const cfgNotesHtml = (r) => (cfgNotesList(r).length ? h`<div class="note warn"><b>Lưu ý về độ tin cậy</b><ul class="suplist">${raw(cfgNotesList(r).map((n) => h`<li class="small">${n}</li>`).join(""))}</ul></div>` : "");
 
 // ---------- Đối chiếu TLKT (a supplier's technical proposal against the tender's technical requirements) ----------
 // Only the technical side: price, bid security, qualification and other bidding conditions are left out (Khoa, 2026-10-27).
@@ -4899,18 +5032,25 @@ const TLKT_VERDICT_EN = { pass: "Complies with the technical requirements", at_r
 const STATUS_EN = { met: "Met", partial: "Partially met", not_met: "Not met", missing: "Missing", unclear: "Unclear" };
 // Tải PDF pressed on the web while the bot translates: the PDF downloads by itself as soon as the English version
 // arrives (Khoa, 2026-10-27). Kept per device for 2 hours, and dropped when the bot answers with an error.
-const autoPdf = local.get("tlktAutoPdf", {});
+const autoPdf = local.get("tlktAutoPdf", {}), autoPdfBusy = new Set(), autoPdfTries = {};
+const autoPdfDrop = (key) => { delete autoPdf[key]; local.set("tlktAutoPdf", autoPdf); };
 function checkAutoPdf() {
   for (const [key, since] of Object.entries(autoPdf)) {
     const c = state.tlkt[key], r = state.tlktreq?.[key];
     const ready = c?.result && c.resultEnAt === c.at;
     const failed = r?.doneAt && r.doneAt >= (r.requestedAt || "") && r.error;
     if (!ready && !failed && Date.now() - since < 2 * 3600e3) continue;
-    delete autoPdf[key]; local.set("tlktAutoPdf", autoPdf);
-    if (ready) tlktPdf(key);
+    if (!ready) { autoPdfDrop(key); continue; }
+    // R330: tab đối chiếu có thể đã đóng (không có nút); cờ chờ chỉ xoá khi PDF đã lưu xong, lỗi thì lần sau thử lại.
+    if (autoPdfBusy.has(key)) continue;
+    autoPdfBusy.add(key);
+    // Lỗi lần thứ ba thì thôi (khỏi báo lỗi mãi mỗi lần dữ liệu đổi); nút Tải PDF vẫn bấm được.
+    // Người dùng từ chối hộp thoại tải / chế độ xem không cho tải (null) là xong, không hỏi lại (soát #1435).
+    const b = $("#tkPdf");
+    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || ok === null || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
   }
 }
-async function tlktPdf(key, btn = $("#tkPdf")) {
+async function tlktPdf(key, btn) {
   const cur = state.tlkt[key], t = findTender(key);
   if (!cur?.result) return;
   const label = btn?.innerHTML;
@@ -4923,7 +5063,7 @@ async function tlktPdf(key, btn = $("#tkPdf")) {
       if (workerReqPending("tlktreq", key)) { autoPdf[key] = Date.now(); local.set("tlktAutoPdf", autoPdf); }
       return;
     }
-    btn.textContent = "Đang tạo PDF...";
+    if (btn) btn.textContent = "Đang tạo PDF...";
     const [{ jsPDF }, f] = await Promise.all([loadLib("jspdf"), fonts()]);
     const doc = new jsPDF({ unit: "mm", format: "a4", orientation: "landscape" });
     doc.addFileToVFS("DejaVuSans.ttf", f.normal); doc.addFont("DejaVuSans.ttf", "DejaVu", "normal");
@@ -4982,9 +5122,10 @@ async function tlktPdf(key, btn = $("#tkPdf")) {
     }
     const pages = doc.getNumberOfPages();
     for (let i = 1; i <= pages; i++) { doc.setPage(i); doc.setFont("DejaVu", "normal"); doc.setFontSize(7); doc.text(`${fmtDate(cur.at)} · ${i}/${pages}`, M, PH - 6); }
-    await saveFile(fileSafe(`${t?.notifyNo || key} Technical compliance review EN.pdf`), doc.output("blob"));
+    return await saveFile(fileSafe(`${t?.notifyNo || key} Technical compliance review EN.pdf`), doc.output("blob"));
   } catch (e) {
     toast(e?.message || "Không tạo được PDF.", 6000);
+    return false;
   } finally { if (btn?.isConnected) { btn.disabled = false; btn.innerHTML = label; } }
 }
 function mountTlkt(key) {
@@ -5014,7 +5155,10 @@ function askDeleteCfg(key, size, rank) {
     $("#cfgDelOk", m).addEventListener("click", async () => {
       close();
       if (state.readOnly || !state.db) { toast("Bạn chỉ có quyền xem, không xoá được."); return; }
-      const next = JSON.parse(JSON.stringify(doc)), r = size ? next.result.sizes.find((z) => z.label === size).result : next.result;
+      // R331: danh sách đổi trong lúc hộp xác nhận mở (Gợi ý lại, người khác xoá / sửa) thì không ghi đè bằng bản đã chụp.
+      const cur = state.configmatch[key];
+      if (!cur || cur.at !== doc.at || cur.editedAt !== doc.editedAt) { toast("Danh sách cấu hình vừa thay đổi, chưa xoá. Mở lại rồi xoá."); renderDrawer(); return; }
+      const next = JSON.parse(JSON.stringify(cur)), r = size ? next.result.sizes.find((z) => z.label === size).result : next.result;
       r.configs = r.configs.filter((x) => String(x.rank) !== String(rank));
       r.configs.forEach((x, i) => { x.rank = i + 1; });
       r.notes = [...(r.notes || []), `Đã xoá cấu hình ${name} (#${rank}) lúc ${fmtDate(new Date().toISOString())}${window.genbidEmail ? ` (${window.genbidEmail})` : ""}.`];
@@ -5232,8 +5376,12 @@ function histDocs() {
   return out;
 }
 // One row per bidder per lot, grouped by tax code.
+let histIdxSrc = [];
 function histIndex() {
-  if (histIdx) return histIdx;
+  // R332: chỉ mục đọc cả bidhist lẫn bidders (và tên gói ở feed): một trong ba đổi thì dựng lại.
+  const src = [state.bidhist, state.bidders, state.feed];
+  if (histIdx && src.every((x, i) => x === histIdxSrc[i])) return histIdx;
+  histIdxSrc = src;
   const by = new Map();
   for (const [key, d] of Object.entries(histDocs())) {
     const multi = (d.lots || []).length > 1;
@@ -5301,7 +5449,7 @@ function bdView(c) {
   const rows = c.rows.filter((r) => bdYear(r) === bdFilter.year);
   if (!rows.length) return null;
   const won = rows.filter((r) => r.b.won);
-  return { ...c, rows, n: rows.length, wins: won.length, decided: rows.filter((r) => r.d.final).length, wonValue: won.reduce((a, r) => a + (Number(r.b.winPrice ?? bdPrice(r.b)) || 0), 0), lastAt: rows.reduce((a, r) => (r.at > a ? r.at : a), "") };
+  return { ...c, rows, n: rows.length, tenders: new Set(rows.map((r) => r.key)).size, wins: won.length, decided: rows.filter((r) => r.d.final).length, wonValue: won.reduce((a, r) => a + (Number(r.b.winPrice ?? bdPrice(r.b)) || 0), 0), lastAt: rows.reduce((a, r) => (r.at > a ? r.at : a), "") };
 }
 function renderBdList() {
   const q = fold(bdFilter.q.trim()), key = BD_SORT[bdFilter.sort][1];
@@ -5352,14 +5500,15 @@ function partFind(kind, model) {
 // Every code written in the suppliers' tables (each cell, each word, each two words) → the first supplier with it.
 let partTab = { src: null, map: null };
 function partTables() {
-  if (partTab.src === state.supplier) return partTab.map;
+  // R336: supAll() bỏ NCC đã xoá mềm, nên khoá gồm cả supdeleted.
+  if (partTab.src === state.supplier && partTab.del === state.supdeleted) return partTab.map;
   const C = window.GenbidCatalog, map = Object.create(null);
   for (const s of supAll()) for (const t of s.specTables || []) for (const line of [t.title, ...(t.rows || [])]) for (const cell of String(line || "").split("|")) {
     const w = cell.trim().split(/\s+/);
     // FPT writes a rating after the engine: "NEF67TE8P.A263" is the NEF67TE8P a won goods row names.
     for (const x of [cell, ...w, ...w.map((y) => y.replace(/\.[A-Z]+\d+$/i, "")), ...w.slice(1).map((y, i) => w[i] + " " + y)]) { const k = C.keyOf(x.trim()); if (k.length >= 5 && k.length <= 24 && /\d/.test(k) && /[A-Z]/.test(k) && !map[k]) map[k] = s.id; }
   }
-  partTab = { src: state.supplier, map };
+  partTab = { src: state.supplier, del: state.supdeleted, map };
   return map;
 }
 function partStatusHtml(kind, model) {
@@ -5477,8 +5626,10 @@ function bpCrowdNote(t, doc) {
 // (config-bot.mjs rebidOf); tới khi có giá mới, nói rõ giá đang hiện là theo cấu hình trước thời điểm đó.
 function bpStaleHtml(key, wait) {
   const p = state.bidprice[key], m = state.configmatch[key];
-  if (!p?.at || !m?.at || p.at >= m.at) return "";
-  return h`<div class="note warn small">Giá tính theo cấu hình gợi ý cũ (trước ${fmtDate(m.at)}) — ${wait ? "đang tính lại" : "chưa tính lại"}.</div>`;
+  // R337: xoá / sửa cấu hình (editedAt) cũng làm giá cũ đi (Gợi ý giá đấu dùng động cơ của cấu hình #1).
+  const changed = [m?.at, m?.editedAt].filter(Boolean).sort().pop();
+  if (!p?.at || !changed || p.at >= changed) return "";
+  return h`<div class="note warn small">Giá tính theo cấu hình gợi ý cũ (trước ${fmtDate(changed)}${changed === m.editedAt && m.editedAt !== m.at ? ", lúc danh sách cấu hình được sửa" : ""}) — ${wait ? "đang tính lại" : "chưa tính lại"}.</div>`;
 }
 function bidSuggestBox(t) {
   const key = t._key, prev = state.bidprice[key];
@@ -5857,12 +6008,13 @@ document.addEventListener("change", (e) => {
     else if (v !== (state.manual[state.open]?.[pf] || "")) saveProject(state.open, { [pf]: v });
   }
   if (e.target.id === "pFiles" && state.open) { const list = [...e.target.files]; e.target.value = ""; addProjectFiles(state.open, list); }
+  if (e.target.dataset?.qsup && state.open && quoteRowLocked(quoteRows(state.open).find((r) => r.id === e.target.dataset.qsup))) { toast("Dòng đã có tệp hoặc giá, không đổi được nhà cung cấp."); renderDrawer(); return; }
   if (e.target.dataset?.qsup && state.open) { const k = state.open, id = e.target.dataset.qsup, v = e.target.value; saveQuote(k, quoteRows(k).map((r) => (r.id === id ? { ...r, supplierId: v } : r))); }
   if (e.target.id === "profitRowSel" && state.open) { profitRow[state.open] = e.target.value; renderDrawer(false); }
   if (e.target.dataset?.qfiles && state.open) { const list = [...e.target.files]; e.target.value = ""; addQuoteFiles(state.open, e.target.dataset.qfiles, list); }
   if (e.target.id === "dNote" && state.open) {
     const key = state.open, t = findTender(key), prev = state.tracked[key] || {};
-    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
+    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || histStage(key) || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
   }
 });
 // Dropping files on a project's upload box.

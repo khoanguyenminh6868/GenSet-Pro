@@ -172,3 +172,31 @@ test.describe("Sổ báo giá", () => {
     await expect(page.locator('#dtabs [data-dt="price"]')).toHaveAttribute("aria-selected", "true");
   });
 });
+
+// R319: mở "Sửa dòng giá" rồi Lưu không đổi gì thì công suất / số lượng thập phân giữ nguyên (12,5 không thành 125).
+test.describe("sửa dòng giá giữ số thập phân", () => {
+  test.use({ patch: { colls: { bidhist: onlyFakeHist(), quote: {
+    [RICH]: { rows: [{ id: "r1", supplierId: "tecgen-fujian", files: [], items: [{ ...ITEM, kva: 12.5, qty: 1.5, unitPrice: 1234.5 }] }], updatedAt: "2026-11-02T00:00:00.000Z" } } } } });
+
+  test("Lưu không sửa: kVA 12,5, số lượng 1,5, đơn giá 1.234,5 giữ nguyên", async ({ page }) => {
+    await openPrice(page);
+    await page.locator('[data-qitem="r1:i1"]').click();
+    await page.locator("#qiOk").click();
+    await expect.poll(async () => (await writesOf(page, "quote/" + RICH)).length).toBe(1);
+    const [w] = await writesOf(page, "quote/" + RICH);
+    expect(w.data.rows[0].items[0]).toMatchObject({ kva: 12.5, qty: 1.5, unitPrice: 1234.5 });
+  });
+});
+
+// R096: tệp báo giá chỉ tải qua đường dẫn của chính trang (fetchSiteFile), địa chỉ ngoài không được gửi đi.
+test.describe("mở tệp báo giá chỉ nhận đường dẫn của trang", () => {
+  test.use({ patch: { colls: { quote: { [RICH]: { rows: [{ id: "r1", supplierId: "tecgen-fujian", items: [],
+    files: [{ id: "f1", name: "bao-gia.docx", url: "https://ngoai.example/bao-gia.docx" }] }] } } } } });
+  test("địa chỉ ngoài: không gọi genbidFetch, báo địa chỉ không hợp lệ", async ({ page }) => {
+    await openPrice(page);
+    await page.evaluate(() => { window.__fetched = []; window.genbidFetch = async (u) => { window.__fetched.push(u); return new Blob(["x"]); }; });
+    await page.locator('[data-qopen="r1:0"]').click();
+    await expect(page.locator(".toast", { hasText: "địa chỉ tệp không hợp lệ" })).toBeVisible();
+    expect(await page.evaluate(() => window.__fetched)).toEqual([]);
+  });
+});

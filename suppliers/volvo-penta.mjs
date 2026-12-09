@@ -117,8 +117,12 @@ export function sharedOf(text) {
     const m = l.match(LEADER);
     if (!m) continue;
     const label = m[1].replace(/\s*\*\)/g, "").replace(/\s*\((in\.|in³|lb)\)\s*/g, " ").replace(/\s+/g, " ").replace(/\s+,/g, ",").trim();
-    if (!got[label]) got[label] = { value: m[2].replace(/,$/, ""), line: l.trim() };
+    const value = m[2].replace(/,$/, "");
+    if (!got[label]) got[label] = { value, line: l.trim() };
+    else if (got[label].value !== value) got[label].differs = true;
   }
+  // A label printed twice with two figures: which model each is for is not on the line, so neither is shared.
+  for (const k of Object.keys(got)) if (got[k].differs) delete got[k];
   const rows = [];
   const bore = Object.entries(got).find(([k]) => /^bore, mm$/i.test(k)), stroke = Object.entries(got).find(([k]) => /^stroke, mm$/i.test(k));
   if (bore && stroke) rows.push({ row: `| Bore × Stroke, mm | ${bore[1].value} × ${stroke[1].value}`, from: [bore[1].line, stroke[1].line] });
@@ -212,8 +216,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const today = new Date().toISOString().slice(0, 10);
   const dir = path.join(ROOT, "sources", ID);
   fs.mkdirSync(dir, { recursive: true });
-  // This script owns the volvo-penta pages 101–999 and 1001–1999: written again from scratch on each run.
-  for (const f of fs.readdirSync(dir)) { const n = parseInt(f, 10); if (/^\d+\.md$/.test(f) && n >= 101 && n < 2000) fs.rmSync(path.join(dir, f)); }
+  // The pages are kept in memory and written at the end: a download that fails leaves the old ones as they are.
+  const pages = new Map(), failed = [];
   const list = JSON.parse(await get(LIST));
   const urls = [...new Set((JSON.stringify(list).match(/\/industrial\/power-generation-engines\/power-generation-engine-range\/[a-z0-9-]+\//g) || []).map((u) => SITE + u))];
   console.log(`${list.totalCount} dòng máy trên ${RANGE}`);
@@ -227,7 +231,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const { header, rows } = pageLines(spec);
     Object.assign(page, pagePower(spec));
     const title = spec.downloadFilename || url;
-    fs.writeFileSync(path.join(dir, `${n}.md`), `URL: ${url}\nAccessed: ${today}\n\n# ${title}\n\n${[...header, ...rows].join("\n")}\n`, "utf8");
+    pages.set(`${n}.md`, `URL: ${url}\nAccessed: ${today}\n\n# ${title}\n\n${[...header, ...rows].join("\n")}\n`);
     out.push({ n, url, title, from: url, header, rows });
     console.log("+", n, title, spec.head.length, "model");
     n++;
@@ -242,17 +246,21 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       const buf = execFileSync("curl", ["-sSfL", "--max-time", "60", "-A", UA, url], { maxBuffer: 64 << 20 });
       if (buf.subarray(0, 5).toString("latin1") !== "%PDF-") throw new Error("not a PDF");
       text = layoutText(buf);
-    } catch (e) { console.log("x", url, e.message); continue; }
+    } catch (e) { console.log("x", url, e.message); failed.push(url); continue; }
     const tables = bulletinTables(text, page);
     if (!tables.length) { console.log("x", url, p.name, "không đọc được model nào"); continue; }
     const derived = tables.map((t) => `### ${t.model}\n\n${t.rows.map((r) => r.row).join("\n")}`).join("\n\n");
-    fs.writeFileSync(path.join(dir, `${n}.md`),
+    pages.set(`${n}.md`,
       `URL: ${url}\nAccessed: ${today}\n\n# ${p.name}\n\nTrang: ${p.page}\n\n${text.trim()}\n\n` +
-      `## Theo từng model\n\nCác dòng dưới đây do suppliers/volvo-penta.mjs viết lại từ các dòng của bản tin ở trên (mỗi số là số của dòng gốc; công suất chỉ ghi khi kWm, kWe, kVA trùng bảng Technical data của trang).\n\n${derived}\n`, "utf8");
+      `## Theo từng model\n\nCác dòng dưới đây do suppliers/volvo-penta.mjs viết lại từ các dòng của bản tin ở trên (mỗi số là số của dòng gốc; công suất chỉ ghi khi kWm, kWe, kVA trùng bảng Technical data của trang).\n\n${derived}\n`);
     for (const t of tables) out.push({ n, url, title: `Datasheet: ${t.model} — Volvo Penta product bulletin`, from: p.page, header: [], rows: t.rows.map((r) => r.row) });
     console.log("+", n, p.name, "→", tables.map((t) => `${t.model} (${t.rows.length})`).join(", "));
     n++;
   }
+  if (failed.length) { console.error(`${failed.length} bản tin không tải được: không ghi gì, giữ bản cũ.`); process.exit(1); }
+  // This script owns the volvo-penta pages 101–999 and 1001–1999.
+  for (const f of fs.readdirSync(dir)) { const n = parseInt(f, 10); if (/^\d+\.md$/.test(f) && n >= 101 && n < 2000) fs.rmSync(path.join(dir, f)); }
+  for (const [f, body] of pages) fs.writeFileSync(path.join(dir, f), body, "utf8");
   fs.mkdirSync(path.join(ROOT, "datasheets"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "datasheets", `${ID}.json`), JSON.stringify(out, null, 1) + "\n", "utf8");
   console.log(`${out.length} bảng → datasheets/${ID}.json; tiếp: node suppliers/merge-specs.mjs ${ID} && node suppliers/verify.mjs`);

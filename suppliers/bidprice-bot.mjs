@@ -57,8 +57,12 @@ const mk = (x) => (x ? [x.make || x.brand || "", x.model || ""].map((v) => norm(
 // Khoá so sánh: cấu hình hạng 1 (hãng + model động cơ, đầu phát) + nhóm xuất xứ động cơ + yêu cầu của gói (công suất, mức
 // liên tục/dự phòng, đồng bộ thương hiệu, chữ yêu cầu kỹ thuật code đọc) + cỡ máy (gói nhiều cỡ). Không gồm giá gói.
 export const RATING_V = 1;
-export const ratingSig = ({ first, group, K, rating, sync, cfgText, size }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), group: group || null,
-  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), size: size ? `${size.label}|${size.qty || 1}` : null });
+// R217 (Khoa chốt 09/12/2026): khoá cũng gồm bộ điều khiển của cấu hình hạng 1, và chữ phần kỹ thuật HSMT khi gói đã có Phân tích
+// (cfgText khi đó chỉ là chữ của Phân tích). Gói cũ có khoá đổi nên được xếp lại MỘT lần ở lần bấm Gợi ý giá kế tiếp.
+// Băm chữ phần kỹ thuật HSMT; lưu cùng mức đã xếp (ratings.hsmtH) để lượt sau đọc HSMT lỗi thoáng qua vẫn dùng lại được.
+export const hsmtHashOf = (text) => (text ? sha(norm(String(text))) : null);
+export const ratingSig = ({ first, group, K, rating, sync, cfgText, size, hsmtText, hsmtHash }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), controller: mk(first?.controller), group: group || null,
+  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), hsmt: hsmtHash ?? hsmtHashOf(hsmtText), size: size ? `${size.label}|${size.qty || 1}` : null });
 export const lotKey = (s) => `${s.key}|${s.lotNo || ""}`;
 export const lotHash = (s) => sha(BP.sampleText(s));
 export const rerateOn = (req) => process.env.GENBID_BIDPRICE_RERATE === "1" || req?.rerate === true || req?.basis?.rerate === true;
@@ -94,7 +98,9 @@ export async function prep(req, dir, hist, size = null, prev = null) {
     sync: (hsmt && BP.brandSyncOf(hsmt.text)) || BP.brandSyncOf(cfgText) };
   const docs = hist || Object.fromEntries((await allDocs("bidhist")).map((d) => [d.id, d.data]));
   const { total, tol, group, otherGroup, vnMade, list, prior } = BP.candidates(t, docs, K, P);
-  const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size });
+  // Đọc HSMT lỗi thoáng qua (hsmt null) khi gói đã có Phân tích: giữ phần HSMT của khoá cũ (ratings.hsmtH) để không xếp lại thừa.
+  const hsmtH = a?.technicalSpecs?.length ? (hsmt ? hsmtHashOf(technicalPart(hsmt.text)) : prev?.ratings?.hsmtH ?? null) : null;
+  const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size, hsmtHash: hsmtH });
   const plan = stickyPlan(list, prev?.ratings, sig, rerateOn(req));
   // Giá theo cấu hình (2026-11-10): cấu hình hạng 1 dùng giá của agent như cũ; cấu hình gần nhất có động cơ khác nhóm xuất
   // xứ được ba mức riêng từ gói cũ cùng nhóm, chọn bằng code (groupPrices), không vay gói nhóm khác.
@@ -127,7 +133,7 @@ export async function prep(req, dir, hist, size = null, prev = null) {
   // tắt (samples.json và kết quả y như trước, không có stats.calib).
   const fc = calibOn() ? BP.nbForecast({ notifyNo: key, investorName: t.investorName, location: b.location || "", field: b.field || "", bidCloseDate: b.bidCloseDate || "" }, docs) : null;
   fs.writeFileSync(path.join(dir, "samples.json"), JSON.stringify({ basis: { kva: K, price: P, capText: b.capText || "", rating: t.rating, group, ...(size ? { qty: size.qty } : {}) }, total, list, prior, byConfig, cutNotes, ...(fc ? { fc: { p: fc.p } } : {}),
-    sticky: { sig, kept: plan.kept, why: plan.why, ...(plan.reused ? { tender: prev.ratings.tender || null, notes: prev.ratings.notes || [] } : {}) } }), "utf8");
+    sticky: { sig, hsmtH, kept: plan.kept, why: plan.why, ...(plan.reused ? { tender: prev.ratings.tender || null, notes: prev.ratings.notes || [] } : {}) } }), "utf8");
   fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "bidprice-prompt.md"), "utf8"), "utf8");
   return { total, group, otherGroup, vnMade, candidates: list.length, fresh: plan.fresh.length, kept: Object.keys(plan.kept).length, keptKeys: Object.keys(plan.kept), why: plan.why, K, P, prior, byConfig, fc };
 }
@@ -188,7 +194,7 @@ export function check(dir) {
   const tender = { summary: String(rt?.summary || ""), points: (rt?.points || []).map(String).slice(0, 10) }, agentNotes = (rn || []).map(String).slice(0, 6);
   const nKept = Object.keys(kept).length;
   const result = { basis, total, tender, notes: [...agentNotes, ...cutNotes], samples, stats, ...(byConfig.length ? { byConfig } : {}),
-    ...(sticky ? { ratings: { sig: sticky.sig, tender, notes: agentNotes, items }, rated: { kept: nKept, fresh: list.length - nKept, ...(sticky.why ? { why: sticky.why } : {}) } } : {}) };
+    ...(sticky ? { ratings: { sig: sticky.sig, ...(sticky.hsmtH ? { hsmtH: sticky.hsmtH } : {}), tender, notes: agentNotes, items }, rated: { kept: nKept, fresh: list.length - nKept, ...(sticky.why ? { why: sticky.why } : {}) } } : {}) };
   fs.writeFileSync(path.join(dir, "result.checked.json"), JSON.stringify(result, null, 1));
   return { result, problems };
 }
@@ -253,6 +259,11 @@ async function sizesOfTender(key, req, cfg) {
   const own = (cfg?.result?.sizes || []).map((x) => ({ cap: x.cap, kva: x.kva, qty: x.qty, label: x.label, quote: x.quote, cfg: x.result || null }));
   return own.length > 1 ? own : (await sizesFor(key, req.bidName)).slice(0, MAX_SIZES);
 }
+// The package's levels add up every size, also one that shows the run before's result: said at the package too.
+export function staleNote(outs, summed) {
+  const old = outs.filter((o) => o.stopped).map((o) => `máy ${o.z.label}`);
+  return summed && old.length ? [`Mức giá cả gói có cộng kết quả lần trước của ${old.join(", ")} (lượt này bị dừng giữa chừng).`] : [];
+}
 async function attempt(req, dir, hist, prev = null) {
   const key = req.key || req.notifyNo, cfg = await doc("configmatch", key).catch(() => null), sizes = await sizesOfTender(key, req, cfg);
   if (sizes.length < 2) return attemptOne(req, dir, hist, null, req.key, prev && !prev.multi ? prev : null);
@@ -265,7 +276,7 @@ async function attempt(req, dir, hist, prev = null) {
     const size = { ...z, sizes, whole: P }, part = P ? Math.round((P * shares[i].share) / 1000) * 1000 : null;
     try {
       const out = await attemptOne({ ...req, basis: { ...b, kva: z.kva, price: part, capText: sizeText(z) } }, path.join(dir, String(i + 1)), docs, size, `${key}-${i + 1}`, prev?.multi ? prev.sizes?.find((x) => x.label === z.label)?.result || null : null);
-      outs.push({ z, sh: shares[i], result: out.result });
+      outs.push({ z, sh: shares[i], result: out.result, ...(out.stopped ? { stopped: true } : {}) });
       problems.push(...out.problems.map((x) => `máy ${z.label}: ${x}`));
     } catch (e) { outs.push({ z, sh: shares[i], error: e.message || String(e) }); }
   }
@@ -283,7 +294,8 @@ async function attempt(req, dir, hist, prev = null) {
   const result = {
     basis: { kva: null, price: P, capText: sizes.map(sizeText).join(" + ") }, multi: true, levels, ...(calibSum.length ? { calib: { levels: calibSum, ...BP.CALIB } } : {}),
     sizes: outs.map((o) => ({ cap: o.z.cap, kva: o.z.kva, qty: o.z.qty, label: o.z.label, quote: o.z.quote, share: o.sh.share, ...(o.result ? { result: o.result } : { error: o.error }) })),
-    notes: [`Gói có ${sizes.length} cỡ máy (${sizes.map(sizeText).join("; ")}): mỗi cỡ được so riêng với các gói đã có kết quả cùng cỡ. Giá gói chia cho từng cỡ theo số lượng x công suất^0,7 (máy công suất gấp đôi giá khoảng gấp 1,6)${sizes.some((z) => !z.qty) ? ", cỡ không ghi số lượng tính 1 máy" : ""}: ${outs.map((o) => `máy ${o.z.label} ${Math.round(100 * o.sh.share)}%`).join(", ")}.`],
+    notes: [`Gói có ${sizes.length} cỡ máy (${sizes.map(sizeText).join("; ")}): mỗi cỡ được so riêng với các gói đã có kết quả cùng cỡ. Giá gói chia cho từng cỡ theo số lượng x công suất^0,7 (máy công suất gấp đôi giá khoảng gấp 1,6)${sizes.some((z) => !z.qty) ? ", cỡ không ghi số lượng tính 1 máy" : ""}: ${outs.map((o) => `máy ${o.z.label} ${Math.round(100 * o.sh.share)}%`).join(", ")}.`,
+      ...staleNote(outs, levels.length)],
   };
   return { result, problems };
 }
@@ -311,7 +323,8 @@ export async function answer(req, hist) {
   };
   let history = [];
   try {
-    const prevDoc = await doc("bidprice", key).catch(() => null), prev = prevDoc?.result || null;
+    // Đọc lỗi thì dừng cả lượt (doc() trả rỗng khi chưa có bản ghi): coi lỗi là "chưa có" sẽ ghi đè mất lịch sử hậu kiểm.
+    const prevDoc = await doc("bidprice", key), prev = prevDoc?.result || null;
     history = historyOf(prevDoc);
     const { result, problems } = await attempt(req, dir, hist, prev);
     await done({ result, error: "" });
@@ -343,6 +356,9 @@ function printResult({ result, problems }) {
   if (problems.length) console.log("Chưa khớp:\n" + problems.join("\n"));
 }
 
+// `try` empties its folder first: only one that is new, empty or holds an earlier run (samples.json, or one per size).
+export const canClear = (dir) => !fs.existsSync(dir) || !fs.readdirSync(dir).length || ["samples.json", path.join("1", "samples.json")].some((f) => fs.existsSync(path.join(dir, f)));
+
 const cmd = process.argv[2];
 if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
   const req = { key: arg("key"), notifyNo: arg("key"), basis: { kva: arg("kva"), price: arg("price") } };
@@ -354,6 +370,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     const reqs = (await api("kind=bidprice")).filter((r) => r.basis && (!arg("key") || r.key === arg("key")));
     if (reqs.length) { const hist = Object.fromEntries((await allDocs("bidhist")).map((d) => [d.id, d.data])); for (const r of reqs) await answer(r, hist); }
   }
-  else if (cmd === "try") { if (process.argv.includes("--rerate")) req.rerate = true; const dir = arg("out") || path.join(os.tmpdir(), "genbid-bidprice-try", req.key), prevDoc = await doc("bidprice", req.key).catch(() => null); printResult(await attempt(req, dir, null, prevDoc?.result || null)); console.log(`Thư mục: ${dir}`); }
+  else if (cmd === "try") { if (process.argv.includes("--rerate")) req.rerate = true; const dir = arg("out") || path.join(os.tmpdir(), "genbid-bidprice-try", req.key); if (!canClear(dir)) { console.error(`${dir} đã có tệp khác: try xoá cả thư mục, chọn thư mục mới hoặc rỗng.`); process.exit(2); } const prevDoc = await doc("bidprice", req.key).catch(() => null); printResult(await attempt(req, dir, null, prevDoc?.result || null)); console.log(`Thư mục: ${dir}`); }
   else { console.error("usage: bidprice-bot.mjs prep --key K --out D [--kva N --price P] | check --dir D | try --key K [--kva N --price P] [--rerate]"); process.exit(2); }
 }

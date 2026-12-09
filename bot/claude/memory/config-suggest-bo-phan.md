@@ -5,14 +5,14 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-08T22:52:12.876Z
+  modified: 2026-12-09T08:12:54.818Z
 ---
 
 Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
 
 ## Đầu phát chọn theo datasheet hãng (Khoa 20/11, `nghiem-thu\dau-phat-hang-de-xuat.md`)
 - "miễn sao đạt yêu cầu của hsmt thì cứ gợi ý": không cần NCC ghi đầu phát cùng dòng tổ máy. NCC ghi đầu phát KHÔNG đạt → thay bằng đầu phát hãng đạt, ghi NCC chào gì và vì sao không đạt; NCC ghi mà hệ thống không có số → giữ, chỉ thay khi chứng minh không đạt.
-- Gợi ý 8 cấu hình (cờ GENBID_COMPOSED, Khoa 09/12): dòng NCC không ghi đầu phát → "thêm vào đầu phát nếu biết chính xác đầu phát đạt yêu cầu" (nguồn gắn đúng một đầu phát cho chính tổ máy / động cơ, check đạt; nhiều ứng viên hay chưa rõ → để trống, bản ghép lo; PR 3c). BĐK ghép: NCC bán chính động cơ chào → giữ; NCC khác của gói chỉ thắng khi không cao bậc hơn bộ thấp nhất đủ của tờ hãng, còn lại tờ hãng + ghi "NCC X chào" (Khoa 09/12 "làm như đề xuất", #1382).
+- Gợi ý 8 cấu hình (cờ GENBID_COMPOSED, Khoa 09/12): dòng NCC không ghi đầu phát → "chỉ cần BẤT CỨ đầu phát nào đáp ứng yêu cầu HSMT thì ghép vào" (Khoa 09/12 sau khi PR 3c đo 0 / 17 điền vì luật "biết chính xác" quá chặt: 16 ca không có nguồn cùng NCC). Không cần nguồn cùng NCC; đầu phát phải đạt yêu cầu đầu phát HSMT (do agent chấm, không điền sau check); ghi rõ là đầu phát ghép, NCC chưa ghi; không bịa. BĐK ghép: NCC bán chính động cơ chào → giữ; NCC khác của gói chỉ thắng khi không cao bậc hơn bộ thấp nhất đủ của tờ hãng, còn lại tờ hãng + ghi "NCC X chào" (Khoa 09/12 "làm như đề xuất", #1382).
 - So kVA ở cột chạy liên tục (Continuous, cấp H / 125 K / 40 °C, đúng tần số, 3 pha), không dùng Standby. Không phạt điểm cấu hình dùng đầu phát chọn theo datasheet hãng. Kết quả ghi rõ "đầu phát chọn theo datasheet hãng, NCC chưa chào" ([[khong-viet-au]]).
 - HSMT nêu đích danh hãng đầu phát: "Nếu không ghi tương đương thì chỉ chọn hãng đó"; có "tương đương" → hãng khác xếp sau. Nêu model kèm "hoặc tương đương" mà code chọn model khác đạt → check Model đạt.
 - Nơi sản xuất đầu phát: Leroy-Somer trên tờ nhà máy Phúc Châu, Stamford trên tờ stamford-avk-china = Trung Quốc (20/11). Stamford S4–S7 (NCC chào hoặc chọn theo hãng) ở gói đòi NƠI SẢN XUẤT → "chưa rõ, cần NCC xác nhận CO"; gói chỉ đòi thương hiệu vẫn đạt (Khoa 21/11).
@@ -41,6 +41,7 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 - KHÔNG đối xứng (Khoa 24/11 "ok loại"): gói 60 Hz thì dòng không tự ghi tần số mà động cơ chỉ có dòng 50 Hz vẫn LOẠI.
 - Mã Baudouin có "^" (ESP): gói đòi prime thì loại, gói dự phòng giữ; "áp cho mọi mã" có "^" (Khoa 23/11). Weichai E200 / E201 KHÔNG mã hoá thành quy ước tần số (24/11). NCC ghi tần số trái tờ hãng: giữ dòng, "cần xác nhận tần số", danh sách tường minh, chưa làm luật chung (23/11).
 - Một pha (Khoa 24/11): đọc "một pha" từ tiêu đề bảng của chính dòng; gói đòi ba pha thì loại, không ghi pha thì "cần xác nhận số pha"; không suy pha từ điện áp / công suất. Gói đòi một pha: loại dòng có căn cứ ba pha, còn lại "cần xác nhận". Đuôi "-1P" / tên trang "Single Phase" là căn cứ dự phòng khi dòng không có thông tin pha khác ("nếu không kiếm được thông tin ở đâu… thì cứ tính có"); ca cỡ máy lớn bất thường / tên trang tự mâu thuẫn thì nêu riêng cho Khoa.
+- Tờ đầu phát theo số pha (Khoa 09/12, #1387): tờ 3 pha không dùng cho tổ máy 1 pha và ngược lại. Tờ ghi CẢ HAI số pha (Leroy-Somer TAL / LSA in chung bản 3 pha + "dedicated single-phase"; genlitec, kwise) → đặc tính khung (cách điện, IP, overspeed, kích từ) dùng cho mọi tổ máy; công suất lấy đúng cột 3 ph. / 1 ph. theo tổ máy; THD ("between phases") và điều chỉnh áp chỉ dùng cho tổ máy 3 pha (tờ không ghi đề mục pha cũng coi là 3 pha); vreg phần "Dedicated single-phase" KHÔNG dùng cho tổ máy 1 pha (Khoa 09/12).
 - Đơn vị / tần số đọc theo tiêu đề của chính bảng con, không suy ngược đơn vị từ độ lớn số (23/11). Luật "prime = 0,8 × standby là đặt nhầm" không áp khi cả hai cột tự ghi đơn vị; mã đầu phát tiền tố hãng này dưới cột hãng khác → hãng "cần xác nhận"; dòng không có model tổ máy vẫn làm ứng viên (23/11).
 
 ## Nhiên liệu

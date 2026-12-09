@@ -48,15 +48,25 @@
     // dsHH: [hàng], dsDvlq: [dịch vụ liên quan]}]}, cùng một danh sách cho mọi phần: lấy mục của đúng phần này (lotNo) và
     // của nhà thầu trúng. Mục của danh sách là vỏ, không phải dòng hàng.
     const wraps = arr.filter((x) => x && Array.isArray(x.dsHH));
+    // Nhà thầu CÓ TÊN trong phần mà không trúng: hàng của họ không bao giờ là hàng trúng thầu.
+    const lost = new Set(contractorsOf(lot).map((c) => c.orgCode).filter((c) => c && !winners.includes(c)));
     if (wraps.length) {
       const mine = wraps.filter((x) => !x.lotNo || !lot.lotNo || x.lotNo === lot.lotNo);
       const won = mine.filter((x) => !winners.length || !x.contractorCode || winners.includes(x.contractorCode));
       for (const x of wraps) for (const k of Object.keys(x)) if (!WRAP_KNOWN.has(k) && filled(x[k])) note("shape", "dsHhKq." + k, x[k]);
-      arr.splice(0, arr.length, ...(won.length ? won : mine).flatMap((x) => x.dsHH));
+      // Không vỏ nào của nhà thầu trúng: giữ vỏ không nhận ra mã (liên danh có khi mang mã khác orgCode) và báo; vỏ của
+      // nhà thầu CÓ TÊN trong phần mà không trúng thì không bao giờ là hàng trúng thầu.
+      const unsure = won.length ? [] : mine.filter((x) => !lost.has(x.contractorCode));
+      if (!won.length && unsure.length) note("shape", "dsHhKq không có vỏ của nhà thầu trúng, lấy vỏ mã lạ", unsure.map((x) => x.contractorCode).join(","));
+      // Phần CÓ người trúng mà dsHhKq chỉ có vỏ của nhà thầu thua: hàng rỗng, báo để không mất dấu im lặng (soát #1397).
+      if (!won.length && !unsure.length && mine.length && winners.length) note("shape", "dsHhKq chỉ có vỏ của nhà thầu thua", mine.map((x) => x.contractorCode).join(",") + " / " + (lot.lotNo || ""));
+      arr.splice(0, arr.length, ...(won.length ? won : unsure).flatMap((x) => x.dsHH));
     }
     // Dòng mang lotNo của phần khác, hoặc contractorCode của nhà thầu không trúng phần này, không phải hàng của phần này
     // (trước 17/11/2026 phần đầu nhận hàng của mọi phần, các phần sau không có dòng nào).
-    let rows = arr.filter((x) => x && !x.formValue && !(x.lotNo && lot.lotNo && x.lotNo !== lot.lotNo) && !(x.lotNo && x.contractorCode && winners.length && !winners.includes(x.contractorCode)));
+    const base = arr.filter((x) => x && !x.formValue && !(x.lotNo && lot.lotNo && x.lotNo !== lot.lotNo));
+    let rows = base.filter((x) => !(x.lotNo && x.contractorCode && winners.length && !winners.includes(x.contractorCode)));
+    const oddTabs = []; // bảng formValue của mã lạ (liên danh mang mã thành viên): chỉ dùng khi không có bảng nào của nhà thầu trúng
     // Mẫu cũ lặp bảng của nhà thầu trúng cho mọi nhà thầu: chỉ lấy bảng của nhà thầu trúng. Cả danh sách bảng có khi lặp
     // hai lần (IB2200053768: bảng A, B rồi lại A, B): bảng y hệt của cùng một nhà thầu chỉ lấy một lần. Dòng y hệt
     // TRONG một bảng thì giữ (cùng một món cho nhiều nơi nhận, IB2200100465: Σ số lượng × đơn giá = đúng giá trúng).
@@ -69,12 +79,25 @@
       if (!lc?.Table && filled(x.formValue)) note("shape", "formValue không có lotContent.Table", Object.keys(x.formValue || {}).join(",") + " / " + Object.keys(lc || {}).join(","));
       for (const k of Object.keys(lc || {})) if (!LC_KNOWN.has(k) && filled(lc[k])) note("shape", "lotContent." + k, lc[k]);
       if (!winners.length || winners.includes(x.contractorCode)) rows.push(...(lc?.Table || []));
+      else if (!lost.has(x.contractorCode)) oddTabs.push(x);
+    }
+    // Liên danh mang mã khác orgCode ở dòng gắn contractorCode hoặc mẫu formValue (như vỏ dsHhKq): không lấy được dòng nào
+    // của nhà thầu trúng thì giữ dòng / bảng của mã không nhận ra (không phải của nhà thầu thua có tên) và báo (soát #1397).
+    if (winners.length && !rows.length) {
+      const odd = base.filter((x) => x.lotNo && x.contractorCode && !winners.includes(x.contractorCode) && !lost.has(x.contractorCode));
+      if (odd.length || oddTabs.length) {
+        note("shape", "dòng / bảng hàng mang mã lạ (liên danh), lấy", [...odd, ...oddTabs].map((x) => x.contractorCode).join(","));
+        rows.push(...odd, ...oddTabs.flatMap((x) => x.formValue?.lotContent?.Table || []));
+      }
     }
     // Trường lạ có giá trị (Khoa 2026-11-07: mẫu bảng mới thì ghi log để xử lý sau, không đoán).
     for (const r of rows) for (const [k, v] of Object.entries(r || {})) if (!USED.has(k) && !IGNORED.has(k) && filled(v)) note("field", k, v);
     // Chỉ báo khi trang có dòng hàng mà không lấy được (bảng trống / gói không có nhà thầu trúng thì không báo).
     const anyRows = arr.some((x) => x && !(x.lotNo && lot.lotNo && x.lotNo !== lot.lotNo) && (x.formValue ? (x.formValue.lotContent?.Table || []).length : Object.keys(x).length));
     if (anyRows && !rows.length) note("shape", "goodsList có dòng hàng nhưng không lấy được dòng nào", JSON.stringify(arr[0]));
+    // Phần có danh sách nhà thầu mà không ai trúng: bảng trên trang là hàng nhà thầu đã bị loại, không phải hàng trúng thầu
+    // (IB2300212910, IB2300213569: một nhà thầu, "Giá dự thầu vượt giá gói thầu"). Báo để thấy nếu cổng đổi cách ghi trúng.
+    if (!winners.length && contractorsOf(lot).length && rows.length) { note("shape", "phần không ai trúng, bỏ bảng hàng", rows.length + " dòng, " + (lot.lotNo || "")); return []; }
     // Mẫu bảng BD.CG.02.0192 (từ ~2024, Khoa 2026-11-07): Hãng sản xuất = manufacturer, "Cấu hình, tính năng kỹ thuật
     // cơ bản" = feature (= technique), số lượng qty, đơn vị uom, đơn giá bidPrice; dòng tiêu đề nhóm ghi 0 ở mọi ô.
     // Trước đây chỉ đọc description/quantity/unit/priceUnit và cắt 300 ký tự, nên mất cấu hình chi tiết (động cơ, đầu

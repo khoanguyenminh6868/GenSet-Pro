@@ -315,7 +315,7 @@ test("SB_URL được dùng đúng gốc (không chạm host khác)", async () =
   seedReqs();
   await get(await fresh("requests.js"), { kind: "all", beat: "0" });
   assert.ok(db.calls.every((c) => c.url.startsWith(SB + "/")));
-  assert.ok(db.calls.every((c) => c.headers.apikey === "service-role-key-for-tests" || c.headers.Authorization?.includes("service-role-key-for-tests")));
+  assert.ok(db.calls.every((c) => c.headers.apikey === "service-role-key-for-tests" && c.headers.Authorization === "Bearer service-role-key-for-tests"));
 });
 
 test("kind=specstd-meta (bot, Q1 bước 5): đọc spec_std meta:current bằng khoá dịch vụ; head=1 chỉ state / at / commit; chưa có → null", async () => {
@@ -371,4 +371,19 @@ test("kind=specstd full=1 (việc C bước 2, suppliers/std-ctl.mjs): CHỈ par
   assert.equal(r.jsonBody[0].key, "HGM4020T");
   r = await get(h, { kind: "specstd", part: "controller", fields: "protections" });
   assert.deepEqual(r.jsonBody[0].fields.protections[0], { value: "Low Oil Pressure", suppliers: 1, origin: "ctl-sheet" }, "không full: như cũ (bỏ raw / src / ids / maker)");
+});
+
+test("R021: sandbox đang bật mà không đọc được botstatus/sandbox thì PC nhường lượt (không nhận việc sandbox có thể đang làm)", async () => {
+  process.env.SANDBOX_WAKE = "1";
+  try {
+    db.put("analysisreq", "IB1", { requestedAt: "2026-11-13T01:00:00.000Z" });
+    db.override = (req) => (req.method === "GET" && req.u.pathname === "/rest/v1/docs" && req.u.search.includes("coll=eq.botstatus") && req.u.search.includes("id=eq.sandbox") ? new Response("x", { status: 503 }) : null);
+    const r = await get(await fresh("requests.js"), { kind: "all", beat: "0" });
+    assert.equal(r.statusCode, 200);
+    assert.equal(r.jsonBody.yieldTo, "sandbox");
+    assert.deepEqual(r.jsonBody.analysis, []);
+    db.override = null;
+    const r2 = await get(await fresh("requests.js"), { kind: "all", beat: "0" });
+    assert.equal(r2.jsonBody.yieldTo, undefined, "chưa có botstatus/sandbox (đọc được, trống) thì PC nhận việc như cũ");
+  } finally { delete process.env.SANDBOX_WAKE; }
 });

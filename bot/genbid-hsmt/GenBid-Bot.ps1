@@ -208,8 +208,12 @@ function Send-Unanswered($handedReqs, [string]$reason) {
     # Windows: powershell + -ExecutionPolicy Bypass như trước; Linux: pwsh. Xác định ngay tại đây (hàm được test nạp riêng).
     $ps = if (($env:GENBID_OS -eq 'linux' -or (-not $env:GENBID_OS -and $PSVersionTable.Platform -eq 'Unix'))) { 'pwsh' } else { 'powershell' }
     $pol = if ($ps -eq 'powershell') { @('-ExecutionPolicy', 'Bypass') } else { @() }
+    $global:LASTEXITCODE = 0
     & $ps -NoProfile @pol -File (Join-Path $PSScriptRoot 'Post-GenBidDocs.ps1') -Dir $dir | ForEach-Object { Log "  $_" }
+    $failed = $global:LASTEXITCODE
     Remove-Item -Recurse -Force $dir -ErrorAction SilentlyContinue
+    # Ném lỗi để nơi gọi biết yêu cầu CHƯA được trả lời và báo lại sau.
+    if ($failed) { throw "Post-GenBidDocs thoát mã $failed" }
 }
 
 # Đăng nhập /login của máy chỉ dùng khi không có .claude-bot-token: tệp đó là lựa chọn cho bot chạy tự động, còn
@@ -284,7 +288,8 @@ function Add-ApiSpend([double]$usd, [string]$src, [switch]$Exhausted, $start = $
     $rec = [ordered]@{ t = (Get-Date).ToUniversalTime().ToString('o'); usd = [math]::Round($usd, 4); src = $src }
     if ($start) { $rec.t0 = ([datetime]$start).ToUniversalTime().ToString('o') }
     if ($Exhausted) { $rec.exhausted = $true }
-    try { [IO.File]::AppendAllText($ApiSpendFile, (($rec | ConvertTo-Json -Compress) + "`n"), $Utf8) } catch {}
+    try { [IO.File]::AppendAllText($ApiSpendFile, (($rec | ConvertTo-Json -Compress) + "`n"), $Utf8) }
+    catch { Log "Không ghi được sổ chi API ($($rec.usd) USD, $src): $($_.Exception.Message)" }
 }
 function Set-ClaudeAuth {
     # Từng việc có thể đặt gói tháng (Cấu hình hệ thống): script Node đọc tệp này, cần token gói tháng khi chưa /login.
@@ -517,12 +522,21 @@ function Update-ApiSpendMeter([switch]$Final) {
     if ($Final) { $a += '--final' }
     try { Invoke-Node-File $m.Node $m.Js $a | ForEach-Object { Log "  $_" } } catch {}
 }
+function Stop-Tree([int]$id) {
+    # Cả cây: claude / PowerShell con của node vẫn chạy (và tính tiền) nếu chỉ tắt tiến trình đầu.
+    $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try {
+        if (Get-Command taskkill.exe -ErrorAction SilentlyContinue) { & taskkill.exe /T /F /PID $id 2>&1 | Out-Null }
+        else { foreach ($c in @(& pgrep -P $id 2>$null)) { Stop-Tree ([int]$c) } }
+    } catch {} finally { $ErrorActionPreference = $eap }
+    Stop-Process -Id $id -Force -ErrorAction SilentlyContinue
+}
 function Wait-Worker($p, [string]$out) {
     # Trong lúc worker chạy vẫn gửi nhịp tim mỗi lần quét, để web không báo máy Windows đang tắt.
     $deadline = (Get-Date).AddMinutes($RunTimeoutMinutes)
     while (-not $p.WaitForExit($PollSeconds * 1000)) {
         if ((Get-Date) -gt $deadline) {
-            Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+            Stop-Tree $p.Id
             Log "Lượt worker quá $RunTimeoutMinutes phút, đã dừng."
             return "Agent chạy quá $RunTimeoutMinutes phút nên đã dừng. Anh thử gửi lại yêu cầu."
         }
@@ -603,10 +617,21 @@ function Invoke-Job {
     $sigs = @($j.sigs)
     # Gán ngay: lượt ném lỗi giữa chừng vẫn có danh sách yêu cầu trong tóm tắt (Send-RunLog).
     $script:RunSigs = $sigs
-    $reqs = try { Get-Requests (Get-PendingRetry) } catch { Log "Không đọc được hàng chờ: $($_.Exception.Message)"; [ordered]@{} }
-    $mine = [ordered]@{}; foreach ($s in $sigs) { if ($reqs.Contains($s)) { $mine[$s] = $reqs[$s] } }
-    $code = 0
-    if ($Resume) {
+    $reqs = $null
+    try { $reqs = Get-Requests (Get-PendingRetry) } catch { Log "Không đọc được hàng chờ: $($_.Exception.Message)" }
+    $mine = [ordered]@{}; if ($reqs) { foreach ($s in $sigs) { if ($reqs.Contains($s)) { $mine[$s] = $reqs[$s] } } }
+    $code = 0; $reason = ''
+    # Lỗi ném ra giữa lượt không được bỏ qua bước báo web ở cuối, nếu không yêu cầu cứ "đang xử lý".
+    try {
+    if ($j.reason) {
+        # Lượt đã chạy xong từ trước, lần đó web không nhận được câu trả lời: chỉ báo lại.
+        $reason = [string]$j.reason
+        # Máy tắt lâu rồi bật lại: yêu cầu còn chờ có thể đang được máy khác làm, không chèn câu lỗi cũ.
+        if ($j.firstAt -and ((Get-Date) - [datetime]$j.firstAt).TotalHours -ge 3) {
+            Log "Câu trả lời chưa gửi được đã quá 3 giờ, bỏ ($($sigs -join ', '))."
+            $reason = ''; $mine = [ordered]@{}
+        }
+    } elseif ($Resume) {
         $reason = 'Lượt chạy bị dừng giữa chừng. Anh thử gửi lại yêu cầu.'
         if (Test-Path $RunFile) {
             $r = [IO.File]::ReadAllText($RunFile, $Utf8) | ConvertFrom-Json
@@ -631,7 +656,20 @@ function Invoke-Job {
             'config' { $code = @(Invoke-Config)[-1]; $reason = '' }
         }
     }
-    if ($mine.Count) { try { Send-Unanswered $mine $reason } catch { Log "Không báo được lỗi về web: $($_.Exception.Message)" } }
+    } catch {
+        Log "Lượt con lỗi: $($_.Exception.Message)"
+        $code = 1
+        # Câu lỗi hiện trên web: cắt ngắn, chi tiết đã có trong log máy.
+        $msg = "$($_.Exception.Message)"; if ($msg.Length -gt 200) { $msg = $msg.Substring(0, 200) + '...' }
+        if ($j.lane -ne 'config') { $reason = "Lượt chạy bị lỗi: $msg. Anh thử gửi lại yêu cầu." }
+    }
+    try {
+        if ($null -eq $reqs -and $reason) { $reqs = Get-Requests (Get-PendingRetry); foreach ($s in $sigs) { if ($reqs.Contains($s)) { $mine[$s] = $reqs[$s] } } }
+        if ($mine.Count) { Send-Unanswered $mine $reason }
+    } catch {
+        Log "Không báo được lỗi về web: $($_.Exception.Message)"
+        $script:Unreported = [string]$reason
+    }
     $script:RunReason = [string]$reason
     return [int]$code
 }
@@ -673,15 +711,23 @@ function Send-RunLog([string]$lane, [string[]]$sigs, [int]$code, [string]$text) 
 
 if ($Job) {
     $code = 0
-    $script:RunSummary = @(); $script:RunSigs = @(); $script:RunReason = ''
+    $script:RunSummary = @(); $script:RunSigs = @(); $script:RunReason = ''; $script:Unreported = ''
+    $old = try { [IO.File]::ReadAllText($Job, $Utf8) | ConvertFrom-Json } catch { $null }
     try { $code = @(Invoke-Job)[-1] } catch { Log "Lượt con lỗi: $($_.Exception.Message)"; $script:RunReason = "Lượt con lỗi: $($_.Exception.Message)" }
     finally {
         try {
             $text = (@($script:RunSummary | Select-Object -Last 3) -join ' | ')
             if (-not $text) { $text = $script:RunReason }
-            Send-RunLog ([string]$script:Lane) @($script:RunSigs) ([int]$code) $text
+            if (-not $old.reason) { Send-RunLog ([string]$script:Lane) @($script:RunSigs) ([int]$code) $text }
         } catch { Log "Không ghi được tóm tắt lượt: $($_.Exception.Message)" }
-        Remove-Item $Job, $RunFile -Force -ErrorAction SilentlyContinue
+        # Chưa báo được web: giữ tệp lượt kèm câu trả lời, vòng quét báo lại sau 5 phút (tối đa 36 lần và 3 giờ từ lần đầu).
+        $tries = [int]$old.tries + 1
+        $first = if ($old.firstAt) { [datetime]$old.firstAt } else { Get-Date }
+        if ($script:Unreported -and $old -and $tries -le 36) {
+            $keep = [ordered]@{ lane = $old.lane; sigs = @($old.sigs); reason = $script:Unreported; tries = $tries; firstAt = $first.ToString('o'); notBefore = (Get-Date).AddMinutes(5).ToString('o') }
+            [IO.File]::WriteAllText($Job, ($keep | ConvertTo-Json), $Utf8)
+            Remove-Item $RunFile -Force -ErrorAction SilentlyContinue
+        } else { Remove-Item $Job, $RunFile -Force -ErrorAction SilentlyContinue }
     }
     exit [int]$code
 }
@@ -718,6 +764,8 @@ $warned = @{}
 # Tệp lượt -> tiến trình con do vòng quét này khởi động (đọc được mã thoát).
 $procs = @{}
 $script:ConfigWait = [datetime]::MinValue
+# Chữ ký chưa trả lời được "đang tạm dừng" (web lỗi): số lần và giờ thử lại. Tạm dừng có thể kéo nhiều ngày nên phải giãn.
+$script:PauseRetry = @{}
 
 # Khởi động một lượt con (chính script này với -Job), không chờ nó.
 function Start-Lane([string]$lane, [string[]]$sigs, [hashtable]$extra = @{}, [string]$file, [switch]$Resume) {
@@ -759,7 +807,8 @@ function Get-Lanes {
         if ($procs.Contains($f.FullName)) { $busy[$j.lane] += 1; continue }
         $q = if ($j.pid) { Get-Process -Id $j.pid -ErrorAction SilentlyContinue }
         if ($q -and $q.StartTime.ToString('o') -eq $j.started) { $busy[$j.lane] += 1; continue }
-        $extra = @{}; if ($j.slot) { $extra.slot = $j.slot }
+        if ($j.notBefore -and (Get-Date) -lt [datetime]$j.notBefore) { continue }   # chờ báo lại web
+        $extra = @{}; foreach ($k in 'slot', 'reason', 'tries', 'firstAt') { if ($j.$k) { $extra[$k] = $j.$k } }
         Start-Lane $j.lane @($j.sigs) $extra $f.FullName -Resume
         $busy[$j.lane] += 1
     }
@@ -795,15 +844,21 @@ try {
                 $handed = @{}; $state.PSObject.Properties | ForEach-Object { $handed[$_.Name] = $_.Value }
                 # Chỉ giữ chữ ký còn đang chờ, để tệp trạng thái không phình ra.
                 foreach ($k in @($handed.Keys)) { if ($sigs -notcontains $k) { $handed.Remove($k) } }
+                # Hết tạm dừng: yêu cầu chưa trả lời được web (đủ 36 lần) được giao lượt như yêu cầu mới.
+                if ((Get-Date) -ge $script:PauseUntil) {
+                    foreach ($k in @($handed.Keys)) { if ($handed[$k].unanswered) { $handed.Remove($k); $script:PauseRetry.Remove($k) } }
+                }
                 # Mỗi yêu cầu chỉ giao cho một lượt một lần; lượt nào không trả lời được thì báo lỗi về web.
-                $due = @($sigs | Where-Object { -not $handed[$_] })
+                # Chữ ký đang chờ trả lời lại (PauseRetry) chưa tới giờ thì chưa tính.
+                $free = { param($s) -not $handed[$s] -and -not ($script:PauseRetry[$s] -and (Get-Date) -lt $script:PauseRetry[$s].at) }
+                $due = @($sigs | Where-Object { & $free $_ })
                 # Yêu cầu bấm gần nhau (vd. Dịch rồi HSDT) đi chung một lượt: chờ thêm vài giây rồi đọc lại hàng chờ.
                 if ($due.Count -and $GatherSeconds -gt 0) {
                     Start-Sleep -Seconds $GatherSeconds
                     $pend = Get-Pending -Running:([bool]$busy.Count)
                     $reqs = Get-Requests $pend
                     $sigs = @($reqs.Keys)
-                    $due = @($sigs | Where-Object { -not $handed[$_] })
+                    $due = @($sigs | Where-Object { & $free $_ })
                 }
                 $now = Get-Date
                 $hand = { param($list) foreach ($s in $list) { $handed[$s] = [pscustomobject]@{ last = $now.ToString('o') } } }
@@ -846,7 +901,16 @@ try {
                     if ($now -lt $script:PauseUntil) {
                         # Đang tạm dừng vì hết hạn mức: trả lời ngay bằng lý do, không gọi Claude.
                         $dueReqs = [ordered]@{}; foreach ($s in $ai) { $dueReqs[$s] = $reqs[$s] }
-                        try { Send-Unanswered $dueReqs $script:PauseReason } catch { Log "Không báo được lỗi về web: $($_.Exception.Message)" }
+                        try { Send-Unanswered $dueReqs $script:PauseReason }
+                        catch {
+                            Log "Không báo được lỗi về web: $($_.Exception.Message)"
+                            # Trả lời lại sau 5 phút, tối đa 36 lần; quá thì thôi trả lời tới khi hết tạm dừng (dấu unanswered).
+                            foreach ($s in $ai) {
+                                $n = [int]$script:PauseRetry[$s].n + 1
+                                $script:PauseRetry[$s] = @{ n = $n; at = $now.AddMinutes(5) }
+                                if ($n -lt 36) { $handed.Remove($s) } else { $handed[$s] | Add-Member -NotePropertyName unanswered -NotePropertyValue $true }
+                            }
+                        }
                     } else { Start-Lane 'ai' $ai }
                 }
 

@@ -41,6 +41,10 @@ test("absurd: số đúng mà checkSpec chặn thì được nới (cao thế 10
   assert.equal(absurdOf({ key: "weight", label: "Weight", value: "1200" }, { power: null }), null);
   // Danh sách điện áp: một mức chuẩn là đạt.
   assert.equal(absurdOf({ key: "voltage", label: "Voltage [V]", value: "220,230,240,110/220" }, { power: null }), true);
+  // R159: a bare comma list is a list, a thousands comma stays one number.
+  assert.equal(absurdOf({ key: "voltage", label: "Voltage [V]", value: "220,230,240" }, { power: null }), true);
+  assert.equal(absurdOf({ key: "speed", label: "Speed (rpm)", value: "1,500" }, { power: null }), true);
+  assert.equal(absurdOf({ key: "voltage", label: "Voltage [V]", value: "13,800" }, { power: null }), true);
   // Dòng điện vô lý thật: jiangchai-xuzhou n107 "7200" A cho tổ 400 kW.
   assert.equal(absurdOf({ key: "current", label: "电流（A）", value: "7200" }, { power: { prime: { kW: 400 }, standby: { kW: 450 } } }), false);
 });
