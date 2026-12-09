@@ -1307,16 +1307,6 @@
       "file": "sources/perkins/1050.md"
     },
     {
-      "n": 1051,
-      "url": "https://allight.com/wp-content/uploads/2020/03/4008TAG-Electropak.pdf",
-      "accessedAt": "2026-12-08",
-      "tier": "A",
-      "quote": [
-        "| 4000 Series 4008TAG Diesel | Engine"
-      ],
-      "file": "sources/perkins/1051.md"
-    },
-    {
       "n": 1052,
       "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10378959",
       "accessedAt": "2026-12-08",
@@ -1485,6 +1475,16 @@
         "| 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK"
       ],
       "file": "sources/perkins/1069.md"
+    },
+    {
+      "n": 7001,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141119-13435-32185",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "0.5         402J-05G                       EU Stage V                                    -                        4     4                       3           4               3                                    4  -"
+      ],
+      "file": "sources/perkins/7001.md"
     }
   ],
   "confidence": "high",
@@ -3818,24 +3818,6 @@
       ]
     },
     {
-      "n": 1051,
-      "title": "Datasheet: 4000 Series 4008TAG Diesel Engine",
-      "header": [],
-      "rows": [
-        "| 4000 Series 4008TAG Diesel | Engine",
-        "| Bore and stroke | 160 x 190 mm | 6.3 x 7.5 in",
-        "| Displacement | 30.561 litres | 1865 in3",
-        "| Aspiration | Turbocharged and air to air charge cooled",
-        "| Cycle | 4 stroke",
-        "| Compression ratio | 13.6:1",
-        "| Total lubricating capacity | 153 litres | 40.4 US gal",
-        "| Cooling system | Water-cooled",
-        "| Total coolant capacity | 48 litres | 12.7 US gal",
-        "| Weight | (dry) | 3120 kg | 6878 lb | 3730 kg | 8223 lb",
-        "| consumption | at | 1500"
-      ]
-    },
-    {
       "n": 1052,
       "title": "Datasheet: 2500 Series 2506A-E15TAG4",
       "header": [],
@@ -3865,7 +3847,8 @@
         "| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)",
         "| Cooling system | Liquid",
         "| Total coolant capacity, litres (US gal) | 38 (10.0)",
-        "| Dry weight, kg (lb) | 1196 (2637)"
+        "| Dry weight, kg (lb) | 1196 (2637)",
+        "| Displacement, litres (in3) | 9.3 (567.5)"
       ]
     },
     {
@@ -3881,7 +3864,8 @@
         "| Total lubricating oil capacity, litres (US | gal) | 26-30 (6.9-7.9)",
         "| Cooling system | Liquid",
         "| Total coolant capacity, litres (US gal) | 38 (10.0)",
-        "| Dry weight, kg (lb) | 1196 (2637)"
+        "| Dry weight, kg (lb) | 1196 (2637)",
+        "| Displacement, litres (in3) | 9.3 (567.5)"
       ]
     },
     {
@@ -3986,7 +3970,8 @@
         "| Total lubricating oil capacity, litres (US | gal) | 153 (40)",
         "| Total coolant capacity, litres (US gal) | 140 (37)",
         "| 5008A-E30TAG2 | 1500",
-        "| v Dry weight, kg | 5008A-E30TAG"
+        "| v Dry weight, kg | 5008A-E30TAG",
+        "| Displacement, litres (in3) | 30.56 (1864.89)"
       ]
     },
     {
@@ -3999,7 +3984,8 @@
         "| Compression ratio | 13.8:1",
         "| Total lubricating oil capacity, litres (US | gal) | 113.4 (30)",
         "| Total coolant capacity, litres (US gal) | 120 (31.7)",
-        "| v Dry weight, kg | 5006A-E23TAG"
+        "| v Dry weight, kg | 5006A-E23TAG",
+        "| Displacement, litres (in3) | 22.921 (1398.73)"
       ]
     },
     {
@@ -4037,7 +4023,8 @@
         "| Cooling system | Liquid",
         "| Total coolant capacity, litres (US gal) | 15.7 (4.1)",
         "| 904J-E36TAG3 | Standby | 61 (82) | 58(78) | 66 | 53",
-        "| Dry weight, kg (lb) | 511 (1127)"
+        "| Dry weight, kg (lb) | 511 (1127)",
+        "| Displacement, litres (in3) | 3.6 (219.7)"
       ]
     },
     {
@@ -4056,7 +4043,8 @@
         "| 5012AC-E46TAG2 | 1500",
         "| 5012AC-E46TAG3 | 1500",
         "| 5012AC-E46TAG4 | 1500",
-        "| Dry weight, kg | (lb) | 5860 (12919)"
+        "| Dry weight, kg | (lb) | 5860 (12919)",
+        "| Displacement, litres (in3) | 45.84 (2797.3)"
       ]
     },
     {

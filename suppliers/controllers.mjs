@@ -50,8 +50,15 @@ export function controllersOf(pages) {
     .sort((a, b) => a.brand.localeCompare(b.brand) || !a.model - !b.model || String(a.model).localeCompare(String(b.model)));
 }
 
-// Same-site pages that name a controller model, saved as sources/<id>/3001.md… (kept from an earlier crawl when this one
-// finds none, so a site that is down never wipes them).
+// Same-site pages that name a controller model, saved as sources/<id>/3001.md…. A page of an earlier crawl that this one
+// does not reach stays, so a site that is down (in whole or in part) never wipes them.
+const isCrawled = (s) => s.n >= 3001 && s.n < 4000;
+// The pages of this crawl → their numbers: a page saved before keeps its number, a new one takes the next free one.
+export function numberPages(sources, found) {
+  const bare = (u) => u.replace(/\/$/, ""), old = (sources || []).filter(isCrawled);
+  let next = Math.max(3000, ...old.map((s) => s.n)) + 1;
+  return found.map((p) => { const s = old.find((x) => bare(x.url) === bare(p.url)); return { ...p, n: s ? s.n : next++, isNew: !s }; }).filter((p) => p.n < 4000);
+}
 const LINKY = /(product|generator|genset|diesel|series|kva|kw|detail|silent|open|container|power|产品|机组)/i;
 // A record with otherWebsites: each site in turn, each with its own page budget.
 async function crawl(rec) {
@@ -64,14 +71,15 @@ async function crawlSite(rec, site) {
   if (!host) return [];
   const own = (rec.sources || []).filter((s) => hostOf(s.url) === host);
   const queue = [...new Set([site, ...own.filter((s) => s.n >= 101 && s.n < 1000).map((s) => s.url)])], seen = new Set(), pages = [];
+  const bare = (u) => u.replace(/\/$/, ""), saved = new Set(own.filter(isCrawled).map((s) => bare(s.url)));
   let fetched = 0;
-  while (queue.length && fetched < MAX && pages.length < 6) {
+  while (queue.length && fetched < MAX && pages.filter((p) => !saved.has(bare(p.url))).length < 6) {
     const u = queue.shift().replace(/\/$/, "");
     if (seen.has(u)) continue; seen.add(u);
     let page; try { page = await get(u); fetched++; } catch { continue; }
     const text = htmlToText(page.html);
     const hits = text.split("\n").flatMap((l) => CAT.controllersIn(l)).filter((c) => c.model);
-    if (hits.length && !own.some((s) => s.url.replace(/\/$/, "") === page.url.replace(/\/$/, "")))
+    if (hits.length && !own.some((s) => !isCrawled(s) && bare(s.url) === bare(page.url)))
       pages.push({ url: page.url, body: `URL: ${page.url}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n\n${text}\n` });
     for (const l of linksOf(page.html, page.url, host)) if (!seen.has(l.replace(/\/$/, "")) && LINKY.test(l)) queue.push(l.replace(/#0kva$/, ""));
   }
@@ -86,15 +94,14 @@ async function one(file) {
     const found = await crawl(rec);
     if (found.length && !DRY) {
       const tierOf = (u) => (rec.sources || []).find((s) => hostOf(s.url) === hostOf(u))?.tier || "C";
-      rec.sources = (rec.sources || []).filter((s) => !(s.n >= 3001 && s.n < 4000));
-      for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^3\d{3}\.md$/.test(f)) fs.rmSync(path.join(dir, f));
+      rec.sources ||= [];
       fs.mkdirSync(dir, { recursive: true });
-      found.forEach((p, i) => {
-        const n = 3001 + i, rel = `sources/${rec.id}/${n}.md`;
+      for (const p of numberPages(rec.sources, found)) {
+        const n = p.n, rel = `sources/${rec.id}/${n}.md`, accessedAt = new Date().toISOString().slice(0, 10);
         fs.writeFileSync(path.join(ROOT, rel), p.body, "utf8");
-        rec.sources.push({ n, url: p.url, accessedAt: new Date().toISOString().slice(0, 10), tier: tierOf(p.url), quote: [], file: rel });
-      });
-      added = found.length;
+        if (p.isNew) { rec.sources.push({ n, url: p.url, accessedAt, tier: tierOf(p.url), quote: [], file: rel }); added++; }
+        else rec.sources.find((s) => s.n === n).accessedAt = accessedAt;
+      }
     }
   }
   const pages = (rec.sources || []).map((s) => ({ n: s.n, file: path.join(ROOT, s.file || "") })).filter((p) => p.file && fs.existsSync(p.file))
@@ -118,7 +125,7 @@ async function one(file) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const files = fs.readdirSync(path.join(ROOT, "cn")).filter((f) => f.endsWith(".json") && (!ids.length || ids.includes(f.slice(0, -5)))).map((f) => path.join(ROOT, "cn", f));
   let next = 0;
-  const work = async () => { while (next < files.length) { const f = files[next++]; try { console.log(await one(f)); } catch (e) { console.log(`${path.basename(f, ".json")}: lỗi ${e.message}`); } } };
+  const work = async () => { while (next < files.length) { const f = files[next++]; try { console.log(await one(f)); } catch (e) { console.log(`${path.basename(f, ".json")}: lỗi ${e.message}`); process.exitCode = 1; } } };
   await Promise.all(Array.from({ length: CRAWL ? 6 : 1 }, work));
   await closeBrowser();
 }

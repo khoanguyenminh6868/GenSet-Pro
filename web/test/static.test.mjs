@@ -128,3 +128,64 @@ test("nhãn 'Công suất chưa xác nhận': chỉ hiển thị, nằm trong ti
   assert.match(APP, /\$\{raw\(cfgPowerChip\(c\)\)\}/);
   assert.doesNotMatch(APP, /cfgPowerUnclear\([^)]*\)[^\n]*\.sort|sort\([^\n]*cfgPowerUnclear/);
 });
+
+// R323: hẹn giờ lưu bản sửa (YCKT tiếng Anh, HSDT tham khảo) theo TỪNG gói: sửa gói B trong 800 ms sau gói A không huỷ lượt lưu của A.
+test("lưu bản sửa của gói A không bị huỷ khi sửa gói B ngay sau", () => {
+  const decl = APP.split("\n").filter((l) => /^(?:let|const) (?:trSaveTimer|hsSaveTimer)\w* = /.test(l)).join("\n");
+  const timers = new Map(); let seq = 0;
+  const writes = [];
+  const ctx = {
+    $: () => ({ textContent: "" }), trCache: {},
+    state: { hsdt: { A: { result: { title: "a" } }, B: { result: { title: "b" } } } },
+    dbSet: async (p) => { writes.push(p); return true; },
+    setTimeout: (f) => { timers.set(++seq, f); return seq; },
+    clearTimeout: (id) => { timers.delete(id); },
+  };
+  vm.runInNewContext(decl + "\n" + fnBody("saveTrEdit") + "\n" + fnBody("saveHsEdit") + "\n" + fnBody("savedNote") + "\nthis.saveTrEdit = saveTrEdit; this.saveHsEdit = saveHsEdit;", Object.assign(ctx, { toast: () => {}, findTender: () => null }));
+  ctx.saveTrEdit("A", "x"); ctx.saveTrEdit("B", "y");
+  ctx.saveHsEdit("A", "title", "a2"); ctx.saveHsEdit("B", "title", "b2");
+  for (const f of timers.values()) f();
+  assert.deepEqual(writes.sort(), ["hsdt/A", "hsdt/B", "translation/A_edit", "translation/B_edit"]);
+});
+
+// Soát #1412 N1: lượt lưu của gói A xong khi đang mở gói B không ghi "Đã lưu" / "Chưa lưu được" lên màn B; lỗi của A báo bằng toast.
+test("dòng trạng thái lưu chỉ ghi lên màn của chính gói đó", async () => {
+  const el = { textContent: "" }, toasts = [];
+  const ctx = { $: () => el, state: { open: "B" }, toast: (m) => toasts.push(m), findTender: (k) => ({ notifyNo: "TBMT-" + k }) };
+  vm.runInNewContext(fnBody("savedNote") + "\nthis.savedNote = savedNote;", ctx);
+  ctx.savedNote("#trSaved", "A", true);
+  assert.equal(el.textContent, "");
+  ctx.savedNote("#hsSaved", "A", false);
+  assert.equal(el.textContent, "");
+  assert.deepEqual(toasts, ["Chưa lưu được chỉnh sửa của gói TBMT-A."]);
+  ctx.state.open = "A";
+  ctx.savedNote("#trSaved", "A", true);
+  assert.equal(el.textContent, "Đã lưu chỉnh sửa.");
+});
+
+// Soát #1408 N1: ghi "đã đối chiếu" thất bại mà trong lúc chờ đã có bản compare mới về thì không đè bản mới bằng bản cũ.
+test("đánh dấu đã đối chiếu lỗi không đè bản compare mới về trong lúc chờ", async () => {
+  const cur = { result: {}, at: "1" }, newer = { result: {}, at: "2" };
+  const ctx = { state: { compare: { K: cur } }, refreshSubmitBtn: () => {}, toast: () => {} };
+  ctx.dbSet = async () => { ctx.state.compare = { ...ctx.state.compare, K: newer }; return false; };
+  const at = APP.search(/^async function acceptCompare\(/m), end = APP.indexOf("\n}\n", at);
+  assert.ok(at >= 0, "không thấy async function acceptCompare");
+  vm.runInNewContext(APP.slice(at, end + 2) + "\nthis.acceptCompare = acceptCompare;", ctx);
+  await ctx.acceptCompare("K");
+  assert.equal(ctx.state.compare.K, newer);
+  ctx.dbSet = async () => false;
+  ctx.state.compare = { K: cur };
+  await ctx.acceptCompare("K");
+  assert.equal(ctx.state.compare.K, cur);
+});
+
+// R313: helper h`` chỉ chèn nguyên văn HTML do raw() tạo ra; object đến từ dữ liệu (JSON có khoá __html) phải được escape.
+test("h`` không tin object { __html } đến từ dữ liệu, chỉ tin raw()", () => {
+  const lines = APP.split("\n").filter((l) => /^const (RAW_HTML|esc|h|raw) = /.test(l));
+  const ctx = {};
+  vm.runInNewContext(lines.join("\n") + "\nthis.h = h; this.raw = raw;", ctx);
+  const evil = JSON.parse("{\"__html\":\"<img src=x onerror=alert(1)>\"}");
+  assert.doesNotMatch(ctx.h`<p>${evil}</p>`, /<img/);
+  assert.equal(ctx.h`<p>${ctx.raw("<b>ok</b>")}</p>`, "<p><b>ok</b></p>");
+  assert.equal(ctx.h`<p>${"<i>"}</p>`, "<p>&lt;i&gt;</p>");
+});

@@ -12,6 +12,8 @@ import { tinyPdf } from "./fixtures/files.mjs";
 const KEY = "IB2600586587"; // RICH
 const PROJ = "DA-2026-11-04-01"; // dự án của dữ liệu mẫu
 const AT = "2026-11-10T02:00:00.000Z";
+// Lần ghi đoạn chữ đầu của gói: id cũ <key>_0 hoặc bộ mới <key>_<textSet>_0 (R321); bỏ lần xoá bộ cũ (không có data).
+const textWrites = async (page, key) => (await writesOf(page, `hsmttext/${key}_`)).filter((w) => w.data && (w.path === `hsmttext/${key}_0` || new RegExp(`^hsmttext/${key}_t[0-9a-z]+_0$`).test(w.path)));
 // Thông báo MỚI NHẤT (.last()). Mỗi thông báo là một thẻ .toast riêng, sống 2,6 giây, thẻ mới nằm sau thẻ cũ. Với .first(), khi
 // hai thông báo nối nhau trong vòng 2,6 giây (ca "Bỏ tệp tải tay": "Đã tải lên 2 tệp" rồi "Đã bỏ tệp" sau ~250 ms trên CI) thì
 // .first() là thẻ CŨ cho tới khi nó tự xoá; thẻ mới chỉ là .first() trong đúng khoảng cách giữa hai thông báo, và lần thử lại
@@ -177,6 +179,19 @@ test.describe("tệp báo giá NCC", () => {
     expect(w.data.rows[0].files.map((f) => f.id)).toEqual(["f-pdf"]);
     expect(w.data.memo).toBe("giữ");
   });
+
+  // R318: không lưu được danh sách thì không xoá tệp trên máy chủ, danh sách trên màn hình về như cũ.
+  test.describe("DB không ghi được", () => {
+    test.use({ patch: { colls: { quote: QUOTE }, failSet: ["quote"] } });
+    test("xoá tệp: không gọi /api/quote delete, báo chưa lưu được, tệp còn trong danh sách", async ({ page }) => {
+      await openQuote(page, {});
+      await page.locator('[data-qdel="r1:1"]').click();
+      await page.locator("#qDelOk").click();
+      await expect(toast(page)).toContainText("Chưa lưu được");
+      expect((await net(page)).quote).toEqual([]);
+      await expect(page.locator("#dbody .docrow")).toHaveCount(2);
+    });
+  });
 });
 
 // ---------- Bỏ tệp do bot tải (Khoa 24/11/2026: bỏ được từng tệp, không chỉ tệp tải tay) ----------
@@ -202,10 +217,30 @@ test.describe("bỏ tệp do bot tải", () => {
     const h = (await writesOf(page, "hsmt/" + KEY)).at(-1).data;
     expect(h.files.map((f) => f.name)).toEqual(["B (BỊA).pdf"]);
     expect(h.source).toBe("muasamcong (VNeGP Agent)");
-    const t = (await writesOf(page, `hsmttext/${KEY}_0`)).at(-1).data.text;
+    const t = (await textWrites(page, KEY)).at(-1).data.text;
+    // R321: chữ mới ghi ở bộ id mới hsmttext/<key>_<textSet>_<i>, danh sách mang textSet đó.
+    expect((await textWrites(page, KEY)).at(-1).path).toBe(`hsmttext/${KEY}_${h.textSet}_0`);
     expect(t).toContain("--- Tệp: Chương V (webform) ---\nCCC");
     expect(t).toContain("--- Tệp: B (BỊA).pdf ---\nBBB");
     expect(t).not.toContain("AAA");
+  });
+
+  // R322: danh sách tệp được tải lại (bản ghi mới, object mới) khi hộp xác nhận đang mở: vẫn bỏ đúng tệp đã chọn.
+  test("danh sách tải lại lúc hộp xác nhận đang mở: vẫn bỏ đúng tệp", async ({ page }) => {
+    await openApp(page, "#goi/" + KEY);
+    await expect(page.locator("#dbody .docrow")).toHaveCount(2);
+    await page.locator('[data-pdel="0"]').click();
+    await expect(page.locator("#pDelOk")).toBeVisible();
+    await page.evaluate(async (k) => {
+      const db = await window.claude.use("db");
+      const cur = (await db.doc("hsmt/" + k).get()).data();
+      await db.doc("hsmt/" + k).set({ ...cur, updatedAt: new Date().toISOString() });
+    }, KEY);
+    await page.waitForTimeout(100);
+    await page.locator("#pDelOk").click();
+    await expect(toast(page)).toContainText("Đã bỏ tệp");
+    await expect(page.locator("#dbody .docrow .fn")).toHaveText("B (BỊA).pdf");
+    expect((await writesOf(page, "hsmt/" + KEY)).at(-1).data.files.map((f) => f.name)).toEqual(["B (BỊA).pdf"]);
   });
 });
 
@@ -296,7 +331,7 @@ test.describe("tải tệp lên dự án", () => {
     let h = (await writesOf(page, "hsmt/" + PROJ)).at(-1).data;
     expect(h).toMatchObject({ notifyNo: PROJ, source: "tải tay", textChunks: 1 });
     expect(h.files).toEqual([{ name: "yeu-cau.txt", size: Buffer.byteLength(TEXT), hasText: true, converted: false, url: "/_gh/as-yeu-cau.txt", manual: true }]);
-    const t = (await writesOf(page, `hsmttext/${PROJ}_0`)).at(-1).data.text;
+    const t = (await textWrites(page, PROJ)).at(-1).data.text;
     expect(t).toContain("--- Tệp: yeu-cau.txt ---");
     expect(t).toContain("động cơ diesel 4 kỳ");
     await expect(page.locator("#dbody .docrow")).toHaveCount(1);
@@ -306,7 +341,7 @@ test.describe("tải tệp lên dự án", () => {
     await expect(page.locator("#dbody .docrow")).toHaveCount(1);
     h = (await writesOf(page, "hsmt/" + PROJ)).at(-1).data;
     expect(h.files).toHaveLength(1);
-    expect((await writesOf(page, `hsmttext/${PROJ}_0`)).at(-1).data.text).toContain("tủ ATS");
+    expect((await textWrites(page, PROJ)).at(-1).data.text).toContain("tủ ATS");
   });
 
   test("tệp ít chữ (< 40 ký tự) không có hasText và không có chữ ghi lên; tệp khác .txt (ảnh) vẫn lưu danh sách", async ({ page }) => {
@@ -362,7 +397,7 @@ test.describe("tải tệp lên dự án", () => {
     await expect(page.locator("#dbody .docrow .fn")).toHaveText("b.txt");
     const h = (await writesOf(page, "hsmt/" + PROJ)).at(-1).data;
     expect(h.files.map((f) => f.name)).toEqual(["b.txt"]);
-    const t = (await writesOf(page, `hsmttext/${PROJ}_0`)).at(-1).data.text;
+    const t = (await textWrites(page, PROJ)).at(-1).data.text;
     expect(t).toContain("--- Tệp: b.txt ---");
     expect(t).not.toContain("a.txt");
     expect(t).not.toContain("AAA");

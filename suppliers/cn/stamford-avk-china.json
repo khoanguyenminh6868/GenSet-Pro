@@ -954,6 +954,16 @@
       "file": "sources/stamford-avk-china/1084.md"
     },
     {
+      "n": 1085,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/A055R779_S1L2-R-D_Wdg_05_705.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "S1L2-R1 Winding 05 / 705"
+      ],
+      "file": "sources/stamford-avk-china/1085.md"
+    },
+    {
       "n": 1087,
       "url": "https://www.stamford-avk.com/sites/stamfordavk/files/A057E449_Rev_A.pdf",
       "accessedAt": "2026-12-08",
@@ -2721,6 +2731,27 @@
         "| Maximum Over Speed | 2250",
         "| Efficiency (%) | 92.9 | 92.8 | 93.0 | 93.4 | 93.1 93.0 | 93.2 | 93.6 | 93.3 | 93.3 | 93.5 | 93.7 | 93.7 | 93.7 | 93.8 | 94.0",
         "| Efficiency (%) | 92.9 | 92.9 | 93.1 | 93.1 | 93.2 | 93.1 | 93.3 | 93.3 | 93.4 | 93.4 | 93.6 | 93.6 | 93.7 | 93.8 | 93.9 | 93.9"
+      ]
+    },
+    {
+      "n": 1085,
+      "title": "Datasheet: S1L2-R1 Winding 05 / 705",
+      "header": [],
+      "rows": [
+        "S1L2-R1 Winding 05 / 705",
+        "| AVR Type | AVR Power",
+        "| Voltage Regulation | ± 0.5%",
+        "| Insulation System | Class H",
+        "| Number of Poles | 4",
+        "| Voltage Series | 230 | 230",
+        "| Power Factor | 0.8 | 1.0",
+        "| Bearing | Single Bearing",
+        "| Weight Complete Alternator | 199.65 kg",
+        "| Weight Wound Stator | 85.08 kg",
+        "| Weight Wound Rotor | 78.04 kg",
+        "| Shipping weight in a Crate | 247 kg",
+        "| Packing Crate Size | 1050X570X960 mm",
+        "| Efficiency (%) | 81.7 | 85.9 | 82.1 | 86.1 | 82.9 | 86.8 | 83.7 | 87.5"
       ]
     },
     {

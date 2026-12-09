@@ -118,14 +118,14 @@ async function crawl(id) {
   const hostOf = (u) => new URL(u).hostname.replace(/^www\.|^m\./, "");
   const pages = [...new Set(JSON.parse(fs.readFileSync(specFile, "utf8")).map((t) => t.url))];
   const seen = new Set(), found = [], saved = [];
-  let n = FIRST, read = 0, tried = 0;
+  let n = FIRST, read = 0, tried = 0, failed = 0;
   for (const page of pages) {
     if (tried >= MAX) break;
-    let html; try { ({ html } = await get(page)); read++; } catch { continue; }
+    let html; try { ({ html } = await get(page)); read++; } catch { failed++; continue; }
     for (const link of datasheetLinks(html, page, hostOf(page))) {
       if (seen.has(link.url) || tried >= MAX || n > 9999) continue;
       seen.add(link.url); tried++;
-      let d; try { d = await download(link.url); } catch (e) { if (process.env.DEBUG) console.log("  x", link.url, e.message); continue; }
+      let d; try { d = await download(link.url); } catch (e) { failed++; if (process.env.DEBUG) console.log("  x", link.url, e.message); continue; }
       // A PDF with (almost) no text is a scan: listed in datasheets/_scans.json for OCR (ocr-specs.mjs), not read here.
       if (d.pdf && d.text.replace(/\s+/g, "").length < 200) { scans.push({ id, url: d.url, from: page, text: link.text }); continue; }
       // Tables of several models (rows), then the sheet of one model (label lines).
@@ -144,7 +144,7 @@ async function crawl(id) {
   const outFile = path.join(ROOT, "datasheets", `${id}.json`);
   const oldRows = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")).reduce((a, t) => a + t.rows.length, 0) : 0;
   // A site that is down or blocks the crawl never wipes the datasheets found before.
-  if (rows < oldRows || !rows) return { id, read, tried, sheets: saved.length, rows, kept: oldRows || null };
+  if (rows < oldRows || !rows) return { id, read, tried, failed, sheets: saved.length, rows, kept: oldRows || null };
   const dir = path.join(ROOT, "sources", id);
   // Only the datasheets (1001–1999): internet finds (2001+), controller pages (3001+) and OCR (4001+) stay (2026-11-04).
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^1\d{3}\.md$/.test(f)) fs.rmSync(path.join(dir, f));
@@ -152,7 +152,7 @@ async function crawl(id) {
   for (const p of saved) fs.writeFileSync(path.join(dir, `${p.n}.md`), p.body, "utf8");
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, JSON.stringify(found, null, 1) + "\n", "utf8");
-  return { id, read, tried, sheets: saved.length, rows };
+  return { id, read, tried, failed, sheets: saved.length, rows };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -160,11 +160,13 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (!/xpdf|Glyph & Cog/i.test(v)) { console.error("Cần pdftotext của xpdf (có -table), ví dụ bản cài trong Git for Windows."); process.exit(2); }
   const ids = only.length ? only : fs.readdirSync(path.join(ROOT, "specs")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
   let next = 0;
-  const work = async () => { while (next < ids.length) { const id = ids[next++]; try { const r = await crawl(id); if (r.read != null) console.log(`${r.id}: ${r.read} trang đọc, ${r.tried} link datasheet, ${r.sheets} datasheet có thông số, ${r.rows} dòng${r.kept ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
+  // Suppliers whose pages and links all answered: only their old scan entries are replaced by this run's.
+  const complete = new Set();
+  const work = async () => { while (next < ids.length) { const id = ids[next++]; try { const r = await crawl(id); if (!r.failed) complete.add(id); if (r.read != null) console.log(`${r.id}: ${r.read} trang đọc, ${r.tried} link datasheet, ${r.sheets} datasheet có thông số, ${r.rows} dòng${r.kept ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
   await Promise.all(Array.from({ length: 6 }, work));
   await closeBrowser();
   const scanFile = path.join(ROOT, "datasheets", "_scans.json");
-  const old = fs.existsSync(scanFile) ? JSON.parse(fs.readFileSync(scanFile, "utf8")).filter((s) => !ids.includes(s.id)) : [];
+  const old = fs.existsSync(scanFile) ? JSON.parse(fs.readFileSync(scanFile, "utf8")).filter((s) => !complete.has(s.id) && !scans.some((x) => x.id === s.id && x.url === s.url)) : [];
   fs.writeFileSync(scanFile, JSON.stringify([...old, ...scans].sort((a, b) => a.id.localeCompare(b.id)), null, 1) + "\n", "utf8");
   console.log(`${scans.length} PDF scan (không có chữ) ghi ở datasheets/_scans.json`);
 }

@@ -37,6 +37,12 @@
   // hang } → sau ms mili giây trộn colls (như patch.colls, đổi updated_at) vào collection rồi báo người nghe, xong mới coi là
   // đã đồng bộ; hang: true = không bao giờ xong. gb.synced[coll] = số lần trang hỏi db.synced(coll).
   gb.synced = {};
+  // Test đẩy một bản ghi mới như realtime của máy chủ (người khác / bot vừa ghi): page.evaluate(() => __gb.push(c, id, doc)).
+  gb.push = (c, id, d) => {
+    gb.colls[c] = { ...(gb.colls[c] || {}), [id]: d };
+    (gb.stamps[c] ||= {})[id] = now();
+    (listeners[c] || new Set()).forEach((fn) => fn());
+  };
   const catchUps = {};
   const catchUp = (c) => (catchUps[c] ||= seeded.then(() => new Promise((res) => {
     const cu = patch.catchUp;
@@ -166,8 +172,12 @@
     return [...files].map((f, i) => ({ path: `${dir}/${key}/1/${String(i + 1).padStart(2, "0")}-${f.name}`, name: f.name, size: f.size }));
   };
   // Tải tệp về như shim.js (thẻ <a download>): Playwright bắt được sự kiện download và đọc nội dung.
+  // patch.downloads = "declined": người dùng bấm "Từ chối" hộp thoại tải (claude.ai ném { code: "declined" }); gb.saves đếm lượt gọi.
+  gb.saves = [];
   const downloads = {
     async save({ filename, data }) {
+      gb.saves.push(filename);
+      if (patch.downloads === "declined") throw { code: "declined" };
       const blob = data instanceof Blob ? data : new Blob([data]);
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob); a.download = filename;

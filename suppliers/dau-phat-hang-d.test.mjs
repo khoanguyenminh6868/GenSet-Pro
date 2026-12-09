@@ -1,4 +1,5 @@
 // dau-phat-hang D2 (21/11/2026): Mecc Alte và Stamford S6 / S7 đọc từ tệp nguồn thật; suy giảm; nơi sản xuất S6 / S7.
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";

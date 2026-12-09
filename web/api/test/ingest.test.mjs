@@ -30,6 +30,8 @@ test("authorized: token đúng độ dài và nội dung; ngắn hơn 32 ký t�
   assert.equal(ok("Bearer " + INGEST.slice(0, -1)), false);
   assert.equal(ok(""), false);
   assert.equal(authorized({ headers: {} }), false);
+  // R019: cùng số KÝ TỰ nhưng nhiều byte hơn thì trả false, không ném (trước: 500 thay 401).
+  assert.equal(ok("Bearer " + INGEST.replace(/.$/, "đ")), false);
   const saved = process.env.INGEST_TOKEN;
   try {
     process.env.INGEST_TOKEN = "short-token"; // < 32 ký tự: coi như chưa cấu hình, ngay cả khi trùng khớp
@@ -234,6 +236,17 @@ test("Công ty Thảo Nguyên (MST 4101623015) có trong danh sách nhà thầu 
   assert.equal(d.updated_at, NOW);
 });
 
+// R014: đọc tracked lỗi (503) không được coi là "chưa có" rồi ghi đè mất ghi chú / giá / trạng thái.
+test("đọc tracked lỗi → không ghi tracked, gói không vào joined, dữ liệu cũ còn nguyên", async () => {
+  db.put("seen", "IB1", { notifyNo: "IB1", name: "Gói 1" });
+  db.put("tracked", "IB1", { stage: "preparing", note: "ghi chú của Khoa", bidPrice: 777 });
+  db.override = (req) => (req.method === "GET" && req.u.pathname === "/rest/v1/docs" && req.u.search.includes("coll=eq.tracked") ? new Response("x", { status: 503 }) : null);
+  const r = await post([row("bidders", "IB1", { list: [OUR] })]);
+  assert.equal(r.statusCode, 200);
+  assert.ok(!(r.jsonBody.joined || []).includes("IB1"));
+  assert.deepEqual(db.get("tracked", "IB1").data, { stage: "preparing", note: "ghi chú của Khoa", bidPrice: 777 });
+});
+
 test("Giá đã nhập tay không bị ghi đè; thiếu giá sau giảm thì lấy bidPrice; không có giá thì không đặt", async () => {
   db.put("seen", "A", { notifyNo: "A" }).put("seen", "B", { notifyNo: "B" }).put("seen", "C", { notifyNo: "C" });
   db.put("tracked", "A", { stage: "reviewing", bidPrice: 777 });
@@ -369,6 +382,13 @@ test("Yêu cầu kia đã xong thì không giữ gì; không đọc được yê
   assert.deepEqual(scratch(), ["hsdt/K1/1/a.pdf"]);
 });
 
+test("R015: tệp của lượt MỚI (thư mục tải lên sau requestedAt của yêu cầu vừa trả lời) được giữ", async () => {
+  const asked = Date.parse("2026-11-13T01:00:00.000Z");
+  putFile(`tlkt/K1/${asked - 5000}/cu.pdf`); putFile(`tlkt/K1/${asked + 60000}/moi.pdf`);
+  await post([row("tlktreq", "K1", { requestedAt: "2026-11-13T01:00:00.000Z", doneAt: "2026-11-13T02:00:00.000Z" })]);
+  assert.deepEqual(scratch(), [`tlkt/K1/${asked + 60000}/moi.pdf`]);
+});
+
 test("TLKT xong: xoá tlkt/<mã>/; thư mục hsdt không bị đụng", async () => {
   putFile("tlkt/K1/1/p.pdf"); putFile("hsdt/K1/1/h.pdf");
   await post([row("tlktreq", "K1", { requestedAt: "a", doneAt: "b" })]);
@@ -378,6 +398,8 @@ test("TLKT xong: xoá tlkt/<mã>/; thư mục hsdt không bị đụng", async (
 test("Chuỗi có ký tự NUL (\u0000) được bỏ NUL trước khi ghi, Postgres không nhận được (22P05)", async () => {
   const res = await post([row("feed", "current", { items: [{ name: "a\u0000b" }], note: "x\u0000" })]);
   assert.equal(res.statusCode, 200);
-  assert.ok(!JSON.stringify(sbDocsWrites(db)[0].body).includes("\u0000"));
+  // R118: JSON.stringify thoát NUL thành "\\u0000" nên so chuỗi đó, và kiểm cả note.
+  assert.ok(!JSON.stringify(sbDocsWrites(db)[0].body).includes("\\u0000"));
   assert.equal(written()[0].data.items[0].name, "ab");
+  assert.equal(written()[0].data.note, "x");
 });

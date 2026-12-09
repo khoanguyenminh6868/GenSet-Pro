@@ -34,6 +34,8 @@ Tệp: `setup-sandbox.sh` (Wine + VNeGP Agent bản Windows, Chrome, pwsh, Claud
 - Cờ `GENBID_STD_CTL` (bản chuẩn bộ điều khiển cho bước chấm HSMT, việc C bước 2; soát #1346 N2): cùng cách với `GENBID_STD_ENGINE`.
   `_sandbox.js botEnv` truyền biến Vercel cùng tên khi có, `start-bot.sh` chỉ chuyển tiếp; MẶC ĐỊNH BẬT trong mã (Khoa 08/12/2026),
   chỉ `"0"` là tắt (đặt ở CẢ máy Windows và Vercel). Bot sandbox ĐANG chạy giữ giá trị cũ tới lần khởi động sau.
+- Cờ `GENBID_COMPOSED` (Gợi ý 8 cấu hình, cấu hình ghép + đầu phát ghép): MẶC ĐỊNH BẬT trong mã từ 09/12/2026 (Khoa), cùng cách
+  với hai cờ trên: chỉ `"0"` là tắt (tắt khẩn cấp: đặt `0` ở CẢ máy Windows và Vercel). Bot sandbox đang chạy giữ mã cũ tới lần khởi động sau.
 - Gemini cho bản dịch (Khoa 17/11): `start-bot.sh` cài `agy` nếu chưa có. Đăng nhập Google MỘT LẦN trong sandbox (đang chạy):
   `vercel sandbox connect genbid-bot --project genset-pro-web --scope khoanguyenminh6868-3812`, chạy `~/.local/bin/agy`, mở link
   đăng nhập, xong thì thoát. Lưu ở `~/.config/antigravity` (tệp, không keyring), giữ qua snapshot. Chép `~/.gemini/oauth_creds.json`

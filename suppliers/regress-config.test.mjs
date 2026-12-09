@@ -1,4 +1,5 @@
 // Hồi quy Gợi ý cấu hình không gọi agent (T4): kết quả đã lưu của lượt thật (configmatch) chạy lại `check` +
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 // `rankConfigs` trên dữ liệu NCC đóng băng của chính lượt đó, so với expected.json cạnh fixture. Đây là KHOÁ HÀNH VI
 // (đúng/sai nghiệp vụ đã xem tay khi chốt mẫu, ghi ở nghiem-thu\test-t4.md): đổi code làm đổi kết quả thì test đỏ,
 // người sửa xem diff rồi cập nhật có chủ ý bằng GENBID_REGRESS_UPDATE=1 (suppliers/fixtures/runs/README.md).

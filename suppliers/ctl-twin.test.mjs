@@ -1,4 +1,5 @@
 // Hai bản bộ điều khiển (Khoa 21/11/2026 "sửa theo phương án 2"): cùng động cơ, giữ bản tài liệu hãng và bản NCC chào, một chỗ của
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 // trần mỗi hãng. Dòng lấy nguyên văn từ cn/ (agg-fuzhou, voltgent, deep-sea-electronics).
 import { test } from "node:test";
 import assert from "node:assert/strict";

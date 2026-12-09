@@ -42,11 +42,12 @@ test("Tạo bản tiếng Anh chỉ giữ Chương V; Đối chiếu TLKT chỉ 
   assert.match(tl, /KT dòng 30/);
   assert.doesNotMatch(tl, /GIA dòng 1|III dòng 1:/, "Chương III chỉ còn Mục 3 kỹ thuật");
 });
-test("một chương có hai bản (tệp .docx và E-HSMT đầy đủ): giữ bản dài hơn", () => {
-  const t = ["--- Tệp: ngan.docx ---", "Chương V. Yêu cầu kỹ thuật", body("NGAN", 40), "--- Tệp: day-du.pdf ---", "Chương V. Yêu cầu kỹ thuật", body("DAI", 80)].join("\n");
+test("một chương có hai bản cùng nội dung (tệp .docx và E-HSMT đầy đủ): giữ bản dài hơn", () => {
+  const t = ["--- Tệp: ngan.docx ---", "Chương V. Yêu cầu kỹ thuật", body("DAI", 40), "--- Tệp: day-du.pdf ---", "Chương V. Yêu cầu kỹ thuật", body("DAI", 80)].join("\n");
   const r = P.trimHsmt(t, "translation");
   assert.match(r.text, /--- Tệp: day-du\.pdf ---/);
-  assert.doesNotMatch(r.text, /NGAN dòng 1:/);
+  assert.equal(r.text.match(/^Chương V\./gm).length, 1);
+  assert.equal(r.dropped.length, 1);
 });
 test("không thấy đầu chương nào: giữ hết", () => {
   const t = "--- Tệp: a.pdf ---\n" + body("X", 200);
@@ -156,4 +157,69 @@ test("Đối chiếu: điểm và kết luận tính từ trạng thái (bắt b
   assert.deepEqual(P.scoreItems([{ status: "met" }, { status: "not_met", critical: true }]), { overallScore: 33, verdict: "fail" });
   assert.deepEqual(P.scoreItems([{ status: "met" }]), { overallScore: 100, verdict: "pass" });
   assert.deepEqual(P.scoreItems([]), { overallScore: 0, verdict: "pass" }, "khoá hành vi: không có mục nào thì 0 điểm nhưng 'pass'");
+});
+
+// ---------- review Codex nhóm C (09/12/2026): R181, R194–R196, R198 ----------
+test("Đối chiếu không có mục nào là lỗi, không đăng (R181); Phân tích và bản dịch không bị chặn", () => {
+  assert.equal(P.comparedNothing({ kind: "compare" }, { items: [] }), true);
+  assert.equal(P.comparedNothing({ kind: "tlkt" }, {}), true);
+  assert.equal(P.comparedNothing({ kind: "tlkt", translate: true }, {}), false);
+  assert.equal(P.comparedNothing({ kind: "analysis" }, {}), false);
+  assert.equal(P.comparedNothing({ kind: "compare" }, { items: [{ status: "met" }] }), false);
+});
+test("trích chỉ có '…' hay '-' không phải trích dẫn (R195)", () => {
+  const s = P.sourceOf(SRC);
+  for (const q of ["…", "...", "-", " … … "]) assert.equal(P.found(q, s), false, q);
+});
+test("số thập phân khác số nguyên viết liền (R196): 12,5 không phải 125; 1.500 là 1500; 12,50 là 12.5", () => {
+  assert.deepEqual(P.numsOf("12,5 kVA; 125 kVA; 1.500 vòng; 1,500; 12,50; 0,8; 1.500,5; ngày 05.12.2026"), ["12.5", "125", "1500", "1500", "12.5", "0.8", "1500.5", "05122026"]);
+  assert.deepEqual(P.numsOf("mục (3,6,18,24,35); 1,500,000 đồng"), ["18", "24", "35", "1500000"]);
+  const r = { technicalSpecs: [{ item: "Công suất", requirement: "12,5 kVA" }] };
+  check(r, "Máy phát điện công suất liên tục 125 kVA, động cơ diesel làm mát bằng nước.\n".repeat(6));
+  assert.equal(r.technicalSpecs[0].unverified, true);
+});
+test("trích dẫn của máy được kiểm cả khi đọc một lần gọi (R198)", () => {
+  const body = SRC.repeat(2);
+  const out = P.specsFinish({ notifyNo: "IB1" }, [{ i: 1, v: { generatorSets: [{ primeKva: 500, quote: "tổ máy 500 kVA xuất xứ Nhật Bản nguyên chiếc" }], technicalSpecs: [] } }], body, null);
+  assert.equal(out.result.generatorSets[0].quote, null);
+  assert.match(out.checked.join(" "), /trích dẫn của máy .* không thấy nguyên văn/);
+});
+test("Tự kiểm: trích nằm ở tệp khác tệp được nêu thì ghi đúng tệp có câu đó (R194)", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "t5-chk-"));
+  const pad = "Nội dung mô tả hàng hoá chào thầu của nhà thầu. ".repeat(10);
+  try {
+    fs.writeFileSync(path.join(dir, "src-req.txt"), SRC);
+    fs.writeFileSync(path.join(dir, "src-sub.txt"), `--- Tệp: A.pdf ---\n${pad}\n--- Tệp: B.pdf ---\n${pad}\nĐộng cơ model QSB7 công suất 160 kW.`);
+    const result = { items: [{ status: "met", requirement: "bảo hành 24 tháng kể từ ngày nghiệm thu", offered: "Động cơ model QSB7 công suất 160 kW" }],
+      selfChecks: [{ kind: "model_consistency", status: "problem", finding: "Lệch model", evidence: [{ file: "A.pdf", quote: "Động cơ model QSB7 công suất 160 kW" }] }] };
+    P.checkResult({ kind: "compare" }, result, dir);
+    assert.equal(result.selfChecks[0].evidence[0].file, "B.pdf");
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+// ---------- Chương V bị cắt theo trang / bản sửa đổi (review Codex R197, 09/12/2026) ----------
+const spec = (tag, from, n) => Array.from({ length: n }, (_, i) => `${tag} mục ${from + i}: công suất liên tục ${100 + from + i} kVA, bộ làm mát bằng nước.`).join("\n");
+test("tiêu đề đầu trang lặp 'Chương V' (IB2400313681): các trang ghép lại, không chỉ giữ trang dài nhất", () => {
+  const page = (n) => `CHUONG V-YEU CAU VE KY THUAT-MAYPHATDIEN-2024 ${n}\n${spec("TRANG" + n, n * 100, 28)}`;
+  const t = ["--- Tệp: v.pdf ---", page(1), page(2), page(3)].join("\n");
+  const r = P.trimHsmt(t, "analysis");
+  for (const n of [1, 2, 3]) assert.match(r.text, new RegExp(`TRANG${n} mục`));
+  assert.deepEqual(r.dropped, []);
+  assert.equal(P.chapterRuns(t).filter((s) => s.chap === "V").length, 1);
+});
+test("bản sửa đổi ngắn hơn có con số khác (IB2600412115): giữ cả hai và báo các tệp; bản chép lại y hệt thì bỏ", () => {
+  const old = spec("M", 1, 60), neu = spec("M", 1, 45).replace("công suất liên tục 120 kVA", "công suất liên tục 150 kVA");
+  const t = (b) => ["--- Tệp: E-HSMT 30.07.pdf ---", "Chương V. Yêu cầu kỹ thuật", old, "--- Tệp: E-HSMT 06.08 sửa.pdf ---", "Chương V. Yêu cầu kỹ thuật", b].join("\n");
+  const r = P.trimHsmt(t(neu), "analysis");
+  assert.match(r.text, /liên tục 150 kVA/);
+  assert.deepEqual(r.versions, [{ chap: "V", files: ["E-HSMT 30.07.pdf", "E-HSMT 06.08 sửa.pdf"] }]);
+  const same = P.trimHsmt(t(spec("M", 1, 45)), "analysis");
+  assert.equal(same.versions.length, 0);
+  assert.equal(same.dropped.length, 1);
+});
+test("mỗi lô một Chương V: giữ đủ các lô", () => {
+  const t = ["--- Tệp: lo1.pdf ---", "Chương V. Lô 1", spec("LOMOT", 1, 40), "--- Tệp: lo2.pdf ---", "Chương V. Lô 2", spec("LOHAI", 500, 30)].join("\n");
+  const r = P.trimHsmt(t, "translation");
+  assert.match(r.text, /LOMOT mục 1:/);
+  assert.match(r.text, /LOHAI mục 500:/);
 });

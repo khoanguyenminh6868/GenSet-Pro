@@ -24,6 +24,8 @@ main() {
   [ -z "${GENBID_STD_ENGINE:-}" ] || export GENBID_STD_ENGINE
   # Cờ bản chuẩn bộ điều khiển cho check (GENBID_STD_CTL, việc C bước 2): cùng cách, mặc định BẬT trong mã (Khoa 08/12/2026), chỉ "0" là tắt.
   [ -z "${GENBID_STD_CTL:-}" ] || export GENBID_STD_CTL
+  # Gợi ý 8 cấu hình (GENBID_COMPOSED): cùng cách, mặc định BẬT trong mã (Khoa 09/12/2026), chỉ "0" là tắt.
+  [ -z "${GENBID_COMPOSED:-}" ] || export GENBID_COMPOSED
 
   [ -n "${GENBID_INGEST_TOKEN:-}" ] || [ -s "$ROOT/.genbid-ingest-token" ] || { echo "Thiếu GENBID_INGEST_TOKEN" >&2; return 2; }
   umask 077
@@ -32,6 +34,15 @@ main() {
   [ -z "${ANTHROPIC_API_KEY:-}" ]       || printf '%s\n' "$ANTHROPIC_API_KEY"       > "$ROOT/.anthropic-api-key"
   [ -z "${FIRECRAWL_KEY:-}" ]           || printf '%s\n' "$FIRECRAWL_KEY"           > "$KIT/.firecrawl-key"
   [ -z "${FIRECRAWL_KEY_2:-}" ]         || printf '%s\n' "$FIRECRAWL_KEY_2"         > "$KIT/.firecrawl-key-2"
+  # Khoá đã rút trên Vercel (biến rỗng) thì xoá cả tệp còn lại trong snapshot. Chỉ khi chạy từ web (có GENBID_INGEST_TOKEN):
+  # chạy tay trong sandbox không kèm biến thì giữ nguyên.
+  if [ -n "${GENBID_INGEST_TOKEN:-}" ]; then
+    [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ] || rm -f "$ROOT/.claude-bot-token"
+    [ -n "${ANTHROPIC_API_KEY:-}" ]       || rm -f "$ROOT/.anthropic-api-key"
+    [ -n "${FIRECRAWL_KEY:-}" ]           || rm -f "$KIT/.firecrawl-key"
+    [ -n "${FIRECRAWL_KEY_2:-}" ]         || rm -f "$KIT/.firecrawl-key-2"
+    [ -n "${GH_TOKEN:-}" ]                || gh auth logout --hostname github.com </dev/null >/dev/null 2>&1 || true
+  fi
   # Bot tự chọn token / API key theo từng việc (đọc từ các tệp trên): các biến này không được lọt vào tiến trình con
   # (agent Claude có công cụ Bash, đọc tài liệu HSMT của bên thứ ba: biến môi trường là thứ dễ bị lấy nhất).
   # GH_TOKEN: lưu vào cấu hình của gh (gh từ chối `login` khi biến còn trong môi trường) rồi bỏ biến. Dùng PAT hạn chế quyền (README).
