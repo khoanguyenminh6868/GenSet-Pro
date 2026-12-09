@@ -1,0 +1,51 @@
+lượt	số dòng đích	ứng viên	tờ / cột	kiểm	giới hạn	ghi chú soát
+IB2600574589	-	không mục				
+IB2600581294	1	Đ1 HCI544D (Stamford) catalog yongcai-elecmama[117]	tờ stamford-avk-china[2001] 500 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 19, bỏ 16 sau)	
+IB2600581294	1	Đ2 WT544D (?) catalog wintpower[115]	tờ wintpower[1012] 500 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 19, bỏ 16 sau)	
+IB2600581294	1	Đ3 LSA 47.2 m7 (Leroy-Somer) catalog wintpower[116]	tờ leroy-somer-fuzhou[1021] 500 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 19, bỏ 16 sau)	
+IB2600581977	7	Đ1 UCDI274K (Stamford) catalog camda-generator[137]	tờ stamford-avk-china[2001] 250 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 13, bỏ 10 sau)	
+IB2600581977	7	Đ2 TAL-A46-D (Leroy-Somer) catalog rcg-power[102]	tờ leroy-somer-fuzhou[1004] 250 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 13, bỏ 10 sau)	
+IB2600581977	7	Đ3 WT-274K (Keliang) catalog keliang-fuan[116]	tờ wintpower[1007] 250 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 13, bỏ 10 sau)	
+IB2600586587	-	không mục				
+IB2600592658	-	không mục				
+IB2600592684-1	11	Đ1 TAL-A42-C (Leroy-Somer) catalog sr-genset[2002]	tờ leroy-somer-fuzhou[1002] 30 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600592684-1	11	Đ2 TAL-A42-E (Leroy-Somer) catalog rcg-power[101]	tờ leroy-somer-fuzhou[1002] 38 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600592684-1	11	Đ3 TAL-A42-F (Leroy-Somer) catalog rcg-power[101]	tờ leroy-somer-fuzhou[1002] 45 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600592684-2	-	không mục				
+IB2600594596-1	2	Đ1 TAL-A46-F (Leroy-Somer) catalog kaihua-genset[119]	tờ leroy-somer-fuzhou[1004] 300 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 19, bỏ 16 sau)	
+IB2600594596-1	2	Đ2 HCI444D (Stamford) catalog camda-generator[137]	tờ stamford-avk-china[2001] 300 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 19, bỏ 16 sau)	
+IB2600594596-1	2	Đ3 S4L1S-D4 (Stamford) catalog jet-power[129]	tờ stamford-avk-china[1087] 300 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 19, bỏ 16 sau)	
+IB2600594596-2	14	Đ1 TAL-A473-A (Leroy-Somer) catalog rcg-power[113]	tờ leroy-somer-fuzhou[1005] 410 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 14, bỏ 11 sau)	
+IB2600594596-2	14	Đ2 LSA 47.2 S4 (Leroy-Somer) catalog wintpower[116]	tờ leroy-somer-fuzhou[1021] 410 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	cùng NCC với dòng đích	tối đa 3 (có 14, bỏ 11 sau)	ok theo luật Khoa (không cần nguồn khác NCC)
+IB2600594596-2	14	Đ3 S4L1D-F4 (Stamford) catalog rcg-power[113]	tờ gfe-power[1008] 415 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 14, bỏ 11 sau)	
+IB2600595853	13	Đ1 TAL-A473-C (Leroy-Somer) catalog rcg-power[101]	tờ leroy-somer-fuzhou[1005] 500 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 440 V	ok	tối đa 3 (có 7, bỏ 4 sau)	
+IB2600595853	13	Đ2 LSA 47.2 m7 (Leroy-Somer) catalog wintpower[116]	tờ leroy-somer-fuzhou[1021] 500 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 7, bỏ 4 sau)	
+IB2600595853	13	Đ3 LSA47.3 M7 (Leroy-Somer) catalog long-gen[109]	tờ leroy-somer-fuzhou[1011] 500 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 440 V	ok	tối đa 3 (có 7, bỏ 4 sau)	
+IB2600599817	-	không mục				
+IB2600601812	1	Đ1 TAL-A44-D (Leroy-Somer) catalog kaihua-genset[119]	tờ leroy-somer-fuzhou[1003] 100 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 10, bỏ 7 sau)	
+IB2600601812	1	Đ2 UCI274C (Stamford) catalog fdk-energy[102]	tờ stamford-avk-china[1002] 100 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 10, bỏ 7 sau)	
+IB2600601812	1	Đ3 LSA 44.3 S5 (Leroy-Somer) catalog longkai-power[108]	tờ leroy-somer-fuzhou[1009] 100 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3 (có 10, bỏ 7 sau)	
+IB2600601829-1	28	0 ứng viên	HSMT đòi 1 pha; code chỉ đọc định mức 3 pha của tờ hãng đầu phát			
+IB2600601829-2	19	Đ1 ECP32 2L4 C (Mecc Alte) maker mecc-alte[1011]	tờ mecc-alte[1011] 82.5 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3	
+IB2600601829-2	19	Đ2 ECP34 1S4 C (Mecc Alte) maker mecc-alte[1012]	tờ mecc-alte[1012] 87.5 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 V	ok	tối đa 3	
+IB2600602880	10	Đ1 TAL-A44-J (Leroy-Somer) catalog wintpower[110]	tờ leroy-somer-fuzhou[1003] 150 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600602880	10	Đ2 LSA44.3 L10 (Leroy-Somer) catalog dingbo[108]	tờ leroy-somer-fuzhou[1009] 150 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600602880	10	Đ3 TAL-A44-L (Leroy-Somer) catalog rcg-power[104]	tờ leroy-somer-fuzhou[1003] 180 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600603983	21	Đ1 TAL-A49-B (Leroy-Somer) catalog rcg-power[106]	tờ leroy-somer-fuzhou[1006] 750 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	ok	tối đa 3 (có 8, bỏ 5 sau)	
+IB2600603983	21	Đ2 S6L1D-C4 (Stamford) catalog kachai-hangzhou[2007]	tờ stamford-avk-china[1021] 785.7 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	kVA 785.7 không thấy trong dòng tờ	tối đa 3 (có 8, bỏ 5 sau)	L1: 785,7 = 810 (cột H 125/40 °C, 400 V) × 0,97 suy giảm hãng theo hiện trường; số không có trong tờ, mục ghi "ở cột"
+IB2600603983	21	Đ3 TAL-A49-C (Leroy-Somer) catalog rcg-power[102]	tờ leroy-somer-fuzhou[1006] 820 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	ok	tối đa 3 (có 8, bỏ 5 sau)	
+IB2600604739-1	15	0 ứng viên	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt			
+IB2600604739-2	6	0 ứng viên	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt			
+IB2600607539	-	không mục				
+IB2600609805	10	Đ1 TAL-A44-J (Leroy-Somer) catalog wintpower[110]	tờ leroy-somer-fuzhou[1003] 150 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600609805	10	Đ2 LSA44.3 L10 (Leroy-Somer) catalog dingbo[108]	tờ leroy-somer-fuzhou[1009] 150 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600609805	10	Đ3 TAL-A44-L (Leroy-Somer) catalog rcg-power[104]	tờ leroy-somer-fuzhou[1003] 180 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 400 V	ok	tối đa 3 (có 4, bỏ 1 sau)	
+IB2600612866	11	0 ứng viên	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt			
+IB2600613475	2	0 ứng viên	HSMT đòi 1 pha; code chỉ đọc định mức 3 pha của tờ hãng đầu phát			
+IB2600617248	-	không mục				
+IB2600617747	8	Đ1 LSA52.3 UL16 (Leroy-Somer) catalog uleengen[131]	tờ leroy-somer-fuzhou[1014] 2750 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	kVA 2750 không thấy trong dòng tờ	tối đa 3 (có 5, bỏ 2 sau)	ok: tờ tách nhóm nghìn ("2 | 750", "3  000"), số có trong tờ
+IB2600617747	8	Đ2 LSA 53.2M9 (Leroy-Somer) catalog longkai-power[108]	tờ leroy-somer-fuzhou[6003] 3000 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	kVA 3000 không thấy trong dòng tờ	tối đa 3 (có 5, bỏ 2 sau)	ok: tờ tách nhóm nghìn ("2 | 750", "3  000"), số có trong tờ
+IB2600617747	8	Đ3 LSA 53.2M12 (?) catalog kaihua-genset[119]	tờ leroy-somer-fuzhou[6003] 3300 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	kVA 3300 không thấy trong dòng tờ	tối đa 3 (có 5, bỏ 2 sau)	ok: tờ tách nhóm nghìn ("2 | 750", "3  000"), số có trong tờ
+IB2600626251	3	Đ1 LSA 42.3 S5 (Leroy-Somer) catalog longkai-power[108]	tờ leroy-somer-fuzhou[1008] 40 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	ok	tối đa 3 (có 10, bỏ 7 sau)	
+IB2600626251	3	Đ2 PI144J (Stamford) catalog stone-power[107]	tờ stamford-avk-china[2001] 40 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	ok	tối đa 3 (có 10, bỏ 7 sau)	
+IB2600626251	3	Đ3 PI144K (Stamford) catalog fengmao-weifang[102]	tờ stamford-avk-china[2001] 42.5 kVA Continuous cấp H 125 K / 40 °C, 50 Hz, 3 pha, 380 / 400 V	ok	tối đa 3 (có 10, bỏ 7 sau)	
