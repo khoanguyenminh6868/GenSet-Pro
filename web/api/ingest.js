@@ -114,11 +114,16 @@ async function markJoined(rows) {
     const stage = !r.data.final ? "submitted" : mine.some((x) => x.won) ? "won" : "lost";
     const get = async (coll, id) => {
       const q = await fetch(`${SB_URL}/rest/v1/docs?select=data&coll=eq.${coll}&id=eq.${encodeURIComponent(id)}`, { headers: sbHeaders });
-      return q.ok ? (await q.json())[0]?.data : undefined;
+      // Đọc lỗi thì ném (R014): coi lỗi là "chưa có" sẽ ghi đè ghi chú / giá / trạng thái đang có.
+      if (!q.ok) throw new Error(`đọc ${coll}/${id}: HTTP ${q.status}`);
+      return (await q.json())[0]?.data;
     };
-    const cur = (await get("tracked", r.id)) || {};
+    let cur, tender;
+    try {
+      cur = (await get("tracked", r.id)) || {};
+      tender = cur.tender || (await get("seen", r.id)) || (await get("manual", r.id)) || ((await get("feed", "current"))?.tenders || []).find((t) => t.notifyNo === r.id);
+    } catch (e) { console.error("markJoined", e.message); continue; }
     if (cur.stage && !["new", "reviewing", "preparing", ...(stage === "submitted" ? [] : ["submitted"])].includes(cur.stage)) continue;
-    const tender = cur.tender || (await get("seen", r.id)) || (await get("manual", r.id)) || ((await get("feed", "current"))?.tenders || []).find((t) => t.notifyNo === r.id);
     if (!tender) continue;
     const price = us.priceAfterDiscount ?? us.bidPrice;
     const now = new Date().toISOString();

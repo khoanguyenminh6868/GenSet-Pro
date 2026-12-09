@@ -1990,7 +1990,7 @@ function askQuoteItem(key, rowId, itemId) {
   modal(h`<div class="row"><h2 style="flex:1">${itemId ? "Sửa dòng giá" : "Thêm dòng giá"}</h2>${raw(CLOSE_BTN)}</div>
     <p class="muted small" style="margin:0">${supName(state.supplier?.[row.supplierId]) || row.supplierId}${cap ? ` · gói cần ${cap.text}` : ""}</p>
     ${raw(f("qiDesc", "Hàng báo giá (tên / model tổ máy hoặc hạng mục)", x.desc, 'placeholder="vd Tổ máy 500 kVA có vỏ cách âm"'))}
-    <div class="qgrid">${raw(f("qiKva", "Công suất (kVA)", x.kva, 'inputmode="decimal"'))}${raw(f("qiQty", "Số lượng", x.qty ?? 1, 'inputmode="decimal"'))}</div>
+    <div class="qgrid">${raw(f("qiKva", "Công suất (kVA)", x.kva ? qNum(x.kva) : "", 'inputmode="decimal"'))}${raw(f("qiQty", "Số lượng", qNum(x.qty ?? 1), 'inputmode="decimal"'))}</div>
     <div class="qgrid">${raw(f("qiEng", "Động cơ", x.engine, 'placeholder="hãng + model"'))}${raw(f("qiAlt", "Đầu phát", x.alternator, 'placeholder="hãng + model"'))}</div>
     ${raw(f("qiCtl", "Bộ điều khiển", x.controller, 'placeholder="hãng + model"'))}
     <div class="qgrid">${raw(f("qiPrice", "Đơn giá", x.unitPrice ? qNum(x.unitPrice) : "", 'inputmode="decimal" placeholder="vd 185.000"'))}
@@ -3832,7 +3832,15 @@ function supModelsLater() {
   }));
 }
 // The model tables of a supplier (crawl-specs.mjs), each line as it is on the supplier's page, with its source [n].
-const supCells = (line) => String(line).split("|").map((c) => c.trim()).slice(1);
+// Dòng bắt đầu bằng "|" bỏ ô rỗng đầu và ô rỗng cuối (dấu "|" đóng dòng); dòng khác (tờ dọc "Nhãn: giá trị", bảng dán thiếu "|"
+// đầu) giữ mọi ô, không mất ô đầu (R327).
+const supCells = (line) => {
+  const s = String(line).trim(), c = s.split("|").map((x) => x.trim());
+  if (!s.startsWith("|")) return c;
+  c.shift();
+  if (c.length > 1 && !c[c.length - 1]) c.pop();
+  return c;
+};
 function supSpecHtml(s) {
   const t = s.specTables || [];
   if (!t.length) return "";
@@ -5862,7 +5870,7 @@ document.addEventListener("change", (e) => {
   if (e.target.dataset?.qfiles && state.open) { const list = [...e.target.files]; e.target.value = ""; addQuoteFiles(state.open, e.target.dataset.qfiles, list); }
   if (e.target.id === "dNote" && state.open) {
     const key = state.open, t = findTender(key), prev = state.tracked[key] || {};
-    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
+    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || histStage(key) || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
   }
 });
 // Dropping files on a project's upload box.
