@@ -2897,12 +2897,13 @@ function trFromDoc() {
   }
   return secs.filter((x) => x.heading || x.points.length);
 }
-let trSaveTimer = null;
+// Hẹn giờ theo từng gói (R323): sửa gói khác trong 800 ms không huỷ lượt lưu của gói trước.
+const trSaveTimers = {};
 function saveTrEdit(key, text) {
   if (trCache[key]) trCache[key].text = text;
-  clearTimeout(trSaveTimer);
+  clearTimeout(trSaveTimers[key]);
   $("#trSaved").textContent = "Đang lưu...";
-  trSaveTimer = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); if ($("#trSaved")) $("#trSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  trSaveTimers[key] = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); if ($("#trSaved")) $("#trSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
 }
 // Reads the stored brief into trCache and redraws the tab only when it changed (typing is never interrupted).
 async function loadTranslation(key) {
@@ -3063,7 +3064,7 @@ function hsdtHtml(r) {
     <div class="muted small" id="hsSaved"></div>`;
 }
 // One edited field back into the stored reference bid (path like "sections.2.table.rows.0.1").
-let hsSaveTimer = null;
+const hsSaveTimers = {}; // theo từng gói, như trSaveTimers (R323)
 function saveHsEdit(key, path, text) {
   const rec = state.hsdt[key];
   if (!rec?.result) return;
@@ -3071,9 +3072,9 @@ function saveHsEdit(key, path, text) {
   let o = rec.result;
   for (const p of parts) { o = o?.[/^\d+$/.test(p) ? +p : p]; if (o == null) return; }
   o[/^\d+$/.test(last) ? +last : last] = text;
-  clearTimeout(hsSaveTimer);
+  clearTimeout(hsSaveTimers[key]);
   if ($("#hsSaved")) $("#hsSaved").textContent = "Đang lưu...";
-  hsSaveTimer = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); if ($("#hsSaved")) $("#hsSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  hsSaveTimers[key] = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); if ($("#hsSaved")) $("#hsSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
 }
 // The Windows bot drafts it (hsdt-prompt.md).
 // The template and the supplier's configuration, when chosen, go to the scratch bucket (hsdt/<key>/) like an HSDT.
