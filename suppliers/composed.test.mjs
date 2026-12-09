@@ -14,10 +14,13 @@ const NEED = { kva: 80, hz: 50, volts: [400] };
 const CTL = { names: ["RS485"], need: null, byMake: new Map([["Deep Sea", { rows: [{ model: "DSE7320 MKII", met: 1, total: 1, step: 73, modules: [], unclear: [] }, { model: "DSE4520", met: 0, total: 1, step: 45, modules: [], unclear: ["RS485"] }], pick: null }]]) };
 const SUP = [{ id: "a", controllers: [{ model: "DSE7320 MKII", line: "Deep Sea DSE7320 MKII", src: [3001] }] }, { id: "b", controllers: [] }, { id: "dse", role: "controller_maker" }];
 
-test("cờ GENBID_COMPOSED mặc định tắt", () => {
+test("cờ GENBID_COMPOSED mặc định BẬT (Khoa 09/12/2026), chỉ \"0\" là tắt", () => {
+  for (const x of [undefined, "", "1", "true", "on", "2"]) assert.equal(composedOn(x === undefined ? {} : { GENBID_COMPOSED: x }), true, String(x));
+  assert.equal(composedOn({ GENBID_COMPOSED: "0" }), false);
+  assert.equal(composedOn({ GENBID_COMPOSED: " 0 " }), false);
   const was = process.env.GENBID_COMPOSED;
-  delete process.env.GENBID_COMPOSED; assert.equal(composedOn(), false);
-  process.env.GENBID_COMPOSED = "1"; assert.equal(composedOn(), true);
+  delete process.env.GENBID_COMPOSED; assert.equal(composedOn(), true);
+  process.env.GENBID_COMPOSED = "0"; assert.equal(composedOn(), false);
   if (was === undefined) delete process.env.GENBID_COMPOSED; else process.env.GENBID_COMPOSED = was;
 });
 
@@ -200,7 +203,7 @@ test("check: cấu hình ghép giữ bộ phận, không bị cắt khỏi 8, kh
 });
 
 // ---------- PR 2: một danh sách 8 (cờ bật) ----------
-const withFlag = (on, fn) => { const was = process.env.GENBID_COMPOSED; if (on) process.env.GENBID_COMPOSED = "1"; else delete process.env.GENBID_COMPOSED; try { return fn(); } finally { if (was === undefined) delete process.env.GENBID_COMPOSED; else process.env.GENBID_COMPOSED = was; } };
+const withFlag = (on, fn) => { const was = process.env.GENBID_COMPOSED; process.env.GENBID_COMPOSED = on ? "1" : "0"; try { return fn(); } finally { if (was === undefined) delete process.env.GENBID_COMPOSED; else process.env.GENBID_COMPOSED = was; } };
 const NAMES = ["ALPHA", "BRAVO", "CHARLIE", "DELTA", "ECHO", "FOXTROT", "GOLF", "HOTEL", "INDIA", "JULIET", "KILO", "LIMA"];
 const cfg = (model, make, { bad = 0, ...rest } = {}) => ({ engine: { model, make }, alternator: { model: `ALT-${model}` }, controller: { model: "DSE7320 MKII" }, suppliers: [{ supplierId: "s" }],
   checks: [{ item: "Công suất", part: "engine", status: "met" }, ...Array.from({ length: bad }, (_, i) => ({ item: `Đầu phát ${i}`, part: "alternator", status: "not_met" }))], ...rest });
