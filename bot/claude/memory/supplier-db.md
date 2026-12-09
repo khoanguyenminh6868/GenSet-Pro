@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-08T22:52:17.670Z
+  modified: 2026-12-09T08:12:54.575Z
 ---
 
 CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước thật). Mỗi thông tin có nguồn [n] + câu trích nguyên văn trong `sources/<id>/<n>.md`; `verify.mjs` kiểm bằng code; merge vào main thì workflow tự đăng web. Lệnh, cách đọc catalog PDF / OCR, bẫy cào: `suppliers/CLAUDE.md`.
@@ -31,6 +31,7 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 
 ## Mức prime / standby (16/11)
 - Khoa: "ESP chính là Standby. Hiện cả 2, sửa cho toàn bộ". Dòng một model hiện "prime · standby" khi dòng bảng cùng nguồn có cả hai; động cơ cũng mang cả hai mức.
+- Khoa 09/12 (#1418): prime tờ hãng ghi "for reference only" (HD Hyundai 7001) → bỏ; Baudouin "^" = PRP tham khảo → bỏ prime theo dấu của mã, không theo từng tờ; "a" / "ᴬ" cuối mã Baudouin là dấu chú thích → bỏ khỏi mã.
 - Em tự chốt, Khoa chưa duyệt riêng: mức chỉ lấy từ chữ nguyên văn; "Rated" / "额定" không đổi thành prime; DCC không gán continuous; chữ mức của model / cột khác hay câu chung không gán.
 - Khoa bảo BỎ QUA: igsa-mexico (cột không ghi mức), sdec bảng 2002. Cố ý vẫn bỏ (đã giải thích): krauter, denyo (Continuous ≠ Prime), powerco PCS400P/500P, deman (ô "/"), số đứng trước chữ mức khi có ≥ 2 số, powerlink VR200XS.
 
