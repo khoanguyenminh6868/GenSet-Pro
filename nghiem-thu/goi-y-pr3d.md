@@ -1,7 +1,7 @@
 # Gợi ý 8 cấu hình, PR 3d: đầu phát ghép cho dòng NCC không ghi đầu phát, agent chọn + chấm (cờ GENBID_COMPOSED tắt) — 09/12/2026
 
 ## Tóm tắt (30 dòng đầu)
-- **KẾT LUẬN:** PR nháp **#1430** (`claude/goi-y-pr3d`, đầu d99831bc, từ `claude/goi-y-pr3c` đã gộp main), thay #1409 theo điều phối.
+- **KẾT LUẬN:** PR nháp **#1430** (`claude/goi-y-pr3d`, đầu **de261491** (sửa soát #1430 L1 + chỗ dành tờ hãng, gộp main d7037514), từ `claude/goi-y-pr3c` đã gộp main), thay #1409 theo điều phối.
   Luật Khoa 09/12/2026 "chỉ cần bất cứ đầu phát nào đáp ứng yêu cầu hsmt thì ghép vào": làm ở prep, agent chọn + chấm.
 - **Mã:** dòng ứng viên (30 dòng) không ghi đầu phát → catalog.md mục "Đầu phát ghép…" + `alt-fill.json` + `ALT_FILL_PROMPT` (chỉ khi có ứng viên).
   Bộ chọn = bộ của cấu hình ghép (`altPoolOf` tách từ `composeConfigs`, không đổi): đầu phát NCC khác chào có tờ hãng chứng minh (3 pha, Hz,
@@ -10,9 +10,9 @@
 - **check:** đầu phát agent đặt khớp `alt-fill.json` → `alternator.label` "Đầu phát ghép, NCC chưa ghi trên dòng chào", **trường mới
   `alternator.altFill`** { kind, supplierId, n, line?, sheet } (thay `rowFill` của 3c), gap hỏi NCC, không "NCC trọn bộ". Bỏ đường
   điền-sau-check của 3c (soát #1409 L1); test ca L1 đỏ trên 3c, xanh trên 3d.
-- **Cờ tắt = main từng byte:** prep 25/25 lượt, 540/540 tệp; check + rankConfigs 24/24 (`result` + `problems` + `hints`).
+- **Cờ tắt = main từng byte (đo lại trên de261491 ↔ origin/main d7037514):** prep 25/25 lượt, 540/540 tệp; check + rankConfigs 24/24 (`result` + `problems` + `hints`).
   Cờ bật không `alt-fill.json`: check 24/24 = main; `result` 24/24 = 3c (3c chỉ thêm 17 dòng `problems` "để trống").
-- **prep cờ bật (25 lượt):** 18 lượt có dòng không ghi đầu phát; 13 có ứng viên (12 × 3, 1 × 2); 5 không: HSMT 1 pha ×2 (601829 cỡ 15 kVA,
+- **prep cờ bật (25 lượt):** 18 lượt có dòng không ghi đầu phát; 13 có ứng viên (38 ứng viên; sau chỗ dành tờ hãng: 13 ứng viên tờ hãng ở 12 / 13 lượt, trước đó 2 ở 1 lượt; 12 × 3, 1 × 2); 5 không: HSMT 1 pha ×2 (601829 cỡ 15 kVA,
   613475), không đọc được tần số ×3 (604739 ×2 "50 Hz/60 Hz", 612866).
 - **17 cấu hình của báo cáo 3c:** 11 nhận ứng viên, 6 không (lý do trên); 4 / 11 có dòng chào không còn trong 30 dòng prep hôm nay.
   3c: 0 / 17 điền. 3d: 11 / 17 được đưa ứng viên; mô phỏng (agent giả đặt Đ1) 5 / 5 giữ đúng nhãn. **Agent chấm đạt: CHƯA ĐO.**
