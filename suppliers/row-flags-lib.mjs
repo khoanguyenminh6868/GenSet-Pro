@@ -86,7 +86,9 @@ export function absurdOf(s, o, ctx) {
     if (L < 0.05 || L > 300) return false;
     return pk ? L / pk >= 0.01 && L / pk <= 0.3 : true;
   }
-  const v = oneNum(s.value), first = nums(v)[0];
+  // Voltage / speed: groups of exactly three digits are a list ("220,230,240"), "1,500" / "13,800" is one number.
+  const list = (key === "voltage" || key === "speed") && /^\D*\d{3}(,\d{3})+\D*$/.test(String(s.value));
+  const v = list ? String(s.value) : oneNum(s.value), first = nums(v)[0];
   if (checkSpec(s.key, { ...s, value: v }, o) !== false) return checkSpec(s.key, { ...s, value: v }, o);
   if (key === "voltage") return nums(v).some((x) => VOLTS.has(x));
   if (key === "speed") return nums(v).some((x) => RPM.has(x));

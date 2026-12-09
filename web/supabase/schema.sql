@@ -23,8 +23,9 @@ $$;
 alter table public.docs enable row level security;
 alter table public.members enable row level security;
 
+-- docs: members read everything; writes are split by role (R024, Khoa 09/12/2026), see "docs: ghi theo vai trò" below
+-- (it needs is_superadmin(), defined further down).
 drop policy if exists docs_members on public.docs;
-create policy docs_members on public.docs for all to authenticated using (public.is_member()) with check (public.is_member());
 
 drop policy if exists members_read on public.members;
 create policy members_read on public.members for select to authenticated using (public.is_member());
@@ -58,6 +59,34 @@ create or replace function public.is_superadmin() returns boolean
 language sql stable security definer set search_path = public as $$
   select exists (select 1 from public.members where email = lower(auth.jwt() ->> 'email') and role = 'superadmin')
 $$;
+
+-- docs: ghi theo vai trò (R024, Khoa 09/12/2026). Mọi thành viên ĐỌC mọi tài liệu. Ghi (insert / update / delete) bằng quyền
+-- người đăng nhập: superadmin mọi `coll`; thành viên khác CHỈ các `coll` trang ghi thẳng cho mọi người (danh sách cho phép,
+-- `coll` mới mặc định bị khoá): dữ liệu người dùng (seen, tracked, manual, deleted, quote, prefs, supalias, supfav), loại trừ /
+-- xoá NCC (supexcl, supdeleted: không tính là "duyệt") và 6 kết quả bot trang ghi hộ (compare, hsdt, configmatch, tlkt,
+-- hsmt / hsmttext, translation CHỈ id đuôi "_edit"). settings, rowok (duyệt), mọi kết quả bot khác và mọi *req chỉ superadmin;
+-- bot, /api/* và workflow ghi bằng service role nên không qua RLS. Thêm `coll` trang ghi thẳng thì thêm ở đây VÀ
+-- web/api/test/schema-rls.test.mjs (test so với chỗ ghi trong index.html).
+create or replace function public.docs_member_can_write(p_coll text, p_id text) returns boolean
+language sql immutable as $$
+  select p_coll in ('seen', 'tracked', 'manual', 'deleted', 'quote', 'prefs', 'supalias', 'supfav', 'supexcl', 'supdeleted',
+                    'compare', 'hsdt', 'configmatch', 'tlkt', 'hsmt', 'hsmttext')
+      or (p_coll = 'translation' and p_id like '%\_edit')
+$$;
+
+drop policy if exists docs_members on public.docs;
+drop policy if exists docs_read on public.docs;
+drop policy if exists docs_insert on public.docs;
+drop policy if exists docs_update on public.docs;
+drop policy if exists docs_delete on public.docs;
+create policy docs_read on public.docs for select to authenticated using ((select public.is_member()));
+create policy docs_insert on public.docs for insert to authenticated
+  with check ((select public.is_superadmin()) or ((select public.is_member()) and public.docs_member_can_write(coll, id)));
+create policy docs_update on public.docs for update to authenticated
+  using ((select public.is_superadmin()) or ((select public.is_member()) and public.docs_member_can_write(coll, id)))
+  with check ((select public.is_superadmin()) or ((select public.is_member()) and public.docs_member_can_write(coll, id)));
+create policy docs_delete on public.docs for delete to authenticated
+  using ((select public.is_superadmin()) or ((select public.is_member()) and public.docs_member_can_write(coll, id)));
 
 create table if not exists public.activity_log (
   id bigint generated always as identity primary key,

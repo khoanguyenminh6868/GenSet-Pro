@@ -402,6 +402,26 @@
         "| DP126CBK | ECO"
       ],
       "file": "sources/hd-hyundai-infracore/1012.md"
+    },
+    {
+      "n": 7001,
+      "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/e77ccaac-c90b-4d0d-a177-f192f3ab5d62",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "DP054CA       125         114   150           136     111        139        101         126   131        164         118        148"
+      ],
+      "file": "sources/hd-hyundai-infracore/7001.md"
+    },
+    {
+      "n": 7002,
+      "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d536cf68-91ab-4d8c-a6a6-802a32169f5c",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "DP023CAP  L3        TI         1.8       90 x 94         30 / 27 / 19         38 / 34 / 24                  728 x 555 x 730  220     EPA Tier 4 Final"
+      ],
+      "file": "sources/hd-hyundai-infracore/7002.md"
     }
   ],
   "confidence": "medium",

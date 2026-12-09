@@ -584,7 +584,8 @@ export function makerSheetUses(facts, byId, uses = [], key = null) {
     const joined = parts.length > 1;
     // Cặp makerConstCells ghép từ hai dòng "| Bore | 111mm" + "| Stroke | 139mm" (soát #1361 N1): `sheetMm` chỉ nhận ô ghi mm, nên CẢ HAI ô đã ghi
     // mm; giá trị ghép mang "mm" như nguồn ghi, để chuẩn hoá ra đơn vị mm và gộp với mục "111 × 139" mm sẵn có (không thành mục thiếu đơn vị).
-    const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p))) ? `${f.value} mm` : f.value;
+    // Nhãn ghi mm ("| Bore mm | 159" + "| Stroke mm | 190", Cummins QSK60-G6, brochure-nhieu-model 09/12/2026) cũng là ô ghi mm.
+    const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p)) || /^\|\s*(?:bore|stroke)\s*\(?mm\)?\s*\|/i.test(String(p))) ? `${f.value} mm` : f.value;
     out.push({ kind: "engine", supplierId: s.id, n: t.n, table: ti, row, model: null, line: joined ? null : f.line,
       ...(joined ? { lines: { rows: parts, header: [] } } : {}), specs: [{ key: f.key, label: f.label, value, ...(joined ? { joinedCells: true } : {}) }], makerSheet: true });
   }

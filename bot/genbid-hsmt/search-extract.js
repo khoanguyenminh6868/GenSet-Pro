@@ -15,7 +15,8 @@ await (async () => {
   document.querySelectorAll("*").forEach((el) => { if (el.__vue__ && !list) walk(el.__vue__.$root); });
   if (!list) return { error: "Không thấy kết quả tìm kiếm trên trang (có thể đang hiện CAPTCHA hoặc trang chưa tải xong)." };
   // Giờ trên muasamcong là giờ Việt Nam, không kèm múi giờ.
-  const utc = (s) => (s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00").toISOString() : null);
+  // Ngày hỏng của cổng thành trống, không văng RangeError.
+  const utc = (s) => { const d = s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00") : null; return d && !isNaN(d) ? d.toISOString() : null; };
   const P = "egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2";
   const link = (t) => {
     // Luôn trỏ tới bước TBMT như feed cũ (gói chào giá trực tuyến có stepCode khác nhưng trang TBMT vẫn mở được).

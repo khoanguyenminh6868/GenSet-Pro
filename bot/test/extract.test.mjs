@@ -271,7 +271,7 @@ test("nhà thầu, biên bản mở thầu: một dòng mỗi phần khi nộp n
   ] };
   const r = await runSnippet("bidders-extract.js", { root: vueRoot({ dtlRoundMngRes: { bidSubmissionByContractorViewResponse: mt } }) });
   assert.equal(r.final, false);
-  assert.deepEqual(r.list.map((x) => [x.taxCode, x.note, x.bidPrice, x.discount, x.priceAfterDiscount]), [["0101", "P1", 100, "", 100], ["0202", "", 150, "2", 150], ["0101", "P2", 200, "5", 190]]);
+  assert.deepEqual(r.list.map((x) => [x.taxCode, x.note, x.bidPrice, x.discount, x.priceAfterDiscount]), [["0101", "P1", 100, "", 100], ["0202", "P1", 150, "2", 150], ["0101", "P2", 200, "5", 190]]);
 });
 
 test("nhà thầu: trang chưa có kết quả thì trả lỗi kèm số TBMT", async () => {
@@ -364,4 +364,39 @@ test("tệp trùng tên với bản đã đánh số sẵn trên trang: không h
   const downloads = ["Appendix.pdf", "Appendix (1).pdf", "Appendix.pdf"].map((name, i) => ({ id: `${id(i + 1)},${name}` }));
   const r = await runSnippet("files-extract.js", { downloads, search: "?notifyNo=IB1" });
   assert.deepEqual(r.files.map((f) => f.name), ["Appendix.pdf", "Appendix (1).pdf", "Appendix (2).pdf"]);
+});
+
+// ---------- các điểm "nên sửa" của soát #1397 (09/12/2026) ----------
+test("kết quả chưa có danh sách nhà thầu, gói nhiều phần: ghi tên phần ở từng dòng", async () => {
+  const kq = { lotResultDTO: [{ lotNo: "P1", lotName: "Phần 1" }, { lotNo: "P2", lotName: "Phần 2" }], lotOpenDetails: [
+    { contractorCode: "vn1", contractorName: "A", lotNo: "P1", lotPrice: 900, lotFinalPrice: 900, succBidderYn: "Y", succBidderPrice: 900 },
+    { contractorCode: "vn1", contractorName: "A", lotNo: "P2", lotPrice: 800, lotFinalPrice: 800, noSuccBidderRson: "Xếp hạng 2" },
+  ] };
+  const r = await runSnippet("bidders-extract.js", page(kq));
+  assert.deepEqual(r.list.map((x) => x.note), ["Phần 1 · Trúng thầu, giá trúng 900", "Phần 2 · Không được chọn: Xếp hạng 2"]);
+});
+test("biên bản mở thầu, gói nhiều phần mà nhà thầu chỉ dự một phần: vẫn ghi tên phần", async () => {
+  const mt = { bidSubmissionDTOList: [
+    { contractorCode: "vn1", contractorName: "A", lotNoValueDTOList: [{ lotNo: "P1", lotName: "Phần 1", lotPrice: 900 }] },
+    { contractorCode: "vn3", contractorName: "C", lotNoValueDTOList: [{ lotNo: "P1", lotName: "Phần 1", lotPrice: 950 }, { lotNo: "P2", lotName: "Phần 2", lotPrice: 100 }] },
+  ] };
+  const r = await runSnippet("bidders-extract.js", { root: vueRoot({ dtlRoundMngRes: { bidSubmissionByContractorViewResponse: mt } }) });
+  assert.deepEqual(r.list.map((x) => [x.name, x.bidPrice, x.note]).sort(), [["A", 900, "Phần 1"], ["C", 100, "Phần 2"], ["C", 950, "Phần 1"]]);
+});
+test("phần có người trúng mà dsHhKq chỉ có vỏ của nhà thầu thua: hàng rỗng và có audit", async () => {
+  const r = await hist(lotWith([wrap("vn2", "Hàng bên thua")], [c("vn1", "Trúng", 5, { bidResult: 1 }), c("vn2", "Thua", 6)]));
+  assert.deepEqual(r.lots[0].goods, []);
+  assert.deepEqual(r.audit.map((x) => x.what), ["dsHhKq chỉ có vỏ của nhà thầu thua"]);
+});
+test("liên danh mang mã thành viên ở dòng gắn contractorCode hoặc bảng formValue: giữ hàng, có audit; mã nhà thầu thua có tên thì không", async () => {
+  const bidders = [c("vn1", "Trúng", 5, { bidResult: 1 }), c("vn2", "Thua", 6)];
+  const tab = (name) => [{ name, codeGood: "X", manufacturer: "Hãng", quantity: "1", unit: "Bộ", priceUnit: "5" }];
+  const lot = (goods) => ({ lotResultDTO: [{ lotNo: "BP1", lotPrice: 1, goodsList: JSON.stringify(goods), contractorList: bidders }] });
+  const a = await hist(lot([fv("vn2", tab("Hàng bên thua")), fv("vnTV", tab("Hàng liên danh"))]));
+  assert.deepEqual(a.lots[0].goods.map((g) => g.name), ["Hàng liên danh"]);
+  assert.equal(a.audit.some((x) => /mã lạ/.test(x.what)), true);
+  const b = await hist(lot([{ lotNo: "BP1", contractorCode: "vn2", ...tab("Hàng bên thua")[0] }, { lotNo: "BP1", contractorCode: "vnTV", ...tab("Hàng liên danh")[0] }]));
+  assert.deepEqual(b.lots[0].goods.map((g) => g.name), ["Hàng liên danh"]);
+  const d = await hist(lot([fv("vn2", tab("Hàng bên thua"))]));
+  assert.deepEqual(d.lots[0].goods, []);
 });

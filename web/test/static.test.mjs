@@ -141,11 +141,42 @@ test("lưu bản sửa của gói A không bị huỷ khi sửa gói B ngay sau"
     setTimeout: (f) => { timers.set(++seq, f); return seq; },
     clearTimeout: (id) => { timers.delete(id); },
   };
-  vm.runInNewContext(decl + "\n" + fnBody("saveTrEdit") + "\n" + fnBody("saveHsEdit") + "\nthis.saveTrEdit = saveTrEdit; this.saveHsEdit = saveHsEdit;", ctx);
+  vm.runInNewContext(decl + "\n" + fnBody("saveTrEdit") + "\n" + fnBody("saveHsEdit") + "\n" + fnBody("savedNote") + "\nthis.saveTrEdit = saveTrEdit; this.saveHsEdit = saveHsEdit;", Object.assign(ctx, { toast: () => {}, findTender: () => null }));
   ctx.saveTrEdit("A", "x"); ctx.saveTrEdit("B", "y");
   ctx.saveHsEdit("A", "title", "a2"); ctx.saveHsEdit("B", "title", "b2");
   for (const f of timers.values()) f();
   assert.deepEqual(writes.sort(), ["hsdt/A", "hsdt/B", "translation/A_edit", "translation/B_edit"]);
+});
+
+// Soát #1412 N1: lượt lưu của gói A xong khi đang mở gói B không ghi "Đã lưu" / "Chưa lưu được" lên màn B; lỗi của A báo bằng toast.
+test("dòng trạng thái lưu chỉ ghi lên màn của chính gói đó", async () => {
+  const el = { textContent: "" }, toasts = [];
+  const ctx = { $: () => el, state: { open: "B" }, toast: (m) => toasts.push(m), findTender: (k) => ({ notifyNo: "TBMT-" + k }) };
+  vm.runInNewContext(fnBody("savedNote") + "\nthis.savedNote = savedNote;", ctx);
+  ctx.savedNote("#trSaved", "A", true);
+  assert.equal(el.textContent, "");
+  ctx.savedNote("#hsSaved", "A", false);
+  assert.equal(el.textContent, "");
+  assert.deepEqual(toasts, ["Chưa lưu được chỉnh sửa của gói TBMT-A."]);
+  ctx.state.open = "A";
+  ctx.savedNote("#trSaved", "A", true);
+  assert.equal(el.textContent, "Đã lưu chỉnh sửa.");
+});
+
+// Soát #1408 N1: ghi "đã đối chiếu" thất bại mà trong lúc chờ đã có bản compare mới về thì không đè bản mới bằng bản cũ.
+test("đánh dấu đã đối chiếu lỗi không đè bản compare mới về trong lúc chờ", async () => {
+  const cur = { result: {}, at: "1" }, newer = { result: {}, at: "2" };
+  const ctx = { state: { compare: { K: cur } }, refreshSubmitBtn: () => {}, toast: () => {} };
+  ctx.dbSet = async () => { ctx.state.compare = { ...ctx.state.compare, K: newer }; return false; };
+  const at = APP.search(/^async function acceptCompare\(/m), end = APP.indexOf("\n}\n", at);
+  assert.ok(at >= 0, "không thấy async function acceptCompare");
+  vm.runInNewContext(APP.slice(at, end + 2) + "\nthis.acceptCompare = acceptCompare;", ctx);
+  await ctx.acceptCompare("K");
+  assert.equal(ctx.state.compare.K, newer);
+  ctx.dbSet = async () => false;
+  ctx.state.compare = { K: cur };
+  await ctx.acceptCompare("K");
+  assert.equal(ctx.state.compare.K, cur);
 });
 
 // R313: helper h`` chỉ chèn nguyên văn HTML do raw() tạo ra; object đến từ dữ liệu (JSON có khoá __html) phải được escape.

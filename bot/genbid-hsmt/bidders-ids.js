@@ -22,7 +22,8 @@ await (async () => {
   const t = list.find((x) => x.notifyNo === NOTIFY);
   if (!t) return { notifyNo: NOTIFY, found: false };
   const has = (v) => v && v !== "undefined";
-  const utc = (s) => (s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00").toISOString() : null);
+  // Ngày hỏng của cổng thành trống, không văng RangeError.
+  const utc = (s) => { const d = s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00") : null; return d && !isNaN(d) ? d.toISOString() : null; };
   const portal = {
     id: t.id, notifyId: t.notifyId || t.id, bidOpenId: has(t.bidOpenId) ? t.bidOpenId : null, inputResultId: has(t.inputResultId) ? t.inputResultId : null,
     processApply: t.processApply, bidMode: t.bidMode, bidForm: t.bidForm, planNo: t.planNo, isInternet: Number(t.isInternet) ? 1 : 0,
