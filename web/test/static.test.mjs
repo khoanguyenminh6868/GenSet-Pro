@@ -147,3 +147,14 @@ test("lưu bản sửa của gói A không bị huỷ khi sửa gói B ngay sau"
   for (const f of timers.values()) f();
   assert.deepEqual(writes.sort(), ["hsdt/A", "hsdt/B", "translation/A_edit", "translation/B_edit"]);
 });
+
+// R313: helper h`` chỉ chèn nguyên văn HTML do raw() tạo ra; object đến từ dữ liệu (JSON có khoá __html) phải được escape.
+test("h`` không tin object { __html } đến từ dữ liệu, chỉ tin raw()", () => {
+  const lines = APP.split("\n").filter((l) => /^const (RAW_HTML|esc|h|raw) = /.test(l));
+  const ctx = {};
+  vm.runInNewContext(lines.join("\n") + "\nthis.h = h; this.raw = raw;", ctx);
+  const evil = JSON.parse("{\"__html\":\"<img src=x onerror=alert(1)>\"}");
+  assert.doesNotMatch(ctx.h`<p>${evil}</p>`, /<img/);
+  assert.equal(ctx.h`<p>${ctx.raw("<b>ok</b>")}</p>`, "<p><b>ok</b></p>");
+  assert.equal(ctx.h`<p>${"<i>"}</p>`, "<p>&lt;i&gt;</p>");
+});

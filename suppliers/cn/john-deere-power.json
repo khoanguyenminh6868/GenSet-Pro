@@ -980,7 +980,8 @@
         "| Bore and Stroke – mm (in) | 106 x 127 (4.2 x 5.0)",
         "| Weight, dry – kg (lb) | 770 (1698)",
         "| Engine Type | In-line, 4-cycle",
-        "| Aspiration | Turbocharged and air-to-air"
+        "| Aspiration | Turbocharged and air-to-air",
+        "| Displacement – L (cu in) | 6.8 (415)"
       ]
     },
     {
@@ -994,7 +995,8 @@
         "| Weight, dry-- kg (lb) | 491 (1082)",
         "| Compression Ratio | 19.0 : 1",
         "| Engine Type | In-line, 4-cycle",
-        "| Aspiration | Turbocharged and air-to-air"
+        "| Aspiration | Turbocharged and air-to-air",
+        "| Displacement - L (cu in) | 4.5 (275)"
       ]
     }
   ]

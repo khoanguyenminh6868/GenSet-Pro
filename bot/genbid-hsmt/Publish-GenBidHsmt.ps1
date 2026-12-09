@@ -29,6 +29,8 @@ param(
 )
 # gh ghi ra stderr cả khi chỉ báo "release not found"; lỗi thật được kiểm tra qua $LASTEXITCODE.
 $ErrorActionPreference = 'Continue'
+# Mã gói thành tên thư mục bị xoá / ghi bên dưới: chỉ chữ, số, gạch.
+if ($Key -notmatch '^[A-Za-z0-9][A-Za-z0-9_-]*$') { throw "Mã gói không hợp lệ: $Key" }
 if (-not $Src) { $Src = Join-Path ([Environment]::GetFolderPath('UserProfile')) "Downloads/GenBid-HSMT/$Key" }
 $utf8 = New-Object Text.UTF8Encoding $false
 # Linux (sandbox Vercel): pwsh, thư mục tạm của hệ điều hành ($env:TEMP chỉ có trên Windows).
@@ -64,8 +66,13 @@ function Send-WebDocs([object[]]$rows) {
         New-Item -ItemType Directory -Force $cdir | Out-Null
         [IO.File]::WriteAllText([IO.Path]::Combine($cdir, "$($r.id).json"), ($r.data | ConvertTo-Json -Depth 16), $utf8)
     }
-    & $PsExe -NoProfile @PsPolicy -File (Join-Path $PSScriptRoot 'Post-GenBidDocs.ps1') -Dir $post | Write-Host
-    $ok = $LASTEXITCODE -eq 0
+    # Thử lại khi lỗi tạm thời: bỏ ngang giữa các lô chữ thì web giữ chữ lẫn cũ mới. Ghi theo id nên gửi lại vô hại.
+    for ($try = 1; $try -le 3; $try++) {
+        & $PsExe -NoProfile @PsPolicy -File (Join-Path $PSScriptRoot 'Post-GenBidDocs.ps1') -Dir $post | Write-Host
+        $ok = $LASTEXITCODE -eq 0
+        if ($ok -or $try -eq 3) { break }
+        Start-Sleep -Seconds (5 * $try)
+    }
     Remove-Item -Recurse -Force $post
     $ok
 }
@@ -152,9 +159,15 @@ $stage = Join-Path $TmpDir "genbid-$Key"
 if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
 New-Item -ItemType Directory $stage | Out-Null
 $items = @()
+# Tên asset có mốc giờ: lượt mới không đè lên asset web đang trỏ tới.
+$ver = (Get-Date).ToString('yyMMddHHmmssfff')
+# GenBid-HSMT.ps1 để lại dấu này khi không tải được hết danh sách.
+$miss = Join-Path $Src '.thieu.part'
+$partial = if (Test-Path -LiteralPath $miss) { "Chỉ tải được $((Get-Content -LiteralPath $miss -TotalCount 1)) tệp, bấm Lấy lại tệp." } else { '' }
+$stale = @()   # asset của lượt trước: chỉ xoá sau khi web đã trỏ sang tệp mới
 for ($i = 0; $i -lt $keep.Count; $i++) {
     $ext = ($keep[$i].Extension.ToLower() -replace '[^a-z0-9.]', '')
-    $an = '{0:D2}{1}' -f ($i + 1), $ext
+    $an = '{0}-{1:D2}{2}' -f $ver, ($i + 1), $ext
     Copy-Item $keep[$i].FullName (Join-Path $stage $an)
     $items += [pscustomobject]@{ name = $keep[$i].Name; size = $keep[$i].Length; assetName = $an }
 }
@@ -168,7 +181,7 @@ if ($items) {
         if ($LASTEXITCODE -ne 0) { throw "Không tải được tệp lên release $tag." }
         $want = @($items.assetName)
         $old = gh release view $tag --repo $Repo --json assets | ConvertFrom-Json
-        foreach ($a in $old.assets) { if ($want -notcontains $a.name) { gh release delete-asset $tag $a.name --repo $Repo --yes } }
+        $stale = @($old.assets | Where-Object { $want -notcontains $_.name } | ForEach-Object { $_.name })
     } else {
         gh release create $tag --repo $Repo --target hsmt-inbox --title "HSMT $Key" --notes 'Tệp HSMT tải từ muasamcong (VNeGP Agent).' @up
         if ($LASTEXITCODE -ne 0) { throw "Không tạo được release $tag." }
@@ -182,7 +195,7 @@ if ($items) {
 }
 Remove-Item -Recurse -Force $stage
 
-$err = @($skipped) + @(if (-not $all) { $Reason })
+$err = @($skipped) + @(if (-not $all) { $Reason }) + @(if ($partial -and $all) { $partial })
 if (-not $NoInbox) {
     $dir = Join-Path $Clone "inbox\$Key"
     if (Test-Path $dir) { Remove-Item -Recurse -Force $dir }
@@ -194,6 +207,7 @@ if (-not $NoInbox) {
     if ($err) { [IO.File]::WriteAllText((Join-Path $dir 'error.txt'), (($err -join "`n") + "`n"), $utf8) }
 }
 
+# -NoCommit không cập nhật web nên asset cũ ($stale) được giữ; lượt thường sau đó sẽ dọn. Hiện chỉ test dùng.
 if (-not $NoCommit) {
     if (-not $NoInbox) {
         git -C $Clone add -A "inbox/$Key"
@@ -235,6 +249,7 @@ if (-not $NoCommit) {
                 $direct = Send-WebDocs @($i..([Math]::Min($i + 14, $parts.Count - 1)) | ForEach-Object { @{ coll = 'hsmttext'; id = "${Key}_$_"; data = @{ text = $parts[$_] } } })
             }
             if ($direct) {
+                if ($req -and $partial) { $req.error = $partial }
                 $rows = @(@{ coll = 'hsmt'; id = $Key; data = $hsmt }) + @(if ($req) { @{ coll = 'hsmtreq'; id = $Key; data = $req } })
                 $direct = Send-WebDocs $rows
             }
@@ -244,6 +259,8 @@ if (-not $NoCommit) {
         } else { $direct = $true }
     } catch { Write-Host "Không ghi thẳng được lên bản web: $($_.Exception.Message)"; $direct = $false }
     if ($direct) { Write-Host "Đã ghi $Key lên bản web ($($files.Count) tệp)." }
+    # $webUpdated: web đã trỏ sang tệp mới. $answered: yêu cầu trên web đã có câu trả lời.
+    $webUpdated = $direct; $answered = $direct
     if ($RequestedAt -and -not $direct) {
         # Ghi thẳng không được: chờ Action "hsmt inbox" đánh dấu hsmtreq/<TBMT>; nếu Action lỗi, hoặc không
         # chạy vì danh sách tệp không đổi, thì tự ghi hsmtreq để trang thôi hiện "đang chờ".
@@ -265,9 +282,10 @@ if (-not $NoCommit) {
         if ($null -ne $webError) {
             $req.doneAt = Now-Iso
             $req.error = $webError
-            Send-WebDocs @(@{ coll = 'hsmtreq'; id = $Key; data = $req }) | Out-Null
-        }
+            $answered = Send-WebDocs @(@{ coll = 'hsmtreq'; id = $Key; data = $req })
+        } else { $webUpdated = $true; $answered = $true }
     }
+    if ($webUpdated -and -not $partial) { foreach ($n in $stale) { gh release delete-asset $tag $n --repo $Repo --yes } }
     # Gói chưa có bản phân tích đầy đủ: xếp vào hàng chờ Phân tích, để bot chạy lượt phân tích ngay sau lượt lấy tệp.
     if ($QueueAnalysis -and $files) {
         $a = Get-WebDoc 'analysis'
@@ -275,7 +293,8 @@ if (-not $NoCommit) {
             if (Send-WebDocs @(@{ coll = 'analysisreq'; id = $Key; data = @{ notifyNo = $Key; requestedAt = (Now-Iso); from = 'agent' } })) { Write-Host "Đã xếp $Key vào hàng chờ phân tích." }
         }
     }
-    if ($RequestedAt) {
+    # Không ghi "đã làm" khi web chưa nhận được gì: bot còn báo lỗi cho yêu cầu đó.
+    if ($RequestedAt -and $answered) {
         $st =if (Test-Path $StateFile) { Get-Content $StateFile -Raw -Encoding UTF8 | ConvertFrom-Json } else { [pscustomobject]@{ done = @() } }
         $st.done = @($st.done) + "$Key|$RequestedAt"
         [IO.File]::WriteAllText($StateFile, ($st | ConvertTo-Json -Compress), $utf8)

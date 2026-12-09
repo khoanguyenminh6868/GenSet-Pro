@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-07T12:51:10.364Z
+  modified: 2026-12-09T03:16:34.265Z
 ---
 
 Bot chạy từ `C:\Projects\GenSet Pro\genbid-hsmt\` (KHÔNG từ repo); bản sao trong git ở `bot/` (`bot/genbid-hsmt/`, `bot/claude/` skills + bộ nhớ, `bot/windows-tasks/`, `Install-GenBidBot.ps1`, `Backup-GenBidBot.ps1`). Luật Backup / Stop hook / token: `CLAUDE.md` của repo.
@@ -18,6 +18,8 @@ Bot chạy từ `C:\Projects\GenSet Pro\genbid-hsmt\` (KHÔNG từ repo); bản 
 - Restart sau khi sửa `GenBid-Bot.ps1` (vòng điều phối nạp MỘT lần; kiểm không có lượt đang chạy); không restart thì yêu cầu bị bỏ qua im lặng. `genbid-sync.js`, `config-bot.mjs`, `bidprice-bot.mjs` chạy tiến trình mới mỗi lượt, nhưng `config-bot.mjs run` đang chạy giữ code cũ tới khi thoát. Yêu cầu "chưa xong" → so CreationDate tiến trình với LastWriteTime script.
 - Tác vụ chạy `conhost.exe --headless powershell.exe … GenBid-Bot.ps1`; End tác vụ chỉ tắt conhost, bot thấy conhost mất thì tự thoát (≤ 15 s); lượt con chạy chung console ẩn và sống tiếp khi bot thoát.
 - **Thử script bot ở `C:\Projects\GenSet Pro\genbid-test\`**, không đặt tệp lạ trong `genbid-hsmt\` (Stop hook chạy cả trong `claude -p` của bot → lượt bot lỗi). Thử cục bộ: chép script, đổi mutex `Global\GenBidBot`, chạy với `-Root/-RepoDir/-Endpoint` trỏ web giả.
+- Thay đổi bot đi qua PR còn chờ soát: KHÔNG chép sang `genbid-hsmt\` và không chạy Backup trước khi merge (Stop hook chặn mọi phiên); merge xong mới `update-bot`.
+- **Khoa (09/12/2026):** không làm mục soát R188 (cách ly agent đọc HSMT); đừng đề xuất lại.
 - Máy mới / "setup bot trên máy khác" → skill `genbid-setup` (`bot/SETUP-CLAUDE.md`).
 
 **Kiến trúc (03/11):** `GenBid-Bot.ps1` chỉ điều phối, mỗi lượt là tiến trình con `-Job <tệp>` (`.genbid-bot-jobs\`). 3 nhóm: browser (Lấy tệp / Sync / lịch, một lượt), ai (không giới hạn, Khoa), config (một `config-bot.mjs run` cho mọi gói, đọc hàng chờ mỗi 20 s; chạy cả Tìm NCC, Tìm Thông Số, giá). Bot lấy yêu cầu từ Vercel `/api/requests`.

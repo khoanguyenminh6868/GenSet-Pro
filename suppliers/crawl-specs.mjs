@@ -310,6 +310,24 @@ export function tablesOf(text) {
   return [...out, ...cut];
 }
 
+// The old tables and saved text of the pages that failed, numbered from `n` on. A page with no saved file is left out
+// (merge-specs dropped it as a repeat of another page's table).
+export function carryOver(old, failed, found, n, read) {
+  const bare = (u) => String(u || "").replace(/\/$/, ""), lost = new Set(failed.map(bare)), have = new Set(found.map((t) => bare(t.url)));
+  const out = { found: [], pages: [] }, numbered = new Map();
+  for (const t of old) {
+    if (!lost.has(bare(t.url)) || have.has(bare(t.url))) continue;
+    if (!numbered.has(t.n)) {
+      const body = n <= 999 ? read(t.n) : null;
+      // The file of that number must be this page's own (numbers are given again on every crawl).
+      numbered.set(t.n, body && bare(body.split("\n", 1)[0].replace(/^URL:\s*/, "")) === bare(t.url) ? n : null);
+      if (numbered.get(t.n)) out.pages.push({ n: n++, body });
+    }
+    if (numbered.get(t.n)) out.found.push({ ...t, n: numbered.get(t.n) });
+  }
+  return out;
+}
+
 async function crawl(id) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
   if (!rec.website) return { id, pages: 0, rows: 0 };
@@ -317,7 +335,7 @@ async function crawl(id) {
   // lines as the last one (a site that is down or blocks the crawler never wipes what was found before).
   // A company with a second website (otherWebsites: hichaipower.com of kaihua-genset) has each site crawled in turn,
   // each with its own page budget.
-  const seen = new Set(), found = [], pages = []; let fetched = 0, n = 101;
+  const seen = new Set(), found = [], pages = [], failed = []; let fetched = 0, n = 101;
   for (const site of websitesOf(rec)) {
   const host = new URL(site).hostname.replace(/^www\.|^m\./, "");
   const queue = [...rec.sources.filter((s) => s.n < 101).map((s) => s.url).filter((u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, "") === host; } catch { return false; } }), site];
@@ -325,7 +343,7 @@ async function crawl(id) {
   while (queue.length && read < MAX) {
     const u = queue.shift().replace(/\/$/, "");
     if (seen.has(u)) continue; seen.add(u);
-    let page; try { page = await get(u); fetched++; read++; } catch (e) { if (process.env.DEBUG) console.log("  x", u, e.message); continue; }
+    let page; try { page = await get(u); fetched++; read++; } catch (e) { if (!/^HTTP (404|410)\b/.test(e.message)) failed.push(u); if (process.env.DEBUG) console.log("  x", u, e.message); continue; }
     if (process.env.DEBUG) console.log("  +", u);
     // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
     if (u === site.replace(/\/$/, "")) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
@@ -340,11 +358,14 @@ async function crawl(id) {
     for (const l of linksOf(page.html, page.url, host, lang)) if (!seen.has(l.replace(/\/$/, ""))) (STRONG.test(l) ? queue.unshift(l) : MODELISH.test(l) ? queue.splice(Math.min(queue.length, 20), 0, l) : queue.push(l));
   }
   }
+  const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
+  const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [];
+  // A page that did not answer this time keeps its tables, even when other pages make up the number of lines.
+  const back = carryOver(old, failed, found, n, (m) => { const f = path.join(dir, `${m}.md`); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null; });
+  found.push(...back.found); pages.push(...back.pages);
   const rows = found.reduce((a, t) => a + t.rows.length, 0);
-  const specFile = path.join(ROOT, "specs", `${id}.json`);
-  const oldRows = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")).reduce((a, t) => a + t.rows.length, 0) : 0;
+  const oldRows = old.reduce((a, t) => a + t.rows.length, 0);
   if (rows < oldRows || (!rows && !oldRows && fs.existsSync(specFile))) return { id, fetched, pages: pages.length, rows, kept: oldRows };
-  const dir = path.join(ROOT, "sources", id);
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^\d{3}\.md$/.test(f)) fs.rmSync(path.join(dir, f));
   if (pages.length) fs.mkdirSync(dir, { recursive: true });
   for (const p of pages) fs.writeFileSync(path.join(dir, `${p.n}.md`), p.body, "utf8");

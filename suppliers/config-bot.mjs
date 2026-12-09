@@ -1147,7 +1147,8 @@ export function modelFacts(cat, suppliers = []) {
         // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
         // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
         if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
-        const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v));
+        // dung tích "9.3 (567.5)" dưới nhãn "litres (in3)": chỉ khi dòng có đúng một ô giá trị (tờ nhiều cột model thì không biết cột).
+        const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v)) || (key === "disp" && c.length === 2 && CAT.dispTwo(c[0], c[1]) ? c[1] : undefined);
         if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
       if (own === "engine") addMakerConst(s, t, models[0]);
@@ -5776,7 +5777,9 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
   // PR 3b (soát #1381 N1): cả nửa "thêm" của makerAltFix cũ — động cơ có dòng trong 30 dòng KHÔNG ghi đầu phát — dựng sau nhóm "dưới mức".
   const topOk = (top || []).filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key);
   const fixFirst = new Set(topOk.filter((r) => r.a?.model && fit(r.a.model).state === "below").map((r) => r.e.key));
-  const fixNoAlt = new Set(topOk.filter((r) => !r.a?.model && !fixFirst.has(r.e.key)).map((r) => r.e.key));
+  // Soát #1382 R2 (PR 4): động cơ đã có dòng GHI đầu phát trong 30 dòng (đã có cấu hình NCC chào đủ) không vào nhóm "không đầu phát".
+  const altRow = new Set(topOk.filter((r) => r.a?.model).map((r) => r.e.key));
+  const fixNoAlt = new Set(topOk.filter((r) => !r.a?.model && !fixFirst.has(r.e.key) && !altRow.has(r.e.key)).map((r) => r.e.key));
   const engines = [...[...byEngine].filter(([k]) => fixFirst.has(k)), ...[...byEngine].filter(([k]) => fixNoAlt.has(k)), ...[...byEngine].filter(([k]) => !fixFirst.has(k) && !fixNoAlt.has(k))];
   // The suppliers of this run (a row in it), for a controller no supplier of the engine offers (PR 3: NCC chào trước tờ hãng).
   const runIds = [...new Set(ok.map((r) => r.u.supplierId))].sort(cmpStr);
@@ -5834,12 +5837,12 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
       controller = { model: o.model, make: c.make, src: { kind: "controller", supplierId: id, ...(o.src?.length ? { n: o.src[0] } : {}), line: o.line } };
       ctlBy = id; ctlWhy = `NCC ${id} chào${ids.includes(id) ? "" : ` (không có dòng động cơ ${e.model})`}; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu`;
     };
-    let other = null;
+    let other = null, sheetLow = null;
     const own = offeredIn(ids);
     if (own) take(own);
     else {
       other = offeredIn(runIds.filter((x) => !ids.includes(x)));
-      const sheetLow = other && ordered.find((c) => c.make === other.c.make && makerCtl(c.model));
+      sheetLow = other && ordered.find((c) => c.make === other.c.make && makerCtl(c.model));
       if (other && (!sheetLow || step(other.c) <= step(sheetLow))) {
         take(other);
         controller.askBy = { supplierId: other.id, model: other.o.model };
@@ -5847,11 +5850,13 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
         other = null;
       }
     }
+    // Soát #1382 R3: bộ tờ hãng được chọn có thể KHÁC hãng bộ NCC khác chào (601829-80 InteliLite ↔ DSE); "bậc cao hơn" so với bộ thấp
+    // nhất tờ hãng CÙNG hãng (`sheetLow`), nên ghi tên bộ đó khi nó không phải bộ được chọn.
     if (!controller) for (const c of ordered) {
       const f = makerCtl(c.model);
       if (!f) continue;
       controller = { model: c.model, make: c.make, src: { kind: "maker", supplierId: f.supplierId, n: f.n } };
-      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${other ? `; NCC ${other.id} (không có dòng động cơ ${e.model}) chào ${other.o.model}, bậc cao hơn` : ""}`;
+      ctlWhy = `theo datasheet hãng ${c.make}, NCC chưa chào; thấp nhất đủ ${c.total} chức năng truyền thông HSMT nêu${other ? `; NCC ${other.id} (không có dòng động cơ ${e.model}) chào ${other.o.model}, bậc cao hơn${sheetLow && CM.ctlKey(sheetLow.model) !== CM.ctlKey(c.model) ? ` ${sheetLow.model} (thấp nhất đủ theo tờ hãng ${sheetLow.make})` : ""}` : ""}`;
       break;
     }
     // Suppliers: the one offering the alternator / controller first, then the rows' order; up to 3.
@@ -7469,7 +7474,9 @@ function rankConfigsOf(result) {
 // goi-y-8-cau-hinh PR 2 (cờ GENBID_COMPOSED). NCC chào trọn bộ (đặc tả 3(a)): không cấu hình ghép, không bộ phận theo tài liệu hãng.
 // Bản sao "BĐK NCC chào" thuộc loại này.
 // Soát #1372 S2 (PR 3): đủ cả 3 bộ phận có model; thiếu đầu phát / BĐK không là "NCC chào trọn bộ".
-export const wholeSupplier = (c) => !c.composed && ["engine", "alternator", "controller"].every((p) => !!c[p]?.model && !c[p].fromMaker && c[p].src?.kind !== "maker");
+// Soát #1372 S6 (PR 4): cấu hình có bộ phận tìm trên internet (`isWebCfg`, src.kind "internet") không là "NCC chào trọn bộ" (web: chip
+// "Tìm trên internet"). Bản sao của luật này ở web: `cfgKind` của web/index.html (test suppliers/cfg-kind-web.test.mjs so hai bản).
+export const wholeSupplier = (c) => !c.composed && !isWebCfg(c) && ["engine", "alternator", "controller"].every((p) => !!c[p]?.model && !c[p].fromMaker && c[p].src?.kind !== "maker");
 // Giữ 8 cấu hình (cờ GENBID_COMPOSED; trước đây check cắt 8 trước rankConfigs). `list`: các cấu hình qua trần, theo thứ tự xếp;
 // `over`: các cấu hình vượt trần hãng. Cấu hình giữ từ Tìm NCC (keptFind / keptWeb) ngoài 8 như trước.
 // Trần MỀM (điều phối 08/12/2026, câu 6): cấu hình vượt trần vẫn giữ nếu cấu hình thay chỗ nó (cấu hình cuối trong 8) có thêm
@@ -7496,10 +7503,12 @@ const WHOLE_NOTE = /^Danh sách \d+ cấu hình: \d+ NCC chào trọn bộ/, NO_
 function wholeNotes(result, reqs) {
   const list = result.configs || [], whole = list.filter(wholeSupplier);
   const madeUp = (c) => c.composed || ["engine", "alternator", "controller"].some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker");
-  const lack = list.filter((c) => !wholeSupplier(c) && !madeUp(c)).length;
+  // S6 (PR 4): cấu hình internet đếm riêng (trước đây vào "NCC chào trọn bộ").
+  const web = list.filter((c) => !madeUp(c) && isWebCfg(c)).length;
+  const lack = list.filter((c) => !wholeSupplier(c) && !madeUp(c) && !isWebCfg(c)).length;
   const clean = whole.some((c) => { const s = scoreOf(c, reqs); return s[0] + s[1] === 0; });
   result.notes = [...(result.notes || []).filter((n) => !WHOLE_NOTE.test(n) && !NO_WHOLE_NOTE.test(n)),
-    `Danh sách ${list.length} cấu hình: ${whole.length} NCC chào trọn bộ, ${list.length - whole.length - lack} cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)${lack ? `, ${lack} cấu hình thiếu đầu phát / bộ điều khiển` : ""}.`,
+    `Danh sách ${list.length} cấu hình: ${whole.length} NCC chào trọn bộ, ${list.length - whole.length - lack - web} cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)${web ? `, ${web} cấu hình tìm trên internet` : ""}${lack ? `, ${lack} cấu hình thiếu đầu phát / bộ điều khiển` : ""}.`,
     ...(clean ? [] : [`Không có model NCC nào đạt mọi yêu cầu bắt buộc: ${whole.length ? "mọi cấu hình NCC chào trọn bộ đều có điểm không đạt" : "không có cấu hình NCC chào trọn bộ nào"}${list.length > whole.length ? "; xem cấu hình ghép" : ""}.`])];
 }
 

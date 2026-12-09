@@ -116,7 +116,9 @@ function reasonCore(text, { tax = OUR_TAX } = {}) {
   // có MST cũng là tên mình ở các dòng khác của báo cáo.
   const aliases = new Set();
   if (tre) for (const l of L) if (tre.test(l)) { const m = /li[êe]n\s*danh\s+[\p{L}\d]+(?:[-–][\p{L}\d]+)*/iu.exec(l.slice(l.search(tre))); if (m) aliases.add(m[0].toLowerCase().replace(/\s+/g, " ")); }
-  const isAlias = (l) => aliases.size > 0 && [...aliases].some((a) => l.toLowerCase().replace(/\s+/g, " ").includes(a));
+  // Cả tên liên danh, không phải đầu của tên khác ("TN-HA" không phải "TN-HANOI"). l trống: startOf(i + 1) ở dòng cuối.
+  const aliasRes = [...aliases].map((a) => new RegExp(a + "(?![\\p{L}\\d]|[-–][\\p{L}\\d])", "u"));
+  const isAlias = (l) => aliasRes.length > 0 && aliasRes.some((re) => re.test(String(l || "").toLowerCase().replace(/\s+/g, " ")));
   const startOf = (i) => {
     if (FULL.test(L[i]) || SHORT.test(L[i]) || (tre && tre.test(L[i])) || isAlias(L[i])) return i;
     if (i > 0 && NAME_TAIL.test(L[i]) && (FULL.test(L[i - 1] + " " + L[i]) || SHORT.test(L[i - 1] + " " + L[i]))) return i - 1;
