@@ -57,8 +57,12 @@ const mk = (x) => (x ? [x.make || x.brand || "", x.model || ""].map((v) => norm(
 // Khoá so sánh: cấu hình hạng 1 (hãng + model động cơ, đầu phát) + nhóm xuất xứ động cơ + yêu cầu của gói (công suất, mức
 // liên tục/dự phòng, đồng bộ thương hiệu, chữ yêu cầu kỹ thuật code đọc) + cỡ máy (gói nhiều cỡ). Không gồm giá gói.
 export const RATING_V = 1;
-export const ratingSig = ({ first, group, K, rating, sync, cfgText, size }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), group: group || null,
-  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), size: size ? `${size.label}|${size.qty || 1}` : null });
+// R217 (Khoa chốt 09/12/2026): khoá cũng gồm bộ điều khiển của cấu hình hạng 1, và chữ phần kỹ thuật HSMT khi gói đã có Phân tích
+// (cfgText khi đó chỉ là chữ của Phân tích). Gói cũ có khoá đổi nên được xếp lại MỘT lần ở lần bấm Gợi ý giá kế tiếp.
+// Băm chữ phần kỹ thuật HSMT; lưu cùng mức đã xếp (ratings.hsmtH) để lượt sau đọc HSMT lỗi thoáng qua vẫn dùng lại được.
+export const hsmtHashOf = (text) => (text ? sha(norm(String(text))) : null);
+export const ratingSig = ({ first, group, K, rating, sync, cfgText, size, hsmtText, hsmtHash }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), controller: mk(first?.controller), group: group || null,
+  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), hsmt: hsmtHash ?? hsmtHashOf(hsmtText), size: size ? `${size.label}|${size.qty || 1}` : null });
 export const lotKey = (s) => `${s.key}|${s.lotNo || ""}`;
 export const lotHash = (s) => sha(BP.sampleText(s));
 export const rerateOn = (req) => process.env.GENBID_BIDPRICE_RERATE === "1" || req?.rerate === true || req?.basis?.rerate === true;
@@ -94,7 +98,9 @@ export async function prep(req, dir, hist, size = null, prev = null) {
     sync: (hsmt && BP.brandSyncOf(hsmt.text)) || BP.brandSyncOf(cfgText) };
   const docs = hist || Object.fromEntries((await allDocs("bidhist")).map((d) => [d.id, d.data]));
   const { total, tol, group, otherGroup, vnMade, list, prior } = BP.candidates(t, docs, K, P);
-  const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size });
+  // Đọc HSMT lỗi thoáng qua (hsmt null) khi gói đã có Phân tích: giữ phần HSMT của khoá cũ (ratings.hsmtH) để không xếp lại thừa.
+  const hsmtH = a?.technicalSpecs?.length ? (hsmt ? hsmtHashOf(technicalPart(hsmt.text)) : prev?.ratings?.hsmtH ?? null) : null;
+  const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size, hsmtHash: hsmtH });
   const plan = stickyPlan(list, prev?.ratings, sig, rerateOn(req));
   // Giá theo cấu hình (2026-11-10): cấu hình hạng 1 dùng giá của agent như cũ; cấu hình gần nhất có động cơ khác nhóm xuất
   // xứ được ba mức riêng từ gói cũ cùng nhóm, chọn bằng code (groupPrices), không vay gói nhóm khác.
@@ -127,7 +133,7 @@ export async function prep(req, dir, hist, size = null, prev = null) {
   // tắt (samples.json và kết quả y như trước, không có stats.calib).
   const fc = calibOn() ? BP.nbForecast({ notifyNo: key, investorName: t.investorName, location: b.location || "", field: b.field || "", bidCloseDate: b.bidCloseDate || "" }, docs) : null;
   fs.writeFileSync(path.join(dir, "samples.json"), JSON.stringify({ basis: { kva: K, price: P, capText: b.capText || "", rating: t.rating, group, ...(size ? { qty: size.qty } : {}) }, total, list, prior, byConfig, cutNotes, ...(fc ? { fc: { p: fc.p } } : {}),
-    sticky: { sig, kept: plan.kept, why: plan.why, ...(plan.reused ? { tender: prev.ratings.tender || null, notes: prev.ratings.notes || [] } : {}) } }), "utf8");
+    sticky: { sig, hsmtH, kept: plan.kept, why: plan.why, ...(plan.reused ? { tender: prev.ratings.tender || null, notes: prev.ratings.notes || [] } : {}) } }), "utf8");
   fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "bidprice-prompt.md"), "utf8"), "utf8");
   return { total, group, otherGroup, vnMade, candidates: list.length, fresh: plan.fresh.length, kept: Object.keys(plan.kept).length, keptKeys: Object.keys(plan.kept), why: plan.why, K, P, prior, byConfig, fc };
 }
@@ -188,7 +194,7 @@ export function check(dir) {
   const tender = { summary: String(rt?.summary || ""), points: (rt?.points || []).map(String).slice(0, 10) }, agentNotes = (rn || []).map(String).slice(0, 6);
   const nKept = Object.keys(kept).length;
   const result = { basis, total, tender, notes: [...agentNotes, ...cutNotes], samples, stats, ...(byConfig.length ? { byConfig } : {}),
-    ...(sticky ? { ratings: { sig: sticky.sig, tender, notes: agentNotes, items }, rated: { kept: nKept, fresh: list.length - nKept, ...(sticky.why ? { why: sticky.why } : {}) } } : {}) };
+    ...(sticky ? { ratings: { sig: sticky.sig, ...(sticky.hsmtH ? { hsmtH: sticky.hsmtH } : {}), tender, notes: agentNotes, items }, rated: { kept: nKept, fresh: list.length - nKept, ...(sticky.why ? { why: sticky.why } : {}) } } : {}) };
   fs.writeFileSync(path.join(dir, "result.checked.json"), JSON.stringify(result, null, 1));
   return { result, problems };
 }
