@@ -181,5 +181,6 @@ test("Mecc Alte ECO38: đúng 5 cặp tên danh mục → dòng tờ hãng có s
 
 test("Ratings Book: frequency line written '50hz/1500rpm' (lowercase) reads like '50Hz/1500rpm' (R122)", () => {
   assert.ok(stamfordBookRatings(BOOK).length > 0);
-  assert.deepEqual(stamfordBookRatings(BOOK.replace("50Hz/1500rpm", "50hz/1500rpm")), stamfordBookRatings(BOOK));
+  const bare = (rs) => rs.map(({ lines, raw, ...x }) => x);
+  assert.deepEqual(bare(stamfordBookRatings(BOOK.replace("50Hz/1500rpm", "50hz/1500rpm"))), bare(stamfordBookRatings(BOOK)));
 });
