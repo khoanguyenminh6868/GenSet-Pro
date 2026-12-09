@@ -18,15 +18,15 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT. Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 - Git trên máy có lúc rất chậm: đọc trang-thai bằng `gh api repos/khoanguyenminh6868/GenSet-Pro/contents/trang-thai/<x>.md?ref=dieu-phoi --jq .content | base64 -d`.
 
+Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn trước khi bật cờ:
 - PR web nhãn "Đầu phát ghép" (altFill): #1441 ĐẠT soát; điều phối gỡ web/test-results (fbcaf6c0) → chờ CI rồi merge. Nên sửa sau merge: cập nhật suppliers/CLAUDE.md.
-- PR web nhãn "Đầu phát ghép" (altFill): #1441 xong (phiên đã đóng) → soát #1441 + #1439 `session_011tAj4RxA2HVqMygzaChUFc` → trang-thai/soat-1441-1439.md → merge.
 - Chạy thử Gợi ý cờ bật 2–3 gói trên máy (đo agent chấm đầu phát ghép, thời gian lượt): CHỜ Khoa (token tuần).
 - Rồi bật cờ. Soát #1430 N1–N3 (không chặn) chưa làm.
 
+PR mở / đang sửa:
 - #1387 (tờ đầu phát theo số pha), #1418 (brochure), #1439 (nên sửa bot), #1446 (R321 hsmttext textSet) MERGED ~10:00Z; Update-GenBidBot đã chép 6 tệp bot (main 576690cc). Nhỏ còn: #1387 nhãn cột 1 pha LS thiếu điện áp; #1439 tên phần trong reason có thể khớp regex techOut (bidprice.js); #1446 N2 đoạn mồ côi.
 - #1445 E R137 (BĐK câu phủ định / biến thể): soát + đo top 30 + chấm lại Gợi ý `session_011tAj4MyiBah6VNzpnExUiw` → trang-thai/soat-1445.md.
-- Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp). #1446 R321 (hsmttext textSet) soát ở `session_011tAj4Q4M3FaXRWPg1SKNcF` → merge xong mới chép genbid-hsmt.
-
+- Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp).
 Phiên đang chạy khác:
 - Codex (máy): A cuối xong: #1447 (fix/a-nho f17f4ea5; N4 config-bot trong READERS → sau merge đăng lại dấu) soát `session_011tAj4Qf3MsaNkb6osaNY4p`; E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
 - agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
