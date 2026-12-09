@@ -26,10 +26,10 @@ Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn
 PR mở / đang sửa:
 - #1387 đầu phát theo số pha: tác giả xong (e4e40e54, lần 5) → soát lần 4 `session_011tAj4Rts6BEwzGugFrNk2s` → trang-thai/soat-1387-lan4.md.
 - #1418 brochure: tác giả đẩy 62da4a49 (CHƯA đo top 30, phiên đã đóng) → soát lần 2 tự đo `session_011tAj4NhZ75PWCHYewwCjgZ` → trang-thai/soat-1418-lan2.md.
-- #1440 (A API), #1442 (A spec-norm; sau merge có thể phải đăng lại bản chuẩn), #1443 (A R024 schema.sql; SQL Khoa tự áp, hỏi trước): soát `session_011tAj4Q4M3FaXRWPg1SKNcF` → trang-thai/soat-nhom-a.md.
+- Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp). #1446 R321 (hsmttext textSet) soát ở `session_011tAj4Q4M3FaXRWPg1SKNcF` → merge xong mới chép genbid-hsmt.
 
 Phiên đang chạy khác:
-- Codex (máy): A `session_011tAj4SEMMv9KVFdvXwm9mH` (đang R024, rồi R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
+- Codex (máy): A cuối `session_011tAj4SMM3gDmASSchThhgm` (một PR gộp #1391 N1–N4 + #1435 R330; bàn giao nghiem-thu/ban-giao-codex-sua-A-2.md); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
 - agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 - Lịch dò: send_later 60 phút (`trig_017Ac9bfwc9MHZybVf9Dmjt6` 10:13Z).
 
