@@ -1137,6 +1137,21 @@ export function sourcePhases(text, { free = true } = {}) {
   }
   return seen;
 }
+const SOURCE_BOTH = new Map();
+// Nguồn tự ghi CẢ HAI số pha (sourcePhases ra {1, 3}): tờ dải Leroy-Somer định mức "3 ph." + "1 ph.", kwise 1002 ("| Phases | 3" + "Single-phase
+// operation …"), genlitec 1002 / 1003. Đặc tính khung của nguồn này dùng cho mọi tổ máy (Khoa chốt 09/12/2026).
+export function sourceBothPhases(supplierId, n, dir = path.join(ROOT, "sources")) {
+  sheetPhaseOf(supplierId, n, dir);
+  return SOURCE_BOTH.get(`${dir}|${supplierId}|${n}`) === true;
+}
+// Số pha của một fact THD / ổn định điện áp (`SECTION_PHASE_KEYS`) ở nguồn ghi cả hai số pha (Khoa chốt 09/12/2026: "THD và điều chỉnh điện
+// áp ghi cho cấu hình ba pha chỉ dùng cho tổ máy 3 pha"; soát #1387 lần 3 L2a / L2b): 3, kể cả khi đề mục trang không ghi pha (Leroy-Somer
+// 1004 / 1010 / 1018, kwise 1002); dòng nằm dưới đề mục "Dedicated single-phase" (1015–1017, R121 ± 1 %) → "drop" (không dùng, chờ Khoa
+// chốt riêng bản một pha). Nguồn khác → null (theo số pha nguồn như mọi khoá).
+export function configPhaseOf(supplierId, n, key, line, dir = path.join(ROOT, "sources")) {
+  if (!SECTION_PHASE_KEYS.has(key) || !sourceBothPhases(supplierId, n, dir)) return null;
+  return sectionPhaseOf(supplierId, n, line, dir) === 1 ? "drop" : 3;
+}
 export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
   const k = `${dir}|${supplierId}|${n}`;
   if (SHEET_PHASE.has(k)) return SHEET_PHASE.get(k);
@@ -1146,6 +1161,9 @@ export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
     const text = fs.readFileSync(file, "utf8"), rs = ratingsOf(text).filter((r) => r.part === "alternator");
     const seen = sourcePhases(text, { free: rs.length > 0 }), p = seen.size === 1 ? [...seen][0] : null;
     if (p && rs.every((r) => r.phase === p)) ph = p;
+    // Ghi cả hai: chữ nguồn nêu cả hai, hoặc định mức có cả cột "3 ph." lẫn "1 ph." (Leroy-Somer 1004: "| Phase | 3 ph. | 1 ph. | …").
+    const rph = new Set(rs.map((r) => r.phase));
+    SOURCE_BOTH.set(k, seen.size === 2 || (rph.has(1) && rph.has(3)));
   }
   SHEET_PHASE.set(k, ph);
   return ph;
@@ -1251,7 +1269,8 @@ export function modelFacts(cat, suppliers = []) {
         if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
         // dung tích "9.3 (567.5)" dưới nhãn "litres (in3)": chỉ khi dòng có đúng một ô giá trị (tờ nhiều cột model thì không biết cột).
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v)) || (key === "disp" && c.length === 2 && CAT.dispTwo(c[0], c[1]) ? c[1] : undefined);
-        const lph = ph ?? (kind === "alternator" && SECTION_PHASE_KEYS.has(key) ? sectionPhaseOf(s.id, t.n, line) : null);
+        const lph = ph ?? (kind === "alternator" ? configPhaseOf(s.id, t.n, key, line) : null);
+        if (lph === "drop") continue;
         if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}), ...(lph ? { phase: lph } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
       if (own === "engine") addMakerConst(s, t, models[0]);
@@ -5547,8 +5566,9 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       if (lsa.length) lsa.push(...lsStandards(text));
       if (lsa.length) for (const m of new Set(rs.filter((r) => r.part === "alternator" && /^(TAL|LSA)\b/i.test(r.model)).map((r) => r.model)))
         for (const k of keysOfModel(m)) for (const a of lsa) {
-          // Ổn định điện áp ghi theo cấu hình (sectionPhaseOf): dòng dưới đề mục "… - Three-phase …" / "… - Dedicated single-phase …".
-          const aph = sheetPhaseOf(s.id, src.n, dir) ?? (SECTION_PHASE_KEYS.has(a.key) && a.lines?.length ? sectionPhaseOf(s.id, src.n, a.lines[0], dir) : null);
+          // Ổn định điện áp ghi theo cấu hình (configPhaseOf): nguồn ghi cả hai số pha → chỉ tổ máy 3 pha; dòng phần "Dedicated single-phase" bỏ.
+          const aph = sheetPhaseOf(s.id, src.n, dir) ?? configPhaseOf(s.id, src.n, a.key, a.lines?.[0] || "", dir);
+          if (aph === "drop") continue;
           add(attr, k, { ...a, model: m, supplierId: s.id, n: src.n, url: src.url, range: true, ...(aph ? { phase: aph } : {}) });
         }
       // A Mecc Alte range sheet (D2): insulation and sustained short circuit, of every model of its ratings.
@@ -5630,7 +5650,9 @@ export function altNeedOf(reqs = [], { cap = null, hsmtText = "" } = {}) {
   let hz = hzs.size === 1 ? [...hzs][0] : null;
   if (!hzs.size) { const t = technicalPart(hsmtText || ""), f50 = /\b50\s?hz\b/i.test(t), f60 = /\b60\s?hz\b/i.test(t); hz = f50 && !f60 ? 50 : f60 && !f50 ? 60 : null; }
   // Line voltages of a three-phase set the voltage requirements name ("220/380 – 230/400 V": 380 and 400).
-  const volts = [...new Set([...voltsIn(tx("voltage")), ...numbersIn(tx("voltage"))].filter((v) => [380, 400, 415, 440, 460, 480].includes(v)))].sort((a, b) => a - b);
+  // Số pha HSMT (tờ đầu phát theo số pha, soát #1387 lần 3 L1): gói một pha lấy cột "1 ph." của tờ và điện áp pha 220–240 V.
+  const phase = phaseOf(technicalPart(hsmtText || "") || String(hsmtText || "")) === 1 ? 1 : 3;
+  const volts = [...new Set([...voltsIn(tx("voltage")), ...numbersIn(tx("voltage"))].filter((v) => (phase === 1 ? [220, 230, 240] : [380, 400, 415, 440, 460, 480]).includes(v)))].sort((a, b) => a - b);
   const insT = tx("alt_insulation"), cl = (L) => new RegExp(`(?:c[ấa]p|class|lo[ạa]i)\\s*(?:c[áa]ch\\s*đi[ệe]n\\s*)?${L}\\b`, "i");
   const ins = cl("F").test(insT) && !cl("H").test(insT) ? "F" : "H";
   const excT = `${tx("alt_excitation")} ${tx("alt_type")}`;
@@ -5643,18 +5665,20 @@ export function altNeedOf(reqs = [], { cap = null, hsmtText = "" } = {}) {
   const site = hsmtCombo(hsmtText || "", reqs).site;
   // The model the HSMT names ("Model: TAL-A44-J"), compared by CAT.keyOf: a maker model it names comes first.
   const model = CAT.keyOf(tx("alt_model"));
-  return { kva, from, hz, volts, ins, exc, sc, vreg, makes, equivalent, origin, site, model };
+  return { kva, from, hz, volts, ins, exc, sc, vreg, makes, equivalent, origin, site, model, phase };
 }
 // The continuous-duty kVA of a model's labeled ratings at the need's column: frequency, three-phase, class H 125 K (F 105 K
 // when the HSMT asks F only) at 40 °C, the HSMT's voltages when the sheet has them (else every voltage of the sheet).
 // { min, max, volts, label, lines } or null.
 export function contKva(list = [], need = {}) {
   const cls = need.ins === "F" ? /^(F\b|F:|105\/)/ : /^(H\b|H:|125\/)/;
-  const sel = (list || []).filter((x) => x.part !== "engine" && x.hz === need.hz && x.duty === "Cont." && x.phase === 3 && cls.test(String(x.rise)) && /\b40\s*°\s*C/.test(String(x.rise)) && x.kVA > 0);
+  // Cột theo số pha của gói (`need.phase`, altNeedOf): gói một pha lấy cột "1 ph." (TAL 040 D 50 Hz liên tục 10.5 kVA, không phải 15 kVA ba pha).
+  const ph = need.phase === 1 ? 1 : 3;
+  const sel = (list || []).filter((x) => x.part !== "engine" && x.hz === need.hz && x.duty === "Cont." && x.phase === ph && cls.test(String(x.rise)) && /\b40\s*°\s*C/.test(String(x.rise)) && x.kVA > 0);
   if (!sel.length) return null;
   const atV = need.volts?.length ? sel.filter((x) => need.volts.includes(x.volt)) : [], use = atV.length ? atV : sel;
   const vs = [...new Set(use.map((x) => x.volt))].sort((a, b) => a - b), min = Math.min(...use.map((x) => x.kVA)), max = Math.max(...use.map((x) => x.kVA));
-  const label = `Continuous cấp ${need.ins === "F" ? "F 105 K" : "H 125 K"} / 40 °C, ${need.hz} Hz, 3 pha, ${vs.join(" / ")} V`;
+  const label = `Continuous cấp ${need.ins === "F" ? "F 105 K" : "H 125 K"} / 40 °C, ${need.hz} Hz, ${ph} pha, ${vs.join(" / ")} V`;
   // `top`: the sheet of the largest figure (makerAltFix derates it for the site, D2).
   const top = use.find((x) => x.kVA === max);
   return { min, max, volts: vs, label, lines: use.find((x) => x.kVA === min).lines, top: { supplierId: top.supplierId, n: top.n, model: top.model } };
