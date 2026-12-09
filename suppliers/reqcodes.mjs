@@ -171,8 +171,13 @@ export const kindOf = (r) => CODE_BY.get(r?.code)?.kind || "model";
 // - alt_ip: IP23 or below (IP21, IP22, IP23). IP44 / IP54 is not a usual order option.
 export function voltsIn(text) {
   const out = [];
-  const re = /((?:\d+(?:[.,]\d+)?\s*\/\s*)*\d+(?:[.,]\d+)?)\s*(kV|V)(?=AC|[^a-zA-Z]|$)/gi;
-  for (const m of String(text || "").matchAll(re)) for (const n of m[1].split("/")) out.push(Number(n.trim().replace(",", ".")) * (/^k/i.test(m[2]) ? 1000 : 1));
+  // "1.500 vòng/phút", "1.500 V/p" are speeds: the unit ends the word (any letter, accented too) and a "V" is not "v/p".
+  const re = /((?:\d+(?:[.,]\d+)?\s*\/\s*)*\d+(?:[.,]\d+)?)\s*(kV|vôn|V(?!\s*\/\s*(?:p|ph|phút|phut|min)(?!\p{L})))(?=AC|\P{L}|$)/giu;
+  for (const m of String(text || "").normalize("NFC").matchAll(re)) for (const n of m[1].split("/")) {
+    // "11.000 V", "6,300V": volts written with a thousands separator (kV keeps the decimal: "6.300 kV").
+    const k = /^k/i.test(m[2]), t = n.trim(), v = !k && /^[1-9]\d?[.,]\d{3}$/.test(t) ? t.replace(/[.,]/, "") : t.replace(",", ".");
+    out.push(Number(v) * (k ? 1000 : 1));
+  }
   return out.filter((v) => Number.isFinite(v) && v > 0);
 }
 const THREE = /(^|[^\d])3\s*-?\s*(pha|phase|ph)\b|ba\s*pha|three\s*-?\s*phase|\b3P4W\b/i, ONE = /(^|[^\d])1\s*-?\s*(pha|phase|ph)\b|m[ộo]t\s*pha|single\s*-?\s*phase/i;

@@ -180,3 +180,27 @@ test("maker: chỉ NCC role hãng đúng phần; model đã rõ hãng thì phả
   assert.equal(isPartMaker("engine", { make: "Cummins" }, { id: "acepow-fuan", role: "genset_oem", names: { en: "Acepow" } }), false);
   assert.equal(isPartMaker("engine", { make: "Cummins" }, sup.get("dcec")), sup.has("dcec") && sup.get("dcec").role === "engine_maker");
 });
+
+// R292: một dòng bảng đọc thành cả bản ghi động cơ lẫn đầu phát vẫn tính MỘT lần cho tổ máy, nhưng model của CẢ HAI phần phải có.
+test("tổ máy ghi đủ engine_model / alternator_model của mọi dòng đã đọc", () => {
+  const gen = new Map(docs.filter((d) => d.part === "genset").map((d) => [d.supplierId, d.models]));
+  const C = globalThis.GenbidCatalog;
+  let n = 0;
+  // Một dòng ghi hai model cùng phần (vd. KTA50-G8 và KTA50-GS8): như trước, chỉ model đầu; test chỉ đòi có ít nhất một model của dòng.
+  for (const [list, id] of [[built.engines, "engine_model"], [built.alternators, "alternator_model"]]) {
+    const want = new Map();
+    for (const e of list) for (const u of e.uses) {
+      if (u.kind === "genset" || !u.genset || !u.model) continue;
+      const key = stable([u.supplierId, u.n, u.table, u.row, u.genset]);
+      if (!want.has(key)) want.set(key, { u, models: new Set() });
+      want.get(key).models.add(C.keyOf(u.model));
+    }
+    for (const { u, models } of want.values()) {
+      const m = gen.get(u.supplierId)?.[C.keyOf(u.genset)];
+      assert.ok(m, `${u.supplierId} ${u.genset}`);
+      n++;
+      assert.ok((m.fields[id] || []).some((x) => models.has(C.keyOf(x.value))), `${u.supplierId} ${u.genset} thiếu ${id} ${[...models].join(" / ")}`);
+    }
+  }
+  assert.ok(n > 1000, String(n));
+});

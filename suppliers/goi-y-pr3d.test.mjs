@@ -8,7 +8,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import * as B from "./config-bot.mjs";
 
-const withFlag = (on, fn) => { const was = process.env.GENBID_COMPOSED; if (on) process.env.GENBID_COMPOSED = "1"; else delete process.env.GENBID_COMPOSED; try { return fn(); } finally { if (was === undefined) delete process.env.GENBID_COMPOSED; else process.env.GENBID_COMPOSED = was; } };
+const withFlag = (on, fn) => { const was = process.env.GENBID_COMPOSED; process.env.GENBID_COMPOSED = on ? "1" : "0"; try { return fn(); } finally { if (was === undefined) delete process.env.GENBID_COMPOSED; else process.env.GENBID_COMPOSED = was; } };
 const rt = (model, volt, kVA, supplierId = "mk") => ({ part: "alternator", hz: 50, duty: "Cont.", phase: 3, rise: "H 125/40 °C", volt, kVA, lines: [`| ${model} | ${volt} | ${kVA}`], supplierId, n: 1001, model });
 const RT = { alt: new Map([["OWN1", [rt("OWN1", 400, 120)]], ["OWN2", [rt("OWN2", 400, 90)]], ["LOW1", [rt("LOW1", 400, 50)]]]) };
 const NEED = { kva: 80, hz: 50, volts: [400], ins: "H", exc: [], sc: false, vreg: null, makes: [], equivalent: false, origin: null, site: null, model: "" };

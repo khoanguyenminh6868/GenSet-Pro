@@ -1,4 +1,5 @@
 // node --test suppliers/dau-phat-hang.test.mjs — Đầu phát theo datasheet hãng (dau-phat-hang B, Khoa 20/11/2026): đọc yêu
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 // cầu đầu phát của HSMT (altNeedOf), lọc model trên tờ hãng đã lưu (makerAlts, hồ sơ thật leroy-somer-fuzhou +
 // stamford-avk-china), đặt / thay đầu phát trong check (makerAltFix), check do code viết (makerAltChecks, altAttrChecks
 // đọc khối "General characteristics" của Leroy-Somer), altKvaOf không tách "1 025".

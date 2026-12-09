@@ -1,4 +1,5 @@
 // node --test suppliers/*.test.mjs — Gợi ý lại keeps what Tìm NCC added (keepFound, config-bot.mjs; Khoa 2026-11-12).
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 import test from "node:test";
 import assert from "node:assert/strict";
 import { check, keepFound, rankConfigs } from "./config-bot.mjs";
