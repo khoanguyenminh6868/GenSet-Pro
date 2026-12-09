@@ -1,0 +1,124 @@
+id	khoá PR giữ (main làm mất)	verify sau build bản PR	giải thích
+airman	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+aksa-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+allam-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+astra-fuan	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+aurora-generators	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+avs-aggregatebau	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+bauer-generator	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+blue-star-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+bruno-generators	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+bspower-guangdong	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+cat-tianjin	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+chongfa-cummins-shenzhen	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+chuangyuan-zhongshan	contacts	16 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cps-generators	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+cummins-china-investment	contacts,controllers	6 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-beijing-campower-electric-science-techonology	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-chengdu-huida-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-chengdu-zhongfa-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-chenxun-power-technology	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-chongqing-changkang-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-chongqing-kangfa-diesel-genset-component	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-chongqing-xikang-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-fujian-innovation-kinetic-energy-petroleum-produ	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-fuzhou-zhong-qi-kang-hui-m-e	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-guangzhou-city-chongkang-m-e-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-guangzhou-weineng-electromechanical	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-guizhou-kangcheng-power-generation-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-hefei-chongkang-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-hefei-dongneng-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-hunan-zhongqi-power-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-kangji-power-xiamen-import-and-export	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-liuzhou-kangfa-electromechanical	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-nanjing-kanghao-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-nanning-chengjian-kanghong-electromechanical-equ	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-new-chongkang-electromechanical	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-ningxia-simike-generating-equipment-co	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-shandong-mingyang-electromechanical	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-shanghai-leisheng-machinery-and-electrical-equip	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-tibet-kangchai-mechanical-electrical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-weifang-yidaneng-power	contacts	9 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-wuhan-suofuna-electromechanical-engineering	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-xi-an-chongkang-diesel-engine-parts	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-xiamen-city-mingdong-m-e	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-yangzhou-kanglai-power-system	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-yongyou-generator	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-zhanjiang-weili-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+cummins-dealer-zhengzhou-yukang-electromechanical-equipment	contacts	1 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+dagus-fuan	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+deman-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+denyo	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+dongfang-urumqi	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+eastpower-genset	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+elcos	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+electra-molins	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+energy-gruppi	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+fengfa-taizhou	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+frs-shenyang	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+fudiankang-hunan	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+genesal-energy	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+genmac	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+gensets-fuzhou	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+gfe-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+gillette-generators	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+gordon-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+gti-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+hechai-changzhou	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+hengke-jiangsu	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+hengtong-jiangsu	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+huali-shandong	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+huateng-machinery	contacts	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+huazhong-weifang	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+hyundai-power-products	brandLicensed,controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+igsa-mexico	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+interpower-international	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+jcb-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+jinghai-qixiang-hainan	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+jinjia-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+juwei-zhenjiang	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+kaichen-jiangsu	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+kangjin-power	contacts	10 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+kangzhen-weifang	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+kelaisi-chongqing	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+krauter	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+lance-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+lei-shing-hong	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+lepron	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+longhong-foshan	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+mahindra-powerol	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+marathon-generators	manufacturingNote	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+maverick-generators	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+mecc-alte	manufacturing	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+minsun-motor	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+naipute-weifang	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+nanni-industries	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+neway-anhui	contacts	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+penghui-nantong	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+penlucky	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+plus-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+powerco-systems	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+powerlink-shanghai	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+pramac	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+rehlko	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+rise-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+rixin-ningbo	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+ruiying-jiangsu	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+runda-fujian	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+saintshine-shenzhen	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+shunfeng-changzhou	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+sices	controllers,manufacturing,manufacturingNote	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+sime-darby-elco-foshan	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+sinogen	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+stephill	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+tide-power	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+victory-generator	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+wacker-neuson	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+winco	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+xingguang-jiangsu	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+xuchao-shaanxi	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+yatu-xining	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+yihua-fujian	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+yunding-jiangsu	controllers	0 lỗi	khoá giữ nguyên như bản trong git, nguồn đủ
+zhongchuang-guizhou	contacts	3 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
+zongfeng-xiamen	contacts	2 lỗi (contacts)	contacts giữ nhưng câu trích (quote thêm vào nguồn n<101, nguồn n<101 contacts.mjs thêm) bị bản nháp ghi đè → verify báo; chạy lại contacts.mjs <id> thì hết
