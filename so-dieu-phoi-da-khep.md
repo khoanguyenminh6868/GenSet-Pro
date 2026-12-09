@@ -444,3 +444,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 09/12/2026 06:00Z: merge #1427, #1428, #1426, #1431 R217, #1433 (E; soat-14xx.md), #1435 Web 3, #1436 (A; soat-1435/1436.md), #1411 (C; soat-1410-1411.md). Nhóm B, C Codex xong.
 - 09/12/2026 09:10Z: merge #1430 Gợi ý PR 3d (soat-1430.md + goi-y-pr3d.md), thay #1409.
 - 09/12 09:40Z: #1440 (A API), #1442 (A spec-norm), #1443 (A R024 schema.sql docs theo vai trò; SQL Khoa tự áp) MERGED sau soát ĐẠT. Phiên Codex A (SEMMv9) đóng vì context > 45 %.
+- 09/12 ~10:00Z: #1439 (nên sửa bot #1405 N1 + #1397), #1418 (brochure nhiều model, soát lần 2 ĐẠT, top 30 không đổi), #1387 (tờ đầu phát theo số pha, soát lần 4 ĐẠT, 91 gói 1 pha đổi hạng 1 đã giải thích), #1446 (R321 hsmttext textSet; đã chép bot ngay) MERGED. Đóng 4 phiên soát.

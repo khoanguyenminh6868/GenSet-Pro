@@ -18,14 +18,13 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT. Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 - Git trên máy có lúc rất chậm: đọc trang-thai bằng `gh api repos/khoanguyenminh6868/GenSet-Pro/contents/trang-thai/<x>.md?ref=dieu-phoi --jq .content | base64 -d`.
 
-Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn trước khi bật cờ:
+- PR web nhãn "Đầu phát ghép" (altFill): #1441 ĐẠT soát; điều phối gỡ web/test-results (fbcaf6c0) → chờ CI rồi merge. Nên sửa sau merge: cập nhật suppliers/CLAUDE.md.
 - PR web nhãn "Đầu phát ghép" (altFill): #1441 xong (phiên đã đóng) → soát #1441 + #1439 `session_011tAj4RxA2HVqMygzaChUFc` → trang-thai/soat-1441-1439.md → merge.
 - Chạy thử Gợi ý cờ bật 2–3 gói trên máy (đo agent chấm đầu phát ghép, thời gian lượt): CHỜ Khoa (token tuần).
 - Rồi bật cờ. Soát #1430 N1–N3 (không chặn) chưa làm.
 
-PR mở / đang sửa:
-- #1387 đầu phát theo số pha: tác giả xong (e4e40e54, lần 5) → soát lần 4 `session_011tAj4Rts6BEwzGugFrNk2s` → trang-thai/soat-1387-lan4.md.
-- #1418 brochure: tác giả đẩy 62da4a49 (CHƯA đo top 30, phiên đã đóng) → soát lần 2 tự đo `session_011tAj4NhZ75PWCHYewwCjgZ` → trang-thai/soat-1418-lan2.md.
+- #1387 (tờ đầu phát theo số pha), #1418 (brochure), #1439 (nên sửa bot), #1446 (R321 hsmttext textSet) MERGED ~10:00Z; Update-GenBidBot đã chép 6 tệp bot (main 576690cc). Nhỏ còn: #1387 nhãn cột 1 pha LS thiếu điện áp; #1439 tên phần trong reason có thể khớp regex techOut (bidprice.js); #1446 N2 đoạn mồ côi.
+- #1445 E R137 (BĐK câu phủ định / biến thể): soát + đo top 30 + chấm lại Gợi ý `session_011tAj4MyiBah6VNzpnExUiw` → trang-thai/soat-1445.md.
 - Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp). #1446 R321 (hsmttext textSet) soát ở `session_011tAj4Q4M3FaXRWPg1SKNcF` → merge xong mới chép genbid-hsmt.
 
 Phiên đang chạy khác:
