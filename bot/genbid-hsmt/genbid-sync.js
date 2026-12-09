@@ -53,7 +53,7 @@ const {
   histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
   GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
-  checkResult, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
+  checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
 } = require("./sync-pure.js");
@@ -2199,6 +2199,7 @@ async function runFinish() {
           if (u.wrapped) log(`    ${meta.key}: result.json bọc ${u.wrapped} lớp theo dạng tài liệu web, đã gỡ`);
           result = u.result; wrapNotes = u.notes;
         }
+        if (comparedNothing(meta, result)) throw new Error("AI không trả mục đối chiếu nào, bấm gửi lại yêu cầu.");
         const checked = meta.translate || meta.kind === "hsdt" ? [] : checkResult(meta, result, dir);
         if (meta.kind === "analysis") result.generatorSets = setsOf(result.generatorSets);
         // Noise and fuel limits outside what diesel sets do become highlights (Khoa, 2026-11-13), after checkResult: they are ours.

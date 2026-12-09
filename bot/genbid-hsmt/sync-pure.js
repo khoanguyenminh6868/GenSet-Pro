@@ -228,10 +228,9 @@ function specsFinish(t, vals, body, info) {
   fs.writeFileSync(path.join(tmp, "src-req.txt"), body, "utf8");
   const checked = checkResult({ kind: "analysis" }, result, tmp);
   fs.rmSync(tmp, { recursive: true, force: true });
-  if (info) { // a set's quote is not in checkResult: every quote of a joined set is looked for in the whole text
-    const req = sourceOf(body);
-    for (const s of result.generatorSets) if (s.quote && req.usable && !found(s.quote, req)) { checked.push(`Kiểm tra tự động: trích dẫn của máy ${setLabel(s)} không thấy nguyên văn trong Chương V nên đã bỏ.`); s.quote = null; }
-  }
+  // A set's quote is not in checkResult: every quote of a set is looked for in the whole text, read in one call or in parts.
+  const req = sourceOf(body);
+  for (const s of result.generatorSets) if (s.quote && req.usable && !found(s.quote, req)) { checked.push(`Kiểm tra tự động: trích dẫn của máy ${setLabel(s)} không thấy nguyên văn trong Chương V nên đã bỏ.`); s.quote = null; }
   return { result, v: { ...v, _notes: [...notes, ...[].concat(v._notes || [])] }, checked };
 }
 const SERVICE_RE = /b[ảa]o\s*d[ưu][ỡo]ng|b[ảa]o\s*tr[ìi]|s[ửu]a\s*ch[ữu]a|đ[ạa]i\s*tu|(?<!(c[ăa]n\s*h[ộo]|nh[àa](\s*[ởo])?|v[ăa]n\s*ph[òo]ng|m[ặa]t\s*b[ằa]ng)\s*cho\s*)\bthu[êe](?![a-zà-ỹ])|di\s*d[ờo]i|v[ậa]t\s*t[ưu]|ph[ụu]\s*t[ùu]ng|nhi[êe]n\s*li[ệe]u|d[ầa]u\s*nh[ờo]n/i;
@@ -529,14 +528,26 @@ const askTrace = (j) => `  [ask] num_turns=${j?.num_turns ?? "?"} stop_reason=${
 // A quote counts as found when 80% of its three-word runs and all of its numbers occur in the source, compared on
 // letters and digits only (pdftotext columns, " | " and line breaks differ from what the model copies).
 const normTxt = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-const numsOf = (s) => [...String(s || "").matchAll(/\d+(?:[.,]\d+)*/g)].map((m) => m[0].replace(/[.,]/g, "")).filter((n) => n.length > 1);
+// One spelling per number: "1.500" / "1,500" are thousands (1500), "12,5" / "12.50" a decimal (12.5) and not 125. Single
+// digits are left out: one is always somewhere in the source, so looking for it tells nothing.
+const numKey = (t) => {
+  const m = t.match(/^(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:,\d{3})+|\d+)(?:[.,](\d+))?$/);
+  if (!m) return t.replace(/[.,]/g, ""); // dates, section numbers
+  const whole = m[1].replace(/[.,]/g, ""), frac = (m[2] || "").replace(/0+$/, "");
+  return frac ? `${whole}.${frac}` : whole;
+};
+// "3,6,7,8,18,19" (IB2500344109: item numbers written without spaces) is a list, not one number.
+const isList = (t) => /^\d+(,\d+){2,}$/.test(t) && !/^\d{1,3}(,\d{3})+$/.test(t);
+const numsOf = (s) => [...String(s || "").matchAll(/\d+(?:[.,]\d+)*/g)].flatMap((m) => (isList(m[0]) ? m[0].split(",") : [m[0]]).map(numKey)).filter((n) => n.length > 1);
 function sourceOf(text) {
   const norm = normTxt(text);
   return { norm, nums: new Set(numsOf(text)), usable: norm.length > 300 };
 }
 function found(quote, src) {
   // Several excerpts joined by "…" are checked one by one.
-  return String(quote || "").split(/\s*(?:…|\.\.\.)\s*/).filter((q) => normTxt(q)).every((q) => {
+  const excerpts = String(quote || "").split(/\s*(?:…|\.\.\.)\s*/).filter((q) => normTxt(q));
+  // "…" or "-" alone quotes nothing.
+  return excerpts.length > 0 && excerpts.every((q) => {
     if (!numsOf(q).every((n) => src.nums.has(n))) return false;
     const w = normTxt(q).split(" ");
     if (w.length < 3) return src.norm.includes(w.join(" "));
@@ -565,6 +576,8 @@ function scoreItems(items, extra = []) {
   const verdict = items.some((i) => i.critical && i.status === "not_met") ? "fail" : items.some((i) => i.status !== "met") ? "at_risk" : "pass";
   return { overallScore: all ? Math.round((100 * got) / all) : 0, verdict };
 }
+// Đối chiếu / Đối chiếu TLKT with no item at all compared nothing: scoreItems would call it "pass", so it is an error.
+const comparedNothing = (meta, result) => (meta.kind === "compare" || meta.kind === "tlkt") && !meta.translate && ![].concat(result?.items || []).length;
 // Gợi ý nhà cung cấp: only suppliers that were given; each reason's [n] must be a source of that supplier and its figures
 // must be in those quotes or in the HSMT quote it cites; each HSMT quote must be in the tender's text.
 function checkSupplier(result, dir) {
@@ -632,8 +645,10 @@ function checkSelfChecks(result, req, sub, subText) {
     for (const e of [].concat(c.evidence || [])) {
       if (!e || !String(e.quote || "").trim() || !sub.usable) continue;
       const sec = secs.find((x) => nameKey(x.name) === nameKey(e.file));
-      if (sec && sec.norm.usable && found(e.quote, sec.norm)) ev.push({ file: sec.name, quote: e.quote });
-      else if (found(e.quote, sub)) ev.push({ file: sec ? sec.name : "", quote: e.quote });
+      // The file named is the one the quote is really in: the one the model gave when it is there, else where it was found.
+      // A name that is no file of the bid stays blank, as before.
+      if (found(e.quote, sub)) ev.push({ file: sec ? [sec, ...secs].find((x) => found(e.quote, x.norm))?.name || "" : "", quote: e.quote });
+      else if (sec && sec.norm.usable && found(e.quote, sec.norm)) ev.push({ file: sec.name, quote: e.quote });
     }
     c.evidence = ev;
     if (c.hsmtQuote && req.usable && !found(c.hsmtQuote, req)) c.hsmtQuote = null;
@@ -1240,7 +1255,7 @@ module.exports = {
   technicalOfIII, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,
   capCompare, SPEC_COMP, specComp, sameItems, reqNear, itemBare, specTwin, specsMerge, specsEmpty, partHead,
-  askCut, askTrace, normTxt, numsOf, sourceOf, found, nearby, scoreItems, checkSupplier, SELF_KINDS,
+  askCut, askTrace, normTxt, numsOf, sourceOf, found, nearby, scoreItems, comparedNothing, checkSupplier, SELF_KINDS,
   SELF_STATUS, subSections, SELF_AS, selfCheckItems, checkSelfChecks, checkResult,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unsafeEntry, unrarList, tarList, archiveRefusal, UNRAR_EXIT, unrarFail, tarFail, isNulFile, pdfNeedsOcr,
   WRITE_BATCH, batchRows,

@@ -157,3 +157,41 @@ test("Đối chiếu: điểm và kết luận tính từ trạng thái (bắt b
   assert.deepEqual(P.scoreItems([{ status: "met" }]), { overallScore: 100, verdict: "pass" });
   assert.deepEqual(P.scoreItems([]), { overallScore: 0, verdict: "pass" }, "khoá hành vi: không có mục nào thì 0 điểm nhưng 'pass'");
 });
+
+// ---------- review Codex nhóm C (09/12/2026): R181, R194–R196, R198 ----------
+test("Đối chiếu không có mục nào là lỗi, không đăng (R181); Phân tích và bản dịch không bị chặn", () => {
+  assert.equal(P.comparedNothing({ kind: "compare" }, { items: [] }), true);
+  assert.equal(P.comparedNothing({ kind: "tlkt" }, {}), true);
+  assert.equal(P.comparedNothing({ kind: "tlkt", translate: true }, {}), false);
+  assert.equal(P.comparedNothing({ kind: "analysis" }, {}), false);
+  assert.equal(P.comparedNothing({ kind: "compare" }, { items: [{ status: "met" }] }), false);
+});
+test("trích chỉ có '…' hay '-' không phải trích dẫn (R195)", () => {
+  const s = P.sourceOf(SRC);
+  for (const q of ["…", "...", "-", " … … "]) assert.equal(P.found(q, s), false, q);
+});
+test("số thập phân khác số nguyên viết liền (R196): 12,5 không phải 125; 1.500 là 1500; 12,50 là 12.5", () => {
+  assert.deepEqual(P.numsOf("12,5 kVA; 125 kVA; 1.500 vòng; 1,500; 12,50; 0,8; 1.500,5; ngày 05.12.2026"), ["12.5", "125", "1500", "1500", "12.5", "0.8", "1500.5", "05122026"]);
+  assert.deepEqual(P.numsOf("mục (3,6,18,24,35); 1,500,000 đồng"), ["18", "24", "35", "1500000"]);
+  const r = { technicalSpecs: [{ item: "Công suất", requirement: "12,5 kVA" }] };
+  check(r, "Máy phát điện công suất liên tục 125 kVA, động cơ diesel làm mát bằng nước.\n".repeat(6));
+  assert.equal(r.technicalSpecs[0].unverified, true);
+});
+test("trích dẫn của máy được kiểm cả khi đọc một lần gọi (R198)", () => {
+  const body = SRC.repeat(2);
+  const out = P.specsFinish({ notifyNo: "IB1" }, [{ i: 1, v: { generatorSets: [{ primeKva: 500, quote: "tổ máy 500 kVA xuất xứ Nhật Bản nguyên chiếc" }], technicalSpecs: [] } }], body, null);
+  assert.equal(out.result.generatorSets[0].quote, null);
+  assert.match(out.checked.join(" "), /trích dẫn của máy .* không thấy nguyên văn/);
+});
+test("Tự kiểm: trích nằm ở tệp khác tệp được nêu thì ghi đúng tệp có câu đó (R194)", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "t5-chk-"));
+  const pad = "Nội dung mô tả hàng hoá chào thầu của nhà thầu. ".repeat(10);
+  try {
+    fs.writeFileSync(path.join(dir, "src-req.txt"), SRC);
+    fs.writeFileSync(path.join(dir, "src-sub.txt"), `--- Tệp: A.pdf ---\n${pad}\n--- Tệp: B.pdf ---\n${pad}\nĐộng cơ model QSB7 công suất 160 kW.`);
+    const result = { items: [{ status: "met", requirement: "bảo hành 24 tháng kể từ ngày nghiệm thu", offered: "Động cơ model QSB7 công suất 160 kW" }],
+      selfChecks: [{ kind: "model_consistency", status: "problem", finding: "Lệch model", evidence: [{ file: "A.pdf", quote: "Động cơ model QSB7 công suất 160 kW" }] }] };
+    P.checkResult({ kind: "compare" }, result, dir);
+    assert.equal(result.selfChecks[0].evidence[0].file, "B.pdf");
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
