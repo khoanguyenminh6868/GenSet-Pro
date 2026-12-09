@@ -20,6 +20,22 @@ test("R230: the genset's G7 and the engine's G20 are two scopes", () => {
   assert.equal(gensetOriginOf("g7", t), "g7");
 });
 
+test("R230 (Khoa 10/12/2026): a genset line naming the engine is the engine's rule; 'thương hiệu tổ máy' stays the set's", () => {
+  // IB2500360458: the G7 line under the genset item is of the engine's brand.
+  const a = "Tổ máy phát điện diesel: Thương hiệu động cơ: Động cơ diesel thương hiệu G7.\nĐộng cơ: Thương hiệu và xuất xứ: Thương hiệu các nước G7, xuất xứ G20.";
+  const oa = originOfHsmt(a);
+  assert.equal(oa.origin, "g20");
+  assert.equal(oa.gensetOrigin, undefined);
+  assert.equal(oa.scope, "parts");
+  assert.equal(gensetOriginOf("g20", a), "g20");
+  // IB2500405459: the set's brand is G7, the engine's origin G20.
+  const b = "Tổ máy phát điện: Nhà sản xuất: Thương hiệu tổ máy thuộc nhóm các nước G7\nĐộng cơ Diesel: Nhà sản xuất, xuất xứ: Thương hiệu thuộc nhóm các nước G7; xuất xứ thuộc nhóm các nước G20";
+  const ob = originOfHsmt(b);
+  assert.equal(ob.origin, "g20");
+  assert.equal(ob.gensetOrigin, "g7");
+  assert.equal(gensetOriginOf("g20", b), "g7");
+});
+
 test("R240: prep reads the origin from the whole text (webform chapters too), as check does", () => {
   const src = fs.readFileSync(new URL("./config-bot.mjs", import.meta.url), "utf8");
   assert.match(src, /const auto = fromHsmt \? originOfHsmt\(text\) : null;/);

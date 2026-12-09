@@ -263,8 +263,13 @@ const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nh
 // the two lines above (the cell's label), then the heading of its section ("II." / "Thông số kỹ thuật … động cơ").
 const WHOLE_W = /tổ máy|máy phát điện|genset|generator set|hàng h[oó]a|thiết bị/i, PART_W = /động cơ|engine|đầu phát|alternator|điều khiển|controller/i;
 const HEAD_NO = /^(I{1,3}|IV|VI{0,3}|IX|X|[A-D])[.)]?(\s|$)/;
+// A line of the genset's item that names the engine or the alternator after it ("Tổ máy phát điện diesel: Thương hiệu
+// động cơ: Động cơ diesel thương hiệu G7.", IB2500360458) is about that part, not the set's suppliers (Codex R230, Khoa
+// 10/12/2026); "Thương hiệu tổ máy thuộc nhóm G7" (IB2500405459) stays the set's.
+const ENG_ALT_W = /động cơ|engine|đầu phát|alternator/i;
 function scopeOfLine(L, i) {
-  const of = (s) => (PART_W.test(s) && !WHOLE_W.test(s) ? "parts" : WHOLE_W.test(s) ? (PART_W.test(s) && PART_W.exec(s).index < WHOLE_W.exec(s).index ? "parts" : "genset") : null);
+  const partAfter = (s) => { const w = WHOLE_W.exec(s); return !!w && ENG_ALT_W.test(s.slice(w.index + w[0].length)); };
+  const of = (s) => (PART_W.test(s) && !WHOLE_W.test(s) ? "parts" : WHOLE_W.test(s) ? (PART_W.test(s) && (PART_W.exec(s).index < WHOLE_W.exec(s).index || partAfter(s)) ? "parts" : "genset") : null);
   const near = of(L[i]) || of([L[i - 2], L[i - 1], L[i]].join(" "));
   if (near) return near;
   for (let j = i - 1; j >= 0 && j >= i - 80; j--) {
