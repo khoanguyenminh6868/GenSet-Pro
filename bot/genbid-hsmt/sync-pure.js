@@ -47,7 +47,8 @@ const ENGINE_SET_RE = /m[áa]y\s*n[ổo]\s*ph[áa]t\s*đi[ệe]n|m[áa]y\s*ph[á
 // 07/12/2026). The clause runs to the next ")", ";" or the end; the rest of the name is read as usual.
 const NOT_INCL_RE = /(?:không\s*(?:bao\s*)?gồm|ngoại\s*trừ)[^();]*/giu;
 const isGenset = (c) => { const n = String([].concat(c.bidName || c.pname || "")[0]).normalize("NFC").replace(NOT_INCL_RE, ""); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
-const vnTime = (s) => (s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00").toISOString() : null);
+// A date the portal wrote wrong is null, not a RangeError that stops the whole run.
+const vnTime = (s) => { const d = s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00") : null; return d && !isNaN(d) ? d.toISOString() : null; };
 function histUrl(t) {
   const kq = has(t.inputResultId), P = HIST_PREFIX;
   const q = { p_p_id: P, p_p_lifecycle: 0, p_p_state: "normal", p_p_mode: "view", [`_${P}_render`]: "detail-v2", type: "es-notify-contractor", stepCode: kq ? "notify-contractor-step-4-kqlcnt" : "notify-contractor-step-2-kqmt",
@@ -277,19 +278,58 @@ function technicalOfIII(text) {
   if (end < 0) end = lines.length;
   return [lines[0], ...lines.slice(start, end)].join("\n");
 }
+// A page header that repeats "Chương V" starts a new section at every page (IB2400313681: 18 pieces): sections one after
+// the other in the same file with the same chapter number are one chapter. `join` says which chapters: trimHsmt joins only
+// the ones it keeps, so a short piece of a chapter it drops (a line of a kept chapter citing "Chương IV, ...") stays.
+function chapterRuns(text, join = () => true) {
+  const out = [];
+  for (const s of splitSections(text)) {
+    const last = out[out.length - 1];
+    if (last && s.chap && last.chap === s.chap && last.file === s.file && join(s.chap)) last.text += "\n" + s.text;
+    else out.push({ ...s });
+  }
+  return out;
+}
+// The same chapter often comes twice (a .docx and the full E-HSMT PDF), but also as an amended copy (IB2600412115) or as
+// one chapter per lot. A copy is left out only when it says nothing the longer ones do not: nearly all its runs of four
+// words are there (COPY_COVER) and no figure of it stands among other words, or other figures, on both sides.
+const COPY_COVER = 0.9;
+const copyWords = (t) => t.normalize("NFC").toLowerCase().replace(/^[^\S\n]*---[^\S\n]*tệp:.*$/gm, " ").match(/\d+(?:[.,]\d+)*|\p{L}+/gu) || [];
+function repeatedCopies(sections) {
+  const out = new Set(), four = new Set(), words = [new Set(), new Set()], nums = [new Set(), new Set()];
+  const key = (w, a, b) => w.slice(Math.max(0, a), b).join(" ");
+  // The figures of w with a neighbour neither before nor after them known: among its words, or among its figures only
+  // ("... 20 150 21 ..." where the longer copy has "20 120 21": the same words stand around another row's 150).
+  const odd = (w, [before, after]) => w.some((x, i) => /\d/.test(x) && !before.has(key(w, i - 2, i + 1)) && !after.has(key(w, i, i + 3)));
+  const learn = (w, [before, after]) => w.forEach((x, i) => { before.add(key(w, i - 2, i + 1)); after.add(key(w, i, i + 3)); });
+  [...sections].sort((a, b) => b.text.length - a.text.length).forEach((s, n) => {
+    const w = copyWords(s.text), f = w.filter((x) => /\d/.test(x));
+    if (n) {
+      let all = 0, hit = 0;
+      for (let i = 0; i + 4 <= w.length; i++) { all++; if (four.has(key(w, i, i + 4))) hit++; }
+      if (all && hit / all >= COPY_COVER && !odd(w, words) && !odd(f, nums)) { out.add(s); return; }
+    }
+    for (let i = 0; i < w.length; i++) four.add(key(w, i, i + 4));
+    learn(w, words); learn(f, nums);
+  });
+  return out;
+}
 function trimHsmt(text, kind) {
-  const keep = KEEP[kind], secs = splitSections(text), dropped = [];
-  // The same chapter often comes twice (a .docx and the full E-HSMT PDF): keep the longest copy.
-  const best = {};
-  for (const s of secs) if (/^[IVX]+$/.test(s.chap) && s.text.length > 1500 && (!best[s.chap] || s.text.length > best[s.chap].text.length)) best[s.chap] = s;
-  const hasKept = keep.some((k) => best[k]);
+  const keep = KEEP[kind], secs = chapterRuns(text, (c) => keep.includes(c)), dropped = [];
+  const byChap = {};
+  for (const s of secs) if (/^[IVX]+$/.test(s.chap) && s.text.length > 1500) (byChap[s.chap] ||= []).push(s);
+  const repeated = new Set(Object.values(byChap).flatMap((a) => [...repeatedCopies(a)]));
+  // A kept chapter was found: one section of it is long, or its joined pages are (two wrapped table cells of Chương III
+  // saying "Chương V" are not chapter V, IB2400548089).
+  const whole = splitSections(text);
+  const hasKept = keep.some((k) => whole.some((s) => s.chap === k && s.text.length > 1500) || (byChap[k] || []).some((s) => s.text.length > 5000));
   const parts = secs.filter((s) => {
     const small = s.text.length <= 1500;
     let ok;
     if (!hasKept) ok = true;                                        // no chapter headings found: keep everything
     // Phân tích also reads the draft contract (Chương VIII of an E-HSMT, Chương IV of an HSYC: "Dự thảo hợp đồng",
     // "Biểu mẫu hợp đồng") for its penalties and payment terms (Khoa, 2026-11-04); Điều kiện chung stays out.
-    else if (/^[IVX]+$/.test(s.chap)) ok = small || ((keep.includes(s.chap) || (kind === "analysis" && /hop dong/.test(plainVi(s.title)) && !/dieu kien chung|bieu mau du thau/.test(plainVi(s.title)))) && best[s.chap] === s);
+    else if (/^[IVX]+$/.test(s.chap)) ok = small || ((keep.includes(s.chap) || (kind === "analysis" && /hop dong/.test(plainVi(s.title)) && !/dieu kien chung|bieu mau du thau/.test(plainVi(s.title)))) && !repeated.has(s));
     else if (/^P/.test(s.chap)) ok = small || !/^P(3B|4)$/.test(s.chap) || (kind === "analysis" && /hop dong/.test(plainVi(s.title)));
     // File starts (e.g. the approval decision, which Đối chiếu TLKT does not need).
     else ok = small || (kind !== "translation" && !(kind === "tlkt" && /QuyetDinh|PheDuyet/i.test(s.file || "")));
@@ -303,7 +343,13 @@ function trimHsmt(text, kind) {
     lastFile = s.file;
     return head + (kind === "tlkt" && s.chap === "III" ? technicalOfIII(s.text) : s.text);
   }).join("\n");
-  return { text: body, dropped };
+  // A chapter kept from more than one file with other content: the model is told, so an amended copy is not read as an
+  // equal of the one it replaces.
+  const versions = keep.flatMap((k) => {
+    const files = [...new Set(parts.filter((s) => s.chap === k && s.text.length > 1500).map((s) => s.file || "?"))];
+    return files.length > 1 ? [{ chap: k, files }] : [];
+  });
+  return { text: body, dropped, versions };
 }
 // pdftotext -layout pads columns with spaces, which cost tokens: drop indentation and trailing spaces, turn wide gaps
 // (table columns) into " | " and other runs into one space, and keep only the first copy of page headers/footers.
@@ -733,7 +779,9 @@ function feedMerge(feed, found, { newOnly, knownElsewhere, nowMs }) {
           if (by.has(t.notifyNo)) {
             const n = by.get(t.notifyNo);
             if (Number(n.notifyVersion) > Number(t.notifyVersion)) amended.push(n);
-            next.push(n); updated.push(t.notifyNo); by.delete(t.notifyNo);
+            // The portal answering with an older version than the feed holds does not take the newer one back.
+            if (Number(n.notifyVersion) < Number(t.notifyVersion)) next.push(t); else { next.push(n); updated.push(t.notifyNo); }
+            by.delete(t.notifyNo);
           }
           else if (present.has(t.notifyNo) || (t.bidCloseDate && Date.parse(t.bidCloseDate) > nowMs)) next.push(t);
           else dropped.push(t.notifyNo);
@@ -1254,7 +1302,7 @@ module.exports = {
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
   histConfigOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
   SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
-  technicalOfIII, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
+  technicalOfIII, chapterRuns, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,
   capCompare, SPEC_COMP, specComp, sameItems, reqNear, itemBare, specTwin, specsMerge, specsEmpty, partHead,
   askCut, askTrace, normTxt, numsOf, sourceOf, found, nearby, scoreItems, checkSupplier, SELF_KINDS,

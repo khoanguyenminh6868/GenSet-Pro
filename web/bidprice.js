@@ -51,10 +51,42 @@
   const readings = (rK, k, rk) => (rK && rk ? [toRating(k, rk, rK)] : rK ? [k, toRating(k, rK === "prime" ? "standby" : "prime", rK)] : rk ? [k, toRating(k, rk, rk === "prime" ? "standby" : "prime")] : [k]);
   const nearest = (K, rK, k, rk) => readings(rK, k, rk).sort((a, b) => Math.abs(Math.log(a / K)) - Math.abs(Math.log(b / K)))[0];
   const powerMatch = (K, rK, k, rk, tol) => !!(K > 0 && k > 0) && Math.abs(nearest(K, rK, k, rk) - K) <= tol * K + 1e-9;
-  // How many sets a lot buys: the quantity of its won generator sets, else the name ("Mua 20 bộ máy phát điện", "2 x 250 kVA"), else one.
+  // How many sets a lot buys: the quantities of its won generator sets added up, else the name ("Mua 20 bộ máy phát
+  // điện", "2 x 250 kVA"), else one.
   const UNIT_RE = /(\d{1,3})\s*(?:bộ|máy|tổ\s*máy|chiếc|cái)(?!\p{L})/iu, X_RE = /(\d{1,3})\s*[x×]\s*\d/i;
-  function unitsOf(name, goods = []) {
-    const q = Math.max(0, ...goods.filter((g) => isGensetRow(g.name)).map((g) => Number(g.qty) || 0));
+  // A won row that is a set itself, not something for one: its name begins with the generator ("ATS cho máy phát điện",
+  // "Lắp đặt máy phát điện", "Hệ thống máy phát điện: thang cáp" are not), counted in sets (not m, tủ, lô, tấn).
+  const SET_HEAD = /^[\s\-–+*•.]*(?:(?:\d{1,2}|[ivx]{1,4})\s*[.)/]\s*)?(?:(?:cung\s*cấp|mua(?:\s*sắm)?|trang\s*bị|đầu\s*tư)(?:\s*(?:và|,|&|\+|:|lắp|đặt|mới))*\s*)?(?:\d{1,3}\s+)?(?:hệ\s*thống\s+)?(?:(?:tổ\s*hợp|tổ|bộ|cụm)\s+)?(?:máy\s*(?:nổ\s*)?phát|mp[đd]|diesel\s*generator|generator|genset)/iu;
+  const NO_RE = /máy\s*nổ\s*phát\s*điện/iu;
+  const SET_PART = /^(?:(?!bao\s*gồm)[^:]){0,80}:\s*(?:cung\s*cấp\s+)?(?:(?:hệ\s*thống\s+)?tiêu\s*âm|tủ|cáp|dây|cu\/|thang|máng|ống|bồn|van|phin|lọc|dầu|dung\s*dịch|bo\s*mạch|bộ\s*nạp|vòng\s*bi|ắc\s*quy|giá\s*đỡ|vật\s*tư|phụ\s*kiện)/iu;
+  const SET_UNIT = /^(?:|bộ|máy|tổ(?:\s*(?:máy|hợp))?(?:\s*\(bộ\))?|th|chiếc|cái|hệ(?:\s*thống)?|ht|set|unit)$/iu;
+  const inSets = (g) => SET_UNIT.test(String(g.unit || "").normalize("NFC").trim());
+  const isSetItself = (g) => {
+    const n = String(g.name || "").normalize("NFC");
+    return (isGensetRow(n) || NO_RE.test(n)) && SET_HEAD.test(n) && !SET_PART.test(n) && inSets(g);
+  };
+  // { units: sets bought (0: the rows do not say), kva: their kVA added up, only for sets of different sizes,
+  // unsized: different sets whose sizes cannot all be read (no price per kVA then) }. wp: the winning price, which a
+  // list of rows repeated by mistake adds up to far more than.
+  function setsOf(goods = [], wp = 0) {
+    let rows = goods.filter((g) => isSetItself(g) && Number(g.qty) > 0);
+    const price = (g) => Number(g.unitPrice) || 0;
+    // A row without a price beside priced rows of sets is a heading or a copy.
+    if (rows.some(price)) rows = rows.filter(price);
+    const sum = rows.reduce((a, g) => a + Number(g.qty) * price(g), 0);
+    if (!sum || (wp > 0 && sum > wp * 1.1)) rows = [...new Map(rows.map((g) => [JSON.stringify([g.name, g.code, g.desc, g.qty, g.unitPrice]), g])).values()];
+    const units = rows.reduce((a, g) => a + Number(g.qty), 0);
+    const ks = rows.map((g) => kvaOf([g.name, g.code, g.desc].join(" ")) || 0), known = ks.filter(Boolean);
+    const differ = known.length > 1 && Math.max(...known) > Math.min(...known) * 1.15;
+    // No size on some row: rows priced far apart are not the same set.
+    const prices = rows.map(price).filter(Boolean);
+    const apart = known.length < rows.length && prices.length > 1 && Math.max(...prices) > Math.min(...prices) * 1.15;
+    const whole = known.length === rows.length;
+    return { units, kva: differ && whole ? rows.reduce((a, g, i) => a + Number(g.qty) * ks[i], 0) : null, unsized: !whole && (differ || apart) };
+  }
+  function unitsOf(name, goods = [], wp = 0) {
+    // No row is plainly a set: the largest quantity of a generator row still counted in sets (not metres or litres).
+    const q = setsOf(goods, wp).units || Math.max(0, ...goods.filter((g) => isGensetRow(g.name) && inSets(g)).map((g) => Number(g.qty) || 0));
     if (q >= 1) return q;
     const n = String(name || "").normalize("NFC"), m = n.match(UNIT_RE) || n.match(X_RE);
     return m && Number(m[1]) >= 1 ? Number(m[1]) : 1;
@@ -349,11 +381,12 @@
         const kName = kvaOf(lot.lotName) || (multi ? null : kvaOf(d.bidName)), kCfg = kName || kGoods ? null : cfgPower(d, multi);
         const k = kName || kGoods || kCfg?.kva || null, kSrc = kName ? "tên gói" : kGoods ? "hàng chào" : kCfg ? "HSMT" : "";
         const rk = kName ? ratingOf(nameOf) : kGoods ? null : kCfg?.rating || null, nb = (lot.bidders || []).length;
-        const units = unitsOf(nameOf, goods), group = goodsGroup(goods) || profileOf(d.config?.text).group;
+        const sets = setsOf(goods, wp), units = unitsOf(nameOf, goods, wp), group = goodsGroup(goods) || profileOf(d.config?.text).group;
+        const size = { units, ...(sets.kva ? { kvaSum: sets.kva } : {}), ...(sets.unsized ? { unsized: true } : {}) };
         // The reading of k that compares with K (k itself when the ratings are known or the same size).
         const kEq = K && k ? nearest(K, rK, k, rk) : k;
         if (K && !powerMatch(K, rK, k, rk, tol)) {
-          if (k && nb >= 1 && !conflict(tGroup, group) && Math.abs(Math.log(kEq / K)) <= Math.log(1 + WIDE_TOL)) prior.push({ key, lotNo: lot.lotNo || "", name: d.bidName || "", k, kEq, ratio, nb, price, wp, group, units });
+          if (k && nb >= 1 && !conflict(tGroup, group) && Math.abs(Math.log(kEq / K)) <= Math.log(1 + WIDE_TOL)) prior.push({ key, lotNo: lot.lotNo || "", name: d.bidName || "", k, kEq, ratio, nb, price, wp, group, ...size });
           continue;
         }
         if (!k && !goods.length && !d.config?.text) continue;
@@ -370,7 +403,7 @@
           + (shifted ? 0.25 : 0);
         out.push({
           key, lotNo: lot.lotNo || "", name: d.bidName || "", lotName: multi ? lot.lotName || "" : "", investor: d.investorName || "", location: d.location || "",
-          bidForm: d.bidForm || "", at: d.openedAt || d.bidCloseDate || "", url: d.url || "", price, wp, ratio, winner: w.name || "", k, kSrc, kRating: rk, dist, units,
+          bidForm: d.bidForm || "", at: d.openedAt || d.bidCloseDate || "", url: d.url || "", price, wp, ratio, winner: w.name || "", k, kSrc, kRating: rk, dist, ...size,
           kNote: shifted ? (kEq < k ? `có thể là mức dự phòng của máy ${Math.round(kEq)} kVA liên tục` : `có thể là mức liên tục của máy ${Math.round(kEq)} kVA dự phòng`) : "",
           // The generator sets first (a heading row or ten cables before them used to push them past the 8 kept), their
           // name and configuration at length (an old-form row puts the whole configuration in its name).
@@ -469,8 +502,9 @@
       const r = quantile(ratios, p);
       return { id, label, ratio: r, price: round(P * r), chance: chance(r) };
     }) : [];
-    // The winning price of one set per kVA: a lot of 20 sets is divided by its 20 sets (units).
-    const perSet = (s) => (s.k ? s.wp / (s.k * (s.units || 1)) : null);
+    // The winning price per kVA: a lot of 20 sets is divided by its 20 sets (units), sets of different sizes by their
+    // kVA added up (kvaSum); a lot whose different sets cannot all be sized gives none.
+    const perSet = (s) => (s.unsized ? null : s.kvaSum ? s.wp / s.kvaSum : s.k ? s.wp / (s.k * (s.units || 1)) : null);
     const withK = pool.filter((s) => perSet(s)), perKva = K && withK.length >= 3 ? median(withK.map(perSet)) : null;
     const nbs = pool.map(nbOf), bidders = pool.length ? { n: pool.length, median: median(nbs), min: Math.min(...nbs), max: Math.max(...nbs) } : null;
     const byBidders = [["1 nhà thầu", (n) => n <= 1], ["2–3 nhà thầu", (n) => n >= 2 && n <= 3],["từ 4 nhà thầu", (n) => n >= 4]].map(([label, f]) => { const xs = pool.filter((s) => f(nbOf(s))).map((s) => s.ratio); return { label, n: xs.length, ratio: median(xs) }; }).filter((x) => x.n);
@@ -1007,5 +1041,5 @@
     return { list: list.slice(0, limit), total: list.length, basis: { investor: !!inv, province: prov || "", kva: K, tol: RIVAL_TOL, min: RIVAL_MIN } };
   }
 
-  root.GenbidBidprice = { CALIB, calibLevels, wQuantile, engineWords, engineGroup, groupPrices, costHints, COST_HINTS, monthsIn, readTerms, financeCost, feasibility, rivalsOf, STALE_DAYS, quoteStale, conflict, wonSets, wonEvidence, nbForecast, winCurve, profitTable, compRows, lockStats, provinceOf, invKeyOf, nbBucket, NB_LABELS, quoteCost, quoteLedger, CURRENCIES, supWon, wonTokens, wonSetRow, SYNC_TAG, VN_WORD, vnMadeSet, brandSyncOf, kvaOf, kvaRated, powerMatch, unitsOf, placeOf, keyText, capPick, isGensetName, isGensetRow, bidKind, movesOldSet, cfgKva, cfgPower, taxKey, bdPrice, afterDiscount, lotGoods, LINE_OVER, profileOf, goodsGroup, compareCfg, candidates, sampleText, cfgLine, suggest, GROUP, LEVELS, MAX, POWER_TOL, SYNC_POWER_TOL, WIDE_TOL, STANDBY_FACTOR };
+  root.GenbidBidprice = { CALIB, calibLevels, wQuantile, engineWords, engineGroup, groupPrices, costHints, COST_HINTS, monthsIn, readTerms, financeCost, feasibility, rivalsOf, STALE_DAYS, quoteStale, conflict, wonSets, wonEvidence, nbForecast, winCurve, profitTable, compRows, lockStats, provinceOf, invKeyOf, nbBucket, NB_LABELS, quoteCost, quoteLedger, CURRENCIES, supWon, wonTokens, wonSetRow, SYNC_TAG, VN_WORD, vnMadeSet, brandSyncOf, kvaOf, kvaRated, powerMatch, unitsOf, setsOf,placeOf, keyText, capPick, isGensetName, isGensetRow, bidKind, movesOldSet, cfgKva, cfgPower, taxKey, bdPrice, afterDiscount, lotGoods, LINE_OVER, profileOf, goodsGroup, compareCfg, candidates, sampleText, cfgLine, suggest, GROUP, LEVELS, MAX, POWER_TOL, SYNC_POWER_TOL, WIDE_TOL, STANDBY_FACTOR };
 })(typeof window !== "undefined" ? window : globalThis);

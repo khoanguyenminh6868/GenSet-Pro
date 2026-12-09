@@ -31,7 +31,9 @@ export const websitesOf = (rec) => [...new Set([rec?.website, ...(rec?.otherWebs
 const entities = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", middot: "·", deg: "°", times: "×", plusmn: "±", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", ndash: "–", mdash: "—", reg: "®", trade: "™", copy: "©", emsp: " ", ensp: " ", le: "≤", ge: "≥", asymp: "≈", sup2: "²", sup3: "³", micro: "µ", divide: "÷", hellip: "…", bull: "•" };
 // "&amp;le;" (an entity written twice, as some site editors save it) reads as "≤".
 const decode = (s) => s.replace(/&amp;(?=(#x[0-9a-f]+|#\d+|[a-z]+\d?);)/gi, "&").replace(/&(#x[0-9a-f]+|#\d+|[a-z]+\d?);/gi, (m, e) =>
-  e[0] === "#" ? String.fromCodePoint(e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)) : entities[e.toLowerCase()] ?? m);
+  e[0] === "#" ? charRef(e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10), m) : entities[e.toLowerCase()] ?? m);
+// "&#1114112;" is past the last code point: left as written (String.fromCodePoint throws).
+const charRef = (n, m) => (n <= 0x10ffff ? String.fromCodePoint(n) : m);
 // In a table, rows and cells come from the tags only: a newline in the HTML source is a space there, and a cell stays
 // on one line though editors often wrap its text in <p> / <div> / <br> ("Rate Power(kva)<br>(prime/standby)").
 // Either one otherwise puts every cell on a line of its own and the table is not seen. Outside tables source
@@ -328,7 +330,7 @@ export function carryOver(old, failed, found, n, read) {
   return out;
 }
 
-async function crawl(id) {
+async function crawl(id, stop = {}) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
   if (!rec.website) return { id, pages: 0, rows: 0 };
   // Pages are kept in memory and written only at the end, and only when this crawl found at least as many table
@@ -340,7 +342,7 @@ async function crawl(id) {
   const host = new URL(site).hostname.replace(/^www\.|^m\./, "");
   const queue = [...rec.sources.filter((s) => s.n < 101).map((s) => s.url).filter((u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, "") === host; } catch { return false; } }), site];
   let lang = null, read = 0;
-  while (queue.length && read < MAX) {
+  while (queue.length && read < MAX && !stop.done) {
     const u = queue.shift().replace(/\/$/, "");
     if (seen.has(u)) continue; seen.add(u);
     let page; try { page = await get(u); fetched++; read++; } catch (e) { if (!/^HTTP (404|410)\b/.test(e.message)) failed.push(u); if (process.env.DEBUG) console.log("  x", u, e.message); continue; }
@@ -358,6 +360,8 @@ async function crawl(id) {
     for (const l of linksOf(page.html, page.url, host, lang)) if (!seen.has(l.replace(/\/$/, ""))) (STRONG.test(l) ? queue.unshift(l) : MODELISH.test(l) ? queue.splice(Math.min(queue.length, 20), 0, l) : queue.push(l));
   }
   }
+  // Past its time limit: this supplier was reported as keeping its old tables, so nothing is written.
+  if (stop.done) return { id, fetched, pages: 0, rows: 0 };
   const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
   const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [];
   // A page that did not answer this time keeps its tables, even when other pages make up the number of lines.
@@ -381,9 +385,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // tables. Each supplier writes its specs/<id>.json as soon as it is done, so a run stopped from outside (the workflow's
   // `timeout`) still leaves the suppliers done before it for merge-specs.mjs.
   const PER_MS = (Number(process.env.CRAWL_SUPPLIER_MIN) || 20) * 60e3;
-  const limit = (p, ms, what) => { let t; return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => no(new Error(what)), ms); })]).finally(() => clearTimeout(t)); };
+  const limit = (p, ms, what, stop) => { let t; return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => { stop.done = true; no(new Error(what)); }, ms); })]).finally(() => clearTimeout(t)); };
   let next = 0;
-  const work = async () => { while (next < ids.length) { const id = ids[next++]; try { const r = await limit(crawl(id), PER_MS, `quá ${PER_MS / 60e3} phút, bỏ qua (giữ bảng cũ)`); console.log(`${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
+  const work = async () => { while (next < ids.length) { const id = ids[next++], stop = {}; try { const r = await limit(crawl(id, stop), PER_MS, `quá ${PER_MS / 60e3} phút, bỏ qua (giữ bảng cũ)`, stop); console.log(`${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
   await Promise.all(Array.from({ length: RENDER ? 4 : 6 }, work));
   // Closing Chromium has hung before: a minute at most, then the process ends anyway (a crawl still running after its
   // time limit would otherwise keep it alive).
