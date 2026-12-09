@@ -106,20 +106,22 @@ function Sync-MemoryFile([string]$Name, [string]$LocalDir, [string]$RepoDir, [st
     $note = { param($from)
         $h = Get-Sha $from
         if ($sent | Where-Object { (Get-Sha $_.FullName) -eq $h }) { return }
-        $stamp = '{0:D19}-{1}' -f [DateTime]::UtcNow.Ticks, (Get-MainCommit $RepoRoot)
+        # Đuôi -mb: commit ghi trong tên là merge-base. Mục cũ (không đuôi) ghi đỉnh origin/main, có thể đã chứa phần máy
+        # khác mà bản gửi không có: không được lấy làm bản gốc (xem $mine dưới).
+        $stamp = '{0:D19}-{1}-mb' -f [DateTime]::UtcNow.Ticks, (Get-MainCommit $RepoRoot)
         & $put $from (Join-Path $pend $stamp)
     }
     # Bản gửi mới nhất đã thấy trên main thành bản gốc; bản đó và các bản cũ hơn bỏ khỏi danh sách chờ.
     $baseFile = $b
     for ($i = 0; $i -lt $sent.Count; $i++) {
-        $since = ($sent[$i].Name -split '-', 2)[1]
+        $since = ($sent[$i].Name -split '-')[1]
         if (-not (Test-OnMain $RepoRoot $Rel $sent[$i].FullName $since)) { continue }
         if ($CheckOnly) { $baseFile = $sent[$i].FullName }
         else {
             & $put $sent[$i].FullName $b
             $sent[$i..($sent.Count - 1)] | ForEach-Object { Remove-Item -LiteralPath $_.FullName -Force }
-            $sent = @($sent | Select-Object -First $i)
         }
+        $sent = @($sent | Select-Object -First $i)   # cả khi -Check, để báo đúng việc lượt thật sẽ làm
         break
     }
     $hb = Get-Sha $baseFile
@@ -134,11 +136,13 @@ function Sync-MemoryFile([string]$Name, [string]$LocalDir, [string]$RepoDir, [st
     if ($hl -and $hg -and ($sent | Where-Object { (Get-Sha $_.FullName) -eq $hg })) { & $put $l $g; & $note $l; return 'push' }
     # Máy đang giữ đúng bản đã gửi mà chưa merge (vd. vừa gộp tay): bản gốc là tệp trên main lúc dựng bản đó, vì bản gửi
     # đã gồm phần ấy. Lấy bản gốc cũ hơn thì xung đột vừa gỡ lại hiện ra ở worktree mới.
-    $mine = $sent | Where-Object { (Get-Sha $_.FullName) -eq $hl } | Select-Object -First 1
+    $mine = $sent | Where-Object { $_.Name -like '*-mb' -and (Get-Sha $_.FullName) -eq $hl } | Select-Object -First 1
+    $at = ''
     if ($hl -and $mine) {
-        $at = Join-Path ([IO.Path]::GetTempPath()) "genbid-mem-base-$Name"
-        if (Copy-GitFile $RepoRoot (($mine.Name -split '-', 2)[1]) $Rel $at) { $baseFile = $at; $hb = Get-Sha $at }
+        $at = Join-Path ([IO.Path]::GetTempPath()) ("genbid-mem-base-" + [Guid]::NewGuid().ToString('N'))
+        if (Copy-GitFile $RepoRoot (($mine.Name -split '-')[1]) $Rel $at) { $baseFile = $at; $hb = Get-Sha $at }
     }
+    try {
     if ($hb) {
         if ($hl -eq $hb) { if ($hg) { & $put $g $l; & $put $g $b } else { & $del $l; & $del $b }; & $forget; return 'pull' }
         # Xoá cũng chỉ xong khi main đã xoá: giữ bản gốc, lượt sau thấy cả hai nơi không còn thì dọn.
@@ -160,6 +164,7 @@ function Sync-MemoryFile([string]$Name, [string]$LocalDir, [string]$RepoDir, [st
     if (-not $hg) { & $put $l $g; & $note $l; return 'push' }      # tệp mới trên máy
     if (Test-InGitHistory $RepoRoot $Rel $l) { & $put $g $l; & $put $g $b; return 'pull' }
     return 'conflict'
+    } finally { if ($at -and (Test-Path -LiteralPath $at)) { Remove-Item -LiteralPath $at -Force } }
 }
 $MemLabel = @{ pull = ' (git mới hơn: kéo về máy)'; merge = ' (gộp phần của máy và của git)'; conflict = ' (XUNG ĐỘT: máy và git cùng sửa, chưa gộp được)'; push = '' }
 

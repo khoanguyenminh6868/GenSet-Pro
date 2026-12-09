@@ -139,6 +139,18 @@ Describe 'Backup-GenBidBot.ps1: bản gốc chỉ theo origin/main' {
         Assert-Eq (Sync-T) 'push'
         Assert-Eq (Get-Mem $L) $both; Assert-Eq (Get-Mem $G) $both
     }
+    It 'mục chờ kiểu cũ (ghi đỉnh origin/main, không đuôi -mb): không làm bản gốc, phần của git còn nguyên' {
+        New-Case 'muc-cu'
+        # Máy gửi v0 + Y; lúc đó origin/main đã có thêm X (phiên khác fetch) nhưng bản gửi không gồm X.
+        Merge-Pr "X`nv0`n"
+        Set-Mem $L "v0`nY`n"
+        $tip = (& git -C $R rev-parse refs/remotes/origin/main)
+        $pend = Join-Path $B '.pushed/m.md'; New-Item -ItemType Directory -Force $pend | Out-Null
+        Copy-Item (Join-Path $L 'm.md') (Join-Path $pend "0000000000000000001-$tip")
+        New-Worktree
+        Assert-Ne (Sync-T) 'push'
+        Assert-Match (Get-Mem $G) 'X'
+    }
     It 'xoá rồi chạy lại cùng worktree, PR chưa merge: tệp không bị kéo về lại' {
         New-Case 'xoa-chay-lai'
         Remove-Item (Join-Path $L 'm.md')
