@@ -9,6 +9,8 @@
   đè mất phần của nhau): chỉ máy sửa thì đẩy lên, git mới hơn thì kéo về máy, cả hai cùng sửa thì gộp. Báo "XUNG ĐỘT" (thoát mã 2) →
   sửa tay cho tệp trên máy và tệp trong `bot\claude\memory` của worktree GIỐNG NHAU, giữ phần của cả hai, rồi chạy lại. Luôn chạy
   Backup trong worktree vừa tạo từ `origin/main` mới nhất. Bản gốc lần đồng bộ trước ở `genbid-work\memory-base\` (trên máy, đừng xoá).
+  PR sao lưu bị xung đột trên GitHub → KHÔNG gỡ trên GitHub (bản gộp ở đó không máy nào gửi, lượt sau báo xung đột giả): đóng PR,
+  worktree mới từ `origin/main`, chạy lại Backup (gộp tay trên máy nếu báo XUNG ĐỘT), PR mới (Khoa 09/12/2026, soát #1390 N1).
 - Test bot Node ở `bot/test/*.test.mjs` (CI `test-bot.yml`), KHÔNG đặt thư mục con trong `bot/genbid-hsmt/`: Stop hook so
   `git ls-tree -r` (đệ quy) với danh sách tệp không đệ quy của `genbid-hsmt\` nên tệp trong thư mục con bị báo "deleted on
   this PC" mãi. Hàm thuần của `genbid-sync.js` nằm ở `sync-pure.js` (require lại): sửa / chép sang `genbid-hsmt\` cả hai cùng lúc.

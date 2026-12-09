@@ -1113,6 +1113,21 @@ export function modelFacts(cat, suppliers = []) {
     const k = `engine:${model}`, had = new Set((facts.get(k) || []).filter((f) => f.supplierId === s.id && f.n === t.n).map((f) => f.key));
     for (const x of makerConstCells(t.rows)) if (!had.has(x.key)) { const f = { ...x, supplierId: s.id, n: t.n, text: x.line, sheet: true, makerConst: true }; NORM_CTX.set(f, { title: t.title || "", header: [], rows: [x.line] }); add(k, f); }
   };
+  // bang-ngang (điều phối 09/12/2026): bảng nhiều model của chính hãng động cơ (Yuchai ngang, Weichai dòng máy; CAT.makerAcrossFacts đọc,
+  // mỗi số gắn đúng cột / hàng model). Chỉ model của danh mục mà hãng là NCC này (isEngineMakerOf). `line` = hàng nguồn chứa số; công
+  // suất là engPrime / engStandby với kW + tốc độ của chính ô (tốc độ quyết tần số). Thông số khác như hàng bảng của hãng: `sheet`.
+  const addAcross = (s, t) => {
+    for (const x of CAT.makerAcrossFacts(s, t)) {
+      const m = CAT.keyOf(x.model), e = engineOf.get(m);
+      if (!e || !isEngineMakerOf(e, s)) continue;
+      const text = [...(t.header || []), x.line, t.title || ""].join(" \n ");
+      const f = x.key === "engPower"
+        ? { key: RATED_KEY[x.rating], label: x.label, value: x.value, kW: x.kW, rpm: x.rpm, maker: true, supplierId: s.id, n: t.n, line: x.line, text, across: x.col }
+        : { key: x.key, label: x.label, value: x.value, supplierId: s.id, n: t.n, line: x.line, text, sheet: true, across: x.col };
+      NORM_CTX.set(f, { title: t.title || "", header: [], rows: [x.line] });
+      add(`engine:${m}`, f);
+    }
+  };
   for (const s of suppliers) {
     if (s?.role === "controller_maker") {
       for (const t of s.specTables || []) for (const { model, f } of controllerSheetFacts(s, t)) add(`controller:${model}`, f);
@@ -1121,6 +1136,7 @@ export function modelFacts(cat, suppliers = []) {
     const own = MAKER_PART[s?.role];
     for (const t of s.specTables || []) {
       if (t.header?.length && s?.role !== "engine_maker") continue;
+      if (t.header?.length) addAcross(s, t);
       // Every model code of the title, known or not: a title naming two models gives neither.
       // A word with "/" that is itself a model of the catalog ("6M31G825/5") stays one code; any other splits at "/".
       const models = titleModelKeys(t.title, partKeys);
