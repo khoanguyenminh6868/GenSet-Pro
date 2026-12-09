@@ -1,0 +1,93 @@
+loai	model	chuc_nang	main->nhanh	nguon_main	nguon_nhanh
+o_doi	EASYGEN1400	Ethernet	1→0	woodward||| ✓ | Built-in Ethernet for remote	
+o_doi	EASYGEN1400	RS485	1→0	woodward||| • Three-phase true RMS power sensing | CAN J1939, RS-485,	
+o_doi	EASYGEN1400	RS232	1→0	woodward||| • Operation modes: AUTO, STOP, and MANUAL modes accessible through front panel, discrete inputs or | RS232, USB,	
+o_doi	EASYGEN1400	kiểm soát từ xa	1→0	woodward||| • Three-phase true RMS power sensing | CAN J1939, RS-485,	 ;  ;  ; 
+o_doi	EASYGEN1600	Ethernet	1→0	woodward||| ✓ | Built-in Ethernet for remote	
+o_doi	EASYGEN1600	RS232	1→0	woodward||| • Operation modes: AUTO, STOP, and MANUAL modes accessible through front panel, discrete inputs or | RS232, USB,	
+o_doi	EASYGEN1700	Ethernet	1→0	woodward||| ✓ | Built-in Ethernet for remote	
+o_doi	GC315	5G	1→0	sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	
+o_doi	GC315	4G	1→0	sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	
+o_doi	GC315	GSM/SMS	1→0	sices||| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP	
+o_doi	GC315	Ethernet	1→0	sices||| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP	
+o_doi	GC315	RS485	1→0	sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+o_doi	GC315	RS232	1→0	sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+o_doi	GC315	SNMP	1→0	sices||Protocols: Modbus/TCP, DHCP, DNS, SNMP, NTP	
+o_doi	GC315LINK	Ethernet	1→0	sices||| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP	
+o_doi	GC315LINK	SNMP	1→0	sices||Protocols: Modbus/TCP, DHCP, DNS, SNMP, NTP	
+o_doi	GC400	Internet	1→0	sices||LTE NB-IoT multimode module.	
+o_doi	HGM6110CAN	RS485	1→0	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	
+o_doi	HGM6110N	RS485	1→0	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	
+o_doi	HGM6110N	CAN	1→0	smartgen||| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	
+o_doi	HGM6110NC	CAN	1→0	smartgen||| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	
+o_doi	HGM6110U	RS485	1→0	smartgen||(or RS485 interface) to adjust via PC. It can be widely used in all types of automatic	
+o_doi	HGM6120CAN	RS485	1→0	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	
+o_doi	HGM6120N	RS485	1→0	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	
+o_doi	HGM6120N	CAN	1→0	smartgen||| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	
+o_doi	HGM6120NC	CAN	1→0	smartgen||| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	
+o_doi	HGM6120U	RS485	1→0	smartgen||(or RS485 interface) to adjust via PC. It can be widely used in all types of automatic	
+o_doi	HGM7210	CAN	1→0	smartgen||| 15 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE....................................................................... 43	
+o_doi	HGM7220	CAN	1→0	smartgen||| 15 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE....................................................................... 43	
+o_doi	HGM9310	CAN	1→0	smartgen||| HGM93XX | MPU(CAN) Series Genset	
+o_doi	HGM9320	CAN	1→0	smartgen||| HGM93XX | MPU(CAN) Series Genset	
+o_doi	INTELIGEN1000	RS232	1→0	comap||RS-232 terminal is not supported..	
+doi_nguon	GC315	Internet	1->1	sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	sices||| the SCADA of SS3 software or by the cloud-based monitoring and | •
+doi_nguon	GC315	BMS	1->1	sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	sices||| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+doi_nguon	GC315	Modbus	1->1	sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	sices||| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+doi_nguon	GC315	kiểm soát từ xa	1->1	sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	sices||| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+doi_nguon	GC400	4G	1->1	sices||AL_58). Modified Chapters 6 for new Link LTE controllers equipped with LTE CAT-M1 and	sices||| • | GPRS/GPS (2G/4G/5G ready) modem
+doi_nguon	GC400	GSM/SMS	1->1	sices||Removed Link controllers with GSM-only module	sices||GPRS/GPS tracking (GC400Link) is particularly suited for mobile or
+doi_nguon	GC400	Ethernet	1->1	sices||| 5.18.4 | Ethernet (JS) – Not available on GC315, GC315Linkand GC400Link.......................95	sices||| Ethernet Communication interface | (JS) | (Only GC315Plus and GC400x)
+doi_nguon	GC400	RS485	1->1	sices||| 5.18.2 | Serial port 2 RS485 (JO) – Not available for GC315.............................................93	sices||COM2 - RS485 Communication interface (JO) (Only GC315Plus and GC400x)
+doi_nguon	GC400	RS232	1->1	sices||| 5.18.1 | Serial port 1 RS232 (JA) – Not available for GC315.............................................92	sices||| • | USB, RS232 and insulated RS485 serial port with MODBUS RTU
+doi_nguon	GC400	USB	1->1	sices||| 5.18.3 | USB (JB)..............................................................................................................95	sices||| • | USB, RS232 and insulated RS485 serial port with MODBUS RTU
+doi_nguon	GC400	BMS	1->1	sices||[3] Mecc Alte EAAS0449xx Modbus Registers GC315.	sices||[4] Mecc Alte EAAS0505xx Modbus Registers GC400.
+doi_nguon	GC400	Modbus	1->1	sices||[3] Mecc Alte EAAS0449xx Modbus Registers GC315.	sices||[4] Mecc Alte EAAS0505xx Modbus Registers GC400.
+doi_nguon	GC400	SNMP	1->1	sices||5.18.4.1 Ethernet – SNMP protocol	sices||| • | DHCP, DNS, NTP and SNMP support are available
+doi_nguon	GC400	CAN	1->1	sices||| 5.19 | CAN-BUS connections .................................................................................99	sices||| 5.19.2 | CAN-BUS (JP) connection – only available for GC400x .....................................100
+doi_nguon	GC400	kiểm soát từ xa	1->1	sices||| 5.18.2 | Serial port 2 RS485 (JO) – Not available for GC315.............................................93	sices||COM2 - RS485 Communication interface (JO) (Only GC315Plus and GC400x)
+doi_nguon	HGM6110CAN	kiểm soát từ xa	1->1	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	smartgen||13.5 CUMMINS GCS-MODBUS................................................................................................................38
+doi_nguon	HGM6110N	kiểm soát từ xa	1->1	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	smartgen||13.5 CUMMINS GCS-MODBUS................................................................................................................38
+doi_nguon	HGM6110U	kiểm soát từ xa	1->1	smartgen||(or RS485 interface) to adjust via PC. It can be widely used in all types of automatic	smartgen||MODBUS protocol;
+doi_nguon	HGM6120CAN	kiểm soát từ xa	1->1	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	smartgen||13.5 CUMMINS GCS-MODBUS................................................................................................................38
+doi_nguon	HGM6120N	kiểm soát từ xa	1->1	smartgen||from front panel or use USB interface (or RS485 interface) to adjust via PC. It can be widely used in all	smartgen||13.5 CUMMINS GCS-MODBUS................................................................................................................38
+doi_nguon	HGM6120U	kiểm soát từ xa	1->1	smartgen||(or RS485 interface) to adjust via PC. It can be widely used in all types of automatic	smartgen||MODBUS protocol;
+gc315_nhanh	GC315	5G	0		
+gc315_nhanh	GC315	4G	0		
+gc315_nhanh	GC315	GSM/SMS	0		
+gc315_nhanh	GC315	Internet	1		sices||| the SCADA of SS3 software or by the cloud-based monitoring and | •
+gc315_nhanh	GC315	Ethernet	0		
+gc315_nhanh	GC315	RS485	0		
+gc315_nhanh	GC315	RS232	0		
+gc315_nhanh	GC315	USB	1		sices||USB serial port for configuration and encrypted FW update
+gc315_nhanh	GC315	BMS	1		sices||| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+gc315_nhanh	GC315	Modbus	1		sices||| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+gc315_nhanh	GC315	SNMP	0		
+gc315_nhanh	GC315	CAN	1		sices||| customised application controls. | • | Interface for traditional MPU, W and J1939 engines
+gc315_nhanh	GC315	kiểm soát từ xa	1		sices||| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+gc315_nhanh	GC315LINK	5G	1		sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+gc315_nhanh	GC315LINK	4G	1		sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+gc315_nhanh	GC315LINK	GSM/SMS	1		sices||| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP
+gc315_nhanh	GC315LINK	Internet	1		sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+gc315_nhanh	GC315LINK	Ethernet	0		
+gc315_nhanh	GC315LINK	RS485	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315LINK	RS232	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315LINK	USB	1		sices||USB serial port for configuration and encrypted FW update
+gc315_nhanh	GC315LINK	BMS	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315LINK	Modbus	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315LINK	SNMP	0		
+gc315_nhanh	GC315LINK	CAN	1		sices||| customised application controls. | • | Interface for traditional MPU, W and J1939 engines
+gc315_nhanh	GC315LINK	kiểm soát từ xa	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315PLUS	5G	1		sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+gc315_nhanh	GC315PLUS	4G	1		sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+gc315_nhanh	GC315PLUS	GSM/SMS	1		sices||| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP
+gc315_nhanh	GC315PLUS	Internet	1		sices||| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+gc315_nhanh	GC315PLUS	Ethernet	1		sices||| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP
+gc315_nhanh	GC315PLUS	RS485	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315PLUS	RS232	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315PLUS	USB	1		sices||USB serial port for configuration and encrypted FW update
+gc315_nhanh	GC315PLUS	BMS	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315PLUS	Modbus	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+gc315_nhanh	GC315PLUS	SNMP	1		sices||Protocols: Modbus/TCP, DHCP, DNS, SNMP, NTP
+gc315_nhanh	GC315PLUS	CAN	1		sices||| customised application controls. | • | Interface for traditional MPU, W and J1939 engines
+gc315_nhanh	GC315PLUS	kiểm soát từ xa	1		sices||| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
