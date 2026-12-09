@@ -1097,7 +1097,10 @@ export const SOURCE_PHASE_SKIP = [{ supplierId: "gfe-power", n: 1038 }];
 // unity …" (gfe-power: trang nào cũng có, không nói về chính tổ máy).
 const PH_SKIP = /sens(?:e|ing)\b|all\s+(?:single|three)[\s-]*phase\s+generator\s+sets\s+are\s+rated/i;
 const PH_ONE = /(?<![\p{L}\d])(?:single|one)[\s_-]*phases?(?![\p{L}])|单相/iu, PH_THREE = /(?<![\p{L}\d])three[\s_-]*phases?(?![\p{L}])|三相/iu;
-const PH_LABEL = /^(?:(?:no\.?|number)\s*of\s*)?phases?(?:\s*\/\s*(?:poles?|connection|wires?))?\s*[:：]?$|^相数?$/i;
+// Nhãn pha (soát #1387 lần 2 L2): bỏ ký tự đầu mục "•" ("| • Number of phase power | 3", sanq-power n1001 / n1069), "Phases/Poles"
+// (aosif n1065 "| Phases/Poles | 03/04", số 0 đầu).
+const PH_LABEL = /^(?:(?:no\.?|number)\s*of\s*)?phases?(?:\s*power)?(?:\s*\/\s*(?:poles?|connection|wires?))?\s*[:：]?$|^相数?$/i;
+const PH_BULLET = /^[•·▪●*-]\s*/;
 const PH_CONN = /^(?:connect(?:ion|ing)\s*(?:type|method)|wiring\s*(?:type|method)|winding\s*connection|supply\s*mode|output\s*type|phases?\s*(?:and|&)\s*wires?)\s*[:：]?$|接线方式/i;
 // `free`: có xét chữ tự do không. Chỉ tờ hãng có dòng định mức đọc được (sheetPhaseOf) mới xét: trang NCC có chữ thanh bên / sản phẩm
 // liên quan ("House Single Phase 10kVA Perkins Generator Set" trên trang hosem-power n111 của máy 403D-11G), mục tuỳ chọn
@@ -1110,17 +1113,22 @@ export function sourcePhases(text, { free = true } = {}) {
     if (free && PH_THREE.test(line)) seen.add(3);
     // Dòng nhãn | giá trị: "| Phase | Three", "| Number of phases | 3", "| 相数 | 3"; nhãn cách đấu / đầu ra mà giá trị mở bằng số pha
     // ("| Connection Type | 3 Phase and 12 Wires", "| 接线方式 | 三相四线", "| Output Type: | AC Three Phase").
-    const c = line.split("|").map((x) => x.trim()).filter((x, i, a) => !(x === "" && (i === 0 || i === a.length - 1)));
-    // Ô trọn là cách đấu pha + dây, nhãn rơi sang dòng khác (shanhua: "| 三相四线 | 无刷自励磁").
-    for (const x of c) {
-      if (/^三相[三四]线$|^(?:three|3)[\s-]*phases?[\s,]*(?:three|four|3|4)[\s-]*wires?$/i.test(x)) seen.add(3);
-      else if (/^单相[二两]线$|^(?:single|one|1)[\s-]*phases?[\s,]*(?:two|2)[\s-]*wires?$/i.test(x)) seen.add(1);
+    const c = line.split("|").map((x) => x.trim().replace(PH_BULLET, "")).filter((x, i, a) => !(x === "" && (i === 0 || i === a.length - 1)));
+    // Ô trọn là cách đấu pha + dây, nhãn rơi sang dòng khác (shanhua: "| 三相四线 | 无刷自励磁"); ô trọn "Single phase" / "Three phase" của
+    // dòng bảng (himoinsa: "| | Voltage | Frequency | Phase | … | 230 V (m) | 50 Hz | Single phase | S1L2.J1 | …"; menu lọc của trang là
+    // dòng không có "|", không tính).
+    if (c.length >= 2) for (const x of c) {
+      if (/^三相[三四]线$|^(?:three|3)[\s-]*phases?[\s,]*(?:three|four|3|4)[\s-]*wires?$|^three[\s_-]*phases?$/i.test(x)) seen.add(3);
+      else if (/^单相[二两]线$|^(?:single|one|1)[\s-]*phases?[\s,]*(?:two|2)[\s-]*wires?$|^single[\s_-]*phases?$/i.test(x)) seen.add(1);
     }
     for (let i = 0; i + 1 < c.length; i++) {
       const v = c[i + 1];
       if (PH_LABEL.test(c[i])) {
-        if (/^(?:three|3)(?![\d.])|^三/i.test(v)) seen.add(3);
-        else if (/^(?:single|one|1)(?![\d.])|^单/i.test(v)) seen.add(1);
+        // Ô ghi cả hai ("| Phase | Three phase / Single Phase", beidou-yangzhou n103) → cả hai (nguồn thành null).
+        const three = /^(?:three|0?3)(?![\d.])|^三/i.test(v), one = /^(?:single|one|0?1)(?![\d.])|^单/i.test(v);
+        if (three) seen.add(3);
+        if (one) seen.add(1);
+        if (three !== one && /single|单相/i.test(v) && /three|三相/i.test(v)) seen.add(three ? 1 : 3);
       } else if (PH_CONN.test(c[i])) {
         if (/^(?:ac\s+)?(?:three|3)[\s_-]*ph(?:ase)?s?(?![\p{L}])|^三相/iu.test(v)) seen.add(3);
         else if (/^(?:ac\s+)?(?:single|one|1)[\s_-]*ph(?:ase)?s?(?![\p{L}])|^单相/iu.test(v)) seen.add(1);

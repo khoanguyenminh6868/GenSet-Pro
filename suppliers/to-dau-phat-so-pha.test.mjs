@@ -35,7 +35,12 @@ test("sourcePhases: mọi cách ghi số pha (soát #1387 L1), bỏ cảm biến
   assert.equal(P("| L/L | 1-phase"), "");                                    // loại sự cố ngắn mạch (leroy-somer)
   assert.equal(P("| Alternator 3 phase voltage unbalance shut down | ●"), "");
   assert.equal(P("House Single Phase 10kVA Perkins Generator Set", { free: false }), "");   // trang NCC: chỉ dòng nhãn
-  assert.equal(P("| Phase | Three phase / Single Phase", { free: false }), "3");   // chỉ nhãn: ô mở bằng Three
+  assert.equal(P("| Phase | Three phase / Single Phase", { free: false }), "1/3");   // beidou n103: ô ghi cả hai → null
+  // soát #1387 lần 2 L2
+  assert.equal(P("| | Voltage | Frequency | Phase | Alternator | 230 V (m) | 50 Hz | Single phase | S1L2.J1 | Double delta", { free: false }), "1");   // himoinsa
+  assert.equal(P("Single phase", { free: false }), "");                       // menu lọc của trang (dòng không có "|")
+  assert.equal(P("| Phases/Poles | 03/04"), "3");                             // aosif n1065
+  assert.equal(P("| • Number of phase power | 3"), "3");                      // sanq-power n1001
   assert.equal(P("| Phase | Three phase / Single Phase", { free: true }), "1/3");
 });
 
@@ -47,6 +52,11 @@ test("sheetPhaseOf trên tệp nguồn thật: tờ tổ máy fdk-energy n1078 �
   assert.ok(SOURCE_PHASE_SKIP.some((x) => x.supplierId === "gfe-power" && x.n === 1038));
   assert.equal(sheetPhaseOf("leroy-somer-fuzhou", 1011), 3);                 // "| L/L | 1-phase" của bảng ngắn mạch không tính
   assert.equal(sheetPhaseOf("leroy-somer-fuzhou", 1004), null);              // tờ định mức cả 3 ph. lẫn 1 ph.
+  assert.equal(sheetPhaseOf("himoinsa", 101), 1);                            // HYW-20 M5 "| … | Single phase | S1L2.J1 |"
+  assert.equal(sheetPhaseOf("himoinsa", 106), 3);
+  assert.equal(sheetPhaseOf("aosif", 1065), 3);
+  assert.equal(sheetPhaseOf("sanq-power", 1001), 3);
+  assert.equal(sheetPhaseOf("beidou-yangzhou", 103), null);
 });
 
 test("fact đầu phát từ tờ tổ máy fdk-energy (\"| Phase | Three\") mang phase 3: gói MỘT pha không cộng cho dòng NCC khác cùng đầu phát", () => {
