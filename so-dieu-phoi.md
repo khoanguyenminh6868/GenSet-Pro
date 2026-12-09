@@ -25,7 +25,7 @@ PR mở:
 - Nên sửa nhỏ chưa làm: E gộp (#1421 SET_UNIT, #1422 quoteModel / SELLER_HOST, #1417 R088 / R219, #1428 R124 test, #1355 mất chuẩn hoá green-power, #1426 "6 từ" tiếng Việt, #1433 khoá số "ext"); A (#1435 R330 từ chối hộp thoại tính lỗi).
 
 Phiên đang chạy khác:
-- Codex A `session_011tAj4PEN1YJg6HqJ6sdFpX` (API + test, spec-norm, R024; cuối cùng R321 trọn). Codex E `session_011tAj4SPM65MspA9CtfhEWZ` (R137, R289, R292, PR gộp nên sửa).
+- Codex A, E: phiên ĐÃ ĐÓNG 09/12 15:55 VN (đứng yên từ trưa, tiết kiệm token tuần). Tuần sau mở phiên mới (máy) đọc trang-thai/codex-sua-A.md, codex-sua-E.md. A còn: API + test (wt-a-api chưa có thay đổi), spec-norm, R024 (schema, Khoa áp Supabase), R321 trọn. E còn: R137 High (wt-e-ctl, 1 commit wip chưa push + 1 tệp sửa), R289 (wt-e-volts, 1 commit chưa push), R292 (wt-e-diff), PR gộp nên sửa, R300–R306, R154 + R276. D chưa bắt đầu (sau 3d).
 - agy lô 5: tiến trình nền bph3g906z ĐÃ DỪNG (phiên trước tắt); hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 
 "Nên sửa" chưa giao (không chặn): #1391 (N1–N4), #1405 (N1 ocr-pdf --locate báo FAILED sai), #1385, #1397, #1389 (K1–K3), #1417 (R088, R219). Xem nghiem-thu/soat-*.md.
