@@ -77,10 +77,11 @@ const STDE0 = fs.existsSync(STDE_FILE) ? await import(pathToFileURL(STDE_FILE).h
 const STDE = STDE0 && STDE0.stdEngineOn() ? STDE0 : null;
 const stdMap = STDE ? await STDE.localSource(sups) : null;
 if (stdMap) console.error(`bản chuẩn dựng tại chỗ: ${stdMap.size} động cơ`);
-function catFor(origin, sync, partsOnly, brand) {
-  const k = [origin, !!sync, partsOnly, brand].join("|");
+// gs: the group of the genset's suppliers (gensetOriginOf, Codex R230, as prep); code without it: the origin.
+function catFor(origin, sync, partsOnly, brand, gs = origin) {
+  const k = [origin, !!sync, partsOnly, brand, gs].join("|");
   if (!cache.has(k)) {
-    const grp = B.groupSuppliers(sups, origin, !!sync, partsOnly, brand);
+    const grp = B.groupSuppliers(sups, gs, !!sync, partsOnly, brand);
     const cat = { ...full, engines: B.byOrigin(full.engines, origin, cn, grp) };
     const facts = grp ? B.modelFacts({ ...full, engines: B.byOrigin(full.engines, origin, cn) }, sups) : B.modelFacts(cat, sups);
     cache.set(k, { cat, facts });
@@ -148,7 +149,7 @@ for (let gi = 0; gi < hist.length; gi++) {
     try {
       const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text), origin = auto?.origin || "all", sync = BP.brandSyncOf(text);
       const partsOnly = B.partsOnlyOf(origin, text), brand = auto?.basis === "brand" && !partsOnly;
-      const { cat, facts } = catFor(origin, sync, partsOnly, brand);
+      const { cat, facts } = catFor(origin, sync, partsOnly, brand, B.gensetOriginOf ? B.gensetOriginOf(origin, text) : origin);
       const R = B.candidates(cat, rn.cap, hints0, { suppliers: sups, origin, cn, sync, facts, ...(blocked ? { blocked } : {}), ...(stdMap ? { std: stdMap } : {}) });
       val = {
         top: R.top.map(rowKey), topScore: R.top.map((r) => r.score), all: R.all.map((r) => [rowKey(r), r.score]),

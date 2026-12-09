@@ -543,8 +543,9 @@ test("under Chinese origin, a foreign engine on the saved page of a supplier bas
   const page = "Cummins QSZ13-G3 Ranges 550 kva diesel generator, alternator TAL-A473-C";
   const r = { requirements: [], configs: [{ rank: 1, engine: { model: "QSZ13-G3", make: "Cummins", src: { kind: "internet", url: "https://x.cn/p", file: "web/2.txt", quote: "Cummins QSZ13-G3 Ranges" } },
     checks: [], suppliers: [{ supplierId: "dep", n: 2001, line: "x" }] }] };
-  const run2 = (country) => check(JSON.parse(JSON.stringify(r)), { hsmtText: hsmt, suppliers: [{ id: "dep", country, specTables: [] }], readWeb: () => `URL: x\n\n${page}`, origin: "cn" }).result.configs.length;
-  assert.deepEqual([run2("CN"), run2("US")], [1, 0]);
+  // The page is the supplier's own (its website, Codex R244); another site's page of the engine is not.
+  const run2 = (country, website = "x.cn") => check(JSON.parse(JSON.stringify(r)), { hsmtText: hsmt, suppliers: [{ id: "dep", country, website, specTables: [] }], readWeb: () => `URL: x\n\n${page}`, origin: "cn" }).result.configs.length;
+  assert.deepEqual([run2("CN"), run2("US"), run2("CN", "dep-power.com")], [1, 0, 0]);
 });
 
 test("check: an engine's make given by another row naming the model is the make catalog.md shows; another make is not", () => {
