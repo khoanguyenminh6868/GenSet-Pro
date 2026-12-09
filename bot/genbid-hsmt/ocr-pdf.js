@@ -111,9 +111,8 @@ function chapterRange(scanned, head) {
 async function ocrFile(file, max = 300, find = 0, opts = {}) {
   const bin = popplerBin(), exe = (n) => (bin ? path.join(bin, n + ".exe") : n);
   const ext = path.extname(file).toLowerCase();
-  const { createWorker } = require(path.join(__dirname, "node_modules", "tesseract.js"));
   let worker = null;
-  const ocrJs = async (img) => { worker ||= await createWorker("vie+eng", 1, { cachePath: CACHE }); return (await worker.recognize(img)).data.text; };
+  const ocrJs = async (img) => { const { createWorker } = require(path.join(__dirname, "node_modules", "tesseract.js")); worker ||= await createWorker("vie+eng", 1, { cachePath: CACHE }); return (await worker.recognize(img)).data.text; };
   // Native Tesseract's text, or null when it is missing, fails or reads nothing. dpi: the resolution of a PGM, which carries
   // none (a PNG of pdftoppm does): given, the text is the same as from the PNG, letter for letter (checked 2026-11-16).
   const native = (img, dpi, timeout = 300e3) => {
@@ -207,7 +206,7 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
       let osdTries = 0, osdRotated = 0;
       for (const n of scanned) {
         const c = cached("p", n);
-        if (c !== null) { pages[n - 1] = c; continue; }
+        if (c !== null) { pages[n - 1] = c; failed.delete(n); continue; }
         if (late()) { partial = true; break; }
         // The page as a PGM for native Tesseract (Khoa, 2026-11-16): no PNG compression, which took up to 80 s a page on a
         // scan with a 72 ppi image (a page of 1412×1996 pt is 34 million pixels at 250 dpi). tesseract.js (the fallback)
@@ -261,6 +260,7 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
           } catch (e) { process.stderr.write(`ROTATE lỗi trang ${n}: ${e.message}\n`); }
         }
         pages[n - 1] = text;
+        failed.delete(n); // the quick pass failed on this page but the full read worked: it is read, not FAILED
         store("p", n, text);
       }
       if (osdTries) process.stderr.write(`OSD ${osdTries} rotated ${osdRotated}\n`);

@@ -584,7 +584,8 @@ export function makerSheetUses(facts, byId, uses = [], key = null) {
     const joined = parts.length > 1;
     // Cặp makerConstCells ghép từ hai dòng "| Bore | 111mm" + "| Stroke | 139mm" (soát #1361 N1): `sheetMm` chỉ nhận ô ghi mm, nên CẢ HAI ô đã ghi
     // mm; giá trị ghép mang "mm" như nguồn ghi, để chuẩn hoá ra đơn vị mm và gộp với mục "111 × 139" mm sẵn có (không thành mục thiếu đơn vị).
-    const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p))) ? `${f.value} mm` : f.value;
+    // Nhãn ghi mm ("| Bore mm | 159" + "| Stroke mm | 190", Cummins QSK60-G6, brochure-nhieu-model 09/12/2026) cũng là ô ghi mm.
+    const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p)) || /^\|\s*(?:bore|stroke)\s*\(?mm\)?\s*\|/i.test(String(p))) ? `${f.value} mm` : f.value;
     out.push({ kind: "engine", supplierId: s.id, n: t.n, table: ti, row, model: null, line: joined ? null : f.line,
       ...(joined ? { lines: { rows: parts, header: [] } } : {}), specs: [{ key: f.key, label: f.label, value, ...(joined ? { joinedCells: true } : {}) }], makerSheet: true });
   }
@@ -906,14 +907,20 @@ export function standardOf(suppliers, opts = {}) {
   }
   // Genset rows: the rows naming a set (engine / alternator records of the same row count once) + gensetsOf.
   const sets = new Map();
-  const seen = new Set();
+  const seen = new Map();
   const addSet = (u) => {
     const name = u.kind === "genset" ? u.model : u.genset;
     if (!name) return;
     const id = stable([u.supplierId, u.n, u.table, u.row, name]);
-    if (seen.has(id)) return;
-    seen.add(id);
     const k = `${u.supplierId}|${CAT.keyOf(name)}`;
+    const role = u.kind !== "genset" && u.model ? (u.kind === "engine" ? "engine_model" : "alternator_model") : null;
+    const addRole = (bag) => role && bag.add(role, { value: u.model, unit: null, cond: null, missing: [], raw: u.model }, srcOf(u));
+    // The same row read again as the other part: the row is counted once, that part's model is still added.
+    if (seen.has(id)) {
+      if (role && !seen.get(id).has(role)) { seen.get(id).add(role); addRole(sets.get(k).bag); }
+      return;
+    }
+    seen.set(id, new Set([role]));
     if (!sets.has(k)) sets.set(k, { supplierId: u.supplierId, key: CAT.keyOf(name), model: name, bag: new Bag() });
     const { bag } = sets.get(k);
     addSpecs(bag, "genset", u, rowsOf(u), audit, { key: k });
@@ -927,7 +934,7 @@ export function standardOf(suppliers, opts = {}) {
     bag.add("supplier", { value: u.supplierId, unit: null, cond: null, missing: [], raw: null }, null);
     const home = byId.get(u.supplierId)?.country;
     if (home) bag.add("brand_country", { value: { country: home, groups: groupsOf(home) }, unit: null, cond: null, missing: [], raw: null }, null);
-    if (u.kind !== "genset" && u.model) bag.add(u.kind === "engine" ? "engine_model" : "alternator_model", { value: u.model, unit: null, cond: null, missing: [], raw: u.model }, srcOf(u));
+    addRole(bag);
   };
   for (const e of built.engines) e.uses.forEach(addSet);
   for (const e of built.alternators) e.uses.forEach(addSet);

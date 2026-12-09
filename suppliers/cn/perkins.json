@@ -1475,6 +1475,16 @@
         "| 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK"
       ],
       "file": "sources/perkins/1069.md"
+    },
+    {
+      "n": 7001,
+      "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141119-13435-32185",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "0.5         402J-05G                       EU Stage V                                    -                        4     4                       3           4               3                                    4  -"
+      ],
+      "file": "sources/perkins/7001.md"
     }
   ],
   "confidence": "high",

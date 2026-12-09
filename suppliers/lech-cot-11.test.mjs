@@ -92,7 +92,8 @@ test("aosif n1065: 'Maximum Over Speed' (2250 RPM) is no rated speed; xinhengxin
 
 test("mwm n1028: '3,333' kW is 3333 (comma and three digits: thousands); a sheet that writes decimal commas leaves it out and notes it", () => {
   const a = readReal("mwm", 1028, "| Electrical power3) | kW | 3,333 |");
-  assert.deepEqual(eng(a.out, "TCG 2032").power, { rated: { kW: 3333 } });
+  // The sheet's name "TCG 2032" stands for both V12 and V16 (one row, three figures): the exception `nopower` (mwm n1028) leaves the power blank (soát #1456).
+  assert.equal(eng(a.out, "TCG 2032").power, null);
   // the same sheet with a decimal-comma line added: the thousands reading is off, the figure is left out and noted
   const s = real("mwm", 1028, "| Electrical power3) | kW | 3,333 |");
   s.specTables[0] = { ...s.specTables[0], rows: [...s.specTables[0].rows, "| Fuel | l/h | 3,51"] };

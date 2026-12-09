@@ -70,14 +70,14 @@
   },
   {
    "rank": 3,
-   "engine": "Yuchai YC4D140-D31",
+   "engine": "Yuchai YC4A140L-D25",
    "alternator": "NIANFENG NF274C",
    "controller": "Deep Sea DSE7320",
    "named": "equivalent",
    "suppliers": [
     "fdk-energy:108",
-    "longkai-power:129",
-    "westinpower:109"
+    "waeta-fujian:108",
+    "kaichen-jiangsu:5001"
    ],
    "checks": {
     "genset": "5/0/6/9",
@@ -96,27 +96,6 @@
   },
   {
    "rank": 4,
-   "engine": "Yuchai YC4A140L-D25",
-   "alternator": "NIANFENG NF274C",
-   "controller": "Deep Sea DSE7320",
-   "named": "equivalent",
-   "suppliers": [
-    "fdk-energy:108",
-    "waeta-fujian:108",
-    "kaichen-jiangsu:5001"
-   ],
-   "checks": {
-    "genset": "5/0/6/9",
-    "engine": "5/0/7/0",
-    "alternator": "2/0/2/0",
-    "controller": "3/0/4/0"
-   },
-   "unverifiedChecks": 0,
-   "notMet": [],
-   "lossWarn": []
-  },
-  {
-   "rank": 5,
    "engine": "SDEC 4HTAA4.3-G34",
    "alternator": "NIANFENG NF274C",
    "controller": "Deep Sea DSE7320",
@@ -137,7 +116,7 @@
    "lossWarn": []
   },
   {
-   "rank": 6,
+   "rank": 5,
    "engine": "Volvo Penta TAD551GE",
    "alternator": "Stamford UCI274C",
    "controller": "Deep Sea DSE7320",
@@ -150,6 +129,27 @@
     "genset": "6/0/5/9",
     "engine": "5/0/7/0",
     "alternator": "1/0/3/0",
+    "controller": "3/0/4/0"
+   },
+   "unverifiedChecks": 0,
+   "notMet": [],
+   "lossWarn": []
+  },
+  {
+   "rank": 6,
+   "engine": "Yuchai YC4D140-D31",
+   "alternator": "NIANFENG NF274C",
+   "controller": "Deep Sea DSE7320",
+   "named": "equivalent",
+   "suppliers": [
+    "fdk-energy:108",
+    "longkai-power:129",
+    "westinpower:109"
+   ],
+   "checks": {
+    "genset": "5/0/6/9",
+    "engine": "4/0/8/0",
+    "alternator": "2/0/2/0",
     "controller": "3/0/4/0"
    },
    "unverifiedChecks": 0,

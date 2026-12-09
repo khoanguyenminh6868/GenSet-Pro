@@ -1,4 +1,5 @@
 // node --test suppliers/*.test.mjs — the code check of a "Gợi ý cấu hình" answer (config-bot.mjs).
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";

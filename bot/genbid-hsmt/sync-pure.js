@@ -1308,7 +1308,19 @@ function missedAuto(tenders, docs, { nowMs, isAuto, skip = new Set(), tries = {}
   return out;
 }
 
+// R321 (nhóm A, 09/12/2026): mỗi lần ghi lại chữ HSMT dùng một bộ id MỚI `hsmttext/<TBMT>_<textSet>_<i>`, rồi mới ghi
+// hsmt/<TBMT> mang `textSet`; ghi dở giữa chừng thì danh sách cũ vẫn trỏ bộ cũ còn nguyên (trước: ghi đè <TBMT>_<i> tại chỗ
+// nên lỗi giữa chừng để lẫn hai bản). Danh sách không có `textSet` (bản cũ) đọc id cũ `<TBMT>_<i>`. Cùng luật ở web/index.html
+// (`hsmtTextId`), suppliers/config-bot.mjs, Publish-GenBidHsmt.ps1: sửa một chỗ thì sửa cả bốn.
+function hsmtTextId(key, hsmt, i) {
+  return hsmt && hsmt.textSet ? `${key}_${hsmt.textSet}_${i}` : `${key}_${i}`;
+}
+const newTextSet = (now = Date.now()) => "t" + Number(now).toString(36);
+// The ids of the chunks a manifest points to (to delete an older set once the new manifest is saved).
+const hsmtTextIds = (key, hsmt) => Array.from({ length: (hsmt && hsmt.textChunks) || 0 }, (_, i) => hsmtTextId(key, hsmt, i));
+
 module.exports = {
+  hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
   NORM_BANDS, normPower, noiseLimits, fuelLimits, normHighlights, withNormHighlights,

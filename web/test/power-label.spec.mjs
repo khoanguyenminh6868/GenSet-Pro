@@ -1,4 +1,4 @@
-// Nhãn "Công suất chưa xác nhận" trên thẻ cấu hình (Khoa 17/11/2026): thẻ #2 của gói mẫu có mục công suất "Chưa rõ" (nguồn chỉ ghi
+// Nhãn "Công suất chưa rõ" trên thẻ cấu hình (Khoa 17/11/2026): thẻ #2 của gói mẫu có mục công suất "Chưa rõ" (nguồn chỉ ghi
 // một số), thẻ #1 đạt (Prime / Standby rõ). Chỉ hiển thị: thứ tự thẻ không đổi. Thử ở desktop và 375 px.
 import { test, expect, SEED, RICH, openApp, openTab } from "./fixtures.mjs";
 
@@ -20,7 +20,7 @@ for (const [name, size] of [["desktop", { width: 1366, height: 900 }], ["375 px"
     await page.setViewportSize(size);
     await open(page);
     await expect(label(page)).toHaveCount(1);
-    await expect(label(page)).toHaveText("Công suất chưa xác nhận");
+    await expect(label(page)).toHaveText("Công suất chưa rõ");
     await expect(label(page)).toBeVisible();
     const cards = page.locator("#dbody .cfgcard");
     expect(await cards.count()).toBe(SEED.colls.configmatch[RICH].result.configs.length);

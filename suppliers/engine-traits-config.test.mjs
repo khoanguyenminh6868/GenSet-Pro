@@ -1,4 +1,5 @@
 // node --test suppliers/engine-traits-config.test.mjs — Đặc thù hãng động cơ, chặng 2: Khoa's rules (1)–(5) of 18/11/2026
+process.env.GENBID_COMPOSED = "0"; // Test khoá hành vi cờ GENBID_COMPOSED TẮT (cờ mặc định BẬT từ 09/12/2026; đường cờ bật: composed / goi-y-pr3d).
 // in Gợi ý cấu hình (hintsOf / candidates / check / rankConfigs), with the 4 answers of Khoa of 18/11/2026 (câu 1–4). Design:
 // genbid-work\dieu-phoi\nghiem-thu\dac-thu-dong-co-2.md.
 import test from "node:test";

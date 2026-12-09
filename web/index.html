@@ -1321,13 +1321,17 @@ async function initDb() {
 
 // ---------- HSMT text ----------
 const isDrawing = (f) => /\.(tif|tiff|twf)$/i.test(f.name) || /^\(WCE\)|^1Q\d/.test(f.name);
+// R321: id of a text chunk. A record with `textSet` reads hsmttext/<key>_<textSet>_<i> (every rewrite uses a new set, then
+// saves the record, so a write that stops half way leaves the old record's set whole); without it, the old <key>_<i>.
+// Same rule as `hsmtTextId` of bot/genbid-hsmt/sync-pure.js, suppliers/config-bot.mjs, Publish-GenBidHsmt.ps1.
+const hsmtTextId = (key, d, i) => (d?.textSet ? `${key}_${d.textSet}_${i}` : `${key}_${i}`);
 // opts { quiet: true }: background read (the Công Suất scan), no spinner.
 async function loadAttachedText(key, opts) {
   const d = state.hsmt[key];
   if (!d?.textChunks || !state.db) return "";
   const parts = [];
   for (let i = 0; i < d.textChunks; i++) {
-    const snap = await state.db.doc(`hsmttext/${key}_${i}`).get(opts);
+    const snap = await state.db.doc("hsmttext/" + hsmtTextId(key, d, i)).get(opts);
     // R316: thiếu một đoạn thì không ghép phần còn lại như bản đủ (đọc sai yêu cầu, lưu đè bản ngắn hơn).
     if (!snap.exists) throw new Error(`thiếu đoạn chữ ${i + 1}/${d.textChunks} của hồ sơ, thử lại sau`);
     parts.push(snap.data().text || "");
@@ -2459,13 +2463,14 @@ function textByFile(all) {
 async function saveProjectFiles(key, files, texts) {
   const cur = state.hsmt[key] || {}, gone = new Set((cur.files || []).filter((f) => !files.includes(f)).map((f) => f.name));
   const all = [...texts].filter(([n]) => files.some((f) => f.name === n) || !gone.has(n)).map(([n, t]) => `--- Tệp: ${n} ---\n${t.trim()}`).join("\n\n");
-  const parts = all ? chunkText(all, 60000) : [], old = cur.textChunks || 0;
-  for (const [i, text] of parts.entries()) if (!(await dbSet(`hsmttext/${key}_${i}`, { text }))) throw new Error("không lưu được nội dung tệp");
-  const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length };
+  const parts = all ? chunkText(all, 60000) : [];
+  // R321: bộ id MỚI cho bản chữ mới; danh sách cũ vẫn trỏ bộ cũ còn nguyên tới khi danh sách mới lưu xong.
+  const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length, textSet: "t" + Date.now().toString(36) };
+  for (const [i, text] of parts.entries()) if (!(await dbSet("hsmttext/" + hsmtTextId(key, rec, i), { text }))) throw new Error("không lưu được nội dung tệp");
   if (!(await dbSet("hsmt/" + key, rec))) throw new Error("không lưu được danh sách tệp");
   state.hsmt = { ...state.hsmt, [key]: rec };
-  // R321: đoạn chữ thừa của bản cũ chỉ xoá sau khi danh sách mới đã lưu (danh sách cũ còn trỏ tới chúng nếu lưu lỗi).
-  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
+  // Đoạn chữ của bản cũ chỉ xoá sau khi danh sách mới đã lưu.
+  for (let i = 0; i < (cur.textChunks || 0); i++) await state.db.doc("hsmttext/" + hsmtTextId(key, cur, i)).delete().catch(() => {});
 }
 async function addProjectFiles(key, list) {
   if (!list.length) return;
@@ -2819,11 +2824,17 @@ function edFormat(root, cmd) {
 }
 function edCommand(root, cmd) { if (cmd === "undo" || cmd === "redo") edStep(root, cmd === "undo" ? -1 : 1); else edFormat(root, cmd); }
 let downloadsNs;
+// true = đã lưu; false = lỗi (thử lại có thể được); null = người dùng từ chối hộp thoại tải hoặc chế độ xem không cho tải
+// (thử lại cũng vậy: việc tự tải như checkAutoPdf coi là xong, soát #1435 R330).
 async function saveFile(filename, data) {
   if (downloadsNs === undefined) { try { downloadsNs = (await window.claude?.use?.("downloads")) ?? null; } catch { downloadsNs = null; } }
-  if (!downloadsNs) { toast("Chế độ xem này không cho tải tệp."); return false; }
+  if (!downloadsNs) { toast("Chế độ xem này không cho tải tệp."); return null; }
   try { await downloadsNs.save({ filename, data }); return true; }
-  catch (e) { if (e?.code !== "declined") toast(e?.code === "rate_limited" ? "Đang có một hộp thoại tải tệp, hãy xử lý nó trước." : "Không tải được tệp."); return false; }
+  catch (e) {
+    if (e?.code === "declined") return null;
+    toast(e?.code === "rate_limited" ? "Đang có một hộp thoại tải tệp, hãy xử lý nó trước." : "Không tải được tệp.");
+    return false;
+  }
 }
 const fileSafe = (s) => String(s).replace(/[\\/:*?"<>|]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 120);
 
@@ -4612,7 +4623,7 @@ const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n
 // suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker")) return "composed";
+  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill)) return "composed";
   if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
   return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
 }
@@ -4621,19 +4632,33 @@ const CFG_KIND_CHIP = { whole: ["NCC chào trọn bộ", "ok", "Động cơ, đ�
   internet: ["Tìm trên internet", "mut", "Có bộ phận lấy từ trang tìm trên internet, không phải NCC trong hệ thống chào trọn bộ"] };
 function cfgKindChip(c) {
   const k = cfgKind(c);
-  if (k !== "lack") { const [t, cls, title] = CFG_KIND_CHIP[k]; return h`<span class="chip ${cls} cfgkind" title="${title}">${t}</span>`; }
   const miss = [["alternator", "đầu phát"], ["controller", "bộ điều khiển"]].filter(([p]) => !c[p]?.model).map(([, v]) => v);
-  return miss.length ? h`<span class="chip mut cfgkind" title="Nhà cung cấp không ghi bộ phận này trên dòng tổ máy">Thiếu ${miss.join(", ")}</span>` : "";
+  if (k === "lack") return miss.length ? h`<span class="chip mut cfgkind" title="Nhà cung cấp không ghi bộ phận này trên dòng tổ máy">Thiếu ${miss.join(", ")}</span>` : "";
+  // Soát #1391 N2: chip loại không che bộ phận thiếu ("Cấu hình ghép" không có đầu phát, "Tìm trên internet" không có BĐK).
+  // Chỉ hiển thị, không đổi cách đếm của ghi chú "Danh sách N cấu hình".
+  const [t, cls, title] = CFG_KIND_CHIP[k];
+  return h`<span class="chip ${cls} cfgkind" title="${title}">${t}</span>${raw(miss.length ? h` <span class="chip mut cfgmiss" title="Cấu hình chưa có model cho bộ phận này">Thiếu ${miss.join(", ")}</span>` : "")}`;
 }
 // Dòng "Lệch HSMT" (đặc tả 3(e)): mọi mục "không đạt" của thẻ, chỉ lượt cờ bật.
 function cfgDevHtml(c) {
   const items = [...new Set((c.checks || []).filter((x) => x.status === "not_met").map((x) => x.item || x.requirement || "").filter(Boolean))];
   return items.length ? h`<div class="small cfgblk cfgdev"><b>Lệch HSMT:</b> ${items.join("; ")}</div>` : "";
 }
+// PR 3d (cờ GENBID_COMPOSED): đầu phát ghép cho dòng NCC không ghi đầu phát (`alternator.altFill` = { kind: "maker" | "catalog", supplierId, n, sheet }).
+// Nhãn đúng chữ ALT_FILL_LABEL của config-bot.mjs (web không import); nguồn, số kVA ở cột tờ (số IN), số sau suy giảm nếu có (sheet.derated / derate).
+const ALT_FILL_LABEL = "Đầu phát ghép, NCC chưa ghi trên dòng chào";
+const cfgKva = (v) => String(Math.round(Number(v) * 10) / 10).replace(".", ",");
+function cfgAltFillHtml(f) {
+  const nm = (id) => supName(state.supplier?.[id]) || id, sh = f.sheet || {};
+  const src = f.kind === "maker" ? `datasheet hãng ${nm(f.supplierId)} [${f.n}]` : `NCC ${nm(f.supplierId)} chào [${f.n}]`;
+  const sheet = sh.kva != null ? `${f.kind === "maker" ? "" : `; tờ hãng ${nm(sh.supplierId)} [${sh.n}]: `}${cfgKva(sh.kva)} kVA${sh.label ? ` ở cột ${sh.label}` : ""}${sh.derated != null ? `, ${cfgKva(sh.derated)} kVA sau suy giảm${sh.derate != null ? ` (hệ số ${sh.derate})` : ""}` : ""}` : "";
+  return h`<span class="chip warn cfgaltfill" title="${ALT_FILL_LABEL}">${ALT_FILL_LABEL}</span><span class="small muted cfgaltsrc"> ${src}${sheet}</span>`;
+}
 // Nhãn bộ phận (PR 3 / 3b, chỉ có ở lượt cờ bật): BĐK do NCC khác của lượt chào (`askBy`), đầu phát NCC chào mà tờ hãng chứng minh dưới
 // mức kVA (`sheetBelow`, check rule "dau-phat-to-hang").
 function cfgPartFlagsHtml(p, kind) {
   if (kind === "controller" && p.askBy?.supplierId) return h`<span class="chip warn cfgask" title="Bộ này do NCC khác của lượt chào (NCC đó không có dòng động cơ của cấu hình); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được không">NCC ${supName(state.supplier?.[p.askBy.supplierId]) || p.askBy.supplierId} chào, cần hỏi</span>`;
+  if (kind === "alternator" && p.altFill) return cfgAltFillHtml(p.altFill);
   if (kind === "alternator" && p.sheetBelow && !p.fromMaker) return h`<span class="chip bad cfgsheet" title="${p.sheetBelow.why || ""}">Không đạt theo tờ hãng</span>`;
   return "";
 }
@@ -4659,7 +4684,11 @@ function cfgCtlMoreHtml(p) {
     : p.altLine ? h`<div class="small cfgblk cfgalt">${p.altLine}</div>` : "";
   // PR 4: `lowCtl` (PR 3, cờ GENBID_COMPOSED) = "BĐK thấp hơn đủ" ghi chú trên thẻ, có nhãn riêng; offerNote không có lowCtl hiện như cũ.
   const low = p.lowCtl?.model ? h`<span class="chip cfm cfglow" title="Bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu; ghi chú, không phải cấu hình">BĐK thấp hơn đủ: ${p.lowCtl.model}</span> ${raw(p.lowCtl.by?.length ? h`<span class="muted">NCC ${raw(p.lowCtl.by.map((id) => supLink(id, supName(state.supplier?.[id]) || id)).join(", "))} chào</span>` : '<span class="chip mut">NCC chưa chào</span>')} ` : "";
-  const held = p.offerNote ? h`<div class="small cfgblk cfgalt">${raw(low)}${p.offerNote}</div>` : "";
+  // Soát #1391 N3: offerNote của lowCtl (`lowCtlNote`) mở đầu bằng đúng điều chip vừa nói (model + NCC chào / chưa chào):
+  // có chip thì chỉ giữ phần sau dấu ";" ("cần xác nhận …"); câu khác dạng thì để nguyên.
+  const rest = low ? String(p.offerNote || "").replace(/^Có bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu: [^;]*;\s*/, "") : p.offerNote;
+  const note = low && rest !== p.offerNote ? rest.charAt(0).toUpperCase() + rest.slice(1) : p.offerNote;
+  const held = p.offerNote ? h`<div class="small cfgblk cfgalt">${raw(low)}${note}</div>` : "";
   return mods + alt + held;
 }
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
@@ -4851,12 +4880,12 @@ function cfgNamedHtml(r) {
   return h`<div class="note ${r.namedWarn ? "err" : "warn"} small cfgblk cfgnamed" style="margin:6px 0"><div><b>HSMT nêu đích danh tổ máy:</b> ${what}${n.makeRaw && n.make && n.makeRaw !== n.make ? ` (hãng ${n.make})` : ""}</div>${raw(n.found ? "" : h`<div><b>Model HSMT nêu: ${what} — chưa có nguồn thông số.</b> <span class="muted">Các cấu hình dưới đây là hàng tương đương.</span></div>`)}${raw(r.namedWarn ? h`<div>${r.namedWarn}</div>` : n.equivalent ? h`<div class="muted">HSMT cho phép hàng tương đương: cấu hình hãng / model khác có nhãn "Hàng tương đương".</div>` : "")}${raw(SHOW_SRC ? h`<div class="muted">HSMT: <q>${n.quoteMake || ""}</q>${raw(n.quoteModel && n.quoteModel !== n.quoteMake ? h` · <q>${n.quoteModel}</q>` : "")}</div>` : "")}</div>`;
 }
 const cfgNamedChip = (c) => (c.named === "model" ? `<span class="chip ok" title="Đúng model tổ máy HSMT nêu đích danh">Đúng model HSMT nêu</span>` : c.named === "make" ? `<span class="chip ok" title="Đúng hãng tổ máy HSMT nêu đích danh, model khác">Đúng hãng HSMT nêu</span>` : c.equivalent ? `<span class="chip warn" title="Khác hãng / model tổ máy HSMT nêu đích danh">Hàng tương đương</span>` : "") + (c.unverifiedSource ? `<span class="chip warn" title="Thông số lấy từ trang bên bán, chưa xác minh với hãng">Nguồn bên bán, chưa xác minh</span>` : "");
-// Nhãn "Công suất chưa xác nhận" (Khoa, 2026-11-17): mục công suất của tổ máy ở kết quả "Chưa rõ" (nguồn chỉ ghi một số, không rõ
+// Nhãn "Công suất chưa rõ" (Khoa, 2026-11-17): mục công suất của tổ máy ở kết quả "Chưa rõ" (nguồn chỉ ghi một số, không rõ
 // Prime / Standby, hay chưa khớp nguồn). Chỉ hiển thị: không đổi thứ hạng, không đổi dữ liệu. Không tính công suất động cơ / đầu
 // phát, hệ số công suất, quá tải.
 const CFG_POWER_ITEM = /c[ôo]ng su[ấa]t|power/i, CFG_POWER_NOT = /qu[áa] t[ảa]i|overload|h[ệe] s[ốo]|[đd][ộo]ng c[ơơ]|[đd][ầa]u ph[áa]t|engine|alternator/i;
 const cfgPowerUnclear = (c) => (c.checks || []).some((x) => x.part !== "engine" && x.part !== "alternator" && CFG_POWER_ITEM.test(x.item || "") && !CFG_POWER_NOT.test(x.item || "") && cfgGridSt(x) === "unclear");
-const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpowwarn" title="Nguồn chỉ ghi một con số công suất, chưa rõ là Prime (liên tục) hay Standby (dự phòng)">Công suất chưa xác nhận</span>' : "");
+const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpowwarn" title="Nguồn chỉ ghi một con số công suất, chưa rõ là Prime (liên tục) hay Standby (dự phòng)">Công suất chưa rõ</span>' : "");
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
     + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
@@ -5016,8 +5045,9 @@ function checkAutoPdf() {
     if (autoPdfBusy.has(key)) continue;
     autoPdfBusy.add(key);
     // Lỗi lần thứ ba thì thôi (khỏi báo lỗi mãi mỗi lần dữ liệu đổi); nút Tải PDF vẫn bấm được.
+    // Người dùng từ chối hộp thoại tải / chế độ xem không cho tải (null) là xong, không hỏi lại (soát #1435).
     const b = $("#tkPdf");
-    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
+    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || ok === null || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
   }
 }
 async function tlktPdf(key, btn) {

@@ -24,6 +24,8 @@ main() {
   [ -z "${GENBID_STD_ENGINE:-}" ] || export GENBID_STD_ENGINE
   # Cờ bản chuẩn bộ điều khiển cho check (GENBID_STD_CTL, việc C bước 2): cùng cách, mặc định BẬT trong mã (Khoa 08/12/2026), chỉ "0" là tắt.
   [ -z "${GENBID_STD_CTL:-}" ] || export GENBID_STD_CTL
+  # Gợi ý 8 cấu hình (GENBID_COMPOSED): cùng cách, mặc định BẬT trong mã (Khoa 09/12/2026), chỉ "0" là tắt.
+  [ -z "${GENBID_COMPOSED:-}" ] || export GENBID_COMPOSED
 
   [ -n "${GENBID_INGEST_TOKEN:-}" ] || [ -s "$ROOT/.genbid-ingest-token" ] || { echo "Thiếu GENBID_INGEST_TOKEN" >&2; return 2; }
   umask 077

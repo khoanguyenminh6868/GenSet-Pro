@@ -32,6 +32,7 @@ import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
 import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
+import { brochureRatings } from "./brochure-ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
 import * as FC from "./firecrawl.mjs";
@@ -538,6 +539,14 @@ export function byOrigin(engines, origin, cn = new Set(), grp = null) {
 const CAP = /(\d{1,3}(?:[.,]\d{3})+|\d+(?:[.,]\d+)?)\s*(kva|e?kw|mva|mw)\b/i;
 // "1.600" is 1600 and "8,5" is 8.5, as Vietnamese writes them.
 const numOf = (s) => Number(/^\d{1,3}([.,]\d{3})+$/.test(s) ? s.replace(/[.,]/g, "") : s.replace(",", "."));
+// The HSMT text names a model when the model's code stands WHOLE in it (Codex R257 / R255: "TAL-A44" is not
+// "TAL-A44-J", "M10" is not "M100"; a space before the next word is fine: "LSA 46.3 M5 hoặc tương đương").
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export function modelNamed(text, model) {
+  const k = CAT.keyOf(String(model || "")).replace(/\./g, "");
+  if (!k || !text) return false;
+  return new RegExp(`(?<![A-Za-z0-9][-_./]?)${[...k].map(reEsc).join("[\\s\\-_./·–—]*")}(?![-_./·–—]?[A-Za-z0-9])`, "i").test(String(text).normalize("NFKC"));
+}
 // A tolerance ("12 ± 0,5 kVA", "+/- 5 %") is not the capacity: 3 of 4 small-genset tenders read 0.5 kVA and got no candidate.
 const noTolerance = (t) => String(t || "").replace(/(?:±|\+\s*\/\s*-)\s*\d+(?:[.,]\d+)?/g, "");
 // "≥ 12 ± 0,5 kVA" asks at least 11.5 kVA: the lowest value the tolerance allows. A tolerance of a fifth or more of the
@@ -676,7 +685,9 @@ export function sizesOf(texts, name = "", context = "") {
     const groups = [];
     for (const f of [...use].sort((a, b) => a.kva - b.kva)) {
       const g = groups.at(-1);
-      if (g && f.kva <= g[0].kva * 1.12) g.push(f); else groups.push([f]);
+      // Two figures each with its own quantity and another value are two sizes, not two ratings of one ("2 x 100 kVA;
+      // 3 x 110 kVA": Codex R231).
+      if (g && f.kva <= g[0].kva * 1.12 && !(f.qty && g.some((x) => x.qty && x.v !== f.v))) g.push(f); else groups.push([f]);
     }
     // A size in kVA as written (the catalog's unit); MVA / MW as kVA / kW.
     let sizes = groups.map((g) => {
@@ -813,6 +824,10 @@ const disagree = (a, b) => {
   if (ca && cb) return ca !== cb;
   const ra = ratioOf(a), rb = ratioOf(b);
   if (ra && rb && (ra.ratio || rb.ratio)) return ra.x !== rb.x;
+  // Bore × stroke "140x152" ↔ "140x190": a pair is compared as a pair, not by one shared figure (Codex R233).
+  const pair = (s) => { const m = String(s).match(/(\d+(?:[.,]\d+)?)\s*(?:mm)?\s*[x×*]\s*(\d+(?:[.,]\d+)?)/i); return m ? [Number(m[1].replace(",", ".")), Number(m[2].replace(",", "."))] : null; };
+  const pa = pair(a), pb = pair(b);
+  if (pa && pb) return !(near(pa[0], pb[0]) && near(pa[1], pb[1]));
   const x = sigOf(a), y = sigOf(b); if (x.nums && y.nums) return !x.nums.some((v) => y.nums.some((w) => near(v, w))); if (x.words && y.words) return !x.words.some((w) => y.words.includes(w)); return false; };
 // Engine figures that depend on the genset they are in, so they stay with their own row: the output (prime / standby,
 // 50 / 60 Hz), the speed (1500 / 1800 rpm) and the coolant volume (the radiator is the genset's).
@@ -1080,8 +1095,11 @@ export function makerConstCells(rows = []) {
     const c = CAT.cellsOf(line);
     if (c.length !== 2) continue;
     const v = undoubled(c[1]);
-    if (/^bore$/i.test(c[0])) { const x = sheetMm(v); put("boreOnly", { label: c[0], value: x, line }); continue; }
-    if (/^stroke$/i.test(c[0])) { const x = sheetMm(v); put("strokeOnly", { label: c[0], value: x, line }); continue; }
+    // Nhãn ghi đơn vị ("| Bore mm | 159", "| Stroke mm | 190" của tờ Cummins QSK60-G6, brochure-nhieu-model 09/12/2026): số trơ
+    // trong ô là mm vì chính nhãn ghi mm; ô ghi đơn vị khác thì sheetMm vẫn từ chối.
+    const lab = String(c[0]).trim().match(/^(bore|stroke)(\s*\(?mm\)?)?$/i), mm = lab?.[2] && /^\d+(?:\.\d+)?$/.test(v) ? v : null;
+    if (lab && /^bore$/i.test(lab[1])) { put("boreOnly", { label: c[0], value: mm || sheetMm(v), line }); continue; }
+    if (lab && /^stroke$/i.test(lab[1])) { put("strokeOnly", { label: c[0], value: mm || sheetMm(v), line }); continue; }
     const key = CAT.specKey(c[0]), read = MAKER_CONST[key];
     if (read) put(key, { label: c[0], value: read(v), line });
   }
@@ -1097,6 +1115,124 @@ export function makerConstCells(rows = []) {
 // dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
 // Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
 export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
+// Tờ đầu phát theo số pha (Khoa duyệt N2 soát #1361, 08/12/2026; s1l2-r1 09/12/2026; test `to-dau-phat-so-pha.test.mjs`): một mã
+// đầu phát (S1L2-R1) có bản một pha (Wdg 05 / 705, stamford-avk-china n1085 "Single Phase Efficiency Curves") và bản ba pha. Số pha
+// của NGUỒN (tờ hãng, tờ một tổ máy của NCC) = chữ nguồn tự ghi, mọi cách viết (`sourcePhases`): "Single Phase" / "Three-phase" / "3 Phase"
+// / "1Ph" / 单相 / 三相, dòng nhãn "| Phase | Three", "| Number of phases | 3", "| 相数 | 3" (soát #1387 L1: fdk-energy n1078 "| Phase |
+// Three" từng ra null); đúng MỘT số pha, không thì null (không ghi, ghi cả hai). "single phase sensing" (cảm biến AVR) không tính. Nguồn
+// có dòng định mức `ratingsOf` thì mọi dòng phải cùng số pha đó. Không suy từ điện áp.
+// Ngoại lệ tường minh `SOURCE_PHASE_SKIP` (số pha nguồn ghi mà Khoa đã bỏ): gfe-power n1038 "| Phase / Poles | 3-Phase / 4-Pole" của
+// GFE55BSC, đầu phát S1L2-R1 là bản một pha (dropspec `altPhase`, Khoa duyệt N2 soát #1361 08/12/2026).
+const SHEET_PHASE = new Map();
+export const SOURCE_PHASE_SKIP = [{ supplierId: "gfe-power", n: 1038 }];
+// Chữ tự do chỉ nhận dạng CHỮ (single / one / three phase, 单相 / 三相); dạng số ("1-phase", "3-phase") chỉ nhận ở ô giá trị của dòng nhãn
+// pha, vì bảng ngắn mạch Leroy-Somer ghi loại sự cố "| L/L | 1-phase", "3-phase short-circuit", bảo vệ BĐK "3 phase voltage unbalance".
+// Bỏ dòng về cảm biến AVR ("| Sensing | single-phase", "single phase sensing") và câu mẫu "All single-phase generator sets are rated at
+// unity …" (gfe-power: trang nào cũng có, không nói về chính tổ máy).
+const PH_SKIP = /sens(?:e|ing)\b|all\s+(?:single|three)[\s-]*phase\s+generator\s+sets\s+are\s+rated/i;
+const PH_ONE = /(?<![\p{L}\d])(?:single|one)[\s_-]*phases?(?![\p{L}])|单相/iu, PH_THREE = /(?<![\p{L}\d])three[\s_-]*phases?(?![\p{L}])|三相/iu;
+// Nhãn pha (soát #1387 lần 2 L2): bỏ ký tự đầu mục "•" ("| • Number of phase power | 3", sanq-power n1001 / n1069), "Phases/Poles"
+// (aosif n1065 "| Phases/Poles | 03/04", số 0 đầu).
+const PH_LABEL = /^(?:(?:no\.?|number)\s*of\s*)?phases?(?:\s*power)?(?:\s*\/\s*(?:poles?|connection|wires?))?\s*[:：]?$|^相数?$/i;
+const PH_BULLET = /^[•·▪●*-]\s*/;
+const PH_CONN = /^(?:connect(?:ion|ing)\s*(?:type|method)|wiring\s*(?:type|method)|winding\s*connection|supply\s*mode|output\s*type|phases?\s*(?:and|&)\s*wires?)\s*[:：]?$|接线方式/i;
+// `free`: có xét chữ tự do không. Chỉ tờ hãng có dòng định mức đọc được (sheetPhaseOf) mới xét: trang NCC có chữ thanh bên / sản phẩm
+// liên quan ("House Single Phase 10kVA Perkins Generator Set" trên trang hosem-power n111 của máy 403D-11G), mục tuỳ chọn
+// ("single phase … available"), nên ở trang NCC chỉ dòng nhãn | giá trị của chính tổ máy là căn cứ.
+export function sourcePhases(text, { free = true } = {}) {
+  const seen = new Set();
+  for (const line of String(text || "").split("\n")) {
+    if (PH_SKIP.test(line)) continue;
+    if (free && PH_ONE.test(line)) seen.add(1);
+    if (free && PH_THREE.test(line)) seen.add(3);
+    // Dòng nhãn | giá trị: "| Phase | Three", "| Number of phases | 3", "| 相数 | 3"; nhãn cách đấu / đầu ra mà giá trị mở bằng số pha
+    // ("| Connection Type | 3 Phase and 12 Wires", "| 接线方式 | 三相四线", "| Output Type: | AC Three Phase").
+    const c = line.split("|").map((x) => x.trim().replace(PH_BULLET, "")).filter((x, i, a) => !(x === "" && (i === 0 || i === a.length - 1)));
+    // Ô trọn là cách đấu pha + dây, nhãn rơi sang dòng khác (shanhua: "| 三相四线 | 无刷自励磁"); ô trọn "Single phase" / "Three phase" của
+    // dòng bảng (himoinsa: "| | Voltage | Frequency | Phase | … | 230 V (m) | 50 Hz | Single phase | S1L2.J1 | …"; menu lọc của trang là
+    // dòng không có "|", không tính).
+    if (c.length >= 2) for (const x of c) {
+      if (/^三相[三四]线$|^(?:three|3)[\s-]*phases?[\s,]*(?:three|four|3|4)[\s-]*wires?$|^three[\s_-]*phases?$/i.test(x)) seen.add(3);
+      else if (/^单相[二两]线$|^(?:single|one|1)[\s-]*phases?[\s,]*(?:two|2)[\s-]*wires?$|^single[\s_-]*phases?$/i.test(x)) seen.add(1);
+    }
+    for (let i = 0; i + 1 < c.length; i++) {
+      const v = c[i + 1];
+      if (PH_LABEL.test(c[i])) {
+        // Ô ghi cả hai ("| Phase | Three phase / Single Phase", beidou-yangzhou n103) → cả hai (nguồn thành null).
+        const three = /^(?:three|0?3)(?![\d.])|^三/i.test(v), one = /^(?:single|one|0?1)(?![\d.])|^单/i.test(v);
+        if (three) seen.add(3);
+        if (one) seen.add(1);
+        if (three !== one && /single|单相/i.test(v) && /three|三相/i.test(v)) seen.add(three ? 1 : 3);
+      } else if (PH_CONN.test(c[i])) {
+        if (/^(?:ac\s+)?(?:three|3)[\s_-]*ph(?:ase)?s?(?![\p{L}])|^三相/iu.test(v)) seen.add(3);
+        else if (/^(?:ac\s+)?(?:single|one|1)[\s_-]*ph(?:ase)?s?(?![\p{L}])|^单相/iu.test(v)) seen.add(1);
+      }
+    }
+  }
+  return seen;
+}
+const SOURCE_BOTH = new Map();
+// Nguồn tự ghi CẢ HAI số pha (sourcePhases ra {1, 3}): tờ dải Leroy-Somer định mức "3 ph." + "1 ph.", kwise 1002 ("| Phases | 3" + "Single-phase
+// operation …"), genlitec 1002 / 1003. Đặc tính khung của nguồn này dùng cho mọi tổ máy (Khoa chốt 09/12/2026).
+export function sourceBothPhases(supplierId, n, dir = path.join(ROOT, "sources")) {
+  sheetPhaseOf(supplierId, n, dir);
+  return SOURCE_BOTH.get(`${dir}|${supplierId}|${n}`) === true;
+}
+// Số pha của một fact THD / ổn định điện áp (`SECTION_PHASE_KEYS`) ở nguồn ghi cả hai số pha (Khoa chốt 09/12/2026: "THD và điều chỉnh điện
+// áp ghi cho cấu hình ba pha chỉ dùng cho tổ máy 3 pha"; soát #1387 lần 3 L2a / L2b): 3, kể cả khi đề mục trang không ghi pha (Leroy-Somer
+// 1004 / 1010 / 1018, kwise 1002); dòng nằm dưới đề mục "Dedicated single-phase" (1015–1017, R121 ± 1 %) → "drop" (không dùng cho tổ
+// máy nào, kể cả tổ máy 1 pha: Khoa chốt L2b 09/12/2026). Nguồn khác → null (theo số pha nguồn như mọi khoá).
+export function configPhaseOf(supplierId, n, key, line, dir = path.join(ROOT, "sources")) {
+  if (!SECTION_PHASE_KEYS.has(key) || !sourceBothPhases(supplierId, n, dir)) return null;
+  return sectionPhaseOf(supplierId, n, line, dir) === 1 ? "drop" : 3;
+}
+export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
+  const k = `${dir}|${supplierId}|${n}`;
+  if (SHEET_PHASE.has(k)) return SHEET_PHASE.get(k);
+  const file = path.join(dir, String(supplierId), `${n}.md`);
+  let ph = null;
+  if (supplierId && n != null && fs.existsSync(file) && !SOURCE_PHASE_SKIP.some((x) => x.supplierId === supplierId && Number(x.n) === Number(n))) {
+    const text = fs.readFileSync(file, "utf8"), rs = ratingsOf(text).filter((r) => r.part === "alternator");
+    const seen = sourcePhases(text, { free: rs.length > 0 }), p = seen.size === 1 ? [...seen][0] : null;
+    if (p && rs.every((r) => r.phase === p)) ph = p;
+    // Ghi cả hai: chữ nguồn nêu cả hai, hoặc định mức có cả cột "3 ph." lẫn "1 ph." (Leroy-Somer 1004: "| Phase | 3 ph. | 1 ph. | …").
+    const rph = new Set(rs.map((r) => r.phase));
+    SOURCE_BOTH.set(k, seen.size === 2 || (rph.has(1) && rph.has(3)));
+  }
+  SHEET_PHASE.set(k, ph);
+  return ph;
+}
+// Số pha theo ĐỀ MỤC trang của tờ dải ghi cả hai số pha (điều phối 09/12/2026 sau soát #1387 lần 2; tờ Leroy-Somer TAL / LSA in chung bản
+// ba pha 6 / 12 dây và bản "dedicated single-phase"): dòng nằm dưới đề mục "TAL 040 - Three-phase 10 to 20 kVA …" là của bản ba pha, dưới
+// "TAL 040 - Dedicated single-phase 10.5 to 16 kVA …" là của bản một pha; đề mục không ghi pha ("TAL-A46 - 180 to 410 kVA") → không rõ.
+// Chỉ dùng cho khoá ghi theo cấu hình (`SECTION_PHASE_KEYS`: THD, ổn định điện áp — phần một pha có số riêng, R121 ± 1 %); đặc tính khung
+// (cách điện, IP, quá tốc, kích từ) giữ dùng cho mọi tổ máy. Dòng có ở cả hai loại đề mục → null. Chú thích "between phases" của THD có ở cả
+// phần một pha nên KHÔNG là căn cứ.
+export const SECTION_PHASE_KEYS = new Set(["thd", "vreg"]);
+const SECTION_HEAD = /^\|?\s*(?:TAL|LSA)\b[^\n]*?-\s*\|?\s*(?:(three[\s-]*phase)|(dedicated\s+single[\s-]*phase)|(\d))/i;
+const SECTION_MAP = new Map();
+const squashLine = (l) => String(l || "").replace(/\s+/g, " ").trim();
+export function sectionPhaseOf(supplierId, n, line, dir = path.join(ROOT, "sources")) {
+  const k = `${dir}|${supplierId}|${n}`;
+  if (!SECTION_MAP.has(k)) {
+    const file = path.join(dir, String(supplierId), `${n}.md`), map = new Map();
+    if (supplierId && n != null && fs.existsSync(file)) {
+      let cur = null;
+      for (const l of fs.readFileSync(file, "utf8").split("\n")) {
+        const h = l.match(SECTION_HEAD);
+        if (h) cur = h[1] ? 3 : h[2] ? 1 : null;
+        const q = squashLine(l);
+        if (q) map.set(q, [...(map.get(q) || []), cur]);
+      }
+    }
+    SECTION_MAP.set(k, map);
+  }
+  const seen = new Set(SECTION_MAP.get(k).get(squashLine(line)) || []);
+  return seen.size === 1 && !seen.has(null) ? [...seen][0] : null;
+}
+// Fact / thuộc tính của tờ một pha chỉ cho tổ máy MỘT pha (số pha của chính dòng, không có thì số pha HSMT nêu); tờ ba pha không
+// cho tổ máy một pha. Tổ máy chưa rõ số pha: tờ một pha KHÔNG dùng (không tách chắc được thì bỏ), tờ ba pha giữ như trước.
+export const phaseFits = (f, phase) => !f?.phase || (f.phase === 1 ? phase === 1 : phase !== 1);
 export function modelFacts(cat, suppliers = []) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
@@ -1125,7 +1261,7 @@ export function modelFacts(cat, suppliers = []) {
   };
   for (const s of suppliers) {
     if (s?.role === "controller_maker") {
-      for (const t of s.specTables || []) for (const { model, f } of controllerSheetFacts(s, t)) add(`controller:${model}`, f);
+      for (const { model, f } of CM.withLacks((s.specTables || []).map((t) => ({ t, facts: controllerSheetFacts(s, t) })))) add(`controller:${model}`, f);
       continue;
     }
     const own = MAKER_PART[s?.role];
@@ -1153,6 +1289,8 @@ export function modelFacts(cat, suppliers = []) {
       // The part maker's own sheet of exactly this model (not a frame's sheet given to its models, not a genset maker's
       // "Datasheet:"): `sheet`, the source makerSheetChecks follows when the sources disagree (cfg-r4, quy tắc B).
       const sheet = !!own && covered.length === 1 && covered[0] === models[0];
+      // Số pha của tờ đầu phát (sheetPhaseOf): mọi fact của tờ mang `phase`, nơi dùng lọc theo số pha tổ máy (phaseFits).
+      const ph = kind === "alternator" ? sheetPhaseOf(s.id, t.n) : null;
       for (const line of t.rows) {
         // "| Cylinders 6", "| Bore & Stroke (mm) 149x177", "| Cylinders: 4": label and figure in one cell (series pages of a maker).
         let c = CAT.cellsOf(line);
@@ -1162,10 +1300,12 @@ export function modelFacts(cat, suppliers = []) {
         if (!key || CAT.SPEC[key]?.scope !== kind || ROW_ONLY.has(key)) continue;
         // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
         // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
-        if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
+        if (key === "bore" && /^(?:bore|stroke)(?:\s*\(?mm\)?)?$/i.test(String(c[0]).trim())) continue;
         // dung tích "9.3 (567.5)" dưới nhãn "litres (in3)": chỉ khi dòng có đúng một ô giá trị (tờ nhiều cột model thì không biết cột).
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v)) || (key === "disp" && c.length === 2 && CAT.dispTwo(c[0], c[1]) ? c[1] : undefined);
-        if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
+        const lph = ph ?? (kind === "alternator" ? configPhaseOf(s.id, t.n, key, line) : null);
+        if (lph === "drop") continue;
+        if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}), ...(lph ? { phase: lph } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
       if (own === "engine") addMakerConst(s, t, models[0]);
     }
@@ -1191,7 +1331,10 @@ export function modelFacts(cat, suppliers = []) {
       }
       // A row of the part maker's own table (role engine_maker / alternator_maker) names the model by its catalog key.
       const sheet = !rated.length && roleOf.get(u.supplierId) === `${kind}_maker`;
-      for (const f of rated.length ? rated : [{ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}) }]) if (!out.some((g) => g.key === f.key && g.supplierId === u.supplierId && g.line === line)) { const g = { ...f, supplierId: u.supplierId, n: u.n, line, text, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(g, useNormCtx(u, rowsMap)); out.push(g); }
+      // Số pha nơi đầu phát được ghi (phaseFits, soát #1387 L1): số pha của chính dòng (`rowPhaseOf`), tờ một tổ máy (u.lines) thì
+      // số pha tờ ghi (`sheetPhaseOf`: fdk-energy n1078 "| Phase | Three"); không có thì null.
+      const ph = kind === "alternator" ? rowPhaseOf(u)?.phase ?? (u.lines ? sheetPhaseOf(u.supplierId, u.n) : null) : null;
+      for (const f of rated.length ? rated : [{ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}) }]) if (!out.some((g) => g.key === f.key && g.supplierId === u.supplierId && g.line === line)) { const g = { ...f, supplierId: u.supplierId, n: u.n, line, text, ...(sheet ? { sheet: true } : {}), ...(ph ? { phase: ph } : {}) }; NORM_CTX.set(g, useNormCtx(u, rowsMap)); out.push(g); }
     }
     if (out.length) facts.set(`${kind}:${e.key}`, out);
   }
@@ -1402,8 +1545,11 @@ export function rowPhaseOf(u) {
       if (heads.length > cells.length) continue;
       heads.forEach((x, i) => {
         if (!PH_COL.test(x)) return;
-        if (/^1$|^1\s*-?\s*(?:ph|p$|φ|ø)|^single|^单相/i.test(cells[i])) one.push({ phase: 1, from: "column", text: cells[i] });
-        else if (/^3$|^3\s*-?\s*(?:ph|p$|φ|ø)|^three|^三相/i.test(cells[i])) three.push({ phase: 3, from: "column", text: cells[i] });
+        // "Single / Three phase" names both (Codex R234): both lists, so the row has no phase.
+        const is1 = /^1$|^1\s*-?\s*(?:ph|p$|φ|ø)|^single|^单相/i.test(cells[i]);
+        const is3 = /^3$|^3\s*-?\s*(?:ph|p$|φ|ø)|^three|^三相/i.test(cells[i]) || (is1 && /[/,&]\s*(?:three|3)\s*-?\s*(?:ph|$)|[/,&]\s*三相/i.test(cells[i]));
+        if (is1) one.push({ phase: 1, from: "column", text: cells[i] });
+        if (is3) three.push({ phase: 3, from: "column", text: cells[i] });
       });
     }
   }
@@ -1535,8 +1681,9 @@ export function freqVerdict(e, u, want, { twinUses = [], sup = new Map(), sheets
   return null;
 }
 export function freqOfHsmt(t) {
-  let f50 = /\b50\s?hz\b/i.test(t), f60 = /\b60\s?hz\b/i.test(t);
-  for (const m of String(t).matchAll(FREQ_PAIR)) if (/hz|hertz/i.test(m[0])) f50 = f60 = true;
+  // "hertz" too; a pair of the same figure ("50 Hz / 50 Hz") is one frequency, not both (Codex R235).
+  let f50 = /\b50\s?(?:hz|hertz)\b/i.test(t), f60 = /\b60\s?(?:hz|hertz)\b/i.test(t);
+  for (const m of String(t).matchAll(FREQ_PAIR)) if (/hz|hertz/i.test(m[0]) && /50/.test(m[0]) && /60/.test(m[0])) f50 = f60 = true;
   return f50 && !f60 ? 50 : f60 && !f50 ? 60 : null;
 }
 export function hintsOf(text, extra = "", sizing = null) {
@@ -2378,7 +2525,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // "bỏ hẳn" trên màn Nhà cung cấp → cả dòng ra khỏi ứng viên, kể cả model HSMT nêu (dữ liệu dòng sai, không phải
       // động cơ sai). Thông số của dòng vẫn ở `facts` như trước (số đông, chấm đạt), chỉ dòng không được chọn làm cấu hình.
       if (blocked?.size && blocked.has(lineKey(u))) { dropped.push({ e, u, ruled: ["rowflag"], src: {} }); continue; }
-      const a = u.other ? altOf(alts, u.other) : null, af = a ? facts.get(`alternator:${a.key}`) || [] : [];
+      // Fact đầu phát theo số pha tổ máy (phaseFits): số pha của chính dòng, không có thì số pha HSMT nêu.
+      const setPhase = rowPhaseOf(u)?.phase ?? hints.phase ?? null;
+      const a = u.other ? altOf(alts, u.other) : null, af = a ? (facts.get(`alternator:${a.key}`) || []).filter((f) => phaseFits(f, setPhase)) : [];
       const s = sup.get(u.supplierId), rowCtrl = CAT.controllersIn(u.line || (u.lines?.rows || []).join(" "));
       const offers = [...rowCtrl, ...(s?.controllers || [])];
       const ctrlNamed = offers.some((c) => hints.ctrlModels.includes(CAT.keyOf(c.model || "")) || hints.ctrlMakes.includes(c.brand));
@@ -2517,8 +2666,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       }
       // The row's prime output (catalog.js reads it from the column titles) below the prime the HSMT asks for.
       const pr = u.power?.prime, mp = hints.minPrime;
-      const lowPrime = pr && mp && ((mp.kVA && pr.kVA != null && pr.kVA < mp.kVA * 0.995) || (!mp.kVA && mp.kW && pr.kW != null && pr.kW < mp.kW * 0.995));
-      if (lowPrime) { score -= 600; ruled.push("prime"); why.push(`Prime ${pr.kVA ?? "?"} kVA / ${pr.kW ?? "?"} kW < ${mp.kVA ? `${mp.kVA} kVA` : `${mp.kW} kW`} HSMT yêu cầu`); }
+      // kVA and kW both asked ("≥ 500 kVA / 425 kW"): either below is below (Codex R237, Khoa 09/12/2026).
+      const lowKva = !!(mp?.kVA && pr?.kVA != null && pr.kVA < mp.kVA * 0.995), lowKw = !!(mp?.kW && pr?.kW != null && pr.kW < mp.kW * 0.995);
+      const lowPrime = pr && mp && (lowKva || lowKw);
+      if (lowPrime) { score -= 600; ruled.push("prime"); why.push(`Prime ${pr.kVA ?? "?"} kVA / ${pr.kW ?? "?"} kW < ${lowKva ? `${mp.kVA} kVA` : `${mp.kW} kW`} HSMT yêu cầu`); }
       // The size read as prime (Khoa 21/11/2026): a row in the band only by another rating (prime 95 / standby 105 for 100 kVA).
       else if (cap && !gNamed && cap.rating !== "standby" && !inRange(rowPower(u, cap))) { const x = rowPower(u, cap); score -= 600; ruled.push("band"); why.push(`công suất tính theo prime ${Math.round(x * 100) / 100} ${cap.unit}, ngoài ${band.text} của ${cap.value} ${cap.unit}`); }
       // Its own fuel consumption in L/h above the most the HSMT allows (Khoa, 2026-11-12): the row is left out like one under
@@ -3030,7 +3181,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   top.forEach((r, i) => {
     const { e, u, a } = r, s = sup.get(u.supplierId);
     shown.add(u.supplierId);
-    if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}`, u.header.join(" "));
+    if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}\u0000${u.table ?? ""}`, u.header.join(" "));
     out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : u.other || "không ghi"}`,
       `- supplierId: ${u.supplierId}, n: ${u.n}${s ? `, quốc gia: ${s.country || "?"}, độ tin cậy: ${s.confidence}, vai trò: ${s.role}` : ""}`, rowText(u));
     if (u.specs?.length) out.push(`  thông số trong dòng: ${u.specs.map((x) => `${x.label} = ${x.value}`).join(" ; ")}`);
@@ -3076,14 +3227,15 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   // One-source values of these models (one-source-4): their own labelled lines after the model's facts, never facts.
   const oneOf = oneSourceOf(opts.oneSource ?? readOneSource(), new Set(models.map(({ kind, x }) => `${kind}:${x.key}`)), { facts, suppliers: opts.suppliers || [], sourcesDir: opts.sourcesDir });
   for (const { kind, x } of models) {
-    const list = facts.get(`${kind}:${x.key}`) || [], bad = factConflicts(list);
+    // Tờ đầu phát theo số pha (phaseFits): HSMT nêu số pha thì bỏ fact của tờ khác số pha; chưa nêu thì fact tờ một pha ghi rõ.
+    const list = (facts.get(`${kind}:${x.key}`) || []).filter((f) => !f.phase || !hints.phase || phaseFits(f, hints.phase)), bad = factConflicts(list);
     out.push(`### ${kind === "engine" ? "Động cơ" : "Đầu phát"} ${x.model}${x.make ? ` — hãng: ${x.make}` : ""}`);
     if (!list.length) out.push("- (chưa có thông số nào có nguồn)");
     for (const key of [...new Set(list.map((f) => f.key))]) {
       if (bad.has(key)) out.push(`- ⚠ ${CAT.SPEC[key]?.vi || RATED_VI[key] || key}: các nguồn ghi khác nhau (${bad.get(key).join(" / ")}) — không dùng làm "met"`);
       // Two sources a figure, the shortest lines first (a datasheet line before a whole row); all of them when they disagree.
       const same = list.filter((g) => g.key === key).sort((a, b) => a.line.length - b.line.length);
-      for (const f of bad.has(key) ? same.slice(0, 4) : same.slice(0, 2)) out.push(`- ${factLine(f)}${webTag(f)}`);
+      for (const f of bad.has(key) ? same.slice(0, 4) : same.slice(0, 2)) out.push(`- ${factLine(f)}${webTag(f)}${f.phase === 1 && hints.phase !== 1 ? " (tờ bản MỘT pha: chỉ dùng cho tổ máy một pha)" : ""}`);
     }
     out.push(...oneSourceMd(oneOf.get(`${kind}:${x.key}`)));
     out.push("");
@@ -3153,7 +3305,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     out.push(`### ${x.model}`);
     for (const r of more) {
       shown.add(r.u.supplierId);
-      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}`, r.u.header.join(" "));
+      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}\u0000${r.u.table ?? ""}`, r.u.header.join(" "));
       out.push(`- supplierId: ${r.u.supplierId}, n: ${r.u.n}${r.u.genset ? `, tổ máy: ${r.u.genset}` : ""}${r.u.other ? `, đi kèm: ${r.u.other}` : ""}`, rowText(r.u));
     }
     out.push("");
@@ -3164,14 +3316,19 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     out.push(`## Động cơ khác trong khoảng công suất (${rest.length}, điểm thấp hơn; mỗi động cơ một dòng)`, "");
     for (const r of rest) {
       shown.add(r.u.supplierId);
-      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}`, r.u.header.join(" "));
+      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}\u0000${r.u.table ?? ""}`, r.u.header.join(" "));
       out.push(`- ${r.e.model}${r.e.make ? ` (${r.e.make})` : ""} — supplierId: ${r.u.supplierId}, n: ${r.u.n}`, rowText(r.u));
     }
     out.push("");
   }
   // A table's header is written once (it was repeated on every row); a header that took in the table's rows is cut.
   out.push("## Tiêu đề bảng (header của mỗi bảng supplierId n, dùng được cho sourceQuote)", "");
-  for (const [k, h] of headers) out.push(`- ${k}: ${h.length > 600 ? h.slice(0, 600) + " …" : h}`);
+  // R238: một trang nhiều bảng có header khác nhau thì mỗi bảng một dòng "… bảng <chỉ số>"; trang một header (hoặc không biết chỉ số bảng) như cũ.
+  const hdrLines = new Map(), hdrBase = new Map();
+  for (const [k, h] of headers) { const [base, tbl] = k.split("\u0000"); (hdrBase.get(base) || hdrBase.set(base, new Set()).get(base)).add(h); hdrLines.set(k, { base, tbl, h }); }
+  const hdrOut = new Map();
+  for (const { base, tbl, h } of hdrLines.values()) hdrOut.set(hdrBase.get(base).size > 1 && tbl !== "" ? `${base} bảng ${tbl}` : base, h);
+  for (const [k, h] of hdrOut) out.push(`- ${k}: ${h.length > 600 ? h.slice(0, 600) + " …" : h}`);
   // Every controller of the "Bộ điều khiển" list that has its maker's datasheet gets all its lines in controllers.md too
   // (an agent picking one past the 12 above used to find no datasheet and write `unclear`, e.g. DSE7410).
   const withSheet = new Set(ctls);
@@ -3310,11 +3467,20 @@ const rowPower = (u, cap) => {
   return p.prime?.[unit] ?? (p.standby?.[unit] != null ? p.standby[unit] / (BP.STANDBY_FACTOR || 1.1) : p.rated?.[unit]) ?? 1e9;
 };
 
+// Chữ dùng để băm yêu cầu (R239, Khoa 09/12/2026 chọn b): tệp HSMT + chương webform + danh mục hàng của thông báo. KHÔNG gồm
+// `notice.info` (dòng "Trạng thái", "Thời điểm …" đổi theo tiến trình gói, không được làm Gợi ý lại đọc lại yêu cầu). Thông báo
+// không có chương / danh mục thì chữ y tệp HSMT (băm như main).
+export function reqHashTextOf(parts, notice) {
+  const more = notice ? [...(notice.chapters || []).map((c) => `### ${c.name || ""}\n${c.text || ""}`), notice.goods ? `### Danh mục hàng hóa\n${notice.goods}` : ""].filter((s) => s.trim()).join("\n\n") : "";
+  return parts.join("") + (more ? "\n\n--- Thông báo mời thầu ---\n" + more : "");
+}
+
 // The HSMT text of a tender (its files, then the notice); `parts` alone is what the requirements are read from.
 export async function hsmtTextOf(key, read = doc) {
   const [hsmt, notice] = await Promise.all([read("hsmt", key), read("notice", key)]);
   const parts = [];
-  for (let i = 0; i < (hsmt?.textChunks || 0); i++) parts.push((await read("hsmttext", `${key}_${i}`))?.text || "");
+  // R321: id theo bộ `textSet` của danh sách (không có = id cũ <TBMT>_<i>); cùng luật `hsmtTextId` của bot/genbid-hsmt/sync-pure.js.
+  for (let i = 0; i < (hsmt?.textChunks || 0); i++) parts.push((await read("hsmttext", hsmt.textSet ? `${key}_${hsmt.textSet}_${i}` : `${key}_${i}`))?.text || "");
   // The notice as text (2026-11-06: it was JSON.stringify'd into one line, so its webform chapter V had "\n" escapes, the
   // agent read it as JSON and no line-by-line reading of it (missingCodes) could work).
   const noticeText = notice ? [notice.info || "", ...(notice.chapters || []).map((c) => `### ${c.name || ""}\n${c.text || ""}`), notice.goods ? `### Danh mục hàng hóa (tab Thông tin chung)\n${notice.goods}` : ""].filter((s) => s.trim()).join("\n\n") : "";
@@ -3548,8 +3714,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   fs.writeFileSync(path.join(dir, "specs.json"), JSON.stringify((a?.technicalSpecs || []).map(({ item, requirement }) => ({ item, requirement }))), "utf8");
   // The requirements read last time, when the HSMT and Yêu cầu khác are the same (Khoa, 2026-11-02): Gợi ý lại only
   // matches the configurations again. Each quote is checked again by check.
-  // Only the HSMT files count: the notice is fetched again each time and its status changes.
-  const reqHash = reqHashOf(parts.join(""), extraOf(reqData)), prevReq = reqData.prevResult;
+  // R239 (Khoa 09/12/2026 chọn b): băm tệp HSMT + chương webform + danh mục hàng của thông báo (`reqHashTextOf`), KHÔNG băm `notice.info`.
+  const reqHash = reqHashOf(reqHashTextOf(parts, notice), extraOf(reqData)), prevReq = reqData.prevResult;
   const reuse = prevReq?.reqHash === reqHash && prevReq.requirements?.length && prevReq.requirements.every((r) => r.level && r.part && r.code && !r.unverified);
   if (reuse)fs.writeFileSync(path.join(dir, "requirements.json"), JSON.stringify(prevReq.requirements.filter((r) => !r.byCode).map(({ code, item, requirement, quote, from, part, level, parts }) => ({ code, item, requirement, quote, ...(from ? { from } : {}), part, level, ...(parts ? { parts: parts.map((p) => ({ item: p.item })) } : {}) })), null, 1), "utf8");
   const inputFiles = writeForRead(dir, "input.md", [
@@ -3655,16 +3821,33 @@ export function pdfToText(file, exec = execFileSync) {
 export async function save(dir, url, io = {}) {
   const { fetchImpl = fetch, fc = FC } = io;
   const webDir = path.join(dir, "web"); fs.mkdirSync(webDir, { recursive: true });
-  const n = fs.readdirSync(webDir).filter((f) => /^\d+\.txt$/.test(f)).length + 1;
-  let text = null, final = url, status = null, error = "";
+  // R241: số tệp = số lớn nhất đã có + 1 (không đếm tệp: khe trống / lệnh save song song đè trang); ghi cờ "wx", trùng thì lấy số kế.
+  const nextN = () => Math.max(0, ...fs.readdirSync(webDir).map((f) => /^(\d+)\.txt$/.exec(f)).filter(Boolean).map((m) => Number(m[1]))) + 1;
+  let n = nextN();
+  let text = null, final = url, status = null, error = "", tooBig = false;
   try {
     const r = await fetchImpl(url, { headers: { "User-Agent": UA, "Accept-Language": "en,zh-CN;q=0.8,vi;q=0.7" }, redirect: "follow", signal: AbortSignal.timeout(60000) });
     status = r.status;
     if (r.ok) {
-      const buf = Buffer.from(await r.arrayBuffer()), type = r.headers.get("content-type") || "";
+      // R242: đọc có giới hạn WEB_MAX_BYTES (như savePages), không arrayBuffer() hết trang.
+      const big = Number(r.headers?.get?.("content-length") || 0) > WEB_MAX_BYTES;
+      let buf = null;
+      if (big) tooBig = true;
+      else if (r.body && typeof r.body.getReader === "function") {
+        const chunks = []; let got = 0;
+        for (const reader = r.body.getReader(); ;) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          got += value.length; chunks.push(Buffer.from(value));
+          if (got > WEB_MAX_BYTES) { tooBig = true; await reader.cancel().catch(() => {}); break; }
+        }
+        if (!tooBig) buf = Buffer.concat(chunks);
+      } else { buf = Buffer.from(await r.arrayBuffer()); if (buf.length > WEB_MAX_BYTES) tooBig = true; }
+      if (tooBig) throw new Error(`trang quá lớn (> ${WEB_MAX_BYTES} byte)`);
+      const type = r.headers.get("content-type") || "";
       final = r.url || url;
       if (type.includes("pdf") || /\.pdf($|\?)/i.test(url)) {
-        const tmp = path.join(webDir, `${n}.pdf`); fs.writeFileSync(tmp, buf);
+        const tmp = path.join(webDir, `.save-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.pdf`); fs.writeFileSync(tmp, buf);
         try { text = pdfToText(tmp); } finally { fs.unlinkSync(tmp); }
       } else {
         const head = buf.subarray(0, 4000).toString("latin1");
@@ -3674,14 +3857,20 @@ export async function save(dir, url, io = {}) {
       }
     }
   } catch (e) { error = String(e?.cause?.code || e?.message || e); }
+  if (tooBig) throw new Error(error);
   let via = "";
   if (fc.hasKey() && fc.shouldRetry({ status, error, textLength: text == null ? null : text.trim().length })) {
     try { const f = await fc.scrape(url); text = f.markdown; final = f.url; via = "Via: firecrawl\n"; }
     catch (e) { if (text == null) throw new Error(`${status ? `HTTP ${status}` : error}; ${e.message}`); }
   }
   if (text == null) throw new Error(status ? `HTTP ${status}` : error || "không tải được");
-  const file = path.join(webDir, `${n}.txt`);
-  fs.writeFileSync(file, `URL: ${final}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n${via}\n${text}\n`, "utf8");
+  const body = `URL: ${final}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n${via}\n${text}\n`;
+  for (let tries = 0; ; tries++) {
+    // Số có thể đã bị lệnh save khác lấy trong lúc chờ mạng: tính lại số lớn nhất + 1 rồi ghi với cờ "wx".
+    if (tries) n = nextN();
+    try { fs.writeFileSync(path.join(webDir, `${n}.txt`), body, { encoding: "utf8", flag: "wx" }); break; }
+    catch (e) { if (e?.code !== "EEXIST" || tries >= 50) throw e; n = Math.max(n, nextN()); }
+  }
   return `web/${n}.txt`;
 }
 
@@ -3829,7 +4018,8 @@ export function webPowerOf(c, readWeb = () => null) {
 export function webInBand(p, cap) {
   if (!p || !(cap?.value > 0)) return true;
   const b = bandOf(cap), f = BP.STANDBY_FACTOR || 1.1, unit = (k) => (cap.unit === "kW" ? k * 0.8 : k);
-  const reads = p.rating === "prime" ? [p.kVA] : p.rating === "standby" ? [p.kVA / f] : [p.kVA, p.kVA / f];
+  // R243: cỡ của lượt ghi dự phòng (cap.rating standby) thì số dự phòng so thẳng với cỡ đó, không chia 1,1.
+  const reads = cap.rating === "standby" && p.rating === "standby" ? [p.kVA] : p.rating === "prime" ? [p.kVA] : p.rating === "standby" ? [p.kVA / f] : [p.kVA, p.kVA / f];
   return reads.some((k) => unit(k) >= cap.value * b.low && unit(k) <= cap.value * b.high + 1e-9);
 }
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
@@ -3920,7 +4110,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     const e = (part === "engine" ? built.engines : part === "alternator" ? built.alternators : [])?.find((x) => x.key === CAT.keyOf(p.model || ""));
     return !!e?.make && e.make.split(" / ").some((m) => norm(m) === norm(p.make));
   };
-  const factsOf = (c, part) => (["engine", "alternator", "controller"].includes(part) && c[part]?.model ? factsFor(facts, part, part === "controller" ? ctlModelOf(c.controller) : c[part].model) : []);
+  // Số pha của tổ máy trong cấu hình (tờ đầu phát theo số pha, phaseFits): số pha của chính dòng, không có thì số pha HSMT nêu.
+  const hsmtPhase = phaseOf(technicalPart(hsmtText || "") || String(hsmtText || ""));
+  const setPhaseOf = (c) => { const r = rowOf(c.genset?.src || c.engine?.src); return (r ? rowPhaseOf(r)?.phase : null) ?? hsmtPhase ?? null; };
+  const factsOf = (c, part) => {
+    const out = ["engine", "alternator", "controller"].includes(part) && c[part]?.model ? factsFor(facts, part, part === "controller" ? ctlModelOf(c.controller) : c[part].model) : [];
+    if (part !== "alternator" || !out.some((f) => f.phase)) return out;
+    const ph = setPhaseOf(c);
+    return out.filter((f) => phaseFits(f, ph));
+  };
   // Bộ điều khiển + mô-đun truyền thông (bdk-mo-dun PR 2, Khoa 20/11/2026; ctl-module.mjs): the modules' facts, and the modules
   // a controller (its facts) may take.
   const modFacts = CM.moduleFacts(suppliers), ctlOptRows = CM.optionRows(suppliers);
@@ -4241,7 +4439,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const own = e.src?.kind === "catalog" ? sourceText(e.src) : `${e.src?.quote || ""} ${e.make && page.includes(norm(e.make)) ? e.make : ""}`;
       const o = CAT.originIn(`${e.model || ""} ${own || ""}`, e.model);
       const cnRow = (x) => sup.get(x.supplierId)?.country === "CN" && (sup.get(x.supplierId).specTables || []).some((t) => t.n === Number(x.n) && t.rows.some((l) => norm(l) === norm(x.line))
-        && [...(t.header || []), x.line, t.title].join(" ").replace(/s/g, "").toLowerCase().includes(String(e.model || "").replace(/s/g, "").toLowerCase()));
+        && [...(t.header || []), x.line, t.title].join(" ").replace(/\s/g, "").toLowerCase().includes(String(e.model || "").replace(/\s/g, "").toLowerCase()));
       // Or the saved page of a supplier based in China (in the supplier DB or added by this run) names the engine.
       // The page must be that supplier's own (Codex R244, Khoa 09/12/2026): the engine's source is the supplier's (its id),
       // or its URL is on the supplier's website; a page of the engine alone with any supplier in China is not it.
@@ -4427,7 +4625,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // Every function the requirement lists is a part of its check: one the agent left out is "unclear", so a group
       // checked on 7 of its 10 functions is not "met".
       const want = (reqs.get(norm(x.item))?.parts || []).filter((p) => p?.item);
-      if (want.length && x.status !== "not_met") {
+      // A "not met" group the agent split into parts gets its missing parts too (Codex R248); one with no parts keeps its
+      // "not met" whole (adding only "unclear" parts would lose it).
+      if (want.length && (x.status !== "not_met" || x.parts?.length)) {
         const have = new Set((x.parts || []).map((p) => norm(p.item)));
         const miss = want.filter((p) => !have.has(norm(p.item)));
         if (miss.length) x.parts = [...(x.parts || []), ...miss.map((p) => ({ item: p.item, status: "unclear", offered: "", note: "Chưa kiểm chức năng này." }))];
@@ -4551,7 +4751,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const lowered = x.unverified && x.status === "unclear" ? LOWERED_NOTE.exec(x.note || "")?.[1] : null;
       if (reasons.length || lowered) {
         x.unverified = true;
-        if (x.status === "met") { x.status = "unclear"; x.note = [x.note, `Code chưa tìm thấy nguyên văn (${reasons.join(", ")}) nên chưa tính là đạt.`].filter(Boolean).join(" "); }
+        // "Không đạt" the code cannot check against its source is not a sure fault either (Codex R249, Khoa 09/12/2026).
+        if (x.status === "met" || x.status === "not_met") { const was = x.status === "met" ? "đạt" : "không đạt"; x.status = "unclear"; x.note = [x.note, `Code chưa tìm thấy nguyên văn (${reasons.join(", ")}) nên chưa tính là ${was}.`].filter(Boolean).join(" "); }
         problems.push(`#${c.rank} ${x.item}: ${lowered || reasons.join(", ")}`);
       }
       // Truyền thông (Q5, Khoa 20/11/2026): a part that names 4G / Ethernet / BMS... is met only when its quote says it.
@@ -4618,7 +4819,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       s.hasController = !!ck && (row.includes(squash(c.controller.model)) || (sup.get(s.supplierId).controllers || []).some((x) => x.model && CAT.keyOf(x.model) === ck));
     }
     c.checks = (c.checks || []).filter((x) => !isSyncItem(x.item));
-    const row = rowOf(c.genset?.src || c.engine?.src), altAttrs = ratingsFor(RT.attr, c.alternator?.model);
+    const row = rowOf(c.genset?.src || c.engine?.src), altAttrs = ratingsFor(RT.attr, c.alternator?.model).filter((a) => phaseFits(a, setPhaseOf(c)));
     stdChecks(c, result.requirements || [], row);
     fuelChecks(c, result.requirements || [], row, factsOf(c, "engine"));
     powerChecks(c, result.requirements || [], row);
@@ -4689,12 +4890,14 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     makerAltChecks(c, result.requirements || [], altNeed, { sourcesDir });
     altSheetChecks(c, result.requirements || []);
     if (namedHere) NG.brandLicensedChecks(c, result.requirements || [], namedHere, NG.namedHit(c, namedHere, namedCtx), (id) => sup.get(id));
-    comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [] });
+    comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [], phase: setPhaseOf(c) });
     // Last of all: a met / not met resting on a one-source value is "cần xác nhận" (Khoa 24/11/2026: never met).
     oneSourceChecks(c);
     // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
     stdOtherChecks(c, result.requirements || [], stdOther || result.stdOther || null);
-    if (!c.suppliers.length) c.gaps = [...(c.gaps || []), "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này."];
+    // R247: check lũy đẳng: không thêm lại câu đã có.
+    const NO_SUP_GAP = "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này.";
+    if (!c.suppliers.length && !(c.gaps || []).includes(NO_SUP_GAP)) c.gaps = [...(c.gaps || []), NO_SUP_GAP];
   }
   clarifyOf(result, hsmtText, combo, problems, { scan: !sized });
   // Tổ máy HSMT nêu đích danh: c.named / c.equivalent, result.named, result.namedWarn and its question (after clarifyOf,
@@ -4707,7 +4910,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
 }
 // check() runs again on results it already wrote (keepFound, restoreWeb), so what it writes must not pile up
 // (check-luy-dang, 22/11/2026: 15 of 17 saved runs changed on a second check).
-const LOWERED_NOTE = /Code chưa tìm thấy nguyên văn \((.*?)\) nên chưa tính là đạt\./;
+const LOWERED_NOTE = /Code chưa tìm thấy nguyên văn \((.*?)\) nên chưa tính là (?:không )?đạt\./;
 const VERSION_NOTE = /\s*Nguồn là datasheet [^;]*; nhà cung cấp ghi [^,]*, cần xác nhận đời \(MK\) của bộ điều khiển\./g;
 // One sentence about the controller's generation, where the first one stood (a saved note may hold it many times).
 function withVersionNote(note, sentence) {
@@ -5219,7 +5422,7 @@ export const rfqPoints = (rfq = []) => rfq.reduce((n, q) => n + (q.items?.length
 const flat = (t) => String(t || "").normalize("NFC").replace(/\s+/g, " ");
 const RATE_PRIME = /prime|\bPRP\b|\bCOP\b|continuous|li[êe]n\s*t[ụu]c|c[ơo]\s*b[ảa]n|常用|主用/i;
 const RATE_SB = /stand\s*-?\s*by|\bESP\b|d[ựu]\s*ph[òo]ng|备用/i;
-const TEMP_RE = /(nhi[ệe]t\s*đ[ộo]\s*(?:m[ôo]i\s*tr[ưu][ờo]ng|l[àa]m\s*vi[ệe]c|v[ậa]n\s*h[àa]nh)|ambient\s*temperature)([^.;]{0,60}?)(\d{2})(?:[.,]\d)?\s*(?:°|º|o|độ\s*)?\s*C\b/gi;
+const TEMP_RE = /(nhi[ệe]t\s*đ[ộo]\s*(?:m[ôo]i\s*tr[ưu][ờo]ng|l[àa]m\s*vi[ệe]c|v[ậa]n\s*h[àa]nh)|ambient\s*temperature)([^.;]{0,60}?)(\d{2}(?:[.,]\d)?)\s*(?:°|º|o|độ\s*)?\s*C\b/gi;
 const ALT_RE = /(?<!c[ưu][ờo]ng\s)(đ[ộo]\s*cao(?:\s*(?:l[ắa]p\s*đ[ặa]t|so\s*v[ớo]i\s*m[ặa]t\s*n[ưu][ớo]c\s*bi[ểe]n|n[ơo]i\s*l[ắa]p\s*đ[ặa]t))?|altitude)([^.;]{0,50}?)(\d{1,2}[.,]\d{3}|\d{3,4})\s*m\b/gi;
 const OVL_RE = /(qu[áa]\s*t[ảa]i|overload)[^.;]{0,60}?(?:\b10\s*%|\b110\s*%)[^.;]{0,120}/gi;
 const STEP_RE = /nh[ậa]n\s*t[ảa]i\s*(?:m[ộo]t\s*b[ưu][ớo]c|b[ưu][ớo]c\s*(?:m[ộo]t|1|đ[ầa]u)|1\s*b[ưu][ớo]c|100\s*%)|single\s*-?\s*step|load\s*acceptance|8528\s*-\s*5|class\s*G\s?[23]\b|\bG2\s*\/\s*G3\b/i;
@@ -5247,7 +5450,7 @@ export function hsmtCombo(text, reqs = []) {
   let temp = null, alt = null;
   for (const m of T.matchAll(TEMP_RE)) {
     if (/nh[ỏo]\s*nh[ấa]t|t[ốo]i\s*thi[ểe]u|\bmin/i.test(m[2])) continue;
-    const v = Number(m[3]);
+    const v = Number(m[3].replace(",", ".")); // "40,5 °C" (Codex R251)
     if (v > 40 && v <= 60 && (!temp || v > temp.value)) temp = { value: v, quote: m[0].trim() };
   }
   for (const m of T.matchAll(ALT_RE)) {
@@ -5320,7 +5523,8 @@ export function ratedPower(label, value) {
       if (r && n) out[r] = n;
     }
     // "kW/rpm" in the label: the second figure is the speed.
-    const rpm = /rpm|r\/min/i.test(s.label) ? numbersIn(s.value).find((v) => v >= 1000 && v <= 3600) : null;
+    // The power figure itself is not the speed ("Prime power kW/rpm | 1600/1500": Codex R252).
+    const rpm = /rpm|r\/min/i.test(s.label) ? numbersIn(s.value).find((v) => v >= 1000 && v <= 3600 && !Object.values(out).includes(v)) : null;
     if (Object.keys(out).length) return { ...out, rpm, gross: /gross/i.test(t), net: /\bnet\b/i.test(t), label: s.label, value: s.value };
   }
   return null;
@@ -5355,7 +5559,9 @@ export function kwmOf(row, engFacts = []) {
     if (!f.rpm || hzOfRpm(f.rpm) === freq) return { rating, min: f.kW, max: f.kW, rpm: f.rpm, freq, gross: /gross/i.test(f.label), src: { from: "row", label: ep.label, value: ep.value, line: ep.line } };
   }
   for (const rating of ["prime", "standby"]) {
-    const list = (engFacts || []).filter((f) => f.key === RATED_KEY[rating] && f.kW > 0 && f.rpm && hzOfRpm(f.rpm) === freq);
+    // A brochure figure under a "50Hz" / "60Hz" column with no speed printed (HD Hyundai DX leaflet) carries `hz` only: the
+    // frequency is the sheet's own word, not worked out from a speed.
+    const list = (engFacts || []).filter((f) => f.key === RATED_KEY[rating] && f.kW > 0 && (f.rpm ? hzOfRpm(f.rpm) === freq : f.hz === freq));
     if (!list.length) continue;
     const v = list.map((f) => f.kW), lo = Math.min(...v), hi = Math.max(...v);
     if (!near(lo, hi)) return { conflict: [...new Set(v)] };
@@ -5450,7 +5656,8 @@ export const ratingsFor = (map, model) => {
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };
 export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
-  const ids = (suppliers || []).map((s) => s?.id).join(",");
+  // R253: khoá cache gồm dấu thay đổi của từng NCC (số nguồn + nguồn cuối), không chỉ danh sách id: NCC cũ có nguồn mới trong cùng tiến trình runAll.
+  const ids = (suppliers || []).map((s) => { const l = s?.sources || []; return `${s?.id}:${l.length}:${l.length ? `${l[l.length - 1]?.n}@${l[l.length - 1]?.accessedAt ?? ""}` : ""}`; }).join(",");
   if (RT_CACHE?.ids === ids && RT_CACHE.dir === dir) return RT_CACHE;
   const alt = new Map(), eng = new Map(), attr = new Map(), add = (m, k, x) => m.set(k, [...(m.get(k) || []), x]);
   for (const s of suppliers || []) {
@@ -5458,6 +5665,17 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       const file = path.join(dir, String(s.id), `${src.n}.md`);
       if (!fs.existsSync(file)) continue;
       const text = fs.readFileSync(file, "utf8");
+      // Brochure / rating card nhiều model của chính hãng (nguồn 7001–7999, `maker-datasheets.mjs --brochure`, brochure-nhieu-model
+      // 09/12/2026): CHỈ đọc bằng `brochureRatings` (mỗi hàng một model, số gắn cột theo tiêu đề của chính bảng), không qua các
+      // bộ đọc tờ một model bên dưới (chúng lấy model đầu tiên của tờ). Chỉ NCC hãng động cơ (role engine_maker) cho cờ `maker`.
+      if (src.n >= 7001 && src.n <= 7999) {
+        // Một hàng = một mã: KHÔNG tách theo "/" (keysOfModel) — "/" của brochure chỉ là đuôi Baudouin "/5", "/6^", tách ra khoá rác "6^".
+        for (const r of brochureRatings(text, { isModel: CAT.isCode }).ratings) for (const k of [CAT.keyOf(r.model)]) add(eng, k, {
+          key: RATED_KEY[r.rating], kW: r.kW, rpm: r.rpm, hz: r.hz, maker: s.role === "engine_maker", brochure: true,
+          label: `${r.gross === true ? "Gross" : r.gross === false ? "Net" : ""} engine output ${r.col} kWm (${r.rpm ? `${r.rpm} rpm, ` : ""}${r.hz} Hz)`.trim(),
+          value: `${r.kW}`, line: r.line, lines: r.lines, supplierId: s.id, n: src.n });
+        continue;
+      }
       // Cổng chữ: mẫu Stamford / Leroy-Somer / Cummins, và tờ dạng A / B của `sheetRatings` (Kwise "Duty type/Temperature",
       // Shangyan "Rated capacity(KVA)", Linz "Rated Power in Class", Firstall "Rated power at Class").
       if (!/RATINGS|TEMPERATURE RISE|^Ratings (50|60) Hz|rpm \((50|60) Hz Ratings\)|Duty\s*type\/Temperature|Rated capacity\s*\(KVA\)|Rated Power in Class|Rated power at Class/im.test(text)) continue;
@@ -5466,7 +5684,8 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       // A technical data sheet of one alternator model (cfg-r3): its attributes (insulation, poles, THD...) by that model.
       const one = [...new Set(stamfordRatings(text).map((r) => r.model))];
       if (one.length === 1 && !rs.some((r) => r.part === "alternator" && r.model !== one[0])) {
-        const at = altSheetAttrs(text).map((a) => ({ ...a, model: one[0], supplierId: s.id, n: src.n, url: src.url }));
+        const ph = sheetPhaseOf(s.id, src.n, dir);
+        const at = altSheetAttrs(text).map((a) => ({ ...a, model: one[0], supplierId: s.id, n: src.n, url: src.url, ...(ph ? { phase: ph } : {}) }));
         for (const k of keysOfModel(one[0])) for (const a of at) add(attr, k, a);
       }
       // A Leroy-Somer range sheet (TAL / LSA, dau-phat-hang B 20/11/2026): its "General characteristics" are of every
@@ -5480,7 +5699,12 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       }
       if (lsa.length) lsa.push(...lsStandards(text));
       if (lsa.length) for (const m of new Set(rs.filter((r) => r.part === "alternator" && /^(TAL|LSA)\b/i.test(r.model)).map((r) => r.model)))
-        for (const k of keysOfModel(m)) for (const a of lsa) add(attr, k, { ...a, model: m, supplierId: s.id, n: src.n, url: src.url, range: true });
+        for (const k of keysOfModel(m)) for (const a of lsa) {
+          // Ổn định điện áp ghi theo cấu hình (configPhaseOf): nguồn ghi cả hai số pha → chỉ tổ máy 3 pha; dòng phần "Dedicated single-phase" bỏ.
+          const aph = sheetPhaseOf(s.id, src.n, dir) ?? configPhaseOf(s.id, src.n, a.key, a.lines?.[0] || "", dir);
+          if (aph === "drop") continue;
+          add(attr, k, { ...a, model: m, supplierId: s.id, n: src.n, url: src.url, range: true, ...(aph ? { phase: aph } : {}) });
+        }
       // A Mecc Alte range sheet (D2): insulation and sustained short circuit, of every model of its ratings.
       const mca = meccSheetAttrs(text);
       if (mca.length) for (const m of new Set(rs.filter((r) => r.part === "alternator" && /^EC[OP]\d/.test(r.model)).map((r) => r.model)))
@@ -5501,13 +5725,15 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
 // (prime → "Cont.", standby → "Standby"), three-phase, and the HSMT's voltage when the sheet has that column (else every
 // voltage of the sheet). Efficiency and kVA as the range over the classes left (F 105/40 and H 125/40 for Cont.). null
 // when nothing is labeled for that frequency.
-export function altColumns(list, { hz, rating = "prime", reqs = [] } = {}) {
+// `phase`: số pha tổ máy (tờ đầu phát theo số pha, điều phối 09/12/2026): tổ máy một pha lấy cột "1 ph." của tờ (Leroy-Somer TAL 040 D
+// 50 Hz liên tục 15 kVA ba pha / 10.5 kVA một pha), còn lại cột ba pha như trước.
+export function altColumns(list, { hz, rating = "prime", reqs = [], phase = 3 } = {}) {
   if (!hz || !list?.length) return null;
-  const duty = rating === "standby" ? "Standby" : "Cont.";
+  const duty = rating === "standby" ? "Standby" : "Cont.", ph = phase === 1 ? 1 : 3;
   // Continuous: class F 105/40 and H 125/40 (a ratings book also lists B 80/40, which no set is rated on here).
-  let sel = list.filter((x) => x.hz === hz && x.duty === duty && x.phase === 3 && (duty !== "Cont." || /^(105|125)\/|^[FH]:/.test(x.rise)));
+  let sel = list.filter((x) => x.hz === hz && x.duty === duty && x.phase === ph && (duty !== "Cont." || /^(105|125)\/|^[FH]:/.test(x.rise)));
   if (!sel.length) return null;
-  const vr = (reqs || []).find((r) => r.code === "voltage"), want = vr ? voltsIn(`${vr.requirement || ""} ${vr.quote || ""}`).filter((v) => v >= 300 && v <= 500) : [];
+  const vr = (reqs || []).find((r) => r.code === "voltage"), want = vr ? voltsIn(`${vr.requirement || ""} ${vr.quote || ""}`).filter((v) => (ph === 1 ? v >= 100 && v <= 260 : v >= 300 && v <= 500)) : [];
   const atV = sel.filter((x) => want.includes(x.volt));
   if (atV.length) sel = atV;
   const vs = [...new Set(sel.map((x) => x.volt))], rises = [...new Set(sel.map((x) => x.rise))];
@@ -5515,7 +5741,10 @@ export function altColumns(list, { hz, rating = "prime", reqs = [] } = {}) {
   const range = (k) => { const v = sel.map((x) => x[k]).filter((y) => y != null); return v.length ? { min: Math.min(...v), max: Math.max(...v) } : null; };
   const e = range("eff"), kv = range("kVA");
   const src = { lines: [...new Set(sel.flatMap((x) => x.lines))].slice(0, 12), supplierId: sel[0].supplierId, n: sel[0].n, url: sel[0].url };
-  return { label, src, kVA: kv, eff: e ? { ...e, label: `datasheet ${sel[0].model}: ${label}`, src } : null };
+  // R254: mỗi đầu dải (min / max) ghi đúng tờ của dòng cho số đó; `src` giữ như cũ (tờ đầu tiên, mọi dòng).
+  const endSrc = (k, pick) => { const v = sel.filter((x) => x[k] != null); if (!v.length) return null; const x = v.reduce((a, b) => (pick(b[k], a[k]) ? b : a)); return { lines: (x.lines || []).slice(0, 12), supplierId: x.supplierId, n: x.n, url: x.url }; };
+  const srcs = (k) => ({ min: endSrc(k, (b, a) => b < a), max: endSrc(k, (b, a) => b > a) });
+  return { label, src, srcs: { kVA: srcs("kVA"), eff: srcs("eff") }, kVA: kv, eff: e ? { ...e, label: `datasheet ${sel[0].model}: ${label}`, src, srcs: srcs("eff") } : null };
 }
 // ---------- Đầu phát theo datasheet hãng (dau-phat-hang B, Khoa 20/11/2026) ----------
 // "Miễn sao đạt yêu cầu của hsmt thì cứ gợi ý": an alternator need not be one a supplier's genset row names. The code reads
@@ -5558,7 +5787,9 @@ export function altNeedOf(reqs = [], { cap = null, hsmtText = "" } = {}) {
   let hz = hzs.size === 1 ? [...hzs][0] : null;
   if (!hzs.size) { const t = technicalPart(hsmtText || ""), f50 = /\b50\s?hz\b/i.test(t), f60 = /\b60\s?hz\b/i.test(t); hz = f50 && !f60 ? 50 : f60 && !f50 ? 60 : null; }
   // Line voltages of a three-phase set the voltage requirements name ("220/380 – 230/400 V": 380 and 400).
-  const volts = [...new Set([...voltsIn(tx("voltage")), ...numbersIn(tx("voltage"))].filter((v) => [380, 400, 415, 440, 460, 480].includes(v)))].sort((a, b) => a - b);
+  // Số pha HSMT (tờ đầu phát theo số pha, soát #1387 lần 3 L1): gói một pha lấy cột "1 ph." của tờ và điện áp pha 220–240 V.
+  const phase = phaseOf(technicalPart(hsmtText || "") || String(hsmtText || "")) === 1 ? 1 : 3;
+  const volts = [...new Set([...voltsIn(tx("voltage")), ...numbersIn(tx("voltage"))].filter((v) => (phase === 1 ? [220, 230, 240] : [380, 400, 415, 440, 460, 480]).includes(v)))].sort((a, b) => a - b);
   const insT = tx("alt_insulation"), cl = (L) => new RegExp(`(?:c[ấa]p|class|lo[ạa]i)\\s*(?:c[áa]ch\\s*đi[ệe]n\\s*)?${L}\\b`, "i");
   const ins = cl("F").test(insT) && !cl("H").test(insT) ? "F" : "H";
   const excT = `${tx("alt_excitation")} ${tx("alt_type")}`;
@@ -5570,19 +5801,21 @@ export function altNeedOf(reqs = [], { cap = null, hsmtText = "" } = {}) {
   const origin = /\bG\s?-?(7|20)\b/.test(orT) ? { grp: `${/\bG\s?-?20\b/.test(orT) ? "g20" : "g7"}${EU_W.test(orT) ? "eu" : ""}`, basis: of("alt_origin").map((r) => madeBasisOf(r.quote) || madeBasisOf(r.requirement)).find(Boolean) || null } : null;
   const site = hsmtCombo(hsmtText || "", reqs).site;
   // The model the HSMT names ("Model: TAL-A44-J"), compared by CAT.keyOf: a maker model it names comes first.
-  const model = CAT.keyOf(tx("alt_model"));
-  return { kva, from, hz, volts, ins, exc, sc, vreg, makes, equivalent, origin, site, model };
+  const model = CAT.keyOf(tx("alt_model")), modelText = tx("alt_model");
+  return { kva, from, hz, volts, ins, exc, sc, vreg, makes, equivalent, origin, site, model, modelText, phase };
 }
 // The continuous-duty kVA of a model's labeled ratings at the need's column: frequency, three-phase, class H 125 K (F 105 K
 // when the HSMT asks F only) at 40 °C, the HSMT's voltages when the sheet has them (else every voltage of the sheet).
 // { min, max, volts, label, lines } or null.
 export function contKva(list = [], need = {}) {
   const cls = need.ins === "F" ? /^(F\b|F:|105\/)/ : /^(H\b|H:|125\/)/;
-  const sel = (list || []).filter((x) => x.part !== "engine" && x.hz === need.hz && x.duty === "Cont." && x.phase === 3 && cls.test(String(x.rise)) && /\b40\s*°\s*C/.test(String(x.rise)) && x.kVA > 0);
+  // Cột theo số pha của gói (`need.phase`, altNeedOf): gói một pha lấy cột "1 ph." (TAL 040 D 50 Hz liên tục 10.5 kVA, không phải 15 kVA ba pha).
+  const ph = need.phase === 1 ? 1 : 3;
+  const sel = (list || []).filter((x) => x.part !== "engine" && x.hz === need.hz && x.duty === "Cont." && x.phase === ph && cls.test(String(x.rise)) && /\b40\s*°\s*C/.test(String(x.rise)) && x.kVA > 0);
   if (!sel.length) return null;
   const atV = need.volts?.length ? sel.filter((x) => need.volts.includes(x.volt)) : [], use = atV.length ? atV : sel;
   const vs = [...new Set(use.map((x) => x.volt))].sort((a, b) => a - b), min = Math.min(...use.map((x) => x.kVA)), max = Math.max(...use.map((x) => x.kVA));
-  const label = `Continuous cấp ${need.ins === "F" ? "F 105 K" : "H 125 K"} / 40 °C, ${need.hz} Hz, 3 pha, ${vs.join(" / ")} V`;
+  const label = `Continuous cấp ${need.ins === "F" ? "F 105 K" : "H 125 K"} / 40 °C, ${need.hz} Hz, ${ph} pha, ${vs.join(" / ")} V`;
   // `top`: the sheet of the largest figure (makerAltFix derates it for the site, D2).
   const top = use.find((x) => x.kVA === max);
   return { min, max, volts: vs, label, lines: use.find((x) => x.kVA === min).lines, top: { supplierId: top.supplierId, n: top.n, model: top.model } };
@@ -5653,7 +5886,7 @@ export function makerAlts(suppliers, RT, need, { all = false, engineFamily = nul
     const options = [];
     if (kinds.length) { const want = kinds.filter((k) => need.exc.includes(k)); options.push({ what: "Kích từ", value: want.length && kinds.length > 1 ? `${want.join(" / ")} (tờ hãng ghi ${kinds.join(" / ")}, chọn khi đặt hàng)` : kinds.join(" / "), line: (ex || pmg).lines[0] }); }
     if (avr) options.push({ what: "AVR", value: avr.value.length > 1 ? `${avr.value.join(" / ")} (theo kiểu kích từ, chọn khi đặt hàng)` : avr.value[0], line: avr.lines[0] });
-    const asked = !!need.model && need.model.includes(CAT.keyOf(x0.model));
+    const asked = !!need.model && modelNamed(need.modelText ?? need.model, x0.model);
     out.push({ make, supplierId: x0.supplierId, n: Number(x0.n), url: x0.url, model: x0.model, kva: col.min, ...(dr?.f ? { derated: Number(kva.toFixed(1)), derate: dr } : {}), label: col.label, lines: col.lines, made, named, asked,
       attrs: { insulation: ins, excitation: ex || pmg, avr, vreg: vr, sc300: sc }, unknown, options });
   }
@@ -5739,8 +5972,9 @@ export function makerAltsOf(suppliers, reqs, { cap = null, hsmtText = "", source
   return { need, list, md: makerAltMd(list, need) };
 }
 // ---------- Cấu hình ghép dựng ở prep (goi-y-8-cau-hinh, Khoa duyệt 08/12/2026; PR 1) ----------
-// Cờ GENBID_COMPOSED ("1" bật; mặc định TẮT tới khi check / rankConfigs gộp một danh sách 8 ở PR 2).
-export const composedOn = () => process.env.GENBID_COMPOSED === "1";
+// Cờ GENBID_COMPOSED: MẶC ĐỊNH BẬT (Khoa 09/12/2026 "bật cờ GENBID_COMPOSED đi", như GENBID_STD_ENGINE / STD_CTL):
+// chỉ "0" là tắt (tắt khẩn cấp, đặt ở CẢ máy Windows và Vercel), không đặt / giá trị khác = bật.
+export const composedOn = (env = process.env) => String(env.GENBID_COMPOSED ?? "").trim() !== "0";
 // PR 3 (cờ GENBID_COMPOSED, Khoa 08/12/2026): bản "BĐK thấp nhất đủ" (ctlLowTwinOf) thành ghi chú trên thẻ của cấu hình, không là
 // cấu hình riêng. `t`: bản sao ctlLowTwinOf trả (hoặc null). Ghi ở `controller.offerNote` (thẻ web đã hiện trường này) + `lowCtl`.
 // Chạy lại thì ghi lại từ đầu (lũy đẳng).
@@ -6226,7 +6460,8 @@ export function altSheetChecks(c, reqs = []) {
   const i = (c.checks || []).findIndex((y) => norm(y.item) === norm(r.item)), x = i < 0 ? null : c.checks[i];
   const check = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${c.alternator.model}: ${fmt(b.max)} kVA (${b.label}, datasheet hãng)`,
     sourceQuote: (b.lines || []).join(" "), part: "alternator", level: r.level === "option" ? "option" : "core", status: "not_met", byCode: true, rule: "dau-phat-to-hang", altSheet: true, sheetSrc: b.src,
-    note: `Không đạt theo tờ hãng: ${b.why} (tờ ${b.src.supplierId} [${b.src.n}]). Đầu phát NCC chào giữ nguyên; bản thay đầu phát đạt là cấu hình ghép.`,
+    // Soát #1391 N4: không in số nguồn "[n]" ở chữ hiển thị (web/CLAUDE.md); số nguồn còn ở `sheetSrc`.
+    note: `Không đạt theo tờ hãng: ${b.why} (tờ ${b.src.supplierId}). Đầu phát NCC chào giữ nguyên; bản thay đầu phát đạt là cấu hình ghép.`,
     ...(x ? { altSheetWas: structuredClone(x) } : {}) };
   if (x) c.checks[i] = check; else c.checks = [...(c.checks || []), check];
   return c;
@@ -6243,7 +6478,9 @@ export function makerAltChecks(c, reqs = [], need = null, { sourcesDir } = {}) {
   // Above the column's 40 °C / 1 000 m: the maker's derating from its saved sources (makerDerate, B2); none → unclear.
   const d = hot ? makerDerate({ supplierId: p.src?.supplierId, n: p.src?.n, model: p.model }, need.site, sourcesDir) : null;
   const eff = d?.f ? p.kva * d.f : null;
-  if (o && p.kva && (hot || !lim || p.kva >= lim - 0.5)) {
+  // A requirement in kW only ("≥ 200 kW") has no kVA to compare: not met by default (Codex R256), it stays the agent's.
+  const kwOnly = !lim && r && /\d\s*kWe?\b/i.test(reqTxt(r));
+  if (o && p.kva && !kwOnly && (hot || !lim || p.kva >= lim - 0.5)) {
     // The sheet's kVA row (with the model's own line before it when the sheet writes the model on a line of its own).
     const L = p.src.lines || [], k = L.map((l) => /\bkVA\b/.test(l)).lastIndexOf(true), from = k > 0 && !/\bkVA\b/.test(L[k - 1]) && /^\|?\s*(TAL|LSA)\b/i.test(L[k - 1]) ? k - 1 : k;
     const at = hot ? `HSMT có điều kiện hiện trường (${[need.site.temp > 40 && `${need.site.temp} °C`, need.site.alt > 1000 && `${fmt(need.site.alt)} m`].filter(Boolean).join(", ")}) vượt 40 °C / 1 000 m của cột này` : "";
@@ -6270,7 +6507,7 @@ export function makerAltChecks(c, reqs = [], need = null, { sourcesDir } = {}) {
     const o = own(q), k = CAT.keyOf(reqTxt(q));
     if (!o || !k) continue;
     // Khoa 20/11/2026: "cho đạt khi có 'hoặc tương đương'".
-    const same = k.includes(CAT.keyOf(p.model)), eq = /t[ưu]ơng\s*đ[ưu]ơng|equivalent/i.test(reqTxt(q));
+    const same = modelNamed(reqTxt(q), p.model), eq = /t[ưu]ơng\s*đ[ưu]ơng|equivalent/i.test(reqTxt(q));
     const why = `đầu phát chọn theo datasheet hãng là ${p.model} (cùng hãng ${p.make}, ${fmt(p.kva)} kVA ${p.rating || ""}, đạt mức kVA HSMT)`;
     putCheck(c, o.x, { ...base(q), offered: `${p.model} (${p.make}, chọn theo datasheet hãng, NCC chưa chào)`, status: same || eq ? "met" : "unclear",
       note: same ? "Code ghi: đúng model HSMT nêu, có trong datasheet hãng."
@@ -6322,7 +6559,7 @@ const hsmtKw = (reqs, rating) => {
   const n = r ? [...flat(`${r.requirement || ""}`).matchAll(/(\d+(?:[.,]\d+)?)\s*kWe?\b/gi)].map((m) => Number(m[1].replace(",", "."))) : [];
   return n.length ? Math.max(...n) : null;
 };
-export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKva = [], altRatings = [], reqs = [] }) {
+export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKva = [], altRatings = [], reqs = [], phase = null }) {
   const out = {}, asks = [], warnings = [];
   // 1. Power balance (2026-11-10, PR 3): the engine's kWm at a rating × the alternator's efficiency against the set's kWe at
   // that rating (its row) and the HSMT's. Every figure is a RANGE of what the sources give: the stored datasheets lost
@@ -6331,7 +6568,7 @@ export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKv
   // not concluded. The engine's kWm: kwmOf (the row states its frequency; a maker's figure or two agreeing sources; never
   // an assembler's "Prime power / Speed" that is the set's own kWe). Efficiency: the alternator model's "Efficiency"
   // lines (not "Mechanical Efficiency"), 80–99.9%, sources whose ranges do not overlap are not used.
-  const kw = kwmOf(row, engFacts), lab = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: kw && !kw.conflict ? kw.rating : "prime", reqs }), eff = lab?.eff || effRange(altFacts);
+  const kw = kwmOf(row, engFacts), lab = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: kw && !kw.conflict ? kw.rating : "prime", reqs, phase: phase === 1 ? 1 : 3 }), eff = lab?.eff || effRange(altFacts);
   const miss = [!kw ? "công suất động cơ có ghi mức prime / standby ở tần số mà dòng tổ máy ghi" : kw.conflict && `công suất động cơ (các nguồn lệch > 3%: ${kw.conflict.join(" / ")} kW)`,
     !eff ? "hiệu suất đầu phát theo model" : eff.conflict && `hiệu suất đầu phát (các nguồn không trùng khoảng: ${eff.conflict.join(" / ")})`].filter(Boolean);
   if (!miss.length) {
@@ -6356,9 +6593,9 @@ export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKv
   const setKva = row?.power?.prime?.kVA ?? row?.power?.rated?.kVA ?? null;
   // With the columns read from the sheet (altColumns, PR 5): the kVA of the continuous duty at the row's frequency and the
   // HSMT's voltage. Still a question, never a warning (điều phối 2026-11-10).
-  const labP = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: "prime", reqs });
+  const labP = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: "prime", reqs, phase: phase === 1 ? 1 : 3 });
   if (labP?.kVA && setKva) {
-    out.altKva = { min: labP.kVA.min, max: labP.kVA.max, need: setKva, status: labP.kVA.max < setKva - 0.5 ? "below" : "any", labeled: labP.label, src: labP.src };
+    out.altKva = { min: labP.kVA.min, max: labP.kVA.max, need: setKva, status: labP.kVA.max < setKva - 0.5 ? "below" : "any", labeled: labP.label, src: labP.src, srcs: labP.srcs.kVA };
     if (out.altKva.status === "below") asks.push({ part: "alternator", item: "Công suất định mức đầu phát", requirement: `≥ ${fmt(setKva)} kVA (prime của tổ máy)`, kind: "model", status: "unclear",
       ask: `Xác nhận kVA định mức đầu phát ở cấp nhiệt chào (datasheet ghi ${labP.label}: lớn nhất ${fmt(labP.kVA.max)} kVA)` });
   }
@@ -6543,7 +6780,11 @@ const STD_ITEMS = [
     : /(^|[^\d])1\s*pha|m[ộo]t\s*pha|single\s*-?\s*phase/i.test(t) ? { want: "1 pha", re: /(^|[^\d])1\s*-?\s*ph(ase)?\b|single\s*-?\s*phase|单相/i } : null)],
   ["pf", /h[ệe]\s*s[ốo]\s*c[ôo]ng\s*su[ấa]t|cos\s*φ|cos\s*phi|cos\s*ϕ|power\s*factor|\bPF\b/i, (t) => (/0[.,]8\b/.test(t) ? { want: "cosφ 0,8", re: /\bPF\s*=?\s*0[.,]8\b|cos\s*[φϕ]?\s*=?\s*0[.,]8\b|0[.,]8\s*PF|power\s*factor\s*:?\s*0[.,]8|功率因数\s*0[.,]8/i } : null)],
   // The HSMT's figures in any order on one line that names volts ("230/400V" asked, "400/230V" in the header).
-  ["voltage", /đi[ệe]n\s*[áa]p|voltage/i, (t) => { const u = [...new Set((t.match(/(?<!\d)(400|380|415|230|220|240)(?!\d)/g) || []))]; return u.length ? { want: `${u.join("/")} V`, all: [...u.map((x) => new RegExp(`(?<!\\d)${x}(?!\\d)`)), /\d\s*V\b/i] } : null; }],
+  ["voltage", /đi[ệe]n\s*[áa]p|voltage/i, (t) => { const u = [...new Set((t.match(/(?<!\d)(400|380|415|230|220|240)(?!\d)/g) || []))];
+    // A volt figure outside these ("400/690 V") is asked too: the code does not compare then (Codex R258).
+    const volts = (t.match(/\d{3,5}(?:\s*\/\s*\d{3,5})*\s*V\b/gi) || []).flatMap((x) => x.match(/\d{3,5}/g));
+    if (volts.some((x) => !/^(400|380|415|230|220|240)$/.test(x))) return null;
+    return u.length ? { want: `${u.join("/")} V`, all: [...u.map((x) => new RegExp(`(?<!\\d)${x}(?!\\d)`)), /\d\s*V\b/i] } : null; }],
 ];
 const STD_SKIP = /qu[áa]\s*t[ảa]i|bi[ếe]n\s*thi[êe]n|sai\s*s[ốo]|[ổo]n\s*[đd][ịi]nh|đi[ềe]u\s*ch[ỉi]nh|kh[ởo]i\s*[đd][ộo]ng|[ắa]c\s*quy|\bDC\b|k[íi]ch\s*t[ừu]|đ[ộo]ng\s*c[ơo]|engine|đ[ộo]\s*m[éeè]o|THD/i;
 const STD_CODE = { freq: "frequency", phase: "phases", pf: "power_factor", voltage: "voltage" };
@@ -6587,6 +6828,8 @@ export function fuelChecks(c, reqs, row, engFacts = []) {
     const m = `${r.requirement || ""} ${r.quote || ""}`.match(/(?:≤|<=|<|t[ốo]i\s*đa|kh[ôo]ng\s*(?:l[ớo]n|v[ưư][ợo]t|qu[áa])(?:\s*h[ơo]n)?)\s*:?\s*(\d{1,3}(?:[.,]\d+)?)\s*(?:l[íi]t|l|L)\s*\/\s*(?:gi[ờo]|h)(?![a-z])/i);
     if (!m) continue;
     const max = Number(m[1].replace(",", "."));
+    // "< 75 L/h" is strict: 75 does not meet it (Codex R259).
+    const lt = /^<(?!=)/.test(m[0].trim()), under = (x) => (lt ? x < max - 1e-9 : x <= max + 1e-9);
     let s = (row?.specs || []).find((x) => x.key === key && LH_UNIT.test(`${x.label} ${x.value} ${x.unitCell || ""}`));
     let v = s ? fuelAt(s, FUEL_LOAD[key]) : null, skip = null;
     // GENBID_SPEC_NORM=1: the first figure of the key in L/h at the HSMT's load (normFig); a figure the old reading would
@@ -6600,7 +6843,7 @@ export function fuelChecks(c, reqs, row, engFacts = []) {
       if (sh) {
         const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
         if (x && (x.status === "met" || x.status === "not_met") && !x.unverified) continue;
-        const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${sh.v} L/h (${sh.f.label})`, sourceQuote: sh.f.line, factSrc: { supplierId: sh.f.supplierId, n: sh.f.n, line: sh.f.line }, part: "genset", level: r.level || "core", status: sh.v <= max + 1e-9 ? "met" : "not_met", byCode: true, rule: "to-hang-tieu-hao",
+        const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${sh.v} L/h (${sh.f.label})`, sourceQuote: sh.f.line, factSrc: { supplierId: sh.f.supplierId, n: sh.f.n, line: sh.f.line }, part: "genset", level: r.level || "core", status: under(sh.v) ? "met" : "not_met", byCode: true, rule: "to-hang-tieu-hao",
           // Khoa 21/11/2026: a figure of the engine maker stays met at the limit; the check says it is the engine's, and its tolerance when the sheet writes one.
           note: `Số của động cơ theo tờ hãng${fuelTolOf(sh.f) ? `, dung sai ±${fuelTolOf(sh.f)} %` : ""}. Code so ${sh.v} L/h trên tờ hãng động cơ ${c.engine?.model || ""} (${sh.f.supplierId} [${sh.f.n}], ${sh.f.label}) với mức HSMT ≤ ${max} L/h; dòng tổ máy không ghi số so được.` };
         if (x) { delete x.unverified; delete x.hint; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
@@ -6618,7 +6861,7 @@ export function fuelChecks(c, reqs, row, engFacts = []) {
     if (v == null) continue;
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (x && (x.status === "met" || x.status === "not_met") && !x.unverified) continue;
-    const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${s.value}${s.unitCell ? ` ${s.unitCell}` : ""} (${s.label})`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: v <= max + 1e-9 ? "met" : "not_met", byCode: true,
+    const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${s.value}${s.unitCell ? ` ${s.unitCell}` : ""} (${s.label})`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: under(v) ? "met" : "not_met", byCode: true,
       note: `Code so ${v} L/h của dòng tổ máy với mức HSMT ≤ ${max} L/h.` };
     if (x) { delete x.unverified; delete x.hint; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
   }
@@ -6699,11 +6942,25 @@ export function powerChecks(c, reqs, row) {
   for (const r of reqs) {
     const rating = r.code === "power_prime" ? "prime" : r.code === "power_standby" ? "standby" : null;
     if (!rating || r.part !== "genset" || r.byCode) continue;
-    const t = r.requirement || "", o = openCheck(c, r), p = o && ratedRowPower(row, rating);
+    const t = r.requirement || "";
+    let o = openCheck(c, r);
+    // Codex R228: an agent's "met" whose row column (by the header) is below the HSMT's figure is lowered to not met; a
+    // requirement with a tolerance ("± 1%", "sai số") keeps the agent's word.
+    const agentMet = !o && (c.checks || []).find((y) => norm(y.item) === norm(r.item) && y.status === "met" && !y.byCode && !y.conflict && !y.version && !y.parts?.length);
+    if (agentMet) o = { x: agentMet };
+    const p = o && ratedRowPower(row, rating);
     if (!p || CEIL.test(t)) continue;
     const kva = oneFig(t, KVA_RE), kw = oneFig(t, KW_RE);
     if (kva == null && kw == null) continue;
-    if ((kva != null && p.kVA < kva) || (kw != null && p.kW < kw)) continue;
+    // "> 100 kVA" is strict: 100 does not meet it (Codex R260).
+    const gt = />(?!=)/.test(t) && !/≥|>=/.test(t), lt = (v, w) => (gt ? v <= w : v < w);
+    const below = (kva != null && lt(p.kVA, kva)) || (kw != null && lt(p.kW, kw));
+    if (below && agentMet && !/±|\+\/-|sai\s*s[ốo]|dung\s*sai/i.test(`${t} ${r.quote || ""}`)) {
+      putCheck(c, o.x, { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW (cột ${rating === "prime" ? "Prime" : "Standby"} của dòng tổ máy)`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: "not_met", byCode: true, rule: "cong-suat-dong",
+        note: `Code đọc cột ${rating === "prime" ? "Prime" : "Standby"} theo tiêu đề bảng (${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW): dưới mức HSMT${kva != null ? ` ${figVi(kva)} kVA` : ""}${kw != null ? ` ${figVi(kw)} kW` : ""}.` });
+      continue;
+    }
+    if (below || agentMet) continue;
     putCheck(c, o.x, { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW (cột ${rating === "prime" ? "Prime" : "Standby"} của dòng tổ máy)`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: "met", byCode: true,
       note: `Code đọc cột ${rating === "prime" ? "Prime" : "Standby"} theo tiêu đề bảng (${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW) và so với mức HSMT${kva != null ? ` ${figVi(kva)} kVA` : ""}${kw != null ? ` ${figVi(kw)} kW` : ""}.` });
   }
@@ -6744,6 +7001,10 @@ export function currentChecks(c, reqs, row) {
   if (amps == null || us.length !== 1) return c;
   const rating = /standby|d[ựu]\s*ph[òo]ng/i.test(t) ? "standby" : "prime", p = ratedRowPower(row, rating);
   if (!p) return c;
+  // The row's kVA is at the row's own voltage: a row / header / title writing only line voltages more than 10 % from
+  // the HSMT's (480 V against 400 V) is not that rating (Codex R261); 400 V against 380 V stays as before.
+  const rowVs = vOf([row.line, ...(row.header || []), row.title || ""].join(" "));
+  if (rowVs.length && !rowVs.some((v) => Math.abs(v - us[0]) <= us[0] * 0.1)) return c;
   const conv = { formula: "current_3ph", inputs: [{ name: "S_kVA", value: p.kVA, from: "source" }, { name: "U_V", value: us[0], from: "hsmt" }] }, v = CONV.compute(conv).value;
   if (!Number.isFinite(v) || v < amps) return c;
   const f = CONV.FORMULAS.current_3ph;
@@ -7036,9 +7297,10 @@ export function sheetChecks(c, reqs = [], { sheet = null, facts = [], named = nu
       if (!fs.length || got.some((g) => !g.length) || got.flat().some((v) => v > y)) continue;
       put(r, o, fs[0], `${fs[0].value} ${fs[0].unit}`.trim() + ` (${fs[0].label})`, "alternator");
     } else if (r.code === "alt_power") {
-      const o = openCheck(c, r), m = req.match(/(\d+(?:[.,]\d+)?)\s*kVA/i);
+      // "≥ 1.500 kVA" / "1,500 kVA" is one thousand five hundred (Codex R262), as numOf reads it.
+      const o = openCheck(c, r), m = req.match(/(\d{1,3}(?:[.,]\d{3})+|\d+(?:[.,]\d+)?)\s*kVA/i);
       if (!o || !m || ceilOf(r.requirement || "")) continue;
-      const lim = Number(m[1].replace(",", ".")), sb = /d[ựu]\s*ph[òo]ng|standby|t[ốo]i\s*đa/i.test(r.requirement || "");
+      const lim = numOf(m[1]), sb = /d[ựu]\s*ph[òo]ng|standby|t[ốo]i\s*đa/i.test(r.requirement || "");
       const fs = facts.filter((f) => f.key === "altKva" && (sb ? /standby|d[ựu]\s*ph[òo]ng/i.test(f.label) : /prime|continuous|li[êe]n\s*t[ụu]c/i.test(f.label)));
       const v = fs.map((f) => numbersIn(f.value)[0]).filter((x) => x != null);
       if (!v.length || v.length !== fs.length || new Set(v).size !== 1 || v[0] < lim) continue;
@@ -7670,9 +7932,11 @@ function wholeNotes(result, reqs) {
   const web = list.filter((c) => !madeUp(c) && isWebCfg(c)).length;
   const lack = list.filter((c) => !wholeSupplier(c) && !madeUp(c) && !isWebCfg(c)).length;
   const clean = whole.some((c) => { const s = scoreOf(c, reqs); return s[0] + s[1] === 0; });
+  const madeN = list.length - whole.length - lack - web;
+  // Soát #1391 N1: "xem cấu hình ghép" chỉ khi danh sách CÓ cấu hình ghép (cấu hình internet / thiếu bộ phận không phải ghép).
   result.notes = [...(result.notes || []).filter((n) => !WHOLE_NOTE.test(n) && !NO_WHOLE_NOTE.test(n)),
-    `Danh sách ${list.length} cấu hình: ${whole.length} NCC chào trọn bộ, ${list.length - whole.length - lack - web} cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)${web ? `, ${web} cấu hình tìm trên internet` : ""}${lack ? `, ${lack} cấu hình thiếu đầu phát / bộ điều khiển` : ""}.`,
-    ...(clean ? [] : [`Không có model NCC nào đạt mọi yêu cầu bắt buộc: ${whole.length ? "mọi cấu hình NCC chào trọn bộ đều có điểm không đạt" : "không có cấu hình NCC chào trọn bộ nào"}${list.length > whole.length ? "; xem cấu hình ghép" : ""}.`])];
+    `Danh sách ${list.length} cấu hình: ${whole.length} NCC chào trọn bộ, ${madeN} cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)${web ? `, ${web} cấu hình tìm trên internet` : ""}${lack ? `, ${lack} cấu hình thiếu đầu phát / bộ điều khiển` : ""}.`,
+    ...(clean ? [] : [`Không có model NCC nào đạt mọi yêu cầu bắt buộc: ${whole.length ? "mọi cấu hình NCC chào trọn bộ đều có điểm không đạt" : "không có cấu hình NCC chào trọn bộ nào"}${madeN > 0 ? "; xem cấu hình ghép" : ""}.`])];
 }
 
 // ---------- add internet finds to the catalog ----------
@@ -7704,13 +7968,15 @@ export function sameSupplier(e, existing) {
   return hits.length === 1 ? hits[0] : null;
 }
 export function catalogRecords(entries, { existing, readWeb, today, keepSeller = false }) {
-  const out = [];
+  const out = [], prior = new Map();
   for (const e of Array.isArray(entries) ? entries : []) {
     const asked = String(e?.id || "");
     if (!/^[a-z0-9-]+$/.test(asked)) { out.push({ id: asked, error: "id không hợp lệ" }); continue; }
     // `from`: the id the agent wrote, when the entry went into the record it duplicates (result.json still names it).
     const same = existing.has(asked) ? null : sameSupplier(e, existing), id = same ? same.id : asked, from = same ? { from: asked } : {};
-    const old = existing.get(id) || null, files = {}, nmap = new Map(), sources = [], skippedSources = [], gone = new Set();
+    // R263: hai mục cùng một NCC trong một lượt: mục sau xây tiếp trên bản ghi mục trước vừa dựng (số nguồn, tệp, bảng nối tiếp),
+    // không dùng lại bản ghi ban đầu (cấp trùng số nguồn, đè tệp và bản ghi của mục trước).
+    const old = prior.get(id) || existing.get(id) || null, files = {}, nmap = new Map(), sources = [], skippedSources = [], gone = new Set();
     const self = old || { id, role: e.role, website: e.website || null, names: namesOf(e.names), sources: [] };
     const pool = [...existing.values(), ...(old ? [] : [self])];
     // 2001–2999: pages of internet finds; 3001–3999 belong to controllers.mjs --crawl.
@@ -7745,7 +8011,8 @@ export function catalogRecords(entries, { existing, readWeb, today, keepSeller =
         founded: null, relatedIds: [], strengths: fil(e.strengths, keepRef).map((x) => ({ ...x, src: re(x.src) })), productLines: lines,
         certifications: fil(e.certifications, keepRef).map((x) => ({ ...x, src: re(x.src) })), exportMarkets: [], missing: e.missing || [],
         sources, confidence: e.confidence, checkedAt: today, checkedBy: "config-bot", specTables: tables, ...(ctrls.length ? { controllers: ctrls } : {}), id };
-    out.push({ id, ...from, rec, files, nmap, isNew: !old, tables: tables.length, ...(skippedSources.length ? { skippedSources, droppedParts } : {}) });
+    prior.set(id, rec);
+    out.push({ id, ...from, rec, files, nmap, isNew: !existing.get(id), tables: tables.length, ...(skippedSources.length ? { skippedSources, droppedParts } : {}) });
   }
   return out;
 }
@@ -7798,7 +8065,9 @@ export async function addToCatalog(dir, key, suppliers, opts = {}) {
         continue;
       }
       fs.writeFileSync(recFile, JSON.stringify(x.rec, null, 2) + "\n", "utf8");
-      records.push(x.rec);
+      // R263: hai mục cùng NCC: bản sau đã gồm bản trước, chỉ đăng bản sau.
+      const dup = records.findIndex((r) => r.id === x.id);
+      if (dup >= 0) records[dup] = x.rec; else records.push(x.rec);
       added.push({ supplierId: x.id, ...(x.from ? { from: x.from } : {}), name: x.rec.names?.en || x.rec.names?.zh || x.id, isNew: x.isNew, tables: x.tables, nmap: Object.fromEntries(x.nmap), ...(x.skippedSources ? { skippedSources: x.skippedSources, droppedParts: x.droppedParts } : {}) });
     }
     // GENBID_CATALOG_DRY=1: check only, nothing is posted or pushed.
@@ -7847,15 +8116,35 @@ export function agentInput(dir, task = "", { scripts = true } = {}) {
 // internet finds join the catalog one size after another (each its own branch), then each is checked like a tender
 // of one size. configmatch/<key> then holds result.sizes = [{ cap, kva, qty, label, quote, result | error }], each
 // result as for one size; origin, originAuto and extra are the run's.
+// R272: yêu cầu configreq hiện trên web mới hơn yêu cầu lượt này đang trả lời (gửi trong lúc chạy)? Khi đó không ghi đè nó.
+export const requestNewer = (cur, req) => !!(cur?.requestedAt && req?.requestedAt && String(cur.requestedAt) > String(req.requestedAt));
+// R266: chạy fn cho mọi phần tử, CHỜ tất cả xong (kể cả lỗi) → [{ ok: true, value } | { ok: false, error }] theo thứ tự.
+export const settleAll = async (items, fn) => (await Promise.allSettled(items.map((x, i) => fn(x, i)))).map((s) => (s.status === "fulfilled" ? { ok: true, value: s.value } : { ok: false, error: s.reason }));
+// R267: lượt agent của một cỡ đã xong: dừng giữa chừng (timeout, bị kill, kết thúc lỗi) mà có kết quả cũ thì giữ kết quả cũ (ghi chú) — xét
+// TRƯỚC khi đòi result.json (lượt bị dừng thường không có tệp). → { kept, stopped } | { error } | {} (đọc result.json như thường).
+export function runOutcome(dir, r, prevResult, now = new Date()) {
+  const stopped = RG.stoppedNote(RG.readTrace(r.stdout || "").end, r.error?.message || "");
+  if (stopped && prevResult?.configs) {
+    const kept = JSON.parse(JSON.stringify(prevResult));
+    kept.notes = [...(kept.notes || []).filter((n) => !/^Lượt Gợi ý lại lúc .* bị dừng giữa chừng/.test(n)), `Lượt Gợi ý lại lúc ${now.toISOString().slice(0, 16).replace("T", " ")} UTC bị dừng giữa chừng (${stopped}); đang hiển thị kết quả lần trước — bấm Gợi ý lại.`];
+    return { kept, stopped };
+  }
+  if (!fs.existsSync(path.join(dir, "result.json"))) return { error: `Agent không trả kết quả${r.error ? `: ${r.error.message}` : r.status ? ` (mã ${r.status})` : ""}.` };
+  return {};
+}
 async function answer(req, suppliers) {
   const key = req.key, base = path.join(os.tmpdir(), "genbid-config", key);
   fs.rmSync(base, { recursive: true, force: true });
   let posted = null;
   // configreq keeps the request's own fields and gets doneAt (+ error); configmatch carries the verified result.
-  const done = ({ result, error }) => {
+  const done = async ({ result, error }) => {
     const at = new Date().toISOString();
     const reqData = { notifyNo: req.notifyNo || key, bidName: req.bidName, origin: req.origin, extra: req.extra, requestedAt: req.requestedAt, by: req.by, from: req.from, auto: req.auto, basis: req.basis, doneAt: at, error: error || "" };
-    return post([...(result ? [{ coll: "configmatch", id: key, data: { at, result } }] : []), { coll: "configreq", id: key, data: JSON.parse(JSON.stringify(reqData)) }]);
+    // R272: đọc lại configreq trước khi ghi: yêu cầu mới hơn (gửi trong lúc chạy) không bị đè bằng requestedAt cũ + doneAt.
+    const cur = await doc("configreq", key).catch(() => null);
+    const keepReq = requestNewer(cur, req);
+    const rows = [...(result ? [{ coll: "configmatch", id: key, data: { at, result } }] : []), ...(keepReq ? [] : [{ coll: "configreq", id: key, data: JSON.parse(JSON.stringify(reqData)) }])];
+    return rows.length ? post(rows) : null;
   };
   try {
     // A request Sync sent on the name alone (2026-11-06 audit: IB2600599817 buys fuel for generators and still got a
@@ -7875,7 +8164,8 @@ async function answer(req, suppliers) {
     const stdRun = await stdRunOf(suppliers);
     // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định bật, "0" tắt → null): cũng MỘT quyết định cho cả gói.
     const ctlRun = await ctlRunOf(suppliers);
-    const runs = await Promise.all(sizes.map(async (size, i) => {
+    // R266: chờ MỌI cỡ chạy xong (allSettled) rồi mới xử lý / dọn `base`: một cỡ lỗi ở prep không được làm `finally` xoá thư mục khi cỡ khác còn chạy.
+    const runs = await settleAll(sizes, async (size, i) => {
       const dir = size ? path.join(base, String(i + 1)) : base, tag = size ? `${key}-${i + 1}` : key;
       // Gợi ý lại reuses the requirements read last time for the same size (prep, requirements.json).
       const prevResult = size ? prev?.sizes?.find((x) => sameSize(x, size))?.result : prev?.sizes ? null : prev;
@@ -7884,22 +8174,26 @@ async function answer(req, suppliers) {
       fs.writeFileSync(path.join(os.tmpdir(), `genbid-config-${tag}.log`), `${r.stdout || ""}
 ${r.stderr || ""}`, "utf8");
       return { dir, info, r, size, i, prevResult };
-    }));
+    });
     let all = suppliers, hist = null, investor = null;
-    const outs = [];
-    for (const { dir, info, r, size, i, prevResult } of runs) {
+    const outs = [], prunes = [];
+    for (const [si, run] of runs.entries()) {
+      if (!run.ok) {
+        // Cỡ lỗi từ prep / agent: chỉ cỡ đó báo lỗi, các cỡ khác vẫn có kết quả; gói một cỡ thì lỗi cả gói như trước.
+        if (!sizes[si]) throw run.error;
+        outs.push({ size: sizes[si], error: run.error?.message || String(run.error) });
+        continue;
+      }
+      const { dir, info, r, size, i, prevResult } = run.value;
       try {
-        if (!fs.existsSync(path.join(dir, "result.json"))) throw new Error(`Agent không trả kết quả${r.error ? `: ${r.error.message}` : r.status ? ` (mã ${r.status})` : ""}.`);
-        // A run stopped half-way (timeout, killed, an error end) may have left a result.json half written: it is not
-        // taken as a full answer. The last result of this size stays, with a note; none → the half result, with the note.
-        const stopped = RG.stoppedNote(RG.readTrace(r.stdout || "").end, r.error?.message || "");
-        if (stopped && prevResult?.configs) {
-          const kept = JSON.parse(JSON.stringify(prevResult));
-          kept.notes = [...(kept.notes || []).filter((n) => !/^Lượt Gợi ý lại lúc .* bị dừng giữa chừng/.test(n)), `Lượt Gợi ý lại lúc ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC bị dừng giữa chừng (${stopped}); đang hiển thị kết quả lần trước — bấm Gợi ý lại.`];
-          console.log(`${key}${size ? ` máy ${size.label}` : ""}: lượt agent bị dừng giữa chừng (${stopped}) — giữ kết quả lần trước`);
-          outs.push({ size, result: kept, problems: [] });
+        // R267: xét "dừng giữa chừng" TRƯỚC khi đòi result.json (lượt bị dừng thường không có tệp: kết quả cũ của cỡ này phải được giữ).
+        const early = runOutcome(dir, r, prevResult);
+        if (early.kept) {
+          console.log(`${key}${size ? ` máy ${size.label}` : ""}: lượt agent bị dừng giữa chừng (${early.stopped}) — giữ kết quả lần trước`);
+          outs.push({ size, result: early.kept, problems: [] });
           continue;
         }
+        if (early.error) throw new Error(early.error);
         // Internet finds that pass verify.mjs join the catalog first, so the configuration's suppliers can point at them.
         const opts = size ? { branch: `catalog/${key.toLowerCase()}-${i + 1}`, title: `Danh mục: bổ sung từ Gợi ý cấu hình ${key} (máy ${size.label})` } : {};
         const { added, records } = await addToCatalog(dir, key, all, opts).catch((e) => ({ added: [{ error: `Chưa bổ sung được vào danh mục: ${e.message}` }], records: [] }));
@@ -7938,12 +8232,16 @@ ${r.stderr || ""}`, "utf8");
         try {
           const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
           const kept = keepFound(result, prevResult, { suppliers: all, origin: info.origin, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, readWeb: savedReader(), ctlStd,
-            reqHash: (result.requirements || []).some((x) => x.unverified) ? "" : info.reqHash });
+            // R273: băm của lượt này luôn truyền (kể cả khi có yêu cầu unverified): so với reqHash lần trước là so ĐÚNG chữ HSMT + Yêu cầu khác,
+            // không rơi về so tập mã yêu cầu (cùng tập mã mà HSMT đổi vẫn bị coi là cùng lần đọc). Lần trước không có băm thì so tập mã như cũ.
+            reqHash: info.reqHash });
           if (kept.configs || kept.suppliers || kept.web) console.log(`${key}${size ? ` máy ${size.label}` : ""}: giữ lại từ Tìm NCC ${kept.configs} cấu hình, ${kept.suppliers} nhà cung cấp; từ internet ${kept.web || 0} cấu hình`);
         } catch (e) { console.log(`${key}: chưa giữ lại được kết quả Tìm NCC trước (${e.message})`); }
         // The internet pages of the configurations chosen, for the next run to check a kept one against (savePages).
         try {
-          const sp = savePages(result, dir, { key, size, suppliers: all });
+          // R270: trang cũ chỉ xoá SAU khi kết quả mới đã đăng (prunes chạy sau `done`).
+          const sp = savePages(result, dir, { key, size, suppliers: all, deferPrune: true });
+          if (sp.prune) prunes.push(sp.prune);
           if (sp.saved || sp.catalog || sp.skipped.length) console.log(`${key}${size ? ` máy ${size.label}` : ""}: lưu trang internet ${sp.saved} tệp, ${sp.catalog} trang đã có trong danh mục${sp.skipped.length ? `; chưa lưu: ${sp.skipped.join("; ")}` : ""}`);
         } catch (e) { console.log(`${key}: chưa lưu được trang internet (${e.message})`); }
         // Won goods as a tie-break between configurations the checks rank alike. No history, no tie-break.
@@ -7974,6 +8272,7 @@ ${r.stderr || ""}`, "utf8");
     } else result = outs[0].result;
     await done({ result, error: "" });
     posted = result;
+    for (const p of prunes) { try { p(); } catch {} }
     console.log(`${key}: ${outs.map((o) => `${o.size ? `máy ${o.size.label}: ` : ""}${o.result ? `${o.result.configs.length} cấu hình${o.problems.length ? `, ${o.problems.length} điểm chưa khớp nguồn` : ""}` : `lỗi ${o.error}`}`).join("; ")}`);
   } catch (e) {
     await done({ error: e.message || String(e) }).catch(() => {});
@@ -8478,6 +8777,9 @@ export const WEB_KEEP = 2, WEB_PAGES = 12, WEB_MAX_BYTES = 2 * 1024 * 1024;
 const CONFIG_WEB = process.env.GENBID_CONFIG_WEB || path.join(path.dirname(TOKEN_FILE), "genbid-work", "config-web");
 const isWebCfg = (c) => PARTS.some((p) => c?.[p]?.src?.kind === "internet");
 const urlKey = (u) => String(u || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "").toLowerCase();
+// R269: khoá TÊN TỆP trang lưu: chỉ host hạ chữ thường (đường dẫn phân biệt hoa thường: /ModelA.pdf ≠ /modela.pdf). `urlKey` (hạ cả
+// đường dẫn) chỉ còn để khớp URL với nguồn của NCC (lỏng như cũ). Tệp đã lưu đọc theo `src.saved` nên tên cũ vẫn đọc được.
+export const fileUrlKey = (u) => String(u || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "").replace(/^[^/?#]*/, (h) => h.toLowerCase());
 const pageUrl = (txt) => ((txt || "").split("\n", 1)[0] || "").replace(/^URL:\s*/, "").trim();
 // The supplier record's source of this URL with its page saved in the repo. One URL may be saved twice, read apart
 // differently (Rehlko d440-0525.pdf: n 2003 and 2008): the one holding `quote` first.
@@ -8531,7 +8833,9 @@ export function restoreWeb(current, older, { suppliers = [], hsmtText = "", root
 export const sizeTag = (size) => (size ? `${size.kva ?? size.cap?.value}${size.kva != null ? "kVA" : size.cap?.unit || ""}`.replace(/[^\w.-]/g, "") : "all");
 // Keeps the pages of the configurations in `result` (src.saved), webRank on each configuration the agent took from the
 // internet, and removes the pages of that size no configuration points at any more. Returns { catalog, saved, skipped }.
-export function savePages(result, dir, { key, size = null, suppliers = [], root = CONFIG_WEB, sourcesDir = path.join(ROOT, "sources") } = {}) {
+// R270: `deferPrune: true` thì KHÔNG xoá trang cũ ngay; trả `out.prune()` để gọi sau khi kết quả mới đã đăng thành công
+// (đăng lỗi thì kết quả cũ trên web vẫn đọc được trang của nó).
+export function savePages(result, dir, { key, size = null, suppliers = [], root = CONFIG_WEB, sourcesDir = path.join(ROOT, "sources"), deferPrune = false } = {}) {
   const out = { catalog: 0, saved: 0, skipped: [] }, rel = `${String(key).replace(/[^\w-]/g, "")}/${sizeTag(size)}`, folder = path.join(root, rel), used = new Set();
   for (const c of result.configs || []) {
     if (isWebCfg(c) && c.webRank == null) c.webRank = c.rank;
@@ -8547,14 +8851,15 @@ export function savePages(result, dir, { key, size = null, suppliers = [], root 
       if (cat && (holds || !txt)) { src.saved = cat; out.catalog++; continue; }
       if (!txt) { out.skipped.push(`${part} ${c[part].model}: không có trang`); continue; }
       if (Buffer.byteLength(txt) > WEB_MAX_BYTES) { out.skipped.push(`${part} ${c[part].model}: trang quá lớn`); continue; }
-      const name = `${createHash("sha1").update(urlKey(url) || txt).digest("hex").slice(0, 12)}.txt`;
+      const name = `${createHash("sha1").update(fileUrlKey(url) || txt).digest("hex").slice(0, 12)}.txt`;
       if (!used.has(name) && used.size >= WEB_PAGES) { out.skipped.push(`${part} ${c[part].model}: quá ${WEB_PAGES} trang`); continue; }
       fs.mkdirSync(folder, { recursive: true });
       if (!used.has(name)) { fs.writeFileSync(path.join(folder, name), txt, "utf8"); out.saved++; }
       used.add(name); src.saved = `${rel}/${name}`;
     }
   }
-  if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder)) if (!used.has(f)) fs.rmSync(path.join(folder, f), { force: true });
+  const prune = () => { if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder)) if (!used.has(f)) fs.rmSync(path.join(folder, f), { force: true }); };
+  if (deferPrune) out.prune = prune; else prune();
   return out;
 }
 const mergeText = (m) => (!m ? "chưa có cấu hình gợi ý để bổ sung (bấm Gợi ý)" : !m.joined.length && !m.created.length ? "không có dòng bảng nào đúng công suất và xuất xứ để bổ sung vào cấu hình" : [m.joined.length && `bổ sung ${m.joined.map((j) => `${j.supplierId} vào cấu hình #${j.rank}${j.label ? ` máy ${j.label}` : ""}`).join(", ")}`, m.created.length && `thêm ${m.created.length} cấu hình mới${m.checked?.checked ? ` (đã đối chiếu HSMT ${m.checked.checked} cấu hình)` : " (chưa đối chiếu đủ HSMT)"}, mỗi cấu hình chỉ có nhà cung cấp vừa tìm được (${m.created.map((c) => c.supplierId).join(", ")})`].filter(Boolean).join("; "));
