@@ -4617,7 +4617,7 @@ const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n
 // suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker")) return "composed";
+  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill)) return "composed";
   if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
   return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
 }
@@ -4635,10 +4635,21 @@ function cfgDevHtml(c) {
   const items = [...new Set((c.checks || []).filter((x) => x.status === "not_met").map((x) => x.item || x.requirement || "").filter(Boolean))];
   return items.length ? h`<div class="small cfgblk cfgdev"><b>Lệch HSMT:</b> ${items.join("; ")}</div>` : "";
 }
+// PR 3d (cờ GENBID_COMPOSED): đầu phát ghép cho dòng NCC không ghi đầu phát (`alternator.altFill` = { kind: "maker" | "catalog", supplierId, n, sheet }).
+// Nhãn đúng chữ ALT_FILL_LABEL của config-bot.mjs (web không import); nguồn, số kVA ở cột tờ (số IN), số sau suy giảm nếu có (sheet.derated / derate).
+const ALT_FILL_LABEL = "Đầu phát ghép, NCC chưa ghi trên dòng chào";
+const cfgKva = (v) => String(Math.round(Number(v) * 10) / 10).replace(".", ",");
+function cfgAltFillHtml(f) {
+  const nm = (id) => supName(state.supplier?.[id]) || id, sh = f.sheet || {};
+  const src = f.kind === "maker" ? `datasheet hãng ${nm(f.supplierId)} [${f.n}]` : `NCC ${nm(f.supplierId)} chào [${f.n}]`;
+  const sheet = sh.kva != null ? `${f.kind === "maker" ? "" : `; tờ hãng ${nm(sh.supplierId)} [${sh.n}]: `}${cfgKva(sh.kva)} kVA${sh.label ? ` ở cột ${sh.label}` : ""}${sh.derated != null ? `, ${cfgKva(sh.derated)} kVA sau suy giảm${sh.derate != null ? ` (hệ số ${sh.derate})` : ""}` : ""}` : "";
+  return h`<span class="chip warn cfgaltfill" title="${ALT_FILL_LABEL}">${ALT_FILL_LABEL}</span><span class="small muted cfgaltsrc"> ${src}${sheet}</span>`;
+}
 // Nhãn bộ phận (PR 3 / 3b, chỉ có ở lượt cờ bật): BĐK do NCC khác của lượt chào (`askBy`), đầu phát NCC chào mà tờ hãng chứng minh dưới
 // mức kVA (`sheetBelow`, check rule "dau-phat-to-hang").
 function cfgPartFlagsHtml(p, kind) {
   if (kind === "controller" && p.askBy?.supplierId) return h`<span class="chip warn cfgask" title="Bộ này do NCC khác của lượt chào (NCC đó không có dòng động cơ của cấu hình); NCC của cấu hình chưa chào: cần hỏi NCC cấp và lắp được không">NCC ${supName(state.supplier?.[p.askBy.supplierId]) || p.askBy.supplierId} chào, cần hỏi</span>`;
+  if (kind === "alternator" && p.altFill) return cfgAltFillHtml(p.altFill);
   if (kind === "alternator" && p.sheetBelow && !p.fromMaker) return h`<span class="chip bad cfgsheet" title="${p.sheetBelow.why || ""}">Không đạt theo tờ hãng</span>`;
   return "";
 }
