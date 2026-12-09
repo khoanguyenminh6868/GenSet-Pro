@@ -42,11 +42,12 @@ test("Tạo bản tiếng Anh chỉ giữ Chương V; Đối chiếu TLKT chỉ 
   assert.match(tl, /KT dòng 30/);
   assert.doesNotMatch(tl, /GIA dòng 1|III dòng 1:/, "Chương III chỉ còn Mục 3 kỹ thuật");
 });
-test("một chương có hai bản (tệp .docx và E-HSMT đầy đủ): giữ bản dài hơn", () => {
-  const t = ["--- Tệp: ngan.docx ---", "Chương V. Yêu cầu kỹ thuật", body("NGAN", 40), "--- Tệp: day-du.pdf ---", "Chương V. Yêu cầu kỹ thuật", body("DAI", 80)].join("\n");
+test("một chương có hai bản cùng nội dung (tệp .docx và E-HSMT đầy đủ): giữ bản dài hơn", () => {
+  const t = ["--- Tệp: ngan.docx ---", "Chương V. Yêu cầu kỹ thuật", body("DAI", 40), "--- Tệp: day-du.pdf ---", "Chương V. Yêu cầu kỹ thuật", body("DAI", 80)].join("\n");
   const r = P.trimHsmt(t, "translation");
   assert.match(r.text, /--- Tệp: day-du\.pdf ---/);
-  assert.doesNotMatch(r.text, /NGAN dòng 1:/);
+  assert.equal(r.text.match(/^Chương V\./gm).length, 1);
+  assert.equal(r.dropped.length, 1);
 });
 test("không thấy đầu chương nào: giữ hết", () => {
   const t = "--- Tệp: a.pdf ---\n" + body("X", 200);
@@ -194,4 +195,31 @@ test("Tự kiểm: trích nằm ở tệp khác tệp được nêu thì ghi đ�
     P.checkResult({ kind: "compare" }, result, dir);
     assert.equal(result.selfChecks[0].evidence[0].file, "B.pdf");
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+// ---------- Chương V bị cắt theo trang / bản sửa đổi (review Codex R197, 09/12/2026) ----------
+const spec = (tag, from, n) => Array.from({ length: n }, (_, i) => `${tag} mục ${from + i}: công suất liên tục ${100 + from + i} kVA, bộ làm mát bằng nước.`).join("\n");
+test("tiêu đề đầu trang lặp 'Chương V' (IB2400313681): các trang ghép lại, không chỉ giữ trang dài nhất", () => {
+  const page = (n) => `CHUONG V-YEU CAU VE KY THUAT-MAYPHATDIEN-2024 ${n}\n${spec("TRANG" + n, n * 100, 28)}`;
+  const t = ["--- Tệp: v.pdf ---", page(1), page(2), page(3)].join("\n");
+  const r = P.trimHsmt(t, "analysis");
+  for (const n of [1, 2, 3]) assert.match(r.text, new RegExp(`TRANG${n} mục`));
+  assert.deepEqual(r.dropped, []);
+  assert.equal(P.chapterRuns(t).filter((s) => s.chap === "V").length, 1);
+});
+test("bản sửa đổi ngắn hơn có con số khác (IB2600412115): giữ cả hai và báo các tệp; bản chép lại y hệt thì bỏ", () => {
+  const old = spec("M", 1, 60), neu = spec("M", 1, 45).replace("công suất liên tục 120 kVA", "công suất liên tục 150 kVA");
+  const t = (b) => ["--- Tệp: E-HSMT 30.07.pdf ---", "Chương V. Yêu cầu kỹ thuật", old, "--- Tệp: E-HSMT 06.08 sửa.pdf ---", "Chương V. Yêu cầu kỹ thuật", b].join("\n");
+  const r = P.trimHsmt(t(neu), "analysis");
+  assert.match(r.text, /liên tục 150 kVA/);
+  assert.deepEqual(r.versions, [{ chap: "V", files: ["E-HSMT 30.07.pdf", "E-HSMT 06.08 sửa.pdf"] }]);
+  const same = P.trimHsmt(t(spec("M", 1, 45)), "analysis");
+  assert.equal(same.versions.length, 0);
+  assert.equal(same.dropped.length, 1);
+});
+test("mỗi lô một Chương V: giữ đủ các lô", () => {
+  const t = ["--- Tệp: lo1.pdf ---", "Chương V. Lô 1", spec("LOMOT", 1, 40), "--- Tệp: lo2.pdf ---", "Chương V. Lô 2", spec("LOHAI", 500, 30)].join("\n");
+  const r = P.trimHsmt(t, "translation");
+  assert.match(r.text, /LOMOT mục 1:/);
+  assert.match(r.text, /LOHAI mục 500:/);
 });

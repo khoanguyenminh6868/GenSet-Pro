@@ -234,6 +234,17 @@ test("Công ty Thảo Nguyên (MST 4101623015) có trong danh sách nhà thầu 
   assert.equal(d.updated_at, NOW);
 });
 
+// R014: đọc tracked lỗi (503) không được coi là "chưa có" rồi ghi đè mất ghi chú / giá / trạng thái.
+test("đọc tracked lỗi → không ghi tracked, gói không vào joined, dữ liệu cũ còn nguyên", async () => {
+  db.put("seen", "IB1", { notifyNo: "IB1", name: "Gói 1" });
+  db.put("tracked", "IB1", { stage: "preparing", note: "ghi chú của Khoa", bidPrice: 777 });
+  db.override = (req) => (req.method === "GET" && req.u.pathname === "/rest/v1/docs" && req.u.search.includes("coll=eq.tracked") ? new Response("x", { status: 503 }) : null);
+  const r = await post([row("bidders", "IB1", { list: [OUR] })]);
+  assert.equal(r.statusCode, 200);
+  assert.ok(!(r.jsonBody.joined || []).includes("IB1"));
+  assert.deepEqual(db.get("tracked", "IB1").data, { stage: "preparing", note: "ghi chú của Khoa", bidPrice: 777 });
+});
+
 test("Giá đã nhập tay không bị ghi đè; thiếu giá sau giảm thì lấy bidPrice; không có giá thì không đặt", async () => {
   db.put("seen", "A", { notifyNo: "A" }).put("seen", "B", { notifyNo: "B" }).put("seen", "C", { notifyNo: "C" });
   db.put("tracked", "A", { stage: "reviewing", bidPrice: 777 });

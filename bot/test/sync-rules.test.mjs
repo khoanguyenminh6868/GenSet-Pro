@@ -162,6 +162,8 @@ test("ba nơi (bidprice.js, sync-pure.js, muasamcong.ts) cùng kết luận trê
   const MPD = grab(/const MPD_RE = \/(.*)\/;/), RENEW = grab(/const RENEW_RE =\s*\/(.*)\/;/), SET = grab(/const SET_RE = \/(.*)\/;/);
   const terms = [...src.match(/RELEVANCE_TERMS = \[(.*)\]/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
   const strip = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
+  // `server` dưới đây chép lại isGeneratorTender (tệp .ts, Node không nạp thẳng được): đổi thân hàm thì test này phải đỏ.
+  assert.match(src, /export function isGeneratorTender\(bidName: string\): boolean \{\s*const n = stripAccents\(bidName\);\s*if \(!\(RELEVANCE_TERMS\.some\(\(t\) => n\.includes\(t\)\) \|\| MPD_RE\.test\(n\)\)\) return false;\s*return !RENEW_RE\.test\(n\) \|\| SET_RE\.test\(n\);\s*\}/);
   const server = (s) => { const n = strip(s); return (terms.some((t) => n.includes(t)) || MPD.test(n)) && (!RENEW.test(n) || SET.test(n)); };
   const list = [
     ["Cung cấp MPĐ 100kVA", true], ["Mua sắm MPĐ dự phòng cho trạm BTS", true], ["Mua sắm máy phát điện dự phòng 500kVA", true],

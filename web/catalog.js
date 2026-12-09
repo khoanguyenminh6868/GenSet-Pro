@@ -534,6 +534,10 @@
   // A breaker's value may be its model ("S203-C80", westinpower), a battery's looks like a code ("60AH", "100AH/24V"; buoc-4-h). Without
   // them the walk along a row stopped at those columns and lost the figures after them (kaichen n5002 tank / weight / size).
   const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key));
+  // Dung tích hai đơn vị theo đúng thứ tự của nhãn (soát #1365 N2): "9.3 (567.5)" dưới "Displacement, litres (in3)" / "… L (cu in)".
+  // → số lít NGUỒN GHI (số đầu), null khi nhãn không nêu lít rồi inch khối. Không quy đổi; giá trị lưu vẫn là cả ô (spec-norm đọc số).
+  const dispTwo = (label, v) => (/(?<![a-z])(?:l|lit(?:re|er)s?)\s*\(\s*(?:cu\.?\s*in\.?|in\s*[3³])\s*\)/i.test(String(label))
+    && String(v).trim().match(/^(\d{1,3}(?:\.\d+)?)\s*\(\s*\d{2,5}(?:\.\d+)?\s*\)$/)?.[1]) || null;
 
   const cellsOf = (line) => {
     const s = String(line).trim();
@@ -6827,9 +6831,85 @@
     return { votes, win: winOf(new Map([...votes].map(([v, ss]) => [v, ss.length]))), split, dropped };
   }
 
+  // ---------- Bảng động cơ nhiều model của hãng động cơ (bang-ngang, điều phối 09/12/2026) ----------
+  // Trang HTML của hãng (to-hang-html, #1378) lưu hai dạng bảng nhiều model mà build() không ra bản ghi:
+  // (A) NGANG (Yuchai "| Model | YCA4.8140-G30 | YCA4.8155-G30 | …"): model là cột, thông số là hàng. Ô model có thể kèm tên thứ hai
+  //     trong ngoặc ("YCC105TA3000-G31 (YC16VC3000-D31)"), hoặc tên thứ hai nằm ở dòng tiêu đề kế ("| (YC4A140-D30) | …", đúng một ô mỗi
+  //     cột): hãng tự ghi hai tên cho CÙNG một cột, nên số của cột thuộc cả hai tên. Ngoặc có hai mã ("YC6B160Z-D20/ YC6B145Z-D20") thì
+  //     tên trong ngoặc bỏ (không biết số của mã nào). Hàng có ô gộp (rowspan: "| Generator | PRP(kWe) | 80 | …" hơn hàng dưới một ô)
+  //     căn cột TỪ PHẢI: n ô cuối là n cột model, phần trước là nhãn; hàng ít hơn n + 1 ô không đọc.
+  // (B) DÒNG MÁY (Weichai "| Engine Model | Displacement (L) | … | Prime Power/Speed (kWm/rpm) | …", "| 机型 | 排量(L) | …"): mỗi hàng một
+  //     động cơ, ô đầu là model, đọc theo tiêu đề cột khi hàng đúng số ô của tiêu đề.
+  // Chỉ đọc nhãn trong danh sách trắng bên dưới (nhãn khớp TRỌN), không qua specKey: specKey xếp "Number of valves per cylinder" vào
+  // `cyl`, "COP/Speed(kW/rpm)" thành prime (COP ≠ PRP), "PRP/Speed(r/min)" vào `speed`, "Recommended Prime Power of the genset (kWe)"
+  // là công suất TỔ MÁY. Công suất động cơ chỉ khi nhãn ghi kW ("PRP/Speed(kW/rpm)"; "PRP/Speed(r/min)" không ghi đơn vị công suất →
+  // không đọc, không đoán theo độ lớn), ô phải đúng "kW/tốc độ" (tốc độ đi kèm số, quyết tần số; ô một số không biết tần số → bỏ); COP /
+  // DCP không đọc. Ô "/" (không có) bỏ.
+  // Trả [{ model, key, label, value, line, col, rating?, kW?, rpm? }]: `line` là hàng nguồn nguyên văn chứa số, `col` là cột model (0 = cột
+  // model đầu), `model` là tên như nguồn ghi. Hàm thuần; `modelFacts` (suppliers/config-bot.mjs) gắn vào khoá động cơ của danh mục.
+  const ACROSS_CYL_BORE = /^cylinder\s+quantity\s*-\s*bore\s*\/\s*stroke\s*\(mm\)$/i;
+  const ACROSS_DISP = /^(?:displacement\s*\(L\)|排量\s*[(（]L[)）])$/i;
+  const ACROSS_RATED = [
+    [/^PRP\s*\/\s*Speed\s*\(kW\s*\/\s*rpm\)$/i, "prime"], [/^ESP\s*\/\s*Speed\s*\(kW\s*\/\s*rpm\)$/i, "standby"],
+    [/^Prime\s+Power\s*\/\s*Speed\s*\(kWm\s*\/\s*rpm\)$/i, "prime"], [/^Standby\s+Power\s*\/\s*Speed\s*\(kWm\s*\/\s*rpm\)$/i, "standby"],
+    [/^常用功率\s*\/\s*转速\s*[(（]kWm\s*\/\s*rpm[)）]$/i, "prime"], [/^备用功率\s*\/\s*转速\s*[(（]kWm\s*\/\s*rpm[)）]$/i, "standby"],
+  ];
+  const acrossCell = (label, v) => {
+    const out = [], x = String(v || "").trim();
+    if (!x || x === "/") return out;
+    if (ACROSS_CYL_BORE.test(label)) {
+      const m = x.match(/^(\d{1,2})\s*-\s*(\d+(?:\.\d+)?\s*[×xX*]\s*\d+(?:\.\d+)?)$/);
+      if (m) out.push({ key: "cyl", value: m[1] }, { key: "bore", value: m[2] });
+      return out;
+    }
+    if (ACROSS_DISP.test(label)) { if (/^\d+(?:\.\d+)?$/.test(x)) out.push({ key: "disp", value: x }); return out; }
+    const r = ACROSS_RATED.find(([re]) => re.test(label));
+    if (r) {
+      // Nhãn nào trong danh sách cũng ghi "kW / tốc độ": ô chỉ một số (Weichai 16M55 "| 2500 |") không cho tốc độ → không biết tần số → bỏ.
+      const m = x.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d{3,4})$/);
+      if (m) out.push({ key: "engPower", value: x, rating: r[1], kW: Number(m[1]), rpm: Number(m[2]) });
+    }
+    return out;
+  };
+  const acrossName = (c) => {
+    const m = String(c || "").trim().match(/^([^\s()（）]+)\s*[(（]\s*([^()（）]*?)\s*[)）]$/);
+    if (!m) return isCode(String(c || "").trim()) ? [String(c).trim()] : [];
+    return isCode(m[1]) ? [m[1], ...(!/[\s/,，、]/.test(m[2]) && isCode(m[2]) ? [m[2]] : [])] : [];
+  };
+  function makerAcrossFacts(s, t) {
+    if (s?.role !== "engine_maker" || !t?.header?.length) return [];
+    const head = t.header.map(cellsOf), out = [];
+    const h0 = head[0];
+    // (A) ngang
+    if (/^model$/i.test(h0[0] || "") && h0.length >= 3) {
+      const n = h0.length - 1;
+      const names = h0.slice(1).map(acrossName);
+      if (names.some((x) => !x.length)) return [];
+      const al = head[1] && head[1].length === n && head[1].every((c) => /^[(（][^()（）]+[)）]$/.test(c.trim())) ? head[1] : null;
+      if (al) al.forEach((c, i) => { const a = c.trim().slice(1, -1).trim(); if (!/[\s/,，、]/.test(a) && isCode(a)) names[i].push(a); });
+      for (const line of t.rows || []) {
+        const c = cellsOf(line);
+        if (c.length < n + 1) continue;
+        const label = c.slice(0, c.length - n).join(" ").trim(), vals = c.slice(c.length - n);
+        vals.forEach((v, col) => { for (const f of acrossCell(label, v)) for (const model of names[col]) out.push({ model, label, line, col, ...f }); });
+      }
+      return out;
+    }
+    // (B) dòng máy
+    if (/^(?:engine\s*model|机型)$/i.test(h0[0] || "") && h0.length >= 3) {
+      for (const line of t.rows || []) {
+        const c = cellsOf(line);
+        if (c.length !== h0.length || !isCode(c[0])) continue;
+        const model = c[0].trim();
+        for (let i = 1; i < c.length; i++) for (const f of acrossCell(h0[i], c[i])) out.push({ model, label: h0[i], line, col: 0, ...f });
+      }
+    }
+    return out;
+  }
+
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

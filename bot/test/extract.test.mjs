@@ -323,3 +323,45 @@ test("tìm thầu: trang chưa có kết quả (CAPTCHA) thì trả lỗi", asyn
   const r = await runSnippet("search-extract.js", { all: [] }, { __KNOWN__: "{}" });
   assert.match(r.error, /Không thấy kết quả tìm kiếm/);
 });
+
+// ---------- thắng / thua và hàng hoá người thắng (review Codex R068–R070, 09/12/2026) ----------
+const page = (kq) => ({ root: vueRoot({ dtlKqlcnt: { bideContractorInputResultDTO: kq } }), search: "?notifyNo=IB1&step=kqlcnt" });
+test("kết quả chưa có danh sách nhà thầu: người trúng theo succBidderYn, không phải ai cũng thua", async () => {
+  const kq = { lotOpenDetails: [
+    { contractorCode: "vn2", contractorName: "B", lotPrice: 90, lotFinalPrice: 90, noSuccBidderRson: "Xếp hạng 2" },
+    { contractorCode: "vn1", contractorName: "A", lotPrice: 100, lotFinalPrice: 100, succBidderYn: "Y", succBidderPrice: 100 },
+  ] };
+  const r = await runSnippet("bidders-extract.js", page(kq));
+  assert.deepEqual(r.list.map((x) => [x.rank, x.name, x.won, x.note]), [[1, "A", true, "Trúng thầu, giá trúng 100"], [2, "B", false, "Không được chọn: Xếp hạng 2"]]);
+});
+
+test("biên bản mở thầu, một phần lô mà giá chỉ nằm ở phần: vẫn đọc được giá", async () => {
+  const mt = { bidSubmissionDTOList: [{ contractorCode: "vn1", contractorName: "A", lotNoValueDTOList: [{ lotNo: "PP1", lotName: "Phần 1", lotPrice: 500, lotFinalPrice: 480, saleNumber: 4 }] }] };
+  const r = await runSnippet("bidders-extract.js", { root: vueRoot({ dtlRoundMngRes: { bidSubmissionByContractorViewResponse: mt } }) });
+  assert.deepEqual(r.list.map((x) => [x.bidPrice, x.priceAfterDiscount, x.discount, x.note]), [[500, 480, "4", ""]]);
+});
+
+const lotWith = (wraps, contractorList) => ({ lotResultDTO: [{ lotNo: "PP1", lotPrice: 1, goodsList: JSON.stringify({ dsHhKq: wraps }), contractorList }] });
+const wrap = (contractorCode, name) => ({ lotNo: "PP1", contractorCode, dsHH: [{ name, qty: 1, uom: "Bộ", bidPrice: 5 }], dsDvlq: [] });
+test("không vỏ dsHhKq nào của nhà thầu trúng: không lấy hàng của nhà thầu thua; vỏ mã lạ (liên danh) thì giữ và báo", async () => {
+  const bidders = [c("vn1", "Trúng", 5, { bidResult: 1 }), c("vn2", "Thua", 6)];
+  const a = await hist(lotWith([wrap("vn2", "Hàng bên thua")], bidders));
+  assert.deepEqual(a.lots[0].goods, []);
+  const b = await hist(lotWith([wrap("vn2", "Hàng bên thua"), wrap("vnLD", "Hàng liên danh")], bidders));
+  assert.deepEqual(b.lots[0].goods.map((g) => g.name), ["Hàng liên danh"]);
+  assert.deepEqual(b.audit.map((x) => [x.what, x.sample]), [["dsHhKq không có vỏ của nhà thầu trúng, lấy vỏ mã lạ", "vnLD"]]);
+});
+
+test("phần không ai trúng (IB2300212910): bảng hàng của nhà thầu bị loại không thành hàng trúng thầu", async () => {
+  const kq = { lotResultDTO: [{ lotNo: "BP1", lotPrice: 1, goodsList: JSON.stringify([{ name: "Trục khuỷu", quantity: 1, priceUnit: 189864000 }]), contractorList: [c("vn1", "STD&T", 5, { reason: "Giá dự thầu vượt giá gói thầu" })] }] };
+  const r = await hist(kq);
+  assert.deepEqual(r.lots[0].goods, []);
+  assert.equal(r.audit[0].what, "phần không ai trúng, bỏ bảng hàng");
+});
+
+test("tệp trùng tên với bản đã đánh số sẵn trên trang: không hai tệp nào cùng tên (R071)", async () => {
+  const id = (n) => `00000000-0000-0000-0000-00000000000${n}`;
+  const downloads = ["Appendix.pdf", "Appendix (1).pdf", "Appendix.pdf"].map((name, i) => ({ id: `${id(i + 1)},${name}` }));
+  const r = await runSnippet("files-extract.js", { downloads, search: "?notifyNo=IB1" });
+  assert.deepEqual(r.files.map((f) => f.name), ["Appendix.pdf", "Appendix (1).pdf", "Appendix (2).pdf"]);
+});

@@ -231,7 +231,7 @@ Describe 'Publish-GenBidHsmt.ps1: lượt chạy trọn (gh giả, -NoCommit)' {
         $j = Get-Content -Raw -Encoding UTF8 (InboxFile $clone 'release.json') | ConvertFrom-Json
         Assert-Eq $j.tag 'hsmt-IB1'
         Assert-Eq (@($j.files | ForEach-Object { $_.name }) -join '|') 'A hợp đồng.docx|B Chương V.PDF'
-        Assert-Eq (@($j.files | ForEach-Object { $_.assetName }) -join '|') '01.docx|02.pdf'
+        Assert-Match (@($j.files | ForEach-Object { $_.assetName }) -join '|') '^\d{15}-01\.docx\|\d{15}-02\.pdf$'
         Assert-Eq (@($j.files | ForEach-Object { [string]$_.asset }) -join '|') '9001|9002'
         Assert-Eq $j.files[1].size 3
         Assert-False (Test-Path (InboxFile $clone 'error.txt'))
@@ -250,6 +250,19 @@ Describe 'Publish-GenBidHsmt.ps1: lượt chạy trọn (gh giả, -NoCommit)' {
         $clone2 = Run-Publish (Join-Path $TestDrive 'khong-ton-tai') @{ Reason = 'Hết hạn' }
         Assert-Match (Get-Content -Raw -Encoding UTF8 (InboxFile $clone2 'error.txt')) 'Hết hạn'
         Assert-Eq $global:GhCalls.Count 0 'không gọi gh khi không có tệp'
+    }
+    It 'tải thiếu (dấu .thieu.part): vẫn đăng tệp có được, error.txt báo thiếu' {
+        $src = New-BotTemp 'pub-src5'; Write-BotText "$src/a.pdf" 'x'; Write-BotText "$src/.thieu.part" '1/3'
+        $clone = Run-Publish $src
+        Assert-Match (Get-Content -Raw -Encoding UTF8 (InboxFile $clone 'error.txt')) 'Chỉ tải được 1/3 tệp'
+        Assert-True (Test-Path (InboxFile $clone 'release.json'))
+    }
+    It 'mã gói là đường dẫn (.. , a\b) bị từ chối trước khi đụng thư mục nào' {
+        foreach ($k in '..', '.', 'a\b', 'a/b') {
+            $threw = $false
+            try { & $global:PublishScript -Key $k -Src (Join-Path $TestDrive 'x') -Clone (New-BotTemp 'clone-bad') -NoCommit 6>&1 | Out-Null } catch { $threw = $true }
+            Assert-True $threw $k
+        }
     }
     It '-NoInbox không ghi gì vào bản chép nhánh hsmt-inbox' {
         $src = New-BotTemp 'pub-src4'; Write-BotText "$src/a.pdf" 'x'
