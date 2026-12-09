@@ -45,7 +45,7 @@ test("model hai hàng khác số cùng mức / tần số trong một tờ → b
 test("bố cục B (Mitsubishi): cặp kWm / kVA, rpm ↔ Hz khớp; hàng Switchable bị bỏ", () => {
   const r = read("mitsubishi-engines", 7001);
   assert.deepEqual(pick(r, "S12R-PTA", "standby", 1500), [1190]);
-  assert.deepEqual(pick(r, "S6R-A2PTAW", "prime", 1500), [541]);
+  assert.deepEqual(pick(r, "S6R-A2PTAW", "standby", 1500), [595]);
   assert.ok(!r.ratings.some((x) => /Switchable/.test(x.model)));
   assert.ok(!pick(r, "S12R-PTA", "prime", 1500).includes(1110));
   assert.ok(r.ratings.every((x) => (x.rpm === 1500 && x.hz === 50) || (x.rpm === 1800 && x.hz === 60) || ![1500, 1800].includes(x.rpm)));
@@ -63,6 +63,40 @@ test("Perkins net kWm theo cột tần số", () => {
   assert.deepEqual(pick(r, "1103D-33G2", "prime", 1500), [29]);
   assert.deepEqual(pick(r, "1103D-33G2", "standby", 1500), [32]);
   assert.ok(r.ratings.filter((x) => x.model === "1103D-33G2").every((x) => x.gross === false));
+});
+
+test("soát #1418 L1: cột '91% Load' (Mitsubishi EPA Tier II) không ghi thành prime, cột standby vẫn đọc", () => {
+  const r = read("mitsubishi-engines", 7001);
+  assert.deepEqual(pick(r, "S6R-A2PTAW", "prime"), []);
+  assert.deepEqual(pick(r, "S6R-A2PTAW", "standby", 1500), [595]);
+  assert.deepEqual(pick(r, "S16R-Y2PTAW-1", "prime"), []);
+  // bảng trên nó (có cột Prime) vẫn đọc đủ
+  assert.deepEqual(pick(r, "S12R-PTA", "standby", 1500), [1190]);
+});
+
+test("soát #1418 N1: HD 7001 bảng Regulated (Stationary) 'Prime/Continuous … for reference only' → bỏ prime 20 mã K / S", () => {
+  const r = read("hd-hyundai-infracore", 7001);
+  for (const m of ["DP054CAK", "DP158CCS", "DP372CES"]) {
+    assert.deepEqual(pick(r, m, "prime"), [], m);
+    assert.ok(pick(r, m, "standby").length > 0, m);
+  }
+  assert.equal(r.dropped.filter((d) => /for reference only/.test(d.why)).length, 33);
+});
+
+test("soát #1418 N2: '^' của chính mã bỏ prime ở mọi tờ (7003 không in chú thích)", () => {
+  const r = read("baudouin", 7003);
+  assert.deepEqual(pick(r, "16M33G2250/5^", "prime"), []);
+  assert.deepEqual(pick(r, "16M33G1750/6^", "prime"), []);
+  assert.ok(pick(r, "16M33G2250/5^", "standby").length > 0);
+});
+
+test("soát #1418 N3: Baudouin 7007 '/5a' (ᴬ in thành a) → mã không có 'a', không khoá rác", () => {
+  const r = read("baudouin", 7007);
+  assert.deepEqual(pick(r, "4M06GT20/5", "prime"), [18]);
+  assert.ok(!r.ratings.some((x) => /\/[56]a$/.test(x.model)));
+  // chỉ dạng mã Baudouin: chữ "a" cuối của mã hãng khác giữ
+  const t = "Gross Engine Output\n ESP PRP ESP PRP RPM\n kWm kWm kWe kVA kWe kVA\nAB123a 20 18 16 20 14 18 1500\n";
+  assert.ok(!brochureRatings(t, { isModel: () => true }).ratings.some((x) => x.model === "AB123"));
 });
 
 test("chữ không phải bảng công suất động cơ thì không ra gì", () => {

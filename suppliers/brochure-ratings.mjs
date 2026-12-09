@@ -19,7 +19,10 @@
 // prime / standby (suppliers/CLAUDE.md: "continuous/COP/max power không là prime/standby"): không ghi.
 // Hàm thuần, không import catalog: `isModel` (CAT.isCode của config-bot) truyền vào khi có.
 
-const RATING = /^(ESP|PRP|COP|DCP|LTP|Standby|Prime|Continuous)$/i;
+// "91% Load" (Mitsubishi EPA Tier II, soát #1418 L1) là một cột mức tải, KHÔNG là prime: đọc thành từ "LOAD%" để giữ đúng thứ tự
+// cột (cột standby bên cạnh vẫn đọc), nhưng `RATING_OF` không có nó nên không ghi số nào.
+const RATING = /^(ESP|PRP|COP|DCP|LTP|Standby|Prime|Continuous|LOAD%)$/i;
+const LOAD_COL = /(?<!\S)\d{2,3}%\s+Load(?!\S)/gi;
 const RATING_OF = { esp: "standby", standby: "standby", prp: "prime", prime: "prime" };
 const TAIL_WORD = /^(RPM|Speed|Asp\.?|Gov\.?|Aspiration|Governor|rpm|Hz)$/i;
 const UNIT = /^(kWm|kW|kWe|kVA|RPM|rpm|Hz|\(Gross\)|\(Net\))$/i;
@@ -38,7 +41,7 @@ const num = (s) => {
 
 // The rating line: its rating words in order, with only a lead (model column title) before them and tail words after.
 function ratingLine(l) {
-  const w = words(l), i = w.findIndex((x) => RATING.test(x));
+  const w = words(l.replace(LOAD_COL, "LOAD%")), i = w.findIndex((x) => RATING.test(x));
   if (i < 0) return null;
   let j = i;
   while (j < w.length && RATING.test(w[j])) j++;
@@ -103,11 +106,15 @@ const VARIANT = /^(Switchable|Derate|Derated)$/i;
 // Dấu chú thích ở cuối mã: "*" (Mitsubishi) và chữ nhỏ viết trên "ᴬ" (Baudouin "4M06GT25/5ᴬ"; U+1D2C–U+1D6A) không thuộc mã;
 // "^" của Baudouin giữ (khoá danh mục giữ nó, `isEspCode`).
 const NOTE_MARK = /[*ᴬ-ᵪ]+$/u;
+// Baudouin tờ 7007 in cùng dấu "ᴬ" thành chữ thường "a" ngay sau đuôi tốc độ ("4M06GT20/5a"; soát #1418 N3, Khoa 09/12/2026):
+// bỏ như "ᴬ", CHỈ dạng mã Baudouin "<số>M<số>…/<5|6>a".
+const BAUDOUIN_A = /^(\d+M\d+\S*\/[56])a$/;
+const codeOf = (x) => x.replace(NOTE_MARK, "").replace(BAUDOUIN_A, "$1");
 function rowModel(lead, isModel) {
-  const i = lead.map((x, j) => [x, j]).reverse().find(([x]) => MODEL_LIKE(x) && (!isModel || isModel(x.replace(NOTE_MARK, ""))));
+  const i = lead.map((x, j) => [x, j]).reverse().find(([x]) => MODEL_LIKE(x) && (!isModel || isModel(codeOf(x))));
   if (!i) return null;
-  if (lead.slice(i[1] + 1).some((x) => VARIANT.test(x))) return `${i[0].replace(NOTE_MARK, "")} ${lead.slice(i[1] + 1).find((x) => VARIANT.test(x))}`;
-  return i[0].replace(NOTE_MARK, "");
+  if (lead.slice(i[1] + 1).some((x) => VARIANT.test(x))) return `${codeOf(i[0])} ${lead.slice(i[1] + 1).find((x) => VARIANT.test(x))}`;
+  return codeOf(i[0]);
 }
 
 // Bố cục C (HD Hyundai engine brochure 2025): "kWm @ 1500rpm   kWm @ 1800rpm" rồi "Standby/Prime/Continuous Standby/Prime/
@@ -149,7 +156,7 @@ function slashTables(L, isModel, out, dropped) {
         for (const r of ["standby", "prime"]) recs.push({ rating: r, hz, rpm, kW: v[r], col: `${r} @ ${rpm}rpm` });
       });
       if (bad.length) { dropped.push({ model, line: l.trim(), why: bad.join("; ") }); continue; }
-      for (const x of recs) out.push({ part: "engine", model, hz: x.hz, rpm: x.rpm, rating: x.rating, kW: x.kW, gross: null, col: x.col, line: l.trim(), lines: [...head, l.trim()] });
+      for (const x of recs) out.push({ part: "engine", model, hz: x.hz, rpm: x.rpm, rating: x.rating, kW: x.kW, gross: null, col: x.col, line: l.trim(), lines: [...head, l.trim()], tab: i, at: j });
     }
   }
 }
@@ -192,7 +199,9 @@ export function brochureRatings(text, { isModel = null } = {}) {
     for (let j = ui + 1; j < L.length && miss < 15; j++) {
       const l = L[j];
       if (!l.trim()) continue;
-      if (ratingLine(l)) break;
+      // Dòng tiêu đề của bảng KHÁC (kể cả tiêu đề mà ratingLine không nhận: Mitsubishi EPA Tier II "Standby 91% Load Speed",
+      // soát #1418 L1) đóng bảng này: hàng dưới nó không thuộc cột của bảng này.
+      if (ratingLine(l) || unitLine(l) || words(l).some((x) => RATING.test(x))) break;
       const c = rowCells(l, want);
       const lead = c.lead || words(l.replace(EMISSION_NUM, "Tier#"));
       const model = rowModel(c.vals ? c.lead : lead.filter((x) => !/^(\d+(?:[.,]\d+)?|-)$/.test(x)), isModel);
@@ -225,19 +234,37 @@ export function brochureRatings(text, { isModel = null } = {}) {
       // Same frequency: standby not below prime.
       for (const a of recs) for (const b of recs) if (a.hz === b.hz && a.rating === "standby" && b.rating === "prime" && a.kW < b.kW) bad.push(`ESP ${a.kW} < PRP ${b.kW}`);
       if (bad.length) { dropped.push({ model, line: l.trim(), why: bad.join("; ") }); continue; }
-      for (const x of recs) out.push({ part: "engine", model, hz: x.hz, rpm: x.rpm, rating: x.rating, kW: x.kW, gross, col: x.col, line: l.trim(), lines: [...head.map((h) => h.trim()), l.trim()] });
+      for (const x of recs) out.push({ part: "engine", model, hz: x.hz, rpm: x.rpm, rating: x.rating, kW: x.kW, gross, col: x.col, line: l.trim(), lines: [...head.map((h) => h.trim()), l.trim()], tab: i, at: j });
     }
   }
   // Baudouin "^ Designed for ESP applications. The indicated PRP Power is for reference only.": a "^" model's prime is not a
   // rating of the maker, only its standby is kept. The same row printed twice (HD Hyundai prints one table twice) is one record.
   // A model printed in two rows of the sheet with other figures for the same rating and speed (Baudouin EMEA card: two rows
   // "6M21G460/6", 510 / 450 and 320 / 291 kWm at 1800 rpm) is not known to be either: every figure of it at that rating goes.
-  const twice = new Set();
-  for (const a of out) for (const b of out) if (a !== b && a.model === b.model && a.rating === b.rating && a.hz === b.hz && a.rpm === b.rpm && a.kW !== b.kW) twice.add(a);
-  const seen = new Set(), ratings = [];
+  // Dấu "^" là của chính mã (soát #1418 N2, Khoa 09/12/2026): bỏ prime của mã "^" ở MỌI tờ, kể cả tờ không in chú thích
+  // (Baudouin 7003: 16M33G2250/5^, 16M33G1750/6^).
+  // Câu "Prime/Continuous power rating for reference only." ngay dưới một bảng (HD Hyundai 7001, bảng Regulated (Stationary);
+  // soát #1418 N1, Khoa 09/12/2026): prime của mọi hàng bảng NGAY TRÊN câu đó không là định mức của hãng → bỏ.
+  const refOnly = new Set();
+  L.forEach((l, n) => {
+    if (!/Prime(?:\s*\/\s*Continuous)?\s+power\s+rating\s+(?:is\s+)?for\s+reference\s+only/i.test(l)) return;
+    const above = out.filter((r) => r.at < n);
+    if (!above.length) return;
+    const tab = Math.max(...above.map((r) => r.tab));
+    for (const r of above) if (r.tab === tab && r.rating === "prime") refOnly.add(r);
+  });
+  const kept = [];
   for (const r of out) {
-    if (twice.has(r)) { dropped.push({ model: r.model, line: r.line, why: "model ghi hai hàng khác số cùng mức / tốc độ" }); continue; }
-    if (r.rating === "prime" && /\^$/.test(r.model) && /PRP Power is for reference only/i.test(text)) { dropped.push({ model: r.model, line: r.line, why: "^: PRP chỉ để tham khảo (tờ ghi)" }); continue; }
+    if (r.rating === "prime" && /\^$/.test(r.model)) { dropped.push({ model: r.model, line: r.line, why: "^: PRP chỉ để tham khảo (dấu của mã)" }); continue; }
+    if (refOnly.has(r)) { dropped.push({ model: r.model, line: r.line, why: "prime: tờ ghi 'for reference only' dưới bảng" }); continue; }
+    kept.push(r);
+  }
+  const twice = new Set();
+  for (const a of kept) for (const b of kept) if (a !== b && a.model === b.model && a.rating === b.rating && a.hz === b.hz && a.rpm === b.rpm && a.kW !== b.kW) twice.add(a);
+  const seen = new Set(), ratings = [];
+  for (const r0 of kept) {
+    const { tab, at, ...r } = r0;
+    if (twice.has(r0)) { dropped.push({ model: r.model, line: r.line, why: "model ghi hai hàng khác số cùng mức / tốc độ" }); continue; }
     const k = [r.model, r.rating, r.hz, r.rpm, r.kW].join("|");
     if (seen.has(k)) continue;
     seen.add(k); ratings.push(r);
