@@ -4880,12 +4880,12 @@ function cfgNamedHtml(r) {
   return h`<div class="note ${r.namedWarn ? "err" : "warn"} small cfgblk cfgnamed" style="margin:6px 0"><div><b>HSMT nêu đích danh tổ máy:</b> ${what}${n.makeRaw && n.make && n.makeRaw !== n.make ? ` (hãng ${n.make})` : ""}</div>${raw(n.found ? "" : h`<div><b>Model HSMT nêu: ${what} — chưa có nguồn thông số.</b> <span class="muted">Các cấu hình dưới đây là hàng tương đương.</span></div>`)}${raw(r.namedWarn ? h`<div>${r.namedWarn}</div>` : n.equivalent ? h`<div class="muted">HSMT cho phép hàng tương đương: cấu hình hãng / model khác có nhãn "Hàng tương đương".</div>` : "")}${raw(SHOW_SRC ? h`<div class="muted">HSMT: <q>${n.quoteMake || ""}</q>${raw(n.quoteModel && n.quoteModel !== n.quoteMake ? h` · <q>${n.quoteModel}</q>` : "")}</div>` : "")}</div>`;
 }
 const cfgNamedChip = (c) => (c.named === "model" ? `<span class="chip ok" title="Đúng model tổ máy HSMT nêu đích danh">Đúng model HSMT nêu</span>` : c.named === "make" ? `<span class="chip ok" title="Đúng hãng tổ máy HSMT nêu đích danh, model khác">Đúng hãng HSMT nêu</span>` : c.equivalent ? `<span class="chip warn" title="Khác hãng / model tổ máy HSMT nêu đích danh">Hàng tương đương</span>` : "") + (c.unverifiedSource ? `<span class="chip warn" title="Thông số lấy từ trang bên bán, chưa xác minh với hãng">Nguồn bên bán, chưa xác minh</span>` : "");
-// Nhãn "Công suất chưa xác nhận" (Khoa, 2026-11-17): mục công suất của tổ máy ở kết quả "Chưa rõ" (nguồn chỉ ghi một số, không rõ
+// Nhãn "Công suất chưa rõ" (Khoa, 2026-11-17): mục công suất của tổ máy ở kết quả "Chưa rõ" (nguồn chỉ ghi một số, không rõ
 // Prime / Standby, hay chưa khớp nguồn). Chỉ hiển thị: không đổi thứ hạng, không đổi dữ liệu. Không tính công suất động cơ / đầu
 // phát, hệ số công suất, quá tải.
 const CFG_POWER_ITEM = /c[ôo]ng su[ấa]t|power/i, CFG_POWER_NOT = /qu[áa] t[ảa]i|overload|h[ệe] s[ốo]|[đd][ộo]ng c[ơơ]|[đd][ầa]u ph[áa]t|engine|alternator/i;
 const cfgPowerUnclear = (c) => (c.checks || []).some((x) => x.part !== "engine" && x.part !== "alternator" && CFG_POWER_ITEM.test(x.item || "") && !CFG_POWER_NOT.test(x.item || "") && cfgGridSt(x) === "unclear");
-const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpowwarn" title="Nguồn chỉ ghi một con số công suất, chưa rõ là Prime (liên tục) hay Standby (dự phòng)">Công suất chưa xác nhận</span>' : "");
+const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpowwarn" title="Nguồn chỉ ghi một con số công suất, chưa rõ là Prime (liên tục) hay Standby (dự phòng)">Công suất chưa rõ</span>' : "");
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
     + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
