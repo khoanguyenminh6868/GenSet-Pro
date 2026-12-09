@@ -1,0 +1,133 @@
+lô	loại	k (kVA)	giá trúng	main: số máy	PR: số máy	PR: tổng kVA	PR: không đủ cỡ	main: triệu/kVA	PR: triệu/kVA	bất thường main→PR	nhận xét
+IB2200006257#BP2200067433	supply	5	727980000	3	5	19		48.53	38.31	BT→BT	đúng: cỡ khác nhau, chia tổng kVA
+IB2200043247#BP2200225686	supply	100	4600002000	10	16	464		4.60	9.91	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2200046063#BP2200230072	supply	13.5	684386577	1	5	58.5		50.70	11.70	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2200054989#BP2200252005	supply	7.5	68040000	1	2			9.07	4.54	-→-	đúng: chỉ cộng dòng tổ máy
+IB2200062073#BP2200267276	supply	12.5	833760000	2	4	85		33.35	9.81	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2200063776#BP2200268605	supply	2250	40900000000	882	3			0.02	6.06	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2200066148#BP2200271968	supply	5	144720000	6	8	28		4.82	5.17	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2200066534#BP2200263525	supply	8	117872000	200	2			0.07	7.37	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2200083057#BP2200280030	supply	500	1680000000	72	1			0.05	3.36	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2200097596#BP2200342076	supply	250	784995000	6.75	1			0.47	3.14	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300002060#BP2200334801	supply	500	17900300000	6	8	2500		5.97	7.16	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300003199#BP2200248029	supply	113.75	70444000000	44	66		x	14.07		-→-	đúng: không đọc đủ cỡ, không cho đ/kVA
+IB2300013484#BP2200167418	supply	1500	6779969293	10.95	1			0.41	4.52	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300032777#BP2300073207	supply	15	476500000	2	3	40		15.88	11.91	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300036798#BP2300081602	supply	7.5	311850000	1	9			41.58	4.62	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2300044204#BP2300090263	supply	42.5	734261000	1	2		x	17.28		-→-	đúng: không đọc đủ cỡ, không cho đ/kVA
+IB2300046166#BP2300104952	supply	550	23648000000	4	8	2450		10.75	9.65	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300067330#BP2300151887	supply	10.5	698500000	1	5			66.52	13.30	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2300077135#BP2300167378	supply	1600	17390000000	4	2			2.72	5.43	-→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300083611#BP2300130075	supply	60	442620000	15	1			0.49	7.38	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300102941#BP2300010869	supply	20	1950000000	6	10	170		16.25	11.47	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300106309#BP2300189631	supply	12.5	212720000	1	2		x	17.02		-→-	đúng: không đọc đủ cỡ, không cho đ/kVA
+IB2300108940#BP2200281038	supply	20	304012500	1	2	31		15.20	9.81	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300120176#BP2300258369	supply	12	1269950000	7	8	127.5		15.12	9.96	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300134577#BP2300275788	supply	150	11044676000	37	47	3000		1.99	3.68	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300162912#BP2300288782	supply	2500	22751026800	1	2	3250		9.10	7.00	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300163186#BP2300329364	supply	200	31055398000	1295	97	5285		0.12	5.88	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300163844#BP2300344160	supply	30	682074000	8	9	94		2.84	7.26	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300173469#BP2300360731	supply		861786724	78	1					-→-	lô gia công mặt bích, không mua máy; không có k nên không ảnh hưởng
+IB2300173578#BP2300361051	supply		861786724	78	1					-→-	lô gia công mặt bích, không mua máy; không có k nên không ảnh hưởng
+IB2300190927#BP2300382749	supply	150	1311630000	22	2	250		0.40	5.25	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300232850#BP2300475096	supply	27	342000000	1	2	39.5		12.67	8.66	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300233747#BP2300482387	supply	7	1378080000	1	40			196.87	4.92	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2300236743#BP2300487897	supply	18	4655880000	30	32	336		8.62	13.86	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300245556#BP2300481131	supply	13	14712111000	110	115	1089.5		10.29	13.50	-→-	đúng; kvaOf lấy số lớn của cặp "8.5/9.35kVA" (dự phòng) khi cộng tổng kVA
+IB2300245748#BP2300481244	supply	13	14584179600	110	114	1076.5		10.20	13.55	-→-	đúng; kvaOf lấy số lớn của cặp "8.5/9.35kVA" (dự phòng) khi cộng tổng kVA
+IB2300247709#BP2200191691	supply	60	297600000	5	1			0.99	4.96	-→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300252125#BP2300248158	supply	400	4650380165	4	1			2.91	11.63	-→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300263053#BP2300535282	supply	500	18722625970	300	1			0.12	37.45	BT→BT	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300270603#BP2300517072	supply	2500	92888888888	4	7	14000		9.29	6.63	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300273061#BP2300535522	supply	250	1743460000	2	4	610		3.49	2.86	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300274793#BP2300535500	supply	500	4169880000	2	5	1900		4.17	2.19	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300293753#BP2300594712	supply	200	3396260000	10	13	372		1.70	9.13	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300308988#BP2300544160	supply	113	422727000	4.76	1			0.79	3.74	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300320688#BP2300577550	supply	5.5	1493640000	42	69	406.5		6.47	3.67	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300329776#BP2300663944	supply	8.5	613500000	1	5			72.18	14.44	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2300337008#BP2300632362	supply	6.5	1068695000	3	23			54.80	7.15	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2300340905#BP2300666628	supply	100	797524920	100	2			0.08	3.99	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300356962#BP2300689820	supply	45	3924416000	3	5	117		29.07	33.54	-→BT	đúng số máy; thành bất thường vì giá trúng gồm nhiều hạng mục khác ngoài máy
+IB2300363458#BP2300478326	supply	50	19624180000	4	8	267.5		98.12	73.36	BT→BT	đúng: cỡ khác nhau, chia tổng kVA
+IB2300363623#BP2300682929	supply	15	1036800000	19	20	133.75		3.64	7.75	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2300364360#BP2300496364	supply	320	10098165000	224	2			0.14	15.78	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2300389043#BP2300725999	supply	100	1476900000	1	2	182.5		14.77	8.09	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400023840#BP2400006476	supply	25	275400000	1	2	45		11.02	6.12	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400024056#BP2400000399	supply	15	1868682000	2	3		x	62.29		BT→-	đúng: không đọc đủ cỡ, không cho đ/kVA
+IB2400043707#BP2400080428	supply	150	6480000000	4	8	860		10.80	7.53	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400052694#BP2400094550	supply	35	365040000	3	4	68		3.48	5.37	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400058723#BP2400111604	supply	800	4566000000	1	2	1430		5.71	3.19	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400062394#BP2400106791	supply	150	22303761000	41	79	8300		3.63	2.69	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400079896#BP2300702701	supply	82	352245000	150	1			0.03	4.30	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2400116787#BP2400223610	supply	12	6300828000	42	43	565		12.50	11.15	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400125924#BP2400221225	supply	8.5	3024216000	15	21	202.5		23.72	14.93	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400139788#BP2300325042	supply	800	8310992000	15	1			0.69	10.39	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2400145438#BP2400271495	supply	12	3767040000	15	55	460		20.93	8.19	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400186078#BP2400343851	supply	12	2063178000	14	21	210		12.28	9.82	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400218348#BP2400355768	supply	250	5619000000	27	29	1310		0.83	4.29	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400236068#BP2400350886	supply	660	6565886400	1	2	1160		9.95	5.66	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400237184#BP2400424169	supply	405	1190000000	1	2	458		2.94	2.60	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400238472#BP2400157971	supply	150	1363830940	2	3	350		4.55	3.90	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400265203#BP2400246567	supply	100	50850800000	234	260	14300		2.17	3.56	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400299108#BP2400446499	supply	100	1086372000	2	4	270		5.43	4.02	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400311120#BP2400541315	supply	12	2829168000	12	14	219		19.65	12.92	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400313681#BP2400543652	supply	42	1190160000	3	4	132		9.45	9.02	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400315025#BP2400539807	supply	7	1395360000	1	40			199.34	4.98	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2400325367#BP2400536817	supply	80	276600000	100	1			0.03	3.46	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2400344105#BP2400569844	supply	250	668500000	50	1			0.05	2.67	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2400365165#BP2400618786	supply	12.5	8838720000	60	80	894		11.78	9.89	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400418716#BP2400673961	supply		861786724	78	1					-→-	lô gia công mặt bích, không mua máy; không có k nên không ảnh hưởng
+IB2400418903#BP2400674024	supply		861786724	78	1					-→-	lô gia công mặt bích, không mua máy; không có k nên không ảnh hưởng
+IB2400427929#BP2400700883	supply	60	2615976000	11	17	288.5		3.96	9.07	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400433961#BP2400124918	supply	600	6505417000	2	2	2100		5.42	3.10	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400448320#BP2400552296	supply	300	5250300000	1	2	450		17.50	11.67	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400459339#BP2400745410	supply	93.75	6961600000	14	18	1250		5.30	5.57	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400487460#BP2400797083	supply	40	6388956000	42	45	489.6		3.80	13.05	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400494037#BP2400807029	supply	50	667548000	2	3	120		6.68	5.56	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400497000#BP2400803462	supply	15	1539000000	4	6	110		25.65	13.99	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400508791#BP2400810332	supply	11	138240000	1	2	18		12.57	7.68	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400533611#BP2400476806	supply	630	2197200000	1	2			3.49	1.74	-→-	NGHI: hai dòng 630 kVA giống hệt, tên lô số ít; 2 máy hay 1 máy chép lặp (tổng dòng = giá trúng nên không gộp) — cần người xem
+IB2400563426#BP2400898128	supply	70	1524744000	10	11	155		2.18	9.84	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400589278#BP2400740637	supply	450	1689000000	1	3	1150		3.75	1.47	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400592848#BP2400937394	supply	8.5	1177200000	7	12			19.78	11.54	-→-	đúng: chỉ cộng dòng tổ máy
+IB2400602840#BP2200072142	supply	800	6200000000	1	2	960		7.75	6.46	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2400614433#BP2400961879	supply	250	9606168000	8	52	2027		4.80	4.74	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500031588#BP2500043667	supply	50	460000000	1	2	75		9.20	6.13	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500065864#BP2500044147	supply	1500	22111364100	30	2			0.49	7.37	BT→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2500067556#BP2400821130	supply	12.5	3000000000	17	28	235.625		14.12	12.73	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500068327#BP2400694969	supply	1675	640000000	12	1			0.03	0.38	BT→BT	lô két nước làm mát (phụ tùng); 12→1 đúng, vẫn bất thường vì k lấy từ tên phụ tùng (có từ trước)
+IB2500084609#BP2500088072	supply	15	1041120000	2	4			34.70	17.35	BT→-	đúng: chỉ cộng dòng tổ máy
+IB2500089757#BP2400663162	supply	200	18997300000	1407	62	3980		0.07	4.77	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500114642#BP2500065196	supply	250	1197000000	14	21	428.6		0.34	2.79	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500152724#BP2500223673	supply	13	2874200000	51	55		x	4.34		-→-	đúng: không đọc đủ cỡ, không cho đ/kVA
+IB2500189675#BP2500273266	supply	2500	46888888892	4	3			4.69	6.25	-→-	đúng: 3 máy (2250 + 2×2500); cỡ lệch <15% nên chia theo k=2500
+IB2500211376#BP2500224132	supply	15	787320000	2	3			26.24	17.50	-→-	đúng: chỉ cộng dòng tổ máy
+IB2500249901#BP2500351605	supply	2000	36500000000	2	4	6000		9.13	6.08	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500271331#BP2500393657	supply	30	2201027300	11	13	192		6.67	11.46	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500280002#BP2500398276	supply	15	1454020200	7	8	116		13.85	12.53	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500337925#BP2500467316	supply	30	2471148000	7	12	237.5		11.77	10.40	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500385135#BP2500476525	supply	20	1608000000	3	4	51.5		26.80	31.22	-→BT	đúng số máy; thành bất thường vì giá trúng gồm nhiều hạng mục khác ngoài máy
+IB2500386288#BP2500510922	supply	170	28336000000	5	9	1086.25		33.34	26.09	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500386455#BP2500546703	supply	50	1485993600	1	4			29.72	7.43	-→-	đúng: chỉ cộng dòng tổ máy
+IB2500403535#BP2500577391	supply	12	8732016000	41	57	628		17.75	13.90	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500410768#BP2500556531	supply	200	30602229000	1978	86	6090		0.08	5.02	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500415487#BP2500593829	supply	12.5	3922560000	16	20	290		19.61	13.53	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500456429#BP2500640191	supply	77.5	19475600000	3	5		x	83.77		BT→-	đúng: không đọc đủ cỡ, không cho đ/kVA
+IB2500460613#BP2500650343	supply	12.5	8055474000	40	57			16.11	11.31	-→-	đúng số máy; "8,5kv" không đọc được cỡ, hai giá lệch <15% nên chia theo k=12,5 (đ/kVA hơi thấp)
+IB2500500319#BP2500707547	supply	12	4271130000	21	31	298.5		16.95	14.31	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500531255#BP2500760974	supply	15	5994918000	16	23	1225		24.98	4.89	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500597081#BP2500803579	supply	300	2760900000	2	3	460		4.60	6.00	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2500598824#BP2500853934	supply	30	4023000000	12	15	204		11.18	19.72	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600027651#BP2600036815	supply	60	1702166400	2	4	160		14.18	10.64	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600046158#BP2600053872	supply	500	2100060000	1	2	650		4.20	3.23	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600112737#BP2600100138	supply	200	49830176000	29	50	7100		8.59	7.02	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600113066#BP2600159950	supply		1026000000	1	2					-→-	lô thay tủ ATS, không mua máy; số 2 lấy từ tên lô "02 máy phát"; không có k nên không vào đ/kVA
+IB2600219527#BP2600312478	supply	218.75	38285000000	5	10	1550		35.00	24.70	BT→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600245437#BP2600340741	supply	60	1644239520	4	8	360		6.85	4.57	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600252436#BP2600352183	supply	500	3588177540	8	1			0.90	7.18	-→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2600253287#BP2600352196	supply	150	2238492588	11	2			1.36	7.46	-→-	đúng: bỏ dòng cáp / tấn / m / phụ kiện có chữ máy phát
+IB2600341462#BP2600304348	supply	100	2284200000	4	9	470		5.71	4.86	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600457659#BP2600649729	supply	40.125	1981000000	1	2	59.5		49.37	33.29	BT→BT	đúng: cỡ khác nhau, chia tổng kVA
+IB2600477305#BP2600677751	supply	15	4264164000	21	25	322.5		13.54	13.22	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600490227#BP2600695034	supply	100	1054692000	3	7	420		3.52	2.51	-→-	đúng: cỡ khác nhau, chia tổng kVA
+IB2600592684#BP2600856981	supply	500	1142000000	1	2	530		2.28	2.15	-→-	đúng: cỡ khác nhau, chia tổng kVA
