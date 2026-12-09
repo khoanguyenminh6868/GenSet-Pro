@@ -1,8 +1,8 @@
-# goi-y-pr3d — 2026-12-09 04:45Z
-- Xong: PR nháp #1430 (`claude/goi-y-pr3d`, đầu d99831bc), thay #1409; bỏ đường điền-sau-check của 3c (soát #1409 L1, test ca L1).
-- Đầu phát ghép ở prep (catalog.md + alt-fill.json), agent chọn + chấm; nhãn "Đầu phát ghép, NCC chưa ghi trên dòng chào", trường mới `alternator.altFill`.
-- Cờ tắt = main từng byte (prep 25/25, 540/540 tệp; check 24/24). Cờ bật: 13 / 25 lượt có ứng viên; 11 / 17 cấu hình của 3c nhận ứng viên.
-- Agent chấm đạt: CHƯA ĐO (cloud không chạy agent bot) — Q1 trong báo cáo.
-- Báo cáo: nghiem-thu/goi-y-pr3d.md + .tsv (nhánh dieu-phoi).
-- Chờ quyết: Q1 (đo agent: máy bot 6 gói / claude -p cloud), Q2 (HSMT "50 Hz/60 Hz" → không ứng viên, đề xuất giữ).
-- Không bị chặn. Web (cfgKind + nhãn altFill) là PR sau.
+# goi-y-pr3d — 2026-12-09 08:20Z
+- PR nháp #1430 (`claude/goi-y-pr3d`, đầu de261491 = sửa soát #1430 L1 + chỗ dành tờ hãng 01ee4872, gộp main d7037514). Thay #1409.
+- Soát #1430: L1 (kVA suy giảm ghi riêng số tờ) ĐÃ sửa; dành ≥ 1 chỗ ứng viên tờ hãng ĐÃ sửa (test). Gộp main + push XONG.
+- Đang làm: đo lại cờ tắt = main byte trên de261491 (prep 25 lượt + check 24 lượt) và đếm lại ứng viên cờ bật.
+- Số cũ (d99831bc): cờ tắt = main 25/25 prep, 24/24 check; cờ bật 13/25 lượt có ứng viên; 11/17 cấu hình 3c nhận ứng viên.
+- Agent chấm đạt: chưa đo (điều phối Q1: đo trên máy sau merge). Q2 giữ như PR.
+- Bàn giao: nghiem-thu/goi-y-pr3d-ban-giao.md. Báo cáo: nghiem-thu/goi-y-pr3d.md + .tsv.
+- Không nhắn được điều phối (tin từ cloud bị từ chối) → chỉ ghi tệp này.
