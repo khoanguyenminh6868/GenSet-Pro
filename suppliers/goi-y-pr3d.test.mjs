@@ -113,3 +113,18 @@ test("PR 3d: altFillMd — mục catalog.md có dòng không ghi đầu phát, j
   const none = B.altFillMd(B.altFillOf({ top, rows: top, need: { ...NEED, makes: ["Mecc Alte"] }, makerList: [], RT }));
   assert.match(none, /Không có ứng viên: không đầu phát nào được tờ hãng chứng minh đạt 80 kVA, 50 Hz, 3 pha, 400 V, hãng Mecc Alte/);
 });
+
+// Soát #1409 L1 (điều phối 09/12/2026: 3d thay 3c): lượt chạy lại của check() PR 3c không kiểm bản điền MỚI (#1 bị loại → lượt 2 điền #2,
+// chưa ai kiểm "đạt"). 3d bỏ hẳn đường điền-sau-check: makerAltFix không bao giờ tự điền đầu phát cho dòng không ghi, kể cả khi được truyền
+// `rowFill` của 3c. Ca dựng theo báo cáo soát: hai cấu hình cùng động cơ + cùng dòng chào, dòng khác của chính NCC ghi OWN1 cho cùng tổ máy.
+test("PR 3d (soát #1409 L1): không còn đường điền đầu phát sau check — lượt chạy lại không điền cấu hình khác", () => {
+  const u = { supplierId: "a", n: 1, genset: "G80", line: "| G80 | E1 |", power: { prime: { kVA: 80, kW: 64 } }, freq: 50 };
+  const o = { supplierId: "a", n: 2, genset: "G80", line: "| G80 | E1 | OWN1 |", other: "OWN1", power: { prime: { kVA: 80, kW: 64 } }, freq: 50 };
+  const built = { engines: [{ key: "E1", model: "E1", uses: [u, o] }], alternators: [{ key: "OWN1", model: "OWN1", make: "Stamford" }] };
+  const rowOf = (src) => (src?.supplierId === "a" && src?.n === 1 ? u : null);
+  const cfg = (rank) => ({ rank, engine: { model: "E1", src: { kind: "catalog", supplierId: "a", n: 1, line: u.line } }, alternator: null, checks: [] });
+  const run = (reject) => { const result = { requirements: REQS, configs: [cfg(1), cfg(2)] }; withFlag(true, () => B.makerAltFix(result, { RT, built, rowOf, cap: CAP, problems: [], rowFill: { reject, tried: [] } })); return result.configs.map((c) => c.alternator?.model || null); };
+  // Lượt 1 và lượt chạy lại (bản điền của #1 bị loại): không cấu hình nào được điền.
+  assert.deepEqual(run(new Map()), [null, null]);
+  assert.deepEqual(run(new Map([["1|E1|a|1||OWN1", "chưa đạt 1 yêu cầu đầu phát"]])), [null, null]);
+});
