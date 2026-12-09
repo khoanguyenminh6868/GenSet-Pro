@@ -129,6 +129,25 @@ test("nhãn 'Công suất chưa xác nhận': chỉ hiển thị, nằm trong ti
   assert.doesNotMatch(APP, /cfgPowerUnclear\([^)]*\)[^\n]*\.sort|sort\([^\n]*cfgPowerUnclear/);
 });
 
+// R323: hẹn giờ lưu bản sửa (YCKT tiếng Anh, HSDT tham khảo) theo TỪNG gói: sửa gói B trong 800 ms sau gói A không huỷ lượt lưu của A.
+test("lưu bản sửa của gói A không bị huỷ khi sửa gói B ngay sau", () => {
+  const decl = APP.split("\n").filter((l) => /^(?:let|const) (?:trSaveTimer|hsSaveTimer)\w* = /.test(l)).join("\n");
+  const timers = new Map(); let seq = 0;
+  const writes = [];
+  const ctx = {
+    $: () => ({ textContent: "" }), trCache: {},
+    state: { hsdt: { A: { result: { title: "a" } }, B: { result: { title: "b" } } } },
+    dbSet: async (p) => { writes.push(p); return true; },
+    setTimeout: (f) => { timers.set(++seq, f); return seq; },
+    clearTimeout: (id) => { timers.delete(id); },
+  };
+  vm.runInNewContext(decl + "\n" + fnBody("saveTrEdit") + "\n" + fnBody("saveHsEdit") + "\nthis.saveTrEdit = saveTrEdit; this.saveHsEdit = saveHsEdit;", ctx);
+  ctx.saveTrEdit("A", "x"); ctx.saveTrEdit("B", "y");
+  ctx.saveHsEdit("A", "title", "a2"); ctx.saveHsEdit("B", "title", "b2");
+  for (const f of timers.values()) f();
+  assert.deepEqual(writes.sort(), ["hsdt/A", "hsdt/B", "translation/A_edit", "translation/B_edit"]);
+});
+
 // R313: helper h`` chỉ chèn nguyên văn HTML do raw() tạo ra; object đến từ dữ liệu (JSON có khoá __html) phải được escape.
 test("h`` không tin object { __html } đến từ dữ liệu, chỉ tin raw()", () => {
   const lines = APP.split("\n").filter((l) => /^const (RAW_HTML|esc|h|raw) = /.test(l));
