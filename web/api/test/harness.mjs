@@ -192,7 +192,9 @@ function storage(db, req, body) {
       const rest = k.slice(m[1].length + 1 + prefix.length), name = rest.split("/")[0];
       seen.set(name, rest.includes("/") ? { name, id: null } : { name, id: "f-" + name });
     }
-    return json([...seen.values()]);
+    // R095: như Storage thật, áp offset / limit (mặc định 100).
+    const off = Number(body.offset) || 0, lim = Number(body.limit) || 100;
+    return json([...seen.values()].slice(off, off + lim));
   }
   if (p === "/object/scratch" && method === "DELETE" || p === "/object/quote" && method === "DELETE") {
     for (const x of body.prefixes) db.files.delete(`${p.split("/")[2]}/${x}`);
