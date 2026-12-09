@@ -1,0 +1,75 @@
+loai	model	chuc_nang	main	nhanh	nguon_main	nguon_nhanh
+dat->khong	GC315	BMS	1	0	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display	
+dat->khong	GC315	Modbus	1	0	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display	
+dat->khong	GC315	REMOTE	1	0	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display	
+dat->khong	GC315PLUS	5G	1	0	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	
+dat->khong	GC315PLUS	4G	1	0	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS	
+dat->khong	GC315PLUS	GSM/SMS	1	0	| Modbus TCP, as well as GPRS communication over Ethernet or 2G, | with Modbus RTU and Ethernet port with Modbus TCP	
+dat->khong	GC315LINK	RS485	1	0	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+dat->khong	GC315LINK	RS232	1	0	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+dat->khong	GC315LINK	BMS	1	0	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+dat->khong	GC315LINK	Modbus	1	0	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	
+doi_nguon	GC315LINK	REMOTE	1	1	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+doi_nguon	GC400	CAN	1	1	| 5.19.2 | CAN-BUS (JP) connection – only available for GC400x .....................................100	| ST.260 | Only GC400x. CAN 1 BUS-OFF
+doi_nguon	HGM6110N	BMS	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6110N	Modbus	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6110N	REMOTE	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6120N	BMS	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6120N	Modbus	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6120N	REMOTE	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6110NC	BMS	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_nguon	HGM6110NC	Modbus	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_nguon	HGM6120NC	BMS	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_nguon	HGM6120NC	Modbus	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	 RS485 communication port enables “three remote” functions via MODBUS protocol;
+doi_nguon	HGM6110CAN	BMS	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6110CAN	Modbus	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6110CAN	CAN	1	1	| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	HGM6110CAN/6120CAN has CAN port, HGM6110N/6120N and HGM6110NC/6120NC without.
+doi_nguon	HGM6110CAN	REMOTE	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6120CAN	BMS	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6120CAN	Modbus	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM6120CAN	CAN	1	1	| 13 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.......................................................................37	HGM6110CAN/6120CAN has CAN port, HGM6110N/6120N and HGM6110NC/6120NC without.
+doi_nguon	HGM6120CAN	REMOTE	1	1	13.5 CUMMINS GCS-MODBUS................................................................................................................38	13.5 CUMMINS GCS-MODBUS
+doi_nguon	HGM9510	USB	1	1	17 USB .........................................................................................................................................................	can be configured from front panel, and all parameters can be configured by USB interface (or RS485)
+doi_nguon	HGM9510	BMS	1	1	| 16.5 | CUMMINS GCS-MODBUS ............................................................................................................... 68	ModBus protocol;
+doi_nguon	HGM9510	Modbus	1	1	| 16.5 | CUMMINS GCS-MODBUS ............................................................................................................... 68	ModBus protocol;
+doi_nguon	HGM9510	CAN	1	1	16 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE..................................................................... 66	the exact failure mode information is indicated by the LCD display on the front panel. SAE J1939
+doi_nguon	HGM9510N	BMS	1	1	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_nguon	HGM9510N	Modbus	1	1	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_nguon	HGM9510N	CAN	1	1	22 CONNECTIONS OF CONTROLLER AND J1939 ENGINE.....................................................................118	the LCD. Controller has SAE J1939 port, and can communicate with various ECU (Engine Control Unit)
+doi_nguon	HGM9530N	BMS	1	1	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_nguon	HGM9530N	Modbus	1	1	| 22.5 | CUMMINS GCS-MODBUS............................................................................................................119	communication via MODBUS protocol;
+doi_nguon	HGM9530N	CAN	1	1	22 CONNECTIONS OF CONTROLLER AND J1939 ENGINE.....................................................................118	the LCD. Controller has SAE J1939 port, and can communicate with various ECU (Engine Control Unit)
+doi_nguon	HGM9610	GSM/SMS	1	1	14 GSM SHORT MESSAGE ALARM AND REMOTE CONTROL ................................................................. 58	| GSM | ● | ● | ● | ● | ● | ●
+doi_nguon	HGM9610	CAN	1	1	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE .................................................................... 60	♦ Equipped with CANBUS port and can communicate with J1939 genset. Not only can you monitor
+doi_nguon	HGM9620	GSM/SMS	1	1	14 GSM SHORT MESSAGE ALARM AND REMOTE CONTROL ................................................................. 58	| GSM | ● | ● | ● | ● | ● | ●
+doi_nguon	HGM9620	CAN	1	1	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE .................................................................... 60	♦ Equipped with CANBUS port and can communicate with J1939 genset. Not only can you monitor
+doi_nguon	HGM7210	GSM/SMS	1	1	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_nguon	HGM7210	BMS	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7210	Modbus	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7220	GSM/SMS	1	1	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_nguon	HGM7220	BMS	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7220	Modbus	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7210CAN	GSM/SMS	1	1	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_nguon	HGM7210CAN	BMS	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7210CAN	Modbus	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7210CAN	CAN	1	1	| 15 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE....................................................................... 43	| CAN (J1939) | ● | ●
+doi_nguon	HGM7220CAN	GSM/SMS	1	1	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL.................................................................... 42	| GSM | ● | ● | ● | ●
+doi_nguon	HGM7220CAN	BMS	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7220CAN	Modbus	1	1	15.5 CUMMINS GCS-MODBUS ................................................................................................................. 44	ModBus protocol (controller with RS485 port only);
+doi_nguon	HGM7220CAN	CAN	1	1	| 15 | CONNECTIONS OF CONTROLLER WITH J1939 ENGINE....................................................................... 43	| CAN (J1939) | ● | ●
+doi_nguon	HGM9420N	4G	1	1	19.1.1 4G ANTENNA PORT ............................................................................................................... 102	HGM9420N_HGM9420LT genset controller can connect with SGE02-4G network communication
+doi_nguon	HGM9420N	GSM/SMS	1	1	20 SMS MESSAGE ALARM AND REMOTE CONTROL ............................................................................. 105	Network communication module has SMS message function.
+doi_nguon	HGM9420N	Ethernet	1	1	17 ETHERNET PORT..................................................................................................................................100	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+doi_nguon	HGM9420N	BMS	1	1	| 21.5 | CUMMINS GCS-MODBUS ............................................................................................................. 109	remote communication, and remote adjusting) can be realized by MODBUS protocol;
+doi_nguon	HGM9420N	Modbus	1	1	| 21.5 | CUMMINS GCS-MODBUS ............................................................................................................. 109	remote communication, and remote adjusting) can be realized by MODBUS protocol;
+doi_nguon	HGM9420N	CAN	1	1	21 CONNECTIONS OF CONTROLLER AND J1939 ENGINE.....................................................................107	or RS485 port or Ethernet on PC. Controller fits with SAE J1939 port, which can communicate with
+doi_nguon	HGM9310	GSM/SMS	1	1	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL....................................63	| GSM | ● | ● | ● | ●
+doi_nguon	HGM9310	BMS	1	1	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_nguon	HGM9310	Modbus	1	1	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_nguon	HGM9320	GSM/SMS	1	1	| 14 | GSM SHORT MESSAGE ALARM AND REMOTE CONTROL....................................63	| GSM | ● | ● | ● | ●
+doi_nguon	HGM9320	BMS	1	1	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_nguon	HGM9320	Modbus	1	1	15.5 CUMMINS GCS-MODBUS....................................................................................67	communication via ModBus protocol (RS485 communication port is needed);
+doi_nguon	HGM9520	USB	1	1	16 USB....................................................................................................................................69	parameters can be configured from front panel, and all parameters can be configured by USB
+doi_nguon	HGM9520	BMS	1	1	| 15.5 | CUMMINS GCS-MODBUS...................................................................................................................62	communication via ModBus protocol.
+doi_nguon	HGM9520	Modbus	1	1	| 15.5 | CUMMINS GCS-MODBUS...................................................................................................................62	communication via ModBus protocol.
+doi_nguon	HGM9520	CAN	1	1	15 CONNECTIONS OF CONTROLLER WITH J1939 ENGINE.............................................60	the fault condition appears on LCD. HGM9520 controller has SAE J1939 interface that can
