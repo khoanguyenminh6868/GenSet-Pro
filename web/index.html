@@ -5870,7 +5870,7 @@ document.addEventListener("change", (e) => {
   if (e.target.dataset?.qfiles && state.open) { const list = [...e.target.files]; e.target.value = ""; addQuoteFiles(state.open, e.target.dataset.qfiles, list); }
   if (e.target.id === "dNote" && state.open) {
     const key = state.open, t = findTender(key), prev = state.tracked[key] || {};
-    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
+    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || histStage(key) || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
   }
 });
 // Dropping files on a project's upload box.
