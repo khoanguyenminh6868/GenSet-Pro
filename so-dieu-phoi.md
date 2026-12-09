@@ -11,24 +11,27 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (09/12/2026 06:05Z = 13:05 VN)
+## TRẠNG THÁI HIỆN TẠI (09/12/2026 09:20Z = 16:20 VN)
 
-- main = d7037514 (máy đã update-bot). 06:00Z merge #1411 (C), #1426, #1431 R217, #1433 (E), #1435 Web 3, #1436 (A); 05:20Z #1427, #1428. Codex nhóm B, C XONG.
-- Hạn mức tuần Claude gần hết (reset ~16/12): giao việc tiết kiệm (soát nhẹ dùng sonnet), Khoa 09/12: tìm datasheet để tuần sau.
-- Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT.
-- Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
+- main = 9b9e9eb7 (máy đã update-bot). 09/12 đã merge #1384–#1436 (trừ #1409 đóng, #1418 / #1387 mở), #1430 Gợi ý 3d, các PR bộ nhớ #1414 #1420 #1429 #1434 #1437 #1438. Codex nhóm B, C XONG.
+- Hạn mức tuần Claude gần hết (reset ~16/12): giao tiết kiệm (soát nhẹ dùng sonnet). Trước khi giao thêm / mở lại phiên xem context_usage, ≥ 45 % thì phiên mới.
+- Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT. Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
+- Git trên máy có lúc rất chậm: đọc trang-thai bằng `gh api repos/khoanguyenminh6868/GenSet-Pro/contents/trang-thai/<x>.md?ref=dieu-phoi --jq .content | base64 -d`.
 
-PR mở:
-- #1430 Gợi ý 3d ĐÃ MERGE 09/12 16:10 VN (điều phối tự đọc phần sửa 01ee4872; cờ tắt = main byte). Còn: đo agent chấm đầu phát ghép (chạy thử Gợi ý cờ bật 2–3 gói trên máy, chờ Khoa vì token tuần); soát #1430 N1–N3 không chặn; web nhãn altFill (PR sau).
-- #1387 KHÔNG ĐẠT lần 3 (L1 contKva cột 3 pha cho gói 1 pha; L2a thd / vreg nguồn ghi cả hai không đề mục → phase 3): `session_011tAj4NFPW5dVVMnGJzws3L` sửa. L2b chờ Khoa (vreg phần 1 pha dùng cho tổ máy 1 pha? đề xuất không).
-- #1418 brochure KHÔNG ĐẠT (L1 Mitsubishi "91% Load" ghi prime) + N1–N3 (Khoa chốt bỏ): phiên máy `session_011tAj4RUXMuUiaWTVL2fMCf` mở lại sửa. 1.130 / 1.130 số đúng ô; top 30 0 đổi.
-- Nên sửa nhỏ chưa làm: E gộp (#1421 SET_UNIT, #1422 quoteModel / SELLER_HOST, #1417 R088 / R219, #1428 R124 test, #1355 mất chuẩn hoá green-power, #1426 "6 từ" tiếng Việt, #1433 khoá số "ext"); A (#1435 R330 từ chối hộp thoại tính lỗi).
+Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn trước khi bật cờ:
+- PR web nhãn "Đầu phát ghép" (alternator.altFill): `session_011tAj4Q5Ct3g23NTZwQNdLa` (cloud sonnet) → trang-thai/goi-y-web-3d.md → soát → merge.
+- Chạy thử Gợi ý cờ bật 2–3 gói trên máy (đo agent chấm đầu phát ghép, thời gian lượt): CHỜ Khoa (token tuần).
+- Rồi bật cờ. Soát #1430 N1–N3 (không chặn) chưa làm.
+
+PR mở / đang sửa:
+- #1387 đầu phát theo số pha: phiên nối tiếp `session_011tAj4NZxxL5V1LuizoCFaK` (đọc nghiem-thu/ban-giao-s1l2-r1.md) sửa L1 contKva, L2a, L2b (Khoa chốt: vreg 1 pha KHÔNG dùng), N1 → soát lại.
+- #1418 brochure: phiên máy `session_011tAj4RUXMuUiaWTVL2fMCf` (mở lại) sửa L1 Mitsubishi "91% Load" + N1–N3 (Khoa chốt bỏ); đã đẩy 62da4a49 → soát lại.
+- #1440 (A API), #1442 (A spec-norm; sau merge có thể phải đăng lại bản chuẩn): soát `session_011tAj4Q4M3FaXRWPg1SKNcF` → trang-thai/soat-nhom-a.md.
 
 Phiên đang chạy khác:
-- Codex (máy, 09/12 16:07 VN): A `session_011tAj4SEMMv9KVFdvXwm9mH` (API, spec-norm, R024, R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273; config-bot.mjs sau #1430). Cloud: nên sửa bot #1405 N1 + #1397 `session_011tAj4R2oYBnxgJthDCQcqt` → trang-thai/nen-sua-bot.md.
-- agy lô 5: tiến trình nền bph3g906z ĐÃ DỪNG (phiên trước tắt); hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
-
-"Nên sửa" chưa giao (không chặn): #1391 (N1–N4), #1405 (N1 ocr-pdf --locate báo FAILED sai), #1385, #1397, #1389 (K1–K3), #1417 (R088, R219). Xem nghiem-thu/soat-*.md.
+- Codex (máy): A `session_011tAj4SEMMv9KVFdvXwm9mH` (đang R024, rồi R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Cloud: nên sửa bot #1405 N1 + #1397 `session_011tAj4R2oYBnxgJthDCQcqt` → trang-thai/nen-sua-bot.md.
+- agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
+- Lịch dò: send_later 60 phút (`trig_017Ac9bfwc9MHZybVf9Dmjt6` 10:13Z).
 
 Việc chưa giao (theo thứ tự):
 0. TUẦN SAU (Khoa 09/12, hết token tuần): (a) SDEC 113 model đọc thẳng sdec.vn bằng script; (b) Gemini web cho Perkins 127, Deutz 79, Baudouin 29, Lister-Petter 29, Volvo 27, Scania 19, Deere 18, Isuzu 14 (~340 model, ~9k token / model), mẻ 50, mở trang kiểm tay; hãng TQ để agy. Thử 30 model: genbid-workgygemini-web-thu	ong-ket.md (7 / 30 nguồn hãng).
