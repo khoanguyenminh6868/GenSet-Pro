@@ -1,5 +1,5 @@
-2026-12-09 UTC · phiên codex-sua-E (nhóm E Nhà cung cấp)
-Đang làm: R137 (wt-e-ctl, nhánh fix/e-ctl-module): đang test + chấm lại Gợi ý đã lưu; R289 (wt-e-volts, fix/e-volts): đang đo
-PR: chưa có
-Câu chờ Khoa: không
-Bị chặn: R300–R306 chờ PR #1389, #1385 (catalog.js); R154 + R276 chờ phiên brochure (maker-datasheets.mjs)
+2026-12-09 UTC · codex-sua-E · DỪNG do hết giới hạn sử dụng. Chưa push, chưa có PR (commit trên máy Khoa).
+R137 wt-e-ctl (fix/e-ctl-module, wip): còn đọc test (scratchpad test-ctl.log), chấm lại Gợi ý (cm\so-ab.txt), chạy lại r137-cmp, đo top 30, ghi bẫy CLAUDE.md, PR nháp
+R289 wt-e-volts (fix/e-volts): code + test xong; còn chạy check-all với Gợi ý đã lưu, PR nháp
+R219 wt-e-data (fix/e-mat-du-lieu): xong; còn R053, R088, R109, R150 rồi PR nháp
+Chưa làm: R296, R139, R140, phần còn lại. Chờ: R300–R306 (PR #1389, #1385), R154 + R276 (phiên brochure)
