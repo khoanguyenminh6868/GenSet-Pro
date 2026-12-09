@@ -52,11 +52,9 @@ Trang bị chặn: 403 cummins.com, perkins.com, yanmar.com, yangdong.net, techc
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- Codex C R193: giữ hành vi hiện tại (cố ý)? Đề xuất GIỮ.
-- Soát #1403 P1 (tải thiếu tệp): giữ như PR, chỉ sửa chú thích? Đề xuất GIỮ.
 - PR 3c Q1: luật "chỉ điền khi đầu phát đạt" ⇒ đo 24 lượt thực tế 0 dòng được điền. Tác giả đề xuất PR 3d: đưa nguồn "dòng khác cùng tổ máy của chính NCC" lên bước prep để agent chọn + chấm. Chờ soát #1409 cho ý kiến rồi hỏi Khoa.
 
-Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → thêm nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → thêm nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
