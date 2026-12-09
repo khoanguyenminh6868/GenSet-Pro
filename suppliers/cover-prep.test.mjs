@@ -294,12 +294,12 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   const body = (name) => { const i = src.indexOf(`async function ${name}(`); assert.ok(i >= 0, name); return src.slice(i, src.indexOf("\n}\n", i)); };
   // answer: quyết MỘT lần trước Promise.all của các cỡ máy, rồi truyền cho prep.
   const a = body("answer");
-  assert.ok(a.indexOf("await stdRunOf(suppliers)") >= 0 && a.indexOf("await stdRunOf(suppliers)") < a.indexOf("Promise.all(sizes.map"), "answer quyết trước khi chạy các cỡ");
+  assert.ok(a.indexOf("await stdRunOf(suppliers)") >= 0 && a.indexOf("await stdRunOf(suppliers)") < a.indexOf("settleAll(sizes"), "answer quyết trước khi chạy các cỡ");
   assert.match(a, /await prep\([^;]*\{ stdRun, ctlRun \}\)/);
   assert.equal((a.match(/stdRunOf\(/g) || []).length, 1);
   // Bản chuẩn BĐK (việc C bước 2, cờ GENBID_STD_CTL): cũng MỘT quyết định cho cả gói, trước các cỡ máy.
   assert.equal((a.match(/ctlRunOf\(/g) || []).length, 1);
-  assert.ok(a.indexOf("await ctlRunOf(suppliers)") >= 0 && a.indexOf("await ctlRunOf(suppliers)") < a.indexOf("Promise.all(sizes.map"));
+  assert.ok(a.indexOf("await ctlRunOf(suppliers)") >= 0 && a.indexOf("await ctlRunOf(suppliers)") < a.indexOf("settleAll(sizes"));
   // find: một lần cho mọi máy tìm (findPrep). Đối chiếu cấu hình mới (mergeFindIntoConfig → checkNewConfigs) KHÔNG nhận quyết định
   // đó: quyết LẠI một lần trên danh sách đã có NCC vừa thêm (A2, soát #1299).
   const f = body("find");

@@ -3163,7 +3163,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   top.forEach((r, i) => {
     const { e, u, a } = r, s = sup.get(u.supplierId);
     shown.add(u.supplierId);
-    if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}`, u.header.join(" "));
+    if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}\u0000${u.table ?? ""}`, u.header.join(" "));
     out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : u.other || "không ghi"}`,
       `- supplierId: ${u.supplierId}, n: ${u.n}${s ? `, quốc gia: ${s.country || "?"}, độ tin cậy: ${s.confidence}, vai trò: ${s.role}` : ""}`, rowText(u));
     if (u.specs?.length) out.push(`  thông số trong dòng: ${u.specs.map((x) => `${x.label} = ${x.value}`).join(" ; ")}`);
@@ -3287,7 +3287,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     out.push(`### ${x.model}`);
     for (const r of more) {
       shown.add(r.u.supplierId);
-      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}`, r.u.header.join(" "));
+      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}\u0000${r.u.table ?? ""}`, r.u.header.join(" "));
       out.push(`- supplierId: ${r.u.supplierId}, n: ${r.u.n}${r.u.genset ? `, tổ máy: ${r.u.genset}` : ""}${r.u.other ? `, đi kèm: ${r.u.other}` : ""}`, rowText(r.u));
     }
     out.push("");
@@ -3298,14 +3298,19 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     out.push(`## Động cơ khác trong khoảng công suất (${rest.length}, điểm thấp hơn; mỗi động cơ một dòng)`, "");
     for (const r of rest) {
       shown.add(r.u.supplierId);
-      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}`, r.u.header.join(" "));
+      if (r.u.header?.length) headers.set(`${r.u.supplierId} n ${r.u.n}\u0000${r.u.table ?? ""}`, r.u.header.join(" "));
       out.push(`- ${r.e.model}${r.e.make ? ` (${r.e.make})` : ""} — supplierId: ${r.u.supplierId}, n: ${r.u.n}`, rowText(r.u));
     }
     out.push("");
   }
   // A table's header is written once (it was repeated on every row); a header that took in the table's rows is cut.
   out.push("## Tiêu đề bảng (header của mỗi bảng supplierId n, dùng được cho sourceQuote)", "");
-  for (const [k, h] of headers) out.push(`- ${k}: ${h.length > 600 ? h.slice(0, 600) + " …" : h}`);
+  // R238: một trang nhiều bảng có header khác nhau thì mỗi bảng một dòng "… bảng <chỉ số>"; trang một header (hoặc không biết chỉ số bảng) như cũ.
+  const hdrLines = new Map(), hdrBase = new Map();
+  for (const [k, h] of headers) { const [base, tbl] = k.split("\u0000"); (hdrBase.get(base) || hdrBase.set(base, new Set()).get(base)).add(h); hdrLines.set(k, { base, tbl, h }); }
+  const hdrOut = new Map();
+  for (const { base, tbl, h } of hdrLines.values()) hdrOut.set(hdrBase.get(base).size > 1 && tbl !== "" ? `${base} bảng ${tbl}` : base, h);
+  for (const [k, h] of hdrOut) out.push(`- ${k}: ${h.length > 600 ? h.slice(0, 600) + " …" : h}`);
   // Every controller of the "Bộ điều khiển" list that has its maker's datasheet gets all its lines in controllers.md too
   // (an agent picking one past the 12 above used to find no datasheet and write `unclear`, e.g. DSE7410).
   const withSheet = new Set(ctls);
@@ -3443,6 +3448,14 @@ const rowPower = (u, cap) => {
   if (cap.rating === "standby") return Math.min(...Object.values(p).map((x) => x[unit] ?? 1e9), 1e9);
   return p.prime?.[unit] ?? (p.standby?.[unit] != null ? p.standby[unit] / (BP.STANDBY_FACTOR || 1.1) : p.rated?.[unit]) ?? 1e9;
 };
+
+// Chữ dùng để băm yêu cầu (R239, Khoa 09/12/2026 chọn b): tệp HSMT + chương webform + danh mục hàng của thông báo. KHÔNG gồm
+// `notice.info` (dòng "Trạng thái", "Thời điểm …" đổi theo tiến trình gói, không được làm Gợi ý lại đọc lại yêu cầu). Thông báo
+// không có chương / danh mục thì chữ y tệp HSMT (băm như main).
+export function reqHashTextOf(parts, notice) {
+  const more = notice ? [...(notice.chapters || []).map((c) => `### ${c.name || ""}\n${c.text || ""}`), notice.goods ? `### Danh mục hàng hóa\n${notice.goods}` : ""].filter((s) => s.trim()).join("\n\n") : "";
+  return parts.join("") + (more ? "\n\n--- Thông báo mời thầu ---\n" + more : "");
+}
 
 // The HSMT text of a tender (its files, then the notice); `parts` alone is what the requirements are read from.
 export async function hsmtTextOf(key, read = doc) {
@@ -3682,8 +3695,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   fs.writeFileSync(path.join(dir, "specs.json"), JSON.stringify((a?.technicalSpecs || []).map(({ item, requirement }) => ({ item, requirement }))), "utf8");
   // The requirements read last time, when the HSMT and Yêu cầu khác are the same (Khoa, 2026-11-02): Gợi ý lại only
   // matches the configurations again. Each quote is checked again by check.
-  // Only the HSMT files count: the notice is fetched again each time and its status changes.
-  const reqHash = reqHashOf(parts.join(""), extraOf(reqData)), prevReq = reqData.prevResult;
+  // R239 (Khoa 09/12/2026 chọn b): băm tệp HSMT + chương webform + danh mục hàng của thông báo (`reqHashTextOf`), KHÔNG băm `notice.info`.
+  const reqHash = reqHashOf(reqHashTextOf(parts, notice), extraOf(reqData)), prevReq = reqData.prevResult;
   const reuse = prevReq?.reqHash === reqHash && prevReq.requirements?.length && prevReq.requirements.every((r) => r.level && r.part && r.code && !r.unverified);
   if (reuse)fs.writeFileSync(path.join(dir, "requirements.json"), JSON.stringify(prevReq.requirements.filter((r) => !r.byCode).map(({ code, item, requirement, quote, from, part, level, parts }) => ({ code, item, requirement, quote, ...(from ? { from } : {}), part, level, ...(parts ? { parts: parts.map((p) => ({ item: p.item })) } : {}) })), null, 1), "utf8");
   const inputFiles = writeForRead(dir, "input.md", [
@@ -3789,16 +3802,33 @@ export function pdfToText(file, exec = execFileSync) {
 export async function save(dir, url, io = {}) {
   const { fetchImpl = fetch, fc = FC } = io;
   const webDir = path.join(dir, "web"); fs.mkdirSync(webDir, { recursive: true });
-  const n = fs.readdirSync(webDir).filter((f) => /^\d+\.txt$/.test(f)).length + 1;
-  let text = null, final = url, status = null, error = "";
+  // R241: số tệp = số lớn nhất đã có + 1 (không đếm tệp: khe trống / lệnh save song song đè trang); ghi cờ "wx", trùng thì lấy số kế.
+  const nextN = () => Math.max(0, ...fs.readdirSync(webDir).map((f) => /^(\d+)\.txt$/.exec(f)).filter(Boolean).map((m) => Number(m[1]))) + 1;
+  let n = nextN();
+  let text = null, final = url, status = null, error = "", tooBig = false;
   try {
     const r = await fetchImpl(url, { headers: { "User-Agent": UA, "Accept-Language": "en,zh-CN;q=0.8,vi;q=0.7" }, redirect: "follow", signal: AbortSignal.timeout(60000) });
     status = r.status;
     if (r.ok) {
-      const buf = Buffer.from(await r.arrayBuffer()), type = r.headers.get("content-type") || "";
+      // R242: đọc có giới hạn WEB_MAX_BYTES (như savePages), không arrayBuffer() hết trang.
+      const big = Number(r.headers?.get?.("content-length") || 0) > WEB_MAX_BYTES;
+      let buf = null;
+      if (big) tooBig = true;
+      else if (r.body && typeof r.body.getReader === "function") {
+        const chunks = []; let got = 0;
+        for (const reader = r.body.getReader(); ;) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          got += value.length; chunks.push(Buffer.from(value));
+          if (got > WEB_MAX_BYTES) { tooBig = true; await reader.cancel().catch(() => {}); break; }
+        }
+        if (!tooBig) buf = Buffer.concat(chunks);
+      } else { buf = Buffer.from(await r.arrayBuffer()); if (buf.length > WEB_MAX_BYTES) tooBig = true; }
+      if (tooBig) throw new Error(`trang quá lớn (> ${WEB_MAX_BYTES} byte)`);
+      const type = r.headers.get("content-type") || "";
       final = r.url || url;
       if (type.includes("pdf") || /\.pdf($|\?)/i.test(url)) {
-        const tmp = path.join(webDir, `${n}.pdf`); fs.writeFileSync(tmp, buf);
+        const tmp = path.join(webDir, `.save-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.pdf`); fs.writeFileSync(tmp, buf);
         try { text = pdfToText(tmp); } finally { fs.unlinkSync(tmp); }
       } else {
         const head = buf.subarray(0, 4000).toString("latin1");
@@ -3808,14 +3838,20 @@ export async function save(dir, url, io = {}) {
       }
     }
   } catch (e) { error = String(e?.cause?.code || e?.message || e); }
+  if (tooBig) throw new Error(error);
   let via = "";
   if (fc.hasKey() && fc.shouldRetry({ status, error, textLength: text == null ? null : text.trim().length })) {
     try { const f = await fc.scrape(url); text = f.markdown; final = f.url; via = "Via: firecrawl\n"; }
     catch (e) { if (text == null) throw new Error(`${status ? `HTTP ${status}` : error}; ${e.message}`); }
   }
   if (text == null) throw new Error(status ? `HTTP ${status}` : error || "không tải được");
-  const file = path.join(webDir, `${n}.txt`);
-  fs.writeFileSync(file, `URL: ${final}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n${via}\n${text}\n`, "utf8");
+  const body = `URL: ${final}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n${via}\n${text}\n`;
+  for (let tries = 0; ; tries++) {
+    // Số có thể đã bị lệnh save khác lấy trong lúc chờ mạng: tính lại số lớn nhất + 1 rồi ghi với cờ "wx".
+    if (tries) n = nextN();
+    try { fs.writeFileSync(path.join(webDir, `${n}.txt`), body, { encoding: "utf8", flag: "wx" }); break; }
+    catch (e) { if (e?.code !== "EEXIST" || tries >= 50) throw e; n = Math.max(n, nextN()); }
+  }
   return `web/${n}.txt`;
 }
 
@@ -3963,7 +3999,8 @@ export function webPowerOf(c, readWeb = () => null) {
 export function webInBand(p, cap) {
   if (!p || !(cap?.value > 0)) return true;
   const b = bandOf(cap), f = BP.STANDBY_FACTOR || 1.1, unit = (k) => (cap.unit === "kW" ? k * 0.8 : k);
-  const reads = p.rating === "prime" ? [p.kVA] : p.rating === "standby" ? [p.kVA / f] : [p.kVA, p.kVA / f];
+  // R243: cỡ của lượt ghi dự phòng (cap.rating standby) thì số dự phòng so thẳng với cỡ đó, không chia 1,1.
+  const reads = cap.rating === "standby" && p.rating === "standby" ? [p.kVA] : p.rating === "prime" ? [p.kVA] : p.rating === "standby" ? [p.kVA / f] : [p.kVA, p.kVA / f];
   return reads.some((k) => unit(k) >= cap.value * b.low && unit(k) <= cap.value * b.high + 1e-9);
 }
 const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích danh)`;
@@ -4827,7 +4864,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     oneSourceChecks(c);
     // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
     stdOtherChecks(c, result.requirements || [], stdOther || result.stdOther || null);
-    if (!c.suppliers.length) c.gaps = [...(c.gaps || []), "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này."];
+    // R247: check lũy đẳng: không thêm lại câu đã có.
+    const NO_SUP_GAP = "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này.";
+    if (!c.suppliers.length && !(c.gaps || []).includes(NO_SUP_GAP)) c.gaps = [...(c.gaps || []), NO_SUP_GAP];
   }
   clarifyOf(result, hsmtText, combo, problems, { scan: !sized });
   // Tổ máy HSMT nêu đích danh: c.named / c.equivalent, result.named, result.namedWarn and its question (after clarifyOf,
@@ -5573,7 +5612,8 @@ export const ratingsFor = (map, model) => {
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };
 export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
-  const ids = (suppliers || []).map((s) => s?.id).join(",");
+  // R253: khoá cache gồm dấu thay đổi của từng NCC (số nguồn + nguồn cuối), không chỉ danh sách id: NCC cũ có nguồn mới trong cùng tiến trình runAll.
+  const ids = (suppliers || []).map((s) => { const l = s?.sources || []; return `${s?.id}:${l.length}:${l.length ? `${l[l.length - 1]?.n}@${l[l.length - 1]?.accessedAt ?? ""}` : ""}`; }).join(",");
   if (RT_CACHE?.ids === ids && RT_CACHE.dir === dir) return RT_CACHE;
   const alt = new Map(), eng = new Map(), attr = new Map(), add = (m, k, x) => m.set(k, [...(m.get(k) || []), x]);
   for (const s of suppliers || []) {
@@ -5657,7 +5697,10 @@ export function altColumns(list, { hz, rating = "prime", reqs = [], phase = 3 } 
   const range = (k) => { const v = sel.map((x) => x[k]).filter((y) => y != null); return v.length ? { min: Math.min(...v), max: Math.max(...v) } : null; };
   const e = range("eff"), kv = range("kVA");
   const src = { lines: [...new Set(sel.flatMap((x) => x.lines))].slice(0, 12), supplierId: sel[0].supplierId, n: sel[0].n, url: sel[0].url };
-  return { label, src, kVA: kv, eff: e ? { ...e, label: `datasheet ${sel[0].model}: ${label}`, src } : null };
+  // R254: mỗi đầu dải (min / max) ghi đúng tờ của dòng cho số đó; `src` giữ như cũ (tờ đầu tiên, mọi dòng).
+  const endSrc = (k, pick) => { const v = sel.filter((x) => x[k] != null); if (!v.length) return null; const x = v.reduce((a, b) => (pick(b[k], a[k]) ? b : a)); return { lines: (x.lines || []).slice(0, 12), supplierId: x.supplierId, n: x.n, url: x.url }; };
+  const srcs = (k) => ({ min: endSrc(k, (b, a) => b < a), max: endSrc(k, (b, a) => b > a) });
+  return { label, src, srcs: { kVA: srcs("kVA"), eff: srcs("eff") }, kVA: kv, eff: e ? { ...e, label: `datasheet ${sel[0].model}: ${label}`, src, srcs: srcs("eff") } : null };
 }
 // ---------- Đầu phát theo datasheet hãng (dau-phat-hang B, Khoa 20/11/2026) ----------
 // "Miễn sao đạt yêu cầu của hsmt thì cứ gợi ý": an alternator need not be one a supplier's genset row names. The code reads
@@ -6508,7 +6551,7 @@ export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKv
   // HSMT's voltage. Still a question, never a warning (điều phối 2026-11-10).
   const labP = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: "prime", reqs, phase: phase === 1 ? 1 : 3 });
   if (labP?.kVA && setKva) {
-    out.altKva = { min: labP.kVA.min, max: labP.kVA.max, need: setKva, status: labP.kVA.max < setKva - 0.5 ? "below" : "any", labeled: labP.label, src: labP.src };
+    out.altKva = { min: labP.kVA.min, max: labP.kVA.max, need: setKva, status: labP.kVA.max < setKva - 0.5 ? "below" : "any", labeled: labP.label, src: labP.src, srcs: labP.srcs.kVA };
     if (out.altKva.status === "below") asks.push({ part: "alternator", item: "Công suất định mức đầu phát", requirement: `≥ ${fmt(setKva)} kVA (prime của tổ máy)`, kind: "model", status: "unclear",
       ask: `Xác nhận kVA định mức đầu phát ở cấp nhiệt chào (datasheet ghi ${labP.label}: lớn nhất ${fmt(labP.kVA.max)} kVA)` });
   }
@@ -7881,13 +7924,15 @@ export function sameSupplier(e, existing) {
   return hits.length === 1 ? hits[0] : null;
 }
 export function catalogRecords(entries, { existing, readWeb, today, keepSeller = false }) {
-  const out = [];
+  const out = [], prior = new Map();
   for (const e of Array.isArray(entries) ? entries : []) {
     const asked = String(e?.id || "");
     if (!/^[a-z0-9-]+$/.test(asked)) { out.push({ id: asked, error: "id không hợp lệ" }); continue; }
     // `from`: the id the agent wrote, when the entry went into the record it duplicates (result.json still names it).
     const same = existing.has(asked) ? null : sameSupplier(e, existing), id = same ? same.id : asked, from = same ? { from: asked } : {};
-    const old = existing.get(id) || null, files = {}, nmap = new Map(), sources = [], skippedSources = [], gone = new Set();
+    // R263: hai mục cùng một NCC trong một lượt: mục sau xây tiếp trên bản ghi mục trước vừa dựng (số nguồn, tệp, bảng nối tiếp),
+    // không dùng lại bản ghi ban đầu (cấp trùng số nguồn, đè tệp và bản ghi của mục trước).
+    const old = prior.get(id) || existing.get(id) || null, files = {}, nmap = new Map(), sources = [], skippedSources = [], gone = new Set();
     const self = old || { id, role: e.role, website: e.website || null, names: namesOf(e.names), sources: [] };
     const pool = [...existing.values(), ...(old ? [] : [self])];
     // 2001–2999: pages of internet finds; 3001–3999 belong to controllers.mjs --crawl.
@@ -7922,7 +7967,8 @@ export function catalogRecords(entries, { existing, readWeb, today, keepSeller =
         founded: null, relatedIds: [], strengths: fil(e.strengths, keepRef).map((x) => ({ ...x, src: re(x.src) })), productLines: lines,
         certifications: fil(e.certifications, keepRef).map((x) => ({ ...x, src: re(x.src) })), exportMarkets: [], missing: e.missing || [],
         sources, confidence: e.confidence, checkedAt: today, checkedBy: "config-bot", specTables: tables, ...(ctrls.length ? { controllers: ctrls } : {}), id };
-    out.push({ id, ...from, rec, files, nmap, isNew: !old, tables: tables.length, ...(skippedSources.length ? { skippedSources, droppedParts } : {}) });
+    prior.set(id, rec);
+    out.push({ id, ...from, rec, files, nmap, isNew: !existing.get(id), tables: tables.length, ...(skippedSources.length ? { skippedSources, droppedParts } : {}) });
   }
   return out;
 }
@@ -7975,7 +8021,9 @@ export async function addToCatalog(dir, key, suppliers, opts = {}) {
         continue;
       }
       fs.writeFileSync(recFile, JSON.stringify(x.rec, null, 2) + "\n", "utf8");
-      records.push(x.rec);
+      // R263: hai mục cùng NCC: bản sau đã gồm bản trước, chỉ đăng bản sau.
+      const dup = records.findIndex((r) => r.id === x.id);
+      if (dup >= 0) records[dup] = x.rec; else records.push(x.rec);
       added.push({ supplierId: x.id, ...(x.from ? { from: x.from } : {}), name: x.rec.names?.en || x.rec.names?.zh || x.id, isNew: x.isNew, tables: x.tables, nmap: Object.fromEntries(x.nmap), ...(x.skippedSources ? { skippedSources: x.skippedSources, droppedParts: x.droppedParts } : {}) });
     }
     // GENBID_CATALOG_DRY=1: check only, nothing is posted or pushed.
@@ -8024,15 +8072,35 @@ export function agentInput(dir, task = "", { scripts = true } = {}) {
 // internet finds join the catalog one size after another (each its own branch), then each is checked like a tender
 // of one size. configmatch/<key> then holds result.sizes = [{ cap, kva, qty, label, quote, result | error }], each
 // result as for one size; origin, originAuto and extra are the run's.
+// R272: yêu cầu configreq hiện trên web mới hơn yêu cầu lượt này đang trả lời (gửi trong lúc chạy)? Khi đó không ghi đè nó.
+export const requestNewer = (cur, req) => !!(cur?.requestedAt && req?.requestedAt && String(cur.requestedAt) > String(req.requestedAt));
+// R266: chạy fn cho mọi phần tử, CHỜ tất cả xong (kể cả lỗi) → [{ ok: true, value } | { ok: false, error }] theo thứ tự.
+export const settleAll = async (items, fn) => (await Promise.allSettled(items.map((x, i) => fn(x, i)))).map((s) => (s.status === "fulfilled" ? { ok: true, value: s.value } : { ok: false, error: s.reason }));
+// R267: lượt agent của một cỡ đã xong: dừng giữa chừng (timeout, bị kill, kết thúc lỗi) mà có kết quả cũ thì giữ kết quả cũ (ghi chú) — xét
+// TRƯỚC khi đòi result.json (lượt bị dừng thường không có tệp). → { kept, stopped } | { error } | {} (đọc result.json như thường).
+export function runOutcome(dir, r, prevResult, now = new Date()) {
+  const stopped = RG.stoppedNote(RG.readTrace(r.stdout || "").end, r.error?.message || "");
+  if (stopped && prevResult?.configs) {
+    const kept = JSON.parse(JSON.stringify(prevResult));
+    kept.notes = [...(kept.notes || []).filter((n) => !/^Lượt Gợi ý lại lúc .* bị dừng giữa chừng/.test(n)), `Lượt Gợi ý lại lúc ${now.toISOString().slice(0, 16).replace("T", " ")} UTC bị dừng giữa chừng (${stopped}); đang hiển thị kết quả lần trước — bấm Gợi ý lại.`];
+    return { kept, stopped };
+  }
+  if (!fs.existsSync(path.join(dir, "result.json"))) return { error: `Agent không trả kết quả${r.error ? `: ${r.error.message}` : r.status ? ` (mã ${r.status})` : ""}.` };
+  return {};
+}
 async function answer(req, suppliers) {
   const key = req.key, base = path.join(os.tmpdir(), "genbid-config", key);
   fs.rmSync(base, { recursive: true, force: true });
   let posted = null;
   // configreq keeps the request's own fields and gets doneAt (+ error); configmatch carries the verified result.
-  const done = ({ result, error }) => {
+  const done = async ({ result, error }) => {
     const at = new Date().toISOString();
     const reqData = { notifyNo: req.notifyNo || key, bidName: req.bidName, origin: req.origin, extra: req.extra, requestedAt: req.requestedAt, by: req.by, from: req.from, auto: req.auto, basis: req.basis, doneAt: at, error: error || "" };
-    return post([...(result ? [{ coll: "configmatch", id: key, data: { at, result } }] : []), { coll: "configreq", id: key, data: JSON.parse(JSON.stringify(reqData)) }]);
+    // R272: đọc lại configreq trước khi ghi: yêu cầu mới hơn (gửi trong lúc chạy) không bị đè bằng requestedAt cũ + doneAt.
+    const cur = await doc("configreq", key).catch(() => null);
+    const keepReq = requestNewer(cur, req);
+    const rows = [...(result ? [{ coll: "configmatch", id: key, data: { at, result } }] : []), ...(keepReq ? [] : [{ coll: "configreq", id: key, data: JSON.parse(JSON.stringify(reqData)) }])];
+    return rows.length ? post(rows) : null;
   };
   try {
     // A request Sync sent on the name alone (2026-11-06 audit: IB2600599817 buys fuel for generators and still got a
@@ -8052,7 +8120,8 @@ async function answer(req, suppliers) {
     const stdRun = await stdRunOf(suppliers);
     // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định bật, "0" tắt → null): cũng MỘT quyết định cho cả gói.
     const ctlRun = await ctlRunOf(suppliers);
-    const runs = await Promise.all(sizes.map(async (size, i) => {
+    // R266: chờ MỌI cỡ chạy xong (allSettled) rồi mới xử lý / dọn `base`: một cỡ lỗi ở prep không được làm `finally` xoá thư mục khi cỡ khác còn chạy.
+    const runs = await settleAll(sizes, async (size, i) => {
       const dir = size ? path.join(base, String(i + 1)) : base, tag = size ? `${key}-${i + 1}` : key;
       // Gợi ý lại reuses the requirements read last time for the same size (prep, requirements.json).
       const prevResult = size ? prev?.sizes?.find((x) => sameSize(x, size))?.result : prev?.sizes ? null : prev;
@@ -8061,22 +8130,26 @@ async function answer(req, suppliers) {
       fs.writeFileSync(path.join(os.tmpdir(), `genbid-config-${tag}.log`), `${r.stdout || ""}
 ${r.stderr || ""}`, "utf8");
       return { dir, info, r, size, i, prevResult };
-    }));
+    });
     let all = suppliers, hist = null, investor = null;
-    const outs = [];
-    for (const { dir, info, r, size, i, prevResult } of runs) {
+    const outs = [], prunes = [];
+    for (const [si, run] of runs.entries()) {
+      if (!run.ok) {
+        // Cỡ lỗi từ prep / agent: chỉ cỡ đó báo lỗi, các cỡ khác vẫn có kết quả; gói một cỡ thì lỗi cả gói như trước.
+        if (!sizes[si]) throw run.error;
+        outs.push({ size: sizes[si], error: run.error?.message || String(run.error) });
+        continue;
+      }
+      const { dir, info, r, size, i, prevResult } = run.value;
       try {
-        if (!fs.existsSync(path.join(dir, "result.json"))) throw new Error(`Agent không trả kết quả${r.error ? `: ${r.error.message}` : r.status ? ` (mã ${r.status})` : ""}.`);
-        // A run stopped half-way (timeout, killed, an error end) may have left a result.json half written: it is not
-        // taken as a full answer. The last result of this size stays, with a note; none → the half result, with the note.
-        const stopped = RG.stoppedNote(RG.readTrace(r.stdout || "").end, r.error?.message || "");
-        if (stopped && prevResult?.configs) {
-          const kept = JSON.parse(JSON.stringify(prevResult));
-          kept.notes = [...(kept.notes || []).filter((n) => !/^Lượt Gợi ý lại lúc .* bị dừng giữa chừng/.test(n)), `Lượt Gợi ý lại lúc ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC bị dừng giữa chừng (${stopped}); đang hiển thị kết quả lần trước — bấm Gợi ý lại.`];
-          console.log(`${key}${size ? ` máy ${size.label}` : ""}: lượt agent bị dừng giữa chừng (${stopped}) — giữ kết quả lần trước`);
-          outs.push({ size, result: kept, problems: [] });
+        // R267: xét "dừng giữa chừng" TRƯỚC khi đòi result.json (lượt bị dừng thường không có tệp: kết quả cũ của cỡ này phải được giữ).
+        const early = runOutcome(dir, r, prevResult);
+        if (early.kept) {
+          console.log(`${key}${size ? ` máy ${size.label}` : ""}: lượt agent bị dừng giữa chừng (${early.stopped}) — giữ kết quả lần trước`);
+          outs.push({ size, result: early.kept, problems: [] });
           continue;
         }
+        if (early.error) throw new Error(early.error);
         // Internet finds that pass verify.mjs join the catalog first, so the configuration's suppliers can point at them.
         const opts = size ? { branch: `catalog/${key.toLowerCase()}-${i + 1}`, title: `Danh mục: bổ sung từ Gợi ý cấu hình ${key} (máy ${size.label})` } : {};
         const { added, records } = await addToCatalog(dir, key, all, opts).catch((e) => ({ added: [{ error: `Chưa bổ sung được vào danh mục: ${e.message}` }], records: [] }));
@@ -8115,12 +8188,16 @@ ${r.stderr || ""}`, "utf8");
         try {
           const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
           const kept = keepFound(result, prevResult, { suppliers: all, origin: info.origin, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, readWeb: savedReader(), ctlStd,
-            reqHash: (result.requirements || []).some((x) => x.unverified) ? "" : info.reqHash });
+            // R273: băm của lượt này luôn truyền (kể cả khi có yêu cầu unverified): so với reqHash lần trước là so ĐÚNG chữ HSMT + Yêu cầu khác,
+            // không rơi về so tập mã yêu cầu (cùng tập mã mà HSMT đổi vẫn bị coi là cùng lần đọc). Lần trước không có băm thì so tập mã như cũ.
+            reqHash: info.reqHash });
           if (kept.configs || kept.suppliers || kept.web) console.log(`${key}${size ? ` máy ${size.label}` : ""}: giữ lại từ Tìm NCC ${kept.configs} cấu hình, ${kept.suppliers} nhà cung cấp; từ internet ${kept.web || 0} cấu hình`);
         } catch (e) { console.log(`${key}: chưa giữ lại được kết quả Tìm NCC trước (${e.message})`); }
         // The internet pages of the configurations chosen, for the next run to check a kept one against (savePages).
         try {
-          const sp = savePages(result, dir, { key, size, suppliers: all });
+          // R270: trang cũ chỉ xoá SAU khi kết quả mới đã đăng (prunes chạy sau `done`).
+          const sp = savePages(result, dir, { key, size, suppliers: all, deferPrune: true });
+          if (sp.prune) prunes.push(sp.prune);
           if (sp.saved || sp.catalog || sp.skipped.length) console.log(`${key}${size ? ` máy ${size.label}` : ""}: lưu trang internet ${sp.saved} tệp, ${sp.catalog} trang đã có trong danh mục${sp.skipped.length ? `; chưa lưu: ${sp.skipped.join("; ")}` : ""}`);
         } catch (e) { console.log(`${key}: chưa lưu được trang internet (${e.message})`); }
         // Won goods as a tie-break between configurations the checks rank alike. No history, no tie-break.
@@ -8151,6 +8228,7 @@ ${r.stderr || ""}`, "utf8");
     } else result = outs[0].result;
     await done({ result, error: "" });
     posted = result;
+    for (const p of prunes) { try { p(); } catch {} }
     console.log(`${key}: ${outs.map((o) => `${o.size ? `máy ${o.size.label}: ` : ""}${o.result ? `${o.result.configs.length} cấu hình${o.problems.length ? `, ${o.problems.length} điểm chưa khớp nguồn` : ""}` : `lỗi ${o.error}`}`).join("; ")}`);
   } catch (e) {
     await done({ error: e.message || String(e) }).catch(() => {});
@@ -8655,6 +8733,9 @@ export const WEB_KEEP = 2, WEB_PAGES = 12, WEB_MAX_BYTES = 2 * 1024 * 1024;
 const CONFIG_WEB = process.env.GENBID_CONFIG_WEB || path.join(path.dirname(TOKEN_FILE), "genbid-work", "config-web");
 const isWebCfg = (c) => PARTS.some((p) => c?.[p]?.src?.kind === "internet");
 const urlKey = (u) => String(u || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "").toLowerCase();
+// R269: khoá TÊN TỆP trang lưu: chỉ host hạ chữ thường (đường dẫn phân biệt hoa thường: /ModelA.pdf ≠ /modela.pdf). `urlKey` (hạ cả
+// đường dẫn) chỉ còn để khớp URL với nguồn của NCC (lỏng như cũ). Tệp đã lưu đọc theo `src.saved` nên tên cũ vẫn đọc được.
+export const fileUrlKey = (u) => String(u || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "").replace(/^[^/?#]*/, (h) => h.toLowerCase());
 const pageUrl = (txt) => ((txt || "").split("\n", 1)[0] || "").replace(/^URL:\s*/, "").trim();
 // The supplier record's source of this URL with its page saved in the repo. One URL may be saved twice, read apart
 // differently (Rehlko d440-0525.pdf: n 2003 and 2008): the one holding `quote` first.
@@ -8708,7 +8789,9 @@ export function restoreWeb(current, older, { suppliers = [], hsmtText = "", root
 export const sizeTag = (size) => (size ? `${size.kva ?? size.cap?.value}${size.kva != null ? "kVA" : size.cap?.unit || ""}`.replace(/[^\w.-]/g, "") : "all");
 // Keeps the pages of the configurations in `result` (src.saved), webRank on each configuration the agent took from the
 // internet, and removes the pages of that size no configuration points at any more. Returns { catalog, saved, skipped }.
-export function savePages(result, dir, { key, size = null, suppliers = [], root = CONFIG_WEB, sourcesDir = path.join(ROOT, "sources") } = {}) {
+// R270: `deferPrune: true` thì KHÔNG xoá trang cũ ngay; trả `out.prune()` để gọi sau khi kết quả mới đã đăng thành công
+// (đăng lỗi thì kết quả cũ trên web vẫn đọc được trang của nó).
+export function savePages(result, dir, { key, size = null, suppliers = [], root = CONFIG_WEB, sourcesDir = path.join(ROOT, "sources"), deferPrune = false } = {}) {
   const out = { catalog: 0, saved: 0, skipped: [] }, rel = `${String(key).replace(/[^\w-]/g, "")}/${sizeTag(size)}`, folder = path.join(root, rel), used = new Set();
   for (const c of result.configs || []) {
     if (isWebCfg(c) && c.webRank == null) c.webRank = c.rank;
@@ -8724,14 +8807,15 @@ export function savePages(result, dir, { key, size = null, suppliers = [], root 
       if (cat && (holds || !txt)) { src.saved = cat; out.catalog++; continue; }
       if (!txt) { out.skipped.push(`${part} ${c[part].model}: không có trang`); continue; }
       if (Buffer.byteLength(txt) > WEB_MAX_BYTES) { out.skipped.push(`${part} ${c[part].model}: trang quá lớn`); continue; }
-      const name = `${createHash("sha1").update(urlKey(url) || txt).digest("hex").slice(0, 12)}.txt`;
+      const name = `${createHash("sha1").update(fileUrlKey(url) || txt).digest("hex").slice(0, 12)}.txt`;
       if (!used.has(name) && used.size >= WEB_PAGES) { out.skipped.push(`${part} ${c[part].model}: quá ${WEB_PAGES} trang`); continue; }
       fs.mkdirSync(folder, { recursive: true });
       if (!used.has(name)) { fs.writeFileSync(path.join(folder, name), txt, "utf8"); out.saved++; }
       used.add(name); src.saved = `${rel}/${name}`;
     }
   }
-  if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder)) if (!used.has(f)) fs.rmSync(path.join(folder, f), { force: true });
+  const prune = () => { if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder)) if (!used.has(f)) fs.rmSync(path.join(folder, f), { force: true }); };
+  if (deferPrune) out.prune = prune; else prune();
   return out;
 }
 const mergeText = (m) => (!m ? "chưa có cấu hình gợi ý để bổ sung (bấm Gợi ý)" : !m.joined.length && !m.created.length ? "không có dòng bảng nào đúng công suất và xuất xứ để bổ sung vào cấu hình" : [m.joined.length && `bổ sung ${m.joined.map((j) => `${j.supplierId} vào cấu hình #${j.rank}${j.label ? ` máy ${j.label}` : ""}`).join(", ")}`, m.created.length && `thêm ${m.created.length} cấu hình mới${m.checked?.checked ? ` (đã đối chiếu HSMT ${m.checked.checked} cấu hình)` : " (chưa đối chiếu đủ HSMT)"}, mỗi cấu hình chỉ có nhà cung cấp vừa tìm được (${m.created.map((c) => c.supplierId).join(", ")})`].filter(Boolean).join("; "));
