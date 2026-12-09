@@ -11,24 +11,22 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (09/12/2026 04:05Z = 11:05 VN)
+## TRẠNG THÁI HIỆN TẠI (09/12/2026 06:05Z = 13:05 VN)
 
-- main có thêm #1421, #1422, #1424 (E), #1425, #1432 (A) lúc 04:50Z (chưa update-bot). Trước: ec1bcf48. 04:50Z merge #1412, #1423 (A), #1410, #1413 (C); 04:00Z #1408, #1416, #1419, #1389, #1417, #1415. Trước đó 09/12: #1384–#1407, #1414, #1420, #1429.
-- Hạn mức tuần Claude "allowed_warning" (reset ~16/12): giao việc tiết kiệm.
-- Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT (gợi ý PR 1–4 + 3b đã merge; PR 3c = #1409 mở). Sau 3c: chạy thử 2–3 gói trên máy với cờ bật.
+- main = d7037514 (máy đã update-bot). 06:00Z merge #1411 (C), #1426, #1431 R217, #1433 (E), #1435 Web 3, #1436 (A); 05:20Z #1427, #1428. Codex nhóm B, C XONG.
+- Hạn mức tuần Claude gần hết (reset ~16/12): giao việc tiết kiệm (soát nhẹ dùng sonnet), Khoa 09/12: tìm datasheet để tuần sau.
+- Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT.
 - Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 
 PR mở:
-- Codex A: #1425, #1432 ĐÃ MERGE; phiên soát chờ PR A mới `session_011tAj4NLxMwN3u1DsEC6NHr` → trang-thai/soat-nhom-a.md. Nên sửa #1412 ("Đã lưu" gói A ở gói B) + #1408 N1: PR nhỏ sau.
-- #1387 (6aae4c87, đã sửa L2 + luật hai số pha) + #1418 brochure: soát `session_011tAj4QDrY8AMcLhFnrStdd` → trang-thai/soat-1418-1387.md. Cũ: KHÔNG ĐẠT lần 2 (L2: 29 / 565 nguồn ghi số pha ra null — himoinsa ×26, aosif, sanq-power): đã trả `session_011tAj4NFPW5dVVMnGJzws3L` sửa + đo + gộp main.
-- #1409 ĐÃ ĐÓNG, thay bằng #1430 Gợi ý PR 3d (d99831bc; luật Khoa: ghép BẤT CỨ đầu phát nào đạt HSMT, agent chấm ở prep; 11 / 17 cấu hình 3c có ứng viên; agent chấm đạt CHƯA đo → chạy thử trên máy sau merge). Soát `session_011tAj4PoKfBkbbQ5kBCMESv` → trang-thai/soat-1430.md. Tác giả `session_011tAj4RYPmoYFEUZ8oUjYqm` chờ. 3d merge → giao Codex nhóm D.
-- Codex C: #1411 KHÔNG ĐẠT (CI bot đỏ sau gộp main, test giả thiếu items) → phiên C `session_011tAj4SBFaQvzotPEwcfjii` sửa. Còn lại nhóm C đã merge.
-- Codex E: #1421, #1422, #1424 ĐÃ MERGE; #1426 sửa trước merge (phủ định dấu phẩy); #1427, #1428, #1431 (R217), #1433 đang soát `session_011tAj4RyjnEdqa6cyNaRMKL` → trang-thai/soat-1417.md.
+- #1430 Gợi ý 3d KHÔNG ĐẠT nhỏ (L1 câu "785,7 kVA" suy giảm; dành ≥ 1 chỗ ứng viên tờ hãng): tác giả `session_011tAj4RYPmoYFEUZ8oUjYqm` (mở lại) sửa. Q2 giữ. Merge → đo agent trên máy (2–3 gói cờ bật) + giao Codex nhóm D.
+- #1387 KHÔNG ĐẠT lần 3 (L1 contKva cột 3 pha cho gói 1 pha; L2a thd / vreg nguồn ghi cả hai không đề mục → phase 3): `session_011tAj4NFPW5dVVMnGJzws3L` sửa. L2b chờ Khoa (vreg phần 1 pha dùng cho tổ máy 1 pha? đề xuất không).
+- #1418 brochure KHÔNG ĐẠT (L1 Mitsubishi cột "91% Load" ghi prime, 13 số) + N1–N3 chờ Khoa; phiên tác giả (máy) đã đóng → giao lại khi Khoa trả lời. 1.130 / 1.130 số đúng ô; top 30 0 đổi.
+- Nên sửa nhỏ chưa làm: E gộp (#1421 SET_UNIT, #1422 quoteModel / SELLER_HOST, #1417 R088 / R219, #1428 R124 test, #1355 mất chuẩn hoá green-power, #1426 "6 từ" tiếng Việt, #1433 khoá số "ext"); A (#1435 R330 từ chối hộp thoại tính lỗi).
 
 Phiên đang chạy khác:
-- Brochure nhiều model trên MÁY `session_011tAj4RUXMuUiaWTVL2fMCf`: test / verify xong (339 động cơ có công suất từ brochure), đang đo top 30 + mở PR.
-- Codex A `session_011tAj4PEN1YJg6HqJ6sdFpX` (Web 2 còn R316, R317, R331, R334, R337; rồi Web 3, API, spec-norm, R024; cuối cùng R321 trọn = đổi id hsmttext cả web + bot, đọc được id cũ). Codex E `session_011tAj4SPM65MspA9CtfhEWZ` (R137 chấm lại Gợi ý, rồi R289). Nhóm B XONG (phiên đã đóng).
-- agy lô 5 (genbid-work\agy\datasheet-lo5, tiến trình nền máy): 315 / 2.460, hết hạn mức gemini tới ~14/12, script tự chờ — đừng chạy lại. Xong → kiểm như lô 4.
+- Codex A `session_011tAj4PEN1YJg6HqJ6sdFpX` (API + test, spec-norm, R024; cuối cùng R321 trọn). Codex E `session_011tAj4SPM65MspA9CtfhEWZ` (R137, R289, R292, PR gộp nên sửa).
+- agy lô 5: tiến trình nền bph3g906z ĐÃ DỪNG (phiên trước tắt); hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 
 "Nên sửa" chưa giao (không chặn): #1391 (N1–N4), #1405 (N1 ocr-pdf --locate báo FAILED sai), #1385, #1397, #1389 (K1–K3), #1417 (R088, R219). Xem nghiem-thu/soat-*.md.
 
