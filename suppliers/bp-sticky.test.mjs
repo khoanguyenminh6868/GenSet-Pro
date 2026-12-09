@@ -71,8 +71,13 @@ test("bp-sticky: khoá so sánh đổi hoặc buộc tay → xếp lại toàn b
   assert.equal(ratingSig({ ...base }), sig);
   // Not a change: spacing / case of the requirement text.
   assert.equal(ratingSig({ ...base, cfgText: "  động cơ  weichai; VỎ cách âm " }), sig);
+  // Controller / HSMT text: same value (spacing, case) is not a change; two different controllers or texts are.
+  const c1 = ratingSig({ ...base, first: { ...base.first, controller: { make: "Deep Sea", model: "DSE7320" } }, hsmtText: "Bộ điều khiển RS485" });
+  assert.equal(ratingSig({ ...base, first: { ...base.first, controller: { make: "deep sea", model: "dse7320" } }, hsmtText: " bộ điều khiển  RS485 " }), c1);
+  assert.notEqual(ratingSig({ ...base, first: { ...base.first, controller: { make: "Deep Sea", model: "DSE7420" } }, hsmtText: "Bộ điều khiển RS485" }), c1);
   for (const ch of [{ first: { engine: { make: "Cummins", model: "6BT" } } }, { first: { engine: { make: "Weichai", model: "WP6" } } }, { first: { engine: { make: "Weichai", model: "WP4" }, alternator: { make: "Stamford" } } },
-    { group: "foreign" }, { K: 125 }, { rating: "standby" }, { sync: { need: 3 } }, { cfgText: "Động cơ Weichai; không vỏ" }, { size: { label: "100 kVA", qty: 2 } }]) {
+    { group: "foreign" }, { K: 125 }, { rating: "standby" }, { sync: { need: 3 } }, { cfgText: "Động cơ Weichai; không vỏ" },
+    { first: { engine: { make: "Weichai", model: "WP4" }, controller: { make: "Deep Sea", model: "DSE7320" } } }, { hsmtText: "Bộ điều khiển có cổng RS485" }, { size: { label: "100 kVA", qty: 2 } }]) {
     const s2 = ratingSig({ ...base, ...ch });
     assert.notEqual(s2, sig, JSON.stringify(ch));
     const p = stickyPlan(list, r1.out.ratings, s2);

@@ -57,8 +57,10 @@ const mk = (x) => (x ? [x.make || x.brand || "", x.model || ""].map((v) => norm(
 // Khoá so sánh: cấu hình hạng 1 (hãng + model động cơ, đầu phát) + nhóm xuất xứ động cơ + yêu cầu của gói (công suất, mức
 // liên tục/dự phòng, đồng bộ thương hiệu, chữ yêu cầu kỹ thuật code đọc) + cỡ máy (gói nhiều cỡ). Không gồm giá gói.
 export const RATING_V = 1;
-export const ratingSig = ({ first, group, K, rating, sync, cfgText, size }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), group: group || null,
-  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), size: size ? `${size.label}|${size.qty || 1}` : null });
+// R217 (Khoa chốt 09/12/2026): khoá cũng gồm bộ điều khiển của cấu hình hạng 1, và chữ phần kỹ thuật HSMT khi gói đã có Phân tích
+// (cfgText khi đó chỉ là chữ của Phân tích). Gói cũ có khoá đổi nên được xếp lại MỘT lần ở lần bấm Gợi ý giá kế tiếp.
+export const ratingSig = ({ first, group, K, rating, sync, cfgText, size, hsmtText }) => sha({ v: RATING_V, engine: mk(first?.engine), alternator: mk(first?.alternator), controller: mk(first?.controller), group: group || null,
+  K: K ? Math.round(K) : null, rating: rating || null, sync: sync ? sync.need : null, req: sha(norm(String(cfgText || ""))), hsmt: hsmtText ? sha(norm(String(hsmtText))) : null, size: size ? `${size.label}|${size.qty || 1}` : null });
 export const lotKey = (s) => `${s.key}|${s.lotNo || ""}`;
 export const lotHash = (s) => sha(BP.sampleText(s));
 export const rerateOn = (req) => process.env.GENBID_BIDPRICE_RERATE === "1" || req?.rerate === true || req?.basis?.rerate === true;
@@ -94,7 +96,7 @@ export async function prep(req, dir, hist, size = null, prev = null) {
     sync: (hsmt && BP.brandSyncOf(hsmt.text)) || BP.brandSyncOf(cfgText) };
   const docs = hist || Object.fromEntries((await allDocs("bidhist")).map((d) => [d.id, d.data]));
   const { total, tol, group, otherGroup, vnMade, list, prior } = BP.candidates(t, docs, K, P);
-  const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size });
+  const sig = ratingSig({ first, group, K, rating: t.rating, sync: t.sync, cfgText, size, hsmtText: a?.technicalSpecs?.length && hsmt ? technicalPart(hsmt.text) : "" });
   const plan = stickyPlan(list, prev?.ratings, sig, rerateOn(req));
   // Giá theo cấu hình (2026-11-10): cấu hình hạng 1 dùng giá của agent như cũ; cấu hình gần nhất có động cơ khác nhóm xuất
   // xứ được ba mức riêng từ gói cũ cùng nhóm, chọn bằng code (groupPrices), không vay gói nhóm khác.
