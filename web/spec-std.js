@@ -732,7 +732,7 @@
   // (tệp tính giá, nằm ngoài dấu) để sửa giá không làm lệch dấu.
   const READERS = ["web/catalog.js", "web/spec-norm.js", "web/conversions.js", "web/spec-std.js", "suppliers/supplier-family.mjs",
     "suppliers/spec-standard.mjs", "suppliers/spec-fields.json", "suppliers/ratings.mjs", "suppliers/config-bot.mjs", "suppliers/ctl-module.mjs",
-    "suppliers/controllers-features.mjs", "suppliers/controllers-features-loai.json", "suppliers/one-source.json", "suppliers/one-source-rules.mjs",
+    "suppliers/ctl-variants.mjs", "suppliers/controllers-features.mjs", "suppliers/controllers-features-loai.json", "suppliers/one-source.json", "suppliers/one-source-rules.mjs",
     "suppliers/verify.mjs"];
   const WEB_READERS = READERS.filter((f) => f.startsWith("web/"));
   const STAMP_ID = "meta:current";

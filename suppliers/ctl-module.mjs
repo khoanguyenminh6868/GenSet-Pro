@@ -12,6 +12,9 @@
 //  - Q1: the other controllers the supplier's line offers, each with its modules, scored by the same code reading; those with
 //    no "không đạt" are listed as "Phương án khác đạt tương đương".
 // Pure functions: no import of config-bot.mjs (config-bot imports this file).
+//  - Biến thể và phủ định (rà soát 09/12/2026): một dòng của tờ viết chung nhiều biến thể không cho chức năng mà biến thể đó
+//    không có (`withLacks`, cùng luật ctl-variants.mjs của bản chuẩn), và câu nói KHÔNG có chức năng không bao giờ là "có".
+import { NFKC, sharedManual, baseGC315Line, variantRestrict } from "./ctl-variants.mjs";
 
 // The modules (fixed list): make, name as the maker writes it, a regex for it, the order code of the maker's datasheet.
 // Order codes as saved: deep-sea-electronics n1012 / n1013, comap n1014–n1016 (bdk-mo-dun PR 1, #977).
@@ -63,12 +66,71 @@ export const ethNote = (models) => `Ethernet nằm trên mô-đun ${models.join(
 // is the gateway's), not an optional extension ("Extendable options including 4G/GPS, Ethernet and RS485/RS232": the
 // plug-in modules, Q2). → { line, via } or null.
 const EXT = /\bextend|\boptional\b|\boptions?\b|plug-?in/i;
+// A line that says the function is NOT there: "No RS485 port", "GC315 has no CAN-BUS", "RS-232 terminal is not supported",
+// "RS485 Interface (not available on GC315)", "(not J1939)". Only a negation next to the function's own words: "SNMPv3 traps
+// not supported", "Non-isolated RS485", "CAN FD not supported", "No communication on CAN 0" do not deny the port.
+const BETWEEN = String.raw`(?:\s|[()\[\]–—-]|\(J[A-Z]\)|\b(?:bus|port|ports|interface|connection|terminal|communications?|serial|function|is|are)\b)*`;
+export function denies(line, re) {
+  const l = NFKC(line), g = new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
+  for (const m of l.matchAll(g)) {
+    const before = l.slice(0, m.index), after = l.slice(m.index + m[0].length);
+    if (/(?:\bno|\bwithout|\bnot\s+have|\bnot\s+equipped\s+with|\(\s*not|不支持|没有|无)\s*(?:an?\s+|any\s+|the\s+)?(?:built[\s-]in\s+|insulated\s+|serial\s+)?$/i.test(before)) return true;
+    if (new RegExp(String.raw`^(?:bus)?${BETWEEN}not\s+(?:available|supported|fitted|present|equipped|included|provided)\b`, "i").test(after)) return true;
+  }
+  return false;
+}
 export function ctlShows(line, sub) {
   const l = String(line || "");
   if (!l || moduleIn(l).length || EXT.test(l)) return null;
-  if (sub.src.test(l)) return { line: l, via: null };
-  if (sub.via && sub.via.test(l)) return { line: l, via: l.match(sub.via)[0] };
+  if (sub.src.test(l) && !denies(l, sub.src)) return { line: l, via: null };
+  if (sub.via && sub.via.test(l) && !denies(l, sub.via)) return { line: l, via: l.match(sub.via)[0] };
   return null;
+}
+// The same of a fact of the controller's datasheet: `lacks` = the functions this line cannot show for this model (withLacks).
+export const factShows = (f, sub) => (f?.lacks?.includes(sub.k) ? null : ctlShows(f?.line, sub));
+
+// The functions a variant sheet gives to some models only (ctl-variants.mjs fids → the SUBS of this file).
+const FID_SUBS = { rs485: ["RS485"], rs232: ["RS232"], can: ["CAN"], ethernet: ["Ethernet"], usb: ["USB"], cellular_sms: ["GSM/SMS", "4G", "5G"], modbus: ["Modbus"], snmp: ["SNMP"] };
+const VARIANT_FEATURES = Object.entries(FID_SUBS).map(([id, ks]) => ({ id, re: new RegExp(SUBS.filter((s) => ks.includes(s.k)).map((s) => s.src.source).join("|"), "i") }));
+// A model named in a maker's own text without the maker's name before it: "GC315 Plus version with RS232", "(Only GC315Plus
+// and GC400x)", "Not available on GC315, GC315Link".
+const said = (text) => NFKC(text).toUpperCase().replace(/\s+(PLUS|LINK|MAINS)\b/g, "$1").replace(/\b(GC\d{3})X\b/g, "$1");
+const saysModel = (text, model) => new RegExp(`(?<![A-Z0-9])${model}(?![A-Z0-9])`).test(said(text));
+// The facts of one controller maker, sheet by sheet ([{ t, facts: [{ model, f }] }], controllerSheetFacts) → [{ model, f }] in
+// the same order, a fact that cannot show some functions copied with `lacks` (this line) and `hasNot` (the model has not got
+// them, said by a sheet that names which variants have them: applies to every line of the model).
+export function withLacks(sheets = []) {
+  const not = new Map(), here = new Map();
+  const add = (map, key, ks) => { const set = map.get(key) || new Set(); for (const k of ks) set.add(k); map.set(key, set); };
+  sheets.forEach(({ t, facts }, i) => {
+    if (!facts.length) return;
+    const models = [...new Set(facts.map((x) => x.model))], { restrict, block } = variantRestrict(t, models, VARIANT_FEATURES);
+    for (const [fid, have] of restrict) for (const m of models) if (!have.has(m) && FID_SUBS[fid]) add(have.size ? not : here, have.size ? m : `${i}|${m}`, FID_SUBS[fid]);
+    for (const fid of block) for (const m of models) if (FID_SUBS[fid]) add(here, `${i}|${m}`, FID_SUBS[fid]);
+  });
+  // The maker saying which models have NOT got a port ("Ethernet (JS) – Not available on GC315, GC315Link and GC400Link",
+  // "As GC315 does not have CANBUS"): the whole of what follows / precedes the negation names them.
+  const all = new Set(sheets.flatMap(({ facts }) => facts.map((x) => x.model)));
+  for (const { t } of sheets) for (const row of t.rows || []) {
+    const l = NFKC(row);
+    const after = l.match(/\bnot available (?:on|for)\b(.*)$/i), before = l.match(/^(.*?)\b(?:does not have|has no)\b/i);
+    // "… GC315x/GC400x (except for GC315 that has no CAN-BUS interfaces)": only the clause right before the negation.
+    const who = after ? after[1] : before ? before[1].split(/[(),;]|\bexcept(?:\s+for)?\b|\bas\b/i).pop() : null;
+    if (!who) continue;
+    for (const sub of SUBS.filter((s) => !s.mod || s.k === "Ethernet")) {
+      if (!denies(row, sub.src)) continue;
+      for (const m of all) if (saysModel(who, m)) add(not, m, [sub.k]);
+    }
+  }
+  return sheets.flatMap(({ t, facts }, i) => facts.map(({ model, f }) => {
+    // A manual shared by variants (Mecc Alte GC315 / Plus / Link / GC400): a line gives a function only to a model it names.
+    const shared = sharedManual(t.title) && !baseGC315Line(t.title, model, f.line) && !saysModel(f.line, model);
+    const hasNot = [...(not.get(model) || [])];
+    // Without an Ethernet port, what a line says goes over it (SNMP, "Modbus/TCP") is another variant's.
+    const overIp = hasNot.includes("Ethernet") && /\bTCP\b|\/TCP|\bSNMP\b/i.test(f.line) && !/\bRTU\b|RS-?485/i.test(f.line) ? ["Modbus", "BMS", "SNMP", "Internet"] : [];
+    const lacks = shared ? SUBS.map((s) => s.k) : [...new Set([...hasNot, ...overIp, ...(here.get(`${i}|${model}`) || [])])];
+    return { model, f: lacks.length ? { ...f, lacks, ...(hasNot.length ? { hasNot } : {}) } : f };
+  }));
 }
 // A line of a module (its own datasheet, or its name line in a controller's datasheet) that shows the function; not one
 // about another product ("If you are using the DSE891 MKII as a temporary DSE890 MKII replacement ... a third party 4G / 5G
@@ -76,7 +138,7 @@ export function ctlShows(line, sub) {
 const OTHER_DEVICE = /third[\s-]party|replacement/i;
 export function modShows(line, sub, m) {
   const l = String(line || ""), named = moduleIn(l);
-  if (!sub.mod || OTHER_DEVICE.test(l) || named.some((x) => x.key !== m.key)) return null;
+  if (!sub.mod || OTHER_DEVICE.test(l) || named.some((x) => x.key !== m.key) || denies(l, sub.src)) return null;
   // Ethernet only where the module's sheet says it has it, not an optional extension (the trap of Q2).
   if (sub.modNote && EXT.test(l)) return null;
   return sub.src.test(l) ? { line: l, via: null } : null;
@@ -114,14 +176,14 @@ export function compatModules(ctlFacts = [], keys = new Set(), modFacts = new Ma
 export function commEval(name, ctlFacts = [], mods = []) {
   if (isRemoteGeneric(name)) {
     // Any one of the ports is enough; the controller's own line first, then a module's (Ethernet / 4G only).
-    for (const sub of REMOTE_PORTS) for (const f of ctlFacts) { const r = ctlShows(f.line, sub); if (r) return { subs: [sub], per: [{ sub, by: "controller", line: f.line, f, via: r.via }] }; }
+    for (const sub of REMOTE_PORTS) for (const f of ctlFacts) { const r = factShows(f, sub); if (r) return { subs: [sub], per: [{ sub, by: "controller", line: f.line, f, via: r.via }] }; }
     for (const sub of REMOTE_PORTS) for (const { m, facts } of mods) for (const f of facts) { const r = modShows(f.line, sub, m); if (r) return { subs: [sub], per: [{ sub, by: "module", line: f.line, f, m, via: null }] }; }
     return { subs: REMOTE_PORTS, per: REMOTE_PORTS.map((sub) => ({ sub, by: null })) };
   }
   const subs = subsOf(name), per = [];
   for (const sub of subs) {
     let hit = null;
-    for (const f of ctlFacts) { const r = ctlShows(f.line, sub); if (r) { hit = { sub, by: "controller", line: f.line, f, via: r.via }; break; } }
+    for (const f of ctlFacts) { const r = factShows(f, sub); if (r) { hit ={ sub, by: "controller", line: f.line, f, via: r.via }; break; } }
     if (!hit) for (const { m, facts } of mods) {
       for (const f of facts) { const r = modShows(f.line, sub, m); if (r) { hit = { sub, by: "module", line: f.line, f, m, via: null }; break; } }
       if (hit) break;
@@ -153,10 +215,14 @@ export function commWords(x, ctlFacts = []) {
   if (!subs.length) return;
   const q = String(x.sourceQuote || ""), missing = [], also = [];
   let via = null;
+  // The quote is no proof when the model has not got the function (every line says so), or it is a datasheet line that cannot
+  // show it for this model (a line about another variant).
+  const quoted = ctlFacts.filter((f) => q && f.line === q);
+  const voided = (sub) => (ctlFacts.length && ctlFacts.every((f) => f.hasNot?.includes(sub.k))) || (quoted.length && quoted.every((f) => f.lacks?.includes(sub.k)));
   for (const sub of subs) {
-    const r = ctlShows(q, sub);
+    const r = voided(sub) ? null : ctlShows(q, sub);
     if (r) { if (r.via && sub.k === "BMS") via = r.via; continue; }
-    const f = ctlFacts.map((g) => ({ g, r: ctlShows(g.line, sub) })).find((y) => y.r);
+    const f = ctlFacts.map((g) => ({ g, r: factShows(g, sub) })).find((y) => y.r);
     if (f) { also.push({ sub: sub.k, supplierId: f.g.supplierId, n: f.g.n, line: f.g.line }); if (f.r.via && sub.k === "BMS") via = f.r.via; continue; }
     missing.push(sub.k);
   }

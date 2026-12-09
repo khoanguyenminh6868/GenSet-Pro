@@ -1094,7 +1094,7 @@ export function modelFacts(cat, suppliers = []) {
   };
   for (const s of suppliers) {
     if (s?.role === "controller_maker") {
-      for (const t of s.specTables || []) for (const { model, f } of controllerSheetFacts(s, t)) add(`controller:${model}`, f);
+      for (const { model, f } of CM.withLacks((s.specTables || []).map((t) => ({ t, facts: controllerSheetFacts(s, t) })))) add(`controller:${model}`, f);
       continue;
     }
     const own = MAKER_PART[s?.role];
