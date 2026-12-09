@@ -1,0 +1,34 @@
+lượt	phase	minPrime (HSMT đọc)	câu HSMT	loại mới	ra top	vào top	hạng1 đổi	hạng1 main: NCC|động cơ prime kVA/kW	hạng1 PR: NCC|động cơ prime kVA/kW	ghi chú
+IB2200008717#0	1	12kVA/12kW	Công suất liên tục (100% tải): ≥ 12,0 kVA/12,0 kW. // Công suất dự phòng: ≥ 13,2 kVA/13,2 kW.	195	9	9		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2200029929#0	1	12kVA/12kW	công suất liên tục 12KVA/12 KW, sử dụng dầu diesel; 30 bộ chuyển đổi tự động (ATS) công su	212	9	9		uleengen|403D15G ?/?	uleengen|403D15G ?/?	
+IB2200039869#0	1	8.5kVA/8.5kW	Công suất liên tục (100% tải): ≥ 8,5 kVA/8,5 kW // Công suất liên tục: ≥ 8,5 kW	170	17	17	CÓ	sanq-power|403D11G 9/7	acepow-fuan|YD380D ?/?	hạng 1 mới: prime CHƯA ĐỌC ĐƯỢC đủ (không phải 'đạt')
+IB2300048642#0	1	12kVA/12kW	công suất 100A; vật tư và nhân công lắp đặt hoàn chỉnh tại 20 trạm BTS thuộc // Công suất liên tục và quá công suất: ≥ 12KVA/ 12 KW; cho phép chạy 110% công suất trong 1 	195	9	9		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2300067312#0	1	12kVA/12kW	Công suất, AVR: Công suất liên tục ≥ 12KVA/12 KW; chạy 110% công suất trong 1 giờ/12 giờ c	183	16	16		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2300131187#0	1	12kVA/12kW	Công suất định mức: ≥ 12 kW / 12 kVA // Công suất đầu ra ở 40˚C, 1 atm (độ cao <100m), độ ẩm 30%: ≥ 12 kW / 12 kVA	195	10	10		kaihua-genset|403A15G1 12.5/?	kaihua-genset|403A15G1 12.5/?	
+IB2300136320#0	1	15kVA/15kW	Công suất định mức: ≥ 15 kW/ 15 kVA // Công suất đầu ra ở 40˚C, 1 atm (độ cao <100m), độ ẩm 30%: ≥ 15 kW/ 15 kVA	274	10	10		kaihua-genset|403A15G2 15/?	kaihua-genset|403A15G2 15/?	
+IB2300230755#0	1	12kVA/12kW	Công suất liên tục (100% tải): ≥ 12,0 KVA/ 12,0 KW // Công suất dự phòng: ≥ 13,2KVA/ 13,2 KW	195	9	9		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2300290906#0	3	91kVA/72.8kW		1	1	1		xingguang-jiangsu|D1146 ?/?	xingguang-jiangsu|D1146 ?/?	
+IB2300349583#0		18kVA/18kW		263	18	18		uleengen|4B39G2 ?/?	uleengen|4B39G2 ?/?	
+IB2400062449#0		12kVA/12kW	Công suất định mức: ≥ 12kW/ 12kVA // Công suất đầu ra ở 40˚C, 1 atm (độ cao <100m), độ ẩm 30%: ≥ 12kW/ 12kVA	203	11	11	CÓ	gb-power|403D15G 12.5/10	kaihua-genset|403A15G1 12.5/?	hạng 1 mới: prime CHƯA ĐỌC ĐƯỢC đủ (không phải 'đạt')
+IB2400111929#0	1	12kVA/12kW	công suất liên tục ≥ 12KVA/ 12 KW; cho phép chạy 110% công suất trong 1 giờ/12 giờ chạy li	182	16	16		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2400116787#0	1	12kVA/12kW	Công suất liên tục: ≥ 12,0 kVA / 12,0 kW (100% tải). // Công suất dự phòng: ≥ 13,2 kVA / 13,2 kW.	196	9	9		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2400133175#0	1	12kVA/12kW	công suất liên tục ≥ 12KVA/12 KW; cho phép chạy 110% công suất trong 1 giờ/12 giờ chạy máy	182	16	16		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2400159665#0	1	11kVA/11kW	công suất liên tục ≥ 11 kVA/11 kW; cho phép chạy quá công suất 110% trong 1 giờ/12 giờ	8	7	0	CÓ	acepow-fuan|YN25GB 11/10	xingguang-jiangsu|ZS195 ?/?	hạng 1 mới: prime CHƯA ĐỌC ĐƯỢC đủ (không phải 'đạt')
+IB2400182235#0	1	12.5kVA/12.5kW	Công suất liên tục (100% tải): ≥ 12,5 kVA/ 12,5 kW	86	16	16	CÓ	depco-power|S4L2 15/12	genlitec|4Z23G21 ?/?	hạng 1 mới: prime CHƯA ĐỌC ĐƯỢC đủ (không phải 'đạt')
+IB2400183459#0	3	560kVA/448kW	công suất: Máy phát điện công suất 560 kVA; công suất liên tục 560 kVA/448 kW; công suất d	1	2	2		sanq-power|2506CE15TAG2 560/450	sanq-power|2506CE15TAG2 560/450	
+IB2400291063#0	1	12kVA/12kW	công suất 12 KVA/12 KW // Công suất liên tục: Công suất liên tục (100% tải) > 12,0 KVA/12,0 KW	66	4	4		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2400311120#0	1	12kVA/12kW	Công suất liên tục: ≥ 12,0 KVA / 12,0 KW (100% tải) // Công suất dự phòng: ≥ 13,2 KVA / 13,2 KW	182	16	16		kaihua-genset|403A15G1 12.5/?	kaihua-genset|403A15G1 12.5/?	
+IB2400311120#1	1	30kVA/30kW	Công suất: Liên tục ≥ 30,0 KVA/30,0 KW; dự phòng ≥ 33,0 KVA/33.0 KW // công suất: 220V xoay chiều; 1 pha, 2 dây; 50 Hz; Cosϕ = 1; 1.500 vòng/phút	323	17	17	CÓ	fdk-energy|4B39G12 30/24	acepow-fuan|Y4100D ?/?	hạng 1 mới: prime CHƯA ĐỌC ĐƯỢC đủ (không phải 'đạt')
+IB2400355321#0	1	12kVA/12kW	Công suất liên tục và quá tải: ≥ 12 kVA / 12 kW; cho phép chạy 110% công suất trong 1 giờ/	195	10	10		kaihua-genset|403A15G1 12.5/?	kaihua-genset|403A15G1 12.5/?	
+IB2400453359#0	1	12kVA/12kW	Công suất liên tục (100% tải): ≥ 12,0 KVA/12,0 KW // Công suất dự phòng: ≥ 13,2 KVA/13,2 KW	182	16	16		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2400473260#0	1	12kVA/12kW	Công suất liên tục: ≥ 12,0 kVA/12,0 kW (100% tải) // Công suất dự phòng: ≥ 13,2 kVA/13,2 kW	8	4	0		geko-gemmingen|S4L2 ?/?	geko-gemmingen|S4L2 ?/?	
+IB2400513782#0	1	12kVA/12kW	Công suất liên tục: ≥ 12 KVA; cho phép chạy quá công suất >= 1 giờ.	16	8	8		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2400592848#0	1	8.5kVA/8.5kW	Công suất liên tục (100% tải): ≥ 8,5 kVA/8,5 kW // Công suất liên tục (100% tải): ≥ 8,5 kVA/8,5 kW	18	14	1		depco-power|S4L2 11/?	depco-power|S4L2 11/?	
+IB2500198459#0	1	12kVA/12kW	Công suất liên tục: ≥ 12,0 kVA/12,0 kW (100% tải) // Công suất dự phòng: ≥ 13,2 kVA/13,2 kW	9	3	1		geko-gemmingen|S4L2 ?/?	geko-gemmingen|S4L2 ?/?	
+IB2500280916#0	1	12kVA/12kW	Công suất định mức: ≥ 12 kW / 12 kVA // Công suất đầu ra ở 40˚C, 1 atm (độ cao < 100m): ≥ 12 kW / 12 kVA	188	9	9		kaihua-genset|403A15G1 12.5/?	kaihua-genset|403A15G1 12.5/?	
+IB2500336823#0	1	12kVA/12kW	Công suất liên tục (100% tải): ≥ 12,0 KVA/ 12,0 KW // Công suất dự phòng: ≥ 13,2 KVA/ 13,2 KW	66	4	4		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2500337925#0	1	12.5kVA/12.5kW	Công suất: Liên tục ≥ 12,5 kVA/12,5 kW; dự phòng ≥ 13,8 kVA/13,8 kW // công suất trong 1 giờ/12 giờ; AVR; một ổ trục; cấp cách điện/nhiệt H/H; cấp	168	14	14		acepow-fuan|YD480D ?/?	acepow-fuan|YD480D ?/?	
+IB2500403212#0	1	12kVA/12kW	Công suất liên tục (100% tải): ≥ 12,0 kVA / 12,0 kW // Công suất dự phòng: ≥ 13,2 kVA / 13,2 kW	183	16	16		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2500442970#0	1	12kVA/12kW		187	8	8		depco-power|S4L2 15/12	depco-power|S4L2 15/12	
+IB2500571943#0	1	12kVA/12kW	Công suất liên tục: ≥ 12,0 kVA/12,0 kW (100% tải) // Công suất dự phòng: ≥ 13,2 kVA/13,2 kW	9	3	1		geko-gemmingen|S4L2 ?/?	geko-gemmingen|S4L2 ?/?	
+IB2600309163#0	1	12kVA/12kW	Công suất liên tục: ≥ 12KVA / 12 KW	111	14	14		kaihua-genset|403A15G1 12.5/?	kaihua-genset|403A15G1 12.5/?	
