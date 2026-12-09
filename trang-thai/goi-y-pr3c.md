@@ -5,4 +5,4 @@
 - Test: goi-y-pr3c.test.mjs (đỏ trên main); suppliers 2.509 / 2.507 qua / 0 lỗi / 2 bỏ qua.
 - Báo cáo: `nghiem-thu/goi-y-pr3c.md` + `.tsv`. Trường cho PR 4: `alternator.label`, `alternator.rowFill`, gap.
 - Câu chờ quyết (Q1): luật "check đạt" + điền ở check ⇒ thực tế 0 điền. Đề xuất PR 3d: đưa nguồn "dòng khác cùng tổ máy" lên prep để agent chọn + chấm.
-- Bị chặn: không.
+- Bị chặn: tin báo về điều phối (send_message) bị từ chối "elevated_session_untrusted_device" — điều phối đọc tệp này thay tin báo.
