@@ -1075,6 +1075,7 @@ async function requestWorker(coll, key, extra, what) {
   } catch (e) { toast(`Không gửi được yêu cầu ${what}${e?.message ? ": " + e.message : "."}`, 6000); return; }
   toast(`Đã gửi yêu cầu ${what}. Agent sẽ làm và kết quả hiện ở đây.`, 4000);
   renderDrawer(false);
+  return true; // đã gửi (các nhánh trên trả undefined)
 }
 // The worker answers analysisreq/<key> with doneAt and, when nothing could be read, an error.
 function analysisReqError(key) {
@@ -1922,13 +1923,18 @@ function askRemoveQuote(key, rowId, i) {
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="qDelOk" style="color:var(--red)">Xoá</button></div>`, (m, close) => {
     $("#qDelOk", m).addEventListener("click", async () => {
       close();
+      // R318: lưu danh sách trước, xoá tệp sau: không lưu được thì tệp còn nguyên và danh sách về như cũ.
+      const ids = new Set(files.map((x) => x.id)), prev = state.quote[key];
+      const rows = f ? quoteRows(key).map((x) => (x.id === rowId ? { ...x, files: (x.files || []).filter((y) => !ids.has(y.id)) } : x)) : quoteRows(key).filter((x) => x.id !== rowId);
+      if (!(await saveQuote(key, rows))) {
+        state.quote = { ...state.quote, [key]: prev }; renderDrawer(false);
+        toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+        return;
+      }
       try {
         await deleteQuoteAssets(key, files);
-        const ids = new Set(files.map((x) => x.id));
-        const rows = f ? quoteRows(key).map((x) => (x.id === rowId ? { ...x, files: (x.files || []).filter((y) => !ids.has(y.id)) } : x)) : quoteRows(key).filter((x) => x.id !== rowId);
-        if (!(await saveQuote(key, rows))) throw new Error("không lưu được danh sách tệp");
         toast(f ? "Đã xoá tệp" : "Đã bỏ nhà cung cấp");
-      } catch (e) { toast("Không xoá được: " + (e?.message || "lỗi không rõ"), 6000); }
+      } catch (e) { toast("Đã bỏ khỏi danh sách, nhưng tệp trên máy chủ chưa xoá được: " + (e?.message || "lỗi không rõ"), 6000); }
     });
   });
 }
@@ -2442,10 +2448,11 @@ async function saveProjectFiles(key, files, texts) {
   const all = [...texts].filter(([n]) => files.some((f) => f.name === n) || !gone.has(n)).map(([n, t]) => `--- Tệp: ${n} ---\n${t.trim()}`).join("\n\n");
   const parts = all ? chunkText(all, 60000) : [], old = cur.textChunks || 0;
   for (const [i, text] of parts.entries()) if (!(await dbSet(`hsmttext/${key}_${i}`, { text }))) throw new Error("không lưu được nội dung tệp");
-  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
   const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length };
   if (!(await dbSet("hsmt/" + key, rec))) throw new Error("không lưu được danh sách tệp");
   state.hsmt = { ...state.hsmt, [key]: rec };
+  // R321: đoạn chữ thừa của bản cũ chỉ xoá sau khi danh sách mới đã lưu (danh sách cũ còn trỏ tới chúng nếu lưu lỗi).
+  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
 }
 async function addProjectFiles(key, list) {
   if (!list.length) return;
@@ -2480,10 +2487,13 @@ function askRemoveProjectFile(key, i) {
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="pDelOk" style="color:var(--red)">Bỏ tệp</button></div>`, (m, close) => {
     $("#pDelOk", m).addEventListener("click", async () => {
       close();
+      // R322: tìm tệp theo tên trong danh sách lúc bấm (danh sách có thể đã được tải lại khi hộp thoại đang mở).
+      const name = f.name, now = state.hsmt[key]?.files || [];
+      if (!now.some((x) => x.name === name)) { toast("Tệp này không còn trong danh sách."); renderDrawer(false); return; }
       try {
         const texts = textByFile(await loadAttachedText(key));
-        texts.delete(f.name);
-        await saveProjectFiles(key, state.hsmt[key].files.filter((x) => x !== f), texts);
+        texts.delete(name);
+        await saveProjectFiles(key, (state.hsmt[key]?.files || now).filter((x) => x.name !== name), texts);
         toast("Đã bỏ tệp"); renderDrawer(false);
       } catch (e) { toast("Không bỏ được tệp: " + (e?.message || "lỗi không rõ"), 6000); }
     });
@@ -3217,18 +3227,22 @@ async function acceptCompare(key) {
 // A previous comparison exists: confirm before spending another run on it.
 function askRecompare(key) {
   modal(h`<div class="row"><h2 style="flex:1">Đối chiếu lại?</h2>${raw(CLOSE_BTN)}</div>
-    <p class="small" style="margin:0">Gói này đã có kết quả đối chiếu lúc ${fmtDate(state.compare[key].at)}${state.compare[key].accepted ? " và đã được đánh dấu là đã đối chiếu" : ""}. Đối chiếu lại sẽ xóa ngay kết quả cũ${state.compare[key].accepted ? " và dấu đã đối chiếu" : ""}, rồi chờ kết quả mới.</p>
+    <p class="small" style="margin:0">Gói này đã có kết quả đối chiếu lúc ${fmtDate(state.compare[key].at)}${state.compare[key].accepted ? " và đã được đánh dấu là đã đối chiếu" : ""}. Đối chiếu lại sẽ xóa kết quả cũ${state.compare[key].accepted ? " và dấu đã đối chiếu" : ""} khi đã gửi được yêu cầu mới, rồi chờ kết quả mới.</p>
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn primary" id="cmAgain">Đối chiếu lại</button></div>`, (m, close) => {
     $("#cmAgain", m).addEventListener("click", async () => {
       close();
-      // The old result is deleted and leaves the screen; Nộp stays off until the new comparison comes back.
-      try { if (state.db && !state.readOnly) await state.db.doc("compare/" + key).delete(); }
-      catch { toast("Không xóa được kết quả cũ."); return; }
-      const { [key]: _old, ...rest } = state.compare;
-      state.compare = rest;
-      const out = $("#cmOut"); if (out) out.innerHTML = "";
-      cmBarRedo(key);
-      runCompare(key);
+      // R326: tệp tải lên và yêu cầu gửi được rồi mới xoá kết quả cũ (tải lên lỗi thì kết quả cũ còn nguyên).
+      // Nộp stays off until the new comparison comes back. Kết quả mới đã về (at khác) thì không xoá.
+      const oldAt = state.compare[key]?.at;
+      await runCompare(key, async () => {
+        if (state.compare[key]?.at !== oldAt) return;
+        try { if (state.db && !state.readOnly) await state.db.doc("compare/" + key).delete(); }
+        catch { toast("Đã gửi yêu cầu đối chiếu lại, nhưng chưa xóa được kết quả cũ.", 6000); return; }
+        const { [key]: _old, ...rest } = state.compare;
+        state.compare = rest;
+        const out = $("#cmOut"); if (out) out.innerHTML = "";
+        cmBarRedo(key); refreshSubmitBtn(key);
+      });
     });
   });
 }
@@ -3247,16 +3261,18 @@ function sideBtns(key) {
 function refreshSubmitBtn(key) { const old = $("#cmSide"); if (old) old.outerHTML = sideBtns(key); }
 function mountCompare() { subPick = filePicker("cmFiles", "cmDrop", "cmList"); }
 // The HSDT goes to the private scratch bucket and the Windows bot compares (compare-prompt.md).
-async function runCompare(key) {
+// onSent: chạy sau khi yêu cầu đã gửi được (Đối chiếu lại xoá kết quả cũ ở đó, R326).
+async function runCompare(key, onSent) {
   const out = $("#cmOut"), btn = $("#cmRun");
   if (!subPick?.files.length && !$("#cmText").value.trim()) { out.innerHTML = h`<div class="note">Chọn tệp hồ sơ dự thầu hoặc dán nội dung trước.</div>`; return; }
   btn.disabled = true;
+  const keep = () => (state.compare[key]?.result ? comparisonHtml(state.compare[key].result) : "");
   try {
     out.innerHTML = progress("Đang tải hồ sơ dự thầu lên...");
     const files = subPick?.files.length ? await window.genbidScratch(key, subPick.files) : [];
-    out.innerHTML = "";
-    await requestWorker("comparereq", key, { files, text: $("#cmText").value }, "đối chiếu");
-  } catch (e) { out.innerHTML = h`<div class="note err">${e?.message || "Không gửi được yêu cầu đối chiếu."}</div>`; }
+    out.innerHTML = keep();
+    if ((await requestWorker("comparereq", key, { files, text: $("#cmText").value }, "đối chiếu")) && onSent) await onSent();
+  } catch (e) { out.innerHTML = h`<div class="note err">${e?.message || "Không gửi được yêu cầu đối chiếu."}</div>` + keep(); }
   finally { btn.disabled = false; btn.blur(); }
 }
 
