@@ -266,10 +266,22 @@ const WHOLE_W = /tổ máy|máy phát điện|genset|generator set|hàng h[oó]a
 const HEAD_NO = /^(I{1,3}|IV|VI{0,3}|IX|X|[A-D])[.)]?(\s|$)/;
 // A line of the genset's item that names the engine or the alternator after it ("Tổ máy phát điện diesel: Thương hiệu
 // động cơ: Động cơ diesel thương hiệu G7.", IB2500360458) is about that part, not the set's suppliers (Codex R230, Khoa
-// 10/12/2026); "Thương hiệu tổ máy thuộc nhóm G7" (IB2500405459) stays the set's.
-const ENG_ALT_W = /động cơ|engine|đầu phát|alternator/i;
+// 10/12/2026; the controller too: "Tổ máy phát điện diesel: Thương hiệu bộ điều khiển: Bộ điều khiển thương hiệu G7." of
+// the same HSMT); "Thương hiệu tổ máy thuộc nhóm G7" (IB2500405459) stays the set's.
+const SET_PARTS = [/động cơ|engine/i, /đầu phát|alternator/i, /điều khiển|controller/i, /vỏ|canopy/i, /\btủ\b|máy cắt|\bACB\b|ATS/i];
 function scopeOfLine(L, i) {
-  const partAfter = (s) => { const w = WHOLE_W.exec(s); return !!w && ENG_ALT_W.test(s.slice(w.index + w[0].length)); };
+  // Between the set's word and the G7 / G20 it asks: a part named after the group ("… G20, … CO kiểm tra được thông
+  // tin tổ máy, động cơ", IB2500459891) is not what the group is of.
+  const partAfter = (s) => {
+    const w = WHOLE_W.exec(s), g = /\bG\s?-?(7|20)\b/.exec(s);
+    if (!w) return false;
+    const mid = s.slice(w.index + w[0].length, g && g.index > w.index ? g.index : s.length);
+    // A list of the set's equipment ("Tổ máy gồm đầu phát, động cơ, vỏ cách âm, tủ điều khiển phải được sản xuất tại
+    // các nước thuộc khối G7", IB2400362865; "Động cơ diesel, alternator, bộ điều khiển, máy cắt ACB có xuất xứ EU/G7")
+    // is the whole set's.
+    const kinds = SET_PARTS.filter((r) => r.test(mid)).length;
+    return PART_W.test(mid) && kinds < 3;
+  };
   const of = (s) => (PART_W.test(s) && !WHOLE_W.test(s) ? "parts" : WHOLE_W.test(s) ? (PART_W.test(s) && (PART_W.exec(s).index < WHOLE_W.exec(s).index || partAfter(s)) ? "parts" : "genset") : null);
   const near = of(L[i]) || of([L[i - 2], L[i - 1], L[i]].join(" "));
   if (near) return near;
