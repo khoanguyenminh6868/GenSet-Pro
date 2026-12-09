@@ -29,7 +29,7 @@ PR mở / đang sửa:
 - Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp). #1446 R321 (hsmttext textSet) soát ở `session_011tAj4Q4M3FaXRWPg1SKNcF` → merge xong mới chép genbid-hsmt.
 
 Phiên đang chạy khác:
-- Codex (máy): A cuối `session_011tAj4SMM3gDmASSchThhgm` (một PR gộp #1391 N1–N4 + #1435 R330; bàn giao nghiem-thu/ban-giao-codex-sua-A-2.md); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
+- Codex (máy): A cuối xong: #1447 (fix/a-nho f17f4ea5; N4 config-bot trong READERS → sau merge đăng lại dấu) soát `session_011tAj4Qf3MsaNkb6osaNY4p`; E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
 - agy lô 5: tiến trình nền ĐÃ DỪNG; hết hạn mức gemini tới ~14/12 → chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 - Lịch dò: send_later 60 phút (`trig_017Ac9bfwc9MHZybVf9Dmjt6` 10:13Z).
 
