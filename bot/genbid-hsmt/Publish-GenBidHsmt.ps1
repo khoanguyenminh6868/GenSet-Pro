@@ -40,6 +40,12 @@ $TmpDir = [IO.Path]::GetTempPath()
 $tag = "hsmt-$Key"
 
 function Now-Iso { (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ss.fffZ') }
+# Số → chữ cơ số 36 thường, như Number.prototype.toString(36) (textSet của R321).
+function Convert-Base36([long]$n) {
+    $d = '0123456789abcdefghijklmnopqrstuvwxyz'; $s = ''
+    do { $s = $d[[int]($n % 36)] + $s; $n = [math]::Floor($n / 36) } while ($n -gt 0)
+    $s
+}
 # Tài liệu <coll>/<Key> trên bản web, hoặc $null khi chưa có hay không đọc được.
 function Get-WebDoc([string]$coll) {
     $f = Join-Path $TmpDir "genbid-get-$Key-$coll.json"
@@ -242,11 +248,14 @@ if (-not $NoCommit) {
                 if ($has) { $texts += "--- Tệp: $($it.name) ---`n$($text.Trim())" }
             }
             $parts = @(Split-Utf8 ($texts -join "`n`n") 190000)
-            $hsmt = Merge-Doc (Get-WebDoc 'hsmt') @{ notifyNo = $Key; updatedAt = (Now-Iso); source = 'muasamcong (VNeGP Agent)'; files = $recs; textChunks = $parts.Count }
+            # R321: bộ id mới (textSet) cho chữ mới, id = <TBMT>_<textSet>_<i>; danh sách cũ trỏ bộ cũ còn nguyên tới khi hsmt mới
+            # ghi xong. Cùng luật `hsmtTextId` của sync-pure.js, web/index.html, suppliers/config-bot.mjs.
+            $textSet = 't' + (Convert-Base36 ([DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()))
+            $hsmt = Merge-Doc (Get-WebDoc 'hsmt') @{ notifyNo = $Key; updatedAt = (Now-Iso); source = 'muasamcong (VNeGP Agent)'; files = $recs; textChunks = $parts.Count; textSet = $textSet }
             $direct = $true
             # Mỗi lần gửi tối đa 15 đoạn chữ (khoảng 3 MB), dưới giới hạn 4,5 MB của Vercel.
             for ($i = 0; $i -lt $parts.Count -and $direct; $i += 15) {
-                $direct = Send-WebDocs @($i..([Math]::Min($i + 14, $parts.Count - 1)) | ForEach-Object { @{ coll = 'hsmttext'; id = "${Key}_$_"; data = @{ text = $parts[$_] } } })
+                $direct = Send-WebDocs @($i..([Math]::Min($i + 14, $parts.Count - 1)) | ForEach-Object { @{ coll = 'hsmttext'; id = "${Key}_${textSet}_$_"; data = @{ text = $parts[$_] } } })
             }
             if ($direct) {
                 if ($req -and $partial) { $req.error = $partial }

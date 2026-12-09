@@ -56,7 +56,7 @@ const {
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
-  SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo,
+  SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -1054,7 +1054,7 @@ async function specsSource(ctx, page, t, webText, release = () => {}) {
   // contract annex had been published in place of chapter V).
   if (hsmt?.files?.length && !/chỉ Chương V \(bot\)/.test(hsmt.source || "")) {
     // Files already on the web (a tender fetched by Sync): read them, OCR the scanned ones first.
-    text = (await Promise.all(Array.from({ length: hsmt.textChunks || 0 }, (_, i) => doc("hsmttext", `${key}_${i}`)))).map((d) => d?.text || "").join("");
+    text = (await Promise.all(Array.from({ length: hsmt.textChunks || 0 }, (_, i) => doc("hsmttext", hsmtTextId(key, hsmt, i))))).map((d) => d?.text || "").join("");
     // --key K reads the files again whatever an earlier try (ocrTried) found, e.g. after a fix of the archive reader.
     const again = !!opt("key"), hs = again ? { ...hsmt, files: hsmt.files.map(({ ocrTried, ...f }) => f) } : hsmt;
     if (text.replace(/\s/g, "").length < 200 && hs.files.some((f) => f.hasText === false && !f.ocrTried)) {
@@ -1136,8 +1136,9 @@ async function specsSource(ctx, page, t, webText, release = () => {}) {
         const chunks = []; let b = Buffer.from(text, "utf8");
         while (b.length) { let cut = Math.min(b.length, 190000); while (cut < b.length && (b[cut] & 0xc0) === 0x80) cut--; chunks.push(b.subarray(0, cut).toString("utf8")); b = b.subarray(cut); }
         const files = cur.files.map((x) => ({ ...x, hasText: parts.some((p) => p.name === x.name) }));
-        await post([...chunks.map((tx, i) => ({ coll: "hsmttext", id: `${key}_${i}`, data: { text: tx } })),
-          { coll: "hsmt", id: key, data: { ...cur, files, textChunks: chunks.length, source: "muasamcong, chỉ Chương V (bot)" } }]);
+        const textSet = newTextSet(), next = { ...cur, files, textChunks: chunks.length, textSet, source: "muasamcong, chỉ Chương V (bot)" };
+        await post([...chunks.map((tx, i) => ({ coll: "hsmttext", id: hsmtTextId(key, next, i), data: { text: tx } })),
+          { coll: "hsmt", id: key, data: next }]);
       } else if (!cur?.files?.length) log(`    ${key}: không đăng được tệp lên tab Tổng quan`);
     }
     for (const x of ["_x", "dl", "files.txt"]) fs.rmSync(path.join(dir, x), { recursive: true, force: true });
@@ -1721,11 +1722,12 @@ async function ocrHsmt(key, hsmt, maxBytes = Infinity, find) {
   // Same chunks as Publish-GenBidHsmt.ps1 / ingest.py: at most 190,000 UTF-8 bytes each.
   const parts = []; let b = Buffer.from(all, "utf8");
   while (b.length) { let cut = Math.min(b.length, 190000); while (cut < b.length && (b[cut] & 0xc0) === 0x80) cut--; parts.push(b.subarray(0, cut).toString("utf8")); b = b.subarray(cut); }
-  const next = { ...hsmt, files, textChunks: parts.length, updatedAt: now() };
+  const next = { ...hsmt, files, textChunks: parts.length, textSet: newTextSet(), updatedAt: now() };
   // Small batches (batchRows: under Vercel's 4.5 MB body limit), chunks first and the hsmt record LAST: hsmt carries
   // hasText / textChunks, so a write that stops half way leaves the files still "no text" and the next run reads them
-  // again (chunks are whole documents by id: a repeat overwrites, harmless).
-  for (const b of batchRows(parts.map((text, i) => ({ coll: "hsmttext", id: `${key}_${i}`, data: { text } })))) await post(b, { retry: 2 });
+  // again (chunks are whole documents by id: a repeat overwrites, harmless). R321: a new id set (textSet), so the old set the
+  // old record points to stays whole until the record is written.
+  for (const b of batchRows(parts.map((text, i) => ({ coll: "hsmttext", id: hsmtTextId(key, next, i), data: { text } })))) await post(b, { retry: 2 });
   await post([{ coll: "hsmt", id: key, data: next }], { retry: 2 });
   return next;
 }
@@ -1741,8 +1743,8 @@ async function tenderInfo(key) {
 // request (Vercel 502, 2026-11-03).
 // A read that fails throws: taken as "" it was written back over the stored chunks (ocrHsmt) or analysed as missing text.
 async function hsmtText(key) {
-  const n = (await doc("hsmt", key))?.textChunks || 0;
-  const chunks = await Promise.all(Array.from({ length: n }, (_, i) => doc("hsmttext", `${key}_${i}`)));
+  const h = await doc("hsmt", key), n = h?.textChunks || 0;
+  const chunks = await Promise.all(Array.from({ length: n }, (_, i) => doc("hsmttext", hsmtTextId(key, h, i))));
   return chunks.map((d) => d?.text || "").join("");
 }
 
