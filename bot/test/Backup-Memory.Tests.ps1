@@ -4,7 +4,8 @@
 
 Describe 'Backup-GenBidBot.ps1: Sync-MemoryFile' {
     BeforeAll {
-        Import-BotFunctions '../Backup-GenBidBot.ps1' @('Get-Sha', 'Test-InGitHistory', 'Get-MainCommit', 'Sync-MemoryFile')   # "/" chạy được cả trên Linux (CI)
+        Import-BotFunctions '../Backup-GenBidBot.ps1' @('Get-Sha', 'Test-InGitHistory', 'Get-MainCommit', 'Copy-GitFile', 'Sync-MemoryFile')   # "/" chạy được cả trên Linux (CI)
+        function global:Test-ExistsOnMain($RepoRoot, $Rel) { $null -ne $global:MemMain }
         # "Bản trên main" giả: nội dung của thư mục repo lúc tạo ca (worktree vừa tạo từ main).
         function global:Test-OnMain($RepoRoot, $Rel, $File, $Since) { $null -ne $global:MemMain -and [IO.File]::ReadAllText($File) -ceq $global:MemMain }
         $global:MemTD = $TestDrive
@@ -86,7 +87,7 @@ Describe 'Backup-GenBidBot.ps1: Sync-MemoryFile' {
 # commit bản trong worktree rồi dời origin/main.
 Describe 'Backup-GenBidBot.ps1: bản gốc chỉ theo origin/main' {
     BeforeAll {
-        Import-BotFunctions '../Backup-GenBidBot.ps1' @('Get-Sha', 'Test-InGitHistory', 'Get-MainCommit', 'Test-OnMain', 'Sync-MemoryFile')
+        Import-BotFunctions '../Backup-GenBidBot.ps1' @('Get-Sha', 'Test-InGitHistory', 'Get-MainCommit', 'Test-ExistsOnMain', 'Copy-GitFile', 'Test-OnMain', 'Sync-MemoryFile')
         $global:MemTD = $TestDrive
         function global:git-t { & git -C $global:R -c user.name=t -c user.email=t@t.invalid -c core.autocrlf=false @args 2>$null | Out-Null }
         function global:Set-Mem([string]$dir, [string]$text) { [IO.File]::WriteAllText((Join-Path $dir 'm.md'), $text, $global:Utf8NoBom) }
@@ -100,6 +101,7 @@ Describe 'Backup-GenBidBot.ps1: bản gốc chỉ theo origin/main' {
             $global:G = Join-Path $global:R 'bot/claude/memory'
             foreach ($d in $global:G, $global:L, $global:B) { New-Item -ItemType Directory -Force $d | Out-Null }
             git-t init -q
+            git-t config core.autocrlf false   # ghi vào repo thử: Copy-GitFile đọc cấu hình của repo, như trên máy thật
             Merge-Pr "v0`n"; Set-Mem $global:L "v0`n"; Set-Mem $global:B "v0`n"
         }
     }
@@ -125,6 +127,38 @@ Describe 'Backup-GenBidBot.ps1: bản gốc chỉ theo origin/main' {
         Merge-Pr "v1`n"; Merge-Pr "v2 máy khác`n"
         Assert-Eq (Sync-T) 'pull'
         Assert-Eq (Get-Mem $L) "v2 máy khác`n"
+    }
+    It 'gộp tay xong, worktree mới trước khi PR merge: không xung đột lại' {
+        New-Case 'gop-tay'
+        Merge-Pr "v0`ncủa git`n"; Set-Mem $L "v0`ncủa máy`n"
+        Assert-Eq (Sync-T) 'conflict'
+        $both = "v0`ncủa git`ncủa máy`n"
+        Set-Mem $L $both; Set-Mem $G $both
+        Assert-Eq (Sync-T) 'same'
+        New-Worktree
+        Assert-Eq (Sync-T) 'push'
+        Assert-Eq (Get-Mem $L) $both; Assert-Eq (Get-Mem $G) $both
+    }
+    It 'mục chờ kiểu cũ (ghi đỉnh origin/main, không đuôi -mb): không làm bản gốc, phần của git còn nguyên' {
+        New-Case 'muc-cu'
+        # Máy gửi v0 + Y; lúc đó origin/main đã có thêm X (phiên khác fetch) nhưng bản gửi không gồm X.
+        Merge-Pr "X`nv0`n"
+        Set-Mem $L "v0`nY`n"
+        $tip = (& git -C $R rev-parse refs/remotes/origin/main)
+        $pend = Join-Path $B '.pushed/m.md'; New-Item -ItemType Directory -Force $pend | Out-Null
+        Copy-Item (Join-Path $L 'm.md') (Join-Path $pend "0000000000000000001-$tip")
+        New-Worktree
+        Assert-Ne (Sync-T) 'push'
+        Assert-Match (Get-Mem $G) 'X'
+    }
+    It 'xoá rồi chạy lại cùng worktree, PR chưa merge: tệp không bị kéo về lại' {
+        New-Case 'xoa-chay-lai'
+        Remove-Item (Join-Path $L 'm.md')
+        Assert-Eq (Sync-T) 'push'
+        Assert-Eq (Sync-T) 'same'
+        New-Worktree
+        Assert-Eq (Sync-T) 'push'
+        Assert-False (Test-Path (Join-Path $L 'm.md'))
     }
     It 'sửa tiếp khi PR trước chưa merge (cùng worktree): vẫn push, không xung đột' {
         New-Case 'sua-tiep'

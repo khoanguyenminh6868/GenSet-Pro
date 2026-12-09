@@ -10,6 +10,9 @@ on:
   pull_request:
     paths: ['server/scripts/lookup-tenders.ts', 'server/scripts/lookup.txt', '.github/workflows/tender-lookup.yml']
 
+permissions:
+  contents: read
+
 jobs:
   lookup:
     runs-on: ubuntu-latest
