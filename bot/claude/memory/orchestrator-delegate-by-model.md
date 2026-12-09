@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-07T12:48:05.150Z
+  modified: 2026-12-09T08:47:08.754Z
 ---
 
 Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, kỹ thuật): phân rã, viết brief, kiểm kết quả, quyết định. Việc thực thi giao phiên khác với model theo độ khó. Bẫy vận hành: [[dieu-phoi-bay]]. Ràng buộc chung của phiên con: `PHIEN-CON.md` gốc repo.
@@ -33,7 +33,7 @@ Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, k
 
 ## Dò, context
 - **Lịch dò 30 phút** (luật duy nhất; Khoa 01/12: "giãn lịch kiểm tra thành 30 phút 1 lần thay vì 15"): mọi `send_later` dò phiên con (máy lẫn cloud) đặt 30 phút, gom mọi phiên vào MỘT lịch. Giao phiên cloud thì đặt lịch ngay cùng lượt (Khoa 22/11). Khoa nhắn "phiên X xong rồi" thì kiểm ngay. Mỗi lần dò kiểm PR trực tiếp (`gh pr view <n> --json headRefOid,mergeStateStatus`), CLEAN + đã soát / đo đạt thì merge ngay, không trông vào `gh pr checks --watch` chạy nền (Khoa 03/12: "Chờ CI lâu quá").
-- **Context phiên con** (Khoa 24/11: "tăng giới hạn context lên 45%"): xong một task mà quá 45 % (≈ 450.000 / 1 triệu token) thì ghi bàn giao + báo "cần phiên mới"; còn tác vụ nền thì chờ xong mới bàn giao. Điều phối: ghi sổ + bộ nhớ, compact theo [[compact-50]] (55 %).
+- **Context phiên con** (Khoa 24/11: "tăng giới hạn context lên 45%"): xong một task mà quá 45 % (≈ 450.000 / 1 triệu token) thì ghi bàn giao + báo "cần phiên mới"; còn tác vụ nền thì chờ xong mới bàn giao. **Điều phối tự giữ mốc này** (Khoa 09/12 hỏi vì sao để phiên con quá 55 %): TRƯỚC khi nhắn thêm việc, giao thêm PR soát hay mở lại (unarchive) một phiên, xem `context_usage` bằng get_session; ≥ 45 % thì mở phiên mới với brief + tệp bàn giao, không dồn việc vào phiên cũ (phiên context lớn còn tốn token hơn mỗi lượt). Cloud tự compact ở ~80 %, không theo 55 % của máy. Điều phối: ghi sổ + bộ nhớ, compact theo [[compact-50]] (55 %).
 - Khoa "tạm dừng cho hết hạn mức" = không mở phiên mới, chỉ đóng phiên xong; "làm tiếp" = hết tạm dừng. Phiên "failed" vì hạn mức làm tiếp được bằng `send_message` "làm tiếp từ chỗ dở". Khoa từng "tạm dừng" / "khoan" việc ít gấp: đừng tự chạy lại khi chưa được bảo.
 
 ## Sổ điều phối
