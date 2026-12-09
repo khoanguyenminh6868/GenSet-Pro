@@ -1,0 +1,45 @@
+lượt	thứ hạng	động cơ	dòng chào (NCC [n])	dòng trong 30 dòng prep hôm nay	ứng viên ghép (prep, theo thứ tự)	agent chấm	lý do để trống
+IB2600592684#0	2	4B3.9-G12	aosif [101]	có	Đ1 TAL-A42-C (sr-genset [2002] + tờ leroy-somer-fuzhou [1002]); Đ2 TAL-A42-E (rcg-power [101] + tờ leroy-somer-fuzhou [1002]); Đ3 TAL-A42-F (rcg-power [101] + tờ leroy-somer-fuzhou [1002])	chưa đo (cần chạy agent)	
+IB2600592684#0	3	4DW93-42D-YFD10W	longkai-power [119]	không	Đ1 TAL-A42-C (sr-genset [2002] + tờ leroy-somer-fuzhou [1002]); Đ2 TAL-A42-E (rcg-power [101] + tờ leroy-somer-fuzhou [1002]); Đ3 TAL-A42-F (rcg-power [101] + tờ leroy-somer-fuzhou [1002])	chưa đo (cần chạy agent)	dòng chào không còn trong 30 dòng prep hôm nay: catalog.md không đưa ứng viên cho dòng này
+IB2600592684#0	5	4DX21-45D-YFD10W	longkai-power [119]	không	Đ1 TAL-A42-C (sr-genset [2002] + tờ leroy-somer-fuzhou [1002]); Đ2 TAL-A42-E (rcg-power [101] + tờ leroy-somer-fuzhou [1002]); Đ3 TAL-A42-F (rcg-power [101] + tờ leroy-somer-fuzhou [1002])	chưa đo (cần chạy agent)	dòng chào không còn trong 30 dòng prep hôm nay: catalog.md không đưa ứng viên cho dòng này
+IB2600601829#0	1	6BTA5.9G5	green-power-generators [116]	không	—	chưa đo (cần chạy agent)	HSMT đòi 1 pha; code chỉ đọc định mức 3 pha của tờ hãng đầu phát
+IB2600601829#0	3	1104D-E44TAG1	tecnogen [2001]	có	—	chưa đo (cần chạy agent)	HSMT đòi 1 pha; code chỉ đọc định mức 3 pha của tờ hãng đầu phát
+IB2600601829#0	5	4M10G4D0/S	cgm-italia [101]	có	—	chưa đo (cần chạy agent)	HSMT đòi 1 pha; code chỉ đọc định mức 3 pha của tờ hãng đầu phát
+IB2600602880#0	1	6BTAA5.9-G12	longkai-power [121]	có	Đ1 TAL-A44-J (wintpower [110] + tờ leroy-somer-fuzhou [1003]); Đ2 LSA44.3 L10 (dingbo [108] + tờ leroy-somer-fuzhou [1009]); Đ3 TAL-A44-L (rcg-power [104] + tờ leroy-somer-fuzhou [1003])	chưa đo (cần chạy agent)	
+IB2600603983#0	1	QSK19-G20	aosif [102]	không	Đ1 TAL-A49-B (rcg-power [106] + tờ leroy-somer-fuzhou [1006]); Đ2 S6L1D-C4 (kachai-hangzhou [2007] + tờ stamford-avk-china [1021]); Đ3 TAL-A49-C (rcg-power [102] + tờ leroy-somer-fuzhou [1006])	chưa đo (cần chạy agent)	dòng chào không còn trong 30 dòng prep hôm nay: catalog.md không đưa ứng viên cho dòng này
+IB2600603983#0	2	V20 TE2	legapower [109]	có	Đ1 TAL-A49-B (rcg-power [106] + tờ leroy-somer-fuzhou [1006]); Đ2 S6L1D-C4 (kachai-hangzhou [2007] + tờ stamford-avk-china [1021]); Đ3 TAL-A49-C (rcg-power [102] + tờ leroy-somer-fuzhou [1006])	chưa đo (cần chạy agent)	
+IB2600603983#0	4	12V2000G63	rise-power [118]	có	Đ1 TAL-A49-B (rcg-power [106] + tờ leroy-somer-fuzhou [1006]); Đ2 S6L1D-C4 (kachai-hangzhou [2007] + tờ stamford-avk-china [1021]); Đ3 TAL-A49-C (rcg-power [102] + tờ leroy-somer-fuzhou [1006])	chưa đo (cần chạy agent)	
+IB2600603983#0	5	DC16 078A 02-43	kaihua-genset [114]	có	Đ1 TAL-A49-B (rcg-power [106] + tờ leroy-somer-fuzhou [1006]); Đ2 S6L1D-C4 (kachai-hangzhou [2007] + tờ stamford-avk-china [1021]); Đ3 TAL-A49-C (rcg-power [102] + tờ leroy-somer-fuzhou [1006])	chưa đo (cần chạy agent)	
+IB2600604739#0	1	TAD841GE	kaihua-genset [107]	không	—	chưa đo (cần chạy agent)	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt
+IB2600604739#0	2	TAD734GE	kaihua-genset [104]	không	—	chưa đo (cần chạy agent)	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt
+IB2600604739#1	1	S12H-PTA	generatordieselchina [127]	không	—	chưa đo (cần chạy agent)	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt
+IB2600604739#1	2	S12R-PTA	mingbang-mbkl [124]	có	—	chưa đo (cần chạy agent)	code không đọc được tần số đầu phát của HSMT, không chứng minh được đầu phát nào đạt
+IB2600609805#0	1	6BTAA5.9-G12	longkai-power [121]	có	Đ1 TAL-A44-J (wintpower [110] + tờ leroy-somer-fuzhou [1003]); Đ2 LSA44.3 L10 (dingbo [108] + tờ leroy-somer-fuzhou [1009]); Đ3 TAL-A44-L (rcg-power [104] + tờ leroy-somer-fuzhou [1003])	chưa đo (cần chạy agent)	
+IB2600617747#0	4	QSK78-G9	mecca-power [134]	không	Đ1 LSA52.3 UL16 (uleengen [131] + tờ leroy-somer-fuzhou [1014]); Đ2 LSA 53.2M9 (longkai-power [108] + tờ leroy-somer-fuzhou [6003]); Đ3 LSA 53.2M12 (kaihua-genset [119] + tờ leroy-somer-fuzhou [6003])	chưa đo (cần chạy agent)	dòng chào không còn trong 30 dòng prep hôm nay: catalog.md không đưa ứng viên cho dòng này
+
+chi-phi	lượt	đầu vào main cờ tắt (ký tự)	3c cờ bật	3d cờ bật	3d − 3c	mục đầu phát ghép	số ứng viên	prep 3c (s)	prep 3d (s)
+chi-phi	IB2600574589#0	353601	359831	359831	0	0	0	70.3	62.4
+chi-phi	IB2600581294#0	301611	307212	312150	4938	4107	3	53.4	47.9
+chi-phi	IB2600581977#0	306670	312135	319497	7362	4685	3	63.1	56.8
+chi-phi	IB2600586587#0	314318	320088	320088	0	0	0	50.6	45.6
+chi-phi	IB2600592658#0	254725	270123	270123	0	0	0	49.8	44.2
+chi-phi	IB2600592684#0	259169	270236	275637	5401	4570	3	61.6	55.6
+chi-phi	IB2600592684#1	274025	289078	289078	0	0	0	61.5	55.7
+chi-phi	IB2600594596#0	346310	351825	357014	5189	4358	3	63.8	57.9
+chi-phi	IB2600594596#1	261435	267036	274160	7124	4691	3	63.2	58.7
+chi-phi	IB2600595853#0	267131	281839	289033	7194	4750	3	51.5	45.4
+chi-phi	IB2600599817#0	350589	350583	350583	0	0	0	63.6	51.2
+chi-phi	IB2600601812#0	324992	330085	335107	5022	4191	3	66.1	49.8
+chi-phi	IB2600601829#0	241157	262369	264023	1654	1653	0	63.4	57.3
+chi-phi	IB2600601829#1	192954	216183	223709	7526	6695	2	64.4	55.4
+chi-phi	IB2600602880#0	283460	296641	303508	6867	4257	3	80.9	68.5
+chi-phi	IB2600603983#0	254381	263654	271192	7538	5254	3	77.8	68.8
+chi-phi	IB2600604739#0	202173	202167	203163	996	995	0	64.9	59.3
+chi-phi	IB2600604739#1	265549	265543	266121	578	577	0	63.8	59.6
+chi-phi	IB2600607539#0	319321	319315	319315	0	0	0	65.7	60.2
+chi-phi	IB2600609805#0	281356	294537	301404	6867	4257	3	83.6	69.2
+chi-phi	IB2600612866#0	210723	210717	211561	844	843	0	69.5	63.8
+chi-phi	IB2600613475#0	292803	298159	298544	385	384	0	66.7	61.0
+chi-phi	IB2600617248#0	369889	369883	369883	0	0	0	65.5	73.1
+chi-phi	IB2600617747#0	498073	504198	509058	4860	3969	3	55.2	64.3
+chi-phi	IB2600626251#0	330894	336750	342067	5317	4414	3	54.8	63.0
