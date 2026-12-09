@@ -523,6 +523,14 @@ export function byOrigin(engines, origin, cn = new Set(), grp = null) {
 const CAP = /(\d{1,3}(?:[.,]\d{3})+|\d+(?:[.,]\d+)?)\s*(kva|e?kw|mva|mw)\b/i;
 // "1.600" is 1600 and "8,5" is 8.5, as Vietnamese writes them.
 const numOf = (s) => Number(/^\d{1,3}([.,]\d{3})+$/.test(s) ? s.replace(/[.,]/g, "") : s.replace(",", "."));
+// The HSMT text names a model when the model's code stands WHOLE in it (Codex R257 / R255: "TAL-A44" is not
+// "TAL-A44-J", "M10" is not "M100"; a space before the next word is fine: "LSA 46.3 M5 hoặc tương đương").
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export function modelNamed(text, model) {
+  const k = CAT.keyOf(String(model || "")).replace(/\./g, "");
+  if (!k || !text) return false;
+  return new RegExp(`(?<![A-Za-z0-9][-_./]?)${[...k].map(reEsc).join("[\\s\\-_./·–—]*")}(?![-_./·–—]?[A-Za-z0-9])`, "i").test(String(text).normalize("NFKC"));
+}
 // A tolerance ("12 ± 0,5 kVA", "+/- 5 %") is not the capacity: 3 of 4 small-genset tenders read 0.5 kVA and got no candidate.
 const noTolerance = (t) => String(t || "").replace(/(?:±|\+\s*\/\s*-)\s*\d+(?:[.,]\d+)?/g, "");
 // "≥ 12 ± 0,5 kVA" asks at least 11.5 kVA: the lowest value the tolerance allows. A tolerance of a fifth or more of the
@@ -661,7 +669,9 @@ export function sizesOf(texts, name = "", context = "") {
     const groups = [];
     for (const f of [...use].sort((a, b) => a.kva - b.kva)) {
       const g = groups.at(-1);
-      if (g && f.kva <= g[0].kva * 1.12) g.push(f); else groups.push([f]);
+      // Two figures each with its own quantity and another value are two sizes, not two ratings of one ("2 x 100 kVA;
+      // 3 x 110 kVA": Codex R231).
+      if (g && f.kva <= g[0].kva * 1.12 && !(f.qty && g.some((x) => x.qty && x.v !== f.v))) g.push(f); else groups.push([f]);
     }
     // A size in kVA as written (the catalog's unit); MVA / MW as kVA / kW.
     let sizes = groups.map((g) => {
@@ -798,6 +808,10 @@ const disagree = (a, b) => {
   if (ca && cb) return ca !== cb;
   const ra = ratioOf(a), rb = ratioOf(b);
   if (ra && rb && (ra.ratio || rb.ratio)) return ra.x !== rb.x;
+  // Bore × stroke "140x152" ↔ "140x190": a pair is compared as a pair, not by one shared figure (Codex R233).
+  const pair = (s) => { const m = String(s).match(/(\d+(?:[.,]\d+)?)\s*(?:mm)?\s*[x×*]\s*(\d+(?:[.,]\d+)?)/i); return m ? [Number(m[1].replace(",", ".")), Number(m[2].replace(",", "."))] : null; };
+  const pa = pair(a), pb = pair(b);
+  if (pa && pb) return !(near(pa[0], pb[0]) && near(pa[1], pb[1]));
   const x = sigOf(a), y = sigOf(b); if (x.nums && y.nums) return !x.nums.some((v) => y.nums.some((w) => near(v, w))); if (x.words && y.words) return !x.words.some((w) => y.words.includes(w)); return false; };
 // Engine figures that depend on the genset they are in, so they stay with their own row: the output (prime / standby,
 // 50 / 60 Hz), the speed (1500 / 1800 rpm) and the coolant volume (the radiator is the genset's).
@@ -1515,8 +1529,11 @@ export function rowPhaseOf(u) {
       if (heads.length > cells.length) continue;
       heads.forEach((x, i) => {
         if (!PH_COL.test(x)) return;
-        if (/^1$|^1\s*-?\s*(?:ph|p$|φ|ø)|^single|^单相/i.test(cells[i])) one.push({ phase: 1, from: "column", text: cells[i] });
-        else if (/^3$|^3\s*-?\s*(?:ph|p$|φ|ø)|^three|^三相/i.test(cells[i])) three.push({ phase: 3, from: "column", text: cells[i] });
+        // "Single / Three phase" names both (Codex R234): both lists, so the row has no phase.
+        const is1 = /^1$|^1\s*-?\s*(?:ph|p$|φ|ø)|^single|^单相/i.test(cells[i]);
+        const is3 = /^3$|^3\s*-?\s*(?:ph|p$|φ|ø)|^three|^三相/i.test(cells[i]) || (is1 && /[/,&]\s*(?:three|3)\s*-?\s*(?:ph|$)|[/,&]\s*三相/i.test(cells[i]));
+        if (is1) one.push({ phase: 1, from: "column", text: cells[i] });
+        if (is3) three.push({ phase: 3, from: "column", text: cells[i] });
       });
     }
   }
@@ -1648,8 +1665,9 @@ export function freqVerdict(e, u, want, { twinUses = [], sup = new Map(), sheets
   return null;
 }
 export function freqOfHsmt(t) {
-  let f50 = /\b50\s?hz\b/i.test(t), f60 = /\b60\s?hz\b/i.test(t);
-  for (const m of String(t).matchAll(FREQ_PAIR)) if (/hz|hertz/i.test(m[0])) f50 = f60 = true;
+  // "hertz" too; a pair of the same figure ("50 Hz / 50 Hz") is one frequency, not both (Codex R235).
+  let f50 = /\b50\s?(?:hz|hertz)\b/i.test(t), f60 = /\b60\s?(?:hz|hertz)\b/i.test(t);
+  for (const m of String(t).matchAll(FREQ_PAIR)) if (/hz|hertz/i.test(m[0]) && /50/.test(m[0]) && /60/.test(m[0])) f50 = f60 = true;
   return f50 && !f60 ? 50 : f60 && !f50 ? 60 : null;
 }
 export function hintsOf(text, extra = "", sizing = null) {
@@ -4365,7 +4383,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const own = e.src?.kind === "catalog" ? sourceText(e.src) : `${e.src?.quote || ""} ${e.make && page.includes(norm(e.make)) ? e.make : ""}`;
       const o = CAT.originIn(`${e.model || ""} ${own || ""}`, e.model);
       const cnRow = (x) => sup.get(x.supplierId)?.country === "CN" && (sup.get(x.supplierId).specTables || []).some((t) => t.n === Number(x.n) && t.rows.some((l) => norm(l) === norm(x.line))
-        && [...(t.header || []), x.line, t.title].join(" ").replace(/s/g, "").toLowerCase().includes(String(e.model || "").replace(/s/g, "").toLowerCase()));
+        && [...(t.header || []), x.line, t.title].join(" ").replace(/\s/g, "").toLowerCase().includes(String(e.model || "").replace(/\s/g, "").toLowerCase()));
       // Or the saved page of a supplier based in China (in the supplier DB or added by this run) names the engine.
       const cnWeb = (x) => !!page && sup.get(x.supplierId)?.country === "CN" && page.replace(/\s/g, "").includes(norm(e.model || "").replace(/\s/g, ""));
       const cnOffer = (x) => cnRow(x) || cnWeb(x);
@@ -5321,7 +5339,7 @@ export const rfqPoints = (rfq = []) => rfq.reduce((n, q) => n + (q.items?.length
 const flat = (t) => String(t || "").normalize("NFC").replace(/\s+/g, " ");
 const RATE_PRIME = /prime|\bPRP\b|\bCOP\b|continuous|li[êe]n\s*t[ụu]c|c[ơo]\s*b[ảa]n|常用|主用/i;
 const RATE_SB = /stand\s*-?\s*by|\bESP\b|d[ựu]\s*ph[òo]ng|备用/i;
-const TEMP_RE = /(nhi[ệe]t\s*đ[ộo]\s*(?:m[ôo]i\s*tr[ưu][ờo]ng|l[àa]m\s*vi[ệe]c|v[ậa]n\s*h[àa]nh)|ambient\s*temperature)([^.;]{0,60}?)(\d{2})(?:[.,]\d)?\s*(?:°|º|o|độ\s*)?\s*C\b/gi;
+const TEMP_RE = /(nhi[ệe]t\s*đ[ộo]\s*(?:m[ôo]i\s*tr[ưu][ờo]ng|l[àa]m\s*vi[ệe]c|v[ậa]n\s*h[àa]nh)|ambient\s*temperature)([^.;]{0,60}?)(\d{2}(?:[.,]\d)?)\s*(?:°|º|o|độ\s*)?\s*C\b/gi;
 const ALT_RE = /(?<!c[ưu][ờo]ng\s)(đ[ộo]\s*cao(?:\s*(?:l[ắa]p\s*đ[ặa]t|so\s*v[ớo]i\s*m[ặa]t\s*n[ưu][ớo]c\s*bi[ểe]n|n[ơo]i\s*l[ắa]p\s*đ[ặa]t))?|altitude)([^.;]{0,50}?)(\d{1,2}[.,]\d{3}|\d{3,4})\s*m\b/gi;
 const OVL_RE = /(qu[áa]\s*t[ảa]i|overload)[^.;]{0,60}?(?:\b10\s*%|\b110\s*%)[^.;]{0,120}/gi;
 const STEP_RE = /nh[ậa]n\s*t[ảa]i\s*(?:m[ộo]t\s*b[ưu][ớo]c|b[ưu][ớo]c\s*(?:m[ộo]t|1|đ[ầa]u)|1\s*b[ưu][ớo]c|100\s*%)|single\s*-?\s*step|load\s*acceptance|8528\s*-\s*5|class\s*G\s?[23]\b|\bG2\s*\/\s*G3\b/i;
@@ -5349,7 +5367,7 @@ export function hsmtCombo(text, reqs = []) {
   let temp = null, alt = null;
   for (const m of T.matchAll(TEMP_RE)) {
     if (/nh[ỏo]\s*nh[ấa]t|t[ốo]i\s*thi[ểe]u|\bmin/i.test(m[2])) continue;
-    const v = Number(m[3]);
+    const v = Number(m[3].replace(",", ".")); // "40,5 °C" (Codex R251)
     if (v > 40 && v <= 60 && (!temp || v > temp.value)) temp = { value: v, quote: m[0].trim() };
   }
   for (const m of T.matchAll(ALT_RE)) {
@@ -5422,7 +5440,8 @@ export function ratedPower(label, value) {
       if (r && n) out[r] = n;
     }
     // "kW/rpm" in the label: the second figure is the speed.
-    const rpm = /rpm|r\/min/i.test(s.label) ? numbersIn(s.value).find((v) => v >= 1000 && v <= 3600) : null;
+    // The power figure itself is not the speed ("Prime power kW/rpm | 1600/1500": Codex R252).
+    const rpm = /rpm|r\/min/i.test(s.label) ? numbersIn(s.value).find((v) => v >= 1000 && v <= 3600 && !Object.values(out).includes(v)) : null;
     if (Object.keys(out).length) return { ...out, rpm, gross: /gross/i.test(t), net: /\bnet\b/i.test(t), label: s.label, value: s.value };
   }
   return null;
@@ -5695,8 +5714,8 @@ export function altNeedOf(reqs = [], { cap = null, hsmtText = "" } = {}) {
   const origin = /\bG\s?-?(7|20)\b/.test(orT) ? { grp: `${/\bG\s?-?20\b/.test(orT) ? "g20" : "g7"}${EU_W.test(orT) ? "eu" : ""}`, basis: of("alt_origin").map((r) => madeBasisOf(r.quote) || madeBasisOf(r.requirement)).find(Boolean) || null } : null;
   const site = hsmtCombo(hsmtText || "", reqs).site;
   // The model the HSMT names ("Model: TAL-A44-J"), compared by CAT.keyOf: a maker model it names comes first.
-  const model = CAT.keyOf(tx("alt_model"));
-  return { kva, from, hz, volts, ins, exc, sc, vreg, makes, equivalent, origin, site, model, phase };
+  const model = CAT.keyOf(tx("alt_model")), modelText = tx("alt_model");
+  return { kva, from, hz, volts, ins, exc, sc, vreg, makes, equivalent, origin, site, model, modelText, phase };
 }
 // The continuous-duty kVA of a model's labeled ratings at the need's column: frequency, three-phase, class H 125 K (F 105 K
 // when the HSMT asks F only) at 40 °C, the HSMT's voltages when the sheet has them (else every voltage of the sheet).
@@ -5780,7 +5799,7 @@ export function makerAlts(suppliers, RT, need, { all = false, engineFamily = nul
     const options = [];
     if (kinds.length) { const want = kinds.filter((k) => need.exc.includes(k)); options.push({ what: "Kích từ", value: want.length && kinds.length > 1 ? `${want.join(" / ")} (tờ hãng ghi ${kinds.join(" / ")}, chọn khi đặt hàng)` : kinds.join(" / "), line: (ex || pmg).lines[0] }); }
     if (avr) options.push({ what: "AVR", value: avr.value.length > 1 ? `${avr.value.join(" / ")} (theo kiểu kích từ, chọn khi đặt hàng)` : avr.value[0], line: avr.lines[0] });
-    const asked = !!need.model && need.model.includes(CAT.keyOf(x0.model));
+    const asked = !!need.model && modelNamed(need.modelText ?? need.model, x0.model);
     out.push({ make, supplierId: x0.supplierId, n: Number(x0.n), url: x0.url, model: x0.model, kva: col.min, ...(dr?.f ? { derated: Number(kva.toFixed(1)), derate: dr } : {}), label: col.label, lines: col.lines, made, named, asked,
       attrs: { insulation: ins, excitation: ex || pmg, avr, vreg: vr, sc300: sc }, unknown, options });
   }
@@ -6371,7 +6390,9 @@ export function makerAltChecks(c, reqs = [], need = null, { sourcesDir } = {}) {
   // Above the column's 40 °C / 1 000 m: the maker's derating from its saved sources (makerDerate, B2); none → unclear.
   const d = hot ? makerDerate({ supplierId: p.src?.supplierId, n: p.src?.n, model: p.model }, need.site, sourcesDir) : null;
   const eff = d?.f ? p.kva * d.f : null;
-  if (o && p.kva && (hot || !lim || p.kva >= lim - 0.5)) {
+  // A requirement in kW only ("≥ 200 kW") has no kVA to compare: not met by default (Codex R256), it stays the agent's.
+  const kwOnly = !lim && r && /\d\s*kWe?\b/i.test(reqTxt(r));
+  if (o && p.kva && !kwOnly && (hot || !lim || p.kva >= lim - 0.5)) {
     // The sheet's kVA row (with the model's own line before it when the sheet writes the model on a line of its own).
     const L = p.src.lines || [], k = L.map((l) => /\bkVA\b/.test(l)).lastIndexOf(true), from = k > 0 && !/\bkVA\b/.test(L[k - 1]) && /^\|?\s*(TAL|LSA)\b/i.test(L[k - 1]) ? k - 1 : k;
     const at = hot ? `HSMT có điều kiện hiện trường (${[need.site.temp > 40 && `${need.site.temp} °C`, need.site.alt > 1000 && `${fmt(need.site.alt)} m`].filter(Boolean).join(", ")}) vượt 40 °C / 1 000 m của cột này` : "";
@@ -6398,7 +6419,7 @@ export function makerAltChecks(c, reqs = [], need = null, { sourcesDir } = {}) {
     const o = own(q), k = CAT.keyOf(reqTxt(q));
     if (!o || !k) continue;
     // Khoa 20/11/2026: "cho đạt khi có 'hoặc tương đương'".
-    const same = k.includes(CAT.keyOf(p.model)), eq = /t[ưu]ơng\s*đ[ưu]ơng|equivalent/i.test(reqTxt(q));
+    const same = modelNamed(reqTxt(q), p.model), eq = /t[ưu]ơng\s*đ[ưu]ơng|equivalent/i.test(reqTxt(q));
     const why = `đầu phát chọn theo datasheet hãng là ${p.model} (cùng hãng ${p.make}, ${fmt(p.kva)} kVA ${p.rating || ""}, đạt mức kVA HSMT)`;
     putCheck(c, o.x, { ...base(q), offered: `${p.model} (${p.make}, chọn theo datasheet hãng, NCC chưa chào)`, status: same || eq ? "met" : "unclear",
       note: same ? "Code ghi: đúng model HSMT nêu, có trong datasheet hãng."
@@ -6671,7 +6692,11 @@ const STD_ITEMS = [
     : /(^|[^\d])1\s*pha|m[ộo]t\s*pha|single\s*-?\s*phase/i.test(t) ? { want: "1 pha", re: /(^|[^\d])1\s*-?\s*ph(ase)?\b|single\s*-?\s*phase|单相/i } : null)],
   ["pf", /h[ệe]\s*s[ốo]\s*c[ôo]ng\s*su[ấa]t|cos\s*φ|cos\s*phi|cos\s*ϕ|power\s*factor|\bPF\b/i, (t) => (/0[.,]8\b/.test(t) ? { want: "cosφ 0,8", re: /\bPF\s*=?\s*0[.,]8\b|cos\s*[φϕ]?\s*=?\s*0[.,]8\b|0[.,]8\s*PF|power\s*factor\s*:?\s*0[.,]8|功率因数\s*0[.,]8/i } : null)],
   // The HSMT's figures in any order on one line that names volts ("230/400V" asked, "400/230V" in the header).
-  ["voltage", /đi[ệe]n\s*[áa]p|voltage/i, (t) => { const u = [...new Set((t.match(/(?<!\d)(400|380|415|230|220|240)(?!\d)/g) || []))]; return u.length ? { want: `${u.join("/")} V`, all: [...u.map((x) => new RegExp(`(?<!\\d)${x}(?!\\d)`)), /\d\s*V\b/i] } : null; }],
+  ["voltage", /đi[ệe]n\s*[áa]p|voltage/i, (t) => { const u = [...new Set((t.match(/(?<!\d)(400|380|415|230|220|240)(?!\d)/g) || []))];
+    // A volt figure outside these ("400/690 V") is asked too: the code does not compare then (Codex R258).
+    const volts = (t.match(/\d{3,5}(?:\s*\/\s*\d{3,5})*\s*V\b/gi) || []).flatMap((x) => x.match(/\d{3,5}/g));
+    if (volts.some((x) => !/^(400|380|415|230|220|240)$/.test(x))) return null;
+    return u.length ? { want: `${u.join("/")} V`, all: [...u.map((x) => new RegExp(`(?<!\\d)${x}(?!\\d)`)), /\d\s*V\b/i] } : null; }],
 ];
 const STD_SKIP = /qu[áa]\s*t[ảa]i|bi[ếe]n\s*thi[êe]n|sai\s*s[ốo]|[ổo]n\s*[đd][ịi]nh|đi[ềe]u\s*ch[ỉi]nh|kh[ởo]i\s*[đd][ộo]ng|[ắa]c\s*quy|\bDC\b|k[íi]ch\s*t[ừu]|đ[ộo]ng\s*c[ơo]|engine|đ[ộo]\s*m[éeè]o|THD/i;
 const STD_CODE = { freq: "frequency", phase: "phases", pf: "power_factor", voltage: "voltage" };
@@ -6715,6 +6740,8 @@ export function fuelChecks(c, reqs, row, engFacts = []) {
     const m = `${r.requirement || ""} ${r.quote || ""}`.match(/(?:≤|<=|<|t[ốo]i\s*đa|kh[ôo]ng\s*(?:l[ớo]n|v[ưư][ợo]t|qu[áa])(?:\s*h[ơo]n)?)\s*:?\s*(\d{1,3}(?:[.,]\d+)?)\s*(?:l[íi]t|l|L)\s*\/\s*(?:gi[ờo]|h)(?![a-z])/i);
     if (!m) continue;
     const max = Number(m[1].replace(",", "."));
+    // "< 75 L/h" is strict: 75 does not meet it (Codex R259).
+    const lt = /^<(?!=)/.test(m[0].trim()), under = (x) => (lt ? x < max - 1e-9 : x <= max + 1e-9);
     let s = (row?.specs || []).find((x) => x.key === key && LH_UNIT.test(`${x.label} ${x.value} ${x.unitCell || ""}`));
     let v = s ? fuelAt(s, FUEL_LOAD[key]) : null, skip = null;
     // GENBID_SPEC_NORM=1: the first figure of the key in L/h at the HSMT's load (normFig); a figure the old reading would
@@ -6728,7 +6755,7 @@ export function fuelChecks(c, reqs, row, engFacts = []) {
       if (sh) {
         const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
         if (x && (x.status === "met" || x.status === "not_met") && !x.unverified) continue;
-        const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${sh.v} L/h (${sh.f.label})`, sourceQuote: sh.f.line, factSrc: { supplierId: sh.f.supplierId, n: sh.f.n, line: sh.f.line }, part: "genset", level: r.level || "core", status: sh.v <= max + 1e-9 ? "met" : "not_met", byCode: true, rule: "to-hang-tieu-hao",
+        const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${sh.v} L/h (${sh.f.label})`, sourceQuote: sh.f.line, factSrc: { supplierId: sh.f.supplierId, n: sh.f.n, line: sh.f.line }, part: "genset", level: r.level || "core", status: under(sh.v) ? "met" : "not_met", byCode: true, rule: "to-hang-tieu-hao",
           // Khoa 21/11/2026: a figure of the engine maker stays met at the limit; the check says it is the engine's, and its tolerance when the sheet writes one.
           note: `Số của động cơ theo tờ hãng${fuelTolOf(sh.f) ? `, dung sai ±${fuelTolOf(sh.f)} %` : ""}. Code so ${sh.v} L/h trên tờ hãng động cơ ${c.engine?.model || ""} (${sh.f.supplierId} [${sh.f.n}], ${sh.f.label}) với mức HSMT ≤ ${max} L/h; dòng tổ máy không ghi số so được.` };
         if (x) { delete x.unverified; delete x.hint; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
@@ -6746,7 +6773,7 @@ export function fuelChecks(c, reqs, row, engFacts = []) {
     if (v == null) continue;
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (x && (x.status === "met" || x.status === "not_met") && !x.unverified) continue;
-    const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${s.value}${s.unitCell ? ` ${s.unitCell}` : ""} (${s.label})`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: v <= max + 1e-9 ? "met" : "not_met", byCode: true,
+    const check = { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${s.value}${s.unitCell ? ` ${s.unitCell}` : ""} (${s.label})`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: under(v) ? "met" : "not_met", byCode: true,
       note: `Code so ${v} L/h của dòng tổ máy với mức HSMT ≤ ${max} L/h.` };
     if (x) { delete x.unverified; delete x.hint; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
   }
@@ -6827,11 +6854,25 @@ export function powerChecks(c, reqs, row) {
   for (const r of reqs) {
     const rating = r.code === "power_prime" ? "prime" : r.code === "power_standby" ? "standby" : null;
     if (!rating || r.part !== "genset" || r.byCode) continue;
-    const t = r.requirement || "", o = openCheck(c, r), p = o && ratedRowPower(row, rating);
+    const t = r.requirement || "";
+    let o = openCheck(c, r);
+    // Codex R228: an agent's "met" whose row column (by the header) is below the HSMT's figure is lowered to not met; a
+    // requirement with a tolerance ("± 1%", "sai số") keeps the agent's word.
+    const agentMet = !o && (c.checks || []).find((y) => norm(y.item) === norm(r.item) && y.status === "met" && !y.byCode && !y.conflict && !y.version && !y.parts?.length);
+    if (agentMet) o = { x: agentMet };
+    const p = o && ratedRowPower(row, rating);
     if (!p || CEIL.test(t)) continue;
     const kva = oneFig(t, KVA_RE), kw = oneFig(t, KW_RE);
     if (kva == null && kw == null) continue;
-    if ((kva != null && p.kVA < kva) || (kw != null && p.kW < kw)) continue;
+    // "> 100 kVA" is strict: 100 does not meet it (Codex R260).
+    const gt = />(?!=)/.test(t) && !/≥|>=/.test(t), lt = (v, w) => (gt ? v <= w : v < w);
+    const below = (kva != null && lt(p.kVA, kva)) || (kw != null && lt(p.kW, kw));
+    if (below && agentMet && !/±|\+\/-|sai\s*s[ốo]|dung\s*sai/i.test(`${t} ${r.quote || ""}`)) {
+      putCheck(c, o.x, { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW (cột ${rating === "prime" ? "Prime" : "Standby"} của dòng tổ máy)`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: "not_met", byCode: true, rule: "cong-suat-dong",
+        note: `Code đọc cột ${rating === "prime" ? "Prime" : "Standby"} theo tiêu đề bảng (${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW): dưới mức HSMT${kva != null ? ` ${figVi(kva)} kVA` : ""}${kw != null ? ` ${figVi(kw)} kW` : ""}.` });
+      continue;
+    }
+    if (below || agentMet) continue;
     putCheck(c, o.x, { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW (cột ${rating === "prime" ? "Prime" : "Standby"} của dòng tổ máy)`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: "met", byCode: true,
       note: `Code đọc cột ${rating === "prime" ? "Prime" : "Standby"} theo tiêu đề bảng (${figVi(p.kVA)} kVA / ${figVi(p.kW)} kW) và so với mức HSMT${kva != null ? ` ${figVi(kva)} kVA` : ""}${kw != null ? ` ${figVi(kw)} kW` : ""}.` });
   }
@@ -6872,6 +6913,10 @@ export function currentChecks(c, reqs, row) {
   if (amps == null || us.length !== 1) return c;
   const rating = /standby|d[ựu]\s*ph[òo]ng/i.test(t) ? "standby" : "prime", p = ratedRowPower(row, rating);
   if (!p) return c;
+  // The row's kVA is at the row's own voltage: a row / header / title writing only line voltages more than 10 % from
+  // the HSMT's (480 V against 400 V) is not that rating (Codex R261); 400 V against 380 V stays as before.
+  const rowVs = vOf([row.line, ...(row.header || []), row.title || ""].join(" "));
+  if (rowVs.length && !rowVs.some((v) => Math.abs(v - us[0]) <= us[0] * 0.1)) return c;
   const conv = { formula: "current_3ph", inputs: [{ name: "S_kVA", value: p.kVA, from: "source" }, { name: "U_V", value: us[0], from: "hsmt" }] }, v = CONV.compute(conv).value;
   if (!Number.isFinite(v) || v < amps) return c;
   const f = CONV.FORMULAS.current_3ph;
@@ -7164,9 +7209,10 @@ export function sheetChecks(c, reqs = [], { sheet = null, facts = [], named = nu
       if (!fs.length || got.some((g) => !g.length) || got.flat().some((v) => v > y)) continue;
       put(r, o, fs[0], `${fs[0].value} ${fs[0].unit}`.trim() + ` (${fs[0].label})`, "alternator");
     } else if (r.code === "alt_power") {
-      const o = openCheck(c, r), m = req.match(/(\d+(?:[.,]\d+)?)\s*kVA/i);
+      // "≥ 1.500 kVA" / "1,500 kVA" is one thousand five hundred (Codex R262), as numOf reads it.
+      const o = openCheck(c, r), m = req.match(/(\d{1,3}(?:[.,]\d{3})+|\d+(?:[.,]\d+)?)\s*kVA/i);
       if (!o || !m || ceilOf(r.requirement || "")) continue;
-      const lim = Number(m[1].replace(",", ".")), sb = /d[ựu]\s*ph[òo]ng|standby|t[ốo]i\s*đa/i.test(r.requirement || "");
+      const lim = numOf(m[1]), sb = /d[ựu]\s*ph[òo]ng|standby|t[ốo]i\s*đa/i.test(r.requirement || "");
       const fs = facts.filter((f) => f.key === "altKva" && (sb ? /standby|d[ựu]\s*ph[òo]ng/i.test(f.label) : /prime|continuous|li[êe]n\s*t[ụu]c/i.test(f.label)));
       const v = fs.map((f) => numbersIn(f.value)[0]).filter((x) => x != null);
       if (!v.length || v.length !== fs.length || new Set(v).size !== 1 || v[0] < lim) continue;
