@@ -1717,11 +1717,19 @@ function closeDrawer() {
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
 let drawerSig = "";
+const fullFailed = new Set(); // gói đã báo "chưa tải được bản phân tích đầy đủ" (R098)
 function renderDrawer(force = true) {
   needSup();
   // The list holds a light copy of each analysis (shim.js): read the open tender's whole one (again once the
   // analyses arrive, for a tender opened from its URL before they did).
-  if (state.open && state.analysis[state.open]?._lite) state.db?.full?.("analysis/" + state.open);
+  if (state.open && state.analysis[state.open]?._lite) {
+    const k = state.open;
+    // R098: đọc bản đầy đủ lỗi thì báo một lần mỗi gói (tab Phân tích đang hiện bản rút gọn).
+    Promise.resolve(state.db?.full?.("analysis/" + k)).catch(() => {
+      if (fullFailed.has(k)) return;
+      fullFailed.add(k); toast("Chưa tải được bản phân tích đầy đủ, đang hiện bản rút gọn. Kiểm tra kết nối rồi tải lại trang.", 6000);
+    });
+  }
   const key = state.open;
   if (!key) return;
   const t = findTender(key);
