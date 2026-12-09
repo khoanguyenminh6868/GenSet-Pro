@@ -364,7 +364,7 @@
     ["eff", "alternator", "Hiệu suất đầu phát", /efficien|效率/i, /fuel|thermal|overall|total|electrical|热效|综合/i, /\d\s*[%％]|^\d{2}(\.\d+)?$/],
     ["insul", "alternator", "Cấp cách điện", /insulat|绝缘/i, null, /\b[bfh]\b|class|级/i],
     ["ip", "alternator", "Cấp bảo vệ", /protection|\bip\b|防护/i, null, /ip\s?\d/i],
-    ["excit", "alternator", "Kích từ", /excit|励磁|^\s*avr\s*[:：]?\s*$/i, null, /brush|self|pmg|shunt|aref|separately|自励|永磁|无刷|有刷/i],
+    ["excit", "alternator", "Kích từ", /excit|励磁|^\s*avr\s*[:：]?\s*$/i, null, /brush|self|pmg|shunt|arep|separately|自励|永磁|无刷|有刷/i],
     // Not "Telephone harmonic factor (THF)" / TIF: the telephone factors are another figure (all 38 values this key had were THF of shanhua; 24/11/2026).
     ["thd", "alternator", "Méo sóng hài (THD)", /harmonic|\bthd\b|谐波/i, /\bthf\b|\btif\b|telephone|电话/i, /\d\s*[%％]/],
     ["vreg", "alternator", "Ổn định điện áp", /voltage\s*(regul|stab|stead)|调压/i, /time|时间/i, /\d\s*[%％]/i],
@@ -607,7 +607,7 @@
     // Also a frequency LABEL right before the figure ("FREQUENCY(HZ):50" depco, "Frequency (Hz) | 50", "频率(Hz) 50", "Tần số: 50"):
     // only the figure the label stands next to (a unit in brackets or "Hz" may come between), never one further on.
     const lab = (n) => new RegExp(`(?:frequency|freq\\.?|tần\\s*số|频\\s*率)\\s*(?:[(（\\[]\\s*hz\\s*[)）\\]]|\\bhz\\b)?\\s*[:：=|]?\\s*${n}(?![\\d.,%]|\\s*(?:%|v\\b|kw|kva)|\\s*(?:hz)?\\s*(?:[|/,~–-]\\s*|(?:or|and|hoặc|và|或|和)\\s*|\\s)(?:50|60)(?!\\d))`, "i");
-    const f50 = (!labelOnly && /50\s?hz|1500\s?(rpm|r\/min)/i.test(text)) || lab(50).test(text), f60 = (!labelOnly && /60\s?hz|1800\s?(rpm|r\/min)/i.test(text)) || lab(60).test(text);
+    const f50 = (!labelOnly && /(?<![\d.,])50\s?hz|(?<![\d.,])1500\s?(rpm|r\/min)/i.test(text)) || lab(50).test(text), f60 = (!labelOnly && /(?<![\d.,])60\s?hz|(?<![\d.,])1800\s?(rpm|r\/min)/i.test(text)) || lab(60).test(text);
     return { f50, f60 };
   };
   // Genset outputs in a list of cells: pairs "a/b" in one cell, or two neighbouring numbers.
@@ -1333,7 +1333,7 @@
             return;
           }
           const one = String(v).match(/^(\d+(?:[.,]\d+)?)\s*(kva|kw)?$/i);
-          const unit = one?.[2] || unitCell || (L.match(/\((kva|kw)\)|\b(kva|kw)\b\s*$/i) || [])[1] || (L.match(/\((kva|kw)\)/i) || [])[1];
+          const lu = L.match(/\((kva|kw)\)|\b(kva|kw)\b\s*$/i) || [], unit = one?.[2] || unitCell || lu[1] || lu[2] || (L.match(/\((kva|kw)\)/i) || [])[1];
           if (one && unit) { const f = fnum(one[1]); if (f > 0) merge(j, kind, { [unit.toLowerCase() === "kva" ? "kVA" : "kW"]: f }); else note("số có dấu phẩy nghìn / thập phân không rõ", v); return; }
           // "45,5/36,4" on a sheet that writes decimal commas (endress n1017 "Prime power (PRP) [kVA/kW]"; L1-B7, 24/11/2026): one or
           // two digits after the comma are decimals there. Unread before, so a later "Power [kVA/kW] | 25/20" of another set won.
@@ -6153,7 +6153,7 @@
           out.push({ brand: c.brand, model, text: m[0].trim() });
         }
       }
-      if (!found.size && named && CTRL_LINE.test(s)) out.push({ brand: c.brand, model: null, text: s.match(c.word)[0] });
+      if (!found.size && named && CTRL_LINE.test(s)) out.push({ brand: c.brand, model: null, text: (s.match(c.word) || s.match(/\binteli\s?(lite|gen|sys|compact)\w*/i))[0] });
     }
     return out;
   }
