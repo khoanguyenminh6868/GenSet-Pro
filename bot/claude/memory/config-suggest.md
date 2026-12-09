@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-08T23:25:10.966Z
+  modified: 2026-12-09T00:29:34.310Z
 ---
 
 **Luồng:** web `configreq/<TBMT>` → `suppliers/config-bot.mjs run` (agent `claude -p` Opus theo `config-prompt.md`) → `check` kiểm bằng code → `configmatch/<TBMT>`. Code xếp sẵn 30 dòng ứng viên; mọi số / câu trích phải có nguyên văn trong nguồn, sai → "Đạt" thành "Chưa rõ". Yêu cầu theo bộ mã `suppliers/reqcodes.mjs` (thêm mã: dòng `R(...)` đúng thứ tự + test, tăng `REQ_VERSION`). Cách thử, lệnh, bẫy code: `suppliers/CLAUDE.md`. Đầu phát, BĐK, tần số, pha, nhiên liệu, mã động cơ: [[config-suggest-bo-phan]]. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -27,7 +27,7 @@ metadata:
 - G7 / G20 mà HSMT không nêu hãng → mỗi hãng giữ chỗ trong ứng viên. Baudouin tính G7 (Pháp). Deutz KHÔNG tính G7 / G20 / EU. Loại động cơ TQ sản xuất theo giấy phép.
 - Phân biệt THƯƠNG HIỆU và NƠI SẢN XUẤT (Khoa 16/11, áp cả động cơ, đầu phát, BĐK): HSMT đòi thương hiệu / "nhà sản xuất, nhãn hiệu G7, EU" → đạt theo thương hiệu nguồn ghi, ghi chú "nơi sản xuất cần CO" (Khoa 21/11). HSMT đòi NƠI SẢN XUẤT: dòng ghi nhà máy TQ (DCEC, CCEC, SME, Perkins China, MTU Yuchai, "Stamford (China)", 无锡斯坦福, 福州利莱森玛) → không đạt; ghi hàng nhập / nhà máy G7 → đạt; không ghi → giữ, "cần xác nhận nơi sản xuất". Dòng ghi rõ nhà máy TQ của hãng ngoại tính là sản xuất tại Trung Quốc.
 - Nơi sản xuất mặc định: DSE Anh; DEIF Đan Mạch; Woodward easYgen Ba Lan; AvK Romania (EU); Datakom Thổ Nhĩ Kỳ; ComAp Séc (EU); Stamford / Leroy-Somer / Mecc Alte "có thể tính xuất xứ là G7" (Anh / Pháp / Ý) trừ dòng ghi rõ nhà máy TQ (Khoa 16/11).
-- Dòng NCC tự ghi nơi sản xuất ngoài nhóm (India, "PERKINS CHINA", "CUMMINS (CCEC CHINA)", ô riêng "CHINA" dưới cột đúng là nơi SX động cơ) → LOẠI ở gói G7 / EU kể cả gói chỉ đòi thương hiệu; 潍柴博杜安 / Weichai Baudouin không loại; gói G20 không loại dòng ghi nhà máy TQ; ô hai nơi ("UK/INDIA", "JAPAN OR CHINA") → giữ, "cần xác nhận nơi sản xuất" (Khoa 22/11). Chỉ chữ ở chính dòng, không suy từ mã; đừng đề xuất lại "giữ + cần xác nhận" cho India / nhà máy TQ.
+- Dòng NCC tự ghi nơi sản xuất ngoài nhóm (India, "PERKINS CHINA", "CUMMINS (CCEC CHINA)", ô riêng "CHINA" dưới cột đúng là nơi SX động cơ) → LOẠI ở gói G7 / EU kể cả gói chỉ đòi thương hiệu; 潍柴博杜安 / Weichai Baudouin không loại (Khoa 09/12: nhưng ở bước chấm xuất xứ, model Baudouin mà NCC ghi hãng "Weichai" / 潍柴博杜安 KHÔNG tính "Đạt G7", để "cần xác nhận"; chỉ dòng ghi "Baudouin" mới tính G7; việc R306); gói G20 không loại dòng ghi nhà máy TQ; ô hai nơi ("UK/INDIA", "JAPAN OR CHINA") → giữ, "cần xác nhận nơi sản xuất" (Khoa 22/11). Chỉ chữ ở chính dòng, không suy từ mã; đừng đề xuất lại "giữ + cần xác nhận" cho India / nhà máy TQ.
 - Gói đòi đồng bộ thương hiệu (~6 %): code tự thêm yêu cầu, kiểm theo họ hãng (Stamford / PowerCommand = Cummins, Perkins / FG Wilson = Caterpillar, SDMO = Kohler); chỉ bộ phận câu đồng bộ nêu mới phải cùng hãng (không ghi động cơ thì không đòi; còn một bộ phận thì không đòi gì); NCC ngoài Trung Quốc ĐƯỢC vào danh sách (Khoa 22/11).
 - HSMT nêu đích danh hãng / model tổ máy: tổ máy lắp ráp chỉ dùng động cơ hãng đó = "tương đương" + cảnh báo; thương hiệu cấp phép → "cần xác nhận"; bật `GENBID_NAMED_SELLER=1` mọi máy bot (chỉ có trang bên bán → giữ, "nguồn bên bán, chưa xác minh", tối đa "chưa rõ") (17/11).
 
