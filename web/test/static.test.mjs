@@ -109,8 +109,8 @@ test("SHOW_SRC = false và danh sách mặc định theo ngày đăng giảm d�
   assert.match(APP, /\{ k: "no", label: "Mã Số"[^\n]*val: \(t\) => `\$\{pubOf\(t\)\}\|/);
 });
 
-test("nhãn 'Công suất chưa xác nhận': chỉ hiển thị, nằm trong tiêu đề thẻ cấu hình, chỉ tính mục công suất tổ máy ở kết quả chưa rõ", () => {
-  assert.match(APP, /Công suất chưa xác nhận/);
+test("nhãn 'Công suất chưa rõ': chỉ hiển thị, nằm trong tiêu đề thẻ cấu hình, chỉ tính mục công suất tổ máy ở kết quả chưa rõ", () => {
+  assert.match(APP, /Công suất chưa rõ/);
   const a = APP.indexOf("const CFG_POWER_ITEM"), b = APP.indexOf("function cfgResultHtml");
   assert.ok(a > 0 && b > a);
   const ctx = {};
@@ -122,7 +122,7 @@ test("nhãn 'Công suất chưa xác nhận': chỉ hiển thị, nằm trong ti
   assert.equal(ctx.f(c({ item: "Công suất liên tục", status: "confirm" })), false);
   for (const item of ["Công suất động cơ", "Công suất đầu phát", "Hệ số công suất", "Quá tải trên công suất dự phòng"]) assert.equal(ctx.f(c({ item, status: "unclear" })), false, item);
   assert.equal(ctx.f({}), false);
-  assert.match(ctx.chip(c({ item: "Công suất", status: "unclear" })), /Công suất chưa xác nhận/);
+  assert.match(ctx.chip(c({ item: "Công suất", status: "unclear" })), /Công suất chưa rõ/);
   assert.equal(ctx.chip(c()), "");
   // Nhãn nằm trong <summary> của thẻ, không đổi thứ hạng (không sort theo nó).
   assert.match(APP, /\$\{raw\(cfgPowerChip\(c\)\)\}/);
