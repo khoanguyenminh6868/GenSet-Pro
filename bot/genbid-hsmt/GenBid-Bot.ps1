@@ -626,6 +626,11 @@ function Invoke-Job {
     if ($j.reason) {
         # Lượt đã chạy xong từ trước, lần đó web không nhận được câu trả lời: chỉ báo lại.
         $reason = [string]$j.reason
+        # Máy tắt lâu rồi bật lại: yêu cầu còn chờ có thể đang được máy khác làm, không chèn câu lỗi cũ.
+        if ($j.firstAt -and ((Get-Date) - [datetime]$j.firstAt).TotalHours -ge 3) {
+            Log "Câu trả lời chưa gửi được đã quá 3 giờ, bỏ ($($sigs -join ', '))."
+            $reason = ''; $mine = [ordered]@{}
+        }
     } elseif ($Resume) {
         $reason = 'Lượt chạy bị dừng giữa chừng. Anh thử gửi lại yêu cầu.'
         if (Test-Path $RunFile) {
@@ -654,7 +659,9 @@ function Invoke-Job {
     } catch {
         Log "Lượt con lỗi: $($_.Exception.Message)"
         $code = 1
-        if ($j.lane -ne 'config') { $reason = "Lượt chạy bị lỗi: $($_.Exception.Message). Anh thử gửi lại yêu cầu." }
+        # Câu lỗi hiện trên web: cắt ngắn, chi tiết đã có trong log máy.
+        $msg = "$($_.Exception.Message)"; if ($msg.Length -gt 200) { $msg = $msg.Substring(0, 200) + '...' }
+        if ($j.lane -ne 'config') { $reason = "Lượt chạy bị lỗi: $msg. Anh thử gửi lại yêu cầu." }
     }
     try {
         if ($null -eq $reqs -and $reason) { $reqs = Get-Requests (Get-PendingRetry); foreach ($s in $sigs) { if ($reqs.Contains($s)) { $mine[$s] = $reqs[$s] } } }
@@ -713,10 +720,11 @@ if ($Job) {
             if (-not $text) { $text = $script:RunReason }
             if (-not $old.reason) { Send-RunLog ([string]$script:Lane) @($script:RunSigs) ([int]$code) $text }
         } catch { Log "Không ghi được tóm tắt lượt: $($_.Exception.Message)" }
-        # Chưa báo được web: giữ tệp lượt kèm câu trả lời, vòng quét báo lại sau 5 phút (tối đa 36 lần, khoảng 3 giờ).
+        # Chưa báo được web: giữ tệp lượt kèm câu trả lời, vòng quét báo lại sau 5 phút (tối đa 36 lần và 3 giờ từ lần đầu).
         $tries = [int]$old.tries + 1
+        $first = if ($old.firstAt) { [datetime]$old.firstAt } else { Get-Date }
         if ($script:Unreported -and $old -and $tries -le 36) {
-            $keep = [ordered]@{ lane = $old.lane; sigs = @($old.sigs); reason = $script:Unreported; tries = $tries; notBefore = (Get-Date).AddMinutes(5).ToString('o') }
+            $keep = [ordered]@{ lane = $old.lane; sigs = @($old.sigs); reason = $script:Unreported; tries = $tries; firstAt = $first.ToString('o'); notBefore = (Get-Date).AddMinutes(5).ToString('o') }
             [IO.File]::WriteAllText($Job, ($keep | ConvertTo-Json), $Utf8)
             Remove-Item $RunFile -Force -ErrorAction SilentlyContinue
         } else { Remove-Item $Job, $RunFile -Force -ErrorAction SilentlyContinue }
@@ -756,6 +764,8 @@ $warned = @{}
 # Tệp lượt -> tiến trình con do vòng quét này khởi động (đọc được mã thoát).
 $procs = @{}
 $script:ConfigWait = [datetime]::MinValue
+# Chữ ký chưa trả lời được "đang tạm dừng" (web lỗi): số lần và giờ thử lại. Tạm dừng có thể kéo nhiều ngày nên phải giãn.
+$script:PauseRetry = @{}
 
 # Khởi động một lượt con (chính script này với -Job), không chờ nó.
 function Start-Lane([string]$lane, [string[]]$sigs, [hashtable]$extra = @{}, [string]$file, [switch]$Resume) {
@@ -798,7 +808,7 @@ function Get-Lanes {
         $q = if ($j.pid) { Get-Process -Id $j.pid -ErrorAction SilentlyContinue }
         if ($q -and $q.StartTime.ToString('o') -eq $j.started) { $busy[$j.lane] += 1; continue }
         if ($j.notBefore -and (Get-Date) -lt [datetime]$j.notBefore) { continue }   # chờ báo lại web
-        $extra = @{}; foreach ($k in 'slot', 'reason', 'tries') { if ($j.$k) { $extra[$k] = $j.$k } }
+        $extra = @{}; foreach ($k in 'slot', 'reason', 'tries', 'firstAt') { if ($j.$k) { $extra[$k] = $j.$k } }
         Start-Lane $j.lane @($j.sigs) $extra $f.FullName -Resume
         $busy[$j.lane] += 1
     }
@@ -835,14 +845,16 @@ try {
                 # Chỉ giữ chữ ký còn đang chờ, để tệp trạng thái không phình ra.
                 foreach ($k in @($handed.Keys)) { if ($sigs -notcontains $k) { $handed.Remove($k) } }
                 # Mỗi yêu cầu chỉ giao cho một lượt một lần; lượt nào không trả lời được thì báo lỗi về web.
-                $due = @($sigs | Where-Object { -not $handed[$_] })
+                # Chữ ký đang chờ trả lời lại (PauseRetry) chưa tới giờ thì chưa tính.
+                $free = { param($s) -not $handed[$s] -and -not ($script:PauseRetry[$s] -and (Get-Date) -lt $script:PauseRetry[$s].at) }
+                $due = @($sigs | Where-Object { & $free $_ })
                 # Yêu cầu bấm gần nhau (vd. Dịch rồi HSDT) đi chung một lượt: chờ thêm vài giây rồi đọc lại hàng chờ.
                 if ($due.Count -and $GatherSeconds -gt 0) {
                     Start-Sleep -Seconds $GatherSeconds
                     $pend = Get-Pending -Running:([bool]$busy.Count)
                     $reqs = Get-Requests $pend
                     $sigs = @($reqs.Keys)
-                    $due = @($sigs | Where-Object { -not $handed[$_] })
+                    $due = @($sigs | Where-Object { & $free $_ })
                 }
                 $now = Get-Date
                 $hand = { param($list) foreach ($s in $list) { $handed[$s] = [pscustomobject]@{ last = $now.ToString('o') } } }
@@ -886,7 +898,15 @@ try {
                         # Đang tạm dừng vì hết hạn mức: trả lời ngay bằng lý do, không gọi Claude.
                         $dueReqs = [ordered]@{}; foreach ($s in $ai) { $dueReqs[$s] = $reqs[$s] }
                         try { Send-Unanswered $dueReqs $script:PauseReason }
-                        catch { Log "Không báo được lỗi về web: $($_.Exception.Message)"; foreach ($s in $ai) { $handed.Remove($s) } }   # vòng sau trả lời lại
+                        catch {
+                            Log "Không báo được lỗi về web: $($_.Exception.Message)"
+                            # Trả lời lại sau 5 phút, tối đa 36 lần; quá thì để yêu cầu nằm đó, người dùng bấm lại.
+                            foreach ($s in $ai) {
+                                $n = [int]$script:PauseRetry[$s].n + 1
+                                $script:PauseRetry[$s] = @{ n = $n; at = $now.AddMinutes(5) }
+                                if ($n -lt 36) { $handed.Remove($s) }
+                            }
+                        }
                     } else { Start-Lane 'ai' $ai }
                 }
 
