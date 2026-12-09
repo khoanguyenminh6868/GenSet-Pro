@@ -1,0 +1,27 @@
+1	gfe-power|1038	vreg	pha -	| Voltage Regulation | ±1 %
+1	kwise-generator|1002	thd	pha -	| THD | 2.5%
+1	kwise-generator|1002	vreg	pha -	| Voltage regulation | ±1%
+5	leroy-somer-fuzhou|1001	vreg	pha 3	| Voltage regulation (*) |  1 % |  0.5 %
+5	leroy-somer-fuzhou|1002	vreg	pha 3	| Voltage regulation (*) |  1 % |  0.5 %
+8	leroy-somer-fuzhou|1003	vreg	pha 3	| Voltage regulation (*) |  1 % |  0.5 %
+6	leroy-somer-fuzhou|1004	vreg	pha -	| Voltage regulation (*) | ± 0.8 % | ± 0.5
+5	leroy-somer-fuzhou|1007	vreg	pha 3	| Voltage regulation (*) | ± 0.5% | ± 0.25%
+6	leroy-somer-fuzhou|1008	vreg	pha 3	| Voltage regulation (*) | ± 0.5% | ± 0.25%
+10	leroy-somer-fuzhou|1009	thd	pha 3	| Total Harmonic Distortion THD (**) in no-load ........: | < 2%
+10	leroy-somer-fuzhou|1009	thd	pha 3	| Total Harmonic Distortion THD (**) on linear load ..: | < 5%
+10	leroy-somer-fuzhou|1009	vreg	pha 3	| Voltage regulation (*) | ± 0.5% | ± 0.25%
+4	leroy-somer-fuzhou|1010	vreg	pha -	| Voltage regulation (*) | ± 0.5% | ± 0.25%
+4	leroy-somer-fuzhou|1015	thd	pha 3	| Total Harmonic Distortion THD (***) in linear load | < 5 %
+4	leroy-somer-fuzhou|1015	thd	pha 3	| Total Harmonic Distortion THD (***) in no-load | < 3.5 %
+4	leroy-somer-fuzhou|1015	vreg	pha 1	| Voltage regulation (*) | ± 1 %
+4	leroy-somer-fuzhou|1015	vreg	pha 3	| Voltage regulation (**) | ± 1 % | ± 0.5 %
+6	leroy-somer-fuzhou|1016	thd	pha 3	| Total Harmonic Distortion THD (***) in linear load | < 5 %
+6	leroy-somer-fuzhou|1016	thd	pha 3	| Total Harmonic Distortion THD (***) in no-load | < 2 %
+6	leroy-somer-fuzhou|1016	vreg	pha 1	| Voltage regulation (*) | ± 1 %
+6	leroy-somer-fuzhou|1016	vreg	pha 3	| Voltage regulation (**) | ± 1 % | ± 0.5 %
+7	leroy-somer-fuzhou|1017	vreg	pha 1	| Voltage regulation (*) | ± 1 %
+7	leroy-somer-fuzhou|1017	vreg	pha 3	| Voltage regulation (**) | ± 1 % | ± 0.5 %
+6	leroy-somer-fuzhou|1018	thd	pha -	| Total Harmonic Distortion THD (***) in linear load | < 5 %
+6	leroy-somer-fuzhou|1018	thd	pha -	| Total Harmonic Distortion THD (***) in no-load | < 2.5 %
+6	leroy-somer-fuzhou|1018	vreg	pha -	| Voltage regulation (**) | ± 0.8 % | ± 0.5 %
+1	sunkings|114	vreg	pha -	| Voltage regulation NL-FL | ≤±0.5%
