@@ -599,8 +599,10 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 // A link from stored data (supplier website, source url, tender link...) is opened only when it is http(s) or a path of this
 // site; anything else (javascript:, data:, ...) becomes "#".
 const safeUrl = (u) => { const s = String(u ?? "").trim(); return /^https?:\/\/[^\s]/i.test(s) || /^\/(?![\/\\])/.test(s) ? s : "#"; };
-const h = (strings, ...vals) => strings.reduce((a, s, i) => a + s + (i < vals.length ? (vals[i] && vals[i].__html !== undefined ? vals[i].__html : esc(vals[i])) : ""), "");
-const raw = (s) => ({ __html: s });
+// HTML chèn nguyên văn chỉ là object do raw() tạo (khoá Symbol, R313): object đến từ dữ liệu lưu có khoá "__html" vẫn bị escape.
+const RAW_HTML = Symbol("raw html");
+const h = (strings, ...vals) => strings.reduce((a, s, i) => a + s + (i < vals.length ? (vals[i] && vals[i][RAW_HTML] !== undefined ? vals[i][RAW_HTML] : esc(vals[i])) : ""), "");
+const raw = (s) => ({ [RAW_HTML]: s });
 const CLOSE_ICON = '<svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="xcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#f03e3e"/></linearGradient><clipPath id="xcc"><circle cx="256" cy="256" r="256"/></clipPath></defs><circle cx="256" cy="256" r="256" fill="url(#xcg)"/><path clip-path="url(#xcc)" fill="#000" opacity=".22" d="M380 140L520 280V520H280L140 380L256 256Z"/><path d="M158 158L354 354M354 158L158 354" stroke="#fff" stroke-width="66" stroke-linecap="round"/></svg>';
 const CLOSE_BTN = '<button class="btn sm xclose" type="button" data-close aria-label="Đóng" title="Đóng">' + CLOSE_ICON + '</button>';
 const TAB_ID = "t" + Math.random().toString(36).slice(2, 10);
