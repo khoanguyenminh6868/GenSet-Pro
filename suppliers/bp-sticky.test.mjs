@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { check, stickyPlan, ratingSig, lotKey, rerateOn } from "./bidprice-bot.mjs";
+import { check, stickyPlan, ratingSig, hsmtHashOf, lotKey, rerateOn } from "./bidprice-bot.mjs";
 
 const BP = globalThis.GenbidBidprice;
 const lot = (price, wp, n) => ({ lotNo: "", lotName: "", price, goods: [{ name: "Máy phát điện 100kVA", maker: "Weichai", origin: "Trung Quốc" }],
@@ -84,6 +84,13 @@ test("bp-sticky: khoá so sánh đổi hoặc buộc tay → xếp lại toàn b
     assert.equal(p.fresh.length, 8);
     assert.match(p.why, /đổi/);
   }
+  // HSMT read fails for a moment (prep gets null): the stored hash of the HSMT part stands in, so the key does not change.
+  const withText = ratingSig({ ...base, hsmtText: "Bộ điều khiển RS485" });
+  assert.equal(ratingSig({ ...base, hsmtHash: hsmtHashOf("Bộ điều khiển RS485") }), withText);
+  const stored = hsmtHashOf(" bộ điều khiển  RS485 ");
+  assert.equal(ratingSig({ ...base, hsmtText: "", hsmtHash: stored }), withText);
+  assert.notEqual(ratingSig({ ...base, hsmtText: "" }), withText); // no stored hash and no text is still a different key
+  assert.equal(stickyPlan(list, { ...r1.out.ratings, sig: withText }, ratingSig({ ...base, hsmtHash: stored })).fresh.length, 0);
   const forced = stickyPlan(list, r1.out.ratings, sig, true);
   assert.equal(forced.fresh.length, 8);
   assert.equal(forced.why, "buộc xếp lại");
