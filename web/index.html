@@ -3196,7 +3196,12 @@ async function acceptCompare(key) {
   const cur = state.compare[key]; if (!cur?.result) return;
   const rec = { ...cur, accepted: true, acceptedAt: new Date().toISOString() };
   state.compare = { ...state.compare, [key]: rec };
-  await dbSet("compare/" + key, rec);
+  if (!(await dbSet("compare/" + key, rec))) {
+    // R325: không ghi được thì không mở nút Nộp, trả màn hình về như trước.
+    state.compare = { ...state.compare, [key]: cur };
+    refreshSubmitBtn(key); toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+    return;
+  }
   refreshSubmitBtn(key); toast("Đã đánh dấu là đã đối chiếu, có thể nộp");
 }
 // A previous comparison exists: confirm before spending another run on it.
