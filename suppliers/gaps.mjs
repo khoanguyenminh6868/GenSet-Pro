@@ -37,7 +37,7 @@ export const CODE_KEY = {
   fuel_consumption_75: "fuel75", fuel_consumption_50: "fuel50", fuel_consumption: "fuel", fuel_tank: "tank", noise: "noise", dimensions: "dims", weight: "weight",
   bore_stroke: "bore", displacement: "disp", cylinders: "cyl", compression: "compr", aspiration: "asp", governor: "gov", emission: "emission", coolant_capacity: "coolant",
   cooling: "cooling", oil_capacity: "oil", starting: "start", engine_power: "engPower", speed: "speed", engine_type: "engType",
-  alt_efficiency: "eff", alt_insulation: "insul", alt_ip: "ip", alt_avr: "excit", alt_thd: "thd", alt_vreg: "vreg", freq_regulation: "freg",
+  alt_efficiency: "eff", alt_insulation: "insul", alt_ip: "ip", alt_avr: "avr", alt_thd: "thd", alt_vreg: "vreg", freq_regulation: "freg",
   current: "current", voltage: "voltage", power_factor: "pf", phases: "phase",
 };
 // Mã chỉ nói gói cần gì (công suất, hãng, model, xuất xứ…), không phải một thông số để đi tìm.
@@ -138,14 +138,16 @@ export function gapReport({ docs, suppliers, modelFacts, configmatch = [], specs
   const stale = (t) => !t.lastSpecAt || now - new Date(t.lastSpecAt) > QUEUE_GAP_DAYS * 864e5;
   // Hàng chờ: hãng chưa tìm gần đây, chưa có kết quả "không ra" (spec-none) và có website; hãng thiếu website bị bỏ để chỗ cho hãng kế tiếp.
   const asked = list.map((t) => { const open = t.supplierIds.filter((id) => !none[id]), noSite = open.filter((id) => specSkip(byId.get(id))); return { ...t, ask: open.filter((id) => !noSite.includes(id)), noSite }; }).filter((t) => (t.ask.length || t.noSite.length) && stale(t));
-  const lastQ = asked.filter((t) => t.ask.length)[9] || null;
+  // One request a supplier: it can stand under two targets (an engine make and an alternator make of its own).
+  const seen = new Set(), queued = asked.filter((t) => t.ask.length && !seen.has(t.ask[0]) && seen.add(t.ask[0])).slice(0, 10);
+  const lastQ = queued[9] || null;
   return {
     at: now.toISOString(), tenders: dem.n, noPower: dem.noPower, engines: cat.engines.length, alternators: cat.alternators.length,
     bands: BANDS.map(([, , label], i) => ({ label, tenders: dem.bands[i].tenders, models: cov[i].length })),
     fields: fields.filter((f) => f.score >= 1).slice(0, 40).map((f) => ({ ...f, fill: Math.round(f.fill * 100) / 100, score: Math.round(f.score * 10) / 10 })),
     noKey: [...noKey.values()].sort((a, b) => b.demand - a.demand).slice(0, 20),
     targets: list.slice(0, 30),
-    queue: asked.filter((t) => t.ask.length).slice(0, 10).map((t) => ({ name: t.name, kind: t.kind, supplierId: t.ask[0], score: t.score })),
+    queue: queued.map((t) => ({ name: t.name, kind: t.kind, supplierId: t.ask[0], score: t.score })),
     // Hãng đứng trên hàng chờ nhưng bị bỏ vì hồ sơ chưa có website (specSkip): việc Khoa cần bổ sung website.
     noWebsite: asked.filter((t) => !t.ask.length).filter((t) => !lastQ || t.score >= lastQ.score).slice(0, 20).map((t) => ({ name: t.name, kind: t.kind, supplierIds: t.noSite, score: t.score })),
     unclear: [...unclear.values()].filter((u) => u.unclear).sort((a, b) => b.unclear - a.unclear).slice(0, 20),
@@ -202,7 +204,8 @@ async function main() {
   const skip = await skippedOf((coll) => (arg("skipfile") ? JSON.parse(fs.readFileSync(arg("skipfile"), "utf8"))[coll] : SB && SERVICE ? sbDocs(coll) : bot.allDocs(coll)));
   const suppliers = dropSkipped(all, skip.ids);
   console.log(skipLine(skip, all.length, suppliers.length));
-  const [hist, cms, sms, sreq] = await Promise.all([read("bidhist", arg("bidhist")), read("configmatch", arg("configmatch")).catch(() => []), read("specmatch").catch(() => []), read("specreq").catch(() => [])]);
+  let reqFailed = false;
+  const [hist, cms, sms, sreq] = await Promise.all([read("bidhist", arg("bidhist")), read("configmatch", arg("configmatch")).catch(() => []), read("specmatch").catch(() => []), read("specreq").catch((e) => { reqFailed = e.message || String(e); return []; })]);
   const docs = Object.fromEntries(hist.map((d) => [d.id, d.data]));
   // Một hãng coi như vừa tìm khi có kết quả (specmatch.at) hoặc đang có yêu cầu chờ (specreq chưa doneAt).
   const specs = {};
@@ -213,7 +216,9 @@ async function main() {
   console.log((skip.ok ? "" : `CẢNH BÁO: ${UNFILTERED_WARNING} (không đọc được supexcl/supdeleted); không gửi specreq lượt này.\n`) + reportText(report));
   const rows = [];
   if (has("post")) rows.push({ coll: "gaps", id: "current", data: report });
-  const n = skip.ok ? Number(arg("queue") || 0) : 0;
+  // Not knowing what is still waiting, a new request could overwrite one: none is sent this run.
+  if (reqFailed) console.log(`CẢNH BÁO: không đọc được specreq (${reqFailed}); không gửi specreq lượt này.`);
+  const n = skip.ok && !reqFailed ? Number(arg("queue") || 0) : 0;
   if (n > 0) {
     const at = new Date().toISOString(), picked = report.queue.slice(0, n);
     for (const q of picked) rows.push({ coll: "specreq", id: q.supplierId, data: { spec: true, requestedAt: at, by: "Việc cần thu thập (hằng tuần)", from: "gaps" } });

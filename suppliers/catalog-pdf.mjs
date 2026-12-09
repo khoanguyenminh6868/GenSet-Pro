@@ -114,7 +114,9 @@ export function known(row, have) {
   const cells = C.cellsOf(row).map((c) => c.trim()).filter(Boolean);
   if (!cells.length) return true;
   const codes = [cells[0], ...cells.slice(1).filter((c) => CODE.test(c))].map(C.keyOf);
-  return have.some((h) => codes.every((k) => h.has(k)));
+  // A line with one code only (--engines: a model and its ratings) is the same row only with the same figures.
+  const want = codes.length > 1 ? codes : [...codes, ...cells.slice(1).filter((c) => /^\d+(\.\d+)?$/.test(c)).map(C.keyOf)];
+  return have.some((h) => want.every((k) => h.has(k)));
 }
 
 // --engines: an engine maker's power selector (Perkins "Generating set power selector"): one engine model a line, then
@@ -179,7 +181,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const old = (rec.sources || []).filter((s) => s.n >= FIRST && s.url === url).map((s) => s.n);
   rec.sources = (rec.sources || []).filter((s) => !old.includes(s.n));
   rec.specTables = (rec.specTables || []).filter((t) => !old.includes(t.n));
-  for (const n of old) fs.rmSync(path.join(ROOT, "sources", id, `${n}.md`), { force: true });
   const have = rec.specTables.flatMap((t) => t.rows).map((r) => new Set(C.cellsOf(r).map((c) => C.keyOf(c.trim()))));
   const n = Math.max(FIRST - 1, ...rec.sources.map((s) => s.n).filter((x) => x >= FIRST)) + 1;
   const today = new Date().toISOString().slice(0, 10), name = path.basename(pdf), base = `Catalog ${name.replace(/\.pdf$/i, "")}`;
@@ -189,7 +190,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const sizes = [...run("pdfinfo", ["-f", "1", "-l", "9999", pdf]).matchAll(/Page\s+(\d+)\s+size:\s+([\d.]+)\s+x\s+([\d.]+)/g)].map((m) => ({ w: Number(m[2]), h: Number(m[3]) }));
   const tables = [];
   let body, via;
-  if (!byRows && !forceOcr && raw.replace(/\s/g, "").length > sizes.length * 100) {
+  const textLayer = !byRows && !forceOcr && raw.replace(/\s/g, "").length > sizes.length * 100;
+  // The whole-page reader does not cut a page in two: it would mix the 50 Hz and 60 Hz halves.
+  if (textLayer && spread) { console.error("PDF có lớp chữ: --spread chỉ dùng cùng --rows hoặc --ocr."); process.exit(2); }
+  if (textLayer) {
     via = "pdftotext -table";
     body = pdfText(run("pdftotext", ["-table", "-enc", "UTF-8", pdf, "-"]));
     for (const t of tablesOf(body)) {
@@ -258,6 +262,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     via += "; chỉ giữ dòng kiểm được bằng code (catalog-pdf.mjs)";
   }
   const total = tables.reduce((a, t) => a + t.rows.length, 0);
+  // The last run's pages go only when this one has rows to put in their place.
+  if (!total && old.length) { console.error(`${id}: 0 dòng, giữ bản cũ (nguồn ${old.join(", ")}).`); process.exit(1); }
+  for (const o of old) fs.rmSync(path.join(ROOT, "sources", id, `${o}.md`), { force: true });
   if (total) {
     fs.mkdirSync(path.join(ROOT, "sources", id), { recursive: true });
     fs.writeFileSync(path.join(ROOT, "sources", id, `${n}.md`), [`URL: ${url}`, `Accessed: ${today}`, `Via: catalog PDF nhà cung cấp gửi, Khoa tải lên (${name}); ${via}`, "", base, body].join("\n"), "utf8");

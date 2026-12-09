@@ -253,6 +253,11 @@ async function sizesOfTender(key, req, cfg) {
   const own = (cfg?.result?.sizes || []).map((x) => ({ cap: x.cap, kva: x.kva, qty: x.qty, label: x.label, quote: x.quote, cfg: x.result || null }));
   return own.length > 1 ? own : (await sizesFor(key, req.bidName)).slice(0, MAX_SIZES);
 }
+// The package's levels add up every size, also one that shows the run before's result: said at the package too.
+export function staleNote(outs, summed) {
+  const old = outs.filter((o) => o.stopped).map((o) => `máy ${o.z.label}`);
+  return summed && old.length ? [`Mức giá cả gói có cộng kết quả lần trước của ${old.join(", ")} (lượt này bị dừng giữa chừng).`] : [];
+}
 async function attempt(req, dir, hist, prev = null) {
   const key = req.key || req.notifyNo, cfg = await doc("configmatch", key).catch(() => null), sizes = await sizesOfTender(key, req, cfg);
   if (sizes.length < 2) return attemptOne(req, dir, hist, null, req.key, prev && !prev.multi ? prev : null);
@@ -265,7 +270,7 @@ async function attempt(req, dir, hist, prev = null) {
     const size = { ...z, sizes, whole: P }, part = P ? Math.round((P * shares[i].share) / 1000) * 1000 : null;
     try {
       const out = await attemptOne({ ...req, basis: { ...b, kva: z.kva, price: part, capText: sizeText(z) } }, path.join(dir, String(i + 1)), docs, size, `${key}-${i + 1}`, prev?.multi ? prev.sizes?.find((x) => x.label === z.label)?.result || null : null);
-      outs.push({ z, sh: shares[i], result: out.result });
+      outs.push({ z, sh: shares[i], result: out.result, ...(out.stopped ? { stopped: true } : {}) });
       problems.push(...out.problems.map((x) => `máy ${z.label}: ${x}`));
     } catch (e) { outs.push({ z, sh: shares[i], error: e.message || String(e) }); }
   }
@@ -283,7 +288,8 @@ async function attempt(req, dir, hist, prev = null) {
   const result = {
     basis: { kva: null, price: P, capText: sizes.map(sizeText).join(" + ") }, multi: true, levels, ...(calibSum.length ? { calib: { levels: calibSum, ...BP.CALIB } } : {}),
     sizes: outs.map((o) => ({ cap: o.z.cap, kva: o.z.kva, qty: o.z.qty, label: o.z.label, quote: o.z.quote, share: o.sh.share, ...(o.result ? { result: o.result } : { error: o.error }) })),
-    notes: [`Gói có ${sizes.length} cỡ máy (${sizes.map(sizeText).join("; ")}): mỗi cỡ được so riêng với các gói đã có kết quả cùng cỡ. Giá gói chia cho từng cỡ theo số lượng x công suất^0,7 (máy công suất gấp đôi giá khoảng gấp 1,6)${sizes.some((z) => !z.qty) ? ", cỡ không ghi số lượng tính 1 máy" : ""}: ${outs.map((o) => `máy ${o.z.label} ${Math.round(100 * o.sh.share)}%`).join(", ")}.`],
+    notes: [`Gói có ${sizes.length} cỡ máy (${sizes.map(sizeText).join("; ")}): mỗi cỡ được so riêng với các gói đã có kết quả cùng cỡ. Giá gói chia cho từng cỡ theo số lượng x công suất^0,7 (máy công suất gấp đôi giá khoảng gấp 1,6)${sizes.some((z) => !z.qty) ? ", cỡ không ghi số lượng tính 1 máy" : ""}: ${outs.map((o) => `máy ${o.z.label} ${Math.round(100 * o.sh.share)}%`).join(", ")}.`,
+      ...staleNote(outs, levels.length)],
   };
   return { result, problems };
 }
@@ -344,6 +350,9 @@ function printResult({ result, problems }) {
   if (problems.length) console.log("Chưa khớp:\n" + problems.join("\n"));
 }
 
+// `try` empties its folder first: only one that is new, empty or holds an earlier run (samples.json, or one per size).
+export const canClear = (dir) => !fs.existsSync(dir) || !fs.readdirSync(dir).length || ["samples.json", path.join("1", "samples.json")].some((f) => fs.existsSync(path.join(dir, f)));
+
 const cmd = process.argv[2];
 if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
   const req = { key: arg("key"), notifyNo: arg("key"), basis: { kva: arg("kva"), price: arg("price") } };
@@ -355,6 +364,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     const reqs = (await api("kind=bidprice")).filter((r) => r.basis && (!arg("key") || r.key === arg("key")));
     if (reqs.length) { const hist = Object.fromEntries((await allDocs("bidhist")).map((d) => [d.id, d.data])); for (const r of reqs) await answer(r, hist); }
   }
-  else if (cmd === "try") { if (process.argv.includes("--rerate")) req.rerate = true; const dir = arg("out") || path.join(os.tmpdir(), "genbid-bidprice-try", req.key), prevDoc = await doc("bidprice", req.key).catch(() => null); printResult(await attempt(req, dir, null, prevDoc?.result || null)); console.log(`Thư mục: ${dir}`); }
+  else if (cmd === "try") { if (process.argv.includes("--rerate")) req.rerate = true; const dir = arg("out") || path.join(os.tmpdir(), "genbid-bidprice-try", req.key); if (!canClear(dir)) { console.error(`${dir} đã có tệp khác: try xoá cả thư mục, chọn thư mục mới hoặc rỗng.`); process.exit(2); } const prevDoc = await doc("bidprice", req.key).catch(() => null); printResult(await attempt(req, dir, null, prevDoc?.result || null)); console.log(`Thư mục: ${dir}`); }
   else { console.error("usage: bidprice-bot.mjs prep --key K --out D [--kva N --price P] | check --dir D | try --key K [--kva N --price P] [--rerate]"); process.exit(2); }
 }
