@@ -1793,6 +1793,8 @@ function infoHtml(t) {
 // Shown at the top of tab Giá gợi ý (Khoa, 2026-11-03; was in Tổng quan).
 const quoteUp = {}; // key -> { row, text } while files upload
 const quoteRows = (key) => { const r = state.quote[key]?.rows; return r?.length ? r : [{ id: "r1", supplierId: "", files: [] }]; };
+// R334 (Khoa 09/12/2026): dòng đã có tệp hoặc dòng giá thì không đổi nhà cung cấp (tệp / giá sẽ thành của NCC khác).
+const quoteRowLocked = (r) => !!(r?.supplierId && (r.files?.length || r.items?.length));
 // Màu riêng cho từng nhà cung cấp (Khoa, 2026-11-10: dễ phân biệt các NCC có báo giá). Màu theo mã NCC nên một NCC giữ
 // một màu ở mọi gói và ở Sổ báo giá; trong một gói, NCC trùng màu với NCC phía trên thì lấy màu kế tiếp còn trống.
 // Không dùng đỏ hồng (nút xoá, lỗi) và vàng hổ phách (nhãn cảnh báo, dòng HSMT chỉ định) để màu NCC không bị đọc thành cảnh báo.
@@ -1856,7 +1858,7 @@ function quoteHtml(t) {
     if (r.supplierId && !opts.some((s) => s.id === r.supplierId)) opts.unshift(state.supplier?.[r.supplierId] || { id: r.supplierId });
     const up = quoteUp[key]?.row === r.id ? quoteUp[key].text : "";
     return h`<div class="qrow" data-qrow="${r.id}" ${raw(hues[r.id] ? h`style="--sc:${hues[r.id]}"` : "")}>
-      <div class="row qline">${raw(supDot(r.supplierId, hues[r.id]))}<select data-qsup="${r.id}" aria-label="Nhà cung cấp" ${raw(ro || up ? "disabled" : "")}><option value="">${favN ? "Chọn NCC" : "Chưa có nhà cung cấp yêu thích"}</option>${raw(opts.map((s) => h`<option value="${s.id}" ${s.id === r.supplierId ? "selected" : ""}>${supName(s)}</option>`).join(""))}</select>
+      <div class="row qline">${raw(supDot(r.supplierId, hues[r.id]))}<select data-qsup="${r.id}" aria-label="Nhà cung cấp" ${raw(quoteRowLocked(r) ? 'title="Dòng đã có tệp hoặc giá: muốn đổi nhà cung cấp thì xoá tệp và dòng giá trước, hoặc thêm dòng mới"' : "")} ${raw(ro || up || quoteRowLocked(r) ? "disabled" : "")}><option value="">${favN ? "Chọn NCC" : "Chưa có nhà cung cấp yêu thích"}</option>${raw(opts.map((s) => h`<option value="${s.id}" ${s.id === r.supplierId ? "selected" : ""}>${supName(s)}</option>`).join(""))}</select>
         ${raw(r.supplierId && state.supplier?.[r.supplierId] ? h`<button class="btn sm tint c-cyan" data-supopen="${r.supplierId}" title="Xem thông tin nhà cung cấp">Hồ sơ</button>` : "")}
         ${raw(ro || up ? "" : r.supplierId ? h`<label class="btn sm primary" for="qf-${r.id}">Upload</label><input type="file" id="qf-${r.id}" data-qfiles="${r.id}" multiple hidden>` : '<span class="muted small">Chọn nhà cung cấp để tải tệp</span>')}
         ${raw(ro || up || rows.length < 2 ? "" : h`<button class="btn sm tint c-rose" data-qrowdel="${r.id}" title="Bỏ nhà cung cấp này" aria-label="Bỏ nhà cung cấp này">${raw(TRASH_SVG)}</button>`)}</div>
@@ -5106,7 +5108,10 @@ function askDeleteCfg(key, size, rank) {
     $("#cfgDelOk", m).addEventListener("click", async () => {
       close();
       if (state.readOnly || !state.db) { toast("Bạn chỉ có quyền xem, không xoá được."); return; }
-      const next = JSON.parse(JSON.stringify(doc)), r = size ? next.result.sizes.find((z) => z.label === size).result : next.result;
+      // R331: danh sách đổi trong lúc hộp xác nhận mở (Gợi ý lại, người khác xoá / sửa) thì không ghi đè bằng bản đã chụp.
+      const cur = state.configmatch[key];
+      if (!cur || cur.at !== doc.at || cur.editedAt !== doc.editedAt) { toast("Danh sách cấu hình vừa thay đổi, chưa xoá. Mở lại rồi xoá."); renderDrawer(); return; }
+      const next = JSON.parse(JSON.stringify(cur)), r = size ? next.result.sizes.find((z) => z.label === size).result : next.result;
       r.configs = r.configs.filter((x) => String(x.rank) !== String(rank));
       r.configs.forEach((x, i) => { x.rank = i + 1; });
       r.notes = [...(r.notes || []), `Đã xoá cấu hình ${name} (#${rank}) lúc ${fmtDate(new Date().toISOString())}${window.genbidEmail ? ` (${window.genbidEmail})` : ""}.`];
@@ -5569,8 +5574,10 @@ function bpCrowdNote(t, doc) {
 // (config-bot.mjs rebidOf); tới khi có giá mới, nói rõ giá đang hiện là theo cấu hình trước thời điểm đó.
 function bpStaleHtml(key, wait) {
   const p = state.bidprice[key], m = state.configmatch[key];
-  if (!p?.at || !m?.at || p.at >= m.at) return "";
-  return h`<div class="note warn small">Giá tính theo cấu hình gợi ý cũ (trước ${fmtDate(m.at)}) — ${wait ? "đang tính lại" : "chưa tính lại"}.</div>`;
+  // R337: xoá / sửa cấu hình (editedAt) cũng làm giá cũ đi (Gợi ý giá đấu dùng động cơ của cấu hình #1).
+  const changed = [m?.at, m?.editedAt].filter(Boolean).sort().pop();
+  if (!p?.at || !changed || p.at >= changed) return "";
+  return h`<div class="note warn small">Giá tính theo cấu hình gợi ý cũ (trước ${fmtDate(changed)}${changed === m.editedAt && m.editedAt !== m.at ? ", lúc danh sách cấu hình được sửa" : ""}) — ${wait ? "đang tính lại" : "chưa tính lại"}.</div>`;
 }
 function bidSuggestBox(t) {
   const key = t._key, prev = state.bidprice[key];
@@ -5949,6 +5956,7 @@ document.addEventListener("change", (e) => {
     else if (v !== (state.manual[state.open]?.[pf] || "")) saveProject(state.open, { [pf]: v });
   }
   if (e.target.id === "pFiles" && state.open) { const list = [...e.target.files]; e.target.value = ""; addProjectFiles(state.open, list); }
+  if (e.target.dataset?.qsup && state.open && quoteRowLocked(quoteRows(state.open).find((r) => r.id === e.target.dataset.qsup))) { toast("Dòng đã có tệp hoặc giá, không đổi được nhà cung cấp."); renderDrawer(); return; }
   if (e.target.dataset?.qsup && state.open) { const k = state.open, id = e.target.dataset.qsup, v = e.target.value; saveQuote(k, quoteRows(k).map((r) => (r.id === id ? { ...r, supplierId: v } : r))); }
   if (e.target.id === "profitRowSel" && state.open) { profitRow[state.open] = e.target.value; renderDrawer(false); }
   if (e.target.dataset?.qfiles && state.open) { const list = [...e.target.files]; e.target.value = ""; addQuoteFiles(state.open, e.target.dataset.qfiles, list); }
