@@ -2650,8 +2650,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       }
       // The row's prime output (catalog.js reads it from the column titles) below the prime the HSMT asks for.
       const pr = u.power?.prime, mp = hints.minPrime;
-      const lowPrime = pr && mp && ((mp.kVA && pr.kVA != null && pr.kVA < mp.kVA * 0.995) || (!mp.kVA && mp.kW && pr.kW != null && pr.kW < mp.kW * 0.995));
-      if (lowPrime) { score -= 600; ruled.push("prime"); why.push(`Prime ${pr.kVA ?? "?"} kVA / ${pr.kW ?? "?"} kW < ${mp.kVA ? `${mp.kVA} kVA` : `${mp.kW} kW`} HSMT yêu cầu`); }
+      // kVA and kW both asked ("≥ 500 kVA / 425 kW"): either below is below (Codex R237, Khoa 09/12/2026).
+      const lowKva = !!(mp?.kVA && pr?.kVA != null && pr.kVA < mp.kVA * 0.995), lowKw = !!(mp?.kW && pr?.kW != null && pr.kW < mp.kW * 0.995);
+      const lowPrime = pr && mp && (lowKva || lowKw);
+      if (lowPrime) { score -= 600; ruled.push("prime"); why.push(`Prime ${pr.kVA ?? "?"} kVA / ${pr.kW ?? "?"} kW < ${lowKva ? `${mp.kVA} kVA` : `${mp.kW} kW`} HSMT yêu cầu`); }
       // The size read as prime (Khoa 21/11/2026): a row in the band only by another rating (prime 95 / standby 105 for 100 kVA).
       else if (cap && !gNamed && cap.rating !== "standby" && !inRange(rowPower(u, cap))) { const x = rowPower(u, cap); score -= 600; ruled.push("band"); why.push(`công suất tính theo prime ${Math.round(x * 100) / 100} ${cap.unit}, ngoài ${band.text} của ${cap.value} ${cap.unit}`); }
       // Its own fuel consumption in L/h above the most the HSMT allows (Khoa, 2026-11-12): the row is left out like one under
@@ -4598,7 +4600,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // Every function the requirement lists is a part of its check: one the agent left out is "unclear", so a group
       // checked on 7 of its 10 functions is not "met".
       const want = (reqs.get(norm(x.item))?.parts || []).filter((p) => p?.item);
-      if (want.length && x.status !== "not_met") {
+      // A "not met" group the agent split into parts gets its missing parts too (Codex R248); one with no parts keeps its
+      // "not met" whole (adding only "unclear" parts would lose it).
+      if (want.length && (x.status !== "not_met" || x.parts?.length)) {
         const have = new Set((x.parts || []).map((p) => norm(p.item)));
         const miss = want.filter((p) => !have.has(norm(p.item)));
         if (miss.length) x.parts = [...(x.parts || []), ...miss.map((p) => ({ item: p.item, status: "unclear", offered: "", note: "Chưa kiểm chức năng này." }))];
@@ -4722,7 +4726,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const lowered = x.unverified && x.status === "unclear" ? LOWERED_NOTE.exec(x.note || "")?.[1] : null;
       if (reasons.length || lowered) {
         x.unverified = true;
-        if (x.status === "met") { x.status = "unclear"; x.note = [x.note, `Code chưa tìm thấy nguyên văn (${reasons.join(", ")}) nên chưa tính là đạt.`].filter(Boolean).join(" "); }
+        // "Không đạt" the code cannot check against its source is not a sure fault either (Codex R249, Khoa 09/12/2026).
+        if (x.status === "met" || x.status === "not_met") { const was = x.status === "met" ? "đạt" : "không đạt"; x.status = "unclear"; x.note = [x.note, `Code chưa tìm thấy nguyên văn (${reasons.join(", ")}) nên chưa tính là ${was}.`].filter(Boolean).join(" "); }
         problems.push(`#${c.rank} ${x.item}: ${lowered || reasons.join(", ")}`);
       }
       // Truyền thông (Q5, Khoa 20/11/2026): a part that names 4G / Ethernet / BMS... is met only when its quote says it.
@@ -4879,7 +4884,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
 }
 // check() runs again on results it already wrote (keepFound, restoreWeb), so what it writes must not pile up
 // (check-luy-dang, 22/11/2026: 15 of 17 saved runs changed on a second check).
-const LOWERED_NOTE = /Code chưa tìm thấy nguyên văn \((.*?)\) nên chưa tính là đạt\./;
+const LOWERED_NOTE = /Code chưa tìm thấy nguyên văn \((.*?)\) nên chưa tính là (?:không )?đạt\./;
 const VERSION_NOTE = /\s*Nguồn là datasheet [^;]*; nhà cung cấp ghi [^,]*, cần xác nhận đời \(MK\) của bộ điều khiển\./g;
 // One sentence about the controller's generation, where the first one stood (a saved note may hold it many times).
 function withVersionNote(note, sentence) {
