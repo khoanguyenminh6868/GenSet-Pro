@@ -26,9 +26,12 @@ jobs:
       - run: npm ci
       - run: npx playwright-core install --with-deps chromium
       - name: Look up notices
+        env:
+          CODES: ${{ inputs.codes }}
         run: |
           set -o pipefail
-          (npm run lookup:tenders -- ${{ inputs.codes }} --mode=direct || npm run lookup:tenders -- ${{ inputs.codes }} --mode=browser) | tee /tmp/lookup.log
+          set -f   # $CODES chỉ được tách theo khoảng trắng, không mở rộng thành tên tệp
+          (npm run lookup:tenders -- $CODES --mode=direct || npm run lookup:tenders -- $CODES --mode=browser) | tee /tmp/lookup.log
       # Adds the found notices to the GenBid Pro web version (Vercel); skipped until the secrets exist.
       - name: Add found notices to Supabase
         if: github.event_name != 'pull_request'
