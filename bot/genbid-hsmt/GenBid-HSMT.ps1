@@ -101,8 +101,8 @@ function Invoke-Batch([string]$notify, [object[]]$items) {
         }
     }
     if ($done) { $done | Export-Csv (Join-Path $dir 'manifest.csv') -NoTypeInformation -Encoding UTF8 -Append }
-    # Dấu "tải thiếu" cho Publish-GenBidHsmt.ps1: giữ tệp cũ trên web, báo thiếu thay vì đăng như đủ. Đuôi .part: các nơi
-    # đếm tệp đã bỏ qua đuôi này.
+    # Dấu "tải thiếu" cho Publish-GenBidHsmt.ps1: web ghi danh sách tệp tải được kèm báo "Chỉ tải được x/y"; chỉ asset cũ
+    # trong release được giữ. Đuôi .part: các nơi đếm tệp đã bỏ qua đuôi này.
     $want = @($items | Where-Object { "$_".Split(',', 2)[0].Trim() -match '^[0-9a-fA-F-]{36}$' }).Count
     if (Test-Path -LiteralPath $dir) {
         $miss = Join-Path $dir '.thieu.part'

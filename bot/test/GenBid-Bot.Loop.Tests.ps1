@@ -359,6 +359,13 @@ Describe 'GenBid-Bot.ps1: vòng quét' {
             Assert-Eq @(Lane $s 'ai').Count 1
             Assert-Eq $global:Posted.Count 0
         }
+        It 'yêu cầu đã thôi trả lời (unanswered): giữ trong lúc tạm dừng, hết tạm dừng thì được giao lượt ai' {
+            $global:Pend.analysis = @((Req 'K2'))
+            Write-BotJson "$($global:PR)/.genbid-bot-state.json" @{ 'analysis:K2|2026-11-14T01:00:00.000Z' = @{ last = 'x'; unanswered = $true } }
+            Assert-Eq @(Lane (Run-Loop $global:PR (At '10:00')) 'ai').Count 0
+            Assert-Eq $global:Posted.Count 0
+            Assert-Eq @(Lane (Run-Loop $global:PR (At '14:00')) 'ai').Count 1
+        }
         It 'tạm dừng chỉ chặn lượt AI: Lấy tệp, Sync và Cấu hình vẫn chạy' {
             $global:Pend.files = @((Req 'K1')); $global:Pend.config = @(@{ key = 'C' })
             Assert-Eq (Run-Loop $global:PR (At '10:00')).Lanes @('browser', 'config')
