@@ -438,3 +438,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 08/12/2026 (dem): #1383 nap to hang agy lo 4, 13 to = (soat-1383.md); #1382 Goi y PR 3b = 86aae704 (soat-1382.md).
 - 09/12/2026: merge #1394 genbid-sync R201–R212 (soat-1394.md lần 2), #1406 R313 (soat-1406.md), #1403 Publish + #1404 CI (soat-1403-1404.md), #1391 Gợi ý PR 4 web (soat-1391.md), #1405 nhóm C R073–R105 (soat-1405.md + so BCĐG thật khác 0); main ac0c7577; máy update-bot. Khoa chốt giữ fact tên thứ hai cột Yuchai (#1385).
 - 09/12/2026: merge #1398 Sync-DieuPhoi R032 + log, #1401 Backup N2/N3/C1, #1407 GenBid-Bot nên sửa #1395 (soat-1398-1401.md lần 2, soat-1407.md); #1414 bộ nhớ.
+- 09/12/2026 04:00Z: merge #1408 R325, #1416 R096, #1419 R098–R100 (soat-1408/1416/1419.md), #1389 dung tích a (b) + rút allight (soat-1389.md), #1417 E R053/R088/R109/R150/R219 (soat-1417.md), #1415 nên sửa #1403/#1404 + F1 #1407 (soat-1415); #1414, #1420 bộ nhớ. Nhóm B Codex xong.

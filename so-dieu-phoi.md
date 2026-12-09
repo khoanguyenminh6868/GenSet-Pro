@@ -11,29 +11,26 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (09/12/2026 00:35Z = 07:35 VN)
+## TRẠNG THÁI HIỆN TẠI (09/12/2026 04:05Z = 11:05 VN)
 
-- 03:10Z 09/12 hạn mức mở lại (Khoa tạm ngưng tới 10:11 VN), đã cho các phiên làm tiếp.
-- main = 2113030a (máy đã update-bot). Ngày 09/12 đã merge #1384–#1386, #1388, #1390–#1397, #1399, #1400, #1402–#1406.
+- main = 88796014 (máy đã update-bot). 04:00Z merge #1408, #1416, #1419 (A), #1389, #1417 (E), #1415 (B, gồm F1). Trước đó 09/12: #1384–#1386, #1388, #1390–#1407, #1414, #1420.
+- Hạn mức tuần Claude "allowed_warning" (reset ~16/12): giao việc tiết kiệm.
 - Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT (gợi ý PR 1–4 + 3b đã merge; PR 3c = #1409 mở). Sau 3c: chạy thử 2–3 gói trên máy với cờ bật.
 - Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 
-PR mở, đang soát:
-- #1398, #1401, #1407 ĐÃ MERGE 03:16Z (soát lần 2 ĐẠT; nên sửa F1 của #1407 chưa giao); #1414 sao lưu bộ nhớ; main 2113030a, máy đã update-bot.
-- #1387 S1L2-R1 (2b38ded7, đã sửa L1): soát lại `session_011tAj4PVyNZjtwFb8jqyMSb` → trang-thai/soat-1387.md. Phiên tác giả chờ.
-- Brochure máy: đã test / verify xong, nhắn làm tiếp đo top 30 + PR.
-- Gợi ý PR 3d (Khoa 09/12: BẤT CỨ đầu phát nào đạt yêu cầu HSMT thì ghép vào dòng NCC không ghi đầu phát; agent chấm ở prep): `session_011tAj4RYPmoYFEUZ8oUjYqm` từ nhánh 3c → trang-thai/goi-y-pr3d.md. Soát mới: #1417 E `session_011tAj4RyjnEdqa6cyNaRMKL`, #1389 `session_011tAj4RBk4qWNip2jqG7Uxy`; #1416 A thêm vào phiên soát web.
-- #1409 Gợi ý PR 3c (phiên tác giả đã đóng; trang-thai/goi-y-pr3c.md), #1408 R325, #1412 R323 web: `session_011tAj4Pw1GTGo8hru9fJASL` → trang-thai/soat-1408-1409.md. Merge 3c xong → giao Codex nhóm D config-bot (opus, máy; xuất xứ / R249 / R237 đo top 30).
-- Codex C: #1413 R197, #1411, #1410: `session_011tAj4NrqxXZJxdV5FVMozY` → trang-thai/soat-nhom-c.md. Phiên C đã xong bước 1 (worktree wt-c-* xoá sau merge).
-- #1389 dung tích "a (b)" + rút allight: phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` gộp ac0c7577 (đầu 6487d6da), đang đo top 30 (vài giờ) → xong giao soát.
-- #1387 S1L2-R1 KHÔNG ĐẠT (tờ "Phase | Three" đọc null): đã nhắn lại `session_011tAj4NFPW5dVVMnGJzws3L` sửa + đo lại + gộp main.
+PR mở:
+- #1412, #1423 (A) soát ĐẠT nhưng xung đột main → nhóm A gộp main rồi merge. Nên sửa #1412 ("Đã lưu" gói A hiện ở gói B) + #1408 N1: PR nhỏ sau.
+- #1387 S1L2-R1 KHÔNG ĐẠT lần 2 (L2: 29 / 565 nguồn ghi số pha ra null — himoinsa ×26, aosif, sanq-power): đã trả `session_011tAj4NFPW5dVVMnGJzws3L` sửa + đo + gộp main.
+- #1409 Gợi ý 3c KHÔNG ĐẠT (L1 check không kiểm bản điền mới) → thay bằng PR 3d `session_011tAj4RYPmoYFEUZ8oUjYqm` (Khoa 09/12: BẤT CỨ đầu phát nào đạt HSMT thì ghép; agent chấm ở prep; sửa luôn L1) → trang-thai/goi-y-pr3d.md. 3d merge → đóng #1409, giao Codex nhóm D config-bot (opus, máy; xuất xứ / R249 / R237 đo top 30).
+- Codex C #1413 R197, #1411, #1410: soát `session_011tAj4NrqxXZJxdV5FVMozY` → trang-thai/soat-nhom-c.md. Phiên C `session_011tAj4SBFaQvzotPEwcfjii` chờ (worktree wt-c-* xoá sau merge).
+- Codex E #1421 R296, #1422 R139+R140: soát `session_011tAj4RyjnEdqa6cyNaRMKL` (đã xong #1417) → trang-thai/soat-1417.md. Nên sửa #1417: R088 mất câu trích contacts khi build, R219 thiếu test.
 
 Phiên đang chạy khác:
-- Brochure nhiều model trên MÁY `session_011tAj4RUXMuUiaWTVL2fMCf` (trang-thai/brochure-nhieu-model.md) → PR thì soát.
-- Codex sửa: A `session_011tAj4PEN1YJg6HqJ6sdFpX` (tiếp R096, Web 2–3, API, spec-norm, R024), B `session_011tAj4PeiywfsPMjChCg1mZ` (chờ soát; nên sửa #1403 / #1404 chưa làm), E `session_011tAj4SPM65MspA9CtfhEWZ` (R137, R289, R219 commit trên máy chưa PR). Trạng thái trang-thai/codex-sua-*.md.
+- Brochure nhiều model trên MÁY `session_011tAj4RUXMuUiaWTVL2fMCf`: test / verify xong (339 động cơ có công suất từ brochure), đang đo top 30 + mở PR.
+- Codex A `session_011tAj4PEN1YJg6HqJ6sdFpX` (Web 2 còn R316, R317, R331, R334, R337; rồi Web 3, API, spec-norm, R024; cuối cùng R321 trọn = đổi id hsmttext cả web + bot, đọc được id cũ). Codex E `session_011tAj4SPM65MspA9CtfhEWZ` (R137 chấm lại Gợi ý, rồi R289). Nhóm B XONG (phiên đã đóng).
 - agy lô 5 (genbid-work\agy\datasheet-lo5, tiến trình nền máy): 315 / 2.460, hết hạn mức gemini tới ~14/12, script tự chờ — đừng chạy lại. Xong → kiểm như lô 4.
 
-"Nên sửa" chưa giao (không chặn): soát #1403 (P1–P4), #1404 (C1–C3), #1391 (N1–N4), #1405 (N1 ocr-pdf --locate báo FAILED sai), #1385, #1397. Xem nghiem-thu/soat-*.md.
+"Nên sửa" chưa giao (không chặn): #1391 (N1–N4), #1405 (N1 ocr-pdf --locate báo FAILED sai), #1385, #1397, #1389 (K1–K3), #1417 (R088, R219). Xem nghiem-thu/soat-*.md.
 
 Việc chưa giao (theo thứ tự):
 1. Lô agy CHỈ tìm công suất động cơ (sau ~14/12). Hiện 4.660 / 6.305 động cơ không có kWm / HP.
@@ -51,13 +48,14 @@ Trang bị chặn: 403 cummins.com, perkins.com, yanmar.com, yangdong.net, techc
 - Đo top 30 trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`, env `env_01J7VDMwjMHp9EmsKKDVA2k2`.
 - Đừng gọi `Test-GenBidBotGit.ps1` trực tiếp (treo chờ stdin); dùng `Backup-GenBidBot.ps1 -Check`.
 - Lượt "GenBid DieuPhoi Sync -Quiet" "treo" = git chạy rất chậm (log #1398: fetch 153 s, rev-list 114 s; quá 480 s tự dừng). Chưa rõ vì sao git chậm. Khoa cho tự Stop-Process.
-- Soát nhẹ #1415 (nên sửa #1403 / #1404) `session_011tAj4PLkjuzddz2rr4Db4C`; #1419 A thêm vào phiên soát web.
+  09/12 11:01 VN dừng lượt PID 3048 (từ 10:42, chưa ghi dòng "bắt đầu" = đứng trước khi script chạy).
 
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
+- #1387: nguồn ghi CẢ HAI số pha (tờ dải TAL-A40, genlitec…; 526 fact đặc tính chung khung) vẫn dùng cho mọi tổ máy như main? Đề xuất GIỮ (bỏ thì 56 hạng 1 đổi, 33 gói ba pha).
 
-Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → thêm nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
+Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → ghép BẤT CỨ đầu phát nào đạt HSMT (PR 3d, thay luật "biết chính xác" của 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
 
 ## Khoa đã bảo BỎ (đừng đề xuất lại)
 
