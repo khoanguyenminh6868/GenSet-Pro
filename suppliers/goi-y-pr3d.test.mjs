@@ -28,7 +28,13 @@ test("PR 3d: altFillOf — dòng không ghi đầu phát nhận danh sách đầ
   // Giới hạn: tối đa ALT_FILL_MAX (3), ghi tổng.
   const g = B.altFillOf({ top, rows: top, need: NEED, makerList: [MAKER], RT, max: 2 });
   assert.equal(g.cands.length, 2); assert.equal(g.total, 3);
-  assert.match(B.altFillMd(g), /tối đa 2 \(có 3, bỏ 1 sau\)/);
+  // Soát #1430: dành ít nhất một chỗ cho ứng viên tờ hãng khi có (OWN1 bị đẩy, không phải TAL 044 B).
+  assert.deepEqual(g.cands.map((c) => c.model), ["OWN2", "TAL 044 B"]);
+  const four = [...top, row("e", 5, "E5", "OWN3")], RT4 = { alt: new Map([...RT.alt, ["OWN3", [rt("OWN3", 400, 100)]]]) };
+  assert.deepEqual(B.altFillOf({ top: four, rows: four, need: NEED, makerList: [MAKER], RT: RT4 }).cands.map((c) => c.model), ["OWN2", "OWN3", "TAL 044 B"]);
+  // Không có tờ hãng: cả 3 chỗ cho NCC chào.
+  assert.deepEqual(B.altFillOf({ top: four, rows: four, need: NEED, makerList: [], RT: RT4 }).cands.map((c) => c.model), ["OWN2", "OWN3", "OWN1"]);
+  assert.match(B.altFillMd(g), /tối đa 2, ít nhất một chỗ cho datasheet hãng khi có \(có 3, bỏ 1\)/);
   // Không có dòng nào không ghi đầu phát → null (catalog.md không thêm mục).
   assert.equal(B.altFillOf({ top: top.slice(1), rows: top, need: NEED, makerList: [MAKER], RT }), null);
 });
@@ -127,4 +133,18 @@ test("PR 3d (soát #1409 L1): không còn đường điền đầu phát sau che
   // Lượt 1 và lượt chạy lại (bản điền của #1 bị loại): không cấu hình nào được điền.
   assert.deepEqual(run(new Map()), [null, null]);
   assert.deepEqual(run(new Map([["1|E1|a|1||OWN1", "chưa đạt 1 yêu cầu đầu phát"]])), [null, null]);
+});
+
+// Soát #1430 L1: số in trên tờ và số sau suy giảm theo hiện trường ghi riêng (603983: tờ 810 kVA, × 0,97 = 785,7 kVA). Hệ số đọc từ tờ
+// thật stamford-avk-china [1021] ("3% for every 5°C … exceeds 40°C").
+test("PR 3d (soát #1430 L1): ứng viên có suy giảm hiện trường — câu và `sheet` giữ số của tờ, số suy giảm ghi riêng kèm hệ số", () => {
+  const st = { ...rt("S6X", 400, 810, "stamford-avk-china"), n: 1021 };
+  const RTs = { alt: new Map([["S6X", [st]]]) }, top = [row("a", 1, "E1", null), row("b", 2, "E2", "S6X")];
+  const f = B.altFillOf({ top, rows: top, need: { ...NEED, kva: 750, site: { temp: 45 } }, makerList: [{ ...MAKER, kva: 800, derated: 776, derate: { f: 0.97 } }], RT: RTs });
+  const [o, m] = f.cands;
+  assert.equal(o.model, "S6X");
+  assert.equal(o.sheet.kva, 810); assert.equal(o.sheet.derated, 785.7); assert.equal(o.sheet.derate, 0.97);
+  assert.match(f.cands.length && B.altFillMd(f), /810 kVA ở cột [^;]*, 785,7 kVA sau suy giảm theo hiện trường HSMT \(hệ số 0\.97 của hãng\) ≥ 750 kVA/);
+  assert.equal(m.sheet.kva, 800); assert.equal(m.sheet.derated, 776);
+  assert.match(B.altFillMd(f), /800 kVA ở cột [^;]*, 776 kVA sau suy giảm theo hiện trường HSMT \(hệ số 0\.97 của hãng\)/);
 });
