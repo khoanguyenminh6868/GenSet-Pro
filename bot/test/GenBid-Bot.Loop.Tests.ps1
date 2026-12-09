@@ -509,6 +509,20 @@ Describe 'GenBid-Bot.ps1: lượt con (-Job)' {
         Assert-True (Test-Path "$r/.genbid-bot-pause.json")
         Assert-False (Test-Path "$job.run") 'tệp .run bị dọn sau lượt'
     }
+    It 'web không nhận câu trả lời: giữ tệp lượt kèm lý do, lần sau chỉ báo lại (không chạy lại lượt) rồi xoá' {
+        $r = New-BotRoot
+        $job = Write-Job $r 'ai' @('analysis:K2|2026-11-14T01:00:00.000Z') $false 'ai-dead'
+        $global:Pend.analysis = @((Req 'K2'))
+        $good = (Get-Item Function:\powershell).ScriptBlock
+        function global:powershell { $global:LASTEXITCODE = 1 }
+        try { Run-Child $r $job -Resume | Out-Null } finally { Set-Item Function:\global:powershell $good }
+        $kept = Get-Content -Raw -Encoding UTF8 $job | ConvertFrom-Json
+        Assert-Eq $kept.reason 'Lượt chạy bị dừng giữa chừng. Anh thử gửi lại yêu cầu.'
+        Assert-Eq $kept.tries 1
+        $c = Run-Child $r $job -Resume
+        Assert-Eq $global:Posted['analysisreq/K2.json'].error $kept.reason
+        Assert-False (Test-Path $job)
+    }
     It 'lượt config không có repo GenSet-Pro trên máy: chỉ ghi log, mã thoát 0, không báo lỗi lên web' {
         $r = New-BotRoot
         $job = Write-Job $r 'config' @('config') $false 'config-x'
