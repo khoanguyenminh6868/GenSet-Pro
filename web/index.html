@@ -992,7 +992,9 @@ function capacityOf(t) {
   const kc = analysisOf(t._key)?.result?.keyInfo?.generatorCapacity;
   if (kc && capFromText(kc)) return { text: kc, n: capFromText(kc).n, src: "phân tích" };
   // The page's own scan of the HSMT text comes after the analysis, which reads the requirement in context (IB2600612866).
-  if (capScan.found[t._key]) return { ...capScan.found[t._key], src: "đọc từ tệp HSMT" };
+  // R317: chỉ dùng kết quả đọc từ đúng bản HSMT đang có (tệp đổi thì đọc lại).
+  const sc = capScan.found[t._key];
+  if (sc && sc.ver === capVer(t._key)) { const { ver: _v, ...c } = sc; return { ...c, src: "đọc từ tệp HSMT" }; }
   // Past tenders: the powers the bot read from the HSMT (bidhist config).
   const hc = state.bidhist?.[t._key]?.config?.kvas;
   if (hc?.length) { const text = hc.slice(0, 4).map((p) => p.v.toLocaleString("vi-VN") + " " + p.u).join(", "), c = capFromText(text); if (c) return { text, n: c.n, src: "HSMT" }; }
@@ -1075,6 +1077,7 @@ async function requestWorker(coll, key, extra, what) {
   } catch (e) { toast(`Không gửi được yêu cầu ${what}${e?.message ? ": " + e.message : "."}`, 6000); return; }
   toast(`Đã gửi yêu cầu ${what}. Agent sẽ làm và kết quả hiện ở đây.`, 4000);
   renderDrawer(false);
+  return true; // đã gửi (các nhánh trên trả undefined)
 }
 // The worker answers analysisreq/<key> with doneAt and, when nothing could be read, an error.
 function analysisReqError(key) {
@@ -1325,7 +1328,9 @@ async function loadAttachedText(key, opts) {
   const parts = [];
   for (let i = 0; i < d.textChunks; i++) {
     const snap = await state.db.doc(`hsmttext/${key}_${i}`).get(opts);
-    if (snap.exists) parts.push(snap.data().text || "");
+    // R316: thiếu một đoạn thì không ghép phần còn lại như bản đủ (đọc sai yêu cầu, lưu đè bản ngắn hơn).
+    if (!snap.exists) throw new Error(`thiếu đoạn chữ ${i + 1}/${d.textChunks} của hồ sơ, thử lại sau`);
+    parts.push(snap.data().text || "");
   }
   return parts.join("");
 }
@@ -1609,7 +1614,9 @@ const capScan = { done: new Set(), pending: new Set(), found: {}, running: false
 const capSeen = local.get("capScan2", null) || Object.fromEntries(Object.entries(local.get("capScan", {})).filter(([, v]) => v && !v[1]));
 local.set("capScan2", capSeen);
 try { localStorage.removeItem("genbid:capScan"); } catch {}
-for (const [k, [, c]] of Object.entries(capSeen)) if (c) capScan.found[k] = c;
+// Bản HSMT mà một lần đọc dựa vào (R317): kết quả mang `ver`, capacityOf chỉ dùng khi còn đúng bản đó.
+const capVer = (k) => state.hsmt?.[k]?.updatedAt || "";
+for (const [k, [ver, c]] of Object.entries(capSeen)) if (c) capScan.found[k] = { ...c, ver: ver || "" };
 function capFromDocsText(all) {
   all = noTolerance(all);
   const counts = new Map();
@@ -1625,15 +1632,20 @@ function capFromDocsText(all) {
 async function scanCapacities() {
   if (capScan.running || !state.db || !state.loaded.hsmt) return;
   // Only tenders whose power is nowhere else (name, HSMT, analysis, past-tender config): each one reads the whole HSMT text.
-  const todo = allTenders().filter((t) => !capScan.done.has(t._key) && state.hsmt[t._key]?.textChunks && !capacityOf(t)
-    && capSeen[t._key]?.[0] !== (state.hsmt[t._key].updatedAt || ""));
+  const todo = allTenders().filter((t) => !capScan.done.has(t._key + "|" + capVer(t._key)) && state.hsmt[t._key]?.textChunks && !capacityOf(t)
+    && capSeen[t._key]?.[0] !== capVer(t._key));
   if (!todo.length) return;
   capScan.running = true;
   todo.forEach((t) => capScan.pending.add(t._key));
   renderGrid();
   for (const t of todo) {
-    try { const c = capFromDocsText(await loadAttachedText(t._key, { quiet: true })); if (c) capScan.found[t._key] = c; capSeen[t._key] = [state.hsmt[t._key]?.updatedAt || "", c || null]; local.set("capScan2", capSeen); } catch {}
-    capScan.done.add(t._key); capScan.pending.delete(t._key);
+    const ver = capVer(t._key);
+    try {
+      const c = capFromDocsText(await loadAttachedText(t._key, { quiet: true }));
+      if (c) capScan.found[t._key] = { ...c, ver }; else delete capScan.found[t._key];
+      capSeen[t._key] = [ver, c || null]; local.set("capScan2", capSeen);
+    } catch {}
+    capScan.done.add(t._key + "|" + ver); capScan.pending.delete(t._key);
   }
   capScan.running = false;
   renderGrid();
@@ -1717,11 +1729,19 @@ function closeDrawer() {
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
 let drawerSig = "";
+const fullFailed = new Set(); // gói đã báo "chưa tải được bản phân tích đầy đủ" (R098)
 function renderDrawer(force = true) {
   needSup();
   // The list holds a light copy of each analysis (shim.js): read the open tender's whole one (again once the
   // analyses arrive, for a tender opened from its URL before they did).
-  if (state.open && state.analysis[state.open]?._lite) state.db?.full?.("analysis/" + state.open);
+  if (state.open && state.analysis[state.open]?._lite) {
+    const k = state.open;
+    // R098: đọc bản đầy đủ lỗi thì báo một lần mỗi gói (tab Phân tích đang hiện bản rút gọn).
+    Promise.resolve(state.db?.full?.("analysis/" + k)).catch(() => {
+      if (fullFailed.has(k)) return;
+      fullFailed.add(k); toast("Chưa tải được bản phân tích đầy đủ, đang hiện bản rút gọn. Kiểm tra kết nối rồi tải lại trang.", 6000);
+    });
+  }
   const key = state.open;
   if (!key) return;
   const t = findTender(key);
@@ -1773,6 +1793,8 @@ function infoHtml(t) {
 // Shown at the top of tab Giá gợi ý (Khoa, 2026-11-03; was in Tổng quan).
 const quoteUp = {}; // key -> { row, text } while files upload
 const quoteRows = (key) => { const r = state.quote[key]?.rows; return r?.length ? r : [{ id: "r1", supplierId: "", files: [] }]; };
+// R334 (Khoa 09/12/2026): dòng đã có tệp hoặc dòng giá thì không đổi nhà cung cấp (tệp / giá sẽ thành của NCC khác).
+const quoteRowLocked = (r) => !!(r?.supplierId && (r.files?.length || r.items?.length));
 // Màu riêng cho từng nhà cung cấp (Khoa, 2026-11-10: dễ phân biệt các NCC có báo giá). Màu theo mã NCC nên một NCC giữ
 // một màu ở mọi gói và ở Sổ báo giá; trong một gói, NCC trùng màu với NCC phía trên thì lấy màu kế tiếp còn trống.
 // Không dùng đỏ hồng (nút xoá, lỗi) và vàng hổ phách (nhãn cảnh báo, dòng HSMT chỉ định) để màu NCC không bị đọc thành cảnh báo.
@@ -1836,7 +1858,7 @@ function quoteHtml(t) {
     if (r.supplierId && !opts.some((s) => s.id === r.supplierId)) opts.unshift(state.supplier?.[r.supplierId] || { id: r.supplierId });
     const up = quoteUp[key]?.row === r.id ? quoteUp[key].text : "";
     return h`<div class="qrow" data-qrow="${r.id}" ${raw(hues[r.id] ? h`style="--sc:${hues[r.id]}"` : "")}>
-      <div class="row qline">${raw(supDot(r.supplierId, hues[r.id]))}<select data-qsup="${r.id}" aria-label="Nhà cung cấp" ${raw(ro || up ? "disabled" : "")}><option value="">${favN ? "Chọn NCC" : "Chưa có nhà cung cấp yêu thích"}</option>${raw(opts.map((s) => h`<option value="${s.id}" ${s.id === r.supplierId ? "selected" : ""}>${supName(s)}</option>`).join(""))}</select>
+      <div class="row qline">${raw(supDot(r.supplierId, hues[r.id]))}<select data-qsup="${r.id}" aria-label="Nhà cung cấp" ${raw(quoteRowLocked(r) ? 'title="Dòng đã có tệp hoặc giá: muốn đổi nhà cung cấp thì xoá tệp và dòng giá trước, hoặc thêm dòng mới"' : "")} ${raw(ro || up || quoteRowLocked(r) ? "disabled" : "")}><option value="">${favN ? "Chọn NCC" : "Chưa có nhà cung cấp yêu thích"}</option>${raw(opts.map((s) => h`<option value="${s.id}" ${s.id === r.supplierId ? "selected" : ""}>${supName(s)}</option>`).join(""))}</select>
         ${raw(r.supplierId && state.supplier?.[r.supplierId] ? h`<button class="btn sm tint c-cyan" data-supopen="${r.supplierId}" title="Xem thông tin nhà cung cấp">Hồ sơ</button>` : "")}
         ${raw(ro || up ? "" : r.supplierId ? h`<label class="btn sm primary" for="qf-${r.id}">Upload</label><input type="file" id="qf-${r.id}" data-qfiles="${r.id}" multiple hidden>` : '<span class="muted small">Chọn nhà cung cấp để tải tệp</span>')}
         ${raw(ro || up || rows.length < 2 ? "" : h`<button class="btn sm tint c-rose" data-qrowdel="${r.id}" title="Bỏ nhà cung cấp này" aria-label="Bỏ nhà cung cấp này">${raw(TRASH_SVG)}</button>`)}</div>
@@ -1892,7 +1914,8 @@ async function openQuoteFile(key, rowId, i) {
   // The tab opens before the wait, or the browser blocks it.
   const pdf = /\.pdf$/i.test(f.name), w = pdf ? window.open("", "_blank") : null;
   try {
-    const blob = await window.genbidFetch(f.url), u = URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
+    // R096: chỉ tải đường dẫn của chính trang (fetchSiteFile).
+    const blob = await fetchSiteFile(f.url), u =URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
     if (w) w.location.href = u;
     else { const a = document.createElement("a"); a.href = u; a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); }
     setTimeout(() => URL.revokeObjectURL(u), 60000);
@@ -1913,13 +1936,18 @@ function askRemoveQuote(key, rowId, i) {
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="qDelOk" style="color:var(--red)">Xoá</button></div>`, (m, close) => {
     $("#qDelOk", m).addEventListener("click", async () => {
       close();
+      // R318: lưu danh sách trước, xoá tệp sau: không lưu được thì tệp còn nguyên và danh sách về như cũ.
+      const ids = new Set(files.map((x) => x.id)), prev = state.quote[key];
+      const rows = f ? quoteRows(key).map((x) => (x.id === rowId ? { ...x, files: (x.files || []).filter((y) => !ids.has(y.id)) } : x)) : quoteRows(key).filter((x) => x.id !== rowId);
+      if (!(await saveQuote(key, rows))) {
+        state.quote = { ...state.quote, [key]: prev }; renderDrawer(false);
+        toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+        return;
+      }
       try {
         await deleteQuoteAssets(key, files);
-        const ids = new Set(files.map((x) => x.id));
-        const rows = f ? quoteRows(key).map((x) => (x.id === rowId ? { ...x, files: (x.files || []).filter((y) => !ids.has(y.id)) } : x)) : quoteRows(key).filter((x) => x.id !== rowId);
-        if (!(await saveQuote(key, rows))) throw new Error("không lưu được danh sách tệp");
         toast(f ? "Đã xoá tệp" : "Đã bỏ nhà cung cấp");
-      } catch (e) { toast("Không xoá được: " + (e?.message || "lỗi không rõ"), 6000); }
+      } catch (e) { toast("Đã bỏ khỏi danh sách, nhưng tệp trên máy chủ chưa xoá được: " + (e?.message || "lỗi không rõ"), 6000); }
     });
   });
 }
@@ -2433,10 +2461,11 @@ async function saveProjectFiles(key, files, texts) {
   const all = [...texts].filter(([n]) => files.some((f) => f.name === n) || !gone.has(n)).map(([n, t]) => `--- Tệp: ${n} ---\n${t.trim()}`).join("\n\n");
   const parts = all ? chunkText(all, 60000) : [], old = cur.textChunks || 0;
   for (const [i, text] of parts.entries()) if (!(await dbSet(`hsmttext/${key}_${i}`, { text }))) throw new Error("không lưu được nội dung tệp");
-  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
   const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length };
   if (!(await dbSet("hsmt/" + key, rec))) throw new Error("không lưu được danh sách tệp");
   state.hsmt = { ...state.hsmt, [key]: rec };
+  // R321: đoạn chữ thừa của bản cũ chỉ xoá sau khi danh sách mới đã lưu (danh sách cũ còn trỏ tới chúng nếu lưu lỗi).
+  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
 }
 async function addProjectFiles(key, list) {
   if (!list.length) return;
@@ -2471,10 +2500,13 @@ function askRemoveProjectFile(key, i) {
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="pDelOk" style="color:var(--red)">Bỏ tệp</button></div>`, (m, close) => {
     $("#pDelOk", m).addEventListener("click", async () => {
       close();
+      // R322: tìm tệp theo tên trong danh sách lúc bấm (danh sách có thể đã được tải lại khi hộp thoại đang mở).
+      const name = f.name, now = state.hsmt[key]?.files || [];
+      if (!now.some((x) => x.name === name)) { toast("Tệp này không còn trong danh sách."); renderDrawer(false); return; }
       try {
         const texts = textByFile(await loadAttachedText(key));
-        texts.delete(f.name);
-        await saveProjectFiles(key, state.hsmt[key].files.filter((x) => x !== f), texts);
+        texts.delete(name);
+        await saveProjectFiles(key, (state.hsmt[key]?.files || now).filter((x) => x.name !== name), texts);
         toast("Đã bỏ tệp"); renderDrawer(false);
       } catch (e) { toast("Không bỏ được tệp: " + (e?.message || "lỗi không rõ"), 6000); }
     });
@@ -2811,19 +2843,22 @@ async function openPdf(key, i) {
   const f = state.hsmt[key].files[i];
   modal(h`<div class="row"><h2 style="flex:1;min-width:0;overflow-wrap:anywhere">${f.name}</h2><button class="btn sm" id="pvSave" style="display:inline-flex;align-items:center;gap:6px">${raw(DL_SVG.replace(/width="20" height="20"/, 'width="16" height="16"'))}Tải về</button>${raw(CLOSE_BTN)}</div>
     <div id="pvBody" class="pv"><div class="loading">${raw(progress("Đang mở tệp..."))}</div></div>`, null, "wide pvdlg");
+  // R324: giữ phần tử của CHÍNH trình xem này; đóng trình xem hay mở tệp khác trong lúc tải thì bỏ kết quả.
+  const body = $("#pvBody"), save = $("#pvSave"), live = () => body.isConnected;
   let blob;
   try {
     blob = await fetchSiteFile(f.url);
-  } catch (e) { $("#pvBody").innerHTML = h`<div class="note err">Không tải được tệp từ kho lưu trữ (${e.message}). Hãy thử lại.</div>`; return; }
+  } catch (e) { if (live()) body.innerHTML = h`<div class="note err">Không tải được tệp từ kho lưu trữ (${e.message}). Hãy thử lại.</div>`; return; }
+  if (!live()) return;
   const pdfName = /\.pdf$/i.test(f.name) ? f.name : f.name.replace(/\.[^.]+$/, "") + ".pdf";
-  $("#pvSave").onclick = () => saveFile(fileSafe(pdfName), blob);
+  save.onclick = () => saveFile(fileSafe(pdfName), blob);
   try {
     const doc = await (await usePdf()).getDocument({ data: new Uint8Array(await blob.arrayBuffer()) }).promise;
-    const body = $("#pvBody"); if (!body) return;
+    if (!live()) return;
     body.innerHTML = h`<div class="muted small">${doc.numPages} trang</div>`;
     const w = Math.min(body.clientWidth || 800, 1000);
     for (let p = 1; p <= doc.numPages; p++) {
-      if (!$("#pvBody")) return;
+      if (!live()) return;
       const page = await doc.getPage(p);
       const vp0 = page.getViewport({ scale: 1 });
       const scale = (w / vp0.width) * (window.devicePixelRatio > 1 ? 1.5 : 1);
@@ -2832,7 +2867,7 @@ async function openPdf(key, i) {
       body.appendChild(c);
       await page.render({ canvasContext: c.getContext("2d"), viewport: vp }).promise;
     }
-  } catch (e) { $("#pvBody") && ($("#pvBody").innerHTML = h`<div class="note err">Không hiển thị được tệp này. Bấm Tải về để mở bằng máy.</div>`); }
+  } catch (e) { if (live()) (body.innerHTML = h`<div class="note err">Không hiển thị được tệp này. Bấm Tải về để mở bằng máy.</div>`); }
 }
 
 // ---------- Technical requirements in English (key points, PDF) ----------
@@ -2899,12 +2934,19 @@ function trFromDoc() {
   }
   return secs.filter((x) => x.heading || x.points.length);
 }
-let trSaveTimer = null;
+// Hẹn giờ theo từng gói (R323): sửa gói khác trong 800 ms không huỷ lượt lưu của gói trước.
+const trSaveTimers = {};
 function saveTrEdit(key, text) {
   if (trCache[key]) trCache[key].text = text;
-  clearTimeout(trSaveTimer);
+  clearTimeout(trSaveTimers[key]);
   $("#trSaved").textContent = "Đang lưu...";
-  trSaveTimer = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); if ($("#trSaved")) $("#trSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  trSaveTimers[key] = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); savedNote("#trSaved", key, ok); }, 800);
+}
+// Dòng "Đã lưu" là của màn đang mở: lượt lưu của gói khác xong thì không ghi lên đó; lỗi của gói đó báo bằng toast.
+function savedNote(sel, key, ok) {
+  const el = state.open === key ? $(sel) : null;
+  if (el) el.textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa.";
+  else if (!ok) toast(`Chưa lưu được chỉnh sửa của gói ${findTender(key)?.notifyNo || key}.`, 6000);
 }
 // Reads the stored brief into trCache and redraws the tab only when it changed (typing is never interrupted).
 async function loadTranslation(key) {
@@ -3065,7 +3107,7 @@ function hsdtHtml(r) {
     <div class="muted small" id="hsSaved"></div>`;
 }
 // One edited field back into the stored reference bid (path like "sections.2.table.rows.0.1").
-let hsSaveTimer = null;
+const hsSaveTimers = {}; // theo từng gói, như trSaveTimers (R323)
 function saveHsEdit(key, path, text) {
   const rec = state.hsdt[key];
   if (!rec?.result) return;
@@ -3073,9 +3115,9 @@ function saveHsEdit(key, path, text) {
   let o = rec.result;
   for (const p of parts) { o = o?.[/^\d+$/.test(p) ? +p : p]; if (o == null) return; }
   o[/^\d+$/.test(last) ? +last : last] = text;
-  clearTimeout(hsSaveTimer);
+  clearTimeout(hsSaveTimers[key]);
   if ($("#hsSaved")) $("#hsSaved").textContent = "Đang lưu...";
-  hsSaveTimer = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); if ($("#hsSaved")) $("#hsSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  hsSaveTimers[key] = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); savedNote("#hsSaved", key, ok); }, 800);
 }
 // The Windows bot drafts it (hsdt-prompt.md).
 // The template and the supplier's configuration, when chosen, go to the scratch bucket (hsdt/<key>/) like an HSDT.
@@ -3196,24 +3238,34 @@ async function acceptCompare(key) {
   const cur = state.compare[key]; if (!cur?.result) return;
   const rec = { ...cur, accepted: true, acceptedAt: new Date().toISOString() };
   state.compare = { ...state.compare, [key]: rec };
-  await dbSet("compare/" + key, rec);
+  if (!(await dbSet("compare/" + key, rec))) {
+    // R325: không ghi được thì không mở nút Nộp, trả màn hình về như trước.
+    // Chỉ trả về khi chưa có bản mới về trong lúc chờ ghi (bản mới thì giữ).
+    if (state.compare[key] === rec) state.compare = { ...state.compare, [key]: cur };
+    refreshSubmitBtn(key); toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
+    return;
+  }
   refreshSubmitBtn(key); toast("Đã đánh dấu là đã đối chiếu, có thể nộp");
 }
 // A previous comparison exists: confirm before spending another run on it.
 function askRecompare(key) {
   modal(h`<div class="row"><h2 style="flex:1">Đối chiếu lại?</h2>${raw(CLOSE_BTN)}</div>
-    <p class="small" style="margin:0">Gói này đã có kết quả đối chiếu lúc ${fmtDate(state.compare[key].at)}${state.compare[key].accepted ? " và đã được đánh dấu là đã đối chiếu" : ""}. Đối chiếu lại sẽ xóa ngay kết quả cũ${state.compare[key].accepted ? " và dấu đã đối chiếu" : ""}, rồi chờ kết quả mới.</p>
+    <p class="small" style="margin:0">Gói này đã có kết quả đối chiếu lúc ${fmtDate(state.compare[key].at)}${state.compare[key].accepted ? " và đã được đánh dấu là đã đối chiếu" : ""}. Đối chiếu lại sẽ xóa kết quả cũ${state.compare[key].accepted ? " và dấu đã đối chiếu" : ""} khi đã gửi được yêu cầu mới, rồi chờ kết quả mới.</p>
     <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn primary" id="cmAgain">Đối chiếu lại</button></div>`, (m, close) => {
     $("#cmAgain", m).addEventListener("click", async () => {
       close();
-      // The old result is deleted and leaves the screen; Nộp stays off until the new comparison comes back.
-      try { if (state.db && !state.readOnly) await state.db.doc("compare/" + key).delete(); }
-      catch { toast("Không xóa được kết quả cũ."); return; }
-      const { [key]: _old, ...rest } = state.compare;
-      state.compare = rest;
-      const out = $("#cmOut"); if (out) out.innerHTML = "";
-      cmBarRedo(key);
-      runCompare(key);
+      // R326: tệp tải lên và yêu cầu gửi được rồi mới xoá kết quả cũ (tải lên lỗi thì kết quả cũ còn nguyên).
+      // Nộp stays off until the new comparison comes back. Kết quả mới đã về (at khác) thì không xoá.
+      const oldAt = state.compare[key]?.at;
+      await runCompare(key, async () => {
+        if (state.compare[key]?.at !== oldAt) return;
+        try { if (state.db && !state.readOnly) await state.db.doc("compare/" + key).delete(); }
+        catch { toast("Đã gửi yêu cầu đối chiếu lại, nhưng chưa xóa được kết quả cũ.", 6000); return; }
+        const { [key]: _old, ...rest } = state.compare;
+        state.compare = rest;
+        const out = $("#cmOut"); if (out) out.innerHTML = "";
+        cmBarRedo(key); refreshSubmitBtn(key);
+      });
     });
   });
 }
@@ -3232,16 +3284,18 @@ function sideBtns(key) {
 function refreshSubmitBtn(key) { const old = $("#cmSide"); if (old) old.outerHTML = sideBtns(key); }
 function mountCompare() { subPick = filePicker("cmFiles", "cmDrop", "cmList"); }
 // The HSDT goes to the private scratch bucket and the Windows bot compares (compare-prompt.md).
-async function runCompare(key) {
+// onSent: chạy sau khi yêu cầu đã gửi được (Đối chiếu lại xoá kết quả cũ ở đó, R326).
+async function runCompare(key, onSent) {
   const out = $("#cmOut"), btn = $("#cmRun");
   if (!subPick?.files.length && !$("#cmText").value.trim()) { out.innerHTML = h`<div class="note">Chọn tệp hồ sơ dự thầu hoặc dán nội dung trước.</div>`; return; }
   btn.disabled = true;
+  const keep = () => (state.compare[key]?.result ? comparisonHtml(state.compare[key].result) : "");
   try {
     out.innerHTML = progress("Đang tải hồ sơ dự thầu lên...");
     const files = subPick?.files.length ? await window.genbidScratch(key, subPick.files) : [];
-    out.innerHTML = "";
-    await requestWorker("comparereq", key, { files, text: $("#cmText").value }, "đối chiếu");
-  } catch (e) { out.innerHTML = h`<div class="note err">${e?.message || "Không gửi được yêu cầu đối chiếu."}</div>`; }
+    out.innerHTML = keep();
+    if ((await requestWorker("comparereq", key, { files, text: $("#cmText").value }, "đối chiếu")) && onSent) await onSent();
+  } catch (e) { out.innerHTML = h`<div class="note err">${e?.message || "Không gửi được yêu cầu đối chiếu."}</div>` + keep(); }
   finally { btn.disabled = false; btn.blur(); }
 }
 
@@ -4949,18 +5003,24 @@ const TLKT_VERDICT_EN = { pass: "Complies with the technical requirements", at_r
 const STATUS_EN = { met: "Met", partial: "Partially met", not_met: "Not met", missing: "Missing", unclear: "Unclear" };
 // Tải PDF pressed on the web while the bot translates: the PDF downloads by itself as soon as the English version
 // arrives (Khoa, 2026-10-27). Kept per device for 2 hours, and dropped when the bot answers with an error.
-const autoPdf = local.get("tlktAutoPdf", {});
+const autoPdf = local.get("tlktAutoPdf", {}), autoPdfBusy = new Set(), autoPdfTries = {};
+const autoPdfDrop = (key) => { delete autoPdf[key]; local.set("tlktAutoPdf", autoPdf); };
 function checkAutoPdf() {
   for (const [key, since] of Object.entries(autoPdf)) {
     const c = state.tlkt[key], r = state.tlktreq?.[key];
     const ready = c?.result && c.resultEnAt === c.at;
     const failed = r?.doneAt && r.doneAt >= (r.requestedAt || "") && r.error;
     if (!ready && !failed && Date.now() - since < 2 * 3600e3) continue;
-    delete autoPdf[key]; local.set("tlktAutoPdf", autoPdf);
-    if (ready) tlktPdf(key);
+    if (!ready) { autoPdfDrop(key); continue; }
+    // R330: tab đối chiếu có thể đã đóng (không có nút); cờ chờ chỉ xoá khi PDF đã lưu xong, lỗi thì lần sau thử lại.
+    if (autoPdfBusy.has(key)) continue;
+    autoPdfBusy.add(key);
+    // Lỗi lần thứ ba thì thôi (khỏi báo lỗi mãi mỗi lần dữ liệu đổi); nút Tải PDF vẫn bấm được.
+    const b = $("#tkPdf");
+    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
   }
 }
-async function tlktPdf(key, btn = $("#tkPdf")) {
+async function tlktPdf(key, btn) {
   const cur = state.tlkt[key], t = findTender(key);
   if (!cur?.result) return;
   const label = btn?.innerHTML;
@@ -4973,7 +5033,7 @@ async function tlktPdf(key, btn = $("#tkPdf")) {
       if (workerReqPending("tlktreq", key)) { autoPdf[key] = Date.now(); local.set("tlktAutoPdf", autoPdf); }
       return;
     }
-    btn.textContent = "Đang tạo PDF...";
+    if (btn) btn.textContent = "Đang tạo PDF...";
     const [{ jsPDF }, f] = await Promise.all([loadLib("jspdf"), fonts()]);
     const doc = new jsPDF({ unit: "mm", format: "a4", orientation: "landscape" });
     doc.addFileToVFS("DejaVuSans.ttf", f.normal); doc.addFont("DejaVuSans.ttf", "DejaVu", "normal");
@@ -5032,9 +5092,10 @@ async function tlktPdf(key, btn = $("#tkPdf")) {
     }
     const pages = doc.getNumberOfPages();
     for (let i = 1; i <= pages; i++) { doc.setPage(i); doc.setFont("DejaVu", "normal"); doc.setFontSize(7); doc.text(`${fmtDate(cur.at)} · ${i}/${pages}`, M, PH - 6); }
-    await saveFile(fileSafe(`${t?.notifyNo || key} Technical compliance review EN.pdf`), doc.output("blob"));
+    return await saveFile(fileSafe(`${t?.notifyNo || key} Technical compliance review EN.pdf`), doc.output("blob"));
   } catch (e) {
     toast(e?.message || "Không tạo được PDF.", 6000);
+    return false;
   } finally { if (btn?.isConnected) { btn.disabled = false; btn.innerHTML = label; } }
 }
 function mountTlkt(key) {
@@ -5064,7 +5125,10 @@ function askDeleteCfg(key, size, rank) {
     $("#cfgDelOk", m).addEventListener("click", async () => {
       close();
       if (state.readOnly || !state.db) { toast("Bạn chỉ có quyền xem, không xoá được."); return; }
-      const next = JSON.parse(JSON.stringify(doc)), r = size ? next.result.sizes.find((z) => z.label === size).result : next.result;
+      // R331: danh sách đổi trong lúc hộp xác nhận mở (Gợi ý lại, người khác xoá / sửa) thì không ghi đè bằng bản đã chụp.
+      const cur = state.configmatch[key];
+      if (!cur || cur.at !== doc.at || cur.editedAt !== doc.editedAt) { toast("Danh sách cấu hình vừa thay đổi, chưa xoá. Mở lại rồi xoá."); renderDrawer(); return; }
+      const next = JSON.parse(JSON.stringify(cur)), r = size ? next.result.sizes.find((z) => z.label === size).result : next.result;
       r.configs = r.configs.filter((x) => String(x.rank) !== String(rank));
       r.configs.forEach((x, i) => { x.rank = i + 1; });
       r.notes = [...(r.notes || []), `Đã xoá cấu hình ${name} (#${rank}) lúc ${fmtDate(new Date().toISOString())}${window.genbidEmail ? ` (${window.genbidEmail})` : ""}.`];
@@ -5282,8 +5346,12 @@ function histDocs() {
   return out;
 }
 // One row per bidder per lot, grouped by tax code.
+let histIdxSrc = [];
 function histIndex() {
-  if (histIdx) return histIdx;
+  // R332: chỉ mục đọc cả bidhist lẫn bidders (và tên gói ở feed): một trong ba đổi thì dựng lại.
+  const src = [state.bidhist, state.bidders, state.feed];
+  if (histIdx && src.every((x, i) => x === histIdxSrc[i])) return histIdx;
+  histIdxSrc = src;
   const by = new Map();
   for (const [key, d] of Object.entries(histDocs())) {
     const multi = (d.lots || []).length > 1;
@@ -5351,7 +5419,7 @@ function bdView(c) {
   const rows = c.rows.filter((r) => bdYear(r) === bdFilter.year);
   if (!rows.length) return null;
   const won = rows.filter((r) => r.b.won);
-  return { ...c, rows, n: rows.length, wins: won.length, decided: rows.filter((r) => r.d.final).length, wonValue: won.reduce((a, r) => a + (Number(r.b.winPrice ?? bdPrice(r.b)) || 0), 0), lastAt: rows.reduce((a, r) => (r.at > a ? r.at : a), "") };
+  return { ...c, rows, n: rows.length, tenders: new Set(rows.map((r) => r.key)).size, wins: won.length, decided: rows.filter((r) => r.d.final).length, wonValue: won.reduce((a, r) => a + (Number(r.b.winPrice ?? bdPrice(r.b)) || 0), 0), lastAt: rows.reduce((a, r) => (r.at > a ? r.at : a), "") };
 }
 function renderBdList() {
   const q = fold(bdFilter.q.trim()), key = BD_SORT[bdFilter.sort][1];
@@ -5402,14 +5470,15 @@ function partFind(kind, model) {
 // Every code written in the suppliers' tables (each cell, each word, each two words) → the first supplier with it.
 let partTab = { src: null, map: null };
 function partTables() {
-  if (partTab.src === state.supplier) return partTab.map;
+  // R336: supAll() bỏ NCC đã xoá mềm, nên khoá gồm cả supdeleted.
+  if (partTab.src === state.supplier && partTab.del === state.supdeleted) return partTab.map;
   const C = window.GenbidCatalog, map = Object.create(null);
   for (const s of supAll()) for (const t of s.specTables || []) for (const line of [t.title, ...(t.rows || [])]) for (const cell of String(line || "").split("|")) {
     const w = cell.trim().split(/\s+/);
     // FPT writes a rating after the engine: "NEF67TE8P.A263" is the NEF67TE8P a won goods row names.
     for (const x of [cell, ...w, ...w.map((y) => y.replace(/\.[A-Z]+\d+$/i, "")), ...w.slice(1).map((y, i) => w[i] + " " + y)]) { const k = C.keyOf(x.trim()); if (k.length >= 5 && k.length <= 24 && /\d/.test(k) && /[A-Z]/.test(k) && !map[k]) map[k] = s.id; }
   }
-  partTab = { src: state.supplier, map };
+  partTab = { src: state.supplier, del: state.supdeleted, map };
   return map;
 }
 function partStatusHtml(kind, model) {
@@ -5527,8 +5596,10 @@ function bpCrowdNote(t, doc) {
 // (config-bot.mjs rebidOf); tới khi có giá mới, nói rõ giá đang hiện là theo cấu hình trước thời điểm đó.
 function bpStaleHtml(key, wait) {
   const p = state.bidprice[key], m = state.configmatch[key];
-  if (!p?.at || !m?.at || p.at >= m.at) return "";
-  return h`<div class="note warn small">Giá tính theo cấu hình gợi ý cũ (trước ${fmtDate(m.at)}) — ${wait ? "đang tính lại" : "chưa tính lại"}.</div>`;
+  // R337: xoá / sửa cấu hình (editedAt) cũng làm giá cũ đi (Gợi ý giá đấu dùng động cơ của cấu hình #1).
+  const changed = [m?.at, m?.editedAt].filter(Boolean).sort().pop();
+  if (!p?.at || !changed || p.at >= changed) return "";
+  return h`<div class="note warn small">Giá tính theo cấu hình gợi ý cũ (trước ${fmtDate(changed)}${changed === m.editedAt && m.editedAt !== m.at ? ", lúc danh sách cấu hình được sửa" : ""}) — ${wait ? "đang tính lại" : "chưa tính lại"}.</div>`;
 }
 function bidSuggestBox(t) {
   const key = t._key, prev = state.bidprice[key];
@@ -5907,6 +5978,7 @@ document.addEventListener("change", (e) => {
     else if (v !== (state.manual[state.open]?.[pf] || "")) saveProject(state.open, { [pf]: v });
   }
   if (e.target.id === "pFiles" && state.open) { const list = [...e.target.files]; e.target.value = ""; addProjectFiles(state.open, list); }
+  if (e.target.dataset?.qsup && state.open && quoteRowLocked(quoteRows(state.open).find((r) => r.id === e.target.dataset.qsup))) { toast("Dòng đã có tệp hoặc giá, không đổi được nhà cung cấp."); renderDrawer(); return; }
   if (e.target.dataset?.qsup && state.open) { const k = state.open, id = e.target.dataset.qsup, v = e.target.value; saveQuote(k, quoteRows(k).map((r) => (r.id === id ? { ...r, supplierId: v } : r))); }
   if (e.target.id === "profitRowSel" && state.open) { profitRow[state.open] = e.target.value; renderDrawer(false); }
   if (e.target.dataset?.qfiles && state.open) { const list = [...e.target.files]; e.target.value = ""; addQuoteFiles(state.open, e.target.dataset.qfiles, list); }

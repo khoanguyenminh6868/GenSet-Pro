@@ -242,7 +242,7 @@ export function stamfordBookRatings(text) {
     if (!/\b(Three|3)\s+Phase\b/i.test(sec)) return;
     const hzL = [...back].reverse().find((x) => /\b(50|60)Hz\/\d{4}\s*rpm/i.test(x)), starL = [...back].reverse().find((x) => /^\s*Star\s+\d{3}V\b/.test(x));
     if (!hzL || !starL) return;
-    const hz = Number(hzL.match(/\b(50|60)Hz/)[1]), volt = Number(starL.match(/Star\s+(\d{3})V/)[1]);
+    const hz = Number(hzL.match(/\b(50|60)Hz/i)[1]), volt = Number(starL.match(/Star\s+(\d{3})V/)[1]);
     const mi = L.slice(i + 1, i + 14).findIndex((x) => /^\s*Model\s+kVA\s+kW/.test(x));
     if (mi < 0) return;
     const head = L.slice(i, i + 1 + mi + 1), between = L.slice(i + 1, i + 1 + mi).join(" ");
@@ -362,11 +362,11 @@ function lsBlock(L, i) {
   }
   const head = L.slice(i, jy + 1);
   const fit = (s) => {
-    const hits = new Map();
-    for (const cols of layouts) { const f = lsFigures(s, cols.length); if (f) hits.set(`${cols.length}:${f.join(",")}`, { cols, f }); }
-    // Hai cách hiểu cùng số cột cho cùng số: một cách (chọn cách đầu); khác nhau thì không đọc.
-    const keys = new Set([...hits.values()].map((h) => h.cols.map((c) => `${c.g.rise}|${c.phase}|${c.volt}`).join(";")));
-    return keys.size === 1 ? [...hits.values()][0] : null;
+    const hits = [];
+    for (const cols of layouts) { const f = lsFigures(s, cols.length); if (f) hits.push({ cols, f }); }
+    // Hai cách hiểu xếp cột y nhau là một cách; khác nhau (kể cả cùng số cột, cùng số) thì không đọc.
+    const keys = new Set(hits.map((h) => h.cols.map((c) => `${c.g.rise}|${c.phase}|${c.volt}`).join(";")));
+    return keys.size === 1 ? hits[0] : null;
   };
   for (let r = jy + 1; r < L.length && r < jy + 40; r++) {
     // Một dòng "Y" thứ hai là bảng của cách quấn dây khác ("12 wires version winding no. 6 (option)", LSA 50.2): không đọc.

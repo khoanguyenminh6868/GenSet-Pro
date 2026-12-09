@@ -23,6 +23,10 @@ export async function runSnippet(file, page = {}, repl = {}) {
   code = code.replace(/^await\s+\(async/m, "(async");
   const ids = page.root ? [{ __vue__: page.root }] : [];
   const document = {
+    // files-extract.js: the page's text, its tabs and the download buttons (id "<fileId>,<name>").
+    body: { innerText: "" },
+    querySelector: () => ({ click() {} }),
+    getElementsByClassName: () => page.downloads || [],
     querySelectorAll(sel) {
       if (sel === "[id]") return ids;
       if (sel === "*") return page.all || ids;

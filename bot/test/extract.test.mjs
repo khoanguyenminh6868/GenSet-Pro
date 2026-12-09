@@ -358,3 +358,10 @@ test("phần không ai trúng (IB2300212910): bảng hàng của nhà thầu b�
   assert.deepEqual(r.lots[0].goods, []);
   assert.equal(r.audit[0].what, "phần không ai trúng, bỏ bảng hàng");
 });
+
+test("tệp trùng tên với bản đã đánh số sẵn trên trang: không hai tệp nào cùng tên (R071)", async () => {
+  const id = (n) => `00000000-0000-0000-0000-00000000000${n}`;
+  const downloads = ["Appendix.pdf", "Appendix (1).pdf", "Appendix.pdf"].map((name, i) => ({ id: `${id(i + 1)},${name}` }));
+  const r = await runSnippet("files-extract.js", { downloads, search: "?notifyNo=IB1" });
+  assert.deepEqual(r.files.map((f) => f.name), ["Appendix.pdf", "Appendix (1).pdf", "Appendix (2).pdf"]);
+});

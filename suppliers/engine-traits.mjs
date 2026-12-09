@@ -88,6 +88,12 @@ function partAt(L, parts, i) {
 // "E-TVCS hoặc tương đương": the HSMT allows another make's equivalent (open question for Khoa: today such a hit is
 // reported with `equivalent: true` and does not filter, see filterOf).
 const EQUIV = /t[ưu][ơo]ng\s*đ[ưu][ơo]ng|equivalent|ho[ặa]c\s*t[ốo]t\s*h[ơo]n/i;
+// "Không sử dụng buồng đốt E-TVCS": the HSMT refuses the term (R158). Only a refusing verb before the term in its own
+// clause counts: "không khí" is air, and a "(không chấp nhận …)" after the term is about something else.
+const NEGATED = /(?<![\p{L}])(?:kh[ôo]ng\s+(?:đ[ưu][ợo]c\s+)?(?:s[ửu]\s*d[ụu]ng|d[ùu]ng|ch[ấa]p\s*nh[ậa]n|l[ắa]p|trang\s*b[ịi]|[áa]p\s*d[ụu]ng|ph[ảa]i(?:\s+l[àa])?(?=\s+(?:lo[ạa]i|ki[ểe]u|bu[ồo]ng|h[ệe]\s*th[ốo]ng|c[ôo]ng\s*ngh[ệe]))))(?![\p{L}])|\b(?:not\s+(?:be\s+)?(?:use[ds]?|using|accept(?:ed|able)?|allow(?:ed)?|permit(?:ted)?)|without)\b/iu;
+// The clause ends at . ; : ( ) and at a comma too ("not less than 20 kW, … E-TVCS": the "not" is about the 20 kW), and the
+// refusal has to stand within a few words before the term (soát #1426: "Without turbo, E-TVCS" must still filter).
+const negatedAt = (line, at) => NEGATED.test(line.slice(0, at).split(/[.;:,()]/).pop().split(/\s+/).filter(Boolean).slice(-6).join(" "));
 
 // Every hit of a term of the two groups in an HSMT text: { make, makeName, term, word, line (as written), lineNo,
 // at: the part the line is about, group: "engine" | "controller", equivalent }.
@@ -96,11 +102,13 @@ export function traitsIn(text, traits = load().traits) {
   const list = traits.filter((t) => filtersEngine(t) || isControllerTrait(t)).map((t) => ({ t, res: wordsOf(t).map((w) => [w, regexOf(w)]) }));
   for (let i = 0; i < L.length; i++) {
     for (const { t, res } of list) {
-      const m = res.find(([, re]) => { re.lastIndex = 0; return re.test(L[i]); });
+      let found = null;
+      const m = res.find(([, re]) => { re.lastIndex = 0; found = re.exec(L[i]); return found; });
       if (!m) continue;
-      const at = partAt(L, parts, i);
+      const at = partAt(L, parts, i), negated = negatedAt(L[i], found.index);
       hits.push({ make: t.make, makeName: MAKE_NAME[t.make] || t.make, term: t.term, word: m[0], line: L[i].trim(), lineNo: i + 1, at,
-        group: filtersEngine(t) ? "engine" : "controller", equivalent: EQUIV.test([L[i - 1], L[i], L[i + 1]].filter((x) => x != null).join(" ")) });
+        group: filtersEngine(t) ? "engine" : "controller", equivalent: !negated && EQUIV.test([L[i - 1], L[i], L[i + 1]].filter((x) => x != null).join(" ")),
+        ...(negated ? { negated } : {}) });
     }
   }
   return hits;
@@ -112,10 +120,10 @@ export function traitsIn(text, traits = load().traits) {
 // - controllers: the controller terms found anywhere (rule 5: the controller's own block or another), one per term.
 export function filterOf(text, traits = load().traits) {
   const hits = traitsIn(text, traits);
-  const eng = hits.filter((h) => h.group === "engine" && h.at === "engine" && !h.equivalent);
+  const eng = hits.filter((h) => h.group === "engine" && h.at === "engine" && !h.equivalent && !h.negated);
   const makes = [...new Set(eng.map((h) => h.makeName))];
   const ctl = [];
-  for (const h of hits.filter((x) => x.group === "controller")) if (!ctl.some((c) => c.term === h.term)) ctl.push({ term: h.term, makeName: h.makeName, line: h.line });
+  for (const h of hits.filter((x) => x.group === "controller" && !x.negated)) if (!ctl.some((c) => c.term === h.term)) ctl.push({ term: h.term, makeName: h.makeName, line: h.line });
   return {
     engineMake: makes.length === 1 ? makes[0] : null,
     engineTerms: eng.filter((h) => makes.length === 1).map((h) => ({ term: h.term, line: h.line })),

@@ -66,8 +66,11 @@ function extract(rawLines, list, host) {
     const labelled = PHONE_LABEL.test(l), bare = list && /^[+\d\s().-]+$/.test(l.trim());
     if (labelled && labelOnly(PHONE_LABEL) && /^[+\d\s().-]+$/.test(next.trim()) && goodPhone(next)) { out.push({ type: "phone", value: next.trim(), quote: [l + " " + next] }); return; }
     if (!labelled && !bare && !tel.length) return;
-    const text = l.replace(/\(tel:[^)]*\)/gi, " ").replace(/tel:[+\d][\d\s-]*/gi, " ");
-    for (const p of text.match(PHONE) || []) if (goodPhone(p)) out.push({ type: "phone", value: p.trim().replace(/[).\s-]+$/, ""), quote: [l] });
+    // A link's target is left out (its number is the one the link shows); "Tel:+86…" printed on the page is a label.
+    const text = l.replace(/\(tel:[^)]*\)/gi, " ").replace(/tel:/gi, " ");
+    const shown = (text.match(PHONE) || []).filter(goodPhone);
+    // A number the line gives only as a tel: link is read from the link.
+    for (const p of shown.length ? shown : tel.filter(goodPhone)) out.push({ type: "phone", value: p.trim().replace(/[).\s-]+$/, ""), quote: [l] });
   });
   return out;
 }
@@ -97,7 +100,8 @@ for (const f of files) {
     const host = (u) => (u || "").replace(/^https?:\/\/(www\.)?/i, "").split(/[/:]/)[0].toLowerCase();
     const own = [rec.website, ...(rec.otherWebsites || [])].some((w) => w && host(w) === host(s.url));
     for (const c of extract(b.lines, b.list, b.list || own ? null : host(s.url))) {
-      const key = c.type + ":" + (c.type === "email" ? c.value.toLowerCase() : phoneKey(c.value) || c.value);
+      // An address or a WeChat id (letters) is compared whole: its digits alone are shared by different ids.
+      const key = c.type + ":" + (/[A-Za-z]/.test(c.value) ? c.value.toLowerCase() : phoneKey(c.value) || c.value);
       if (seen.has(key)) { const x = seen.get(key); if (!x.src.includes(s.n)) { x.src.push(s.n); addQuote(s, c.quote); } continue; }
       const x = { type: c.type, value: c.value, src: [s.n] };
       seen.set(key, x); contacts.push(x); addQuote(s, c.quote);

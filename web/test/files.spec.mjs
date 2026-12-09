@@ -208,7 +208,7 @@ test.describe("Đối chiếu HSDT (gói Chuẩn bị HSDT)", () => {
     // Đã có kết quả + có tệp mới: hỏi trước khi đối chiếu lại.
     await page.locator("#cmAgain").click();
     const { item, saved } = await oneReq(page, "comparereq");
-    // Kết quả cũ bị xoá ngay (compare/<TBMT>), rời màn hình.
+    // Gửi được yêu cầu thì kết quả cũ bị xoá (compare/<TBMT>), rời màn hình.
     expect((await writesOf(page, "compare/" + PREP)).map((w) => w.op)).toEqual(["delete"]);
     await expect(out.locator(".dial")).toHaveCount(0);
     expect(item.files).toHaveLength(1);
@@ -218,5 +218,37 @@ test.describe("Đối chiếu HSDT (gói Chuẩn bị HSDT)", () => {
     expect(saved.files).toEqual(item.files);
     expect(saved.text).toBe(item.text);
     await expect(page.locator("#dbody")).toContainText("Đang chờ Agent đối chiếu");
+  });
+
+  // R326: tải hồ sơ lên lỗi thì không xoá kết quả cũ, không gửi yêu cầu.
+  test.describe("tải hồ sơ lên lỗi", () => {
+    test.use({ patch: { scratch: "fail", colls: { hsmt: HSMT(PREP), compare: { [PREP]: { at: AT, result } } } } });
+    test("Đối chiếu lại: kết quả cũ còn nguyên, có báo lỗi", async ({ page }) => {
+      await openApp(page, "#goi/" + PREP);
+      await openTab(page, "compare");
+      const out = page.locator("#cmOut");
+      await page.locator("#cmFiles").setInputFiles(file("HSDT.pdf", PDF_MIME, tinyPdf(PDF_LINES)));
+      await page.locator("#cmRun").click();
+      await page.locator("#cmAgain").click();
+      await expect(out).toContainText("Không tải được tệp lên");
+      await expect(out.locator(".dial span")).toHaveText("64");
+      expect(await writesOf(page, "compare/" + PREP)).toHaveLength(0);
+      expect(await writesOf(page, "comparereq/")).toHaveLength(0);
+    });
+  });
+
+  // R325: DB không ghi được thì không báo "Đã đánh dấu", không mở nút Nộp.
+  test.describe("DB không ghi được", () => {
+    test.use({ patch: { colls: { hsmt: HSMT(PREP), compare: { [PREP]: { at: AT, result } } }, failSet: ["compare"] } });
+    test("Đánh dấu đã đối chiếu báo chưa lưu được, nút Nộp vẫn khoá", async ({ page }) => {
+      await openApp(page, "#goi/" + PREP);
+      await openTab(page, "compare");
+      await page.locator("#cmAccepted").click();
+      await page.locator("#cmAcceptOk").click();
+      await expect(page.locator(".toast", { hasText: "Chưa lưu được" })).toBeVisible();
+      await expect(page.locator(".toast", { hasText: "Đã đánh dấu" })).toHaveCount(0);
+      await expect(page.locator("#cmAccepted")).toBeVisible();
+      await expect(page.locator("#cmSubmit")).toBeDisabled();
+    });
   });
 });
