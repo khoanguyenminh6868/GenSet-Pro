@@ -313,3 +313,20 @@ test("lưu ghi chú nội bộ của gói ghi tracked/<TBMT> (giữ trạng thá
   // Ghi chú hiện ở dòng của gói trong danh sách.
   await expect(page.locator(`#grid tr[data-key="${G.prep}"]`)).toContainText("Gọi nhà cung cấp lấy báo giá");
 });
+
+// R335: gói chỉ có trạng thái suy từ lịch sử thầu (Trúng, chưa có tracked) giữ trạng thái đó khi lưu ghi chú, không về "Mới".
+test("ghi chú vào gói Trúng thầu suy từ lịch sử không đổi trạng thái", async ({ page }) => {
+  await openApp(page, "#goi/" + G.won);
+  const note = page.locator("#dNote");
+  await note.fill("Đã ký hợp đồng");
+  await note.blur();
+  await expect.poll(() => writesOf(page, "tracked/" + G.won)).toHaveLength(1);
+  const [w] = await writesOf(page, "tracked/" + G.won);
+  expect(w.data.note).toBe("Đã ký hợp đồng");
+  expect(w.data.stage).not.toBe("new");
+  await page.keyboard.press("Escape");
+  await page.locator('#stageTabs [data-stage="won"]').click();
+  await expect.poll(() => gridKeys(page)).toEqual(byPubDesc(TAB.won));
+  await page.locator('#stageTabs [data-stage="new"]').click();
+  await expect.poll(() => gridKeys(page)).toEqual(byPubDesc(TAB.new));
+});

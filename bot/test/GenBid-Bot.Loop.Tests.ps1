@@ -382,6 +382,20 @@ Describe 'GenBid-Bot.ps1: vòng quét' {
             Assert-Eq $s.Schedule $null 'lượt browser đang theo dõi tiếp nên không Sync theo lịch ở vòng này'
             Assert-Match $s.Log 'theo dõi tiếp lượt trước'
         }
+        It 'tệp lượt chờ báo lại web: chưa tới notBefore thì để yên (không chiếm lane); tới giờ thì theo dõi tiếp, mang theo reason / tries / firstAt' {
+            $r = New-BotRoot
+            $job = @{ lane = 'ai'; sigs = @('x'); reason = 'lý do'; tries = 2; firstAt = '2026-11-14T08:00:00.0000000'; notBefore = [datetime]::Now.AddMinutes(5).ToString('o') }
+            Write-BotJson "$r/.genbid-bot-jobs/ai-wait.json" $job
+            Run-Loop $r (At '09:00') | Out-Null
+            Assert-Eq $global:Spawned.Count 0
+            $job.notBefore = '2026-11-14T08:00:00.0000000'
+            Write-BotJson "$r/.genbid-bot-jobs/ai-wait.json" $job
+            $s = Run-Loop $r (At '09:00')
+            Assert-Match ($global:Spawned[0].Args -join ' ') '-Resume'
+            Assert-Eq $s.Jobs[0].reason 'lý do'
+            Assert-Eq $s.Jobs[0].tries 2
+            Assert-True ([bool]$s.Jobs[0].firstAt)
+        }
         It 'pid còn sống nhưng giờ bắt đầu khác (Windows tái dùng pid) thì coi là đã chết' {
             $r = New-BotRoot
             Write-BotJson "$r/.genbid-bot-jobs/ai-reuse.json" @{ lane = 'ai'; sigs = @('x'); pid = $PID; started = '2020-01-01T00:00:00.0000000+00:00' }
@@ -508,6 +522,29 @@ Describe 'GenBid-Bot.ps1: lượt con (-Job)' {
         Assert-Match $global:Posted['analysisreq/K2.json'].error 'Agent tạm hết hạn mức sử dụng \(làm mới lúc 3pm\)'
         Assert-True (Test-Path "$r/.genbid-bot-pause.json")
         Assert-False (Test-Path "$job.run") 'tệp .run bị dọn sau lượt'
+    }
+    It 'web không nhận câu trả lời: giữ tệp lượt kèm lý do, lần sau chỉ báo lại (không chạy lại lượt) rồi xoá' {
+        $r = New-BotRoot
+        $job = Write-Job $r 'ai' @('analysis:K2|2026-11-14T01:00:00.000Z') $false 'ai-dead'
+        $global:Pend.analysis = @((Req 'K2'))
+        $good = (Get-Item Function:\powershell).ScriptBlock
+        function global:powershell { $global:LASTEXITCODE = 1 }
+        try { Run-Child $r $job -Resume | Out-Null } finally { Set-Item Function:\global:powershell $good }
+        $kept = Get-Content -Raw -Encoding UTF8 $job | ConvertFrom-Json
+        Assert-Eq $kept.reason 'Lượt chạy bị dừng giữa chừng. Anh thử gửi lại yêu cầu.'
+        Assert-Eq $kept.tries 1
+        $c = Run-Child $r $job -Resume
+        Assert-Eq $global:Posted['analysisreq/K2.json'].error $kept.reason
+        Assert-False (Test-Path $job)
+    }
+    It 'câu trả lời chưa gửi được đã quá 3 giờ: bỏ, không báo lỗi muộn' {
+        $r = New-BotRoot
+        $job = "$r/.genbid-bot-jobs/ai-old.json"
+        Write-BotJson $job @{ lane = 'ai'; sigs = @('analysis:K2|2026-11-14T01:00:00.000Z'); reason = 'cũ'; tries = 1; firstAt = [datetime]::Now.AddHours(-4).ToString('o') }
+        $global:Pend.analysis = @((Req 'K2'))
+        Run-Child $r $job -Resume | Out-Null
+        Assert-Eq $global:Posted.Count 0
+        Assert-False (Test-Path $job)
     }
     It 'lượt config không có repo GenSet-Pro trên máy: chỉ ghi log, mã thoát 0, không báo lỗi lên web' {
         $r = New-BotRoot

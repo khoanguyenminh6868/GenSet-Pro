@@ -68,7 +68,7 @@ const BAD_PAGE = 0.5;
 // Binary PGM (P5, 8 bit) turned clockwise by deg (90, 180, 270).
 function rotatePgm(file, out, deg) {
   const b = fs.readFileSync(file);
-  let p = 0; const tok = () => { while (b[p] <= 32 || b[p] === 35) { if (b[p] === 35) while (b[p] !== 10) p++; p++; } let s = p; while (b[p] > 32) p++; return b.toString("latin1", s, p); };
+  let p = 0; const tok = () => { while (b[p] <= 32 || b[p] === 35) { if (b[p] === 35) while (p < b.length && b[p] !== 10) p++; p++; } let s = p; while (b[p] > 32) p++; return b.toString("latin1", s, p); };
   if (tok() !== "P5") throw new Error("not a P5 PGM");
   const w = +tok(), h = +tok(); tok(); p++;
   const src = b.subarray(p, p + w * h), dst = Buffer.alloc(w * h);
@@ -131,10 +131,14 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
       fs.copyFileSync(file, plain);
       try { return { text: await ocr(plain), ocr: 1, pages: 1 }; } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
     }
-    const pages = (cp.spawnSync(exe("pdftotext"), ["-layout", "-enc", "UTF-8", file, "-"], { encoding: "utf8", maxBuffer: 256 << 20 }).stdout || "").split("\f");
+    const layer = cp.spawnSync(exe("pdftotext"), ["-layout", "-enc", "UTF-8", file, "-"], { encoding: "utf8", maxBuffer: 256 << 20 });
+    const pages = (layer.stdout || "").split("\f");
     if (pages.length && !pages[pages.length - 1].trim()) pages.pop();
+    // A broken or locked PDF, or no Poppler: an error, not "0 of 0 pages read" (which looks like an empty file).
+    if (!pages.length && (layer.status !== 0 || layer.error)) throw new Error("pdftotext không đọc được PDF: " + String(layer.error?.message || layer.stderr || layer.status).trim().split("\n").pop().slice(0, 150));
     let scanned = scanPages(pages);
     let partial = false;
+    const failed = new Set(); // pages that could not be rendered or read: not counted as read, said on stderr
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "genbid-ocr-"));
     try {
       // Windows tools cannot always open a path with Vietnamese letters: work on a copy under a plain name.
@@ -176,10 +180,13 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
             const imgOf = () => fs.readdirSync(tmp).find((x) => new RegExp(`^q-0*${n}\\.png$`).test(x));
             if (!imgOf()) cp.spawnSync(exe("pdftoppm"), ["-r", "150", "-gray", "-png", "-f", String(n), "-l", String(Math.min(n + 5, pages.length)), plain, path.join(tmp, "q")], { timeout: 180e3 });
             const img = imgOf();
-            if (!img) continue;
-            q = cp.spawnSync(NATIVE, [path.join(tmp, img), "stdout", "-l", "vie", "--oem", "1", "--psm", "4", "--tessdata-dir", TESSDATA],
-              { encoding: "utf8", maxBuffer: 64 << 20, timeout: 60e3, env: { ...process.env, OMP_THREAD_LIMIT: "2" }, windowsHide: true }).stdout || "";
+            if (!img) { failed.add(n); continue; }
+            const r = cp.spawnSync(NATIVE, [path.join(tmp, img), "stdout", "-l", "vie", "--oem", "1", "--psm", "4", "--tessdata-dir", TESSDATA],
+              { encoding: "utf8", maxBuffer: 64 << 20, timeout: 60e3, env: { ...process.env, OMP_THREAD_LIMIT: "2" }, windowsHide: true });
             fs.rmSync(path.join(tmp, img));
+            // A page that timed out or failed is not cached (the cache is kept for good): a later run reads it again.
+            if (r.status !== 0) { failed.add(n); continue; }
+            q = r.stdout || "";
             store("f", n, q);
           }
           qs[n] = q;
@@ -213,7 +220,7 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
         let text = null;
         if (NATIVE) {
           const img = render(false);
-          if (!img) continue;
+          if (!img) { failed.add(n); continue; }
           text = native(img, OCR_DPI);
           fs.rmSync(img);
           if (text === null) {
@@ -227,7 +234,7 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
         }
         if (text === null) {
           const img = render(true);
-          if (!img) continue;
+          if (!img) { failed.add(n); continue; }
           text = await ocrJs(img);
           fs.rmSync(img);
         }
@@ -258,7 +265,8 @@ async function ocrFile(file, max = 300, find = 0, opts = {}) {
       }
       if (osdTries) process.stderr.write(`OSD ${osdTries} rotated ${osdRotated}\n`);
     } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
-    return { text: pages.join("\f"), ocr: scanned.length, pages: pages.length, partial };
+    if (failed.size) process.stderr.write(`FAILED ${[...failed].join(",")}\n`);
+    return { text: pages.join("\f"), ocr: scanned.filter((n) => !failed.has(n)).length, pages: pages.length, partial, failed: [...failed] };
   } finally { await worker?.terminate(); }
 }
 module.exports = { ocrFile, renderDpi, OCR_DPI, RETRY_PIXELS, garbled, legible, rotatePgm, scanPages, chapterRange, plainOcr, MIN_CHARS };
