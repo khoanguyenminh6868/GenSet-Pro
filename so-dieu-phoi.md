@@ -22,6 +22,7 @@ PR mở, đang soát:
 - #1398, #1401, #1407 ĐÃ MERGE 03:16Z (soát lần 2 ĐẠT; nên sửa F1 của #1407 chưa giao); #1414 sao lưu bộ nhớ; main 2113030a, máy đã update-bot.
 - #1387 S1L2-R1 (2b38ded7, đã sửa L1): soát lại `session_011tAj4PVyNZjtwFb8jqyMSb` → trang-thai/soat-1387.md. Phiên tác giả chờ.
 - Brochure máy: đã test / verify xong, nhắn làm tiếp đo top 30 + PR.
+- Gợi ý PR 3d (Khoa 09/12: BẤT CỨ đầu phát nào đạt yêu cầu HSMT thì ghép vào dòng NCC không ghi đầu phát; agent chấm ở prep): `session_011tAj4RYPmoYFEUZ8oUjYqm` từ nhánh 3c → trang-thai/goi-y-pr3d.md. Soát mới: #1417 E `session_011tAj4RyjnEdqa6cyNaRMKL`, #1389 `session_011tAj4RBk4qWNip2jqG7Uxy`; #1416 A thêm vào phiên soát web.
 - #1409 Gợi ý PR 3c (phiên tác giả đã đóng; trang-thai/goi-y-pr3c.md), #1408 R325, #1412 R323 web: `session_011tAj4Pw1GTGo8hru9fJASL` → trang-thai/soat-1408-1409.md. Merge 3c xong → giao Codex nhóm D config-bot (opus, máy; xuất xứ / R249 / R237 đo top 30).
 - Codex C: #1413 R197, #1411, #1410: `session_011tAj4NrqxXZJxdV5FVMozY` → trang-thai/soat-nhom-c.md. Phiên C đã xong bước 1 (worktree wt-c-* xoá sau merge).
 - #1389 dung tích "a (b)" + rút allight: phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` gộp ac0c7577 (đầu 6487d6da), đang đo top 30 (vài giờ) → xong giao soát.
@@ -54,7 +55,6 @@ Trang bị chặn: 403 cummins.com, perkins.com, yanmar.com, yangdong.net, techc
 ## CẦN XÁC NHẬN
 
 - Bấm Gợi ý lại IB2600601829 (Khoa tự làm).
-- PR 3c Q1: luật "chỉ điền khi đầu phát đạt" ⇒ đo 24 lượt thực tế 0 dòng được điền. Tác giả đề xuất PR 3d: đưa nguồn "dòng khác cùng tổ máy của chính NCC" lên bước prep để agent chọn + chấm. Chờ soát #1409 cho ý kiến rồi hỏi Khoa.
 
 Khoa đã chốt 09/12: BĐK NCC khác theo đề xuất; dòng không ghi đầu phát → thêm nếu biết chính xác và đạt (PR 3c); RÚT tờ 4008TAG allight.com; Codex → sửa cả Low, R024 chỉ superadmin, R188 bỏ, 10 câu bước 0 như đề xuất (R246 để sau; R306 Baudouin ghi Weichai = cần xác nhận); GIỮ luật tờ đầu phát 3 pha không dùng cho tổ máy 1 pha; GIỮ fact tên thứ hai cột Yuchai (#1385); PR sao lưu xung đột → đóng, làm lại (#1400); R193 giữ như hiện tại; #1403 P1 giữ hành vi, chỉ sửa chú thích (giao phiên B). Đủ ở KE-HOACH-SUA.md mục 5 và bộ nhớ.
 
