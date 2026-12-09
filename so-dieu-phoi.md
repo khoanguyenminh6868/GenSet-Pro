@@ -26,7 +26,7 @@ Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn
 PR mở / đang sửa:
 - #1387 đầu phát theo số pha: phiên nối tiếp `session_011tAj4NZxxL5V1LuizoCFaK` (đọc nghiem-thu/ban-giao-s1l2-r1.md) sửa L1 contKva, L2a, L2b (Khoa chốt: vreg 1 pha KHÔNG dùng), N1 → soát lại.
 - #1418 brochure: phiên máy `session_011tAj4RUXMuUiaWTVL2fMCf` (mở lại) sửa L1 Mitsubishi "91% Load" + N1–N3 (Khoa chốt bỏ); đã đẩy 62da4a49 → soát lại.
-- #1440 (A API), #1442 (A spec-norm; sau merge có thể phải đăng lại bản chuẩn): soát `session_011tAj4Q4M3FaXRWPg1SKNcF` → trang-thai/soat-nhom-a.md.
+- #1440 (A API), #1442 (A spec-norm; sau merge có thể phải đăng lại bản chuẩn), #1443 (A R024 schema.sql; SQL Khoa tự áp, hỏi trước): soát `session_011tAj4Q4M3FaXRWPg1SKNcF` → trang-thai/soat-nhom-a.md.
 
 Phiên đang chạy khác:
 - Codex (máy): A `session_011tAj4SEMMv9KVFdvXwm9mH` (đang R024, rồi R321 trọn, nên sửa #1391 / #1435); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Cloud: nên sửa bot #1405 N1 + #1397 `session_011tAj4R2oYBnxgJthDCQcqt` → trang-thai/nen-sua-bot.md.
