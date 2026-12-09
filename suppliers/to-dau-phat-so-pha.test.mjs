@@ -5,7 +5,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { candidates, hintsOf, modelFacts, phaseFits, sheetPhaseOf, sourcePhases, sourceRatings, SOURCE_PHASE_SKIP } from "./config-bot.mjs";
+import { altColumns, candidates, hintsOf, modelFacts, phaseFits, sectionPhaseOf, SECTION_PHASE_KEYS, sheetPhaseOf, sourcePhases, sourceRatings, SOURCE_PHASE_SKIP } from "./config-bot.mjs";
 
 const C = globalThis.GenbidCatalog;
 const real = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
@@ -74,7 +74,36 @@ test("fact đầu phát từ tờ tổ máy fdk-energy (\"| Phase | Three\") man
   for (const [k, s] of a) assert.ok(s < b.get(k), `${k}: ${b.get(k)} → ${s}`);
 });
 
-test("phaseFits:tờ một pha chỉ cho tổ máy một pha; tờ ba pha không cho tổ máy một pha; chưa rõ số pha thì bỏ tờ một pha", () => {
+test("tờ dải ghi cả hai số pha (leroy-somer-fuzhou 1015 TAL 040): THD / ổn định điện áp theo đề mục trang; đặc tính khung không mang số pha", () => {
+  // "TAL 040 - Three-phase 10 to 20 kVA …" ↔ "TAL 040 - Dedicated single-phase 10.5 to 16 kVA …"
+  assert.equal(sheetPhaseOf("leroy-somer-fuzhou", 1015), null);
+  assert.equal(sectionPhaseOf("leroy-somer-fuzhou", 1015, "| Voltage regulation (**) | ± 1 % | ± 0.5 %"), 3);
+  assert.equal(sectionPhaseOf("leroy-somer-fuzhou", 1015, "| Voltage regulation (*) | ± 1 %"), 1);       // phần một pha, AVR R121
+  assert.equal(sectionPhaseOf("leroy-somer-fuzhou", 1015, "| Total Harmonic Distortion THD (***) in no-load | < 3.5 %"), 3);
+  assert.equal(sectionPhaseOf("leroy-somer-fuzhou", 1015, "| Insulation class | H"), 1);                 // dòng của phần một pha, nhưng khoá insul không theo đề mục (bên dưới)
+  assert.equal(sectionPhaseOf("leroy-somer-fuzhou", 1004, "| Voltage regulation (*) | ± 0.8 % | ± 0.5"), null);   // đề mục không ghi pha
+  assert.ok(SECTION_PHASE_KEYS.has("thd") && SECTION_PHASE_KEYS.has("vreg") && !SECTION_PHASE_KEYS.has("insul"));
+  // Fact thật: đặc tính khung không mang số pha; thd mang 3; vreg phần một pha mang 1.
+  // NCC chào model TAL 040 / 042 / 044 (model chỉ có trong tờ hãng thì không có trong danh mục): mọi hồ sơ có chữ "TAL 04".
+  const dir = new URL("./cn/", import.meta.url), ids = fs.readdirSync(dir).filter((f) => f.endsWith(".json") && /TAL\s?0?4[024]/.test(fs.readFileSync(new URL(f, dir), "utf8"))).map((f) => f.slice(0, -5));
+  const list = ids.map(real), cat = C.build(list), facts = modelFacts(cat, list);
+  const all = [...facts].filter(([k]) => k.startsWith("alternator:")).flatMap(([, v]) => v).filter((f) => f.supplierId === "leroy-somer-fuzhou" && [1015, 1016, 1017].includes(f.n));
+  assert.ok(all.length > 0, "có fact từ tờ 1015–1017");
+  assert.ok(all.filter((f) => ["insul", "ip", "excit", "overspeed"].includes(f.key)).every((f) => !f.phase), "đặc tính khung không mang số pha");
+  assert.ok(all.filter((f) => f.key === "thd").every((f) => f.phase === 3));
+  assert.ok(all.some((f) => f.key === "vreg" && f.phase === 1) && all.some((f) => f.key === "vreg" && f.phase === 3));
+});
+
+test("altColumns: tổ máy MỘT pha lấy cột \"1 ph.\" của tờ, tổ máy ba pha lấy cột ba pha", () => {
+  const rt = sourceRatings([real("leroy-somer-fuzhou")]);
+  const key = [...rt.alt.keys()].find((k) => { const l = rt.alt.get(k); return l.some((x) => x.phase === 1 && x.hz === 50 && x.duty === "Cont.") && l.some((x) => x.phase === 3 && x.hz === 50 && x.duty === "Cont."); });
+  assert.ok(key, "có model định mức cả 3 lẫn 1 pha");
+  const l = rt.alt.get(key), three = altColumns(l, { hz: 50 }), one = altColumns(l, { hz: 50, phase: 1 });
+  assert.ok(three && one, key);
+  assert.ok(one.kVA.max < three.kVA.max, `${key}: 1 pha ${one.kVA.max} < 3 pha ${three.kVA.max}`);
+});
+
+test("phaseFits: tờ một pha chỉ cho tổ máy một pha; tờ ba pha không cho tổ máy một pha; chưa rõ số pha thì bỏ tờ một pha", () => {
   assert.equal(phaseFits({}, 3), true);
   assert.equal(phaseFits({}, null), true);
   assert.equal(phaseFits({ phase: 1 }, 1), true);

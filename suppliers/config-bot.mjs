@@ -1150,6 +1150,34 @@ export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
   SHEET_PHASE.set(k, ph);
   return ph;
 }
+// Số pha theo ĐỀ MỤC trang của tờ dải ghi cả hai số pha (điều phối 09/12/2026 sau soát #1387 lần 2; tờ Leroy-Somer TAL / LSA in chung bản
+// ba pha 6 / 12 dây và bản "dedicated single-phase"): dòng nằm dưới đề mục "TAL 040 - Three-phase 10 to 20 kVA …" là của bản ba pha, dưới
+// "TAL 040 - Dedicated single-phase 10.5 to 16 kVA …" là của bản một pha; đề mục không ghi pha ("TAL-A46 - 180 to 410 kVA") → không rõ.
+// Chỉ dùng cho khoá ghi theo cấu hình (`SECTION_PHASE_KEYS`: THD, ổn định điện áp — phần một pha có số riêng, R121 ± 1 %); đặc tính khung
+// (cách điện, IP, quá tốc, kích từ) giữ dùng cho mọi tổ máy. Dòng có ở cả hai loại đề mục → null. Chú thích "between phases" của THD có ở cả
+// phần một pha nên KHÔNG là căn cứ.
+export const SECTION_PHASE_KEYS = new Set(["thd", "vreg"]);
+const SECTION_HEAD = /^\|?\s*(?:TAL|LSA)\b[^\n]*?-\s*\|?\s*(?:(three[\s-]*phase)|(dedicated\s+single[\s-]*phase)|(\d))/i;
+const SECTION_MAP = new Map();
+const squashLine = (l) => String(l || "").replace(/\s+/g, " ").trim();
+export function sectionPhaseOf(supplierId, n, line, dir = path.join(ROOT, "sources")) {
+  const k = `${dir}|${supplierId}|${n}`;
+  if (!SECTION_MAP.has(k)) {
+    const file = path.join(dir, String(supplierId), `${n}.md`), map = new Map();
+    if (supplierId && n != null && fs.existsSync(file)) {
+      let cur = null;
+      for (const l of fs.readFileSync(file, "utf8").split("\n")) {
+        const h = l.match(SECTION_HEAD);
+        if (h) cur = h[1] ? 3 : h[2] ? 1 : null;
+        const q = squashLine(l);
+        if (q) map.set(q, [...(map.get(q) || []), cur]);
+      }
+    }
+    SECTION_MAP.set(k, map);
+  }
+  const seen = new Set(SECTION_MAP.get(k).get(squashLine(line)) || []);
+  return seen.size === 1 && !seen.has(null) ? [...seen][0] : null;
+}
 // Fact / thuộc tính của tờ một pha chỉ cho tổ máy MỘT pha (số pha của chính dòng, không có thì số pha HSMT nêu); tờ ba pha không
 // cho tổ máy một pha. Tổ máy chưa rõ số pha: tờ một pha KHÔNG dùng (không tách chắc được thì bỏ), tờ ba pha giữ như trước.
 export const phaseFits = (f, phase) => !f?.phase || (f.phase === 1 ? phase === 1 : phase !== 1);
@@ -1223,7 +1251,8 @@ export function modelFacts(cat, suppliers = []) {
         if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
         // dung tích "9.3 (567.5)" dưới nhãn "litres (in3)": chỉ khi dòng có đúng một ô giá trị (tờ nhiều cột model thì không biết cột).
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v)) || (key === "disp" && c.length === 2 && CAT.dispTwo(c[0], c[1]) ? c[1] : undefined);
-        if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}), ...(ph ? { phase: ph } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
+        const lph = ph ?? (kind === "alternator" && SECTION_PHASE_KEYS.has(key) ? sectionPhaseOf(s.id, t.n, line) : null);
+        if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}), ...(lph ? { phase: lph } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
       if (own === "engine") addMakerConst(s, t, models[0]);
     }
@@ -4740,7 +4769,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     makerAltChecks(c, result.requirements || [], altNeed, { sourcesDir });
     altSheetChecks(c, result.requirements || []);
     if (namedHere) NG.brandLicensedChecks(c, result.requirements || [], namedHere, NG.namedHit(c, namedHere, namedCtx), (id) => sup.get(id));
-    comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [] });
+    comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [], phase: setPhaseOf(c) });
     // Last of all: a met / not met resting on a one-source value is "cần xác nhận" (Khoa 24/11/2026: never met).
     oneSourceChecks(c);
     // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
@@ -5517,7 +5546,11 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       }
       if (lsa.length) lsa.push(...lsStandards(text));
       if (lsa.length) for (const m of new Set(rs.filter((r) => r.part === "alternator" && /^(TAL|LSA)\b/i.test(r.model)).map((r) => r.model)))
-        for (const k of keysOfModel(m)) for (const a of lsa) add(attr, k, { ...a, model: m, supplierId: s.id, n: src.n, url: src.url, range: true });
+        for (const k of keysOfModel(m)) for (const a of lsa) {
+          // Ổn định điện áp ghi theo cấu hình (sectionPhaseOf): dòng dưới đề mục "… - Three-phase …" / "… - Dedicated single-phase …".
+          const aph = sheetPhaseOf(s.id, src.n, dir) ?? (SECTION_PHASE_KEYS.has(a.key) && a.lines?.length ? sectionPhaseOf(s.id, src.n, a.lines[0], dir) : null);
+          add(attr, k, { ...a, model: m, supplierId: s.id, n: src.n, url: src.url, range: true, ...(aph ? { phase: aph } : {}) });
+        }
       // A Mecc Alte range sheet (D2): insulation and sustained short circuit, of every model of its ratings.
       const mca = meccSheetAttrs(text);
       if (mca.length) for (const m of new Set(rs.filter((r) => r.part === "alternator" && /^EC[OP]\d/.test(r.model)).map((r) => r.model)))
@@ -5538,13 +5571,15 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
 // (prime → "Cont.", standby → "Standby"), three-phase, and the HSMT's voltage when the sheet has that column (else every
 // voltage of the sheet). Efficiency and kVA as the range over the classes left (F 105/40 and H 125/40 for Cont.). null
 // when nothing is labeled for that frequency.
-export function altColumns(list, { hz, rating = "prime", reqs = [] } = {}) {
+// `phase`: số pha tổ máy (tờ đầu phát theo số pha, điều phối 09/12/2026): tổ máy một pha lấy cột "1 ph." của tờ (Leroy-Somer TAL 040 D
+// 50 Hz liên tục 15 kVA ba pha / 10.5 kVA một pha), còn lại cột ba pha như trước.
+export function altColumns(list, { hz, rating = "prime", reqs = [], phase = 3 } = {}) {
   if (!hz || !list?.length) return null;
-  const duty = rating === "standby" ? "Standby" : "Cont.";
+  const duty = rating === "standby" ? "Standby" : "Cont.", ph = phase === 1 ? 1 : 3;
   // Continuous: class F 105/40 and H 125/40 (a ratings book also lists B 80/40, which no set is rated on here).
-  let sel = list.filter((x) => x.hz === hz && x.duty === duty && x.phase === 3 && (duty !== "Cont." || /^(105|125)\/|^[FH]:/.test(x.rise)));
+  let sel = list.filter((x) => x.hz === hz && x.duty === duty && x.phase === ph && (duty !== "Cont." || /^(105|125)\/|^[FH]:/.test(x.rise)));
   if (!sel.length) return null;
-  const vr = (reqs || []).find((r) => r.code === "voltage"), want = vr ? voltsIn(`${vr.requirement || ""} ${vr.quote || ""}`).filter((v) => v >= 300 && v <= 500) : [];
+  const vr = (reqs || []).find((r) => r.code === "voltage"), want = vr ? voltsIn(`${vr.requirement || ""} ${vr.quote || ""}`).filter((v) => (ph === 1 ? v >= 100 && v <= 260 : v >= 300 && v <= 500)) : [];
   const atV = sel.filter((x) => want.includes(x.volt));
   if (atV.length) sel = atV;
   const vs = [...new Set(sel.map((x) => x.volt))], rises = [...new Set(sel.map((x) => x.rise))];
@@ -6249,7 +6284,7 @@ const hsmtKw = (reqs, rating) => {
   const n = r ? [...flat(`${r.requirement || ""}`).matchAll(/(\d+(?:[.,]\d+)?)\s*kWe?\b/gi)].map((m) => Number(m[1].replace(",", "."))) : [];
   return n.length ? Math.max(...n) : null;
 };
-export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKva = [], altRatings = [], reqs = [] }) {
+export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKva = [], altRatings = [], reqs = [], phase = null }) {
   const out = {}, asks = [], warnings = [];
   // 1. Power balance (2026-11-10, PR 3): the engine's kWm at a rating × the alternator's efficiency against the set's kWe at
   // that rating (its row) and the HSMT's. Every figure is a RANGE of what the sources give: the stored datasheets lost
@@ -6258,7 +6293,7 @@ export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKv
   // not concluded. The engine's kWm: kwmOf (the row states its frequency; a maker's figure or two agreeing sources; never
   // an assembler's "Prime power / Speed" that is the set's own kWe). Efficiency: the alternator model's "Efficiency"
   // lines (not "Mechanical Efficiency"), 80–99.9%, sources whose ranges do not overlap are not used.
-  const kw = kwmOf(row, engFacts), lab = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: kw && !kw.conflict ? kw.rating : "prime", reqs }), eff = lab?.eff || effRange(altFacts);
+  const kw = kwmOf(row, engFacts), lab = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: kw && !kw.conflict ? kw.rating : "prime", reqs, phase: phase === 1 ? 1 : 3 }), eff = lab?.eff || effRange(altFacts);
   const miss = [!kw ? "công suất động cơ có ghi mức prime / standby ở tần số mà dòng tổ máy ghi" : kw.conflict && `công suất động cơ (các nguồn lệch > 3%: ${kw.conflict.join(" / ")} kW)`,
     !eff ? "hiệu suất đầu phát theo model" : eff.conflict && `hiệu suất đầu phát (các nguồn không trùng khoảng: ${eff.conflict.join(" / ")})`].filter(Boolean);
   if (!miss.length) {
@@ -6283,7 +6318,7 @@ export function comboChecks(c, { combo, row, engFacts = [], altFacts = [], altKv
   const setKva = row?.power?.prime?.kVA ?? row?.power?.rated?.kVA ?? null;
   // With the columns read from the sheet (altColumns, PR 5): the kVA of the continuous duty at the row's frequency and the
   // HSMT's voltage. Still a question, never a warning (điều phối 2026-11-10).
-  const labP = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: "prime", reqs });
+  const labP = altColumns(altRatings, { hz: Number(row?.freq) || null, rating: "prime", reqs, phase: phase === 1 ? 1 : 3 });
   if (labP?.kVA && setKva) {
     out.altKva = { min: labP.kVA.min, max: labP.kVA.max, need: setKva, status: labP.kVA.max < setKva - 0.5 ? "below" : "any", labeled: labP.label, src: labP.src };
     if (out.altKva.status === "below") asks.push({ part: "alternator", item: "Công suất định mức đầu phát", requirement: `≥ ${fmt(setKva)} kVA (prime của tổ máy)`, kind: "model", status: "unclear",
