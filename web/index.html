@@ -2937,7 +2937,13 @@ function saveTrEdit(key, text) {
   if (trCache[key]) trCache[key].text = text;
   clearTimeout(trSaveTimers[key]);
   $("#trSaved").textContent = "Đang lưu...";
-  trSaveTimers[key] = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); if ($("#trSaved")) $("#trSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  trSaveTimers[key] = setTimeout(async () => { const ok = await dbSet(`translation/${key}_edit`, { text, at: new Date().toISOString() }); savedNote("#trSaved", key, ok); }, 800);
+}
+// Dòng "Đã lưu" là của màn đang mở: lượt lưu của gói khác xong thì không ghi lên đó; lỗi của gói đó báo bằng toast.
+function savedNote(sel, key, ok) {
+  const el = state.open === key ? $(sel) : null;
+  if (el) el.textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa.";
+  else if (!ok) toast(`Chưa lưu được chỉnh sửa của gói ${findTender(key)?.notifyNo || key}.`, 6000);
 }
 // Reads the stored brief into trCache and redraws the tab only when it changed (typing is never interrupted).
 async function loadTranslation(key) {
@@ -3108,7 +3114,7 @@ function saveHsEdit(key, path, text) {
   o[/^\d+$/.test(last) ? +last : last] = text;
   clearTimeout(hsSaveTimers[key]);
   if ($("#hsSaved")) $("#hsSaved").textContent = "Đang lưu...";
-  hsSaveTimers[key] = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); if ($("#hsSaved")) $("#hsSaved").textContent = ok ? "Đã lưu chỉnh sửa." : "Chưa lưu được chỉnh sửa."; }, 800);
+  hsSaveTimers[key] = setTimeout(async () => { const ok = await dbSet("hsdt/" + key, { ...rec, editedAt: new Date().toISOString() }); savedNote("#hsSaved", key, ok); }, 800);
 }
 // The Windows bot drafts it (hsdt-prompt.md).
 // The template and the supplier's configuration, when chosen, go to the scratch bucket (hsdt/<key>/) like an HSDT.
@@ -3231,7 +3237,8 @@ async function acceptCompare(key) {
   state.compare = { ...state.compare, [key]: rec };
   if (!(await dbSet("compare/" + key, rec))) {
     // R325: không ghi được thì không mở nút Nộp, trả màn hình về như trước.
-    state.compare = { ...state.compare, [key]: cur };
+    // Chỉ trả về khi chưa có bản mới về trong lúc chờ ghi (bản mới thì giữ).
+    if (state.compare[key] === rec) state.compare = { ...state.compare, [key]: cur };
     refreshSubmitBtn(key); toast("Chưa lưu được thay đổi. Kiểm tra kết nối rồi thử lại.", 4200);
     return;
   }
