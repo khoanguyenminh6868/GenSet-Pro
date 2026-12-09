@@ -72,3 +72,41 @@ test.describe("lượt cờ bật", () => {
     await expect(tail).not.toContainText("Không có model NCC nào đạt");
   });
 });
+
+// PR 3d (web): `alternator.altFill` = đầu phát ghép cho dòng NCC không ghi đầu phát. Nhãn ALT_FILL_LABEL, nguồn, kVA ở cột tờ, số sau suy giảm;
+// không tính "NCC chào trọn bộ"; cấu hình không có altFill như trước.
+test.describe("đầu phát ghép (altFill)", () => {
+  const [c0, c1] = cm.result.configs;
+  const LABEL = "Đầu phát ghép, NCC chưa ghi trên dòng chào";
+  const cat = (model, supplierId = "ncc-a") => ({ model, src: { kind: "catalog", supplierId, n: 1, line: model } });
+  const sheet = { supplierId: "leroy", n: 1001, label: "400 V 50 Hz", kva: 110, derated: 99, derate: 0.9, lines: [] };
+  const viaMaker = { ...c0, rank: 1, engine: cat("E-1"), controller: cat("DSE7320 MKII"),
+    alternator: { model: "A-HANG", src: { kind: "maker", supplierId: "leroy", n: 1001 }, fromMaker: true, label: LABEL, altFill: { kind: "maker", supplierId: "leroy", n: 1001, sheet } } };
+  const viaCat = { ...c1, rank: 2, engine: cat("E-2"), controller: cat("DSE7320 MKII"),
+    alternator: { model: "A-NCC2", src: { kind: "catalog", supplierId: "ncc-b", n: 2, line: "A-NCC2" }, label: LABEL,
+      altFill: { kind: "catalog", supplierId: "ncc-b", n: 2, line: "A-NCC2", sheet: { supplierId: "leroy", n: 1002, label: "400 V 50 Hz", kva: 105, lines: [] } } } };
+  const plain = { ...c1, rank: 3, engine: cat("E-3"), alternator: cat("A-3"), controller: cat("C-3") };
+  const doc = { ...cm, result: { ...cm.result, notes: ["Danh sách 3 cấu hình: 1 NCC chào trọn bộ, 2 cấu hình ghép."], configs: [viaMaker, viaCat, plain] } };
+  test.use({ patch: { colls: { configmatch: { [RICH]: doc } } } });
+
+  test("nhãn, nguồn, kVA, suy giảm; không phải trọn bộ; cấu hình thường như cũ", async ({ page }) => {
+    await openApp(page, "#goi/" + RICH);
+    await openTab(page, "config");
+    const cards = page.locator("#dbody .cfgcard");
+    await expect(cards).toHaveCount(3);
+    for (const i of [0, 1, 2]) await cards.nth(i).evaluate((d) => { d.open = true; });
+    for (const i of [0, 1]) await expect(cards.nth(i).locator("summary .cfgkind")).toHaveText("Cấu hình ghép");
+    await expect(cards.nth(2).locator("summary .cfgkind")).toHaveText("NCC chào trọn bộ");
+    const row0 = cards.nth(0).locator(".cfgblk", { hasText: "Đầu phát:" }).first();
+    await expect(row0.locator(".cfgaltfill")).toHaveText(LABEL);
+    await expect(row0.locator(".cfgaltsrc")).toContainText("datasheet hãng leroy [1001]");
+    await expect(row0.locator(".cfgaltsrc")).toContainText("110 kVA ở cột 400 V 50 Hz");
+    await expect(row0.locator(".cfgaltsrc")).toContainText("99 kVA sau suy giảm (hệ số 0.9)");
+    const row1 = cards.nth(1).locator(".cfgblk", { hasText: "Đầu phát:" }).first();
+    await expect(row1.locator(".cfgaltfill")).toHaveText(LABEL);
+    await expect(row1.locator(".cfgaltsrc")).toContainText("NCC ncc-b chào [2]");
+    await expect(row1.locator(".cfgaltsrc")).toContainText("tờ hãng leroy [1002]: 105 kVA ở cột 400 V 50 Hz");
+    await expect(row1.locator(".cfgaltsrc")).not.toContainText("suy giảm");
+    await expect(cards.nth(2).locator(".cfgaltfill, .cfgaltsrc")).toHaveCount(0);
+  });
+});

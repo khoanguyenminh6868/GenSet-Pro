@@ -23,7 +23,7 @@ const SRC = { catalog: { kind: "catalog", supplierId: "a" }, controller: { kind:
   internet: { kind: "internet", url: "https://x.example/a", file: "web/1.txt" }, none: undefined };
 // Mọi tổ hợp: mỗi bộ phận vắng / không model / có model với từng loại nguồn (± fromMaker), tổ máy có / không / internet, composed có / không.
 function* cases() {
-  const opts = [null, { model: "" }, ...Object.values(SRC).flatMap((src) => [{ model: "M", src }, { model: "M", src, fromMaker: true }])];
+  const opts = [null, { model: "" }, ...Object.values(SRC).flatMap((src) => [{ model: "M", src }, { model: "M", src, fromMaker: true }]), { model: "M", src: SRC.catalog, altFill: { kind: "catalog" } }, { model: "M", src: SRC.maker, altFill: { kind: "maker" } }];
   const gs = [null, { model: "G", src: SRC.catalog }, { model: "G", src: SRC.internet }];
   for (const engine of opts.filter((o) => !o?.fromMaker)) for (const alternator of opts) for (const controller of opts) for (const genset of gs) for (const composed of [false, true]) {
     const c = {};
