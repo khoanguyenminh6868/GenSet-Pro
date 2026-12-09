@@ -8,7 +8,7 @@ Describe 'GenBid-Bot.ps1: hàm' {
         $global:BotTD = $TestDrive
         $global:Now0 = [datetime]'2026-11-13 10:00:00'; $global:T0 = $global:Now0
         Import-BotFunctions 'GenBid-Bot.ps1' @('Log', 'Stamp', 'Read-Json', 'Get-ApiBudget', 'Add-ApiSpend', 'Set-ClaudeAuth', 'Clear-ClaudeAuth', 'Test-ClaudeLogin',
-            'Get-Pending', 'Get-Requests', 'Key-Of', 'Test-WorkerRunning', 'Wait-Worker', 'Read-Pause')
+            'Get-Pending', 'Get-Requests', 'Key-Of', 'Test-WorkerRunning', 'Stop-Tree', 'Wait-Worker', 'Read-Pause')
         # Biến mà script gốc đặt ở phạm vi script.
         function global:New-Root {
             $r = New-BotTemp ('bot-' + [guid]::NewGuid().ToString('N'))

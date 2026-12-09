@@ -3832,7 +3832,15 @@ function supModelsLater() {
   }));
 }
 // The model tables of a supplier (crawl-specs.mjs), each line as it is on the supplier's page, with its source [n].
-const supCells = (line) => String(line).split("|").map((c) => c.trim()).slice(1);
+// Dòng bắt đầu bằng "|" bỏ ô rỗng đầu và ô rỗng cuối (dấu "|" đóng dòng); dòng khác (tờ dọc "Nhãn: giá trị", bảng dán thiếu "|"
+// đầu) giữ mọi ô, không mất ô đầu (R327).
+const supCells = (line) => {
+  const s = String(line).trim(), c = s.split("|").map((x) => x.trim());
+  if (!s.startsWith("|")) return c;
+  c.shift();
+  if (c.length > 1 && !c[c.length - 1]) c.pop();
+  return c;
+};
 function supSpecHtml(s) {
   const t = s.specTables || [];
   if (!t.length) return "";
@@ -5862,7 +5870,7 @@ document.addEventListener("change", (e) => {
   if (e.target.dataset?.qfiles && state.open) { const list = [...e.target.files]; e.target.value = ""; addQuoteFiles(state.open, e.target.dataset.qfiles, list); }
   if (e.target.id === "dNote" && state.open) {
     const key = state.open, t = findTender(key), prev = state.tracked[key] || {};
-    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
+    if ((prev.note || "") !== e.target.value) saveTracked(key, { ...prev, stage: prev.stage || histStage(key) || "new", note: e.target.value, tender: prev.tender || stripTender(t), updatedAt: new Date().toISOString() }, { revert: false });
   }
 });
 // Dropping files on a project's upload box.
