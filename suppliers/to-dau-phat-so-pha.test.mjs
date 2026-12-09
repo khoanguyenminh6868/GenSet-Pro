@@ -5,7 +5,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { altColumns, altNeedOf, configPhaseOf, contKva, candidates, hintsOf, modelFacts, phaseFits, sectionPhaseOf, SECTION_PHASE_KEYS, sheetPhaseOf, sourcePhases, sourceRatings, SOURCE_PHASE_SKIP } from "./config-bot.mjs";
+import { altColumns, altFit, altNeedOf, candidates, hintsOf, modelFacts, phaseFits, sectionPhaseOf, SECTION_PHASE_KEYS, sheetPhaseOf, sourcePhases, sourceRatings, SOURCE_PHASE_SKIP } from "./config-bot.mjs";
+// Hàm thêm ở soát #1387 lần 3 lấy qua namespace: tệp vẫn nạp được trên đầu cũ (6aae4c87) để test L1 / L2 đỏ theo hành vi.
+import * as CB from "./config-bot.mjs";
 
 const C = globalThis.GenbidCatalog;
 const real = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
@@ -95,12 +97,44 @@ test("tờ dải ghi cả hai số pha (leroy-somer-fuzhou 1015 TAL 040): THD / 
   assert.ok(all.filter((f) => f.key === "vreg").every((f) => f.phase === 3) && all.some((f) => f.key === "vreg"));
   assert.ok(!all.some((f) => f.key === "vreg" && f.line === "| Voltage regulation (*) | ± 1 %"));
   // Đề mục không ghi pha (1004 TAL-A46, 1010, 1018; kwise 1002): THD / vreg vẫn chỉ cho tổ máy 3 pha (L2a).
-  assert.equal(configPhaseOf("leroy-somer-fuzhou", 1004, "vreg", "| Voltage regulation (*) | ± 0.8 % | ± 0.5"), 3);
-  assert.equal(configPhaseOf("kwise-generator", 1002, "thd", "| THD | 2.5%"), 3);
-  assert.equal(configPhaseOf("leroy-somer-fuzhou", 1015, "vreg", "| Voltage regulation (*) | ± 1 %"), "drop");
-  assert.equal(configPhaseOf("leroy-somer-fuzhou", 1004, "insul", "| Insulation class | H"), null);   // đặc tính khung: mọi tổ máy
   const rtl = sourceRatings([real("leroy-somer-fuzhou")]);
   assert.ok([...rtl.attr.values()].flat().filter((a) => a.supplierId === "leroy-somer-fuzhou" && a.key === "vreg").every((a) => a.phase === 3));
+  assert.equal(typeof CB.configPhaseOf, "function");
+  assert.equal(CB.configPhaseOf("leroy-somer-fuzhou", 1004, "vreg", "| Voltage regulation (*) | ± 0.8 % | ± 0.5"), 3);
+  assert.equal(CB.configPhaseOf("kwise-generator", 1002, "thd", "| THD | 2.5%"), 3);
+  assert.equal(CB.configPhaseOf("leroy-somer-fuzhou", 1015, "vreg", "| Voltage regulation (*) | ± 1 %"), "drop");
+  assert.equal(CB.configPhaseOf("leroy-somer-fuzhou", 1004, "insul", "| Insulation class | H"), null);   // đặc tính khung: mọi tổ máy
+});
+
+// Soát #1387 lần 3 L2a: tờ ghi cả hai số pha mà đề mục không ghi pha — leroy-somer-fuzhou 1004 (TAL-A46), 1010 (LSA 46.3),
+// 1018 (TAL 046, "| Phase | 3 ph. | 1 ph. …") và kwise-generator 1002 ("| Phase | 3-Phases | 3-Phases | 1-Phase"): 30 fact THD / vreg
+// và 18 thuộc tính vreg lsSheetAttrs từng mang phase null (= dùng cho MỌI tổ máy, kể cả một pha). Khoa chốt 09/12: chỉ tổ máy 3 pha.
+test("tờ ghi cả hai số pha, đề mục không ghi pha (LS 1004 / 1010 / 1018, kwise 1002): THD / vreg chỉ cho tổ máy 3 pha", () => {
+  const dir = new URL("./cn/", import.meta.url);
+  const ids = fs.readdirSync(dir).filter((f) => f.endsWith(".json") && (/TAL\s?-?A?\s?0?46|LSA\s?46\.3|KAL\s?184/i.test(fs.readFileSync(new URL(f, dir), "utf8")) || ["kwise-generator.json", "leroy-somer-fuzhou.json"].includes(f))).map((f) => f.slice(0, -5));
+  const list = ids.map(real), facts = modelFacts(C.build(list), list);
+  const mine = (f) => (f.supplierId === "leroy-somer-fuzhou" && [1004, 1010, 1018].includes(f.n)) || (f.supplierId === "kwise-generator" && f.n === 1002);
+  const fx = [...facts].filter(([k]) => k.startsWith("alternator:")).flatMap(([, v]) => v).filter((f) => mine(f) && ["thd", "vreg"].includes(f.key));
+  assert.equal(fx.length, 30, "30 fact THD / vreg của bốn tờ");
+  assert.deepEqual(fx.filter((f) => f.phase !== 3).map((f) => `${f.supplierId} ${f.n} ${f.key} ${f.line}`), []);
+  assert.ok(fx.every((f) => !phaseFits(f, 1) && phaseFits(f, 3)), "không dùng cho tổ máy một pha");
+  const at = [...sourceRatings([real("leroy-somer-fuzhou")]).attr.values()].flat().filter((a) => mine(a) && a.key === "vreg");
+  assert.equal(at.length, 18, "18 thuộc tính vreg lsSheetAttrs");
+  assert.ok(at.every((a) => a.phase === 3));
+});
+
+// Soát #1387 lần 3 L1: altFit / makerAltFix / makerAlts (contKva) từng lấy CỘT BA PHA cho gói một pha — yêu cầu 1 pha 12 kVA,
+// 50 Hz, cấp H: TALA40C cột 1 ph. liên tục 7 kVA mà altFit trả "ok", 13 kVA (cột 3 pha); TAL040D 10,5 → "ok" 15; TAL042C 19 → 32.
+test("altFit: gói MỘT pha so cột \"1 ph.\" của tờ hãng (TALA40C 7 kVA < 12 kVA → below), gói ba pha vẫn cột ba pha", () => {
+  const rt = sourceRatings([real("leroy-somer-fuzhou")]);
+  const need1 = altNeedOf([], { cap: { value: 12, unit: "kVA" }, hsmtText: "Chương V. Yêu cầu kỹ thuật\nMáy phát điện 12 kVA, 1 pha, 230 V, 50 Hz" });
+  const need3 = altNeedOf([], { cap: { value: 12, unit: "kVA" }, hsmtText: "Chương V. Yêu cầu kỹ thuật\nMáy phát điện 12 kVA, 3 pha, 400 V, 50 Hz" });
+  const one = Object.fromEntries(["TALA40C", "TAL040D", "TAL042C"].map((m) => [m, altFit(rt, need1, m)]));
+  assert.deepEqual(Object.fromEntries(Object.entries(one).map(([m, f]) => [m, [f.state, f.max]])), { TALA40C: ["below", 7], TAL040D: ["below", 10.5], TAL042C: ["ok", 19] });
+  assert.ok(Object.values(one).every((f) => /1 pha/.test(f.col.label)));
+  const three = altFit(rt, need3, "TALA40C");
+  assert.deepEqual([three.state, three.max], ["ok", 13]);
+  assert.match(three.col.label, /3 pha/);
 });
 
 test("altColumns: tổ máy MỘT pha lấy cột \"1 ph.\" của tờ, tổ máy ba pha lấy cột ba pha", () => {
@@ -115,7 +149,7 @@ test("altColumns: tổ máy MỘT pha lấy cột \"1 ph.\" của tờ, tổ má
   const need3 = altNeedOf([], { cap: { value: 10, unit: "kVA" }, hsmtText: "Chương V. Yêu cầu kỹ thuật\nMáy phát điện 10 kVA, 3 pha, 400 V, 50 Hz" });
   assert.equal(need1.phase, 1);
   assert.equal(need3.phase, 3);
-  const c1 = contKva(l, need1), c3 = contKva(l, need3);
+  const c1 = CB.contKva(l, need1), c3 = CB.contKva(l, need3);
   assert.ok(c1 && c3, key);
   assert.ok(c1.max < c3.max && /1 pha/.test(c1.label) && /3 pha/.test(c3.label), `${key}: ${c1.label} ${c1.max} / ${c3.label} ${c3.max}`);
 });
