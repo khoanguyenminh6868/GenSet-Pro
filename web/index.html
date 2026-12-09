@@ -992,7 +992,9 @@ function capacityOf(t) {
   const kc = analysisOf(t._key)?.result?.keyInfo?.generatorCapacity;
   if (kc && capFromText(kc)) return { text: kc, n: capFromText(kc).n, src: "phân tích" };
   // The page's own scan of the HSMT text comes after the analysis, which reads the requirement in context (IB2600612866).
-  if (capScan.found[t._key]) return { ...capScan.found[t._key], src: "đọc từ tệp HSMT" };
+  // R317: chỉ dùng kết quả đọc từ đúng bản HSMT đang có (tệp đổi thì đọc lại).
+  const sc = capScan.found[t._key];
+  if (sc && sc.ver === capVer(t._key)) { const { ver: _v, ...c } = sc; return { ...c, src: "đọc từ tệp HSMT" }; }
   // Past tenders: the powers the bot read from the HSMT (bidhist config).
   const hc = state.bidhist?.[t._key]?.config?.kvas;
   if (hc?.length) { const text = hc.slice(0, 4).map((p) => p.v.toLocaleString("vi-VN") + " " + p.u).join(", "), c = capFromText(text); if (c) return { text, n: c.n, src: "HSMT" }; }
@@ -1326,7 +1328,9 @@ async function loadAttachedText(key, opts) {
   const parts = [];
   for (let i = 0; i < d.textChunks; i++) {
     const snap = await state.db.doc(`hsmttext/${key}_${i}`).get(opts);
-    if (snap.exists) parts.push(snap.data().text || "");
+    // R316: thiếu một đoạn thì không ghép phần còn lại như bản đủ (đọc sai yêu cầu, lưu đè bản ngắn hơn).
+    if (!snap.exists) throw new Error(`thiếu đoạn chữ ${i + 1}/${d.textChunks} của hồ sơ, thử lại sau`);
+    parts.push(snap.data().text || "");
   }
   return parts.join("");
 }
@@ -1610,7 +1614,9 @@ const capScan = { done: new Set(), pending: new Set(), found: {}, running: false
 const capSeen = local.get("capScan2", null) || Object.fromEntries(Object.entries(local.get("capScan", {})).filter(([, v]) => v && !v[1]));
 local.set("capScan2", capSeen);
 try { localStorage.removeItem("genbid:capScan"); } catch {}
-for (const [k, [, c]] of Object.entries(capSeen)) if (c) capScan.found[k] = c;
+// Bản HSMT mà một lần đọc dựa vào (R317): kết quả mang `ver`, capacityOf chỉ dùng khi còn đúng bản đó.
+const capVer = (k) => state.hsmt?.[k]?.updatedAt || "";
+for (const [k, [ver, c]] of Object.entries(capSeen)) if (c) capScan.found[k] = { ...c, ver: ver || "" };
 function capFromDocsText(all) {
   all = noTolerance(all);
   const counts = new Map();
@@ -1626,15 +1632,20 @@ function capFromDocsText(all) {
 async function scanCapacities() {
   if (capScan.running || !state.db || !state.loaded.hsmt) return;
   // Only tenders whose power is nowhere else (name, HSMT, analysis, past-tender config): each one reads the whole HSMT text.
-  const todo = allTenders().filter((t) => !capScan.done.has(t._key) && state.hsmt[t._key]?.textChunks && !capacityOf(t)
-    && capSeen[t._key]?.[0] !== (state.hsmt[t._key].updatedAt || ""));
+  const todo = allTenders().filter((t) => !capScan.done.has(t._key + "|" + capVer(t._key)) && state.hsmt[t._key]?.textChunks && !capacityOf(t)
+    && capSeen[t._key]?.[0] !== capVer(t._key));
   if (!todo.length) return;
   capScan.running = true;
   todo.forEach((t) => capScan.pending.add(t._key));
   renderGrid();
   for (const t of todo) {
-    try { const c = capFromDocsText(await loadAttachedText(t._key, { quiet: true })); if (c) capScan.found[t._key] = c; capSeen[t._key] = [state.hsmt[t._key]?.updatedAt || "", c || null]; local.set("capScan2", capSeen); } catch {}
-    capScan.done.add(t._key); capScan.pending.delete(t._key);
+    const ver = capVer(t._key);
+    try {
+      const c = capFromDocsText(await loadAttachedText(t._key, { quiet: true }));
+      if (c) capScan.found[t._key] = { ...c, ver }; else delete capScan.found[t._key];
+      capSeen[t._key] = [ver, c || null]; local.set("capScan2", capSeen);
+    } catch {}
+    capScan.done.add(t._key + "|" + ver); capScan.pending.delete(t._key);
   }
   capScan.running = false;
   renderGrid();
