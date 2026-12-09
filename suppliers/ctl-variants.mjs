@@ -66,13 +66,20 @@ const keysIn = (cell) => mentionsOf(cell).flatMap((m) => m.keys);
 // `features` [{ id, re }]: the functions read in the first cell of a ●/— row (b).
 export function variantRestrict(t, models = [], features = []) {
   const CAT = cat(), rows = t.rows || [], restrict = new Map(), block = new Set(), spans = [];
+  // `said` (a) only: fid → the models the sentence itself names as WITHOUT ("HGM6110N/6120N without"). A variant the sentence does not
+  // name (HGM6110CAN) is not said to lack it (soát #1457 lần 2): ctl-module denies only these; `restrict` keeps the old meaning for fields.
+  const said = new Map(), other = new Map();
   const own = (k) => models.filter((m) => names(k, m));
   for (const r of rows) {
     const m = NFKC(r).match(/^(?:NOTE\s*\d*\s*:\s*)?(.+?)\s+has\s+(RS-?485|RS-?232|CAN|ETHERNET|USB|GSM)\s+port\s*,\s*(.+?)\s+without\.?$/i);
     if (!m) continue;
-    const have = keysIn(m[1]).flatMap(own);
-    for (const fid of PORT_FIDS[m[2].replace("-", "").toUpperCase()]) restrict.set(fid, new Set([...(restrict.get(fid) || []), ...have]));
+    const have = keysIn(m[1]).flatMap(own), lack = keysIn(m[3]).flatMap(own).filter((x) => !have.includes(x));
+    for (const fid of PORT_FIDS[m[2].replace("-", "").toUpperCase()]) {
+      restrict.set(fid, new Set([...(restrict.get(fid) || []), ...have]));
+      said.set(fid, new Set([...(said.get(fid) || []), ...lack]));
+    }
   }
+  const put = (fid, have) => { restrict.set(fid, new Set([...(restrict.get(fid) || []), ...have])); other.set(fid, new Set([...(other.get(fid) || []), ...have])); };
   if (/MPU\s*\(CAN\)/i.test(t.title || "")) for (const fid of PORT_FIDS.CAN) block.add(fid);
   // (d) "(controller with CAN Bus port only)" (SmartGen HGM7200, PR G phần 2 theo yêu cầu Khoa 25/11/2026): chức năng của cổng
   //     đó chỉ của biến thể mà tên model mang đúng tên cổng ở đuôi (HGM7210CAN / HGM7220CAN); biến thể khác không nhận. Chỉ áp
@@ -83,7 +90,7 @@ export function variantRestrict(t, models = [], features = []) {
     const tok = m[1].replace(/[\s-]/g, "").toUpperCase().replace("CANBUS", "CAN");
     const have = models.filter((x) => x.endsWith(tok));
     if (!have.length || have.length === models.length) continue;
-    for (const fid of PORT_FIDS[tok]) restrict.set(fid, new Set([...(restrict.get(fid) || []), ...have]));
+    for (const fid of PORT_FIDS[tok]) put(fid, have);
     // The sentence the clause closes ("♦ Equipped with CANBUS port … port (controller with CAN Bus port only);", soát điều phối
     // 25/11/2026 M): the variants it names take these fields from that sentence only, read as one line (src.row … rowEnd), not
     // from scraps of pin tables ("ECU stop;", "| CAN(H) | 1").
@@ -117,7 +124,7 @@ export function variantRestrict(t, models = [], features = []) {
     if (!h?.codes || !h.codes.some((k) => own(k).length)) return;
     if (marks.length === h.codes.length && marks.every((x) => POS.test(x)) && models.every((m) => h.codes.some((k) => names(k, m)))) return;
     const yes = marks.length === h.codes.length ? h.codes.filter((k, c) => POS.test(marks[c])).flatMap(own) : [];
-    for (const f of hit) restrict.set(f.id, new Set([...(restrict.get(f.id) || []), ...yes]));
+    for (const f of hit) put(f.id, yes);
   });
-  return { restrict, block, spans, header };
+  return { restrict, block, spans, header, said, other };
 }
