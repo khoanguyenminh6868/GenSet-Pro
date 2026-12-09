@@ -13,17 +13,17 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (09/12/2026 04:05Z = 11:05 VN)
 
-- main = ec1bcf48 (máy đã update-bot). 04:50Z merge #1412, #1423 (A), #1410, #1413 (C); 04:00Z #1408, #1416, #1419, #1389, #1417, #1415. Trước đó 09/12: #1384–#1407, #1414, #1420, #1429.
+- main có thêm #1421, #1422, #1424 (E), #1425, #1432 (A) lúc 04:50Z (chưa update-bot). Trước: ec1bcf48. 04:50Z merge #1412, #1423 (A), #1410, #1413 (C); 04:00Z #1408, #1416, #1419, #1389, #1417, #1415. Trước đó 09/12: #1384–#1407, #1414, #1420, #1429.
 - Hạn mức tuần Claude "allowed_warning" (reset ~16/12): giao việc tiết kiệm.
 - Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT (gợi ý PR 1–4 + 3b đã merge; PR 3c = #1409 mở). Sau 3c: chạy thử 2–3 gói trên máy với cờ bật.
 - Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 
 PR mở:
-- Codex A: #1425, #1432 soát `session_011tAj4NLxMwN3u1DsEC6NHr` → trang-thai/soat-nhom-a.md. Nên sửa #1412 ("Đã lưu" gói A ở gói B) + #1408 N1: PR nhỏ sau.
-- #1387 S1L2-R1 KHÔNG ĐẠT lần 2 (L2: 29 / 565 nguồn ghi số pha ra null — himoinsa ×26, aosif, sanq-power): đã trả `session_011tAj4NFPW5dVVMnGJzws3L` sửa + đo + gộp main.
+- Codex A: #1425, #1432 ĐÃ MERGE; phiên soát chờ PR A mới `session_011tAj4NLxMwN3u1DsEC6NHr` → trang-thai/soat-nhom-a.md. Nên sửa #1412 ("Đã lưu" gói A ở gói B) + #1408 N1: PR nhỏ sau.
+- #1387 (6aae4c87, đã sửa L2 + luật hai số pha) + #1418 brochure: soát `session_011tAj4QDrY8AMcLhFnrStdd` → trang-thai/soat-1418-1387.md. Cũ: KHÔNG ĐẠT lần 2 (L2: 29 / 565 nguồn ghi số pha ra null — himoinsa ×26, aosif, sanq-power): đã trả `session_011tAj4NFPW5dVVMnGJzws3L` sửa + đo + gộp main.
 - #1409 ĐÃ ĐÓNG, thay bằng #1430 Gợi ý PR 3d (d99831bc; luật Khoa: ghép BẤT CỨ đầu phát nào đạt HSMT, agent chấm ở prep; 11 / 17 cấu hình 3c có ứng viên; agent chấm đạt CHƯA đo → chạy thử trên máy sau merge). Soát `session_011tAj4PoKfBkbbQ5kBCMESv` → trang-thai/soat-1430.md. Tác giả `session_011tAj4RYPmoYFEUZ8oUjYqm` chờ. 3d merge → giao Codex nhóm D.
 - Codex C: #1411 KHÔNG ĐẠT (CI bot đỏ sau gộp main, test giả thiếu items) → phiên C `session_011tAj4SBFaQvzotPEwcfjii` sửa. Còn lại nhóm C đã merge.
-- Codex E #1421, #1422, #1424, #1426, #1427, #1428, #1431 (R217), #1433: soát `session_011tAj4RyjnEdqa6cyNaRMKL` → trang-thai/soat-1417.md.
+- Codex E: #1421, #1422, #1424 ĐÃ MERGE; #1426 sửa trước merge (phủ định dấu phẩy); #1427, #1428, #1431 (R217), #1433 đang soát `session_011tAj4RyjnEdqa6cyNaRMKL` → trang-thai/soat-1417.md.
 
 Phiên đang chạy khác:
 - Brochure nhiều model trên MÁY `session_011tAj4RUXMuUiaWTVL2fMCf`: test / verify xong (339 động cơ có công suất từ brochure), đang đo top 30 + mở PR.
