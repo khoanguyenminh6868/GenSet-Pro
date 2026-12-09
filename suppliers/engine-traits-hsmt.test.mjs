@@ -121,6 +121,11 @@ test("R158: a term the HSMT refuses neither filters nor adds a bonus (tự viế
   assert.equal(filterOf(`${eng}Hòa trộn không khí kiểu E-TVCS`).engineMake, "Kubota");
   assert.equal(filterOf(`${eng}Buồng đốt E-TVCS (không chấp nhận loại phun gián tiếp)`).engineMake, "Kubota");
   assert.equal(filterOf(`${eng}Không dùng bộ chế hòa khí. Buồng đốt E-TVCS`).engineMake, "Kubota");
+  // Soát #1426: a "not" / "không" of another clause (before a comma) must not cancel the filter.
+  for (const l of ["Power not less than 20 kW, combustion system E-TVCS", "Engine shall not exceed 1500 rpm, E-TVCS combustion", "Không sử dụng bộ chế hòa khí, buồng đốt E-TVCS",
+    "Không dùng nhiên liệu xăng, buồng đốt E-TVCS", "Without turbo, E-TVCS combustion chamber"]) assert.equal(filterOf(eng + l).engineMake, "Kubota", l);
+  assert.deepEqual(filterOf("Bộ điều khiển: Display not less than 4 inch, AmpSentry protection").controllers.length > 0, true);
+  assert.equal(filterOf(`${eng}Engine shall not use E-TVCS combustion`).engineMake, null);
 });
 
 test("acronyms are matched case-sensitively, words with letters around them are not hits (tự viết)", () => {

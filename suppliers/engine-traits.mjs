@@ -90,8 +90,10 @@ function partAt(L, parts, i) {
 const EQUIV = /t[ưu][ơo]ng\s*đ[ưu][ơo]ng|equivalent|ho[ặa]c\s*t[ốo]t\s*h[ơo]n/i;
 // "Không sử dụng buồng đốt E-TVCS": the HSMT refuses the term (R158). Only a refusing verb before the term in its own
 // clause counts: "không khí" is air, and a "(không chấp nhận …)" after the term is about something else.
-const NEGATED = /(?<![\p{L}])(?:kh[ôo]ng\s+(?:đ[ưu][ợo]c\s+)?(?:s[ửu]\s*d[ụu]ng|d[ùu]ng|ch[ấa]p\s*nh[ậa]n|l[ắa]p|trang\s*b[ịi]|[áa]p\s*d[ụu]ng|ph[ảa]i(?:\s+l[àa])?(?=\s+(?:lo[ạa]i|ki[ểe]u|bu[ồo]ng|h[ệe]\s*th[ốo]ng|c[ôo]ng\s*ngh[ệe]))))(?![\p{L}])|\b(?:not|without)\b/iu;
-const negatedAt = (line, at) => NEGATED.test(line.slice(0, at).split(/[.;:()]/).pop());
+const NEGATED = /(?<![\p{L}])(?:kh[ôo]ng\s+(?:đ[ưu][ợo]c\s+)?(?:s[ửu]\s*d[ụu]ng|d[ùu]ng|ch[ấa]p\s*nh[ậa]n|l[ắa]p|trang\s*b[ịi]|[áa]p\s*d[ụu]ng|ph[ảa]i(?:\s+l[àa])?(?=\s+(?:lo[ạa]i|ki[ểe]u|bu[ồo]ng|h[ệe]\s*th[ốo]ng|c[ôo]ng\s*ngh[ệe]))))(?![\p{L}])|\b(?:not\s+(?:be\s+)?(?:use[ds]?|using|accept(?:ed|able)?|allow(?:ed)?|permit(?:ted)?)|without)\b/iu;
+// The clause ends at . ; : ( ) and at a comma too ("not less than 20 kW, … E-TVCS": the "not" is about the 20 kW), and the
+// refusal has to stand within a few words before the term (soát #1426: "Without turbo, E-TVCS" must still filter).
+const negatedAt = (line, at) => NEGATED.test(line.slice(0, at).split(/[.;:,()]/).pop().split(/\s+/).filter(Boolean).slice(-6).join(" "));
 
 // Every hit of a term of the two groups in an HSMT text: { make, makeName, term, word, line (as written), lineNo,
 // at: the part the line is about, group: "engine" | "controller", equivalent }.
