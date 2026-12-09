@@ -32,6 +32,7 @@ import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
 import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
+import { brochureRatings } from "./brochure-ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
 import * as FC from "./firecrawl.mjs";
@@ -1064,8 +1065,11 @@ export function makerConstCells(rows = []) {
     const c = CAT.cellsOf(line);
     if (c.length !== 2) continue;
     const v = undoubled(c[1]);
-    if (/^bore$/i.test(c[0])) { const x = sheetMm(v); put("boreOnly", { label: c[0], value: x, line }); continue; }
-    if (/^stroke$/i.test(c[0])) { const x = sheetMm(v); put("strokeOnly", { label: c[0], value: x, line }); continue; }
+    // Nhãn ghi đơn vị ("| Bore mm | 159", "| Stroke mm | 190" của tờ Cummins QSK60-G6, brochure-nhieu-model 09/12/2026): số trơ
+    // trong ô là mm vì chính nhãn ghi mm; ô ghi đơn vị khác thì sheetMm vẫn từ chối.
+    const lab = String(c[0]).trim().match(/^(bore|stroke)(\s*\(?mm\)?)?$/i), mm = lab?.[2] && /^\d+(?:\.\d+)?$/.test(v) ? v : null;
+    if (lab && /^bore$/i.test(lab[1])) { put("boreOnly", { label: c[0], value: mm || sheetMm(v), line }); continue; }
+    if (lab && /^stroke$/i.test(lab[1])) { put("strokeOnly", { label: c[0], value: mm || sheetMm(v), line }); continue; }
     const key = CAT.specKey(c[0]), read = MAKER_CONST[key];
     if (read) put(key, { label: c[0], value: read(v), line });
   }
@@ -1146,7 +1150,7 @@ export function modelFacts(cat, suppliers = []) {
         if (!key || CAT.SPEC[key]?.scope !== kind || ROW_ONLY.has(key)) continue;
         // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
         // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
-        if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
+        if (key === "bore" && /^(?:bore|stroke)(?:\s*\(?mm\)?)?$/i.test(String(c[0]).trim())) continue;
         // dung tích "9.3 (567.5)" dưới nhãn "litres (in3)": chỉ khi dòng có đúng một ô giá trị (tờ nhiều cột model thì không biết cột).
         const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v)) || (key === "disp" && c.length === 2 && CAT.dispTwo(c[0], c[1]) ? c[1] : undefined);
         if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
@@ -5316,7 +5320,9 @@ export function kwmOf(row, engFacts = []) {
     if (!f.rpm || hzOfRpm(f.rpm) === freq) return { rating, min: f.kW, max: f.kW, rpm: f.rpm, freq, gross: /gross/i.test(f.label), src: { from: "row", label: ep.label, value: ep.value, line: ep.line } };
   }
   for (const rating of ["prime", "standby"]) {
-    const list = (engFacts || []).filter((f) => f.key === RATED_KEY[rating] && f.kW > 0 && f.rpm && hzOfRpm(f.rpm) === freq);
+    // A brochure figure under a "50Hz" / "60Hz" column with no speed printed (HD Hyundai DX leaflet) carries `hz` only: the
+    // frequency is the sheet's own word, not worked out from a speed.
+    const list = (engFacts || []).filter((f) => f.key === RATED_KEY[rating] && f.kW > 0 && (f.rpm ? hzOfRpm(f.rpm) === freq : f.hz === freq));
     if (!list.length) continue;
     const v = list.map((f) => f.kW), lo = Math.min(...v), hi = Math.max(...v);
     if (!near(lo, hi)) return { conflict: [...new Set(v)] };
@@ -5419,6 +5425,17 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       const file = path.join(dir, String(s.id), `${src.n}.md`);
       if (!fs.existsSync(file)) continue;
       const text = fs.readFileSync(file, "utf8");
+      // Brochure / rating card nhiều model của chính hãng (nguồn 7001–7999, `maker-datasheets.mjs --brochure`, brochure-nhieu-model
+      // 09/12/2026): CHỈ đọc bằng `brochureRatings` (mỗi hàng một model, số gắn cột theo tiêu đề của chính bảng), không qua các
+      // bộ đọc tờ một model bên dưới (chúng lấy model đầu tiên của tờ). Chỉ NCC hãng động cơ (role engine_maker) cho cờ `maker`.
+      if (src.n >= 7001 && src.n <= 7999) {
+        // Một hàng = một mã: KHÔNG tách theo "/" (keysOfModel) — "/" của brochure chỉ là đuôi Baudouin "/5", "/6^", tách ra khoá rác "6^".
+        for (const r of brochureRatings(text, { isModel: CAT.isCode }).ratings) for (const k of [CAT.keyOf(r.model)]) add(eng, k, {
+          key: RATED_KEY[r.rating], kW: r.kW, rpm: r.rpm, hz: r.hz, maker: s.role === "engine_maker", brochure: true,
+          label: `${r.gross === true ? "Gross" : r.gross === false ? "Net" : ""} engine output ${r.col} kWm (${r.rpm ? `${r.rpm} rpm, ` : ""}${r.hz} Hz)`.trim(),
+          value: `${r.kW}`, line: r.line, lines: r.lines, supplierId: s.id, n: src.n });
+        continue;
+      }
       // Cổng chữ: mẫu Stamford / Leroy-Somer / Cummins, và tờ dạng A / B của `sheetRatings` (Kwise "Duty type/Temperature",
       // Shangyan "Rated capacity(KVA)", Linz "Rated Power in Class", Firstall "Rated power at Class").
       if (!/RATINGS|TEMPERATURE RISE|^Ratings (50|60) Hz|rpm \((50|60) Hz Ratings\)|Duty\s*type\/Temperature|Rated capacity\s*\(KVA\)|Rated Power in Class|Rated power at Class/im.test(text)) continue;

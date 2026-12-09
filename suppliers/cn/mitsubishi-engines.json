@@ -107,6 +107,16 @@
         "S6R2-PTA"
       ],
       "file": "sources/mitsubishi-engines/1007.md"
+    },
+    {
+      "n": 7001,
+      "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20-%20Power%20Generation%20Engines.pdf",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "S4L2-T61SD            17.7                      18.8           -            -     1500    50"
+      ],
+      "file": "sources/mitsubishi-engines/7001.md"
     }
   ],
   "confidence": "medium",

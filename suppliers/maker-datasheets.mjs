@@ -12,6 +12,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pdfText } from "./crawl-datasheets.mjs";
+import { brochureRatings } from "./brochure-ratings.mjs";
 import { htmlToText, tablesOf } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -108,22 +109,60 @@ function pdfTextOf(file) {
     : run(["-f", p.n, "-l", p.n]))).join("\n");
 }
 
-async function pdfOf(url) {
-  const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
-  if (!r.ok) throw new Error("HTTP " + r.status);
-  const buf = Buffer.from(await r.arrayBuffer());
+async function pdfOf(url, file = null) {
+  let buf, final = url;
+  if (file && file !== "-") buf = fs.readFileSync(file);
+  else {
+    const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    buf = Buffer.from(await r.arrayBuffer()); final = r.url || url;
+  }
   if (buf.subarray(0, 5).toString("latin1") !== "%PDF-") throw new Error("not a PDF");
   const tmp = path.join(os.tmpdir(), `mds-${process.pid}-${Math.random().toString(36).slice(2)}.pdf`);
   fs.writeFileSync(tmp, buf);
-  try { return { url: r.url || url, text: pdfText(pdfTextOf(tmp)) }; }
+  // raw: the plain `pdftotext -table` text (spacing kept), what a brochure is read from and saved as.
+  try { const raw = execFileSync("pdftotext", ["-table", "-enc", "UTF-8", tmp, "-"], { maxBuffer: 64 << 20, timeout: 60000 }).toString("utf8"); return { url: final, raw, text: file ? null : pdfText(pdfTextOf(tmp)) }; }
   finally { fs.rmSync(tmp, { force: true }); }
+}
+
+// Brochure / rating card of MANY models (brochure-nhieu-model, 09/12/2026):
+//   node suppliers/maker-datasheets.mjs <id> --brochure <pdf url> <local pdf | -> [<url> <file> ...]
+// The plain `pdftotext -table` text is saved WORD FOR WORD (spacing kept, not `pdfText`) as sources/<id>/<n>.md, n from 7001
+// (merge-specs keeps sources n ≥ 2000, so a later merge does not drop it), and the source is added to cn/<id>.json with the
+// first row the reader takes as its quote. No specTables: `sourceRatings` (config-bot) reads the engine outputs of each row
+// with `brochureRatings` from that file; the single-model readers never see it. A file the reader takes no row from is not saved.
+export async function saveBrochures(id, pairs, { root = ROOT, today = new Date().toISOString().slice(0, 10), isModel = C.isCode } = {}) {
+  const recFile = path.join(root, "cn", `${id}.json`), rec = JSON.parse(fs.readFileSync(recFile, "utf8")), dir = path.join(root, "sources", id);
+  fs.mkdirSync(dir, { recursive: true });
+  const out = [];
+  for (const [url, file] of pairs) {
+    if ((rec.sources || []).some((s) => s.url === url)) { out.push({ url, skip: "đã có" }); continue; }
+    let d; try { d = await pdfOf(url, file); } catch (e) { out.push({ url, skip: e.message }); continue; }
+    const { ratings, dropped } = brochureRatings(d.raw, { isModel });
+    if (!ratings.length) { out.push({ url, skip: `0 hàng đọc được (${dropped.length} hàng bỏ)` }); continue; }
+    const n = Math.max(7000, ...(rec.sources || []).map((s) => s.n).filter((x) => x >= 7001 && x <= 7999)) + 1;
+    const rel = `sources/${id}/${n}.md`;
+    // A PDF downloaded earlier: accessed on the day the file was saved (UTC), not today.
+    const accessed = file && file !== "-" ? fs.statSync(file).mtime.toISOString().slice(0, 10) : today;
+    fs.writeFileSync(path.join(root, rel), `URL: ${url}\nAccessed: ${accessed}\n\n${d.raw.replace(/\r\n/g, "\n")}\n`, "utf8");
+    (rec.sources ||= []).push({ n, url, accessedAt: accessed, tier: "A", quote: [ratings[0].line], file: rel });
+    out.push({ url, n, models: new Set(ratings.map((r) => r.model)).size, ratings: ratings.length, dropped: dropped.length });
+  }
+  fs.writeFileSync(recFile, JSON.stringify(rec, null, 2) + "\n", "utf8");
+  return out;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [id, ...urls] = process.argv.slice(2);
   // HTML pages: maker-datasheets.mjs <id> --html <page url> <saved .html file, or - to fetch> [<url> <file|-> ...]
   const html = urls[0] === "--html";
-  if (!id || !urls.length || (html && (urls.length < 3 || urls.length % 2 === 0)) || !fs.existsSync(path.join(ROOT, "cn", `${id}.json`))) { console.error("usage: maker-datasheets.mjs <id> <pdf url> ...\n       maker-datasheets.mjs <id> --html <page url> <file|-> ..."); process.exit(2); }
+  if (!id || !urls.length || (html && (urls.length < 3 || urls.length % 2 === 0)) || !fs.existsSync(path.join(ROOT, "cn", `${id}.json`))) { console.error("usage: maker-datasheets.mjs <id> <pdf url> ...\n       maker-datasheets.mjs <id> --html <page url> <file|-> ...\n       maker-datasheets.mjs <id> --brochure <pdf url> <file|-> ..."); process.exit(2); }
+  if (urls[0] === "--brochure") {
+    const rest = urls.slice(1), pairs = [];
+    for (let i = 0; i + 1 < rest.length; i += 2) pairs.push([rest[i], rest[i + 1]]);
+    for (const o of await saveBrochures(id, pairs)) console.log(o.skip ? `x ${o.url} ${o.skip}` : `+ ${o.n} ${o.url} ${o.models} model, ${o.ratings} số, bỏ ${o.dropped} hàng`);
+    process.exit(0);
+  }
   const isCtl = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8")).role === "controller_maker";
   const dir = path.join(ROOT, "sources", id), out = path.join(ROOT, "datasheets", `${id}.json`);
   fs.mkdirSync(dir, { recursive: true });
@@ -144,6 +183,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   for (const url of html ? [] : urls) {
     if (found.some((t) => t.url === url)) { console.log("đã có", url); continue; }
     let d; try { d = await pdfOf(url); } catch (e) { console.log("x", url, e.message); continue; }
+    // A sheet whose rows name two or more models with their own figures is a brochure: makerSheet would give every figure
+    // to the first model it names (to-hang-0812 bẫy 3, Stamford S4 / S7 leaflet). Not saved here.
+    if (!isCtl) { const b = brochureRatings(d.raw, { isModel: C.isCode }), ms = new Set([...b.ratings, ...b.dropped].map((r) => C.keyOf(r.model))); if (ms.size >= 2) { console.log("x", url, `tờ nhiều model (${ms.size}): dùng --brochure`); continue; } }
     const { title, rows } = isCtl ? controllerSheet(d.text) : makerSheet(d.text);
     if (rows.length < 3) { console.log("x", url, `chỉ ${rows.length} dòng thông số`); continue; }
     // A link that redirects to a signed, expiring address (ComAp: /productfile/<id> → a blob URL with sig=… and se=…) is
