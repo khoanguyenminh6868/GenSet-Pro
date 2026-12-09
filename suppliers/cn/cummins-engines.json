@@ -181,6 +181,7 @@
       "rows": [
         "QSK50-G7",
         "| Bore mm | 159",
+        "| Stroke mm | 159",
         "| Displacement litre | 50.3",
         "| Cylinder block | 16 cylinder",
         "| Fuel system | Cummins direct injection MCRS",
@@ -221,6 +222,7 @@
       "rows": [
         "QSK60-G6",
         "| Bore mm | 159",
+        "| Stroke mm | 190",
         "| Displacement litre | 60.2",
         "| Cylinder block | 16 cylinder",
         "| Fuel system | Direct Injection Cummins HPI",
