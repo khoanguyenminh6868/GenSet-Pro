@@ -31,6 +31,7 @@ const KIT = __dirname;
 const API = "https://genset-pro-web.vercel.app/api";
 const LOCK = path.join(ROOT, ".hsmt-worker.lock");
 const SYNC_LAST = path.join(ROOT, ".genbid-sync-last.json");
+const SYNC_TODO = path.join(ROOT, ".genbid-sync-todo.json"); // syncTodo (sync-pure.js): files / Phân tích still owed to new tenders
 const SCHEDULE_FILE = path.join(ROOT, ".genbid-bot-schedule.json"); // GenBid-Bot.ps1: last slot run, and its retry while not known good
 const DOWNLOADS = path.join(process.env.USERPROFILE || HOME, "Downloads", "GenBid-HSMT");
 // The HSDT files of each Đối chiếu, kept on this PC (Khoa, 2026-11-05): <HSDT_DIR>\\<TBMT>\\<requestedAt>\\<file>. Never in git or GitHub.
@@ -55,7 +56,7 @@ const {
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
-  SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
+  SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -153,9 +154,10 @@ async function post(rows, { retry = 0, delays = [3000, 10000] } = {}) {
 
 // ---------- lock (shared with the app's task and GenBid-Bot.ps1) ----------
 function takeLock() {
-  if (fs.existsSync(LOCK) && Date.now() - fs.statSync(LOCK).mtimeMs < 3 * 3600e3) return false;
-  fs.writeFileSync(LOCK, now(), "utf8");
-  return true;
+  try { if (Date.now() - fs.statSync(LOCK).mtimeMs >= 3 * 3600e3) fs.rmSync(LOCK, { force: true }); } catch {}
+  // "wx": created only when it is not there, so two rounds starting together cannot both take it.
+  try { fs.writeFileSync(LOCK, now(), { encoding: "utf8", flag: "wx" }); return true; }
+  catch (e) { if (e.code === "EEXIST") return false; throw e; }
 }
 const dropLock = () => { try { fs.unlinkSync(LOCK); } catch {} };
 
@@ -372,6 +374,25 @@ async function saveTbmtPdf(page, dir) {
   finally { await viewer?.close().catch(() => {}); }
 }
 
+// An amended notice: the old files must not be published with the new ones, but they are only thrown away once new ones
+// are on the web. Returns settle(ok): ok drops the old copy, otherwise it takes its place back. Only the first call acts.
+function setAside(key) {
+  const dir = path.join(DOWNLOADS, key), old = path.join(DOWNLOADS + "-cu", key);
+  const back = () => { fs.rmSync(dir, { recursive: true, force: true }); fs.renameSync(old, dir); };
+  // A copy still aside belongs to a round that stopped half way: it is the last complete one.
+  if (fs.existsSync(old)) back();
+  if (!fs.existsSync(dir)) return () => {};
+  fs.mkdirSync(path.dirname(old), { recursive: true });
+  fs.renameSync(dir, old);
+  let settled = false;
+  return (ok) => {
+    if (settled) return;
+    settled = true;
+    if (ok) fs.rmSync(old, { recursive: true, force: true });
+    else back();
+  };
+}
+
 async function fetchFiles(page, req) {
   const tag = `${req.key}`;
   if (!okTenderUrl(req.sourceUrl)) {
@@ -384,6 +405,11 @@ async function fetchFiles(page, req) {
     const r = await snippet(page, "files-extract.js");
     return `${tag}: [dry] ${r.files?.length ?? 0} tệp trên trang${r.error ? ` (${r.error})` : ""}`;
   }
+  // Amended notice (req.fresh): an error is reported with no files, so the old ones on this PC are not published as the
+  // new version; req.retry keeps it for the next Sync (syncTodo).
+  const noNew = req.fresh ? ["-Src", path.join(DOWNLOADS + "-cu", "_trong")] : [];
+  let settle = () => {};
+  const fail = (why) => { settle(false); if (req.fresh) req.retry = true; ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt, ...noNew, "-Reason", why]); };
   try {
     await page.goto(req.sourceUrl, { waitUntil: "domcontentloaded" });
     const r = await snippet(page, "files-extract.js");
@@ -399,18 +425,20 @@ async function fetchFiles(page, req) {
       // Only the approval decision on the page (IB2600608438; Khoa, 2026-11-24): the notice itself ("Tải TBMT") is still taken
       // and published, with no VNeGP Agent needed.
       const tdir = path.join(DOWNLOADS, req.key);
-      if (req.fresh) fs.rmSync(tdir, { recursive: true, force: true });
+      if (req.fresh) settle = setAside(req.key);
       if (fs.existsSync(tdir)) for (const f of fs.readdirSync(tdir)) if (isDecisionFile(f)) fs.rmSync(path.join(tdir, f), { force: true });
       if (await saveTbmtPdf(page, tdir)) {
         const code = ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt], 120);
+        settle(!code);
+        if (code && req.fresh) req.retry = true;
         return `${tag}: 1/1 tệp (chỉ thông báo mời thầu; quyết định phê duyệt bỏ)${code ? " (đăng tệp bị lỗi)" : ""}`;
       }
-      ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt, "-Reason", "Trang gói thầu chỉ có tệp quyết định phê duyệt."]);
+      fail("Trang gói thầu chỉ có tệp quyết định phê duyệt.");
       return `${tag}: chỉ có quyết định phê duyệt (${skipped.map((f) => f.name).join(", ")})`;
     }
     if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
     // An amended notice: the files of the old version must not be published again with the new ones.
-    if (req.fresh) fs.rmSync(path.join(DOWNLOADS, req.key), { recursive: true, force: true });
+    if (req.fresh) settle = setAside(req.key);
     // A decision fetched before this rule is not published again.
     const kdir = path.join(DOWNLOADS, req.key);
     if (fs.existsSync(kdir)) for (const f of fs.readdirSync(kdir)) if (isDecisionFile(f)) fs.rmSync(path.join(kdir, f), { force: true });
@@ -419,13 +447,21 @@ async function fetchFiles(page, req) {
     fs.writeFileSync(list, [`# ${req.key}`, ...r.files.map((f) => `${f.id},${f.name}`)].join("\r\n"), "utf8");
     ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", DOWNLOADS], 120);
     fs.rmSync(list, { force: true });
+    const downloaded = fs.existsSync(kdir) && fs.readdirSync(kdir).some((f) => !/^manifest\.csv$|\.part$/.test(f));
+    // Decided before publishing: the notice alone must not replace the old files of an amended tender on the web.
+    if (req.fresh && !downloaded) {
+      fail("Không tải được tệp của thông báo sửa đổi; giữ tệp cũ. Bấm Lấy lại tệp.");
+      return `${tag}: 0/${r.files.length} tệp của bản sửa đổi (giữ tệp cũ)`;
+    }
     await saveTbmtPdf(page, kdir);
     const code = ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt], 120);
-    const got = fs.existsSync(path.join(DOWNLOADS, req.key)) ? fs.readdirSync(path.join(DOWNLOADS, req.key)).filter((f) => !/^manifest\.csv$|\.part$/.test(f)).length : 0;
+    const got = fs.existsSync(kdir) ? fs.readdirSync(kdir).filter((f) => !/^manifest\.csv$|\.part$/.test(f)).length : 0;
+    settle(!code);
+    if (code && req.fresh) req.retry = true;
     return `${tag}: ${got}/${r.files.length} tệp${code ? " (đăng tệp bị lỗi)" : ""}`;
   } catch (e) {
-    if (e instanceof Captcha) throw e;
-    ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt, "-Reason", "Không mở được trang gói thầu trên muasamcong."]);
+    if (e instanceof Captcha) { settle(false); throw e; }
+    fail("Không mở được trang gói thầu trên muasamcong.");
     return `${tag}: lỗi (${e.message.split("\n")[0]})`;
   }
 }
@@ -478,7 +514,8 @@ function bcdgText(file, timeoutMs, cacheDir) {
     const n = Number((err.match(/OCR (\d+)\//) || [])[1] || 0), scanPages = Number((err.match(/SCAN (\d+)\//) || [])[1] || 0);
     const timedOut = !!(r.error && /ETIMEDOUT/.test(r.error.code || "")) || /^PARTIAL/m.test(err);
     // The OCR page cache is kept for good (Khoa 2026-11-18: only per-tender files are cleaned): keyed by the file md5, so the same file in another tender is not read again.
-    return { text: r.status === 0 ? r.stdout || "" : "", ocr: n, scan: scanPages > 0 || n > 0, timedOut };
+    const failed = !timedOut && (r.status !== 0 || /^FAILED /m.test(err));
+    return { text: r.status === 0 ? r.stdout || "" : "", ocr: n, scan: scanPages > 0 || n > 0, timedOut, failed };
   }
   return { text: histFileText(file, path.join(os.tmpdir(), "genbid-bcdg-" + process.pid)), ocr: 0, scan: false, timedOut: false };
 }
@@ -701,17 +738,26 @@ const HISTCFG_FILE = path.join(ROOT, ".genbid-histcfg.json");
 // Windows tar.exe cannot open a path with Vietnamese letters: read a copy under a plain name. Archives (.zip, .rar, .7z)
 // are unpacked with tar.exe (libarchive) and their documents read, two levels deep at most.
 let histTmpN = 0;
+// The same limits as archiveText before unpacking, and only plain files and folders after (no link to elsewhere on this PC).
+function archiveTooBig(src) {
+  const rar = path.extname(src) === ".rar" && UNRAR;
+  const ls = cp.spawnSync(rar ? UNRAR : TAR, rar ? ["lt", "-p-", src] : ["-tvf", src], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 300e3 });
+  const why = archiveRefusal(rar ? unrarList(ls.stdout) : tarList(ls.stdout));
+  if (why) log(`    ${path.basename(src)}: ${why}`);
+  return !!why;
+}
+const plainFiles = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? plainFiles(path.join(d, e.name)) : e.isFile() ? [path.join(d, e.name)] : []));
 function histFileText(f, tmp, depth = 0) {
   const ext = path.extname(f).toLowerCase();
   fs.mkdirSync(tmp, { recursive: true });
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
+    if (archiveTooBig(plain)) return "";
     const out = path.join(tmp, "x" + histTmpN++);
     fs.mkdirSync(out, { recursive: true });
     cp.spawnSync(TAR, ["-xf", plain, "-C", out], { encoding: "utf8", timeout: 120e3 });
-    const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
-    return walk(out).filter((x) => /\.(pdf|docx|xlsx|txt|zip|rar|7z)$/i.test(x)).sort((a, b) => (CFG_FILE_RE.test(path.basename(b)) ? 1 : 0) - (CFG_FILE_RE.test(path.basename(a)) ? 1 : 0))
+    return plainFiles(out).filter((x) => /\.(pdf|docx|xlsx|txt|zip|rar|7z)$/i.test(x)).sort((a, b) => (CFG_FILE_RE.test(path.basename(b)) ? 1 : 0) - (CFG_FILE_RE.test(path.basename(a)) ? 1 : 0))
       .slice(0, 6).map((x) => histFileText(x, tmp, depth + 1)).join("\n");
   }
   return fileText(plain);
@@ -755,12 +801,14 @@ async function historyConfigRound(page, ctx, { max = 2000 } = {}) {
     try {
       const cfg = await histReadConfig(ctx, page, d);
       if (!cfg) { log(`    ${d.notifyNo}: chưa tải được tệp`); continue; }
-      cache[d.notifyNo] = cfg; done++;
-      if (cfg.kvas.length) found++;
       log(`    ${d.notifyNo}: ${cfg.kvas.length ? cfg.kvas.map((p) => p.v + " " + p.u).slice(0, 5).join(", ") : "không thấy công suất"} (${cfg.src})`);
       // Post the tender again with its config (the newest copy on the web, in case a history round just rewrote it).
       const cur = (await docs("bidhist", d.notifyNo))[0]?.data || d;
       await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: cfg } }]);
+      // Counted and remembered as read only once on the web: a tender whose write failed is read again.
+      done++;
+      if (cfg.kvas.length) found++;
+      cache[d.notifyNo] = cfg;
       if (!opt("dry")) writeJson(HISTCFG_FILE, cache);
     } catch (e) {
       if (e instanceof Captcha) throw e;
@@ -914,12 +962,12 @@ const SPECS_SCAN_MAX_MB = Infinity;
 async function specsArchive(f, tmp, depth = 0) {
   const out = path.join(tmp, "a" + histTmpN++), src = out + "-in" + path.extname(f).toLowerCase();
   fs.mkdirSync(out, { recursive: true }); fs.copyFileSync(f, src);
+  if (archiveTooBig(src)) return "";
   if (path.extname(src) === ".rar" && UNRAR) cp.spawnSync(UNRAR, ["x", "-y", "-inul", src, out + path.sep], { timeout: 300e3 });
   else cp.spawnSync(TAR, ["-xf", src, "-C", out], { encoding: "utf8", timeout: 300e3 });
   if (path.extname(src) === ".zip" && !fs.readdirSync(out).length) unzipPlain(src, out);
-  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
   const tech = (x) => CFG_FILE_RE.test(path.basename(x).normalize("NFC")) ? 1 : 0;
-  const docsIn = walk(out).filter((x) => /\.(pdf|docx|doc|xlsx|txt|zip|rar|7z|jpe?g|png|tiff?)$/i.test(x)).sort((a, b) => tech(b) - tech(a)).slice(0, 8);
+  const docsIn = plainFiles(out).filter((x) => /\.(pdf|docx|doc|xlsx|txt|zip|rar|7z|jpe?g|png|tiff?)$/i.test(x)).sort((a, b) => tech(b) - tech(a)).slice(0, 8);
   const parts = [];
   for (const x of docsIn) {
     const e = path.extname(x).toLowerCase();
@@ -997,14 +1045,14 @@ function specsDl(fn) { const run = dlQueue.then(fn); dlQueue = run.catch(() => {
 // release(): called once the browser is no longer needed, so the next tender is read on muasamcong meanwhile.
 async function specsSource(ctx, page, t, webText, release = () => {}) {
   const key = t.notifyNo, dir = path.join(SPECS_DIR, key), saved = path.join(dir, "text.txt");
-  if (fs.existsSync(saved)) return { text: fs.readFileSync(saved, "utf8"), src: fs.readFileSync(path.join(dir, "src.txt"), "utf8") };
+  if (!opt("key") && fs.existsSync(saved)) return { text: fs.readFileSync(saved, "utf8"), src: fs.readFileSync(path.join(dir, "src.txt"), "utf8") };
   const hsmt = await doc("hsmt", key);
   let text = "", src = "";
   // Files this command published itself are chosen again from the notice when a tender is read again (2026-11-04: a
   // contract annex had been published in place of chapter V).
   if (hsmt?.files?.length && !/chỉ Chương V \(bot\)/.test(hsmt.source || "")) {
     // Files already on the web (a tender fetched by Sync): read them, OCR the scanned ones first.
-    text = (await Promise.all(Array.from({ length: hsmt.textChunks || 0 }, (_, i) => doc("hsmttext", `${key}_${i}`).catch(() => null)))).map((d) => d?.text || "").join("");
+    text = (await Promise.all(Array.from({ length: hsmt.textChunks || 0 }, (_, i) => doc("hsmttext", `${key}_${i}`)))).map((d) => d?.text || "").join("");
     // --key K reads the files again whatever an earlier try (ocrTried) found, e.g. after a fix of the archive reader.
     const again = !!opt("key"), hs = again ? { ...hsmt, files: hsmt.files.map(({ ocrTried, ...f }) => f) } : hsmt;
     if (text.replace(/\s/g, "").length < 200 && hs.files.some((f) => f.hasText === false && !f.ocrTried)) {
@@ -1258,6 +1306,7 @@ async function saveSyncFail(page, err) {
 }
 
 async function runSync() {
+  await resendUnsent();
   const req = await apiGet("?kind=sync");
   // "Chỉ lấy gói mới" (the web's + button, mode "new"); --new does the same from the command line.
   const newOnly = (req.pending && req.mode === "new") || !!opt("new");
@@ -1322,21 +1371,32 @@ async function runSync() {
     const full = [summary, ...notes].filter(Boolean).join("; ");
     // Khoa waits for the list on the web: post it, and mark the Sync done, before the downloads and bidders.
     if (req.pending) rows.push({ coll: "syncreq", id: "current", data: { requestedAt: req.requestedAt, doneAt: now(), summary: full, from: "web", ...(newOnly ? { mode: "new" } : {}) } });
+    // Written before the feed: once the feed lists a tender it is no longer new, so what it still needs is kept here.
+    const todo = syncTodo(opt("dry") ? null : readJson(SYNC_TODO, null), fileReqs, fresh, Date.now());
+    const keepTodo = () => { if (!opt("dry")) writeJson(SYNC_TODO, todo); };
+    keepTodo();
     await post(rows);
     if (found && !opt("dry")) writeJson(SYNC_LAST, { doneAt: now(), summary: full });
 
+    fileReqs = [...todo.files];
     const pending = await pendingFiles();
     const fileLines = [];
     for (const r of [...fileReqs, ...pending.filter((p) => !fileReqs.some((f) => f.key === p.key))]) {
       try { fileLines.push(await fetchFiles(page, r)); }
       catch (e) { if (e instanceof Captcha) { fileLines.push("dừng tải tệp: muasamcong yêu cầu xác minh"); break; } throw e; }
+      if (r.retry) delete r.retry;
+      else todo.files = todo.files.filter((f) => f.key !== r.key);
+      keepTodo();
     }
     // New tenders with "Máy phát điện" in the name (Khoa, 2026-11-03): Phân tích, then Gợi ý cấu hình (runFinish), then
     // Gợi ý giá đấu (config-bot.mjs), each started by the one before, no button. The other new tenders wait for the buttons.
-    const autoLines = await autoRequests(fresh);
+    const owed = todo.auto;
+    const autoLines = await autoRequests(owed);
+    todo.auto = [];
+    keepTodo();
     // Gói máy phát mới mà chuỗi tự động bị đứt ở lượt trước (Khoa 01/12/2026): gửi lại, không làm hỏng Sync.
     let retryLines = "";
-    try { retryLines = await autoRetry(current, fresh); }
+    try { retryLines = await autoRetry(current, owed); }
     catch (e) { retryLines = `lưới gửi lại phân tích lỗi: ${e.message.split("\n")[0]}`; }
     let bidderLines = [];
     if (!newOnly && found) {
@@ -1483,6 +1543,8 @@ function ocrText(f, find = 0, name = path.basename(f)) {
   // ocr-pdf.js reads at most 300 scanned pages of a file: the rest is said, in the file's readNote.
   const cap = (r.stderr || "").match(/CAPPED (\d+)\/(\d+)/);
   if (cap) readNote(name, `chỉ OCR ${cap[1]} trong ${cap[2]} trang scan (trần OCR mỗi tệp), ${cap[2] - cap[1]} trang cuối chưa đọc`);
+  const lost = (r.stderr || "").match(/^FAILED (.+)$/m);
+  if (lost) readNote(name, `OCR lỗi ở trang ${lost[1].trim().slice(0, 100)}, chưa đọc`);
   if (r.status == null && !n) readNote(name, "OCR quá thời gian (180 phút), chưa đọc");
   if (r.status === 0) return r.stdout || "";
   const err = ocrErr(r.stderr || r.error?.message || "");
@@ -1675,9 +1737,10 @@ async function tenderInfo(key) {
 }
 // Only this tender's chunks (hsmt/<key>.textChunks of them): the whole hsmttext collection grew too big for one
 // request (Vercel 502, 2026-11-03).
+// A read that fails throws: taken as "" it was written back over the stored chunks (ocrHsmt) or analysed as missing text.
 async function hsmtText(key) {
-  const n = (await doc("hsmt", key).catch(() => null))?.textChunks || 0;
-  const chunks = await Promise.all(Array.from({ length: n }, (_, i) => doc("hsmttext", `${key}_${i}`).catch(() => null)));
+  const n = (await doc("hsmt", key))?.textChunks || 0;
+  const chunks = await Promise.all(Array.from({ length: n }, (_, i) => doc("hsmttext", `${key}_${i}`)));
   return chunks.map((d) => d?.text || "").join("");
 }
 
@@ -1708,7 +1771,9 @@ async function scratchDocs(files, pasted, hd, opts = {}) {
       const { url } = await r.json();
       const out = path.join(hd, (f.name || path.basename(f.path)).replace(/[\\/:*?"<>|]+/g, "_"));
       fs.mkdirSync(hd, { recursive: true });
-      fs.writeFileSync(out, Buffer.from(await (await fetch(url)).arrayBuffer()));
+      const dl = await fetch(url);
+      if (!dl.ok) throw new Error("HTTP " + dl.status); // an error page must not be read as the HSDT
+      fs.writeFileSync(out, Buffer.from(await dl.arrayBuffer()));
       if (opts.gpkd && isGpkd(f.name || out)) { text += `\n--- Tệp: ${f.name} ---\n${GPKD_LINE}\n`; log(`    Giấy phép kinh doanh, chỉ ghi nhận có tệp: ${f.name}`); continue; }
       const tx = opts.cache ? cachedFileText(out, opts.cache) : fileText(out);
       if (tx.replace(/\s+/g, "").length > 300) text += `\n--- Tệp: ${f.name} ---\n${compact(tx)}\n`;
@@ -1989,6 +2054,7 @@ async function prepOne(kind, key, requestedAt, dir) {
 }
 
 async function runPrep() {
+  await resendUnsent();
   const sigs = String(opt("sigs") || "").split(",").map((s) => s.trim()).filter(Boolean);
   const outDir = String(opt("out"));
   const made = [];
@@ -2161,7 +2227,47 @@ async function runAsk() {
 
 // ---------- check a result against the documents it came from (Khoa, 2026-10-27: results only from the real data) ----------
 
+// Results the web could not take (down, network): only the rows to write, kept on this PC and sent again at the next
+// prep / finish / Sync, so a paid AI result is not lost with its folder (which holds the private documents and goes).
+const UNSENT_DIR = path.join(ROOT, "genbid-work", "unsent");
+const UNSENT_DAYS = 7;
+// The web refuses the content itself: sending again cannot help. 401 / 403 / 408 / 429 pass once the token or the network is fixed.
+const rejected = (e) => /trả HTTP (400|413|422)\b/.test(e.message);
+// Unsent rows of one request (a later run of it replaces them).
+function unsentOf(reqColl, key) {
+  if (!fs.existsSync(UNSENT_DIR)) return [];
+  return fs.readdirSync(UNSENT_DIR).filter((x) => x.endsWith(".json")).map((f) => ({ file: path.join(UNSENT_DIR, f), u: readJson(path.join(UNSENT_DIR, f), null) }))
+    .filter((x) => x.u?.reqColl === reqColl && x.u.key === key);
+}
+function saveUnsent(name, meta, rows) {
+  writeJson(path.join(UNSENT_DIR, `${name}-${Date.now()}.json`), { at: now(), reqColl: KIND_REQ[meta.kind], key: meta.key, requestedAt: meta.requestedAt, rows: rows.filter(Boolean) });
+}
+async function resendUnsent() {
+  if (opt("dry") || !fs.existsSync(UNSENT_DIR)) return;
+  for (const f of fs.readdirSync(UNSENT_DIR).filter((x) => x.endsWith(".json")).sort()) {
+    const file = path.join(UNSENT_DIR, f), u = readJson(file, null);
+    const drop = (why) => { fs.rmSync(file, { force: true }); log(`  Kết quả chưa gửi ${f}: ${why}`); };
+    if (!u?.rows?.length || !(Date.now() - Date.parse(u.at) < UNSENT_DAYS * 864e5)) { drop(`bỏ (hỏng hoặc quá ${UNSENT_DAYS} ngày)`); continue; }
+    try {
+      // Pressed again since, or the comparison the English version belongs to was replaced: the old rows must not win.
+      if (((await doc(u.reqColl, u.key))?.requestedAt || "") > (u.requestedAt || "")) { drop("bỏ (yêu cầu đã được gửi lại)"); continue; }
+      const en = u.rows.find((r) => r.coll === "tlkt" && r.data.resultEnAt);
+      if (en) {
+        const cur = await doc("tlkt", u.key);
+        if (cur?.at !== en.data.at) { drop("bỏ (kết quả đối chiếu đã thay đổi)"); continue; }
+        en.data = { ...cur, ...en.data };
+      }
+      await post(u.rows, { retry: 2 });
+      drop("đã gửi lại");
+    } catch (e) {
+      if (rejected(e)) drop(`bỏ, web từ chối: ${e.message}`);
+      else log(`  Chưa gửi lại được ${f}: ${e.message}`);
+    }
+  }
+}
+
 async function runFinish() {
+  await resendUnsent();
   const base = String(opt("dir"));
   if (!fs.existsSync(base)) return "không có thư mục kết quả";
   const lines = [];
@@ -2173,9 +2279,13 @@ async function runFinish() {
     const err = fs.existsSync(path.join(dir, "error.txt")) ? fs.readFileSync(path.join(dir, "error.txt"), "utf8").trim().slice(0, 300) : "";
     // read-guard.json: the agent run's read check (suppliers/agent-read.mjs guard); none for runs without an agent.
     const guard = readJson(path.join(dir, "read-guard.json"), {}) || {};
+    let short = "";
     try {
       if (meta.kind === "translation") {
-        const parts = fs.readdirSync(dir).filter((f) => /^result-\d+\.json$/.test(f)).sort((a, b) => a.match(/\d+/)[0] - b.match(/\d+/)[0]);
+        const { have, missing } = translationParts(fs.readdirSync(dir));
+        // Parts missing (Claude out of quota midway): publish none of it; the request is answered with the reason.
+        const parts = missing.length ? [] : have;
+        if (missing.length && have.length) short = `Bản dịch thiếu ${missing.length}/${have.length + missing.length} phần, không đăng; bấm gửi lại yêu cầu.`;
         parts.forEach((f, i) => {
           const j = readJson(path.join(dir, f), null);
           if (!j) throw new Error(`${f} không phải JSON hợp lệ`);
@@ -2206,7 +2316,14 @@ async function runFinish() {
         if (meta.kind === "analysis") rows.push({ coll: "analysis", id: meta.key, data: { status: "done", result, notes: [].concat(readJson(path.join(dir, "notes.json"), []) || [], wrapNotes, checked, readJson(path.join(dir, "cuts.json"), []) || [], guard.notes || []), analyzedAt: at, by: "hsmt-worker" } });
         else if (meta.translate) {
           // The English version joins the stored result, unless a new comparison replaced it meanwhile.
-          const cur = await doc("tlkt", meta.key);
+          let cur;
+          // A read that fails is not a changed result: keep the translation and add it later (resendUnsent merges it).
+          try { cur = await doc("tlkt", meta.key); }
+          catch (e) {
+            saveUnsent(name, meta, [{ coll: "tlkt", id: meta.key, data: { at: meta.at, resultEn: result, resultEnAt: meta.at } }, reqDoc("")]);
+            lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: chưa đọc được kết quả trên web (${e.message}), giữ bản dịch để gửi lại`);
+            continue;
+          }
           if (!cur?.result || cur.at !== meta.at) throw new Error("kết quả đối chiếu đã thay đổi trong lúc dịch, bấm Tải PDF lại");
           rows.push({ coll: "tlkt", id: meta.key, data: { ...cur, resultEn: result, resultEnAt: meta.at } });
         }
@@ -2214,11 +2331,25 @@ async function runFinish() {
         else rows.push({ coll: meta.kind, id: meta.key, data: { result, at, ...(meta.ownReq ? { ownReq: true } : {}), ...(meta.basis ? { basis: meta.basis } : {}) } });
       }
       // No result and no error.txt: leave the request waiting; GenBid-Bot.ps1 answers it with the round's error.
-      if (rows.length) rows.push(reqDoc(""));
-      else if (err) rows.push(reqDoc(err));
+      // One row per document: the guard branch already answered the request with its reason.
+      if (rows.length && !rows.some((r) => r.coll === KIND_REQ[meta.kind])) rows.push(reqDoc(""));
+      else if (!rows.length && (err || short)) rows.push(reqDoc(err || short));
       if (meta.kind === "analysis" && rows.length) rows.push(autoConfigRow(meta, rows.find((r) => r.coll === "analysis")?.data?.result || null));
-      await post(rows);
-      lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: ${rows.length > 1 ? "đã gửi" : err ? "lỗi: " + err : "không có kết quả"}`);
+      // A new result replaces what an earlier run of this request could not send (its Gợi ý cấu hình goes along).
+      const result = rows.some((r) => r && r.coll !== KIND_REQ[meta.kind] && r.coll !== "configreq");
+      const older = result ? unsentOf(KIND_REQ[meta.kind], meta.key) : [];
+      if (!rows.some((r) => r?.coll === "configreq")) rows.push(...older.flatMap((o) => o.u.rows.filter((r) => r.coll === "configreq")).slice(-1));
+      const dropOlder = () => older.forEach((o) => fs.rmSync(o.file, { force: true }));
+      try { await post(rows, { retry: 2 }); }
+      catch (e) {
+        if (rejected(e)) throw e;
+        dropOlder();
+        saveUnsent(name, meta, rows);
+        lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: chưa gửi được (${e.message}), giữ ở genbid-work\\unsent để gửi lại`);
+        continue;
+      }
+      dropOlder();
+      lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: ${result ? "đã gửi" : err || short ? "lỗi: " + (err || short) : "không có kết quả"}`);
     } catch (e) {
       // Agent ghi cả error.txt lẫn result.json không dùng được: result.json được xét trước, nên câu lý do của agent đi kèm.
       await post([reqDoc(`Kết quả không hợp lệ: ${e.message}${err ? ` (agent ghi: ${err})` : ""}`)]).catch(() => {});

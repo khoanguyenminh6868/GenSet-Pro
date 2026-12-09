@@ -423,3 +423,34 @@ test("liên danh: tên dài chịu sai một ký tự, tên ngắn phải khớp
   assert.equal(mentionsJv("TNHA", ["tn-ha"]), true);
   assert.equal(mentionsJv("MINH HANH", ["tn-ha"]), false);
 });
+
+// ---------- review Codex nhóm C (09/12/2026) ----------
+const JV_ROW = "1 vn4101623015 | Liên danh TN-HA 4.305.000.000";
+test("liên danh mình, dòng cuối báo cáo là tiêu đề nhà thầu: không văng TypeError", () => {
+  const t = [JV_ROW, "b) Thuyết minh các trường hợp nhà thầu không đáp ứng:", "1) Công ty Cổ phần Tấn Đức:"].join("\n");
+  assert.equal(bcdgReason(t), "");
+});
+test("liên danh 'TN-HA' không trích đoạn của 'Liên danh TN-HANOI'", () => {
+  const t = [JV_ROW, "Liên danh TN-HANOI: Không đáp ứng yêu cầu về kỹ thuật"].join("\n");
+  assert.doesNotMatch(bcdgReason(t), /TN-HANOI/);
+  assert.match(bcdgReason([JV_ROW, "Liên danh TN-HA: Không đáp ứng yêu cầu về kỹ thuật"].join("\n")), /TN-HA:/);
+});
+test("tệp đã lên kho tải lại bị hỏng: giữ đường dẫn, cỡ, md5; lượt sau tải được thì hết lỗi", async () => {
+  const first = await run({ deps: mk().deps });
+  const r = await run({ deps: mk({ download: async () => [] }).deps, prev: first.doc, reread: true });
+  assert.deepEqual(r.doc.files.map((f) => [f.path, f.size, f.md5]), first.doc.files.map((f) => [f.path, f.size, f.md5]));
+  assert.match(r.doc.error, /2\/2 tệp chưa tải lại được/);
+  assert.equal(r.doc.reason, first.doc.reason);
+  const { deps, calls } = mk();
+  const again = await run({ deps, prev: r.doc });
+  assert.ok(again.doc.files.every((f) => f.path && !f.error));
+  assert.deepEqual(calls.upload, []);
+});
+test("OCR lỗi: tệp giữ trên kho với noText, tính một lần thử, không xoá lý do cũ", async () => {
+  const first = await run({ deps: mk().deps });
+  const r = await run({ deps: mk({ text: () => ({ text: "", ocr: 0, timedOut: false, failed: true }) }).deps, prev: first.doc, reread: true });
+  assert.equal(r.doc.reason, first.doc.reason);
+  assert.equal(r.doc.error, "OCR lỗi, chưa đọc đủ chữ");
+  assert.equal(r.doc.tries, 1);
+  assert.ok(r.doc.files.every((f) => f.path && f.noText));
+});
