@@ -13,17 +13,17 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (09/12/2026 04:05Z = 11:05 VN)
 
-- main = 88796014 (máy đã update-bot). 04:00Z merge #1408, #1416, #1419 (A), #1389, #1417 (E), #1415 (B, gồm F1). Trước đó 09/12: #1384–#1386, #1388, #1390–#1407, #1414, #1420.
+- main = ec1bcf48 (máy đã update-bot). 04:50Z merge #1412, #1423 (A), #1410, #1413 (C); 04:00Z #1408, #1416, #1419, #1389, #1417, #1415. Trước đó 09/12: #1384–#1407, #1414, #1420, #1429.
 - Hạn mức tuần Claude "allowed_warning" (reset ~16/12): giao việc tiết kiệm.
 - Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT (gợi ý PR 1–4 + 3b đã merge; PR 3c = #1409 mở). Sau 3c: chạy thử 2–3 gói trên máy với cờ bật.
 - Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 
 PR mở:
-- #1412, #1423 (A) soát ĐẠT nhưng xung đột main → nhóm A gộp main rồi merge. Nên sửa #1412 ("Đã lưu" gói A hiện ở gói B) + #1408 N1: PR nhỏ sau.
+- Codex A: #1425, #1432 soát `session_011tAj4NLxMwN3u1DsEC6NHr` → trang-thai/soat-nhom-a.md. Nên sửa #1412 ("Đã lưu" gói A ở gói B) + #1408 N1: PR nhỏ sau.
 - #1387 S1L2-R1 KHÔNG ĐẠT lần 2 (L2: 29 / 565 nguồn ghi số pha ra null — himoinsa ×26, aosif, sanq-power): đã trả `session_011tAj4NFPW5dVVMnGJzws3L` sửa + đo + gộp main.
-- #1409 Gợi ý 3c KHÔNG ĐẠT (L1 check không kiểm bản điền mới) → thay bằng PR 3d `session_011tAj4RYPmoYFEUZ8oUjYqm` (Khoa 09/12: BẤT CỨ đầu phát nào đạt HSMT thì ghép; agent chấm ở prep; sửa luôn L1) → trang-thai/goi-y-pr3d.md. 3d merge → đóng #1409, giao Codex nhóm D config-bot (opus, máy; xuất xứ / R249 / R237 đo top 30).
-- Codex C #1413 R197, #1411, #1410: soát `session_011tAj4NrqxXZJxdV5FVMozY` → trang-thai/soat-nhom-c.md. Phiên C `session_011tAj4SBFaQvzotPEwcfjii` chờ (worktree wt-c-* xoá sau merge).
-- Codex E #1421 R296, #1422 R139+R140: soát `session_011tAj4RyjnEdqa6cyNaRMKL` (đã xong #1417) → trang-thai/soat-1417.md. Nên sửa #1417: R088 mất câu trích contacts khi build, R219 thiếu test.
+- #1409 ĐÃ ĐÓNG, thay bằng #1430 Gợi ý PR 3d (d99831bc; luật Khoa: ghép BẤT CỨ đầu phát nào đạt HSMT, agent chấm ở prep; 11 / 17 cấu hình 3c có ứng viên; agent chấm đạt CHƯA đo → chạy thử trên máy sau merge). Soát `session_011tAj4PoKfBkbbQ5kBCMESv` → trang-thai/soat-1430.md. Tác giả `session_011tAj4RYPmoYFEUZ8oUjYqm` chờ. 3d merge → giao Codex nhóm D.
+- Codex C: #1411 KHÔNG ĐẠT (CI bot đỏ sau gộp main, test giả thiếu items) → phiên C `session_011tAj4SBFaQvzotPEwcfjii` sửa. Còn lại nhóm C đã merge.
+- Codex E #1421, #1422, #1424, #1426, #1427, #1428, #1431 (R217), #1433: soát `session_011tAj4RyjnEdqa6cyNaRMKL` → trang-thai/soat-1417.md.
 
 Phiên đang chạy khác:
 - Brochure nhiều model trên MÁY `session_011tAj4RUXMuUiaWTVL2fMCf`: test / verify xong (339 động cơ có công suất từ brochure), đang đo top 30 + mở PR.
