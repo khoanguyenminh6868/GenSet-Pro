@@ -2843,19 +2843,22 @@ async function openPdf(key, i) {
   const f = state.hsmt[key].files[i];
   modal(h`<div class="row"><h2 style="flex:1;min-width:0;overflow-wrap:anywhere">${f.name}</h2><button class="btn sm" id="pvSave" style="display:inline-flex;align-items:center;gap:6px">${raw(DL_SVG.replace(/width="20" height="20"/, 'width="16" height="16"'))}Tải về</button>${raw(CLOSE_BTN)}</div>
     <div id="pvBody" class="pv"><div class="loading">${raw(progress("Đang mở tệp..."))}</div></div>`, null, "wide pvdlg");
+  // R324: giữ phần tử của CHÍNH trình xem này; đóng trình xem hay mở tệp khác trong lúc tải thì bỏ kết quả.
+  const body = $("#pvBody"), save = $("#pvSave"), live = () => body.isConnected;
   let blob;
   try {
     blob = await fetchSiteFile(f.url);
-  } catch (e) { $("#pvBody").innerHTML = h`<div class="note err">Không tải được tệp từ kho lưu trữ (${e.message}). Hãy thử lại.</div>`; return; }
+  } catch (e) { if (live()) body.innerHTML = h`<div class="note err">Không tải được tệp từ kho lưu trữ (${e.message}). Hãy thử lại.</div>`; return; }
+  if (!live()) return;
   const pdfName = /\.pdf$/i.test(f.name) ? f.name : f.name.replace(/\.[^.]+$/, "") + ".pdf";
-  $("#pvSave").onclick = () => saveFile(fileSafe(pdfName), blob);
+  save.onclick = () => saveFile(fileSafe(pdfName), blob);
   try {
     const doc = await (await usePdf()).getDocument({ data: new Uint8Array(await blob.arrayBuffer()) }).promise;
-    const body = $("#pvBody"); if (!body) return;
+    if (!live()) return;
     body.innerHTML = h`<div class="muted small">${doc.numPages} trang</div>`;
     const w = Math.min(body.clientWidth || 800, 1000);
     for (let p = 1; p <= doc.numPages; p++) {
-      if (!$("#pvBody")) return;
+      if (!live()) return;
       const page = await doc.getPage(p);
       const vp0 = page.getViewport({ scale: 1 });
       const scale = (w / vp0.width) * (window.devicePixelRatio > 1 ? 1.5 : 1);
@@ -2864,7 +2867,7 @@ async function openPdf(key, i) {
       body.appendChild(c);
       await page.render({ canvasContext: c.getContext("2d"), viewport: vp }).promise;
     }
-  } catch (e) { $("#pvBody") && ($("#pvBody").innerHTML = h`<div class="note err">Không hiển thị được tệp này. Bấm Tải về để mở bằng máy.</div>`); }
+  } catch (e) { if (live()) (body.innerHTML = h`<div class="note err">Không hiển thị được tệp này. Bấm Tải về để mở bằng máy.</div>`); }
 }
 
 // ---------- Technical requirements in English (key points, PDF) ----------
@@ -5000,18 +5003,24 @@ const TLKT_VERDICT_EN = { pass: "Complies with the technical requirements", at_r
 const STATUS_EN = { met: "Met", partial: "Partially met", not_met: "Not met", missing: "Missing", unclear: "Unclear" };
 // Tải PDF pressed on the web while the bot translates: the PDF downloads by itself as soon as the English version
 // arrives (Khoa, 2026-10-27). Kept per device for 2 hours, and dropped when the bot answers with an error.
-const autoPdf = local.get("tlktAutoPdf", {});
+const autoPdf = local.get("tlktAutoPdf", {}), autoPdfBusy = new Set(), autoPdfTries = {};
+const autoPdfDrop = (key) => { delete autoPdf[key]; local.set("tlktAutoPdf", autoPdf); };
 function checkAutoPdf() {
   for (const [key, since] of Object.entries(autoPdf)) {
     const c = state.tlkt[key], r = state.tlktreq?.[key];
     const ready = c?.result && c.resultEnAt === c.at;
     const failed = r?.doneAt && r.doneAt >= (r.requestedAt || "") && r.error;
     if (!ready && !failed && Date.now() - since < 2 * 3600e3) continue;
-    delete autoPdf[key]; local.set("tlktAutoPdf", autoPdf);
-    if (ready) tlktPdf(key);
+    if (!ready) { autoPdfDrop(key); continue; }
+    // R330: tab đối chiếu có thể đã đóng (không có nút); cờ chờ chỉ xoá khi PDF đã lưu xong, lỗi thì lần sau thử lại.
+    if (autoPdfBusy.has(key)) continue;
+    autoPdfBusy.add(key);
+    // Lỗi lần thứ ba thì thôi (khỏi báo lỗi mãi mỗi lần dữ liệu đổi); nút Tải PDF vẫn bấm được.
+    const b = $("#tkPdf");
+    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
   }
 }
-async function tlktPdf(key, btn = $("#tkPdf")) {
+async function tlktPdf(key, btn) {
   const cur = state.tlkt[key], t = findTender(key);
   if (!cur?.result) return;
   const label = btn?.innerHTML;
@@ -5024,7 +5033,7 @@ async function tlktPdf(key, btn = $("#tkPdf")) {
       if (workerReqPending("tlktreq", key)) { autoPdf[key] = Date.now(); local.set("tlktAutoPdf", autoPdf); }
       return;
     }
-    btn.textContent = "Đang tạo PDF...";
+    if (btn) btn.textContent = "Đang tạo PDF...";
     const [{ jsPDF }, f] = await Promise.all([loadLib("jspdf"), fonts()]);
     const doc = new jsPDF({ unit: "mm", format: "a4", orientation: "landscape" });
     doc.addFileToVFS("DejaVuSans.ttf", f.normal); doc.addFont("DejaVuSans.ttf", "DejaVu", "normal");
@@ -5083,9 +5092,10 @@ async function tlktPdf(key, btn = $("#tkPdf")) {
     }
     const pages = doc.getNumberOfPages();
     for (let i = 1; i <= pages; i++) { doc.setPage(i); doc.setFont("DejaVu", "normal"); doc.setFontSize(7); doc.text(`${fmtDate(cur.at)} · ${i}/${pages}`, M, PH - 6); }
-    await saveFile(fileSafe(`${t?.notifyNo || key} Technical compliance review EN.pdf`), doc.output("blob"));
+    return await saveFile(fileSafe(`${t?.notifyNo || key} Technical compliance review EN.pdf`), doc.output("blob"));
   } catch (e) {
     toast(e?.message || "Không tạo được PDF.", 6000);
+    return false;
   } finally { if (btn?.isConnected) { btn.disabled = false; btn.innerHTML = label; } }
 }
 function mountTlkt(key) {
@@ -5336,8 +5346,12 @@ function histDocs() {
   return out;
 }
 // One row per bidder per lot, grouped by tax code.
+let histIdxSrc = [];
 function histIndex() {
-  if (histIdx) return histIdx;
+  // R332: chỉ mục đọc cả bidhist lẫn bidders (và tên gói ở feed): một trong ba đổi thì dựng lại.
+  const src = [state.bidhist, state.bidders, state.feed];
+  if (histIdx && src.every((x, i) => x === histIdxSrc[i])) return histIdx;
+  histIdxSrc = src;
   const by = new Map();
   for (const [key, d] of Object.entries(histDocs())) {
     const multi = (d.lots || []).length > 1;
@@ -5405,7 +5419,7 @@ function bdView(c) {
   const rows = c.rows.filter((r) => bdYear(r) === bdFilter.year);
   if (!rows.length) return null;
   const won = rows.filter((r) => r.b.won);
-  return { ...c, rows, n: rows.length, wins: won.length, decided: rows.filter((r) => r.d.final).length, wonValue: won.reduce((a, r) => a + (Number(r.b.winPrice ?? bdPrice(r.b)) || 0), 0), lastAt: rows.reduce((a, r) => (r.at > a ? r.at : a), "") };
+  return { ...c, rows, n: rows.length, tenders: new Set(rows.map((r) => r.key)).size, wins: won.length, decided: rows.filter((r) => r.d.final).length, wonValue: won.reduce((a, r) => a + (Number(r.b.winPrice ?? bdPrice(r.b)) || 0), 0), lastAt: rows.reduce((a, r) => (r.at > a ? r.at : a), "") };
 }
 function renderBdList() {
   const q = fold(bdFilter.q.trim()), key = BD_SORT[bdFilter.sort][1];
@@ -5456,14 +5470,15 @@ function partFind(kind, model) {
 // Every code written in the suppliers' tables (each cell, each word, each two words) → the first supplier with it.
 let partTab = { src: null, map: null };
 function partTables() {
-  if (partTab.src === state.supplier) return partTab.map;
+  // R336: supAll() bỏ NCC đã xoá mềm, nên khoá gồm cả supdeleted.
+  if (partTab.src === state.supplier && partTab.del === state.supdeleted) return partTab.map;
   const C = window.GenbidCatalog, map = Object.create(null);
   for (const s of supAll()) for (const t of s.specTables || []) for (const line of [t.title, ...(t.rows || [])]) for (const cell of String(line || "").split("|")) {
     const w = cell.trim().split(/\s+/);
     // FPT writes a rating after the engine: "NEF67TE8P.A263" is the NEF67TE8P a won goods row names.
     for (const x of [cell, ...w, ...w.map((y) => y.replace(/\.[A-Z]+\d+$/i, "")), ...w.slice(1).map((y, i) => w[i] + " " + y)]) { const k = C.keyOf(x.trim()); if (k.length >= 5 && k.length <= 24 && /\d/.test(k) && /[A-Z]/.test(k) && !map[k]) map[k] = s.id; }
   }
-  partTab = { src: state.supplier, map };
+  partTab = { src: state.supplier, del: state.supdeleted, map };
   return map;
 }
 function partStatusHtml(kind, model) {
