@@ -63,6 +63,7 @@ jobs:
             if [ -z "$changed" ]; then echo "No supplier record added or changed."; exit 0; fi
             node suppliers/upload.mjs --only "$changed"
           else
+            if [ "${{ github.event_name }}" = "push" ]; then echo "Không lấy được lượt chạy xanh trước để so: đăng toàn bộ."; fi
             node suppliers/upload.mjs
           fi
       # Row flags (Chất lượng 1): the suspect rows of every supplier as ONE doc rowflags/current, listed in the Nhà cung

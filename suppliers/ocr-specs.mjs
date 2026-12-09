@@ -104,7 +104,9 @@ for (let i = 0; i < pairs.length; i += 2) {
     catch (e) { if (k === 2) console.log(`${url}: ${e.message}`); }
   }
   if (!buf) continue;
-  const img = path.join(tmp, `${n}${imageExt(url)}`);
+  // One temp name per picture, not per source number: `n` is used again after a picture with no rows, and the page
+  // PNGs of the PDF before it would be read as this one's.
+  const img = path.join(tmp, `p${i}${imageExt(url)}`);
   fs.writeFileSync(img, buf);
   const text = ocr(img);
   const rows = [...new Set(text.split(/\r?\n/).map(keptLine).filter(Boolean))];

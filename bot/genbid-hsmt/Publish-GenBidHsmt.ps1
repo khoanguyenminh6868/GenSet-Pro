@@ -160,7 +160,7 @@ if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
 New-Item -ItemType Directory $stage | Out-Null
 $items = @()
 # Tên asset có mốc giờ: lượt mới không đè lên asset web đang trỏ tới.
-$ver = (Get-Date).ToString('yyMMddHHmmss')
+$ver = (Get-Date).ToString('yyMMddHHmmssfff')
 # GenBid-HSMT.ps1 để lại dấu này khi không tải được hết danh sách.
 $miss = Join-Path $Src '.thieu.part'
 $partial = if (Test-Path -LiteralPath $miss) { "Chỉ tải được $((Get-Content -LiteralPath $miss -TotalCount 1)) tệp, bấm Lấy lại tệp." } else { '' }
@@ -207,6 +207,7 @@ if (-not $NoInbox) {
     if ($err) { [IO.File]::WriteAllText((Join-Path $dir 'error.txt'), (($err -join "`n") + "`n"), $utf8) }
 }
 
+# -NoCommit không cập nhật web nên asset cũ ($stale) được giữ; lượt thường sau đó sẽ dọn. Hiện chỉ test dùng.
 if (-not $NoCommit) {
     if (-not $NoInbox) {
         git -C $Clone add -A "inbox/$Key"

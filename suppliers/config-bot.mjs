@@ -1147,7 +1147,8 @@ export function modelFacts(cat, suppliers = []) {
         // "| Bore | 123mm" và "| Stroke | 155mm" hai dòng riêng (tờ HD Hyundai, soát #1357 L4): khoá `bore` là CẶP đường kính × hành
         // trình, một dòng riêng không là giá trị của khoá (dòng Stroke từng vào khoá bore). Cặp do makerConstCells ghép (addMakerConst).
         if (key === "bore" && /^(?:bore|stroke)$/i.test(String(c[0]).trim())) continue;
-        const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v));
+        // dung tích "9.3 (567.5)" dưới nhãn "litres (in3)": chỉ khi dòng có đúng một ô giá trị (tờ nhiều cột model thì không biết cột).
+        const value = c.slice(1).find((v) => CAT.SPEC[key].ok.test(v)) || (key === "disp" && c.length === 2 && CAT.dispTwo(c[0], c[1]) ? c[1] : undefined);
         if (value) for (const m of covered) { const f = { key, label: c[0], value, supplierId: s.id, n: t.n, line, text: line, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`${kind}:${m}`, f); }
       }
       if (own === "engine") addMakerConst(s, t, models[0]);

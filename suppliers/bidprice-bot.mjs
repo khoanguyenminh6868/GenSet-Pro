@@ -311,7 +311,8 @@ export async function answer(req, hist) {
   };
   let history = [];
   try {
-    const prevDoc = await doc("bidprice", key).catch(() => null), prev = prevDoc?.result || null;
+    // Đọc lỗi thì dừng cả lượt (doc() trả rỗng khi chưa có bản ghi): coi lỗi là "chưa có" sẽ ghi đè mất lịch sử hậu kiểm.
+    const prevDoc = await doc("bidprice", key), prev = prevDoc?.result || null;
     history = historyOf(prevDoc);
     const { result, problems } = await attempt(req, dir, hist, prev);
     await done({ result, error: "" });
