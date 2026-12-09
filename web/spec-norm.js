@@ -400,7 +400,8 @@
 
   function cyl(spec, ctx, r) {
     const V = nf(spec.value);
-    const m = V.match(/\d{1,2}/);
+    // R308: "90° V12": the bank angle is not the count; the count is read with the angle taken out.
+    const m = V.replace(/\d{2,3}\s*°/g, " ").match(/\d{1,2}/);
     if (!m) return miss(r, "value");
     r.count = Number(m[0]);
     if (/\bv\b|\dv\b|v\d|\bv-?type|\bvee\b|°\s*v|v型|-v\b/i.test(V)) r.cond.layout = "V";
@@ -589,7 +590,10 @@
     const lit = V.match(/(\d+(?:[.,]\d+)?)\s*(l|lt|ltr|litres?|liters?|升)\b\.?/i);
     const gal = V.match(/(\d+(?:[.,]\d+)?)\s*gal/i);
     const vv = V.replace(/\(.*?\)/g, " ").replace(/(\d+(?:\.\d+)?)\s*(?:[-–~]\s*\d+)?\s*\+?\s*(h\b|hrs?\b|hours?\b|小时)/gi, " ");
-    if (lit) { const n = numOf(lit[1]); if (n.amb) return miss(r, "number"); r.num = n.n; r.unit = "L"; if (gal) r.cond.gal = numOf(gal[1]).n; }
+    // R310: "100-150 L" is a range, not a definite 150 L.
+    const litR = V.match(/(\d+(?:[.,]\d+)?)\s*(?:-|–|~|to)\s*(\d+(?:[.,]\d+)?)\s*(l|lt|ltr|litres?|liters?|升)\b\.?/i);
+    if (litR) { const a = numOf(litR[1]), b = numOf(litR[2]); if (a.amb || b.amb) return miss(r, "number"); r.range = [a.n, b.n]; r.unit = "L"; }
+    else if (lit) { const n = numOf(lit[1]); if (n.amb) return miss(r, "number"); r.num = n.n; r.unit = "L"; if (gal) r.cond.gal = numOf(gal[1]).n; }
     else if (gal) { const n = numOf(gal[1]); if (n.amb) return miss(r, "number"); r.num = n.n; r.unit = "gal"; }
     else {
       const cnt = vv.match(/^\s*(\d)\s*[x×*]\s*(\d+(?:[.,]\d+)?)\s*$/i);
@@ -665,7 +669,8 @@
       const a = numOf(vs[1]), b = numOf(vs[3]);
       if (a.amb || b.amb) return miss(r, "number");
       if (/hp|ps/.test(second)) { r.num = a.n; r.unit = "kW"; r.cond[second === "hp" ? "hp" : "PS"] = b.n; }
-      else if (/rpm|r|转/.test(second)) { r.num = a.n; r.unit = "kW"; r.cond.rpm = b.n; }
+      // R311: "100 hp / 1500 rpm": the cell's own unit on the first figure stays (hp / PS), only a bare or kW figure is kW.
+      else if (/rpm|r|转/.test(second)) { const u1 = (vs[2] || "").toLowerCase(); r.num = a.n; r.unit = u1 === "hp" ? "hp" : u1 === "ps" ? "PS" : "kW"; r.cond.rpm = b.n; }
       else { r.options = [a.n, b.n]; r.unit = /kw/i.test(vs[2] || "") ? "kW" : null; miss(r, "ambiguous"); }
     } else {
       // "1,097 kWm at 1,500 rpm": the speed (with its comma) is not a power figure. "24kW At 1500R.P.M." (hosem n136, L1-B1) too.
@@ -711,8 +716,9 @@
       const q = QUAL.filter(([re]) => re.test(seg)).map(([, x]) => x);
       // Level tokens: "Tier 4 Final", "T3", "Stage IIIA", "国Ⅱ" (NFKC: 国II), "Euro 5", "IMO II", a bare "V".
       const toks = [];
-      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(?:stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6]\s*(?:[ab]\b|f\b|final\b|interim\b)?|[一二三四五六])/gi)) {
-        const lv = levelOf(m[2]); if (lv) toks.push({ word: m[1].toLowerCase(), lv, text: m[0].trim() });
+      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6]\s*(?:[ab]\b|f\b|final\b|interim\b)?|[一二三四五六])/gi)) {
+        // R312: the scale word after a qualifier ("EPA Stage III") is kept too, so the conflict check below sees it.
+        const lv = levelOf(m[3]); if (lv) toks.push({ word: m[1].toLowerCase(), inner: (m[2] || "").toLowerCase(), lv, text: m[0].trim() });
       }
       if (!toks.length) { const m = seg.match(/^\s*([ivx]+[ab]?|[1-6][ab]?)\s*$/i); if (m && levelOf(m[1])) toks.push({ word: "", lv: levelOf(m[1]), text: m[0].trim() }); }
       if (!toks.length && /^\s*china\s*stage\s*\d/i.test(seg)) { const lv = levelOf(seg.replace(/^\s*china\s*stage\s*/i, "")); if (lv) toks.push({ word: "stage", lv, text: seg.trim() }); }
@@ -725,7 +731,8 @@
           else if (!near.length && labelQ.length === 1) scale = labelQ[0];
         }
         // A Stage with the EPA qualifier, or a Tier with EU, is not read as either.
-        if ((scale === "EPA Tier" && t.word === "stage") || (scale === "EU Stage" && t.word === "tier")) scale = null;
+        const isW = (w) => t.word === w || t.inner === w;
+        if ((scale === "EPA Tier" && isW("stage")) || (scale === "EU Stage" && isW("tier"))) scale = null;
         out.push({ scale, level: t.lv, text: t.text });
       }
     }
