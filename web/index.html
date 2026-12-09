@@ -1321,13 +1321,17 @@ async function initDb() {
 
 // ---------- HSMT text ----------
 const isDrawing = (f) => /\.(tif|tiff|twf)$/i.test(f.name) || /^\(WCE\)|^1Q\d/.test(f.name);
+// R321: id of a text chunk. A record with `textSet` reads hsmttext/<key>_<textSet>_<i> (every rewrite uses a new set, then
+// saves the record, so a write that stops half way leaves the old record's set whole); without it, the old <key>_<i>.
+// Same rule as `hsmtTextId` of bot/genbid-hsmt/sync-pure.js, suppliers/config-bot.mjs, Publish-GenBidHsmt.ps1.
+const hsmtTextId = (key, d, i) => (d?.textSet ? `${key}_${d.textSet}_${i}` : `${key}_${i}`);
 // opts { quiet: true }: background read (the Công Suất scan), no spinner.
 async function loadAttachedText(key, opts) {
   const d = state.hsmt[key];
   if (!d?.textChunks || !state.db) return "";
   const parts = [];
   for (let i = 0; i < d.textChunks; i++) {
-    const snap = await state.db.doc(`hsmttext/${key}_${i}`).get(opts);
+    const snap = await state.db.doc("hsmttext/" + hsmtTextId(key, d, i)).get(opts);
     // R316: thiếu một đoạn thì không ghép phần còn lại như bản đủ (đọc sai yêu cầu, lưu đè bản ngắn hơn).
     if (!snap.exists) throw new Error(`thiếu đoạn chữ ${i + 1}/${d.textChunks} của hồ sơ, thử lại sau`);
     parts.push(snap.data().text || "");
@@ -2459,13 +2463,14 @@ function textByFile(all) {
 async function saveProjectFiles(key, files, texts) {
   const cur = state.hsmt[key] || {}, gone = new Set((cur.files || []).filter((f) => !files.includes(f)).map((f) => f.name));
   const all = [...texts].filter(([n]) => files.some((f) => f.name === n) || !gone.has(n)).map(([n, t]) => `--- Tệp: ${n} ---\n${t.trim()}`).join("\n\n");
-  const parts = all ? chunkText(all, 60000) : [], old = cur.textChunks || 0;
-  for (const [i, text] of parts.entries()) if (!(await dbSet(`hsmttext/${key}_${i}`, { text }))) throw new Error("không lưu được nội dung tệp");
-  const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length };
+  const parts = all ? chunkText(all, 60000) : [];
+  // R321: bộ id MỚI cho bản chữ mới; danh sách cũ vẫn trỏ bộ cũ còn nguyên tới khi danh sách mới lưu xong.
+  const rec = { ...cur, notifyNo: key, updatedAt: new Date().toISOString(), source: cur.source || "tải tay", files, textChunks: parts.length, textSet: "t" + Date.now().toString(36) };
+  for (const [i, text] of parts.entries()) if (!(await dbSet("hsmttext/" + hsmtTextId(key, rec, i), { text }))) throw new Error("không lưu được nội dung tệp");
   if (!(await dbSet("hsmt/" + key, rec))) throw new Error("không lưu được danh sách tệp");
   state.hsmt = { ...state.hsmt, [key]: rec };
-  // R321: đoạn chữ thừa của bản cũ chỉ xoá sau khi danh sách mới đã lưu (danh sách cũ còn trỏ tới chúng nếu lưu lỗi).
-  for (let i = parts.length; i < old; i++) await state.db.doc(`hsmttext/${key}_${i}`).delete().catch(() => {});
+  // Đoạn chữ của bản cũ chỉ xoá sau khi danh sách mới đã lưu.
+  for (let i = 0; i < (cur.textChunks || 0); i++) await state.db.doc("hsmttext/" + hsmtTextId(key, cur, i)).delete().catch(() => {});
 }
 async function addProjectFiles(key, list) {
   if (!list.length) return;

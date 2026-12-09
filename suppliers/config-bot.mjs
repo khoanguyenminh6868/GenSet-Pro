@@ -3430,7 +3430,8 @@ const rowPower = (u, cap) => {
 export async function hsmtTextOf(key, read = doc) {
   const [hsmt, notice] = await Promise.all([read("hsmt", key), read("notice", key)]);
   const parts = [];
-  for (let i = 0; i < (hsmt?.textChunks || 0); i++) parts.push((await read("hsmttext", `${key}_${i}`))?.text || "");
+  // R321: id theo bộ `textSet` của danh sách (không có = id cũ <TBMT>_<i>); cùng luật `hsmtTextId` của bot/genbid-hsmt/sync-pure.js.
+  for (let i = 0; i < (hsmt?.textChunks || 0); i++) parts.push((await read("hsmttext", hsmt.textSet ? `${key}_${hsmt.textSet}_${i}` : `${key}_${i}`))?.text || "");
   // The notice as text (2026-11-06: it was JSON.stringify'd into one line, so its webform chapter V had "\n" escapes, the
   // agent read it as JSON and no line-by-line reading of it (missingCodes) could work).
   const noticeText = notice ? [notice.info || "", ...(notice.chapters || []).map((c) => `### ${c.name || ""}\n${c.text || ""}`), notice.goods ? `### Danh mục hàng hóa (tab Thông tin chung)\n${notice.goods}` : ""].filter((s) => s.trim()).join("\n\n") : "";
