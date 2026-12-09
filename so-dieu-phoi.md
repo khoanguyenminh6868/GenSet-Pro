@@ -14,12 +14,14 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 ## TRẠNG THÁI HIỆN TẠI (09/12/2026 00:35Z = 07:35 VN)
 
 - 03:10Z 09/12 hạn mức mở lại (Khoa tạm ngưng tới 10:11 VN), đã cho các phiên làm tiếp.
-- main = ac0c7577. Máy đã update-bot tới ac0c7577. Ngày 09/12 đã merge #1384–#1386, #1388, #1390–#1397, #1399, #1400, #1402–#1406.
+- main = 2113030a (máy đã update-bot). Ngày 09/12 đã merge #1384–#1386, #1388, #1390–#1397, #1399, #1400, #1402–#1406.
 - Cờ: GENBID_STD_ENGINE, GENBID_STD_CTL BẬT; GENBID_COMPOSED TẮT (gợi ý PR 1–4 + 3b đã merge; PR 3c = #1409 mở). Sau 3c: chạy thử 2–3 gói trên máy với cờ bật.
 - Bot máy KHOAMINIPC TẮT (đừng hỏi bật). Repo PUBLIC.
 
 PR mở, đang soát:
-- #1398 (69c8933b, D1+D2), #1401 (d0589857, sửa C1), #1407 (nên sửa của #1395): `session_011tAj4Nkzip8kvHWKt57Jaq` → trang-thai/soat-1398-1401-1407.md.
+- #1398, #1401, #1407 ĐÃ MERGE 03:16Z (soát lần 2 ĐẠT; nên sửa F1 của #1407 chưa giao); #1414 sao lưu bộ nhớ; main 2113030a, máy đã update-bot.
+- #1387 S1L2-R1 (2b38ded7, đã sửa L1): soát lại `session_011tAj4PVyNZjtwFb8jqyMSb` → trang-thai/soat-1387.md. Phiên tác giả chờ.
+- Brochure máy: đã test / verify xong, nhắn làm tiếp đo top 30 + PR.
 - #1409 Gợi ý PR 3c (phiên tác giả đã đóng; trang-thai/goi-y-pr3c.md), #1408 R325, #1412 R323 web: `session_011tAj4Pw1GTGo8hru9fJASL` → trang-thai/soat-1408-1409.md. Merge 3c xong → giao Codex nhóm D config-bot (opus, máy; xuất xứ / R249 / R237 đo top 30).
 - Codex C: #1413 R197, #1411, #1410: `session_011tAj4NrqxXZJxdV5FVMozY` → trang-thai/soat-nhom-c.md. Phiên C đã xong bước 1 (worktree wt-c-* xoá sau merge).
 - #1389 dung tích "a (b)" + rút allight: phiên máy `session_011tAj4RimNHm6qYPFjuBBpH` gộp ac0c7577 (đầu 6487d6da), đang đo top 30 (vài giờ) → xong giao soát.
