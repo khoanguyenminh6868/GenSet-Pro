@@ -436,3 +436,4 @@ Cập nhật 18:25Z 12/11: đăng kết quả check lại của IB2600601812 (co
 - 08/12/2026 (dem): #1381 Goi y PR 3 bo cau hinh tao sau check, S1/S2 (co tat) = 1d4bc562 (soat-1381.md; N1-N5 + Q1 sang PR 3b).
 - 08/12/2026 (dem): #1365 nap to hang lo 2 + #1367 lo 3 = e6c1a2b5 (soat-1365-1367.md).
 - 08/12/2026 (dem): #1383 nap to hang agy lo 4, 13 to = (soat-1383.md); #1382 Goi y PR 3b = 86aae704 (soat-1382.md).
+- 09/12/2026: merge #1394 genbid-sync R201–R212 (soat-1394.md lần 2), #1406 R313 (soat-1406.md), #1403 Publish + #1404 CI (soat-1403-1404.md), #1391 Gợi ý PR 4 web (soat-1391.md), #1405 nhóm C R073–R105 (soat-1405.md + so BCĐG thật khác 0); main ac0c7577; máy update-bot. Khoa chốt giữ fact tên thứ hai cột Yuchai (#1385).
