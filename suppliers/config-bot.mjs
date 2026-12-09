@@ -1146,8 +1146,8 @@ export function sourceBothPhases(supplierId, n, dir = path.join(ROOT, "sources")
 }
 // Số pha của một fact THD / ổn định điện áp (`SECTION_PHASE_KEYS`) ở nguồn ghi cả hai số pha (Khoa chốt 09/12/2026: "THD và điều chỉnh điện
 // áp ghi cho cấu hình ba pha chỉ dùng cho tổ máy 3 pha"; soát #1387 lần 3 L2a / L2b): 3, kể cả khi đề mục trang không ghi pha (Leroy-Somer
-// 1004 / 1010 / 1018, kwise 1002); dòng nằm dưới đề mục "Dedicated single-phase" (1015–1017, R121 ± 1 %) → "drop" (không dùng, chờ Khoa
-// chốt riêng bản một pha). Nguồn khác → null (theo số pha nguồn như mọi khoá).
+// 1004 / 1010 / 1018, kwise 1002); dòng nằm dưới đề mục "Dedicated single-phase" (1015–1017, R121 ± 1 %) → "drop" (không dùng cho tổ
+// máy nào, kể cả tổ máy 1 pha: Khoa chốt L2b 09/12/2026). Nguồn khác → null (theo số pha nguồn như mọi khoá).
 export function configPhaseOf(supplierId, n, key, line, dir = path.join(ROOT, "sources")) {
   if (!SECTION_PHASE_KEYS.has(key) || !sourceBothPhases(supplierId, n, dir)) return null;
   return sectionPhaseOf(supplierId, n, line, dir) === 1 ? "drop" : 3;
