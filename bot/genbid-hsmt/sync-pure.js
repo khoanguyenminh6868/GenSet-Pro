@@ -47,7 +47,8 @@ const ENGINE_SET_RE = /m[áa]y\s*n[ổo]\s*ph[áa]t\s*đi[ệe]n|m[áa]y\s*ph[á
 // 07/12/2026). The clause runs to the next ")", ";" or the end; the rest of the name is read as usual.
 const NOT_INCL_RE = /(?:không\s*(?:bao\s*)?gồm|ngoại\s*trừ)[^();]*/giu;
 const isGenset = (c) => { const n = String([].concat(c.bidName || c.pname || "")[0]).normalize("NFC").replace(NOT_INCL_RE, ""); return (GENSET_RE.test(n) || MPD_RE.test(n) || ENGINE_SET_RE.test(n)) &&(!PLANT_RE.test(n) || SET_RE.test(n)) && (!RENEW_RE.test(n) || SET_RE.test(n)); };
-const vnTime = (s) => (s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00").toISOString() : null);
+// A date the portal wrote wrong is null, not a RangeError that stops the whole run.
+const vnTime = (s) => { const d = s ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(s) ? s : s + "+07:00") : null; return d && !isNaN(d) ? d.toISOString() : null; };
 function histUrl(t) {
   const kq = has(t.inputResultId), P = HIST_PREFIX;
   const q = { p_p_id: P, p_p_lifecycle: 0, p_p_state: "normal", p_p_mode: "view", [`_${P}_render`]: "detail-v2", type: "es-notify-contractor", stepCode: kq ? "notify-contractor-step-4-kqlcnt" : "notify-contractor-step-2-kqmt",
@@ -733,7 +734,9 @@ function feedMerge(feed, found, { newOnly, knownElsewhere, nowMs }) {
           if (by.has(t.notifyNo)) {
             const n = by.get(t.notifyNo);
             if (Number(n.notifyVersion) > Number(t.notifyVersion)) amended.push(n);
-            next.push(n); updated.push(t.notifyNo); by.delete(t.notifyNo);
+            // The portal answering with an older version than the feed holds does not take the newer one back.
+            if (Number(n.notifyVersion) < Number(t.notifyVersion)) next.push(t); else { next.push(n); updated.push(t.notifyNo); }
+            by.delete(t.notifyNo);
           }
           else if (present.has(t.notifyNo) || (t.bidCloseDate && Date.parse(t.bidCloseDate) > nowMs)) next.push(t);
           else dropped.push(t.notifyNo);
