@@ -60,12 +60,13 @@ await (async () => {
     }
     // Kết quả chưa có danh sách nhà thầu: dùng giá mở thầu.
     if (!list.length) for (const o of opens) list.push({ name: o.contractorName, taxCode: tax(o.contractorCode), bidPrice: o.lotPrice ?? null, discount: o.discountPercent ? `${o.discountPercent}%` : "", priceAfterDiscount: o.lotFinalPrice ?? null, won: o.succBidderYn === "Y",
-      note: o.succBidderYn === "Y" ? `Trúng thầu, giá trúng ${vnd(o.succBidderPrice ?? o.lotFinalPrice)}` : o.noSuccBidderRson ? `Không được chọn: ${o.noSuccBidderRson}` : "" });
+      note: [multi && (kq.lotResultDTO || []).find((l) => l.lotNo === o.lotNo)?.lotName, o.succBidderYn === "Y" ? `Trúng thầu, giá trúng ${vnd(o.succBidderPrice ?? o.lotFinalPrice)}` : o.noSuccBidderRson ? `Không được chọn: ${o.noSuccBidderRson}` : ""].filter(Boolean).join(" · ") });
     return { notifyNo, list: ranked(list), at, source: "muasamcong (kết quả lựa chọn nhà thầu)", auto: true, final: true,
       packagePrice: kq.bidPrice ?? null, decisionNo: kq.decisionNo || "", decisionDate: kq.decisionDate || "", url: location.href, reportFiles };
   }
   if (mt?.bidSubmissionDTOList?.length) {
     const list = [];
+    const lots = Math.max(0, ...mt.bidSubmissionDTOList.map((s) => s.lotNoValueDTOList?.length || 0)); // gói nhiều phần: nhà thầu chỉ dự một phần vẫn ghi tên phần
     for (const s of mt.bidSubmissionDTOList) {
       // Một phần lô: giá có khi chỉ nằm ở phần, không ở nhà thầu (history-extract.js đọc phần).
       const many = s.lotNoValueDTOList?.length > 1, only = many ? null : s.lotNoValueDTOList?.[0];
@@ -74,7 +75,7 @@ await (async () => {
         list.push({
           name: s.contractorName, taxCode: tax(s.contractorCode), bidPrice: (l ? l.lotPrice : s.bidPrice ?? only?.lotPrice) ?? null,
           discount: sale ? String(sale) : "",
-          priceAfterDiscount: (l ? l.lotFinalPrice : s.bidFinalPrice ?? only?.lotFinalPrice) ?? null, won: false, note: l ? l.lotName : "",
+          priceAfterDiscount: (l ? l.lotFinalPrice : s.bidFinalPrice ?? only?.lotFinalPrice) ?? null, won: false, note: (l || (lots > 1 ? only : null))?.lotName || "",
         });
       }
     }
