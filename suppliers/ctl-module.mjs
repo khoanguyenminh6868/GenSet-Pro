@@ -74,6 +74,10 @@ export function denies(line, re) {
   const l = NFKC(line), g = new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
   for (const m of l.matchAll(g)) {
     const before = l.slice(0, m.index), after = l.slice(m.index + m[0].length);
+    // Not a denial of this line's function (soát #1445 N1): a parameter value ("0: no SMS …", "Default: … (not J1939)"), a general
+    // sentence about other controllers ("controllers without RS485"), a clause that names an exception ("except for GC315 that has no …").
+    if (/\bexcept(?:\s+for)?\b[^.;]*$/i.test(before) || /\b(?:controllers?|models?|versions?|units?|variants?)\s+(?:without|with\s+no)\b[^.;]*$/i.test(before)
+      || /(?:^|[|;])\s*\d+\s*[:=]\s*(?:no|without)\b[^.;]*$/i.test(before) || /\bdefault\s*:[^.;]*$/i.test(before)) continue;
     if (/(?:\bno|\bwithout|\bnot\s+have|\bnot\s+equipped\s+with|\(\s*not|不支持|没有|无)\s*(?:an?\s+|any\s+|the\s+)?(?:built[\s-]in\s+|insulated\s+|serial\s+)?$/i.test(before)) return true;
     if (new RegExp(String.raw`^(?:bus)?${BETWEEN}not\s+(?:available|supported|fitted|present|equipped|included|provided)\b`, "i").test(after)) return true;
   }
@@ -95,7 +99,11 @@ const VARIANT_FEATURES = Object.entries(FID_SUBS).map(([id, ks]) => ({ id, re: n
 // A model named in a maker's own text without the maker's name before it: "GC315 Plus version with RS232", "(Only GC315Plus
 // and GC400x)", "Not available on GC315, GC315Link".
 const said = (text) => NFKC(text).toUpperCase().replace(/\s+(PLUS|LINK|MAINS)\b/g, "$1").replace(/\b(GC\d{3})X\b/g, "$1");
-const saysModel = (text, model) => new RegExp(`(?<![A-Z0-9])${model}(?![A-Z0-9])`).test(said(text));
+// Explicit exception (Khoa 09/12/2026, Q1 of review #1445): GC315 (base) HAS CAN (J1939) per the current datasheet (sices 1002:
+// "1 CANBUS port | GC315"); the sentences of the older Technical Manual GC315-GC400 ("As GC315 does not have CANBUS", "CAN-BUS (JO)
+// connection – not available for GC315") do not apply.
+const CAN_EXCEPT = [{ title: /\bGC315-GC400\b/i, model: "GC315", sub: "CAN" }];
+const saysModel =(text, model) => new RegExp(`(?<![A-Z0-9])${model}(?![A-Z0-9])`).test(said(text));
 // The facts of one controller maker, sheet by sheet ([{ t, facts: [{ model, f }] }], controllerSheetFacts) → [{ model, f }] in
 // the same order, a fact that cannot show some functions copied with `lacks` (this line) and `hasNot` (the model has not got
 // them, said by a sheet that names which variants have them: applies to every line of the model).
@@ -119,16 +127,21 @@ export function withLacks(sheets = []) {
     if (!who) continue;
     for (const sub of SUBS.filter((s) => !s.mod || s.k === "Ethernet")) {
       if (!denies(row, sub.src)) continue;
-      for (const m of all) if (saysModel(who, m)) add(not, m, [sub.k]);
+      for (const m of all) if (saysModel(who, m) && !CAN_EXCEPT.some((x) => x.model === m && x.sub === sub.k && x.title.test(t.title || ""))) add(not, m, [sub.k]);
     }
   }
   return sheets.flatMap(({ t, facts }, i) => facts.map(({ model, f }) => {
     // A manual shared by variants (Mecc Alte GC315 / Plus / Link / GC400): a line gives a function only to a model it names.
-    const shared = sharedManual(t.title) && !baseGC315Line(t.title, model, f.line) && !saysModel(f.line, model);
+    // Plus / Link are not bound by the "line must name the model" rule (soát #1445 C2: the datasheet's broken table puts the model name
+    // on another line, so Plus lost Ethernet / SNMP / CAN / USB and Link GSM / CAN / USB): only the sentences that say "Not available on / Only …" (hasNot) apply.
+    const shared = sharedManual(t.title) && !/^GC315(?:PLUS|LINK)$/.test(model) && !baseGC315Line(t.title, model, f.line) && !saysModel(f.line, model);
     const hasNot = [...(not.get(model) || [])];
     // Without an Ethernet port, what a line says goes over it (SNMP, "Modbus/TCP") is another variant's.
     const overIp = hasNot.includes("Ethernet") && /\bTCP\b|\/TCP|\bSNMP\b/i.test(f.line) && !/\bRTU\b|RS-?485/i.test(f.line) ? ["Modbus", "BMS", "SNMP", "Internet"] : [];
-    const lacks = shared ? SUBS.map((s) => s.k) : [...new Set([...hasNot, ...overIp, ...(here.get(`${i}|${model}`) || [])])];
+    const base = [...hasNot, ...overIp, ...(here.get(`${i}|${model}`) || [])];
+    // No RS485 → what the line says goes over RS485 (Modbus RTU, BMS) is not there either (soát #1445 N2).
+    const overRs = base.includes("RS485") && /RS-?485/i.test(f.line) ? ["Modbus", "BMS"] : [];
+    const lacks = shared ? SUBS.map((s) => s.k) : [...new Set([...base, ...overRs])];
     return { model, f: lacks.length ? { ...f, lacks, ...(hasNot.length ? { hasNot } : {}) } : f };
   }));
 }
