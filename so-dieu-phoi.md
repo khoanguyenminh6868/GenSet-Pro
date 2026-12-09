@@ -25,7 +25,7 @@ Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn
 
 PR mở / đang sửa:
 - #1387 (tờ đầu phát theo số pha), #1418 (brochure), #1439 (nên sửa bot), #1446 (R321 hsmttext textSet) MERGED ~10:00Z; Update-GenBidBot đã chép 6 tệp bot (main 576690cc). Nhỏ còn: #1387 nhãn cột 1 pha LS thiếu điện áp; #1439 tên phần trong reason có thể khớp regex techOut (bidprice.js); #1446 N2 đoạn mồ côi.
-- #1445 E R137 (BĐK câu phủ định / biến thể): soát KHÔNG ĐẠT (C1 xung đột main, C2 GC315 Plus / Link mất chức năng thật; N1 denies quá rộng, N2 RS485 → Modbus) → trả nhóm E sửa. Top 30 0 đổi, Gợi ý đã lưu 0 đổi. CHỜ KHOA Q1: GC315 gốc có CAN không (datasheet 1002 có, manual 1003 không); đề xuất theo datasheet + ngoại lệ tường minh.
+- #1445 E R137 (BĐK câu phủ định / biến thể): soát KHÔNG ĐẠT (C1 xung đột main, C2 GC315 Plus / Link mất chức năng thật; N1 denies quá rộng, N2 RS485 → Modbus) → trả nhóm E sửa. Top 30 0 đổi, Gợi ý đã lưu 0 đổi. Khoa chốt Q1 (09/12): GC315 gốc CÓ CAN theo datasheet 1002; câu manual 1003 là ngoại lệ tường minh, không áp.
 - Nhóm A: #1440, #1442, #1443 MERGED 09:40Z (Supplier publish tự đăng lại bản chuẩn; SQL R024 trong mô tả #1443 Khoa tự áp).
 Phiên đang chạy khác:
 - Codex (máy): nhóm A XONG hết (#1447 MERGED 10:2xZ, Supplier publish tự đăng lại dấu; nit N3 bỏ cụm "theo tài liệu hãng" khi NCC chưa chào); E `session_011tAj4QfLhxA6ZfCmBuzNyi` (R137, R289, R292, R300–R306, R154 + R276, PR gộp nên sửa); D `session_011tAj4NtsVoXebENyUCujhB` (R228–R273 từ main sau #1430; xuất xứ / R249 / R237 đo top 30). Nên sửa bot: #1439 xong (44669673), đang soát cùng #1441; merge xong chép goods-read.js, bidders-extract.js, ocr-pdf.js sang máy bot (Update-GenBidBot).
