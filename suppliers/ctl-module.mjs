@@ -87,8 +87,12 @@ export function ctlShows(line, sub) {
   const l = String(line || "");
   // A table-of-contents line (dot leaders + page number) only names a chapter: no evidence (soát #1445 lần 2, N2).
   if (!l || moduleIn(l).length || EXT.test(l) || /(?:\.{4,}|…+|·{3,})[\s.…·]*\d+\s*$/.test(l)) return null;
-  if (sub.src.test(l) && !denies(l, sub.src)) return { line: l, via: null };
-  if (sub.via && sub.via.test(l) && !denies(l, sub.via)) return { line: l, via: l.match(sub.via)[0] };
+  // A bare section heading in the body ("13.5 CUMMINS GCS-MODBUS": number + short capitals, no verb) only names a chapter either (E1/N2, soát #1457).
+  if (/^\s*\d+(?:\.\d+)*\.?\s+[A-Z0-9][A-Z0-9 \-\/&()]{1,60}\s*$/.test(l)) return null;
+  // "Cummins QSK-MODBUS / GCS-MODBUS" is the engine ECU's protocol name (an engine type the controller reads), not the controller's own port.
+  const t = l.replace(/\b[A-Z0-9]{2,}-MODBUS\b/g, " ");
+  if (sub.src.test(t) && !denies(t, sub.src)) return { line: l, via: null };
+  if (sub.via && sub.via.test(t) && !denies(t, sub.via)) return { line: l, via: t.match(sub.via)[0] };
   return null;
 }
 // The same of a fact of the controller's datasheet: `lacks` = the functions this line cannot show for this model (withLacks).
