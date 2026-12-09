@@ -1,0 +1,143 @@
+lines tested 314707 diff 586
+107 [12] -> [] | suppliers/cn/changchai.json:  "| 启动系统 | 12V电启动", || suppliers/cn/changchai.json:  "| 启动系统 | DC12V电启动", || suppliers/cn/changchai.json:  "| 启动系统 | DC12V电启动",
+76 [10500] -> [] | suppliers/cn/faraday-wuxi.json:  "title": "四极 10500V高压发电机-无锡法拉第电机有限公司", || suppliers/sources/cooltech-shanghai/2.md: 10.5kV高压柴油发电机组KC3000EH×4台 || suppliers/sources/cooltech-shanghai/2.md: 10.5kV高压柴油发电机组KC2750H×8台
+39 [24] -> [] | suppliers/cn/sanq-power.json: 发电机：斯坦福PI734F控制系统：DSE8610 MKII带并机功能启动马达：24V出口国：智利..." || suppliers/cn/sanq-power.json: 发电机：斯坦福PI734F控制系统：DSE8610 MKII带并机功能启动马达：24V出口国：智利..." || suppliers/cn/sanq-power.json: 发电机：斯坦福PI734F控制系统：DSE8610 MKII带并机功能启动马达：24V出口国：智利...",
+37 [1500] -> [] | suppliers/CLAUDE.md: 4) "18kw/1500" chỉ đọc 18 kW, KHÔNG gán 1500 v/p (nguồn không ghi  || suppliers/bo-doc-9-mau.test.mjs: 'Rated power output (kW@RPM)' = 47 kW ở 1500 v/p (penlucky n116)", || suppliers/bo-doc-9-mau.test.mjs: est("B1: '24kW At 1500R.P.M.' = 24 kW ở 1500 v/p (hosem-power n136
+17 [12,24] -> [] | suppliers/sources/lees-power/1119.md: 配电路保护功能。适用于12V或24V发动机电气系统。远程 || suppliers/sources/lees-power/1120.md: 配电路保护功能。适用于12V或24V发动机电气系统。远程 || suppliers/sources/lees-power/1121.md: 配电路保护功能。适用于12V或24V发动机电气系统。远程
+16 [1] -> [] | bot/test/sync-rules.test.mjs:  máy 300MW", "Đại tu Máy phát Diezen số 1 và số 2 - Nhiệt điện  || suppliers/CLAUDE.md: 5" ghép thành 1025 (PR B, trước đó tách 1 và 25). Soát: `genbid || suppliers/CLAUDE.md: nh + mô-đun tốt nhất, cùng cách chấm) − 1 và ≥ 1 (PR 3, Khoa 20
+16 [13800] -> [] | suppliers/cn/faraday-wuxi.json:  "title": "四极 13800V高压发电机-无锡法拉第电机有限公司", || suppliers/sources/faraday-wuxi/101.md: 四极 13800V高压发电机 || suppliers/sources/faraday-wuxi/102.md: 四极 13800V高压发电机-无锡法拉第电机有限公司
+12 [1800] -> [] | suppliers/CLAUDE.md: dòng; Baudouin đuôi "/6" = 1800 v/p, 60 Hz) → loại dò || suppliers/CLAUDE.md: ác cùng động cơ không đè. Trước đó dòng 1800 v/p không có chữ Hz n || suppliers/CLAUDE.md: ối 22/11/2026: WPG660 6M31G660/6 là bản 1800 v/p). `\b` không chạy
+11 [2] -> [] | suppliers/CLAUDE.md: g mã thật (baifa 3 "DC13 505A"; elitech 7 / victory 2 vào JE493…) || suppliers/bidprice-rest.test.mjs:  assert.equal(st.all.n, 2); // K2 và N1; K1 chưa chốt || suppliers/cn/hgi-generators.json: Thuộc Baker Hughes: máy phát (đầu phát) 2 và 4 cực làm mát bằng
+11 [220,380] -> [] | suppliers/cn/hutai-fujian.json:  "title": "5-6KW风冷柴油发电机组220/380v双电压移动式备用电源小功率-互泰发电机" || suppliers/sources/hutai-fujian/101.md: Prev ：5-6KW风冷柴油发电机组220/380v双电压移动式备用电源小功率 || suppliers/sources/hutai-fujian/101.md: 5-6KW风冷柴油发电机组220/380v双电压移动式备用电源小功率
+9 [110,13.8] -> [110,13800] | suppliers/cn/elitech-power.json:  "| Voltage Output | 110V – 13,800V", || suppliers/cn/elitech-power.json:  "| Voltage Output | 110V – 13,800V", || suppliers/cn/elitech-power.json:  "| Voltage Output | 110V – 13,800V (custom winding ava
+8 [1.5] -> [] | bot/test/sync-text.test.mjs:  assert.deepEqual(P.numsOf("12,5 kVA; 125 kVA; 1.500 vòng; 1,500 || suppliers/cham-so-ncc-khac.test.mjs: s(cfg("6BTA5.9G5", [chk("Tốc độ quay", "1.500 v/p")]), REQS, OTHER) || suppliers/config-bot.mjs:  within its own clause: "… khí làm mát; 1.500 vòng/phút; dung tích 
+7 [3] -> [] | bot/claude/memory/vercel-sandbox.md: 03 với lệnh sandbox). Lo || suppliers/mins-line-size.test.mjs: equal(engineMins("Động cơ: số xy lanh ≤ 3 và tổng dung tích xy  || suppliers/spec-readers.test.mjs: biến (x + ".mjs") lớp 1 không thấy (lớp 3 vẫn thấy nếu hàm của 
+7 [1500,1800] -> [] | suppliers/cn/lister-petter.json: iesel phát điện Earth Max 1020–2220 kW (1500/1800 vòng/phút), cho tổ má || suppliers/cn/ricardo-weifang.json: iesel 'Ricardo' cho máy phát 10–350 kW, 1500/1800 vòng/phút, kèm tổ máy || suppliers/config-bot.mjs: // Đuôi mã Baudouin: "/5" = 1500 v/p (50 Hz), "/6" = 1
+6 [4] -> [] | suppliers/cand-disp-round.test.mjs: test("DP222CB: 21,9 × 4 và 21,927 là MỘT nhóm || suppliers/controllers-features.test.mjs:  // DEIF AGC-4 và Woodward easYgen-3 || suppliers/gop-trung-ma.test.mjs: Bổ sung 24/11/2026 (trung-ma-28.md nhóm 4 và 21): dữ liệu thật 
+6 [110,11] -> [110,11000] | suppliers/cn/elitech-power.json:  "| Voltage Output | 110V – 11,000V", || suppliers/cn/elitech-power.json:  "| Voltage Output | 110V – 11,000V", || suppliers/sources/elitech-power/157.md: | Voltage Output | 110V – 11,000V
+6 [6300] -> [] | suppliers/cn/faraday-wuxi.json:  "title": "四极6300V高压发电机-无锡法拉第电机有限公司", || suppliers/sources/faraday-wuxi/106.md: 四极6300V高压发电机-无锡法拉第电机有限公司 || suppliers/sources/faraday-wuxi/106.md: 四极6300V高压发电机
+6 [6] -> [] | suppliers/cn/gdf-guangzhou.json: ơ diesel tốc độ trung bình 550–2000 kW (6 và 9 xi lanh)", || suppliers/depco-sua.test.mjs: trị số đông (4006-23TAG3A: 6 ×25, depco 6 và 8)", () => { || suppliers/drafts/gdf-guangzhou.json: ơ diesel tốc độ trung bình 550–2000 kW (6 và 9 xi lanh)",1],["T
+6 [400,230,4] -> [400,230] | suppliers/cn/kente-power.json:  "| Genset líkan | 50HZ PF=0,8 400/230V 3fasa 4víra | Vélar || suppliers/cn/kente-power.json:  "| Genset líkan | 50HZ PF=0,8 400/230V 3fasa 4víra | Vélar || suppliers/fixtures/so-dong-lam-tron.json:  "| Genset líkan | 50HZ PF=0,8 400/230V 3fasa 4víra | Vélar
+4 [30] -> [] | bot/claude/memory/chuan-hoa-datasheet.md: ùng số đó → PR thêm dữ liệu phải đo top 30 và soát dòng "hết bị  || bot/claude/memory/dieu-phoi-bay.md: rong cn/; đối chiếu bản ghi MỚI vào top 30 với dòng nguồn và phâ || bot/claude/memory/kiem-cheo-toan-bo.md: t buộc, PR dữ liệu của bot sẽ kẹt). Top 30 vẫn đo tay: script ở 
+4 [8] -> [] | suppliers/CLAUDE.md: hk-off` / `off-cmp`): `check` không cắt 8 và giữ mọi bản sao BĐ || suppliers/bcdg.test.mjs: l(want, [4, 5, 6, 7, 8, 9, 10, 11]); // 8 và 10 nhắc TN-HA; 12  || web/catalog.js: i lanh nhưng cùng bảng ghi Arrangement V8 và 132 × 145 × 8 = 15
+4 [7] -> [] | suppliers/bidprice-prompt.md:  cùng nhóm (G7 với G7, Trung Quốc vớ || suppliers/bidprice-prompt.md: hiếm phần lớn giá), khác nhóm xuất xứ (G7 với Trung Quốc), hoặc || suppliers/dau-phat-hang-d.test.mjs: 1/2026), thương hiệu Anh; dải ngoài S4–S7 vẫn Trung Quốc; Mecc 
+4 [1000] -> [] | suppliers/cn/pushi-power.json: y khí công suất lớn (dòng 1000–1500 kW, 1000 vòng/phút), năng lực  || suppliers/cn/stemac.json: xt": "Tổ máy diesel và khí; dòng DUOGEN 1000 và 1400 kVA", || suppliers/drafts/pushi-power.json: y khí công suất lớn (dòng 1000–1500 kW, 1000 vòng/phút), năng lực 
+4 [230,400] -> [] | suppliers/cn/senci-jiangsu.json:  "| 发电机额定电压（V） | 230/400V等功率 | 相数 | 三相", || suppliers/sources/senci-jiangsu/101.md: | 发电机额定电压（V） | 230/400V等功率 | 相数 | 三相 || suppliers/specs/senci-jiangsu.json:  "| 发电机额定电压（V） | 230/400V等功率 | 相数 | 三相",
+4 [50] -> [50000] | suppliers/cn/sices.json:  "Max. measurable voltage = 50.000V (by external VT).", || suppliers/datasheets/sices.json:  "Max. measurable voltage = 50.000V (by external VT).", || suppliers/sources/sices/1004.md: Max. measurable voltage = 50.000V (by external VT).
+4 [400] -> [] | suppliers/domain.test.mjs: , T), false); // hai tên gói không ghi: 400 và 440 là hai cỡ || suppliers/domain.test.mjs: "500 liên tục; 550 dự phòng" là một cỡ; 400 và 450 (12,5%) là hai || suppliers/sources/cooltech-shanghai/2.md: 400V柴油发电机组KC2500ECa×10台
+4 [25] -> [25000] | suppliers/sources/sices/2001.md: Max. measurable voltage = 25.000V (by e || suppliers/sources/sices/2001.md: Max. measurable voltage = 25.000V (by external TV).  || suppliers/sources/sices/2003.md: Tensione max. misurabile = 25.000V (con trasformatori 
+4 [108] -> [] | web/catalog.js: /H] số cyl của tờ riêng lệch bảng tổng n108 và cn/ không có tờ hã || web/catalog.js: /H] số cyl của tờ riêng lệch bảng tổng n108 và cn/ không có tờ hã || web/catalog.js: /H] số cyl của tờ riêng lệch bảng tổng n108 và cn/ không có tờ hã
+3 [110] -> [] | suppliers/cand-prime-band.test.mjs: c: prime 95 / standby 105 không vào gói 100 kVA, prime 100 / stand || suppliers/sources/huazhong-weifang/2005.md: 下一个 : WFHUAZHONG出口定制单相110V静音全自动发电机组30KW 40KW 5 || suppliers/sources/huazhong-weifang/2006.md: 上一个 : WFHUAZHONG出口定制单相110V静音全自动发电机组30KW 40KW 5
+3 [9001] -> [] | suppliers/cn/dingbo.json: ất nhập khẩu trực tiếp; quản lý theo ISO9001 và ISO14001", || suppliers/cn/firstall-power.json:  "Trang chủ ghi quản lý theo yêu cầu ISO9001 và IATF16949, không g || suppliers/drafts/firstall-power.json: ["Trang chủ ghi quản lý theo yêu cầu ISO9001 và IATF16949, không g
+3 [380,220,1.5] -> [380,220] | suppliers/dau-phat-hang.test.mjs:  { code: "frequency", requirement: "380/220 V; 50 Hz; ≤ 1.500 vòn || suppliers/volts-in.test.mjs:  assert.deepEqual(voltsIn("380/220V; 1.500 vòng/phút"), [380, 22 || web/test/fixtures/seed.json: bảo vệ: IP23\nĐầu phát: Điện áp: 3 pha, 380/220V\nĐầu phát: Tốc độ: 
+3 [6300,10500] -> [] | suppliers/sources/zhengchi-power/101.md: 方案，通过持续的研发和技术投入，目前，公司拥有内燃发电设备性能实验中心， 高压机6.3/10.5KV测试室，燃气测试室，环境温度模拟测试室， || suppliers/sources/zhengchi-power/161.md: 方案，通过持续的研发和技术投入，目前，公司拥有内燃发电设备性能实验中心， 高压机6.3/10.5KV测试室，燃气测试室，环境温度模拟测试室， || suppliers/sources/zhengchi-power/162.md: 方案，通过持续的研发和技术投入，目前，公司拥有内燃发电设备性能实验中心， 高压机6.3/10.5KV测试室，燃气测试室，环境温度模拟测试室，
+3 [502] -> [] | web/api/test/bcdg.test.mjs: test("Lỗi mạng khi cấp liên kết → 502 với thông báo lỗi", a || web/api/test/ingest.test.mjs: est("Lỗi đọc khi kiểm yêu cầu mới hơn → 502 và không ghi gì", asy || web/api/test/webreq.test.mjs: chỉ đọc đúng các khoá bị huỷ; lỗi đọc → 502 và không ghi gì", asy
+2 [2200] -> [] | suppliers/CLAUDE.md: tốc độ động cơ: chặn nhầm ZS195 2000, ZS1100 2200 v/p. Dải L/h theo kW  || suppliers/spec-value-rules.json: dOf vì chặn nhầm số thật (ZS195 2000, ZS1100 2200 v/p của zhengdian n10
+2 [0.8] -> [] | suppliers/alt-make-ask.test.mjs: Power kVA' trên 'Standby | Prime'): cặp 0,8 vẫn bị veto như trước || web/CLAUDE.md: In(…, strict)`: chỉ ghép khi đúng hệ số 0,8 và không cùng hậu tố.
+2 [116] -> [] | suppliers/bang-doc-ma-hang.test.mjs: test("bảng thật: sunkings n116 và westinpower n1117  || suppliers/conductorjasa-mesin.test.mjs: test("bảng 4 cột của n116 và dòng mà tên là mã 
+2 [3000] -> [] | suppliers/bo-doc-9-mau.test.mjs: ưới '额定功率/转速（kw/rpm）' = dải 75–118 kW ở 3000 v/p (yunnei-power n10 || suppliers/mins-thieu.test.mjs:  Loại động cơ: 4 thì 2 xi lanh- Tốc độ: 3000 vòng/phút\n* Hàng hóa
+2 [1600] -> [] | suppliers/cand-disp-c.test.mjs: ai / liangzi / pengpai cùng ô 2900*1100*1600 và cùng 9,36 L từng l || suppliers/cand-disp-c.test.mjs:  // Từ #941: jinjia-power 3100×1150×1600 và victory-generator 
+2 [250] -> [] | suppliers/cand-disp-c.test.mjs:  assert.ok(d, "dòng LZ- V250 vẫn bị loại"); || web/test/misc.spec.mjs:  test("lọc số Công suất: >200 giữ gói 250 và 1000 kVA ở tab Mới
+2 [2250] -> [] | suppliers/cfg-r3.test.mjs: ", "Quá tốc độ đầu phát", "Quá tốc độ ≤ 2250 v/p"), Q("alt_bearing || suppliers/dau-phat-hang.test.mjs: em: "Quá tốc đầu phát", requirement: "≤ 2250 vòng/phút", part: "al
+2 [1500,1500] -> [] | suppliers/cham-so-ncc-khac.test.mjs:  const keep = [chk("Tốc độ quay", "1500 v/p", { sourceQuote:  || suppliers/cham-so-ncc-khac.test.mjs:  chk("Tốc độ quay", "1500 v/p", { parts: [{ ite
+2 [500,514] -> [] | suppliers/cn/everllence.json:  hai nhiên liệu 51/60DF tới 20.700 kWm, 500/514 vòng/phút, 50/60 Hz c || suppliers/drafts/everllence.json:  hai nhiên liệu 51/60DF tới 20.700 kWm, 500/514 vòng/phút, 50/60 Hz c
+2 [80] -> [] | suppliers/cn/kofo.json:  cơ diesel 10–360 kW, bốn dòng R, 100, Y80 và Steyr (斯太尔)", || suppliers/drafts/kofo.json:  cơ diesel 10–360 kW, bốn dòng R, 100, Y80 và Steyr (斯太尔)", 1], 
+2 [1500,3000] -> [] | suppliers/cn/stephill.json:  "text": "Máy phát xăng, diesel 1500/3000 vòng/phút, máy hàn (A || suppliers/drafts/stephill.json:  "str": [["Máy phát xăng, diesel 1500/3000 vòng/phút, máy hàn (A
+2 [8,12,16,20,1500,1800] -> [8,12,16,20] | suppliers/cn/yipu-power.json: 3 MW và động cơ khí đốt nghèo 0,8–2 MW (8V/12V/16V/20V), 1500/ || suppliers/drafts/yipu-power.json: 3 MW và động cơ khí đốt nghèo 0,8–2 MW (8V/12V/16V/20V), 1500/
+2 [114] -> [] | suppliers/cot-chep-lech.test.mjs:  — cột chép lệch của victory-generator n114 và agestar (Khoa 01/1 || web/catalog.js:  // n114 và agestar (n104 / n1
+2 [100] -> [] | suppliers/cover-config.test.mjs: test("powerRead: gói nhiều cỡ (100 và 400 kVA, cách nhau > 15%)  || suppliers/domain.test.mjs: es("110"), null); // không đơn vị, giữa 100 và 130: có thể là L h
+2 [50] -> [] | suppliers/freq-both.test.mjs:  "Tần số 50 và 60 Hz", || suppliers/ratings-pi7.test.mjs: (Winding 12): tên model lấy từ tiêu đề; 50 và 60 Hz", () => {
+2 [113] -> [] | suppliers/s6-yd4kd.test.mjs: động cơ "YD4KD(YD485D)" của comappower n113 và yanan-power || web/catalog.js: ích ghi; WP6D152E310 ở hanyang-weifang n113 và fukangsi-yangzhou 
+2 [110,220,400,480] -> [110,220,400] | suppliers/sources/shengfeng-fuan/105.md: 额定电压可选110V、220V、400V、480V等，频率50Hz或60HZ，发电机采用无 || suppliers/sources/shengfeng-fuan/106.md: 额定电压可选110V、220V、400V、480V等，频率50Hz或60HZ，发电机采用无
+2 [200,6.6] -> [200,6600] | suppliers/sources/yanmar/1.md:  supports a broad voltage spectrum from 200 V low-voltage up to 6 || suppliers/sources/yanmar/101.md:  supports a broad voltage spectrum from 200 V low-voltage up to 6
+2 [6.3] -> [6300] | suppliers/volts-in.test.mjs: test("điện áp trung thế viết 6.300V không được coi là t || suppliers/volts-in.test.mjs:  code: "voltage", requirement: "Điện áp 6.300V, 3 pha" }), null);
+2 [115] -> [] | web/CLAUDE.md: ropspec-cyl #1295 cùng dòng], GIỮ 110 X 115 vì × 6 khớp waeta-fuj || web/catalog.js: /M] số cyl của tờ riêng lệch bảng tổng n115 và cn/ không có tờ hã
+2 [401] -> [] | web/api/test/ingest.test.mjs: test("Chỉ POST; thiếu hoặc sai token 401 và không đụng Supabas || web/api/test/specstd.test.mjs:  has / ids sai thì 400; thiếu token thì 401 và không đọc", async 
+2 [1280] -> [] | web/test/README.md: ô chọn Thông số, bản chuẩn lỗi; desktop 1280 và mobile 375 (chữ kh || web/test/spec-std.spec.mjs: y ngay không cần cuộn ngang. Cả desktop 1280 và mobile 375 (trang 
+2 [1500,220,380] -> [220,380] | web/test/fixtures/seed.json: ệ số công suất, tần số, điện áp: Tốc độ 1500 vòng/phút; hệ số công || web/test/fixtures/seed.json: ≥180kVA.\nTổ máy phát điện
+1 [4.6] -> [] | bot/claude/memory/argon-delegate.md: p `agy` chỉ hiện nhóm Free/Plus (Claude 4.6 và GPT-OSS bị gỡ 18/1
+1 [600] -> [] | suppliers/CLAUDE.md: "≥ 19"; model HSMT nêu đích danh bị trừ 600 vì `isNamed`) và chốt
+1 [10500,220,1200,1450] -> [10500,220] | suppliers/CLAUDE.md: đổi) chặn nhầm nhiều số đúng (cao thế 10,5 kV, 220 V 60 Hz, dòng 
+1 [6.3,6300,6300,1.5,2015,2015] -> [6300,6300,6300,2015] | suppliers/CLAUDE.md: (`voltsIn`, test `volts-in.test.mjs`): "6.300V" là 6300 V, "6,3 kV
+1 [12,22] -> [12] | suppliers/CLAUDE.md: uled: layout`): theo ô của chính dòng ("12.V", "6.L", cột số xi 
+1 [825,5] -> [] | suppliers/CLAUDE.md: /5 (6M33G825/5)` lấy tỉ số nén của 6M33G825/5 vì tờ Koten `source
+1 [23,11,2026] -> [] | suppliers/alt-make-ask.test.mjs: -test suppliers/*.test.mjs — Khoa quyết 23/11/2026 về baifa:
+1 [4101999999] -> [] | suppliers/bcdg.test.mjs:  assert.ok(!mentionsUs("Mã số 4101999999 và 12345678901234"));
+1 [2400393199] -> [] | suppliers/bcdg.test.mjs: verdict fail trừ IB2400564384 (rỗng); IB2400393199 và IB2600374560 trích
+1 [200] -> [] | suppliers/bdk-ten-tat.test.mjs:  // IG200 vẫn không gắn, Inteli
+1 [2,3,1] -> [] | suppliers/bidprice-rest.test.mjs: t.all, { n: 4, one: 3, again: 3 }); // G2 và G3 và G4 đều có to
+1 [20] -> [] | suppliers/cand-china-plant.test.mjs: test("candidates: loại ở G7/EU, giữ ở G20 và gói không đòi nhóm
+1 [2280] -> [] | suppliers/cand-disp-c.test.mjs: wer): jinjia + yunding cùng ô 4000*1650*2280 và cùng 23,88 → một p
+1 [1.496] -> [] | suppliers/cand-disp-round.test.mjs: test("403D15G: 1,496 và 1,5 trước chia phi
+1 [1800,1500] -> [] | suppliers/cand-freq-speed.test.mjs: test("gói 50 Hz: dòng 1800 v/p bị loại; dòng 150
+1 [132] -> [] | suppliers/cand-prime-band.test.mjs: cũng so bằng prime (prime 120 / standby 132 vào, prime 121 không)
+1 [800] -> [] | suppliers/catalog-manufacturing.test.mjs: tiền tố hãng, hậu tố "series"); easYgen-800 và dòng không nêu vẫn
+1 [2700] -> [] | suppliers/cfg-r3.test.mjs: , [Q("other", "Quá tốc độ", "Quá tốc độ 2700 v/p")], A).checks.len
+1 [1500,1500,1800] -> [] | suppliers/cham-so-ncc-khac.test.mjs:  for (const req of ["≥ 1500 v/p", "tối thiểu: 150
+1 [1500,1500,1500,1500,1500,1800,1500] -> [] | suppliers/cham-so-ncc-khac.test.mjs:  for (const req of ["1800 - 1500 v/p", "từ 1800 đến 15
+1 [22] -> [] | suppliers/chuan-hoa-329.test.mjs: test("cách điện hai phương án: H + IP22 và F + IP21, không ch
+1 [45001] -> [] | suppliers/cn/fdk-energy.json:  "text": "Theo hãng: đạt ISO9001, ISO45001 và CE",
+1 [1998] -> [] | suppliers/cn/quanchai.json: "Trang ghi hai năm thành lập khác nhau (1998 và 1949) nên để trống
+1 [8528] -> [] | suppliers/cn/weichai-power.json: . Trang này ghi tổ máy Weichai theo ISO 8528 và GB/T2820, dải 10-4
+1 [13] -> [] | suppliers/cn/yuchai.json:  "text": "Ở nước ngoài có 13 văn phòng, 224 đại lý
+1 [1,1] -> [] | suppliers/config-bot.mjs:  o, a, `Có bản ${n} ổ đỡ (tờ hãng có cả 1 và 2 ổ đỡ)`, `model c
+1 [4.16] -> [] | suppliers/cot-chep-lech.test.mjs:  // build(): WP4D66E201 từ hoà 4.5 | 4.16 về 4.5, WP4D66E200 mấ
+1 [3,495] -> [] | suppliers/cot-chep-lech.test.mjs: 3 → bỏ 1 ô; 4 ô GW344 / GW413 của n103 b3 và n107 b11 (nguồn tự
+1 [11.5] -> [] | suppliers/cover-config.test.mjs: st("powerRead: hai số trong 15% (tổ máy 11,5 và đầu phát 12 kVA) l
+1 [390] -> [] | suppliers/cover-prep.test.mjs: công suất bandOf (Khoa 12/11): ứng viên 398 kVA (99,5 %) và 480 kV
+1 [20,11] -> [] | suppliers/dong-nghi-sai.test.mjs:  thêm cyl + disp; hàng cyl / disp đã bỏ 20/11 vẫn bỏ", () => {
+1 [1299] -> [] | suppliers/dropspec-2.test.mjs: n1064 TP880L: tốc độ 1191 bỏ; dòng điện 1299 và dung tích giữ", ()
+1 [1058] -> [] | suppliers/dropspec-cyl.test.mjs: 25D / HP441D, kangwo n110 S195M; aosif n1058 và mingbang n125 TAG7
+1 [120] -> [] | suppliers/dungtich-sua-1.test.mjs: 733GE: cyl + bore + disp); MB-V68 / MB-V120 vẫn còn xi lanh.
+1 [159] -> [] | suppliers/duong-kinh-hanh-trinh-2.test.mjs: '6×159×159': bỏ xi lanh, GIỮ bore 159 × 159 và dung tích 37.8", (
+1 [625] -> [] | suppliers/engine-traits.json:  "note": "Trang Kohler xếp KD15/KD425/KD625 vào 'KD Series (Air-C
+1 [128,135] -> [] | suppliers/engine-traits.json:  "note": "Trang hãng ghi dòng G128/135 và D(114) là dòng riê
+1 [78] -> [] | suppliers/engine-traits.json: tìm kiếm; trang đã lưu chỉ nêu QSK60/QSK78 và KTA50."
+1 [4045,6068,6135] -> [] | suppliers/engine-traits.json:  nào đã lưu có động cơ 6081 (spec sheet 4045/6068/6135 và selection guide đề
+1 [6.75] -> [] | suppliers/geo-vote.test.mjs: 5 như dòng jianghao tự khớp → số ở lại, 6,75 vẫn thắng (bỏ hẳn thì
+1 [1500,24] -> [24] | suppliers/mins-fix2.test.mjs: Công suất động cơ lai, 62kW; Vòng quay, 1500 vòng/phút; Đường kính
+1 [2012] -> [] | suppliers/o-alternator-doc.test.mjs: chỉ thêm đầu phát ở energy-gruppi n2001–2012 và fudiankang-hunan n
+1 [41] -> [] | suppliers/ratings.test.mjs: ngsFor(all, "S4L1D-E4").length, 0); // E41 vắng trong bản đồ: kh
+1 [1,3300,6300,11000,22000] -> [1000,3300,6300,11000,22000] | suppliers/reqcodes.mjs: ltage: low voltage only (every figure ≤ 1.000 V). 3,3 / 6,3 / 11 / 
+1 [1.5,1.5] -> [] | suppliers/reqcodes.mjs:  // "1.500 vòng/phút", "1.500 V/p" are speeds: the 
+1 [11,6.3,6300] -> [11000,6300,6300] | suppliers/reqcodes.mjs:  // "11.000 V", "6,300V": volts written wit
+1 [21,11,2026] -> [] | suppliers/sources/deep-sea-electronics/1016.md: r Manual, 057-253 ISSUE 8. Khoa tải tay 21/11/2026 vì trang trả 403 cho 
+1 [24,24] -> [] | suppliers/sources/kangwo-guangdong/106.md: 、三滤、电气系统）·无刷交流发电机·钢结构底座·风扇水箱冷却系统·法兰盘连轴器·24V启动马达和充电电机·空气滤清器、柴油滤清
+1 [10000] -> [] | suppliers/sources/lanzhou-electric/102.md: Y、YR系列10kV大型三相异步电动机
+1 [661] -> [] | suppliers/sources/perkins/1018.md: 727, 909) in sai trong tờ (tờ TTAG5 ghi 661 và 727 cho cùng cỡ); 
+1 [311,249] -> [] | suppliers/sources/perkins/1030.md: 500 rpm lệch tờ hãng chính (nguồn 1004: 311 / 249 và 343 / 275): dùng n
+1 [220,400,127,230,480,277] -> [220,400,127,230] | suppliers/sources/sanq-power/3001.md: 7、适用于220 / 400 / 127v，230V，480 / 277v等电压条件
+1 [100,110,200,220] -> [200,220] | suppliers/sources/sanyu-kogyo/2001.md:  自動充電方式 入力AC100/110VまたはAC200/220V 単相2線
+1 [10.5] -> [10500] | suppliers/sources/stamford-avk-china/2001.md: 1. 10,500 V Rating 
+1 [11] -> [11000] | suppliers/sources/stamford-avk-china/2001.md: 2. 11,000 V Rating
+1 [12,24,380,400,415,440,220] -> [12,380,400,415,440,220] | suppliers/sources/uleengen/110.md: | | 开式柴油发电机组 ✅原装工业柴油机，带12V/24V直流起动电机和交流发电机，带干式空气滤清
+1 [220,380] -> [220] | suppliers/sources/vantek-jiangsu/111.md: 发电排水两用机组柴油机驱动的水泵机组，适宜野外;无电力排水工程;具有12KW220V/380V发电功能;专业的拖车底盘，拖行
+1 [220,380,110,6300,10500] -> [] | suppliers/sources/zhengchi-power/2.md: | 类型：220/380/110V低压、6.3KV中压、10.5KV高压
+1 [0.45] -> [] | suppliers/spec-value-rules.json: 00, "basis": "L/h theo kW của dòng 0,12-0,45 và trần 800 (likely, 
+1 [12,24,48] -> [24,48] | suppliers/spec-value-rules.json: kinds": ["volt"], "basis": "dữ liệu cn/ 12 và 24 V (powerpack, w
+1 [2.25] -> [] | suppliers/spec-value-rules.json:  ["speed"], "basis": "dữ liệu cn/ 1.750-2.250 v/p (stamford-avk-chi
+1 [32] -> [] | suppliers/specs-drift.test.mjs: hai n120 / 123 / 124 / 125: tuabin khí M32 và động cơ tàu tốc độ
+1 [1450] -> [] | suppliers/to-hang-ecd.test.mjs: qual(eng(req("speed", "Tốc độ quay", "≤ 1450 vòng/phút", "engine")
+1 [6.3,10.5,11,6.3] -> [6300,10500,11000,6300] | suppliers/volts-in.test.mjs:  ["Điện áp 6.300V- 3 pha", [6300]], [
+1 [1.5,1500,1.5,3000,3,2015,485] -> [] | suppliers/volts-in.test.mjs:  for (const t of ["1.500 vòng/phút", "tốc độ 1
+1 [220,380,1.5] -> [220,380] | suppliers/volts-in.test.mjs:  code: "voltage", requirement: "Điện áp 220/380V, 3 pha, 1.500 vòng/
+1 [9] -> [] | web/CLAUDE.md: cho CẢ model (45 model: 36 chỉ có chữ + 9 vừa số đơn vừa ô hai 
+1 [1,12,2026] -> [] | web/CLAUDE.md: itsOfTitle, rateOfTitle, isCode) đã thử 01/12/2026 và BỎ: trúng 87–100 %
+1 [30,46] -> [] | web/CLAUDE.md: Đừng chọn bảng bằng luật: luật thử chọn 30 / 46 và 7 bảng sai (`catal
+1 [1303] -> [] | web/CLAUDE.md: : Khoa đổi quyết định sau soát độc lập #1303 vì gordon n101 ghi "6
+1 [104] -> [] | web/CLAUDE.md: ng khác cùng NCC (gillette n102 / n104 vào n101 / n103, `als
+1 [5.4] -> [] | web/bidprice.js: –1,16 lần) vẫn dưới ngưỡng; chỉ 2 dòng (5,4 và 5,9 lần) bị bỏ.
+1 [220] -> [] | web/catalog.js: 550×2300 | 4600", null, "hàng lặp 170 × 220 và 29.96 của S6R2; de
+1 [2002] -> [] | web/catalog.js: 15*120 → 2.49 L (lệch 0,1 %); fukangsi n2002 và pengpai n129 ghi 2
+1 [14] -> [] | web/catalog.js:  cho tổ máy 250 kW (bảng cùng trang ghi 14 và 12.88 L cho động c
+1 [1191] -> [] | web/catalog.js: hoa 20/11/2026", why: "nguồn ghi tốc độ 1191 v/p (trang 2 cùng PDF
+1 [144,165] -> [] | web/catalog.js: "điều phối 21/11/2026", why: "nguồn ghi 144/165 và 16,12 L (số của TA
+1 [18.2,18.23] -> [] | web/catalog.js: ") ghi tỉ số nén 18.3:1, 6 NCC khác ghi 18,2 / 18,23 và tờ họ 1104C-44TAG 
+1 [6.55] -> [] | web/catalog.js:  để lại: × 6 = 6,56 L khớp waeta-fujian 6.55 và mecca-power n112 6
+1 [18,12] -> [18] | web/spec-std.js:  // giữ CẢ (Khoa 30/11/2026 câu 3 = a: 18V2000G26F có 12 và 18
+1 [12,6] -> [12] | web/spec-std.js: ng cho biết bố trí đi cùng SỐ nào ("6 ; 12V ; 12" của QSK38-G4 
+1 [485] -> [] | web/test/fixtures/seed.json: ết nối RS485 và MODBUS; điều kiện 
+1 [1.5,24] -> [24] | web/test/fixtures/seed.json: ước, kết hợp quạt gió\nĐộng cơ: Tốc độ: 1.500 V/p\nĐộng cơ: Số xyla
+1 [380,400,415,1500] -> [380,400,415] | web/test/fixtures/seed.json: i trời không cần mái che.\nPhần 2 - Máy 125kVA: Công suất liên tụ
+1 [3,485] -> [] | web/test/fixtures/seed.json: phát khi mất/có điện; thiết bị đóng cắt 3 vị trí ON-OFF-ON, dòn
+1 [380,240,415] -> [380,415] | web/test/spec-std.spec.mjs: // HCI444C 380 V 60 Hz liên tục 105/
