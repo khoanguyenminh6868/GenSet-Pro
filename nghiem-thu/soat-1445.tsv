@@ -1,0 +1,61 @@
+phan	model	chuc_nang	main	nhanh	danh_gia	can_cu
+commEval	EASYGEN1400	Ethernet	đạt	không	ĐÚNG	woodward 1001 bảng "| Ethernet (TCP/IP) | — | — | — | 1" dưới tiêu đề easYgen-1400/1600/1700/1800: chỉ 1800
+commEval	EASYGEN1400	RS232	đạt	không	ĐÚNG	"| RS232 | — | — | 1 | 1": chỉ 1700, 1800
+commEval	EASYGEN1400	RS485	đạt	không	ĐÚNG	"| RS485 | — | 1 | 1 | 1": 1600, 1700, 1800
+commEval	EASYGEN1600	Ethernet	đạt	không	ĐÚNG	như trên
+commEval	EASYGEN1600	RS232	đạt	không	ĐÚNG	như trên
+commEval	EASYGEN1700	Ethernet	đạt	không	ĐÚNG	như trên
+commEval	HGM6110N	RS485	đạt	không	ĐÚNG	smartgen 1001 "NOTE1: HGM6110NC/6120NC has RS485 port, HGM6110N/6120N without."
+commEval	HGM6120N	RS485	đạt	không	ĐÚNG	như trên
+commEval	HGM6110N	CAN	đạt	không	ĐÚNG	smartgen 1001 "HGM6110CAN/6120CAN has CAN port, HGM6110N/6120N and HGM6110NC/6120NC without."
+commEval	HGM6120N	CAN	đạt	không	ĐÚNG	như trên
+commEval	HGM6110NC	CAN	đạt	không	ĐÚNG	như trên
+commEval	HGM6120NC	CAN	đạt	không	ĐÚNG	như trên
+commEval	HGM6110CAN	RS485	đạt	không	ĐÚNG THEO LUẬT (a)	NOTE1 chỉ nêu bản NC có RS485; bản CAN không được nhắc → luật (a) bản chuẩn (đã duyệt): không nhận. Tờ không nói bản CAN KHÔNG có
+commEval	HGM6120CAN	RS485	đạt	không	ĐÚNG THEO LUẬT (a)	như trên; xem N2 (Modbus vẫn đạt nhờ dòng RS485-MODBUS)
+commEval	HGM6110U	RS485	đạt	không	ĐÚNG	smartgen 1002 "Note1: HGM6110UC/6120UC has RS485 port, HGM6110U/6120U without."
+commEval	HGM6120U	RS485	đạt	không	ĐÚNG	như trên
+commEval	HGM7210	CAN	đạt	không	ĐÚNG	smartgen 1008 "...via CANBUS port (controller with CAN Bus port only)" + bảng "| CAN (J1939) | ● | ●" (cột HGM7220CAN/7210CAN)
+commEval	HGM7220	CAN	đạt	không	ĐÚNG	như trên
+commEval	HGM9310	CAN	đạt	không	ĐÚNG THEO LUẬT (c)	smartgen 1012 "HGM93XX MPU(CAN)": khoá HGM9310 gộp 9310MPU và 9310CAN, chỉ bản CAN có J1939
+commEval	HGM9320	CAN	đạt	không	ĐÚNG THEO LUẬT (c)	như trên
+commEval	INTELIGEN1000	RS232	đạt	không	ĐÚNG	comap 1013 dòng duy nhất "RS-232 terminal is not supported.." (câu phủ định)
+commEval	GC315	RS232	đạt	không	ĐÚNG	sices 1003 "Serial port 1 RS232 (JA) – Not available for GC315"; 1002 "GC315 Plus version with RS232"
+commEval	GC315	RS485	đạt	không	ĐÚNG	1003 "RS485 Interface (not available on GC315)"
+commEval	GC315	Ethernet	đạt	không	ĐÚNG	1003 "Ethernet (JS) – Not available on GC315, GC315Link and GC400Link"
+commEval	GC315	SNMP	đạt	không	ĐÚNG	SNMP chạy trên Ethernet (1003 "5.18.4.1 Ethernet – SNMP protocol"); GC315 không Ethernet
+commEval	GC315	4G	đạt	không	ĐÚNG	2G/5G/LTE chỉ bản Link (1002 "GC315 LINK version with in-built wireless 2G/5G and GPS")
+commEval	GC315	5G	đạt	không	ĐÚNG	như trên
+commEval	GC315	GSM/SMS	đạt	không	ĐÚNG	như trên
+commEval	GC315	CAN	đạt	không	MÂU THUẪN NGUỒN (Q1)	1003 (manual) "CAN-BUS (JO) connection – not available for GC315", "As GC315 does not have CANBUS"; NHƯNG 1002 (datasheet GC315 hiện hành) "The controller can be used for electronic engines with CAN interface J1939", "Interface for Mecc Alte AVR modules by CAN bus", "| 1 CANBUS port | GC315 | ECU / AVR"
+commEval	GC315PLUS	4G	đạt	không	ĐÚNG	Plus không có mô-đun không dây
+commEval	GC315PLUS	5G	đạt	không	ĐÚNG	như trên
+commEval	GC315PLUS	GSM/SMS	đạt	không	ĐÚNG	như trên
+commEval	GC315PLUS	Ethernet	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1002 "GC315 Plus version with RS232 and (insulated) RS485 serial ports | with Modbus RTU and Ethernet port with Modbus TCP"; 1003 "Ethernet Communication interface | (JS) | (Only GC315Plus and GC400x)"
+commEval	GC315PLUS	SNMP	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1002 khối Ethernet của GC315 Plus "Protocols: Modbus/TCP, DHCP, DNS, SNMP, NTP"
+commEval	GC315PLUS	CAN	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1003 CAN-BUS chỉ "not available for GC315"; bảng 1003 "| GC315Plus | Yes | Yes | Yes | Yes | Yes" (USB/RS232/RS485/Ethernet/CAN); 1002 "| 1 CANBUS port | GC315 | ... | GC315 Plus"
+commEval	GC315PLUS	USB	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1002 "| 1 USB port | USB | GC315 | ... GC315 Plus | GC315 Link"; "USB serial port for configuration"
+commEval	GC315PLUS	Internet	đạt	không	CÓ THỂ SAI	1002 khối Ethernet GC315 Plus "Secure connection to Mecc Alte SmartCloud"; dòng đó không nêu tên model
+commEval	GC315LINK	GSM/SMS	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1002 "GC315 LINK version with in-built wireless 2G/5G"; "GSM/GPRS/EDGE"; 1003 "GSM/LTE and GNSS antenna (Only Link LTE)"
+commEval	GC315LINK	CAN	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1003 CAN chỉ GC315 không có; bảng 1003 "| GC315Link | Yes | Yes | Yes | Yes | Yes"
+commEval	GC315LINK	USB	đạt	không	SAI - MẤT CHỨC NĂNG THẬT	1002 "| 1 USB port | USB | GC315 ... GC315 Link"
+commEval	GC315LINK	Modbus	đạt	không	CHƯA CHẮC	1003 RS485 "(Only GC315Plus and GC400x)"; 1002 bảng "2 MODBUS RTU serial ports ... RS485 | GC315 Link" (cột vỡ); Modbus TCP qua GPRS không rõ
+commEval	GC315LINK	BMS	đạt	không	CHƯA CHẮC	theo Modbus
+commEval	GC315LINK	RS485	đạt	không	ĐÚNG THEO MANUAL	1003 "COM2 - RS485 ... (Only GC315Plus and GC400x)"; 1002 bảng cột vỡ
+commEval	GC315LINK	RS232	đạt	không	ĐÚNG	1003 "Interface RS232 (Only GC315Plus)"
+commEval	GC315LINK	Ethernet	đạt	không	ĐÚNG	1003 "Ethernet (JS) – Not available on GC315, GC315Link and GC400Link"
+commEval	GC315LINK	SNMP	đạt	không	ĐÚNG	SNMP trên Ethernet
+commEval	GC400	Internet	đạt	không	CÓ THỂ SAI	main lấy từ dòng manual chung 1003 (SmartCloud, IoT); tờ GC400 1005 chỉ ghi "RJ45 Port as Ethernet interface TCP/IP", không ghi cloud
+commEval	GC400	4G	đạt (1003)	đạt (1005)	ĐỔI NGUỒN	lấy từ datasheet GC400 1005 thay manual chung
+commEval	GC400	GSM/SMS	đạt (1003)	đạt (1005)	ĐỔI NGUỒN	như trên
+commEval	GC400	RS232	đạt (1003)	đạt (1005)	ĐỔI NGUỒN	như trên
+commEval	GC400	SNMP	đạt (1003)	đạt (1005)	ĐỔI NGUỒN	như trên
+commEval	GC400	USB	đạt (1003)	đạt (1005)	ĐỔI NGUỒN	như trên
+denies	DKG307 / DKG309	GSM/SMS	dòng tính	dòng bỏ	SAI (không đổi kết quả)	datakom 1001/1002 "0: no SMS when mains failed or restored" (giá trị tham số, không phủ định cổng)
+denies	GC400	CAN	dòng tính	dòng bỏ	SAI (không đổi kết quả)	sices 1003 "you can connect GC315x/GC400x (except for GC315 that has no CAN-BUS interfaces)": phủ định của GC315 làm bỏ cả dòng
+denies	HGM9530	CAN	dòng tính	dòng bỏ	SAI (không đổi kết quả)	smartgen 1004 "Default: Conventional Engine(not J1939)" (giá trị mặc định tham số)
+denies	HGM9610 / HGM9620	CAN	dòng tính	dòng bỏ	SAI (không đổi kết quả)	smartgen 1006 "Default: Conventional genset (not J1939)"
+denies	HGM7210 / 7220 / 7210CAN / 7220CAN	RS485	dòng tính	dòng bỏ	SAI (không đổi kết quả)	smartgen 1008 "| 48 | RS485- | ... (controllers without RS485 don't have"
+denies	INTELIGEN1000	RS232	dòng tính	dòng bỏ	ĐÚNG	"RS-232 terminal is not supported.."
+goi-y	IB2600601812 hạng 2 YC4D140-D31|NF274C|HGM6120CAN	Cổng kết nối với hệ thống kiểm soát từ xa	đạt, trích "...USB interface (or RS485 interface) to adjust via PC"	đạt, trích "13.5 CUMMINS GCS-MODBUS.....38"	TRÍCH DẪN KÉM (N2)	câu trích mới là dòng MỤC LỤC; mục đó nói "Use RS485-MODBUS to read information of engine" (đọc ECU qua RS485, cổng mà nhánh vừa coi HGM6120CAN không có)
+goi-y	IB2600601812 hạng 3 4HTAA4.3-G34|NF274C|HGM6120CAN	Cổng kết nối với hệ thống kiểm soát từ xa	như trên	như trên	TRÍCH DẪN KÉM (N2)	như trên
