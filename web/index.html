@@ -1892,7 +1892,8 @@ async function openQuoteFile(key, rowId, i) {
   // The tab opens before the wait, or the browser blocks it.
   const pdf = /\.pdf$/i.test(f.name), w = pdf ? window.open("", "_blank") : null;
   try {
-    const blob = await window.genbidFetch(f.url), u = URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
+    // R096: chỉ tải đường dẫn của chính trang (fetchSiteFile).
+    const blob = await fetchSiteFile(f.url), u =URL.createObjectURL(pdf ? new Blob([blob], { type: "application/pdf" }) : blob);
     if (w) w.location.href = u;
     else { const a = document.createElement("a"); a.href = u; a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); }
     setTimeout(() => URL.revokeObjectURL(u), 60000);
