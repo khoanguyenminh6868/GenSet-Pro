@@ -19,7 +19,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Git trên máy có lúc rất chậm: đọc trang-thai bằng `gh api repos/khoanguyenminh6868/GenSet-Pro/contents/trang-thai/<x>.md?ref=dieu-phoi --jq .content | base64 -d`.
 
 Gợi ý 8 cấu hình (cờ GENBID_COMPOSED): PR 1–4, 3b, 3d đã merge. Còn trước khi bật cờ:
-- PR web nhãn "Đầu phát ghép" (altFill): #1441 ĐẠT soát; điều phối gỡ web/test-results (fbcaf6c0) → chờ CI rồi merge. Nên sửa sau merge: cập nhật suppliers/CLAUDE.md.
+- PR web nhãn "Đầu phát ghép" (altFill): #1441 MERGED 10:2xZ. Nên sửa sau merge: cập nhật suppliers/CLAUDE.md.
 - Chạy thử Gợi ý cờ bật 2–3 gói trên máy (đo agent chấm đầu phát ghép, thời gian lượt): CHỜ Khoa (token tuần).
 - Rồi bật cờ. Soát #1430 N1–N3 (không chặn) chưa làm.
 
