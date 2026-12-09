@@ -478,7 +478,8 @@ function bcdgText(file, timeoutMs, cacheDir) {
     const n = Number((err.match(/OCR (\d+)\//) || [])[1] || 0), scanPages = Number((err.match(/SCAN (\d+)\//) || [])[1] || 0);
     const timedOut = !!(r.error && /ETIMEDOUT/.test(r.error.code || "")) || /^PARTIAL/m.test(err);
     // The OCR page cache is kept for good (Khoa 2026-11-18: only per-tender files are cleaned): keyed by the file md5, so the same file in another tender is not read again.
-    return { text: r.status === 0 ? r.stdout || "" : "", ocr: n, scan: scanPages > 0 || n > 0, timedOut };
+    const failed = !timedOut && (r.status !== 0 || /^FAILED /m.test(err));
+    return { text: r.status === 0 ? r.stdout || "" : "", ocr: n, scan: scanPages > 0 || n > 0, timedOut, failed };
   }
   return { text: histFileText(file, path.join(os.tmpdir(), "genbid-bcdg-" + process.pid)), ocr: 0, scan: false, timedOut: false };
 }
@@ -1483,6 +1484,8 @@ function ocrText(f, find = 0, name = path.basename(f)) {
   // ocr-pdf.js reads at most 300 scanned pages of a file: the rest is said, in the file's readNote.
   const cap = (r.stderr || "").match(/CAPPED (\d+)\/(\d+)/);
   if (cap) readNote(name, `chỉ OCR ${cap[1]} trong ${cap[2]} trang scan (trần OCR mỗi tệp), ${cap[2] - cap[1]} trang cuối chưa đọc`);
+  const lost = (r.stderr || "").match(/^FAILED (.+)$/m);
+  if (lost) readNote(name, `OCR lỗi ở trang ${lost[1].trim().slice(0, 100)}, chưa đọc`);
   if (r.status == null && !n) readNote(name, "OCR quá thời gian (180 phút), chưa đọc");
   if (r.status === 0) return r.stdout || "";
   const err = ocrErr(r.stderr || r.error?.message || "");
