@@ -125,7 +125,7 @@ async function one(file) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const files = fs.readdirSync(path.join(ROOT, "cn")).filter((f) => f.endsWith(".json") && (!ids.length || ids.includes(f.slice(0, -5)))).map((f) => path.join(ROOT, "cn", f));
   let next = 0;
-  const work = async () => { while (next < files.length) { const f = files[next++]; try { console.log(await one(f)); } catch (e) { console.log(`${path.basename(f, ".json")}: lỗi ${e.message}`); } } };
+  const work = async () => { while (next < files.length) { const f = files[next++]; try { console.log(await one(f)); } catch (e) { console.log(`${path.basename(f, ".json")}: lỗi ${e.message}`); process.exitCode = 1; } } };
   await Promise.all(Array.from({ length: CRAWL ? 6 : 1 }, work));
   await closeBrowser();
 }

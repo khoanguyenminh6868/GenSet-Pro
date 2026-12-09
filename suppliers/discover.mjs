@@ -382,10 +382,14 @@ function pr() {
   if (!added.length && !modified.length) die("không có bản ghi mới hay sửa để mở PR");
   let branch = git("rev-parse", "--abbrev-ref", "HEAD");
   if (branch === "main" || branch === "HEAD") { branch = `discover/${today()}-${Date.now().toString(36).slice(-4)}`; git("switch", "-c", branch); }
-  git("add", "--", "suppliers/cn", "suppliers/sources", "suppliers/drafts", "suppliers/discover-log.json", ...["suppliers/specs", "suppliers/datasheets"].filter((p) => fs.existsSync(path.join(REPO, p))));
+  // Only the files of the records in this PR, and only they are committed: what else is staged or edited stays here.
+  const paths = [...added, ...modified].flatMap((id) => [`suppliers/cn/${id}.json`, `suppliers/sources/${id}`, `suppliers/drafts/${id}.json`, `suppliers/specs/${id}.json`, `suppliers/datasheets/${id}.json`])
+    .concat("suppliers/discover-log.json").filter((p) => git("status", "--porcelain", "--", p));
+  if (!paths.length) die("không có gì mới để commit");
+  git("add", "--", ...paths);
   const summary = [added.length && `thêm ${added.join(", ")}`, modified.length && `sửa ${modified.join(", ")}`].filter(Boolean).join("; ");
   git("-c", `user.name=${process.env.GENBID_GIT_NAME || "GenBid Discover Bot"}`, "-c", `user.email=${process.env.GENBID_GIT_EMAIL || "genbid-bot@users.noreply.github.com"}`,
-    "commit", "-q", "-m", `Nhà cung cấp: ${summary} (discover-bot)`);
+    "commit", "-q", "-m", `Nhà cung cấp: ${summary} (discover-bot)`, "--", ...paths);
   git("push", "-q", "-u", "origin", branch);
   const skips = readLog().filter((x) => x.result === "skip").slice(-20).map((x) => `- ${x.name || x.url}: ${x.reason}`);
   const body = `Bot tìm nhà cung cấp (discover.mjs, agent theo discover-prompt.md).\n\n- Bản ghi mới: ${added.join(", ") || "không có"}\n- Bản ghi sửa: ${modified.join(", ") || "không có"}\n\n`
