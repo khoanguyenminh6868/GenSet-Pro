@@ -3449,6 +3449,14 @@ const rowPower = (u, cap) => {
   return p.prime?.[unit] ?? (p.standby?.[unit] != null ? p.standby[unit] / (BP.STANDBY_FACTOR || 1.1) : p.rated?.[unit]) ?? 1e9;
 };
 
+// Chữ dùng để băm yêu cầu (R239, Khoa 09/12/2026 chọn b): tệp HSMT + chương webform + danh mục hàng của thông báo. KHÔNG gồm
+// `notice.info` (dòng "Trạng thái", "Thời điểm …" đổi theo tiến trình gói, không được làm Gợi ý lại đọc lại yêu cầu). Thông báo
+// không có chương / danh mục thì chữ y tệp HSMT (băm như main).
+export function reqHashTextOf(parts, notice) {
+  const more = notice ? [...(notice.chapters || []).map((c) => `### ${c.name || ""}\n${c.text || ""}`), notice.goods ? `### Danh mục hàng hóa\n${notice.goods}` : ""].filter((s) => s.trim()).join("\n\n") : "";
+  return parts.join("") + (more ? "\n\n--- Thông báo mời thầu ---\n" + more : "");
+}
+
 // The HSMT text of a tender (its files, then the notice); `parts` alone is what the requirements are read from.
 export async function hsmtTextOf(key, read = doc) {
   const [hsmt, notice] = await Promise.all([read("hsmt", key), read("notice", key)]);
@@ -3687,8 +3695,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   fs.writeFileSync(path.join(dir, "specs.json"), JSON.stringify((a?.technicalSpecs || []).map(({ item, requirement }) => ({ item, requirement }))), "utf8");
   // The requirements read last time, when the HSMT and Yêu cầu khác are the same (Khoa, 2026-11-02): Gợi ý lại only
   // matches the configurations again. Each quote is checked again by check.
-  // R239: băm đúng chữ agent đọc (hsmt.txt = tệp HSMT + thông báo / webform), không chỉ tệp HSMT: webform đổi thì đọc lại yêu cầu.
-  const reqHash = reqHashOf(text, extraOf(reqData)), prevReq = reqData.prevResult;
+  // R239 (Khoa 09/12/2026 chọn b): băm tệp HSMT + chương webform + danh mục hàng của thông báo (`reqHashTextOf`), KHÔNG băm `notice.info`.
+  const reqHash = reqHashOf(reqHashTextOf(parts, notice), extraOf(reqData)), prevReq = reqData.prevResult;
   const reuse = prevReq?.reqHash === reqHash && prevReq.requirements?.length && prevReq.requirements.every((r) => r.level && r.part && r.code && !r.unverified);
   if (reuse)fs.writeFileSync(path.join(dir, "requirements.json"), JSON.stringify(prevReq.requirements.filter((r) => !r.byCode).map(({ code, item, requirement, quote, from, part, level, parts }) => ({ code, item, requirement, quote, ...(from ? { from } : {}), part, level, ...(parts ? { parts: parts.map((p) => ({ item: p.item })) } : {}) })), null, 1), "utf8");
   const inputFiles = writeForRead(dir, "input.md", [

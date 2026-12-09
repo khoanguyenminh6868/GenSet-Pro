@@ -51,6 +51,16 @@ test("R239: webform / thông báo đổi → reqHash đổi (băm đúng chữ a
   const none = await C.prep("IB0000000001", tmpDir("h4"), { origin: "cn" }, [BAND], null, io(undefined));
   assert.equal(none.reqHash, C.reqHashOf(HSMT, ""));
 });
+test("R239 (b): đổi dòng Trạng thái / Thời điểm của notice.info → băm không đổi; danh mục hàng đổi → băm đổi; chỉ có info → băm như main", async () => {
+  const ch = [{ name: "V", text: "Yêu cầu 400 kVA" }];
+  const a = await C.prep("IB0000000001", tmpDir("i1"), { origin: "cn" }, [BAND], null, io({ info: "Trạng thái: Chưa đóng thầu\nThời điểm đóng thầu: 10/12/2026", chapters: ch, goods: "Máy phát 400 kVA" }));
+  const b = await C.prep("IB0000000001", tmpDir("i2"), { origin: "cn" }, [BAND], null, io({ info: "Trạng thái: Đã đóng thầu\nThời điểm đóng thầu: 12/12/2026", chapters: ch, goods: "Máy phát 400 kVA" }));
+  const g = await C.prep("IB0000000001", tmpDir("i3"), { origin: "cn" }, [BAND], null, io({ info: "Trạng thái: Chưa đóng thầu\nThời điểm đóng thầu: 10/12/2026", chapters: ch, goods: "Máy phát 500 kVA" }));
+  assert.equal(a.reqHash, b.reqHash);
+  assert.notEqual(a.reqHash, g.reqHash);
+  const info = await C.prep("IB0000000001", tmpDir("i4"), { origin: "cn" }, [BAND], null, io({ info: "Trạng thái: Chưa đóng thầu" }));
+  assert.equal(info.reqHash, C.reqHashOf(HSMT, ""));
+});
 
 // ---------- R243: cỡ ghi dự phòng so số dự phòng ----------
 test("R243: webInBand cỡ standby so số standby (không chia 1,1)", () => {
