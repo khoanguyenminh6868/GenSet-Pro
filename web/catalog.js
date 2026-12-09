@@ -607,7 +607,7 @@
     // Also a frequency LABEL right before the figure ("FREQUENCY(HZ):50" depco, "Frequency (Hz) | 50", "频率(Hz) 50", "Tần số: 50"):
     // only the figure the label stands next to (a unit in brackets or "Hz" may come between), never one further on.
     const lab = (n) => new RegExp(`(?:frequency|freq\\.?|tần\\s*số|频\\s*率)\\s*(?:[(（\\[]\\s*hz\\s*[)）\\]]|\\bhz\\b)?\\s*[:：=|]?\\s*${n}(?![\\d.,%]|\\s*(?:%|v\\b|kw|kva)|\\s*(?:hz)?\\s*(?:[|/,~–-]\\s*|(?:or|and|hoặc|và|或|和)\\s*|\\s)(?:50|60)(?!\\d))`, "i");
-    const f50 = (!labelOnly && /(?<![\d.,])50\s?hz|(?<![\d.,])1500\s?(rpm|r\/min)/i.test(text)) || lab(50).test(text), f60 = (!labelOnly && /(?<![\d.,])60\s?hz|(?<![\d.,])1800\s?(rpm|r\/min)/i.test(text)) || lab(60).test(text);
+    const f50 = (!labelOnly && /(?<![\d.])50\s?hz|(?<![\d.])1500\s?(rpm|r\/min)/i.test(text)) || lab(50).test(text), f60 = (!labelOnly && /(?<![\d.])60\s?hz|(?<![\d.])1800\s?(rpm|r\/min)/i.test(text)) || lab(60).test(text);
     return { f50, f60 };
   };
   // Genset outputs in a list of cells: pairs "a/b" in one cell, or two neighbouring numbers.
@@ -3877,6 +3877,7 @@
     { supplierId: "bdadl-shanghai", n: 128, genset: "BDA-W180", line: "| BDA-W180 | 180/200 | 潍柴动力 | WP7D240E310 | 6 | 7.47 | 20 | ≤195 | 2500*100*1500 | 1800", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n128] nguồn ghi kích thước \"2500*100*1500\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "changchai", n: 2001, genset: "CC15GS", line: "| 尺寸、重量 | 机组(长X宽X高mm带万向轮) | 1400X660X8401450X660X840 | 1450X660X840 | 1450X660X900 | 1450X660X900", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[changchai n2001] nguồn ghi ô kích thước không đủ / thừa số (\"1400X660X8401450X660X840\"): bỏ riêng kích thước" },
     { supplierId: "depco-power", n: 2050, genset: "DPK-DTY-70", line: "DPK-DTY-70", act: "nopower", khoa: "Khoa 24/11/2026", why: "[depco-power n2050] nguồn ghi Standby 55kW/69kVA dưới Prime 50kW/70kVA: để trống công suất" },
+    { supplierId: "mwm", n: 1028, model: "TCG 2032", line: "| Electrical power3) | kW | 3,333 | 4,300 | 4,500 | Electrical power3)", act: "nopower", khoa: "soát #1456 09/12/2026", why: "[mwm n1028] tên 'TCG 2032' đứng cho cả V12 (3,333 kW khí thiên nhiên) lẫn V16 (3,770 kW biogas): không biết kW của dòng nào, để trống công suất" },
     { supplierId: "depco-power", n: 2013, genset: "DPK-DYM-44", line: "DPK-DYM-44", act: "nopower", khoa: "Khoa 24/11/2026", why: "[depco-power n2013] nguồn ghi Standby \"35kW/344kVA\" (kVA gõ sai): để trống công suất" },
     { supplierId: "fukangsi-yangzhou", n: 2011, genset: "FKS-KP650M", line: "| FKS-KP650M | 580 | 650 | 凯普 | KPV660 | 1044 | 650 | 4.4*1.69*2.15 | 4500", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[fukangsi-yangzhou n2011] cột \"油耗（L/H）\" của nguồn ghi \"650\" (chép số kW dự phòng / gõ sai): bỏ riêng tiêu hao" },
     { supplierId: "fukangsi-yangzhou", n: 2011, genset: "FKS-KP720M", line: "| FKS-KP720M | 648 | 720 | 凯普 | KPV780 | 1166 | 720 | 4.4*1.69*2.15 | 4500", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[fukangsi-yangzhou n2011] cột \"油耗（L/H）\" của nguồn ghi \"720\" (chép số kW dự phòng / gõ sai): bỏ riêng tiêu hao" },

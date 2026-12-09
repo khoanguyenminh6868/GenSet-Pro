@@ -771,6 +771,7 @@
   "rows": [
    "| Power pack model | SQC500-6/20 | SQC550-6/20 | SQC620-6/20 | SQC688-6/20 | SQC750-6/20",
    "| Rated output,kVa | 500 | 550 | 620 | 688 | 750",
+   "| Rated Frequency Hz | 60",
    "| Receptacle quantity | 32 | 40 | 44 | 48 | 48",
    "| Engine model | KTA19-G2 | KTA19-G3 | KTA19-G4 | KTAA19-G5 | KTA19-G6A",
    "| Rated output(kW) | 392 | 463 | 507 | 533 | 590",
