@@ -90,7 +90,8 @@ export function ctlShows(line, sub) {
   // A bare section heading in the body ("13.5 CUMMINS GCS-MODBUS": number + short capitals, no verb) only names a chapter either (E1/N2, soát #1457).
   if (/^\s*\d+(?:\.\d+)*\.?\s+[A-Z0-9][A-Z0-9 \-\/&()]{1,60}\s*$/.test(l)) return null;
   // "Cummins QSK-MODBUS / GCS-MODBUS" is the engine ECU's protocol name (an engine type the controller reads), not the controller's own port.
-  const t = l.replace(/\b[A-Z0-9]{2,}-MODBUS\b/g, " ");
+  // "WARNING: ELECTRICITY CAN KILL" (Datakom DKG307): the verb "can", not the CAN bus.
+  const t = l.replace(/\b[A-Z0-9]{2,}-MODBUS\b/g, " ").replace(/\bCAN KILL\b/g, " ");
   if (sub.src.test(t) && !denies(t, sub.src)) return { line: l, via: null };
   if (sub.via && sub.via.test(t) && !denies(t, sub.via)) return { line: l, via: t.match(sub.via)[0] };
   return null;
@@ -117,8 +118,10 @@ export function withLacks(sheets = []) {
   const add = (map, key, ks) => { const set = map.get(key) || new Set(); for (const k of ks) set.add(k); map.set(key, set); };
   sheets.forEach(({ t, facts }, i) => {
     if (!facts.length) return;
-    const models = [...new Set(facts.map((x) => x.model))], { restrict, block } = variantRestrict(t, models, VARIANT_FEATURES);
-    for (const [fid, have] of restrict) for (const m of models) if (!have.has(m) && FID_SUBS[fid]) add(have.size ? not : here, have.size ? m : `${i}|${m}`, FID_SUBS[fid]);
+    const models = [...new Set(facts.map((x) => x.model))], { other, block, said } = variantRestrict(t, models, VARIANT_FEATURES);
+    // (a) "X has RS485 port, Y without": only the models the sentence names as without lack it (soát #1457 lần 2: HGM6110CAN keeps RS485).
+    for (const [fid, lack] of said) for (const m of lack) if (FID_SUBS[fid]) add(not, m, FID_SUBS[fid]);
+    for (const [fid, have] of other) for (const m of models) if (!have.has(m) && FID_SUBS[fid]) add(have.size ? not : here, have.size ? m : `${i}|${m}`, FID_SUBS[fid]);
     for (const fid of block) for (const m of models) if (FID_SUBS[fid]) add(here, `${i}|${m}`, FID_SUBS[fid]);
   });
   // The maker saying which models have NOT got a port ("Ethernet (JS) – Not available on GC315, GC315Link and GC400Link",

@@ -66,9 +66,12 @@ test("a table-of-contents line never shows a function", () => {
     assert.equal(CM.ctlShows(line, sub(k)), null, line);
   // The same chapter title in the body of the manual (no dot leaders): a heading, not a statement.
   assert.equal(CM.ctlShows("13.5 CUMMINS GCS-MODBUS", sub("Modbus")), null);
+  assert.equal(CM.ctlShows("WARNING: ELECTRICITY CAN KILL", sub("CAN")), null);
   assert.equal(CM.ctlShows("Engine type: Cummins QSK-MODBUS, Cummins QST-MODBUS, Cummins QSX-MODBUS", sub("Modbus")), null);
   assert.ok(CM.ctlShows("13.5 Modbus RTU port is supported", sub("Modbus")), "a numbered sentence with a verb still shows");
   assert.ok(CM.ctlShows("Modbus RTU on RS485 port, 38 registers", sub("Modbus")), "a real line still shows");
-  // HGM6110CAN / 6120CAN / 6110N / 6120N: Modbus / BMS were only that heading's.
-  for (const m of ["HGM6110CAN", "HGM6120CAN", "HGM6110N", "HGM6120N"]) for (const k of ["Modbus", "BMS"]) assert.equal(has(m, k), false, `${m} ${k}`);
+  // HGM6110N / 6120N (sheet: "… HGM6110N/6120N without" RS485): Modbus / BMS were only that heading's.
+  for (const m of ["HGM6110N", "HGM6120N"]) for (const k of ["Modbus", "BMS"]) assert.equal(has(m, k), false, `${m} ${k}`);
+  // HGM6110CAN / 6120CAN: the sheet never says they lack RS485, so they keep it (soát #1457 lần 2).
+  for (const m of ["HGM6110CAN", "HGM6120CAN"]) for (const k of ["RS485", "Modbus", "BMS"]) assert.equal(has(m, k), true, `${m} ${k}`);
 });
