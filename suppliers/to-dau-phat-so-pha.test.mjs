@@ -5,7 +5,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { candidates, hintsOf, modelFacts, phaseFits, sheetPhaseOf, sourceRatings } from "./config-bot.mjs";
+import { candidates, hintsOf, modelFacts, phaseFits, sheetPhaseOf, sourcePhases, sourceRatings, SOURCE_PHASE_SKIP } from "./config-bot.mjs";
 
 const C = globalThis.GenbidCatalog;
 const real = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
@@ -19,7 +19,52 @@ test("sheetPhaseOf: tờ một pha n1085 (và bản chép gfe-power n1040) → 1
   assert.equal(sheetPhaseOf("khong-co", 1085), null);
 });
 
-test("phaseFits: tờ một pha chỉ cho tổ máy một pha; tờ ba pha không cho tổ máy một pha; chưa rõ số pha thì bỏ tờ một pha", () => {
+test("sourcePhases: mọi cách ghi số pha (soát #1387 L1), bỏ cảm biến AVR / câu mẫu / dạng số trong chữ tự do", () => {
+  const P = (t, o) => [...sourcePhases(t, o)].sort().join("/");
+  assert.equal(P("| Phase | Three"), "3");                                  // fdk-energy n1078
+  assert.equal(P("| Number of phases | 3"), "3");
+  assert.equal(P("| Phase / Connection | 3-phase, 4-wire"), "3");
+  assert.equal(P("| Connection Type | 3 Phase and 12 Wires “Star” Connection"), "3");
+  assert.equal(P("| 接线方式 Connecting Type | 三相四线"), "3");
+  assert.equal(P("| 三相四线 | 无刷自励磁"), "3");                              // shanhua: nhãn rơi dòng khác
+  assert.equal(P("| Phase: | One phase, two wires"), "1");
+  assert.equal(P("Single Phase Efficiency Curves"), "1");
+  assert.equal(P("THREE PHASE EFFICIENCY CURVES"), "3");
+  assert.equal(P("| Sensing | single-phase"), "");                          // cảm biến AVR (linz)
+  assert.equal(P("All single-phase generator sets are rated at unity or 1.0 power factor."), "");   // câu mẫu gfe-power
+  assert.equal(P("| L/L | 1-phase"), "");                                    // loại sự cố ngắn mạch (leroy-somer)
+  assert.equal(P("| Alternator 3 phase voltage unbalance shut down | ●"), "");
+  assert.equal(P("House Single Phase 10kVA Perkins Generator Set", { free: false }), "");   // trang NCC: chỉ dòng nhãn
+  assert.equal(P("| Phase | Three phase / Single Phase", { free: false }), "3");   // chỉ nhãn: ô mở bằng Three
+  assert.equal(P("| Phase | Three phase / Single Phase", { free: true }), "1/3");
+});
+
+test("sheetPhaseOf trên tệp nguồn thật: tờ tổ máy fdk-energy n1078 → 3; trang hosem n111 (chữ thanh bên) → null; gfe-power n1038 → null (Khoa bỏ)", () => {
+  assert.equal(sheetPhaseOf("fdk-energy", 1078), 3);
+  assert.equal(sheetPhaseOf("fdk-energy", 1125), 3);
+  assert.equal(sheetPhaseOf("hosem-power", 111), null);
+  assert.equal(sheetPhaseOf("gfe-power", 1038), null);
+  assert.ok(SOURCE_PHASE_SKIP.some((x) => x.supplierId === "gfe-power" && x.n === 1038));
+  assert.equal(sheetPhaseOf("leroy-somer-fuzhou", 1011), 3);                 // "| L/L | 1-phase" của bảng ngắn mạch không tính
+  assert.equal(sheetPhaseOf("leroy-somer-fuzhou", 1004), null);              // tờ định mức cả 3 ph. lẫn 1 ph.
+});
+
+test("fact đầu phát từ tờ tổ máy fdk-energy (\"| Phase | Three\") mang phase 3: gói MỘT pha không cộng cho dòng NCC khác cùng đầu phát", () => {
+  const list = [real("fdk-energy"), real("kaihua-genset")], cat = C.build(list);
+  const facts = modelFacts(cat, list);
+  const f = (facts.get("alternator:S0L1L1") || []).filter((x) => x.supplierId === "fdk-energy" && x.n === 1078);
+  assert.ok(f.length > 0, "fact S0L1L1 từ fdk-energy n1078");
+  assert.ok(f.every((x) => x.phase === 3));
+  const plain = new Map([...facts].map(([k, v]) => [k, v.map(({ phase, ...x }) => x)]));
+  const key = (r) => `${r.u.supplierId}|${r.e.key}|${C.keyOf(r.u.line || (r.u.lines?.rows || []).join(" "))}`;
+  const one = H("Máy phát điện 12,5 kVA, 1 pha, 230 V, 50 Hz");
+  const run = (fs2) => new Map(candidates(cat, { value: 12.5, unit: "kVA" }, one, { suppliers: list, facts: fs2, makeCap: 0 }).all.filter((r) => r.u.supplierId === "kaihua-genset" && r.a?.key === "S0L1L1").map((r) => [key(r), r.score]));
+  const a = run(facts), b = run(plain);
+  assert.ok(a.size > 0, "có dòng kaihua-genset đầu phát S0L1L1");
+  for (const [k, s] of a) assert.ok(s < b.get(k), `${k}: ${b.get(k)} → ${s}`);
+});
+
+test("phaseFits:tờ một pha chỉ cho tổ máy một pha; tờ ba pha không cho tổ máy một pha; chưa rõ số pha thì bỏ tờ một pha", () => {
   assert.equal(phaseFits({}, 3), true);
   assert.equal(phaseFits({}, null), true);
   assert.equal(phaseFits({ phase: 1 }, 1), true);

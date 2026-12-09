@@ -31,7 +31,7 @@ import { norm } from "./verify.mjs";
 import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
-import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs, sheetPhase } from "./ratings.mjs";
+import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
 import * as FC from "./firecrawl.mjs";
@@ -1083,18 +1083,61 @@ export function makerConstCells(rows = []) {
 export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
 // Tờ đầu phát theo số pha (Khoa duyệt N2 soát #1361, 08/12/2026; s1l2-r1 09/12/2026; test `to-dau-phat-so-pha.test.mjs`): một mã
 // đầu phát (S1L2-R1) có bản một pha (Wdg 05 / 705, stamford-avk-china n1085 "Single Phase Efficiency Curves") và bản ba pha. Số pha
-// của TỜ = chữ tờ tự ghi (`sheetPhase`: "Single Phase" / "Three Phase", không cả hai) VÀ mọi dòng định mức `ratingsOf` đọc từ tờ cùng
-// số pha đó; không thì null (tờ không ghi, tờ ghi cả hai, tờ không có định mức đọc được). Không suy từ điện áp.
+// của NGUỒN (tờ hãng, tờ một tổ máy của NCC) = chữ nguồn tự ghi, mọi cách viết (`sourcePhases`): "Single Phase" / "Three-phase" / "3 Phase"
+// / "1Ph" / 单相 / 三相, dòng nhãn "| Phase | Three", "| Number of phases | 3", "| 相数 | 3" (soát #1387 L1: fdk-energy n1078 "| Phase |
+// Three" từng ra null); đúng MỘT số pha, không thì null (không ghi, ghi cả hai). "single phase sensing" (cảm biến AVR) không tính. Nguồn
+// có dòng định mức `ratingsOf` thì mọi dòng phải cùng số pha đó. Không suy từ điện áp.
+// Ngoại lệ tường minh `SOURCE_PHASE_SKIP` (số pha nguồn ghi mà Khoa đã bỏ): gfe-power n1038 "| Phase / Poles | 3-Phase / 4-Pole" của
+// GFE55BSC, đầu phát S1L2-R1 là bản một pha (dropspec `altPhase`, Khoa duyệt N2 soát #1361 08/12/2026).
 const SHEET_PHASE = new Map();
+export const SOURCE_PHASE_SKIP = [{ supplierId: "gfe-power", n: 1038 }];
+// Chữ tự do chỉ nhận dạng CHỮ (single / one / three phase, 单相 / 三相); dạng số ("1-phase", "3-phase") chỉ nhận ở ô giá trị của dòng nhãn
+// pha, vì bảng ngắn mạch Leroy-Somer ghi loại sự cố "| L/L | 1-phase", "3-phase short-circuit", bảo vệ BĐK "3 phase voltage unbalance".
+// Bỏ dòng về cảm biến AVR ("| Sensing | single-phase", "single phase sensing") và câu mẫu "All single-phase generator sets are rated at
+// unity …" (gfe-power: trang nào cũng có, không nói về chính tổ máy).
+const PH_SKIP = /sens(?:e|ing)\b|all\s+(?:single|three)[\s-]*phase\s+generator\s+sets\s+are\s+rated/i;
+const PH_ONE = /(?<![\p{L}\d])(?:single|one)[\s_-]*phases?(?![\p{L}])|单相/iu, PH_THREE = /(?<![\p{L}\d])three[\s_-]*phases?(?![\p{L}])|三相/iu;
+const PH_LABEL = /^(?:(?:no\.?|number)\s*of\s*)?phases?(?:\s*\/\s*(?:poles?|connection|wires?))?\s*[:：]?$|^相数?$/i;
+const PH_CONN = /^(?:connect(?:ion|ing)\s*(?:type|method)|wiring\s*(?:type|method)|winding\s*connection|supply\s*mode|output\s*type|phases?\s*(?:and|&)\s*wires?)\s*[:：]?$|接线方式/i;
+// `free`: có xét chữ tự do không. Chỉ tờ hãng có dòng định mức đọc được (sheetPhaseOf) mới xét: trang NCC có chữ thanh bên / sản phẩm
+// liên quan ("House Single Phase 10kVA Perkins Generator Set" trên trang hosem-power n111 của máy 403D-11G), mục tuỳ chọn
+// ("single phase … available"), nên ở trang NCC chỉ dòng nhãn | giá trị của chính tổ máy là căn cứ.
+export function sourcePhases(text, { free = true } = {}) {
+  const seen = new Set();
+  for (const line of String(text || "").split("\n")) {
+    if (PH_SKIP.test(line)) continue;
+    if (free && PH_ONE.test(line)) seen.add(1);
+    if (free && PH_THREE.test(line)) seen.add(3);
+    // Dòng nhãn | giá trị: "| Phase | Three", "| Number of phases | 3", "| 相数 | 3"; nhãn cách đấu / đầu ra mà giá trị mở bằng số pha
+    // ("| Connection Type | 3 Phase and 12 Wires", "| 接线方式 | 三相四线", "| Output Type: | AC Three Phase").
+    const c = line.split("|").map((x) => x.trim()).filter((x, i, a) => !(x === "" && (i === 0 || i === a.length - 1)));
+    // Ô trọn là cách đấu pha + dây, nhãn rơi sang dòng khác (shanhua: "| 三相四线 | 无刷自励磁").
+    for (const x of c) {
+      if (/^三相[三四]线$|^(?:three|3)[\s-]*phases?[\s,]*(?:three|four|3|4)[\s-]*wires?$/i.test(x)) seen.add(3);
+      else if (/^单相[二两]线$|^(?:single|one|1)[\s-]*phases?[\s,]*(?:two|2)[\s-]*wires?$/i.test(x)) seen.add(1);
+    }
+    for (let i = 0; i + 1 < c.length; i++) {
+      const v = c[i + 1];
+      if (PH_LABEL.test(c[i])) {
+        if (/^(?:three|3)(?![\d.])|^三/i.test(v)) seen.add(3);
+        else if (/^(?:single|one|1)(?![\d.])|^单/i.test(v)) seen.add(1);
+      } else if (PH_CONN.test(c[i])) {
+        if (/^(?:ac\s+)?(?:three|3)[\s_-]*ph(?:ase)?s?(?![\p{L}])|^三相/iu.test(v)) seen.add(3);
+        else if (/^(?:ac\s+)?(?:single|one|1)[\s_-]*ph(?:ase)?s?(?![\p{L}])|^单相/iu.test(v)) seen.add(1);
+      }
+    }
+  }
+  return seen;
+}
 export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
   const k = `${dir}|${supplierId}|${n}`;
   if (SHEET_PHASE.has(k)) return SHEET_PHASE.get(k);
   const file = path.join(dir, String(supplierId), `${n}.md`);
   let ph = null;
-  if (supplierId && n != null && fs.existsSync(file)) {
-    const text = fs.readFileSync(file, "utf8"), p = sheetPhase(text.split("\n"));
-    const rs = p ? ratingsOf(text).filter((r) => r.part === "alternator") : [];
-    if (rs.length && rs.every((r) => r.phase === p)) ph = p;
+  if (supplierId && n != null && fs.existsSync(file) && !SOURCE_PHASE_SKIP.some((x) => x.supplierId === supplierId && Number(x.n) === Number(n))) {
+    const text = fs.readFileSync(file, "utf8"), rs = ratingsOf(text).filter((r) => r.part === "alternator");
+    const seen = sourcePhases(text, { free: rs.length > 0 }), p = seen.size === 1 ? [...seen][0] : null;
+    if (p && rs.every((r) => r.phase === p)) ph = p;
   }
   SHEET_PHASE.set(k, ph);
   return ph;
@@ -1197,7 +1240,10 @@ export function modelFacts(cat, suppliers = []) {
       }
       // A row of the part maker's own table (role engine_maker / alternator_maker) names the model by its catalog key.
       const sheet = !rated.length && roleOf.get(u.supplierId) === `${kind}_maker`;
-      for (const f of rated.length ? rated : [{ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}) }]) if (!out.some((g) => g.key === f.key && g.supplierId === u.supplierId && g.line === line)) { const g = { ...f, supplierId: u.supplierId, n: u.n, line, text, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(g, useNormCtx(u, rowsMap)); out.push(g); }
+      // Số pha nơi đầu phát được ghi (phaseFits, soát #1387 L1): số pha của chính dòng (`rowPhaseOf`), tờ một tổ máy (u.lines) thì
+      // số pha tờ ghi (`sheetPhaseOf`: fdk-energy n1078 "| Phase | Three"); không có thì null.
+      const ph = kind === "alternator" ? rowPhaseOf(u)?.phase ?? (u.lines ? sheetPhaseOf(u.supplierId, u.n) : null) : null;
+      for (const f of rated.length ? rated : [{ key: s.key, label: s.label, value: s.value, ...(s.unitCell ? { unitCell: s.unitCell } : {}), ...(s.unitMissing ? { unitMissing: s.unitMissing } : {}), ...(s.unconfirmed ? { unconfirmed: s.unconfirmed } : {}) }]) if (!out.some((g) => g.key === f.key && g.supplierId === u.supplierId && g.line === line)) { const g = { ...f, supplierId: u.supplierId, n: u.n, line, text, ...(sheet ? { sheet: true } : {}), ...(ph ? { phase: ph } : {}) }; NORM_CTX.set(g, useNormCtx(u, rowsMap)); out.push(g); }
     }
     if (out.length) facts.set(`${kind}:${e.key}`, out);
   }

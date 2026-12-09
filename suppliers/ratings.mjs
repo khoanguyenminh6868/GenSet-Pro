@@ -42,7 +42,7 @@ const dashLines = (L, at, n, w) => {
 };
 // Phase as the sheet itself writes it: "Single Phase" (title "(Single Phase)", "Single Phase Efficiency Curves") and no "Three
 // Phase" → 1; the reverse → 3; neither or both → null (never from the voltages).
-export const sheetPhase = (L) => { const t = L.join("\n"), one = /single[\s-]phase/i.test(t), three = /three[\s-]phase/i.test(t); return one && !three ? 1 : three && !one ? 3 : null; };
+const sheetPhase = (L) => { const t = L.join("\n"), one = /single[\s-]phase/i.test(t), three = /three[\s-]phase/i.test(t); return one && !three ? 1 : three && !one ? 3 : null; };
 const FIG = /^\d+(\.\d+)?$/;
 // The rows of a dashLines block (n1075): group g = heading group g, its voltages the g-th voltage line, its kVA / kW / efficiency
 // the g-th line of each label (the label line, then its "| - |" lines). A label whose lines do not give the same count is not read.
