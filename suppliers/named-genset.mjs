@@ -165,8 +165,10 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
   const t = String(text ?? "").normalize("NFC");
   if (!t.trim()) return null;
   const T = norm(t), inText = (q) => !!q && T.includes(norm(q));
-  const found = { make: [], model: [] };
-  const add = (kind, value, quote, equiv) => { if (value && !SERVICE.test(quote || "") && !found[kind].some((x) => x.key === (kind === "make" ? value : modelKey(value)))) found[kind].push({ key: kind === "make" ? value : modelKey(value), value, quote, equiv }); };
+  // `found`: what the agent's requirements give; `read`: what the text itself gives.
+  const found = { make: [], model: [] }, read = { make: [], model: [] };
+  const put = (into, kind, value, quote, equiv) => { if (value && !SERVICE.test(quote || "") && !into[kind].some((x) => x.key === (kind === "make" ? value : modelKey(value)))) into[kind].push({ key: kind === "make" ? value : modelKey(value), value, quote, equiv }); };
+  const add = (...a) => put(found, ...a);
   // The words around a quote: its own cell, for "hoặc tương đương".
   const cellOf = (q) => { const at = t.indexOf(q); return at < 0 ? q : `${q} ${cellAt(t, at, q.length)}`; };
   for (const r of reqs || []) {
@@ -181,7 +183,9 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
     if (m) add("model", m, r.quote, eq);
     if (both && v) add("model", both, r.quote, eq);
   }
-  if (!found.make.length && !found.model.length) {
+  // The text is read for what the requirements did not give: all of it when they gave nothing, else the missing kind
+  // (the agent cited the make alone and the "Model: C550D5" of the HSMT was lost).
+  if (!found.make.length || !found.model.length) {
     for (const row of scopeTable(t)) {
       // The model cell may list the parts ("Tổ máy phát điện Cummins ; Động cơ: Dongfeng Cummins/ QSZ13G3 ; Đầu phát: …",
       // IB2600592658): only what comes before the first part is the genset's.
@@ -189,8 +193,8 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
       // "Không yêu cầu" under Nhãn hiệu / Hãng sản xuất: the HSMT asks for no make; a make in the item's name is no requirement.
       const noMake = [row.make, row.brand].some((x) => /kh[ôo]ng\s*y[êe]u\s*c[ầa]u/i.test(x || ""));
       const v = noMake ? null : makeOf(row.make) || makeOf(row.brand), m = modelOf(own), eq = EQUIV.test(`${row.model}\t${row.make}\t${row.brand}`);
-      if (v) add("make", v.make, (normMake(row.make) === v.make ? row.make : row.brand).trim(), eq), (found.makeRaw ||= v.raw);
-      if (m && !noMake && (v || normMake(own))) add("model", m, own.trim(), eq);
+      if (v) put(read, "make", v.make, (normMake(row.make) === v.make ? row.make : row.brand).trim(), eq), (read.makeRaw ||= v.raw);
+      if (m && !noMake && (v || normMake(own))) put(read, "model", m, own.trim(), eq);
     }
     // Rows of the genset's section: "3 Nhà sản xuất Huyndai", "- Model: DHY110K SE", "Hãng sản xuất | Denyo".
     for (const [kind, LBL] of [["make", MAKE_LBL], ["model", MODEL_LBL]]) {
@@ -198,9 +202,17 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
         const at = m.index + m[0].length, cell = cellAt(t, at, 0);
         if (partAt(t, at) !== "genset" || underOtherPart(t, at) || !cell.trim()) continue;
         const quote = `${m[1]}${t.slice(m.index + m[0].indexOf(m[1]) + m[1].length, at)}${cell}`.trim();
-        if (kind === "make") { const v = makeOf(cell); if (v) add("make", v.make, quote, EQUIV.test(cell)), (found.makeRaw ||= v.raw); }
-        else { const v = modelOf(cell); if (v && (found.make.length || normMake(cell))) add("model", v, quote, EQUIV.test(cell)); }
+        if (kind === "make") { const v = makeOf(cell); if (v) put(read, "make", v.make, quote, EQUIV.test(cell)), (read.makeRaw ||= v.raw); }
+        else { const v = modelOf(cell); if (v && (found.make.length || read.make.length || normMake(cell))) put(read, "model", v, quote, EQUIV.test(cell)); }
       }
+    }
+    const cited = found.make[0]?.value || (found.model[0] ? normMake(found.model[0].quote) : null);
+    if (!found.make.length && !found.model.length) Object.assign(found, read);
+    // Filling in: never a second make, and nothing when the text names another make than the one cited.
+    else if (!cited || read.make.every((x) => x.value === cited)) {
+      const other = (x) => cited && normMake(x.quote) && normMake(x.quote) !== cited;
+      if (!found.model.length) found.model = read.model.filter((x) => !other(x));
+      if (!found.make.length && read.make.length === 1) { found.make = read.make; found.makeRaw ||= read.makeRaw; }
     }
   }
   if (!found.make.length && !found.model.length) return null;
@@ -292,9 +304,12 @@ export function brandLicensedChecks(c, reqs = [], named, hit, supOf = () => null
   return c;
 }
 // An internet source of the named configuration that is a seller's page: tier C as the agent wrote it, or no tier at all.
-// With no tier written, a page on a host that carries the make (hyundaipower-de.com for Hyundai) is the brand's; any other is not.
+// With no tier written, a page on a host that carries the make (hyundaipower-de.com for Hyundai) is the brand's, unless the
+// host also says it sells ("hyundai-generator-dealer.com") or is a shop / B2B platform; any other host is not.
 const hostOf = (u) => { try { return new URL(String(u)).hostname.toLowerCase(); } catch { return ""; } };
-export const sellerSrc = (c, make = null) => [c.genset?.src, c.engine?.src].some((s) => s?.kind === "internet" && (s.tier ? String(s.tier).toUpperCase() === "C" : !(make && letters(make).length >= 3 && hostOf(s.url).replace(/[^a-z]/g, "").includes(letters(make)))));
+const SELLER_HOST = /dealer|distribut|reseller|supplier|shop|store|mall|market|trading|rental|spareparts|alibaba|made-in-china|globalsources|indiamart|tradeindia|amazon|ebay|shopee|lazada/;
+const makerHost = (url, make) => { const h = hostOf(url); return !!make && letters(make).length >= 3 && !SELLER_HOST.test(h) && h.replace(/[^a-z]/g, "").includes(letters(make)); };
+export const sellerSrc = (c, make = null) => [c.genset?.src, c.engine?.src].some((s) => s?.kind === "internet" && (s.tier ? String(s.tier).toUpperCase() === "C" : !makerHost(s.url, make)));
 // Marks every configuration (c.named / c.equivalent) and writes result.named / result.namedWarn and a clarify item.
 // `drop(c, why)` is called for a named configuration resting on a seller's page while that is not allowed.
 export function markNamed(result, named, { supOf = () => null, srcText = () => null, problems = [] } = {}) {
