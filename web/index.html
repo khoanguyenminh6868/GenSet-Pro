@@ -2819,11 +2819,17 @@ function edFormat(root, cmd) {
 }
 function edCommand(root, cmd) { if (cmd === "undo" || cmd === "redo") edStep(root, cmd === "undo" ? -1 : 1); else edFormat(root, cmd); }
 let downloadsNs;
+// true = đã lưu; false = lỗi (thử lại có thể được); null = người dùng từ chối hộp thoại tải hoặc chế độ xem không cho tải
+// (thử lại cũng vậy: việc tự tải như checkAutoPdf coi là xong, soát #1435 R330).
 async function saveFile(filename, data) {
   if (downloadsNs === undefined) { try { downloadsNs = (await window.claude?.use?.("downloads")) ?? null; } catch { downloadsNs = null; } }
-  if (!downloadsNs) { toast("Chế độ xem này không cho tải tệp."); return false; }
+  if (!downloadsNs) { toast("Chế độ xem này không cho tải tệp."); return null; }
   try { await downloadsNs.save({ filename, data }); return true; }
-  catch (e) { if (e?.code !== "declined") toast(e?.code === "rate_limited" ? "Đang có một hộp thoại tải tệp, hãy xử lý nó trước." : "Không tải được tệp."); return false; }
+  catch (e) {
+    if (e?.code === "declined") return null;
+    toast(e?.code === "rate_limited" ? "Đang có một hộp thoại tải tệp, hãy xử lý nó trước." : "Không tải được tệp.");
+    return false;
+  }
 }
 const fileSafe = (s) => String(s).replace(/[\\/:*?"<>|]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 120);
 
@@ -4621,9 +4627,12 @@ const CFG_KIND_CHIP = { whole: ["NCC chào trọn bộ", "ok", "Động cơ, đ�
   internet: ["Tìm trên internet", "mut", "Có bộ phận lấy từ trang tìm trên internet, không phải NCC trong hệ thống chào trọn bộ"] };
 function cfgKindChip(c) {
   const k = cfgKind(c);
-  if (k !== "lack") { const [t, cls, title] = CFG_KIND_CHIP[k]; return h`<span class="chip ${cls} cfgkind" title="${title}">${t}</span>`; }
   const miss = [["alternator", "đầu phát"], ["controller", "bộ điều khiển"]].filter(([p]) => !c[p]?.model).map(([, v]) => v);
-  return miss.length ? h`<span class="chip mut cfgkind" title="Nhà cung cấp không ghi bộ phận này trên dòng tổ máy">Thiếu ${miss.join(", ")}</span>` : "";
+  if (k === "lack") return miss.length ? h`<span class="chip mut cfgkind" title="Nhà cung cấp không ghi bộ phận này trên dòng tổ máy">Thiếu ${miss.join(", ")}</span>` : "";
+  // Soát #1391 N2: chip loại không che bộ phận thiếu ("Cấu hình ghép" không có đầu phát, "Tìm trên internet" không có BĐK).
+  // Chỉ hiển thị, không đổi cách đếm của ghi chú "Danh sách N cấu hình".
+  const [t, cls, title] = CFG_KIND_CHIP[k];
+  return h`<span class="chip ${cls} cfgkind" title="${title}">${t}</span>${raw(miss.length ? h` <span class="chip mut cfgmiss" title="Cấu hình chưa có model cho bộ phận này">Thiếu ${miss.join(", ")}</span>` : "")}`;
 }
 // Dòng "Lệch HSMT" (đặc tả 3(e)): mọi mục "không đạt" của thẻ, chỉ lượt cờ bật.
 function cfgDevHtml(c) {
@@ -4659,7 +4668,11 @@ function cfgCtlMoreHtml(p) {
     : p.altLine ? h`<div class="small cfgblk cfgalt">${p.altLine}</div>` : "";
   // PR 4: `lowCtl` (PR 3, cờ GENBID_COMPOSED) = "BĐK thấp hơn đủ" ghi chú trên thẻ, có nhãn riêng; offerNote không có lowCtl hiện như cũ.
   const low = p.lowCtl?.model ? h`<span class="chip cfm cfglow" title="Bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu; ghi chú, không phải cấu hình">BĐK thấp hơn đủ: ${p.lowCtl.model}</span> ${raw(p.lowCtl.by?.length ? h`<span class="muted">NCC ${raw(p.lowCtl.by.map((id) => supLink(id, supName(state.supplier?.[id]) || id)).join(", "))} chào</span>` : '<span class="chip mut">NCC chưa chào</span>')} ` : "";
-  const held = p.offerNote ? h`<div class="small cfgblk cfgalt">${raw(low)}${p.offerNote}</div>` : "";
+  // Soát #1391 N3: offerNote của lowCtl (`lowCtlNote`) mở đầu bằng đúng điều chip vừa nói (model + NCC chào / chưa chào):
+  // có chip thì chỉ giữ phần sau dấu ";" ("cần xác nhận …"); câu khác dạng thì để nguyên.
+  const rest = low ? String(p.offerNote || "").replace(/^Có bộ điều khiển thấp hơn đủ mọi chức năng truyền thông HSMT nêu: [^;]*;\s*/, "") : p.offerNote;
+  const note = low && rest !== p.offerNote ? rest.charAt(0).toUpperCase() + rest.slice(1) : p.offerNote;
+  const held = p.offerNote ? h`<div class="small cfgblk cfgalt">${raw(low)}${note}</div>` : "";
   return mods + alt + held;
 }
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
@@ -5016,8 +5029,9 @@ function checkAutoPdf() {
     if (autoPdfBusy.has(key)) continue;
     autoPdfBusy.add(key);
     // Lỗi lần thứ ba thì thôi (khỏi báo lỗi mãi mỗi lần dữ liệu đổi); nút Tải PDF vẫn bấm được.
+    // Người dùng từ chối hộp thoại tải / chế độ xem không cho tải (null) là xong, không hỏi lại (soát #1435).
     const b = $("#tkPdf");
-    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
+    tlktPdf(key, b?.dataset.key === key ? b : null).then((ok) => { if (ok || ok === null || (autoPdfTries[key] = (autoPdfTries[key] || 0) + 1) >= 3) autoPdfDrop(key); }).finally(() => autoPdfBusy.delete(key));
   }
 }
 async function tlktPdf(key, btn) {

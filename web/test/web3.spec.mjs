@@ -111,4 +111,20 @@ test.describe("Đối chiếu TLKT: PDF tự tải", () => {
     expect((await dl).suggestedFilename()).toBe(`${RICH} Technical compliance review EN.pdf`);
     await expect.poll(() => page.evaluate(() => localStorage.getItem("genbid:tlktAutoPdf"))).toBe("{}");
   });
+
+  test.describe("người dùng từ chối hộp thoại tải", () => {
+    test.use({ patch: { colls: { tlkt: { [RICH]: { at: AT, result, resultEn, resultEnAt: AT } } }, downloads: "declined" } });
+
+    // Soát #1435 (nên sửa 1): "Từ chối" là lựa chọn của người dùng, không phải lỗi: cờ chờ xoá ngay, không hỏi lại.
+    test("R330: từ chối thì cờ chờ xoá ngay, dữ liệu đổi sau đó không bật lại hộp thoại", async ({ page }) => {
+      test.setTimeout(60000);
+      await page.addInitScript((k) => { if (!sessionStorage.getItem("w3init")) { sessionStorage.setItem("w3init", "1"); localStorage.setItem("genbid:tlktAutoPdf", JSON.stringify({ [k]: Date.now() })); } }, RICH);
+      await openApp(page, "");
+      await expect.poll(() => page.evaluate(() => window.__gb.saves.length), { timeout: 30000 }).toBe(1);
+      await expect.poll(() => page.evaluate(() => localStorage.getItem("genbid:tlktAutoPdf")), { timeout: 5000 }).toBe("{}");
+      await page.evaluate(({ k, v }) => window.__gb.push("tlkt", k, v), { k: RICH, v: { at: AT, result, resultEn, resultEnAt: AT, note: "đổi" } });
+      await page.waitForTimeout(1500);
+      expect(await page.evaluate(() => window.__gb.saves.length)).toBe(1);
+    });
+  });
 });

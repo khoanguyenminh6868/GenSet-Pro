@@ -27,7 +27,8 @@ test.describe("lượt cờ bật", () => {
     checks: (c1.checks || []).filter((x) => x.status !== "not_met") };
   const internet = { ...c1, rank: 3, engine: { model: "E-WEB", src: web }, alternator: { model: "A-WEB", src: web,
     sheetBelow: { kva: 100, max: 90, label: "400 V 50 Hz", why: "tờ hãng ghi 90 kVA < 100 kVA cần", lines: [], src: { supplierId: "leroy", n: 1002 } } },
-    controller: { model: "C-WEB", src: web },
+    // Soát #1391 N2 (ca 592658 / 595853): cấu hình internet không có BĐK.
+    controller: undefined,
     checks: [{ ...bad, offered: "A-WEB: 90 kVA", byCode: true, rule: "dau-phat-to-hang", altSheet: true, note: "Không đạt theo tờ hãng" }] };
   const lack = { ...c1, rank: 4, engine: cat("E-THIEU"), alternator: cat("A-THIEU"), controller: undefined, checks: [] };
   const notes = ["Ghi chú cũ giữ nguyên.",
@@ -47,6 +48,10 @@ test.describe("lượt cờ bật", () => {
     await expect(cards.nth(1).locator("summary .cfgkind")).toHaveClass(/\bwarn\b/);
     await expect(cards.nth(2).locator("summary .cfgkind")).toHaveText("Tìm trên internet");
     await expect(cards.nth(3).locator("summary .cfgkind")).toHaveText("Thiếu bộ điều khiển");
+    // Soát #1391 N2: chip loại không che bộ phận thiếu; thẻ đủ bộ phận không có chip "Thiếu …".
+    await expect(cards.nth(2).locator("summary .cfgmiss")).toHaveText("Thiếu bộ điều khiển");
+    await expect(cards.nth(0).locator("summary .cfgmiss")).toHaveCount(0);
+    await expect(cards.nth(1).locator("summary .cfgmiss")).toHaveCount(0);
     // Lệch HSMT: mọi mục không đạt, chỉ thẻ có.
     await expect(cards.nth(0).locator(".cfgdev")).toContainText("Lệch HSMT:");
     await expect(cards.nth(0).locator(".cfgdev")).toContainText("Độ ồn");
@@ -56,7 +61,12 @@ test.describe("lượt cờ bật", () => {
     // lowCtl: nhãn riêng + câu offerNote.
     await expect(cards.nth(0).locator(".cfglow")).toHaveText("BĐK thấp hơn đủ: DSE7320 MKII");
     await expect(cards.nth(0).locator(".cfgalt", { has: page.locator(".cfglow") })).toContainText("NCC chưa chào");
-    await expect(cards.nth(0).locator(".cfgalt", { has: page.locator(".cfglow") })).toContainText("cần xác nhận");
+    // Soát #1391 N3: chip đã nói model + NCC chào / chưa chào, câu offerNote không lặp lại.
+    const lowBox = cards.nth(0).locator(".cfgalt", { has: page.locator(".cfglow") });
+    await expect(lowBox).toContainText("Cần xác nhận.");
+    await expect(lowBox).not.toContainText("Có bộ điều khiển thấp hơn đủ");
+    expect((await lowBox.innerText()).split("DSE7320 MKII").length - 1).toBe(1);
+    expect((await lowBox.innerText()).split("NCC chưa chào").length - 1).toBe(1);
     // askBy.
     await expect(cards.nth(1).locator(".cfgblk", { hasText: "Bộ điều khiển:" }).first().locator(".cfgask")).toHaveText("NCC ncc-ip chào, cần hỏi");
     // Đầu phát dưới mức theo tờ hãng: chip ở dòng đầu phát + chip ở ô kết quả của check.

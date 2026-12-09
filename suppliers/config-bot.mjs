@@ -6187,7 +6187,8 @@ export function altSheetChecks(c, reqs = []) {
   const i = (c.checks || []).findIndex((y) => norm(y.item) === norm(r.item)), x = i < 0 ? null : c.checks[i];
   const check = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${c.alternator.model}: ${fmt(b.max)} kVA (${b.label}, datasheet hãng)`,
     sourceQuote: (b.lines || []).join(" "), part: "alternator", level: r.level === "option" ? "option" : "core", status: "not_met", byCode: true, rule: "dau-phat-to-hang", altSheet: true, sheetSrc: b.src,
-    note: `Không đạt theo tờ hãng: ${b.why} (tờ ${b.src.supplierId} [${b.src.n}]). Đầu phát NCC chào giữ nguyên; bản thay đầu phát đạt là cấu hình ghép.`,
+    // Soát #1391 N4: không in số nguồn "[n]" ở chữ hiển thị (web/CLAUDE.md); số nguồn còn ở `sheetSrc`.
+    note: `Không đạt theo tờ hãng: ${b.why} (tờ ${b.src.supplierId}). Đầu phát NCC chào giữ nguyên; bản thay đầu phát đạt là cấu hình ghép.`,
     ...(x ? { altSheetWas: structuredClone(x) } : {}) };
   if (x) c.checks[i] = check; else c.checks = [...(c.checks || []), check];
   return c;
@@ -7631,9 +7632,11 @@ function wholeNotes(result, reqs) {
   const web = list.filter((c) => !madeUp(c) && isWebCfg(c)).length;
   const lack = list.filter((c) => !wholeSupplier(c) && !madeUp(c) && !isWebCfg(c)).length;
   const clean = whole.some((c) => { const s = scoreOf(c, reqs); return s[0] + s[1] === 0; });
+  const madeN = list.length - whole.length - lack - web;
+  // Soát #1391 N1: "xem cấu hình ghép" chỉ khi danh sách CÓ cấu hình ghép (cấu hình internet / thiếu bộ phận không phải ghép).
   result.notes = [...(result.notes || []).filter((n) => !WHOLE_NOTE.test(n) && !NO_WHOLE_NOTE.test(n)),
-    `Danh sách ${list.length} cấu hình: ${whole.length} NCC chào trọn bộ, ${list.length - whole.length - lack - web} cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)${web ? `, ${web} cấu hình tìm trên internet` : ""}${lack ? `, ${lack} cấu hình thiếu đầu phát / bộ điều khiển` : ""}.`,
-    ...(clean ? [] : [`Không có model NCC nào đạt mọi yêu cầu bắt buộc: ${whole.length ? "mọi cấu hình NCC chào trọn bộ đều có điểm không đạt" : "không có cấu hình NCC chào trọn bộ nào"}${list.length > whole.length ? "; xem cấu hình ghép" : ""}.`])];
+    `Danh sách ${list.length} cấu hình: ${whole.length} NCC chào trọn bộ, ${madeN} cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng)${web ? `, ${web} cấu hình tìm trên internet` : ""}${lack ? `, ${lack} cấu hình thiếu đầu phát / bộ điều khiển` : ""}.`,
+    ...(clean ? [] : [`Không có model NCC nào đạt mọi yêu cầu bắt buộc: ${whole.length ? "mọi cấu hình NCC chào trọn bộ đều có điểm không đạt" : "không có cấu hình NCC chào trọn bộ nào"}${madeN > 0 ? "; xem cấu hình ghép" : ""}.`])];
 }
 
 // ---------- add internet finds to the catalog ----------
