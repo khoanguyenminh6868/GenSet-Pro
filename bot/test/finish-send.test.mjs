@@ -23,11 +23,11 @@ const put = (dir, files) => {
   for (const [n, v] of Object.entries(files)) fs.writeFileSync(path.join(dir, n), typeof v === "string" ? v : JSON.stringify(v));
 };
 // status: HTTP mọi lần ghi trả về; docs: tài liệu web giả trả khi đọc ("coll/id": data).
-function finish(root, work, { status = 200, docs = {} } = {}) {
+function finish(root, work, { status = 200, docs = {}, readStatus = 200 } = {}) {
   const sent = path.join(root, "sent.jsonl");
   fs.rmSync(sent, { force: true });
   const r = spawnSync(process.execPath, ["--require", path.join(here, "fake-web.cjs"), SYNC, "finish", "--dir", work], {
-    encoding: "utf8", env: { ...process.env, GENBID_ROOT: root, FAKE_SENT: sent, FAKE_STATUS: String(status), FAKE_DOCS: JSON.stringify(docs) },
+    encoding: "utf8", env: { ...process.env, GENBID_ROOT: root, FAKE_SENT: sent, FAKE_STATUS: String(status), FAKE_DOCS: JSON.stringify(docs), FAKE_READ_STATUS: String(readStatus) },
   });
   const posts = fs.existsSync(sent) ? fs.readFileSync(sent, "utf8").trim().split("\n").map((l) => JSON.parse(l)) : [];
   return { out: r.stdout + r.stderr, code: r.status, posts, rows: posts.flatMap((p) => p.rows) };
@@ -49,12 +49,41 @@ test("syncTodo: giữ việc dở của lượt trước, mục mới thay mục
   assert.deepEqual(t.auto, [{ notifyNo: "IB1", bidName: "mới", at: "2026-12-09T00:00:00.000Z" }]);
 });
 
-test("bản dịch thiếu phần: không đăng gì của bản dịch, yêu cầu để chờ", () => {
+test("bản dịch thiếu phần: không đăng gì của bản dịch, yêu cầu được trả lời bằng lý do", () => {
   const root = setup(), work = path.join(root, "work");
   put(path.join(work, "translation-IB1"), { "meta.json": meta("translation"), "part-0.txt": "a", "part-1.txt": "b", "result-0.json": { sections: [] } });
   const r = finish(root, work);
-  assert.deepEqual(r.rows, []);
-  assert.match(r.out, /thiếu 1\/2 phần/);
+  assert.deepEqual(ids(r.rows), ["translationreq/IB1"]);
+  assert.match(r.rows[0].data.error, /thiếu 1\/2 phần/);
+});
+
+test("token hỏng (401): giữ kết quả để gửi lại, không coi là web từ chối", () => {
+  const root = setup(), work = path.join(root, "work");
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: 1 } });
+  finish(root, work, { status: 401 });
+  assert.equal(unsent(root).length, 1);
+});
+
+test("lượt sau của cùng yêu cầu gửi được: bản cũ chưa gửi bị bỏ, không đè lên bản mới", () => {
+  const root = setup(), work = path.join(root, "work");
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: "cũ" } });
+  finish(root, work, { status: 503 });
+  put(path.join(work, "compare-IB1"), { "meta.json": meta("compare"), "result.json": { a: "mới" } });
+  // Bản cũ vẫn chưa gửi được ở đầu lượt này; bản mới gửi được ngay sau đó.
+  finish(root, work, { status: 503 });
+  assert.equal(unsent(root).length, 1);
+  const up = finish(root, path.join(root, "khong-co"));
+  assert.deepEqual(up.rows.filter((x) => x.coll === "compare").map((x) => x.data.result.a), ["mới"]);
+});
+
+test("TLKT tiếng Anh: đọc kết quả trên web lỗi thì giữ bản dịch, lượt sau ghép vào đúng kết quả", () => {
+  const root = setup(), work = path.join(root, "work");
+  put(path.join(work, "tlkt-IB1"), { "meta.json": { ...meta("tlkt"), translate: true, at: "A1" }, "result.json": { en: 1 } });
+  finish(root, work, { readStatus: 500 });
+  assert.equal(unsent(root).length, 1);
+  const up = finish(root, path.join(root, "khong-co"), { docs: { "tlkt/IB1": { at: "A1", result: { vi: 1 } } } });
+  const t = up.rows.find((x) => x.coll === "tlkt").data;
+  assert.deepEqual([t.result, t.resultEn, t.resultEnAt], [{ vi: 1 }, { en: 1 }, "A1"]);
 });
 
 test("bản dịch đủ phần: đăng các phần và done", () => {

@@ -375,17 +375,21 @@ async function saveTbmtPdf(page, dir) {
 }
 
 // An amended notice: the old files must not be published with the new ones, but they are only thrown away once new ones
-// came. Returns settle(ok): ok drops the old copy, otherwise it takes its place back.
+// are on the web. Returns settle(ok): ok drops the old copy, otherwise it takes its place back. Only the first call acts.
 function setAside(key) {
   const dir = path.join(DOWNLOADS, key), old = path.join(DOWNLOADS + "-cu", key);
-  fs.rmSync(old, { recursive: true, force: true });
+  const back = () => { fs.rmSync(dir, { recursive: true, force: true }); fs.renameSync(old, dir); };
+  // A copy still aside belongs to a round that stopped half way: it is the last complete one.
+  if (fs.existsSync(old)) back();
   if (!fs.existsSync(dir)) return () => {};
   fs.mkdirSync(path.dirname(old), { recursive: true });
   fs.renameSync(dir, old);
+  let settled = false;
   return (ok) => {
-    if (ok) return fs.rmSync(old, { recursive: true, force: true });
-    fs.rmSync(dir, { recursive: true, force: true });
-    fs.renameSync(old, dir);
+    if (settled) return;
+    settled = true;
+    if (ok) fs.rmSync(old, { recursive: true, force: true });
+    else back();
   };
 }
 
@@ -401,6 +405,11 @@ async function fetchFiles(page, req) {
     const r = await snippet(page, "files-extract.js");
     return `${tag}: [dry] ${r.files?.length ?? 0} tệp trên trang${r.error ? ` (${r.error})` : ""}`;
   }
+  // Amended notice (req.fresh): an error is reported with no files, so the old ones on this PC are not published as the
+  // new version; req.retry keeps it for the next Sync (syncTodo).
+  const noNew = req.fresh ? ["-Src", path.join(DOWNLOADS + "-cu", "_trong")] : [];
+  let settle = () => {};
+  const fail = (why) => { settle(false); if (req.fresh) req.retry = true; ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt, ...noNew, "-Reason", why]); };
   try {
     await page.goto(req.sourceUrl, { waitUntil: "domcontentloaded" });
     const r = await snippet(page, "files-extract.js");
@@ -416,20 +425,20 @@ async function fetchFiles(page, req) {
       // Only the approval decision on the page (IB2600608438; Khoa, 2026-11-24): the notice itself ("Tải TBMT") is still taken
       // and published, with no VNeGP Agent needed.
       const tdir = path.join(DOWNLOADS, req.key);
-      const settle = req.fresh ? setAside(req.key) : () => {};
+      if (req.fresh) settle = setAside(req.key);
       if (fs.existsSync(tdir)) for (const f of fs.readdirSync(tdir)) if (isDecisionFile(f)) fs.rmSync(path.join(tdir, f), { force: true });
       if (await saveTbmtPdf(page, tdir)) {
         const code = ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt], 120);
-        settle(true);
+        settle(!code);
+        if (code && req.fresh) req.retry = true;
         return `${tag}: 1/1 tệp (chỉ thông báo mời thầu; quyết định phê duyệt bỏ)${code ? " (đăng tệp bị lỗi)" : ""}`;
       }
-      settle(false);
-      ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt, "-Reason", "Trang gói thầu chỉ có tệp quyết định phê duyệt."]);
+      fail("Trang gói thầu chỉ có tệp quyết định phê duyệt.");
       return `${tag}: chỉ có quyết định phê duyệt (${skipped.map((f) => f.name).join(", ")})`;
     }
     if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
     // An amended notice: the files of the old version must not be published again with the new ones.
-    const settle = req.fresh ? setAside(req.key) : () => {};
+    if (req.fresh) settle = setAside(req.key);
     // A decision fetched before this rule is not published again.
     const kdir = path.join(DOWNLOADS, req.key);
     if (fs.existsSync(kdir)) for (const f of fs.readdirSync(kdir)) if (isDecisionFile(f)) fs.rmSync(path.join(kdir, f), { force: true });
@@ -439,14 +448,20 @@ async function fetchFiles(page, req) {
     ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", DOWNLOADS], 120);
     fs.rmSync(list, { force: true });
     const downloaded = fs.existsSync(kdir) && fs.readdirSync(kdir).some((f) => !/^manifest\.csv$|\.part$/.test(f));
+    // Decided before publishing: the notice alone must not replace the old files of an amended tender on the web.
+    if (req.fresh && !downloaded) {
+      fail("Không tải được tệp của thông báo sửa đổi; giữ tệp cũ. Bấm Lấy lại tệp.");
+      return `${tag}: 0/${r.files.length} tệp của bản sửa đổi (giữ tệp cũ)`;
+    }
     await saveTbmtPdf(page, kdir);
     const code = ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt], 120);
-    settle(downloaded);
-    const got =fs.existsSync(path.join(DOWNLOADS, req.key)) ? fs.readdirSync(path.join(DOWNLOADS, req.key)).filter((f) => !/^manifest\.csv$|\.part$/.test(f)).length : 0;
+    const got = fs.existsSync(kdir) ? fs.readdirSync(kdir).filter((f) => !/^manifest\.csv$|\.part$/.test(f)).length : 0;
+    settle(!code);
+    if (code && req.fresh) req.retry = true;
     return `${tag}: ${got}/${r.files.length} tệp${code ? " (đăng tệp bị lỗi)" : ""}`;
   } catch (e) {
-    if (e instanceof Captcha) throw e;
-    ps("Publish-GenBidHsmt.ps1", ["-Key", req.key, "-RequestedAt", req.requestedAt, "-Reason", "Không mở được trang gói thầu trên muasamcong."]);
+    if (e instanceof Captcha) { settle(false); throw e; }
+    fail("Không mở được trang gói thầu trên muasamcong.");
     return `${tag}: lỗi (${e.message.split("\n")[0]})`;
   }
 }
@@ -785,13 +800,13 @@ async function historyConfigRound(page, ctx, { max = 2000 } = {}) {
     try {
       const cfg = await histReadConfig(ctx, page, d);
       if (!cfg) { log(`    ${d.notifyNo}: chưa tải được tệp`); continue; }
-      done++;
-      if (cfg.kvas.length) found++;
       log(`    ${d.notifyNo}: ${cfg.kvas.length ? cfg.kvas.map((p) => p.v + " " + p.u).slice(0, 5).join(", ") : "không thấy công suất"} (${cfg.src})`);
       // Post the tender again with its config (the newest copy on the web, in case a history round just rewrote it).
       const cur = (await docs("bidhist", d.notifyNo))[0]?.data || d;
       await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: cfg } }]);
-      // Remembered as read only once on the web: a tender whose write failed is read again.
+      // Counted and remembered as read only once on the web: a tender whose write failed is read again.
+      done++;
+      if (cfg.kvas.length) found++;
       cache[d.notifyNo] = cfg;
       if (!opt("dry")) writeJson(HISTCFG_FILE, cache);
     } catch (e) {
@@ -1368,7 +1383,8 @@ async function runSync() {
     for (const r of [...fileReqs, ...pending.filter((p) => !fileReqs.some((f) => f.key === p.key))]) {
       try { fileLines.push(await fetchFiles(page, r)); }
       catch (e) { if (e instanceof Captcha) { fileLines.push("dừng tải tệp: muasamcong yêu cầu xác minh"); break; } throw e; }
-      todo.files = todo.files.filter((f) => f.key !== r.key);
+      if (r.retry) delete r.retry;
+      else todo.files = todo.files.filter((f) => f.key !== r.key);
       keepTodo();
     }
     // New tenders with "Máy phát điện" in the name (Khoa, 2026-11-03): Phân tích, then Gợi ý cấu hình (runFinish), then
@@ -2212,7 +2228,14 @@ async function runAsk() {
 // prep / finish / Sync, so a paid AI result is not lost with its folder (which holds the private documents and goes).
 const UNSENT_DIR = path.join(ROOT, "genbid-work", "unsent");
 const UNSENT_DAYS = 7;
-const rejected = (e) => /trả HTTP (?!429)4\d\d/.test(e.message); // the web refuses the content: sending again cannot help
+// The web refuses the content itself: sending again cannot help. 401 / 403 / 408 / 429 pass once the token or the network is fixed.
+const rejected = (e) => /trả HTTP (400|413|422)\b/.test(e.message);
+// Unsent rows of one request (a later run of it replaces them).
+function unsentOf(reqColl, key) {
+  if (!fs.existsSync(UNSENT_DIR)) return [];
+  return fs.readdirSync(UNSENT_DIR).filter((x) => x.endsWith(".json")).map((f) => ({ file: path.join(UNSENT_DIR, f), u: readJson(path.join(UNSENT_DIR, f), null) }))
+    .filter((x) => x.u?.reqColl === reqColl && x.u.key === key);
+}
 function saveUnsent(name, meta, rows) {
   writeJson(path.join(UNSENT_DIR, `${name}-${Date.now()}.json`), { at: now(), reqColl: KIND_REQ[meta.kind], key: meta.key, requestedAt: meta.requestedAt, rows: rows.filter(Boolean) });
 }
@@ -2226,7 +2249,11 @@ async function resendUnsent() {
       // Pressed again since, or the comparison the English version belongs to was replaced: the old rows must not win.
       if (((await doc(u.reqColl, u.key))?.requestedAt || "") > (u.requestedAt || "")) { drop("bỏ (yêu cầu đã được gửi lại)"); continue; }
       const en = u.rows.find((r) => r.coll === "tlkt" && r.data.resultEnAt);
-      if (en && (await doc("tlkt", u.key))?.at !== en.data.at) { drop("bỏ (kết quả đối chiếu đã thay đổi)"); continue; }
+      if (en) {
+        const cur = await doc("tlkt", u.key);
+        if (cur?.at !== en.data.at) { drop("bỏ (kết quả đối chiếu đã thay đổi)"); continue; }
+        en.data = { ...cur, ...en.data };
+      }
       await post(u.rows, { retry: 2 });
       drop("đã gửi lại");
     } catch (e) {
@@ -2249,12 +2276,13 @@ async function runFinish() {
     const err = fs.existsSync(path.join(dir, "error.txt")) ? fs.readFileSync(path.join(dir, "error.txt"), "utf8").trim().slice(0, 300) : "";
     // read-guard.json: the agent run's read check (suppliers/agent-read.mjs guard); none for runs without an agent.
     const guard = readJson(path.join(dir, "read-guard.json"), {}) || {};
+    let short = "";
     try {
       if (meta.kind === "translation") {
         const { have, missing } = translationParts(fs.readdirSync(dir));
-        // Parts missing (Claude out of quota midway): publish none of it; the request is answered as unfinished.
+        // Parts missing (Claude out of quota midway): publish none of it; the request is answered with the reason.
         const parts = missing.length ? [] : have;
-        if (missing.length && have.length) lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: thiếu ${missing.length}/${have.length + missing.length} phần, không đăng bản dịch thiếu`);
+        if (missing.length && have.length) short = `Bản dịch thiếu ${missing.length}/${have.length + missing.length} phần, không đăng; bấm gửi lại yêu cầu.`;
         parts.forEach((f, i) => {
           const j = readJson(path.join(dir, f), null);
           if (!j) throw new Error(`${f} không phải JSON hợp lệ`);
@@ -2285,7 +2313,14 @@ async function runFinish() {
         if (meta.kind === "analysis") rows.push({ coll: "analysis", id: meta.key, data: { status: "done", result, notes: [].concat(readJson(path.join(dir, "notes.json"), []) || [], wrapNotes, checked, readJson(path.join(dir, "cuts.json"), []) || [], guard.notes || []), analyzedAt: at, by: "hsmt-worker" } });
         else if (meta.translate) {
           // The English version joins the stored result, unless a new comparison replaced it meanwhile.
-          const cur = await doc("tlkt", meta.key);
+          let cur;
+          // A read that fails is not a changed result: keep the translation and add it later (resendUnsent merges it).
+          try { cur = await doc("tlkt", meta.key); }
+          catch (e) {
+            saveUnsent(name, meta, [{ coll: "tlkt", id: meta.key, data: { at: meta.at, resultEn: result, resultEnAt: meta.at } }, reqDoc("")]);
+            lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: chưa đọc được kết quả trên web (${e.message}), giữ bản dịch để gửi lại`);
+            continue;
+          }
           if (!cur?.result || cur.at !== meta.at) throw new Error("kết quả đối chiếu đã thay đổi trong lúc dịch, bấm Tải PDF lại");
           rows.push({ coll: "tlkt", id: meta.key, data: { ...cur, resultEn: result, resultEnAt: meta.at } });
         }
@@ -2295,16 +2330,23 @@ async function runFinish() {
       // No result and no error.txt: leave the request waiting; GenBid-Bot.ps1 answers it with the round's error.
       // One row per document: the guard branch already answered the request with its reason.
       if (rows.length && !rows.some((r) => r.coll === KIND_REQ[meta.kind])) rows.push(reqDoc(""));
-      else if (!rows.length && err) rows.push(reqDoc(err));
+      else if (!rows.length && (err || short)) rows.push(reqDoc(err || short));
       if (meta.kind === "analysis" && rows.length) rows.push(autoConfigRow(meta, rows.find((r) => r.coll === "analysis")?.data?.result || null));
+      // A new result replaces what an earlier run of this request could not send (its Gợi ý cấu hình goes along).
+      const result = rows.some((r) => r && r.coll !== KIND_REQ[meta.kind] && r.coll !== "configreq");
+      const older = result ? unsentOf(KIND_REQ[meta.kind], meta.key) : [];
+      if (!rows.some((r) => r?.coll === "configreq")) rows.push(...older.flatMap((o) => o.u.rows.filter((r) => r.coll === "configreq")).slice(-1));
+      const dropOlder = () => older.forEach((o) => fs.rmSync(o.file, { force: true }));
       try { await post(rows, { retry: 2 }); }
       catch (e) {
         if (rejected(e)) throw e;
+        dropOlder();
         saveUnsent(name, meta, rows);
         lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: chưa gửi được (${e.message}), giữ ở genbid-work\\unsent để gửi lại`);
         continue;
       }
-      lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: ${rows.length > 1 ? "đã gửi" : err ? "lỗi: " + err : "không có kết quả"}`);
+      dropOlder();
+      lines.push(`${KIND_NAME[meta.kind]} ${meta.key}: ${result ? "đã gửi" : err || short ? "lỗi: " + (err || short) : "không có kết quả"}`);
     } catch (e) {
       // Agent ghi cả error.txt lẫn result.json không dùng được: result.json được xét trước, nên câu lý do của agent đi kèm.
       await post([reqDoc(`Kết quả không hợp lệ: ${e.message}${err ? ` (agent ghi: ${err})` : ""}`)]).catch(() => {});
