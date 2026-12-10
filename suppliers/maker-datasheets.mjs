@@ -26,7 +26,11 @@ const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 // "(HGM6110N/6120N/6110NC/...)"). config-bot.mjs modelFacts gives each line to the model of its section. A long manual
 // is kept whole: no cap on the number of lines (Khoa 24/11/2026).
 const FOOTER = /^(\|\s*)?(T|E|W|Tel|Fax|Web|Email)\s*:|DEEP SEA ELECTRONICS (UK|USA|UAE|INDIA|CHINA)|Registered in England|maintains a policy|details shown on this data sheet|contents are intended for guidance|^(\|\s*)?(\d{3}-\d{3}\b)|Page \d+ of \d+|Xuemei Street|Registered trademark|^(\|\s*)?www\./i;
-export function controllerSheet(text) {
+// A line repeated in the manual (R154): only the first copy stays, unless `factsOf` (rows → controllerSheetFacts of the sheet,
+// config-bot.mjs) gives a later copy to a model that no kept copy is given to: the same feature line under the next model's
+// section ("VOLTAGE RANGE" of the mains block "DSE4620 ONLY" after the generator block) is that model's evidence too. Running
+// page headers and footers given to the same models stay one row, as before. No `factsOf`: one row per line, as before.
+export function controllerSheet(text, factsOf = null) {
   const lines = text.split("\n").map((l) => l.trim()).filter((l) => l && l.length <= 220 && /[a-z]{2}/i.test(l) && !FOOTER.test(l));
   const i = lines.findIndex((l) => C.controllersIn(l).some((c) => c.model));
   const next = i >= 0 ? lines[i + 1] || "" : "";
@@ -38,9 +42,25 @@ export function controllerSheet(text) {
     : i < 0 ? lines[0] || "" : /^\(.*\)$/.test(next) && C.controllersIn(next).length ? `${lines[i]} ${next}` : lines[i];
   // Every line stays a row, word for word (the title may join two lines); the first row is the source's quote, so it
   // is a line of 8 characters or more (merge-specs.mjs, verify.mjs).
-  const rows = [...new Set(lines)];
-  while (rows.length && rows[0].length < 8) rows.shift();
-  return { title, rows };
+  const first = [...new Set(lines)];
+  while (first.length && first[0].length < 8) first.shift();
+  if (!factsOf) return { title, rows: first };
+  const all = [...lines];
+  while (all.length && all[0].length < 8) all.shift();
+  return { title, rows: ownRepeats(all, factsOf(title, all)) };
+}
+// The rows of `all` kept by controllerSheet: every first copy, and a later copy given to a model no kept copy of it is given to.
+export function ownRepeats(all, facts) {
+  const at = new Map();
+  for (const { model, f } of facts || []) at.set(f.row, [...(at.get(f.row) || []), model]);
+  const given = new Map(), rows = [];
+  all.forEach((r, i) => {
+    const had = given.get(r), ms = at.get(i) || [];
+    if (had && !ms.some((m) => !had.has(m))) return;
+    given.set(r, new Set([...(had || []), ...ms]));
+    rows.push(r);
+  });
+  return rows;
 }
 
 // The title line (the first that names a model or frame: Stamford "UCI274F - Winding 311", Leroy-Somer "TAL-A46"), the
@@ -186,7 +206,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     // A sheet whose rows name two or more models with their own figures is a brochure: makerSheet would give every figure
     // to the first model it names (to-hang-0812 bẫy 3, Stamford S4 / S7 leaflet). Not saved here.
     if (!isCtl) { const b = brochureRatings(d.raw, { isModel: C.isCode }), ms = new Set([...b.ratings, ...b.dropped].map((r) => C.keyOf(r.model))); if (ms.size >= 2) { console.log("x", url, `tờ nhiều model (${ms.size}): dùng --brochure`); continue; } }
-    const { title, rows } = isCtl ? controllerSheet(d.text) : makerSheet(d.text);
+    // config-bot.mjs is imported here only (it is heavy, and the other importers of this file need none of it).
+    const csf = isCtl ? (await import("./config-bot.mjs")).controllerSheetFacts : null;
+    const { title, rows } = isCtl ? controllerSheet(d.text, (t, r) => csf({ id }, { title: `Datasheet: ${t}`, n, rows: r })) : makerSheet(d.text);
     if (rows.length < 3) { console.log("x", url, `chỉ ${rows.length} dòng thông số`); continue; }
     // A link that redirects to a signed, expiring address (ComAp: /productfile/<id> → a blob URL with sig=… and se=…) is
     // recorded as the link given, which stays valid.

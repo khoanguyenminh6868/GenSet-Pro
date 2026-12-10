@@ -30,7 +30,8 @@ test("DSE6010/20 MKII (1007): chú thích '| DSE6010 MKII | 40 mA …' không m�
 });
 
 test("DSE4610/20 (1009): 'DSE4610' một mình không mở mục; 'MAINS (UTILITY) DSE4620 ONLY' giữ khối dải đo cho DSE4620 tới 'OUTPUTS'", () => {
-  const t = sheet(1009), out = C.controllerSheetFacts(dse, t), at = (i) => [...new Set(out.filter((x) => x.f.line === t.rows[i]).map((x) => x.model))].sort();
+  // By row index (R154: "VOLTAGE RANGE" … of the generator block repeat these mains lines further down, for both models).
+  const t = sheet(1009), out = C.controllerSheetFacts(dse, t), at = (i) => [...new Set(out.filter((x) => x.f.row === i).map((x) => x.model))].sort();
   const i = t.rows.indexOf("MAINS (UTILITY) DSE4620 ONLY");
   assert.ok(i > 0);
   assert.deepEqual(t.rows.slice(i, i + 7), ["MAINS (UTILITY) DSE4620 ONLY", "VOLTAGE RANGE", "15 V to 415 V AC (Ph to N)", "26 V to 719 V AC (Ph to Ph)", "FREQUENCY RANGE", "3.5 Hz to 75 Hz", "OUTPUTS"]);

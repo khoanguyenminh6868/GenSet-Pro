@@ -108,7 +108,8 @@ test("DSE: tờ hai cột không đổi (đề mục 'DSEnnnn …' không đánh
 
 // Soát #1324 bảng B: 22 dòng (33 cặp) riêng của bản có lưới không gắn cho bản không lưới.
 const SOAT_B = [
-  ["smartgen", 1006, ["HGM9610"], [334, 344, 504, 505, 529, 530]],
+  // 1006: +1 from row 260 (R154 kept the repeat "Panel" of HGM9620 at 260).
+  ["smartgen", 1006, ["HGM9610"], [335, 345, 505, 506, 530, 531]],
   ["smartgen", 1010, ["HGM410"], [211, 212, 238, 259, 260]],
   ["smartgen", 1002, ["HGM6110U", "HGM6110UC"], [196, 219, 233, 234, 235, 236, 237, 238, 239, 240, 241]],
 ];
