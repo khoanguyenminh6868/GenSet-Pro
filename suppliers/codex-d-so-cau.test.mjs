@@ -21,3 +21,20 @@ test("R236: bore and cylinders of one row, not one row's bore with another's cyl
   assert.match(rowOf("a-small").why.join(" "), /dung tích 4\.71 L < 10 L/);
   assert.ok(!(rowOf("b-big").ruled || []).includes("disp"), JSON.stringify(rowOf("b-big").ruled));
 });
+
+test("R236 (soát #1460): sources that agree on the bore and on the cylinders still give the displacement from two lines (1004G)", () => {
+  process.env.GENBID_STD_ENGINE = "0";
+  const t = (head, row) => [{ n: 101, title: "Gensets 50Hz", header: [head], rows: [row] }];
+  // 1004G: 4 × 100 × 127 mm = 3.99 L; one supplier writes the bore, another the cylinders.
+  const list = [
+    { id: "a-bore", country: "CN", confidence: "high", specTables: t("| Model | Prime kVA | Prime kW | Engine | Alternator | Bore*Stroke (mm) |", "| G-1 | 60 | 48 | 1004G | NFS5-F | 100*127 |") },
+    { id: "b-cyl", country: "CN", confidence: "high", specTables: t("| Model | Prime kVA | Prime kW | Engine | Alternator | Cylinders |", "| G-2 | 60 | 48 | 1004G | NFS5-F | 4 |") },
+  ];
+  const cat = C.build(list), hints = { ...hintsOf("Dung tích xi lanh ≥ 4,2 lít"), engineMakes: [], altMakes: [], ctrlMakes: [], ctrlModels: [] };
+  const { top, dropped } = candidates(cat, { value: 60, unit: "kVA" }, hints, { suppliers: list, origin: "cn", cn: cnSuppliers(list) });
+  for (const id of ["a-bore", "b-cyl"]) {
+    const r = [...top, ...dropped].find((x) => x.u.supplierId === id);
+    assert.deepEqual(r.ruled, ["disp"], id);
+    assert.match(r.why.join(" "), /dung tích 3\.99 L < 4\.2 L/);
+  }
+});

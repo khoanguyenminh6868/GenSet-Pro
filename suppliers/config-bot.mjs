@@ -2646,7 +2646,11 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const factLine = (f) => (own(f) ? `${u.supplierId}#${u.n}#${u.line}` : `${f.supplierId}#${f.n}#${f.line}`), srcKey = (f) => (own(f) ? `${u.supplierId}#${u.n}` : `${f.supplierId}#${f.n}`);
       const bores = [...given.filter((f) => f.key === "bore" && own(f)), ...given.filter((f) => f.key === "bore" && !own(f))], cyls = given.filter((f) => f.key === "cyl");
       const pairBy = (by) => { for (const x of bores) { const y = cyls.find((c) => by(c) === by(x)); if (y) return [x, y]; } return null; };
-      const [bs, z] = pairBy(factLine) || pairBy(srcKey) || [null, null];
+      // Sources that AGREE on one bore × stroke and one cylinder count still give it, from two lines (soát #1460, điều phối
+      // 10/12/2026: 1004G 3,99 L, its bore on one line and cylinders on another, left out of "≥ 4,2 L" before); only sources
+      // that disagree give none.
+      const one = (list) => list.length && new Set(list.map((f) => numbersIn(f.value).join("x"))).size === 1;
+      const [bs, z] = pairBy(factLine) || pairBy(srcKey) || (one(bores) && one(cyls) ? [bores[0], cyls[0]] : [null, null]);
       const nbs = ND && bs && hints.minDisp && !given.some((f) => f.key === "disp") ? nfig(bs, { unit: "mm" }) : null, nz = ND && z && nbs ? nfig(z, {}) : null;
       const [b, st] = ND ? [nbs?.bore?.bore, nbs?.bore?.stroke] : bs ? numbersIn(bs.value) : [], n = ND ? nz?.count ?? null : z ? numbersIn(z.value)[0] : null;
       const calcL = !given.some((f) => f.key === "disp") && b > 50 && st > 50 && n ? Math.round(Math.PI / 4 * b * b * st * n / 1e4) / 100 : null;
