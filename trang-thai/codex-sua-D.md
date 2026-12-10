@@ -1,8 +1,5 @@
-# codex-sua-D — 2026-12-10T00:20Z (phiên tiếp nối)
-- #1449, #1458 MERGED. #1451 (vận hành, R239 theo Khoa (b)) nháp.
-- #1459 nháp (`claude/codex-sua-d-xuat-xu`, đầu ead81721, đã gộp origin/main 9a3e1a0a): R230 theo Khoa 10/12 + R240/R244/R250/R306. originOfHsmt 1.184 gói: 23 gói đổi, đều theo luật.
-- #1460 nháp (`claude/codex-sua-d-so-cau`, đầu 224a15a0, từ 9a3e1a0a): R229, R232, R236. Toàn bộ suppliers/*.test.mjs: 2.613 qua, 1 lỗi (trùng tên `lineKey`) đã sửa ở 224a15a0, chạy lại xanh.
-- Đo top 30 cả hai: điều phối đo trên cloud; lượt đo trên máy đã dừng (chỉ 2 tiến trình do-gop của phiên này).
-- Câu chờ Khoa (điều phối hỏi): dòng "Thương hiệu bộ điều khiển … G7" dưới mục tổ máy tính cho bộ điều khiển (PR giữ như đề xuất).
-- Đã dọn worktree: wt-d-main (cả hai), wt-d-a0, wt-d-xh, wt-d-codex, wt-d-m2, wt-d-xx0. Còn wt-d-xx, wt-d-sc (sửa theo soát), wt-d-vh (#1451).
-- Đang chờ kết quả soát của điều phối.
+# codex-sua-D — 2026-12-10 (phiên tiếp nối)
+- #1449, #1458, #1459 MERGED (#1459: R230 theo Khoa 10/12). #1451 (vận hành, R239 theo Khoa (b)) nháp.
+- #1460 nháp (`claude/codex-sua-d-so-cau`, đầu c709a6cb): R229, R232, R236. Đã sửa R236 theo soát (nguồn đồng ý một bore / một số xi lanh khác dòng vẫn tính dung tích; test ca 1004G). Chờ điều phối soát nhẹ + đo top 30 trên cloud.
+- #1463 nháp MỚI (`claude/codex-sua-d-tan-so-50`, từ origin/main ab1b667d): HSMT không nêu tần số → máy 60 Hz (tần số của chính dòng) trừ 150 điểm, không loại (Khoa 10/12). Test `codex-d-tan-so.test.mjs` đỏ main / xanh nhánh. Nhờ điều phối đo top 30 cloud (ca IB2200094981, IB2300067107, IB2400116021).
+- Worktree còn: wt-d-sc (#1460), wt-d-hz (#1463), wt-d-vh (#1451). wt-d-xx sẽ xoá (#1459 đã merge).
