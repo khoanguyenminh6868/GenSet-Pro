@@ -264,8 +264,25 @@ const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nh
 // the two lines above (the cell's label), then the heading of its section ("II." / "Thông số kỹ thuật … động cơ").
 const WHOLE_W = /tổ máy|máy phát điện|genset|generator set|hàng h[oó]a|thiết bị/i, PART_W = /động cơ|engine|đầu phát|alternator|điều khiển|controller/i;
 const HEAD_NO = /^(I{1,3}|IV|VI{0,3}|IX|X|[A-D])[.)]?(\s|$)/;
+// A line of the genset's item that names the engine or the alternator after it ("Tổ máy phát điện diesel: Thương hiệu
+// động cơ: Động cơ diesel thương hiệu G7.", IB2500360458) is about that part, not the set's suppliers (Codex R230, Khoa
+// 10/12/2026; the controller too: "Tổ máy phát điện diesel: Thương hiệu bộ điều khiển: Bộ điều khiển thương hiệu G7." of
+// the same HSMT); "Thương hiệu tổ máy thuộc nhóm G7" (IB2500405459) stays the set's.
+const SET_PARTS = [/động cơ|engine/i, /đầu phát|alternator/i, /điều khiển|controller/i, /vỏ|canopy/i, /\btủ\b|máy cắt|\bACB\b|ATS/i];
 function scopeOfLine(L, i) {
-  const of = (s) => (PART_W.test(s) && !WHOLE_W.test(s) ? "parts" : WHOLE_W.test(s) ? (PART_W.test(s) && PART_W.exec(s).index < WHOLE_W.exec(s).index ? "parts" : "genset") : null);
+  // Between the set's word and the G7 / G20 it asks: a part named after the group ("… G20, … CO kiểm tra được thông
+  // tin tổ máy, động cơ", IB2500459891) is not what the group is of.
+  const partAfter = (s) => {
+    const w = WHOLE_W.exec(s), g = /\bG\s?-?(7|20)\b/.exec(s);
+    if (!w) return false;
+    const mid = s.slice(w.index + w[0].length, g && g.index > w.index ? g.index : s.length);
+    // A list of the set's equipment ("Tổ máy gồm đầu phát, động cơ, vỏ cách âm, tủ điều khiển phải được sản xuất tại
+    // các nước thuộc khối G7", IB2400362865; "Động cơ diesel, alternator, bộ điều khiển, máy cắt ACB có xuất xứ EU/G7")
+    // is the whole set's.
+    const kinds = SET_PARTS.filter((r) => r.test(mid)).length;
+    return PART_W.test(mid) && kinds < 3;
+  };
+  const of = (s) => (PART_W.test(s) && !WHOLE_W.test(s) ? "parts" : WHOLE_W.test(s) ? (PART_W.test(s) && (PART_W.exec(s).index < WHOLE_W.exec(s).index || partAfter(s)) ? "parts" : "genset") : null);
   const near = of(L[i]) || of([L[i - 2], L[i - 1], L[i]].join(" "));
   if (near) return near;
   for (let j = i - 1; j >= 0 && j >= i - 80; j--) {
@@ -295,7 +312,7 @@ export const basisOfLine = (L, i) => {
   return BASIS_BRAND.test(t) && !BASIS_ORIGIN.test(t) ? "brand" : "origin";
 };
 export function originOfHsmt(text) {
-  let best = null, whole = false, kinds = new Set();
+  let bestG = null, bestP = null, whole = false, kinds = new Set();
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
   L.forEach((l, i) => {
     if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || !ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
@@ -313,9 +330,12 @@ export function originOfHsmt(text) {
     const origin = EU_W.test(l) || euNext || euPrev ? `${group}eu` : group;
     const quote = [euPrev && !EU_W.test(l) ? prev : "", l, euNext && !EU_W.test(l) ? next : ""].filter(Boolean).join(" ").slice(0, 300);
     const wide = (o) => (o.startsWith("g20") ? 2 : 0) + (o.endsWith("eu") ? 1 : 0);
-    if (scopeOfLine(L, i) === "genset") whole = true;
-    if (!best || wide(origin) > wide(best.origin)) best = { origin, quote };
+    // Each scope its own group (Codex R230, Khoa 09/12/2026): "Tổ máy xuất xứ G7" + "Động cơ: xuất xứ G20" is G7 of the
+    // set (its suppliers) and G20 of the engine, not G20 of both.
+    if (scopeOfLine(L, i) === "genset") { whole = true; if (!bestG || wide(origin) > wide(bestG.origin)) bestG = { origin, quote }; }
+    else if (!bestP || wide(origin) > wide(bestP.origin)) bestP = { origin, quote };
   });
+  const best = bestP || bestG;
   if (!best) return null;
   // The basis is of EVERY G7 / G20 line of the HSMT that is a rule (not an example, a preference…), not only the one
   // chosen: "3 Xuất xứ Hãng sản xuất thuộc các nước G7" beside a "G7 hoặc Việt Nam" line (IB2400503492), an engine of a
@@ -329,7 +349,15 @@ export function originOfHsmt(text) {
     if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || NOT_BASIS.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
     kinds.add(basisOfLine(L, i));
   });
-  return { ...best, scope: whole ? "genset" : "parts", basis: whole && kinds.size === 1 && kinds.has("brand") ? "brand" : "origin" };
+  return { ...best, ...(bestG && bestP && bestG.origin !== bestP.origin ? { gensetOrigin: bestG.origin, gensetQuote: bestG.quote } : {}),
+    scope: whole ? "genset" : "parts", basis: whole && kinds.size === 1 && kinds.has("brand") ? "brand" : "origin" };
+}
+// The group of the genset's suppliers: the HSMT's genset line when it asks another group than its engine line (R230);
+// else the origin. Only for the origin read from that HSMT (a group chosen on the web keeps it).
+export function gensetOriginOf(origin, hsmtText) {
+  if (!GROUP_ORIGIN.has(origin)) return origin;
+  const a = originOfHsmt(hsmtText);
+  return a && a.origin === origin && a.gensetOrigin ? a.gensetOrigin : origin;
 }
 // Thương hiệu or nơi sản xuất of EACH part (Khoa, 2026-11-16/17: "nên phân biệt rõ thương hiệu và nơi sản xuất", for the
 // engine, the alternator and the controller): over the G7 / G20 lines that are a rule (as the basis pass of
@@ -3640,7 +3668,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // Xuất xứ: "Tất cả" (the web's default) and a request from Sync follow the HSMT: the G7 / G20 it requires, else every
   // origin (Khoa, 2026-11-04). Trung Quốc, G7, G20 or Khác chosen on the web stays.
   const fromHsmt = reqData.from === "sync" || originOfReq(reqData.origin) === "all", asked = fromHsmt ? "all" : originOfReq(reqData.origin);
-  const auto = fromHsmt ? originOfHsmt(parts.join("")) : null;
+  // The whole text, the notice's webform chapters too (Codex R240): check reads the origin from the same hsmt.txt.
+  const auto = fromHsmt ? originOfHsmt(text) : null;
   const sync = BP.brandSyncOf(text);
   // The genset make / model the HSMT names (named-genset.mjs): the analysis' lines checked against the HSMT, else the
   // HSMT's own rows. A tender of several sizes with a model each: the rows of those models are scored, not let past the
@@ -3650,7 +3679,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // `use`: NCC Gợi ý được dùng (bỏ incomplete, usableSuppliers). `all` (cả incomplete) chỉ còn cho suppliers.json: Tìm NCC liệt kê
   // mọi NCC trong hệ thống để không gợi ý lại NCC đã ẩn; check() tự lọc lại.
   const use = usableSuppliers(all);
-  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, parts.join("")), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, origin, !!sync, partsOnly, brand);
+  const origin = auto?.origin || asked, full = CAT.build(use), cn = cnSuppliers(use), partsOnly = partsOnlyOf(origin, text), brand = auto?.basis === "brand" && !partsOnly, grp = groupSuppliers(use, gensetOriginOf(origin, text), !!sync, partsOnly, brand);
   // Its sellers stay whatever the origin rule keeps (Khoa 2026-11-12: "chỉ NCC đặt tại Trung Quốc" never drops the named genset).
   if (grp && namedG) for (const id of NG.namedSuppliers(use, namedG)) grp.add(id);
   const cat = { ...full, engines: byOrigin(full.engines, origin, cn, grp) };
@@ -4207,7 +4236,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   let twinGroup;
   const inTwinGroup = (id) => {
     if (!origin) return true;
-    if (twinGroup === undefined) { const po = partsOnlyOf(origin, hsmtText); twinGroup = groupSuppliers(suppliers, origin, !!sync, po, basis === "brand" && !po) || null; }
+    if (twinGroup === undefined) { const po = partsOnlyOf(origin, hsmtText); twinGroup = groupSuppliers(suppliers, gensetOriginOf(origin, hsmtText), !!sync, po, basis === "brand" && !po) || null; }
     return !twinGroup || twinGroup.has(id);
   };
   const engineRows = (c) => {
@@ -4424,11 +4453,18 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const cnRow = (x) => sup.get(x.supplierId)?.country === "CN" && (sup.get(x.supplierId).specTables || []).some((t) => t.n === Number(x.n) && t.rows.some((l) => norm(l) === norm(x.line))
         && [...(t.header || []), x.line, t.title].join(" ").replace(/\s/g, "").toLowerCase().includes(String(e.model || "").replace(/\s/g, "").toLowerCase()));
       // Or the saved page of a supplier based in China (in the supplier DB or added by this run) names the engine.
-      const cnWeb = (x) => !!page && sup.get(x.supplierId)?.country === "CN" && page.replace(/\s/g, "").includes(norm(e.model || "").replace(/\s/g, ""));
+      // The page must be that supplier's own (Codex R244, Khoa 09/12/2026): the engine's source is the supplier's (its id),
+      // or its URL is on the supplier's website; a page of the engine alone with any supplier in China is not it.
+      const hostOf = (u) => { try { return new URL(/^https?:/i.test(u) ? u : `https://${u}`).hostname.replace(/^www\./, "").toLowerCase(); } catch { return ""; } };
+      const ownPage = (x) => { const s = sup.get(x.supplierId), h = hostOf(e.src?.url || ""); return e.src?.supplierId === x.supplierId || (!!h && [s?.website, ...(s?.otherWebsites || [])].filter(Boolean).some((w) => { const k = hostOf(w); return !!k && (h === k || h.endsWith(`.${k}`)); })); };
+      const cnWeb = (x) => !!page && sup.get(x.supplierId)?.country === "CN" && ownPage(x) && page.replace(/\s/g, "").includes(norm(e.model || "").replace(/\s/g, ""));
       const cnOffer = (x) => cnRow(x) || cnWeb(x);
       const viaCn = origin === "cn" && o === "other" && !!e.model && (c.suppliers || []).some(cnOffer);
       if (viaCn) c.suppliers = c.suppliers.filter(cnOffer);
       const drop = GROUP_ORIGIN.has(origin) ? !CAT.groupIn(`${e.model || ""} ${own || ""}`, e.model, origin) : origin === "cn" ? o !== "cn" && !viaCn : o !== "other";
+      // A Baudouin model whose source names the make Weichai / 潍柴 (Codex R306, Khoa 09/12/2026): kept, but its G7 is
+      // "cần xác nhận", never met (weichaiChecks); only a source naming "Baudouin" alone is G7.
+      if (!drop && String(origin).startsWith("g7") && /weichai|潍柴/i.test(`${own || ""} ${e.make || ""}`)) e.weichaiAsk = true; else delete e.weichaiAsk;
       if (drop) problems.push(`#${c.rank}: động cơ ${e.model}${e.make ? ` (${e.make})` : ""} ${GROUP_ORIGIN.has(origin) ? `nguồn không cho thấy là hãng của nước ${GROUP_NAME[origin]}` : origin === "cn" ? (o === "other" ? "không phải hãng Trung Quốc và không có nhà cung cấp ở Trung Quốc chào" : "nguồn không ghi hãng") : "không rõ là hãng ngoài Trung Quốc"}, đã bỏ`);
       return !drop;
     });
@@ -4438,8 +4474,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     // No G7 / G20 asked: the suppliers based in China, in the same way (Khoa, 2026-11-10), unless the HSMT wants
     // parts of the genset maker's own brand.
     // G7 / G20 asked of the parts only: the suppliers based in China too (partsOnlyOf).
-    const partsOnly = partsOnlyOf(origin, hsmtText), brand = basis === "brand" && !partsOnly, grp = groupSuppliers(suppliers, origin, !!sync, partsOnly, brand);
+    const partsOnly = partsOnlyOf(origin, hsmtText), brand = basis === "brand" && !partsOnly, gsOrigin = gensetOriginOf(origin, hsmtText), grp = groupSuppliers(suppliers, gsOrigin, !!sync, partsOnly, brand);
     if (partsOnly) result.originScope = "parts"; else delete result.originScope;
+    if (gsOrigin !== origin) result.originGenset = gsOrigin; else delete result.originGenset;
     // Thương hiệu / xuất xứ G7 (Khoa, 2026-11-11): only when the origin was read from the HSMT (meta.json basis); a group
     // chosen on the web keeps the filter as before.
     if (GROUP_ORIGIN.has(origin) && !partsOnly && basis) result.originBasis = basis; else delete result.originBasis;
@@ -4857,8 +4894,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     makerSheetChecks(c, result.requirements || [], { engine: factsOf(c, "engine"), alternator: factsOf(c, "alternator") }, { hsmtCompr });
     comprChecks(c, result.requirements || [], factsOf(c, "engine"), { hsmtCompr });
     khoaRules(c, result.requirements || [], row, { origin });
-    originChecks(c, result, origin, sup);
+    originChecks(c, result, result.originGenset || origin, sup);
     madeChecks(c, result.requirements || [], row, built);
+    weichaiChecks(c, result.requirements || []);
     altMakeAskChecks(c, result.requirements || [], row, built);
     makerCtlChecks(c, result.requirements || []);
     makerAltChecks(c, result.requirements || [], altNeed, { sourcesDir });
@@ -5066,13 +5104,26 @@ export function scoreOf(c, reqs = []) {
 // alternator and genset are made); and the requirement "Xuất xứ tổ máy" (genset_origin) is met by the code when a
 // supplier of the configuration is based in a country of the group (its country in the supplier DB). Outside the group
 // the code writes nothing (no rule for it yet). Thương hiệu ("brand") asks for no CO: the HSMT does not ask where.
+// R306: the engine's G7 / brand origin check of a Baudouin model its source writes as Weichai is "cần xác nhận"
+// (document), not met; idempotent (weichaiHold: a later run finding it unclear puts it back).
+export function weichaiChecks(c, reqs = []) {
+  if (!c.engine?.weichaiAsk) return c;
+  const items = new Set(reqs.filter((r) => r.code === "engine_origin" || r.code === "genset_origin").map((r) => norm(r.item)));
+  for (const x of c.checks || []) {
+    if (!items.has(norm(x.item)) || !(x.status === "met" || (x.weichaiHold && x.status === "unclear"))) continue;
+    x.was = x.was || x.status; x.weichaiHold = true; x.status = "confirm"; x.confirm = "document";
+    x.note = `${String(x.note || "").replace(/\s*Nguồn ghi hãng Weichai[^.]*\.$/, "")} Nguồn ghi hãng Weichai cho model Baudouin ${c.engine.model}: thương hiệu G7 cần NCC xác nhận.`.trim();
+  }
+  return c;
+}
 export function originChecks(c, result, origin, sup) {
   delete c.originAsk;
   if (result.originBasis !== "origin" || !GROUP_ORIGIN.has(origin)) return c;
   const G = GROUP_NAME[origin], inGroup = (s) => CAT.COUNTRY_GROUP[origin].includes(s?.country);
   c.originAsk = [{ part: "genset", item: `Xuất xứ ${G} (CO)`, requirement: `Xuất xứ ${G}`, kind: "document", status: "confirm", ask: "Gửi CO hoặc nêu nước sản xuất của động cơ, đầu phát và tổ máy" }];
   const r = (result.requirements || []).find((q) => q.code === "genset_origin");
-  const s = (c.suppliers || []).map((x) => sup.get(x.supplierId)).find(inGroup);
+  // Only a supplier whose offered row was found (Codex R250): an unverified line gives no "met".
+  const s = (c.suppliers || []).filter((x) => !x.unverified).map((x) => sup.get(x.supplierId)).find(inGroup);
   if (!r || !s) return c;
   const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
   if (x && (x.status === "met" || x.status === "not_met") && !x.unverified) return c;
@@ -8435,7 +8486,7 @@ export function mergeFind(result, records, { cap, origin, max = 5 } = {}) {
   const configs = result.configs || (result.configs = []), out = { joined: [], created: [] };
   const o = originOfReq(origin), cn = cnSuppliers(records), rows = new Map();
   // G7 / G20: a supplier found outside the group joins no configuration (it stays in the supplier DB).
-  for (const e of byOrigin(CAT.build(records).engines, o, cn, groupSuppliers(records, o, (result.requirements || []).some((r) => r.sync), result.originScope === "parts", result.originBasis === "brand"))) {
+  for (const e of byOrigin(CAT.build(records).engines, o, cn, groupSuppliers(records, result.originGenset || o, (result.requirements || []).some((r) => r.sync), result.originScope === "parts", result.originBasis === "brand"))) {
     // Under "cn" a foreign engine comes only with the suppliers based in China that offer it.
     const viaCn = o === "cn" && CAT.originOf(e) === "other";
     for (const u of e.uses) {
@@ -8618,7 +8669,7 @@ export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText
   if (!oldCfgs.some((c) => c.fromFind || isWebCfg(c) || (c.suppliers || []).some((s) => s.fromFind))) return out;
   const configs = result.configs || (result.configs = []), sup = new Map(suppliers.map((s) => [s.id, s])), keyOf = CAT.keyOf;
   const o = originOfReq(result.origin || origin), cn = cnSuppliers(suppliers);
-  const grp = groupSuppliers(suppliers, o, (result.requirements || []).some((r) => r.sync), result.originScope === "parts", result.originBasis === "brand");
+  const grp = groupSuppliers(suppliers, result.originGenset || o, (result.requirements || []).some((r) => r.sync), result.originScope === "parts", result.originBasis === "brand");
   const squash = (x) => norm(x).replace(/\s/g, "");
   const sameCfg = (a, b) => a.engine?.model && b.engine?.model && keyOf(a.engine.model) === keyOf(b.engine.model) && (!a.alternator?.model || !b.alternator?.model || keyOf(a.alternator.model) === keyOf(b.alternator.model));
   // The same HSMT reading: the same reqHash when both have one (the agent words the requirements anew each run, so the
