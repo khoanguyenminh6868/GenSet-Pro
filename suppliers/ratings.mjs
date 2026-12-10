@@ -240,7 +240,7 @@ export function stamfordBookRatings(text) {
     const back = L.slice(Math.max(0, i - 25), i);
     const sec = [...back].reverse().find((x) => /\b(Three|3|Single|1)\s+Phase\b/i.test(x)) || "";
     if (!/\b(Three|3)\s+Phase\b/i.test(sec)) return;
-    const hzL = [...back].reverse().find((x) => /\b(50|60)Hz\/\d{4}\s*rpm/i.test(x)), starL = [...back].reverse().find((x) => /^\s*Star\s+\d{3}V\b/.test(x));
+    const hzL = [...back].reverse().find((x) => /\b(50|60)Hz\/\d{4}\s*rpm/i.test(x)), starL = [...back].reverse().find((x) => /^\s*Star\s+\d{3}V\b/i.test(x));
     if (!hzL || !starL) return;
     const hz = Number(hzL.match(/\b(50|60)Hz/i)[1]), volt = Number(starL.match(/Star\s+(\d{3})V/)[1]);
     const mi = L.slice(i + 1, i + 14).findIndex((x) => /^\s*Model\s+kVA\s+kW/.test(x));
