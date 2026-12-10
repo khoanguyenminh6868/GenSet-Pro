@@ -40,5 +40,6 @@ metadata:
 
 - KHÔNG LÀM (Khoa 17/11): phân vị nội suy.
 - Gói đòi đồng bộ thương hiệu thường thiếu gói cũ tương tự → không ra giá.
+- Khoa 10/12 (R217): khoá dùng lại mức giá thêm bộ điều khiển; khoá cũ chưa có trường BĐK coi như khớp (không xếp lại giá mọi gói).
 
 Liên quan [[config-suggest]], [[quy-tac-luong]].
