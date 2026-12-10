@@ -185,7 +185,7 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
   }
   // The text is read for what the requirements did not give: all of it when they gave nothing, else the missing kind
   // (the agent cited the make alone and the "Model: C550D5" of the HSMT was lost).
-  if (!found.make.length || !found.model.length) {
+  const readText = () => {
     for (const row of scopeTable(t)) {
       // The model cell may list the parts ("Tổ máy phát điện Cummins ; Động cơ: Dongfeng Cummins/ QSZ13G3 ; Đầu phát: …",
       // IB2600592658): only what comes before the first part is the genset's.
@@ -206,6 +206,13 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
         else { const v = modelOf(cell); if (v && (found.make.length || read.make.length || normMake(cell))) put(read, "model", v, quote, EQUIV.test(cell)); }
       }
     }
+  };
+  // A model from the requirements whose quote does not hold it (the agent quoted the make's line, soát #1422 N1): the
+  // "Model: …" line read from the text, when it is the same model.
+  const lacks = (x) => !modelKey(x.quote).includes(x.key);
+  if (found.make.length && found.model.length && found.model.some(lacks)) readText();
+  if (!found.make.length || !found.model.length) {
+    readText();
     const cited = found.make[0]?.value || (found.model[0] ? normMake(found.model[0].quote) : null);
     if (!found.make.length && !found.model.length) Object.assign(found, read);
     // Filling in: never a second make, and nothing when the text names another make than the one cited.
@@ -215,6 +222,7 @@ export function namedGensetOf(text, { reqs = [] } = {}) {
       if (!found.make.length && read.make.length === 1) { found.make = read.make; found.makeRaw ||= read.makeRaw; }
     }
   }
+  found.model = found.model.map((x) => { const y = lacks(x) && read.model.find((r) => r.key === x.key && !lacks(r)); return y ? { ...x, quote: y.quote } : x; });
   if (!found.make.length && !found.model.length) return null;
   // Two makes named for one genset ("MTU/ Caterpillar/ Cummins hoặc tương đương"): a list to choose from, not one maker.
   if (found.make.length > 1) return null;
@@ -307,8 +315,12 @@ export function brandLicensedChecks(c, reqs = [], named, hit, supOf = () => null
 // With no tier written, a page on a host that carries the make (hyundaipower-de.com for Hyundai) is the brand's, unless the
 // host also says it sells ("hyundai-generator-dealer.com") or is a shop / B2B platform; any other host is not.
 const hostOf = (u) => { try { return new URL(String(u)).hostname.toLowerCase(); } catch { return ""; } };
-const SELLER_HOST = /dealer|distribut|reseller|supplier|shop|store|mall|market|trading|rental|spareparts|alibaba|made-in-china|globalsources|indiamart|tradeindia|amazon|ebay|shopee|lazada/;
-const makerHost = (url, make) => { const h = hostOf(url); return !!make && letters(make).length >= 3 && !SELLER_HOST.test(h) && h.replace(/[^a-z]/g, "").includes(letters(make)); };
+// Seller words count at the start or the end of a host label (split at "." and "-"), not inside one (soát #1422 N2:
+// "smallpower" is not a mall, "hyundaishop" / "dealer-hyundai" are sellers).
+const SELLER_WORD = "dealers?|distribut\\w*|resellers?|suppliers?|shops?|stores?|malls?|markets?|trading|rentals?|spareparts|alibaba|globalsources|indiamart|tradeindia|amazon|ebay|shopee|lazada";
+const SELLER_LABEL = new RegExp(`^(?:${SELLER_WORD})|(?:${SELLER_WORD})$`);
+const sellerHost = (h) => /(?:^|\.)made-in-china\./.test(h) || h.split(/[.-]/).some((l) => SELLER_LABEL.test(l));
+const makerHost = (url, make) => { const h = hostOf(url); return !!make && letters(make).length >= 3 && !sellerHost(h) && h.replace(/[^a-z]/g, "").includes(letters(make)); };
 export const sellerSrc = (c, make = null) => [c.genset?.src, c.engine?.src].some((s) => s?.kind === "internet" && (s.tier ? String(s.tier).toUpperCase() === "C" : !makerHost(s.url, make)));
 // Marks every configuration (c.named / c.equivalent) and writes result.named / result.namedWarn and a clarify item.
 // `drop(c, why)` is called for a named configuration resting on a seller's page while that is not allowed.

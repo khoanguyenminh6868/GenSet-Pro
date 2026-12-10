@@ -46,6 +46,10 @@ test("đọc HSMT IB2600601812: Huyndai / DHY110K SE, không cho tương đươn
   const q = namedGensetOf(ROW, { reqs: [{ code: "genset_make", requirement: "Huyndai", quote: "3 Nhà sản xuất Huyndai" }, { code: "genset_model", requirement: "DHY110K SE", quote: "4 Mã hiệu DHY110K SE" }] });
   assert.equal(q.quoteMake, "3 Nhà sản xuất Huyndai");
   assert.equal(q.equivMake, false);
+  // soát #1422 N1: câu trích của model là dòng nhãn hiệu (không chứa model) → lấy dòng "Mã hiệu …" đọc từ chữ, cùng model.
+  const w = namedGensetOf(ROW, { reqs: [{ code: "genset_make", requirement: "Huyndai", quote: "3 Nhà sản xuất Huyndai" }, { code: "genset_model", requirement: "DHY110K SE", quote: "3 Nhà sản xuất Huyndai" }] });
+  assert.equal(w.model, "DHY110K SE");
+  assert.ok(modelKey(w.quoteModel).includes("DHY110KSE"), w.quoteModel);
   // A quote the HSMT does not have is not read.
   assert.equal(namedGensetOf("Tần số 50 Hz", { reqs: [{ code: "genset_make", requirement: "Hyundai", quote: "Nhà sản xuất Hyundai" }] }), null);
 });
@@ -86,6 +90,9 @@ test("bên bán: host mang tên hãng nhưng là đại lý / sàn thì không p
   const c = (url) => ({ genset: { src: { kind: "internet", url } } });
   for (const u of ["https://hyundai-generator-dealer.com/p", "https://hyundai.en.alibaba.com/x", "https://www.hyundaishop.vn/"]) assert.ok(sellerSrc(c(u), "Hyundai"), u);
   for (const u of ["https://hyundaipower-de.com/p", "https://www.hyundai.com/x"]) assert.ok(!sellerSrc(c(u), "Hyundai"), u);
+  // soát #1422 N2: chữ bên bán chỉ tính ở đầu / cuối nhãn tên miền, không ở giữa ("smallpower" không là "mall").
+  assert.ok(!sellerSrc(c("https://hyundai-smallpower.com/p"), "Hyundai"));
+  for (const u of ["https://dealer-hyundai.com/p", "https://hyundai.made-in-china.com/p", "https://hyundaistore.com/p"]) assert.ok(sellerSrc(c(u), "Hyundai"), u);
 });
 
 // The Hyundai Power Products record of #598, made up: a table per part, the genset model in its titles, the engine's

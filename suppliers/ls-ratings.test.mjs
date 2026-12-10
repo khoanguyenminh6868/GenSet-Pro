@@ -123,3 +123,13 @@ test("LSA 53.2 / 54.2 (6003): 12 số = 3 điện áp × [H125, F105, H150, H163
   // các cỡ 49.3 / 50.2 / 52.3 của cùng bảng đã đọc từ tờ riêng: không đọc lại từ 6003
   assert.ok(!r.some((x) => /49\.3|50\.2|52\.3/.test(x.model)));
 });
+
+// soát #1428 N1 (R124): hai cách xếp cột CÙNG số cột mà khác nhau (chia đều "400 V | 230 V*" cho hai nhóm ↔ bỏ "230 V*"
+// rồi dùng "400 V" chung) cho cùng hai số: không biết cột nào là cột nào → không đọc. Bảng giả, tự viết.
+test("lsBlock: hai cách xếp cột cùng số cột, khác nhau → không đọc (R124)", () => {
+  const sheet = (y) => ["Ratings 50 Hz - 1 500 R.P.M.", "| Duty | Continuous / 40 °C | Stand-by / 27 °C", "| Class | H / 125 K | H / 163 K",
+    "| Phase | 3 ph. | 3 ph.", y, "| TAL 040 A | kVA | 100 | 110"].join("\n");
+  assert.deepEqual(lsRatings(sheet("| Y | 400 V | 230 V*")), []);
+  // Một cách xếp duy nhất (không có điện áp *): đọc được, để chắc bảng giả đúng dạng.
+  assert.deepEqual(lsRatings(sheet("| Y | 400 V | 230 V")).map((x) => [x.volt, x.kVA]), [[400, 100], [230, 110]]);
+});

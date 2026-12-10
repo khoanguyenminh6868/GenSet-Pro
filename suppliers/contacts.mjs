@@ -28,6 +28,13 @@ const digits = (s) => s.replace(/\D/g, "");
 const goodPhone = (p) => { const d = digits(p); return d.length >= 9 && d.length <= 16; };
 // Same number with or without the country code (+86 / 0086).
 const phoneKey = (v) => digits(v).replace(/^(00)?86(?=\d{10,})/, "");
+// Dedupe key (soát #1433 N1): a number with an extension ("+86 21 5555 1234 ext 12") is its digits + the extension, so two
+// spellings of the same number and extension are one contact; letters elsewhere (a WeChat id, an e-mail) key as written.
+export function contactKey(c) {
+  const v = String(c.value), ext = c.type !== "email" && v.match(/^([+\d\s().-]+?)\s*(?:ext\.?|extn\.?|extension|x|#|转)\s*(\d{1,6})\s*$/i);
+  if (ext && goodPhone(ext[1])) return `${c.type}:${phoneKey(ext[1])}x${ext[2]}`;
+  return c.type + ":" + (/[A-Za-z]/.test(v) ? v.toLowerCase() : phoneKey(v) || v);
+}
 
 function block(lines, rec, url) {
   const list = LISTS.find((l) => l.url.test(url));
@@ -76,7 +83,9 @@ function extract(rawLines, list, host) {
 }
 
 const dir = path.join(ROOT, "cn");
-const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
+// Imported (test of contactKey): no run.
+const MAIN = !!process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+const files = MAIN ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
 let changed = 0;
 for (const f of files) {
   const file = path.join(dir, f), rec = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -101,7 +110,7 @@ for (const f of files) {
     const own = [rec.website, ...(rec.otherWebsites || [])].some((w) => w && host(w) === host(s.url));
     for (const c of extract(b.lines, b.list, b.list || own ? null : host(s.url))) {
       // An address or a WeChat id (letters) is compared whole: its digits alone are shared by different ids.
-      const key = c.type + ":" + (/[A-Za-z]/.test(c.value) ? c.value.toLowerCase() : phoneKey(c.value) || c.value);
+      const key = contactKey(c);
       if (seen.has(key)) { const x = seen.get(key); if (!x.src.includes(s.n)) { x.src.push(s.n); addQuote(s, c.quote); } continue; }
       const x = { type: c.type, value: c.value, src: [s.n] };
       seen.set(key, x); contacts.push(x); addQuote(s, c.quote);
@@ -121,4 +130,4 @@ function addQuote(s, quote) {
   for (const q of quote) if (!qs.some((x) => norm(x).includes(norm(q)))) qs.push(q);
   s.quote = qs;
 }
-if (!DRY) console.log(`\n${changed} bản ghi đã ghi`);
+if (MAIN && !DRY) console.log(`\n${changed} bản ghi đã ghi`);

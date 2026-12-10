@@ -190,6 +190,10 @@ test("kvaRated / powerMatch: the rating of a figure and the standby factor (2026
   assert.equal(BP.setsOf(twice, 5.4e9).units, 2);
   // Sets of different sizes that cannot all be read give no price per kVA.
   assert.equal(BP.setsOf([{ name: "Máy phát điện 1 pha", qty: 1, unitPrice: 2.7e8 }, { name: "Máy phát điện 3 pha", qty: 1, unitPrice: 4.6e8 }]).unsized, true);
+  // soát #1421 N1: "trọn bộ", đơn vị ghép "Cái/ tổ hợp", "máy (trọn gói)" là tổ máy; "gói" trơn (gói dịch vụ) không.
+  const unitRow = (unit) => [{ name: "Máy phát điện 100 kVA", qty: 2, unit, unitPrice: 5e8 }, { name: "Máy phát điện 50 kVA", qty: 1, unit: "Bộ", unitPrice: 3e8 }];
+  for (const u of ["Trọn bộ", "Cái/ tổ hợp", "máy (trọn gói)", "Bộ (trọn bộ)"]) assert.equal(BP.setsOf(unitRow(u), 1.3e9).units, 3, u);
+  assert.equal(BP.setsOf(unitRow("Gói"), 1.3e9).units, 1);
 });
 
 test("candidates: a lot named at the other rating is found and marked, after an exact one; an HSMT prime figure is not shifted", () => {
