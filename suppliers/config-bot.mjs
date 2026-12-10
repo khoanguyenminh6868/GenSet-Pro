@@ -1698,6 +1698,11 @@ export function freqOfHsmt(t) {
   for (const m of String(t).matchAll(FREQ_PAIR)) if (/hz|hertz/i.test(m[0]) && /50/.test(m[0]) && /60/.test(m[0])) f50 = f60 = true;
   return f50 && !f60 ? 50 : f60 && !f50 ? 60 : null;
 }
+// The HSMT writes no frequency at all (neither one nor both): a Vietnamese package is 50 Hz by default (Khoa 10/12/2026).
+export const freqSilentOf = (t) => !/\b(?:50|60)\s?(?:hz|hertz)\b/i.test(t) && ![...String(t).matchAll(FREQ_PAIR)].some((m) => /hz|hertz/i.test(m[0]));
+// Máy 60 Hz khi HSMT không nêu tần số (Khoa 10/12/2026, soát #1456 lần 2: IB2200094981 sanq KTA19G3 550 kVA 60 Hz lên hạng 1):
+// không loại, chỉ xếp sau máy 50 Hz / 50-60 Hz. Tần số của CHÍNH dòng (ô tần số, cột tốc độ, tên kaihua "-60"), không theo NCC khác.
+export const SILENT_60_POINTS = 150;
 export function hintsOf(text, extra = "", sizing = null) {
   const t = `${technicalPart(text)}\n${String(extra ?? "").normalize("NFC")}`;
   const names = (list) => list.filter(([re]) => re.test(t)).map(([, n]) => n);
@@ -1712,7 +1717,7 @@ export function hintsOf(text, extra = "", sizing = null) {
   const engineMakes = names(CAT.ENGINE_BRANDS);
   for (const m of [trait.engineMake, ...trait.unused.filter((u) => u.equivalent && u.at === "engine").map((u) => u.makeName)]) if (m && !engineMakes.includes(m)) engineMakes.push(m);
   return { engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
-    freq: freqOfHsmt(t), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
+    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
 }
 // The engine minimums the HSMT states ("Dung tích xy lanh ≥ 11,05 L", "Tối thiểu 06 xi lanh"), one value each: a tender
 // of several gensets that gives two values is left alone. candidates() ranks an engine a source shows below them lower
@@ -2762,6 +2767,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const hzV = hints.freq ? freqVerdict(e, u, hints.freq, { twinUses, sup, sheets: freqSheets }) : null;
       if (hzV?.out) { score -= 600; ruled.push("freq"); why.push(hzV.why); }
       else if (hzV?.ask) why.push(hzV.why);
+      if (hints.freqSilent && (hzOfRow(u) || hzOfName(u)) === 60) { score -= SILENT_60_POINTS; why.push("máy 60 Hz, HSMT không nêu tần số (mặc định 50 Hz): xếp sau"); }
       const byTwin = (ruled.includes("cyl") && !srcOf.cyl?.std && borrowed.some((f) => f.key === "cyl")) || ((ruled.includes("disp") || ruled.includes("maxDisp")) && !srcOf.disp?.std && !srcOf.maxDisp?.std && borrowed.some((f) => f.key === "disp" || f.key === "bore")) || ((hzV?.kind === "makerList" || hzV?.kind === "only50") && twinUses.some(hzOfRow));
       if (byTwin) why.push(`có dùng số của mã ${caretTwin(e.key)} (mã cùng gốc, khác dấu "^")`);
       if (cap && cap.rating !== "standby" && isEspCode(e)) { score -= 600; ruled.push("esp"); why.push(`mã "^": tờ hãng ghi chủ yếu cho dự phòng (ESP), HSMT đòi công suất liên tục`); }
