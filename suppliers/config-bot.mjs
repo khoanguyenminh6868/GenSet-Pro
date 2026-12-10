@@ -2643,10 +2643,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // one source's bore and another's cylinders, by their order. The row's own line first, then each fact line; else one
       // source (supplier + n: a datasheet writes "Bore" and "Cylinders" on two lines); else no displacement is worked out.
       const given = [...rf, ...(u.specs || [])], own = (f) => (u.specs || []).includes(f);
-      const lineKey = (f) => (own(f) ? `${u.supplierId}#${u.n}#${u.line}` : `${f.supplierId}#${f.n}#${f.line}`), srcKey = (f) => (own(f) ? `${u.supplierId}#${u.n}` : `${f.supplierId}#${f.n}`);
+      const factLine = (f) => (own(f) ? `${u.supplierId}#${u.n}#${u.line}` : `${f.supplierId}#${f.n}#${f.line}`), srcKey = (f) => (own(f) ? `${u.supplierId}#${u.n}` : `${f.supplierId}#${f.n}`);
       const bores = [...given.filter((f) => f.key === "bore" && own(f)), ...given.filter((f) => f.key === "bore" && !own(f))], cyls = given.filter((f) => f.key === "cyl");
       const pairBy = (by) => { for (const x of bores) { const y = cyls.find((c) => by(c) === by(x)); if (y) return [x, y]; } return null; };
-      const [bs, z] = pairBy(lineKey) || pairBy(srcKey) || [null, null];
+      const [bs, z] = pairBy(factLine) || pairBy(srcKey) || [null, null];
       const nbs = ND && bs && hints.minDisp && !given.some((f) => f.key === "disp") ? nfig(bs, { unit: "mm" }) : null, nz = ND && z && nbs ? nfig(z, {}) : null;
       const [b, st] = ND ? [nbs?.bore?.bore, nbs?.bore?.stroke] : bs ? numbersIn(bs.value) : [], n = ND ? nz?.count ?? null : z ? numbersIn(z.value)[0] : null;
       const calcL = !given.some((f) => f.key === "disp") && b > 50 && st > 50 && n ? Math.round(Math.PI / 4 * b * b * st * n / 1e4) / 100 : null;
