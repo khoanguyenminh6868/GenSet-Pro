@@ -1,0 +1,33 @@
+supplier	n	model	dong_nguyen_van
+deep-sea-electronics	1001	DSE7320MKII	| • | Manual starting / control by fascia button and automatic
+deep-sea-electronics	1001	DSE7320MKII	starting / control by inputs and other functions
+deep-sea-electronics	1002	DSE6120MKIII	| • | Manual starting / control by fascia button and automatic
+deep-sea-electronics	1003	DSE7420MKII	| • | Manual starting / control by fascia button and automatic
+deep-sea-electronics	1009	DSE4610	VOLTAGE RANGE
+deep-sea-electronics	1009	DSE4610	26 V to 719 V AC (Ph to Ph)
+deep-sea-electronics	1009	DSE4610	FREQUENCY RANGE
+deep-sea-electronics	1011	DSE7210	VOLTAGE RANGE
+deep-sea-electronics	1011	DSE7210	FREQUENCY RANGE
+deep-sea-electronics	1042	DSE6010	VOLTAGE RANGE
+deep-sea-electronics	1042	DSE6010	15 V - 333 V AC (L-N)
+deep-sea-electronics	1042	DSE6010	FREQUENCY RANGE
+deep-sea-electronics	1042	DSE6010	3.5 Hz to 75 Hz
+sices	1001	GC600	GC600
+sices	1005	GC400	GC400
+smartgen	1001	HGM6110N	| press | to start genset, it can automatically
+smartgen	1001	HGM6110NC	| press | to start genset, it can automatically
+smartgen	1001	HGM6110CAN	| press | to start genset, it can automatically
+smartgen	1001	HGM6120N	by
+smartgen	1001	HGM6120NC	by
+smartgen	1001	HGM6120CAN	by
+smartgen	1002	HGM6120UC	Application Diagram
+smartgen	1006	HGM9620	Panel
+smartgen	1006	HGM9610	1. If input port is configured as Close Mains Auxiliary
+smartgen	1006	HGM9610	A. If “Open breaker detect” is “SELECT Enable”
+smartgen	1006	HGM9610	B. If “Open breaker detect” is “SELECT Disable”
+smartgen	1006	HGM9610	2. If input port is not configured as Close Mains Auxiliary
+smartgen	1007	HGM7110N	b) If input port not configured as close status auxiliary input
+smartgen	1007	HGM7120N	NOTES:
+smartgen	1008	HGM7220	Diagram
+smartgen	1010	HGM410	button; a LED besides the
+smartgen	1010	HGM410	| HGM400 Series Genset Controller | ISSUE 2015-05-27 | Version 1.6
