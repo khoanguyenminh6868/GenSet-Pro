@@ -1,5 +1,7 @@
 # Lỗi CHƯA SỬA: Gợi ý xếp bậc bộ điều khiển theo SỐ model (ghi 08/12/2026, phát hiện khi đo #1356)
 
+> 11/12/2026: đã có đề xuất sửa, PR nháp #1466, chờ Khoa xác nhận. Xem `bdk-bac-theo-so-model-sua.md`.
+
 - Chỗ lỗi: `CM.ctlStep` (`suppliers/ctl-module.mjs`) lấy hai chữ số đầu của mã làm bậc (DSE55xx < 73xx). Đây là suy luận từ cách đặt tên,
   không có tài liệu hãng nào xếp bậc. `ctlLowTwinOf` (config-bot.mjs) dùng bậc đó để sinh bản sao "bộ thấp nhất đủ yêu cầu".
 - Hậu quả: DSE5510 là mô-đun hoà đồng bộ / chia tải nhưng bị coi thấp hơn DSE7320, nên được gợi ý làm bản "rẻ hơn" cho gói không đòi hoà.
