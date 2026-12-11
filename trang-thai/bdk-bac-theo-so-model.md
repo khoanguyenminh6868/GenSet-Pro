@@ -1,7 +1,7 @@
 # bdk-bac-theo-so-model — trạng thái
-- 2026-12-11 UTC: XONG sửa xếp bậc (ctlRank: bộ hoà sau trừ khi HSMT đòi hoà; bỏ qua bộ chưa rõ loại; đời MK mới trước) + nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ.
-- PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `30640f9dcf56bb45161329ec57befafe1185a2fc` (gốc main ab1b667). Không merge.
+- 2026-12-11 05:40 UTC: XONG sửa xếp bậc (ctlRank) + nạp lại tờ DSE5510, 4310/20, 4410/20, 4510/20 đời cũ. Khoa 05:17Z: GIỮ CẢ BA LUẬT.
+- PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `d183b3b5416051e7a8039bfffff68d0ddec5536c` (gốc main ab1b667). Không merge.
 - Test suppliers 2.621 pass / 0 fail; verify 0 lỗi; mọi bản ghi BĐK 0 mất, chỉ thêm cho 7 model nạp lại.
-- CHƯA đo top 30 và Gợi ý đã lưu (proxy cloud chặn web app): điều phối đo.
+- Top 30 thu nhỏ (3 HSMT thật + 60 gói giả, --bidhist tự dựng) 0 đổi; 6 Gợi ý đã lưu trong fixtures 0 đổi.
+- CÒN: top 30 đủ ~990 gói + Gợi ý đã lưu IB2600612866 / 613475 trên web → cần phiên môi trường GenSet-Cloud (luồng này không vào được web).
 - Báo cáo: nghiem-thu/bdk-bac-theo-so-model-sua.md.
-- Chờ Khoa: đồng ý ba luật xếp bậc (đề xuất giữ cả ba)?

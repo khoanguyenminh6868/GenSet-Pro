@@ -1,7 +1,8 @@
-# Sửa xếp bậc BĐK theo số model + nạp lại 4 tờ DSE đời cũ (việc 2, 11/12/2026) — ĐỀ XUẤT chờ Khoa
+# Sửa xếp bậc BĐK theo số model + nạp lại 4 tờ DSE đời cũ (việc 2, 11/12/2026) — Khoa chốt GIỮ CẢ BA LUẬT (05:17Z)
 
 Kết luận: đã sửa cả ba lỗi ghi ở `bdk-bac-theo-so-model.md` và nạp lại tờ DSE5510, DSE4310/20, DSE4410/20, DSE4510/20 đời cũ.
-PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `30640f9dcf56bb45161329ec57befafe1185a2fc` (gốc main ab1b667). Chưa mở cho duyệt.
+PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `d183b3b5416051e7a8039bfffff68d0ddec5536c` (gốc main ab1b667; commit sau chỉ đổi
+chú thích ghi quyết định). Chưa mở cho duyệt, chưa merge.
 
 Ba luật xếp "bộ thấp nhất đủ" (hàm mới `CM.ctlRank`, thay `ctlStep` trong lowestCtlRows, ctlCands, ctlAlternatives, ctlLowTwinOf):
 1. Bộ loại "sync" (hoà đồng bộ) đứng sau mọi bộ không hoà của hãng, trừ khi HSMT đòi hoà (DSE5510 không còn là bản "rẻ hơn" DSE7320).
@@ -17,16 +18,20 @@ Số đo:
   Bản chuẩn: 4310 +6, 4320 +7, 4410 +5, 4420 +6, 4510 +6, 4520 +7, 5510 +17 (hoà đồng bộ, chia tải…); `mains_failure` chỉ bản xx20.
 - Dữ liệu khôi phục nguyên như trước #1356 (n 1043, 1050, 1052, 1054; `cn` dựng lại bằng merge-specs; SHEET_MODEL_DROP + 4 dòng loại SMS).
 
-CHƯA đo (phiên cloud không vào được web app, proxy chặn): top 30 (`do-gop.mjs`) và chạy lại `check` trên Gợi ý đã lưu
-(IB2600601812, IB2600612866, IB2600613475). Điều phối đo trước khi gộp.
+- Top 30 THU NHỎ (`do-gop.mjs --bidhist` với bidhist tự dựng ngoài repo: 3 HSMT thật IB2600601812 / 612866 / 613475 + 60 gói giả
+  20 cỡ 10–2.500 kVA × AMF / hoà / thường), main ↔ nhánh, cùng 440 NCC: 63 / 63 lượt, top 0 đổi, cả danh sách `all` 0 đổi.
+- Chạy lại `check` trên 6 Gợi ý đã lưu trong `suppliers/fixtures/runs` với `cn` đầy đủ của từng cây (main / mã cũ + dữ liệu mới / nhánh):
+  BĐK chính, bản sao và ghi chú "BĐK thấp hơn" 0 đổi.
+CHƯA đo: top 30 đủ ~990 gói và Gợi ý đã lưu IB2600612866 / 613475 trên web. Phiên luồng này chạy ngoài môi trường GenSet-Cloud
+(proxy chặn genset-pro-web.vercel.app, không chuyển môi trường được) → cần phiên cloud môi trường GenSet-Cloud chạy:
+`NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <cây main> <cây main>/suppliers/cn goc.json --save-bidhist /tmp/bh.json`, rồi
+`node suppliers/do-gop.mjs <cây nhánh> <cây nhánh>/suppliers/cn nhanh.json --bidhist /tmp/bh.json` (PR đổi cả `cn` nên mỗi cây dùng `cn` của nó).
 
 Còn lệch (để nguyên, chờ Khoa): `lowestCtlRows` khi cần AMF vẫn giữ dòng chưa rõ loại, nên bảng "thấp nhất đủ" có thể ghi DSE4320
 trong khi bản sao đã bỏ qua nó. DSE7310/20 đời cũ vẫn để ngoài. Bẫy đã ghi ở suppliers/CLAUDE.md mục "Nạp tờ hãng hàng loạt" (5).
 
-Câu hỏi cho Khoa: đồng ý ba luật trên không?
-- (a) Giữ cả ba (đề xuất).
-- (b) Luật 2 khác: không bỏ qua bộ chưa rõ loại mà vẫn sinh bản sao, ghi "chưa rõ loại BĐK, cần hỏi NCC".
-- (c) Không dùng bậc theo số model nữa; chỉ sinh bản sao khi tài liệu hãng nêu bậc (chưa có tờ hãng nào nêu bậc, nên gần như không còn bản sao "thấp nhất đủ").
+Quyết định Khoa 11/12/2026 05:17Z: "Giữ cả ba" (không chọn: (b) vẫn sinh bản sao cho bộ chưa rõ loại kèm "cần hỏi NCC";
+(c) bỏ bậc theo số model). Đã ghi vào mô tả PR, chú thích code và suppliers/CLAUDE.md.
 
 ## Chi tiết
 
