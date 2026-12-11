@@ -1,7 +1,11 @@
 # Sửa xếp bậc BĐK theo số model + nạp lại 4 tờ DSE đời cũ (việc 2, 11/12/2026) — Khoa chốt GIỮ CẢ BA LUẬT (05:17Z)
 
 Kết luận: đã sửa cả ba lỗi ghi ở `bdk-bac-theo-so-model.md` và nạp lại tờ DSE5510, DSE4310/20, DSE4410/20, DSE4510/20 đời cũ.
-PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `d313256227ca64371e1796db3f44f82d943f09ab` (gốc main ab1b667). Chưa mở cho duyệt, chưa merge.
+PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `6127b3b360674b4d935318becdee55a4e7517af2` (gốc main ab1b667). Chưa mở cho duyệt, chưa merge.
+Thêm 07:35Z (Khoa chốt "3 kiểu, DSE7220 ghi tay"): `CM.ctlKinds` đọc thêm ba kiểu dàn chữ tờ hãng (dòng có model tham chiếu bị cắt câu,
+"HGMxxxx/xxxx_HGMxxxx:" và ký tự đại diện "HGM7X" chỉ lấy model có ở tên bảng), kindOf cho đuôi MPU / CAN theo model gốc, DSE7220 ghi tay
+(`CTL_KIND_BY_HAND`, dẫn câu tờ DSE #1011). 15 model chào thêm có loại, không loại cũ nào đổi. Test 2.627 / 0 lỗi, verify 0,
+top 30 thu nhỏ + 6 Gợi ý 0 đổi. Rà đầu phát: không có lỗi tách cột.
 Thêm 06:45Z (Khoa hỏi tờ chung DSE4310/4320 tách cột): `CM.ctlKinds` luật (d) ghép ô đầu mọi dòng "| a | b" thành câu cột trái, chỉ cho
 model bảng đó chưa đọc được, chỉ lấy cụm ngay sau model kết bằng "(Control) Module". DSE4320 / 4420 / 6020 ra AMF, DSE8810 / 8910 ra hoà;
 73 model đã đọc không đổi loại. HSMT đòi AMF + USB: bản thấp thành DSE4320. Test 2.623 / 0 lỗi, verify 0, top 30 thu nhỏ + 6 Gợi ý 0 đổi.
