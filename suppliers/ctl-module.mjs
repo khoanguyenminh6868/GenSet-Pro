@@ -485,8 +485,8 @@ export const ctlStep = (model) => {
   if (n) return Math.floor(Number(n) / 100);
   return COMAP_STEP.find(([re]) => re.test(m))?.[1] ?? null;
 };
-// The step used to order "thấp nhất đủ" (bdk-bac-theo-so-model, việc 2 of the coordination log, 11/12/2026; a PROPOSAL waiting
-// for Khoa: the log's direction "không cho bộ loại sync làm bản thấp hơn khi HSMT không đòi hoà đồng bộ"). ctlStep, with two
+// The step used to order "thấp nhất đủ" (bdk-bac-theo-so-model, việc 2 of the coordination log, 11/12/2026; Khoa kept all three
+// rules the same day; the log's direction "không cho bộ loại sync làm bản thấp hơn khi HSMT không đòi hoà đồng bộ"). ctlStep, with two
 // corrections where the model number alone misleads:
 //  (1) a controller whose maker's datasheet calls it synchronising / paralleling (`kind` "sync", CM.ctlKinds) comes after EVERY
 //      controller of its make that is not, unless the HSMT asks for synchronising (`need` "sync"): Deep Sea's numbers are no

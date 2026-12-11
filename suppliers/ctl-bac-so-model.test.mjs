@@ -1,4 +1,4 @@
-// Xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md, việc 2 của sổ điều phối 11/12/2026). ĐỀ XUẤT chờ Khoa xác nhận:
+// Xếp bậc BĐK theo số model (nghiem-thu/bdk-bac-theo-so-model.md, việc 2 của sổ điều phối 11/12/2026). Khoa 11/12/2026 "giữ cả ba":
 // (1) bộ hoà đồng bộ (DSE5510) đứng sau mọi bộ không hoà của hãng, trừ khi HSMT đòi hoà; (2) bộ chưa đọc được loại (DSE4320,
 // tờ chung xx10/20) thì bỏ qua và thử bộ kế; (3) cùng bậc thì đời mới trước (DSE4520 MKII trước DSE4520 đời cũ).
 // Dòng lấy nguyên văn từ cn/ (agg-fuzhou, voltgent, deep-sea-electronics). Khoá cờ GENBID_COMPOSED TẮT để bản thấp thành cấu hình.

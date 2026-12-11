@@ -4303,7 +4303,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // code") is another one → the copy with that lowest controller, from the maker's datasheet ("NCC chưa chào") unless a
   // supplier of the configuration offers it. No function list in the HSMT, no such table, no copy. When the HSMT asks a kind,
   // only controllers whose kind reads as that kind can be the copy: one whose kind the datasheet does not give is passed over and
-  // the next one tried (bdk-bac-theo-so-model, 11/12/2026, proposal: before, the lowest one unread gave no copy at all — the shared
+  // the next one tried (bdk-bac-theo-so-model, Khoa 11/12/2026 "giữ cả ba": before, the lowest one unread gave no copy at all — the shared
   // DSE4310/20 sheet, DSE4320 unread, took the DSE4520 MKII copy away from IB2600601812). Steps are CM.ctlRank (a synchronising
   // unit after the others unless the HSMT asks for it; the newer generation first). A main controller that meets all at the same
   // or a lower step, or whose step cannot be compared, stays alone.
