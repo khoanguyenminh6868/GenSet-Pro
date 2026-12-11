@@ -485,6 +485,22 @@ export const ctlStep = (model) => {
   if (n) return Math.floor(Number(n) / 100);
   return COMAP_STEP.find(([re]) => re.test(m))?.[1] ?? null;
 };
+// The step used to order "thấp nhất đủ" (bdk-bac-theo-so-model, việc 2 of the coordination log, 11/12/2026; a PROPOSAL waiting
+// for Khoa: the log's direction "không cho bộ loại sync làm bản thấp hơn khi HSMT không đòi hoà đồng bộ"). ctlStep, with two
+// corrections where the model number alone misleads:
+//  (1) a controller whose maker's datasheet calls it synchronising / paralleling (`kind` "sync", CM.ctlKinds) comes after EVERY
+//      controller of its make that is not, unless the HSMT asks for synchronising (`need` "sync"): Deep Sea's numbers are no
+//      order across its product lines (DSE5510, a synchronising / load sharing module, is 55 < DSE7320 73);
+//  (2) one step, the newer generation first (DSE4520 MKII before the older DSE4520 of the shared DSE4510/20 sheet): a hundredth
+//      per generation, so it never crosses to another step.
+// null when ctlStep is null. Like ctlStep, ranks compare within one make only.
+export const SYNC_UP = 100;
+const genOf = (model) => { const g = String(model || "").match(/MK\s?(I{1,3}|\d)\b/i)?.[1]; return !g ? 0 : /^\d$/.test(g) ? Number(g) : g.length; };
+export const ctlRank = (model, kind = null, need = null) => {
+  const s = ctlStep(model);
+  if (s == null) return null;
+  return (kind === "sync" && need !== "sync" ? SYNC_UP : 0) + s - genOf(model) / 100;
+};
 // The HSMT asks the GENSET CONTROLLER to watch the mains / drive the ATS / start when the mains fail (Khoa 20/11/2026,
 // "ATS: 1"; before: any ATS or "mất lưới" in the HSMT): (1) AMF / auto(matic) mains failure named outright; (2) an ATS,
 // "chuyển (đổi) nguồn tự động" or "mất (điện) lưới" on the line of a mention of the genset's controller ("bộ / bảng /
