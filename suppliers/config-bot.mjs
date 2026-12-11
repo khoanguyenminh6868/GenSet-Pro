@@ -5705,8 +5705,10 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       const lsa = lsSheetAttrs(text);
       // A sheet that states a lower short-circuit current ("AREP+ Short-circuit current = 2.7 In: 5 seconds", TAL): scLow, so
       // the maker list leaves the range out when the HSMT asks 300 % / 10 s (never read as met or not met of a check).
+      // The PDF's table may split the sentence into cells ("| AREP+ Short-circuit | current" / "| = | 2.7 In: | 5 seconds", TAL-A49
+      // [1006], TAL-A40 [1001]): the cell bars are not part of it (IB2600603983, 11/12/2026: TAL-A49-B was read as "not stated").
       if (lsa.length && !lsa.some((a) => a.key === "sc300")) {
-        const L = text.split("\n"), i = L.findIndex((l) => /Short-circuit current/i.test(l)), two = i >= 0 ? `${L[i]} ${L[i + 1] || ""}` : "", m = two.match(/(\d(?:\.\d+)?)\s*In\s*:?\s*(\d+)\s*sec/i);
+        const L = text.split("\n"), i = L.findIndex((l) => /Short-circuit\s*\|?\s*current/i.test(l)), two = i >= 0 ? `${L[i]} ${L[i + 1] || ""}`.replace(/\|/g, " ") : "", m = two.match(/(\d(?:\.\d+)?)\s*In\s*:?\s*(\d+)\s*sec/i);
         if (m && (Number(m[1]) < 3 || Number(m[2]) < 10)) lsa.push({ key: "scLow", value: { pct: Math.round(Number(m[1]) * 100), s: Number(m[2]) }, lines: [L[i], /In\s*:/i.test(L[i]) ? null : L[i + 1]].filter(Boolean) });
       }
       if (lsa.length) lsa.push(...lsStandards(text));
@@ -5853,6 +5855,32 @@ export function makerMadeOf(supplierId, make, model) {
 }
 // A place a country requirement names ("Trung Quốc", "China"), against a country code.
 const countryNamed = (t, at) => !!at && at !== "?" && (norm(t).includes(norm(madeVi(at))) || (at === "CN" && /trung\s*qu[ốo]c|\bchina\b|\bPRC\b/i.test(t)));
+// An alternator against the HSMT's alternator points on ITS maker's sheet (`supplierId`: the sheet's record): insulation, the site's
+// derating (`derateMissing`: what the maker's sources do not give), excitation, short circuit 300 % / 10 s, voltage regulation.
+// `out`: why the sheet states a figure worse than the HSMT (never offered); `unknown`: points the sheet does not state (not proven,
+// listed after the ones that state every point). Shared by makerAlts and the alternators suppliers offer that a composed
+// configuration / a row naming none takes (altPoolOf; IB2600603983, Khoa 11/12/2026: TAL-A49-B, "2.7 In: 5 seconds", was put
+// before LSA 49.3 M8 because that pool was checked on kVA, Hz, phase and voltage only).
+// `insAlways`: makerAlts lists "cấp cách điện" as not stated even when the HSMT does not ask it (its order since 20/11); the pool of
+// offered alternators counts only the points the HSMT asks.
+export function altSheetGate(RT, need, model, supplierId, derateMissing = null, { insAlways = true } = {}) {
+  // supplierId null: every saved sheet of the model (a supplier's copy too); a point the sheets state differently counts as not stated.
+  const attrs = ratingsFor(RT?.attr, model).filter((a) => supplierId == null || a.supplierId === supplierId);
+  const att = (key) => { const l = attrs.filter((a) => a.key === key); return l.length && new Set(l.map((a) => JSON.stringify(a.value))).size === 1 ? l[0] : null; };
+  const ins = att("insulation"), ex = att("excitation"), pmg = att("pmg"), sc = att("sc300"), vr = att("vreg"), avr = att("avr"), low = att("scLow");
+  const kinds = ex ? ex.value : pmg ? ["PMG"] : [], exc = need?.exc || [], unknown = [];
+  const res = (out = null) => ({ out, unknown, kinds, att: { ins, ex, pmg, sc, vr, avr } });
+  if (ins && INS.indexOf(ins.value) < INS.indexOf(need?.ins)) return res(`tờ hãng ghi cách điện cấp ${ins.value}, HSMT đòi cấp ${need.ins}`);
+  if (!ins && (insAlways || need?.ins)) unknown.push("cấp cách điện");
+  if (derateMissing?.length) unknown.push(`suy giảm theo ${derateMissing.join(" và ")} của hiện trường`);
+  if (exc.length && ex && !exc.some((k) => kinds.includes(k))) return res(`tờ hãng ghi kích từ ${kinds.join(" / ")}, HSMT đòi ${exc.join(" / ")}`);
+  if (exc.length && !kinds.some((k) => exc.includes(k))) unknown.push(`kích từ ${exc.join(" / ")}`);
+  if (need?.sc && !sc && low) return res(`tờ hãng ghi ngắn mạch ${pctVi(low.value.pct / 100)} In / ${low.value.s} s, HSMT đòi 300 % / 10 s`);
+  if (need?.sc && !sc) unknown.push("ngắn mạch 300 % / 10 s");
+  if (need?.vreg != null && vr && Math.min(...vr.value) > need.vreg) return res(`tờ hãng ghi ổn định điện áp ±${pctVi(Math.min(...vr.value))} %, HSMT đòi ±${pctVi(need.vreg)} %`);
+  if (need?.vreg != null && !vr) unknown.push(`ổn định điện áp ±${pctVi(need.vreg)} %`);
+  return res();
+}
 export function makerAlts(suppliers, RT, need, { all = false, engineFamily = null, sourcesDir } = {}) {
   if (!need?.kva || !need.hz || !RT?.alt) return [];
   const sup = new Map((suppliers || []).map((s) => [s.id, s])), groups = new Map(), seen = new Set();
@@ -5871,19 +5899,9 @@ export function makerAlts(suppliers, RT, need, { all = false, engineFamily = nul
     const dr = col && need.site ? makerDerate({ supplierId: x0.supplierId, n: x0.n, model: x0.model }, need.site, sourcesDir) : null;
     const kva = col && dr?.f ? col.min * dr.f : col?.min;
     if (!col || kva < need.kva - 0.5 || kva > need.kva * MAKER_OVER + 0.5) continue;
-    const attrs = ratingsFor(RT.attr, x0.model).filter((a) => a.supplierId === x0.supplierId);
-    const att = (key) => { const l = attrs.filter((a) => a.key === key); return l.length && new Set(l.map((a) => JSON.stringify(a.value))).size === 1 ? l[0] : null; };
-    const unknown = [], ins = att("insulation"), ex = att("excitation"), pmg = att("pmg"), sc = att("sc300"), vr = att("vreg"), avr = att("avr");
-    if (ins && INS.indexOf(ins.value) < INS.indexOf(need.ins)) continue;
-    if (!ins) unknown.push("cấp cách điện");
-    if (dr && !dr.f) unknown.push(`suy giảm theo ${dr.missing.join(" và ")} của hiện trường`);
-    const kinds = ex ? ex.value : pmg ? ["PMG"] : [];
-    if (need.exc.length && ex && !need.exc.some((k) => kinds.includes(k))) continue;
-    if (need.exc.length && !kinds.some((k) => need.exc.includes(k))) unknown.push(`kích từ ${need.exc.join(" / ")}`);
-    if (need.sc && !sc && att("scLow")) continue;
-    if (need.sc && !sc) unknown.push("ngắn mạch 300 % / 10 s");
-    if (need.vreg != null && vr && Math.min(...vr.value) > need.vreg) continue;
-    if (need.vreg != null && !vr) unknown.push(`ổn định điện áp ±${pctVi(need.vreg)} %`);
+    const g = altSheetGate(RT, need, x0.model, x0.supplierId, dr && !dr.f ? dr.missing : null);
+    if (g.out) continue;
+    const { unknown, kinds } = g, { ins, ex, pmg, sc, vr, avr } = g.att;
     // The HSMT's group against the brand's country when it asks the brand, against the place of making otherwise.
     const made = makerMadeOf(x0.supplierId, make, x0.model), mAt = need.origin?.basis === "brand" ? made.brand : made.at;
     if (need.origin && mAt !== "?" && !CAT.COUNTRY_GROUP[need.origin.grp].includes(mAt)) continue;
@@ -6010,7 +6028,9 @@ export function altFit(RT, need, model, sourcesDir) {
   // contKva falls back to every voltage of the sheet when none is the HSMT's: right for "below" (makerAltFix), not for "ok".
   const atHsmtV = !need.volts?.length || col.volts.some((v) => need.volts.includes(v));
   const state = max < need.kva - 0.5 ? "below" : atHsmtV ? "ok" : "unknown";
-  return { state, col, max: Number(max.toFixed(1)), ...(dr?.f ? { derate: dr.f } : {}) };
+  // `derateMissing`: the site is above the column and the maker's sources give no factor (TAL-A at 45 °C): the column's figure is
+  // used for "ok", the point is left unproven for altSheetGate.
+  return { state, col, max: Number(max.toFixed(1)), ...(dr?.f ? { derate: dr.f } : {}), ...(dr && !dr.f ? { derateMissing: dr.missing } : {}) };
 }
 // How many to build (câu 7, Khoa 08/12/2026 "động"): the configurations a supplier offers whole that may have no "không đạt",
 // estimated before the agent as the distinct engines of the 30 rows that pass every rule of candidates and whose row names an
@@ -6051,17 +6071,24 @@ export function ctlMakeOrder(ids, sup, suppliers) {
 // Alternators suppliers offer on the rows of this run that their maker's sheet proves meet: one per model (its first row), the
 // smallest proven kVA first, then the rows' order. `ok`: the rows that pass every rule of candidates. Shared by composeConfigs and
 // altFillOf (PR 3d), so both pick an alternator the same way.
-export function altPoolOf(ok, fit) {
+// `gate(model, f)` (altSheetGate on the sheet that proves the kVA; IB2600603983, Khoa 11/12/2026): a model whose sheet states a
+// figure worse than the HSMT is left out (in `dropped`), one that leaves points unproven comes after one that proves every point.
+export function altPoolOf(ok, fit, gate = null, dropped = null) {
   const altPool = [], seenAlt = new Set();
   for (const r of ok) {
     const k = r.a?.model ? CAT.keyOf(r.a.model) : "";
     if (!k || seenAlt.has(k)) continue;
     seenAlt.add(k);
     const f = fit(r.a.model);
-    if (f.state === "ok") altPool.push({ key: k, r, f, i: altPool.length });
+    if (f.state !== "ok") continue;
+    const g = gate ? gate(r.a.model, f) : null;
+    if (g?.out) { dropped?.push(`${r.a.model}: ${g.out}`); continue; }
+    altPool.push({ key: k, r, f, i: altPool.length, unknown: g?.unknown || [] });
   }
-  return altPool.sort((a, b) => a.f.max - b.f.max || a.i - b.i);
+  return altPool.sort((a, b) => a.unknown.length - b.unknown.length || a.f.max - b.f.max || a.i - b.i);
 }
+// The gate of altPoolOf for a run: the HSMT's alternator points on every saved sheet of the model.
+export const altGateOf = (RT, need) => (model, f) => altSheetGate(RT, need, model, null, f.derateMissing || null, { insAlways: false });
 // ---------- PR 3d: đầu phát ghép cho dòng NCC không ghi đầu phát (cờ GENBID_COMPOSED, Khoa 09/12/2026) ----------
 // "Chỉ cần bất cứ đầu phát nào đáp ứng yêu cầu hsmt thì ghép vào." prep đưa vào catalog.md danh sách đầu phát đạt yêu cầu HSMT cho các
 // dòng ứng viên không ghi đầu phát; agent chọn MỘT và chấm như mọi cấu hình. Nguồn = cùng hai nguồn của cấu hình ghép, cùng thứ tự:
@@ -6093,14 +6120,14 @@ export function altFillOf({ top = [], rows = [], need = null, makerList = [], RT
   // Soát #1430 L1: `sheet.kva` / câu "ở cột" là số IN trên tờ; số sau suy giảm theo hiện trường HSMT (hệ số của hãng) ghi riêng.
   const derMd = (f, d) => (d ? `, ${figVi(d, 1)} kVA sau suy giảm theo hiện trường HSMT (hệ số ${f} của hãng)` : "");
   const offered = [], seen = new Set(), off = [];
-  for (const p of altPoolOf(ok, fit)) {
+  for (const p of altPoolOf(ok, fit, altGateOf(RT, need), off)) {
     const r = p.r, chk = altFillMakeOk(r.a.make || "", r.a.model, need);
     if (!chk.ok) { off.push(`${r.a.model}: ${chk.why}`); continue; }
     seen.add(p.key);
     const der = p.f.derate ? { derated: p.f.max, derate: p.f.derate } : {};
-    offered.push({ model: r.a.model, ...(r.a.make ? { make: r.a.make } : {}), src: { kind: "catalog", supplierId: r.u.supplierId, n: r.u.n, line: r.u.line },
+    offered.push({ u: p.unknown.length, c: { model: r.a.model, ...(r.a.make ? { make: r.a.make } : {}), src: { kind: "catalog", supplierId: r.u.supplierId, n: r.u.n, line: r.u.line },
       sheet: { supplierId: p.f.col.top.supplierId, n: p.f.col.top.n, label: p.f.col.label, kva: p.f.col.max, ...der, lines: p.f.col.lines || [] },
-      why: `NCC ${r.u.supplierId} chào trên dòng động cơ ${r.e.model}; tờ hãng ${p.f.col.top.supplierId} [${p.f.col.top.n}]: ${fmt(p.f.col.max)} kVA ở cột ${p.f.col.label}${derMd(der.derate, der.derated)} ≥ ${fmt(need.kva)} kVA` });
+      why: `NCC ${r.u.supplierId} chào trên dòng động cơ ${r.e.model}; tờ hãng ${p.f.col.top.supplierId} [${p.f.col.top.n}]: ${fmt(p.f.col.max)} kVA ở cột ${p.f.col.label}${derMd(der.derate, der.derated)} ≥ ${fmt(need.kva)} kVA${p.unknown.length ? `; tờ không ghi: ${p.unknown.join(", ")}` : ""}` } });
   }
   const sheets = [];
   for (const m of makerList || []) {
@@ -6108,14 +6135,16 @@ export function altFillOf({ top = [], rows = [], need = null, makerList = [], RT
     if (seen.has(k)) continue;
     seen.add(k);
     const der = m.derated != null ? { derated: m.derated, derate: m.derate?.f } : {};
-    sheets.push({ model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, kva: m.kva, rating: m.label, options: m.options,
+    sheets.push({ u: m.unknown?.length || 0, c: { model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, kva: m.kva, rating: m.label, options: m.options,
       sheet: { supplierId: m.supplierId, n: m.n, label: m.label, kva: m.kva, ...der, lines: m.lines || [] },
-      why: `theo datasheet hãng ${m.make} (${m.supplierId} [${m.n}]): ${fmt(m.kva)} kVA ở cột ${m.label}${derMd(der.derate, der.derated)}${m.unknown?.length ? `; tờ không ghi: ${m.unknown.join(", ")}` : ""}` });
+      why: `theo datasheet hãng ${m.make} (${m.supplierId} [${m.n}]): ${fmt(m.kva)} kVA ở cột ${m.label}${derMd(der.derate, der.derated)}${m.unknown?.length ? `; tờ không ghi: ${m.unknown.join(", ")}` : ""}` } });
   }
   // Soát #1430 (điều phối 09/12/2026): dành ít nhất MỘT chỗ cho ứng viên tờ hãng khi có (makerAlts đã lọc thêm cách điện, kích từ, ±%,
   // ngắn mạch, xuất xứ theo nơi; ứng viên NCC chào thì chưa). Thứ tự giữ: NCC chào trước, tờ hãng sau.
+  // IB2600603983 (Khoa 11/12/2026): ứng viên NCC chào qua cùng điều kiện tờ (altSheetGate, trong altPoolOf); trong các chỗ đã chọn,
+  // ứng viên chứng minh đủ mọi điểm đứng trước ứng viên còn điểm tờ không ghi (sort ổn định: cùng số điểm thì giữ thứ tự trên).
   const all = offered.length + sheets.length, nOff = Math.min(offered.length, sheets.length ? max - 1 : max);
-  const cands = [...offered.slice(0, nOff), ...sheets.slice(0, max - nOff)];
+  const cands = [...offered.slice(0, nOff), ...sheets.slice(0, max - nOff)].sort((a, b) => a.u - b.u).map((x) => x.c);
   return { targets, cands, total: all, max, ...(all ? {} : { why: `không đầu phát nào được tờ hãng chứng minh đạt ${fmt(need.kva)} kVA, ${need.hz} Hz, 3 pha${need.volts?.length ? `, ${need.volts.join(" / ")} V` : ""}${need.makes?.length ? `, hãng ${need.makes.join(" / ")}${need.equivalent ? " hoặc tương đương" : ""}` : ""}${need.origin ? `, xuất xứ ${need.origin.grp}` : ""}${off.length ? ` (bỏ: ${off.slice(0, 4).join("; ")})` : ""}` }) };
 }
 // catalog.md: mục đầu phát ghép (PR 3d). Chỉ khi có dòng ứng viên không ghi đầu phát.
@@ -6153,7 +6182,7 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
   const ok = rows.filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.u?.line);
   const byEngine = new Map();
   for (const r of ok) { if (!byEngine.has(r.e.key)) byEngine.set(r.e.key, []); byEngine.get(r.e.key).push(r); }
-  const altPool = altPoolOf(ok, fit);
+  const altPool = altPoolOf(ok, fit, altGateOf(RT, need));
   // The controllers meeting every function, lowest step first.
   const step = (r) => (r.step == null ? Infinity : r.step);
   const full = ctlRows ? [...ctlRows.byMake.entries()].flatMap(([make, { rows: rr }]) => rr.filter((r) => r.met === r.total).map((r) => ({ ...r, make }))).sort((a, b) => step(a) - step(b) || cmpStr(a.model, b.model)) : [];
@@ -6187,13 +6216,17 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     const allRows = (engineUses?.get(key) || []).map((u) => squashAlt([u.line, u.other, ...(u.lines?.rows || [])].join(" ")));
     const onAnyRow = (model) => onEngineRows.has(CAT.keyOf(model)) || allRows.some((t) => t.includes(squashAlt(model)));
     let alternator = null, altBy = null, altWhy = "";
-    const offeredAlt = altPool.filter((p) => !onAnyRow(p.r.a.model))[0];
     const belowAlt = rs.find((r) => r.a?.model && fit(r.a.model).state === "below");
     const maker = makerList.find((m) => !onAnyRow(m.model));
+    // IB2600603983 (Khoa 11/12/2026): the pool already leaves out a sheet stating a figure worse than the HSMT (altSheetGate); an
+    // offered alternator whose sheet leaves more HSMT points unproven than the makers' first does gives way to it (S6L1D-C4 with no
+    // 300 % / 10 s stated after LSA 49.3 M8, which states every point).
+    let offeredAlt = altPool.filter((p) => !onAnyRow(p.r.a.model))[0];
+    if (offeredAlt && maker && (maker.unknown?.length || 0) < offeredAlt.unknown.length) offeredAlt = null;
     if (offeredAlt) {
       const r = offeredAlt.r, f = offeredAlt.f;
       alternator = { model: r.a.model, ...(r.a.make ? { make: r.a.make } : {}), src: { kind: "catalog", supplierId: r.u.supplierId, n: r.u.n, line: r.u.line } };
-      altBy = r.u.supplierId; altWhy = `NCC ${altBy} chào trên dòng động cơ ${r.e.model} (không phải dòng của ${e.model}); tờ hãng: ${fmt(f.max)} kVA ở cột ${f.col.label} ≥ ${fmt(need.kva)} kVA`;
+      altBy = r.u.supplierId; altWhy = `NCC ${altBy} chào trên dòng động cơ ${r.e.model} (không phải dòng của ${e.model}); tờ hãng: ${fmt(f.max)} kVA ở cột ${f.col.label} ≥ ${fmt(need.kva)} kVA${offeredAlt.unknown.length ? `; tờ không ghi: ${offeredAlt.unknown.join(", ")}` : ""}`;
     } else if (maker) {
       const m = maker;
       alternator = { model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, kva: m.kva, rating: m.label, options: m.options };
