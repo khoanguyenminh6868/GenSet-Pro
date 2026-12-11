@@ -1,8 +1,10 @@
 # Sửa xếp bậc BĐK theo số model + nạp lại 4 tờ DSE đời cũ (việc 2, 11/12/2026) — Khoa chốt GIỮ CẢ BA LUẬT (05:17Z)
 
 Kết luận: đã sửa cả ba lỗi ghi ở `bdk-bac-theo-so-model.md` và nạp lại tờ DSE5510, DSE4310/20, DSE4410/20, DSE4510/20 đời cũ.
-PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `d183b3b5416051e7a8039bfffff68d0ddec5536c` (gốc main ab1b667; commit sau chỉ đổi
-chú thích ghi quyết định). Chưa mở cho duyệt, chưa merge.
+PR NHÁP #1466, nhánh `bdk-bac-theo-so-model`, đầu `d313256227ca64371e1796db3f44f82d943f09ab` (gốc main ab1b667). Chưa mở cho duyệt, chưa merge.
+Thêm 06:45Z (Khoa hỏi tờ chung DSE4310/4320 tách cột): `CM.ctlKinds` luật (d) ghép ô đầu mọi dòng "| a | b" thành câu cột trái, chỉ cho
+model bảng đó chưa đọc được, chỉ lấy cụm ngay sau model kết bằng "(Control) Module". DSE4320 / 4420 / 6020 ra AMF, DSE8810 / 8910 ra hoà;
+73 model đã đọc không đổi loại. HSMT đòi AMF + USB: bản thấp thành DSE4320. Test 2.623 / 0 lỗi, verify 0, top 30 thu nhỏ + 6 Gợi ý 0 đổi.
 
 Ba luật xếp "bộ thấp nhất đủ" (hàm mới `CM.ctlRank`, thay `ctlStep` trong lowestCtlRows, ctlCands, ctlAlternatives, ctlLowTwinOf):
 1. Bộ loại "sync" (hoà đồng bộ) đứng sau mọi bộ không hoà của hãng, trừ khi HSMT đòi hoà (DSE5510 không còn là bản "rẻ hơn" DSE7320).
