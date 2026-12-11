@@ -457,6 +457,24 @@ export function ctlKinds(suppliers = [], { modelsIn = dseModels } = {}) {
         const ks = new Set(UNIT.filter(([, re]) => rows.some((l) => re.test(l))).map(([k]) => k));
         if (ks.size) for (const m of titled) own.set(m, ks);
       }
+      // (d) A two-column datasheet the PDF reader split row by row (Khoa 11/12/2026, bdk-bac-theo-so-model: the shared DSE4310/20
+      // sheet reads "| The DSE4310 Auto Start Control | …", "| Module and the DSE4320 Auto | …", "| Mains (Utility) Failure Control
+      // | …"): the first cell of each "| a | b" row, run together, is the left column's sentence. Only for a model the lines above
+      // did not read in this table, and only words right after it that name the unit ("[MKII] [is a(n)] Auto Mains (Utility)
+      // Failure Control Module"); a shared title ("DSE4310/20 AUTO START AND AUTO MAINS FAILURE …") is not one model's.
+      const col = rows.filter((l) => /^\s*\|/.test(l) && l.split("|").length >= 3).map((l) => l.split("|")[1].trim()).join(" ");
+      const ch = [];
+      for (const m of [...new Set(modelsIn(col))]) { let i = -1; while ((i = col.toUpperCase().indexOf(m.toUpperCase(), i + 1)) >= 0) ch.push({ m, i, e: i + m.length }); }
+      ch.sort((a, b) => a.i - b.i).forEach((h, j) => {
+        if (own.has(ctlKey(h.m))) return;
+        const raw = col.slice(h.e, j + 1 < ch.length ? ch[j + 1].i : col.length);
+        if (/^\s*\//.test(raw)) return;
+        const seg = raw.replace(/^\s*(?:MK\s?I{1,3}\b)?\s*(?:is\s+an?\s+)?/i, "").replace(/\*?AVAILABLE\s+/g, "");
+        const unit = seg.match(/^((?:[\w(][\w()&-]*\s+){0,6}?)(?:control\s+)?module\b/i)?.[1];
+        // "AUTO START LOAD SHARE MODULE" (DSE8810) shares load: a synchronising unit, not auto start only.
+        const k = unit == null ? null : /load\s*shar/i.test(unit) ? "sync" : SEG(unit);
+        if (k) own.set(ctlKey(h.m), new Set([k]));
+      });
       for (const [m, ks] of own) for (const k of ks) vote(m, k);
     }
   }
