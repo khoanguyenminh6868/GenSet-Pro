@@ -3386,7 +3386,9 @@ export function catalogMd(cat, cap, hints, opts = {}) {
 const COMM_LINE = /truy[ềe]n\s+th[ôo]ng|t[ừu]\s+xa|k[ếe]t\s+n[ốo]i|c[ổo]ng|giao\s+ti[ếe]p|gi[áa]m\s+s[áa]t|communicat|\bport|RS-?485|RS-?232|ethernet|\bUSB\b|\b4G\b|modbus/i;
 export function hsmtCommNames(hsmtText) {
   const lines = (technicalPart(hsmtText || "") || String(hsmtText || "")).split("\n").filter((l) => COMM_LINE.test(l));
-  return CM.SUBS.filter((s) => lines.some((l) => s.vi.test(l))).map((s) => s.k);
+  // CM.subsOf per line: "Internet/5G" is Internet + "4G/5G" (internet over 4G or 5G), not 5G itself (IB2600601812).
+  const ks = new Set(lines.flatMap((l) => CM.subsOf(l).map((s) => s.k)));
+  return CM.SUBS.filter((s) => ks.has(s.k)).map((s) => s.k);
 }
 // "Bộ thấp nhất đủ yêu cầu theo code" (điều phối 21/11/2026, IB2600603983: the agent kept DSE7420 MKII, reading "meets every
 // controller requirement" on the controller's own datasheet, while Khoa counts 4G / Internet / Ethernet of the module, Q2 / Q4,
@@ -3695,7 +3697,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // nhất → cỡ 30 kVA đòi đầu phát ≥ 500 kVA. Mức kVA của lượt nhiều cỡ chỉ lấy từ `cap` của cỡ đó.
   const altMakers = makerAltOn() ? makerAltsOf(use, altReqsOf(a?.technicalSpecs, multi), { cap, hsmtText: text }) : null;
   // Cấu hình ghép (cờ GENBID_COMPOSED, mặc định tắt): cần mức đầu phát HSMT (altMakers.need), định mức tờ hãng của mọi NCC (kiểm C).
-  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], RT: sourceRatings(use), engineUses: new Map((full.engines || []).map((e) => [e.key, e.uses || []])), ctlNeed: ctlNeedOf(altReqsOf(a?.technicalSpecs, multi)) } : null;
+  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], RT: sourceRatings(use), engineUses: new Map((full.engines || []).map((e) => [e.key, e.uses || []])), ctlNeed: ctlNeedOf(altReqsOf(a?.technicalSpecs, multi)), sync } : null;
   const { md, ctlMd, shown, top, ctlLookup, composed, altFill } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}), ...(compose ? { compose } : {}) });
   fs.rmSync(path.join(dir, "composed.json"), { force: true });
   if (composed?.configs.length) fs.writeFileSync(path.join(dir, "composed.json"), JSON.stringify(composed.configs.map(({ composedWhy, ...c }) => c), null, 1), "utf8");
@@ -5841,6 +5843,34 @@ export function ctlNeedOf(reqs = []) {
 // A controller (make, model) against ctlNeedOf: a model or make the HSMT names without "tương đương" must be it; an origin group:
 // the brand's country (HSMT asks the brand) or the make's place (CAT.madeIn; the place asked, or the HSMT does not say) in the group.
 // A make / place the code does not know does not prove it → not ok. { ok, why }.
+// A controller maker's sheet that is not a genset controller (bdk-ghep-dieu-kien-hsmt, Khoa 11/12/2026 "Sao không xử lý luôn đi"):
+// remote overview displays and SCADA software (DSE8003 / 8004 / 8005, DSEG810 under DSE8680), mains / transfer-switch and bus
+// controllers (DSE8660 / 8760 / 8860, InteliMains), the remote sync lock (DSE7570), a DC generator's (DSE7450), an engine's
+// (InteliDrive). Their sheets name RS485 / Ethernet like any controller, so they met the communication functions (variant of
+// IB2600603983: DSE8003 MKII, DSE8004 "đạt 2/2"). Read from the head of the maker's own sheet (its title and first lines, where
+// the maker names the product), never from a later line, where a genset controller's sheet names the devices it works with
+// ("Used in conjunction with DSE remote displays", "Compatible with DSE8660 MKII"). Returns the device in words, or null.
+export const CTL_DEVICE = [
+  [/bus\s+tie\s+control/i, "bộ điều khiển thanh cái"],
+  [/remote\s+(multi-?set\s+)?overview\s+display|multi-?set\s+remote\s+overview|overview\s+display\s+designed|scada\s+(suite|overview)/i, "màn hình / phần mềm giám sát từ xa"],
+  [/auto(matic)?\s+transfer\s+switch\s*&\s*mains|switch\s*&\s*mains\s+control|(single\s+or\s+)?multi-?mains\s+controller|switchgear\s+controller/i, "bộ điều khiển lưới / chuyển nguồn"],
+  [/remote\s+sync\s+lock/i, "bộ khoá đồng bộ từ xa"],
+  [/\bDC\s+generator\s+control/i, "bộ điều khiển máy phát một chiều"],
+  [/\bInteliDrive\b/i, "bộ điều khiển động cơ"],
+];
+export function ctlDeviceOf(facts, suppliers, model) {
+  const byId = new Map((suppliers || []).map((s) => [s.id, s]));
+  for (const f of factsFor(facts, "controller", model)) {
+    const s = byId.get(f.supplierId);
+    if (s?.role !== "controller_maker") continue;
+    const t = (s.specTables || []).find((x) => x.n === f.n);
+    if (!t) continue;
+    const head = [t.title || "", ...(t.rows || []).slice(0, 8)].join(" ").replace(/\|/g, " ").replace(/\s+/g, " ");
+    const hit = CTL_DEVICE.find(([re]) => re.test(head));
+    if (hit) return hit[1];
+  }
+  return null;
+}
 export function ctlMakeOk(make, model, need) {
   if (!need) return { ok: true };
   if (need.models?.length && !need.equivalent && !need.models.some((m) => CM.ctlKey(m) === CM.ctlKey(model))) return { ok: false, why: `${model} không phải model HSMT nêu (${need.models.join(", ")})` };
@@ -6183,7 +6213,7 @@ check EVERY alternator requirement on that alternator's own sheet / source rows 
 alternator the supplier's row names" for these rows only. It is not offered by the row's supplier: \`summary\`, \`why\` and \`gaps\`
 say "đầu phát ghép, NCC chưa ghi trên dòng chào". None meets → leave \`alternator\` empty and say why in \`gaps\`.
 `;
-export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, need = null, makerList = [], ctlRows = null, ctlNeed = null, facts = new Map(), suppliers = [], sourcesDir, max = MAX_CONFIGS, engineUses = null } = {}) {
+export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, need = null, makerList = [], ctlRows = null, ctlNeed = null, sync = null, facts = new Map(), suppliers = [], sourcesDir, max = MAX_CONFIGS, engineUses = null } = {}) {
   const sup = new Map(suppliers.map((s) => [s.id, s])), fit = (m) => altFit(RT, need, m, sourcesDir);
   const { whole, count } = composedCount(top, fit, max);
   const ok = rows.filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.u?.line);
@@ -6201,6 +6231,8 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
   const ctlOff = [], kindNeed = ctlRows?.need || null;
   const full = ctlRows ? [...ctlRows.byMake.entries()].flatMap(([make, { rows: rr }]) => rr.filter((r) => r.met === r.total).map((r) => ({ ...r, make })))
     .filter((r) => {
+      const dev = ctlDeviceOf(facts, suppliers, r.model);
+      if (dev) { ctlOff.push(`${r.model}: ${dev}, không phải bộ điều khiển tổ máy`); return false; }
       if (kindNeed && r.kind !== kindNeed) { ctlOff.push(`${r.model}: ${r.kind ? `loại ${CM.KIND_VI[r.kind]}` : "datasheet hãng không ghi loại"}, HSMT đòi ${CM.KIND_VI[kindNeed]}`); return false; }
       const chk = ctlMakeOk(r.make, r.model, ctlNeed);
       if (!chk.ok) ctlOff.push(chk.why);
@@ -6260,7 +6292,15 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     // được trước "chỉ tự khởi động", rồi bộ catalog.md đánh "thấp nhất đủ" (`pick`), rồi tên.
     const KIND_ORDER = { amf: 0, sync: 1, start: 3 }, kindRank = (r) => KIND_ORDER[r.kind] ?? 2;
     const isPick = (r) => (CAT.keyOf(ctlRows?.byMake.get(r.make)?.pick?.model || "") === CAT.keyOf(r.model) ? 0 : 1);
-    const ordered = [...full].sort((a, b) => mkRank(a.make) - mkRank(b.make) || cmpStr(String(a.make || "").toLowerCase(), String(b.make || "").toLowerCase()) || step(a) - step(b) || kindRank(a) - kindRank(b) || isPick(a) - isPick(b) || cmpStr(a.model, b.model));
+    // Đồng bộ thương hiệu (bdk-ghep-dieu-kien-hsmt, Khoa 11/12/2026 "Sao không xử lý luôn đi"): when the HSMT counts the controller
+    // among the parts the genset maker must make (BP.brandSyncOf), a controller of the engine's family (Kohler / Rehlko APM for a
+    // Kohler engine) first; when every part named must be the maker's (need = parts), a controller of another known family can never
+    // meet it, so it is left out (named in composedWhy). The other parts of the count stay syncCheck's (check), as for any configuration.
+    const engFam = sync?.parts?.includes("controller") ? familyOf(e.make, e.model) : null;
+    const famOf = (r) => familyOf(r.make, r.model), famRank = (r) => (engFam && famOf(r) === engFam ? 0 : 1);
+    const syncAll = !!engFam && sync.need >= sync.parts.length;
+    const engOff = [...ctlOff], pool = syncAll ? full.filter((r) => { const f = famOf(r); if (f && f !== engFam) { engOff.push(`${r.model}: hãng ${f}, HSMT đòi đồng bộ cả ${sync.parts.length} bộ phận với hãng tổ máy (động cơ ${engFam})`); return false; } return true; }) : full;
+    const ordered = [...pool].sort((a, b) => famRank(a) - famRank(b) || mkRank(a.make) - mkRank(b.make) || cmpStr(String(a.make || "").toLowerCase(), String(b.make || "").toLowerCase()) || step(a) - step(b) || kindRank(a) - kindRank(b) || isPick(a) - isPick(b) || cmpStr(a.model, b.model));
     let controller = null, ctlBy = null, ctlWhy = "", ctlGap = "", genGap = "";
     // PR 3 (bỏ bản sao "BĐK NCC chào") + PR 3b (soát #1381 N2, đặc tả 3(b)3): (1) bộ NCC có dòng của động cơ này chào; (2) bộ NCC KHÁC của
     // lượt chào chỉ khi không cao bậc hơn bộ thấp nhất đủ theo tờ hãng cùng hãng (luật gốc "thấp nhất đủ"), kèm `askBy` + gap "cần hỏi";
@@ -6313,7 +6353,7 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     out.push({ composedId: `G${out.length + 1}`, composed: true,
       engine: { model: e.model, ...(e.make ? { make: e.make } : {}), src: { kind: "catalog", supplierId: r0.u.supplierId, n: r0.u.n, line: r0.u.line } },
       alternator, ...(controller ? { controller } : {}), suppliers: supList,
-      composedWhy: { engine: `dòng ${r0.u.supplierId} [${r0.u.n}] qua mọi luật chọn ứng viên (dải công suất ${need?.kva ? `${fmt(need.kva)} kVA` : "của gói"})`, alternator: altWhy, controller: controller ? ctlWhy : `chưa có bộ điều khiển nào đủ mọi chức năng truyền thông HSMT nêu (hoặc HSMT không nêu): agent chọn${ctlOff.length ? `; bỏ ${ctlOff.length} bộ đủ chức năng nhưng trái điều kiện HSMT: ${ctlOff.slice(0, 3).join("; ")}${ctlOff.length > 3 ? "; …" : ""}` : ""}` },
+      composedWhy: { engine: `dòng ${r0.u.supplierId} [${r0.u.n}] qua mọi luật chọn ứng viên (dải công suất ${need?.kva ? `${fmt(need.kva)} kVA` : "của gói"})`, alternator: altWhy, controller: controller ? ctlWhy : `chưa có bộ điều khiển nào đủ mọi chức năng truyền thông HSMT nêu (hoặc HSMT không nêu): agent chọn${engOff.length ? `; bỏ ${engOff.length} bộ đủ chức năng nhưng trái điều kiện HSMT: ${engOff.slice(0, 3).join("; ")}${engOff.length > 3 ? "; …" : ""}` : ""}` },
       gaps: ["Cấu hình ghép: chưa NCC nào chào trọn bộ; cần NCC xác nhận chào trọn bộ, lắp ghép động cơ – đầu phát (mặt bích SAE, đĩa khớp nối, khung), CO, khối lượng / kích thước / độ ồn tổ máy.", ...(ctlGap ? [ctlGap] : []), ...(genGap ? [genGap] : [])] });
     if (mk) perMake.set(mk, (perMake.get(mk) || 0) + 1);
   }

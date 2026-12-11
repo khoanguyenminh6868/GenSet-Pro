@@ -5,7 +5,8 @@ process.env.GENBID_STD_ENGINE = "0";
 process.env.GENBID_STD_CTL = "0";
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { composeConfigs, altReqsOf, ctlNeedOf, ctlMakeOk } from "./config-bot.mjs";
+import { composeConfigs, altReqsOf, ctlNeedOf, ctlMakeOk, ctlDeviceOf, hsmtCommNames } from "./config-bot.mjs";
+import * as CM from "./ctl-module.mjs";
 
 const row = (key, make, sid, n) => ({ e: { key, model: key, make }, u: { supplierId: sid, n, line: `| ${key} | ${n} |` }, a: null, ruled: [], score: 100 });
 const MAKER = [{ model: "ECP32 2L4 C", make: "Mecc Alte", supplierId: "mecc-alte", n: 1009, url: "u", lines: ["l"], kva: 90, label: "H 40 °C", options: [] }];
@@ -87,4 +88,55 @@ test("đời model: NCC ghi 'DSE7320' (không đời), tờ chứng minh là DSE
   const c3 = pick(ctlRows({ "Deep Sea": [ctlRow("DSE4520 MKII", 45), ctlRow("DSE4520", 45, "amf", 0)] }), null, sup3);
   assert.equal(c3.controller.model, "DSE4520 MKII");
   assert.equal(c3.controller.src.kind, "maker", "theo tờ hãng, không phải bộ NCC chào");
+});
+
+test("đồng bộ thương hiệu có bộ điều khiển: bộ cùng hãng động cơ trước; đòi đủ mọi bộ phận thì bỏ bộ hãng khác", () => {
+  const f2 = new Map([...facts, ["controller:APM403", [{ supplierId: "rehlko-controls", n: 1002, line: "x" }]]]);
+  const sup = [...SUP, { id: "rehlko-controls", role: "controller_maker" }];
+  const ctl = ctlRows({ "Deep Sea": [ctlRow("DSE7320 MKII", 73)], Rehlko: [ctlRow("APM403", 90)] });
+  const go = (sync, make = "Kohler") => composeConfigs({ rows: [row("KD27V12", make, "a", 1)], need: NEED, makerList: MAKER, ctlRows: ctl, sync, suppliers: sup, facts: f2 }).configs[0];
+  assert.equal(go(null).controller.model, "DSE7320 MKII", "không đòi đồng bộ: thứ tự cũ");
+  assert.equal(go({ need: 2, parts: ["engine", "alternator", "controller"] }).controller.model, "APM403", "động cơ Kohler: APM (Rehlko) trước");
+  assert.equal(go({ need: 2, parts: ["engine", "alternator"] }).controller.model, "DSE7320 MKII", "đồng bộ không gồm bộ điều khiển: không đổi");
+  // Đòi 3/3: bộ hãng khác không bao giờ đạt → bỏ; động cơ không có bộ cùng hãng thì không chọn, nêu lý do.
+  const all3 = { need: 3, parts: ["engine", "alternator", "controller"] };
+  assert.equal(go(all3).controller.model, "APM403");
+  const none = go(all3, "Mitsubishi");
+  assert.equal(none.controller, undefined);
+  assert.match(none.composedWhy.controller, /DSE7320 MKII: hãng Deep Sea, HSMT đòi đồng bộ cả 3 bộ phận/);
+});
+
+test("thiết bị không phải bộ điều khiển tổ máy (màn hình từ xa, bộ lưới / chuyển nguồn…) không được chọn dù đủ chức năng", () => {
+  const sheet = (n, title, rows = []) => ({ n, title, rows });
+  const dse = { id: "dse", role: "controller_maker", specTables: [
+    sheet(1031, "Datasheet: DSEGenset® | DSE8003 MKII | SPECIFICATIONS", ["| 7” COLOUR MULTI-SET REMOTE | OVERVIEW", "| DISPLAY | CONTINUOUS VOLTAGE RATING"]),
+    sheet(1061, "Datasheet: dseGenset | dse8860 | ENVIRONMENTAL TESTING STANDARDS", ["| AUTO TRANSFER SWITCH & MAINS | EMC Generic Immunity Standard for the"]),
+    sheet(1001, "Datasheet: | DSE7310 MKII Auto Start & DSE7320 MKII | Auto", ["| Used in conjunction with DSE remote displays", ...Array(8).fill("| KEY FEATURES"), "| Compatible with DSE8660 MKII Auto Transfer Switch & Mains"]),
+  ] };
+  const sup = [{ id: "a", controllers: [] }, dse];
+  const f2 = new Map([["controller:DSE8003MKII", [{ supplierId: "dse", n: 1031, line: "x" }]], ["controller:DSE8860", [{ supplierId: "dse", n: 1061, line: "x" }]], ["controller:DSE7320MKII", [{ supplierId: "dse", n: 1001, line: "x" }]]]);
+  assert.equal(ctlDeviceOf(f2, sup, "DSE8003 MKII"), "màn hình / phần mềm giám sát từ xa");
+  assert.equal(ctlDeviceOf(f2, sup, "DSE8860"), "bộ điều khiển lưới / chuyển nguồn");
+  assert.equal(ctlDeviceOf(f2, sup, "DSE7320 MKII"), null, "tờ bộ tổ máy nhắc thiết bị khác ở dòng sau (ngoài tên + 8 dòng đầu): vẫn là bộ tổ máy");
+  const ctl = ctlRows({ "Deep Sea": [ctlRow("DSE8003 MKII", 80, null), ctlRow("DSE8860", 88, null), ctlRow("DSE7320 MKII", 73)] });
+  const c = composeConfigs({ rows: [row("RDC4-N1", "X", "a", 1)], need: NEED, makerList: MAKER, ctlRows: ctl, suppliers: sup, facts: f2 }).configs[0];
+  assert.equal(c.controller.model, "DSE7320 MKII");
+  const only = composeConfigs({ rows: [row("RDC4-N1", "X", "a", 1)], need: NEED, makerList: MAKER, ctlRows: ctlRows({ "Deep Sea": [ctlRow("DSE8003 MKII", 80, null)] }), suppliers: sup, facts: f2 }).configs[0];
+  assert.equal(only.controller, undefined);
+  assert.match(only.composedWhy.controller, /DSE8003 MKII: màn hình \/ phần mềm giám sát từ xa, không phải bộ điều khiển tổ máy/);
+});
+
+test("'Internet/5G' (IB2600601812) đọc là internet qua 4G hoặc 5G, không đòi 5G", () => {
+  assert.deepEqual(CM.subsOf("Điều khiển từ xa qua cổng Internet/5G").map((s) => s.k), ["4G/5G", "Internet"]);
+  assert.deepEqual(CM.subsOf("4G/5G").map((s) => s.k), ["4G/5G"]);
+  assert.deepEqual(CM.subsOf("Kết nối 5G").map((s) => s.k), ["5G"], "5G nêu riêng vẫn đòi 5G");
+  assert.deepEqual(CM.subsOf("4G, Internet/5G").map((s) => s.k), ["4G", "Internet"], "4G nêu riêng: đã đủ cho phần 4G hoặc 5G");
+  assert.deepEqual(hsmtCommNames("Chương V Yêu cầu kỹ thuật\nBộ điều khiển: giám sát từ xa qua Internet/5G, cổng RS485"), ["4G/5G", "Internet", "RS485"]);
+  const sub = CM.SUBS.find((s) => s.k === "4G/5G");
+  assert.ok(CM.ctlShows("| Remote communication | 4G LTE modem", sub));
+  assert.ok(CM.ctlShows("| Remote communication | 5G router", sub));
+  assert.equal(CM.ctlShows("| Remote communication | GSM modem", sub), null);
+  // Một dòng ghi "không có 4G" chỉ thiếu 4G; thiếu cả 4G và 5G thì mới thiếu "4G hoặc 5G".
+  assert.ok(CM.factShows({ line: "| 5G router", lacks: ["4G"] }, sub));
+  assert.equal(CM.factShows({ line: "| 4G / 5G router", lacks: ["4G", "5G"] }, sub), null);
 });
