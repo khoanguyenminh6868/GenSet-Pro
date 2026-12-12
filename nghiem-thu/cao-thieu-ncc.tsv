@@ -1,0 +1,50 @@
+id	role	website	dau_hieu	trang_co_bang	to_pdf_da_doc	to_pdf_anh_chua_ocr	model_dong_co	model_dau_phat	to_may	hang_dong_co_top4 (ban ghi)	accessed_trang_moi_nhat
+acepow-fuan	genset_oem	http://www.acepow.net/	tran150-co-the	54	0	0	200	70	206	Isuzu 2; YTO 1; Perkins 1	2026-11-13
+aksa-power	genset_oem	https://aksa.com.tr/	tran60-chromium	0	0	0	13	0	10	Cummins 6; Perkins 3; John Deere 1; Hyundai 1	
+aoke-yangzhou	genset_oem	http://www.aokepower.cn/	tran150-co-the	54	0	0	148	0	142	Cummins 35; Perkins 34; Yuchai 23; SDEC 16	2026-11-13
+aosif	genset_oem	https://www.aosif.com/	pdf-anh	23	134	65	495	1	523	Cummins 258; Hyundai 141; Weichai 98; Doosan 22	2026-10-28
+astra-fuan	genset_oem	https://www.intelecgen.com/	tran150-co-the	50	0	0	44	0	44		2026-11-13
+baudouin	engine_maker	https://www.baudouin.com/	tran60-chromium	21	17	0	155	0	0	Baudouin 220	2026-11-20
+beidou-yangzhou	genset_oem	https://www.bdgenerator.com/	mot-hang	4	0	0	18	1	16	SDEC 17; Perkins 1	2026-11-13
+bobig-power	genset_oem	https://www.bobigpower.com/	tran150-co-the	41	0	0	177	67	185	Cummins 77; Perkins 40; SDEC 40; FAWDE 21	2026-11-13
+byc-power	genset_oem	https://www.bycpower.com/	mot-hang	4	0	0	46	33	41	Yuchai 46	2026-11-13
+camda-generator	genset_oem	https://www.camda-generator.com/	tran150-co-the	46	0	0	137	81	195	Cummins 143; Perkins 91; MTU 43	2026-11-24
+cldj-fujian	genset_oem	http://www.fjcldj.com/	mot-hang	1	0	0	17	20	21	SDEC 21	2026-11-13
+deutz-ag	engine_maker	https://www.deutz.com/	tran60-chromium	1	0	0	0	0	0		2026-11-09
+dianbida	genset_oem	https://www.dbddl.com/	tran150-co-the	53	0	0	0	0	0		2026-11-13
+eastern-lion-fuan	alternator_maker	https://easternlion.net/	tran150-co-the	49	0	0	365	108	396	Cummins 244; Yuchai 120; Perkins 108; Yangdong 56	2026-11-13
+eastpower-genset	genset_oem	https://www.eastpowergenset.com/	mot-hang	0	0	0	43	0	51	MTU 24	
+elitech-power	genset_oem	https://elitechpower.com/	tran150-co-the	72	1	0	270	0	485	Deutz 67; Weichai 64; SDEC 53; Kofo 46	2026-10-28
+endress-stromerzeuger	genset_oem	https://www.endress-generator.com/	tran150-co-the	52	24	0	12	9	14	Yanmar 3	2026-11-13
+ettes-power	genset_oem	https://www.ettesgenerator.com/	tran150-co-the	49	0	0	250	0	403	Cummins 170; Perkins 76; MAN 57; Deutz 41	2026-11-13
+fengmao-weifang	genset_oem	https://www.enginedieselgenerator.com/	mot-hang	4	0	0	43	34	54	Cummins 55	2026-11-13
+generac	genset_oem	https://www.generac.com/	tran60-chromium	11	0	0	0	0	0		2026-11-09
+genlitec	genset_oem	https://www.genlitecpower.com	tran150-co-the	69	24	0	57	27	17	Perkins 47; Cummins 11; SDEC 9; Doosan 8	2026-11-13
+haut-power	genset_oem	https://www.haut-power.com/	tran150-co-the	77	0	0	1	0	0	SDEC 1	2026-11-13
+honto-power	genset_oem	https://honto-power.com/	mot-hang	2	0	0	43	0	37	Perkins 44	2026-11-13
+isuzu-motors	engine_maker	https://www.isuzu.co.jp/world/product/industrial/	tran60-chromium	0	0	0	10	0	0	Isuzu 10	
+jcb-power	genset_oem	https://www.jcb.com/	tran60-chromium	0	0	0	5	0	5	Kohler 1; Cummins 1; Scania 1	
+jiuan-power	genset_oem	https://www.jiuangenerator.com/	tran150-co-the	57	0	0	40	0	48	Cummins 19; Perkins 17; Weichai 14; SDEC 7	2026-11-13
+keypower	genset_oem	https://www.keypower.com/	tran150-chac,mot-hang,pdf-anh	100	0	59	99	0	71	Yuchai 100	2026-10-28
+koten-power	genset_oem	https://www.kotenpower.com/	tran150-co-the,pdf-anh	77	20	75	304	28	430	Cummins 68; Baudouin 41; Weichai 36; YTO 16	2026-11-24
+liyu-power	genset_oem	https://www.liyupower.cn/	pdf-anh	4	0	1	0	0	0		2026-11-13
+longhong-foshan	genset_oem	https://www.gdfsfdj.com/	mot-hang	0	0	0	15	0	15	Weichai 15	
+mpmc-powertech	genset_oem	https://www.mpmc-china.com/	tran150-co-the	44	0	0	30	0	33	Scania 22; Perkins 4; Cummins 1	2026-11-13
+mtu-rolls-royce	genset_oem	https://www.mtu-solutions.com/	tran60-chromium	1	0	0	0	0	0		2026-11-09
+pingchang-yangzhou	genset_oem	http://pcjx8.com/	tran150-co-the	69	0	0	197	31	130	Yuchai 123; Cummins 106; Volvo Penta 31	2026-11-13
+powerpack	genset_oem	https://www.powerpackgenerator.com/	tran150-chac	126	0	0	124	0	126	Baudouin 34; Perkins 34; FPT 17; Doosan 15	2026-11-21
+powerzoo	genset_oem	https://www.powerzoos.com/	tran150-co-the	78	0	0	77	0	87	Cummins 43; Yanmar 29; FAWDE 19; Isuzu 10	2026-11-13
+pramac	genset_oem	https://www.pramac.com/	tran60-chromium	0	0	0	7	0	6	Volvo Penta 4; Perkins 2; MTU 1	
+ronsun-power	genset_oem	https://www.ronsunpower.com/	tran150-co-the	59	0	0	5	0	5		2026-10-28
+stone-power	genset_oem	https://www.silentgeneratorset.com/	mot-hang	29	0	0	126	51	117	Cummins 156; Mitsubishi 11	2026-10-29
+suneco-linyi	genset_oem	https://www.generators365.com/	mot-hang	4	0	0	123	137	140	Cummins 113	2026-11-13
+sunkings	genset_oem	https://www.dieselpowergeneratorset.com/	mot-hang	17	0	0	34	3	39	Cummins 39; MTU 1	2026-11-13
+sunny-weifang	genset_oem	https://www.wfsunnymachinery.com/	mot-hang	3	0	0	46	15	48	Weichai 16	2026-11-13
+sutong-fujian	genset_oem	http://www.sutongpower.com/	mot-hang	1	0	0	22	0	22	Perkins 22	2026-11-13
+teksan	genset_oem	https://www.teksan.com/	tran150-co-the,pdf-anh	73	0	3	13	0	13	Baudouin 4; Hyundai 4; Perkins 3	2026-11-13
+volvo-penta	engine_maker	https://www.volvopenta.com/	tran60-chromium	13	17	0	0	0	0		2026-11-11
+yihua-fujian	genset_oem	https://www.yihua-genset.com/	pdf-anh	5	0	1	2	15	2	Cummins 2	2026-11-13
+yongcai-elecmama	distributor	https://www.elecmama.com/	tran150-co-the	60	0	0	92	41	45	Yangdong 37; Quanchai 32; Cummins 20; FAWDE 5	2026-11-24
+younes-bros	distributor	https://younesbros.com/	tran150-co-the	58	0	0	1	0	1	Cummins 1	2026-11-13
+zhengchi-power	genset_oem	https://www.zcdl.com.cn/	tran150-co-the	62	0	0	490	0	471	SDEC 87; Weichai 83; Yuchai 73; Cummins 72	2026-11-13
+zichai	engine_maker	https://www.zichai.net/	pdf-anh	12	0	1	65	0	0	Zichai 80	2026-11-13
