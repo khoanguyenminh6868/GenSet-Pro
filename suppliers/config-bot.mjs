@@ -7024,10 +7024,10 @@ export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], alt
   };
   const maker = s && s.role !== "distributor", gm = maker ? gensetMakerOf(s) : null, unsure = maker && !gm && !!supplierFamily(s, true);
   const who = s?.names?.en || s?.id || "NCC";
-  const out = { off: false, why: [] }, cut = (q) => (q.length > 140 ? `${q.slice(0, 140)}…` : q);
+  const out = { off: false, why: [] }, cut = (q) => { q = String(q || ""); return q.length > 140 ? `${q.slice(0, 140)}…` : q; };
   if (sync) {
     const v = syncCheck(sync, fam, maker && !unsure ? [{ name: who, fam: gm }] : []);
-    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT "${cut(sync.quote)}": ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
+    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT${sync.quote ? ` "${cut(sync.quote)}"` : ""}: ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
     else if (unsure) out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
     else if (v.status === "unclear") out.why.push(`đồng bộ thương hiệu cần xác nhận: ${v.note.replace(/^Code ghi: /, "")}`);
   }

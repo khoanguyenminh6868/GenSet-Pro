@@ -9,8 +9,12 @@ const C = globalThis.GenbidCatalog;
 const table = (n, title, rows) => ({ n, title, header: ["| Model | Prime kVA | Prime kW | Engine | Alternator |"], rows });
 const engines = ["NTA855-G2A", "NTAA855-G7", "KTA19-G3", "6ZTAA13-G3", "QSZ13-G3", "2206C-E13TAG3", "TAD1352GE", "YC6K520-D30", "YC6MJ500L-D21", "WP13D405E200", "QSX15-G8", "KTA19-G4"];
 // Twelve assemblers in China with rows full of figures and a controller with its datasheet: they fill the 30 rows.
-const assemblers = () => Array.from({ length: 12 }, (_, i) => ({ id: `f${i}`, country: "CN", confidence: "high", role: "genset_oem", controllers: [{ brand: "Deep Sea", model: "DSE7320", text: "DSE7320", line: "DSE7320", src: [3001] }],
-  specTables: [table(101, "Cummins gensets 50Hz", engines.map((e, j) => `| F-${i}-${j} | 420 | 336 | ${e} | HCI444F |`))] }));
+// `title` "Cummins gensets 50Hz": the catalog reads Cummins for every engine, so under Đồng bộ thương hiệu each row is
+// an assembler's set with a known engine make, which syncRowVerdict marks not met (goi-y-oem-dong-bo 12/12/2026: ranked
+// last). A title with no make ("Gensets 50Hz") leaves the makes unknown ("cần xác nhận", not ranked last): the tests of
+// the places held and of `keep` use it, as their rows stood before that rule.
+const assemblers = (title = "Cummins gensets 50Hz") => Array.from({ length: 12 }, (_, i) => ({ id: `f${i}`, country: "CN", confidence: "high", role: "genset_oem", controllers: [{ brand: "Deep Sea", model: "DSE7320", text: "DSE7320", line: "DSE7320", src: [3001] }],
+  specTables: [table(101, title, engines.map((e, j) => `| F-${i}-${j} | 420 | 336 | ${e} | HCI444F |`))] }));
 const D440 = "400/230  50  352 440 635                                       320       400";
 const rehlko = () => ({ id: "rehlko", country: "US", confidence: "medium", role: "genset_oem", names: { en: "Rehlko", brands: ["Rehlko", "Kohler"] }, status: "verified",
   controllers: [{ brand: "Kohler", model: "APM403", text: "APM403", line: "Controller APM403", src: [2003] }],
@@ -44,7 +48,16 @@ test("đồng bộ asked: a genset maker's power row (fromLine) keeps a place am
   const r = withSync.find((x) => x.u.supplierId === "rehlko");
   assert.ok(r && r.u.fromLine && r.e.model === "P158LE");
   assert.ok(r.why.some((w) => /chính hãng Kohler/.test(w)));
-  assert.ok(!withSync.some((x) => ["cgm-italia", "x-cummins"].includes(x.u.supplierId)));
+  // Not genset makers (no place held): an assembler whose name is no make (cgm-italia), a Chinese company carrying a
+  // foreign make in its name (x-cummins). Their engine make is unknown / the record does not settle whose set it is, so
+  // they are "cần xác nhận" and stand above the assemblers' rows that cannot meet the clause (goi-y-oem-dong-bo).
+  for (const id of ["cgm-italia", "x-cummins"]) {
+    const x = withSync.find((y) => y.u.supplierId === id);
+    assert.ok(x && !x.maker && !x.syncOff && x.why.some((w) => /cần xác nhận/.test(w)), id);
+  }
+  const off = withSync.filter((x) => x.syncOff);
+  assert.ok(off.length && off.every((x) => /^f\d+$/.test(x.u.supplierId) && x.why.some((w) => /trái câu đồng bộ thương hiệu.*xưởng lắp ráp/.test(w))));
+  assert.ok(withSync.findIndex((x) => x.syncOff) > withSync.findLastIndex((x) => !x.syncOff), "dòng trái câu xếp sau mọi dòng khác");
   // No đồng bộ: nothing changes, the same rows in the same order.
   assert.deepEqual(ids({ sync: null }), ids({}));
 });
@@ -81,7 +94,7 @@ test("check: a configuration from a fromLine row keeps its engine and supplier v
 });
 
 test("đồng bộ asked: a row of a configuration the last run chose is not pushed out by the places held", () => {
-  const list = [...assemblers(), rehlko(), ...others()], cat = C.build(list), key = (r) => `${r.u.supplierId} ${r.e.model} ${r.u.other}`;
+  const list = [...assemblers("Gensets 50Hz"), rehlko(), ...others()], cat = C.build(list), key = (r) => `${r.u.supplierId} ${r.e.model} ${r.u.other}`;
   const plain = candidates(cat, cap, hints, { suppliers: list }).top, held = candidates(cat, cap, hints, { makeCap: 0, suppliers: list, sync }).top;
   const pushed = plain.filter((r) => !held.some((x) => key(x) === key(r)));
   assert.ok(pushed.length > 0);
@@ -109,7 +122,7 @@ test("an abbreviation that clashes is no make: Saudi Diesel Equipment Co (SDEC) 
   // Foreign makes of foreign suppliers stay.
   assert.equal(gensetMakerOf(rehlko()), "Kohler");
   // It gets no reserved place under Đồng bộ thương hiệu.
-  const list = [...assemblers(), { ...saudi, confidence: "medium", specTables: [table(101, "Gensets 50Hz", ["| S-1 | 410 | 328 | S6A3-PTAR | |"])] }];
+  const list = [...assemblers("Gensets 50Hz"), { ...saudi, confidence: "medium", specTables: [table(101, "Gensets 50Hz", ["| S-1 | 410 | 328 | S6A3-PTAR | |"])] }];
   const ids = candidates(C.build(list), cap, hints, { makeCap: 0, suppliers: list, sync }).top.map((r) => r.u.supplierId);
   assert.ok(!ids.includes("saudi-diesel"));
 });
