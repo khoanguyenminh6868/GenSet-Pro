@@ -243,8 +243,9 @@ test("brandSyncOf: clauses that ask the engine stay as they were (measure of 1.5
   const cases = [
     // thật: IB2200018828 — verbs between the parts and "cùng"
     ["Tính đồng bộ: Động cơ, đầu phát, bảng điều khiển được thiết kế, sản xuất, lắp ráp và kiểm tra bởi cùng một nhà sản xuất duy nhất để đảm bảo tính đồng bộ", ["engine", "alternator", "controller"]],
-    // thật: IB2300194512 — "Xuất xứ" of the cell before is no requirement on the engine
-    ["2 Xuất xứ Tính đồng bộ: Động cơ, đầu phát điện, bộ phận điều khiển, lọc phải được thiết kế và sản xuất bởi cùng một hãng sản xuất duy nhất", ["engine", "alternator"]],
+    // thật: IB2300194512 — "Xuất xứ" of the cell before is no requirement on the engine; "bộ phận điều khiển" is the
+    // controller (soát #1529 N4: main read 2/2 without it)
+    ["2 Xuất xứ Tính đồng bộ: Động cơ, đầu phát điện, bộ phận điều khiển, lọc phải được thiết kế và sản xuất bởi cùng một hãng sản xuất duy nhất", ["engine", "alternator", "controller"]],
     // thật: IB2400491226 — ", điều khiển" after a comma is the controller
     ["Tổ máy phát điện chạy dầu Diesel bao gồm: Động cơ, đầu phát, điều khiển, vỏ chống ồn sản xuất đồng bộ từ nhà sản xuất", ["engine", "alternator", "controller"]],
     // thật: IB2500462306 — "Cùng thương hiệu với đầu phát" on the engine's row

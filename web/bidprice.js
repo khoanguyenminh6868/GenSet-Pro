@@ -196,7 +196,9 @@
   // → { need, parts: ["engine", "alternator", "controller"], quote (one line of the text, word for word) } or null.
   // Not: "hòa đồng bộ", an ATS "đấu nối đồng bộ", "đồng bộ theo tiêu chuẩn của nhà sản xuất" (no maker named), a
   // battery charger or a tank "cùng thương hiệu với máy phát", "đồng bộ, mới 100%".
-  const SYNC_PARTS = [["engine", /động\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator|(?<!(tổ|điều\s*khiển)\s*)máy\s*phát(\s*điện)?(?=\s*(và|,|\/)\s*động\s*cơ)|(?<=động\s*cơ\s*(và|,|\/)\s*)máy\s*phát(\s*điện)?/i], ["controller", /(bộ|bảng|hệ\s*thống|tủ|màn\s*hình|bộ\s*phận\s*giám\s*sát,?)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
+  // "Đông cơ" (OCR that lost the dot, IB2400155713 "Đông cơ và đầu phát cùng 1 thương hiệu sản xuất") is the engine; "bộ phận
+  // điều khiển" (IB2300230061 "Động cơ, đầu phát điện, bộ phận điều khiển, … bởi cùng một hãng duy nhất") the controller.
+  const SYNC_PARTS = [["engine", /đ[ộô]ng\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator|(?<!(tổ|điều\s*khiển)\s*)máy\s*phát(\s*điện)?(?=\s*(và|,|\/)\s*động\s*cơ)|(?<=động\s*cơ\s*(và|,|\/)\s*)máy\s*phát(\s*điện)?/i], ["controller", /(bộ\s*phận\s*giám\s*sát,?|bộ\s*phận|bộ|bảng|hệ\s*thống|tủ|màn\s*hình)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
   const SYNC_N = /đồng\s*bộ\s*(0?[123]|hai|ba)\s*(trong|\/|trên)\s*(0?3|ba)\b/i;
   // "cùng 01 thương hiệu", "cùng 1 thương hiệu" (IB2400496799, IB2400155713) are "cùng một"; "Động cơ, đầu phát và bộ điều
   // khiển do hãng sản xuất tổ máy sản xuất đồng bộ" (IB2600395994) names the genset's maker without "cùng"; "cùng 01 (một)
@@ -206,14 +208,17 @@
   // điều khiển, …)" (Khoa 13/12/2026). "Máy phát điện" right beside "động cơ" ("Máy phát điện và động cơ được sản xuất
   // đồng bộ cùng một hãng") is the alternator (Khoa 13/12/2026), never inside "tổ máy phát điện" nor "Module điều khiển máy
   // phát và động cơ diesel" (IB2300080302: the controller of the set).
-  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|thương\s*hiệu|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo|thiết\s*kế)/i;
+  // "Động cơ và đầu phát: Đồng bộ một thương hiệu" (IB2300343943), "Đầu phát và động cơ: Đồng bộ nhà sản xuất" (IB2300083611),
+  // "Cùng được sản xuất bởi nhà sản xuất tổ máy phát điện" (IB2200063776, one row a part) say the same (soát #1529 N4).
+  const SYNC_SAME = /cùng\s*((một|01|1)\s*(\(\s*một\s*\)\s*)?)?(với\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)|cùng\s*được\s*(sản\s*xuất|chế\s*tạo)\s*bởi\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất)|(từ|bởi|do)\s*(cùng\s*)?(một|01|1)\s*(hãng|nhà\s*sản\s*xuất)|đồng\s*bộ\s*(chính\s*hãng|((một|01|1)\s*)?thương\s*hiệu|nhà\s*sản\s*xuất|(từ|bởi)\s*(chính\s*)?(hãng|nhà\s*sản\s*xuất))|(do|bởi|được)\s*(chính\s*)?(hãng|nhà)\s*sản\s*xuất\s*(tổ\s*máy|máy\s*phát(\s*điện)?)\s*(sản\s*xuất|chế\s*tạo|thiết\s*kế)/i;
   // "trong đó 2 trong 3 bộ phận ... cùng một hãng", "2 trong 3 bộ phần chính ... cùng thương hiệu": the count without "đồng bộ" before it.
   const SYNC_COUNT = /(^|[^\d])(0?2|hai)\s*(trong|\/|trên)\s*(0?3|ba)\s*(bộ\s*ph|thành\s*ph|\()/i;
   const SYNC_NOT = /chịu\s*trách\s*nhiệm|h[oò][àa]\s*đồng\s*bộ|\bATS\b|đấu\s*nối|vật\s*liệu|bộ\s*sạc|sạc\s*ắc|bồn|téc|phụ\s*tùng|hiện\s*hữu/i;
   // The ATS as one more item of the list of parts ("động cơ, đầu phát, bảng điều khiển và tủ ATS cùng một hãng", "…, vỏ
   // chống ồn, ATS do cùng một nhà sản xuất": IB2200021336, IB2300046166, IB2400043707) does not stop the clause: the parts
   // before it are still asked. An ATS anywhere else (its own clause, "Bộ ATS … đấu nối đồng bộ") still does.
-  const SYNC_ATS_ITEM = /(,|\bvà)\s*((tủ|bộ)\s*)?ATS\b(?=\s*(,|và|do|cùng|được|đồng|$))/gi;
+  // So is "…, khung vỏ máy, bộ chuyển nguồn tự động (ATS) được sản xuất đồng bộ cùng nhà sản xuất máy phát điện" (IB2500372309).
+  const SYNC_ATS_ITEM = /(,|\bvà)\s*((tủ|bộ)\s*)?(chuyển\s*(đổi\s*)?nguồn(\s*tự\s*động)?\s*)?\(?ATS\b\)?(?=\s*(,|và|do|cùng|được|đồng|$))/gi;
   // A choice between configurations ("đáp ứng một trong bốn tổ hợp: cùng thương hiệu với tổ máy; động cơ G7 + …",
   // IB2500287209) or "cùng một hãng … hoặc là cấu hình được nhà sản xuất tổ máy xác nhận" (IB2600511196): the same make is
   // one of the ways, not a requirement.
@@ -236,7 +241,9 @@
   // merged into one requirement (Khoa 12/12/2026) when they ask the part be of the GENSET's maker (SYNC_GENSET after the
   // trigger) and belong to one genset (SYNC_UNIT: the heading a line starts with).
   const SYNC_GENSET = /tổ\s*máy|máy\s*phát(\s*điện)?|nhà\s*sản\s*xuất\s*(tổ|máy)/i, SYNC_SCORE = /\d+\s*điểm/i;
-  const SYNC_UNIT = /^\s*(?:[-+•*]\s*)?(?:\d+(?:\.\d+)*\.?\s+)?((?:phần|hạng\s*mục|lô)\s*[\p{L}\p{N}.]+|(?:máy\s*phát\s*điện|máy|tổ\s*máy|tổ|mpđ)(?!\p{L})[^:|]{0,40}?\d[\d.,]*\s*k?va)/iu;
+  // A heading numbered "I." / "II." / "A." ("I. Máy 15 kVA", soát #1529 N2) starts a genset too; the key drops the spaces
+  // ("Máy 15kVA" and "Máy 15 kVA" are one).
+  const SYNC_UNIT = /^\s*(?:[-+•*]\s*)?(?:\d+(?:\.\d+)*\.?\s+|[IVX]+[.)]\s*|[A-Za-z][.)]\s+)?((?:phần|hạng\s*mục|lô)\s*[\p{L}\p{N}.]+|(?:máy\s*phát\s*điện|máy|tổ\s*máy|tổ|mpđ)(?!\p{L})[^:|]{0,40}?\d[\d.,]*\s*k?va)/iu;
   const NUM = { hai: 2, ba: 3 };
   // Only the parts the clause of "cùng một nhãn hiệu / hãng…" itself lists (Khoa, 2026-11-18: "nếu yêu cầu không ghi
   // đòi động cơ thì không đòi"; IB2600612866 "đồng bộ động cơ thương hiệu G7, đầu phát và vỏ chống ồn đồng bộ cùng một
@@ -275,7 +282,7 @@
     // The genset / item each line belongs to: the last heading "Máy 15 kVA", "Tổ máy 650kVA", "Phần A", "Hạng mục 2" that
     // starts a line (rows of a past lot's summary start with it; a power in a value does not count).
     const unitOf = [], singles = [];
-    for (let k = 0, u = ""; k < lines.length; k++) { const m = lines[k].match(SYNC_UNIT); if (m) u = m[1].toLowerCase().replace(/\s+/g, " "); unitOf.push(u); }
+    for (let k = 0, u = ""; k < lines.length; k++) { const m = lines[k].match(SYNC_UNIT); if (m) u = m[1].toLowerCase().replace(/\s+/g, ""); unitOf.push(u); }
     for (let i = 0; i < lines.length; i++) {
       // The lines the clause may run over: the line before and three after (two-column tables of the HSMT), but not past
       // the start of another row "Nhãn: giá trị" (SYNC_ROW), and not back into the row before when this line starts a row.

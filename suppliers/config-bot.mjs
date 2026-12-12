@@ -3851,7 +3851,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // What of the HSMT text may be missing (hsmtGaps): a section of input.md and, after the run, the result's notes.
   const gaps = hsmtGaps({ hsmt, parts, notice, text });
   // cap: the size of this run, for check to hold an internet configuration to the power band (Khoa 18/11/2026, điều 2).
-  fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin, ...(cap ? { cap } : {}), ...(auto && GROUP_ORIGIN.has(origin) ? { basis: brand ? "brand" : "origin" } : {}), ...(multi ? { sized: true } : {}), ...(gaps.length ? { hsmtGaps: gaps.map((g) => g.why) } : {}), ...(std ? { std: true } : {}), ...(stdNote ? { stdNote } : {}), ...(ctlRun?.std ? { ctlStd: true } : {}), ...(ctlRun?.note ? { ctlNote: ctlRun.note } : {}) }), "utf8");
+  fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin, ...(cap ? { cap } : {}), ...(auto && GROUP_ORIGIN.has(origin) ? { basis: brand ? "brand" : "origin" } : {}), ...(multi ? { sized: true, sizing } : {}), ...(gaps.length ? { hsmtGaps: gaps.map((g) => g.why) } : {}), ...(std ? { std: true } : {}), ...(stdNote ? { stdNote } : {}), ...(ctlRun?.std ? { ctlStd: true } : {}), ...(ctlRun?.note ? { ctlNote: ctlRun.note } : {}) }), "utf8");
   // The analysis' technical lines, for check to list the ones no requirement covers (uncoveredSpecs).
   fs.writeFileSync(path.join(dir, "specs.json"), JSON.stringify((a?.technicalSpecs || []).map(({ item, requirement }) => ({ item, requirement }))), "utf8");
   // The requirements read last time, when the HSMT and Yêu cầu khác are the same (Khoa, 2026-11-02): Gợi ý lại only
@@ -4168,7 +4168,7 @@ const TRAIT_CTL_ITEM = (term) => `Bộ điều khiển ${term} (HSMT nêu đích
 const isTraitCtlItem = (x) => !!x?.trait || /\(HSMT nêu đích danh\)\s*$/.test(String(x?.item || "").normalize("NFC"));
 // ctlStd: Map khoá BĐK (CAT.keyOf) → fields của doc bản chuẩn BĐK (việc C, ctl-req.mjs). null (mặc định) = không chấm theo bản
 // chuẩn, y như trước. Nguồn bản chuẩn cho lượt bot là bước sau (đặc tả ctl-hsmt-de-xuat mục 3.2.3); hiện chỉ test / đo truyền.
-export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sourcesDir, cap = null, oneSource = null, stdOther = null, ctlStd = null, composed = undefined, altFill = undefined }) {
+export function check(result, { hsmtText, suppliers, readWeb, origin, basis, sized = false, sizing = null, sourcesDir, cap = null, oneSource = null, stdOther = null, ctlStd = null, composed = undefined, altFill = undefined }) {
   suppliers = usableSuppliers(suppliers);
   const problems = [], H = norm(hsmtText);
   // Cấu hình ghép của lượt (composed.json, checkDir): bộ phận và NCC đặt lại theo code; agent không tự tạo cấu hình ghép.
@@ -4372,7 +4372,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   let twinGroup;
   const inTwinGroup = (id) => {
     if (!origin) return true;
-    if (twinGroup === undefined) { const po = partsOnlyOf(origin, hsmtText); twinGroup = groupSuppliers(suppliers, gensetOriginOf(origin, hsmtText), !!sync, po, basis === "brand" && !po) || null; }
+    if (twinGroup === undefined) { const po = partsOnlyOf(origin, hsmtText, sizing); twinGroup = groupSuppliers(suppliers, gensetOriginOf(origin, hsmtText, sizing), !!sync, po, basis === "brand" && !po) || null; }
     return !twinGroup || twinGroup.has(id);
   };
   const engineRows = (c) => {
@@ -4476,8 +4476,11 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   const hsmtCompr = comprOf(technicalPart(hsmtText || ""));
   result.requirements = (result.requirements || []).filter((r) => !isSyncItem(r.item));
   if (sync) {
-    result.requirements.unshift({ item: SYNC_ITEM, requirement: syncText(sync), quote: sync.quote, part: "genset", level: "core", byCode: true, sync: { need: sync.need, parts: sync.parts } });
-    result.brandSync = { need: sync.need, parts: sync.parts, quote: sync.quote, text: sync.text };
+    // A requirement merged from rows of one part each (brandSyncOf `rows`, soát #1529 N3): every row is shown, not the first
+    // only; `quote` stays one line of the HSMT word for word (inHsmt), the other rows go to `quotes`.
+    const more = (sync.rows || []).filter((r) => r !== sync.quote);
+    result.requirements.unshift({ item: SYNC_ITEM, requirement: syncText(sync), quote: sync.quote, ...(more.length ? { quotes: more } : {}), part: "genset", level: "core", byCode: true, sync: { need: sync.need, parts: sync.parts } });
+    result.brandSync = { need: sync.need, parts: sync.parts, quote: sync.quote, text: sync.text, ...(sync.rows?.length ? { rows: sync.rows } : {}) };
   } else delete result.brandSync;
   // Đặc thù hãng động cơ (Khoa 18/11/2026, engine-traits.mjs), read by code from the HSMT's technical part as hintsOf does:
   // (1) a term of one engine make in the engine requirements → only engines of that make (below, before the cut to
@@ -4614,7 +4617,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     // No G7 / G20 asked: the suppliers based in China, in the same way (Khoa, 2026-11-10), unless the HSMT wants
     // parts of the genset maker's own brand.
     // G7 / G20 asked of the parts only: the suppliers based in China too (partsOnlyOf).
-    const partsOnly = partsOnlyOf(origin, hsmtText), brand = basis === "brand" && !partsOnly, gsOrigin = gensetOriginOf(origin, hsmtText), grp = groupSuppliers(suppliers, gsOrigin, !!sync, partsOnly, brand);
+    const partsOnly = partsOnlyOf(origin, hsmtText, sizing), brand = basis === "brand" && !partsOnly, gsOrigin = gensetOriginOf(origin, hsmtText, sizing), grp = groupSuppliers(suppliers, gsOrigin, !!sync, partsOnly, brand);
     if (partsOnly) result.originScope = "parts"; else delete result.originScope;
     if (gsOrigin !== origin) result.originGenset = gsOrigin; else delete result.originGenset;
     // Thương hiệu / xuất xứ G7 (Khoa, 2026-11-11): only when the origin was read from the HSMT (meta.json basis); a group
@@ -5146,7 +5149,7 @@ export function checkDir(dir, suppliers, added = [], origin) {
   const cp = path.join(dir, "composed.json"), composed = fs.existsSync(cp) ? JSON.parse(fs.readFileSync(cp, "utf8")) : null;
   // PR 3d: đầu phát ghép của lượt (prep ghi alt-fill.json khi cờ GENBID_COMPOSED bật và có ứng viên); không tệp = như PR 3c.
   const afp = path.join(dir, "alt-fill.json"), altFill = fs.existsSync(afp) ? JSON.parse(fs.readFileSync(afp, "utf8")) : undefined;
-  const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, composed, ...(ctlStd ? { ctlStd } : {}), ...(altFill ? { altFill } : {}) });
+  const out = check(result, { hsmtText, suppliers, readWeb, origin, basis: meta.basis, sized: !!meta.sized, sizing: meta.sizing || null, cap: meta.cap || null, composed, ...(ctlStd ? { ctlStd } : {}), ...(altFill ? { altFill } : {}) });
   out.ctlStd = ctlStd;
   rankConfigs(out.result);
   noteDropped(given, out.result, out.problems);
@@ -7019,7 +7022,9 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
   const count = (f) => parts.filter((p) => fam[p] === f).length;
   const best = Math.max(0, ...known.map((p) => count(fam[p])));
   const top = known.map((p) => fam[p]).find((f) => count(f) === best);
-  const out = { item: SYNC_ITEM, requirement: syncText(sync), hsmtQuote: sync.quote, offered, part: "genset", level: "core", byCode: true };
+  // The rows of a merged requirement (brandSyncOf `rows`) all, joined " ‖ " as in `sync.text` (soát #1529 N3; a byCode check:
+  // its quote is not looked up in the HSMT as one piece).
+  const out = { item: SYNC_ITEM, requirement: syncText(sync), hsmtQuote: sync.rows?.length > 1 ? sync.rows.join(" ‖ ") : sync.quote, offered, part: "genset", level: "core", byCode: true };
   // makers: [{ name, fam }] the genset may be of (fam null: an assembler, whose own parts can only be the unknown ones).
   const byMaker = makers.map((m) => ({ ...m, n: m.fam ? count(m.fam) : 0 })).sort((a, b) => b.n - a.n)[0];
   if (byMaker && byMaker.fam && byMaker.n >= need) return { ...out, status: "met", note: `Code ghi: tổ máy ${byMaker.fam}, ${byMaker.n}/${parts.length} bộ phận cùng hãng ${byMaker.fam}.` };
@@ -8569,7 +8574,7 @@ ${r.stderr || ""}`, "utf8");
         // What Tìm NCC added to the last result of this size comes back (Khoa, 2026-11-12), with no agent.
         try {
           const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
-          const kept = keepFound(result, prevResult, { suppliers: all, origin: info.origin, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), basis: meta.basis, sized: !!meta.sized, cap: meta.cap || null, readWeb: savedReader(), ctlStd,
+          const kept = keepFound(result, prevResult, { suppliers: all, origin: info.origin, hsmtText: fs.readFileSync(path.join(dir, "hsmt.txt"), "utf8"), basis: meta.basis, sized: !!meta.sized, sizing: meta.sizing || null, cap: meta.cap || null, readWeb: savedReader(), ctlStd,
             // R273: băm của lượt này luôn truyền (kể cả khi có yêu cầu unverified): so với reqHash lần trước là so ĐÚNG chữ HSMT + Yêu cầu khác,
             // không rơi về so tập mã yêu cầu (cùng tập mã mà HSMT đổi vẫn bị coi là cùng lần đọc). Lần trước không có băm thì so tập mã như cũ.
             reqHash: info.reqHash });
@@ -8936,7 +8941,7 @@ export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing
     if (ctlMd) fs.writeFileSync(path.join(dir, "controllers.md"), ctlMd, "utf8");
     fs.writeFileSync(path.join(dir, "suppliers.json"), JSON.stringify(suppliers), "utf8");
     SC.writeRunFile(dir, ctlStd);
-    fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin: result.origin || "all", ...(result.originBasis ? { basis: result.originBasis } : {}) }), "utf8");
+    fs.writeFileSync(path.join(dir, "meta.json"), JSON.stringify({ origin: result.origin || "all", ...(result.originBasis ? { basis: result.originBasis } : {}), ...(sizing ? { sizing } : {}) }), "utf8");
     fs.writeFileSync(path.join(dir, "result.json"), JSON.stringify({ requirements: result.requirements, configs: mine.map(({ checks, ...c }) => ({ ...c, checks: [] })) }, null, 1), "utf8");
     fs.writeFileSync(path.join(dir, "prompt.md"), fs.readFileSync(path.join(ROOT, "check-prompt.md"), "utf8").replace("<check>", `node "${SCRIPT}" check --dir .`) + formulasMd(), "utf8");
     const r = await runClaude(dir, agentInput(dir, "điền checks cho các cấu hình trong result.json, chỉ sửa result.json"), "config");
@@ -8946,7 +8951,7 @@ export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing
     // A run stopped half-way: its checks are not taken (the configurations stay "chưa đối chiếu").
     if (RG.stoppedNote(g.end, r.error?.message || "")) return { checked: 0, problems: 0, readNotes: g.notes };
     const got = JSON.parse(fs.readFileSync(path.join(dir, "result.json"), "utf8"));
-    return { ...mergeChecked(result, got, { hsmtText: text, suppliers, origin: result.origin, ctlStd }), readNotes: g.notes };
+    return { ...mergeChecked(result, got, { hsmtText: text, suppliers, origin: result.origin, ctlStd, sizing }), readNotes: g.notes };
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
 // `byCode` marks a requirement / check the CODE wrote (its source is the code's rule, not a quote), so check() does
@@ -8957,7 +8962,7 @@ export function stripAgentCodeFlags(list) {
 }
 // The agent's checks (and controller) for the configurations of `got`, verified by check() and put back by rank.
 // Only checks and the controller are taken: the engine, alternator, genset and suppliers stay as the code made them.
-export function mergeChecked(result, got, { hsmtText, suppliers, origin, ctlStd = null }) {
+export function mergeChecked(result, got, { hsmtText, suppliers, origin, ctlStd = null, sizing = null }) {
   const byRank = new Map((result.configs || []).map((c) => [c.rank, c]));
   const sub = { requirements: JSON.parse(JSON.stringify(result.requirements || [])), configs: [] };
   for (const g of got.configs || []) {
@@ -8966,7 +8971,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin, ctlStd 
     sub.configs.push({ ...JSON.parse(JSON.stringify(c)), checks: stripAgentCodeFlags(g.checks),...(g.controller?.model ? { controller: g.controller } : {}) });
   }
   if (!sub.configs.length) return { checked: 0, problems: 0 };
-  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis, stdOther: result.stdOther || null, ...(ctlStd ? { ctlStd } : {}) });
+  const { result: done, problems } = check(sub, { hsmtText, suppliers, readWeb: () => null, origin: origin || "all", basis: result.originBasis, sizing, stdOther: result.stdOther || null, ...(ctlStd ? { ctlStd } : {}) });
   let checked = 0;
   for (const c of done.configs) {
     const old = byRank.get(c.rank);
@@ -8988,7 +8993,7 @@ export function mergeChecked(result, got, { hsmtText, suppliers, origin, ctlStd 
 // marked keptFind and is outside the 2-per-make limit of rankConfigs. When the requirements differ from the last run's,
 // the kept configuration says its checks are of the last reading of the HSMT; none is made "met" for it. A second run
 // adds nothing twice. Returns { configs, suppliers, dropped } and changes `result` only when something comes back.
-export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText = "", readWeb = () => null, basis, sized = false, cap = null, reqHash = "", ctlStd = null } = {}) {
+export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText = "", readWeb = () => null, basis, sized = false, sizing = null, cap = null, reqHash = "", ctlStd = null } = {}) {
   suppliers = usableSuppliers(suppliers);
   const out = { configs: 0, suppliers: 0, dropped: [] };
   const oldCfgs = (prevResult?.configs || []).filter((c) => c && c.engine?.model);
@@ -9079,7 +9084,7 @@ export function keepFound(result, prevResult, { suppliers = [], origin, hsmtText
     const all = [...keep, ...webKeep], web = new Set(webKeep.map((x) => x.rank));
     const sub = { requirements: JSON.parse(JSON.stringify(result.requirements || [])), configs: all };
     // ctlStd: bản chuẩn BĐK của CÙNG lượt (checkDir, việc C bước 2) để cấu hình giữ lại được chấm cùng thước; null = như main.
-    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, cap, stdOther: result.stdOther || null, ...(ctlStd ? { ctlStd } : {}) });
+    const { result: done } = check(sub, { hsmtText, suppliers, readWeb, origin, basis, sized, sizing, cap, stdOther: result.stdOther || null, ...(ctlStd ? { ctlStd } : {}) });
     for (const k of all) if (!done.configs.some((c) => c.rank === k.rank)) out.dropped.push(`cấu hình ${k.engine.model}: bị bỏ khi kiểm lại theo luật của lượt này`);
     for (const c of done.configs) {
       if (web.has(c.rank)) {
