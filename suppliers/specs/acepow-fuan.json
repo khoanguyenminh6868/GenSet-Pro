@@ -550,12 +550,7 @@
    "| Bore×Stroke(mm) | 108*130",
    "| Power Factor | 0.8",
    "| Protection Grade | IP23",
-   "| CONTROLLER CHOICE | DSE6120, DSE7320, DSE8610 and other deepsea models, Comap MRS10, MRS16, AMF20, AMF25",
-   "Engine model: F3L912",
-   "Engine model: AP292F",
-   "Engine: China brand AP186FA",
-   "Engine 2: Single-cylinder, vertical, 4 stroke, air-cooled, direct-injection",
-   "Engine model: F4L912TD"
+   "| CONTROLLER CHOICE | DSE6120, DSE7320, DSE8610 and other deepsea models, Comap MRS10, MRS16, AMF20, AMF25"
   ]
  },
  {
@@ -616,12 +611,7 @@
    "| Bore×Stroke(mm) | 100*120",
    "| Power Factor | 0.8",
    "| Protection Grade | IP23",
-   "| Voltage Regulation, Steady State | ≤± 1%",
-   "Engine model: F3L912",
-   "Engine model: AP292F",
-   "Engine: China brand AP186FA",
-   "Engine 2: Single-cylinder, vertical, 4 stroke, air-cooled, direct-injection",
-   "Engine model: F3L912d"
+   "| Voltage Regulation, Steady State | ≤± 1%"
   ]
  },
  {
@@ -644,12 +634,7 @@
    "| Engine Type | 2-cylinder ,4-Stroke, Air-cooled",
    "| Displacement [L] | 0.997",
    "| Rated Rotation Speed [rpm] | 3000 3600",
-   "| Rated Power [Kw] | 14.0 15.0",
-   "Engine model: F3L912",
-   "Engine: China brand AP186FA",
-   "Engine 2: Single-cylinder, vertical, 4 stroke, air-cooled, direct-injection",
-   "Engine model: F4L912TD",
-   "Engine model: F3L912d"
+   "| Rated Power [Kw] | 14.0 15.0"
   ]
  },
  {
@@ -755,13 +740,7 @@
    "| Bore/Stroke (mm) | 105*125",
    "| Speed (RPM) | 1500",
    "| Displacement (L) | 5.885",
-   "| Starting motor capactiy (V.kw) | 24V 3.7KW",
-   "Engine Model: YT3B2-D",
-   "Engine Model: LR4B5-D",
-   "Engine Model: LR4N5LP-D",
-   "Engine Model: YM6H4L-D",
-   "Engine Brand: China YTO YM6S4L-D",
-   "Engine Model: YM6S4L-D"
+   "| Starting motor capactiy (V.kw) | 24V 3.7KW"
   ]
  },
  {
@@ -2505,7 +2484,7 @@
   ]
  },
  {
-  "n": 191,
+  "n": 192,
   "url": "http://www.acepow.net/sale-13581621-water-cooled-ss-26kw-generator-powered-water-pump.html",
   "title": "Water Cooled SS 26KW Generator Powered Water Pump",
   "header": [
@@ -2528,7 +2507,7 @@
   ]
  },
  {
-  "n": 192,
+  "n": 193,
   "url": "http://www.acepow.net/sale-13598298-singel-phase-100kw-125-kva-silent-diesel-generators-for-home-use.html",
   "title": "Singel Phase 100KW 125 KVA Silent Diesel Generators For Home Use",
   "header": [
@@ -2570,7 +2549,7 @@
   ]
  },
  {
-  "n": 193,
+  "n": 194,
   "url": "http://www.acepow.net/sale-13594805-open-frame-20kva-15kw-super-quiet-diesel-generator.html",
   "title": "Open Frame 20KVA 15KW Super Quiet Diesel Generator",
   "header": [],
@@ -2585,7 +2564,7 @@
   ]
  },
  {
-  "n": 194,
+  "n": 195,
   "url": "http://www.acepow.net/quality-13504927-1500rpm-diesel-powered-generator.html",
   "title": "1500RPM Diesel Powered Generator",
   "header": [],
@@ -2606,7 +2585,7 @@
   ]
  },
  {
-  "n": 195,
+  "n": 196,
   "url": "http://www.acepow.net/quality-13576116-40hp-diesel-generator-container.html",
   "title": "40HP Diesel Generator Container",
   "header": [
@@ -2625,7 +2604,7 @@
   ]
  },
  {
-  "n": 196,
+  "n": 197,
   "url": "http://www.acepow.net/sale-13577539-ccs-6-cylinders-30kva-ship-diesel-generator-genset-generator-for-boats.html",
   "title": "CCS 6 Cylinders 30KVA Ship Diesel Generator , Genset Generator For Boats",
   "header": [
@@ -2644,7 +2623,7 @@
   ]
  },
  {
-  "n": 197,
+  "n": 198,
   "url": "http://www.acepow.net/sale-13581615-single-stage-6-inch-310kw-generator-powered-water-pump.html",
   "title": "Single Stage 6 Inch 310KW Generator Powered Water Pump",
   "header": [
@@ -2658,7 +2637,7 @@
   ]
  },
  {
-  "n": 198,
+  "n": 199,
   "url": "http://www.acepow.net/sale-13594432-100-percent-copper-250kva-200kw-stamford-type-alternator.html",
   "title": "100 Percent Copper 250KVA 200KW Stamford Type Alternator",
   "header": [
@@ -2692,7 +2671,7 @@
   ]
  },
  {
-  "n": 199,
+  "n": 200,
   "url": "http://www.acepow.net/sale-13505918-water-cooled-125kva-100kw-fawde-diesel-generator.html",
   "title": "Water Cooled 125KVA 100KW Fawde Diesel Generator",
   "header": [],
@@ -2716,7 +2695,7 @@
   ]
  },
  {
-  "n": 200,
+  "n": 201,
   "url": "http://www.acepow.net/quality-13520957-silent-diesel-generator.html",
   "title": "Silent Diesel Generator",
   "header": [
@@ -2740,7 +2719,7 @@
   ]
  },
  {
-  "n": 201,
+  "n": 202,
   "url": "http://www.acepow.net/sale-13504352-three-phase-vertical-50kva-40kw-canopy-diesel-generator.html",
   "title": "Three Phase Vertical 50KVA 40KW Canopy Diesel Generator",
   "header": [
@@ -2753,7 +2732,7 @@
   ]
  },
  {
-  "n": 202,
+  "n": 203,
   "url": "http://www.acepow.net/sale-13504222-30kva-25kw-1500-rpm-single-phase-silent-generator.html",
   "title": "30KVA 25KW 1500 RPM Single Phase Silent Generator",
   "header": [
@@ -2766,7 +2745,7 @@
   ]
  },
  {
-  "n": 203,
+  "n": 204,
   "url": "http://www.acepow.net/sale-13598293-waterproof-300kva-copper-400v-silent-backup-generator.html",
   "title": "Waterproof 300KVA Copper 400V Silent Backup Generator",
   "header": [
@@ -2811,7 +2790,7 @@
   ]
  },
  {
-  "n": 204,
+  "n": 205,
   "url": "http://www.acepow.net/sale-13452924-32a-1500rpm-4-stroke-standby-diesel-generator.html",
   "title": "32A 1500RPM 4 Stroke Standby Diesel Generator",
   "header": [],
@@ -2826,7 +2805,7 @@
   ]
  },
  {
-  "n": 205,
+  "n": 206,
   "url": "http://www.acepow.net/sale-13660608-25kva-20kw-3-cylinder-deutz-diesel-powered-generator.html",
   "title": "25KVA 20KW 3 Cylinder Deutz Diesel Powered Generator",
   "header": [],
@@ -2838,7 +2817,7 @@
   ]
  },
  {
-  "n": 206,
+  "n": 207,
   "url": "http://www.acepow.net/sale-13661199-75kva-60kw-4-cylinder-deutz-diesel-generator-set.html",
   "title": "75KVA 60KW 4 Cylinder Deutz Diesel Generator Set",
   "header": [],
@@ -2850,7 +2829,7 @@
   ]
  },
  {
-  "n": 207,
+  "n": 208,
   "url": "http://www.acepow.net/sale-13453356-4-wire-220v-20kva-residential-diesel-standby-generator.html",
   "title": "4 Wire 220V 20KVA Residential Diesel Standby Generator",
   "header": [
@@ -2864,7 +2843,7 @@
   ]
  },
  {
-  "n": 207,
+  "n": 208,
   "url": "http://www.acepow.net/sale-13453356-4-wire-220v-20kva-residential-diesel-standby-generator.html",
   "title": "4 Wire 220V 20KVA Residential Diesel Standby Generator",
   "header": [],
@@ -2879,7 +2858,7 @@
   ]
  },
  {
-  "n": 208,
+  "n": 209,
   "url": "http://www.acepow.net/sale-13453390-soundproof-25kva-4-stroke-diesel-powered-generator.html",
   "title": "Soundproof 25KVA 4 Stroke Diesel Powered Generator",
   "header": [],
@@ -2894,7 +2873,7 @@
   ]
  },
  {
-  "n": 208,
+  "n": 209,
   "url": "http://www.acepow.net/sale-13453390-soundproof-25kva-4-stroke-diesel-powered-generator.html",
   "title": "Soundproof 25KVA 4 Stroke Diesel Powered Generator",
   "header": [
@@ -2905,7 +2884,7 @@
   ]
  },
  {
-  "n": 209,
+  "n": 210,
   "url": "http://www.acepow.net/sale-13657532-40kw-50kva-4-cylinders-cummins-diesel-powered-generator-set.html",
   "title": "40KW 50KVA 4 Cylinders Cummins Diesel Powered Generator Set",
   "header": [],
@@ -2925,7 +2904,7 @@
   ]
  },
  {
-  "n": 210,
+  "n": 211,
   "url": "http://www.acepow.net/sale-13561342-3-cylinder-50kva-40kw-air-cooled-diesel-generator.html",
   "title": "3 Cylinder 50KVA 40KW Air Cooled Diesel Generator",
   "header": [],
@@ -2944,7 +2923,7 @@
   ]
  },
  {
-  "n": 211,
+  "n": 212,
   "url": "http://www.acepow.net/quality-13453194-20ft-containerised-diesel-generator.html",
   "title": "20FT Containerised Diesel Generator",
   "header": [
@@ -2982,7 +2961,7 @@
   ]
  },
  {
-  "n": 212,
+  "n": 213,
   "url": "http://www.acepow.net/sale-13577551-iso9001-50kva-40kw-380v-ship-diesel-generator.html",
   "title": "ISO9001 50KVA 40KW 380V Ship Diesel Generator",
   "header": [
@@ -3001,7 +2980,7 @@
   ]
  },
  {
-  "n": 213,
+  "n": 214,
   "url": "http://www.acepow.net/sale-13452897-emergency-crew-125kva-100kw-heavy-duty-diesel-generator.html",
   "title": "Emergency Crew 125KVA 100KW Heavy Duty Diesel Generator",
   "header": [
@@ -3012,7 +2991,7 @@
   ]
  },
  {
-  "n": 213,
+  "n": 214,
   "url": "http://www.acepow.net/sale-13452897-emergency-crew-125kva-100kw-heavy-duty-diesel-generator.html",
   "title": "Emergency Crew 125KVA 100KW Heavy Duty Diesel Generator",
   "header": [
@@ -3023,7 +3002,7 @@
   ]
  },
  {
-  "n": 214,
+  "n": 215,
   "url": "http://www.acepow.net/sale-13654117-3cylinders-7kw-9kva-perkins-diesel-generator-set-open-skid.html",
   "title": "3Cylinders 7KW 9KVA Perkins Diesel Generator Set Open Skid",
   "header": [],
@@ -3043,7 +3022,7 @@
   ]
  },
  {
-  "n": 215,
+  "n": 216,
   "url": "http://www.acepow.net/sale-13658140-24kw-29kva-perkins-diesel-powered-generator-ecm-govenor.html",
   "title": "24KW 29KVA Perkins Diesel Powered Generator ECM Govenor",
   "header": [],
@@ -3064,7 +3043,7 @@
   ]
  },
  {
-  "n": 216,
+  "n": 217,
   "url": "http://www.acepow.net/sale-13594434-single-bearing-230kva-1800rpm-brushless-alternator-ac-synchronous-alternator.html",
   "title": "Single Bearing 230KVA 1800RPM Brushless Alternator , AC Synchronous Alternator",
   "header": [
@@ -3096,7 +3075,7 @@
   ]
  },
  {
-  "n": 217,
+  "n": 218,
   "url": "http://www.acepow.net/sale-13504417-1800-rpm-150kva-120kw-ultra-silent-generator.html",
   "title": "1800 RPM 150KVA 120KW Ultra Silent Generator",
   "header": [
@@ -3107,7 +3086,7 @@
   ]
  },
  {
-  "n": 217,
+  "n": 218,
   "url": "http://www.acepow.net/sale-13504417-1800-rpm-150kva-120kw-ultra-silent-generator.html",
   "title": "1800 RPM 150KVA 120KW Ultra Silent Generator",
   "header": [
@@ -3118,7 +3097,7 @@
   ]
  },
  {
-  "n": 218,
+  "n": 219,
   "url": "http://www.acepow.net/quality-13506805-1500-rpm-residential-diesel-backup-generator.html",
   "title": "1500 RPM Residential Diesel Backup Generator",
   "header": [
@@ -3131,7 +3110,7 @@
   ]
  },
  {
-  "n": 219,
+  "n": 220,
   "url": "http://www.acepow.net/quality-13504422-1800-rpm-water-cooled-diesel-generator.html",
   "title": "1800 RPM Water Cooled Diesel Generator",
   "header": [
@@ -3145,7 +3124,7 @@
   ]
  },
  {
-  "n": 219,
+  "n": 220,
   "url": "http://www.acepow.net/quality-13504422-1800-rpm-water-cooled-diesel-generator.html",
   "title": "1800 RPM Water Cooled Diesel Generator",
   "header": [
@@ -3156,7 +3135,7 @@
   ]
  },
  {
-  "n": 219,
+  "n": 220,
   "url": "http://www.acepow.net/quality-13504422-1800-rpm-water-cooled-diesel-generator.html",
   "title": "1800 RPM Water Cooled Diesel Generator",
   "header": [
@@ -3328,7 +3307,7 @@
   ]
  },
  {
-  "n": 228,
+  "n": 229,
   "url": "http://www.acepow.net/sale-13594436-three-phase-50kw-220v-1500rpm-brushless-alternator.html",
   "title": "Three Phase 50KW 220V 1500RPM Brushless Alternator",
   "header": [],
@@ -3340,7 +3319,7 @@
   ]
  },
  {
-  "n": 228,
+  "n": 229,
   "url": "http://www.acepow.net/sale-13594436-three-phase-50kw-220v-1500rpm-brushless-alternator.html",
   "title": "Three Phase 50KW 220V 1500RPM Brushless Alternator",
   "header": [],
@@ -3352,7 +3331,7 @@
   ]
  },
  {
-  "n": 229,
+  "n": 230,
   "url": "http://www.acepow.net/sale-13657450-32kw-40kva-mechanical-cummins-diesel-generator-set.html",
   "title": "32KW 40KVA Mechanical Cummins Diesel Generator Set",
   "header": [
@@ -3365,7 +3344,7 @@
   ]
  },
  {
-  "n": 230,
+  "n": 231,
   "url": "http://www.acepow.net/sale-13506523-6-cylinder-350kva-280kw-silent-diesel-generator.html",
   "title": "6 Cylinder 350KVA 280KW Silent Diesel Generator",
   "header": [],
@@ -3387,7 +3366,7 @@
   ]
  },
  {
-  "n": 231,
+  "n": 232,
   "url": "http://www.acepow.net/sale-13594542-20kw-three-phase-25-kva-silent-diesel-generator.html",
   "title": "20KW Three Phase 25 KVA Silent Diesel Generator",
   "header": [
@@ -3414,7 +3393,7 @@
   ]
  },
  {
-  "n": 232,
+  "n": 233,
   "url": "http://www.acepow.net/sale-13594502-open-type-8kva-yangdong-diesel-generator-silent-power-generator-for-home.html",
   "title": "Open Type 8KVA Yangdong Diesel Generator , Silent Power Generator For Home",
   "header": [
@@ -3441,7 +3420,7 @@
   ]
  },
  {
-  "n": 233,
+  "n": 234,
   "url": "http://www.acepow.net/sale-13575253-240v-4-wires-natural-gas-standby-generator-diesel-backup-generator-for-house.html",
   "title": "240V 4 Wires Natural Gas Standby Generator , Diesel Backup Generator For House",
   "header": [
@@ -3458,7 +3437,7 @@
   ]
  },
  {
-  "n": 234,
+  "n": 235,
   "url": "http://www.acepow.net/sale-13562146-6-cylinders-125kva-100kw-air-cooled-diesel-generator.html",
   "title": "6 Cylinders 125KVA 100KW Air Cooled Diesel Generator",
   "header": [
@@ -3471,7 +3450,7 @@
   ]
  },
  {
-  "n": 235,
+  "n": 236,
   "url": "http://www.acepow.net/sale-13453396-vertical-1500rpm-ship-diesel-generator-water-cooled-marine-generator.html",
   "title": "Vertical 1500RPM Ship Diesel Generator , Water Cooled Marine Generator",
   "header": [
@@ -3490,7 +3469,7 @@
   ]
  },
  {
-  "n": 236,
+  "n": 238,
   "url": "http://www.acepow.net/sale-13654015-1500rpm-21kw-26kva-cummins-diesel-powered-generator-set.html",
   "title": "1500RPM 21KW 26KVA Cummins Diesel Powered Generator Set",
   "header": [],
@@ -3509,7 +3488,7 @@
   ]
  },
  {
-  "n": 237,
+  "n": 241,
   "url": "http://www.acepow.net/sale-13455459-electric-start-6-5kw-three-phase-brushless-alternator.html",
   "title": "Electric Start 6.5KW Three Phase Brushless Alternator",
   "header": [
@@ -3542,7 +3521,7 @@
   ]
  },
  {
-  "n": 238,
+  "n": 242,
   "url": "http://www.acepow.net/quality-13453607-3600rpm-small-portable-diesel-generator.html",
   "title": "3600RPM Small Portable Diesel Generator",
   "header": [],
@@ -3564,7 +3543,7 @@
   ]
  },
  {
-  "n": 239,
+  "n": 243,
   "url": "http://www.acepow.net/quality-13566844-1500rpm-small-three-phase-generator.html",
   "title": "1500RPM Small Three Phase Generator",
   "header": [
@@ -3586,7 +3565,7 @@
   ]
  },
  {
-  "n": 240,
+  "n": 244,
   "url": "http://www.acepow.net/quality-13592477-1800rpm-alternator-synchronous-generator.html",
   "title": "1800RPM Alternator Synchronous Generator",
   "header": [
@@ -3619,7 +3598,7 @@
   ]
  },
  {
-  "n": 241,
+  "n": 245,
   "url": "http://www.acepow.net/sale-13452984-6-cylinders-3-phase-mobile-electric-power-generators.html",
   "title": "6 Cylinders 3 Phase Mobile Electric Power Generators",
   "header": [],
@@ -3636,7 +3615,7 @@
   ]
  },
  {
-  "n": 242,
+  "n": 246,
   "url": "http://www.acepow.net/sale-13504898-water-cooled-8a-30kw-40kva-3-phase-generator.html",
   "title": "Water Cooled 8A 30KW 40KVA 3 Phase Generator",
   "header": [],
@@ -3660,7 +3639,7 @@
   ]
  },
  {
-  "n": 243,
+  "n": 248,
   "url": "http://www.acepow.net/sale-13504903-900a-50kva-40kw-emergency-diesel-generator-4-cylinder-diesel-generator.html",
   "title": "900A 50KVA 40KW Emergency Diesel Generator , 4 Cylinder Diesel Generator",
   "header": [],
@@ -3672,7 +3651,7 @@
   ]
  },
  {
-  "n": 244,
+  "n": 249,
   "url": "http://www.acepow.net/sale-13573853-40kw-50kva-natural-gas-standby-generator-natural-gas-powered-electric-generator.html",
   "title": "40KW 50KVA Natural Gas Standby Generator , Natural Gas Powered Electric Generator",
   "header": [],
@@ -3692,7 +3671,7 @@
   ]
  },
  {
-  "n": 245,
+  "n": 250,
   "url": "http://www.acepow.net/sale-13504910-1800rpm-60kva-6-cylinders-diesel-powered-generator.html",
   "title": "1800RPM 60KVA 6 Cylinders Diesel Powered Generator",
   "header": [],
@@ -3712,7 +3691,7 @@
   ]
  },
  {
-  "n": 246,
+  "n": 251,
   "url": "http://www.acepow.net/sale-13455395-1500rpm-3-phase-30kw-natural-gas-powered-backup-generator.html",
   "title": "1500RPM 3 Phase 30KW Natural Gas Powered Backup Generator",
   "header": [
@@ -3732,7 +3711,7 @@
   ]
  },
  {
-  "n": 247,
+  "n": 252,
   "url": "http://www.acepow.net/sale-13504936-1500rpm-113kva-90kw-diesel-powered-generator.html",
   "title": "1500RPM 113KVA 90KW Diesel Powered Generator",
   "header": [
@@ -3743,7 +3722,7 @@
   ]
  },
  {
-  "n": 247,
+  "n": 252,
   "url": "http://www.acepow.net/sale-13504936-1500rpm-113kva-90kw-diesel-powered-generator.html",
   "title": "1500RPM 113KVA 90KW Diesel Powered Generator",
   "header": [
@@ -3764,7 +3743,7 @@
   ]
  },
  {
-  "n": 248,
+  "n": 253,
   "url": "http://www.acepow.net/sale-13505863-four-stroke-100kva-80kw-water-cooled-silent-diesel-generator.html",
   "title": "Four Stroke 100KVA 80KW Water Cooled Silent Diesel Generator",
   "header": [],
