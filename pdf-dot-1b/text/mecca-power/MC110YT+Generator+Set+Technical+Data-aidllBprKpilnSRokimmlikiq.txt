@@ -1,0 +1,137 @@
+Mecca YTO Series
+MC110YT Technical Data
+Features
+| ♦ | YTO engine LR4M3L-D
+| ♦ | Mecca alternator MC80
+| ♦ | Deepsea Controller DSE6120
+| ♦ | MCCB Breaker
+| ♦ | Base fuel tank
+| ♦ | Emergency stop button,alarm,panel light
+| ♦ | 12/24V maintainance free battery, battery wires
+| ♦ | Float battery charger
+| ♦ | Battery isolator switch
+| ♦ | Powder coated canopy
+| ♦ | Radiator with engine driven fan mounted
+| ♦ | Anti-vibration mountings
+| ♦ | Silencers with flexible connects and elbow
+| ♦ | Test report, drawing, operation and maintainance
+manual
+Genset Main Data
+| Genset Model | MC110YT
+| Prime Power | 80KW / 100KVA
+| Standby Power | 88KW / 110KVA
+| Frequency/Speed | 50Hz/1500rpm
+| Standard Voltage | 400/230V
+| Power Factor | 0.8
+| Phases | Three phases, four wires
+| 110% prime power | 22
+| Fuel Cons. (L/H) | 100% prime power | 20
+| 75% prime power | 15
+| 50% prime power | 10
+| Dimensions(L×W×H)mm | Silent
+2390x1058x1681
+| Weight (kg) | 1410
+| Base fuel tank (Hour) | 8h
+| Prime Power is available for an unlimited number | of annual operating hours in | variable load applications, in accordance with ISO8528-1.
+| A | 10%
+overload
+| capability is available for a period of 1 hour within | 12-hour period of operation. | In accordance with ISO 3046-1.
+| Standby Power Rating is | applicable
+| for | supplying
+| emergency | power
+| in | variable
+| load | applications
+| for | up
+| to | 200
+| hours | per
+| year | in
+| accordance | with | ISO8528-1.
+Overload is not allowed.
+data for reference
+Engine Data
+| Engine | Model | LR4M3L-D
+| Brand | YTO
+| Engine Speed | 1500rpm
+| Engine Power(Kw) | 98KW
+| Bore and Stroke | 110*125
+| Cy/No. and Arrangement | Water-cooled, 4-stroke,4-Cyl in-line
+| Displacement(L) | 4.58
+| Compression Ratio | 17:01
+| Lub oil Capacity (L) | 14
+| Aspiration | Turbocharged with aftercooler
+| Governor Type | Electrical
+| Starter (V) | 24V
+Alternator Data
+| Alternator | Model | MC80
+| Brand | Mecca Power
+| Output Power | 100kva
+| Voltage Control | AVR
+| Number of Phase | 3
+| Power Factor (Cos | Phi) | 0.8
+| Insulation Class | H
+| Protection | 23
+| Altitude | ≤ 1000 m
+| Number of Pole | 4
+| Bearing | Single
+| Connection | Series Star
+| Coupling | Direct
+Control System
+Deepsea Panel Model
+DSE6120
+| KEY FEATURES | The DSE6120 MKIII will monitor the mains (utility) supply.
+| • 4-line back-lit LCD text display | The modules include USB connection and dedicated
+| • Multiple display languages | DSENet® terminals for system expansion.
+• Five-key menu navigation
+| • LCD alarm indication | This module is compatible with electronic (CAN) and non-
+| • Customisable power-up text and screen images. | electronic (magnetic pick-up/alternator sensing) engines and
+| • DSENet® expansion compatibility | offer an extensive number of flexible inputs, outputs and
+| • Data logging facility | extensive engine protections so the system can be easily
+| • Internal PLC editor | adapted to meet the most demanding industry requirements.
+• Protections disable feature
+| • Fully configurable via PC using USB communications | The extensive list of features includes enhanced event and
+| • Front panel configuration with PIN protection | performance monitoring, remote communications & PLC
+| • Power save mode | functionality.
+• 3-phase generator sensing and protection
+| • 3-phase mains (utility) sensing and protection (DSE6120 | The modules can be easily configured using the DSE
+| MKIII only) | Configuration Suite PC software. Selected front panel editing
+| • Generator current and power monitoring (kW, kvar, kVA, pf) | is also available.
+• Mains (utility) current and power monitoring (kW, kvar, kVA,
+pf) (DSE6120 MKIII only)
+Optional
+| Genset | Fuel System
+Alternator
+| * | Trailer
+| * | Dual wall base fuel tank
+| * | PMG
+| * | Dual frequency (50/60hz both)
+| * | Enlarge base fuel tank
+| * | Drop kits
+| * | Custormised canopy design
+| * | External daily fuel tank
+| * | Anti-condensation heater
+| * | Special required sound level
+| * | External Fuel Pump
+| * | Winding temperature measuring instrument
+| * | 50℃ ambient temperature
+| * | Low fuel level alarm
+| * | Single phase
+| * | Synchronization system
+| * | Automatic fuel feeding system
+| * | Double bearing
+| * | Fuel three-valves
+| * | Anti-damp and anti-corrosion treatment
+| Exhaust System | Controller
+Engine
+| * | Custormised exhaust connection
+| way | *
+| Remote control system | *
+Water jacket preheater
+| * | Synchronization controller
+| * | Lub oil heater
+| * | ATS
+| * | Electronic governor
+| For | more
+information,please contact your local mecca generator partner:
+MECCA US | MECCA CN | MECCA HK
+mecca@meccagen.com|www.meccagen.com
+For continuous product development, specifications allow some changes
