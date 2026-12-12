@@ -2,7 +2,7 @@
 
 Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / chưa giao; việc cần duyệt gom vào đây. Tệp này điều phối cập nhật trong đêm, sáng báo Khoa rồi ghi vào bộ nhớ / sổ theo trả lời.
 
-## Cần Khoa duyệt
+## KHOA ĐÃ DUYỆT HẾT 13/12 ~05:55 (7, 8, 10 ok; "các câu còn lại làm theo đề xuất")
 
 1. Năm tổ máy tên lạ: đã mở nguồn, KHÔNG có ca nào là hai máy bị gộp, chỉ là web NCC gõ sai. Đề xuất giữ nguyên chữ web, không tự sửa, trừ chỗ ghi dưới:
    - hosem A-P226H: 26 / 24 kVA, Perkins 404D-22G (các máy cùng bảng đặt tên theo kVA dự phòng, nên có lẽ là A-P26H).
