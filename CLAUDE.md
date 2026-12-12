@@ -11,6 +11,7 @@
   Backup trong worktree vừa tạo từ `origin/main` mới nhất. Bản gốc lần đồng bộ trước ở `genbid-work\memory-base\` (trên máy, đừng xoá).
   PR sao lưu bị xung đột trên GitHub → KHÔNG gỡ trên GitHub (bản gộp ở đó không máy nào gửi, lượt sau báo xung đột giả): đóng PR,
   worktree mới từ `origin/main`, chạy lại Backup (gộp tay trên máy nếu báo XUNG ĐỘT), PR mới (Khoa 09/12/2026, soát #1390 N1).
+- Luật so config Chương V của một gói (`histPickConfig` / `histConfigKeep` ở `sync-pure.js`, soát #1497 lần 4): nguồn thấy công suất thắng; cùng không thấy thì bản NHIỀU CHỮ NHẤT; ghi lên bidhist thì config rỗng chữ không đè config có chữ, bản cũ thấy công suất mà mới không thì giữ cũ, bản mới ngắn hơn quá nửa thì giữ cũ (trừ `history-config --key`: đọc lại chủ ý, bản có chữ đè). Sync bù Chương V dùng thư mục tạm riêng cho OCR và giết cả cây tiến trình theo pid của lượt đó; `bot/test/behaviour-1497.test.mjs` nạp thân hàm vào `vm` để chạy hành vi thật (sửa `histReadConfig` / `historyConfigRound` thì chạy nó).
 - Test bot Node ở `bot/test/*.test.mjs` (CI `test-bot.yml`), KHÔNG đặt thư mục con trong `bot/genbid-hsmt/`: Stop hook so
   `git ls-tree -r` (đệ quy) với danh sách tệp không đệ quy của `genbid-hsmt\` nên tệp trong thư mục con bị báo "deleted on
   this PC" mãi. Hàm thuần của `genbid-sync.js` nằm ở `sync-pure.js` (require lại): sửa / chép sang `genbid-hsmt\` cả hai cùng lúc.
