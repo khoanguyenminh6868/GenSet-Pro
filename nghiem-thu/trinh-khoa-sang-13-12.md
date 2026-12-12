@@ -23,6 +23,10 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    c. Gói nhiều phần cùng cỡ, mỗi phần đòi khác nhau (IB2400592848: máy diesel 8,5 kVA đòi G7, máy xăng 8,5 kVA cho G20 + đồng bộ): nay áp chung. Đề xuất: đọc riêng từng phần.
 5. kingway KGD250B (trang 117): nhiên liệu đang để trống theo anh quyết 20–22/11, nên Gợi ý coi là máy dầu (51 lượt gói có nó ngoài top 30). Nay thấy chính bảng trang đó ghi "Fuel | Biogas". Đề xuất: ghi là máy khí để không lọt vào Gợi ý.
 6. taylor TM25 / TM50 / TM80: công suất web ghi cao hơn cùng động cơ ở NCC khác (TM25 25 kW ↔ 20–22 kW), có thể là mức 60 Hz mà trang không ghi. TM25 đang đứng hạng 11 ở IB2500001551. Đề xuất: đưa cả ba vào "cần xác nhận" tới khi có tờ thông số ghi tần số.
+7. Khảo sát datasheet PDF / web của 367 NCC đã xong (366, còn aksa đang chạy lại): ước bù được khoảng 230 nghìn ô đang trống, 128 nghìn từ PDF (69 NCC), 102 nghìn từ trang web (93 NCC). Chia 6 đợt:
+   - Đợt 1: 14 NCC lớn, mỗi model một tờ PDF, 68 nghìn ô, khoảng 5,5 giờ tải (pauway, voltgent, kaihua đang làm). Đợt 2: 8 NCC dạng catalogue, 23 nghìn ô. Đợt 3: 17 NCC phải OCR, 31 nghìn ô, 37 giờ máy. Đợt 4: 30 NCC nhỏ, 5 nghìn ô. Đợt 5: 31 NCC chỉ có trang web, 83 nghìn ô. Đợt 6: 62 NCC nhỏ chỉ có web, 19 nghìn ô.
+   a. Đề xuất: làm nốt 11 NCC của đợt 1, song song đợt 2 và đợt 5; đợt 3 (OCR) sau đợt 1.
+   b. 19 NCC web chặn (403 / CAPTCHA: perkins, fg-wilson, cummins-inc, yanmar, deutz…). Đề xuất: bỏ qua, không lách.
 (Các câu khác Khoa đã trả lời 13/12 ~00:25, ghi ở sổ.)
 
 ## Cần Khoa tự làm
@@ -55,3 +59,7 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1545 đã merge: tab Tổ máy gõ ô tìm nhanh hơn 3–6 lần; phần dựng chỉ mục trong worker đang làm tiếp.
 - #1542 đã merge: sửa công suất động cơ longkai bị đọc thành công suất tổ máy, mã đầu phát lẫn vào động cơ ở 10 NCC; 9 tờ longkai tự mâu thuẫn rút khỏi Gợi ý.
 - #1541 đã merge: OCR Keypower giữ ảnh ô công suất của mọi tờ để soát.
+- #1539 đã merge: 11 NCC trước đây 0 tổ máy nay có 484 tổ máy (soát từng dòng, khớp nguồn); taylor TM704 / TM1000 / TM1250 công suất bất thường vào "cần xác nhận". #1548: kingway máy khí ra đúng tên KGD625BS / KGD2500BS.
+- #1543 đã merge: 31 gói đọc đúng công suất tổ máy trong HSMT (trước lấy nhầm đầu phát hoặc để trống).
+- #1500, #1504 đã merge: dữ liệu cào mới koten, zhengchi, elitech, ettes, eastern-lion. #1547: trình cào gặp 404 thì thử thêm một cách viết địa chỉ.
+- Keypower: 6 / khoảng 19 lượt, 261 tờ nhận, 0 ô công suất sai.
