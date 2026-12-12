@@ -68,16 +68,29 @@ export function baselineOf(recs, T) {
 // So tỉ lệ đọc của lượt với kỳ vọng theo nhóm: { key: { n, got, expect, sd, short, verdict: "dừng" | "cảnh báo" | null } }.
 export const LIMIT = ({ n, expect, sd }) => Math.max(Math.min(0.25 * n, 0.5 * expect), 3 * sd);
 export const LIMIT_TEXT = "max(min(25 % ô có in, 50 % kỳ vọng), 3σ)";
+// Soát lần 3 #1494 S2: ngưỡng cả lượt bỏ lọt MỘT nhóm công suất mất hết ô trong lượt trộn (nhóm 50–300 kW = 23 % lượt 94 tờ mất
+// 100 % ô: thiếu 22 < 25 % × 94). Thêm điều kiện theo từng nhóm: trường có in ở ≥ GROUP_MIN_SHEETS tờ của nhóm mà thiếu
+// > GROUP_SHARE × kỳ vọng của nhóm → dừng. `groups` của mỗi trường: { nhóm: { sheets, n, got, expect, short, limit, verdict } }.
+export const GROUP_MIN_SHEETS = 8, GROUP_SHARE = 0.5;
 export function fillCheck(ok, T, base, limit = LIMIT) {
   const out = {}, st = ok.map((r) => { const g = groupOf(r); return [g, cellStats(r, T, shareOf(base, g))]; });
   for (const k of T.blocks.flatMap((b) => b.rows.map((r) => r.key))) {
     let n = 0, got = 0, expect = 0, v = 0;
-    for (const [g, s] of st) { const a = base.groups?.[k]?.[g]; if (!a || !a[1]) continue; const p = a[0] / a[1]; for (const c of s[k]) if (c.printed) { n++; got += c.filled ? 1 : 0; expect += p; v += p * (1 - p); } }
+    const byGroup = {};
+    for (const [g, s] of st) {
+      const a = base.groups?.[k]?.[g]; if (!a || !a[1]) continue;
+      const p = a[0] / a[1], G = (byGroup[g] ||= { sheets: 0, n: 0, got: 0, expect: 0 });
+      if (s[k].some((c) => c.printed)) G.sheets++;
+      for (const c of s[k]) if (c.printed) { n++; got += c.filled ? 1 : 0; expect += p; v += p * (1 - p); G.n++; G.got += c.filled ? 1 : 0; G.expect += p; }
+    }
     const sd = Math.sqrt(v), short = expect - got, lim = limit({ n, expect, sd }), over = n && short > lim;
-    out[k] = { n, got, expect: +expect.toFixed(1), sd: +sd.toFixed(2), short: +short.toFixed(1), limit: +lim.toFixed(1), verdict: over ? (n >= MIN_PRINTED ? "dừng" : "cảnh báo") : null };
+    const groups = Object.fromEntries(Object.entries(byGroup).map(([g, G]) => { const sh = G.expect - G.got, gl = GROUP_SHARE * G.expect;
+      return [g, { sheets: G.sheets, n: G.n, got: G.got, expect: +G.expect.toFixed(1), short: +sh.toFixed(1), limit: +gl.toFixed(1), verdict: G.sheets >= GROUP_MIN_SHEETS && sh > gl ? "dừng" : null }]; }));
+    out[k] = { n, got, expect: +expect.toFixed(1), sd: +sd.toFixed(2), short: +short.toFixed(1), limit: +lim.toFixed(1), verdict: over ? (n >= MIN_PRINTED ? "dừng" : "cảnh báo") : null, groups };
   }
   return out;
 }
+const GROUP_NAME = { le50: "≤ 50 kW", "50-300": "50–300 kW", gt300: "> 300 kW" };
 // Số giả ngẫu nhiên theo hạt (mulberry32), trộn danh sách.
 const rng = (seed) => { let a = [...String(seed)].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261); return () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
 const shuffle = (xs, r) => { const a = [...xs]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -118,6 +131,8 @@ export function gateOf(recs, T, status, base, seed) {
   if (status?.error) warn.push(`lượt lỗi giữa chừng: ${status.error} (các tờ đã đọc vẫn được chốt)`);
   if (read.length && rejected.length / read.length > 0.1) stop.push(`tờ bị loại ${rejected.length} / ${read.length} > 10 %`);
   for (const [k, f] of Object.entries(fill)) if (f.verdict) (f.verdict === "dừng" ? stop : warn).push(`trường ${k} đọc ${f.got} / ${f.n} ô có in (${pct(f.got, f.n)} %), kỳ vọng ${f.expect} (${pct(f.expect, f.n)} %), thiếu ${f.short} > ngưỡng ${f.limit} = ${LIMIT_TEXT} (25 % = ${(0.25 * f.n).toFixed(1)}, 50 % kỳ vọng = ${(0.5 * f.expect).toFixed(1)}, 3σ = ${(3 * f.sd).toFixed(1)})${f.verdict === "cảnh báo" ? ` — dưới ${MIN_PRINTED} ô có in nên chỉ cảnh báo` : ""}`);
+  for (const [k, f] of Object.entries(fill)) if (f.verdict !== "dừng") for (const [gr, G] of Object.entries(f.groups ?? {})) if (G.verdict === "dừng")
+    stop.push(`trường ${k} nhóm ${GROUP_NAME[gr] ?? gr}: in ở ${G.sheets} tờ, đọc ${G.got} / ${G.n} ô có in, kỳ vọng ${G.expect}, thiếu ${G.short} > ${Math.round(100 * GROUP_SHARE)} % kỳ vọng nhóm = ${G.limit}`);
   if (noLabel.length >= 3) stop.push(`${noLabel.length} tờ "không thấy nhãn / lưới" (mẫu tờ mới?): ${noLabel.map((x) => x.id).join(" ")}`);
   for (const [l, ids] of strange) if (ids.length >= 2) stop.push(`nhãn lạ "${l}" trên ${ids.length} tờ: ${ids.join(" ")}`);
   return {
@@ -207,9 +222,16 @@ export function gateDir(dir, T, run, { keep = null, ncc = "" } = {}) {
   }
   g.broken = broken;
   g.stop.push(...broken.map((b) => `tệp hỏng ${b} (tờ này chưa chốt; sửa tệp rồi chốt lại)`));
-  writeJsonAtomic(path.join(dir, `_gate-${run}.json`), { run, at: new Date().toISOString(), ids: recs.map((x) => x.id), ...g });
+  // Soát lần 3 #1494 S3: "Re-run" workflow giữ nguyên run_id → `_gate-<run>.json` có sẵn KHÔNG ghi đè (tờ của lần chạy trước sẽ
+  // thành "chưa chốt"): ghi `_gate-<run>-2.json`, `-3`…
+  let gateName = `_gate-${run}.json`;
+  for (let i = 2; fs.existsSync(path.join(dir, gateName)); i++) gateName = `_gate-${run}-${i}.json`;
+  g.gateFile = gateName;
+  // Soát lần 3 #1494 S1: tệp chặn (`_dung.json` / `_cho-soat.json`) ghi TRƯỚC `_gate-*.json`. Bị giết giữa hai lệnh ghi thì còn tệp
+  // chặn mà tờ chưa chốt: lượt kế dừng, bước Checkpoint chốt lại. Thứ tự ngược lại để lại tờ đã chốt mà không có danh sách soát.
   if (g.stop.length) dung(g.stop, { review: g.review.length, broken });
-  else writeJsonAtomic(path.join(dir, "_cho-soat.json"), { run, stop: [], review: g.review.length, note: `Soát ${g.review.length} ô của _gate-${run}.json (ảnh: nhánh tmp/${ncc}-crops-${run}). Đúng hết: xoá tệp này rồi push. Có 1 số sai: đổi tên thành _dung.json.` });
+  else writeJsonAtomic(path.join(dir, "_cho-soat.json"), { run, stop: [], review: g.review.length, note: `Soát ${g.review.length} ô của ${gateName} (ảnh: nhánh tmp/${ncc}-crops-${run}). Đúng hết: xoá tệp này rồi push. Có 1 số sai: đổi tên thành _dung.json.` });
+  writeJsonAtomic(path.join(dir, gateName), { run, at: new Date().toISOString(), ids: recs.map((x) => x.id), ...g });
   if (st) writeJsonAtomic(stFile, { ...st, gated: run });
   clearCrops((id, key, col) => g.review.some((c) => c.id === id && c.key === key && c.col === col));
   return g;
