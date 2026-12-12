@@ -1,7 +1,7 @@
 # trinh-cao-vong-link
-- 2026-12-12 ~17:10 UTC: XONG. Sửa 3 lỗi bộ cào (vòng /products/products/ powerpack do bỏ qua `<base href>`, chuyển hướng sang host khác = lỗi, báo "trang đã gỡ, chuyển về <url>").
-- PR nháp #1532, nhánh `fix/trinh-cao-vong-link`, đầu nhánh `0a2d0d97a40c886171c70c87b0d08f0520642ebb`; CI suppliers + server xanh; 2.810 test 0 lỗi, verify 0 lỗi.
-- Thử thật powerpack: nhánh `thu-cao/vong-link-powerpack` (`9e148e6cd916e7dbd9a818c6c8594c9cacc5ca6c`, không merge), run 48999065313 + 48999660545: 131 trang đọc (cũ 4.032), 0 trang vòng, 126/126 trang máy đọc lại, không 401/403/429, dữ liệu không đổi.
-- Báo cáo: `nghiem-thu/trinh-cao-vong-link.md` + `.tsv`.
-- Chờ Khoa: (1) powerpack vẫn không cào mới vì `tablesOf` ra 1 dòng trên bảng dọc → việc riêng; (2) thêm `genpower.com` / `starlightgenset.com` vào `otherWebsites`; (3) trang đổi địa chỉ cùng máy cũng báo "trang đã gỡ"; (4) `bareUrl` bỏ "/" cuối gây 404 → việc riêng.
-- Không bị chặn quyền. Brief không có id phiên điều phối nên không gửi tin, chỉ ghi tệp này.
+- 2026-12-12 ~18:10 UTC. Việc chính XONG: PR nháp #1532 (`fix/trinh-cao-vong-link` `0a2d0d97a40c886171c70c87b0d08f0520642ebb`), CI xanh, mergeable; báo cáo `nghiem-thu/trinh-cao-vong-link.md`.
+- Việc thêm (Khoa 13/12, câu 2): genpower-turkey giữ bản đang có, không cào. xingguang ↔ starlightgenset.com: coi là CÙNG công ty (cùng pháp nhân 江苏星光发电设备有限公司 / "Jiangsu Xingguang Power Generation Equipment Co., Ltd. (… Group) founded in 1974", cùng địa chỉ 泰兴市古溪工业园区 / Guxi Industrial Park Taixing, cùng vốn 21888万 / 218.88 million; lượt 11/2026 đến starlight bằng chuyển hướng từ jsxggx). Điểm yếu: điện thoại / email khác, không có link qua lại, jsxggx.com nay hết hạn TLS (CERT_HAS_EXPIRED, không lách).
+- Nhánh dữ liệu `data/xingguang-starlight` `b551e07be57f8367e30dcd05d9179b0fd2a8bd38` (chỉ thêm otherWebsites, verify 0 lỗi, CHƯA push / CHƯA PR). Cào thử nhánh `thu-cao/xingguang-starlight` (`5cca19162949dcdca4b7f11c85ea2338462c0e67`, chậm, run 49005018849 --force): 42 trang starlight, so bản ghi URL+vai+model: MẤT HẲN 136 model, thêm 43 (`nghiem-thu/trinh-cao-vong-link-xingguang.tsv`).
+- Gốc: lỗi cũ `bareUrl` bỏ "/" cuối → /300z1000/, /1000z4000/, /cummins/… 404 (88 × 404), 4 trang công suất cũ n120–123 (360 dòng) không đọc lại. Không --force thì bộ cào tự giữ bản cũ (767 < 896 dòng).
+- CHỜ quyết: đề xuất sửa `bareUrl` trước (hỏi đúng địa chỉ như viết, `urlKey` chỉ để so; PR mã riêng nền #1532), rồi cào lại xingguang + PR dữ liệu + top 30. Chưa làm.
+- Bị chặn: send_message về phiên điều phối bị từ chối (elevated_session_untrusted_device) → chỉ ghi tệp này.
