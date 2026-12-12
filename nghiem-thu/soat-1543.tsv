@@ -1,0 +1,64 @@
+# A. powerRead main a4559cb9 ↔ main + #1543 (e88d8882); 2.957 (gói, nguồn) = HSMT ghép + chữ lô; 56 đổi: 31 minPrime (đều chữ lô), 25 chỉ đổi danh sách prime; HSMT tải về: 1 gói đổi (IB2300364915 danh sách prime)
+goi	nguon	minPrime_truoc	minPrime_sau	prime_truoc	prime_sau	minPrime_tren_chu_HSMT_truoc	minPrime_tren_chu_HSMT_sau
+IB2200004914	lo	{"kVA":160}	{"kVA":160}	[{"kVA":160}]	[{"kVA":160},{"kVA":160}]	{"kVA":160}	{"kVA":160}
+IB2200012797	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":12.5}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2200016199	lo	{"kVA":12}	{"kVA":8.5}	[{"kVA":12}]	[{"kVA":8.5}]	{"kVA":12,"fromOther":true}	{"kVA":12,"fromOther":true}
+IB2200019427	lo	{"kVA":650}	{"kVA":650}	[{"kVA":650},{"kVA":650}]	[{"kVA":650}]	{"kVA":650}	{"kVA":650}
+IB2200029877	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":11}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2200029952	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":11}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2200030059	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":11}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2200043097	lo	null	{"kVA":12}	[{"kVA":12},{"kVA":15}]	[{"kVA":12}]	{"kVA":12}	{"kVA":12}
+IB2200052323	lo	null	{"kVA":8}	[{"kVA":8},{"kVA":11}]	[{"kVA":8}]	{"kVA":8}	{"kVA":8}
+IB2300010852	lo	{"kVA":350}	{"kVA":350}	[{"kVA":350},{"kVA":350}]	[{"kVA":350}]	{"kVA":350}	{"kVA":350}
+IB2300062472	lo	null	{"kVA":8}	[]	[{"kVA":8}]	{"kVA":8}	{"kVA":8}
+IB2300065474	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":10},{"kVA":8.5}]	[{"kVA":8.5},{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2300073418	lo	{"kVA":100}	{"kVA":100}	[{"kVA":100},{"kVA":100}]	[{"kVA":100}]	{"kVA":100}	{"kVA":100}
+IB2300074496	lo	{"kVA":600}	{"kVA":600}	[{"kVA":600},{"kVA":600}]	[{"kVA":600}]	{"kVA":600}	{"kVA":600}
+IB2300077135	lo	{"kVA":1600}	{"kVA":1600}	[{"kVA":1600}]	[{"kVA":1600},{"kVA":1600,"kW":1280}]	{"kVA":1600}	{"kVA":1600}
+IB2300127113	lo	{"kVA":350,"kW":280}	{"kVA":350,"kW":280}	[{"kVA":350,"kW":280},{"kVA":350}]	[{"kVA":350,"kW":280}]	{"kVA":350}	{"kVA":350}
+IB2300133361	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":13}]	[{"kVA":8.5}]	null	null
+IB2300255930	lo	{"kVA":800}	{"kVA":800}	[{"kVA":800},{"kVA":800}]	[{"kVA":800}]	{"kVA":800}	{"kVA":800}
+IB2300299959	lo	null	{"kVA":8}	[{"kVA":8},{"kVA":10.7}]	[{"kVA":8}]	{"kVA":8}	{"kVA":8}
+IB2300312776	lo	{"kVA":10}	{"kVA":10}	[{"kVA":10},{"kVA":10.5}]	[{"kVA":10}]	{"kVA":10}	{"kVA":10}
+IB2300335088	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":10}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2300349583	lo	{"kVA":18,"kW":18}	{"kVA":18,"kW":18}	[{"kVA":18,"kW":18},{"kVA":18}]	[{"kVA":18,"kW":18}]	{"kVA":18}	{"kVA":18}
+IB2300364915	hsmt	{"kVA":500}	{"kVA":500}	[{"kVA":500},{"kVA":500}]	[{"kVA":500},{"kVA":500},{"kVA":500}]	{"kVA":500}	{"kVA":500}
+IB2400037458	lo	null	{"kVA":750,"kW":600}	[]	[{"kVA":750,"kW":600}]	{"kVA":750,"kW":600}	{"kVA":750,"kW":600}
+IB2400111929	lo	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}	[{"kVA":12,"kW":12},{"kVA":12,"kW":12}]	[{"kVA":12,"kW":12}]	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}
+IB2400127023	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":10.8}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2400159665	lo	{"kVA":11,"kW":11}	{"kVA":8.5,"kW":8.5}	[{"kVA":11,"kW":11}]	[{"kVA":8.5,"kW":8.5}]	{"kVA":11,"kW":11}	{"kVA":11,"kW":11}
+IB2400180911	lo	{"kVA":12}	{"kVA":12}	[{"kVA":12},{"kVA":12.8}]	[{"kVA":12}]	{"kVA":12}	{"kVA":12}
+IB2400191578	lo	{"kVA":50,"kW":40}	{"kVA":50,"kW":40}	[{"kVA":50,"kW":40},{"kVA":50}]	[{"kVA":50,"kW":40}]	{"kVA":50,"kW":40}	{"kVA":50,"kW":40}
+IB2400226406	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":10}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2400232269	lo	{"kVA":10}	{"kVA":10}	[{"kVA":10},{"kVA":10.5}]	[{"kVA":10}]	{"kVA":10}	{"kVA":10}
+IB2400265303	lo	null	{"kVA":8}	[{"kVA":8},{"kVA":11}]	[{"kVA":8}]	{"kVA":8}	{"kVA":8}
+IB2400296884	lo	{"kVA":12}	{"kVA":11.5}	[{"kVA":12}]	[{"kVA":11.5}]	{"kVA":11.5}	{"kVA":11.5}
+IB2400355321	lo	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}	[{"kVA":12,"kW":12},{"kVA":12,"kW":12}]	[{"kVA":12,"kW":12}]	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}
+IB2400410218	lo	{"kVA":8.5}	{"kVA":8.5}	[{"kVA":8.5},{"kVA":8.5}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2400429380	lo	null	{"kVA":400}	[]	[{"kVA":400}]	{"kVA":400}	{"kVA":400}
+IB2400434949	lo	{"kVA":45,"kW":36}	{"kVA":45,"kW":36}	[{"kVA":45,"kW":36},{"kVA":45}]	[{"kVA":45,"kW":36}]	{"kVA":45,"kW":36}	{"kVA":45,"kW":36}
+IB2400457172	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":13}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2400475145	lo	null	{"kVA":8}	[{"kVA":8},{"kVA":10}]	[{"kVA":8}]	{"kVA":10,"fromOther":true}	{"kVA":10,"fromOther":true}
+IB2400514819	lo	null	{"kVA":12,"kW":12}	[{"kVA":12,"kW":12},{"kVA":15}]	[{"kVA":12,"kW":12}]	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}
+IB2400606080	lo	null	{"kW":40,"kVA":50}	[]	[{"kW":40,"kVA":50}]	{"kW":40,"kVA":50}	{"kW":40,"kVA":50}
+IB2500118283	lo	{"kVA":12}	{"kVA":12}	[{"kVA":12},{"kVA":12}]	[{"kVA":12}]	{"kVA":12}	{"kVA":12}
+IB2500118294	lo	{"kVA":12}	{"kVA":12}	[{"kVA":12},{"kVA":12}]	[{"kVA":12}]	{"kVA":12}	{"kVA":12}
+IB2500177769	lo	{"kVA":320}	{"kVA":320}	[{"kVA":320},{"kVA":360}]	[{"kVA":320}]	{"kVA":320}	{"kVA":320}
+IB2500342833	lo	{"kVA":60}	{"kVA":60}	[{"kVA":60},{"kVA":60},{"kVA":60}]	[{"kVA":60},{"kVA":60}]	{"kVA":60}	{"kVA":60}
+IB2500376934	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":10.8}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2500395874	lo	null	{"kVA":300}	[]	[{"kVA":300}]	{"kVA":300}	{"kVA":300}
+IB2500405459	lo	{"kVA":750}	{"kVA":750}	[{"kVA":750},{"kVA":750}]	[{"kVA":750}]	{"kVA":750}	{"kVA":750}
+IB2500442970	lo	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}	[{"kVA":12,"kW":12},{"kVA":13,"kW":13}]	[{"kVA":12,"kW":12}]	{"kVA":13,"kW":13,"fromOther":true}	{"kVA":13,"kW":13,"fromOther":true}
+IB2500471911	lo	null	{"kVA":12,"kW":12}	[{"kVA":12,"kW":12},{"kVA":15}]	[{"kVA":12,"kW":12}]	{"kVA":12,"kW":12}	{"kVA":12,"kW":12}
+IB2500476713	lo	null	{"kVA":13}	[{"kVA":13},{"kVA":15}]	[{"kVA":13}]	{"kVA":13}	{"kVA":13}
+IB2500626302	lo	null	{"kVA":500,"kW":400}	[]	[{"kVA":500,"kW":400}]	{"kVA":500,"kW":400}	{"kVA":500,"kW":400}
+IB2600280799	lo	null	{"kVA":8.5}	[{"kVA":8.5},{"kVA":10.8}]	[{"kVA":8.5}]	{"kVA":8.5}	{"kVA":8.5}
+IB2600308125	lo	null	{"kVA":350,"kW":280}	[]	[{"kVA":350,"kW":280}]	{"kVA":350,"kW":280}	{"kVA":350,"kW":280}
+IB2600350175	lo	{"kVA":825}	{"kVA":825}	[{"kVA":825},{"kVA":825}]	[{"kVA":825}]	{"kVA":825}	{"kVA":825}
+IB2600395994	lo	null	{"kVA":750}	[]	[{"kVA":750}]	{"kVA":750}	{"kVA":750}
+
+# B. Lượt top 30 đổi (do-gop cùng bidhist 19:23:10Z, 1.112 lượt, 0 lỗi mỗi bên): 1.109 y hệt
+luot	hang1_truoc	hang1_sau	ra	vao
+IB2400159665#0	xingguang-jiangsu|ZS195|STC8	acepow-fuan|YN25GB|BC164C		acepow-fuan|YN25GB|BC164C; comappower|V1505E2BG|; ettes-power|403D11G★|; mecca-power|3TNV82ABGGE|; suneco-linyi|V1505E2BG|ECO12K; walter-yangzhou|SP103NE|; yanan-power|V1505E2BG|; lees-power|YD380DJP192|; lees-power|YD385DJP193|; lees-power|YD385DJP194|
+IB2400514819#0	geko-gemmingen|S4L2|	geko-gemmingen|S4L2|	airman|D1503|; agg-power|403A15G1|; kubota-japan|D1703|; cgm-italia|3TNV88FUGB|	
+IB2500471911#0	geko-gemmingen|S4L2|	geko-gemmingen|S4L2|	airman|D1503|; cgm-italia|3TNV88FUGB|	
