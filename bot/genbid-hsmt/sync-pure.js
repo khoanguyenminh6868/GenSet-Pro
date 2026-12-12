@@ -1366,6 +1366,7 @@ function investorDoc({ code, detail, row, areas = [], agencies = [], types = [],
 // không làm mới bản đã có). Doc "không có trên trang" (notFound) cũng tính là đã lấy. Mã lỗi gần đây (tried[id] = { at, why })
 // thử lại sau INVESTOR_RETRY_DAYS ngày.
 const INVESTOR_RETRY_DAYS = 7;
+const INVESTOR_STOP_HOURS = 12; // bị chặn (xác minh, 401 / 403 / 429): MỌI máy thôi thử trong chừng này giờ (investorround.stoppedAt)
 function investorTargets(codes, have, { now = Date.now(), tried = {} } = {}) {
   const out = [], seen = new Set();
   for (const c of codes || []) {
@@ -1386,6 +1387,17 @@ function investorCodesOf(bidhist, tenders) {
   for (const t of tenders || []) if (t) list.push([t.investorCode, t.publicDate || ""]);
   return list.filter(([c]) => c).sort((a, b) => String(b[1]).localeCompare(String(a[1]))).map(([c]) => c);
 }
+// Trang kết quả tìm mã (`ebidOrgInfos`: content[] + totalElements / totalPages / last, như các trang kết quả khác của muasamcong) đã
+// chứa HẾT kết quả chưa? Tìm theo mã là "chứa" nên có thể trả nhiều chi nhánh; mã đúng không nằm trang đầu thì KHÔNG được ghi
+// "không có trên trang" (doc notFound không bao giờ đọc lại). Chưa chắc (không có số tổng) thì coi trang đầy 10 dòng là chưa hết.
+function investorLookupComplete(page, size = 10) {
+  const rows = Array.isArray(page?.content) ? page.content : [];
+  if (page?.last === true) return true;
+  const pages = Number(page?.totalPages), total = Number(page?.totalElements);
+  if (page?.totalPages != null && Number.isFinite(pages)) return pages <= 1;
+  if (page?.totalElements != null && Number.isFinite(total)) return total <= rows.length;
+  return rows.length < size;
+}
 // Bản mới thay bản cũ? Không: lượt làm mới mà trang không còn thấy mã (notFound) thì GIỮ bản cũ có dữ liệu (lỗi giữ bản cũ).
 const investorKeep = (old, fresh) => (!fresh || (fresh.notFound && old && !old.notFound) ? null : fresh);
 // Lịch (Khoa 12/12/2026 qua điều phối: KHÔNG lịch tháng): chạy SAU lượt Sync theo lịch trong ngày (máy nào Sync cũng được), ngày
@@ -1403,11 +1415,14 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
   const next = sorted.find((s) => at(s) > mins);
   if (next && at(next) - mins < gapMin) return no(`sắp tới Sync ${next}`);
   if (round && round.host && round.host !== host && Date.parse(round.leaseUntil) > now) return no(`máy ${round.host} đang làm`);
+  // Máy nào bị chặn thì máy khác cũng nghỉ (stoppedAt ghi ở investorround, không chỉ ở tệp của máy bị chặn).
+  const stopAt = Date.parse(round?.stoppedAt || "");
+  if (round?.stopWhy && Number.isFinite(stopAt) && now - stopAt < INVESTOR_STOP_HOURS * 3600e3 && now >= stopAt) return no(`bị chặn lúc ${round.stoppedAt} (${round.stopWhy}), nghỉ ${INVESTOR_STOP_HOURS} giờ`);
   return { due: true, why: "" };
 }
 
 module.exports = {
-  INVESTOR_RETRY_DAYS, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_RETRY_DAYS, INVESTOR_STOP_HOURS, investorLookupComplete, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

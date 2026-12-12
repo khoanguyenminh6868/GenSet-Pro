@@ -129,3 +129,33 @@ test("điện thoại cơ quan / website: chỉ số bàn, tổng đài; web kh�
   assert.equal(P.investorId("0100109106-001"), "0100109106-001");
   assert.equal(P.investorId("x"), "");
 });
+
+// Soát #1501 N1: tìm theo mã là "chứa" (nhiều chi nhánh); mã đúng không ở trang đầu thì KHÔNG được coi là "không có trên trang".
+test("trang kết quả tìm mã: chỉ coi là đã hết khi không còn trang nào khác (không ghi notFound oan)", () => {
+  const rows = (n) => Array.from({ length: n }, (_, i) => ({ orgCode: `vn0100000${i}-00${i}` })); // dữ liệu GIẢ
+  assert.equal(P.investorLookupComplete({ content: [], totalElements: 0, totalPages: 0, last: true }), true); // không khớp gì: notFound thật
+  assert.equal(P.investorLookupComplete({ content: rows(3), totalElements: 3, totalPages: 1, last: true }), true);
+  assert.equal(P.investorLookupComplete({ content: rows(10), totalElements: 37, totalPages: 4, last: false }), false); // còn trang khác
+  assert.equal(P.investorLookupComplete({ content: rows(10), totalElements: 37 }), false); // chỉ có số tổng
+  assert.equal(P.investorLookupComplete({ content: rows(10), totalPages: 4 }), false); // chỉ có số trang
+  assert.equal(P.investorLookupComplete({ content: rows(2), totalElements: 2 }), true);
+  // Không có số tổng nào: trang đầy 10 dòng coi là chưa hết, ít hơn thì hết.
+  assert.equal(P.investorLookupComplete({ content: rows(10) }), false);
+  assert.equal(P.investorLookupComplete({ content: rows(4) }), true);
+  assert.equal(P.investorLookupComplete(null), true); // không có gì để đọc tiếp
+});
+
+// Soát #1501 N3: bị chặn thì MỌI máy nghỉ 12 giờ (investorround.stoppedAt), không chỉ máy bị chặn.
+test("lịch: máy khác tôn trọng stoppedAt 12 giờ của investorround; qua 12 giờ hoặc không bị chặn thì chạy", () => {
+  const base = { now: vn("2026-12-01 12:00"), slots: SLOTS, host: "PC1", lastSync: "2026-12-01 10:10" };
+  const stopped = (h) => ({ host: "sandbox", leaseUntil: "2026-12-01T00:00:00Z", stoppedAt: new Date(vn("2026-12-01 12:00") - h * 3600e3).toISOString(), stopWhy: "muasamcong trả HTTP 429" });
+  const r = P.investorDue({ ...base, round: stopped(3) });
+  assert.equal(r.due, false);
+  assert.match(r.why, /bị chặn lúc .*HTTP 429.*nghỉ 12 giờ/);
+  assert.equal(P.investorDue({ ...base, round: stopped(11.9) }).due, false);
+  assert.equal(P.investorDue({ ...base, round: stopped(12.1) }).due, true);
+  assert.equal(P.investorDue({ ...base, round: { ...stopped(3), stoppedAt: "", stopWhy: "" } }).due, true); // đã xoá sau lượt thành công
+  assert.equal(P.investorDue({ ...base, round: { host: "PC1", doneAt: "x" } }).due, true);
+  // Chính máy bị chặn cũng nghỉ (cùng quy tắc, không chỉ tệp của máy).
+  assert.equal(P.investorDue({ ...base, host: "sandbox", round: stopped(1) }).due, false);
+});

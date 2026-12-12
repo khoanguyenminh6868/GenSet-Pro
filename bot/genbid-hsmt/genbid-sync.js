@@ -61,7 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  INVESTOR_LIST_URL, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorLookupComplete, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -2483,6 +2483,7 @@ async function runFinish() {
 const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { checkedSync, nextAt } của máy này (GenBid-Bot.ps1 đọc)
 const INVESTOR_GAP_MS = 5000;
 class SiteStop extends Error {}
+class MorePages extends Error {} // mã khớp "chứa" nhiều đơn vị mà trang đầu không có đúng mã: không ghi notFound, thử lại sau
 async function investorCodes() {
   // Mã chủ đầu tư của mọi gói máy phát đã biết (bidhist + danh sách gói đang theo dõi), gói mới trước.
   return investorCodesOf((await allDocs("bidhist")).map((d) => d.data), (await doc("feed", "current"))?.tenders || []);
@@ -2498,8 +2499,9 @@ async function investorOne(page, seen, code) {
   const list = page.waitForResponse((r) => /tenderer\/um\/lookup-orgInfo/.test(r.url()) && String(r.request().postData() || "").includes(code), { timeout: 45000 });
   await box.fill(code);
   await box.press("Enter");
-  const rows = ((await (await list).json())?.ebidOrgInfos?.content) || [];
+  const found = (await (await list).json())?.ebidOrgInfos, rows = Array.isArray(found?.content) ? found.content : [];
   const row = rows.find((r) => String(r?.orgCode || "").replace(/^vn/i, "").toLowerCase() === code.toLowerCase());
+  if (!row && !investorLookupComplete(found)) throw new MorePages(`kết quả tìm mã nhiều hơn một trang (${rows.length} dòng), không thấy đúng mã ở trang đầu`);
   if (!row) return { code, notFound: true, fetchedAt: now(), src: INVESTOR_LIST_URL };
   await page.waitForTimeout(1200);
   // Thẻ kết quả: dòng mã "vn<mã>" (h4) + tên đơn vị (h2, bấm được) → trang chi tiết "detail-cdt".
@@ -2574,7 +2576,7 @@ async function runInvestors() {
         } catch (e) {
           if (e instanceof SiteStop) { stop = e.message; break; }
           if (stop) break;
-          failed++; streak++;
+          failed++; if (!(e instanceof MorePages)) streak++; // không phải lỗi mạng / trang: không tính vào "3 mã lỗi liên tiếp"
           tried[code] = { at: now(), why: String(e.message).split("\n")[0].slice(0, 120) };
           log(`  ${code}: lỗi ${tried[code].why}`);
           if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
@@ -2589,10 +2591,10 @@ async function runInvestors() {
   if (!sample && !dry) {
     const finished = !stop && left <= 0;
     await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, leaseUntil: now(), lastRunAt: now(), left: Math.max(0, left),
-      ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : {}) } }]);
+      ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : { stoppedAt: "", stopWhy: "" }) } }]);
     // Hết mã mới sau mốc Sync này: GenBid-Bot.ps1 thôi khởi động lượt tới khi có Sync mới (checkedSync). Bị chặn (xác minh, 401 /
     // 403 / 429): máy này thôi thử trong 12 giờ.
-    writeJson(INVESTOR_FILE, { checkedSync: finished ? lastSync : "", nextAt: stop ? new Date(Date.now() + 12 * 3600e3).toISOString() : "" });
+    writeJson(INVESTOR_FILE, { checkedSync: finished ? lastSync : "", nextAt: stop ? new Date(Date.now() + INVESTOR_STOP_HOURS * 3600e3).toISOString() : "" });
   }
   return `Chủ đầu tư: ${targets.length} mã mới cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
 }
