@@ -155,6 +155,16 @@ const sameSite = (u, host, lang) => /^https?:/.test(u) && hostOf(u) === host && 
 //   categories of one make share that make's turns.
 // Within a group: a power in the address or text, then pages that look like one model or series, then the rest; links
 // seen on a page go before addresses only the sitemap names.
+// Before all that, pages of one machine go before list pages (trinh-cao lần 3, soát #1478 lần 2 N1): a list, a page of
+// a list, a category / brand / tag / search page or a keyword page ("<words>_sp") is read only when no other page is
+// waiting (the menu still takes its turns). keypower.com makes thousands of keyword and paging addresses with "300kw" in
+// them, which ranked with the machine pages: 1,845 of the 5,000 pages read were lists repeating machines that have
+// their own page, and ~140 machine pages were never reached.
+// A list address (path without ".html", or its query): "_sp" / "_sp_2" keyword pages, "_c23" / "_c23_2" / "_br1_2"
+// category and brand pages, "products_9" / "product-2" (a small page number; "Products-38737575" is one product),
+// "/page/33/", "?page=2", ".../category/", ".../tag/", ".../search/", "...-list".
+export const LIST_URL = /(_sp(_\d+)?|_(c|br)\d+(_\d+)?|\bproducts?[_-]\d{1,3}|\/page\/\d+|\/(category|categories|product-category|tag|tags|search|list)(\/.*)?|[-_]list)\/?$|[?&](page|paged|pg)=\d+/i;
+export const isListUrl = (u) => { try { const x = new URL(String(u).replace(/#0kva$/, "")); return LIST_URL.test(x.pathname.replace(/\.html?$/i, "") + x.search); } catch { return false; } };
 const MAKE_IN_URL = /(cummins|perkins|weichai|yuchai|sdec|shangchai|deutz|volvo|mtu|mitsubishi|doosan|hyundai|baudouin|kubota|yanmar|isuzu|ricardo|fawde|lovol|scania|kohler|iveco|fpt)/i;
 const bareUrl = (u) => String(u || "").replace(/#0kva$/, "").replace(/\/$/, "");
 // One page however a site writes its address: http / https, with or without "www." / "m.", with or without the last "/"
@@ -172,7 +182,7 @@ export function crawlQueue() {
     const group = start && !strong ? "menu" : make ? make.toLowerCase() : from ?? "sitemap";
     const sub = group + " " + (from ?? "");
     for (const g of [group, sub]) if (!reads.has(g)) reads.set(g, { n: 0, seq: seq++ });
-    items.set(k, { url: u, from, group, sub, seq: seq++, rank: (from === null ? 3 : 0) + (strong ? 0 : MODELISH.test(u) ? 1 : 2) });
+    items.set(k, { url: u, from, group, sub, seq: seq++, tier: isListUrl(u) ? 1 : 0, rank: (from === null ? 3 : 0) + (strong ? 0 : MODELISH.test(u) ? 1 : 2) });
   };
   const first = (ok) => { let best = null; for (const [k, x] of items) if (ok(x) && (!best || x.rank < best.x.rank || (x.rank === best.x.rank && x.seq < best.x.seq))) best = { k, x }; return best; };
   const next = () => {
@@ -180,11 +190,13 @@ export function crawlQueue() {
     const menu = first((x) => x.group === "menu");
     let pick = menuTurn ? menu : null;
     if (!pick) {
-      const left = [...items.values()].filter((x) => x.group !== "menu"), linked = (x) => x.from !== null;
+      const all = [...items.values()].filter((x) => x.group !== "menu"), linked = (x) => x.from !== null;
+      // Machine pages first: only the lowest tier waiting takes part.
+      const tier = Math.min(...all.map((x) => x.tier)), left = all.filter((x) => x.tier === tier);
       const least = (keys) => [...new Set(keys)].sort((a, b) => reads.get(a).n - reads.get(b).n || reads.get(a).seq - reads.get(b).seq)[0];
       const g = least(left.map((x) => x.group)), mine = left.filter((x) => x.group === g);
       const sub = least((mine.some(linked) ? mine.filter(linked) : mine).map((x) => x.sub));
-      pick = g === undefined ? menu : first((x) => x.sub === sub);
+      pick = g === undefined ? menu : first((x) => x.sub === sub && x.tier === tier);
     }
     menuTurn = !menuTurn;
     items.delete(pick.k); done.add(pick.k); reads.get(pick.x.group).n++; reads.get(pick.x.sub).n++;
@@ -217,13 +229,15 @@ async function readXml(url) {
 // Reads one site: the start pages, then the links in the order of crawlQueue, at most `max` pages. With `follow` false
 // only the start pages are read, and a page refused with 403 / 429 ends the reading (a chosen list is not pushed
 // through a site that refuses). Returns { read: addresses asked for, failed, fetched, fails: Map(why → count), ended }.
-// A site ends early (ended = why): its first page gives no answer even after the pauses of `retry`; a 429 (the site
+// A site ends early (ended = why): none of its start pages gives an answer, each asked again after the pauses of
+// `retry` (one start page that hangs while another answers ends nothing); a 429 (the site
 // asks us to slow down); `inARow` pages in a row with no answer or 401 / 403 / 429. Nothing is asked of it after that
 // (no sitemap, no old pages); crawl() keeps the old tables of every page not read.
 export async function readSite({ site, starts, max = Infinity, extra = [], onPage, stop = {}, follow = true, delay = 0, deadline = Infinity, getPage = get, readSitemap = sitemapUrls, retry = RETRY_MS, inARow = IN_A_ROW }) {
   const host = hostOf(site), q = crawlQueue(), asked = new Set(), seen = new Set(), failed = [], paths = new Map(), fails = new Map();
   const had = (u) => seen.has(urlKey(u));
   let cut = 0, ended = "", refused = null, row = 0, sitemapCut = "";
+  const silent = [];
   const limit = follow ? Math.min(max, PAGE_GUARD) : Infinity, time = () => !stop.done && Date.now() < deadline && !ended && !refused;
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   let lang = null, fetched = 0, answered = 0;
@@ -247,7 +261,9 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
       if (f.kind === "http" && !refuses) answered++;
       row = f.kind === "conn" || refuses ? row + 1 : 0;
       if (!follow) { if (f.kind === "http" && [403, 429].includes(f.status)) refused = u; return; }
-      if (!answered && f.kind === "conn") ended = `trang đầu không trả lời (${f.label}${retry.length ? `, thử ${retry.length + 1} lần` : ""})`;
+      // A start page with no answer ends nothing by itself (an old source page may hang while the home page answers,
+      // soát #1478 lần 2 N3): the site ends after the start pages when none of them answered (below).
+      if (!answered && f.kind === "conn") { if (start) silent.push(f.label); else ended = `trang đầu không trả lời (${f.label}${retry.length ? `, thử ${retry.length + 1} lần` : ""})`; }
       else if (f.kind === "http" && f.status === 429) ended = "HTTP 429: site đòi chậm lại, không đọc tiếp";
       else if (row >= inARow) ended = `${row} trang liền không trả lời / từ chối (lần cuối ${f.label})`;
       return;
@@ -260,8 +276,11 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
     onPage(page);
     if (follow) for (const l of linksOf(page.html, page.url, host, lang)) q.add(l, u, start);
   };
-  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s)) await open(s, true);
+  let tried = 0;
+  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s)) { tried++; await open(s, true); }
   if (refused) return { read: asked, failed, fetched, fails, refused };
+  if (follow && !ended && tried && !answered && silent.length === tried)
+    ended = `${tried > 1 ? `cả ${tried} trang bắt đầu` : "trang đầu"} không trả lời (${[...new Set(silent)].join(", ")}${retry.length ? `, thử ${retry.length + 1} lần mỗi trang` : ""})`;
   if (follow && fetched < limit && time()) { const sm = await readSitemap(site, host); sitemapCut = sm.cut || ""; for (const l of sm) q.add(l); }
   // A site where most addresses fail ends too: four addresses for each page of the limit.
   while (fetched < limit && asked.size < limit * 4 && time()) {
@@ -538,7 +557,7 @@ async function crawl(id, stop = {}) {
   // lines as the last one (a site that is down or blocks the crawler never wipes what was found before).
   // A company with a second website (otherWebsites: hichaipower.com of kaihua-genset) has each site crawled in turn,
   // each with its own page budget.
-  const found = [], pages = [], failed = [], asked = new Set(), hosts = new Set(), left = [], fails = new Map(), ended = [], notes = []; let fetched = 0, n = 101, refused = null;
+  const found = [], pages = [], fresh = [], failed = [], asked = new Set(), hosts = new Set(), left = [], fails = new Map(), ended = [], notes = []; let fetched = 0, n = 101, refused = null;
   const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
   const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [], oldUrls = [...new Set(old.map((t) => t.url))];
   const deadline = Date.now() + SOFT_MS;
@@ -550,10 +569,8 @@ async function crawl(id, stop = {}) {
     const r = await readSite({ site, starts, max: MAX, extra: oldUrls, stop, follow: !list, delay: DELAY, deadline, onPage: (page) => {
       const text = htmlToText(page.html), tables = tablesOf(text);
       if (!tables.length || tables.reduce((a, t) => a + t.rows.length, 0) < 2) return;
-      const title = pageTitle(page.html);
-      pages.push({ n, body: `URL: ${page.url}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n\n${text}\n` });
-      for (const t of tables) { delete t.sheet; found.push({ n, url: page.url, title, ...t }); }
-      n = nextPageNo(n);
+      for (const t of tables) delete t.sheet;
+      fresh.push({ url: page.url, title: pageTitle(page.html), list: isListUrl(page.url), tables, body: `URL: ${page.url}\nAccessed: ${new Date().toISOString().slice(0, 10)}\n\n${text}\n` });
     } });
     fetched += r.fetched; failed.push(...r.failed); for (const u of r.read) asked.add(u);
     refused ||= r.refused;
@@ -565,6 +582,11 @@ async function crawl(id, stop = {}) {
   const why = { fails, ended, notes };
   // Past its time limit: this supplier was reported as keeping its old tables, so nothing is written.
   if (stop.done) return { id, fetched, pages: 0, rows: 0, ...why };
+  // A page whose every table line (under the same header) is on a page kept already is not saved: machine pages are kept
+  // first, so a list page repeating them goes, and a list page with one line of its own stays whole (dropRepeats).
+  const { kept, dropped } = dropRepeats(fresh);
+  for (const p of kept) { pages.push({ n, body: p.body }); for (const t of p.tables) found.push({ n, url: p.url, title: p.title, ...t }); n = nextPageNo(n); }
+  const droppedRows = dropped.reduce((a, p) => a + p.tables.reduce((b, t) => b + t.rows.length, 0), 0);
   // A page that did not answer this time keeps its tables, even when other pages make up the number of lines. So does a
   // page of the same site this crawl did not come to: past the page budget is not gone.
   const askedKeys = new Set([...asked].map(urlKey)), unread = oldUrls.filter((u) => hosts.has(hostOf(u)) && !askedKeys.has(urlKey(u)));
@@ -572,8 +594,9 @@ async function crawl(id, stop = {}) {
   found.push(...back.found); pages.push(...back.pages);
   const rows = found.reduce((a, t) => a + t.rows.length, 0);
   const oldRows = old.reduce((a, t) => a + t.rows.length, 0);
-  const more = { left, refused, carried: back.pages.length, ...why };
-  if ((rows < oldRows && !(FORCE && only.length)) || (!rows && !oldRows && fs.existsSync(specFile))) return { id, fetched, pages: pages.length, rows, kept: oldRows, ...more };
+  const more = { left, refused, carried: back.pages.length, repeats: dropped.length, ...why };
+  // The lines of a page left out as a repeat are still on another page: they count for "fewer lines than last time".
+  if ((rows + droppedRows < oldRows && !(FORCE && only.length)) || (!rows && !oldRows && fs.existsSync(specFile))) return { id, fetched, pages: pages.length, rows, kept: oldRows, ...more };
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (isPageNo(fileNo(f))) fs.rmSync(path.join(dir, f));
   if (pages.length) fs.mkdirSync(dir, { recursive: true });
   for (const p of pages) fs.writeFileSync(path.join(dir, `${p.n}.md`), p.body, "utf8");
@@ -582,12 +605,36 @@ async function crawl(id, stop = {}) {
   return { id, fetched, pages: pages.length, rows, ...more };
 }
 
+// Pages read with tables ({ url, title, list, tables: [{ header, rows }] }) → { kept, dropped }. A list page (isListUrl)
+// is dropped when every line of its tables, under the same header lines, the same page title and the same frequency /
+// fuel words in the address, is on a page kept before it; pages of one machine are taken first,
+// then list pages, each in reading order. So nothing only a list page has is lost: such a page stays whole.
+export function dropRepeats(pages) {
+  const order = pages.map((p, i) => ({ p, i })).sort((a, b) => Number(!!a.p.list) - Number(!!b.p.list) || a.i - b.i);
+  const have = new Set(), drop = new Set();
+  // web/catalog.js reads more of a page than its lines: the engine make ("tên trang") and the frequency from the page
+  // title, the fuel from the title and the address. So the title is part of every line (keypower list pages: 1,852 with
+  // 897 titles, "CUMMINS Series suppliers,50Hz manufacturer"; without the title, 343 records lost their make in a trial),
+  // and so are the frequency / fuel words of the address.
+  const ctx = (p) => [...new Set((String(p.url || "").toLowerCase().match(/(?<![0-9])[56]0\s*-?hz(?![a-z])|(?<![a-z])((bio)?gas|lpg|lng|cng|dual|petrol|gasoline)(?![a-z])/g) || []).map((x) => x.replace(/[\s-]/g, "")))].sort().join(",");
+  const keys = (p) => { const c = `${ctx(p)}\n${p.title || ""}`; return p.tables.flatMap((t) => t.rows.map((r) => `${c}\n${(t.header || []).join("\n")}\n\u0000${r}`)); };
+  // Only a list page is left out: two pages of machines with the same lines (one table on every page of a series) stay,
+  // since the catalog reads more of a page than its lines (measured 12/12/2026 on every specs/: dropping those changed
+  // 165 records of 8 suppliers).
+  for (const { p, i } of order) {
+    const k = keys(p);
+    if (p.list && k.length && k.every((x) => have.has(x))) { drop.add(i); continue; }
+    for (const x of k) have.add(x);
+  }
+  return { kept: pages.filter((_, i) => !drop.has(i)), dropped: pages.filter((_, i) => drop.has(i)) };
+}
+
 // The result line of one supplier. supplier-crawl.yml reads "<id>: <N> trang đọc" (N = 0 → the run is red), so that
 // start stays as it is. Then why pages failed ("lỗi: 103 × hết giờ kết nối (UND_ERR_CONNECT_TIMEOUT)") and why a site
 // ended early ("DỪNG www.x.com: …"), so a run that read nothing says why.
 export function resultLine(r) {
   const fails = r.fails && r.fails.size ? `, lỗi: ${tallyText(r.fails)}` : "";
-  return `${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${fails}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${(r.notes || []).map((x) => `, ${x}`).join("")}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`;
+  return `${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${r.repeats ? `, bỏ ${r.repeats} trang mà mọi dòng đã có ở trang khác` : ""}${fails}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${(r.notes || []).map((x) => `, ${x}`).join("")}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

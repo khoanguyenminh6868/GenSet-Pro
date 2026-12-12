@@ -55,7 +55,7 @@ test("trang đầu không trả lời: thử lại theo `retry` rồi dừng sit
   assert.deepEqual(got, [B, B, B], "trang đầu hỏi 3 lần (1 + 2 lần thử lại), không gì khác");
   assert.equal(sitemap, 0);
   assert.equal(r.fetched, 0);
-  assert.match(r.ended, /trang đầu không trả lời \(hết giờ kết nối \(UND_ERR_CONNECT_TIMEOUT\), thử 3 lần\)/);
+  assert.match(r.ended, /trang đầu không trả lời \(hết giờ kết nối \(UND_ERR_CONNECT_TIMEOUT\), thử 3 lần mỗi trang\)/);
   assert.equal(tallyText(r.fails), "1 × hết giờ kết nối (UND_ERR_CONNECT_TIMEOUT)");
   // Có giãn cách: lần thử lại sau một khoảng nghỉ.
   const t0 = Date.now();
