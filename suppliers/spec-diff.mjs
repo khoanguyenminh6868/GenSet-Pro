@@ -71,7 +71,8 @@ export function gensetRecords({ C, S }) {
   if (!C.gensetsOf) return m;
   for (const s of S) {
     if (s.status === "incomplete") continue;
-    for (const o of C.gensetsOf(s)) m.set([o.supplierId, o.n, o.table, o.row, o.kind].join("|") + "#0", o);
+    // `column` (GENSET_SHEETS `columns`, ncc-0-model-tiep): một tổ máy mỗi cột cùng bảng, row null; không có cột thì khoá như cũ.
+    for (const o of C.gensetsOf(s)) m.set([o.supplierId, o.n, o.table, o.row, o.kind, ...(o.column != null ? [o.column] : [])].join("|") + "#0", o);
   }
   return m;
 }
