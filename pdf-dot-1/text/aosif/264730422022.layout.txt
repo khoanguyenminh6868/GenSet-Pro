@@ -1,0 +1,257 @@
+General Performance Data
+
+Prime Power               325KVA/260KW                              Brand         Doosan
+
+Stand by Power            360KVA/288KW   Engine                     Model         DP126CA
+
+Frequency/Speed           50Hz/1500rpm   Control module             Deepsea 6120
+                                         Rated Current
+Rated Power Factor(cosφ)    0.8          Capacity of Breaker               469A
+                                         Starting Voltage
+Standard Voltage            230V/400V                                      630A
+
+Phases                      3                                              DC24V
+
+Fuel consumption                         Standards followed
+
+Rated output      Fuel consumption rate  ISO9001                    ISO14001
+
+100%Standby       * g/KW.h       76L/h   ISO8528                    ISO12100
+
+100%Prime         * g/KW.h       69L/h   ISO13849                   EN12601
+
+75%Prime          * g/KW.h       53L/h   GB12786                    GB/T2820
+
+50%Prime          * g/KW.h       38L/h   IEC60034                   IEC60204
+
+25%Prime          * g/KW.h       21L/h   CE                         RETIE
+
+                                         Dimensions and Weights
+
+                                         Type                       Open          Silent
+
+                                         Length(mm)
+
+                                         Width(mm)
+
+                                         Height(mm)
+
+                                         Weight(kg)
+
+                                         Base fuel tank volume (L)
+Engine specification
+
+Basic parameter                      Doosan           Air induction system                     2.16 kPa
+Manufacturer                        DP086CE           Max Intake Restriction (Clean Filter)    6.23 kPa
+Model                                                 Max Intake Restriction (Dirty Filter)   0.125 kPa
+No. of cylinder                           6           Max Static Pressure after Radiator
+Type                                  In-line         Exhaust system                           5.9 kPa
+Prime Power                         292 kWm           Max Exhaust Back Pressure                Dry type
+Standby Power                       321 kWm           Exhaust System Type                      exhaust
+Induction system               Turbo charged &                                                manifold
+Governor                          Intercooled         Cooling system
+Bore x Stroke                                         Coolant capacity                          23.0 L
+Displacement                            ECU           ---Engine only                            53.0 L
+Compression ratio                123×155 mm           ---with radiator
+Oil Capacity(Total)               11.051 liters       Water Temperature                         110°C
+Coolant Capacity(Engine only)                         - Maximum for standby and Prime           40.0°C
+Cranking Motor Voltage                16.5:1          - Before start of full load            Centrifugal
+Fuel System                            44 L           Water pump                             type driven
+Injection System                      23.0 L                                                  by Pulley
+Max Fuel Return Restriction           DC24V
+
+                                     Bosch C
+                               0-1.2 bar (Abs.)
+
+Lubrication system
+
+Oil Capacity                   Max.44 liters, Min.20  Electric system                        24V × 80A
+                               liters                 Battery Charging Alternator
+                                                      System Voltage                             24V
+Lubrication Method                 Forced-feed        Starting motor
+                               lubrication by gear    Battery Capacity                       24V × 6.0
+                                                                                                  kW
+                                        pump          Voltage Regulator
+                                                                                               200 Ah
+Oil Filter                     Full flow, cartridge
+                                         type                                                  Built-in
+                                                                                               type IC
+Max Oil Temperature                  130°C                                                   regulator
+
+Oil Pressure @ Idle Speed         100 kPa
+
+Oil Pressure @ Governed Speed     300 kPa
+
+Alternator specification                              Battery recharge system, negative ground 45ampere
+
+Phases                         3                      Coating                      Vacuum impregnation
+                                                      Insulation class                          H
+Poles                          4                      Protection
+                                                      Excitation system                       IP23
+Power factor(cosφ)             0.8                    Bearing                            Self-excited
+                                                      Coupling                         Single Bearing
+Winding connection             Star                                                     Flexible disc
+
+Winding pitch                  2/3
+
+Voltage regulator type         AVR
+   Control system Introduction
+
+   Deepsea 6120 Auto start & auto mains                        Key Features:
+   failure control panel
+                                                             ● Auto start/stop, load transfer and alarming
+Deepsea 6120 is an auto mains failure controller for single    of generator
+generator, it can monitor and protect the generator
+working all the time. it has a LCD display which clearly     ● Remote start on or off load
+shows the status of the engine. this controller include      ● With hierarchical loading function
+seven inputs and six outputs. This controller can also be    ● Multiple start/stop cycles can be preset
+programmed using the front panel or by using DSE             ● 3 phase generator and mains voltage monitoring.
+configuration Suite PC software                              ● Generator/load power detection(kW, kVA, kVAr PF)
+                                                             ● Overload protection (kW)
+   ①Emergency stop button                                    ● Load current monitoring and protection
+                                                             ● Engine speed protection
+⑤  ②Power switch                                             ● Engine pre-heat
+                                                             ● Engine start idle & stop idle
+   ③Power indicator                                          ● Battery voltage monitoring
+                                                             ● Start under the low battery
+   ④Operation buttons                                        ● 4 active outputs
+                                                             ● 4 digital inputs and 3 analogue inputs.
+   ④ ③② ① ⑤LCD display                                       ● 6 Custom digital input
+                                                             ● 6 outputs(4 configurable on magnetic pick-up,
+   ⑥⑦ ⑧
+                                                               6 configurable on Canbus version)
+                                             ⑨     ⑩         ● DSE2130,DSE2157,DSE2548 expansion module
+
+   ⑥Voltage and frequency trimmer               ⑨MCB           can be connected
+   ⑦Governor                                    ⑩Relay       ● Support 0-10V or 4-20mA oil pressure sensor
+   ⑧Charger
+
+   Main features:                                              Protection:
+
+● Multi language display                                     ● Two sets of protection parameters can be preset
+● Mains failure self starting                                ● Normal alarm, electrical trip and shutdown alarm can be
+● The running time of the engine can be recorded to
+                                                               set to effectively monitor the engine speed,oil pressure,
+  facilitate the maintenance and repair of the unit            water temperature and oil level, as well as the frequency,
+● User-friendly set-up and button layout                       voltage, current and power of the alternator, for
+● LCD display can display multiple parameters at the           complete engine/alternator protection
+                                                             ● Low Oil Pressure
+  same time                                                  ● High water Temperature
+● Support EFI engine                                         ● High voltage and low voltage
+● IP65 rating (with optional gasket)                         ● Overspeed
+● PC and front panel configuration                           ● Emergency stop
+● 100 event records                                          ● Fail to start
+● Data recording and trend analysis
+AOSIF Soundproof Canopy Introduction:
+
+ Standard Type：                                                      ● The sufficient air in & out design ensure long-term and
+                                                                        stable operation of the unit
+● The arc angle structure makes the appearance beautiful and
+   not easy to bump                                                  ● Isolation net is designed for air inlet, exhaust outlet and
+                                                                        muffler outlet to prevent objects from entering the unit
+● High quality coating powder, chemical surface treatment &
+  100-120um coating thickness greatly improving the anti-            ● High density foam used inside effectively reduces noise
+  corrosion and anti rust level
+                                                                       Ceiling Lighting is equipped for easy operation
+● Stainless steel hinge & door lock are beautiful and anti-rust
+                                                                     ● The built-in base fuel tank with fuel filler set on the shell
+● 2.0mm cold rolled plate used makes the body more solid                facilitates refueling
+
+● The bottom forklift and loading port design enables easy           ● Models above medium power range are designed with top
+   loading and unloading                                                hoisting mechanism to facilitate transportation of the unit.
+
+  The drainage outlets are all connected to the outside for easy
+  operation
+
+ Imitated container type：                                            ● The shell base is independent from the unit with 3mm thick
+                                                                        checkered steel plate floor, which is beautiful & antiskid, and
+● The shell is made of 3.0mm hot rolled steel plate so as to            is convenient for overhaul & maintenance of the unit
+   withstand the lifting capacity of 15-ton without deformation
+                                                                     ● The door handle, lock and hinge are all made of stainless
+● The switch cabinet and control panel are respectively set             steel to avoid rusting
+   on both sides of the shell for easy maintenance & operation
+                                                                     ● The air out louver made of the mesh plate with podwer
+● The shell looks similar to standard container, and can be             coating and pasted with high-density glass fiber is beautiful
+   loaded into 40HQ container for transportation, which is              and not easy to rust, and can further reduce the noise
+   convenient for shipping
+                                                                        Isolation net is designed for air inlet, exhaust outlet and
+● The lifting eye holes are designed on the top same as the             muffler outlet to prevent objects from entering the unit
+   standard container for easy handling
+                                                                     ● The sufficient air in & out design ensure long-term and
+● High density foam used inside effectively reduces noise               stable operation of the unit
+
+   The built-in base fuel tank with fuel filler set on the shell     ● The drainage outlets are all connected to the outside for easy
+   facilitates refueling                                                operation
+
+● Double emergency stop button set on different surfaces             ● Ceiling Lighting is equipped for easy operation
+   enables quick response to operation requirements
+
+ Standard container type：                                            ● The switch cabinet and control panel are respectively set
+                                                                        on both sides of the shell for easy maintenance & operation
+● Can be shipped on board directly during transportation
+                                                                     ● The air in & out louver made of the mesh plate with podwer
+● The mesh plate with podwer coating and inner pasted with              coating and pasted with high-density glass fiber is beautiful
+   high-density glass fiber is installed inside the shell, which is     and not easy to rust, and can further reduce the noise
+   beautiful and anti-rust, and can further reduce the noise
+                                                                     ● Isolation net is designed for air inlet, exhaust outlet and
+● 3mm thick checkered steel plate floor is beautiful & antiskid,        muffler outlet to prevent objects from entering the unit
+   and is convenient for overhaul & maintenance of the unit
+                                                                       The sufficient air in & out design ensure long-term and
+● Double emergency stop button set on different surfaces                stable operation of the unit
+   enables quick response to operation requirements
+                                                                     ● The drainage outlets are all connected to the outside for easy
+● The independent daily fuel tank can be designed to put                operation
+   inside to meet requirements of continuous operation
+                                                                     ● Ceiling Lighting is equipped for easy operation
+   The fuel filler is set on the shell to facilitate refueling
+Decomposition diagram introduction of AOSIF Typical Canopy
+
+Standard supply scope:                              ① Engine
+                                                    ② AC Alternator
+ ⑧                                                  ③ Cooling Radiator
+ ⑨                                                  ④ Auto Start Control Panel
+ ⑩                                                  ⑤ Main Ciruit Breaker
+                                                    ⑥ Built in Shock Pad
+                                                    ⑦ High Strength Frame
+                                                    ⑧ Exhaust silencer
+                                                    ⑨ Bellow
+                                                    ⑩ Starting battery
+
+Optional supply scope:
+
+Genset                      Engine                  Alternator               Control system
+
+● Tool box                  ● Fuel heater           ● Temp. detector for     ● ATS
+● Base fuel tank            ● Fuel and water            winding and bearing  ● Synchronization
+● External daily fuel tank
+● Trailer                      separator            ● PMG                       System
+                                                    ● Antirust, mildew and   ● Adjustable earth relay
+Breaker                     Fuel system
+                                                       salt fog treatment    Cooling system
+● ABB                       ● Low fuel level alarm  ● Anti condensation
+● Schneider                 ● Auto Fuel Pump                                 ● Elec.coolant Heater
+                            ● T Vlave                  heater
+
+                                                    Lub-oil system
+
+                                                    ● Lub oil heater
+                                                    ● Temp.-sensor
+                                                    ● Oil drain Pump
+                ● AOSIF Engineering provides a full line of brand new and high quality products.
+                ● Each unit passes strictly loading test in factory before shipment.
+                ● Quality Warranty is provided strictly in accordance with warranty terms.
+                ● Three level service guarantee: Aosif dealers, Service outlets of engine/alternator
+
+                   manufacturers, Aosif service team.
+
+严格按保修条款提供免费保修服务
+
+               XIAMEN AOSIF ENGINEERING LTD.
+
+                  Marketing Center: Unit 1001,No.1 of Cheng Yi North Street,Software Park Phase III ,Xiamen ,China;
+                  Factory: No.1088 Tangbian, Changtai Economic Development Zone, Zhangzhou,Fujian,China.
+                  Website: www.aosif.com
+
+                         You may get more information from our official account.
+                            Specifications are subject to change without notice.
+
