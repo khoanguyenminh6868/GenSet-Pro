@@ -4213,6 +4213,11 @@
     // 1104C-44TAG2") ghi tỉ số nén 18.3:1, 6 NCC khác ghi 18,2 / 18,23 và tờ họ 1104C-44TAG của Perkins [perkins-wuxi 2008] ghi 18.2:1.
     // Bỏ riêng ô đó, KHÔNG sửa thành 18.2, không đụng sameCompr / roundCompat / COMPR_SAME.
     { supplierId: "genlitec", n: 1016, model: "1104C-44TAG2", line: "| Compression Ratio | 18.3:1", act: "dropspec", keys: ["compr"], khoa: "Khoa chốt 30/11/2026", why: "[genlitec n1016] tỉ số nén 18.3:1 lệch 6 NCC khác (18,2 / 18,23) và tờ họ 1104C-44TAG của Perkins [perkins-wuxi 2008] ghi 18.2:1: bỏ riêng tỉ số nén" },
+    // genlitec (cào lại 12/12/2026): tên trang ghi một tần số, dòng "Frequency:" + "Speed:" của chính bảng ghi tần số kia; tần số theo
+    // dòng của bảng (điều phối 12/12/2026, soát cao-lai-15-ncc). `from` = tần số bộ đọc lấy từ tên trang.
+    ...[[433, "BF8M1015C-LA G1B", 60, 50], [465, "BF8M1015CP-LA G1B", 50, 60], [481, "BF8M1015CP-LA G2B", 50, 60], [493, "BF8M1015CP-LA G3B", 50, 60], [504, "HC12V132ZL-LAG2B", 50, 60]].map(([n, model, from, freq]) => ({
+      supplierId: "genlitec", n, model, line: `Frequency: ${freq}Hz`, act: "setfreq", from, freq, khoa: "điều phối 12/12/2026 (soát cao-lai-15-ncc)",
+      why: `[genlitec n${n}] tên trang ghi ${from}Hz nhưng bảng ghi "Frequency: ${freq}Hz" và "Speed: ${freq === 50 ? 1500 : 1800} RPM": tần số theo dòng của bảng` })),
     { supplierId: "gfe-power", n: 1023, model: "2206C-E13TAG2 L", line: "| Compression ratio | 16 3:1", act: "dropspec", keys: ["compr"], khoa: "Khoa 24/11/2026", why: "[gfe-power n1023] nguồn ghi tỉ số nén \"16 3:1\" (mất dấu chấm, không biết 16,3 hay 16): bỏ riêng tỉ số nén" },
     { supplierId: "huipu-power", n: 102, model: "PTAA1340G3", line: "| HP-K620 | 560 | 620 | PTAA1340G3 | 12 | 128*14 | 21.9 | 52.14 | 23 | 36 | 3700*1400*2080 | 4110", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[huipu-power n102] nguồn ghi đường kính × hành trình \"128*14\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "huipu-power", n: 102, model: "QTA4320G7", line: "| HP-K2200 | 2000 | 2200 | QTA4320G7 | 16 | 170*19 | 70.8 | 503.02 | 40 | 240 | 7000*2620*3390 | 17402", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[huipu-power n102] nguồn ghi đường kính × hành trình \"170*19\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
@@ -4756,6 +4761,9 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `setfreq` (cao-lai-15-ncc-2, điều phối 12/12/2026): trang tự mâu thuẫn tần số (tên trang ↔ dòng "Frequency" của chính bảng),
+      // tần số theo DÒNG của bảng; chỉ khi bản ghi đọc ra tần số `from` (nguồn đổi → giữ như đọc).
+      if (x.act === "setfreq") return o.freq === x.from ? { ...o, freq: x.freq } : o;
       // `setmodel` (GP_CGM_TONG, Khoa 08/12/2026): the engine code of a summary-table row is the one of the supplier's own datasheet: only an
       // ENGINE record read as `from` (the source changed → kept as read); the row's other figures stay.
       if (x.act === "setmodel") return o.kind === "engine" && keyOf(o.model) === keyOf(x.from) ? { ...o, model: x.to } : o;
