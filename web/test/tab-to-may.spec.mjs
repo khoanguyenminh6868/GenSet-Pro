@@ -38,8 +38,8 @@ async function allShown(page, sid, key) {
   let n = 0;
   for (const f of TM.FIELDS) {
     const xs = TM.itemsOf(f.id, m.fields[f.id], { supName: (x) => x, country: (x) => x });
-    // Trường trống: tên trường + "Nguồn không ghi" thấy ngay (to-may-tach-dong-co PR 2).
-    if (!xs.length) { await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toHaveText("Nguồn không ghi"); await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toBeVisible(); continue; }
+    // Trường trống: tên trường + "Chưa có số" thấy ngay (to-may-tach-dong-co PR 2).
+    if (!xs.length) { await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toHaveText("Chưa có số"); await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toBeVisible(); continue; }
     const dd = page.locator(`dd[data-tmf="${f.id}"]`);
     await expect(dd.locator(".tmval")).toHaveCount(xs.length);
     const text = await dd.innerText();

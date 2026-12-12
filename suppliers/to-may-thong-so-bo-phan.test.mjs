@@ -1,6 +1,6 @@
 // Chi tiết tổ máy hiện thông số chuẩn của ĐÚNG động cơ / đầu phát / BĐK đi kèm (to-may-tach-dong-co PR 2, Khoa 12/12/2026: "màn hình tổ
 // máy, chưa thấy hiển thị đầy đủ các thông số chuẩn hóa"). Doc bộ phận của bản chuẩn THẬT (suppliers/cn); khối có tiêu đề riêng, trường
-// trống ghi "Nguồn không ghi", không đơn vị mặc định, không quy đổi.
+// trống ghi "Chưa có số" (điều phối 12/12/2026: trống có thể do bộ đọc chưa đọc được), không đơn vị mặc định, không quy đổi.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -22,14 +22,14 @@ test("bộ trường bộ phận của web/to-may.js = spec-fields.json parts.en
   for (const p of ["engine", "alternator", "controller"]) assert.deepEqual(TM.PART_FIELDS[p], F.parts[p].map((f) => ({ id: f.id, vi: f.vi, ...(f.unit ? { unit: f.unit } : {}) })), p);
 });
 
-test("động cơ 4B3.9-G1 (LG22C): mọi mục của doc có trên khối, trường trống ghi 'Nguồn không ghi', tiêu đề nói rõ số của động cơ", () => {
+test("động cơ 4B3.9-G1 (LG22C): mọi mục của doc có trên khối, trường trống ghi 'Chưa có số', tiêu đề nói rõ số của động cơ", () => {
   const d = apiDoc("engine:4B39G1");
   assert.ok(d, "doc engine:4B39G1");
   const html = TM.partHtml("engine", d, { country: (x) => x });
   let n = 0;
   for (const f of TM.PART_FIELDS.engine) {
     const xs = d.fields[f.id] || [];
-    if (!xs.length) { assert.match(html, new RegExp(`<dd data-tmp="${f.id}" class="tmnone"><span[^>]*>Nguồn không ghi</span></dd>`), f.id); continue; }
+    if (!xs.length) { assert.match(html, new RegExp(`<dd data-tmp="${f.id}" class="tmnone"><span[^>]*>Chưa có số</span></dd>`), f.id); continue; }
     for (const it of xs) { assert.ok(html.includes(TM.esc(TM.partItem("engine", f.id, it, { country: (x) => x }).text)), `${f.id} ${JSON.stringify(it.value)}`); n++; }
   }
   assert.equal(n, TM.partShownCount("engine", d));
@@ -43,9 +43,11 @@ test("động cơ 4B3.9-G1 (LG22C): mọi mục của doc có trên khối, trư
   assert.match(TM.PART_NOTE("engine"), /không phải số nhà cung cấp ghi cho tổ máy này/);
 });
 
-test("doc null (bản chuẩn chưa có model): mọi trường 'Nguồn không ghi', 0 trường có giá trị", () => {
+test("doc null (bản chuẩn chưa có model): mọi trường 'Chưa có số', 0 trường có giá trị", () => {
   const html = TM.partHtml("controller", null);
-  assert.equal((html.match(/>Nguồn không ghi</g) || []).length, TM.PART_FIELDS.controller.length);
+  assert.equal((html.match(/>Chưa có số</g) || []).length, TM.PART_FIELDS.controller.length);
+  assert.doesNotMatch(html, /Nguồn không ghi</);
+  assert.match(html, /title="[^"]*nguồn không ghi, hoặc bộ đọc chưa đọc được"/); // chú thích khi rê chuột giữ
   assert.match(html, /0 \/ 49 trường có giá trị/);
 });
 

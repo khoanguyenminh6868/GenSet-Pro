@@ -284,7 +284,7 @@
       const make = kind && env.makeOf ? env.makeOf(kind, key) : "";
       return `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}${val}${make ? ` <span class="muted small">(${esc(make)})</span>` : ""}${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}${srcHtml(x.src)}</div>`;
     };
-    // Trường không có giá trị: tên trường + "Nguồn không ghi" ngay trong khối (PR 2 to-may-tach-dong-co: thấy được ngay, không gập).
+    // Trường không có giá trị: tên trường + NO_VALUE ngay trong khối (PR 2 to-may-tach-dong-co: thấy được ngay, không gập).
     let empty = 0;
     const secs = SECTIONS.map(([title, ids]) => {
       const dl = ids.map((fid) => {
@@ -298,7 +298,8 @@
     return `<div class="small muted tmcount">${FIELDS.length - empty} / ${FIELDS.length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div>` + secs;
   }
   // Trường không có giá trị trong bản chuẩn: chữ cố định, không đoán lý do (nguồn không ghi hoặc bộ đọc chưa đọc được).
-  const NO_VALUE = "Nguồn không ghi";
+  // "Chưa có số" (điều phối 12/12/2026, câu 4 của báo cáo): trống có thể do bộ đọc chưa đọc được, không chỉ do nguồn không ghi.
+  const NO_VALUE = "Chưa có số";
   const emptyRow = (fid, vi, attr = "data-tmf", text = NO_VALUE) => `<dt ${attr}="${fid}" class="tmnone">${esc(vi)}</dt><dd ${attr}="${fid}" class="tmnone"><span class="muted" title="Bản chuẩn không có giá trị cho trường này: nguồn không ghi, hoặc bộ đọc chưa đọc được">${esc(text)}</span></dd>`;
 
   // ---------- Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (PR 2 to-may-tach-dong-co, Khoa 12/12/2026) ----------

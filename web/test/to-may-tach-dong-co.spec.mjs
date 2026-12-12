@@ -149,7 +149,7 @@ test("chi tiết LG22C @ 4B3.9-G1: khối 'Thông số động cơ Cummins 4B3.9
   for (const f of TM.PART_FIELDS.engine) {
     const dd = eng.locator(`dd[data-tmp="${f.id}"]`);
     const xs = doc.fields[f.id] || [];
-    if (!xs.length) { await expect(dd).toHaveText("Nguồn không ghi"); continue; }
+    if (!xs.length) { await expect(dd).toHaveText("Chưa có số"); continue; }
     await expect(dd.locator(".tmval")).toHaveCount(xs.length);
     const text = await dd.innerText();
     // Nước (brand_country / made_in) hiện bằng tên nước của trang; còn lại so đúng chữ.
