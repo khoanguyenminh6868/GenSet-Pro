@@ -1,0 +1,586 @@
+POWER THE FUTURE
+
+    PRODUCT OVERVIEW
+
+NEW     POWER    INDUSTRIAL  POWER
+ENERGY  QUALITY  CONTROL     DISTRIBUTION
+
+POWER THE FUTURE
+
+                 AISIKAI ELECTRIC CO.,LTD
+POWER THE FUTURE
+
+Comprehensive Types
+Fixed, Handcart, Side-mounted, Floor-standing
+
+Patent
+HV Vacuumn Circuit Breaker ZL 201610633447.1
+Easy Install HV Vacuumn Circuit Breaker ZL 201610632987.8
+
+INDOOR HIGH VOLTAGE VACUUM CIRCUIT BREAKER(VCB)                                                                                           Fixed type                                    Drawer type
+ASKV5 SERIES                                                                                                                  Technical parameters
+                                                                                                                                                                                          1250
+                 Item                            Unit                                                                                                                                     1600
+                                                                                                                                                                                          2000
+Rated voltage                                    kV                                                12                                                                 24                  2500
+                                                                                                                                                                      65                  3150
+Rated     Rated short-time power       (1min)    kV                                                42                                                                125
+          frequency withstand voltage                                                                                                                                 50                  31.5
+insulation Rated lightning impulse (peak)                                                          75                                                                630                  31.5
+level     withstand voltage                      kV                                                                                                                  1250                  80
+                                                                                                   50                                                                                      80
+Rated frequency                                  Hz                                               1250                                                                25                  31.5
+                                                                                                  1600                                                                25                   80
+                                                                              630        630      2000           1250                            630                  63
+                                                                             1250       1250      2500           1600                            1250                 63
+                                                                                                  3150           2000                                                 25
+Rated current                                    A                                                4000           2500         3150                20                  63
+                                                                                                                 3150         4000
+Rated short-circuit breaking current             kA                          20         25         31.5          4000         5000
+                                                                                                                 5000
+                                                                                                                               50
+                                                                                                                  40
+
+Rated short-time withstand current               kA                          20         25         31.5          40           50                      20
+
+Rated peak withstand current                     kA                          50         63         80            100          125                     50
+
+Rated short-circuit closing current (peak) kA                                50         63         80            100          125                     50
+
+4s thermal stable current                        kA                          20         25         31.5          40           50                      20
+
+Rated dynamic stable current                     kA                          50         63         80            100          125                     50
+
+Rated capacitor set closing surge current kA                                                                          12.5 (frequency not higher than 1000Hz）
+breaking current Rated single/back-to-back capacitor set A                                                                             630/400
+
+Rated short-circuit duration                     S                                                                                          4
+                                                                                                                                          2000
+withstand voltage Secondary circuit power frequency V
+
+Rated                  Closing coil              V                           AC110/220  DC110/220
+operational                                                                  AC110/220  DC110/220
+voltage                Opening coil              V                           AC110/220  DC110/220                                                                AC110/220 DC110/220
+                                                                                                                                                                              20000
+                 Energy storage motor            V
+
+of moving and fixed contacts The allowable wear cumulative thickness mm                                                                    3
+                                                                                                                              O-0.3s-CO-180s-CO
+Rated operation sequence ³
+                                                                                                                                          50
+Mechanical life                                  times                           30000（31.5kA and below）
+                                                                                 20000（40kA and above）
+
+  Short-circuit breaking current breaking times  times
+
+ASKVQ系列
+
+Rated            Rated              Rated        Rated short-time Rated lightning                Rated            Rated         Rated     Rated peak      Rated      Electrical  Mechanical life  Switch
+current          voltage          frequency      power frequency impulse                      short-circuit   short-circuit   short-time   withstand  short-circuit      life
+                                                 withstand voltage withstand                                 closing current  withstand                                          No maintenance conversion
+                                                                                                breaking                                     current   breaking
+                                                                           voltage               current                        current                   times                  /with maintenance action time
+
+       A         kV                    kV                                kV        kV         kA             kA               KA/4S       kA              times      times       times            ms
+
+630/1250 3.3-13.2                    50/60                               42        75         25/31.5        63/80            25/31.5     63/80           30         10000 10000/30000 400
+
+      ASKVQC (High Voltage Dual Power Supply Switching                                            ASKVQC (High Voltage Dual Power Switching                                       ASKVQ
+                     Cabinet - Dual Cabinet Scheme)                                                       Cabinet - Single Cabinet Solution)                         (High-voltage Dual-power
+
+（Double cabinet external dimensions: 2400*1600*1600mm）                                        （Single cabinet dimensions: 2300*800*2040mm）                             Source Transfer Switch)
+POWER THE FUTURE
+
+INTELLIGENT UNIVERSAL AIR                             ASKW1 SERIES
+CIRCUIT BREAKER(ACB)
+                                                      Frame rating          Rated         Rated              Rated    Rated limit short-circuit Rated service short-circuit  Rated short-time            Power loss
+           ASKW1-2000A                                current               current       impulse            voltage  breaking capacity                                      withstand current           (In) W
+  CCC & CE Certifications                             (Inm A)               (In A)        withstand          (Ue V)                         breaking capacity                Icw KA(1s)
+  Reliable quality assurance                                                              voltage                     (Icu kA o-co)                                          delay 0.4s o-co
+  Comprehensive protection functions                                                      (Uimp kV)                                         (Ics kA o-co-co)
+  Long delay, short delay, instantaneous, grounding,                                                                                                                         400V 690V
+  load monitoring, MCR&HSISC, district chain                                                                          400V 690V 400V 690V                                                         Fixed        Drawout
+  Comprehensive Measurement functions                                                                                                                                                             40              80
+  4 phases currents, grounding current,                                     630                                                                                                                   60              130
+  3 phases voltages                                                         800
+  Intelligent Communication                           2000                  1000                                                85     55   65                       55          65    55            90         205
+  MODBUS-RUT standard communication protocol                                1250
+                                                      3200                  1600                                                                                                                     90         205
+           ASKW2-1600A                                4000                  2000
+                                                      6300                  2000                                                                                                                     140        310
+        ASKW2-BQ-1600A                                                      2500
+ Ultra-thin volume                                                          2900                                                                                                                     170        310
+ Ingress and egress mode:                                                   3200
+ Front ingress and egress on the board                                      3200                     AC 50Hz                                                                                         170        400
+                                                                            3600
+           ASKW3-2000A                                                      4000          12kV               60Hz     100 70                80                       70          80    70            260        510
+                                                                            4000
+                                                                            5000                             400V                                                                                    320        650
+                                                                            6300
+                                                                                                             690V                                                                                    420        760
+
+                                                                                                                                                                                                     430        780
+
+                                                                                                                      100 70                80                       70          80    70            440        790
+
+                                                                                                                                                                                                     450        800
+
+                                                                                                                      120 120               100 100                              100 100                  1225
+                                                                                                                                                                                                          1250
+                                                                                                                                                                                                          1625
+
+                                                      ASKW2 SERIES
+
+                                                      Frame    Rated        Rated         Rated limit        Rated service      Rated       Rated       Rated            Number        Number of     Number of cycles
+                                                      rating   current      voltage       short-circuit      short-circuit      short-time  insulation  impulse          of operation  cycles of     of operation not
+                                                      current  (In A)       (Ue V)        breaking capacity  breaking capacity  withstand   voltage     withstand        cycles per    operation     powered on
+                                                      (Inm A)                                                                   current     (Ui V)      voltage          hour          powered
+                                                                                              Icu(kA)            Ics(kA)                                (Uimp kV)                      on
+                                                                                                                                   Icw       1000
+                                                      ASKW3 SERIES                             65                 65                                             12 20 6000 20000 (with maintainable)
+                                                      1600 200~ 400 50Hz                       55                 55            65kA/1S      1000                12 20 6000 20000 (with maintainable)
+
+                                                                    1600 660/690                                                55kA/1S
+
+                                                      1600 200~ (H type）1600 660/690 50Hz 65                 65                 65kA/1S
+
+                                                      ASKW2-BQ SERIES
+
+                                                      Frame    Rated        Rated         Rated limit        Rated service      Rated       Rated       Rated            Number        Number of     Number of cycles
+                                                      rating   current      voltage       short-circuit      short-circuit      short-time  insulation  impulse          of operation  cycles of     of operation not
+                                                      current  (In A)       (Ue V)        breaking capacity  breaking capacity  withstand   voltage     withstand        cycles per    operation     powered on
+                                                      (Inm A)                                                                   current     (Ui V)      voltage          hour          powered
+                                                                                              Icu(kA)            Ics(kA)                                (Uimp kV)                      on                 2500
+                                                                                                                                   Icw       1000
+                                                      ASKW3 SERIES                             65                 65                                             12              20    500
+                                                      1600 200~ 400 50Hz                       55                 55            65kA/1S
+
+                                                                    1600 660/690                                                55kA/1S
+
+                                                      ASKW3 SERIES
+
+                                                      Frame rating current Rated current  Rated      Rated voltage    Rated limit short-circuit breaking capacity/Rated service short-circuit           Service life
+                                                      (Inm A)                             impulse         (Ue V)              breaking capacity/Rated short-time withstand current                      C/O cycles
+                                                                                          withstand                                          Ics=100% Icu=100% Icw
+                                                                                          voltage     AC 50Hz                                                                                   Mechanical Electrical
+                                                                            (In A)        (Uimp kV)     /60Hz           AC380V              AC440V/480V                              AC1000V
+                                                                                                                      /400V/415V            AC660V/690V                               /1140V
+                                                                                                     /380V/400V                                                      AC800V
+                                                                                                        /415V
+                                                      2500                  630-2500                                            100kA       80kA                     70kA            50kA          20000       2800
+                                                                                                                                                                                                    (with
+                                                                                                                                                                                                maintainable)
+
+                                                                                          18kV /440V/480V
+
+                                                      4000                  2000-4000                /660V/690V                 100kA       85kA                     75kA            50kA          20000       2800
+                                                                                                                                                                                                    (with
+                                                                                                        /800V                                                                                   maintainable)
+                                                                                                        /1000V
+                                                                                                        /1140V
+
+                                                      SKZ1 SERIES INTELLIGENT AUTOMATIC TRANSFER SWITCH CABINET
+
+                                                      Dual power automatic transfer control panel is suitable for automatic switching between two-source power supplies with load. Two-source power supplies
+                                                      can be in the form of 2 utility powers, 1 utility power 1 generator power, and 2 generator powers. The control panel of same power is in the same outline
+                                                      structure; control panels of different powers have the same working principle but different sizes. Control capacity varies between 20A to 6300A
+                                                      (corresponding to the power of three-phase 10kW to 3000kW).
+
+                                                      Outline And Classification
+
+                                                      Current               63A,80A,100A 125A,160A,250A 400A wall mount， 400A stand， 630A wall mount 630A stand      800A,1000A,       2000A,2500A,      4000A,5000A,
+                                                                                                                                                                     1250A,1600A            3200A             6300A
+
+                                                      Outline dimensions(mm) 500*400*250 500*600*250 550*600*350 1200*600*500 1600*800*600 2000*800*800 1200*1000*2200
+
+floor-standing  wall-mounted                          Outlet line location  Outlet                   Outlet           Outlet                Outlet                       Outlet        Outlet             After/Outlet
+                                                      Weight(kg)              19                       28               42                    95                          150           285                   430
+SKZ1 Series
+   POWER THE FUTURE                         ASKM1 SERIES         Poles   Rated current             Rated operational  Rated insulation Rated limit short-circuit breaking capacity       Arc
+                                                                         (In A)                    voltage            voltage                                                            distance
+MOLDED CASE CIRCUIT                                    Model    3P , 4P  10, 16, 20, 25,           (Ue V)                                                                                (mm)
+BREAKER(MCCB)                                                   3P , 4P  32, 40, 50, 63                               (Ui V)             Test voltage(V) Icu (kA) Ics (kA)
+                                                ASKM1-63L       3P , 4P  16, 20, 25, 32,                400                                                                                0
+ CCC & CE Certifications                        ASKM1-63M       3P , 4P  40, 50, 63, 80,                              800 22 18
+  Reliable quality assurance                    ASKM1-125L      3P , 4P  100, 125                       400/690                                         35                    22          ≤50
+ Comprehensive protection functions             ASKM1-125M      3P , 4P
+  Overload, Short-circuit, Under-voltage        ASKM1-125H      3P , 4P  100, 125, 140,                 400/690                                         35/10 22/5
+  Modern Industrial Design                      ASKM1-250L      3P , 4P  160, 180, 200,
+  Innovative curved shape design,               ASKM1-250M      3P , 4P  225, 250                                     800                               50/20 3510
+  simple and beautiful                          ASKM1-250H      3P , 4P
+  A Variety of Optional Accessories             ASKM1-400L      3P , 4P  225, 250, 315,                                                                 85                    50
+  Alarm contact, shunt tripper,                 ASKM1-400M               350, 400
+  auxiliary contact,under-voltage tripper,      ASKM1-400H      3P , 4P                                                                                 35/10 22/5
+  electric operationmechanism                                   3P , 4P  400, 500, 630
+                                                ASKM1-630L      3P , 4P                                               800                               50/20 35/10
+      ASKM2RT-630A/3P                           ASKM1-630M      3P , 4P  630, 700, 800
+ CCC & CE Certifications                        ASKM1-630H      3P , 4P                                                                                 85                    50
+  Reliable quality assurance                    ASKM1-800L      3P , 4P  800, 1000,
+ Comprehensive protection functions             ASKM1-800M      3P , 4P  1250, 1600                400/690            800 400×1.10 65/65 50/50
+  Overload, Short-circuit, Under-voltage        ASKM1-800H      3P , 4P
+  Modern Industrial Design                      ASKM1-1600M                                        400/690            800                               75/75 65/65 ≤100
+  Innovative curved shape design,               ASKM1-1600H
+  simple and beautiful                                                                             400/690            800                               85/85 75/75
+  A Variety of Optional Accessories                                                                                                                     85/85 65/65
+  Alarm contact, shunt tripper,                                                                    400/690            800
+  auxiliary contact,under-voltage tripper,
+  electric operationmechanism               ASKM2RT SERIES
+
+       ASKM3-400A/3P                        Model      Poles    Rated current          Rated       Rated       Rated          Arc        Breaking  Rated limit short-circuit  Service short-circuit
+ CCC & CE Certifications                                        (In A)                 insulation  impulse     operational    distance   capacity  breaking capacity          breaking capacity
+  Reliable quality assurance                                                           voltage     withstand   voltage        (mm)       level     (Icu KA o-co)              (Ics KA )
+ Comprehensive protection functions                                                    (Ui V)      voltage     (V)
+  Overload, Short-circuit, Under-voltage                                                           Uimp kV    AC400V/415V     ≯50（0）² ）    L            AC400V/415V                AC400V/415V
+  Modern Industrial Design                                                                                                                 M
+  Innovative curved shape design,           ASKM2RT-160 3P , 4P 63,80,100,125,160 800V 8000V                  AC400V/415V                                    35                         25
+  simple and beautiful
+  A Variety of Optional Accessories                                                                           AC400V/415V                                    50                         35
+  Alarm contact, shunt tripper,
+  auxiliary contact,under-voltage tripper,  ASKM2RT-250 3P , 4P 125,140,160,180, 200,225,250 800V 8000V       AC400V/415V     ≯50（0）² ） L 35 25
+  electric operationmechanism                                                                                                            M              50                               35
+
+                                            ASKM2RT-630 3P , 4P 250,315,350,400, 500,630 800V 8000V                                      L              35                               25
+
+                                                                                                                              ≯ 100(0)2） M 50 35
+
+                                                                                                                                         H              75                               75
+
+                                                                                                                                         L              35                               25
+
+                                            ASKM2RT-800 3P , 4P 500,630,700,800        800V 8000V                             ≯ 100(0)2） M 50 35
+
+                                                                                                                                         H              75                               75
+
+                                            ASKM3 SERIES
+
+                                                                                       Rated       Rated       Rated          Arc        Breaking  Rated limit short-circuit Service short-circuit
+                                                                                       insulation  impulse     operational    distance   capacity
+                                            Model      Poles    Rated current          voltage     withstand   voltage        (mm)       level     breaking capacity          breaking capacity
+                                                                (In A)                 (Ui V)      voltage     (V)            ≯50（0）² ）
+                                                                                                   Uimp kV    AC400V/415V     ≯50（0）² ）    L       (Icu KA o-co)              (Ics KA )
+                                                                                                              AC660V/690V     ≯50（0）² ）    M
+                                                                                                                                           L       AC400V/415V AC660V/690V AC400V/415V AC660V/690V
+                                                                                                              AC400V/415V     ≯50（0）² ）    M
+                                            ASKM3-63               10, 16, 20, 25,     1000V 8000V            AC660V/690V                  H       36             10              36         10
+                                                       3P , 4P 32, 40, 50, 63                                 AC400V/415V     ≯50（0）² ）    L
+                                                                                                              AC660V/690V                          55             12              55         12
+                                                                                                                              ≯50（0）² ）    M
+                                                                10, 16, 20, 25, 32,                           AC400V/415V                  H       50             12              50         12
+                                                                40, 50, 63, 80, 100, 1000V                    AC660V/690V                  L
+                                            ASKM3-160  3P , 4P  125, 140, 160                      12000V                                  M       70             20              70         20
+                                                                                                              AC400V/415V                  H
+                                                                                                              AC660V/690V                  L       85             20              85         20
+                                                                                                                                           M
+                                            ASKM3-250  3P , 4P  100, 125, 140,                                AC400V/415V                  H       50             12              50         12
+                                                                160, 180, 200,                                AC660V/690V                  L
+                                                                225, 250               1000V 12000V                                        M       70             20              70         20
+                                                                                                                                           H
+                                                                                                                                                   100            20              100        20
+
+                                                                                                                                                   65             15              65         15
+
+                                            ASKM3-400 3P , 4P 225, 250, 315, 350, 400  1000V 12000V                                                70             20              70         20
+
+                                                                                                                                                   100            20              100        20
+
+                                                                                                                                                   70             20              70         20
+
+                                            ASKM3-630 3P , 4P 400, 500, 630            1000V 12000V                                                75             30              75         30
+
+                                                                                                                                                   100            30              100        30
+
+                                                                                                                                                   75             20              75         20
+
+                                            ASKM3-800 3P , 4P 400, 500, 630,           1000V 12000V                                                85             30              85         30
+                                                                            700, 800
+                                                                                                                                                   100            30              100        30
+   POWER THE FUTURE
+
+MINIATURE CIRCUIT BREAKER(MCB)
+
+CCC & CE Certifications                 ASKB SERIES        Poles  Residual   Frequency  Rated        Rated             Rated residual       Impulse    Instantaneous Rated short-circuit  Rated residual     Optional
+Reliable quality assurance                                        current               operational  operational       action current       withstand  trip type capacity(Icn)            making and         Accessories
+                                           Model (A) Inm    1P    type                  voltage(V)   current(A)                             voltage                                       breaking capacity
+Comprehensive protection functions                          2P                                                         Default 30mA                                  Standard H-type                         Alarm contact,
+Overload, Short-circuit, Under-voltage                      3P                          230/400      3, 6, 10, 16,     (non-action current    4kV                                           Icn1=Icn         auxiliary
+                                                            4P                                       20, 25,32,        15mA).                           B/C/D 4.5kA 6kA                                      contact,Shunt
+Clear Indication                        ASKB1      63A                       50Hz 400                40, 50, 63        50,100,200,300mA                                                                      tripper or
+The ON/OFF state is indicated by        (MCB)        /                                               /80, 100, 125     is customizable                                                                       over-voltage
+Red/Green colour                                                                                                       Default 50mA                                                                          under-voltage
+                                                   125A                                              3, 6, 10, 16,     (non-action current                                                                   tripper
+A Variety of Optional Accessories                                                                    20, 25,32,        25mA).
+Alarm contact, auxiliary contact,                          1P+N 230                                  40, 50, 63        30,50,100,200,
+shunt tripper,                                                                                       /80, 100, 125     300mA is
+over-voltage under-voltage tripper      ASKB1L 63A 2P             AC 50Hz                                              customizable                                                                                  Alarm
+                                        (RCBO) /125A 3P                                                                                     4kV B/C/D 4.5kA 6kA I△m=2000A auxiliary contact,
+Multiple Types for Multiple Needs
+General protection type                                    3P+N                         400                                                                                                                          contact
+Under-voltage protection type
+Pre-paid Meter special type                                4P
+Leakage protection type
+Compact size type
+
+                                        ASKB2      32A 1P+N                  50Hz       230 6, 10, 16, 20, 25, 32 4kV                                  B/C/D 3                              Icn1=Icn
+                                        (MCB)                                50Hz       230 6, 10, 16, (non-action current Default 50mA 4kV            B/C/D 3                            I△m=2000A
+
+                                        ASKB2L 32A 1P+N AC                                         20, 25, 32 15mA).
+                                        (RCBO)
+
+                                        ASKB5-63A                 ASKB5-63A                  ASKB5L-63H                              ASKB6-63A                        ASKB6-63A                              ASKB6L-63A
+
+                                        ASKB SERIES               Residual              Rated        Rated             Rated residual       Impulse Instantaneous Rated short-circuit Rated residual         Optional
+                                                                  current               operational  operational       action current                                                                        Accessories
+                                            Model (A) Inm  Poles  type       Frequency  voltage(V)   current(A)                             withstand trip type  capacity(Icn)            making and
+                                                                                        230/400                                                                                                              Alarm
+                                                                                                      6, 10, 16,                            voltage              Standard H-type breaking capacity           contact,
+                                                                                           400        20, 25, 32,                                                                                            auxiliary
+                                                           1P                                         40, 50, 63                                                                                             contact,
+                                                                                                                                                                                                             Shunt
+                                        ASKB5 63A 2P              AC 50Hz                                                                   4kV C/D                   6 10 Icn1=Icn                          tripper or
+                                        (MCB)              3P                                                                                                                                                over-voltage
+                                                                                                                                                                                                             under-voltage
+                                                           4P                                                                                                                                                tripper
+
+                                                           1P+N                         230
+
+                                                   40A 2P         AC 50Hz                           6, 10, 16,         Default 30mA                                                                            Alarm
+                                        ASKB5L /                                                    20, 25, 32,        15mA). (non-action current 4kV C/D             6 10 I△m=2000A auxiliary contact,
+                                                           3P                60HZ       400 40, 50, 63                 50,100,200,300mA
+                                        (RCBO) 63A 3P+N                                                                is customizable                                                                         contact
+
+                                                           4P
+
+                                        ASKB6      40A 1P+N       AC 50Hz               230 6, 10, 16, 20, 25, 32, 40                       4kV        C/D 4.5 6                          Icn1=Icn
+                                        (MCB)                                                     6, 10, 16, 20,
+
+                                        ASKB6L (RCBO) 40A 1P+N AC 50Hz                  230 25, 32, 40                 Default 30mA                    C/D 4.5 6 I△m=2000A
+                                                                                                                       (non-action current
+                                                                                                                       15mA).
+
+MODULAR SWITCHES(SFT)
+
+                                        AISFT-50A(1P) AISFT-125A(1P)          AISFT-125A(2P)         AISFT-125A(2P)                         AISFT-125A(3P)                                AISFT-125A(4P)
+
+                                        AISFT SERIES                                     Rated
+                                                                             Frequency operational
+                                        Model      Poles          Residual                           Rated             Mechanical           Electrical Rated insulation  Rated impulse                Anti-vibration
+                                                                  current                voltage(V)  operational       life (times)         life (times) voltage Ui(V)   withstand voltage            (IEC/EN60068-2-6)
+                                                                  type                               current(A)                                                          (1.2/50)(kV)
+                                                                             50Hz 60HZ 230/400                         10000                                                                           no significant
+                                                           1P                                        16,20,25,32,                           6000                 690             6                     vibration and
+                                        AISFT 2P AC                                                  40,50             10000                                                                           shock
+                                                                                                                                            6000                 690             6
+                                                           3P                                        50,63,80,                                                                                         no significant
+                                                           4P                                        100,125                                                                                           vibration and
+                                                                                                                                                                                                       shock
+POWER THE FUTURE
+
+AUTOMATIC TRANSFER SWITCH(ATS)- Class PC
+
+MOTOR DRIVEN TYPE
+SKT SERIES
+
+Frame                                       100A                    160A         250A              630A           1600A              3200A
+
+Rated insulation voltage(Ui)                                                               1000V                                                                               CB&CE&CCC Certifications
+                                                                                            12kV                                                                               Reliable quality assurance
+Rated impulse withstand                                                                   AC400V                                                                               Suit for Frequent Operation
+voltage(Uimp)                                                                                                                                                                  AC-33A highest standard
+                                                                                                                                                                               Patent Technology
+Rated voltage of the switch copper(Ue)                                                                                                                                         One-piece structure of output copper bars
+                                                                                                                                                                               Permanent magnet motor driven
+Class of equipment                                                                            PC                                                                               Zero line overlap switch
+                                                                                                                                                                               GSM wireless remote control
+Type of interlock                                                                     MECHANICAL                                                                               High Making & Breaking Capacity
+                                                                                                                                                                               105kA
+Utilization Category                                                                      AC-33A                                                                               Multiple Safe Protections
+                                                                                                                                                                               Mechanical&electrical interlock
+Rated making capacity                             17kA                           40kA                     67.2kA                     105kA                                     Zero position safe design
+                                                                                                                                                                               Combined contacts of double rows
+Rated limiting     Fuses for protection              50kA(with MCCB)                                      65kA(with MCCB)                                                      Transverse moving mechanism
+short-circuit      breaker for protection            100kA(with fuse)                                     100kA(with fuse)
+current (lq)                                                                                                                                                                                ASKQ1-63A/2P
+
+Transferring timeⅠ-Ⅱor Ⅱ-Ⅰ                                          1.2S                           0.6S           1.2S               2.4S                                               ASKQ6-250A / 4P/JⅢ
+Control voltage
+                                                AC220V (special voltage: DC12V,DC24V,AC110V,AC280V,AC220V-AC277V)
+
+ATS- Class PC Level Guide Rail Type
+SOLENOID DRIVEN TYPE
+ASKQ1 SERIES
+
+Rated current(Ie)                           6A       10A                  16A    20A              25A     32A              40A  50A                63A
+
+Rated insulation voltage(Ui)                                                                  AC690V
+                                                                                                8kV
+Rated impulse withstand
+voltage(Uimp)                                                                                 AC400V
+
+Rated voltage(Ue)
+
+Use category                                                                                  AC33B
+
+Electrical ratings                                                                                PC
+
+Usage frequency                                                                           50Hz ~ 60Hz
+
+Poles                                                                                         2P, 3P, 4P
+
+Control voltage                                                                               AC220V
+
+ATS- Class PC 2&3 Positions Type
+SOLENOID DRIVEN TYPE
+
+Rated current(le)                               80A                       160A                    250A            400A                       630A
+                                                                          100kA                 AC 690V                         120kA
+Rated insulation voltage(Ui V)
+                                                                                                   8kA
+Rated impulse withstand voltage(Uimp)                                                AC 230V/AC 400V/AC 480V
+
+Rated voltage(Ue)                                                                              2P/3P/4P
+Poles                                                                                    2 sections 3 sections
+Mechanical construction
+rated conditional short-circuit
+current Iq or Icc(with SCPD: fuse)
+
+ATS- Class CB                                    6A-63A                      125A , 250A                  400A , 630A           800A,1000A,1250A,1600A
+MOTOR DRIVEN MCB TYPE                       (Micro-break type)            (Molded-case type）           (Molded-case type）           (Molded-case type）
+SKQ1 SERIES
+                                                    400V                                  AC-33iB
+ Rated current (Ie)                                 4.5kA                                 AC400V
+                                                    4.5kA
+ Utilization Category                                                                                     690V
+ Rated operational voltage(Ue)                    Electrical: 1500
+ Rated insulation voltage(Ui)                                                  10kA                       12.6kA                50kA
+ rated short-circuit breaking capacity Icn      2P/ 3P/4P
+ rated short-circuit making capacity Icm                                       17kA                       25.2kA                105kA
+ (peak value)
+ Service life                                                       Mechanical: 10000 ,Electrical: 5000 Mechanical: 5000 ,Electrical: 2500 Mechanical: 5000 ,Electrical: 2500
+ Poles
+                                                                               3P/4P                      3P/4P                 3P/4P                                          SKQ1-400A / 3P
+
+ATS- Class PC High Current Type                                           ASKQ8-6300A/4P               Dual Voltage Switch - Class PC
+SOLENOID DRIVEN TYPE
+                                                                                                       SKT SERIES
+ASKQ8 SERIES
+                                                                                                         The dual voltage switching switch is a device used
+Rated current(le)                           3200A, 3600A, 4000A, 4500A, 5000A, 6300A                     for automatic or manual switching between two
+Rated insulation voltage(Ui V)                                  AC1000V                                  power sources of different voltage levels. It can
+Rated impulse withstand voltage(Uimp)                             12kA                                   switch between two power sources of different
+                                                                                                         voltages to ensure the continuity and stability of the
+Rated voltage(Ue)                                       AC400V                                           power supply.                                                         SKT1-400A/8P
+Poles                                                   3P/4P                                            For example: switching between AC240V and
+Control voltage                                         AC200V                                           AC480V.
+Short-time withstand current                             60kA                                            Control voltage options: AC220V/DC24V.
+                                                                                                         Current range: 250A-3200A
+POWER THE FUTURE
+
+LOAD-ISOLATION SWITCH (LIS)
+SKG1 SERIES
+
+Thermal current rating(Ith A)             63-100A   125-160A  250A    400A     500A     630A         800A  1000A            1250A  1600A  2000A      2500A         3200A
+                                                       800    800     800      800      800           800    800              800   800    800        800           800
+Rated insulation voltage(Ui V)            800         5000    5000    8000     8000     8000         8000                   10000  10000  10000
+                                                         8      8      12       12       12           12   10000              12     12     12       10000         10000
+Dielectric strength (V)                   5000         160    250     400      500      630           800    12              1250  1600   2000         10            10       CCC & CE Certifications
+                                            8                                                               1000                                      2500          3200      Reliable quality assurance
+Rated impulse withstand voltage(Uimp kV)
+Installation level(IV)                    100                                                                                                                                 Multiple Safe Protections
+                                                                                                                                                                              Mechanical interlock
+Rated Operation Current(Ie A) 380V AC21B                                                                                                                                      Combined contacts of double rows
+                                                                                                                                                                              Transverse moving mechanism
+ASKG2 SERIES
+
+     Poles     Frequency   Rated operational     Rated operational current     Rated short-time        Rated shortcircuit connection      Rated shortcircuit connection
+     1P          50Hz      voltage                                             withstand current       capability                         &breaking capability
+2P, 3P, 4P       50Hz                             16A, 20A , 25A, 32A,
+                                 230V           40A, 50A, 63A, 80A, 100A           1.5kA/1s                    2.5kA 0.1s                       3Ie, 1.95Ue,
+                                                                                                                                                COSΦ=0.65
+                                 400V
+
+ASKG5 SERIES
+
+   Poles       Frequency   Rated operational     Rated operational current     Rated short-time        Rated shortcircuit connection      Rated shortcircuit connection
+    1P            50Hz     voltage                                             withstand current       capability                         &breaking capability
+                  50Hz                          16A, 20A , 25A, 32A, 40A,
+2P, 3P, 4P                        230V          50A, 63A, 80A, 100A, 125A          1.5kA/1s                    2.5kA 0.1s                        3Ie, 1.95Ue,
+                                                                                                                                                 COSΦ=0.65
+                                  400V
+
+BAC Series Battery Charger
+
+Category Model                  Input                         Output                         Insulation                                 Temperature        Structure
+
+Items                Max input                            Factory Max Min        Insulation                Insulation              Working Storage Weight Dimensions
+                     voltage    Frequency Max input charging output output       resistance                 voltage                temperature temperature (kg) (L*W*H mm)
+               BAC                                                                                                                 (℃)    (℃)
+                                             current current power voltage
+
+12 V       BAC-1206 AC(90～305)V 50Hz/60Hz 2.5A      6A 135W 7.5V When between input When between input -30～55 -40～85 0.65/ 143*96*55
+24 V
+           BAC-2403                           2.5A  3A 135W                 and output, output and and output, output and                                  0.65/ (3A/5A/6A);
+                                                                            shell are both DC500V shell are both AC1500V                                   0.65/
+
+           BAC-2405 AC(90～305)V 50Hz/60Hz 2.5A      5A 135W 7.5V 1min, the insulation 50Hz 1min, the leakage                                               1.15 205*146*55
+
+           BAC-2410                           4A    10A 290W                resistance , R L ≥50Ω current IL≤3.5mA                                                 (10A);
+
+INTELLIGENT ELECTRIC                      METER (IPM)
+
+                    Model                 □ Model NO.           □ Display            □ Optional functions                   Maximum     Analysis of        Data    64 SOE
+                                                                                                                            demand      advanced power     freeze  event
+                                48         49 72 80 96        Digital LED(Y)   communication Analog output Upper and lower  statistics  quality technical          records
+                                                                            ●    （S）              （B）      （K）                          specifications
+                                            √√√√                            ●                                                    √
+               ASKY□A□□ √                   √√√√                                     √            √        √                                   √
+               ASKY□A3□□ √                  √√√√                ●
+Ammeter                                     √√√√                ●                    √            √        √
+Voltmeter
+               ASKY□ A          √           √√√√                            ●        √            √        √
+                                            √√√√                            ●
+               ASKY□ A3         √           √√√√                ●                    √            √        √
+                                            √√√√                ●
+               ASKY□V□□ √                                                   ●        √            √        √
+               ASKY□V3□□ √                  √√√√                ●
+                                            √√√√                            ●        √            √        √
+                                                                ●
+               ASKY□ V          √           √√√√                            ●        √            √        √                                                                  Safe and Reliable
+               ASKY□ V3                           √√√           ●                                                                                                             Self-developed software,
+                                √                 √√√                       ●        √            √        √                                                                  reliable quality assurance
+                                                                ●                                                                                                             Multiple Specifications for
+Frequency ASKY□ F□□ √                             √√√                       ●        √            √        √                                                                  Multiple Needs
+               ASKY□ F                            √√√           ●                                                                                                             7 Categories, 5 Sizes
+meter                           √                 √√√                       ●        √            √        √                                                                  Clip Installation
+                                                  √√√                       ●                                                                                                 Easy and secure
+Active ASKY□ P□□ √                                √√√                                √            √        √                                                                  Module Design
+meter ASKY□ P                                                                                                                                                                 Smart module design.
+                                                                                     √            √        √                                                                  Multiple functions can be
+                                                                                                                                                                              freely combined
+ Reactive      ASKY□ Q □□                                                            √            √        √
+ meter         ASKY□ Q                                                                                                                                                                                SKR2-AC
+               ASKY□ H□□                                                             √            √        √
+Power factor   ASKY□ H                                                                                                                                                                                SKR2-BC
+meter          ASKY□ W3 □□                                                           √            √        √
+               ASKY□ W3                                                                                                                                                                               SKR2-B0C
+Multifunction                                                                        √            √        √
+power meter
+                                                                                     √            √        √
+
+                                                                                     √            √        √
+
+Multifunction ASKY961                               √                                √                     √
+
+power meter ASKY961 Pro                             √                                √                     √                                               √       √
+
+AUTOMATIC TRANSFER SWITCH CONTROLLER(ATSC)
+SKR2 SERIES
+
+Model                DC power   (LN220V) AC         Three-phase       LED               LCD                0 positon               Regular test      Communication
+                     supply     power supply        voltage display   indicator         display            close function          auto function
+                                                                                                                                                          RS485
+SKR2-AC                                   √                                 √               √                    √                        √               RS485
+                                                                                            √                                             √               RS485
+SKR2-BC              √                    √            √                    √                                    √
+                                                                                                                 √
+SKR2-B0C             √                                 √                    √
+

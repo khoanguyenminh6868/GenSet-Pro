@@ -1,0 +1,211 @@
+DIESEL GENERATOR
+DATA SHEET
+Powered By Cummins
+Model: 250kVA KH-200GF
+| Output Ratings | Standard Features
+•Engine include one set filters
+| Generator set | Voltage Hz Phase P.F.
+| Prime | Power
+| Standby Power | •Brushless Alternator with AVR
+| model | (V)
+| KVA | KW
+| KVA | KW
+•Radiator with engine driven fan
+| KH-200GF | 127/220 60 | 3 | 0.8 | 250 | 200 | 275 | 220
+•Auto control system with LCD show
+| •220/380V,254/440V, 277/480V is avaliable | •3P circuit breaker
+•Battery charger and Start battery
+| Dimension & weight | •Industrial silencer
+•Anti-vibration pads
+| Generator set | Type
+| L*W*H(mm) | Weight(kg) | •8hrs bottom fuel tank≤650KVA
+| model | •Standard tools kits
+| KH-200GF | Open | 2570*1000*1650 | 2000
+•User manual & Wiring diagrams
+| Silent | 3600*1200*2000 | 2700
+•Standard tools kits
+| Other datas | Options
+•Silent canopy (powder coated)
+| Circuit Breaker capacity(A) | 800
+•ATS
+| Battery Brand | Varta
+•Remote Control panel
+| Base Fuel Tank Capacity(L) | 480
+•Synchronization system
+•Mobile trailer
+| Notes: | •Engine heater (water/oil)
+| • Standby power: Continuous running at variable load for duration of an | •Fuel and water seperator
+| emergency. No overload is permitted on these ratings. In accordance with | •Alternator space heater
+| ISO 3046. | •PMG
+| • Prime power: Continuous running at variable load for unlimited periods | •ABB or 4P circuit breaker
+| with 10% overload available for 1 hour in any 12 hour period. In | •Exernal fuel tank
+| accordance with ISO8528, ISO3046. | •Double wall base fuel tank
+| •Standard reference conditions 25°C (77°F) Air Inlet Temp, 100m(328 ft) | •Residential exhaust silencer
+A.S.L. 30% relative humidity.
+Warranty
+•The standard warranty period: One year after ex-work or 1000 operation
+hours whichever come first shall apply.
+•Consumable parts(air filter, fuel filter, lube oil filter), All failures and
+damages due to the mal-operation, neglect of maintenance and operation not
+according to the operation manual, are out of the scope of warranty.
+| Manufacturer reserves the right to make changes in model, technical specifications, color, equipment and | accessories
+| without | prior
+notice.
+Taizhou Kaihua Diesel Generator Sets Co., Ltd.
+WhatsApp: +8613912190523| Email: marketing@kaihuagenset.com | www.kaihuagenset.com
+Engine
+GENERAL ENGINE DATA
+| Engine manufacturer | Dongfeng Cummins Engine Co. Ltd
+| Engine brand | Cummins
+| Engine model | 6LTAA8.9-G2
+| Engine speed (rpm) | 1800
+Engine output(kWm)
+| Standby Power | 258
+| Prime Power | 235
+| Continuous Power | 190
+| No. of Cylinder | 6
+| Aspiration | Turbocharged and Charge
+| Air | Cooled
+| Bore * Stroke (mm) | 114*135
+| Displacment (litre) | 8.9
+| Compression Ratio | 16.6:1
+| Engine Idle Speed (rpm) | 800-1000
+FUEL SYSTEM
+| Type Injection System | BYC | P7100/SEGMA
+Fuel Consumption (litre/hour)
+| 100% prime power | 59
+| 75% prime power | 44
+| 50% prime power | 30
+| 25% prime power | 17
+EXHAUST SYSTEM
+| Maximum Back Pressure (kPa) | 10
+| Exhaust Gas Temperature (standby/prime power) (°C) | 520/500
+| Exhaust Gas Flow(standby/prime power) (litre/sec.) | 762/726
+AIR INDUCTION SYSTEM
+Maximum Intake Air Restriction (kPa)
+| with Dirty Filter Element | 6
+| with Clean Filter Element | 4
+| Intake Air Flow (standby/prime power) (litre/sec.) | 286/280
+LUBRICATION SYSTEM
+Oil Pressure (kPa)
+| Idle Speed | 103
+| Governed Speed | 276 - 414
+| Maximum Oil Temperature (°C) | 121
+| Min. required Lube system capacity-sump | plus
+| filters | (liter) | 27.6
+COOLING SYSTEM
+| Coolant Capacity — Engine Only (liter) | 11.1
+| Standard Thermostat Modulating Range (°C) | 82-95
+| Maxi. Top Tank Temp. for Standby/Prime Power (°C) | 104 / 100
+ELECTRICAL SYSTEM
+| Cranking Motor (Heavy Duty, Positive Engagement) (volt) | 12 | 24
+| Battery Charging System, Negative Ground (ampere) | 63 | 40
+Minimum Recommended Battery Capacity
+| Cold Soak @ -18 to 0-C (0°F CCA) | 1500 | 750
+Taizhou Kaihua Diesel Generator Sets Co., Ltd.
+| WhatsApp: +8613912190523| Email: marketing@kaihuagenset.com | |
+www.kaihuagenset.com
+ALTERNATOR
+| Alternator manufacturer | Cummins
+| Generator Technologies(China) | Co.
+Ltd
+| Alternator brand | Stamford
+| Alternator model | UCDI274J
+| Control system | SELF EXCITED
+| A.V.R. | Included
+| Voltage regulation | ±1.0%
+| Insulation system | Class H
+| Protection | IP23
+| Rated power factor | 0.8
+| Winding pitch | Two thirds
+| Winding leads | 12
+| Frequency (Hz) | 60
+| Voltage (V) | 220
+| Phase | 3
+Output ratings (kVA/kW)
+| ----------------Cont.H-40°C | 281/224.8
+| ----------------Standby-27°C | 306/244.8
+| THF | <2%
+| TIF | <50
+| Max. overspeed (Rev/Min) | 2250
+| Bearing | Single
+CONTROL SYSTEM
+| Kaihua Power adopts ComAp InteliLite | 4
+| AMF | 25
+| or | Deepsea | DSE6120 as the standard controller for single gen-set applications.
+HGM6120 or DSE7320 for option.
+Features
+•Single-genset controller for stand-by and prime power applications
+•3 phase AMF function
+•3 phase generator protections
+over/under frequency, over/under voltage, over current
+•True RMS voltage measurement
+•True RMS current measurement
+•Event and performance log
+Gen-set ext alarm, Engine hours history, ECU Text alarm,
+| ComAp InteliLite 4 AMF 25 | Test Run scheduler
+•Power Measurements
+•User interface
+•Inputs and outputs
+Configurable analogue/digital, binary
+•Direct communication with EFI engines
+•Engine Protections
+Oil pressure, Coolant temperature, Fuel level
+•Breaker control via fasica buttons
+•Fuel Pump control
+| Deepsea DSE6120 | •Optional Active Calls(SMS alarm/event)
+•Miscellaneous features
+•Communication interface
+| Protection function: | USB plug-in, Optional RS232, RS485, GSM
+| •Low oil Pressure | •Multiple display languages
+| •High water temperature | •Start on low battery
+| •High voltage and low voltage | •Real-time clock
+| •Over current | •Zero power mode
+| •Over speed | •LCD and LED alarm indication
+| •Emergency stop | •Configuration Suite PC Software.
+| •Low fuel alarm and shutdown | •IP65 protection class
+| •Fail to start | •Remote monitoring
+Taizhou Kaihua Diesel Generator Sets Co., Ltd.
+WhatsApp: +8613912190523| Email: marketing@kaihuagenset.com | www.kaihuagenset.com
+Open and Silent Generator
+Kaihua Power silent generator is widely used in residential area which requires quiet environment, its reasonable and
+| elegant design not only reduce the noise to applicable to the environment protection, but also a good view on the road. | Our
+10kva to 650kva generator adopts normal silent canopy, from 650kva to 1500kva adopts 20ft container canopy, the
+higher power adopts 40HQ container canopy.
+| Open Generator | Standard
+Supply
+The Open Type Generator Includes:
+1. Automatic control panel.
+2. Three phases or single phase brushless alternator.
+3. Anti-vibration pad.
+4. Different brand engine.
+5. Water cooled radiator.
+6. Battery protection switch.
+7. Sealed lead acid free maintenance battery.
+8. Trickle battery charger.
+9. 3P Chinese brand Circuit breaker.
+10. Exhaust silencer, elbow and flange.
+| Silent Generator | Standard
+Supply
+Silent Generator Standard Supply:
+1. AMF automatic control system
+2. Fresh air inlet cooling system
+3. Emergency stop
+4. 3P Chinese brand Circuit Breaker
+5. Cable output placement
+6. 8hrs strong base fuel tank
+7. Stainless steel hinge
+8. Maintenance door
+| Silent Canopy | Features
+Silent Canopy Features:
+1. More than 2mm thick steel canopy.
+2. High quality paint and strict powder paint processing.
+3. Large-scale impedance combined type silencer.
+4. Stainless steel door locks and hinges.
+5. High quality fireproof, soundproof and insulation materials.
+6. Clear monitoring control panel and outer emergency stop.
+7. Lifting earis mounted in the base frame for easy pull.
+8. Fuel and lub oil drainout is all connected to the canopy.
+9. Fuel refill opening is on the outer canopy.
+Taizhou Kaihua Diesel Generator Sets Co., Ltd.
+WhatsApp: +8613912190523| Email: marketing@kaihuagenset.com | www.kaihuagenset.com
