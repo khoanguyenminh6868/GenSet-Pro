@@ -2,7 +2,9 @@
 // tablesOf đọc được, để biết vì sao lượt cào 12/12 đọc 75 trang mà 0 bảng. Không PR, không merge.
 import fs from "node:fs";
 import path from "node:path";
-const URLS = ["http://pcjx8.com/?list_11/100.html", "http://pcjx8.com/?list_11/52.html", "http://pcjx8.com/?list_11"];
+const URLS = ["http://pcjx8.com/?list_11/100.html", "http://pcjx8.com/?list_11/52.html", "http://pcjx8.com/?list_11",
+  // powerpack: trang máy lượt 12/12 đọc ở địa chỉ vòng /products/products/… mà không ra bảng; trang gốc để so.
+  "https://www.powerpackgenerator.com/products/products/baudouin-diesel-generator-pg20-b.html", "https://www.powerpackgenerator.com/baudouin-diesel-generator-pg20-b.html"];
 const out = path.join(process.cwd(), "probe", "pingchang");
 fs.mkdirSync(out, { recursive: true });
 const mod = await import(path.join(process.cwd(), "suppliers", "crawl-specs.mjs"));
