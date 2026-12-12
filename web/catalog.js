@@ -2012,6 +2012,20 @@
     if (picks.length && picks.every((p) => p.join() === picks[0].join())) F.forEach((j, n) => (b[j] = picks[0][n]));
     return { b, k };
   }
+  // A header title over two cells that the rows do not show (trinh-cao-vong-link, soát #1555 F1, điều phối 12/12/2026):
+  // xingguang-jiangsu starlightgenset.com "CCEC Gas Generators" writes "Efficiency（%）" over "Electrical | Thermal", so its
+  // 7 titles stand over 8 cells and a walk from the left put the THERMAL efficiency 45 under "Gas Consumption" (11 engines).
+  // An explicit list: supplier + both header lines word for word + the titles and units cell by cell. The thermal column has
+  // no key of its own (left out); the gas consumption is read under its own title, with the unit its sub-title line gives
+  // ("Nm3/h"), not converted. The MWM / MTU pages of the site (same spanning title, no consumption column) read no figure.
+  const SPAN_TITLE_TABLES = [{
+    supplierId: "xingguang-jiangsu",
+    header: "| Model | Engine | Electrical Power KW | Efficiency（%） | Gas Consumption | Nox mg/m3 | Specifications",
+    sub: "| Starlight | CCEC | Electrical | Thermal | Nm3/h",
+    titles: ["Model", "Engine", "Electrical Power KW", "Efficiency（%）", "", "Gas Consumption", "Nox mg/m3", "Specifications"],
+    units: ["", "", "", "Electrical", "", "Nm3/h", "", ""],
+    why: "soát #1555 F1, điều phối 12/12/2026",
+  }];
   const rowSpecs = (t, cells, at = {}) => notOutput(rowSpecs0(t, cells, at), at, cells);
   function rowSpecs0(t, cells, at = {}) {
     const hs = (t.header || []).map(cellsOf);
@@ -2042,7 +2056,11 @@
     // A blank first title ("| | Genset Model | ...") is a stray cell when the row has one cell fewer.
     let titles = hs[0];
     if (!titles[0] && titles.length === cells.length + 1) titles = titles.slice(1);
-    const units = hs[1] && hs[1].every((x) => !x || (x.length <= 12 && /^[a-z/%().·³\s0-9-]+$/i.test(x) && !isCode(x))) ? hs[1] : [];
+    let units = hs[1] && hs[1].every((x) => !x || (x.length <= 12 && /^[a-z/%().·³\s0-9-]+$/i.test(x) && !isCode(x))) ? hs[1] : [];
+    // SPAN_TITLE_TABLES: a listed header whose title spans two cells, written out cell by cell (titles and units as the page's
+    // two header lines say them); only for a row of exactly that width.
+    const span = SPAN_TITLE_TABLES.find((x) => x.supplierId === at.sid && String(t.header?.[0] ?? "").trim() === x.header && String(t.header?.[1] ?? "").trim() === x.sub && x.titles.length === cells.length);
+    if (span) { titles = span.titles; units = span.units; }
     let shift = null;
     if (titles.length === cells.length) shift = 0;
     else if (titles.length === cells.length - 1 && isCode(cells[0]) && !/model|型号/i.test(titles[0])) shift = 1;
@@ -2901,7 +2919,7 @@
           for (const [rt, p] of bad) note(t, ti, ri, "kW / kVA của một mức không khớp một tổ máy: để trống mức", `${rt} ${p.kW} kW / ${p.kVA} kVA`);
           if (bad.length) { power = Object.fromEntries(Object.entries(power).filter(([rt]) => !bad.some(([b]) => b === rt))); if (!Object.keys(power).length) power = null; }
         }
-        const common = { ...base, row: ri, line, genset: gi >= 0 ? cells[gi] : null, power, freq, header: t.header || [], specs: saneSpecs(rowSpecs(t, cells, { ei, ai, gi, power, note: (reason, detail) => note(t, ti, ri, reason, detail) }), power, (x) => note(t, ti, ri, "số vô lý so với công suất", `${x.key}=${x.value}`)) };
+        const common = { ...base, row: ri, line, genset: gi >= 0 ? cells[gi] : null, power, freq, header: t.header || [], specs: saneSpecs(rowSpecs(t, cells, { ei, ai, gi, power, sid: s.id, note: (reason, detail) => note(t, ti, ri, reason, detail) }), power, (x) => note(t, ti, ri, "số vô lý so với công suất", `${x.key}=${x.value}`)) };
         // "TAD1650GE(1345GE)" (TWO_CODE_CELLS): which engine the set has is not known, so no engine record; the alternator stays.
         const twoCodes = ei >= 0 && TWO_CODE_CELLS.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && x.code.test(cells[ei]));
         if (twoCodes) note(t, ti, ri, "một ô ghi hai mã", cells[ei]);
