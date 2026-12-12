@@ -17,7 +17,7 @@ metadata:
 - Cấu hình thiếu đầu phát / BĐK: Khoa HUỶ hẳn việc loại (17/11 "không cần làm nữa"); đừng đề xuất lại, kể cả xếp sau / phạt điểm. HSMT có yêu cầu BĐK mà cấu hình không có BĐK → không đạt.
 - HSMT có từ đặc thù của một hãng động cơ (bảng `suppliers/engine-traits.json`, chỉ mục `part: engine` + `exclusive`) → chỉ gợi ý hãng đó, bỏ trần 2 cho hãng đó; "hoặc tương đương" → không lọc, chỉ cộng điểm; tên dòng máy (TNV, QSK60, NEF) KHÔNG là đặc thù; từ đặc thù ở yêu cầu BĐK (PowerCommand, EMCP) chỉ đề xuất BĐK đó (Khoa 18/11).
 - Biến thể cùng động cơ chỉ gom hậu tố PHIÊN BẢN (BG, E2BG, CHN…), không gom hậu tố công suất (G3 / G4): thông số như nhau chiếm một cấu hình, khác thì giữ biến thể đạt (18/11).
-- 7 chỉ tiêu Thảo Nguyên từng bị loại → cảnh báo trên cấu hình hạng 1–3, không đổi thứ hạng ([[quy-tac-luong]]). Nhãn "Công suất chưa xác nhận" trên đầu thẻ khi mục công suất chưa rõ (chỉ hiển thị). Web không in câu trích; có "Chép bảng câu hỏi" (RFQ) và "Câu hỏi làm rõ HSMT".
+- 7 chỉ tiêu Thảo Nguyên từng bị loại → cảnh báo trên cấu hình hạng 1–3, không đổi thứ hạng ([[quy-tac-luong]]). Nhãn "Công suất chưa xác nhận" trên đầu thẻ khi mục công suất chưa rõ (chỉ hiển thị). Web không in câu trích; có "Chép bảng câu hỏi" (RFQ); câu hỏi làm rõ HSMT chỉ ở tab Phân tích (Khoa 13/12).
 - Gói nhiều cỡ máy: mỗi cỡ một agent (tối đa 4), ngưỡng đọc theo khối từng cỡ. Gói dịch vụ không tự Gợi ý.
 
 ## Xuất xứ, thương hiệu, nơi sản xuất
