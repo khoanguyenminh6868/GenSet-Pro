@@ -1,0 +1,1649 @@
+{
+ "at": "2026-12-12T08:29:03.357Z",
+ "sheets": {
+  "p451": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-B375P_6M21G4005.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "751e325b59f0fe30",
+    "2": "6d0528d396a3436d",
+    "3": "1782e978fdb2ea6c",
+    "4": "52fb5a9cc24b253f"
+   }
+  },
+  "p629": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-B200P(6M11G1766).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "986f6c337d56e96c",
+    "2": "ebdf9bf22844755e",
+    "3": "0f5a9e3d44ce2626",
+    "4": "db81b4dac22f6dc4"
+   }
+  },
+  "p43": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-C450P_KTA19-G3.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "09cb6477e22dc1b2",
+    "2": "869c245457d5bba0",
+    "3": "7df34342dc18dc8d",
+    "4": "92e92ea6ba7f0ff9"
+   }
+  },
+  "p549": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-C2281P_QSK60-G7.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "42020dc15951154b",
+    "2": "afb108a5431f86c9",
+    "3": "0e91d76ac463f06f",
+    "4": "f3f8b6f331819770"
+   }
+  },
+  "p196": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-D475P%EF%BC%88BF8M1015CP-LA%20G1A%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "496484e17f57c79d",
+    "2": "6aaa8bcd5680728c",
+    "3": "923147ac599baa69",
+    "4": "0ec5cad75fc765f5"
+   }
+  },
+  "p829": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-D25P%EF%BC%88BFM3%20G1%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "2b1ff4356d9c79d4",
+    "2": "3ab4cf2fcf92cd85",
+    "3": "029827269f633608",
+    "4": "4d3d31a8475f6a31"
+   }
+  },
+  "p861": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-40P%EF%BC%884DX21-53D-HMS20W%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "a29f63c7cd0d7e1b",
+    "2": "1dd10ffb8486f861",
+    "3": "9a1f81c77eb9275f",
+    "4": "6a3c402b3836ff3c"
+   }
+  },
+  "p824": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-F214P%EF%BC%88CA6DL1-27D).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "5156d1ac3697ac12",
+    "2": "3a5cf1bd49bcd6b5",
+    "3": "4c83f3a0256777af",
+    "4": "9143fdc4951a1be6"
+   }
+  },
+  "p492": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-H625P(DP180LB).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "f943c4b0f59decb7",
+    "2": "72c3e662e73aae1e",
+    "3": "8bd6486047ad740a",
+    "4": "a67dd782c4f256da"
+   }
+  },
+  "p1000": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-H300P(P126TI).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "c40bea056cae5d73",
+    "2": "f308a9903beb8805",
+    "3": "080a97b63bdfb5dc",
+    "4": "e47d85e5c9aa8f12"
+   }
+  },
+  "p310": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-I25P%EF%BC%88JE493DB-02%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "4912c9d1a2251155",
+    "2": "9e3ac11d61718ea7",
+    "3": "2628e1834ce932cd",
+    "4": "6d60c555909a7fc8"
+   }
+  },
+  "p762": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-I25P(JE493DBE-03).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "1f615903a0f7f3bb",
+    "2": "12cc6addcbe1083e",
+    "3": "bee058f13e1c21ec",
+    "4": "6f818ff3863ed0d1"
+   }
+  },
+  "p257": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-K29P%EF%BC%88V3300-E2BG%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "d19e5f0b211df3d9",
+    "2": "f264c631907d5050",
+    "3": "dd484005b053bdbc",
+    "4": "a6ca02ce5d521adc"
+   }
+  },
+  "p707": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-K20P%EF%BC%88D1803-E2BG%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "0a1cd825f36260d6",
+    "2": "1398e14feae42a63",
+    "3": "43aab4bb3f12faf8",
+    "4": "aaa43f4f4bb53abe"
+   }
+  },
+  "p390": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-KL46P%EF%BC%88KDI%202504TCR%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "ffd644ae27b5b4a5",
+    "2": "00d87700aaaa4716",
+    "3": "156ca36c7020b244",
+    "4": "3a90b8016c03c096"
+   }
+  },
+  "p803": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-KL20P(KDI1903M%20).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "87ef28b092abb39f",
+    "2": "3626c16204111f66",
+    "3": "7359530eec3bd77e",
+    "4": "da6badd5b457658c"
+   }
+  },
+  "p307": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-M3300S%EF%BC%8820V4000G84F%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "465520ab4e3c17a6",
+    "2": "4bdefc6a97f8ac17",
+    "3": "498f829f4fb11d6c",
+    "4": "bd17ad012604c4bd"
+   }
+  },
+  "p756": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-M2200S%EF%BC%8812V%204000%20G84S%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "de4606d92b3e4da7",
+    "2": "1df60d07b20e3cc7",
+    "3": "9cec0d7f40b5ae41",
+    "4": "1d09b0dc5e7422fd"
+   }
+  },
+  "p330": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-MB1900P(S16R-PTA2-C).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "e09592631c68c637",
+    "2": "11d66cdd783a9461",
+    "3": "244b55cc820df9a2",
+    "4": "e237b8be23dfbbee"
+   }
+  },
+  "p106": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-P400P(2206C-E13TAG3%20).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "8f02886e8df65eab",
+    "2": "157ce4947df2d811",
+    "3": "522385ad28ebce61",
+    "4": "c32489250df0be01"
+   }
+  },
+  "p556": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-P18P(403A-15G2).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "c29049ddde3f7622",
+    "2": "5b5c73528e1e22d8",
+    "3": "ffe0b008711456c3",
+    "4": "01137a1d0bff27cb"
+   }
+  },
+  "p171": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-SN550P_DC16%20320A%2002-63-EU%20Stage%20%E2%85%A4.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "b2634613c013034a",
+    "2": "9a3f4becd3373789",
+    "3": "1f88a227b172e738",
+    "4": "cc15f22184c60a62"
+   }
+  },
+  "p974": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-SN413P%EF%BC%88DC13%20071A%2002-02%EF%BC%89-EU%20Stage%20%E2%85%A2.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "6fbad6a6b9a52f56",
+    "2": "dbbc1b2abd39a580",
+    "3": "2b03038f27d8e783",
+    "4": "00ebf7af56eb9434"
+   }
+  },
+  "p349": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-S50P%EF%BC%884HT4.3-G21%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "ab3ec815d7904f9a",
+    "2": "d93448c5e7ddca8f",
+    "3": "a4b9ceeaba1b3074",
+    "4": "8c3f4a377c434bf7"
+   }
+  },
+  "p789": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-S250P(6DTAA8.9-G24).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "a2412dca969c1927",
+    "2": "d8ab30a36f4a5ef2",
+    "3": "655d0759dc584f51",
+    "4": "d5bed9b7684b4c7b"
+   }
+  },
+  "p133": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-V450P(TAD1345GE).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "442542885ad5363e",
+    "2": "8a8683f73176a2bf",
+    "3": "0aa8a3659485c3fc",
+    "4": "34cdbecccb8033b6"
+   }
+  },
+  "p587": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-V220P(TAD733GE).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "8239a4749972a27d",
+    "2": "061a42a33eac288b",
+    "3": "ccfcdf3cf90ae380",
+    "4": "1a2d6ddf92a1f85c"
+   }
+  },
+  "p206": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-W38P(WP2.3D40E200).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "b2150472375d4f64",
+    "2": "5262cb8d71ee321a",
+    "3": "3961247c9b1ecf97",
+    "4": "855b679bd88044b0"
+   }
+  },
+  "p696": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-W2000P(20M33D2230E311).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "1f52f4b8cb5204a3",
+    "2": "50ea5258eecc0170",
+    "3": "9dfa2e1539ab6be0",
+    "4": "515b4fafe6f513a4"
+   }
+  },
+  "p268": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-Y50P%EF%BC%884TNV106-GGE%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "9935b1fdc99ecc15",
+    "2": "7fb2926eec0e7220",
+    "3": "1d38ce849ae60784",
+    "4": "9395256423a53199"
+   }
+  },
+  "p721": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-Y26P%EF%BC%884TNV84T-BGGE%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "357ee4dcfdefafc6",
+    "2": "82edc5662682de18",
+    "3": "3e45719370558907",
+    "4": "97e2a801863e1ed3"
+   }
+  },
+  "p1074": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-YC375P%EF%BC%88YC6MJ500-D30%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "b08ce09104f7730a",
+    "2": "f63cd0f34afe20f5",
+    "3": "0939e376ab7ab146",
+    "4": "97dcd4462843d4e9"
+   }
+  },
+  "p1144": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-YC1875P%EF%BC%88YC16VTD2510-D32%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "f92795ca54c7a400",
+    "2": "0e98bc81928d3416",
+    "3": "a19138ee8d1d8b02",
+    "4": "5aaaf8d7b8732b08"
+   }
+  },
+  "p8": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-C25P_4B3.9-G1.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "9ff94b01aacd7f11",
+    "2": "c783a22f8962fc06",
+    "3": "5fa08c6326834fd8",
+    "4": "5cd78a0c2361d3dc"
+   }
+  },
+  "p81": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-P9P%EF%BC%88403A-11G1%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "3335b24f42e1d485",
+    "2": "b2b34f26e96a52a4",
+    "3": "a77392196dfdcd3f",
+    "4": "bbb6f8db0ddd17c9"
+   }
+  },
+  "p149": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-SN250P_DC09%20072A%2002-11.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "1caed14ab1b775a7",
+    "2": "6394ac9ac7ca7004",
+    "3": "36c10d07a107dfe1",
+    "4": "8f552fcea9dcf23b"
+   }
+  },
+  "p249": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-K7P%EF%BC%88D905-E2BG%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "96bd8fd710a27c64",
+    "2": "cdd92c4b4dabcc17",
+    "3": "5f1b845e7c8eabd8",
+    "4": "b99384c740e09e13"
+   }
+  },
+  "p259": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-Y6P%20%EF%BC%883TNM68-GGE%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "48e83660bac1189b",
+    "2": "f2a6cfa5d13ce6aa",
+    "3": "13ba4d20a8076cea",
+    "4": "230516c49350a606"
+   }
+  },
+  "p333": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-S16P%EF%BC%884Z2.3-G11%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "efa252a7e561dd0a",
+    "2": "c86cc4b342263551",
+    "3": "936378c9e103071d",
+    "4": "9e5114f29f634005"
+   }
+  },
+  "p385": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-KL8P%EF%BC%88KDW%201003%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "57b17d76c2bcd44d",
+    "2": "bf31a9049217c29c",
+    "3": "6e3a7fe484227625",
+    "4": "020f4e8ff643bc65"
+   }
+  },
+  "p392": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-16_4DW81-23D.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "025c30fe696bf884",
+    "2": "6d2e46ea81b34b77",
+    "3": "038e5d89f5995477",
+    "4": "9347ccb17b3bef7f"
+   }
+  },
+  "p482": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-H168P(P086TI-1).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "d5629a783640f94c",
+    "2": "203e4847876f45da",
+    "3": "0a5ada63a1fe3ced",
+    "4": "d8e0037562aa40ad"
+   }
+  },
+  "p554": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-P11P%EF%BC%88403D-11G%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "3c63abca09019e08",
+    "2": "71cbf778e1675606",
+    "3": "ede078dd92de943e",
+    "4": "cf545630c290654f"
+   }
+  },
+  "p582": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-V86P(TAD530GE).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "106a8eaf5c954f66",
+    "2": "cb192e959f86406d",
+    "3": "000fa0e7c7207b7b",
+    "4": "0380da7272e02a46"
+   }
+  },
+  "p703": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-K8P%EF%BC%88D905-E2BG%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "8c1aa15dba8fccc7",
+    "2": "a19a37ad10760f12",
+    "3": "e12053a77919332e",
+    "4": "abc0d3e7931899d5"
+   }
+  },
+  "p802": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-KL13P(KDW%201404).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "34c154282be9215e",
+    "2": "238b9473db580d85",
+    "3": "205d571e72ee5681",
+    "4": "35dea665ce3029d3"
+   }
+  },
+  "p996": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-H190P(P086TI-1).pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "b64b65335ead4390",
+    "2": "6f34cae26d89a0d9",
+    "3": "e2ed9b69ecef7c7b",
+    "4": "252be5e7a5fb8244"
+   }
+  },
+  "p1092": {
+   "pdf": "https://www.keypower.com/uploadfile/attachment/KP-YC1125P%EF%BC%88YC6C1520-D31%EF%BC%89.pdf",
+   "pages": 4,
+   "pageHash": {
+    "1": "34183250f64b3061",
+    "2": "6b76f41ca7813742",
+    "3": "3e5a6cd995741df6",
+    "4": "1c6fb568a804f470"
+   }
+  }
+ },
+ "cmp": {
+  "3": {
+   "ref": "p451",
+   "diff": {
+    "p451": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p629": [
+     4.9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p43": [
+     6.98,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p549": [
+     6.13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p196": [
+     5.61,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p829": [
+     5.82,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p861": [
+     6.73,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p824": [
+     8.49,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p492": [
+     6.18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p1000": [
+     6.64,
+     0.8,
+     0.81,
+     0.4,
+     0.76,
+     0.92,
+     1.22,
+     1.1,
+     1.42,
+     0.91
+    ],
+    "p310": [
+     6.64,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p762": [
+     6.64,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p257": [
+     8.04,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p707": [
+     8.19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p390": [
+     6.47,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p803": [
+     6.74,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p307": [
+     6.49,
+     0.8,
+     0.81,
+     0.4,
+     0.76,
+     0.92,
+     1.22,
+     1.1,
+     1.42,
+     0.91
+    ],
+    "p756": [
+     7.57,
+     0.8,
+     0.81,
+     0.4,
+     0.76,
+     0.92,
+     1.22,
+     1.1,
+     1.42,
+     0.91
+    ],
+    "p330": [
+     6.42,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p106": [
+     5.96,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p556": [
+     7.88,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p171": [
+     7.4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p974": [
+     7.64,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p349": [
+     7.22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p789": [
+     6.72,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p133": [
+     5.73,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p587": [
+     6.31,
+     0.8,
+     0.81,
+     0.4,
+     0.76,
+     0.92,
+     1.22,
+     1.1,
+     1.42,
+     0.91
+    ],
+    "p206": [
+     4.89,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p696": [
+     6.46,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p268": [
+     7.19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p721": [
+     7.16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p1074": [
+     5.46,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p1144": [
+     6.6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p8": [
+     5.98,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p81": [
+     5.18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p149": [
+     7.39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p249": [
+     7.82,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p259": [
+     6.92,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p333": [
+     7.28,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p385": [
+     6.72,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p392": [
+     6.57,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p482": [
+     6.1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p554": [
+     7.62,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p582": [
+     6.11,
+     0.8,
+     0.81,
+     0.4,
+     0.76,
+     0.92,
+     1.22,
+     1.1,
+     1.42,
+     0.91
+    ],
+    "p703": [
+     8.25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p802": [
+     6.73,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p996": [
+     6.61,
+     0.8,
+     0.81,
+     0.4,
+     0.76,
+     0.92,
+     1.22,
+     1.1,
+     1.42,
+     0.91
+    ],
+    "p1092": [
+     6.02,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "4": {
+   "ref": "p451",
+   "diff": {
+    "p451": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p629": [
+     4.87,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p43": [
+     7.21,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p549": [
+     6.49,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p196": [
+     5.61,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p829": [
+     5.8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4.69
+    ],
+    "p861": [
+     6.7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6.6
+    ],
+    "p824": [
+     6.89,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7.04
+    ],
+    "p492": [
+     6.16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5.86
+    ],
+    "p1000": [
+     6.51,
+     0.23,
+     0.47,
+     0.2,
+     0.26,
+     0.36,
+     0.36,
+     0.18,
+     0.37,
+     4.81
+    ],
+    "p310": [
+     6.61,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p762": [
+     6.7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p257": [
+     6.83,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4.62
+    ],
+    "p707": [
+     6.67,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p390": [
+     6.43,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.92
+    ],
+    "p803": [
+     6.64,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p307": [
+     6.15,
+     0.23,
+     0.47,
+     0.2,
+     0.26,
+     0.36,
+     0.36,
+     0.18,
+     0.37,
+     4.81
+    ],
+    "p756": [
+     7.03,
+     0.23,
+     0.47,
+     0.2,
+     0.26,
+     0.36,
+     0.36,
+     0.18,
+     0.37,
+     3.52
+    ],
+    "p330": [
+     6.36,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p106": [
+     5.82,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4.69
+    ],
+    "p556": [
+     6.53,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p171": [
+     7.47,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.19
+    ],
+    "p974": [
+     7.74,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4.62
+    ],
+    "p349": [
+     5.23,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7.41
+    ],
+    "p789": [
+     6.74,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p133": [
+     5.76,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p587": [
+     6.3,
+     0.23,
+     0.47,
+     0.2,
+     0.26,
+     0.36,
+     0.36,
+     0.18,
+     0.37,
+     4.81
+    ],
+    "p206": [
+     4.88,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p696": [
+     6.43,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.92
+    ],
+    "p268": [
+     7.2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p721": [
+     7.19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4.69
+    ],
+    "p1074": [
+     5.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6.67
+    ],
+    "p1144": [
+     6.6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p8": [
+     6.14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.2
+    ],
+    "p81": [
+     5.23,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p149": [
+     7.47,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6.67
+    ],
+    "p249": [
+     6.54,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p259": [
+     6.96,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7.34
+    ],
+    "p333": [
+     5.32,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p385": [
+     6.69,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4.62
+    ],
+    "p392": [
+     6.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7.35
+    ],
+    "p482": [
+     6.12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.92
+    ],
+    "p554": [
+     6.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.92
+    ],
+    "p582": [
+     6.03,
+     0.23,
+     0.47,
+     0.2,
+     0.26,
+     0.36,
+     0.36,
+     0.18,
+     0.37,
+     3.52
+    ],
+    "p703": [
+     6.76,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "p802": [
+     6.67,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3.34
+    ],
+    "p996": [
+     6.51,
+     0.23,
+     0.47,
+     0.2,
+     0.26,
+     0.36,
+     0.36,
+     0.18,
+     0.37,
+     0.19
+    ],
+    "p1092": [
+     6.02,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2.92
+    ]
+   }
+  }
+ }
+}
