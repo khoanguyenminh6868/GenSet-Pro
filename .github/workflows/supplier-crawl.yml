@@ -80,12 +80,12 @@ jobs:
       # Each pass: at most CRAWL_SUPPLIER_MIN (90) minutes a supplier (crawl-specs.mjs) and 150 minutes in all (`timeout`),
       # then the suppliers done so far are merged and committed all the same, so a site that hangs costs only its own tables.
       # No page limit (Khoa 12/12/2026) unless `max` is given; the Chromium pass has the same limit as the plain one.
-      # Nhánh thử (bo-doc-4-ncc, 12/12/2026): lưu chữ trang sống pingchang-yangzhou (đọc thường + Chromium) vào probe/, rồi dừng.
+      # Nhánh thử (bo-doc-4-ncc, 12/12/2026): lưu chữ trang sống ettes-power / elitech-power (đọc thường + Chromium) vào probe/, rồi dừng.
       - name: Probe pingchang
         run: |
           node probe/pingchang.mjs
           git add -A probe
-          git commit -q -m "Nhánh thử: chữ trang sống pingchang-yangzhou (đọc thường + Chromium)" || true
+          git commit -q -m "Nhánh thử: chữ trang sống ettes / elitech (đọc thường + Chromium)" || true
           git push -q origin "HEAD:$GITHUB_REF_NAME"
       - name: Pass 1, plain requests
         if: false

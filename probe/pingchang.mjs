@@ -1,11 +1,10 @@
-// Nhánh thử (bo-doc-4-ncc, 12/12/2026): lưu chữ trang sống của vài trang pingchang-yangzhou (đọc thường + Chromium), kèm số bảng
+// Nhánh thử (bo-doc-4-ncc, 12/12/2026): lưu chữ trang sống của vài trang ettes-power / elitech-power (trang cũ lượt 12/12 đọc mà không ra bảng) (đọc thường + Chromium), kèm số bảng
 // tablesOf đọc được, để biết vì sao lượt cào 12/12 đọc 75 trang mà 0 bảng. Không PR, không merge.
 import fs from "node:fs";
 import path from "node:path";
-const URLS = ["http://pcjx8.com/?list_11/100.html", "http://pcjx8.com/?list_11/52.html", "http://pcjx8.com/?list_11",
-  // powerpack: trang máy lượt 12/12 đọc ở địa chỉ vòng /products/products/… mà không ra bảng; trang gốc để so.
-  "https://www.powerpackgenerator.com/products/products/baudouin-diesel-generator-pg20-b.html", "https://www.powerpackgenerator.com/baudouin-diesel-generator-pg20-b.html"];
-const out = path.join(process.cwd(), "probe", "pingchang");
+const URLS = ["https://www.ettesgenerator.com/40kW-gas-generator.html", "https://www.ettesgenerator.com/300kW-gas-generator.html",
+  "https://elitechpower.com/product/125kva-isuzu-diesel-generator/", "https://elitechpower.com/product/cummins-25kva-diesel-generator/"];
+const out = path.join(process.cwd(), "probe", "ettes-elitech");
 fs.mkdirSync(out, { recursive: true });
 const mod = await import(path.join(process.cwd(), "suppliers", "crawl-specs.mjs"));
 const rows = [];
