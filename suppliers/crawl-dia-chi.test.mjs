@@ -37,9 +37,37 @@ test("trang bắt đầu / trang cũ có '/' cuối được hỏi đúng như �
   assert.equal(r.failed.length, 0);
 });
 
+test("404 thì hỏi thêm đúng MỘT lần cách viết '/' kia (soát #1540 N1); cả hai 404 mới là đã gỡ", async () => {
+  const { otherSlash } = await import("./crawl-specs.mjs");
+  assert.equal(otherSlash(`${S}/x`), `${S}/x/`);
+  assert.equal(otherSlash(`${S}/x/`), `${S}/x`);
+  assert.equal(otherSlash(`${S}/x/?a=1`), `${S}/x?a=1`);
+  assert.equal(otherSlash(`${S}/`), null);
+  // Site chỉ chịu "/x" (không "/"), link viết "/x/": đọc được qua cách viết kia, không phải lỗi.
+  const got = [], pages = [];
+  const strictNo = async (u) => { got.push(u); if (/\/p-\d+kw\/$/.test(u)) throw new Error("HTTP 404"); return { url: u, html: "" }; };
+  const r = await readSite({ site: `${S}/`, starts: [`${S}/p-50kw/`], extra: [`${S}/p-60kw/`], onPage: (p) => pages.push(p.url), getPage: strictNo, readSitemap: async () => [], retry: [] });
+  assert.deepEqual(pages.sort(), [`${S}/p-50kw`, `${S}/p-60kw`]);
+  assert.equal(r.fails.size, 0);
+  assert.equal(got.filter((u) => /p-50kw/.test(u)).length, 2, "đúng một lần hỏi thêm");
+  // Cả hai cách viết 404: đã gỡ (không vào failed, bảng cũ không giữ), đúng 2 lần hỏi.
+  const got2 = [];
+  const r2 = await readSite({ site: `${S}/`, starts: [`${S}/`], extra: [`${S}/gone-100kw/`], onPage: () => {}, getPage: async (u) => { got2.push(u); if (/gone/.test(u)) throw new Error("HTTP 404"); return { url: u, html: "" }; }, readSitemap: async () => [], retry: [] });
+  assert.deepEqual(got2.filter((u) => /gone/.test(u)), [`${S}/gone-100kw/`, `${S}/gone-100kw`]);
+  assert.deepEqual(r2.failed, []);
+  assert.equal(r2.fails.get("HTTP 404"), 1, "đếm một trang 404, không hai");
+  // Cách viết kia lỗi khác (500): là lỗi, trang cũ giữ bảng.
+  const r3 = await readSite({ site: `${S}/`, starts: [`${S}/`], extra: [`${S}/odd-100kw/`], onPage: () => {}, getPage: async (u) => { if (/odd-100kw\/$/.test(u)) throw new Error("HTTP 404"); if (/odd/.test(u)) throw new Error("HTTP 500"); return { url: u, html: "" }; }, readSitemap: async () => [], retry: [] });
+  assert.deepEqual(r3.failed, [`${S}/odd-100kw/`]);
+  assert.equal(r3.fails.get("HTTP 500"), 1);
+});
+
 test("baseOf (M1): bỏ <base> trong chú thích / script, chỉ lấy trong <head>, bỏ base khác host; base thật vẫn nhận", () => {
   const P = "https://www.x.test/products/a.html";
   assert.equal(baseOf(`<head><!-- <base href="http://dev.local/"> --></head><a href="b.html">b</a>`, P), P);
+  // Soát #1540 N2: chú thích chứa <base> CÙNG host cũng bỏ (chốt host khác không đỡ ca này).
+  assert.equal(baseOf(`<head><!-- <base href="https://www.x.test/zz/"> --></head>`, P), P);
+  assert.equal(baseOf(`<head><!-- cũ --><base href="https://www.x.test/zz/"><!-- <base href="https://www.x.test/yy/"> --></head>`, P), "https://www.x.test/zz/");
   assert.equal(baseOf(`<head><script>document.write('<base href="https://www.x.test/zz/">')</script></head>`, P), P);
   assert.equal(baseOf(`<head><base href="http://staging.other.com/"></head>`, P), P);
   assert.equal(baseOf(`<head><title>t</title></head><body><base href="/wrong/"></body>`, P), P, "ngoài <head> thì bỏ");
