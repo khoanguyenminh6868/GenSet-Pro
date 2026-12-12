@@ -5,8 +5,10 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import http from "node:http";
+import { spawn } from "node:child_process";
 import { judge, votesOf, winnerOf, gapped, rangeWhy, cellNums, rowsOf, keepRows, pngGray, TEMPLATES } from "./ocr-sheets.mjs";
-import { gateOf, baselineOf, makeOf } from "./ocr-sheets-gate.mjs";
+import { gateOf, gateDir, baselineOf, makeOf } from "./ocr-sheets-gate.mjs";
 
 const T = TEMPLATES.keypower, row = (k) => T.blocks.flatMap((b) => b.rows).find((r) => r.key === k);
 const sheet = (fields, extra = {}) => ({ fields, bad: {}, raw: {}, ...extra });
@@ -15,23 +17,37 @@ const base = { model: ["KP-B375P"], power: ["300/375", "320/400"], hz: ["50"], f
 
 test("C1: model unread + power + Hz is not enough; the engine code or the 100 % fuel must also match the page", () => {
   const noModel = { ...base, model: [null] };
-  // Không có dấu hiệu thứ ba (tờ của máy khác cùng công suất): không nhận tờ.
-  const j = judge(sheet({ ...noModel, engine: ["6M16G350/5"], fuel: ["75"] }), web);
+  // Không có dấu hiệu thứ ba (tờ của máy khác cùng công suất, mã động cơ chưa đọc được): không nhận tờ.
+  const j = judge(sheet({ ...noModel, engine: [null], fuel: ["75"] }), web);
   assert.match(j.reject, /mã động cơ và tiêu hao 100 % đều không khớp/);
   assert.deepEqual(j.keep, {});
   assert.match(judge(sheet({ ...noModel, engine: [null], fuel: [null] }), web).reject, /không khớp \/ không đọc được/);
   // Mã động cơ khớp (p268) hoặc chỉ khác ở chữ dễ lẫn 6 / 8 / B, G / GB, I / 1: nhận.
   assert.equal(judge(sheet({ ...noModel, fuel: [null] }), web).reject, undefined);
   assert.equal(judge(sheet({ ...noModel, engine: ["BM21GB400/5"], fuel: [null] }), web).reject, undefined);
-  // Mất gạch nối KHÔNG phải chữ dễ lẫn (p106 "2206C-E13TAG3" đọc "2206CE13TAG3").
-  assert.match(judge(sheet({ ...noModel, engine: ["2206CE13TAG3"], fuel: [null] }), { ...web, engine: "2206C-E13TAG3" }).reject, /không khớp/);
-  // Tiêu hao 100 % khớp (p249, p310: mã động cơ chưa đọc / trang viết sai mã): nhận, lý do ghi ở drop.model.
+  // Mất gạch nối KHÔNG phải chữ dễ lẫn (p106 "2206C-E13TAG3" đọc "2206CE13TAG3"): mã đọc được mà khác trang → loại.
+  assert.match(judge(sheet({ ...noModel, engine: ["2206CE13TAG3"], fuel: [null] }), { ...web, engine: "2206C-E13TAG3" }).reject, /mã động cơ tờ "2206CE13TAG3" khác trang/);
+  // Tiêu hao 100 % khớp (p249: mã động cơ chưa đọc): nhận, lý do ghi ở drop.model.
   const k = judge(sheet({ ...noModel, engine: [null] }), web);
   assert.equal(k.reject, undefined);
   assert.match(k.drop.model, /tiêu hao 100 % 82.1 L\/h khớp trang/);
-  // Model chỉ khác I / 1 (p310) theo cùng luật.
-  assert.equal(judge(sheet({ ...base, model: ["KP-125P"], engine: ["JE493DB-02"], fuel: ["6.6"], power: ["20/25", "22/27.5"] }), { ...web, model: "KP-I25P", engine: "JJE493DB-02", fuel: "6.6", prime: "20/25", standby: "22/27.5" }).reject, undefined);
-  assert.match(judge(sheet({ ...base, model: ["KP-125P"], engine: ["JE493DB-02"], fuel: ["6.9"], power: ["20/25", "22/27.5"] }), { ...web, model: "KP-I25P", engine: "JJE493DB-02", fuel: "6.6", prime: "20/25", standby: "22/27.5" }).reject, /không khớp/);
+});
+
+test("C1 (soát #1494): a 100 % fuel equal by chance does not let in a sheet whose readable engine code differs from the page", () => {
+  const noModel = { ...base, model: [null] };
+  // Tờ máy khác cùng PRP + ESP + Hz, tiêu hao trùng tình cờ, mã động cơ đọc ra khác hẳn: không nhận tờ.
+  const j = judge(sheet({ ...noModel, engine: ["6M16G350/5"] }), web);
+  assert.match(j.reject, /mã động cơ tờ "6M16G350\/5" khác trang "6M21G400\/5"/);
+  assert.deepEqual(j.keep, {});
+  // Mã động cơ của trang lấy cả ở tiêu đề trang (p310: ô "Engine Model" của trang gõ "JJE493DB-02", tiêu đề và tờ "JE493DB-02").
+  const p310 = { ...web, model: "KP-I25P", engine: "JJE493DB-02", fuel: "6.6", prime: "20/25", standby: "22/27.5", title: "KP-I25P 50Hz 20kW 25kVA  ISUZU Engine JE493DB-02 Diesel Generator Manufacturer" };
+  const s = { ...base, model: ["KP-125P"], engine: ["JE493DB-02"], fuel: ["6.6"], power: ["20/25", "22/27.5"] };
+  assert.equal(judge(sheet(s), p310).reject, undefined);
+  assert.match(judge(sheet(s), p310).drop.model, /mã động cơ "JE493DB-02"/);
+  // Không có tiêu đề thì cùng tờ đó bị loại (đó là lý do phải đọc tiêu đề: không loại oan tờ đúng máy).
+  assert.match(judge(sheet(s), { ...p310, title: null }).reject, /khác trang/);
+  // Model đọc được và đúng trang: mã động cơ khác chỉ bỏ ô (như trước), không loại tờ.
+  assert.equal(judge(sheet({ ...base, engine: ["6M16G350/5"] }), web).reject, undefined);
 });
 
 test("C2: a read with a space between two digits never wins, and still counts against the other value", () => {
@@ -114,42 +130,101 @@ test("N3: only one PNG per read cell (its whole table row) is kept for checking,
   assert.match(wf, /! -regex/); // nhánh tạm chỉ nhận ảnh cắt hàng
 });
 
-// Bản ghi giả cho chốt kiểm.
-const rec = (id, { reject, eye = [], make = "BAUDOUIN", keep = {}, bad = {}, labels = [] } = {}) => ({
-  id, web: { title: `KP 50Hz ${make} Engine X` },
-  sheet: { bad, raw: { model: [["KP-X"]] }, boxes: { model: [[1, 1, 1, 2, 2]], power: [[1, 1, 1, 2, 2], [1, 1, 1, 2, 2]], startKw: [[1, 1, 1, 2, 2]], oil: [[1, 1, 1, 2, 2]] }, grid: { 1: { labels } } },
-  judge: { reject, eye, keep: reject ? {} : { power: ["1/1", "1/1"], startKw: ["3"], oil: ["10L"], ...keep } },
+// Bản ghi giả cho chốt kiểm (máy 100 kW: nhóm 50–300 kW).
+const BOX = [1, 1, 1, 2, 2];
+const rec = (id, { reject, eye = [], make = "BAUDOUIN", keep = {}, bad = {}, labels = [], pending = {}, prime = "100/125" } = {}) => ({
+  id, web: { title: `KP 50Hz ${make} Engine X`, prime },
+  sheet: { bad, raw: { model: [["KP-X"]] }, boxes: { model: [BOX], power: [BOX, BOX], startKw: [BOX], oil: [BOX], coolant: [BOX], weight: [BOX, BOX], chargeA: [BOX] }, grid: { 1: { labels } } },
+  judge: { reject, eye, drop: {}, pending, keep: reject ? {} : { power: [prime, null], startKw: ["3"], oil: ["10L"], coolant: ["9L"], weight: ["900", "1200"], ...keep } },
 });
-test("checkpoint: review list (eye, rejected model, random full sheets of different makes, C2 cells) and stop rules", () => {
-  const recs = [rec("p1"), rec("p2", { make: "CUMMINS", eye: ["prime"] }), rec("p3", { make: "PERKINS" }), rec("p4", { make: "YUCHAI" }), rec("p5", { reject: "tờ ghi model khác" })];
-  const base = baselineOf([rec("p9"), rec("p8", { make: "CUMMINS" }), rec("p7", { make: "PERKINS" }), rec("p6", { make: "YUCHAI" })], T);
-  assert.equal(base.fill.oil, 1);
-  const g = gateOf(recs, T, { stop: null }, base, "42");
-  assert.ok(g.review.some((c) => c.id === "p2" && c.key === "power" && c.col === 1 && /eye/.test(c.why)));
-  assert.ok(g.review.some((c) => c.id === "p5" && c.key === "model" && /loại/.test(c.why)));
+const base4 = baselineOf([rec("p9"), rec("p8", { make: "CUMMINS" }), rec("p7", { make: "PERKINS" }), rec("p6", { make: "YUCHAI" })], T);
+
+test("checkpoint: review list (eye, rejected model, every coolant / open-weight cell, pending fields, random sheets, C2 cells)", () => {
+  const recs = [rec("p1", { pending: { chargeA: ["35"] } }), rec("p2", { make: "CUMMINS", eye: ["prime"] }), rec("p3", { make: "PERKINS" }), rec("p4", { make: "YUCHAI" }), rec("p5", { reject: "tờ ghi model khác" })];
+  assert.deepEqual(base4.groups.oil, { "50-300": [4, 4] });
+  const g = gateOf(recs, T, null, base4, "42"), has = (id, key, col, re) => g.review.some((c) => c.id === id && c.key === key && c.col === col && re.test(c.why));
+  assert.ok(has("p2", "power", 1, /eye/));
+  assert.ok(has("p5", "model", 1, /loại/));
+  // Mọi ô nước làm mát và khối lượng bản trần của mọi tờ nhận (không phải ngẫu nhiên), không lấy khối lượng bản có vỏ.
+  for (const id of ["p1", "p2", "p3", "p4"]) assert.ok(g.review.some((c) => c.id === id && c.key === "coolant") && g.review.some((c) => c.id === id && c.key === "weight" && c.col === 1), id);
+  // Trường chưa có khoảng: giá trị đủ phiếu (judge.pending) vào danh sách soát.
+  assert.ok(g.review.some((c) => c.id === "p1" && c.key === "chargeA" && c.value === "35" && /chưa có khoảng/.test(c.why)));
   const full = [...new Set(g.review.filter((c) => /ngẫu nhiên: đủ ô/.test(c.why)).map((c) => c.id))];
   assert.equal(full.length, 3);
   assert.equal(new Set(full.map((id) => makeOf(recs.find((r) => r.id === id)))).size, 3);
-  assert.deepEqual(gateOf(recs, T, { stop: null }, base, "42").review, g.review); // cùng hạt → cùng danh sách
-  // 1 / 5 tờ loại > 10 %: dừng.
-  assert.ok(g.stop.some((s) => /bị loại 1 \/ 5/.test(s)));
-  const ok4 = recs.slice(0, 4);
-  assert.deepEqual(gateOf(ok4, T, { stop: null }, base, "1").stop, []);
-  // Trường tụt > 25 điểm %; ≥ 3 tờ không thấy nhãn cốt lõi; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 403; hãng mới → tờ đủ ô.
-  const noOil = ok4.map((r) => ({ ...r, judge: { ...r.judge, keep: { ...r.judge.keep, oil: undefined } } }));
-  assert.ok(gateOf(noOil, T, { stop: null }, base, "1").stop.some((s) => /oil tụt 100/.test(s)));
-  const lost = ok4.map((r) => ({ ...r, sheet: { ...r.sheet, bad: { power: "không thấy nhãn (X)" } } }));
-  assert.ok(gateOf(lost, T, { stop: null }, { ...base, core: ["power"] }, "1").stop.some((s) => /không thấy nhãn/.test(s)));
+  assert.deepEqual(gateOf(recs, T, null, base4, "42").review, g.review); // cùng hạt → cùng danh sách
+  assert.ok(g.stop.some((s) => /bị loại 1 \/ 5/.test(s))); // 1 / 5 > 10 %
+});
+
+test("checkpoint stop rules: fill measured on cells the sheet prints, expected per power group, stop only with ≥ 15 printed cells", () => {
+  const many = (n, o = {}) => Array.from({ length: n }, (_, i) => rec(`p${100 + i}`, { make: ["BAUDOUIN", "CUMMINS", "PERKINS", "YUCHAI"][i % 4], ...o }));
+  assert.deepEqual(gateOf(many(20), T, null, base4, "1").stop, []);
+  // Dầu không đọc được ở 20 ô có in (kỳ vọng 20): dừng. 10 ô: chỉ cảnh báo.
+  const noOil = (rs) => rs.map((r) => ({ ...r, judge: { ...r.judge, keep: { ...r.judge.keep, oil: undefined } } }));
+  const g20 = gateOf(noOil(many(20)), T, null, base4, "1");
+  assert.ok(g20.stop.some((s) => /trường oil đọc 0 \/ 20 ô có in/.test(s)));
+  assert.equal(g20.fill.oil.verdict, "dừng");
+  const g10 = gateOf(noOil(many(10)), T, null, base4, "1");
+  assert.ok(!g10.stop.some((s) => /oil/.test(s)));
+  assert.ok(g10.warn.some((s) => /oil .*chỉ cảnh báo/.test(s)));
+  // Tờ ghi TBD / không có hàng: không phải ô có in → không tính vào mẫu số.
+  const tbd = noOil(many(20, { bad: { oil: "tờ ghi TBD" } }));
+  assert.equal(gateOf(tbd, T, null, base4, "1").fill.oil.n, 0);
+  assert.ok(!gateOf(tbd, T, null, base4, "1").stop.some((s) => /oil/.test(s)));
+  // Nhóm công suất khác không có mốc của trường: ô không tính (không có kỳ vọng).
+  assert.equal(gateOf(noOil(many(20, { prime: "20/25" })), T, null, base4, "1").fill.oil.n, 0);
+  // Mức kỳ vọng theo nhóm: nhóm có mốc 50 % thì 20 ô đọc 6 (thiếu 4 < max(5, 3σ = 6.7)) không dừng.
+  const half = { ...base4, groups: { ...base4.groups, oil: { "50-300": [5, 10] } } }, six = many(20).map((r, i) => (i < 6 ? r : noOil([r])[0]));
+  assert.ok(!gateOf(six, T, null, half, "1").stop.some((s) => /oil/.test(s)));
+  // ≥ 3 tờ không thấy nhãn cốt lõi; nhãn lạ trên ≥ 2 tờ; lượt dừng vì 403; hãng mới → tờ đầu tiên đủ ô.
+  const ok4 = many(4), lost = ok4.map((r) => ({ ...r, sheet: { ...r.sheet, bad: { power: "không thấy nhãn (X)" } } }));
+  assert.ok(gateOf(lost, T, null, { ...base4, core: ["power"] }, "1").stop.some((s) => /không thấy nhãn/.test(s)));
   const odd = ok4.map((r) => ({ ...r, sheet: { ...r.sheet, grid: { 1: { labels: ["Turbo boost pressure"] } } } }));
-  assert.ok(gateOf(odd, T, { stop: null }, base, "1").stop.some((s) => /nhãn lạ "turboboostpressure"/.test(s)));
-  assert.ok(gateOf(ok4, T, { stop: "403 ở https://x" }, base, "1").stop.some((s) => /403/.test(s)));
-  const nm = gateOf([...ok4, rec("p10", { make: "DOOSAN" })], T, { stop: null }, base, "1");
+  assert.ok(gateOf(odd, T, null, base4, "1").stop.some((s) => /nhãn lạ "turboboostpressure"/.test(s)));
+  assert.ok(gateOf(ok4, T, { stop: "403 ở https://x" }, base4, "1").stop.some((s) => /403/.test(s)));
+  const nm = gateOf([...ok4, rec("p10", { make: "DOOSAN" })], T, null, base4, "1");
   assert.deepEqual(nm.newMakes, ["DOOSAN"]);
   assert.ok(nm.review.some((c) => c.id === "p10" && /hãng mới/.test(c.why)));
 });
 
+test("G1 (soát #1494): a run that fails midway still gets its read sheets checkpointed", async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "gate-")), T2 = { ...T, gate: { ...base4, sheets: ["p9"] } };
+  try {
+    // Lượt trước đã chốt p1; lượt này đọc xong p2, p3 rồi lỗi (hết giờ fetch): _status.json còn là bản cũ đã chốt.
+    for (const id of ["p1", "p2", "p3", "p9"]) fs.writeFileSync(path.join(dir, `${id}.json`), JSON.stringify(rec(id, { make: { p2: "CUMMINS", p3: "PERKINS" }[id] ?? "BAUDOUIN" })));
+    fs.writeFileSync(path.join(dir, "_gate-100.json"), JSON.stringify({ ids: ["p1"] }));
+    fs.writeFileSync(path.join(dir, "_status.json"), JSON.stringify({ done: ["p1"], failed: [], stop: null, gated: "100" }));
+    const g = gateDir(dir, T2, "200");
+    assert.deepEqual(JSON.parse(fs.readFileSync(path.join(dir, "_gate-200.json"), "utf8")).ids, ["p2", "p3"]);
+    assert.ok(g.review.some((c) => c.id === "p2") && g.review.some((c) => c.id === "p3"));
+    assert.ok(!g.review.some((c) => c.id === "p1" || c.id === "p9")); // đã chốt / tờ của mốc
+    assert.ok(fs.existsSync(path.join(dir, "_cho-soat.json")));
+    assert.equal(gateDir(dir, T2, "300"), null); // không còn tờ chưa chốt
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  // ocr-sheets-run ghi _status.json cả khi lỗi giữa chừng (máy chủ giả cắt kết nối khi tải trang máy).
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "run-")), server = http.createServer((q, s) => {
+    if (q.url === "/sitemap.xml") { s.end(`<urlset><url><loc>http://127.0.0.1:${server.address().port}/kp-x_p1.html</loc></url></urlset>`); return; }
+    q.socket.destroy();
+  });
+  await new Promise((r) => server.listen(0, "127.0.0.1", r));
+  try {
+    fs.writeFileSync(path.join(out, "queue.txt"), "p1\n");
+    fs.writeFileSync(path.join(out, "_status.json"), JSON.stringify({ done: ["p0"], gated: "100" }));
+    const code = await new Promise((res) => {
+      const p = spawn(process.execPath, [new URL("./ocr-sheets-run.mjs", import.meta.url).pathname, "--ncc", "keypower", "--queue", path.join(out, "queue.txt"), "--out", out, "--delay", "0"], { env: { ...process.env, OCR_SITE_BASE: `http://127.0.0.1:${server.address().port}` }, stdio: "ignore" });
+      p.on("exit", res);
+    });
+    assert.notEqual(code, 0);
+    const st = JSON.parse(fs.readFileSync(path.join(out, "_status.json"), "utf8"));
+    assert.equal(st.gated, undefined);
+    assert.ok(st.error);
+  } finally { server.close(); fs.rmSync(out, { recursive: true, force: true }); }
+});
+
 test("the Keypower template carries the checkpoint baseline built from the 48 sheets", () => {
   assert.equal(T.gate.makes.length, 17);
-  assert.equal(T.gate.fill.power, 1);
+  assert.equal(T.gate.sheets.length, 48);
+  assert.deepEqual(T.gate.groups.oil, { "50-300": [10, 11], gt300: [14, 14], le50: [9, 20] });
   assert.ok(T.gate.core.includes("model"));
 });
+

@@ -15,7 +15,8 @@ import { readSheet, judge, webOf, TEMPLATES } from "./ocr-sheets.mjs";
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
 const NCC = arg("ncc"), T = TEMPLATES[NCC];
 if (!T?.site) { console.error(`không có khung tờ suppliers/sheet-templates/${NCC}.json (có site)`); process.exit(2); }
-const BASE = T.site.base;
+// OCR_SITE_BASE: chỉ cho test (máy chủ giả trên localhost).
+const BASE = process.env.OCR_SITE_BASE || T.site.base;
 const queue = arg("queue"), out = arg("out"), max = Number(arg("max", "40")), delay = Number(arg("delay", "6")) * 1000, keep = arg("keep");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let last = 0;
@@ -80,9 +81,12 @@ try {
     }
   }
 } catch (e) {
-  if (!(e instanceof Stop)) throw e;
+  if (!(e instanceof Stop)) { status.error = String(e?.cause?.code ?? e?.message ?? e); throw e; }
   status.stop = e.message; console.log(`DỪNG: ${e.message}`);
+} finally {
+  // Ghi cả khi lượt lỗi giữa chừng (hết giờ fetch, mất kết nối, Tesseract lỗi; soát #1494 G1): các tờ đã đọc vẫn được commit và
+  // chốt kiểm (chốt theo mọi <mã>.json chưa chốt, không theo `done`).
+  fs.writeFileSync(path.join(out, "_status.json"), JSON.stringify(status, null, 1) + "\n");
+  if (status.failed.length) console.log("lỗi:", JSON.stringify(status.failed));
 }
-fs.writeFileSync(path.join(out, "_status.json"), JSON.stringify(status, null, 1) + "\n");
-if (status.failed.length) console.log("lỗi:", JSON.stringify(status.failed));
 process.exitCode = status.stop ? 3 : 0;

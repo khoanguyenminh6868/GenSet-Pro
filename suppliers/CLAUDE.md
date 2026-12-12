@@ -30,15 +30,20 @@
   Hai lượt workflow cùng chạy đọc trùng tờ → bước commit rebase `-X theirs`. Artifact của Actions không tải được từ container
   cloud (proxy chặn kho blob): ảnh cắt lên nhánh tạm `tmp/<ncc>-crops-*`, xoá sau (proxy cấm xoá ref, nhờ xoá tay).
   Sau soát #1483 (12/12/2026; test `ocr-sheets-c1c2.test.mjs`): model chưa đọc được → nhận tờ chỉ khi công suất + Hz VÀ mã động
-  cơ (chỉ khác 6 / 8 / B, G / GB, I / 1) hoặc tiêu hao 100 % khớp trang (C1). Lượt đọc có dấu cách giữa hai chữ số ("22 2", "8 5":
+  cơ (chỉ khác 6 / 8 / B, G / GB, I / 1) hoặc tiêu hao 100 % khớp trang (C1); mã động cơ ĐỌC ĐƯỢC mà khác trang thì loại tờ dù
+  tiêu hao khớp (soát #1494). "Mã của trang" gồm cả mã trong tiêu đề trang (`titleEngine`): p310 ô "Engine Model" của trang gõ
+  "JJE493DB-02", tiêu đề và tờ "JE493DB-02" — chỉ so ô đó thì loại oan tờ đúng máy. Lượt đọc có dấu cách giữa hai chữ số ("22 2", "8 5":
   dấu thập phân mờ) không bao giờ thắng nhưng vẫn là phiếu chống (`votesOf` / `winnerOf`; ô `spaced` của khung — mã Scania — trừ
   ra); `judge` bỏ phiếu lại từ `raw` nên `--rejudge` áp được. Ô số không có phép kiểm chéo phải trong `ranges` của khung
   (lo · kW^b … hi · kW^b, đặt từ ô đã soát mắt; trường < 5 tờ thì không có khoảng → trống). Khoảng nước làm mát / khối lượng
   bản trần rộng hơn ×10 nên không bắt chắc mọi lỗi ×10 ở hai trường đó. Ô công suất "NA" lưu trống; kiểu xếp trái mã "20V…" /
   số xi lanh → trống. Ảnh soát: chỉ PNG một hàng bảng mỗi ô (`keepRows`), chốt kiểm `ocr-sheets-gate.mjs` (chạy sau mỗi lượt,
   mốc `gate` trong khung) xoá ảnh ngoài danh sách soát và ghi `_cho-soat.json` / `_dung.json` — còn một trong hai tệp thì
-  `ocr-sheets-run` không đọc tờ mới. Đổi luật `judge` thì sinh lại mốc (`--baseline … --phase1 …`). Thử chốt trên 15 tờ mẫu
-  (máy nhỏ) đã chạm "trường tụt > 25 điểm %" (dầu, nước: số lẻ mờ bị `glyphMismatch` bỏ): lượt nhiều máy nhỏ sẽ dừng.
+  `ocr-sheets-run` không đọc tờ mới. Chốt theo MỌI `<mã>.json` chưa có trong `_gate-*.json` / `gate.sheets`, KHÔNG theo
+  `_status.json` `done` (soát #1494 G1: lượt lỗi giữa chừng ném lỗi trước khi ghi status → tờ đã đọc lọt soát); runner ghi
+  status trong `finally`. Ngưỡng dừng tỉ lệ đọc: mẫu số là ô tờ CÓ in (bỏ "tờ ghi TBD / NA", hàng không có), kỳ vọng theo nhóm
+  ≤ 50 / 50–300 / > 300 kW (một mốc cho mọi cỡ máy làm dừng oan: máy nhỏ đọc dầu 45 %, máy lớn in TBD kích thước), dừng khi
+  thiếu > max(25 %, 3σ) và ≥ 15 ô có in. Đổi luật `judge` thì sinh lại mốc (`--baseline <48 mã>`).
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 
