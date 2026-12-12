@@ -1,31 +1,40 @@
-# Keypower OCR: sửa C1 / C2 / N1–N3 sau soát #1483 và dựng chốt kiểm giai đoạn 2 (12/12/2026)
+# Keypower OCR: sửa C1 / C2 / N1–N3 sau soát #1483 + sửa theo soát #1494, chốt kiểm giai đoạn 2 (12/12/2026)
 
-**Kết luận:** đã sửa C1 và C2 (hai lỗi chặn giai đoạn 2), N1, N2, N3, và dựng chốt kiểm giai đoạn 2 theo đúng mục "Đề xuất chốt kiểm". Đã `--rejudge` 48 tờ và so mọi ô: 11 ô đổi thành trống, 0 ô đổi số, 0 tờ đổi nhận / loại. Đã nhìn ảnh cả 11 ô và các ô định danh của p249, p268, p310. CHƯA chạy ~900 tờ: chờ soát PR.
-- PR nháp **#1494** (nhánh `ocr/keypower-c1-c2`, đầu nhánh 6ed79576), CI xanh. KHÔNG merge.
-- Kết quả: `ocr/keypower-run` **493f66ac** (mã PR + 9 JSON đổi; lượt Actions 48965761495 xanh, 0 tờ).
-- Kiểm: `node --test suppliers/*.test.mjs` 2.730 qua, 0 lỗi; `verify.mjs` 0 lỗi. Test mới `ocr-sheets-c1c2.test.mjs` có hai ca âm: "8.5" → "85" kW đề bị bỏ (ngoài khoảng); "22,2" → "22 2" không bao giờ được nhận.
-- C1, ba tờ đi đường "model chưa đọc được" (đã nhìn ảnh, đều đúng máy, đều vẫn nhận):
-  - p249: tiêu hao 2.1 khớp trang; mã động cơ đọc chưa đủ phiếu.
-  - p268: mã động cơ 4TNV106-GGE khớp trang, tiêu hao 12.69 cũng khớp.
-  - p310: tiêu hao 6.6 khớp trang. Trang ghi mã "JJE493DB-02", tờ in "JE493DB-02": mã không khớp nên không dùng để nhận.
-- C2:
-  - Khoảng hợp lý theo kW cho 16 trường. Phân bố dùng để đặt: `keypower-ocr-sua-c1-c2-khoang.tsv`, 380 điểm, mỗi điểm một ô đã soát mắt.
-  - Lỗi ×10 / ÷10 bị bắt ở MỌI ô đã nhận, trừ hai trường có khoảng rộng hơn ×10:
-    - Coolant capacity: ×10 bắt 19 / 24 ô, ÷10 bắt 23 / 24.
-    - Khối lượng bản trần: ×10 bắt 26 / 27 ô, ÷10 bắt 23 / 27.
-  - Không nhận lượt đọc có dấu cách giữa hai chữ số.
-- 11 ô đổi (`keypower-ocr-sua-c1-c2.tsv`):
-  - p106 khối lượng 400 / 610 kg và bồn 100 / 50 L ở máy 320 kW: tờ in đúng như vậy, là khối kích thước của máy nhỏ; ngoài khoảng.
-  - p43, p549 dòng sạc 35 / 55 A; p259 "Coolant capacity" 1 L: chưa đủ 5 tờ để đặt khoảng.
-  - p307, p756: ô công suất "NA" (N1); kiểu xếp "Vertical in-line" cho 20V4000 / 12V 4000 (N2).
-- N3: chỉ còn PNG cắt một hàng bảng cho mỗi ô trong danh sách soát; không còn ảnh khối, trang, đoạn chữ.
-- Chốt kiểm (`ocr-sheets-gate.mjs`): thử với 15 tờ mẫu làm một lượt thì chạm điều kiện "trường tụt > 25 điểm %" ở dầu và nước làm mát. Lý do: tờ máy nhỏ hay mờ dấu thập phân, `glyphMismatch` bỏ ô. Lượt nhiều máy nhỏ sẽ dừng (đúng luật).
+**Kết luận (lần 2, sau soát #1494):** đã sửa G1 (lỗi chặn) và 3 điểm điều phối nêu; phần C1 / C2 / N1–N3 giữ như lần 1 (soát đã đạt).
+- PR nháp **#1494** (nhánh `ocr/keypower-c1-c2`, đầu nhánh **68f0e152**), CI xanh (suppliers, server). KHÔNG merge. Không chạy giai đoạn 2.
+- G1: chốt kiểm theo MỌI `<mã>.json` chưa có trong `_gate-*.json` / `gate.sheets` (48 tờ mốc), không theo `_status.json` `done`.
+  - Runner ghi `_status.json` trong `finally`, kèm `error`.
+  - Test: lượt trước đã chốt p1, lượt này đọc p2, p3 rồi lỗi → p2, p3 vào danh sách soát.
+  - Test: runner gặp máy chủ cắt kết nối giữa chừng vẫn ghi `_status.json` mới (không còn `gated`).
+- Lỗ C1: model chưa đọc được mà mã động cơ ĐỌC ĐƯỢC và khác trang (không chỉ ở chữ dễ lẫn) → loại tờ, dù tiêu hao khớp.
+  - "Mã của trang" = ô "Engine Model" HOẶC mã trong tiêu đề trang (`titleEngine`).
+  - `--rejudge` 48 tờ: **0 tờ đổi nhận / loại**, 0 ô đổi so với lần 1 (493f66ac).
+  - Tờ duy nhất luật này chạm là p310: ô "Engine Model" của trang gõ "JJE493DB-02", tiêu đề trang và tờ đều "JE493DB-02" (đã nhìn ảnh ở lần 1). Nếu chỉ so ô đó thì p310 bị loại oan; so cả tiêu đề thì vẫn nhận.
+  - 47 / 48 tờ có tiêu đề dạng "… Engine <mã> Diesel …"; p861 không có, nên chỉ dùng ô "Engine Model".
+- Danh sách soát mỗi lượt thêm:
+  - MỌI ô nước làm mát và khối lượng bản trần.
+  - Giá trị đủ phiếu của trường chưa có khoảng (`judge.pending`, lưu cùng `raw`): trên 48 tờ là p43 / p549 dòng sạc 35 / 55, p259 Coolant capacity 1L.
+- Ngưỡng dừng tỉ lệ đọc (`fillCheck`):
+  - Mẫu số = ô tờ CÓ in (bỏ "tờ ghi TBD / TBA / N/A / NA", hàng không có).
+  - Mốc [đọc, có in] theo trường × nhóm ≤ 50 / 50–300 / > 300 kW, tính trên 47 tờ nhận của 48 tờ.
+  - Dừng khi thiếu so với kỳ vọng > max(25 %, 3σ nhị thức) VÀ ≥ 15 ô có in; dưới 15 ô chỉ cảnh báo.
+  - Thử trên 48 tờ, 15 tờ mẫu, nhóm ≤ 50 (23 tờ), 50–300 (11), > 300 (14): không nhóm nào dừng hay cảnh báo (mốc tính trên chính các tờ này nên đây chỉ là kiểm không dừng oan; độ nhạy kiểm bằng test).
+  - Tỉ lệ dầu theo nhóm: 9 / 20, 10 / 11, 14 / 14 ô có in.
+- Kiểm: `node --test suppliers/*.test.mjs` 2.735 test, 2.733 qua, 0 lỗi, 2 bỏ qua; `verify.mjs` 0 lỗi.
+- `ocr/keypower-run` vẫn ở 493f66ac (mã lần 1): judge của 48 tờ theo mã lần 2 chỉ thêm khoá `pending` và câu `drop.model` của p310; phiên chạy giai đoạn 2 cần `--rejudge` bằng mã đã merge trước lượt đầu (không đẩy từ phiên này vì phiên khác làm giai đoạn 2).
 
-Câu cần Khoa quyết:
-1. Trường có dưới 5 tờ đã soát (dòng sạc, Coolant capacity trơn, lưu lượng nước, quạt, gió hệ làm mát) chưa có khoảng nên để trống. Đề xuất: nhận; đặt khoảng sau khi giai đoạn 2 có thêm tờ đã soát.
-2. Nước làm mát và khối lượng bản trần có khoảng rộng hơn ×10. Đề xuất: giữ khoảng như hiện tại, và luôn có hai trường này trong 30 ô C2 soát mắt mỗi lượt.
-3. Điều kiện "tụt > 25 điểm %" so với 32 tờ (đa số máy lớn) sẽ dừng lượt nhiều máy nhỏ. Đề xuất: giữ (dừng để người xem), hoặc so theo nhóm công suất.
-4. Vẫn chờ xoá tay 12 nhánh `tmp/keypower-crops-*` (proxy cấm xoá ref). Lượt 48965761495 không tạo nhánh mới (0 tờ).
+Câu cần Khoa quyết (theo soát #1494):
+1. (A) Nhận cách đặt ngưỡng dừng theo nhóm công suất ở trên (đề xuất: nhận).
+2. (B) Luật loại tờ khi model chưa đọc được mà mã động cơ đọc được khác trang (kể cả tiêu đề trang) (đề xuất: nhận; 0 tờ đổi trên 48 tờ).
+3. Trường < 5 tờ để trống, giá trị đưa vào danh sách soát để đủ điểm đặt khoảng (đề xuất: nhận).
+4. Vẫn chờ xoá tay nhánh `tmp/keypower-crops-48957819122` (và các nhánh cũ còn lại; proxy cấm xoá ref).
+
+## Lần 1 (6ed79576, soát #1494 đạt C1 / C2 / N1–N3)
+- Kết quả: `ocr/keypower-run` **493f66ac** (lượt Actions 48965761495 xanh, 0 tờ). `--rejudge` 48 tờ: 11 ô thành trống, 0 ô đổi số, 0 tờ đổi nhận / loại, đã nhìn ảnh cả 11 ô.
+- C1: p249 nhận nhờ tiêu hao 2.1; p268 nhờ mã 4TNV106-GGE; p310 nhờ tiêu hao 6.6 (lần 2: thêm mã trong tiêu đề trang).
+- C2: khoảng hợp lý theo kW cho 16 trường (`keypower-ocr-sua-c1-c2-khoang.tsv`, 380 điểm); ×10 lọt ở nước làm mát 5 / 24, khối lượng trần 1 / 27; không nhận lượt đọc có dấu cách giữa hai chữ số.
+- 11 ô đổi (`keypower-ocr-sua-c1-c2.tsv`): p106 khối lượng + bồn; p43 / p549 dòng sạc; p259 Coolant capacity; p307 / p756 công suất "NA" và kiểu xếp.
+- N3: chỉ PNG cắt một hàng bảng cho ô trong danh sách soát.
 
 ## Chi tiết
 
