@@ -35,6 +35,18 @@ test("shunfeng n102 SC-100: \"开架机组尺寸(mm×mm) 重量 (kg)\" phủ hai
   assert.ok(n.every((x) => x.unit === "kg"));
 });
 
+test("shunfeng n101 SV500 (Khoa 12/12/2026): ô khối lượng máy trần \"41149\" bỏ trống theo dropspec tường minh (builds: open); khối lượng máy có vỏ 6480 và kích thước giữ", () => {
+  const o = rec("shunfeng-changzhou", 101, "| SV500 | TWD1643GE |");
+  assert.deepEqual(builds(o, "weight"), ["enclosed=6480"]);
+  assert.deepEqual(builds(o, "dims"), ["enclosed=5000×1600×2455", "open=3415×1330×1940"]);
+  // Dòng bên cạnh không bị ngoại lệ đụng.
+  assert.deepEqual(builds(rec("shunfeng-changzhou", 101, "| SV450 | TAD1642GE |"), "weight"), ["enclosed=5908", "open=3555"]);
+  // Nguồn đổi chữ dòng → ngoại lệ hết hiệu lực (đọc lại như chữ nguồn).
+  const s = sup("shunfeng-changzhou"), t = s.specTables[0], i = t.rows.findIndex((r) => r.startsWith("| SV500 |"));
+  t.rows[i] = t.rows[i].replace("| 6480", "| 6490");
+  assert.deepEqual(builds(rec("shunfeng-changzhou", 101, "| SV500 | TWD1643GE |", s), "weight"), ["enclosed=6490", "open=41149"]);
+});
+
 test("shunfeng n104 SP-1000: ô kích thước máy có vỏ là tên container \"40′标准集装箱\" KHÔNG đọc; khối lượng cùng tiêu đề vẫn đọc (chữ nguồn)", () => {
   const o = rec("shunfeng-changzhou", 104, "| SP-1000 | 4012-46TWG2 |");
   assert.deepEqual(builds(o, "dims"), ["open=4775×1800×2345"]);
