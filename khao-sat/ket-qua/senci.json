@@ -1,0 +1,274 @@
+{
+ "id": "senci",
+ "at": "2026-12-12T13:41:09.075Z",
+ "sites": [
+  "https://www.senci.com/"
+ ],
+ "models": 29,
+ "have": {
+  "model": 29,
+  "power": 28,
+  "fuel_100": 27
+ },
+ "perSite": [
+  {
+   "site": "https://www.senci.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 158,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 93,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 2,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.senci.com/uploads/202504287584.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2695358
+  },
+  {
+   "url": "https://www.senci.com/uploads/202504281971.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8939045
+  },
+  {
+   "url": "https://www.senci.com/uploads/202504281374.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11135850
+  },
+  {
+   "url": "https://www.senci.com/uploads/202409297599.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11803642
+  },
+  {
+   "url": "https://www.senci.com/uploads/202505072929.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 15549157
+  },
+  {
+   "url": "https://www.senci.com/uploads/202505074322.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 30952270
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.senci.com/uploads/202505072929.pdf",
+   "kind": "to-may",
+   "from": "https://www.senci.com/index.php?c=article&id=897",
+   "size": 15549157,
+   "pages": 6,
+   "producer": "Adobe PDF library 17.00",
+   "creator": "Adobe Illustrator 27.6 (Windows)",
+   "fonts": 11,
+   "chars": 5709,
+   "perPage": 952,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "weight",
+    "tank",
+    "noise",
+    "overload",
+    "dimensions",
+    "standards",
+    "frequency",
+    "power",
+    "voltage",
+    "phases",
+    "power_factor",
+    "brand",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "ip",
+     "noise",
+     "start",
+     "dims",
+     "voltage",
+     "speed",
+     "phase",
+     "pf",
+     "excit",
+     "insul",
+     "bore"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "58b1d453"
+   }
+  },
+  {
+   "url": "https://www.senci.com/uploads/202504287584.pdf",
+   "kind": "khac",
+   "from": "https://www.senci.com/index.php?c=article&a=type&tid=169",
+   "size": 2695358,
+   "pages": 23,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator 24.3 (Windows)",
+   "fonts": 11,
+   "chars": 71068,
+   "perPage": 3090,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 9,
+   "fields": [
+    "battery",
+    "genset_type",
+    "frequency",
+    "weight",
+    "dimensions",
+    "voltage",
+    "power_factor",
+    "brand",
+    "phases",
+    "fuel_100",
+    "noise",
+    "fuel",
+    "power",
+    "current",
+    "tank",
+    "fuel_50"
+   ],
+   "layout": {
+    "keys": [
+     "weight",
+     "dims",
+     "disp",
+     "cyl",
+     "fuel",
+     "noise",
+     "bore",
+     "emission",
+     "current",
+     "phase",
+     "speed",
+     "pf"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "78313a3a"
+   }
+  },
+  {
+   "url": "https://www.senci.com/uploads/202504281971.pdf",
+   "kind": "khac",
+   "from": "https://www.senci.com/index.php?c=article&a=type&tid=169",
+   "size": 8939045,
+   "pages": 14,
+   "producer": "Adobe PDF library 17.00",
+   "creator": "Adobe Illustrator 28.1 (Windows)",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.senci.com/index.php?c=article&id=971",
+   "name": "SC62DCE 60kva Diesel Generator Set with Cummins Engine INDUSTRIAL DIESEL GENERATOR SET 神驰机电股份有限公司",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "standards",
+    "brand",
+    "phases",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.senci.com/index.php?c=article&a=type&tid=167",
+   "name": "10KW+ Generator 神驰机电股份有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.senci.com/index.php?c=article&id=418",
+   "name": "GASOLINE GENERATOR SERIES SC13000-E 10KW+ Generator 神驰机电股份有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "phases",
+    "frequency",
+    "power",
+    "voltage",
+    "tank",
+    "fuel_50",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 158
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "power": 84,
+  "dimensions": 89,
+  "voltage": 75,
+  "frequency": 77,
+  "power_factor": 3,
+  "standards": 12,
+  "brand": 1,
+  "phases": 77,
+  "battery": 1,
+  "genset_type": 41,
+  "tank": 77,
+  "fuel_50": 71,
+  "weight": 88,
+  "noise": 54,
+  "fuel_100": 17,
+  "breaker": 1
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}

@@ -1,0 +1,3036 @@
+{
+ "id": "aosif",
+ "at": "2026-12-12T09:10:57.249Z",
+ "sites": [
+  "https://www.aosif.com/"
+ ],
+ "models": 523,
+ "have": {
+  "model": 523,
+  "power": 523,
+  "frequency": 494,
+  "voltage": 1,
+  "phases": 1,
+  "power_factor": 1,
+  "current": 1,
+  "fuel_100": 518,
+  "fuel": 64
+ },
+ "perSite": [
+  {
+   "site": "https://www.aosif.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 66,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 25,
+ "productPagesMatched": 21,
+ "ourModelsOnWeb": 462,
+ "tablePages": 24,
+ "pdf": [
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260814651252.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1231745
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260815139853.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1233278
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260815663688.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1237169
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260816129541.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1235594
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260816646067.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1233529
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/01/262929791699.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1236234
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260817681533.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1233912
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260818204783.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234574
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260819317667.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234436
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260820232462.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234792
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260820957129.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234649
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260821772677.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234901
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260823405274.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1232637
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260824377541.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1264623
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260825414191.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1265126
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260826425018.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234090
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260827464596.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1236124
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260829497523.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1236326
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260828935403.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1146642
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260832786536.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1264990
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260831694415.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1236212
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260833607718.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1270152
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260834609397.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1270936
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260837707409.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1238328
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260838734052.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1270435
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260840802178.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1239084
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260843826565.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1249594
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260844865419.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1250066
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260842942649.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1240606
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260845915778.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1241669
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/01/263507963370.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1258901
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260849387786.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1255136
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260850725776.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1342908
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260851572580.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1343382
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260853622141.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1343031
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/01/262617921053.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1345547
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260854528069.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1337538
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260855577736.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1341349
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260858564225.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1339962
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260857610560.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1343243
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260859626635.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1340978
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260902100985.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1339403
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260903185501.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1338812
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260904237967.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1340186
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260905209219.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1340020
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260906552228.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1340506
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260907222723.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1339736
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260907967723.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1339190
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260908648754.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1394354
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/253544362546.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1064572
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255614581470.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1600903
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255615128627.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1600258
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255615545127.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1626120
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255616096096.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1597366
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255616573281.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1598559
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255617000234.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1626697
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255618962574.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1600024
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255639980677.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1602825
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255640508616.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1598531
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255618457120.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1600320
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255640957478.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1598452
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255641386551.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1593749
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255641892648.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1599781
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255642648512.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1602509
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255643181068.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1600221
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255643791284.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1595432
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255704278034.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1594675
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255704714502.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1602525
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255705233780.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1602308
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255706288072.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1594714
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255705755900.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1601050
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255706744778.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1598444
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255707627755.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1607131
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255708654937.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1627749
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255709133882.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1601354
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255818269553.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1601716
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255709671460.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1599870
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255819703094.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1599343
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255820387948.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1599724
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255820936157.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1601300
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251703691798.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1213128
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255821399524.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1637000
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255821982881.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1638135
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255822519910.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1636374
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255822971665.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1637036
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255823521365.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1640330
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255842949385.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1636244
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255843604010.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1636265
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251039753719.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1085476
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255844319461.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1636875
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255844806757.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1638364
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/253424835920.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1174935
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251703540193.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1212325
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255845274786.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1685333
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255845740871.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1625930
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255846274563.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1684168
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255846678023.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1628407
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255847182958.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1686534
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255847790523.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1686493
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255911973054.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1686384
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255848486577.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1684426
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255914686520.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1686051
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255915661893.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1686094
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252813184304.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1213620
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255916178801.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1686394
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255938200161.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1688039
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255938714999.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1693474
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252727641372.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1214946
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255939306512.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1685668
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255940498592.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1624549
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250724629455.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1178836
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252729453903.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1201675
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/253758433577.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1191350
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/262042607696.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1048255
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250002319740.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1626223
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250726985451.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1190912
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250004743278.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1624434
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252903040307.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1138579
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250007004558.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1669934
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250527165231.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1210800
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250008001764.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1671353
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250526941035.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1192772
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/250009235771.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1667278
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255708445060.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1211347
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/04/250634131743.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1207614
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/01/261259096580.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1222652
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/254220402035.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1309481
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255824038473.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1644047
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255824529609.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1641317
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255112702918.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1107325
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255939854513.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1624631
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/255940915818.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1624716
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260636755782.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1233884
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260637397597.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1232152
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260637875644.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1236171
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260638348166.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234518
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260638822081.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1237965
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260639304802.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1272149
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260639737935.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1234353
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260640181660.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1265872
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260640600141.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1268293
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260641007945.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1268927
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260641388939.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1269438
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260641815937.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1270932
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260642495400.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1251651
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260643187764.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1249268
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260643959054.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1242575
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260644829804.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1244043
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260645731856.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1342712
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260646398704.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1342825
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260647345277.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1343384
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/01/263915958714.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1346020
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260649365771.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1344788
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260649885748.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1343150
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260650393532.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1342256
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260650902133.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1342190
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260651417780.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1340305
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255655088773.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1158545
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255655774853.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1142313
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255656347587.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1159912
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255657371439.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1157716
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255658119239.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1156655
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255659163887.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1159709
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255700253205.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1158449
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255701049726.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1161821
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255701988372.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1164803
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255702956375.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1159051
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255704565882.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1157120
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255705512637.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1157270
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255706038071.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1162011
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255706523800.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1184384
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255707060376.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1160049
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255707571416.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1159799
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255708034829.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1163909
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/252739663646.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1068987
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255709679825.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1186013
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/251023307339.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1181919
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255710133332.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1155833
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255710628354.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1156719
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255711164165.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1235618
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255711625430.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1156508
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255712191219.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1148099
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255712667529.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1157489
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250643006016.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1076972
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250822043486.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1141708
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250642834545.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1078486
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250642315308.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1091522
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255713206059.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1152780
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250642487167.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1045652
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255714718953.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1149134
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255715741944.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1222138
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255716750843.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1212152
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255717262842.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1206912
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255718307423.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1327065
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255719349145.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1320618
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255720207662.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1321241
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/255721142605.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1322662
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/210109839964.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1611434
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250608874230.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1145406
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250609185011.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1155075
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250609418274.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1155308
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250609694492.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1157268
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250609967061.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1161609
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250610538927.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1159291
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/210221013644.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1650089
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/210225330901.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1651223
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/210231232050.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1671713
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/251153380180.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1158399
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250611236521.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1158369
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250611805375.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1165665
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250612270929.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1165292
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250612748914.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1160565
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/251414437140.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1163944
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/251543821679.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1166367
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/251652243980.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1182952
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250613227917.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1160198
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250613696213.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1184864
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250614183226.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1163652
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250614686235.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1183993
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250617227551.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1159363
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250617701932.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1151047
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250619227390.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1154960
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/252400469248.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1150777
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250620656116.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1162039
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250621458625.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1160265
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250621947653.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1182768
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250622441173.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1152359
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250622917292.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1162024
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250623420388.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1162468
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211340654482.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1633500
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211347992866.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1602353
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211352017573.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1616008
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211354021526.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1617336
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211357020540.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1645663
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211359370764.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1628182
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211401941063.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1629197
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/12/250837228959.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2236096
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211406909439.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1627504
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211410212277.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1628072
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211411677188.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1626905
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211413270002.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1626548
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211414831212.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1630130
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211420872469.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1698343
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211424641634.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1698115
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211427738242.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1650695
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211429260158.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1650068
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211430082796.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1654187
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211431637638.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1654838
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262504749270.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2213972
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262506507239.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2213570
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262508738709.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2217615
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262509863598.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2216602
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262513572497.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2118320
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262514078692.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2118648
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262515035556.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2120049
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262515667295.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2190236
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262516186506.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2190210
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262519421193.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2275012
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262522625252.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2274870
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262524608567.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2274172
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262526572221.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2276166
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262528506257.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2153856
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262531393546.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2153894
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262530082436.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2151741
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/211405903907.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1628222
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262532029443.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2168328
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262532633377.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2169298
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262536520351.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2201008
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262537546573.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2201678
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262538549352.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2199829
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262539682849.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2158293
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262540612295.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2161801
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262542725078.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2163933
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262544041226.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2265018
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262544725471.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2262692
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262545728058.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2261156
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262546822884.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2265084
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262548138945.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2264362
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262548772584.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2136139
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262549942096.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2136022
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/10/262550988667.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2136891
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264722812099.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1108504
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264723127178.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1107487
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264723349525.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1110040
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264724201854.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1110229
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264724854670.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1112586
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264725580181.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1112158
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264725931818.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1111750
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264726270624.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1111086
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264726810975.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1111595
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264727325714.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1112772
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264728007604.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1112706
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264728837940.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1112514
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264729887348.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1112169
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264730422022.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1114723
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264732438686.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1114749
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264730893325.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1103763
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264733145842.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1111954
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264733562926.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1113908
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264734519429.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1113758
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264735224634.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264735997550.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264736506899.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/264737007395.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/211920986029.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/211927056024.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/211929156148.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/211930991096.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/211933178411.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/211935127702.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212908477087.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212909999545.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212911372895.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212936543224.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212937492374.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212938489294.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212939508707.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212941556866.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2021/03/212942278028.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260254384484.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260254999768.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260255596415.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260256323864.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260256771038.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260257200596.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260257606548.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260258295185.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260258628093.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260259138415.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2022/01/220947652712.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260259561218.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/11/260259923364.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251915496752.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251915832950.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251916981353.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251918345329.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251920378077.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251937836339.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251939639745.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251941356916.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251942959260.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/251944622490.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252001957995.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252004810233.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252003336308.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252007225653.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252006105450.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252008776868.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252023700805.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252025241582.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252026416552.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252027558516.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252028442823.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252041911327.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252043323441.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252044620447.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252046155766.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/253350700210.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252047572958.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252049191683.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252103738414.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252104866888.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252106494038.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252108163881.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252110097267.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252111813010.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252128340764.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252129666700.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252131223928.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252132389499.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252133601584.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252150166452.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252151274809.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252153905560.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2025/10/252152506004.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213138198679.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213140058315.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213144221712.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213142012111.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213146223609.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213152505092.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213206659379.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213210692436.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213213661960.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213216212798.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/213218261587.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/214020897240.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/214020383020.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/214018575001.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/214019390481.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.aosif.com/w/files/doc/2021/02/214019899043.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260814651252.pdf",
+   "kind": "khac",
+   "from": "https://www.aosif.com/p/5-8.html",
+   "size": 1231745,
+   "pages": 7,
+   "producer": "",
+   "creator": "WPS 演示",
+   "fonts": 5,
+   "chars": 8528,
+   "perPage": 1218,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "brand",
+    "frequency",
+    "power_factor",
+    "current",
+    "voltage",
+    "breaker",
+    "phases",
+    "fuel_100",
+    "standards",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "genset_type",
+    "weight",
+    "tank",
+    "battery",
+    "overload",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "controller",
+     "pf",
+     "current",
+     "voltage",
+     "phase",
+     "elecv",
+     "fuel",
+     "fuel75",
+     "fuel50",
+     "dims",
+     "weight"
+    ],
+    "producer": "WPS 演示",
+    "sig": "d6cbcd15"
+   }
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260815139853.pdf",
+   "kind": "khac",
+   "from": "https://www.aosif.com/p/5-8.html",
+   "size": 1233278,
+   "pages": 7,
+   "producer": "",
+   "creator": "WPS 演示",
+   "fonts": 5,
+   "chars": 8440,
+   "perPage": 1206,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "brand",
+    "frequency",
+    "power_factor",
+    "current",
+    "voltage",
+    "breaker",
+    "phases",
+    "fuel_100",
+    "standards",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "genset_type",
+    "weight",
+    "tank",
+    "battery",
+    "overload",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "controller",
+     "pf",
+     "current",
+     "voltage",
+     "phase",
+     "elecv",
+     "fuel",
+     "fuel75",
+     "fuel50",
+     "dims",
+     "weight"
+    ],
+    "producer": "WPS 演示",
+    "sig": "d6cbcd15"
+   }
+  },
+  {
+   "url": "https://www.aosif.com/w/files/doc/2026/09/260815663688.pdf",
+   "kind": "khac",
+   "from": "https://www.aosif.com/p/5-8.html",
+   "size": 1237169,
+   "pages": 7,
+   "producer": "",
+   "creator": "WPS 演示",
+   "fonts": 5,
+   "chars": 8530,
+   "perPage": 1219,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "brand",
+    "frequency",
+    "power_factor",
+    "current",
+    "voltage",
+    "breaker",
+    "phases",
+    "fuel_100",
+    "standards",
+    "fuel_75",
+    "fuel_50",
+    "dimensions",
+    "genset_type",
+    "weight",
+    "tank",
+    "battery",
+    "overload",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "controller",
+     "pf",
+     "current",
+     "voltage",
+     "phase",
+     "elecv",
+     "fuel",
+     "fuel75",
+     "fuel50",
+     "dims",
+     "weight"
+    ],
+    "producer": "WPS 演示",
+    "sig": "d6cbcd15"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.aosif.com/p/5-6.html",
+   "name": "CCEC Series(50HZ)",
+   "rows": 98,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "noise",
+    "ambient",
+    "voltage",
+    "power",
+    "standards",
+    "fuel_100",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.aosif.com/p/5-13.html",
+   "name": "Imported Cummins Series(60HZ)",
+   "rows": 70,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "noise",
+    "ambient",
+    "voltage",
+    "power",
+    "standards",
+    "fuel_100",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.aosif.com/p/5-18.html",
+   "name": "‌‌Hyundai Series(60HZ)",
+   "rows": 68,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "noise",
+    "ambient",
+    "voltage",
+    "power",
+    "standards",
+    "fuel_100",
+    "phases"
+   ]
+  }
+ ],
+ "status": {
+  "200": 66
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 134,
+ "webNewExamples": [
+  "AP10",
+  "AP22",
+  "AP35",
+  "AP44",
+  "AP51",
+  "AP60",
+  "AP66",
+  "AP88",
+  "AP89",
+  "AP110",
+  "AP112",
+  "AP139"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 25,
+  "genset_type": 25,
+  "noise": 25,
+  "ambient": 25,
+  "voltage": 25,
+  "power": 25,
+  "standards": 25,
+  "fuel_100": 13,
+  "phases": 25,
+  "dimensions": 2,
+  "weight": 2,
+  "current": 1,
+  "tank": 1,
+  "breaker": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

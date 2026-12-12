@@ -1,0 +1,127 @@
+{
+ "id": "liangzi-yangzhou",
+ "at": "2026-12-12T09:43:29.693Z",
+ "sites": [
+  "https://www.lzpower.cn/"
+ ],
+ "models": 252,
+ "have": {
+  "model": 252,
+  "power": 252,
+  "fuel_100": 251,
+  "dimensions": 252,
+  "weight": 252,
+  "fuel": 4
+ },
+ "perSite": [
+  {
+   "site": "https://www.lzpower.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 498,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 214,
+ "productPagesMatched": 198,
+ "ourModelsOnWeb": 252,
+ "tablePages": 201,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.lzpower.cn/a/yuchai/",
+   "name": "机组品牌 > 玉柴柴油发电机组_柴油发电机_柴油发电机组_扬州发电机-扬州量子电力设备有限公司",
+   "rows": 88,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "noise",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.lzpower.cn/a/biaozhun/244.html",
+   "name": "玉柴柴油发电机组",
+   "rows": 88,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "battery",
+    "tank",
+    "fuel_100",
+    "noise",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.lzpower.cn/a/chongqinkangmingsi/",
+   "name": "机组品牌 > 重庆康明斯发电机组_柴油发电机_柴油发电机组_扬州发电机-扬州量子电力设备有限公司",
+   "rows": 73,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 498,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 100,
+ "webNewExamples": [
+  "LZ30",
+  "LZ40",
+  "LZ50",
+  "LZ80",
+  "LZ100",
+  "LZ120",
+  "LZ150",
+  "LZ200",
+  "LZ250",
+  "LZ280",
+  "LZ300",
+  "LZ350"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 214,
+  "genset_type": 214,
+  "fuel_100": 138,
+  "noise": 52,
+  "power": 200,
+  "dimensions": 200,
+  "weight": 201,
+  "battery": 58,
+  "tank": 58,
+  "made_in": 31,
+  "ambient": 1,
+  "standards": 1,
+  "voltage": 128,
+  "current": 126,
+  "frequency": 119,
+  "freq_regulation": 1,
+  "overload": 9
+ },
+ "stopped": false,
+ "minutes": 11,
+ "done": true
+}

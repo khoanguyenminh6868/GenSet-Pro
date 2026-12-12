@@ -1,0 +1,273 @@
+{
+ "id": "cgm-italia",
+ "at": "2026-12-12T09:43:01.275Z",
+ "sites": [
+  "https://www.cgmitalia.it/en"
+ ],
+ "models": 297,
+ "have": {
+  "model": 297,
+  "power": 297,
+  "weight": 258,
+  "noise": 258,
+  "frequency": 64,
+  "fuel": 25
+ },
+ "perSite": [
+  {
+   "site": "https://www.cgmitalia.it/en",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 4,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "https://www.cgmitalia.it/docs/2026-catalogo-industrial_1771315004.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3604143
+  },
+  {
+   "url": "https://www.cgmitalia.it/docs/portable_1732200073.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3634358
+  },
+  {
+   "url": "https://www.cgmitalia.it/docs/catalogo-rental-zero-noise-2026-hd-low_1771248941.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4857851
+  },
+  {
+   "url": "https://www.cgmitalia.it/docs/catalogo-torri-faro-2026-hd-low_1771249452.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2630024
+  },
+  {
+   "url": "https://www.cgmitalia.it/docs/2026-brochure-prodotti-cgm-compressed_1784117495.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 492165
+  },
+  {
+   "url": "https://www.cgmitalia.it/docs/catalogue-eco-power-it-en-fr-2026-rev01-compressed_1784117561.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1439783
+  },
+  {
+   "url": "https://www.cgmitalia.it/pdf/download/ecopower/ecopower-it-en-fr.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3489026
+  }
+ ],
+ "probes": 3,
+ "samples": [
+  {
+   "url": "https://www.cgmitalia.it/docs/2026-catalogo-industrial_1771315004.pdf",
+   "kind": "catalogue",
+   "from": "https://www.cgmitalia.it/en/download-cgm-generating-sets",
+   "size": 3604143,
+   "pages": 25,
+   "producer": "iLovePDF",
+   "creator": "Adobe InDesign 20.5 (Macintosh)",
+   "fonts": 21,
+   "chars": 92461,
+   "perPage": 3698,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 269,
+   "kvaValues": 8,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "fuel_75",
+    "power",
+    "noise",
+    "weight",
+    "battery",
+    "fuel",
+    "tank",
+    "standards",
+    "voltage",
+    "phases",
+    "breaker",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "fuel",
+     "gov",
+     "fuel75",
+     "noise",
+     "weight",
+     "emission",
+     "start",
+     "oil",
+     "ip",
+     "tank",
+     "dims"
+    ],
+    "producer": "iLovePDF",
+    "sig": "98e5cf4e"
+   }
+  },
+  {
+   "url": "https://www.cgmitalia.it/docs/catalogo-rental-zero-noise-2026-hd-low_1771248941.pdf",
+   "kind": "catalogue",
+   "from": "https://www.cgmitalia.it/en/download-cgm-generating-sets",
+   "size": 4857851,
+   "pages": 17,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.5 (Macintosh)",
+   "fonts": 12,
+   "chars": 33430,
+   "perPage": 1966,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "noise",
+    "made_in",
+    "phases",
+    "power",
+    "dimensions",
+    "genset_type",
+    "battery",
+    "tank",
+    "fuel_75",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "noise",
+     "phase",
+     "dims",
+     "emission",
+     "ip",
+     "tank",
+     "speed",
+     "start"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "c3759901"
+   }
+  },
+  {
+   "url": "https://www.cgmitalia.it/pdf/download/ecopower/ecopower-it-en-fr.pdf",
+   "kind": "khac",
+   "from": "https://www.cgmitalia.it/en/eco-power-generating-sets",
+   "size": 3489026,
+   "pages": 9,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.5 (Macintosh)",
+   "fonts": 15,
+   "chars": 5394,
+   "perPage": 599,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "battery",
+    "noise",
+    "standards",
+    "dimensions",
+    "frequency",
+    "voltage",
+    "weight",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "noise",
+     "eff",
+     "emission",
+     "dims",
+     "voltage",
+     "weight"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "30c0a645"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.cgmitalia.it/en/eco-power-generating-sets",
+   "name": "POWERED BY CGM Eco power",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "noise",
+    "genset_type",
+    "battery",
+    "fuel_100",
+    "fuel_50",
+    "frequency",
+    "voltage",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 14,
+ "webNewExamples": [
+  "EP2430",
+  "EP2460",
+  "EP3030",
+  "EP3060",
+  "EP4560",
+  "EP45120",
+  "EP120100",
+  "EP120200",
+  "EPH243018",
+  "EPH246018XL",
+  "EPH303018",
+  "EPH306018XL"
+ ],
+ "maybeLinks": 3,
+ "productFieldPages": {
+  "noise": 1,
+  "genset_type": 1,
+  "battery": 1,
+  "fuel_100": 1,
+  "fuel_50": 1,
+  "frequency": 1,
+  "voltage": 1,
+  "dimensions": 1,
+  "weight": 1,
+  "power": 1
+ },
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

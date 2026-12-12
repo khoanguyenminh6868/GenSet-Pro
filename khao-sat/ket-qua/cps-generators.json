@@ -1,0 +1,110 @@
+{
+ "id": "cps-generators",
+ "at": "2026-12-12T13:47:49.684Z",
+ "sites": [
+  "https://www.cps-generators.com/"
+ ],
+ "models": 15,
+ "have": {
+  "model": 15,
+  "power": 15,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.cps-generators.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 644,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 302,
+ "productPagesMatched": 224,
+ "ourModelsOnWeb": 15,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://cps-generators.com/product/500kva-3ph-open-set-diesel-generator-powered-by-cummins/",
+   "name": "AC500 500KVA 3PH OPEN SET DIESEL GENERATOR POWERED BY CUMMINS QSX15G8",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "breaker",
+    "tank",
+    "battery",
+    "phases",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://cps-generators.com/product/24kva-1ph-diesel-generator-with-perkins-engine/",
+   "name": "AP24S 24KVA 1PH CANOPIED DIESEL GENERATOR POWERED BY PERKINS 1103A-33G",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "tank",
+    "battery",
+    "phases",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://cps-generators.com/product/250kva-3ph-diesel-generator-with-scania-engine/",
+   "name": "250KVA 3PH CANOPIED DIESEL GENERATOR WITH SCANIA ENGINE DC9 072A 02-11",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "tank",
+    "battery",
+    "phases",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 644,
+  "404": 15,
+  "err": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "power": 302,
+  "genset_type": 302,
+  "voltage": 302,
+  "frequency": 287,
+  "breaker": 69,
+  "tank": 196,
+  "battery": 216,
+  "phases": 292,
+  "brand": 280,
+  "noise": 24,
+  "power_factor": 3
+ },
+ "stopped": false,
+ "minutes": 17,
+ "done": true
+}

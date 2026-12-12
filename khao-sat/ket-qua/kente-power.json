@@ -1,0 +1,1077 @@
+{
+ "id": "kente-power",
+ "at": "2026-12-12T10:07:12.175Z",
+ "sites": [
+  "https://www.kentepower.com/"
+ ],
+ "models": 66,
+ "have": {
+  "model": 66,
+  "power": 66,
+  "frequency": 24,
+  "dimensions": 24,
+  "weight": 24
+ },
+ "perSite": [
+  {
+   "site": "https://www.kentepower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 3631,
+   "left": 3690,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1313,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 66,
+ "tablePages": 46,
+ "pdf": [
+  {
+   "url": "https://www.kentepower.com/uploads/7998c71c1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 217512
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/341f35a01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 192885
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/02cc64821.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 192698
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/f4e795ae1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 192879
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/bbfd63dd.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 192377
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/f8c521a0.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 192614
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/023859a2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 269707
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/a454fe2f.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 270099
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/b5399de7.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 274105
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/c26e96cb.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1009553
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/9f0e1efa.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 277424
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/372050eb.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 658780
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/aa10ed01.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 230088
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/4fcf3a90.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 229857
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/422a9cd3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 235497
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/31dba3c1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 236162
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/092fb247.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 266978
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/9cce259b.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 249356
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/3970c1d3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 250977
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/383c6bb4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 250775
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/dc7df0ec.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 251162
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/786ee013.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 251111
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/6d7e1ce3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 251417
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/0bad2434.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 254690
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/b8237eeb1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 79688
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/7d0ba3491.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 79687
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/9206b9641.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 79834
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/93e285b61.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 79833
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/570de3f41.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82041
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/5e4b15011.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 79367
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/7ec040491.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 318395
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/156dbef71.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 80270
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/07c9a8b31.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 80611
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/7ab7dad61.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 80415
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/e14adbfc1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 82788
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/75c93fea1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82696
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/bb7329351.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 81921
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/2d1a15b81.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82417
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/80b00ebe1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 424340
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/3c56a331.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 80860
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/7a028a99.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 83191
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/cc621e91.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 82790
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/962e5ef9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 321255
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/3bf0ee52.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 369721
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/e1dd7e39.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 370354
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/3bc9738e.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 362025
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/7fb58061.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 379993
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/0a99ae8d.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 376309
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/0b9379b4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2926502
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/da39c8dc.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2896601
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/c071a2c5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 380226
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/4f619d06.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2057351
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/7cebd292.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 377420
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/fd40080d.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 385000
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/475bb09d.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 379281
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/f7529fb8.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 385362
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/90bc1e5f.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 378588
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/d87a6f4f.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 377627
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/1319ddff.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 693002
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/0d647c56.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 708159
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/afddcc49.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 694765
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/397dae7e.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 687699
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/55856a67.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 646970
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/4400a7c9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 688149
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/a5d8422b.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 664361
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/e17f6e66.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 697607
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/58700ebd.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 657195
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/009851f4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 106014
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/342e1458.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 150752
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/2edf83bc1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 127137
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/d89c82ab1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 317604
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/546bfed8.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 266744
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/68759aea.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 252738
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/a5415812.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 253398
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/d65a3f32.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 258682
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/53d47ca9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1316804
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/27899168.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 261906
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/494f6297.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 261565
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/51eb8329.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 276036
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/6d358f28.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 273359
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/2823ef2a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4886822
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/f76eb729.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4916413
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/748d11d5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4917107
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/87427521.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4577392
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/a6b53ff1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4877416
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/47ccde77.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4704130
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/47d3f57b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 156261
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/21af1aed.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 163882
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/dc2e49cd.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 158954
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/1bb8c347.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162793
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/f52b1f39.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 160388
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/20ee372a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 507572
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/d67966e7.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 197537
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/b874e723.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 192014
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/4d26205a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1240895
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/0d5c2e22.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 266209
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/ad7896b5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 262467
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/3d4c7f1a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 299996
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/d273688f.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 298909
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/c82d1365.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253371
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/55812c07.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 255559
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/a673e52e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 255773
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/6211c11b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 309082
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/4b864596.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 530852
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/717651d0.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 291039
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/cad4f945.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 296573
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/d28fe6c5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 233819
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/b2fce31c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 227432
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/c4163517.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 260686
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/1dea1fdc.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 150748
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/13cf201b.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 52067
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/5d01e94d.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 23620
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/e7c8412c.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 86593
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/b2d3fdae.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 387243
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/a787eb0e.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 384822
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/43bfbad9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 385386
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/812f7e91.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4655840
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/ebade106.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 792879
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/69fbc8ac.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 652717
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/b82bc6dd.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 617950
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://www.kentepower.com/uploads/f76eb729.pdf",
+   "kind": "to-may",
+   "from": "https://www.kentepower.com/download_catalog/lvi634/",
+   "size": 4916413,
+   "pages": 8,
+   "producer": "GPL Ghostscript 8.71",
+   "creator": "Adobe Acrobat 9.1.2",
+   "fonts": 1,
+   "chars": 339,
+   "perPage": 42,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "GPL Ghostscript",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/f52b1f39.pdf",
+   "kind": "to-may",
+   "from": "https://www.kentepower.com/download_catalog/pi734/",
+   "size": 160388,
+   "pages": 9,
+   "producer": "Gnostice PDFtoolkit V2.02",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 4,
+   "chars": 8264,
+   "perPage": 918,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "phases",
+    "breaker",
+    "ambient",
+    "power_factor",
+    "power",
+    "weight",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "excit",
+     "avr",
+     "start",
+     "speed",
+     "vreg",
+     "ip",
+     "pf",
+     "voltage",
+     "pitch",
+     "poles",
+     "scirc"
+    ],
+    "producer": "Gnostice PDFtoolkit V",
+    "sig": "5d6eebd5"
+   }
+  },
+  {
+   "url": "https://www.kentepower.com/uploads/494f6297.pdf",
+   "kind": "khac",
+   "from": "https://www.kentepower.com/download_catalog/hci634/",
+   "size": 261565,
+   "pages": 9,
+   "producer": "Gnostice PDFtoolkit V2.02",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 5,
+   "chars": 7930,
+   "perPage": 881,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "standards",
+    "voltage",
+    "ambient",
+    "power_factor",
+    "power",
+    "phases",
+    "weight",
+    "dimensions",
+    "frequency"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "insul",
+     "avr",
+     "ip",
+     "thd",
+     "voltage",
+     "pitch",
+     "poles",
+     "vreg",
+     "scirc",
+     "pf",
+     "excit"
+    ],
+    "producer": "Gnostice PDFtoolkit V",
+    "sig": "31c6bc01"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.kentepower.com/kt-ricardo-series-diesel-generator-product/",
+   "name": "China KT Ricardo Series Diesel Generator Manufacture and Factory | KENT",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "brand",
+    "frequency",
+    "genset_type",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.kentepower.com/zh/kt-ricardo-series-diesel-generator-product/",
+   "name": "中国KT里卡多系列柴油发电机制造厂|肯特",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "brand",
+    "power",
+    "genset_type",
+    "frequency",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.kentepower.com/kt-ricardo-series-diesel-generator-product/",
+   "name": "China KT Ricardo Series Diesel Generator Manufacture and Factory | KENT",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "brand",
+    "frequency",
+    "genset_type",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3631,
+  "404": 425
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 373,
+ "webNewExamples": [
+  "KT2K8",
+  "KT2K9",
+  "KT2K12",
+  "KT2K14",
+  "KT2K21",
+  "KT2K23",
+  "KT2K30",
+  "KT2K38",
+  "KT2K11",
+  "KT2K15",
+  "KT2K17",
+  "KT2K28"
+ ],
+ "maybeLinks": 2281,
+ "productFieldPages": {
+  "voltage": 1312,
+  "brand": 300,
+  "frequency": 272,
+  "genset_type": 1313,
+  "power": 1313,
+  "noise": 623,
+  "phases": 156,
+  "dimensions": 91,
+  "fuel_100": 550,
+  "weight": 62,
+  "overload": 1,
+  "breaker": 1,
+  "battery": 144,
+  "tank": 121,
+  "made_in": 425,
+  "ambient": 139,
+  "standards": 7,
+  "current": 21,
+  "freq_regulation": 110
+ },
+ "stopped": false,
+ "minutes": 108,
+ "done": true
+}

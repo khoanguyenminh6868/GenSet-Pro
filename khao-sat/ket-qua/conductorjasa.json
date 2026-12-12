@@ -1,0 +1,176 @@
+{
+ "id": "conductorjasa",
+ "at": "2026-12-12T09:57:39.885Z",
+ "sites": [
+  "https://conductorjasa.co.id/"
+ ],
+ "models": 153,
+ "have": {
+  "model": 153,
+  "power": 143,
+  "fuel_75": 97,
+  "dimensions": 93
+ },
+ "perSite": [
+  {
+   "site": "https://conductorjasa.co.id/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 89,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 29,
+ "productPagesMatched": 20,
+ "ourModelsOnWeb": 153,
+ "tablePages": 28,
+ "pdf": [
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-250-wp3-cummins-ccec.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-pjps-2250-wp-2500-kva-stdby.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-250-wp3-cummins-dcec.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-300-wp-cummins-ccec.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-300-wp-cummins-dcec.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-500-wp1-cummins-ccec.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-500-wp1-cummins-dcec.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 247105
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-250-wp3-cummins-ccec.pdf",
+   "kind": "to-may",
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-pjps-2250-wp-2500-kva-stdby.pdf",
+   "kind": "to-may",
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://conductorjasa.co.id/katalog/datasheet-cjps-c-250-wp3-cummins-dcec.pdf",
+   "kind": "to-may",
+   "err": "HTTP 404"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://conductorjasa.co.id/genset-perkins",
+   "name": "Genset Diesel Perkins",
+   "rows": 44,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://conductorjasa.co.id/genset-baudouin",
+   "name": "Genset Diesel Baudouin",
+   "rows": 22,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://conductorjasa.co.id/genset-mitsubishi",
+   "name": "Genset Diesel Mitsubishi",
+   "rows": 17,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "made_in",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 89,
+  "404": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 154,
+ "webNewExamples": [
+  "CJPSC800WP",
+  "CJPSO1400WP",
+  "CJPSO3350WP1",
+  "PJPS1000WP14008TAG2",
+  "CJPSC20WP4B39G11",
+  "CJPSC25WP4B39G1",
+  "CJPSC28WP4BT39G1",
+  "CJPSC30WP4BT39G1",
+  "CJPSC30WP24BT39G12",
+  "CJPSC35WP4BT39G1",
+  "CJPSC40WP4BT39G2",
+  "CJPSC43WP4BTA39G2"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 29,
+  "genset_type": 29,
+  "brand": 8,
+  "made_in": 8,
+  "dimensions": 9,
+  "fuel_75": 21,
+  "frequency": 7,
+  "voltage": 8,
+  "fuel_100": 7,
+  "fuel_50": 7
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

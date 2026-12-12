@@ -1,0 +1,129 @@
+{
+ "id": "koop-changzhou",
+ "at": "2026-12-12T13:46:02.320Z",
+ "sites": [
+  "https://www.koopchina.com/"
+ ],
+ "models": 21,
+ "have": {
+  "model": 21,
+  "frequency": 17,
+  "voltage": 21,
+  "power_factor": 21,
+  "fuel": 21,
+  "tank": 21,
+  "dimensions": 21,
+  "fuel_100": 8,
+  "noise": 5,
+  "power": 3
+ },
+ "perSite": [
+  {
+   "site": "https://www.koopchina.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 70,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 38,
+ "productPagesMatched": 21,
+ "ourModelsOnWeb": 21,
+ "tablePages": 23,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.koopchina.com/kjcyfdjzKDF67XXE3.html",
+   "name": "Open frame generator set KDF6700X/XE(-3)",
+   "rows": 31,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "brand",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.koopchina.com/kjcyfdjzKDF75XXE3.html",
+   "name": "Open frame generator set KDF7500X/XE(-3)",
+   "rows": 31,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "brand",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.koopchina.com/kjcyfdjzKDF85XXE3.html",
+   "name": "Open frame generator set KDF8500X/XE(-3)",
+   "rows": 31,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "power_factor",
+    "tank",
+    "fuel_100",
+    "brand",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 70,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "NOISEAT7METERS"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 38,
+  "frequency": 21,
+  "voltage": 21,
+  "power": 38,
+  "phases": 21,
+  "power_factor": 21,
+  "tank": 35,
+  "fuel_100": 13,
+  "brand": 24,
+  "dimensions": 38,
+  "weight": 38,
+  "noise": 13,
+  "overload": 10,
+  "current": 3
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

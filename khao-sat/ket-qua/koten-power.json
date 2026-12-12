@@ -1,0 +1,2303 @@
+{
+ "id": "koten-power",
+ "at": "2026-12-12T09:20:23.852Z",
+ "sites": [
+  "https://www.kotenpower.com/"
+ ],
+ "models": 430,
+ "have": {
+  "model": 430,
+  "power": 429,
+  "frequency": 81,
+  "voltage": 62,
+  "phases": 45,
+  "fuel_100": 11,
+  "fuel_75": 9,
+  "fuel_50": 9,
+  "power_factor": 1,
+  "weight": 2,
+  "current": 17
+ },
+ "perSite": [
+  {
+   "site": "https://www.kotenpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 309,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 230,
+ "productPagesMatched": 161,
+ "ourModelsOnWeb": 269,
+ "tablePages": 214,
+ "pdf": [
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1114612
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1176000
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 992481
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 993691
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1297212
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1229084
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2030KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205347
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%2038KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205473
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20-%20Denyo%20Type%20Fawde%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 610664
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF15D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 666374
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF20D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 634955
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI20D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 623168
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI25D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 653811
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2038KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205618
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%2040KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205290
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2080KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 206081
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%2085KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 206169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KOTEN%20KA164%20Series%20Brushless%20Ac%20Alternators.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 225475
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KOTEN%20KA634%20SERIES%20BRUSHLESS%20AC%20ALTERNATORS.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 224559
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/BAC06A_en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 847052
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/intelilite%204%20amf%2025%20datasheet%2021-04.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 503322
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20175KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198735
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20180KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198923
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF20D5%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 665585
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF28D6%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 650417
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI25D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 639594
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI30D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 638128
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2050KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205101
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%2055KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205215
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20100KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204589
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20100KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 204621
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Koten%20Brushless%20AC%20alternators%20KA184%20Series.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 225156
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/intelilite%204%20amf%2020%20datasheet%2021-04.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481359
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(18).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(18).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20200KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198404
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20225KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198957
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF25D5%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 656989
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF30D6%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 649074
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(16).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI30D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 671443
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI35D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 694084
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2060KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205392
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%2068KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205669
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20125KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205309
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20138KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205502
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Koten%20Brushless%20Ac%20Alternator%20KA-224%20Series.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 259341
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/AS440datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 45655
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/intelilite%204%20amf%208%20datasheet%2021-04.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 669517
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20225KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198519
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20245KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 199046
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF30D5%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 655794
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF40D6%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 678695
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI40D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 676417
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KI45D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 694649
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2065KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205576
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%2070KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 205271
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20150KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198632
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20160KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198543
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Koten%20KA-274%20Series%20Brushless%20Ac%20Altenrator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 230761
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20250KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198889
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20275KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 199292
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20275KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198454
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20300KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198217
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(15).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20350KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198936
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20375KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198737
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(14).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(14).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20313KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 199259
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20350KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198795
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(15).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(16).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20375KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198709
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20400KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198469
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50Hz%20and%2060Hz%20YTO%20Series%20Diesel%20Generator%20Set%20List(17).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 308035
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20400KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198654
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20415KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 198985
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Manual%20For%20Stamford%20Automatic%20Voltage%20Regurator%20(AVR)%20SX460.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 426052
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(16).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(16).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Koten%20Brushless%20AC%20Altenrator%20KA-444Series.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 222902
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(13).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KOTEN%20KA544%20SERIES%20BRUSHLESS%20AC%20ALTERNATOR.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 223756
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(33).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(33).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(15).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(15).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20and%2060HZ%20FAW%20SERIES%20DIESEL%20GENSET(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 369209
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/FAWDE%2050Hz%20313kVA%20Diesel%20Genset%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 230549
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/FAWDE%2060Hz%20340kVA%20Diesel%20Genset%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 229129
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 555808
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 545367
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(27).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(27).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(18).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(18).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Mobile%20Lighting%20Tower%20KLT-8000%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 766466
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1133080
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1160169
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(35).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(35).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(20).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(20).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF40D5%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 611300
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF45D6%20Data%20Sheet(1).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 709385
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 600690
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 576346
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Mobile%20Lighting%20Tower%20KLT-8000VLED%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 817212
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(32).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(32).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(23).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(23).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF50D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 620383
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF55D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 654682
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/Mobile%20Lighting%20Tower%20KLT-10000V%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 738301
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(15).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(15).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(24).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(24).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF60D5%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 641305
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/KF60D6%20Data%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 670857
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(31).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(31).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(16).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(16).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(30).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(30).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(21).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(21).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(34).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(34).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(25).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(25).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(17).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(17).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(22).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(22).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(19).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(19).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(26).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(26).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(27).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(27).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(14).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(14).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(28).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(28).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(28).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(28).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(29).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(29).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(14).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(14).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(19).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(19).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(9).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(4).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(20).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(20).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1372768
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1349483
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(12).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(17).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(17).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(21).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(21).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(7).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(22).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(22).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(2).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(23).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(23).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(24).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(24).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(25).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(25).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(26).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2365505
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(26).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2046939
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "https://www.kotenpower.com/product/40kva-baudouin-silent-diesel-generator-set",
+   "size": 1114612,
+   "pages": 2,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/60HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "https://www.kotenpower.com/product/40kva-baudouin-silent-diesel-generator-set",
+   "size": 1176000,
+   "pages": 2,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://img.35cloud.cn/30012/50HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+   "kind": "to-may",
+   "from": "https://www.kotenpower.com/product/20kva-weichai-silent-diesel-generator-set",
+   "size": 992481,
+   "pages": 2,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.kotenpower.com/product/yto-series-24kw-30kva-hot-sales-silent-diesel-genset",
+   "name": "YTO Series 24KW 30KVA Hot Sales Silent Diesel Genset",
+   "rows": 16,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "standards",
+    "brand",
+    "made_in",
+    "frequency",
+    "voltage",
+    "phases",
+    "ambient",
+    "current",
+    "power_factor",
+    "dimensions",
+    "tank",
+    "noise",
+    "battery",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.kotenpower.com/product/yto-series-30kw-38kva-silent-electric-diesel-generator-set",
+   "name": "YTO Series 30KW 38KVA Silent Electric Diesel Generator Set",
+   "rows": 16,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "standards",
+    "brand",
+    "made_in",
+    "frequency",
+    "voltage",
+    "phases",
+    "ambient",
+    "current",
+    "power_factor",
+    "dimensions",
+    "tank",
+    "noise",
+    "battery",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.kotenpower.com/product/yto-series-64kw-80kva-diesel-power-generators",
+   "name": "YTO Series 64KW 80KVA Diesel Power Generators",
+   "rows": 16,
+   "matched": true,
+   "fields": [
+    "power",
+    "standards",
+    "brand",
+    "made_in",
+    "frequency",
+    "voltage",
+    "phases",
+    "ambient",
+    "current",
+    "power_factor",
+    "dimensions",
+    "tank",
+    "genset_type",
+    "noise",
+    "battery",
+    "breaker"
+   ]
+  }
+ ],
+ "status": {
+  "200": 309
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 55,
+ "webNewExamples": [
+  "KA164A",
+  "KA164B",
+  "KA164C",
+  "KA164D",
+  "KA634B",
+  "KA634C",
+  "KA634D",
+  "KA634E",
+  "KA634F",
+  "KA634G",
+  "KA184ES",
+  "KA184E"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 230,
+  "genset_type": 230,
+  "standards": 230,
+  "brand": 229,
+  "made_in": 229,
+  "frequency": 220,
+  "voltage": 222,
+  "phases": 216,
+  "ambient": 207,
+  "current": 124,
+  "power_factor": 132,
+  "dimensions": 216,
+  "tank": 209,
+  "noise": 206,
+  "battery": 205,
+  "breaker": 206,
+  "fuel_100": 86,
+  "fuel_75": 74,
+  "fuel_50": 74,
+  "weight": 89,
+  "fuel": 8,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 15,
+ "done": true
+}

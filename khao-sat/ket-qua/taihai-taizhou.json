@@ -1,0 +1,662 @@
+{
+ "id": "taihai-taizhou",
+ "at": "2026-12-12T09:54:09.785Z",
+ "sites": [
+  "http://jstaihai.com/"
+ ],
+ "models": 199,
+ "have": {
+  "model": 199,
+  "power": 199,
+  "dimensions": 199,
+  "weight": 199,
+  "fuel_100": 152,
+  "fuel": 27,
+  "current": 37
+ },
+ "perSite": [
+  {
+   "site": "http://jstaihai.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 80,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 22,
+ "productPagesMatched": 20,
+ "ourModelsOnWeb": 199,
+ "tablePages": 22,
+ "pdf": [
+  {
+   "url": "http://www.tzfdjz.com/volvo/68KW%20TAD530GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 349589
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/80KW%20TAD531GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 349681
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/100KW%20TAD532GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 350574
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/120KW%20TAD731GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470973
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/150KW%20TAD732GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470821
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/160KW%20TAD733GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470887
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/200KW%20TAD734GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 468796
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/260KW%20TAD941GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 467017
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/320KW%20TAD1344GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466060
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/360KW%20TAD1345GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 466800
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/400KW%20TAD1641GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370449
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/480KW%20TAD1642GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370851
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/500KW%20TWD1643GE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370545
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/7KW%20403A-11G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 331302
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/10KW%20403A-15G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332077
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/16KW%20404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332171
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/24KW%201103A-33G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332157
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/36KW%201103A-33TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332353
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/50KW%201104A-44TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332198
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/64KW%201104A-44TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332230
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/80KW%201104C-44TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 332217
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/100KW%201106A-70TG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 315045
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/120KW%201106A-70TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 315225
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/160KW%201106A-70TAG4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 315375
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/180KW%201306C-E87TAG4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307735
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/200KW%201306C-E87TAG6.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307488
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/280KW%202206A-E13TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307798
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/320KW%202206A-E13TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307701
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/360KW%202506A-E15TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307732
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/400KW%202506A-E15TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307347
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/500KW%202806A-E18TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 307464
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/600KW%204006-23TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 407300
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/640KW%204006-23TAG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 407462
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/800KW%204008TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 407378
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/1000KW%204012-46TWG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 407442
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/1200KW%204012-46TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 403004
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/1320KW%204012-46TAG3A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 403295
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/1480KW%204016TAG1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 402073
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/1640KW%204016TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 401305
+  },
+  {
+   "url": "http://www.tzfdjz.com/perkins/1800KW%204016-61TRG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 401415
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/640KW%2012V2000G65.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 785918
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/728KW%2016V2000G25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 786020
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/800KW%2016V2000G65.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 785876
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/900KW%2018V2000G65.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 785769
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/1000KW%2012V4000G21R.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 782989
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/1120KW%2012V4000G23R.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 783237
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/1240KW%2012V4000G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 783011
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/1450KW%2012V4000G63.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 783036
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/1640KW%2016V4000G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 727080
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/1800KW%2016V4000G63.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 783567
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/2000KW%2020V4000G23.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/2200KW%2020V4000G63.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 782781
+  },
+  {
+   "url": "http://www.tzfdjz.com/mtu/2400KW%2020V4000G63L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 782955
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "http://www.tzfdjz.com/volvo/68KW%20TAD530GE.pdf",
+   "kind": "to-may",
+   "from": "http://jstaihai.com/InfoProductView.asp?id=2239",
+   "size": 349589,
+   "pages": 5,
+   "producer": "",
+   "creator": "WPS Office 个人版",
+   "fonts": 5,
+   "chars": 2335,
+   "perPage": 467,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "current",
+    "phases",
+    "standards",
+    "overload",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "ambient",
+     "insul",
+     "oil",
+     "breaker",
+     "voltage",
+     "pf",
+     "phase",
+     "asp",
+     "cyl",
+     "disp",
+     "bore",
+     "compr"
+    ],
+    "producer": "WPS Office 个人版",
+    "sig": "abda612d"
+   }
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/80KW%20TAD531GE.pdf",
+   "kind": "to-may",
+   "from": "http://jstaihai.com/InfoProductView.asp?id=2239",
+   "size": 349681,
+   "pages": 5,
+   "producer": "",
+   "creator": "WPS Office 个人版",
+   "fonts": 5,
+   "chars": 2346,
+   "perPage": 469,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "current",
+    "phases",
+    "standards",
+    "overload",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "ambient",
+     "insul",
+     "oil",
+     "breaker",
+     "voltage",
+     "pf",
+     "phase",
+     "asp",
+     "cyl",
+     "disp",
+     "bore",
+     "compr"
+    ],
+    "producer": "WPS Office 个人版",
+    "sig": "abda612d"
+   }
+  },
+  {
+   "url": "http://www.tzfdjz.com/volvo/100KW%20TAD532GE.pdf",
+   "kind": "to-may",
+   "from": "http://jstaihai.com/InfoProductView.asp?id=2239",
+   "size": 350574,
+   "pages": 5,
+   "producer": "",
+   "creator": "WPS Office 个人版",
+   "fonts": 5,
+   "chars": 2375,
+   "perPage": 475,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "current",
+    "phases",
+    "standards",
+    "overload",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "ambient",
+     "insul",
+     "oil",
+     "breaker",
+     "voltage",
+     "pf",
+     "phase",
+     "asp",
+     "cyl",
+     "disp",
+     "bore",
+     "compr"
+    ],
+    "producer": "WPS Office 个人版",
+    "sig": "abda612d"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "http://jstaihai.com/InfoProductView.asp?id=2208",
+   "name": "康明斯柴油发电机组",
+   "rows": 60,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://jstaihai.com/InfoProductView.asp?id=2209",
+   "name": "康明斯柴油发电机组",
+   "rows": 55,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "dimensions",
+    "weight",
+    "voltage",
+    "frequency",
+    "power_factor",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://jstaihai.com/InfoProductView.asp?id=2245",
+   "name": "康明斯柴油发电机组",
+   "rows": 41,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "standards",
+    "current",
+    "dimensions",
+    "weight",
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 80,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 40,
+ "webNewExamples": [
+  "TH650GF",
+  "TH1100GF",
+  "TH1440GF",
+  "TH1680GF",
+  "TH1760GF",
+  "TH1840GF",
+  "THD12GF",
+  "THD20GF",
+  "THD24GF",
+  "THD36GF",
+  "THD40GF",
+  "THD48GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 22,
+  "power": 20,
+  "dimensions": 21,
+  "weight": 21,
+  "voltage": 16,
+  "frequency": 16,
+  "power_factor": 16,
+  "brand": 16,
+  "standards": 2,
+  "current": 4,
+  "fuel_100": 4,
+  "freq_regulation": 1,
+  "noise": 4,
+  "load_step": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

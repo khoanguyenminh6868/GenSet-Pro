@@ -1,0 +1,138 @@
+{
+ "id": "eastpower-genset",
+ "at": "2026-12-12T11:54:47.021Z",
+ "sites": [
+  "https://www.eastpowergenset.com/"
+ ],
+ "models": 51,
+ "have": {
+  "model": 51,
+  "power": 51,
+  "frequency": 51,
+  "weight": 51
+ },
+ "perSite": [
+  {
+   "site": "https://www.eastpowergenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 3694,
+   "left": 2519,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1937,
+ "productPagesMatched": 2,
+ "ourModelsOnWeb": 51,
+ "tablePages": 261,
+ "pdf": [
+  {
+   "url": "https://www.eastpowergenset.com/uploads/65b78e92.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 42920961
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://www.eastpowergenset.com/uploads/65b78e92.pdf",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.eastpowergenset.com/mitsubishi-open-type-diesel-generator-set-product/",
+   "name": "Mitsubishi Open Type Diesel Generator Set",
+   "rows": 27,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "made_in",
+    "frequency",
+    "voltage",
+    "phases",
+    "standards",
+    "weight",
+    "noise",
+    "fuel_100",
+    "dimensions",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.eastpowergenset.com/mtu-open-type-diesel-generator-product/",
+   "name": "MTU Open Type Diesel Generator",
+   "rows": 26,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "noise",
+    "brand",
+    "made_in",
+    "frequency",
+    "voltage",
+    "standards",
+    "ambient",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.eastpowergenset.com/cummins-open-diesel-generator-set-product/",
+   "name": "Cummins Open Diesel Generator Set",
+   "rows": 27,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "made_in",
+    "voltage",
+    "brand",
+    "power",
+    "fuel_100",
+    "tank"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3694,
+  "404": 343
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 2,
+ "webNewExamples": [
+  "VPD3125M6",
+  "VPD3638M6"
+ ],
+ "maybeLinks": 2890,
+ "productFieldPages": {
+  "genset_type": 1937,
+  "brand": 1171,
+  "made_in": 1194,
+  "frequency": 1130,
+  "voltage": 1220,
+  "phases": 845,
+  "standards": 428,
+  "weight": 474,
+  "noise": 942,
+  "fuel_100": 704,
+  "dimensions": 133,
+  "power": 1937,
+  "ambient": 1,
+  "tank": 524,
+  "breaker": 65,
+  "battery": 65
+ },
+ "stopped": false,
+ "minutes": 102,
+ "done": true
+}

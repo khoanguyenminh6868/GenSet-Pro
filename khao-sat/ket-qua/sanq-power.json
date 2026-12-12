@@ -1,0 +1,1578 @@
+{
+ "id": "sanq-power",
+ "at": "2026-12-12T09:35:38.811Z",
+ "sites": [
+  "http://www.gz-sanqpower.com/"
+ ],
+ "models": 371,
+ "have": {
+  "model": 371,
+  "power": 294,
+  "frequency": 132,
+  "fuel_100": 250,
+  "dimensions": 334,
+  "weight": 334,
+  "current": 82
+ },
+ "perSite": [
+  {
+   "site": "http://www.gz-sanqpower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 103,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 25,
+ "productPagesMatched": 24,
+ "ourModelsOnWeb": 370,
+ "tablePages": 25,
+ "pdf": [
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP10%EF%BC%88S%EF%BC%89%20%20403A-11G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437981
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP10%EF%BC%88S%EF%BC%89%20%20403D-11G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438009
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP15%EF%BC%88S%EF%BC%89%20%20403A-15G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437899
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP15%EF%BC%88S%EF%BC%89%20%20403D-11G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438059
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP16%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437661
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP22%EF%BC%88S%EF%BC%89404A-22G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437779
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP22%EF%BC%88S%EF%BC%89404D-22G.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437781
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP30%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437554
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP33%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439797
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP50%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439817
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP65%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439810
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP73%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439805
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP88%EF%BC%88S%EF%BC%891104A-44TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439803
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP88%EF%BC%88S%EF%BC%891104C-44TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439894
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP110%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439824
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP150%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435345
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP160%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435316
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP200%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435328
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP220%EF%BC%88S%EF%BC%89%20%201506A-E88TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436765
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP220%EF%BC%88S%EF%BC%891106A-70TAG4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435310
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP250%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436826
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP275%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436820
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP300%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436809
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP330%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436819
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180115/SQP400%EF%BC%88S%EF%BC%89%20-%20%E5%89%AF%E6%9C%AC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 474371
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP450%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433049
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP500%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441333
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP550%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441286
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQP660%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 474447
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP700%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 447162
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP820%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 446457
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP900%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 446391
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1000%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456844
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1100%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 455533
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1250%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 457618
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1375%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451940
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1500%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451940
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1650%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451865
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1875%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451920
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP2000%EF%BC%88S%EF%BC%894016-61TRG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438745
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP2000%EF%BC%88S%EF%BC%894016TAG1A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438853
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP2250%EF%BC%88S%EF%BC%894016-61TRG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438738
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP2250%EF%BC%88S%EF%BC%894016TAG2A.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438734
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP2500%EF%BC%88S%EF%BC%894016-61TRG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438742
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP12-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437775
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP17-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437748
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP20-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437725
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP27-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437713
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP36-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 437801
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP38-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434401
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP60-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434410
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP75-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434414
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP85-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434418
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP100-6%EF%BC%88S%EF%BC%891104A-44TG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434412
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP100-6%EF%BC%88S%EF%BC%891104C-44TAG1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434497
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP127-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 434526
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP165-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435257
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP188-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435276
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP220-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435268
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP275-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436693
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP313-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436812
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP375-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436792
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180115/SQP438-6%EF%BC%88S%EF%BC%89%20-%20%E5%89%AF%E6%9C%AC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458306
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP500-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439526
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP575-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439543
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP625-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441138
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQP688-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 479221
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP750-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 447108
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP825-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436523
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP944-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436525
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1100-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440646
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1375-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451742
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1675-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451850
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP1880-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451879
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC27%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449268
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC30%EF%BC%88S%EF%BC%894B3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449309
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC30%EF%BC%88S%EF%BC%894B3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449306
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC33%EF%BC%88S%EF%BC%894BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449296
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQC33%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 464264
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC40%EF%BC%88S%EF%BC%894BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449268
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQC40%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 457334
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC45%EF%BC%88S%EF%BC%894BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449266
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQC45%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 463299
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC55%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449306
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC65%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449293
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC80%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449337
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC95%EF%BC%88S%EF%BC%89%20%206BT5.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431909
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180209/SQC95%EF%BC%88S%EF%BC%89%20%206BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 463224
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180301/SQC110%EF%BC%88S%EF%BC%89%20%206BT5.9-G1%20-%20%E5%89%AF%E6%9C%AC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431808
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180301/SQC110%EF%BC%88S%EF%BC%89%20%206BT5.9-G2......pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 805213
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC125%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431895
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180115/SQC138%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 459704
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180115/SQC150%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 463677
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180209/SQC165%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 461765
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC175%EF%BC%88S%EF%BC%896CTA8.3-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 428823
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC175%EF%BC%88S%EF%BC%896CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 428904
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC200%EF%BC%88S%EF%BC%896CTA8.3-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 428896
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC200%EF%BC%88S%EF%BC%896CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 428903
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC220%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 428953
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC250%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433376
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC275%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433373
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC288%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433396
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC415%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456547
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC460%EF%BC%88S%EF%BC%89%206ZTAA13-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456601
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC460%EF%BC%88S%EF%BC%89%206ZTAA13-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456655
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180115/SQC500%EF%BC%88S%EF%BC%89%20-%20%E5%89%AF%E6%9C%AC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 459861
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC550%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 445288
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC250%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454274
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC275%EF%BC%88S%EF%BC%89%20MTA11-G2..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470780
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC275%EF%BC%88S%EF%BC%89%20NT855-GA..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454387
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQC315%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1140600
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC350%EF%BC%88S%EF%BC%89%20MTA11-G3..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 470713
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC350%EF%BC%88S%EF%BC%89NTA855-G1B..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454416
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180209/SQC385%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 504090
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC390%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454407
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC415%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454429
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180319/SQC438%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456237
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC450%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454428
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC500%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441278
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC550%EF%BC%88S%EF%BC%89%20KTA19-G4..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440546
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC550%EF%BC%88S%EF%BC%89KTA19-G3A..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441264
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC600%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439399
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC660%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440533
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC688%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440973
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC700%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 461765
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC715%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 445999
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC800%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439761
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC825%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 439477
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC880%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456120
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1000%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456135
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1100%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456109
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1250%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456159
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1375%EF%BC%88S%EF%BC%89%20KTA50-G3..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 446483
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1375%EF%BC%88S%EF%BC%89QSK38-G5..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456140
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1540%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452730
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1650%EF%BC%88S%EF%BC%89..pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452739
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC25-6%EF%BC%88S%EF%BC%894B3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449042
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC25-6%EF%BC%88S%EF%BC%894B3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449061
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC33-6%EF%BC%88S%EF%BC%894B3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449027
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC33-6%EF%BC%88S%EF%BC%894B3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449041
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC40-6%EF%BC%88S%EF%BC%894BT3.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449039
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQC40-6%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456496
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180118/SQC45-6%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 451179
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC60-6%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449336
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC70-6%EF%BC%88S%EF%BC%894BT3.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449333
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC85-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449332
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC100-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 449352
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180209/SQC110-6%EF%BC%88S%EF%BC%896BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 462385
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC125-6%EF%BC%88S%EF%BC%89%206BT5.9-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431877
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC125-6%EF%BC%88S%EF%BC%89%206BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431868
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180209/SQC125-6%EF%BC%88S%EF%BC%89%206BT5.9-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 465928
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC145-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431845
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180115/SQC165-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 460011
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180209/SQC180-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 460563
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC195-6%EF%BC%88S%EF%BC%89%206CTA8.3-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431582
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC195-6%EF%BC%88S%EF%BC%89%206CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 432316
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC220-6%EF%BC%88S%EF%BC%89%206CTA8.3-G1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431569
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC220-6%EF%BC%88S%EF%BC%89%206CTA8.3-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 432350
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC240-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 431868
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC275-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433407
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC300-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 454527
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC325-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 452318
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC415-6%EF%BC%88S%EF%BC%89.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456619
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC460-6%EF%BC%88S%EF%BC%89%206ZTAA13-G2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456648
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC460-6%EF%BC%88S%EF%BC%89%206ZTAA13-G4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456542
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC275-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438500
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC350-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438532
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC375-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438547
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC440-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 438525
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC500-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440434
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC550-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440544
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC565-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440546
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC625-6%EF%BC%88S%EF%BC%89%20KTA19-G3A...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440535
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC625-6%EF%BC%88S%EF%BC%89%20KTA19-G4...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440428
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC688-6%EF%BC%88S%EF%BC%89...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433330
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC750-6%EF%BC%88S%EF%BC%89%20KTAA19-G6A...pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 433353
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC750-6%EF%BC%88S%EF%BC%89%20QSK19-G5%20-%20%E5%89%AF%E6%9C%AC.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 435327
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC850-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456106
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC963-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456089
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1000-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456125
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1100-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456113
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1250-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 456126
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1375-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453157
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1540-6%EF%BC%88S%EF%BC%89%20KTA50-G3....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441745
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1730-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441754
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_171227/SQC1875-6%EF%BC%88S%EF%BC%89....pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 441750
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP10%EF%BC%88S%EF%BC%89%20%20403A-11G1.pdf",
+   "kind": "to-may",
+   "from": "http://www.gz-sanqpower.com/Perkins/Powered-by-Perkins.html",
+   "size": 437981,
+   "pages": 4,
+   "producer": "Adobe PDF Library 11.0",
+   "creator": "Acrobat PDFMaker 11 Excel 版",
+   "fonts": 4,
+   "chars": 2859,
+   "perPage": 715,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "power",
+    "frequency",
+    "breaker",
+    "battery",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "voltage",
+    "phases",
+    "power_factor",
+    "standards",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "gov",
+     "bearing",
+     "insul",
+     "dims",
+     "weight",
+     "voltage",
+     "phase",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "39d0d3e7"
+   }
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP10%EF%BC%88S%EF%BC%89%20%20403D-11G.pdf",
+   "kind": "to-may",
+   "from": "http://www.gz-sanqpower.com/Perkins/Powered-by-Perkins.html",
+   "size": 438009,
+   "pages": 4,
+   "producer": "Adobe PDF Library 11.0",
+   "creator": "Acrobat PDFMaker 11 Excel 版",
+   "fonts": 4,
+   "chars": 2858,
+   "perPage": 715,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "power",
+    "frequency",
+    "breaker",
+    "battery",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "voltage",
+    "phases",
+    "power_factor",
+    "standards",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "gov",
+     "bearing",
+     "insul",
+     "dims",
+     "weight",
+     "voltage",
+     "phase",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "39d0d3e7"
+   }
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Up/day_180105/SQP15%EF%BC%88S%EF%BC%89%20%20403A-15G1.pdf",
+   "kind": "to-may",
+   "from": "http://www.gz-sanqpower.com/Perkins/Powered-by-Perkins.html",
+   "size": 437899,
+   "pages": 4,
+   "producer": "Adobe PDF Library 11.0",
+   "creator": "Acrobat PDFMaker 11 Excel 版",
+   "fonts": 4,
+   "chars": 2870,
+   "perPage": 718,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 3,
+   "fields": [
+    "power",
+    "frequency",
+    "breaker",
+    "battery",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "voltage",
+    "phases",
+    "power_factor",
+    "standards",
+    "tank"
+   ],
+   "layout": {
+    "keys": [
+     "gov",
+     "bearing",
+     "insul",
+     "dims",
+     "weight",
+     "voltage",
+     "phase",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "39d0d3e7"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "http://www.gz-sanqpower.com/Cummins/Powered-by-Joint-Venture-Cummins.html",
+   "name": "Products Position: Home &nbsp;&raquo;&nbsp; Products &nbsp;&raquo;&nbsp; Standard type &nbsp;&raquo;&nbsp; Cummins",
+   "rows": 111,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "power",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "voltage",
+    "phases"
+   ]
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/Perkins/Powered-by-Perkins.html",
+   "name": "Products Position: Home &nbsp;&raquo;&nbsp; Products &nbsp;&raquo;&nbsp; Standard type &nbsp;&raquo;&nbsp; Perkins",
+   "rows": 74,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "voltage",
+    "phases",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "http://www.gz-sanqpower.com/kms/Powered-by-Joint-Venture-Cummins-cn.html",
+   "name": "产品展示 位置: 首页 &nbsp;&raquo;&nbsp; 产品中心 &nbsp;&raquo;&nbsp; 标准类型 &nbsp;&raquo;&nbsp; 康明斯系列",
+   "rows": 62,
+   "matched": true,
+   "fields": [
+    "noise",
+    "brand",
+    "frequency",
+    "power",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "voltage",
+    "power_factor"
+   ]
+  }
+ ],
+ "status": {
+  "200": 103
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 12,
+ "webNewExamples": [
+  "SQIM660",
+  "SQIM750",
+  "SQIM825",
+  "SQIM860",
+  "SQIM1100",
+  "SQIM1312",
+  "SQIM1500",
+  "SQIM1650",
+  "SQIM1925",
+  "SQIM2060",
+  "SQIM2250",
+  "SQIM2500"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 22,
+  "power": 25,
+  "fuel_100": 13,
+  "dimensions": 24,
+  "weight": 24,
+  "genset_type": 25,
+  "voltage": 19,
+  "phases": 6,
+  "noise": 6,
+  "brand": 6,
+  "power_factor": 11,
+  "current": 3,
+  "made_in": 2,
+  "tank": 2,
+  "battery": 2,
+  "standards": 2
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

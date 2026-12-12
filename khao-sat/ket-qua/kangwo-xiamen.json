@@ -1,0 +1,112 @@
+{
+ "id": "kangwo-xiamen",
+ "at": "2026-12-12T13:36:47.413Z",
+ "sites": [
+  "http://www.kangwopowers.com/"
+ ],
+ "models": 43,
+ "have": {
+  "model": 43,
+  "power": 43,
+  "weight": 43
+ },
+ "perSite": [
+  {
+   "site": "http://www.kangwopowers.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 136,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 7,
+ "productPagesMatched": 7,
+ "ourModelsOnWeb": 43,
+ "tablePages": 7,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.kangwopowers.com/index.html",
+   "name": "网站首页 --- 厦门康沃机电设备有限公司",
+   "rows": 45,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "voltage",
+    "weight",
+    "power",
+    "noise",
+    "tank",
+    "dimensions",
+    "fuel_100",
+    "frequency"
+   ]
+  },
+  {
+   "url": "http://www.kangwopowers.com/default.aspx?pageid=1",
+   "name": "网站首页 --- 厦门康沃机电设备有限公司",
+   "rows": 45,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "voltage",
+    "weight",
+    "power",
+    "noise",
+    "tank",
+    "dimensions",
+    "fuel_100",
+    "frequency"
+   ]
+  },
+  {
+   "url": "http://www.kangwopowers.com/default.aspx?pageid=51",
+   "name": "行业新闻 --- 厦门康沃机电设备有限公司",
+   "rows": 45,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "voltage",
+    "weight",
+    "power",
+    "noise",
+    "tank",
+    "dimensions",
+    "fuel_100",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 136
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 7,
+  "brand": 7,
+  "voltage": 3,
+  "weight": 7,
+  "power": 4,
+  "noise": 3,
+  "tank": 3,
+  "dimensions": 3,
+  "fuel_100": 3,
+  "frequency": 3
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

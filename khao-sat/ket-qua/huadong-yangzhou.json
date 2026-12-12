@@ -1,0 +1,160 @@
+{
+ "id": "huadong-yangzhou",
+ "at": "2026-12-12T10:00:10.213Z",
+ "sites": [
+  "http://www.yzhddl.com/"
+ ],
+ "models": 134,
+ "have": {
+  "model": 134,
+  "power": 134,
+  "fuel_100": 123,
+  "dimensions": 97,
+  "weight": 97,
+  "current": 1,
+  "fuel": 2
+ },
+ "perSite": [
+  {
+   "site": "http://www.yzhddl.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 8,
+   "left": 18,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 10,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC38.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC50.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC63.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC100.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC125.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC138.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC160.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC188.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.yzhddl.com/statics/sc/DCEC/HDC200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.yzhddl.com/product/49_149",
+   "name": "东风康明斯(DCEC) - 陆用电站-产品中心 - 扬州市华东动力机械有限公司",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "voltage",
+    "power",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 11
+ },
+ "refusals": [
+  {
+   "url": "http://www.yzhddl.com/product/47",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "http://www.yzhddl.com/product/45",
+   "why": "CAPTCHA"
+  },
+  {
+   "url": "http://www.yzhddl.com/product/product_type/type/49/p/2",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 1,
+  "frequency": 1,
+  "voltage": 1,
+  "power": 1,
+  "current": 1,
+  "fuel_100": 1,
+  "dimensions": 1,
+  "weight": 1
+ },
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}
