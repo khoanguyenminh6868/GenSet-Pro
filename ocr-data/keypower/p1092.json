@@ -1,0 +1,644 @@
+{
+ "id": "p1092",
+ "url": "https://www.keypower.com/kp-yc1125p-50hz-900kw-1125kva-yuchai-engine-yc6c1520-d31-diesel-generator_p1092.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KP-YC1125P%EF%BC%88YC6C1520-D31%EF%BC%89.pdf",
+ "pdfBytes": 3570115,
+ "pdfSha256": "6dff6cc24fd6de3c4513cfaea49aeecf5cd9a7f73d8083f8559923e75506c792",
+ "readAt": "2026-12-12T07:04:19.395Z",
+ "web": {
+  "model": "KP-YC1125P",
+  "prime": "900/1125",
+  "standby": "1000/1250",
+  "hz": "50",
+  "fuel": "253.3",
+  "engine": "YC6C1520-D31",
+  "ip": "IP23",
+  "title": "KP-YC1125P 50Hz 900kW 1125kVA YUCHAI engine YC6C1520-D31 diesel generator Manufacturer,KP-YC1125P 50Hz 900kW 1125kVA YUCHAI engine YC6C1520-D31 diesel generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KP-YC1125P"
+   ],
+   "power": [
+    "900/1125",
+    "1000/ 1250"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "253.3"
+   ],
+   "length": [
+    "4550",
+    "14192"
+   ],
+   "width": [
+    "2080",
+    "2438"
+   ],
+   "height": [
+    "2200",
+    "2590"
+   ],
+   "weight": [
+    "6000",
+    "8000"
+   ],
+   "tank": [
+    null,
+    null
+   ],
+   "engine": [
+    "YCBC1520-D31"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "Vertical, In-Line"
+   ],
+   "cycle": [
+    "4 stroke"
+   ],
+   "asp": [
+    "Turbocharged, air-air intercooled"
+   ],
+   "bore": [
+    "200*210mm"
+   ],
+   "disp": [
+    "39.58 L"
+   ],
+   "compr": [
+    "13.5:1"
+   ],
+   "engPrime": [
+    "1016/1500 (kW /rpm)"
+   ],
+   "engStandby": [
+    "1118 /1500 (kW /rpm)"
+   ],
+   "gov": [
+    "ECU"
+   ],
+   "oil": [
+    "160 L"
+   ],
+   "coolant": [
+    "230 L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "285.6 L/H"
+   ],
+   "fuel100": [
+    "253.3 L/H"
+   ],
+   "fuel75": [
+    "203.9 L/H"
+   ],
+   "fuel50": [
+    "143.6 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "tank": "tờ ghi NA",
+   "tank#2": "tờ ghi NA",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KP-YC1125P",
+     "KP-YC1125P",
+     "KP-YC1125P",
+     "KP-YC1125P",
+     "KP-YC1125P",
+     "KP-YC1125P"
+    ]
+   ],
+   "power": [
+    [
+     "8900/1125",
+     "900/1125",
+     "900/1125",
+     "9800/1125",
+     "900/1125",
+     "8900/1125"
+    ],
+    [
+     "1000/ 1250",
+     "1000/ 1250",
+     "1000/ 1260",
+     "1000/ 1250",
+     "1000/ 1250",
+     "1000/ 1250"
+    ]
+   ],
+   "rpm": [
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "volt": [
+    [
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415",
+     "380~415"
+    ]
+   ],
+   "hz": [
+    [
+     "50",
+     "50",
+     "50",
+     "50",
+     "50",
+     "50"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "08",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "253.3",
+     "253.3",
+     "253.3",
+     "253.3",
+     "253.3",
+     "253.3"
+    ]
+   ],
+   "length": [
+    [
+     "4550",
+     "4550",
+     "4550",
+     "4550",
+     "4550",
+     "4550"
+    ],
+    [
+     "14192",
+     "14192",
+     "14192",
+     "14192",
+     "14192",
+     "14192"
+    ]
+   ],
+   "width": [
+    [
+     "2080",
+     "2080",
+     "2080",
+     "2080",
+     "2080",
+     "2080"
+    ],
+    [
+     "2438",
+     "2438",
+     "2438",
+     "2438",
+     "2438",
+     "2438"
+    ]
+   ],
+   "height": [
+    [
+     "2200",
+     "2200",
+     "2200",
+     "2200",
+     "2200",
+     "2200"
+    ],
+    [
+     "2590",
+     "2590",
+     "2590",
+     "2590",
+     "2580",
+     "25980"
+    ]
+   ],
+   "weight": [
+    [
+     "6000",
+     "6000",
+     "6000",
+     "6000",
+     "6000",
+     "6000"
+    ],
+    [
+     "8000",
+     "8000",
+     "8000",
+     "8000",
+     "8000",
+     "8000"
+    ]
+   ],
+   "tank": [
+    [
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA"
+    ],
+    [
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA"
+    ]
+   ],
+   "engine": [
+    [
+     "YCBC1520-D31",
+     "YCBC1520-D31",
+     "YCBC1520-D31",
+     "YCB6C1520-D31",
+     "YCB6C1520-D31",
+     "YCBC1520-D31"
+    ]
+   ],
+   "cyl": [
+    [
+     "6",
+     "8",
+     "B",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "layout": [
+    [
+     "Vertical, In-Line",
+     "Vertical, In-Line",
+     "Vertical, In-Line",
+     "Vertical, In-Line",
+     "Vertical, In-Line",
+     "Vertical, In-Line"
+    ]
+   ],
+   "cycle": [
+    [
+     "4 stroke",
+     "4 stroke",
+     "4 stroke",
+     "4 stroke",
+     "4 stroke",
+     "4 stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Turbocharged, air-air intercooled",
+     "Turbocharged, air-air intercooled",
+     "Turbocharged, air-air intercooled",
+     "Turbocharged, air-air intercooled",
+     "Turbocharged, air-air intercooled",
+     "Turbocharged, air-air intercooled"
+    ]
+   ],
+   "bore": [
+    [
+     "200*210mm",
+     "200*210mm",
+     "200*210mm",
+     "200*210mm",
+     "200*210mm",
+     "200*210mm"
+    ]
+   ],
+   "disp": [
+    [
+     "39.58 L",
+     "39.58 L",
+     "39.58 L",
+     "39.58 L",
+     "39.58 L",
+     "39.58 L"
+    ]
+   ],
+   "compr": [
+    [
+     "13.5:1",
+     "13.5:1",
+     "13.5:",
+     "13.5:1",
+     "13.5:1",
+     "13.5:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "1016/1500 (kW /rpm)",
+     "1016/1500 (kW/ rpm]",
+     "1016/1500 (kW/rpm)",
+     "1016/1500 (kW/rpm)",
+     "1016/1500 (kW/rpm)",
+     "1016/1500 (kW/rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "1118 /1500 (kW /rpm)",
+     "1118 /1500 (kW /rpm)",
+     "1118 /1500 (kW/rpm)",
+     "1118 /1500 (kW /rpm)",
+     "1118 /1500 (kW/rpm)",
+     "1118 /1500 (kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "ECU",
+     "ECU",
+     "ECU",
+     "ECU",
+     "ECU",
+     "ECU"
+    ]
+   ],
+   "oil": [
+    [
+     "160 L",
+     "160 L",
+     "160 L",
+     "160 L",
+     "160 L",
+     "160 L"
+    ]
+   ],
+   "coolant": [
+    [
+     "230 L",
+     "230 L",
+     "230 L",
+     "230 L",
+     "230 L",
+     "230 L"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "285.6 L/H",
+     "285.6 L/H",
+     "285.6 L/H",
+     "285.6 L/H",
+     "285.6 L/H",
+     "285.6 L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "253.3 L/H",
+     "253.3 L/H",
+     "253.3 L/H",
+     "253.3 L/H",
+     "253.3 L/H",
+     "253.3 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "203.8 L/H",
+     "203.8 L/H",
+     "203.9 L/H",
+     "203.9 L/H",
+     "203.9 L/H",
+     "203.9 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "143.6 L/H",
+     "143.6 L/H",
+     "143.6 L/H",
+     "143.6 L/H",
+     "143.6 L/H",
+     "143.6 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "IP23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": "YCBC1520-D31",
+    "web": "YC6C1520-D31",
+    "why": "khác trang web"
+   }
+  ],
+  "keep": {
+   "model": [
+    "KP-YC1125P"
+   ],
+   "power": [
+    "900/1125",
+    "1000/ 1250"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "253.3"
+   ],
+   "length": [
+    "4550",
+    "14192"
+   ],
+   "width": [
+    "2080",
+    "2438"
+   ],
+   "height": [
+    "2200",
+    "2590"
+   ],
+   "weight": [
+    "6000",
+    "8000"
+   ],
+   "engine": [
+    "YCBC1520-D31"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "Vertical, In-Line"
+   ],
+   "cycle": [
+    "4 stroke"
+   ],
+   "asp": [
+    "Turbocharged, air-air intercooled"
+   ],
+   "bore": [
+    "200*210mm"
+   ],
+   "disp": [
+    "39.58 L"
+   ],
+   "compr": [
+    "13.5:1"
+   ],
+   "engPrime": [
+    "1016/1500 (kW /rpm)"
+   ],
+   "engStandby": [
+    "1118 /1500 (kW /rpm)"
+   ],
+   "gov": [
+    "ECU"
+   ],
+   "oil": [
+    "160 L"
+   ],
+   "coolant": [
+    "230 L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "285.6 L/H"
+   ],
+   "fuel100": [
+    "253.3 L/H"
+   ],
+   "fuel75": [
+    "203.9 L/H"
+   ],
+   "fuel50": [
+    "143.6 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "tank": "tờ ghi NA",
+   "tank#2": "tờ ghi NA",
+   "ip": "không đủ phiếu: \"P23\" \"IP23\""
+  }
+ }
+}
