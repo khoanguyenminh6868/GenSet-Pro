@@ -60,6 +60,11 @@ try {
   log("ô nhập hiện:", JSON.stringify(inputs));
   const buttons = await page.evaluate(() => [...document.querySelectorAll("button, a.btn, img[src*='search']")].filter((x) => x.getBoundingClientRect().width > 0).map((x) => (x.innerText || x.getAttribute("src") || "").trim().slice(0, 40)).filter(Boolean));
   log("nút hiện:", JSON.stringify(buttons.slice(0, 30)));
+  // Bộ lọc: xem danh mục tỉnh / cơ quan chủ quản trang tải (service nào).
+  const filt = page.getByText("Bộ lọc", { exact: true }).locator("visible=true").first();
+  if (await filt.count()) { await filt.click({ timeout: 10000 }).catch((e) => log("bộ lọc lỗi:", e.message.split("\n")[0])); await snap("bo-loc");
+    const t = await page.evaluate(() => document.body.innerText).catch(() => "");
+    log("chữ quanh bộ lọc:", JSON.stringify(t.split("\n").map((s) => s.trim()).filter((s) => s && s.length < 60).slice(20, 70))); await page.keyboard.press("Escape").catch(() => {}); }
   for (const name of NAMES) {
     if (stop) break;
     await page.waitForTimeout(DELAY);
@@ -72,7 +77,8 @@ try {
     // Kết quả: tiêu đề + link (href) để biết trang chi tiết.
     const res = await page.evaluate(() => [...document.querySelectorAll("h2, h3, h4")].filter((e) => e.getBoundingClientRect().width > 0).slice(0, 6).map((e) => ({ tag: e.tagName, text: e.innerText.trim().slice(0, 80), href: e.closest("a")?.href || e.querySelector("a")?.href || "", cursor: getComputedStyle(e).cursor })));
     log("kết quả hiện:", JSON.stringify(res));
-    const first = page.locator("h2:visible, h3:visible").first();
+    const before = await page.evaluate(() => document.body.innerText).catch(() => "");
+    const first = page.locator("h2:visible").filter({ hasNotText: "Tổ chức, cá nhân được phê duyệt" }).first();
     if (await first.count()) {
       const pop = ctx.waitForEvent("page", { timeout: 8000 }).catch(() => null);
       await first.click({ timeout: 10000 }).catch((e) => log("bấm lỗi:", e.message.split("\n")[0]));
@@ -88,8 +94,11 @@ try {
       } else {
         await snap("sau bấm " + name);
         const t = await page.evaluate(() => document.body.innerText).catch(() => "");
-        log("nhãn sau bấm:", JSON.stringify(t.split("\n").map((s) => s.trim()).filter((s) => s && s.length < 50 && !/\d{4,}/.test(s)).slice(0, 80)));
-        await page.goBack().catch(() => {}); await page.waitForTimeout(2500);
+        const had = new Set(before.split("\n").map((s) => s.trim()));
+        log("dòng MỚI sau bấm (nhãn; giá trị dài / có số ẩn):", JSON.stringify(t.split("\n").map((s) => s.trim()).filter((s) => s && !had.has(s)).map((s) => (s.length < 45 && !/\d{3,}/.test(s) ? s : `[${s.length} ký tự]`)).slice(0, 80)));
+        log("url:", page.url());
+        await page.keyboard.press("Escape").catch(() => {});
+        await page.waitForTimeout(1500);
       }
     }
   }

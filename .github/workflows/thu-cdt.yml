@@ -16,7 +16,7 @@ jobs:
     env:
       OUT: out
       DELAY: '6'
-      NAMES: 'Cục Dự trữ Nhà nước|Bệnh viện Mắt Huế|0100109106|Kho bạc Nhà nước'
+      NAMES: '0100109106|Bệnh viện Mắt Huế|Cục Dự trữ Nhà nước'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
