@@ -1,0 +1,42 @@
+{
+ "id": "sices",
+ "at": "2026-12-12T15:18:21.506Z",
+ "sites": [
+  "https://www.sices.eu/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.sices.eu/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 10,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 16,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 10
+ },
+ "refusals": [],
+ "robotsSkipped": 2,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 16,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

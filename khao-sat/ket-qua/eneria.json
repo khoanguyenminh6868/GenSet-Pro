@@ -1,0 +1,925 @@
+{
+ "id": "eneria",
+ "at": "2026-12-12T15:09:51.350Z",
+ "sites": [
+  "https://www.eneria.fr/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.eneria.fr/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 31,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/brochure-groupes-electrogenes-diesel-02-20181.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 10740606
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-reference-Diesel-Agro-alimentaire-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 234497
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-Stade-Pierre-Mauroy-Loisirs-et-evenements-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 464424
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-Aviation-Militaire-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 149811
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Base-aerienne-Militaire-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 164558
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-CH-Chateauroux-Sante-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 351915
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-CHU-de-Lille-Sante-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 234773
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-LFB-de-Lille-Sante-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 259565
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-Aeroport-de-Pau-Transport-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 261257
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/06/Webinaire-avantages-et-freins-a-lutilisation-du-biodiesel-dans-un-moteur-CAT.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2170820
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/LECW2462-29_March-22-2022_.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3045405
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/08/Depliant-SYNGAS-A5-GB.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 345422
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Flyer-Offre-Package%CC%81e-A4-RV_220506.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 649200
+  },
+  {
+   "url": "https://www.eneria.fr/download/37/ge-gaz-naturel/44224/lfbe0017.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1082070
+  },
+  {
+   "url": "https://www.eneria.fr/download/33/ge-biogaz/4230/serie-groupes-electrogenes-cat-cg170.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1526114
+  },
+  {
+   "url": "https://www.eneria.fr/download/43/ge-marin/45153/spe-fr-c1-5.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 974456
+  },
+  {
+   "url": "https://www.eneria.fr/download/43/ge-marin/45152/spe-fr-c2-2.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2355528
+  },
+  {
+   "url": "https://www.eneria.fr/download/43/ge-marin/45151/spe-fr-c4-4.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3556800
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44729/mp-commercial-caterpillar-c9-31.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 698301
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44737/mp-commercial-caterpillar-c121.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 545327
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44915/mp-plaisance-caterpillar-c7-1.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 555720
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44914/mp-plaisance-caterpillar-c8-7.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 767913
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44918/mp-plaisance-caterpillar-c12.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 593845
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44916/mp-plaisance-caterpillar-c12-9.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 524687
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44919/mp-plaisance-caterpillar-c18.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 566373
+  },
+  {
+   "url": "https://www.eneria.fr/download/39/moteurs-marins/44917/mp-plaisance-caterpillar-c32.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 571619
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/LEGH0002-14-01-22-Cat-industrial-ratings-guide-ENGLISH-LR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 443003
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/08/LEYH0005_1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 386528
+  },
+  {
+   "url": "https://www.eneria.fr/download/16/onduleurs-dynamiques/1965/1-onduleur-active-power-sms-de-333-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1864477
+  },
+  {
+   "url": "https://www.eneria.fr/download/16/onduleurs-dynamiques/1967/2-onduleur-active-power-mms-de-333-2666-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7807814
+  },
+  {
+   "url": "https://www.eneria.fr/download/16/onduleurs-dynamiques/1966/3-onduleur-active-power-sms-de-625kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 449177
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Fiche-de-reference-Diesel-Scarpartois-Grande-distribution-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 224883
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1971/1-pv11rtg2-series-de-1-a-10-kva-2.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 10384441
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1974/1-pv11rtg2-series-de-1-a-10-kva-1.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3488590
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1976/3-pv11-31-t-series-de-10-a-20-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 6189512
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1970/7-sg-purepulse-series-de-10-a-40kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 659447
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1972/4-psc33-series-de-10-a-50-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2219219
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1980/9-dpa-upscale-st-s2-series-de-10-a-200-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3823181
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1979/10-dpa-s4-series-de-50-a-300-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1584148
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1981/11-dpa-500-series-de-100-a-500-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5351556
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1973/8-sg-purepulse-series-de-60-a-120kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 892509
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1978/8-sg-purepulse-series-de-160-a-300kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 738259
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1977/8-sg-purepulse-series-de-400-a-500kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 678341
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1975/5-pw33-series-de-60-a-500-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1513115
+  },
+  {
+   "url": "https://www.eneria.fr/download/17/onduleurs-statiques/1982/12-megaflex-series-de-250-a-1500-kva.pdf?preview=1",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 13743854
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/04/CERTIFICAT-ISO14001.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 364643
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/22-05_Flyer-PV-A4_WEB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 218260
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/Chaufferie-biomasse-Lycee-Jacques-Brel-Eneria-FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 229475
+  },
+  {
+   "url": "https://www.eneria.fr/download/59456/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 569184
+  },
+  {
+   "url": "https://www.eneria.fr/download/58864/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 784497
+  },
+  {
+   "url": "https://www.eneria.fr/download/58808/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 486702
+  },
+  {
+   "url": "https://www.eneria.fr/download/59322/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 562615
+  },
+  {
+   "url": "https://www.eneria.fr/download/58912/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 518381
+  },
+  {
+   "url": "https://www.eneria.fr/download/59516/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 562733
+  },
+  {
+   "url": "https://www.eneria.fr/download/58894/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 458832
+  },
+  {
+   "url": "https://www.eneria.fr/download/59388/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 620044
+  },
+  {
+   "url": "https://www.eneria.fr/download/58922/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 550750
+  },
+  {
+   "url": "https://www.eneria.fr/download/59476/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1095618
+  },
+  {
+   "url": "https://www.eneria.fr/download/59226/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 615388
+  },
+  {
+   "url": "https://www.eneria.fr/download/58718/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 262645
+  },
+  {
+   "url": "https://www.eneria.fr/download/59252/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 645603
+  },
+  {
+   "url": "https://www.eneria.fr/download/58938/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 235819
+  },
+  {
+   "url": "https://www.eneria.fr/download/59524/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 635409
+  },
+  {
+   "url": "https://www.eneria.fr/download/58754/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 234402
+  },
+  {
+   "url": "https://www.eneria.fr/download/59348/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 812341
+  },
+  {
+   "url": "https://www.eneria.fr/download/58726/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 105327
+  },
+  {
+   "url": "https://www.eneria.fr/download/59298/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 510764
+  },
+  {
+   "url": "https://www.eneria.fr/download/59270/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 565988
+  },
+  {
+   "url": "https://www.eneria.fr/download/59214/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 549086
+  },
+  {
+   "url": "https://www.eneria.fr/download/59198/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 516269
+  },
+  {
+   "url": "https://www.eneria.fr/download/59376/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 493539
+  },
+  {
+   "url": "https://www.eneria.fr/download/58838/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 419944
+  },
+  {
+   "url": "https://www.eneria.fr/download/59486/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 538130
+  },
+  {
+   "url": "https://www.eneria.fr/download/58854/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 867852
+  },
+  {
+   "url": "https://www.eneria.fr/download/58684/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 91769
+  },
+  {
+   "url": "https://www.eneria.fr/download/59432/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 490966
+  },
+  {
+   "url": "https://www.eneria.fr/download/59282/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 568840
+  },
+  {
+   "url": "https://www.eneria.fr/download/58742/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 705402
+  },
+  {
+   "url": "https://www.eneria.fr/download/59444/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 219517
+  },
+  {
+   "url": "https://www.eneria.fr/download/58698/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 776845
+  },
+  {
+   "url": "https://www.eneria.fr/download/59182/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 552886
+  },
+  {
+   "url": "https://www.eneria.fr/download/58952/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 780407
+  },
+  {
+   "url": "https://www.eneria.fr/download/59334/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 321103
+  },
+  {
+   "url": "https://www.eneria.fr/download/58786/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 763870
+  },
+  {
+   "url": "https://www.eneria.fr/download/59242/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 290290
+  },
+  {
+   "url": "https://www.eneria.fr/download/59404/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 561179
+  },
+  {
+   "url": "https://www.eneria.fr/download/58826/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 415608
+  },
+  {
+   "url": "https://www.eneria.fr/download/59420/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1567982
+  },
+  {
+   "url": "https://www.eneria.fr/download/58884/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 608939
+  },
+  {
+   "url": "https://www.eneria.fr/download/59498/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1567982
+  },
+  {
+   "url": "https://www.eneria.fr/download/58796/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 614641
+  },
+  {
+   "url": "https://www.eneria.fr/download/59362/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2353058
+  },
+  {
+   "url": "https://www.eneria.fr/download/58768/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 627084
+  },
+  {
+   "url": "https://www.eneria.fr/download/59310/?tmstv=1738061000",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2353058
+  },
+  {
+   "url": "https://www.eneria.fr/download/59100/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2212676
+  },
+  {
+   "url": "https://www.eneria.fr/download/59164/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1325468
+  },
+  {
+   "url": "https://www.eneria.fr/download/59010/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1466092
+  },
+  {
+   "url": "https://www.eneria.fr/download/59148/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1716680
+  },
+  {
+   "url": "https://www.eneria.fr/download/59078/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1682035
+  },
+  {
+   "url": "https://www.eneria.fr/download/59128/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1859776
+  },
+  {
+   "url": "https://www.eneria.fr/download/59108/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2155112
+  },
+  {
+   "url": "https://www.eneria.fr/download/59022/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1978877
+  },
+  {
+   "url": "https://www.eneria.fr/download/58974/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2207546
+  },
+  {
+   "url": "https://www.eneria.fr/download/59044/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1782084
+  },
+  {
+   "url": "https://www.eneria.fr/download/59060/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1845091
+  },
+  {
+   "url": "https://www.eneria.fr/download/58988/?tmstv=1738068495",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2294659
+  }
+ ],
+ "probes": 58,
+ "samples": [
+  {
+   "url": "https://www.eneria.fr/download/37/ge-gaz-naturel/44224/lfbe0017.pdf?preview=1",
+   "kind": "to-may",
+   "from": "https://www.eneria.fr/en/products/gas-gensets/natural-gas-range/",
+   "size": 1082070,
+   "pages": 8,
+   "producer": "Adobe PDF Library 9.9",
+   "creator": "Adobe InDesign CS5 (7.0.4)",
+   "fonts": 3,
+   "chars": 10148,
+   "perPage": 1269,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "standards",
+    "frequency",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "oil",
+     "cyl"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.eneria.fr/download/33/ge-biogaz/4230/serie-groupes-electrogenes-cat-cg170.pdf?preview=1",
+   "kind": "to-may",
+   "from": "https://www.eneria.fr/en/products/gas-gensets/biogas-range/",
+   "size": 1526114,
+   "pages": 8,
+   "producer": "Adobe PDF Library 9.9",
+   "creator": "Adobe InDesign CS5 (7.0.4)",
+   "fonts": 5,
+   "chars": 8399,
+   "perPage": 1050,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "genset_type",
+    "fuel_100",
+    "frequency",
+    "weight",
+    "dimensions",
+    "voltage",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "eff",
+     "oil",
+     "fuel",
+     "cyl",
+     "engType",
+     "bore",
+     "disp",
+     "speed",
+     "weight"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "ce9a0f77"
+   }
+  },
+  {
+   "url": "https://www.eneria.fr/wp-content/uploads/2022/05/brochure-groupes-electrogenes-diesel-02-20181.pdf",
+   "kind": "catalogue",
+   "from": "https://www.eneria.fr/produits/groupe-electrogene-diesel/",
+   "size": 10740606,
+   "pages": 15,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 2017 (Macintosh)",
+   "fonts": 2,
+   "chars": 35703,
+   "perPage": 2380,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "standards",
+    "frequency",
+    "made_in",
+    "fuel_100",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "fuel",
+     "oil"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.eneria.fr/en/products/ups/static-ups/",
+   "name": "Static UPS range",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "power",
+    "phases",
+    "power_factor"
+   ]
+  },
+  {
+   "url": "https://www.eneria.fr/en/products/gas-gensets/natural-gas-range/",
+   "name": "400 to 4,500 kWe natural gas gensets",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.eneria.fr/en/products/gas-gensets/biogas-range/",
+   "name": "400 to 2,000 kWe biogas gensets",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 31
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 58,
+ "productFieldPages": {
+  "power": 1,
+  "phases": 1,
+  "power_factor": 1,
+  "genset_type": 2,
+  "fuel_100": 2
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

@@ -1,0 +1,86 @@
+{
+ "id": "huazhong-weifang",
+ "at": "2026-12-12T15:16:01.502Z",
+ "sites": [
+  "http://www.wfhuazhong.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.wfhuazhong.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 41,
+   "left": 123,
+   "why": "site dừng sớm",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 30,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://wfhuazhong.com/ProductDetail/10915543.html",
+   "name": "华众牌潍柴博杜安系列1500kw数据中心用,3000v高压发电机组",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type"
+   ]
+  },
+  {
+   "url": "http://www.wfhuazhong.com/ProductDetail/6588473.html",
+   "name": "250kw潍柴WP系列船用发电机组带CCS船检证书",
+   "rows": 0,
+   "matched": false,
+   "fields": []
+  },
+  {
+   "url": "http://wfhuazhong.com/ProductDetail/10856459.html",
+   "name": "Cummins东风康明斯140kw,160kw全自动静音发电机组",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 41,
+  "429": 1
+ },
+ "refusals": [
+  {
+   "url": "http://wfhuazhong.com/ProductDetail/5395966.html",
+   "why": "HTTP 429"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 26,
+  "noise": 3,
+  "frequency": 5,
+  "voltage": 2,
+  "power": 18,
+  "fuel_100": 8,
+  "brand": 2,
+  "tank": 6,
+  "dimensions": 1,
+  "standards": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

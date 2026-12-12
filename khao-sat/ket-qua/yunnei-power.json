@@ -1,0 +1,91 @@
+{
+ "id": "yunnei-power",
+ "at": "2026-12-12T15:19:06.330Z",
+ "sites": [
+  "http://www.yunneidongli.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.yunneidongli.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 133,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 7,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 7,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.yunneidongli.com/product/28199.htm",
+   "name": "云内动力型号DEV系列柴油发动机_道路发动机_云南云内动力集团有限公司",
+   "rows": 5,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "weight",
+    "noise",
+    "power",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.yunneidongli.com/product/28209.htm",
+   "name": "云内动力型号新能源动力总成（德润）_道路发动机_云南云内动力集团有限公司",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "ambient",
+    "power",
+    "dimensions",
+    "weight",
+    "voltage",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.yunneidongli.com/product/28202.htm",
+   "name": "云内动力型号汽油发动机_道路发动机_云南云内动力集团有限公司",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "power",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 133,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "fuel_100": 4,
+  "weight": 3,
+  "noise": 4,
+  "power": 7,
+  "brand": 7,
+  "ambient": 1,
+  "dimensions": 1,
+  "voltage": 1
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

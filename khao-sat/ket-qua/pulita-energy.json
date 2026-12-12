@@ -1,0 +1,155 @@
+{
+ "id": "pulita-energy",
+ "at": "2026-12-12T15:02:23.236Z",
+ "sites": [
+  "https://www.pulitaenergy.com/"
+ ],
+ "models": 8,
+ "have": {
+  "model": 8,
+  "power": 8,
+  "current": 8,
+  "fuel": 6,
+  "dimensions": 8,
+  "weight": 8,
+  "fuel_100": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.pulitaenergy.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 55,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 46,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 8,
+ "tablePages": 40,
+ "pdf": [
+  {
+   "url": "https://www.pulitaenergy.com/download/data/upload/20230701/649fc2bf7c587.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.pulitaenergy.com/download/data/upload/20230701/649fc294158ff.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 31,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.pulitaenergy.com/diesel-generator-set/20kw-25kva-diesel-generator-set.html",
+   "name": "20kw / 25kva Diesel Generator Set",
+   "rows": 13,
+   "matched": true,
+   "fields": [
+    "power",
+    "current",
+    "frequency",
+    "fuel_100",
+    "brand",
+    "phases",
+    "power_factor",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "voltage",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.pulitaenergy.com/biogas-generator-set/30kw-37-5kva-biogas-generator-set.html",
+   "name": "30kw 37.5kva Biogas Generator Set",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "current",
+    "frequency",
+    "fuel_100",
+    "brand",
+    "phases",
+    "power_factor",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "voltage",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.pulitaenergy.com/natural-gas-generator-set/30kw-37kva-natural-gas-generator-set.html",
+   "name": "30kW 37kVA Natural Gas Generator Set",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "current",
+    "frequency",
+    "fuel_100",
+    "brand",
+    "phases",
+    "power_factor",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "voltage",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 55,
+  "404": 228
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 19,
+ "webNewExamples": [
+  "FD1F4",
+  "FD3C",
+  "FD1F",
+  "FD3H",
+  "FD2C",
+  "FD3A",
+  "FD1J4",
+  "FD3F4",
+  "FD4M4",
+  "FD4L4",
+  "FD5L4",
+  "FD6E4"
+ ],
+ "maybeLinks": 31,
+ "productFieldPages": {
+  "power": 46,
+  "current": 40,
+  "frequency": 45,
+  "fuel_100": 46,
+  "brand": 40,
+  "phases": 40,
+  "power_factor": 40,
+  "genset_type": 45,
+  "dimensions": 40,
+  "weight": 40,
+  "voltage": 45,
+  "noise": 46
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

@@ -1,0 +1,123 @@
+{
+ "id": "lance-power",
+ "at": "2026-12-12T15:09:34.208Z",
+ "sites": [
+  "https://www.lance-power.co.uk/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.lance-power.co.uk/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 6,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://framerusercontent.com/assets/vB1ufFqy73LSaz0CANjQsc9qiE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 12011610
+  },
+  {
+   "url": "https://framerusercontent.com/assets/N60KKb7khNEFTaKbcNnkAV2Vmw.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3673212
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://framerusercontent.com/assets/N60KKb7khNEFTaKbcNnkAV2Vmw.pdf",
+   "kind": "to-may",
+   "from": "https://www.lance-power.co.uk/downloads",
+   "size": 3673212,
+   "pages": 2,
+   "producer": "Canva",
+   "creator": "Canva",
+   "fonts": 4,
+   "chars": 2792,
+   "perPage": 1396,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "emission",
+     "eff"
+    ],
+    "producer": "Canva",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://framerusercontent.com/assets/vB1ufFqy73LSaz0CANjQsc9qiE.pdf",
+   "kind": "khac",
+   "from": "https://www.lance-power.co.uk/downloads",
+   "size": 12011610,
+   "pages": 18,
+   "producer": "Canva",
+   "creator": "Canva",
+   "fonts": 74,
+   "chars": 16415,
+   "perPage": 912,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 41,
+   "fields": [
+    "power",
+    "brand",
+    "weight",
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "gov",
+     "engPower",
+     "speed",
+     "weight",
+     "eff"
+    ],
+    "producer": "Canva",
+    "sig": "8df0102f"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 6
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

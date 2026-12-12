@@ -1,0 +1,3446 @@
+{
+ "id": "mpmc-powertech",
+ "at": "2026-12-12T14:42:05.235Z",
+ "sites": [
+  "https://www.mpmc-china.com/"
+ ],
+ "models": 33,
+ "have": {
+  "model": 33,
+  "power": 33,
+  "fuel_100": 32,
+  "tank": 25,
+  "dimensions": 29,
+  "frequency": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.mpmc-china.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 569,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 569,
+ "productPagesMatched": 43,
+ "ourModelsOnWeb": 33,
+ "tablePages": 513,
+ "pdf": [
+  {
+   "url": "https://shopsource.singoo.cc/917/file/EQaCPPH5QCHi74ia/MPMCTraditionalPower2025V1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 26074017
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/EY4daA3rJ6XCwPQY/MPMCPOWERGENERATIONCATALOG2026V1.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 492715
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/m25bym7iwM4EZBET/MPMCNewEnergyCatalog2026V1.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3089501
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/izpEFmaGRXjkKbEE/BCHSeriesMobileBESSCharger.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 5239371
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14652035221042954/en/pdf/1661936136349/MPMC%20Gensets%20for%20ISO%20Reefer%20Containers.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 5483516
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/6FQk44YbhwAWRycZ/CaseStudy_MPMCLargePowerGeneratorSetsV5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1676410
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/xM8azYF4EenDe8fW/MPMC30MWDIESELGENSETPOWERSTATIONCASE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2370369
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/7nWHxQXwkwsTmBpT/MPMC30MWDIESELGENSETPOWERSTATIONCASE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2370369
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/pXDKaNGQhRczdPFn/MPMC36MWGASPOWERSTATIONCASE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5027883
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/hmEXDJaYdnBrQDb8/MPMC18MWBiodieselProjectCase.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1400464
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/3cPz6mpWJzEnajwT/CaseStudy-MPMCMicroGridHybridPowerSolutions.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2632903
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/QyCDHG2NweGJT5Ki/MPMCBESSHBDCASEV4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 840045
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14652035221042954/en/pdf/1661936046202/MPMC%20Generator%20sets%20Operation%20&%20Maintenance%20Manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 2287045
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14652035221042954/en/pdf/1661936046202/MPMC%20Lighting%20Tower%20Operation%20&%20Maintenance%20Manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 4604116
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/Fes5MpjY62Bw2xNZ/MPMC36MWGASPOWERSTATIONCASE.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5027883
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/8EKKM3Nd74e4wfdr/MPL8S2OESR403F11GLYG164ADSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2042067
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/hznbhxNzySzWSRWb/MLT4KL-600DHBLDatasheet-Kubota.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 938486
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/8HEbWisKCXeGFtWz/MPL9S1OESR403A11G1LYG164BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2455494
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/QFabHNzTkNEGwryn/MPL9S1OESR403D11GLYG164BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2479550
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/4HPAXRX6m2H25mKA/MPL9S1OESR403J11GLYG164BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2250015
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/F4j8nahxDRt68ncj/MCL20S1OESR4B39G11LYG184EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2068922
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375522192/MK5(S)-1S%20(D905-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498974
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS85(S)-1%20(D1146)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254158
+  },
+  {
+   "url": "https://mpmchybrid.com/wp-content/uploads/2022/02/SB-5-10-Specification-1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU650(S)-1(12V2000%20G25)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370316
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670309204288/MMH650(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282496
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/wmid6h5keCNiy2M8/MPMCHBD(BatteryEnergyStorageSystem).pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8916589
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/niQ3Bf8pRet2yWxm/MLT4KL-1000DHBLDatasheet-Kubota.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 913083
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/zHBW6wGp5iCXWsdb/MPL300S2OESR1506AE88TAG5LYG314CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2313856
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Gxt5nJN5Xxk8yJdb/MPL715S2OESC2806CE18TTAG6LYG404BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2500502
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Y673YAe5Pyab8dbh/MCL1100S2OSSCKTA38G9StandbyLYG404GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2387323
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK6(S)-1S%20(Z482-E3B-CHN-1)%20specification%20(3000RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499247
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC20(S)-1(4D24G6)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453418
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/E8tt4wGSwDWJjByG/MLT4KL-1400DHBLDatasheet-Kubota.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 901160
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/GpGBwd4NJbeRS7SN/MPL750S2OESC2806CE18TTAG7LYG404CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2533108
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK8(S)-1S%20(D1105-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498934
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC815(S)-1(YC6C1070-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453250
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452500332/MDS815(S)-1%20(DP222CB)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254076
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU910(S)-1(16V2000%20G25)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370292
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670319133826/MMH1250(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282518
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/3dGDxpNakYw5tRtD/MP13S1OESR403A15G1LYG164CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2448895
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/YBdjPtYcj2Xax5DB/MPL13S1OESR403D15GLYG164CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2227261
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK9(S)-1S%20(D722-E3B-CHN-1)%20specification(3000RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498971
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS120(S)-1%20(D1146T)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253985
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU800(S)-1(12V2000%20G65)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370291
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670309204288/MMH750(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282585
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/FH8xPkWMRp6sGACB/MHL400S-1-MGMethanolGeneratorSet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1352905
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/eeAfmH4R3wkKbC8w/MCL100S1OESR6BT59G1LYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2635719
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/5McZ343kBkaNJFKA/MCL100S1OESR6BT59G2LYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2643368
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wZTAsWbhA64SZ5s7/MCL100S1OESRQSB39G39LYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2222748
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK10(S)-1S%20(V1505-BG-ES01)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498936
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC90(S)-1(YC4D120-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453395
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452500332/MDS915(S)-1%20(DP222CC)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253825
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU1000(S)-1(16V2000%20G65)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370293
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670319386515/MMH1350(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282525
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/yE38KbJBzDRyM6RX/WSB-3SHybridpowerstationspecification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1021062
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/JR5jp2yz6hGePAZB/WSB-5SHybridpowerstationspecification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1021408
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/bjFpWCC7MHdEB3AQ/WSB-8SHybridpowerstationCATALOG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 552030
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/HeDtGQCz3xpaTpZc/WSB-10HybridpowerstationCATALOG.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 551954
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/xb4QS6pnxAtmD2QJ/MCL25S1OESR4B39G1LYG184FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2063042
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/7f4ZpkAzcXZNcjGZ/MCL25S1OESR4B39G2LYG184FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2069251
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ywtQjissbB6GSDpX/MCL25S1OESRQSB39G31LYG184FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2334889
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK12(S)-1S%20(D1703-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498980
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC23(S)-1(4D24G7)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453410
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS150(S)-1%20(DP086TA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253927
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444328655/MU700(S)-2(12V2000%20G45)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370280
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670319280049/MMH1500(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282361
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/KbMpshdYj4DQ7HTi/MLT4KL-600DHBLDatasheet-Kubota.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 790301
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/a5tiXSajZmniATd2/MLT4KL-1000DHBLDatasheet-Kubota.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 793170
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/65K8Em8m8XmFD2KA/MLT4KL-1400DHBLDatasheet-Kubota.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 781351
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/B4FzpTrWDwS8r58k/MBL1750(S)-2(16M33G1750-6).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2824394
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK16(S)-1S%20(V2203-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499003
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC915(S)-1(YC6C1220-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453248
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453199620/MDS740(S)-2%20(DP222LC)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254072
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU1135(S)-1(18V2000%20G65)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370275
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670375937607/MMH1700(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282504
+  },
+  {
+   "url": "https://shopsource.singoo.cc/1724/3/ccyNGKEhQ8Si86e7/HSL-1000Adatasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 402334
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/fBHQJjhMmeGfTA6a/HSL-1440Bdatasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 13816918
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/8J6CnraDmYFKzsdh/HSL-1500Bdatasheet(AustralianStandard).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3511325
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/GMR388BWkdktrHiG/HSL-1920Bdatasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 14996040
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/XFMNFKcXRyijDB3n/HSL-2880Bdatasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 15499828
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/iR3GTK8ztci7cNeM/HSL-3840Bdatasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 15570951
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/eZyPRZ834zZyCE4G/MCL120S1OESR6BTA59G2LYG274CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2644396
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK24(S)-1S%20(V3300-E2BG2-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499010
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC100(S)-1%20(YC4A140L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453433
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC100(S)-1(YC4D140-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453427
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS170(S)-1%20(P086TI-1)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253857
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU1600(S)-1(12V4000%20G23)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384868
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670375937607/MMH1875(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 282860
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/fzk2k422ZSE5cmi7/MPL15S1OESR403A15G2LYG164DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2434721
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375409474/MK30(S)-1S%20(V3300-T-E2BG2-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499046
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC30(S)-1(4D24TG2)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453407
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453199620/MDS760(S)-2%20(DP222CA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254123
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU1800(S)-1(12V4000%20G63)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384893
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670375937607/MMH2000(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 285901
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nFx3ZsFjR3aN3dMA/X-MATRIXHYBRIDLIGHTTOWER.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2630569
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/P6NA2HnPb5nmfbRk/MCL30S1OESR4B39G12LYG184GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2069258
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375711134/MK7(S)-1(D905-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498998
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC1000(S)-1(YC6C1320-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453253
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS200(S)-1%20(P086TI)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253938
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443661664/MU2100(S)-1(16V4000%20G23)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384878
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1670375937607/MMH2250(S)-1%20catalog.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 291753
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK8(S)-1(Z482-E3B-CHN-1)%20specification(3000RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499261
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC115(S)-1(YC4D155-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453430
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS225(S)-1%20(DP086LA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254032
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443703800/MU2250(S)-1(16V4000%20G63)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384874
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wkc7Qfk2rHzaXwmF/MPL20S1OESR404A22G1LYG184EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2454213
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/eT86Xbs6eMDFZRrz/MPL20S1OESR404D22GLYG184EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2468588
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/mmxPYBHkY68McCSj/MPL20S1OESR404J22GLYG184EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2473979
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/38wfyenXcE276T8N/MCL125S1OESRQSB59G3LYG274DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2635368
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK10(S)-1(D1105-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498959
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC38(S)-1(4D24TG0)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453368
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC38(S)-1%20(YC4D60-D21)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453434
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS275(S)-1%20(P126TI)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254114
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443703800/MU2500(S)-1(20V4000%20G23)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384856
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wJe6BtNztNAp7R6z/MPL100S1OESR1104C44TAG2LYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2071342
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/4wP5RdRfsXnRm3Q7/MPL100S1OESR1104DE44TAG2LYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2686195
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/cNerTxsY2aR6543f/MCL40S1OESR4BT3-G1LYG184JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2063269
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/8b6M2PtPTnYQYN5Z/MCL40S1OESR4BT39G2LYG184JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2070440
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK11(S)-1(D722-E3B-CHN-1)%20specification(3000RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499003
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC1125(S)-1(YC6C1520-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453255
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452326429/MDS300(S)-1%20(P126TI-II)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253951
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443703800/MU2800(S)-1(20V4000%20G63)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384879
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/PkZrThsPWn5iA5y4/MCL910S1OSSCKTA38G2ALYG404DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2403551
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK13(S)-1(V1505-BG-ES01)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498983
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC120(S)-1(YC4A165-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453438
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS365(S)-1%20(DP126LB)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254221
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667443703800/MU3000(S)-1(20V4000%20G63L)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 384859
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/FBdtZyT5BPmaZSPj/MPL30S1OESR1103A33GLYG184GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2263455
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/4by3f5w5CpsPWfBB/MPL30S1OESR1103D33G2LYG184GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1999228
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/EYt2TrWJc6cWebhb/MCL135S1OESR6BTAA59G2LYG274DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2642693
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK15(S)-1(D1703-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498999
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC56(S)-1(YC4D80-D34)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453419
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS400(S)-1%20(P158LE)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253850
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444328655/MU910(S)-2(16V2000%20G45)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370300
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/jYFRyxnc7FytbJTp/MPL135S1OESR1106A70TG1LYG274DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2380812
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/NzycD4SCjaEP4k7a/MCL55S1OESR4BTA39G2LYG224DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2103905
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK20(S)-1(V2203-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499024
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC1250(S)-1(YC6C1660-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453255
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS460(S)-1%20(DP158LC)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254082
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444328655/MU1000(S)-2(16V2000%20G85)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370283
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/2X3HHP3rdixPWZQt/MCL1000S1OSSCKTA38G5LY404EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2392970
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/BfApxYpGbHtKFWcG/MCL1000S1OSSCQSK38G1LYG404EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2688565
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/7TZHFQQ8hhDA5X2E/MCLS1000S1OSSCKTA38G5TALA49EDSE452).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2607650
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK30(S)-1(V3300-E2BG2-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499025
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC125(S)-1%20(YC4A180L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453448
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS525(S)-1%20(DP158LD)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254030
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444303785/MU1200(S)-2(18V2000%20G85)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 372089
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/iyZBGFkt8jKyJcHX/MPL45S1OESR1103A33TG1LYG224CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2271028
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wBK6FfFrzJpNpwzz/MCL150S1OESR6BTAA59G12LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2644538
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/R2kGdAbh7HxYrhKK/MCL150S1OESRQSB67G3LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2653723
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375556691/MK37(S)-1(V3300-T-E2BG2-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499048
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC63(S)-1%20(YC4D90Z-D21)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453691
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444549382/MYC63(S)-1(YC4D90-D34)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453414
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS575(S)-1%20(DP180LA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253925
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444303785/MU1540(S)-2(12V4000%20G43)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370321
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/2BetXKP6xCmD3byp/MPL140S1OESR1106DE70TAG2LYG274DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2523536
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Nsx4PKmjwihJ44BX/MCL60S1OESRQSB39G2LYG224DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2096866
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK7(S)-2S%20(D905-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498971
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC1375(S)-1%20(YC12VTD1830-D30)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453285
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS635(S)-1%20(DP180LB)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254225
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444303785/MU1760(S)-2(12V4000%20G83)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370322
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/tBTyFtBYS5FZ5YGj/MCL1135S1OSSCKTA38G9StandbyLYG404FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2392203
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK8(S)-2S%20(Z482-E4B-CHN-1)%20specification%20(3600RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499228
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC138(S)-1(YC4A190-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453426
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS690(S)-1%20(DP222LB)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254102
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444303785/MU2035(S)-2(16V4000%20G43)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370296
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ZErr5m26SQ3QXjNp/MPL60S1OESR1103A33TG2LYG224DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2287999
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/xhthDsRm4PardyjA/MPL60S1OESR1104D44TG2LYG224DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2056195
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/KWKKjcey4e87zFGc/MCL180S1OESR6CTA83G1LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2637480
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/mzzpbXZphMZX3XBh/MCL180S1OESR6CTA83G2LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2644798
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/6Bk3bxJDcX3cTKxY/MCL180S1OESRQSB67G4LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2651794
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK10(S)-2S%20(D1105-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498914
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK10(S)-2S%20(D1105-E4BG1-SAE-2)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498959
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC75(S)-1%20(YC4A100Z-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453680
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445355957/MYC75(S)-1(YC4D105-D34)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453396
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452420577/MDS750(S)-1%20(DP222LC)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254033
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444303785/MU2310(S)-2(16V4000%20G83)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370308
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/a7CXKmsZejphdcZY/MPL150S1OESR1106A70TAG2LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2384498
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ZfTMRwrzbSiD3X4R/MPL150S1OESR1106DE70TAG3LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2551799
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/D3bGM4pwjXakwT8h/MCL80S1OESR4BTA39G11LYG224FCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2104725
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/zA6y8TkKdzKKKwAF/MCL80S1OESRQSB39G3LYG224FCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2098589
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK12(S)-2S%20(D722-E2B-SAE-2)%20specification%20(3600RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498968
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK12(S)-2S%20(D1305-E4BG1-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498977
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC1500(S)-1%20(YC12VTD2000-D30)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453276
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667452500332/MDS765(S)-1%20(DP222CA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254117
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667444303785/MU2530(S)-2(20V4000%20G43)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 370316
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/DyXCd3yJfnJpKQ34/MCL1250S1OSSCKTA50G3LYG404GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2427692
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RM2N88shnHshJQaC/MCL1250S1OSSCQSK38G5LYG404GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2872770
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/BcTKBzpYsJ6TMDK8/MCLS1250S1OSSCKTA50G3LSA502M6DSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2969395
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667375898043/MK13(S)-2S%20(V1505-BG-ES01)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498927
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC150(S)-1%20(YC6B205L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453427
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC150(S)-1(YC6A205-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453428
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS88(S)-2%20(D1146)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254035
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/JrWRCh52yX2HKTpJ/MPL65S1OESR1104A44TG1LYG224EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2056126
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/W5mbADXadXWszYew/MCL200S1OESR6CTAA83G2LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2644672
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/f6GhrPW8TBRwWfaJ/MCL200S1OESRQSL89G2LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2618323
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK15(S)-2S%20(D1703-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498916
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK15(S)-2S%20(D1703-M-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498943
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC33(S)-2(YC4D65-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453423
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS120(S)-2%20(D1146T)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253959
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/mZDPCTN6s48TszNf/MPL180S1OESR1106A70TAG3LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2397180
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/3WB45zATb6NXwFnf/MPL180S1OESR1106DE70TAG4LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2656734
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/bNewsEaBHQpQbSr3/MCL22S2OESR4B39G11LYG184EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2068077
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK20(S)-2S%20(V2203-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498965
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK20(S)-2S%20(V2203-M-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498942
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445947473/MYC1688(S)-1%20(YC12VC2270-D31)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453255
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS160(S)-2%20(DP086TA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254103
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/BdpMkZkT63ZFfjfy/MCL1400S1OSSCKTA50G8LYG454BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2401588
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK30(S)-2S%20(V3300-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499021
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK30(S)-2S%20(V3300-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499004
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC175(S)-1(YC6A230-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453430
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS170(S)-2%20(P086TI-1)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254051
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/3QtsGpAXxMjpGxAm/MPL80S1OESR1104A44TG2LYG224FCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2057657
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/BFeHsj4QN4cA8PtT/MPL80S1OESR1104DE44TAG1LYG224FCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2659606
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/2kaTS4Dm4xkAESEM/MCL225S1OESRQSB67G31LYG274HDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2774623
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK39(S)-2S%20(V3300-T-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499003
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC50(S)-2(YC4D80Z-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453686
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS200(S)-2%20(P086TI)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253847
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Ajj7K2mz4M36z868/MPL200S1OESR1106A70TAG4LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2483156
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/G3G2Xs8sZbSX7jtT/MPL200S1OESR1206DE70TTAG1LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2234205
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ziMdNmBsF8iFj5N8/MPL200S1OESR1206JE70TTAG3LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2264433
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ywDj5zxjY8jFMCWC/MCL27S2OESR4B39G2LYG184FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2068591
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376027635/MK40(S)-2S%20(V3600-T-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498980
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445947473/MYC1875(S)-1%20(YC12VC2510-D31)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453275
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS225(S)-2%20(DP086LA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253945
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/A5mb4admzBQRi8Xx/MCLS1500S1OSSCKTA50GS8LSA502L8DSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2564149
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK7(S)-2(D905-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 312424
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC180(S)-1(YC6A245-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453427
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS265(S)-2%20(P126TI)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254145
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/iwn2F4GwD2Q682KG/MPL10S2OESR403D11GESELYG164BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2061796
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RJP8trHrhMYKyMdM/MCL250S1OESR6LTAA89G2LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2624160
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/PREkssNxHDYNrtTc/MCL250S1OESR6LTAA89G3LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2624142
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/7ZPrPRTRZ5kR7tf5/MCL250S1OESRNT855GALYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2167241
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/tXnbmPybtKisc6NE/MCL250S1OESRQSL89G34LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2618016
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/CsYe4iXJbXMWNa8P/MCL250S1OESRQSNTG6LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2203656
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK8(S)-2(Z482-E4B-CHN-1)%20specification(3600RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499245
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC60(S)-2(YC4D100Z-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453681
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453128369/MDS305(S)-2%20(P126TI-II)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254258
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/4jwjCsjG2c3ikAc6/MPL225S1OESR1206DE70TTAG2LYG274HDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2222577
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Km3jrYEZPtJDt4fG/MPL225S1OESR1506AE88TAG2LYG274HDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2306810
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/C35AKSBAj7NTBaA2/MPL250S1OESR1206AE70TTAG3LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2271270
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/b8KRBTG7fPdXdbak/MCL30S2OESR4B39G12LYG184GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2069441
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK10(S)-2(D1105-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498945
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK10(S)-2(D1105-E4BG1-SAE-2)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498977
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445947473/MYC2125(S)-1%20(YC12VC2700-D31)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453280
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS350(S)-2%20(DP126LB)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254246
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667439081397/MC1700(S)-1(KTA50-G15)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 262266
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK12(S)-2(D722-E2B-SAE-2)%20specification(3600RPM).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498964
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK12(S)-2(D1305-E4BG1-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498988
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC190(S)-1%20(YC6A245L-D21)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453423
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS400(S)-2%20(P158LE)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253979
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wW8yyw7YWE3JNBam/MPL13S2OESR403D15GESELYG164CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2056105
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/BmDax28e8FepyKkm/MCL270S1OESR6LTAA95G3LYG314BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2641353
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK13(S)-2(V1505-BG-ES01)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498935
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445947473/MYC2250(S)-1%20(YC16VC3000-D31)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453273
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS460(S)-2%20(DP158LC)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254180
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/WbXhSNSSjGAHGRWw/MPL250S1OESR1206DE70TTAG3LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2280595
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/5DHySGkafppEfGy6/MPL250S1OESR1506AE88TAG3LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2299990
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/brGG864NFjzhTtXx/MCL40S2OESR4BT39G2LYG184HDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2070293
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376159576/MK15(S)-2(D1703-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498918
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK15(S)-2(D1703-M-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498937
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC200(S)-1(YC6A275-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453435
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS500(S)-2%20(DP158LD)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254050
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/siPfNS7e8tJQGBcx/MCL830S2OSSCKTA38G2BLYG404DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2404149
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK20(S)-2(V2203-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498947
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK20(S)-2(V2203-M-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498948
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445947473/MYC2500(S)-1%20(YC16VC3300-D31)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453272
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS550(S)-2%20(DP180LA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254047
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/JSWeibsea54bFcZj/MPL15S2OESR403A15G2LYG164DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2437042
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Xn3xC8Ps6DbeaAWd/MPL15S2OESR403F15TGLYG164DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2432515
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Xy3KNr2sywZ3xcH7/MCL275S1OESRNTA855G1ALYG314BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2215226
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/R3Tncszh64PPkEc3/MCL275S1OESRQSNTG7LYG314BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2218260
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK30(S)-2(V3300-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499037
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK30(S)-2(V3300-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 498990
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445434249/MYC250(S)-1%20(YC6MK350L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453810
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC250(S)-1(YC6MK350-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453796
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS600(S)-2%20(DP180LB)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254066
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/heWrrxccANaxXe72/MPL350S1OESR2206CE13TAG2LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2483690
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/AexRZR2SJmJZzPdr/MCL56S2OESR4BTA39G2LYG224DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2104813
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK39(S)-2(V3300-T-E2BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499028
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445947473/MYC2750(S)-1%20(YC16VC3600-D31)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453267
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667453155637/MDS660(S)-2%20(DP222LA)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 254039
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Z2tNG6d2M7EQhCYD/MCL900S2OSSCKTA38G2ALYG404EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2401719
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667376374926/MK40(S)-2(V3600-T-E3BG-CHN-1)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 499002
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC313(S)-1(YC6MK420-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453799
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/XDYdHASHYmEGWWD7/MPL20S2OESR404D22GESELYG184EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2025009
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667438625828/MC315(S)-1(MTAA11-G3)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 273253
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/4yczYyjA4nkw2xyx/MCL315S1OESRNTA855G1BLYG314DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2230250
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/NbkBNmmzGdsX5fNf/MCL315S1OSRQSNTG1LYG314DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2221147
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC315(S)-1%20(YC6MK420L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453805
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/5SRhChPQCBzE3A7h/MPL350(S)-1OE%EF%BC%8FSR(2206C-E13TAG2+LYG314D+DSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/KBGsxWNTZYBkMP5F/MCL80S2OESR4BTA39G11LYG224FCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2104992
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC350(S)-1%20(YC6MJ480L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453446
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC350(S)-1(YC6MK450-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453807
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/pnDKCaTRzMRXFTPB/MCL1000S2OSSCKTA38G4LYG404FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2391233
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC375(S)-1%20(YC6MJ500L-D21)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453439
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC375(S)-1(YC6MJ500-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 453442
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/YQrQttBGjwAezzdA/MPL28S2OESR404D22TGESELYG184FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2025348
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rwQbHiWD7PNbinhA/MCL320S1OESR6LTAA95G1LYG314DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2642667
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/f7Rt4XjpFJnfnhi6/MCL320S1OESRQSL89G30LYG314DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445695815/MYC400(S)-1%20(YC6T550L-D21)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC400(S)-1(YC6K520-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/CQfJEt4rx4CEnJ7e/MPL400S1OESR2206CE13TAG3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/6tyhp42Sc48mXrBm/MPL400S1OESR2206DE13TAG3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/6Rp5s3it8EP68Jmm/MPL400S1OESR2406JE13TAG3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC450(S)-1%20(YC6T600L-D22)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC450(S)-1(YC6K600-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/zzt5G6k638hz26JN/MCL345S1OESRNTA855G2ALYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC500(S)-1%20(YC6T660L-D20)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC500(S)-1(YC6T660-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/fAy3ce88wrQ8BxN8/MPL30S2OESR1103A33GLYG184FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667441217951/MC1150(S)-2(QSK38-G5)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC565(S)-1(YC6TD780-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ETBNp4Ptm24aNbTm/MPL450S1OESR2506CE15TAG1LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rNaAA77XPFRPY2Ex/MCL350S1OSRNTA855G4LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nF85Di3QRNNycsky/MCL350S1OESRQSNTG2LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC625(S)-1(YC6TD840-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667441217951/MC1240(S)-2(QSK38-G4)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445759937/MYC690(S)-1(YC6TD900-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/XWaKSewA5Bk4KBMG/MPL47S2OESR1103A33TG1LYG224CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nm4nBynmGd5N4eQb/MCL360S1OSRQSZ13G6LYG314ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667445862721/MYC750(S)-1(YC6TD1000-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/FWfYzY6t6JsNCpWK/MPL500S1OESR2506CE15TAG2LYG354CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/CS7Nhnp7tGCsFMD5/MPL500S1OESR2506DE15TAG2LYG354CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RSpBZACSs44bthBs/MCL1260S2OSSCKTA50G3LYG454BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/8daN3F4QzyhEkbei/MCLS1260S2OSSCKTA50G3LSA502L7DSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC90(S)-2(YC4D140-D33)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC90(S)-2(YC6B130Z-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/G4K7fpWcrKFcwJ5T/MCL375S1OESRKTA19G2LYG314ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/XAeNtnkfHP4PSwDJ/MCL375S1OESRNTAA855G7LYG314ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC100(S)-2(YC4D155-D33)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC100(S)-2(YC6B160Z-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/EsAYaNa67x8zBeKP/MPL56S2OESR1104D44TG1ESELYG224DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/pQAknsnPHmmKrc2a/MCL1500S2OSSCKTA50G9LYG454CDSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ayhMZRdHAdAZDy2P/MCLS1500S2OSCKTA50G9LSA502L8DS4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447394505/MYC110(S)-2(YC4D180-D33)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wHsXPWC6xs8ACrd6/MPL600S1OESR2806CE18TAG1ALYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/7crfFs4HCFQtEjtD/MCL390S1OESR6ZTAA13G3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC130(S)-2(YC6B210L-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC132(S)-2(YC4A205-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/26RSQhNfB6iK58aY/MPL60S2OESR1103A33TG2LYG224DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/PBRtEn3XFytCd32n/MCL400S1OESRQSNTG3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/thPYdyeASMSEaEEG/MCL400S1OESRQSZ13G7LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC160(S)-2(YC6A245-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC160(S)-2(YC6A245L-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Yswh5fWmfk6RYXyH/MPL650S1OSSR2806AE18TAG2LYG354EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/NCX7eiHmD5tkNpfk/MCL410S1OESRNTAA855G7AStandbyLYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC180(S)-2(YC6A285-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/iSSy5Pm27FDRSQe5/MCL440S1OESR6ZTAA13G2LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/GnNKejmekHAdtDpw/MCL440S1OESRQSZ13G2LY354BDS4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC190(S)-2(YC6A305-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/mWBAZnwrXihhYYjF/MPL65S2OESR1104DE44TG1ESELYG224DSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/NSiN2D35538FdMXJ/MCL450S1OESRKTA19G3LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RpiC3i5MzZFKKEfi/MCL450S1OESRQSK19G14LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/2K6zypkMFHP6SWZP/MCL450S1OESRQSNTG4XLYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/GPSM8WMmpPz5cSXX/MCL450S1OESRQSZ13G5LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC220(S)-2(YC6MK360-D30)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447458068/MYC220(S)-2(YC6MK360L-D20)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Pb5XH8wazGtD4Z7Y/MPL750S1OESC400623TAG2ASwitchableLYG404BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RRwhiYZsER4K8s3G/MCL500S1OESRQSZ13G3LYG54CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Wsf8B6hhfYnTmKt4/MCL500S1OESRKTA19G3ALYG354CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nHz5APENr4jPNDai/MCL500S1OESRKTA19G4LYG354CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/tkXw4dtQz83FAS6p/MCL500S1OESRQSK19G13LYG354CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/JArKJYGBDEdTkFJi/MCL500S1OESRQSZ13G10LYG354CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/4i5kHBRxfpNBC56Y/MCLS500S1OESRKTA19G4TALA473CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC275(S)-2(YC6MK420-D31)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC275(S)-2(YC6MK420L-D21)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/8y4pMeePTfdys8hz/MPL900S1OESC4008TAG1ALYG404DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/YfchHKd4C5WBHPww/MCL525S1OESRKTAA19G5LYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC300(S)-2(YC6MJ480L-D21)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/K58HazDZ6EaJFzfR/MPL67S2OESR1104A44TG1LYG224EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/PNe4DTY8a5a3yBPi/MCL575S1OESRKTAA19G6LYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/kkk2wjyTG33jynXH/MCL575S1OESRQSK19G12LYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC330(S)-2(YC6MJ500L-D22)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC330(S)-2(YC6MK500-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/MhwknKf4jj3GAZHR/MPL800S1OESC400623TAG3ALYG404CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/azrymckfdBG8psZ7/MCL590S1OESRKTA19G8StandbyLYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/fxKtdhWJMtGE7mG5/MCL590S1OESRQSK19G6LYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC440(S)-2(YC6T660L-D21)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/xKAFFtirTfyDJ6nK/MPL1000S1OESC4008TAG2ALYG404EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/D62Q2yJT24Wrt3Cn/MCL625S1OESRKTAA19G6AStandbyLYG354ECDSE520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/FPGP66jHHQEpChdf/MCL625S1OSRQSK19G18LYG354ECDSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC500(S)-2(YC6TD780-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wh6s8rTHZCJJy3et/MPL100S2OESR1104C44TAG2LYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rmXWHY28M48dJQWZ/MPL100S2OESR1104DE44TAG2ESELYG274BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/exfXWbsTMS4xwBcX/MCL650S1OSSRQSK19G4LYG354EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447501857/MYC550(S)-2(YC6TD840-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rynYTkHYPN5hCkix/MPL1125S1OESC400830TAG3LYG404FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nbAFcm5DDCyRkWeN/MCL725S1OSSCKT38GALYG404BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447630607/MYC600(S)-2(YC6TD940-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/QXjF8XZQZyB2kBdT/MPL135S2OESR1106A70TG1LYG274DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/YyHRcPzxWbbjZmtA/MCL750S1OSSCKTA38G2LYG404BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/HfWWkpsDsMfJwzSw/MCL750S1OSSCQSK38G8LYG404BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667447630607/MYC660(S)-2(YC6TD1020-D32)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/KFXM7rQZzrjDnb6f/MPL1250S1OESC401246TWG2ASwitchableLYG404GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RBMbAKERAhyAyrGK/MCL800S1OSSCKTA38G2BLYG404CDSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/2yZhK82HMp8teBtQ/MPL143S2OESR1106DE70TAG2ESELYG274DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/XRKZzMHsPRixrhmR/MCL92S2OESR6BT59G2LYG224GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ecYriGSecRAiP5ww/MPL1500S1OESC401246TAG2ASwitchableLYG454CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/jmjHSKFw26e62YJP/MCL110S2OESR6BT59G2LYG274CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nnywW3kCWMarCcA7/MPL150S2OESR1106A70TAG2LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/nY86PPDPptKZtX2C/MPL150S2OESR1106DE70TAG3ESELYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/f627crtfrXn58FbF/MPL150S2OESR1206FE70TTAG3LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/CFW64rxTN5hZbCkt/MPL150S2OESR1206JE70TTAG3LYG274ECDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/KWsdAaxfZrKDXBAD/MCL116S2OESR6BTA59G2LYG274CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/SKbJeJaG7dBZG8ZY/MPL1710S1OESC401246TAG3ALYG454EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/JCQjT3fbkrMz35xR/MCL125S2OESR6BTAA5G2LYG274DDS4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/YcJfNQxrPhC8C25K/MPL175S2OESR1106A70TAG3LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wsrRWspzc7Ap8GR8/MPL175S2OESR1106DE70TAG4ESELYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/5ZrNfYD7fizaGRPA/MCL140S2OESR6BTAA59G12LYG274DDSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667378456275/MP1850(S)-1(4016TAG1A)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/EM8Tn6AhfEhaK8WB/MCL165S2OESR6CTA83G2LYG274EDS4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RYwQsPFKeGZB7CNw/MPL200S2OESR1106DE70TAG5ESELYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/xDwkzF4aGShB5yET/MPL200S2OESR1206FE70TTAG4LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/FjZnaG66DmpJcJbe/MPL200S2OESR1206JE70TTAG4LYG274GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/fwnADnc7YKdSXKaa/MCL185S2OESR6CTAA83G2LYG274FDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667378456275/MP2000(S)-1(4016-61TRG2)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667378456275/MP2000(S)-1(4016TAG2A)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/7tRQbiixJGFi4byj/MCL228S2OESR6LTAA89G2LYG274HDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/HSwrQBckp3XzWPdF/MPL350S2OESR2206AE13TAG5LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/C5XF4GsDGecNwKR2/MPL350S2OESR2206CE13TAG2LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/kMBY7fJd6cw4pTeD/MPL350S2OESR2206DE13TAG2LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/xyetf5wiwbeciDFe/MCL250S2OESR6LTAA89G3LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/r2NjBAyNK3EiawD7/MCL250S2OESR6LTAA95G3LYG274JDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667378456275/MP2250(S)-1(4016-61TRG3)%20Specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/azETKMKN64hh38kn/MCL275S2OESRNTA855G1LYG314BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/bkZQahwP3iWj5TFQ/MPL400S2OESR2206AE13TAG6LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/RiAX7sMtsxsztM78/MPL400S2OESR2206DE13TAG3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wppy4E4zKcn2Wz6Z/MCL280S2OESR6LTAA95G1LYG314CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rTjsTQFyEeEcEFt5/MPL880S2OESC4008TAG2SwitchableLYG404DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/bE67QCDG2Na7bnEd/MCL300S2OESRNTA85G1BLYG314CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rQ7NTeRHsbTncWi7/MPL450S2OESR2506CE15TAG1LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/siBKmeXfTF3QBPHn/MPL450S2OESR2506DE15TAG1LYG354BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/b48WsGp4h6bSt8fj/MCL340S2OESR6ZTAA13G3LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/s4E8ffAY5xYKnbxp/MCL340S2OESRQSZ13G6LYG314DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/HsjhMDXPe6a3ParM/MPL1100S2OESC401246TWG2ASwitchableLYG404GDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/PFetkWFFAGjjP8bY/MCL375S2OESRQSZ13G2LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/XDaNb2YBrxAzhHRT/MPL500S2OESR2506CE15TAG3LYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/rns5aBQmSWA8hPJt/MPL500S2OESR2806FE18TAG1LYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/43TD2KaiBX5nFrtN/MCL380S2OESR6ZTAA13G2LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://resourcewebsite.singoo.cc/14667481758508559/en/pdf/1667381349077/MP1200(S)-2(4012-46TWG3A)%20specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/Jepx3m8XkQjkc88w/MCL390S2OESRQSZ13G7LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/7ZTN53hkeWCESNy5/MPL550S2OESR2506CE15TAG4LYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/aTH6dFSwriJcersy/MPL550S2OESR2806CE18TAG1ALYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/wfr5ykeYX4T5xQmP/MCL400S2OESRKTA19G2LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/GCaNTfwsTAN5Wyip/MCL400S2OESRQSZ13G3LYG314EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/J6i5bpwwsGF3BbTe/MPL1320S2OESC401246TAG2ASwitchableLYG454BDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/iBk7m7ZHenitYttZ/MCL420S2OESRSZ13G5LYG314EDSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/aNRPiDK8xhPtwQjP/MPL600S2OESR2806CE18TAG3LYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/CbPtNWQRsJpdx3aC/MCL500S2ESRKTA19G3ALYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ZYCxBHP66MwwJPbB/MCLS500S2OESRKTA19G4TALA473CDSE4520).pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/mAMeRDhcykpeHbBP/MPL1500S2OESC401246TAG3ALYG454CDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/ntrppicFQ7XpGT2k/MCL550S2OESRKTAA19G5LYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/BdweRNA6iPrJ8J3d/MPL660S2OESC400623TAG2ASwitchableLYG354EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/HnTXXycTZk66JWkr/MCL570S2OSRQSK19G4LYG354DCDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/SriMce6AJeJNQsmB/MCL600S2OESRKTAA19G6AStandbyLYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/D4MKnZK5xpMidNpA/MCL600S2OSSRQSK19G5LYG354DDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/1/fzAyJZYSazahxy5d/MCL680S2OSSCKT38GLYG354EDSE4520.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://shopsource.singoo.cc/917/file/xM8azYF4EenDe8fW/MPMC30MWDIESELGENSETPOWERSTATIONCASE.pdf",
+   "kind": "to-may",
+   "from": "https://www.mpmc-china.com/download-center",
+   "size": 2370369,
+   "pages": 11,
+   "producer": "Microsoft® PowerPoint® LTSC",
+   "creator": "Microsoft® PowerPoint® LTSC",
+   "fonts": 8,
+   "chars": 1191,
+   "perPage": 108,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "voltage"
+    ],
+    "producer": "Microsoft® PowerPoint® LTSC",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/7nWHxQXwkwsTmBpT/MPMC30MWDIESELGENSETPOWERSTATIONCASE.pdf",
+   "kind": "to-may",
+   "from": "https://www.mpmc-china.com/download-center",
+   "size": 2370369,
+   "pages": 11,
+   "producer": "Microsoft® PowerPoint® LTSC",
+   "creator": "Microsoft® PowerPoint® LTSC",
+   "fonts": 8,
+   "chars": 1191,
+   "perPage": 108,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "voltage"
+    ],
+    "producer": "Microsoft® PowerPoint® LTSC",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://shopsource.singoo.cc/917/file/EY4daA3rJ6XCwPQY/MPMCPOWERGENERATIONCATALOG2026V1.pdf",
+   "kind": "catalogue",
+   "from": "https://www.mpmc-china.com/download-center",
+   "size": 492715,
+   "pages": 2,
+   "producer": "Adobe PDF library 16.03",
+   "creator": "Adobe Illustrator 26.0 (Windows)",
+   "fonts": 6,
+   "chars": 951,
+   "perPage": 476,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 6,
+   "fields": [
+    "power",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.mpmc-china.com/mpmc-eu-stage-v-diesel-generators",
+   "name": "Compact range 6-80kVA",
+   "rows": 20,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "battery",
+    "standards",
+    "frequency",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "brand",
+    "made_in",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.mpmc-china.com/ms550-1-550kva-diesel-generator-set-powered-by-scania-dc16-071a-02-02",
+   "name": "Compact range 6-80kVA",
+   "rows": 17,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "battery",
+    "standards",
+    "frequency",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "made_in",
+    "noise",
+    "dimensions",
+    "tank",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.mpmc-china.com/ms555-1-555kva-diesel-generator-set-powered-by-scania-dc16-093a-02-52",
+   "name": "Compact range 6-80kVA",
+   "rows": 17,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "battery",
+    "standards",
+    "frequency",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "made_in",
+    "noise",
+    "dimensions",
+    "tank",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 569,
+  "404": 2,
+  "500": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 55,
+ "webNewExamples": [
+  "MY181",
+  "MY361",
+  "MY421",
+  "MP501",
+  "MB1251",
+  "MB1801",
+  "MB2001",
+  "MB2251",
+  "MS2501",
+  "MB2501",
+  "MB3131",
+  "MS3301"
+ ],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "genset_type": 569,
+  "voltage": 569,
+  "power": 569,
+  "battery": 569,
+  "standards": 569,
+  "frequency": 555,
+  "fuel_100": 523,
+  "fuel_75": 511,
+  "fuel_50": 510,
+  "brand": 433,
+  "made_in": 73,
+  "noise": 174,
+  "dimensions": 75,
+  "tank": 513,
+  "weight": 65,
+  "current": 19,
+  "fuel": 3,
+  "breaker": 9,
+  "phases": 422,
+  "ambient": 18,
+  "iso8528_class": 1,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 20,
+ "done": true
+}

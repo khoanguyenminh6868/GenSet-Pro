@@ -1,0 +1,406 @@
+{
+ "id": "marelli-motori",
+ "at": "2026-12-12T15:17:00.188Z",
+ "sites": [
+  "https://www.marellimotori.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.marellimotori.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 9,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/11/Marelli-Company-Profile-003.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2207541
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/10/OILGAS-BROCHURE-0710.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7593112
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/06/IE4-100524.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1700307
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMSELIND001_A-09_2018-Industrial-Motors-Selection-guide.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2372133
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/Marelli-Data-Center-Brochure-Brochire-06_2023.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 8593518
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMCATIND001_B-09_2018-Industrial-Motors-Product-catalogue.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4955628
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/MM-depl-Marine-COMBROMAR001_A-Ed.-07_2024-FINALE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1088537
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/10/COMCATMAR001_C-Ed.-10_2025-Marine-Product-Catalogue.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 9235400
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/09/predictive-diagnostics-brochure-services_compressed.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 58950
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/09/application-brochure-services_compressed.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 276145
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMCATPOW003_B-Ed.-09_2021-15102021.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1548980
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMCATIND003_A-ENG-11-2021.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2217823
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/Marelli-hydro-170924_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5604883
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMBROHYD001-Ed.-02-2021-Hydropower-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1101670
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMCATCOG001-_100624.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4696269
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/01/PP-HRM-A-002-EN-00-Code-of-Ethics.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7176526
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2026/06/CP-IMS-A-002-IT_en.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 436117
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2026/08/ISO45001.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 539179
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2026/08/ISO14001.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 537574
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2026/08/ISO9001.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 539426
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/963857127_M-MGC-I-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 750133
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/963857154_U-MEC-20-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5575079
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/963857171_L-Mark-VX-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2509442
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/963857137_M-MEC-100-Manual-1.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3727123
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/963857174_H-Mark-XX-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1915738
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/D-vo-Manual-compressed.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 5525696
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/12/9638571A0_F-D-Vo-Light.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 12698391
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/963857131_G-MGC-II-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 747395
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/9638571A2_-E-Vo-Dashboard-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 2436236
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/11/9638571A1_B-E-Vo-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 8966726
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/09/d-vo-light-digital-avr.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 178012
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2023/09/d-vo-digital-avr.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 450168
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/05/The-Power-of-10-White-Paper-HR_final.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1316039
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/05/The-Power-of-10-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 298860
+  },
+  {
+   "url": "https://www.marellimotori.com/wp-content/uploads/2026/02/ShieldX%E2%84%A2%EF%B8%8F-Product-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1594155
+  },
+  {
+   "url": "https://www.marellimotori.com/wp-content/uploads/2026/02/Langley-Power-Solutions-Brochure-2026.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3629921
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2024/12/COMCATIND003_A-ENG-11-2021.pdf",
+   "kind": "to-may",
+   "from": "https://www.marellimotori.com/downloads",
+   "size": 2217823,
+   "pages": 98,
+   "producer": "Adobe PDF Library 16.0.3",
+   "creator": "Adobe InDesign 17.0 (Windows)",
+   "fonts": 18,
+   "chars": 135608,
+   "perPage": 1384,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "voltage",
+    "phases",
+    "power_factor",
+    "frequency",
+    "standards",
+    "dimensions",
+    "brand",
+    "power",
+    "noise",
+    "ambient",
+    "overload",
+    "breaker",
+    "current",
+    "weight",
+    "freq_regulation",
+    "genset_type",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "speed",
+     "phase",
+     "eff",
+     "standards",
+     "ip",
+     "noise",
+     "insul",
+     "ambient",
+     "dims",
+     "poles",
+     "bearing"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "62d3d82e"
+   }
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/01/PP-HRM-A-002-EN-00-Code-of-Ethics.pdf",
+   "kind": "to-may",
+   "from": "https://www.marellimotori.com/downloads",
+   "size": 7176526,
+   "pages": 45,
+   "producer": "Microsoft® Word per Microsoft 365",
+   "creator": "Microsoft® Word per Microsoft 365",
+   "fonts": 9,
+   "chars": 795,
+   "perPage": 18,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word per Microsoft",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.marellimotori.com/nas/content/live/marellimotori/wp-content/uploads/2025/11/Marelli-Company-Profile-003.pdf",
+   "kind": "catalogue",
+   "from": "https://www.marellimotori.com/",
+   "size": 2207541,
+   "pages": 7,
+   "producer": "Adobe PDF Library 16.0.7",
+   "creator": "Adobe InDesign 17.3 (Macintosh)",
+   "fonts": 7,
+   "chars": 6964,
+   "perPage": 995,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "brand",
+    "power",
+    "weight",
+    "standards",
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "ip",
+     "insul",
+     "standards",
+     "emission",
+     "fuel"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "450fb4da"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 9
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
