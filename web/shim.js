@@ -599,6 +599,17 @@
     const late = new Promise((_, rej) => { timer = setTimeout(() => { ctl.abort(); rej({ message: `${what}: quá ${ms / 1000} giây`, timeout: true }); }, ms); });
     return Promise.race([work(ctl.signal), late]).finally(() => clearTimeout(timer));
   }
+  // One genset model of one supplier from the spec standard (tab "Tổ máy", api/specstd.js ?part=genset&sid=&key=):
+  // { id, hash, key, model, fields, via } or null (no such doc / model); throws { message, status? } like genbidSpecStd.
+  window.genbidSpecStdGenset = async (sid, key) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    return specStdTimed(`specstd genset ${sid}`, async (signal) => {
+      const r = await fetch(`/api/specstd?part=genset&sid=${encodeURIComponent(sid)}&key=${encodeURIComponent(key)}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+      if (!r.ok) throw { message: `specstd genset: HTTP ${r.status}`, status: r.status };
+      return r.json();
+    });
+  };
   // The shared version stamp of the spec standard (api/specstd.js ?meta=1 | head; Q1 bước 5): the stamp object, or null when
   // there is none yet; throws { message } on any failure.
   window.genbidSpecStdMeta = async (head = false) => {

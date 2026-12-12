@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script></head><body><title>GenBid Pro</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/to-may.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script></head><body><title>GenBid Pro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3511,7 +3511,7 @@ const listScroll = { sup: 0, cat: 0 };
 const mScroll = () => $("#mdl .mscroll") || $("#mdl");
 const MB_ICON = { quote: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4.5A1.5 1.5 0 0 1 5.5 3H19v16H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M4 20.5A1.5 1.5 0 0 0 5.5 22H19v-3\"/><path d=\"M9 7h6M9 11h6M9 15h3\"/></svg>", bd: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5\"/><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2\"/></svg>", sup: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18\"/><path d=\"M4 21V11l5 3v-3l5 3V5h5v16\"/><path d=\"M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1\"/></svg>", cat: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M12 4v3\"/><path d=\"M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z\"/><path d=\"M1 11v4\"/></svg>" };
 // Each screen has its own URL (Khoa, 2026-11-02): /#nha-cung-cap, /#dong-co, /#dau-phat, /#bo-dieu-khien; its logo links there.
-const SCREEN_HASH = { sup: "nha-cung-cap", engine: "dong-co", alternator: "dau-phat", controller: "bo-dieu-khien", bd: "nha-thau" };
+const SCREEN_HASH = { sup: "nha-cung-cap", engine: "dong-co", alternator: "dau-phat", controller: "bo-dieu-khien", genset: "to-may", bd: "nha-thau" };
 const screenOfUrl = () => Object.keys(SCREEN_HASH).find((k) => location.hash === "#" + SCREEN_HASH[k]);
 const setScreenUrl = (k) => { try { history.replaceState(history.state, "", k ? "#" + SCREEN_HASH[k] : location.pathname + location.search); } catch {} };
 function openScreenFromUrl() { const k = screenOfUrl(); if (k === "sup") openSuppliers(); else if (k === "bd") openBidders(); else if (k) openCatalog(k); }
@@ -3921,28 +3921,21 @@ function supModelsHtml(s) {
   const body = part("engine") + part("alternator") + part("controller") + supGensetsPart(cat, s);
   return h`<div id="supModels">${raw(body || '<div class="muted small">Chưa có: bảng thông số của nhà cung cấp này không ghi model động cơ hay đầu phát.</div>')}</div>`;
 }
-// Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf / build().gensets; việc C PR 2, Khoa 20/11/2026 "PA1 trước"):
-// chỉ hiện ở hồ sơ NCC, Gợi ý cấu hình không đọc. Mức công suất ghi như bảng "Các dòng bảng ghi model này" của Danh mục
-// (nhãn CAT_RATING, "kVA / kW" như catPow; "rated" = nguồn không ghi prime / standby). Không câu trích, không dòng nguồn (SHOW_SRC).
+// Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf / build().gensets; việc C PR 2, Khoa 20/11/2026 "PA1 trước"): Gợi ý
+// cấu hình không đọc. Mức công suất ghi như bảng "Các dòng bảng ghi model này" của Danh mục (nhãn CAT_RATING, "kVA / kW").
+// Từ tab-to-may (Khoa duyệt 12/12/2026, B): MỌI model tổ máy của NCC, cùng bảng / cột / chữ với tab Tổ máy của Danh mục
+// (GenbidToMay.listHtml, không cột NCC); bấm một dòng mở đúng chi tiết ở tab Tổ máy (nút "← NCC" quay lại). Tổ máy của bảng không
+// ghi mã động cơ (catalog.js gensetsOf; trước là mục riêng "Tổ máy (bảng không ghi mã động cơ)") nằm trong cùng bảng, có nhãn
+// "bảng không ghi mã động cơ" (chỉ để xem, Gợi ý cấu hình chưa dùng), cột Động cơ ghi hãng động cơ của bảng, cột Số dòng giữ.
 function supGensetsPart(cat, s) {
-  const ms = (cat.gensets || []).filter((e) => e.suppliers.includes(s.id));
+  gsIndex();
+  const ms = window.GenbidToMay.sortRows(gsMemo.rows.filter((r) => r.sid === s.id), "power");
   if (!ms.length) return "";
-  const range = (vs, u) => catRange(vs.length ? [Math.min(...vs), Math.max(...vs)] : null, u);
-  const power = (e) => Object.keys(CAT_RATING).map((k) => {
-    const kva = [], kw = [];
-    for (const u of e.uses) { const p = u.power?.[k]; if (p?.kVA) kva.push(p.kVA); if (p?.kW) kw.push(p.kW); }
-    const r = [range(kva, "kVA"), range(kw, "kW")].filter(Boolean).join(" / ");
-    return r ? h`<div>${CAT_RATING[k]}: <b>${r}</b></div>` : "";
-  }).join("") || '<span class="muted">bảng không ghi công suất</span>';
+  const nc = ms.filter((r) => r.noCode).length;
   const open = ms.length <= 15, lazy = open ? "" : "m" + supLazy.push("");
-  const table = h`<div class="muted small">Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng.</div><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Tổ máy</th><th>Công suất</th><th>Tần số</th><th>Hãng động cơ</th><th>Số dòng</th></tr></thead><tbody>${raw(ms.map((e) => h`<tr>
-      <td><b class="hlname">${e.model}</b></td>
-      <td data-l="Công suất" class="small">${raw(power(e))}</td>
-      <td data-l="Tần số" class="small">${e.freq.length ? e.freq.map((f) => f + " Hz").join(", ") : "—"}</td>
-      <td data-l="Hãng động cơ">${raw(catMakeHtml(e))}</td>
-      <td data-l="Số dòng" class="small">${e.uses.length}</td></tr>`).join(""))}</tbody></table></div>`;
+  const table = h`<div class="muted small">Cùng bảng với tab Tổ máy của Danh mục; bấm một model để xem đủ thông số chuẩn.${nc ? ` Dòng có nhãn "bảng không ghi mã động cơ" (${nc} model): bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ, chỉ để xem, Gợi ý cấu hình chưa dùng.` : ""}</div>${raw(window.GenbidToMay.listHtml(ms, { showSup: false, open: "link" }))}`;
   if (lazy) supLazy[lazy.slice(1) - 1] = table;
-  return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary><b>Tổ máy (bảng không ghi mã động cơ)</b> · ${ms.length} model</summary>${raw(open ? table : "")}</details>`;
+  return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary><b>Tổ máy</b> · ${ms.length} model${nc ? ` · ${nc} bảng không ghi mã động cơ` : ""}</summary>${raw(open ? table : "")}</details>`;
 }
 function supModelsLater() {
   const el = $("#supModels[data-id]");
@@ -4551,9 +4544,10 @@ function renderCatalog() {
     }
     return;
   }
-  const cat = catalog(), K = CAT_KIND[catView.kind], all = cat[K.list];
   $("#mdl a.home")?.setAttribute("href", "#" + SCREEN_HASH[catView.kind]);
   setScreenUrl(catView.kind);
+  if (catView.kind === "genset") { renderGensets(body); return; } // tab Tổ máy (web/to-may.js)
+  const cat = catalog(), K = CAT_KIND[catView.kind], all = cat[K.list];
   if (catView.open) { const e = all.find((x) => x.key === catView.open); if (e) { catMissing = null; body.innerHTML = h`<div class="mscroll">${raw(catStdNoteHtml(e.kind) + catDetailHtml(e))}</div>`; return; } catView.open = null; }
   const miss = catMissing; catMissing = null;
   if (!all.length) { body.innerHTML = h`<div class="note">Chưa có dữ liệu ${K.one}: danh mục được rút từ bảng thông số của các nhà cung cấp.</div>`; return; }
@@ -4563,7 +4557,7 @@ function renderCatalog() {
   const brandOpts = originOpts("brand"), madeOpts = originOpts("made");
   const f = catView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
   // Thông số cấu hình (Khoa, 2026-11-04): động cơ, bộ điều khiển, đầu phát là 3 tab, không chọn trong dropdown.
-  const tabs = h`<div class="seg cattabs" role="tablist">${raw(Object.entries(CAT_KIND).map(([k, x]) => h`<button type="button" role="tab" data-catkind="${k}" aria-selected="${String(k === f.kind)}">${x.tab} <span class="c">${cat[x.list].length}</span></button>`).join(""))}</div>`;
+  const tabs = catTabsHtml(cat);
   body.innerHTML = h`${raw(tabs)}${raw(filtToggle("catFilt"))}<div class="row suprow">
       <input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
       <select id="catMake">${raw(opt("", "Hãng", f.make) + makes.map(([m, n]) => opt(m, m === "—" ? `Nguồn không ghi hãng (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
@@ -4584,7 +4578,7 @@ function renderCatalog() {
   renderCatList();
   bindFilt("catFilt");
   const set = (k, v) => { catView = { ...catView, [k]: v, limit: 60 }; renderCatList(); };
-  body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60 }; renderCatalog(); }));
+  catTabsBind(body);
   $("#catSpec").onchange = (e) => set("spec", e.target.value);
   $("#catQ").oninput = (e) => set("q", e.target.value);
   $("#catMake").onchange = (e) => set("make", e.target.value);
@@ -4595,7 +4589,143 @@ function renderCatalog() {
   $("#catUnit").onchange = (e) => set("unit", e.target.value);
   $("#catSort").onchange = (e) => set("sort", e.target.value);
 }
+// Thanh tab của Danh mục: ba tab của CAT_KIND rồi tab Tổ máy (tab-to-may, Khoa 12/12/2026; số = model tổ máy của mọi NCC).
+function catTabsHtml(cat) {
+  const tab = (k, label, n) => h`<button type="button" role="tab" data-catkind="${k}" aria-selected="${String(k === catView.kind)}">${label} <span class="c">${n}</span></button>`;
+  return h`<div class="seg cattabs" role="tablist">${raw(Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join("") + tab("genset", "Tổ máy", gsIndex().length))}</div>`;
+}
+function catTabsBind(body) {
+  body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60, open: null }; renderCatalog(); }));
+}
+// ---------- Tab "Tổ máy" (tab-to-may, Khoa duyệt 12/12/2026; hàm thuần ở web/to-may.js) ----------
+// Danh sách: từ danh mục trên máy (GenbidToMay.indexOf: cùng cách đi dòng như bản chuẩn, 0 byte tải thêm). Chi tiết: bản chuẩn của
+// ĐÚNG model đang mở (window.genbidSpecStdGenset → api/specstd.js ?part=genset&sid=&key=), nhớ trong trang; dấu phiên bản đọc một lần
+// mỗi trang, kiểm RIÊNG NCC của model (doc tổ máy là của một NCC): NCC đó sửa trên web sau lần đăng bản chuẩn, mã đọc khác, dấu
+// "writing" → không hiện bản chuẩn, có dòng ghi rõ lý do (SPEC_STD_WHY). Không câu trích (SHOW_SRC); nguồn là số [n] + link trang.
+let gsView = { q: "", sup: "", make: "", freq: "", power: "", unit: "kVA", rating: "", sort: "power" };
+let gsMemo = { cat: null, rows: [], byId: new Map() };
+function gsIndex() {
+  const cat = catalog();
+  if (gsMemo.cat !== cat) { const rows = window.GenbidToMay.indexOf(cat, window.GenbidCatalog.keyOf); gsMemo = { cat, rows, byId: new Map(rows.map((r) => [r.id, r])) }; }
+  return gsMemo.rows;
+}
+const gsSupName = (sid) => supName(state.supplier?.[sid]) || sid;
+const gsStd = new Map(); // id → Promise (đang tải) | { st: "ok" | "none" | "error", … }
+let gsStamp = null;
+function gsStdOf(r) {
+  const S = window.GenbidSpecStd;
+  if (!S || !window.genbidSpecStdGenset || !specStdOn()) return { st: "off" };
+  const m = gsStd.get(r.id);
+  if (m && !(m instanceof Promise)) return m;
+  if (m) return { st: "loading" };
+  gsStd.set(r.id, (async () => {
+    let step = "stamp";
+    try {
+      gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(S.WEB_READERS) : null]);
+      const [meta, readers] = await gsStamp;
+      step = "load";
+      const doc = await window.genbidSpecStdGenset(r.sid, r.key);
+      step = "stamp";
+      const head = meta ? await window.genbidSpecStdMeta(true) : null;
+      const moved = !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state);
+      gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta, readers, moved });
+    } catch (e) {
+      if (step === "stamp") gsStamp = null;
+      gsStd.set(r.id, { st: "error", why: e && e.timeout ? "timeout" : step, status: Number.isInteger(e?.status) ? e.status : null });
+    }
+    if ($("#catBody") && catView.kind === "genset" && catView.open === r.id) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
+  })());
+  return { st: "loading" };
+}
+// Bản chuẩn của model dùng được không: dấu khớp NCC của model + mã đọc, không đang đăng. { ok } | { why: câu }.
+function gsStdCheck(x, r) {
+  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  const s = state.supplier?.[r.sid];
+  const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: s ? [{ id: s.id, u: docStamp.get(s) }] : [], readers: x.readers });
+  return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Nhà cung cấp này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
+}
+const GS_TAIL = "Thông số chuẩn của model chưa hiện được; bảng trên là số đọc từ bảng của nhà cung cấp. Tải lại trang để kiểm lại.";
+function gsStdNoteHtml(x) {
+  const t = Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000);
+  if (x.st === "loading") return h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn của model..."))}</div>`;
+  if (x.st === "off") return h`<div class="note">Bản chuẩn đang tắt trên máy này. ${GS_TAIL}</div>`;
+  if (x.st === "none") return h`<div class="note">Bản chuẩn chưa có model này (danh sách dựng từ dữ liệu nhà cung cấp mới hơn lần đăng bản chuẩn). ${GS_TAIL}</div>`;
+  if (x.st === "error") return x.why === "timeout" ? h`<div class="note">Tải bản chuẩn quá ${t} giây chưa xong. ${GS_TAIL}</div>`
+    : x.why === "stamp" ? h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn. ${GS_TAIL}</div>`
+    : h`<div class="note">Không tải được bản chuẩn từ máy chủ${x.status ? ` (máy chủ trả ${x.status})` : ""}. ${GS_TAIL}</div>`;
+  return "";
+}
+// Khoá danh mục của model động cơ / đầu phát / BĐK ghi ở doc (bấm sang tab tương ứng); null khi danh mục không có.
+let gsPartMemo = { cat: null, keys: null };
+function gsPartKey(kind, model) {
+  const cat = catalog();
+  if (gsPartMemo.cat !== cat) gsPartMemo = { cat, keys: Object.fromEntries(Object.entries(CAT_KIND).map(([k, x]) => [k, new Map(cat[x.list].map((e) => [e.key, e]))])) };
+  const k = window.GenbidCatalog.keyOf(String(model || ""));
+  return gsPartMemo.keys[kind]?.has(k) ? k : null;
+}
+const gsMakeOf = (kind, key) => (key ? gsPartMemo.keys?.[kind]?.get(key)?.make || "" : "");
+// Các dòng bảng của tổ máy (dòng nguyên văn + nguồn, như "Các dòng bảng ghi model này" của chi tiết Danh mục) và cờ dòng nghi sai
+// của dòng đó (rowFlagsOf / rowOkOf: trạng thái "cho dùng" / "bỏ hẳn"; nút duyệt vẫn ở mục "Dòng nghi sai" của hồ sơ NCC).
+function gsRowsHtml(r) {
+  const flags = rowFlagsOf(r.sid);
+  const flagOf = (u) => flags.find((f) => f.n === u.n && f.table === u.table && (f.row ?? null) === (u.row ?? null));
+  const src = (u) => { const url = catSrcUrl(r.sid, u.n); return url ? h`<a href="${safeUrl(url)}" target="_blank" rel="noopener" title="${url}">Nguồn [${u.n}]</a>` : h`Nguồn [${u.n}]`; };
+  const st = (f) => { const d = rowOkOf(r.sid, f.key); return d === "ok" ? '<span class="chip ok">Đã cho dùng</span>' : d === "drop" ? '<span class="chip bad">Đã bỏ hẳn</span>' : f.drop ? '<span class="chip bad">Bị loại khỏi gợi ý</span>' : '<span class="chip mut">Chỉ cảnh báo</span>'; };
+  return h`<h4>Các dòng bảng ghi tổ máy này (${r.uses.length})</h4><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Dòng nguyên văn</th><th>Công suất trong dòng</th><th>Nguồn</th></tr></thead><tbody>${raw(r.uses.map((u) => { const f = flagOf(u); return h`<tr>
+      <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title || ""})</span>`)}${raw(f ? h`<div class="small"><span class="chip warn">Dòng nghi sai</span> ${raw(st(f))} <a href="#" data-supopen="${r.sid}">Xem ở hồ sơ nhà cung cấp</a></div>` : "")}</td>
+      <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([k, p]) => h`<div>${CAT_RATING[k] || k}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
+      <td data-l="Nguồn" class="small">${raw(src(u))}</td></tr>`; }).join(""))}</tbody></table></div>`;
+}
+function gsDetailHtml(r) {
+  const TM = window.GenbidToMay, x = gsStdOf(r), from = catFrom && state.supplier?.[catFrom];
+  const c = x.st === "ok" ? gsStdCheck(x, r) : null;
+  const head = h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${r.rows} dòng bảng</span></div>
+    <div><h3 class="hlname" style="margin:4px 0">${r.model}</h3><div class="muted small">Tổ máy · <a href="#" data-supopen="${r.sid}">${gsSupName(r.sid)}</a></div></div></div>`;
+  const body = c?.ok ? TM.detailHtml(r, x.doc, { sid: r.sid, supName: gsSupName, country: (k) => SUP_COUNTRY[k] || k, srcUrl: catSrcUrl, link: gsPartKey, makeOf: gsMakeOf })
+    : (c ? h`<div class="note">${c.why} ${GS_TAIL}</div>` : gsStdNoteHtml(x)) + TM.listHtml([r], { showSup: false, open: "none" });
+  return head + body + gsRowsHtml(r);
+}
+function renderGensets(body) {
+  const all = gsIndex();
+  if (catView.open) { const r = gsMemo.byId.get(catView.open); if (r) { body.innerHTML = h`<div class="mscroll">${raw(gsDetailHtml(r))}</div>`; return; } catView.open = null; }
+  const f = gsView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
+  const fc = window.GenbidToMay.facetsOf(all);
+  const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
+  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="row suprow">
+      <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
+      <select id="gsSup">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
+      <select id="gsMake" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
+      <select id="gsFreq">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
+    </div>
+    <div class="row suprow">
+      <label class="muted small" for="gsPower">Tổ máy cần</label>
+      <input type="number" id="gsPower" min="0" step="any" value="${f.power}" style="width:110px" placeholder="${matchMedia("(max-width:640px)").matches ? "Tổ máy cần" : "vd. 500"}">
+      <select id="gsUnit">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
+      <select id="gsRating" title="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", CAT_RATING.prime, f.rating) + opt("standby", CAT_RATING.standby, f.rating))}</select>
+      <select id="gsSort">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
+      <span class="spacer"></span><span class="muted small" id="catCount"></span>
+    </div></div>
+    <div class="mscroll"><div id="catList"></div>
+    <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Tổ máy cần" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
+  renderGsList();
+  bindFilt("catFilt");
+  const set = (k, v) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; renderGsList(); };
+  catTabsBind(body);
+  $("#gsQ").oninput = (e) => set("q", e.target.value);
+  for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
+  $("#gsPower").oninput = (e) => set("power", e.target.value);
+}
+function renderGsList() {
+  const TM = window.GenbidToMay;
+  const list = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName);
+  if ($("#catCount")) $("#catCount").textContent = `${list.length} model`;
+  filtNote("catFilt", [gsView.q.trim(), gsView.sup, gsView.make, gsView.freq, Number(gsView.power) > 0].filter(Boolean).length, `${list.length} model`);
+  const shown = list.slice(0, catView.limit);
+  $("#catList").innerHTML = list.length ? TM.listHtml(shown, { supName: gsSupName, open: "tab" }) + (list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")
+    : h`<div class="note">Không có tổ máy nào khớp bộ lọc.${raw(Number(gsView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;
+}
 function renderCatList() {
+  if (catView.kind === "genset") { renderGsList(); return; }
   const K = CAT_KIND[catView.kind];
   let list = catalog()[K.list].filter((e) => catMatches(e));
   if (catView.sort === "power") list = list.slice().sort((a, b) => ((a.kva || a.kw || [1e9])[0] - (b.kva || b.kw || [1e9])[0]));
