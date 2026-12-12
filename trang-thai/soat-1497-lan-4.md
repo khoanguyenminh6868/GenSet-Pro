@@ -1,0 +1,6 @@
+- 2026-12-12 UTC — SOÁT LẦN 4 #1497 đầu `15b5979b36b5c2da5ccee90eaa698eca8688ce0f`: **ĐẠT** (không lỗi chặn). Chi tiết: nghiem-thu/soat-1497-lan-4.md.
+- Đã kiểm: gộp main không mất dòng nào của #1501 / #1497 (từng dòng); ngân sách cắt giữa gói (dừng không ghi dở, không tính lỗi, dấu "quá lâu" đúng, nhường Sync / Lấy tệp) chạy hành vi thật bằng bộ giả; ca IB2300279095 giữ chữ web; `historyRound` giữ config.text web (6 ca). Gộp thử main hiện tại (3bcb7a25) sạch; CI xanh; bot 287/288 (1 skip).
+- Đột biến 38: 36 đỏ, 2 sống (thân `kill` của `ocrTextStoppable` chưa có test; một đột biến tương đương hành vi).
+- NÊN SỬA: (1) `histPickConfig` chọn nguồn có chữ ĐẦU TIÊN: tệp 15 ký tự đè chữ web 5.941 ký tự; `histConfigKeep` chỉ chặn config mới rỗng; (2) thân `kill` (taskkill) không có test, giết cứng để lại `%TEMP%\genbid-ocr-*` không ai dọn; (3) test "dây" chỉ so chữ hàm, nên thêm bộ chạy hành vi vào bot/test; (4) nit: web chỉ có dấu `unreadable` thì chữ của máy bị bỏ.
+- Chỉ kiểm được trên máy thật: `taskkill /T /F` giết đúng cây `ocr-pdf.js`, OCR 102 trang dừng đúng hạn, thư mục tạm còn lại; cách kiểm an toàn ở báo cáo (PDF tự làm, không chạy Sync thật).
+- Câu chờ Khoa: không. Không sửa PR, không merge, không chạm muasamcong / Supabase. Phiên dừng.
