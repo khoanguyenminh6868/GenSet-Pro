@@ -3633,6 +3633,93 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 1b, superwatt-swt (Shandong Superwatt, swt.cn; 77 of 82 PDFs, English): pages "| 1 | Specification of genset |
+  // Model：SB2750X", "| 2 | Specification of engine | Model：20M33G2200/6", "| 3 | Specification of alternator", then the
+  // control / ATS pages. Every figure is a "label：value" (or "label: value") of one cell; the PDF runs two columns into one
+  // line, split by " | " or by a run of spaces ("Rated speed：1800r/min      Open type：    7185×2780×3300 18500"). Read: the
+  // set's prime / standby "2000kW/2500kVA", frequency, voltage, the sizes "Open type：" (open build) and "Silent type:"
+  // (enclosed; "Super silent", "40’ Container": other builds, not read), the engine and alternator label cells, fuel
+  // "100% prime power： 245L/h" (75 %, 50 %). Not read: "No. of cylinder/arrangement: 16/in-line" (not of the cylinder
+  // shape), "Bore:150mm" / "Stroke: 185mm" (two cells: no "bore × stroke" written), "Prime/standby power: 2200kW/2950.2kW"
+  // of the engine (two levels in one cell), "Rated power" of the alternator (its kVA is not the set's), the 110 % line.
+  SHEET_FORMATS.push({ supplierId: "superwatt-swt", format: "superwattSWT", parts: true, title: /^Datasheet: S[A-Z]*\d+[A-Z0-9-]*$/,
+    shape: { speed: /^(1500|1800)r\/min$/ } });
+  SHEET_PICK.superwattSWT = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const cut = (l) => l.replace(/^\|\s*/, "").split(/\s+\|\s+|\s*\|\s*$|\s{3,}/).map((c) => c.replace(/^[\s-•]+|[\s-]+$/g, "")).filter(Boolean);
+    // The page head, on one line or two ("| 1 | Specification" + "| of | genset | Model：SCM415X"): the index of the line that
+    // names the part (and the model, when written).
+    const page = (k, what) => {
+      const i = L.findIndex((l, j) => new RegExp(`^(\\| )?${k} (\\| )?Specification( of ${what}\\b|$)`).test(l) && (l.includes(`of ${what}`) || new RegExp(`^\\| of \\| ${what}\\b`).test(L[j + 1] || "")));
+      if (i >= 0 && !L[i].includes(`of ${what}`)) keep(i);
+      return i < 0 ? -1 : L[i].includes(`of ${what}`) ? i : i + 1;
+    };
+    const g = page(1, "genset"), e = page(2, "engine"), a = page(3, "alternator"), end = L.findIndex((l, i) => i > a && /^(\| )?4 (\| )?\S/.test(l));
+    if (g < 0 || e < g || a < e) return null;
+    const gm = L[g].match(/Model[：:]\s*(S[A-Z]*\d+[A-Z0-9-]*)$/), em = L[e].match(/Model[：:]\s*(\S+)$/);
+    if (!gm) return null;
+    o.genset = gm[1]; o.setLine = L[g]; keep(g); keep(e); keep(a);
+    if (em) { o.engine = em[1]; o.line = L[e]; }
+    if (end > 0) keep(end);
+    const partOf = (i) => (i > g && i < e ? "genset" : i > e && i < a ? "engine" : i > a && (end < 0 || i < end) ? "alternator" : null);
+    const got = new Map(), bad = new Set();
+    L.forEach((l, i) => {
+      const part = partOf(i);
+      if (!part) return;
+      for (const c of cut(l)) {
+        const m = c.match(/^([^：:]{2,45}?)\s*[：:]\s*(\S.*)$/);
+        if (!m) continue;
+        const k = `${part}|${m[1].trim()}`;
+        if (got.has(k) && got.get(k).value !== m[2]) bad.add(k);
+        else if (!got.has(k)) got.set(k, { value: m[2], i, label: m[1].trim() });
+      }
+    });
+    const take = (part, label, re) => {
+      const k = `${part}|${label}`, v = got.get(k);
+      if (!v) return null;
+      if (bad.has(k)) { o.notes.push(["một nhãn hai giá trị: bỏ cả hai", label, v.value]); return null; }
+      if (re && !re.test(v.value)) return null;
+      keep(v.i);
+      return v;
+    };
+    const lvl = (label) => { const v = take("genset", label, /^\d+(\.\d+)?kW\/\d+(\.\d+)?kVA$/i); return v ? { kW: +v.value.split("/")[0].replace(/kW/i, ""), kVA: +v.value.split("/")[1].replace(/kVA/i, "") } : null; };
+    const pr = lvl("Prime power"), sb = lvl("Standby power");
+    if (pr && sb) o.power = { prime: pr, standby: sb };
+    const fq = take("genset", "Frequency", /^(50|60)Hz$/);
+    if (fq) o.freq = +fq.value.replace("Hz", "");
+    const push = (key, part, label, re) => { const v = take(part, label, re); if (v) o.specs.push({ key, label, value: v.value }); return v; };
+    push("voltage", "genset", "Rated Voltage");
+    push("ambient", "genset", "Operation temp");
+    const br = take("engine", "Manufacturer");
+    if (br) o.brand = br.value;
+    for (const [key, label] of [["asp", "Aspiration"], ["cooling", "Cooling"], ["disp", "Displacement"], ["compr", "Compression Ratio"], ["speed", "Rated speed"],
+      ["gov", "Governor"], ["exhFlow", "Exhaust flow @ ESP"], ["intakeAir", "Recommended air flow @ ESP"], ["backPress", "Max. exhaust back pressure"],
+      ["backPress", "Max allowable back pressure"], ["coolant", "Coolant capacity of the engine"], ["coolant", "Coolant capacity Engine only"],
+      ["fuel", "100% prime power"], ["fuel75", "75% prime power"], ["fuel50", "50% prime power"]]) push(key, "engine", label);
+    for (const [key, label] of [["altPhase", "Phases"], ["pitch", "Winding pitch"], ["bearing", "No. of Bearing"], ["insul", "Insulation class"], ["poles", "Poles"],
+      ["ip", "Protection"], ["thd", "Waveform Distors. (THD)"], ["thf", "Telephone Interference (THF)"], ["overspeed", "Overspeed"], ["altitude", "Altitude"],
+      ["excit", "Excitation system"]]) push(key, "alternator", label);
+    const am = take("alternator", "Model"), ab = take("alternator", "Manufacturer");
+    if (am) o.alt = { model: am.value, brand: ab ? ab.value : "", specs: [] };
+    // Sizes: "Open type：" / "Silent type:" a cell alone, then the size and the weight (two cells, or one "7185×2780×3300
+    // 18500"); "| L×W×H（mm） | （Kg）" is the titles line.
+    const ti = L.findIndex((l, i) => partOf(i) === "genset" && /L×W×H（mm）/.test(l) && /（Kg）/.test(l));
+    if (ti >= 0) {
+      keep(ti);
+      for (let i = ti + 1; i < ti + 5 && i < e; i++) {
+        const c = cut(L[i]), j = c.findIndex((x) => /^(Open|Silent) type\s*[：:]$/i.test(x));
+        if (j < 0) continue;
+        const rest = c.slice(j + 1).join(" ").match(/^(\d+[×*]\d+[×*]\d+)\s+(\d+(?:\.\d+)?)$/);
+        if (!rest) continue;
+        keep(i);
+        const build = /^Open/i.test(c[j]) ? "open" : "enclosed", put = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+        put({ key: "dims", label: "L×W×H（mm）", value: rest[1], unitCell: "mm" });
+        put({ key: "weight", label: "（Kg）", value: rest[2], unitCell: "kg" });
+      }
+    }
+    o.rows = rows();
+    return o;
+  };
   // Source numbers of the crawl (suppliers/CLAUDE.md "Số nguồn"): product pages 101–999 then 10001–19999, datasheets
   // 1001–1999 then 20001–29999. The same ranges as isPageNo / isSheetNo of suppliers/crawl-specs.mjs (this file runs in
   // the browser too, so it has its own copy; crawl-so-tran.test.mjs checks both agree on every number).
@@ -3713,7 +3800,7 @@
     const scoped = (sp, part) => SPEC[sp.key] && (SPEC[sp.key].scope === "genset" || SPEC[sp.key].scope === part);
     const alt = o.alt && o.alt.model && isCode(o.alt.model) ? o.alt : null;
     if (o.alt && o.alt.model && !alt) note(null, "tờ trong danh sách SHEET_FORMATS: model đầu phát không đọc được", o.alt.model);
-    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter((sp) => scoped(sp, "engine")), ...enc };
+    const eng = { ...rec, partsSheet: true, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter((sp) => scoped(sp, "engine")), ...enc };
     if (!alt) return [eng];
     const am = [], ab = brandIn(alt.brand || "", ALT_BRANDS);
     if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
@@ -5334,7 +5421,9 @@
       // A row in both a 50 Hz and a 60 Hz table (wintpower WT-SC138) stays twice: one record per frequency.
       // Every record kept stays in the list of its row: a third record of the 60 Hz table must merge into the
       // 60 Hz record, not stay alone because the first record of the row is 50 Hz (R303: 33 repeats of nenjo-generator).
-      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}`, kept = first.get(k) || [];
+      // A record of a `parts` sheet (PDF đợt 1b) is the sheet's own: two sheets printing one set name with two engines
+      // (sanq "Model ：SQP10（S）", 403A-11G1 / 403D-11G) and one alternator are two sets, not one row seen twice.
+      const k = `${o.kind}\n${keyOf(o.model)}\n${String(o.line).trim()}${o.partsSheet ? `\n${o.supplierId}#${o.n}` : ""}`, kept = first.get(k) || [];
       const f = kept.find((x) => !(x.freq && o.freq && x.freq !== o.freq));
       if (!f) { kept.push(o); first.set(k, kept); out.push(o); continue; }
       for (const m of o.makes || []) if (!f.makes.some((x) => x.name === m.name && x.via === m.via)) f.makes.push(m);
