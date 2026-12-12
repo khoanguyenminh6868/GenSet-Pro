@@ -1,10 +1,12 @@
 # cao-lai-15-ncc-2 — lấy bản cào lại 15 NCC (Khoa 12/12/2026: không giữ trang cũ, liệt kê chỗ lệch)
-- 2026-12-12 ~18:00 UTC: XONG. 12 NCC lấy bản cào mới (giữ số n theo URL); camda cào lại `--force` trên Actions (run 48978289200, nhánh thử
-  `thu-cao/15ncc-camda`, 0 × 401/403/429) chỉ để so, PR giữ camda cũ. Mọi nhánh đã gộp origin/main daf090a0; PR nháp, không merge.
-- Đầu nhánh: #1511 e4bf4e85 · #1500 e8984094 · #1504 9c96468a · #1503 a3b0c83e · #1506 65f45861. Kiểm cục bộ mỗi PR: verify 0, test 0 fail,
-  spec-diff đạt (đảo vai 0), tab-to-may-so 0 lệch; #1503/#1504/#1506 ghi lại quality-baseline (sửa catalog.js). Top 30 đổi tập 8/334/733/709.
-- Báo cáo: `nghiem-thu/cao-lai-15-ncc-lech.md` + `.tsv` (10.475 dòng). Web đổi thật ít (ettes n105, elitech n162, powerzoo n169, koten n106);
-  koten 19 trang + camda bộ đọc mất Hz → giữ cũ; powerpack / pingchang lượt mới không có dữ liệu → giữ cũ. AOKE-H55 / ZCDL-H55 đã vào + test.
-- Chờ Khoa (đề xuất trong báo cáo): (1) nhận bản mới 8 chỗ web đổi đang giữ cũ; (2) giữ koten / camda cũ tới khi sửa bộ đọc; (3) powerpack /
-  pingchang / 31 trang không ra bảng: giữ cũ, việc riêng; (4) bỏ bản cũ acepow n112 APN-25 (số của máy khác).
-- Bị chặn: không. Nhánh thử `thu-cao/15ncc-g1..g4`, `thu-cao/15ncc-camda` cần xoá tay. Tiến trình nền: không còn (trừ CI GitHub).
+- 2026-12-12 ~21:30 UTC: XONG, DỪNG để soát. Đã áp quyết định Khoa (qua điều phối): nhận bản mới koten n106, powerzoo n169, acepow n112
+  (+ test `cao-lai-ban-moi-<ncc>`); giữ cũ koten 18 trang (+ n107 để test bo-doc-4-ncc bám n108), camda, powerpack, pingchang, 31 trang.
+- Đầu nhánh (đã gộp origin/main 58c24056; #1511 đã vào main, #1503/#1504/#1506 đổi base sang main), PR nháp, CI xanh (suppliers, server, web, spec-diff):
+  #1500 46ef67de14c007acc1f90bb013db493a9f8913c0 · #1504 00fcfc160b322430eeccf03e58a1ef84c4f2ce22 ·
+  #1503 0db9836a01bd6bb3dfbcb725e2f7c02a88b3a243 · #1506 0084a498b02af4086f4bd12ec8a8588f62289b6f · #1511 (đã merge) d56fdf7e7b078c55a513fc1f74074aa31b1c3c54.
+- Kiểm cục bộ (gộp 3684b314): verify 0; test 2.824 / 2.825 / 2.827 / 2.824 pass, 0 fail; spec-diff đạt (đảo vai 0); tab-to-may-so 0 lệch; quality đạt (#1500 chỉ cảnh báo).
+- Top 30 do-gop 1.001 lượt, bidhist 13:29:33Z, code main 3684b314: đổi tập #1500 2 · #1504 334 · #1503 733 · #1506 708; lượt đổi không có dòng NCC của PR 0 / 22 / 4 / 53.
+- Báo cáo: `nghiem-thu/cao-lai-15-ncc-lech.md` + `.tsv` (10.483 dòng).
+- CHỜ KHOA 1 câu: elitech n162 (D722 → D1105) nhận bản mới làm mục kubota-japan D722 của `V_SECOND_ENGINE` mất chỗ bám (test buoc-3-to-doc đỏ) →
+  PR giữ bản cũ n162. Chọn (A) giữ / (B) bỏ D722 khỏi mục / (C) test nhận mã của chính hãng. Đề xuất (A).
+- Bị chặn: `send_message` về điều phối bị từ chối (elevated_session_untrusted_device) → báo qua tệp này. Nhánh `thu-cao/*` GIỮ. Tiến trình nền: không còn.
