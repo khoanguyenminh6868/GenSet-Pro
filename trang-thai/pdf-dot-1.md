@@ -1,8 +1,8 @@
 # pdf-dot-1 (PDF đợt 1: pauway-tianjin → voltgent → kaihua-genset)
-- 2026-12-12T16:28Z mốc 1: đang tải + tách chữ 3.192 PDF trên Actions, nhánh thử `pdf-dot-1/tai` (run 48997320074,
-  3 máy, 2 s / yêu cầu, xpdf `-table` + poppler `-layout`, không lưu PDF). Chưa PR.
-- Đo gốc (main 3bcb7a25, 26 trường bắt buộc): pauway 500 model 2/26 trường (model, power); voltgent 669 model 2/26;
-  kaihua 428 model 6/26 (model, power 419, dimensions 409, weight 260, frequency 101, fuel 36).
-- Chặn: PDF không tải được từ container cloud (host NCC bị chặn) nên soát "mắt" dùng chữ dàn trang poppler `-layout`
-  sinh trên Actions (không commit ảnh tờ theo brief).
-- Câu chờ Khoa: chưa có.
+- 2026-12-12T18:05Z mốc 2. Chữ đã tách (Actions, nhánh thử `pdf-dot-1/tai`, xpdf 4.06 của Git for Windows): pauway 500/508
+  (8 × 404), kaihua 277/277; voltgent đang tải (2.407 tờ). Không lưu PDF / ảnh.
+- pauway: nhánh `pdf-dot-1/pauway` đầu 0fdca0f3 (chưa PR, đang đo top 30). 460 tờ nạp; soát 20 tờ bằng toạ độ chữ poppler:
+  0 sai; độ phủ 2 → 12 / 26 trường; spec-diff 0 đổi / 0 mất / 919 thêm, đảo vai 0; tab-to-may-so 0 lệch; verify 0 lỗi;
+  test suppliers 2.827 đạt / 0 lỗi; quality: ghi lại mốc (engPower thiếu speed 58,8 → 62,9 %).
+- kaihua: nhánh `pdf-dot-1/kaihua` (chưa commit), 167 tờ, soát 22 / 28 tờ mẫu xong.
+- Câu chờ Khoa: sẽ gom ở báo cáo (`基本功率` có là prime không; nạp tờ của model chưa có trên web; 3 trường không khoá đọc).
