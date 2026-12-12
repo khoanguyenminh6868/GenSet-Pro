@@ -48,11 +48,13 @@ fs.mkdirSync(out, { recursive: true });
 // Chốt kiểm giai đoạn 2 (ocr-sheets-gate.mjs): lượt trước chưa soát mắt xong (`_cho-soat.json`) hoặc đã chạm điều kiện dừng
 // (`_dung.json`) thì không đọc tờ mới. Soát xong thì xoá `_cho-soat.json` rồi push (= chạy lượt kế); `_dung.json` chỉ xoá khi
 // điều phối / Khoa cho chạy tiếp.
+// Soát lần 3 #1494 S4: xoá `*.part` sót (tiến trình bị giết giữa lúc ghi) TRƯỚC hai kiểm dưới, kẻo lượt thoát sớm để `.part` lại
+// cho bước commit đẩy lên repo.
+for (const f of fs.readdirSync(out)) if (f.endsWith(".part")) fs.rmSync(path.join(out, f));
 for (const f of ["_dung.json", "_cho-soat.json"]) if (fs.existsSync(path.join(out, f))) { console.log(`DỪNG: có ${f}: ${fs.readFileSync(path.join(out, f), "utf8").slice(0, 400)}`); process.exit(f === "_dung.json" ? 3 : 0); }
 // Soát lần 2 #1494 G1b: chốt kiểm lượt trước không chạy xong (tự ném lỗi, bị giết) thì không có hai tệp trên. Còn `<mã>.json` chưa
 // có trong `_gate-*.json` / `gate.sheets`, hoặc một `_gate-*.json` đọc lỗi → không đọc tờ mới, thoát mã 3 (bước Checkpoint sau
 // đó chốt các tờ này). Chỉ áp khi khung tờ đã có mốc `gate` (giai đoạn 2).
-for (const f of fs.readdirSync(out)) if (f.endsWith(".part")) fs.rmSync(path.join(out, f));
 if (T.gate) {
   const { todo: ungated, bad } = ungatedOf(out, T);
   if (bad.length) { console.log(`DỪNG: không đọc được ${bad.join("; ")}: không biết tờ nào đã chốt kiểm`); process.exit(3); }

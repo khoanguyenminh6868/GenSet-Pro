@@ -45,6 +45,10 @@ param(
     [string[]]$ScheduleTimes = @('10:10', '14:10', '18:10'),
     # Mốc lịch theo giờ Việt Nam (UTC+7, không đổi giờ mùa hè), kể cả khi máy chạy giờ khác (sandbox Vercel chạy UTC).
     [double]$ScheduleUtcOffset = 7,
+    # Thông tin chủ đầu tư từ muasamcong (Khoa 12/12/2026): lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI, sau Sync,
+    # ở làn trình duyệt khi không có Sync / Lấy tệp chờ (genbid-sync.js investors tự xét, khoá hai máy, 20 phút mỗi lượt; lượt sau
+    # làm tiếp). Không có mã mới sau một mốc Sync thì chờ mốc Sync kế. Ngày nào được thử: InvestorDays (@() = tắt).
+    [string[]]$InvestorDays = @('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'),
     # Gợi ý cấu hình (tab "Cấu hình gợi ý", Khoa 2026-10-28): bản sao repo GenSet-Pro (nhánh main) trên máy này.
     [string]$RepoDir = (Join-Path $Root 'GenSet-Pro'),
     [switch]$Once,
@@ -86,6 +90,10 @@ $ScheduleFile = Join-Path $Root '.genbid-bot-schedule.json'
 # Sync theo lịch lỗi hoặc chết giữa chừng: chạy lại mốc đó, tối đa 3 lượt, cách nhau 15 phút (Khoa 24/11/2026).
 $ScheduleMaxTries = 3
 $ScheduleRetryMinutes = 15
+# Lượt chủ đầu tư: { checkedSync, nextAt } do genbid-sync.js investors ghi (máy này); thử lại tối đa 10 phút một lần.
+$InvestorFile = Join-Path $Root '.genbid-investors.json'
+$InvestorEveryMinutes = 10
+$script:InvestorNext = [datetime]::MinValue
 $LogDir = Join-Path $Root 'genbid-bot-logs'
 New-Item -ItemType Directory -Force $LogDir | Out-Null
 $Utf8 = New-Object Text.UTF8Encoding $false
@@ -165,6 +173,20 @@ function Get-Pending([switch]$Running, [switch]$BeatOnly) {
 function Get-ScheduleNow {
     $n = Get-Date
     $n.AddHours($ScheduleUtcOffset - [TimeZoneInfo]::Local.GetUtcOffset($n).TotalHours)
+}
+
+# Có nên khởi động lượt chủ đầu tư không (chỉ phần rẻ; lịch đầy đủ ở investorDue của sync-pure.js): ngày trong InvestorDays, có
+# mốc Sync (web), chưa thử trong 10 phút, tệp .genbid-investors.json chưa ghi "đã xét hết sau mốc Sync này" (checkedSync) và giờ
+# thử lại (nextAt) đã tới. $vn: giờ Việt Nam (Get-ScheduleNow); $now: giờ máy.
+function Test-InvestorRound([datetime]$vn, [datetime]$now) {
+    if ($InvestorDays -notcontains $vn.DayOfWeek.ToString()) { return $false }
+    if ($now -lt $script:InvestorNext -or -not $script:WebLastSlot) { return $false }
+    $s = Read-Json $InvestorFile $null
+    if ($s) {
+        if ($s.checkedSync -and [string]$s.checkedSync -eq [string]$script:WebLastSlot) { return $false }
+        if ($s.nextAt) { try { if ($now.ToUniversalTime() -lt ([datetime]$s.nextAt).ToUniversalTime()) { return $false } } catch {} }
+    }
+    return $true
 }
 
 # Các yêu cầu đang chờ, theo chữ ký -> tài liệu sẽ gửi lại web nếu lượt worker không trả lời được.
@@ -649,6 +671,7 @@ function Invoke-Job {
             'browser' {
                 $files = @($sigs -like 'files:*')
                 $reason = if ($files.Count) { Invoke-Script 'files' @('--only', (($files | ForEach-Object { Key-Of $_ }) -join ',')) $sigs }
+                    elseif (@($sigs -like 'investors:*').Count) { Invoke-Script 'investors' @('--host', (Get-RunHost), '--last-sync', "`"$($j.lastSync)`"") $sigs }
                     elseif ($j.slot) { Invoke-Script 'sync' @('--force', '--scheduled', "`"$($j.slot)`"") $sigs }
                     else { Invoke-Script 'sync' @() $sigs }
             }
@@ -808,7 +831,7 @@ function Get-Lanes {
         $q = if ($j.pid) { Get-Process -Id $j.pid -ErrorAction SilentlyContinue }
         if ($q -and $q.StartTime.ToString('o') -eq $j.started) { $busy[$j.lane] += 1; continue }
         if ($j.notBefore -and (Get-Date) -lt [datetime]$j.notBefore) { continue }   # chờ báo lại web
-        $extra = @{}; foreach ($k in 'slot', 'reason', 'tries', 'firstAt') { if ($j.$k) { $extra[$k] = $j.$k } }
+        $extra = @{}; foreach ($k in 'slot', 'reason', 'tries', 'firstAt', 'lastSync') { if ($j.$k) { $extra[$k] = $j.$k } }
         Start-Lane $j.lane @($j.sigs) $extra $f.FullName -Resume
         $busy[$j.lane] += 1
     }
@@ -872,6 +895,7 @@ try {
                         # Tới lịch thì Sync. Mỗi mốc chạy một lần (mốc gần nhất đã qua trong ngày), nhớ qua các lần khởi động lại bot.
                         # Giờ Việt Nam (Get-ScheduleNow); máy khác / sandbox đã Sync mốc này (web) thì chỉ ghi nhớ, không Sync lại.
                         $vn = Get-ScheduleNow
+                        $syncStarted = $false
                         $today = $vn.ToString('yyyy-MM-dd')
                         $slot = $ScheduleTimes | Where-Object { $vn -ge [datetime]"$today $_" } | Sort-Object { [datetime]"$today $_" } | Select-Object -Last 1
                         $slotKey = "$today $slot"
@@ -888,7 +912,14 @@ try {
                                 [IO.File]::WriteAllText($ScheduleFile, (@{ last = $slotKey; retry = @{ slot = $slotKey; tries = $tries; at = $now.AddMinutes($ScheduleRetryMinutes).ToString('o') } } | ConvertTo-Json), $Utf8)
                                 if ($again) { Log "Sync theo lịch $slotKey chưa thành công, chạy lại (lượt $tries/$ScheduleMaxTries)." }
                                 Start-Lane 'browser' @("schedule:$slotKey") @{ slot = $slotKey }
+                                $syncStarted = $true
                             }
+                        }
+                        # Chủ đầu tư mới: chỉ khi vòng này không Sync; genbid-sync.js investors tự xét / khoá và ghi
+                        # .genbid-investors.json (đã xét hết sau mốc Sync nào, giờ thử lại) để vòng này khỏi khởi động node vô ích.
+                        if (-not $syncStarted -and (Test-InvestorRound $vn $now)) {
+                            $script:InvestorNext = $now.AddMinutes($InvestorEveryMinutes)
+                            Start-Lane 'browser' @("investors:new") @{ lastSync = [string]$script:WebLastSlot }
                         }
                     }
                 }
