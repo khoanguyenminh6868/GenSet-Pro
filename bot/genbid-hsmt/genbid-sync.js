@@ -62,7 +62,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs,
+  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
@@ -839,7 +839,7 @@ async function historyRound(page, { maxPages = 60, maxTenders = 2000 } = {}) {
       const fresh = { ...histTender(c), ...r, url: histUrl(c), at: now() };
       fresh.winningPrice = histWinningPrice(fresh.winningPrice, fresh.lots);
       // Bản trên web giữ config (Chương V) và mọi trường chỉ có ở bản cũ; tệp máy chỉ bù khi web chưa có config. Bản cũ đầy đủ hơn thì giữ.
-      const data = histRoundDoc(oldDocs.get(c.notifyNo), fresh, readJson(HISTCFG_FILE, {})[c.notifyNo], { allowEmpty: true });
+      const data = histRoundDoc(oldDocs.get(c.notifyNo), fresh, readJson(HISTCFG_FILE, {})[c.notifyNo], { allowEmpty: true, force: !!opt("full") }); // --full: đọc lại để sửa bộ đọc, ghi đè được (vẫn giữ config có chữ và trường chỉ có ở bản cũ)
       if (data) buf.push({ coll: "bidhist", id: c.notifyNo, data });
       else log(`    ${c.notifyNo}: bidhist trên web đầy đủ hơn, giữ`);
       state.read[c.notifyNo] = { step: c.stepCode, final: !!r.final, at: fresh.at };
@@ -916,7 +916,7 @@ async function histReadConfig(ctx, page, d) {
 }
 // list: gói cho sẵn (Sync: gói cũ còn thiếu chữ yêu cầu, tối đa REQ_BACKFILL_MAX) thay cho "gói chưa rõ công suất"; until: mốc giờ dừng.
 // Với list: tệp không tải được REQ_UNREADABLE_TRIES lần thì ghi dấu config.unreadable (bidhist + cache), không thử mãi.
-async function historyConfigRound(page, ctx, { max = 2000, list = null, until = Infinity } = {}) {
+async function historyConfigRound(page, ctx, { max = 2000, list = null, until = Infinity, yieldIf = null } = {}) {
   const cache = readJson(HISTCFG_FILE, {});
   // --key <TBMT>: that tender only, read again even when done (to check a reading).
   const key = typeof opt("key") === "string" && !list ? opt("key") : "";
@@ -926,25 +926,15 @@ async function historyConfigRound(page, ctx, { max = 2000, list = null, until = 
   const svc = (d) => /sửa\s*chữa|bảo\s*dưỡng|bảo\s*trì|đại\s*tu|thuê|phụ\s*tùng|vật\s*tư|tư\s*vấn/i.test(d.bidName);
   const todo = [...all.filter((d) => !svc(d)), ...all.filter(svc)].slice(0, max);
   log(`Cấu hình lịch sử: ${all.length} gói chưa rõ công suất, lượt này đọc ${todo.length}`);
-  let found = 0, done = 0;
+  let found = 0, done = 0, yielded = false;
+  const outcomes = []; // chế độ danh sách (Sync): kết quả từng gói để đếm lỗi (reqFailTally)
   for (const d of todo) {
     if (Date.now() > until) break;
+    // Chế độ danh sách chạy TRONG Sync: trước MỖI gói, có Lấy tệp / Sync đang chờ thì nhường (soát 12/12/2026 N1).
+    if (list && yieldIf && await yieldIf()) { yielded = true; log("    nhường Lấy tệp / Sync đang chờ"); break; }
     try {
       const cfg = await histReadConfig(ctx, page, d);
-      if (!cfg) {
-        log(`    ${d.notifyNo}: chưa tải được tệp`);
-        // Chế độ danh sách (Sync): lần thứ REQ_UNREADABLE_TRIES thì ghi dấu "không đọc được" (bidhist + cache), không thử mãi.
-        if (list && !opt("dry")) {
-          const fails = readJson(REQFAIL_FILE, {}); fails[d.notifyNo] = (fails[d.notifyNo] || 0) + 1; writeJson(REQFAIL_FILE, fails);
-          if (fails[d.notifyNo] >= REQ_UNREADABLE_TRIES) {
-            const mark = { kvas: [], text: "", src: "không đọc được tệp HSMT", unreadable: true, at: now() };
-            const cur = (await docs("bidhist", d.notifyNo))[0]?.data || d;
-            await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: cur.config?.text ? cur.config : mark } }]);
-            cache[d.notifyNo] = mark; writeJson(HISTCFG_FILE, cache);
-          }
-        }
-        continue;
-      }
+      if (!cfg) { log(`    ${d.notifyNo}: chưa tải được tệp`); outcomes.push({ key: d.notifyNo, kind: "null" }); continue; }
       log(`    ${d.notifyNo}: ${cfg.kvas.length ? cfg.kvas.map((p) => p.v + " " + p.u).slice(0, 5).join(", ") : "không thấy công suất"} (${cfg.src})`);
       // Post the tender again with its config (the newest copy on the web, in case a history round just rewrote it).
       const cur = (await docs("bidhist", d.notifyNo))[0]?.data || d;
@@ -954,20 +944,38 @@ async function historyConfigRound(page, ctx, { max = 2000, list = null, until = 
       if (cfg.kvas.length) found++;
       cache[d.notifyNo] = cfg;
       if (!opt("dry")) writeJson(HISTCFG_FILE, cache);
+      outcomes.push({ key: d.notifyNo, kind: "ok" });
     } catch (e) {
       if (e instanceof Captcha) throw e;
       log(`    ${d.notifyNo}: ${e.message.split("\n")[0]}`);
+      outcomes.push({ key: d.notifyNo, kind: "thrown" }); // lỗi NÉM (readNotice quá hạn, mạng, ghi web…) cũng đếm, trừ khi mọi gói của lượt đều lỗi
     }
     await page.waitForTimeout(800 + Math.random() * 1200);
   }
-  return `${done}/${todo.length} gói đã đọc HSMT, ${found} gói tìm được công suất`;
+  // Chế độ danh sách: tệp không đọc được (không tải được, hay lỗi ném) REQ_UNREADABLE_TRIES lần thì ghi dấu "không đọc được", không thử mãi.
+  // Lỗi chung của cả lượt (mọi gói đều ném lỗi, ví dụ mất mạng) không tính cho từng gói. Web lỗi khi ghi dấu: không ghi, lần sau thử lại.
+  if (list && !opt("dry") && outcomes.length) {
+    const t = reqFailTally(readJson(REQFAIL_FILE, {}), outcomes);
+    writeJson(REQFAIL_FILE, t.fails);
+    for (const k of t.mark) {
+      try {
+        const mark = { kvas: [], text: "", src: "không đọc được tệp HSMT", unreadable: true, at: now() };
+        const cur = (await docs("bidhist", k))[0]?.data || todo.find((x) => x.notifyNo === k);
+        await post([{ coll: "bidhist", id: k, data: { ...cur, config: cur.config?.text ? cur.config : mark } }]);
+        cache[k] = mark; writeJson(HISTCFG_FILE, cache);
+      } catch (e) { log(`    ${k}: không ghi được dấu "không đọc được": ${e.message.split("\n")[0]}`); }
+    }
+  }
+  return `${done}/${todo.length} gói đã đọc HSMT, ${found} gói tìm được công suất${yielded ? " (nhường Lấy tệp / Sync)" : ""}`;
 }
 // Sync: gói máy phát cũ (bidhist có trang kết quả) còn thiếu chữ yêu cầu → đọc Chương V, tối đa REQ_BACKFILL_MAX gói mỗi lần, hết thì thôi.
 async function reqBackfill(page, ctx) {
   const anaIds = new Set((await apiGet("?kind=stamps&coll=analysis")).map((x) => x.id)), reqIds = new Set((await apiGet("?kind=stamps&coll=reqtext")).map((x) => x.id));
   const list = reqFillTargets((await allDocs("bidhist")).map((x) => x.data), anaIds, readJson(HISTCFG_FILE, {}), { reqIds });
   if (!list.length) return "";
-  return "Chương V gói cũ: " + (await historyConfigRound(page, ctx, { list, until: Date.now() + 15 * 60e3 }));
+  // Ngân sách 5 phút mỗi Sync; trước mỗi gói nhường nếu có Lấy tệp / Sync đang chờ (như lượt chủ đầu tư).
+  const yieldIf = async () => { const sy = await apiGet("?kind=sync").catch(() => null), f = await pendingFiles().catch(() => []); return !!(sy?.pending || f.length); };
+  return "Chương V gói cũ: " + (await historyConfigRound(page, ctx, { list, until: Date.now() + 5 * 60e3, yieldIf }));
 }
 async function runHistoryConfig() {
   const { ctx, page } = await openBrowser();

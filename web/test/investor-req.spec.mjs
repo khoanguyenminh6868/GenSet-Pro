@@ -106,5 +106,20 @@ for (const device of ["máy tính", "điện thoại"]) {
         await expect(sec.locator("li", { hasText: "Châu Âu" })).toContainText("2 gói");
       });
     });
+
+    // Soát #1497 N4: reqtext tải lỗi thì màn nói không tải được, không hiện như thiếu chữ / chưa có Phân tích.
+    test.describe("reqtext tải lỗi", () => {
+      test.use({ patch: { colls: { analysis: ANALYSIS, bidhist: BIDHIST }, failColls: ["reqtext"] } });
+      test("ghi riêng 'Không tải được chữ yêu cầu của gói mới'; tải lại được thì màn tự đổi", async ({ page }) => {
+        await openApp(page, "#cdt/" + encodeURIComponent(INV));
+        await invAt(page, INV);
+        const sec = reqSec(page);
+        await expect(sec.locator(".invreqerr")).toContainText("Không tải được chữ yêu cầu của gói mới (3 gói đang mở)"); // 103, 106, 107
+        await expect(sec.locator(".invnoana")).toHaveCount(0);
+        await page.evaluate(() => window.__gb.recover("reqtext"));
+        await expect(sec.locator(".invreqerr")).toHaveCount(0);
+        await expect(sec.locator(".invnoana")).toContainText("3 gói đang mở chưa có Phân tích");
+      });
+    });
   });
 }

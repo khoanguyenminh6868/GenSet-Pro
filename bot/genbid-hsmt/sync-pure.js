@@ -1367,12 +1367,32 @@ function histFromFeed(t) {
 const histBidders = (d) => (d?.lots || []).reduce((n, l) => n + (l?.bidders || []).length, 0);
 // Ghi bidhist/<TBMT> từ trang kết quả Sync vừa mở: KHÔNG ghi đè bản đầy đủ hơn bằng bản thiếu (bản đã có kết quả cuối thay bản
 // chưa có; ít nhà thầu hơn thì không thay); giữ config và các trường bản cũ có mà bản mới không có. Trả doc cần ghi, hoặc null.
-function histKeepFuller(old, fresh, { allowEmpty = false } = {}) {
+// force (`history --full`: đọc lại để sửa bộ đọc): bỏ luật "đầy đủ hơn", bản mới ghi đè; vẫn giữ config có chữ và trường chỉ có ở bản cũ.
+// Config rỗng của bản mới (không có chữ) không đè config có chữ của bản cũ.
+function histKeepFuller(old, fresh, { allowEmpty = false, force = false } = {}) {
   if (!fresh || !Array.isArray(fresh.lots) || (!fresh.lots.length && !allowEmpty)) return null;
   if (!old) return fresh;
-  if (old.final && !fresh.final) return null;
-  if (!!old.final === !!fresh.final && histBidders(fresh) < histBidders(old)) return null;
-  return { ...old, ...fresh, ...(old.config && !fresh.config ? { config: old.config } : {}) };
+  if (!force) {
+    if (old.final && !fresh.final) return null;
+    if (!!old.final === !!fresh.final && histBidders(fresh) < histBidders(old)) return null;
+  }
+  const has = (c) => !!String(c?.text || "").trim();
+  const config = has(fresh.config) ? fresh.config : has(old.config) ? old.config : fresh.config || old.config;
+  return { ...old, ...fresh, ...(config ? { config } : {}) };
+}
+// Đếm lỗi đọc Chương V của gói cũ (.genbid-reqfail.json) sau một lượt Sync. outcomes: [{ key, kind: "ok" | "null" | "thrown" }]: ok = đọc được;
+// null = tệp không tải được; thrown = lỗi NÉM (readNotice quá hạn, mạng…; CAPTCHA không vào đây vì dừng cả lượt). Lỗi chung của CẢ lượt (mọi gói
+// đều ném lỗi, ví dụ mất mạng) không tính cho từng gói. fails: { key: số lần }. Trả { fails, mark: [key đủ max lần → ghi "không đọc được"] }.
+function reqFailTally(fails, outcomes, max = REQ_UNREADABLE_TRIES) {
+  const out = { ...(fails || {}) }, mark = [], list = outcomes || [];
+  const roundWide = list.length > 0 && list.every((o) => o.kind === "thrown");
+  for (const o of list) {
+    if (o.kind === "ok") { delete out[o.key]; continue; }
+    if (o.kind === "thrown" && roundWide) continue;
+    out[o.key] = (out[o.key] || 0) + 1;
+    if (out[o.key] >= max) mark.push(o.key);
+  }
+  return { fails: out, mark };
 }
 
 // ---------- Thông tin chủ đầu tư từ muasamcong (Khoa duyệt 12/12/2026; genbid-sync.js investors) ----------
@@ -1538,7 +1558,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs,
+  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,

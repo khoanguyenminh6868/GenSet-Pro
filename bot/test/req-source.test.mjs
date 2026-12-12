@@ -118,3 +118,49 @@ test("history: thiếu .genbid-history.json thì dựng danh sách đã đọc t
   assert.deepEqual(P.histReadFromDocs([]), {});
   assert.deepEqual(P.histReadFromDocs(null), {});
 });
+
+// Soát 12/12/2026 (#1497 B1): lỗi NÉM khi đọc Chương V gói cũ cũng đếm; lỗi chung cả lượt không tính cho từng gói.
+test("đếm lỗi đọc Chương V gói cũ: null và lỗi ném đều đếm; 2 lần thì ghi dấu; lỗi chung cả lượt không tính; đọc được thì xoá", () => {
+  const T = (f, o) => P.reqFailTally(f, o);
+  // Gói A ném lỗi lần 1 (có gói B đọc được: không phải lỗi chung) → 1; lần 2 → đủ 2: ghi dấu.
+  let t = T({}, [{ key: "A", kind: "thrown" }, { key: "B", kind: "ok" }]);
+  assert.deepEqual(t.fails, { A: 1 }); assert.deepEqual(t.mark, []);
+  t = T(t.fails, [{ key: "A", kind: "thrown" }, { key: "C", kind: "null" }]);
+  assert.deepEqual(t.mark, ["A"]); assert.equal(t.fails.C, 1);
+  // Tệp không tải được (null) đếm như trước: 2 lần.
+  t = T({ C: 1 }, [{ key: "C", kind: "null" }]);
+  assert.deepEqual(t.mark, ["C"]);
+  // Mọi gói của lượt đều ném lỗi (mất mạng): không tính cho gói nào.
+  t = T({ A: 1 }, [{ key: "A", kind: "thrown" }, { key: "B", kind: "thrown" }, { key: "C", kind: "thrown" }]);
+  assert.deepEqual(t, { fails: { A: 1 }, mark: [] });
+  // Đọc được thì bỏ bộ đếm của gói đó.
+  assert.deepEqual(T({ A: 1, X: 1 }, [{ key: "A", kind: "ok" }]).fails, { X: 1 });
+  assert.deepEqual(T({}, []), { fails: {}, mark: [] });
+  // Đủ 2 lần ném lỗi liên tiếp ở hai lượt KHÔNG chung cả lượt → gói đó rơi khỏi danh sách bù (reqFillTargets bỏ gói có config.unreadable).
+  const d = H("U1", { config: { text: "", unreadable: true } });
+  assert.deepEqual(P.reqFillTargets([d], new Set(), {}), []);
+});
+
+test("histKeepFuller: config rỗng của bản mới không đè config có chữ của bản cũ; --full (force) ghi đè bản 'đầy đủ hơn' nhưng giữ config và trường cũ", () => {
+  const lot = (n) => ({ lotNo: "", bidders: Array.from({ length: n }, (_, i) => ({ name: "NT giả " + i })) });
+  const old = { notifyNo: "K", final: true, lots: [lot(3)], url: "u", config: { text: "Xuất xứ G7 (BỊA)", kvas: [], src: "Chương V" }, winnerTax: ["x"] };
+  // Config rỗng / thiếu chữ của bản mới.
+  for (const cfg of [{ text: "", kvas: [] }, { text: "   ", src: "không đọc được", unreadable: true }, null, undefined]) {
+    const up = P.histKeepFuller(old, { notifyNo: "K", final: true, lots: [lot(4)], url: "u", ...(cfg !== undefined ? { config: cfg } : {}) });
+    assert.equal(up.config.text, "Xuất xứ G7 (BỊA)", JSON.stringify(cfg));
+    assert.deepEqual(up.winnerTax, ["x"]);
+  }
+  // Config có chữ của bản mới thay config cũ.
+  assert.equal(P.histKeepFuller(old, { notifyNo: "K", final: true, lots: [lot(4)], config: { text: "mới", kvas: [] } }).config.text, "mới");
+  // Không force: bản ít nhà thầu hơn bị bỏ; force: ghi đè nhưng giữ config + trường cũ.
+  const thin = { notifyNo: "K", final: true, lots: [lot(1)], url: "u2" };
+  assert.equal(P.histKeepFuller(old, thin), null);
+  const forced = P.histKeepFuller(old, thin, { force: true });
+  assert.equal(forced.lots[0].bidders.length, 1); assert.equal(forced.url, "u2");
+  assert.equal(forced.config.text, "Xuất xứ G7 (BỊA)"); assert.deepEqual(forced.winnerTax, ["x"]);
+  // force cũng cho bản chưa có kết quả cuối đè bản đã final (đọc lại để sửa bộ đọc).
+  assert.equal(P.histKeepFuller(old, { ...thin, final: false }, { force: true }).final, false);
+  // histRoundDoc truyền force.
+  assert.ok(P.histRoundDoc(old, thin, null, { force: true }));
+  assert.equal(P.histRoundDoc(old, thin, null, {}), null);
+});

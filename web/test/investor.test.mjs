@@ -322,3 +322,18 @@ test("thông tin đơn vị (investor/<mã>): mỗi mã một mục, không gộ
   assert.deepEqual(INV.infoOf({ codes: [] }, info), []);
   assert.equal(INV.addressOf({ street: "", ward: "Xã C", province: null }), "Xã C");
 });
+
+test("yêu cầu kỹ thuật: reqtext tải LỖI → gói đang mở không có chữ khác ghi 'không tải được chữ yêu cầu', không ghi chưa có Phân tích / đang tải", () => {
+  const t = (k) => ({ _key: k, notifyNo: k, bidName: "Mua sắm máy phát điện 200 kVA", investorName: "Bệnh viện A", open: true });
+  const docs = { n2: doc("n2", { config: { text: "Xuất xứ G7" }, lots: [] }) };
+  const g = INV.build([t("n1"), t("n2"), t("n3")], docs, { analyses: () => null, reqtexts: "error" }).find("Bệnh viện A");
+  const D = INV.detail(g);
+  assert.deepEqual(D.reqSrc.reqFailed.ids.sort(), ["n1", "n3"]); // n2 có chữ từ bidhist
+  assert.equal(D.reqSrc.openNoAna.n, 0);
+  assert.equal(D.reqSrc.loading.n, 0);
+  assert.equal(D.withText.n, 1);
+  // Không lỗi (reqtext tải được, rỗng): như trước, ghi chưa có Phân tích.
+  const g2 = INV.build([t("n1"), t("n2"), t("n3")], docs, { analyses: () => null, reqtexts: {} }).find("Bệnh viện A");
+  assert.equal(INV.detail(g2).reqSrc.reqFailed.n, 0);
+  assert.equal(INV.detail(g2).reqSrc.openNoAna.n, 2);
+});
