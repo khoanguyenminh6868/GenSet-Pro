@@ -1,0 +1,135 @@
+{
+ "id": "haitai-weifang",
+ "at": "2026-12-12T15:19:22.586Z",
+ "sites": [
+  "https://www.hitepower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.hitepower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 3,
+   "fetched": 247,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 34,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.hitepower.com/product-lng-cng-natural-methane-gas-generator-set.html",
+   "name": "LNG CNG Natural Methane Gas Generator Set",
+   "rows": 58,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "brand",
+    "fuel",
+    "frequency",
+    "dimensions",
+    "power",
+    "weight",
+    "made_in",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.hitepower.com/product-cummins-diesel-electric-power-generator-set.html",
+   "name": "Cummins Diesel Electric Power Generator Set",
+   "rows": 45,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "breaker",
+    "battery",
+    "made_in",
+    "tank",
+    "power",
+    "dimensions",
+    "weight",
+    "standards",
+    "frequency",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.hitepower.com/product-perkins-diesel-electric-power-generator-set.html",
+   "name": "Perkins Diesel Electric Power Generator Set",
+   "rows": 38,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "noise",
+    "breaker",
+    "battery",
+    "made_in",
+    "tank",
+    "power",
+    "dimensions",
+    "weight",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 247,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 174,
+ "webNewExamples": [
+  "HTD5GF",
+  "HTD67GF",
+  "HTD9GF",
+  "HTD10GF",
+  "HTD15GF",
+  "HTD17GF",
+  "HTD22GF",
+  "HTD28GF",
+  "HTD7GF",
+  "HTD12GF",
+  "HTD16GF",
+  "HTD24GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 34,
+  "voltage": 34,
+  "brand": 6,
+  "fuel": 3,
+  "frequency": 8,
+  "dimensions": 8,
+  "power": 28,
+  "weight": 7,
+  "made_in": 4,
+  "standards": 8,
+  "breaker": 3,
+  "battery": 5,
+  "tank": 4,
+  "noise": 4,
+  "fuel_100": 5,
+  "overload": 1,
+  "ambient": 2,
+  "current": 1,
+  "phases": 4,
+  "power_factor": 1
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

@@ -1,0 +1,163 @@
+{
+ "id": "kena-chongqing",
+ "at": "2026-12-12T15:08:43.750Z",
+ "sites": [
+  "https://www.cqkaina.com/"
+ ],
+ "models": 2,
+ "have": {
+  "model": 2,
+  "power": 2,
+  "voltage": 2,
+  "fuel": 2,
+  "tank": 2,
+  "dimensions": 2,
+  "noise": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.cqkaina.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 370,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 119,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 2,
+ "tablePages": 21,
+ "pdf": [
+  {
+   "url": "https://shopcdnalpha.grainajz.com/930/upload/down/182b6de24bcb6a7d4e313c8f6af02171d2258ae784d0577914943a1988518d11.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 168344821
+  }
+ ],
+ "probes": 40,
+ "samples": [
+  {
+   "url": "https://shopcdnalpha.grainajz.com/930/upload/down/182b6de24bcb6a7d4e313c8f6af02171d2258ae784d0577914943a1988518d11.pdf",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.cqkaina.com/product-50kva-silent-power-generator-diesel-prime-55kva-silent-diesel-generator-3phase-and-dat-large-generator-60kw-100kw-111kw271",
+   "name": "50kva Silent Power Generator diesel Prime 55kva Silent diesel Generator 3phase and Dat Large Generator 60kw 100kw 111kw",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "noise",
+    "frequency",
+    "voltage",
+    "fuel_100",
+    "dimensions",
+    "brand",
+    "fuel",
+    "made_in",
+    "battery",
+    "current",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.cqkaina.com/product-50kva-silent-power-generator-diesel-prime-55kva-silent-diesel-generator-3phase-and-dat-large-generator-60kw-100kw-111kw",
+   "name": "50kva Silent Power Generator diesel Prime 55kva Silent diesel Generator 3phase and Dat Large Generator 60kw 100kw 111kw",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "voltage",
+    "fuel_100",
+    "frequency",
+    "dimensions",
+    "brand",
+    "fuel",
+    "made_in",
+    "battery",
+    "current",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.cqkaina.com/product-300kw-silent-electrical-diesel-generators-300kva-375-kva-buy-diesel-generator-key-commercial-silence-generator-for-africa",
+   "name": "300kw Silent Electrical diesel Generators 300kva 375 Kva Buy diesel Generator Key Commercial Silence Generator for Africa",
+   "rows": 11,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "fuel_100",
+    "frequency",
+    "dimensions",
+    "brand",
+    "fuel",
+    "made_in",
+    "battery",
+    "voltage",
+    "phases",
+    "current",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 370,
+  "404": 6
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 14,
+ "webNewExamples": [
+  "KN2200",
+  "KN2400",
+  "KN2500",
+  "KN2700",
+  "KN3700",
+  "KN4000",
+  "GS1812",
+  "GS1890",
+  "KN3100",
+  "KN3500",
+  "KN4000S",
+  "KN5500"
+ ],
+ "maybeLinks": 40,
+ "productFieldPages": {
+  "power": 100,
+  "phases": 54,
+  "genset_type": 115,
+  "noise": 49,
+  "frequency": 67,
+  "voltage": 104,
+  "fuel_100": 23,
+  "dimensions": 42,
+  "brand": 22,
+  "fuel": 20,
+  "made_in": 16,
+  "battery": 11,
+  "current": 8,
+  "weight": 53,
+  "standards": 37,
+  "tank": 36,
+  "overload": 8,
+  "fuel_75": 7,
+  "power_factor": 9
+ },
+ "stopped": false,
+ "minutes": 11,
+ "done": true
+}

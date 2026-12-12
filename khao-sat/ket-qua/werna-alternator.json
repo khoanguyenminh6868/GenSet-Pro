@@ -1,0 +1,125 @@
+{
+ "id": "werna-alternator",
+ "at": "2026-12-12T15:29:58.439Z",
+ "sites": [
+  "https://www.brushlessacgenerator.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.brushlessacgenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3999,
+   "left": 1820,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 2442,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 310,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.brushlessacgenerator.com/sale-6781867-28kw-35kva-electric-generator-3000rpm-220v-alternator-three-phase.html",
+   "name": "28kw 35KVA Electric Generator 3000rpm 220v Alternator Three Phase",
+   "rows": 18,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "made_in",
+    "brand",
+    "standards",
+    "current",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.brushlessacgenerator.com/french/sale-6781867-28kw-35kva-electric-generator-3000rpm-220v-alternator-three-phase.html",
+   "name": "alternateur électrique du générateur 3000rpm 220v de 28kw 35KVA triphasé",
+   "rows": 18,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "made_in",
+    "standards",
+    "current",
+    "frequency",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.brushlessacgenerator.com/german/sale-6781867-28kw-35kva-electric-generator-3000rpm-220v-alternator-three-phase.html",
+   "name": "elektrischer Generator 28kw 35KVA Generator-3000rpm 220v dreiphasig",
+   "rows": 18,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "standards",
+    "current",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3999
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 48,
+ "webNewExamples": [
+  "WR164A",
+  "WR164B",
+  "WR164C",
+  "WR164D",
+  "WR184E",
+  "WR184F",
+  "WR184G",
+  "WR184H",
+  "WR184J",
+  "WR162D",
+  "WR162E",
+  "WR162F"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 2442,
+  "voltage": 1719,
+  "phases": 1710,
+  "made_in": 719,
+  "brand": 325,
+  "standards": 2223,
+  "current": 288,
+  "frequency": 2346,
+  "dimensions": 941,
+  "weight": 161,
+  "power_factor": 128,
+  "noise": 102,
+  "overload": 104,
+  "genset_type": 25,
+  "fuel_100": 22,
+  "ambient": 8,
+  "battery": 3,
+  "fuel": 22,
+  "tank": 57,
+  "breaker": 6
+ },
+ "stopped": false,
+ "minutes": 100,
+ "done": true
+}
