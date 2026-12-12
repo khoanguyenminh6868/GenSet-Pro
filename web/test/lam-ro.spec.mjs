@@ -26,7 +26,7 @@ test.describe("có làm rõ", () => {
       if (process.env.LAMRO_SHOT) { await box.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.LAMRO_SHOT}/lamro-${vp.width}.png` }); }
     });
   }
-  for (const width of [1280, 375]) test(`lưới: nhãn dưới hình thức đấu thầu (điện thoại: cạnh nút copy), chỉ ở gói có làm rõ (${width}px)`, async ({ page }) => {
+  for (const width of [1280, 375, 360]) test(`lưới: nhãn dưới hình thức đấu thầu (điện thoại: cạnh nút copy), chỉ ở gói có làm rõ (${width}px)`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await openApp(page);
     const row = page.locator(`#grid tr[data-key="${RICH}"]`), cell = row.locator("td.c-name"), line = cell.locator(".lrline"), side = row.locator("td.c-no .mlr");
