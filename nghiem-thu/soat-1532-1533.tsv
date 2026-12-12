@@ -1,0 +1,36 @@
+mục	PR	mã	chi tiết	kết quả
+1 tờ đổi khi chạy lại judge (198 tờ)	1533	p274	power ['8900/1125',null] → bỏ; dầu 130 L, nước 120 L, khí nạp 1.15 m3/s từ "ngoài khoảng 8900 kW" → nhận	6 phiếu OCR dầu/nước 6/6, khí nạp 6/6 "1.15" (m3/s ×3, m¥/s ×2, mé/s ×1); ảnh không có để xem
+1 tờ đổi khi chạy lại judge (198 tờ)	1533	p101	power ['220/250','220/275'] → [null,'220/275'] (0,8×250=200)	tờ tự in sai theo lời khai; bỏ, không thay 200/250 của trang
+1 tờ đổi khi chạy lại judge (198 tờ)	1533	p781	power ['105/100','116/110'] → bỏ cả hai (kW > kVA)	tờ tự in sai theo lời khai; bỏ
+1 tờ khác (195)	1533	-	0 tờ đổi keep / drop / reject / eye	khớp lời khai PR
+2 sát ngưỡng (ô giữ)	1533	p554 c2	10/12 ratio kW/(0,8kVA)=1,0417	giữ nhờ sai số làm tròn
+2 sát ngưỡng (ô giữ)	1533	p554 c1	9/11 ratio 1,0227	giữ
+2 sát ngưỡng (ô giữ)	1533	p81 c1	7/9 ratio 0,9722	giữ
+2 sát ngưỡng (ô giữ)	1533	p397 c2	52/66 ratio 0,9848	giữ
+2 sát ngưỡng (ô giữ)	1533	p259 c2	5.5/6.8 ratio 1,011	giữ
+3 ca dựng (web 900/1125 · 990/1238)	1533	A1 8900/1125	ô prime → null, eye prime, lý do kW/kVA	BẮT
+3 ca dựng	1533	A2 9000/11250 (ESP đúng)	prime → bỏ cả hai cột bởi PRP>ESP	BẮT (nhờ ESP đúng)
+3 ca dựng	1533	A3 1000/1250	PRP>ESP	BẮT (nhờ ESP đúng; nếu ESP cũng nhân cùng tỉ lệ thì lọt)
+3 ca dựng	1533	B1 890/1125 · B2 910/1125 · B3 905/1125	keep, eye prime	LỌT (lệch ≤ 2 %), vào soát vì eye
+3 ca dựng	1533	B4 800/1125	prime bỏ (lệch 11 %)	BẮT
+3 ca dựng	1533	B5 900/1135	keep, eye	LỌT (lệch 0,9 %)
+3 ca dựng	1533	B6 900/1155	prime bỏ (lệch 2,7 %)	BẮT
+3 ca dựng	1533	B7 900/125 · B8 90/1125	prime bỏ	BẮT
+3 ca dựng	1533	B9 100/125	keep, eye (đúng tỉ số, sai máy)	LỌT, vào soát vì eye
+3 ca dựng	1533	C1 đảo cột 990/1238 · 900/1125	bỏ cả hai cột; eye cả hai	BẮT
+3 ca dựng	1533	C2 990/1238 · null	keep prime 990/1238, eye prime	LỌT (không có cột kia để so), vào soát vì eye
+3 ca dựng	1533	C3 null · 900/1125	keep standby, eye standby	LỌT, vào soát vì eye
+3 ca dựng	1533	C4 900/1125 · 990/1100	standby bỏ bởi tỉ số (không phải PRP>ESP)	BẮT
+3 ca dựng	1533	C5 900/1125 · 900/1125 (web cũng vậy)	giữ cả hai (PRP = ESP hợp lệ)	đúng
+3 ca dựng	1533	D1 10/10 · 11/11 (1 pha, pf 1.0)	bỏ cả hai cột	OAN khi gặp máy 1 pha pf 1.0 (N3); Keypower 192/192 tờ 3-PH pf 0.8
+3 ca dựng	1533	D3 20.4/25.5 · 22.8/28.5	giữ	đúng
+3 ca dựng	1533	E1 900,5/1125 · E2 900kW/1125kVA · E3 900 / 1125 · E6 900-1125	E1 E2 E6 không kiểm (keep, eye); E3 kiểm được	N4
+3 ca dựng	1533	E4 1350/1687.5 · 1485/1856.3	giữ	đúng (p1144 không bị bỏ oan)
+4 chốt kiểm (gateOf)	1533	p5: tờ và trang cùng "990/1238 · 900/1125"	review chỉ có power c1; thiếu c2	N1
+5 đột biến #1533	1533	bỏ luật tỉ số	ĐỎ
+5 đột biến #1533	1533	bỏ sai số làm tròn	ĐỎ
+5 đột biến #1533	1533	nới 2 % → 20 %	ĐỎ
+5 đột biến #1533	1533	bỏ luật PRP ≤ ESP	ĐỎ
+5 đột biến #1533	1533	bỏ dòng chốt kiểm	ĐỎ
+5 đột biến #1533	1533	chốt kiểm chỉ ô eye (không-eye không vào)	ĐỎ
+5 đột biến #1533	1533	PRP ≤ ESP chỉ so kW	XANH	N2
