@@ -182,3 +182,78 @@ test("mã cá nhân đã xem (chỉ dấu băm, không lưu mã) không bị đ�
   assert.deepEqual(P.investorTargets(codes, {}, { skipped }), codes); // không có hashOf: không lọc (lượt thử --codes)
   assert.ok(!JSON.stringify(skipped).includes("0100000002")); // dấu không chứa mã
 });
+
+// Soát #1501 (12/12/2026) B1 / N1 / N3: không chuỗi nào (doc ngoài đơn vị, round, log) chứa MÃ của cá nhân / mã không có / mã lỗi.
+const SECRET = "bi-mat-gia-khong-in-ra-0123456789"; // khoá bot GIẢ
+const KEY = P.investorMarkKey(SECRET), MARK = (c) => P.investorMarkOf(KEY, c);
+const CODES = ["0100000001", "z000055565", "0100000001-002"]; // mã GIẢ (dạng MST / z… / chi nhánh)
+const leaks = (code, ...parts) => parts.some((x) => new RegExp(String(code).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").test(JSON.stringify(x ?? "")));
+
+test("dấu của mã: HMAC tách miền, khoá dẫn xuất (HKDF) chứ không dùng thẳng khoá bot; 16 hex; không lộ khoá / mã", async () => {
+  const { createHmac } = await import("node:crypto");
+  for (const c of CODES) {
+    const m = MARK(c);
+    assert.match(m, /^[0-9a-f]{16}$/);
+    assert.equal(m, MARK(c.toUpperCase()), "không phân biệt hoa thường");
+    assert.notEqual(m, createHmac("sha256", SECRET).update(c).digest("hex").slice(0, 16), "không phải HMAC thẳng bằng khoá bot trên mã trần");
+    assert.notEqual(m, createHmac("sha256", SECRET).update("investor-mark:" + c).digest("hex").slice(0, 16), "không dùng thẳng khoá bot, dù có tách miền");
+    assert.ok(!m.includes(c) && !JSON.stringify(m).includes(SECRET));
+  }
+  assert.notEqual(MARK(CODES[0]), MARK(CODES[1]));
+  assert.notEqual(MARK(CODES[0]), P.investorMarkOf(P.investorMarkKey("khoa-khac"), CODES[0]));
+  assert.deepEqual(P.investorMarksOnly({ [MARK("a1b2")]: 1, "0100000001": { at: "x" }, z000055565: 2, "xyz": 3 }), { [MARK("a1b2")]: 1 }, "khoá theo mã của bản cũ bị bỏ");
+});
+
+test("quyết định của vòng lặp: lỗi giữa chừng / cá nhân / không có / nhiều kết quả → không doc, không round, không log nào chứa mã", () => {
+  const now = "2026-12-12T10:00:00.000Z";
+  for (const code of CODES) {
+    const mark = MARK(code);
+    const timeout = new Error(`locator.click: Timeout 30000ms exceeded, hasText: /^\\s*vn${code}\\s*$/i\nlocator('h4').filter({ hasText: /^\\s*vn${code}\\s*$/i })`);
+    const steps = [
+      P.investorStep({ code, mark, now, error: timeout }),
+      P.investorStep({ code, mark, now, error: new Error(`trang của vn${code.toUpperCase()} lỗi`) }),
+      P.investorStep({ code, mark, now, result: { individual: true } }),
+      P.investorStep({ code, mark, now, result: { code, notFound: true, fetchedAt: now } }),
+      P.investorStep({ code, mark, now, error: new Error("nhiều kết quả " + code), more: true }),
+      P.investorStep({ code, mark, now, prev: { more: 2 }, error: new Error("x"), more: true }),
+    ];
+    for (const st of steps) {
+      assert.equal(st.doc, null, st.kind);
+      assert.ok(!leaks(code, st.tried, st.skip, st.log), `${st.kind}: ${JSON.stringify([st.tried, st.skip, st.log])}`);
+      assert.ok(!JSON.stringify([st.tried, st.skip]).includes(SECRET));
+      for (const k of Object.keys({ ...st.tried, ...st.skip })) assert.equal(k, mark);
+    }
+    assert.deepEqual(steps.map((s) => s.kind), ["error", "error", "personal", "missing", "more", "skip"]);
+    assert.equal(steps[0].tried[mark].why.includes("<mã>"), true);
+    assert.equal(steps[0].streak, true); assert.equal(steps[4].streak, false);
+  }
+  // Mã không có trên trang: KHÔNG doc notFound theo mã, chỉ dấu; cá nhân: chỉ dấu.
+  const miss = P.investorStep({ code: CODES[0], mark: MARK(CODES[0]), now, result: { notFound: true } });
+  assert.equal(miss.doc, null); assert.equal(miss.skip[MARK(CODES[0])].why, "không có trên trang");
+  // Đơn vị có doc: ghi investor/<mã> như trước (id = mã là doc của đơn vị, không phải cá nhân).
+  const ok = P.investorStep({ code: CODES[0], mark: MARK(CODES[0]), now, result: { code: CODES[0], fullName: "ĐƠN VỊ GIẢ" } });
+  assert.equal(ok.kind, "doc"); assert.equal(ok.doc.coll, "investor"); assert.equal(ok.doc.id, CODES[0]); assert.equal(ok.tried, null);
+});
+
+test("nhiều kết quả (MorePages): lần 1, 2 thử lại sau; lần 3 thì ngừng (ghi dấu), đếm theo dấu", () => {
+  const code = CODES[0], mark = MARK(code), now = "2026-12-12T10:00:00.000Z";
+  const s1 = P.investorStep({ code, mark, now, error: new Error("m"), more: true });
+  assert.equal(s1.tried[mark].more, 1);
+  const s2 = P.investorStep({ code, mark, now, prev: s1.tried[mark], error: new Error("m"), more: true });
+  assert.equal(s2.tried[mark].more, 2); assert.equal(s2.skip, null);
+  const s3 = P.investorStep({ code, mark, now, prev: s2.tried[mark], error: new Error("m"), more: true });
+  assert.equal(s3.kind, "skip"); assert.ok(s3.skip[mark]); assert.equal(s3.tried, null);
+  assert.equal(P.INVESTOR_MORE_MAX, 3);
+  // Sau khi ngừng: không còn là mục tiêu, kể cả sau 30 ngày.
+  const later = Date.parse(now) + 30 * 864e5;
+  assert.deepEqual(P.investorTargets([code], {}, { now: later, skipped: s3.skip, tried: {}, hashOf: MARK }), []);
+});
+
+test("investorTargets với dấu: tried / skipped khoá theo dấu; khoá theo mã của bản cũ bị bỏ qua", () => {
+  const now = Date.parse("2026-12-12T10:00:00Z"), recent = "2026-12-11T00:00:00Z";
+  const [a, b, c] = CODES;
+  assert.deepEqual(P.investorTargets(CODES, {}, { now, hashOf: MARK }), CODES);
+  assert.deepEqual(P.investorTargets(CODES, {}, { now, tried: { [MARK(a)]: { at: recent } }, hashOf: MARK }), [b, c]); // lỗi gần đây: nghỉ 7 ngày
+  assert.deepEqual(P.investorTargets(CODES, {}, { now, skipped: { [MARK(b)]: { at: recent, why: "cá nhân" } }, hashOf: MARK }), [a, c]);
+  assert.deepEqual(P.investorTargets(CODES, {}, { now, tried: { [a]: { at: recent } }, hashOf: MARK }), CODES, "khoá theo mã không còn tác dụng");
+});

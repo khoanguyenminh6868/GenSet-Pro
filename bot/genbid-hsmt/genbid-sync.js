@@ -61,7 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -2483,8 +2483,9 @@ async function runFinish() {
 const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { checkedSync, nextAt } của máy này (GenBid-Bot.ps1 đọc)
 const INVESTOR_GAP_MS = 5000;
 class SiteStop extends Error {}
-// Dấu "đã xem, là cá nhân": HMAC của mã bằng khoá bot (không lưu mã, không lộ số định danh; không đảo ngược được nếu không có khoá).
-const investorMark = (code) => require("crypto").createHmac("sha256", token()).update(String(code).toLowerCase()).digest("hex").slice(0, 16);
+// Dấu của mã (cá nhân / không có trên trang / lỗi): xem investorMarkOf ở sync-pure.js. Khoá dẫn xuất từ khoá bot, tính một lần, không in.
+let markKey = null;
+const investorMark = (code) => investorMarkOf((markKey ||= investorMarkKey(token())), code);
 class MorePages extends Error {} // mã khớp "chứa" nhiều đơn vị mà trang đầu không có đúng mã: không ghi notFound, thử lại sau
 async function investorCodes() {
   // Mã chủ đầu tư của mọi gói máy phát đã biết (bidhist + danh sách gói đang theo dõi), gói mới trước.
@@ -2546,9 +2547,10 @@ async function runInvestors() {
     if (back?.host !== host) return `Chủ đầu tư: máy ${back?.host} đang làm, nhường`;
     round = back;
     have = Object.fromEntries((await allDocs("investor")).map((d) => [d.id, d.data]));
-    targets = investorTargets(await investorCodes(), have, { tried: round.tried || {}, skipped: round.skipped || {}, hashOf: investorMark });
+    targets = investorTargets(await investorCodes(), have, { tried: investorMarksOnly(round.tried), skipped: investorMarksOnly(round.skipped), hashOf: investorMark });
   }
-  const tried = { ...(round?.tried || {}) }, skipped = { ...(round?.skipped || {}) }, rows = [], lines = [];
+  // `tried` / `skipped` chỉ khoá bằng dấu (khoá theo mã của bản cũ bị bỏ khi ghi lại).
+  const tried = investorMarksOnly(round?.tried), skipped = investorMarksOnly(round?.skipped), rows = [], lines = [];
   let stop = "", done = 0, missing = 0, personal = 0, failed = 0, streak = 0, i = 0;
   if (targets.length) {
     const { ctx, page } = await openBrowser();
@@ -2573,17 +2575,20 @@ async function runInvestors() {
         try {
           const d = await investorOne(page, seen, code);
           if (stop) break;
-          if (d.individual) { personal++; if (!sample) skipped[investorMark(code)] = now().slice(0, 10); if (dry) log("  (cá nhân, bỏ qua, không in mã)"); streak = 0; await page.waitForTimeout(INVESTOR_GAP_MS); continue; }
-          if (d.notFound) missing++; else done++;
-          if (investorKeep(have[code], d)) rows.push({ coll: "investor", id: code, data: d });
-          if (dry) log(`  ${code}: ${JSON.stringify(d)}`);
+          const st = investorStep({ code, mark: sample ? "" : investorMark(code), now: now(), result: d });
+          if (st.kind === "personal") personal++; else if (st.kind === "missing") missing++; else done++;
+          if (!sample) Object.assign(skipped, st.skip || {});
+          if (st.doc && investorKeep(have[code], st.doc.data)) rows.push(st.doc);
+          if (dry) log(st.doc ? `  ${code}: ${JSON.stringify(st.doc.data)}` : `  ${st.log}`);
           streak = 0;
         } catch (e) {
           if (e instanceof SiteStop) { stop = e.message; break; }
           if (stop) break;
-          failed++; if (!(e instanceof MorePages)) streak++; // không phải lỗi mạng / trang: không tính vào "3 mã lỗi liên tiếp"
-          tried[code] = { at: now(), why: String(e.message).split("\n")[0].slice(0, 120) };
-          log(`  ${code}: lỗi ${tried[code].why}`);
+          failed++;
+          const st = investorStep({ code, mark: investorMark(code), now: now(), prev: tried[investorMark(code)], error: e, more: e instanceof MorePages });
+          streak = st.streak ? streak + 1 : streak; // "nhiều kết quả" không phải lỗi mạng / trang: không tính vào "3 mã lỗi liên tiếp"
+          Object.assign(tried, st.tried || {}); if (st.skip) { Object.assign(skipped, st.skip); delete tried[investorMark(code)]; }
+          log(`  ${st.log}`);
           if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
         }
         if (!dry && rows.length >= 20) await post(rows.splice(0));

@@ -1386,12 +1386,49 @@ function investorTargets(codes, have, { now = Date.now(), tried = {}, skipped = 
     const id = investorId(c);
     if (!id || seen.has(id)) continue;
     seen.add(id);
-    const t = tried?.[id], at = Date.parse(t?.at || "");
+    // Có hashOf (bot thật): `tried` và `skipped` khoá bằng DẤU của mã, không bao giờ bằng mã (soát 12/12/2026). Không có (test cũ): theo mã.
+    const t = tried?.[hashOf ? hashOf(id) : id], at = Date.parse(t?.at || "");
     if (t && Number.isFinite(at) && now - at < INVESTOR_RETRY_DAYS * 864e5) continue;
     if (hashOf && skipped?.[hashOf(id)]) continue;
     if (!have?.[id]) out.push(id);
   }
   return out;
+}
+// Dấu của mã (cá nhân / không có trên trang / lỗi): KHÔNG lưu mã ở investorround và log. HMAC-SHA256 trên "investor-mark:" + mã (tách miền),
+// khoá riêng dẫn xuất (HKDF) từ khoá bot, không dùng thẳng khoá bot; 16 hex. Không in khoá / khoá bot ở đâu.
+function investorMarkKey(secret) {
+  const c = require("crypto");
+  return Buffer.from(c.hkdfSync("sha256", Buffer.from(String(secret)), Buffer.from("genbid-investor-mark"), Buffer.from("investor-mark-key-v1"), 32));
+}
+const investorMarkOf = (key, code) => require("crypto").createHmac("sha256", key).update("investor-mark:" + String(code).trim().toLowerCase()).digest("hex").slice(0, 16);
+const isInvestorMark = (k) => /^[0-9a-f]{16}$/.test(String(k));
+// Chỉ giữ các khoá là dấu: khoá theo mã (bản cũ của `tried`) bị bỏ khi ghi lại.
+const investorMarksOnly = (o) => Object.fromEntries(Object.entries(o && typeof o === "object" ? o : {}).filter(([k]) => isInvestorMark(k)));
+// Lý do lỗi một dòng, mã (và dạng "vn<mã>") thay bằng "<mã>": lỗi của trình duyệt hay ghi cả bộ chọn có mã.
+function investorFailWhy(msg, code) {
+  const esc = String(code || "").replace(/^vn/i, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const line = String(msg ?? "").split("\n")[0];
+  return (esc ? line.replace(new RegExp(`(vn)?${esc}`, "gi"), "<mã>") : line).slice(0, 120);
+}
+const INVESTOR_MORE_MAX = 3; // mã khớp nhiều chi nhánh mà không thấy ở trang đầu: sau chừng này lần thì ngừng thử
+// Quyết định của vòng lặp runInvestors cho MỘT mã (hàm thuần, kiểm bằng test): kết quả / lỗi → ghi gì, log gì. result: doc của
+// investorOne ({ individual } | { notFound } | doc đơn vị); error: lỗi ném (không phải SiteStop); more: lỗi là MorePages. mark: dấu của mã.
+// Không chuỗi nào ở skip / tried / log chứa mã; doc đơn vị (id = mã) chỉ có với đơn vị có doc. streak: có tính vào "3 mã lỗi liên tiếp".
+function investorStep({ code, mark, now, prev = null, result = null, error = null, more = false }) {
+  const at = now;
+  if (error) {
+    if (more) {
+      const n = (Number(prev?.more) || 0) + 1;
+      if (n >= INVESTOR_MORE_MAX) return { kind: "skip", doc: null, tried: null, skip: { [mark]: { at, why: `nhiều kết quả, không thấy ở trang đầu (${n} lần)` } }, streak: false, log: `dấu ${mark.slice(0, 4)}: nhiều kết quả, bỏ sau ${n} lần` };
+      return { kind: "more", doc: null, skip: null, tried: { [mark]: { at, why: "nhiều kết quả, không thấy ở trang đầu", more: n } }, streak: false, log: `dấu ${mark.slice(0, 4)}: nhiều kết quả (lần ${n}), thử lại sau` };
+    }
+    const why = investorFailWhy(error.message, code);
+    return { kind: "error", doc: null, skip: null, tried: { [mark]: { at, why, ...(prev?.more ? { more: prev.more } : {}) } }, streak: true, log: `dấu ${mark.slice(0, 4)}: lỗi ${why}` };
+  }
+  if (result?.individual) return { kind: "personal", doc: null, tried: null, skip: { [mark]: { at, why: "cá nhân" } }, streak: false, log: `dấu ${mark.slice(0, 4)}: cá nhân, không lưu` };
+  // Không thấy trên trang: không biết có phải cá nhân không → KHÔNG ghi doc theo mã, chỉ dấu (màn hiện như "chưa lấy được").
+  if (!result || result.notFound) return { kind: "missing", doc: null, tried: null, skip: { [mark]: { at, why: "không có trên trang" } }, streak: false, log: `dấu ${mark.slice(0, 4)}: không có trên trang` };
+  return { kind: "doc", doc: { coll: "investor", id: code, data: result }, tried: null, skip: null, streak: false, log: "" };
 }
 // Mã chủ đầu tư của mọi gói máy phát (bidhist: isGenset nhận cả ĐỐI TƯỢNG gói) + gói của danh sách trang (feed; gói tìm được
 // lúc Sync hiện không mang investorCode), gói mới trước. Gói không ghi mã: không lấy được (tìm theo tên trả nhiều đơn vị).
@@ -1436,7 +1473,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  INVESTOR_RETRY_DAYS, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
