@@ -141,7 +141,7 @@ const base4 = baselineOf([rec("p9"), rec("p8", { make: "CUMMINS" }), rec("p7", {
 
 test("checkpoint: review list (eye, rejected model, every coolant / open-weight cell, pending fields, random sheets, C2 cells)", () => {
   const recs = [rec("p1", { pending: { chargeA: ["35"] } }), rec("p2", { make: "CUMMINS", eye: ["prime"] }), rec("p3", { make: "PERKINS" }), rec("p4", { make: "YUCHAI" }), rec("p5", { reject: "tờ ghi model khác" })];
-  assert.deepEqual(base4.groups.oil, { "50-300": [4, 4] });
+  assert.deepEqual(base4.groups.oil, { "50-300": [4, 4, 4, 4] }); // [đọc, có in, tờ có hàng, tờ]
   const g = gateOf(recs, T, null, base4, "42"), has = (id, key, col, re) => g.review.some((c) => c.id === id && c.key === key && c.col === col && re.test(c.why));
   assert.ok(has("p2", "power", 1, /eye/));
   assert.ok(has("p5", "model", 1, /loại/));
@@ -224,7 +224,9 @@ test("G1 (soát #1494): a run that fails midway still gets its read sheets check
 test("the Keypower template carries the checkpoint baseline built from the 48 sheets", () => {
   assert.equal(T.gate.makes.length, 17);
   assert.equal(T.gate.sheets.length, 48);
-  assert.deepEqual(T.gate.groups.oil, { "50-300": [10, 11], gt300: [14, 14], le50: [9, 20] });
+  assert.deepEqual(T.gate.groups.oil, { "50-300": [10, 11, 11, 11], gt300: [14, 14, 14, 14], le50: [9, 20, 22, 22] });
+  // Soát lần 2 #1494 N1: nước làm mát ≤ 50 kW có hàng trên 19 / 22 tờ (≥ 80 %) → 3 tờ mất nhãn tính là ô có in không đọc được.
+  assert.deepEqual(T.gate.groups.coolant.le50, [4, 14, 19, 22]);
   assert.ok(T.gate.core.includes("model"));
 });
 

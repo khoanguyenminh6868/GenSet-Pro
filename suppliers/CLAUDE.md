@@ -41,9 +41,14 @@
   mốc `gate` trong khung) xoá ảnh ngoài danh sách soát và ghi `_cho-soat.json` / `_dung.json` — còn một trong hai tệp thì
   `ocr-sheets-run` không đọc tờ mới. Chốt theo MỌI `<mã>.json` chưa có trong `_gate-*.json` / `gate.sheets`, KHÔNG theo
   `_status.json` `done` (soát #1494 G1: lượt lỗi giữa chừng ném lỗi trước khi ghi status → tờ đã đọc lọt soát); runner ghi
-  status trong `finally`. Ngưỡng dừng tỉ lệ đọc: mẫu số là ô tờ CÓ in (bỏ "tờ ghi TBD / NA", hàng không có), kỳ vọng theo nhóm
-  ≤ 50 / 50–300 / > 300 kW (một mốc cho mọi cỡ máy làm dừng oan: máy nhỏ đọc dầu 45 %, máy lớn in TBD kích thước), dừng khi
-  thiếu > max(25 %, 3σ) và ≥ 15 ô có in. Đổi luật `judge` thì sinh lại mốc (`--baseline <48 mã>`).
+  status trong `finally`. Chốt kiểm tự lỗi thì không chặn được gì (soát lần 2 #1494 G1b): gate KHÔNG được ném lỗi (tệp hỏng →
+  `_dung.json` nêu tệp), runner không đọc tờ mới khi còn `<mã>.json` chưa chốt hoặc `_gate-*.json` đọc lỗi (thoát 3), JSON ghi
+  qua `.part` rồi đổi tên; workflow kéo bản mới nhất của nhánh trước khi đọc (checkout lấy SHA của lần push). Ngưỡng dừng tỉ lệ
+  đọc: mẫu số là ô tờ CÓ in (bỏ "tờ ghi TBD / NA"; hàng không có trừ khi mốc cho thấy trường có hàng trên ≥ 80 % tờ cùng nhóm — mất
+  nhãn trường ngoài `core` trước đây rời mẫu số), kỳ vọng theo nhóm ≤ 50 / 50–300 / > 300 kW (một mốc cho mọi cỡ máy làm dừng
+  oan: máy nhỏ đọc dầu 45 %, máy lớn in TBD kích thước), dừng khi thiếu > max(min(25 % ô có in, 50 % kỳ vọng), 3σ) và ≥ 15 ô có
+  in. KHÔNG dùng max(25 %, 50 % kỳ vọng, 3σ): max chỉ làm ngưỡng lớn hơn, trường đọc thấp càng khó dừng. Đổi luật `judge` thì
+  sinh lại mốc (`--baseline <48 mã>`).
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 

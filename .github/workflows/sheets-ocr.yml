@@ -43,6 +43,13 @@ jobs:
           NCC="${BRANCH#ocr/}"; NCC="${NCC%-run}"
           [[ "$NCC" =~ ^[a-z0-9-]+$ ]] && [ -f "suppliers/sheet-templates/$NCC.json" ] || { echo "không có khung tờ cho '$NCC'"; exit 1; }
           echo "NCC=$NCC" >> "$GITHUB_ENV"
+      # Soát lần 2 #1494 N2: checkout lấy `github.sha` của lần push; lượt chờ trong `concurrency` chạy sau lượt trước nên phải kéo
+      # bản mới nhất của nhánh (có `_cho-soat.json` / `_dung.json` / kết quả lượt trước) ngay trước khi đọc tờ.
+      - name: Pull latest branch
+        run: |
+          git fetch -q --depth=1 origin "$BRANCH"
+          git checkout -q -B "$BRANCH" FETCH_HEAD
+          echo "đọc tờ trên $(git rev-parse HEAD) (push: ${{ github.sha }})"
       - name: Read sheets
         run: |
           mkdir -p "$RUNNER_TEMP/keep"
