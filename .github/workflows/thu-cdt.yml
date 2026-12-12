@@ -20,9 +20,5 @@ jobs:
           node-version: 22
       - run: npm ci --omit=dev
         working-directory: bot/genbid-hsmt
-      - name: Đọc mẫu 5 mã (một mã không tồn tại)
-        env:
-          GENBID_ROOT: ${{ runner.temp }}/root
-        run: |
-          mkdir -p "$GENBID_ROOT"
-          xvfb-run -a node bot/genbid-hsmt/genbid-sync.js investors --dry --codes 0100109106,z000055565,0105470482,2601162707,0000000001
+      - name: Đo dạng dữ liệu danh sách chủ đầu tư (chỉ số đếm, không in nội dung đơn vị / cá nhân)
+        run: xvfb-run -a node .github/probe/cdt-shape.cjs
