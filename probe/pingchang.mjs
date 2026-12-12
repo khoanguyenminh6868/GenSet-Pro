@@ -13,7 +13,7 @@ for (const [i, url] of URLS.entries()) {
   for (const how of ["plain", "render"]) {
     try {
       const r = how === "plain" ? await (async () => {
-        const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36", // UA của crawl-specs.mjs "Accept-Language": "en,zh-CN;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(25000) });
+        const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36", "Accept-Language": "en,zh-CN;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(25000) });
         const buf = Buffer.from(await res.arrayBuffer());
         fs.writeFileSync(path.join(out, `${i}-plain.raw.html`), buf);
         rows.push(`${url} plain: HTTP ${res.status} ${res.headers.get("content-type")} ${buf.length} byte, url cuối ${res.url}`);
