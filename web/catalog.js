@@ -3259,11 +3259,11 @@
   // Every value is a cell of a kept line (rows): verify.mjs finds each line in the stored sheet. `notes` gets [reason, key, value]
   // of what is left out (partsRecords writes them as notes of the table).
   // The lines a reader keeps, in the sheet's order (sheetRecords reads the sheet again from these rows only: every line a reader
-  // looks at to place a figure, section headings included, must be kept; a line written twice is kept once, where first seen).
+  // looks at to place a figure, section headings included, must be kept). A line written twice is kept twice: kaihua's "| Fuel |
+  // consumption" stands between the load lines, kept once the 75 % and 50 % lines ran together.
   function sheetKeeper(L) {
     const at = new Set();
-    return { keep: (i) => { if (i >= 0 && i < L.length) at.add(i); return i; },
-      rows: () => { const seen = new Set(); return [...at].sort((a, b) => a - b).map((i) => L[i]).filter((l) => !seen.has(l) && seen.add(l)); } };
+    return { keep: (i) => { if (i >= 0 && i < L.length) at.add(i); return i; }, rows: () => [...at].sort((a, b) => a - b).map((i) => L[i]) };
   }
   function sheetLabels(L, defs, sections, keep, notes) {
     const partAt = [];
