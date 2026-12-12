@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-09T09:22:44.158Z
+  modified: 2026-12-12T09:13:31.378Z
 ---
 
 Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
@@ -39,6 +39,9 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Phiên con bị chặn force-push sau rebase sẽ đẩy nhánh mới: so nội dung rồi xoá nhánh thừa.
 
 ## Sổ, bot, kiểm tra trước khi báo Khoa
+- Phiên con kết luận "bị chặn" / "không làm được" → xem log và việc khác cùng giờ trước khi báo Khoa (12/12 báo sai "Keypower chặn GitHub Actions": cùng giờ OCR vẫn tải được, chạy lại đọc 5.000 trang). Trước khi xin Khoa tạo môi trường cloud mới: thử GitHub Actions.
+- Máy Khoa KHÔNG có Python (script `python` hỏng im); `sed` dùng `#` làm dấu ngăn hỏng khi nội dung có `#1478`. Sửa sổ / bộ nhớ bằng Edit hoặc script node.
+- Main đổi sau khi tạo worktree Backup → Backup kéo tệp cũ vào PR (12/12 #1479): `git merge origin/main`, xem `git diff --stat origin/main` chỉ còn tệp của mình rồi mới merge.
 - Phiên con nói "đang để trống" / "chưa có" → MỞ CODE / DỮ LIỆU kiểm trước khi trình Khoa; việc "đã thấy, chưa làm" chép từ sổ cũ → grep main xem còn lỗi không rồi mới giao (21/11 từng báo sai Khoa 3 lần).
 - `Sync-DieuPhoi.ps1` "bỏ lượt" lặp lại = lượt cũ treo giữ mutex `Global\GenBidDieuPhoi` (lượt tác vụ `-Quiet` treo 15–30 phút, không có git con): Khoa 08/12 CHO điều phối tự `Stop-Process` lượt `-Quiet` treo; kiểm không có `.git/*.lock` / merge dở.
 - Phiên con cloud thường KHÔNG nhắn được về phiên điều phối (cần Khoa duyệt thẻ thiết bị tin cậy): đọc kết quả qua `trang-thai/<việc>.md` + `nghiem-thu/` trên nhánh dieu-phoi mỗi lần dò; không bắt Khoa duyệt thẻ (Khoa 09/12 "bỏ qua" việc cấp quyền báo về). Phiên chạy trên máy (bridge, bỏ environment_id) thì nhắn về được.
