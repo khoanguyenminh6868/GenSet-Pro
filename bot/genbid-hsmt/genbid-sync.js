@@ -5,6 +5,8 @@
 //   node genbid-sync.js sync [--force] [--scheduled "<yyyy-MM-dd HH:mm>"]   Sync (muasamcong search, notices, files of new
 //                                                      tenders, bidders); --scheduled also posts synclog/current
 //   node genbid-sync.js files [--only K1,K2]           pending "Lấy tệp" requests
+//   node genbid-sync.js lamro --only K1,K2 [--dry] [--profile x]   read tab Làm rõ HSMT of these open tenders (Sync and
+//                                                      "Lấy tệp" do it by themselves)
 //   node genbid-sync.js history [--max N] [--pages N] [--full] [--profile hist]   every "máy phát điện" tender with its
 //                                                      bidders and prices into bidhist/<TBMT> (by hand only, not part of Sync)
 //   node genbid-sync.js history-config [--max N] [--profile x]   read the HSMT of past tenders that name no power (config)
@@ -477,6 +479,7 @@ const OUR_TAX = require("./bcdg-reason.js").OUR_TAX;
 const BCDG_DIR = process.env.GENBID_BCDG_DIR || path.join(process.env.USERPROFILE || HOME, "Downloads", "GenBid-BCDG");
 const BCDG_OCR_PAGES = 60, BCDG_BUDGET_MS = 10 * 60e3;
 const { bcdgStep: bcdgRun, failDoc } = require("./bcdg-step.js");
+const { lamroOf, lamroStep } = require("./lamro-step.js");
 const isMine = (b) => (b?.list || []).some((x) => String(x.taxCode || "").replace(/\D/g, "") === OUR_TAX);
 const plainName = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").replace(/[^A-Za-z0-9._-]+/g, "_").slice(-80) || "file";
 // manifest.csv of GenBid-HSMT.ps1: "NotifyNo","FileId","File","Bytes","MD5"
@@ -525,20 +528,21 @@ function bcdgText(file, timeoutMs, cacheDir) {
 const pdfComplete = (f) => { if (!/\.pdf$/i.test(f)) return true; try { const b = fs.readFileSync(f); return b.subarray(Math.max(0, b.length - 2048)).includes("%%EOF"); } catch { return false; } };
 // Download the given report files (the VNeGP Agent through GenBid-HSMT.ps1), again up to twice when one is cut short, while
 // the deadline allows. Returns the complete ones as [{id, file, bytes, md5}].
-function bcdgDownload(key, todo, deadline) {
+// `base`: the folder it works in (also used by Làm rõ HSMT).
+function bcdgDownload(key, todo, deadline, base = BCDG_DIR) {
 
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
-  const dir = path.join(BCDG_DIR, key), list = path.join(BCDG_DIR, `files-${key}.txt`);
-  fs.mkdirSync(BCDG_DIR, { recursive: true });
+  const dir = path.join(base, key), list = path.join(base, `files-${key}.txt`);
+  fs.mkdirSync(base, { recursive: true });
   fs.rmSync(dir, { recursive: true, force: true });
   let got = [];
   try {
     for (let attempt = 0; attempt < 3; attempt++) {
       const bad = todo.filter((x) => !got.some((m) => m.id === x.id.toLowerCase()));
       if (!bad.length || deadline - Date.now() < 60e3) break;
-      if (attempt) log(`    tải lại ${bad.length} tệp BCĐG bị cắt ngắn hoặc chưa tải được`);
+      if (attempt) log(`    tải lại ${bad.length} tệp bị cắt ngắn hoặc chưa tải được`);
       fs.writeFileSync(list, [`# ${key}`, ...bad.map((x) => `${x.id},${x.name}`)].join("\r\n"), "utf8");
-      ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", BCDG_DIR], Math.max(1, Math.min(10, Math.floor((deadline - Date.now()) / 60e3))));
+      ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", base], Math.max(1, Math.min(10, Math.floor((deadline - Date.now()) / 60e3))));
       const byId = new Map(got.map((m) => [m.id, m]));
       for (const m of readManifest(dir)) if (fs.existsSync(m.file) && pdfComplete(m.file)) byId.set(m.id, m);
       got = [...byId.values()];
@@ -574,6 +578,91 @@ async function bcdgMarkFail(key, why) {
   if (opt("dry") || opt("local")) return;
   try { const p = await doc("bcdg", key).catch(() => null); await post([{ coll: "bcdg", id: key, data: failDoc(key, why, p, now()).doc }]); } catch {}
 }
+// ---------- Làm rõ HSMT (Khoa 12/12/2026: in tab Tổng quan, with its files) ----------
+// The tender page only loads it when the tab is clicked (its own request, with its own reCAPTCHA v3 token). lamro-step.js turns
+// the answer into lamro/<TBMT>; the files are public like the HSMT, so they go to the same GitHub Release hsmt-<TBMT>, as
+// lamro-<id>.<ext> (Publish-GenBidHsmt.ps1 leaves those names alone when it drops the files of an older round).
+const LAMRO_DIR = path.join(ROOT, "genbid-work", "lamro"), LAMRO_BUDGET_MS = 10 * 60e3;
+const GH_REPO = "khoanguyenminh6868/GenSet-Pro";
+function ghRun(ghArgs) {
+  const r = cp.spawnSync("gh", [...ghArgs, "--repo", GH_REPO], { encoding: "utf8", maxBuffer: 16 << 20, timeout: 10 * 60e3 });
+  if (r.status !== 0) throw new Error(`gh ${ghArgs.slice(0, 2).join(" ")}: ${String(r.stderr || r.error?.message || "lỗi không rõ").trim().split("\n")[0].slice(0, 160)}`);
+  return r.stdout || "";
+}
+function lamroUpload(key, files) {
+  const tag = `hsmt-${key}`, stage = path.join(LAMRO_DIR, `up-${key}`);
+  fs.rmSync(stage, { recursive: true, force: true });
+  fs.mkdirSync(stage, { recursive: true });
+  try {
+    const up = files.map((f) => {
+      const asset = `lamro-${f.id}${path.extname(f.name).toLowerCase().replace(/[^a-z0-9.]/g, "")}`;
+      fs.copyFileSync(f.file, path.join(stage, asset));
+      return { ...f, asset, arg: `${path.join(stage, asset)}#${f.name.replace(/#/g, " ")}` };
+    });
+    let have = true;
+    try { ghRun(["release", "view", tag, "--json", "tagName"]); } catch (e) { if (!/not found/i.test(e.message)) throw e; have = false; }
+    if (have) ghRun(["release", "upload", tag, "--clobber", ...up.map((u) => u.arg)]);
+    else ghRun(["release", "create", tag, "--target", "hsmt-inbox", "--title", `HSMT ${key}`, "--notes", "Tệp HSMT tải từ muasamcong (VNeGP Agent).", ...up.map((u) => u.arg)]);
+    const assets = JSON.parse(ghRun(["release", "view", tag, "--json", "assets"])).assets || [], out = new Map();
+    for (const u of up) { const a = assets.find((x) => x.name === u.asset); if (a) out.set(u.id, `/_gh/${String(a.apiUrl).split("/").pop()}`); }
+    return out;
+  } finally { fs.rmSync(stage, { recursive: true, force: true }); }
+}
+// The page must be open at the tender (null when it is not). Returns a line for the summary, "" when there is nothing new. Only
+// a Captcha is thrown.
+async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_BUDGET_MS) {
+  // Before the try: its finally deletes the folder named by the key.
+  if (!/^IB\d{6,}$/.test(key) || new URL(page.url()).searchParams.get("notifyNo") !== key) return null;
+  try {
+    const tab = page.locator('a[href="#clear-HSMT"]').first();
+    await tab.waitFor({ timeout: 20000 }).catch(() => {});
+    if (!(await tab.count())) { if (await challenged(page)) throw new Captcha("muasamcong yêu cầu xác minh"); return ""; } // chào giá trực tuyến rút gọn: no such tab
+    const resp = page.waitForResponse((r) => r.url().includes("/services/lcnt_tbmt_yclr"), { timeout: 30000 });
+    resp.catch(() => {});
+    await tab.click();
+    const r = await resp.catch(() => null);
+    if (!r || !r.ok()) { if (await challenged(page)) throw new Captcha("muasamcong yêu cầu xác minh"); throw new Error(r ? `muasamcong trả HTTP ${r.status()}` : "muasamcong không trả dữ liệu"); }
+    const data = await r.json().catch(() => null);
+    if (opt("dry")) { const d = lamroOf(data); return `${key}: [dry] ${d.items.length} yêu cầu làm rõ, ${d.files.length} tệp`; }
+    // Read before the files are fetched: without the stored copy every file would be uploaded again.
+    const prev = (await doc("lamro", key)) || null;
+    const s = await lamroStep({ key, data, prev, deps: { now, download: (todo) => bcdgDownload(key, todo, deadline, LAMRO_DIR), upload: (files) => lamroUpload(key, files) } });
+    if (s.doc) await post([{ coll: "lamro", id: key, data: s.doc }], { retry: 2 });
+    return s.line;
+  } catch (e) {
+    if (e instanceof Captcha) throw e;
+    return `${key}: lỗi (${String(e.message).split("\n")[0].slice(0, 160)})`;
+  } finally { fs.rmSync(path.join(LAMRO_DIR, key), { recursive: true, force: true }); }
+}
+// After "Lấy tệp" the page is still at the tender: a clarification that cannot be read never fails the files already published.
+const lamroAfterFiles = (page, key) => (opt("dry") ? "" : lamroOfPage(page, key).catch((e) => `${key}: lỗi (${e.message})`));
+// Each Sync: the tenders still open (answers come any day until closing), `skip` = those just read after their files.
+async function lamroRound(page, tenders, skip = new Set()) {
+  const lines = [], deadline = Date.now() + LAMRO_BUDGET_MS;
+  const open = tenders.filter((t) => !skip.has(t.notifyNo) && okTenderUrl(t.sourceUrl) && Date.parse(t.bidCloseDate || "") > Date.now())
+    .sort((a, b) => Date.parse(a.bidCloseDate) - Date.parse(b.bidCloseDate));
+  for (const [i, t] of open.entries()) {
+    if (Date.now() >= deadline) { lines.push(`${open.length - i} gói để lượt sau (hết giờ)`); break; }
+    try {
+      await page.goto(t.sourceUrl, { waitUntil: "domcontentloaded" });
+      const line = await lamroOfPage(page, t.notifyNo, deadline);
+      if (line) lines.push(line);
+    } catch (e) {
+      if (e instanceof Captcha) { lines.push("dừng: muasamcong yêu cầu xác minh"); break; }
+      lines.push(`${t.notifyNo}: lỗi (${e.message.split("\n")[0].slice(0, 160)})`);
+    }
+  }
+  return lines;
+}
+async function runLamro() {
+  const only = String(opt("only") || "").split(",").map((s) => s.trim()).filter(Boolean);
+  const tenders = ((await doc("feed", "current"))?.tenders || []).filter((t) => only.includes(t.notifyNo));
+  if (!tenders.length) return "Làm rõ HSMT: không có gói nào trong feed (--only K1,K2)";
+  const { ctx, page } = await openBrowser();
+  try { return "Làm rõ HSMT: " + ((await lamroRound(page, tenders)).join("; ") || "không có gì mới"); }
+  finally { await ctx.close().catch(() => {}); }
+}
+
 // Bidders and bid prices of closed tenders (Get-GenBidBidderTargets.ps1 picks them), with bidders-ids.js / bidders-extract.js.
 // A target with bcdgOnly is a tender whose result is already on the web but whose BCĐG is not (at most 5 a round): only
 // bcdg/<TBMT> is written for it.
@@ -1383,10 +1472,13 @@ async function runSync() {
 
     fileReqs = [...todo.files];
     const pending = await pendingFiles();
-    const fileLines = [];
+    const fileLines = [], lamroLines = [], lamroDone = new Set();
     for (const r of [...fileReqs, ...pending.filter((p) => !fileReqs.some((f) => f.key === p.key))]) {
       try { fileLines.push(await fetchFiles(page, r)); }
       catch (e) { if (e instanceof Captcha) { fileLines.push("dừng tải tệp: muasamcong yêu cầu xác minh"); break; } throw e; }
+      const lr = await lamroAfterFiles(page, r.key);
+      if (lr) lamroLines.push(lr);
+      if (lr !== null && !/: lỗi \(/.test(lr)) lamroDone.add(r.key);
       if (r.retry) delete r.retry;
       else todo.files = todo.files.filter((f) => f.key !== r.key);
       keepTodo();
@@ -1403,11 +1495,12 @@ async function runSync() {
     catch (e) { retryLines = `lưới gửi lại phân tích lỗi: ${e.message.split("\n")[0]}`; }
     let bidderLines = [];
     if (!newOnly && found) {
+      lamroLines.push(...(await lamroRound(page, current, lamroDone)));
       try { bidderLines = await bidders(page); }
       catch (e) { bidderLines = [e instanceof Captcha ? "dừng lấy nhà thầu: muasamcong yêu cầu xác minh" : `lỗi lấy nhà thầu: ${e.message.split("\n")[0]}`]; }
     }
     // The tender history (bidhist) is no longer crawled by Sync (Khoa, 2026-11-03): only `history` run by hand.
-    return [full, fileLines.length && `Tệp: ${fileLines.join("; ")}`, autoLines, retryLines, bidderLines.length && `Nhà thầu: ${bidderLines.join("; ")}`].filter(Boolean).join("\n");
+    return [full, fileLines.length && `Tệp: ${fileLines.join("; ")}`, autoLines, retryLines, lamroLines.length && `Làm rõ HSMT: ${lamroLines.join("; ")}`, bidderLines.length && `Nhà thầu: ${bidderLines.join("; ")}`].filter(Boolean).join("\n");
   } finally {
     await ctx.close().catch(() => {});
   }
@@ -1489,8 +1582,11 @@ async function runFiles() {
   const lines = [];
   try {
     for (const r of reqs) {
-      try { lines.push(await fetchFiles(page, r)); }
-      catch (e) {
+      try {
+        lines.push(await fetchFiles(page, r));
+        const lr = await lamroAfterFiles(page, r.key);
+        if (lr) lines.push(`làm rõ HSMT ${lr}`);
+      } catch (e) {
         if (!(e instanceof Captcha)) throw e;
         for (const x of reqs.slice(reqs.indexOf(r))) ps("Publish-GenBidHsmt.ps1", ["-Key", x.key, "-RequestedAt", x.requestedAt, "-Reason", "muasamcong yêu cầu xác minh, chưa tải được tệp."]);
         lines.push("dừng: muasamcong yêu cầu xác minh"); break;
@@ -2369,11 +2465,12 @@ async function runFinish() {
 // ---------- main ----------
 (async () => {
   let summary, code = 0;
-  const locked = cmd === "sync" || cmd === "files" || (/^history|^specs$/.test(cmd) && !opt("profile"));
+  const locked = cmd === "sync" || cmd === "files" || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
   if (locked && !takeLock()) { console.log("SUMMARY: Một lượt worker khác đang chạy (tệp khoá còn mới)."); process.exit(4); }
   try {
     if (cmd === "sync") summary = await runSync();
     else if (cmd === "files") summary = await runFiles();
+    else if (cmd === "lamro") summary = await runLamro();
     else if (cmd === "history") summary = await runHistory();
     else if (cmd === "history-config") summary = await runHistoryConfig();
     else if (cmd === "specs") summary = await runSpecs();
