@@ -43,7 +43,39 @@ const NAMING = {
     return m ? { group: m[1], variant: "", fits: (g) => g === m[1] } : null;
   },
 };
+// PDF đợt 1 (byText formats): the set is the one the sheet PRINTS; a file name that names a set must name that one
+// (kaihua "hc-550gf2-13l.pdf" → "HC-550GF2-13L"; "hc-220gf.pdf" printing Baifa's "BF-P220" is not kaihua's set). A name that
+// names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
+const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
+const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+NAMING["voltgent"] = byFile;
 const ORDER = ["ST", "LE", "LI", "MC", ""];
+// The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
+// frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
+// web row writes a frequency, the same frequency (điều phối 12/12/2026: "tờ chỉ gắn vào model khi đúng CÙNG model và cùng bản").
+function webSets(id, skip) {
+  const s = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
+  const sets = new Map();
+  for (const o of C.fromSupplier({ ...s, specTables: (s.specTables || []).filter((t) => !skip(t)) })) {
+    if (!o.genset) continue;
+    const k = C.gensetKeyOf(o.genset);
+    if (!sets.has(k)) sets.set(k, []);
+    sets.get(k).push({ kind: o.kind, model: o.model, freq: o.freq ?? null, n: o.n });
+  }
+  return sets;
+}
+function webFit(sets, o) {
+  const w = sets.get(C.gensetKeyOf(o.genset));
+  if (!w) return "model chưa có trên web";
+  const eng = w.filter((x) => x.kind === "engine");
+  // The web cell may write the engine with a second name ("WP10D320E200 6M16G350/5": Weichai's and Baudouin's code of one engine):
+  // the sheet's code as one whole word of it is the same engine; a part of a word is not ("6M33G6D3/5" ≠ "6M33G715/5").
+  const same = (x) => C.keyOf(x.model) === C.keyOf(o.engine) || String(x.model).split(/\s+/).some((w) => C.keyOf(w) === C.keyOf(o.engine));
+  if (eng.length && !eng.some(same)) return `động cơ khác web (${[...new Set(eng.map((x) => x.model))].join(", ")})`;
+  const fq = [...new Set(eng.filter((x) => same(x) && x.freq != null).map((x) => x.freq))];
+  if (fq.length && o.freq != null && !fq.includes(o.freq)) return `tần số khác web (${fq.join(", ")} Hz)`;
+  return null;
+}
 
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
@@ -76,7 +108,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const fmt = (C.SHEET_FORMATS || []).find((x) => x.supplierId === id);
   if (!id || !fmt || !NAMING[id] || (!args.includes("--pages") && !opt("--urls"))) { console.error("usage: sheet-datasheets.mjs <id trong SHEET_FORMATS> --pages | --urls <file> [--text-cache <dir>]"); process.exit(2); }
   let v = ""; try { v = execFileSync("pdftotext", ["-v"], { stdio: ["ignore", "pipe", "pipe"] }).toString(); } catch (e) { v = `${e.stdout || ""}${e.stderr || ""}`; }
-  if (!/xpdf|Glyph & Cog/i.test(v)) { console.error("Cần pdftotext của xpdf (có -table): đặt C:\\Program Files\\Git\\mingw64\\bin đầu PATH."); process.exit(2); }
+  // With --text-cache (PDF đợt 1: text made by xpdf on GitHub Actions) no pdftotext is needed here; a sheet not in the cache fails.
+  if (!opt("--text-cache") && !/xpdf|Glyph & Cog/i.test(v)) { console.error("Cần pdftotext của xpdf (có -table): đặt C:\\Program Files\\Git\\mingw64\\bin đầu PATH."); process.exit(2); }
   const links = args.includes("--pages") ? await linksOfPages(id)
     : fs.readFileSync(opt("--urls"), "utf8").split(/\r?\n/).filter(Boolean).map((l) => { const [url, from] = l.split("\t"); return { url, from: from || url }; });
   // Group the links; the other PDFs (catalogues, welders, pumps...) are counted, not read.
@@ -89,11 +122,51 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const outFile = path.join(ROOT, "datasheets", `${id}.json`), dir = path.join(ROOT, "sources", id);
   const old = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")) : [];
-  const kept = old.filter((t) => !fmt.title.test(String(t.title || "").trim()));
-  const oldSheets = new Set(old.filter((t) => fmt.title.test(String(t.title || "").trim())).map((t) => t.n));
+  // byText formats (PDF đợt 1): an older table of one of the links read now (voltgent "Datasheet: [EN]" of crawl-datasheets) is
+  // replaced too, whatever its title.
+  const reading = new Set(links.map((l) => l.url));
+  const fmts = (C.SHEET_FORMATS || []).filter((x) => x.supplierId === id);
+  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim())) && !(fmt.parts && reading.has(t.url));
+  const kept = old.filter(keepOld);
+  const oldSheets = new Set(old.filter((t) => !keepOld(t)).map((t) => t.n));
   const keptN = new Set(kept.map((t) => t.n));
   let n = Math.max(FIRST - 1, ...[...keptN].filter((x) => x >= FIRST && x <= LAST)) + 1;
-  const found = [], saved = [], log = { groups: groups.size, other: other.length, read: 0, failed: [], noSheet: [], wrongName: [] };
+  const found = [], saved = [], log = { groups: groups.size, other: other.length, read: 0, failed: [], noSheet: [], wrongName: [], sameSet: [] };
+  const setOf = new Map();
+  // byText: read every sheet first, then keep a sheet only when it is the ONE sheet of its set + engine that fits the web
+  // (kaihua names many engine options with one set name, "HC-150GF" with 1106A-70TG1 and TAD732GE: one sheet each).
+  if (fmt.parts) {
+    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url));
+    const cand = new Map();
+    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = [];
+    for (const [, ls] of groups) for (const l of ls) {
+      let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
+      log.read++;
+      const o = C.sheetPick(id, d.text.split("\n"));
+      if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
+      if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      // catalog.js reads the sheet again from the kept rows only (sheetRecords): that reading must give the same figures.
+      const sum = (x) => JSON.stringify(x && [x.genset, x.freq, x.power, x.brand, x.engine, x.alt, x.ctl && x.ctl.value, x.specs, x.encSpecs || []]);
+      if (sum(C.sheetPick(id, o.rows)) !== sum(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
+      const k = C.gensetKeyOf(o.genset) + "|" + C.keyOf(o.engine);
+      if (!cand.has(k)) cand.set(k, []);
+      cand.get(k).push({ l, d, o, why: webFit(sets, o) });
+    }
+    for (const [, cs] of cand) {
+      const fit = cs.filter((c) => !c.why);
+      if (fit.length !== 1) {
+        for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : c.why ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${c.why || `${fit.length} tờ cùng model + động cơ khớp web`}`);
+        continue;
+      }
+      for (const c of cs) if (c !== fit[0]) log.sameSet.push(`${c.l.url}\t${c.o.genset}\t${c.why}`);
+      const { l, d, o } = fit[0];
+      if (n > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
+      saved.push({ n, body: `URL: ${d.url}\nAccessed: ${opt("--accessed") || new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
+      found.push({ n, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
+      n++;
+    }
+    groups.clear();
+  }
   for (const [g, ls] of groups) {
     ls.sort((a, b) => ORDER.indexOf(a.variant) - ORDER.indexOf(b.variant));
     let done = false;
@@ -102,7 +175,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       log.read++;
       const o = C.sheetPick(id, d.text.split("\n"));
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
-      if (!l.fits(o.genset, o.engine)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      // byText: the set is the one the sheet prints; a second sheet of the same set (another language, a re-upload) is not kept.
+      const sk = C.gensetKeyOf(o.genset);
+      if (setOf.has(sk)) { log.sameSet.push(`${l.url}\t${o.genset}\t${setOf.get(sk)}`); continue; }
+      setOf.set(sk, l.url);
       if (n > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
       saved.push({ n, body: `URL: ${d.url}\nAccessed: ${new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
       found.push({ n, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
