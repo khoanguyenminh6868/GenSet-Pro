@@ -1,0 +1,51 @@
+# PDF câu 8 — hạ tầng chung tờ PDF một tổ máy (Khoa quyết 13/12/2026)
+
+**Tóm tắt (30 dòng đầu cố định)**
+- PR 1 XONG (nháp, không merge): #1565 `pdf-cau-8/chung` 0109f584 — đặt trên #1552, đã gộp #1544 + #1546 (xung đột gỡ như soat-1552 K3). Ba PR kia vào main thì gộp main.
+- Hạ tầng chung (mọi NCC PDF sau dùng): `sheetTake` (sheet-datasheets.mjs), `sheetConfigs` + `cfgRow` (catalog.js), `configsOf` có cfgRow (to-may.js + spec-standard.mjs), `sheetParts` chặn `mergeRepeats` gộp hai tờ.
+- (a) model chưa có trên web: nạp pauway 2 / voltgent 1 / kaihua 34 (2 tờ HC-500GF2 KTA19-G3 hai bản cùng model + động cơ: không nạp).
+- (b) động cơ khác web → cấu hình riêng `<model>@<động cơ>`: pauway 19 / voltgent 15 / kaihua 68. Loại trước: mã tờ là mã web VIẾT CẮT mà chính tờ ghi đủ ở chỗ khác — pauway 2 ("D31", "D30"), voltgent 14 (R24/R38 "…A0", "CURSOR13TE2A."); kaihua 2 tờ HC-550GF2 KTA19-G4 hai bản: không nạp. Brief 21/29/70 = 19+2 / 15+14 / 68+2 ✓.
+- (c) pauway "基本功率" để trống, không là prime: test trên 106 tờ 柴油发电机组 (không prime, không giữ dòng, không nhãn).
+- (d) kaihua 14 dòng web hai mã: 14 tờ vào đúng cấu hình của dòng web (n119), model không tách.
+- Lỗi trộn tìm ra khi đo và đã sửa: `mergeRepeats` gộp đầu phát của hai tờ cùng tên tổ máy hai động cơ (KH-250GF / KH-220GF: chung dòng đầu "Model: …kVA KH-…" + chung đầu phát) → số của hai cấu hình lẫn (vd tank 614, fuel 76.74 của tờ QSM11-G1 vào tờ NTA855-G1). Sau sửa: bản ghi tờ không gộp tờ khác.
+- Hệ quả ngoài brief: pauway 11 model web ghi "403D-15G L" (khoá 403D15GL ≠ tờ 403D15G) ở #1544 tách đôi thành 2 cấu hình giả → nay 1 cấu hình (tờ vào cấu hình của dòng web).
+- So chữ tờ (153 tờ mới, không lấy mẫu): 9.069 / 9.069 dòng rows nguyên văn trong `sources/<id>/<n>.md`; 8.427 / 8.427 giá trị bản ghi có trong chữ đúng tờ (167 giá trị số + đơn vị ô / dòng kế). 0 thiếu.
+- spec-diff (cây gộp ba PR ↔ nhánh): 0 khác, 0 mất, 290 bản ghi thêm / 153 bảng; đảo vai 0 → 0; chuẩn hoá 0 đổi. Bản ghi tờ đợt 1: 0 đổi.
+- Bản chuẩn: doc NCC khác 0 đổi. Tổ máy: 69 / 69 model bị tách có cấu hình con không chứa tờ = đúng model cũ; 139 cấu hình chỉ chứa một tờ mới (0 nguồn khác); 14 cấu hình (d) = n119 + tờ. Bộ phận: 14 động cơ + 5 đầu phát mới, 114 doc đổi, giá trị cũ mất 0 (trừ 4 `made_in` "?" → GB / CN theo hãng tờ ghi).
+- tab-to-may-so 0 lệch (mọi loại) · verify 0 lỗi · test suppliers 2.945 đạt / 0 lỗi / 2 bỏ qua · web/test 322 đạt · quality --check qua sau ghi mốc (voltage thiếu đơn vị 10,4 → 12,3 %: tờ HC "400/230"; engPower thiếu tốc độ 65,8 → 66,3 %).
+- Top 30 (cùng bidhist, gốc = cây gộp ba PR 40325c1b): 485 / 1.126 lượt đổi; 883 dòng vào / 883 ra; MỌI dòng đổi có lý do, 0 chưa giải thích (bảng dưới, `pdf-cau-8.tsv` phần top30).
+- PR 2 (thương hiệu / nơi sản xuất / loại máy / bước tải / ISO 8528): đang làm. Khảo sát chữ tờ: chỉ có ISO 8528-5 cấp G (pauway) và loại máy (cả 3 NCC: open / silent); thương hiệu, nơi sản xuất, bước tải % KHÔNG tờ nào ghi nguyên văn (chỉ email / tên công ty / câu quảng cáo; "突加" là sai lệch khi đóng tải, không phải % nhận tải).
+- PR 3 (voltgent Industrial Range + ô nạp khí cắt dòng): chưa làm.
+- Câu cần Khoa quyết:
+  1. Đuôi chữ mã MTU tờ ghi mà web không ghi (kaihua 16V4000G23F ↔ 16V4000G23, 12V4000G43S ↔ 12V4000G43 …, 8 tờ): đang là cấu hình riêng (không đoán một mã). Đề xuất giữ.
+  2. Tên in trên tờ bị cắt "PWY2500TF-6", "PWY2750TF-6" (tệp …-60.pdf): nạp theo tên in. Đề xuất giữ.
+  3. 4 tờ hai bản cùng model + động cơ (HC-500GF2-500 / -512, HC-550GF2-G3A / -G4 cùng in KTA19-G…): không nạp. Đề xuất để vậy đến khi soát mắt PDF.
+- Chi tiết: phần dưới; danh sách `pdf-cau-8.tsv` (phần "to": 173 tờ nạp / không nạp; phần "top30": 3.440 dòng đổi trừ "chỉ đổi chỗ").
+
+## 1. Luật nạp (sheet-datasheets.mjs `sheetTake`)
+- Nhận: cùng web (như đợt 1) · `moi` model chưa có · `cau-hinh-rieng` động cơ khác · `hai-dong-co` dòng web ghi thêm mã khác. Vẫn không nạp: tần số khác web, hai tờ cùng model + động cơ, tờ tự mâu thuẫn động cơ (voltgent 3).
+- Mã cắt: mã tờ (keyOf) là đầu / đuôi thật sự của một mã web cùng model VÀ chữ của chính tờ có mã web đầy đủ như một từ. Không có mã dài trong tờ → động cơ khác (KH-250GF NTA855-G1 vs NTA855-G1A: nạp cấu hình riêng).
+- Tờ cũ giữ `n` theo URL; tờ mới: pauway 1461–1481, voltgent 1536–1551, kaihua 1154–1269. Bảng chèn thẳng `cn/` (nguồn tier A, câu trích = dòng đầu), không merge-specs.
+
+## 2. Cấu hình (catalog.js `sheetConfigs`, configsOf)
+- Bản ghi tờ (`parts`) mà dòng web cùng model ghi mã của tờ như một từ kèm mã / chữ khác, và không dòng web nào ghi riêng mã đó, mọi dòng như vậy cùng khoá → `cfgRow` = dòng web. configsOf (hai bản sao) lấy khoá động cơ của dòng web cho dòng tờ.
+- Đếm: kaihua 28 bản ghi (14 tờ × động cơ + đầu phát), pauway 22 (11 tờ "L"), voltgent 0.
+
+## 3. Top 30 — phân loại mọi dòng đổi (485 lượt)
+| loại | số dòng |
+|---|---|
+| vào: dòng của tờ mới | 491 |
+| vào: động cơ / đầu phát / cả hai có tờ mới | 33 / 133 / 51 |
+| vào lại (điểm giữ nguyên, dòng khác ra) | 175 |
+| ra: động cơ / đầu phát / cả hai có tờ mới | 246 / 105 / 97 |
+| ra: bị đẩy ra (điểm giữ nguyên, dòng khác vào) | 430 |
+| ra: dòng tờ cũ cùng dòng đầu với tờ mới (HC "MODEL: HC-150GF …") | 5 |
+| đổi điểm: động cơ / đầu phát / cả hai có tờ mới | 13 / 38 / 14 |
+| đổi chỗ: dòng tờ mới / động cơ / đầu phát / cả hai có tờ mới | 65 / 608 / 686 / 250 |
+| chỉ đổi chỗ (điểm giữ nguyên) | 5.256 |
+| chưa giải thích | 0 |
+
+## 4. Đo
+- Cây: gốc `40325c1b` (#1552 + #1544 + #1546 gộp tay), nhánh `0109f584`. Bidhist tải một lần qua proxy, lưu ngoài repo, dùng chung hai lượt (988 gói, 1.126 lượt).
+- So chữ tờ: bản ghi `fromSupplier` của mọi tờ n mới: genset, model, specs, encSpecs, công suất kW / kVA, Hz.
+- Bẫy mới ghi ở `suppliers/CLAUDE.md` (dòng PDF đợt 1) và `web/CLAUDE.md` (tab Tổ máy tách động cơ: ngoại lệ cfgRow).
