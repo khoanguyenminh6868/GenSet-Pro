@@ -83,7 +83,8 @@ jobs:
       - name: Pass 1, plain requests
         if: github.event_name == 'push' || github.event.inputs.plain != 'false'
         run: |
-          timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS ${MAX:+--max "$MAX"} | tee "$RUNNER_TEMP/pass1.txt" || echo "Pass 1 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass1.txt"
+          # Nhánh thử xingguang-starlight-2 (sau #1540): cào chậm (1,5 giây trước mỗi trang), --force để so bản ghi tay. Không merge.
+          DEBUG=1 timeout -k 60 150m node suppliers/crawl-specs.mjs $IDS ${MAX:+--max "$MAX"} --delay 1500 --force | tee "$RUNNER_TEMP/pass1.txt" || echo "Pass 1 dừng sau 150 phút: ghi các hãng đã xong." | tee -a "$RUNNER_TEMP/pass1.txt"
           bash "$RUNNER_TEMP/commit.sh" "Nhà cung cấp: cào lại bảng thông số (đọc thường${MAX:+, tối đa $MAX trang mỗi hãng}${IDS:+: $IDS})"
       - name: Pass 2, headless Chromium
         if: env.RENDER == 'true'
