@@ -143,6 +143,40 @@ function histConfigOf(text, src) {
   const lines = all.filter((l) => l.length > 4 && l.length < 400 && want.test(l));
   return { kvas, text: configText(lines, CONFIG_TEXT_MAX, all), src, at: now() };
 }
+// LUẬT SO config của một gói (soát #1497 lần 4, 12/12/2026) — cùng luật ở hai hàm dưới:
+//  1. Nguồn THẤY công suất (kvas) thắng nguồn không thấy; cùng thấy thì nguồn đứng trước trong cands.
+//  2. Cùng không thấy công suất: lấy bản NHIỀU CHỮ NHẤT (chữ trim); bằng nhau thì nguồn đứng trước. Toàn rỗng chữ → null.
+//  3. Ghi lên bidhist (histConfigKeep): config mới RỖNG chữ không đè config có chữ; bản cũ thấy công suất mà bản mới không thì giữ cũ;
+//     bản mới ngắn hơn QUÁ NỬA bản cũ (cùng không có / cùng có công suất) thì giữ cũ. Trừ force (--key: chủ ý đọc lại): bản mới có chữ đè,
+//     nhưng bản rỗng chữ vẫn không đè. Bản mới thấy công suất mà cũ không thì luôn thắng.
+const cfgLen = (c) => String(c?.text || "").trim().length;
+const histPickConfig = (cands) => {
+  const list = (cands || []).filter(Boolean);
+  const power = list.find((c) => c.kvas && c.kvas.length);
+  if (power) return power;
+  return list.reduce((best, c) => (cfgLen(c) > (best ? cfgLen(best) : 0) ? c : best), null);
+};
+function histConfigKeep(old, cfg, { force = false } = {}) {
+  if (!cfgLen(old)) return cfg;
+  if (!cfgLen(cfg)) return old;
+  const po = !!(old.kvas && old.kvas.length), pn = !!(cfg.kvas && cfg.kvas.length);
+  if (pn && !po) return cfg;
+  if (force) return cfg;
+  if (po && !pn) return old;
+  return cfgLen(cfg) * 2 < cfgLen(old) ? old : cfg;
+}
+// Dừng cả cây tiến trình của MỘT lần chạy (Windows: taskkill /T /F theo pid của chính lần chạy đó, không theo tên → không đụng Sync hay
+// egp-edoc-agent; nơi khác: giết tiến trình). run(lệnh, đối số), killOne() tiêm vào để test.
+function killTreeOf({ pid, isWin, run, killOne }) {
+  if (isWin && pid) run("taskkill", ["/pid", String(pid), "/T", "/F"]); else killOne();
+}
+// Nguồn của config đọc từ tệp: CHỈ tệp đã cho chữ (tệp bỏ qua / quá lớn / scan không đọc được không được nêu như nguồn). texts cùng thứ tự got.
+function histFileSrc(got, texts) {
+  const names = (got || []).filter((_, i) => String(texts?.[i] || "").trim());
+  const all = (texts || []).join("\n");
+  return names.length ? `tệp HSMT: ${names.join(", ")}` + (all.trim().length < 200 ? " (bản scan, không đọc được chữ)" : "")
+    : `tệp HSMT: ${(got || []).join(", ")} (không đọc được chữ)`;
+}
 const histTbmtUrl = (u) => { const x = new URL(u); for (const [k, v] of Object.entries({ stepCode: "notify-contractor-step-1-tbmt", step: "tbmt", inputResultId: "undefined", bidOpenId: "undefined" })) x.searchParams.set(k, v); return x.toString(); };
 const CFG_FILE_RE = /ch(ư|u)(ơ|o)ng[\s_.]*(v|5)(?![ivx\d])|y(ê|e)u\s*c(ầ|a)u\s*(v(ề|e)\s*)?k(ỹ|y)\s*thu(ậ|a)t|yeucau.*kythuat|ph(ạ|a)m\s*vi\s*cung\s*c(ấ|a)p|e-?hsmt|\bhsmt\b|\brfq\b|th(ô|o)ng\s*s(ố|o)\s*k(ỹ|y)\s*thu(ậ|a)t/i;
 const CFG_SKIP_RE = /(^|[^a-z])q(đ|d)([^a-z]|$)|q(đ|d)pd|duy(ệ|e)t|quy(ế|e)t\s*(đ|d)(ị|i)nh|quyetdinh|\bq(đ|d)\b|ti(ê|e)u\s*chu(ẩ|a)n\s*(đ|d)(á|a)nh\s*gi(á|a)|danhgia|ch(ư|u)(ơ|o)ng[\s_.]*(i{1,3}|vii|iv|vi|[1-46-9])(?![ivx\d])|tc(đ|d)g|\bdkct\b|s(ử|u)a\s*(đ|d)(ổ|o)i/i;
@@ -1319,6 +1353,138 @@ const newTextSet = (now = Date.now()) => "t" + Number(now).toString(36);
 // The ids of the chunks a manifest points to (to delete an older set once the new manifest is saved).
 const hsmtTextIds = (key, hsmt) => Array.from({ length: (hsmt && hsmt.textChunks) || 0 }, (_, i) => hsmtTextId(key, hsmt, i));
 
+// ---------- Nguồn chữ của mục "Yêu cầu kỹ thuật hay gặp" (màn Chủ đầu tư), làm trong Sync hằng ngày (Khoa 12/12/2026 qua điều phối) ----------
+// Nguồn của mục: bidhist config.text (Chương V bot đọc), cột xuất xứ yêu cầu của hàng trúng, Phân tích, và reqtext/<TBMT> (Chương V
+// mà Sync đã đọc trong thông báo mời thầu của gói MỚI, không mở thêm trang). KHÔNG lịch tháng, KHÔNG AI. Gói cũ thiếu chữ: tối đa
+// REQ_BACKFILL_MAX gói sau mỗi Sync; hết thì tự dừng; tệp không đọc được 2 lần thì ghi dấu `config.unreadable`, không thử mãi.
+const hasReqOrigin = (d) => (d?.lots || []).some((l) => (l?.goods || []).some((g) => String(g?.reqOrigin || "").trim()));
+// Gói thiếu chữ yêu cầu: không config.text, không cột xuất xứ yêu cầu, không Phân tích (anaIds: id của analysis/<TBMT>), không reqtext.
+const reqTextMissing = (d, anaIds, reqIds) => !String(d?.config?.text || "").trim() && !hasReqOrigin(d) && !anaIds?.has?.(d?.notifyNo) && !reqIds?.has?.(d?.notifyNo);
+const REQ_BACKFILL_MAX = 10, REQ_UNREADABLE_TRIES = 2;
+// Chương V gói cũ trong Sync: ngân sách mỗi Sync; "lỗi cả lượt" (mất mạng) chỉ xét khi lượt có đủ ngần ấy gói (soát 12/12/2026 N1).
+const REQ_ROUND_MS = 5 * 60e3, REQ_ROUND_MIN = 3;
+// Có Lấy tệp / Sync đang chờ thì nhường (lượt Chương V gói cũ, lượt chủ đầu tư).
+const yieldPending = (sync, files) => !!(sync && sync.pending) || (Array.isArray(files) && files.length > 0);
+// Gói cũ cần đọc Chương V: gói máy phát có trang kết quả (url), thiếu chữ, chưa đọc HSMT lần nào (cache của history-config), chưa bị
+// đánh dấu không đọc được; mới nhất trước; tối đa max.
+// slow: { <TBMT>: { n, at, why } } của máy này (tệp .genbid-reqslow.json): gói từng bị dừng vì "quá lâu" ở cuối hàng; n ≥ REQ_SLOW_MAX thì thôi.
+function reqFillTargets(bidhist, anaIds, cache = {}, { reqIds = null, max = REQ_BACKFILL_MAX, slow = null } = {}) {
+  const n = (d) => slow?.[d.notifyNo]?.n || 0;
+  return (bidhist || []).filter((d) => d && d.url && d.notifyNo && isGenset(d) && !cache[d.notifyNo] && !d.config?.unreadable && n(d) < REQ_SLOW_MAX && reqTextMissing(d, anaIds, reqIds))
+    .sort((a, b) => (n(a) ? 1 : 0) - (n(b) ? 1 : 0) || String(b.notifyNo).localeCompare(String(a.notifyNo))).slice(0, max);
+}
+// ---------- Ngân sách có hiệu lực CẢ TRONG MỘT gói (điều phối 12/12/2026: một gói scan 102 trang giữ Sync 43 phút) ----------
+// Gói đang đọc phải dừng khi hết giờ của lượt hoặc khi có Lấy tệp / Sync chờ; không ghi dở. Hết giờ (mà gói đã chạy đủ lâu) thì KHÔNG
+// tính lỗi đọc, ghi dấu "quá lâu" riêng ở máy này: xuống cuối hàng, quá REQ_SLOW_MAX lần thì thôi và ghi lý do.
+const REQ_SLOW_MAX = 2, REQ_SLOW_MIN_MS = 2 * 60e3, REQ_SCAN_FIND = 40, REQ_POLL_MS = 1000, REQ_YIELD_EVERY_MS = 15e3;
+const reqStopWhy = ({ now, until = Infinity, yieldNow = false }) => (now > until ? "hết giờ" : yieldNow ? "nhường" : "");
+// Dấu "quá lâu" sau một lần gói bị dừng: chỉ khi dừng vì hết giờ VÀ gói đã chạy ít nhất REQ_SLOW_MIN_MS (gói chỉ còn vài giây ngân sách
+// không bị tính oan). Trả slow mới (không sửa bản cũ) và mark (true: lần này có ghi dấu).
+function reqSlowMark(slow, key, { why, ranMs, at = "" }) {
+  const out = { ...(slow || {}) };
+  if (why !== "hết giờ" || !(ranMs >= REQ_SLOW_MIN_MS)) return { slow: out, mark: false };
+  const n = (out[key]?.n || 0) + 1;
+  out[key] = { n, at, why: n >= REQ_SLOW_MAX ? `quá lâu ${n} lần (mỗi lần quá ngân sách Sync), thôi đọc gói này` : `quá lâu ${n} lần, xếp cuối hàng` };
+  return { slow: out, mark: true };
+}
+// Chạy một việc đọc (done: Promise; kill: dừng nó) và dừng khi hết giờ / có việc chờ. now / sleep tiêm vào để test bằng đồng hồ giả.
+async function reqRunStoppable({ done, kill, now, sleep, until = Infinity, yieldIf = null, pollMs = REQ_POLL_MS, yieldEveryMs = REQ_YIELD_EVERY_MS }) {
+  let fin = false, value;
+  const w = Promise.resolve(done).then((v) => { fin = true; value = v; });
+  let lastY = now();
+  for (;;) {
+    await Promise.race([w, sleep(pollMs)]);
+    if (fin) return { value };
+    let y = false;
+    if (yieldIf && now() - lastY >= yieldEveryMs) { lastY = now(); y = !!(await yieldIf()); }
+    const why = reqStopWhy({ now: now(), until, yieldNow: y });
+    if (why) { w.catch(() => {}); kill(); return { stopped: why }; }
+  }
+}
+// Đọc lần lượt các tệp; trước MỖI tệp hỏi check() (trả "" hay lý do dừng); readOne có thể trả { stopped } (dừng giữa tệp).
+async function reqReadEach(items, readOne, check = null) {
+  const texts = [];
+  for (const it of items) {
+    const why = check ? await check() : "";
+    if (why) return { stopped: why };
+    const r = await readOne(it);
+    if (r && r.stopped) return { stopped: r.stopped };
+    texts.push(r);
+  }
+  return { texts };
+}
+// Tệp nén: đọc tối đa 6 tệp, tệp yêu cầu kỹ thuật (CFG_FILE_RE) trước. focus (chỉ phần bù Sync): có sẵn tệp Chương V / HSMT / yêu cầu
+// kỹ thuật thì CHỈ đọc các tệp đó, bỏ qua bản vẽ và tệp khác.
+function histArchivePick(files, { focus = false } = {}) {
+  const tech = (x) => (CFG_FILE_RE.test(path.basename(x)) ? 1 : 0);
+  const list = [...files];
+  if (focus && list.some(tech)) return list.filter(tech).slice(0, 6);
+  return list.sort((a, b) => tech(b) - tech(a)).slice(0, 6);
+}
+// Chữ yêu cầu từ thông báo mời thầu mà Sync đã đọc (notice/<TBMT>.chapters, các chương webform): chỉ Chương V (yêu cầu về kỹ thuật),
+// tóm tắt như history-config (config.text). null khi gói không có chương V đọc được. Không mở thêm trang, không AI.
+function noticeReqText(notice) {
+  const ch = (notice?.chapters || []).find((c) => /^Chương\s+V(?![IVX])/iu.test(String(c?.name || "").trim()) && String(c?.text || "").length > 200);
+  if (!ch) return null;
+  const cfg = histConfigOf(ch.text, "Chương V trong thông báo mời thầu");
+  return cfg.text ? { text: cfg.text, src: cfg.src, at: cfg.at } : null;
+}
+// Doc bidhist cần ghi khi một lượt (history chạy tay, hay Sync) vừa đọc xong trang kết quả của một gói. old: doc bidhist/<TBMT> ĐANG CÓ TRÊN WEB
+// (bắt buộc đọc từ web, null chỉ khi web trả "không có"; web lỗi thì đừng gọi hàm này mà ném lỗi, không ghi); cfg: config trong tệp máy
+// .genbid-histcfg.json (chỉ dùng khi bản trên web chưa có config; máy này thiếu tệp thì không mất config.text của web). Mọi trường chỉ có ở
+// bản cũ được giữ (histKeepFuller). Trả doc cần ghi, hoặc null (bản cũ đầy đủ hơn).
+function histRoundDoc(old, fresh, cfg = null, opts = {}) {
+  // Config máy dùng khi web chưa có config, HOẶC web chỉ có dấu "không đọc được" (chữ rỗng) mà máy có chữ (soát lần 4 N4).
+  const useCfg = cfg && !fresh.config && (!old?.config || (cfgLen(cfg) > 0 && cfgLen(old.config) === 0));
+  return histKeepFuller(old, { ...fresh, ...(useCfg ? { config: cfg } : {}) }, opts);
+}
+// .genbid-history.json (danh sách gói đã đọc) mất / máy mới: dựng lại từ bidhist trên web để lượt `history` không đọc lại cả ngàn gói.
+// docs: [{ id, data }] hoặc mảng doc. Chỉ gói có trang kết quả (url) và bước đã biết.
+function histReadFromDocs(docs) {
+  const read = {};
+  for (const x of docs || []) {
+    const d = x && x.data !== undefined && x.id !== undefined ? x.data : x, key = d?.notifyNo || x?.id;
+    if (d && key && d.url) read[key] = { step: d.stepCode || "", final: !!d.final, at: d.at || "" };
+  }
+  return read;
+}
+// Gói của feed (Sync) thành các trường đầu của bidhist như histTender (chỉ trường feed có).
+function histFromFeed(t) {
+  return { notifyNo: t.notifyNo, bidName: t.bidName || "", investorName: t.investorName || "", investorCode: String(t.investorCode || "").replace(/^vn/i, ""),
+    procuringEntityName: t.procuringEntityName || "", location: t.location || "", bidForm: t.bidForm || "", field: t.field || "", isInternet: !!t.isInternet,
+    publicDate: t.publicDate || null, bidCloseDate: t.bidCloseDate || null, estimatedPrice: t.estimatedPrice ?? null };
+}
+const histBidders = (d) => (d?.lots || []).reduce((n, l) => n + (l?.bidders || []).length, 0);
+// Ghi bidhist/<TBMT> từ trang kết quả Sync vừa mở: KHÔNG ghi đè bản đầy đủ hơn bằng bản thiếu (bản đã có kết quả cuối thay bản
+// chưa có; ít nhà thầu hơn thì không thay); giữ config và các trường bản cũ có mà bản mới không có. Trả doc cần ghi, hoặc null.
+// force (`history --full`: đọc lại để sửa bộ đọc): bỏ luật "đầy đủ hơn", bản mới ghi đè; vẫn giữ config có chữ và trường chỉ có ở bản cũ.
+// Config rỗng của bản mới (không có chữ) không đè config có chữ của bản cũ.
+function histKeepFuller(old, fresh, { allowEmpty = false, force = false } = {}) {
+  if (!fresh || !Array.isArray(fresh.lots) || (!fresh.lots.length && !allowEmpty)) return null;
+  if (!old) return fresh;
+  if (!force) {
+    if (old.final && !fresh.final) return null;
+    if (!!old.final === !!fresh.final && histBidders(fresh) < histBidders(old)) return null;
+  }
+  const has = (c) => !!String(c?.text || "").trim();
+  const config = has(fresh.config) ? fresh.config : has(old.config) ? old.config : fresh.config || old.config;
+  return { ...old, ...fresh, ...(config ? { config } : {}) };
+}
+// Đếm lỗi đọc Chương V của gói cũ (.genbid-reqfail.json) sau một lượt Sync. outcomes: [{ key, kind: "ok" | "null" | "thrown" }]: ok = đọc được;
+// null = tệp không tải được; thrown = lỗi NÉM (readNotice quá hạn, mạng…; CAPTCHA không vào đây vì dừng cả lượt). Lỗi chung của CẢ lượt (mọi gói
+// đều ném lỗi, ví dụ mất mạng) không tính cho từng gói. fails: { key: số lần }. Trả { fails, mark: [key đủ max lần → ghi "không đọc được"] }.
+function reqFailTally(fails, outcomes, max = REQ_UNREADABLE_TRIES) {
+  const out = { ...(fails || {}) }, mark = [], list = outcomes || [];
+  const roundWide = list.length >= REQ_ROUND_MIN && list.every((o) => o.kind === "thrown"); // lượt 1–2 gói ném lỗi: vẫn đếm (không đủ mẫu để nói mất mạng)
+  for (const o of list) {
+    if (o.kind === "ok") { delete out[o.key]; continue; }
+    if (o.kind === "thrown" && roundWide) continue;
+    out[o.key] = (out[o.key] || 0) + 1;
+    if (out[o.key] >= max) mark.push(o.key);
+  }
+  return { fails: out, mark };
+}
+
 // ---------- Thông tin chủ đầu tư từ muasamcong (Khoa duyệt 12/12/2026; genbid-sync.js investors) ----------
 // Trang công khai "Tổ chức, cá nhân được phê duyệt" → tab Chủ đầu tư → tìm theo mã → trang chi tiết. Bot đọc các phản hồi JSON
 // trang tự tải (đo trên GitHub Actions 12/12/2026, nhánh thử claude/thu-cdt-muasamcong): danh sách `tenderer/um/lookup-orgInfo`
@@ -1413,6 +1579,8 @@ const investorMarkOf = (key, code) => require("crypto").createHmac("sha256", key
 const isInvestorMark = (k) => /^[0-9a-f]{16}$/.test(String(k));
 // Chỉ giữ các khoá là dấu: khoá theo mã (bản cũ của `tried`) bị bỏ khi ghi lại.
 const investorMarksOnly = (o) => Object.fromEntries(Object.entries(o && typeof o === "object" ? o : {}).filter(([k]) => isInvestorMark(k)));
+// Doc investorround đọc từ web: bỏ khoá theo mã của bản cũ ngay khi đọc (soát #1501 N1), để lượt ghi khoá / lượt chết giữa chừng không ghi lại chúng.
+const investorRoundClean = (round) => (round && typeof round === "object" ? { ...round, tried: investorMarksOnly(round.tried), skipped: investorMarksOnly(round.skipped) } : round);
 // Lý do lỗi một dòng, mã (và dạng "vn<mã>") thay bằng "<mã>": lỗi của trình duyệt hay ghi cả bộ chọn có mã.
 function investorFailWhy(msg, code) {
   const esc = String(code || "").replace(/^vn/i, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -1482,6 +1650,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
+  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_ROUND_MIN, REQ_SLOW_MAX, REQ_SLOW_MIN_MS, REQ_SCAN_FIND, REQ_POLL_MS, REQ_YIELD_EVERY_MS, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
@@ -1490,7 +1659,7 @@ module.exports = {
   feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, FIELDS, FIELD_DEFAULT, fieldsOf, searchTermsOf, mergeFound, API_PRICE, usageUsd, spendMeter,
   sig, isDecisionFile, isGpkd, HIST_PREFIX, has, GENSET_RE, PLANT_RE, SET_RE, isGenset, vnTime, histUrl, histTender, histWinningPrice,
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
-  histConfigOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
+  histConfigOf, histPickConfig, histFileSrc, histConfigKeep, killTreeOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
   SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
   technicalOfIII, chapterRuns, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,

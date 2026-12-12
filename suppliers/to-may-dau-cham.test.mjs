@@ -16,7 +16,11 @@ const CAT = globalThis.GenbidCatalog, TM = globalThis.GenbidToMay;
 const sup = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json`), "utf8"));
 const LIST = ["kangwo-guangdong", "excel-power-ningde", "tecnogen", "zhengdian-zhengzhou"].map(sup);
 const ROWS = TM.indexOf(CAT.build(LIST), CAT.gensetKeyOf);
-const row = (id) => ROWS.find((r) => r.id === id);
+// Một MODEL (`<NCC>|<khoá model>`): model tách theo động cơ (to-may-tach-dong-co) có nhiều dòng cấu hình, gom lại để so như trước.
+const row = (id) => {
+  const xs = ROWS.filter((r) => r.mid === id);
+  return xs.length <= 1 ? xs[0] : { ...xs[0], uses: xs.flatMap((r) => r.uses), power: xs.flatMap((r) => r.power), engines: xs.flatMap((r) => r.engines), alternators: xs.flatMap((r) => r.alternators) };
+};
 const pow = (r) => r.power.map((p) => `${p.rating} ${p.kva}/${p.kw} ${p.hz ?? ""}`.trim()).sort();
 
 test("gensetKeyOf: giữ dấu chấm giữa hai chữ số, còn lại như keyOf", () => {
