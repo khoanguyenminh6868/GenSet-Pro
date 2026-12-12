@@ -17,6 +17,13 @@ const DELAY = +opt("--delay", 2000), MIN = +opt("--min", 320), XPDF = opt("--xpd
 const out = path.join("pdf-dot-1", "text", id);
 fs.mkdirSync(out, { recursive: true });
 const links = fs.readFileSync(`pdf-dot-1/links/${id}.tsv`, "utf8").split(/\r?\n/).filter(Boolean).map((l) => l.split("\t")[0]);
+// PDF đợt 1a: two links with one file name (westinpower ".../TP1100(127 220V)/TP1100LS.pdf" and ".../TP1100(220 380V)/
+// TP1100LS.pdf", landtop "/LTP10P.pdf" and "/spa/LTP10P.pdf") are two sheets: the name gets "__" + 8 hex of the URL's sha1 so
+// neither overwrites the other; column 7 of _index.tsv is the file name used.
+const baseOf = (u) => decodeURIComponent(new URL(u).pathname.split("/").pop()).replace(/\.pdf$/i, "");
+const nameCount = new Map();
+for (const u of links) nameCount.set(baseOf(u), (nameCount.get(baseOf(u)) || 0) + 1);
+const fileOf = (u) => baseOf(u) + (nameCount.get(baseOf(u)) > 1 ? "__" + crypto.createHash("sha1").update(u).digest("hex").slice(0, 8) : "");
 const idxFile = path.join(out, "_index.tsv");
 // Đã xong = đã tách chữ (200) hoặc robots cấm; lỗi tải / tách thì thử lại lượt sau. Dòng cũ của tờ thử lại được viết lại.
 const old = fs.existsSync(idxFile) ? fs.readFileSync(idxFile, "utf8").split("\n").filter(Boolean) : [];
@@ -52,7 +59,7 @@ const log = (row) => fs.appendFileSync(idxFile, row.join("\t") + "\n");
 for (const u of links) {
   if (done.has(u)) continue;
   if ((Date.now() - t0) / 60000 > MIN) { console.log(`hết giờ (${MIN} phút): dừng, chạy lại để tiếp`); break; }
-  const file = decodeURIComponent(new URL(u).pathname.split("/").pop()).replace(/\.pdf$/i, "");
+  const file = fileOf(u);
   if (!(await allowed(u))) { log([u, "robots", "", "", "", "", file]); continue; }
   let r, buf;
   try {

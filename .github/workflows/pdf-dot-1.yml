@@ -2,7 +2,7 @@ name: PDF dot 1 tai
 
 # PDF đợt 1 (Khoa 12/12/2026): tải tờ PDF của pauway-tianjin / voltgent / kaihua-genset, tách chữ (xpdf -table như
 # suppliers/sheet-datasheets.mjs, + -layout để soát). Chỉ chạy trên nhánh pdf-dot-1/**. KHÔNG lưu PDF, chỉ chữ.
-# Tối đa 3 máy (≤ 4 theo điều phối), mỗi host một yêu cầu / 2 s; 401 / 403 / 429 thì dừng NCC đó.
+# Đợt 1a (Khoa 13/12/2026): 6 NCC, tối đa 4 máy. Tối đa 4 máy (≤ 4 theo điều phối), mỗi host một yêu cầu / 2 s; 401 / 403 / 429 thì dừng NCC đó.
 on:
   push:
     branches: ['pdf-dot-1/**']
@@ -25,9 +25,9 @@ jobs:
     timeout-minutes: 345
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 4
       matrix:
-        id: [pauway-tianjin, voltgent, kaihua-genset]
+        id: [aosif, landtop-fuzhou, fdk-energy, wintpower, westinpower, longkai-power]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
