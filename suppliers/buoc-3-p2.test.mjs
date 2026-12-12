@@ -74,7 +74,10 @@ test("huadong n106: 'DC12 59A 10-32A' (Scania); agg-fuzhou / voltgent 'DC13 507A
 });
 
 test("ettes n146: ô hai mã '1104C-44TAG1/ 1104D-E44TAG 1 ★' không thành bản ghi, có ghi chú; jianghao 'Weichai Steyr P10' cũng vậy", () => {
-  const e = engines("ettes-power", 146, 51);
+  // Bảng tìm theo dòng nguyên văn (vị trí bảng dời khi PR dữ liệu 4 NCC bỏ 13 bảng ettes n106–118 đứng trước, 12/12/2026).
+  const ti = cn("ettes-power").specTables.findIndex((t) => +t.n === 146 && t.rows.some((l) => l.includes("1104C-44TAG1/ 1104D-E44TAG 1 ★")));
+  assert.ok(ti >= 0);
+  const e = engines("ettes-power", 146, ti);
   assert.ok(!e.r.some((o) => /1104C-44TAG1\//.test(o.model)));
   assert.ok(e.notes.some((x) => /không dựng được bản ghi/.test(x.reason) && /1104C-44TAG1\//.test(x.detail)));
   const j = engines("jianghao-genset", 104, 4);

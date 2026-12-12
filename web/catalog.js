@@ -2986,9 +2986,10 @@
   // added. `engine` / `alt`: the cell under the source's "Engine Model" / "Alternator Model" title (cellsOf of the row); only
   // that cell is read as the part, and only when it is a code. The outputs of such a table are read by its titles only.
   const HEADER_LINES = [
-    ...[["KDGC22S", "50Hz 3 phases+4 wires, 400/230V, pf 0.8."], ["KDGC27S1", "60Hz 3 phases+4 wires, 220/127V, pf 0.8."]].map(([first, hz]) => ({
+    // Bản cào 12/12/2026 (PR dữ liệu 4 NCC) ghi dòng mô tả 60 Hz là "generator set s" (dòng 168 của 137.md), chép nguyên văn.
+    ...[["KDGC22S", "sets", "50Hz 3 phases+4 wires, 400/230V, pf 0.8."], ["KDGC27S1", "set s", "60Hz 3 phases+4 wires, 220/127V, pf 0.8."]].map(([first, sets, hz]) => ({
       supplierId: "camda-generator", n: 137, header: "| Open Type | kVA | kW | kVA | kW", first, engine: 5, alt: 6,
-      add: [`| Camda diesel generator sets powered by Cummins, open type. ${hz}`, "| Genset Model | Standby power | Prime power | Engine Model | Alternator Model | Dimension L×W×H（mm) | Weight (kg)"] })),
+      add: [`| Camda diesel generator ${sets} powered by Cummins, open type. ${hz}`, "| Genset Model | Standby power | Prime power | Engine Model | Alternator Model | Dimension L×W×H（mm) | Weight (kg)"] })),
     { supplierId: "camda-generator", n: 158, header: "| Open Type | kVA | kW | kVA | kW", first: "KDGP8S", engine: 5,
       add: ["| Camda Diesel Generator Set s powered by Perkins, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8.", "| Genset Model | Standby power | Prime power | Engine Model | Dimension L×W×H（mm) | Weight (kg)"] },
     { supplierId: "camda-generator", n: 158, header: "| Open Type | kVA | kW | kVA | kW", first: "KDGP10S1", engine: 5,
