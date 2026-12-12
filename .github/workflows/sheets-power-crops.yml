@@ -14,6 +14,9 @@ on:
       ids:
         description: 'Mã tờ (cách / phẩy); trống = mọi tờ nhận'
         default: ''
+      rows:
+        description: 'Hàng cần cắt (khoá khung tờ, cách / phẩy)'
+        default: 'power'
   push:
     branches: ['ocr/*-powercrops']
 
@@ -30,6 +33,9 @@ jobs:
     timeout-minutes: 120
     env:
       DELAY: '6'
+      # Push nhánh `ocr/<ncc>-powercrops` không có inputs: đổi hai dòng này ở commit của nhánh đó để chạy riêng vài tờ / hàng.
+      PUSH_IDS: ''
+      PUSH_ROWS: 'power'
       RUN: ${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
@@ -56,17 +62,20 @@ jobs:
           echo "kết quả của ocr/$NCC-run $(git rev-parse FETCH_HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Crop power rows
         env:
-          IDS: ${{ inputs.ids }}
+          IN_IDS: ${{ inputs.ids }}
+          IN_ROWS: ${{ inputs.rows }}
         run: |
           mkdir -p "$RUNNER_TEMP/keep"
-          node suppliers/ocr-power-crops.mjs --ncc "$NCC" --dir "$RUNNER_TEMP/data/ocr-data/$NCC" --out "$RUNNER_TEMP/keep" --delay "$DELAY" ${IDS:+--ids "$IDS"} --summary "$GITHUB_STEP_SUMMARY"
+          IDS="${IN_IDS:-$PUSH_IDS}"; ROWS="${IN_ROWS:-$PUSH_ROWS}"
+          [[ "$ROWS" =~ ^[A-Za-z0-9,\ ]+$ ]] || { echo "rows lạ: $ROWS"; exit 1; }
+          node suppliers/ocr-power-crops.mjs --ncc "$NCC" --dir "$RUNNER_TEMP/data/ocr-data/$NCC" --out "$RUNNER_TEMP/keep" --delay "$DELAY" --rows "$ROWS" ${IDS:+--ids "$IDS"} --summary "$GITHUB_STEP_SUMMARY"
       - name: Push crops to a temporary branch
         if: always()
         env:
           TOKEN: ${{ github.token }}
         run: |
           cd "$RUNNER_TEMP/keep" 2>/dev/null || exit 0
-          find . -type f ! -regex '\./p[0-9]+/power-c[0-9]+-p[0-9]+-x[0-9]+-y[0-9]+\.png' -delete
+          find . -type f ! -regex '\./p[0-9]+/[A-Za-z0-9]+-c[0-9]+-p[0-9]+-x[0-9]+-y[0-9]+\.png' -delete
           [ -n "$(find . -type f)" ] || exit 0
           git init -q && git checkout -q -b crops
           git config user.name "genbid-ocr[bot]" && git config user.email "genbid-ocr@users.noreply.github.com"
