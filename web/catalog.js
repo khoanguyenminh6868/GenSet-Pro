@@ -2735,7 +2735,7 @@
         const mj = engineTable ? -1 : mesinCol(cells.length);
         let mesinRow = false;
         if (mj > 0 && ai < 0 && isCode(cells[mj]) && ((gi === mj && !isCode(cells[0])) || (gi === 0 && ei === mj))) { gi = 0; ei = mj; mesinRow = true; }
-        const orEng = OR_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
+        const orEng = OR_ENGINE_CELLS.find((x) => x.supplierId === s.id && (!x.n || x.n.includes(+t.n)) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
         if (orEng) { note(t, ti, ri, "một ô ghi hai mã", cells[orEng.engCell]); ai = ei; ei = -1; }
         const bareEng = BARE_ENGINE_CELLS.find((x) => x.supplierId === s.id && x.n.includes(+t.n) && headerText.includes(x.header) && x.code.test(String(cells[x.engCell] ?? "").trim()) && ei === x.altCell && ai < 0);
         if (bareEng) { ai = ei; ei = bareEng.engCell; }
@@ -3476,7 +3476,10 @@
   // Twin-engine sets read as ONE engine record carrying `units` (baifa n101–n106 TWIN, "2*TAD1355GE"; catalog-doc-4, điều phối 24/11/2026).
   // An explicit list: tecnogen and green-power still give no record for "2 x …" cells (their own tests say so).
   const TWIN_ENGINE_SUPPLIERS = ["baifa-power"];
-  const OR_ENGINE_CELLS = [{ supplierId: "xingguang-jiangsu", n: [108], engCell: 2, altCell: 3, code: /^[A-Z\d]+或[A-Z\d]+$/, header: "柴油机型号Motor Type", why: "điều phối 21/11/2026" }];
+  // n: null = any page of the supplier (trinh-cao-vong-link, điều phối 12/12/2026): a crawl numbers the pages again, so the
+  // jsxggx.com page of n108 became n200 when starlightgenset.com was added and STC-12 / STC-15 went back to the engine's role
+  // (role swap). The header then names BOTH cells side by side, word for word, so no other table of the supplier matches.
+  const OR_ENGINE_CELLS = [{ supplierId: "xingguang-jiangsu", n: null, engCell: 2, altCell: 3, code: /^[A-Z\d]+或[A-Z\d]+$/, header: "柴油机型号Motor Type | 发电机型号Gen Type", why: "điều phối 21/11/2026; mọi số trang: điều phối 12/12/2026" }];
   // Rows whose alternator code was read as the engine (no-nho-bo-doc, brief điều phối 12/12/2026 mục 2; soát #1453: engine_model of the set
   // doc held an alternator's model). An explicit list of tables (supplier + n + a header text), not a rule:
   // - `noEngine`: the row's engine cell is no code (OCR "WP6D l 32E200", "R6 l 05AZLDS1", "NT AA855-G7 A"; "SP344CC" that isCode leaves

@@ -121,3 +121,16 @@ test("xingguang n108: ô động cơ hai mã 'ZS1110或295D' → không bản gh
   const other = { ...only(cn("xingguang-jiangsu"), 108), id: "ncc-khac" };
   assert.ok(C.fromSupplier(other).some((o) => o.kind === "engine" && o.model === "STC-12"));
 });
+
+test("xingguang: OR_ENGINE_CELLS áp cả khi lượt cào đánh số lại trang (n108 → n200); tiêu đề thiếu cột đầu phát liền sau thì không", () => {
+  const s = only(cn("xingguang-jiangsu"), 108);
+  const renum = { ...s, specTables: s.specTables.map((t) => ({ ...t, n: 200 })), sources: s.sources.map((x) => (x.n === 108 ? { ...x, n: 200 } : x)) };
+  const r = C.fromSupplier(renum);
+  for (const m of ["STC-12", "STC-15"]) {
+    assert.ok(!r.some((o) => o.kind === "engine" && o.model === m), m);
+    assert.ok(r.some((o) => o.kind === "alternator" && o.model === m && o.n === 200), m);
+  }
+  // Tiêu đề không có "柴油机型号Motor Type | 发电机型号Gen Type" liền nhau: danh sách không áp (luật nhãn chặt).
+  const loose = { ...renum, specTables: renum.specTables.map((t) => ({ ...t, header: (t.header || []).map((h) => h.replace("| 发电机型号Gen Type", "| Gen Type")) })) };
+  assert.ok(C.fromSupplier(loose).some((o) => o.kind === "engine" && o.model === "STC-12"));
+});
