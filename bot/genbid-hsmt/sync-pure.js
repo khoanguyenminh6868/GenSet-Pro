@@ -1362,18 +1362,19 @@ function investorDoc({ code, detail, row, areas = [], agencies = [], types = [],
     fetchedAt: at, src: url,
   };
 }
-// Mã cần lấy trong lượt: chưa có doc (chủ đầu tư mới); đã thử trong tháng mà lỗi (tried) thì để tháng sau. Bộ nhớ Khoa
-// 12/12/2026 (#1496): thông tin đơn vị lấy MỘT lần rồi chỉ chủ đầu tư mới; refreshDays > 0 (mặc định tắt) thì lấy lại cả doc
-// cũ hơn ngần ấy ngày. Doc "không có trên trang" (notFound) cũng tính là đã lấy.
-function investorTargets(codes, have, { now = Date.now(), refreshDays = 0, tried = {} } = {}) {
+// Mã cần lấy: CHỈ mã chưa có doc (Khoa 12/12/2026 qua điều phối: lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI;
+// không làm mới bản đã có). Doc "không có trên trang" (notFound) cũng tính là đã lấy. Mã lỗi gần đây (tried[id] = { at, why })
+// thử lại sau INVESTOR_RETRY_DAYS ngày.
+const INVESTOR_RETRY_DAYS = 7;
+function investorTargets(codes, have, { now = Date.now(), tried = {} } = {}) {
   const out = [], seen = new Set();
   for (const c of codes || []) {
     const id = investorId(c);
-    if (!id || seen.has(id) || tried[id]) continue;
+    if (!id || seen.has(id)) continue;
     seen.add(id);
-    const d = have?.[id];
-    const old = d && refreshDays > 0 && !(now - (Date.parse(d.fetchedAt) || 0) < refreshDays * 864e5);
-    if (!d || old) out.push(id);
+    const t = tried?.[id], at = Date.parse(t?.at || "");
+    if (t && Number.isFinite(at) && now - at < INVESTOR_RETRY_DAYS * 864e5) continue;
+    if (!have?.[id]) out.push(id);
   }
   return out;
 }
@@ -1387,20 +1388,14 @@ function investorCodesOf(bidhist, tenders) {
 }
 // Bản mới thay bản cũ? Không: lượt làm mới mà trang không còn thấy mã (notFound) thì GIỮ bản cũ có dữ liệu (lỗi giữ bản cũ).
 const investorKeep = (old, fresh) => (!fresh || (fresh.notFound && old && !old.notFound) ? null : fresh);
-// Lịch (Khoa duyệt 12/12/2026): mỗi tháng một lượt, từ ngày làm việc đầu tháng (thứ Hai–Sáu theo giờ VN), SAU lượt Sync theo lịch
-// của ngày (mốc đầu tiên đã Sync ở máy nào cũng được), không bắt đầu khi mốc Sync kế tiếp còn < gapMin phút. Chạy dở thì lượt sau
-// làm tiếp (mã đã lấy không lấy lại); tháng chưa xong mà sang tháng mới thì lượt tháng mới tự gồm phần còn thiếu. Hai máy:
-// round = investorround/current { month, host, leaseUntil, doneAt }; máy khác giữ khoá còn hạn thì chờ.
-// Trả { due, why, month }.
+// Lịch (Khoa 12/12/2026 qua điều phối: KHÔNG lịch tháng): chạy SAU lượt Sync theo lịch trong ngày (máy nào Sync cũng được), ngày
+// làm việc, không bắt đầu khi mốc Sync kế còn < gapMin phút; máy khác giữ khoá investorround/current còn hạn thì chờ. Lần đầu lấy
+// mọi chủ đầu tư đang có (nhiều lượt 20 phút, lượt sau làm tiếp); sau đó lượt chỉ có việc khi có mã mới. Trả { due, why }.
 function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10", "18:10"], round = null, host = "", lastSync = "", gapMin = 30 } = {}) {
   const vn = new Date(now + offsetH * 3600e3), y = vn.getUTCFullYear(), m = vn.getUTCMonth(), d = vn.getUTCDate(), dow = vn.getUTCDay();
-  const p2 = (n) => String(n).padStart(2, "0"), month = `${y}-${p2(m + 1)}`, today = `${month}-${p2(d)}`;
-  const no = (why) => ({ due: false, why, month });
+  const p2 = (n) => String(n).padStart(2, "0"), today = `${y}-${p2(m + 1)}-${p2(d)}`;
+  const no = (why) => ({ due: false, why });
   if (dow === 0 || dow === 6) return no("cuối tuần");
-  let first = 1;
-  while ([0, 6].includes(new Date(Date.UTC(y, m, first)).getUTCDay())) first++;
-  if (d < first) return no("chưa tới ngày làm việc đầu tháng");
-  if (round && round.month === month && round.doneAt) return no(`tháng ${month} đã xong`);
   const mins = vn.getUTCHours() * 60 + vn.getUTCMinutes(), at = (s) => { const [h, mm] = String(s).split(":").map(Number); return h * 60 + mm; };
   const sorted = [...slots].sort((a, b) => at(a) - at(b));
   if (!sorted.length || mins < at(sorted[0])) return no("chờ Sync đầu ngày");
@@ -1408,11 +1403,11 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
   const next = sorted.find((s) => at(s) > mins);
   if (next && at(next) - mins < gapMin) return no(`sắp tới Sync ${next}`);
   if (round && round.host && round.host !== host && Date.parse(round.leaseUntil) > now) return no(`máy ${round.host} đang làm`);
-  return { due: true, why: "", month };
+  return { due: true, why: "" };
 }
 
 module.exports = {
-  INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
+  INVESTOR_RETRY_DAYS, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

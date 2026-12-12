@@ -301,7 +301,7 @@
     };
   }
 
-  // ---------- Thông tin đơn vị từ trang công khai muasamcong (investor/<mã>, bot lấy mỗi tháng; Khoa duyệt 12/12/2026) ----------
+  // ---------- Thông tin đơn vị từ trang công khai muasamcong (investor/<mã>, bot lấy một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026) ----------
   // Mỗi mã của nhóm (MST hay mã z… như nguồn ghi, KHÔNG gộp mã z… của chi nhánh) một mục: "ok" có doc, "notFound" trang không có
   // mã đó, "none" bot chưa lấy (hay trang chưa tải xong investor: loading). Không có mã nào → nhóm không lấy được.
   const infoId = (c) => String(c || "").trim().replace(/^vn/i, "");
@@ -443,7 +443,7 @@
       return items.map((x) => h`<div class="invaddr">${raw(items.length > 1 ? h`<span class="muted small">${x.code}:</span> ` : "")}${raw(
         x.state === "ok" ? (x.address ? h`${x.address} ${raw(gotAt(x))}` : h`<span class="muted">Trang muasamcong không ghi địa chỉ</span> ${raw(gotAt(x))}`)
         : x.state === "notFound" ? h`<span class="muted">Trang công khai muasamcong không có mã này</span> ${raw(gotAt(x))}`
-        : x.state === "loading" ? h`<span class="muted">Đang tải...</span>` : h`<span class="muted">Chưa lấy (bot lấy thông tin chủ đầu tư mới mỗi tháng một lần)</span>`)}</div>`).join("");
+        : x.state === "loading" ? h`<span class="muted">Đang tải...</span>` : h`<span class="muted">Chưa lấy (bot lấy thông tin chủ đầu tư mới sau lượt Sync)</span>`)}</div>`).join("");
     }
     function unitHtml(items) {
       const ok = items.filter((x) => x.state === "ok");

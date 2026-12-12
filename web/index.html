@@ -1692,7 +1692,7 @@ const INV = () => (invScr ||= window.GenbidInvestor.screen({
   load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
   sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.investorInfo],
-  // Thông tin đơn vị chủ đầu tư (investor/<mã>, bot lấy từ trang công khai muasamcong mỗi tháng; Khoa 12/12/2026): tải khi mở màn.
+  // Thông tin đơn vị chủ đầu tư (investor/<mã>, bot lấy từ trang công khai muasamcong một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026): tải khi mở màn.
   info: () => state.investorInfo, loadInfo: () => loadInvestorInfo(),
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
   // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).

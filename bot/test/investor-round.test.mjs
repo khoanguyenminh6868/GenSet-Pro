@@ -1,4 +1,5 @@
-// Thông tin chủ đầu tư hằng tháng (genbid-sync.js investors, Khoa duyệt 12/12/2026): hàm thuần ở sync-pure.js. Dữ liệu chi tiết
+// Thông tin đơn vị chủ đầu tư (genbid-sync.js investors, Khoa 12/12/2026: lấy một lần, sau đó chỉ chủ đầu tư mới, không lịch tháng):
+// hàm thuần ở sync-pure.js. Dữ liệu chi tiết
 // dưới đây có CẤU TRÚC như phản hồi thật của muasamcong (đo trên GitHub Actions 12/12/2026); giá trị là dữ liệu GIẢ có nhãn,
 // trừ tên trường.
 import test from "node:test";
@@ -10,12 +11,14 @@ const P = createRequire(import.meta.url)("../genbid-hsmt/sync-pure.js");
 const vn = (s) => Date.parse(s.replace(" ", "T") + ":00+07:00");
 const SLOTS = ["10:10", "14:10", "18:10"];
 
-test("lịch: ngày làm việc đầu tháng, sau Sync của ngày, không cuối tuần, không sát mốc Sync kế", () => {
+test("lịch: sau Sync của ngày, không cuối tuần, không sát mốc Sync kế (không lịch tháng)", () => {
   // 01/12/2026 là thứ Ba.
   const at = (t, o = {}) => P.investorDue({ now: vn(t), slots: SLOTS, host: "PC1", lastSync: "2026-12-01 10:10", ...o });
   assert.equal(at("2026-12-01 09:00").why, "chờ Sync đầu ngày");
   assert.equal(at("2026-12-01 10:30", { lastSync: "2026-11-30 18:10" }).why, "Sync hôm nay chưa chạy xong");
-  assert.deepEqual(at("2026-12-01 10:30"), { due: true, why: "", month: "2026-12" });
+  assert.deepEqual(at("2026-12-01 10:30"), { due: true, why: "" });
+  // Giữa tháng cũng chạy (có chủ đầu tư mới là lấy), không chờ đầu tháng.
+  assert.equal(at("2026-12-16 10:30", { lastSync: "2026-12-16 10:10" }).due, true);
   assert.equal(at("2026-12-01 13:50").why, "sắp tới Sync 14:10");
   assert.equal(at("2026-12-01 13:30").due, true);
   // Mốc 14:10 đã Sync (máy bật buổi chiều): vẫn tính là sau Sync của ngày.
@@ -23,18 +26,11 @@ test("lịch: ngày làm việc đầu tháng, sau Sync của ngày, không cu�
   assert.equal(at("2026-12-01 19:00", { lastSync: "2026-12-01 18:10" }).due, true);
 });
 
-test("lịch: cuối tuần, tháng bắt đầu bằng cuối tuần, tháng đã xong, sang tháng mới", () => {
-  // 01/11/2026 là Chủ nhật: ngày làm việc đầu tháng là thứ Hai 02/11.
-  assert.equal(P.investorDue({ now: vn("2026-11-01 11:00"), lastSync: "2026-11-01 10:10" }).why, "cuối tuần");
+test("lịch: cuối tuần không; lượt trước đã xong (doneAt) không chặn lượt sau (có mã mới thì lấy)", () => {
+  assert.equal(P.investorDue({ now: vn("2026-11-01 11:00"), lastSync: "2026-11-01 10:10" }).why, "cuối tuần"); // Chủ nhật
   assert.equal(P.investorDue({ now: vn("2026-12-05 11:00"), lastSync: "2026-12-05 10:10" }).why, "cuối tuần"); // thứ Bảy
-  assert.equal(P.investorDue({ now: vn("2026-11-02 11:00"), lastSync: "2026-11-02 10:10" }).due, true);
-  const done = { month: "2026-12", doneAt: "2026-12-01T08:00:00Z", host: "PC1" };
-  assert.equal(P.investorDue({ now: vn("2026-12-02 11:00"), lastSync: "2026-12-02 10:10", round: done }).why, "tháng 2026-12 đã xong");
-  // Sang tháng: bản ghi tháng trước (xong hay dở) không chặn tháng mới.
-  assert.equal(P.investorDue({ now: vn("2027-01-01 11:00"), lastSync: "2027-01-01 10:10", round: done }).due, true);
-  assert.equal(P.investorDue({ now: vn("2027-01-01 11:00"), lastSync: "2027-01-01 10:10", round: { month: "2026-12", host: "PC2", leaseUntil: "2026-12-30T00:00:00Z" } }).due, true);
-  // Chưa xong tháng trước, đã qua ngày đầu: ngày làm việc sau vẫn làm tiếp.
-  assert.equal(P.investorDue({ now: vn("2026-12-03 11:00"), lastSync: "2026-12-03 10:10", round: { month: "2026-12", host: "PC1" } }).due, true);
+  const done = { doneAt: "2026-12-01T08:00:00Z", host: "PC1", leaseUntil: "2026-12-01T08:00:00Z" };
+  assert.equal(P.investorDue({ now: vn("2026-12-02 11:00"), lastSync: "2026-12-02 10:10", round: done }).due, true);
 });
 
 test("lịch: hai máy — máy khác giữ khoá còn hạn thì chờ, hết hạn thì làm tiếp; chính máy mình thì làm tiếp", () => {
@@ -45,16 +41,18 @@ test("lịch: hai máy — máy khác giữ khoá còn hạn thì chờ, hết h
   assert.equal(P.investorDue({ ...base, round: { month: "2026-12", host: "PC1", leaseUntil: lease } }).due, true);
 });
 
-test("mã cần lấy: chưa có doc (mới); doc đã có không lấy lại (Khoa #1496); lỗi trong tháng để tháng sau; chạy dở làm tiếp", () => {
+test("mã cần lấy: CHỈ mã chưa có doc; bản đã có (kể cả rất cũ) không lấy lại; mã lỗi thử lại sau 7 ngày; chạy dở làm tiếp", () => {
+  const now = Date.parse("2026-12-12T00:00:00Z");
   const codes = ["0100109106", "vn0100109106", "z000055565", "0105470482-001", "", null, "bad code!", "2601162707"];
-  const have = { "0100109106": { fetchedAt: "2026-01-01T00:00:00Z" }, "2601162707": { notFound: true, fetchedAt: "2026-12-01T00:00:00Z" } };
-  // "vn" bỏ, trùng mã chỉ một lần; mã rác bỏ; z… và mã chi nhánh -001 mỗi mã một doc (không gộp).
-  assert.deepEqual(P.investorTargets(codes, have), ["z000055565", "0105470482-001"]);
-  assert.deepEqual(P.investorTargets(codes, have, { tried: { z000055565: "lỗi mạng" } }), ["0105470482-001"]);
-  // Chạy dở: phần đã lấy có doc → lượt sau chỉ còn phần chưa lấy.
-  assert.deepEqual(P.investorTargets(codes, { ...have, z000055565: { fetchedAt: "2026-12-01T00:00:00Z" } }), ["0105470482-001"]);
-  // Tuỳ chọn làm mới (mặc định tắt): bản cũ hơn 30 ngày lấy lại.
-  assert.deepEqual(P.investorTargets(codes, have, { refreshDays: 30, now: Date.parse("2026-12-12T00:00:00Z") }), ["0100109106", "z000055565", "0105470482-001"]);
+  const have = { "0100109106": { fetchedAt: "2025-01-01T00:00:00Z" }, "2601162707": { notFound: true, fetchedAt: "2026-12-01T00:00:00Z" } };
+  // "vn" bỏ, trùng mã chỉ một lần; mã rác bỏ; z… và mã chi nhánh -001 mỗi mã một doc (không gộp); bản 2025 không làm mới.
+  assert.deepEqual(P.investorTargets(codes, have, { now }), ["z000055565", "0105470482-001"]);
+  // Lỗi 2 ngày trước: chưa thử lại; lỗi 8 ngày trước: thử lại; dữ liệu tried hỏng: thử lại.
+  assert.deepEqual(P.investorTargets(codes, have, { now, tried: { z000055565: { at: "2026-12-10T00:00:00Z", why: "lỗi mạng" } } }), ["0105470482-001"]);
+  assert.deepEqual(P.investorTargets(codes, have, { now, tried: { z000055565: { at: "2026-12-04T00:00:00Z", why: "lỗi mạng" } } }), ["z000055565", "0105470482-001"]);
+  assert.deepEqual(P.investorTargets(codes, have, { now, tried: { z000055565: "chuỗi cũ" } }), ["z000055565", "0105470482-001"]);
+  // Chạy dở: phần đã lấy có doc → lượt sau chỉ còn phần chưa lấy; hết mã mới → [].
+  assert.deepEqual(P.investorTargets(codes, { ...have, z000055565: { fetchedAt: "2026-12-01T00:00:00Z" } }, { now }), ["0105470482-001"]);
   assert.deepEqual(P.investorTargets([], have), []);
 });
 

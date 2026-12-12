@@ -10,8 +10,8 @@
 //   node genbid-sync.js history [--max N] [--pages N] [--full] [--profile hist]   every "máy phát điện" tender with its
 //                                                      bidders and prices into bidhist/<TBMT> (by hand only, not part of Sync)
 //   node genbid-sync.js history-config [--max N] [--profile x]   read the HSMT of past tenders that name no power (config)
-//   node genbid-sync.js investors [--last-sync S] [--codes A,B --dry]   monthly round: investor/<mã> from muasamcong's public
-//                                                      "Tổ chức, cá nhân được phê duyệt" page (GenBid-Bot.ps1 starts it)
+//   node genbid-sync.js investors [--last-sync S] [--codes A,B --dry]   investor/<mã> of investors not yet read, from muasamcong's
+//                                                      public "Tổ chức, cá nhân được phê duyệt" page (GenBid-Bot.ps1 starts it after a Sync)
 //   node genbid-sync.js specs-plan (--key K | --file F) [--fake answers.json]   check only: Chương V in parts (and the join of fake answers)
 //   node genbid-sync.js specs [--max N] [--key K] [--model sonnet] [--profile x]   tenders without an analysis: Chương V to the
 //                                                      file list (tab Tổng quan) and its technical specs to analysis/<TBMT>
@@ -2471,15 +2471,16 @@ async function runFinish() {
   return lines.join("; ") || "không có kết quả";
 }
 
-// ---------- Thông tin chủ đầu tư hằng tháng (Khoa duyệt 12/12/2026; hàm thuần ở sync-pure.js investor*) ----------
-// GenBid-Bot.ps1 giao lượt "investors:<tháng>" ở làn trình duyệt khi không có Sync / Lấy tệp chờ; lệnh tự xét lịch (investorDue),
-// giữ khoá investorround/current để hai máy không cùng làm, lấy tối đa --budget-min phút (mặc định 20) rồi trả trình duyệt cho
-// Sync / Lấy tệp; lượt sau làm tiếp phần còn lại. Đọc trang công khai như người dùng (mở trang, bấm tab, gõ mã, bấm tên), giãn
-// cách INVESTOR_GAP_MS giữa hai đơn vị; xác minh / CAPTCHA / 401 / 403 / 429 thì dừng cả lượt, không thử lách. Lỗi một đơn vị:
-// không ghi gì (bản cũ nếu có vẫn giữ), ghi vào `tried` của tháng để tháng sau thử lại. Không dùng Claude / AI.
+// ---------- Thông tin đơn vị chủ đầu tư (Khoa duyệt 12/12/2026; hàm thuần ở sync-pure.js investor*) ----------
+// KHÔNG lịch tháng (Khoa 12/12/2026 qua điều phối): lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI chưa có bản
+// ghi; không làm mới bản đã có. GenBid-Bot.ps1 giao lượt "investors:new" ở làn trình duyệt sau Sync khi không có Sync / Lấy tệp
+// chờ; lệnh tự xét (investorDue), giữ khoá investorround/current để hai máy không cùng làm, lấy tối đa --budget-min phút (mặc định
+// 20) rồi trả trình duyệt; lượt sau làm tiếp phần còn lại. Đọc trang công khai như người dùng (mở trang, bấm tab, gõ mã, bấm tên),
+// giãn cách INVESTOR_GAP_MS giữa hai đơn vị; xác minh / CAPTCHA / 401 / 403 / 429 thì dừng cả lượt, không thử lách. Lỗi một đơn
+// vị: không ghi gì (bản cũ nếu có vẫn giữ), ghi vào `tried` để thử lại sau INVESTOR_RETRY_DAYS ngày. Không dùng Claude / AI.
 //   node genbid-sync.js investors [--last-sync "<yyyy-MM-dd HH:mm>"] [--host X] [--budget-min 20] [--force]
 //   node genbid-sync.js investors --codes 0100109106,z000055565 --dry   đọc thử vài mã, in doc, không đọc / ghi web
-const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { month, doneAt, nextAt } của máy này (GenBid-Bot.ps1 đọc)
+const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { checkedSync, nextAt } của máy này (GenBid-Bot.ps1 đọc)
 const INVESTOR_GAP_MS = 5000;
 class SiteStop extends Error {}
 async function investorCodes() {
@@ -2521,17 +2522,16 @@ async function runInvestors() {
   const host = typeof opt("host") === "string" ? opt("host") : (process.env.COMPUTERNAME || os.hostname()).replace(/[^A-Za-z0-9_\-]/g, "-");
   const budget = 60e3 * (Number(opt("budget-min")) || 20), start = Date.now();
   const local = readJson(INVESTOR_FILE, {}) || {};
-  let round = null, month = "", targets = sample || [], have = {};
+  const lastSync = [typeof opt("last-sync") === "string" ? opt("last-sync") : "", readJson(SCHEDULE_FILE, {})?.last || ""].sort().pop();
+  let round = null, targets = sample || [], have = {};
   if (!sample) {
     round = (await doc("investorround", "current")) || null;
-    const lastSync = [typeof opt("last-sync") === "string" ? opt("last-sync") : "", readJson(SCHEDULE_FILE, {})?.last || ""].sort().pop();
-    const due = opt("force") ? { due: true, month: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7) } : investorDue({ round, host, lastSync });
-    month = due.month;
+    const due = opt("force") ? { due: true } : investorDue({ round, host, lastSync });
     if (!due.due) {
-      writeJson(INVESTOR_FILE, { month, doneAt: round?.month === month && round?.doneAt ? round.doneAt : local.month === month ? local.doneAt || "" : "", nextAt: new Date(Date.now() + 30 * 60e3).toISOString() });
+      writeJson(INVESTOR_FILE, { checkedSync: local.checkedSync || "", nextAt: new Date(Date.now() + 30 * 60e3).toISOString() });
       return `Chủ đầu tư: chưa tới lượt (${due.why})`;
     }
-    if (round?.month !== month) round = { month, tried: {} };
+    round = { tried: {}, ...(round || {}) };
     // Khoá hai máy: ghi tên máy + hạn, đọc lại; máy khác ghi đè trước thì nhường.
     const leaseUntil = new Date(Date.now() + budget + 10 * 60e3).toISOString();
     await post([{ coll: "investorround", id: "current", data: { ...round, host, leaseUntil, startedAt: now() } }]);
@@ -2540,8 +2540,7 @@ async function runInvestors() {
     if (back?.host !== host) return `Chủ đầu tư: máy ${back?.host} đang làm, nhường`;
     round = back;
     have = Object.fromEntries((await allDocs("investor")).map((d) => [d.id, d.data]));
-    const refreshDays = Number(process.env.GENBID_INVESTOR_REFRESH_DAYS || 0);
-    targets = investorTargets(await investorCodes(), have, { refreshDays, tried: round.tried || {} });
+    targets = investorTargets(await investorCodes(), have, { tried: round.tried || {} });
   }
   const tried = { ...(round?.tried || {}) }, rows = [], lines = [];
   let stop = "", done = 0, missing = 0, failed = 0, streak = 0, i = 0;
@@ -2576,8 +2575,8 @@ async function runInvestors() {
           if (e instanceof SiteStop) { stop = e.message; break; }
           if (stop) break;
           failed++; streak++;
-          tried[code] = `${now()} ${String(e.message).split("\n")[0].slice(0, 120)}`;
-          log(`  ${code}: lỗi ${tried[code]}`);
+          tried[code] = { at: now(), why: String(e.message).split("\n")[0].slice(0, 120) };
+          log(`  ${code}: lỗi ${tried[code].why}`);
           if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
         }
         if (!dry && rows.length >= 20) await post(rows.splice(0));
@@ -2589,12 +2588,13 @@ async function runInvestors() {
   const left = targets.length - done - missing - failed;
   if (!sample && !dry) {
     const finished = !stop && left <= 0;
-    await post([{ coll: "investorround", id: "current", data: { ...round, month, host, tried, leaseUntil: now(), lastRunAt: now(),
+    await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, leaseUntil: now(), lastRunAt: now(), left: Math.max(0, left),
       ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : {}) } }]);
-    // Bị chặn (xác minh, 401 / 403 / 429): máy này thôi thử trong 12 giờ.
-    writeJson(INVESTOR_FILE, { month, doneAt: finished ? now() : "", nextAt: stop ? new Date(Date.now() + 12 * 3600e3).toISOString() : "" });
+    // Hết mã mới sau mốc Sync này: GenBid-Bot.ps1 thôi khởi động lượt tới khi có Sync mới (checkedSync). Bị chặn (xác minh, 401 /
+    // 403 / 429): máy này thôi thử trong 12 giờ.
+    writeJson(INVESTOR_FILE, { checkedSync: finished ? lastSync : "", nextAt: stop ? new Date(Date.now() + 12 * 3600e3).toISOString() : "" });
   }
-  return `Chủ đầu tư${month ? ` ${month}` : ""}: ${targets.length} mã cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
+  return `Chủ đầu tư: ${targets.length} mã mới cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
 }
 
 // ---------- main ----------

@@ -67,18 +67,18 @@ Tìm thông số NCC (cần biến `FIRECRAWL_KEY` trên Vercel: Settings → En
   máy bật lại sau đó không chạy bù mốc đó.
 - Sandbox thức vì yêu cầu web trong ngày thường mà mốc gần nhất chưa ai Sync thì cũng chạy bù mốc đó, như máy Windows.
 
-## Thông tin chủ đầu tư hằng tháng (Khoa 12/12/2026)
+## Thông tin đơn vị chủ đầu tư (Khoa 12/12/2026: lấy một lần, sau đó chỉ chủ đầu tư mới)
 - `genbid-sync.js investors` lấy thông tin ĐƠN VỊ từ trang công khai muasamcong "Tổ chức, cá nhân được phê duyệt" (tab Chủ đầu
   tư → tìm mã → trang chi tiết; đọc phản hồi JSON trang tự tải) vào `investor/<mã>` (mã như bidhist ghi: MST, MST-3 số, mã z…;
   không gộp), kèm `fetchedAt` + `src`. Không lưu người đại diện / số di động / email. Không dùng Claude.
-- Lịch: `GenBid-Bot.ps1` giao lượt `investors:<tháng>` ở làn trình duyệt khi không có Sync / Lấy tệp chờ, tối đa mỗi 10 phút
-  (`InvestorDays`, mặc định thứ Hai–Sáu); lệnh tự xét `investorDue` (sync-pure.js): từ ngày làm việc đầu tháng, sau Sync của ngày,
-  không sát mốc Sync kế (30 phút), khoá hai máy `investorround/current` (máy khác còn hạn thì nhường). Mỗi lượt ≤ 20 phút, kiểm
-  yêu cầu Sync / Lấy tệp mỗi 4 đơn vị; lượt sau làm tiếp. Sandbox chạy cùng vòng lịch nên Vercel Cron (đánh thức lúc Sync) cũng
-  đưa nó vào lượt này khi mọi máy Windows tắt.
-- Tháng đầu lấy mọi mã chưa có doc; tháng sau chỉ mã mới (bộ nhớ Khoa #1496: thông tin đơn vị lấy một lần). Lấy lại doc cũ hơn N
-  ngày: biến `GENBID_INVESTOR_REFRESH_DAYS` (mặc định 0 = tắt). Lỗi một mã: không ghi (bản cũ giữ), vào `tried` của tháng, tháng
-  sau thử lại. Xác minh / CAPTCHA / 401 / 403 / 429: dừng lượt, `stopWhy` ở `investorround/current`, máy đó thôi thử 12 giờ.
+- KHÔNG lịch tháng, không làm mới bản đã có: chỉ mã CHƯA có `investor/<mã>` (lần đầu: mọi chủ đầu tư đang có, 765 mã; sau đó: chủ
+  đầu tư mới xuất hiện trong bidhist / danh sách gói). `GenBid-Bot.ps1` giao lượt `investors:new` ở làn trình duyệt khi không có
+  Sync / Lấy tệp chờ, tối đa mỗi 10 phút (`InvestorDays`, mặc định thứ Hai–Sáu); lệnh tự xét `investorDue` (sync-pure.js): sau Sync
+  của ngày, không sát mốc Sync kế (30 phút), khoá hai máy `investorround/current`. Mỗi lượt ≤ 20 phút, kiểm yêu cầu Sync / Lấy tệp
+  mỗi 4 đơn vị; lượt sau làm tiếp. Hết mã mới thì ghi `checkedSync` = mốc Sync đó vào `.genbid-investors.json`, bot chờ mốc Sync kế.
+  Sandbox chạy cùng vòng nên Vercel Cron (đánh thức lúc Sync) cũng đưa nó vào lượt này khi mọi máy Windows tắt.
+- Lỗi một mã: không ghi (bản cũ giữ), vào `tried`, thử lại sau 7 ngày. Xác minh / CAPTCHA / 401 / 403 / 429: dừng lượt, `stopWhy`
+  ở `investorround/current`, máy đó thôi thử 12 giờ.
 - Đo trên GitHub Actions 12/12/2026 (chính mã bot, `--codes … --dry`): ~15,6 giây / đơn vị (giãn cách 5 giây), không gặp xác minh.
 
 ## Sổ tiền API chung
