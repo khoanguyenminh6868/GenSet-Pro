@@ -1,0 +1,98 @@
+dòng tổ máy	động cơ	số dòng	dòng không có bản ghi động cơ	công suất dòng không động cơ khác
+acepow-fuan|APC120	6BTAA5.9-G12	2	1	có
+acepow-fuan|APW30	WP2.3D40E200	3	1	có
+acepow-fuan|APYD12	YD4KD	3	1	
+energy-gruppi|EY100F	NEF45 TM2A	2	1	
+energy-gruppi|EY150P	1106A 70TAG2	2	1	
+energy-gruppi|EY200P	1106A 70TAG4	2	1	
+energy-gruppi|EY250S	DC09 072A	2	1	
+energy-gruppi|EY30P	1103A-33G	2	1	
+energy-gruppi|EY350VO	TAD 1342GE-B	2	1	
+energy-gruppi|EY450P	2506A-E15TAG1	2	1	
+energy-gruppi|EY500P	2506C-E15TAG2	2	1	
+energy-gruppi|EY60P	1103A-33TG2	2	1	
+energy-gruppi|EY625S	DC16 093A	2	1	
+energy-gruppi|EY700P	2806A-E18TTAG4	2	1	
+energy-gruppi|EY900P	4008-TAG1A	2	1	
+fengmao-weifang|16GF	4B3.9-G1	2	1	
+fengmao-weifang|20GF	4B3.9-G1	2	1	
+fengmao-weifang|22GF	4B3.9-G1	2	1	có
+fengmao-weifang|24GF	4BT3.9-G1	2	1	có
+fengmao-weifang|28GF	4BT3.9-G1	2	1	
+fengmao-weifang|32GF	4BT3.9-G1	2	1	
+fengmao-weifang|34GF	4BT3.9-G1	2	1	
+fudiankang-hunan|FDKCC1500/H1	KTA50-G8	2	1	
+fudiankang-hunan|FDKCC350/H1	NTA855-G1B	2	1	
+fudiankang-hunan|FDKCD206V2/H1	6CTA8.3-G2	2	1	
+fudiankang-hunan|FDKCD50/H1	4BTA3.9G2	2	1	
+fudiankang-hunan|FDKM825/H1	S6R2-PTAA-C	2	1	
+fudiankang-hunan|FDKP88/H1	1104A-44TG2	2	1	
+green-power-generators|GP11SH/YSV	3TNV80F	2	1	có
+green-power-generators|GP18SH/YSV	3TNV88F	2	1	có
+interpower-international|GFE145BSC	6M11G2D0/S	2	1	có
+interpower-international|GFE20BMC	4M06G20/5	2	1	có
+interpower-international|GFE220BSC	6M16G2D0/S	2	1	có
+interpower-international|GFE275BSC	6M16G6D0/S	2	1	có
+interpower-international|GFE350BSC	6M16G350/5	2	1	có
+interpower-international|GFE440BSC	6M21G440/5	2	1	có
+interpower-international|GFE50BSC	4M06G50/5	2	1	có
+interpower-international|GFE560BSC	6M21G550/5	2	1	có
+interpower-international|GFE724BSC	6M33G715/5	2	1	có
+interpower-international|GFE830BSC	6M33G825/5	2	1	có
+interpower-international|GFE88BSC	4M10G88/5	2	1	có
+kingway-power|KGD250B	SC9D340D2	2	1	
+landtop-fuzhou|LTP220P	1206A-E70TTAG1	3	2	
+landtop-fuzhou|LTP41Q	QC4105D	2	1	
+landtop-fuzhou|LTP44KF	M N4100ZDS-42	4	2	
+landtop-fuzhou|LTP48Q	QC4105D	2	1	
+longkai-power|LG280C	QSNT-G2	2	1	có
+sanq-power|SQWD1030	WD327TAD82	2	1	
+sanq-power|SQWD1100	WD327TAD88	2	1	
+sanq-power|SQWD1170	WD327TAD92	2	1	
+sanq-power|SQWD138	WD129D11	2	1	
+sanq-power|SQWD165	WD150D15	2	1	
+sanq-power|SQWD200	WD129TD16	2	1	
+sanq-power|SQWD250	WD129TD17	2	1	
+sanq-power|SQWD275	WD129TAD23	2	1	
+sanq-power|SQWD315	WD129TAD25	2	1	
+sanq-power|SQWD350	WD135TAD28	2	1	
+sanq-power|SQWD388	WD145TAD30	2	1	
+sanq-power|SQWD415	WD145TAD33L	2	1	
+sanq-power|SQWD440	WD269TD35	2	1	
+sanq-power|SQWD475	WD269TD38	2	1	
+sanq-power|SQWD525	WD269TAD41	2	1	
+sanq-power|SQWD540	WD269TAD43	2	1	
+sanq-power|SQWD550	WD269TAD48	2	1	
+sanq-power|SQWD600	WD269TAD50	2	1	
+sanq-power|SQWD650	WD269TAD56	2	1	
+sanq-power|SQWD715	WD287TAD58	2	1	
+sanq-power|SQWD735	WD287TAD61L	2	1	
+sanq-power|SQWD770	WD287TAD61L	2	1	
+sanq-power|SQWD850	WX287TAD68	2	1	
+sanq-power|SQWD890	WD327TAD73	2	1	
+sanq-power|SQWD960	WD327TAD78	2	1	
+shanhua|HL120GF	1106A-70TAG2	2	1	
+sinogen|CDLO360PSOA	KTA19G3	2	1	
+superwatt-swt|SK32.5	V3300-BG	2	1	có
+uleengen|30GFS	Y495D	2	1	
+uleengen|UW1125GF	12M33D1108E200	4	2	
+uleengen|UW1375GF	12M33D1320E200	4	2	
+uleengen|UW1625GF	16M33D1580E310	4	2	
+uleengen|UY10GFS	YD380D	5	1	
+uleengen|UY15GFS	YD480G	6	2	
+yingtai-jiangsu|1000GF1	KTA38-G9	4	2	có
+yingtai-jiangsu|1120GF	QSK50-G3	4	2	có
+yingtai-jiangsu|1200GF	YC12VC2070-D31	6	5	có
+yingtai-jiangsu|1232GF	QSK50-G4	3	1	có
+yingtai-jiangsu|12GF	WP2.1D18E2	2	1	có
+yingtai-jiangsu|1350GF	YC12VC2270-D31	3	2	có
+yingtai-jiangsu|144GF	YC6A245L-D21	3	2	
+yingtai-jiangsu|1800GF	YC16VC3000-D31	6	5	
+yingtai-jiangsu|2000GF	YC16VC3300-D31	6	5	
+yingtai-jiangsu|2200GF	YC16VC3600-D31	4	3	có
+yingtai-jiangsu|330GF	QSZ13-G7	3	2	có
+yingtai-jiangsu|360GF1	WP2.1D18E2	3	2	
+yingtai-jiangsu|36GF	6BTA5.9-G2	2	1	có
+yingtai-jiangsu|480GF	12V1600G10F	5	4	có
+yingtai-jiangsu|48GF	YC4D85Z-D20	3	2	có
+yingtai-jiangsu|640GF	12V2000G65	4	3	có
