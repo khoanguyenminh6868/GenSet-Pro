@@ -882,18 +882,30 @@ function histFileText(f, tmp, depth = 0) {
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
-    const files = histUnpack(plain, tmp);
+    const files = histUnpack(plain, tmp, path.basename(f));
     return files ? histArchivePick(files).map((x) => histFileText(x, tmp, depth + 1)).join("\n") : "";
   }
   return fileText(plain);
 }
-// Giải nén một tệp nén của HSMT → danh sách tệp đọc được (pdf / docx / xlsx / txt / nén); null khi tệp nén quá lớn / bị từ chối.
-function histUnpack(plain, tmp) {
+// Giải nén một tệp nén của HSMT → danh sách tệp đọc được (pdf / doc / docx / rtf / xlsx / txt / nén); null khi tệp nén quá lớn / bị từ chối.
+// .rar đi qua UnRAR như archiveText: tar.exe bỏ qua mục RAR có tên tiếng Việt (IB2500075505, IB2400248942: ra trống). Máy không có UnRAR thì
+// dùng tar và ghi rõ. Lỗi giải nén, hay không có tệp nào đọc được, đều có dòng lý do. name: tên tệp nén trong HSMT (cho dòng lý do).
+const HIST_DOC_RE = /\.(pdf|docx?|rtf|xlsx|txt|zip|rar|7z)$/i;
+function histUnpack(plain, tmp, name = path.basename(plain)) {
   if (archiveTooBig(plain)) return null;
-  const out = path.join(tmp, "x" + histTmpN++);
+  const out = path.join(tmp, "x" + histTmpN++), ext = path.extname(plain).toLowerCase();
   fs.mkdirSync(out, { recursive: true });
-  cp.spawnSync(TAR, ["-xf", plain, "-C", out], { encoding: "utf8", timeout: 120e3 });
-  return plainFiles(out).filter((x) => /\.(pdf|docx|xlsx|txt|zip|rar|7z)$/i.test(x));
+  const rar = ext === ".rar" && UNRAR;
+  if (ext === ".rar" && !UNRAR) readNote(name, "máy không có UnRAR, giải nén bằng tar: tệp có tên tiếng Việt có thể bị thiếu");
+  const r = cp.spawnSync(rar ? UNRAR : TAR, rar ? ["x", "-y", "-p-", "-inul", plain, out + path.sep] : ["-xf", plain, "-C", out], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 300e3, windowsHide: true });
+  let why = rar ? unrarFail(r.status) : tarFail(r.status, r.stderr);
+  if (ext === ".zip" && !fs.readdirSync(out).length && why !== "có mật khẩu") { unzipPlain(plain, out); if (fs.readdirSync(out).length) why = ""; }
+  // Đường dẫn thoát: archiveTooBig đã từ chối mục ra ngoài thư mục; ở đây chỉ nhận tệp thường nằm thật trong out (không theo liên kết).
+  const root = fs.realpathSync(out) + path.sep;
+  const all = plainFiles(out).filter((x) => fs.realpathSync(x).startsWith(root)), files = all.filter((x) => HIST_DOC_RE.test(x));
+  if (why) readNote(name, why + (files.length ? `, đọc ${files.length} tệp giải nén được` : ""));
+  else if (!files.length) readNote(name, all.length ? `không có tệp văn bản trong ${all.length} tệp giải nén` : "giải nén không ra tệp nào");
+  return files;
 }
 // Bản của phần bù Chương V trong Sync (ro: { until, yieldIf, check }): dừng được giữa các tệp và giữa các trang OCR; scan trên
 // REQ_SCAN_FIND trang thì tìm Chương V trước (ocr-pdf.js --find, như lệnh specs); tệp nén có sẵn tệp Chương V / HSMT / yêu cầu kỹ thuật
@@ -904,7 +916,7 @@ async function histFileTextRo(f, tmp, ro, depth = 0) {
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
-    const files = histUnpack(plain, tmp);
+    const files = histUnpack(plain, tmp, path.basename(f));
     if (!files) return "";
     const r = await reqReadEach(histArchivePick(files, { focus: true }), (x) => histFileTextRo(x, tmp, ro, depth + 1), ro.check);
     return r.stopped ? { stopped: r.stopped } : r.texts.join("\n");
