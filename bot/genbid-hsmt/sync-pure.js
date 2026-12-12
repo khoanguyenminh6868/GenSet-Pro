@@ -1319,7 +1319,92 @@ const newTextSet = (now = Date.now()) => "t" + Number(now).toString(36);
 // The ids of the chunks a manifest points to (to delete an older set once the new manifest is saved).
 const hsmtTextIds = (key, hsmt) => Array.from({ length: (hsmt && hsmt.textChunks) || 0 }, (_, i) => hsmtTextId(key, hsmt, i));
 
+// ---------- Thông tin chủ đầu tư từ muasamcong (Khoa duyệt 12/12/2026; genbid-sync.js investors) ----------
+// Trang công khai "Tổ chức, cá nhân được phê duyệt" → tab Chủ đầu tư → tìm theo mã → trang chi tiết. Bot đọc các phản hồi JSON
+// trang tự tải (đo trên GitHub Actions 12/12/2026, nhánh thử claude/thu-cdt-muasamcong): danh sách `tenderer/um/lookup-orgInfo`
+// (ebidOrgInfos.content[]), chi tiết `tenderer/um/org/get-detail-info` (orgInfo), tên tỉnh / phường `tenderer/get-area-by-code`,
+// tên cơ quan chủ quản `tenderer/cat/categories-by-cat-type` (code = orgInfo.agencyName), tình hình pháp lý
+// `tenderer/get-business-type-list`. CHỈ thông tin ĐƠN VỊ: repName / repPosition / repFullname / userName (người đại diện, tài
+// khoản) không bao giờ được chép; điện thoại chỉ giữ số máy bàn / tổng đài (số di động có thể là của cá nhân).
+const INVESTOR_LIST_URL = "https://muasamcong.mof.gov.vn/web/guest/approved-contractors-list";
+// Mã chủ đầu tư như bidhist ghi (investorCode, đã bỏ "vn"): MST 10 số, MST-3 số chi nhánh, hoặc mã đơn vị "z…" của muasamcong.
+// Mỗi mã một doc investor/<mã>; mã z… của các chi nhánh KHÔNG gộp (mỗi mã một đơn vị như trang ghi).
+function investorId(code) {
+  const c = String(code || "").trim().replace(/^vn/i, "");
+  return /^[A-Za-z0-9][A-Za-z0-9-]{3,40}$/.test(c) ? c : "";
+}
+// Điện thoại cơ quan: chỉ số máy bàn (02x, 10–11 chữ số) và tổng đài 1800 / 1900; số di động (03/05/07/08/09…) bỏ.
+function officePhoneOf(s) {
+  const parts = String(s ?? "").split(/[;,/|]|\s[-–]\s|\s{2,}/).map((p) => p.replace(/[\s.()\-]/g, "").replace(/^\+?84(?=\d{9,10}$)/, "0")).filter(Boolean);
+  return [...new Set(parts.filter((p) => /^02\d{8,9}$/.test(p) || /^(1800|1900)\d{4,6}$/.test(p)))].join(", ");
+}
+// Website: chỉ địa chỉ web (có dấu chấm, không "@", không khoảng trắng); giữ như trang ghi.
+function officeWebOf(s) {
+  const w = String(s ?? "").trim();
+  return w && !/[@\s]/.test(w) && /^(https?:\/\/)?[\p{L}\p{N}-]+(\.[\p{L}\p{N}-]+)+(\/\S*)?$/iu.test(w) ? w : "";
+}
+// Một doc investor/<mã> từ dữ liệu trang đã tải. null khi chi tiết không phải của đúng mã (tìm "contains" trả cả chi nhánh).
+// at: giờ lấy (ISO); url: trang chi tiết đã mở (link nguồn). Trường nguồn không có → "".
+function investorDoc({ code, detail, row, areas = [], agencies = [], types = [], url = "", at = "" }) {
+  const id = investorId(code), o = detail || {}, r = row || {};
+  const org = String(o.orgCode || r.orgCode || "").trim();
+  if (!id || org.replace(/^vn/i, "").toLowerCase() !== id.toLowerCase()) return null;
+  const str = (...v) => { for (const x of v) { const s = x == null ? "" : String(x).trim(); if (s && s !== "null") return s; } return ""; };
+  const nameOf = (list, c) => (c ? str((Array.isArray(list) ? list : []).find((x) => x && String(x.code) === String(c))?.name) : "");
+  const provinceCode = str(o.officePro, r.officePro), wardCode = str(o.officeWar, o.officeDis, r.officeWar, r.officeDis);
+  const typeCode = str(o.businessType, r.businessType), agencyCode = str(o.agencyName);
+  return {
+    code: id, orgCode: org, fullName: str(o.orgFullName, r.orgFullname), enName: str(o.orgEnName, r.orgEnName),
+    taxCode: str(o.taxCode, r.taxCode), businessType: nameOf(types, typeCode), businessTypeCode: typeCode,
+    agency: nameOf(agencies, agencyCode), agencyCode, budgetCode: str(o.budgetCode),
+    province: nameOf(areas, provinceCode), provinceCode, ward: nameOf(areas, wardCode), wardCode, street: str(o.officeAdd, r.officeAdd),
+    phone: officePhoneOf(str(o.officePhone, r.officePhone)), web: officeWebOf(str(o.officeWeb, r.officeWeb)),
+    fetchedAt: at, src: url,
+  };
+}
+// Mã cần lấy trong lượt: chưa có doc (chủ đầu tư mới); đã thử trong tháng mà lỗi (tried) thì để tháng sau. Bộ nhớ Khoa
+// 12/12/2026 (#1496): thông tin đơn vị lấy MỘT lần rồi chỉ chủ đầu tư mới; refreshDays > 0 (mặc định tắt) thì lấy lại cả doc
+// cũ hơn ngần ấy ngày. Doc "không có trên trang" (notFound) cũng tính là đã lấy.
+function investorTargets(codes, have, { now = Date.now(), refreshDays = 0, tried = {} } = {}) {
+  const out = [], seen = new Set();
+  for (const c of codes || []) {
+    const id = investorId(c);
+    if (!id || seen.has(id) || tried[id]) continue;
+    seen.add(id);
+    const d = have?.[id];
+    const old = d && refreshDays > 0 && !(now - (Date.parse(d.fetchedAt) || 0) < refreshDays * 864e5);
+    if (!d || old) out.push(id);
+  }
+  return out;
+}
+// Bản mới thay bản cũ? Không: lượt làm mới mà trang không còn thấy mã (notFound) thì GIỮ bản cũ có dữ liệu (lỗi giữ bản cũ).
+const investorKeep = (old, fresh) => (!fresh || (fresh.notFound && old && !old.notFound) ? null : fresh);
+// Lịch (Khoa duyệt 12/12/2026): mỗi tháng một lượt, từ ngày làm việc đầu tháng (thứ Hai–Sáu theo giờ VN), SAU lượt Sync theo lịch
+// của ngày (mốc đầu tiên đã Sync ở máy nào cũng được), không bắt đầu khi mốc Sync kế tiếp còn < gapMin phút. Chạy dở thì lượt sau
+// làm tiếp (mã đã lấy không lấy lại); tháng chưa xong mà sang tháng mới thì lượt tháng mới tự gồm phần còn thiếu. Hai máy:
+// round = investorround/current { month, host, leaseUntil, doneAt }; máy khác giữ khoá còn hạn thì chờ.
+// Trả { due, why, month }.
+function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10", "18:10"], round = null, host = "", lastSync = "", gapMin = 30 } = {}) {
+  const vn = new Date(now + offsetH * 3600e3), y = vn.getUTCFullYear(), m = vn.getUTCMonth(), d = vn.getUTCDate(), dow = vn.getUTCDay();
+  const p2 = (n) => String(n).padStart(2, "0"), month = `${y}-${p2(m + 1)}`, today = `${month}-${p2(d)}`;
+  const no = (why) => ({ due: false, why, month });
+  if (dow === 0 || dow === 6) return no("cuối tuần");
+  let first = 1;
+  while ([0, 6].includes(new Date(Date.UTC(y, m, first)).getUTCDay())) first++;
+  if (d < first) return no("chưa tới ngày làm việc đầu tháng");
+  if (round && round.month === month && round.doneAt) return no(`tháng ${month} đã xong`);
+  const mins = vn.getUTCHours() * 60 + vn.getUTCMinutes(), at = (s) => { const [h, mm] = String(s).split(":").map(Number); return h * 60 + mm; };
+  const sorted = [...slots].sort((a, b) => at(a) - at(b));
+  if (!sorted.length || mins < at(sorted[0])) return no("chờ Sync đầu ngày");
+  if (String(lastSync || "") < `${today} ${sorted[0]}`) return no("Sync hôm nay chưa chạy xong");
+  const next = sorted.find((s) => at(s) > mins);
+  if (next && at(next) - mins < gapMin) return no(`sắp tới Sync ${next}`);
+  if (round && round.host && round.host !== host && Date.parse(round.leaseUntil) > now) return no(`máy ${round.host} đang làm`);
+  return { due: true, why: "", month };
+}
+
 module.exports = {
+  INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,
