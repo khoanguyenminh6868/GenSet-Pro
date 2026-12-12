@@ -1521,10 +1521,7 @@
     "50"
    ],
    "engineMake": [
-    "Perkins®"
-   ],
-   "engine": [
-    "2206CE13TAG3"
+    "PERKINS"
    ],
    "layout": [
     "Vertical in-line"
@@ -1615,6 +1612,7 @@
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\"",
+   "engine": "chỉ khớp web khi bỏ dấu câu (\"2206CE13TAG3\" ↔ \"2206C-E13TAG3\"): để trống, web bù",
    "bore": "thiếu một trong ba số nên không kiểm được",
    "cyl": "thiếu một trong ba số nên không kiểm được"
   },

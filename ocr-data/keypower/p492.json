@@ -1478,9 +1478,6 @@
   "ok": true,
   "off": [],
   "keep": {
-   "model": [
-    "KP-H625P"
-   ],
    "power": [
     "500/625",
     "550/688"
@@ -1520,7 +1517,7 @@
     "SILENT TYPE"
    ],
    "engineMake": [
-    "HYUNDAI®"
+    "HYUNDAI"
    ],
    "engine": [
     "DP180LB"
@@ -1626,6 +1623,7 @@
    "coolant": "không đủ phiếu: \"81L\" \"91L\" \"ML\" \"21k\" \"911L\"",
    "exhTemp": "không đủ phiếu: \"563\"",
    "ip": "không đủ phiếu: \"P23\"",
+   "model": "chỉ khớp web khi bỏ dấu câu (\"KP-H625P\" ↔ \"KPH625P\"): để trống, web bù",
    "cyl": "thiếu một trong ba số nên không kiểm được",
    "disp": "thiếu một trong ba số nên không kiểm được"
   },

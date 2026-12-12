@@ -32,6 +32,16 @@ async function get(url, want) {
   return { status: r.status, buf, type: r.headers.get("content-type") };
 }
 
+// --rejudge: chỉ tính lại judge (luật kiểm chéo đổi) trên các `<out>/<mã>.json` đã đọc, không gọi web, không OCR lại.
+if (process.argv.includes("--rejudge")) {
+  for (const f of fs.readdirSync(out).filter((f) => /^p?\w+\.json$/.test(f) && !f.startsWith("_"))) {
+    const rec = JSON.parse(fs.readFileSync(path.join(out, f), "utf8"));
+    if (!rec.sheet) continue;
+    rec.judge = judge(rec.sheet, rec.web);
+    fs.writeFileSync(path.join(out, f), JSON.stringify(rec, null, 1) + "\n");
+  }
+  process.exit(0);
+}
 fs.mkdirSync(out, { recursive: true });
 const ids = fs.readFileSync(queue, "utf8").split(/\r?\n/).map((l) => l.replace(/#.*/, "").trim()).filter(Boolean);
 const todo = ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).slice(0, max);

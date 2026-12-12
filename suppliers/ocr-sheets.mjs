@@ -335,6 +335,10 @@ export function judge(sheet, web) {
   const keep = {}; for (const [k, v] of Object.entries(f)) if (v.some((x) => x != null)) keep[k] = v;
   const no = (k, why) => { if (keep[k]) { delete keep[k]; drop[k] = why; } };
   if (engConf) no("engine", `mã đọc "${one("engine")}" chỉ khác web "${web.engine}" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được`);
+  // Model / mã động cơ khớp web chỉ khi bỏ dấu câu (soát mắt 12/12: p106 tờ "2206C-E13TAG3" đọc "2206CE13TAG3", mất gạch nối):
+  // phải trùng từng ký tự (chỉ bỏ dấu cách, không phân biệt hoa thường), không thì bỏ, web của chính máy bù.
+  const exact = (a, b) => String(a).replace(/\s+/g, "").toUpperCase() === String(b).replace(/\s+/g, "").toUpperCase();
+  for (const k of ["model", "engine"]) if (keep[k] && same(one(k), web[k]) && !exact(one(k), web[k])) no(k, `chỉ khớp web khi bỏ dấu câu ("${one(k)}" ↔ "${web[k]}"): để trống, web bù`);
   // Trường định danh khác web (không phải công suất): bỏ, chờ nhìn ảnh. Lượt 12/12 có ô đủ phiếu mà đọc sai ("DC09" → "DCOS",
   // "D905" → "DS05", "4Z2.3-G11" → "472.3G11"), nên không nhận chữ tờ khi web của chính máy ghi khác. Công suất khác web
   // thì giữ theo PDF (Khoa 12/12/2026) nhưng đánh dấu `eye` để nhìn ảnh xác nhận trước khi dùng.
@@ -367,7 +371,9 @@ export function judge(sheet, web) {
   if (keep.length && keep.width && keep.length.some((v, i) => n1(v) < n1(keep.width[i]))) { no("length", "dài nhỏ hơn rộng"); no("width", "rộng lớn hơn dài"); }
   // Hãng động cơ (ô tiêu đề "ENGINE | Baudouin®") phải là hãng nêu ở tiêu đề trang của chính máy. Tiêu đề Keypower tự viết
   // sai tên hãng ("Kholer", "Mitsubushi"): tên ≥ 6 chữ lệch tối đa 2 chữ với một từ của tiêu đề vẫn là hãng đó; tên ngắn phải đúng.
-  if (keep.engineMake) { const mk = String(one("engineMake")).replace(/[®°]/g, "").trim(); if (!web.title || !web.title.split(/[^A-Za-z0-9]+/).some((w) => w.length >= 3 && dist(w.toLowerCase(), mk.toLowerCase()) <= (mk.length >= 6 ? 2 : 0))) no("engineMake", `"${mk}" không có trong tiêu đề trang "${web.title}"`); }
+  if (keep.engineMake) { const mk = String(one("engineMake")).replace(/[®°]/g, "").trim(); if (!web.title || !web.title.split(/[^A-Za-z0-9]+/).some((w) => w.length >= 3 && dist(w.toLowerCase(), mk.toLowerCase()) <= (mk.length >= 6 ? 2 : 0))) no("engineMake", `"${mk}" không có trong tiêu đề trang "${web.title}"`);
+    // Chữ hoa / thường của ô này không đọc chắc (soát mắt 12/12: "VOLVO" → "voLvo", "ISUZU" → "Isuzu"): lưu tên hãng VIẾT HOA, bỏ ®.
+    else keep.engineMake = [mk.toUpperCase()]; }
   // Công suất động cơ kiểu Yanmar (Rated output / Continuous rating): tốc độ đúng dòng Rated speed, liên tục ≤ định mức.
   for (const k of ["ratedOut", "contRating"]) { const m = String(one(k) ?? "").match(/\/\s*(\d{4})/); if (m && rpm && Number(m[1]) !== rpm) no(k, "tốc độ khác dòng Rated speed"); }
   if (keep.ratedOut && keep.contRating && n1(one("contRating")) > n1(one("ratedOut"))) { no("ratedOut", "nhỏ hơn Continuous rating"); no("contRating", "lớn hơn Rated output"); }
