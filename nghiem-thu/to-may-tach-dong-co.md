@@ -1,17 +1,18 @@
 # Nghiệm thu: tổ máy tách theo động cơ + thông số chuẩn của bộ phận trong chi tiết (to-may-tach-dong-co, 12/12/2026)
 
-KẾT LUẬN: xong cả hai việc, hai PR nháp, chưa merge. PR 1 #1528 (base nhánh #1521) đầu f134c2f; PR 2 #1530 (base nhánh #1528) đầu a20d3397.
+KẾT LUẬN: xong cả hai việc, hai PR nháp, chưa merge. PR 1 #1528 (base main, đã gộp main có #1519) đầu faf8bfb1; PR 2 #1530 (base nhánh
+#1528) đầu 9c403d0c. SHA đầy đủ ở trang-thai/to-may-tach-dong-co.md.
 - Việc 1: một dòng = NCC + model + động cơ. 33.712 model → 43.423 dòng; 6.000 model tách (+9.711 dòng). Tổng dòng bảng 48.996 trước = sau,
   0 mất / 0 nhân đôi, 27.712 model không tách giữ nguyên khoá + nội dung. tab-to-may-so.mjs: 43.423 / 43.423, 0 lệch.
 - Việc 2: chi tiết hiện khối "Thông số động cơ / đầu phát / bộ điều khiển <hãng> <model>" của đúng bộ phận đi kèm (doc bản chuẩn, câu
-  "không phải số NCC ghi cho tổ máy này"), mọi trường kể cả trống ("Nguồn không ghi", không gập). 65.090 / 65.090 mục bộ phận vẽ đủ.
+  "không phải số NCC ghi cho tổ máy này"), mọi trường kể cả trống ("Chưa có số", không gập). 65.090 / 65.090 mục bộ phận vẽ đủ.
 - Gợi ý cấu hình: 9.661 doc động cơ / đầu phát / BĐK có hash GIỐNG HỆT trước ↔ sau; diff không đụng catalog.js / config-bot.mjs /
   modelFacts. CHƯA đo top 30 bằng do-gop.mjs (máy cloud không có bidhist, không token): điều phối đo trên máy bot nếu cần.
 - Egress mở chi tiết: 0,8 → 2,5 KB trung vị (p95 11 KB, tối đa 49 KB). Danh sách 0 byte tải thêm. indexOf (Node): 0,46 → 0,66 s.
 - So với số điều phối (main): 33.712 / 33.651 model (#1521 tách 60 khoá), 6.000 / 6.106 model ≥ 2 động cơ (đo theo khoá danh mục; theo
   chữ ghi 6.049), 1.548 / 1.603 model công suất khác (bỏ Hz). Bảng đủ ở phần chi tiết.
 
-CÂU CẦN KHOA QUYẾT (đề xuất kèm theo; mặc định đang chạy là cột "đang làm"):
+CÂU CẦN KHOA QUYẾT (điều phối trả lời 12/12/2026: 1, 3, 5 giữ như đang làm; 2 giữ, sẽ trình Khoa; 4 đổi thành "Chưa có số", đã làm ở #1530):
 1. Model CHỈ MỘT động cơ + dòng không có mã động cơ (97 model, 129 dòng; 31 model dòng không mã có công suất khác): đang gộp chung như
    trước. Đề xuất: GIỮ gộp (phần lớn là bảng không ghi mã của cùng NCC cho cùng model); danh sách `to-may-tach-dong-co-mot-dong-co.tsv`.
 2. 366 model có hai khoá động cơ chỉ khác 1–2 ký tự cuối (170 cặp: KTA38-G2 / G2A 17 model, 4008TAG2 / TAG2A 14, 6KTAA25-G32 / G32.1 8,
@@ -19,8 +20,8 @@ CÂU CẦN KHOA QUYẾT (đề xuất kèm theo; mặc định đang chạy là 
    minh. Danh sách `to-may-tach-dong-co-nghi-cung-ma.tsv`.
 3. Dòng ghi hai mã động cơ trong một ô (115 dòng, 42 ở model đã tách): đang là cấu hình riêng "A + B" (không chia dòng cho hai cấu hình).
    Đề xuất: giữ.
-4. Chữ trường trống "Nguồn không ghi" (theo brief): bản chuẩn trống có thể do nguồn không ghi HOẶC bộ đọc chưa đọc được (đã ghi ở chú
-   thích khi rê chuột). Đề xuất: giữ chữ; nếu Khoa muốn chính xác hơn thì đổi "Chưa có số".
+4. ĐÃ QUYẾT (điều phối): trường trống ghi "Chưa có số" (trước là "Nguồn không ghi"); chú thích rê chuột giữ cả hai lý do (nguồn không
+   ghi / bộ đọc chưa đọc được). Test + ảnh đã cập nhật.
 5. Cấu hình `@-` (57 model, 185 dòng) ghi "Không có mã động cơ đọc được", KHÔNG ghi "nguồn không ghi động cơ": 17 cấu hình có dòng ghi
    chữ động cơ mà bộ đọc chưa ra mã (vd. kaichen KCC350GF "Chongqing Cummins NTA855-G2A" ở cột đầu phát). Đề xuất: giữ chữ này.
 
@@ -38,7 +39,8 @@ CÂU CẦN KHOA QUYẾT (đề xuất kèm theo; mặc định đang chạy là 
 | công suất khác giữa động cơ | 1.603 | 1.548 (bỏ Hz) / 2.145 (tính Hz) | so tập mức + kVA + kW của từng cấu hình |
 
 Doc tổ máy của bản chuẩn: 39,1 → 45,8 MB tổng; doc NCC lớn nhất 1,18 → 1,59 MB (chỉ đường dự phòng "đọc cả doc" của API). Giá trị tổ máy
-292.334 → 342.821 (cùng một số không còn gộp chung giữa các cấu hình của một model).
+292.334 → 342.821 (cùng một số không còn gộp chung giữa các cấu hình của một model); sau khi gộp main có #1519 (catalog.js đọc thêm):
+344.577 / 344.577, vẫn 0 lệch.
 
 ### Luật khoá (PR 1)
 - Động cơ của MỘT dòng bảng = các khoá bản ghi động cơ của danh mục (`e.key`; cách viết đã gộp: wintpower WTC530 "QSZ13G3" /
