@@ -33,6 +33,7 @@ Khoa 24/11/2026 giao: chuẩn hoá thông số dòng máy của các NCC và c�
 - Ô "H /IP22 or F/IP21" ghi hai cấp cách điện + hai IP; "Aftercooled" vào làm mát khí nạp; số ổ đỡ bằng chữ (Single / 单, Two / 双) đổi sang số (30/11).
 
 ## Đọc giá trị
+- Khoa 12/12 duyệt 3 nhãn: himoinsa / himoinsa-china / teksan "Cooling Air Flow" → gió két nước CHỈ khi cùng bảng có dòng "Alternator fan air flow"; westinpower "Engine air flow" dưới mục "Air intake" → khí nạp; longhong "电压调整范围" → dải chỉnh điện áp (theo chữ Hán).
 - Các cách viết cùng nghĩa gộp thành MỘT giá trị sau chuẩn hoá ("150 × 185" = "150 X 185", "39.2 L" = "39,2 L", "15.0:1" = "15 : 1", "Electronic" = "Electronic Governor" = "Electrical", "&" = "and"); cộng dồn số NCC; số khác thật thì hiện riêng (Khoa 24/11).
 - Bỏ MỌI trần số dòng mỗi tài liệu (Khoa 24/11: "giới hạn 700 đó cần bỏ cho toàn bộ các tài liệu"), giữ đủ trong `specTables`.
 - Chữ bị cắt ô ("Turbocharged and", "Turbo,") → ghép dòng kế của tệp nguồn ("Aftercooled"… 1–3 dòng dưới) thành `turbo_aftercooled`; ghép không ra đúng một giá trị thì để chưa chuẩn, không ghi `turbo` từ ô cắt (30/11).
