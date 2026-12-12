@@ -1,0 +1,824 @@
+to	hang	pham_vi	truong	gia_tri_bo_doc	anh	ket_qua
+p451	BAUDOUIN	đủ ô	model	KP-B375P	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	power	300/375	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	power#2	320/400	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	rpm	1500	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	volt	380~415	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	hz	50	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	phase	3-PH	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	pf	0.8	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	fuel	82.1	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	startKw	7.5	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	battAh	120	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	battN	2	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	auxV	24V	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	type	OPEN TYPE	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	type#2	SILENT TYPE	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	length	2990	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	length#2	4212	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	width	1300	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	width#2	1500	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	height	1790	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	height#2	2236	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	tank#2	650	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	engineMake	BAUDOUIN	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	cyl	6	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	layout	In line	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	cycle	Four stroke	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	asp	Turbocharged and Aftercooled	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	bore	127 x 165 mm	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	disp	12.54 L	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	engPrime	350/1500 (kW /rpm)	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	engStandby	385/1500 (kW/rpm)	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	gov	Electronic	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	coolOpen	40°C tropical radiator	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	coolSilent	50°C tropical radiator	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	oil	34 L	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	coolant	25L	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	speedStab	≤5%	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	start	Electrical	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	exhTemp	740°C	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	exhFlow	60 m3/min	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	backP	120 mBar	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	intake	22,2 m3/min	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	coolAir	398 m3/min	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	fuelEsp	91.3 L/H	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	fuel100	82.1 L/H	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	fuel75	60.7 L/H	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	fuel50	41 L/H	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	excit	Brushless, self-excited	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	altPf	0.8	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	vadj	≥5%	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	vreg	≤±1.0%	KP-B375P	đúng như tờ
+p451	BAUDOUIN	đủ ô	insul	H	KP-B375P	đúng như tờ
+p43	CUMMINS	đủ ô	model	KP-C450P	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	power	360/450	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	power#2	400/500	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	rpm	1500	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	volt	380~415	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	hz	50	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	phase	3-PH	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	pf	0.8	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	fuel	97	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	battAh	120	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	battN	2	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	auxV	24V	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	chargeA	35	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	type	OPEN TYPE	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	type#2	SILENT TYPE	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	length	3210	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	length#2	4906	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	width	1400	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	width#2	1600	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	height	2180	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	height#2	2245	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	weight	3850	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	weight#2	5370	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	tank	780	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	tank#2	780	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	engineMake	CUMMINS	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	engine	KTA19-G3	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	cyl	6	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	layout	Vertical in-line	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	cycle	Four stroke	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	asp	Turbocharged, Aftercooled	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	bore	159 x 159 mm	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	disp	18.9L	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	compr	13.9:1	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	engPrime	403/1500 (kW /rpm)	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	engStandby	448/1500 (kW /rpm)	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	gov	Electronic	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	coolOpen	40°C tropical radiator	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	coolSilent	50°C tropical radiator	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	oil	50 L	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	coolant	66 L	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	speedStab	≤3%	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	start	Electrical	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	exhTemp	532°C	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	exhFlow	1489 L/S	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	backP	10 kPa	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	intake	533 L/S	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	fuelEsp	107 L/H	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	fuel100	97 L/H	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	fuel75	73 L/H	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	fuel50	51 L/H	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	excit	Brushless, self-excited	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	altPf	0.8	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	vadj	≥5%	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	vreg	≤±1.0%	KP-C450P	đúng như tờ
+p43	CUMMINS	đủ ô	insul	H	KP-C450P	đúng như tờ
+p196	DEUTZ	đủ ô	model	KP-D475P	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	power	380/475	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	power#2	420/525	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	rpm	1500	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	volt	380~415	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	hz	50	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	phase	3-PH	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	pf	0.8	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	fuel	96.94	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	startKw	9	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	battAh	100	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	battN	2	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	auxV	24V	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	type	OPEN TYPE	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	type#2	SILENT TYPE	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	length	3040	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	length#2	4856	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	height	1990	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	height#2	2453	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	engineMake	DEUTZ	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	engine	BF8M1015CP-LA G1A	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	cyl	8	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	layout	V-form 90° angle	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	cycle	Four stroke	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	asp	Turbocharged	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	bore	132*145 mm	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	disp	15.874 L	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	compr	16.5:1	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	gov	M/E	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	coolOpen	40°C tropical radiator	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	coolSilent	50°C tropical radiator	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	oil	48 L	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	coolant	21L	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	start	Electrical	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	exhTemp	540°C	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	backP	50 mbar	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	intake	1909 m3/h	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	fuel100	96.94 L/H	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	excit	Brushless, self-excited	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	altPf	0.8	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	vadj	≥5%	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	vreg	≤±1.0%	KP-D475P	đúng như tờ
+p196	DEUTZ	đủ ô	insul	H	KP-D475P	đúng như tờ
+p1000	HYUNDAI	đủ ô	model	KPX-H300P	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	power	240/300	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	power#2	256/320	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	rpm	1800	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	volt	380~415	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	hz	60	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	phase	3-PH	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	pf	0.8	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	fuel	70.3	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	startKw	6	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	battN	2	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	auxV	24V	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	type	OPEN TYPE	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	type#2	SILENT TYPE	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	engineMake	HYUNDAI	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	engine	P126TI	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	layout	Vertical in-line	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	cycle	Four stroke	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	asp	Turbo charged & intercooled	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	engStandby	298/1800 (kW /rpm)	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	coolOpen	40°C tropical radiator	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	coolSilent	50°C tropical radiator	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	oil	23 L	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	coolant	51L	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	speedStab	≤5%	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	start	Electrical	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	exhFlow	42.9 m3/min	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	backP	5.9 kPa	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	intake	19.35 m3/min	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	fuelEsp	76.5 L/H	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	fuel100	70.3 L/H	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	fuel75	52.3 L/H	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	fuel50	36.2 L/H	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	excit	Brushless, self-excited	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	altPf	0.8	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	vreg	≤±1.0%	KPX-H300P	đúng như tờ
+p1000	HYUNDAI	đủ ô	insul	H	KPX-H300P	đúng như tờ
+p310	ISUZU	đủ ô	power	20/25	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	power#2	22/27.5	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	rpm	1500	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	volt	380~415	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	hz	50	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	phase	3-PH	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	pf	0.8	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	fuel	6.6	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	battAh	100	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	battN	2	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	auxV	12V	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	type	OPEN TYPE	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	type#2	SILENT TYPE	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	length	1450	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	length#2	1450	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	width	750	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	width#2	800	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	height	750	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	height#2	900	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	weight	130	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	weight#2	450	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	tank	100	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	tank#2	55	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	engineMake	ISUZU	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	cyl	4	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	layout	Vertical in-line	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	cycle	Four stroke	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	asp	Naturally aspirated	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	bore	93*102 mm	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	disp	2.771L	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	compr	18.2:1	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	engPrime	28 /1500 (kW/rpm)	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	engStandby	30.8/1500(kW /rpm)	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	gov	Mechanical	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	coolOpen	40°C tropical radiator	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	coolSilent	50°C tropical radiator	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	speedStab	≤5%	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	start	Electrical	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	exhTemp	500°C	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	exhFlow	87.33 L/S	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	fuel100	6.6 L/H	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	excit	Brushless, self-excited	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	altPf	0.8	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	vadj	≥5%	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	vreg	≤±1.0%	KP-I25P	đúng như tờ
+p310	ISUZU	đủ ô	insul	H	KP-I25P	đúng như tờ
+p390	KOHLER	đủ ô	model	KP-KL46P	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	power	36.8/46	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	power#2	40/50	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	rpm	1500	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	volt	380~415	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	hz	50	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	phase	3-PH	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	pf	0.8	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	fuel	9.1	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	startKw	3.5	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	battAh	100	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	battN	2	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	auxV	12V	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	type	OPEN TYPE	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	type#2	SILENT TYPE	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	length	1750	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	length#2	2050	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	width	750	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	width#2	860	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	height	1200	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	height#2	1200	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	weight	730	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	weight#2	900	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	tank	120	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	tank#2	80	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	engineMake	KOHLER	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	engine	KDI 2504TCR	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	cyl	4	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	layout	Vertical in-line	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	cycle	Four stroke	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	bore	88*102 mm	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	disp	2.482 L	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	engPrime	42.8 /1500 (kW /rpm)	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	engStandby	47.1 /1500(kW/rpm)	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	gov	ECU	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	coolOpen	40°C tropical radiator	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	coolSilent	50°C tropical radiator	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	speedStab	≤3%	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	start	Electrical	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	backP	1.5 kPa	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	fuel100	9.1 L/H	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	excit	Brushless, self-excited	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	altPf	0.8	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	vadj	≥5%	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	vreg	≤±1.0%	KP-KL46P	đúng như tờ
+p390	KOHLER	đủ ô	insul	H	KP-KL46P	đúng như tờ
+p307	?	đủ ô	model	KP-M3300S	KP-M3300S	đúng như tờ
+p307	?	đủ ô	power	NA	KP-M3300S	đúng như tờ (tờ in "NA"; lưu chữ NA, khác luật NA = trống)
+p307	?	đủ ô	power#2	2640/ 3300	KP-M3300S	đúng như tờ
+p307	?	đủ ô	rpm	1500	KP-M3300S	đúng như tờ
+p307	?	đủ ô	volt	380~415	KP-M3300S	đúng như tờ
+p307	?	đủ ô	hz	50	KP-M3300S	đúng như tờ
+p307	?	đủ ô	phase	3-PH	KP-M3300S	đúng như tờ
+p307	?	đủ ô	pf	0.8	KP-M3300S	đúng như tờ
+p307	?	đủ ô	fuel	595.5	KP-M3300S	đúng như tờ
+p307	?	đủ ô	startKw	9	KP-M3300S	đúng như tờ
+p307	?	đủ ô	battN	2	KP-M3300S	đúng như tờ
+p307	?	đủ ô	auxV	24V	KP-M3300S	đúng như tờ
+p307	?	đủ ô	type	OPEN TYPE	KP-M3300S	đúng như tờ
+p307	?	đủ ô	type#2	SILENT TYPE	KP-M3300S	đúng như tờ
+p307	?	đủ ô	height	2320	KP-M3300S	đúng như tờ
+p307	?	đủ ô	engine	20V4000G84F	KP-M3300S	đúng như tờ
+p307	?	đủ ô	cyl	20	KP-M3300S	đúng như tờ
+p307	?	đủ ô	layout	Vertical in-line	KP-M3300S	đúng như tờ (tờ in "Vertical in-line" cho máy 20 xi lanh V: lỗi tờ, bộ đọc không kiểm)
+p307	?	đủ ô	cycle	Four stroke	KP-M3300S	đúng như tờ
+p307	?	đủ ô	asp	Turbocharged	KP-M3300S	đúng như tờ
+p307	?	đủ ô	bore	170*210 mm	KP-M3300S	đúng như tờ
+p307	?	đủ ô	disp	95.4 L	KP-M3300S	đúng như tờ
+p307	?	đủ ô	compr	16.4:1	KP-M3300S	đúng như tờ
+p307	?	đủ ô	engStandby	2850/1500 (kW /rpm)	KP-M3300S	đúng như tờ
+p307	?	đủ ô	gov	ECU	KP-M3300S	đúng như tờ
+p307	?	đủ ô	coolOpen	40°C tropical radiator	KP-M3300S	đúng như tờ
+p307	?	đủ ô	coolSilent	50°C tropical radiator	KP-M3300S	đúng như tờ
+p307	?	đủ ô	oil	390 L	KP-M3300S	đúng như tờ
+p307	?	đủ ô	coolant	205 L	KP-M3300S	đúng như tờ
+p307	?	đủ ô	speedStab	≤5%	KP-M3300S	đúng như tờ
+p307	?	đủ ô	start	Electrical	KP-M3300S	đúng như tờ
+p307	?	đủ ô	exhTemp	565°C	KP-M3300S	đúng như tờ
+p307	?	đủ ô	fuel100	595.5 L/H	KP-M3300S	đúng như tờ
+p307	?	đủ ô	fuel75	446.7 L/H	KP-M3300S	đúng như tờ
+p307	?	đủ ô	fuel50	310.2 L/H	KP-M3300S	đúng như tờ
+p307	?	đủ ô	excit	Brushless, self-excited	KP-M3300S	đúng như tờ
+p307	?	đủ ô	altPf	0.8	KP-M3300S	đúng như tờ
+p307	?	đủ ô	vreg	≤±1.0%	KP-M3300S	đúng như tờ
+p307	?	đủ ô	insul	H	KP-M3300S	đúng như tờ
+p330	MITSUBISHI	đủ ô	model	KP-MB1900P	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	power	1520/ 1900	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	power#2	1600/ 2000	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	rpm	1500	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	volt	380~415	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	hz	50	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	phase	3-PH	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	pf	0.8	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	startKw	15	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	battAh	120	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	battN	4	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	auxV	24V	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	type	OPEN TYPE	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	type#2	SILENT TYPE	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	engineMake	MITSUBISHI	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	engine	S16R-PTA2-C	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	cyl	16	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	cycle	Four stroke	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	asp	Tarbocharged with after cooler	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	bore	170*180 mm	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	disp	65.37 L	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	compr	13.5:1	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	engPrime	1600/1500 (kW /rpm)	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	engStandby	1760/1500 (kW/rpm)	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	gov	Electronic	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	coolOpen	40°C tropical radiator	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	coolSilent	50°C tropical radiator	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	oil	230 L	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	coolant	170 L	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	speedStab	≤5%	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	start	Electrical	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	exhFlow	378 m3/min	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	intake	143 m3/min	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	fuelEsp	447.3 L/H	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	fuel75	305 L/H	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	fuel50	203.3 L/H	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	excit	Brushless, self-excited	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	altPf	0.8	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	vadj	≥5%	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	vreg	≤±1.0%	KP-MB1900P	đúng như tờ
+p330	MITSUBISHI	đủ ô	insul	H	KP-MB1900P	đúng như tờ
+p171	SCANIA	đủ ô	model	KP-SN550P	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	power	440/550	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	power#2	480/600	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	rpm	1500	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	volt	380~415	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	hz	50	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	phase	3-PH	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	pf	0.8	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	startKw	7	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	battAh	120	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	battN	2	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	auxV	24V	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	type	OPEN TYPE	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	type#2	SILENT TYPE	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	engineMake	SCANIA	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	engine	DC16 320A 02-63	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	layout	90° V Type	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	cycle	Four stroke	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	asp	Turbocharged	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	compr	16.7:1	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	gov	EMS	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	coolOpen	40°C tropical radiator	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	coolSilent	50°C tropical radiator	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	oil	48 L	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	speedStab	≤5%	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	start	Electrical	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	fuel100	114.6 L/H	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	fuel75	83.8 L/H	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	fuel50	57.3 L/H	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	excit	Brushless, self-excited	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	altPf	0.8	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	vadj	≥5%	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	vreg	≤±1.0%	KP-SN550P	đúng như tờ
+p171	SCANIA	đủ ô	insul	H	KP-SN550P	đúng như tờ
+p133	VOLVO	đủ ô	model	KP-V450P	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	power	360/450	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	power#2	400/500	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	rpm	1500	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	volt	380~415	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	hz	50	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	phase	3-PH	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	pf	0.8	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	fuel	89.5	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	startKw	7.0	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	battAh	120	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	battN	2	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	auxV	24V	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	type	OPEN TYPE	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	type#2	SILENT TYPE	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	engineMake	VOLVO	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	engine	TAD1345GE	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	cyl	6	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	layout	Vertical in-line	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	cycle	Four stroke	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	bore	131*158 mm	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	disp	12.78 L	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	compr	18.1:1	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	engPrime	388/1500 (kW /rpm)	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	engStandby	431/1500 (kW /rpm)	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	gov	ECU	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	coolOpen	40°C tropical radiator	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	coolSilent	50°C tropical radiator	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	oil	30L	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	coolant	24L	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	speedStab	≤5%	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	start	Electrical	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	exhTemp	475°C	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	exhFlow	56.8 m3/min	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	backP	9 kPa	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	intake	27.6 m3/min	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	coolAir	6.7 m3/s	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	fuelEsp	99.4 L/H	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	fuel100	89.5 L/H	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	excit	Brushless, self-excited	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	altPf	0.8	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	vadj	≥5%	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	vreg	≤±1.0%	KP-V450P	đúng như tờ
+p133	VOLVO	đủ ô	insul	H	KP-V450P	đúng như tờ
+p696	WEICHAI	đủ ô	model	KPX-W2000P	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	power	1600/ 2000	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	power#2	1800/ 2250	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	rpm	1800	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	volt	220~480	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	hz	60	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	phase	3-PH	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	pf	0.8	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	startKw	10	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	battAh	100	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	battN	8	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	auxV	24V	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	type	OPEN TYPE	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	type#2	SILENT TYPE	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	length	5800	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	length#2	12192	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	height	3400	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	height#2	2591	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	weight#2	23850	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	engineMake	WEICHAI	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	engine	20M33D2230E311	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	cyl	20	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	layout	V-Type	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	cycle	Four stroke	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	asp	Turbocharging and intercooling	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	bore	150x185 mm	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	disp	65.4 L	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	compr	15:1	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	engPrime	2027/1800 (kW /rpm)	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	engStandby	2230/1800 (kW /rpm)	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	gov	ECU	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	coolOpen	40°C tropical radiator	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	coolSilent	50°C tropical radiator	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	oil	240 L	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	coolant	114 L	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	speedStab	≤1%	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	start	Electrical	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	exhTemp	750°C	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	backP	7.5 kPa	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	fuelEsp	556.9L/H	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	fuel100	494 L/H	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	fuel75	364.4L/H	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	fuel50	252.7 L/H	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	excit	Brushless, self-excited	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	altPf	0.8	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	vadj	≥5%	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	vreg	≤±1.0%	KPX-W2000P	đúng như tờ
+p696	WEICHAI	đủ ô	insul	H	KPX-W2000P	đúng như tờ
+p268	YANMAR	đủ ô	power	40/50	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	power#2	44/55	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	rpm	1500	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	volt	380~415	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	hz	50	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	phase	3-PH	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	pf	0.8	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	fuel	12.69	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	startKw	3	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	battAh	120	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	battN	1	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	auxV	12V	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	type	OPEN TYPE	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	type#2	SILENT TYPE	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	length	1910	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	length#2	2200	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	width	730	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	width#2	880	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	height	1170	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	height#2	1100	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	weight	840	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	weight#2	990	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	tank	100	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	tank#2	100	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	engineMake	YANMAR	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	engine	4TNV106-GGE	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	layout	Vertical in-line	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	cycle	Four stroke	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	combustion	Direct injection	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	ratedOut	49.4/1500 (kW /rpm)	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	contRating	44.9/1500 (kW /rpm)	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	coolOpen	40°C tropical radiator	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	coolSilent	50°C tropical radiator	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	oil	14 L	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	speedStab	≤5%	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	start	Electrical	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	fuelEsp	13.73 L/H	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	fuel100	12.69 L/H	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	fuel75	9.52 L/H	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	fuel50	6.35 L/H	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	excit	Brushless, self-excited	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	altPf	0.8	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	vadj	≥5%	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	vreg	≤±1.0%	KP-Y50P	đúng như tờ
+p268	YANMAR	đủ ô	insul	H	KP-Y50P	đúng như tờ
+p1144	?	đủ ô	model	KPX-YC1875P	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	power	1350/ 1687.5	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	power#2	1500/ 1875	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	rpm	1800	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	volt	220~480	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	hz	60	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	phase	3-PH	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	pf	0.8	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	fuel	408.1	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	startKw	8.5	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	battAh	120	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	battN	4	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	auxV	24V	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	type	OPEN TYPE	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	type#2	SILENT TYPE	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	length	5800	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	length#2	14192	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	weight	14000	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	weight#2	18500	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	engine	YC16VTD2510-D32	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	cyl	16	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	layout	V type	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	cycle	4 stroke	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	asp	Turbocharged, water-air intercooled	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	bore	152* 180mm	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	disp	52.26 L	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	compr	14:1	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	engPrime	1680 /1800 (kW /rpm)	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	engStandby	1850/1800 (kW /rpm)	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	gov	ECU	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	coolOpen	40°C tropical radiator	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	coolSilent	50°C tropical radiator	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	oil	310L	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	coolant	554 L	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	speedStab	≤3%	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	start	Electrical	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	exhTemp	550°C	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	exhFlow	269.7 m3/min	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	backP	10 kPa	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	intake	129.1 m3/min	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	fuelEsp	456.0 L/H	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	fuel100	408.1 L/H	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	fuel75	304.5 L/H	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	fuel50	214.3 L/H	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	excit	Brushless, self-excited	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	altPf	0.8	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	vadj	≥5%	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	vreg	≤±1.0%	KPX-YC1875P	đúng như tờ
+p1144	?	đủ ô	insul	H	KPX-YC1875P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	power	160/200	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	power#2	176/220	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	fuel	43.7	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	startKw	4	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	engStandby	200/1800 (kW /rpm)	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	exhTemp	700°C	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	exhFlow	34.5 m3/min	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	backP	60 mBar	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	fuelEsp	48.6 L/H	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	fuel100	43.7 L/H	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	fuel75	32.6 L/H	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	fuel50	22.6 L/H	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	vadj	≥5%	KPX-B200P	đúng như tờ
+p629	BAUDOUIN	ô chỉ định	vreg	≤±1.0%	KPX-B200P	đúng như tờ
+p549	CUMMINS	ô chỉ định	power	1825/2281	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	power#2	2000/2500	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	fuel	471	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	chargeA	55	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	engPrime	1975/1800 (kW /rpm)	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	engStandby	2180/1800 (kW /rpm)	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	speedStab	≤1%	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	fuelEsp	520 L/H	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	fuel100	471 L/H	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	fuel75	360 L/H	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	fuel50	254 L/H	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	vadj	≥5%	KPX-C2281P	đúng như tờ
+p549	CUMMINS	ô chỉ định	vreg	≤±1.0%	KPX-C2281P	đúng như tờ
+p829	DEUTZ	ô chỉ định	power	20/25	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	power#2	22/27.5	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	fuel	6.6	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	startKw	3	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	engStandby	28/1800 (kW /rpm)	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	exhTemp	530°C	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	exhFlow	360 m3/h	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	backP	100 mbar	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	fuel100	6.6 L/H	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	fuel50	3.6 L/H	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	vadj	≥5%	KPX-D25P	đúng như tờ
+p829	DEUTZ	ô chỉ định	vreg	≤±1.0%	KPX-D25P	đúng như tờ
+p861	FAWDE	ô chỉ định	power	32/40	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	power#2	35/44	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	fuel	10.4	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	startKw	4.5	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	engPrime	39/1500 (kW /rpm)	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	engStandby	43/1500 (kW /rpm)	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	speedStab	≤3%	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	exhTemp	480°C	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	exhFlow	121.67 L/S	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	fuelEsp	11.332 L/H	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	fuel75	7.743 L/H	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	vadj	≥5%	KP-40P	đúng như tờ
+p861	FAWDE	ô chỉ định	vreg	≤±1.0%	KP-40P	đúng như tờ
+p824	FAWDE	ô chỉ định	power	171/214	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	power#2	188/235	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	fuel	48.1	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	startKw	6	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	engStandby	215/1800 (kW /rpm)	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	speedStab	≤3%	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	exhTemp	450°C	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	exhFlow	578.33 L/S	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	backP	6.7 kPa	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	fuelEsp	52.612 L/H	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	fuel75	35.616 L/H	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	fuel50	24.776 L/H	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	vadj	≥5%	KPX-F214P	đúng như tờ
+p824	FAWDE	ô chỉ định	vreg	≤±1.0%	KPX-F214P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	power	500/625	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	power#2	550/688	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	fuel	136.4	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	startKw	7	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	engPrime	540/1500 (kW /rpm)	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	speedStab	≤5%	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	exhFlow	107 m3/min	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	backP	5.9 kPa	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	fuelEsp	149.5 L/H	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	fuel100	136.4 L/H	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	fuel75	103.8 L/H	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	fuel50	71.2L/H	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	vadj	≥5%	KPH625P	đúng như tờ
+p492	HYUNDAI	ô chỉ định	vreg	≤±1.0%	KPH625P	đúng như tờ
+p257	KUBOTA	ô chỉ định	power	23.2/29	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	power#2	25.6/32	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	startKw	2.5	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	engPrime	26.3/1500 (kW /rpm)	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	engStandby	28.9/1500 (kW /rpm)	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	speedStab	≤5%	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	exhTemp	550°C	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	exhFlow	7.16 m3/min	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	backP	7.07 kPa	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	fuelEsp	8.26 L/H	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	fuel75	5.64 L/H	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	fuel50	3.76 L/H	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	vadj	≥5%	KP-K29P	đúng như tờ
+p257	KUBOTA	ô chỉ định	vreg	≤±1.0%	KP-K29P	đúng như tờ
+p707	KUBOTA	ô chỉ định	power	16/20	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	fuel	4.67	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	startKw	1.4	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	engPrime	18.5/1800 (kW /rpm)	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	engStandby	20.4/1800 (kW /rpm)	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	exhFlow	4.12 m3/min	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	backP	7.07 kPa	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	fuelEsp	5.08 L/H	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	fuel100	4.67 L/H	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	fuel75	3.60 L/H	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	vadj	≥5%	KPX-K20P	đúng như tờ
+p707	KUBOTA	ô chỉ định	vreg	≤±1.0%	KPX-K20P	đúng như tờ
+p803	KOHLER	ô chỉ định	power	16/20	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	fuel	4.3	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	startKw	3.2	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	speedStab	≤5%	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	exhTemp	550°C	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	backP	10kpa	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	vadj	≥5%	KPX-KL20P	đúng như tờ
+p803	KOHLER	ô chỉ định	vreg	≤±1.0%	KPX-KL20P	đúng như tờ
+p756	?	ô chỉ định	power	NA	KPX-M2200S	đúng như tờ (tờ in "NA"; lưu chữ NA, khác luật NA = trống)
+p756	?	ô chỉ định	power#2	1760/ 2200	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	fuel	471.2	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	startKw	9	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	engStandby	1910/1800 (kW /rpm)	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	speedStab	≤5%	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	exhTemp	405°C	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	fuelEsp	471.2 L/H	KPX-M2200S	đúng như tờ
+p756	?	ô chỉ định	vreg	≤±1.0%	KPX-M2200S	đúng như tờ
+p106	PERKINS	ô chỉ định	power	320/400	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	power#2	360/450	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	fuel	85	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	startKw	7.8	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	engPrime	368.4/1500 (kW /rpm)	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	engStandby	412.5/1500 (kW /rpm)	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	speedStab	≤5%	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	exhFlow	72 m3/min	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	backP	10.0 kPa	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	fuelEsp	93 L/H	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	fuel100	85 L/H	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	fuel75	65 L/H	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	fuel50	46 L/H	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	vadj	≥5%	KP-P400P	đúng như tờ
+p106	PERKINS	ô chỉ định	vreg	≤±1.0%	KP-P400P	đúng như tờ
+p556	PERKINS	ô chỉ định	power	14/17.5	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	power#2	16/20	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	fuel	5	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	startKw	2	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	engPrime	16.33/1800 (kW /rpm)	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	engStandby	17.96/1800 (kW /rpm)	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	speedStab	≤5%	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	exhTemp	480°C	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	exhFlow	2.6 m3/min	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	backP	10.2 kPa	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	fuelEsp	5.12 L/H	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	fuel75	3.1L/H	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	fuel50	2.25 L/H	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	vadj	≥5%	KPX-P18P	đúng như tờ
+p556	PERKINS	ô chỉ định	vreg	≤±1.0%	KPX-P18P	đúng như tờ
+p974	SCANIA	ô chỉ định	power	330/413	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	fuel	92.4	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	startKw	6	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	speedStab	≤5%	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	fuel100	92.4 L/H	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	fuel75	70.3 L/H	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	fuel50	47.8 L/H	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	vadj	≥5%	KPX-SN413P	đúng như tờ
+p974	SCANIA	ô chỉ định	vreg	≤±1.0%	KPX-SN413P	đúng như tờ
+p349	SDEC	ô chỉ định	power	40/50	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	power#2	44/55	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	fuel	12.8	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	startKw	4.5	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	engStandby	56/1500 (kW /rpm)	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	speedStab	≤3%	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	exhFlow	171.67 L/S	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	backP	10 kpa	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	fuelEsp	13.9 L/H	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	fuel100	12.8 L/H	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	fuel75	9.7 L/H	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	fuel50	7.3 L/H	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	vadj	≥5%	KP-S50P	đúng như tờ
+p349	SDEC	ô chỉ định	vreg	≤±1.0%	KP-S50P	đúng như tờ
+p789	SDEC	ô chỉ định	power	200/250	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	power#2	220/275	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	fuel	50.9	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	startKw	7.5	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	engPrime	228/1800 (kW /rpm)	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	engStandby	250/1800 (kW /rpm)	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	speedStab	≤3%	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	exhFlow	691.67 L/S	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	backP	10 kPa	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	fuelEsp	57.2 L/H	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	fuel100	50.9 L/H	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	fuel75	37.4 L/H	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	fuel50	26.2 L/H	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	vadj	≥5%	KPX-S250P	đúng như tờ
+p789	SDEC	ô chỉ định	vreg	≤±1.0%	KPX-S250P	đúng như tờ
+p587	?	ô chỉ định	power	176/220	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	power#2	187/234	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	fuel	50.2	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	startKw	5.0	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	engStandby	213/1800 (kW/rpm)	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	speedStab	≤5%	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	exhTemp	509°C	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	exhFlow	40.4 m3/min	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	backP	7.5 kPa	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	fuelEsp	57.1 L/H	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	fuel100	50.2 L/H	KPX-V220P	đúng như tờ
+p587	?	ô chỉ định	vreg	≤±1.0%	KPX-V220P	đúng như tờ
+p206	WEICHAI	ô chỉ định	power	30/37.5	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	power#2	32/40	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	fuel	9.3	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	startKw	3	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	engPrime	36/1500 (kW /rpm)	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	engStandby	40/1500 (kW /rpm)	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	speedStab	≤5%	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	backP	8 kPa	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	fuel100	9.3 L/H	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	vadj	≥5%	KP-W38P	đúng như tờ
+p206	WEICHAI	ô chỉ định	vreg	≤±1.0%	KP-W38P	đúng như tờ
+p721	YANMAR	ô chỉ định	power	20.4/25.5	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	power#2	22.8/28.5	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	fuel	7.05	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	startKw	1.4	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	ratedOut	26.8/1800 (kW /rpm)	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	contRating	24.2/1800 (kW /rpm)	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	speedStab	≤5%	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	fuelEsp	7.81 L/H	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	fuel100	7.05 L/H	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	fuel75	5.29 L/H	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	fuel50	3.51 L/H	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	vadj	≥5%	KPX-Y26P	đúng như tờ
+p721	YANMAR	ô chỉ định	vreg	≤±1.0%	KPX-Y26P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	power	300/375	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	power#2	330/412.5	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	fuel	82.0	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	startKw	9	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	engPrime	334/1500 (kW /rpm)	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	engStandby	367/1500 (kW /rpm)	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	speedStab	≤3%	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	exhTemp	550°C	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	exhFlow	55.9 m3/min	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	backP	10 kPa	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	fuelEsp	89.4 L/H	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	fuel100	82.0 L/H	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	fuel50	43.1 L/H	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	vadj	≥5%	KP-YC375P	đúng như tờ
+p1074	YUCHAI	ô chỉ định	vreg	≤±1.0%	KP-YC375P	đúng như tờ
+p762	-	model	model	(tờ bị loại) 	KPX-I25P	ảnh tờ in KPX-I20P: loại đúng
