@@ -1,7 +1,7 @@
 # Keypower OCR: sửa C1 / C2 / N1–N3 sau soát #1483 và dựng chốt kiểm giai đoạn 2 (12/12/2026)
 
 **Kết luận:** đã sửa C1 và C2 (hai lỗi chặn giai đoạn 2), N1, N2, N3, và dựng chốt kiểm giai đoạn 2 theo đúng mục "Đề xuất chốt kiểm". Đã `--rejudge` 48 tờ và so mọi ô: 11 ô đổi thành trống, 0 ô đổi số, 0 tờ đổi nhận / loại. Đã nhìn ảnh cả 11 ô và các ô định danh của p249, p268, p310. CHƯA chạy ~900 tờ: chờ soát PR.
-- PR nháp **#1494** (nhánh `ocr/keypower-c1-c2`, đầu nhánh 6ed79576). KHÔNG merge.
+- PR nháp **#1494** (nhánh `ocr/keypower-c1-c2`, đầu nhánh 6ed79576), CI xanh. KHÔNG merge.
 - Kết quả: `ocr/keypower-run` **493f66ac** (mã PR + 9 JSON đổi; lượt Actions 48965761495 xanh, 0 tờ).
 - Kiểm: `node --test suppliers/*.test.mjs` 2.730 qua, 0 lỗi; `verify.mjs` 0 lỗi. Test mới `ocr-sheets-c1c2.test.mjs` có hai ca âm: "8.5" → "85" kW đề bị bỏ (ngoài khoảng); "22,2" → "22 2" không bao giờ được nhận.
 - C1, ba tờ đi đường "model chưa đọc được" (đã nhìn ảnh, đều đúng máy, đều vẫn nhận):
