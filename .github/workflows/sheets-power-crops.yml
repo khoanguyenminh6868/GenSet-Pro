@@ -34,8 +34,8 @@ jobs:
     env:
       DELAY: '6'
       # Push nhánh `ocr/<ncc>-powercrops` không có inputs: đổi hai dòng này ở commit của nhánh đó để chạy riêng vài tờ / hàng.
-      PUSH_IDS: ''
-      PUSH_ROWS: 'power'
+      PUSH_IDS: 'p274'
+      PUSH_ROWS: 'oil,coolant,intake'
       RUN: ${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
