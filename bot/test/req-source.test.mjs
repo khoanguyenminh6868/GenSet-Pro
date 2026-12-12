@@ -85,3 +85,36 @@ test("bidhist từ trang kết quả Sync: cùng dạng historyRound; không ghi
   assert.deepEqual(up.config, old.config);
   assert.deepEqual(up.winnerTax, ["x"]);
 });
+
+// Điều phối 12/12/2026: historyRound (history chạy tay) từng ghi đè CẢ doc bidhist và chỉ lấy lại config từ tệp máy .genbid-histcfg.json.
+test("history: bản cũ trên web có config mà máy không có tệp histcfg → config giữ nguyên (và mọi trường chỉ có ở bản cũ)", () => {
+  const lot = { lotNo: "", bidders: [{ name: "Nhà thầu giả", taxCode: "0100000001" }] };
+  const old = { notifyNo: "IB2600000003", bidName: "Mua máy phát điện", final: false, lots: [lot], url: "u", at: "t1", config: { kvas: [{ v: 500, u: "kVA" }], text: "Xuất xứ G7 (BỊA)", src: "Chương V" }, audit: ["x"] };
+  const fresh = { notifyNo: "IB2600000003", bidName: "Mua máy phát điện", final: true, lots: [lot], url: "u", at: "t2" };
+  const out = P.histRoundDoc(old, fresh, /* máy không có tệp histcfg: */ undefined, { allowEmpty: true });
+  assert.deepEqual(out.config, old.config, "config.text của web không được mất");
+  assert.equal(out.final, true);
+  assert.deepEqual(out.audit, ["x"]);
+  // Máy có histcfg mà web chưa có config: bù từ tệp máy. Web đã có config: web thắng (không ghi đè bằng tệp máy cũ hơn).
+  assert.deepEqual(P.histRoundDoc({ ...old, config: undefined }, fresh, { kvas: [], text: "tệp máy" }).config.text, "tệp máy");
+  assert.equal(P.histRoundDoc(old, fresh, { kvas: [], text: "tệp máy cũ" }).config.text, "Xuất xứ G7 (BỊA)");
+  // Chưa có bản cũ: ghi như trước (kể cả lô rỗng của history chạy tay).
+  assert.equal(P.histRoundDoc(undefined, { ...fresh, lots: [] }, null, { allowEmpty: true }).final, true);
+  // Bản cũ đã có kết quả cuối, bản mới chưa: giữ cũ (không ghi).
+  assert.equal(P.histRoundDoc({ ...old, final: true }, { ...fresh, final: false }), null);
+});
+
+test("history: thiếu .genbid-history.json thì dựng danh sách đã đọc từ bidhist trên web (không đọc lại ~1.600 gói)", () => {
+  const docs = [
+    { id: "A", data: { notifyNo: "A", url: "u", stepCode: "notify-contractor-step-4-kqlcnt", final: true, at: "2026-11-01T00:00:00Z" } },
+    { id: "B", data: { notifyNo: "B", url: "u", stepCode: "notify-contractor-step-3-bomt", final: false, at: "2026-11-02T00:00:00Z" } },
+    { id: "C", data: { notifyNo: "C", stepCode: "x" } }, // không có trang kết quả: không tính là đã đọc
+    null,
+  ];
+  assert.deepEqual(P.histReadFromDocs(docs), {
+    A: { step: "notify-contractor-step-4-kqlcnt", final: true, at: "2026-11-01T00:00:00Z" },
+    B: { step: "notify-contractor-step-3-bomt", final: false, at: "2026-11-02T00:00:00Z" },
+  });
+  assert.deepEqual(P.histReadFromDocs([]), {});
+  assert.deepEqual(P.histReadFromDocs(null), {});
+});

@@ -1341,6 +1341,23 @@ function noticeReqText(notice) {
   const cfg = histConfigOf(ch.text, "Chương V trong thông báo mời thầu");
   return cfg.text ? { text: cfg.text, src: cfg.src, at: cfg.at } : null;
 }
+// Doc bidhist cần ghi khi một lượt (history chạy tay, hay Sync) vừa đọc xong trang kết quả của một gói. old: doc bidhist/<TBMT> ĐANG CÓ TRÊN WEB
+// (bắt buộc đọc từ web, null chỉ khi web trả "không có"; web lỗi thì đừng gọi hàm này mà ném lỗi, không ghi); cfg: config trong tệp máy
+// .genbid-histcfg.json (chỉ dùng khi bản trên web chưa có config; máy này thiếu tệp thì không mất config.text của web). Mọi trường chỉ có ở
+// bản cũ được giữ (histKeepFuller). Trả doc cần ghi, hoặc null (bản cũ đầy đủ hơn).
+function histRoundDoc(old, fresh, cfg = null, opts = {}) {
+  return histKeepFuller(old, { ...fresh, ...(cfg && !fresh.config && !old?.config ? { config: cfg } : {}) }, opts);
+}
+// .genbid-history.json (danh sách gói đã đọc) mất / máy mới: dựng lại từ bidhist trên web để lượt `history` không đọc lại cả ngàn gói.
+// docs: [{ id, data }] hoặc mảng doc. Chỉ gói có trang kết quả (url) và bước đã biết.
+function histReadFromDocs(docs) {
+  const read = {};
+  for (const x of docs || []) {
+    const d = x && x.data !== undefined && x.id !== undefined ? x.data : x, key = d?.notifyNo || x?.id;
+    if (d && key && d.url) read[key] = { step: d.stepCode || "", final: !!d.final, at: d.at || "" };
+  }
+  return read;
+}
 // Gói của feed (Sync) thành các trường đầu của bidhist như histTender (chỉ trường feed có).
 function histFromFeed(t) {
   return { notifyNo: t.notifyNo, bidName: t.bidName || "", investorName: t.investorName || "", investorCode: String(t.investorCode || "").replace(/^vn/i, ""),
@@ -1350,8 +1367,8 @@ function histFromFeed(t) {
 const histBidders = (d) => (d?.lots || []).reduce((n, l) => n + (l?.bidders || []).length, 0);
 // Ghi bidhist/<TBMT> từ trang kết quả Sync vừa mở: KHÔNG ghi đè bản đầy đủ hơn bằng bản thiếu (bản đã có kết quả cuối thay bản
 // chưa có; ít nhà thầu hơn thì không thay); giữ config và các trường bản cũ có mà bản mới không có. Trả doc cần ghi, hoặc null.
-function histKeepFuller(old, fresh) {
-  if (!fresh || !Array.isArray(fresh.lots) || !fresh.lots.length) return null;
+function histKeepFuller(old, fresh, { allowEmpty = false } = {}) {
+  if (!fresh || !Array.isArray(fresh.lots) || (!fresh.lots.length && !allowEmpty)) return null;
   if (!old) return fresh;
   if (old.final && !fresh.final) return null;
   if (!!old.final === !!fresh.final && histBidders(fresh) < histBidders(old)) return null;
@@ -1359,7 +1376,7 @@ function histKeepFuller(old, fresh) {
 }
 
 module.exports = {
-  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller,
+  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

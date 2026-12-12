@@ -60,7 +60,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller,
+  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -730,9 +730,8 @@ async function bidhistRow(page, t, ids, feedTenders) {
   const data = { ...histFromFeed(ft), stepCode: portal.stepCode || "", numBidderJoin: portal.numBidderJoin ?? null, openedAt: portal.openedAt || null, resultAt: portal.kqlcntAt || null,
     ...hr, url: ids.url, at: now() };
   data.winningPrice = histWinningPrice(null, data.lots);
-  const old = await doc("bidhist", ft.notifyNo);
-  const cfg = readJson(HISTCFG_FILE, {})[ft.notifyNo];
-  const keep = histKeepFuller(old, { ...data, ...(cfg && !old?.config ? { config: cfg } : {}) });
+  const old = await doc("bidhist", ft.notifyNo); // web lỗi thì doc() ném → bidders() bắt, không ghi gì (không coi lỗi như chưa có bản cũ)
+  const keep = histRoundDoc(old, data, readJson(HISTCFG_FILE, {})[ft.notifyNo]);
   if (!keep) { log(`    ${ft.notifyNo}: lịch sử thầu đã có bản đầy đủ hơn, giữ`); return null; }
   return { coll: "bidhist", id: ft.notifyNo, data: keep };
 }
@@ -788,7 +787,10 @@ function goodsAudit(key, r) {
   log(`    ${key}: mẫu bảng hàng hoá lạ (${a.map((x) => x.kind + " " + x.what).join("; ")}) → ${path.basename(GOODS_AUDIT)}`);
 }
 async function historyRound(page, { maxPages = 60, maxTenders = 2000 } = {}) {
-  const state = readJson(HIST_FILE, null) || { read: {} };
+  // bidhist trên WEB là bản gốc (điều phối 12/12/2026): đọc trước khi mở trang nào; web lỗi thì allDocs ném, cả lượt dừng, KHÔNG ghi
+  // (không coi lỗi như "chưa có bản cũ"). Thiếu .genbid-history.json (máy / sandbox mới) thì dựng danh sách đã đọc từ web, không đọc lại cả ngàn gói.
+  const oldDocs = new Map((await allDocs("bidhist")).map((x) => [x.id, x.data]));
+  const state = readJson(HIST_FILE, null) || { read: histReadFromDocs([...oldDocs].map(([id, data]) => ({ id, data }))) };
   const { rows, total } = await histList(page, state, maxPages);
   const dayAgo = Date.now() - 24 * 3600e3;
   // Opened tenders only (bidOpenId), or with a result (inputResultId: chào giá trực tuyến rút gọn has no bid opening).
@@ -831,11 +833,13 @@ async function historyRound(page, { maxPages = 60, maxTenders = 2000 } = {}) {
         continue;
       }
       goodsAudit(c.notifyNo, r);
-      const cfg = readJson(HISTCFG_FILE, {})[c.notifyNo];
-      const data = { ...histTender(c), ...r, url: histUrl(c), at: now(), ...(cfg ? { config: cfg } : {}) };
-      data.winningPrice = histWinningPrice(data.winningPrice, data.lots);
-      buf.push({ coll: "bidhist", id: c.notifyNo, data });
-      state.read[c.notifyNo] = { step: c.stepCode, final: !!r.final, at: data.at };
+      const fresh = { ...histTender(c), ...r, url: histUrl(c), at: now() };
+      fresh.winningPrice = histWinningPrice(fresh.winningPrice, fresh.lots);
+      // Bản trên web giữ config (Chương V) và mọi trường chỉ có ở bản cũ; tệp máy chỉ bù khi web chưa có config. Bản cũ đầy đủ hơn thì giữ.
+      const data = histRoundDoc(oldDocs.get(c.notifyNo), fresh, readJson(HISTCFG_FILE, {})[c.notifyNo], { allowEmpty: true });
+      if (data) buf.push({ coll: "bidhist", id: c.notifyNo, data });
+      else log(`    ${c.notifyNo}: bidhist trên web đầy đủ hơn, giữ`);
+      state.read[c.notifyNo] = { step: c.stepCode, final: !!r.final, at: fresh.at };
       done++;
       if (buf.length >= 25) await flush();
     } catch (e) {
