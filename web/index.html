@@ -3671,7 +3671,7 @@ async function toggleExcl(id) {
 // lại). Nút chỉ đổi rowok, không đổi dữ liệu NCC (Khoa giữ nguyên theo nguồn).
 // MỘT chỗ kiểm quyền bấm. Khoa 18/11/2026: chỉ Superadmin.
 const rowOkCan = () => isSuperadmin() && !state.readOnly && !!state.db;
-const ROWFLAG_REASON = { absurd: "số vô lý so với công suất của dòng", cylMaj: "số xi lanh lệch số đông nhà cung cấp khác" };
+const ROWFLAG_REASON = { absurd: "số vô lý so với công suất của dòng", cylMaj: "số xi lanh lệch số đông nhà cung cấp khác", doubt: "công suất cần xác nhận" };
 // Thông số đọc theo dòng nên một số vô lý gắn cờ cả động cơ lẫn đầu phát của dòng: mỗi DÒNG bảng (NCC | băm chữ dòng,
 // phần đầu và cuối của key) là một mục, quyết định áp cho cả dòng, như blockedRows của suppliers/row-flags-lib.mjs.
 const rowLineOf = (k) => { const p = String(k).split("|"); return `${p[0]}|${p[p.length - 1]}`; };
@@ -4636,7 +4636,7 @@ function renderCatalog() {
 // Thanh tab của Danh mục: tab Tổ máy đứng đầu (Khoa 12/12/2026) rồi ba tab của CAT_KIND (tab-to-may; số = model tổ máy của mọi NCC).
 function catTabsHtml(cat) {
   const tab = (k, label, n) => h`<button type="button" role="tab" data-catkind="${k}" aria-selected="${String(k === catView.kind)}">${label} <span class="c">${n}</span></button>`;
-  return h`<div class="seg cattabs" role="tablist">${raw(tab("genset", "Tổ máy", window.GenbidToMay.countsOf(gsIndex()).models) + Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join(""))}</div>`;
+  return h`<div class="seg cattabs" role="tablist">${raw(tab("genset", "Tổ máy", gsCounts().models) + Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join(""))}</div>`;
 }
 function catTabsBind(body) {
   body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60, open: null }; renderCatalog(); }));
@@ -4655,10 +4655,13 @@ function gsIndex() {
   if (gsMemo.cat !== cat) {
     const rows = window.GenbidToMay.indexOf(cat, window.GenbidCatalog.gensetKeyOf), byMid = new Map();
     for (const r of rows) { if (!byMid.has(r.mid)) byMid.set(r.mid, []); byMid.get(r.mid).push(r); }
-    gsMemo = { cat, rows, byId: new Map(rows.map((r) => [r.id, r])), byMid };
+    // list: danh sách đang hiện theo bộ lọc + kiểu sắp (GenbidToMay.lister: nhớ bản đã sắp và chữ tìm của từng dòng, tang-toc-to-may);
+    // counts / facets: số của thanh tab và các ô chọn, tính một lần mỗi danh mục.
+    gsMemo = { cat, rows, byId: new Map(rows.map((r) => [r.id, r])), byMid, list: window.GenbidToMay.lister(rows), counts: null, facets: null };
   }
   return gsMemo.rows;
 }
+const gsCounts = () => { gsIndex(); return (gsMemo.counts ||= window.GenbidToMay.countsOf(gsMemo.rows)); };
 // Chữ động cơ của một cấu hình (tiêu đề chi tiết, link giữa các cấu hình): model động cơ của dòng, hoặc NO_ENGINE_TEXT.
 const gsEngText = (r) => (r.engines.length ? r.engines.map((m) => `${m.make ? `${m.make} ` : ""}${m.model}`).join(" / ") : window.GenbidToMay.NO_ENGINE_TEXT.toLowerCase());
 const gsSupName = (sid) => supName(state.supplier?.[sid]) || sid;
@@ -4815,7 +4818,7 @@ function renderGensets(body) {
     catView.open = null;
   }
   const f = gsView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
-  const fc = window.GenbidToMay.facetsOf(all);
+  const fc = (gsMemo.facets ||= window.GenbidToMay.facetsOf(all));
   const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
   // Bộ lọc xếp theo lưới (CSS .gsfilt, Khoa 12/12/2026): ô tìm và cụm công suất cùng cột, các ô chọn bằng nhau; ô đang lọc có viền (.on).
   body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="gsfilt">
@@ -4835,17 +4838,46 @@ function renderGensets(body) {
     <div class="mscroll"><div id="catList"></div>
     <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
   renderGsList();
+  gsWarm();
   bindFilt("catFilt");
-  const set = (k, v) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; renderGsList(); };
+  // Ô gõ (tìm, công suất): bộ lọc đổi ngay, danh sách vẽ lại sau GS_TYPE_WAIT không gõ thêm (gsListSoon); ô chọn vẽ ngay.
+  const set = (k, v, soon) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; if (soon) gsListSoon(); else renderGsList(); };
   catTabsBind(body);
-  $("#gsQ").oninput = (e) => set("q", e.target.value);
+  $("#gsQ").oninput = (e) => set("q", e.target.value, true);
   for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
-  $("#gsPower").oninput = (e) => set("power", e.target.value);
+  $("#gsPower").oninput = (e) => set("power", e.target.value, true);
   $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
+}
+// Gõ nhanh (tang-toc-to-may, điều phối 12/12/2026): một lần vẽ cho một loạt phím. Chỉ lần hẹn cuối chạy, và chỉ khi danh sách
+// Tổ máy còn trên màn (không đè chi tiết / bảng cấu hình của một model, cũng có #catList); mỗi lần vẽ đọc gsView lúc đó, nên kết quả
+// của chữ cũ không bao giờ đè kết quả của chữ mới.
+const GS_TYPE_WAIT = 150;
+let gsTimer = 0;
+function gsListSoon() {
+  clearTimeout(gsTimer);
+  gsTimer = setTimeout(() => { gsTimer = 0; if ($("#gsQ") && catView.kind === "genset" && !catView.open) renderGsList(); }, GS_TYPE_WAIT);
+}
+// Chữ tìm của mọi dòng tính trước theo mẻ GS_WARM_STEP dòng, mỗi mẻ một tác vụ (~10–20 ms với CPU chậm 4 lần), sau khi danh sách
+// hiện; danh mục đổi thì dừng. Không xong mà người dùng đã gõ thì lister tự tính dòng còn thiếu (kết quả như nhau).
+const GS_WARM_STEP = 2000;
+let gsWarming = null;
+function gsWarm() {
+  const m = gsMemo;
+  if (gsWarming === m || !m.list?.warm) return;
+  gsWarming = m;
+  const step = (from) => setTimeout(() => {
+    if (gsMemo !== m) { if (gsWarming === m) gsWarming = null; return; }
+    if (m.list.warm(from, GS_WARM_STEP) > 0) step(from + GS_WARM_STEP);
+  }, 0);
+  step(0);
 }
 function renderGsList() {
   const TM = window.GenbidToMay;
-  const list = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName);
+  clearTimeout(gsTimer);
+  gsTimer = 0;
+  gsIndex();
+  // = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName), không lọc / sắp lại mọi dòng (lister).
+  const list = gsMemo.list(gsView, gsView.sort, gsSupName);
   // Hai con số (to-may-tach-dong-co): model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const count = TM.countText(list);
   if ($("#catCount")) $("#catCount").textContent = count;

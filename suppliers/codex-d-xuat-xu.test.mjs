@@ -38,7 +38,8 @@ test("R230 (Khoa 10/12/2026): a genset line naming the engine is the engine's ru
 
 test("R240: prep reads the origin from the whole text (webform chapters too), as check does", () => {
   const src = fs.readFileSync(new URL("./config-bot.mjs", import.meta.url), "utf8");
-  assert.match(src, /const auto = fromHsmt \? originOfHsmt\(text\) : null;/);
+  // (xuat-xu-theo-co 13/12/2026: the whole text, with the run's size when the tender has several)
+  assert.match(src, /const auto = fromHsmt \? originOfHsmt\(text(, sizing)?\) : null;/);
   assert.doesNotMatch(src, /originOfHsmt\(parts\.join\(""\)\)|partsOnlyOf\(origin, parts\.join\(""\)\)/);
 });
 

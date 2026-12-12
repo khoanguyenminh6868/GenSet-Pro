@@ -2,7 +2,10 @@
 // vào danh sách soát của chốt kiểm. Ca thật p274 "8900/1125" (ảnh "900/1125").
 import test from "node:test";
 import assert from "node:assert/strict";
-import { judge, TEMPLATES, POWER_RATIO_WHY, POWER_ORDER_WHY } from "./ocr-sheets.mjs";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { judge, keepRows, TEMPLATES, POWER_RATIO_WHY, POWER_ORDER_WHY } from "./ocr-sheets.mjs";
 import { gateOf, baselineOf } from "./ocr-sheets-gate.mjs";
 
 const T = TEMPLATES.keypower;
@@ -45,4 +48,43 @@ test("the checkpoint puts every power cell dropped by these checks in the review
   const g = gateOf([ok, bad, both], T, null, baselineOf([ok], T), "1");
   for (const [id, col] of [["p274", 1], ["p9", 1], ["p9", 2]]) assert.ok(g.review.some((c) => c.id === id && c.key === "power" && c.col === col), `${id} c${col}`);
   assert.ok(g.review.some((c) => c.id === "p9" && /công suất bị bỏ: kW \/ kVA lệch/.test(c.why)));
+});
+
+test("soát #1533 N2: PRP larger than ESP in kVA only (kW in order, both columns pass the 0.8 check) drops both columns", () => {
+  // 910 / 1120: 0,8 × 1120 = 896, lệch 1,6 % < 2 %; kW 900 ≤ 910 nhưng kVA 1125 > 1120.
+  const j = judge(sheet({ ...base, power: ["900/1125", "910/1120"] }), web);
+  assert.equal(j.keep.power, undefined);
+  assert.ok(j.drop.power.startsWith(POWER_ORDER_WHY), j.drop.power);
+});
+
+test("soát #1533 N1: when PRP > ESP drops both columns, the checkpoint lists the ESP column too (sheet and page agree, no eye)", () => {
+  const w = { ...web, prime: "990/1238", standby: "900/1125" };
+  const rec = (id, power, wb = web) => ({ id, web: wb, sheet: { bad: {}, raw: {}, boxes: { power: [[1, 1, 1, 2, 2], [1, 1, 1, 2, 2]] }, grid: {} }, judge: judge(sheet({ ...base, power }), wb) });
+  const x = rec("p5", ["990/1238", "900/1125"], w);
+  assert.deepEqual(x.judge.eye, []);
+  const g = gateOf([rec("p1", ["900/1125", "990/1238"]), x], T, null, baselineOf([rec("p1", ["900/1125", "990/1238"])], T), "1");
+  for (const col of [1, 2]) assert.ok(g.review.some((c) => c.id === "p5" && c.key === "power" && c.col === col && /PRP lớn hơn ESP/.test(c.why)), `p5 c${col}`);
+});
+
+test("every power cell of an accepted sheet is in the review list (its row image is kept), not those of rejected sheets", () => {
+  const rec = (id, power, wb = web) => ({ id, web: wb, sheet: { bad: {}, raw: {}, boxes: { power: [[1, 1, 1, 2, 2], [1, 1, 1, 2, 2]] }, grid: {} }, judge: judge(sheet({ ...base, power }), wb) });
+  const a = rec("p1", ["900/1125", "990/1238"]), r = rec("p2", ["900/1125", "990/1238"], { ...web, model: "KP-M1250P" });
+  assert.ok(r.judge.reject);
+  const g = gateOf([a, r], T, null, baselineOf([a], T), "1");
+  for (const col of [1, 2]) assert.ok(g.review.some((c) => c.id === "p1" && c.key === "power" && c.col === col), `p1 c${col}`);
+  assert.ok(!g.review.some((c) => c.id === "p2" && c.key === "power" && !/tờ bị loại/.test(c.why)));
+});
+
+test("the power row image also holds the column titles row above it (PRP / ESP)", () => {
+  const im = { w: 2480, h: 3508, d: new Uint8Array(2480 * 3508).fill(239) }, dir = fs.mkdtempSync(path.join(os.tmpdir(), "keep-"));
+  try {
+    keepRows({ 1: im }, { boxes: { power: [[1, 1966, 678, 2168, 795], [1, 2172, 678, 2370, 795]], rpm: [[1, 1966, 810, 2370, 925]] }, grid: {} }, T, dir);
+    const files = fs.readdirSync(dir).sort(), pitch = Math.round(T.blocks.find((b) => b.rows.some((r) => r.key === "power")).pitch * 3508);
+    assert.deepEqual(files.map((f) => f.replace(/-x\d+/, "")), [`power-c1-p1-y${678 - 12 - pitch}.png`, `power-c2-p1-y${678 - 12 - pitch}.png`, "rpm-c1-p1-y798.png"]);
+    assert.equal(fs.readFileSync(path.join(dir, files[0])).readUInt32BE(20), 795 + 12 - (678 - 12 - pitch) + 1);
+    // `only`: chỉ cắt hàng nêu (workflow ảnh công suất).
+    const d2 = path.join(dir, "only");
+    keepRows({ 1: im }, { boxes: { power: [[1, 1966, 678, 2168, 795], null], rpm: [[1, 1966, 810, 2370, 925]] }, grid: {} }, T, d2, ["power"]);
+    assert.deepEqual(fs.readdirSync(d2).map((f) => f.split("-")[0] + "-" + f.split("-")[1]), ["power-c1"]);
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });

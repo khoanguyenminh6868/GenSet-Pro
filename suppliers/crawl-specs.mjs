@@ -143,10 +143,18 @@ export async function get(url) {
 // "products/diesel-generators.html" / "../baudouin-diesel-generator-pg50-b.html". Read against the page address they
 // became /products/products/…, which the site answers with its "Tüm Ürünler" page (0 tables): 4,030 of 4,032 pages of
 // run 48964093190, and the machine pages were never read again.
+// Only a real <base> (soát #1532 M1): the first one with an href in <head> (all of the page when it has no <head>), not
+// one inside a comment or a <script> ("<!-- <base href="http://dev.local/"> -->" took every link off the site), and not
+// one naming another host than the page's ("<base href="http://staging.other.com/">"): the page address then.
 export const baseOf = (html, url) => {
-  const m = String(html || "").match(/<base\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>"']+))/i);
+  const s = String(html || "").replace(/<!--[\s\S]*?(-->|$)/g, " ").replace(/<(script|style|noscript|template)\b[\s\S]*?(<\/\1\s*>|$)/gi, " ");
+  const head = (s.match(/<head\b[\s\S]*?(<\/head\s*>|<body\b)/i) || [s])[0];
+  const m = head.match(/<base\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>"']+))/i);
   if (!m) return url;
-  try { return new URL((m[1] ?? m[2] ?? m[3]).replace(/&amp;/g, "&").trim(), url).href; } catch { return url; }
+  try {
+    const b = new URL((m[1] ?? m[2] ?? m[3]).replace(/&amp;/g, "&").trim(), url);
+    return /^https?:$/.test(b.protocol) && hostOf(b.href) === hostOf(url) ? b.href : url;
+  } catch { return url; }
 };
 // How many times a run of path parts follows itself ("/products/products/x" → 1, "/a/b/a/b/x" → 1, "/p/p/p/x" → 2).
 export const repeats = (pathname) => {
@@ -196,6 +204,20 @@ export const LIST_URL = /(_sp(_\d+)?|_(c|br)\d+(_\d+)?|\bproducts?[_-]\d{1,3}|\/
 export const isListUrl = (u) => { try { const x = new URL(String(u).replace(/#0kva$/, "")); return LIST_URL.test(x.pathname.replace(/\.html?$/i, "") + x.search); } catch { return false; } };
 const MAKE_IN_URL = /(cummins|perkins|weichai|yuchai|sdec|shangchai|deutz|volvo|mtu|mitsubishi|doosan|hyundai|baudouin|kubota|yanmar|isuzu|ricardo|fawde|lovol|scania|kohler|iveco|fpt)/i;
 const bareUrl = (u) => String(u || "").replace(/#0kva$/, "").replace(/\/$/, "");
+// The address asked for is the one the page wrote, "/" at the end kept (trinh-cao-dia-chi, 12/12/2026): it used to be
+// asked without it, and starlightgenset.com answers "/300z1000", "/1000z4000", "/cummins" with 404 where "/300z1000/"
+// is the page (88 × 404 in run 49005018849; 136 models of xingguang-jiangsu were never reached). urlKey still treats
+// both spellings as one page. Only the "#0kva" mark of linksOf is taken off.
+export const askUrl = (u) => String(u || "").replace(/#0kva$/, "");
+// The same address with the last "/" of its path written the other way ("/x" ↔ "/x/"); null for the home page.
+export const otherSlash = (u) => {
+  try {
+    const x = new URL(askUrl(u));
+    if (x.pathname === "/" || !x.pathname) return null;
+    x.pathname = x.pathname.endsWith("/") ? x.pathname.slice(0, -1) : x.pathname + "/";
+    return x.href;
+  } catch { return null; }
+};
 // One page however a site writes its address: http / https, with or without "www." / "m.", with or without the last "/"
 // (crawl-so-tran.test.mjs: a site linking both "www.x.com/p" and "x.com/p" had every page read twice). Only to tell
 // addresses apart; the address fetched and saved is the one first seen.
@@ -205,7 +227,7 @@ export function crawlQueue() {
   let seq = 0, menuTurn = true;
   // from: the page the link was found on; null = the sitemap. start: that page is one of the start pages.
   const add = (link, from = null, start = false) => {
-    const u = bareUrl(link), k = urlKey(u), was = items.get(k);
+    const u = askUrl(link), k = urlKey(u), was = items.get(k);
     if (done.has(k) || (was && (was.from !== null || from === null))) return;
     const strong = STRONG.test(link), make = (new URL(u).pathname.match(MAKE_IN_URL) || [])[1];
     const group = start && !strong ? "menu" : make ? make.toLowerCase() : from ?? "sitemap";
@@ -283,6 +305,18 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
         await sleep(retry[i]);
       }
     }
+    // A 404 / 410 is asked once more with the other spelling of the last "/" (soát #1540 N1): a site that serves only
+    // "/x" (or only "/x/") while its links write the other one. The page is gone only when both are.
+    const alt = f && f.kind === "http" && [404, 410].includes(f.status) ? otherSlash(u) : null;
+    if (alt && time()) {
+      if (delay) await sleep(delay);
+      try { page = await getPage(alt); f = null; } catch (e) {
+        const g = failOf(e);
+        if (process.env.DEBUG) console.log("  x", alt, g.label, e.message);
+        // Gone only when both are; any other failure of the second spelling is a failure (the old tables stay).
+        if (!(g.kind === "http" && [404, 410].includes(g.status))) f = g;
+      }
+    }
     if (f) {
       fails.set(f.label, (fails.get(f.label) || 0) + 1);
       const gone = f.kind === "http" && [404, 410].includes(f.status), refuses = f.kind === "http" && [401, 403, 429].includes(f.status);
@@ -300,7 +334,7 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
     // Sent to another host (trinh-cao-vong-link, 12/12/2026: every page of pcjx8.com went to wanwang.aliyun.com's
     // "hosting stopped" page, which was read as the supplier's): a failure, so the page keeps its old tables and
     // nothing of that host is read or followed. "www." / "m." and http / https of one name are one host.
-    const to = bareUrl(page.url || u);
+    const to = askUrl(page.url || u);
     if (hostOf(to) !== hostOf(u)) {
       const label = `chuyển sang host khác (${hostOf(to) || to})`;
       // Both addresses: a page saved before under the address it was sent to (xingguang-jiangsu n120–123 are
@@ -320,14 +354,14 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
       if (oldKeys.has(urlKey(u))) moved.push({ from: u, to });
       if (had(to)) return;
     }
-    asked.add(bareUrl(page.url)); seen.add(urlKey(page.url)); q.skip(page.url);
+    asked.add(askUrl(page.url)); seen.add(urlKey(page.url)); q.skip(page.url);
     // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
-    if (u === bareUrl(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
+    if (urlKey(u) === urlKey(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
     onPage(page);
     if (follow) for (const l of linksOf(page.html, page.url, host, lang)) q.add(l, u, start);
   };
   let tried = 0;
-  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s)) { tried++; await open(s, true); }
+  for (const s of starts.map(askUrl)) if (fetched < limit && time() && !had(s)) { tried++; await open(s, true); }
   if (refused) return { read: asked, failed, fetched, fails, refused, moved };
   if (follow && !ended && tried && !answered && silent.length === tried)
     ended = `${tried > 1 ? `cả ${tried} trang bắt đầu` : "trang đầu"} ${silent.every((x) => x.startsWith("chuyển sang host khác")) ? "chuyển sang host khác" : "không trả lời"} (${[...new Set(silent)].join(", ")}${retry.length && silent.some((x) => !x.startsWith("chuyển sang host khác")) ? `, thử ${retry.length + 1} lần mỗi trang` : ""})`;
@@ -342,7 +376,7 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
     await open(u, false);
   }
   // Pages with tables from the last crawl that nothing links to any more: asked once, so a page that is gone (404) goes.
-  for (const u of extra.map(bareUrl)) if (hostOf(u) === host && !had(u) && !q.left() && fetched < limit && time()) await open(u, false);
+  for (const u of extra.map(askUrl)) if (hostOf(u) === host && !had(u) && !q.left() && fetched < limit && time()) await open(u, false);
   const left = follow ? q.left() + cut : starts.filter((u) => !had(u)).length;
   const why = !left ? "" : ended ? "site dừng sớm" : cut && !q.left() ? `một địa chỉ có hơn ${QUERY_GUARD} bộ lọc / phân trang` : !time() ? "hết giờ" : fetched >= limit || asked.size >= limit * 4 ? `chạm chốt ${limit} trang` : "";
   return { read: asked, failed, fetched, fails, ended, sitemapCut, left, why, moved };

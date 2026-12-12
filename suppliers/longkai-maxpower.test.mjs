@@ -29,7 +29,9 @@ test("longkai-power: 'Max power(with fan)' không thành standby tổ máy; thà
       assert.equal(r.genset, g);
       assert.equal(r.power.standby, undefined, `${n} ${r.kind}`);
       assert.ok(r.power.prime && r.power.rated, `${n} prime / rated còn`);
-      assert.deepEqual(r.specs.filter((s) => s.key === "engPower").map((s) => s.value), [v], `${n} ${r.kind}`);
+      // no-nho-bo-doc (12/12/2026): the engine's "Prime power | KW" of the same sheet is a second engPower beside it.
+      assert.deepEqual(r.specs.filter((s) => s.key === "engPower" && s.label === "Max power(with fan)").map((s) => s.value), [v], `${n} ${r.kind}`);
+      assert.ok(r.specs.filter((s) => s.key === "engPower").every((s) => s.label === "Max power(with fan)" || s.label === "Prime power"), `${n} ${r.kind}`);
     }
   }
 });
