@@ -695,11 +695,14 @@
   // sha256 (first 16 hex) of the page's own reader files, CRLF → LF, the way suppliers/stamp-gate.mjs textHash hashes them:
   // { "web/catalog.js": hash, … } for `paths` (GenbidSpecStd.WEB_READERS). `cache: "force-cache"` like catStore.sha in index.html:
   // the copy the page's <script> tags loaded (same URLs), not a newer one a deployment put on the server since.
+  // A file the page has no <script> for (spec-norm.js) is never refreshed by a reload, so force-cache kept handing out the copy of
+  // the first visit and the page hid the whole spec standard ("khác phiên bản mã", 2026-12-12): those are asked with "no-cache".
   window.genbidReaderHashes = async (paths) => {
-    const out = {};
+    const out = {}, own = new Set([...document.querySelectorAll("script[src]")].map((s) => new URL(s.src, location.href).pathname));
     for (const p of paths) {
       const text = await specStdTimed(p, async (signal) => {
-        const r = await fetch(`/${p.replace(/^web\//, "")}`, { cache: "force-cache", signal });
+        const url = `/${p.replace(/^web\//, "")}`;
+        const r = await fetch(url, { cache: own.has(url) ? "force-cache" : "no-cache", signal });
         if (!r.ok) throw { message: `${p}: HTTP ${r.status}`, status: r.status };
         return r.text();
       });
