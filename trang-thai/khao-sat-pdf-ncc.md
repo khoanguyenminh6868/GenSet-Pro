@@ -1,5 +1,6 @@
-- 2026-12-12T15:40Z: ĐANG chạy lượt toàn bộ trên GitHub Actions, nhánh `khao-sat/pdf-ncc`: xong 244 / 367 NCC (mọi NCC có website trừ keypower; số 357 trước đây là ước). Lượt 48986886817 (bắt đầu 14:41Z, hạn 280 phút/máy) dự kiến hết ≈ 19:30Z.
-- Theo điều phối: từ lượt tự chạy tiếp kế sau tối đa 8 máy cùng lúc (max-parallel 8, đã đẩy). NCC chậm còn lại sau lượt này chạy thêm 1 lượt ≈ 5 giờ → ước xong hết ≈ 00:30Z 13/12; báo cáo cuối viết ngay sau đó (≈ 1 giờ).
-- Thử 10: 3 NCC có tờ PDF chữ cho gần đủ model (pauway 499 tờ, voltgent 2.407, kaihua 277; 0 OCR; 15–21 trường); 5 NCC không PDF; green-power 429 (dừng, không lách); landtop chạy lại (lỗi tách link đã sửa).
-- Báo cáo thử: nghiem-thu/khao-sat-pdf-ncc-thu-10.md (+ .tsv). Báo cáo cuối: nghiem-thu/khao-sat-pdf-ncc.md (+ .tsv), chưa có.
-- PR: không (nhánh khảo sát, không merge). Không đổi suppliers/, không lưu PDF. Câu chờ Khoa: không. Bị chặn: không.
+- 2026-12-12T20:50Z: XONG khảo sát 366 / 367 NCC (mọi NCC có website trừ keypower); aksa-power đang chạy lại (lỗi script), xong sẽ cập nhật 1 dòng.
+- Báo cáo: nghiem-thu/khao-sat-pdf-ncc.md (+ .tsv, mỗi NCC một dòng, cột `dot`). Ước bù ≈ 230 nghìn ô: PDF 69 NCC ≈ 128 nghìn, web 93 NCC ≈ 102 nghìn.
+- PDF gần như toàn chữ: ≈ 930 tờ phải OCR (17 NCC). Mẫu bố cục riêng từng NCC → 6 đợt theo kiểu nguồn; đợt 1 (14 NCC, 68 nghìn ô) ≈ 5,5 giờ.
+- Không làm được: 55 NCC (403: 16, CAPTCHA: 3, robots: 2, không kết nối: 15, chỉ trang chủ: 18, lỗi script: 1); 150 NCC đọc được nhưng 0 ô.
+- Câu chờ Khoa: 3 (trong báo cáo, dòng 27–31: làm đợt 1 trên Actions, OCR tesseract, bỏ NCC 403/CAPTCHA) — có đề xuất kèm.
+- PR: không (nhánh khảo sát, không merge). Không đổi suppliers/, không lưu PDF. Bị chặn: không.
