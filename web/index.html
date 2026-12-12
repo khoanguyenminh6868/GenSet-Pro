@@ -281,9 +281,10 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 #drawer{position:fixed;top:0;right:0;bottom:0;width:min(1020px,100vw);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(0,0,0,.25);z-index:50;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .18s ease;padding-top:env(safe-area-inset-top,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 #drawer.open{transform:none}
 @media (prefers-reduced-motion:reduce){#drawer{transition:none}}
-.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
-.dhead .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
-.dhead .t h2{font-size:16px;overflow-wrap:anywhere}
+/* Tên gói nằm dưới nút X và trải hết bề ngang, chữ 14px để ít xuống dòng (Khoa, 2026-12-13). */
+.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:flex-start}
+.dhead .t{display:contents}.dhead #dmeta{flex:1 1 0;min-width:0}
+.dhead .t h2{order:1;flex:0 0 100%;font-size:14px;overflow-wrap:anywhere}
 .ccopy{display:inline-grid;place-items:center;width:18px;height:18px;padding:0;margin-left:4px;vertical-align:middle;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--dim);cursor:pointer;flex:none}.ccopy:hover{color:var(--fg);border-color:var(--violet)}
 .ccopy.cc-m{display:none}
 @media (max-width:640px){.ccopy.cc-d{display:none}.ccopy.cc-m{display:inline-grid}}
