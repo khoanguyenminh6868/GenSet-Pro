@@ -6,4 +6,4 @@
 - Top 30 do-gop 995 lượt: đổi tập 8 / 321 / 728 / 707 (#1500 / #1504 / #1503 / #1506), lượt đổi không có NCC của PR đều chung khoá động cơ trừ 5 của #1504.
 - Báo cáo: `nghiem-thu/cao-lai-15-ncc.md` + `.tsv`. Bẫy mới ghi `suppliers/CLAUDE.md` (#1500).
 - Chờ Khoa: (1) duyệt cách giữ trang cũ + thêm trang mới; (2) ngoại lệ dung tích AOKE-H55 / ZCDL-H55 (WP4D66E200 6.23 L ghi sai); (3) thứ tự merge #1511 → 4 PR dữ liệu.
-- Bị chặn: không. Tiến trình nền: không còn.
+- Bị chặn: `send_message` về phiên điều phối bị từ chối (elevated_session_untrusted_device: phiên cloud không được nhắn vào phiên trên máy Khoa) → báo bằng tệp này; nhánh thử `thu-cao/15ncc-g1..g4` cần xoá tay. Tiến trình nền: không còn.
