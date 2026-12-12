@@ -1,0 +1,167 @@
+                          VFP68-5
+
+                             DIESEL GENERATOR SET / SILENT
+
+       kVA                 65                       50                    400/230
+
+STANDBY POWER                  kVA                      Hz                            V
+
+                          PRIME POWER              FREQUENCY                        VOLTAGE
+
+FPT R38MSNS01.66A01                                           3 phase · 0.8 PF · 1500 rpm
+
+CONFIGURATION COMPARISON   Dimensions (L × W × H)             Dry weight                                  Fuel tank
+ Configuration            2600 × 1050 × 1500 mm                1183 kg                                      120 L
+
+ Silent set
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VFP68-5 · 01
+GENERAL CHARACTERISTICS
+
+VFP68-5 · 50 Hz · 3 Phase
+
+RATED PERFORMANCE                         55   POWER DEFINITIONS
+  Standby Power (kVA)
+  Standby Power (kW)                      65   STANDBY POWER (ESP)
+  Prime Power (kVA)
+  Prime Power (kW)                        50   Available for supplying emergency power during a
+  Power Factor (Cos Phi)                       utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine                          0.8   1.
+  Frequency (Hz)          R38MSNS01.6
+  Rated Speed (rpm)                            PRIME POWER (PRP)
+  Phase                               6A01
+  Standard Voltage (V)                    50   Available for an unlimited number of annual operating
+  Available Voltages (V)                       hours in variable-load applications, in accordance
+                                       1500    with ISO 8528-1.
+
+                                            3      TERMS OF USE
+                                                   Nominal power is stated at 25 °C inlet-air
+                                   400/230         temperature, 100 kPa barometric pressure (100 m
+                                 380/220 ·         A.S.L.) and 30% relative humidity.
+
+                                   415/240
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage                    Standby current ( kVA)  Prime current (65 kVA)
+
+380/220 V                                     /                   98.8 A
+400/230 V                                     /                   93.8 A
+415/240 V                                     /                   90.4 A
+
+www.voltgent.com                                         VFP68-5 · 02
+ENGINE DATA
+
+FPT R38MSNS01.66A01
+
+GENERAL ENGINE DATA                             FPT    GENERAL ENGINE DATA             102 × 115 mm
+  Engine brand               R38MSNS01.66A0                                                       3.76 L
+  Engine model                                           Bore × stroke
+  Engine type                                       1    Displacement                   Water-cooled
+  Governor type                  4-stroke diesel         Cooling system                ＜ 0.1% of fuel
+  Injection type                                         Lube oil consumption at full
+  Aspiration type                             Mech       load                           consumption
+  Cylinders and arrangement                   Direct     Compression ratio                        17.5:1
+                                  Turbocharged           Air filter                                   Dry
+
+                                                  4-L
+
+FUEL CONSUMPTION              17.4 L/h                 EXHAUST SYSTEM                       600 °C
+  100% load ESP               15.6 L/h                   Maximum exhaust               0.160 kg/s
+  100% load PRP               11.8 L/h                   temperature
+  75% load PRP                                           Exhaust gas flow                  10 kPa
+  50% load PRP                  8.2 L/h                  Maximum allowed back
+                                                         pressure                          3.5 kW
+AIR SYSTEM                   126.9 L/s                                                      60 Ah
+  Intake air flow                       /              STARTING SYSTEM
+  Cooling air flow                                       Starting power                            1
+                                                         Recommended battery              12 VDC
+                                                         Number of batteries
+                                                         Auxiliary voltage                      8 L
+                                                                                               13 L
+                                                       OIL AND COOLING CAPACITIES
+                                                         Engine oil capacity
+                                                         Total coolant capacity
+
+www.voltgent.com                                                                       VFP68-5 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VFP68-5 · 04
+CONTROL MODULE
+
+ComAp InteliNano AMF 5
+
+                                                                                 AUTOMATIC MAINS FAILURE
+
+                            AMF CONTROL
+
+                                                                 Provides automatic mains failure control plus manual
+                                                                 or remote start/stop, with generator and mains
+                                                                 measurement, protection, event logging and timer
+                                                                 functions.
+
+CORE FUNCTIONS                                     05 Detailed event history with up to 100 records
+                                                          for fault analysis
+01 Automatic Mains Failure plus manual or
+       remote start/stop
+
+02 Configuration, commissioning and monitoring     06 USB-C for configuration/firmware update;
+       through InteliConfig                               CAN supports J1939 communication
+
+03 3-phase generator and mains voltage             07 User setpoints, protections and dedicated
+       measurement, plus 3-phase generator                emergency-stop functionality
+       current measurement
+                                                   08 One slot for optional Ethernet, 4G-GPS or
+04 6 binary outputs, 4 + 1 binary inputs and 3            dual-port RS232/RS485 module
+       analog inputs for flexible I/O integration
+
+www.voltgent.com                                   VFP68-5 · 05
+CONNECTIVITY
+
+InteliNano AMF 5 · Communication options
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+COMMUNICATION AND MONITORING FEATURES               05 Internet access is available through the
+                                                           optional Ethernet or 4G-GPS module
+01 USB-C supports controller configuration and
+       firmware updates, including power-over-USB-
+       C
+
+02 CAN interface supports J1939                     06 Modbus RTU is available through the optional
+       communication with compatible engine ECUs           dual-port RS232/RS485 module
+
+03 One plug-in slot: choose Ethernet, 4G-GPS        07 4G-GPS supports geo-fencing; User Access
+       or dual-port RS232/RS485 (HW 2.0+)                  Management improves access control
+
+04 Remote monitoring support via AirGate 2.0,
+       WebSupervisor and InteliScada
+
+     PLUG-IN MODULES                                                                          VFP68-5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Only one module can be installed. Plug-in support requires controller HW 2.0 or higher.
+
+www.voltgent.com
+

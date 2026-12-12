@@ -1,0 +1,177 @@
+                         VP2030-5
+
+                        GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+
+                  GRUPO ABERTO                                      GRUPO SILENCIADO
+
+   2030                         1845                     50                      400/230
+
+             kVA                       kVA                   Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA          POTÊNCIA PRIME          FREQUÊNCIA                          TENSÃO
+
+Perkins 4016TAG1A                                                   Trifásico · FP 0,8 · 1.500 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                    Dimensões (C × L × A)               Peso a seco        Tanque de
+                                                                     12200 kg         combustível
+Grupo aberto                    5800 × 2200 × 2565 mm
+                                                                                             /
+
+Grupo contêiner                 12192 × 2438 × 2896 mm              20700 kg                             /
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VP2030-5 · 01
+CARACTERÍSTICAS GERAIS
+
+VP2030-5 · 50 Hz · Trifásico
+
+DESEMPENHO NOMINAL                       2030     DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)           1624
+  Potência de emergência (kW)            1845     POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)                   1476
+  Potência prime (kW)                             Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)                 0,8   durante uma interrupção da rede elétrica. A potência
+  Motor diesel                  4016TAG1A         indicada segue a ISO 8528-1.
+  Frequência (Hz)
+  Rotação nominal (rpm)                      50   POTÊNCIA PRIME (PRP)
+  Número de fases                        1500
+  Tensão padrão (V)                               Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)                      3  horas anuais em aplicações com carga variável,
+                                     400/230      conforme a ISO 8528-1.
+                                   380/220 ·
+                                     415/240          CONDIÇÕES DE REFERÊNCIA
+                                                      A potência nominal é declarada para ar de
+                                                      admissão a 25 °C, pressão barométrica de 100 kPa
+                                                      (100 m acima do nível do mar) e umidade relativa
+                                                      de 30%.
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (2030 kVA)  Corrente PRP (1845 kVA)
+
+380/220 V                               3084,3 A                  2803,2 A
+400/230 V                               2930,1 A                  2663,0 A
+415/240 V                               2824,1 A                  2566,8 A
+
+www.voltgent.com                                         VP2030-5 · 02
+DADOS DO MOTOR
+
+Perkins 4016TAG1A
+
+DADOS GERAIS DO MOTOR                   Perkins   DADOS GERAIS DO MOTOR                160 × 190 mm
+  Marca do motor                  4016TAG1A
+  Modelo do motor          Diesel, 4 tempos         Diâmetro × curso                                 61 L
+  Tipo de motor
+  Tipo de regulador                 Eletrônico      Cilindrada                    Arrefecido a água
+  Tipo de injeção                         Direta
+  Tipo de aspiração                                 Sistema de arrefecimento       0,5%–1% do consumo
+  Cilindros e disposição   Turboalimentado          Consumo de óleo a plena                  de combustível
+                                            16-V    carga
+                                                    Taxa de compressão                            13.6:1
+
+                                                    Filtro de ar                                    Seco
+
+CONSUMO DE COMBUSTÍVEL      424 L/h               SISTEMA DE ESCAPE                 439 °C
+  100% de carga ESP         383 L/h                 Temperatura máxima dos        5716 L/s
+  100% de carga PRP         277 L/h                 gases de escape                9.3 kPa
+  75% de carga PRP          185 L/h                 Vazão dos gases de escape
+  50% de carga PRP                                  Contrapressão máxima          16,4 kW
+                           2200 L/s                 permitida                      120 Ah
+SISTEMA DE ADMISSÃO                   /
+  Vazão de ar de admissão                         SISTEMA DE PARTIDA                       4
+  Vazão de ar de                                                                   24 VDC
+  arrefecimento                                     Potência do motor de partida
+
+                                                    Bateria recomendada
+
+                                                    Número de baterias
+
+                                                    Tensão auxiliar
+
+                                                  CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                  Capacidade de óleo do           213 L
+                                                  motor                           316 L
+                                                  Capacidade total do líquido
+                                                  de arrefecimento
+
+www.voltgent.com                                                                  VP2030-5 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VP2030-5 · 04
+MÓDULO DE CONTROLE
+
+Deep Sea DSE6120
+
+                                                                                 CONTROLE DE UM ÚNICO GRUPO
+
+                            CONTROLE AMF
+
+                                                                 Controlador AMF para um único grupo gerador, com
+                                                                 supervisão trifásica de rede e gerador, E/S flexíveis e
+                                                                 versões para motores eletrônicos e não eletrônicos.
+
+FUNÇÕES PRINCIPAIS                              05 Registro de 10 eventos e contador de horas
+                                                       de motor
+01 Transferência automática entre a rede e o
+       gerador
+
+02 Supervisão trifásica de tensão da rede e do  06 6 entradas digitais e 3 entradas para
+       gerador                                         sensores analógicos
+
+03 Supervisão e proteção de corrente do         07 Seis saídas; a configuração depende da
+       gerador                                         versão do motor
+
+04 Versões para motor CAN ou captador           08 Configuração por PC/painel frontal; junta
+       magnético/alternador                            frontal IP65 opcional
+
+www.voltgent.com                                VP2030-5 · 05
+CONECTIVIDADE
+
+DSE6120 · Interfaces, medição e E/S
+
+USB               CAN / MPU 6 ENTRADAS                                                            6 SAÍDAS
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB para conectar ao DSE Configuration       05 Seis entradas digitais e três sensores
+       Suite e configurar o controlador                analógicos suportam sinais de campo
+
+02 Escolha a versão para motor CAN ou           06 Quatro saídas configuráveis na versão
+       captador magnético/alternador                   MPU/alternador; seis na versão CAN
+
+03 O DSE6120 inclui medição trifásica dedicada  07 Inclui entrada de partida remota, modo de
+       da rede                                         teste e temporizadores configuráveis
+
+04 A supervisão trifásica de tensão e corrente
+       do gerador é integrada
+
+OPÇÕES DE PEDIDO
+
+VERSÃO DE MOTOR CAN · VERSÃO MPU / ALTERNADOR
+
+A detecção do motor e a configuração das saídas dependem da variante de controlador selecionada.
+
+www.voltgent.com                                                                                  VP2030-5 · 06
+

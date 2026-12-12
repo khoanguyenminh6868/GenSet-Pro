@@ -1,0 +1,178 @@
+                  VB1000-5-S3
+
+                       GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+
+                  GRUPO ABERTO                                     GRUPO SILENCIADO
+
+   1000                          900                    50                      400/230
+
+             kVA                       kVA                  Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA          POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+Baudouin 8M33G4D3/5                                                Trifásico · FP 0,8 · 1.500 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                    Dimensões (C × L × A)              Peso a seco        Tanque de
+                                                                     6320 kg         combustível
+Grupo aberto                    4100 × 2010 × 2450 mm
+                                                                                        1000 L
+
+Grupo silenciado                4950 × 2250 × 2550 mm              8815 kg                               1000 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                     VB1000-5-S3 · 01
+CARACTERÍSTICAS GERAIS
+
+VB1000-5-S3 · 50 Hz · Trifásico
+
+DESEMPENHO NOMINAL                         1000    DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)              800
+  Potência de emergência (kW)               900    POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)                      720
+  Potência prime (kW)                        0,8   Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)                        durante uma interrupção da rede elétrica. A potência
+  Motor diesel                  8M33G4D3/5         indicada segue a ISO 8528-1.
+  Frequência (Hz)                             50
+  Rotação nominal (rpm)                            POTÊNCIA PRIME (PRP)
+  Número de fases                          1500
+  Tensão padrão (V)                             3  Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)                          horas anuais em aplicações com carga variável,
+                                       400/230     conforme a ISO 8528-1.
+                                     380/220 ·
+                                                       CONDIÇÕES DE REFERÊNCIA
+                                       415/240         A potência nominal é declarada para ar de
+                                                       admissão a 25 °C, pressão barométrica de 100 kPa
+                                                       (100 m acima do nível do mar) e umidade relativa
+                                                       de 30%.
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (1000 kVA)  Corrente PRP (900 kVA)
+
+380/220 V                               1519,3 A                 1367,4 A
+400/230 V                               1443,4 A                 1299,0 A
+415/240 V                               1391,2 A                 1252,1 A
+
+www.voltgent.com                                         VB1000-5-S3 · 02
+DADOS DO MOTOR
+
+Baudouin 8M33G4D3/5
+
+DADOS GERAIS DO MOTOR                Baudouin      DADOS GERAIS DO MOTOR                 150 × 185 mm
+  Marca do motor
+  Modelo do motor                8M33G4D3/5          Diâmetro × curso                             26,14 L
+  Tipo de motor
+  Tipo de regulador        Diesel, 4 tempos          Cilindrada                    Líquido (água + 50%
+  Tipo de injeção                                                                    de anticongelante)
+  Tipo de aspiração                         ECU      Sistema de arrefecimento
+  Cilindros e disposição                             Consumo de óleo a plena                      ≤0.25%
+                                          Direta     carga
+                           Turboalimentado           Taxa de compressão                            15 ： 1
+                           e pós-arrefecido
+                                                     Filtro de ar                                    Seco
+                                              8-V
+
+CONSUMO DE COMBUSTÍVEL          96,51 L/h          SISTEMA DE ESCAPE                         750 °C
+  100% de carga ESP           140,51 L/h             Temperatura máxima dos        176,95 m³/min
+  100% de carga PRP           180,93 L/h             gases de escape
+  75% de carga PRP            202,81 L/h             Vazão dos gases de escape              7.5 kPa
+  50% de carga PRP                                   Contrapressão máxima
+                           57,87 m³/min              permitida                              8,5 kW
+SISTEMA DE ADMISSÃO                         /                                               120 Ah
+  Vazão de ar de admissão                          SISTEMA DE PARTIDA
+  Vazão de ar de                                                                                    2
+  arrefecimento                                      Potência do motor de partida          24 VDC
+
+                                                     Bateria recomendada
+
+                                                     Número de baterias
+
+                                                     Tensão auxiliar
+
+                                                   CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                   Capacidade de óleo do                       105 L
+                                                   motor
+                                                   Capacidade total do líquido     62,2 L (engine
+                                                   de arrefecimento                            only)
+
+www.voltgent.com                                                                   VB1000-5-S3 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VB1000-5-S3 · 04
+MÓDULO DE CONTROLE
+
+Deep Sea DSE6120
+
+                                                                                 CONTROLE DE UM ÚNICO GRUPO
+
+                            CONTROLE AMF
+
+                                                                 Controlador AMF para um único grupo gerador, com
+                                                                 supervisão trifásica de rede e gerador, E/S flexíveis e
+                                                                 versões para motores eletrônicos e não eletrônicos.
+
+FUNÇÕES PRINCIPAIS                              05 Registro de 10 eventos e contador de horas
+                                                       de motor
+01 Transferência automática entre a rede e o
+       gerador
+
+02 Supervisão trifásica de tensão da rede e do  06 6 entradas digitais e 3 entradas para
+       gerador                                         sensores analógicos
+
+03 Supervisão e proteção de corrente do         07 Seis saídas; a configuração depende da
+       gerador                                         versão do motor
+
+04 Versões para motor CAN ou captador           08 Configuração por PC/painel frontal; junta
+       magnético/alternador                            frontal IP65 opcional
+
+www.voltgent.com                                VB1000-5-S3 · 05
+CONECTIVIDADE
+
+DSE6120 · Interfaces, medição e E/S
+
+USB               CAN / MPU 6 ENTRADAS                                                            6 SAÍDAS
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB para conectar ao DSE Configuration       05 Seis entradas digitais e três sensores
+       Suite e configurar o controlador                analógicos suportam sinais de campo
+
+02 Escolha a versão para motor CAN ou           06 Quatro saídas configuráveis na versão
+       captador magnético/alternador                   MPU/alternador; seis na versão CAN
+
+03 O DSE6120 inclui medição trifásica dedicada  07 Inclui entrada de partida remota, modo de
+       da rede                                         teste e temporizadores configuráveis
+
+04 A supervisão trifásica de tensão e corrente
+       do gerador é integrada
+
+OPÇÕES DE PEDIDO
+
+VERSÃO DE MOTOR CAN · VERSÃO MPU / ALTERNADOR
+
+A detecção do motor e a configuração das saídas dependem da variante de controlador selecionada.
+
+www.voltgent.com                                                                                  VB1000-5-S3 · 06
+

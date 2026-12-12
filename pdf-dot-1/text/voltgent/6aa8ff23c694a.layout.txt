@@ -1,0 +1,185 @@
+                  VSC1000-5-S3
+
+                       GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+   1000                   900                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+SDEC 6KTAA25-G320                                                      3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          6320 kg         /
+Abierta                            4380 × 2180 × 2250 mm
+
+Insonorizada                       4958 × 2050 × 2537 mm               8815 kg                           1000 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VSC1000-5-S3 · 01
+CARACTERÍSTICAS GENERALES
+
+VSC1000-5-S3 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                      DEFINICIONES DE POTENCIA
+                                            POTENCIA DE EMERGENCIA (ESP)
+Potencia de emergencia (kVA)     1000       Para suministro de emergencia durante un fallo de
+                                            red. Potencia declarada según ISO 8528-1.
+Potencia de emergencia (kW)      800
+                                            POTENCIA PRINCIPAL (PRP)
+Potencia principal (kVA)         900
+                                            Horas anuales ilimitadas en aplicaciones de carga
+Potencia principal (kW)          720        variable, conforme a ISO 8528-1.
+
+Factor de potencia (cos φ)       0.8            CONDICIONES DE REFERENCIA
+                                                Potencia nominal con aire de admisión a 25 °C,
+Motor diésel                  6KTAA25-G320      presión de 100 kPa (100 m s. n. m.) y humedad
+                                                relativa del 30%.
+Frecuencia (Hz)                  50
+
+Velocidad nominal (rpm)          1500
+
+Fases                            3
+
+Tensión estándar (V)              400/230
+Tensiones disponibles (V)
+                                 380/220 ·
+                                  415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (1000 kVA)  Corriente PRP (900 kVA)
+
+380/220 V                                 1519,3 A                 1367,4 A
+400/230 V                                 1443,4 A                 1299,0 A
+415/240 V                                 1391,2 A                 1252,1 A
+
+www.voltgent.com                                           VSC1000-5-S3 · 02
+DATOS DEL MOTOR
+
+SDEC 6KTAA25-G320
+
+DATOS GENERALES DEL MOTOR                           DATOS GENERALES DEL MOTOR
+
+Marca del motor               SDEC                  Diámetro × carrera           170 × 185 mm
+
+Modelo del motor              6KTAA25-G320          Cilindrada                                25,2 L
+Tipo de motor                                                                    Refrigerado por
+Tipo de regulador                  Diésel de 4      Sistema de refrigeración
+                                       tiempos      Consumo de aceite a plena                   agua
+                                                    carga                                    ≤0,25%
+                                             ECU    Relación de compresión
+                                                                                              14.5:1
+Tipo de inyección                          Directa
+Tipo de aspiración                                  Filtro de aire               Seco
+Cilindros y disposición       Turboalimentado
+                                con intercooler
+
+                                        6 en línea
+
+CONSUMO DE COMBUSTIBLE        219,2 L/h             SISTEMA DE ESCAPE                 600 °C
+  100% de carga ESP           197,1 L/h               Temperatura máxima de      2503.3 L/s
+  100% de carga PRP           148,6 L/h               escape
+  75% de carga PRP            101,7 L/h               Caudal de gases de escape      10 kPa
+  50% de carga PRP                                    Contrapresión máxima
+                               1775 L/s               admisible                         9 kW
+SISTEMA DE ADMISIÓN                       /                                          120 Ah
+  Caudal de aire de admisión                        SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                          2
+  refrigeración                                       Potencia de arranque          24 VDC
+
+                                                      Batería recomendada
+
+                                                      Número de baterías
+
+                                                      Tensión auxiliar
+
+                                                    CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                    Capacidad de aceite del                        75 L
+                                                    motor                        55(engine only) L
+                                                    Capacidad total de
+                                                    refrigerante
+
+www.voltgent.com                                                                 VSC1000-5-S3 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VSC1000-5-S3 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VSC1000-5-S3 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB               CAN / MPU 6 ENTR.                                         6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+OPCIONES DE PEDIDO
+
+VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com                                                            VSC1000-5-S3 · 06
+

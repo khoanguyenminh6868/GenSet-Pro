@@ -1,0 +1,178 @@
+                        VM2250-6D
+
+                        GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+
+                  GRUPO ABERTO                                      GRUPO SILENCIADO
+
+   2250                         2038                     60                      440/254
+
+             kVA                       kVA                   Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA          POTÊNCIA PRIME          FREQUÊNCIA                          TENSÃO
+
+MTU 12V4000G24S                                                     Trifásico · FP 0,8 · 1.800 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                    Dimensões (C × L × A)               Peso a seco        Tanque de
+                                                                     13900 kg         combustível
+Grupo aberto                    5800 × 2200 × 2565 mm
+                                                                                             /
+
+Grupo contêiner                 12192 × 2438 × 2896 mm              21900 kg                             /
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VM2250-6D · 01
+CARACTERÍSTICAS GERAIS
+
+VM2250-6D · 60 Hz · Trifásico
+
+DESEMPENHO NOMINAL                           2250    DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)               1800
+  Potência de emergência (kW)                2038    POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)                       1630
+  Potência prime (kW)                                Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)                    0,8   durante uma interrupção da rede elétrica. A potência
+  Motor diesel                  12V4000G24S          indicada segue a ISO 8528-1.
+  Frequência (Hz)
+  Rotação nominal (rpm)                         60   POTÊNCIA PRIME (PRP)
+  Número de fases                            1800
+  Tensão padrão (V)                                  Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)                         3  horas anuais em aplicações com carga variável,
+                                        440/254      conforme a ISO 8528-1.
+                                     220/127 or
+                                        480/277          CONDIÇÕES DE REFERÊNCIA
+                                                         A potência nominal é declarada para ar de
+                                                         admissão a 25 °C, pressão barométrica de 100 kPa
+                                                         (100 m acima do nível do mar) e umidade relativa
+                                                         de 30%.
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (2250 kVA)  Corrente PRP (2038 kVA)
+
+220/127 V                               5904,7 A                  5348,4 A
+440/254 V                               2952,4 A                  2674,2 A
+480/277 V                               2706,3 A                  2451,3 A
+
+www.voltgent.com                                         VM2250-6D · 02
+DADOS DO MOTOR
+
+MTU 12V4000G24S
+
+DADOS GERAIS DO MOTOR                       MTU   DADOS GERAIS DO MOTOR                170 × 210 mm
+  Marca do motor
+  Modelo do motor              12V4000G24S          Diâmetro × curso                              57,2 L
+  Tipo de motor
+  Tipo de regulador        Diesel, 4 tempos         Cilindrada                    Arrefecido a água
+  Tipo de injeção
+  Tipo de aspiração                         ECU     Sistema de arrefecimento       0,5%–1% do consumo
+  Cilindros e disposição                            Consumo de óleo a plena                  de combustível
+                                          Direta    carga
+                           Turboalimentado          Taxa de compressão                            16.4:1
+                           e pós-arrefecido
+                                                    Filtro de ar                                    Seco
+                                            12-V
+
+CONSUMO DE COMBUSTÍVEL     434,5 L/h              SISTEMA DE ESCAPE                 465 °C
+  100% de carga ESP          395 L/h                Temperatura máxima dos        6100 L/s
+  100% de carga PRP                                 gases de escape                8.5 kPa
+  75% de carga PRP         303,5 L/h                Vazão dos gases de escape
+  50% de carga PRP         211,9 L/h                Contrapressão máxima           2x9 kW
+                                                    permitida                      120 Ah
+SISTEMA DE ADMISSÃO         2400 L/s
+  Vazão de ar de admissão   18,6 L/s              SISTEMA DE PARTIDA                       4
+  Vazão de ar de                                                                   24 VDC
+  arrefecimento                                     Potência do motor de partida
+
+                                                    Bateria recomendada
+
+                                                    Número de baterias
+
+                                                    Tensão auxiliar
+
+                                                  CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                  Capacidade de óleo do           260 L
+                                                  motor                           200 L
+                                                  Capacidade total do líquido
+                                                  de arrefecimento
+
+www.voltgent.com                                                                  VM2250-6D · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VM2250-6D · 04
+MÓDULO DE CONTROLE
+
+Deep Sea DSE6120
+
+                                                                                 CONTROLE DE UM ÚNICO GRUPO
+
+                            CONTROLE AMF
+
+                                                                 Controlador AMF para um único grupo gerador, com
+                                                                 supervisão trifásica de rede e gerador, E/S flexíveis e
+                                                                 versões para motores eletrônicos e não eletrônicos.
+
+FUNÇÕES PRINCIPAIS                              05 Registro de 10 eventos e contador de horas
+                                                       de motor
+01 Transferência automática entre a rede e o
+       gerador
+
+02 Supervisão trifásica de tensão da rede e do  06 6 entradas digitais e 3 entradas para
+       gerador                                         sensores analógicos
+
+03 Supervisão e proteção de corrente do         07 Seis saídas; a configuração depende da
+       gerador                                         versão do motor
+
+04 Versões para motor CAN ou captador           08 Configuração por PC/painel frontal; junta
+       magnético/alternador                            frontal IP65 opcional
+
+www.voltgent.com                                VM2250-6D · 05
+CONECTIVIDADE
+
+DSE6120 · Interfaces, medição e E/S
+
+USB               CAN / MPU 6 ENTRADAS                                                            6 SAÍDAS
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB para conectar ao DSE Configuration       05 Seis entradas digitais e três sensores
+       Suite e configurar o controlador                analógicos suportam sinais de campo
+
+02 Escolha a versão para motor CAN ou           06 Quatro saídas configuráveis na versão
+       captador magnético/alternador                   MPU/alternador; seis na versão CAN
+
+03 O DSE6120 inclui medição trifásica dedicada  07 Inclui entrada de partida remota, modo de
+       da rede                                         teste e temporizadores configuráveis
+
+04 A supervisão trifásica de tensão e corrente
+       do gerador é integrada
+
+OPÇÕES DE PEDIDO
+
+VERSÃO DE MOTOR CAN · VERSÃO MPU / ALTERNADOR
+
+A detecção do motor e a configuração das saídas dependem da variante de controlador selecionada.
+
+www.voltgent.com                                                                                  VM2250-6D · 06
+

@@ -1,0 +1,174 @@
+                    VB2250-5
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+   2250                  2000                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Baudouin 16M33G2250/5                                                  3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                         14150 kg         /
+Abierta                            6000 × 2900 × 3000 mm
+
+Container                       12192 × 2438 × 2896 mm                 22650 kg                            /
+
+           Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                           VB2250-5 · 01
+CARACTERÍSTICAS GENERALES
+
+VB2250-5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                        2250    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                1800    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                 2000    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                    1600    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)
+  Factor de potencia (cos φ)                    0.8   POTENCIA PRINCIPAL (PRP)
+  Motor diésel                  16M33G2250/5
+  Frecuencia (Hz)                                     Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                        50   variable, conforme a ISO 8528-1.
+  Fases                                       1500
+  Tensión estándar (V)                                    CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                        3      Potencia nominal con aire de admisión a 25 °C,
+                                         400/230          presión de 100 kPa (100 m s. n. m.) y humedad
+                                        380/220 ·         relativa del 30%.
+                                         415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (2250 kVA)  Corriente PRP (2000 kVA)
+
+380/220 V                                 3418,5 A                  3038,7 A
+400/230 V                                 3247,6 A                  2886,8 A
+415/240 V                                 3130,2 A                  2782,4 A
+
+www.voltgent.com                                           VB2250-5 · 02
+DATOS DEL MOTOR
+
+Baudouin 16M33G2250/5
+
+DATOS GENERALES DEL MOTOR                             DATOS GENERALES DEL MOTOR
+
+Marca del motor               Baudouin                Diámetro × carrera           150 × 185 mm
+
+Modelo del motor              16M33G2250/5            Cilindrada                                    52,3 L
+Tipo de motor                      Diésel de 4
+Tipo de regulador                      tiempos        Sistema de refrigeración        Refrigerado por
+                                            ECU       Consumo de aceite a plena                       agua
+                                                      carga
+Tipo de inyección                           Directa   Relación de compresión       0%–1% del consumo
+Tipo de aspiración            Turboalimentado,                                            de combustible
+Cilindros y disposición
+                                    interenfriado                                                      14:1
+                                                16-V
+                                                      Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE        484,6 L/h               SISTEMA DE ESCAPE              550 °C
+  100% de carga ESP           428,6 L/h                 Temperatura máxima de      7343 L/s
+  100% de carga PRP           311,3 L/h                 escape                      7.5 kPa
+  75% de carga PRP            208,8 L/h                 Caudal de gases de escape
+  50% de carga PRP                                      Contrapresión máxima         10 kW
+                               2128 L/s                 admisible                   200 Ah
+SISTEMA DE ADMISIÓN           58000 L/s
+  Caudal de aire de admisión                          SISTEMA DE ARRANQUE                   4
+  Caudal de aire de                                                                 24 VDC
+  refrigeración                                         Potencia de arranque
+
+                                                        Batería recomendada
+
+                                                        Número de baterías
+
+                                                        Tensión auxiliar
+
+                                                      CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                      Capacidad de aceite del      175 L
+                                                      motor                        542 L
+                                                      Capacidad total de
+                                                      refrigerante
+
+www.voltgent.com                                                                   VB2250-5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VB2250-5 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VB2250-5 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VB2250-5 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

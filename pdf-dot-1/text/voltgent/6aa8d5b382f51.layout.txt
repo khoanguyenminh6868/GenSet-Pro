@@ -1,0 +1,174 @@
+                        VFP330-5
+
+                         GRUPO GERADOR A DIESEL / SILENCIADO
+
+    330                        300                    50                      400/230
+
+             kVA                     kVA                  Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA        POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+FPT C87TE4                                                       Trifásico · FP 0,8 · 1.500 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                  Dimensões (C × L × A)              Peso a seco   Tanque de
+                                                                   3145 kg    combustível
+Grupo silenciado              4265 × 1450 × 2500 mm
+                                                                                  625 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VFP330-5 · 01
+CARACTERÍSTICAS GERAIS
+
+VFP330-5 · 50 Hz · Trifásico
+
+DESEMPENHO NOMINAL                     330    DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)         264
+  Potência de emergência (kW)          300    POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)                 240
+  Potência prime (kW)                   0,8   Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)      C87TE4       durante uma interrupção da rede elétrica. A potência
+  Motor diesel                                indicada segue a ISO 8528-1.
+  Frequência (Hz)                        50
+  Rotação nominal (rpm)               1500    POTÊNCIA PRIME (PRP)
+  Número de fases
+  Tensão padrão (V)                        3  Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)        400/230      horas anuais em aplicações com carga variável,
+                                380/220 ·     conforme a ISO 8528-1.
+                                 415/240
+                                                  CONDIÇÕES DE REFERÊNCIA
+                                                  A potência nominal é declarada para ar de
+                                                  admissão a 25 °C, pressão barométrica de 100 kPa
+                                                  (100 m acima do nível do mar) e umidade relativa
+                                                  de 30%.
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (330 kVA)  Corrente PRP (300 kVA)
+
+380/220 V                                501,4 A                 455,8 A
+400/230 V                                476,3 A                 433,0 A
+415/240 V                                459,1 A                 417,4 A
+
+www.voltgent.com                                        VFP330-5 · 02
+DADOS DO MOTOR
+
+FPT C87TE4
+
+DADOS GERAIS DO MOTOR                        FPT   DADOS GERAIS DO MOTOR                117 × 135 mm
+  Marca do motor
+  Modelo do motor                       C87TE4       Diâmetro × curso                                8,7 L
+  Tipo de motor
+  Tipo de regulador        Diesel, 4 tempos          Cilindrada                    Arrefecido a água
+  Tipo de injeção
+  Tipo de aspiração                 Eletrônico       Sistema de arrefecimento      ＜ 0,2% do consumo
+  Cilindros e disposição                             Consumo de óleo a plena              de combustível
+                                          Direta     carga
+                           Turboalimentado           Taxa de compressão                            15.9:1
+                           e pós-arrefecido
+                                                     Filtro de ar                                    Seco
+                                              6-L
+
+CONSUMO DE COMBUSTÍVEL      72,4 L/h               SISTEMA DE ESCAPE                 488 °C
+  100% de carga ESP         66,6 L/h                 Temperatura máxima dos        5022 L/s
+  100% de carga PRP         52,6 L/h                 gases de escape
+  75% de carga PRP          37,3 L/h                 Vazão dos gases de escape       10 kPa
+  50% de carga PRP                                   Contrapressão máxima
+                           301,3 L/s                 permitida                       4,5 kW
+SISTEMA DE ADMISSÃO                   /                                             100 Ah
+  Vazão de ar de admissão                          SISTEMA DE PARTIDA
+  Vazão de ar de                                                                            2
+  arrefecimento                                      Potência do motor de partida   24 VDC
+
+                                                     Bateria recomendada
+
+                                                     Número de baterias
+
+                                                     Tensão auxiliar
+
+                                                   CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                   Capacidade de óleo do                       23 L
+                                                   motor                           15(Engine) L
+                                                   Capacidade total do líquido
+                                                   de arrefecimento
+
+www.voltgent.com                                                                   VFP330-5 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VFP330-5 · 04
+MÓDULO DE CONTROLE
+
+Deep Sea DSE6120
+
+                                                                                 CONTROLE DE UM ÚNICO GRUPO
+
+                            CONTROLE AMF
+
+                                                                 Controlador AMF para um único grupo gerador, com
+                                                                 supervisão trifásica de rede e gerador, E/S flexíveis e
+                                                                 versões para motores eletrônicos e não eletrônicos.
+
+FUNÇÕES PRINCIPAIS                              05 Registro de 10 eventos e contador de horas
+                                                       de motor
+01 Transferência automática entre a rede e o
+       gerador
+
+02 Supervisão trifásica de tensão da rede e do  06 6 entradas digitais e 3 entradas para
+       gerador                                         sensores analógicos
+
+03 Supervisão e proteção de corrente do         07 Seis saídas; a configuração depende da
+       gerador                                         versão do motor
+
+04 Versões para motor CAN ou captador           08 Configuração por PC/painel frontal; junta
+       magnético/alternador                            frontal IP65 opcional
+
+www.voltgent.com                                VFP330-5 · 05
+CONECTIVIDADE
+
+DSE6120 · Interfaces, medição e E/S
+
+USB               CAN / MPU 6 ENTRADAS                                                            6 SAÍDAS
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB para conectar ao DSE Configuration       05 Seis entradas digitais e três sensores
+       Suite e configurar o controlador                analógicos suportam sinais de campo
+
+02 Escolha a versão para motor CAN ou           06 Quatro saídas configuráveis na versão
+       captador magnético/alternador                   MPU/alternador; seis na versão CAN
+
+03 O DSE6120 inclui medição trifásica dedicada  07 Inclui entrada de partida remota, modo de
+       da rede                                         teste e temporizadores configuráveis
+
+04 A supervisão trifásica de tensão e corrente
+       do gerador é integrada
+
+OPÇÕES DE PEDIDO
+
+VERSÃO DE MOTOR CAN · VERSÃO MPU / ALTERNADOR
+
+A detecção do motor e a configuração das saídas dependem da variante de controlador selecionada.
+
+www.voltgent.com                                                                                  VFP330-5 · 06
+

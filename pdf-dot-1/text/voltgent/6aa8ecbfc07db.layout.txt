@@ -1,0 +1,184 @@
+                     VS344-6
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    344                   313                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Scania DC09 072 A 02-12                                                3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          2435 kg      500 L
+Abierta                            3285 × 1150 × 1760 mm
+
+Insonorizada                       4100 × 1430 × 2080 mm               3380 kg                           500 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VS344-6 · 01
+CARACTERÍSTICAS GENERALES
+
+VS344-6 · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                              DEFINICIONES DE POTENCIA
+                                                    POTENCIA DE EMERGENCIA (ESP)
+Potencia de emergencia (kVA)     344                Para suministro de emergencia durante un fallo de
+                                                    red. Potencia declarada según ISO 8528-1.
+Potencia de emergencia (kW)      275.2
+                                                    POTENCIA PRINCIPAL (PRP)
+Potencia principal (kVA)         313
+                                                    Horas anuales ilimitadas en aplicaciones de carga
+Potencia principal (kW)          250.4              variable, conforme a ISO 8528-1.
+
+Factor de potencia (cos φ)                     0.8      CONDICIONES DE REFERENCIA
+Motor diésel                                            Potencia nominal con aire de admisión a 25 °C,
+Frecuencia (Hz)               DC09 072 A 02-            presión de 100 kPa (100 m s. n. m.) y humedad
+                                                12      relativa del 30%.
+
+                                                60
+
+Velocidad nominal (rpm)          1800
+
+Fases                            3
+
+Tensión estándar (V)             440/254
+Tensiones disponibles (V)
+                              220/127 or
+                                 480/277
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (344 kVA)  Corriente PRP (313 kVA)
+
+220/127 V                                 902,8 A                  821,4 A
+440/254 V                                 451,4 A                  410,7 A
+480/277 V                                 413,8 A                  376,5 A
+
+www.voltgent.com                                          VS344-6 · 02
+DATOS DEL MOTOR
+
+Scania DC09 072 A 02-12
+
+DATOS GENERALES DEL MOTOR                            DATOS GENERALES DEL MOTOR
+
+Marca del motor               Scania                 Diámetro × carrera           130 × 140 mm
+
+Modelo del motor              DC09 072 A 02-12       Cilindrada                                      9,3 L
+Tipo de motor                          Diésel de 4
+Tipo de regulador                          tiempos   Sistema de refrigeración        Refrigerado por
+                                                EMS  Consumo de aceite a plena                       agua
+                                                     carga
+Tipo de inyección             Directa                Relación de compresión       0%–1% del consumo
+                                                                                         de combustible
+
+                                                                                                      16:1
+
+Tipo de aspiración            Turboalimentado        Filtro de aire               Seco
+
+Cilindros y disposición       5-L
+
+CONSUMO DE COMBUSTIBLE           72,5 L/h            SISTEMA DE ESCAPE               493 °C
+  100% de carga ESP              65,1 L/h              Temperatura máxima de      388,9 L/s
+  100% de carga PRP              48,3 L/h              escape
+  75% de carga PRP               33,2 L/h              Caudal de gases de escape     10 kPa
+  50% de carga PRP                                     Contrapresión máxima
+                                  375 L/s              admisible                       6 kW
+SISTEMA DE ADMISIÓN           9166,7 L/s                                            120 Ah
+  Caudal de aire de admisión                         SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                         2
+  refrigeración                                        Potencia de arranque        24 VDC
+
+                                                       Batería recomendada
+
+                                                       Número de baterías
+
+                                                       Tensión auxiliar
+
+                                                     CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                       Capacidad de aceite del motor 36 L
+                                                       Capacidad total de refrigerante 37 L
+
+www.voltgent.com                                                                  VS344-6 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VS344-6 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VS344-6 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VS344-6 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

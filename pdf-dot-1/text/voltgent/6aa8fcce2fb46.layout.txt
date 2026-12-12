@@ -1,0 +1,175 @@
+                  VB110-5-S3
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    110                   100                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Baudouin 4M10G6D3/5                                                    3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          1120 kg      180 L
+Abierta                            2000 × 900 × 1423 mm
+
+Insonorizada                       2720 × 1100 × 1650 mm               1520 kg                           180 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VB110-5-S3 · 01
+CARACTERÍSTICAS GENERALES
+
+VB110-5-S3 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                       110   DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                88   POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                      Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                  100    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                     80
+  Factor de potencia (cos φ)                 0.8   POTENCIA PRINCIPAL (PRP)
+  Motor diésel
+  Frecuencia (Hz)               4M10G6D3/5         Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                     50   variable, conforme a ISO 8528-1.
+  Fases
+  Tensión estándar (V)                     1500        CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                     3      Potencia nominal con aire de admisión a 25 °C,
+                                                       presión de 100 kPa (100 m s. n. m.) y humedad
+                                       400/230         relativa del 30%.
+                                     380/220 ·
+
+                                       415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (110 kVA)  Corriente PRP (100 kVA)
+
+380/220 V                                 167,1 A                  151,9 A
+400/230 V                                 158,8 A                  144,3 A
+415/240 V                                 153,0 A                  139,1 A
+
+www.voltgent.com                                          VB110-5-S3 · 02
+DATOS DEL MOTOR
+
+Baudouin 4M10G6D3/5
+
+DATOS GENERALES DEL MOTOR                            DATOS GENERALES DEL MOTOR
+
+Marca del motor               Baudouin               Diámetro × carrera           105 × 118 mm
+
+Modelo del motor              4M10G6D3/5             Cilindrada                              4,088 L
+Tipo de motor                   Diésel de 4                                       Liquid (water +
+Tipo de regulador                   tiempos          Sistema de refrigeración     50% antifreeze)
+                                         ECU         Consumo de aceite a plena
+                                                     carga                                   ≤0.25%
+Tipo de inyección                           Directa  Relación de compresión
+Tipo de aspiración            Turboalimentado,                                             17.5 ： 1
+Cilindros y disposición                              Filtro de aire                             Seco
+                                    interenfriado
+                                         4 en línea
+
+CONSUMO DE COMBUSTIBLE             10,52 L/h         SISTEMA DE ESCAPE                    720 °C
+  100% de carga ESP                16,84 L/h           Temperatura máxima de      19.23 m³/min
+  100% de carga PRP                24,74 L/h           escape
+  75% de carga PRP                 28,05 L/h           Caudal de gases de escape            5 kPa
+  50% de carga PRP                                     Contrapresión máxima
+                              6.567 m³/min             admisible                          3,5 kW
+SISTEMA DE ADMISIÓN                            /                                           60 Ah
+  Caudal de aire de admisión                         SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                               1
+  refrigeración                                        Potencia de arranque              12 VDC
+
+                                                       Batería recomendada
+
+                                                       Número de baterías
+
+                                                       Tensión auxiliar
+
+                                                     CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                     Capacidad de aceite del        14 L
+                                                     motor                        12,3 L
+                                                     Capacidad total de
+                                                     refrigerante
+
+www.voltgent.com                                                                  VB110-5-S3 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VB110-5-S3 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VB110-5-S3 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VB110-5-S3 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

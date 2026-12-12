@@ -1,0 +1,174 @@
+                   VMS2200-5
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+   2200                  2000                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Mitsubishi S16R-PTAA2-C                                                3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                         14420 kg         /
+Abierta                            5720 × 2210 × 2520 mm
+
+Container                       12192 × 2438 × 2896 mm                 22420 kg                            /
+
+           Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VMS2200-5 · 01
+CARACTERÍSTICAS GENERALES
+
+VMS2200-5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                        2200    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                1800    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                 2000    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                    1640    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)
+  Factor de potencia (cos φ)                     0.8  POTENCIA PRINCIPAL (PRP)
+  Motor diésel                  S16R-PTAA2-C
+  Frecuencia (Hz)                                     Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                         50  variable, conforme a ISO 8528-1.
+  Fases                                       1500
+  Tensión estándar (V)                                    CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                        3      Potencia nominal con aire de admisión a 25 °C,
+                                          400/230         presión de 100 kPa (100 m s. n. m.) y humedad
+                                        380/220 ·         relativa del 30%.
+                                          415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (2200 kVA)  Corriente PRP (2000 kVA)
+
+380/220 V                                 3342,6 A                  3038,7 A
+400/230 V                                 3175,4 A                  2886,8 A
+415/240 V                                 3060,7 A                  2782,4 A
+
+www.voltgent.com                                           VMS2200-5 · 02
+DATOS DEL MOTOR
+
+Mitsubishi S16R-PTAA2-C
+
+DATOS GENERALES DEL MOTOR                              DATOS GENERALES DEL MOTOR
+
+Marca del motor               Mitsubishi               Diámetro × carrera           170 × 180 mm
+
+Modelo del motor              S16R-PTAA2-C             Cilindrada                                    65,4 L
+Tipo de motor                      Diésel de 4
+Tipo de regulador                      tiempos         Sistema de refrigeración        Refrigerado por
+                                  Electrónico          Consumo de aceite a plena                       agua
+                                                       carga
+Tipo de inyección                            Directa   Relación de compresión       0%–1% del consumo
+Tipo de aspiración            Turbocharged and                                             de combustible
+Cilindros y disposición
+                                  air to air cooler                                                  13.5:1
+                                                 16-V
+                                                       Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE                   /             SISTEMA DE ESCAPE                520 °C
+  100% de carga ESP            415 L/h                   Temperatura máxima de       6717 L/s
+  100% de carga PRP                                      escape                       5.9 kPa
+  75% de carga PRP                       /               Caudal de gases de escape
+  50% de carga PRP                       /               Contrapresión máxima       7.5×2 kW
+                                                         admisible                     120 Ah
+SISTEMA DE ADMISIÓN           2533 L/s                                                         4
+  Caudal de aire de admisión             /             SISTEMA DE ARRANQUE            24 VDC
+  Caudal de aire de
+  refrigeración                                          Potencia de arranque
+
+                                                         Batería recomendada
+
+                                                         Número de baterías
+
+                                                         Tensión auxiliar
+
+                                                       CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                       Capacidad de aceite del                       230 L
+                                                       motor
+                                                       Capacidad total de           170 (Engine only)
+                                                       refrigerante                                        L
+
+www.voltgent.com                                                                    VMS2200-5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VMS2200-5 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VMS2200-5 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VMS2200-5 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

@@ -1,0 +1,182 @@
+                          VB55-5
+
+                        GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+
+                  GRUPO ABERTO                                     GRUPO SILENCIADO
+
+    55                            50                    50                      400/230
+
+             kVA                       kVA                  Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA          POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+Baudouin 4M06G55/5                                                 Trifásico · FP 0,8 · 1.500 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                    Dimensões (C × L × A)              Peso a seco        Tanque de
+                                                                      820 kg         combustível
+Grupo aberto                    1650 × 880 × 1094 mm
+                                                                                         100 L
+
+Grupo silenciado                2320 × 1050 × 1250 mm              1160 kg                               100 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VB55-5 · 01
+CARACTERÍSTICAS GERAIS
+
+VB55-5 · 50 Hz · Trifásico
+
+DESEMPENHO NOMINAL                          55   DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)              44
+  Potência de emergência (kW)               50   POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)                      40
+  Potência prime (kW)                      0,8   Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)     4M06G55/5        durante uma interrupção da rede elétrica. A potência
+  Motor diesel                              50   indicada segue a ISO 8528-1.
+  Frequência (Hz)                        1500
+  Rotação nominal (rpm)                          POTÊNCIA PRIME (PRP)
+  Número de fases                             3
+  Tensão padrão (V)                 400/230      Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)          380/220 ·     horas anuais em aplicações com carga variável,
+                                    415/240      conforme a ISO 8528-1.
+
+                                                     CONDIÇÕES DE REFERÊNCIA
+                                                     A potência nominal é declarada para ar de
+                                                     admissão a 25 °C, pressão barométrica de 100 kPa
+                                                     (100 m acima do nível do mar) e umidade relativa
+                                                     de 30%.
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (55 kVA)  Corrente PRP (50 kVA)
+
+380/220 V                                83,6 A                 76,0 A
+400/230 V                                79,4 A                 72,2 A
+415/240 V                                76,5 A                 69,6 A
+
+www.voltgent.com                                       VB55-5 · 02
+DADOS DO MOTOR
+
+Baudouin 4M06G55/5
+
+DADOS GERAIS DO MOTOR                Baudouin      DADOS GERAIS DO MOTOR                    89 × 92 mm
+  Marca do motor
+  Modelo do motor                  4M06G55/5         Diâmetro × curso                                2,3 L
+  Tipo de motor
+  Tipo de regulador        Diesel, 4 tempos          Cilindrada                    Arrefecido a água
+  Tipo de injeção
+  Tipo de aspiração                         ECU      Sistema de arrefecimento       0,5%–1% do consumo
+  Cilindros e disposição                             Consumo de óleo a plena                  de combustível
+                                          Direta     carga
+                           Turboalimentado           Taxa de compressão                            17.5:1
+                           e pós-arrefecido
+                                                     Filtro de ar                                    Seco
+                                              4-L
+
+CONSUMO DE COMBUSTÍVEL     13,3 L/h                SISTEMA DE ESCAPE                550 °C
+  100% de carga ESP        11,9 L/h                  Temperatura máxima dos        162 L/s
+  100% de carga PRP          8,9 L/h                 gases de escape               7.5 kPa
+  75% de carga PRP           6,0 L/h                 Vazão dos gases de escape
+  50% de carga PRP                                   Contrapressão máxima           3,8 kW
+                              45 L/s                 permitida                     100 Ah
+SISTEMA DE ADMISSÃO        1700 L/s
+  Vazão de ar de admissão                          SISTEMA DE PARTIDA                      1
+  Vazão de ar de                                                                   12 VDC
+  arrefecimento                                      Potência do motor de partida
+
+                                                     Bateria recomendada
+
+                                                     Número de baterias
+
+                                                     Tensão auxiliar
+
+                                                   CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                   Capacidade de óleo do           9,2 L
+                                                   motor                           8,4 L
+                                                   Capacidade total do líquido
+                                                   de arrefecimento
+
+www.voltgent.com                                                                   VB55-5 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VB55-5 · 04
+MÓDULO DE CONTROLE
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALHA AUTOMÁTICA DA REDE
+
+                            CONTROLE AMF
+
+                                                                 Oferece controle automático de falha da rede,
+                                                                 partida/parada manual ou remota, medições do
+                                                                 gerador e da rede, proteções, registro de eventos e
+                                                                 temporizadores.
+
+FUNÇÕES PRINCIPAIS                                   05 Histórico detalhado de até 100 eventos para
+                                                            análise de falhas
+01 Falha automática da rede e partida/parada
+       manual ou remota
+
+02 Configuração, comissionamento e                   06 USB-C para configuração/firmware; CAN
+       monitoramento pelo InteliConfig                      compatível com comunicação J1939
+
+03 Medição trifásica de tensão do gerador e da       07 Ajustes do usuário, proteções e função
+       rede, além da corrente do gerador                    dedicada de parada de emergência
+
+04 6 saídas binárias, 4 + 1 entradas binárias e 3    08 Um slot para módulo opcional Ethernet, 4G-
+       entradas analógicas para integração flexível         GPS ou RS232/RS485 de duas portas
+       de E/S
+
+www.voltgent.com                                     VB55-5 · 05
+CONECTIVIDADE
+
+InteliNano AMF 5 · Opções de comunicação
+
+USB-C             CAN / J1939 INTERNET MODBUS RTU
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB-C permite configurar o controlador e   05 Acesso à internet pelo módulo opcional
+       atualizar o firmware, inclusive com           Ethernet ou 4G-GPS
+       alimentação via USB-C
+
+02 A interface CAN permite comunicação J1939  06 Modbus RTU pelo módulo opcional
+       com ECUs de motores compatíveis               RS232/RS485 de duas portas
+
+03 Um slot plug-in: Ethernet, 4G-GPS ou       07 4G-GPS permite geofencing; o
+       RS232/RS485 de duas portas (HW 2.0+)          gerenciamento de usuários reforça o controle
+                                                     de acesso
+
+04 Monitoramento remoto via AirGate 2.0,
+       WebSupervisor e InteliScada
+
+MÓDULOS PLUG-IN
+
+CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+Somente um módulo pode ser instalado. O suporte plug-in requer controlador HW 2.0 ou superior.
+
+www.voltgent.com                                                                                VB55-5 · 06
+

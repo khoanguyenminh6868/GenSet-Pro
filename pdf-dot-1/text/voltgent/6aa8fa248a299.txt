@@ -1,0 +1,162 @@
+VYM20-5-S5
+GRUPO ELECTRÓGENO DIÉSEL / INSONORIZADO
+| 20 | 17.5 | 50 | 400/230
+| kVA | kVA
+| Hz | V
+| POTENCIA DE EMERGENCIA | POTENCIA PRINCIPAL
+| FRECUENCIA | TENSIÓN
+| Yanmar 4TNV88-BIGE | 3
+| fases | · | cos φ 0,8 · 1500
+rpm
+| COMPARACIÓN DE | CONFIGURACIONES
+| Configuración | Dimensiones
+| (L × An | × Al)
+| Peso en seco | Depósito
+| Insonorizada | 2000 × 900 | × 1276
+| mm | 830 kg | 100 L
+| Los | datos
+| de | rendimiento,
+| motor, | alternador
+| y | controlador
+| son comunes | a
+| ambas | configuraciones.
+| www.voltgent.com | VYM20-5-S5 | · 01
+CARACTERÍSTICAS GENERALES
+VYM20-5-S5 · 50 Hz · 3 fases
+| PRESTACIONES NOMINALES | DEFINICIONES DE POTENCIA
+| Potencia de emergencia (kVA) | 20
+POTENCIA DE EMERGENCIA (ESP)
+| Potencia de emergencia (kW) | 16
+| Para suministro de emergencia durante un fallo | de
+| Potencia principal (kVA) | 17.5 | red. Potencia declarada según ISO 8528-1.
+| Potencia principal (kW) | 14
+| Factor de potencia (cos φ) | 0.8
+POTENCIA PRINCIPAL (PRP)
+| Motor diésel | 4TNV88-BIGE
+Horas anuales ilimitadas en aplicaciones de carga
+| Frecuencia (Hz) | 50 | variable, conforme a ISO 8528-1.
+| Velocidad nominal (rpm) | 1500
+| Fases | 3
+| Tensión estándar (V) | 400/230
+CONDICIONES DE REFERENCIA
+| Tensiones disponibles (V) | 380/220 · | Potencia nominal con aire de admisión a 25 °C,
+| 415/240 | presión de 100 kPa (100 m s. n. m.) y humedad
+relativa del 30%.
+| CORRIENTE NOMINAL | SEGÚN
+TENSIÓN
+| Tensión nominal | Corriente ESP (20
+| kVA) | Prime
+| current | (17.5
+kVA)
+| 380/220 V | 30,4 A | 26,6
+A
+| 400/230 V | 28,9 A | 25,3
+A
+| 415/240 V | 27,8 A | 24,3
+A
+| www.voltgent.com | VYM20-5-S5 · | 02
+DATOS DEL MOTOR
+Yanmar 4TNV88-BIGE
+| DATOS GENERALES DEL | MOTOR
+DATOS GENERALES DEL MOTOR
+| Marca del motor | Yanmar
+| Diámetro × carrera | 88 × 90 mm
+| Modelo del motor | 4TNV88-BIGE
+| Cilindrada | 2,2 L
+| Tipo de motor | Diésel de 4
+| Sistema de refrigeración | Refrigerado por
+| tiempos | agua
+| Tipo de regulador | Mecánico
+| Consumo de aceite a plena | ≤0.25%
+carga
+| Tipo de inyección | Directa
+| Relación de compresión | 18.5:1
+| Tipo de aspiración | Natural
+| Filtro de aire | Seco
+| Cilindros y disposición | 4 en línea
+| CONSUMO DE COMBUSTIBLE | SISTEMA DE ESCAPE
+| 100% de carga ESP | 5,3
+| L/h | Temperatura máxima de | 580 °C
+escape
+| 100% de carga PRP | 4,8
+| L/h | Caudal de gases de escape
+TBC
+| 75% de carga PRP | 3,6
+| L/h | Contrapresión máxima | 9.8 kPa
+admisible
+| 50% de carga PRP | 2,2
+L/h
+SISTEMA DE ARRANQUE
+| SISTEMA DE ADMISIÓN | Potencia de arranque | 1,4 kW
+| Caudal de aire de admisión | TBC
+| Batería recomendada | 60 Ah
+| Caudal de aire de | /
+| Número de baterías | 1
+refrigeración
+| Tensión auxiliar | 12 VDC
+| CAPACIDADES DE ACEITE | Y
+REFRIGERANTE
+| Capacidad de aceite del | 7,4
+L
+motor
+| Capacidad total de | 2.7(engine only)
+L
+refrigerante
+| www.voltgent.com | VYM20-5-S5 · 03
+DATOS DEL ALTERNADOR
+Trifásico · Sin escobillas · AVR electrónico
+DATOS GENERALES DEL ALTERNADOR
+| Número de fases | 3
+| Factor de potencia (cos φ) | 0.8
+| Polos | 4
+| Conexión de bobinados (estándar) | Estrella en serie
+| Aislamiento | Clase H
+| Protección (según IEC 34-5) | IP23
+| Sistema de excitación | Autoexcitado, sin escobillas
+| Regulador de tensión | AVR (electrónico)
+| Número de rodamientos | Un solo rodamiento
+| Sistema de acoplamiento | Disco flexible
+| Tipo de impregnación | Estándar (impregnación al vacío)
+| www.voltgent.com | VYM20-5-S5 · 04
+CONTROLADOR
+ComAp InteliNano AMF 5
+FALLO AUTOMÁTICO DE RED
+CONTROL AMF
+Control automático ante fallo de red y arranque/parada
+manual o remotos, con medición de red y generador,
+protecciones, registro de eventos y temporizadores.
+FUNCIONES PRINCIPALES
+| 01 | Control AMF y arranque/parada
+| manual | o | 05 | Historial detallado de hasta 100 eventos para
+| remoto | análisis de fallos
+| 02 | Configuración, puesta en marcha y | 06
+USB-C para configuración y firmware; CAN
+| supervisión mediante InteliConfig | compatible con J1939
+| 03 | Medición trifásica de tensión de red y | 07
+Consignas y protecciones configurables;
+| generador, más corriente del generador | parada de emergencia dedicada
+| 04 | 6 salidas binarias, 4 + 1 entradas binarias
+| y | 3 | 08 | Una ranura para Ethernet, 4G-GPS o
+| analógicas para integración flexible | RS232/RS485 de dos puertos
+| www.voltgent.com | VYM20-5-S5 · 05
+CONECTIVIDAD
+InteliNano AMF 5 · Opciones de comunicación
+| USB-C | CAN / J1939
+| INTERNET | MODBUS RTU
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN
+| 01 | USB-C para configurar el controlador y | 05
+Acceso a Internet mediante módulo opcional
+| actualizar firmware, con alimentación por | Ethernet o 4G-GPS
+USB-C
+| 02 | CAN compatible con J1939 para | 06
+Modbus RTU mediante módulo opcional
+| comunicación con ECU de motor | RS232/RS485 de dos puertos
+compatibles
+| 03 | Una ranura: Ethernet, 4G-GPS o | 07 | 4G-GPS admite geocercas; User Access
+| RS232/RS485 de dos puertos (HW 2.0+) | Management mejora el control de acceso
+| 04 | Supervisión remota mediante AirGate 2.0,
+WebSupervisor e InteliScada
+MÓDULOS OPCIONALES
+CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+| www.voltgent.com | VYM20-5-S5 · 06

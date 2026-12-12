@@ -1,0 +1,178 @@
+                  VFP110-5-S5
+
+                          GRUPO ELECTRÓGENO DIÉSEL / INSONORIZADO
+
+    110                   100                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+FPT F36ETVP03.A94                                                      3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          1480 kg      180 L
+Insonorizada                    2670 × 1100 × 1620 mm
+
+Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VFP110-5-S5 · 01
+CARACTERÍSTICAS GENERALES
+
+VFP110-5-S5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                          110   DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                        POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                    88   Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                            red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                       100
+  Factor de potencia (cos φ)                          POTENCIA PRINCIPAL (PRP)
+  Motor diésel                                   80
+  Frecuencia (Hz)                                     Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                       0.8   variable, conforme a ISO 8528-1.
+  Fases                         F36ETVP03.A9
+  Tensión estándar (V)                                    CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                        4      Potencia nominal con aire de admisión a 25 °C,
+                                                 50       presión de 100 kPa (100 m s. n. m.) y humedad
+                                                          relativa del 30%.
+                                              1500
+
+                                                   3
+
+                                          400/230
+                                        380/220 ·
+
+                                          415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (110 kVA)  Corriente PRP (100 kVA)
+
+380/220 V                                 167,1 A                  151,9 A
+400/230 V                                 158,8 A                  144,3 A
+415/240 V                                 153,0 A                  139,1 A
+
+www.voltgent.com                                          VFP110-5-S5 · 02
+DATOS DEL MOTOR
+
+FPT F36ETVP03.A94
+
+DATOS GENERALES DEL MOTOR                             DATOS GENERALES DEL MOTOR
+
+Marca del motor               FPT                     Diámetro × carrera           102 × 110 mm
+
+Modelo del motor              F36ETVP03.A94           Cilindrada                                  3,6 L
+Tipo de motor                        Diésel de 4                                   Refrigerado por
+Tipo de regulador                        tiempos      Sistema de refrigeración
+                                              ECU     Consumo de aceite a plena                   agua
+                                                      carga                                    ≤0.25%
+Tipo de inyección                            Directa  Relación de compresión
+Tipo de aspiración            Turbocharged and                                                  18.5:1
+Cilindros y disposición
+                                       aftercooled    Filtro de aire               Seco
+                                          4 en línea
+
+CONSUMO DE COMBUSTIBLE        23,5 L/h                SISTEMA DE ESCAPE             760 °C
+  100% de carga ESP           23,6 L/h                  Temperatura máxima de      93,1 L/s
+  100% de carga PRP           17,7 L/h                  escape                      22 kPa
+  75% de carga PRP            11,6 L/h                  Caudal de gases de escape
+  50% de carga PRP                                      Contrapresión máxima          3 kW
+                                88 L/s                  admisible                    60 Ah
+SISTEMA DE ADMISIÓN                     /
+  Caudal de aire de admisión                          SISTEMA DE ARRANQUE                   1
+  Caudal de aire de                                                                12 VDC
+  refrigeración                                         Potencia de arranque
+
+                                                        Batería recomendada
+
+                                                        Número de baterías
+
+                                                        Tensión auxiliar
+
+                                                      CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                        Capacidad de aceite del motor 9 L
+                                                        Capacidad total de refrigerante 12 L
+
+www.voltgent.com                                                                   VFP110-5-S5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VFP110-5-S5 · 04
+CONTROLADOR
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALLO AUTOMÁTICO DE RED
+
+                            CONTROL AMF
+
+                                                                 Control automático ante fallo de red y arranque/parada
+                                                                 manual o remotos, con medición de red y generador,
+                                                                 protecciones, registro de eventos y temporizadores.
+
+FUNCIONES PRINCIPALES                               05 Historial detallado de hasta 100 eventos para
+                                                           análisis de fallos
+01 Control AMF y arranque/parada manual o
+       remoto
+
+02 Configuración, puesta en marcha y                06 USB-C para configuración y firmware; CAN
+       supervisión mediante InteliConfig                   compatible con J1939
+
+03 Medición trifásica de tensión de red y           07 Consignas y protecciones configurables;
+       generador, más corriente del generador              parada de emergencia dedicada
+
+04 6 salidas binarias, 4 + 1 entradas binarias y 3  08 Una ranura para Ethernet, 4G-GPS o
+       analógicas para integración flexible                RS232/RS485 de dos puertos
+
+www.voltgent.com                                    VFP110-5-S5 · 05
+CONECTIVIDAD
+
+InteliNano AMF 5 · Opciones de comunicación
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN           05 Acceso a Internet mediante módulo opcional
+                                                         Ethernet o 4G-GPS
+01 USB-C para configurar el controlador y
+       actualizar firmware, con alimentación por
+       USB-C
+
+02 CAN compatible con J1939 para                  06 Modbus RTU mediante módulo opcional
+       comunicación con ECU de motor                     RS232/RS485 de dos puertos
+       compatibles
+
+03 Una ranura: Ethernet, 4G-GPS o                 07 4G-GPS admite geocercas; User Access
+       RS232/RS485 de dos puertos (HW 2.0+)              Management mejora el control de acceso
+
+04 Supervisión remota mediante AirGate 2.0,
+       WebSupervisor e InteliScada
+
+     MÓDULOS OPCIONALES                                                        VFP110-5-S5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+
+www.voltgent.com
+

@@ -1,0 +1,161 @@
+VS400-5
+GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+| VERSIÓN | ABIERTA
+| VERSIÓN | INSONORIZADA
+| 400 | 375 | 50 | 400/230
+| kVA | kVA
+| Hz | V
+| POTENCIA DE EMERGENCIA | POTENCIA PRINCIPAL
+| FRECUENCIA | TENSIÓN
+| Scania DC13 507A 350 | 3 fases · cos φ 0,8 · 1500
+rpm
+| COMPARACIÓN DE | CONFIGURACIONES
+| Configuración | Dimensiones
+| (L | × An
+| × Al) | Peso en
+| seco | Depósito
+| Abierta | 3630 × 1250
+| × | 1750
+| mm | 3250
+| kg | 550 L
+| Insonorizada | 4370 × 1500 × 2100 mm | 3870
+| kg | 550 L
+| Los datos de rendimiento, motor, alternador y controlador | son
+| comunes | a ambas
+configuraciones.
+| www.voltgent.com | VS400-5 | · 01
+CARACTERÍSTICAS GENERALES
+VS400-5 · 50 Hz · 3 fases
+| PRESTACIONES NOMINALES | DEFINICIONES DE POTENCIA
+| Potencia de emergencia (kVA) | 400
+POTENCIA DE EMERGENCIA (ESP)
+| Potencia de emergencia (kW) | 320
+| Para suministro de emergencia durante un fallo | de
+| Potencia principal (kVA) | 375 | red. Potencia declarada según ISO 8528-1.
+| Potencia principal (kW) | 300
+| Factor de potencia (cos φ) | 0.8
+POTENCIA PRINCIPAL (PRP)
+| Motor diésel | DC13 | 507A 350
+Horas anuales ilimitadas en aplicaciones de carga
+variable, conforme a ISO 8528-1.
+| Frecuencia (Hz) | 50
+| Velocidad nominal (rpm) | 1500
+| Fases | 3
+| Tensión estándar (V) | 400/230
+CONDICIONES DE REFERENCIA
+| Tensiones disponibles (V) | 380/220 · | Potencia nominal con aire de admisión a 25 °C,
+| 415/240 | presión de 100 kPa (100 m s. n. m.) y humedad
+relativa del 30%.
+| CORRIENTE NOMINAL | SEGÚN
+TENSIÓN
+| Tensión nominal | Co
+| rrie | nte ESP | (40 | 0
+| kVA) | Corriente PRP | (375
+kVA)
+| 380/220 V | 607.7
+| A | 569.8
+A
+| 400/230 V | 577.4
+| A | 541.3
+A
+| 415/240 V | 556.5
+| A | 521.7
+A
+| www.voltgent.com | VS400-5 · | 02
+DATOS DEL MOTOR
+Scania DC13 507A 350
+| DATOS GENERALES DEL | MOTOR
+DATOS GENERALES DEL MOTOR
+| Marca del motor | Scania
+| Diámetro × carrera | 130 × 160 mm
+| Modelo del motor | DC13 507A 350
+| Cilindrada | 12.7 L
+| Tipo de motor | 4-stroke diesel
+| Sistema de refrigeración | Water-cooled
+| Tipo de regulador | EMS
+| Consumo de aceite a plena | 0.5%-1% of fuel
+| carga | consumption
+| Tipo de inyección | Direct
+| Relación de compresión | 16.3:1
+| Tipo de aspiración | Turbocharged
+| Filtro de aire | Dry
+| Cilindros y disposición | 6-L
+| CONSUMO DE COMBUSTIBLE | SISTEMA DE ESCAPE
+| 100% de carga ESP | 73.3
+| L/h | Temperatura máxima de | 404 °C
+escape
+| 100% de carga PRP | 66.6
+| L/h | Caudal de gases de escape | 907 L/s
+| 75% de carga PRP | 50.5
+| L/h | Contrapresión máxima | 10 kPa
+admisible
+| 50% de carga PRP | 34.8
+L/h
+SISTEMA DE ARRANQUE
+| SISTEMA DE ADMISIÓN | Potencia de arranque | 7 kW
+| Caudal de aire de admisión | 373.8
+| L/s | Batería recomendada | 120 Ah
+| Caudal de aire de | 9583.3
+| L/s | Número de baterías | 2
+refrigeración
+| Tensión auxiliar | 24 VDC
+| CAPACIDADES DE ACEITE | Y
+REFRIGERANTE
+| Capacidad de aceite del | 38
+L
+motor
+| Capacidad total de | 67
+L
+refrigerante
+| www.voltgent.com | VS400-5 · 03
+DATOS DEL ALTERNADOR
+Trifásico · Sin escobillas · AVR electrónico
+DATOS GENERALES DEL ALTERNADOR
+| Número de fases | 3
+| Factor de potencia (cos φ) | 0.8
+| Polos | 4
+| Conexión de bobinados (estándar) | Estrella en serie
+| Aislamiento | Clase H
+| Protección (según IEC 34-5) | IP23
+| Sistema de excitación | Autoexcitado, sin escobillas
+| Regulador de tensión | AVR (electrónico)
+| Número de rodamientos | Un solo rodamiento
+| Sistema de acoplamiento | Disco flexible
+| Tipo de impregnación | Estándar (impregnación al vacío)
+| www.voltgent.com | VS400-5 · 04
+CONTROLADOR
+Deep Sea DSE6120
+CONTROL DE UN SOLO GRUPO
+CONTROL AMF
+Controlador AMF para un grupo, con supervisión
+| trifásica de red y grupo, E/S flexibles y versiones | para
+motores electrónicos y no electrónicos.
+FUNCIONES PRINCIPALES
+| 01 | Transferencia automática entre red y grupo | 05 | Registro de 10 eventos y contador de horas
+del motor
+| 02 | Supervisión trifásica de tensión de red y | 06 | 6 entradas digitales y 3 entradas para
+| grupo | sensores analógicos
+| 03 | Supervisión y protección de corriente del | 07 | 6 salidas; la configuración depende de la
+| grupo | versión del motor
+| 04 | Versiones para motor CAN o captador | 08
+Configuración por PC/panel; junta frontal
+| magnético/frecuencia del alternador | IP65 opcional
+| www.voltgent.com | VS400-5 · 05
+CONECTIVIDAD
+DSE6120 · Interfaces, medición y E/S
+| USB | CAN / MPU | 6
+| ENTR. | 6 SAL.
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN
+| 01 | USB para configurar el controlador con DSE | 05 | 6 entradas digitales y 3 sensores analógicos
+| Configuration Suite | para señales de campo
+| 02 | Elegir versión CAN o captador | 06 | 4 salidas configurables en versión
+| magnético/frecuencia del alternador | MPU/alternador; 6 en versión CAN
+| 03 | DSE6120 incluye medición trifásica dedicada | 07
+Incluye arranque remoto, modo de prueba y
+| de red | temporizadores configurables
+| 04 | Supervisión trifásica integrada de tensión y
+corriente del grupo
+OPCIONES DE PEDIDO
+VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+La detección del motor y las salidas dependen de la variante seleccionada.
+| www.voltgent.com | VS400-5 · 06

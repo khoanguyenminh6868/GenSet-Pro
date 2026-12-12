@@ -1,0 +1,156 @@
+                                                            VFP110-5-S5
+
+                                                       Industrial Range | Powered by FPT
+
+◼ Emission: Stage V                                    ◼ General Characteristics
+
+                                                                   Item                      Data
+
+                                                        Standby Power (kVA)                   110
+                                                        Standby Power (kW)                     88
+                                                         Prime Power (kVA)                    100
+                                                                                               80
+                                                          Prime Power (kW)                     0.8
+                                                       Power Factor (Cos Phi)         F36ETVP03.A94
+                                                                                               50
+                                                             Diesel Engine                   1500
+                                                            Frequency (Hz)                      3
+                                                         Rated Speed (rpm)                 400/230
+                                                                                     380/220 · 415/240
+                                                                  Phase
+                                                        Standard Voltage (V)
+                                                       Available Voltages (V)
+
+                                                                                             ⚫ Power Definition
+                                                                                             Standby Power(ESP): The standby power rating is
+                                                                                             applicable for supply emergency power in variable load
+                                                                                             applications in accordance with ISO8528-1, overload is
+                                                                                             not allowed.
+                                                                                             Prime Power(PRP): The prime power is available for an
+                                                                                             unlimited number of annual operating hours in variable
+                                                                                             load applications, in accordance with ISO8528-1.
+
+⚫ Terms of use
+According to the standard, the nominal power assigned by the genset is given for 25 ℃ air inlet temperature, of a barometric
+pressure of 100 kPA (100m A.S.L) and 30%.
+
+  ◼ Dimensions & Weights & Fuel Tank
+
+Note: General configuration not to be used for installation. See general dimension drawings for detail.
+
+Model Constructure Dim“A”mm Dim“B”mm                   Dim“C”mm Dry Weight kg Fuel Tank
+                                                                                                        Capacity L
+
+VFP110-5-S5 Open set                       2000  800   1520                    1180  180
+
+VFP110-5-S5 Silent set                     2670  1100  1620                    1480  180
+
+Voltgent reserves the right to modify any                    Voltgent Technology (Fuzhou) Co., Ltd
+Characteristic without notice.
+                                                                    E: info@voltgent.com | www.voltgent.com
+    ◼ Engine Data                                           VFP110-5-S5
+
+        General Engine Data                            Industrial Range | Powered by FPT
+                                  Engine brand
+                                 Engine model                             FPT
+                                   Engine type                    F36ETVP03.A94
+                                 Governor type                    4-stroke diesel
+                                  Injection type
+                                Aspiration type                           ECU
+                                                                         Direct
+                Number of cylinders and arrangement    Turbocharged and aftercooled
+                        Bore and stroke (mm*mm)
+                               Displacement (L)                            4-L
+                                Cooling system                         102*110
+
+                  Lube oil consumption with full load                      3.6
+                              Compression Ratio                    Water-cooled
+                                     Air Filter
+                                                                       ≤0.25%
+        Fuel Consumption                                                 18.5:1
+              Fuel Consumption @100% load ESP (L/H)
+              Fuel Consumption @100% load PRP (L/H)                       Dry
+               Fuel Consumption @80% load PRP (L/H)
+               Fuel Consumption @50% load PRP (L/H)                       23.5
+                                                                          23.6
+        Air System                                                        18.5
+                             Intake air flow (L/S)                        11.6
+                            Cooling air flow (L/S)
+                                                                           88
+        Exhaust System                                                      /
+                Maximum exhaust temperature （°C）
+                         Exhaust gas flow （L/S）                           760
+                Maximum allowed back pressure (kPa)                       93.1
+                                                                           22
+        Starting System
+                             Starting power(kW)                             /
+                                                                           60
+                        Recommended battery (Ah)                            1
+                             Number of Batteries                           12
+
+                           Auxiliary voltage (Vdc)                          9
+        Oil System
+                                                                           12
+                            Engine oil capacity (L)
+        Cooling System                                          Voltgent Technology (Fuzhou) Co., Ltd
+
+                         Total coolant capacity (L)                     E: info@voltgent.com | www.voltgent.com
+
+Voltgent reserves the right to modify any
+Characteristic without notice.
+                                                        VFP110-5-S5
+
+                                                   Industrial Range | Powered by FPT
+
+◼ Alternator Data                                                                        3
+
+   Alternator Data                                                                      0.8
+                           Number of phase
+                                                                                         4
+                       Power factor (Cos Phi)
+                                   Poles                                           Star-serie
+
+                Winding Connections (standard)                                       H class
+                                Insulation
+                                                                                       IP23
+                  Enclosure(according IEC-34-5)
+                           Excitation system                              Self-excited, brushless
+                           Voltage regulator
+                            No. of bearings                                   AVR (Electronic)
+                           Coupling system
+                              Coating type                                     Single bearing
+
+◼ Control Module-AMF 25                                                          Flexible disc
+
+The InteliLite AMF 25 offers:                                     Standard (Vacuum impregnation)
+➢ Flexible and efficient setup and
+                                                   ➢ Slots for plug-in modules for 4G, Ethernet,
+    monitoring using InteliConfig, ComAp’s PC          RS232/485 connections and additional binary
+    configuration and monitoring tool                  inputs and output
+➢ Built-in PLC logic and PLC editor with easy-to-
+    use drag and drop editing blocks               ➢ CAN module extensions
+➢ Remote control and monitoring of your gen-set    ➢ More precise measuring with a True Root Mean
+    operations from anywhere, anytime
+    with WebSupervisor, our cloud-based fleet          Square measurement feature
+    management tool                                ➢ Zero power mode to avoid battery drainage for
+➢ AirGate for easy connection to your equipment
+    remotely, without worrying about your asset’s      prime power applications
+    IP address                                     ➢ Multi-purpose maintenance timers and exercise
+➢ Event-based history with 350 records for fast
+    and easy troubleshooting                           timers with a back-up RTC battery
+➢ Stand-by and prime power application control     ➢ Compatibility with remote displays
+    from one unit                                  ➢ Modbus register mapping
+                                                   ➢ Dual mutual stand-by and prime
+
+                                                       power application support
+                                                   ➢ Multilingual support
+                                                   ➢ Optional geofencing feature helping with efficient
+
+                                                       unit tracking and theft prevention
+
+                                                       Application overview
+
+Voltgent reserves the right to modify any          Voltgent Technology (Fuzhou) Co., Ltd
+Characteristic without notice.
+                                                          E: info@voltgent.com | www.voltgent.com
+

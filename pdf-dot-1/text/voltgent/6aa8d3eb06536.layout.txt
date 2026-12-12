@@ -1,0 +1,170 @@
+                          VDE88-5
+
+                              DIESEL GENERATOR SET / SILENT
+
+  88                       80                      50                    400/230
+
+       kVA                     kVA                     Hz                            V
+
+STANDBY POWER             PRIME POWER             FREQUENCY                        VOLTAGE
+
+DEUTZ BF4M2012C G1                                           3 phase · 0.8 PF · 1500 rpm
+
+CONFIGURATION COMPARISON  Dimensions (L × W × H)             Dry weight                                   Fuel tank
+ Configuration            2000 × 950 × 1483 mm                1080 kg                                       170 L
+
+ Open set
+
+Silent set                2720 × 1100 × 1650 mm              1395 kg                                      200 L
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VDE88-5 · 01
+GENERAL CHARACTERISTICS
+
+VDE88-5 · 50 Hz · 3 Phase
+
+RATED PERFORMANCE                      88   POWER DEFINITIONS
+  Standby Power (kVA)
+  Standby Power (kW)                   70   STANDBY POWER (ESP)
+  Prime Power (kVA)
+  Prime Power (kW)                     80   Available for supplying emergency power during a
+  Power Factor (Cos Phi)                    utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine                        64   1.
+  Frequency (Hz)
+  Rated Speed (rpm)                   0.8   PRIME POWER (PRP)
+  Phase                   BF4M2012C
+  Standard Voltage (V)                      Available for an unlimited number of annual operating
+  Available Voltages (V)               G1   hours in variable-load applications, in accordance
+                                       50   with ISO 8528-1.
+
+                                    1500        TERMS OF USE
+                                                Nominal power is stated at 25 °C inlet-air
+                                         3      temperature, 100 kPa barometric pressure (100 m
+                                                A.S.L.) and 30% relative humidity.
+                                400/230
+                              380/220 ·
+
+                                415/240
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage                    Standby current (88 kVA)  Prime current (80 kVA)
+
+380/220 V                                 133.7 A                  121.5 A
+400/230 V                                 127.0 A                  115.5 A
+415/240 V                                 122.4 A                  111.3 A
+
+www.voltgent.com                                           VDE88-5 · 02
+ENGINE DATA
+
+DEUTZ BF4M2012C G1
+
+GENERAL ENGINE DATA                          DEUTZ     GENERAL ENGINE DATA             101 × 126 mm
+  Engine brand                   BF4M2012C G1                                                     4.04 L
+  Engine model                    4-stroke diesel        Bore × stroke
+  Engine type                                            Displacement                  Water-cooled
+  Governor type                         Electronic       Cooling system                  0.15%of fuel
+  Injection type                              Direct     Lube oil consumption at full  consumption
+  Aspiration type                                        load
+  Cylinders and arrangement  Turbocharged and            Compression ratio                          19:1
+                                          Air to Air     Air filter                                  Dry
+                                                  4-L
+
+FUEL CONSUMPTION             19.9 L/h                  EXHAUST SYSTEM                     600 °C
+  100% load ESP              18.1 L/h                    Maximum exhaust               230.3 L/s
+  100% load PRP              13.3 L/h                    temperature
+  75% load PRP                                           Exhaust gas flow                  3 kPa
+  50% load PRP                 8.9 L/h                   Maximum allowed back
+                                                         pressure                           6 kW
+AIR SYSTEM                   74.3 L/s                                                      60 Ah
+  Intake air flow            1500 L/s                  STARTING SYSTEM
+  Cooling air flow                                       Starting power                          2
+                                                         Recommended battery            24 VDC
+                                                         Number of batteries
+                                                         Auxiliary voltage                  8.5 L
+                                                                                          15.9 L
+                                                       OIL AND COOLING CAPACITIES
+                                                         Engine oil capacity
+                                                         Total coolant capacity
+
+www.voltgent.com                                                                       VDE88-5 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VDE88-5 · 04
+CONTROL MODULE
+
+ComAp InteliNano AMF 5
+
+                                                                                 AUTOMATIC MAINS FAILURE
+
+                            AMF CONTROL
+
+                                                                 Provides automatic mains failure control plus manual
+                                                                 or remote start/stop, with generator and mains
+                                                                 measurement, protection, event logging and timer
+                                                                 functions.
+
+CORE FUNCTIONS                                     05 Detailed event history with up to 100 records
+                                                          for fault analysis
+01 Automatic Mains Failure plus manual or
+       remote start/stop
+
+02 Configuration, commissioning and monitoring     06 USB-C for configuration/firmware update;
+       through InteliConfig                               CAN supports J1939 communication
+
+03 3-phase generator and mains voltage             07 User setpoints, protections and dedicated
+       measurement, plus 3-phase generator                emergency-stop functionality
+       current measurement
+                                                   08 One slot for optional Ethernet, 4G-GPS or
+04 6 binary outputs, 4 + 1 binary inputs and 3            dual-port RS232/RS485 module
+       analog inputs for flexible I/O integration
+
+www.voltgent.com                                   VDE88-5 · 05
+CONNECTIVITY
+
+InteliNano AMF 5 · Communication options
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+COMMUNICATION AND MONITORING FEATURES               05 Internet access is available through the
+                                                           optional Ethernet or 4G-GPS module
+01 USB-C supports controller configuration and
+       firmware updates, including power-over-USB-
+       C
+
+02 CAN interface supports J1939                     06 Modbus RTU is available through the optional
+       communication with compatible engine ECUs           dual-port RS232/RS485 module
+
+03 One plug-in slot: choose Ethernet, 4G-GPS        07 4G-GPS supports geo-fencing; User Access
+       or dual-port RS232/RS485 (HW 2.0+)                  Management improves access control
+
+04 Remote monitoring support via AirGate 2.0,
+       WebSupervisor and InteliScada
+
+     PLUG-IN MODULES                                                                          VDE88-5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Only one module can be installed. Plug-in support requires controller HW 2.0 or higher.
+
+www.voltgent.com
+

@@ -1,0 +1,175 @@
+                    VB1000-6
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+   1000                   900                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Baudouin 8M33G800/6                                                    3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          6150 kg         /
+Abierta                            4100 × 2010 × 2450 mm
+
+Insonorizada                       4950 × 2250 × 2550 mm               8675 kg                           1000 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VB1000-6 · 01
+CARACTERÍSTICAS GENERALES
+
+VB1000-6 · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                    1000    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)              800   POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)               900   Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                  720   red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                    0.8
+  Factor de potencia (cos φ)                      POTENCIA PRINCIPAL (PRP)
+  Motor diésel                  8M33G800/6
+  Frecuencia (Hz)                             60  Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                         variable, conforme a ISO 8528-1.
+  Fases                                   1800
+  Tensión estándar (V)                         3      CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                           Potencia nominal con aire de admisión a 25 °C,
+                                      440/254         presión de 100 kPa (100 m s. n. m.) y humedad
+                                  220/127 or          relativa del 30%.
+
+                                      480/277
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (1000 kVA)  Corriente PRP (900 kVA)
+
+220/127 V                                 2624,3 A                 2361,9 A
+440/254 V                                 1312,2 A                 1180,9 A
+480/277 V                                 1202,8 A                 1082,5 A
+
+www.voltgent.com                                           VB1000-6 · 02
+DATOS DEL MOTOR
+
+Baudouin 8M33G800/6
+
+DATOS GENERALES DEL MOTOR                              DATOS GENERALES DEL MOTOR
+
+Marca del motor               Baudouin                 Diámetro × carrera           150 × 185 mm
+
+Modelo del motor              8M33G800/6               Cilindrada                                  26,14 L
+Tipo de motor                  Diésel de 4
+Tipo de regulador                  tiempos             Sistema de refrigeración        Refrigerado por
+                               Electrónico             Consumo de aceite a plena                       agua
+                                                       carga
+Tipo de inyección                           Directa    Relación de compresión       0%–1% del consumo
+Tipo de aspiración            Turboalimentado,                                             de combustible
+Cilindros y disposición
+                                    interenfriado                                                       15:1
+                                                  8-V
+                                                       Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE         220,7 L/h               SISTEMA DE ESCAPE              750 °C
+  100% de carga ESP            195,3 L/h                 Temperatura máxima de      3173 L/s
+  100% de carga PRP            142,6 L/h                 escape                      7.5 kPa
+  75% de carga PRP                                       Caudal de gases de escape
+  50% de carga PRP               98,2 L/h                Contrapresión máxima         8,5 kW
+                                                         admisible                   120 Ah
+SISTEMA DE ADMISIÓN             1015 L/s
+  Caudal de aire de admisión  20,016 L/s               SISTEMA DE ARRANQUE                   2
+  Caudal de aire de                                                                  24 VDC
+  refrigeración                                          Potencia de arranque
+
+                                                         Batería recomendada
+
+                                                         Número de baterías
+
+                                                         Tensión auxiliar
+
+                                                       CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                       Capacidad de aceite del      110 L
+                                                       motor                        143 L
+                                                       Capacidad total de
+                                                       refrigerante
+
+www.voltgent.com                                                                    VB1000-6 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VB1000-6 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VB1000-6 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VB1000-6 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

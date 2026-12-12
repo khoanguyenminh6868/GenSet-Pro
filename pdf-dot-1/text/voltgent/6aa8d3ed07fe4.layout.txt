@@ -1,0 +1,183 @@
+                        VDE88-5
+
+                        GRUPO GERADOR A DIESEL / SILENCIADO
+
+    88                          80                    50                      400/230
+
+             kVA                     kVA                  Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA        POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+DEUTZ BF4M2012C G1                                               Trifásico · FP 0,8 · 1.500 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                  Dimensões (C × L × A)              Peso a seco   Tanque de
+                                                                   1080 kg    combustível
+Grupo aberto                  2000 × 950 × 1483 mm
+                                                                                  170 L
+
+Grupo silenciado              2720 × 1100 × 1650 mm              1395 kg                                 200 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VDE88-5 · 01
+CARACTERÍSTICAS GERAIS
+
+VDE88-5 · 50 Hz · Trifásico
+
+DESEMPENHO NOMINAL                           88   DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)
+  Potência de emergência (kW)                70   POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)
+  Potência prime (kW)                        80   Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)                       durante uma interrupção da rede elétrica. A potência
+  Motor diesel                               64   indicada segue a ISO 8528-1.
+  Frequência (Hz)
+  Rotação nominal (rpm)                     0,8   POTÊNCIA PRIME (PRP)
+  Número de fases               BF4M2012C
+  Tensão padrão (V)                               Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)                    G1   horas anuais em aplicações com carga variável,
+                                             50   conforme a ISO 8528-1.
+
+                                          1500        CONDIÇÕES DE REFERÊNCIA
+                                                      A potência nominal é declarada para ar de
+                                               3      admissão a 25 °C, pressão barométrica de 100 kPa
+                                                      (100 m acima do nível do mar) e umidade relativa
+                                      400/230         de 30%.
+                                    380/220 ·
+
+                                      415/240
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (88 kVA)  Corrente PRP (80 kVA)
+
+380/220 V                               133,7 A                121,5 A
+400/230 V                               127,0 A                115,5 A
+415/240 V                               122,4 A                111,3 A
+
+www.voltgent.com                                       VDE88-5 · 02
+DADOS DO MOTOR
+
+DEUTZ BF4M2012C G1
+
+DADOS GERAIS DO MOTOR                    DEUTZ     DADOS GERAIS DO MOTOR                101 × 126 mm
+  Marca do motor
+  Modelo do motor            BF4M2012C G1            Diâmetro × curso                              4,04 L
+  Tipo de motor
+  Tipo de regulador        Diesel, 4 tempos          Cilindrada                    Arrefecido a água
+  Tipo de injeção
+  Tipo de aspiração                 Eletrônico       Sistema de arrefecimento       0,15% do consumo
+  Cilindros e disposição                             Consumo de óleo a plena              de combustível
+                                          Direta     carga
+                           Turboalimentado           Taxa de compressão                               19:1
+                           e pós-arrefecido
+                                                     Filtro de ar                                    Seco
+                                              4-L
+
+CONSUMO DE COMBUSTÍVEL     19,9 L/h                SISTEMA DE ESCAPE                  600 °C
+  100% de carga ESP        18,1 L/h                  Temperatura máxima dos        230,3 L/s
+  100% de carga PRP        13,3 L/h                  gases de escape
+  75% de carga PRP                                   Vazão dos gases de escape         3 kPa
+  50% de carga PRP           8,9 L/h                 Contrapressão máxima
+                                                     permitida                          6 kW
+SISTEMA DE ADMISSÃO        74,3 L/s                                                    60 Ah
+  Vazão de ar de admissão  1500 L/s                SISTEMA DE PARTIDA
+  Vazão de ar de                                                                             2
+  arrefecimento                                      Potência do motor de partida   24 VDC
+
+                                                     Bateria recomendada
+
+                                                     Número de baterias
+
+                                                     Tensão auxiliar
+
+                                                   CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                   Capacidade de óleo do            8,5 L
+                                                   motor                           15,9 L
+                                                   Capacidade total do líquido
+                                                   de arrefecimento
+
+www.voltgent.com                                                                   VDE88-5 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VDE88-5 · 04
+MÓDULO DE CONTROLE
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALHA AUTOMÁTICA DA REDE
+
+                            CONTROLE AMF
+
+                                                                 Oferece controle automático de falha da rede,
+                                                                 partida/parada manual ou remota, medições do
+                                                                 gerador e da rede, proteções, registro de eventos e
+                                                                 temporizadores.
+
+FUNÇÕES PRINCIPAIS                                   05 Histórico detalhado de até 100 eventos para
+                                                            análise de falhas
+01 Falha automática da rede e partida/parada
+       manual ou remota
+
+02 Configuração, comissionamento e                   06 USB-C para configuração/firmware; CAN
+       monitoramento pelo InteliConfig                      compatível com comunicação J1939
+
+03 Medição trifásica de tensão do gerador e da       07 Ajustes do usuário, proteções e função
+       rede, além da corrente do gerador                    dedicada de parada de emergência
+
+04 6 saídas binárias, 4 + 1 entradas binárias e 3    08 Um slot para módulo opcional Ethernet, 4G-
+       entradas analógicas para integração flexível         GPS ou RS232/RS485 de duas portas
+       de E/S
+
+www.voltgent.com                                     VDE88-5 · 05
+CONECTIVIDADE
+
+InteliNano AMF 5 · Opções de comunicação
+
+USB-C             CAN / J1939 INTERNET MODBUS RTU
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB-C permite configurar o controlador e   05 Acesso à internet pelo módulo opcional
+       atualizar o firmware, inclusive com           Ethernet ou 4G-GPS
+       alimentação via USB-C
+
+02 A interface CAN permite comunicação J1939  06 Modbus RTU pelo módulo opcional
+       com ECUs de motores compatíveis               RS232/RS485 de duas portas
+
+03 Um slot plug-in: Ethernet, 4G-GPS ou       07 4G-GPS permite geofencing; o
+       RS232/RS485 de duas portas (HW 2.0+)          gerenciamento de usuários reforça o controle
+                                                     de acesso
+
+04 Monitoramento remoto via AirGate 2.0,
+       WebSupervisor e InteliScada
+
+MÓDULOS PLUG-IN
+
+CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+Somente um módulo pode ser instalado. O suporte plug-in requer controlador HW 2.0 ou superior.
+
+www.voltgent.com                                                                                VDE88-5 · 06
+

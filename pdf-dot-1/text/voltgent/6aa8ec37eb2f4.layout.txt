@@ -1,0 +1,184 @@
+                     VS500-5
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    500                   450                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Scania DC13 507A 450                                                   3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          3520 kg      710 L
+Abierta                            3630 × 1250 × 1750 mm
+
+Insonorizada                       4420 × 1500 × 2100 mm               4120 kg                           710 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VS500-5 · 01
+CARACTERÍSTICAS GENERALES
+
+VS500-5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                       DEFINICIONES DE POTENCIA
+                                             POTENCIA DE EMERGENCIA (ESP)
+Potencia de emergencia (kVA)     500         Para suministro de emergencia durante un fallo de
+                                             red. Potencia declarada según ISO 8528-1.
+Potencia de emergencia (kW)      400
+                                             POTENCIA PRINCIPAL (PRP)
+Potencia principal (kVA)         450
+                                             Horas anuales ilimitadas en aplicaciones de carga
+Potencia principal (kW)          360         variable, conforme a ISO 8528-1.
+
+Factor de potencia (cos φ)       0.8             CONDICIONES DE REFERENCIA
+                                                 Potencia nominal con aire de admisión a 25 °C,
+Motor diésel                  DC13 507A 450      presión de 100 kPa (100 m s. n. m.) y humedad
+                                                 relativa del 30%.
+Frecuencia (Hz)                  50
+
+Velocidad nominal (rpm)          1500
+
+Fases                            3
+
+Tensión estándar (V)              400/230
+Tensiones disponibles (V)
+                                 380/220 ·
+                                  415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (500 kVA)  Corriente PRP (450 kVA)
+
+380/220 V                                 759.7 A                  683.7 A
+400/230 V                                 721.7 A                  649.5 A
+415/240 V                                 695.6 A                  626.0 A
+
+www.voltgent.com                                          VS500-5 · 02
+DATOS DEL MOTOR
+
+Scania DC13 507A 450
+
+DATOS GENERALES DEL MOTOR                      DATOS GENERALES DEL MOTOR
+
+Marca del motor               Scania           Diámetro × carrera           130 × 160 mm
+
+Modelo del motor              DC13 507A 450    Cilindrada                   12.7 L
+
+Tipo de motor                 4-stroke diesel  Sistema de refrigeración        Water-cooled
+
+Tipo de regulador             EMS              Consumo de aceite a plena    0.5%-1% of fuel
+                                               carga                           consumption
+Tipo de inyección             Direct
+                                               Relación de compresión                    16.3:1
+
+Tipo de aspiración            Turbocharged     Filtro de aire               Dry
+
+Cilindros y disposición       6-L
+
+CONSUMO DE COMBUSTIBLE           96.1 L/h      SISTEMA DE ESCAPE              443 °C
+  100% de carga ESP              86.4 L/h        Temperatura máxima de      1199 L/s
+  100% de carga PRP              63.8 L/h        escape
+  75% de carga PRP               43.5 L/h        Caudal de gases de escape    10 kPa
+  50% de carga PRP                               Contrapresión máxima
+                               456.8 L/s         admisible                      7 kW
+SISTEMA DE ADMISIÓN           9583.3 L/s                                     120 Ah
+  Caudal de aire de admisión                   SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                  2
+  refrigeración                                  Potencia de arranque       24 VDC
+
+                                                 Batería recomendada
+
+                                                 Número de baterías
+
+                                                 Tensión auxiliar
+
+                                               CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                 Capacidad de aceite del 38 L
+                                                 motor
+                                                 Capacidad total de 67 L
+                                                 refrigerante
+
+www.voltgent.com                                                            VS500-5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VS500-5 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VS500-5 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VS500-5 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

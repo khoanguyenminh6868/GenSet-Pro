@@ -1,0 +1,183 @@
+                          VS460-6
+
+                        GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+
+                  GRUPO ABERTO                                     GRUPO SILENCIADO
+
+    460                          420                    60                      440/254
+
+             kVA                       kVA                  Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA          POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+Scania DC13 072A 02-11                                             Trifásico · FP 0,8 · 1.800 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                    Dimensões (C × L × A)              Peso a seco        Tanque de
+                                                                     3230 kg         combustível
+Grupo aberto                    3610 × 1250 × 2000 mm
+                                                                                         800 L
+
+Grupo silenciado                4350 × 1500 × 2510 mm              3850 kg                               620 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VS460-6 · 01
+CARACTERÍSTICAS GERAIS
+
+VS460-6 · 60 Hz · Trifásico
+
+DESEMPENHO NOMINAL                                 DEFINIÇÕES DE POTÊNCIA
+
+Potência de emergência (kVA)  460                  POTÊNCIA DE EMERGÊNCIA (ESP)
+
+Potência de emergência (kW)   360                  Disponível para fornecer energia de emergência
+                                                   durante uma interrupção da rede elétrica. A potência
+Potência prime (kVA)          420                  indicada segue a ISO 8528-1.
+
+Potência prime (kW)           328                  POTÊNCIA PRIME (PRP)
+
+Fator de potência (cos φ)                     0,8  Disponível para operação por um número ilimitado de
+Motor diesel                                       horas anuais em aplicações com carga variável,
+Frequência (Hz)               DC13 072A 02-        conforme a ISO 8528-1.
+                                               11
+                                                       CONDIÇÕES DE REFERÊNCIA
+                                               60      A potência nominal é declarada para ar de
+                                                       admissão a 25 °C, pressão barométrica de 100 kPa
+Rotação nominal (rpm)         1800                     (100 m acima do nível do mar) e umidade relativa
+                                                       de 30%.
+Número de fases                       3
+
+Tensão padrão (V)                440/254
+Tensões disponíveis (V)
+                              220/127 or
+                                 480/277
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                Corrente ESP (460 kVA)  Corrente PRP (420 kVA)
+
+220/127 V                             1207,2 A                1102,2 A
+440/254 V                              603,6 A                 551,1 A
+480/277 V                              553,3 A                 505,2 A
+
+www.voltgent.com                                      VS460-6 · 02
+DADOS DO MOTOR
+
+Scania DC13 072A 02-11
+
+DADOS GERAIS DO MOTOR                    Scania    DADOS GERAIS DO MOTOR                130 × 160 mm
+  Marca do motor           DC13 072A 02-11
+  Modelo do motor          Diesel, 4 tempos          Diâmetro × curso                              12,7 L
+  Tipo de motor
+  Tipo de regulador                         EMS      Cilindrada                    Arrefecido a água
+  Tipo de injeção                         Direta
+  Tipo de aspiração        Turboalimentado           Sistema de arrefecimento       0,5%–1% do consumo
+  Cilindros e disposição                             Consumo de óleo a plena                  de combustível
+                                              6-L    carga
+                                                     Taxa de compressão                            16.3:1
+
+                                                     Filtro de ar                                    Seco
+
+CONSUMO DE COMBUSTÍVEL        92,9 L/h             SISTEMA DE ESCAPE                  484 °C
+  100% de carga ESP           83,8 L/h               Temperatura máxima dos        458,3 L/s
+  100% de carga PRP           62,5 L/h               gases de escape
+  75% de carga PRP            43,2 L/h               Vazão dos gases de escape        10 kPa
+  50% de carga PRP                                   Contrapressão máxima
+                            444,4 L/s                permitida                          6 kW
+SISTEMA DE ADMISSÃO        9166,7 L/s                                                120 Ah
+  Vazão de ar de admissão                          SISTEMA DE PARTIDA
+  Vazão de ar de                                                                             2
+  arrefecimento                                      Potência do motor de partida   24 VDC
+
+                                                     Bateria recomendada
+
+                                                     Número de baterias
+
+                                                     Tensão auxiliar
+
+                                                   CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                     Capacidade de óleo do 36 L
+                                                     motor
+                                                     Capacidade total do líquido 38 L
+                                                     de arrefecimento
+
+www.voltgent.com                                                                   VS460-6 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VS460-6 · 04
+MÓDULO DE CONTROLE
+
+Deep Sea DSE6120
+
+                                                                                 CONTROLE DE UM ÚNICO GRUPO
+
+                            CONTROLE AMF
+
+                                                                 Controlador AMF para um único grupo gerador, com
+                                                                 supervisão trifásica de rede e gerador, E/S flexíveis e
+                                                                 versões para motores eletrônicos e não eletrônicos.
+
+FUNÇÕES PRINCIPAIS                              05 Registro de 10 eventos e contador de horas
+                                                       de motor
+01 Transferência automática entre a rede e o
+       gerador
+
+02 Supervisão trifásica de tensão da rede e do  06 6 entradas digitais e 3 entradas para
+       gerador                                         sensores analógicos
+
+03 Supervisão e proteção de corrente do         07 Seis saídas; a configuração depende da
+       gerador                                         versão do motor
+
+04 Versões para motor CAN ou captador           08 Configuração por PC/painel frontal; junta
+       magnético/alternador                            frontal IP65 opcional
+
+www.voltgent.com                                VS460-6 · 05
+CONECTIVIDADE
+
+DSE6120 · Interfaces, medição e E/S
+
+USB               CAN / MPU 6 ENTRADAS                                                            6 SAÍDAS
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB para conectar ao DSE Configuration       05 Seis entradas digitais e três sensores
+       Suite e configurar o controlador                analógicos suportam sinais de campo
+
+02 Escolha a versão para motor CAN ou           06 Quatro saídas configuráveis na versão
+       captador magnético/alternador                   MPU/alternador; seis na versão CAN
+
+03 O DSE6120 inclui medição trifásica dedicada  07 Inclui entrada de partida remota, modo de
+       da rede                                         teste e temporizadores configuráveis
+
+04 A supervisão trifásica de tensão e corrente
+       do gerador é integrada
+
+OPÇÕES DE PEDIDO
+
+VERSÃO DE MOTOR CAN · VERSÃO MPU / ALTERNADOR
+
+A detecção do motor e a configuração das saídas dependem da variante de controlador selecionada.
+
+www.voltgent.com                                                                                  VS460-6 · 06
+

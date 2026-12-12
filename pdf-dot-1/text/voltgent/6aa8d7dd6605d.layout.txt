@@ -1,0 +1,177 @@
+                   VSC47-6E
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+    47                     43                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+SDEC 4ZT3.2-G21                                                        3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                           780 kg       90 L
+Abierta                         1800 × 900 × 1150 mm
+
+Insonorizada                    2150 × 950 × 1250 mm                   1020 kg                           80 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VSC47-6E · 01
+CARACTERÍSTICAS GENERALES
+
+VSC47-6E · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                      47   DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)              37   POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)               43   Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                  34   red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                   0.8
+  Factor de potencia (cos φ)    4ZT3.2-G21       POTENCIA PRINCIPAL (PRP)
+  Motor diésel                              60
+  Frecuencia (Hz)                        1800    Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                        variable, conforme a ISO 8528-1.
+  Fases                                       3
+  Tensión estándar (V)               440/254         CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)      220/127 or          Potencia nominal con aire de admisión a 25 °C,
+                                     480/277         presión de 100 kPa (100 m s. n. m.) y humedad
+                                                     relativa del 30%.
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (47 kVA)  Corriente PRP (43 kVA)
+
+220/127 V                                123,3 A                 112,8 A
+440/254 V                                 61,7 A                  56,4 A
+480/277 V                                 56,5 A                  51,7 A
+
+www.voltgent.com                                         VSC47-6E · 02
+DATOS DEL MOTOR
+
+SDEC 4ZT3.2-G21
+
+DATOS GENERALES DEL MOTOR                      DATOS GENERALES DEL MOTOR
+
+Marca del motor               SDEC             Diámetro × carrera           98 × 105 mm
+
+Modelo del motor              4ZT3.2-G21       Cilindrada                                      3,2 L
+Tipo de motor                 Diésel de 4
+Tipo de regulador                              Sistema de refrigeración        Refrigerado por
+                                  tiempos      Consumo de aceite a plena                       agua
+                              Electrónico      carga
+                                               Relación de compresión       0%–1% del consumo
+Tipo de inyección             Directa                                              de combustible
+
+                                                                                                18:1
+
+Tipo de aspiración            Turboalimentado  Filtro de aire               Seco
+
+Cilindros y disposición       4 en línea
+
+CONSUMO DE COMBUSTIBLE        12,4 L/h         SISTEMA DE ESCAPE               550 °C
+  100% de carga ESP           11,1 L/h           Temperatura máxima de      203,3 L/s
+  100% de carga PRP            8,4 L/h           escape
+  75% de carga PRP             5,9 L/h           Caudal de gases de escape     10 kPa
+  50% de carga PRP                               Contrapresión máxima
+                              73,3 L/s           admisible                    3,8 kW
+SISTEMA DE ADMISIÓN                     /                                       60 Ah
+  Caudal de aire de admisión                   SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                   1
+  refrigeración                                  Potencia de arranque        12 VDC
+
+                                                 Batería recomendada
+
+                                                 Número de baterías
+
+                                                 Tensión auxiliar
+
+                                               CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                               Capacidad de aceite del                           7 L
+                                               motor                        5.8(engine only) L
+                                               Capacidad total de
+                                               refrigerante
+
+www.voltgent.com                                                            VSC47-6E · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VSC47-6E · 04
+CONTROLADOR
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALLO AUTOMÁTICO DE RED
+
+                            CONTROL AMF
+
+                                                                 Control automático ante fallo de red y arranque/parada
+                                                                 manual o remotos, con medición de red y generador,
+                                                                 protecciones, registro de eventos y temporizadores.
+
+FUNCIONES PRINCIPALES                               05 Historial detallado de hasta 100 eventos para
+                                                           análisis de fallos
+01 Control AMF y arranque/parada manual o
+       remoto
+
+02 Configuración, puesta en marcha y                06 USB-C para configuración y firmware; CAN
+       supervisión mediante InteliConfig                   compatible con J1939
+
+03 Medición trifásica de tensión de red y           07 Consignas y protecciones configurables;
+       generador, más corriente del generador              parada de emergencia dedicada
+
+04 6 salidas binarias, 4 + 1 entradas binarias y 3  08 Una ranura para Ethernet, 4G-GPS o
+       analógicas para integración flexible                RS232/RS485 de dos puertos
+
+www.voltgent.com                                    VSC47-6E · 05
+CONECTIVIDAD
+
+InteliNano AMF 5 · Opciones de comunicación
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN           05 Acceso a Internet mediante módulo opcional
+                                                         Ethernet o 4G-GPS
+01 USB-C para configurar el controlador y
+       actualizar firmware, con alimentación por
+       USB-C
+
+02 CAN compatible con J1939 para                  06 Modbus RTU mediante módulo opcional
+       comunicación con ECU de motor                     RS232/RS485 de dos puertos
+       compatibles
+
+03 Una ranura: Ethernet, 4G-GPS o                 07 4G-GPS admite geocercas; User Access
+       RS232/RS485 de dos puertos (HW 2.0+)              Management mejora el control de acceso
+
+04 Supervisión remota mediante AirGate 2.0,
+       WebSupervisor e InteliScada
+
+     MÓDULOS OPCIONALES                                                        VSC47-6E · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+
+www.voltgent.com
+

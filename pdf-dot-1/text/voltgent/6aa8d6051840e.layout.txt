@@ -1,0 +1,174 @@
+                  VM1800-5D
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+   1800                  1625                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+MTU 12V4000G14F                                                        3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                         13550 kg         /
+Abierta                            5650 × 2200 × 2565 mm
+
+Container                       12192 × 2438 × 2896 mm                 21550 kg                            /
+
+           Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VM1800-5D · 01
+CARACTERÍSTICAS GENERALES
+
+VM1800-5D · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                      1800    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)              1440    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)               1625    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                  1300    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)
+  Factor de potencia (cos φ)                   0.8  POTENCIA PRINCIPAL (PRP)
+  Motor diésel                  12V4000G14F
+  Frecuencia (Hz)                                   Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                       50  variable, conforme a ISO 8528-1.
+  Fases                                     1500
+  Tensión estándar (V)                                  CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                      3      Potencia nominal con aire de admisión a 25 °C,
+                                        400/230         presión de 100 kPa (100 m s. n. m.) y humedad
+                                      380/220 ·         relativa del 30%.
+                                        415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (1800 kVA)  Corriente PRP (1625 kVA)
+
+380/220 V                                 2734,8 A                  2468,9 A
+400/230 V                                 2598,1 A                  2345,5 A
+415/240 V                                 2504,2 A                  2260,7 A
+
+www.voltgent.com                                           VM1800-5D · 02
+DATOS DEL MOTOR
+
+MTU 12V4000G14F
+
+DATOS GENERALES DEL MOTOR                             DATOS GENERALES DEL MOTOR
+
+Marca del motor               MTU                     Diámetro × carrera           170 × 210 mm
+
+Modelo del motor              12V4000G14F             Cilindrada                                    57,2 L
+Tipo de motor                    Diésel de 4
+Tipo de regulador                     tiempos         Sistema de refrigeración        Refrigerado por
+                                           ECU        Consumo de aceite a plena                       agua
+                                                      carga
+Tipo de inyección                           Directa   Relación de compresión       0%–1% del consumo
+Tipo de aspiración            Turboalimentado,                                            de combustible
+Cilindros y disposición
+                                    interenfriado                                                   16.4:1
+                                                12-V
+                                                      Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE                     /          SISTEMA DE ESCAPE              475 °C
+  100% de carga ESP            303,6 L/h                Temperatura máxima de      4400 L/s
+  100% de carga PRP            227,7 L/h                escape                      8.5 kPa
+  75% de carga PRP                                      Caudal de gases de escape
+  50% de carga PRP                158 L/h               Contrapresión máxima           9 kW
+                                                        admisible                   120 Ah
+SISTEMA DE ADMISIÓN           1600.0 L/s
+  Caudal de aire de admisión     15,6 L/s             SISTEMA DE ARRANQUE                   4
+  Caudal de aire de                                                                 24 VDC
+  refrigeración                                         Potencia de arranque
+
+                                                        Batería recomendada
+
+                                                        Número de baterías
+
+                                                        Tensión auxiliar
+
+                                                      CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                      Capacidad de aceite del      260 L
+                                                      motor                        200 L
+                                                      Capacidad total de
+                                                      refrigerante
+
+www.voltgent.com                                                                   VM1800-5D · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VM1800-5D · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VM1800-5D · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VM1800-5D · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

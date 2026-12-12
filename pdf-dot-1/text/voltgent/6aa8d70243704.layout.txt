@@ -1,0 +1,175 @@
+                         VYM13-5
+
+                        GRUPO ELECTRÓGENO DIÉSEL / INSONORIZADO
+
+    13                     12                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Yanmar 3TNV88-GGE                                                      3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                           650 kg       80 L
+Insonorizada                    1850 × 900 × 1210 mm
+
+Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                VYM13-5 · 01
+CARACTERÍSTICAS GENERALES
+
+VYM13-5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                         13   DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                 11   POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                  12   Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                     10   red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                     0.8
+  Factor de potencia (cos φ)    3TNV88-GGE          POTENCIA PRINCIPAL (PRP)
+  Motor diésel                                 50
+  Frecuencia (Hz)                           1500    Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                        3  variable, conforme a ISO 8528-1.
+  Fases                                400/230
+  Tensión estándar (V)                380/220 ·         CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)            415/240          Potencia nominal con aire de admisión a 25 °C,
+                                                        presión de 100 kPa (100 m s. n. m.) y humedad
+                                                        relativa del 30%.
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (13 kVA)  Corriente PRP (12 kVA)
+
+380/220 V                                 19,8 A                  18,2 A
+400/230 V                                 18,8 A                  17,3 A
+415/240 V                                 18,1 A                  16,7 A
+
+www.voltgent.com                                         VYM13-5 · 02
+DATOS DEL MOTOR
+
+Yanmar 3TNV88-GGE
+
+DATOS GENERALES DEL MOTOR                        DATOS GENERALES DEL MOTOR
+
+Marca del motor               Yanmar             Diámetro × carrera           88 × 90 mm
+
+Modelo del motor              3TNV88-GGE         Cilindrada                                      1,6 L
+Tipo de motor                    Diésel de 4
+Tipo de regulador                    tiempos     Sistema de refrigeración        Refrigerado por
+                                   Mecánico      Consumo de aceite a plena                       agua
+                                                 carga
+Tipo de inyección             Directa            Relación de compresión       0%–1% del consumo
+                                                                                     de combustible
+
+                                                                                               19.1:1
+
+Tipo de aspiración            Natural aspirated  Filtro de aire               Seco
+
+Cilindros y disposición       3-L
+
+CONSUMO DE COMBUSTIBLE                  /        SISTEMA DE ESCAPE              450 °C
+  100% de carga ESP            2,9 L/h             Temperatura máxima de       51.2 L/s
+  100% de carga PRP                                escape                     15.3 kPa
+  75% de carga PRP                      /          Caudal de gases de escape
+  50% de carga PRP                      /          Contrapresión máxima         1,2 kW
+                                                   admisible                     60 Ah
+SISTEMA DE ADMISIÓN           18.5 L/s
+  Caudal de aire de admisión            /        SISTEMA DE ARRANQUE                    1
+  Caudal de aire de                                                            12 VDC
+  refrigeración                                    Potencia de arranque
+
+                                                   Batería recomendada
+
+                                                   Número de baterías
+
+                                                   Tensión auxiliar
+
+                                                 CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                 Capacidad de aceite del                      6,7 L
+                                                 motor                        2 （ Engine ） L
+                                                 Capacidad total de
+                                                 refrigerante
+
+www.voltgent.com                                                              VYM13-5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VYM13-5 · 04
+CONTROLADOR
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALLO AUTOMÁTICO DE RED
+
+                            CONTROL AMF
+
+                                                                 Control automático ante fallo de red y arranque/parada
+                                                                 manual o remotos, con medición de red y generador,
+                                                                 protecciones, registro de eventos y temporizadores.
+
+FUNCIONES PRINCIPALES                               05 Historial detallado de hasta 100 eventos para
+                                                           análisis de fallos
+01 Control AMF y arranque/parada manual o
+       remoto
+
+02 Configuración, puesta en marcha y                06 USB-C para configuración y firmware; CAN
+       supervisión mediante InteliConfig                   compatible con J1939
+
+03 Medición trifásica de tensión de red y           07 Consignas y protecciones configurables;
+       generador, más corriente del generador              parada de emergencia dedicada
+
+04 6 salidas binarias, 4 + 1 entradas binarias y 3  08 Una ranura para Ethernet, 4G-GPS o
+       analógicas para integración flexible                RS232/RS485 de dos puertos
+
+www.voltgent.com                                    VYM13-5 · 05
+CONECTIVIDAD
+
+InteliNano AMF 5 · Opciones de comunicación
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN           05 Acceso a Internet mediante módulo opcional
+                                                         Ethernet o 4G-GPS
+01 USB-C para configurar el controlador y
+       actualizar firmware, con alimentación por
+       USB-C
+
+02 CAN compatible con J1939 para                  06 Modbus RTU mediante módulo opcional
+       comunicación con ECU de motor                     RS232/RS485 de dos puertos
+       compatibles
+
+03 Una ranura: Ethernet, 4G-GPS o                 07 4G-GPS admite geocercas; User Access
+       RS232/RS485 de dos puertos (HW 2.0+)              Management mejora el control de acceso
+
+04 Supervisión remota mediante AirGate 2.0,
+       WebSupervisor e InteliScada
+
+     MÓDULOS OPCIONALES                                                        VYM13-5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+
+www.voltgent.com
+

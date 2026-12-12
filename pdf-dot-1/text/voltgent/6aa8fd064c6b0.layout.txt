@@ -1,0 +1,172 @@
+                  VB250-5-S3
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    250                   225                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Baudouin 6M12G6D3/5                                                    3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          2090 kg      400 L
+Abierta                            2750 × 1155 × 1769 mm
+
+Insonorizada                       3650 × 1439 × 1742 mm               2730 kg                           400 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VB250-5-S3 · 01
+CARACTERÍSTICAS GENERALES
+
+VB250-5-S3 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                      250    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)              200    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)               225    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                  180    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                    0.8
+  Factor de potencia (cos φ)    6M12G6D3/5         POTENCIA PRINCIPAL (PRP)
+  Motor diésel
+  Frecuencia (Hz)                             50   Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                  1500    variable, conforme a ISO 8528-1.
+  Fases
+  Tensión estándar (V)                          3      CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)            400/230         Potencia nominal con aire de admisión a 25 °C,
+                                     380/220 ·         presión de 100 kPa (100 m s. n. m.) y humedad
+                                       415/240         relativa del 30%.
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (250 kVA)  Corriente PRP (225 kVA)
+
+380/220 V                                 379,8 A                  341,9 A
+400/230 V                                 360,8 A                  324,8 A
+415/240 V                                 347,8 A                  313,0 A
+
+www.voltgent.com                                          VB250-5-S3 · 02
+DATOS DEL MOTOR
+
+Baudouin 6M12G6D3/5
+
+DATOS GENERALES DEL MOTOR                            DATOS GENERALES DEL MOTOR
+
+Marca del motor               Baudouin               Diámetro × carrera           108 × 136 mm
+
+Modelo del motor              6M12G6D3/5             Cilindrada                                7,47 L
+Tipo de motor                   Diésel de 4                                       Liquid (water +
+Tipo de regulador                   tiempos          Sistema de refrigeración     50% antifreeze)
+                                         ECU         Consumo de aceite a plena
+                                                     carga                                   ≤0.25%
+Tipo de inyección                           Directa  Relación de compresión
+Tipo de aspiración            Turboalimentado,                                             17.5 ： 1
+Cilindros y disposición                              Filtro de aire                             Seco
+                                    interenfriado
+                                         6 en línea
+
+CONSUMO DE COMBUSTIBLE             23,47 L/h         SISTEMA DE ESCAPE                    760 °C
+  100% de carga ESP                34,41 L/h           Temperatura máxima de      24.52 m³/min
+  100% de carga PRP                45,28 L/h           escape
+  75% de carga PRP                 51,19 L/h           Caudal de gases de escape         7.5 kPa
+  50% de carga PRP                                     Contrapresión máxima
+                              15.58 m³/min             admisible                            6 kW
+SISTEMA DE ADMISIÓN                            /                                          100 Ah
+  Caudal de aire de admisión                         SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                               2
+  refrigeración                                        Potencia de arranque              24 VDC
+
+                                                       Batería recomendada
+
+                                                       Número de baterías
+
+                                                       Tensión auxiliar
+
+                                                     CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                     Capacidad de aceite del          24 L
+                                                     motor                        21,26 L
+                                                     Capacidad total de
+                                                     refrigerante
+
+www.voltgent.com                                                                  VB250-5-S3 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VB250-5-S3 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VB250-5-S3 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VB250-5-S3 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

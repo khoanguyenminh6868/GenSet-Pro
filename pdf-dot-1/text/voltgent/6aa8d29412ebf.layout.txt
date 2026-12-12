@@ -1,0 +1,177 @@
+                     VP59-6
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    59                     53                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Perkins 1103 A-33TG1                                                   3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                           820 kg      160 L
+Abierta                            1950 × 850 × 1370 mm
+
+Insonorizada                       2320 × 1050 × 1250 mm               1160 kg                           120 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VP59-6 · 01
+CARACTERÍSTICAS GENERALES
+
+VP59-6 · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                          59  DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)               47.2   POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                       Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                      53  red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                    42.4
+  Factor de potencia (cos φ)                        POTENCIA PRINCIPAL (PRP)
+  Motor diésel                                 0.8
+  Frecuencia (Hz)               1103 A-33TG1        Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                           variable, conforme a ISO 8528-1.
+  Fases                                         60
+  Tensión estándar (V)                      1800        CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                             Potencia nominal con aire de admisión a 25 °C,
+                                                 3      presión de 100 kPa (100 m s. n. m.) y humedad
+                                        440/254         relativa del 30%.
+                                    220/127 or
+                                        480/277
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (59 kVA)  Corriente PRP (53 kVA)
+
+220/127 V                                154,8 A                 139,1 A
+440/254 V                                 77,4 A                  69,5 A
+480/277 V                                 71,0 A                  63,7 A
+
+www.voltgent.com                                         VP59-6 · 02
+DATOS DEL MOTOR
+
+Perkins 1103 A-33TG1
+
+DATOS GENERALES DEL MOTOR                      DATOS GENERALES DEL MOTOR
+
+Marca del motor               Perkins          Diámetro × carrera           105 × 127 mm
+
+Modelo del motor              1103 A-33TG1     Cilindrada                                      3,3 L
+Tipo de motor                    Diésel de 4
+Tipo de regulador                     tiempos  Sistema de refrigeración        Refrigerado por
+                                   Mecánico    Consumo de aceite a plena                       agua
+                                               carga
+Tipo de inyección             Directa          Relación de compresión       0%–1% del consumo
+                                                                                   de combustible
+
+                                                                                             17.3:1
+
+Tipo de aspiración            Turboalimentado  Filtro de aire               Seco
+
+Cilindros y disposición       3-L
+
+CONSUMO DE COMBUSTIBLE        14,3 L/h         SISTEMA DE ESCAPE               551 °C
+  100% de carga ESP             13 L/h           Temperatura máxima de      146,7 L/s
+  100% de carga PRP             10 L/h           escape
+  75% de carga PRP             7,1 L/h           Caudal de gases de escape     15 kPa
+  50% de carga PRP                               Contrapresión máxima
+                              48,3 L/s           admisible                       3 kW
+SISTEMA DE ADMISIÓN                     /                                       60 Ah
+  Caudal de aire de admisión                   SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                   1
+  refrigeración                                  Potencia de arranque        12 VDC
+
+                                                 Batería recomendada
+
+                                                 Número de baterías
+
+                                                 Tensión auxiliar
+
+                                               CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                               Capacidad de aceite del       8,3 L
+                                               motor                        10,2 L
+                                               Capacidad total de
+                                               refrigerante
+
+www.voltgent.com                                                            VP59-6 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VP59-6 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VP59-6 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                                   VP59-6 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

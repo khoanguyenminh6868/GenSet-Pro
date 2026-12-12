@@ -1,0 +1,161 @@
+VM1925-6D
+GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+| GRUPO | ABERTO
+| GRUPO | SILENCIADO
+| 1925 | 1750 | 60 | 440/254
+| kVA | kVA
+| Hz | V
+| POTÊNCIA DE EMERGÊNCIA | POTÊNCIA PRIME
+| FREQUÊNCIA | TENSÃO
+| MTU 12V4000G14S | Trifásico · FP 0,8 · 1.800 rpm
+| COMPARAÇÃO DAS | CONFIGURAÇÕES
+| Configuração | Dimensões (C × L × A)
+| Peso a seco | Tanque de
+combustível
+| Grupo aberto | 5650 × 2200 × 2565 mm | 13550 kg
+/
+| Grupo contêiner | 12192 × 2438 × 2896 mm | 21550 kg
+/
+| Os dados de desempenho, motor, alternador e controlador | são
+comuns às duas configurações.
+| www.voltgent.com | VM1925-6D · 01
+CARACTERÍSTICAS GERAIS
+VM1925-6D · 60 Hz · Trifásico
+| DESEMPENHO NOMINAL | DEFINIÇÕES DE POTÊNCIA
+| Potência de emergência (kVA) | 1925
+POTÊNCIA DE EMERGÊNCIA (ESP)
+| Potência de emergência (kW) | 1540
+Disponível para fornecer energia de emergência
+| Potência prime (kVA) | 1750
+durante uma interrupção da rede elétrica. A potência
+indicada segue a ISO 8528-1.
+| Potência prime (kW) | 1400
+| Fator de potência (cos φ) | 0,8
+POTÊNCIA PRIME (PRP)
+| Motor diesel | 12V4000G14S
+| Disponível para operação por um número ilimitado | de
+horas anuais em aplicações com carga variável,
+| Frequência (Hz) | 60 | conforme a ISO 8528-1.
+| Rotação nominal (rpm) | 1800
+| Número de fases | 3
+| Tensão padrão (V) | 440/254
+CONDIÇÕES DE REFERÊNCIA
+| Tensões disponíveis (V) | 220/127 or
+A potência nominal é declarada para ar de
+| 480/277 | admissão a 25 °C, pressão barométrica de 100 kPa
+(100 m acima do nível do mar) e umidade relativa
+de 30%.
+| CORRENTE NOMINAL | DE
+| SAÍDA | POR
+TENSÃO
+| Tensão nominal | Corrente ESP (1925
+| kVA) | Corrente PRP (1750
+kVA)
+| 220/127 V | 5051,8 A | 4592,6 A
+| 440/254 V | 2525,9 A | 2296,3 A
+| 480/277 V | 2315,4 A | 2104,9 A
+| www.voltgent.com | VM1925-6D · 02
+DADOS DO MOTOR
+MTU 12V4000G14S
+| DADOS GERAIS DO MOTOR | DADOS GERAIS DO MOTOR
+| Marca do motor | MTU
+| Diâmetro × curso | 170 × 210 mm
+| Modelo do motor | 12V4000G14S
+| Cilindrada | 57,2 L
+| Tipo de motor | Diesel, 4 tempos
+| Sistema de arrefecimento | Arrefecido a água
+| Tipo de regulador | ECU
+| Consumo de óleo a plena | 0,5%–1% do consumo
+| carga | de combustível
+| Tipo de injeção | Direta
+| Taxa de compressão | 16.4:1
+| Tipo de aspiração | Turboalimentado
+| Filtro de ar | Seco
+e pós-arrefecido
+| Cilindros e disposição | 12-V
+| CONSUMO DE COMBUSTÍVEL | SISTEMA DE ESCAPE
+| 100% de carga ESP | 367,8
+| L/h | Temperatura máxima dos | 430 °C
+gases de escape
+| 100% de carga PRP | 334,4
+| L/h | Vazão dos gases de escape | 5500 L/s
+| 75% de carga PRP | 260,6
+| L/h | Contrapressão máxima | 8.5 kPa
+permitida
+| 50% de carga PRP | 182,8
+L/h
+SISTEMA DE PARTIDA
+| SISTEMA DE ADMISSÃO | Potência do motor de
+| partida | 2x9 kW
+| Vazão de ar de admissão | 2300
+| L/s | Bateria recomendada | 120 Ah
+| Vazão de ar de | 18,6
+| L/s | Número de baterias | 4
+arrefecimento
+| Tensão auxiliar | 24 VDC
+CAPACIDADES DE ÓLEO E ARREFECIMENTO
+| Capacidade de óleo do | 260
+L
+motor
+| Capacidade total do líquido | 200
+L
+de arrefecimento
+| www.voltgent.com | VM1925-6D · 03
+DADOS DO ALTERNADOR
+Trifásico · Sem escovas · AVR eletrônico
+DADOS GERAIS DO ALTERNADOR
+| Número de fases | 3
+| Fator de potência (cos φ) | 0,8
+| Polos | 4
+| Ligação dos enrolamentos (padrão) | Estrela em série
+| Classe de isolação | Classe H
+| Grau de proteção (conforme IEC 34-5) | IP23
+| Sistema de excitação | Autoexcitado, sem escovas
+| Regulador de tensão | AVR (eletrônico)
+| Número de mancais | Mancal único
+| Sistema de acoplamento | Disco flexível
+| Tipo de revestimento | Padrão (impregnação a vácuo)
+| www.voltgent.com | VM1925-6D · 04
+| MÓDULO | DE
+CONTROLE
+Deep Sea DSE6120
+CONTROLE DE UM ÚNICO GRUPO
+CONTROLE AMF
+Controlador AMF para um único grupo gerador, com
+supervisão trifásica de rede e gerador, E/S flexíveis e
+versões para motores eletrônicos e não eletrônicos.
+FUNÇÕES PRINCIPAIS
+| 01 | Transferência automática
+| entre | a
+| rede | e
+| o | 05 | Registro de 10 eventos e contador de horas
+| gerador | de motor
+| 02 | Supervisão trifásica de tensão da rede e do | 06 | 6 entradas digitais e 3 entradas para
+| gerador | sensores analógicos
+| 03 | Supervisão e proteção de corrente do | 07
+Seis saídas; a configuração depende da
+| gerador | versão do motor
+| 04 | Versões para motor CAN ou captador | 08
+Configuração por PC/painel frontal; junta
+| magnético/alternador | frontal IP65 opcional
+| www.voltgent.com | VM1925-6D · 05
+CONECTIVIDADE
+DSE6120 · Interfaces, medição e E/S
+| USB | CAN / MPU | 6
+| ENTRADAS | 6 SAÍDAS
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+| 01 | USB para conectar ao DSE Configuration | 05
+Seis entradas digitais e três sensores
+| Suite e configurar o controlador | analógicos suportam sinais de campo
+| 02 | Escolha a versão para motor CAN ou | 06
+Quatro saídas configuráveis na versão
+| captador magnético/alternador | MPU/alternador; seis na versão CAN
+| 03 | O DSE6120 inclui medição trifásica dedicada | 07
+| Inclui entrada de partida remota, modo | de
+| da rede | teste e temporizadores configuráveis
+| 04 | A supervisão trifásica de tensão e corrente
+do gerador é integrada
+OPÇÕES DE PEDIDO
+| VERSÃO DE MOTOR CAN | · VERSÃO MPU / ALTERNADOR
+| A detecção do motor e a configuração das | saídas dependem da variante de controlador selecionada.
+| www.voltgent.com | VM1925-6D · 06

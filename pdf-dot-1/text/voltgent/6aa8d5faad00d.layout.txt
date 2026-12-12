@@ -1,0 +1,165 @@
+                          VM1375-5
+
+                            DIESEL GENERATOR SET / OPEN + SILENT
+
+                  OPEN SET                                      SILENT SET
+
+1375                        1250                      50                    400/230
+
+       kVA                       kVA                      Hz                            V
+
+STANDBY POWER               PRIME POWER              FREQUENCY                        VOLTAGE
+
+MTU 18V2000G26F                                                 3 phase · 0.8 PF · 1500 rpm
+
+CONFIGURATION COMPARISON     Dimensions (L × W × H)             Dry weight                                Fuel tank
+ Configuration              5000 × 2060 × 2200 mm                8500 kg                                       /
+
+ Open set
+
+Container                   6058 × 2438 × 2896 mm               13000 kg                                  /
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VM1375-5 · 01
+GENERAL CHARACTERISTICS
+
+VM1375-5 · 50 Hz · 3 Phase
+
+RATED PERFORMANCE                     1375    POWER DEFINITIONS
+  Standby Power (kVA)                  1100
+  Standby Power (kW)                  1250    STANDBY POWER (ESP)
+  Prime Power (kVA)                   1000
+  Prime Power (kW)                            Available for supplying emergency power during a
+  Power Factor (Cos Phi)                 0.8  utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine           18V2000G26F         1.
+  Frequency (Hz)
+  Rated Speed (rpm)                       50  PRIME POWER (PRP)
+  Phase                               1500
+  Standard Voltage (V)                        Available for an unlimited number of annual operating
+  Available Voltages (V)                   3  hours in variable-load applications, in accordance
+                                  400/230     with ISO 8528-1.
+                                380/220 ·
+                                  415/240         TERMS OF USE
+                                                  Nominal power is stated at 25 °C inlet-air
+                                                  temperature, 100 kPa barometric pressure (100 m
+                                                  A.S.L.) and 30% relative humidity.
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage             Standby current (1375 kVA)  Prime current (1250 kVA)
+
+380/220 V                           2089.1 A                   1899.2 A
+400/230 V                           1984.6 A                   1804.2 A
+415/240 V                           1912.9 A                   1739.0 A
+
+www.voltgent.com                                      VM1375-5 · 02
+ENGINE DATA
+
+MTU 18V2000G26F
+
+GENERAL ENGINE DATA                            MTU    GENERAL ENGINE DATA               135 × 156 mm
+  Engine brand                    18V2000G26F                                                      40.2 L
+  Engine model                   4-stroke diesel        Bore × stroke
+  Engine type                                           Displacement                     Water-cooled
+  Governor type                                 ECU     Cooling system                0.5%-1% of fuel
+  Injection type                             Direct     Lube oil consumption at full
+  Aspiration type            Turbocharger and           load                             consumption
+  Cylinders and arrangement           intercooled       Compression ratio                          17.5:1
+                                                        Air filter                                    Dry
+                                                18-V
+
+FUEL CONSUMPTION                          /           EXHAUST SYSTEM                    650 °C
+  100% load ESP               227.5 L/h                 Maximum exhaust               4000 L/s
+  100% load PRP               177.8 L/h                 temperature
+  75% load PRP                122.2 L/h                 Exhaust gas flow                 5 kPa
+  50% load PRP                                          Maximum allowed back
+                             1340.0 L/s                 pressure                        7.5 kW
+AIR SYSTEM                      12.9 L/s                                               120 Ah
+  Intake air flow                                     STARTING SYSTEM
+  Cooling air flow                                      Starting power                         2
+                                                        Recommended battery            24 VDC
+                                                        Number of batteries
+                                                        Auxiliary voltage                122 L
+                                                                                           73 L
+                                                      OIL AND COOLING CAPACITIES
+                                                        Engine oil capacity
+                                                        Total coolant capacity
+
+www.voltgent.com                                                                      VM1375-5 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VM1375-5 · 04
+CONTROL MODULE
+
+Deep Sea DSE6120
+
+                                                                                 SINGLE GEN-SET CONTROL
+
+                            AMF CONTROL
+
+                                                                 Automatic mains failure controller for one gen-set, with
+                                                                 three-phase mains and generator monitoring, flexible
+                                                                 I/O and electronic or non-electronic engine versions.
+
+CORE FUNCTIONS                                  05 Event log for 10 events plus engine-hours
+                                                       counter
+01 Automatic transfer between mains and
+       generator power
+
+02 3-phase mains and generator voltage          06 6 digital inputs and 3 analog sender inputs
+       monitoring
+
+03 Generator current monitoring and protection  07 Six outputs; configuration depends on the
+                                                       engine version
+
+04 CAN-engine or magnetic-pick-up/alternator-   08 PC/front-panel configuration; optional IP65
+       sensing versions                                front gasket
+
+www.voltgent.com                                VM1375-5 · 05
+CONNECTIVITY
+
+DSE6120 · Interfaces, sensing and I/O
+
+USB  CAN / MPU 6 INPUTS                                                                  6 OUTPUTS
+
+COMMUNICATION AND MONITORING FEATURES               05 Six digital inputs and three analog senders
+                                                           support field signals
+01 USB connects to DSE Configuration Suite for
+       controller setup
+
+02 Choose CAN-engine or                             06 Four outputs are configurable on
+       magnetic-pick-up/alternator-sensing version         MPU/alternator version; six on CAN
+
+03 DSE6120 includes dedicated 3-phase mains         07 Remote-start input, test mode and
+       sensing                                             configurable timers are included
+
+04 3-phase generator voltage and current
+       monitoring is built in
+
+     ORDERING OPTIONS                                                                    VM1375-5 · 06
+
+   CAN ENGINE VERSION · MPU / ALTERNATOR VERSION
+
+     Engine sensing and output configuration depend on the selected controller variant.
+
+www.voltgent.com
+

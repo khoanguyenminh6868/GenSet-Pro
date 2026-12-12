@@ -1,0 +1,171 @@
+                    VM988-6
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    988                   900                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+MTU 12V2000G85                                                         3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          5440 kg         /
+Abierta                            4300 × 2050 × 2200 mm
+
+Container                          6058 × 2438 × 2591 mm               9440 kg                             /
+
+           Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                           VM988-6 · 01
+CARACTERÍSTICAS GENERALES
+
+VM988-6 · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                      988    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)              790    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)               900    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                  720    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                    0.8
+  Factor de potencia (cos φ)    12V2000G85         POTENCIA PRINCIPAL (PRP)
+  Motor diésel
+  Frecuencia (Hz)                             60   Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                  1800    variable, conforme a ISO 8528-1.
+  Fases
+  Tensión estándar (V)                          3      CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)           440/254          Potencia nominal con aire de admisión a 25 °C,
+                                   220/127 or          presión de 100 kPa (100 m s. n. m.) y humedad
+                                      480/277          relativa del 30%.
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (988 kVA)  Corriente PRP (900 kVA)
+
+220/127 V                                2592,8 A                 2361,9 A
+440/254 V                                1296,4 A                 1180,9 A
+480/277 V                                1188,4 A                 1082,5 A
+
+www.voltgent.com                                          VM988-6 · 02
+DATOS DEL MOTOR
+
+MTU 12V2000G85
+
+DATOS GENERALES DEL MOTOR                             DATOS GENERALES DEL MOTOR
+
+Marca del motor               MTU                     Diámetro × carrera           130 × 150 mm
+
+Modelo del motor              12V2000G85              Cilindrada                                    23,9 L
+Tipo de motor                   Diésel de 4
+Tipo de regulador                   tiempos           Sistema de refrigeración        Refrigerado por
+                                         ECU          Consumo de aceite a plena                       agua
+                                                      carga
+Tipo de inyección                           Directa   Relación de compresión       0%–1% del consumo
+Tipo de aspiración            Turboalimentado,                                            de combustible
+Cilindros y disposición
+                                    interenfriado                                                      16:1
+                                                12-V
+                                                      Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE        194,7 L/h               SISTEMA DE ESCAPE              580 °C
+  100% de carga ESP             177 L/h                 Temperatura máxima de      2900 L/s
+  100% de carga PRP                                     escape                      8.5 kPa
+  75% de carga PRP            133,4 L/h                 Caudal de gases de escape
+  50% de carga PRP             90,2 L/h                 Contrapresión máxima           9 kW
+                                                        admisible                   120 Ah
+SISTEMA DE ADMISIÓN            1050 L/s
+  Caudal de aire de admisión   13,9 L/s               SISTEMA DE ARRANQUE                   2
+  Caudal de aire de                                                                 24 VDC
+  refrigeración                                         Potencia de arranque
+
+                                                        Batería recomendada
+
+                                                        Número de baterías
+
+                                                        Tensión auxiliar
+
+                                                      CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                        Capacidad de aceite del motor 77 L
+                                                        Capacidad total de refrigerante 90 L
+
+www.voltgent.com                                                                   VM988-6 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VM988-6 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VM988-6 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VM988-6 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

@@ -1,0 +1,179 @@
+                        VFP40-5
+
+                        GRUPO GERADOR A DIESEL / SILENCIADO
+
+             kVA                38                    50                      400/230
+
+POTÊNCIA DE EMERGÊNCIA               kVA                  Hz                              V
+
+                              POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+FPT R24MSNS01.40A01                                              Trifásico · FP 0,8 · 1.500 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                  Dimensões (C × L × A)              Peso a seco   Tanque de
+                                                                   1020 kg    combustível
+Grupo silenciado              2150 × 950 × 1250 mm
+                                                                                   80 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VFP40-5 · 01
+CARACTERÍSTICAS GERAIS
+
+VFP40-5 · 50 Hz · Trifásico
+
+DESEMPENHO NOMINAL                              33   DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)
+  Potência de emergência (kW)                   38   POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)
+  Potência prime (kW)                           30   Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)                          durante uma interrupção da rede elétrica. A potência
+  Motor diesel                                 0,8   indicada segue a ISO 8528-1.
+  Frequência (Hz)               R24MSNS01.4
+  Rotação nominal (rpm)                              POTÊNCIA PRIME (PRP)
+  Número de fases                           0A01
+  Tensão padrão (V)                             50   Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)                            horas anuais em aplicações com carga variável,
+                                             1500    conforme a ISO 8528-1.
+
+                                                  3      CONDIÇÕES DE REFERÊNCIA
+                                                         A potência nominal é declarada para ar de
+                                         400/230         admissão a 25 °C, pressão barométrica de 100 kPa
+                                       380/220 ·         (100 m acima do nível do mar) e umidade relativa
+                                                         de 30%.
+                                         415/240
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP ( kVA)  Corrente PRP (38 kVA)
+
+380/220 V                                  /                  57,7 A
+400/230 V                                  /                  54,8 A
+415/240 V                                  /                  52,9 A
+
+www.voltgent.com                                     VFP40-5 · 02
+DADOS DO MOTOR
+
+FPT R24MSNS01.40A01
+
+DADOS GERAIS DO MOTOR                         FPT    DADOS GERAIS DO MOTOR                  87 × 103 mm
+  Marca do motor           R24MSNS01.40A0
+  Modelo do motor                                      Diâmetro × curso                                2,4 L
+  Tipo de motor                                   1
+  Tipo de regulador         Diesel, 4 tempos           Cilindrada                    Arrefecido a água
+  Tipo de injeção
+  Tipo de aspiração                   Mecânico         Sistema de arrefecimento      ＜ 0,1% do consumo
+  Cilindros e disposição                               Consumo de óleo a plena              de combustível
+                                            Direta     carga
+                                                       Taxa de compressão                            17.8:1
+                            Turboalimentado
+                                                       Filtro de ar                                    Seco
+                                                4-L
+
+CONSUMO DE COMBUSTÍVEL     11,2 L/h                  SISTEMA DE ESCAPE                    630 °C
+  100% de carga ESP        10,1 L/h                    Temperatura máxima dos        0.099 kg/s
+  100% de carga PRP                                    gases de escape
+  75% de carga PRP          7,6 L/h                    Vazão dos gases de escape         10 kPa
+  50% de carga PRP          5,3 L/h                    Contrapressão máxima
+                                                       permitida                         2,3 kW
+SISTEMA DE ADMISSÃO        78,9 L/s                                                       60 Ah
+  Vazão de ar de admissão            /               SISTEMA DE PARTIDA
+  Vazão de ar de                                                                                 1
+  arrefecimento                                        Potência do motor de partida     12 VDC
+
+                                                       Bateria recomendada
+
+                                                       Número de baterias
+
+                                                       Tensão auxiliar
+
+                                                     CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                     Capacidade de óleo do           10,5 L
+                                                     motor                            7,6 L
+                                                     Capacidade total do líquido
+                                                     de arrefecimento
+
+www.voltgent.com                                                                     VFP40-5 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VFP40-5 · 04
+MÓDULO DE CONTROLE
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALHA AUTOMÁTICA DA REDE
+
+                            CONTROLE AMF
+
+                                                                 Oferece controle automático de falha da rede,
+                                                                 partida/parada manual ou remota, medições do
+                                                                 gerador e da rede, proteções, registro de eventos e
+                                                                 temporizadores.
+
+FUNÇÕES PRINCIPAIS                                   05 Histórico detalhado de até 100 eventos para
+                                                            análise de falhas
+01 Falha automática da rede e partida/parada
+       manual ou remota
+
+02 Configuração, comissionamento e                   06 USB-C para configuração/firmware; CAN
+       monitoramento pelo InteliConfig                      compatível com comunicação J1939
+
+03 Medição trifásica de tensão do gerador e da       07 Ajustes do usuário, proteções e função
+       rede, além da corrente do gerador                    dedicada de parada de emergência
+
+04 6 saídas binárias, 4 + 1 entradas binárias e 3    08 Um slot para módulo opcional Ethernet, 4G-
+       entradas analógicas para integração flexível         GPS ou RS232/RS485 de duas portas
+       de E/S
+
+www.voltgent.com                                     VFP40-5 · 05
+CONECTIVIDADE
+
+InteliNano AMF 5 · Opções de comunicação
+
+USB-C             CAN / J1939 INTERNET MODBUS RTU
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB-C permite configurar o controlador e   05 Acesso à internet pelo módulo opcional
+       atualizar o firmware, inclusive com           Ethernet ou 4G-GPS
+       alimentação via USB-C
+
+02 A interface CAN permite comunicação J1939  06 Modbus RTU pelo módulo opcional
+       com ECUs de motores compatíveis               RS232/RS485 de duas portas
+
+03 Um slot plug-in: Ethernet, 4G-GPS ou       07 4G-GPS permite geofencing; o
+       RS232/RS485 de duas portas (HW 2.0+)          gerenciamento de usuários reforça o controle
+                                                     de acesso
+
+04 Monitoramento remoto via AirGate 2.0,
+       WebSupervisor e InteliScada
+
+MÓDULOS PLUG-IN
+
+CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+Somente um módulo pode ser instalado. O suporte plug-in requer controlador HW 2.0 ou superior.
+
+www.voltgent.com                                                                                VFP40-5 · 06
+

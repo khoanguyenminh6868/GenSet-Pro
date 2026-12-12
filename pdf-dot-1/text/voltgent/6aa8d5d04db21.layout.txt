@@ -1,0 +1,174 @@
+                          VFP75-6
+
+                             DIESEL GENERATOR SET / SILENT
+
+  75                       68                      60                    440/254
+
+       kVA                     kVA                     Hz                            V
+
+STANDBY POWER             PRIME POWER             FREQUENCY                        VOLTAGE
+
+FPT NEF45SM1A.S550                                           3 phase · 0.8 PF · 1800 rpm
+
+CONFIGURATION COMPARISON  Dimensions (L × W × H)             Dry weight                                   Fuel tank
+ Configuration            2500 × 1100 × 1620 mm               1330 kg                                       120 L
+
+ Silent set
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VFP75-6 · 01
+GENERAL CHARACTERISTICS
+
+VFP75-6 · 60 Hz · 3 Phase
+
+RATED PERFORMANCE                          75  POWER DEFINITIONS
+  Standby Power (kVA)
+  Standby Power (kW)                       60  STANDBY POWER (ESP)
+  Prime Power (kVA)
+  Prime Power (kW)                         68  Available for supplying emergency power during a
+  Power Factor (Cos Phi)                       utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine                            54  1.
+  Frequency (Hz)
+  Rated Speed (rpm)                       0.8  PRIME POWER (PRP)
+  Phase                   NEF45SM1A.S
+  Standard Voltage (V)                         Available for an unlimited number of annual operating
+  Available Voltages (V)                 550   hours in variable-load applications, in accordance
+                                           60  with ISO 8528-1.
+
+                                       1800        TERMS OF USE
+                                                   Nominal power is stated at 25 °C inlet-air
+                                            3      temperature, 100 kPa barometric pressure (100 m
+                                                   A.S.L.) and 30% relative humidity.
+                                   440/254
+                               220/127 or
+
+                                   480/277
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage                    Standby current (75 kVA)  Prime current (68 kVA)
+
+220/127 V                                 196.8 A                  178.5 A
+440/254 V                                  98.4 A                   89.2 A
+480/277 V                                  90.2 A                   81.8 A
+
+www.voltgent.com                                           VFP75-6 · 02
+ENGINE DATA
+
+FPT NEF45SM1A.S550
+
+GENERAL ENGINE DATA                             FPT    GENERAL ENGINE DATA               104 × 132 mm
+  Engine brand               NEF45SM1A.S550                                                           4.5 L
+  Engine model                                           Bore × stroke
+  Engine type                    4-stroke diesel         Displacement                     Water-cooled
+  Governor type                         Electronic       Cooling system                0.5%-1% of fuel
+  Injection type                              Direct     Lube oil consumption at full
+  Aspiration type                                        load                             consumption
+  Cylinders and arrangement       Turbocharged           Compression ratio                        17.5 : 1
+                                                  4-L    Air filter                                    Dry
+
+FUEL CONSUMPTION                  16.9 L/h             EXHAUST SYSTEM                         385 °C
+  100% load ESP                   15.5 L/h               Maximum exhaust               5.77 m³/min
+  100% load PRP                   11.7 L/h               temperature
+  75% load PRP                                           Exhaust gas flow                      5 kPa
+  50% load PRP                      8.2 L/h              Maximum allowed back
+                                                         pressure                               3 kW
+AIR SYSTEM                   5.77 m³/min                                                       60 Ah
+  Intake air flow                           /          STARTING SYSTEM
+  Cooling air flow                                                                                   1
+                                                         Starting power                     12 VDC
+
+                                                         Recommended battery
+
+                                                         Number of batteries
+
+                                                         Auxiliary voltage
+
+                                                       OIL AND COOLING CAPACITIES
+
+                                                       Engine oil capacity                            12.8 L
+                                                       Total coolant capacity
+                                                                                       8.5 (engine only)
+                                                                                                            L
+
+www.voltgent.com                                                                       VFP75-6 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VFP75-6 · 04
+CONTROL MODULE
+
+ComAp InteliNano AMF 5
+
+                                                                                 AUTOMATIC MAINS FAILURE
+
+                            AMF CONTROL
+
+                                                                 Provides automatic mains failure control plus manual
+                                                                 or remote start/stop, with generator and mains
+                                                                 measurement, protection, event logging and timer
+                                                                 functions.
+
+CORE FUNCTIONS                                     05 Detailed event history with up to 100 records
+                                                          for fault analysis
+01 Automatic Mains Failure plus manual or
+       remote start/stop
+
+02 Configuration, commissioning and monitoring     06 USB-C for configuration/firmware update;
+       through InteliConfig                               CAN supports J1939 communication
+
+03 3-phase generator and mains voltage             07 User setpoints, protections and dedicated
+       measurement, plus 3-phase generator                emergency-stop functionality
+       current measurement
+                                                   08 One slot for optional Ethernet, 4G-GPS or
+04 6 binary outputs, 4 + 1 binary inputs and 3            dual-port RS232/RS485 module
+       analog inputs for flexible I/O integration
+
+www.voltgent.com                                   VFP75-6 · 05
+CONNECTIVITY
+
+InteliNano AMF 5 · Communication options
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+COMMUNICATION AND MONITORING FEATURES               05 Internet access is available through the
+                                                           optional Ethernet or 4G-GPS module
+01 USB-C supports controller configuration and
+       firmware updates, including power-over-USB-
+       C
+
+02 CAN interface supports J1939                     06 Modbus RTU is available through the optional
+       communication with compatible engine ECUs           dual-port RS232/RS485 module
+
+03 One plug-in slot: choose Ethernet, 4G-GPS        07 4G-GPS supports geo-fencing; User Access
+       or dual-port RS232/RS485 (HW 2.0+)                  Management improves access control
+
+04 Remote monitoring support via AirGate 2.0,
+       WebSupervisor and InteliScada
+
+     PLUG-IN MODULES                                                                          VFP75-6 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Only one module can be installed. Plug-in support requires controller HW 2.0 or higher.
+
+www.voltgent.com
+

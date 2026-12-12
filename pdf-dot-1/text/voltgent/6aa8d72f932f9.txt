@@ -1,0 +1,154 @@
+VSC27.5-5
+GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+| 27.5 | 25 | 50 | 400/230
+| kVA | kVA
+| Hz | V
+| POTENCIA DE EMERGENCIA | POTENCIA PRINCIPAL
+| FRECUENCIA | TENSIÓN
+| SDEC 4Z3.0-G11 | 3
+| fases | · | cos φ 0,8 · 1500
+rpm
+| COMPARACIÓN DE | CONFIGURACIONES
+| Configuración | Dimensiones
+| (L × An | × Al)
+| Peso en seco | Depósito
+| Abierta | 1800 × 765 | × 1150
+| mm | 620 kg | 65 L
+| Insonorizada | 2000 × 900 × 1210 mm | 810 kg | 65 L
+| Los datos de rendimiento, motor, alternador y controlador | son comunes
+a ambas configuraciones.
+| www.voltgent.com | VSC27.5-5 | · 01
+CARACTERÍSTICAS GENERALES
+VSC27.5-5 · 50 Hz · 3 fases
+| PRESTACIONES NOMINALES | DEFINICIONES DE POTENCIA
+| Potencia de emergencia (kVA) | 27.5
+POTENCIA DE EMERGENCIA (ESP)
+| Potencia de emergencia (kW) | 22
+| Para suministro de emergencia durante un fallo | de
+| Potencia principal (kVA) | 25 | red. Potencia declarada según ISO 8528-1.
+| Potencia principal (kW) | 20
+| Factor de potencia (cos φ) | 0.8
+POTENCIA PRINCIPAL (PRP)
+| Motor diésel | 4Z3.0-G11
+Horas anuales ilimitadas en aplicaciones de carga
+| Frecuencia (Hz) | 50 | variable, conforme a ISO 8528-1.
+| Velocidad nominal (rpm) | 1500
+| Fases | 3
+| Tensión estándar (V) | 400/230
+CONDICIONES DE REFERENCIA
+| Tensiones disponibles (V) | 380/220 · | Potencia nominal con aire de admisión a 25 °C,
+| 415/240 | presión de 100 kPa (100 m s. n. m.) y humedad
+relativa del 30%.
+| CORRIENTE NOMINAL | SEGÚN
+TENSIÓN
+| Tensión nominal | Standby | current (27.5
+| kVA) | Corriente PRP (25
+kVA)
+| 380/220 V | 41,8 A | 38,0 A
+| 400/230 V | 39,7 A | 36,1 A
+| 415/240 V | 38,3 A | 34,8 A
+| www.voltgent.com | VSC27.5-5 · | 02
+DATOS DEL MOTOR
+SDEC 4Z3.0-G11
+| DATOS GENERALES DEL | MOTOR
+DATOS GENERALES DEL MOTOR
+| Marca del motor | SDEC
+| Diámetro × carrera | 95 × 105 mm
+| Modelo del motor | 4Z3.0-G11
+| Cilindrada | 3 L
+| Tipo de motor | Diésel de 4
+| Sistema de refrigeración | Refrigerado por
+| tiempos | agua
+| Tipo de regulador | Mecánico
+| Consumo de aceite a plena | 0%–1% del consumo
+| carga | de combustible
+| Tipo de inyección | Directa
+| Relación de compresión | 18.5:1
+| Tipo de aspiración | Aspiración natural
+| Filtro de aire | Seco
+| Cilindros y disposición | 4 en línea
+| CONSUMO DE COMBUSTIBLE | SISTEMA DE ESCAPE
+| 100% de carga ESP | 8,2
+| L/h | Temperatura máxima de | 550 °C
+escape
+| 100% de carga PRP | 7,4
+| L/h | Caudal de gases de escape | 121,7 L/s
+| 75% de carga PRP | 5,5
+| L/h | Contrapresión máxima | 10 kPa
+admisible
+| 50% de carga PRP | 3,9
+L/h
+SISTEMA DE ARRANQUE
+| SISTEMA DE ADMISIÓN | Potencia de arranque | 3,8 kW
+| Caudal de aire de admisión | 43,3
+| L/s | Batería recomendada | 60 Ah
+| Caudal de aire de | /
+| Número de baterías | 1
+refrigeración
+| Tensión auxiliar | 12 VDC
+| CAPACIDADES DE ACEITE | Y
+REFRIGERANTE
+| Capacidad de aceite del | 7
+L
+motor
+| Capacidad total de | 5.8(engine only)
+L
+refrigerante
+| www.voltgent.com | VSC27.5-5 · 03
+DATOS DEL ALTERNADOR
+Trifásico · Sin escobillas · AVR electrónico
+DATOS GENERALES DEL ALTERNADOR
+| Número de fases | 3
+| Factor de potencia (cos φ) | 0.8
+| Polos | 4
+| Conexión de bobinados (estándar) | Estrella en serie
+| Aislamiento | Clase H
+| Protección (según IEC 34-5) | IP23
+| Sistema de excitación | Autoexcitado, sin escobillas
+| Regulador de tensión | AVR (electrónico)
+| Número de rodamientos | Un solo rodamiento
+| Sistema de acoplamiento | Disco flexible
+| Tipo de impregnación | Estándar (impregnación al vacío)
+| www.voltgent.com | VSC27.5-5 · 04
+CONTROLADOR
+ComAp InteliNano AMF 5
+FALLO AUTOMÁTICO DE RED
+CONTROL AMF
+Control automático ante fallo de red y arranque/parada
+manual o remotos, con medición de red y generador,
+protecciones, registro de eventos y temporizadores.
+FUNCIONES PRINCIPALES
+| 01 | Control AMF y arranque/parada
+| manual | o | 05 | Historial detallado de hasta 100 eventos para
+| remoto | análisis de fallos
+| 02 | Configuración, puesta en marcha y | 06
+USB-C para configuración y firmware; CAN
+| supervisión mediante InteliConfig | compatible con J1939
+| 03 | Medición trifásica de tensión de red y | 07
+Consignas y protecciones configurables;
+| generador, más corriente del generador | parada de emergencia dedicada
+| 04 | 6 salidas binarias, 4 + 1 entradas binarias
+| y | 3 | 08 | Una ranura para Ethernet, 4G-GPS o
+| analógicas para integración flexible | RS232/RS485 de dos puertos
+| www.voltgent.com | VSC27.5-5 · 05
+CONECTIVIDAD
+InteliNano AMF 5 · Opciones de comunicación
+| USB-C | CAN / J1939
+| INTERNET | MODBUS RTU
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN
+| 01 | USB-C para configurar el controlador y | 05
+Acceso a Internet mediante módulo opcional
+| actualizar firmware, con alimentación por | Ethernet o 4G-GPS
+USB-C
+| 02 | CAN compatible con J1939 para | 06
+Modbus RTU mediante módulo opcional
+| comunicación con ECU de motor | RS232/RS485 de dos puertos
+compatibles
+| 03 | Una ranura: Ethernet, 4G-GPS o | 07 | 4G-GPS admite geocercas; User Access
+| RS232/RS485 de dos puertos (HW 2.0+) | Management mejora el control de acceso
+| 04 | Supervisión remota mediante AirGate 2.0,
+WebSupervisor e InteliScada
+MÓDULOS OPCIONALES
+CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+| www.voltgent.com | VSC27.5-5 · 06

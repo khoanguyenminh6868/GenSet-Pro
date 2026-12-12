@@ -1,0 +1,156 @@
+                                                              VYM40-5-S5
+
+                                                      Industrial Range | Powered by Yanmar
+
+◼ Emission: Stage V                                   ◼ General Characteristics
+
+                                                                  Item                     Data
+
+                                                       Standby Power (kVA)                   40
+                                                       Standby Power (kW)                    32
+                                                        Prime Power (kVA)                    36
+                                                                                             29
+                                                         Prime Power (kW)                    0.8
+                                                      Power Factor (Cos Phi)         4TNV98C-IYE
+                                                                                             50
+                                                            Diesel Engine                  1500
+                                                           Frequency (Hz)                     3
+                                                        Rated Speed (rpm)                400/230
+                                                                                   380/220 · 415/240
+                                                                 Phase
+                                                       Standard Voltage (V)
+                                                      Available Voltages (V)
+
+                                                                                             ⚫ Power Definition
+                                                                                             Standby Power(ESP): The standby power rating is
+                                                                                             applicable for supply emergency power in variable load
+                                                                                             applications in accordance with ISO8528-1, overload is
+                                                                                             not allowed.
+                                                                                             Prime Power(PRP): The prime power is available for an
+                                                                                             unlimited number of annual operating hours in variable
+                                                                                             load applications, in accordance with ISO8528-1.
+
+⚫ Terms of use
+According to the standard, the nominal power assigned by the genset is given for 25 ℃ air inlet temperature, of a barometric
+pressure of 100 kPA (100m A.S.L) and 30%.
+
+  ◼ Dimensions & Weights & Fuel Tank
+
+Note: General configuration not to be used for installation. See general dimension drawings for detail.
+
+Model Constructure Dim“A”mm Dim“B”mm                  Dim“C”mm Dry Weight kg Fuel Tank
+                                                                                                       Capacity L
+
+VYM40-5-S5 Open set                        1850  850  1500                    750  100
+
+VYM40-5-S5 Silent set                      2350  950  1260                    900  100
+
+Voltgent reserves the right to modify any                   Voltgent Technology (Fuzhou) Co., Ltd
+Characteristic without notice.
+                                                                   E: info@voltgent.com | www.voltgent.com
+    ◼ Engine Data                                              VYM40-5-S5
+
+        General Engine Data                            Industrial Range | Powered by Yanmar
+                                  Engine brand
+                                 Engine model                                 Yanmar
+                                   Engine type                            4TNV98C-IYE
+                                 Governor type                           4-stroke diesel
+                                  Injection type
+                                Aspiration type                                  ECU
+                                                                                Direct
+                Number of cylinders and arrangement                           Natural
+                        Bore and stroke (mm*mm)
+                               Displacement (L)                                   4-L
+                                Cooling system                                 98*110
+
+                  Lube oil consumption with full load                             3.3
+                              Compression Ratio                           Water-cooled
+                                     Air Filter
+                                                                              ≤0.25%
+        Fuel Consumption                                                        18.3:1
+              Fuel Consumption @100% load ESP (L/H)
+              Fuel Consumption @100% load PRP (L/H)                              Dry
+               Fuel Consumption @75% load PRP (L/H)
+               Fuel Consumption @50% load PRP (L/H)                               9.6
+                                                                                  8.4
+        Air System                                                                5.9
+                             Intake air flow (L/S)                                4.2
+                            Cooling air flow (L/S)
+                                                                                   /
+        Exhaust System                                                            0.8
+                Maximum exhaust temperature （°C）
+                         Exhaust gas flow （L/S）                                  650
+                Maximum allowed back pressure (kPa)                                /
+
+        Starting System                                                           7.2
+                             Starting power(kW)
+                                                                                  2.3
+                        Recommended battery (Ah)                                  60
+                             Number of Batteries                                   1
+                                                                                  12
+                           Auxiliary voltage (Vdc)
+        Oil System                                                               10.5
+
+                            Engine oil capacity (L)                     4.5(engine only)
+        Cooling System
+                                                                        Voltgent Technology (Fuzhou) Co., Ltd
+                         Total coolant capacity (L)
+                                                                                 E: info@voltgent.com | www.voltgent.com
+Voltgent reserves the right to modify any
+Characteristic without notice.
+                                                           VYM40-5-S5
+
+                                                   Industrial Range | Powered by Yanmar
+
+◼ Alternator Data                                                                        3
+
+   Alternator Data                                                                      0.8
+                           Number of phase
+                                                                                         4
+                       Power factor (Cos Phi)
+                                   Poles                                           Star-serie
+
+                Winding Connections (standard)                                       H class
+                                Insulation
+                                                                                       IP23
+                  Enclosure(according IEC-34-5)
+                           Excitation system                              Self-excited, brushless
+                           Voltage regulator
+                            No. of bearings                                   AVR (Electronic)
+                           Coupling system
+                              Coating type                                     Single bearing
+
+◼ Control Module-AMF 25                                                          Flexible disc
+
+➢ Flexible and efficient setup and                                Standard (Vacuum impregnation)
+    monitoring using InteliConfig, ComAp’s PC
+    configuration and monitoring tool              ➢ Slots for plug-in modules for 4G, Ethernet,
+                                                       RS232/485 connections and additional binary
+➢ Built-in PLC logic and PLC editor with easy-to-      inputs and output
+    use drag and drop editing blocks
+                                                   ➢ CAN module extensions
+➢ Remote control and monitoring of your gen-set    ➢ More precise measuring with a True Root Mean
+    operations from anywhere, anytime
+    with WebSupervisor, our cloud-based fleet          Square measurement feature
+    management tool                                ➢ Zero power mode to avoid battery drainage for
+
+➢ AirGate for easy connection to your equipment        prime power applications
+    remotely, without worrying about your asset’s  ➢ Multi-purpose maintenance timers and exercise
+    IP address
+                                                       timers with a back-up RTC battery
+➢ Event-based history with 350 records for fast    ➢ Compatibility with remote displays
+    and easy troubleshooting                       ➢ Modbus register mapping
+                                                   ➢ Dual mutual stand-by and prime
+➢ Stand-by and prime power application control
+    from one unit                                      power application support
+                                                   ➢ Multilingual support
+                                                   ➢ Optional geofencing feature helping with efficient
+
+                                                       unit tracking and theft prevention
+
+                                                       Application overview
+
+Voltgent reserves the right to modify any          Voltgent Technology (Fuzhou) Co., Ltd
+Characteristic without notice.
+                                                          E: info@voltgent.com | www.voltgent.com
+

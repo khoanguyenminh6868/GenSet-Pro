@@ -1,0 +1,175 @@
+                     VP27-6
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    27                     24                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Perkins 404D-22G                                                       3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                           520 kg       85 L
+Abierta                            1500 × 750 × 1190 mm
+
+Insonorizada                       2000 × 900 × 1250 mm                890 kg                            75 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VP27-6 · 01
+CARACTERÍSTICAS GENERALES
+
+VP27-6 · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                     27   DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)          21.6    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                   Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                 24   red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)               19.2
+  Factor de potencia (cos φ)                    POTENCIA PRINCIPAL (PRP)
+  Motor diésel                            0.8
+  Frecuencia (Hz)               404D-22G        Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                       variable, conforme a ISO 8528-1.
+  Fases                                    60
+  Tensión estándar (V)                  1800        CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                         Potencia nominal con aire de admisión a 25 °C,
+                                             3      presión de 100 kPa (100 m s. n. m.) y humedad
+                                   440/254          relativa del 30%.
+                                220/127 or
+                                   480/277
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (27 kVA)  Corriente PRP (24 kVA)
+
+220/127 V                                 70,9 A                  63,0 A
+440/254 V                                 35,4 A                  31,5 A
+480/277 V                                 32,5 A                  28,9 A
+
+www.voltgent.com                                         VP27-6 · 02
+DATOS DEL MOTOR
+
+Perkins 404D-22G
+
+DATOS GENERALES DEL MOTOR                   DATOS GENERALES DEL MOTOR
+  Marca del motor
+  Modelo del motor                Perkins   Diámetro × carrera           84 × 100 mm
+  Tipo de motor
+  Tipo de regulador            404D-22G     Cilindrada                                      2,2 L
+  Tipo de inyección           Diésel de 4
+  Tipo de aspiración                        Sistema de refrigeración        Refrigerado por
+  Cilindros y disposición         tiempos   Consumo de aceite a plena                       agua
+                                Mecánico    carga
+                                            Relación de compresión       0%–1% del consumo
+                                   Directa                                      de combustible
+                                Naturally
+                               Aspriated                                                  23.3:1
+                                4 en línea
+                                            Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE        6,9 L/h       SISTEMA DE ESCAPE              510 °C
+  100% de carga ESP           6,2 L/h         Temperatura máxima de       73,8 L/s
+  100% de carga PRP           4,8 L/h         escape                     10.2 kPa
+  75% de carga PRP            3,5 L/h         Caudal de gases de escape
+  50% de carga PRP                            Contrapresión máxima           2 kW
+                               29 L/s         admisible                     60 Ah
+SISTEMA DE ADMISIÓN                   /
+  Caudal de aire de admisión                SISTEMA DE ARRANQUE                    1
+  Caudal de aire de                                                       12 VDC
+  refrigeración                               Potencia de arranque
+
+                                              Batería recomendada
+
+                                              Número de baterías
+
+                                              Tensión auxiliar
+
+                                            CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                            Capacidad de aceite del      10,6 L
+                                            motor                            7 L
+                                            Capacidad total de
+                                            refrigerante
+
+www.voltgent.com                                                         VP27-6 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VP27-6 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VP27-6 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                                   VP27-6 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

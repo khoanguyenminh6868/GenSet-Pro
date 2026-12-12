@@ -1,0 +1,167 @@
+VFP66-6
+GRUPO GERADOR A DIESEL / SILENCIADO
+| 60 | 60 | 440/254
+| kVA | kVA
+| Hz | V
+| POTÊNCIA DE EMERGÊNCIA | POTÊNCIA PRIME
+| FREQUÊNCIA | TENSÃO
+| FPT R38MSNS01.70A01 | Trifásico | · FP 0,8 · 1.800
+rpm
+COMPARAÇÃO DAS CONFIGURAÇÕES
+| Configuração | Dimensões (C × L × A)
+| Peso a seco | Tanque de
+combustível
+| Grupo silenciado | 2600 × 1050 × 1500 mm | 1183 kg | 120 L
+| Os | dados
+| de | desempenho,
+| motor, | alternador
+| e | controlador
+| são | comuns
+| às | duas
+configurações.
+| www.voltgent.com | VFP66-6 · 01
+CARACTERÍSTICAS GERAIS
+VFP66-6 · 60 Hz · Trifásico
+| DESEMPENHO NOMINAL | DEFINIÇÕES DE POTÊNCIA
+Potência de emergência (kVA)
+POTÊNCIA DE EMERGÊNCIA (ESP)
+| Potência de emergência (kW) | 53
+Disponível para fornecer energia de emergência
+| Potência prime (kVA) | 60
+durante uma interrupção da rede elétrica. A potência
+indicada segue a ISO 8528-1.
+| Potência prime (kW) | 48
+| Fator de potência (cos φ) | 0,8
+POTÊNCIA PRIME (PRP)
+| Motor diesel | R38MSNS01.7
+| Disponível para operação por um número ilimitado | de
+0A01
+horas anuais em aplicações com carga variável,
+| Frequência (Hz) | 60 | conforme a ISO 8528-1.
+| Rotação nominal (rpm) | 1800
+| Número de fases | 3
+| Tensão padrão (V) | 440/254
+CONDIÇÕES DE REFERÊNCIA
+| Tensões disponíveis (V) | 220/127 or
+A potência nominal é declarada para ar de
+| 480/277 | admissão a 25 °C, pressão barométrica de 100 kPa
+(100 m acima do nível do mar) e umidade relativa
+de 30%.
+| CORRENTE NOMINAL | DE
+| SAÍDA | POR
+TENSÃO
+| Tensão nominal | Corrente
+| ESP | (
+| kVA) | Corrente PRP (60
+kVA)
+| 220/127 V | / | 157,5 A
+| 440/254 V | / | 78,7 A
+| 480/277 V | / | 72,2 A
+| www.voltgent.com | VFP66-6 · 02
+DADOS DO MOTOR
+FPT R38MSNS01.70A01
+| DADOS GERAIS DO MOTOR | DADOS GERAIS DO MOTOR
+| Marca do motor | FPT
+| Diâmetro × curso | 102 × 115 mm
+| Modelo do motor | R38MSNS01.70A0
+| Cilindrada | 3,76 L
+1
+| Tipo de motor | Diesel, 4 tempos
+| Sistema de arrefecimento | Arrefecido a água
+| Tipo de regulador | Mecânico
+| Consumo de óleo a plena | ＜ 0,1% do consumo
+| carga | de combustível
+| Tipo de injeção | Direta
+| Taxa de compressão | 17.5:1
+| Tipo de aspiração | Turboalimentado
+| Filtro de ar | Seco
+| Cilindros e disposição | 4-L
+| CONSUMO DE COMBUSTÍVEL | SISTEMA DE ESCAPE
+| 100% de carga ESP | 17,4
+| L/h | Temperatura máxima dos | 600 °C
+gases de escape
+| 100% de carga PRP | 15,6
+| L/h | Vazão dos gases de escape
+TBC
+| 75% de carga PRP | 11,8
+| L/h | Contrapressão máxima | 10 kPa
+permitida
+| 50% de carga PRP | 8,2
+L/h
+SISTEMA DE PARTIDA
+| SISTEMA DE ADMISSÃO | Potência do motor de
+| partida | 3,5 kW
+| Vazão de ar de admissão | TBC
+| Bateria recomendada | 60 Ah
+| Vazão de ar de | /
+| Número de baterias | 1
+arrefecimento
+| Tensão auxiliar | 12 VDC
+CAPACIDADES DE ÓLEO E ARREFECIMENTO
+| Capacidade de óleo do | 8 L
+motor
+| Capacidade total do líquido | TBC
+de arrefecimento
+| www.voltgent.com | VFP66-6 · 03
+DADOS DO ALTERNADOR
+Trifásico · Sem escovas · AVR eletrônico
+DADOS GERAIS DO ALTERNADOR
+| Número de fases | 3
+| Fator de potência (cos φ) | 0,8
+| Polos | 4
+| Ligação dos enrolamentos (padrão) | Estrela em série
+| Classe de isolação | Classe H
+| Grau de proteção (conforme IEC 34-5) | IP23
+| Sistema de excitação | Autoexcitado, sem escovas
+| Regulador de tensão | AVR (eletrônico)
+| Número de mancais | Mancal único
+| Sistema de acoplamento | Disco flexível
+| Tipo de revestimento | Padrão (impregnação a vácuo)
+| www.voltgent.com | VFP66-6 · 04
+| MÓDULO | DE
+CONTROLE
+ComAp InteliNano AMF 5
+FALHA AUTOMÁTICA DA REDE
+CONTROLE AMF
+Oferece controle automático de falha da rede,
+partida/parada manual ou remota, medições do
+| gerador e da rede, proteções, registro de eventos | e
+temporizadores.
+FUNÇÕES PRINCIPAIS
+| 01 | Falha automática da
+| rede | e
+| partida/parada | 05 | Histórico detalhado de até 100 eventos para
+| manual ou remota | análise de falhas
+| 02 | Configuração, comissionamento e | 06
+USB-C para configuração/firmware; CAN
+| monitoramento pelo InteliConfig | compatível com comunicação J1939
+| 03 | Medição trifásica de tensão do gerador e da | 07
+Ajustes do usuário, proteções e função
+| rede, além da corrente do gerador | dedicada de parada de emergência
+| 04 | 6 saídas binárias, 4 + 1 entradas binárias e 3 | 08 | Um slot para módulo opcional Ethernet, 4G-
+| entradas analógicas para integração flexível | GPS ou RS232/RS485 de duas portas
+de E/S
+| www.voltgent.com | VFP66-6 · 05
+CONECTIVIDADE
+InteliNano AMF 5 · Opções de comunicação
+| USB-C | CAN / J1939
+| INTERNET | MODBUS RTU
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+| 01 | USB-C permite configurar o controlador e | 05
+Acesso à internet pelo módulo opcional
+| atualizar o firmware, inclusive com | Ethernet ou 4G-GPS
+alimentação via USB-C
+| 02 | A interface CAN permite comunicação J1939 | 06
+Modbus RTU pelo módulo opcional
+| com ECUs de motores compatíveis | RS232/RS485 de duas portas
+| 03 | Um slot plug-in: Ethernet, 4G-GPS ou | 07 | 4G-GPS permite geofencing; o
+| RS232/RS485 de duas portas (HW 2.0+) | gerenciamento de usuários reforça o controle
+de acesso
+| 04 | Monitoramento remoto via AirGate 2.0,
+WebSupervisor e InteliScada
+MÓDULOS PLUG-IN
+| CM3-ETHERNET | · CM2-4G-GPS | · CM-RS232-485
+| Somente um módulo pode | ser instalado. O suporte
+| plug-in requer controlador | HW | 2.0
+| ou | superior.
+| www.voltgent.com | VFP66-6 · 06

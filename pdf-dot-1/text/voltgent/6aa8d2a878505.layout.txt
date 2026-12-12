@@ -1,0 +1,179 @@
+                     VP250-6
+
+                  GRUPO ELECTRÓGENO DIÉSEL / ABIERTO + INSONORIZADO
+
+                  VERSIÓN ABIERTA                          VERSIÓN INSONORIZADA
+
+    250                   220                               60                       440/254
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+Perkins 1206 A-E70TTAG3                                                3 fases · cos φ 0,8 · 1800 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          2320 kg      450 L
+Abierta                            2975 × 1100 × 1665 mm
+
+Insonorizada                       4000 × 1230 × 2075 mm               3350 kg                           460 L
+
+         Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                                         VP250-6 · 01
+CARACTERÍSTICAS GENERALES
+
+VP250-6 · 60 Hz · 3 fases
+
+PRESTACIONES NOMINALES                   250    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                  POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)            200    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                      red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                220
+  Factor de potencia (cos φ)                    POTENCIA PRINCIPAL (PRP)
+  Motor diésel                           180
+  Frecuencia (Hz)                               Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                 0.8   variable, conforme a ISO 8528-1.
+  Fases                             1206 A-
+  Tensión estándar (V)          E70TTAG3            CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)                         Potencia nominal con aire de admisión a 25 °C,
+                                           60       presión de 100 kPa (100 m s. n. m.) y humedad
+                                                    relativa del 30%.
+                                        1800
+
+                                             3
+
+                                    440/254
+                                220/127 or
+
+                                    480/277
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (250 kVA)  Corriente PRP (220 kVA)
+
+220/127 V                                 656,1 A                  577,4 A
+440/254 V                                 328,0 A                  288,7 A
+480/277 V                                 300,7 A                  264,6 A
+
+www.voltgent.com                                          VP250-6 · 02
+DATOS DEL MOTOR
+
+Perkins 1206 A-E70TTAG3
+
+DATOS GENERALES DEL MOTOR                               DATOS GENERALES DEL MOTOR
+
+Marca del motor               Perkins                   Diámetro × carrera           105 × 135 mm
+
+Modelo del motor              1206 A-E70TTAG3           Cilindrada                                        7 L
+Tipo de motor                          Diésel de 4
+Tipo de regulador                           tiempos     Sistema de refrigeración        Refrigerado por
+                                                 ECU    Consumo de aceite a plena                       agua
+                                                        carga
+Tipo de inyección                          Directa      Relación de compresión       0%–1% del consumo
+Tipo de aspiración                                                                          de combustible
+Cilindros y disposición       Turbocharged and Air
+                                   to Air after cooled                                                15.8:1
+
+                                                6-V     Filtro de aire               Seco
+
+CONSUMO DE COMBUSTIBLE         56,6 L/h                 SISTEMA DE ESCAPE             491 °C
+  100% de carga ESP            51,0 L/h                   Temperatura máxima de      443 L/s
+  100% de carga PRP            38,0 L/h                   escape                      35 kPa
+  75% de carga PRP             25,5 L/h                   Caudal de gases de escape
+  50% de carga PRP                                        Contrapresión máxima          5 kW
+                              193,3 L/s                   admisible                  120 Ah
+SISTEMA DE ADMISIÓN                      /
+  Caudal de aire de admisión                            SISTEMA DE ARRANQUE                  2
+  Caudal de aire de                                                                  12 VDC
+  refrigeración                                           Potencia de arranque
+
+                                                          Batería recomendada
+
+                                                          Número de baterías
+
+                                                          Tensión auxiliar
+
+                                                        CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                          Capacidad de aceite del motor 16 L
+                                                          Capacidad total de refrigerante 25 L
+
+www.voltgent.com                                                                     VP250-6 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VP250-6 · 04
+CONTROLADOR
+
+Deep Sea DSE6120
+
+                                                                                 CONTROL DE UN SOLO GRUPO
+
+                            CONTROL AMF
+
+                                                                 Controlador AMF para un grupo, con supervisión
+                                                                 trifásica de red y grupo, E/S flexibles y versiones para
+                                                                 motores electrónicos y no electrónicos.
+
+FUNCIONES PRINCIPALES                          05 Registro de 10 eventos y contador de horas
+01 Transferencia automática entre red y grupo         del motor
+
+02 Supervisión trifásica de tensión de red y   06 6 entradas digitales y 3 entradas para
+       grupo                                          sensores analógicos
+
+03 Supervisión y protección de corriente del   07 6 salidas; la configuración depende de la
+       grupo                                          versión del motor
+
+04 Versiones para motor CAN o captador         08 Configuración por PC/panel; junta frontal
+       magnético/frecuencia del alternador            IP65 opcional
+
+www.voltgent.com                               VP250-6 · 05
+CONECTIVIDAD
+
+DSE6120 · Interfaces, medición y E/S
+
+USB  CAN / MPU 6 ENTR.                                                           6 SAL.
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN          05 6 entradas digitales y 3 sensores analógicos
+                                                        para señales de campo
+01 USB para configurar el controlador con DSE
+       Configuration Suite
+
+02 Elegir versión CAN o captador                 06 4 salidas configurables en versión
+       magnético/frecuencia del alternador              MPU/alternador; 6 en versión CAN
+
+03 DSE6120 incluye medición trifásica dedicada   07 Incluye arranque remoto, modo de prueba y
+       de red                                           temporizadores configurables
+
+04 Supervisión trifásica integrada de tensión y
+       corriente del grupo
+
+     OPCIONES DE PEDIDO                                                          VP250-6 · 06
+
+   VERSIÓN MOTOR CAN · VERSIÓN MPU / ALTERNADOR
+
+     La detección del motor y las salidas dependen de la variante seleccionada.
+
+www.voltgent.com
+

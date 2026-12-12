@@ -1,0 +1,157 @@
+                                                                  VR20-5-S5
+
+                                                    Industrial Range | Powered by RAYWIN
+
+ Emission: Stage V                                  General Characteristics
+
+                                                                Item                    Data
+
+                                                     Standby Power (kVA)                 20
+                                                     Standby Power (kW)                  16
+                                                      Prime Power (kVA)                  20
+                                                                                         16
+                                                       Prime Power (kW)                  0.8
+                                                    Power Factor (Cos Phi)         3M18TG5/5
+                                                                                         50
+                                                          Diesel Engine                 1500
+                                                         Frequency (Hz)                   3
+                                                      Rated Speed (rpm)              400/230
+                                                                               380/220 · 415/240
+                                                               Phase
+                                                     Standard Voltage (V)
+                                                    Available Voltages (V)
+
+                                                                                              Power Definition
+                                                                                             Standby Power(ESP): The standby power rating is
+                                                                                             applicable for supply emergency power in variable load
+                                                                                             applications in accordance with ISO8528-1, overload is
+                                                                                             not allowed.
+                                                                                             Prime Power(PRP): The prime power is available for an
+                                                                                             unlimited number of annual operating hours in variable
+                                                                                             load applications, in accordance with ISO8528-1.
+ Terms of use
+According to the standard, the nominal power assigned by the genset is given for 25 ℃ air inlet temperature, of a barometric
+pressure of 100 kPA (100m A.S.L) and 30%.
+
+   Dimensions & Weights & Fuel Tank
+
+                                                          C
+
+                                              A        B
+
+           Note: General configuration not to be used for installation. See general dimension drawings for detail.
+
+Model      Constructure Dim“A”mm Dim“B”mm           Dim“C”mm Dry Weight kg     Fuel Tank
+                                                                               Capacity L
+VR20-5-S5         Open set                 /     /  /                       /
+                                                                                      /
+VR20-5-S5         Silent set               /     /  /                       /
+                                                                                      /
+
+ISO        ISO    ISO
+9001       14001  18001
+
+Voltgent reserves the right to modify any              Voltgent Technology (Fuzhou) Co., Ltd
+Characteristic without notice.                                 E: info@voltgent.com | www.voltgent.com
+ Engine Data                                                   VR20-5-S5
+
+  General Engine Data                             Industrial Range | Powered by RAYWIN
+                            Engine brand
+                            Engine model                                 RAYWIN
+                             Engine type                               3M18TG5/5
+                           Governor type                            4-stroke diesel
+                            Injection type
+                           Aspiration type                                  ECU
+                                                                           Direct
+          Number of cylinders and arrangement            Turbocharged with intercooled
+                  Bore and stroke (mm*mm)
+                          Displacement (L)                                   3-L
+                           Cooling system                                 87*103
+
+             Lube oil consumption with full load                             1.8
+                        Compression Ratio                             Water-cooled
+                                Air Filter
+                                                                          ≤0.25%
+  Fuel Consumption                                                          18:1
+         Fuel Consumption @100% load ESP (L/H)                               Dry
+         Fuel Consumption @100% load PRP (L/H)
+         Fuel Consumption @75% load PRP (L/H)                                4.8
+         Fuel Consumption @50% load PRP (L/H)                                4.3
+                                                                             3.2
+  Air System                                                                 2.2
+                        Intake air flow (L/S)
+                       Cooling air flow (L/S)                               29.3
+                                                                             0.8
+  Exhaust System
+         Maximum exhaust temperature （ °C ）                                 365
+                   Exhaust gas flow （ L/S ）                                 30.4
+          Maximum allowed back pressure (kPa)                                20
+
+  Starting System                                                            1.8
+                        Starting power(kW)                                   60
+                                                                              1
+                  Recommended battery (Ah)                                   12
+                       Number of Batteries
+                      Auxiliary voltage (Vdc)                                 6
+
+  Oil System                                                                 7.5
+                      Engine oil capacity (L)
+                                                                   Voltgent Technology (Fuzhou) Co., Ltd
+  Cooling System                                                              E: info@voltgent.com | www.voltgent.com
+                    Total coolant capacity (L)
+
+ISO   ISO    ISO
+9001  14001  18001
+
+Voltgent reserves the right to modify any
+Characteristic without notice.
+                                                                    VR20-5-S5
+
+                                                      Industrial Range | Powered by RAYWIN
+
+ Alternator Data
+
+   Alternator Data                                                                          3
+                           Number of phase                                                 0.8
+                                                                                            4
+                        Power factor (Cos Phi)                                        Star-serie
+                                   Poles                                                H class
+                                                                                          IP23
+                Winding Connections (standard)                               Self-excited, brushless
+                                Insulation                                        AVR (Electronic)
+                                                                                   Single bearing
+                  Enclosure(according IEC-34-5)                                     Flexible disc
+                           Excitation system                         Standard (Vacuum impregnation)
+                           Voltage regulator
+                            No. of bearings            Slots for plug-in modules for 4G, Ethernet,
+                           Coupling system                RS232/485 connections and additional binary
+                              Coating type                inputs and output
+
+ Control Module-AMF 25                                CAN module extensions
+                                                       More precise measuring with a True Root Mean
+The InteliLite AMF 25 offers:
+ Flexible and efficient setup and                        Square measurement feature
+                                                       Zero power mode to avoid battery drainage for
+    monitoring using InteliConfig, ComAp’s PC
+    configuration and monitoring tool                     prime power applications
+ Built-in PLC logic and PLC editor with easy-to-      Multi-purpose maintenance timers and exercise
+    use drag and drop editing blocks
+ Remote control and monitoring of your gen-set           timers with a back-up RTC battery
+    operations from anywhere, anytime                  Compatibility with remote displays
+    with WebSupervisor, our cloud-based fleet          Modbus register mapping
+    management tool                                    Dual mutual stand-by and prime
+ AirGate for easy connection to your equipment
+    remotely, without worrying about your asset’s IP      power application support
+    address                                            Multilingual support
+ Event-based history with 350 records for fast        Optional geofencing feature helping with efficient
+    and easy troubleshooting
+ Stand-by and prime power application control            unit tracking and theft prevention
+    from one unit
+                                                          Application overview
+
+ISO   ISO    ISO
+9001  14001  18001
+
+Voltgent reserves the right to modify any             Voltgent Technology (Fuzhou) Co., Ltd
+Characteristic without notice.                                E: info@voltgent.com | www.voltgent.com
+

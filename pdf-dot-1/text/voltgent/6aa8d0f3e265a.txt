@@ -1,0 +1,165 @@
+VP16.5-5
+GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+| GRUPO | ABERTO
+| GRUPO | SILENCIADO
+| 16,5 | 15 | 50 | 400/230
+| kVA | kVA
+| Hz | V
+| POTÊNCIA DE EMERGÊNCIA | POTÊNCIA PRIME
+| FREQUÊNCIA | TENSÃO
+| Perkins 403A-15G2 | Trifásico · FP 0,8 · 1.500 rpm
+| COMPARAÇÃO DAS | CONFIGURAÇÕES
+| Configuração | Dimensões (C × L × A)
+| Peso a seco | Tanque de
+combustível
+| Grupo aberto | 1500 × 750 × 1190 mm | 500 kg | 85 L
+| Grupo silenciado | 2000 × 900 × 1250 mm | 830 kg | 75 L
+| Os dados de desempenho, motor, alternador e controlador | são
+comuns às duas configurações.
+| www.voltgent.com | VP16.5-5 · 01
+CARACTERÍSTICAS GERAIS
+VP16.5-5 · 50 Hz · Trifásico
+| DESEMPENHO NOMINAL | DEFINIÇÕES DE POTÊNCIA
+| Potência de emergência (kVA) | 16,5
+POTÊNCIA DE EMERGÊNCIA (ESP)
+| Potência de emergência (kW) | 13
+Disponível para fornecer energia de emergência
+| Potência prime (kVA) | 15
+durante uma interrupção da rede elétrica. A potência
+indicada segue a ISO 8528-1.
+| Potência prime (kW) | 12
+| Fator de potência (cos φ) | 0,8
+POTÊNCIA PRIME (PRP)
+| Motor diesel | 403A-15G2
+| Disponível para operação por um número ilimitado | de
+horas anuais em aplicações com carga variável,
+| Frequência (Hz) | 50 | conforme a ISO 8528-1.
+| Rotação nominal (rpm) | 1500
+| Número de fases | 3
+| Tensão padrão (V) | 400/230
+CONDIÇÕES DE REFERÊNCIA
+| Tensões disponíveis (V) | 380/220 ·
+A potência nominal é declarada para ar de
+| 415/240 | admissão a 25 °C, pressão barométrica de 100 kPa
+(100 m acima do nível do mar) e umidade relativa
+de 30%.
+| CORRENTE NOMINAL | DE
+| SAÍDA | POR
+TENSÃO
+| Tensão nominal | Corrente ESP | (16.5
+| kVA) | Corrente PRP (15
+kVA)
+| 380/220 V | 25,1
+| A | 22,8 A
+| 400/230 V | 23,8
+| A | 21,7 A
+| 415/240 V | 23,0
+| A | 20,9 A
+| www.voltgent.com | VP16.5-5 · 02
+DADOS DO MOTOR
+Perkins 403A-15G2
+| DADOS GERAIS DO MOTOR | DADOS GERAIS DO MOTOR
+| Marca do motor | Perkins
+| Diâmetro × curso | 84 × 90 mm
+| Modelo do motor | 403A-15G2
+| Cilindrada | 1,5 L
+| Tipo de motor | Diesel, 4 tempos
+| Sistema de arrefecimento | Arrefecido a água
+| Tipo de regulador | Mecânico
+| Consumo de óleo a plena | 0,5%–1% do consumo
+| carga | de combustível
+| Tipo de injeção | Direta
+| Taxa de compressão | 22.5:1
+| Tipo de aspiração | Aspiração natural
+| Filtro de ar | Seco
+| Cilindros e disposição | 3-L
+| CONSUMO DE COMBUSTÍVEL | SISTEMA DE ESCAPE
+| 100% de carga ESP | 5
+| L/h | Temperatura máxima dos | 580 °C
+gases de escape
+| 100% de carga PRP | 4,3
+| L/h | Vazão dos gases de escape | 36,6 L/s
+| 75% de carga PRP | 3,1
+| L/h | Contrapressão máxima | 10.2 kPa
+permitida
+| 50% de carga PRP | 2,2
+L/h
+SISTEMA DE PARTIDA
+| SISTEMA DE ADMISSÃO | Potência do motor de
+| partida | 2 kW
+| Vazão de ar de admissão | 16,7
+| L/s | Bateria recomendada | 60 Ah
+| Vazão de ar de | /
+| Número de baterias | 1
+arrefecimento
+| Tensão auxiliar | 12 VDC
+CAPACIDADES DE ÓLEO E ARREFECIMENTO
+| Capacidade de óleo do | 6
+L
+motor
+| Capacidade total do líquido | 6
+L
+de arrefecimento
+| www.voltgent.com | VP16.5-5 · 03
+DADOS DO ALTERNADOR
+Trifásico · Sem escovas · AVR eletrônico
+DADOS GERAIS DO ALTERNADOR
+| Número de fases | 3
+| Fator de potência (cos φ) | 0,8
+| Polos | 4
+| Ligação dos enrolamentos (padrão) | Estrela em série
+| Classe de isolação | Classe H
+| Grau de proteção (conforme IEC 34-5) | IP23
+| Sistema de excitação | Autoexcitado, sem escovas
+| Regulador de tensão | AVR (eletrônico)
+| Número de mancais | Mancal único
+| Sistema de acoplamento | Disco flexível
+| Tipo de revestimento | Padrão (impregnação a vácuo)
+| www.voltgent.com | VP16.5-5 · 04
+| MÓDULO | DE
+CONTROLE
+ComAp InteliNano AMF 5
+FALHA AUTOMÁTICA DA REDE
+CONTROLE AMF
+Oferece controle automático de falha da rede,
+partida/parada manual ou remota, medições do
+| gerador e da rede, proteções, registro de eventos | e
+temporizadores.
+FUNÇÕES PRINCIPAIS
+| 01 | Falha automática da
+| rede | e
+| partida/parada | 05 | Histórico detalhado de até 100 eventos para
+| manual ou remota | análise de falhas
+| 02 | Configuração, comissionamento e | 06
+USB-C para configuração/firmware; CAN
+| monitoramento pelo InteliConfig | compatível com comunicação J1939
+| 03 | Medição trifásica de tensão do gerador e da | 07
+Ajustes do usuário, proteções e função
+| rede, além da corrente do gerador | dedicada de parada de emergência
+| 04 | 6 saídas binárias, 4 + 1 entradas binárias e 3 | 08 | Um slot para módulo opcional Ethernet, 4G-
+| entradas analógicas para integração flexível | GPS ou RS232/RS485 de duas portas
+de E/S
+| www.voltgent.com | VP16.5-5 · 05
+CONECTIVIDADE
+InteliNano AMF 5 · Opções de comunicação
+| USB-C | CAN / J1939
+| INTERNET | MODBUS RTU
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+| 01 | USB-C permite configurar o controlador e | 05
+Acesso à internet pelo módulo opcional
+| atualizar o firmware, inclusive com | Ethernet ou 4G-GPS
+alimentação via USB-C
+| 02 | A interface CAN permite comunicação J1939 | 06
+Modbus RTU pelo módulo opcional
+| com ECUs de motores compatíveis | RS232/RS485 de duas portas
+| 03 | Um slot plug-in: Ethernet, 4G-GPS ou | 07 | 4G-GPS permite geofencing; o
+| RS232/RS485 de duas portas (HW 2.0+) | gerenciamento de usuários reforça o controle
+de acesso
+| 04 | Monitoramento remoto via AirGate 2.0,
+WebSupervisor e InteliScada
+MÓDULOS PLUG-IN
+| CM3-ETHERNET | · CM2-4G-GPS | · CM-RS232-485
+| Somente um módulo pode | ser instalado. O suporte
+| plug-in requer controlador | HW | 2.0
+| ou | superior.
+| www.voltgent.com | VP16.5-5 · 06

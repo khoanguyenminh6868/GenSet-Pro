@@ -1,0 +1,167 @@
+                             VB32-6
+
+                            DIESEL GENERATOR SET / OPEN + SILENT
+
+                  OPEN SET                                        SILENT SET
+
+  32                         29                      60                    440/254
+
+       kVA                       kVA                     Hz                            V
+
+STANDBY POWER               PRIME POWER             FREQUENCY                        VOLTAGE
+
+Baudouin 4M06G25/6                                                3 phase · 0.8 PF · 1800 rpm
+
+CONFIGURATION COMPARISON    Dimensions (L × W × H)             Dry weight                                 Fuel tank
+ Configuration              1410 × 750 × 1056 mm                 650 kg                                      80 L
+
+ Open set
+
+Silent set                  2000 × 900 × 1150 mm                  830 kg                                  80 L
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VB32-6 · 01
+GENERAL CHARACTERISTICS
+
+VB32-6 · 60 Hz · 3 Phase
+
+RATED PERFORMANCE                     32   POWER DEFINITIONS
+  Standby Power (kVA)                 25
+  Standby Power (kW)                  29   STANDBY POWER (ESP)
+  Prime Power (kVA)                   23
+  Prime Power (kW)                   0.8   Available for supplying emergency power during a
+  Power Factor (Cos Phi)  4M06G25/6        utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine                       60   1.
+  Frequency (Hz)                   1800
+  Rated Speed (rpm)                        PRIME POWER (PRP)
+  Phase                                 3
+  Standard Voltage (V)        440/254      Available for an unlimited number of annual operating
+  Available Voltages (V)   220/127 or      hours in variable-load applications, in accordance
+                              480/277      with ISO 8528-1.
+
+                                               TERMS OF USE
+                                               Nominal power is stated at 25 °C inlet-air
+                                               temperature, 100 kPa barometric pressure (100 m
+                                               A.S.L.) and 30% relative humidity.
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage                    Standby current (32 kVA)  Prime current (29 kVA)
+
+220/127 V                                  84.0 A                   76.1 A
+440/254 V                                  42.0 A                   38.1 A
+480/277 V                                  38.5 A                   34.9 A
+
+www.voltgent.com                                           VB32-6 · 02
+ENGINE DATA
+
+Baudouin 4M06G25/6
+
+GENERAL ENGINE DATA                 Baudouin      GENERAL ENGINE DATA                  89 × 92 mm
+  Engine brand                    4M06G25/6                                                      2.3 L
+  Engine model               4-stroke diesel        Bore × stroke
+  Engine type                      Electronic       Displacement                     Water-cooled
+  Governor type                                     Cooling system                0.5%-1% of fuel
+  Injection type                         Direct     Lube oil consumption at full
+  Aspiration type                      Natural      load                             consumption
+  Cylinders and arrangement                         Compression ratio                          17.5:1
+                                             4-L    Air filter                                    Dry
+
+FUEL CONSUMPTION                8.5 L/h           EXHAUST SYSTEM                       700 °C
+  100% load ESP                 7.3 L/h             Maximum exhaust               101.67 L/s
+  100% load PRP                 5.3 L/h             temperature
+  75% load PRP                  3.8 L/h             Exhaust gas flow                    8 kPa
+  50% load PRP                                      Maximum allowed back
+                                 28 L/s             pressure                             3 kW
+AIR SYSTEM                   966.7 L/s                                                 60 Ah
+  Intake air flow                                 STARTING SYSTEM
+  Cooling air flow                                  Starting power                            1
+                                                    Recommended battery              12 VDC
+                                                    Number of batteries
+                                                    Auxiliary voltage                  11.5 L
+                                                                                         8.2 L
+                                                  OIL AND COOLING CAPACITIES
+                                                    Engine oil capacity
+                                                    Total coolant capacity
+
+www.voltgent.com                                                                  VB32-6 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VB32-6 · 04
+CONTROL MODULE
+
+ComAp InteliNano AMF 5
+
+                                                                                 AUTOMATIC MAINS FAILURE
+
+                            AMF CONTROL
+
+                                                                 Provides automatic mains failure control plus manual
+                                                                 or remote start/stop, with generator and mains
+                                                                 measurement, protection, event logging and timer
+                                                                 functions.
+
+CORE FUNCTIONS                                     05 Detailed event history with up to 100 records
+                                                          for fault analysis
+01 Automatic Mains Failure plus manual or
+       remote start/stop
+
+02 Configuration, commissioning and monitoring     06 USB-C for configuration/firmware update;
+       through InteliConfig                               CAN supports J1939 communication
+
+03 3-phase generator and mains voltage             07 User setpoints, protections and dedicated
+       measurement, plus 3-phase generator                emergency-stop functionality
+       current measurement
+                                                   08 One slot for optional Ethernet, 4G-GPS or
+04 6 binary outputs, 4 + 1 binary inputs and 3            dual-port RS232/RS485 module
+       analog inputs for flexible I/O integration
+
+www.voltgent.com                                   VB32-6 · 05
+CONNECTIVITY
+
+InteliNano AMF 5 · Communication options
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+COMMUNICATION AND MONITORING FEATURES               05 Internet access is available through the
+                                                           optional Ethernet or 4G-GPS module
+01 USB-C supports controller configuration and
+       firmware updates, including power-over-USB-
+       C
+
+02 CAN interface supports J1939                     06 Modbus RTU is available through the optional
+       communication with compatible engine ECUs           dual-port RS232/RS485 module
+
+03 One plug-in slot: choose Ethernet, 4G-GPS        07 4G-GPS supports geo-fencing; User Access
+       or dual-port RS232/RS485 (HW 2.0+)                  Management improves access control
+
+04 Remote monitoring support via AirGate 2.0,
+       WebSupervisor and InteliScada
+
+     PLUG-IN MODULES                                                                          VB32-6 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Only one module can be installed. Plug-in support requires controller HW 2.0 or higher.
+
+www.voltgent.com
+

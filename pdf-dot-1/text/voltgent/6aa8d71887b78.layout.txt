@@ -1,0 +1,163 @@
+                          VYM27.5-6
+
+                                     DIESEL GENERATOR SET / SILENT
+
+ 27.5                      25                      60                    440/254
+
+       kVA                     kVA                     Hz                            V
+
+STANDBY POWER             PRIME POWER             FREQUENCY                        VOLTAGE
+
+Yanmar 4TNV84T-GGE                                           3 phase · 0.8 PF · 1800 rpm
+
+CONFIGURATION COMPARISON  Dimensions (L × W × H)             Dry weight                                   Fuel tank
+ Configuration            2000 × 900 × 1210 mm                 830 kg                                       100 L
+
+ Silent set
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VYM27.5-6 · 01
+GENERAL CHARACTERISTICS
+
+VYM27.5-6 · 60 Hz · 3 Phase
+
+RATED PERFORMANCE                       27.5   POWER DEFINITIONS
+  Standby Power (kVA)                      22
+  Standby Power (kW)                       25  STANDBY POWER (ESP)
+  Prime Power (kVA)                        20
+  Prime Power (kW)                        0.8  Available for supplying emergency power during a
+  Power Factor (Cos Phi)                       utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine           4TNV84T-GGE          1.
+  Frequency (Hz)                           60
+  Rated Speed (rpm)                            PRIME POWER (PRP)
+  Phase                                1800
+  Standard Voltage (V)                      3  Available for an unlimited number of annual operating
+  Available Voltages (V)                       hours in variable-load applications, in accordance
+                                   440/254     with ISO 8528-1.
+                               220/127 or
+                                                   TERMS OF USE
+                                   480/277         Nominal power is stated at 25 °C inlet-air
+                                                   temperature, 100 kPa barometric pressure (100 m
+                                                   A.S.L.) and 30% relative humidity.
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage             Standby current (27.5 kVA)  Prime current (25 kVA)
+
+220/127 V                            72.2 A                    65.6 A
+440/254 V                            36.1 A                    32.8 A
+480/277 V                            33.1 A                    30.1 A
+
+www.voltgent.com                                      VYM27.5-6 · 02
+ENGINE DATA
+
+Yanmar 4TNV84T-GGE
+
+GENERAL ENGINE DATA                    Yanmar     GENERAL ENGINE DATA                  84 × 90 mm
+  Engine brand               4TNV84T-GGE                                                           2 L
+  Engine model               4-stroke diesel        Bore × stroke
+  Engine type                                       Displacement                     Water-cooled
+  Governor type                  Mechanical         Cooling system                0.5%-1% of fuel
+  Injection type                         Direct     Lube oil consumption at full
+  Aspiration type                                   load                             consumption
+  Cylinders and arrangement   Turbocharged          Compression ratio                          18.9:1
+                                             4-L    Air filter                                    Dry
+
+FUEL CONSUMPTION              5.1 L/h             EXHAUST SYSTEM                    450 °C
+  100% load ESP               4.6 L/h               Maximum exhaust                87.3 L/s
+  100% load PRP               3.4 L/h               temperature                   5.88 kPa
+  75% load PRP                2.3 L/h               Exhaust gas flow
+  50% load PRP                                      Maximum allowed back            1.4 kW
+                             32.5 L/s               pressure                         60 Ah
+AIR SYSTEM                             /
+  Intake air flow                                 STARTING SYSTEM                           1
+  Cooling air flow                                  Starting power                 12 VDC
+                                                    Recommended battery
+                                                    Number of batteries               7.4 L
+                                                    Auxiliary voltage                 2.7 L
+
+                                                  OIL AND COOLING CAPACITIES
+                                                    Engine oil capacity
+                                                    Total coolant capacity
+
+www.voltgent.com                                                                  VYM27.5-6 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VYM27.5-6 · 04
+CONTROL MODULE
+
+ComAp InteliNano AMF 5
+
+                                                                                 AUTOMATIC MAINS FAILURE
+
+                            AMF CONTROL
+
+                                                                 Provides automatic mains failure control plus manual
+                                                                 or remote start/stop, with generator and mains
+                                                                 measurement, protection, event logging and timer
+                                                                 functions.
+
+CORE FUNCTIONS                                     05 Detailed event history with up to 100 records
+                                                          for fault analysis
+01 Automatic Mains Failure plus manual or
+       remote start/stop
+
+02 Configuration, commissioning and monitoring     06 USB-C for configuration/firmware update;
+       through InteliConfig                               CAN supports J1939 communication
+
+03 3-phase generator and mains voltage             07 User setpoints, protections and dedicated
+       measurement, plus 3-phase generator                emergency-stop functionality
+       current measurement
+                                                   08 One slot for optional Ethernet, 4G-GPS or
+04 6 binary outputs, 4 + 1 binary inputs and 3            dual-port RS232/RS485 module
+       analog inputs for flexible I/O integration
+
+www.voltgent.com                                   VYM27.5-6 · 05
+CONNECTIVITY
+
+InteliNano AMF 5 · Communication options
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+COMMUNICATION AND MONITORING FEATURES               05 Internet access is available through the
+                                                           optional Ethernet or 4G-GPS module
+01 USB-C supports controller configuration and
+       firmware updates, including power-over-USB-
+       C
+
+02 CAN interface supports J1939                     06 Modbus RTU is available through the optional
+       communication with compatible engine ECUs           dual-port RS232/RS485 module
+
+03 One plug-in slot: choose Ethernet, 4G-GPS        07 4G-GPS supports geo-fencing; User Access
+       or dual-port RS232/RS485 (HW 2.0+)                  Management improves access control
+
+04 Remote monitoring support via AirGate 2.0,
+       WebSupervisor and InteliScada
+
+     PLUG-IN MODULES                                                                          VYM27.5-6 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Only one module can be installed. Plug-in support requires controller HW 2.0 or higher.
+
+www.voltgent.com
+

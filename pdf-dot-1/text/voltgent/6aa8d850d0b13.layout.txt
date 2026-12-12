@@ -1,0 +1,168 @@
+                             VF66-5
+
+                            DIESEL GENERATOR SET / OPEN + SILENT
+
+                  OPEN SET                                        SILENT SET
+
+  66                         60                      50                    400/230
+
+       kVA                       kVA                     Hz                            V
+
+STANDBY POWER               PRIME POWER             FREQUENCY                        VOLTAGE
+
+FAWDE 4DX23-78D                                                   3 phase · 0.8 PF · 1500 rpm
+
+CONFIGURATION COMPARISON    Dimensions (L × W × H)             Dry weight                                 Fuel tank
+ Configuration              2000 × 955 × 1287 mm                 935 kg                                     120 L
+
+ Open set
+
+Silent set                  2500 × 1050 × 1250 mm              1183 kg                                    120 L
+
+                  Performance, engine, alternator and controller data are common to both configurations.
+
+www.voltgent.com                                                                                          VF66-5 · 01
+GENERAL CHARACTERISTICS
+
+VF66-5 · 50 Hz · 3 Phase
+
+RATED PERFORMANCE                     66   POWER DEFINITIONS
+  Standby Power (kVA)              52.8
+  Standby Power (kW)                       STANDBY POWER (ESP)
+  Prime Power (kVA)                   60
+  Prime Power (kW)                    48   Available for supplying emergency power during a
+  Power Factor (Cos Phi)             0.8   utility interruption. The stated rating follows ISO 8528-
+  Diesel Engine           4DX23-78D        1.
+  Frequency (Hz)                      50
+  Rated Speed (rpm)                1500    PRIME POWER (PRP)
+  Phase
+  Standard Voltage (V)                  3  Available for an unlimited number of annual operating
+  Available Voltages (V)      400/230      hours in variable-load applications, in accordance
+                             380/220 ·     with ISO 8528-1.
+                              415/240
+                                               TERMS OF USE
+                                               Nominal power is stated at 25 °C inlet-air
+                                               temperature, 100 kPa barometric pressure (100 m
+                                               A.S.L.) and 30% relative humidity.
+
+RATED OUTPUT CURRENT BY VOLTAGE
+
+Rated voltage                    Standby current (66 kVA)  Prime current (60 kVA)
+
+380/220 V                                 100.3 A                   91.2 A
+400/230 V                                  95.3 A                   86.6 A
+415/240 V                                  91.8 A                   83.5 A
+
+www.voltgent.com                                           VF66-5 · 02
+ENGINE DATA
+
+FAWDE 4DX23-78D
+
+GENERAL ENGINE DATA                         FAWDE      GENERAL ENGINE DATA               102 × 118 mm
+  Engine brand                         4DX23-78D                                                    3.86 L
+  Engine model                    4-stroke diesel        Bore × stroke
+  Engine type                           Electronic       Displacement                     Water-cooled
+  Governor type                                          Cooling system                0.5%-1% of fuel
+  Injection type                              Direct     Lube oil consumption at full
+  Aspiration type            Turbocharged and            load                             consumption
+  Cylinders and arrangement                              Compression ratio                            17:1
+                                      intercooled        Air filter                                    Dry
+                                                  4-L
+
+FUEL CONSUMPTION             15.8 L/h                  EXHAUST SYSTEM                   480 °C
+  100% load ESP              14.3 L/h                    Maximum exhaust               180 L/s
+  100% load PRP              10.7 L/h                    temperature                   6.7 kPa
+  75% load PRP                                           Exhaust gas flow
+  50% load PRP                7.6 L/h                    Maximum allowed back           4.5 kW
+                                                         pressure                        60 Ah
+AIR SYSTEM                   71.7 L/s
+  Intake air flow                      /               STARTING SYSTEM                         2
+  Cooling air flow                                       Starting power                12 VDC
+                                                         Recommended battery
+                                                         Number of batteries               13 L
+                                                         Auxiliary voltage                 19 L
+
+                                                       OIL AND COOLING CAPACITIES
+                                                         Engine oil capacity
+                                                         Total coolant capacity
+
+www.voltgent.com                                                                       VF66-5 · 03
+ALTERNATOR DATA
+
+3-phase · Brushless · Electronic AVR
+
+GENERAL ALTERNATOR DATA                                                             3
+                                                                                 0.8
+  Number of phases
+  Power factor (Cos Phi)                                                            4
+  Poles                                                               Star-series
+  Winding connections (standard)
+  Insulation                                                               H class
+  Enclosure (according to IEC 34-5)                                            IP23
+  Excitation system
+  Voltage regulator                                 Self-excited, brushless
+  Number of bearings                                          AVR (Electronic)
+  Coupling system                                               Single bearing
+  Coating type                                                     Flexible disc
+
+                                      Standard (vacuum impregnation)
+
+www.voltgent.com                      VF66-5 · 04
+CONTROL MODULE
+
+ComAp InteliNano AMF 5
+
+                                                                                 AUTOMATIC MAINS FAILURE
+
+                            AMF CONTROL
+
+                                                                 Provides automatic mains failure control plus manual
+                                                                 or remote start/stop, with generator and mains
+                                                                 measurement, protection, event logging and timer
+                                                                 functions.
+
+CORE FUNCTIONS                                     05 Detailed event history with up to 100 records
+                                                          for fault analysis
+01 Automatic Mains Failure plus manual or
+       remote start/stop
+
+02 Configuration, commissioning and monitoring     06 USB-C for configuration/firmware update;
+       through InteliConfig                               CAN supports J1939 communication
+
+03 3-phase generator and mains voltage             07 User setpoints, protections and dedicated
+       measurement, plus 3-phase generator                emergency-stop functionality
+       current measurement
+                                                   08 One slot for optional Ethernet, 4G-GPS or
+04 6 binary outputs, 4 + 1 binary inputs and 3            dual-port RS232/RS485 module
+       analog inputs for flexible I/O integration
+
+www.voltgent.com                                   VF66-5 · 05
+CONNECTIVITY
+
+InteliNano AMF 5 · Communication options
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+COMMUNICATION AND MONITORING FEATURES               05 Internet access is available through the
+                                                           optional Ethernet or 4G-GPS module
+01 USB-C supports controller configuration and
+       firmware updates, including power-over-USB-
+       C
+
+02 CAN interface supports J1939                     06 Modbus RTU is available through the optional
+       communication with compatible engine ECUs           dual-port RS232/RS485 module
+
+03 One plug-in slot: choose Ethernet, 4G-GPS        07 4G-GPS supports geo-fencing; User Access
+       or dual-port RS232/RS485 (HW 2.0+)                  Management improves access control
+
+04 Remote monitoring support via AirGate 2.0,
+       WebSupervisor and InteliScada
+
+     PLUG-IN MODULES                                                                          VF66-5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Only one module can be installed. Plug-in support requires controller HW 2.0 or higher.
+
+www.voltgent.com
+

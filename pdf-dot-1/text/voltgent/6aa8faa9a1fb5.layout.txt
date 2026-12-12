@@ -1,0 +1,181 @@
+                  VFP400-5-S5
+
+                           GRUPO ELECTRÓGENO DIÉSEL / INSONORIZADO
+
+    400                   360                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+FPT C13ETVP03.A363                                                     3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          3350 kg      700 L
+Insonorizada                    4550 × 1450 × 2500 mm
+
+Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VFP400-5-S5 · 01
+CARACTERÍSTICAS GENERALES
+
+VFP400-5-S5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                              DEFINICIONES DE POTENCIA
+                                                    POTENCIA DE EMERGENCIA (ESP)
+Potencia de emergencia (kVA)     400                Para suministro de emergencia durante un fallo de
+                                                    red. Potencia declarada según ISO 8528-1.
+Potencia de emergencia (kW)      320
+                                                    POTENCIA PRINCIPAL (PRP)
+Potencia principal (kVA)         360
+                                                    Horas anuales ilimitadas en aplicaciones de carga
+Potencia principal (kW)          290                variable, conforme a ISO 8528-1.
+
+Factor de potencia (cos φ)                     0.8      CONDICIONES DE REFERENCIA
+Motor diésel                                            Potencia nominal con aire de admisión a 25 °C,
+Frecuencia (Hz)               C13ETVP03.A3              presión de 100 kPa (100 m s. n. m.) y humedad
+                                                63      relativa del 30%.
+
+                                                50
+
+Velocidad nominal (rpm)          1500
+
+Fases                            3
+
+Tensión estándar (V)              400/230
+Tensiones disponibles (V)
+                                 380/220 ·
+                                  415/240
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (400 kVA)  Corriente PRP (360 kVA)
+
+380/220 V                                 607,7 A                  547,0 A
+400/230 V                                 577,4 A                  519,6 A
+415/240 V                                 556,5 A                  500,8 A
+
+www.voltgent.com                                          VFP400-5-S5 · 02
+DATOS DEL MOTOR
+
+FPT C13ETVP03.A363
+
+DATOS GENERALES DEL MOTOR                             DATOS GENERALES DEL MOTOR
+
+Marca del motor               FPT                     Diámetro × carrera           135 × 150 mm
+
+Modelo del motor              C13ETVP03.A363          Cilindrada                                12,9 L
+Tipo de motor                          Diésel de 4                                 Refrigerado por
+Tipo de regulador                          tiempos    Sistema de refrigeración
+                                                ECU   Consumo de aceite a plena                   agua
+                                                      carga                                    ≤0.25%
+Tipo de inyección                            Directa  Relación de compresión
+Tipo de aspiración            Turbocharged and                                                  15.9:1
+Cilindros y disposición
+                                       aftercooled    Filtro de aire               Seco
+                                          6 en línea
+
+CONSUMO DE COMBUSTIBLE         84,2 L/h               SISTEMA DE ESCAPE               500 °C
+  100% de carga ESP            76,4 L/h                 Temperatura máxima de      395.6 L/s
+  100% de carga PRP            57.3 L/h                 escape
+  75% de carga PRP             39,8 L/h                 Caudal de gases de escape     29 kPa
+  50% de carga PRP                                      Contrapresión máxima
+                              378.9 L/s                 admisible                       5 kW
+SISTEMA DE ADMISIÓN                      /                                           120 Ah
+  Caudal de aire de admisión                          SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                          2
+  refrigeración                                         Potencia de arranque        24 VDC
+
+                                                        Batería recomendada
+
+                                                        Número de baterías
+
+                                                        Tensión auxiliar
+
+                                                      CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                        Capacidad de aceite del motor 28 L
+                                                        Capacidad total de refrigerante 41 L
+
+www.voltgent.com                                                                   VFP400-5-S5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VFP400-5-S5 · 04
+CONTROLADOR
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALLO AUTOMÁTICO DE RED
+
+                            CONTROL AMF
+
+                                                                 Control automático ante fallo de red y arranque/parada
+                                                                 manual o remotos, con medición de red y generador,
+                                                                 protecciones, registro de eventos y temporizadores.
+
+FUNCIONES PRINCIPALES                               05 Historial detallado de hasta 100 eventos para
+                                                           análisis de fallos
+01 Control AMF y arranque/parada manual o
+       remoto
+
+02 Configuración, puesta en marcha y                06 USB-C para configuración y firmware; CAN
+       supervisión mediante InteliConfig                   compatible con J1939
+
+03 Medición trifásica de tensión de red y           07 Consignas y protecciones configurables;
+       generador, más corriente del generador              parada de emergencia dedicada
+
+04 6 salidas binarias, 4 + 1 entradas binarias y 3  08 Una ranura para Ethernet, 4G-GPS o
+       analógicas para integración flexible                RS232/RS485 de dos puertos
+
+www.voltgent.com                                    VFP400-5-S5 · 05
+CONECTIVIDAD
+
+InteliNano AMF 5 · Opciones de comunicación
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN           05 Acceso a Internet mediante módulo opcional
+                                                         Ethernet o 4G-GPS
+01 USB-C para configurar el controlador y
+       actualizar firmware, con alimentación por
+       USB-C
+
+02 CAN compatible con J1939 para                  06 Modbus RTU mediante módulo opcional
+       comunicación con ECU de motor                     RS232/RS485 de dos puertos
+       compatibles
+
+03 Una ranura: Ethernet, 4G-GPS o                 07 4G-GPS admite geocercas; User Access
+       RS232/RS485 de dos puertos (HW 2.0+)              Management mejora el control de acceso
+
+04 Supervisión remota mediante AirGate 2.0,
+       WebSupervisor e InteliScada
+
+     MÓDULOS OPCIONALES                                                        VFP400-5-S5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+
+www.voltgent.com
+

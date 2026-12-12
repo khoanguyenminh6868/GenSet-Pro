@@ -1,0 +1,170 @@
+                  VFP330-5-S5
+
+                           GRUPO ELECTRÓGENO DIÉSEL / INSONORIZADO
+
+    330                   300                               50                       400/230
+
+             kVA                 kVA                            Hz                               V
+
+POTENCIA DE EMERGENCIA  POTENCIA PRINCIPAL                 FRECUENCIA                          TENSIÓN
+
+FPT C87TEVP04.00                                                       3 fases · cos φ 0,8 · 1500 rpm
+
+COMPARACIÓN DE CONFIGURACIONES
+
+Configuración                   Dimensiones (L × An × Al)              Peso en seco  Depósito
+                                                                          3145 kg      560 L
+Insonorizada                    4265 × 1450 × 2500 mm
+
+Los datos de rendimiento, motor, alternador y controlador son comunes a ambas configuraciones.
+
+www.voltgent.com                                                                     VFP330-5-S5 · 01
+CARACTERÍSTICAS GENERALES
+
+VFP330-5-S5 · 50 Hz · 3 fases
+
+PRESTACIONES NOMINALES                         330    DEFINICIONES DE POTENCIA
+  Potencia de emergencia (kVA)                 264    POTENCIA DE EMERGENCIA (ESP)
+  Potencia de emergencia (kW)                  300    Para suministro de emergencia durante un fallo de
+  Potencia principal (kVA)                     240    red. Potencia declarada según ISO 8528-1.
+  Potencia principal (kW)                       0.8
+  Factor de potencia (cos φ)    C87TEVP04.00          POTENCIA PRINCIPAL (PRP)
+  Motor diésel
+  Frecuencia (Hz)                                50   Horas anuales ilimitadas en aplicaciones de carga
+  Velocidad nominal (rpm)                     1500    variable, conforme a ISO 8528-1.
+  Fases
+  Tensión estándar (V)                             3      CONDICIONES DE REFERENCIA
+  Tensiones disponibles (V)               400/230         Potencia nominal con aire de admisión a 25 °C,
+                                        380/220 ·         presión de 100 kPa (100 m s. n. m.) y humedad
+                                          415/240         relativa del 30%.
+
+CORRIENTE NOMINAL SEGÚN TENSIÓN
+
+Tensión nominal                  Corriente ESP (330 kVA)  Corriente PRP (300 kVA)
+
+380/220 V                                 501,4 A                  455,8 A
+400/230 V                                 476,3 A                  433,0 A
+415/240 V                                 459,1 A                  417,4 A
+
+www.voltgent.com                                          VFP330-5-S5 · 02
+DATOS DEL MOTOR
+
+FPT C87TEVP04.00
+
+DATOS GENERALES DEL MOTOR                             DATOS GENERALES DEL MOTOR
+
+Marca del motor               FPT                     Diámetro × carrera           117 × 135 mm
+
+Modelo del motor              C87TEVP04.00            Cilindrada                                  8,7 L
+Tipo de motor                      Diésel de 4                                     Refrigerado por
+Tipo de regulador                      tiempos        Sistema de refrigeración
+                                            ECU       Consumo de aceite a plena                   agua
+                                                      carga                                    ≤0.25%
+Tipo de inyección                            Directa  Relación de compresión
+Tipo de aspiración            Turbocharged and                                                  15.9:1
+Cilindros y disposición
+                                       aftercooled    Filtro de aire               Seco
+                                          6 en línea
+
+CONSUMO DE COMBUSTIBLE         70,3 L/h               SISTEMA DE ESCAPE               600 °C
+  100% de carga ESP            63,8 L/h                 Temperatura máxima de      297.7 L/s
+  100% de carga PRP            47.8 L/h                 escape
+  75% de carga PRP             32,9 L/h                 Caudal de gases de escape     20 kPa
+  50% de carga PRP                                      Contrapresión máxima
+                              277.7 L/s                 admisible                    4,5 kW
+SISTEMA DE ADMISIÓN                      /                                           100 Ah
+  Caudal de aire de admisión                          SISTEMA DE ARRANQUE
+  Caudal de aire de                                                                          2
+  refrigeración                                         Potencia de arranque        24 VDC
+
+                                                        Batería recomendada
+
+                                                        Número de baterías
+
+                                                        Tensión auxiliar
+
+                                                      CAPACIDADES DE ACEITE Y REFRIGERANTE
+
+                                                        Capacidad de aceite del motor 21 L
+                                                        Capacidad total de refrigerante 43 L
+
+www.voltgent.com                                                                   VFP330-5-S5 · 03
+DATOS DEL ALTERNADOR
+
+Trifásico · Sin escobillas · AVR electrónico
+
+DATOS GENERALES DEL ALTERNADOR                                                    3
+                                                                               0.8
+  Número de fases
+  Factor de potencia (cos φ)                                                      4
+  Polos                                                     Estrella en serie
+  Conexión de bobinados (estándar)
+  Aislamiento                                                           Clase H
+  Protección (según IEC 34-5)                                                IP23
+  Sistema de excitación
+  Regulador de tensión                    Autoexcitado, sin escobillas
+  Número de rodamientos                                   AVR (electrónico)
+  Sistema de acoplamiento
+  Tipo de impregnación                                 Un solo rodamiento
+                                                                Disco flexible
+
+                                    Estándar (impregnación al vacío)
+
+www.voltgent.com                              VFP330-5-S5 · 04
+CONTROLADOR
+
+ComAp InteliNano AMF 5
+
+                                                                                 FALLO AUTOMÁTICO DE RED
+
+                            CONTROL AMF
+
+                                                                 Control automático ante fallo de red y arranque/parada
+                                                                 manual o remotos, con medición de red y generador,
+                                                                 protecciones, registro de eventos y temporizadores.
+
+FUNCIONES PRINCIPALES                               05 Historial detallado de hasta 100 eventos para
+                                                           análisis de fallos
+01 Control AMF y arranque/parada manual o
+       remoto
+
+02 Configuración, puesta en marcha y                06 USB-C para configuración y firmware; CAN
+       supervisión mediante InteliConfig                   compatible con J1939
+
+03 Medición trifásica de tensión de red y           07 Consignas y protecciones configurables;
+       generador, más corriente del generador              parada de emergencia dedicada
+
+04 6 salidas binarias, 4 + 1 entradas binarias y 3  08 Una ranura para Ethernet, 4G-GPS o
+       analógicas para integración flexible                RS232/RS485 de dos puertos
+
+www.voltgent.com                                    VFP330-5-S5 · 05
+CONECTIVIDAD
+
+InteliNano AMF 5 · Opciones de comunicación
+
+USB-C  CAN / J1939 INTERNET MODBUS RTU
+
+FUNCIONES DE COMUNICACIÓN Y SUPERVISIÓN           05 Acceso a Internet mediante módulo opcional
+                                                         Ethernet o 4G-GPS
+01 USB-C para configurar el controlador y
+       actualizar firmware, con alimentación por
+       USB-C
+
+02 CAN compatible con J1939 para                  06 Modbus RTU mediante módulo opcional
+       comunicación con ECU de motor                     RS232/RS485 de dos puertos
+       compatibles
+
+03 Una ranura: Ethernet, 4G-GPS o                 07 4G-GPS admite geocercas; User Access
+       RS232/RS485 de dos puertos (HW 2.0+)              Management mejora el control de acceso
+
+04 Supervisión remota mediante AirGate 2.0,
+       WebSupervisor e InteliScada
+
+     MÓDULOS OPCIONALES                                                        VFP330-5-S5 · 06
+
+   CM3-ETHERNET · CM2-4G-GPS · CM-RS232-485
+
+     Solo puede instalarse un módulo. Requiere controlador HW 2.0 o superior.
+
+www.voltgent.com
+

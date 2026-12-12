@@ -1,0 +1,178 @@
+                          VC220-6
+
+                        GRUPO GERADOR A DIESEL / ABERTO + SILENCIADO
+
+                  GRUPO ABERTO                                     GRUPO SILENCIADO
+
+    220                          200                    60                      440/254
+
+             kVA                       kVA                  Hz                              V
+
+POTÊNCIA DE EMERGÊNCIA          POTÊNCIA PRIME         FREQUÊNCIA                          TENSÃO
+
+Cummins 6CTA8.3-G2                                                 Trifásico · FP 0,8 · 1.800 rpm
+
+COMPARAÇÃO DAS CONFIGURAÇÕES
+
+Configuração                    Dimensões (C × L × A)              Peso a seco        Tanque de
+                                                                     1720 kg         combustível
+Grupo aberto                    2510 × 1058 × 1710 mm
+                                                                                         350 L
+
+Grupo silenciado                3300 × 1150 × 1820 mm              2255 kg                               350 L
+
+              Os dados de desempenho, motor, alternador e controlador são comuns às duas configurações.
+
+www.voltgent.com                                                                                         VC220-6 · 01
+CARACTERÍSTICAS GERAIS
+
+VC220-6 · 60 Hz · Trifásico
+
+DESEMPENHO NOMINAL                         220    DEFINIÇÕES DE POTÊNCIA
+  Potência de emergência (kVA)             176
+  Potência de emergência (kW)              200    POTÊNCIA DE EMERGÊNCIA (ESP)
+  Potência prime (kVA)                     160
+  Potência prime (kW)                       0,8   Disponível para fornecer energia de emergência
+  Fator de potência (cos φ)     6CTA8.3-G2        durante uma interrupção da rede elétrica. A potência
+  Motor diesel                                    indicada segue a ISO 8528-1.
+  Frequência (Hz)                            60
+  Rotação nominal (rpm)                   1800    POTÊNCIA PRIME (PRP)
+  Número de fases
+  Tensão padrão (V)                            3  Disponível para operação por um número ilimitado de
+  Tensões disponíveis (V)            440/254      horas anuais em aplicações com carga variável,
+                                  220/127 or      conforme a ISO 8528-1.
+                                     480/277
+                                                      CONDIÇÕES DE REFERÊNCIA
+                                                      A potência nominal é declarada para ar de
+                                                      admissão a 25 °C, pressão barométrica de 100 kPa
+                                                      (100 m acima do nível do mar) e umidade relativa
+                                                      de 30%.
+
+CORRENTE NOMINAL DE SAÍDA POR TENSÃO
+
+Tensão nominal                  Corrente ESP (220 kVA)  Corrente PRP (200 kVA)
+
+220/127 V                                577,4 A                 524,9 A
+440/254 V                                288,7 A                 262,4 A
+480/277 V                                264,6 A                 240,6 A
+
+www.voltgent.com                                        VC220-6 · 02
+DADOS DO MOTOR
+
+Cummins 6CTA8.3-G2
+
+DADOS GERAIS DO MOTOR                Cummins       DADOS GERAIS DO MOTOR                114 × 135 mm
+  Marca do motor
+  Modelo do motor                 6CTA8.3-G2         Diâmetro × curso                                8,3 L
+  Tipo de motor
+  Tipo de regulador        Diesel, 4 tempos          Cilindrada                    Arrefecido a água
+  Tipo de injeção
+  Tipo de aspiração                 Eletrônico       Sistema de arrefecimento       0,5%–1% do consumo
+  Cilindros e disposição                             Consumo de óleo a plena                  de combustível
+                                          Direta     carga
+                           Turboalimentado           Taxa de compressão                            17.3:1
+                           e pós-arrefecido
+                                                     Filtro de ar                                    Seco
+                                              6-L
+
+CONSUMO DE COMBUSTÍVEL      49 L/h                 SISTEMA DE ESCAPE                654 °C
+  100% de carga ESP         44 L/h                   Temperatura máxima dos        586 L/s
+  100% de carga PRP         33 L/h                   gases de escape                10 kPa
+  75% de carga PRP          23 L/h                   Vazão dos gases de escape
+  50% de carga PRP                                   Contrapressão máxima           7,8 kW
+                           226 L/s                   permitida                     100 Ah
+SISTEMA DE ADMISSÃO                 /
+  Vazão de ar de admissão                          SISTEMA DE PARTIDA                      2
+  Vazão de ar de                                                                   24 VDC
+  arrefecimento                                      Potência do motor de partida
+
+                                                     Bateria recomendada
+
+                                                     Número de baterias
+
+                                                     Tensão auxiliar
+
+                                                   CAPACIDADES DE ÓLEO E ARREFECIMENTO
+
+                                                   Capacidade de óleo do                           27,6 L
+                                                   motor
+                                                   Capacidade total do líquido     12,3 (engine only)
+                                                   de arrefecimento                                       L
+
+www.voltgent.com                                                                   VC220-6 · 03
+DADOS DO ALTERNADOR
+
+Trifásico · Sem escovas · AVR eletrônico
+
+DADOS GERAIS DO ALTERNADOR                                                        3
+                                                                                0,8
+  Número de fases
+  Fator de potência (cos φ)                                                       4
+  Polos                                                      Estrela em série
+  Ligação dos enrolamentos (padrão)
+  Classe de isolação                                                   Classe H
+  Grau de proteção (conforme IEC 34-5)                                        IP23
+  Sistema de excitação
+  Regulador de tensão                       Autoexcitado, sem escovas
+  Número de mancais                                         AVR (eletrônico)
+  Sistema de acoplamento                                         Mancal único
+  Tipo de revestimento                                           Disco flexível
+
+                                        Padrão (impregnação a vácuo)
+
+www.voltgent.com                          VC220-6 · 04
+MÓDULO DE CONTROLE
+
+Deep Sea DSE6120
+
+                                                                                 CONTROLE DE UM ÚNICO GRUPO
+
+                            CONTROLE AMF
+
+                                                                 Controlador AMF para um único grupo gerador, com
+                                                                 supervisão trifásica de rede e gerador, E/S flexíveis e
+                                                                 versões para motores eletrônicos e não eletrônicos.
+
+FUNÇÕES PRINCIPAIS                              05 Registro de 10 eventos e contador de horas
+                                                       de motor
+01 Transferência automática entre a rede e o
+       gerador
+
+02 Supervisão trifásica de tensão da rede e do  06 6 entradas digitais e 3 entradas para
+       gerador                                         sensores analógicos
+
+03 Supervisão e proteção de corrente do         07 Seis saídas; a configuração depende da
+       gerador                                         versão do motor
+
+04 Versões para motor CAN ou captador           08 Configuração por PC/painel frontal; junta
+       magnético/alternador                            frontal IP65 opcional
+
+www.voltgent.com                                VC220-6 · 05
+CONECTIVIDADE
+
+DSE6120 · Interfaces, medição e E/S
+
+USB               CAN / MPU 6 ENTRADAS                                                            6 SAÍDAS
+
+RECURSOS DE COMUNICAÇÃO E MONITORAMENTO
+
+01 USB para conectar ao DSE Configuration       05 Seis entradas digitais e três sensores
+       Suite e configurar o controlador                analógicos suportam sinais de campo
+
+02 Escolha a versão para motor CAN ou           06 Quatro saídas configuráveis na versão
+       captador magnético/alternador                   MPU/alternador; seis na versão CAN
+
+03 O DSE6120 inclui medição trifásica dedicada  07 Inclui entrada de partida remota, modo de
+       da rede                                         teste e temporizadores configuráveis
+
+04 A supervisão trifásica de tensão e corrente
+       do gerador é integrada
+
+OPÇÕES DE PEDIDO
+
+VERSÃO DE MOTOR CAN · VERSÃO MPU / ALTERNADOR
+
+A detecção do motor e a configuração das saídas dependem da variante de controlador selecionada.
+
+www.voltgent.com                                                                                  VC220-6 · 06
+
