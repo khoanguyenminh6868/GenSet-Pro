@@ -62,7 +62,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_SCAN_FIND, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
+  reqFillTargets, histPickConfig, histFileSrc, histConfigKeep, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_SCAN_FIND, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
@@ -919,11 +919,15 @@ async function histReadConfig(ctx, page, d, ro = null) {
   // Only Chương V (Yêu cầu về kỹ thuật) holds the configuration: each webform chapter takes up to a minute to read.
   const n = await readNotice(ctx, page, { notifyNo: key, sourceUrl: histTbmtUrl(d.url) }, /^Chương\s+V\b/i);
   const web = n.chapters.map((c) => c.text).join("\n");
-  if (histPower(web).length) return histConfigOf(web, "HSMT webform (" + n.chapters.map((c) => c.name.split(/[.:]/)[0]).join(", ") + ")");
+  const webSrc = "HSMT webform (" + n.chapters.map((c) => c.name.split(/[.:]/)[0]).join(", ") + ")";
+  if (histPower(web).length) return histConfigOf(web, webSrc);
+  // Không thấy công suất ở chữ sẵn có / webform: thử tiếp tệp, nhưng KHÔNG bỏ chữ đã có (IB2300279095: 128.000 ký tự trên web mà ghi trống).
+  const kc = known.trim() ? histConfigOf(known, "HSMT trên web (không thấy công suất)") : null, wc = web.trim() ? histConfigOf(web, webSrc + " (không thấy công suất)") : null;
+  const fb = (cfg) => histPickConfig([cfg, kc, wc]) || cfg;
   if (ro) { const w = await ro.check(); if (w) return { stopped: w }; } // Sync: hết giờ / có việc chờ thì không mở trang tệp
   const f = await snippet(page, "files-extract.js");
   const pick = (f.files || []).filter((x) => CFG_FILE_RE.test(x.name.normalize("NFC")) && !CFG_SKIP_RE.test(x.name.normalize("NFC"))).slice(0, 2);
-  if (!pick.length) return { kvas: [], text: "", src: (f.files || []).length ? "HSMT không có tệp yêu cầu kỹ thuật" : "không có tệp HSMT", at: now() };
+  if (!pick.length) return fb({ kvas: [], text: "", src: (f.files || []).length ? "HSMT không có tệp yêu cầu kỹ thuật" : "không có tệp HSMT", at: now() });
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
   const dir = path.join(ROOT, "genbid-work", "histcfg"), list = path.join(dir, `files-${key}.txt`);
   fs.rmSync(path.join(dir, key), { recursive: true, force: true });
@@ -933,15 +937,15 @@ async function histReadConfig(ctx, page, d, ro = null) {
     // Sync: tải tệp không quá phần ngân sách còn lại (tối thiểu 1 phút), xong thì kiểm lại giờ trước khi đọc.
     ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", dir], ro && Number.isFinite(ro.until) ? Math.max(1, Math.min(30, Math.ceil((ro.until - Date.now()) / 60e3))) : 30);
     const got = fs.existsSync(path.join(dir, key)) ? fs.readdirSync(path.join(dir, key)).filter((x) => !/^manifest\.csv$|\.part$/.test(x)) : [];
-    let text;
+    let texts;
     if (ro) {
       if (got.length) { const w = await ro.check(); if (w) return { stopped: w }; }
       const r = await reqReadEach(got, (x) => histFileTextRo(path.join(dir, key, x), path.join(dir, key, "_x"), ro), ro.check);
       if (r.stopped) return { stopped: r.stopped }; // dừng giữa chừng: không dùng chữ dở, không ghi
-      text = r.texts.join("\n");
-    } else text = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x"))).join("\n");
-    if (!got.length) return null; // download failed: try again next round
-    return histConfigOf(text, `tệp HSMT: ${got.join(", ")}` + (text.trim().length < 200 ? " (bản scan, không đọc được chữ)" : ""));
+      texts = r.texts;
+    } else texts = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x")));
+    if (!got.length) return histPickConfig([kc, wc]); // tải tệp lỗi: có chữ sẵn thì giữ chữ đó, không thì null (lần sau thử lại)
+    return fb(histConfigOf(texts.join("\n"), histFileSrc(got, texts))); // nguồn = đúng tệp đã cho chữ
   } finally { if (!opt("keep")) fs.rmSync(path.join(dir, key), { recursive: true, force: true }); fs.rmSync(list, { force: true }); }
 }
 // list: gói cho sẵn (Sync: gói cũ còn thiếu chữ yêu cầu, tối đa REQ_BACKFILL_MAX) thay cho "gói chưa rõ công suất"; until: mốc giờ dừng.
@@ -981,7 +985,7 @@ async function historyConfigRound(page, ctx, { max = 2000, list = null, until = 
       log(`    ${d.notifyNo}: ${cfg.kvas.length ? cfg.kvas.map((p) => p.v + " " + p.u).slice(0, 5).join(", ") : "không thấy công suất"} (${cfg.src})`);
       // Post the tender again with its config (the newest copy on the web, in case a history round just rewrote it).
       const cur = (await docs("bidhist", d.notifyNo))[0]?.data || d;
-      await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: cfg } }]);
+      await post([{ coll: "bidhist", id: d.notifyNo, data: { ...cur, config: histConfigKeep(cur.config, cfg) } }]);
       // Counted and remembered as read only once on the web: a tender whose write failed is read again.
       done++;
       if (cfg.kvas.length) found++;

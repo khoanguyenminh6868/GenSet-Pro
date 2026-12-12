@@ -143,6 +143,18 @@ function histConfigOf(text, src) {
   const lines = all.filter((l) => l.length > 4 && l.length < 400 && want.test(l));
   return { kvas, text: configText(lines, CONFIG_TEXT_MAX, all), src, at: now() };
 }
+// Chọn config trong các nguồn đã đọc của một gói (chữ HSMT sẵn có trên web, webform, tệp): nguồn thấy công suất trước, không thì nguồn
+// CÓ CHỮ đầu tiên (không ghi trống như thể gói không có yêu cầu), không thì null. cands: config hoặc null, theo thứ tự ưu tiên.
+const histPickConfig = (cands) => (cands || []).find((c) => c && c.kvas && c.kvas.length) || (cands || []).find((c) => c && String(c.text || "").trim()) || null;
+// Config mới rỗng chữ không đè config đang có chữ trên bidhist.
+const histConfigKeep = (old, cfg) => (!String(cfg?.text || "").trim() && String(old?.text || "").trim() ? old : cfg);
+// Nguồn của config đọc từ tệp: CHỈ tệp đã cho chữ (tệp bỏ qua / quá lớn / scan không đọc được không được nêu như nguồn). texts cùng thứ tự got.
+function histFileSrc(got, texts) {
+  const names = (got || []).filter((_, i) => String(texts?.[i] || "").trim());
+  const all = (texts || []).join("\n");
+  return names.length ? `tệp HSMT: ${names.join(", ")}` + (all.trim().length < 200 ? " (bản scan, không đọc được chữ)" : "")
+    : `tệp HSMT: ${(got || []).join(", ")} (không đọc được chữ)`;
+}
 const histTbmtUrl = (u) => { const x = new URL(u); for (const [k, v] of Object.entries({ stepCode: "notify-contractor-step-1-tbmt", step: "tbmt", inputResultId: "undefined", bidOpenId: "undefined" })) x.searchParams.set(k, v); return x.toString(); };
 const CFG_FILE_RE = /ch(ư|u)(ơ|o)ng[\s_.]*(v|5)(?![ivx\d])|y(ê|e)u\s*c(ầ|a)u\s*(v(ề|e)\s*)?k(ỹ|y)\s*thu(ậ|a)t|yeucau.*kythuat|ph(ạ|a)m\s*vi\s*cung\s*c(ấ|a)p|e-?hsmt|\bhsmt\b|\brfq\b|th(ô|o)ng\s*s(ố|o)\s*k(ỹ|y)\s*thu(ậ|a)t/i;
 const CFG_SKIP_RE = /(^|[^a-z])q(đ|d)([^a-z]|$)|q(đ|d)pd|duy(ệ|e)t|quy(ế|e)t\s*(đ|d)(ị|i)nh|quyetdinh|\bq(đ|d)\b|ti(ê|e)u\s*chu(ẩ|a)n\s*(đ|d)(á|a)nh\s*gi(á|a)|danhgia|ch(ư|u)(ơ|o)ng[\s_.]*(i{1,3}|vii|iv|vi|[1-46-9])(?![ivx\d])|tc(đ|d)g|\bdkct\b|s(ử|u)a\s*(đ|d)(ổ|o)i/i;
@@ -1623,7 +1635,7 @@ module.exports = {
   feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, FIELDS, FIELD_DEFAULT, fieldsOf, searchTermsOf, mergeFound, API_PRICE, usageUsd, spendMeter,
   sig, isDecisionFile, isGpkd, HIST_PREFIX, has, GENSET_RE, PLANT_RE, SET_RE, isGenset, vnTime, histUrl, histTender, histWinningPrice,
   POWER_RE, POWER_PAIR_RE, histNum, histPower, histNeedsConfig, CONFIG_TEXT_MAX, CONFIG_KEY, configText, setsOf,
-  histConfigOf, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
+  histConfigOf, histPickConfig, histFileSrc, histConfigKeep, histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, SPEC_TITLE_RE, plainVi, chapterV, specsPick, specsFinish,
   SERVICE_RE, BUY_SET_RE, isServiceTender, AUTO_RE, isAutoTender, NOTICE_MAX, GOODS_MAX, WEBFORM_MAX, KEEP, splitSections,
   technicalOfIII, chapterRuns, trimHsmt, compact, lineOf, linesIn, headCut, noticeBody, SPEC_HIT, densestCut,
   SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, SET_FIELDS, SET_POWER, setLabel, numSet, capFig, capCovers,
