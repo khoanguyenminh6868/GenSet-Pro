@@ -130,6 +130,73 @@ test("brandSyncOf: a part tied to a group of countries is not asked of the gense
   // the same sentence with the engine in the list of one brand still asks it
   assert.deepEqual(BP.brandSyncOf("Máy phát điện chạy dầu diesel bao gồm đồng bộ động cơ, đầu phát và vỏ chống ồn đồng bộ cùng một nhãn hiệu").parts, ["engine", "alternator"]);
 });
+// sua-brandsyncof (12/12/2026): the errors the measure of PR #1525 found (nghiem-thu/goi-y-oem-dong-bo.tsv bảng A), each kind
+// of sentence. Lines are real: the HSMT summary of a past lot (bidhist config.text, one row "Nhãn: giá trị" a line) or the
+// HSMT text. The rule of 2026-11-18 is kept: parts are counted clause by clause, fewer than 2 asks nothing.
+const syncOf = (lines) => { const s = BP.brandSyncOf(lines.join("\n")); return s && [s.need, s.parts]; };
+test("brandSyncOf sua-brandsyncof: a row never takes a part from the row above or below", () => {
+  // thật: IB2300278731 — the canopy row: no part of the genset's own make (the controller rows above, "bảo vệ động cơ, đầu
+  // phát" of the row below are other rows)
+  assert.equal(syncOf(["Tổ máy 100 kVA - Bảng điều khiển: chức năng tự động và giám sát: Điều khiển tự động đẩy tải điện và rơ-le máy phát điện; giám sát hiệu suất động cơ và công suất dòng điện xoay chiều; có bộ hẹn giờ và điểm ngắt báo động",
+    "Tổ máy 100 kVA - Vỏ cách âm: thương hiệu: Đồng bộ thương hiệu với tổ máy phát",
+    "Tổ máy 100 kVA - Vỏ cách âm: cấu tạo: Thép độ bền cao, sơn phủ tĩnh điện; vật liệu chống ồn, chống cháy bằng mút chống cháy hoặc bông thủy tinh; dùng cho máy đặt ngoài trời, bảo vệ động cơ, đầu phát và linh kiện bên trong khỏi mưa nắng"]), null);
+  // thật: IB2300335255 — the parts the canopy protects, after ";" in the same row
+  assert.equal(syncOf(["Máy phát điện 200kVA: Vỏ cách âm: Đồng bộ thương hiệu tổ máy phát; bảo vệ động cơ, đầu phát và linh kiện khỏi mưa nắng, hoạt động bình thường khi đặt ngoài trời"]), null);
+  // thật: IB2300236144 — the controller row alone (the alternator rows above)
+  assert.equal(syncOf(["Đầu phát điện: Hiệu suất định mức (tải 100%, hệ số công suất 0.8): ≥ 89.6 (văn bản không ghi đơn vị)", "Bộ điều khiển: Nhãn hiệu: Cùng nhãn hiệu với tổ máy",
+    "Bộ điều khiển: Kết nối truyền thông: Có giao diện kết nối với bộ ATS để điều khiển khởi động/dừng tổ máy"]), null);
+  // thật: IB2500177769 — one part a row (rule of 2026-11-18; whether such rows make one requirement waits for Khoa)
+  assert.equal(syncOf(["Động cơ: Thương hiệu: Hãng sản xuất động cơ cùng một hãng với hãng sản xuất tổ máy phát điện", "Động cơ: Công suất dự phòng: ≥ 320 kWm ở tốc độ 1500 vòng/phút",
+    "Động cơ: Mức tiêu hao nhiên liệu (ở công suất liên tục): ≤ 70 lít/giờ tại 100% tải; ≤ 52 lít/giờ tại 75% tải; ≤ 35 lít/giờ tại 50% tải",
+    "Đầu phát: Thương hiệu: Hãng sản xuất đầu phát cùng một hãng với hãng sản xuất tổ máy phát điện"]), null);
+  // thật: IB2300035759 — the stop word "ATS" of the row below no longer drops the clause
+  assert.deepEqual(syncOf(["Máy 8,5 kVA: Đồng bộ nhãn hiệu: Động cơ, đầu phát và vỏ chống ồn cùng một nhãn hiệu",
+    "Máy 8,5 kVA: Kết nối ATS và giám sát từ xa: Có giao diện kết nối với bộ ATS để điều khiển tắt/bật máy phát khi không có điện lưới; có khả năng giám sát, điều khiển từ xa qua mạng internet"]), [2, ["engine", "alternator"]]);
+  // thật: IB2500008885 (HSMT) — the next item "2 Tủ ats" after the full stop
+  assert.deepEqual(syncOf(["Các bộ phận chính: động cơ diesel, đầu phát điện, bảng điều khiển cùng một nhà sản xuất để đảm bảo tính vận hành đồng bộ.", "", "2", "Tủ ats chuyển nguồn tự động "]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2400216847 (HSMT) — the next bullet "Hoà đồng bộ với hệ thống máy phát điện hiện hữu"
+  assert.deepEqual(syncOf(["Tính đồng bộ", "Các bộ phận của tổ máy phát điện: động cơ diezel, đầu phát điện, bộ điều khiển, bộ tăng áp động cơ, bộ lọc gió vào động cơ, … phải được thiết kế, sản xuất và lắp ráp đồng bộ từ một nhà sản xuất máy phát điện duy nhất",
+    "-", "Hoà đồng bộ với hệ thống máy phát điện hiện hữu"]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2500462306 — the row's label names the engine; "cùng thương hiệu với đầu phát" names the alternator
+  assert.deepEqual(syncOf(["Tổ máy 440kVA: Động cơ - xuất xứ, thương hiệu: Hãng sản xuất có xuất xứ G7 hoặc Việt Nam; cùng thương hiệu với đầu phát"]), [2, ["engine", "alternator"]]);
+});
+test("brandSyncOf sua-brandsyncof: ATS as one more item of the list, cùng 01, choices, conditions, clauses after ';', ellipsis", () => {
+  // thật: IB2200021336, IB2300046166, IB2400043707 — the ATS listed with the parts
+  assert.deepEqual(syncOf(["Tổ máy 120KVA: Máy phát điện mới 100%, nhập khẩu nguyên chiếc; động cơ, đầu phát, bảng điều khiển và tủ ATS cùng một hãng sản xuất để đảm bảo đồng bộ"]), [3, ["engine", "alternator", "controller"]]);
+  assert.deepEqual(syncOf(["Hạng mục 1 - Máy 550 kVA: Tính đồng bộ: Tổ máy phát điện đồng bộ xoay chiều 3 pha, 4 dây; động cơ, đầu phát, bảng điều khiển, vỏ chống ồn, ATS do cùng một nhà sản xuất"]), [3, ["engine", "alternator", "controller"]]);
+  assert.deepEqual(syncOf(["Tổ 150 kVA: Loại tổ máy và tính đồng bộ: Tổ máy phát điện đồng bộ xoay chiều 3 pha, 4 dây, kèm thiết bị khác. Động cơ, đầu phát, bảng điều khiển, vỏ chống ồn và ATS do cùng một nhà sản xuất."]), [3, ["engine", "alternator", "controller"]]);
+  // an ATS in its own clause still stops it (as before)
+  assert.equal(syncOf(["Tủ ATS cùng thương hiệu với động cơ và đầu phát của máy phát điện"]), null);
+  // thật: IB2400496799, IB2400155713, IB2400229394 (HSMT) — "cùng 01 / 1 / 01 (một)"
+  assert.deepEqual(syncOf(["Máy phát điện 250kVA: Tính đồng bộ: Tổ máy phát Diesel đồng bộ gồm động cơ, đầu phát, bảng điều khiển cùng 01 thương hiệu, lắp ráp đồng bộ tại nhà máy chính hãng của nhà sản xuất máy phát điện"]), [3, ["engine", "alternator", "controller"]]);
+  assert.deepEqual(syncOf(["Tổ máy: Thương hiệu động cơ và đầu phát: Động cơ và đầu phát cùng 1 thương hiệu sản xuất, đồng bộ"]), [2, ["engine", "alternator"]]);
+  assert.deepEqual(syncOf(["+ Tính đồng bộ: Toàn bộ máy phát điện gồm động cơ, đầu phát, bảng điều khiển phải cùng 01 (một) thương hiệu và 01 (một) hãng sản xuất"]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2400514819 — "nhãn hiệu cùng với nhãn hiệu đầu phát" in the engine's row: engine + alternator
+  assert.deepEqual(syncOf(["Động cơ: Hãng sản xuất, xuất xứ: Nhà thầu cung cấp thông tin về hãng sản xuất và xuất xứ động cơ.", "Động cơ: Nhãn hiệu, năm sản xuất: Nhãn hiệu cùng với nhãn hiệu đầu phát; năm sản xuất 2024 trở lại đây."]), [2, ["engine", "alternator"]]);
+  // thật: IB2200083057, IB2500056085 — "phải do một hãng sản xuất", "do 01 hãng duy nhất thiết kế"
+  assert.deepEqual(syncOf(["Máy phát điện 500/550 kVA: Tính đồng bộ: Các bộ phận chính (động cơ, đầu phát, bộ điều khiển) phải do một hãng sản xuất"]), [3, ["engine", "alternator", "controller"]]);
+  assert.deepEqual(syncOf(["Tổ máy phát điện 500 kVA: Tính đồng bộ: Động cơ, đầu phát, bộ điều khiển do 01 hãng duy nhất thiết kế, sản xuất, lắp ráp"]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2600395994 — "do hãng sản xuất tổ máy sản xuất đồng bộ" (no "cùng")
+  assert.deepEqual(syncOf(["- Động cơ (Engine), Đầu phát (Alternator) và Bộ điều khiển (Control Panel) phải được hãng sản xuất tổ máy sản xuất đồng bộ, thử nghiệm hoàn chỉnh trước khi xuất xưởng và có cam kết của hãng sản xuất về nội dung này."]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2500287209 (lịch sử + HSMT), IB2600511196 — the same make is one of the ways
+  assert.equal(syncOf(["Phần 1 - Máy dầu 25KVA: Thương hiệu động cơ, đầu phát: Động cơ và đầu phát phải đáp ứng một trong bốn tổ hợp: cùng thương hiệu với tổ máy; động cơ G7 + đầu phát cùng thương hiệu tổ máy; đầu phát G7 + động cơ cùng thương hiệu tổ máy; cả động cơ và đầu phát thương hiệu G7"]), null);
+  assert.equal(syncOf(["- Máy mới 100% sản xuất từ năm 2024 trở lại đây. Máy phát điện bao gồm động cơ, đầu phát đảm bảo đáp ứng một trong bốn yêu cầu sau:", "+ Động cơ, đầu phát cùng thương hiệu với tổ máy",
+    "+ Động cơ có thương hiệu của các nước G7 và đầu phát có cùng thương hiệu với tổ máy", "+ Đầu phát có thương hiệu của các nước G7 và động cơ có cùng thương hiệu với tổ máy", "+ Động cơ và đầu phát có thương hiệu của các nước G7"]), null);
+  assert.equal(syncOf(["Động cơ và đầu phát phải được sản xuất bởi cùng một hãng sản xuất hoặc là cấu hình được nhà sản xuất tổ máy xác nhận là cấu hình đồng bộ, tương thích tiêu chuẩn"]), null);
+  // thật: IB2300020482 (HSMT), IB2300349583 — a condition for the papers, not a requirement
+  assert.equal(syncOf(["+ Đối với máy phát điện có các thành phần chính (động cơ, đầu phát, bảng điều khiển) do một hãng sản xuất và lắp ráp đồng bộ: nhà thầu cần cung cấp CO, CQ của nhà sản xuất, lắp ráp đồng bộ"]), null);
+  assert.equal(syncOf(["CO, CQ: Máy có động cơ, đầu phát, bảng điều khiển do một hãng sản xuất và lắp ráp đồng bộ: cung cấp CO, CQ bản gốc của nhà sản xuất"]), null);
+  // thật: IB2600450087 — the parts are in the clause after ";", which says nothing of the make
+  assert.equal(syncOf(["Yêu cầu xuất xứ và tình trạng hàng hóa: Hàng hóa mới 100%, chưa qua sử dụng, sản xuất đồng bộ từ nhà sản xuất; động cơ diesel và đầu phát điện là sản phẩm thương mại tiêu chuẩn đang được sản xuất và cung cấp trên thị trường"]), null);
+  // thật: IB2400484488 — the controller only "tương thích", in the clause after ";"
+  assert.deepEqual(syncOf(["Máy phát điện: Tính đồng bộ: Động cơ và đầu phát cùng một nhà sản xuất; bộ điều khiển tương thích với động cơ, đầu phát (có giấy chứng nhận hoặc cam kết của nhà sản xuất)"]), [2, ["engine", "alternator"]]);
+  // thật: IB2600192365 — the second trigger of the line names the parts
+  assert.deepEqual(syncOf(["Tổ máy 1500 kVA: Xuất xứ, đồng bộ: Máy phát điện chạy dầu diesel nhập khẩu nguyên chiếc đồng bộ cùng thương hiệu; động cơ, đầu phát, bộ điều khiển do cùng một nhà sản xuất chế tạo"]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2400100405 — "..." is no full stop
+  assert.deepEqual(syncOf(["Hạng mục 1 - Tổ máy 2500 kVA: Tính đồng bộ: Động cơ diesel, đầu phát điện, bộ điều khiển... phải được thiết kế, sản xuất và lắp ráp đồng bộ từ một nhà sản xuất máy phát điện duy nhất."]), [3, ["engine", "alternator", "controller"]]);
+  // thật: IB2200101576 — "bộ phận giám sát điều khiển" is the controller
+  assert.deepEqual(syncOf(["Tổ máy 500 kVA: Tính đồng bộ: Động cơ, đầu phát điện, bộ phận giám sát điều khiển do cùng một nhà sản xuất thiết kế và sản xuất, được phân phối chính hãng tại Việt Nam"]), [3, ["engine", "alternator", "controller"]]);
+});
 test("brandSyncOf: clauses that ask the engine stay as they were (measure of 1.545 HSMT: 85 alike)", () => {
   const cases = [
     // thật: IB2200018828 — verbs between the parts and "cùng"
