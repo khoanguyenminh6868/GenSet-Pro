@@ -1,7 +1,7 @@
-- 2026-12-12 ~11:45 UTC — XONG cả hai việc, hai PR NHÁP, chưa merge, CI xanh.
-- PR A #1497 `claude/cdt-yeu-cau-mo` đầu 9f72dd0f (base main): yêu cầu kỹ thuật lấy thêm Phân tích lite của gói đang mở; CI web/server xanh.
-- PR B #1501 `claude/cdt-thong-tin-thang` đầu 5eb0ef01: bot `investors` + lịch GenBid-Bot.ps1 + màn địa chỉ / ngày lấy / link nguồn; CI 7/7 xanh (bot, bot-ps, bot-ps-win, api, web, server).
-- Đọc trang thật trên Actions (nhánh thử `claude/thu-cdt-muasamcong`, chỉ đọc): 5 mã OK, 15,6 s/đơn vị; 765 mã → lượt đầu ≈ 3,3 h; ≈ 0,6 MB Supabase.
-- Báo cáo: `nghiem-thu/chu-dau-tu-thang.md` + ảnh `nghiem-thu/chu-dau-tu-thang/`.
-- Chờ Khoa: (1) làm mới bản > 30 ngày (brief) ↔ bộ nhớ #1496 "chỉ CĐT mới": đã làm theo #1496, biến `GENBID_INVESTOR_REFRESH_DAYS` mặc định tắt; (2) bù Phân tích hằng tháng cho mục yêu cầu: chưa làm; (3) feed không có investorCode; (4) xác nhận link nguồn ngoài SHOW_SRC.
-- Bị chặn: `send_message` về điều phối bị từ chối (phiên điều phối chạy trên máy, phiên này không được nối). Nhánh thử `claude/thu-cdt-muasamcong` chưa xoá (để điều phối xem; xoá khi không cần).
+- 2026-12-12 ~11:55 UTC — XONG lần 2 (đính chính điều phối 11:00 / 11:07). Hai PR NHÁP, CI 7/7 xanh, sạch với main. Đang CHỜ #1505 merge để gộp main (giữ cả hai bên) rồi chạy lại investor*.spec.
+- PHIÊN SOÁT LƯU Ý: 9f72dd0f / 5eb0ef01 đã CŨ. Đầu mới: #1497 = ab908dba, #1501 = db15c407. Thay đổi sau hai SHA cũ KHÔNG chỉ là gộp main (gộp #1490 là phần nhỏ):
+- #1497 (9f72dd0f→ab908dba): Phân tích dùng cho cả gói đã đóng; dòng ngày dữ liệu mới nhất / lịch sử thầu đọc lần cuối / số gói thiếu chữ; luật phụ kiện (ACCESSORY2 / NOT_ACCESSORY: +6 / −26 phần); bot `reqfill` mỗi tháng (history + Chương V gói thiếu chữ, KHÔNG AI) + GenBid-Bot.ps1 + Pester + api reqfillround.
+- #1501 (5eb0ef01→db15c407): bỏ lịch tháng, chỉ mã chưa có doc (lấy một lần + chủ đầu tư mới sau Sync), mã lỗi thử lại 7 ngày, `investors:new` + checkedSync; chữ màn "Chưa lấy (… sau lượt Sync)".
+- Khoa đã quyết (điều phối 11:49): (1) không làm mới — đúng bản hiện tại; (2) KHÔNG tự bù Phân tích bằng AI — `reqfill` chỉ đếm aiPending, không gọi Claude; (3) investorCode gói đang mở: việc sau; (4) cho hiện link trang đơn vị muasamcong.
+- #1497 và #1501 xung đột nhau (GenBid-Bot.ps1, ingest.js, requests.js, investor.js): PR merge sau phải gộp main.
+- Báo cáo: `nghiem-thu/chu-dau-tu-thang.md` + `.tsv` + ảnh. Bị chặn: `send_message` về điều phối bị từ chối.
