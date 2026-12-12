@@ -206,7 +206,7 @@ td.locc{white-space:normal!important;min-width:90px;max-width:130px}
 .aicon.mut{background:var(--panel2);color:var(--dim);border:1px solid var(--line)}
 .aline{margin-top:5px;display:flex}
 .closed-at{color:var(--rose)!important}
-.pline{color:var(--mint);font-weight:600;margin-top:4px}.mprice{display:none}.fline{color:var(--dim);font-size:12.5px;margin-top:2px}.mform{display:none}.lrline{margin-top:4px}
+.pline{color:var(--mint);font-weight:600;margin-top:4px}.mprice{display:none}.fline{color:var(--dim);font-size:12.5px;margin-top:2px}.mform{display:none}.lrline{margin-top:4px}.chip.lrchip{background:#db2777;color:#fff}.chip.mlr{display:none}
 .bpline{color:var(--cyan);font-weight:600;margin-top:2px}
 .stepbtns{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
 /* Each move button takes the colour of the stage it moves to (st-* class). */
@@ -508,7 +508,8 @@ details.sec>div{margin-top:10px}
   table.grid .mstage{display:inline-block;margin-left:8px;vertical-align:middle}
   table.grid td.c-no .closed-at,table.grid td.c-no .tleft{display:inline-block}
   table.grid td.c-no .tleft{margin:0 0 0 8px}
-  table.grid td.c-name .dprice{display:none}
+  table.grid td.c-name .dprice,table.grid td.c-name .lrline{display:none}
+  table.grid td.c-no .chip.mlr{display:inline-flex;margin-left:4px;padding:1px 6px;font-size:10.5px;vertical-align:middle}
   table.grid td.c-no .mprice{display:block;margin:3px 0 1px}
   table.grid td.c-no .mprice>div{margin-top:0}
   table.grid td.c-offerer,table.grid td.c-cap,table.grid td.c-loc{grid-column:1/-1}
@@ -1191,11 +1192,13 @@ const formOf = (t) => BID_FORM[t.bidForm] || t.bidForm || "";
 const formLine = (t) => (formOf(t) ? h`<div class="fline">${formOf(t)}</div>` : "");
 const mForm = (t) => (formOf(t) ? h`<div class="mform" data-l="Hình thức">${formOf(t)}</div>` : "");
 const noteOf = (t) => String(state.tracked[t._key]?.note || "").trim();
-// Gói có yêu cầu làm rõ E-HSMT (lamro/<TBMT>, Khoa 12/12/2026): nhãn dưới hình thức đấu thầu ở cột Tên gói thầu. Ngoài .dprice, vì
-// điện thoại ẩn khối đó (hình thức nằm ở ô Chủ đầu tư).
+// Gói có yêu cầu làm rõ E-HSMT (lamro/<TBMT>, Khoa 12/12/2026): nhãn dưới hình thức đấu thầu ở cột Tên gói thầu. Trên điện thoại
+// nhãn nằm cạnh nút copy mã gói (.mlr), dòng dưới tên ẩn đi.
 const lamroOf = (t) => state.lamro?.[t._key]?.items || [];
-const lamroText = (t) => { const n = lamroOf(t).length; return n ? "Làm rõ E-HSMT" + (n > 1 ? ` (${n})` : "") : ""; };
-const lamroLine = (t) => (lamroOf(t).length ? h`<div class="lrline"><span class="chip run" title="Xem nội dung ở tab Tổng quan">${lamroText(t)}</span></div>` : "");
+const LAMRO_LABEL = "Có y/c làm rõ HSMT"; // điện thoại: không kèm số, cho vừa một hàng với mã gói
+const lamroText = (t) => { const n = lamroOf(t).length; return n ? LAMRO_LABEL + (n > 1 ? ` (${n})` : "") : ""; };
+const lamroChip = (t, cls = "") => (lamroOf(t).length ? h`<span class="chip lrchip ${cls}" title="Xem nội dung ở tab Tổng quan">${cls ? LAMRO_LABEL : lamroText(t)}</span>` : "");
+const lamroLine = (t) => (lamroOf(t).length ? h`<div class="lrline">${raw(lamroChip(t))}</div>` : "");
 const noteLine = (t) => (noteOf(t) ? h`<div class="nline">${noteOf(t)}</div>` : "");
 const mNote = (t) => (noteOf(t) ? h`<div class="mnote" data-l="Ghi chú">${noteOf(t)}</div>` : "");
 const mPrice = (t) => { const p = priceLine(t); return p ? `<div class="mprice">${p}</div>` : ""; };
@@ -1477,9 +1480,9 @@ const COLS = [
   // Mã Số sorts by the posting date (Đăng), then the number: the number alone is not posting order (Khoa, 2026-11-03).
   { k: "no", label: "Mã Số", cls: "noc", val: (t) => `${pubOf(t)}|${isProject(t) ? projectNo(t) : t.notifyNo || ""}`, text: (t) => `${isProject(t) ? projectNo(t) : t.notifyNo || ""} ${fmtDate(pubOf(t))} ${fmtDate(t.bidCloseDate)}`,
     cell: (t) => { if (isProject(t)) return h`<span class="kcell st-project">${projectNo(t)}</span>${raw(copyCodeBtn(projectNo(t), "cc-d"))}${raw(mStage(t))}${raw(copyCodeBtn(projectNo(t), "cc-m"))}<div class="src num">Tạo ${fmtDate(t.addedAt) || "—"}</div>`;
-      const tl = timeLeft(t.bidCloseDate); return h`<a class="kcell tlink st-${shownStage(t).key}" href="${statusLink(t)}" target="_blank" rel="noopener" title="${statusLinkTitle(t)}">${t.notifyNo || "Mở trang"} ↗</a>${raw(copyCodeBtn(t.notifyNo, "cc-d"))}${raw(t.isManual ? ' <span class="badge">Thêm tay</span>' : "")}${raw(mStage(t))}${raw(copyCodeBtn(t.notifyNo, "cc-m"))}${raw(mPrice(t))}
+      const tl = timeLeft(t.bidCloseDate); return h`<a class="kcell tlink st-${shownStage(t).key}" href="${statusLink(t)}" target="_blank" rel="noopener" title="${statusLinkTitle(t)}">${t.notifyNo || "Mở trang"} ↗</a>${raw(copyCodeBtn(t.notifyNo, "cc-d"))}${raw(t.isManual ? ' <span class="badge">Thêm tay</span>' : "")}${raw(mStage(t))}${raw(copyCodeBtn(t.notifyNo, "cc-m"))}${raw(lamroChip(t, "mlr"))}${raw(mPrice(t))}
       <div class="src num">Đăng ${fmtDate(pubOf(t)) || "—"}</div><div class="src num closed-at">Đóng ${fmtDate(t.bidCloseDate) || "—"}</div>${raw(isCancelled(t) ? '<div class="tleft closed-at">Đã hủy TBMT</div>' : stageOf(t) === "dropped" ? "" : tl ? h`<div class="tleft ${tl.urgent ? "urgent" : ""}">${tl.text}</div>` : "")}`; } },
-  { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${lamroText(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}</div>${raw(lamroLine(t))}<div class="dprice">${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
+  { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${lamroText(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}${raw(lamroLine(t))}${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
   { k: "offerer", label: "Chủ Đầu Tư", pick: true, cls: "org", val: (t) => t.investorName || offererOf(t)?.text || "", cell: (t) => { const v = t.investorName || offererOf(t)?.text; return (v ? h`${v}` : '<span class="muted">Chưa có</span>') + mForm(t); } },
   { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); if (c) return h`<span class="cap">${c.text}</span>`; if (capScan.pending.has(t._key)) return '<span class="muted small">Đang đọc HSMT...</span>'; const a = analysisOf(t._key), ae = analysisReqError(t._key) || (a?.status === "done" ? analysisEmptyWhy(a) : ""); return ae ? h`<span class="chip warn" title="${ae}">Phân tích lỗi</span>` : '<span class="muted">Chưa rõ</span>'; } },
   { k: "stage", label: "Trạng thái", pick: true, val: (t) => TABS.find((x) => x.key === tabOf(t))?.label, cell: (t) => { const st = stageOf(t), p = stepPrev(t), n = stepNext(t), drop = movesOf(t).includes("dropped");
@@ -2691,8 +2694,7 @@ function biddersHtml(t) {
   const hb = state.bidders[t._key] ? histBidders(t._key) : null, digits = (v) => String(v || "").replace(/\D/g, "");
   const goodsOf = (x) => x.goods || (x.won && hb?.list.find((y) => y.goods && digits(y.taxCode) === digits(x.taxCode))?.goods) || null;
   const num = (v) => (v == null || isNaN(v) ? "" : Number(v).toLocaleString("vi-VN"));
-  const body = list.length ? h`<div class="tablewrap"><table class="bdtbl"><thead><tr><th>#</th><th>Nhà thầu</th><th>MST</th><th>Giá dự thầu</th></tr></thead><tbody>${raw(list.map((x, i) => h`<tr class="${OUR_RE.test(x.name || "") ? "us" : ""}"><td class="num c-rk">${x.rank ?? i + 1}</td><td><span class="rk">${x.rank ?? i + 1}. </span>${raw(bdNameLink(x))}${raw(x.won ? ' <span class="chip ok">Trúng thầu</span>' : "")}${raw(x.note ? h`<div class="src">${x.note}</div>` : "")}${raw(goodsOf(x) ? bdGoodsHtml(goodsOf(x)) : "")}</td><td class="num" data-l="MST">${x.taxCode || ""}</td><td class="num" data-l="Giá dự thầu">${num(x.priceAfterDiscount ?? x.bidPrice)}</td></tr>`).join(""))}</tbody></table></div>
-    <div class="muted small">${list.length} nhà thầu${n && n !== list.length ? ` (muasamcong ghi ${n} nhà thầu dự thầu)` : ""} · đọc từ ${b.source || "biên bản mở thầu"} lúc ${fmtDate(b.at)}</div>`
+  const body = list.length ? h`<div class="tablewrap"><table class="bdtbl"><thead><tr><th>#</th><th>Nhà thầu</th><th>MST</th><th>Giá dự thầu</th></tr></thead><tbody>${raw(list.map((x, i) => h`<tr class="${OUR_RE.test(x.name || "") ? "us" : ""}"><td class="num c-rk">${x.rank ?? i + 1}</td><td><span class="rk">${x.rank ?? i + 1}. </span>${raw(bdNameLink(x))}${raw(x.won ? ' <span class="chip ok">Trúng thầu</span>' : "")}${raw(x.note ? h`<div class="src">${x.note}</div>` : "")}${raw(goodsOf(x) ? bdGoodsHtml(goodsOf(x)) : "")}</td><td class="num" data-l="MST">${x.taxCode || ""}</td><td class="num" data-l="Giá dự thầu">${num(x.priceAfterDiscount ?? x.bidPrice)}</td></tr>`).join(""))}</tbody></table></div>`
     : h`<div class="muted small">Chưa có biên bản mở thầu${n ? ` (muasamcong ghi ${n} nhà thầu dự thầu)` : ""}.</div>`;
   // Before muasamcong posts the result the list is only the bid-opening minutes: say so, so the lowest price is not read as
   // the winner (Khoa, 2026-11-11).
@@ -2702,15 +2704,20 @@ function biddersHtml(t) {
 }
 // Báo cáo đánh giá E-HSDT (BCĐG) of a tender we bid on: the worker keeps the file in the private bucket "bcdg" (api/bcdg.js) and
 // bcdg/<TBMT> holds the list and `reason`, the lines of the report around our name ("" when none was found; no AI, Khoa 2026-11-12).
+// The decision approving the result (quyết định phê duyệt KQLCNT, Khoa 12/12/2026) is in the same list, with kind "decision".
 function bcdgHtml(key) {
-  const d = state.bcdg?.[key], all = d?.files || [], files = all.filter((f) => f.path);
+  const d = state.bcdg?.[key], isDec = (f) => f.kind === "decision", all = (d?.files || []).filter((f) => !isDec(f)), files = all.filter((f) => f.path);
   if (!d) return "";
   const mb = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
   // The file name is a source: only its size and number are shown, the name goes with SHOW_SRC.
-  const rows = files.map((f, i) => h`<button class="btn sm" data-bcdg="${f.path}" data-name="${f.name}" ${raw(SHOW_SRC ? h`title="${f.name}"` : "")} style="display:inline-flex;align-items:center;gap:6px">${raw(/\.pdf$/i.test(f.name || "") ? PDF_SVG : "")}Tải báo cáo đánh giá${files.length > 1 ? " " + (i + 1) : ""} · ${mb(f.size || 0)}</button>`).join(" ");
-  const big = all.filter((f) => f.skipped).map((f) => h`<span class="muted small">${SHOW_SRC ? f.name + ": " : ""}${f.skipped}</span>`).join(" ");
+  const btns = (list, label) => list.map((f, i) => h`<button class="btn sm" data-bcdg="${f.path}" data-name="${f.name}" ${raw(SHOW_SRC ? h`title="${f.name}"` : "")} style="display:inline-flex;align-items:center;gap:6px">${raw(/\.pdf$/i.test(f.name || "") ? PDF_SVG : "")}${label}${list.length > 1 ? " " + (i + 1) : ""} · ${mb(f.size || 0)}</button>`).join(" ");
+  const bigs = (list) => list.filter((f) => f.skipped).map((f) => h`<span class="muted small">${SHOW_SRC ? f.name + ": " : ""}${f.skipped}</span>`).join(" ");
+  const line = (title, html) => h`<div class="row" style="flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px"><b class="small">${title}</b> ${raw(html)}</div>`;
+  const rows = btns(files, "Tải báo cáo đánh giá"), big = bigs(all);
+  const decs = d.files?.filter(isDec) || [], decHtml = [btns(decs.filter((f) => f.path), "Tải quyết định phê duyệt"), bigs(decs)].filter(Boolean).join(" ");
+  const dec = decHtml ? line("Quyết định phê duyệt KQLCNT", decHtml) : "";
   // Nothing in the store: the worker is still trying, or gave up.
-  if (!files.length && !big) return d.error ? h`<div class="muted small" style="margin-top:10px">${d.giveUp ? "Chưa lấy được báo cáo đánh giá E-HSDT (đã thử nhiều lần, mở trên muasamcong để xem)." : "Đang lấy báo cáo đánh giá E-HSDT."}</div>` : "";
+  if (!files.length && !big) return (d.error ? h`<div class="muted small" style="margin-top:10px">${d.giveUp ? "Chưa lấy được báo cáo đánh giá E-HSDT (đã thử nhiều lần, mở trên muasamcong để xem)." : "Đang lấy báo cáo đánh giá E-HSDT."}</div>` : "") + dec;
   const part = d.error && !d.giveUp ? h`<div class="muted small">Còn tệp chưa lấy được, bot sẽ thử lại.</div>` : "";
   // d.verdict (bot, Khoa 2026-11-12): "fail" = our part of the report says we did not pass, "pass" = we passed every step (then the
   // text is only the clarification of the E-HSDT, if any), "" or missing (old documents) = not known: shown as before.
@@ -2719,8 +2726,8 @@ function bcdgHtml(key) {
   const why = d.verdict === "pass"
     ? h`<div class="small" style="margin-top:6px">Đạt các bước đánh giá</div>${raw(d.reason ? h`<details class="bcdgwhy"><summary class="small">Nội dung làm rõ E-HSDT${scanNote}</summary>${raw(body(d.reason))}</details>` : "")}`
     : d.reason ? h`<details class="bcdgwhy" open><summary class="small">${d.verdict === "fail" ? "Lý do không đạt (trích báo cáo đánh giá)" : "Trích báo cáo đánh giá"}${scanNote}</summary>${raw(body(d.reason))}</details>`
-    : files.length ? h`<div class="muted small">Chưa trích được lý do từ báo cáo${d.scan ? " (bản scan)" : ""}, mở tệp để xem.</div>` : "";
-  return h`<div class="bcdg" style="margin-top:10px"><div class="row" style="flex-wrap:wrap;gap:6px;align-items:center"><b class="small">Báo cáo đánh giá E-HSDT</b> ${raw(rows)} ${raw(big)}</div>${raw(part)}${raw(why)}</div>`;
+    : "";
+  return h`<div class="bcdg">${raw(line("Báo cáo đánh giá E-HSDT", rows + " " + big))}${raw(part)}${raw(why)}${raw(dec)}</div>`;
 }
 async function openBcdgFile(path, name) {
   if (!window.genbidFetch) return;
