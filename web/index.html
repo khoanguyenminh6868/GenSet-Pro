@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/to-may.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script></head><body><title>GenBid Pro</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/to-may.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script><script src="/investor.js"></script></head><body><title>GenBid Pro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -545,7 +545,7 @@ details.sec>div{margin-top:10px}
         <button class="ibtn" id="refreshBtn" aria-label="Refresh" title="Đồng bộ: trong ứng dụng trên máy tính, lấy gói mới trực tiếp từ muasamcong; ở nơi khác chỉ tải lại danh sách đã lưu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
         <button class="ibtn" id="syncNewBtn" hidden aria-label="Chỉ lấy gói mới" title="Chỉ lấy các gói mới nhất từ muasamcong (so với gói mới nhất trong hệ thống), không kiểm tra hay cập nhật gói cũ"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button class="ibtn" id="cfgBtn" hidden aria-label="Cấu hình hệ thống" title="Cấu hình hệ thống (chỉ Superadmin)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
-        <span class="navbtns"><button class="btn sm" id="supBtn" title="Danh sách nhà cung cấp máy phát điện, có nguồn cho từng thông tin"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M4 21V11l5 3v-3l5 3V5h5v16"/><path d="M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1"/></svg>Nhà cung cấp</button><button class="btn sm" id="bdBtn" title="Các nhà thầu gói máy phát điện trên muasamcong: gói đã dự, giá dự thầu, trúng hay không"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.9-4 3.8-6.2 7.5-6.2s6.6 2.2 7.5 6.2"/></svg>Nhà thầu</button><button class="btn sm" data-catopen="engine" title="Thông số cấu hình: động cơ, bộ điều khiển, đầu phát rút từ dữ liệu của các nhà cung cấp"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3"/><path d="M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z"/><path d="M1 11v4"/></svg>Thông số</button></span></div>
+        <span class="navbtns"><button class="btn sm" id="supBtn" title="Danh sách nhà cung cấp máy phát điện, có nguồn cho từng thông tin"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M4 21V11l5 3v-3l5 3V5h5v16"/><path d="M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1"/></svg>Nhà cung cấp</button><button class="btn sm" id="bdBtn" title="Các nhà thầu gói máy phát điện trên muasamcong: gói đã dự, giá dự thầu, trúng hay không"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.9-4 3.8-6.2 7.5-6.2s6.6 2.2 7.5 6.2"/></svg>Nhà thầu</button><button class="btn sm" id="invBtn" title="Các chủ đầu tư gói máy phát điện: gói đã mời, gói đang mở, giá trúng so với giá gói, nhà thầu"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M2 10l10-6 10 6z"/><path d="M5 10v11M9.5 10v11M14.5 10v11M19 10v11"/></svg>Chủ đầu tư</button><button class="btn sm" data-catopen="engine" title="Thông số cấu hình: động cơ, bộ điều khiển, đầu phát rút từ dữ liệu của các nhà cung cấp"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3"/><path d="M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z"/><path d="M1 11v4"/></svg>Thông số</button></span></div>
     </div>
     <div class="bnote" id="bnote" role="status" hidden></div>
   </header>
@@ -1518,7 +1518,6 @@ const FUNNEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 const listReady = () => state.loaded.feed && state.loaded.deleted && state.loaded.seen && state.loaded.tracked && (state.loaded.hist || histQuiet);
 function renderGrid() {
   if (urlTender && findTender(urlTender)) { const k = urlTender; urlTender = null; openDrawer(k); return; }
-  if (urlInvestor && listReady()) { const n = urlInvestor; urlInvestor = null; drawerBack = []; openInvestor(n); }
   const box = $("#grid");
   if (!listReady()) { box.innerHTML = `<div class="loading">${progress("Đang tải danh sách gói thầu...")}</div>`; $("#count").textContent = ""; return; }
   const all = allTenders();
@@ -1680,35 +1679,26 @@ function openList(k) {
   renderTop();
 }
 // ---------- Chủ đầu tư (Khoa, 2026-11-09) ----------
-// Tapping Chủ đầu tư in Tổng quan opens a page of every tender that investor posted (open, closed and past ones from the
-// history), newest first; its own URL /#cdt/<tên>. It is a drawer list like the KPI lists (state.list = "inv:<tên>"),
-// so a tender opened from it comes back to it, and Back works the same.
-const invOf = (t) => t.investorName || offererOf(t)?.text || "";
-const invKey = (v) => fold(v).replace(/[^a-z0-9]+/g, " ").trim();
+// Chủ đầu tư (Khoa 12/12/2026: màn riêng ngang hàng Nhà thầu, mã ở web/investor.js). Bấm tên chủ đầu tư ở chi tiết gói, link
+// cũ /#cdt/<tên> và danh sách "inv:<tên>" cũ đều mở màn này (trước đây là một danh sách trong ngăn kéo).
 const invHref = (name) => "#cdt/" + encodeURIComponent(name);
-const invOfUrl = () => (location.hash.startsWith("#cdt/") ? decodeURIComponent(location.hash.slice(5)) : null);
-let urlInvestor = null; // the investor of the URL, until the list is loaded (renderGrid)
-function openInvestor(name) {
-  state.list = "inv:" + name; state.open = null;
-  if (invOfUrl() !== name) try { history.replaceState(history.state, "", invHref(name)); } catch {}
-  const k = invKey(name);
-  const items = allTenders().filter((t) => !isProject(t) && invKey(invOf(t)) === k).sort((a, b) => (pubOf(b) || "").localeCompare(pubOf(a) || "") || String(b.notifyNo || "").localeCompare(String(a.notifyNo || "")));
-  $("#drawer").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false"); $("#scrim").hidden = false;
-  $("#dtabs").hidden = true;
-  $("#dmeta").innerHTML = h`<span class="eyebrow">Chủ đầu tư · ${items.length} gói</span>`;
-  $("#dtitle").textContent = name;
-  const by = {}; for (const t of items) { const s = shownStage(t); (by[s.key] ||= { label: s.label, n: 0 }).n++; }
-  $("#dbody").innerHTML = items.length ? h`<div class="invsum">${raw(Object.entries(by).map(([k2, v]) => h`<span class="stage st-${k2} small">${v.label}: ${v.n}</span>`).join(""))}</div>` + items.map((t) => { const tl = isClosed(t) ? null : timeLeft(t.bidCloseDate), c = capacityOf(t); return h`<button class="lrow" data-openkey="${t._key}">
-      <span class="row" style="gap:8px"><span class="kcell st-${shownStage(t).key}">${t.notifyNo || t._key}</span><span class="stage st-${shownStage(t).key} small">${shownStage(t).label}</span>${raw(tl ? h`<span class="tleft ${tl.urgent ? "urgent" : ""}" style="margin:0">${tl.text}</span>` : "")}<span class="muted small num">Đăng ${fmtDate(pubOf(t), false) || "—"}</span></span>
-      <span>${t.bidName}</span><span class="src">${[c?.text, priceShort(t.estimatedPrice), formOf(t), locOf(t)].filter(Boolean).join(" · ")}</span>${raw((t.result?.winners || []).length ? h`<span class="src">Trúng: ${t.result.winners.map((w) => w.name + (w.price ? " · " + priceShort(w.price) : "")).join("; ")}</span>` : "")}${raw(noteOf(t) ? h`<span class="nline">${noteOf(t)}</span>` : "")}</button>`; }).join("")
-    : '<div class="empty">Không có gói nào của chủ đầu tư này.</div>';
-  renderTop();
-}
-function openInvestorFromUrl() {
-  const name = invOfUrl();
-  if (!name || state.list === "inv:" + name) return;
-  if (listReady()) { urlInvestor = null; drawerBack = []; openInvestor(name); } else urlInvestor = name;
-}
+const invOfUrl = () => (location.hash.startsWith("#cdt/") ? window.GenbidInvestor.decodeHash(location.hash.slice(5)) : null);
+let invScr = null;
+// Tạo lúc dùng lần đầu: các hàm vẽ (mBanner, filtToggle…) khai báo sau đoạn này trong tệp.
+const INV = () => (invScr ||= window.GenbidInvestor.screen({
+  h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
+  load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
+  tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted],
+  bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
+  // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
+  openTender: (key, back) => {
+    if (!findTender(key)) { window.open(keyLink(key), "_blank", "noopener"); return; }
+    $("#ov").hidden = true; $("#mdl").innerHTML = ""; if (screenOfUrl()) setScreenUrl(); openDrawer(key, "", back);
+  },
+}));
+function openInvestor(name) { INV().open(name || null); }
+function openInvestorFromUrl() { if (invOfUrl()) INV().fromUrl(); }
 window.addEventListener("hashchange", () => navHashOk() && openInvestorFromUrl());
 // Each tender has its own URL in the app (Khoa, 2026-11-03): /#goi/<TBMT> opens its drawer, once the data has it.
 const tenderHref = (key) => "#goi/" + encodeURIComponent(key);
@@ -1739,6 +1729,7 @@ function closeDrawer() {
   state.open = null; state.list = null; $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden", "true"); $("#scrim").hidden = true; renderGrid();
   drawerBack = [];
   if (r && "id" in r) openBidders(r.id, r.scroll);
+  if (r && "inv" in r) INV().open(r.inv, r.scroll);
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
 let drawerSig = "";
@@ -3516,12 +3507,13 @@ let supOpenId = null;
 // Where the supplier / catalog list was scrolled when a detail opened, so "← Danh sách" comes back to the same row (Khoa, 2026-10-29).
 const listScroll = { sup: 0, cat: 0 };
 const mScroll = () => $("#mdl .mscroll") || $("#mdl");
-const MB_ICON = { quote: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4.5A1.5 1.5 0 0 1 5.5 3H19v16H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M4 20.5A1.5 1.5 0 0 0 5.5 22H19v-3\"/><path d=\"M9 7h6M9 11h6M9 15h3\"/></svg>", bd: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5\"/><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2\"/></svg>", sup: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18\"/><path d=\"M4 21V11l5 3v-3l5 3V5h5v16\"/><path d=\"M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1\"/></svg>", cat: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M12 4v3\"/><path d=\"M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z\"/><path d=\"M1 11v4\"/></svg>" };
+const MB_ICON = { inv: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18M2 10l10-6 10 6z\"/><path d=\"M5 10v11M9.5 10v11M14.5 10v11M19 10v11\"/></svg>", quote:"<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4.5A1.5 1.5 0 0 1 5.5 3H19v16H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M4 20.5A1.5 1.5 0 0 0 5.5 22H19v-3\"/><path d=\"M9 7h6M9 11h6M9 15h3\"/></svg>", bd: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5\"/><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2\"/></svg>", sup: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18\"/><path d=\"M4 21V11l5 3v-3l5 3V5h5v16\"/><path d=\"M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1\"/></svg>", cat: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M12 4v3\"/><path d=\"M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z\"/><path d=\"M1 11v4\"/></svg>" };
 // Each screen has its own URL (Khoa, 2026-11-02): /#nha-cung-cap, /#dong-co, /#dau-phat, /#bo-dieu-khien; its logo links there.
-const SCREEN_HASH = { sup: "nha-cung-cap", engine: "dong-co", alternator: "dau-phat", controller: "bo-dieu-khien", genset: "to-may", bd: "nha-thau" };
-const screenOfUrl = () => Object.keys(SCREEN_HASH).find((k) => location.hash === "#" + SCREEN_HASH[k]);
+// Chủ đầu tư (web/investor.js, Khoa 12/12/2026): danh sách /#chu-dau-tu, một chủ đầu tư /#cdt/<tên> (link cũ của ngăn kéo).
+const SCREEN_HASH = { sup: "nha-cung-cap", engine: "dong-co", alternator: "dau-phat", controller: "bo-dieu-khien", genset: "to-may", bd: "nha-thau", inv: "chu-dau-tu" };
+const screenOfUrl = () => Object.keys(SCREEN_HASH).find((k) => location.hash === "#" + SCREEN_HASH[k]) || (location.hash.startsWith("#cdt/") ? "inv" : undefined);
 const setScreenUrl = (k) => { try { history.replaceState(history.state, "", k ? "#" + SCREEN_HASH[k] : location.pathname + location.search); } catch {} };
-function openScreenFromUrl() { const k = screenOfUrl(); if (k === "sup") openSuppliers(); else if (k === "bd") openBidders(); else if (k) openCatalog(k); }
+function openScreenFromUrl() { const k = screenOfUrl(); if (k === "sup") openSuppliers(); else if (k === "bd") openBidders(); else if (k === "inv") INV().fromUrl(); else if (k) openCatalog(k); }
 window.addEventListener("hashchange", () => navHashOk() && openScreenFromUrl());
 // The supplier database (~7 MB of spec tables) is read once a tender, the Nhà cung cấp screen or a catalog opens,
 // not with the list.
@@ -5548,6 +5540,7 @@ function loadHist() {
       state.bidhist = next; histIdx = null; state.loaded.hist = true; res();
       renderSoon();
       if ($("#bdBody")) renderBidders();
+      invScr?.refresh();
     }, () => { state.bidhist ||= {}; state.loaded.hist = true; res(); renderAll(); });
   }));
 }
@@ -5911,17 +5904,17 @@ function modal(html, onMount, cls = "") {
 // (an entry pushed without a tap is skipped by Chrome's Back), holding what was open and where it was scrolled. A step
 // closed with the page's own buttons (X, ← Danh sách, Escape) takes its entry away. The first entry stays behind the home
 // screen, so Back never leaves the page (behind it was the Google sign-in, whose replay is a 400).
-const NAV_HOME = { open: null, dtab: "info", list: null, back: [], scr: null, sup: null, bd: null, cat: null, catOpen: null, catFrom: null, dscroll: 0, mscroll: 0 };
+const NAV_HOME = { open: null, dtab: "info", list: null, back: [], scr: null, sup: null, bd: null, inv: null, cat: null, catOpen: null, catFrom: null, dscroll: 0, mscroll: 0 };
 function navSnap() {
-  const scr = $("#ov").hidden ? null : $("#supBody") ? "sup" : $("#bdBody") ? "bd" : $("#catBody") ? "cat" : "dlg";
+  const scr = $("#ov").hidden ? null : $("#supBody") ? "sup" : $("#bdBody") ? "bd" : $("#invBody") ? "inv" : $("#catBody") ? "cat" : "dlg";
   return { open: state.open, dtab: state.dtab, list: state.list, back: drawerBack.slice(), scr,
-    sup: scr === "sup" ? supOpenId : null, bd: scr === "bd" ? bdOpenId : null,
+    sup: scr === "sup" ? supOpenId : null, bd: scr === "bd" ? bdOpenId : null, inv: scr === "inv" ? INV().current() : null,
     cat: scr === "cat" ? catView.kind : null, catOpen: scr === "cat" ? catView.open : null, catFrom: scr === "cat" ? catFrom : null,
     dscroll: $("#dbody").scrollTop, mscroll: scr ? mScroll().scrollTop : 0, url: location.href };
 }
 // The drawer's own back chain is part of the step: a tender opened from a screen over the same tender (Nhà thầu → its
 // first tender is often the one it was opened from) is a new step, not a Back to the one under it.
-const navKey = (s) => JSON.stringify([s.open, s.list, s.scr, s.sup, s.bd, s.cat, s.catOpen, (s.back || []).length]);
+const navKey = (s) => JSON.stringify([s.open, s.list, s.scr, s.sup, s.bd, s.inv, s.cat, s.catOpen, (s.back || []).length]);
 // navStack mirrors this page's history entries; 0 is the page's first entry, 1 the home screen pushed on the first tap.
 // navDirect: the page was opened straight on a step (a link #goi/<TBMT>, #cdt/…, #nha-thau…); entry 1 is then that step and
 // entry 0 stands for the home screen. Back from the step shows the home screen and goes forward again (entry 0 stays behind
@@ -5959,6 +5952,7 @@ function navRestore(s) {
   if (state.open || state.list) $("#dbody").scrollTop = s.dscroll || 0;
   if (s.scr === "sup") { if ($("#supBody")) { supOpenId = s.sup; renderSuppliers(); } else openSuppliers(s.sup); }
   else if (s.scr === "bd") { if ($("#bdBody")) { bdOpenId = s.bd; renderBidders(); } else openBidders(s.bd, s.mscroll); }
+  else if (s.scr === "inv") INV().restore(s.inv, s.mscroll);
   else if (s.scr === "cat") { if ($("#catBody") && catView.kind === s.cat) { catView.open = s.catOpen; catFrom = s.catFrom; renderCatalog(); } else openCatalog(s.cat, s.catOpen, s.catFrom); }
   if (s.scr && s.scr !== "dlg") mScroll().scrollTop = s.mscroll || 0;
   navStack[navAt] = { ...navSnap(), dscroll: s.dscroll, mscroll: s.mscroll };
@@ -6032,10 +6026,11 @@ document.addEventListener("click", async (e) => {
   if (e.target.closest("#cfgBtn")) { openAiConfig(); return; }
   if (e.target.closest("#supBtn")) { openSuppliers(); return; }
   if (e.target.closest("#bdBtn")) { openBidders(); return; }
+  if (e.target.closest("#invBtn")) { INV().open(); return; }
   const bdo = e.target.closest("[data-bdopen]");
   if (bdo && [null, bdo].includes(e.target.closest("a[href]"))) { e.preventDefault(); if ($("#bdBody")) { if (!bdOpenId) listScroll.bd = mScroll().scrollTop; bdOpenId = bdo.dataset.bdopen; renderBidders(); mScroll().scrollTop = 0; } else openBidders(bdo.dataset.bdopen); return; }
   const inv = e.target.closest("[data-invopen]");
-  if (inv && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)) { e.preventDefault(); if (state.open) drawerBack = [...drawerBack, { key: state.open, tab: state.dtab, scroll: $("#dbody").scrollTop }]; openInvestor(inv.dataset.invopen); $("#dbody").scrollTop = 0; return; }
+  if (inv && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)) { e.preventDefault(); openInvestor(inv.dataset.invopen); return; }
   const bdt = e.target.closest("[data-bdtender]");
   if (bdt) { e.preventDefault(); const back = { id: bdOpenId, scroll: mScroll().scrollTop }; $("#ov").hidden = true; $("#mdl").innerHTML = ""; if (screenOfUrl()) setScreenUrl(); openDrawer(bdt.dataset.bdtender, "", back); return; }
   // A tender in Giá gợi ý opens in the drawer; closing it comes back to this tab (a new browser tab keeps the link).
@@ -6368,7 +6363,7 @@ async function refreshAll() {
 }
 document.addEventListener("keydown", (e) => { const k = e.target.closest?.("[data-kpi]"); if (k && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openList(k.dataset.kpi); } const ks = e.target.closest?.("[data-kstat]"); if (ks && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openBidders(ks.dataset.kstat || null); } });
 
-function renderAll() { renderTop(); renderGrid(); if (state.open) renderDrawer(false); }
+function renderAll() { renderTop(); renderGrid(); if (state.open) renderDrawer(false); if (invScr) invScr.refresh(); }
 // Bidding closes while the page is open: once a minute, move tenders whose deadline just passed to Đã đóng.
 let closedSig = "";
 setInterval(() => {

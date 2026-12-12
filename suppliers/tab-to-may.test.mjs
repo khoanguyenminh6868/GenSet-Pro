@@ -66,5 +66,10 @@ test("chữ trên màn: mức công suất, bản trần / vỏ, thiếu đơn v
   const html = TM.detailHtml({ sid: "a" }, { fields: { weight: [{ value: 3300, unit: "kg", raw: "3300 SRCQ", src: { n: 7, table: 1, row: 2 } }] } }, { srcUrl: () => "https://x/7" });
   assert.match(html, /Nguồn \[7\]/);
   assert.doesNotMatch(html, /SRCQ|<q>/);
+  assert.match(html, /href="https:\/\/x\/7"/);
+  // Địa chỉ không phải http(s) thì chỉ còn chữ "Nguồn [7]", không thành link (soát #1490, K1).
+  const bad = TM.detailHtml({ sid: "a" }, { fields: { weight: [{ value: 3300, unit: "kg", src: { n: 7 } }] } }, { srcUrl: () => "javascript:alert(1)" });
+  assert.match(bad, /Nguồn \[7\]/);
+  assert.doesNotMatch(bad, /javascript:|href="[^#]/);
   assert.match(html, /Trường chưa có giá trị \(34\): để trống/);
 });

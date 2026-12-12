@@ -111,7 +111,8 @@ jobs:
               n=$(printf '%s\n' "$line" | sed -nE "s/^${id}: ([0-9]+) trang đọc.*/\1/p")
               if [ -z "$n" ] || [ "$n" = 0 ]; then echo "::warning title=${id} (${f})::${line}"; else total=$((total + n)); fi
             done
-            if [ -z "$lines" ]; then continue; fi
+            # No pass file at all (both passes skipped, or the crawl step broke before writing one): said, not silent.
+            [ -n "$lines" ] || lines="${id}: không có tệp kết quả của lượt nào (pass1.txt / pass2.txt)"$'\n'
             if [ "$total" = 0 ]; then
               bad=1
               echo "::error title=${id}: 0 trang đọc::$(printf '%s' "$lines" | tr '\n' ' ')"

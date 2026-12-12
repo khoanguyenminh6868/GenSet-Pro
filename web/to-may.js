@@ -230,7 +230,8 @@
     const fields = std?.fields || {};
     const srcHtml = (s) => {
       if (!s || s.n == null) return "";
-      const url = env.srcUrl ? env.srcUrl(env.sid || row?.sid, s.n) : "";
+      const u = String((env.srcUrl ? env.srcUrl(env.sid || row?.sid, s.n) : "") ?? "").trim();
+      const url = /^https?:\/\/[^\s]/i.test(u) ? u : "";   // như safeUrl của trang: chỉ http(s) mới thành link
       return url ? ` <a class="tmsrc small" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(url)}">Nguồn [${esc(s.n)}]</a>` : ` <span class="tmsrc small muted">Nguồn [${esc(s.n)}]</span>`;
     };
     const PART = { engine_model: "engine", alternator_model: "alternator", controller_model: "controller" };

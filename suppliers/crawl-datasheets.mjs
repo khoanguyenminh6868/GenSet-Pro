@@ -113,21 +113,29 @@ async function download(url) {
   return { url: r.url || url, pdf: false, html, text: htmlToText(html) };
 }
 
-async function crawl(id) {
-  const specFile = path.join(ROOT, "specs", `${id}.json`), recFile = path.join(ROOT, "cn", `${id}.json`);
+// One supplier. `root` (the suppliers folder) and the readSheets options (getPage, getDoc…) are for the tests.
+export async function crawl(id, { root = ROOT, ...opts } = {}) {
+  const specFile = path.join(root, "specs", `${id}.json`), recFile = path.join(root, "cn", `${id}.json`);
   if (!fs.existsSync(specFile) || !fs.existsSync(recFile)) return { id, pages: 0, sheets: 0, rows: 0 };
   const rec = JSON.parse(fs.readFileSync(recFile, "utf8"));
   if (!rec.website) return { id, pages: 0, sheets: 0, rows: 0 };
   const pages = [...new Set(JSON.parse(fs.readFileSync(specFile, "utf8")).map((t) => t.url))];
-  const r = await readSheets({ id, pages, deadline: Date.now() + SOFT_MS });
+  const r = await readSheets({ id, pages, deadline: Date.now() + SOFT_MS, ...opts });
   const { found, saved, read, tried, failed } = r, more = { fails: r.fails, ended: r.ended, left: r.left, pagesLeft: r.pagesLeft, why: r.why };
   scans.push(...r.scans);
+  const outFile = path.join(root, "datasheets", `${id}.json`), dir = path.join(root, "sources", id);
+  const old = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")) : [];
+  const oldRows = old.reduce((a, t) => a + t.rows.length, 0);
+  // A run that did not read everything (a site ended early, the time or link guard, links / pages that failed) keeps
+  // each old datasheet it did not download again, as crawl-specs keeps pages (soát #1478 lần 2 N2: the old datasheets
+  // were all removed as soon as the new ones made up the number of lines).
+  if (failed || r.left || r.pagesLeft || r.ended.length) {
+    const back = carrySheets(old, r.got, r.next, (m) => { const f = path.join(dir, `${m}.md`); return fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null; });
+    found.push(...back.found); saved.push(...back.pages); more.carried = back.pages.length;
+  }
   const rows = found.reduce((a, t) => a + t.rows.length, 0);
-  const outFile = path.join(ROOT, "datasheets", `${id}.json`);
-  const oldRows = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")).reduce((a, t) => a + t.rows.length, 0) : 0;
   // A site that is down or blocks the crawl never wipes the datasheets found before.
   if (rows < oldRows || !rows) return { id, read, tried, failed, sheets: saved.length, rows, kept: oldRows || null, ...more };
-  const dir = path.join(ROOT, "sources", id);
   // Only the datasheets (1001–1999): internet finds (2001+), controller pages (3001+) and OCR (4001+) stay (2026-11-04).
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (isSheetNo(fileNo(f))) fs.rmSync(path.join(dir, f));
   fs.mkdirSync(dir, { recursive: true });
@@ -145,7 +153,7 @@ async function crawl(id) {
 export async function readSheets({ id, pages, getPage = get, getDoc = download, max = MAX, guard = LINK_GUARD, deadline = Infinity, retry = RETRY_MS, inARow = IN_A_ROW }) {
   // Links are followed on the site of the page they are on (a record with otherWebsites has pages on two sites).
   const hostOf = (u) => new URL(u).hostname.replace(/^www\.|^m\./, "");
-  const seen = new Set(), leftLinks = new Set(), found = [], saved = [], scans = [], fails = new Map(), ended = new Map(), answered = new Set(), row = new Map();
+  const seen = new Set(), got = new Set(), leftLinks = new Set(), found = [], saved = [], scans = [], fails = new Map(), ended = new Map(), answered = new Set(), row = new Map();
   let n = FIRST, read = 0, tried = 0, failed = 0, pagesLeft = 0;
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const time = () => Date.now() < deadline;
@@ -178,6 +186,7 @@ export async function readSheets({ id, pages, getPage = get, getDoc = download, 
       if (tried >= max || tried >= guard || !time() || ended.has(lh)) { leftLinks.add(k); continue; }
       seen.add(k); leftLinks.delete(k); tried++;
       let d; try { d = await getDoc(link.url); ok(lh); } catch (e) { fail(lh, e, link.url, false); continue; }
+      got.add(k); got.add(urlKey(d.url));
       // A PDF with (almost) no text is a scan: listed in datasheets/_scans.json for OCR (ocr-specs.mjs), not read here.
       if (d.pdf && d.text.replace(/\s+/g, "").length < 200) { scans.push({ id, url: d.url, from: page, text: link.text }); continue; }
       // Tables of several models (rows), then the sheet of one model (label lines).
@@ -193,12 +202,28 @@ export async function readSheets({ id, pages, getPage = get, getDoc = download, 
     }
   }
   const left = leftLinks.size, why = !left && !pagesLeft ? "" : !time() ? "hết giờ" : tried >= guard ? `chạm chốt ${guard} link` : tried >= max ? `--max ${max}` : ended.size ? "site dừng sớm" : "";
-  return { found, saved, scans, read, tried, failed, fails, ended: [...ended].map(([h, w]) => `${h}: ${w}`), left, pagesLeft, why };
+  return { found, saved, scans, read, tried, failed, fails, ended: [...ended].map(([h, w]) => `${h}: ${w}`), left, pagesLeft, why, got, next: n };
+}
+// Old datasheets (datasheets/<id>.json) whose address this run did not download (`got`: urlKeys): their tables and
+// their saved file go on under new numbers from `n`, when the file of that number is still that datasheet's own
+// ("URL: <address>" first). → { found, pages: [{ n, body }], n }.
+export function carrySheets(old, got, n, read) {
+  const out = { found: [], pages: [], n }, numbered = new Map();
+  for (const t of old) {
+    if (got.has(urlKey(t.url))) continue;
+    if (!numbered.has(t.n)) {
+      const body = read(t.n), first = body ? body.split("\n", 1)[0].replace(/^URL:\s*/, "").trim() : "";
+      numbered.set(t.n, body && urlKey(first) === urlKey(t.url) ? out.n : null);
+      if (numbered.get(t.n) != null) { out.pages.push({ n: out.n, body }); out.n = nextSheetNo(out.n); }
+    }
+    if (numbered.get(t.n) != null) out.found.push({ ...t, n: numbered.get(t.n) });
+  }
+  return out;
 }
 // The result line of one supplier ("<id>: N trang đọc, …"), with why pages / links failed and what was left over.
 export function sheetLine(r) {
   const left = r.left || r.pagesLeft ? `, CÒN ${r.left || 0} link${r.pagesLeft ? ` + ${r.pagesLeft} trang` : ""} chưa đọc (${r.why || "dừng giữa chừng"})` : "";
-  return `${r.id}: ${r.read} trang đọc, ${r.tried} link datasheet, ${r.sheets} datasheet có thông số, ${r.rows} dòng${r.kept ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.fails && r.fails.size ? `, lỗi: ${tallyText(r.fails)}` : ""}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${left}`;
+  return `${r.id}: ${r.read} trang đọc, ${r.tried} link datasheet, ${r.sheets} datasheet có thông số, ${r.rows} dòng${r.kept ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} tờ cũ chưa đọc lại` : ""}${r.fails && r.fails.size ? `, lỗi: ${tallyText(r.fails)}` : ""}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${left}`;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
