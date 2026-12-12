@@ -471,3 +471,6 @@ Phiên đang chạy khác:
 - agy lô 5: 12/12 thử lại: câu ngắn medium / low trả lời nhưng chạy thật hết hạn mức ngay, 0 dòng mới; tiến trình chờ đã bị dừng → sau 14/12 16:11 chạy lại tay. 09/12 chạy được 1 lượt (15 dòng) rồi MỌI model hết hạn mức tới ~14/12 16:10 → tiến trình đã dừng (còn 2.130 dòng); chạy lại sau 14/12 (`Invoke-AgyRetry.ps1 -Dir <lô> -MaxRuns 1000 -Validate -RunMinutes 30`).
 - Lịch dò: send_later 60 phút (`trig_011Dt6pPDyfM4GV4GiZXh3CA (11:18Z)` 10:13Z).
 
+
+- 12/12/2026: #1463 HSMT không nêu tần số thì xếp máy 60 Hz sau, MERGED (nghiem-thu/soat-1463-lan-3.md); cả đợt sửa Codex A–E xong.
+- 12/12/2026: #1478 trình cào không giới hạn trang, ghi lý do tải hỏng, MERGED bca5fcea (nghiem-thu/soat-1478-lan-2.md).
