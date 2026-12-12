@@ -2376,11 +2376,12 @@
       const vals = encLayoutValues(L, cellsOf(o.line));
       if (!vals.length) return o;
       const gset = o.kind === "genset" ? o.model : o.genset, line = String(o.line).trim();
-      const held = new Set(ex.filter((x) => +x.n === +o.n && x.line?.trim() === line && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : true)).flatMap((x) => x.keys));
+      // A key held for every build, or (`builds` of a dropspec) for those builds only: "weight" / "weight|open".
+      const held = new Set(ex.filter((x) => +x.n === +o.n && x.line?.trim() === line && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : true)).flatMap((x) => (x.builds ? x.keys.flatMap((k) => x.builds.map((b) => `${k}|${b}`)) : x.keys)));
       const enc = [...(o.encSpecs || [])], add = [];
       for (const key of ["dims", "weight"]) {
         if (held.has(key)) continue;
-        const V = vals.filter((x) => x.key === key);
+        const V = vals.filter((x) => x.key === key && !held.has(`${key}|${x.build}`));
         if (!V.length) continue;
         const has = (o.specs || []).filter((x) => x.key === key), had = enc.filter((x) => x.key === key && !x.same);
         const match = (x) => V.filter((y) => y.value === x.value && (!x.build || x.build === y.build) && (!buildOf(x.label) || buildOf(x.label) === y.build));
@@ -4201,6 +4202,9 @@
     { supplierId: "jlmech-wuhan", n: 104, model: "YC6C1320-D31", line: "| JL-880GF | 880 | 1100 | 1584 | YC6C1320-D31 | 6 | 200210 | 39.58 | 180 | 220 | 5200*2150*2600 | 8500", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[jlmech-wuhan n104] nguồn ghi đường kính × hành trình \"200210\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-50", line: "| PACKING SIZE(mm/Open type) | 1650x700x1100 | 190x800x1170 | 1950x860x1330 | 1950x860x1330", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi kích thước \"190x800x1170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-85", line: "| Fuel consumption(L/h) | 4 | 11 | 7 | ≤7", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi tiêu hao \"≤7\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
+    // shunfeng n101 SV500 (vo-giam-thanh, Khoa quyết 12/12/2026): ô khối lượng MÁY TRẦN "41149" (máy có vỏ 6480, SV450 cùng bảng 3555) gần như chắc gõ
+    // thừa số: bỏ trống riêng ô đó (`builds`: chỉ giá trị của bản trần; ô máy có vỏ 6480 giữ), không sửa số.
+    { supplierId: "shunfeng-changzhou", n: 101, genset: "SV500", line: "| SV500 | TWD1643GE | 500/625 | 550/688 | 400/230 | ≤±1% | ≤5% | 3415×1330×1940 | 41149 | 5000×1600×2455 | 6480", act: "dropspec", keys: ["weight"], builds: ["open"], khoa: "Khoa 12/12/2026", why: "[shunfeng-changzhou n101] nguồn ghi khối lượng máy trần \"41149\" kg (máy có vỏ 6480): bỏ trống riêng ô khối lượng máy trần, giữ số máy có vỏ" },
     { supplierId: "aoke-yangzhou", n: 127, genset: "AOKE-V330", line: "| AOKE-V330 | 300KW | 330KW | 沃尔沃 | TAD1343GE | 6 | 12.78 | 36 | 198 | 3130*115*1850 | 3000 | | 详细参数", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[aoke-yangzhou n127] nguồn ghi kích thước \"3130*115*1850\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "aosif", n: 115, genset: "AD697", line: "| AD697 | 632/506 | 697/558 | DP158CCS | 734 | 8V | 15.1 |", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[aosif n115] nguồn ghi tiêu hao \"734\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C300", line: "| BDA-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
@@ -4749,7 +4753,8 @@
         if (Object.keys(rest).length) power[x.level] = rest; else delete power[x.level];
         return { ...o, power: Object.keys(power).length ? power : null };
       }
-      else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key)) };
+      // `builds` (vo-giam-thanh): only the values of those builds (a spec whose title names one); a value of another build stays.
+      else if (x.act === "dropspec") return { ...o, specs: (o.specs || []).filter((sp) => !x.keys.includes(sp.key) || (x.builds && !x.builds.includes(buildOf(sp.label)))) };
       // `dropalt` (cot-chep-lech): the alternator code of the row is not trusted: the engine record keeps the row without `other`, the
       // alternator record of the row gives nothing (no alternator code, no alternator make from it).
       else if (x.act === "dropalt") return o.kind === "alternator" ? null : { ...o, other: null };
