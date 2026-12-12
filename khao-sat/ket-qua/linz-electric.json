@@ -1,0 +1,2448 @@
+{
+ "id": "linz-electric",
+ "at": "2026-12-12T16:30:30.652Z",
+ "sites": [
+  "https://www.linzelectric.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.linzelectric.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 17,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 269
+  }
+ ],
+ "productPages": 6,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 3,
+ "pdf": [
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/SP-E1C%202026_11.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4731624
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/ALUMEN%202025.11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7926544
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/SPE-E1E.2025_31.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5728562
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/E1S_20221.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3110630
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Panoramica_Prodotti_2026_bassa1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1947370
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/E1S_10_11_13KE%20(3)1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3296649
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/E1X%20-%20E1X%20KE%20-%20E1V%202025.11.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6808658
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Alternatori_4_poli_2026_rev21.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 9027148
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Alternatori_2_poli_2026_bassa1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7864482
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/COMPATTO%202026.11.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 12518801
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/SL%20-%20PRO%202026.11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 15857313
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/SPW%20-%20E1W_2025.21.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3300753
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo_Alumen_20246.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2906640
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/E2W10%20DC%202025.16.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3891742
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/E2W%20DC-K%202025.11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5734273
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo_phase9_20241.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2728813
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/E1W13%20DC%202025.11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4508190
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PROW%2018%202023.11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4503572
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PHASE%209%202026.11.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8619728
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo%20Saldatrici%2020246.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4063395
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Rating_book_alta1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1442025
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/AVR-data-sheet_20257.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 337712
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-soncap1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 126338
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/ISO_9001-ENG-CERT-14955-2004-AQ-VEN-SINCERT-5-20251015.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 102165
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-ul-insulation-systems1.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 80357
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/COFC_80279422_EN1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 197117
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/COFC_80182479_EN1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 204144
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-ps-pm-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-sm-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PHASE%209%20ES-EM%2007-201.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1087909
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-alumen-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 679101
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro40-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 827029
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro35-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1304704
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro28-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1314997
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro22-2021-021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro18-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sls-slt-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1x13-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1579120
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-compatto-20208.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-ALUMEN-20191.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/e1s11m-ke1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 650057
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-ke-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1060955
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sp-e1c-20211.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Panoramica%20Prodotti_02-211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPE-E1E-20201.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/CATALOGO-SP-E1_05-201.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6771080
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s13-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1416293
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s11-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-20201.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/alumen-catalogue-04-191.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-KE-20201.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo%20PRO%2002-21_rev11.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4211527
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1215284
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1X-E1XKE-20201.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo%20COMPATTO_EN1.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo-phase9_EN_2020.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sl-pro-2021-rev61.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E2W-DCK-20201.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e13-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1386801
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e11-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-e2w-dc-2021-rev11.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Welders-catalogue-20201.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/ratings-book-02-211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPW-E1W-AC-2018-11.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e10-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1206544
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spe10-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 908983
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c13-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1381559
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/60Hz-alternator-catalog-20211.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-maual-E1W13DC-20201.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c11-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1345843
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c10-20211.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1161913
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-prow-20181.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-phase9-20208.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sp10-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-prow18-dc-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w13-dck-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1670776
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w13-dc-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1714898
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dck-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1301100
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dc-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1344437
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w11-ac-2021-rev11.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1417514
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w10-ac-20211.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1277690
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spw10-2021-021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 874414
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa11.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa21.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-iso-9001-2015-en.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/what%20they%20say%20about%20us1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 7136024
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/01-PRO40M_C-4_1250kVA1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 628916
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/catalogo-phase9_EN.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2664106
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-ps-pm-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-sm-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PHASE%209%20ES-EM%2007-20.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1087909
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-alumen-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 679101
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro40-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 827029
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro35-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1304704
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro28-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1314997
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro22-2021-02.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro18-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sls-slt-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1x13-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1579120
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-compatto-20207.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-ALUMEN-2019.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/e1s11m-ke.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 650057
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-ke-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1060955
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sp-e1c-2021.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Panoramica%20Prodotti_02-21.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPE-E1E-2020.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/CATALOGO-SP-E1_05-20.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6771080
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s13-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1416293
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s11-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-2020.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/alumen-catalogue-04-19.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-KE-2020.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo%20PRO%2002-21_rev1.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4211527
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1215284
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1X-E1XKE-2020.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo%20COMPATTO_EN.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo-phase9_ITA_2020.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sl-pro-2021-rev6.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E2W-DCK-2020.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e13-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1386801
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e11-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-e2w-dc-2021-rev1.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Welders-catalogue-2020.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/ratings-book-02-21.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPW-E1W-AC-2018-1.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e10-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1206544
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spe10-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 908983
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c13-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1381559
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/60Hz-alternator-catalog-2021.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-maual-E1W13DC-2020.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c11-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1345843
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c10-2021.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1161913
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-prow-2018.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-phase9-20207.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sp10-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-prow18-dc-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w13-dck-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1670776
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w13-dc-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1714898
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dck-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1301100
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dc-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1344437
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w11-ac-2021-rev1.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1417514
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w10-ac-2021.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1277690
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spw10-2021-02.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 874414
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-ul-insulation-systems.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 80357
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-electric-ISO-certificate-2019.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-soncap.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 126338
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/01-PRO40M_C-4_1250kVA.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 628916
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/catalogo-phase9_ITA.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2661602
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-ps-pm-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-sm-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PHASE%209%20ES-EM%2007-202.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1087909
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-alumen-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 679101
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro40-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 827029
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro35-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1304704
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro28-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1314997
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro22-2021-022.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro18-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sls-slt-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1x13-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1579120
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-compatto-20209.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-ALUMEN-20192.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/e1s11m-ke2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 650057
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-ke-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1060955
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sp-e1c-20212.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Panoramica%20Prodotti_02-212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPE-E1E-20202.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/CATALOGO-SP-E1_05-202.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6771080
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s13-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1416293
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s11-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-20202.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/alumen-catalogue-04-192.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-KE-20202.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo%20PRO%2002-21_rev12.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4211527
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1215284
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1X-E1XKE-20202.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo%20COMPATTO_EN2.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo-phase9_EN_20201.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sl-pro-2021-rev62.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E2W-DCK-20202.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e13-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1386801
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e11-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-e2w-dc-2021-rev12.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Welders-catalogue-20202.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/ratings-book-02-212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPW-E1W-AC-2018-12.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e10-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1206544
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spe10-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 908983
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c13-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1381559
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/60Hz-alternator-catalog-20212.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-maual-E1W13DC-20202.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c11-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1345843
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c10-20212.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1161913
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-prow-20182.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-phase9-20209.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sp10-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-prow18-dc-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w13-dck-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1670776
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w13-dc-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1714898
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dck-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1301100
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dc-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1344437
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w11-ac-2021-rev12.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1417514
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w10-ac-20212.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1277690
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spw10-2021-022.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 874414
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-ul-insulation-systems2.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 80357
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa14.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa24.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-iso-9001-2015-en1.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-soncap2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 126338
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/01-PRO40M_C-4_1250kVA2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 628916
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/catalogo-phase9_EN1.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2664106
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-ps-pm-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-sm-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PHASE%209%20ES-EM%2007-203.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1087909
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-alumen-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 679101
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro40-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 827029
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro35-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1304704
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro28-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1314997
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro22-2021-023.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro18-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sls-slt-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1x13-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1579120
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-compatto-202010.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-ALUMEN-20193.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/e1s11m-ke3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 650057
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-ke-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1060955
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sp-e1c-20213.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Panoramica%20Prodotti_02-213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPE-E1E-20203.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/CATALOGO-SP-E1_05-203.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6771080
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s13-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1416293
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s11-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-20203.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/alumen-catalogue-04-193.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-KE-20203.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo%20PRO%2002-21_rev13.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4211527
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1215284
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1X-E1XKE-20203.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo%20COMPATTO_EN3.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/catalogo-phase9_EN_20202.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sl-pro-2021-rev63.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E2W-DCK-20203.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e13-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1386801
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e11-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-e2w-dc-2021-rev13.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Welders-catalogue-20203.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/ratings-book-02-213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPW-E1W-AC-2018-13.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1e10-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1206544
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spe10-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 908983
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c13-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1381559
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/60Hz-alternator-catalog-20213.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-maual-E1W13DC-20203.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c11-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1345843
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1c10-20213.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1161913
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-prow-20183.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-phase9-202010.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sp10-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-prow18-dc-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w13-dck-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1670776
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w13-dc-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1714898
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dck-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1301100
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e2w10-dc-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1344437
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w11-ac-2021-rev13.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1417514
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1w10-ac-20213.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1277690
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-spw10-2021-023.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 874414
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-ul-insulation-systems3.pdf",
+   "kind": "chung-chi",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 80357
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa15.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-csa25.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-iso-9001-2015-en2.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-soncap3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 126338
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/01-PRO40M_C-4_1250kVA3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 628916
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Notizie/catalogo-phase9_EN2.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2664106
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-ps-pm-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-phase9-sm-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/PHASE%209%20ES-EM%2007-204.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1087909
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-alumen-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 679101
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro40-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 827029
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro35-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1304704
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro28-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1314997
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro22-2021-024.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-pro18-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-sls-slt-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1x13-20214.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1579120
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-compatto-202011.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-ALUMEN-20194.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/e1s11m-ke4.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 650057
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s10-ke-20214.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1060955
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-sp-e1c-20214.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Panoramica%20Prodotti_02-214.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-SPE-E1E-20204.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/CATALOGO-SP-E1_05-204.pdf",
+   "kind": "catalogue",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6771080
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s13-20214.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1416293
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/spareparts-e1s11-20214.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/linz-manual-E1S-20204.pdf",
+   "kind": "huong-dan",
+   "from": "sitemap",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20DR11%20Technical%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 256953
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20DR-30%20Technical%20Sheet1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1876988
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20HVR-10E%20Technical%20Sheet%20(E)1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436055
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20HVR11%20Technical%20Sheet_rev1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 953504
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20HVR30%20Technical%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20HVR-10E%20Technical%20Sheet%20(E)1.pdf",
+   "kind": "to-may",
+   "from": "https://www.linzelectric.com/en/products/electronics-accessories/hvr-electronic-regulators/HVR10-E",
+   "size": 436055,
+   "pages": 9,
+   "producer": "Microsoft® Word per Microsoft 365",
+   "creator": "Microsoft® Word per Microsoft 365",
+   "fonts": 6,
+   "chars": 5455,
+   "perPage": 606,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "dimensions",
+    "frequency",
+    "phases",
+    "overload",
+    "brand"
+   ],
+   "layout": {
+    "keys": [
+     "avr",
+     "vreg",
+     "voltage",
+     "ip",
+     "speed",
+     "excit",
+     "dims"
+    ],
+    "producer": "Microsoft® Word per Microsoft",
+    "sig": "9f424638"
+   }
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/ProdottiArticoli/LINZ%20ELECTRIC%20-%20HVR11%20Technical%20Sheet_rev1.pdf",
+   "kind": "to-may",
+   "from": "https://www.linzelectric.com/en/products/electronics-accessories/hvr-electronic-regulators/HVR11",
+   "size": 953504,
+   "pages": 4,
+   "producer": "Microsoft® Word 2010",
+   "creator": "Microsoft® Word 2010",
+   "fonts": 6,
+   "chars": 259,
+   "perPage": 65,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "frequency",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "avr",
+     "vreg",
+     "speed",
+     "ip"
+    ],
+    "producer": "Microsoft® Word",
+    "sig": "666cb435"
+   }
+  },
+  {
+   "url": "https://www.linzelectric.com/uploads/Download/Catalogo_Alumen_20246.pdf",
+   "kind": "catalogue",
+   "from": "https://www.linzelectric.com/en/download/?tpl=3",
+   "size": 2906640,
+   "pages": 20,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.2 (Windows)",
+   "fonts": 19,
+   "chars": 12668,
+   "perPage": 633,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "phases",
+    "power_factor",
+    "frequency",
+    "dimensions",
+    "power",
+    "weight",
+    "voltage",
+    "overload",
+    "current",
+    "standards",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "pf",
+     "dims",
+     "eff",
+     "scirc",
+     "insul",
+     "ip",
+     "ambient"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "d0d896e0"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.linzelectric.com/en/products/alternators-4-pole",
+   "name": "4 POLES ALTERNATORS - Linz Electric",
+   "rows": 108,
+   "matched": false,
+   "fields": [
+    "power",
+    "phases",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.linzelectric.com/en/products/alternators-2-pole",
+   "name": "Alternators 2 Poles - Linz Electric",
+   "rows": 54,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.linzelectric.com/en/products/welders",
+   "name": "Welders - Linz Electric",
+   "rows": 18,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 17,
+  "404": 144
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "power": 6,
+  "phases": 5,
+  "frequency": 6,
+  "voltage": 3,
+  "dimensions": 3,
+  "overload": 3
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

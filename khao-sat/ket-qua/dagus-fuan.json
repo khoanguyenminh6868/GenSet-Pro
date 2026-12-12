@@ -1,0 +1,98 @@
+{
+ "id": "dagus-fuan",
+ "at": "2026-12-12T14:42:09.538Z",
+ "sites": [
+  "https://www.daguspower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.daguspower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 28,
+   "left": 55,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 7,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.daguspower.com/",
+   "name": "Fu&#x27;an Dagus Power Machinery Co., Ltd.",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "standards",
+    "genset_type",
+    "noise",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.daguspower.com/products_detail/1532500281726226432.html",
+   "name": "DG-YM 7-66KVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.daguspower.com/products_detail/1532500292081963008.html",
+   "name": "200KVA disel generator(power by CUMMINS engine)",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 28,
+  "403": 3
+ },
+ "refusals": [
+  {
+   "url": "https://www.daguspower.com/companyfile/1",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.daguspower.com/product/16",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.daguspower.com/product/5",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "standards": 7,
+  "genset_type": 3,
+  "noise": 3,
+  "power": 7,
+  "brand": 6,
+  "phases": 1
+ },
+ "stopped": true,
+ "minutes": 1,
+ "done": true
+}

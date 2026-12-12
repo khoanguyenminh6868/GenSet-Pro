@@ -1,0 +1,62 @@
+{
+ "id": "xinrongbang-fujian",
+ "at": "2026-12-12T16:45:41.482Z",
+ "sites": [
+  "http://www.fujian-motor.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.fujian-motor.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 39,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 1,
+ "pdf": [],
+ "probes": 3,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.fujian-motor.com/show.asp?id=36",
+   "name": "FUJIAN NEW RONGBANG MOTOR MACHINERY Production generators, generators sets, pumps, motors Series",
+   "rows": 7,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "power",
+    "weight",
+    "dimensions",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 39
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 3,
+ "productFieldPages": {
+  "frequency": 1,
+  "power": 1,
+  "weight": 1,
+  "dimensions": 1,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

@@ -1,0 +1,788 @@
+{
+ "id": "saudi-diesel",
+ "at": "2026-12-12T16:38:39.063Z",
+ "sites": [
+  "https://www.saudidiesel.com.sa/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.saudidiesel.com.sa/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 185,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 73,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 43,
+ "pdf": [
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/08/Bobcat_Generators_Product_Range_MEA_P4700520_12-2023.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 4143259
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/10/EN_Material_Handling_Product_Range_MEA_B4502576_02-2026-1.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 17308571
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/07/Switchgear-and-Panelboard-Catalog_compressed.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2413087
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/02/General_Eng_CPT.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 13608033
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/develon_spec-sheet_da45-5_9.22.25.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1902296
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/04/after-sales.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 23988527
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/09/Cab-Chassis-4x2-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1564272
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS0600R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 988716
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/09/DEVELON-Breaker-HB20T.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6790453
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/10/Electric_Forklifts_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5496469
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/03/Jac-mi-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4561527
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/02/Jac-mi-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4561527
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/ECP42CX.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2536388
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/10/D50C-9_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 7740954
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/09/Cab-Chassis-6x4-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2504107
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX190W.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3744901
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX210W.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2762993
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/11/G30NXP_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 8294074
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/G50S-7_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 8105245
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/05/4X2-Chassis.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4739061
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/10/D50C-5_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5899842
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/09/Cab-Chassis-8x4-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4984822
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/09/DX220LCA-2.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 14149746
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS1600R.L.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1468253
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX35Z-7.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1321478
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX80R.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2263026
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/BPR20N_Leaflet.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1265210
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/BSL16N_Leaflet.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1077623
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/BSR16N_Leaflet.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1213001
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/ECP56CX.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 668058
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/05/6x4-Tipper-16m3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2273935
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/05/8x4-Tipper-24-m3.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2190679
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/10/Diesel_Forklifts_mid_range.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 6290632
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX225LC-7M.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5499169
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/BSR20N_Leaflet.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1213001
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS0700R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 917109
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DL250A-7M.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 6719959
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DL320A-7M.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5446920
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DL420-7M.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5586502
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DL420A-7M.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5586502
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/10/Catalog_Crane_DY_2.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 23375890
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/05/4x2-Tractor-head-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6485468
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/10/Diesel_Forklifts_heavy_line.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 7672255
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX225LCA-7M.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 14397335
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/LPM20N_Brochure-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1093943
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DL550.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 669644
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS1900R.L.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1077184
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/SD200N.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3094199
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/SD300N.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3967574
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/SD310.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 2466592
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/SD380.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 3015977
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/HERED-production_compressed.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5059849
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/ETM12-1.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 2747025
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX300LCA-7M.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 9464033
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/LSM12N_Leaflet.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1384061
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS1300R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 938619
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/08/Mahindra-Backhoe-pdf.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 37292583
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/ECP63CS.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 655589
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/11/D30NXP_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 8294074
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX360LCA-7M.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6265570
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS2200R.L.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 916945
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/09/Tonly-TLD90.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 6213206
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/ECP38ZX.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 10862076
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/11/D50SC-5_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 5899842
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX450LCA-7M.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 4816896
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS1100R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1028924
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/ECP42RX.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4387171
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/11/D110S-5_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 7570327
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX490LC-7B.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3818788
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS2400R.L.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1038283
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX490LC-7M.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6935511
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS1600R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 970752
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/B20NT_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6544859
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX530LC-7B.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6952959
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS2500R.L.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 479076
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/09/B20S-NS_Spec-Sheet.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 4392765
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX530LC-7M.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6913329
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS0800R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1012777
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2024/08/DX800LC-7M.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 18591744
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS1900R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 948839
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS2200R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1013912
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS2400R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 986251
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/09/SC.MGS2500R.C.60.2024.Ver-1.0.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 1465100
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/08/Bobcat_Generators_Product_Range_MEA_P4700520_12-2023.pdf",
+   "kind": "catalogue",
+   "from": "https://www.saudidiesel.com.sa/our-products/power-equipment/bobcat-large-generators/",
+   "size": 4143259,
+   "pages": 12,
+   "producer": "iLovePDF",
+   "creator": "Adobe InDesign 18.1 (Windows)",
+   "fonts": 6,
+   "chars": 6181,
+   "perPage": 515,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "brand",
+    "power",
+    "frequency",
+    "fuel_75",
+    "dimensions",
+    "weight",
+    "breaker",
+    "fuel",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "fuel75",
+     "dims",
+     "weight",
+     "eff",
+     "start",
+     "noise"
+    ],
+    "producer": "iLovePDF",
+    "sig": "18c2af96"
+   }
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2026/10/EN_Material_Handling_Product_Range_MEA_B4502576_02-2026-1.pdf",
+   "kind": "catalogue",
+   "from": "https://www.saudidiesel.com.sa/our-products/lifting-equipment/diesel-forklifts/",
+   "size": 17308571,
+   "pages": 9,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.5 (Windows)",
+   "fonts": 6,
+   "chars": 4259,
+   "perPage": 473,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "brand",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "engPower",
+     "speed"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/wp-content/uploads/2025/07/Switchgear-and-Panelboard-Catalog_compressed.pdf",
+   "kind": "catalogue",
+   "from": "https://www.saudidiesel.com.sa/our-products/switchgears/",
+   "size": 2413087,
+   "pages": 24,
+   "producer": "iLovePDF",
+   "creator": "Adobe Illustrator 26.2 (Windows)",
+   "fonts": 10,
+   "chars": 20071,
+   "perPage": 836,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "voltage",
+    "power_factor",
+    "current",
+    "frequency",
+    "standards",
+    "fuel_100",
+    "breaker",
+    "phases",
+    "dimensions",
+    "power",
+    "ambient",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "insul",
+     "current",
+     "ip",
+     "standards",
+     "fuel",
+     "dims",
+     "poles",
+     "ambient",
+     "start",
+     "speed",
+     "pf"
+    ],
+    "producer": "iLovePDF",
+    "sig": "14b42b98"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.saudidiesel.com.sa/our-products/power-equipment/bobcat-large-generators/",
+   "name": "Bobcat Large Generators",
+   "rows": 32,
+   "matched": false,
+   "fields": [
+    "power",
+    "current",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/our-products/power-equipment/mitsubishi-diesel-generators-compact-medium-power-range/",
+   "name": "Mitsubishi MGS-R Diesel Generators – C Models",
+   "rows": 29,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "load_step",
+    "current",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.saudidiesel.com.sa/our-products/power-equipment/mitsubishi-diesel-generators-large-high-power-range/",
+   "name": "Mitsubishi MGS-R Diesel Generators – L Models",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "power",
+    "current"
+   ]
+  }
+ ],
+ "status": {
+  "200": 185,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "power": 38,
+  "current": 5,
+  "frequency": 17,
+  "load_step": 1,
+  "voltage": 7,
+  "tank": 9,
+  "fuel_75": 12,
+  "dimensions": 44,
+  "weight": 58,
+  "fuel": 7,
+  "battery": 3
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}
