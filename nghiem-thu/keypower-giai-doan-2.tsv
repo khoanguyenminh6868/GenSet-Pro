@@ -2,3 +2,140 @@ lượt	run	tờ đọc	nhận	loại	không PDF	ô soát	ô nhận sai	ghi chú
 1	48992381254-1	49	47	2	1	431	0	p228 loại oan (OCR "KP-W675P"→"KP-WE75P" 6/6 lượt, không sinh số sai); p47 loại đúng (tờ KP-C650P, trang KP-C650S); p781 tờ ghi 105/100 · 116/110 kW/kVA (kW > kVA, đúng ảnh, eye); p733 dài / khối lượng OCR 1830 / 850 (ảnh 1630 / 650) đã tự bỏ; p766 trang không có PDF
 2	48995392804-1	47	43	4	3	309	0	agent con soát 9/9 trang, tôi xem lại trang 0; p340 loại do OCR đọc mã động cơ "4Z3.0-G21" thành "473.0621" (mất tờ); p990 không đủ phiếu model (ảnh KPX-SN650P); p51 / p531 loại đúng (tờ …P, trang …S); p76 dài c1 OCR 8006 (ảnh 6006) đã tự bỏ; p170 p658 p767 không có PDF
 3	48996885975-1	48	43	5	2	382	1	DỪNG (loại 5/48 > 10 %); p274 power c1 NHẬN SAI "8900/1125" (ảnh 900/1125, eye); loại: p1107 tờ KP-YC2500P ≠ trang KP-YC2750P (đúng), p681 P/S (đúng), p269 p729 ảnh in động cơ 4TNV106-GGE ≠ trang 4TNV106T-GGE (đúng luật B; model ảnh KP-Y60P / KPX-Y67P OCR không đọc), p112 model KP-P800P OCR không đủ phiếu (mất tờ); p264 dài / khối lượng OCR 1830 / 850 (ảnh 1630 / 650) tự bỏ; p73 tank c2 2000 bị bỏ vì c1 TBD; p315 p801 không có PDF
+
+# Soát lại công suất lượt 1–3 (12/12/2026): mọi ô c1 / c2 của 133 tờ nhận, ảnh tmp/keypower-crops-power-49011034901-1
+tờ	lượt	c1 nhận	c2 nhận	ảnh	khớp?
+p18	1	108/135	116/145	tmp/keypower-crops-power-49011034901-1	khớp
+p22	1	160/200	172/215	tmp/keypower-crops-power-49011034901-1	khớp
+p35	1	220/275	250/313	tmp/keypower-crops-power-49011034901-1	khớp
+p61	1	1100/ 1375	1280/ 1600	tmp/keypower-crops-power-49011034901-1	khớp
+p115	1	∅ không đủ phiếu	1000/1250	tmp/keypower-crops-power-49011034901-1	khớp
+p117	1	1200/1500	1280/1600	tmp/keypower-crops-power-49011034901-1	khớp
+p174	1	32/40	34/42.5	tmp/keypower-crops-power-49011034901-1	khớp
+p180	1	80/100	88/110	tmp/keypower-crops-power-49011034901-1	khớp
+p186	1	160/200	176/220	tmp/keypower-crops-power-49011034901-1	khớp
+p208	1	48/60	52/65	tmp/keypower-crops-power-49011034901-1	khớp
+p220	1	250/313	272/340	tmp/keypower-crops-power-49011034901-1	khớp
+p244	1	2000/2500	2200/2750	tmp/keypower-crops-power-49011034901-1	khớp
+p266	1	26.4/33	28/35	tmp/keypower-crops-power-49011034901-1	khớp
+p282	1	360/450	∅ tờ ghi "NA"	tmp/keypower-crops-power-49011034901-1	khớp
+p295	1	1640/ 2050	∅ tờ ghi "NA"	tmp/keypower-crops-power-49011034901-1	khớp
+p298	1	2200/ 2750	∅ tờ ghi "NA"	tmp/keypower-crops-power-49011034901-1	khớp
+p300	1	2560/ 3200	∅ tờ ghi "NA"	tmp/keypower-crops-power-49011034901-1	khớp
+p323	1	536/670	590/738	tmp/keypower-crops-power-49011034901-1	khớp
+p341	1	24/30	26.4/33	tmp/keypower-crops-power-49011034901-1	khớp
+p369	1	320/400	352/440	tmp/keypower-crops-power-49011034901-1	khớp
+p370	1	360/450	400/500	tmp/keypower-crops-power-49011034901-1	khớp
+p381	1	600/750	660/825	tmp/keypower-crops-power-49011034901-1	khớp
+p450	1	256/320	280/350	tmp/keypower-crops-power-49011034901-1	khớp
+p454	1	400/500	440/550	tmp/keypower-crops-power-49011034901-1	khớp
+p489	1	368/460	400/500	tmp/keypower-crops-power-49011034901-1	khớp
+p522	1	240/300	256/320	tmp/keypower-crops-power-49011034901-1	khớp
+p575	1	500/625	550/687	tmp/keypower-crops-power-49011034901-1	khớp
+p627	1	120/150	132/165	tmp/keypower-crops-power-49011034901-1	khớp
+p648	1	1360/ 1700	1500/ 1875	tmp/keypower-crops-power-49011034901-1	khớp
+p662	1	40/50	44/55	tmp/keypower-crops-power-49011034901-1	khớp
+p675	1	200/250	220/275	tmp/keypower-crops-power-49011034901-1	khớp
+p695	1	∅ tờ ghi N/A	1750/ 2188	tmp/keypower-crops-power-49011034901-1	khớp
+p715	1	9.6/12	10.6/13.2	tmp/keypower-crops-power-49011034901-1	khớp
+p733	1	20.4/25.5	22.8/28.5	tmp/keypower-crops-power-49011034901-1	khớp
+p741	1	1400/ 1750	1540/ 1925	tmp/keypower-crops-power-49011034901-1	khớp
+p754	1	2800/ 3500	∅ tờ ghi "NA"	tmp/keypower-crops-power-49011034901-1	khớp
+p781	1	∅ kW / kVA lệch hệ số 0,8 quá 2 %	∅ kW / kVA lệch hệ số 0,8 quá 2 %	tmp/keypower-crops-power-49011034901-1	khớp
+p804	1	27.2/34	30/37.5	tmp/keypower-crops-power-49011034901-1	khớp
+p806	1	35/44	38.5/48	tmp/keypower-crops-power-49011034901-1	khớp
+p811	1	25/31	27.5/34	tmp/keypower-crops-power-49011034901-1	khớp
+p820	1	95/118.8	104.5/ 130.6	tmp/keypower-crops-power-49011034901-1	khớp
+p845	1	280/350	300/375	tmp/keypower-crops-power-49011034901-1	khớp
+p1005	1	410/512	450/563	tmp/keypower-crops-power-49011034901-1	khớp
+p1075	1	300/375	330/412.5	tmp/keypower-crops-power-49011034901-1	khớp
+p1078	1	360/450	400/500	tmp/keypower-crops-power-49011034901-1	khớp
+p1099	1	1320/ 1650	1440/ 1800	tmp/keypower-crops-power-49011034901-1	khớp
+p1105	1	1800/ 2250	2000/ 2500	tmp/keypower-crops-power-49011034901-1	khớp
+p20	2	145/180	160/200	tmp/keypower-crops-power-49011034901-1	khớp
+p31	2	360/450	400/500	tmp/keypower-crops-power-49011034901-1	khớp
+p76	2	1800/ 2250	2000/ 2500	tmp/keypower-crops-power-49011034901-1	khớp
+p101	2	∅ kW / kVA lệch hệ số 0,8 quá 2 %	220/275	tmp/keypower-crops-power-49011034901-1	khớp
+p173	2	24/30	26.4/33	tmp/keypower-crops-power-49011034901-1	khớp
+p182	2	108/135	116/145	tmp/keypower-crops-power-49011034901-1	khớp
+p189	2	200/250	220/275	tmp/keypower-crops-power-49011034901-1	khớp
+p216	2	160/200	176/220	tmp/keypower-crops-power-49011034901-1	khớp
+p239	2	1400/1750	∅ không đủ phiếu	tmp/keypower-crops-power-49011034901-1	khớp
+p278	2	1840/ 2300	2000/ 2500	tmp/keypower-crops-power-49011034901-1	khớp
+p284	2	∅ tờ ghi "NA"	400/500	tmp/keypower-crops-power-49011034901-1	khớp
+p334	2	12.8/16	14.4/18	tmp/keypower-crops-power-49011034901-1	khớp
+p354	2	90/112	96/120	tmp/keypower-crops-power-49011034901-1	khớp
+p375	2	450/563	500/625	tmp/keypower-crops-power-49011034901-1	khớp
+p464	2	1100/ 1375	1200/ 1500	tmp/keypower-crops-power-49011034901-1	khớp
+p472	2	1800/ 2250	2000/ 2500	tmp/keypower-crops-power-49011034901-1	khớp
+p476	2	2200/ 2750	2400/ 3000	tmp/keypower-crops-power-49011034901-1	khớp
+p518	2	350/438	375/469	tmp/keypower-crops-power-49011034901-1	khớp
+p561	2	54/68	60/75	tmp/keypower-crops-power-49011034901-1	khớp
+p564	2	90/112	100/125	tmp/keypower-crops-power-49011034901-1	khớp
+p571	2	280/350	308/385	tmp/keypower-crops-power-49011034901-1	khớp
+p591	2	272/340	300/375	tmp/keypower-crops-power-49011034901-1	khớp
+p621	2	36/45	40/50	tmp/keypower-crops-power-49011034901-1	khớp
+p661	2	36/45	40/50	tmp/keypower-crops-power-49011034901-1	khớp
+p693	2	1376/ 1720	1512/ 1890	tmp/keypower-crops-power-49011034901-1	khớp
+p705	2	10.8/13.5	12/15	tmp/keypower-crops-power-49011034901-1	khớp
+p720	2	20.4/25.5	22.8/28.5	tmp/keypower-crops-power-49011034901-1	khớp
+p737	2	750/938	825/1031	tmp/keypower-crops-power-49011034901-1	khớp
+p744	2	2080/ 2600	2288/ 2860	tmp/keypower-crops-power-49011034901-1	khớp
+p780	2	68/85	75/94	tmp/keypower-crops-power-49011034901-1	khớp
+p796	2	450/560	500/625	tmp/keypower-crops-power-49011034901-1	khớp
+p828	2	320/400	350/438	tmp/keypower-crops-power-49011034901-1	khớp
+p841	2	182/228	200/250	tmp/keypower-crops-power-49011034901-1	khớp
+p843	2	220/275	250/312.5	tmp/keypower-crops-power-49011034901-1	khớp
+p854	2	800/1000	880/1100	tmp/keypower-crops-power-49011034901-1	khớp
+p992	2	560/700	616/770	tmp/keypower-crops-power-49011034901-1	khớp
+p1004	2	320/400	352/440	tmp/keypower-crops-power-49011034901-1	khớp
+p1042	2	30/37.5	33/41	tmp/keypower-crops-power-49011034901-1	khớp
+p1064	2	150/187.5	160/200	tmp/keypower-crops-power-49011034901-1	khớp
+p1112	2	44/55	48/60	tmp/keypower-crops-power-49011034901-1	khớp
+p1116	2	90/112.5	100/125	tmp/keypower-crops-power-49011034901-1	khớp
+p1121	2	150/187.5	160/200	tmp/keypower-crops-power-49011034901-1	khớp
+p1125	2	200/250	220/275	tmp/keypower-crops-power-49011034901-1	khớp
+p21	3	145/180	160/200	tmp/keypower-crops-power-49011034901-1	khớp
+p40	3	320/400	350/437.5	tmp/keypower-crops-power-49011034901-1	khớp
+p73	3	∅ không đủ phiếu	1760/ 2200	tmp/keypower-crops-power-49011034901-1	khớp
+p88	3	22/27.5	24/30	tmp/keypower-crops-power-49011034901-1	khớp
+p97	3	144/180	160/200	tmp/keypower-crops-power-49011034901-1	khớp
+p137	3	500/625	560/700	tmp/keypower-crops-power-49011034901-1	khớp
+p163	3	580/725	640/800	tmp/keypower-crops-power-49011034901-1	khớp
+p179	3	68/85	72/90	tmp/keypower-crops-power-49011034901-1	khớp
+p255	3	16/20	18/22.5	tmp/keypower-crops-power-49011034901-1	khớp
+p264	3	16/20	∅ không đủ phiếu	tmp/keypower-crops-power-49011034901-1	khớp
+p274	3	∅ kW / kVA lệch hệ số 0,8 quá 2 %	∅ không đủ phiếu	tmp/keypower-crops-power-49011034901-1	khớp
+p277	3	1640/ 2050	1800/ 2250	tmp/keypower-crops-power-49011034901-1	khớp
+p279	3	2000/ 2500	2200/ 2750	tmp/keypower-crops-power-49011034901-1	khớp
+p397	3	48/60	52/66	tmp/keypower-crops-power-49011034901-1	khớp
+p400	3	72/90	80/100	tmp/keypower-crops-power-49011034901-1	khớp
+p406	3	200/250	220/275	tmp/keypower-crops-power-49011034901-1	khớp
+p449	3	200/250	220/275	tmp/keypower-crops-power-49011034901-1	khớp
+p466	3	1240/ 1550	1400/ 1750	tmp/keypower-crops-power-49011034901-1	khớp
+p470	3	1600/ 2000	1800/ 2250	tmp/keypower-crops-power-49011034901-1	khớp
+p493	3	550/687.5	600/750	tmp/keypower-crops-power-49011034901-1	khớp
+p512	3	208/260	228/285	tmp/keypower-crops-power-49011034901-1	khớp
+p578	3	800/1000	880/1100	tmp/keypower-crops-power-49011034901-1	khớp
+p626	3	100/125	110/137.5	tmp/keypower-crops-power-49011034901-1	khớp
+p649	3	1500/ 1875	1650/ 2062.5	tmp/keypower-crops-power-49011034901-1	khớp
+p651	3	1760/ 2200	2000/ 2500	tmp/keypower-crops-power-49011034901-1	khớp
+p664	3	56/70	60/75	tmp/keypower-crops-power-49011034901-1	khớp
+p706	3	12/15	13.2/16.5	tmp/keypower-crops-power-49011034901-1	khớp
+p719	3	16.4/20.5	18/22.5	tmp/keypower-crops-power-49011034901-1	khớp
+p727	3	39.2/49	43.2/54	tmp/keypower-crops-power-49011034901-1	khớp
+p797	3	500/625	560/700	tmp/keypower-crops-power-49011034901-1	khớp
+p807	3	48/60	52.8/66	tmp/keypower-crops-power-49011034901-1	khớp
+p860	3	24/30	26.4/33	tmp/keypower-crops-power-49011034901-1	khớp
+p905	3	400/500	440/550	tmp/keypower-crops-power-49011034901-1	khớp
+p906	3	480/600	528/660	tmp/keypower-crops-power-49011034901-1	khớp
+p998	3	183/228	200/250	tmp/keypower-crops-power-49011034901-1	khớp
+p1046	3	50/62.5	55/69	tmp/keypower-crops-power-49011034901-1	khớp
+p1048	3	60/75	66/82.5	tmp/keypower-crops-power-49011034901-1	khớp
+p1057	3	100/125	110/137.5	tmp/keypower-crops-power-49011034901-1	khớp
+p1071	3	280/350	300/375	tmp/keypower-crops-power-49011034901-1	khớp
+p1083	3	400/500	440/550	tmp/keypower-crops-power-49011034901-1	khớp
+p1095	3	1100/ 1375	1200/ 1500	tmp/keypower-crops-power-49011034901-1	khớp
+p1118	3	100/125	110/137.5	tmp/keypower-crops-power-49011034901-1	khớp
+p1134	3	550/687.5	600/750	tmp/keypower-crops-power-49011034901-1	khớp
+p274 (oil / coolant / intake)	3	130 L / 120 L / 1.15 m3/s	-	tmp/keypower-crops-power-49013064041-1	khớp

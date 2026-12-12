@@ -1,27 +1,36 @@
-# Keypower OCR giai đoạn 2 — DỪNG ở lượt 3 (12/12/2026)
+# Keypower OCR giai đoạn 2 — chạy tiếp từ lượt 4 (12/12/2026)
 
-**Kết luận:** 3 lượt đã chạy (144 tờ đọc, 133 nhận, 11 loại, 6 trang không có PDF). Lượt 1 và lượt 2 soát mắt 431 + 309 ô, 0 ô nhận sai.
-Lượt 3 (run 48996885975-1) **DỪNG**: tờ bị loại 5 / 48 > 10 %. Soát 382 ô thì có **1 ô nhận sai**: p274 công suất prime "8900/1125",
-ảnh in "900/1125" (ô `eye`). `_dung.json` GIỮ NGUYÊN, không chạy lượt 4. Ngưỡng không nới.
-- Nhánh `ocr/keypower-run` đầu `471d93e905cbb8823e722680ebdf13458bb12d78` (commit kết quả lượt 3); gate lượt 3 `_gate-48996885975-1.json`; ảnh `tmp/keypower-crops-48996885975-1`.
-- Danh sách soát từng lượt: `keypower-giai-doan-2.tsv`.
+**Kết luận:** sau #1533 đã `--rejudge` cả nhánh (đúng 3 tờ đổi như dự kiến), soát lại MỌI ô công suất của 133 tờ nhận ở lượt 1–3
+bằng ảnh mới cắt trên runner: **266 ô, 250 ô có số đều khớp ảnh, 0 ô sai**; 16 ô trống đều có lý do đúng. 3 ô mới của p274 (dầu 130 L,
+nước 120 L, khí nạp 1.15 m³/s) khớp ảnh. Đã bỏ `_dung.json`, lượt 4 đang chạy.
+- `ocr/keypower-run`: gộp main `58c24056` (`e8cec0cf`, `[skip ci]`) → `--rejudge` (`2467c057`) → gộp #1541 (`[skip ci]`) → bỏ `_dung.json` (`4470a74f`) = lượt 4 (run 49013171018).
+- `--rejudge` (mã #1533, 198 tờ): p274 bỏ prime "8900/1125" (+ dầu 130 L, nước 120 L, khí nạp 1.15 m3/s), p101 bỏ prime "220/250", p781 bỏ cả hai cột; 195 tờ y nguyên, 0 tờ đổi nhận / loại.
+- Ảnh hàng công suất (kèm hàng tiêu đề PRP / ESP): workflow phụ `sheets-power-crops.yml` (PR #1541) run 49011034901: 180 / 180 tờ nhận
+  trên nhánh cắt được, 0 PDF đổi băm, 0 lỗi, không 401 / 403 / 429. Ảnh ở `tmp/keypower-crops-power-49011034901-1` (360 PNG một hàng);
+  p274 3 ô mới: run 49013064041 → `tmp/keypower-crops-power-49013064041-1`. Không PDF / ảnh trang lên git; main và nhánh chạy không nhận ảnh.
+- Bảng từng tờ (tờ | lượt | c1 nhận | c2 nhận | ảnh | khớp?): `keypower-giai-doan-2.tsv` mục "Soát lại công suất".
+- PR #1541 (nháp, từ main): workflow phụ + `cropRows`; `keepRows` cắt hàng công suất kèm hàng tiêu đề; chốt kiểm đưa MỌI ô công suất
+  của tờ nhận vào danh sách soát (giữ ảnh); soát #1533 N1 (cột ESP của luật PRP > ESP vào danh sách soát), N2 (test vế kVA), N3 / N4 (ghi `suppliers/CLAUDE.md`).
+  54 test qua; đột biến N1 / N2 đỏ. Mã #1541 ĐÃ gộp vào `ocr/keypower-run` để lượt 4 dùng (diff nhánh chạy ↔ #1541 ngoài `ocr-data/` rỗng).
 
-Câu cần điều phối / Khoa quyết:
-1. **p274 (số sai lọt vào `keep`).** 6 lượt OCR: "9000/1125", "8900/1125" ×3, "9800/1125", "900/1125" → thắng "8900/1125" (thừa chữ số đầu). `judge`
-   nhận vì công suất là ô `eye` (khác web thì nhận số tờ, chờ soát mắt). Đề xuất sửa mã (PR riêng, ngoài phạm vi phiên này): ô công suất
-   "kW/kVA" phải có kW / kVA trong 0,8 ± 2 % (tờ ghi cosφ 0,8), không thì bỏ ô (∅, lý do "kW/kVA lệch hệ số 0,8"). Hệ quả đã biết: p781
-   (lượt 1) tờ tự ghi "105/100 · 116/110" cũng bị bỏ (đúng ảnh nhưng số tờ sai). Sau khi sửa: `--rejudge` cả nhánh rồi chạy tiếp.
-   Đề xuất: SỬA trước khi chạy tiếp; không sửa tay `p274.json`.
-2. **Ngưỡng loại 10 %.** 4 / 5 tờ loại ở lượt 3 là loại ĐÚNG luật (tờ khác trang thật): p1107 tờ KP-YC2500P ↔ trang KP-YC2750P; p681 tờ
-   KPX-W550P ↔ trang …S; p269 / p729 ảnh in động cơ "4TNV106-GGE" ↔ trang "4TNV106T-GGE" (luật B). Chỉ p112 là mất tờ do OCR (model
-   KP-P800P không đủ phiếu). Keypower hay đăng trang "…S" với tờ "…P" (đã 4 tờ / 3 lượt) nên lượt có thể dừng vì loại đúng. Không nới
-   ngưỡng; nếu điều phối thấy lý do loại đã soát đủ thì xoá `_dung.json` để chạy tiếp (sau khi xử lý câu 1).
+Câu cần điều phối quyết:
+1. **Gộp #1541 vào nhánh chạy trước khi review.** Đã làm để lượt 4 giữ ảnh công suất (theo brief "nếu tiện"). Nếu điều phối muốn
+   nhánh chạy chỉ mang mã main: đề xuất giữ (đổi nhỏ, test xanh); merge #1541 rồi lần gộp main sau sẽ sạch.
+2. Nhánh tạm cần xoá tay (proxy cấm xoá ref): `tmp/keypower-crops-48957819122`, `-48992381254-1`, `-48995392804-1`, `-48996885975-1`,
+   `tmp/keypower-crops-power-49011034901-1`, `-49013064041-1`, nhánh kích hoạt `ocr/keypower-powercrops`. Đề xuất: xoá sau khi #1541 merge.
 
-## Chi tiết
+## Soát lại công suất lượt 1–3 (12/12/2026)
+- Trang soát ghép bằng `sheetrev.py` (7 trang, 20 tờ / trang). Trang 0 và trang 5 tôi tự xem; trang 1–6 agent con xem đủ (113 tờ, 0 lệch).
+  Ô bị đè nhãn (p781, p101, p274 c2) tôi tự kiểm theo dữ liệu: p101 c2 "220/275" khớp ảnh; p781, p274 c2 trống.
+- 16 ô trống: NA / N/A in trên tờ (p282, p295, p298, p300, p754 c2; p284, p695 c1), không đủ phiếu (p115 c1 900/1125, p239 c2 1520/1900,
+  p264 c2 17.6/22, p73 c1 1600/2000 — số ảnh để tham khảo, ô trống không sai), luật 0,8 (p274 c1 ảnh 900/1125 OCR "8900/1125"; p101 c1
+  tờ in 220/250; p781 tờ in 105/100 · 116/110 → bỏ cả hai cột).
+
+## Lượt 1–3 (trước)
+- Lượt 3 (48996885975-1) DỪNG: tờ bị loại 5 / 48 > 10 %; 1 ô nhận sai p274 "8900/1125" (ảnh 900/1125) → #1533. Loại: p1107 tờ
+  KP-YC2500P ↔ trang KP-YC2750P; p681 P / S; p269 / p729 động cơ ảnh 4TNV106-GGE ↔ trang 4TNV106T-GGE (đúng luật B); p112 model OCR không đủ phiếu.
 - Lượt 1 (48992381254-1): 49 tờ, nhận 47; loại p228 (oan: OCR "KP-W675P" → "KP-WE75P" 6 / 6 lượt), p47 (tờ P / trang S, đúng).
 - Lượt 2 (48995392804-1): 47 tờ, nhận 43; loại p340 (OCR mã động cơ "4Z3.0-G21" → "473.0621"), p990 (model KPX-SN650P không đủ phiếu), p51 / p531 (P / S, đúng).
-- OCR đọc 6 → 8 ở kích thước / khối lượng (p733, p264 "1630 / 650" → "1830 / 850"; p76 "6006" → "8006"): đều tự bỏ ("chỉ đọc được một cột"),
-  không lọt.
-- Cách soát: lượt 1 tôi xem đủ 27 trang ảnh; lượt 2–3 agent con xem đủ trang (11 / 11), tôi xem lại trang đầu và tự kiểm mọi ô agent nêu
-  (p274 đã nhìn ảnh gốc).
+- OCR đọc 6 → 8 ở kích thước / khối lượng (p733, p264 "1630 / 650" → "1830 / 850"; p76 "6006" → "8006"): đều tự bỏ ("chỉ đọc được một cột"), không lọt.
+- Cách soát: lượt 1 tôi xem đủ 27 trang ảnh; lượt 2–3 agent con xem đủ trang (11 / 11), tôi xem lại trang đầu và tự kiểm mọi ô agent nêu.
 - `--rejudge` 48 tờ mốc (22f8a3d6) bằng mã 47d770ff: 0 ô nhận đổi, 0 tờ đổi nhận / loại.
