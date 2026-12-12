@@ -2,7 +2,7 @@
 # Chuẩn bị soát một lượt: kéo nhánh, in tóm tắt chốt kiểm, tải ảnh cắt, ghép trang ảnh vào $S/r<lượt>.
 #   bash prep.sh <số lượt>
 set -e
-S=/tmp/claude-0/s/116710634118/scratchpad; N=$1
+S=/tmp/claude-0/s/282637264849/scratchpad; N=$1
 cd /home/user/wt-kprun && git pull -q --ff-only origin ocr/keypower-run
 D=ocr-data/keypower
 ls $D | grep -E '^_(cho-soat|dung)' || true
