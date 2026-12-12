@@ -2241,11 +2241,11 @@
   // n111: "Open type | Soundproof type" is not in the saved header), and rows of other tables merge into it (mergeRepeats).
   function fromSupplier(s, notes) {
     const out = readSupplier(s, notes), added = HEADER_LINES.filter((h) => h.supplierId === s.id).flatMap((h) => h.add || []);
-    if (!(s.specTables || []).some((t) => { const x = [...added, ...(t.header || []), ...(t.rows || [])].join("\n"); return B_OPEN.test(x) && B_SILENT.test(x); })) return out;
+    if (!(s.specTables || []).some((t) => { const x = [...added, ...(t.header || []), ...(t.rows || [])].join("\n"); return B_OPEN.test(x) && B_SILENT.test(x); })) return encLayouts(s, out);
     let two;
     encRead = true;
     try { two = readSupplier(s); } finally { encRead = false; }
-    return encMerge(out, two);
+    return encLayouts(s, encMerge(out, two));
   }
   // Records of the two readings paired by where they come from (table, row, kind, model, set, column, line); a record of the first
   // reading with no partner is kept as it is.
@@ -2304,6 +2304,93 @@
       });
     }
     return out;
+  }
+  // Bố cục trần / vỏ mà cả lượt đọc thường lẫn lượt hai (encRead) không đọc được (vo-giam-thanh PR 2, Khoa duyệt 12/12/2026). Danh sách
+  // TƯỜNG MINH, không phải luật: NCC + n + MỌI dòng tiêu đề NGUYÊN VĂN của bảng (nguồn cào lại đổi chữ thì tự hết hiệu lực) + số ô của
+  // dòng; mỗi mục nói ô thứ mấy của dòng là số nào (`at`: [ô, khoá, bản, nhãn]; nhãn = chữ tiêu đề nguyên văn). Chỉ THÊM vào `encSpecs`
+  // (bản chuẩn đọc); `specs` (danh mục, Gợi ý cấu hình, chấm) không đổi. Ô không đúng dạng (tên container, "—", trống) thì bỏ riêng ô đó.
+  // - shunfeng "开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)": mỗi tiêu đề phủ HAI ô (kích thước, khối lượng) → dòng 11 ô.
+  // - rise-power n110 / n120 "Dimension | Weight" trên "Open Type | Sound Proof | Open Type | Sound Proof" → 4 ô cuối của dòng 9 ô.
+  // - long-gen: dòng tiêu đề thứ hai đặt đúng từng ô; CHỈ dòng có ô kích thước bản vỏ là tên container ("40HQ", "20\" container",
+  //   `ENC_CONTAINER`) — lượt đọc thường dừng ở ô đó; các dòng khác bộ đọc cũ đã đọc đủ.
+  // - xinhengxin "Open type /weight | Soundproof type /weight" (đơn vị "mm /kg"): ô ghép "1750x850x1260/620" → kích thước + khối lượng,
+  //   chỉ khi ô đúng dạng "D x R x C / số" (`ENC_JOINED`, tách ở dấu "/" duy nhất); dòng khác số ô thì không đọc.
+  const ENC_CONTAINER = /container|^\d{2}\s*HQ$/i;
+  const ENC_JOINED = /^(\d{3,5}\s*[xX×*]\s*\d{3,5}\s*[xX×*]\s*\d{3,5})\s*\/\s*(\d{2,6}(?:\.\d+)?)$/;
+  const encLongGen = (line) => cellsOf(line).flatMap((x, i) => { const k = specKey(x), b = buildOf(x); return (k === "dims" || k === "weight") && b ? [[i, k, b, x]] : []; });
+  const SHUNFENG_ENC = (h, o, c) => ({ supplierId: "shunfeng-changzhou", n: [h], header: [`| 机组型号 | 柴油机型号 | 主用功率 KW/KVA | 备用功率 KW/KVA | ${o}`], cells: 11,
+    at: [[7, "dims", "open", c[0]], [8, "weight", "open", c[0]], [9, "dims", "enclosed", c[1]], [10, "weight", "enclosed", c[1]]] });
+  const XHX_ENC = (n, header, cells, i, open, silent) => ({ supplierId: "xinhengxin-fujian", n, header, cells, joined: true, at: [[i, "joined", "open", open], [i + 1, "joined", "enclosed", silent]] });
+  const XHX_H = ["| Generator Set Performance | Generator Set Performance | Dimension", "| Model | OUTPUT POWER | Fre. Hz | ENGINE | Power | Fuel Comsumption | Cylinder | Open type /weight | Soundproof type /weight", "| PRIME OUTPUT (KW/KVA) | STANDBY Power (KW/KVA)", "| MODEL | KW | L/H | NO. | mm /kg | mm/ kg"];
+  const LG_H = (top, second) => ({ supplierId: "long-gen", header: [`| Model | Prime Power | Standby Power | Engine | Alternator | ${top}`, second], cells: cellsOf(second).length, container: true, at: encLongGen(second) });
+  const ENC_LAYOUTS = [
+    SHUNFENG_ENC(101, "额定电压(V) | 稳态电压调整率 | 稳态频率 调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)", ["开架机组尺寸(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm) 重量(kg)"]),
+    SHUNFENG_ENC(102, "额定电压 (V) | 稳态电压调整率 | 稳态频率调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)", ["开架机组尺寸(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm) 重量(kg)"]),
+    SHUNFENG_ENC(103, "额定电压 (V) | 稳态电压 调整率 | 稳态频率 调整率 | 开架机组尺(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm)重量(kg)", ["开架机组尺(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm)重量(kg)"]),
+    SHUNFENG_ENC(104, "额定电压 (V) | 稳态电压 调整率 | 稳态频率 调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)", ["开架机组尺寸(mm×mm) 重量 (kg)", "静音机组尺寸 (mm×mm) 重量(kg)"]),
+    { supplierId: "rise-power", n: [110, 120], header: ["| Model | Power (kw/kVA) | Engine Model | Alternator Model | Dimension | Weight", "| Prime | Standby | Open Type | Sound Proof | Open Type | Sound Proof"], cells: 9,
+      at: [[5, "dims", "open", "Dimension"], [6, "dims", "enclosed", "Dimension"], [7, "weight", "open", "Weight"], [8, "weight", "enclosed", "Weight"]] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Longen | Longen | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [102] },
+    { ...LG_H("Dimension", "| | KW | kVA | KW | kVA | Mitsubishi(Made in China) | Stamford | Leroy Somer | L*M*H(mm)(open) | L*M*H(mm)(silent) | download"), n: [106] },
+    { ...LG_H("Dimension", "| | KW | kVA | KW | kVA | Mitsubishi(Made in Japan) | Stamford | Leroy Somer | L*M*H(mm)(open) | L*M*H(mm)(silent) | download"), n: [106] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | MTU | Stamford | Leroy Somer | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [107] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Perkins | LSA | Longen | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [109] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Cummins | Stamford | Longen | L*M*H(mm)(open) | KG(open) | L*M*H(mm) (silent) | KG(silent) | download"), n: [110] },
+    { ...LG_H("Dimension& Weight", "| | KW | kVA | KW | kVA | Cummins | Stamford | Longen | L*M*H(mm) (open) | KG (open) | L*M*H(mm) (silent) | KG (silent) | download"), n: [110] },
+    XHX_ENC([105], ["| Generator Set Performance | Generator Set Performance | Dimension/Weight | Tech Data", "| Model | OUTPUT POWER | Frequency (HZ) | Engine Model | Engine Power | Cylinder No. | Open type | Soundproof type", "| Prime Power | Standyby Power", "| (KW) | (mm/kg) | (mm/kg)", "| (KW/KVA) | (KW/KVA)"], 10, 7, "Open type (mm/kg)", "Soundproof type (mm/kg)"),
+    XHX_ENC([106, 107, 109, 111, 113, 114, 115, 116, 117, 119, 120, 121], XHX_H, 10, 8, "Open type /weight (mm /kg)", "Soundproof type /weight (mm/ kg)"),
+    XHX_ENC([112], [XHX_H[0] + " /weight", "| Model | OUTPUT POWER | Fre. Hz | ENGINE | Power | Fuel Comsumption | Cylinder | Open type | Soundproof type", XHX_H[2], XHX_H[3]], 11, 8, "Open type (mm /kg)", "Soundproof type (mm/ kg)"),
+  ];
+  // The values of one row under an ENC_LAYOUTS entry: [{ key, label, value, build }], cells of the wrong shape left out.
+  function encLayoutValues(L, cells) {
+    const out = [];
+    if (cells.length !== L.cells || (L.container && !L.at.some(([i]) => ENC_CONTAINER.test(String(cells[i] ?? "").trim())))) return out;
+    for (const [i, key, build, label] of L.at) {
+      const v = specVal(cells[i]);
+      if (!v || ENC_CONTAINER.test(v)) continue;
+      if (key === "joined") {
+        const m = v.match(ENC_JOINED);
+        if (m && likely("dims", m[1]) && likely("weight", m[2])) out.push({ key: "dims", label, value: m[1], build }, { key: "weight", label, value: m[2], build });
+      } else if (specFits(key, v) && likely(key, v) && (key === "dims" ? /^\d{3,5}\s*[xX×*]\s*\d{3,5}\s*[xX×*]\s*\d{3,5}$/.test(v) : /^\d{2,6}(?:\.\d+)?$/.test(v))) out.push({ key, label, value: v, build });
+    }
+    return out;
+  }
+  // Adds the values of ENC_LAYOUTS to the records of a row (every record of the line, as encMerge does). Per key: every value the
+  // record already has (specs, encSpecs) must be one of the row's values (same text; a spec whose title names a build: that build),
+  // each matching exactly one; else nothing for the key (the row does not line up). A spec with no build that matches → its build
+  // (`same: true`); the other values are added. A key a ROW_EXCEPTIONS entry drops / fixes / flags on the record: left out.
+  function encLayouts(s, list) {
+    const mine = ENC_LAYOUTS.filter((L) => L.supplierId === s.id);
+    if (!mine.length) return list;
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43, ...GP_CGM_TONG]
+      .filter((x) => x.supplierId === s.id && x.keys);
+    return list.map((o) => {
+      const t = (s.specTables || [])[o.table];
+      if (!t || o.line == null) return o;
+      const L = mine.find((x) => x.n.includes(+t.n) && (t.header || []).length === x.header.length && x.header.every((h, i) => String(t.header[i]).trim() === h));
+      if (!L) return o;
+      const vals = encLayoutValues(L, cellsOf(o.line));
+      if (!vals.length) return o;
+      const gset = o.kind === "genset" ? o.model : o.genset, line = String(o.line).trim();
+      const held = new Set(ex.filter((x) => +x.n === +o.n && x.line?.trim() === line && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : true)).flatMap((x) => x.keys));
+      const enc = [...(o.encSpecs || [])], add = [];
+      for (const key of ["dims", "weight"]) {
+        if (held.has(key)) continue;
+        const V = vals.filter((x) => x.key === key);
+        if (!V.length) continue;
+        const has = (o.specs || []).filter((x) => x.key === key), had = enc.filter((x) => x.key === key && !x.same);
+        const match = (x) => V.filter((y) => y.value === x.value && (!x.build || x.build === y.build) && (!buildOf(x.label) || buildOf(x.label) === y.build));
+        if ([...has, ...had].some((x) => match(x).length !== 1)) continue;
+        const used = new Set([...has, ...had].map((x) => match(x)[0]));
+        if (used.size !== has.length + had.length) continue;
+        for (const x of has) {
+          const y = match(x)[0];
+          if (!buildOf(x.label) && !enc.some((e) => e.same && e.key === key && e.label === x.label && e.value === x.value)) add.push({ ...x, build: y.build, same: true });
+        }
+        for (const y of V) if (!used.has(y)) add.push(y);
+      }
+      return add.length ? { ...o, encSpecs: [...enc, ...add] } : o;
+    });
   }
   function readSupplier(s, notes) {
     const out = [];
