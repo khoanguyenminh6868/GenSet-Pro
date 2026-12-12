@@ -475,3 +475,4 @@ Phiên đang chạy khác:
 - 12/12/2026: #1463 HSMT không nêu tần số thì xếp máy 60 Hz sau, MERGED (nghiem-thu/soat-1463-lan-3.md); cả đợt sửa Codex A–E xong.
 - 12/12/2026: #1478 trình cào không giới hạn trang, ghi lý do tải hỏng, MERGED bca5fcea (nghiem-thu/soat-1478-lan-2.md).
 - 12/12/2026: #1484 thêm 9 trường chuẩn + bồn trần / vỏ, MERGED 5b6b4578 (nghiem-thu/soat-1484.md).
+- 12/12/2026: #1489 trình cào lần 3, MERGED bc8dbfe2 (nghiem-thu/soat-1489.md); #1483 OCR Keypower giai đoạn 1, MERGED 264f8307 (nghiem-thu/soat-1483.md).
