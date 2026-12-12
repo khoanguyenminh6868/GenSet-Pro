@@ -1,5 +1,5 @@
 # trinh-cao (phiên trình cào, PR #1478)
-- 2026-12-12 ~09:15 UTC: xong lần 2 (4 mục brief). PR nháp #1478, nhánh `fix/crawl-chia-luot`, đầu nhánh ed99765ff3b8a9f43c854c5e4df574d1f31402d7. KHÔNG merge.
+- 2026-12-12 ~09:15 UTC: xong lần 2 (4 mục brief). PR nháp #1478, nhánh `fix/crawl-chia-luot`, đầu nhánh ed99765ff3b8a9f43c854c5e4df574d1f31402d7. 09:13 UTC: Khoa merge (bca5fcea). Phiên xong việc.
 - Đã làm: bỏ preferSheet (mã ở nhánh `feat/uu-tien-pdf` = 927723ef, không PR); lý do tải hỏng ở dòng kết quả; trang đầu thử lại rồi dừng site; workflow đỏ khi NCC đọc 0 trang; lỗi nhỏ N6.
 - Không đổi dữ liệu: spec-diff toàn bộ 65.301 → 65.301, 0 đổi. Test suppliers 2.687 pass / 0 fail, bot 228, web static 33, verify 0 lỗi.
 - CI trên ed99765f XANH: suppliers, web, server, spec-diff.
