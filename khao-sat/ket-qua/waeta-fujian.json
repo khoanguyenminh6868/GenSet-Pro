@@ -1,0 +1,43 @@
+{
+ "id": "waeta-fujian",
+ "at": "2026-12-12T07:33:02.423Z",
+ "sites": [
+  "https://www.waetapower.com/"
+ ],
+ "models": 469,
+ "have": {
+  "model": 469,
+  "power": 469
+ },
+ "perSite": [
+  {
+   "site": "https://www.waetapower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 55,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 55
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
