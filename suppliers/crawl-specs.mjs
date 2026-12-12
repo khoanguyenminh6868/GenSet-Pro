@@ -18,12 +18,44 @@ const MAX = (args.includes("--max") && Number(args[args.indexOf("--max") + 1])) 
 const PAGE_GUARD = Number(process.env.CRAWL_PAGE_GUARD) || 5000, QUERY_GUARD = Number(process.env.CRAWL_QUERY_GUARD) || 300;
 // Numbers of the saved files. 101–999 and 1001–1999 were enough while a crawl stopped at 150 pages; a site with more goes
 // on at 10001 (product pages) and 20001 (datasheets). 2001–9999 belong to other tools (suppliers/CLAUDE.md "Số nguồn").
-export const pageNo = (i) => (i < 899 ? 101 + i : 10001 + i - 899);
-export const sheetNo = (i) => (i < 999 ? 1001 + i : 20001 + i - 999);
+// Past the last number of a range (19999, 29999) there is no number left: an error, never a number of another tool
+// (web/catalog.js has the same isPageNo / isSheetNo for the browser; crawl-so-tran.test.mjs keeps them equal).
+const full = (what) => { throw new Error(`hết dải số ${what}: không ghi gì, cần dải mới (suppliers/CLAUDE.md "Số nguồn")`); };
+export const pageNo = (i) => (i < 899 ? 101 + i : i < 899 + 9999 ? 10001 + i - 899 : full("trang cào 101–999, 10001–19999"));
+export const sheetNo = (i) => (i < 999 ? 1001 + i : i < 999 + 9999 ? 20001 + i - 999 : full("tờ 1001–1999, 20001–29999"));
 export const isPageNo = (n) => (n >= 101 && n <= 999) || (n >= 10001 && n <= 19999);
 export const isSheetNo = (n) => (n >= 1001 && n <= 1999) || (n >= 20001 && n <= 29999);
-export const nextPageNo = (n) => (n === 999 ? 10001 : n + 1);
-export const nextSheetNo = (n) => (n === 1999 ? 20001 : n + 1);
+export const nextPageNo = (n) => (n === 999 ? 10001 : n === 19999 ? full("trang cào 101–999, 10001–19999") : n + 1);
+export const nextSheetNo = (n) => (n === 1999 ? 20001 : n === 29999 ? full("tờ 1001–1999, 20001–29999") : n + 1);
+// Why a request failed, in words that say what to do (run 48946209507: keypower read 0 pages in 18 minutes and the log
+// said nothing). Node's fetch throws "fetch failed" with the reason in e.cause (its connect timeout is 10 seconds:
+// UND_ERR_CONNECT_TIMEOUT); our own 25-second limit is a TimeoutError. kind: "http" (the site answered), "conn" (no
+// answer: worth a second try a little later), "other".
+export function failOf(e) {
+  const msg = String(e?.message || e || ""), http = msg.match(/^HTTP (\d{3}|null|undefined)\b/);
+  if (http) return { kind: "http", status: +http[1] || 0, label: `HTTP ${http[1]}` };
+  // A string code only: a DOMException has a number there (23 for TimeoutError).
+  const code = [e?.cause?.code, e?.code, e?.cause?.cause?.code].find((c) => typeof c === "string" && c) || "";
+  const name = String(e?.name || ""), why = (w) => ({ kind: "conn", code, label: code ? `${w} (${code})` : w });
+  if (/CONNECT_TIMEOUT|ETIMEDOUT/.test(code)) return why("hết giờ kết nối");
+  if (/HEADERS_TIMEOUT|BODY_TIMEOUT/.test(code) || /Timeout|Abort/.test(name) || /aborted due to timeout/i.test(msg)) return why("hết giờ chờ trang");
+  if (/ENOTFOUND|EAI_AGAIN|EAI_NONAME|ENODATA/.test(code)) return why("DNS");
+  if (/CERT|TLS|SSL|SELF_SIGNED|UNABLE_TO|HOSTNAME_MISMATCH|EPROTO/i.test(code)) return why("TLS");
+  if (/ECONNREFUSED/.test(code)) return why("từ chối kết nối");
+  if (/ECONNRESET|EPIPE|SOCKET|UND_ERR_CLOSED/.test(code)) return why("ngắt kết nối");
+  if (/EHOSTUNREACH|ENETUNREACH|ENETDOWN/.test(code)) return why("không tới được máy chủ");
+  if (code) return why("lỗi mạng");
+  if (msg === "fetch failed") return why("lỗi mạng");
+  return { kind: "other", code: "", label: msg.slice(0, 60) || "lỗi" };
+}
+// "12 × HTTP 403, 3 × hết giờ kết nối (UND_ERR_CONNECT_TIMEOUT)", most first.
+export const tallyText = (tally) => [...tally].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k, v]) => `${v} × ${k}`).join(", ");
+// The first page of a site that gives no answer is asked again after these pauses (CRAWL_RETRY_MS: "10000,30000"); one
+// that still gives none ends the site at once, so its hundreds of old pages are not asked one by one. 401 / 403 / 429
+// are not asked again (a site that refuses is not pushed).
+export const RETRY_MS = String(process.env.CRAWL_RETRY_MS ?? "10000,30000").split(",").filter((x) => x.trim() !== "").map(Number).filter((x) => x >= 0);
+// Pages in a row that give no answer (or 401 / 403 / 429) before the site ends: the site has gone or refuses us.
+export const IN_A_ROW = Number(process.env.CRAWL_FAIL_IN_A_ROW) || 20;
 // The number of a saved file ("10001.md" → 10001), null for another file.
 export const fileNo = (f) => (/^\d+\.md$/.test(f) ? parseInt(f, 10) : null);
 // Links naming a power (address or visible text) are read first, then pages that look like one model or series.
@@ -162,16 +194,21 @@ export function crawlQueue() {
 }
 // Addresses of /sitemap.xml (an index: its first 5 files, those named after products first) that look like a product or
 // a series. No sitemap, or one that does not answer: none.
-const SITEMAP_MAX = 5000;
+const SITEMAP_MAX = 5000, SITEMAP_FILES = 5;
 export async function sitemapUrls(site, host, read = readXml) {
   const locs = (xml) => [...String(xml || "").matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)/gi)].map((m) => m[1].replace(/&amp;/g, "&"));
   const xml = await read(new URL("/sitemap.xml", site).href).catch(() => "");
-  let urls = locs(xml);
+  let urls = locs(xml), dropped = 0;
   if (/<sitemapindex/i.test(xml)) {
-    const files = urls.filter((u) => hostOf(u) === host).sort((a, b) => /product/i.test(b) - /product/i.test(a)).slice(0, 5);
+    const all = urls.filter((u) => hostOf(u) === host).sort((a, b) => /product/i.test(b) - /product/i.test(a)), files = all.slice(0, SITEMAP_FILES);
+    dropped = all.length - files.length;
     urls = []; for (const f of files) urls.push(...locs(await read(f).catch(() => "")));
   }
-  return [...new Set(urls)].filter((u) => sameSite(u, host, null) && LINK.test(u) && (STRONG.test(u) || MODELISH.test(u))).slice(0, SITEMAP_MAX);
+  const ok = [...new Set(urls)].filter((u) => sameSite(u, host, null) && LINK.test(u) && (STRONG.test(u) || MODELISH.test(u)));
+  // What was left out is said in the result line (soát #1478 N6: it used to be cut without a word).
+  const out = ok.slice(0, SITEMAP_MAX);
+  Object.defineProperty(out, "cut", { enumerable: false, value: [dropped ? `bỏ ${dropped} tệp sitemap sau ${SITEMAP_FILES} tệp đầu` : "", ok.length > SITEMAP_MAX ? `bỏ ${ok.length - SITEMAP_MAX} địa chỉ sitemap sau ${SITEMAP_MAX}` : ""].filter(Boolean).join(", ") });
+  return out;
 }
 async function readXml(url) {
   const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(25000) });
@@ -179,31 +216,53 @@ async function readXml(url) {
 }
 // Reads one site: the start pages, then the links in the order of crawlQueue, at most `max` pages. With `follow` false
 // only the start pages are read, and a page refused with 403 / 429 ends the reading (a chosen list is not pushed
-// through a site that refuses). Returns { read: addresses asked for, failed, fetched }.
-export async function readSite({ site, starts, max = Infinity, extra = [], onPage, stop = {}, follow = true, delay = 0, deadline = Infinity, getPage = get, readSitemap = sitemapUrls }) {
-  const host = hostOf(site), q = crawlQueue(), asked = new Set(), seen = new Set(), failed = [], paths = new Map();
+// through a site that refuses). Returns { read: addresses asked for, failed, fetched, fails: Map(why → count), ended }.
+// A site ends early (ended = why): its first page gives no answer even after the pauses of `retry`; a 429 (the site
+// asks us to slow down); `inARow` pages in a row with no answer or 401 / 403 / 429. Nothing is asked of it after that
+// (no sitemap, no old pages); crawl() keeps the old tables of every page not read.
+export async function readSite({ site, starts, max = Infinity, extra = [], onPage, stop = {}, follow = true, delay = 0, deadline = Infinity, getPage = get, readSitemap = sitemapUrls, retry = RETRY_MS, inARow = IN_A_ROW }) {
+  const host = hostOf(site), q = crawlQueue(), asked = new Set(), seen = new Set(), failed = [], paths = new Map(), fails = new Map();
   const had = (u) => seen.has(urlKey(u));
-  let cut = 0;
-  const limit = follow ? Math.min(max, PAGE_GUARD) : Infinity, time = () => !stop.done && Date.now() < deadline;
-  let lang = null, fetched = 0;
+  let cut = 0, ended = "", refused = null, row = 0, sitemapCut = "";
+  const limit = follow ? Math.min(max, PAGE_GUARD) : Infinity, time = () => !stop.done && Date.now() < deadline && !ended && !refused;
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  let lang = null, fetched = 0, answered = 0;
   const open = async (u, start) => {
     asked.add(u); seen.add(urlKey(u)); q.skip(u);
-    if (delay) await new Promise((r) => setTimeout(r, delay));
-    let page; try { page = await getPage(u); fetched++; } catch (e) {
-      if (!/^HTTP (404|410)\b/.test(e.message)) failed.push(u);
-      if (process.env.DEBUG) console.log("  x", u, e.message);
-      return follow || !/^HTTP (403|429)\b/.test(e.message);
+    if (delay) await sleep(delay);
+    let page, f = null;
+    // Only while the site has not answered once: a page that gives no answer is asked again after a pause.
+    for (let i = 0; ; i++) {
+      try { page = await getPage(u); f = null; break; } catch (e) {
+        f = failOf(e);
+        if (process.env.DEBUG) console.log("  x", u, f.label, e.message);
+        if (answered || f.kind !== "conn" || i >= retry.length || !time()) break;
+        await sleep(retry[i]);
+      }
     }
+    if (f) {
+      fails.set(f.label, (fails.get(f.label) || 0) + 1);
+      const gone = f.kind === "http" && [404, 410].includes(f.status), refuses = f.kind === "http" && [401, 403, 429].includes(f.status);
+      if (!gone) failed.push(u);
+      if (f.kind === "http" && !refuses) answered++;
+      row = f.kind === "conn" || refuses ? row + 1 : 0;
+      if (!follow) { if (f.kind === "http" && [403, 429].includes(f.status)) refused = u; return; }
+      if (!answered && f.kind === "conn") ended = `trang đầu không trả lời (${f.label}${retry.length ? `, thử ${retry.length + 1} lần` : ""})`;
+      else if (f.kind === "http" && f.status === 429) ended = "HTTP 429: site đòi chậm lại, không đọc tiếp";
+      else if (row >= inARow) ended = `${row} trang liền không trả lời / từ chối (lần cuối ${f.label})`;
+      return;
+    }
+    fetched++; answered++; row = 0;
     if (process.env.DEBUG) console.log("  +", u);
     asked.add(bareUrl(page.url)); seen.add(urlKey(page.url)); q.skip(page.url);
     // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
     if (u === bareUrl(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
     onPage(page);
     if (follow) for (const l of linksOf(page.html, page.url, host, lang)) q.add(l, u, start);
-    return true;
   };
-  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s) && !(await open(s, true))) return { read: asked, failed, fetched, refused: s };
-  if (follow && fetched < limit && time()) for (const l of await readSitemap(site, host)) q.add(l);
+  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s)) await open(s, true);
+  if (refused) return { read: asked, failed, fetched, fails, refused };
+  if (follow && fetched < limit && time()) { const sm = await readSitemap(site, host); sitemapCut = sm.cut || ""; for (const l of sm) q.add(l); }
   // A site where most addresses fail ends too: four addresses for each page of the limit.
   while (fetched < limit && asked.size < limit * 4 && time()) {
     const u = q.next(); if (!u) break;
@@ -216,7 +275,8 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
   // Pages with tables from the last crawl that nothing links to any more: asked once, so a page that is gone (404) goes.
   for (const u of extra.map(bareUrl)) if (hostOf(u) === host && !had(u) && !q.left() && fetched < limit && time()) await open(u, false);
   const left = follow ? q.left() + cut : starts.filter((u) => !had(u)).length;
-  return { read: asked, failed, fetched, left, why: !left ? "" : cut && !q.left() ? `một địa chỉ có hơn ${QUERY_GUARD} bộ lọc / phân trang` : !time() ? "hết giờ" : fetched >= limit || asked.size >= limit * 4 ? `chạm chốt ${limit} trang` : "" };
+  const why = !left ? "" : ended ? "site dừng sớm" : cut && !q.left() ? `một địa chỉ có hơn ${QUERY_GUARD} bộ lọc / phân trang` : !time() ? "hết giờ" : fetched >= limit || asked.size >= limit * 4 ? `chạm chốt ${limit} trang` : "";
+  return { read: asked, failed, fetched, fails, ended, sitemapCut, left, why };
 }
 // The title a table is saved under. Some sites fill <title> with the page heading twice for search engines
 // ("X Manufacturer,X supplier", keypower.com): there the heading alone is the title.
@@ -478,7 +538,7 @@ async function crawl(id, stop = {}) {
   // lines as the last one (a site that is down or blocks the crawler never wipes what was found before).
   // A company with a second website (otherWebsites: hichaipower.com of kaihua-genset) has each site crawled in turn,
   // each with its own page budget.
-  const found = [], pages = [], failed = [], asked = new Set(), hosts = new Set(), left = []; let fetched = 0, n = 101, refused = null;
+  const found = [], pages = [], failed = [], asked = new Set(), hosts = new Set(), left = [], fails = new Map(), ended = [], notes = []; let fetched = 0, n = 101, refused = null;
   const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
   const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [], oldUrls = [...new Set(old.map((t) => t.url))];
   const deadline = Date.now() + SOFT_MS;
@@ -497,10 +557,14 @@ async function crawl(id, stop = {}) {
     } });
     fetched += r.fetched; failed.push(...r.failed); for (const u of r.read) asked.add(u);
     refused ||= r.refused;
+    for (const [k, v] of r.fails || []) fails.set(k, (fails.get(k) || 0) + v);
+    if (r.ended) ended.push(`${host}: ${r.ended}`);
+    if (r.sitemapCut) notes.push(`${host}: ${r.sitemapCut}`);
     if (r.left) left.push({ site, n: r.left, why: r.why });
   }
+  const why = { fails, ended, notes };
   // Past its time limit: this supplier was reported as keeping its old tables, so nothing is written.
-  if (stop.done) return { id, fetched, pages: 0, rows: 0 };
+  if (stop.done) return { id, fetched, pages: 0, rows: 0, ...why };
   // A page that did not answer this time keeps its tables, even when other pages make up the number of lines. So does a
   // page of the same site this crawl did not come to: past the page budget is not gone.
   const askedKeys = new Set([...asked].map(urlKey)), unread = oldUrls.filter((u) => hosts.has(hostOf(u)) && !askedKeys.has(urlKey(u)));
@@ -508,7 +572,7 @@ async function crawl(id, stop = {}) {
   found.push(...back.found); pages.push(...back.pages);
   const rows = found.reduce((a, t) => a + t.rows.length, 0);
   const oldRows = old.reduce((a, t) => a + t.rows.length, 0);
-  const more = { left, refused, carried: back.pages.length };
+  const more = { left, refused, carried: back.pages.length, ...why };
   if ((rows < oldRows && !(FORCE && only.length)) || (!rows && !oldRows && fs.existsSync(specFile))) return { id, fetched, pages: pages.length, rows, kept: oldRows, ...more };
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (isPageNo(fileNo(f))) fs.rmSync(path.join(dir, f));
   if (pages.length) fs.mkdirSync(dir, { recursive: true });
@@ -516,6 +580,14 @@ async function crawl(id, stop = {}) {
   fs.mkdirSync(path.join(ROOT, "specs"), { recursive: true });
   fs.writeFileSync(specFile, JSON.stringify(found, null, 1) + "\n", "utf8");
   return { id, fetched, pages: pages.length, rows, ...more };
+}
+
+// The result line of one supplier. supplier-crawl.yml reads "<id>: <N> trang đọc" (N = 0 → the run is red), so that
+// start stays as it is. Then why pages failed ("lỗi: 103 × hết giờ kết nối (UND_ERR_CONNECT_TIMEOUT)") and why a site
+// ended early ("DỪNG www.x.com: …"), so a run that read nothing says why.
+export function resultLine(r) {
+  const fails = r.fails && r.fails.size ? `, lỗi: ${tallyText(r.fails)}` : "";
+  return `${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${fails}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${(r.notes || []).map((x) => `, ${x}`).join("")}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -528,7 +600,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (URLS && only.length !== 1) { console.error("--urls cần đúng một nhà cung cấp"); process.exit(2); }
   const limit = (p, ms, what, stop) => { let t; return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => { stop.done = true; no(new Error(what)); }, ms); })]).finally(() => clearTimeout(t)); };
   let next = 0;
-  const work = async () => { while (next < ids.length) { const id = ids[next++], stop = {}; try { const r = await limit(crawl(id, stop), PER_MS, `quá ${PER_MS / 60e3} phút, bỏ qua (giữ bảng cũ)`, stop); console.log(`${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
+  const work = async () => { while (next < ids.length) { const id = ids[next++], stop = {}; try { const r = await limit(crawl(id, stop), PER_MS, `quá ${PER_MS / 60e3} phút, bỏ qua (giữ bảng cũ)`, stop); console.log(resultLine(r)); } catch (e) { console.log(`${id}: lỗi ${e.message}`); } } };
   await Promise.all(Array.from({ length: RENDER ? 4 : 6 }, work));
   // Closing Chromium has hung before: a minute at most, then the process ends anyway (a crawl still running after its
   // time limit would otherwise keep it alive).

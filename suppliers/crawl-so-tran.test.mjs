@@ -20,11 +20,11 @@ test("dải số: trang 101–999 rồi 10001–19999, tờ 1001–1999 rồi 20
   assert.equal(nextPageNo(999), 10001);
   assert.equal(nextSheetNo(1999), 20001);
   // nextPageNo / nextSheetNo đi đúng dãy của pageNo / sheetNo.
-  for (let i = 0, n = 101, m = 1001; i < 11000; i++, n = nextPageNo(n), m = nextSheetNo(m)) {
-    assert.equal(n, pageNo(i)); assert.equal(m, sheetNo(i));
-    if (i < 10897) assert.ok(isPageNo(n), `trang ${n}`);
-    if (i < 10997) assert.ok(isSheetNo(m), `tờ ${m}`);
-  }
+  for (let i = 0, n = 101; i < 899 + 9999; i++, n = i < 899 + 9999 ? nextPageNo(n) : n) { assert.equal(n, pageNo(i)); assert.ok(isPageNo(n), `trang ${n}`); }
+  for (let i = 0, m = 1001; i < 999 + 9999; i++, m = i < 999 + 9999 ? nextSheetNo(m) : m) { assert.equal(m, sheetNo(i)); assert.ok(isSheetNo(m), `tờ ${m}`); }
+  // Hết dải (19999 / 29999): ném lỗi rõ, không ra 20000 (trùng dải tờ) hay 30000 (soát #1478 N6).
+  for (const f of [() => nextPageNo(19999), () => pageNo(899 + 9999)]) assert.throws(f, /hết dải số trang cào/);
+  for (const f of [() => nextSheetNo(29999), () => sheetNo(999 + 9999)]) assert.throws(f, /hết dải số tờ/);
   // Mỗi số thuộc nhiều nhất một trong hai dải; mọi số của công cụ khác (1–100, 1000, 2000–9999, 30000+) không thuộc dải nào.
   for (let n = 0; n <= 40000; n++) {
     assert.ok(!(isPageNo(n) && isSheetNo(n)), `${n} ở cả hai dải`);

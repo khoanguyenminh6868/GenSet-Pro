@@ -22,6 +22,7 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { isPageNo, isSheetNo, nextPageNo, nextSheetNo, fileNo } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const ID = "volvo-penta";
@@ -234,7 +235,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     pages.set(`${n}.md`, `URL: ${url}\nAccessed: ${today}\n\n# ${title}\n\n${[...header, ...rows].join("\n")}\n`);
     out.push({ n, url, title, from: url, header, rows });
     console.log("+", n, title, spec.head.length, "model");
-    n++;
+    n = nextPageNo(n);
   }
   n = 1001;
   for (const [id, p] of [...pubs].sort((a, b) => a[0].localeCompare(b[0]))) {
@@ -255,11 +256,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       `## Theo từng model\n\nCác dòng dưới đây do suppliers/volvo-penta.mjs viết lại từ các dòng của bản tin ở trên (mỗi số là số của dòng gốc; công suất chỉ ghi khi kWm, kWe, kVA trùng bảng Technical data của trang).\n\n${derived}\n`);
     for (const t of tables) out.push({ n, url, title: `Datasheet: ${t.model} — Volvo Penta product bulletin`, from: p.page, header: [], rows: t.rows.map((r) => r.row) });
     console.log("+", n, p.name, "→", tables.map((t) => `${t.model} (${t.rows.length})`).join(", "));
-    n++;
+    n = nextSheetNo(n);
   }
   if (failed.length) { console.error(`${failed.length} bản tin không tải được: không ghi gì, giữ bản cũ.`); process.exit(1); }
-  // This script owns the volvo-penta pages 101–999 and 1001–1999.
-  for (const f of fs.readdirSync(dir)) { const n = parseInt(f, 10); if (/^\d+\.md$/.test(f) && n >= 101 && n < 2000) fs.rmSync(path.join(dir, f)); }
+  // This script owns the volvo-penta pages and datasheets (101–999 / 10001+, 1001–1999 / 20001+: crawl-specs.mjs pageNo, sheetNo).
+  for (const f of fs.readdirSync(dir)) { const n = fileNo(f); if (isPageNo(n) || isSheetNo(n)) fs.rmSync(path.join(dir, f)); }
   for (const [f, body] of pages) fs.writeFileSync(path.join(dir, f), body, "utf8");
   fs.mkdirSync(path.join(ROOT, "datasheets"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "datasheets", `${ID}.json`), JSON.stringify(out, null, 1) + "\n", "utf8");

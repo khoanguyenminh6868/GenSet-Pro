@@ -94,3 +94,28 @@ jobs:
         if: always()
         run: |
           for f in pass1 pass2 verify; do [ -f "$RUNNER_TEMP/$f.txt" ] && { echo "== $f"; cat "$RUNNER_TEMP/$f.txt"; } >> "$GITHUB_STEP_SUMMARY"; done; true
+      # A supplier named in `ids` that read no page in any pass makes the run red, with its result line (the reason:
+      # "lỗi: 103 × hết giờ kết nối (…)", "DỪNG …"). Its old tables stay (crawl-specs.mjs keeps them; committed above).
+      # Run 48946209507 read 0 keypower pages in 18 minutes and was green. One pass with 0 pages is only a warning.
+      - name: Check every supplier named read pages
+        if: always() && env.IDS != ''
+        run: |
+          bad=0
+          for id in $IDS; do
+            total=0; lines=""
+            for f in pass1 pass2; do
+              [ -f "$RUNNER_TEMP/$f.txt" ] || continue
+              line=$(grep -E "^${id}: " "$RUNNER_TEMP/$f.txt" | tail -1)
+              [ -n "$line" ] || line="${id}: không có dòng kết quả ở ${f} (lượt dừng giữa chừng?)"
+              lines="${lines}${f}: ${line}"$'\n'
+              n=$(printf '%s\n' "$line" | sed -nE "s/^${id}: ([0-9]+) trang đọc.*/\1/p")
+              if [ -z "$n" ] || [ "$n" = 0 ]; then echo "::warning title=${id} (${f})::${line}"; else total=$((total + n)); fi
+            done
+            if [ -z "$lines" ]; then continue; fi
+            if [ "$total" = 0 ]; then
+              bad=1
+              echo "::error title=${id}: 0 trang đọc::$(printf '%s' "$lines" | tr '\n' ' ')"
+              { echo "**${id}: 0 trang đọc ở mọi lượt** (dữ liệu cũ giữ nguyên)"; printf '%s' "$lines" | sed 's/^/    /'; } >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+          exit $bad
