@@ -196,10 +196,12 @@ test("tổ máy ghi đủ engine_model / alternator_model của mọi dòng đã
       want.get(key).models.add(C.keyOf(u.model));
     }
     for (const { u, models } of want.values()) {
-      const m = gen.get(u.supplierId)?.[C.gensetKeyOf(u.genset)]; // khoá tổ máy (to-may-dau-cham): giữ dấu chấm giữa hai chữ số
-      assert.ok(m, `${u.supplierId} ${u.genset}`);
+      // khoá tổ máy (to-may-dau-cham): giữ dấu chấm giữa hai chữ số; model nhiều động cơ (to-may-tach-dong-co) là `<khoá>@<động cơ>`
+      const k = C.gensetKeyOf(u.genset), all = gen.get(u.supplierId) || {};
+      const ms = Object.entries(all).filter(([x]) => x === k || x.startsWith(`${k}@`)).map(([, m]) => m);
+      assert.ok(ms.length, `${u.supplierId} ${u.genset}`);
       n++;
-      assert.ok((m.fields[id] || []).some((x) => models.has(C.keyOf(x.value))), `${u.supplierId} ${u.genset} thiếu ${id} ${[...models].join(" / ")}`);
+      assert.ok(ms.some((m) => (m.fields[id] || []).some((x) => models.has(C.keyOf(x.value)))), `${u.supplierId} ${u.genset} thiếu ${id} ${[...models].join(" / ")}`);
     }
   }
   assert.ok(n > 1000, String(n));

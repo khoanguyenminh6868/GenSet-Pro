@@ -123,6 +123,86 @@ test("yêu cầu kỹ thuật: chỉ chữ có trong Chương V / xuất xứ y�
   assert.equal(n.g7, 1); assert.equal(n.eu, 1); assert.equal(n.cn, 1);
 });
 
+test("yêu cầu kỹ thuật: thêm Phân tích của gói ĐANG MỞ, mỗi gói một lần, ghi rõ đang mở / đã đóng / chưa có Phân tích", () => {
+  const D0 = { c1: doc("c1", { config: { text: "Xuất xứ: G7" }, lots: [] }), c2: doc("c2", { lots: [] }) };
+  const t = (k, o = {}) => ({ _key: k, notifyNo: k, bidName: "Mua sắm máy phát điện 200 kVA", investorName: "Bệnh viện A", open: true, ...o });
+  const done = (result) => ({ status: "done", result });
+  const ANA = {
+    o1: done({ summary: "Mua 1 máy phát 200 kVA", highlights: [{ severity: "critical", title: "Động cơ xuất xứ G7", detail: "Động cơ phải thuộc nhóm nước G7", quote: "Xuất xứ động cơ: G7", recommendation: "Chào hàng Trung Quốc thì bị loại" }], restrictiveClauses: ["Đầu phát sản xuất tại Châu Âu"] }),
+    // Gói đang mở mà cũng có bidhist có Chương V (cả hai nguồn): chỉ tính một lần.
+    o2: done({ highlights: [{ title: "G7", detail: "", quote: "Thương hiệu G7" }] }),
+    // Phân tích chưa xong / lỗi: chưa có.
+    o3: { status: "running" }, o4: { status: "error", error: "x" },
+    // Gói đã đóng có Phân tích (Phân tích lúc còn mở, hay bản `specs` của gói cũ): VẪN dùng (điều phối 12/12/2026).
+    c2: { ...done({ restrictiveClauses: ["Xuất xứ G7"] }), analyzedAt: "2026-11-20T00:00:00Z" },
+  };
+  const docs = { ...D0, c1: { ...D0.c1, at: "2026-11-26T08:00:00Z" }, o2: doc("o2", { config: { text: "Động cơ G7" }, lots: [] }) };
+  const tenders = [t("o1"), t("o2"), t("o3"), t("o4"), t("o5"), t("cx", { open: true, cancelled: true })];
+  const g = INV.build(tenders, docs, { analyses: (k) => ANA[k] || null }).find("Bệnh viện A");
+  const D = INV.detail(g);
+  const n = Object.fromEntries(D.reqs.map((r) => [r.id, r]));
+  // Có chữ: c1 (đã đóng, Chương V), c2 (đã đóng, Phân tích), o1 (Phân tích), o2 (cả hai, một lần) → 4 gói.
+  assert.equal(D.withText.n, 4);
+  assert.equal(n.g7.n, 4); assert.equal(n.g7.open, 2); assert.equal(n.g7.closed, 2);
+  assert.equal(n.eu.n, 1);
+  // "Trung Quốc" chỉ có ở recommendation (lời khuyên của Agent): không tính.
+  assert.equal(n.cn.n, 0);
+  assert.deepEqual(D.reqSrc.open.ids.sort(), ["o1", "o2"]);
+  assert.deepEqual(D.reqSrc.openAna.ids.sort(), ["o1", "o2"]);
+  assert.deepEqual(D.reqSrc.closed.ids.sort(), ["c1", "c2"]);
+  assert.deepEqual(D.reqSrc.closedAna.ids, ["c2"]);
+  // o3, o4 (Phân tích chưa xong / lỗi), o5 (không có): chưa có Phân tích. Gói huỷ cx (không chữ) là gói đã đóng thiếu chữ.
+  assert.deepEqual(D.reqSrc.openNoAna.ids.sort(), ["o3", "o4", "o5"]);
+  assert.deepEqual(D.reqSrc.closedNo.ids.sort(), ["cx"]);
+  assert.equal(D.reqSrc.loading.n, 0);
+  // Ngày dữ liệu mới nhất: giờ đọc lịch sử thầu của c1 (26/11) mới hơn giờ Phân tích của c2 (20/11).
+  assert.equal(D.reqSrc.latest, "2026-11-26T08:00:00Z");
+  // Trang chưa tải xong Phân tích (analyses = null): "đang tải", không ghi "chưa có Phân tích".
+  const L = INV.detail(INV.build(tenders, docs, { analyses: null }).find("Bệnh viện A"));
+  assert.equal(L.reqSrc.openNoAna.n, 0);
+  assert.deepEqual(L.reqSrc.loading.ids.sort(), ["o1", "o3", "o4", "o5"]);
+  assert.equal(L.withText.n, 2); // c1, o2 (Chương V)
+  // Tải Phân tích LỖI (analyses = "error"): ghi riêng "không tải được", KHÔNG ghi chưa có, cũng không "đang tải".
+  const F = INV.detail(INV.build(tenders, docs, { analyses: "error" }).find("Bệnh viện A"));
+  assert.equal(F.reqSrc.openNoAna.n, 0);
+  assert.equal(F.reqSrc.loading.n, 0);
+  assert.deepEqual(F.reqSrc.failed.ids.sort(), ["o1", "o3", "o4", "o5"]);
+  assert.equal(F.withText.n, 2);
+  // Tự cập nhật: Phân tích mới về thì lần dựng sau có (không lịch, không lưu).
+  const D2 = INV.detail(INV.build(tenders, docs, { analyses: (k) => ({ ...ANA, o5: done({ summary: "Yêu cầu xuất xứ Việt Nam" }) })[k] || null }).find("Bệnh viện A"));
+  assert.equal(D2.reqSrc.openNoAna.n, 2);
+  assert.equal(Object.fromEntries(D2.reqs.map((r) => [r.id, r.n])).vn, 1);
+});
+
+test("phụ kiện (điều phối 12/12/2026): giảm chấn, sạc ắc quy, phao, nước giải nhiệt, ống khói / tiêu âm, đường ống nhiên liệu là phụ kiện; chống sét, dầu diesel, xăng, lọc riêng là hàng khác", () => {
+  const acc = ["Cao su giảm chấn", "Bộ sạc ắc qui tự động", "Phao báo mức dầu", "Nước giải nhiệt loại ELC (200 lít/phuy)", "Ông thoát khói, gia công +bulon",
+    "Bọc cách nhiệt Pô giảm âm", "Hệ thống ống dẫn khí thải nối dài từ máy ra ngoài phòng máy", "Hệ thống dẫn gió nóng và bạt nối mềm", "Chụp thoát gió từ két nước",
+    "Đường ống nhiên liệu: - Đường ống cấp dầu", "Đường ống dầu cấp, dầu hồi", "Cút chuyển hướng ống thoát khói", "HỆ THỐNG NHIÊN LIỆU TỪ ỐNG XUẤT DẦU", "Dầu bôi trơn", "Tiêu âm"];
+  const other = ["Bộ chống sét", "Cắt lọc sét 3 pha 100/160KA", "Dầu Diesel chạy máy", "Dầu DO 0,05S-II", "Xăng E5- Ron 92", "Nhiên liệu chạy thử", "Lọc nhiên liệu", "Bộ lọc khí", "Lọc dầu 1R-0756"];
+  for (const name of acc) assert.deepEqual(INV.otherGoods([{ name, qty: 1, unitPrice: 1 }]), [], name);
+  for (const name of other) assert.equal(INV.otherGoods([{ name, qty: 1, unitPrice: 1 }]).length, 1, name);
+  // Tổ máy vẫn là tổ máy; "dầu diesel cho máy phát" vẫn là dầu (hàng khác).
+  assert.deepEqual(INV.otherGoods([{ name: "Máy phát điện 100 kVA", qty: 1 }]), []);
+  assert.equal(INV.otherGoods([{ name: "Dầu diesel cho máy phát điện", qty: 1 }]).length, 1);
+  // Cả phần: có dòng dầu diesel thì không vào thống kê giá (lý do ghi ở bảng).
+  const d = doc("F1", { lots: [lot(1000, [bidder("CTY X", "111", 900, true)], { goods: [{ name: "Máy phát điện 100 kVA", qty: 1, unitPrice: 800 }, { name: "Dầu Diesel chạy máy", qty: 200, unitPrice: 0.5 }] })] });
+  const [l] = INV.lotRowsOf("F1", d, "");
+  assert.match(l.priceWhy, /hàng khác máy phát \(Dầu Diesel chạy máy\)/);
+  assert.equal(l.ratio, null);
+  const d2 = doc("F2", { lots: [lot(1000, [bidder("CTY X", "111", 900, true)], { goods: [{ name: "Máy phát điện 100 kVA", qty: 1, unitPrice: 800 }, { name: "Phao báo mức dầu", qty: 1, unitPrice: 5 }] })] });
+  assert.equal(INV.lotRowsOf("F2", d2, "")[0].ratio, 0.9);
+});
+
+test("anaTextOf: chỉ Phân tích xong và là đối tượng; bỏ lời khuyên / câu hỏi của Agent", () => {
+  assert.equal(INV.anaTextOf(null), "");
+  assert.equal(INV.anaTextOf({ status: "done", result: [] }), "");
+  assert.equal(INV.anaTextOf({ status: "done", result: "x" }), "");
+  assert.equal(INV.anaTextOf({ status: "pending", result: { summary: "G7" } }), "");
+  const s = INV.anaTextOf({ status: "done", result: { summary: "A", questionsForClarification: ["Có chấp nhận Trung Quốc?"], technicalSpecs: [{ item: "Công suất", requirement: "200 kVA", quote: null }], generatorSets: [{ qty: 1, quote: "01 máy 200kVA" }] } });
+  assert.match(s, /200 kVA/); assert.match(s, /01 máy/);
+  assert.doesNotMatch(s, /Trung Quốc/);
+});
+
 test("gói bị huỷ, gói chưa có kết quả và phần không có nhà thầu trúng", () => {
   const D0 = { h: doc("h", { status: "DHTBMT", lots: [] }), p: doc("p", { final: false, lots: [lot(1000, [bidder("CTY X", "111", 900)])] }) };
   const g = INV.build([], D0, {}).find("Bệnh viện A");
@@ -206,6 +286,26 @@ test("tỉnh hiện theo phần có tiền tố Tỉnh / Thành phố / TP.; lý
   assert.equal(INV.reasonKind("Không đáp ứng yêu cầu của E-HSMT"), "other");
 });
 
+test("yêu cầu kỹ thuật: reqtext (Chương V Sync đã đọc cho gói MỚI) là nguồn chữ của gói đang mở; không trùng khi bidhist đã có chữ; không phải AI", () => {
+  const t = (k, o = {}) => ({ _key: k, notifyNo: k, bidName: "Mua sắm máy phát điện 200 kVA", investorName: "Bệnh viện A", open: true, ...o });
+  const RQ = { n1: { notifyNo: "n1", text: "Động cơ xuất xứ G7. Đầu phát Châu Âu", src: "Chương V trong thông báo mời thầu", at: "2026-12-05T01:00:00Z" },
+    n2: { notifyNo: "n2", text: "Xuất xứ G7", src: "Chương V trong thông báo mời thầu", at: "2026-12-06T01:00:00Z" } };
+  const docs = { n2: doc("n2", { config: { text: "Xuất xứ G7 (bidhist)", src: "HSMT webform" }, lots: [] }) };
+  const tenders = [t("n1"), t("n2"), t("n3")];
+  const g = INV.build(tenders, docs, { analyses: () => null, reqtexts: RQ }).find("Bệnh viện A");
+  const D = INV.detail(g), n = Object.fromEntries(D.reqs.map((r) => [r.id, r]));
+  assert.equal(D.withText.n, 2); // n1 (reqtext), n2 (bidhist; reqtext của n2 không tính lần hai)
+  assert.equal(n.g7.n, 2); assert.equal(n.eu.n, 1);
+  assert.deepEqual(D.reqSrc.openNoAna.ids, ["n3"]); // n1 có chữ từ reqtext nên không còn là "chưa có Phân tích"
+  assert.equal(D.reqSrc.latest, "2026-12-05T01:00:00Z"); // ngày dữ liệu mới nhất: giờ Sync đọc Chương V của n1
+  const row = g.tenders.find((r) => r.key === "n1");
+  assert.equal(row.cfgSrc, "Chương V trong thông báo mời thầu");
+  assert.equal(g.tenders.find((r) => r.key === "n2").cfgSrc, "HSMT webform"); // bidhist ưu tiên
+  // Không có reqtext: như trước.
+  const g0 = INV.build(tenders, docs, { analyses: () => null }).find("Bệnh viện A");
+  assert.equal(INV.detail(g0).withText.n, 1);
+});
+
 test("thông tin đơn vị (investor/<mã>): mỗi mã một mục, không gộp z…; trang không có / chưa lấy / đang tải; link nguồn chỉ muasamcong", () => {
   const g = { codes: [{ code: "0100000001", mst: true, n: 2, ids: ["a"] }, { code: "z000000001", mst: false, n: 1, ids: ["b"] }, { code: "z000000002", mst: false, n: 1, ids: ["c"] }] };
   const info = {
@@ -221,4 +321,19 @@ test("thông tin đơn vị (investor/<mã>): mỗi mã một mục, không gộ
   assert.deepEqual(INV.infoOf(g, undefined).map((x) => x.state), ["loading", "loading", "loading"]);
   assert.deepEqual(INV.infoOf({ codes: [] }, info), []);
   assert.equal(INV.addressOf({ street: "", ward: "Xã C", province: null }), "Xã C");
+});
+
+test("yêu cầu kỹ thuật: reqtext tải LỖI → gói đang mở không có chữ khác ghi 'không tải được chữ yêu cầu', không ghi chưa có Phân tích / đang tải", () => {
+  const t = (k) => ({ _key: k, notifyNo: k, bidName: "Mua sắm máy phát điện 200 kVA", investorName: "Bệnh viện A", open: true });
+  const docs = { n2: doc("n2", { config: { text: "Xuất xứ G7" }, lots: [] }) };
+  const g = INV.build([t("n1"), t("n2"), t("n3")], docs, { analyses: () => null, reqtexts: "error" }).find("Bệnh viện A");
+  const D = INV.detail(g);
+  assert.deepEqual(D.reqSrc.reqFailed.ids.sort(), ["n1", "n3"]); // n2 có chữ từ bidhist
+  assert.equal(D.reqSrc.openNoAna.n, 0);
+  assert.equal(D.reqSrc.loading.n, 0);
+  assert.equal(D.withText.n, 1);
+  // Không lỗi (reqtext tải được, rỗng): như trước, ghi chưa có Phân tích.
+  const g2 = INV.build([t("n1"), t("n2"), t("n3")], docs, { analyses: () => null, reqtexts: {} }).find("Bệnh viện A");
+  assert.equal(INV.detail(g2).reqSrc.reqFailed.n, 0);
+  assert.equal(INV.detail(g2).reqSrc.openNoAna.n, 2);
 });

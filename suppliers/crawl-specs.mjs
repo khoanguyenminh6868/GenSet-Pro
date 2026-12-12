@@ -138,10 +138,47 @@ export async function get(url) {
 // Same-site links whose address or visible text names a product (CMS addresses like ?pageId=... say nothing).
 // The address may be unquoted (<a href=/products/>). lang: a language part of the address the site itself sent us to
 // (a site that answers every visit from Vietnam with /vi/), followed like an English one.
-export const linksOf = (html, base, host, lang = null) => [...new Set([...html.matchAll(/<a\b[^>]*?href\s*=\s*(?:"([^"#]+)[^"]*"|'([^'#]+)[^']*'|([^\s>"'#]+)[^\s>]*)[^>]*>([\s\S]{0,400}?)<\/a>/gi)].map((m) => {
-  m = [m[0], m[1] || m[2] || m[3], m[4]];
-  try { const u = new URL(m[1].replace(/&amp;/g, "&"), base).href; const label = m[2].replace(/<[^>]+>/g, " "); return LINK.test(u) || (LINK.test(label) && !SKIP.test(label)) ? (STRONG.test(label) && !STRONG.test(u) ? u + "#0kva" : u) : null; } catch { return null; }
-}).filter((u) => u && sameSite(u, host, lang)))];
+// Relative links resolve against the page's <base href> when it has one, as a browser does (trinh-cao-vong-link,
+// 12/12/2026): every page of powerpackgenerator.com has <base href="https://www.powerpackgenerator.com/"> and links
+// "products/diesel-generators.html" / "../baudouin-diesel-generator-pg50-b.html". Read against the page address they
+// became /products/products/…, which the site answers with its "Tüm Ürünler" page (0 tables): 4,030 of 4,032 pages of
+// run 48964093190, and the machine pages were never read again.
+// Only a real <base> (soát #1532 M1): the first one with an href in <head> (all of the page when it has no <head>), not
+// one inside a comment or a <script> ("<!-- <base href="http://dev.local/"> -->" took every link off the site), and not
+// one naming another host than the page's ("<base href="http://staging.other.com/">"): the page address then.
+export const baseOf = (html, url) => {
+  const s = String(html || "").replace(/<!--[\s\S]*?(-->|$)/g, " ").replace(/<(script|style|noscript|template)\b[\s\S]*?(<\/\1\s*>|$)/gi, " ");
+  const head = (s.match(/<head\b[\s\S]*?(<\/head\s*>|<body\b)/i) || [s])[0];
+  const m = head.match(/<base\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>"']+))/i);
+  if (!m) return url;
+  try {
+    const b = new URL((m[1] ?? m[2] ?? m[3]).replace(/&amp;/g, "&").trim(), url);
+    return /^https?:$/.test(b.protocol) && hostOf(b.href) === hostOf(url) ? b.href : url;
+  } catch { return url; }
+};
+// How many times a run of path parts follows itself ("/products/products/x" → 1, "/a/b/a/b/x" → 1, "/p/p/p/x" → 2).
+export const repeats = (pathname) => {
+  const s = String(pathname || "").split("/").filter(Boolean);
+  let n = 0;
+  for (let k = 1; 2 * k <= s.length; k++) for (let i = 0; i + 2 * k <= s.length; i++) if (s.slice(i, i + k).join("/") === s.slice(i + k, i + 2 * k).join("/")) n++;
+  return n;
+};
+// A relative link that makes the address repeat a part more than the page it is on and the link itself do: the mark of
+// a link read against the wrong folder, each page one folder deeper (/products/products/products/…). An address the
+// site writes out in full ("/products/products/x", "https://…") is read as written, and so is a relative link from a
+// page whose own address has the repeat already ("y.html" on /products/products/x.html): a real page with two parts of
+// the same name is not lost.
+export const loopLink = (href, url, base) => {
+  if (/^([a-z][a-z0-9+.-]*:|\/)/i.test(href)) return false;
+  try {
+    const n = repeats(new URL(url).pathname);
+    return n > 0 && n > Math.max(repeats(new URL(".", base).pathname), repeats(new URL(href, "http://h.invalid/").pathname));
+  } catch { return false; }
+};
+export const linksOf = (html, page, host, lang = null) => { const base = baseOf(html, page); return [...new Set([...html.matchAll(/<a\b[^>]*?href\s*=\s*(?:"([^"#]+)[^"]*"|'([^'#]+)[^']*'|([^\s>"'#]+)[^\s>]*)[^>]*>([\s\S]{0,400}?)<\/a>/gi)].map((m) => {
+  m = [m[0], (m[1] || m[2] || m[3]).replace(/&amp;/g, "&").trim(), m[4]];
+  try { const u = new URL(m[1], base).href; if (loopLink(m[1], u, base)) return null; const label = m[2].replace(/<[^>]+>/g, " "); return LINK.test(u) || (LINK.test(label) && !SKIP.test(label)) ? (STRONG.test(label) && !STRONG.test(u) ? u + "#0kva" : u) : null; } catch { return null; }
+}).filter((u) => u && sameSite(u, host, lang)))]; };
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, ""); } catch { return ""; } };
 const sameSite = (u, host, lang) => /^https?:/.test(u) && hostOf(u) === host && !SKIP.test(lang ? u.replace(`/${lang}/`, "/") : u);
 
@@ -167,6 +204,11 @@ export const LIST_URL = /(_sp(_\d+)?|_(c|br)\d+(_\d+)?|\bproducts?[_-]\d{1,3}|\/
 export const isListUrl = (u) => { try { const x = new URL(String(u).replace(/#0kva$/, "")); return LIST_URL.test(x.pathname.replace(/\.html?$/i, "") + x.search); } catch { return false; } };
 const MAKE_IN_URL = /(cummins|perkins|weichai|yuchai|sdec|shangchai|deutz|volvo|mtu|mitsubishi|doosan|hyundai|baudouin|kubota|yanmar|isuzu|ricardo|fawde|lovol|scania|kohler|iveco|fpt)/i;
 const bareUrl = (u) => String(u || "").replace(/#0kva$/, "").replace(/\/$/, "");
+// The address asked for is the one the page wrote, "/" at the end kept (trinh-cao-dia-chi, 12/12/2026): it used to be
+// asked without it, and starlightgenset.com answers "/300z1000", "/1000z4000", "/cummins" with 404 where "/300z1000/"
+// is the page (88 × 404 in run 49005018849; 136 models of xingguang-jiangsu were never reached). urlKey still treats
+// both spellings as one page. Only the "#0kva" mark of linksOf is taken off.
+export const askUrl = (u) => String(u || "").replace(/#0kva$/, "");
 // One page however a site writes its address: http / https, with or without "www." / "m.", with or without the last "/"
 // (crawl-so-tran.test.mjs: a site linking both "www.x.com/p" and "x.com/p" had every page read twice). Only to tell
 // addresses apart; the address fetched and saved is the one first seen.
@@ -176,7 +218,7 @@ export function crawlQueue() {
   let seq = 0, menuTurn = true;
   // from: the page the link was found on; null = the sitemap. start: that page is one of the start pages.
   const add = (link, from = null, start = false) => {
-    const u = bareUrl(link), k = urlKey(u), was = items.get(k);
+    const u = askUrl(link), k = urlKey(u), was = items.get(k);
     if (done.has(k) || (was && (was.from !== null || from === null))) return;
     const strong = STRONG.test(link), make = (new URL(u).pathname.match(MAKE_IN_URL) || [])[1];
     const group = start && !strong ? "menu" : make ? make.toLowerCase() : from ?? "sitemap";
@@ -237,7 +279,7 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
   const host = hostOf(site), q = crawlQueue(), asked = new Set(), seen = new Set(), failed = [], paths = new Map(), fails = new Map();
   const had = (u) => seen.has(urlKey(u));
   let cut = 0, ended = "", refused = null, row = 0, sitemapCut = "";
-  const silent = [];
+  const silent = [], moved = [], oldKeys = new Set(extra.map(urlKey));
   const limit = follow ? Math.min(max, PAGE_GUARD) : Infinity, time = () => !stop.done && Date.now() < deadline && !ended && !refused;
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   let lang = null, fetched = 0, answered = 0;
@@ -268,19 +310,40 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
       else if (row >= inARow) ended = `${row} trang liền không trả lời / từ chối (lần cuối ${f.label})`;
       return;
     }
+    // Sent to another host (trinh-cao-vong-link, 12/12/2026: every page of pcjx8.com went to wanwang.aliyun.com's
+    // "hosting stopped" page, which was read as the supplier's): a failure, so the page keeps its old tables and
+    // nothing of that host is read or followed. "www." / "m." and http / https of one name are one host.
+    const to = askUrl(page.url || u);
+    if (hostOf(to) !== hostOf(u)) {
+      const label = `chuyển sang host khác (${hostOf(to) || to})`;
+      // Both addresses: a page saved before under the address it was sent to (xingguang-jiangsu n120–123 are
+      // starlightgenset.com pages reached from jsxggx.com) keeps its tables too.
+      fails.set(label, (fails.get(label) || 0) + 1); failed.push(u, to); row++;
+      if (start) silent.push(label);
+      if (follow && answered && row >= inARow) ended = `${row} trang liền không trả lời / từ chối / chuyển đi (lần cuối ${label})`;
+      return;
+    }
     fetched++; answered++; row = 0;
     if (process.env.DEBUG) console.log("  +", u);
-    asked.add(bareUrl(page.url)); seen.add(urlKey(page.url)); q.skip(page.url);
+    // Sent to another page of the site: the text is that page's, saved under its own address (page.url), never under
+    // the one asked for. A page with tables last time (`extra`) that now sends elsewhere is said in the result line
+    // ("trang đã gỡ, chuyển về <url>": ettes /40kW-gas-generator.html → the Cummins series page, elitech
+    // 125kva-isuzu → /100kva-diesel-generator/). A page read already is not read again (13 ettes pages to one).
+    if (urlKey(to) !== urlKey(u)) {
+      if (oldKeys.has(urlKey(u))) moved.push({ from: u, to });
+      if (had(to)) return;
+    }
+    asked.add(askUrl(page.url)); seen.add(urlKey(page.url)); q.skip(page.url);
     // The home page answered in another language (/vi/ for a visit from Vietnam): that language is followed too.
-    if (u === bareUrl(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
+    if (urlKey(u) === urlKey(site)) lang = (new URL(page.url).pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1] || null;
     onPage(page);
     if (follow) for (const l of linksOf(page.html, page.url, host, lang)) q.add(l, u, start);
   };
   let tried = 0;
-  for (const s of starts.map(bareUrl)) if (fetched < limit && time() && !had(s)) { tried++; await open(s, true); }
-  if (refused) return { read: asked, failed, fetched, fails, refused };
+  for (const s of starts.map(askUrl)) if (fetched < limit && time() && !had(s)) { tried++; await open(s, true); }
+  if (refused) return { read: asked, failed, fetched, fails, refused, moved };
   if (follow && !ended && tried && !answered && silent.length === tried)
-    ended = `${tried > 1 ? `cả ${tried} trang bắt đầu` : "trang đầu"} không trả lời (${[...new Set(silent)].join(", ")}${retry.length ? `, thử ${retry.length + 1} lần mỗi trang` : ""})`;
+    ended = `${tried > 1 ? `cả ${tried} trang bắt đầu` : "trang đầu"} ${silent.every((x) => x.startsWith("chuyển sang host khác")) ? "chuyển sang host khác" : "không trả lời"} (${[...new Set(silent)].join(", ")}${retry.length && silent.some((x) => !x.startsWith("chuyển sang host khác")) ? `, thử ${retry.length + 1} lần mỗi trang` : ""})`;
   if (follow && fetched < limit && time()) { const sm = await readSitemap(site, host); sitemapCut = sm.cut || ""; for (const l of sm) q.add(l); }
   // A site where most addresses fail ends too: four addresses for each page of the limit.
   while (fetched < limit && asked.size < limit * 4 && time()) {
@@ -292,10 +355,10 @@ export async function readSite({ site, starts, max = Infinity, extra = [], onPag
     await open(u, false);
   }
   // Pages with tables from the last crawl that nothing links to any more: asked once, so a page that is gone (404) goes.
-  for (const u of extra.map(bareUrl)) if (hostOf(u) === host && !had(u) && !q.left() && fetched < limit && time()) await open(u, false);
+  for (const u of extra.map(askUrl)) if (hostOf(u) === host && !had(u) && !q.left() && fetched < limit && time()) await open(u, false);
   const left = follow ? q.left() + cut : starts.filter((u) => !had(u)).length;
   const why = !left ? "" : ended ? "site dừng sớm" : cut && !q.left() ? `một địa chỉ có hơn ${QUERY_GUARD} bộ lọc / phân trang` : !time() ? "hết giờ" : fetched >= limit || asked.size >= limit * 4 ? `chạm chốt ${limit} trang` : "";
-  return { read: asked, failed, fetched, fails, ended, sitemapCut, left, why };
+  return { read: asked, failed, fetched, fails, ended, sitemapCut, left, why, moved };
 }
 // The title a table is saved under. Some sites fill <title> with the page heading twice for search engines
 // ("X Manufacturer,X supplier", keypower.com): there the heading alone is the title.
@@ -567,7 +630,7 @@ async function crawl(id, stop = {}) {
   // lines as the last one (a site that is down or blocks the crawler never wipes what was found before).
   // A company with a second website (otherWebsites: hichaipower.com of kaihua-genset) has each site crawled in turn,
   // each with its own page budget.
-  const found = [], pages = [], fresh = [], failed = [], asked = new Set(), hosts = new Set(), left = [], fails = new Map(), ended = [], notes = []; let fetched = 0, n = 101, refused = null;
+  const found = [], pages = [], fresh = [], failed = [], asked = new Set(), hosts = new Set(), left = [], fails = new Map(), ended = [], notes = [], moved = []; let fetched = 0, n = 101, refused = null;
   const specFile = path.join(ROOT, "specs", `${id}.json`), dir = path.join(ROOT, "sources", id);
   const old = fs.existsSync(specFile) ? JSON.parse(fs.readFileSync(specFile, "utf8")) : [], oldUrls = [...new Set(old.map((t) => t.url))];
   const deadline = Date.now() + SOFT_MS;
@@ -585,11 +648,12 @@ async function crawl(id, stop = {}) {
     fetched += r.fetched; failed.push(...r.failed); for (const u of r.read) asked.add(u);
     refused ||= r.refused;
     for (const [k, v] of r.fails || []) fails.set(k, (fails.get(k) || 0) + v);
+    moved.push(...(r.moved || []));
     if (r.ended) ended.push(`${host}: ${r.ended}`);
     if (r.sitemapCut) notes.push(`${host}: ${r.sitemapCut}`);
     if (r.left) left.push({ site, n: r.left, why: r.why });
   }
-  const why = { fails, ended, notes };
+  const why = { fails, ended, notes, moved };
   // Past its time limit: this supplier was reported as keeping its old tables, so nothing is written.
   if (stop.done) return { id, fetched, pages: 0, rows: 0, ...why };
   // A page whose every table line (under the same header) is on a page kept already is not saved: machine pages are kept
@@ -642,9 +706,16 @@ export function dropRepeats(pages) {
 // The result line of one supplier. supplier-crawl.yml reads "<id>: <N> trang đọc" (N = 0 → the run is red), so that
 // start stays as it is. Then why pages failed ("lỗi: 103 × hết giờ kết nối (UND_ERR_CONNECT_TIMEOUT)") and why a site
 // ended early ("DỪNG www.x.com: …"), so a run that read nothing says why.
+// Pages with tables last time that now send to another page of the site, by where they go:
+// ", 13 trang đã gỡ, chuyển về https://x/series.html (https://x/40kW.html, …)". At most 5 addresses each, then "+ N".
+export const movedText = (moved) => {
+  const by = new Map();
+  for (const m of moved || []) by.set(m.to, [...(by.get(m.to) || []), m.from]);
+  return [...by].map(([to, from]) => `, ${from.length} trang đã gỡ, chuyển về ${to} (${from.slice(0, 5).join(", ")}${from.length > 5 ? ` + ${from.length - 5} trang` : ""})`).join("");
+};
 export function resultLine(r) {
   const fails = r.fails && r.fails.size ? `, lỗi: ${tallyText(r.fails)}` : "";
-  return `${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${r.repeats ? `, bỏ ${r.repeats} trang mà mọi dòng đã có ở trang khác` : ""}${fails}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${(r.notes || []).map((x) => `, ${x}`).join("")}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`;
+  return `${r.id}: ${r.fetched ?? 0} trang đọc, ${r.pages} trang có bảng, ${r.rows} dòng${r.kept != null ? ` (ít hơn lần trước, giữ ${r.kept} dòng cũ)` : ""}${r.carried ? `, giữ ${r.carried} trang cũ chưa đọc lại` : ""}${r.repeats ? `, bỏ ${r.repeats} trang mà mọi dòng đã có ở trang khác` : ""}${fails}${(r.ended || []).map((x) => `, DỪNG ${x}`).join("")}${(r.left || []).map((x) => `, CÒN ${x.n} link chưa đọc ở ${x.site} (${x.why || "dừng giữa chừng"})`).join("")}${(r.notes || []).map((x) => `, ${x}`).join("")}${movedText(r.moved)}${r.refused ? `, DỪNG vì trang từ chối: ${r.refused}` : ""}`;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

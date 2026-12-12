@@ -217,7 +217,8 @@ export function dupCodes(docs) {
   const groups = new Map(), scoped = new Map();
   const add = (map, g, entry) => { if (!map.has(g)) map.set(g, new Map()); map.get(g).set(entry.key, entry); };
   for (const d of docs) {
-    if (d.part === "genset") { for (const [key, m] of Object.entries(d.models)) add(groups, `genset|${d.supplierId}|${looseCode(m.model)}`, { key, model: m.model, suppliers: [d.supplierId] }); continue; }
+    // Cấu hình theo động cơ của MỘT model (`<khoá>@<động cơ>`, to-may-tach-dong-co) là một khoá model, không phải trùng mã.
+    if (d.part === "genset") { for (const [key, m] of Object.entries(d.models)) add(groups, `genset|${d.supplierId}|${looseCode(m.model)}`, { key: key.replace(/@.*$/, ""), model: m.model, suppliers: [d.supplierId] }); continue; }
     add(String(d.key).includes("|") ? scoped : groups, `${d.part}|${looseCode(d.model)}`, { key: d.key, model: d.model, suppliers: d.suppliers });
   }
   const list = [];
