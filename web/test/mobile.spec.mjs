@@ -244,7 +244,10 @@ test("đầu trang superadmin: dòng Cập nhật và bốn nút cùng một dò
     const b = document.createElement("button");
     b.className = "ibtn"; b.id = "logBtn";
     document.getElementById("syncNewBtn").after(b);
-    document.getElementById("stext").textContent = "Cập nhật 20:58 12/28/26";
+    // Ca chạy không có font web, font thay thế mỗi máy một bề rộng (CI Linux rộng hơn): giữ chữ ở 150 px, IBM Plex Sans thật đo 144 px.
+    const t = document.getElementById("stext");
+    t.textContent = "Cập nhật 20:58 12/28/26";
+    t.style.cssText = "flex:none;width:150px;white-space:nowrap;overflow:hidden";
   });
   for (const width of [360, 375, 390]) {
     await page.setViewportSize({ width, height: 844 });
