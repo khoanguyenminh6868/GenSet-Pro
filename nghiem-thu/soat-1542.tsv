@@ -1,0 +1,293 @@
+phần	c1	c2	c3	c4	c5	c6
+ban-ghi-theo-NCC	agestar	mất	9
+ban-ghi-theo-NCC	agestar	thêm	9
+ban-ghi-theo-NCC	aj-power	mất	1
+ban-ghi-theo-NCC	aj-power	thêm	1
+ban-ghi-theo-NCC	jet-power	mất	14
+ban-ghi-theo-NCC	jet-power	thêm	14
+ban-ghi-theo-NCC	kachai-hangzhou	mất	6
+ban-ghi-theo-NCC	kachai-hangzhou	thêm	6
+ban-ghi-theo-NCC	long-gen	mất	22
+ban-ghi-theo-NCC	long-gen	đổi	2
+ban-ghi-theo-NCC	long-gen	thêm	20
+ban-ghi-theo-NCC	longkai-power	đổi	300
+ban-ghi-theo-NCC	rcg-power	mất	2
+ban-ghi-theo-NCC	rcg-power	thêm	2
+ban-ghi-theo-NCC	rise-power	mất	1
+ban-ghi-theo-NCC	rise-power	thêm	2
+ban-ghi-theo-NCC	sanq-power	mất	6
+ban-ghi-theo-NCC	sanq-power	thêm	12
+ban-ghi-theo-NCC	sr-genset	mất	16
+ban-ghi-theo-NCC	sr-genset	thêm	16
+ban-ghi-theo-NCC	uleengen	mất	2
+ban-ghi-theo-NCC	uleengen	thêm	2
+role-fix-dong	agestar|101|0|6	| GF42(S) | 42 | 34 | 38 | 31 | 4DX2 l -53D-HMS20W | 11.2 | Electronic | ASG184H | 2200*1000*1200 | 810	truoc: engine:ASG184H	sau: alternator:ASG184H	doc-lap: đúng vai
+role-fix-dong	agestar|102|1|6	| GF42 | 42 | 34 | 38 | 31 | 4DX2 l -53D-HMS20W | 11.2 | Electronic | ASG184H | 2100*900*1100 | 810	truoc: engine:ASG184H	sau: alternator:ASG184H	doc-lap: đúng vai
+role-fix-dong	agestar|103|2|5	| GW138(S) | 138 | 110 | 125 | 100 | WP6D l 32E200 | 27.2 | Electrical | ASG274D | 3200*1130*1740 | 2020	truoc: engine:ASG274D	sau: alternator:ASG274D	doc-lap: đúng vai
+role-fix-dong	agestar|107|10|5	| GW138 | 138 | 110 | 125 | 100 | WP6D l 32E200 | 27.2 | Electrical | ASG274D | 3000*1110*1640 | 1890	truoc: engine:ASG274D	sau: alternator:ASG274D	doc-lap: đúng vai
+role-fix-dong	agestar|110|14|25	| GR138 | 138 | 110 | 125 | 100 | R6 l 05AZLDS1 | 6.75 | Electrical | ASG274E | 2240*960*1320 | 1300	truoc: engine:ASG274E	sau: alternator:ASG274E	doc-lap: đúng vai
+role-fix-dong	agestar|110|15|25	| GR138 | 138 | 110 | 125 | 100 | R6 l 05AZLDS1 | 6.75 | Electrical | ASG274E | 3120*1130*1750 | 1300	truoc: engine:ASG274E	sau: alternator:ASG274E	doc-lap: đúng vai
+role-fix-dong	agestar|118|28|28	| GC-450 | 450 | 360 | 413 | 330 | NT AA855-G7 A | 121 | Electrical | 13 | ASG544C | 4700*1630*2400 | 4500	truoc: engine:ASG544C	sau: alternator:ASG544C	doc-lap: đúng vai
+role-fix-dong	agestar|121|32|25	| GR138(S) | 138 | 110 | 125 | 100 | R6 l 05AZLDS1 | 6.75 | Electrical | ASG274E | 3120*1130*1750 | 1752	truoc: engine:ASG274E	sau: alternator:ASG274E	doc-lap: đúng vai
+role-fix-dong	agestar|121|33|25	| GR138(S) | 138 | 110 | 125 | 100 | R6 l 05AZLDS1 | 6.75 | Electrical | ASG274E | 3120*1130*1750 | 1752	truoc: engine:ASG274E	sau: alternator:ASG274E	doc-lap: đúng vai
+role-fix-dong	aj-power|102|1|15	| AJ88 | 50hz | Three Phase | 1500 | 80.0 | 88.0 | | SP344CC | MA2114F | AJ88 Hyundai 50Hz	truoc: engine:MA2114F	sau: alternator:MA2114F	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|1	| DS-175 | 175 | 140 | 160 | 128 | P086TI-I/149KW | L6 | Electric | 8.071 | 111×139 | JET274F/128KW | 2800*950*1600 | 1700 | 3600*1200*1800 | 2190	truoc: engine:JET274F ; alternator:P086TI-I/149KW	sau: engine:P086TI-I ; alternator:JET274F/128KW	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|2	| DS-220 | 220 | 176 | 200 | 160 | P086TI/177KW | L6 | Electric | 8.071 | 111×139 | JET274H/160KW | 2800*950*1600 | 1750 | 3600*1200*1800 | 2240	truoc: engine:JET274H ; alternator:P086TI/177KW	sau: engine:P086TI ; alternator:JET274H/160KW	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|4	| DS-275 | 275 | 220 | 250 | 200 | P126TI/241KW | L6 | Electric | 11.051 | 123×155 | JET274K/200KW | 2970*1100*1600 | 2000 | 3650*1300*2000 | 2700	truoc: engine:JET274K ; alternator:P126TI/241KW	sau: engine:P126TI ; alternator:JET274K/200KW	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|5	| DS-300 | 300 | 240 | 275 | 220 | P126TI/241KW | L6 | Electric | 11.051 | 123×155 | JET444D/240KW | 2970*1100*1600 | 2100 | 3650*1300*2000 | 2800	truoc: engine:JET444D ; alternator:P126TI/241KW	sau: engine:P126TI ; alternator:JET444D/240KW	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|6	| DS-330 | 330 | 264 | 300 | 240 | P126TI-II/265KW | L6 | Electric | 11.051 | 126×155 | JET444D/240KW | 2970*1100*1600 | 2157 | 3650*1300*2000 | 2857	truoc: engine:JET444D ; alternator:P126TI-II/265KW	sau: engine:P126TI-II ; alternator:JET444D/240KW	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|7	| DS-413 | 413 | 330 | 375 | 300 | P158LE-I/327KW | V8 | Electric | 14.6 | 128×142 | JET444FS/304KW | 3100*1400*1920 | 2664 | 3900*1800*2200 | 3400	truoc: engine:JET444FS ; alternator:P158LE-I/327KW	sau: engine:P158LE-I ; alternator:JET444FS/304KW	doc-lap: đúng vai
+role-fix-dong	jet-power|126|23|8	| DS-454 | 454 | 363 | 413 | 330 | P158LE/363KW | V8 | Electric | 14.6 | 128×142 | JET444F/320KW | 3100*1400*1920 | 2800 | 3900*1800*2200 | 3550	truoc: engine:JET444F ; alternator:P158LE/363KW	sau: engine:P158LE ; alternator:JET444F/320KW	doc-lap: đúng vai
+role-fix-dong	kachai-hangzhou|2004|18|1	| SDK160D | 200 | 225 | 160 | 180 | P086TI | | K274I | UCI274H | 2950×1050×1560 | 1680 | 3500x1250x1850 | 2600	truoc: engine:K274I ; alternator:P086TI	sau: engine:P086TI ; alternator:UCI274H	doc-lap: đúng vai
+role-fix-dong	kachai-hangzhou|2004|18|3	| SDK220D | 275 | 313 | 220 | 250 | P126TI | | K314B | S4L1D-D41 | 3090×1015×1600 | 1950 | 4200x1350x2150 | 3280	truoc: engine:K314B ; alternator:P126TI	sau: engine:P126TI ; alternator:S4L1D-D41	doc-lap: đúng vai
+role-fix-dong	kachai-hangzhou|2004|18|4	| SDK240D | 300 | 330 | 240 | 264 | P126TI- | | K314C | S4L1D-D41 | 3100×1015×1650 | 2000 | 4200x1350x2150 | 3300	truoc: engine:K314C ; alternator:P126TI-	sau: engine:P126TI- ; alternator:S4L1D-D41	doc-lap: đúng vai
+role-fix-dong	long-gen|108|12|1	| LGDO-88 | 64 | 80 | 70 | 88 | SP344CC | WHI224G | TAL-A44-C | 1850*800*1350 | 800 | 2280*950*1510 | 1150 | download	truoc: engine:WHI224G ; alternator:TAL-A44-C	sau: alternator:TAL-A44-C	doc-lap: đúng vai
+role-fix-dong	long-gen|108|12|2	| LGDO-193 | 134 | 168 | 148 | 185 | P086TI-1 | WHI274G | TAL-A44-K | 2800X1050X1600 | 1700 | 3300X1250X1950 | 2300 | download	truoc: engine:WHI274G ; alternator:P086TI-1	sau: engine:P086TI-1 ; alternator:TAL-A44-K	doc-lap: đúng vai
+role-fix-dong	long-gen|108|12|3	| LGDO-220 | 160 | 200 | 176 | 220 | P086TI | WHI274H | TAL-A44-M | 3100X1050X1650 | 2100 | 3450X1180X2100 | 2800 | download	truoc: engine:WHI274H ; alternator:P086TI	sau: engine:P086TI ; alternator:TAL-A44-M	doc-lap: đúng vai
+role-fix-dong	long-gen|108|12|5	| LGDO-300 | 220 | 275 | 240 | 300 | P126TI | WHI4D | TAL-A46-E | 3150X1350X1900 | 2600 | 3950X1500X2250 | 3500 | download	truoc: engine:WHI4D ; alternator:P126TI	sau: engine:P126TI ; alternator:TAL-A46-E	doc-lap: đúng vai
+role-fix-dong	long-gen|108|12|6	| LGDO-330 | 240 | 300 | 264 | 330 | P126TI-II | WHI4D | TAL-A46-F | 3150X1350X1900 | 2600 | 3950X1500X2250 | 3500 | download	truoc: engine:WHI4D ; alternator:P126TI-II	sau: engine:P126TI-II ; alternator:TAL-A46-F	doc-lap: đúng vai
+role-fix-dong	long-gen|108|12|8	| LGDO-440 | 320 | 400 | 352 | 440 | P158LE | WHI4G | TAL-A473-A | 3450X1350X2000 | 3200 | 3950X1500X2250 | 4000 | download	truoc: engine:WHI4G ; alternator:P158LE	sau: engine:P158LE ; alternator:TAL-A473-A	doc-lap: đúng vai
+role-fix-dong	long-gen|108|13|1	| LGDO-100 | 73 | 91.25 | 80 | 100 | SP344CC | WHI224G | TAL-A44-D | 1850*800*1350 | 800 | 2280*950*1510 | 1150 | download	truoc: engine:WHI224G ; alternator:TAL-A44-D	sau: alternator:TAL-A44-D	doc-lap: đúng vai
+role-fix-dong	long-gen|108|13|2	| LGDO-212 | 154 | 193 | 169 | 212 | P086TI-1 | WHI274F | TAL-A44-L | 2800X1050X1600 | 1700 | 3300X1250X1950 | 2300 | download	truoc: engine:WHI274F ; alternator:P086TI-1	sau: engine:P086TI-1 ; alternator:TAL-A44-L	doc-lap: đúng vai
+role-fix-dong	long-gen|108|13|3	| LGDO-252 | 183 | 229 | 201 | 252 | P086TI | WHI274G | TAL-A46-C | 3100X1050X1650 | 2100 | 3450X1180X2100 | 2800 | download	truoc: engine:WHI274G ; alternator:P086TI	sau: engine:P086TI ; alternator:TAL-A46-C	doc-lap: đúng vai
+role-fix-dong	long-gen|108|13|5	| LGDO-340 | 248 | 310 | 273 | 341 | P126TI | WHI274K | TAL-A46-F | 3150X1350X1900 | 2600 | 3950X1500X2250 | 3500 | download	truoc: engine:WHI274K ; alternator:P126TI	sau: engine:P126TI ; alternator:TAL-A46-F	doc-lap: đúng vai
+role-fix-dong	long-gen|108|13|6	| LGDO-378 | 275 | 344 | 303 | 378 | P126TI-II | WHI4D | TAL-A46-G | 3150X1350X1900 | 2600 | 3950X1500X2250 | 3500 | download	truoc: engine:WHI4D ; alternator:P126TI-II	sau: engine:P126TI-II ; alternator:TAL-A46-G	doc-lap: đúng vai
+role-fix-dong	long-gen|108|13|8	| LGDO-488 | 355 | 444 | 391 | 488 | P158LE | WHI4F | TAL-A473-A | 3450X1350X2000 | 3200 | 3950X1500X2250 | 4000 | download	truoc: engine:WHI4F ; alternator:P158LE	sau: engine:P158LE ; alternator:TAL-A473-A	doc-lap: đúng vai
+role-fix-dong	rcg-power|108|19|21	| R-SC500D5-S | 500 kVA / 400 kW | 550 kVA / 440 kW | SDEC & 6ETAA12.8-G310 | WR544C | PDF	truoc: engine:WR544C	sau: alternator:WR544C	doc-lap: đúng vai
+role-fix-dong	rcg-power|112|26|19	| R-WB150D5-S（Stage 3） | 150kVA / 120kW | 165kVA / 132kW | Baudouin & 4M12G4D3/5 | WR274EL | PDF	truoc: engine:WR274EL	sau: alternator:WR274EL	doc-lap: đúng vai
+role-fix-dong	rise-power|120|25|2	| RDL140 | 140/175 | 157/192 | P086TⅠ-1 | LSA46.2M3 | 2600×950×1520 | 3500×1120×1700 | 1600 | 3500	truoc: alternator:P086TⅠ-1	sau: engine:P086TⅠ-1 ; alternator:LSA46.2M3	doc-lap: đúng vai
+role-fix-dong	sanq-power|105|5|3	| SQD275 | 220/275 | 200/250 | P126T I | UCDI274K | 52 | 2000 | 3400 | 2650x960x1632 | 4300x1483x2145	truoc: alternator:P126T I	sau: engine:P126T I ; alternator:UCDI274K	doc-lap: đúng vai
+role-fix-dong	sanq-power|105|5|4	| SQD300 | 240/300 | 216/270 | P126T I | HCI444D | 58.1 | 2800 | 3200 | 3216x1015x1600 | 4810x1350x2260	truoc: alternator:P126T I	sau: engine:P126T I ; alternator:HCI444D	doc-lap: đúng vai
+role-fix-dong	sanq-power|105|5|5	| SQD330 | 264/330 | 240/300 | P126T I-II | HCI444D | 61 | 2550 | 4450 | 2950x1060x1650 | 4300x1483x2145	truoc: alternator:P126T I-II	sau: engine:P126T I-II ; alternator:HCI444D	doc-lap: đúng vai
+role-fix-dong	sanq-power|110|15|3	| SQD275 | 220/275 | 200/250 | P126T I | UCDI274K | 52 | 2000 | 3400 | 2650x960x1632 | 4300x1483x2145 |	truoc: alternator:P126T I	sau: engine:P126T I ; alternator:UCDI274K	doc-lap: đúng vai
+role-fix-dong	sanq-power|110|15|4	| SQD300 | 240/300 | 216/270 | P126T I | HCI444D | 58.1 | 2800 | 3200 | 3216x1015x1600 | 4810x1350x2260 |	truoc: alternator:P126T I	sau: engine:P126T I ; alternator:HCI444D	doc-lap: đúng vai
+role-fix-dong	sanq-power|110|15|5	| SQD330 | 264/330 | 240/300 | P126T I-II | HCI444D | 61 | 2550 | 4450 | 2950x1060x1650 | 4300x1483x2145 |	truoc: alternator:P126T I-II	sau: engine:P126T I-II ; alternator:HCI444D	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|14|2	| 185 | 148 | 167.5 | 134 | P086TI-1 | Elec | TAL-A44-K | SA274-144 | UCI274G | 2700*1200*1650 | 3860*1200*1850	truoc: engine:SA274-144 ; alternator:P086TI-1	sau: engine:P086TI-1 ; alternator:TAL-A44-K	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|14|3	| 220 | 176 | 200 | 160 | P086TI | Elec | TAL-A44-M | SA274-160 | UCI274H | 2700*1200*1650 | 3860*1200*1850	truoc: engine:SA274-160 ; alternator:P086TI	sau: engine:P086TI ; alternator:TAL-A44-M	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|14|5	| 300 | 240 | 272.5 | 218 | P126TI | Elec | TAL-A46-E | SAC4-240 | S4L1D-D4 | 3250*1300*1700 | 4260*1462*2100	truoc: engine:SAC4-240 ; alternator:P126TI	sau: engine:P126TI ; alternator:TAL-A46-E	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|14|7	| 450 | 360 | 407.5 | 326 | P158LE | Elec | TAL-A473-A | SAC4-320 | S4L1D-F4 | 3250*1600*2000 | 4260*1612*2300	truoc: engine:SAC4-320 ; alternator:P158LE	sau: engine:P158LE ; alternator:TAL-A473-A	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|15|2	| 187 | 169.4 | 170 | 154 | P086TI-1 | Elec | TAL-A44-K | SA274-154 | UCI 274F | 2700*1200*1650 | 3860*1200*1850	truoc: engine:SA274-154 ; alternator:P086TI-1	sau: engine:P086TI-1 ; alternator:TAL-A44-K	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|15|3	| 220 | 201.3 | 200 | 183 | P086TI | Elec | TAL-A44-L | SA274-180 | UCI 274G | 2700*1200*1650 | 3860*1200*1850	truoc: engine:SA274-180 ; alternator:P086TI	sau: engine:P086TI ; alternator:TAL-A44-L	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|15|5	| 293.7 | 272.8 | 267 | 248 | P126TI | Elec | TAL-A46-D | SA274-240 | UCDI 274K | 3250*1300*1700 | 4260*1462*2100	truoc: engine:SA274-240 ; alternator:P126TI	sau: engine:P126TI ; alternator:TAL-A46-D	doc-lap: đúng vai
+role-fix-dong	sr-genset|2010|15|7	| 448.8 | 390.5 | 408 | 355 | P158LE | Elec | TAL-A46-H | SA314-360 | S4L1D-E4 | 3250*1600*2000 | 4260*1612*2300	truoc: engine:SA314-360 ; alternator:P158LE	sau: engine:P158LE ; alternator:TAL-A46-H	doc-lap: đúng vai
+role-fix-dong	uleengen|115|27|20	| CCFJ600W | 600 | 750 | 12平方米33cd748e200 | 680 | 12 | 150*185 | 39.2 | 1500 | 化学品船 | MX-H-630-4 | 3596*1521*1927 | 6410	truoc: engine:MX-H-630-4	sau: alternator:MX-H-630-4	doc-lap: đúng vai
+role-fix-dong	uleengen|115|27|21	| CCFJ800W | 800 | 1000 | 12平方米33cd968e200 | 880 | 12 | 150*185 | 39.2 | 1500 | 化学品船 | MX-H-830-4 | 3895*1521*1927 | 7060	truoc: engine:MX-H-830-4	sau: alternator:MX-H-830-4	doc-lap: đúng vai
+longkai-mat-kW	1001	LG55SC	kW bỏ (động cơ): 55	số trong tên: 55	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":68.75},"rated":{"kVA":75.63}}
+longkai-mat-kW	1002	LG68SC	kW bỏ (động cơ): 68	số trong tên: 68	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":85},"rated":{"kVA":94}}
+longkai-mat-kW	1003	LG90SC	kW bỏ (động cơ): undefined	số trong tên: 90	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":113},"rated":{"kVA":124}}
+longkai-mat-kW	1004	LG100SC	kW bỏ (động cơ): undefined	số trong tên: 100	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":125},"rated":{"kVA":137.5}}
+longkai-mat-kW	1005	LG128SC	kW bỏ (động cơ): 128	số trong tên: 128	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":160},"rated":{"kVA":176}}
+longkai-mat-kW	1007	LG150SC	kW bỏ (động cơ): undefined	số trong tên: 150	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":187},"rated":{"kVA":206}}
+longkai-mat-kW	1008	LG160SC	kW bỏ (động cơ): 160	số trong tên: 160	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":200},"rated":{"kVA":220}}
+longkai-mat-kW	1009	LG180SC	kW bỏ (động cơ): 184	số trong tên: 180	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":225},"rated":{"kVA":248}}
+longkai-mat-kW	1011	LG220SC	kW bỏ (động cơ): 220	số trong tên: 220	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":275},"rated":{"kVA":303}}
+longkai-mat-kW	1012	LG250SC	kW bỏ (động cơ): undefined	số trong tên: 250	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":312.5},"rated":{"kVA":343.75}}
+longkai-mat-kW	1013	LG250SC	kW bỏ (động cơ): undefined	số trong tên: 250	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":312.5},"rated":{"kVA":343.75}}
+longkai-mat-kW	1014	LG280SC	kW bỏ (động cơ): 280	số trong tên: 280	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":350},"rated":{"kVA":385}}
+longkai-mat-kW	1015	LG300SC	kW bỏ (động cơ): undefined	số trong tên: 300	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":375},"rated":{"kVA":412.5}}
+longkai-mat-kW	1016	LG350SC	kW bỏ (động cơ): undefined	số trong tên: 350	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":437.5},"rated":{"kVA":481.28}}
+longkai-mat-kW	1017	LG400SC	kW bỏ (động cơ): 400	số trong tên: 400	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":500},"rated":{"kVA":550}}
+longkai-mat-kW	1018	LG450SC	kW bỏ (động cơ): 440	số trong tên: 450	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":562},"rated":{"kVA":618}}
+longkai-mat-kW	1019	LG500SC	kW bỏ (động cơ): 500	số trong tên: 500	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":625},"rated":{"kVA":687.5}}
+longkai-mat-kW	1020	LG540SC	kW bỏ (động cơ): 536	số trong tên: 540	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":675},"rated":{"kVA":742.5}}
+longkai-mat-kW	1021	LG600SC	kW bỏ (động cơ): 600	số trong tên: 600	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":750},"rated":{"kVA":825}}
+longkai-mat-kW	1022	LG700SC	kW bỏ (động cơ): undefined	số trong tên: 700	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":875},"rated":{"kVA":962.5}}
+longkai-mat-kW	1023	LG45SD	kW bỏ (động cơ): undefined	số trong tên: 45	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":56.25},"rated":{"kVA":61.88}}
+longkai-mat-kW	1024	LG55SD	kW bỏ (động cơ): undefined	số trong tên: 55	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":68.75},"rated":{"kVA":75.63}}
+longkai-mat-kW	1025	LG68SD	kW bỏ (động cơ): 68	số trong tên: 68	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":85},"rated":{"kVA":93.5}}
+longkai-mat-kW	1027	LG90SD	kW bỏ (động cơ): undefined	số trong tên: 90	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":113},"rated":{"kVA":124}}
+longkai-mat-kW	1029	LG110C	kW bỏ (động cơ): 112	số trong tên: 110	≠name|setKwRowInTable:yes|kwTextOther:yes	{"prime":{"kVA":138},"rated":{"kVA":151}}
+longkai-mat-kW	1030	LG120SD	kW bỏ (động cơ): 120	số trong tên: 120	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":150},"rated":{"kVA":165}}
+longkai-mat-kW	1032	LG160SD	kW bỏ (động cơ): 200	số trong tên: 160	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":200},"rated":{"kVA":220}}
+longkai-mat-kW	1033	LG180SD	kW bỏ (động cơ): 184	số trong tên: 180	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":225},"rated":{"kVA":248}}
+longkai-mat-kW	1034	LG200C	kW bỏ (động cơ): 200	số trong tên: 200	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":250},"rated":{"kVA":275}}
+longkai-mat-kW	1035	LG280SD	kW bỏ (động cơ): 280	số trong tên: 280	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":350},"rated":{"kVA":385}}
+longkai-mat-kW	1036	LG300SD	kW bỏ (động cơ): undefined	số trong tên: 300	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":375},"rated":{"kVA":412.5}}
+longkai-mat-kW	1037	LG320SD	kW bỏ (động cơ): 320	số trong tên: 320	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":400},"rated":{"kVA":440}}
+longkai-mat-kW	1038	LG360SD	kW bỏ (động cơ): 401	số trong tên: 360	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":450},"rated":{"kVA":495}}
+longkai-mat-kW	1039	LG400SD	kW bỏ (động cơ): 400	số trong tên: 400	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":500},"rated":{"kVA":550}}
+longkai-mat-kW	1040	LG460SD	kW bỏ (động cơ): undefined	số trong tên: 460	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":575},"rated":{"kVA":632.5}}
+longkai-mat-kW	1041	LG510SD	kW bỏ (động cơ): 500	số trong tên: 510	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":637.5},"rated":{"kVA":701.25}}
+longkai-mat-kW	1042	LG550SD	kW bỏ (động cơ): undefined	số trong tên: 550	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":687.5},"rated":{"kVA":756.25}}
+longkai-mat-kW	1043	LG600SD	kW bỏ (động cơ): 600	số trong tên: 600	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":750},"rated":{"kVA":825}}
+longkai-mat-kW	1044	LG650SD	kW bỏ (động cơ): 640	số trong tên: 650	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":812.5},"rated":{"kVA":893.75}}
+longkai-mat-kW	1045	LG728SD	kW bỏ (động cơ): 728	số trong tên: 728	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":910},"rated":{"kVA":1001}}
+longkai-mat-kW	1046	LG800SD	kW bỏ (động cơ): 800	số trong tên: 800	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1000},"rated":{"kVA":1100}}
+longkai-mat-kW	1047	LG17C	kW bỏ (động cơ): undefined	số trong tên: 17	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":21.25},"rated":{"kVA":23.38}}
+longkai-mat-kW	1048	LG22C	kW bỏ (động cơ): 22	số trong tên: 22	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":27.5},"rated":{"kVA":30.25}}
+longkai-mat-kW	1049	LG22C	kW bỏ (động cơ): 22	số trong tên: 22	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":27.5},"rated":{"kVA":0.25}}
+longkai-mat-kW	1050	LG25C	kW bỏ (động cơ): 27	số trong tên: 25	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":31.25},"rated":{"kVA":34.38}}
+longkai-mat-kW	1051	LG32C	kW bỏ (động cơ): 36	số trong tên: 32	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":40},"rated":{"kVA":44}}
+longkai-mat-kW	1052	LG32C	kW bỏ (động cơ): 36	số trong tên: 32	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":40},"rated":{"kVA":44}}
+longkai-mat-kW	1053	LG48C	kW bỏ (động cơ): 48	số trong tên: 48	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":60},"rated":{"kVA":66}}
+longkai-mat-kW	1054	LG50C	kW bỏ (động cơ): 58	số trong tên: 50	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":65},"rated":{"kVA":71.5}}
+longkai-mat-kW	1055	LG50C	kW bỏ (động cơ): undefined	số trong tên: 50	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":65},"rated":{"kVA":71.5}}
+longkai-mat-kW	1056	LG60C	kW bỏ (động cơ): undefined	số trong tên: 60	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":72.5},"rated":{"kVA":79.75}}
+longkai-mat-kW	1057	LG64C	kW bỏ (động cơ): 64	số trong tên: 64	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":80},"rated":{"kVA":88}}
+longkai-mat-kW	1058	LG68C	kW bỏ (động cơ): 68	số trong tên: 68	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":85},"rated":{"kVA":94}}
+longkai-mat-kW	1059	LG75C	kW bỏ (động cơ): undefined	số trong tên: 75	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":93.75},"rated":{"kVA":103.13}}
+longkai-mat-kW	1060	LG80C	kW bỏ (động cơ): undefined	số trong tên: 80	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":93.75},"rated":{"kVA":103.13}}
+longkai-mat-kW	1061	LG80C	kW bỏ (động cơ): undefined	số trong tên: 80	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":93.75},"rated":{"kVA":103.13}}
+longkai-mat-kW	1062	LG84C	kW bỏ (động cơ): undefined	số trong tên: 84	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":105},"rated":{"kVA":115.5}}
+longkai-mat-kW	1063	LG90C	kW bỏ (động cơ): undefined	số trong tên: 90	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":115},"rated":{"kVA":126.5}}
+longkai-mat-kW	1065	LG100C	kW bỏ (động cơ): undefined	số trong tên: 100	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":125},"rated":{"kVA":137.5}}
+longkai-mat-kW	1066	LG100C	kW bỏ (động cơ): undefined	số trong tên: 100	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":125},"rated":{"kVA":137.5}}
+longkai-mat-kW	1068	LG120C	kW bỏ (động cơ): 120	số trong tên: 120	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":150},"rated":{"kVA":165}}
+longkai-mat-kW	1069	LG120C	kW bỏ (động cơ): 120	số trong tên: 120	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":150},"rated":{"kVA":165}}
+longkai-mat-kW	1070	LG144C	kW bỏ (động cơ): 145.6	số trong tên: 144	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":180},"rated":{"kVA":198}}
+longkai-mat-kW	1071	LG145C	kW bỏ (động cơ): 145.6	số trong tên: 145	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":181.25},"rated":{"kVA":211.75}}
+longkai-mat-kW	1072	LG145C	kW bỏ (động cơ): 145.6	số trong tên: 145	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":181.25},"rated":{"kVA":211.75}}
+longkai-mat-kW	1073	LG160C	kW bỏ (động cơ): undefined	số trong tên: 160	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":200},"rated":{"kVA":220}}
+longkai-mat-kW	1076	LG200C	kW bỏ (động cơ): 200	số trong tên: 200	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":250},"rated":{"kVA":275}}
+longkai-mat-kW	1077	LG200C	kW bỏ (động cơ): 200	số trong tên: 200	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":250},"rated":{"kVA":275}}
+longkai-mat-kW	1078	LG200C	kW bỏ (động cơ): undefined	số trong tên: 200	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":250},"rated":{"kVA":275}}
+longkai-mat-kW	1079	LG200C	kW bỏ (động cơ): 200	số trong tên: 200	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":250},"rated":{"kVA":275}}
+longkai-mat-kW	1081	LG220C	kW bỏ (động cơ): 220	số trong tên: 220	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":270},"rated":{"kVA":297}}
+longkai-mat-kW	1083	LG260C	kW bỏ (động cơ): 260	số trong tên: 260	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":320},"rated":{"kVA":352}}
+longkai-mat-kW	1085	LG288C	kW bỏ (động cơ): undefined	số trong tên: 288	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":360},"rated":{"kVA":396}}
+longkai-mat-kW	1086	LG288C	kW bỏ (động cơ): undefined	số trong tên: 288	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":360},"rated":{"kVA":396}}
+longkai-mat-kW	1087	LG310C	kW bỏ (động cơ): 340	số trong tên: 310	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":387.5},"rated":{"kVA":426.3}}
+longkai-mat-kW	1088	LG320C	kW bỏ (động cơ): 320	số trong tên: 320	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":400},"rated":{"kVA":440}}
+longkai-mat-kW	1089	LG320C	kW bỏ (động cơ): 320	số trong tên: 320	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":400},"rated":{"kVA":440}}
+longkai-mat-kW	1090	LG360C	kW bỏ (động cơ): undefined	số trong tên: 360	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":437.5},"rated":{"kVA":481.25}}
+longkai-mat-kW	1091	LG360C	kW bỏ (động cơ): 400	số trong tên: 360	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":450},"rated":{"kVA":495}}
+longkai-mat-kW	1092	LG360C	kW bỏ (động cơ): undefined	số trong tên: 360	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":437.5},"rated":{"kVA":481.25}}
+longkai-mat-kW	1093	LG360C	kW bỏ (động cơ): 402	số trong tên: 360	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":450},"rated":{"kVA":495}}
+longkai-mat-kW	1094	LG360C	kW bỏ (động cơ): undefined	số trong tên: 360	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":450},"rated":{"kVA":495}}
+longkai-mat-kW	1095	LG380C	kW bỏ (động cơ): undefined	số trong tên: 380	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":475},"rated":{"kVA":522.5}}
+longkai-mat-kW	1096	LG400C	kW bỏ (động cơ): 400	số trong tên: 400	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":500},"rated":{"kVA":550}}
+longkai-mat-kW	1097	LG400C	kW bỏ (động cơ): 400	số trong tên: 400	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":500},"rated":{"kVA":550}}
+longkai-mat-kW	1098	LG440C	kW bỏ (động cơ): 440	số trong tên: 440	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":550},"rated":{"kVA":605}}
+longkai-mat-kW	1099	LG460C	kW bỏ (động cơ): undefined	số trong tên: 460	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":575},"rated":{"kVA":633}}
+longkai-mat-kW	1100	LG460C	kW bỏ (động cơ): 503	số trong tên: 460	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":575},"rated":{"kVA":633}}
+longkai-mat-kW	1101	LG460C	kW bỏ (động cơ): undefined	số trong tên: 460	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":650},"rated":{"kVA":715}}
+longkai-mat-kW	1102	LG470C	kW bỏ (động cơ): 520	số trong tên: 470	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":587.5},"rated":{"kVA":646.25}}
+longkai-mat-kW	1103	LG500C	kW bỏ (động cơ): 500	số trong tên: 500	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":625},"rated":{"kVA":650}}
+longkai-mat-kW	1104	LG520C	kW bỏ (động cơ): 574	số trong tên: 520	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":650},"rated":{"kVA":715}}
+longkai-mat-kW	1105	LG550C	kW bỏ (động cơ): undefined	số trong tên: 550	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":750},"rated":{"kVA":825}}
+longkai-mat-kW	1106	LG570C	kW bỏ (động cơ): 634	số trong tên: 570	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":713},"rated":{"kVA":784}}
+longkai-mat-kW	1107	LG600C	kW bỏ (động cơ): undefined	số trong tên: 600	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":750},"rated":{"kVA":825}}
+longkai-mat-kW	1108	LG600C	kW bỏ (động cơ): 600	số trong tên: 600	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":750},"rated":{"kVA":825}}
+longkai-mat-kW	1109	LG600C	kW bỏ (động cơ): 600	số trong tên: 600	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":750},"rated":{"kVA":825}}
+longkai-mat-kW	1110	LG640C	kW bỏ (động cơ): 640	số trong tên: 640	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":800},"rated":{"kVA":880}}
+longkai-mat-kW	1113	LG800C	kW bỏ (động cơ): 800	số trong tên: 800	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1000},"rated":{"kVA":1100}}
+longkai-mat-kW	1114	LG800C	kW bỏ (động cơ): 800	số trong tên: 800	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1000},"rated":{"kVA":1100}}
+longkai-mat-kW	1115	LG900C	kW bỏ (động cơ): undefined	số trong tên: 900	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1250},"rated":{"kVA":1375}}
+longkai-mat-kW	1116	LG900C	kW bỏ (động cơ): undefined	số trong tên: 900	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1250},"rated":{"kVA":1375}}
+longkai-mat-kW	1117	LG1000C	kW bỏ (động cơ): 1097	số trong tên: 1000	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1250},"rated":{"kVA":1375}}
+longkai-mat-kW	1118	LG1000C	kW bỏ (động cơ): 1107	số trong tên: 1000	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1250},"rated":{"kVA":1375}}
+longkai-mat-kW	1119	LG1100C	kW bỏ (động cơ): 1120	số trong tên: 1100	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1375},"rated":{"kVA":1512}}
+longkai-mat-kW	1120	LG1100C	kW bỏ (động cơ): 1120	số trong tên: 1100	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1375},"rated":{"kVA":1512}}
+longkai-mat-kW	1121	LG1180C	kW bỏ (động cơ): undefined	số trong tên: 1180	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1475},"rated":{"kVA":1622.5}}
+longkai-mat-kW	1122	LG1350C	kW bỏ (động cơ): 1491	số trong tên: 1350	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1675},"rated":{"kVA":1842}}
+longkai-mat-kW	1123	LG18WP	kW bỏ (động cơ): 18	số trong tên: 18	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":22.5},"rated":{"kVA":24.75}}
+longkai-mat-kW	1124	LG24WP	kW bỏ (động cơ): undefined	số trong tên: 24	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":32.5},"rated":{"kVA":35.75}}
+longkai-mat-kW	1125	LG30WP	kW bỏ (động cơ): 30	số trong tên: 30	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":37.5},"rated":{"kVA":41.25}}
+longkai-mat-kW	1126	LG40WP	kW bỏ (động cơ): undefined	số trong tên: 40	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":45},"rated":{"kVA":49.5}}
+longkai-mat-kW	1127	LG50WP	kW bỏ (động cơ): undefined	số trong tên: 50	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":62.5},"rated":{"kVA":68.75}}
+longkai-mat-kW	1128	LG60WP	kW bỏ (động cơ): undefined	số trong tên: 60	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":80},"rated":{"kVA":88}}
+longkai-mat-kW	1129	LG75WP	kW bỏ (động cơ): 80	số trong tên: 75	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":100},"rated":{"kVA":110}}
+longkai-mat-kW	1130	LG100WP	kW bỏ (động cơ): undefined	số trong tên: 100	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":125},"rated":{"kVA":137.5}}
+longkai-mat-kW	1131	LG120WP	kW bỏ (động cơ): 120	số trong tên: 120	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":150},"rated":{"kVA":165}}
+longkai-mat-kW	1132	LG136WP	kW bỏ (động cơ): 145.6	số trong tên: 136	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":181.25},"rated":{"kVA":211.75}}
+longkai-mat-kW	1133	LG160WP	kW bỏ (động cơ): 160	số trong tên: 160	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":200},"rated":{"kVA":220}}
+longkai-mat-kW	1134	LG180WP	kW bỏ (động cơ): 184	số trong tên: 180	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":230},"rated":{"kVA":253}}
+longkai-mat-kW	1135	LG200WP	kW bỏ (động cơ): 200	số trong tên: 200	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":250},"rated":{"kVA":275}}
+longkai-mat-kW	1136	LG250WP	kW bỏ (động cơ): undefined	số trong tên: 250	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":313},"rated":{"kVA":343.75}}
+longkai-mat-kW	1137	LG250WP	kW bỏ (động cơ): undefined	số trong tên: 250	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":313},"rated":{"kVA":350}}
+longkai-mat-kW	1138	LG300WP	kW bỏ (động cơ): 300	số trong tên: 300	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":375},"rated":{"kVA":413}}
+longkai-mat-kW	1139	LG320WP	kW bỏ (động cơ): 320	số trong tên: 320	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":400},"rated":{"kVA":440}}
+longkai-mat-kW	1140	LG350WP	kW bỏ (động cơ): undefined	số trong tên: 350	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":438},"rated":{"kVA":480}}
+longkai-mat-kW	1141	LG400WP	kW bỏ (động cơ): undefined	số trong tên: 400	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":500},"rated":{"kVA":550}}
+longkai-mat-kW	1142	LG400WP	kW bỏ (động cơ): 400	số trong tên: 400	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":500},"rated":{"kVA":550}}
+longkai-mat-kW	1143	LG450WP	kW bỏ (động cơ): undefined	số trong tên: 450	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":575},"rated":{"kVA":632.5}}
+longkai-mat-kW	1144	LG520WP	kW bỏ (động cơ): undefined	số trong tên: 520	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":650},"rated":{"kVA":715}}
+longkai-mat-kW	1145	LG550WP	kW bỏ (động cơ): 536	số trong tên: 550	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":675},"rated":{"kVA":742.5}}
+longkai-mat-kW	1146	LG640WP	kW bỏ (động cơ): 640	số trong tên: 640	=name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":800},"rated":{"kVA":880}}
+longkai-mat-kW	1148	LG800WP	kW bỏ (động cơ): undefined	số trong tên: 800	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1000},"rated":{"kVA":1100}}
+longkai-mat-kW	1149	LG900WP	kW bỏ (động cơ): 904	số trong tên: 900	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1125},"rated":{"kVA":1237.5}}
+longkai-mat-kW	1150	LG1000WP	kW bỏ (động cơ): undefined	số trong tên: 1000	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1250},"rated":{"kVA":1375}}
+longkai-mat-kW	1151	LG1100WP	kW bỏ (động cơ): 1120	số trong tên: 1100	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1375},"rated":{"kVA":1512}}
+longkai-mat-kW	1152	LG1200WP	kW bỏ (động cơ): undefined	số trong tên: 1200	≠name|setKwRowInTable:no|kwTextOther:no	{"prime":{"kVA":1500},"rated":{"kVA":1650}}
+longkai-mat-kW	1153	LG1250WP	kW bỏ (động cơ): 1120	số trong tên: 1250	≠name|setKwRowInTable:no|kwTextOther:yes	{"rated":{"kVA":1875}}
+longkai-mat-kW	1154	LG1300WP	kW bỏ (động cơ): 1320	số trong tên: 1300	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1625},"rated":{"kVA":1787.5}}
+longkai-mat-kW	1155	LG1400WP	kW bỏ (động cơ): undefined	số trong tên: 1400	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1750},"rated":{"kVA":1925}}
+longkai-mat-kW	1156	LG1500WP	kW bỏ (động cơ): 1520	số trong tên: 1500	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":1875},"rated":{"kVA":2063}}
+longkai-mat-kW	1157	LG1600WP	kW bỏ (động cơ): undefined	số trong tên: 1600	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":2000},"rated":{"kVA":2200}}
+longkai-mat-kW	1158	LG1600WP	kW bỏ (động cơ): undefined	số trong tên: 1600	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":2000},"rated":{"kVA":2200}}
+longkai-mat-kW	1159	LG1800WP	kW bỏ (động cơ): undefined	số trong tên: 1800	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":2250},"rated":{"kVA":2475}}
+longkai-mat-kW	1160	LG1800WP	kW bỏ (động cơ): undefined	số trong tên: 1800	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":2250},"rated":{"kVA":2475}}
+longkai-mat-kW	1161	LG2000WP	kW bỏ (động cơ): undefined	số trong tên: 2000	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":2500},"rated":{"kVA":2750}}
+longkai-mat-kW	1162	LG2200WP	kW bỏ (động cơ): undefined	số trong tên: 2200	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":2750},"rated":{"kVA":3050}}
+longkai-mat-kW	1163	LG2400WP	kW bỏ (động cơ): undefined	số trong tên: 2400	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":3000},"rated":{"kVA":3300}}
+longkai-mat-kW	1164	LG2600WP	kW bỏ (động cơ): undefined	số trong tên: 2600	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":3250},"rated":{"kVA":3575}}
+longkai-mat-kW	1165	LG3000WP	kW bỏ (động cơ): undefined	số trong tên: 3000	≠name|setKwRowInTable:no|kwTextOther:yes	{"prime":{"kVA":3750},"rated":{"kVA":4125}}
+co-absurd-moi	1053	engine	QSB3.9-G2	LG48C	engPower "96" (nhãn "Rated net power(with fan)")	dropped=true
+co-absurd-moi	1053	alternator	LK224E	LG48C	engPower "96" (nhãn "Rated net power(with fan)")	dropped=true
+co-absurd-moi	1094	engine	QSZ13-G5	LG360C	engPower "300" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1094	alternator	LK544B	LG360C	engPower "300" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1105	alternator	LK544F	LG550C	engPower "536" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1107	engine	KT38-GA	LG600C	engPower "500" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1107	alternator	LK634B	LG600C	engPower "500" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1122	engine	KTA50-G15	LG1350C	engPower "1120" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1122	alternator	LK734C	LG1350C	engPower "1120" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1124	engine	WP2.3D33E200	LG24WP	engPower "18" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1124	alternator	LK184E	LG24WP	engPower "18" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1153	engine	16M33D1530E310	LG1250WP	engPower "1120" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1153	alternator	LK734C	LG1250WP	engPower "1120" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1158	engine	20M33D2020E310	LG1600WP	engPower "488" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1158	alternator	LK544E	LG1600WP	engPower "488" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1165	engine	16M55D3600E310	LG3000WP	engPower "2470" (nhãn "Prime power")	dropped=true
+co-absurd-moi	1165	alternator	LK734HG	LG3000WP	engPower "2470" (nhãn "Prime power")	dropped=true
+top30-hang1-doi	IB2300018261#0	cũ: camda-generator|NTA855G1A|HCI444D	mới: sanq-power|P126TIII|HCI444D	điểm cũ 284/284/283	điểm mới 284/284/284
+top30-hang1-doi	IB2300315082#0	cũ: longkai-power|KT38GA|LK634B	mới: longkai-power|12M26D792E200|LK634C	điểm cũ 281/274/269	điểm mới 274/269/262
+top30-hang1-doi	IB2400495088#0	cũ: camda-generator|NTA855G1A|HCI444D	mới: sanq-power|P126TIII|HCI444D	điểm cũ 284/284/283	điểm mới 284/284/284
+top30-hang1-doi	IB2500597081#1	cũ: camda-generator|NTA855G1A|HCI444D	mới: sanq-power|P126TIII|HCI444D	điểm cũ 284/284/283	điểm mới 284/284/284
+top30-hang1-doi	IB2600448676#0	cũ: camda-generator|NTA855G1A|HCI444D	mới: sanq-power|P126TIII|HCI444D	điểm cũ 284/284/283	điểm mới 284/284/284
+ban-chuan-doc-mat	alternator:P086TI
+ban-chuan-doc-mat	alternator:P086TI/177KW
+ban-chuan-doc-mat	alternator:P086TI1
+ban-chuan-doc-mat	alternator:P086TII/149KW
+ban-chuan-doc-mat	alternator:P126TI
+ban-chuan-doc-mat	alternator:P126TI/241KW
+ban-chuan-doc-mat	alternator:P126TIII
+ban-chuan-doc-mat	alternator:P126TIII/265KW
+ban-chuan-doc-mat	alternator:P158LE
+ban-chuan-doc-mat	alternator:P158LE/363KW
+ban-chuan-doc-mat	alternator:P158LEI/327KW
+ban-chuan-doc-mat	engine:ASG184H
+ban-chuan-doc-mat	engine:ASG274D
+ban-chuan-doc-mat	engine:ASG274E
+ban-chuan-doc-mat	engine:ASG544C
+ban-chuan-doc-mat	engine:JET274F
+ban-chuan-doc-mat	engine:JET274H
+ban-chuan-doc-mat	engine:JET274K
+ban-chuan-doc-mat	engine:JET444D
+ban-chuan-doc-mat	engine:JET444F
+ban-chuan-doc-mat	engine:JET444FS
+ban-chuan-doc-mat	engine:K274I
+ban-chuan-doc-mat	engine:K314B
+ban-chuan-doc-mat	engine:K314C
+ban-chuan-doc-mat	engine:MA2114F
+ban-chuan-doc-mat	engine:MXH6304
+ban-chuan-doc-mat	engine:MXH8304
+ban-chuan-doc-mat	engine:SA274144
+ban-chuan-doc-mat	engine:SA274154
+ban-chuan-doc-mat	engine:SA274160
+ban-chuan-doc-mat	engine:SA274180
+ban-chuan-doc-mat	engine:SA274240
+ban-chuan-doc-mat	engine:SA314360
+ban-chuan-doc-mat	engine:SAC4240
+ban-chuan-doc-mat	engine:SAC4320
+ban-chuan-doc-mat	engine:WHI224G
+ban-chuan-doc-mat	engine:WHI274F
+ban-chuan-doc-mat	engine:WHI274G
+ban-chuan-doc-mat	engine:WHI274H
+ban-chuan-doc-mat	engine:WHI274K
+ban-chuan-doc-mat	engine:WHI4D
+ban-chuan-doc-mat	engine:WHI4F
+ban-chuan-doc-mat	engine:WHI4G
+ban-chuan-doc-mat	engine:WR274EL
+ban-chuan-doc-mat	engine:WR544C
+ban-chuan-doc-them	alternator:JET444D/240KW
+ban-chuan-doc-them	alternator:JET444F/320KW
