@@ -1,0 +1,96 @@
+{
+ "id": "bdadl-shanghai",
+ "at": "2026-12-12T08:22:12.309Z",
+ "sites": [
+  "http://www.bdadl.cn/"
+ ],
+ "models": 304,
+ "have": {
+  "model": 304,
+  "power": 213,
+  "fuel_100": 296,
+  "dimensions": 303,
+  "weight": 304,
+  "fuel": 14
+ },
+ "perSite": [
+  {
+   "site": "http://www.bdadl.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 47,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 35,
+ "productPagesMatched": 35,
+ "ourModelsOnWeb": 304,
+ "tablePages": 35,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.bdadl.cn/?products_27/61.html",
+   "name": "上柴系列",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "battery",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.bdadl.cn/?products_28/59.html",
+   "name": "潍柴系列",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "fuel_100",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.bdadl.cn/?products_12/65.html",
+   "name": "重庆康明斯系列",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "brand",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 47
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 35,
+  "brand": 35,
+  "battery": 1,
+  "dimensions": 35,
+  "fuel_100": 4,
+  "noise": 3,
+  "ambient": 1,
+  "frequency": 1,
+  "power": 27,
+  "weight": 4
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
