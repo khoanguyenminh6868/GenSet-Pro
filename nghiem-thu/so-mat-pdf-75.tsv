@@ -1,0 +1,76 @@
+NCC	n	model	URL	so_o	o_sai	o_sai_chi_tiet	ghi_chu
+kaihua-genset	n1015	HC-BD275	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd275.pdf	48	0		
+kaihua-genset	n1020	HC-BD880	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd880.pdf	43	0		thiếu: dims máy trần 3900×1735×2210 mm, vỏ container 6058×2438×2896 mm / 11600 kg (tờ có, chưa nạp)
+kaihua-genset	n1025	HC-BD2000	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2000.pdf	44	0		
+kaihua-genset	n1026	HC-BD2500	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500.pdf	44	0		
+kaihua-genset	n1032	HC-BD4000	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd4000.pdf	43	0		cắt chữ: coolant "350L (engine" (tờ: "350L (engine only)"), số đúng
+kaihua-genset	n1035	HC-BD710-60	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd710-60.pdf	48	0		
+kaihua-genset	n1038	HC-BD1375-60	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1375-60.pdf	44	0		thiếu: vỏ container 6058×2438×2896 mm / 13600 kg
+kaihua-genset	n1043	HC-BD2200-60	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2200-60.pdf	33	0		thiếu: standby 1760 kW/2200 kVA, điện áp 440/254, pha, PF, dòng 2887 A (tờ có, chưa nạp vì PRP=N/A); tiêu hao tờ theo standby nên không nạp; vỏ container 12192×2438×2896 / 22500 kg
+kaihua-genset	n1044	HC-BD2500-60	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500-60.pdf	44	0		
+kaihua-genset	n1046	HC-BD2800-60	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2800-60.pdf	44	0		
+kaihua-genset	n1051	HC-50GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf.pdf	48	0		
+kaihua-genset	n1055	HC-110GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf.pdf	47	0		thiếu: kích thước máy trần '2150 ×900×1550 mm' (tờ có dấu cách trước ×) chưa nạp; trọng lượng 1300 đã nạp
+kaihua-genset	n1068	HC-880GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf.pdf	48	0		
+kaihua-genset	n1069	HC-1250GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf.pdf	44	0		thiếu: vỏ container 6058×2438×2591 mm / 12800 kg
+kaihua-genset	n1070	HC-1375GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1375gf.pdf	44	0		thiếu: vỏ container 6058×2438×2591 mm / 14500 kg
+kaihua-genset		HC-250GF (n1059, hc-250gf-1.pdf)		48	0		K4 liệt kê n1106 (hc-250gf-2.pdf, động cơ TAD1341GE, 282/352 standby): tờ này KHÔNG được nạp (reader từ chối: fuelsys/gov không đúng dạng); số nạp của HC-250GF đến từ tờ anh em n1059 (-1.pdf) và đã so với tờ đó
+kaihua-genset	n1107	HC-280GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-280gf.pdf	46	0		thiếu: fuelsys 'Elec. Injection, Elec. Fuel System', gov 'EMS2' (reader bỏ vì không đúng dạng); weight có thêm dòng 'with base fuel tank 2900 kg' chưa nạp
+kaihua-genset	n1109	HC-320GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-320gf-1.pdf	46	0		thiếu: fuelsys, gov (như HC-280GF)
+kaihua-genset	n1113	HC-142GF2	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-142gf2.pdf	46	0		thiếu: fuelsys, gov (EDC4)
+kaihua-genset	n1114	HC-206GF2	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-206gf2.pdf	46	0		thiếu: fuelsys, gov (EDC4)
+kaihua-genset	n1115	HC-220GF2	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-220gf2.pdf	46	0		thiếu: fuelsys, gov (EDC4)
+kaihua-genset	n1128	HC-836GF2	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-836gf2.pdf	44	0		thiếu: fuelsys, gov (ECM4), hãng đầu phát STAMFORD (record đầu phát không có make)
+kaihua-genset	n1135	HC-1280GF	https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1280gf.pdf	35	0		thiếu: công suất 1360/1700 standby + 1240/1550 prime (tờ viết '1360/ 1700' có dấu cách), điện áp/pha/PF/dòng 2453, gov ADEC, vỏ container 6058×2438×2896 / 17500 kg
+kaihua-genset	n1004	KH-80GF	https://static.yybcdn.com/sites/95000/95303/20250830095505666.pdf	34	0		cranking motor tờ ghi '12 | 24 V', đã nạp chỉ '12'; thiếu: số xi lanh 6, dung tích 5.9, tiêu hao 28.5/20.7/14.4 L/h, đầu phát 117.5/94.0 kVA/kW
+kaihua-genset		KH-200GF (n1006, ...095009974.pdf)		34	0		K4 liệt kê n1007 (...094938271.pdf, động cơ NT855-GA): tờ này KHÔNG được nạp (dung tích không ghi đơn vị); số nạp KH-200GF đến từ tờ anh em n1006 và đã so với tờ đó; cắt chữ: asp 'Turbocharged and Charge' (tờ: '...Charge Air Cooled'); cranking tờ '12 | 24', nạp '12'; thiếu: xi lanh 6, dung tích 8.9, tiêu hao 59/44/30 L/h
+voltgent	1052	VSC11-5-S4	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8fd5aad4bf.pdf	38	0		cắt chữ: coolant '1.7(engine' (tờ '1.7(engine only) L'); thiếu: tiêu hao ESP 4.2 L/h, khối lượng vỏ 760 kg, bảng dòng theo điện áp; không có bản ghi đầu phát (alternator) nên phần ALTERNATOR DATA không so
+voltgent	1522	VF27.5-5E	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d8442c3bd.pdf	38	0		cột đúng; thiếu: tiêu hao ESP 7.8 L/h; coolant 5.15 L đúng
+voltgent	1348	VB55-5	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d4613644d.pdf	40	0		cắt chữ: asp 'Turbocharged and' (tờ: 'Turbocharged and Aftercooled'); thiếu tiêu hao ESP 13.3
+voltgent	1098	VC110-5	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8e22300310.pdf	39	0		thiếu: tiêu hao ESP 26.5
+voltgent	1173	VP165-5	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d10c03026.pdf	39	0		cắt chữ: asp 'Turbocharged and' (tờ: '...Air charge cooled'); thiếu tiêu hao ESP 36.1
+voltgent	1268	VS275-5	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8ea79b679b.pdf	39	0		thiếu: gov EMS, tiêu hao ESP
+voltgent	1014	VC413-5-S3	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8fbdeaf71c.pdf	38	0		thiếu: asp 'Charge Air Cooled', tiêu hao ESP
+voltgent	1017	VC660-5-S3	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8fc10ef145.pdf	39	0		mã động cơ tờ viết 'KTA19-G8 A' (trang 2) / 'KTA19-G8A' (tiêu đề), nạp 'KTA19-G8A'; thiếu tiêu hao ESP
+voltgent	1115	VC825-5	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8e480e13a5.pdf	38	0		cắt chữ: asp 'Turbocharged and' (tờ '...Aftercooled'); thiếu: tiêu hao ESP; tờ ghi bồn dầu máy trần '/' nên không nạp là đúng
+voltgent	1024	VC1250-5-S3	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8fc54c6784.pdf	36	0		thiếu: dòng điện 1804.2 A (hàng '400/230V' viết liền), asp 'Charge Air Cooled', tiêu hao ESP; bồn dầu máy trần '/' không nạp đúng
+voltgent	1027	VC1675-5-S3	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8fc6610a71.pdf	33	0		thiếu: dòng điện 2417.7 A, asp, tiêu hao ESP; cấu hình 'Container' 6058×2438×2896 / 15490 kg chưa nạp
+voltgent	1125	VC2000-5	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8e5c30d759.pdf	34	0		cắt chữ: asp 'Turbocharged and Low' (tờ '...Low Temp Aftercooled'), coolant '106' (tờ '106 (engine only) L'); thiếu dòng điện 2886.8 A; cấu hình Container 12196×2438×2896/20600 kg chưa nạp
+voltgent	1249	VM3575-5D	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d62d1237e.pdf	35	0		cắt chữ: asp 'Turbocharger and' (tờ '...and intercooled'); thiếu dòng điện 5160.1 A; Container 12192×2438×2896/29100 kg chưa nạp
+voltgent	1197	VP12-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d28472004.pdf	36	0		cắt chữ: asp 'Naturally' (tờ 'Naturally Aspriated'); thiếu: bore 77×81, dung tích 1 L, tiêu hao ESP
+voltgent	1529	VF33-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d859572d5.pdf	39	0		thiếu: tiêu hao ESP 8.7
+voltgent	1390	VB63-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d50c6caa3.pdf	40	0		cắt chữ: asp 'Turbocharged and' (tờ '...Aftercooled'); thiếu tiêu hao ESP
+voltgent	1392	VB100-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d51201f54.pdf	40	0		thiếu tiêu hao ESP
+voltgent	1136	VC200-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8e7adcbaf6.pdf	39	0		cắt chữ: asp 'Turbocharged &' (tờ '...Aftercooled'), coolant '12.3' (tờ '12.3 (engine only) L'); thiếu tiêu hao ESP
+voltgent	1275	VS313-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8ec899c310.pdf	39	0		thiếu: gov EMS, tiêu hao ESP
+voltgent	1145	VC440-6E	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8e900a5f71.pdf	39	0		cắt chữ: asp 'Turbocharged and', coolant '9.5' (tờ '9.5 (engine only) L'); thiếu tiêu hao ESP
+voltgent	1215	VP563-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d2b52444b.pdf	38	0		cắt chữ: asp 'Turbocharged and Air' (tờ '...Air to Air charge cooling'); thiếu gov ('Eletronic' sai chính tả trên tờ), tiêu hao ESP
+voltgent	1406	VB750-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d5398ff95.pdf	40	0		cắt chữ: asp 'Turbocharged and' (tờ '...Aftercooled'); thiếu tiêu hao ESP
+voltgent	1504	VSC1000-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d82e53dce.pdf	37	0		cắt chữ: asp 'Turbocharged with' (tờ '...with air-to-air intercooled'), coolant '55(engine' (tờ '55(engine only) L'); thiếu dòng điện 1312.2 A, tiêu hao ESP
+voltgent	1162	VC1875-6	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8ea62b6b2c.pdf	34	0		cắt chữ: asp 'Turbocharged and Low' (tờ '...Low Temperature Aftercooled'); thiếu dòng điện 2460.3 A, Container 6058×2438×2896/15350 kg
+voltgent	1267	VM3863-6D	https://www.voltgent.com/data/upload/main/ueditor/20260915/6aa8d665498de.pdf	35	0		cắt chữ: asp 'Turbocharger and' (tờ '...and intercooled'); thiếu: starter '2X9 kW', Container 12192×2438×2896/29100 kg
+pauway-tianjin	1004	PWM1250	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1250.pdf	31	0		cover ghi 'PRP 900kW / 1125kW' (ô kW thứ hai là kVA gõ nhầm) nên công suất không nạp; thiếu: công suất, điện áp/dòng điện, vỏ container 6058×2438×2896 / 12000 kg
+pauway-tianjin	1201	PWP88	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP88.pdf	41	0		thiếu: bản vỏ 2480×1050×1600 mm / 1600 kg
+pauway-tianjin	1209	PWP198	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP198.pdf	40	0		thiếu: kích thước máy trần '2400×800×1500mm' (nhãn tiếng Anh 'Overall Dimensions'), bản vỏ 3380×1150×1800/2550 kg
+pauway-tianjin	1220	PWP342	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP342.pdf	36	0		thiếu: kích thước/khối lượng 2650×900×1650/2900 kg, bản vỏ 3980×1450×2250/3680 kg (nhãn tiếng Anh)
+pauway-tianjin	1287	PWY425	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY425.pdf	39	0		thiếu: dung tích 12.16, coolant (ô trống trên tờ), bản vỏ 4350×1380×2250/4200 kg, container
+pauway-tianjin	1293	PWY688	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY688.pdf	40	0		thiếu: nén 14:01, bản vỏ 5150×2000×2600/5750 kg, container
+pauway-tianjin	1003	PWM1125M	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1125M.pdf	33	0		thiếu: PRP NA; kích thước container 6058×2438×2896/12000 kg
+pauway-tianjin	1241	PWP1875	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP1875.pdf	40	0		thiếu: container 40ft 12192×2438×2896/20100 kg
+pauway-tianjin	1319	PWY4100	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4100.pdf	40	0		thiếu: kích thước máy trần 8500×3150×3600 mm, container tuỳ chỉnh 13500×3000×3700/32500 kg
+pauway-tianjin	1339	PWY550-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY550-60.pdf	37	0		thiếu: công suất PRP 400kW/450kVA, ESP 440kW/500kVA (reader không nạp); lưu ý tờ tự mâu thuẫn: tiêu hao 100% 214.9 L/h so với 75% 81.7 L/h (nạp đúng như tờ); bản vỏ 4750×1680×2400/5560 kg, container
+pauway-tianjin	1132	PWC155-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC155-60.pdf	41	0		thiếu: bản vỏ 3300×1100×1900/1970 kg
+pauway-tianjin	1336	PWY350D-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY350D-60.pdf	40	0		thiếu: dung tích 10.34 (không đơn vị), hãng đầu phát EVOTEC, bản vỏ 4000×1380×2350/4010 kg
+pauway-tianjin	1158	PWC475D-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWC475D-60.pdf	41	0		thiếu: bản vỏ 4630×1660×2250/4900 kg
+pauway-tianjin	1248	PWP825-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWP825-60.pdf	41	0		thiếu: bản vỏ 5900×2000×2600/6400 kg
+pauway-tianjin	1347	PWY1250-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY1250-60.pdf	41	0		thiếu: container 40ft 12192×2438×2896/16870 kg
+pauway-tianjin	1021	PWM1875-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWM1875-60.pdf	40	0		thiếu: dung tích 57.2 (không đơn vị), container 12192×2438×2896/19500 kg
+pauway-tianjin	1354	PWY4500-60	http://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWY4500-60.pdf	36	0		thiếu: kích thước máy trần 8500x3150x3600mm (viết chữ x thường), exhFlow/exhTemp trống trên tờ
+pauway-tianjin	1432	PWSC550	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC550.pdf	26	0		thiếu: công suất cơ bản 400kW/500kVA, dự phòng 440kW/550kVA, hãng đầu phát PAUWAY PA318E (cột 基本功率 chưa được coi là prime), bản vỏ 4750×1680×2400/4450 kg
+pauway-tianjin	1367	PWSC28G	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC28G.pdf	37	0		thiếu: công suất cơ bản 20kW/25kVA (chỉ nạp dự phòng 22/28), bản vỏ 2200×1000×1800/1150 kg
+pauway-tianjin	1382	PWSC69	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC69.pdf	37	0		thiếu: công suất cơ bản 50kW/63kVA, bản vỏ 2450×1000×1800/1350kg
+pauway-tianjin	1397	PWSC138E	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC138E.pdf	37	0		thiếu: công suất cơ bản 100kW/125kVA, bản vỏ 3300×1100×1900/2100kg
+pauway-tianjin	1412	PWSC275E	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC275E.pdf	37	0		thiếu: công suất cơ bản 200kW/250kVA, bản vỏ 3800×1300×2250/3050kg
+pauway-tianjin	1427	PWSC413X	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC413X.pdf	37	0		thiếu: công suất cơ bản (prime), bản vỏ
+pauway-tianjin	1444	PWSC1100	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC1100.pdf	37	0		thiếu: công suất cơ bản (prime), bản vỏ
+pauway-tianjin	1460	PWSC3000	https://www.pauway.cn/wp-content/themes/PAUWAY/pdf/PWSC3000.pdf	37	0		thiếu: công suất cơ bản (prime), bản vỏ
