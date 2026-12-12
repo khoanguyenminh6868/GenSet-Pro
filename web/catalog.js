@@ -2232,18 +2232,25 @@
   // build of its own, all different (one open, one enclosed); else nothing for that key. Then: each value the first reading did not
   // keep → `{ ...spec, build }`; a value it kept whose title names no build but the header lines do (two-tier, lineBuilds) →
   // `{ ...spec, build, same: true }` (the same value, its build). A key with one value whose title names its build itself: nothing.
+  // The same cell may come under the title of another header line ("Weight" of the first reading, "Kg" of the unit line under it in
+  // the second, jet-power): a value of the first reading matches the second reading's value of the same cell text when exactly one
+  // has that text; the first reading's label is kept.
   function encExtra(old, two) {
     const out = [], eq = (a, b) => a.key === b.key && a.label === b.label && a.value === b.value;
     for (const k of ENC_KEYS) {
       const O = old.filter((x) => x.key === k), E = two.filter((x) => x.key === k);
       if (E.length < 2 && !E.some((x) => x.build && !buildOf(x.label))) continue;
-      if (!O.every((x) => E.some((y) => eq(x, y)))) continue;
+      const partner = (o) => E.find((y) => eq(o, y)) || (E.filter((y) => y.value === o.value).length === 1 ? E.find((y) => y.value === o.value) : null);
+      const pairs = O.map((o) => [o, partner(o)]);
+      if (pairs.some(([, y]) => !y) || new Set(pairs.map(([, y]) => y)).size !== pairs.length) continue;
       const bs = E.map((x) => x.build || buildOf(x.label));
       if (bs.some((b) => !b) || new Set(bs).size !== bs.length) continue;
+      // A kept value whose own title names a build other than the one the second reading gives it: nothing for the key.
+      if (pairs.some(([o, y]) => buildOf(o.label) && buildOf(o.label) !== bs[E.indexOf(y)])) continue;
       E.forEach((x, i) => {
-        const o = O.find((y) => eq(x, y));
+        const o = pairs.find(([, y]) => y === x)?.[0];
         if (!o) out.push({ ...x, build: bs[i] });
-        else if (!buildOf(o.label)) out.push({ ...x, build: bs[i], same: true });
+        else if (!buildOf(o.label)) out.push({ ...o, build: bs[i], same: true });
       });
     }
     return out;

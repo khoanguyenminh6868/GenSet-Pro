@@ -68,6 +68,13 @@ test("gtl-power n101: \"Open Genset | Silent Genset\" trên \"Dimension(mm) | we
   assert.deepEqual(builds(o, "dims"), ["enclosed=6058*2438*2591", "open=5000*2060*2500"]);
 });
 
+test("jet-power n129: lượt hai đọc cùng ô dưới nhãn dòng đơn vị (\"Kg\") — ghép theo chữ ô, giữ nhãn cũ \"Weight\"", () => {
+  const o = rec("jet-power", 129, byLine("| P-10 | 10 | 8 | 9 | 7 | 403A-11G1 |"));
+  assert.deepEqual(o.specs.filter((x) => x.key === "weight").map((x) => `${x.label}=${x.value}`), ["Weight=352"]);
+  assert.deepEqual(builds(o, "weight"), ["enclosed=552", "open=352"]);
+  assert.deepEqual(o.encSpecs.filter((x) => x.same && x.key === "weight").map((x) => x.label), ["Weight"]);
+});
+
 test("kaihua n119 / penlucky n101: \"Dimension mm Open Type | Soundproof Type\" → ô chỉ ghi bản là kích thước bản đó", () => {
   const o = rec("penlucky", 101, byLine("| PLY45 | 45 | 40 | YC4D60-D21 |"));
   assert.deepEqual(builds(o, "dims"), ["enclosed=2400*1000*1500", "open=1800*750*1200"]);
