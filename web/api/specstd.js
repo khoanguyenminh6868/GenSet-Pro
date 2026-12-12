@@ -73,8 +73,62 @@ async function metaOf(req, res, qs) {
   return res.json(!x ? null : "data" in x ? x.data ?? null : { state: x.state ?? null, at: x.at ?? null, commit: x.commit ?? null });
 }
 
+// Tab "Tổ máy" của Danh mục (tab-to-may, Khoa duyệt 12/12/2026): MỘT model tổ máy của MỘT NCC. Doc tổ máy là một dòng mỗi NCC
+// (`genset:<NCC>`, mọi model bên trong `data.models`, tới ~1,2 MB ở NCC lớn), nên xin đúng nhánh của model bằng đường dẫn JSON có
+// khoá trong ngoặc kép (khoá model có "-", "/", ".", "★"…): Supabase → Vercel chỉ một model. PostgREST báo lỗi 400 hoặc trả null cho
+// nhánh đó (khoá có ký tự đường dẫn không nhận) thì đọc cả doc của NCC rồi lấy model (`via: "doc"`): chậm hơn, không sai.
+// GET ?part=genset&sid=<NCC>&key=<khoá model> → { id, hash, key, model, fields, via } | null. Mỗi mục giữ như KEEP + `src` chỉ
+// { n, table, row } (vị trí nguồn để trang ghi "Nguồn [n]"; không chữ nguồn `raw`, không câu trích: SHOW_SRC).
+const SID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
+export function gensetQueryOf(q) {
+  const sid = String(q.sid ?? ""), key = String(q.key ?? "");
+  if (!SID_RE.test(sid)) return { error: "sid" };
+  // Khoá model: chữ của catalog.js keyOf (không dấu cách); chặn ngoặc kép / ký tự điều khiển (không nhúng được vào đường dẫn JSON).
+  if (!key || key.length > 200 || /["\\\u0000-\u001f]/.test(key)) return { error: "key" };
+  const id = `genset:${sid}`, base = `id=eq.${encodeURIComponent(id)}&hash=neq.gone`;
+  return { sid, key, id, qs: `select=id,hash,m:data->models->${encodeURIComponent(`"${key}"`)}&${base}`, whole: `select=id,hash,models:data->models&${base}` };
+}
+const srcSlim = (s) => (s && typeof s === "object" ? Object.fromEntries(["n", "table", "row"].filter((k) => s[k] !== undefined).map((k) => [k, s[k]])) : undefined);
+export function gensetModelOf(x, m, key, via) {
+  if (!x || !m || typeof m !== "object" || !m.fields || typeof m.fields !== "object") return null;
+  const fields = {};
+  for (const [f, items] of Object.entries(m.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => { const o = slim(it); const s = srcSlim(it?.src); if (o && typeof o === "object" && s) o.src = s; return o; });
+  return { id: x.id, hash: x.hash, key, model: m.model ?? null, fields, via };
+}
+async function gensetOf(req, res, q) {
+  const read = async (qs) => {
+    const r = await fetch(`${SB_URL}/rest/v1/spec_std?${qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization } });
+    if (r.status === 401) return { status: 401 };
+    if (!r.ok) return { status: r.status };
+    const rows = await r.json().catch(() => null);
+    return Array.isArray(rows) ? { rows } : { status: 502 };
+  };
+  let a;
+  try { a = await read(q.qs); } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+  if (a.status === 401) return res.status(401).json({ error: "read 401" });
+  res.setHeader("Cache-Control", "no-store");
+  if (a.rows) {
+    if (!a.rows.length) return res.json(null); // NCC không có doc tổ máy
+    const hit = gensetModelOf(a.rows[0], a.rows[0].m, q.key, "model");
+    if (hit) return res.json(hit);
+  } else if (a.status !== 400) return res.status(502).json({ error: `read ${a.status}` });
+  // Đường dẫn JSON không dùng được (400) hoặc trả null: cả doc của NCC.
+  let b;
+  try { b = await read(q.whole); } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+  if (b.status === 401) return res.status(401).json({ error: "read 401" });
+  if (!b.rows) return res.status(502).json({ error: `read ${b.status}` });
+  const x = b.rows[0];
+  return res.json(x ? gensetModelOf(x, x.models?.[q.key], q.key, "doc") : null);
+}
+
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).end();
+  if (req.query?.part === "genset" && (req.query.sid != null || req.query.key != null)) {
+    const q = gensetQueryOf(req.query);
+    if (q.error) return res.status(400).json({ error: q.error });
+    if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+    return gensetOf(req, res, q);
+  }
   if (req.query?.meta != null) {
     const qs = metaQuery(String(req.query.meta));
     if (!qs) return res.status(400).json({ error: "meta" });

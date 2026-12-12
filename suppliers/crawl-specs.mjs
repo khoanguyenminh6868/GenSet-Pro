@@ -524,8 +524,18 @@ export function tablesOf(text) {
     const sheet = (ls) => { const k = ls.filter((l) => LABEL.test(l) && /\d/.test(l) && l.length < 200); return k.length >= 4 && k.filter((l) => POWER.test(l)).length >= 2 ? k : null; };
     // Under "Related Products" the page repeats the spec lines of OTHER models (keypower.com: 8 lines of its own, then 8
     // more sets). When the lines above that heading are a sheet by themselves, only they are this page's model.
+    // A page whose own sheet writes a rating "N.A." ("Prime Power (kW/kVA): N.A.", keypower 77432608: 67 machine pages) has
+    // too few lines with a figure above that heading to be a sheet alone, and the whole page was read: the other models'
+    // lines came in and their ratings filled the blank one (KP-C687S prime 20/25 of KP-C25P). So when the page is a sheet
+    // and at least one of its spec lines stands ABOVE the heading, the lines from the heading on are left out (gas page
+    // KPG-C500P: "Engine Model: K19N-G4", "Frequency: 50Hz" above, then the HMT13F set's "Prime Power Rating: 250kW";
+    // elitech-power n112: only "Model: EPS400VVA-3S | 400kVA | …" above, then "Power(kVA): 125.0" of a YTO set).
+    // A page where the heading stands before all its spec lines (a menu, a side bar: victory-generator, wagna-power n103)
+    // is read whole, as before: its sheet is below the heading. Tables of "|" lines are not touched.
     const rel = lines.findIndex((l) => /^related products?:?$/i.test(l.trim()));
-    const spec = (rel > 0 && sheet(lines.slice(0, rel))) || sheet(lines);
+    const whole = sheet(lines), above = rel > 0 ? lines.slice(0, rel) : [];
+    const mine = whole && whole.filter((l) => above.includes(l));
+    const spec = (rel > 0 && sheet(above)) || (mine && mine.length >= 1 ? mine : whole);
     if (spec) out.push({ header: [], rows: [...new Set(spec)], sheet: true });
   }
   return [...out, ...cut];

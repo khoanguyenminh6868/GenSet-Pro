@@ -45,9 +45,11 @@ test("nhãn: khớp hẹp, không lẫn khí xả / khí nạp / gió két / gi�
   };
   for (const [k, labels] of Object.entries(want)) for (const l of labels) assert.equal(CAT.specKey(l), k, l);
   // Giữ y khoá cũ (khoá cũ đang đọc ra số ở các nhãn này): gió làm mát đầu phát, ổn định điện áp, khởi động, dung tích.
-  const keep = { "Cooling Air Flow": "airflow", "Cooling Air Flow 60 Hz": "airflow", "Alternator fan air flow": "airflow", "电压调整范围： Voltage regulation range": "vreg",
+  const keep = { "Cooling Air Flow": "airflow", "Cooling Air Flow 60 Hz": "airflow", "Alternator fan air flow": "airflow",
     "Voltage regulation": "vreg", "Starting motor capactiy (V.kw)": "start", "排气量 (L)": "disp", "排气量": "disp", "Cranking Motor Voltage": "elecv", "Over Speed": "overspeed" };
   for (const [l, k] of Object.entries(keep)) assert.equal(CAT.specKey(l), k, l);
+  // sua-3-nhan-thong-so câu 3 (Khoa duyệt 12/12/2026): chữ Hán 电压调整范围 = dải chỉnh, thắng chữ Anh "regulation" (trước đó `vreg`).
+  assert.equal(CAT.specKey("电压调整范围： Voltage regulation range"), "vAdjust");
   // Không là trường mới: nhãn mơ hồ / thứ khác (không khoá hoặc khoá khác, nhưng không phải khoá mới).
   for (const l of ["Engine air flow", "Exhaust air flow (m3/min)", "Max. Combustion Air Intake Restriction", "External Restriction to Cooling Airflow:", "Available restriction on air flow (mm H2O)",
     "Exhaust Gas Recirculation 1 Temperature", "AIN24 Exhaust Temp.", "After Treatment Exhaust Gas Temperature*", "Start Relay Output", "Time of starter power up", "Max.directly-starting Motor (kW)",

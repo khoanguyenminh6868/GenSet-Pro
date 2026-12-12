@@ -14,6 +14,7 @@ on:
       - "web/spec-norm.js"
       - "web/spec-std.js"
       - "web/api/specstd.js"
+      - "web/to-may.js"
       - "web/test/spec-norm.test.mjs"
       - ".github/workflows/test-suppliers.yml"
       - "!**/CLAUDE.md"

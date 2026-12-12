@@ -126,3 +126,47 @@ test("Dấu phiên bản (Q1 bước 5): ?meta=1 → cả dấu, ?meta=head → 
   assert.equal(reads().length, n);
   status = 500; assert.equal((await get({ meta: "1" })).statusCode, 502);
 });
+
+// Tab Tổ máy (tab-to-may, Khoa 12/12/2026): ?part=genset&sid=&key= → một model của doc genset:<NCC>.
+const GDOC = { id: "genset:acepow-fuan", hash: "hg", models: { "APC-145": { model: "APC-145", fields: {
+  power: [{ value: { rating: "prime", kva: 180, kw: 145, hz: 50 }, raw: "180", suppliers: 1, src: { supplierId: "acepow-fuan", n: 154, table: 72, row: 15 } }],
+  voltage_adjust_range: [{ value: 5, unit: "%", cond: { op: "≥" }, raw: "≥5%", suppliers: 1, src: { supplierId: "acepow-fuan", n: 154, table: 72, row: 16 } }] } } } };
+const WANT = { id: "genset:acepow-fuan", hash: "hg", key: "APC-145", model: "APC-145", fields: {
+  power: [{ value: { rating: "prime", kva: 180, kw: 145, hz: 50 }, suppliers: 1, src: { n: 154, table: 72, row: 15 } }],
+  voltage_adjust_range: [{ value: 5, unit: "%", cond: { op: "≥" }, suppliers: 1, src: { n: 154, table: 72, row: 16 } }] } };
+test("Tổ máy: xin đúng nhánh của model (đường dẫn JSON khoá trong ngoặc kép), bỏ chữ nguồn, nguồn chỉ n / bảng / dòng", async () => {
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response(JSON.stringify([{ id: GDOC.id, hash: GDOC.hash, m: GDOC.models["APC-145"] }]), { status: 200 }) : null);
+  const r = await get({ part: "genset", sid: "acepow-fuan", key: "APC-145" });
+  assert.equal(r.statusCode, 200);
+  assert.deepEqual(r.jsonBody, { ...WANT, via: "model" });
+  const p = new URLSearchParams(reads().at(-1).search);
+  assert.equal(p.get("select"), 'id,hash,m:data->models->"APC-145"');
+  assert.equal(p.get("id"), "eq.genset:acepow-fuan");
+  assert.equal(p.get("hash"), "neq.gone");
+  assert.equal(reads().length, 1, "một lượt đọc");
+  assert.equal(reads().at(-1).headers.Authorization, "Bearer member-token");
+});
+test("Tổ máy: PostgREST trả 400 hoặc null cho nhánh → đọc cả doc của NCC, lấy model (via: doc); NCC / model không có → null", async () => {
+  for (const first of [() => new Response(JSON.stringify({ message: "bad path" }), { status: 400 }), () => new Response(JSON.stringify([{ id: GDOC.id, hash: GDOC.hash, m: null }]), { status: 200 })]) {
+    db.calls.length = 0;
+    db.override = async (req) => {
+      if (req.u.pathname !== "/rest/v1/spec_std") return null;
+      return req.u.searchParams.get("select").includes("models->") ? first() : new Response(JSON.stringify([{ id: GDOC.id, hash: GDOC.hash, models: GDOC.models }]), { status: 200 });
+    };
+    const r = await get({ part: "genset", sid: "acepow-fuan", key: "APC-145" });
+    assert.deepEqual(r.jsonBody, { ...WANT, via: "doc" });
+    assert.equal(new URLSearchParams(reads().at(-1).search).get("select"), "id,hash,models:data->models");
+    assert.equal(reads().length, 2);
+    assert.equal((await get({ part: "genset", sid: "acepow-fuan", key: "KHONG-CO" })).jsonBody, null);
+  }
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("[]", { status: 200 }) : null);
+  assert.equal((await get({ part: "genset", sid: "khong-co", key: "X" })).jsonBody, null);
+});
+test("Tổ máy: sid / key sai → 400 không đọc; thiếu token 401; Supabase lỗi → 502", async () => {
+  for (const q of [{ part: "genset", sid: "A B", key: "X" }, { part: "genset", sid: "ok", key: "" }, { part: "genset", sid: "ok", key: 'a"b' }, { part: "genset", sid: "ok" }, { part: "genset", key: "X" }, { part: "genset", sid: "ok", key: "x".repeat(201) }])
+    assert.equal((await get(q)).statusCode, 400, JSON.stringify(q));
+  assert.equal((await get({ part: "genset", sid: "ok", key: "X" }, null)).statusCode, 401);
+  assert.equal(reads().length, 0);
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("x", { status: 500 }) : null);
+  assert.equal((await get({ part: "genset", sid: "ok", key: "X" })).statusCode, 502);
+});

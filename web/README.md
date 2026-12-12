@@ -5,7 +5,7 @@ One page (`index.html`) plus `shim.js`, which provides `window.claude.use()` on 
 | Capability | Here |
 | --- | --- |
 | `db` | Supabase table `docs` (one row per document, live updates via Realtime) |
-| sign-in | Supabase Auth with Google; only emails in `members` get in |
+| sign-in | Supabase Auth with Google; only emails in `members` get in. Shared with admin.247power.store (own user list): without a session `shim.js` (`sso`) asks Google silently before showing the button; cookie `tq_google` on `.247power.store` holds only an e-mail hint. Test: `test/shim-sso.test.mjs` |
 | files (`/_blob/<id>`) | Supabase Storage bucket `blobs` (`api/blob.js` redirects); only fonts and files added from the page |
 | tender files (`/_gh/<asset id>`) | GitHub Releases `hsmt-<TBMT>` of this repo, streamed by `api/gh.js` |
 | uploads for the bot | Supabase Storage bucket `scratch` (`api/scratch.js`), deleted after the bot's round |
