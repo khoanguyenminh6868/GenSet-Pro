@@ -5,4 +5,4 @@
 - T1: `suppliers/tang-toc-to-may.test.mjs` so `lister` / `sortRows` với bản cũ chép nguyên (+ ca structured clone). T2: viền ô lọc + "Xoá lọc" theo ngay chữ gõ.
 - Kiểm: 43.418 dòng chỉ mục qua clone = indexOf, uses dùng chung; `to-may-worker.spec.mjs` 5/5 (worker mới / bản lưu cắt 5 dòng → dùng / băm lệch / bản lưu cũ / không worker / worker cũ / to-may.js lỗi); Playwright 344 xanh, hỏng chỉ ca tải tệp (hỏng như main).
 - Chờ Khoa: không. Q2 chưa làm (theo điều phối), Q3 giữ nút.
-- Bị chặn: không.
+- Bị chặn: gửi tin về phiên điều phối bị từ chối (phiên đám mây không được nhắn phiên chạy trên máy Khoa); không lách, báo qua tệp này.
