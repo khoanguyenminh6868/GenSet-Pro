@@ -10,28 +10,28 @@
  },
  "keys": {
   "fuel": {
-   "n": 16476,
+   "n": 17357,
    "valuePct": 100,
    "missingPct": {
-    "load": 65,
-    "unit": 6.2,
+    "load": 61.7,
+    "unit": 5.9,
     "number": 0,
     "ambiguous": 0.1
    }
   },
   "fuel75": {
-   "n": 1870,
+   "n": 2701,
    "valuePct": 99.9,
    "missingPct": {
-    "unit": 7.4,
+    "unit": 5.1,
     "value": 0.1
    }
   },
   "fuel50": {
-   "n": 1370,
+   "n": 2199,
    "valuePct": 99.9,
    "missingPct": {
-    "unit": 9.7,
+    "unit": 6,
     "value": 0.1
    }
   },
@@ -45,79 +45,79 @@
    }
   },
   "dims": {
-   "n": 26563,
+   "n": 27415,
    "valuePct": 100,
    "missingPct": {
-    "order": 53.7,
-    "enclosure": 84.6,
-    "unit": 29.5,
+    "order": 55.1,
+    "enclosure": 81.9,
+    "unit": 28.5,
     "ambiguous": 0.2
    }
   },
   "weight": {
-   "n": 22999,
+   "n": 23881,
    "valuePct": 100,
    "missingPct": {
-    "basis": 85,
-    "enclosure": 88.8,
-    "unit": 5.8,
+    "basis": 85.5,
+    "enclosure": 85.5,
+    "unit": 5.6,
     "ambiguous": 0.2
    }
   },
   "disp": {
-   "n": 15015,
+   "n": 15411,
    "valuePct": 99.2,
    "missingPct": {
     "number": 0.8,
-    "unit": 1.7
+    "unit": 1.6
    }
   },
   "bore": {
-   "n": 11159,
+   "n": 11612,
    "valuePct": 100,
    "missingPct": {
-    "unit": 22.9,
+    "unit": 22,
     "ambiguous": 0,
     "stroke": 1.2
    }
   },
   "cyl": {
-   "n": 18569,
+   "n": 19024,
    "valuePct": 100,
    "missingPct": {
-    "layout": 70.2,
+    "layout": 70.9,
     "value": 0
    }
   },
   "compr": {
-   "n": 3457,
+   "n": 3902,
    "valuePct": 100,
    "missingPct": {}
   },
   "speed": {
-   "n": 5026,
+   "n": 5485,
    "valuePct": 100,
    "missingPct": {
-    "unit": 12.8
+    "unit": 11.7
    }
   },
   "voltage": {
-   "n": 6153,
+   "n": 7032,
    "valuePct": 100,
    "missingPct": {
-    "unit": 7.8
+    "unit": 6.8
    }
   },
   "phase": {
-   "n": 5649,
+   "n": 6527,
    "valuePct": 100,
    "missingPct": {}
   },
   "pf": {
-   "n": 2453,
+   "n": 3332,
    "valuePct": 100,
    "missingPct": {
-    "ambiguous": 0.9
+    "ambiguous": 0.7
    }
   },
   "tank": {
@@ -131,12 +131,12 @@
    }
   },
   "engPower": {
-   "n": 8761,
+   "n": 9659,
    "valuePct": 99.9,
    "missingPct": {
-    "speed": 61.7,
-    "unit": 2.9,
-    "ambiguous": 1.3
+    "speed": 65.3,
+    "unit": 2.6,
+    "ambiguous": 1.2
    }
   },
   "emission": {
@@ -158,7 +158,7 @@
    "missingPct": {}
   },
   "bearing": {
-   "n": 873,
+   "n": 1332,
    "valuePct": 100,
    "missingPct": {}
   },
@@ -180,7 +180,7 @@
    }
   },
   "altitude": {
-   "n": 2,
+   "n": 461,
    "valuePct": 100,
    "missingPct": {}
   },
@@ -190,25 +190,25 @@
    "missingPct": {}
   },
   "exhTemp": {
-   "n": 651,
+   "n": 1101,
    "valuePct": 100,
    "missingPct": {}
   },
   "exhFlow": {
-   "n": 570,
+   "n": 1016,
    "valuePct": 100,
    "missingPct": {}
   },
   "backPress": {
-   "n": 543,
+   "n": 956,
    "valuePct": 100,
    "missingPct": {}
   },
   "intakeAir": {
-   "n": 758,
-   "valuePct": 89.6,
+   "n": 1102,
+   "valuePct": 92.8,
    "missingPct": {
-    "unitDoubt": 10.4
+    "unitDoubt": 7.2
    }
   },
   "coolAir": {
@@ -229,39 +229,39 @@
    "missingPct": {}
   },
   "vAdjust": {
-   "n": 134,
+   "n": 593,
    "valuePct": 100,
    "missingPct": {}
   }
  },
  "power": {
-  "n": 57008,
+  "n": 57470,
   "missingPct": {
-   "rating": 13.9,
-   "freq": 63.7,
+   "rating": 13.8,
+   "freq": 63.2,
    "value": 9.6
   }
  },
  "conflicts": {
   "cyl": {
    "before": 92,
-   "strict": 17,
-   "loose": 17
+   "strict": 16,
+   "loose": 16
   },
   "disp": {
-   "before": 418,
-   "strict": 166,
-   "loose": 164
+   "before": 424,
+   "strict": 160,
+   "loose": 158
   },
   "bore": {
-   "before": 242,
-   "strict": 54,
-   "loose": 79
+   "before": 243,
+   "strict": 52,
+   "loose": 75
   },
   "compr": {
-   "before": 125,
-   "strict": 81,
-   "loose": 81
+   "before": 139,
+   "strict": 83,
+   "loose": 83
   }
  }
 }

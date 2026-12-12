@@ -59,7 +59,7 @@ h3{font:600 14px/1.3 var(--f-body);margin:0}
 .btn.sm{padding:4px 9px;font-size:12.5px}
 .radios{gap:14px}.radios label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
 .cmprev{justify-content:space-between}.actbar .btn{padding:4px 9px;font-size:12.5px}
-.actrow{margin:14px 0 16px}.actrow.cfgact{margin:4px 0 0}.cfgsum{margin:0}#cfgExtra{min-height:0;height:calc(3em + 4px)}.cmprev .btn{display:inline-flex;align-items:center;gap:5px}
+.actrow{margin:14px 0 16px}.actrow.cfgact{margin:4px 0 0}#cfgExtra{min-height:0;height:calc(3em + 4px)}.cmprev .btn{display:inline-flex;align-items:center;gap:5px}
 .btn.danger{color:var(--rose)}
 /* Tab Giá gợi ý and Sổ báo giá: each kind of button its own colour (Khoa, 2026-11-10): thêm xanh lá, xem xanh dương, sửa tím, tỷ giá vàng, xoá đỏ. */
 .btn.tint{color:var(--tc);border-color:color-mix(in srgb,var(--tc) 55%,transparent);background:color-mix(in srgb,var(--tc) 12%,var(--panel))}.btn.tint:hover{border-color:var(--tc);background:color-mix(in srgb,var(--tc) 20%,var(--panel))}
@@ -281,9 +281,10 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 #drawer{position:fixed;top:0;right:0;bottom:0;width:min(1020px,100vw);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(0,0,0,.25);z-index:50;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .18s ease;padding-top:env(safe-area-inset-top,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 #drawer.open{transform:none}
 @media (prefers-reduced-motion:reduce){#drawer{transition:none}}
-.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
-.dhead .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
-.dhead .t h2{font-size:16px;overflow-wrap:anywhere}
+/* Tên gói nằm dưới nút X và trải hết bề ngang, chữ 14px để ít xuống dòng (Khoa, 2026-12-13). */
+.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:flex-start}
+.dhead .t{display:contents}.dhead #dmeta{flex:1 1 0;min-width:0}
+.dhead .t h2{order:1;flex:0 0 100%;font-size:14px;overflow-wrap:anywhere}
 .ccopy{display:inline-grid;place-items:center;width:18px;height:18px;padding:0;margin-left:4px;vertical-align:middle;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--dim);cursor:pointer;flex:none}.ccopy:hover{color:var(--fg);border-color:var(--violet)}
 .ccopy.cc-m{display:none}
 @media (max-width:640px){.ccopy.cc-d{display:none}.ccopy.cc-m{display:inline-grid}}
@@ -5056,7 +5057,8 @@ function cfgCtlMoreHtml(p) {
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
 // Baudouin, Kubota, Yanmar...) and engines whose source gives no make; Khác keeps only foreign makes. The list is web/catalog.js FOREIGN_ENGINE.
 // Tất cả is the default (Khoa, 2026-11-04; was Trung Quốc).
-const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "Trung Quốc"], ["g7", "G7"], ["g20", "G20"], ["other", "Khác"]];
+// G20 bỏ khỏi bộ chọn, "T.Quốc" cho vừa một dòng trên điện thoại (Khoa 13/12/2026); "Tất cả" vẫn theo G20 khi HSMT đòi (config-bot.mjs).
+const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "T.Quốc"], ["g7", "G7"], ["other", "Khác"]];
 const cfgOrigin = {};
 // Yêu cầu khác (Khoa, 2026-11-01): requirements typed here go with Gợi ý and Tìm NCC (configreq / findreq extra) and
 // are checked like the HSMT's own (config-prompt.md, find-prompt.md); the box starts with the last request's text.
@@ -5251,10 +5253,10 @@ const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpow
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
     + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
-  // PR 4: lượt cờ bật — ghi chú "Danh sách …" / "Không có model NCC nào đạt …" đứng đầu danh sách (cfgNotesHtml không lặp lại).
-  const run = cfgComposedRun(r), noWhole = run ? r.notes.find((n) => CFG_NO_WHOLE_NOTE.test(n)) : "";
-  const head = run ? h`${raw(noWhole ? h`<div class="note warn cfgnowhole"><b>${noWhole}</b></div>` : "")}<p class="muted small cfgwhole">${r.notes.find((n) => CFG_WHOLE_NOTE.test(n))}</p>` : "";
-  return cfgNamedHtml(r) + (r.summary ? h`<p class="cfgsum">${r.summary}</p>` : "") + head + '<div class="cfglist">' + r.configs.map((c, i) => {
+  // Khoa 13/12/2026: không in tóm tắt (r.summary) và hai ghi chú "Danh sách …" / "Không có model NCC nào đạt …" (dữ liệu vẫn giữ;
+  // cfgNotesList cũng bỏ hai ghi chú đó). `run` chỉ còn để vẽ chip loại.
+  const run = cfgComposedRun(r);
+  return cfgNamedHtml(r) + '<div class="cfglist">' + r.configs.map((c, i) => {
     const bad = (c.checks || []).some((x) => x.status === "not_met"), unclear = (c.checks || []).some((x) => (x.status !== "met" && x.status !== "confirm") || x.unverified);
     const cfm = (c.checks || []).some((x) => x.status === "confirm");
     const fit = bad ? ["Không đạt đủ", "bad"] : unclear ? ["Còn điểm chưa rõ", "warn"] : cfm ? ["Đạt, còn điểm cần NCC xác nhận", "cfm"] : ["Đạt mọi yêu cầu đã đọc", "ok"];
@@ -5362,7 +5364,7 @@ const cfgPartsHtml = (x) => (x.parts?.length ? h`<ul class="suplist">${raw(x.par
   const st = CFG_STATUS[p.status] || ["", "mut"];
   return h`<li class="small"><span class="chip ${st[1]}">${st[0]}</span> <b>${p.item || ""}</b>${p.offered ? `: ${p.offered}` : ""}${raw(cfgHintHtml(p))}${raw(cfgOptSrcHtml(p))}${raw(p.unverified ? ' <span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(SHOW_SRC && p.sourceQuote ? h`<div class="muted small">Nguồn${p.factSrc ? ` (trên trang ${p.factSrc.supplierId})` : ""}: <q>${p.sourceQuote}</q></div>` : "")}${raw(p.note ? h`<div class="muted small">${p.note}</div>` : "")}</li>`;
 }).join(""))}</ul>` : "");
-const cfgReqHtml = (r) => (r.requirements?.length ? h`<details><summary class="small">Yêu cầu đọc từ HSMT (${r.requirements.length})</summary><ul class="suplist">${raw(r.requirements.map((q) => h`<li class="small"><b>${q.item || ""}</b> ${q.requirement || ""}${raw(q.from === "user" ? ' <span class="chip mut">Yêu cầu khác</span>' : "")}${raw(q.level === "option" ? ' <span class="chip mut">Tùy chọn khi đặt hàng</span>' : "")}${raw(SHOW_SRC && q.quote ? h` <span class="muted">— <q>${q.quote}</q></span>` : "")}</li>`).join(""))}</ul></details>` : "");
+const cfgReqHtml = (r) => (r.requirements?.length ? h`<details><summary class="small">Yêu cầu đọc từ HSMT (${r.requirements.length})</summary><ul class="suplist">${raw(r.requirements.map((q) => h`<li class="small"><b>${q.item || ""}</b> ${q.requirement || ""}${raw(q.from === "user" ? ' <span class="chip mut">Yêu cầu khác</span>' : "")}${raw(q.level === "option" ? ' <span class="chip mut">Tùy chọn khi đặt hàng</span>' : "")}${raw(SHOW_SRC && q.quote ? h` <span class="muted">— <q>${q.quote}</q></span>` : "")}${raw(SHOW_SRC && q.byCode && q.quotes?.length ? q.quotes.map((x) => h` <span class="muted">‖ <q>${x}</q></span>`).join("") : "")}</li>`).join(""))}</ul></details>` : "");
 // Internet finds added to the catalog by config-bot.mjs (each checked with verify.mjs before it is added).
 const cfgAddedHtml = (r) => (r.catalogAdded?.length ? h`<div class="note"><b>Bổ sung vào danh mục nhà cung cấp từ internet</b><ul class="suplist">${raw(r.catalogAdded.map((a) => a.error
   ? h`<li class="small">${a.supplierId || ""}: chưa bổ sung — ${a.error}</li>`

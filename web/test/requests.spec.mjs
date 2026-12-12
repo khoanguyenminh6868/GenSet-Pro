@@ -43,6 +43,20 @@ test.describe("gói có tệp HSMT, bot đang chạy", () => {
     await expect(page.locator("#dbody [data-botwarn]")).toBeHidden();
   });
 
+  test("Gợi ý cấu hình: bộ chọn Xuất xứ không có G20, nằm một dòng trên điện thoại (Khoa 13/12/2026)", async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 800 });
+    await openApp(page, "#goi/" + RICH);
+    await openTab(page, "config");
+    const row = page.locator('#dbody .radios[aria-label="Xuất xứ động cơ"]'), labels = row.locator("label");
+    await expect(labels).toHaveText(["Tất cả", "T.Quốc", "G7", "Khác"]);
+    const tops = await labels.evaluateAll((l) => l.map((x) => Math.round(x.getBoundingClientRect().top)));
+    expect(new Set(tops).size, tops.join(", ")).toBe(1);
+    const title = await row.locator("b").boundingBox(), last = await labels.last().boundingBox();
+    expect(title.y + title.height).toBeGreaterThan(last.y); // tiêu đề cùng dòng với các lựa chọn
+    expect(last.x + last.width).toBeLessThanOrEqual(360);
+    await row.screenshot({ path: test.info().outputPath("xuat-xu.png") });
+  });
+
   test("Gợi ý cấu hình: chọn xuất xứ G7 + yêu cầu khác → configreq có origin, extra", async ({ page }) => {
     await openApp(page, "#goi/" + RICH);
     await openTab(page, "config");
