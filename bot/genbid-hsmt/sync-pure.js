@@ -1333,9 +1333,59 @@ const REQ_ROUND_MS = 5 * 60e3, REQ_ROUND_MIN = 3;
 const yieldPending = (sync, files) => !!(sync && sync.pending) || (Array.isArray(files) && files.length > 0);
 // Gói cũ cần đọc Chương V: gói máy phát có trang kết quả (url), thiếu chữ, chưa đọc HSMT lần nào (cache của history-config), chưa bị
 // đánh dấu không đọc được; mới nhất trước; tối đa max.
-function reqFillTargets(bidhist, anaIds, cache = {}, { reqIds = null, max = REQ_BACKFILL_MAX } = {}) {
-  return (bidhist || []).filter((d) => d && d.url && d.notifyNo && isGenset(d) && !cache[d.notifyNo] && !d.config?.unreadable && reqTextMissing(d, anaIds, reqIds))
-    .sort((a, b) => String(b.notifyNo).localeCompare(String(a.notifyNo))).slice(0, max);
+// slow: { <TBMT>: { n, at, why } } của máy này (tệp .genbid-reqslow.json): gói từng bị dừng vì "quá lâu" ở cuối hàng; n ≥ REQ_SLOW_MAX thì thôi.
+function reqFillTargets(bidhist, anaIds, cache = {}, { reqIds = null, max = REQ_BACKFILL_MAX, slow = null } = {}) {
+  const n = (d) => slow?.[d.notifyNo]?.n || 0;
+  return (bidhist || []).filter((d) => d && d.url && d.notifyNo && isGenset(d) && !cache[d.notifyNo] && !d.config?.unreadable && n(d) < REQ_SLOW_MAX && reqTextMissing(d, anaIds, reqIds))
+    .sort((a, b) => (n(a) ? 1 : 0) - (n(b) ? 1 : 0) || String(b.notifyNo).localeCompare(String(a.notifyNo))).slice(0, max);
+}
+// ---------- Ngân sách có hiệu lực CẢ TRONG MỘT gói (điều phối 12/12/2026: một gói scan 102 trang giữ Sync 43 phút) ----------
+// Gói đang đọc phải dừng khi hết giờ của lượt hoặc khi có Lấy tệp / Sync chờ; không ghi dở. Hết giờ (mà gói đã chạy đủ lâu) thì KHÔNG
+// tính lỗi đọc, ghi dấu "quá lâu" riêng ở máy này: xuống cuối hàng, quá REQ_SLOW_MAX lần thì thôi và ghi lý do.
+const REQ_SLOW_MAX = 2, REQ_SLOW_MIN_MS = 2 * 60e3, REQ_SCAN_FIND = 40, REQ_POLL_MS = 1000, REQ_YIELD_EVERY_MS = 15e3;
+const reqStopWhy = ({ now, until = Infinity, yieldNow = false }) => (now > until ? "hết giờ" : yieldNow ? "nhường" : "");
+// Dấu "quá lâu" sau một lần gói bị dừng: chỉ khi dừng vì hết giờ VÀ gói đã chạy ít nhất REQ_SLOW_MIN_MS (gói chỉ còn vài giây ngân sách
+// không bị tính oan). Trả slow mới (không sửa bản cũ) và mark (true: lần này có ghi dấu).
+function reqSlowMark(slow, key, { why, ranMs, at = "" }) {
+  const out = { ...(slow || {}) };
+  if (why !== "hết giờ" || !(ranMs >= REQ_SLOW_MIN_MS)) return { slow: out, mark: false };
+  const n = (out[key]?.n || 0) + 1;
+  out[key] = { n, at, why: n >= REQ_SLOW_MAX ? `quá lâu ${n} lần (mỗi lần quá ngân sách Sync), thôi đọc gói này` : `quá lâu ${n} lần, xếp cuối hàng` };
+  return { slow: out, mark: true };
+}
+// Chạy một việc đọc (done: Promise; kill: dừng nó) và dừng khi hết giờ / có việc chờ. now / sleep tiêm vào để test bằng đồng hồ giả.
+async function reqRunStoppable({ done, kill, now, sleep, until = Infinity, yieldIf = null, pollMs = REQ_POLL_MS, yieldEveryMs = REQ_YIELD_EVERY_MS }) {
+  let fin = false, value;
+  const w = Promise.resolve(done).then((v) => { fin = true; value = v; });
+  let lastY = now();
+  for (;;) {
+    await Promise.race([w, sleep(pollMs)]);
+    if (fin) return { value };
+    let y = false;
+    if (yieldIf && now() - lastY >= yieldEveryMs) { lastY = now(); y = !!(await yieldIf()); }
+    const why = reqStopWhy({ now: now(), until, yieldNow: y });
+    if (why) { w.catch(() => {}); kill(); return { stopped: why }; }
+  }
+}
+// Đọc lần lượt các tệp; trước MỖI tệp hỏi check() (trả "" hay lý do dừng); readOne có thể trả { stopped } (dừng giữa tệp).
+async function reqReadEach(items, readOne, check = null) {
+  const texts = [];
+  for (const it of items) {
+    const why = check ? await check() : "";
+    if (why) return { stopped: why };
+    const r = await readOne(it);
+    if (r && r.stopped) return { stopped: r.stopped };
+    texts.push(r);
+  }
+  return { texts };
+}
+// Tệp nén: đọc tối đa 6 tệp, tệp yêu cầu kỹ thuật (CFG_FILE_RE) trước. focus (chỉ phần bù Sync): có sẵn tệp Chương V / HSMT / yêu cầu
+// kỹ thuật thì CHỈ đọc các tệp đó, bỏ qua bản vẽ và tệp khác.
+function histArchivePick(files, { focus = false } = {}) {
+  const tech = (x) => (CFG_FILE_RE.test(path.basename(x)) ? 1 : 0);
+  const list = [...files];
+  if (focus && list.some(tech)) return list.filter(tech).slice(0, 6);
+  return list.sort((a, b) => tech(b) - tech(a)).slice(0, 6);
 }
 // Chữ yêu cầu từ thông báo mời thầu mà Sync đã đọc (notice/<TBMT>.chapters, các chương webform): chỉ Chương V (yêu cầu về kỹ thuật),
 // tóm tắt như history-config (config.text). null khi gói không có chương V đọc được. Không mở thêm trang, không AI.
@@ -1564,7 +1614,7 @@ function investorDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10",
 }
 
 module.exports = {
-  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_ROUND_MIN, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
+  hasReqOrigin, reqTextMissing, reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_ROUND_MIN, REQ_SLOW_MAX, REQ_SLOW_MIN_MS, REQ_SCAN_FIND, REQ_POLL_MS, REQ_YIELD_EVERY_MS, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_RETRY_DAYS, INVESTOR_MORE_MAX, investorMarkKey, investorMarkOf, isInvestorMark, investorMarksOnly, investorFailWhy, investorStep, INVESTOR_STOP_HOURS, investorLookupComplete, investorIsIndividual, investorKindUnknown, INVESTOR_LIST_URL, investorId, officePhoneOf, officeWebOf, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,

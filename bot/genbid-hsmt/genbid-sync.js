@@ -62,7 +62,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
-  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
+  reqFillTargets, REQ_BACKFILL_MAX, REQ_UNREADABLE_TRIES, REQ_ROUND_MS, REQ_SCAN_FIND, reqStopWhy, reqSlowMark, reqRunStoppable, reqReadEach, histArchivePick, yieldPending, investorRoundClean, noticeReqText, histFromFeed, histKeepFuller, histRoundDoc, histReadFromDocs, reqFailTally,
   INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
@@ -861,6 +861,7 @@ async function historyRound(page, { maxPages = 60, maxTenders = 2000 } = {}) {
 // Result: config {kvas: [{v, u}], text (the lines about power, engine, alternator, make, quantity), src, at} in
 // bidhist/<TBMT>, remembered in .genbid-histcfg.json (historyRound carries it over when it reads the tender again).
 const HISTCFG_FILE = path.join(ROOT, ".genbid-histcfg.json");
+const REQSLOW_FILE = path.join(ROOT, ".genbid-reqslow.json"); // { <TBMT>: { n, at, why } }: gói bị dừng vì "quá lâu" (hết giờ khi đang đọc), của máy này
 const REQFAIL_FILE = path.join(ROOT, ".genbid-reqfail.json"); // { <TBMT>: số lần tệp HSMT không tải được } của máy này
 
 // Windows tar.exe cannot open a path with Vietnamese letters: read a copy under a plain name. Archives (.zip, .rar, .7z)
@@ -881,16 +882,37 @@ function histFileText(f, tmp, depth = 0) {
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
-    if (archiveTooBig(plain)) return "";
-    const out = path.join(tmp, "x" + histTmpN++);
-    fs.mkdirSync(out, { recursive: true });
-    cp.spawnSync(TAR, ["-xf", plain, "-C", out], { encoding: "utf8", timeout: 120e3 });
-    return plainFiles(out).filter((x) => /\.(pdf|docx|xlsx|txt|zip|rar|7z)$/i.test(x)).sort((a, b) => (CFG_FILE_RE.test(path.basename(b)) ? 1 : 0) - (CFG_FILE_RE.test(path.basename(a)) ? 1 : 0))
-      .slice(0, 6).map((x) => histFileText(x, tmp, depth + 1)).join("\n");
+    const files = histUnpack(plain, tmp);
+    return files ? histArchivePick(files).map((x) => histFileText(x, tmp, depth + 1)).join("\n") : "";
   }
   return fileText(plain);
 }
-async function histReadConfig(ctx, page, d) {
+// Giải nén một tệp nén của HSMT → danh sách tệp đọc được (pdf / docx / xlsx / txt / nén); null khi tệp nén quá lớn / bị từ chối.
+function histUnpack(plain, tmp) {
+  if (archiveTooBig(plain)) return null;
+  const out = path.join(tmp, "x" + histTmpN++);
+  fs.mkdirSync(out, { recursive: true });
+  cp.spawnSync(TAR, ["-xf", plain, "-C", out], { encoding: "utf8", timeout: 120e3 });
+  return plainFiles(out).filter((x) => /\.(pdf|docx|xlsx|txt|zip|rar|7z)$/i.test(x));
+}
+// Bản của phần bù Chương V trong Sync (ro: { until, yieldIf, check }): dừng được giữa các tệp và giữa các trang OCR; scan trên
+// REQ_SCAN_FIND trang thì tìm Chương V trước (ocr-pdf.js --find, như lệnh specs); tệp nén có sẵn tệp Chương V / HSMT / yêu cầu kỹ thuật
+// thì bỏ qua bản vẽ. Trả chữ, hoặc { stopped } (không dùng chữ dở).
+async function histFileTextRo(f, tmp, ro, depth = 0) {
+  const ext = path.extname(f).toLowerCase();
+  fs.mkdirSync(tmp, { recursive: true });
+  const plain = path.join(tmp, "f" + histTmpN++ + ext);
+  fs.copyFileSync(f, plain);
+  if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
+    const files = histUnpack(plain, tmp);
+    if (!files) return "";
+    const r = await reqReadEach(histArchivePick(files, { focus: true }), (x) => histFileTextRo(x, tmp, ro, depth + 1), ro.check);
+    return r.stopped ? { stopped: r.stopped } : r.texts.join("\n");
+  }
+  if ((ext === ".pdf" || IMG_EXT.includes(ext)) && !READ.noOcr) return ocrTextStoppable(plain, REQ_SCAN_FIND, ro, path.basename(f));
+  return fileText(plain);
+}
+async function histReadConfig(ctx, page, d, ro = null) {
   const key = d.notifyNo;
   const known = (await hsmtText(key).catch(() => "")) || "";
   if (histPower(known).length) return histConfigOf(known, "HSMT trên web");
@@ -898,6 +920,7 @@ async function histReadConfig(ctx, page, d) {
   const n = await readNotice(ctx, page, { notifyNo: key, sourceUrl: histTbmtUrl(d.url) }, /^Chương\s+V\b/i);
   const web = n.chapters.map((c) => c.text).join("\n");
   if (histPower(web).length) return histConfigOf(web, "HSMT webform (" + n.chapters.map((c) => c.name.split(/[.:]/)[0]).join(", ") + ")");
+  if (ro) { const w = await ro.check(); if (w) return { stopped: w }; } // Sync: hết giờ / có việc chờ thì không mở trang tệp
   const f = await snippet(page, "files-extract.js");
   const pick = (f.files || []).filter((x) => CFG_FILE_RE.test(x.name.normalize("NFC")) && !CFG_SKIP_RE.test(x.name.normalize("NFC"))).slice(0, 2);
   if (!pick.length) return { kvas: [], text: "", src: (f.files || []).length ? "HSMT không có tệp yêu cầu kỹ thuật" : "không có tệp HSMT", at: now() };
@@ -907,9 +930,16 @@ async function histReadConfig(ctx, page, d) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(list, [`# ${key}`, ...pick.map((x) => `${x.id},${x.name}`)].join("\r\n"), "utf8");
   try {
-    ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", dir], 30);
+    // Sync: tải tệp không quá phần ngân sách còn lại (tối thiểu 1 phút), xong thì kiểm lại giờ trước khi đọc.
+    ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", dir], ro && Number.isFinite(ro.until) ? Math.max(1, Math.min(30, Math.ceil((ro.until - Date.now()) / 60e3))) : 30);
     const got = fs.existsSync(path.join(dir, key)) ? fs.readdirSync(path.join(dir, key)).filter((x) => !/^manifest\.csv$|\.part$/.test(x)) : [];
-    const text = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x"))).join("\n");
+    let text;
+    if (ro) {
+      if (got.length) { const w = await ro.check(); if (w) return { stopped: w }; }
+      const r = await reqReadEach(got, (x) => histFileTextRo(path.join(dir, key, x), path.join(dir, key, "_x"), ro), ro.check);
+      if (r.stopped) return { stopped: r.stopped }; // dừng giữa chừng: không dùng chữ dở, không ghi
+      text = r.texts.join("\n");
+    } else text = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x"))).join("\n");
     if (!got.length) return null; // download failed: try again next round
     return histConfigOf(text, `tệp HSMT: ${got.join(", ")}` + (text.trim().length < 200 ? " (bản scan, không đọc được chữ)" : ""));
   } finally { if (!opt("keep")) fs.rmSync(path.join(dir, key), { recursive: true, force: true }); fs.rmSync(list, { force: true }); }
@@ -926,14 +956,27 @@ async function historyConfigRound(page, ctx, { max = 2000, list = null, until = 
   const svc = (d) => /sửa\s*chữa|bảo\s*dưỡng|bảo\s*trì|đại\s*tu|thuê|phụ\s*tùng|vật\s*tư|tư\s*vấn/i.test(d.bidName);
   const todo = [...all.filter((d) => !svc(d)), ...all.filter(svc)].slice(0, max);
   log(`Cấu hình lịch sử: ${all.length} gói chưa rõ công suất, lượt này đọc ${todo.length}`);
-  let found = 0, done = 0, yielded = false;
+  let found = 0, done = 0, yielded = false, slowed = 0;
+  // Chế độ danh sách (Sync): ngân sách và việc chờ có hiệu lực cả TRONG một gói (điều phối 12/12/2026), không chỉ giữa hai gói.
+  const ro = list ? { until, yieldIf, check: async () => reqStopWhy({ now: Date.now(), until, yieldNow: !!(yieldIf && await yieldIf()) }) } : null;
   const outcomes = []; // chế độ danh sách (Sync): kết quả từng gói để đếm lỗi (reqFailTally)
   for (const d of todo) {
     if (Date.now() > until) break;
     // Chế độ danh sách chạy TRONG Sync: trước MỖI gói, có Lấy tệp / Sync đang chờ thì nhường (soát 12/12/2026 N1).
     if (list && yieldIf && await yieldIf()) { yielded = true; log("    nhường Lấy tệp / Sync đang chờ"); break; }
+    const gStart = Date.now();
     try {
-      const cfg = await histReadConfig(ctx, page, d);
+      const cfg = await histReadConfig(ctx, page, d, ro);
+      if (cfg?.stopped) {
+        // Gói dừng giữa chừng (hết giờ / có Lấy tệp, Sync chờ): không ghi gì, không tính lỗi đọc. Hết giờ sau khi đã chạy đủ lâu: dấu "quá lâu".
+        log(`    ${d.notifyNo}: dừng giữa chừng (${cfg.stopped}), không ghi`);
+        if (cfg.stopped === "nhường") yielded = true;
+        else if (!opt("dry")) {
+          const m = reqSlowMark(readJson(REQSLOW_FILE, {}), d.notifyNo, { why: cfg.stopped, ranMs: Date.now() - gStart, at: now() });
+          if (m.mark) { writeJson(REQSLOW_FILE, m.slow); slowed++; log(`    ${d.notifyNo}: ${m.slow[d.notifyNo].why}`); }
+        }
+        break;
+      }
       if (!cfg) { log(`    ${d.notifyNo}: chưa tải được tệp`); outcomes.push({ key: d.notifyNo, kind: "null" }); continue; }
       log(`    ${d.notifyNo}: ${cfg.kvas.length ? cfg.kvas.map((p) => p.v + " " + p.u).slice(0, 5).join(", ") : "không thấy công suất"} (${cfg.src})`);
       // Post the tender again with its config (the newest copy on the web, in case a history round just rewrote it).
@@ -966,12 +1009,12 @@ async function historyConfigRound(page, ctx, { max = 2000, list = null, until = 
       } catch (e) { log(`    ${k}: không ghi được dấu "không đọc được": ${e.message.split("\n")[0]}`); }
     }
   }
-  return `${done}/${todo.length} gói đã đọc HSMT, ${found} gói tìm được công suất${yielded ? " (nhường Lấy tệp / Sync)" : ""}`;
+  return `${done}/${todo.length} gói đã đọc HSMT, ${found} gói tìm được công suất${yielded ? " (nhường Lấy tệp / Sync)" : ""}${slowed ? ` (${slowed} gói quá lâu, xếp cuối hàng)` : ""}`;
 }
 // Sync: gói máy phát cũ (bidhist có trang kết quả) còn thiếu chữ yêu cầu → đọc Chương V, tối đa REQ_BACKFILL_MAX gói mỗi lần, hết thì thôi.
 async function reqBackfill(page, ctx) {
   const anaIds = new Set((await apiGet("?kind=stamps&coll=analysis")).map((x) => x.id)), reqIds = new Set((await apiGet("?kind=stamps&coll=reqtext")).map((x) => x.id));
-  const list = reqFillTargets((await allDocs("bidhist")).map((x) => x.data), anaIds, readJson(HISTCFG_FILE, {}), { reqIds });
+  const list = reqFillTargets((await allDocs("bidhist")).map((x) => x.data), anaIds, readJson(HISTCFG_FILE, {}), { reqIds, slow: readJson(REQSLOW_FILE, {}) });
   if (!list.length) return "";
   // Ngân sách 5 phút mỗi Sync; trước mỗi gói nhường nếu có Lấy tệp / Sync đang chờ (như lượt chủ đầu tư).
   const yieldIf = async () => yieldPending(await apiGet("?kind=sync").catch(() => null), await pendingFiles().catch(() => []));
@@ -1717,6 +1760,10 @@ const ocrErr = (s) => { const l = String(s).trim().split(/\r?\n/); return (l.fin
 function ocrText(f, find = 0, name = path.basename(f)) {
   const t0 = Date.now();
   const r = cp.spawnSync(process.execPath, [path.join(KIT, "ocr-pdf.js"), f, "--find", String(find)], { encoding: "utf8", maxBuffer: 256 << 20, timeout: 180 * 60e3 });
+  return ocrResult(r, f, t0, name);
+}
+// Kết quả một lần chạy ocr-pdf.js (r: status, stdout, stderr, error) → chữ; dùng chung cho ocrText và ocrTextStoppable.
+function ocrResult(r, f, t0, name) {
   const n = Number(((r.stderr || "").match(/OCR (\d+)\//) || [])[1] || 0);
   ocrPages += n;
   if (n) log(`    OCR ${n} trang (${Math.round((Date.now() - t0) / 1000)} s): ${path.basename(f)}`);
@@ -1733,6 +1780,17 @@ function ocrText(f, find = 0, name = path.basename(f)) {
   // Not silent any more (IB2600576655 e46, 20/11/2026): an OCR that failed and left nothing says so in the readNote.
   if (t.replace(/\s/g, "").length <= 40) readNote(name, ocrFailNote(err));
   return t;
+}
+async function ocrTextStoppable(f, find, ro, name = path.basename(f)) {
+  const t0 = Date.now();
+  const p = cp.spawn(process.execPath, [path.join(KIT, "ocr-pdf.js"), f, "--find", String(find)], { windowsHide: true });
+  const r = { stdout: "", stderr: "" };
+  p.stdout.on("data", (d) => (r.stdout += d)); p.stderr.on("data", (d) => (r.stderr += d));
+  const done = new Promise((res) => { p.on("close", (code) => { r.status = code; res(); }); p.on("error", (e) => { r.error = e; r.status = 1; res(); }); });
+  const kill = () => { if (IS_WIN && p.pid) cp.spawnSync("taskkill", ["/pid", String(p.pid), "/T", "/F"], { windowsHide: true }); else p.kill(); };
+  const res = await reqRunStoppable({ done, kill, now: Date.now, sleep: (ms) => new Promise((x) => setTimeout(x, ms)), until: ro.until, yieldIf: ro.yieldIf });
+  if (res.stopped) { log(`    OCR dừng (${res.stopped}) sau ${Math.round((Date.now() - t0) / 1000)} s: ${path.basename(f)}`); return { stopped: res.stopped }; }
+  return ocrResult(r, f, t0, name);
 }
 // How fileText reads (reset by the caller): noOcr (Publish, `publish-text`): PDFs through pdftotext only, scans and pictures
 // listed in needOcr instead of read (OCR waits for Phân tích, ocrHsmt); notes: why something was not read (password,

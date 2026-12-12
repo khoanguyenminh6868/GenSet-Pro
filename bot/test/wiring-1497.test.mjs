@@ -65,8 +65,8 @@ test("investorRoundClean: bỏ khoá theo mã của bản cũ (tried và skipped
 
 test("dây historyConfigRound: nhường trước mỗi gói, mọi nhánh đều ghi outcomes, báo lỗi cho reqFailTally", () => {
   const b = body("historyConfigRound");
-  assert.equal(count(b, "await yieldIf()"), 1);
-  assert.ok(b.indexOf("await yieldIf()") < b.indexOf("try {"), "yieldIf phải chạy trước khi đọc gói");
+  assert.equal(count(b, "if (list && yieldIf && await yieldIf()) {"), 1);
+  assert.ok(b.indexOf("if (list && yieldIf && await yieldIf()) {") < b.indexOf("try {"), "yieldIf phải chạy trước khi đọc gói");
   assert.match(b, /if \(list && yieldIf && await yieldIf\(\)\) \{[^}]*break;/);
   for (const kind of ["ok", "null", "thrown"]) assert.equal(count(b, `outcomes.push({ key: d.notifyNo, kind: "${kind}" })`), 1, kind);
   assert.match(b, /reqFailTally\(readJson\(REQFAIL_FILE, \{\}\), outcomes\)/);
