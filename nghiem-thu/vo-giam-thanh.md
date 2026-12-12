@@ -20,7 +20,7 @@
    VẪN đọc là khối lượng máy có vỏ (8 dòng); long-gen tương tự (khối lượng cạnh "40HQ" / "20\" container"), đúng brief (c). Đó là khối lượng máy
    đặt trong container, không phải vỏ cách âm riêng. Đề xuất: giữ (chữ nguồn), như soát #1498 câu 2.
 
-4. (PR 3) Các quy tắc tôi tự đặt trong `buildAsked` / `khoaRules` — đề xuất giữ cả, Khoa duyệt:
+4. (PR 3) Các quy tắc tôi tự đặt trong `buildAsked` / `khoaRules` — ĐIỀU PHỐI ĐÃ NHẬN CẢ 8 (12/12):
    a. Bản HSMT đòi đọc từ CHÍNH mục + mục "Vỏ cách âm" (canopy) + "Loại tổ máy" (genset_type); không đọc các mục khác (vd "Cấp bảo vệ vỏ IP23" của đầu phát).
    b. Chữ "máy có vỏ": "vỏ" + cách âm / giảm âm / giảm thanh / chống ồn, canopy, soundproof, sound attenuated, silent type. "giảm âm" / "cách âm" KHÔNG kèm "vỏ"
       không tính (bộ giảm âm ống xả, phòng cách âm); riêng đường cũ vẫn giữ luật cũ của chính mục ("cách âm" trơ).
