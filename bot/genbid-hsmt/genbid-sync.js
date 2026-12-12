@@ -10,6 +10,8 @@
 //   node genbid-sync.js history [--max N] [--pages N] [--full] [--profile hist]   every "máy phát điện" tender with its
 //                                                      bidders and prices into bidhist/<TBMT> (by hand only, not part of Sync)
 //   node genbid-sync.js history-config [--max N] [--profile x]   read the HSMT of past tenders that name no power (config)
+//   node genbid-sync.js reqfill [--last-sync S] [--force]  monthly: new results into bidhist + Chương V of generator tenders
+//                                                      still without requirement text (GenBid-Bot.ps1 starts it; no AI)
 //   node genbid-sync.js specs-plan (--key K | --file F) [--fake answers.json]   check only: Chương V in parts (and the join of fake answers)
 //   node genbid-sync.js specs [--max N] [--key K] [--model sonnet] [--profile x]   tenders without an analysis: Chương V to the
 //                                                      file list (tab Tổng quan) and its technical specs to analysis/<TBMT>
@@ -59,6 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
+  reqFillTargets, reqAiPending, monthlyDue,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -883,11 +886,12 @@ async function histReadConfig(ctx, page, d) {
     return histConfigOf(text, `tệp HSMT: ${got.join(", ")}` + (text.trim().length < 200 ? " (bản scan, không đọc được chữ)" : ""));
   } finally { if (!opt("keep")) fs.rmSync(path.join(dir, key), { recursive: true, force: true }); fs.rmSync(list, { force: true }); }
 }
-async function historyConfigRound(page, ctx, { max = 2000 } = {}) {
+// list: gói cho sẵn (reqfill: gói còn thiếu chữ yêu cầu) thay cho "gói chưa rõ công suất"; until: mốc giờ dừng (lượt có hạn).
+async function historyConfigRound(page, ctx, { max = 2000, list = null, until = Infinity } = {}) {
   const cache = readJson(HISTCFG_FILE, {});
   // --key <TBMT>: that tender only, read again even when done (to check a reading).
-  const key = typeof opt("key") === "string" ? opt("key") : "";
-  const all = (await allDocs("bidhist")).map((x) => x.data)
+  const key = typeof opt("key") === "string" && !list ? opt("key") : "";
+  const all = list || (await allDocs("bidhist")).map((x) => x.data)
     .filter((d) => d?.url && (key ? d.notifyNo === key : !cache[d.notifyNo] && isGenset(d) && histNeedsConfig(d)));
   // Supplies first: their prices are the ones Gợi ý giá đấu compares.
   const svc = (d) => /sửa\s*chữa|bảo\s*dưỡng|bảo\s*trì|đại\s*tu|thuê|phụ\s*tùng|vật\s*tư|tư\s*vấn/i.test(d.bidName);
@@ -895,6 +899,7 @@ async function historyConfigRound(page, ctx, { max = 2000 } = {}) {
   log(`Cấu hình lịch sử: ${all.length} gói chưa rõ công suất, lượt này đọc ${todo.length}`);
   let found = 0, done = 0;
   for (const d of todo) {
+    if (Date.now() > until) break;
     try {
       const cfg = await histReadConfig(ctx, page, d);
       if (!cfg) { log(`    ${d.notifyNo}: chưa tải được tệp`); continue; }
@@ -2468,16 +2473,70 @@ async function runFinish() {
   return lines.join("; ") || "không có kết quả";
 }
 
+// ---------- Bù nguồn "Yêu cầu kỹ thuật hay gặp" mỗi tháng (điều phối 12/12/2026; hàm thuần reqFillTargets / monthlyDue) ----------
+// GenBid-Bot.ps1 giao lượt "reqfill:<tháng>" ở làn trình duyệt khi không có Sync / Lấy tệp chờ. Lệnh tự xét lịch (monthlyDue), giữ
+// khoá reqfillround/current (hai máy không cùng làm), tối đa --budget-min phút (mặc định 20) rồi trả trình duyệt; lượt sau làm
+// tiếp. Bước 1 (một lần mỗi tháng): `history` đọc gói mới có kết quả vào bidhist (dừng sớm ở trang không có gì mới). Bước 2: đọc
+// Chương V (history-config) cho gói máy phát còn thiếu chữ yêu cầu, chưa đọc HSMT lần nào. Lỗi một gói: bản cũ giữ, lượt sau thử
+// lại; xác minh / CAPTCHA: dừng, máy đó thôi 12 giờ. KHÔNG gọi Claude: gói chưa có Phân tích chỉ được đếm (aiPending).
+//   node genbid-sync.js reqfill [--last-sync "<yyyy-MM-dd HH:mm>"] [--host X] [--budget-min 20] [--force]
+const REQFILL_FILE = path.join(ROOT, ".genbid-reqfill.json"); // { month, doneAt, nextAt } của máy này (GenBid-Bot.ps1 đọc)
+async function runReqFill() {
+  const host = typeof opt("host") === "string" ? opt("host") : (process.env.COMPUTERNAME || os.hostname()).replace(/[^A-Za-z0-9_\-]/g, "-");
+  const until = Date.now() + 60e3 * (Number(opt("budget-min")) || 20);
+  let round = (await doc("reqfillround", "current")) || null;
+  const lastSync = [typeof opt("last-sync") === "string" ? opt("last-sync") : "", readJson(SCHEDULE_FILE, {})?.last || ""].sort().pop();
+  const due = opt("force") ? { due: true, month: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7) } : monthlyDue({ round, host, lastSync });
+  const month = due.month;
+  if (!due.due) {
+    writeJson(REQFILL_FILE, { month, doneAt: round?.month === month && round?.doneAt ? round.doneAt : "", nextAt: new Date(Date.now() + 30 * 60e3).toISOString() });
+    return `Bù yêu cầu kỹ thuật: chưa tới lượt (${due.why})`;
+  }
+  if (round?.month !== month) round = { month };
+  await post([{ coll: "reqfillround", id: "current", data: { ...round, host, leaseUntil: new Date(until + 10 * 60e3).toISOString(), startedAt: now() } }]);
+  await new Promise((r) => setTimeout(r, 3000));
+  const back = await doc("reqfillround", "current");
+  if (back?.host !== host) return `Bù yêu cầu kỹ thuật: máy ${back?.host} đang làm, nhường`;
+  round = back;
+  const lines = [];
+  let stop = "";
+  const { ctx, page } = await openBrowser();
+  try {
+    if (!round.histAt) {
+      lines.push("lịch sử: " + (await historyRound(page, { maxPages: 60 })));
+      round.histAt = now();
+      await post([{ coll: "reqfillround", id: "current", data: round }]);
+    }
+    if (Date.now() < until) {
+      const anaIds = new Set((await apiGet("?kind=stamps&coll=analysis")).map((s) => s.id));
+      const list = reqFillTargets((await allDocs("bidhist")).map((d) => d.data), anaIds, readJson(HISTCFG_FILE, {}));
+      if (list.length) lines.push("Chương V: " + (await historyConfigRound(page, ctx, { list, until })));
+    }
+  } catch (e) {
+    if (!(e instanceof Captcha)) throw e;
+    stop = "muasamcong yêu cầu xác minh";
+  } finally { await ctx.close().catch(() => {}); }
+  // Còn lại sau lượt (gói đã đọc HSMT, có chữ hay không, vào cache nên không tính lại) + phần cần Claude.
+  const anaIds = new Set((await apiGet("?kind=stamps&coll=analysis")).map((s) => s.id)), bh = (await allDocs("bidhist")).map((d) => d.data);
+  const left = reqFillTargets(bh, anaIds, readJson(HISTCFG_FILE, {})).length, aiPending = reqAiPending(bh, anaIds);
+  const finished = !stop && !!round.histAt && left === 0;
+  await post([{ coll: "reqfillround", id: "current", data: { ...round, host, leaseUntil: now(), lastRunAt: now(), left, aiPending,
+    ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : {}) } }]);
+  writeJson(REQFILL_FILE, { month, doneAt: finished ? now() : "", nextAt: stop ? new Date(Date.now() + 12 * 3600e3).toISOString() : "" });
+  return `Bù yêu cầu kỹ thuật ${month}: ${lines.join("; ") || "không có gì mới"}; còn ${left} gói thiếu chữ; ${aiPending} gói chưa có Phân tích (cần Claude, chưa bật)${stop ? `; DỪNG: ${stop}` : ""}`;
+}
+
 // ---------- main ----------
 (async () => {
   let summary, code = 0;
-  const locked = cmd === "sync" || cmd === "files" || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
+  const locked = cmd === "sync" || cmd === "files" || cmd === "reqfill" || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
   if (locked && !takeLock()) { console.log("SUMMARY: Một lượt worker khác đang chạy (tệp khoá còn mới)."); process.exit(4); }
   try {
     if (cmd === "sync") summary = await runSync();
     else if (cmd === "files") summary = await runFiles();
     else if (cmd === "lamro") summary = await runLamro();
     else if (cmd === "history") summary = await runHistory();
+    else if (cmd === "reqfill") summary = await runReqFill();
     else if (cmd === "history-config") summary = await runHistoryConfig();
     else if (cmd === "specs") summary = await runSpecs();
     else if (cmd === "specs-plan") { // check, no Claude, nothing posted: how Chương V is split in parts (--key K | --file F); --fake F.json = answers of the parts (array) to join

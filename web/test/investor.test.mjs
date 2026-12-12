@@ -133,27 +133,30 @@ test("yêu cầu kỹ thuật: thêm Phân tích của gói ĐANG MỞ, mỗi g�
     o2: done({ highlights: [{ title: "G7", detail: "", quote: "Thương hiệu G7" }] }),
     // Phân tích chưa xong / lỗi: chưa có.
     o3: { status: "running" }, o4: { status: "error", error: "x" },
-    // Gói đã đóng có Phân tích: KHÔNG lấy từ Phân tích (chỉ gói đang mở).
-    c2: done({ restrictiveClauses: ["Xuất xứ G7"] }),
+    // Gói đã đóng có Phân tích (Phân tích lúc còn mở, hay bản `specs` của gói cũ): VẪN dùng (điều phối 12/12/2026).
+    c2: { ...done({ restrictiveClauses: ["Xuất xứ G7"] }), analyzedAt: "2026-11-20T00:00:00Z" },
   };
-  const docs = { ...D0, o2: doc("o2", { config: { text: "Động cơ G7" }, lots: [] }) };
+  const docs = { ...D0, c1: { ...D0.c1, at: "2026-11-26T08:00:00Z" }, o2: doc("o2", { config: { text: "Động cơ G7" }, lots: [] }) };
   const tenders = [t("o1"), t("o2"), t("o3"), t("o4"), t("o5"), t("cx", { open: true, cancelled: true })];
   const g = INV.build(tenders, docs, { analyses: (k) => ANA[k] || null }).find("Bệnh viện A");
   const D = INV.detail(g);
   const n = Object.fromEntries(D.reqs.map((r) => [r.id, r]));
-  // Có chữ: c1 (đã đóng), o1 (Phân tích), o2 (cả hai, một lần) → 3 gói.
-  assert.equal(D.withText.n, 3);
-  assert.equal(n.g7.n, 3); assert.equal(n.g7.open, 2); assert.equal(n.g7.closed, 1);
+  // Có chữ: c1 (đã đóng, Chương V), c2 (đã đóng, Phân tích), o1 (Phân tích), o2 (cả hai, một lần) → 4 gói.
+  assert.equal(D.withText.n, 4);
+  assert.equal(n.g7.n, 4); assert.equal(n.g7.open, 2); assert.equal(n.g7.closed, 2);
   assert.equal(n.eu.n, 1);
   // "Trung Quốc" chỉ có ở recommendation (lời khuyên của Agent): không tính.
   assert.equal(n.cn.n, 0);
   assert.deepEqual(D.reqSrc.open.ids.sort(), ["o1", "o2"]);
   assert.deepEqual(D.reqSrc.openAna.ids.sort(), ["o1", "o2"]);
-  assert.deepEqual(D.reqSrc.closed.ids, ["c1"]);
-  // o3, o4 (Phân tích chưa xong / lỗi), o5 (không có): chưa có Phân tích. Gói huỷ cx và gói đã đóng c2 không vào đây.
+  assert.deepEqual(D.reqSrc.closed.ids.sort(), ["c1", "c2"]);
+  assert.deepEqual(D.reqSrc.closedAna.ids, ["c2"]);
+  // o3, o4 (Phân tích chưa xong / lỗi), o5 (không có): chưa có Phân tích. Gói huỷ cx (không chữ) là gói đã đóng thiếu chữ.
   assert.deepEqual(D.reqSrc.openNoAna.ids.sort(), ["o3", "o4", "o5"]);
-  assert.deepEqual(D.reqSrc.closedNo.ids.sort(), ["c2", "cx"]);
+  assert.deepEqual(D.reqSrc.closedNo.ids.sort(), ["cx"]);
   assert.equal(D.reqSrc.loading.n, 0);
+  // Ngày dữ liệu mới nhất: giờ đọc lịch sử thầu của c1 (26/11) mới hơn giờ Phân tích của c2 (20/11).
+  assert.equal(D.reqSrc.latest, "2026-11-26T08:00:00Z");
   // Trang chưa tải xong Phân tích (analyses = null): "đang tải", không ghi "chưa có Phân tích".
   const L = INV.detail(INV.build(tenders, docs, { analyses: null }).find("Bệnh viện A"));
   assert.equal(L.reqSrc.openNoAna.n, 0);
@@ -163,6 +166,25 @@ test("yêu cầu kỹ thuật: thêm Phân tích của gói ĐANG MỞ, mỗi g�
   const D2 = INV.detail(INV.build(tenders, docs, { analyses: (k) => ({ ...ANA, o5: done({ summary: "Yêu cầu xuất xứ Việt Nam" }) })[k] || null }).find("Bệnh viện A"));
   assert.equal(D2.reqSrc.openNoAna.n, 2);
   assert.equal(Object.fromEntries(D2.reqs.map((r) => [r.id, r.n])).vn, 1);
+});
+
+test("phụ kiện (điều phối 12/12/2026): giảm chấn, sạc ắc quy, phao, nước giải nhiệt, ống khói / tiêu âm, đường ống nhiên liệu là phụ kiện; chống sét, dầu diesel, xăng, lọc riêng là hàng khác", () => {
+  const acc = ["Cao su giảm chấn", "Bộ sạc ắc qui tự động", "Phao báo mức dầu", "Nước giải nhiệt loại ELC (200 lít/phuy)", "Ông thoát khói, gia công +bulon",
+    "Bọc cách nhiệt Pô giảm âm", "Hệ thống ống dẫn khí thải nối dài từ máy ra ngoài phòng máy", "Hệ thống dẫn gió nóng và bạt nối mềm", "Chụp thoát gió từ két nước",
+    "Đường ống nhiên liệu: - Đường ống cấp dầu", "Đường ống dầu cấp, dầu hồi", "Cút chuyển hướng ống thoát khói", "HỆ THỐNG NHIÊN LIỆU TỪ ỐNG XUẤT DẦU", "Dầu bôi trơn", "Tiêu âm"];
+  const other = ["Bộ chống sét", "Cắt lọc sét 3 pha 100/160KA", "Dầu Diesel chạy máy", "Dầu DO 0,05S-II", "Xăng E5- Ron 92", "Nhiên liệu chạy thử", "Lọc nhiên liệu", "Bộ lọc khí", "Lọc dầu 1R-0756"];
+  for (const name of acc) assert.deepEqual(INV.otherGoods([{ name, qty: 1, unitPrice: 1 }]), [], name);
+  for (const name of other) assert.equal(INV.otherGoods([{ name, qty: 1, unitPrice: 1 }]).length, 1, name);
+  // Tổ máy vẫn là tổ máy; "dầu diesel cho máy phát" vẫn là dầu (hàng khác).
+  assert.deepEqual(INV.otherGoods([{ name: "Máy phát điện 100 kVA", qty: 1 }]), []);
+  assert.equal(INV.otherGoods([{ name: "Dầu diesel cho máy phát điện", qty: 1 }]).length, 1);
+  // Cả phần: có dòng dầu diesel thì không vào thống kê giá (lý do ghi ở bảng).
+  const d = doc("F1", { lots: [lot(1000, [bidder("CTY X", "111", 900, true)], { goods: [{ name: "Máy phát điện 100 kVA", qty: 1, unitPrice: 800 }, { name: "Dầu Diesel chạy máy", qty: 200, unitPrice: 0.5 }] })] });
+  const [l] = INV.lotRowsOf("F1", d, "");
+  assert.match(l.priceWhy, /hàng khác máy phát \(Dầu Diesel chạy máy\)/);
+  assert.equal(l.ratio, null);
+  const d2 = doc("F2", { lots: [lot(1000, [bidder("CTY X", "111", 900, true)], { goods: [{ name: "Máy phát điện 100 kVA", qty: 1, unitPrice: 800 }, { name: "Phao báo mức dầu", qty: 1, unitPrice: 5 }] })] });
+  assert.equal(INV.lotRowsOf("F2", d2, "")[0].ratio, 0.9);
 });
 
 test("anaTextOf: chỉ Phân tích xong và là đối tượng; bỏ lời khuyên / câu hỏi của Agent", () => {

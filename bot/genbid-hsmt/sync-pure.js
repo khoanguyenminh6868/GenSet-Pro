@@ -1319,7 +1319,44 @@ const newTextSet = (now = Date.now()) => "t" + Number(now).toString(36);
 // The ids of the chunks a manifest points to (to delete an older set once the new manifest is saved).
 const hsmtTextIds = (key, hsmt) => Array.from({ length: (hsmt && hsmt.textChunks) || 0 }, (_, i) => hsmtTextId(key, hsmt, i));
 
+// ---------- Bù nguồn của mục "Yêu cầu kỹ thuật hay gặp" mỗi tháng (điều phối 12/12/2026; genbid-sync.js reqfill) ----------
+// Nguồn của mục (màn Chủ đầu tư): bidhist config.text (Chương V bot đọc, history-config), cột xuất xứ yêu cầu của hàng trúng
+// (history) và Phân tích. bidhist KHÔNG tự mới: chỉ lệnh `history` (chạy tay) ghi, Sync theo lịch không đọc lịch sử; history-config
+// chỉ đọc gói chưa rõ công suất. Lượt tháng (không dùng AI): đọc gói mới có kết quả vào bidhist, rồi đọc Chương V cho gói máy phát
+// còn THIẾU chữ yêu cầu (không đọc lại gói đã có). Phân tích bằng Claude cho gói chưa có Phân tích: chỉ đếm (aiPending), chưa bật.
+const hasReqOrigin = (d) => (d?.lots || []).some((l) => (l?.goods || []).some((g) => String(g?.reqOrigin || "").trim()));
+// Gói thiếu chữ yêu cầu: không config.text, không cột xuất xứ yêu cầu, không Phân tích (anaIds: id của analysis/<TBMT>).
+const reqTextMissing = (d, anaIds) => !String(d?.config?.text || "").trim() && !hasReqOrigin(d) && !anaIds?.has?.(d?.notifyNo);
+// Gói lượt tháng đọc Chương V: gói máy phát có trang kết quả (url), thiếu chữ, chưa đọc HSMT lần nào (cache của history-config).
+function reqFillTargets(bidhist, anaIds, cache = {}) {
+  return (bidhist || []).filter((d) => d && d.url && d.notifyNo && isGenset(d) && !cache[d.notifyNo] && reqTextMissing(d, anaIds));
+}
+// Gói máy phát chưa có Phân tích (phần cần Claude nếu Khoa bật).
+const reqAiPending = (bidhist, anaIds) => (bidhist || []).filter((d) => d && isGenset(d) && !anaIds?.has?.(d.notifyNo)).length;
+// Lịch "mỗi tháng một lượt" (dùng chung cho lượt tháng của bot): ngày làm việc (thứ Hai–Sáu giờ VN) từ ngày làm việc đầu tháng,
+// sau Sync của ngày, không bắt đầu khi mốc Sync kế < gapMin phút, tháng đã xong thì thôi, sang tháng mới tự gồm phần còn thiếu;
+// round = <coll>/current { month, host, leaseUntil, doneAt }: máy khác giữ khoá còn hạn thì chờ. Trả { due, why, month }.
+function monthlyDue({ now = Date.now(), offsetH = 7, slots = ["10:10", "14:10", "18:10"], round = null, host = "", lastSync = "", gapMin = 30 } = {}) {
+  const vn = new Date(now + offsetH * 3600e3), y = vn.getUTCFullYear(), m = vn.getUTCMonth(), d = vn.getUTCDate(), dow = vn.getUTCDay();
+  const p2 = (n) => String(n).padStart(2, "0"), month = `${y}-${p2(m + 1)}`, today = `${month}-${p2(d)}`;
+  const no = (why) => ({ due: false, why, month });
+  if (dow === 0 || dow === 6) return no("cuối tuần");
+  let first = 1;
+  while ([0, 6].includes(new Date(Date.UTC(y, m, first)).getUTCDay())) first++;
+  if (d < first) return no("chưa tới ngày làm việc đầu tháng");
+  if (round && round.month === month && round.doneAt) return no(`tháng ${month} đã xong`);
+  const mins = vn.getUTCHours() * 60 + vn.getUTCMinutes(), at = (s) => { const [h, mm] = String(s).split(":").map(Number); return h * 60 + mm; };
+  const sorted = [...slots].sort((a, b) => at(a) - at(b));
+  if (!sorted.length || mins < at(sorted[0])) return no("chờ Sync đầu ngày");
+  if (String(lastSync || "") < `${today} ${sorted[0]}`) return no("Sync hôm nay chưa chạy xong");
+  const next = sorted.find((s) => at(s) > mins);
+  if (next && at(next) - mins < gapMin) return no(`sắp tới Sync ${next}`);
+  if (round && round.host && round.host !== host && Date.parse(round.leaseUntil) > now) return no(`máy ${round.host} đang làm`);
+  return { due: true, why: "", month };
+}
+
 module.exports = {
+  hasReqOrigin, reqTextMissing, reqFillTargets, reqAiPending, monthlyDue,
   hsmtTextId, newTextSet, hsmtTextIds,
   ANALYSIS_FIELDS, unwrapAnalysis, analysisEmpty, missedAuto,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk,

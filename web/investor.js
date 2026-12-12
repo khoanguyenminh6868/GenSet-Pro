@@ -99,15 +99,25 @@
   // `\b` của JS không coi "ỏ", "ủ" là chữ ("vỏ cách âm" từng không khớp `v[ỏo]\b`): ranh giới chữ viết bằng (?![\p{L}\p{N}]).
   // Không có: máy biến áp, UPS, thang máy, xe, máy điều hoà, ống thép / ống cấp nước (hàng khác, đắt).
   const ACCESSORY = /^(?:(?:t[ủu]|c[áa]p|v[ỏo]|b[ểe]|t[ée]c|b[ệe]|co|cb|mcb|mccb|acb|accu|quạt|xăng|diesel|disel|louver)(?![\p{L}\p{N}])|d[âa]y|c[áa]ch\s*[âa]m|ch[ốo]ng\s*[ồo]n|b[ồo]n|th[ùu]ng\s*(d[ầa]u|nhi[êe]n)|d[ầa]u|nhi[êe]n\s*li[ệe]u|dung\s*d[ịi]ch|[ốo]ng\s*(kh[óo]i|x[ảa]|tho[áa]t|b[ôo]|ti[êe]u|nh[ựu]a|hdpe|g[âa]n|xo[ắa]n|lu[ồo]n)|kh[óo]i|h[ộo]p\s*(tho[áa]t|c[ầa]u\s*dao)|c[ửu]a\s*(tho[áa]t|l[ấa]y)\s*gi[óo]|k[ée]t\s*n[ưu][ớo]c|(b[ộo]\s*)?sinh\s*h[àa]n|b[ảa]ng\s*đi[ềe]u\s*khi[ểe]n|b[ộo]\s*đi[ềe]u\s*t[ốo]c|đ[èe]n\s*b[áa]o|đ[ầa]u\s*(c[ốo]t|cos|c[ựu]c)|đ[ấa]u\s*n[ốo]i|d[ịi]ch\s*v[ụu]|c[ôo]ng\s*(v[ậa]n|l[ắa]p|nh[âa]n)|th[áa]o\s*(g[ỡo]|d[ỡo])|g[óo]i\s*v[ậa]t|c[áa]c\s*(ph[ụu]|d[ịi]ch|v[ậa]t)|b[ìi]nh\s*([ắa]c|acc)|b[ộo]\s*l[ọo]c|nghi[ệe]m\s*thu|gom\s*nhi[ệe]t|p[ôo](?![\p{L}\p{N}])|h[ộo]p|l[òo]\s*xo|gi[ảa]m\s*ch[ấa]n|c[ầa]u\s*ch[ìi]|k[ẹe]p|c[ọo]c\s*(th[ée]p|ti[ếe]p)|kh[íi]\s*th[ảa]i|thu\s*gi[óo]|container\s*c[áa]ch|ki[ểe]m\s*đ[ịi]nh|th[ôo]ng\s*gi[óo]|gi[ảa]m\s*(thanh|[âa]m)|ti[êe]u\s*[âa]m|[ắa]c\s*quy|acquy|battery|s[ạa]c|b[ơo]m\s*(d[ầa]u|nhi[êe]n)|v[ậa]n\s*chuy[ểe]n|nh[âa]n\s*c[ôo]ng|th[ửu]\s*(t[ảa]i|nghi[ệe]m)|t[ảa]i\s*gi[ảa]|đ[àa]o\s*t[ạa]o|chuy[ểe]n\s*giao|b[ảa]o\s*(h[àa]nh|d[ưu][ỡo]ng|tr[ìi])|m[óo]ng|b[ệe]\b|gi[áa]\s*đ[ỡo]|khung|ph[ụu]\s*ki[ệe]n|v[ậa]t\s*t[ưu]|chi\s*ph[íi]|aptomat|mccb|acb|c[ầa]u\s*dao|thanh\s*c[áa]i|ti[ếe]p\s*đ[ịi]a|ch[ốo]ng\s*s[ée]t|đ[ồo]ng\s*h[ồo]|b[ộo]\s*đi[ềe]u\s*khi[ểe]n|h[òo]a\s*đ[ồo]ng\s*b[ộo]|m[áa]ng|thang\s*c[áa]p|l[ọo]c|nh[ớo]t|n[ưu][ớo]c\s*l[àa]m\s*m[áa]t|ph[ầa]n\s*m[ềe]m|t[àa]i\s*li[ệe]u)/iu;
-  const FIELD_VI = { HH: "Hàng hoá", XL: "Xây lắp", PTV: "Phi tư vấn", TV: "Tư vấn", HON_HOP: "Hỗn hợp" };
+  // Phụ kiện thêm (điều phối 12/12/2026 sau soát #1488: các dòng này làm bỏ oan phần mua máy phát): phao báo mức dầu, bộ sạc ắc
+  // quy, nước giải nhiệt, cao su giảm chấn / chống rung / kê chân máy, bọc cách nhiệt pô, ống khói / dẫn khí thải / thoát nhiệt /
+  // dẫn gió, chụp thoát gió, cút, đường ống nhiên liệu / dầu. "Ô" của "Ống" viết thiếu dấu ("Ông thoát khói") cũng nhận.
+  const ACCESSORY2 = /^(?:phao|b[ộo]\s*s[ạa]c|n[ưu][ớo]c\s*gi[ảa]i\s*nhi[ệe]t|cao\s*su\s*(?:gi[ảa]m|ch[ốo]ng|k[êe])|b[ọo]c\s*c[áa]ch\s*nhi[ệe]t|[ốôo]ng\s*(?:tho[áa]t\s*kh[óo]i|d[ẫa]n\s*(?:kh[íi]|gi[óo]))|tho[áa]t\s*nhi[ệe]t|d[ẫa]n\s*gi[óo]|ch[ụu]p\s*tho[áa]t|c[úu]t(?![\p{L}\p{N}])|đ[ưu][ờo]ng\s*[ốôo]ng\s*(?:nhi[êe]n|d[ầa]u|c[ấa]p\s*d[ầa]u))/iu;
+  // Hàng khác máy phát dù đứng cạnh tổ máy (điều phối 12/12/2026): dòng riêng chống sét, dầu diesel / nhiên liệu, xăng, bộ lọc
+  // riêng → phần đó không vào thống kê giá. Xét trước SET_CTX ("Dầu diesel cho máy phát" vẫn là dầu); "dầu bôi trơn / nhớt" giữ phụ kiện.
+  const NOT_ACCESSORY = /^(?:ch[ốo]ng\s*s[ée]t|c[ắa]t\s*l[ọo]c\s*s[ée]t|d[ầa]u\s*(?:diesel|disel|d\.?o(?![\p{L}\p{N}])|nhi[êe]n)|diesel|disel|x[ăa]ng|nhi[êe]n\s*li[ệe]u|(?:b[ộo]\s*)?l[ọo]c(?![\p{L}\p{N}]))/iu;
+  const FIELD_VI ={ HH: "Hàng hoá", XL: "Xây lắp", PTV: "Phi tư vấn", TV: "Tư vấn", HON_HOP: "Hỗn hợp" };
   const noTol = (s) => String(s || "").replace(/\s*(?:±|\+\/-|\+-)\s*\d+(?:[.,]\d+)?\s*%?/g, "");
   const kvaIn = (s) => (BP().kvaOf && s ? BP().kvaOf(noTol(s)) : null);
   // Dòng hàng trúng không phải tổ máy hay phụ kiện của nó: phần hỗn hợp, không tính giá.
   const otherGoods = (goods) => goods.filter((g) => {
     const t = [g.name, g.code].filter(Boolean).join(" ").trim();
     if (!t) return Number(g.unitPrice) > 0 || Number(g.qty) > 0;
-    const s = t.normalize("NFC");
-    return !(BP().wonSetRow ? BP().wonSetRow(g) : false) && !SET_CTX.test(s) && !ACCESSORY.test(s.replace(LEAD, ""));
+    const s = t.normalize("NFC"), lead = s.replace(LEAD, "");
+    if (BP().wonSetRow ? BP().wonSetRow(g) : false) return false;
+    // "Hệ thống nhiên liệu …" là phụ kiện (đường ống, bồn): chữ "hệ thống" không bóc trước khi xét hàng khác.
+    if (!/^(?:\s|[-–:,.;*•])*h[ệe]\s*th[ốo]ng/iu.test(s.replace(/^(?:\s|[-–:,.;*•]|cung\s*c[ấa]p|l[ắa]p\s*đ[ặa]t|mua\s*s[ắa]m|trang\s*b[ịi]|v[àa]\b)+/iu, "")) && NOT_ACCESSORY.test(lead)) return true;
+    return !SET_CTX.test(s) && !ACCESSORY.test(lead) && !ACCESSORY2.test(lead);
   });
   function lotRowsOf(key, d, ownTax) {
     const B = BP(), lots = d?.lots || [], multi = lots.length > 1, genset = B.isGensetName ? B.isGensetName(d.bidName) : true;
@@ -163,11 +173,13 @@
 
   // t: một gói của trang ({ _key, notifyNo, bidName, investorName, location, publicDate, bidCloseDate, estimatedPrice, bidForm,
   // field, open, cancelled }); d: bidhist/<key> (có thể không có).
-  // ana: Phân tích (lite) của gói, chỉ dùng khi gói đang mở; analysesReady false: trang chưa tải xong Phân tích.
+  // ana: Phân tích (lite) của gói; analysesReady false: trang chưa tải xong Phân tích. Điều phối 12/12/2026: gói Phân tích lúc còn
+  // mở thì sau khi đóng vẫn dùng Phân tích đó (cả bản `specs` bot đọc Chương V của gói cũ); gói đã đóng không có Phân tích thì
+  // không ghi "chưa có Phân tích" (nguồn của gói đã đóng là Chương V / xuất xứ yêu cầu của lịch sử thầu).
   function tenderOf(t, d, ownTax, ana = null, analysesReady = true) {
     const key = t?._key || t?.notifyNo || d?.notifyNo;
     const live = !!t?.open && !(!!t?.cancelled || d?.status === "DHTBMT");
-    const anaText = live ? anaTextOf(ana) : "";
+    const anaText = anaTextOf(ana);
     const loc = t?.location || d?.location || "";
     const lots = d ? lotRowsOf(key, d, ownTax) : [];
     const cfg = String(d?.config?.text || "");
@@ -179,8 +191,10 @@
       price: Number(t?.estimatedPrice ?? d?.estimatedPrice) || null, form: t?.bidForm || d?.bidForm || "", field: t?.field || d?.field || "",
       open: !!t?.open, cancelled: !!t?.cancelled || d?.status === "DHTBMT", hist: !!d, final: !!d?.final, url: d?.url || t?.sourceUrl || "",
       cfg, cfgSrc: String(d?.config?.src || ""), lots,
-      // Phân tích của gói đang mở: "done" có chữ; "none" chưa có / chưa xong / lỗi; "loading" trang chưa tải Phân tích; "" gói đã đóng.
-      ana: anaText, anaState: !live ? "" : anaText ? "done" : analysesReady ? "none" : "loading",
+      // anaState: "done" có chữ Phân tích; gói đang mở: "none" chưa có / chưa xong / lỗi, "loading" trang chưa tải Phân tích; gói đã đóng
+      // không có Phân tích: "". anaAt: giờ Phân tích; histAt: giờ bot đọc lịch sử thầu của gói (ngày dữ liệu mới nhất của mục).
+      live, ana: anaText, anaState: anaText ? "done" : !live ? "" : analysesReady ? "none" : "loading",
+      anaAt: anaText ? String(ana?.analyzedAt || "") : "", histAt: String(d?.config?.at || d?.at || ""),
     };
   }
 
@@ -297,7 +311,7 @@
     const cfgText = (r) => [r.cfg, r.ana].filter(Boolean).join("\n");
     const reqText = (r) => [r.cfg, ...r.lots.flatMap((l) => l.reqOrigins), r.ana].filter(Boolean).join("\n");
     const withText = ts.filter((r) => reqText(r));
-    const live = (r) => r.anaState !== "", split = (xs) => ({ open: xs.filter(live).length, closed: xs.filter((r) => !live(r)).length });
+    const live = (r) => !!r.live, split = (xs) => ({ open: xs.filter(live).length, closed: xs.filter((r) => !live(r)).length });
     const reqs = REQS.map(([id, label, re]) => { const xs = withText.filter((r) => re.test(reqText(r))); return { id, label, n: xs.length, ids: xs.map((r) => r.key), ...split(xs) }; });
     const syncs = withText.filter((r) => B.brandSyncOf && B.brandSyncOf(cfgText(r)));
     reqs.push({ id: "sync", label: "Đồng bộ thương hiệu (động cơ / đầu phát / bộ điều khiển cùng hãng tổ máy)", n: syncs.length, ids: syncs.map((r) => r.key), ...split(syncs) });
@@ -305,7 +319,9 @@
     const idsOf = (xs) => ({ n: xs.length, ids: xs.map((r) => r.key) });
     const reqSrc = {
       open: idsOf(withText.filter(live)), closed: idsOf(withText.filter((r) => !live(r))),
-      openAna: idsOf(withText.filter((r) => r.anaState === "done")),
+      openAna: idsOf(withText.filter((r) => live(r) && r.anaState === "done")), closedAna: idsOf(withText.filter((r) => !live(r) && r.anaState === "done")),
+      // Ngày dữ liệu mới nhất của mục: giờ Phân tích / giờ bot đọc lịch sử thầu (config.at, at) của các gói có chữ.
+      latest: withText.reduce((a, r) => [r.anaState === "done" ? r.anaAt : "", r.cfg || r.lots.some((l) => l.reqOrigins.length) ? r.histAt : "", a].sort().pop() || "", ""),
       // Gói đang mở chưa có Phân tích (chưa chạy, đang chạy, lỗi, rỗng) và không có chữ nào khác: ghi "chưa có Phân tích".
       openNoAna: idsOf(ts.filter((r) => r.anaState === "none" && !reqText(r))), loading: idsOf(ts.filter((r) => r.anaState === "loading" && !reqText(r))),
       closedNo: idsOf(ts.filter((r) => !live(r) && !reqText(r))),
@@ -501,14 +517,17 @@
     function reqHtml(D, g) {
       const S = D.reqSrc;
       // Gói đang mở chưa có Phân tích / trang còn đang tải Phân tích: ghi rõ, không suy ra.
-      const pend = h`${raw(S.openNoAna.n ? h`<div class="muted small invnoana">${raw(fl(`${S.openNoAna.n} gói đang mở`, "gói đang mở chưa có Phân tích", S.openNoAna.ids))} chưa có Phân tích.</div>` : "")}${raw(S.loading.n ? h`<div class="muted small">Đang tải Phân tích của ${S.loading.n} gói đang mở...</div>` : "")}`;
-      if (!D.withText.n) return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small">Không gói nào có chữ yêu cầu (Chương V bot đọc, cột xuất xứ yêu cầu hay Phân tích của gói đang mở) trong ${g.n} gói.</div>${raw(pend)}`);
+      const nMiss = S.openNoAna.n + S.closedNo.n, histAt = env.histAt ? env.histAt() : "";
+      // Ngày dữ liệu mới nhất của mục + số gói còn thiếu chữ (điều phối 12/12/2026) + ngày bot đọc lịch sử thầu lần cuối (toàn bộ).
+      const fresh = h`<div class="muted small invfresh">Dữ liệu mới nhất của mục này: ${S.latest ? day(S.latest) : "—"}${histAt ? ` · lịch sử thầu bot đọc lần cuối ${day(histAt)}` : ""}${raw(nMiss ? h` · còn ${raw(fl(`${nMiss} gói`, "gói chưa có chữ yêu cầu", [...S.openNoAna.ids, ...S.closedNo.ids]))} chưa có chữ yêu cầu${S.closedNo.n ? ` (${S.closedNo.n} đã đóng)` : ""}` : "")}.</div>`;
+      const pend = h`${raw(S.openNoAna.n ? h`<div class="muted small invnoana">${raw(fl(`${S.openNoAna.n} gói đang mở`, "gói đang mở chưa có Phân tích", S.openNoAna.ids))} chưa có Phân tích.</div>` : "")}${raw(S.loading.n ? h`<div class="muted small">Đang tải Phân tích của ${S.loading.n} gói đang mở...</div>` : "")}${raw(fresh)}`;
+      if (!D.withText.n) return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small">Không gói nào có chữ yêu cầu (Chương V bot đọc, cột xuất xứ yêu cầu hay Phân tích) trong ${g.n} gói.</div>${raw(pend)}`);
       const show = D.withText.n >= MIN_N;
       const part = (n, ids, what, label) => (n ? fl(`${n} ${what}`, label, ids) : `0 ${what}`);
       const by = (r) => (r.n ? ` · ${[r.open ? `${r.open} đang mở` : "", r.closed ? `${r.closed} đã đóng` : ""].filter(Boolean).join(", ")}` : "");
       return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small" style="margin-bottom:4px">Trên ${raw(fl(`${D.withText.n} gói`, "gói có chữ yêu cầu", D.withText.ids))} có chữ yêu cầu (mỗi gói tính một lần):
           ${raw(part(S.open.n, S.open.ids, "gói đang mở", "gói đang mở có chữ yêu cầu"))}${S.openAna.n ? ` (${S.openAna.n} từ Phân tích)` : ""},
-          ${raw(part(S.closed.n, S.closed.ids, "gói đã đóng", "gói đã đóng có chữ yêu cầu"))} (bản tóm tắt Chương V do bot đọc hoặc cột "xuất xứ yêu cầu" của hàng hoá)${S.closedNo.n ? `; ${S.closedNo.n} gói đã đóng không có chữ` : ""}.
+          ${raw(part(S.closed.n, S.closed.ids, "gói đã đóng", "gói đã đóng có chữ yêu cầu"))} (bản tóm tắt Chương V do bot đọc, cột "xuất xứ yêu cầu" của hàng hoá${S.closedAna.n ? `, hoặc Phân tích: ${S.closedAna.n} gói` : ""}).
           Chỉ là chữ có trong đó, không suy ra. Phân tích dùng bản rút gọn trang đã tải (tóm tắt, điểm cần chú ý, điều khoản hạn chế, dòng công suất), không có đủ bảng thông số.</div>
         ${raw(pend)}
         <ul class="clean">${raw(D.reqs.map((r) => h`<li>${r.label}: ${raw(fl(`${r.n} gói`, r.label, r.ids))}${show && r.n ? ` (${Math.round((100 * r.n) / D.withText.n)}%)` : ""}<span class="muted small">${by(r)}</span></li>`).join(""))}</ul>

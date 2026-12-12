@@ -1683,13 +1683,15 @@ function openList(k) {
 // cũ /#cdt/<tên> và danh sách "inv:<tên>" cũ đều mở màn này (trước đây là một danh sách trong ngăn kéo).
 const invHref = (name) => "#cdt/" + encodeURIComponent(name);
 const invOfUrl = () => (location.hash.startsWith("#cdt/") ? window.GenbidInvestor.decodeHash(location.hash.slice(5)) : null);
-let invScr = null;
+let invScr = null, invHistAtOf = null, invHistAt = "";
 // Tạo lúc dùng lần đầu: các hàm vẽ (mBanner, filtToggle…) khai báo sau đoạn này trong tệp.
 const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
   load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
   // Phân tích (bản lite trang đã tải) của gói đang mở cho mục Yêu cầu kỹ thuật; Phân tích rỗng / lỗi coi như chưa có (Khoa 12/12/2026).
   analyses: () => (state.loaded.analysis ? (k) => { const a = analysisOf(k); return a && !analysisEmptyWhy(a) ? a : null; } : null),
+  // Lần cuối bot đọc lịch sử thầu (bidhist `at` mới nhất): mục Yêu cầu kỹ thuật ghi để biết nguồn đã cũ chưa.
+  histAt: () => { const b = state.bidhist; if (b !== invHistAtOf) { invHistAtOf = b; invHistAt = Object.values(b || {}).reduce((a, d) => (d?.at > a ? d.at : a), ""); } return invHistAt; },
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
   sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.analysis, state.loaded.analysis],
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),

@@ -67,6 +67,18 @@ Tìm thông số NCC (cần biến `FIRECRAWL_KEY` trên Vercel: Settings → En
   máy bật lại sau đó không chạy bù mốc đó.
 - Sandbox thức vì yêu cầu web trong ngày thường mà mốc gần nhất chưa ai Sync thì cũng chạy bù mốc đó, như máy Windows.
 
+## Bù nguồn "Yêu cầu kỹ thuật hay gặp" hằng tháng (điều phối 12/12/2026)
+- Nguồn của mục (màn Chủ đầu tư): bidhist `config.text` (Chương V, `history-config`), cột xuất xứ yêu cầu của hàng trúng (`history`),
+  Phân tích (cả gói đã đóng). bidhist KHÔNG tự mới: chỉ `history` (chạy tay) ghi, Sync theo lịch không đọc lịch sử; `history-config`
+  chỉ đọc gói chưa rõ công suất. Đo 12/12/2026: 1.573 gói máy phát, 285 gói không có chữ nào (229 chưa tới lượt history-config, 50
+  đã có công suất nên không đọc Chương V, 6 tệp không đọc được); bidhist đọc lần cuối 26/11/2026.
+- `genbid-sync.js reqfill` (không dùng AI): một lần mỗi tháng `history` đọc gói mới có kết quả, rồi `history-config` đọc Chương V của
+  gói máy phát còn thiếu chữ (chưa đọc HSMT lần nào; không đọc lại gói đã có). `GenBid-Bot.ps1` giao lượt `reqfill:<tháng>` ở làn
+  trình duyệt khi không có Sync / Lấy tệp chờ (`ReqFillDays`, mặc định thứ Hai–Sáu); lệnh tự xét `monthlyDue` (ngày làm việc đầu
+  tháng, sau Sync, không sát mốc Sync kế 30 phút), khoá hai máy `reqfillround/current`, mỗi lượt ≤ 20 phút, lượt sau làm tiếp.
+  Xác minh / CAPTCHA: dừng, `stopWhy`, máy đó thôi 12 giờ. Sandbox chạy cùng vòng nên Vercel Cron cũng phủ khi mọi máy tắt.
+- Gói chưa có Phân tích (cần Claude, lệnh `specs`): chỉ đếm (`aiPending` ở `reqfillround/current`), CHƯA bật.
+
 ## Sổ tiền API chung
 Mỗi máy (máy Windows, sandbox) vẫn ghi sổ riêng `.anthropic-api-spend.jsonl`. Nhịp tim gửi phần riêng (`own`, tên máy, lần sửa
 tay `fixAt`); web ghi `botstatus/api-<máy>` (sandbox: `api-sandbox`) và trả `apiOthers` = tổng các máy khác cùng kỳ, cùng lần sửa

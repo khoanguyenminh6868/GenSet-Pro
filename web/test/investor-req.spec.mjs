@@ -42,6 +42,9 @@ for (const device of ["máy tính", "điện thoại"]) {
       // Gói đang mở chưa có Phân tích: 103 (đang chạy), 106, 107 (105 đã huỷ TBMT: không phải đang mở).
       const noAna = sec.locator(".invnoana");
       await expect(noAna).toContainText("3 gói đang mở chưa có Phân tích");
+      // Ngày dữ liệu mới nhất (giờ Phân tích của IB2699000102) và số gói còn thiếu chữ: 3 đang mở + 1 đã huỷ (IB2699000105).
+      await expect(sec.locator(".invfresh")).toContainText("Dữ liệu mới nhất của mục này: 01/12/2026");
+      await expect(sec.locator(".invfresh")).toContainText("còn 4 gói chưa có chữ yêu cầu (1 đã đóng)");
       await tap(noAna.locator("a.invn"));
       await expect(page.locator("#invHist .invfocus")).toBeVisible();
       expect(await histKeys(page)).toEqual(["IB2699000103", "IB2699000106", "IB2699000107"]);
