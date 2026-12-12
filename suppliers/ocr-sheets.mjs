@@ -240,17 +240,35 @@ export async function readSheet(pdf, template, keep = null) {
     return sheet;
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
+// Cắt lại ảnh hàng (`keepRows`) của một tờ ĐÃ ĐỌC từ PDF tải lại, theo `sheet.boxes` / `sheet.grid` đã lưu, không OCR lại; chỉ
+// trang có ô của `only`, cùng cách dựng ảnh trang như `readSheet` (ocr-power-crops.mjs, giai đoạn 2 12/12/2026).
+export async function cropRows(pdf, template, sheet, keep, only = null) {
+  const T = TEMPLATES[template], dir = fs.mkdtempSync(path.join(os.tmpdir(), "ocr-crop-"));
+  try {
+    const pages = new Set(Object.entries(sheet.boxes ?? {}).filter(([k]) => !only || only.includes(k)).flatMap(([, bs]) => bs.filter(Boolean).map((b) => b[0]))), ims = {};
+    for (const p of pages) {
+      await run("pdftoppm", ["-r", String(DPI), "-gray", "-singlefile", "-f", String(p), "-l", String(p), pdf, path.join(dir, `p${p}`)]);
+      ims[p] = pgm(fs.readFileSync(path.join(dir, `p${p}.pgm`)));
+    }
+    if (pages.size) keepRows(ims, sheet, T, keep, only);
+    return pages.size;
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+}
 // Ảnh để soát mắt (soát #1483 N3): MỖI Ô ĐÃ CẮT một ảnh PNG của CẢ HÀNG chứa nó (nhãn + mọi cột, cao bằng ô ± 12 điểm ảnh),
 // tên `<khoá>-c<cột>-p<trang>-x<x0>-y<y0>.png` (toạ độ góc ảnh trên trang 300 dpi; `sheet.boxes` cho toạ độ ô). Không ảnh nguyên
 // trang, không ảnh khối, không ảnh đoạn chữ. Chốt kiểm (`ocr-sheets-gate.mjs`) xoá ảnh của ô không nằm trong danh sách soát.
-export function keepRows(ims, sheet, T, keep) {
+// Riêng hàng công suất (`HEAD_ROWS`, giai đoạn 2 12/12/2026): ảnh lấy thêm MỘT hàng phía trên (hàng tiêu đề cột PRP / ESP của khối)
+// để soát được thứ tự cột.
+export const HEAD_ROWS = ["power"];
+export function keepRows(ims, sheet, T, keep, only = null) {
   fs.mkdirSync(keep, { recursive: true });
   const blockOf = Object.fromEntries(T.blocks.flatMap((b) => b.rows.map((r) => [r.key, b])));
   for (const [key, bs] of Object.entries(sheet.boxes)) bs.forEach((bx, i) => {
-    if (!bx) return;
+    if (!bx || (only && !only.includes(key))) return;
     const [p, , y0, , y1] = bx, im = ims[p], b = blockOf[key];
     const g = sheet.grid?.[T.blocks.indexOf(b)], X0 = Math.max(0, Math.round(((g?.left ?? b.x[0]) - 0.01) * im.w)), X1 = Math.min(im.w - 1, Math.round(((g?.right ?? Math.max(...b.cols.flat())) + 0.01) * im.w));
-    const Y0 = Math.max(0, y0 - 12), Y1 = Math.min(im.h - 1, y1 + 12), w = X1 - X0 + 1, h = Y1 - Y0 + 1, d = new Uint8Array(w * h);
+    const head = HEAD_ROWS.includes(key) ? Math.round((b.pitch ?? 0) * im.h) : 0;
+    const Y0 = Math.max(0, y0 - 12 - head), Y1 = Math.min(im.h - 1, y1 + 12), w = X1 - X0 + 1, h = Y1 - Y0 + 1, d = new Uint8Array(w * h);
     for (let y = 0; y < h; y++) d.set(im.d.subarray((Y0 + y) * im.w + X0, (Y0 + y) * im.w + X0 + w), y * w);
     fs.writeFileSync(path.join(keep, `${key}-c${i + 1}-p${p}-x${X0}-y${Y0}.png`), pngGray({ w, h, d }));
   });
