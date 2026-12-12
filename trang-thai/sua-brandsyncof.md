@@ -5,4 +5,4 @@
 - Test: 2.796 test, 0 lỗi; test mới đỏ trên main. CI: xem PR.
 - Báo cáo: nghiem-thu/sua-brandsyncof.md + .tsv.
 - Chờ Khoa: (1) ghép các dòng "mỗi bộ phận một dòng" (16 gói, bảng C); (2) IB2400120387 "máy phát điện và động cơ"; (3) giữ không đòi 3 câu nghi (IB2400446772, IB2400030643, IB2600573539).
-- Không bị chặn. Không có id phiên điều phối trong brief nên chưa gửi tin.
+- Bị chặn: send_message về phiên cha session_011tAj4PjqoKhorAt48WnvbA bị từ chối (elevated_session_untrusted_device: phiên cloud không được nhắn phiên chạy trên máy Khoa). Không lách; điều phối đọc tệp này.
