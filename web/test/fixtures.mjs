@@ -60,6 +60,10 @@ export async function openApp(page, hash = "") {
   await page.goto("/" + hash);
   await expect(page.locator("#grid tbody tr[data-key]").first()).toBeVisible();
 }
+// Màn Chủ đầu tư (web/investor.js): tên hiện ở #invName là cách viết nhiều gói nhất của nhóm, có thể khác hoa / thường với
+// tên của một gói. Khớp không phân biệt hoa thường, đúng cả chuỗi.
+export const invRe = (name) => new RegExp("^\\s*" + String(name).trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*$", "iu");
+export const invAt = (page, name) => expect(page.locator("#invName")).toHaveText(invRe(name));
 // Các lần ghi DB giả có đường dẫn bắt đầu bằng prefix.
 export const writesOf = (page, prefix) => page.evaluate((p) => window.__gb.writes.filter((w) => w.path.startsWith(p)), prefix);
 // Các yêu cầu gửi bot (genbidApi("/api/webreq", { coll, items })) của một collection.
