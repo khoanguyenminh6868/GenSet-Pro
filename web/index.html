@@ -1767,7 +1767,7 @@ function renderDrawer(force = true) {
   if (state.dtab === "compare" && !canCompare) state.dtab = "info";
   if (state.dtab === "supplier") state.dtab = "info"; // tab Nhà cung cấp đang ẩn
   // Re-render the body only when what it shows has changed, so typing is not interrupted.
-  const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.lamro[key]?.at, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
+  const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.lamro[key]?.at, state.hsmt[key]?.lamroOff, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
   if (!force && sig === drawerSig) return;
   drawerSig = sig;
   const body = $("#dbody");
@@ -1801,17 +1801,36 @@ function infoHtml(t) {
 }
 // Làm rõ HSMT (Khoa 12/12/2026): questions and answers of tab "Làm rõ HSMT" on muasamcong with their files, lamro/<TBMT> written by
 // the bot (bot/genbid-hsmt/lamro-step.js). Nothing on the page = no section.
+// Tệp làm rõ đã bỏ (nút thùng rác, Khoa 12/12/2026): hsmt/<TBMT>.lamroOff = { <id tệp>: lúc bỏ }. Ghi ở hsmt vì thành viên thường không
+// được ghi lamro (docs_member_can_write) và bot ghi đè lamro. "Lấy lại tệp" xong sau lúc bỏ thì tệp hiện lại, như tệp HSMT.
+const lamroOff = (key, id) => { const at = state.hsmt[key]?.lamroOff?.[id]; return !!at && at > (state.hsmtreq?.[key]?.doneAt || ""); };
+function askRemoveLamroFile(key, id) {
+  const f = state.lamro?.[key]?.files?.find((x) => x.id === id);
+  if (!f) return;
+  modal(h`<div class="row"><h2 style="flex:1">Bỏ tệp này?</h2>${raw(CLOSE_BTN)}</div>
+    <p class="small" style="margin:0;overflow-wrap:anywhere">${f.name} sẽ không còn trong mục Làm rõ HSMT. Bấm "Lấy lại tệp" thì tệp hiện lại.</p>
+    <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="lrDelOk" style="color:var(--red)">Bỏ tệp</button></div>`, (m, close) => {
+    $("#lrDelOk", m).addEventListener("click", async () => {
+      close();
+      // updatedAt giữ nguyên: nó báo "đã lấy xong tệp" cho yêu cầu Lấy lại tệp (reqState).
+      const cur = state.hsmt[key] || { notifyNo: key }, rec = { ...cur, lamroOff: { ...cur.lamroOff, [id]: new Date().toISOString() } };
+      if (!(await dbSet("hsmt/" + key, rec))) { toast("Chưa bỏ được tệp. Kiểm tra kết nối rồi thử lại."); return; }
+      state.hsmt = { ...state.hsmt, [key]: rec };
+      toast("Đã bỏ tệp"); renderDrawer(false);
+    });
+  });
+}
 function lamroHtml(key) {
   const d = state.lamro?.[key], items = d?.items || [], files = d?.files || [];
   if (!items.length) return "";
   const day = (v) => fmtDate(v) || v || "";
   const file = (id, label) => {
     const i = files.findIndex((f) => f.id === id), f = files[i];
-    if (!f) return "";
+    if (!f || lamroOff(key, id)) return "";
     const btn = !f.url ? h`<span class="muted small">${f.skipped || "Chưa tải được, bot sẽ thử lại"}</span>`
       : /\.pdf$/i.test(f.name) ? h`<button class="btn sm" data-openpdf="${i}" data-fcoll="${"lamro"}" title="Xem tệp" aria-label="Xem tệp ${f.name}">${raw(PDF_SVG)}</button>`
       : h`<a class="btn sm" href="#" role="button" data-dlfile="${i}" data-fcoll="${"lamro"}" title="Tải tệp" aria-label="Tải tệp ${f.name}">${raw(DL_SVG)}</a>`;
-    return h`<div class="muted small">${label}</div><div class="docrow"><span class="fn">${f.name}</span><span class="muted num small">${f.size ? (f.size / 1048576).toFixed(2) + " MB" : ""}</span>${raw(btn)}</div>`;
+    return h`<div class="muted small">${label}</div><div class="docrow"><span class="fn">${f.name}</span><span class="muted num small">${f.size ? (f.size / 1048576).toFixed(2) + " MB" : ""}</span>${raw(btn)}${raw(state.readOnly ? "" : h`<button class="btn sm" data-lrdel="${id}" title="Bỏ tệp này" aria-label="Bỏ tệp ${f.name}">${raw(TRASH_SVG)}</button>`)}</div>`;
   };
   const part = (label, txt) => txt ? h`<div class="small" style="white-space:pre-wrap;overflow-wrap:anywhere"><b>${label}:</b> ${txt}</div>` : "";
   const round = (x) => (x.rows || []).map((r) => (r.subject ? h`<div class="muted small">${r.subject}</div>` : "") + part("Hỏi", r.question) + part("Trả lời", r.answer)).join("")
@@ -5988,6 +6007,8 @@ document.addEventListener("click", async (e) => {
   if (e.target.id === "cmAccepted") { askAccept(e.target.dataset.key); return; }
   if (e.target.id === "hfFetch") { const k = e.target.dataset.key; if (!state.hsmt[k]?.files?.some((f) => f.manual) || confirm("Lấy lại tệp từ muasamcong sẽ thay cả danh sách, tệp tải tay sẽ mất. Tiếp tục?")) requestRefetch(k); return; }
   if (e.target.id === "newProject") { askNewProject(); return; }
+  const ld = e.target.closest("[data-lrdel]");
+  if (ld && state.open) { askRemoveLamroFile(state.open, ld.dataset.lrdel); return; }
   const pd = e.target.closest("[data-pdel]");
   if (pd && state.open) { askRemoveProjectFile(state.open, +pd.dataset.pdel); return; }
   if (e.target.id === "qAdd" && state.open) { const k = state.open; saveQuote(k, [...quoteRows(k), { id: Date.now().toString(36), supplierId: "", files: [] }]); return; }
