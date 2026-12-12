@@ -62,6 +62,13 @@
   // cat = { engines, alternators, gensets } của GenbidCatalog.build; keyOf = GenbidCatalog.gensetKeyOf (khoá tổ máy). Trả mảng dòng, thứ tự khoá.
   // Một dòng nguồn (NCC, n, bảng, dòng, tên tổ máy) đếm MỘT lần dù có cả bản ghi động cơ lẫn đầu phát; bản ghi vai kia chỉ thêm
   // model của vai đó (như `seen` của standardOf).
+  // A rating read with kVA only (kw null) when another reading of the same set gives the same rating, kVA and Hz WITH its kW is the same
+  // figure read short (no-nho-bo-doc 12/12/2026, soát #1523 N1: teksan TJ15PE6 "| Standby (ESP) | kVA | 16" whose "| kW | 12.8" line is not
+  // in the stored table): it is left out. BẢN SAO luật `dropHalfPower` của suppliers/spec-standard.mjs (genset `power`): sửa cả hai.
+  function dropHalfPower(list, get) {
+    const full = new Set(list.map(get).filter((p) => p && p.kva != null && p.kw != null).map((p) => `${p.rating} ${p.kva} ${p.hz}`));
+    return list.filter((x) => { const p = get(x); return !(p && p.kva != null && p.kw == null && full.has(`${p.rating} ${p.kva} ${p.hz}`)); });
+  }
   // Một dòng tổ máy = NCC + model + động cơ (to-may-tach-dong-co, Khoa 12/12/2026): khoá động cơ của MỘT dòng nguồn là các khoá
   // bản ghi động cơ (catalog.js keyOf, đã gộp cách viết) đọc từ đúng dòng đó, xếp và nối bằng "+" ("" = dòng không có bản ghi động cơ:
   // bảng không ghi mã, ô động cơ không đọc ra mã). Model có từ 2 khoá động cơ khác nhau thì mỗi khoá một dòng, khoá `<model>@<động cơ>`,
@@ -136,6 +143,7 @@
     items.forEach(add);
     const out = [...sets.values()];
     for (const r of out) {
+      r.power = dropHalfPower(r.power, (p) => p);
       for (const m of r.engines) for (const x of m.make.split(" / ").filter(Boolean)) if (!r.engineMakes.includes(x)) r.engineMakes.push(x);
       r.freq.sort((a, b) => a - b);
     }
@@ -485,7 +493,7 @@
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
-  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, NO_ENGINE, NO_ENGINE_TEXT, NO_VALUE, PART_FIELDS, PART_VI, partItem, partHtml, partTitle, PART_NOTE, partShownCount, joinKey, configsOf, indexOf, facetsOf, countsOf, countText, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
+  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, NO_ENGINE, NO_ENGINE_TEXT, NO_VALUE, PART_FIELDS, PART_VI, partItem, partHtml, partTitle, PART_NOTE, partShownCount, joinKey, dropHalfPower, configsOf, indexOf, facetsOf, countsOf, countText, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
