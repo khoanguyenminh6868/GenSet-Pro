@@ -101,6 +101,10 @@ test("dữ liệu thật: mọi mục áp vào khoá chưa có hãng, via 'ngu�
     const e = findOf(r);
     if (!e) { miss.push(`${r[1]}: không có khoá`); continue; }
     const m = e.makes.find((x) => x.via === "nguồn ngoài bảng");
+    // Khoá nay có MỘT hãng, ĐÚNG hãng của mục, từ bảng / tên trang của NCC (cào lại 15 NCC 12/12/2026: C7.1 "Caterpillar" ở
+    // tên trang aoke-yangzhou n161; 4105ZLD "Ricardo" elitech; 3M78, 4L88, ZN485Q… "Changchai" powerzoo / genlitec): mục danh
+    // sách không còn được áp (chỉ áp cho khoá chưa có hãng) mà hãng không đổi. Hãng khác hay nhiều hãng vẫn báo lỗi.
+    if (!m && e.makes.length === 1 && e.makes[0].name === r[2]) continue;
     if (!m || e.makes.length !== 1 || m.name !== r[2] || m.supplierId !== r[3] || m.n !== r[4]) miss.push(`${r[1]}: ${e.make}`);
   }
   assert.deepEqual(miss, []);
