@@ -4135,6 +4135,11 @@ const catStore = (() => {
   // page runs (another tab, after a deployment).
   const src = $('script[src*="catalog.js"]')?.src;
   const own = src ? sha(src, "force-cache", window.genbidQuietSignal?.()).catch(() => null) : Promise.resolve(null);
+  // to-may.js của trang (băm một lần lúc tải, như catalog.js): chỉ mục tổ máy worker dựng sẵn (cat.gsRows) chỉ dùng khi cat.gsCode
+  // bằng băm này (gsIndex). Chưa có / lỗi → null: trang tự dựng chỉ mục như trước.
+  let tmOwn = null;
+  const tmSrc = $('script[src*="to-may.js"]')?.src;
+  if (tmSrc) sha(tmSrc, "force-cache", window.genbidQuietSignal?.()).then((h) => { tmOwn = h; }, () => {});
   // A new version of either builds anew. null when it cannot be told: nothing is read or saved.
   const key = async (sig) => {
     if (!sig) return null;
@@ -4171,7 +4176,7 @@ const catStore = (() => {
       s.put(k, "key");
     } catch {}
   };
-  return { get, stamp, put };
+  return { get, stamp, put, toMay: () => tmOwn };
 })();
 // A catalog built or read for the suppliers of `sig` becomes the current one, if they are still the ones loaded.
 function catTake(cat, sig, src, del) {
@@ -4653,7 +4658,9 @@ let gsMemo = { cat: null, rows: [], byId: new Map(), byMid: new Map() };
 function gsIndex() {
   const cat = catalog();
   if (gsMemo.cat !== cat) {
-    const rows = window.GenbidToMay.indexOf(cat, window.GenbidCatalog.gensetKeyOf), byMid = new Map();
+    // Chỉ mục worker dựng cùng danh mục (catalog-worker.js, tang-toc-to-may Q1) khi đúng to-may.js của trang; không thì dựng ở đây.
+    const pre = Array.isArray(cat.gsRows) && cat.gsCode && cat.gsCode === catStore.toMay() ? cat.gsRows : null;
+    const rows = pre || window.GenbidToMay.indexOf(cat, window.GenbidCatalog.gensetKeyOf), byMid = new Map();
     for (const r of rows) { if (!byMid.has(r.mid)) byMid.set(r.mid, []); byMid.get(r.mid).push(r); }
     // list: danh sách đang hiện theo bộ lọc + kiểu sắp (GenbidToMay.lister: nhớ bản đã sắp và chữ tìm của từng dòng, tang-toc-to-may);
     // counts / facets: số của thanh tab và các ô chọn, tính một lần mỗi danh mục.
@@ -4841,7 +4848,8 @@ function renderGensets(body) {
   gsWarm();
   bindFilt("catFilt");
   // Ô gõ (tìm, công suất): bộ lọc đổi ngay, danh sách vẽ lại sau GS_TYPE_WAIT không gõ thêm (gsListSoon); ô chọn vẽ ngay.
-  const set = (k, v, soon) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; if (soon) gsListSoon(); else renderGsList(); };
+  // Viền ô đang lọc và nút "Xoá lọc" theo ngay chữ đang gõ (soát #1545 T2); số "N model" theo danh sách, đổi khi danh sách vẽ lại.
+  const set = (k, v, soon) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; if (soon) { gsFiltMarks(); gsListSoon(); } else renderGsList(); };
   catTabsBind(body);
   $("#gsQ").oninput = (e) => set("q", e.target.value, true);
   for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
@@ -4871,6 +4879,14 @@ function gsWarm() {
   }, 0);
   step(0);
 }
+// Ô nào đang lọc (viền .on) và nút "Xoá lọc"; trả số bộ lọc đang bật.
+function gsFiltMarks() {
+  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
+  const n = Object.values(on).filter(Boolean).length;
+  for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
+  if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
+  return n;
+}
 function renderGsList() {
   const TM = window.GenbidToMay;
   clearTimeout(gsTimer);
@@ -4881,11 +4897,7 @@ function renderGsList() {
   // Hai con số (to-may-tach-dong-co): model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const count = TM.countText(list);
   if ($("#catCount")) $("#catCount").textContent = count;
-  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
-  const n = Object.values(on).filter(Boolean).length;
-  filtNote("catFilt", n, TM.countText(list, true));
-  for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
-  if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
+  filtNote("catFilt", gsFiltMarks(), TM.countText(list, true));
   const shown = list.slice(0, catView.limit);
   $("#catList").innerHTML = list.length ? TM.listHtml(shown, { supName: gsSupName, open: "tab" }) + (list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} dòng)</button>` : "")
     : h`<div class="note">Không có tổ máy nào khớp bộ lọc.${raw(Number(gsView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;
