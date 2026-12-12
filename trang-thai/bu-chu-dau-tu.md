@@ -4,3 +4,4 @@
 - Phần 2 chữ yêu cầu: thử 3 gói đạt (2 có chữ), đang chạy 282 gói còn lại, khoảng 5 giờ.
 - Phần 3 thông tin chủ đầu tư: chờ PR 1501 merge + web deploy.
 - LỖI PR 1497 (đã nhắn điều phối): `historyRound` ghi đè cả doc, lấy lại config từ tệp máy chứ không từ web; chạy trên sandbox sẽ mất `config.text`. Máy này chạy `history` bằng lệnh gốc cũng bị: tệp có 41 config, web có 1.193.
+- CHỜ KHOA (trả lời thẳng trong phiên "bù chủ đầu tư"): cho quét nốt trang 12–40 bằng `--full`. Điều phối báo Khoa đã đồng ý (12/12 tối), nhưng lệnh từng bị bộ kiểm quyền từ chối nên cần Khoa xác nhận ngay trong phiên này. Chạy sau khi xong 282 gói, bằng script giữ config, sao lưu trước và so từng doc sau.
