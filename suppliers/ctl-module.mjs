@@ -33,6 +33,10 @@ export const moduleIn = (line) => COMM_MODULES.filter((m) => m.re.test(String(li
 // The functions a part may name. `vi`: in the HSMT's words (the part's name); `src`: in a datasheet line; `mod`: a module may
 // give it (Q2). BMS: `src` says it outright, `via` through a protocol (Q3).
 export const SUBS = [
+  // "Internet/5G" (IB2600601812), "4G/5G": internet over the cellular network, 4G or 5G either (bdk-ghep-dieu-kien-hsmt, Khoa
+  // 11/12/2026 "Sao không xử lý luôn đi"; Khoa confirmed 12/12/2026 "4G hay 5G đều được"; to ask 5G itself again, empty CELL_EITHER).
+  // Never read by `vi` (it never matches): subsOf puts it in place of 4G / 5G when the name writes them that way.
+  { k: "4G/5G", vi: /(?!)/, src: /\b[45]G\b|\bLTE\b/i, mod: true, either: ["4G", "5G"] },
   { k: "5G", vi: /\b5G\b/i, src: /\b5G\b/i, mod: true },
   { k: "4G", vi: /\b4G\b|\bLTE\b/i, src: /\b4G\b|\bLTE\b/i, mod: true },
   { k: "GSM/SMS", vi: /\bGSM\b|\bGPRS\b|\bSMS\b|\b3G\b/i, src: /\bGSM\b|\bGPRS\b|\bSMS\b|\b3G\b|cellular/i, mod: true },
@@ -49,7 +53,15 @@ export const SUBS = [
   { k: "SNMP", vi: /\bSNMP\b/i, src: /\bSNMP\b/i, mod: false },
   { k: "CAN", vi: /\bCAN\b|J1939/, src: /\bCAN(?:bus)?\b|J1939/, mod: false },
 ];
-export const subsOf = (name) => SUBS.filter((s) => s.vi.test(String(name || "")));
+export const CELL_EITHER = /internet\s*\/\s*5G\b|\b5G\s*\/\s*internet|\b4G\s*\/\s*5G\b|\b5G\s*\/\s*4G\b|^4G\/5G$/gi;
+export const subsOf = (name) => {
+  const t = String(name || "");
+  CELL_EITHER.lastIndex = 0;
+  if (!CELL_EITHER.test(t)) return SUBS.filter((s) => s.vi.test(t));
+  // The words outside the "x/5G" pairs still count: "Internet/5G" asks Internet too; a 4G or 5G named on its own stays asked.
+  const rest = t.replace(CELL_EITHER, (m) => (/internet/i.test(m) ? " internet " : " ")), out = SUBS.filter((s) => s.vi.test(rest));
+  return out.some((s) => s.k === "4G" || s.k === "5G") ? out : SUBS.filter((s) => s.k === "4G/5G" || out.includes(s));
+};
 // A communication part that asks for remote monitoring / control and names no function ("Cổng kết nối với hệ thống kiểm soát
 // từ xa"; Khoa 2026-11-21 "Có"): met when the controller has RS485 / Modbus on its own lines, or Ethernet / 4G on its lines or
 // a module's. Not one tied to something else (dry contact, I/O, an app, a remote panel, a state "đang ở chế độ…").
@@ -97,7 +109,7 @@ export function ctlShows(line, sub) {
   return null;
 }
 // The same of a fact of the controller's datasheet: `lacks` = the functions this line cannot show for this model (withLacks).
-export const factShows = (f, sub) => (f?.lacks?.includes(sub.k) ? null : ctlShows(f?.line, sub));
+export const factShows = (f, sub) => ((sub.either ? sub.either.every((k) => f?.lacks?.includes(k)) : f?.lacks?.includes(sub.k)) ? null : ctlShows(f?.line, sub));
 
 // The functions a variant sheet gives to some models only (ctl-variants.mjs fids → the SUBS of this file).
 const FID_SUBS = { rs485: ["RS485"], rs232: ["RS232"], can: ["CAN"], ethernet: ["Ethernet"], usb: ["USB"], cellular_sms: ["GSM/SMS", "4G", "5G"], modbus: ["Modbus"], snmp: ["SNMP"] };
@@ -414,13 +426,33 @@ export const CTL_ALT_LABEL = "Bộ điều khiển chọn theo tài liệu hãng
 export const ctlKey = (m) => String(m || "").toUpperCase().replace(/[^A-Z0-9]/g, "").replace(/MK(?:I{1,3}|\d)$/, "");
 const DSE_RE = /\bDSE\s?\d{4}(?:\s?MK\s?I{1,3})?\b/gi;
 const dseModels = (t) => [...String(t || "").matchAll(DSE_RE)].map((h) => h[0]);
-const SEG = (seg) => (/mains\W+(?:\(?utility\)?\W+)?failure|\bAMF\b|mains\/generator automatic switching/i.test(seg) ? "amf"
-  : /synchroni[sz]|paralleling/i.test(seg) ? "sync" : /auto(?:matic)?\W+start/i.test(seg) ? "start" : null);
+// "Auto Main Failure" (SmartGen HGM7X20) is the AMF unit too; "controls generator to start/stop by remote start signal"
+// (SmartGen HGM7110N) is the auto start unit (bdk-bac-theo-so-model, Khoa 11/12/2026 "3 kiểu, DSE7220 ghi tay").
+const SEG = (seg) => (/mains\W+(?:\(?utility\)?\W+)?failure|\bauto(?:matic)?\W+main\W+failure|\bAMF\b|mains\/generator automatic switching/i.test(seg) ? "amf"
+  : /synchroni[sz]|paralleling/i.test(seg) ? "sync"
+  : /auto(?:matic)?\W+start|\bstart\W*(?:\/|or)\W*stop\b[^.;]{0,40}?\bremote\W+start\W+signal/i.test(seg) ? "start" : null);
 const UNIT = [["amf", /applications in 1 HW:\s*AMF\b|\bAMF\s+(?:unit|controller|genset controller)\b|mains failure unit|auto(?:matic)?\s+mains\s+(?:\(utility\)\s+)?failure\s+(?:control\s+)?(?:module|controller|unit)|automatic mains failure \(AMF\)/i],
   ["sync", /paralleling\s+(?:gen-?set\s+)?(?:controller|control unit)|common paralleling|paralleling operations|parallel operation up to|synchronising\s+(?:&\s+load sharing\s+)?(?:auto start\s+)?control module|parallel\s+(?:\(with genset\)\s+)?controller|mains parallel|island parallel|peer-to-peer system with up to \d+ synchronous/i],
   ["start", /applications in 1 HW:\s*MRS\b|automatic start module|auto start control module|remote\W+start\W+unit/i]];
-// "HGM6110N/6110NC/6110CAN:" → HGM6110N, HGM6110NC, HGM6110CAN.
-const COLON = /^\W*((?:HGM|DSE)\s?\d{4}[A-Z]*)((?:\/\d{4}[A-Z]*)*)\s*:\s*(.*)$/i;
+// "HGM6110N/6110NC/6110CAN:" → HGM6110N, HGM6110NC, HGM6110CAN. "HGM9420N_HGM9420LT:" (one SmartGen manual for two models,
+// joined by "_") → HGM9420N, HGM9420LT. "HGM7X10:" — the sheet's own shorthand for a range ("HGM7X10 | All HGM7200 series ASM
+// controllers") → the models of the table title it fits, "HGM7200 SERIES (HGM7210/7220/7210CAN/7220CAN)" → HGM7210, HGM7210CAN.
+const COLON = /^\W*((?:HGM|DSE)\s?\d[\dX]{3}[A-Z]*)((?:(?:\/|_(?:HGM|DSE)\s?)\d{4}[A-Z]*)*)\s*:\s*(.*)$/i;
+const titleModels = (title) => [...String(title || "").matchAll(/\b(HGM|DSE)\s?(\d{4}[A-Z]*(?:\/\d{4}[A-Z]*)*)/gi)].flatMap((h) => h[2].split("/").map((x) => h[1].toUpperCase() + x.toUpperCase()));
+const wildModels = (m, title) => {
+  const w = m.toUpperCase().replace(/\s/g, "").match(/^([A-Z]+)(\d[\dX]{3})$/);
+  if (!w || !w[2].includes("X")) return [m];
+  const re = new RegExp(`^${w[1]}${w[2].replace(/X/g, "\\d")}(?:CAN)?$`);
+  return [...new Set(titleModels(title).filter((x) => re.test(x)))];
+};
+// Words right after a model that make it a reference, not the line's subject ("HGM9320 MPU(CAN), has all functions of HGM9310
+// MPU(CAN) as well as automatic"): rule (a) does not end the subject's words there.
+const REF_BEFORE = /(?:functions\s+of|based\s+on)\s*$/i;
+// A controller whose maker's sheet writes its kind in a layout no rule reads, entered by hand (Khoa 11/12/2026 "3 kiểu, DSE7220
+// ghi tay"): only while the table holds every quoted line part, so the kind always rests on the sheet's own words. The DSE7210/20
+// sheet runs two text columns through one cell: "| The DSE7210 is an Auto Start | The modules can be easily |", "| Control Module
+// and the DSE7220 | configured using the DSE |", "| is an Auto Mains (Utility) Failure | …".
+export const CTL_KIND_BY_HAND = [{ maker: "deep-sea-electronics", n: 1011, model: "DSE7220", kind: "amf", quotes: ["Control Module and the DSE7220", "is an Auto Mains (Utility) Failure"] }];
 const MULTI_MODE = new Set(["AGC4", "AGC200"]);
 export function ctlKinds(suppliers = [], { modelsIn = dseModels } = {}) {
   const votes = new Map(), vote = (m, k) => { const key = ctlKey(m); if (key && k) votes.set(key, new Set([...(votes.get(key) || []), k])); };
@@ -429,18 +461,33 @@ export function ctlKinds(suppliers = [], { modelsIn = dseModels } = {}) {
     for (const t of s.specTables || []) {
       const rows = (t.rows || []).map((l) => String(l || "")), lines = [String(t.title || ""), ...rows], own = new Map();
       // (a)
-      for (const l of lines) {
+      lines.forEach((l, li) => {
         // A cross-reference names another document, it does not say what the model is ("refer to HGM9500 Synchronization Plan List").
-        if (/\brefer to\b/i.test(l)) continue;
-        const hits = [];
-        for (const m of [...new Set(modelsIn(l))]) { let i = -1; while ((i = l.toUpperCase().indexOf(m.toUpperCase(), i + 1)) >= 0) hits.push({ m, i, e: i + m.length }); }
-        hits.sort((a, b) => a.i - b.i).forEach((h, j) => { const k = SEG(l.slice(h.e, j + 1 < hits.length ? hits[j + 1].i : l.length)); if (k) own.set(ctlKey(h.m), new Set([...(own.get(ctlKey(h.m)) || []), k])); });
-      }
+        if (/\brefer to\b/i.test(l)) return;
+        const all = [];
+        for (const m of [...new Set(modelsIn(l))]) { let i = -1; while ((i = l.toUpperCase().indexOf(m.toUpperCase(), i + 1)) >= 0) all.push({ m, i, e: i + m.length }); }
+        const hits = all.sort((a, b) => a.i - b.i).filter((h, j) => j === 0 || !REF_BEFORE.test(l.slice(0, h.i)));
+        hits.forEach((h, j) => {
+          const last = j + 1 === hits.length;
+          let seg = l.slice(h.e, last ? l.length : hits[j + 1].i);
+          // A sentence the sheet wrapped onto the next rows ("HGM9320 MPU(CAN), has all functions of HGM9310 MPU(CAN) as well as
+          // automatic" / "mains failure function (AMF), …"): for the model that starts the line and has no kind in it, the next
+          // rows (at most 2) while the sentence runs on. Only for this "X has all functions of Y as well as …" sentence (the line
+          // names another model as a reference): a sheet's opening paragraph ("HGM9520 controller is designed for … The controller"
+          // / "allows automatic start/stop, …") says what every controller does, not the unit's kind. The line stops mid-sentence;
+          // next rows start in lower case and name no model.
+          if (!SEG(seg) && last && j === 0 && all.length > hits.length && /^\s*$/.test(l.slice(0, h.i)) && /[a-z,]\s*$/.test(l))
+            for (let n = li + 1; n < Math.min(lines.length, li + 3) && /^\s*[a-z]/.test(lines[n]) && !modelsIn(lines[n]).length; n++) seg += ` ${lines[n]}`;
+          const k = SEG(seg);
+          if (k) own.set(ctlKey(h.m), new Set([...(own.get(ctlKey(h.m)) || []), k]));
+        });
+      });
       // (b)
       rows.forEach((l, i) => {
         const c = l.match(COLON);
         if (!c) return;
-        const pre = c[1].match(/^[A-Z]+/i)[0], models = [c[1], ...(c[2] ? c[2].split("/").filter(Boolean).map((x) => pre + x) : [])];
+        const pre = c[1].match(/^[A-Z]+/i)[0];
+        const models = [c[1], ...(c[2] ? c[2].split(/[/_]/).filter(Boolean).map((x) => pre + x.replace(/^(?:HGM|DSE)\s?/i, "")) : [])].flatMap((m) => wildModels(m, t.title));
         let seg = c[3];
         for (let j = i + 1; j < Math.min(rows.length, i + 4) && !COLON.test(rows[j]); j++) seg += ` ${rows[j]}`;
         const k = SEG(seg);
@@ -457,6 +504,27 @@ export function ctlKinds(suppliers = [], { modelsIn = dseModels } = {}) {
         const ks = new Set(UNIT.filter(([, re]) => rows.some((l) => re.test(l))).map(([k]) => k));
         if (ks.size) for (const m of titled) own.set(m, ks);
       }
+      // (d) A two-column datasheet the PDF reader split row by row (Khoa 11/12/2026, bdk-bac-theo-so-model: the shared DSE4310/20
+      // sheet reads "| The DSE4310 Auto Start Control | …", "| Module and the DSE4320 Auto | …", "| Mains (Utility) Failure Control
+      // | …"): the first cell of each "| a | b" row, run together, is the left column's sentence. Only for a model the lines above
+      // did not read in this table, and only words right after it that name the unit ("[MKII] [is a(n)] Auto Mains (Utility)
+      // Failure Control Module"); a shared title ("DSE4310/20 AUTO START AND AUTO MAINS FAILURE …") is not one model's.
+      const col = rows.filter((l) => /^\s*\|/.test(l) && l.split("|").length >= 3).map((l) => l.split("|")[1].trim()).join(" ");
+      const ch = [];
+      for (const m of [...new Set(modelsIn(col))]) { let i = -1; while ((i = col.toUpperCase().indexOf(m.toUpperCase(), i + 1)) >= 0) ch.push({ m, i, e: i + m.length }); }
+      ch.sort((a, b) => a.i - b.i).forEach((h, j) => {
+        if (own.has(ctlKey(h.m))) return;
+        const raw = col.slice(h.e, j + 1 < ch.length ? ch[j + 1].i : col.length);
+        if (/^\s*\//.test(raw)) return;
+        const seg = raw.replace(/^\s*(?:MK\s?I{1,3}\b)?\s*(?:is\s+an?\s+)?/i, "").replace(/\*?AVAILABLE\s+/g, "");
+        const unit = seg.match(/^((?:[\w(][\w()&-]*\s+){0,6}?)(?:control\s+)?module\b/i)?.[1];
+        // "AUTO START LOAD SHARE MODULE" (DSE8810) shares load: a synchronising unit, not auto start only.
+        const k = unit == null ? null : /load\s*shar/i.test(unit) ? "sync" : SEG(unit);
+        if (k) own.set(ctlKey(h.m), new Set([k]));
+      });
+      const text = rows.join("\n");
+      for (const e of CTL_KIND_BY_HAND)
+        if (e.maker === s.id && e.n === t.n && !own.has(ctlKey(e.model)) && e.quotes.every((q) => text.includes(q))) own.set(ctlKey(e.model), new Set([e.kind]));
       for (const [m, ks] of own) for (const k of ks) vote(m, k);
     }
   }
@@ -469,6 +537,10 @@ export const kindOf = (kinds, model) => {
   const k = ctlKey(model);
   if (!k) return null;
   if (kinds.has(k)) return kinds.get(k);
+  // SmartGen "HGM9320MPU" / "HGM9320CAN": the sheet writes "HGM9320 MPU(CAN)" and its kind sentence names HGM9320; the MPU and
+  // CAN builds are the same unit with another engine interface.
+  const b = k.match(/^(HGM\d{4}[A-Z]*?)(?:MPU|CAN)$/);
+  if (b && kinds.has(b[1])) return kinds.get(b[1]);
   // Woodward "easYgen-3500XT": catalog.js reads the sheet's "3400XT/3500XT" as easYgen-3500 (bdk-ds-3).
   if (/\d{4}XT$/.test(k) && kinds.has(k.slice(0, -2))) return kinds.get(k.slice(0, -2));
   const ends = k.length >= 4 ? [...kinds.keys()].filter((x) => x.endsWith(k)) : [];
@@ -484,6 +556,22 @@ export const ctlStep = (model) => {
   const m = String(model || ""), n = dseNum(m) || m.match(/\bHGM\s?(\d{4})/i)?.[1];
   if (n) return Math.floor(Number(n) / 100);
   return COMAP_STEP.find(([re]) => re.test(m))?.[1] ?? null;
+};
+// The step used to order "thấp nhất đủ" (bdk-bac-theo-so-model, việc 2 of the coordination log, 11/12/2026; Khoa kept all three
+// rules the same day; the log's direction "không cho bộ loại sync làm bản thấp hơn khi HSMT không đòi hoà đồng bộ"). ctlStep, with two
+// corrections where the model number alone misleads:
+//  (1) a controller whose maker's datasheet calls it synchronising / paralleling (`kind` "sync", CM.ctlKinds) comes after EVERY
+//      controller of its make that is not, unless the HSMT asks for synchronising (`need` "sync"): Deep Sea's numbers are no
+//      order across its product lines (DSE5510, a synchronising / load sharing module, is 55 < DSE7320 73);
+//  (2) one step, the newer generation first (DSE4520 MKII before the older DSE4520 of the shared DSE4510/20 sheet): a hundredth
+//      per generation, so it never crosses to another step.
+// null when ctlStep is null. Like ctlStep, ranks compare within one make only.
+export const SYNC_UP = 100;
+const genOf = (model) => { const g = String(model || "").match(/MK\s?(I{1,3}|\d)\b/i)?.[1]; return !g ? 0 : /^\d$/.test(g) ? Number(g) : g.length; };
+export const ctlRank = (model, kind = null, need = null) => {
+  const s = ctlStep(model);
+  if (s == null) return null;
+  return (kind === "sync" && need !== "sync" ? SYNC_UP : 0) + s - genOf(model) / 100;
 };
 // The HSMT asks the GENSET CONTROLLER to watch the mains / drive the ATS / start when the mains fail (Khoa 20/11/2026,
 // "ATS: 1"; before: any ATS or "mất lưới" in the HSMT): (1) AMF / auto(matic) mains failure named outright; (2) an ATS,

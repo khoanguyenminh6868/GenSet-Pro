@@ -41,7 +41,8 @@ test("commWords (Q5): a module's name line is no proof of the controller's Inter
   const x = { item: "Truyền thông: Điều khiển từ xa qua cổng Internet/5G", name: "Điều khiển từ xa qua cổng Internet/5G", status: "met", sourceQuote: "| DSE890 MKII | DSEWebNet® Gateway | 0890-04" };
   CM.commWords(x, ctl("DSE7320"));
   assert.equal(x.status, "unclear");
-  assert.deepEqual(x.wordsMissing, ["5G", "Internet"]);
+  // "Internet/5G" = internet over 4G or 5G (bdk-ghep-dieu-kien-hsmt, Khoa 11/12/2026; CM.CELL_EITHER), no longer 5G itself.
+  assert.deepEqual(x.wordsMissing, ["4G/5G", "Internet"]);
   CM.commRestore(x);
   assert.equal(x.status, "met");
   assert.equal(x.wordsMissing, undefined);
