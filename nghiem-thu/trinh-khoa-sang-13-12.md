@@ -12,11 +12,15 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    - kingway YC6C935N-D30: đây là mã động cơ khí biogas; tổ máy thật là KGD625BS 500 kW / 625 kVA. Lỗi bộ đọc, điều phối tự sửa, không cần duyệt.
 2. Đầu phát pingchang KH420-1-4 và KH420-14: hai trang ghi y hệt (380 kW chính, 420 kW dự phòng, 230/400 V, IP23), bảng tổng cũng dùng KH420-1-4. Đề xuất: coi là một đầu phát KH420-1-4.
 3. 45 NCC có bảng mà 0 tổ máy (PR #1539): sửa bộ đọc được 11 NCC, thêm 484 tổ máy. 34 NCC còn lại (chi tiết `45-ncc-0-model.tsv`):
-   a. Đề nghị xoá 10 NCC: abz-power, meikangsi-sichuan, powgen-argentina, calsion-hefei, leton-power, bertoli, avs-aggregatebau, panda-power (không model nào trong bản lưu), mhi-china (tuabin khí), genpower-turkey (bản lưu chỉ có đầu phát). Cần cân nhắc: calsion-hefei và genpower-turkey web có trang tổ máy mà ta chưa cào; leton, avs, panda còn 2–3 bộ điều khiển. Chờ kết quả soát lại.
+   a. Phiên sửa đề nghị xoá 10 NCC, phiên soát độc lập chỉ đồng ý 2: **meikangsi-sichuan** (một đoạn giới thiệu, không model) và **panda-power** (trang chép mẫu, số tự mâu thuẫn: trang 220 kW ghi bảng 21 kW). Đề xuất: xoá 2 NCC này. GIỮ 8 NCC còn lại: genpower-turkey và mhi-china là hãng có máy trúng thầu thật ở VN; calsion-hefei, leton-power, bertoli chưa cào trang sản phẩm; avs-aggregatebau có 13 cỡ máy + 3 bộ điều khiển; abz-power, powgen-argentina có số động cơ. (Anh từng dặn không ra model thì xoá luôn, nên cần anh chốt lại.)
    b. Giữ 5 NCC không có tổ máy nhưng còn số động cơ dùng được: usuper, huazhong, kc-generatorset, zhongdong, huaquan. Đề xuất: giữ.
    c. 11 NCC có model nhưng trang không ghi mã động cơ (haut, dianbida, grupel, kaichen, liyu, itc, generac, sevenpower, stemac, wagna, mtu-rolls-royce). Đề xuất: làm tiếp bộ đọc cho các NCC này.
-   d. 5 NCC web có model mà bản lưu thiếu (molong, kerui-gas, owell, atlas-copco, haitai). Đề xuất: cào lại.
+   d. 8 NCC web có model mà bản lưu thiếu (molong, kerui-gas, owell, atlas-copco, haitai, calsion-hefei, leton-power, bertoli). Đề xuất: cào lại.
    e. 3 NCC bán sản phẩm khác (bruno tháp đèn, mwm động cơ khí, hiearns động cơ rời). Đề xuất: đổi vai, không xoá.
+4. Đọc câu đồng bộ / xuất xứ trong HSMT (soát #1529, #1534):
+   a. Câu cho CHỌN, vd. IB2500287209 "một trong bốn tổ hợp: cùng thương hiệu với tổ máy; động cơ G7 + đầu phát cùng thương hiệu…", IB2600511196 "cùng một hãng hoặc cấu hình được nhà sản xuất xác nhận đồng bộ": đề xuất KHÔNG coi là đòi đồng bộ (đang làm vậy).
+   b. Một dòng có cả "thương hiệu G7" và "xuất xứ ASEAN" (IB2500553750, IB2500084609, IB2500211376, IB2500386628): nay bỏ cả dòng. Đề xuất: lấy thương hiệu G7 làm điều kiện, bỏ phần xuất xứ ASEAN.
+   c. Gói nhiều phần cùng cỡ, mỗi phần đòi khác nhau (IB2400592848: máy diesel 8,5 kVA đòi G7, máy xăng 8,5 kVA cho G20 + đồng bộ): nay áp chung. Đề xuất: đọc riêng từng phần.
 (Các câu khác Khoa đã trả lời 13/12 ~00:25, ghi ở sổ.)
 
 ## Cần Khoa tự làm
@@ -42,3 +46,6 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1528 đã merge: tổ máy tách theo động cơ, 33.712 model thành 43.423 dòng.
 - #1533 (chặn ô công suất đọc sai ở tờ Keypower) và #1532 (trình cào hết đi vòng link, không lấy chữ của web khác) đã merge.
 - #1530 đã merge: chi tiết tổ máy hiện luôn thông số động cơ, đầu phát, bộ điều khiển đi kèm; trường trống ghi "Chưa có số". Đã mở web thật kiểm.
+- #1529 và #1534 đã merge: đọc câu đồng bộ theo từng bộ phận (gồm ba gói anh chốt), động cơ và đầu phát đòi nước khác nhau thì tách riêng.
+- #1540 đã merge: trình cào hỏi đúng địa chỉ trang; đang cào lại Xingguang.
+- Keypower: soát lại 266 ô công suất của 133 tờ đầu, 0 sai; lượt 4 thêm 42 tờ, 0 sai; đang chạy tiếp.
