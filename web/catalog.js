@@ -1427,7 +1427,7 @@
       else if (ALT_LBL.test(L) && !/power|output|efficien|insulat|protect|voltage|regulat|excit|bearing|winding|pitch|temp|speed|frequency|cool/i.test(L)) valsAt.forEach(([j, v]) => /\d/.test(v) && put(j, "alternator", v)); // a model has a digit: "| Alternator | Control system" is two headings
       // "Starting power: 1,4 kW" is the starter motor's, a heater's or a charger's power is its own: not the genset's.
       else if (OUT_LINE(L)) {
-        const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated";
+        const kind = PRIME_RATE.test(L) ? "prime" : STANDBY.test(L) ? "standby" : "rated", kind0 = kind;
         // "Maximum Power (kw) | 24.5 | 24.2" inside the engine's block ("| Diesel Engine | Model | 404D-22 | 404D-24G3" opens it, gtl-power n105) is the ENGINE's power:
         // the label has no "engine" in it and the part heading is the first cell of a line, not a heading line of its own (so `part` stays empty).
         // "Max power(with fan) | Kw | 575" (longkai-power n1101 / 1145 / 1149 / 1159, two interleaved columns of alternator and engine) is the engine's
@@ -1451,7 +1451,11 @@
         // Output Power (kW) | 240" under "| 发动机 | 参", shanhua; L1-B8) is the engine's, not the set's. Only after such a heading:
         // two-column PDFs set "Engine" before lines of the set ("| Stand by Power | 22KVA/18KW", aosif), so a plain heading is no sign.
         if (part === "engine" && splitHead && /\bkw\b/i.test(L) && !/kva/i.test(L + " " + vals.join(" ")) && vals.length === 1 && /^\d+(\.\d+)?$/.test(vals[0])) { note("công suất kW ghi dưới mục động cơ, không là công suất tổ máy", l); continue; }
-        valsAt.forEach(([j, v]) => {
+        valsAt.forEach(([j, v0]) => {
+          // "182 kW (Standby)" (koten bảng gộp cào lại, cột 60 Hz dưới "| Rated power | 182 kW | 182 kW (Standby)"; soát #1524 điểm 2):
+          // the cell names its own rating in brackets after a figure + unit; that rating is the cell's (no-nho-bo-doc 12/12/2026).
+          const own = String(v0).match(/^(\d+(?:[.,]\d+)?\s*(?:kva|kw))\s*\(\s*(standby|prime)\s*\)$/i);
+          const v = own ? own[1] : v0, kind = own ? own[2].toLowerCase() : kind0;
           const both = String(v).match(/(\d+(?:[.,]\d+)?)\s*(kva|kw)\s*[/／]\s*(\d+(?:[.,]\d+)?)\s*(kva|kw)/i);
           if (both) {
             const a = fnum(both[1]), b = fnum(both[3]); if (!(a > 0) || !(b > 0)) return;

@@ -90,3 +90,14 @@ test("6. tổ máy: mục công suất chỉ có kVA bỏ khi đã có mục cù
   }
   assert.equal(half, 0);
 });
+
+test("7. koten bảng gộp: ô động cơ '182 kW (Standby)' đọc với mức ô ghi", () => {
+  // thu-cao/15ncc-g1 koten-power n174 (dòng nguyên văn, bảng gộp tổ máy + động cơ).
+  const rows = ["| Model | KB200D5 | KB200D6", "| Frequency | 50Hz | 60Hz", "| Phase | 3Ph | 3Ph", "| Voltage | 230/400V | 127/220V",
+    "| Prime Power | 160 kW/200 kVA | 160 kW/200 kVA", "| Standby Power | 176 kW/220 kVA | 176 kW/220 kVA", "| Fuel Tank Capacity | 8hrs | 8hrs",
+    "| Engine Model | 6M16G220/5 | 6M11G176/6", "| Engine speed | 1500rpm | 1800rpm", "| Rated power | 182 kW | 182 kW (Standby)", "| Bore | 126mm | 105mm",
+    "| Strock | 130mm | 130mm", "| Displacement | 9.726L |", "| 100% Prime power | 42.1 | 43.7", "| 75% Prime power | 31.6 | 32.6", "| 50% Prime power | 21.9 | 22.6"];
+  const s = { id: "koten-power", country: "CN", sources: [], specTables: [{ n: 174, title: "Supply 200kva Baudouin Silent Diesel Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.", header: [rows[0]], rows: rows.slice(1) }] };
+  const eng = C.fromSupplier(s).filter((o) => o.kind === "engine" && !o.genset);
+  assert.deepEqual(eng.map((o) => [o.model, o.power]), [["6M16G220/5", { rated: { kW: 182 } }], ["6M11G176/6", { standby: { kW: 182 } }]]);
+});
