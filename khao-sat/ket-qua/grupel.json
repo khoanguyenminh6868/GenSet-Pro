@@ -1,0 +1,81 @@
+{
+ "id": "grupel",
+ "at": "2026-12-12T16:51:07.427Z",
+ "sites": [
+  "https://www.grupel.eu/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.grupel.eu/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 89,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 50,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 49,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://grupel.eu/en/products/portable-generator-gr12000/?_post_id=33744",
+   "name": "Portable Generator GR12000 &#8211; 12kW",
+   "rows": 2,
+   "matched": false,
+   "fields": [
+    "fuel",
+    "phases",
+    "frequency",
+    "voltage",
+    "power"
+   ]
+  },
+  {
+   "url": "https://grupel.eu/ua/products/portativnij-generator-gr12000/",
+   "name": "Портативний генератор GR12000 &#8211; 12kW",
+   "rows": 2,
+   "matched": false,
+   "fields": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://grupel.eu/ua/products/portativnij-generator-gr12000/?post_id=36807",
+   "name": "Портативний генератор GR12000 &#8211; 12kW",
+   "rows": 2,
+   "matched": false,
+   "fields": [
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 89
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "fuel": 24,
+  "phases": 24,
+  "frequency": 46,
+  "voltage": 46,
+  "power": 50,
+  "genset_type": 13
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

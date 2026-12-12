@@ -1,0 +1,388 @@
+{
+ "id": "wartsila",
+ "at": "2026-12-12T16:54:12.107Z",
+ "sites": [
+  "https://www.wartsila.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.wartsila.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 1,
+   "sitemapsInRobots": 1,
+   "fetched": 386,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 9,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 4,
+ "pdf": [
+  {
+   "url": "https://brandhub.wartsila.com/m/77e1670350831669/original/Waterjets-Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brandhub.wartsila.com/m/256d607b214d591c/original/Wartsila-Midsize-waterjets-product-guide.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://wartsila.com/docs/default-source/product-files/seals-bearings/br/wartsila-water-lubricated-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5118976
+  },
+  {
+   "url": "https://wartsila.com/docs/default-source/product-files/seals-bearings/br/brochure-o-sb-seals-bearings-general.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4593841
+  },
+  {
+   "url": "https://wartsila.com/docs/default-source/product-files/seals-bearings/br/wartsila_slrs_interactive.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 15640274
+  },
+  {
+   "url": "https://go.wartsila.com/l/251562/2018-02-09/2684vw",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 727389
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/dual-fuel-engines/wartsila-46f-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 925339
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/segment-brochures/navy/powering-the-world-s-navies",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 4707389
+  },
+  {
+   "url": "https://go.wartsila.com/l/251562/2026-03-13/2vrtvxn",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 294649
+  },
+  {
+   "url": "https://go.wartsila.com/l/251562/2018-03-06/2d52jm",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": true,
+   "size": 314730
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/future-fuel-engines/w%C3%A4rtsil%C3%A4-methanol-engines-leaflet",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 1757937
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/wartsila-31-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1278241
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/future-fuel-engines/w%C3%A4rtsil%C3%A4-32-methanol-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1127264
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/diesel-engines/wartsila-32-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 351294
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/wartsila-20-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1261135
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/dual-fuel-engines/wartsila-25-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1111060
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/propulsors-gears/thrusters/retractable-thrusters-wst-r-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1600558
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/propulsors-gears/thrusters/steerable-thrusters-underwater-mountable-uwm-series-brochure",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": true,
+   "size": 2221714
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/dual-fuel-engines/wartsila-34df-product-guide",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 25815621
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/dual-fuel-engines/wartsila-34df-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1258729
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/port-optimisation/navi-harbour-5",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 2591335
+  },
+  {
+   "url": "https://eu.magazine.intelligentcio.com/download/0161491001669991354?CSC_page=port-management",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 37655847
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/hybrid-solutions/w%C3%A4rtsil%C3%A4-hy-module-for-bulkers-leaflet",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 295970
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/dual-fuel-engines/w%C3%A4rtsil%C3%A4-46ts-df-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1551403
+  },
+  {
+   "url": "https://go.wartsila.com/l/251562/2026-10-30/2vs4cmg",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 344716
+  },
+  {
+   "url": "https://www.wartsila.com/services-catalogue/services-leaflets/leaflet-eco-control-for-retrofits",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 958655
+  },
+  {
+   "url": "https://go.wartsila.com/l/251562/2022-01-17/2txkkry",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 281775
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/power-systems/shore-connection/shore-connection-leaflet",
+   "kind": "khac",
+   "from": "page",
+   "noExt": true,
+   "size": 198079
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/dual-fuel-engines/wartsila-31df-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1278241
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/marine-brochures-pardot-redirects/engines/diesel-engines/wartsila-31-brochure",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": true,
+   "size": 1278241
+  }
+ ],
+ "probes": 93,
+ "samples": [
+  {
+   "url": "https://eu.magazine.intelligentcio.com/download/0161491001669991354?CSC_page=port-management",
+   "kind": "to-may",
+   "err": "quá 30 MB"
+  },
+  {
+   "url": "https://wartsila.com/docs/default-source/product-files/seals-bearings/br/wartsila-water-lubricated-brochure.pdf",
+   "kind": "catalogue",
+   "from": "https://www.wartsila.com/marine/products/shaft-line-solutions",
+   "size": 5118976,
+   "pages": 16,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 16.1 (Macintosh)",
+   "fonts": 4,
+   "chars": 15390,
+   "perPage": 962,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "power",
+    "breaker",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "oil",
+     "bearing",
+     "eff",
+     "cooling",
+     "ip",
+     "noise"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "d528d23b"
+   }
+  },
+  {
+   "url": "https://wartsila.com/docs/default-source/product-files/seals-bearings/br/wartsila_slrs_interactive.pdf",
+   "kind": "khac",
+   "from": "https://www.wartsila.com/marine/products/shaft-line-solutions",
+   "size": 15640274,
+   "pages": 20,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign 15.0 (Macintosh)",
+   "fonts": 31,
+   "chars": 8816,
+   "perPage": 441,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "noise",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "noise",
+     "eff",
+     "bearing",
+     "dims"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "4ea0a2ad"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.wartsila.com/marine/products/engines-and-generating-sets/generating-sets/wartsila-gensets",
+   "name": "Marine gensets and auxiliary engines for reliable ship power",
+   "rows": 95,
+   "matched": false,
+   "fields": [
+    "voltage",
+    "power",
+    "frequency",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.wartsila.com/marine/products/propulsors-and-gears/thrusters/wartsila-transverse-thrusters",
+   "name": "W&auml;rtsil&auml; transverse/tunnel thrusters WTT",
+   "rows": 13,
+   "matched": false,
+   "fields": [
+    "dimensions",
+    "noise",
+    "frequency",
+    "weight",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.wartsila.com/marine/essentials-for-ship-designers",
+   "name": "Design guidance and essential marine solutions for ship designers",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "genset_type",
+    "dimensions",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 405,
+  "500": 4,
+  "timeout": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 2,
+ "webNewCodes": 16,
+ "webNewExamples": [
+  "CTFT125H",
+  "CTFT150H",
+  "WTT11",
+  "WTT14",
+  "WTT16",
+  "WTT21",
+  "WTT24",
+  "WTT28",
+  "WTT32",
+  "WTT36",
+  "WTT40",
+  "WTT45"
+ ],
+ "maybeLinks": 93,
+ "productFieldPages": {
+  "voltage": 1,
+  "power": 1,
+  "frequency": 2,
+  "dimensions": 4,
+  "weight": 5,
+  "noise": 2,
+  "genset_type": 5,
+  "fuel_100": 3
+ },
+ "stopped": false,
+ "minutes": 13,
+ "done": true
+}

@@ -1,0 +1,268 @@
+{
+ "id": "bruno-generators",
+ "at": "2026-12-12T16:29:17.502Z",
+ "sites": [
+  "https://www.brunogenerators.it/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.brunogenerators.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 2,
+   "sitemapsInRobots": 0,
+   "fetched": 571,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 193,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 172,
+ "pdf": [
+  {
+   "url": "https://www.brunogenerators.it/wp-content/uploads/2026/09/BRUNO_Cookie_Policy_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.brunogenerators.it/wp-content/uploads/2026/09/BRUNO_Politica_Cookies_ES.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.brunogenerators.it/wp-content/uploads/2026/09/BRUNO_Politique_Cookies_FR.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.brunogenerators.it/wp-content/uploads/2026/07/BGG_Code_of_Ethics_2026_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2024/07/231_bruno_PARTE-GENERALE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2023/12/Regolamento-Whistleblowing-GRUPPO-BGG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2022/10/News-BAUMA-2022_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2021/09/Trime-BGG-FTG-CS-3_eng.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.brunogenerators.it/wp-content/uploads/2026/09/Cookies-Policy_BRUNOSRL.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-spa.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2022/10/News-BAUMA_201022_ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-ITA-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2024/07/Ethics-code-BGG-GROUP.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://www.brunogenerators.it/wp-content/uploads/2026/07/BGG_Codice_Etico_2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  },
+  {
+   "url": "https://brunogenerators.it/wp-content/uploads/2021/09/20210908-Trime-BGG-FTG-CS-finale.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "robots"
+  }
+ ],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.brunogenerators.it/1500-1800-tr-min/ariete-series/ariete-perkins/?lang=fr",
+   "name": "Bruno Generators - ARIETE-PERKINS",
+   "rows": 128,
+   "matched": false,
+   "fields": [
+    "made_in",
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "genset_type",
+    "phases",
+    "standards",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.brunogenerators.it/1500-1800-rpm-2/series-ariete/ariete-perkins/",
+   "name": "Bruno Generators - ARIETE-PERKINS",
+   "rows": 128,
+   "matched": false,
+   "fields": [
+    "made_in",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "genset_type",
+    "tank",
+    "battery",
+    "breaker",
+    "power",
+    "phases",
+    "noise",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.brunogenerators.it/1500-1800-rpm-2/series-ariete/ariete-perkins/?lang=es",
+   "name": "Bruno Generators - ARIETE-PERKINS",
+   "rows": 128,
+   "matched": false,
+   "fields": [
+    "made_in",
+    "ambient",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "genset_type",
+    "power",
+    "phases",
+    "standards",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 574,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 95,
+ "webNewCodes": 1119,
+ "webNewExamples": [
+  "FQ60FP4",
+  "FQ70FP4",
+  "FQ90FP4",
+  "FQ130FP4",
+  "FQ145FP4",
+  "FQ170FP4",
+  "FQ200FP4",
+  "FQ230FP4",
+  "FQ265FP4",
+  "FQ300FP4",
+  "FQ310FP4",
+  "FQ350FP4"
+ ],
+ "maybeLinks": 252,
+ "productFieldPages": {
+  "made_in": 193,
+  "power": 186,
+  "frequency": 170,
+  "voltage": 179,
+  "power_factor": 168,
+  "genset_type": 86,
+  "phases": 146,
+  "standards": 138,
+  "noise": 142,
+  "tank": 58,
+  "battery": 47,
+  "breaker": 45,
+  "ambient": 51,
+  "brand": 44,
+  "dimensions": 19,
+  "weight": 19,
+  "fuel_100": 19,
+  "current": 1
+ },
+ "stopped": false,
+ "minutes": 22,
+ "done": true
+}

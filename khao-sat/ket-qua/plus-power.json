@@ -1,0 +1,1684 @@
+{
+ "id": "plus-power",
+ "at": "2026-12-12T15:22:29.492Z",
+ "sites": [
+  "https://www.pluspowergenerator.com/"
+ ],
+ "models": 3,
+ "have": {
+  "model": 3,
+  "power": 3,
+  "frequency": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.pluspowergenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 2354,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 2242,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 3,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/29daac2e3163511989ccd6b07485ef37.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201222
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/7e7f1c03959bb7a6f44887f74b3fb990.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200846
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/84bdb15d2e8440f4e837255a6b3aa731.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 185787
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0fc96842d50aeccdbaa366a777ab0f3f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c9875214ca635e542e36a8b0d068ae2e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 201168
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3564e30591ef2b4c7f3bcbf1bcf80391.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200914
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/80c8063bffec317f8827f4015f5b9dad.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3bbda08edaf30bce87f492a3c2d9e771.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f8d8aff3c635947936a7a13d5ea22584.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162431
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c010109cd05dea5b3cbe606b652e1d69.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 201013
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/006490eb9eebd12999cbc56fa7dbcb75.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200930
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/314a387ef090610545248771e82d3cf7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/d15077e02184f373e3d124ef4c20fa4c.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 440557
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c6cb6338c634503032a15582594cbaba.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/7b6d83184f6fa70051dcd1a53bbc5b5e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201962
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/6a11f5efabd66e8b50ed74b8df0c539f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200831
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/39381e42c21411c55f40a22981459dd9.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/a5f875bed1cb40aee58d3c7bd63b4f0c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/968ed27157d9213ee8d55f7cd15bc687.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/6ccd196f5ab916f71ce102798a9440b6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162326
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/85f757ac6e20be14aa1e85df94f84ae2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/954e8198720636b9d14fed93626e0c62.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9e6e48b710f65903400360e9da06d4d6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/438a740a348d1fad9678b6954f9112cf.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 266514
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/cb23a922cc35c960c08081df45a66a4e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/198a5e0a77959546218efa1a1e42cec6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/472c5e4c6ae95a3945e2ee13ad7abc21.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 191978
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/a79814d0821f83aa7812b5e9abebf864.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 185882
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/951cdf52bb58a41dae74b97a114058b3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 202080
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/a16422949c333749876a06b43fd2f116.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 162717
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/b2877fa959286b537ed40c39c39e538a.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 175857
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/36052c94747498c3df44df037c8c56b7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162723
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/839ccd28536b69aa0ded43cb4327d587.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162161
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8d241dcd9cdbad9708eb046ae5f1b01f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201181
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/386c1bb0aefff4d3c7627f7712a6e755.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200849
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/a67a3af81b0319ff83b9a310aa47324b.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 177205
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f3d3b4e15a7f78b75574ce7cafd5715e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9abd6b9eda97d3495458804a4b24e0ec.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e9d3aad66023eda0141db9fbbaf8c624.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200843
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/00d79af206b6389cbeba85fb37a4f684.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201983
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3e4e9289115953a790055b3ea52cd540.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/bb0e647376f8d2b2ad01d14f48aa52fd.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201509
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9daf05996583827109cce1016604ac89.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0ae550a5fe13abade83b7505572e32a2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f67866bc242533b7748f108d3480f117.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 181491
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f81628096604ca94c04adde218e6a223.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ca36a8d90e4e1be11e736959f698feba.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 200868
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/eadcef765ff0aedf11d2836120b9fb0b.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9e630e4d3471c940968358bb6bbcb30b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 178986
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e4f146179473229ab68ff18d3ef2942b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200953
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/305e5fbda47686e34e663946c44dd62d.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 189172
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0b28f48ae6767b62443c736cc627aaca.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c883d0434d514dde0973cf5a2e8df9cd.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/2cefd1806b86cb9d95d9a10e2d7967b4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 202082
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/6d2b38949a64ee86acf52e4d45255cc3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/5d23e2fd6ae0b9ea9562a75d4ad39df0.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/501fcf64c884cfdf698f5738ad15156c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/da205b63b1bc1e9e8d674b3f8e2e33ca.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 202016
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/dfe85307664054de8cb9bc1788e4e9b8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 166769
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/1e456a9c90d8b7e992373b9018ea4362.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/10ce77d0e00b242df58ab60d1a3da23e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201028
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/feb85790dfa73a27d52890c8494965ce.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 200930
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0572e1f81a31534af0524068df5fe427.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/407ceb008087712b1073ab6064876fed.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3e56b32f594a689bf3d5f8bcb287856c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/a860b055a833417458a9667680ac0dfe.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 203758
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/643995f1e3c91fed6a4dd79d0d6fe37e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c0db2cb5097baa99e58dbd44e899eb26.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/b45bd3757718f7e8d6feadd11892a5b8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 202016
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/155df90c4970b21f18a94cdf7e601f77.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 594759
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/adc9bfcd7c83524b40a0e18f96d0b97c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200872
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8cc5d6e12f3e42f094158d9be6fe5df9.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/69153219339837a87a4cc179da5287ca.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0fc1ca102c4e5cae064be870083d6989.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f78564130584841aaf2a75cc40a34a3e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0e2afaff9be91957a3aee07f7f6e4b6d.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 202081
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/42395982314219ff3f951400259241e2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/50ebf7d23973a72a32a7ec47fc474e34.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 594759
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/71b7200ff12b8f8ad91464fd80f06e88.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ffb677d4b792e502490a730c0cfdc01d.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/6c6888d3ba41db24c9ac1f4bad0d7a13.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162195
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/5d87495323ba29c54e0e76c76d9c2cd7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/82cf025af684cd02bea1c7e5ddea2d95.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/846b768bb9acc7930207165b60455040.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 594759
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f7223b3204cdf7205dcfdc3a59d5078a.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0afb4bb219a865f7ec62a01733b1304f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/6bed14b3c8681bc12749cdee0e9e8787.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/60e17ffe9d6b53f49d7de31891c83017.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200891
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/72d982db0c02b2c64c1c93c8a17651f1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 202081
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/72daa6118c2dea66c10b636a7cc074a5.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/bfdd3148d8ae9197c0c87d17360c3679.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/d130211d51daf37075c121161f192f79.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364063
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/27fd80f073900eaa487c7687fffe0790.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200937
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3d5267b292961cee62dd564d36f9e087.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201169
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/58adfbb0f7cde791198e7b0f64939a60.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200843
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/2dcaa25c6e187832405c5fab03808544.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/48ac572bfddd00be3dd060c8ea1d8410.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201486
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c218c7feee3826713993faed4684b8a8.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 161751
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3082143628abd7c4deb16d516a5e4fba.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8514a74cafe3eeb5e71c0ec803749357.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0731207f1ce0709310b045bcbbe87125.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181333
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/b8059aa65e26f1af346bfab59433edc1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/cfc27d5fd6114c73799e52ddbe7d6ed4.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 166401
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/879aabd3b3b7aff1ad11cbda34b884c8.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201169
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/5f53178b7af426ed7eefffea3bbf1b2b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 166585
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/7fbc428805f28dccb21d58c9ec186c29.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200937
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8c017c136f7cc00fca5d8e43428f5770.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/95ead6ff1a0b08359af93ac3a2e53191.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201594
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/b7b1adb832cb5f2d6b5116bc8bf1096f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0388301bb901664036cc223a5b442da9.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/96e853b6b29921b025a15acd2239163b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/764b2b03ccf6f160e2d5825c63908782.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200827
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/2057ae5f7cfb71911f1d27f5e5bdda84.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/86af9276cf55723bcbdd77acbc0412d7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0394007ba2bf202e332c0af76649157e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200841
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/04c01a2ea4939cd11b48ae416fadfb84.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/86c4fc50e26ba41b28f7287c3250911d.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/936445c1e1c6697ae673a314168d6437.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 201509
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/45762343fbeaa0576dcea7b5da6baa23.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 177365
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/098ba1087fc171052adc9e42863f7629.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/35026619231c618e7df504745d6e35f6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 162215
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8d7df7f31d945ecef4462b1f1b76a6a3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/501da5b363d6387dd8acd7760c9bf3bc.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 166482
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9ce5fd9eb046a4b176e47dcc28d9c6e3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200904
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/92568ead0612ab56309b5ff5641c1362.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 236070
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/911910a1e2f0d88d65512469df40b75e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/08412e3d46e860b8476c4ebaf10c0c6c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 177365
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/940de1bb93f40bacb5586c69f7fcb744.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 202063
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/82f376e0f3a5c61a8976611ad9747eb7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e8b4efb3bdad8f9c847094455808f126.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200911
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f7012bcee38320b2bcdd3e11669ca445.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f6f3799d7cc2ff86f03dd02a8f08588f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 251599
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/56edade067ffb53b7d9165d715c702d1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/158e1b05a7a473c05eddd24a9e64b77d.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 175665
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3132269842c242c8cbf0495d355dcc58.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200913
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/97d856545e5e49bed0bec6160d49985e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/7088867d5373f54ba1b3528404e302af.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/65239c8f1c9b607ecf040f783b3d9fad.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 176145
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/eac8b4f8abd32b9fbaa1f959161a8fcb.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ddc237273815769119724d420c073866.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 188971
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/174981aa37791ea1a9c3ac74529e17c6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/1f615ad40b18481fdce493d7e846be02.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/dccafe5c88831e6a42ae01c73896ce67.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/bdcc967f5208bd8c3c4fd8253544019e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/cd489e9f26aaf7370a3322d4d77a500d.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f27f5c3311f5b275848ace66ceb85a22.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8bea26c6cb171dc464c2d29dc4a2c83a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/513a225d144fb4ced9af71515d99e5df.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 200908
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/2f28abd076a1cc0bb67140b9da594e7b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/1677bad8b7cf047ab9837da81864aa3c.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/7cfaad7a8b8395978b801a9984834000.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/98cdba5ee30a5ce894fbee46f04c24af.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 190576
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/d69ffce995ed447bedf09dfb448185c2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3b0e6312a4e762f02bb5e7449897ed2f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 184758
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/23bd11416f0ee68522814a9d20d5430a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/5c03895f6543b866691c14eef31340ed.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/5dfb026b978a787ec98bad950f9ef3c4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 190502
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3eb14d672ecb0e8ff866d82203256fcf.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "timeout"
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/934b67466cae5b6daba797187100bec7.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3fc0641aa9559a495d42496b04f6ad71.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/13ebc64dae4c174e3f41ba2313d4c6c0.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 184618
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/2ddec8372f889f1c3d6732f6fea09052.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/5de3f2d836219362882aa78654692730.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/97f2717395cbc1d6dc47116fb828ac96.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ede154ea1091582f40b4040888c66d2d.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e48dd0f626f2aa2c6703d4cd41105772.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e476a7c119af51bf569e6f36b435533f.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ccfbc32bd3d7543df03f4f46a2c8d320.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c5ad186476710ddf38eb9128ddd47c90.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9764ccfeea82c08685517c4e526fdd6a.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/50fa9a7eb52b7d0c602dfdc25678dded.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 184617
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8d3f443e5d6defabb558456e184b4ef0.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 313178
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e1b6b819128ee2f033e1f08ddd961dc3.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8cd0a552569d037beab2d1f26e431280.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8cdd237ee70891e33c91433bd7aaa0be.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/abb45feda32295695a8b4f57c86009fe.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 184554
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/181cfd5b4a0a0a9a8e5ac02301ba7677.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/93fe25dc863356bcf52e1096b055e010.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/446cc6166b69054dad9312ce8654bd08.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 184536
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8f39e816b884b74b8a0a8c327210b5f4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/024179aa419542724e384c8862c3f0b1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/3db6afd6d889db6700981a45edd08c88.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 389259
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/db487159763531c50fc764639c0b3198.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 184552
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/571469752067be56558c38798c98f31e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/e8c9b53f2672262e2f43d1dac8e5d82b.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/b4e566fbceb26c3b802644e1327b00fe.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/253b97195f72035b9e62bacfc96dad48.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 181729
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ff43ed265c0873755127dfbdb3f4ec66.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/72dc8998344a2234821e93b998c92fdd.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 941842
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/4957b4f2e3791de27b248134da18dfab.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c90aa2e93f7144f289d05ba05b1e4769.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 182132
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/ff0483decf9a1e4f67f233673655e29e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f2e626a0c16036fb50958ab9a3a116be.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182129
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/0144a1e32db0340c0d58aa138d19f0a9.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/b177f0b896a048d2d9df02a9c1058a65.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 182143
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/9d83b55b5700b4cfb83785341feb2a6f.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/f5bbd6ba8397c0418f94a8871206f6ef.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182136
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/80608e4f4728525eac218d2501c3f3a6.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/13e6b63b61cb68e989996a714342cd0e.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182144
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/194c8a562978ecbbb7f9318db8068499.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/7d815cdee35a12a2337918513966e328.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 182149
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/8d2830d8588dd4e88f72bc5ee17e33db.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 322929
+  }
+ ],
+ "probes": 128,
+ "samples": [
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c9875214ca635e542e36a8b0d068ae2e.pdf",
+   "kind": "to-may",
+   "from": "https://www.pluspowergenerator.com/lovol-1004tg-50hz-56kw-70kva-power-lovol-diesel-engines-for-sale_p277.html",
+   "size": 201168,
+   "pages": 1,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 2,
+   "chars": 2209,
+   "perPage": 2209,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "brand",
+    "power_factor",
+    "frequency",
+    "voltage",
+    "phases",
+    "dimensions",
+    "fuel",
+    "weight",
+    "tank",
+    "fuel_100",
+    "standards",
+    "battery",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "pf",
+     "bore",
+     "disp",
+     "voltage",
+     "compr",
+     "phase",
+     "engPower",
+     "dims",
+     "weight",
+     "oil",
+     "tank"
+    ],
+    "producer": "WPS 表格",
+    "sig": "d78bc781"
+   }
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/c010109cd05dea5b3cbe606b652e1d69.pdf",
+   "kind": "to-may",
+   "from": "https://www.pluspowergenerator.com/fawde-4dw81-23d-50hz-12kw-15kva-power-fawde-generator-for-sale_p105.html",
+   "size": 201013,
+   "pages": 1,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 2,
+   "chars": 2206,
+   "perPage": 2206,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "brand",
+    "power_factor",
+    "frequency",
+    "voltage",
+    "phases",
+    "dimensions",
+    "fuel",
+    "weight",
+    "tank",
+    "fuel_100",
+    "standards",
+    "battery",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "pf",
+     "bore",
+     "disp",
+     "voltage",
+     "compr",
+     "phase",
+     "engPower",
+     "dims",
+     "weight",
+     "oil",
+     "tank"
+    ],
+    "producer": "WPS 表格",
+    "sig": "d78bc781"
+   }
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/uploadfile/attachment/29daac2e3163511989ccd6b07485ef37.pdf",
+   "kind": "khac",
+   "from": "https://www.pluspowergenerator.com/yanmar-3tnv88-gge-50hz-12-5kva-60hz-15kva-yanmar-diesel-generator-set_p143.html",
+   "size": 201222,
+   "pages": 1,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 2,
+   "chars": 2210,
+   "perPage": 2210,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "brand",
+    "power_factor",
+    "frequency",
+    "voltage",
+    "phases",
+    "dimensions",
+    "fuel",
+    "weight",
+    "tank",
+    "fuel_100",
+    "standards",
+    "battery",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "pf",
+     "bore",
+     "disp",
+     "voltage",
+     "compr",
+     "phase",
+     "engPower",
+     "dims",
+     "weight",
+     "oil",
+     "tank"
+    ],
+    "producer": "WPS 表格",
+    "sig": "d78bc781"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.pluspowergenerator.com/cummins-4bta3-9-g2-50hz-60kva-60hz-65kva-heavry-duty-inductrial-generator_p11.html",
+   "name": "Cummins 4BTA3.9-G2 50Hz/60kVA 60Hz/65kVA heavry duty Inductrial Generator",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "tank",
+    "brand",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/sdec-4ztaa4-1-g21-50hz-70kva-diesel-generator-set_p385.html",
+   "name": "SDEC 4ZTAA4.1-G21 50Hz/70kVA Diesel Generator Set",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "tank",
+    "brand",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "noise",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.pluspowergenerator.com/cummins-4bta3-9-g2-50hz-60kva-60hz-65kva-heavry-duty-inductrial-generator_p11.html",
+   "name": "Cummins 4BTA3.9-G2 50Hz/60kVA 60Hz/65kVA heavry duty Inductrial Generator",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "tank",
+    "brand",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 2354,
+  "500": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 128,
+ "productFieldPages": {
+  "power": 2242,
+  "frequency": 2242,
+  "genset_type": 2242,
+  "tank": 2242,
+  "brand": 2242,
+  "fuel_100": 505,
+  "dimensions": 487,
+  "weight": 487,
+  "standards": 2242,
+  "noise": 60,
+  "phases": 192,
+  "voltage": 19,
+  "ambient": 8,
+  "battery": 6,
+  "overload": 3,
+  "fuel_75": 5
+ },
+ "stopped": false,
+ "minutes": 67,
+ "done": true
+}

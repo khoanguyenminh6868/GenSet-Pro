@@ -1,0 +1,70 @@
+{
+ "id": "hykama-wuxi",
+ "at": "2026-12-12T14:42:11.504Z",
+ "sites": [
+  "https://www.hykama.com/"
+ ],
+ "models": 12,
+ "have": {
+  "model": 12,
+  "power": 12
+ },
+ "perSite": [
+  {
+   "site": "https://www.hykama.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1589,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 135,
+ "productPagesMatched": 12,
+ "ourModelsOnWeb": 12,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.hykama.com/product/97",
+   "name": "KDE19ST - 无锡华源凯马发动机有限公司",
+   "rows": 0,
+   "matched": true,
+   "fields": []
+  },
+  {
+   "url": "https://www.hykama.com/product/98",
+   "name": "KDE14T/T3 - 无锡华源凯马发动机有限公司",
+   "rows": 0,
+   "matched": true,
+   "fields": []
+  },
+  {
+   "url": "https://www.hykama.com/product/99",
+   "name": "KDE15E/E3 - 无锡华源凯马发动机有限公司",
+   "rows": 0,
+   "matched": true,
+   "fields": []
+  }
+ ],
+ "status": {
+  "200": 1589,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 2
+ },
+ "stopped": false,
+ "minutes": 40,
+ "done": true
+}
