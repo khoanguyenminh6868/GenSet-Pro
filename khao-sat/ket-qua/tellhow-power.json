@@ -1,0 +1,124 @@
+{
+ "id": "tellhow-power",
+ "at": "2026-12-12T09:48:30.796Z",
+ "sites": [
+  "https://www.tellhowgenset.com/"
+ ],
+ "models": 241,
+ "have": {
+  "model": 241,
+  "dimensions": 241,
+  "power": 131,
+  "fuel_100": 131,
+  "weight": 131,
+  "fuel": 32
+ },
+ "perSite": [
+  {
+   "site": "https://www.tellhowgenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 513,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 66,
+ "productPagesMatched": 24,
+ "ourModelsOnWeb": 241,
+ "tablePages": 27,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.tellhowgenset.com/product/16-kw-3000-kw-thly-series-diesel-generator-set/",
+   "name": "16kW-3000kW THLY series diesel generator set",
+   "rows": 77,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "frequency",
+    "fuel_100",
+    "noise",
+    "power",
+    "weight",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.tellhowgenset.com/pt-pt/product/thly-series-diesel-generator-set/",
+   "name": "Grupo gerador a diesel da série THLY",
+   "rows": 77,
+   "matched": true,
+   "fields": [
+    "dimensions",
+    "frequency",
+    "power",
+    "fuel_100",
+    "weight",
+    "ambient",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.tellhowgenset.com/product/thlv-series-diesel-generator-set/",
+   "name": "160kW-641kW THLV (VOLVO)series diesel generator set",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "frequency",
+    "fuel_100",
+    "noise",
+    "power",
+    "weight",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 513,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 1,
+ "webNewCodes": 3,
+ "webNewExamples": [
+  "THCQ3200PL",
+  "THLC90",
+  "THLC100"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "voltage": 34,
+  "genset_type": 37,
+  "frequency": 49,
+  "fuel_100": 25,
+  "noise": 43,
+  "power": 47,
+  "weight": 28,
+  "ambient": 36,
+  "dimensions": 34,
+  "tank": 12,
+  "power_factor": 5,
+  "load_step": 2,
+  "overload": 5,
+  "breaker": 1,
+  "phases": 5,
+  "freq_regulation": 3,
+  "battery": 5,
+  "current": 3,
+  "fuel_75": 1,
+  "fuel_50": 1,
+  "brand": 2
+ },
+ "stopped": false,
+ "minutes": 33,
+ "done": true
+}

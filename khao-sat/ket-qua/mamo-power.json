@@ -1,0 +1,115 @@
+{
+ "id": "mamo-power",
+ "at": "2026-12-12T09:18:49.120Z",
+ "sites": [
+  "https://www.mamopower.com/"
+ ],
+ "models": 344,
+ "have": {
+  "model": 344,
+  "power": 344
+ },
+ "perSite": [
+  {
+   "site": "https://www.mamopower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 457,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 358,
+ "productPagesMatched": 55,
+ "ourModelsOnWeb": 344,
+ "tablePages": 60,
+ "pdf": [],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.mamopower.com/silent-diesel-generator-set-yuchai-product/",
+   "name": "Silent diesel generator set-Yuchai",
+   "rows": 191,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.mamopower.com/chongqing-cummins-open-diesel-generator-set-product/",
+   "name": "Open frame diesel generator set-Cummins",
+   "rows": 136,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.mamopower.com/cumminsdieselgenerator-product/",
+   "name": "Cummins Series Diesel Generator",
+   "rows": 106,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "frequency",
+    "noise",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 457,
+  "404": 458,
+  "500": 23
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 257,
+ "webNewExamples": [
+  "TD83",
+  "TD100",
+  "TSC17",
+  "TSC16",
+  "TSC23",
+  "TSC28",
+  "TSC34",
+  "TSC44",
+  "TSC69",
+  "TSC75",
+  "TSC88",
+  "TSC96"
+ ],
+ "maybeLinks": 248,
+ "productFieldPages": {
+  "genset_type": 313,
+  "power": 358,
+  "frequency": 99,
+  "voltage": 358,
+  "noise": 40,
+  "ambient": 71,
+  "fuel_100": 57,
+  "weight": 17,
+  "brand": 56,
+  "phases": 167,
+  "power_factor": 44,
+  "fuel_75": 39,
+  "fuel_50": 39,
+  "tank": 41,
+  "dimensions": 28,
+  "breaker": 13
+ },
+ "stopped": false,
+ "minutes": 25,
+ "done": true
+}

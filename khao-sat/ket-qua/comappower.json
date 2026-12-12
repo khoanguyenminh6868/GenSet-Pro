@@ -1,0 +1,101 @@
+{
+ "id": "comappower",
+ "at": "2026-12-12T09:14:37.228Z",
+ "sites": [
+  "https://comappower.com/"
+ ],
+ "models": 425,
+ "have": {
+  "model": 425,
+  "power": 422,
+  "fuel": 17
+ },
+ "perSite": [
+  {
+   "site": "https://comappower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 163,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 93,
+ "productPagesMatched": 13,
+ "ourModelsOnWeb": 425,
+ "tablePages": 92,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://comappower.com/product/cummins-powered-genset/",
+   "name": "CUMMINS® POWERED GENSET",
+   "rows": 160,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://comappower.com/product/perkins-generator-set/",
+   "name": "PERKINS GENERATOR SET",
+   "rows": 116,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://comappower.com/product/ricardo-generator-set/",
+   "name": "RICARDO GENERATOR SET",
+   "rows": 108,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 163,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "COM15"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "brand": 93,
+  "genset_type": 93,
+  "frequency": 91,
+  "power": 93,
+  "made_in": 1,
+  "voltage": 79,
+  "fuel_100": 78,
+  "noise": 78,
+  "dimensions": 79,
+  "ambient": 78,
+  "tank": 78,
+  "fuel_75": 78,
+  "fuel_50": 78,
+  "overload": 78
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

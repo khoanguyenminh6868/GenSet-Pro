@@ -1,0 +1,170 @@
+{
+ "id": "yingtai-jiangsu",
+ "at": "2026-12-12T10:21:41.028Z",
+ "sites": [
+  "https://www.yingtaigroup.com/"
+ ],
+ "models": 187,
+ "have": {
+  "model": 187,
+  "power": 186,
+  "current": 126,
+  "fuel_100": 10,
+  "dimensions": 158,
+  "weight": 177,
+  "fuel": 24
+ },
+ "perSite": [
+  {
+   "site": "https://www.yingtaigroup.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 54,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 20,
+ "productPagesMatched": 16,
+ "ourModelsOnWeb": 186,
+ "tablePages": 19,
+ "pdf": [
+  {
+   "url": "https://jrrorwxhnjrrli5q.ldycdn.com/%E4%BA%A7%E5%93%81%E7%A2%B3%E8%B6%B3%E8%BF%B9%E6%8A%A5%E5%91%8A-aidloBprKnilpSRilqijlnlio.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1286950
+  },
+  {
+   "url": "https://www.yingtaigroup.com/%E4%BA%A7%E5%93%81%E7%A2%B3%E8%B6%B3%E8%BF%B9%E6%8A%A5%E5%91%8A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://jrrorwxhnjrrli5q.ldycdn.com/%E4%BA%A7%E5%93%81%E7%A2%B3%E8%B6%B3%E8%BF%B9%E6%8A%A5%E5%91%8A-aidloBprKnilpSRilqijlnlio.pdf",
+   "kind": "khac",
+   "from": "https://www.yingtaigroup.com/chanpintanzujibaogao.html",
+   "size": 1286950,
+   "pages": 18,
+   "producer": "Foxit PhantomPDF - Foxit Corporation",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Foxit PhantomPDF - Foxit Corporation",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.yingtaigroup.com/pd48425735.html",
+   "name": "沃尔沃发电机组",
+   "rows": 138,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "noise",
+    "fuel_100",
+    "weight",
+    "ambient",
+    "current",
+    "dimensions",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.yingtaigroup.com/pd47425735.html",
+   "name": "玉柴发电机组",
+   "rows": 136,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "power",
+    "ambient",
+    "fuel_100",
+    "noise",
+    "current",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.yingtaigroup.com/pd46310735.html",
+   "name": "英泰/原装进口康明斯柴油发电机组",
+   "rows": 114,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "standards",
+    "ambient",
+    "current",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 54,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 291,
+ "webNewExamples": [
+  "X33G1",
+  "S38G4",
+  "S38G6",
+  "S38G7",
+  "QSB5G3",
+  "QSB5G4",
+  "QSB5G5",
+  "QSB5G6",
+  "QSB7G3",
+  "QSB7G4",
+  "QSB7G5",
+  "QSL9G2"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 20,
+  "genset_type": 20,
+  "noise": 8,
+  "fuel_100": 8,
+  "weight": 14,
+  "ambient": 8,
+  "current": 17,
+  "dimensions": 17,
+  "power": 17,
+  "standards": 3,
+  "voltage": 6,
+  "frequency": 5,
+  "power_factor": 1,
+  "load_step": 1,
+  "phases": 2
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

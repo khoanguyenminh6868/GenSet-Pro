@@ -1,0 +1,2512 @@
+{
+ "id": "powerpack",
+ "at": "2026-12-12T11:55:36.638Z",
+ "sites": [
+  "https://www.powerpackgenerator.com/"
+ ],
+ "models": 126,
+ "have": {
+  "model": 126,
+  "power": 126,
+  "frequency": 126,
+  "fuel_100": 126,
+  "fuel_75": 126,
+  "fuel_50": 126
+ },
+ "perSite": [
+  {
+   "site": "https://www.powerpackgenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 3834,
+   "left": 197,
+   "why": "hết giờ",
+   "sitemapPdf": 132
+  }
+ ],
+ "productPages": 31,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 126,
+ "tablePages": 31,
+ "pdf": [
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1739530010/1743108253pg10-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892603
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741687561/1743108501pg15-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892633
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741688263/1743108554pg22-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892532
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741688843/1743108602pg33-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892580
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741689312/1743108653pg50-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892719
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741689622/1743108687pg66-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 894542
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741689904/1743108760pg72-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 934725
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741690199/1743108822pg88-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 893020
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741691440/1743108880pg110-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892688
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741691704/1743108902pg150-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892739
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741692147/1743108933pg165-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892972
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741695877/1743108959pg200-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892635
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741696198/1743108993pg220-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892820
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741696465/1743109025pg250-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892692
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741696765/1743109060pg275-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892673
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741697026/1743109086pg350-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892689
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741697477/1743109174pg400-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892725
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741698468/1743109200pg450-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892695
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741698762/1743109225pg500-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 894236
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741699012/1743109260pg550-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892641
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741772977/1743109360pg660-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892911
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741773514/1743109400pg700-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 944437
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741773788/1743109437pg850-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 893047
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741774141/1743109464pg900-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892983
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741774460/1743109491pg1000-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892702
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741775315/1743109820pg1125-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1107660
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741775677/1743109899pg1250-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892750
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741776120/1743109926pg1385-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 893121
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741776535/1743109957pg1500-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892717
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741776877/1743110004pg1650-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892936
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741777168/1743110035pg1875-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 893064
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741777484/1743110062pg2000-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892690
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741777859/1743110090pg2250-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892643
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741778219/1743110117pg2500-p.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892702
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741856548/1743186709pg220-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 898492
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741857416/1743193410pg35-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896173
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741857727/1743193448pg50-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 898440
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741858038/1743193485pg70-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 898477
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741858440/1743193552pg82-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 898839
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741858725/1743193593pg110-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 898488
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741859112/1743193636pg137-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 903482
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741859765/1743193661pg150-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 897758
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741860035/1743193692pg165-k.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 898100
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741860281/1743194256pg13-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892357
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741860772/1743194293pg22-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892498
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741862113/1743194318pg27-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892340
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741862396/1743194354pg33-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892279
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741862613/1743194379pg44-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 927148
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741863120/1743194403pg55-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892352
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741863338/1743194448pg70-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892421
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741863596/1743194473pg80-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892743
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741863875/1743194499pg100-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 893652
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741864126/1743194524pg110-y.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892454
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741868681/1743195678pg88-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896206
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741868904/1743195708pg110-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896023
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741869184/1743195752pg135-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 895786
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741869512/1743195784pg187-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896345
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741869976/1743195833pg220-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 932061
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741870236/1743195871pg275-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 895940
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741870477/1743195905pg330-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 895883
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741871269/1743197062pg500-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 894631
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741871493/1743197091pg550-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 895924
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741871946/1743197132pg660-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896181
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741945283/1743261758pg250-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896813
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741944819/1743261924pg220-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1300264
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741945685/1743262127pg275-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896826
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741946169/1743262151pg330-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896808
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741951226/1743262192pg400-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 899761
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741952470/1743262218pg470-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 899775
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741956524/1743262240pg510-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 899745
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741956774/1743262266pg580-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 900090
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741957223/1743262285pg630-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 899936
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742023091/1743262308pg710-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896831
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742023445/1743262329pg750-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896826
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742023800/1743262351pg825-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 897182
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742024086/1743262372pg900-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 897135
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742024582/1743262396pg1000-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896841
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742028567/1743513119pg25-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 897787
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742028816/1743513151pg35-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896316
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742029042/1743513233pg44-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896343
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742029282/1743513252pg50-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896402
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742029527/1743513281pg55-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896350
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742029748/1743513309pg72-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896345
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742029985/1743513339pg88-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896641
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742030240/1743513375pg110-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896479
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742030495/1743513400pg150-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896503
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742030819/1743513430pg165-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896691
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742031043/1743513454pg220-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 897239
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742033707/1743513476pg250-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896371
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742033974/1743513502pg275-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896419
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742034204/1743513522pg350-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896398
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742034494/1743513547pg400-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896623
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742034925/1743513576pg440-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896472
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742035257/1743513600pg500-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896461
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742035531/1743513629pg550-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896419
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742035789/1743513652pg715-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896492
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742036789/1743513676pg750-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896403
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742037303/1743513724pg825-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896833
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742041927/1743513745pg900-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896708
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742042226/1743513768pg1000-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896464
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742042531/1743513792pg1100-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896470
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742042868/1743513857pg1250-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896533
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742043565/1744015948pg1400-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 895142
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742043815/1744015978pg1500-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1041495
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742044735/1744016020pg1650-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1041569
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742044998/1744016044pg1900-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1041943
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742045263/1744016074pg2000-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 892896
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742046266/1744016100pg2250-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1041560
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742046566/1744016160pg2500-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1041557
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742808060/1744023239pg300-d.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 896904
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1318852
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2199844
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 237016
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 266390
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 235932
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 352335
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741864348/1784297185pg33-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4042214
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741868149/1784298087pg55-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1059988
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741868427/1784298371pg66-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1061867
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1784313297/1784316483pg22-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1053570
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1784316518/1784317425pg44-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1052356
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742046889/1786448367pg2750-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1494580
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1742026834/1786578931pg20-b.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1053793
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786656996/1786663363pg14-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1097148
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786657702/1786663448pg20-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1067052
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786657807/1786664556pg63-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1065826
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786657740/1786664641pg23-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1067094
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786657768/1786664698pg38-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1066387
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786657781/1786664743pg46-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1066874
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1786657793/1786664790pg55-ym.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1066612
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741871008/1786834969pg440-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1017886
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/yuklenen/pdf/urunler/1741870747/1786835056pg385-i.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1018357
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605624a1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605688a2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605725a3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449122/1781605762a4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367061servo.pdf",
+   "kind": "khac",
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/products/yuklenen/pdf/kategoriler/1739449087/1744367142static.pdf",
+   "kind": "khac",
+   "err": "HTTP 404"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.powerpackgenerator.com/products/voltage-stabilizers.html",
+   "name": "Voltage Stabilizers",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "standards",
+    "phases",
+    "overload",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/voltage-stabilizers.html",
+   "name": "Voltage Stabilizers",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "standards",
+    "phases",
+    "overload",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.powerpackgenerator.com/products/products/products/voltage-stabilizers.html",
+   "name": "Voltage Stabilizers",
+   "rows": 4,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "standards",
+    "phases",
+    "overload",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3834,
+  "400": 19,
+  "404": 315
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 31,
+  "voltage": 31,
+  "standards": 31,
+  "phases": 31,
+  "overload": 31,
+  "brand": 31
+ },
+ "stopped": false,
+ "minutes": 108,
+ "done": true
+}

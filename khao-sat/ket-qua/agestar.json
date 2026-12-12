@@ -1,0 +1,124 @@
+{
+ "id": "agestar",
+ "at": "2026-12-12T09:11:05.669Z",
+ "sites": [
+  "https://www.agestarem.com/"
+ ],
+ "models": 515,
+ "have": {
+  "model": 515,
+  "power": 515,
+  "frequency": 445,
+  "dimensions": 504,
+  "weight": 504,
+  "fuel_100": 138
+ },
+ "perSite": [
+  {
+   "site": "https://www.agestarem.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 139,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 22,
+ "productPagesMatched": 22,
+ "ourModelsOnWeb": 514,
+ "tablePages": 22,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.agestarem.com/CUMMINS-Series-p.html",
+   "name": "CUMMINS Series (open type)",
+   "rows": 84,
+   "matched": true,
+   "fields": [
+    "phases",
+    "genset_type",
+    "overload",
+    "breaker",
+    "ambient",
+    "battery",
+    "voltage",
+    "frequency",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.agestarem.com/CUMMINS-Series-Diesel-Generator-set-p.html",
+   "name": "CUMMINS Series (silent type)",
+   "rows": 83,
+   "matched": true,
+   "fields": [
+    "phases",
+    "genset_type",
+    "overload",
+    "breaker",
+    "ambient",
+    "battery",
+    "voltage",
+    "frequency",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.agestarem.com/PERKINS-Series-p.html",
+   "name": "PERKINS Series (silent type)",
+   "rows": 70,
+   "matched": true,
+   "fields": [
+    "phases",
+    "genset_type",
+    "overload",
+    "breaker",
+    "ambient",
+    "battery",
+    "voltage",
+    "frequency",
+    "fuel_100",
+    "power",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 139,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "phases": 22,
+  "genset_type": 22,
+  "overload": 20,
+  "breaker": 20,
+  "ambient": 20,
+  "battery": 20,
+  "voltage": 22,
+  "frequency": 22,
+  "fuel_100": 22,
+  "dimensions": 22,
+  "weight": 22,
+  "power": 22
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}

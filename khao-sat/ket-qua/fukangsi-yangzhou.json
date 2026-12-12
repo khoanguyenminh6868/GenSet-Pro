@@ -1,0 +1,111 @@
+{
+ "id": "fukangsi-yangzhou",
+ "at": "2026-12-12T09:43:34.815Z",
+ "sites": [
+  "http://yzfks.cn/"
+ ],
+ "models": 293,
+ "have": {
+  "model": 293,
+  "power": 246,
+  "current": 51,
+  "fuel_100": 211,
+  "dimensions": 293,
+  "weight": 292,
+  "fuel": 8
+ },
+ "perSite": [
+  {
+   "site": "http://yzfks.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 50,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 7,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 149,
+ "tablePages": 7,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://yzfks.cn/?products_13/62.html",
+   "name": "玉柴柴油发电机组",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "brand",
+    "noise",
+    "fuel_100",
+    "power",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://yzfks.cn/?products_12/65.html",
+   "name": "康明斯柴油发电机组",
+   "rows": 65,
+   "matched": true,
+   "fields": [
+    "brand",
+    "noise",
+    "power",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://yzfks.cn/?products_28/59.html",
+   "name": "潍柴柴油发电机组",
+   "rows": 60,
+   "matched": true,
+   "fields": [
+    "brand",
+    "noise",
+    "fuel_100",
+    "power",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 50,
+  "403": 1,
+  "timeout": 1,
+  "err": 18
+ },
+ "refusals": [
+  {
+   "url": "http://yzfks.cn/?products_42",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 6,
+ "webNewExamples": [
+  "FKSC22",
+  "FKSY22A",
+  "FKSQ22",
+  "FKSQ400",
+  "FKSV450",
+  "FKSQ450"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 7,
+  "noise": 7,
+  "fuel_100": 2,
+  "power": 7,
+  "dimensions": 7,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 5,
+ "done": true
+}

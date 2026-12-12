@@ -1,0 +1,153 @@
+{
+ "id": "superwatt-power",
+ "at": "2026-12-12T13:43:11.162Z",
+ "sites": [
+  "https://www.swtgenset.com/"
+ ],
+ "models": 78,
+ "have": {
+  "model": 78,
+  "power": 78,
+  "dimensions": 78,
+  "weight": 71
+ },
+ "perSite": [
+  {
+   "site": "https://www.swtgenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 1944,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 423,
+ "productPagesMatched": 206,
+ "ourModelsOnWeb": 78,
+ "tablePages": 274,
+ "pdf": [
+  {
+   "url": "https://www.swtgenset.com/energy-storage-system/916774121a6aa17688d36bd801.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.swtgenset.com/cummins-diesel-generator/57570663.html",
+   "name": "Diesel Generator Powered by Cummins 300kVA-2000kVA",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "standards",
+    "frequency",
+    "brand",
+    "made_in",
+    "phases",
+    "battery",
+    "breaker",
+    "weight",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.swtgenset.com/cummins-diesel-generator/57570663.html",
+   "name": "Diesel Generator Powered by Cummins 300kVA-2000kVA",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "standards",
+    "frequency",
+    "brand",
+    "made_in",
+    "phases",
+    "battery",
+    "breaker",
+    "weight",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "https://www.swtgenset.com/cummins-diesel-generator/57570689.html",
+   "name": "1250kVA Diesel Generator Powered by Cummins",
+   "rows": 18,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "standards",
+    "frequency",
+    "brand",
+    "made_in",
+    "phases",
+    "battery",
+    "breaker",
+    "weight",
+    "dimensions"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1945,
+  "404": 91,
+  "err": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.swtgenset.com/inquiry.html",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 176,
+ "webNewExamples": [
+  "SP825HV11",
+  "SP900HV11",
+  "SP1100HV11",
+  "SP1375HV11",
+  "SP1650HV11",
+  "SP1875HV11",
+  "SP2200HV11",
+  "SP2500HV11",
+  "SP23",
+  "SP30",
+  "SP73",
+  "SP88"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 422,
+  "genset_type": 423,
+  "voltage": 423,
+  "standards": 423,
+  "frequency": 423,
+  "brand": 413,
+  "made_in": 410,
+  "phases": 406,
+  "battery": 423,
+  "breaker": 386,
+  "weight": 378,
+  "dimensions": 296,
+  "tank": 32,
+  "noise": 30,
+  "load_step": 2
+ },
+ "stopped": false,
+ "minutes": 51,
+ "done": true
+}

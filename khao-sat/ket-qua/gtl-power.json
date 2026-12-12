@@ -1,0 +1,125 @@
+{
+ "id": "gtl-power",
+ "at": "2026-12-12T10:23:12.270Z",
+ "sites": [
+  "https://www.gtlplus.com/"
+ ],
+ "models": 148,
+ "have": {
+  "model": 148,
+  "power": 147,
+  "frequency": 148,
+  "dimensions": 78,
+  "weight": 78
+ },
+ "perSite": [
+  {
+   "site": "https://www.gtlplus.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 3287,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 2209,
+ "productPagesMatched": 1137,
+ "ourModelsOnWeb": 148,
+ "tablePages": 1689,
+ "pdf": [],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.gtlplus.com/50hz-perkins-diesel-generator-set-product/",
+   "name": "50HZ Perkins Diesel Generator Set",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.gtlplus.com/factory-outlets-soundproof-diesel-generator-50hz-perkins-diesel-generator-set-gtl-product/",
+   "name": "Factory Outlets Soundproof Diesel Generator - 50HZ Perkins Diesel Generator Set &#8211; GTL",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "voltage",
+    "power",
+    "phases",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.gtlplus.com/china-factory-for-250kw-diesel-generator-50hz-perkins-diesel-generator-set-gtl-product/",
+   "name": "China Factory for 250kw Diesel Generator - 50HZ Perkins Diesel Generator Set &#8211; GTL",
+   "rows": 71,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "phases",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3287,
+  "404": 400
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 28,
+ "webNewExamples": [
+  "MW640T5",
+  "MW775T5",
+  "MW910T5",
+  "MW1000T5",
+  "MW1138T5",
+  "MW1250T5",
+  "MW1375T5",
+  "MW1650T5",
+  "MW1838T5",
+  "MW2088T5",
+  "MW2250T5",
+  "MW2500T5"
+ ],
+ "maybeLinks": 2984,
+ "productFieldPages": {
+  "frequency": 1824,
+  "voltage": 1897,
+  "power": 2209,
+  "phases": 2209,
+  "genset_type": 1911,
+  "made_in": 304,
+  "battery": 775,
+  "standards": 361,
+  "fuel_75": 158,
+  "fuel_50": 158,
+  "dimensions": 1550,
+  "breaker": 430,
+  "tank": 1052,
+  "weight": 1551,
+  "ambient": 133,
+  "fuel_100": 677,
+  "power_factor": 182,
+  "current": 183,
+  "overload": 191,
+  "noise": 431,
+  "fuel": 281,
+  "brand": 20
+ },
+ "stopped": false,
+ "minutes": 92,
+ "done": true
+}
