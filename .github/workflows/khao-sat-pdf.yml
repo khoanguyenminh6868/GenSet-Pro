@@ -51,6 +51,8 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
+      # Điều phối 12/12: ≤ 8 máy cùng lúc để CI các PR khác không phải xếp hàng.
+      max-parallel: 8
       matrix:
         chunk: ${{ fromJson(needs.plan.outputs.chunks) }}
     steps:
@@ -97,4 +99,4 @@ jobs:
             const done = (id) => { try { return JSON.parse(fs.readFileSync(`khao-sat/ket-qua/${id}.json`, "utf8")).done; } catch { return false; } };
             console.log(ids.filter((id) => !done(id)).length);')
           echo "Trước $BEFORE, còn $left"
-          if [ "$left" -gt 0 ] && [ "$left" -lt "$BEFORE" ]; then gh workflow run khao-sat-pdf.yml --ref "$GITHUB_REF_NAME" -f jobs=20; fi
+          if [ "$left" -gt 0 ] && [ "$left" -lt "$BEFORE" ]; then gh workflow run khao-sat-pdf.yml --ref "$GITHUB_REF_NAME" -f jobs=8; fi
