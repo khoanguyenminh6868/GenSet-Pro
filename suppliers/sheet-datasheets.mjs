@@ -49,6 +49,10 @@ const NAMING = {
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
 NAMING["kaihua-genset"] = byFile;
+// agg-power (PDF đợt 1b): "DG SPEC CU110D5-6BT5.9-G2.pdf", "DG SPEC CU1250G5-NG-K50N-G10_104452.pdf": the name after "SPEC "
+// starts with the set the sheet prints, then "-" (or ends).
+NAMING["agg-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").replace(/^[A-Z]{2} SPEC\s+/i, ""); return n.toUpperCase() === g.toUpperCase() || n.toUpperCase().startsWith(g.toUpperCase() + "-"); } });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
