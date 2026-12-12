@@ -4637,10 +4637,21 @@
     { supplierId: "jlmech-wuhan", n: 104, model: "YC6C1320-D31", line: "| JL-880GF | 880 | 1100 | 1584 | YC6C1320-D31 | 6 | 200210 | 39.58 | 180 | 220 | 5200*2150*2600 | 8500", act: "dropspec", keys: ["bore"], khoa: "Khoa 24/11/2026", why: "[jlmech-wuhan n104] nguồn ghi đường kính × hành trình \"200210\" (gõ sai, ngoài 50–400 mm): bỏ riêng bore" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-50", line: "| PACKING SIZE(mm/Open type) | 1650x700x1100 | 190x800x1170 | 1950x860x1330 | 1950x860x1330", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi kích thước \"190x800x1170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "acepow-fuan", n: 149, genset: "APX-85", line: "| Fuel consumption(L/h) | 4 | 11 | 7 | ≤7", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[acepow-fuan n149] nguồn ghi tiêu hao \"≤7\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
+    // acepow n181 / n231 (cào lại 12/12/2026): cột động cơ 6 xi lanh CA6… chép nguyên số của cột 4DX23-65D (4 xi lanh) đứng đầu bảng:
+    // 3.86 L, 17.0:1, 102*118 (4 × π/4 × 102² × 118 = 3,86 L = đúng máy 4 xi lanh). Khoa 13/12/2026: bỏ trống các số đó từng dòng.
+    // Chỉ bỏ số TRÙNG cột 4DX23-65D; tiêu hao 7 / ≤7 L/h và kích thước "2480x9300x1400" không phải số của cột 4 xi lanh (4DX ghi 11 L/h,
+    // 1950x860x1330) nên giữ, liệt kê trong nghiem-thu/cao-lai-15-ncc-lech.md. n231 APX-125 cùng cột với n181 APX-125 nên có mục riêng.
+    ...[[181, "APX-125", "CA6DF2-17D"], [181, "APX-150", "CA6DF2-19D"], [231, "APX-125", "CA6DF2-17D"], [231, "APX-150", "CA6DF2-19D"], [231, "APX-250", "CA6DL2-30"], [231, "APX-313", "CA6DM2J-39D"]].map(([n, genset, model]) => ({
+      supplierId: "acepow-fuan", n, genset, line: n === 181 ? "| Total displacement(L) | 3.86 | 3.86 | 3.86" : "| Total displacement(L) | 3.86 | 3.86 | 3.86 | 3.86 | 3.86",
+      act: "dropspec", keys: ["disp", "compr", "bore"], khoa: "Khoa 13/12/2026",
+      why: `[acepow-fuan n${n}] ${model} (6 xi lanh) mang dung tích 3.86 L, tỉ số nén 17.0:1, 102*118 của cột 4DX23-65D (4 xi lanh): bỏ riêng ba số đó, giữ dòng, không ghi số thay` })),
+    { supplierId: "acepow-fuan", n: 250, genset: "API-60", line: "| Frequency / Phase | 50Hz/ Three phase", act: "setfreq", from: 60, freq: 50, khoa: "điều phối 12/12/2026 (soát cao-lai-15-ncc)", why: "[acepow-fuan n250] tên trang \"1800RPM 60KVA\" nhưng bảng ghi \"Frequency / Phase | 50Hz\" và \"Engine Speed | 1500Rpm\": tần số theo dòng của bảng" },
     // shunfeng n101 SV500 (vo-giam-thanh, Khoa quyết 12/12/2026): ô khối lượng MÁY TRẦN "41149" (máy có vỏ 6480, SV450 cùng bảng 3555) gần như chắc gõ
     // thừa số: bỏ trống riêng ô đó (`builds`: chỉ giá trị của bản trần; ô máy có vỏ 6480 giữ), không sửa số.
     { supplierId: "shunfeng-changzhou", n: 101, genset: "SV500", line: "| SV500 | TWD1643GE | 500/625 | 550/688 | 400/230 | ≤±1% | ≤5% | 3415×1330×1940 | 41149 | 5000×1600×2455 | 6480", act: "dropspec", keys: ["weight"], builds: ["open"], khoa: "Khoa 12/12/2026", why: "[shunfeng-changzhou n101] nguồn ghi khối lượng máy trần \"41149\" kg (máy có vỏ 6480): bỏ trống riêng ô khối lượng máy trần, giữ số máy có vỏ" },
     { supplierId: "aoke-yangzhou", n: 127, genset: "AOKE-V330", line: "| AOKE-V330 | 300KW | 330KW | 沃尔沃 | TAD1343GE | 6 | 12.78 | 36 | 198 | 3130*115*1850 | 3000 | | 详细参数", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[aoke-yangzhou n127] nguồn ghi kích thước \"3130*115*1850\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
+    // n162 và n203 cùng một dòng (mergeRepeats gộp hai bản ghi: thiếu một ca thì dung tích quay lại).
+    ...[162, 203].map((n) => ({ supplierId: "aoke-yangzhou", n, model: "WP4D66E200", line: "| AOKE-H55 | 50 | 55 | 90 | WP4D66E200 | 4 | 105×130 | 6.23 | 198 | 1900×800×1400 | 1000 | | 详细参数", act: "dropspec", keys: ["disp"], khoa: "Khoa 12/12/2026", why: `[aoke-yangzhou n${n}] nguồn tự mâu thuẫn hình học: 4 xi lanh × 105 × 130 = 4.503 L, ghi 6.23 L (trang n146 ghi WP4D66E200 4.5 L): bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
     { supplierId: "aosif", n: 115, genset: "AD697", line: "| AD697 | 632/506 | 697/558 | DP158CCS | 734 | 8V | 15.1 |", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[aosif n115] nguồn ghi tiêu hao \"734\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C300", line: "| BDA-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C310", line: "| BDA-C310 | 310/387.5 | 重庆康明斯 | NTA855-G4 | 6 | 14 | 39 | ≤206 | 3100*1050*185 | 2900", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3100*1050*185\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
@@ -5175,6 +5186,9 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `setfreq` (cao-lai-15-ncc-2, điều phối 12/12/2026): trang tự mâu thuẫn tần số (tên trang ↔ dòng "Frequency" của chính bảng),
+      // tần số theo DÒNG của bảng; chỉ khi bản ghi đọc ra tần số `from` (nguồn đổi → giữ như đọc).
+      if (x.act === "setfreq") return o.freq === x.from ? { ...o, freq: x.freq } : o;
       // `setmodel` (GP_CGM_TONG, Khoa 08/12/2026): the engine code of a summary-table row is the one of the supplier's own datasheet: only an
       // ENGINE record read as `from` (the source changed → kept as read); the row's other figures stay.
       if (x.act === "setmodel") return o.kind === "engine" && keyOf(o.model) === keyOf(x.from) ? { ...o, model: x.to } : o;
