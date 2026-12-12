@@ -34,7 +34,7 @@ export const moduleIn = (line) => COMM_MODULES.filter((m) => m.re.test(String(li
 // give it (Q2). BMS: `src` says it outright, `via` through a protocol (Q3).
 export const SUBS = [
   // "Internet/5G" (IB2600601812), "4G/5G": internet over the cellular network, 4G or 5G either (bdk-ghep-dieu-kien-hsmt, Khoa
-  // 11/12/2026 "Sao không xử lý luôn đi"; the reading is the code's, for Khoa to confirm: to ask 5G itself again, empty CELL_EITHER).
+  // 11/12/2026 "Sao không xử lý luôn đi"; Khoa confirmed 12/12/2026 "4G hay 5G đều được"; to ask 5G itself again, empty CELL_EITHER).
   // Never read by `vi` (it never matches): subsOf puts it in place of 4G / 5G when the name writes them that way.
   { k: "4G/5G", vi: /(?!)/, src: /\b[45]G\b|\bLTE\b/i, mod: true, either: ["4G", "5G"] },
   { k: "5G", vi: /\b5G\b/i, src: /\b5G\b/i, mod: true },
