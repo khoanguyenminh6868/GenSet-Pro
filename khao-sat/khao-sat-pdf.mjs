@@ -64,9 +64,9 @@ async function allowed(u) {
   for (const [a, pre] of r.rules) if (ruleRe(pre).test(p) && (!best || pre.length > best[1].length || (pre.length === best[1].length && a))) best = [a, pre];
   return !best || best[0];
 }
-const lastHit = new Map();
+const lastHit = new Map(), slow = new Map();
 async function wait(u) {
-  const o = new URL(u).origin, r = await robotsOf(u), gap = Math.max(GAP, r.delay * 1000);
+  const o = new URL(u).origin, r = await robotsOf(u), gap = Math.max(GAP, r.delay * 1000, slow.get(o) || 0);
   const t = lastHit.get(o) || 0, d = t + gap - Date.now();
   if (d > 0) await sleep(d);
   lastHit.set(o, Date.now());
@@ -90,6 +90,8 @@ function getter(st) {
       const code = (e.message.match(/HTTP (\d+)/) || [, e.name === "TimeoutError" ? "timeout" : "err"])[1];
       st.status[code] = (st.status[code] || 0) + 1;
       if (/^(401|403|429)$/.test(code)) refuse(st, u, "HTTP " + code);
+      // 429 = site xin đi chậm: giãn cách host đó lên 4 lần (trần 20 s); vẫn đếm vào 3 lần dừng.
+      if (code === "429") { const o = new URL(u).origin; slow.set(o, Math.min(20000, Math.max(GAP, slow.get(o) || 0) * 4)); }
       throw e;
     }
     st.status["200"] = (st.status["200"] || 0) + 1;
@@ -102,7 +104,17 @@ function getter(st) {
 
 // ---------- nhận trang sản phẩm, link PDF ----------
 const norm = (s) => String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-const POWER_T = /\d+(\.\d+)?\s*(k\s?va|kw|kwe)\b/i;
+// Từ của một văn bản để khớp TRỌN mã model: mỗi ô, mỗi từ, mỗi cặp hai từ liền nhau, đã chuẩn hoá.
+function tokensOf(text) {
+  const toks = new Set();
+  for (const l of String(text).split("\n")) {
+    for (const c of C.cellsOf(l)) toks.add(norm(c));
+    const w = l.split(/[\s|,;/()（）:：]+/).filter(Boolean);
+    for (let i = 0; i < w.length; i++) { toks.add(norm(w[i])); if (i + 1 < w.length) toks.add(norm(w[i] + w[i + 1])); }
+  }
+  return toks;
+}
+const POWER_T =/\d+(\.\d+)?\s*(k\s?va|kw|kwe)\b/i;
 const CODE_T = /\b[A-Z]{1,6}[- ]?\d{2,5}[A-Z0-9-]*\b/;
 const SPECWORD = /k\s?va|kw|prime|standby|备用功率|常用功率|额定功率/i;
 const DL_PAGE = /download|catalog|catalogue|brochure|resource|datasheet|data-sheet|下载|资料|样本/i;
@@ -214,14 +226,14 @@ function readPdf(buf, keys) {
   fs.writeFileSync(tmp, buf);
   try {
     const info = run("pdfinfo", [tmp]), pages = Number((info.match(/^Pages:\s*(\d+)/m) || [])[1]) || 0;
-    const producer = ((info.match(/^Producer:\s*(.*)$/m) || [])[1] || "").trim(), creator = ((info.match(/^Creator:\s*(.*)$/m) || [])[1] || "").trim();
+    const producer = ((info.match(/^Producer:[ \t]*(.*)$/m) || [])[1] || "").trim(), creator = ((info.match(/^Creator:[ \t]*(.*)$/m) || [])[1] || "").trim();
     const fonts = run("pdffonts", [tmp]).split("\n").slice(2).filter((l) => l.trim()).length;
     const raw = run("pdftotext", ["-layout", "-enc", "UTF-8", tmp, "-"]);
     const chars = raw.replace(/\s/g, "").length;
     const text = DS?.pdfText ? DS.pdfText(raw) : raw;
     const perPage = pages ? Math.round(chars / pages) : chars;
     const textLayer = fonts > 0 && perPage >= 80;
-    const T = norm(raw), models = keys.filter((k) => k.length >= 4 && T.includes(k)).length;
+    const T = tokensOf(text), models = keys.filter((k) => T.has(k)).length;
     const powers = new Set([...raw.matchAll(/(\d{1,4}(?:\.\d+)?)\s*k\s?va\b/gi)].map((m) => m[1])).size;
     const f = fieldsIn(text), lay = layoutOf(text, producer || creator);
     return { pages, producer, creator, fonts, chars, perPage, textLayer, ocr: !textLayer, ourModels: models, kvaValues: powers, fields: f.fields, layout: lay };
@@ -237,6 +249,7 @@ async function survey(id) {
   const res = { id, at: new Date().toISOString(), sites, models: cov.models, have: cov.fields, perSite: [], productPages: 0, productPagesMatched: 0, ourModelsOnWeb: 0, tablePages: 0, pdf: [], probes: 0, samples: [], pageSamples: [], status: {}, refusals: [], robotsSkipped: 0 };
   if (!sites.length) return { ...res, done: true, note: "không có website" };
   const st = newState(), getPage = getter(st), seenModels = new Set(), pdfs = new Map(), maybe = new Map(), product = [];
+  const keySet = new Set(cov.keys.map(norm)), webNew = new Set();
   const deadline = Date.now() + SITE_MIN * 60e3;
   for (const site of sites) {
     if (st.stop.done) break;
@@ -266,10 +279,18 @@ async function survey(id) {
       const tables = CS.tablesOf(text), rows = tables.reduce((a, t) => a + t.rows.length, 0);
       if (rows >= 2) res.tablePages++;
       const name = (h1 || title).slice(0, 160);
-      const isProduct = (POWER_T.test(name) || CODE_T.test(name.toUpperCase())) && SPECWORD.test(text);
-      const N = norm(name + " " + new URL(page.url).pathname);
-      const hit = keys.filter((k) => N.includes(k));
+      // Trang sản phẩm: tiêu đề nêu công suất / mã, hoặc trang có bảng ≥ 2 dòng; và trang có chữ công suất.
+      const isProduct = (POWER_T.test(name) || CODE_T.test(name.toUpperCase()) || rows >= 2) && SPECWORD.test(text);
+      // Model của mình có trên trang: khớp TRỌN một từ / một ô / hai từ liền nhau (chuẩn hoá bỏ dấu, khoảng trắng),
+      // không khớp chuỗi con (PWC100 không khớp PWC1000).
+      const toks = tokensOf(name + "\n" + new URL(page.url).pathname.replace(/[/_.-]/g, " ") + "\n" + text);
+      const hit = keys.filter((k) => toks.has(k));
       for (const k of hit) seenModels.add(k);
+      // Mã ở ô đầu các dòng bảng mà dữ liệu mình chưa có (ước "cào thiếu"; có thể lẫn mã động cơ khi cột đầu là động cơ).
+      for (const t of tables) for (const row of t.rows) {
+        const c0 = C.cellsOf(row)[0] || "", k = norm(c0);
+        if (k.length >= 4 && k.length <= 20 && /[A-Z]/.test(k) && /\d/.test(k) && !/^\d/.test(k) && !/(KVA|KW|HZ|RPM|MM|KG)$/.test(k) && !keySet.has(k)) webNew.add(k);
+      }
       if (isProduct) { res.productPages++; if (hit.length) res.productPagesMatched++; product.push({ url: page.url, name, rows, matched: hit.length > 0, fields: fieldsIn(text).fields }); }
       for (const l of linksAll(html, page.url)) {
         const u = l.url.replace(/#.*/, ""), label = (l.text + " " + decodeURIComponent(u.split("/").pop() || "")).slice(0, 200);
@@ -280,6 +301,7 @@ async function survey(id) {
     one.fetched = r.fetched; one.left = r.left || 0; one.why = r.why || (r.refused ? "trang đầu bị từ chối" : "");
   }
   res.ourModelsOnWeb = seenModels.size;
+  res.webNewCodes = webNew.size; res.webNewExamples = [...webNew].slice(0, 12);
   // Link tải không đuôi .pdf: hỏi 2 KB đầu, tối đa 150 link mỗi NCC.
   for (const m of [...maybe.values()].slice(0, 150)) {
     if (st.stop.done || Date.now() > deadline + 20 * 60e3) break;
