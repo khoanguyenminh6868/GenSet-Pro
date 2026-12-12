@@ -1,1 +1,1 @@
-{"id":"aksa-power","done":false,"error":"Invalid string length"}
+{"id":"aksa-power","done":false,"tries":1,"error":"Invalid string length","stack":"RangeError: Invalid string length\n    at JSON.stringify (<anonymous>)\n    at file:///home/runner/work/GenSet-Pro/GenSet-Pro/khao-sat/khao-sat-pdf.mjs:352:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}
