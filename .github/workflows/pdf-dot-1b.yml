@@ -1,0 +1,54 @@
+name: PDF dot 1b tai
+
+# PDF đợt 1b (Khoa duyệt 13/12/2026): tải tờ PDF của 5 NCC đợt 1 còn lại + 8 NCC catalogue (đợt 2), tách chữ (xpdf -table
+# như suppliers/sheet-datasheets.mjs, + -layout để soát). Chỉ chạy trên nhánh pdf-dot-1b/**. KHÔNG lưu PDF, chỉ chữ.
+# Tối đa 4 máy, mỗi host một yêu cầu / 2 s (khảo sát: ≥ 1,5 s), robots.txt; 401 / 403 / 429 / không phải PDF thì dừng NCC đó.
+on:
+  push:
+    branches: ['pdf-dot-1b/**']
+    paths: ['pdf-dot-1b/links/**', 'pdf-dot-1b/tai.mjs', '.github/workflows/pdf-dot-1b.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf-dot-1b-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  tai:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        id: [sanq-power, hosem-power, agg-power, superwatt-swt, powerzoo, long-gen, mecca-power, cgm-italia, penlucky, uleengen, tecnogen, generatordieselchina, taihai-taizhou]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: xpdf của Git for Windows (pdftotext -table, như máy bot)
+        run: |
+          export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
+          v=$(pdftotext -v 2>&1 || true); echo "$v" | head -2
+          echo "$v" | grep -i -q "xpdf" || { echo "không có xpdf"; exit 1; }
+      - name: Tải + tách chữ
+        run: |
+          export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
+          node pdf-dot-1b/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 --xpdf pdftotext --layout-opt -layout || true
+      - name: Ghi chữ về nhánh
+        if: always()
+        run: |
+          git config user.name "genbid-pdf[bot]"
+          git config user.email "genbid-pdf@users.noreply.github.com"
+          git add pdf-dot-1b/text
+          git diff --cached --quiet && { echo "Không có gì mới."; exit 0; }
+          git commit -q -m "PDF đợt 1b: chữ ${{ matrix.id }} [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 9)); done
+          exit 1
