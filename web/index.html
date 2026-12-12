@@ -3512,7 +3512,10 @@ function isSuperadmin() { return window.genbidRole === "superadmin"; }
 const supSpecHidden = (id) => { try { return localStorage.getItem("genbid:specHide:" + id) || ""; } catch { return ""; } };
 function supSpecHtmlBlock(s) {
   if (!isSuperadmin()) return "";
-  const id = s.id, wait = workerReqPending("specreq", id), err = !wait && workerReqError("specreq", id), m = state.specmatch?.[id], r = m?.result;
+  const id = s.id, wait = workerReqPending("specreq", id), m = state.specmatch?.[id], r = m?.result;
+  // A round that found nothing posts the same error to specreq and specmatch (config-bot.mjs specJob): the result box shows
+  // it, so only an error the result does not carry counts here. Otherwise "Ẩn" never hid a failed result (Khoa, 2026-12-12).
+  const reqErr = !wait && workerReqError("specreq", id), err = reqErr && reqErr !== r?.error ? reqErr : "";
   // Each list folded under its count (Khoa, 2026-11-09: a big maker reads as hundreds of models, which filled the phone
   // screen above the supplier's own tables).
   const fold = (label, list) => (list.length ? h`<details><summary><b>${label}:</b> ${list.length} model</summary><div>${list.join(", ")}</div></details>` : "");
@@ -3525,8 +3528,8 @@ function supSpecHtmlBlock(s) {
   if (hidden && !err) return h`<div id="supSpecReq" data-id="${id}" style="display:none"></div>`;
   return h`<div id="supSpecReq" data-id="${id}" style="${wait || err || r ? "margin:-8px 0 14px" : "display:none"}">
     ${raw(wait ? waitHtml("Đang chờ Agent tìm thông số trên trang của nhà cung cấp (Claude)...", state.specreq[id].requestedAt) : "")}
-    ${raw(err && !r ? h`<div class="note warn">Tìm thông số: ${err}</div>` : "")}
-    ${raw(r && !wait ? h`<div class="note${r.error ? " warn" : ""}"><div class="row" style="gap:8px"><span style="flex:1"><b>Tìm Thông Số</b> <span class="muted small">lúc ${fmtDate(m.at)}</span></span><button class="btn sm" id="supSpecHide" data-id="${id}" data-at="${m.at}" title="Ẩn kết quả này trên máy này đến lần Tìm Thông Số sau">Ẩn</button></div>
+    ${raw(err ? h`<div class="note warn">Tìm thông số: ${err}</div>` : "")}
+    ${raw(r && !wait && !hidden ? h`<div class="note${r.error ? " warn" : ""}"><div class="row" style="gap:8px"><span style="flex:1"><b>Tìm Thông Số</b> <span class="muted small">lúc ${fmtDate(m.at)}</span></span><button class="btn sm" id="supSpecHide" data-id="${id}" data-at="${m.at}" title="Ẩn kết quả này trên máy này đến lần Tìm Thông Số sau">Ẩn</button></div>
       ${raw(r.summary ? h`<p class="small">${r.summary}</p>` : "")}
       ${raw(r.error ? h`<p class="small">Chưa bổ sung được: ${r.error}</p>` : h`<div class="small">Đã bổ sung vào hồ sơ${ok[0]?.tables ? ` ${ok[0].tables} bảng thông số` : ""}${raw(ok[0]?.pr ? h` · <a href="${safeUrl(ok[0].pr)}" target="_blank" rel="noopener">PR vào repo</a>` : "")}:</div><div class="small">${raw(parts(r.found || {}))}</div>${raw(ok[0]?.prError ? h`<div class="muted small">${ok[0].prError}</div>` : "")}`)}
       ${raw(r.skipped?.length ? h`<details><summary class="small">Đã xem nhưng bỏ qua (${r.skipped.length})</summary><ul class="suplist">${raw(r.skipped.map((x) => h`<li class="small"><b>${x.name || ""}</b> — ${x.reason || ""}</li>`).join(""))}</ul></details>` : "")}
