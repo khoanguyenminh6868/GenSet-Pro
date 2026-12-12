@@ -267,7 +267,8 @@ export async function readImages(ims, template, dir, keep = null) {
         for (const x of good) votes.set(s(x), [...(votes.get(s(x)) || []), x]);
         if (c.row.sym && votes.size) {
           const bs = barredSymbols(c.im, c.box, c.tone, [...c.row.sym].length), sy = bs?.s;
-          for (const k of [...votes.keys()]) if (bs && glyphsOf(k) !== bs.rest) votes.delete(k);
+          // "≥" đọc thành chữ số ("25%" cho "≥5%"): bỏ dần ký tự đầu tới khi số nét bằng số vùng mực sau ký hiệu.
+          if (bs) for (const [k, v] of [...votes]) { let t = k; while (t.length > 1 && glyphsOf(t) > bs.rest) t = t.slice(1); votes.delete(k); if (glyphsOf(t) === bs.rest && c.form.test(t)) votes.set(t, [...(votes.get(t) || []), ...v.map(() => t)]); }
           if (sy !== c.row.sym || !votes.size) { (raw[c.key] ||= [])[c.i] = all; (fields[c.key] ||= [])[c.i] = null; bad[`${c.key}${c.i ? "#2" : ""}`] = sy !== c.row.sym ? `ký hiệu đầu ô theo hình nét là "${sy ?? "?"}", khung cần "${c.row.sym}"` : `phần sau ký hiệu có ${bs.rest} nét chữ, chữ đọc: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`; return; }
           for (const [k, v] of [...votes]) votes.set(k, v.map((x) => c.row.sym + x));
         }
@@ -364,8 +365,9 @@ export function judge(sheet, web) {
   // Không áp cho chiều cao: bản trần đặt khung bồn dầu / ống xả có thể cao hơn vỏ (lượt thử 12/12: 9 tờ đọc đúng bị bỏ oan).
   for (const k of ["length", "width", "weight"]) if (keep[k] && n1(keep[k][1]) < n1(keep[k][0])) no(k, "bản có vỏ nhỏ hơn bản trần");
   if (keep.length && keep.width && keep.length.some((v, i) => n1(v) < n1(keep.width[i]))) { no("length", "dài nhỏ hơn rộng"); no("width", "rộng lớn hơn dài"); }
-  // Hãng động cơ (ô tiêu đề "ENGINE | Baudouin®") phải là hãng nêu ở tiêu đề trang của chính máy.
-  if (keep.engineMake) { const mk = String(one("engineMake")).replace(/[®°]/g, "").trim(); if (!web.title || !new RegExp(`\\b${mk.replace(/[^A-Za-z0-9]/g, ".")}\\b`, "i").test(web.title)) no("engineMake", `"${mk}" không có trong tiêu đề trang "${web.title}"`); }
+  // Hãng động cơ (ô tiêu đề "ENGINE | Baudouin®") phải là hãng nêu ở tiêu đề trang của chính máy. Tiêu đề Keypower tự viết
+  // sai tên hãng ("Kholer", "Mitsubushi"): tên ≥ 6 chữ lệch tối đa 2 chữ với một từ của tiêu đề vẫn là hãng đó; tên ngắn phải đúng.
+  if (keep.engineMake) { const mk = String(one("engineMake")).replace(/[®°]/g, "").trim(); if (!web.title || !web.title.split(/[^A-Za-z0-9]+/).some((w) => w.length >= 3 && dist(w.toLowerCase(), mk.toLowerCase()) <= (mk.length >= 6 ? 2 : 0))) no("engineMake", `"${mk}" không có trong tiêu đề trang "${web.title}"`); }
   // Công suất động cơ kiểu Yanmar (Rated output / Continuous rating): tốc độ đúng dòng Rated speed, liên tục ≤ định mức.
   for (const k of ["ratedOut", "contRating"]) { const m = String(one(k) ?? "").match(/\/\s*(\d{4})/); if (m && rpm && Number(m[1]) !== rpm) no(k, "tốc độ khác dòng Rated speed"); }
   if (keep.ratedOut && keep.contRating && n1(one("contRating")) > n1(one("ratedOut"))) { no("ratedOut", "nhỏ hơn Continuous rating"); no("contRating", "lớn hơn Rated output"); }

@@ -175,6 +175,9 @@ test("a 16:01 compression ratio is a misprint: left empty and listed", () => {
 test("the engine make cell must be the make in the machine page title", () => {
   const j = judge(sheet({ ...base, engineMake: ["Yuchai®"] }), { ...web, title: "KP-YC1125P 50Hz 900kW Yuchai Engine YC6C1520-D31 Diesel Generator" });
   assert.deepEqual(j.keep.engineMake, ["Yuchai®"]);
+  // Tiêu đề Keypower viết sai tên hãng ("Kholer", "Mitsubushi"): lệch ≤ 2 chữ với tên ≥ 6 chữ vẫn nhận; tên ngắn phải đúng.
+  assert.deepEqual(judge(sheet({ ...base, engineMake: ["KOHLER®"] }), { ...web, title: "KP-KL8P 50Hz 6.4kW 8kVA Kholer Engine KDW 1003" }).keep.engineMake, ["KOHLER®"]);
+  assert.equal(judge(sheet({ ...base, engineMake: ["MTU®"] }), { ...web, title: "KP-M3300S 50Hz MTV Engine" }).keep.engineMake, undefined);
   const k = judge(sheet({ ...base, engineMake: ["Cummins®"] }), { ...web, title: "KP-YC1125P 50Hz Yuchai Engine" });
   assert.equal(k.keep.engineMake, undefined);
 });
