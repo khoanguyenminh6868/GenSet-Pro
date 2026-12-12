@@ -477,3 +477,4 @@ Phiên đang chạy khác:
 - 12/12/2026: #1484 thêm 9 trường chuẩn + bồn trần / vỏ, MERGED 5b6b4578 (nghiem-thu/soat-1484.md).
 - 12/12/2026: #1489 trình cào lần 3, MERGED bc8dbfe2 (nghiem-thu/soat-1489.md); #1483 OCR Keypower giai đoạn 1, MERGED 264f8307 (nghiem-thu/soat-1483.md).
 - 12/12/2026: #1488 màn Chủ đầu tư, MERGED 13f0c252 (nghiem-thu/soat-1488-lan-2.md).
+- 12/12/2026: #1490 tab Tổ máy, MERGED 3517c1de (nghiem-thu/soat-1490.md).
