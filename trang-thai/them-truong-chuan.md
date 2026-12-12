@@ -1,4 +1,5 @@
 # them-truong-chuan (phiên con cloud: thêm trường chuẩn Khoa duyệt 12/12/2026)
+- 2026-12-12 10:03Z: PR #1484 ĐÃ MERGE (Khoa) → main 5b6b4578. Workflow supplier-publish đăng lại bản chuẩn (dấu `readers` đổi). 5 câu chờ Khoa vẫn mở.
 - 2026-12-12 ~10:00Z: XONG. PR NHÁP #1484 (nhánh `claude/them-truong-chuan`, đầu nhánh 6036efec, từ main c91343e8). Không merge.
 - 9 trường + bồn trần / vỏ vào spec-fields, bộ đọc (catalog.js NEW_SPECS, spec-norm figure), bản chuẩn, màn Thông số (8 nhóm FIG_GROUPS).
 - Số model sau (trước 0): khí xả nhiệt độ 50, lưu lượng 12, áp suất ngược 9; khí nạp 75; gió két 5; đề 17; sạc 16; dải chỉnh điện áp 1; tốc độ tổ máy 1.874.
