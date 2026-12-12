@@ -1,0 +1,44 @@
+{
+ "id": "agg-fuzhou",
+ "at": "2026-12-12T07:33:04.742Z",
+ "sites": [
+  "https://www.aggpower.cn/"
+ ],
+ "models": 785,
+ "have": {
+  "model": 785,
+  "power": 785,
+  "fuel": 67
+ },
+ "perSite": [
+  {
+   "site": "https://www.aggpower.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 206,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 166,
+ "pdf": [],
+ "probes": 10,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 206
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "maybeLinks": 10,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}
