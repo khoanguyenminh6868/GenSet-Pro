@@ -1688,8 +1688,10 @@ let invScr = null;
 const INV = () => (invScr ||= window.GenbidInvestor.screen({
   h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
   load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
+  // Phân tích (bản lite trang đã tải) của gói đang mở cho mục Yêu cầu kỹ thuật; Phân tích rỗng / lỗi coi như chưa có (Khoa 12/12/2026).
+  analyses: () => (state.loaded.analysis ? (k) => { const a = analysisOf(k); return a && !analysisEmptyWhy(a) ? a : null; } : null),
   tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
-  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted],
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.analysis, state.loaded.analysis],
   bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
   // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
   openTender: (key, back) => {

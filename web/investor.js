@@ -71,6 +71,19 @@
     ["cn", "Nêu Trung Quốc", /trung\s*qu[ốô]c|(?<![\p{L}])china(?![\p{L}])/iu],
     ["vn", "Nêu Việt Nam (xuất xứ)", /xuất\s*xứ[^.;\n]{0,40}việt\s*nam|việt\s*nam[^.;\n]{0,20}xuất\s*xứ/iu],
   ];
+  // Gói ĐANG MỞ chưa có lịch sử thầu nên không có Chương V bot đọc: lấy chữ từ Phân tích (Khoa duyệt 12/12/2026), bản rút gọn
+  // trang đã tải sẵn (api/lite.js: đủ tóm tắt, điểm cần chú ý, điều khoản hạn chế; bảng thông số chỉ còn dòng công suất), không
+  // tải thêm. Bỏ "recommendation" và câu hỏi làm rõ: là lời khuyên của Agent, không phải chữ của HSMT. Phân tích chưa xong / lỗi
+  // / rỗng: "" (màn ghi "chưa có Phân tích", không suy ra).
+  const ANA_SPEC_KEYS = ["item", "requirement", "quote"], ANA_HL_KEYS = ["title", "detail", "quote"];
+  function anaTextOf(a) {
+    const r = a && a.status === "done" && a.result && typeof a.result === "object" && !Array.isArray(a.result) ? a.result : null;
+    if (!r) return "";
+    const s = (v) => (typeof v === "string" ? v.trim() : typeof v === "number" && Number.isFinite(v) ? String(v) : "");
+    const rows = (list, keys) => (Array.isArray(list) ? list : []).map((x) => (x && typeof x === "object" ? keys.map((k) => s(x[k])).filter(Boolean).join(" — ") : s(x))).filter(Boolean);
+    return [s(r.summary), s(r.keyInfo?.generatorCapacity), ...rows(r.generatorSets, ["quote"]), ...rows(r.technicalSpecs, ANA_SPEC_KEYS),
+      ...rows(r.highlights, ANA_HL_KEYS), ...rows(r.restrictiveClauses, [])].filter(Boolean).join("\n");
+  }
 
   // Giá trúng / giá gói và đ/kVA (soát #1488 B1, điều phối 12/12/2026): chỉ phần lĩnh vực Hàng hoá (bidhist `field` = HH) thật
   // sự mua máy phát. Bỏ xây lắp / hỗn hợp / phi tư vấn (tên gói có chữ "máy phát điện" nhưng giá trúng là cả công trình: 62,5 tỷ
@@ -150,8 +163,11 @@
 
   // t: một gói của trang ({ _key, notifyNo, bidName, investorName, location, publicDate, bidCloseDate, estimatedPrice, bidForm,
   // field, open, cancelled }); d: bidhist/<key> (có thể không có).
-  function tenderOf(t, d, ownTax) {
+  // ana: Phân tích (lite) của gói, chỉ dùng khi gói đang mở; analysesReady false: trang chưa tải xong Phân tích.
+  function tenderOf(t, d, ownTax, ana = null, analysesReady = true) {
     const key = t?._key || t?.notifyNo || d?.notifyNo;
+    const live = !!t?.open && !(!!t?.cancelled || d?.status === "DHTBMT");
+    const anaText = live ? anaTextOf(ana) : "";
     const loc = t?.location || d?.location || "";
     const lots = d ? lotRowsOf(key, d, ownTax) : [];
     const cfg = String(d?.config?.text || "");
@@ -163,6 +179,8 @@
       price: Number(t?.estimatedPrice ?? d?.estimatedPrice) || null, form: t?.bidForm || d?.bidForm || "", field: t?.field || d?.field || "",
       open: !!t?.open, cancelled: !!t?.cancelled || d?.status === "DHTBMT", hist: !!d, final: !!d?.final, url: d?.url || t?.sourceUrl || "",
       cfg, cfgSrc: String(d?.config?.src || ""), lots,
+      // Phân tích của gói đang mở: "done" có chữ; "none" chưa có / chưa xong / lỗi; "loading" trang chưa tải Phân tích; "" gói đã đóng.
+      ana: anaText, anaState: !live ? "" : anaText ? "done" : analysesReady ? "none" : "loading",
     };
   }
 
@@ -171,11 +189,13 @@
   // Gói chỉ có trong docs cũng được tính, khi là gói máy phát (isGensetName, như màn Nhà thầu); gói của danh sách trang đã là
   // gói máy phát (bot lọc khi lấy, Khoa thêm tay) nên không lọc lại, để bấm tên chủ đầu tư ở gói nào cũng ra trang.
   // deleted: gói người dùng đã xoá (state.deleted) không hiện, như danh sách gói (soát #1488 mục 2).
-  function build(tenders, docs, { ownTax = "", now = Date.now(), deleted = null } = {}) {
+  // analyses: (key) => Phân tích của gói (bản lite đã tải; null khi không có), hoặc null khi trang chưa tải xong Phân tích.
+  function build(tenders, docs, { ownTax = "", now = Date.now(), deleted = null, analyses = undefined } = {}) {
     const B = BP(), isG = B.isGensetName || (() => true), byKey = new Map(), gone = (k) => !!deleted?.[k];
     for (const t of tenders || []) { const k = t._key || t.notifyNo; if (k && !gone(k)) byKey.set(k, t); }
     for (const [k, d] of Object.entries(docs || {})) if (!byKey.has(k) && !gone(k) && isG(d.bidName)) byKey.set(k, { _key: k, notifyNo: d.notifyNo || k, bidName: d.bidName });
-    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax)).filter((r) => r.inv || r.code);
+    const anaOf = typeof analyses === "function" ? analyses : () => null;
+    const rows = [...byKey.entries()].map(([k, t]) => tenderOf({ ...t, _key: k }, docs?.[k], ownTax, anaOf(k), analyses !== null)).filter((r) => r.inv || r.code);
     // Hợp nhất: cùng khoá tên, hoặc cùng MST.
     const parent = new Map(), find = (x) => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
     const node = (x) => { if (!parent.has(x)) parent.set(x, x); return x; }, join = (a, b) => { a = find(node(a)); b = find(node(b)); if (a !== b) parent.set(b, a); };
@@ -272,13 +292,24 @@
       engine: countBy(setRows.filter((s) => s.engine?.make), (s) => s.engine.make), alternator: countBy(setRows.filter((s) => s.alternator?.make), (s) => s.alternator.make),
       controller: countBy(setRows.filter((s) => s.controller?.make), (s) => s.controller.make), origin: countBy(setRows.filter((s) => s.origin), (s) => s.origin),
     };
-    // Yêu cầu kỹ thuật: theo gói (một gói một lần).
-    const reqText = (r) => [r.cfg, ...r.lots.flatMap((l) => l.reqOrigins)].filter(Boolean).join("\n");
+    // Yêu cầu kỹ thuật: theo gói, một gói một lần dù có chữ ở cả hai nguồn (Chương V / xuất xứ yêu cầu của lịch sử thầu, và Phân
+    // tích của gói đang mở). Tính lại mỗi lần mở màn từ dữ liệu trang đang có, nên tự cập nhật khi Phân tích mới về.
+    const cfgText = (r) => [r.cfg, r.ana].filter(Boolean).join("\n");
+    const reqText = (r) => [r.cfg, ...r.lots.flatMap((l) => l.reqOrigins), r.ana].filter(Boolean).join("\n");
     const withText = ts.filter((r) => reqText(r));
-    const reqs = REQS.map(([id, label, re]) => { const xs = withText.filter((r) => re.test(reqText(r))); return { id, label, n: xs.length, ids: xs.map((r) => r.key) }; });
-    const syncs = withText.filter((r) => B.brandSyncOf && B.brandSyncOf(r.cfg));
-    reqs.push({ id: "sync", label: "Đồng bộ thương hiệu (động cơ / đầu phát / bộ điều khiển cùng hãng tổ máy)", n: syncs.length, ids: syncs.map((r) => r.key) });
-    const named = countBy(withText.filter((r) => r.cfg), (r) => (B.profileOf ? B.profileOf(r.cfg).tags.filter((x) => /^(động cơ|đầu phát|bộ điều khiển) /.test(x)) : []));
+    const live = (r) => r.anaState !== "", split = (xs) => ({ open: xs.filter(live).length, closed: xs.filter((r) => !live(r)).length });
+    const reqs = REQS.map(([id, label, re]) => { const xs = withText.filter((r) => re.test(reqText(r))); return { id, label, n: xs.length, ids: xs.map((r) => r.key), ...split(xs) }; });
+    const syncs = withText.filter((r) => B.brandSyncOf && B.brandSyncOf(cfgText(r)));
+    reqs.push({ id: "sync", label: "Đồng bộ thương hiệu (động cơ / đầu phát / bộ điều khiển cùng hãng tổ máy)", n: syncs.length, ids: syncs.map((r) => r.key), ...split(syncs) });
+    const named = countBy(withText.filter((r) => cfgText(r)), (r) => (B.profileOf ? B.profileOf(cfgText(r)).tags.filter((x) => /^(động cơ|đầu phát|bộ điều khiển) /.test(x)) : []));
+    const idsOf = (xs) => ({ n: xs.length, ids: xs.map((r) => r.key) });
+    const reqSrc = {
+      open: idsOf(withText.filter(live)), closed: idsOf(withText.filter((r) => !live(r))),
+      openAna: idsOf(withText.filter((r) => r.anaState === "done")),
+      // Gói đang mở chưa có Phân tích (chưa chạy, đang chạy, lỗi, rỗng) và không có chữ nào khác: ghi "chưa có Phân tích".
+      openNoAna: idsOf(ts.filter((r) => r.anaState === "none" && !reqText(r))), loading: idsOf(ts.filter((r) => r.anaState === "loading" && !reqText(r))),
+      closedNo: idsOf(ts.filter((r) => !live(r) && !reqText(r))),
+    };
     // Lý do không trúng / bị loại (mỗi lượt dự một lần).
     const outs = withB.flatMap((l) => l.bidders.filter((b) => !b.won && b.reason).map((b) => ({ id: l.id, kind: reasonKind(b.reason), reason: b.reason.replace(/\s+/g, " ") })));
     const reasons = REASONS.map(([id, label]) => { const xs = outs.filter((o) => o.kind === id); return { id, label, n: xs.length, ids: xs.map((o) => o.id), texts: countBy(xs, (o) => o.reason) }; }).filter((x) => x.n);
@@ -294,7 +325,7 @@
       open, lots, ratio: stat(ratioLots, (l) => l.ratio), perKva: stat(kvaLots, (l) => l.perKva),
       competition: { n: withB.length, ids: withB.map((l) => l.id), avg: withB.length ? withB.reduce((a, l) => a + l.nb, 0) / withB.length : null, buckets },
       bidders, decided: { n: decided.length, ids: decided.map((l) => l.id) }, signs, lockStats, goods,
-      reqs, named, withText: { n: withText.length, ids: withText.map((r) => r.key) }, noText: ts.filter((r) => !reqText(r)).map((r) => r.key),
+      reqs, named, reqSrc, withText: { n: withText.length, ids: withText.map((r) => r.key) }, noText: ts.filter((r) => !reqText(r)).map((r) => r.key),
       reasons, outs: outs.length, own, years,
       forms: countBy(ts.filter((r) => r.form), (r) => r.form), fields: countBy(ts.filter((r) => r.field), (r) => r.field),
       procs: countBy(ts.filter((r) => r.proc), (r) => r.proc),
@@ -303,7 +334,8 @@
 
   // ---------- Màn hình ----------
   // env (index.html): h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, progress, filtToggle, bindFilt, filtNote, timeLeft, keyLink,
-  // BID_FORM, OUR_TAX, setScreenUrl(k), load() (bidhist), ready() (bidhist đã có), tenders(), docs(), rawDocs(), sig(),
+  // BID_FORM, OUR_TAX, setScreenUrl(k), load() (bidhist), ready() (bidhist đã có), tenders(), docs(), rawDocs(), sig(), analyses()
+  // ((key) => Phân tích lite đã tải, hoặc null khi trang chưa tải xong Phân tích),
   // openTender(key, back), bdLink(id, name).
   function screen(env) {
     const { h, raw } = env;
@@ -313,7 +345,7 @@
     const SORT = { n: ["Số gói máy phát", (g) => g.n], open: ["Gói đang mở", (g) => g.open.length], sum: ["Tổng giá gói", (g) => g.sum], last: ["Gói gần nhất", (g) => g.last], nb: ["Nhà thầu / phần", (g) => g.avgNb ?? -1], name: ["Tên A–Z", null] };
     function index() {
       const sig = env.sig();
-      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now(), deleted: env.deleted?.() }) };
+      if (!memo.idx || sig.length !== memo.sig.length || sig.some((x, i) => x !== memo.sig[i])) memo = { sig, idx: build(env.tenders(), env.docs(), { ownTax: env.OUR_TAX, now: Date.now(), deleted: env.deleted?.(), analyses: env.analyses ? env.analyses() : undefined }) };
       return memo.idx;
     }
     const vnd = (n) => (n ? env.fmtVnd(n) : "—");
@@ -467,11 +499,20 @@
         <div class="muted small" style="margin-top:4px">Động cơ / đầu phát / bộ điều khiển đọc từ ô cấu hình của hàng trúng (như màn Nhà thầu); dòng không ghi thì không có.</div>`);
     }
     function reqHtml(D, g) {
-      if (!D.withText.n) return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small">Không gói nào có chữ Chương V đã đọc hay cột xuất xứ yêu cầu (${g.n} gói).</div>`);
+      const S = D.reqSrc;
+      // Gói đang mở chưa có Phân tích / trang còn đang tải Phân tích: ghi rõ, không suy ra.
+      const pend = h`${raw(S.openNoAna.n ? h`<div class="muted small invnoana">${raw(fl(`${S.openNoAna.n} gói đang mở`, "gói đang mở chưa có Phân tích", S.openNoAna.ids))} chưa có Phân tích.</div>` : "")}${raw(S.loading.n ? h`<div class="muted small">Đang tải Phân tích của ${S.loading.n} gói đang mở...</div>` : "")}`;
+      if (!D.withText.n) return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small">Không gói nào có chữ yêu cầu (Chương V bot đọc, cột xuất xứ yêu cầu hay Phân tích của gói đang mở) trong ${g.n} gói.</div>${raw(pend)}`);
       const show = D.withText.n >= MIN_N;
-      return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small" style="margin-bottom:4px">Trên ${raw(fl(`${D.withText.n} gói`, "gói có chữ yêu cầu", D.withText.ids))} có bản tóm tắt Chương V do bot đọc hoặc cột "xuất xứ yêu cầu" của hàng hoá${D.noText.length ? `; ${D.noText.length} gói không có` : ""}. Chỉ là chữ có trong đó, không suy ra.</div>
-        <ul class="clean">${raw(D.reqs.map((r) => h`<li>${r.label}: ${raw(fl(`${r.n} gói`, r.label, r.ids))}${show && r.n ? ` (${Math.round((100 * r.n) / D.withText.n)}%)` : ""}</li>`).join(""))}</ul>
-        ${raw(D.named.length ? h`<div><span class="muted">Hãng nêu tên trong Chương V (kể cả "hoặc tương đương"):</span> ${raw(D.named.map((x) => h`${x.key} ${raw(fl(`(${x.n})`, x.key, x.ids))}`).join(", "))}</div>` : '<div class="muted small">Chương V không nêu tên hãng nào.</div>')}
+      const part = (n, ids, what, label) => (n ? fl(`${n} ${what}`, label, ids) : `0 ${what}`);
+      const by = (r) => (r.n ? ` · ${[r.open ? `${r.open} đang mở` : "", r.closed ? `${r.closed} đã đóng` : ""].filter(Boolean).join(", ")}` : "");
+      return sec("Yêu cầu kỹ thuật hay gặp", h`<div class="muted small" style="margin-bottom:4px">Trên ${raw(fl(`${D.withText.n} gói`, "gói có chữ yêu cầu", D.withText.ids))} có chữ yêu cầu (mỗi gói tính một lần):
+          ${raw(part(S.open.n, S.open.ids, "gói đang mở", "gói đang mở có chữ yêu cầu"))}${S.openAna.n ? ` (${S.openAna.n} từ Phân tích)` : ""},
+          ${raw(part(S.closed.n, S.closed.ids, "gói đã đóng", "gói đã đóng có chữ yêu cầu"))} (bản tóm tắt Chương V do bot đọc hoặc cột "xuất xứ yêu cầu" của hàng hoá)${S.closedNo.n ? `; ${S.closedNo.n} gói đã đóng không có chữ` : ""}.
+          Chỉ là chữ có trong đó, không suy ra. Phân tích dùng bản rút gọn trang đã tải (tóm tắt, điểm cần chú ý, điều khoản hạn chế, dòng công suất), không có đủ bảng thông số.</div>
+        ${raw(pend)}
+        <ul class="clean">${raw(D.reqs.map((r) => h`<li>${r.label}: ${raw(fl(`${r.n} gói`, r.label, r.ids))}${show && r.n ? ` (${Math.round((100 * r.n) / D.withText.n)}%)` : ""}<span class="muted small">${by(r)}</span></li>`).join(""))}</ul>
+        ${raw(D.named.length ? h`<div><span class="muted">Hãng nêu tên trong Chương V / Phân tích (kể cả "hoặc tương đương"):</span> ${raw(D.named.map((x) => h`${x.key} ${raw(fl(`(${x.n})`, x.key, x.ids))}`).join(", "))}</div>` : '<div class="muted small">Chương V / Phân tích không nêu tên hãng nào.</div>')}
         ${raw(show ? "" : few(D.withText.n, "gói"))}`);
     }
     function reasonHtml(D) {
@@ -568,5 +609,5 @@
     };
   }
 
-  root.GenbidInvestor = { build, detail, dupes, tenderOf, lotRowsOf, provName, mstOf, reasonKind, decodeHash, otherGoods, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
+  root.GenbidInvestor = { build, detail, dupes, tenderOf, anaTextOf, lotRowsOf, provName, mstOf, reasonKind, decodeHash, otherGoods, tokensOf, screen, MIN_N, SOON_DAYS, REASONS, REQS };
 })(typeof window !== "undefined" ? window : globalThis);

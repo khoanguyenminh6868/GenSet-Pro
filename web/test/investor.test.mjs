@@ -123,6 +123,58 @@ test("yêu cầu kỹ thuật: chỉ chữ có trong Chương V / xuất xứ y�
   assert.equal(n.g7, 1); assert.equal(n.eu, 1); assert.equal(n.cn, 1);
 });
 
+test("yêu cầu kỹ thuật: thêm Phân tích của gói ĐANG MỞ, mỗi gói một lần, ghi rõ đang mở / đã đóng / chưa có Phân tích", () => {
+  const D0 = { c1: doc("c1", { config: { text: "Xuất xứ: G7" }, lots: [] }), c2: doc("c2", { lots: [] }) };
+  const t = (k, o = {}) => ({ _key: k, notifyNo: k, bidName: "Mua sắm máy phát điện 200 kVA", investorName: "Bệnh viện A", open: true, ...o });
+  const done = (result) => ({ status: "done", result });
+  const ANA = {
+    o1: done({ summary: "Mua 1 máy phát 200 kVA", highlights: [{ severity: "critical", title: "Động cơ xuất xứ G7", detail: "Động cơ phải thuộc nhóm nước G7", quote: "Xuất xứ động cơ: G7", recommendation: "Chào hàng Trung Quốc thì bị loại" }], restrictiveClauses: ["Đầu phát sản xuất tại Châu Âu"] }),
+    // Gói đang mở mà cũng có bidhist có Chương V (cả hai nguồn): chỉ tính một lần.
+    o2: done({ highlights: [{ title: "G7", detail: "", quote: "Thương hiệu G7" }] }),
+    // Phân tích chưa xong / lỗi: chưa có.
+    o3: { status: "running" }, o4: { status: "error", error: "x" },
+    // Gói đã đóng có Phân tích: KHÔNG lấy từ Phân tích (chỉ gói đang mở).
+    c2: done({ restrictiveClauses: ["Xuất xứ G7"] }),
+  };
+  const docs = { ...D0, o2: doc("o2", { config: { text: "Động cơ G7" }, lots: [] }) };
+  const tenders = [t("o1"), t("o2"), t("o3"), t("o4"), t("o5"), t("cx", { open: true, cancelled: true })];
+  const g = INV.build(tenders, docs, { analyses: (k) => ANA[k] || null }).find("Bệnh viện A");
+  const D = INV.detail(g);
+  const n = Object.fromEntries(D.reqs.map((r) => [r.id, r]));
+  // Có chữ: c1 (đã đóng), o1 (Phân tích), o2 (cả hai, một lần) → 3 gói.
+  assert.equal(D.withText.n, 3);
+  assert.equal(n.g7.n, 3); assert.equal(n.g7.open, 2); assert.equal(n.g7.closed, 1);
+  assert.equal(n.eu.n, 1);
+  // "Trung Quốc" chỉ có ở recommendation (lời khuyên của Agent): không tính.
+  assert.equal(n.cn.n, 0);
+  assert.deepEqual(D.reqSrc.open.ids.sort(), ["o1", "o2"]);
+  assert.deepEqual(D.reqSrc.openAna.ids.sort(), ["o1", "o2"]);
+  assert.deepEqual(D.reqSrc.closed.ids, ["c1"]);
+  // o3, o4 (Phân tích chưa xong / lỗi), o5 (không có): chưa có Phân tích. Gói huỷ cx và gói đã đóng c2 không vào đây.
+  assert.deepEqual(D.reqSrc.openNoAna.ids.sort(), ["o3", "o4", "o5"]);
+  assert.deepEqual(D.reqSrc.closedNo.ids.sort(), ["c2", "cx"]);
+  assert.equal(D.reqSrc.loading.n, 0);
+  // Trang chưa tải xong Phân tích (analyses = null): "đang tải", không ghi "chưa có Phân tích".
+  const L = INV.detail(INV.build(tenders, docs, { analyses: null }).find("Bệnh viện A"));
+  assert.equal(L.reqSrc.openNoAna.n, 0);
+  assert.deepEqual(L.reqSrc.loading.ids.sort(), ["o1", "o3", "o4", "o5"]);
+  assert.equal(L.withText.n, 2); // c1, o2 (Chương V)
+  // Tự cập nhật: Phân tích mới về thì lần dựng sau có (không lịch, không lưu).
+  const D2 = INV.detail(INV.build(tenders, docs, { analyses: (k) => ({ ...ANA, o5: done({ summary: "Yêu cầu xuất xứ Việt Nam" }) })[k] || null }).find("Bệnh viện A"));
+  assert.equal(D2.reqSrc.openNoAna.n, 2);
+  assert.equal(Object.fromEntries(D2.reqs.map((r) => [r.id, r.n])).vn, 1);
+});
+
+test("anaTextOf: chỉ Phân tích xong và là đối tượng; bỏ lời khuyên / câu hỏi của Agent", () => {
+  assert.equal(INV.anaTextOf(null), "");
+  assert.equal(INV.anaTextOf({ status: "done", result: [] }), "");
+  assert.equal(INV.anaTextOf({ status: "done", result: "x" }), "");
+  assert.equal(INV.anaTextOf({ status: "pending", result: { summary: "G7" } }), "");
+  const s = INV.anaTextOf({ status: "done", result: { summary: "A", questionsForClarification: ["Có chấp nhận Trung Quốc?"], technicalSpecs: [{ item: "Công suất", requirement: "200 kVA", quote: null }], generatorSets: [{ qty: 1, quote: "01 máy 200kVA" }] } });
+  assert.match(s, /200 kVA/); assert.match(s, /01 máy/);
+  assert.doesNotMatch(s, /Trung Quốc/);
+});
+
 test("gói bị huỷ, gói chưa có kết quả và phần không có nhà thầu trúng", () => {
   const D0 = { h: doc("h", { status: "DHTBMT", lots: [] }), p: doc("p", { final: false, lots: [lot(1000, [bidder("CTY X", "111", 900)])] }) };
   const g = INV.build([], D0, {}).find("Bệnh viện A");
