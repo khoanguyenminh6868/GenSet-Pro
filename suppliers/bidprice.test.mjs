@@ -145,10 +145,15 @@ test("brandSyncOf sua-brandsyncof: a row never takes a part from the row above o
   // thật: IB2300236144 — the controller row alone (the alternator rows above)
   assert.equal(syncOf(["Đầu phát điện: Hiệu suất định mức (tải 100%, hệ số công suất 0.8): ≥ 89.6 (văn bản không ghi đơn vị)", "Bộ điều khiển: Nhãn hiệu: Cùng nhãn hiệu với tổ máy",
     "Bộ điều khiển: Kết nối truyền thông: Có giao diện kết nối với bộ ATS để điều khiển khởi động/dừng tổ máy"]), null);
-  // thật: IB2500177769 — one part a row (rule of 2026-11-18; whether such rows make one requirement waits for Khoa)
-  assert.equal(syncOf(["Động cơ: Thương hiệu: Hãng sản xuất động cơ cùng một hãng với hãng sản xuất tổ máy phát điện", "Động cơ: Công suất dự phòng: ≥ 320 kWm ở tốc độ 1500 vòng/phút",
+  // thật: IB2500177769 — one part a row, each of the genset's own make: one requirement of the parts the rows name (Khoa
+  // 12/12/2026 "ghép lại cho đúng yêu cầu HSMT"), not taken from the rows between
+  const rows = ["Động cơ: Thương hiệu: Hãng sản xuất động cơ cùng một hãng với hãng sản xuất tổ máy phát điện", "Động cơ: Công suất dự phòng: ≥ 320 kWm ở tốc độ 1500 vòng/phút",
     "Động cơ: Mức tiêu hao nhiên liệu (ở công suất liên tục): ≤ 70 lít/giờ tại 100% tải; ≤ 52 lít/giờ tại 75% tải; ≤ 35 lít/giờ tại 50% tải",
-    "Đầu phát: Thương hiệu: Hãng sản xuất đầu phát cùng một hãng với hãng sản xuất tổ máy phát điện"]), null);
+    "Đầu phát: Thương hiệu: Hãng sản xuất đầu phát cùng một hãng với hãng sản xuất tổ máy phát điện"];
+  assert.deepEqual(syncOf(rows), [2, ["engine", "alternator"]]);
+  assert.deepEqual(BP.brandSyncOf(rows.join("\n")).rows, [rows[0], rows[3]]);
+  // one such row alone asks nothing (Khoa 18/11: no requirement on one part)
+  assert.equal(syncOf(rows.slice(0, 3)), null);
   // thật: IB2300035759 — the stop word "ATS" of the row below no longer drops the clause
   assert.deepEqual(syncOf(["Máy 8,5 kVA: Đồng bộ nhãn hiệu: Động cơ, đầu phát và vỏ chống ồn cùng một nhãn hiệu",
     "Máy 8,5 kVA: Kết nối ATS và giám sát từ xa: Có giao diện kết nối với bộ ATS để điều khiển tắt/bật máy phát khi không có điện lưới; có khả năng giám sát, điều khiển từ xa qua mạng internet"]), [2, ["engine", "alternator"]]);
@@ -196,6 +201,30 @@ test("brandSyncOf sua-brandsyncof: ATS as one more item of the list, cùng 01, c
   assert.deepEqual(syncOf(["Hạng mục 1 - Tổ máy 2500 kVA: Tính đồng bộ: Động cơ diesel, đầu phát điện, bộ điều khiển... phải được thiết kế, sản xuất và lắp ráp đồng bộ từ một nhà sản xuất máy phát điện duy nhất."]), [3, ["engine", "alternator", "controller"]]);
   // thật: IB2200101576 — "bộ phận giám sát điều khiển" is the controller
   assert.deepEqual(syncOf(["Tổ máy 500 kVA: Tính đồng bộ: Động cơ, đầu phát điện, bộ phận giám sát điều khiển do cùng một nhà sản xuất thiết kế và sản xuất, được phân phối chính hãng tại Việt Nam"]), [3, ["engine", "alternator", "controller"]]);
+});
+// Khoa 12/12/2026 (qua điều phối): "ghép lại cho đúng yêu cầu HSMT, nhưng nếu động cơ và đầu phát yêu cầu khác nhau thì phải
+// tách ra thành 2 yêu cầu". The rows of one genset that each ask one part of the genset's own make are one requirement; a
+// row's other demand (its group of countries) stays its own (partOriginOfHsmt / madeChecks), never merged here.
+test("brandSyncOf sua-brandsyncof: rows of one part each, of one genset, make one requirement", () => {
+  // thật: IB2200016199, IB2200069368, IB2200093803, IB2500314001 (the 6 known packages)
+  assert.deepEqual(syncOf(["Động cơ: Xuất xứ/Nhãn hiệu: Nhà thầu đề xuất/cùng nhãn hiệu tổ máy", "Động cơ: Loại: Diesel 4 kỳ làm mát bằng nước",
+    "Đầu phát: Xuất xứ/Nhãn hiệu, năm sản xuất: Nhà thầu đề xuất/cùng nhãn hiệu tổ máy; năm sản xuất 2022 trở lại đây"]), [2, ["engine", "alternator"]]);
+  assert.deepEqual(syncOf(["Đầu phát điện - Yêu cầu chung: Đầu phát đồng bộ thương hiệu với thương hiệu của tổ máy phát điện (bắt buộc).",
+    "Hệ thống điều khiển - Yêu cầu chung: Bảng điều khiển đồng bộ cùng thương hiệu với thương hiệu của tổ máy phát điện (bắt buộc)."]), [2, ["alternator", "controller"]]);
+  assert.deepEqual(syncOf(["Động cơ: Hãng/mã hiệu/xuất xứ: Cùng nhà sản xuất tổ máy; thông tin công bố rộng rãi trên website, tra cứu được",
+    "Bảng điều khiển: Thông số chung: Cùng nhà sản xuất tổ máy; lắp đặt tích hợp trên tổ máy; có nút dừng khẩn cấp có hộp bảo vệ bên ngoài"]), [2, ["engine", "controller"]]);
+  assert.deepEqual(syncOf(["Máy phát điện 8,5 kVA - Động cơ: Hãng, xuất xứ, nhãn hiệu, năm sản xuất: Nhà thầu cung cấp thông tin hãng sản xuất và xuất xứ; nhãn hiệu cùng nhãn hiệu tổ máy; năm sản xuất 2025 trở lại đây.",
+    "Máy phát điện 8,5 kVA - Đầu phát: Hãng, xuất xứ, nhãn hiệu, năm sản xuất: Nhà thầu cung cấp thông tin hãng và xuất xứ; nhãn hiệu cùng nhãn hiệu tổ máy; năm sản xuất 2025 trở lại đây."]), [2, ["engine", "alternator"]]);
+  // thật: IB2500405459 — the rows ask a G7 brand too: the same make is merged; the group stays each part's own demand
+  assert.deepEqual(syncOf(["Đầu phát: Nhà sản xuất, xuất xứ: Thương hiệu thuộc nhóm các nước G7, đồng bộ, cùng thương hiệu nhà sản xuất máy phát điện; xuất xứ thuộc nhóm các nước G20",
+    "Hệ thống điều khiển: Nhà sản xuất, xuất xứ: Thương hiệu thuộc nhóm các nước G7, đồng bộ, cùng thương hiệu nhà sản xuất máy phát điện; xuất xứ thuộc nhóm các nước G20"]), [2, ["alternator", "controller"]]);
+  // thật: IB2500280002 — rows of two gensets (15 kVA and 11 kVA) are never merged
+  assert.equal(syncOf(["Máy 15 kVA: Đầu phát - hãng, xuất xứ, nhãn hiệu, năm sản xuất: Hãng sản xuất và xuất xứ do nhà nhà thầu cung cấp thông tin; nhãn hiệu cùng nhãn hiệu tổ máy; năm sản xuất 2024 trở lại đây",
+    "Máy 11 kVA: Động cơ - hãng, thương hiệu, xuất xứ, năm sản xuất: Hãng sản xuất do nhà thầu cung cấp thông tin; nhãn hiệu cùng nhãn hiệu tổ máy; xuất xứ thương hiệu thuộc nhóm nước EU; G7, G20; năm sản xuất 2024 trở về sau"]), null);
+  // thật: IB2600126365 — a scoring criterion of the HSMT ("● 15 điểm") is no requirement
+  assert.equal(syncOf(["● 15 điểm: Hãng sản xuất động cơ cùng hãng với tổ máy phát điện", "● 15 điểm: Hãng sản xuất đầu phát cùng hãng với tổ máy phát điện"]), null);
+  // a row of one part beside a clause naming two: the clause wins (as before)
+  assert.deepEqual(syncOf(["Đầu phát: Thương hiệu: cùng nhãn hiệu tổ máy", "Tổ máy: Tính đồng bộ: Động cơ và đầu phát cùng một nhà sản xuất"]), [2, ["engine", "alternator"]]);
 });
 test("brandSyncOf: clauses that ask the engine stay as they were (measure of 1.545 HSMT: 85 alike)", () => {
   const cases = [

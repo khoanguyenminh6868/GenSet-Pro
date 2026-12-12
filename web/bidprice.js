@@ -225,9 +225,14 @@
   // clause, so the clause of one row never takes a part named in the row above or below ("Bộ điều khiển: Nhãn hiệu: Cùng
   // nhãn hiệu với tổ máy" next to "Động cơ: …", IB2300236144; "Vỏ cách âm: thương hiệu: Đồng bộ thương hiệu với tổ máy",
   // IB2300278731), nor a stop word of the row below ("Kết nối ATS", IB2300035759). A part named row by row ("Động cơ: …
-  // cùng nhãn hiệu tổ máy" + "Đầu phát: … cùng nhãn hiệu tổ máy") is then one part a clause: no requirement, as the rule of
-  // 2026-11-18 counts each clause (whether such rows make one requirement waits for Khoa, sua-brandsyncof 12/12/2026).
+  // cùng nhãn hiệu tổ máy" + "Đầu phát: … cùng nhãn hiệu tổ máy") is one part a clause; such rows of one genset are merged
+  // after the scan (SYNC_GENSET, SYNC_UNIT), not by joining the lines.
   const SYNC_ROW = /^\s*([-+•*]\s*)?[^\s:|.;,][^:|.;]{0,79}:\s+\S/;
+  // Rows of one part each ("Động cơ: … cùng thương hiệu với hãng sản xuất tổ máy" + "Đầu phát: … cùng thương hiệu …"):
+  // merged into one requirement (Khoa 12/12/2026) when they ask the part be of the GENSET's maker (SYNC_GENSET after the
+  // trigger) and belong to one genset (SYNC_UNIT: the heading a line starts with).
+  const SYNC_GENSET = /tổ\s*máy|máy\s*phát(\s*điện)?|nhà\s*sản\s*xuất\s*(tổ|máy)/i, SYNC_SCORE = /\d+\s*điểm/i;
+  const SYNC_UNIT = /^\s*(?:[-+•*]\s*)?(?:\d+(?:\.\d+)*\.?\s+)?((?:phần|hạng\s*mục|lô)\s*[\p{L}\p{N}.]+|(?:máy\s*phát\s*điện|máy|tổ\s*máy|tổ|mpđ)(?!\p{L})[^:|]{0,40}?\d[\d.,]*\s*k?va)/iu;
   const NUM = { hai: 2, ba: 3 };
   // Only the parts the clause of "cùng một nhãn hiệu / hãng…" itself lists (Khoa, 2026-11-18: "nếu yêu cầu không ghi
   // đòi động cơ thì không đòi"; IB2600612866 "đồng bộ động cơ thương hiệu G7, đầu phát và vỏ chống ồn đồng bộ cùng một
@@ -263,6 +268,10 @@
   function brandSyncOf(text) {
     const lines = String(text || "").normalize("NFC").split(/\n/), flat = (a, b) => lines.slice(Math.max(0, a), b).join(" ").replace(/\s+/g, " ");
     const row = (k) => k >= 0 && SYNC_ROW.test(lines[k]);
+    // The genset / item each line belongs to: the last heading "Máy 15 kVA", "Tổ máy 650kVA", "Phần A", "Hạng mục 2" that
+    // starts a line (rows of a past lot's summary start with it; a power in a value does not count).
+    const unitOf = [], singles = [];
+    for (let k = 0, u = ""; k < lines.length; k++) { const m = lines[k].match(SYNC_UNIT); if (m) u = m[1].toLowerCase().replace(/\s+/g, " "); unitOf.push(u); }
     for (let i = 0; i < lines.length; i++) {
       // The lines the clause may run over: the line before and three after (two-column tables of the HSMT), but not past
       // the start of another row "Nhãn: giá trị" (SYNC_ROW), and not back into the row before when this line starts a row.
@@ -307,6 +316,10 @@
           if (need < 2) continue;
         } else {
           parts = syncListParts(seg, at - from, m[0].length);
+          // One part of the genset's own make in this clause: kept, the rows of the other parts may ask the same.
+          // Not a scoring criterion ("● 15 điểm: Hãng sản xuất động cơ cùng hãng với tổ máy", IB2600126365), not "không cùng".
+          if (parts.length === 1 && SYNC_GENSET.test(win.slice(at, at + m[0].length + 120)) && lines[i].trim().length >= 8 && !SYNC_SCORE.test(flat(i - 3, i + 4)) && !/không\s*$/i.test(win.slice(Math.max(0, at - 8), at)))
+            singles.push({ part: parts[0], unit: unitOf[i], quote: lines[i].trim(), text: seg.trim().slice(0, 300) });
           if (parts.length < 2) continue;
           need = SYNC_COUNT.test(seg) ? 2 : parts.length;
         }
@@ -315,6 +328,16 @@
         return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400) };
        }
       }
+    }
+    // No clause names two parts: the rows of one genset that each ask one part of the genset's own make make one
+    // requirement of those parts (Khoa 12/12/2026: "ghép lại cho đúng yêu cầu HSMT"), never rows of two sizes / items.
+    const units = new Map();
+    for (const s of singles) { if (!units.has(s.unit)) units.set(s.unit, []); units.get(s.unit).push(s); }
+    for (const list of units.values()) {
+      const parts = SYNC_PARTS.map(([p]) => p).filter((p) => list.some((s) => s.part === p));
+      if (parts.length < 2) continue;
+      const one = parts.map((p) => list.find((s) => s.part === p));
+      return { need: parts.length, parts, quote: one[0].quote, text: one.map((s) => s.text).join(" ‖ ").slice(0, 400), rows: one.map((s) => s.quote) };
     }
     return null;
   }
