@@ -1,0 +1,4971 @@
+{
+ "id": "gfe-power",
+ "at": "2026-12-12T14:42:04.840Z",
+ "sites": [
+  "https://www.gfepowerproducts.com/"
+ ],
+ "models": 16,
+ "have": {
+  "model": 16,
+  "phases": 16,
+  "power_factor": 16,
+  "fuel_75": 14,
+  "fuel_50": 14
+ },
+ "perSite": [
+  {
+   "site": "https://www.gfepowerproducts.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 443,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 354,
+ "productPagesMatched": 47,
+ "ourModelsOnWeb": 16,
+ "tablePages": 209,
+ "pdf": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE_Power_Products_OA_Order_Acknowledgement_-_Terms_and_Conditions_of_Sale.pdf?v=1622551770",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 265601
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/403A-15G1-Perkins-engine-data-sheet_65147527-30e8-4856-9cc4-1ddf898ee174.pdf?v=1705588778",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 244858
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/404A-22G1-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228565
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1103A-33G-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 320362
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1103A-33TG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 320362
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1104A-44TG1-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 219348
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1104A-44TG2-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 317884
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1104C-44TAG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 332428
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1106A-70TAG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 358666
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1106A-70TG-Perkins-engine-data-sheet_75a80fac-c629-4056-9f9c-a9c6a07fbc4a.pdf?v=1705595325",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 358666
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1206A-E70TTAG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 588094
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1506A-E88TAG2-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 236512
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1506A-E88TAG4-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 240279
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1506A-E88TAG5-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 240024
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2206C-E13TAG2-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 226816
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2206C-E13TAG3-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 226804
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2506A-E15TAG1-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 234610
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2506A-E15TAG2-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 234297
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2806A-E18TAG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 571252
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4006-23TAG2A-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 247361
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4006-23TAG3A-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 247464
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4008-30TAG-Perkins-engine-data-sheet2.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 723826
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4012-46TAG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1006026
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4012-46TWG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 992821
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4016-61TRG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 526432
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4016TAG-Perkins-engine-data-sheet.pdf?v=1679597337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 398356
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4B3.9-G1.pdf?v=1704973510",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 79688
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4B3.9-G11_1aaed795-75eb-4522-82c0-977ab84b3bc7.pdf?v=1704973511",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 318395
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4BTA3.9-G2.pdf?v=1704973510",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82041
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4BTA3.9-G11.pdf?v=1704973511",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 318395
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6BT5.9-G1.pdf?v=1704973510",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 80611
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6BTA5.9-G2.pdf?v=1704973510",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82696
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6BTAA5.9-G12.pdf?v=1704973511",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 424340
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6CTAA8.3-G2.pdf?v=1704973510",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 80547
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6LTAA8.9-G2.pdf?v=1704973510",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 82790
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6ZTAA13-G3_Datasheet_EN.pdf?v=1768986694",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 397683
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KTA38-G5.pdf?v=1768986694",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 325009
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KTA50-G3.pdf?v=1768986694",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 374528
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/QSZ13-G3.pdf?v=1704973511",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 317604
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/QSK50G7.pdf?v=1768986693",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49440
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/QSK60-G3.pdf?v=1768986694",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 222710
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4M06_Series_b4c612d3-464e-4c82-b43e-2196356c7e91.pdf?v=1704974171",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4082524
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4M10_Series_b93a0734-c71c-432a-b292-4ca77e83ec36.pdf?v=1704974171",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4189024
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6M11_Series_e9f94fcb-d86d-4543-b458-e7373645a000.pdf?v=1704974171",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4208990
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6M16_Series_21efcab2-75a4-422f-ab9b-0c73c291f3e2.pdf?v=1704974171",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4056626
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6M21_Series_16fec7ce-fd09-4ff0-b002-75e0f0f0ca6a.pdf?v=1704974171",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4265442
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6M33_Series_ae550878-a887-4064-9015-7a907d58f478.pdf?v=1704974171",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4237967
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/8M21_Series_7d96ef6c-8c1a-4d30-ba1a-3264c821f407.pdf?v=1704974171",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4131438
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06G25-5_Engine_Datasheet.pdf?v=1768983425",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228685
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06G35-5_Engine_Datasheet.pdf?v=1768983443",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228701
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06G44-5_Engine_Datasheet.pdf?v=1768983445",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228721
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06G50-5_Engine_Datasheet_efc66b44-b46d-4a7e-af22-7271a141e4f2.pdf?v=1768984231",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228742
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06G55-5_Engine_Datasheet_951af2e5-2453-41c7-a977-22699e438f80.pdf?v=1768984042",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 229003
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06GT20-5_Engine_Datasheet.pdf?v=1768983457",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153970
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06GT25-5_Engine_Datasheet.pdf?v=1768983457",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153950
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06GT35-5_Engine_Datasheet.pdf?v=1768983457",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153944
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M10G70-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228391
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M10G88-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228097
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M10G110-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228160
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M11G110-6_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228390
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M11G135-6_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228407
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M11G150-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228392
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M11G165-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228410
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M16G220-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228697
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M16G275-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228999
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M16G300-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228706
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M16G350-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228702
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M21G400-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228446
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M21G500-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228668
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M21G550-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228679
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M33G600-6_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 229058
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M33G750-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 229330
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M33G825-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 229021
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_12M26G900-6_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 229080
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_12M26G1000-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228741
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_12M26G1000-6_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 230074
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DP086LA_e4344d75-970d-40b4-a78e-96008012e994.pdf?v=1704974629",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194428
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DP126LB_fe4eb61e-29dc-4a4f-af45-bfc181ad2caa.pdf?v=1704974607",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 500597
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/P086TI-1_8fa21994-a0ae-43fe-9f46-358276dc505f.PDF?v=1704974606",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 359144
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/P126TI-II_e64db0ec-0126-4466-8bf4-5c5625f39ebb.pdf?v=1704974607",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 616975
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE33GC_Standby_33kVA_LowBSFC_400V_Standard.pdf?v=1614694188",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 337408
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE50GC_Standby_50kVA_LowBSFC_400V_Standard.pdf?v=1614694188",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 294150
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE65GC_Standby_65kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 294461
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C4.4_DE88GC_Standby_88kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 290900
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C4.4_DE110GC_Standby_110kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 303856
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE150GC_Standby_150kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 279065
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE165GC_Standby_165kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 278242
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE200GC_Standby_200kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 302351
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE220GC_Standby_220kVA_LowBSFC_400V_Standard.pdf?v=1614694189",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 274119
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C13_DE450GC_Standby_450kVA_LowBSFC_400V_Standard.pdf?v=1649416562",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 415805
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C13_DE500GC_Standby_500kVA_LowBSFC_400V_Standard.pdf?v=1649425208",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 415094
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C13_DE550GC_Standby_550kVA_LowBSFC_400V_Standard.pdf?v=1649663886",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 416977
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_DE605GC_Standby_605kVA_LowBSFC_400V_Standard.pdf?v=1679597310",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404128
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_DE660GC_Standby_660kVA_LowBSFC_400V_Standard.pdf?v=1649663886",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404613
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_DE660GC_Standby_660kVA_LowBSFC_400V_Standard.pdf?v=1679597310",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404613
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_DE715GC_Standby_715kVA_LowBSFC_400V_Standard.pdf?v=1649663886",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404509
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE33E0_Standby_33kVA_LowBSFC_400-230V_Standard.pdf?v=1695829680",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 172935
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE50E0_Standby_50kVA_LowBSFC_400-230V_Standard.pdf?v=1620906170",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 172952
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE55E0_Standby_55kVA_LowBSFC_400-230V_Standard.pdf?v=1695828813",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 313042
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE65E0_Standby_65kVA_LowBSFC_400-230V_Standard.pdf?v=1695819522",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 171081
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C4.4_DE88E0_Standby_88kVA_LowBSFC_400-230V_Standard.pdf?v=1695811041",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 438290
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C4.4_DE110E3_Standby_110kVA_Tier_IIIA_400-230V_Standard.pdf?v=1695810004",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1209936
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE150E0_Standby_150kVA_LowBSFC_400-230V_Standard.pdf?v=1695800854",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1124120
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE165E0_Standby_165kVA_LowBSFC_400-230V_Standard_small.pdf?v=1620906334",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 205812
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE200E0_Standby_200kVA_LowBSFC_400-230V_Standard.pdf?v=1695799794",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1236317
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE220E0_Standby_220kVA_LowBSFC_400-230V_Standard_small.pdf?v=1620909482",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 165202
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-K26M-_1.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 162378
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J44.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 158266
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J66.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 180207
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J88.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 174115
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J110.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 170887
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J165.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 196318
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J200.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 187436
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J220_datasheet.pdf?v=1769070463",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 188651
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J250_datasheet.pdf?v=1769070493",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 190745
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-D275.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 178072
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D330_datasheet.pdf?v=1769070553",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 483234
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-D550.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 181466
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D630.pdf?v=1679597311",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 457806
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D700.pdf?v=1679597311",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 458933
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-D830.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 179315
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V275C2_datasheet.pdf?v=1769070525",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413248
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-V350C2.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194341
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V400C2.pdf?v=1679597311",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 393855
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V500C2.pdf?v=1679597312",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 439517
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-V550C2.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 182174
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V650C2.pdf?v=1679597312",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 435359
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V715C2.pdf?v=1679597312",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 325347
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-V770C2.pdf?v=1679590673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 169152
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KD800.pdf?v=1769070932",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 720920
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KD900.pdf?v=1769070992",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 706016
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KD1000.pdf?v=1769070992",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 701607
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C17-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 157556
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C22-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49637
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C28-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 157739
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C33-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 48031
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C38-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 48060
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C55-D5E-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 164665
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C66-D5E-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 158080
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C90-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 161028
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C110-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49687
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C150-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49692
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C170-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 173073
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C200-D5E-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 79185
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C220-D5E-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 69039
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C275-D5-Cummins-Generator-Datasheet.pdf?v=1679597344",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49735
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C300-D5-Cummins-Generator-Datasheet.pdf?v=1679597344",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49675
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C330-D5-Cummins-Generator-Datasheet.pdf?v=1679597344",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 49713
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C400-D5EB-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 157819
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C450-D5EB-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 218906
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C500-D5E-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 396314
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C550-D5E-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 68822
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C700-D5-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 348381
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C825-D5A-Cummins-Generator-Datasheet.pdf?v=1679597342",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 81194
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/HCI534D_HCI544D_00149ee9-058c-4e59-ac4e-35d7db8d8284.pdf?v=1712659792",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 355162
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/HCI534E_HCI544E_394faf65-0a55-4ca7-ac3b-cd95ebf6bc41.pdf?v=1712659794",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 355528
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/HCI534F_HCI544F_f0ad61e1-3dde-4348-892e-8a70f8ba15dd.pdf?v=1712659794",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 418330
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/PI144E_39b93f22-8fcd-4175-8de5-19fd176b0c73.pdf?v=1712659792",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 208584
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/PI144G_789816c5-9887-45ef-bff4-9d20fcb28077.pdf?v=1712659795",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 494646
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L2-G1_d5399fc4-aa28-43c4-8868-738ea817f31d.pdf?v=1712659802",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1554212
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L2-P1_771cb7c0-5b51-40e0-b2ba-93f43eb09ca6.pdf?v=1712659802",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1380041
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-J1_e6883dcc-8ff4-4dfc-a414-6199525f57f2.pdf?v=1712659802",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1560808
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-N1_e1a28282-e824-4bbf-8a07-3b648db64be8.pdf?v=1712659798",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 811886
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-R1_7e4750a5-b8cd-45e6-9932-98ed44a7a6d1.pdf?v=1712659798",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 819720
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-C4_357be222-efb0-46aa-bcfd-5f3cb3f8c1a9.pdf?v=1712659801",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1182898
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-D41_f92daf6e-0bc7-407b-b38a-ec1e7dd85dc6.pdf?v=1712659801",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1157616
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-E41_a9f9141a-7521-4c4d-b281-15792dfb9905.pdf?v=1712659801",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1192505
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-F4_b022c7ea-d237-40a5-a84a-f8d15494dd5c.pdf?v=1712659802",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1226099
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-F41_5e5503e9-d319-4958-9163-81db290570ce.pdf?v=1712659801",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1226099
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-G41_81ac4f80-f08e-451d-b90f-13cf85d6a509.pdf?v=1712659802",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1360253
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1S-E4_bbf8e393-613f-40bb-8316-1f6fa038a73e.pdf?v=1712659801",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1264003
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-C4_a4d0aad0-a8a4-46e9-acc2-4642d29962d4.pdf?v=1712659803",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1836874
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S6L1D-C41_f0c231fa-c6eb-4e29-9ab6-1635b82f1bbf.pdf?v=1712659800",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 902018
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S6L1D-G4_92984c43-519b-4a5d-9e3a-4734888ca6d8.pdf?v=1712659803",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1517503
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S7L1D-C41_be34e8cc-34dc-4872-97a0-fd56e5f93ad9.pdf?v=1712659802",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1779580
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCDI274K_4422f1f9-88ca-4fb8-a018-7d0a73eb6fe1.pdf?v=1712659795",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 269310
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI224D_06ff8a01-f5e9-48c0-8f28-668136b47553.pdf?v=1712659796",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413466
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI224G_3e90e6f6-2840-49e3-adee-8240de805253.pdf?v=1712659796",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 354719
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274C_2d74c7d9-7ea0-497e-a644-6d7b261b6df2.pdf?v=1712659795",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 264838
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274E_e08b86f9-b9c9-45bd-9a97-78da19572cde.pdf?v=1712659795",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 301215
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274F_6cb6b61e-c159-4858-942f-a1295a8b1436.pdf?v=1712659795",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 334003
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274H_5b084dce-eabb-4a4f-9942-9f716818d537.pdf?v=1712659794",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 158094
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE4510-DSE4520-Data-Sheet.pdf?v=1712659521",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1356897
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE6110-DSE6120-Data-Sheet_389cffe1-7a9f-4344-b3d7-cee9ecb0c537.pdf?v=1712659087",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 603672
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE7310-DSE7320-Data-Sheet.pdf?v=1712659522",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2325299
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE5210-DSE5220-Data-Sheet.pdf?v=1769002509",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 274959
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE6110-DSE6120-Data-Sheet_f5829208-b1cf-4482-9651-86b6d7763793.pdf?v=1769002509",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 603672
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE8610-Data-Sheet.pdf?v=1712659075",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 498123
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE8620-Data-Sheet.pdf?v=1712659521",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 970917
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/DSE8660-Data-Sheet.pdf?v=1769002509",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 500911
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/18kVA_GFE20BSC-1.pdf?v=1770906801",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 344788
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4M06G25-5.pdf?v=1764670711",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 329521
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-K26M-_1.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 162378
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE10PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 532926
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/403D-11G_ElectropaK.pdf?v=1614260131",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 122321
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/TAL040_-_TAL042_-_TAL044_Elec_Mech_Data.pdf?v=1614260133",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1971278
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE180DLC.pdf?v=1683203167",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 315362
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Sound_Attenuated_Level_2_Enclosures_LEHE0788-06.pdf?v=1695799196",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 380884
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE60CSC_1b7ea2de-6dc7-4ce5-98f1-f331bb3cd57f.pdf?v=1744730484",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 321158
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4BTA3.9-G2_f1b78cf8-bafe-4a9f-a082-3139cf266a8a.pdf?v=1705426243",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 82041
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-R1_348a93fe-8398-42c0-8b3b-24ad8ceaf151.pdf?v=1705426209",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 819720
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-Y1.pdf?v=1744730731",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1417930
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C17-D5-Cummins-Generator-Datasheet.pdf?v=1654077304",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 157556
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C17-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Sound_Attenuated_Level_2_Enclosures_LEHE0788-06_d7e8ee8a-4eb7-4095-837e-d85b022dccfb.pdf?v=1695819921",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 380884
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220CSC_Updated_Fuel_Lines.pdf?v=1757321456",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 533451
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274H_892de0a9-f986-4dea-bb37-4aa1a1fde3ae.pdf?v=1705396102",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 158094
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC_datasheet.pdf?v=1760435050",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 365786
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L2-G1_3e6cf281-a26e-4c07-8103-73ceec74d035.pdf?v=1709562774",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1554212
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Sound_Attenuated_Enclosures_LEHE20114-00.pdf?v=1614695190",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 268667
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C13_-_Sound_Attenuated_Enclosures_LEHE0432-02.pdf?v=1649416857",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 620960
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE230GGF_V2.pdf?v=1774373454",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 447289
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 397871
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88PLC_9c574b92-ddae-4807-ba04-b9b44201010c.pdf?v=1691504728",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 418936
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1104A-44TG2_ElectropaK_1500rpm.pdf?v=1614260190",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 317884
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI224G.pdf?v=1700235350",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354719
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Stock_List_Dec_2026.pdf?v=1796289914",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 261746
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Become_a_Dealer_2026_low_res.pdf?v=1774444346",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2314128
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/80kVA_GFE88BSC.pdf?v=1770906892",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 346357
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI224G.pdf?v=1700235349",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 354719
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Stock_List_June.pdf?v=1781018638",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 251058
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Cummins_Brochure_2026_low_res.pdf?v=1774433368",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4836721
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_Brochure_2026_low_res.pdf?v=1774444511",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5322094
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE18CSC-1_new.pdf?v=1773151072",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 354070
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC-1_new.pdf?v=1773151294",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 354396
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35CSC-1_new.pdf?v=1773151102",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 353312
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE65CSC-1.pdf?v=1778855038",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 348238
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC_new.pdf?v=1773151192",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 347128
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33CSC_new.pdf?v=1773151142",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 351081
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55CSC_new.pdf?v=1773151206",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 350947
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE60CSC_new.pdf?v=1773151087",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 347842
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66CSC_new.pdf?v=1773151119",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 351851
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88CSC_new.pdf?v=1773151135",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 357393
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110CSC_new.pdf?v=1773151162",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344859
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE132CSC_new.pdf?v=1773151212",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 361360
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165CSC_new.pdf?v=1773151096",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 358859
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220CSC_new.pdf?v=1773151288",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 370769
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275CSC_new.pdf?v=1773151302",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 363022
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350CSC_new.pdf?v=1773151261",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 357464
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE425CSC_new.pdf?v=1773151198",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 348629
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_new.pdf?v=1773158535",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 364993
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE650CSC_new.pdf?v=1773151080",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 363800
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE715CSC_new.pdf?v=1773158568",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 363885
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE770CSC_new.pdf?v=1773158554",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 401170
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE825CSC_new.pdf?v=1773158587",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 401228
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE880CSC_new.pdf?v=1773158611",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 407290
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100CSC_new.pdf?v=1773151232",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 407275
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1375CSC_new.pdf?v=1773151274",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 408744
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650CSC_new.pdf?v=1773151282",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404247
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 393180
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_6eb6c1cb-6e7f-4938-9942-3f226a219629.pdf?v=1773158204",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE18CSC-1_unbranded_datasheet.pdf?v=1773149638",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 305960
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC-1_unbranded_datasheet.pdf?v=1773149667",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 305287
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35CSC-1_unbranded_datasheet.pdf?v=1773149621",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 305406
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE65CSC-1_unbranded.pdf?v=1779092729",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 323246
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC_unbranded_datasheet.pdf?v=1773149660",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 304230
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33CSC_unbranded_datasheet.pdf?v=1773149629",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 308799
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55CSC_unbranded_datasheet.pdf?v=1773149510",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 310192
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE60CSC_unbranded_datasheet.pdf?v=1773149554",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 312332
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66CSC_unbranded_datasheet.pdf?v=1773149673",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 308221
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88CSC_unbranded_datasheet.pdf?v=1773149460",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 313452
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110CSC_unbranded_datasheet.pdf?v=1773149654",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 306237
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE132CSC_unbranded_datasheet.pdf?v=1773149611",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 314196
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165CSC_unbranded_datasheet.pdf?v=1773149596",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 316491
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220CSC_unbranded_datasheet.pdf?v=1773149570",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 320938
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275CSC_unbranded_datasheet.pdf?v=1773149562",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 324061
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350CSC_unbranded_datasheet.pdf?v=1773149531",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 314110
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE425CSC_unbranded_datasheet.pdf?v=1773149646",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 305738
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_unbranded_datasheet.pdf?v=1773149539",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 311675
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE650CSC_unbranded_datasheet.pdf?v=1773149547",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 310447
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE715CSC_unbranded_datasheet.pdf?v=1773149579",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 310517
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE770CSC_unbranded_datasheet.pdf?v=1773149472",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 364850
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE825CSC_unbranded_datasheet.pdf?v=1773149494",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 364952
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE880CSC_unbranded_datasheet.pdf?v=1773149501",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 366911
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100CSC_unbranded_datasheet.pdf?v=1773149451",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 366969
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1375CSC_unbranded_datasheet.pdf?v=1773149481",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 380784
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650CSC_unbranded_datasheet.pdf?v=1773149428",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 376302
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_unbranded_datasheet.pdf?v=1773149489",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 370633
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_unbranded_datasheet.pdf?v=1773149442",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 371182
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/26kVA_GFE29BSC-1.pdf?v=1770907024",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 345116
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/32kVA_GFE35BSC-1.pdf?v=1770906913",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344895
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/23kVA_GFE25BSC.pdf?v=1770906821",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 345987
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/33kVA_GFE35BSC.pdf?v=1770907009",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 346092
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/40kVA_GFE44BSC.pdf?v=1770906741",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 346917
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/50kVA_GFE55BSC.pdf?v=1770906761",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 348339
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/60kVA_GFE66BSC.pdf?v=1770906838",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 346343
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/100kVA_GFE110BSC.pdf?v=1770906721",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 346927
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/135kVA_GFE150BSC.pdf?v=1770906646",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 387561
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/150kVA_GFE165BSC.pdf?v=1770906774",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 387551
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/200kVA_GFE220BSC.pdf?v=1770906694",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 373185
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/230kVA_GFE250BSC.pdf?v=1770906675",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 373225
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/250kVA_GFE275BSC.pdf?v=1770906538",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 373224
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/275kVA_GFE300BSC.pdf?v=1770909053",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 373029
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/320kVA_GFE350BSC.pdf?v=1770906859",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 362953
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/400kVA_GFE440BSC.pdf?v=1770906876",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 356456
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/450kVA_GFE500BSC.pdf?v=1770906620",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 356393
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/500kVA_GFE550BSC.pdf?v=1770906587",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 364731
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/600kVA_GFE660BSC.pdf?v=1770906952",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 365639
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/650kVA_GFE715BSC.pdf?v=1770906991",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 365616
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/750kVA_GFE825BSC.pdf?v=1770906498",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 420196
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/800kVA_GFE880BSC.pdf?v=1770906934",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/900kVA_GFE990BSC.pdf?v=1770906572",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100BSC.pdf?v=1770627525",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1250BSC.pdf?v=1770627523",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1375BSC.pdf?v=1770627523",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1500BSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650BSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1900BSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2062BSC.pdf?v=1770631130",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200BSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2500BSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2750BSC.pdf?v=1773247693",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE20BSC-1_unbranded_datasheet.pdf?v=1772725272",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE29BSC-1.pdf?v=1745934653",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC-1_unbranded_datasheet.pdf?v=1772725251",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE25BSC_unbranded_datasheet.pdf?v=1772725182",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC_unbranded_datasheet.pdf?v=1772725215",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE44BSC_unbranded_datasheet.pdf?v=1772725266",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55BSC_unbranded_datasheet.pdf?v=1772725223",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66BSC_unbranded_datasheet.pdf?v=1772725157",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88BSC_unbranded_datasheet.pdf?v=1772725208",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110BSC_unbranded_datasheet.pdf?v=1772725175",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE150BSC_unbranded_datasheet.pdf?v=1772725369",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165BSC_unbranded_datasheet.pdf?v=1772725352",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220BSC_unbranded_datasheet.pdf?v=1772791661",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE250BSC_unbranded_datasheet.pdf?v=1772725337",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275BSC_unbranded_datasheet.pdf?v=1772725344",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE300BSC_unbranded_datasheet.pdf?v=1772725330",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350BSC_unbranded_datasheet.pdf?v=1772725320",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE440BSC_unbranded_datasheet.pdf?v=1772725291",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE500BSC_unbranded_datasheet.pdf?v=1772725281",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550BSC_unbranded_datasheet.pdf?v=1772725311",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE660BSC_unbranded_datasheet.pdf?v=1772725166",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE715BSC_unbranded_datasheet.pdf?v=1772725190",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE825BSC_unbranded_datasheet.pdf?v=1772725495",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE880BSC_unbranded_datasheet.pdf?v=1772725436",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE990BSC_unbranded_datasheet.pdf?v=1772725396",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100BSC_unbranded_datasheet.pdf?v=1772725419",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1250BSC_unbranded_datasheet.pdf?v=1772725488",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1375BSC_unbranded_datasheet.pdf?v=1772725514",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1500BSC_unbranded_datasheet.pdf?v=1772725474",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650BSC_unbranded_datasheet.pdf?v=1772725528",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1900BSC_unbranded_datasheet.pdf?v=1772725427",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2062BSC_unbranded_datasheet.pdf?v=1772725452",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200BSC_unbranded_datasheet.pdf?v=1772725521",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2500BSC_unbranded_datasheet.pdf?v=1772725480",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC_unbranded_datasheet.pdf?v=1773247804",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC-1_GA.pdf?v=1773744488",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35CSC-1_GA_Drawing.pdf?v=1773313124",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC_GA_Drawing.pdf?v=1773744499",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33CSC_GA.pdf?v=1776351172",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55CSC_GA_Drawing_285e07e7-0cb1-4065-9940-0df8136b34d1.pdf?v=1776431880",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE60CSC_GA_Drawing.pdf?v=1773744460",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66CSC_GA_Drawing_96dfc81b-c8ec-4e5a-a615-d3219aa6632c.pdf?v=1776432136",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88CSC_GA.pdf?v=1773313111",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110CSC_GA.pdf?v=1773313112",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE132CSC_GA.pdf?v=1776355532",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165CSC_GA_Drawing.pdf?v=1773744427",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220CSC_GA.pdf?v=1776355640",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275CSC_GA.pdf?v=1774858497",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350CSC_GA_Drawing.pdf?v=1773744352",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE425CSC_GA_Drawing.pdf?v=1773744382",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_GA_Drawing.pdf?v=1774858511",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE715CSC_GA_Drawing.pdf?v=1779962973",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100CSC_GA_Drawing.pdf?v=1773313106",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE18CSC-1_Wiring_Diagram_P100406.pdf?v=1775744239",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC-1_Wiring_Diagram_P100406.pdf?v=1775744280",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35CSC-1_Wiring_Diagram_P100406.pdf?v=1775744315",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC_Wiring_Diagram_P100411.pdf?v=1775744395",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33CSC_Wiring_Diagram_P100268.pdf?v=1775744429",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55CSC_Wiring_Diagram_P100268.pdf?v=1775744521",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE60CSC_Wiring_Diagram_P100268.pdf?v=1775744567",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66CSC_Wiring_Diagram_P100268.pdf?v=1775744602",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88CSC_Wiring_Diagram_P100268.pdf?v=1775744642",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110CSC_Wiring_Diagram_P100407.pdf?v=1775744693",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE132CSC_Wiring_Diagram_P100268.pdf?v=1775744738",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165CSC_Wiring_Diagram_P100268.pdf?v=1775744773",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220CSC_Wiring_Diagram_P100268.pdf?v=1775744813",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275CSC_Wiring_Diagram_P100268.pdf?v=1775744880",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350CSC_Wiring_Diagram_P100268.pdf?v=1775744926",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE425CSC_Wiring_Diagram_P100268.pdf?v=1775745000",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_Wiring_Diagram_P100408.pdf?v=1775745032",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE20BSC-1_GA_Drawing.pdf?v=1773745437",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE29BSC-1_GA_Drawing.pdf?v=1773745467",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC-1_GA_Drawing.pdf?v=1773745487",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE25BSC_GA_Drawing.pdf?v=1773745441",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC_GA_Drawing.pdf?v=1778597121",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE44BSC_GA_Drawing_1.pdf?v=1778597153",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55BSC_GA_Drawing_11949094-1ff8-49a6-9c0f-93cd584b216d.pdf?v=1776441675",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66BSC_GA_Drawing.pdf?v=1773745504",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88BSC_GA_Drawing.pdf?v=1773745511",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110BSC_GA_Drawing.pdf?v=1773745515",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE150BSC_GA_Drawing.pdf?v=1774858110",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165BSC_GA_Drawing_1.pdf?v=1774858211",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220BSC_GA_Drawing_1.pdf?v=1774858256",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275BSC_GA_Drawing.pdf?v=1773745897",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350BSC_GA_Drawing.pdf?v=1774858173",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE440BSC_GA_Drawing.pdf?v=1774858172",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550BSC_GA_Drawing.pdf?v=1774858173",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE20BSC-1_Wiring_Diagram_P100516.pdf?v=1775743176",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE29BSC-1_Wiring_Diagram_P100516.pdf?v=1775743319",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC-1_Wiring_Diagram_P100516.pdf?v=1775743359",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE25BSC_Wiring_Diagram_P100517.pdf?v=1775743259",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC_Wiring_Diagram_P100517.pdf?v=1775743397",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE44BSC_Wiring_Diagram_P100517.pdf?v=1775743477",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55BSC_Wiring_Diagram_P100517.pdf?v=1775743521",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66BSC_Wiring_Diagram_P100517.pdf?v=1775743724",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88BSC_Wiring_Diagram_P100517.pdf?v=1775743771",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110BSC_Wiring_Diagram_P100517.pdf?v=1775743810",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE150BSC_Wiring_Diagram_P100517.pdf?v=1775743847",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165BSC_Wiring_Diagram_P100517.pdf?v=1775743891",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220BSC_Wiring_Diagram_P100517.pdf?v=1775743922",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE250BSC_Wiring_Diagram_P100517.pdf?v=1775743968",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275BSC_Wiring_Diagram_P100517.pdf?v=1775744001",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE300BSC_Wiring_Diagram_P100517.pdf?v=1775744033",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350BSC_Wiring_Diagram_P100517.pdf?v=1775744065",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE440BSC_Wiring_Diagram_P100517.pdf?v=1775744100",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550BSC_Wiring_Diagram_P1025172.pdf?v=1775744133",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4BT3.9-G1.pdf?v=1776774992",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6LTAA8.9-G3.pdf?v=1776775740",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KTA38-G2.pdf?v=1776777981",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KTA38-G2B.pdf?v=1776778422",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KTA50-GS8.pdf?v=1776778914",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KTA50-G16A.pdf?v=1776779587",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/QSZ13-G10.pdf?v=1776776718",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/QSK19-G4.pdf?v=1776777579",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1S-F4.pdf?v=1778225805",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-E4.pdf?v=1776777330",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-F4.pdf?v=1776777572",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-H4.pdf?v=1776778016",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S6L1D-C4.pdf?v=1776778411",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S7L1D-F41.pdf?v=1776780165",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274D.pdf?v=1776775258",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE_Automatic_Transfer_Switch_Technical_Data_Sheet.pdf?v=1773132197",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE_Bunded_Fuel_Tanks_Datasheet.pdf?v=1773132296",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE_Spare_Parts.pdf?v=1773132379",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Generator_Daily_Checks.pdf?v=1773132462",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S6700H_Engine_Speed_Controller.pdf?v=1773132855",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Operations_and_Maintenance_Manual.pdf?v=1773132477",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE_Standard_Warranty_2026.pdf?v=1775029995",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Terms_Conditions_of_Sale.pdf?v=1775029993",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J66.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1206A-E70TTAG3_Spec_Sheet.pdf?v=1614260223",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/TAL046_-_TAL047_-_TAL049_Elec_Mech_Data.pdf?v=1614260224",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110GGF_V2.pdf?v=1774373464",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66CSC_358e2a3d-3f75-4f43-94a2-d1002d2ac2ac.pdf?v=1733241655",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4BTA3.9-G11_64f3b6e8-b19b-43a0-af73-14931959f2a4.pdf?v=1705497899",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C90-D5-Cummins-Generator-Datasheet.pdf?v=1654077304",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C90-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C3.3_DE50E0_Standby_50kVA_LowBSFC_400-230V_Standard_2bcb452b-1759-4d54-aa9b-1ff3b07f0503.pdf?v=1695829424",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275CSC.pdf?v=1753865666",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCDI274K_7e0c09f6-4271-4527-9dee-5052a0869622.pdf?v=1705396104",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C4.4_DE110E2_Standby_110kVA_Tier_II_400-230V_Standard.pdf?v=1747040075",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_-_Sound_Attenuated_Enclosures_LEHE0377-03.pdf?v=1649417023",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350GGF__June_30_2026_Final.pdf?v=1782834122",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275DLC.pdf?v=1693578175",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/P126TI-II_43896ab3-dcd1-4213-9df6-880ded8ef432.pdf?v=1712841666",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274F.pdf?v=1700235348",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88CSC_43a62f5d-575a-4b91-8ce3-ad5ed362cb5f.pdf?v=1733241655",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI224G_e9722f67-2077-469c-a17d-0f927d61952e.pdf?v=1705501448",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350CSC_30e0250b-cefa-4771-81c2-430120fb4c68.pdf?v=1733241655",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350CSC_ef39e0ff-83a0-4c27-a50d-f6bb7e80fda4.pdf?v=1726046559",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6LTAA9.5-G1.pdf?v=1714043736",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1S-E4_c1eedcd6-330c-4449-9bbf-b3c3af3b4815.pdf?v=1705508058",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_230kVA_GFE250BSC_tech_data_sheet.pdf?v=1765357619",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J88.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1S-C4.pdf?v=1777464520",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110CSC_a041324c-0444-4343-b0bb-b9d5e6c08132.pdf?v=1733241655",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274C_38d77fd5-5085-44bd-91e0-3dabcaac26af.pdf?v=1705396103",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C330-D5-Cummins-Generator-Datasheet.pdf?v=1655117283",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C330-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE425CSC_1e84f8ab-f95d-4d47-a694-351e0d01cd76.pdf?v=1733241655",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6ZTAA13-G3.pdf?v=1714043565",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-F4_64b0c209-88b7-4d56-8bc8-aaa5efb3e053.pdf?v=1705510203",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_DE605GC_Standby_605kVA_LowBSFC_400V_Standard.pdf?v=1649663886",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C18_-_Sound_Attenuated_Enclosures_LEHE0380-03.pdf?v=1649416857",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D330.pdf?v=1649943226",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220DLC.pdf?v=1683203168",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/500kVA_GFE550CSC_Tech_Data_Sheet.pdf?v=1770381422",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_63410925-9f2f-41cd-9b69-0ae24dcee761.pdf?v=1726046558",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_7d7ff11d-6d85-4ba4-b6d8-7177298796ff.pdf?v=1709140339",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC.pdf?v=1700234075",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/QSZ13-G3_95f76c91-9ace-4d46-8cb7-022fe0bf7422.pdf?v=1705581710",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-C4_97dfae3e-0f09-4054-96e9-6b04a177ad04.pdf?v=1705581725",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE132CSC_6694862d-0150-4cbe-8511-d7459ff11f90.pdf?v=1733241655",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE650CSC_new.pdf?v=1773158519",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C7.1_DE165E0_Standby_165kVA_LowBSFC_400-230V_Standard.pdf?v=1695800245",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE330DLC.pdf?v=1683203168",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165CSC_0ee36f38-0185-42a7-8a4e-e495a633194e.pdf?v=1726049104",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274F_929477a3-c2cf-410b-98fa-b9fcf60713b3.pdf?v=1705396104",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE715CSC_48a29b3a-40e6-4453-84b8-2cdfb3cfe05a.pdf?v=1709140925",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C13_Standby_400kVA_LowBSFC_400V_Standard.pdf?v=1696003487",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Sound_Attenuated_Enclosures_LEHE0432-02.pdf?v=1696003536",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE17PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/404A-22G1_ElectropaK_1500rpm.pdf?v=1614260151",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L1-P.pdf?v=1777462838",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S6L1D-G4_datasheet.pdf?v=1773319445",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C13_Standby_450kVA_LowBSFC_400V_Standard.pdf?v=1696254024",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274C.pdf?v=1700235348",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J33.pdf?v=1649673410",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE825CSC.pdf?v=1773146363",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_Standby_500kVA_LowBSFC_400V_Standard_994a4569-9492-406b-9a59-a25ff4a79c0d.pdf?v=1696254719",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Sound_Attenuated_Enclosures_LEHE0377-03.pdf?v=1696254442",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE385PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2206C-E13TAG2_ElectropaK.pdf?v=1614260238",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C22-D5-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C22-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C15_Standby_550kVA_LowBSFC_400V_Standard.pdf?v=1696254973",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCDI274K.pdf?v=1700235347",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J110.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100CSC.pdf?v=1773146435",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C18_Standby_715kVA_LowBSFC_400V_Standard.pdf?v=1696255233",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Sound_Attenuated_Enclosures_LEHE0380-03.pdf?v=1696255221",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE330PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE330PLC_80e324c0-5a49-4d79-8f79-661a79d56f1c.pdf?v=1691504728",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-D41.pdf?v=1700235356",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C110-D5-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C110-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35BSC-1.pdf?v=1745934653",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI224D.pdf?v=1709562890",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-V350C2.pdf?v=1619598361.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650CSC.pdf?v=1773146435",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C400-D5EB-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C400-D5EB-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S7L1D-F41.pdf?v=1776779919",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274E.pdf?v=1700235348",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J44.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE440PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2206C-E13TAG3_ElectropaK.pdf?v=1614260248",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275BSC_TECHDATA.pdf?v=1745934723",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-D41.pdf?v=1700235355",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J130.pdf?v=1649939190",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C28-D5-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C28-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE385PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE385PLC.pdf?v=1691504727",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-E41.pdf?v=1700235356",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V400C2.pdf?v=1650456534",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C150-D5-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C150-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22PLC_e475a509-bafa-4dc9-871f-37c581f60db1.pdf?v=1691504728",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L1-P1.pdf?v=1777462844",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J165.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C450-D5EB-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C450-D5EB-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE495PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2506C-E15TAG1_ElectropaK.pdf?v=1614260257",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-E41.pdf?v=1700235355",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V440C2.pdf?v=1650457308",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C33-D5-Cummins-Generator-Datasheet.pdf?v=1654081102",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C33-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE440PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE440PLC.pdf?v=1691504728",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE350BSC_TECHDATA.pdf?v=1745934872",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-J200.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C170-D5-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C170-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1103A-33G_ElectropaK_1500rpm.pdf?v=1614260158",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274H.pdf?v=1700235347",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D440.pdf?v=1649943226",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C500-D5E-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C500-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2506C-E15TAG2_ElectropaK.pdf?v=1614260265",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_6M21G440-5_Engine_Datasheet.pdf?v=1764675916",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S4L1D-F41.pdf?v=1700235355",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J220.pdf?v=1649939351",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C38-D5-Cummins-Generator-Datasheet.pdf?v=1654077304",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C38-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-C4.pdf?v=1700235357",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V500C2.pdf?v=1650457308",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C200-D5E-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C200-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33PLC_4b270711-094a-4e36-aec9-f73388ee5a94.pdf?v=1691504728",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L2-P1.pdf?v=1700235357",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE18CSC-1_Tech_Data_Sheet.pdf?v=1764580706",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4B3.9-G11.pdf?v=1701794305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/PI144E.pdf?v=1709562657",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4M06_Series.pdf?v=1700232850",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J250.pdf?v=1649939538",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C550-D5E-Cummins-Generator-Datasheet.pdf?v=1654077306",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C550-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC-1_e0440939-4cc0-413e-8d35-61a1ffb9a3fc.pdf?v=1733246127",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC-1_7c1756d4-f71d-4b85-960c-b1521f14d7f0.pdf?v=1726046558",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/PI144G_d94631d8-d347-4836-8aaf-6905e7009679.pdf?v=1709561104",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE660PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/2806C-E18TAG1A_ElectropaK.pdf?v=1614260277",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Baudouin_4M06G55-5_Engine_Datasheet.pdf?v=1768983459",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-R1.pdf?v=1700235352",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-D550.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C44-D5E-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C44-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35CSC-1_2dde46a8-8de4-4596-b1f4-57162cb3ff03.pdf?v=1733241655",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE660PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE660PLC_bdad293a-8e78-4577-a85b-b88069ed77ab.pdf?v=1691504728",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-E4.pdf?v=1776777331",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6BT5.9-G1_1afa14a0-1746-4b8a-9fc8-8d4db40a616e.pdf?v=1778855633",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274D_5b7d8ed0-97af-49cf-a9f9-4900e858c538.pdf?v=1778855695",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S5L1D-C4.pdf?v=1700235356",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-J1.pdf?v=1700235356",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-D275.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C220-D5E-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C220-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE50PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1103A-33TG1_ElectropaK_1500rpm.pdf?v=1614260171",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33CSC_data_sheet.pdf?v=1760435102",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4B3.9-G12.pdf?v=1713352549",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S0L2-P1_28656622-2db4-4d97-a990-437c644be462.pdf?v=1705502680",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4M10_Series.pdf?v=1700232851",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-V550C2.pdf?v=1619598361.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C700-D5-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C700-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55CSC_6d0469a0-f72a-45ac-8a1b-0ba8212cfc82.pdf?v=1744730463",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650PSO.pdf?v=1737106140",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/4012-46TAG-Perkins-engine-data-sheet_93374a9e-48cb-4952-b694-498dc0c6264e.pdf?v=1737106134",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE660BSC.pdf?v=1745934653",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D300.pdf?v=1649942351",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C55-D5E-Cummins-Generator-Datasheet.pdf?v=1654077306",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C55-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE50PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-R1.pdf?v=1700235354",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/6M33G715-5_Engine_data_sheet.pdf?v=1764676369",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D630.pdf?v=1650452650",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C275-D5-Cummins-Generator-Datasheet.pdf?v=1655117270",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C275-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1103A-33TG2_ElectropaK.pdf?v=1614260180",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/J22.pdf?v=1649673410",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C825-D5A-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C825-D5A-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V650C2.pdf?v=1650457308",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S1L2-Y1.pdf?v=1744730732",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/S6L1D-C41.pdf?v=1700235354",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C66-D5E-Cummins-Generator-Datasheet.pdf?v=1654077305",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C66-D5E-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/D700.pdf?v=1650452650",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260vvv",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/C300-D5-Cummins-Generator-Datasheet.pdf?v=1655117282",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/C300-D5-Cummins-Generator-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/V715C2.pdf?v=1650457308",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110PLC_abecd123-449a-4dff-8851-13556fe0e192.pdf?v=1691504727",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1104C-44TAG2_ElectropaK_1500rpm.pdf?v=1614260200",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274C.pdf?v=1700235349",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-V770C2.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1687251197",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-D830.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE150PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE150PLC_cfd32e34-5f9d-4860-939e-9c5df43acc0b.pdf?v=1691504728",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274F.pdf?v=1700235350",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/1106A-70TAG2_ElectropaK_1500rpm.pdf?v=1614260209",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE165PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE220PSC.pdf?v=1777462472",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/UCI274H.pdf?v=1700235348",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2750BSC_new.pdf?v=1773240543",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2750BSSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773245888",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSSC.pdf?v=1770627524",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/KOHLER-SDMO-K26M-_1.pdf?v=1619598361",
+   "kind": "to-may",
+   "from": "https://www.gfepowerproducts.com/products/kohler-sdmo-k26m-1p-26kva-diesel-generator",
+   "size": 162378,
+   "pages": 7,
+   "producer": "Aspose.Words for .NET 14.6.0.0",
+   "creator": "Microsoft Office Word",
+   "fonts": 7,
+   "chars": 13697,
+   "perPage": 1957,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 3,
+   "fields": [
+    "frequency",
+    "voltage",
+    "power",
+    "brand",
+    "phases",
+    "fuel_100",
+    "noise",
+    "iso8528_class",
+    "standards",
+    "dimensions",
+    "made_in",
+    "tank",
+    "weight",
+    "genset_type",
+    "ambient",
+    "fuel_75",
+    "fuel_50",
+    "power_factor",
+    "load_step",
+    "battery",
+    "breaker",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "cooling",
+     "dims",
+     "tank",
+     "weight",
+     "noise",
+     "fuel75",
+     "oil",
+     "cyl",
+     "disp",
+     "asp",
+     "bore"
+    ],
+    "producer": "AsposeWords for NET",
+    "sig": "c8158f37"
+   }
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE10PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-Somer.pdf?v=1623250260",
+   "kind": "to-may",
+   "from": "https://www.gfepowerproducts.com/products/10-kva-gfe-perkins-powered-diesel-generator",
+   "size": 532926,
+   "pages": 5,
+   "producer": "Adobe PDF Library 21.1.187",
+   "creator": "Acrobat PDFMaker 21 for Excel",
+   "fonts": 5,
+   "chars": 6552,
+   "perPage": 1310,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power_factor",
+    "frequency",
+    "phases",
+    "power",
+    "voltage",
+    "overload",
+    "standards",
+    "fuel",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "tank",
+    "battery",
+    "brand",
+    "ambient",
+    "breaker",
+    "genset_type",
+    "noise",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "voltage",
+     "phase",
+     "speed",
+     "cyl",
+     "disp",
+     "asp",
+     "gov",
+     "bore",
+     "compr",
+     "engPower",
+     "cooling"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "b5aa0c71"
+   }
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0531/1715/7528/files/Cummins_Brochure_2026_low_res.pdf?v=1774433368",
+   "kind": "catalogue",
+   "from": "https://www.gfepowerproducts.com/pages/partner-hub",
+   "size": 4836721,
+   "pages": 25,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.5 (Windows)",
+   "fonts": 9,
+   "chars": 14350,
+   "perPage": 574,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 3,
+   "kvaValues": 9,
+   "fields": [
+    "power",
+    "phases",
+    "genset_type",
+    "tank",
+    "breaker",
+    "frequency",
+    "fuel_100",
+    "voltage",
+    "battery",
+    "standards",
+    "ambient",
+    "noise",
+    "overload",
+    "load_step",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "runtime",
+     "controller",
+     "speed",
+     "tank",
+     "fuel",
+     "eff",
+     "coolant",
+     "start"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "5cd6efbf"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.gfepowerproducts.com/products/gfe-100kva-diesel-generator-gfe110ggf",
+   "name": "GFE 100kVA Diesel Generator - GFE110GGF",
+   "rows": 2,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "tank",
+    "frequency",
+    "voltage",
+    "current",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/gfe-300kva-diesel-generator-gfe350ggf",
+   "name": "GFE 300kVA Diesel Generator - GFE350GGF",
+   "rows": 2,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "tank",
+    "frequency",
+    "voltage",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.gfepowerproducts.com/products/baudouin-230kva-diesel-generator-gfe250bsc",
+   "name": "Baudouin 230kVA Diesel Generator - GFE250BSC",
+   "rows": 2,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "phases",
+    "tank",
+    "frequency",
+    "voltage",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 443,
+  "404": 53
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "power": 354,
+  "genset_type": 354,
+  "phases": 354,
+  "tank": 354,
+  "frequency": 354,
+  "voltage": 320,
+  "current": 240,
+  "fuel_100": 212,
+  "noise": 33,
+  "dimensions": 320,
+  "weight": 256,
+  "brand": 34,
+  "battery": 29,
+  "standards": 57,
+  "breaker": 28,
+  "iso8528_class": 29,
+  "power_factor": 29
+ },
+ "stopped": false,
+ "minutes": 20,
+ "done": true
+}

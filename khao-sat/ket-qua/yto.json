@@ -1,0 +1,132 @@
+{
+ "id": "yto",
+ "at": "2026-12-12T15:02:07.397Z",
+ "sites": [
+  "https://www.ytocorp.com/"
+ ],
+ "models": 6,
+ "have": {
+  "model": 6,
+  "power": 6,
+  "dimensions": 6
+ },
+ "perSite": [
+  {
+   "site": "https://www.ytocorp.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 30,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 15,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 6,
+ "tablePages": 15,
+ "pdf": [
+  {
+   "url": "https://www.ytocorp.com/pdf/2f-Gasoline-Forklift-LPG-Forklift-Truck-4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 882998
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.ytocorp.com/pdf/2f-Gasoline-Forklift-LPG-Forklift-Truck-4.pdf",
+   "kind": "khac",
+   "from": "https://www.ytocorp.com/2f-gasoline-forklift-truck-4.html",
+   "size": 882998,
+   "pages": 1,
+   "producer": "Adobe Acrobat 8.12 Image Conversion Plug-in",
+   "creator": "Adobe Acrobat 8.12",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe Acrobat  Image Conversion Plug-in",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.ytocorp.com/4-2-generator-set.html",
+   "name": "Diesel Engine and Generator Set | Agricultural Machinery | YTO",
+   "rows": 6,
+   "matched": true,
+   "fields": [
+    "standards",
+    "power",
+    "dimensions",
+    "tank",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.ytocorp.com/5-5-1-80-115hp-tractor-nlx-nly-series.html",
+   "name": "Utility Tractor | Agricultural Machinery Manufacturer | YTO",
+   "rows": 11,
+   "matched": false,
+   "fields": [
+    "standards",
+    "dimensions",
+    "weight",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.ytocorp.com/4a-diesel-engine.html",
+   "name": "Diesel Engine,Construction Machinery,Farm Machinery,China Engine Manufacturer",
+   "rows": 11,
+   "matched": false,
+   "fields": [
+    "standards",
+    "fuel_100",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 30
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 9,
+ "webNewExamples": [
+  "LR4B3ZD",
+  "LR4M3LD",
+  "LR6A3LD",
+  "LR6A3LDA",
+  "LR6M3LDA",
+  "YM6S4LFD",
+  "YM6S9LD",
+  "YM6S9LFD",
+  "YM6S9LFDA"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 15,
+  "power": 1,
+  "dimensions": 14,
+  "tank": 1,
+  "genset_type": 15,
+  "weight": 11,
+  "fuel_100": 8
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

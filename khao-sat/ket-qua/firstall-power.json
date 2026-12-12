@@ -1,0 +1,490 @@
+{
+ "id": "firstall-power",
+ "at": "2026-12-12T15:15:46.886Z",
+ "sites": [
+  "https://www.firstallpower.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.firstallpower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 39,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103718.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3802738
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564104158.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8840111
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103364.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5588020
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564104126.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6263466
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103984.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7913116
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103954.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5473314
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103797.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6285543
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103617.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6266561
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103940.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5589421
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103161.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6703597
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103749.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8936262
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103337.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 9974151
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103181.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 9891409
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103496.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7585956
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962407.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6537815
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962418.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5671234
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962842.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5654918
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962927.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5604538
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962942.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5615042
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962471.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6269333
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962809.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5952186
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962139.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5736975
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962550.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5696383
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962178.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6868465
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962876.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6875875
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962222.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6852445
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962653.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6834730
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962186.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6786354
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962442.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6795185
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962327.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7360056
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962330.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7464826
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962648.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7448813
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962272.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7447237
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962309.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7412961
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962294.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6912873
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962533.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6691919
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962108.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6742605
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962646.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4789661
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563961989.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4758544
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962478.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4761201
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962133.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4667082
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962126.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4669437
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563962322.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4628005
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1563870859.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1340365
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103718.pdf",
+   "kind": "khac",
+   "from": "https://www.firstallpower.com/download/",
+   "size": 3802738,
+   "pages": 18,
+   "producer": "Adobe PDF library 15.00",
+   "creator": "Adobe Illustrator CC 2015 (Windows)",
+   "fonts": 12,
+   "chars": 25330,
+   "perPage": 1407,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "standards",
+    "power",
+    "brand",
+    "load_step",
+    "voltage",
+    "phases",
+    "ambient",
+    "current",
+    "dimensions",
+    "weight",
+    "power_factor",
+    "frequency"
+   ],
+   "layout": {
+    "keys": [
+     "avr",
+     "eff",
+     "insul",
+     "vreg",
+     "voltage",
+     "thd",
+     "thf",
+     "tif",
+     "excit",
+     "phase",
+     "current",
+     "dims"
+    ],
+    "producer": "Adobe PDF library",
+    "sig": "0adcbeec"
+   }
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564104158.pdf",
+   "kind": "khac",
+   "from": "https://www.firstallpower.com/download/",
+   "size": 8840111,
+   "pages": 6,
+   "producer": "Gnostice PDFtoolkit V2.02",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 8,
+   "chars": 3098,
+   "perPage": 516,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "frequency",
+    "ambient",
+    "power_factor",
+    "voltage",
+    "current",
+    "power",
+    "weight",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "ambient",
+     "cooling",
+     "insul",
+     "overspeed",
+     "pf",
+     "ip",
+     "excit",
+     "pitch",
+     "poles",
+     "avr",
+     "vreg"
+    ],
+    "producer": "Gnostice PDFtoolkit V",
+    "sig": "b85f01bc"
+   }
+  },
+  {
+   "url": "https://www.firstallpower.com/upload/file/1564103364.pdf",
+   "kind": "khac",
+   "from": "https://www.firstallpower.com/download/",
+   "size": 5588020,
+   "pages": 6,
+   "producer": "Gnostice PDFtoolkit V2.02",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 12,
+   "chars": 4211,
+   "perPage": 702,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "frequency",
+    "ambient",
+    "power_factor",
+    "voltage",
+    "current",
+    "power",
+    "weight",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "ambient",
+     "cooling",
+     "insul",
+     "overspeed",
+     "pf",
+     "ip",
+     "excit",
+     "pitch",
+     "poles",
+     "avr",
+     "vreg"
+    ],
+    "producer": "Gnostice PDFtoolkit V",
+    "sig": "b85f01bc"
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 39
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

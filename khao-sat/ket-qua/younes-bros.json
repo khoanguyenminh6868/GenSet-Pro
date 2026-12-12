@@ -1,0 +1,1016 @@
+{
+ "id": "younes-bros",
+ "at": "2026-12-12T15:02:51.357Z",
+ "sites": [
+  "https://younesbros.com/"
+ ],
+ "models": 1,
+ "have": {
+  "model": 1,
+  "power": 1
+ },
+ "perSite": [
+  {
+   "site": "https://younesbros.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 391,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 354,
+ "productPagesMatched": 1,
+ "ourModelsOnWeb": 1,
+ "tablePages": 353,
+ "pdf": [
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2026/12/YCAT222774-Technical-offer-CAT.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9554555
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP443G3-83KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251836
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA423G1-16KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252033
+  },
+  {
+   "url": "https://maroon-dogfish-793735.hostingersite.com/wp-content/uploads/2025/03/Military-stealth-genset-diesel-solar-hybrid-datasheet2.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 1175656
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/02/Tower-Light-Data-Sheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 6809471
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/02/lister-petter-3TNV88-60HZ-2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1075736
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP612G1-280KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252333
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA423G1-Deif.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 253585
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP612G2-325KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252185
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSX15G8-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 270265
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA427G1-23KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251705
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP612G3-350KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252256
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA430G1-28KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 294264
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP613EG2-450KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252414
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-403A-15G2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 863372
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA432G1-32KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251422
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP613EG3-500KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251592
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-X2.5G2-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 521921
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S12H-PTA-Switchable.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 436394
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA435G1-50KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251346
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP613G1-375KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252066
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSB7G3-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 522500
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA441G1-63KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251868
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP613G2-400KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251989
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S12R-PTA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 448000
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA441G2-68KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252387
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP665G1-138KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251601
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-404A-22G1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 247218
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-6BTA5-9G6-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 533205
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP443G4-100KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 250374
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP665G2-150KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 292758
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-X3.3G1-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 205860
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S12R-PTAA2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 458234
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP443G5-113KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 250748
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP665G3-188KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 269328
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1103A-33G.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 247038
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-6BTAA5.9G6-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 534106
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP443G6-125KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 251731
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP689G1-206KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252599
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSK60G12-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 227119
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S12R-F1PTAW2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 472590
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP689G2-225KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252641
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1103A-33TG1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 811989
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-4BTAA3.3G14-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 269738
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP689G3-250KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 252950
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSB7G3-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 534285
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S16R-PTA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 761203
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1103A-33TG2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 811904
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA50G8-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 532755
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-6BTA5.9G5-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 522339
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S16R-PTA2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 957024
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1104A-44TG2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 808280
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSB7G5-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 543261
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1104C-44TAG2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 815378
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-6BTAA5.9G7-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 226603
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S16R-PTAA2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 245758
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1106A-70TG1.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 837007
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-6CTAA8.3G3-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 532582
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S16R2-PTAW.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 873775
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1106A-70TAG2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 817144
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-6CTAA8.3G3-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 544970
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Mitsubishi-Diesel-Engine-S16R2-PTAW2-E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 691044
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1106A-70TAG4.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 818397
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSL9G3-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 523812
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/Mitsubishi-Gas-1500kw.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 396429
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1206A-E70TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 810304
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSB7G5-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 532314
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/Mitsubishi-Gas-500kw.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1445788
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-1506A-E88TAG5.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 819824
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/6LTAA9.5G3-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 294995
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSL9G3-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 533001
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-2206A-E13TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 815321
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/6LTAA9.5G1-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 293989
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-2206A-E13TAG3.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 815387
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/6LTAA9.5G3-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 271114
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-2506A-E15TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 814228
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSL9G5-60HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 532935
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Perkins-2806A-E18TAG2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 814049
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSL9G5-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 532949
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/QSG12G3-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 329561
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/6LTAA9.5G1-50HZ.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 265889
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSX15G4-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 242705
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-NTA855G4-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 523085
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/QSG12-G3-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 270823
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSX15G4-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 214721
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/QSG12-G4-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 265034
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSZ13G5-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 270591
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/M15-G8-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 273331
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA19G4-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 269661
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/QSZ13G10-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 270733
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-VTA28G5-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 243220
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSK23G3-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524004
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QST30G4-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 522727
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSX15G8-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 534667
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA38G5-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 447652
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA50G3-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 270352
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA50GS8-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 218921
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSK60G4-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 641398
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/04/QSK60-G23-Performance-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 547301
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSK78G9-50HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 448942
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/QSG12G4-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 328556
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/03/M15-G8-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 273331
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSX15G9-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 535510
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA19G4-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 288520
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-VTA28G5-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 534507
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-VTA28G6-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 270876
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSK23G3-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524488
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA38G4-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 219500
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QST30G4-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 533701
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA50G3-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524196
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-KTA50G9-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524155
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/Cummins-QSK60G6-60HZ.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 524795
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-LP443G3-83KVA.pdf",
+   "kind": "to-may",
+   "from": "https://younesbros.com/product/lister-petter-lp443g3-83kva/",
+   "size": 251836,
+   "pages": 2,
+   "producer": "Acrobat Distiller 10.0.0 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 7,
+   "chars": 2403,
+   "perPage": 1202,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency",
+    "standards",
+    "voltage",
+    "phases",
+    "brand",
+    "ambient",
+    "fuel_100",
+    "power_factor",
+    "genset_type",
+    "noise",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "ip"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/01/ListerPetter-SA423G1-16KVA.pdf",
+   "kind": "to-may",
+   "from": "https://younesbros.com/product/lister-petter-sa423g1-16kva/",
+   "size": 252033,
+   "pages": 2,
+   "producer": "Acrobat Distiller 10.0.0 (Windows)",
+   "creator": "PScript5.dll Version 5.2.2",
+   "fonts": 7,
+   "chars": 2410,
+   "perPage": 1205,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency",
+    "standards",
+    "voltage",
+    "phases",
+    "brand",
+    "ambient",
+    "fuel_100",
+    "power_factor",
+    "genset_type",
+    "noise",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "ip"
+    ],
+    "producer": "Acrobat Distiller  (Windows)",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://younesbros.com/wp-content/uploads/2025/02/lister-petter-3TNV88-60HZ-2.pdf",
+   "kind": "khac",
+   "from": "https://younesbros.com/product/hybrid-48vdc/",
+   "size": 1075736,
+   "pages": 2,
+   "producer": "Microsoft® Office Publisher 2007",
+   "creator": "Microsoft® Office Publisher 2007",
+   "fonts": 14,
+   "chars": 2694,
+   "perPage": 1347,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "standards",
+    "noise",
+    "genset_type",
+    "battery",
+    "tank",
+    "brand",
+    "fuel",
+    "ambient",
+    "fuel_100",
+    "voltage",
+    "phases",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "engPower",
+     "cyl",
+     "altType",
+     "ambient",
+     "fuel",
+     "cooling",
+     "gov",
+     "voltage",
+     "phase",
+     "start",
+     "ip"
+    ],
+    "producer": "Microsoft® Office Publisher",
+    "sig": "4ad80b33"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://younesbros.com/product/cummins-qsl9g5-50/",
+   "name": "Cummins QSL9G5-50",
+   "rows": 2,
+   "matched": true,
+   "fields": [
+    "standards",
+    "frequency",
+    "power",
+    "voltage",
+    "fuel",
+    "phases",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://younesbros.com/product/lister-petter-lp443g3-83kva/",
+   "name": "Lister Petter LP443G3-83KVA",
+   "rows": 3,
+   "matched": false,
+   "fields": [
+    "power",
+    "standards",
+    "frequency",
+    "voltage",
+    "fuel",
+    "phases",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://younesbros.com/product/caterpillar-3608/",
+   "name": "Caterpillar 3608",
+   "rows": 3,
+   "matched": false,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "power",
+    "fuel",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 391
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "J620GS"
+ ],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "standards": 354,
+  "frequency": 354,
+  "power": 354,
+  "voltage": 354,
+  "fuel": 354,
+  "phases": 110,
+  "brand": 354,
+  "genset_type": 17,
+  "tank": 3,
+  "breaker": 3,
+  "battery": 3,
+  "dimensions": 1,
+  "weight": 1
+ },
+ "stopped": false,
+ "minutes": 13,
+ "done": true
+}

@@ -1,0 +1,870 @@
+{
+ "id": "taylor-power",
+ "at": "2026-12-12T15:43:16.564Z",
+ "sites": [
+  "https://www.taylorpowergenerators.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.taylorpowergenerators.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 15,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 85
+  }
+ ],
+ "productPages": 4,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 4,
+ "pdf": [
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA45_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 829118
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG650.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1425972
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA55.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 714434
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA60.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 791357
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA65_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 748676
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA80_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 825449
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA100.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 817765
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA105_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 825507
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA125_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 481290
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA125.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 796824
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA140.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 796743
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA150.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 796786
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA165_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 845294
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA180.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 796862
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA185_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 845374
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 796678
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA210_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 845251
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA80.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 817928
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA225_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1143299
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA250_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 951885
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA250.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 951885
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA275_JD.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 578575
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD20.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1501891
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD28.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1503155
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD55.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1355133
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD60.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1401049
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD80.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1401151
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD100.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1401615
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD125.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1510922
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD150.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1507679
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD175.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1507565
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1603582
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD250.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1350817
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD300.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1364948
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD400.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1527549
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD350.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1528022
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD500.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1553016
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD550.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1552665
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD600.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1363714
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD800.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1438445
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD1250.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4198833
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD1600.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1490249
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD2000.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1490411
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG40.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1493219
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG60.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1573396
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG80.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1518277
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG100.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1519471
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG125.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1716161
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG150.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1717893
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1671954
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG250.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1690873
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG300.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1692939
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG350.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1678494
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG400.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1671366
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG450.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1598667
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM25.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1073103
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG800.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1703084
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD750.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1343111
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TGS40.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2057916
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TGS60.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2057902
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TGS80.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2057141
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TGS100.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2057896
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TGS150.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2058345
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM50-80-130.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1701493
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM170-225.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1608121
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM330-420.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1899559
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM704.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1899056
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM1000.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1179485
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TM1250.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2244546
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD900.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1738112
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD1500.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1492886
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS55.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2973827
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS60.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3005754
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS80.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3005896
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS100.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3005726
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS125.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3006014
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS140.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3006535
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS150.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3006307
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS175.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3005850
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TDS200.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3005928
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD1000P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1561654
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG1000.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1975180
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD250V.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1350503
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TD450.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1553095
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG1250.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1849548
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/PowerProtect%2013kW_Spec%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 404469
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/PowerProtect%2020kW_Spec%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 428047
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/PowerProtect%2022kW_Spec%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 245194
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/PowerProtect%2026kW_Spec%20Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 358297
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/30kW_Fortress-Spec-Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2661129
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/48kW_Fortress-Spec-Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8573281
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/Residential_100A-200A_Transfer_Switch.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2204390
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TA45_JD.pdf",
+   "kind": "to-may",
+   "from": "https://www.taylorpowergenerators.com/generators/agricultural-generators",
+   "size": 829118,
+   "pages": 2,
+   "producer": "PDFlib+PDI 9.3.1-i (Win32)",
+   "creator": "Serif Affinity Publisher 2 2.0.4",
+   "fonts": 6,
+   "chars": 3527,
+   "perPage": 1764,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "dimensions",
+    "weight",
+    "battery",
+    "tank",
+    "ambient",
+    "frequency",
+    "power_factor",
+    "overload",
+    "noise",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "fuel",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "dims",
+     "weight",
+     "start",
+     "asp",
+     "disp",
+     "bore",
+     "compr",
+     "engPower",
+     "noise",
+     "speed",
+     "gov"
+    ],
+    "producer": "PDFlib+PDI -i (Win)",
+    "sig": "46f1e44a"
+   }
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/TG650.pdf",
+   "kind": "to-may",
+   "from": "https://www.taylorpowergenerators.com/generators/select-series",
+   "size": 1425972,
+   "pages": 4,
+   "producer": "PDFlib+PDI 10.0.0p1-i (Win32)",
+   "creator": "Serif Affinity Publisher 2 2.6.5",
+   "fonts": 6,
+   "chars": 4729,
+   "perPage": 1182,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "fuel_100",
+    "battery",
+    "dimensions",
+    "ambient",
+    "power_factor",
+    "overload",
+    "standards",
+    "frequency",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "asp",
+     "disp",
+     "bore",
+     "compr",
+     "engPower",
+     "speed",
+     "gov",
+     "oil",
+     "fuel",
+     "fuelsys",
+     "dims",
+     "insul"
+    ],
+    "producer": "PDFlib+PDI p-i (Win)",
+    "sig": "e732c300"
+   }
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/spec-sheets/Residential_100A-200A_Transfer_Switch.pdf",
+   "kind": "khac",
+   "from": "https://www.taylorpowergenerators.com/generators/residential-generators",
+   "size": 2204390,
+   "pages": 2,
+   "producer": "PDFScanLib v1.2.2 in Adobe Acrobat Pro 11.0.10",
+   "creator": "RICOH MP C4503",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "PDFScanLib v in Adobe Acrobat Pro",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.taylorpowergenerators.com/generators/select-series",
+   "name": "Select Series",
+   "rows": 43,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "fuel",
+    "dimensions",
+    "tank",
+    "battery",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/generators/agricultural-generators",
+   "name": "Agricultural Generators",
+   "rows": 20,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "fuel",
+    "dimensions",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.taylorpowergenerators.com/generators/streamline-series",
+   "name": "Streamline Series",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "fuel",
+    "load_step",
+    "breaker",
+    "dimensions",
+    "tank",
+    "battery",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 15,
+  "500": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 4,
+  "genset_type": 4,
+  "fuel": 4,
+  "dimensions": 3,
+  "tank": 2,
+  "battery": 3,
+  "ambient": 2,
+  "load_step": 1,
+  "breaker": 1,
+  "noise": 1,
+  "voltage": 1
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}
