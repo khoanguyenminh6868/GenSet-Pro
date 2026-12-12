@@ -19,6 +19,19 @@ Danh sách tab Tổ máy = bản chuẩn trên TOÀN BỘ 32.937 model / 229 NCC
 4. Sau khi merge + deploy: mở một model của NCC lớn (mecca-power) và xem `via` trong phản hồi `/api/specstd?part=genset…` (tab Network). `via: "doc"` nghĩa là PostgREST không nhận khoá trong ngoặc kép → mỗi lần mở tốn tới 1,18 MB; khi đó đề xuất một view / hàm SQL cắt theo model (Khoa chạy tệp .sql).
 5. `spec-value-rules.json` chưa có luật cho `genset.voltage_adjust_range` và `genset.speed` (bộ kiểm báo "chưa có luật"). Đề xuất: thêm dải 0–20 % (review) ở việc sau.
 
+6. (Điều phối hỏi 10:04Z) Bản trần / bản vỏ thiếu một bản: lỗi ở BỘ ĐỌC (catalog.js, từ trước), không ở màn — xem mục "Trần / vỏ thiếu một bản". 1.011 model nghi.
+   Đề xuất: việc riêng sửa bộ đọc cột "Open / Silent Weight" (awt-aiweite, long-gen, shunfeng, xinhengxin…), đo spec-diff + top 30 (khối lượng / kích thước vào `khoaRules`).
+
+**Cập nhật 12/12/2026 10:10Z:** #1484 đã merge (5b6b4578); main gộp vào nhánh, gỡ xung đột `spec-fields.json` / `suppliers/CLAUDE.md` (giữ cả hai phần), đầu nhánh **9267997b**, diff chỉ còn phần tab-to-may.
+
+---
+
+## Trần / vỏ thiếu một bản (điều phối hỏi, ảnh AWT-P379)
+- AWT-P379 (awt-aiweite n101): dòng "| AWT-P379 | 342 | 428 | 379 | 474 | 2406J-E13TAG3 | 3350*12002000 | 3300 | 4000*1600*2150 | 4600", tiêu đề "Open Type Dimension(mm) | Open Type Weight(kg) | Silent Type Dimension(mm) | Silent Type Weight(kg)".
+  Bản ghi của `catalog.js fromSupplier` chỉ có `weight` "3300" (Open Type Weight) và `dims` "4000*1600*2150" (Silent Type Dimension): 4600 (Silent Type Weight) KHÔNG vào bản ghi (khoá `weight` thứ hai cùng dòng bị bỏ), "3350*12002000" (ô nguồn vỡ) không qua mẫu kích thước. Bản chuẩn y bản ghi; màn vẽ đủ 100 % mục bản chuẩn (`tab-to-may-so.mjs` 0 thiếu). → **Lỗi bộ đọc, có từ trước, KHÔNG sửa ở PR này.**
+- Đếm toàn bộ (`nghiem-thu/tab-to-may-tran-vo.tsv`, 1.389 dòng = model × trường): model có dòng mà tiêu đề nêu cột của trường đó cho CẢ bản trần lẫn bản vỏ nhưng bản chuẩn thiếu ít nhất một bản: **1.011 model** (6 NCC): awt-aiweite 315 (cả khối lượng lẫn kích thước), xinhengxin-fujian 221, long-gen 214, kaihua-genset 167, shunfeng-changzhou 135, superwatt-power 22. Theo trường: khối lượng 822 (506 chỉ có bản trần, 316 không có bản nào), kích thước 567 (431 chỉ bản trần, 28 chỉ bản vỏ, 108 khác).
+- Đây là số NGHI (lọc theo tiêu đề): một phần nguồn thật không ghi số (kaihua: ô bản vỏ là "ISO 20'ft GP", tên container; xinhengxin ghép "2300x850x1300/1300"), phần lớn là ô số bị bỏ (awt-aiweite, long-gen "1150", shunfeng "1950"). Chưa soát từng dòng.
+
 ---
 
 ## A. Tab "Tổ máy" (Danh mục)
