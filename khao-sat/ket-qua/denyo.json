@@ -1,0 +1,975 @@
+{
+ "id": "denyo",
+ "at": "2026-12-12T11:57:26.574Z",
+ "sites": [
+  "https://www.denyo.co.jp/english/"
+ ],
+ "models": 35,
+ "have": {
+  "model": 35,
+  "power": 35
+ },
+ "perSite": [
+  {
+   "site": "https://www.denyo.co.jp/english/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 246,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 163,
+ "productPagesMatched": 11,
+ "ourModelsOnWeb": 33,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/ir/fs/2026_2q.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 205790
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/ir/fr/2026_2q.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2285071
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/ir/notice/own_shares_20261109.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 129070
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/ir/notice/own_shares_20261102.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 126902
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/environment/environmental_report_2026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2494592
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2026/09/DCA-Series_eng_2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6245522
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2026/02/Denyo-Company-Profile_May.2025.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4248803
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2024/02/denyo_pamphlet_sp_240610_2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1031157
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2023/10/serie-DCA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4812164
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/global-dca-low.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6724934
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2023/12/serie-dca-ls.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7940460
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/09/DCA-MZ-Malie-series.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 810168
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/global-dca-single.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2319154
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/global-spanish-dca-lsx-esx-series.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 379213
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/global-tlg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 858147
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/spanish-tlg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 659442
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/global-da6000ss.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 566666
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/global-da6000ss-spanish.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 110560
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/global-dsa-60hp5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 699301
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/Diesel%20Engine%20Generator%20DCA-45LSK2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 946946
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2024/09/DCA-45ESY_Brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1114938
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2026/02/Diesel-Engine-Welder_Oct2025.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1939328
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2023/10/serie-DLW.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1604108
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/DCW-480ESWNov.2019.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 335038
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/global-spanish_dcw480esw.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 307038
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/global-daw500s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2079537
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/global-spanish-daw500s.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 628128
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/global-daw500ss.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1166930
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2020/08/dlw-500isw.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3824138
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2026/04/DAS_DIS-Series_Apr.2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6385256
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/dl/support/pdf/spanish-dis.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1191932
+  },
+  {
+   "url": "https://www.denyo.co.jp/dl/support/pdf/GE-900B2_mul.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4536996
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge900b3mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5819115
+  },
+  {
+   "url": "https://www.denyo.co.jp/dl/support/pdf/GE-900P2_mul.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 5837438
+  },
+  {
+   "url": "https://www.denyo.co.jp/dl/support/pdf/GE-2200P2_mul.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1674399
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge2200p3-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 4505586
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge900ssiv-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2271330
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge1600ssiv-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5384523
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge2000ssiv-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2433325
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge2500iv2-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2214803
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge2800ssiv2-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2830770
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ga2600u3-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2753384
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ga2800ssiv2-mnl.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3575048
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/news/release_fc_generator_en_20200917.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 425353
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/english/news/release_fc_generator_en_20210412.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 182793
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2024/02/Welder-comic_Ep.6_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4575511
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2023/05/original_comic_2_20220707.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2338823
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2023/10/welder-comic_Ep.5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4546755
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2024/02/Ep.3_Final_English.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3794705
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2024/02/weldercomic_EP4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6008371
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2023/05/original_comic_1_20211116.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2210371
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/01/emergency-generator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11638363
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/08/dca-tlg-xf.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8059425
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2020/08/tlg-t.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 715251
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/03/dca-t-series.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3133867
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/10/dca-t.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 6787872
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/10/da-3000sst.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2881980
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/12/tlg-5000sst.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1644042
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/03/leg-series.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5047140
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/02/gaw-series.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3680745
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/06/dlw_daw_tlw_202305.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 3949580
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2024/09/DLW-300LSE_ids.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1609186
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/06/ew-special.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 3922428
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2024/10/SDW-500ISWECMDY-740M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 5092854
+  },
+  {
+   "url": "https://www.hikoki-powertools.jp/relation/compatible/compatible.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 693626
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/06/welzack.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2452921
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/04/bdw-180mc2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1177044
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/11/das-dis-series.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 11625978
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/07/dis-140lbe-c.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 773430
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2022/09/mps-37sp_75sp2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1205334
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/11/pl-bl-series.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 4025850
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2024/12/hw-series.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 8499732
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/07/hw-450x2_450xc2.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1530959
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/07/hw-650xc.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 1293508
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/11/DT-series_Nov.2026.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1043500
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/10/le-series.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 1990404
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2023/11/auto-pump-generator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 764799
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/07/ge-ga_da.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 7118707
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2025/11/dca-series.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 25849355
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2024/10/portable-gas-generator.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 2982924
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2020/08/hyb-2000e.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 886026
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_all.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 831037
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 228536
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 101119
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 289447
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 390497
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 190723
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 338495
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/generator_frame7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 695692
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_all.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1007833
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 89254
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 192350
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 156588
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 247956
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 501592
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 332948
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/welder_frame7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 230757
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_all.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 815372
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_frame1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 115936
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_frame2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 189963
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_frame3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 219959
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_frame4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 179153
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_frame5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 277137
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/compressor_frame6.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 426595
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/guide_all.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 312524
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/guide_frame1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 150824
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/guide_frame2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 119640
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/guide_frame3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 93079
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/guide_frame4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 76778
+  },
+  {
+   "url": "https://www.denyo.co.jp/knowledge_files/guide_frame5.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 148935
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/news/release_fctp-7000_20251104.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 144075
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/news/release_fuelcellpower_20250217.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 446745
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/news/release_fc_generator_20240521.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 270725
+  },
+  {
+   "url": "https://www.denyo.co.jp/pdf/news/release_fc_generator_20210412.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 252728
+  }
+ ],
+ "probes": 9,
+ "samples": [
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge900b3mnl.pdf",
+   "kind": "to-may",
+   "from": "https://www.denyo.co.jp/support/manual",
+   "size": 5819115,
+   "pages": 44,
+   "producer": "Adobe PDF Library 15.0",
+   "creator": "Adobe InDesign CC 2017 (Macintosh)",
+   "fonts": 88,
+   "chars": 18978,
+   "perPage": 431,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "frequency",
+    "power"
+   ],
+   "layout": {
+    "keys": [
+     "excit"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.denyo.co.jp/wp/wp-content/uploads/2026/10/ge2200p3-mnl.pdf",
+   "kind": "to-may",
+   "from": "https://www.denyo.co.jp/support/manual",
+   "size": 4505586,
+   "pages": 39,
+   "producer": "Adobe PDF Library 16.0",
+   "creator": "Adobe InDesign 16.4 (Macintosh)",
+   "fonts": 124,
+   "chars": 20581,
+   "perPage": 528,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency"
+   ],
+   "layout": {
+    "keys": [
+     "excit"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.denyo.co.jp/english/wp/wp-content/uploads/2026/02/Denyo-Company-Profile_May.2025.pdf",
+   "kind": "catalogue",
+   "from": "https://www.denyo.co.jp/english/support/catalog/",
+   "size": 4248803,
+   "pages": 8,
+   "producer": "iLovePDF",
+   "creator": "Adobe Illustrator 25.2 (Macintosh)",
+   "fonts": 3,
+   "chars": 12162,
+   "perPage": 1520,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "dimensions",
+    "noise",
+    "battery",
+    "genset_type",
+    "power",
+    "standards"
+   ],
+   "layout": {
+    "keys": [
+     "dims",
+     "gov",
+     "speed",
+     "start"
+    ],
+    "producer": "iLovePDF",
+    "sig": "804fc499"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.denyo.co.jp/english/products/generator/three-phase-25kva/",
+   "name": "Three phase ( - 25kVA)",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "phases",
+    "power",
+    "genset_type",
+    "voltage",
+    "brand"
+   ]
+  },
+  {
+   "url": "https://www.denyo.co.jp/products/generator/cdiesel/500to1100kva",
+   "name": "【三相機】500～1100kVAクラス",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.denyo.co.jp/products/generator/cdiesel/13to100",
+   "name": "【三相機】13～100kVAクラス",
+   "rows": 0,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 246,
+  "404": 3
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 9,
+ "productFieldPages": {
+  "phases": 61,
+  "power": 163,
+  "genset_type": 163,
+  "voltage": 84,
+  "brand": 5,
+  "frequency": 110
+ },
+ "stopped": false,
+ "minutes": 10,
+ "done": true
+}

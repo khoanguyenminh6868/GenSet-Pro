@@ -1,0 +1,597 @@
+{
+ "id": "saonon",
+ "at": "2026-12-12T11:48:30.575Z",
+ "sites": [
+  "https://www.saonon.com/"
+ ],
+ "models": 55,
+ "have": {
+  "model": 55,
+  "power": 55,
+  "frequency": 55
+ },
+ "perSite": [
+  {
+   "site": "https://www.saonon.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 199,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 54
+  }
+ ],
+ "productPages": 12,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 2,
+ "pdf": [
+  {
+   "url": "https://www.saonon.com/vancheerfile/files/2023/12/20231220145229031.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10499291
+  },
+  {
+   "url": "https://www.saonon.com/vancheerfile/files/2023/12/20231220143731094.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9941983
+  },
+  {
+   "url": "https://www.saonon.com/vancheerfile/files/2023/12/20231220143650375.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7786845
+  },
+  {
+   "url": "https://www.saonon.com/vancheerfile/files/2023/2/20230215153526748.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 13275051
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627023525205.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2501499
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627023339018.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4891256
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062702322565.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 11007643
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627022940612.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 19046692
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062702275440.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3424655
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062702256737.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3168482
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627043645877.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4810567
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627043534034.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4844516
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627043433565.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5831750
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627042612455.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2424977
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627042228893.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3819090
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627035317330.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2133810
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/7/20190716051111102.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6457973
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/7/20190716051021274.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6316649
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/7/20190716050917024.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5867408
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/7/2019071604501805.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6472906
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/7/20190716044727617.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 7678096
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/7/20190716044241180.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6444703
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627022347909.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5017790
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627022151331.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6315957
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627022019440.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 8082139
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627021826471.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3015488
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627021348601.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 9421524
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627020759817.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4419817
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627123155549.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 11436023
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627122946034.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2406156
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627122819409.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6294083
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062712276627.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6243084
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627122437034.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6192404
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062711415096.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3713970
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627113957127.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6430831
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627113837018.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6271826
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627113642752.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5838707
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627113348284.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3754966
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627113216127.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3846628
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627113032237.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2158360
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627112157565.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4884843
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627111935268.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4831909
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627111737440.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5951241
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627104649206.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 9421524
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062710441221.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 10038172
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627104120518.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 16240576
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627103849487.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 20275877
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627101446455.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 15733697
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627100437159.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 11871251
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627035242674.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4874565
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627035137518.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 6228745
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627034437862.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5939133
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627023835580.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1321979
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627023129940.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 17872395
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627022519174.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 7955583
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627022053393.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 9935641
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627021852440.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 9185681
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062711347330.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 5131626
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.saonon.com/vancheerfile/files/2023/12/20231220145229031.pdf",
+   "kind": "to-may",
+   "from": "https://www.saonon.com/service/download.html",
+   "size": 10499291,
+   "pages": 16,
+   "producer": "Corel PDF Engine Version 17.6.0.1021",
+   "creator": "CorelDRAW X7",
+   "fonts": 13,
+   "chars": 36692,
+   "perPage": 2293,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 55,
+   "kvaValues": 0,
+   "fields": [
+    "standards",
+    "frequency",
+    "voltage",
+    "power",
+    "dimensions",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "dims"
+    ],
+    "producer": "Corel PDF Engine Version",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.saonon.com/vancheerfile/files/2023/12/20231220143731094.pdf",
+   "kind": "to-may",
+   "from": "https://www.saonon.com/service/download.html",
+   "size": 9941983,
+   "pages": 12,
+   "producer": "Corel PDF Engine Version 17.6.0.1021",
+   "creator": "CorelDRAW X7",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Corel PDF Engine Version",
+    "sig": null
+   }
+  },
+  {
+   "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627023525205.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "size": 2501499,
+   "pages": 2,
+   "producer": "Corel PDF Engine Version 16.1.0.843",
+   "creator": "CorelDRAW X5",
+   "fonts": 8,
+   "chars": 2701,
+   "perPage": 1351,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "voltage",
+    "frequency",
+    "current"
+   ],
+   "layout": {
+    "keys": [
+     "speed",
+     "voltage"
+    ],
+    "producer": "Corel PDF Engine Version",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.saonon.com/enmicrogrids/show_100000100354794.html",
+   "name": "MG Series All-in- one Hybrid Power Systems",
+   "rows": 8,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "frequency",
+    "battery",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.saonon.com/enmicrogrids/show_100000097581818.html",
+   "name": "Application scenarios",
+   "rows": 6,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "battery",
+    "voltage",
+    "frequency",
+    "noise",
+    "current",
+    "power",
+    "weight",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.saonon.com/product/show_100000019873593.html",
+   "name": "5kW柴油发电机组",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "noise",
+    "frequency",
+    "voltage",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 199,
+  "err": 3,
+  "timeout": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 12,
+  "voltage": 12,
+  "frequency": 12,
+  "battery": 8,
+  "power": 7,
+  "noise": 7,
+  "current": 4,
+  "weight": 1,
+  "ambient": 4,
+  "brand": 5,
+  "tank": 1,
+  "overload": 5,
+  "dimensions": 3,
+  "fuel_100": 1
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

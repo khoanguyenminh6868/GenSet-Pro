@@ -1,0 +1,114 @@
+{
+ "id": "xinzhengfa",
+ "at": "2026-12-12T11:25:41.554Z",
+ "sites": [
+  "http://www.cyfdjc.net/"
+ ],
+ "models": 158,
+ "have": {
+  "model": 158,
+  "dimensions": 139,
+  "weight": 140,
+  "fuel_100": 34,
+  "power": 92,
+  "current": 61,
+  "fuel": 18,
+  "frequency": 1
+ },
+ "perSite": [
+  {
+   "site": "http://www.cyfdjc.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 87,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 17,
+ "productPagesMatched": 11,
+ "ourModelsOnWeb": 158,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.cyfdjc.net/cpjs10.htm",
+   "name": "康明斯柴油发电机组|康明斯发电机组|康明斯发电机|康明斯柴油发电机-郑州新郑发发电设备厂",
+   "rows": 42,
+   "matched": true,
+   "fields": [
+    "power",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "noise"
+   ]
+  },
+  {
+   "url": "http://www.cyfdjc.net/product7.htm",
+   "name": "道依茨发电机组|道依茨柴油发电机组-郑州新郑发发电设备厂",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "weight",
+    "frequency",
+    "current",
+    "dimensions",
+    "power",
+    "genset_type",
+    "noise"
+   ]
+  },
+  {
+   "url": "http://www.cyfdjc.net/product5.htm",
+   "name": "帕金斯柴油发电机组|帕金斯柴油发电机|帕金斯发电机组-郑州新郑发发电设备厂",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "dimensions",
+    "weight",
+    "power",
+    "genset_type",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 87
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 8,
+ "webNewExamples": [
+  "K4100D",
+  "K4100",
+  "ZF68GF",
+  "ZF160GF",
+  "ZF260GF",
+  "ZF328GF",
+  "ZF370GF",
+  "ZF19GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 17,
+  "dimensions": 10,
+  "weight": 9,
+  "genset_type": 17,
+  "noise": 17,
+  "frequency": 6,
+  "current": 4,
+  "voltage": 8,
+  "power_factor": 2,
+  "brand": 1,
+  "battery": 3
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

@@ -1,0 +1,2217 @@
+{
+ "id": "wintpower",
+ "at": "2026-12-12T09:10:58.541Z",
+ "sites": [
+  "https://www.wintpower.com/"
+ ],
+ "models": 614,
+ "have": {
+  "model": 614,
+  "power": 609,
+  "frequency": 584,
+  "fuel_100": 179,
+  "dimensions": 378,
+  "weight": 378,
+  "phases": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.wintpower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 3694,
+   "left": 3800,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1471,
+ "productPagesMatched": 833,
+ "ourModelsOnWeb": 614,
+ "tablePages": 521,
+ "pdf": [
+  {
+   "url": "https://www.wintpower.com/uploads/4B3.9-G1-4B3.9-G2-30KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138692
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4BT3.9-G1-4BT3.9-G2-40KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1144023
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4BTA3.9-G2-50KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138524
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4BTA3.9-G2-60KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1153753
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4BTA3.9G11-80KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1187022
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6BT5.9-G1-6BT5.9-G2-100KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1144547
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6BT5.9-G2-110KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1151730
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6BTA5.9-G2-125KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1148198
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6BTAA5.9G2-138KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1144151
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6BTAA5.9G2-150KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1144470
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6BTAA5.9G12-165KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1269531
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6CTA8.3G2-175KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1144142
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6CTA8.3G2-200KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1151779
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6CTAA8.3G2-220KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1142825
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6LTAA8.9-G2-250KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1143182
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6LTAA8.9-G3-275KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1143163
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6LTAA8.9-G3-300KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1151918
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6LTAA9.5-G1-350KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1143799
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6ZTAA13-G2-500KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1135842
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA19-G3-500KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1141338
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA19G3A-550KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1135513
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA19G4-550KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1135437
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA19G8-600KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1136373
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA38-G2A-1000KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 712502
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA38-G2B-880KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 718439
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA38G4-KTA38G5-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 726470
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA38-G9-1250KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 723734
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA38-GA-800KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1065425
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA50G3-1375KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 718493
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTA50GS8-1650KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 718303
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTAA19G6A-575KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1141276
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/KTAA19G6A-660KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1149448
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/MTAA11-G3-350KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1142673
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/NTA855-G1A-315KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1138281
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/NTA855-G2A-385KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1143413
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/NTAA855G4-NTAA855G3-400KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1141284
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/NTAA855G7-413KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1159763
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/QSK19-G4-715KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1137432
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/QSZ13-G2-500KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1168488
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/QSZ13-G3-550KVA-CUMMINS-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1182565
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1013_4_1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1267678
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1013_4_1800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1258274
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1013_6ec_1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1258920
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1013_6ec_1800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1254796
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1013_6fc_1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1283028
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1013_6fc_1800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1287542
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2012_4_1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1372631
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2012_4_1800..pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1156602
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/BFM3_1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1832794
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/BFM3_1800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1640175
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/TCD_8.0_1500.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 69484
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/TCD_8.0_1800.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 68463
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DP158L.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 548873
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DP158LD.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 548310
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DP180LA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 530112
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DP180LB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 530629
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DP222LA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 543316
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DP222LB.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 531353
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/P086TI.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 639929
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/P086TI-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 674983
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/PU126TIA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 106447
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/JE493DB-02-27KVA-ISUZU-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 511605
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/JE493DB-04-22KVA-ISUZU-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 511453
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/JE493ZDB-04-30KVA-ISUZU-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 511627
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/JE493ZLDB-02-41KVA-ISUZU-GENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 511484
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S6R2-PTA-715KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 618760
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S6R2-PTAA-825KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 397466
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S12H-PTA-1100KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 425288
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S12R-PTA-1375KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 428350
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S12R-PTA2-1500KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 493494
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S12R-PTAA2-1650KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 495388
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S16R2-PTAW-2500KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 689893
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S16R-PTA-1875KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 428989
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S16R-PTA2-2050KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 429251
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S16R-PTAA2-2250KVA-MITSUBISHIGENSET-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 468344
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4RT55-88D-100KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265613
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6126-42DE-220KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265826
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6126-42DE-250KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266217
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6126-42DE-275KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265870
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/6126A-260DE-300KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 275049
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4100DS-30-25KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266062
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4100DS-30-27KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266175
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4100DS-30-30KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266251
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4100DS-30-22KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265840
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4105DS-38-40KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266989
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4105DS-42-50KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265676
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4105ZDS-50KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266245
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4105ZDS-60KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266534
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/N4105ZLDS-75KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266178
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R4105BZLDS-83KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266509
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R4105BZLDS-80KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266807
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R6105AZLDS-138KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265989
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R6105BZLDS-150KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265380
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R6105ZDS-100KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265619
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R6105ZLDS-110KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266228
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/R6110ZLDS-206KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265886
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT12D-308E-344KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266468
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT12D-308E-350KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266313
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT13-330DE-413KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265715
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT13-360DE-440KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 265975
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT13A-390D-500KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 268681
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y485BD-17KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266535
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YND490D-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262640
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y495D-30KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262817
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4100D-35KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263149
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4102ZD-40KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262430
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4102ZLD-45KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263175
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4102ZLD-50KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263059
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4105D-41KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262719
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4105ZLD-50KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263276
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4105ZLD-60KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263276
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/Y4110ZLD-83KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263406
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YD4EZLD-70KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262876
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YD4KD-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262283
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YD380D-11KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 264383
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YD385D-12KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 264076
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YD480D-15KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263408
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YND485D-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 262740
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/YSD490D-25KVA-Technical-Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 263722
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/403C-15G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 513552
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/403D-11G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 115316
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/403D-15G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 87180
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/404D-22G-.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 89548
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103A-33G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 920581
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103A-33TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1077438
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103A-33TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1077664
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103C-33G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1203158
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103C-33G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1244438
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103C-33G3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1236728
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1103C-33TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 891013
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104A-44G.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5767348
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104A-44TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 941306
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104A-44TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 943917
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104C-44G1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1144626
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104C-44G2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1135193
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104C-44TAG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 120180
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104C-44TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 141638
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104C-44TG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1265594
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104C-44TG3.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1258120
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104D-44TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 994793
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104D-E44TAG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3519219
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1104D-E44TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4327766
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106A-70TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238469
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106A-70TAG4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 331556
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106A70TG1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 238461
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106C-E66TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1354017
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106C-E66TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1356312
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106C-E66TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2472174
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106D-E66TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2721438
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106D-E66TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2720472
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1106D-E66TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3038377
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1204E-60-kWe-ElectroPak.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1547499
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1204E-100-kWe-ElectroPak.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1479049
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1206E-150-kWe-ElectroPak-e2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1640662
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1206E-200-kWe-ElectroPak-e2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1839227
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1306C-E87TAG31500rpm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 503436
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1306C-E87TAG31800rpm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 543171
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1306C-E87TAG41500rpm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 503636
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1306C-E87TAG41800rpm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 542415
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1306C-E87TAG51500rpm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 503419
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1306C-E87TAG6.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 542210
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1506A-E88TAG2-PERKINS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 236280
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1506A-E88TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 238612
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1506A-E88TAG3_TPD1951.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3508624
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1506A-E88TAG4_TPD1952.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3810015
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1506A-E88TAG5.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 112242
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1506A-E88TAG5_TPD1953.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3810115
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1606A-E93TAG1500.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2934824
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2206A-E13TAG23.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6974500
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2206A-E13TAG56.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2167419
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2206C-E13TAG23.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7106910
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2206D-E13TAG23.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4769
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2306A-E14TAG1_3_.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1401484
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2306C-E14TAG123.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1401648
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2506A-E15TAG1-TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1635398
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2506A-E15TAG3-TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1562373
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2506C-E15TAG1-TAG2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1635306
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2506C-E15TAG3TAG4.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1615370
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2506D-E15TAG1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1593802
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2806A-E18TAG1A2.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 720499
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2806A-E18TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 756608
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2806C-E18TAG1A.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 703044
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/2806C-E18TAG3.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 754414
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4006-23TAG2ATAG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1227252
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4008TAG1A-TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1245930
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4008TWG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 181628
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TAG0A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1884622
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TAG1A-TAG2A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3742451
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TAG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3584243
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TWG2A-TWG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3498285
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TWG4A-1500rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 823225
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TWG4A-1800rpm.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 891552
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012-46TWG4A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 823591
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4012TEG-TEG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 184006
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4016-61TRG.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3765307
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4016-61TRG3A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 104693
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4016TAGTAG1TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 232980
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4016TAG12A.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 231166
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4016TAG1-TAG2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 224212
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/110KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 799950
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/125KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 800085
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/138KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 921778
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/150KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 905873
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/165KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 925837
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/175KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 840364
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/185KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 839743
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/200KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 839719
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/220KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 786177
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/250KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 882608
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/275KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 749135
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/300KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 917923
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/300KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 728242
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/330KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 713937
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/350KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 773410
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/450KVA-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 824456
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/500KVA-400KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 713737
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/550KVA-440KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 729946
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/600KVA-480KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 866161
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/625KVA-500KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 816707
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/650KVA-520KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 852360
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/688KVA-550KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 852332
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/750KVA-600KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 961370
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/825KVA-660KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1002776
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1000KVA-800KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 975536
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/1100KVA-880KW-SDEC-GENSET-SPECIFICATION-50HZ.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1044591
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT164F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 714023
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT164G.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 679665
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT224D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 629084
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT224E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 625934
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT274C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 590986
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT274E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 621356
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT274F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 612626
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT274K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 593451
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT444D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 631036
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT444E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 627902
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT444F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 625053
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT544C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 634649
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT544D.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 672658
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT544E.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 638544
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT544F.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 637823
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT544FS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 637486
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT634B.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 614719
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT634G-800KVA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 744938
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT634G-1250KVA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 617969
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT634K.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 684781
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT734C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 889986
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT-SC12E500D2-ENGINE-DATA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 450264
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT-SC25G610D2-ENGINE-DATA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 551320
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/COMAP-AMF20-AMF25-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 133162
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/COMAP-IL-NT-IC-NT-IG-NT-InteliLite_NT_Datasheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 957172
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/COMAP-MRS10.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 85446
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/COMAP-MRS11-MRS16-Datasheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 458562
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DATACOM-DKG307_DATA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255820
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DATACOM-DKG309_USER.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 587753
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DATACOM-DKG507.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 266979
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DATACOM-DKG509_USER.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 654993
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DATACOM-DKG543-USER-13032010.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 798912
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE3110-data-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 236426
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE4610-DSE4620-Data-Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1340753
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE5110_Specification.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 292120
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE5220.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194210
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE6110-DSE6120-Data-Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 603672
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE7310-DSE7320.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 360220
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEEPSEA-DSE8610-Data-Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 498123
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEIF-AGC150_data_sheet_4921240597_UK1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3443045
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEIF-AGC150_DEIF-Controller-Spec..pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3443045
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEIF-SGC420_SGC421-Data-sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3169238
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/DEIF-SGC420_SGC421-Product-sheet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 984843
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/HMI211-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 306137
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/HMI220-DATASHEET.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 660759
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/S6700E-ESC-speed-controller-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 455693
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT-catalog%C2%A0ATS%C2%A0%E0%B8%A1%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B9%87%E0%B8%81.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1526084
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT-catalog%C2%A0battery-BAC2405.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 927529
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT6120NC-CONTROLLER-Data-Sheet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342896
+  }
+ ],
+ "probes": 150,
+ "samples": [
+  {
+   "url": "https://www.wintpower.com/uploads/4B3.9-G1-4B3.9-G2-30KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "https://www.wintpower.com/cummins-datasheet/",
+   "size": 1138692,
+   "pages": 4,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 3,
+   "chars": 6010,
+   "perPage": 1503,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "voltage",
+    "phases",
+    "tank",
+    "genset_type",
+    "breaker",
+    "standards",
+    "power",
+    "overload",
+    "ambient",
+    "battery",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "engPower",
+     "oil",
+     "start",
+     "tank",
+     "vreg",
+     "speed",
+     "phase",
+     "tif",
+     "thf",
+     "voltage",
+     "ip",
+     "asp"
+    ],
+    "producer": "WPS 表格",
+    "sig": "d7cf564e"
+   }
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/4BT3.9-G1-4BT3.9-G2-40KVA-CUMMINS-GENSET-DATASHEET1.pdf",
+   "kind": "to-may",
+   "from": "https://www.wintpower.com/cummins-datasheet/",
+   "size": 1144023,
+   "pages": 4,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 3,
+   "chars": 6059,
+   "perPage": 1515,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "voltage",
+    "phases",
+    "tank",
+    "genset_type",
+    "breaker",
+    "standards",
+    "power",
+    "overload",
+    "ambient",
+    "battery",
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "tank",
+     "vreg",
+     "speed",
+     "phase",
+     "tif",
+     "thf",
+     "voltage",
+     "ip",
+     "asp",
+     "bore",
+     "cooling"
+    ],
+    "producer": "WPS 表格",
+    "sig": "67e58798"
+   }
+  },
+  {
+   "url": "https://www.wintpower.com/uploads/WT-catalog%C2%A0ATS%C2%A0%E0%B8%A1%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B9%87%E0%B8%81.pdf",
+   "kind": "catalogue",
+   "from": "https://www.wintpower.com/other-datasheet/",
+   "size": 1526084,
+   "pages": 5,
+   "producer": "www.ilovepdf.com",
+   "creator": "Microsoft® Word 2016",
+   "fonts": 19,
+   "chars": 6891,
+   "perPage": 1378,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "voltage",
+    "phases",
+    "frequency",
+    "power",
+    "standards",
+    "dimensions",
+    "breaker",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "dims",
+     "ip",
+     "insul"
+    ],
+    "producer": "wwwilovepdfcom",
+    "sig": "2348654f"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.wintpower.com/cummins-diesel-power-generator-set-dg-genset-250kva-mta11g2a-300kva-nta855g1a-350kva-mtaa11-g3-nta855g1b-qsm11-g2-375kva-nta855g2a-400kva-nta855g4-ntaa855g7a-product/",
+   "name": "Cummins Diesel Power Generator Set Dg Genset 250kVA 300kVA 350kVA 375kVA 400kVA",
+   "rows": 107,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "genset_type",
+    "frequency",
+    "breaker",
+    "standards",
+    "phases",
+    "noise",
+    "battery",
+    "made_in",
+    "dimensions",
+    "fuel_100",
+    "weight",
+    "overload",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.wintpower.com/doosan-generator-supplier-cummins-diesel-power-generator-set-dg-genset-100kva-125kva-135kva-150kva-165kva-6bt5-9-g2-6bt5-9-g2-6bta5-9-g2-6btaa5-9-g2-6btaa5-9-g2-6btaa5-9-g12-wintpower-product/",
+   "name": "Doosan Generator Supplier &#8211; Cummins Diesel Power Generator Set Dg Genset 100kVA 125kVA 135kVA 150kVA 165kVA 6bt5.9-G2 6bt5.9-G2 6BTA5.9-G2 6btaa5.9-G2 6bt",
+   "rows": 106,
+   "matched": true,
+   "fields": [
+    "power",
+    "brand",
+    "voltage",
+    "genset_type",
+    "frequency",
+    "breaker",
+    "standards",
+    "phases",
+    "noise",
+    "battery",
+    "made_in",
+    "dimensions",
+    "fuel_100",
+    "weight",
+    "overload",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.wintpower.com/electricity-generator-industrial-rental-generator-military-diesel-generator-en-gen-diesel-jarnetor-price-list-product/",
+   "name": "Electricity Generator Industrial Rental Generator Military Diesel Generator En Gen Diesel Jarnetor Price List",
+   "rows": 95,
+   "matched": true,
+   "fields": [
+    "brand",
+    "voltage",
+    "genset_type",
+    "frequency",
+    "breaker",
+    "standards",
+    "phases",
+    "power",
+    "noise",
+    "battery",
+    "made_in",
+    "dimensions",
+    "fuel_100",
+    "weight",
+    "overload",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 3694,
+  "404": 439
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 92,
+ "webNewExamples": [
+  "WTC70",
+  "WTC450",
+  "WTME13",
+  "WTCH1100",
+  "WTCH1250",
+  "WTCH1375",
+  "WTCH1500",
+  "WTCH1650",
+  "WTCH2000Q",
+  "WTCH2200Q",
+  "WTCH2500Q",
+  "WTCH3320Q"
+ ],
+ "maybeLinks": 3065,
+ "productFieldPages": {
+  "power": 1392,
+  "brand": 1471,
+  "voltage": 1471,
+  "genset_type": 1471,
+  "frequency": 1471,
+  "breaker": 1471,
+  "standards": 1471,
+  "phases": 1471,
+  "noise": 477,
+  "battery": 443,
+  "made_in": 441,
+  "dimensions": 464,
+  "fuel_100": 137,
+  "weight": 413,
+  "overload": 22,
+  "ambient": 40,
+  "power_factor": 19,
+  "tank": 268,
+  "current": 46,
+  "freq_regulation": 18,
+  "fuel": 48
+ },
+ "stopped": false,
+ "minutes": 108,
+ "done": true
+}

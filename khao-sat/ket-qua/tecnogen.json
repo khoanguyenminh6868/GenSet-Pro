@@ -1,0 +1,245 @@
+{
+ "id": "tecnogen",
+ "at": "2026-12-12T11:17:53.529Z",
+ "sites": [
+  "https://www.tecnogen.com/"
+ ],
+ "models": 217,
+ "have": {
+  "model": 217,
+  "power": 216,
+  "weight": 217,
+  "fuel": 22
+ },
+ "perSite": [
+  {
+   "site": "https://www.tecnogen.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 243,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 183,
+ "productPagesMatched": 42,
+ "ourModelsOnWeb": 217,
+ "tablePages": 172,
+ "pdf": [
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-FR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 137303
+  },
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-1.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 165165
+  },
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-ITA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 129417
+  },
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-spa.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 139517
+  }
+ ],
+ "probes": 104,
+ "samples": [
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-FR.pdf",
+   "kind": "khac",
+   "from": "https://www.tecnogen.com/2022/10/28/john-f-hunt-power-acquiert-le-premier-generateur-hydrogene-au-monde/?lang=fr",
+   "size": 137303,
+   "pages": 3,
+   "producer": "macOS Versione 12.6 (Build 21G115) Quartz PDFContext",
+   "creator": "Word",
+   "fonts": 16,
+   "chars": 6179,
+   "perPage": 2060,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "standards",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "macOS Versione  (Build G) Quartz PDFCont",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-1.pdf",
+   "kind": "khac",
+   "from": "https://www.tecnogen.com/2022/10/28/john-f-hunt-power-acquires-worlds-first-hydrogen-generator/",
+   "size": 165165,
+   "pages": 3,
+   "producer": "Microsoft® Word 2019",
+   "creator": "Microsoft® Word 2019",
+   "fonts": 11,
+   "chars": 5317,
+   "perPage": 1772,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "noise",
+    "genset_type",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® Word",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.tecnogen.com/wp-content/uploads/2022/10/Hydrogen-Flybrid-Generator-press-release-final-ITA.pdf",
+   "kind": "khac",
+   "from": "https://www.tecnogen.com/2022/10/28/john-f-hunt-power-acquista-il-primo-generatore-a-idrogeno/?lang=it",
+   "size": 129417,
+   "pages": 3,
+   "producer": "macOS Versione 12.6 (Build 21G115) Quartz PDFContext",
+   "creator": "Word",
+   "fonts": 8,
+   "chars": 5963,
+   "perPage": 1988,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "brand",
+    "ambient",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "macOS Versione  (Build G) Quartz PDFCont",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.tecnogen.com/1500-1800-rpm/series-tenax/tenax-perkins/",
+   "name": "Tecnogen - TENAX-PERKINS",
+   "rows": 157,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "genset_type",
+    "tank",
+    "battery",
+    "breaker",
+    "power",
+    "phases",
+    "noise",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.tecnogen.com/1500-1800-rpm/tenax-series/tenax-perkins/?lang=it",
+   "name": "Tecnogen - TENAX-PERKINS",
+   "rows": 157,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "genset_type",
+    "power",
+    "phases",
+    "standards",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.tecnogen.com/1500-1800-rpm/tenax-series/tenax-perkins/?lang=fr",
+   "name": "Tecnogen - TENAX-PERKINS",
+   "rows": 157,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "genset_type",
+    "power",
+    "phases",
+    "standards",
+    "noise"
+   ]
+  }
+ ],
+ "status": {
+  "200": 243,
+  "404": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 49,
+ "webNewCodes": 941,
+ "webNewExamples": [
+  "CU91FQ",
+  "CU100FQ",
+  "CU111FQ",
+  "CU151FQ",
+  "CU201FQ",
+  "CU221FQ",
+  "CU275FQ",
+  "CU330FQ",
+  "CU331FQ",
+  "CU450FQ",
+  "CU501FQ",
+  "CU600FQ"
+ ],
+ "maybeLinks": 104,
+ "productFieldPages": {
+  "made_in": 183,
+  "frequency": 176,
+  "voltage": 179,
+  "power_factor": 172,
+  "genset_type": 87,
+  "tank": 49,
+  "battery": 46,
+  "breaker": 45,
+  "power": 179,
+  "phases": 158,
+  "noise": 135,
+  "standards": 152,
+  "ambient": 45,
+  "brand": 52,
+  "current": 1,
+  "fuel_100": 7,
+  "dimensions": 7,
+  "weight": 7
+ },
+ "stopped": false,
+ "minutes": 8,
+ "done": true
+}

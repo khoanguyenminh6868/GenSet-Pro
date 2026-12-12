@@ -1,0 +1,280 @@
+{
+ "id": "deman-power",
+ "at": "2026-12-12T11:10:32.908Z",
+ "sites": [
+  "https://www.demanpower.com/"
+ ],
+ "models": 262,
+ "have": {
+  "model": 262,
+  "power": 262,
+  "frequency": 241,
+  "fuel": 24
+ },
+ "perSite": [
+  {
+   "site": "https://www.demanpower.com/",
+   "robots": -1,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 64,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "The operation was aborted due to timeout"
+  }
+ ],
+ "productPages": 27,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://img.waimaoniu.net/4699/30kW-200kW.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 175292
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/200kW-600kW.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 184973
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Deutz%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 111427
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Ricardo%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 109202
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/600kW-3000kW.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 162432
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Diesel%20Water%20Pumps.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 106402
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Yuchai%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 122678
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Baudouin%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 124925
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Cummins%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 166335
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Perkins%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 112840
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Volvo%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 113481
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://img.waimaoniu.net/4699/30kW-200kW.pdf",
+   "kind": "to-may",
+   "from": "https://www.demanpower.com/product-38-kva-250kva-generator.html",
+   "size": 175292,
+   "pages": 9,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 5,
+   "chars": 10143,
+   "perPage": 1127,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 89,
+   "kvaValues": 68,
+   "fields": [
+    "frequency",
+    "power",
+    "dimensions",
+    "weight",
+    "fuel",
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "cyl",
+     "dims",
+     "bore",
+     "weight",
+     "fuel"
+    ],
+    "producer": "WPS 文字",
+    "sig": "92c1932c"
+   }
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/200kW-600kW.pdf",
+   "kind": "to-may",
+   "from": "https://www.demanpower.com/product-250-kva-750-kva-generator.html",
+   "size": 184973,
+   "pages": 11,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 5,
+   "chars": 13439,
+   "perPage": 1222,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 101,
+   "kvaValues": 72,
+   "fields": [
+    "frequency",
+    "power",
+    "dimensions",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "cyl",
+     "dims"
+    ],
+    "producer": "WPS 文字",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://img.waimaoniu.net/4699/Deutz%20Generator%20Set.pdf",
+   "kind": "khac",
+   "from": "https://www.demanpower.com/product-deutz-generator.html",
+   "size": 111427,
+   "pages": 2,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 4,
+   "chars": 1964,
+   "perPage": 982,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 21,
+   "kvaValues": 0,
+   "fields": [
+    "fuel",
+    "dimensions",
+    "power",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "weight",
+     "dims",
+     "cyl"
+    ],
+    "producer": "WPS 文字",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.demanpower.com/product-38-kva-250kva-generator.html",
+   "name": "38 kVA-250 kVA Generator",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "fuel_100",
+    "fuel_75",
+    "noise",
+    "standards",
+    "weight",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "tank",
+    "fuel_50",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://www.demanpower.com/newsinfo-11-24-300kw-weichai-silent.html",
+   "name": "300kW Weichai Silent Generator Set Ready for Delivery",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power_factor",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.demanpower.com/newsinfo-16-sets-of-353kw-pump-units-for-export.html",
+   "name": "16 sets of 353kW Pump Units for export",
+   "rows": 0,
+   "matched": false,
+   "fields": []
+  }
+ ],
+ "status": {
+  "200": 64,
+  "404": 1,
+  "timeout": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 11,
+  "brand": 3,
+  "fuel_100": 3,
+  "fuel_75": 3,
+  "noise": 5,
+  "standards": 3,
+  "weight": 3,
+  "genset_type": 11,
+  "voltage": 4,
+  "frequency": 4,
+  "tank": 3,
+  "fuel_50": 3,
+  "overload": 3,
+  "power_factor": 3
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

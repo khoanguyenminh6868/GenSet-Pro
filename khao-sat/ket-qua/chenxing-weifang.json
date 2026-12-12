@@ -1,0 +1,111 @@
+{
+ "id": "chenxing-weifang",
+ "at": "2026-12-12T12:07:17.874Z",
+ "sites": [
+  "https://www.wfchenxingpower.com/"
+ ],
+ "models": 16,
+ "have": {
+  "model": 16,
+  "power": 16,
+  "frequency": 16,
+  "voltage": 16,
+  "power_factor": 16,
+  "current": 16,
+  "fuel_100": 16
+ },
+ "perSite": [
+  {
+   "site": "https://www.wfchenxingpower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 604,
+   "left": 126,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 316,
+ "productPagesMatched": 148,
+ "ourModelsOnWeb": 16,
+ "tablePages": 149,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.wfchenxingpower.com/index.php?ac=article&at=read&did=1719",
+   "name": "30KW发电机组",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "power_factor",
+    "voltage",
+    "current",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.wfchenxingpower.com/index.php?ac=article&at=read&did=1718",
+   "name": "30KW发电机组",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "power_factor",
+    "voltage",
+    "current",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.wfchenxingpower.com/index.php?ac=article&at=read&did=1717",
+   "name": "30KW发电机组",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "power_factor",
+    "voltage",
+    "current",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 604
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 316,
+  "power": 164,
+  "power_factor": 181,
+  "voltage": 181,
+  "current": 113,
+  "frequency": 181,
+  "fuel_100": 103,
+  "phases": 96,
+  "dimensions": 48,
+  "tank": 35,
+  "weight": 48,
+  "noise": 67,
+  "brand": 22,
+  "overload": 9,
+  "battery": 9,
+  "fuel": 16,
+  "made_in": 3
+ },
+ "stopped": false,
+ "minutes": 15,
+ "done": true
+}

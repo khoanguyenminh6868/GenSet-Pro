@@ -1,0 +1,393 @@
+{
+ "id": "visa-gensets",
+ "at": "2026-12-12T11:56:58.475Z",
+ "sites": [
+  "https://www.visa.it/"
+ ],
+ "models": 47,
+ "have": {
+  "model": 47,
+  "fuel": 11
+ },
+ "perSite": [
+  {
+   "site": "https://www.visa.it/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 14,
+   "left": 40,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 2,
+ "pdf": [
+  {
+   "url": "https://www.visa.it/sites/default/files/2024-06/125000000289-000-03.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-01/125000000003-000-11.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2024-06/125000000289-001-03.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-01/125000000003-001-11.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/fileserver/109_Documenti_Commerciali/quotefiles/OnisVisa_P21SGVM_VM5_EN.pdf?token=YWN1Q0dFTFJPaFJwMzlWRWxxYTVaVitnMDdONjV2dHlnR21jcUo4RlQ4ZFBXcnR0VlhFK0ZnanhIeERWRm1xVW5oN1JXSWhnZTdrUnBnSUhRUEdJbS9mY0lVMzAvYTNxbDVxczQyM3U0eVE9",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2023-11/111000001038-000-00-B.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/fileserver/109_Documenti_Commerciali/quotefiles/OnisVisa_DS35SGVM_VM5_EN_192023.pdf?token=YWN1Q0dFTFJPaFJwMzlWRWxxYTVaVitnMDdONjV2dHlnR21jcUo4RlQ4ZFBXcnR0VlhFK0ZnanhIeERWRm1xVVUvL0N0cytUcVVIdnFJN0E5cTU4OXZ2Sys0OTJRdWN0K0pLcHNueGxaWXQ0djUybnJWVzhwVkJNeU95dENFUzc=",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-03/111000005059-000-00.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/fileserver/109_Documenti_Commerciali/quotefiles/OnisVisa_DS45SGVM_VM5_EN_192023.pdf?token=YWN1Q0dFTFJPaFJwMzlWRWxxYTVaVitnMDdONjV2dHlnR21jcUo4RlQ4ZFBXcnR0VlhFK0ZnanhIeERWRm1xVW1xQ2lzcTlOYnZ0bFZFUVlwTk4zV3Z2Sys0OTJRdWN0K0pLcHNueGxaWXQ0djUybnJWVzhwVkJNeU95dENFUzc=",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-03/111000005060-000-00.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/fileserver/109_Documenti_Commerciali/quotefiles/OnisVisa_DS65SGVM_VM5_EN_192023.pdf?token=YWN1Q0dFTFJPaFJwMzlWRWxxYTVaVitnMDdONjV2dHlnR21jcUo4RlQ4ZFBXcnR0VlhFK0ZnanhIeERWRm1xVWFBb00yTUtjNmdaa1JjUEowa3dPR3Z2Sys0OTJRdWN0K0pLcHNueGxaWXQ0djUybnJWVzhwVkJNeU95dENFUzc=",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-03/DOOSAN%20D34%20No-SCR%20SPEC%20SHEET_GEN_rev05.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-01/ONISVISA_LT_Compact_4X320WLED_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-02/FOX---P-21-FOX-LVM.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-02/111000004342-000-00.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_DS%2035%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_DS%2045%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_DS%2065%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_F%20105%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-02/datasheet_PG_G_Drive_StageV_F36ETVP03.A94.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_F%20155%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-02/datasheet_PG_G_Drive_StageV_N67TEVP06.00.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_F%20205%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-02/datasheet_PG_G_Drive_StageV_N67TEVP05.00.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2022-11/GALAXY_V%20255%20GX_GX_400V_50Hz_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2024-07/volvo_v255_engine.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000103.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000120.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000121.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000104.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000109_1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000110_0.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000105.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000111.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000106.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000112.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000107.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000108.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000113.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://www.visa.it/sites/default/files/2025-04/Datasheet%20Nr.3000114.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.visa.it/en/second-hand-gensets",
+   "name": "Second hand | visa.it",
+   "rows": 26,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.visa.it/en/second-hand-gensets/power_range/0",
+   "name": "Second hand | visa.it",
+   "rows": 14,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.visa.it/",
+   "name": "ONIS VISA Gruppi Elettrogeni – Produttore di Generatori dal 1960",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "battery",
+    "ambient",
+    "power",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 15,
+  "403": 2,
+  "404": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.visa.it/onis-visa-gensets-search/frequency/50/voltage/400/phases/Three-Phase-w-Neutral",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.visa.it/en/onis-visa-gensets-search/frequency/50/voltage/400/phases/Three-Phase-w-Neutral",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.visa.it/en/second-hand-generating-set-model-bd20b-baudouin-4m06g255-bh03211561-sol2-g1-x22d136006-400-V-50-HZ",
+   "why": "CAPTCHA"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 23,
+ "webNewExamples": [
+  "L12OPEN",
+  "BD20B",
+  "GSP33TWIS3",
+  "GSK40TWIS3",
+  "GSK66TWIK",
+  "GSK66TWI",
+  "GSP66TWIS3",
+  "JD80S",
+  "GSA130TWI",
+  "VM150U",
+  "F201GX",
+  "P245SS"
+ ],
+ "maybeLinks": 17,
+ "productFieldPages": {
+  "power": 3,
+  "genset_type": 2,
+  "battery": 1,
+  "ambient": 1,
+  "made_in": 1
+ },
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

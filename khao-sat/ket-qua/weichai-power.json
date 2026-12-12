@@ -1,0 +1,120 @@
+{
+ "id": "weichai-power",
+ "at": "2026-12-12T11:28:37.788Z",
+ "sites": [
+  "https://en.weichaipower.com/"
+ ],
+ "models": 93,
+ "have": {
+  "model": 93,
+  "fuel": 10,
+  "power": 78
+ },
+ "perSite": [
+  {
+   "site": "https://en.weichaipower.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 676,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 239,
+ "productPagesMatched": 27,
+ "ourModelsOnWeb": 92,
+ "tablePages": 181,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/overseas/2026091513590052911/index.html",
+   "name": "3000 kVA-4125 kVA Standard Land-based Generator Set Series",
+   "rows": 14,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "genset_type",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/overseas/2026091513585947524/index.html",
+   "name": "4125 kVA-5000 kVA Standard Land-based Generator Set Series",
+   "rows": 12,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/overseas/2026091513590077890/index.html",
+   "name": "2000 kVA-2750 kVA Standard Land-based Generator Set Series",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "power",
+    "battery",
+    "genset_type",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 692,
+  "500": 28
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 368,
+ "webNewExamples": [
+  "WP10300E22",
+  "WP10340E22",
+  "WP10380E22",
+  "WP36NG96E301",
+  "WP36NG102E301",
+  "WP36NG112E301",
+  "WP36NG122E301",
+  "WP36NG136E301",
+  "WP36NG160E306",
+  "WP105H430E50",
+  "WP105H460E50",
+  "WP105H480E50"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 189,
+  "battery": 239,
+  "genset_type": 41,
+  "fuel_100": 78,
+  "dimensions": 205,
+  "weight": 224,
+  "ambient": 56,
+  "breaker": 9,
+  "brand": 20,
+  "tank": 1,
+  "noise": 68,
+  "frequency": 9,
+  "voltage": 36,
+  "current": 15,
+  "fuel_50": 1,
+  "load_step": 4,
+  "made_in": 1,
+  "fuel": 1
+ },
+ "stopped": false,
+ "minutes": 19,
+ "done": true
+}

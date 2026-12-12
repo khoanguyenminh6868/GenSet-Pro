@@ -1,0 +1,153 @@
+{
+ "id": "excel-power-ningde",
+ "at": "2026-12-12T10:58:54.043Z",
+ "sites": [
+  "https://www.fjexcel.com/"
+ ],
+ "models": 457,
+ "have": {
+  "model": 457,
+  "power": 456,
+  "frequency": 420,
+  "fuel_100": 457,
+  "dimensions": 455,
+  "tank": 13
+ },
+ "perSite": [
+  {
+   "site": "https://www.fjexcel.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 10,
+   "left": 55,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 5,
+ "productPagesMatched": 3,
+ "ourModelsOnWeb": 101,
+ "tablePages": 5,
+ "pdf": [
+  {
+   "url": "https://v4.cecdn.yun300.cn/100001_2011305225/CATALOG%20275%20KVA%20BAUDOUIN%20WEICHAI.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://v4.cecdn.yun300.cn/100001_2011305225/Vman%20500KVA.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.fjexcel.com/product/134.html",
+   "name": "Cummins-NINGDE EXCEL POWER CO.,LTD. - Professional in generator sets and power systems",
+   "rows": 70,
+   "matched": true,
+   "fields": [
+    "brand",
+    "frequency",
+    "voltage",
+    "phases",
+    "fuel_100",
+    "dimensions",
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.fjexcel.com/product/144.html",
+   "name": "Weichai-NINGDE EXCEL POWER CO.,LTD. - Professional in generator sets and power systems",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "brand",
+    "power",
+    "frequency",
+    "voltage",
+    "phases",
+    "fuel_100",
+    "dimensions",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.fjexcel.com/product/165.html",
+   "name": "Vman-NINGDE EXCEL POWER CO.,LTD. - Professional in generator sets and power systems",
+   "rows": 13,
+   "matched": true,
+   "fields": [
+    "brand",
+    "frequency",
+    "power",
+    "fuel_100",
+    "tank",
+    "dimensions",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 10,
+  "403": 3,
+  "430": 1
+ },
+ "refusals": [
+  {
+   "url": "https://www.fjexcel.com/product/53",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.fjexcel.com/product/54",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.fjexcel.com/product/78",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 15,
+ "webNewExamples": [
+  "STC3",
+  "STC5",
+  "STC75",
+  "STC10",
+  "STC12",
+  "STC15",
+  "STC20",
+  "STC30",
+  "STC40",
+  "STC50",
+  "ST75",
+  "ST10"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "brand": 5,
+  "frequency": 4,
+  "voltage": 3,
+  "phases": 4,
+  "fuel_100": 5,
+  "dimensions": 5,
+  "power": 5,
+  "genset_type": 3,
+  "tank": 1,
+  "weight": 1,
+  "power_factor": 1,
+  "ambient": 1
+ },
+ "stopped": true,
+ "minutes": 0,
+ "done": true
+}

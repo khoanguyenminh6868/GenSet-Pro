@@ -1,0 +1,55 @@
+{
+ "id": "aurora-generators",
+ "at": "2026-12-12T12:23:00.555Z",
+ "sites": [
+  "https://auroragenerators.com/"
+ ],
+ "models": 12,
+ "have": {
+  "model": 12,
+  "power": 12
+ },
+ "perSite": [
+  {
+   "site": "https://auroragenerators.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "HTTP 403"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "403": 2
+ },
+ "refusals": [
+  {
+   "url": "https://auroragenerators.com/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://auroragenerators.com",
+   "why": "HTTP 403"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

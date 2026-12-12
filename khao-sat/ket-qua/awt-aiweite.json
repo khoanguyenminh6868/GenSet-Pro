@@ -1,0 +1,153 @@
+{
+ "id": "awt-aiweite",
+ "at": "2026-12-12T11:09:43.162Z",
+ "sites": [
+  "https://www.awtgenset.com/"
+ ],
+ "models": 315,
+ "have": {
+  "model": 315,
+  "power": 315,
+  "frequency": 315,
+  "dimensions": 315,
+  "weight": 315,
+  "fuel": 37
+ },
+ "perSite": [
+  {
+   "site": "https://www.awtgenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 33,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 14,
+ "productPagesMatched": 5,
+ "ourModelsOnWeb": 315,
+ "tablePages": 9,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.awtgenset.com/product/diesel-generator-by-engine/yuchai-powered-diesel-generator-sets.html",
+   "name": "Yuchai Powered Diesel Generator Sets",
+   "rows": 193,
+   "matched": true,
+   "fields": [
+    "standards",
+    "power",
+    "frequency",
+    "voltage",
+    "fuel_100",
+    "ambient",
+    "noise",
+    "genset_type",
+    "dimensions",
+    "weight",
+    "tank",
+    "brand",
+    "phases",
+    "freq_regulation"
+   ]
+  },
+  {
+   "url": "https://www.awtgenset.com/product/diesel-generator-by-engine/baudouin-powered-diesel-generator-sets.html",
+   "name": "Baudouin Powered Diesel Generator Sets",
+   "rows": 141,
+   "matched": true,
+   "fields": [
+    "standards",
+    "power",
+    "noise",
+    "fuel_100",
+    "ambient",
+    "dimensions",
+    "weight",
+    "genset_type",
+    "frequency",
+    "voltage",
+    "freq_regulation",
+    "tank",
+    "breaker",
+    "brand",
+    "phases",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.awtgenset.com/product/diesel-generator-by-engine/perkins-powered-diesel-generator-sets.html",
+   "name": "Perkins Powered Diesel Generator Sets",
+   "rows": 130,
+   "matched": true,
+   "fields": [
+    "standards",
+    "noise",
+    "frequency",
+    "voltage",
+    "genset_type",
+    "fuel_100",
+    "power",
+    "dimensions",
+    "weight",
+    "load_step",
+    "ambient",
+    "tank",
+    "phases",
+    "freq_regulation"
+   ]
+  }
+ ],
+ "status": {
+  "200": 33
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 242,
+ "webNewExamples": [
+  "AWTS14",
+  "AWTS20",
+  "AWTS24",
+  "AWTS30",
+  "AWTS35",
+  "AWTS50",
+  "AWTS55",
+  "AWTS64",
+  "AWTS70",
+  "AWTS85",
+  "AWTS95",
+  "AWTS100"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "standards": 14,
+  "power": 14,
+  "frequency": 14,
+  "voltage": 14,
+  "fuel_100": 8,
+  "ambient": 14,
+  "noise": 14,
+  "genset_type": 14,
+  "dimensions": 10,
+  "weight": 9,
+  "tank": 11,
+  "brand": 8,
+  "phases": 14,
+  "freq_regulation": 11,
+  "breaker": 4,
+  "battery": 3,
+  "load_step": 4,
+  "made_in": 3,
+  "overload": 5,
+  "power_factor": 5,
+  "fuel": 2
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

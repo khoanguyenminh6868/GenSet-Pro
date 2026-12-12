@@ -1,0 +1,97 @@
+{
+ "id": "suneco-linyi",
+ "at": "2026-12-12T11:28:01.720Z",
+ "sites": [
+  "https://www.generators365.com/"
+ ],
+ "models": 140,
+ "have": {
+  "model": 140,
+  "power": 140
+ },
+ "perSite": [
+  {
+   "site": "https://www.generators365.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 22,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 12,
+ "productPagesMatched": 4,
+ "ourModelsOnWeb": 140,
+ "tablePages": 4,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.generators365.com/cummins-diesel-generator-set/",
+   "name": "Product Selection Support",
+   "rows": 115,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "phases",
+    "frequency"
+   ]
+  },
+  {
+   "url": "https://www.generators365.com/automatic-start-diesel-generator-set/",
+   "name": "Product Selection Support",
+   "rows": 41,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "frequency",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.generators365.com/basic-diesel-generator-set/",
+   "name": "Product Selection Support",
+   "rows": 31,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "tank",
+    "frequency"
+   ]
+  }
+ ],
+ "status": {
+  "200": 22
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 12,
+  "power": 12,
+  "phases": 3,
+  "frequency": 8,
+  "made_in": 5,
+  "voltage": 6,
+  "tank": 1,
+  "current": 4,
+  "standards": 5,
+  "brand": 5,
+  "noise": 6,
+  "fuel_100": 2,
+  "overload": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

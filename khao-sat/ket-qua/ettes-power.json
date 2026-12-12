@@ -1,0 +1,137 @@
+{
+ "id": "ettes-power",
+ "at": "2026-12-12T10:59:16.202Z",
+ "sites": [
+  "https://www.ettesgenerator.com/"
+ ],
+ "models": 403,
+ "have": {
+  "model": 403,
+  "power": 403,
+  "fuel": 114
+ },
+ "perSite": [
+  {
+   "site": "https://www.ettesgenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 294,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 117,
+ "productPagesMatched": 76,
+ "ourModelsOnWeb": 399,
+ "tablePages": 97,
+ "pdf": [],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.ettesgenerator.com/EC-Gensets-Models-List-pd40234956.html",
+   "name": "EC Gensets Models List",
+   "rows": 115,
+   "matched": true,
+   "fields": [
+    "standards",
+    "genset_type",
+    "voltage",
+    "power",
+    "brand",
+    "frequency",
+    "breaker",
+    "weight",
+    "phases",
+    "power_factor",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.ettesgenerator.com/EC-Gensets-Models-List-pd40234956.html",
+   "name": "EC Gensets Models List",
+   "rows": 115,
+   "matched": true,
+   "fields": [
+    "standards",
+    "genset_type",
+    "voltage",
+    "power",
+    "brand",
+    "frequency",
+    "breaker",
+    "weight",
+    "phases",
+    "power_factor",
+    "battery"
+   ]
+  },
+  {
+   "url": "https://www.ettesgenerator.com/cummins-k50-series.html",
+   "name": "Cummins K50 Series",
+   "rows": 104,
+   "matched": true,
+   "fields": [
+    "standards",
+    "genset_type",
+    "voltage",
+    "power",
+    "brand",
+    "frequency",
+    "breaker",
+    "weight",
+    "phases",
+    "power_factor",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 294,
+  "404": 130
+ },
+ "refusals": [],
+ "robotsSkipped": 169,
+ "webNewCodes": 139,
+ "webNewExamples": [
+  "EP100",
+  "EP125",
+  "EP269",
+  "EP440",
+  "EP688A",
+  "EP750",
+  "EP1600",
+  "EC250N5",
+  "EC350N5",
+  "EC400N5",
+  "EC600N5",
+  "EC700N5"
+ ],
+ "maybeLinks": 272,
+ "productFieldPages": {
+  "standards": 117,
+  "genset_type": 117,
+  "voltage": 117,
+  "power": 117,
+  "brand": 105,
+  "frequency": 111,
+  "breaker": 87,
+  "weight": 78,
+  "phases": 96,
+  "power_factor": 80,
+  "battery": 117,
+  "ambient": 21,
+  "made_in": 24,
+  "fuel_100": 77,
+  "noise": 11,
+  "load_step": 4,
+  "dimensions": 44,
+  "fuel": 14
+ },
+ "stopped": false,
+ "minutes": 10,
+ "done": true
+}
