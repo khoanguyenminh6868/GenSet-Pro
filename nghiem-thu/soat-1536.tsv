@@ -1,0 +1,15 @@
+# A. Lượt originOfHsmt đổi (main a4559cb9 ↔ cây gộp main + #1536 4c6fae2c); 2.218 lượt, 776 lượt nhiều cỡ; cột: origin|gensetOrigin|scope|basis|gensetOriginOf|partsOnlyOf
+luot	co	truoc	sau	dong_nhom_sau
+IB2400494037|lo|1	50 kVA	g20||genset|origin|g20|false	g7eu||genset|origin|g7eu|false	Máy 50 kVA 3 pha: Xuất xứ: Hàng hóa xuất xứ nhóm nước EU, G7 hoặc Việt Nam
+IB2500271331|hsmt|0	12 kVA	g7eu||genset|brand|g7eu|false	g7eu||parts|origin|g7eu|true	Thương hiệu thuộc các hãng EU hoặc G7
+IB2500280002|lo|1	15 kVA	g20eu||genset|origin|g20eu|false	g7eu||genset|origin|g7eu|false	Máy 15 kVA: Động cơ - hãng, xuất xứ, năm sản xuất: Hãng sản xuất do nhà thầu cung cấp thông tin; xuất xứ thương hiệu thuộc nhóm nước EU; G7; năm sản xuất 2024 trở lại đây
+IB2500280002|hsmt|1	15 kVA	g20eu||genset|origin|g20eu|false	g7eu||genset|origin|g7eu|false	4 Xuất xứ Hàng hóa có xuất xứ thuộc nhóm nước EU; G7
+
+# B. Lượt top 30 đổi (do-gop cùng bidhist 19:23:10Z, 1.112 lượt, 0 lỗi mỗi bên): 1.110 y hệt; hạng 1 không đổi; điểm 0 khác
+luot	hang1	ra	vao
+IB2400494037#1	energy-gruppi|1103A33TG2|PRO18LG/4	ade-power|4BTAA33G14|UCI224D; ade-power|4BTAA33G14|UCI224F; ade-power|1103A33TG2|; ade-power|4M06G10D0/S|; aj-power|SP344CB|MA2114D; conductorjasa|4BTA39G2|; conductorjasa|4M06G55/5|; powerpack|4TNV106GGEA|; powerpack|4M10G10D0/S|; powerpack|4TNV106TGGEA|; powerpack|R38MSNS0166A02|; green-power-generators|DM02VP|	welland-power|4M06G10D0/S|S1L2Y1; aj-power|1103A33TG2|MA2114D; green-power-generators|R38MSNS0166A02|; tecnogen|NEF45AM2|; cgm-italia|4BTAA33G13|; green-power-generators|4M10G2D0/S|; tecnogen|1104C44TG3|; lister-petter|SA435G1|; lister-petter|LP430EVG2S566|; lister-petter|LP432EG2|; lister-petter|LP322EVG2S866|; cgm-italia|F34TEVP0100|
+IB2500280002#1	geko-gemmingen|S4L2|	ade-power|X25G2|S0L1P1; ade-power|403D15G|; ade-power|4M06G2D0/S|; ade-power|X25G2|S0L2M1; conductorjasa|403A15G2|; teksan|403D15G|; conductorjasa|6M21G500/5|; conductorjasa|4B39G11|; powerpack|4TNV88GGEA|	tecnogen|403A15G2|; green-power-generators|KSD1403TC|; green-power-generators|3TNV88F|; aj-power|404J22G|; green-power-generators|404J22G|; kubota-japan|V1305|; green-power-generators|X25G2|; lister-petter|SA423G1|; cgm-italia|KSD1403TCA|
+
+# C. Ca thử phá (chữ giả) — xem soat-1536.md mục 5
+
+# D. Đột biến (11): ĐỎ fallback whole / tags own→any / ngưỡng 5%→50% / SIZE_HEAD ≤20; SỐNG sizes>1→>0, bỏ named, named-only, hit>=1, prep không sizing (originOfHsmt, partsOnlyOf, gensetOriginOf)
