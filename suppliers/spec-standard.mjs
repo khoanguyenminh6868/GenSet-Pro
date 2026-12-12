@@ -923,7 +923,7 @@ export function standardOf(suppliers, opts = {}) {
     const name = u.kind === "genset" ? u.model : u.genset;
     if (!name) return;
     const id = stable([u.supplierId, u.n, u.table, u.row, name]);
-    const k = `${u.supplierId}|${CAT.keyOf(name)}`;
+    const k = `${u.supplierId}|${CAT.gensetKeyOf(name)}`;
     const role = u.kind !== "genset" && u.model ? (u.kind === "engine" ? "engine_model" : "alternator_model") : null;
     const addRole = (bag) => role && bag.add(role, { value: u.model, unit: null, cond: null, missing: [], raw: u.model }, srcOf(u));
     // The same row read again as the other part: the row is counted once, that part's model is still added.
@@ -932,7 +932,7 @@ export function standardOf(suppliers, opts = {}) {
       return;
     }
     seen.set(id, new Set([role]));
-    if (!sets.has(k)) sets.set(k, { supplierId: u.supplierId, key: CAT.keyOf(name), model: name, bag: new Bag() });
+    if (!sets.has(k)) sets.set(k, { supplierId: u.supplierId, key: CAT.gensetKeyOf(name), model: name, bag: new Bag() });
     const { bag } = sets.get(k);
     addSpecs(bag, "genset", u, rowsOf(u), audit, { key: k });
     for (const [rating, p] of Object.entries(u.power || {})) {
