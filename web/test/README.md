@@ -12,6 +12,7 @@
   - `files.spec.mjs` — YCKT tiếng Anh, Đối chiếu TLKT, Tạo HSDT, Đối chiếu HSDT: đọc tệp PDF / DOCX / XLSX, gửi yêu cầu, hiện
     kết quả, tệp PDF / Word tải về có nội dung.
   - `mobile.spec.mjs` — điện thoại 390×844 có cảm ứng: thẻ gói, ghi chú, Back 4 bước, bảng rộng cuộn ngang, không tràn ngang.
+  - `lam-ro.spec.mjs` — Tổng quan, mục Làm rõ HSMT (`lamro/<TBMT>`): nội dung, tệp mở đúng địa chỉ, không có thì không hiện.
   - `back-link.spec.mjs` — Back khi trang mở thẳng bằng link (`#goi/…`, `#cdt/…`, `#nha-thau`, `#nha-cung-cap`, `#dong-co`),
     máy tính và điện thoại: Back về màn của link, rồi danh sách, rồi vẫn ở trang.
   - `back-forward.spec.mjs` — Forward của trình duyệt sau Back từ link thẳng (5 link × máy tính / điện thoại), cả khi Back hết về trang chủ; Forward khi không còn mục kế; bước mới xoá nhánh Forward.

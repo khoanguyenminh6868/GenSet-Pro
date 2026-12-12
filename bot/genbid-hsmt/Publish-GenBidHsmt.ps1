@@ -187,7 +187,8 @@ if ($items) {
         if ($LASTEXITCODE -ne 0) { throw "Không tải được tệp lên release $tag." }
         $want = @($items.assetName)
         $old = gh release view $tag --repo $Repo --json assets | ConvertFrom-Json
-        $stale = @($old.assets | Where-Object { $want -notcontains $_.name } | ForEach-Object { $_.name })
+        # lamro-*: tệp Làm rõ HSMT (genbid-sync.js lamroUpload) nằm chung release, không phải bản cũ của HSMT.
+        $stale = @($old.assets | Where-Object { $want -notcontains $_.name -and $_.name -notlike 'lamro-*' } | ForEach-Object { $_.name })
     } else {
         gh release create $tag --repo $Repo --target hsmt-inbox --title "HSMT $Key" --notes 'Tệp HSMT tải từ muasamcong (VNeGP Agent).' @up
         if ($LASTEXITCODE -ne 0) { throw "Không tạo được release $tag." }

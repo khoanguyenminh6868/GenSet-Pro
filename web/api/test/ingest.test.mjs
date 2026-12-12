@@ -65,7 +65,7 @@ test("Dòng sai: bộ sưu tập ngoài danh sách (botstatus, tracked, quote, m
 });
 
 test("Bộ sưu tập bot được ghi: toàn bộ danh sách trong chú thích (analysis, bidhist, bcdg, specmatch, gaps…)", async () => {
-  for (const coll of ["analysis", "translation", "compare", "notice", "analysisreq", "hsmtreq", "hsmt", "hsmttext", "bidders", "portalids", "translationreq", "comparereq", "hsdtreq", "hsdt", "tlktreq", "tlkt", "supplier", "supplierreq", "suppliermatch", "configreq", "configmatch", "findreq", "findmatch", "bidhist", "bidpricereq", "bidprice", "specreq", "specmatch", "gaps", "bcdg"]) {
+  for (const coll of ["analysis", "translation", "compare", "notice", "analysisreq", "hsmtreq", "hsmt", "hsmttext", "bidders", "portalids", "translationreq", "comparereq", "hsdtreq", "hsdt", "tlktreq", "tlkt", "supplier", "supplierreq", "suppliermatch", "configreq", "configmatch", "findreq", "findmatch", "bidhist", "bidpricereq", "bidprice", "specreq", "specmatch", "gaps", "bcdg", "lamro"]) {
     const r = await post([row(coll, "K1", coll === "analysis" ? { status: "done" } : {})]);
     assert.equal(r.statusCode, 200, coll);
   }
