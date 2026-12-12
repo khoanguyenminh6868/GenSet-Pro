@@ -18,7 +18,7 @@ Bot chạy từ `C:\Projects\GenSet Pro\genbid-hsmt\` (KHÔNG từ repo); bản 
 - Restart sau khi sửa `GenBid-Bot.ps1` (vòng điều phối nạp MỘT lần; kiểm không có lượt đang chạy); không restart thì yêu cầu bị bỏ qua im lặng. `genbid-sync.js`, `config-bot.mjs`, `bidprice-bot.mjs` chạy tiến trình mới mỗi lượt, nhưng `config-bot.mjs run` đang chạy giữ code cũ tới khi thoát. Yêu cầu "chưa xong" → so CreationDate tiến trình với LastWriteTime script.
 - Tác vụ chạy `conhost.exe --headless powershell.exe … GenBid-Bot.ps1`; End tác vụ chỉ tắt conhost, bot thấy conhost mất thì tự thoát (≤ 15 s); lượt con chạy chung console ẩn và sống tiếp khi bot thoát.
 - **Thử script bot ở `C:\Projects\GenSet Pro\genbid-test\`**, không đặt tệp lạ trong `genbid-hsmt\` (Stop hook chạy cả trong `claude -p` của bot → lượt bot lỗi). Thử cục bộ: chép script, đổi mutex `Global\GenBidBot`, chạy với `-Root/-RepoDir/-Endpoint` trỏ web giả.
-- Thay đổi bot đi qua PR còn chờ soát: KHÔNG chép sang `genbid-hsmt\` và không chạy Backup trước khi merge (Stop hook chặn mọi phiên); merge xong mới `update-bot`.
+- Thay đổi bot đi qua PR còn chờ soát: KHÔNG chép sang `genbid-hsmt\` và không chạy Backup trước khi merge (Stop hook chặn mọi phiên); merge xong mới `update-bot`. Stop hook báo "khác GitHub" ngay sau khi merge PR đổi bot = máy đang CŨ hơn main: chạy `bot\Update-GenBidBot.ps1`, KHÔNG Backup (Backup chép bản cũ đè main; 12/12/2026).
 - **Khoa (09/12/2026):** không làm mục soát R188 (cách ly agent đọc HSMT); đừng đề xuất lại.
 - Máy mới / "setup bot trên máy khác" → skill `genbid-setup` (`bot/SETUP-CLAUDE.md`).
 
