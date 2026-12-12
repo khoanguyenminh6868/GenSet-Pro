@@ -1,8 +1,8 @@
 // PDF đợt 1 (Khoa 12/12/2026, điều phối): tải tờ PDF của một NCC, tách chữ, KHÔNG lưu PDF.
 //   node pdf-dot-1/tai.mjs <id> [--delay ms] [--min phút]
 // Đầu vào: pdf-dot-1/links/<id>.tsv (url \t loại). Đầu ra: pdf-dot-1/text/<id>/<tên tệp>.txt = chữ như
-// suppliers/sheet-datasheets.mjs sheetText đọc (xpdf pdftotext -table → pdfText), .layout.txt = poppler pdftotext -layout
-// (bản dàn trang để soát), _index.tsv (url, HTTP, byte, sha256, số trang, ký tự). Tờ đã có .txt thì bỏ qua (chạy tiếp).
+// suppliers/sheet-datasheets.mjs sheetText đọc (xpdf pdftotext -table → pdfText), .layout.txt = pdftotext -layout (cùng bản xpdf;
+// bản dàn trang để soát), _index.tsv (url, HTTP, byte, sha256, số trang, ký tự). Tờ đã có .txt thì bỏ qua (chạy tiếp).
 // Lịch sự: robots.txt, một yêu cầu mỗi `delay` ms. 401 / 403 / 429 / trang không phải PDF 3 lần liền → dừng NCC (không lách).
 import fs from "node:fs";
 import os from "node:os";
@@ -80,7 +80,7 @@ for (const u of links) {
     try { pages = (execFileSync("pdfinfo", [tmp]).toString().match(/^Pages:\s+(\d+)/m) || [])[1] || ""; } catch {}
     const table = execFileSync(XPDF, ["-table", "-enc", "UTF-8", tmp, "-"], { maxBuffer: 64 << 20, timeout: 120000 }).toString("utf8");
     const text = pdfText(table);
-    const layout = execFileSync("pdftotext", ["-layout", "-enc", "UTF-8", tmp, "-"], { maxBuffer: 64 << 20, timeout: 120000 }).toString("utf8");
+    const layout = execFileSync(XPDF, ["-layout", "-enc", "UTF-8", tmp, "-"], { maxBuffer: 64 << 20, timeout: 120000 }).toString("utf8");
     fs.writeFileSync(path.join(out, file + ".txt"), text);
     fs.writeFileSync(path.join(out, file + ".layout.txt"), layout);
     log([u, "200", buf.length, crypto.createHash("sha256").update(buf).digest("hex"), pages, text.length, file]);

@@ -1,7 +1,7 @@
 name: PDF dot 1 tai
 
 # PDF đợt 1 (Khoa 12/12/2026): tải tờ PDF của pauway-tianjin / voltgent / kaihua-genset, tách chữ (xpdf -table như
-# suppliers/sheet-datasheets.mjs, + poppler -layout để soát). Chỉ chạy trên nhánh pdf-dot-1/**. KHÔNG lưu PDF, chỉ chữ.
+# suppliers/sheet-datasheets.mjs, + -layout để soát). Chỉ chạy trên nhánh pdf-dot-1/**. KHÔNG lưu PDF, chỉ chữ.
 # Tối đa 3 máy (≤ 4 theo điều phối), mỗi host một yêu cầu / 2 s; 401 / 403 / 429 thì dừng NCC đó.
 on:
   push:
@@ -18,7 +18,10 @@ concurrency:
 
 jobs:
   tai:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 345
     strategy:
       fail-fast: false
@@ -30,17 +33,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: poppler + xpdf (pdftotext -table)
+      - name: xpdf của Git for Windows (pdftotext -table, như máy bot)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null
-          set -e
-          url=$(curl -fsSL https://www.xpdfreader.com/download.html | grep -o 'https://dl.xpdfreader.com/xpdf-tools-linux-[0-9.]*\.tar\.gz' | head -1)
-          echo "xpdf: $url"
-          curl -fsSL "$url" -o /tmp/x.tgz
-          tar -xzf /tmp/x.tgz -C /tmp && sudo cp /tmp/xpdf-tools-linux-*/bin64/pdftotext /usr/local/bin/pdftotext-xpdf
-          pdftotext-xpdf -v 2>&1 | head -2 | grep -i -q "xpdf\|glyph" || { echo "không có xpdf"; exit 1; }
+          export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
+          pdftotext -v 2>&1 | head -2
+          pdftotext -v 2>&1 | grep -i -q "xpdf\|glyph" || { echo "không có xpdf"; exit 1; }
       - name: Tải + tách chữ
-        run: timeout 330m node pdf-dot-1/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 || true
+        run: |
+          export PATH="/c/Program Files/Git/mingw64/bin:$PATH"
+          node pdf-dot-1/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 --xpdf pdftotext --layout-opt -layout || true
       - name: Ghi chữ về nhánh
         if: always()
         run: |
