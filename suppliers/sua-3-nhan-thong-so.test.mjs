@@ -52,10 +52,15 @@ test("câu 1: 'Cooling Air Flow' trơn → coolAir (động cơ) chỉ khi cùng
 
 test("câu 1 (âm): bảng KHÔNG có dòng 'Alternator fan air flow' giữ airflow như cũ; nhãn 'Cooling Air Flow 60 Hz' (teksan) giữ airflow", () => {
   // himoinsa-china n132: nguồn chỉ có "Cooling Air Flow: 0,175 m3/s" dưới "NECESSARY AMOUNT OF AIR", không có dòng gió đầu phát.
+  // Từ kachai-gio-ket (Khoa 12/12/2026) n132 / n142 / n143 là ngoại lệ TƯỜNG MINH → coolAir; ca âm: cùng bảng ở số n khác giữ airflow.
   assert.doesNotMatch(src("himoinsa-china", 132), /Alternator fan air flow/i);
   const sp = specsOf(sup("himoinsa-china"), 132);
-  assert.ok(sp.some((x) => x.key === "airflow" && x.label === "Cooling Air Flow" && x.value === "0,175 m3/s"));
-  assert.ok(!sp.some((x) => x.key === "coolAir"));
+  assert.ok(sp.some((x) => x.key === "coolAir" && x.label === "Cooling Air Flow" && x.value === "0,175 m3/s"));
+  assert.ok(!sp.some((x) => x.key === "airflow"));
+  const hc = sup("himoinsa-china"), t132 = hc.specTables.find((t) => t.n === 132);
+  const sp0 = specsOf({ ...hc, specTables: [{ ...t132, n: 998 }] }, 998);
+  assert.ok(sp0.some((x) => x.key === "airflow" && x.label === "Cooling Air Flow" && x.value === "0,175 m3/s"));
+  assert.ok(!sp0.some((x) => x.key === "coolAir"));
   // Bỏ dòng "Alternator fan air flow" khỏi bảng himoinsa n101 → về y cũ (airflow).
   const s = only(sup("himoinsa"), 101);
   s.specTables = s.specTables.map((t) => ({ ...t, rows: t.rows.filter((l) => !/^Alternator fan air flow/i.test(l)) }));
