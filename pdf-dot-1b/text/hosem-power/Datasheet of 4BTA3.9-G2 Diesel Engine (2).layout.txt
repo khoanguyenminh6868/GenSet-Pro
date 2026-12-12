@@ -1,0 +1,194 @@
+Dongfeng Cummins
+        Techical
+
+       Operations
+
+        ENGINE MODEL： 4BTA3.9-G2
+CURVE & DATASHEET： FR92541
+
+                                 FR92578
+                                 FR93145
+
+                                                                 REV 00 15APR2009
+              Generator Engine Performance Data        Basic Engine Model:               FR92541 @ 1500 RPM
+                                                                                         FR92578 @ 1500 RPM
+              DONGFENG CUMMINS ENGINE Co.,LTD           4BTA3.9-G2                       FR93145 @ 1500 RPM
+
+                      Xiangfan, Hubei Province, China  FR92541                Configuration  CPL Code     Revision
+                           http://www.dcec.com.cn      FR92578                D383030DX02    CPL: 3116    2009-4-15
+                                                       FR93145
+
+Compression Ratio:         17.3:1                      Aspiration:            Turbocharged & Aftercooled
+Bore:                      102 mm
+Storke:                    120 mm                      Displacement:          3.9 L
+Governor Regulation:       ≤3%
+                                                       No. of Cylinders: 4
+
+                                                       Fuel System:           FR92541: BYC A/GAC
+
+                                                                              FR92578: BYC A/FORTRUST
+
+                                                                              FR93145: BYC A/SEGMA
+
+All data is based on the engine operating with fuel system, water pump, and 10 in H2O (2.488 kPa) inlet air restriction with 5.98 in
+(152mm) inner diameter, and with 2.01 in Hg (7 kPa) exhaust restriction with 4.02 in (102 mm) inner diameter; not included are
+alternator, fan, optional equipment and driven components. Coolant flows and heat rejection data based on coolants as 50%
+ethylene glycol/50% water. All data is subject to change without notice.
+
+Engine Speed          Standby Power  Prime Power                    Continuous Power
+      RPM
+      1500            kW   HP        kW                HP             kW      HP
+
+                      55   74        50                67            TBD      TBD
+
+Engine Performance Data @ 1500 RPM                            Litre/hour
+
+OUTPUT POWER               FUEL CONSUMPTION            15.0
+
+% kW                  HP   g/kW.h    L/h                                      1500RPM
+
+                                                       12.0           (FR92541&FR92578&FR93145 )
+
+STANDBY POWER
+
+100 55                74   212       14.1              9.0
+
+PRIME POWER
+
+100 50                67   213       12.9              6.0
+
+75  38                50   219       10.1
+
+50  25                34   230       7.0               3.0
+
+25  13                17   277       4.3
+
+CONTINUOUS POWER                                       0.0
+                                                             0
+TBD TBD               TBD  TBD       TBD                                  10         20  30       40      50  60
+
+                                                                              Engine Power Output - kW
+
+Engine Performance Data @ 1800 RPM
+
+        Not Available at 1800 RPM                                             Not Available at 1800 RPM
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+conditions of 100kPa (29.61 in. Hg) barometric pressure [80 m (263 ft.) altitude], 25°C (77°F) inlet air temperature, and 1 kPa (0.30
+in. Hg) water vapor pressure with No.0 diesel fuel. The engine may be operated without changing the fuel setting up to 2200 m (
+7218ft.) altitude.
+                                                            FR92625 FR92668 (Continued)                         Page: 2
+
+GENERAL ENGINE DATA
+
+Approximate Engine Weight (wet)……………………………………………………-kg                                               350
+
+Mass Moment of Inertia of Rotating Components (No Flywheel)…………………-kg·m2 0.14
+
+Center of Gravity from Rear Face of Block…………………………………………-mm                                         373
+
+Center of Gravity above Crankshaft Centerline…………………………………… -mm                                      163
+
+Crankshaft Thrust Bearing Load Limit
+
+ENGINE MOUNTING                                                                                      1356
+
+               Maximum (Static) Bending Moment at Rear Face of Block………………………-N.m
+
+EXHAUST SYSTEM
+
+Maximum Back Pressure………………………………………………………………-kPa                                                    10
+
+AIR INTAKE SYSTEM
+
+Maximum Intake Air Restriction with Heavy Duty Air Cleaner
+
+— Dirty Element……….…………………………………….…………………-kPa                                                        6
+
+— Clean Element……….…………………………….……………………… -kPa                                                        4
+
+Minimum Dirt Holding Capacity with Heavy Duty Air Cleaner……………………-g/cfm 53
+
+Maximum Temperature Rise from Ambient to the Inlet of the Turbocharger……-℃                           17
+
+Recommended intake piping size (inner diameter)……………….……………… -mm                                     76
+
+LUBRICATION SYSTEM                                                                                   207
+                                                                                                     345
+               Minimum Engine Oil Pressure for Engine Protection Devices:                            121
+                                                                                                     9.5 - 8.5
+                             -Idle Speed…………………………………………………………………-kPa                                10.9
+
+                             -Governed Speed…………………………………………………………-kPa                               40
+               Maximum Oil Temperature……………….……………….………………………… -℃                                    40
+               Oil Capacity with OP 9006 Oil Pan : High - Low.…………..…..……………………-litre                40
+               Minimum Required Lube System Capacity - Sump plus Filters…….……………-litre
+               Angularity of Standard Oil Pan: (Values stated are for intermittent operation only):
+
+                      — Front Down……………………………………………………………………- º
+                      — Front Up………………………………………………………………………- º
+                      — Side to Side……………………………………………………………………- º
+
+FUEL SYSTEM
+
+               Type Injection System…………………………………………………………………………… BYC A Direct Injection
+               Maximum Restriction at Lift Pump………...…………………………………………-mmHg 102
+               Maximum Allowable Head on Injector Return Line (Consisting of Friction Head and Static Head)
+
+                                           ...…………………………………………………………………-mmHg 508
+               Total Drain Flow (constant for all loads)…………..…………………………………-litre/hr 30
+
+COOLING SYSTEM                                                                                       8.3
+                                                                                                     28
+               Coolant Capacity - Engine Only………………………………………………………-litre                             14
+               Maximum Coolant Friction Head External to Engine………………………………-kPa                      82 - 95
+               Maximum Static Head of Coolant Above Engine Crank Centerline…………….…-m                 69
+               Standard Thermostat (Modulating) Range………………………………….………-℃                             104 / 100
+               Minimum Pressure Cap……………………………………………………………… -kPa
+               Maximum Top Tank Temperature for Standby / Prime Power…………….....……-℃
+                                                                 FR92625 FR92668 (Continued) Page: 3
+
+ELECTRICAL SYSTEM                                                                      12V      24V
+                                                                                       63       40
+               Cranking Motor (Heavy Duty, Positive Engagement)……………………-volt           0.00075  0.002
+               Battery Charging System, Negative Ground………………………………-ampere
+               Maximum Allowable Resistance of Cranking Circuit…………………… -ohm           625      -312
+               Minimum Recommended Battery Capacity
+
+                    • Cold Soak @ 10 °F (-12 °C) and Above……………………………-0°F CCA
+
+Fuel Rating Option used for these Data: FR92541, FR92578 and FR93145
+
+                                                                 STANDBY POWER         PRIME POWER
+
+Governed Engine Speed………………………………-rpm                            1800  1500            1800     1500
+Engine Idle Speed………………………………………-rpm
+Gross Engine Power Output……………………………-kW                                950 - 1050               950 - 1050
+Piston Speed.......…………………………………….…-m/s
+Friction Horsepower……………………………………-kW                                   64                       58
+Engine Water Flow to Engine:……………………..… -litre/sec.
+Intake Air Flow……………………………………………-litre/sec.                            6                               6
+Exhaust Gas Temperature…………………..…………-℃
+Exhaust Gas Flow………………………………………-litre/sec.                             8.2                      8.2
+Radiated Heat to Ambient…………..…………………-kW
+Heat Rejection to Coolant……………..………………-kW                              1.6                      1.6
+Heat Rejection to Exhaust……………..………………-kW
+                                                                 N/A   52              N/A      49
+
+                                                                       548                      526
+
+                                                                       134                      125
+
+                                                                       17.1                     16.2
+
+                                                                       31                       29.1
+
+                                                                       49.2                     46.6
+
+ALL DATA CERTIFIED WITHIN 5%
+
+TBD = To Be Decided  N/A = Not Applicable                        N.A. = Not Available
+
+All data is subject to change without notice, sorry for inform.
+Dongfeng Cummins Engine Co., Ltd.
+

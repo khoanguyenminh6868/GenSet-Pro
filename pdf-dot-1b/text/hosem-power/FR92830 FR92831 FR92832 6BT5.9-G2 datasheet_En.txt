@@ -1,0 +1,177 @@
+Dongfeng Cummins
+Techical
+Operations
+| ENGINE MODEL： | 6BT5.9-G2
+| CURVE & DATASHEET： | FR92830
+FR92831
+FR92832
+REV 00 15MAR2009
+| Generator Engine Performance Data | Basic Engine Model: | FR92830 @ | 1500 RPM | &1800RPM
+| FR92831 @ | 1500 RPM | &1800RPM
+| DONGFENG CUMMINS ENGINE Co.,LTD | 6BT5.9-G2 | FR92832 @ | 1500 RPM | &1800RPM
+| Xiangfan, Hubei Province, China | FR92830
+| Configuration | CPL Code
+Revision
+| http://www.dcec.com.cn | FR92831 | D402078GX02 | CPL: 3219 | 2009-3-15
+FR92832
+| Compression Ratio: | 17.3:1
+| Aspiration: | Turbocharged
+| Bore: | 102 mm
+| Displacement: | 5.9 L
+| Storke: | 120 mm
+| No. of Cylinders: | 6
+| Emission Certification: | MEP STAGE
+| I | Fuel System: | FR92830: BYC | PB/GAC 24V
+| Governor Regulation: | ≤3% | FR92831: BYC | PB/GAC 12V
+| FR92832: BYC | PB/FORTRUST
+All data is based on the engine operating with fuel system, water pump, and 10 in H2O (2.488 kPa) inlet air restriction with 5.98 in
+(152mm) inner diameter, and with 2.01 in Hg (7 kPa) exhaust restriction with 4.02 in (102 mm) inner diameter; not included are
+alternator, fan, optional equipment and driven components. Coolant flows and heat rejection data based on coolants as 50%
+ethylene glycol/50% water. All data is subject to change without notice.
+| Engine Speed | Standby
+| Power | Prime
+| Power | Continuous
+Power
+| RPM | kW
+| HP | kW
+| HP | kW
+HP
+| 1500 | 106 | 142 | 96 | 129
+| TBD | TBD
+| 1800 | 127 | 170 | 115 | 154
+| TBD | TBD
+| Engine Performance | Data @ 1500 RPM
+Litre/hour
+30.0
+| OUTPUT POWER | FUEL CONSUMPTION | 1500RPM
+| % | kW
+| HP | g/kW.h
+| L/h | 25.0 | (FR92830 & | FR92831
+| & | FR92832)
+STANDBY POWER
+| 100 | 106 | 142 | 209 | 26.9 | 20.0
+| PRIME POWER | 15.0
+| 100 | 96 | 129 | 208 | 24.2
+| 75 | 72 | 96 | 208 | 18.2 | 10.0
+| 50 | 48 | 64 | 215 | 12.5 | 5.0
+| 25 | 24 | 32 | 250 | 7.3
+| CONTINUOUS POWER | 0.0
+| TBD | TBD | TBD | TBD | TBD | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 110
+| Engine Power Output | - kW
+| Engine Performance | Data @ 1800 RPM
+Litre/hour
+35.0
+| OUTPUT POWER | FUEL CONSUMPTION | 1800RPM
+| % | kW
+| HP | g/kW.h
+| L/h | 30.0 | (FR92830 | & FR92831 & FR92832)
+| STANDBY POWER | 25.0
+| 100 | 127 | 170 | 218 | 33.6 | 20.0
+PRIME POWER
+| 100 | 115 | 154 | 213 | 29.7 | 15.0
+| 75 | 86 | 116 | 212 | 22.2 | 10.0
+| 50 | 58 | 77 | 224 | 15.6 | 5.0
+| 25 | 29 | 39 | 270 | 9.4
+| CONTINUOUS POWER | 0.0
+| TBD | TBD | TBD | TBD | TBD | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 100 | 110 | 120 | 130
+| Engine Power Output | - kW
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+conditions of 100kPa (29.61 in. Hg) barometric pressure [80 m (263 ft.) altitude], 25°C (77°F) inlet air temperature, and 1 kPa (0.30
+in. Hg) water vapor pressure with No.0 diesel fuel. The engine may be operated without changing the fuel setting up to 2200 m (
+7218ft.) altitude.
+| FR92830 FR92831 FR92832 | (Continued) | Page: 2
+GENERAL ENGINE DATA
+| Approximate Engine Weight (wet)……………………………………………………-kg | 432
+| Mass Moment of Inertia of Rotating Components (No Flywheel)…………………-kg·m2 | 0.25
+| Center of Gravity from Front Face of Block…………………………………………-mm | 391
+| Center of Gravity above Crankshaft Centerline……………………………………-mm | 140
+Crankshaft Thrust Bearing Load Limit
+| —Maximum Intermittent………………………………………………………-N | 3425
+| —Maximum Continuous………………………………………………………-N | 1112
+| ENGINE | MOUNTING
+| Maximum (Static) Bending Moment at Front Support Mounting Surface…………-N.m | 435
+| Maximum (Static) Bending Moment at Side Pad Mounting Surface………………-N.m | TBD
+| Maximum (Static) Bending Moment at Rear Face of Block………………………-N.m | 1356
+Moment of Inertia of Complete Engine
+| — Roll Axis………………………………………………………………………-kg·m2 | 16.5
+| — Pitch Axis……………………………………………………………………-kg·m2 | 41.1
+| — Yaw Axis…………………………………………………………………… -kg·m2 | 35.4
+EXHAUST SYSTEM
+| Maximum Back Pressure………………………………………………………………-kPa | 10
+| Exhaust Pipe Size Normally Acceptable……………………………………………-mm | 75
+| Maximum Static Supported Weight at the Turbocharger Outlet Flange…………-N.m | 13.5
+| Exhaust Manifold Insulation Acceptable……………………………………………-Yes/No | No
+| Turbocharger Insulation Acceptable…………………………………………………-Yes/No | No
+| AIR | INTAKE SYSTEM
+Maximum Intake Air Restriction with Heavy Duty Air Cleaner
+| — Dirty Element……….…………………………………….…………………-kPa | 6
+| — Clean Element……….…………………………….……………………… -kPa | 4
+| Minimum Dirt Holding Capacity with Heavy Duty Air Cleaner……………………-g/cfm | 53
+| Maximum Temperature Rise from Ambient to the Inlet of the Turbocharger……-℃ | 17
+| Recommended intake piping size (inner diameter)……………….……………… -mm | 76
+LUBRICATION SYSTEM
+Minimum Engine Oil Pressure for Engine Protection Devices:
+| -Idle Speed…………………………………………………………………-kPa | 207
+| -Governed Speed…………………………………………………………-kPa | 345
+| Maximum Oil Temperature……………….……………….…………………………-℃ | 121
+| Oil Capacity with OP 9006 Oil Pan : High - Low.…………..…..……………………-litre | 14.2
+| - | 12.3
+| Minimum Required Lube System Capacity - Sump plus Filters…….……………-litre | 16.4
+Angularity of Standard Oil Pan: (Values stated are for intermittent operation only):
+| — Front Down……………………………………………………………………- º | 40
+| — Front Up………………………………………………………………………- º | 40
+| — Side to Side……………………………………………………………………- º | 40
+| FUEL | SYSTEM
+| Type Injection System…………………………………………………………………………… BYC PB | Direct
+Injection
+| Maximum Restriction at Lift Pump………...…………………………………………-mmHg | 102
+Maximum Allowable Head on Injector Return Line (Consisting of Friction Head and Static Head)
+| ...…………………………………………………………………-mmHg | 508
+| Total Drain Flow (constant for all loads)…………..…………………………………-litre/hr | 30
+COOLING SYSTEM
+| Coolant Capacity - Engine Only………………………………………………………-litre | 7.9
+| Maximum Coolant Friction Head External to Engine…-1800 rpm……………… -kPa | 35
+| -1500 rpm……………… -kPa | 28
+| Maximum Static Head of Coolant Above Engine Crank Centerline…………….…-m | 14
+| Standard Thermostat (Modulating) Range………………………………….………-℃ | 82 - | 95
+| Minimum Pressure Cap………………………………………………………………-kPa | 69
+| Maximum Top Tank Temperature for Standby / Prime Power…………….....……-℃ | 104 | / 100
+| FR92830 FR92831 FR92832 (Continued) | Page: 3
+ELECTRICAL SYSTEM
+| Cranking Motor (Heavy Duty, Positive Engagement)……………………-volt | 12V | 24V
+| Battery Charging System, Negative Ground………………………………-ampere | 63 | 40
+| Maximum Allowable Resistance of Cranking Circuit……………………-ohm | 0.00075 | 0.002
+Minimum Recommended Battery Capacity
+| • Cold Soak @ 10 °F (-12 °C) and Above……………………………-0°F CCA | 800 | 400
+EMISSIONS
+Gaseous Emissions per GB 20891-2007, at 1500rpm：
+| —Weight-Specific NOx……………………………………………………………… g/kW.h | 7.95
+| —Weight-Specific HC…………………………………………………………………g/kW.h | 0.78
+| —Weight-Specific CO…………………………………………………………………g/kW.h | 1.12
+| —Weight-Specific Particulates………………………………………………………g/kW.h | 0.39
+Gaseous Emissions per GB 20891-2007, at 1800rpm：
+| —Weight-Specific NOx……………………………………………………………… g/kW.h | 7.41
+| —Weight-Specific HC…………………………………………………………………g/kW.h | 0.83
+| —Weight-Specific CO…………………………………………………………………g/kW.h | 1.04
+| —Weight-Specific Particulates………………………………………………………g/kW.h | 0.29
+Fuel Rating Option used for these Data: FR92830，FR92831 and FR92832
+| STANDBY | POWER
+| PRIME | POWER
+| Governed Engine Speed………………………………-rpm | 1800 | 1500 | 1800 | 1500
+| Engine Idle Speed………………………………………-rpm | 950 - 1050 | 950 - 1050 | 950 - 1050 | 950 - 1050
+| Gross Engine Power Output……………………………-kW | 127 | 106 | 115 | 96
+| Piston Speed.......…………………………………….…-m/s | 7.2 | 6 | 7.2 | 6
+| Friction Horsepower……………………………………-kW | 16.4 | 12.7 | 16.4 | 12.7
+| Engine Water Flow to Engine:……………………..…-litre/sec. | 2.4 | 2.0 | 2.4 | 2.0
+| Intake Air Flow……………………………………………-litre/sec. | 137 | 110 | 134 | 105
+| Exhaust Gas Temperature…………………..…………-℃ | 580 | 540 | 510 | 490
+| Exhaust Gas Flow………………………………………-litre/sec. | 395 | 305 | 355 | 270
+| Air to Fuel Ratio…………………………………………-air:fuel | 23.1 : 1 | 23.0 : 1 | 25.5 : 1 | 24.5 : 1
+| Radiated Heat to Ambient…………..…………………-kW | 20 | 21 | 18 | 19
+| Heat Rejection to Coolant……………..………………-kW | 68 | 61 | 64 | 54
+| Heat Rejection to Exhaust……………..………………-kW | 112 | 92 | 103 | 82
+ALL DATA CERTIFIED WITHIN 5%
+| TBD = To Be Decided | N/A = Not Applicable
+N.A. = Not Available
+All data is subject to change without notice, sorry for inform.
+Dongfeng Cummins Engine Co., Ltd.
