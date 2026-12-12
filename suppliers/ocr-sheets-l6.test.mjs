@@ -26,6 +26,18 @@ test("an engine code read in a different letter case from an all-capitals web co
   assert.deepEqual(judge(sheet(base), web).keep.engine, ["12V2000G25"]);
 });
 
+test("lượt 7: a starting power cell printed for several starters (2x10, 6/5.5) or read TBD on all passes but one is not counted as printed", () => {
+  const stat = (votes) => cellStats({ sheet: { bad: { startKw: "không đủ phiếu" }, raw: { startKw: [votes] } }, judge: { keep: {}, drop: { startKw: "không đủ phiếu" } } }, T).startKw[0].printed;
+  assert.equal(stat(["2x10", "2x10", "2x10", "2x10", "2x10", "2x10"]), false);
+  assert.equal(stat(["6/5.5", "8/5.5", "6/5.5", "6/5.5", "6/5.5", "6/5.5"]), false);
+  assert.equal(stat(["4.2/5.0", "4.2/5.0", "4.2/5.0"]), false);
+  assert.equal(stat(["TBD", "8D", "TBD", "TBD", "TBD", "TBD"]), false);
+  // Đọc hỏng thật (lẫn dấu thập phân) vẫn là ô có in; dạng nhiều máy đề chỉ cho công suất đề.
+  assert.equal(stat(["54", "5.4", "5.4", "54", "5.4", "54"]), true);
+  assert.equal(stat(["TBD", "8D", "8D"]), true);
+  assert.equal(cellStats({ sheet: { bad: {}, raw: { fuel: [["2x10", "2x10", "2x10"]] } }, judge: { keep: {}, drop: { fuel: "không đủ phiếu" } } }, T).fuel[0].printed, true);
+});
+
 test("pistonspeed is a known label of the keypower template", () => {
   assert.ok(T.gate.knownLabels.includes("pistonspeed"));
   assert.equal(typeof strangeLabels, "function");

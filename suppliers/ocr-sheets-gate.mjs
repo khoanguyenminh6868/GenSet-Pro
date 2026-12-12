@@ -44,13 +44,22 @@ export const groupOf = (rec) => { const kw = kwOf(rec.judge?.keep?.power?.[0]) ?
 // Tờ tự in lỗi tỉ số nén ("17:01", `judge` bỏ ô): không có số để đọc, như TBD (lượt 6 giai đoạn 2, điều phối 12/12/2026: 10 / 16 ô
 // tỉ số nén trống của lượt là tờ in lỗi mà phép đếm tính là "có in, đọc hỏng" → dừng oan).
 const MISPRINT = /\(lỗi in tỉ số nén\)/;
+// Lượt 7 (điều phối 12/12/2026): ô công suất đề tờ in NHIỀU máy đề ("2x10", "2x8.5", "6/5.5", "4.2/5.0": khung NUM không nhận, không
+// lưu số) và ô mà mọi lượt đọc trừ tối đa một là TBD / TBA / N/A ("TBD" ×5 + "8D") cũng là ô không có số đọc được. Không nới ngưỡng.
+const MULTI = { startKw: /^\d+(?:\.\d+)?(?:[x×*]\d+(?:\.\d+)?|\/\d+(?:\.\d+)?)$/i }, NONE = /^(?:TBD|TBA|N\.?\/?A)$/i;
+const unreadable = (key, votes) => {
+  const v = (votes ?? []).map((x) => String(x ?? "").replace(/\s+/g, "")).filter(Boolean);
+  if (v.length < 3) return false;
+  return v.filter((x) => NONE.test(x)).length >= v.length - 1 || (MULTI[key] != null && v.filter((x) => MULTI[key].test(x)).length >= v.length - 1);
+};
 export const ROW_SHARE = 0.8;
 export function cellStats(rec, T, share = () => 0) {
   const out = {};
   for (const b of T.blocks) for (const r of b.rows) {
     const n = (r.cols ?? b.cols).length, bad = rec.sheet?.bad ?? {}, drop = rec.judge?.drop ?? {}, lost = missing(bad[r.key]) && share(r.key) < ROW_SHARE;
     out[r.key] = Array.from({ length: n }, (_, i) => { const k = `${r.key}${i ? "#2" : ""}`, none = lost || /^tờ ghi/.test(bad[k] ?? "") || /^tờ ghi/.test(drop[k] ?? "") || MISPRINT.test(drop[k] ?? "");
-      return { col: i + 1, printed: !none, filled: rec.judge?.keep?.[r.key]?.[i] != null }; });
+      const filled = rec.judge?.keep?.[r.key]?.[i] != null;
+      return { col: i + 1, printed: !none && (filled || !unreadable(r.key, rec.sheet?.raw?.[r.key]?.[i])), filled }; });
   }
   return out;
 }
