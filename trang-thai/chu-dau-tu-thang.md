@@ -1,0 +1,7 @@
+- 2026-12-12 ~11:45 UTC — XONG cả hai việc, hai PR NHÁP, chưa merge, CI xanh.
+- PR A #1497 `claude/cdt-yeu-cau-mo` đầu 9f72dd0f (base main): yêu cầu kỹ thuật lấy thêm Phân tích lite của gói đang mở; CI web/server xanh.
+- PR B #1501 `claude/cdt-thong-tin-thang` đầu 5eb0ef01: bot `investors` + lịch GenBid-Bot.ps1 + màn địa chỉ / ngày lấy / link nguồn; CI 7/7 xanh (bot, bot-ps, bot-ps-win, api, web, server).
+- Đọc trang thật trên Actions (nhánh thử `claude/thu-cdt-muasamcong`, chỉ đọc): 5 mã OK, 15,6 s/đơn vị; 765 mã → lượt đầu ≈ 3,3 h; ≈ 0,6 MB Supabase.
+- Báo cáo: `nghiem-thu/chu-dau-tu-thang.md` + ảnh `nghiem-thu/chu-dau-tu-thang/`.
+- Chờ Khoa: (1) làm mới bản > 30 ngày (brief) ↔ bộ nhớ #1496 "chỉ CĐT mới": đã làm theo #1496, biến `GENBID_INVESTOR_REFRESH_DAYS` mặc định tắt; (2) bù Phân tích hằng tháng cho mục yêu cầu: chưa làm; (3) feed không có investorCode; (4) xác nhận link nguồn ngoài SHOW_SRC.
+- Bị chặn: `send_message` về điều phối bị từ chối (phiên điều phối chạy trên máy, phiên này không được nối). Nhánh thử `claude/thu-cdt-muasamcong` chưa xoá (để điều phối xem; xoá khi không cần).
