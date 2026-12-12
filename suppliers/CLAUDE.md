@@ -52,7 +52,11 @@
   thêm dừng theo nhóm (in ở ≥ 8 tờ của nhóm, thiếu > max(80 % kỳ vọng nhóm, 3σ nhóm); điều phối chọn 0,8 12/12/2026); ĐỪNG bỏ chặn
   3σ: chỉ "> 50 % kỳ vọng nhóm" thì 77 % lượt 48 tờ rút từ chính mốc dừng oan (nhóm ~10 tờ, trường đọc 30 %), 80 % + 3σ 2,9 %. Tệp chặn (`_dung` / `_cho-soat`) ghi
   TRƯỚC `_gate-*.json` (bị giết giữa hai lệnh ghi thì vẫn chặn); `_gate-<run>.json` có sẵn thì ghi `-2`, `-3` (Re-run giữ
-  run_id; workflow đặt lượt = `run_id-run_attempt`); `.part` xoá trước kiểm tệp chặn và trước `git add`.
+  run_id; workflow đặt lượt = `run_id-run_attempt`); `.part` xoá trước kiểm tệp chặn và trước `git add`. Ô công suất khác web
+  (`eye`) vẫn vào `keep` → bỏ phiếu thắng số thừa chữ số đầu ("8900/1125", ảnh "900/1125", p274 giai đoạn 2) lọt vào: `judge`
+  bỏ ô khi kW lệch 0,8 × kVA quá max(2 %, sai số làm tròn của hai số in — máy nhỏ in 9/11, 7/9) và bỏ cả hai cột khi PRP > ESP;
+  không lấy số web thay; chốt kiểm đưa ô bỏ vào danh sách soát. ĐỪNG kiểm theo số trong tên model (p1144 KPX-YC1875P in 1687.5
+  kVA, đúng ảnh). Khung tờ không có ô dòng điện nên không kiểm dòng ↔ kVA ↔ điện áp được.
 - Tìm Thông Số một NCC: `config-bot.mjs spec --id X` (skill `tim-thong-so-ncc`). NCC không có `website` thì `specPrep` dừng ngay, không chạy agent (`specSkip`, Khoa 13/11); yêu cầu nhận lỗi "chưa có website".
 - NCC còn cần tìm thông số: `spec-todo.mjs` (chưa có dòng bảng, trừ `spec-none.json`). Đã thử tìm website + cào + Tìm Thông Số mà không ra bảng → `spec-todo.mjs --mark <id> --why "…"` để lần sau không tìm lại (gaps.mjs cũng không gửi specreq cho chúng); có nguồn mới thì `--unmark`.
 
