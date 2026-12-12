@@ -325,7 +325,7 @@
     const fl = (text, label, ids) => { if (!ids?.length) return h`${text}`; focusReg.push({ label, ids }); return h`<a href="#invHist" class="invn" data-invfocus="${focusReg.length - 1}" title="Xem ${ids.length} gói / phần nguồn">${text}</a>`; };
     const setUrl = () => { try { if (view.id) history.replaceState(history.state, "", "#cdt/" + encodeURIComponent(view.id)); else env.setScreenUrl("inv"); } catch {} };
     function open(name = null, scroll) {
-      view = { ...view, id: name || null, focus: null, limit: 200 };
+      view = { ...view, id: name || null, focus: null, limit: 200, allBd: false };
       env.modal(env.mBanner("inv", "Chủ đầu tư", "Gói đã mời và giá trúng", "", "#chu-dau-tu") + '<div id="invBody"><div class="mscroll"><div class="note">Đang tải lịch sử thầu...</div></div></div>',
         () => env.load().then(() => { render(); if (scroll) env.mScroll().scrollTop = scroll; }), "wide pane");
       setUrl();
@@ -347,7 +347,7 @@
           <input type="search" id="invQ" placeholder="Tìm tên chủ đầu tư, MST... (gõ không dấu được)" value="${view.q}" style="flex:1;min-width:180px">
           <select id="invProv" aria-label="Tỉnh / thành">${raw(opt("", "Tỉnh / thành", view.prov) + [...provs].sort((a, b) => a[1].localeCompare(b[1], "vi")).map(([k, n]) => opt(k, n, view.prov)).join(""))}</select>
           <select id="invSort" aria-label="Sắp xếp">${raw(Object.entries(SORT).map(([k, [l]]) => opt(k, "Xếp: " + l, view.sort)).join(""))}</select>
-          <span class="spacer"></span><span class="muted small" id="invCount"></span>
+          <span class="muted small" id="invCount"></span>
         </div></div>
         <div class="mscroll"><div id="invList"></div></div>`;
       renderList();
@@ -374,7 +374,7 @@
           <td class="num" data-l="Tổng giá gói">${vnd(g.sum)}${raw(g.nPriced < g.n ? h`<div class="muted small">${g.nPriced}/${g.n} gói có giá</div>` : "")}</td>
           <td data-l="Gói gần nhất">${day(g.last)}</td>
           <td class="num" data-l="Nhà thầu / phần">${g.avgNb == null ? "—" : num1(g.avgNb)}${raw(g.lotsWithBidders ? h`<div class="muted small">${g.lotsWithBidders} phần đã mở thầu</div>` : "")}</td></tr>`).join(""))}</tbody></table></div>${raw(list.length > view.limit ? h`<div class="row"><button class="btn sm" id="invMore">Xem thêm (${list.length - view.limit})</button></div>` : "")}`
-        : h`<div class="note">Không có chủ đầu tư nào khớp.</div>`;
+        : h`<div class="note">${idx.list.length ? "Không có chủ đầu tư nào khớp." : "Chưa có gói thầu nào trong dữ liệu đã tải."}</div>`;
     }
 
     // ---------- Chi tiết ----------
@@ -385,7 +385,7 @@
       const allIds = g.tenders.map((r) => r.key);
       const mst = g.codes.filter((c) => c.mst), zc = g.codes.filter((c) => !c.mst), sug = dupes(g, idx);
       const facts = [
-        ["Các cách viết tên", g.names.length > 1 ? g.names.map((x) => h`<div>${x.name} · ${raw(fl(`${x.n} gói`, `tên "${x.name}"`, x.ids))}</div>`).join("") : h`${g.name}`],
+        ...(g.names.length > 1 ? [["Các cách viết tên", g.names.map((x) => h`<div>${x.name} · ${raw(fl(`${x.n} gói`, `tên "${x.name}"`, x.ids))}</div>`).join("")]] : []),
         ["Mã số thuế", mst.length ? mst.map((c) => h`<div>${c.code} · ${raw(fl(`${c.n} gói`, `MST ${c.code}`, c.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi (hoặc chỉ có mã đơn vị muasamcong)</span>`],
         ...(zc.length ? [["Mã đơn vị muasamcong", zc.map((c) => h`<div>${c.code} · ${raw(fl(`${c.n} gói`, `mã ${c.code}`, c.ids))}</div>`).join("")]] : []),
         ["Tỉnh / thành", g.provs.length ? g.provs.map((p) => h`<div>${p.name} · ${raw(fl(`${p.n} gói`, `tỉnh ${p.name}`, p.ids))}</div>`).join("") : h`<span class="muted">Nguồn không ghi địa điểm</span>`],
@@ -449,18 +449,21 @@
       const top = s?.top, notes = [];
       if (s && s.quen && top) notes.push(h`${top.name} trúng ${top.wins} / ${s.n} phần đã mở thầu (từ 2 phần và từ một nửa trở lên).${rate(st?.quen) ? ` Trên toàn lịch sử, ở chủ đầu tư có dấu hiệu này, nhà thầu đó trúng lại ${rate(st.quen)} gói kế tiếp (${st.quen.n} gói; mọi gói: ${rate(st.all)}).` : ""}`);
       if (s && s.single) notes.push(h`${s.one} / ${s.n} phần chỉ có 1 nhà thầu (từ 2/3 trở lên).${rate1(st?.single) ? ` Trên toàn lịch sử, gói kế tiếp của chủ đầu tư có dấu hiệu này chỉ 1 nhà thầu ở ${rate1(st.single)} gói (${st.single.n} gói; mọi gói: ${rate1(st.all)}).` : ""}`);
-      const rows = D.bidders.slice(0, 15);
+      const rows = view.allBd ? D.bidders : D.bidders.slice(0, 15);
       return sec(`Nhà thầu đã dự (${D.bidders.length})`, h`${raw(notes.length ? h`<div class="note small"><b>Thống kê mô tả (luật dấu hiệu của Cạnh tranh dự báo), không phải kết luận:</b><ul class="clean">${raw(notes.map((n) => `<li>${n}</li>`).join(""))}</ul></div>` : "")}
         <div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Nhà thầu</th><th>Trúng</th><th>Lượt dự</th></tr></thead><tbody>${raw(rows.map((p) => h`<tr>
           <td>${raw(env.bdLink(p.id, p.name))}${raw(/^\d+$/.test(p.id) ? h`<div class="muted small">MST ${p.id}</div>` : "")}</td>
           <td class="num" data-l="Trúng">${raw(fl(String(p.wins), `${p.name} trúng`, p.winIds))}</td>
           <td class="num" data-l="Lượt dự">${raw(fl(String(p.bids), `${p.name} dự`, p.ids))}</td></tr>`).join(""))}</tbody></table></div>
-        ${raw(D.bidders.length > rows.length ? h`<div class="muted small">Còn ${D.bidders.length - rows.length} nhà thầu khác dự ít hơn.</div>` : "")}`);
+        ${raw(D.bidders.length > rows.length ? h`<div class="row" style="margin-top:8px"><button class="btn sm" id="invMoreBd">Xem thêm ${D.bidders.length - rows.length} nhà thầu</button></div>` : "")}`);
     }
+    const LONG = 32;
     function goodsHtml(D) {
       const G = D.goods;
       if (!G.lotsWon) return sec("Hàng trúng", '<div class="muted small">Chưa có phần nào có nhà thầu trúng.</div>');
-      const line = (label, list) => (list.length ? h`<div><span class="muted">${label}:</span> ${raw(list.map((x) => h`${x.key} ${raw(fl(`(${x.n})`, `${label} ${x.key}`, x.ids))}`).join(", "))}</div>` : h`<div><span class="muted">${label}:</span> <span class="muted small">nguồn không ghi</span></div>`);
+      // Ô nguồn ghi cả câu ("Nhãn hiệu: …; Ký mã hiệu: …", "Tham chiếu danh mục…") gập riêng, để dòng chính đọc được.
+      const item = (label) => (x) => h`${x.key} ${raw(fl(`(${x.n})`, `${label} ${x.key}`, x.ids))}`;
+      const line = (label, list) => (list.length ? h`<div class="invline"><span class="muted">${label}:</span> ${raw(list.filter((x) => x.key.length <= LONG).map(item(label)).join(", "))}${raw(list.some((x) => x.key.length > LONG) ? h`<details><summary class="small muted">Ô nguồn ghi dài (${list.filter((x) => x.key.length > LONG).length})</summary><ul class="clean small">${raw(list.filter((x) => x.key.length > LONG).map((x) => `<li>${item(label)(x)}</li>`).join(""))}</ul></details>` : "")}</div>` : h`<div><span class="muted">${label}:</span> <span class="muted small">nguồn không ghi</span></div>`);
       return sec("Hàng trúng (dòng tổ máy)", h`<div class="muted small" style="margin-bottom:4px">${G.lotsWon} phần có nhà thầu trúng, ${G.lotsWithSets} phần có dòng tổ máy trong hàng trúng. Số trong ngoặc là số dòng tổ máy.</div>
         ${raw(line("Hãng / nhãn hiệu tổ máy", G.genset))}${raw(G.noMaker.length ? h`<div class="muted small">${raw(fl(`${G.noMaker.length} dòng`, "dòng tổ máy không ghi hãng", G.noMaker))} không ghi hãng tổ máy.</div>` : "")}
         ${raw(line("Động cơ", G.engine))}${raw(line("Đầu phát", G.alternator))}${raw(line("Bộ điều khiển", G.controller))}${raw(line("Xuất xứ ghi ở hàng trúng", G.origin))}
@@ -497,15 +500,18 @@
         <div class="muted small">Theo năm đăng gói (gói không ghi ngày đăng: năm đóng thầu).</div>`);
     }
     function histHtml(g, D) {
-      const f = view.focus, has = (r, l) => !f || f.ids.includes(r.key) || (l && f.ids.includes(l.id));
+      const total = g.tenders.reduce((a, r) => a + Math.max(1, r.lots.length), 0);
+      let f = view.focus;
+      const has = (r, l) => !f || f.ids.includes(r.key) || (l && f.ids.includes(l.id));
       const rows = [];
       for (const r of g.tenders) {
         if (!r.lots.length) { if (has(r)) rows.push({ r, l: null }); continue; }
         for (const l of r.lots) if (has(r, l)) rows.push({ r, l });
       }
+      if (rows.length === total) f = null; // số gồm mọi gói: không có gì để "Xem hết"
       const status = (r, l) => (r.cancelled ? h`<span class="chip mut">Đã huỷ</span>` : r.open ? h`<span class="chip ok">Đang mở</span>` : !l || !l.nb ? h`<span class="chip mut">Chưa có kết quả</span>` : l.winner ? "" : r.final ? h`<span class="chip bad">Không có nhà thầu trúng</span>` : h`<span class="chip mut">Chưa có kết quả</span>`);
       const setText = (l) => l.sets.slice(0, 3).map((s) => [s.maker || s.label, s.code, s.engine?.make && `động cơ ${[s.engine.make, s.engine.model].filter(Boolean).join(" ")}`, s.alternator?.make && `đầu phát ${s.alternator.make}`, s.controller?.make && `BĐK ${s.controller.make}`, s.origin && `xuất xứ ${s.origin}`].filter(Boolean).join(" · ")).filter(Boolean);
-      return h`<section class="sec invsec" id="invHist"><h4>Lịch sử gói (${rows.length}${f ? ` / ${g.tenders.reduce((a, r) => a + Math.max(1, r.lots.length), 0)}` : ""} dòng)</h4>
+      return h`<section class="sec invsec" id="invHist"><h4>Lịch sử gói (${rows.length}${f ? ` / ${total}` : ""} dòng)</h4>
         ${raw(f ? h`<div class="note small invfocus">Đang xem: <b>${f.label}</b> (${rows.length} dòng) <button class="btn sm" id="invUnfocus">Xem hết</button></div>` : "")}
         <div class="tablewrap"><table class="suptable supcards invhist"><thead><tr><th>Ngày</th><th>Gói thầu / phần</th><th>Giá gói</th><th>Giá trúng</th><th>Nhà thầu</th></tr></thead><tbody>${raw(rows.map(({ r, l }) => h`<tr>
           <td data-l="Ngày">${day(r.close || r.opened || r.pub)}</td>
@@ -518,16 +524,20 @@
           <td data-l="Nhà thầu">${raw(l?.nb ? h`<div class="small">${l.nb} nhà thầu</div>${raw(l.winner ? h`<div class="small">Trúng: ${raw(env.bdLink(l.winner.id, l.winner.name))}</div>` : "")}${raw(l.own ? h`<div><span class="chip ${l.own.won ? "ok" : l.final ? "bad" : "mut"}">Công ty mình ${l.own.won ? "trúng" : l.final ? "không trúng" : "đã dự"}</span></div>` : "")}` : "—")}</td></tr>`).join(""))}</tbody></table></div>`;
     }
 
+    // Tới Lịch sử gói: chừa chỗ phần tên dính trên đầu (.dethead sticky), không thì tiêu đề mục nằm khuất dưới nó.
+    const toHist = () => { const el = $("#invHist"); if (!el) return; el.style.scrollMarginTop = `${($("#invBody .dethead")?.offsetHeight || 0) + 4}px`; el.scrollIntoView({ block: "start" }); };
+
     // ---------- Sự kiện ----------
     document.addEventListener("click", (e) => {
       if (!$("#invBody") || !e.target.closest?.("#invBody")) return;
       const go = e.target.closest("[data-invgo]");
-      if (go) { e.preventDefault(); if (!view.id) listScroll = env.mScroll().scrollTop; view = { ...view, id: go.dataset.invgo, focus: null }; render(); env.mScroll().scrollTop = 0; setUrl(); return; }
+      if (go) { e.preventDefault(); if (!view.id) listScroll = env.mScroll().scrollTop; view = { ...view, id: go.dataset.invgo, focus: null, allBd: false }; render(); env.mScroll().scrollTop = 0; setUrl(); return; }
       if (e.target.id === "invBack") { view = { ...view, id: null, focus: null }; render(); env.mScroll().scrollTop = listScroll; setUrl(); return; }
+      if (e.target.id === "invMoreBd") { const sc = env.mScroll().scrollTop; view = { ...view, allBd: true }; render(); env.mScroll().scrollTop = sc; return; }
       if (e.target.id === "invMore") { view = { ...view, limit: view.limit + 200 }; renderList(); return; }
       const fo = e.target.closest("[data-invfocus]");
-      if (fo) { e.preventDefault(); const f = focusReg[Number(fo.dataset.invfocus)]; if (f) { view = { ...view, focus: f }; render(); $("#invHist")?.scrollIntoView({ block: "start" }); } return; }
-      if (e.target.id === "invUnfocus") { view = { ...view, focus: null }; render(); $("#invHist")?.scrollIntoView({ block: "start" }); return; }
+      if (fo) { e.preventDefault(); const f = focusReg[Number(fo.dataset.invfocus)]; if (f) { view = { ...view, focus: f }; render(); toHist(); } return; }
+      if (e.target.id === "invUnfocus") { view = { ...view, focus: null }; render(); toHist(); return; }
       const tk = e.target.closest("[data-invtender]");
       if (tk && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)) { e.preventDefault(); env.openTender(tk.dataset.invtender, { inv: view.id, scroll: env.mScroll().scrollTop }); }
     });
@@ -535,13 +545,14 @@
       const st = document.createElement("style");
       st.id = "invCss";
       st.textContent = `.invn{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}.invn:hover{color:var(--violet)}
-.invkpis{margin:10px 0}.invkpi{cursor:default}.invkpi .kv{font-size:20px}.invkpi .kv .invn{text-decoration-thickness:1px}
+.invkpis{margin:10px 0}.invkpi{cursor:default}.invkpi:hover{border-color:var(--line)}.kpi.invkpi .kv{font-size:20px}.invkpi .kv .invn{text-decoration-thickness:1px}
+.invmain :is(th,td):not(:first-child){white-space:nowrap}.invmain tbody tr:hover{background:var(--panel2)}
 .invfacts{margin:6px 0 10px}.invsec{margin-top:12px}.invsec ul.clean{margin:4px 0;padding-left:18px}
-.invbars{display:flex;flex-direction:column;gap:4px;margin:6px 0}.invbar{display:grid;grid-template-columns:110px minmax(40px,1fr) auto;gap:8px;align-items:center;font-size:13px}
+.invbars{display:grid;grid-template-columns:max-content minmax(40px,1fr) max-content;gap:4px 10px;align-items:center;margin:6px 0;font-size:13px}.invbar{display:contents}.invline{margin:4px 0;overflow-wrap:anywhere}
 .invbt{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}.invbt i{display:block;height:100%;background:var(--violet)}
-.invfocus{display:flex;gap:8px;align-items:center;flex-wrap:wrap}tr[data-invgo]{cursor:pointer}
+.invfocus{margin-bottom:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}tr[data-invgo]{cursor:pointer}
 #invBody td.num[data-l]::before,#invBody td.num .muted{font-family:var(--f-body)}
-@media (max-width:640px){.invbar{grid-template-columns:84px minmax(30px,1fr) auto}.invkpi{padding:10px 10px;min-width:0}.invkpi .kv{font-size:14px}}`;
+@media (max-width:640px){.invkpi{padding:10px 10px;min-width:0}.invkpi:last-child{grid-column:1/-1}.kpi.invkpi .kv{font-size:14px}}`;
       document.head.appendChild(st);
     }
     return {

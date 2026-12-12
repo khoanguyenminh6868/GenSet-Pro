@@ -393,14 +393,14 @@ blockquote{margin:0;padding:5px 10px;border-left:2px solid var(--line);color:var
 table.supmain .wonm{display:none}@media (max-width:640px){table.supmain .wonm{display:block;margin-top:4px}table.supmain .wond{display:none}}
 /* Supplier / catalog window: small banner on top, the filters and the table header stay put, only the rows scroll (Khoa, 2026-11-01). */
 .modal.pane{height:calc(100vh - 32px);height:calc(100dvh - 32px);overflow:hidden}
-#supBody,#catBody,#bdBody,#qlScr{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+#supBody,#catBody,#bdBody,#invBody,#qlScr{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
 .mscroll{flex:1;min-height:0;overflow:auto}
 /* A popup or the tender panel open: the page behind does not scroll, and a scroll reaching the end of a popup list stops there (Khoa, 2026-11-04: on a phone, dragging a popup sometimes dragged the page). */
 html:has(#ov:not([hidden])),html:has(#scrim:not([hidden])){overflow:hidden}
 #ov,.modal,.mscroll,.dbody,#drawer{overscroll-behavior:contain}
 .mscroll>.dethead{position:sticky;top:0;z-index:2;background:var(--panel);padding:2px 0 8px}
-:is(#supList,#catList,#bdList,#qlBody)>.tablewrap{overflow:visible}
-:is(#supList,#catList,#bdList,#qlBody) thead th{position:sticky;top:0;z-index:1;background:var(--panel2);box-shadow:inset 0 -1px var(--line)}
+:is(#supList,#catList,#bdList,#invList,#qlBody)>.tablewrap{overflow:visible}
+:is(#supList,#catList,#bdList,#invList,#qlBody) thead th{position:sticky;top:0;z-index:1;background:var(--panel2);box-shadow:inset 0 -1px var(--line)}
 .mbanner{padding:10px 14px;gap:12px;flex-wrap:nowrap;flex:none}
 .mbanner .mark{width:36px;height:36px;border-radius:10px}.mbanner .mark svg{width:20px;height:20px}
 .mbanner h2{margin:0;font-size:18px}.mbanner h2 span{color:var(--violet)}
