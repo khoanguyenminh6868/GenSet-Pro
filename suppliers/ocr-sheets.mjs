@@ -1,17 +1,19 @@
 // Đọc tờ thông số PDF LÀ ẢNH của MỘT tổ máy (nhãn | giá trị, khung tờ cố định) bằng Tesseract trên máy (cao-keypower, Khoa
 // 12/12/2026: "ưu tiên tờ PDF của NCC"; điều phối: OCR tại chỗ, không gửi ra ngoài, không lưu PDF).
 //   import { readSheet, judge, rowsOf } from "./ocr-sheets.mjs"
-// Cách đọc (TEMPLATES: mỗi khung tờ một mục; bảng của khung có lưới cố định, vị trí tính theo tỉ lệ khổ trang):
-//  1. pdftoppm 300 dpi xám, cắt ô nhãn và ô giá trị của từng dòng theo lưới. Nhãn đọc được phải là một nhãn của khung
-//     (lệch tối đa 15 % số chữ); dòng có nhãn khác thì bỏ, không đoán theo vị trí.
-//  2. Ô giá trị đọc BỐN lượt (ba cỡ ảnh + một bản đen trắng). Nhận khi ít nhất ba lượt giống nhau, hoặc hai lượt giống nhau
-//     mà không lượt nào đọc ra giá trị đúng dạng khác. Còn lại để trống.
-//  3. Mỗi ô phải đúng dạng của nhãn (`form`), rồi qua các phép kiểm chéo (judge): so với trang web của chính máy đó
-//     (model, kW / kVA, Hz, tiêu hao 100 %, động cơ), kW = 0,8 kVA, bore² × stroke × số xi lanh ↔ dung tích, thứ tự tiêu hao.
+// Cách đọc (TEMPLATES: mỗi khung tờ một mục; vị trí khối bảng tính theo tỉ lệ khổ trang, chỉ để tìm khối):
+//  1. pdftoppm 300 dpi xám. DÒ LƯỚI CỦA TỪNG TỜ (gridOf): bảng Keypower tô nền xám xen kẽ, hàng cách nhau bằng đường trắng
+//     ngang, cột cách nhau bằng đường trắng dọc. Dải nền xám = một hàng; đường trắng hẹp chạy suốt các dải = vạch chia cột.
+//     Ô giá trị lấy từ vạch chia THẬT gần mép khung nhất (khung chỉ để chọn vạch); khối có lưới mà không thấy vạch thì bỏ cả
+//     khối. Lượt thử 12/12 có tờ vạch chia lệch trái tới 2 % khổ trang (p696, p549, p330, p629) làm ô cắt theo khung mất chữ
+//     số đầu ("20M33" → "0M33") mà mọi lượt đọc giống nhau.
+//  2. Nhãn đọc được phải là một nhãn của khung (lệch tối đa 15 % số chữ); hàng có nhãn khác thì bỏ, không đoán theo vị trí.
+//  3. Ô có mực chạm mép (inkTouches: cột / hàng điểm ảnh sát mép ô có mực) là ô bị cắt → để trống, không đọc.
+//  4. Ô giá trị đọc SÁU lượt (cỡ ảnh, giãn ngang, nét đậm). Nhận khi ít nhất ba lượt giống nhau, hoặc hai lượt giống nhau mà
+//     không lượt nào đọc ra giá trị đúng dạng khác. Còn lại để trống.
+//  5. Mỗi ô phải đúng dạng của nhãn (`form`), rồi qua các phép kiểm chéo (judge): so với trang web của chính máy đó
+//     (model, kW / kVA, Hz, tiêu hao 100 %, động cơ), bore² × stroke × số xi lanh ↔ dung tích, thứ tự tiêu hao.
 // Không sửa số: ô nào không qua thì bỏ và ghi lý do. Phần hãng bộ điều khiển của tờ (danh sách chọn) không đọc.
-// CHƯA DÙNG ĐƯỢC CHO DỮ LIỆU (lượt thử 33 tờ 12/12/2026): có tờ vạch chia cột giá trị nằm lệch trái hơn khung (keypower p696,
-// p629, p549, p330…) nên ô cắt mất CHỮ SỐ ĐẦU ("20M33" → "0M33", "2027/1800" → "027/1800") và mọi lượt đọc đều giống nhau, bỏ
-// phiếu không bắt được. Phải dò vạch chia của từng tờ trước khi nhận số nào.
 import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
@@ -33,20 +35,22 @@ const L = (key, label, form, unit = "") => ({ key, label, form, unit });
 export const TEMPLATES = {
   keypower: {
     pages: [1, 2],
-    // page; x = [trái, phải] ô nhãn; cols = các ô giá trị; y = mép trên dòng đầu, pitch = chiều cao dòng, n = số dòng của lưới.
+    // page; x = [trái, phải] ô nhãn; cols = các ô giá trị; y = mép trên dòng đầu, pitch = chiều cao dòng, n = số dòng: chỉ để
+    // khoanh vùng khối và chọn vạch chia gần nhất, ô thật lấy theo lưới dò được. grid: false = khối không có vạch chia dọc
+    // (bảng kích thước, chữ canh giữa): cột lấy theo khung, chỉ còn phép kiểm mực chạm mép giữ an toàn.
     blocks: [
-      { page: 1, x: [0.565, 0.79], cols: [[0.794, 0.956]], y: 0.1162, pitch: 0.0447, n: 1, rows: [L("model", "GENERATOR MODEL", re("[A-Z]{2,5}-?[A-Z]*\\d+[A-Z0-9]*"))] },
+      { page: 1, x: [0.546, 0.79], cols: [[0.794, 0.956]], y: 0.1162, pitch: 0.0447, n: 1, dark: true, rows: [L("model", "GENERATOR MODEL", re("[A-Z]{2,5}-?[A-Z]*\\d+[A-Z0-9]*"))] },
       { page: 1, x: [0.565, 0.719], cols: [[0.794, 0.956]], y: 0.1618, pitch: 0.03771, n: 12, rows: [
-        L("power", "Power", null, "kW/kVA"),
+        { ...L("power", "Power", PAIR, "kW/kVA"), cols: [[0.794, 0.874], [0.8755, 0.956]] }, // hai ô PRP | ESP
         L("rpm", "Rated speed", re("1500|1800|3000|3600"), "r.p.m."), L("volt", "Available voltages", re("\\d{3,5}(?:[~\\-\\/]\\d{3,5})*"), "V"),
         L("hz", "Frequency", re("50|60"), "Hz"), L("phase", "Phase", re("[13]-PH")), L("pf", "Power factor", re("0\\.8|1(?:\\.0)?"), "Cosφ"),
         L("fuel", "Fuel cons 100%", NUM, "L/H")] },
-      { page: 1, x: [0.578, 0.682], cols: [[0.735, 0.822], [0.838, 0.955]], y: 0.7543, pitch: 0.034, n: 5, rows: [
+      { page: 1, x: [0.578, 0.682], cols: [[0.735, 0.822], [0.838, 0.955]], y: 0.7543, pitch: 0.034, n: 5, grid: false, rows: [
         L("length", "Length (L)", SIZE, "mm"), L("width", "Width (W)", SIZE, "mm"), L("height", "Height (H)", SIZE, "mm"),
         L("weight", "Dry weight", SIZE, "kg"), L("tank", "Fuel tank", re("\\d{2,5}"), "L")] },
       { page: 2, x: [0.05, 0.278], y: 0.1721, pitch: 0.02489, n: 13, cols: [[0.284, 0.476]], rows: [
         L("engine", "Engine model", re("[A-Z0-9][A-Z0-9\\-\\/().]{2,}")), L("cyl", "Number of cylinders", re("\\d{1,2}")),
-        L("layout", "Cylinder arrangement", re("[A-Z°0-9,\\- ]{2,}")), L("cycle", "Cycle", re("(?:[24]|two|four)-?strokes?")), L("asp", "Aspiration", re("[A-Z,\\-\\/& ]{6,}")),
+        L("layout", "Cylinder arrangement", re("[A-Z°0-9,\\- ]+")), L("cycle", "Cycle", re("(?:[24]|two|four)-?strokes?")), L("asp", "Aspiration", re("[A-Z,\\-\\/& ]{6,}")),
         L("bore", "Bore x Stroke", re(`${N}[*x×]${N}mm`)), L("disp", "Displacement", re(`${N}L`)), L("compr", "Compression ratio", re("\\d{2}(?:\\.\\d+)?:1")),
         L("engPrime", "Prime power/Speed", re(`${N}\\/(?:1500|1800)\\(kW\\/rpm\\)`)), L("engStandby", "Standby power/Speed", re(`${N}\\/(?:1500|1800)\\(kW\\/rpm\\)`)),
         L("gov", "Speed governor", re("[A-Z][A-Z\\-\\/ ]{2,}"))] },
@@ -114,13 +118,66 @@ async function readCells(cells, [k, how, sx = 1], dir, keep = null) {
   return at.map(([a, b]) => { const ls = new Map(); for (const v of ws) if (v.y + v.h / 2 >= a - pad / 2 && v.y + v.h / 2 < b + pad / 2) (ls.get(v.line) || ls.set(v.line, []).get(v.line)).push(v); return [...ls.values()].sort((p, q) => p[0].y - q[0].y).map((l) => l.map((v) => v.t).join(" ")).join(" ").trim(); });
 }
 export const PASSES = process.env.OCR_PASSES ? JSON.parse(process.env.OCR_PASSES) : [[1, ""], [1, "", 0.85], [1.5, "", 0.7], [0.7, ""], [1, "bold"], [1.5, "bold"]];
-// Các cột giá trị của một nhãn: "Power" của Keypower có hai ô PRP | ESP.
-const colsOf = (row, block) => (row.key === "power" ? [[0.794, 0.874], [0.8755, 0.956]] : block.cols);
-// Đọc một tờ: { fields: { khoá: [chữ ô | null, …] }, bad: { khoá: lý do }, raw: { khoá: [bốn lượt đọc] } }.
+// Trung vị của các giá trị 0..255 (đếm tần suất).
+const median = (vals) => { const h = new Uint32Array(256); let n = 0; for (const v of vals) { h[v]++; n++; } let c = 0; for (let i = 0; i < 256; i++) { c += h[i]; if (c * 2 >= n) return i; } return 255; };
+const runsOf = (ok) => { const out = []; ok.forEach((v, i) => { if (!v) return; const r = out[out.length - 1]; if (r && r[1] === i - 1) r[1] = i; else out.push([i, i]); }); return out; };
+// Tông của bảng. Sáng (Keypower: nền hàng xám 239 / 221 xen kẽ, đường kẻ trắng ≥ 246, mực đen < 140); tối (hàng tiêu đề
+// "GENERATOR MODEL": nền 125, vạch chia 196..233 tuỳ tờ, chữ trắng; hàng điểm ảnh qua nét chữ có trung vị tới ~183).
+const TONES = {
+  light: { kind: (v) => (v >= 232 && v < 244 ? 1 : v > 200 && v < 232 ? 2 : 0), line: (v) => v >= 246, ink: (v) => v < 140 },
+  dark: { kind: (v) => (v > 100 && v < 190 ? 1 : 0), line: (v) => v >= 190, ink: (v) => v > 200 },
+};
+const toneOf = (b) => TONES[b.dark ? "dark" : "light"];
+// Dò lưới của một khối trên ảnh trang: { bands: [[y0, y1]] (dải cùng một nền = một hàng), lines: [[x0, x1]] (vạch chia dọc:
+// đường sáng hẹp ≤ 12 điểm ảnh chạy suốt các dải), left, right (mép trái / phải phần nền) } theo điểm ảnh, hoặc null khi không
+// thấy dải nào. Vùng dò: khung của khối nới nửa hàng trên / dưới và 3 % hai bên.
+export function gridOf(im, b) {
+  const t = toneOf(b), X0 = Math.max(0, Math.round((b.x[0] - 0.03) * im.w)), X1 = Math.min(im.w - 1, Math.round((Math.max(...b.cols.flat(), ...(b.rows.flatMap((r) => r.cols?.flat() ?? []))) + 0.03) * im.w));
+  const Y0 = Math.max(0, Math.round((b.y - b.pitch / 2) * im.h)), Y1 = Math.min(im.h - 1, Math.round((b.y + (b.n + 0.5) * b.pitch) * im.h));
+  const kinds = [];
+  for (let y = Y0; y <= Y1; y++) { const v = []; for (let x = X0; x <= X1; x += 2) v.push(im.d[y * im.w + x]); kinds.push(t.kind(median(v))); }
+  // Dải = các hàng điểm ảnh liền nhau cùng một loại nền (hai hàng kề nhau khác tông nền hoặc cách nhau bởi đường trắng). Khe
+  // ≤ 4 điểm ảnh giữa hai đoạn cùng loại là nét chữ chạy ngang (chữ trắng đậm của hàng tối), không phải đường kẻ: nối lại.
+  const bands = [], minH = 0.4 * b.pitch * im.h;
+  for (let y = 0; y < kinds.length; y++) { if (!kinds[y]) continue; const r = bands[bands.length - 1]; if (r && r.k === kinds[y] && r[1] >= y - 5) r[1] = y; else bands.push(Object.assign([y, y], { k: kinds[y] })); }
+  const ok = bands.filter(([a, c]) => c - a + 1 >= minH).map(([a, c]) => [a + Y0, c + Y0]);
+  if (!ok.length) return null;
+  const g = { X0, X1, tone: t, bands: ok };
+  Object.assign(g, linesIn(im, g, ok));
+  return g;
+}
+// Vạch chia dọc và mép nền trong các dải cho trước (cả khối, hoặc riêng một hàng: vạch chia PRP | ESP chỉ có ở hàng Power).
+export function linesIn(im, g, bands) {
+  const colMed = [];
+  for (let x = g.X0; x <= g.X1; x++) { const v = []; for (const [a, c] of bands) for (let y = a + 2; y <= c - 2; y += 3) v.push(im.d[y * im.w + x]); colMed.push(median(v)); }
+  const lines = runsOf(colMed.map(g.tone.line)).filter(([a, c]) => c - a + 1 <= 12).map(([a, c]) => [a + g.X0, c + g.X0]);
+  const bg = runsOf(colMed.map((v) => g.tone.kind(v) > 0));
+  return { lines, left: bg.length ? bg[0][0] + g.X0 : null, right: bg.length ? bg[bg.length - 1][1] + g.X0 : null };
+}
+// Cột thật của một ô theo khung [l, r] (tỉ lệ khổ): mép trái là vạch chia gần l nhất (trong 3,5 % bên trái tới 1,2 % bên phải),
+// mép phải là vạch chia hoặc mép nền gần r nhất (± 3 %). Khối có lưới mà thiếu vạch → null (không đọc theo khung).
+export function colOf(g, w, [l, r], grid = true) {
+  const L = l * w, R = r * w, mid = ([a, c]) => (a + c) / 2;
+  const lv = g.lines.filter((ln) => mid(ln) >= L - 0.035 * w && mid(ln) <= L + 0.012 * w).sort((p, q) => Math.abs(mid(p) - L) - Math.abs(mid(q) - L))[0];
+  const rv = [...g.lines.map((ln) => ({ at: ln[0], m: mid(ln) })), ...(g.right != null ? [{ at: g.right + 1, m: g.right + 1 }] : [])]
+    .filter((c) => Math.abs(c.m - R) <= 0.03 * w && c.m > (lv ? lv[1] : L) + 0.02 * w).sort((p, q) => Math.abs(p.m - R) - Math.abs(q.m - R))[0];
+  if (grid && (!lv || !rv)) return null;
+  return [lv ? lv[1] + 2 : L + 3, rv ? rv.at - 2 : R - 3];
+}
+// Ô bị cắt: có mực ở hai cột / hai hàng điểm ảnh sát mép ô (chữ chạy qua mép).
+export function inkTouches(im, [x0, y0, x1, y1], tone = TONES.light) {
+  x0 = Math.round(x0); y0 = Math.round(y0); x1 = Math.round(x1); y1 = Math.round(y1);
+  const ink = (x, y) => tone.ink(im.d[y * im.w + x]);
+  for (let y = y0; y <= y1; y++) for (const x of [x0, x0 + 1, x1 - 1, x1]) if (ink(x, y)) return x <= x0 + 1 ? "trái" : "phải";
+  for (let x = x0; x <= x1; x++) for (const y of [y0, y0 + 1, y1 - 1, y1]) if (ink(x, y)) return y <= y0 + 1 ? "trên" : "dưới";
+  return null;
+}
+const colsOf = (row, block) => row.cols ?? block.cols;
+// Đọc một tờ: { fields: { khoá: [chữ ô | null, …] }, bad: { khoá: lý do }, raw: { khoá: [các lượt đọc] }, grid: { khối: lưới } }.
 export async function readSheet(pdf, template, keep = null) {
   const T = TEMPLATES[template], dir = fs.mkdtempSync(path.join(os.tmpdir(), "ocr-sheet-"));
   try {
-    const ims = {}, labels = [], cells = [], bad = {}, fields = {}, raw = {};
+    const ims = {};
     for (const p of T.pages) {
       await run("pdftoppm", ["-r", String(DPI), "-gray", "-singlefile", "-f", String(p), "-l", String(p), pdf, path.join(dir, `p${p}`)]);
       ims[p] = pgm(fs.readFileSync(path.join(dir, `p${p}.pgm`)));
@@ -130,43 +187,71 @@ export async function readSheet(pdf, template, keep = null) {
         await run("pdftoppm", ["-r", String(DPI), "-gray", "-png", "-singlefile", "-f", String(p), "-l", String(p), "-x", String(x0), "-y", String(y0), "-W", String(x1 - x0), "-H", String(y1 - y0), pdf, path.join(keep, `b${j}-p${p}-x${x0}-y${y0}`)]);
       }
     }
-    const box = (b, i, [l, r]) => { const im = ims[b.page]; return [l * im.w + 3, (b.y + i * b.pitch) * im.h + 5, r * im.w - 3, (b.y + (i + 1) * b.pitch) * im.h - 4]; };
-    for (const b of T.blocks) for (let i = 0; i < b.n; i++) labels.push({ b, i, im: ims[b.page], box: box(b, i, b.x) });
-    (await readCells(labels, [1, ""], dir)).forEach((t, j) => { labels[j].t = t; });
-    for (const b of T.blocks) for (const row of b.rows) {
-      const want = plain(row.label), hit = labels.filter((l) => l.b === b).map((l) => ({ l, d: dist(plain(l.t), want) })).sort((x, y) => x.d - y.d);
-      if (hit[0].d > Math.max(1, want.length * 0.15) || (hit[1] && hit[1].d === hit[0].d)) { bad[row.key] = `không thấy nhãn (${hit[0].l.t})`; continue; }
-      colsOf(row, b).forEach((c, i) => cells.push({ key: row.key, i, form: row.key === "power" ? PAIR : row.form, im: ims[b.page], box: box(b, hit[0].l.i, c) }));
-    }
-    if (cells.length) {
+    return await readImages(ims, template, dir, keep);
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+}
+// Đọc từ ảnh trang đã có ({ số trang: { w, h, d } }); `dir` là thư mục tạm cho ảnh gửi Tesseract.
+export async function readImages(ims, template, dir, keep = null) {
+  const T = TEMPLATES[template], labels = [], cells = [], bad = {}, fields = {}, raw = {}, grids = {};
+  for (const [j, b] of T.blocks.entries()) {
+    const im = ims[b.page], g = gridOf(im, b); grids[j] = g;
+    if (!g) { for (const row of b.rows) bad[row.key] = "không thấy lưới bảng"; continue; }
+    // Hàng của khối: dải có tâm nằm trong khung khối.
+    const top = b.y * im.h, bottom = (b.y + b.n * b.pitch) * im.h, bands = g.bands.filter(([a, c]) => (a + c) / 2 >= top && (a + c) / 2 <= bottom);
+    const lc = colOf(g, im.w, b.x, false);
+    bands.forEach((band, i) => labels.push({ b, i, band, im, box: [Math.max(lc[0], (g.left ?? 0) + 4), band[0] + 3, lc[1], band[1] - 3] }));
+  }
+  if (labels.length) (await readCells(labels, [1, ""], dir)).forEach((t, j) => { labels[j].t = t; });
+  for (const [j, b] of T.blocks.entries()) for (const row of b.rows) {
+    if (!grids[j]) continue;
+    const want = plain(row.label), hit = labels.filter((l) => l.b === b).map((l) => ({ l, d: dist(plain(l.t), want) })).sort((x, y) => x.d - y.d);
+    if (!hit.length || hit[0].d > Math.max(1, want.length * 0.15) || (hit[1] && hit[1].d === hit[0].d)) { bad[row.key] = `không thấy nhãn (${hit[0]?.l.t ?? "khối không có hàng"})`; continue; }
+    const { band, im } = hit[0].l, g = grids[j], own = linesIn(im, g, [band]), gr = { ...g, lines: [...g.lines, ...own.lines] };
+    colsOf(row, b).forEach((c, i) => {
+      const col = colOf(gr, im.w, c, b.grid !== false), k = `${row.key}${i ? "#2" : ""}`;
+      if (!col) { (fields[row.key] ||= [])[i] = null; bad[k] = "không thấy vạch chia cột"; return; }
+      const box = [col[0], band[0] + 3, col[1], band[1] - 3], edge = inkTouches(im, box, g.tone);
+      if (edge) { (fields[row.key] ||= [])[i] = null; bad[k] = `mực chạm mép ${edge} của ô (ô bị cắt)`; return; }
+      cells.push({ key: row.key, i, form: row.form, im, box });
+    });
+  }
+  if (cells.length) {
       const passes = await Promise.all(PASSES.map((p) => readCells(cells, p, dir, keep))), s = (x) => x.replace(/\s+/g, "");
       cells.forEach((c, j) => {
         const all = passes.map((p) => p[j]), good = all.filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
         for (const x of good) votes.set(s(x), [...(votes.get(s(x)) || []), x]);
-        const top = [...votes.values()].sort((a, b) => b.length - a.length)[0];
-        const ok = top && (top.length >= 3 || (top.length === 2 && votes.size === 1));
+        // Nhận: ≥ 3 lượt giống nhau và không giá trị đúng dạng nào khác có ≥ 2 lượt; hoặc 2 lượt giống nhau, không giá trị khác.
+        const [top, second] = [...votes.values()].sort((a, b) => b.length - a.length);
+        const ok = top && ((top.length >= 3 && !(second?.length >= 2)) || (top.length === 2 && votes.size === 1));
         (raw[c.key] ||= [])[c.i] = all;
         (fields[c.key] ||= [])[c.i] = ok ? top[0] : null;
         if (!ok) bad[`${c.key}${c.i ? "#2" : ""}`] = all.every((x) => /^N\.?\/?A\.?$|^TB[DA]$/i.test(s(x))) ? "tờ ghi " + all[0] : `không đủ phiếu: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`;
       });
-    }
-    return { fields, bad, raw };
-  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  }
+  const frac = (g, im) => g && { bands: g.bands.length, lines: g.lines.map(([a, c]) => +((a + c) / 2 / im.w).toFixed(4)), left: +(g.left / im.w).toFixed(4), right: +(g.right / im.w).toFixed(4) };
+  const labelsOf = (b) => labels.filter((l) => l.b === b).map((l) => l.t);
+  return { fields, bad, raw, grid: Object.fromEntries(T.blocks.map((b, j) => [j, grids[j] && { ...frac(grids[j], ims[b.page]), labels: labelsOf(b) }])) };
 }
 
 const n1 = (s) => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return m ? Number(m[0]) : null; };
 const same = (a, b) => a != null && b != null && String(a).toUpperCase().replace(/[^A-Z0-9/]/g, "") === String(b).toUpperCase().replace(/[^A-Z0-9/]/g, "");
 // "N.A" / "NA" là không có công suất ở mức đó.
 const pairOf = (s) => { const t = String(s ?? "").replace(/\s+/g, ""); if (/^N\.?A\.?$/i.test(t)) return "NA"; const m = t.match(/^(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/); return m ? `${Number(m[1])}/${Number(m[2])}` : null; };
-// So tờ với trang web của chính máy đó. ok = mọi trường định danh khớp; `keep` = trường được nhận; `drop` = trường bỏ + lý do.
+// Mã động cơ đọc khác web CHỈ ở các chữ dễ lẫn của phông tờ (6 / 8 / B, G / GB): coi là chưa đọc được (để trống, web của
+// chính máy bù), không tính là lệch. Khác kiểu khác (G1 / G2, 2 / e…) vẫn là lệch và được liệt kê.
+const confKey = (s) => String(s).toUpperCase().replace(/[^A-Z0-9/]/g, "").replace(/GB/g, "G").replace(/[68B]/g, "8");
+export const confusable = (a, b) => a != null && b != null && !same(a, b) && confKey(a) === confKey(b);
+// So tờ với trang web của chính máy đó. ok = mọi trường định danh khớp; `keep` = trường được nhận; `drop` = trường bỏ + lý do;
+// `off` = trường định danh khác web (công suất khác web: Khoa 12/12/2026 lấy theo PDF, nên vẫn giữ ở `keep`, chỉ liệt kê).
 export function judge(sheet, web) {
-  const f = sheet.fields, one = (k) => f[k]?.[0] ?? null, drop = { ...sheet.bad }, off = [];
+  const f = sheet.fields, one = (k) => f[k]?.[0] ?? null, drop = { ...sheet.bad }, off = [], engConf = confusable(one("engine"), web.engine);
   const must = [["model", same(one("model"), web.model)], ["prime", pairOf(f.power?.[0]) != null && pairOf(f.power?.[0]) === pairOf(web.prime)], ["standby", pairOf(f.power?.[1]) != null && pairOf(f.power?.[1]) === pairOf(web.standby)],
-    ["hz", n1(one("hz")) != null && n1(one("hz")) === n1(web.hz)], ["engine", same(one("engine"), web.engine)], ["fuel", n1(web.fuel) == null || (n1(one("fuel")) != null && n1(one("fuel")) === n1(web.fuel))]];
+    ["hz", n1(one("hz")) != null && n1(one("hz")) === n1(web.hz)], ["engine", engConf || same(one("engine"), web.engine)], ["fuel", n1(web.fuel) == null || (n1(one("fuel")) != null && n1(one("fuel")) === n1(web.fuel))]];
   const got = { model: one("model"), prime: f.power?.[0], standby: f.power?.[1], hz: one("hz"), engine: one("engine"), fuel: one("fuel") };
   for (const [k, ok] of must) if (!ok) off.push({ key: k, sheet: got[k] ?? null, web: web[k] ?? null, why: got[k] == null ? drop[k] || drop[k === "standby" ? "power#2" : k === "prime" ? "power" : k] || "không đọc được" : "khác trang web" });
   const keep = {}; for (const [k, v] of Object.entries(f)) if (v.some((x) => x != null)) keep[k] = v;
   const no = (k, why) => { if (keep[k]) { delete keep[k]; drop[k] = why; } };
+  if (engConf) no("engine", `mã đọc "${one("engine")}" chỉ khác web "${web.engine}" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được`);
   // Tốc độ phải đúng tần số (4 cực: 50 Hz 1500, 60 Hz 1800; 2 cực gấp đôi).
   const hz = n1(web.hz), rpm = n1(one("rpm")); if (rpm && hz && rpm !== hz * 30 && rpm !== hz * 60) no("rpm", `${rpm} v/p không hợp ${hz} Hz`);
   for (const k of ["engPrime", "engStandby"]) { const m = String(one(k) ?? "").match(/\/\s*(\d{4})/); if (m && rpm && Number(m[1]) !== rpm) no(k, "tốc độ khác dòng Rated speed"); }
@@ -184,8 +269,10 @@ export function judge(sheet, web) {
   r("fuel100", 1, 1); r("fuelEsp", 1, 1.3); r("fuel75", 0.6, 0.95); r("fuel50", 0.35, 0.75);
   if (keep.fuel75 && keep.fuel50 && n1(one("fuel50")) >= n1(one("fuel75"))) { no("fuel75", "không lớn hơn mức 50 %"); no("fuel50", "không nhỏ hơn mức 75 %"); }
   // Kích thước: dài ≥ rộng; bản có vỏ không nhỏ / nhẹ hơn bản trần. Hai cột là một cặp: thiếu một thì bỏ cả dòng.
-  for (const k of ["length", "width", "height", "weight", "tank"]) if (keep[k] && keep[k].some((x) => x == null)) no(k, `chỉ đọc được một cột: ${sheet.raw?.[k]?.map((x) => x[1]).join(" | ")}`);
-  for (const k of ["length", "width", "height", "weight"]) if (keep[k] && n1(keep[k][1]) < n1(keep[k][0])) no(k, "bản có vỏ nhỏ hơn bản trần");
+  // Cột tờ ghi rõ NA / TBD thì cột kia vẫn nhận (ô NA để trống).
+  for (const k of ["length", "width", "height", "weight", "tank"]) if (keep[k] && keep[k].some((x, i) => x == null && !/^tờ ghi/.test(sheet.bad?.[`${k}${i ? "#2" : ""}`] ?? ""))) no(k, `chỉ đọc được một cột: ${sheet.raw?.[k]?.map((x) => x?.[1]).join(" | ")}`);
+  // Không áp cho chiều cao: bản trần đặt khung bồn dầu / ống xả có thể cao hơn vỏ (lượt thử 12/12: 9 tờ đọc đúng bị bỏ oan).
+  for (const k of ["length", "width", "weight"]) if (keep[k] && n1(keep[k][1]) < n1(keep[k][0])) no(k, "bản có vỏ nhỏ hơn bản trần");
   if (keep.length && keep.width && keep.length.some((v, i) => n1(v) < n1(keep.width[i]))) { no("length", "dài nhỏ hơn rộng"); no("width", "rộng lớn hơn dài"); }
   return { ok: !off.length, off, keep, drop };
 }
