@@ -33,7 +33,7 @@
     ["Bộ phận lắp kèm", ["engine_model", "alternator_model", "controller_model"]],
     ["Điện", ["power", "frequency", "voltage", "phases", "power_factor", "current", "freq_regulation", "voltage_adjust_range", "speed"]],
     ["Nhiên liệu", ["fuel", "fuel_100", "fuel_75", "fuel_50", "tank", "runtime"]],
-    ["Kích thước, khối lượng, độ ồn (theo bản trần / bản vỏ)", ["dimensions", "weight", "noise"]],
+    ["Kích thước, khối lượng, độ ồn (theo máy trần / máy có vỏ giảm thanh)", ["dimensions", "weight", "noise"]],
     ["Vận hành, phụ kiện", ["overload", "load_step", "iso8528_class", "ambient", "breaker", "battery", "standards"]],
   ];
   // Mức công suất: cùng chữ CAT_RATING của index.html (bảng "Các dòng bảng ghi model này", hồ sơ NCC); "continuous" có trong
@@ -41,11 +41,12 @@
   const RATING = { prime: "Liên tục (prime)", standby: "Dự phòng (standby)", rated: "Không ghi loại", continuous: "Liên tục (continuous)" };
   const RATING_ORDER = ["prime", "standby", "rated", "continuous"];
   const FUEL = { diesel: "Diesel", gas: "Khí", gasoline: "Xăng", dual: "Xăng + khí" };
-  // Bản trần / bản vỏ (cond.enclosure của spec-norm encOf): chữ trên màn.
-  const ENCLOSURE = { open: "Bản trần", enclosed: "Bản vỏ (cách âm)" };
+  // Máy trần / máy có vỏ giảm thanh (cond.enclosure của spec-norm encOf): chữ trên màn (Khoa 12/12/2026; khoá dữ liệu giữ open / enclosed).
+  const ENCLOSURE = { open: "Máy trần", enclosed: "Máy có vỏ giảm thanh" };
+  const ENC_NONE = "Không ghi máy trần hay máy có vỏ giảm thanh";
   const ENC_FIELDS = new Set(["dimensions", "weight", "tank", "noise"]);
   // Ghi chú thiếu (missing của bản chuẩn): câu đúng sự thật, không đoán.
-  const MISSING = { unit: "nguồn không ghi đơn vị", enclosure: "nguồn không ghi bản trần / vỏ", hz: "nguồn không ghi tần số", load: "nguồn không ghi mức tải",
+  const MISSING = { unit: "nguồn không ghi đơn vị", enclosure: "nguồn không ghi máy trần hay máy có vỏ giảm thanh", hz: "nguồn không ghi tần số", load: "nguồn không ghi mức tải",
     rating: "nguồn không ghi mức công suất", order: "nguồn không ghi thứ tự D × R × C", basis: "nguồn không ghi khối lượng tịnh / tổng", distance: "nguồn không ghi khoảng cách đo",
     voltage: "nguồn không ghi ở điện áp nào", ambiguous: "ô ghi nhiều số, chưa rõ số nào", "number-text": "chữ nguồn, chưa đọc ra số", enum: "chữ nguồn, chưa chuẩn hoá",
     confirm: "cần xác nhận", layout: "nguồn không ghi bố trí", number: "chưa đọc chắc được số" };
@@ -205,13 +206,13 @@
   // Dấu so sánh nguồn ghi (cond.op, cond.pm): "≥ ±5 %".
   const opText = (cond) => `${cond?.op ? `${cond.op} ` : ""}${cond?.pm ? "±" : ""}`;
   // Mỗi mục của bản chuẩn → một dòng hiện: { head (mức / bản), text (số + đơn vị), notes (điều kiện + thiếu), src }. Thứ tự: mức công
-  // suất, rồi bản trần → bản vỏ → không ghi bản (trường có điều kiện trần / vỏ), rồi thứ tự bản chuẩn.
+  // suất, rồi máy trần → máy có vỏ giảm thanh → không ghi (trường có điều kiện trần / vỏ), rồi thứ tự bản chuẩn.
   function itemsOf(fid, items, env = {}) {
     const list = (items || []).map((it, i) => {
       const cond = it.cond || {};
       let head = "";
       if (fid === "power" && it.value && typeof it.value === "object") head = RATING[it.value.rating] || String(it.value.rating || "");
-      else if (ENC_FIELDS.has(fid)) head = cond.enclosure ? ENCLOSURE[cond.enclosure] || cond.enclosure : (it.missing || []).includes("enclosure") ? "Không ghi bản" : "";
+      else if (ENC_FIELDS.has(fid)) head = cond.enclosure ? ENCLOSURE[cond.enclosure] || cond.enclosure : (it.missing || []).includes("enclosure") ? ENC_NONE : "";
       const unit = it.unit ? ` ${it.unit}` : "";
       const text = `${opText(cond)}${valueText(fid, it.value, env)}${unit}`;
       const notes = [
@@ -256,7 +257,7 @@
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
-  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, MISSING, joinKey, indexOf, facetsOf, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
+  const api = { FIELDS, SECTIONS, RATING, ENCLOSURE, ENC_NONE, MISSING, joinKey, indexOf, facetsOf, matches, sortRows, powerLines, listHtml, condText, valueText, itemsOf, detailHtml, shownCount, esc, num };
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

@@ -43,10 +43,22 @@ jobs:
           NCC="${BRANCH#ocr/}"; NCC="${NCC%-run}"
           [[ "$NCC" =~ ^[a-z0-9-]+$ ]] && [ -f "suppliers/sheet-templates/$NCC.json" ] || { echo "không có khung tờ cho '$NCC'"; exit 1; }
           echo "NCC=$NCC" >> "$GITHUB_ENV"
+      # Soát lần 2 #1494 N2: checkout lấy `github.sha` của lần push; lượt chờ trong `concurrency` chạy sau lượt trước nên phải kéo
+      # bản mới nhất của nhánh (có `_cho-soat.json` / `_dung.json` / kết quả lượt trước) ngay trước khi đọc tờ.
+      - name: Pull latest branch
+        run: |
+          git fetch -q --depth=1 origin "$BRANCH"
+          git checkout -q -B "$BRANCH" FETCH_HEAD
+          echo "đọc tờ trên $(git rev-parse HEAD) (push: ${{ github.sha }})"
       - name: Read sheets
         run: |
           mkdir -p "$RUNNER_TEMP/keep"
           node suppliers/ocr-sheets-run.mjs --ncc "$NCC" --queue "ocr-data/$NCC/queue.txt" --out "ocr-data/$NCC" --max "$MAX" --delay "$DELAY" --keep "$RUNNER_TEMP/keep"
+      # Chốt kiểm từng lượt (soát #1483): số tờ loại, ô nhận theo trường, nhãn lạ…, danh sách ô soát mắt; chạm điều kiện dừng thì
+      # ghi `_dung.json`, không thì `_cho-soat.json` (lượt kế chỉ đọc khi người soát xoá tệp). Xoá ảnh cắt không cần soát.
+      - name: Checkpoint
+        if: always()
+        run: node suppliers/ocr-sheets-gate.mjs --ncc "$NCC" --dir "ocr-data/$NCC" --run "${{ github.run_id }}" --keep "$RUNNER_TEMP/keep" --summary "$GITHUB_STEP_SUMMARY"
       - name: Commit results
         if: always()
         run: |
@@ -60,14 +72,16 @@ jobs:
           for i in 1 2 3 4; do (git pull -q --rebase -X theirs origin "$GITHUB_REF_NAME" || { git rebase --abort; false; }) && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 10)); done
           exit 1
       # Artifact không tải được từ container cloud (proxy chặn kho blob) nên ảnh cắt lên nhánh tạm riêng từng lượt
-      # `tmp/<ncc>-crops-<run>`: chỉ ảnh cắt khối bảng / ô, không có PDF hay ảnh nguyên trang. Đối chiếu xong thì xoá nhánh.
+      # `tmp/<ncc>-crops-<run>`: CHỈ ảnh PNG cắt một hàng bảng (`<khoá>-c<cột>-…png`) của các ô trong danh sách soát của chốt kiểm;
+      # không PDF, không ảnh nguyên trang / khối / đoạn chữ (soát #1483 N3). Đối chiếu xong thì xoá nhánh.
       - name: Cell crops for checking by eye
         if: always()
         env:
           TOKEN: ${{ github.token }}
         run: |
-          cd "$RUNNER_TEMP/keep" && [ -n "$(ls -A)" ] || exit 0
-          find . -name '*.html' -delete
+          cd "$RUNNER_TEMP/keep" 2>/dev/null || exit 0
+          find . -type f ! -regex '\./p[0-9]+/[A-Za-z0-9]+-c[0-9]+-p[0-9]+-x[0-9]+-y[0-9]+\.png' -delete
+          [ -n "$(find . -type f)" ] || exit 0
           git init -q && git checkout -q -b crops
           git config user.name "genbid-ocr[bot]" && git config user.email "genbid-ocr@users.noreply.github.com"
           git add . && git commit -q -m "Ảnh cắt OCR $NCC lượt ${{ github.run_id }} (tạm, xoá sau khi đối chiếu)"
