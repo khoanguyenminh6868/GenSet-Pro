@@ -1,0 +1,471 @@
+{
+ "id": "mahindra-powerol",
+ "at": "2026-12-12T15:48:56.148Z",
+ "sites": [
+  "https://www.mahindrapowerol.com/"
+ ],
+ "models": 3,
+ "have": {
+  "model": 3,
+  "power": 3
+ },
+ "perSite": [
+  {
+   "site": "https://www.mahindrapowerol.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 38,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 13
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 8,
+ "pdf": [
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/400-625-kva-leaflet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6354172
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/industrial-engines.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 7072993
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/bsiv-cev.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1183344
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/seahawk-marine-leaflet.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4303148
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/5kva-leaflet.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 486373
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/250-320-kva.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6197304
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/125kva-gas.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3281736
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/dg-5kva-leaflet-ctoc.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 4172443
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/10kva-75kva.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3021552
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/10-200kvaleaflet.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 3611684
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/125kva_leaflet_4cylinder.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2547648
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/82.5kva-200kvaleaflet-international.pdf",
+   "kind": "to-may",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 2706095
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/285-315-kva-gas-genset.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 1730194
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/285-315-kVA-gas-genset.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1730194
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/125Kva-gas.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3281736
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/PowerolProductbrochure-10kVA-200kVA.PDF",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3611684
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/0809/Single%20Page_All%20Range_5%20kVA%20to%20320kVA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/10-650kva.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3771015
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/10-200kVALEAFLET.PDF",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3611684
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/125kVA_LEAFLET_4CYLINDER.PDF",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2547648
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/10KVA-to-20KVA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6199511
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/cpcb-all-range.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 8992523
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/construction.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8929701
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/hospitability.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7564343
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/75KVA-to-200KVA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11335992
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/125kva.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8851842
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/10-650kVA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3771015
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/HkVA-250-320kVA-BROCHURE.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 6523485
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/lkva-10-82.5kVA-BROCHURE.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 4961295
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/MkVA-100-200kVA-BROCHURE.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 3321333
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/all-range5kVA-320kVA.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 12935380
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/TWIN%20GENSET_525kva-650kva.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 8633746
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/TWIN-GENSET.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11039678
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/1010-1250kVA.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/mlt-leaflet.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 7385595
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/1010kVA-1250kVA-brochure.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 79977731
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/ESS-broucher/ESS%20Brochure_F_4%20SEPT_.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/Fire%20Fighting%20Brochure_4%20pgs_Final%20copy%201.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1241859
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/400-625-kva-leaflet.pdf",
+   "kind": "to-may",
+   "from": "https://www.mahindrapowerol.com/download-brochure.html",
+   "size": 6354172,
+   "pages": 2,
+   "producer": "Corel PDF Engine Version 14.0.0.567",
+   "creator": "CorelDRAW",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Corel PDF Engine Version",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/5kva-leaflet.pdf",
+   "kind": "to-may",
+   "from": "https://www.mahindrapowerol.com/download-brochure.html",
+   "size": 486373,
+   "pages": 2,
+   "producer": "Microsoft® PowerPoint® for Office 365",
+   "creator": "Microsoft® PowerPoint® for Office 365",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Microsoft® PowerPoint® for Office",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/pdf/industrial-engines.pdf",
+   "kind": "catalogue",
+   "from": "https://www.mahindrapowerol.com/industrial-engine-overview.html",
+   "size": 7072993,
+   "pages": 4,
+   "producer": "Corel PDF Engine Version 14.0.0.567",
+   "creator": "CorelDRAW",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Corel PDF Engine Version",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.mahindrapowerol.com/gensets/gas-gensets-25-125kva.html",
+   "name": "10.5 kVA / 15 kVA / 20 kVA / 25 kVA / 100 kVA / 125 kVA Gas Genset",
+   "rows": 41,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "tank",
+    "noise",
+    "fuel_100",
+    "genset_type",
+    "brand",
+    "phases",
+    "power_factor",
+    "current",
+    "frequency",
+    "dimensions",
+    "weight",
+    "fuel_75",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/gensets/gensets-20-25kva.html",
+   "name": "GENSET - 20 kVA / 22.5 kVA / 25 kVA",
+   "rows": 31,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "tank",
+    "noise",
+    "fuel_100",
+    "genset_type",
+    "brand",
+    "frequency",
+    "phases",
+    "power_factor",
+    "current",
+    "dimensions",
+    "weight",
+    "fuel_75"
+   ]
+  },
+  {
+   "url": "https://www.mahindrapowerol.com/gensets/gensets-400-625kva.html",
+   "name": "GENSETS - 400 kVA / 500 kVA / 625 kVA",
+   "rows": 30,
+   "matched": false,
+   "fields": [
+    "power",
+    "voltage",
+    "tank",
+    "noise",
+    "fuel_100",
+    "genset_type",
+    "brand",
+    "phases",
+    "power_factor",
+    "current",
+    "frequency",
+    "dimensions",
+    "weight",
+    "fuel_75",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 44,
+  "404": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 1,
+ "webNewExamples": [
+  "CURRENTA1PHASE3PHASE"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 11,
+  "voltage": 11,
+  "tank": 11,
+  "noise": 11,
+  "fuel_100": 11,
+  "genset_type": 11,
+  "brand": 11,
+  "phases": 11,
+  "power_factor": 10,
+  "current": 9,
+  "frequency": 11,
+  "dimensions": 11,
+  "weight": 11,
+  "fuel_75": 10,
+  "standards": 4,
+  "battery": 1
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

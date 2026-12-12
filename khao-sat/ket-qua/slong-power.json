@@ -1,0 +1,272 @@
+{
+ "id": "slong-power",
+ "at": "2026-12-12T14:52:47.712Z",
+ "sites": [
+  "https://www.slongpower.com/"
+ ],
+ "models": 13,
+ "have": {
+  "model": 13,
+  "power": 4,
+  "fuel": 13,
+  "tank": 13,
+  "dimensions": 13,
+  "weight": 13,
+  "noise": 13,
+  "voltage": 9,
+  "fuel_75": 9,
+  "power_factor": 2
+ },
+ "perSite": [
+  {
+   "site": "https://www.slongpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 1734,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 952,
+ "productPagesMatched": 212,
+ "ourModelsOnWeb": 13,
+ "tablePages": 410,
+ "pdf": [
+  {
+   "url": "https://www.slongpower.com/uploads/36063/files/202510-gas-generator-catalog--SLONG.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 5798089
+  },
+  {
+   "url": "https://www.slongpower.com/Content/upload/PDF/2022866907/SLONG-Generator-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 9245743
+  },
+  {
+   "url": "https://www.slongpower.com/Content/upload/PDF/2022866907/SLONG-Water-Pump-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 23272195
+  }
+ ],
+ "probes": 12,
+ "samples": [
+  {
+   "url": "https://www.slongpower.com/uploads/36063/files/202510-gas-generator-catalog--SLONG.pdf",
+   "kind": "catalogue",
+   "from": "https://www.slongpower.com/catalog",
+   "size": 5798089,
+   "pages": 12,
+   "producer": "Adobe PDF library 9.90",
+   "creator": "Adobe Illustrator CS5",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.slongpower.com/Content/upload/PDF/2022866907/SLONG-Generator-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "https://www.slongpower.com/catalog",
+   "size": 9245743,
+   "pages": 8,
+   "producer": "Corel PDF Engine Version 15.0.0.486",
+   "creator": "CorelDRAW X5",
+   "fonts": 15,
+   "chars": 9321,
+   "perPage": 1165,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "noise",
+    "standards",
+    "fuel",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "tank",
+    "weight",
+    "dimensions",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "pf",
+     "disp",
+     "start",
+     "tank",
+     "voltage",
+     "weight",
+     "dims",
+     "fuel",
+     "noise",
+     "bore"
+    ],
+    "producer": "Corel PDF Engine Version",
+    "sig": "7a657ee8"
+   }
+  },
+  {
+   "url": "https://www.slongpower.com/Content/upload/PDF/2022866907/SLONG-Water-Pump-Catalog.pdf",
+   "kind": "catalogue",
+   "from": "https://www.slongpower.com/catalog",
+   "size": 23272195,
+   "pages": 8,
+   "producer": "",
+   "creator": "",
+   "fonts": 16,
+   "chars": 9827,
+   "perPage": 1228,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "fuel_100",
+    "noise",
+    "standards",
+    "tank",
+    "weight",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "disp",
+     "engType",
+     "start",
+     "weight",
+     "dims",
+     "bore",
+     "tank"
+    ],
+    "producer": "",
+    "sig": "c5a9c68b"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.slongpower.com/silent-generators/silent-lp-ng-gasoline-generator/10kw-generator-set-cng-lng-lpg-generators.html",
+   "name": "10KW Generator Set CNG/LNG/LPG Generators Silent Generators Set Industrial Power Equipment",
+   "rows": 30,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "noise",
+    "standards",
+    "voltage",
+    "phases",
+    "frequency",
+    "fuel",
+    "power_factor",
+    "dimensions",
+    "weight",
+    "current",
+    "tank",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.slongpower.com/silent-generators/silent-lp-ng-gasoline-generator/generac-residential-home-standby-power-dual.html",
+   "name": "Generac Residential Home Standby Power Dual Fuel Petrol LPG Gas Generator",
+   "rows": 28,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "noise",
+    "standards",
+    "voltage",
+    "phases",
+    "frequency",
+    "fuel",
+    "power_factor",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.slongpower.com/silent-generators/silent-lp-ng-gasoline-generator/generac-type-residential-dual-fuel-petrol-and.html",
+   "name": "Generac Type Residential Dual Fuel Petrol And LPG Gas Generator",
+   "rows": 28,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "noise",
+    "standards",
+    "voltage",
+    "phases",
+    "frequency",
+    "fuel",
+    "power_factor",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1734,
+  "404": 153,
+  "502": 1,
+  "timeout": 19
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 3,
+ "webNewExamples": [
+  "RUNNINGTIME50LOAD",
+  "NOISELEVELAT7M",
+  "NOISELEVELAT7MDBA"
+ ],
+ "maybeLinks": 12,
+ "productFieldPages": {
+  "genset_type": 952,
+  "power": 952,
+  "noise": 952,
+  "standards": 952,
+  "voltage": 952,
+  "phases": 952,
+  "frequency": 798,
+  "fuel": 310,
+  "power_factor": 465,
+  "dimensions": 774,
+  "weight": 846,
+  "current": 97,
+  "tank": 843,
+  "fuel_100": 346,
+  "brand": 221,
+  "made_in": 53,
+  "fuel_50": 42,
+  "overload": 189,
+  "breaker": 77,
+  "fuel_75": 105,
+  "battery": 93,
+  "ambient": 1
+ },
+ "stopped": false,
+ "minutes": 56,
+ "done": true
+}
