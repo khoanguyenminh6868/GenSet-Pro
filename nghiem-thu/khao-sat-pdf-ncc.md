@@ -1,6 +1,6 @@
 # Khảo sát PDF / trang sản phẩm mọi NCC (Khoa 12/12/2026) — kết quả toàn bộ
 
-**Kết luận.** Đọc lại web của 367 NCC (mọi NCC có website trừ keypower); xong 366, aksa-power đang chạy lại (lỗi script).
+**Kết luận.** Đọc lại web của 367 NCC (mọi NCC có website trừ keypower); xong cả 367 (aksa-power lỗi script 2 lần, xếp vào nhóm không làm được).
 Ước bù được ≈ 230 nghìn ô thông số bắt buộc: ≈ 128 nghìn từ PDF (69 NCC), ≈ 102 nghìn chỉ từ trang web (93 NCC).
 150 NCC đọc được nhưng không bù được gì; 55 NCC không đọc được (403 / CAPTCHA / robots / không kết nối).
 PDF gần như toàn tờ có lớp chữ: chỉ ≈ 930 tờ (≈ 8 %) phải OCR, dồn ở 17 NCC. Mẫu bố cục là RIÊNG từng NCC
@@ -41,7 +41,7 @@ PR: không (nhánh khảo sát, không merge). Không đổi suppliers/, không 
 - **Chỉ đọc được trang chủ, không thấy link sản phẩm (18):** airman, aotesai-jiangsu, bertoli, cgen-alternator, epower-fuan, hanma-tech, hatz,
   jakson, john-deere-power, kerui-gas, leroy-somer-fuzhou, lingdong-hunan, pingchang-yangzhou, powerlink-shanghai, scania-engines, smartgen,
   wacker-neuson, weiman-fujian — trang dựng bằng JS hoặc link sang miền khác; tổng 157 model, đa số không phải nhà lắp tổ máy.
-- **Lỗi script (1):** aksa-power ("Invalid string length"), đang chạy lại lần 2 có ghi vết lỗi; lỗi tiếp thì xếp hẳn vào đây.
+- **Lỗi script (1):** aksa-power: lỗi "Invalid string length" 2 lần (vết lỗi: `JSON.stringify` lúc ghi kết quả, dòng 352 của `khao-sat-pdf.mjs`; có lẽ kết quả quá lớn, chưa kiểm chứng). Muốn làm thì sửa script ghi kết quả gọn hơn rồi chạy lại riêng NCC này.
 
 **Đọc được nhưng 0 ô (150 NCC, 1.730 model):** 87 NCC có trang sản phẩm nhưng không ghi trường mình thiếu hoặc model của mình không
 có trên web (vd. yanan-power: 447 model lấy từ nguồn khác, 0 có trên site); 47 NCC không thấy trang sản phẩm tổ máy; 16 NCC bị

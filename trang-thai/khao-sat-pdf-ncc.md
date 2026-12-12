@@ -1,4 +1,4 @@
-- 2026-12-12T20:50Z: XONG khảo sát 366 / 367 NCC (mọi NCC có website trừ keypower); aksa-power đang chạy lại (lỗi script), xong sẽ cập nhật 1 dòng.
+- 2026-12-12T22:25Z: XONG khảo sát 367 / 367 NCC (mọi NCC có website trừ keypower); aksa-power lỗi script 2 lần → nhóm không làm được. Chuỗi Actions đã dừng.
 - Báo cáo: nghiem-thu/khao-sat-pdf-ncc.md (+ .tsv, mỗi NCC một dòng, cột `dot`). Ước bù ≈ 230 nghìn ô: PDF 69 NCC ≈ 128 nghìn, web 93 NCC ≈ 102 nghìn.
 - PDF gần như toàn chữ: ≈ 930 tờ phải OCR (17 NCC). Mẫu bố cục riêng từng NCC → 6 đợt theo kiểu nguồn; đợt 1 (14 NCC, 68 nghìn ô) ≈ 5,5 giờ.
 - Không làm được: 55 NCC (403: 16, CAPTCHA: 3, robots: 2, không kết nối: 15, chỉ trang chủ: 18, lỗi script: 1); 150 NCC đọc được nhưng 0 ô.
