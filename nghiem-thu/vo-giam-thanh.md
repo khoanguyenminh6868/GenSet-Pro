@@ -5,23 +5,22 @@
   "Bản trần" → **"Máy trần"**, "Bản vỏ (cách âm)" → **"Máy có vỏ giảm thanh"**, "Không ghi bản" → **"Không ghi máy trần hay máy có vỏ giảm thanh"**;
   ghi chú thiếu "nguồn không ghi máy trần hay máy có vỏ giảm thanh" (tab Tổ máy, hồ sơ NCC, `spec-std.js`); lý do "Code chưa so" của Gợi ý cấu hình
   ("là số của máy trần" / "là số của máy có vỏ giảm thanh" thay chữ khoá trơ "bản open" / "bản enclosed"). Khoá dữ liệu `open` / `enclosed` và chữ nguồn không đổi.
-- **PR 2 #1519** (nháp, nhánh `claude/vo-giam-thanh-doc`, SHA fd7ba67b = c795a6f5 + gộp main fae41787 + nhãn genset_type; CI suppliers / web / spec-diff / server xanh):
+- **PR 2 #1519** (nháp, nhánh `claude/vo-giam-thanh-doc`, SHA 4d1e9bdd0b7a94bb554bd78a257d55419e21e1bd (gộp main fae41787 + nhãn genset_type + dropspec SV500); CI suppliers / web / spec-diff / server xanh):
   đọc 4 bố cục bằng danh sách TƯỜNG MINH `ENC_LAYOUTS`, chỉ thêm `encSpecs` (bản chuẩn). Bản chuẩn: **1.650 giá trị thêm, 0 mất**, 40 giá trị cũ
   đổi (39 kích thước chỉ thêm `enclosure: open`, 1 khối lượng giữ số, đổi `src` sang dòng sớm hơn ghi cùng số); 9.886 / 9.890 doc y hệt; model có đủ
   hai bản **2.347 → 2.743** (shunfeng +71, rise +33, long-gen +30, xinhengxin +262). Truy nguồn 1.650 / 1.650 đúng ô, đúng tiêu đề.
-- **PR 3 #1520** (nháp, nhánh `claude/vo-giam-thanh-goi-y`, SHA f75998a8 (mã 393a37a0 + gộp nhánh PR 2), **xếp trên #1519**: base = nhánh PR 2; CI suppliers / server xanh): `khoaRules` so khối lượng /
+- **PR 3 #1520** (nháp, nhánh `claude/vo-giam-thanh-goi-y`, SHA 70bf18206f186c398397c0d839ee2ce428a0117f (mã 393a37a0 + gộp nhánh PR 2), **xếp trên #1519**: base = nhánh PR 2; CI suppliers / server xanh): `khoaRules` so khối lượng /
   kích thước / độ ồn với ĐÚNG bản HSMT đòi; nguồn chỉ có số bản kia → "xác nhận khi đặt hàng", không mượn số. **Top 30 do-gop main ↔ nhánh: 1.016 / 1.016
   lượt giống từng byte** (892 gói, cùng bidhist + cn, 0 lỗi): không dòng vào / ra / đổi hạng (`candidates` không đọc ba trường này; `khoaRules` chạy sau agent).
 
 **Câu cần Khoa quyết (kèm đề xuất):**
 1. ~~Nhãn `genset_type`~~ ĐÃ LÀM (Khoa duyệt qua điều phối 12/12): "Loại máy (máy trần / máy có vỏ giảm thanh, cố định / di động)" ở `spec-fields.json` + `web/to-may.js`, commit riêng fd7ba67b trong #1519; bộ tìm giá trị một nguồn chỉ dùng id / key / type, không dùng chữ nhãn; doc bản chuẩn không chứa nhãn (hash không đổi).
-2. shunfeng n101 SV500: ô khối lượng máy trần "41149" kg (máy có vỏ 6480, SV450 cùng bảng 3555): gần như chắc gõ thừa số. Giá trị MỚI do PR 2 đưa vào
-   bản chuẩn (chữ nguồn đúng là 41149). Đề xuất: ngoại lệ dòng `dropspec` weight riêng dòng này (`encLayouts` tôn trọng `ROW_EXCEPTIONS`), không sửa số.
-3. Ô container: shunfeng SP-480…SP-1364 ô kích thước máy có vỏ "20′/40′标准集装箱" không đọc, nhưng khối lượng cùng tiêu đề "静音机组…重量" (7.848–17.520 kg)
+2. ~~SV500 41149 kg~~ ĐÃ LÀM (Khoa quyết 12/12): `dropspec` tường minh shunfeng n101 SV500 `keys: ["weight"], builds: ["open"]` (dropspec nay nhận `builds`: chỉ bỏ giá trị của bản đó); bản chuẩn bỏ trống khối lượng máy trần, giữ 6480 kg máy có vỏ; test trong `vo-giam-thanh-bo-cuc.test.mjs`. Bản chuẩn: 1.650 → 1.649 giá trị thêm.
+3. ~~Ô container~~ Khoa quyết GIỮ (12/12), không đổi gì: shunfeng SP-480…SP-1364 ô kích thước máy có vỏ "20′/40′标准集装箱" không đọc, nhưng khối lượng cùng tiêu đề "静音机组…重量" (7.848–17.520 kg)
    VẪN đọc là khối lượng máy có vỏ (8 dòng); long-gen tương tự (khối lượng cạnh "40HQ" / "20\" container"), đúng brief (c). Đó là khối lượng máy
    đặt trong container, không phải vỏ cách âm riêng. Đề xuất: giữ (chữ nguồn), như soát #1498 câu 2.
 
-4. (PR 3) Các quy tắc tôi tự đặt trong `buildAsked` / `khoaRules` — đề xuất giữ cả, Khoa duyệt:
+4. (PR 3) Các quy tắc tôi tự đặt trong `buildAsked` / `khoaRules` — ĐIỀU PHỐI ĐÃ NHẬN CẢ 8 (12/12):
    a. Bản HSMT đòi đọc từ CHÍNH mục + mục "Vỏ cách âm" (canopy) + "Loại tổ máy" (genset_type); không đọc các mục khác (vd "Cấp bảo vệ vỏ IP23" của đầu phát).
    b. Chữ "máy có vỏ": "vỏ" + cách âm / giảm âm / giảm thanh / chống ồn, canopy, soundproof, sound attenuated, silent type. "giảm âm" / "cách âm" KHÔNG kèm "vỏ"
       không tính (bộ giảm âm ống xả, phòng cách âm); riêng đường cũ vẫn giữ luật cũ của chính mục ("cách âm" trơ).
