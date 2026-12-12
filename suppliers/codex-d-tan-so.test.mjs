@@ -43,6 +43,21 @@ test("hạng ghim của luật B và lượt Đồng bộ cũng không đưa má
   for (const opts of [{ pinTop: 1 }, { pinTop: 5 }, { sync: {} }, { origin: "all" }]) assert.equal(ids(run(SILENT, {}, opts).top).at(-1), "a-60", JSON.stringify(opts));
 });
 
+test("mã Baudouin đuôi /6 (bản 60 Hz) mà dòng không ghi Hz cũng xếp sau; đuôi /5 thì không (soát #1463 lần 2, N1)", () => {
+  const two = (code) => [sup("a-code", "Gensets", `| G-1 | 550 | 440 | ${code} | HCI544F |`), list[1], list[2]];
+  const go = (code, over = {}) => {
+    process.env.GENBID_STD_ENGINE = "0";
+    const L = two(code), hints = { ...hintsOf(SILENT), engineMakes: [], altMakes: [], ctrlMakes: [], ctrlModels: [], ...over };
+    return candidates(C.build(L), { value: 550, unit: "kVA" }, hints, { suppliers: L, origin: "cn", cn: cnSuppliers(L) });
+  };
+  assert.equal(ids(go("6M33G660/6", { freqSilent: false }).top)[0], "a-code", "ca thử phải đứng đầu khi không có luật");
+  const R = go("6M33G660/6");
+  assert.equal(ids(R.top).at(-1), "a-code");
+  assert.equal(R.top.length, 3);
+  assert.equal(rowOf(R, "a-code").silent60, true);
+  assert.equal(ids(go("6M33G660/5").top)[0], "a-code");
+});
+
 test("HSMT nêu 60 Hz hoặc 50/60 Hz: không xếp sau theo luật này", () => {
   for (const text of ["Máy phát 550 kVA, tần số 50/60 Hz", "Máy phát 550 kVA, tần số 60 Hz", "Máy phát 550 kVA, tần số 60 (Hz)"]) {
     const a = rowOf(run(text), "a-60");

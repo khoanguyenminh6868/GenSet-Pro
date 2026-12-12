@@ -2823,7 +2823,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // HSMT không nêu tần số (Khoa 10/12/2026; IB2200094981 sanq KTA19G3 60 Hz từng lên hạng 1): máy 60 Hz không bị loại, chỉ đứng
       // sau mọi dòng khác (`late`). ĐIỂM giữ nguyên: trừ điểm đẩy dòng xuống dưới 0, rơi khỏi cấu hình ghép (soát #1463).
       // Tần số của CHÍNH dòng (ô tần số, cột tốc độ, tên kaihua "-60"), không theo NCC khác.
-      const silent60 = !!hints.freqSilent && (hzOfRow(u) || hzOfName(u)) === 60;
+      const silent60 = !!hints.freqSilent && (hzOfRow(u) || hzOfName(u) || hzOfCode(e)) === 60;
       if (silent60) why.push("máy 60 Hz, HSMT không nêu tần số (mặc định 50 Hz): xếp sau");
       const byTwin = (ruled.includes("cyl") && !srcOf.cyl?.std && borrowed.some((f) => f.key === "cyl")) || ((ruled.includes("disp") || ruled.includes("maxDisp")) && !srcOf.disp?.std && !srcOf.maxDisp?.std && borrowed.some((f) => f.key === "disp" || f.key === "bore")) || ((hzV?.kind === "makerList" || hzV?.kind === "only50") && twinUses.some(hzOfRow));
       if (byTwin) why.push(`có dùng số của mã ${caretTwin(e.key)} (mã cùng gốc, khác dấu "^")`);
