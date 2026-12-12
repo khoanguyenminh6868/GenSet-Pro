@@ -72,3 +72,8 @@ phải gộp `main` lại (giữ cả hai). Đã làm theo đính chính (11:00 
 - Test (cả hai nhánh, sau gộp main 94aef01b): `web/test` 313 / 313 (#1497), 311 / 311 (#1501), `web/api` 230 / 230, `bot` 248 qua + 1 bỏ qua, 0 lỗi
   (#1501), Playwright investor* + back-link + mobile + smoke 66 / 66 (#1497), 65 / 65 (#1501), gồm ca "quay về" của #1507.
 - Không chạy gì vào muasamcong. Lưu ý quy tắc: phiên này vẫn dùng python heredoc để sửa vài tệp (trái PHIEN-CON.md), đã kiểm lại bằng test.
+- **Thêm theo điều phối (Khoa duyệt 12/12/2026): chủ đầu tư là cá nhân, #1501 đầu `09ff7a51`.** `investorIsIndividual` (sync-pure.js) nhận biết bằng `idTypes`
+  (khác `TAX_CODE`) hoặc loại hình dịch qua danh mục bắt đầu bằng "Cá nhân"; thiếu cả hai → không coi là cá nhân; mã z… / tên giống người không đoán. Cá nhân:
+  không mở chi tiết nếu dòng danh sách đã cho biết, không ghi `investor/<mã>`, log không in mã; đánh dấu "đã xem" bằng HMAC-SHA256 (khoá bot, 16 hex) ở `investorround.skipped`,
+  không lưu mã. Hạn chế: GIÁ TRỊ `idTypes` của cá nhân chưa đo trên trang thật (mọi giá trị ≠ TAX_CODE tính là cá nhân); mã lỗi vào `tried` trước khi xác định được vẫn lưu theo mã như trước.
+  Test +2 ca dữ liệu giả (bot 250 qua, web 316).
