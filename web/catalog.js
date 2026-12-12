@@ -375,6 +375,43 @@
     ["phase", "genset", "Số pha", /phase|wire|相数/i, null, /^[13]$|[13]\s*-?\s*(ph|phase|相)|\d\s*-?\s*wire|three|single|三相|单相/i],
     ["controller", "genset", "Bộ điều khiển", /^(controller|control\s*(module|panel)|控制器)\s*(model|type|brand)?\s*[:：]?$/i, null, /[a-z]{2,}\s?-?\d{3,}/i],
   ];
+  // Trường Khoa duyệt 12/12/2026 (them-truong-chuan; spec-fields.json): khí xả, khí nạp, gió làm mát của động cơ, công suất đề, dòng sạc
+  // ắc quy, dải chỉnh điện áp đầu phát. Nhãn khớp HẸP và được xét TRƯỚC mọi mẫu cũ (và trước bộ chặn nhãn "power / capacity" của
+  // specKeyOf: "Max Back Pressure at Standby Power"), nên chỉ nhận nhãn mà khoá cũ không đọc ra số. Nhãn khoá cũ đang đọc ra số thì
+  // loại khỏi mẫu (giữ y như trước): "Cooling Air Flow" trơn (đầu phát airflow), "电压调整范围： Voltage regulation range" (vreg),
+  // "Starting motor capactiy (V.kw)" (start), 排气量 (dung tích). Không lẫn: khí xả ↔ khí nạp ↔ gió két nước ↔ gió làm mát đầu phát;
+  // dải chỉnh ↔ ổn định / dao động điện áp. Khoá MỀM (SOFT_KEYS): ô không đúng dạng thì bỏ khoá, lượt đọc đi tiếp như trước.
+  // Giá trị giữ chữ nguồn; spec-norm đọc số + đơn vị nguồn ghi (m³/min, L/s, kPa, mbar, °C, kW, CV, A, %), không quy đổi.
+  const FIG = String.raw`[≤<≥>≧≦~≈约]?\s*[±]?\s*\d+(?:[.,]\d+)?`;
+  const FLOW_U = String.raw`(?:m\s*[3³]\s*\/\s*(?:min|h|hr|s|sec)|l\s*\/\s*(?:s|sec|min)|lit(?:re|er)s?\s*\/\s*(?:s|sec)|cfm|kg\s*\/\s*h)`;
+  const FLOW_OK = new RegExp(String.raw`^${FIG}\s*${FLOW_U}?\.?\s*(?:[(（]\s*\d+(?:[.,]\d+)?\s*(?:cfm|${FLOW_U})?\s*[)）])?$`, "i");
+  const NEW_SPECS = [
+    ["exhTemp", "engine", "Nhiệt độ khí xả", /exhaust\s*(?:gas\s*)?temp|排气温度|排烟温度/i, /recircul|after\s*-?\s*treat|fluid|egr|alarm|sensor|detect|enabled|controller|lamp|input|\bain\d|\baif\b|spn|warn|shut|high|left|right|bank|\bsystem\b/i,
+      new RegExp(String.raw`^${FIG}(?:\s*\/\s*\d{2,4})?\s*(?:°\s*c|℃|ºc|°)?\s*(?:[(（]\s*(?:℃|°\s*c|\d{2,4}(?:[.,]\d+)?\s*(?:°\s*f)?)\s*[)）])?$`, "i")],
+    ["exhFlow", "engine", "Lưu lượng khí xả", /exhaust\s*(?:gas\s*)?(?:mass\s*)?flow|排气流量|排烟(?:流)?量/i, /fluid|rate\b|after\s*-?\s*treat|spn|bellows|restrict|resist|back|pressure|temp/i, FLOW_OK],
+    ["backPress", "engine", "Áp suất ngược khí xả cho phép", /back\s*-?\s*pressure|背压|排气阻力/i, /fuel|\boil\b|water|coolant|intake|cleaner|filter|alarm|sensor/i,
+      new RegExp(String.raw`^${FIG}\s*(?:kpa|mbar|mm\s*h\s*2\s*o|mm\s*wc|in\.?\s*h\s*2\s*o|in\.?\s*hg|pa|bar)?\s*(?:[(（]\s*(?:kpa|\d+(?:[.,]\d+)?\s*(?:in\.?\s*hg|in\.?\s*h\s*2\s*o|kpa|mbar)?)\s*[)）])?$`, "i")],
+    ["intakeAir", "engine", "Lưu lượng khí nạp", /(?:intake|combustion|induction|inlet)\s*air\s*-?\s*(?:flow|volume|consumption|requirement)|air\s*intake\s*flow|进气流量|进气量|燃烧空气(?:流)?量/i, /restrict|resist|temp|pressure|mass\s*flow\s*rate|filter|cleaner|alarm|sensor/i, FLOW_OK],
+    ["coolAir", "engine", "Lưu lượng gió làm mát", /radiator\s*(?:cooling\s*)?(?:fan\s*)?air\s*-?\s*(?:flow|volume)|(?:radiator|cooling)\s*fan\s*air\s*-?\s*(?:flow|volume)|^fan\s*air\s*-?\s*flow|散热器风量|水箱风量/i, /alternator|generator|\balt\b|restriction\s*(?:to|on)|resist|pressure|external|available|exhaust|intake|combustion|发电机/i, FLOW_OK],
+    ["starterKw", "engine", "Công suất đề", /^(?:starter|starting)\s*(?:motor\s*)?(?:power|output|capacity)\b|^cranking\s*motor\s*(?:power|output)|(?:起动|启动)(?:机|电机|马达)功率/i, /time|delay|relay|battery|direct|\bmax|\(\s*v\s*[-./]\s*kw|voltage|current/i,
+      /^\d+(?:[.,]\d+)?\s*(?:kw|cv|hp|ps)?$/i],
+    ["chargeA", "engine", "Dòng sạc ắc quy", /charg(?:e|ing)\s*(?:current|amp)|charging\s*voltage\s*\/\s*current|battery\s*charging\s*(?:alternator|system)|^charging\s*alternator|充电电流|充电机电流/i, /time|lamp|fail|remain|threshold|signal|input|terminal|control/i,
+      /^(?=[\s\S]{1,30}$)(?:[\s\S]*[\s,/(]|)\d+(?:\.\d+)?\s*a(?:mps?)?\b/i],
+    ["vAdjust", "alternator", "Dải chỉnh điện áp", /voltage\s*(?:setting|adjust\w*)\s*range|range\s*of\s*voltage\s*setting|^voltage\s*adjust(?:ment)?\s*[:：]?$|no\s*-?\s*load\s*voltage\s*range|电压(?:整定|调整|调节|设定)范围|调压范围/i, /regulation|regul|fluctuat|stab|time|input|pwm|analog|measure|pick/i,
+      /^(?=[\s\S]{1,40}$)[\s\S]*\d\s*[%％]/],
+  ];
+  SPECS.push(...NEW_SPECS);
+  const NEW_KEYS = new Set(NEW_SPECS.map(([k]) => k));
+  // Ô CHỈ ghi đơn vị của khoá mới ở bảng nhãn ("| Exhaust Gas Flow: Prime | m³/min (cfm) | 193 (6816)", "| Cooling Fan Air Flow | m3/min | 130",
+  // "| Maximum Allowable Back Pressure: | kPa (in Hg) | 6 (1.8)"): không là giá trị, giữ ở `unitCell` cho spec-norm (chỉ khoá mới; UNIT_CELL cũ giữ nguyên).
+  const NEW_U = String.raw`(?:m\s*[3³]\s*\/\s*(?:min|h|hr|s|sec)|l\s*\/\s*(?:s|sec|min)|cfm|kpa|mbar|pa|bar|mm\s*h\s*2\s*o|in\.?\s*h\s*2\s*o|in\.?\s*hg|°\s*[cf]|℃|ºc|kw|a|%)`;
+  const NEW_UNIT_CELL = new RegExp(String.raw`^[(（]?\s*${NEW_U}\s*(?:[(（]\s*${NEW_U}\s*[)）])?\s*[)）]?$`, "i");
+  const newUnitCell = (sk, v) => NEW_KEYS.has(sk) && NEW_UNIT_CELL.test(String(v || "").trim());
+  // Khoá mới có điều kiện mức công suất: hai dòng cùng khoá mà nhãn ghi HAI mức khác nhau ("Exhaust Gas Temperature: Prime" / "…: Standby",
+  // genlitec) là hai giá trị, không phải "ghi hai lần". Không ghi mức / cùng mức thì như mọi khoá (dòng đầu thắng / bỏ khi khác số).
+  const NEW_RATED = new Set(["exhTemp", "exhFlow", "backPress", "intakeAir"]);
+  const ratingWord = (label) => { const p = /\b(?:prime|prp|cop|continuous)\b|主用|常用/i.test(label), s = /\b(?:standby|stand-by|esp|ltp)\b|备用/i.test(label); return p && !s ? "prime" : s && !p ? "standby" : ""; };
+  const dupKey = (k, label) => (NEW_RATED.has(k) ? `${k}|${ratingWord(String(label || ""))}` : k);
   const SPEC = Object.fromEntries(SPECS.map(([key, scope, vi, , , ok]) => [key, { scope, vi, ok }]));
   // A label the key's pattern takes that names another property of the same thing (L1-B4, 24/11/2026): "Coolant Ratio | 50%
   // ethylene glycol" (aosif n1062 / 1078 / 1088) is the mix of the coolant, not its volume; "Type of lub-oil | KCN 7805 (sulfur
@@ -457,13 +494,24 @@
     // "Breaker Model" (westinpower) is the breaker's own code, as "AVR model" is the AVR's (buoc-4-h): the block on "model" labels
     // keeps model columns out of the specs, and these two name a part's own figure.
     if (!L || L.length > 70 || /brand|make|品牌|厂家/i.test(L) || (/\bmodel\b|型号/i.test(L) && !/\bavr\b|a\.v\.r|voltage\s*regulator|调压器|breaker|断路器/i.test(L))) return null;
+    // Trường mới (them-truong-chuan, Khoa 12/12/2026): mẫu hẹp, xét trước mọi luật dưới (xem NEW_SPECS).
+    const nk = newKeyOf(L);
+    return nk || oldSpecKeyOf(L);
+  }
+  const newKeyOf = (L) => { for (const [key, , , re, not] of NEW_SPECS) if (re.test(L) && !(not && not.test(L))) return key; return null; };
+  // Khoá nhãn như TRƯỚC khi có NEW_SPECS: nhãn mà trước đó không có khoá thì các nhánh sau của bảng nhãn (đọc model động cơ / đầu
+  // phát theo nhãn) vẫn chạy như cũ (`keepOn`): "| Battery Charging Alternator | 35A" của aosif vẫn là ô đầu phát của bản ghi như trước.
+  const oldKeys = new Map();
+  const keepOn = (sk, label) => { if (!NEW_KEYS.has(sk)) return false; const L = String(label || "").trim(); if (!oldKeys.has(L)) oldKeys.set(L, oldSpecKeyOf(L)); return oldKeys.get(L) == null; };
+  function oldSpecKeyOf(L) {
+    if (!L || L.length > 70 || /brand|make|品牌|厂家/i.test(L) || (/\bmodel\b|型号/i.test(L) && !/\bavr\b|a\.v\.r|voltage\s*regulator|调压器|breaker|断路器/i.test(L))) return null;
     // Genset power is read on its own (powersIn); an engine's own output is kept here.
     // "Oil capacity" / "Coolant capacity" are volumes of the engine (keys oil / coolant), not a rating; a heater, cooler or pump
     // of them, or a kW / kVA figure, stays a power label.
     const volume = /capacity/i.test(L) && /oil|lub|coolant|cooling\s*water|water\s*(tank|capacity)|机油|润滑油/i.test(L) && !/heater|cooler|pump|heat|power|output|rating|功率|\bkw|kva/i.test(L);
     // "Battery capacity" (Ah) is the battery's, not a rating (buoc-4-h), as "Short circuit capacity" is the alternator's (PR C).
     if (!volume && /power|output|capacity|rating|功率/i.test(L) && !/short\s*-?\s*circuit|短路|batter(y|ies)|蓄电池|电瓶|^\s*operating\s*temp/i.test(L) && !/(engine|gross).*(power|output)|kw\s*\/\s*rpm|kw\/hp|max(imum)?\s*power\s*\(\s*with\s*fan|(?<![a-z0-9-])(?:hp|bhp|ps|cv)(?![a-z0-9-])|马力|power\s*factor|功率因数|tank|fuel|consum|油耗|\d\s*%\s*(load|prime|prp|功率|负载|\(?\s*of)/i.test(L)) return null;
-    for (const [key, , , re, not] of SPECS) if (re.test(L) && !(not && not.test(L))) return SENTENCE_KEYS.test(key) && sentenceLabel(L) ? null : key;
+    for (const [key, , , re, not] of SPECS) if (!NEW_KEYS.has(key) && re.test(L) && !(not && not.test(L))) return SENTENCE_KEYS.test(key) && sentenceLabel(L) ? null : key;
     return HP_LABEL.test(L) && !HP_NOT.test(L) ? "engPower" : null;
   }
   // The label of `avr` / `excit` / `vreg` is half a sentence of a datasheet's prose ("the Automatic Voltage Regulator (AVR) to the
@@ -528,12 +576,13 @@
   // Keys added by buoc-4-d (25/11/2026). Their labels are columns of many tables whose cells are no value of the key ("Fuel System |
   // Control System", "Starting voltage | V"): a cell that does not fit leaves the key out and the walk goes on, as before the key
   // existed (a hard stop lost cylinders / emission / speed of sr-genset and jichai). engPower is soft when the label is an HP label only.
-  const SOFT_KEYS = new Set(["fuelsys", "elecv"]);
+  const SOFT_KEYS = new Set(["fuelsys", "elecv", ...NEW_KEYS]);
   const OLD_ENGPOWER = /(engine|gross).*(power|output)|kw\s*\/\s*rpm|kw\/hp/i;
   const softKey = (key, label) => SOFT_KEYS.has(key) || (key === "engPower" && !OLD_ENGPOWER.test(label));
   // A breaker's value may be its model ("S203-C80", westinpower), a battery's looks like a code ("60AH", "100AH/24V"; buoc-4-h). Without
   // them the walk along a row stopped at those columns and lost the figures after them (kaichen n5002 tank / weight / size).
-  const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key));
+  // Khoá mới (NEW_SPECS): dạng ô đã chặt (số + đơn vị), "35A" / "24V, 35A" của dòng sạc trông như mã.
+  const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key) && !NEW_KEYS.has(key));
   // Dung tích hai đơn vị theo đúng thứ tự của nhãn (soát #1365 N2): "9.3 (567.5)" dưới "Displacement, litres (in3)" / "… L (cu in)".
   // → số lít NGUỒN GHI (số đầu), null khi nhãn không nêu lít rồi inch khối. Không quy đổi; giá trị lưu vẫn là cả ô (spec-norm đọc số).
   const dispTwo = (label, v) => (/(?<![a-z])(?:l|lit(?:re|er)s?)\s*\(\s*(?:cu\.?\s*in\.?|in\s*[3³])\s*\)/i.test(String(label))
@@ -1284,12 +1333,13 @@
         if (both.length && both.every(Boolean)) { pendBS.items.forEach((it, j) => Object.assign(it.spec, both[j])); pendBS = null; continue; }
       }
       if (sk) {
-        const svAt = cellsAt(c, (v) => !UNIT_CELL.test(v));
+        const svAt = cellsAt(c, (v) => !UNIT_CELL.test(v) && !newUnitCell(sk, v));
+        const nUnit = NEW_KEYS.has(sk) ? c.slice(1).filter((v) => newUnitCell(sk, v)) : [];
         // "| N° of Cylinders / Valves | 6 / 24" (Baudouin [1021]): the label names the order, the first figure is the count.
         const cylValves = sk === "cyl" && /cylinders?\s*\/\s*valves/i.test(label);
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
-          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}) }); } });
+          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
         // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
         if (sk === "bore") svAt.forEach(([j, v]) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
         // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
@@ -1300,7 +1350,7 @@
         // "Engine type" is the engine model on some sites: read it as before too. So is "Alternator type" (buoc-4-h): endress "| Alternator
         // type | ECP32 2S4 C" is the alternator's code, and the line went on to the alternator's model before the key existed (victory
         // "Self-excited,2-pole,single phase" stays the record's `other` as before: no record, and `other` feeds config-bot's candidates).
-        if (sk !== "engType" && sk !== "altType") continue;
+        if (sk !== "engType" && sk !== "altType" && !keepOn(sk, label)) continue;
       }
       // "Engine ref." is the engine model on Kohler-SDMO sheets ("| Engine ref. | 4045TSG20 *", * = a footnote).
       // "Power model" (动力型号) is the engine on Koop pages ("| Power model | KD292F").
@@ -4775,14 +4825,15 @@
         // "| Bore x Stroke | mm (in.) | 87.0 x 92.4 (3.43 x 3.64)" (kubota; duong-kinh-hanh-trinh-2 câu 3): the unit cell of a bore line in two
         // units is the unit cell, kept on the spec (`unitCell`) for spec-norm to read the mm part as written.
         const twoUnit = sk === "bore" ? vals.find((x) => BORE_TWO_UNIT.test(x)) : null;
-        const sv = vals.filter((x) => !UNIT_CELL.test(x) && !V_UNIT_MORE.test(x) && x !== twoUnit), val = specVal(sv[0]);
+        const nUnit = vals.filter((x) => newUnitCell(sk, x) && !UNIT_CELL.test(x) && !V_UNIT_MORE.test(x));
+        const sv = vals.filter((x) => !UNIT_CELL.test(x) && !V_UNIT_MORE.test(x) && x !== twoUnit && !newUnitCell(sk, x)), val = specVal(sv[0]);
         // A unit cell only V_UNIT_MORE knows ("| Displacement | lt | 19,6") goes back after the figure ("19,6 lt"), so the figure keeps its unit.
         const mu = vals.filter((x) => V_UNIT_MORE.test(x) && !UNIT_CELL.test(x));
         const withUnit = val && mu.length === 1 && /^\d+(?:[.,]\d+)?$/.test(val) ? `${val} ${mu[0].replace(/^ltr?(?=\/|$)/i, "L")}` : null; // "lt" is the Turkish litre mark: "lt/h" is written L/h (same unit, no conversion)
         const value = withUnit && specFits(sk, withUnit) ? withUnit : val; // a key whose pattern does not take a unit (disp) keeps the bare figure
         // A table across (buoc-3-l1): "| Fuel Tank Capacity | 8hrs | 8hrs" (koten) is a running time, not a capacity: left out.
         if (col && sk === "tank" && /^\d+(?:\.\d+)?\s*(h|hrs?|hours?)$/i.test(String(value || ""))) { say("dung tích bồn ghi bằng giờ chạy, không đọc", lines[li]); return; }
-        if (sv.length === 1 && value && specFits(sk, value)) specs.push({ key: sk, label, value, ...(twoUnit ? { unitCell: twoUnit } : {}) });
+        if (sv.length === 1 && value && specFits(sk, value)) specs.push({ key: sk, label, value, ...(twoUnit ? { unitCell: twoUnit } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) });
         else if (sk === "bore" && sv.length === 1 && value) { const cb = comboSpecs(label, sv[0]); if (cb) specs.push(cb); } // comboSpecs
       });
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "") };
@@ -4818,7 +4869,7 @@
       // ≤1000m" of superwatt are both true, buoc-4-h). Each value is kept once; the rest is unchanged.
       const seen = new Map(), more = [];
       for (const x of specs) {
-        const k = x.key;
+        const k = dupKey(x.key, x.label);
         if (MULTI.has(k)) { if (!more.some((y) => y.key === k && y.value === x.value)) more.push(x); continue; }
         if (!seen.has(k)) seen.set(k, x);
         else if (seen.get(k) && seen.get(k).value !== x.value) { say("thông số ghi hai lần khác số", `${k}: ${seen.get(k).value} / ${x.value}`); seen.set(k, null); }
@@ -6914,7 +6965,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

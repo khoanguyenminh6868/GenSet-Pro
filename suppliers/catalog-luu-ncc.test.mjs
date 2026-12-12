@@ -48,7 +48,8 @@ test("ranh giới theo mã: phần đọc từng NCC không đọc trạng thái
   assert.ok(!reading.includes("modelMakeOf("), "MODEL_MAKES chỉ áp khi gộp model (`finish`)");
   assert.ok(!reading.includes("makeKeyedOf("), "khoá theo NCC của MODEL_MAKES chỉ ở builder");
   const maps = [...SRC.matchAll(/^  const (\w+) = new (?:Map|WeakMap)\(\);/gm)].map((m) => m[1]);
-  assert.deepEqual(maps, ["specKeys", "rowsMemo", "madeFrom", "madeRe"]);
+  // oldKeys (them-truong-chuan, 12/12/2026): như specKeys, nhớ một hàm THUẦN của nhãn (khoá nhãn trước NEW_SPECS), không nạp gì từ NCC.
+  assert.deepEqual(maps, ["specKeys", "oldKeys", "rowsMemo", "madeFrom", "madeRe"]);
 });
 
 test("đọc riêng một NCC (module mới, không NCC nào khác) = đọc trong bản dựng cả nhóm", () => {

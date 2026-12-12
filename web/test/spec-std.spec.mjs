@@ -22,7 +22,10 @@ const STD = { engine: [
       { value: { rating: null, rpm: 1500, kwm: 15 }, unit: "kW", suppliers: 1, ids: ["d"], cond: { hp: 20, rpm: 1500 } },
       // Ô khoảng "70-75" (ban-chuan-khoang): hai đầu { min, max }, hiện "70-75 kWm" như nguồn, không trung bình, không chọn một đầu.
       { value: { rating: null, rpm: null, kwm: { min: 70, max: 75 } }, unit: "kW", suppliers: 1, ids: ["f"], missing: ["speed"], raw: "70-75" }],
-    power_hp: [{ value: { rating: null, rpm: 1500, hp: 20 }, unit: "hp", suppliers: 1, ids: ["d"], cond: { rpm: 1500 } }, { value: { rating: null, rpm: null, hp: 20 }, unit: "hp", suppliers: 1, ids: ["e"] }] },
+    power_hp: [{ value: { rating: null, rpm: 1500, hp: 20 }, unit: "hp", suppliers: 1, ids: ["d"], cond: { rpm: 1500 } }, { value: { rating: null, rpm: null, hp: 20 }, unit: "hp", suppliers: 1, ids: ["e"] }],
+    // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): số + đơn vị nguồn ghi, điều kiện, ghi chú thiếu.
+    exhaust_temp: [{ value: 650, unit: "°C", cond: { op: "≤" }, missing: ["rating"], suppliers: 2 }, { value: 555, unit: "°C", cond: { rating: "prime" }, suppliers: 1 }],
+    starter_power: [{ value: 1.4, unit: "kW", suppliers: 1 }] },
     // NCC g và a bị bỏ hẳn vì số không đọc chắc được; a đã tính ở số lít nên chỉ g (và e thiếu đơn vị) là "chưa tính".
     unread: { displacement: ["a", "g"] } },
   // Chỉ có số thiếu đơn vị: không có số chuẩn, model giữ đường cũ.
@@ -35,6 +38,8 @@ const STD = { engine: [
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
 const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
+// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js).
+const N_ENG = 12;
 
 test.describe("có bản chuẩn", () => {
   test.use({ patch: { specstd: STD } });
@@ -49,7 +54,9 @@ test.describe("có bản chuẩn", () => {
     await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
     // Mỗi nhóm một lượt tải, chỉ trường của nhóm, chỉ doc có trường đó.
     // Chỉ nhóm gộp giá trị (tỉ số nén, dung tích) xin danh sách NCC (`sup`).
-    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }, { part: "engine", fields: ["speed"], has: "speed", sup: true }, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", sup: true }]);
+    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }, { part: "engine", fields: ["speed"], has: "speed", sup: true }, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", sup: true },
+      // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): mỗi trường một lượt, không `sup`.
+      ...["exhaust_temp", "exhaust_flow", "exhaust_back_pressure", "intake_air_flow", "cooling_air_flow", "starter_power", "charging_current"].map((f) => ({ part: "engine", fields: [f], has: f }))]);
     await expect(cell(page, "4BT39G2")).toContainText("Tốc độ quay: 1500 rpm (+1)");
     // Model có cả số đơn lẫn ô hai tốc độ trong bản chuẩn: giữ chữ nguyên văn của đường cũ ("1500 RPM"), không hiện "1800 rpm".
     await expect(cell(page, "1104C44TAG2")).toContainText("Tốc độ quay: 1500 RPM");
@@ -101,6 +108,13 @@ test.describe("có bản chuẩn", () => {
     await expect(pd.locator("div").nth(5)).toHaveText("20 HP (2 nhà cung cấp; điều kiện nguồn ghi: không ghi điều kiện (1), 1500 rpm (1))");
     await expect(pd).not.toContainText("1500 kWm");
     await expect(pd).not.toContainText("1800 kWm");
+    // Trường mới (them-truong-chuan): nhóm có nhãn "bản chuẩn", mỗi mục một dòng; không quy đổi đơn vị.
+    const et = page.locator("#catBody dt", { hasText: "Nhiệt độ khí xả" });
+    await expect(et).toContainText("bản chuẩn");
+    const ed = et.locator("xpath=following-sibling::dd[1]");
+    await expect(ed.locator("div").nth(0)).toHaveText("≤ 650 °C — nguồn không ghi mức công suất (2 nhà cung cấp)");
+    await expect(ed.locator("div").nth(1)).toHaveText("555 °C (liên tục (prime)) (1 nhà cung cấp)");
+    await expect(page.locator("#catBody dt", { hasText: "Công suất đề" }).locator("xpath=following-sibling::dd[1]")).toHaveText("1,4 kW (1 nhà cung cấp)");
     // Ca trộn: model có số đơn + ô khoảng giữ đường cũ cho cả model → không nhãn "bản chuẩn" ở mục công suất, không "60 kWm".
     await page.locator("#catBody .btn", { hasText: "Danh sách" }).click();
     await page.locator('#catBody tr[data-catitem="1104C44TAG2"]').click();
@@ -116,7 +130,7 @@ test("không có bản chuẩn (API lỗi): giữ chữ nguyên văn như trư�
   await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
   await expect(cell(page, "4BT39G2")).not.toContainText("thẳng hàng");
   await expect(cell(page, "1104C44TAG2")).not.toContainText("Số xi lanh");
-  expect((await calls(page)).length).toBe(5);
+  expect((await calls(page)).length).toBe(N_ENG);
 });
 
 test.describe("tắt bằng localStorage genbid:specstd = 0", () => {
@@ -179,7 +193,7 @@ for (const [name, patch, why] of STAMP_CASES) {
       await page.goto("/#dong-co");
       await ready(page);
       await oldPath(page, why);
-      expect((await calls(page)).length).toBe(5);
+      expect((await calls(page)).length).toBe(N_ENG);
     });
   });
 }
@@ -187,7 +201,7 @@ for (const [name, patch, why] of STAMP_CASES) {
 const ERR_CASES = [
   ["API dấu lỗi", { specstdMeta: "fail" }, 0],
   ["băm mã đọc lỗi", { readers: "fail" }, 0],
-  ["đọc lại phần đầu của dấu lỗi", { specstdHeadFail: true }, 5],
+  ["đọc lại phần đầu của dấu lỗi", { specstdHeadFail: true }, N_ENG],
 ];
 for (const [name, patch, nCalls] of ERR_CASES) {
   test.describe(`lỗi dấu: ${name}`, () => {
@@ -236,7 +250,7 @@ test.describe("đầu phát có định mức theo bản chuẩn", () => {
     await page.goto("/#dau-phat");
     await ready(page);
     // Một lượt tải, chỉ trường `ratings`, không xin danh sách NCC.
-    expect(await calls(page)).toEqual([{ part: "alternator", fields: ["ratings"], has: "ratings" }]);
+    expect(await calls(page)).toEqual([{ part: "alternator", fields: ["ratings"], has: "ratings" }, { part: "alternator", fields: ["voltage_adjust_range"], has: "voltage_adjust_range" }]);
     // Số cũ trong danh sách (cấp bảo vệ) còn nguyên.
     await expect(cell(page, "TGI184S16")).toContainText("Cấp bảo vệ: IP");
     await page.locator('#catBody tr[data-catitem="TGI184S16"]').click();
