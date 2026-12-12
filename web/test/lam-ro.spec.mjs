@@ -32,14 +32,16 @@ test.describe("có làm rõ", () => {
     const row = page.locator(`#grid tr[data-key="${RICH}"]`), cell = row.locator("td.c-name"), line = cell.locator(".lrline"), side = row.locator("td.c-no .mlr");
     const [on, off] = width > 640 ? [line, side] : [side, line];
     await expect(on).toBeVisible();
-    await expect(on).toHaveText("Có y/c làm rõ HSMT (2)");
+    await expect(on).toHaveText("Có y/c làm rõ HSMT" + (width > 640 ? " (2)" : ""));
     await expect(off).toBeHidden();
     await expect(page.locator("#grid .lrline")).toHaveCount(1);
     if (width > 640) expect(await cell.evaluate((e) => !!(e.querySelector(".fline").compareDocumentPosition(e.querySelector(".lrline")) & 4))).toBe(true);
-    else { // cùng hàng với nút copy, bên phải, không tràn màn hình
-      const c = await row.locator("td.c-no .cc-m").boundingBox(), l = await side.boundingBox();
-      expect(Math.abs(c.y + c.height / 2 - l.y - l.height / 2)).toBeLessThan(6);
-      expect(l.x).toBeGreaterThanOrEqual(c.x + c.width);
+    else { // cùng hàng với nút copy, bên phải; chỉ xuống dòng khi không đủ chỗ (CI không có IBM Plex, phông thay thế rộng hơn)
+      const c = await row.locator("td.c-no .cc-m").boundingBox(), l = await side.boundingBox(), td = await row.locator("td.c-no").boundingBox();
+      if (c.x + c.width + 4 + l.width <= td.x + td.width - 1) {
+        expect(Math.abs(c.y + c.height / 2 - l.y - l.height / 2)).toBeLessThan(6);
+        expect(l.x).toBeGreaterThanOrEqual(c.x + c.width);
+      }
       expect(l.x + l.width).toBeLessThanOrEqual(width);
     }
     if (process.env.LAMRO_SHOT) { await cell.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.LAMRO_SHOT}/luoi-${width}.png` }); }

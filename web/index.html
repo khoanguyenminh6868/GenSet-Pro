@@ -1195,8 +1195,9 @@ const noteOf = (t) => String(state.tracked[t._key]?.note || "").trim();
 // Gói có yêu cầu làm rõ E-HSMT (lamro/<TBMT>, Khoa 12/12/2026): nhãn dưới hình thức đấu thầu ở cột Tên gói thầu. Trên điện thoại
 // nhãn nằm cạnh nút copy mã gói (.mlr), dòng dưới tên ẩn đi.
 const lamroOf = (t) => state.lamro?.[t._key]?.items || [];
-const lamroText = (t) => { const n = lamroOf(t).length; return n ? "Có y/c làm rõ HSMT" + (n > 1 ? ` (${n})` : "") : ""; };
-const lamroChip = (t, cls = "") => (lamroOf(t).length ? h`<span class="chip lrchip ${cls}" title="Xem nội dung ở tab Tổng quan">${lamroText(t)}</span>` : "");
+const LAMRO_LABEL = "Có y/c làm rõ HSMT"; // điện thoại: không kèm số, cho vừa một hàng với mã gói
+const lamroText = (t) => { const n = lamroOf(t).length; return n ? LAMRO_LABEL + (n > 1 ? ` (${n})` : "") : ""; };
+const lamroChip = (t, cls = "") => (lamroOf(t).length ? h`<span class="chip lrchip ${cls}" title="Xem nội dung ở tab Tổng quan">${cls ? LAMRO_LABEL : lamroText(t)}</span>` : "");
 const lamroLine = (t) => (lamroOf(t).length ? h`<div class="lrline">${raw(lamroChip(t))}</div>` : "");
 const noteLine = (t) => (noteOf(t) ? h`<div class="nline">${noteOf(t)}</div>` : "");
 const mNote = (t) => (noteOf(t) ? h`<div class="mnote" data-l="Ghi chú">${noteOf(t)}</div>` : "");
