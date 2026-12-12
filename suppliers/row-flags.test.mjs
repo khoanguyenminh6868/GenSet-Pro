@@ -24,9 +24,9 @@ test("absurd: ô điện áp vô lý (1150 V) bị gắn cờ", () => {
   assert.equal(dropped(f), true, "số vô lý: mức drop (Khoa 18/11/2026)");
 });
 
-test("chỉ hai lý do, mỗi lý do một mức (Khoa 18/11/2026: bỏ lowRead, swap; cylMaj chỉ hiện)", () => {
-  assert.deepEqual(Object.keys(REASONS).sort(), ["absurd", "cylMaj"]);
-  assert.deepEqual(LEVEL, { absurd: "drop", cylMaj: "show" });
+test("ba lý do, mỗi lý do một mức (Khoa 18/11/2026: bỏ lowRead, swap; cylMaj chỉ hiện; doubt = danh sách tường minh, soat-1539 L3)", () => {
+  assert.deepEqual(Object.keys(REASONS).sort(), ["absurd", "cylMaj", "doubt"]);
+  assert.deepEqual(LEVEL, { absurd: "drop", cylMaj: "show", doubt: "drop" });
 });
 
 test("absurd: số đúng mà checkSpec chặn thì được nới (cao thế 10,5 kV, 220 V, dòng chỉ ghi kVA, động cơ lớn)", () => {
