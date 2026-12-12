@@ -1,0 +1,36 @@
+aosif	n108	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n109	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n110	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n111	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n112	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n113	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Biogas Engine model | Biogas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n119	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n120	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n121	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Natural Gas Engine model | Natural Gas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+aosif	n122	tiêu đề 6 ô, dòng 7 ô	| Prime Power | Prime Power | Biogas Engine model | Biogas Consumption | Cylinder | Displacement/L ‖ | KVA | KW | | Rate KG/H
+lees-power	n133	tiêu đề 7 ô, dòng 10/6 ô	| Model | Electrical Power KW | Efficiency (%) | Nox mg/m3 | Dimensions L×W×H (mm) | Weight (kg) | Specifications ‖ | LEES | MTU | Electrical Efficiency | Thermal Efficiency | Total Efficiency
+lees-power	n133	tiêu đề 7 ô, dòng 10 ô	| Model | Electrical Power KW | Efficiency (%) | Nox mg/m3 | Dimensions L×W×H (mm) | Weight (kg) | Specifications ‖ | LEES | MTU | Electrical Efficiency | Thermal Efficiency | Total Efficiency
+lees-power	n134	tiêu đề 7 ô, dòng 10 ô	| Model | Electrical Power KW | Electrical Efficiency | Gas Consumption | Open Type | Soundproof Type | Specifications ‖ | LEES | CUMMINS | n % | Nm3/h | Dimensions L×W×H (mm) | Weight (kg) | Dimensio
+lees-power	n134	tiêu đề 7 ô, dòng 10 ô	| Model | Electrical Power KW | Electrical Efficiency | Gas Consumption | Open Type | Soundproof Type | Specifications ‖ | LEES | CUMMINS | n % | Nm3/h | Dimensions L×W×H (mm) | Weight (kg) | Dimensio
+lees-power	n135	tiêu đề 7 ô, dòng 10 ô	| Model | Electrical Power KW | Electrical Efficiency (n %) | Gas Consumption | Open Type | Soundproof Type | Specifications ‖ | LEES | Kubota | Nm3/h | Dimensions L×W×H (mm) | Weight (kg) | Dimension
+mwm	n101	tiêu đề 5 ô, dòng 7/8 ô	| | | TCG 3016 V08 P = Optimized for high electrical efficiency | TCG 3016 V12 P = Optimized for high electrical efficiency | TCG 3016 V16 P = Optimized for high electrical efficiency
+mwm	n101	tiêu đề 4 ô, dòng 5/6/4 ô	| | | TCG 3016 V08 P+ High Efficiency plus 25H2-Kit = Optimized for high electrical efficiency with 25 Vol.-% Hydrogen Kit | TCG 3016 V12 P+ High Efficiency plus 25H2-Kit = Optimized for high electric
+mwm	n102	tiêu đề 4 ô, dòng 3/4/5/6 ô	| | | TCG 3020 V12 P = Optimized for high electrical efficiency | TCG 3020 V12 R = Optimized for high total efficiency
+mwm	n102	tiêu đề 4 ô, dòng 3/4/5/6 ô	| | | TCG 3020 V12 P = Optimized for high electrical efficiency | TCG 3020 V12 R = Optimized for high total efficiency
+mwm	n103	tiêu đề 3 ô, dòng 3/4/5/6 ô	| | | TCG 2032 V12 R = Optimized for high total efficiency
+mwm	n103	tiêu đề 3 ô, dòng 3/4/5/6 ô	| | | TCG 2032 V12 R+ High Response plus 25H2-Kit = Optimized for high total efficiency with 25 vol.% hydrogen kit
+mwm	n105	tiêu đề 3 ô, dòng 5/6 ô	| | | TCG 2020 V12 RW = Optimized for high total efficiency at requested power ‖ | Engine type | 50 Hz ‖ | Electrical output | kW | 1,000 ‖ | Thermal output ± 8% | kW | 1,056 ‖ | Electrical efficiency
+pauway-tianjin	n117	tiêu đề 6 ô, dòng 6/8 ô	| | 发动机型号 | 单位 | TCG 3016 V08 P型 = 良好发电效率优化型 | TCG 3016 V12 P型 = 良好发电效率优化型 | TCG 3016 V16 P型 = 良好发电效率优化型
+pauway-tianjin	n117	tiêu đề 5 ô, dòng 4/6 ô	| | 发动机型号 | 单位 | TCG 3016 V08 P型 – 稳定型(202-01) – 适配20%氢气高发电效率优化 | TCG 3016 V12 P型 – 稳定型(202-01) – 适配20%氢气高发电效率优化
+pauway-tianjin	n117	tiêu đề 5 ô, dòng 4/6 ô	| | 发动机型号 | 单位 | TCG 3016 V16 25%氢气套件 – 良好发电效率型 | TCG 3016 V16 25%氢气套件 – 良好功率密度型
+superwatt-swt	n134	tiêu đề 4 ô, dòng 7 ô	| Genset models | Rated power | Engine model | Efficiency ‖ | Electric | Heat | Total ‖ | kWe | kVA | % | % | %
+victory-generator	n117	tiêu đề 14 ô, dòng 15 ô	| Genset Model | Rated power | Engine Type | Displacement (L) | Cylinders/ Arrangement | Bore×Stroke (MM) | Compression Ratio | Engine Rated Power (KW) | Gas Consumption (M3/KW.h) | Oil Consumption | 
+westinpower	n112	tiêu đề 14 ô, dòng 15 ô	| Genset Model | Rated Power | Engine Model | Generator Model | Cylinder | Bore*Stroke (mm) | Displacement (L) | Mechanical Efficiency (%) | Thermal Efficiency (%) | Rated Current (A) | Battery | Brea
+westinpower	n112	tiêu đề 15 ô, dòng 16 ô	| N0. | Genset Model | Rated Power | Engine Model | Alternator Model | Cylinder | Bore*Stroke (mm) | Displacement (L) | Mechanical Efficiency (%) | Thermal Efficiency (%) | Rated Current (A) | Battery
+xingguang-jiangsu	n115	tiêu đề 5 ô, dòng 8 ô	| MODEL | Electrical Power KW | Efficiency（%） | Nox mg/m3 | Specifications ‖ | Starlight | MWM | Electrical | Thermal | Total
+xingguang-jiangsu	n115	tiêu đề 5 ô, dòng 8 ô	| MODEL | Electrical Power KW | Efficiency（%） | Nox mg/m3 | Specifications ‖ | Starlight | MWM | Electrical | Thermal | Total
+xingguang-jiangsu	n116	tiêu đề 5 ô, dòng 8/6 ô	| MODEL | Electrical Power KW | Efficiency（%） | Nox mg/m3 | Applicable gas ‖ | Starlight | MTU | Electrical | Thermal | Total
+xingguang-jiangsu	n116	tiêu đề 5 ô, dòng 8 ô	| MODEL | Electrical Power KW | Efficiency（%） | Nox mg/m3 | Applicable gas ‖ | Starlight | MTU | Electrical | Thermal | Total
+xingguang-jiangsu	n118	tiêu đề 7 ô, dòng 8 ô	| Model | Engine | Electrical Power KW | Efficiency（%） | Gas Consumption | Nox mg/m3 | Specifications ‖ | Starlight | CCEC | Electrical | Thermal | Nm3/h
+xingguang-jiangsu	n118	tiêu đề 7 ô, dòng 8 ô	| Model | Engine | Electrical Power KW | Efficiency（%） | Gas Consumption | Nox mg/m3 | Specifications ‖ | Starlight | CCEC | Electrical | Thermal | Nm3/h
+tổng 35
