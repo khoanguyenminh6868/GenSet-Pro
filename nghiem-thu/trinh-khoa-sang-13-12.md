@@ -10,6 +10,7 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 ## Cần Khoa tự làm
 
 1. SQL R024 đã chạy: kiểm bằng một tài khoản thành viên thường (không phải superadmin).
+2. Xoá tay thư mục rỗng `C:\Projects\GenSet Pro\wt-cdt-giao-dien` (lệnh xoá của điều phối bị chặn).
 
 ## Đã quyết hoãn, nhắc khi cào xong datasheet
 
