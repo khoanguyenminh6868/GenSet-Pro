@@ -1,0 +1,228 @@
+| Shandong | Superwatt Power Equipment Co.,
+Ltd
+| 1 | Specification
+| of | genset | Model：SCM30X
+| Main parameters | Size and Weight
+Prime power：22kW/28kVA
+Standby power：24kW/30kVA
+Frequency：60Hz
+Rated speed：1800r/min
+Rated Voltage：220/127V
+| Factor：0.8 | Size
+Weight
+| L×W×H（mm） | （Kg）
+| Start mode：DC24V/electrical start | Open type： | 2100×730×1570 | 830
+| Silent type: | 2300×1030×1875 | 1060
+| Super silent: | 2800×1120×1920 | 1479
+Operation conditions
+| Operation temp: ≤40℃ | Note：
+1. When the ambient temperature is higher than 40℃ or
+| altitude: | ≤1000米 | the altitude is higher than 1000 meters, the power
+| Humidity: ≤60% | decreases, which needs to be corrected.
+2. Excessive humidity requires corresponding measures.
+Remark
+Prime Power(PRP)：Refers to the unit can run continuously for 24 hours under variable load, allowing
+10% overload every 12 hours for 1 hour.
+Standby power (ESP) : at an average load rate of 80%, for no more than 500 hours a year. No overload is
+allowed.
+ Each unit has passed the load test of 0%, 25%, 50%, 75%, 100%, 110% and static, transient response
+capacity, all protection devices and control systems have passed strict inspection before the factory
+qualified
+Warranty: one year or 1000 hours from the first startup after commissioning or 18 months from
+shipment date (whichever comes first).
+| Shandong | Superwatt
+| Power Equipment Co., | Ltd
+| 2 | Specification of engine | Model：4B3.9-G2
+| Engine parameters | Fuel Consumption
+| Manufacturer: CUMMINS(DCEC) | standby power： | 9.4L/h
+| Aspiration：Naturally Aspirated | 100% prime power：8.6L/h
+| Cooling: Water-cooling | 75% prime power： 6.8L/h
+| No. of cylinder/arrangement: 4/in-line | 50% prime power： 5.0L/h
+Displacement：3.9L
+Bore: 102mm
+| Stroke: 120mm | Exhaust system
+| Compression Ratio：18.0:1 | Max allowable back pressure: 10kPa
+Rated speed：1800r/min
+Prime/standby power: 30kW/33kW
+| Dry weight：308kg | Air Induction system
+Governor：Electronic
+Maximum Allowable Intake Air Restriction:
+With dirty Filter Element: 6.2 kPa
+| Lubrication system | With Clean Filter Element: 3.7 kPa
+ capacity：10.9L
+|  pressure @rated speed: 207-345kPa | Cooling system
+Coolant capacity Engine only：7.2L
+| Electrical System | Standard Thermostat range：83-95℃
+Minimum Pressure Cap：69kPa
+| Battery recharge：24V/40A | Maximum Allowable Temperature
+| Min battery capacity (CCA)：312CCA | (Stand_by/Prime)：110/104℃
+| Shandong Superwatt Power Equipment Co., | Ltd
+| 3 | Specification of alternator | Model: ECP28-L/4C
+| Alternator parameters | Features
+| Manufacturer: mecc alte | Phases：3
+| Rated voltage：220/127V | Winding pitch：2/3
+| Rated frequency：60Hz | Excitation system：self-excitation
+| Power factor：0.8 | No. of Bearing：1
+| Rated power：22kW/27.5kVA | Connection type：Star
+| Insulation class：H | Poles：4
+| Temp. Rise class：H | Waveform Distors. (THD): <5%
+| Protection：IP23 |  Telephone Interference (THF): <2%
+Ambient temperature：40℃
+Altitude：≤1000m
+Overspeed：≤2250rpm
+| 4 | SWT control system-standard
+for single unit
+Features
+ LCD Screen, keys operation
+Multilingual display
+control and protection functions
+Engine and alternator parameter detection
+Local and remote start
+Reasonable keys layout, friendly interface
+Multiple communication interfaces available
+| Note: the picture is for reference only. | The specific
+Event logs
+model is subject to the formal quotation
+| Please refer to "SWT parallel system" if | sychronising | IP65 Overall
+units are required.
+| Shandong | Superwatt Power Equipment Co., Ltd
+| Control box（Templet） | Features
+ User ID display function
+ Parameters can be fully configured
+through PC software
+|  | LED and LCD alarm lamps
+ Magnetic sensor speed detection
+|  | Work mode selectors (switchable)
+ Preset auto start/stop cycle
+ Fuel quantity detection, low oil level alarm
+Voltage measurement
+Current measurement
+ Generator /mains circuit breaker control
+ Plug terminal type wiring design
+ Power saving mode
+ Switch between generator /mains load
+ Upgradeable Firmware
+| Operation brief | Advantage
+| It is controlled by start, stop, auto and manual | The real-time clock provides accurate event logging
+| buttons on the panel | Provide free PC software license
+| The user can set the data of the module | Advanced PCB layout ensures high quality of
+| through the panel button, or the setting data | modules
+| can be uploaded through the configuration | Modular design, excellent stablility
+| operation software via USB interface | Various communication interfaces available
+Shandong Superwatt Power Equipment Co., Ltd
+| 5 | ATS（Auto
+| transfer | system）optional
+Function
+Particular ATS controller, which combines measurement,
+display, control for the automatic control on mains/mains
+or mains/ generator system.
+Note: communication function requires extra
+communication module. The picture is for reference only.
+The specific model is subject to the quotation
+| Features | Case
+| Microcomputer control, all digital technology | Mains/mains
+Display the operating state of ATS and the
+operation mode of controller directly through the
+LCD screen
+Operating parameters can be input via the LCD
+screen and the keys of controller
+Measuring data (including voltage/frequency)
+through LCD screen
+| PC-level switch and electromagnetic driven | Mains/genset
+structure can realize fast on-load switching of two
+power sources (switching time ≤80ms)
+Electrical and mechanical double interlock
+mechanism, the main loop contact for the two
+static structure, the moving contact using a "V"
+design, from the design to ensure that the two
+power supply will not be shortcircuit.
+Coil control power supply can be provided by the
+main and standby AC or DC power supply, without
+additional control power supply
+| Shandong Superwatt Power Equipment | Co.,
+Ltd
+| 6 | SWT paralleling system (Optional)
+| Function | Case
+SWT paralleling system is specially designed for gensets &
+| grid system paralleling (set to set or set to grid), up to 32 | Genset to Genset
+units synchronise automatically, realize the automatic
+starting unit automatic parallel operation, and according to
+the load size the number of units in operation or exit the
+operation. When mains return to normal, the unit will
+automatically discharge and cooling down, the system can
+start paralleling mains grid, automatic transfer and PLC
+control load can also be customized upon customer
+requirements, the control of multiple load and multiplex
+| mains SWT paralleling system can also be used with ATS. | Gensets to
+grid
+Features
+SWT paralleling system comprises international famous
+brand controller. PLC system, touch screen etc are
+available upon customer requests
+ Integrated with advanced control technology, perfect
+function, safe, durability and reliability.
+| Smart and flexible, one machine one screen, the unit | Paralleling
+| with | ATS
+can be used independently or parallelly
+ Easy to operate, fully automatic, Chinese and English
+operating system, built-in fault detection
+The system can automatically input the appropriate
+number of units according to the load size to avoid the
+operation of high-power units with small load and
+realize the off- peak control
+Easy to expand capacity, just install the required power
+units, convenient to add units for the expansion in the
+future.
+Shandong Superwatt Power Equipment Co., Ltd
+| 7 | Accessories list
+Standard accessories
+| ■ | Engine
+| ■ | Test report
+| ■ | Alternator
+| ■ | Certificate of quality
+| ■ | Chassis
+| ■ | Schematic diagram
+| ■ | Control box
+| ■ | Installation manual
+| ■ | Controller for single unit
+| ■ | Operation manual
+| ■ | Circuit breaker (up to 1200kW)
+| ■ | Industrial muffler
+| ■ | Flange of muffler
+| ■ | Bellow joint
+| ■ | Shock absorber
+| ■ | Base tank(up to 200kW)
+Optional accessories
+| □ | Daily fuel tank/bulk fuel tank
+|  | Exhaust pipe
+ComAp controller
+| □ | Residential silencer
+|  | Hot air discharge duct |  MRS16
+| □ | Power cable
+|  | RS485 extension module |  AMF25
+| □ | Anti condensation heater (alternator)
+|  | Ethernet communication |  IG200
+| □ | battery charger
+|  | Cloud monitor
+ IG-NTC
+| □ | Water jacket heater
+|  | ATS panel
+ IM-NT
+| □ | Oil heater
+|  | Motorized circuit breaker
+Smartgen controller
+| □ | 
+| Synchronizing system |  HGM4010
+| Fuel level sensor | 
+| Spare parts |  HGM4020
+| □ | Auto oil make-up device
+| Deepsea controller |  HGM6110
+| □ | Auto fuel filling device |  DSE6020 |  HGM6120
+| □ | Soundproof enclosure |  DSE7320 |  HGM9510
+| □ | Containerized enclosure |  DSE8610 |  HGM9520
+| □ | Trailer |  DSE8620
+ DSE8660
+| SWT reserves the right to change technical data or modify this | Hotline：0086-537-2780018
+| document without prior notice. This document cannot be | E-mail: info@swt.cn
+| reprinted without the permission of SWT. | Add: 7th Industry Park, Jining Hi-Tech Zone,
+| For further information, please visit http://www.swt.cn/ | Shandong, China. PC: 272104
