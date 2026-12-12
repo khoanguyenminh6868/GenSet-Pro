@@ -1,0 +1,113 @@
+// Bộ đọc tờ PDF ảnh (ocr-sheets.mjs): phần không cần Tesseract — dò lưới, chọn vạch chia, kiểm mực chạm mép, luật judge, đọc
+// trang web. Ảnh tổng hợp theo đúng tông bảng Keypower (nền hàng 239 / 221 xen kẽ, đường kẻ trắng, mực đen).
+import test from "node:test";
+import assert from "node:assert/strict";
+import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf } from "./ocr-sheets.mjs";
+
+const W = 1000, H = 1000;
+// Bảng 10 hàng cao 40 điểm ảnh từ y = 200, cách nhau 3 điểm ảnh trắng; vạch chia dọc trắng rộng 3 điểm ảnh tại các x cho trước.
+function table({ dividers, left = 40, right = 478, rows = 10, top = 200, pitch = 43 }) {
+  const d = new Uint8Array(W * H).fill(255);
+  for (let r = 0; r < rows; r++) for (let y = top + r * pitch; y < top + r * pitch + 40; y++) for (let x = left; x <= right; x++) d[y * W + x] = r % 2 ? 221 : 239;
+  for (const dx of dividers) for (let y = top; y < top + rows * pitch; y++) for (let x = dx - 1; x <= dx + 1; x++) d[y * W + x] = 252;
+  return { w: W, h: H, d };
+}
+const block = { page: 2, x: [0.05, 0.278], cols: [[0.284, 0.476]], y: 0.2, pitch: 0.043, n: 10, rows: [] };
+const ink = (im, x0, y0, x1, y1) => { for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) im.d[y * im.w + x] = 40; };
+
+test("gridOf finds every shaded row and the divider where the sheet really has it", () => {
+  const g = gridOf(table({ dividers: [280] }), block);
+  assert.equal(g.bands.length, 10);
+  assert.deepEqual(g.lines, [[279, 281]]);
+  assert.equal(g.left, 40);
+  assert.equal(g.right, 478);
+});
+
+test("a divider shifted left of the template (p696: 0.266 instead of 0.28) moves the value cell with it", () => {
+  const im = table({ dividers: [262] }), g = gridOf(im, block);
+  // Theo khung, ô bắt đầu ở 0,284 → cắt mất chữ số đầu nằm ngay sau vạch chia; theo lưới, ô bắt đầu ngay sau vạch thật.
+  assert.deepEqual(colOf(g, W, [0.284, 0.476]), [265, 477]);
+});
+
+test("a block that should have dividers but shows none is not read by the template", () => {
+  const g = gridOf(table({ dividers: [] }), block);
+  assert.equal(colOf(g, W, [0.284, 0.476]), null);
+  // Khối không có vạch chia (bảng kích thước) thì vẫn lấy theo khung.
+  assert.deepEqual(colOf(g, W, [0.284, 0.476], false), [287, 477]);
+});
+
+test("the PRP | ESP divider found only in its own row is used for that row", () => {
+  const im = table({ dividers: [792], left: 540, right: 960 });
+  // Vạch giữa hai ô công suất chỉ kẻ ở hàng thứ hai.
+  for (let y = 243; y < 283; y++) for (let x = 874; x <= 876; x++) im.d[y * W + x] = 252;
+  const b = { page: 1, x: [0.565, 0.719], cols: [[0.794, 0.956]], y: 0.2, pitch: 0.043, n: 10, rows: [] }, g = gridOf(im, b);
+  assert.equal(g.lines.some(([a]) => a > 860 && a < 890), false);
+  const own = linesIn(im, g, [g.bands[1]]), gr = { ...g, lines: [...g.lines, ...own.lines] };
+  assert.deepEqual(colOf(gr, W, [0.794, 0.874]), [795, 872]);
+  assert.deepEqual(colOf(gr, W, [0.8755, 0.956]), [878, 959]);
+});
+
+test("inkTouches catches a value cut at the cell edge, and passes the same value cut by the real grid", () => {
+  const im = table({ dividers: [262] }), g = gridOf(im, block), band = g.bands[0];
+  ink(im, 268, band[0] + 10, 300, band[1] - 10); // chữ số đầu ngay sau vạch chia thật (lệch trái so với khung)
+  const byTemplate = [0.284 * W + 3, band[0] + 3, 0.476 * W - 3, band[1] - 3];
+  assert.equal(inkTouches(im, byTemplate), "trái");
+  const [l, r] = colOf(g, W, [0.284, 0.476]);
+  assert.equal(inkTouches(im, [l, band[0] + 3, r, band[1] - 3]), null);
+  // Chữ chạy qua mép phải / mép dưới cũng là ô bị cắt.
+  ink(im, 470, band[0] + 10, 478, band[1] - 10);
+  assert.equal(inkTouches(im, [l, band[0] + 3, r, band[1] - 3]), "phải");
+  const im2 = table({ dividers: [280] }), b2 = gridOf(im2, block).bands[0];
+  ink(im2, 300, b2[1] - 5, 320, b2[1]);
+  assert.equal(inkTouches(im2, [284, b2[0] + 3, 476, b2[1] - 3]), "dưới");
+});
+
+test("gridOf gives null when the block has no shaded rows (another sheet style)", () => {
+  assert.equal(gridOf({ w: W, h: H, d: new Uint8Array(W * H).fill(255) }, block), null);
+});
+
+const sheet = (fields, bad = {}) => ({ fields, bad, raw: {} });
+const web = { model: "KP-YC1125P", prime: "900/1125", standby: "1000/1250", hz: "50", fuel: "253.3", engine: "YC6C1520-D31" };
+const base = { model: ["KP-YC1125P"], power: ["900/1125", "1000/ 1250"], hz: ["50"], fuel: ["253.3"], engine: ["YC6C1520-D31"] };
+
+test("engine code differing from the web only in 6 / 8 / B or G / GB is treated as unread, not as a mismatch", () => {
+  assert.equal(confusable("YCBC1520-D31", "YC6C1520-D31"), true);
+  assert.equal(confusable("6M11GB176/6", "6M11G176/6"), true);
+  assert.equal(confusable("QSK60-G7", "QSK60-G7"), false);
+  const j = judge(sheet({ ...base, engine: ["YCBC1520-D31"] }), web);
+  assert.equal(j.ok, true);
+  assert.equal(j.keep.engine, undefined);
+  assert.match(j.drop.engine, /chữ dễ lẫn/);
+});
+
+test("other engine differences (G1 / G2) stay listed as a mismatch", () => {
+  const j = judge(sheet({ ...base, engine: ["QSK60-G1"] }), { ...web, engine: "QSK60-G2" });
+  assert.equal(j.ok, false);
+  assert.deepEqual(j.off.map((o) => o.key), ["engine"]);
+});
+
+test("a PDF power differing from the web is listed but kept (Khoa 12/12/2026: the PDF wins)", () => {
+  const j = judge(sheet({ ...base, power: ["1350/1687.5", "1500/1875"] }), { ...web, prime: "1500/1875", standby: "1600/2000" });
+  assert.deepEqual(j.off.map((o) => o.key), ["prime", "standby"]);
+  assert.deepEqual(j.keep.power, ["1350/1687.5", "1500/1875"]);
+});
+
+test("height is no longer dropped when the canopy set is lower than the open set; width still is", () => {
+  const j = judge(sheet({ ...base, length: ["5800", "12192"], width: ["2800", "2438"], height: ["3400", "2591"] }), web);
+  assert.deepEqual(j.keep.height, ["3400", "2591"]);
+  assert.equal(j.keep.width, undefined);
+});
+
+test("a dimension column the sheet marks TBD / NA leaves the other column readable", () => {
+  const j = judge(sheet({ ...base, tank: [null, "2000"] }, { tank: "tờ ghi TBD" }), web);
+  assert.deepEqual(j.keep.tank, [null, "2000"]);
+  const k = judge(sheet({ ...base, tank: [null, "2000"] }, { tank: 'không đủ phiếu: "200" "2000"' }), web);
+  assert.equal(k.keep.tank, undefined);
+});
+
+test("webOf reads the machine's own figures and ignores Related Products", () => {
+  const html = `<title>KP-YC1125P 50Hz</title><div><p>Model: KP-YC1125P</p><p>Frequency: 50Hz</p><p>Prime Power (kW/kVA): 900/1125</p>
+    <p>Standby Power (kW/kVA): 1000/1250</p><p>Fuel cons 100%(L/H): 253.3</p><p>Engine Model: YC6C1520-D31</p><p>Protection grade: IP23&#8203;</p></div>
+    <h2>Related Products</h2><p>Model: KP-YC22P</p><p>Prime Power (kW/kVA): 17.6/22</p>`;
+  assert.deepEqual(webOf(html), { model: "KP-YC1125P", prime: "900/1125", standby: "1000/1250", hz: "50", fuel: "253.3", engine: "YC6C1520-D31", ip: "IP23", title: "KP-YC1125P 50Hz" });
+});

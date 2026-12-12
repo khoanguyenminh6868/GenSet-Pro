@@ -192,7 +192,7 @@ export async function readSheet(pdf, template, keep = null) {
 }
 // Đọc từ ảnh trang đã có ({ số trang: { w, h, d } }); `dir` là thư mục tạm cho ảnh gửi Tesseract.
 export async function readImages(ims, template, dir, keep = null) {
-  const T = TEMPLATES[template], labels = [], cells = [], bad = {}, fields = {}, raw = {}, grids = {};
+  const T = TEMPLATES[template], labels = [], cells = [], bad = {}, fields = {}, raw = {}, grids = {}, boxes = {};
   for (const [j, b] of T.blocks.entries()) {
     const im = ims[b.page], g = gridOf(im, b); grids[j] = g;
     if (!g) { for (const row of b.rows) bad[row.key] = "không thấy lưới bảng"; continue; }
@@ -211,6 +211,7 @@ export async function readImages(ims, template, dir, keep = null) {
       const col = colOf(gr, im.w, c, b.grid !== false), k = `${row.key}${i ? "#2" : ""}`;
       if (!col) { (fields[row.key] ||= [])[i] = null; bad[k] = "không thấy vạch chia cột"; return; }
       const box = [col[0], band[0] + 3, col[1], band[1] - 3], edge = inkTouches(im, box, g.tone);
+      (boxes[row.key] ||= [])[i] = [b.page, ...box.map(Math.round)];
       if (edge) { (fields[row.key] ||= [])[i] = null; bad[k] = `mực chạm mép ${edge} của ô (ô bị cắt)`; return; }
       cells.push({ key: row.key, i, form: row.form, im, box });
     });
@@ -230,7 +231,8 @@ export async function readImages(ims, template, dir, keep = null) {
   }
   const frac = (g, im) => g && { bands: g.bands.length, lines: g.lines.map(([a, c]) => +((a + c) / 2 / im.w).toFixed(4)), left: +(g.left / im.w).toFixed(4), right: +(g.right / im.w).toFixed(4) };
   const labelsOf = (b) => labels.filter((l) => l.b === b).map((l) => l.t);
-  return { fields, bad, raw, grid: Object.fromEntries(T.blocks.map((b, j) => [j, grids[j] && { ...frac(grids[j], ims[b.page]), labels: labelsOf(b) }])) };
+  // boxes: ô đã cắt của từng trường, [trang, x0, y0, x1, y1] điểm ảnh 300 dpi (để đối chiếu mắt).
+  return { fields, bad, raw, boxes, grid: Object.fromEntries(T.blocks.map((b, j) => [j, grids[j] && { ...frac(grids[j], ims[b.page]), labels: labelsOf(b) }])) };
 }
 
 const n1 = (s) => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return m ? Number(m[0]) : null; };
@@ -252,6 +254,11 @@ export function judge(sheet, web) {
   const keep = {}; for (const [k, v] of Object.entries(f)) if (v.some((x) => x != null)) keep[k] = v;
   const no = (k, why) => { if (keep[k]) { delete keep[k]; drop[k] = why; } };
   if (engConf) no("engine", `mã đọc "${one("engine")}" chỉ khác web "${web.engine}" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được`);
+  // Trường định danh khác web (không phải công suất): bỏ, chờ nhìn ảnh. Lượt 12/12 có ô đủ phiếu mà đọc sai ("DC09" → "DCOS",
+  // "D905" → "DS05", "4Z2.3-G11" → "472.3G11"), nên không nhận chữ tờ khi web của chính máy ghi khác. Công suất khác web
+  // thì giữ theo PDF (Khoa 12/12/2026) nhưng đánh dấu `eye` để nhìn ảnh xác nhận trước khi dùng.
+  for (const o of off) if (["model", "engine", "hz", "fuel"].includes(o.key) && o.sheet != null) no(o.key === "fuel" ? "fuel" : o.key, `khác trang web ("${o.sheet}" ↔ "${o.web}"), cần nhìn ảnh`);
+  const eye = off.filter((o) => (o.key === "prime" || o.key === "standby") && o.sheet != null).map((o) => o.key);
   // Tốc độ phải đúng tần số (4 cực: 50 Hz 1500, 60 Hz 1800; 2 cực gấp đôi).
   const hz = n1(web.hz), rpm = n1(one("rpm")); if (rpm && hz && rpm !== hz * 30 && rpm !== hz * 60) no("rpm", `${rpm} v/p không hợp ${hz} Hz`);
   for (const k of ["engPrime", "engStandby"]) { const m = String(one(k) ?? "").match(/\/\s*(\d{4})/); if (m && rpm && Number(m[1]) !== rpm) no(k, "tốc độ khác dòng Rated speed"); }
@@ -274,17 +281,17 @@ export function judge(sheet, web) {
   // Không áp cho chiều cao: bản trần đặt khung bồn dầu / ống xả có thể cao hơn vỏ (lượt thử 12/12: 9 tờ đọc đúng bị bỏ oan).
   for (const k of ["length", "width", "weight"]) if (keep[k] && n1(keep[k][1]) < n1(keep[k][0])) no(k, "bản có vỏ nhỏ hơn bản trần");
   if (keep.length && keep.width && keep.length.some((v, i) => n1(v) < n1(keep.width[i]))) { no("length", "dài nhỏ hơn rộng"); no("width", "rộng lớn hơn dài"); }
-  return { ok: !off.length, off, keep, drop };
+  return { ok: !off.length, off, keep, drop, eye };
 }
 // Số trên trang web của chính máy (Keypower: "Model: …", "Prime Power (kW/kVA): 900/1125"…), chỉ phần trước "Related Products".
 export function webOf(html) {
-  const text = html.split(/Related\s+Products/i)[0].replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<br\s*\/?>|<\/(?:p|div|li|tr|td|h\d)>/gi, "\n").replace(/<[^>]+>/g, " ")
-    .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/[​ ]/g, " ");
+  const text = html.split(/Related\s+Products/i)[0].replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<br\s*\/?>|<\/?(?:p|div|li|tr|td|h\d|title)\b[^>]*>/gi, "\n").replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&#8203;|&#x200b;/gi, "").replace(/[​ ]/g, " ");
   const lines = text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
   const at = (re) => { for (const l of lines) { const m = l.match(re); if (m) return m[1].trim(); } return null; };
   return {
     model: at(/^Model\s*:\s*(\S+)/i), prime: at(/^Prime Power\s*\(kW\/kVA\)\s*:\s*(.+)$/i), standby: at(/^Standby Power\s*\(kW\/kVA\)\s*:\s*(.+)$/i),
-    hz: at(/^Frequency\s*:\s*(\d+)\s*Hz/i), fuel: at(/^Fuel cons(?:umption)? 100\s*%\s*\(L\/H\)\s*:\s*(\S+)/i), engine: at(/^Engine Model\s*:\s*(\S+)/i), ip: at(/^Protection grade\s*:\s*(\S+)/i),
+    hz: at(/^Frequency\s*:\s*(\d+)\s*Hz/i), fuel: at(/^Fuel cons(?:umption)? 100\s*%\s*\(L\/H\)\s*:\s*(\S+)/i), engine: at(/^Engine Model\s*:\s*(.+)$/i), ip: at(/^Protection grade\s*:\s*(\S+)/i),
     title: (html.match(/<title>([^<]*)<\/title>/i) || [])[1]?.trim() ?? null,
   };
 }
