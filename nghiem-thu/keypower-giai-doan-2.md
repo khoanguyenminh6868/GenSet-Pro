@@ -1,8 +1,12 @@
-# Keypower OCR giai đoạn 2 — chạy tiếp từ lượt 4 (12/12/2026)
+# Keypower OCR giai đoạn 2 — DỪNG ở lượt 4 vì mẫu tờ mới (12/12/2026)
 
-**Kết luận:** sau #1533 đã `--rejudge` cả nhánh (đúng 3 tờ đổi như dự kiến), soát lại MỌI ô công suất của 133 tờ nhận ở lượt 1–3
-bằng ảnh mới cắt trên runner: **266 ô, 250 ô có số đều khớp ảnh, 0 ô sai**; 16 ô trống đều có lý do đúng. 3 ô mới của p274 (dầu 130 L,
-nước 120 L, khí nạp 1.15 m³/s) khớp ảnh. Đã bỏ `_dung.json`, lượt 4 đang chạy.
+**Kết luận:** soát lại MỌI ô công suất của 133 tờ nhận ở lượt 1–3 bằng ảnh mới cắt trên runner: **266 ô, 250 ô có số khớp ảnh, 0 sai**
+(16 ô trống có lý do đúng); p274 3 ô mới khớp. Lượt 4 (run 49013171018-1): 43 tờ đọc, 42 nhận, 1 loại, 7 trang không PDF; soát 440 ô
+(gồm 86 ô công suất, nhờ mã #1541) → **0 ô sai**. Lượt 4 **DỪNG** do chốt kiểm: nhãn lạ "Coolant capacity engine" và "Exhaust gas
+temperature" trên 2 tờ p547, p68 (mẫu tờ mới). `_dung.json` GIỮ NGUYÊN; 4 / ~19 lượt, 187 tờ đọc, 175 nhận.
+- Câu 3 (MỚI, cần quyết): hai nhãn lạ là hàng có thật của mẫu tờ mới (không phải OCR rác: tờ đọc đủ, ô khác khớp ảnh). Đề xuất: xoá
+  `_dung.json` cho chạy tiếp (hai hàng này khung chưa đọc nên bị bỏ qua, không sinh số); thêm hàng vào khung là việc riêng (đổi khung
+  phải đo lại cả tờ + sinh lại mốc). p1006 loại OAN (ảnh "KPX-H569P" = trang, OCR "KPX-HS69P"): mất tờ, không sinh số sai.
 - `ocr/keypower-run`: gộp main `58c24056` (`e8cec0cf`, `[skip ci]`) → `--rejudge` (`2467c057`) → gộp #1541 (`[skip ci]`) → bỏ `_dung.json` (`4470a74f`) = lượt 4 (run 49013171018).
 - `--rejudge` (mã #1533, 198 tờ): p274 bỏ prime "8900/1125" (+ dầu 130 L, nước 120 L, khí nạp 1.15 m3/s), p101 bỏ prime "220/250", p781 bỏ cả hai cột; 195 tờ y nguyên, 0 tờ đổi nhận / loại.
 - Ảnh hàng công suất (kèm hàng tiêu đề PRP / ESP): workflow phụ `sheets-power-crops.yml` (PR #1541) run 49011034901: 180 / 180 tờ nhận
