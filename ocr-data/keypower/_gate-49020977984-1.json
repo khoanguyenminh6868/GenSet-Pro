@@ -1,0 +1,5391 @@
+{
+ "run": "49020977984-1",
+ "at": "2026-12-12T20:25:23.460Z",
+ "ids": [
+  "p1045",
+  "p1062",
+  "p1082",
+  "p1126",
+  "p1129",
+  "p119",
+  "p139",
+  "p152",
+  "p214",
+  "p223",
+  "p226",
+  "p286",
+  "p288",
+  "p308",
+  "p348",
+  "p379",
+  "p394",
+  "p436",
+  "p45",
+  "p459",
+  "p460",
+  "p534",
+  "p539",
+  "p544",
+  "p550",
+  "p594",
+  "p618",
+  "p631",
+  "p634",
+  "p65",
+  "p657",
+  "p671",
+  "p674",
+  "p694",
+  "p700",
+  "p701",
+  "p732",
+  "p734",
+  "p749",
+  "p764",
+  "p785",
+  "p822",
+  "p832",
+  "p842",
+  "p848",
+  "p85",
+  "p853",
+  "p978",
+  "p995",
+  "p997"
+ ],
+ "sheets": 48,
+ "accepted": 44,
+ "noPdf": [
+  {
+   "id": "p139",
+   "why": "trang không có tờ PDF"
+  },
+  {
+   "id": "p657",
+   "why": "trang không có tờ PDF"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "p223",
+   "why": "tờ ghi model \"KP-W400P\", trang là \"KP-W375P\"",
+   "model": [
+    "KP-W400P",
+    "KP-W400P",
+    "KP-W400P",
+    "KP-W400P",
+    "KP-W400P",
+    "KP-W400P"
+   ]
+  },
+  {
+   "id": "p286",
+   "why": "tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\"",
+   "model": [
+    "KP-ME50S",
+    "KP-ME50S",
+    "KP-ME50S",
+    "KP-ME50S",
+    "KP-ME50S",
+    "KP-ME50S"
+   ]
+  },
+  {
+   "id": "p288",
+   "why": "tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\"",
+   "model": [
+    "KP-ME00P",
+    "KP-ME00P",
+    "KP-ME00P",
+    "KP-ME00P",
+    "KP-MG0O0P",
+    "KP-MEG00P"
+   ]
+  },
+  {
+   "id": "p459",
+   "why": "không đọc được model trên tờ để đối chiếu",
+   "model": [
+    "KP-BS80OOP",
+    "KP-BS80OP",
+    "KP-B80OP",
+    "KP-B80OP",
+    "KP-BS0OP",
+    "KP-BS80OOP"
+   ]
+  }
+ ],
+ "failed": [
+  {
+   "id": "p139",
+   "why": "0 tờ PDF"
+  },
+  {
+   "id": "p657",
+   "why": "0 tờ PDF"
+  }
+ ],
+ "fill": {
+  "model": {
+   "n": 44,
+   "got": 43,
+   "expect": 41.3,
+   "sd": 1.57,
+   "short": -1.7,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 7.8,
+     "sd": 1.03,
+     "short": -1.2,
+     "limit": 6.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 20,
+     "expect": 19.5,
+     "sd": 1.18,
+     "short": -0.5,
+     "limit": 15.6,
+     "verdict": null
+    }
+   }
+  },
+  "power": {
+   "n": 85,
+   "got": 83,
+   "expect": 79.7,
+   "sd": 2.22,
+   "short": -3.3,
+   "limit": 21.3,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 17,
+     "expect": 16.8,
+     "sd": 1.07,
+     "short": -0.2,
+     "limit": 13.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 27,
+     "got": 27,
+     "expect": 24.5,
+     "sd": 1.49,
+     "short": -2.5,
+     "limit": 19.6,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 40,
+     "got": 39,
+     "expect": 38.4,
+     "sd": 1.24,
+     "short": -0.6,
+     "limit": 30.7,
+     "verdict": null
+    }
+   }
+  },
+  "rpm": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "volt": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "hz": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "phase": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "pf": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "fuel": {
+   "n": 44,
+   "got": 39,
+   "expect": 39.1,
+   "sd": 1.98,
+   "short": 0.1,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 7,
+     "expect": 8.6,
+     "sd": 0.62,
+     "short": 1.6,
+     "limit": 6.9,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 18,
+     "expect": 16.5,
+     "sd": 1.88,
+     "short": -1.5,
+     "limit": 13.2,
+     "verdict": null
+    }
+   }
+  },
+  "startKw": {
+   "n": 44,
+   "got": 31,
+   "expect": 40.2,
+   "sd": 1.82,
+   "short": 9.2,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 8.2,
+     "sd": 0.86,
+     "short": 0.2,
+     "limit": 6.5,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 12,
+     "expect": 14,
+     "sd": 0,
+     "short": 2,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 11,
+     "expect": 18,
+     "sd": 1.6,
+     "short": 7,
+     "limit": 14.4,
+     "verdict": null
+    }
+   }
+  },
+  "battAh": {
+   "n": 44,
+   "got": 41,
+   "expect": 37.2,
+   "sd": 2.31,
+   "short": -3.8,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 13,
+     "expect": 10.2,
+     "sd": 1.67,
+     "short": -2.8,
+     "limit": 8.1,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 19,
+     "expect": 18,
+     "sd": 1.6,
+     "short": -1,
+     "limit": 14.4,
+     "verdict": null
+    }
+   }
+  },
+  "battN": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "auxV": {
+   "n": 44,
+   "got": 42,
+   "expect": 44,
+   "sd": 0,
+   "short": 2,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 9,
+     "sd": 0,
+     "short": 1,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 13,
+     "expect": 14,
+     "sd": 0,
+     "short": 1,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "chargeA": {
+   "n": 6,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "gt300": {
+     "sheets": 6,
+     "n": 6,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "type": {
+   "n": 88,
+   "got": 88,
+   "expect": 88,
+   "sd": 0,
+   "short": 0,
+   "limit": 22,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 18,
+     "expect": 18,
+     "sd": 0,
+     "short": 0,
+     "limit": 14.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 28,
+     "got": 28,
+     "expect": 28,
+     "sd": 0,
+     "short": 0,
+     "limit": 22.4,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 42,
+     "got": 42,
+     "expect": 42,
+     "sd": 0,
+     "short": 0,
+     "limit": 33.6,
+     "verdict": null
+    }
+   }
+  },
+  "length": {
+   "n": 86,
+   "got": 66,
+   "expect": 50.6,
+   "sd": 4.44,
+   "short": -15.4,
+   "limit": 21.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 10,
+     "expect": 13.9,
+     "sd": 1.78,
+     "short": 3.9,
+     "limit": 11.1,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 26,
+     "got": 24,
+     "expect": 11.8,
+     "sd": 2.54,
+     "short": -12.2,
+     "limit": 9.5,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 42,
+     "got": 32,
+     "expect": 24.9,
+     "sd": 3.18,
+     "short": -7.1,
+     "limit": 19.9,
+     "verdict": null
+    }
+   }
+  },
+  "width": {
+   "n": 86,
+   "got": 58,
+   "expect": 44.6,
+   "sd": 4.13,
+   "short": -13.4,
+   "limit": 21.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 14,
+     "expect": 17.2,
+     "sd": 0.88,
+     "short": 3.2,
+     "limit": 13.7,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 26,
+     "got": 24,
+     "expect": 11.8,
+     "sd": 2.54,
+     "short": -12.2,
+     "limit": 9.5,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 42,
+     "got": 20,
+     "expect": 15.6,
+     "sd": 3.13,
+     "short": -4.4,
+     "limit": 12.4,
+     "verdict": null
+    }
+   }
+  },
+  "height": {
+   "n": 86,
+   "got": 66,
+   "expect": 42.9,
+   "sd": 3.79,
+   "short": -23.1,
+   "limit": 21.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 18,
+     "expect": 18,
+     "sd": 0,
+     "short": 0,
+     "limit": 14.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 26,
+     "got": 14,
+     "expect": 4.7,
+     "sd": 1.97,
+     "short": -9.3,
+     "limit": 5.9,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 42,
+     "got": 34,
+     "expect": 20.2,
+     "sd": 3.24,
+     "short": -13.8,
+     "limit": 16.2,
+     "verdict": null
+    }
+   }
+  },
+  "weight": {
+   "n": 81,
+   "got": 48,
+   "expect": 36.3,
+   "sd": 3.87,
+   "short": -11.7,
+   "limit": 18.1,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 12,
+     "expect": 16.4,
+     "sd": 1.22,
+     "short": 4.4,
+     "limit": 13.1,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 27,
+     "got": 18,
+     "expect": 9.8,
+     "sd": 2.5,
+     "short": -8.2,
+     "limit": 7.9,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 18,
+     "n": 36,
+     "got": 18,
+     "expect": 10.1,
+     "sd": 2.69,
+     "short": -7.9,
+     "limit": 8.1,
+     "verdict": null
+    }
+   }
+  },
+  "tank": {
+   "n": 74,
+   "got": 44,
+   "expect": 27.9,
+   "sd": 3,
+   "short": -16.1,
+   "limit": 14,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 18,
+     "got": 16,
+     "expect": 17.2,
+     "sd": 0.88,
+     "short": 1.2,
+     "limit": 13.7,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 24,
+     "got": 20,
+     "expect": 7.2,
+     "sd": 2.24,
+     "short": -12.8,
+     "limit": 6.7,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 17,
+     "n": 32,
+     "got": 8,
+     "expect": 3.6,
+     "sd": 1.78,
+     "short": -4.4,
+     "limit": 5.3,
+     "verdict": null
+    }
+   }
+  },
+  "engineMake": {
+   "n": 44,
+   "got": 40,
+   "expect": 35.5,
+   "sd": 2.52,
+   "short": -4.5,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 11.5,
+     "sd": 1.44,
+     "short": -2.5,
+     "limit": 9.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 17,
+     "expect": 15,
+     "sd": 2.07,
+     "short": -2,
+     "limit": 12,
+     "verdict": null
+    }
+   }
+  },
+  "engine": {
+   "n": 44,
+   "got": 21,
+   "expect": 24.1,
+   "sd": 3.04,
+   "short": 3.1,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 5,
+     "expect": 5.3,
+     "sd": 1.47,
+     "short": 0.3,
+     "limit": 4.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 2,
+     "expect": 3.8,
+     "sd": 1.67,
+     "short": 1.8,
+     "limit": 5,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 14,
+     "expect": 15,
+     "sd": 2.07,
+     "short": 1,
+     "limit": 12,
+     "verdict": null
+    }
+   }
+  },
+  "cyl": {
+   "n": 44,
+   "got": 36,
+   "expect": 33.6,
+   "sd": 2.81,
+   "short": -2.4,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 7,
+     "sd": 1.26,
+     "short": -1,
+     "limit": 5.6,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 11,
+     "expect": 10.2,
+     "sd": 1.67,
+     "short": -0.8,
+     "limit": 8.1,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 17,
+     "expect": 16.5,
+     "sd": 1.88,
+     "short": -0.5,
+     "limit": 13.2,
+     "verdict": null
+    }
+   }
+  },
+  "layout": {
+   "n": 44,
+   "got": 39,
+   "expect": 38,
+   "sd": 2.07,
+   "short": -1,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 16,
+     "expect": 15,
+     "sd": 2.07,
+     "short": -1,
+     "limit": 12,
+     "verdict": null
+    }
+   }
+  },
+  "cycle": {
+   "n": 44,
+   "got": 43,
+   "expect": 44,
+   "sd": 0,
+   "short": 1,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 20,
+     "expect": 21,
+     "sd": 0,
+     "short": 1,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "asp": {
+   "n": 44,
+   "got": 35,
+   "expect": 36.3,
+   "sd": 2.51,
+   "short": 1.3,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 5,
+     "expect": 6.9,
+     "sd": 1.28,
+     "short": 1.9,
+     "limit": 5.5,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 11,
+     "expect": 11.5,
+     "sd": 1.44,
+     "short": 0.5,
+     "limit": 9.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 19,
+     "expect": 18,
+     "sd": 1.6,
+     "short": -1,
+     "limit": 14.4,
+     "verdict": null
+    }
+   }
+  },
+  "combustion": {
+   "n": 2,
+   "got": 2,
+   "expect": 2,
+   "sd": 0,
+   "short": 0,
+   "limit": 0.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 2,
+     "n": 2,
+     "got": 2,
+     "expect": 2,
+     "sd": 0,
+     "short": 0,
+     "limit": 1.6,
+     "verdict": null
+    }
+   }
+  },
+  "bore": {
+   "n": 44,
+   "got": 36,
+   "expect": 33.6,
+   "sd": 2.81,
+   "short": -2.4,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 7,
+     "sd": 1.26,
+     "short": -1,
+     "limit": 5.6,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 11,
+     "expect": 10.2,
+     "sd": 1.67,
+     "short": -0.8,
+     "limit": 8.1,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 17,
+     "expect": 16.5,
+     "sd": 1.88,
+     "short": -0.5,
+     "limit": 13.2,
+     "verdict": null
+    }
+   }
+  },
+  "disp": {
+   "n": 44,
+   "got": 36,
+   "expect": 33.6,
+   "sd": 2.81,
+   "short": -2.4,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 7,
+     "sd": 1.26,
+     "short": -1,
+     "limit": 5.6,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 11,
+     "expect": 10.2,
+     "sd": 1.67,
+     "short": -0.8,
+     "limit": 8.1,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 17,
+     "expect": 16.5,
+     "sd": 1.88,
+     "short": -0.5,
+     "limit": 13.2,
+     "verdict": null
+    }
+   }
+  },
+  "compr": {
+   "n": 44,
+   "got": 32,
+   "expect": 38.5,
+   "sd": 2.02,
+   "short": 6.5,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 7,
+     "expect": 6,
+     "sd": 1.41,
+     "short": -1,
+     "limit": 4.8,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 10,
+     "expect": 11.5,
+     "sd": 1.44,
+     "short": 1.5,
+     "limit": 9.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 15,
+     "expect": 21,
+     "sd": 0,
+     "short": 6,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "engPrime": {
+   "n": 44,
+   "got": 26,
+   "expect": 23.9,
+   "sd": 3.2,
+   "short": -2.1,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 3,
+     "expect": 5.3,
+     "sd": 1.47,
+     "short": 2.3,
+     "limit": 4.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 9,
+     "expect": 5.1,
+     "sd": 1.8,
+     "short": -3.9,
+     "limit": 5.4,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 14,
+     "expect": 13.5,
+     "sd": 2.2,
+     "short": -0.5,
+     "limit": 10.8,
+     "verdict": null
+    }
+   }
+  },
+  "engStandby": {
+   "n": 44,
+   "got": 31,
+   "expect": 35.5,
+   "sd": 2.6,
+   "short": 4.5,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 6,
+     "expect": 6.5,
+     "sd": 1.34,
+     "short": 0.5,
+     "limit": 5.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 10,
+     "expect": 11.5,
+     "sd": 1.44,
+     "short": 1.5,
+     "limit": 9.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 15,
+     "expect": 17.5,
+     "sd": 1.71,
+     "short": 2.5,
+     "limit": 14,
+     "verdict": null
+    }
+   }
+  },
+  "ratedOut": {
+   "n": 2,
+   "got": 2,
+   "expect": 2,
+   "sd": 0,
+   "short": 0,
+   "limit": 0.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 2,
+     "n": 2,
+     "got": 2,
+     "expect": 2,
+     "sd": 0,
+     "short": 0,
+     "limit": 1.6,
+     "verdict": null
+    }
+   }
+  },
+  "contRating": {
+   "n": 2,
+   "got": 2,
+   "expect": 2,
+   "sd": 0,
+   "short": 0,
+   "limit": 0.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 2,
+     "n": 2,
+     "got": 2,
+     "expect": 2,
+     "sd": 0,
+     "short": 0,
+     "limit": 1.6,
+     "verdict": null
+    }
+   }
+  },
+  "gov": {
+   "n": 44,
+   "got": 35,
+   "expect": 35.4,
+   "sd": 2.49,
+   "short": 0.4,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 7,
+     "sd": 1.26,
+     "short": -1,
+     "limit": 5.6,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 9,
+     "expect": 8.9,
+     "sd": 1.8,
+     "short": -0.1,
+     "limit": 7.1,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 18,
+     "expect": 19.5,
+     "sd": 1.18,
+     "short": 1.5,
+     "limit": 15.6,
+     "verdict": null
+    }
+   }
+  },
+  "fuelSys": {
+   "n": 2,
+   "got": 2,
+   "expect": 2,
+   "sd": 0,
+   "short": 0,
+   "limit": 0.5,
+   "verdict": null,
+   "groups": {
+    "gt300": {
+     "sheets": 2,
+     "n": 2,
+     "got": 2,
+     "expect": 2,
+     "sd": 0,
+     "short": 0,
+     "limit": 1.6,
+     "verdict": null
+    }
+   }
+  },
+  "coolOpen": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "coolSilent": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "oil": {
+   "n": 44,
+   "got": 35,
+   "expect": 37.8,
+   "sd": 1.84,
+   "short": 2.8,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 4,
+     "expect": 4.1,
+     "sd": 1.49,
+     "short": 0.1,
+     "limit": 4.5,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 10,
+     "expect": 12.7,
+     "sd": 1.08,
+     "short": 2.7,
+     "limit": 10.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "coolant": {
+   "n": 42,
+   "got": 33,
+   "expect": 29.5,
+   "sd": 2.66,
+   "short": -3.5,
+   "limit": 10.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 8,
+     "n": 8,
+     "got": 4,
+     "expect": 2.3,
+     "sd": 1.28,
+     "short": -1.7,
+     "limit": 3.8,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 13,
+     "expect": 11.5,
+     "sd": 1.44,
+     "short": -1.5,
+     "limit": 9.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 20,
+     "n": 20,
+     "got": 16,
+     "expect": 15.7,
+     "sd": 1.84,
+     "short": -0.3,
+     "limit": 12.6,
+     "verdict": null
+    }
+   }
+  },
+  "coolantPlain": {
+   "n": 2,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 2,
+     "n": 2,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "speedStab": {
+   "n": 44,
+   "got": 38,
+   "expect": 40,
+   "sd": 1.9,
+   "short": 2,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 8,
+     "expect": 7.8,
+     "sd": 1.03,
+     "short": -0.2,
+     "limit": 6.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 11,
+     "expect": 12.7,
+     "sd": 1.08,
+     "short": 1.7,
+     "limit": 10.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 19,
+     "expect": 19.5,
+     "sd": 1.18,
+     "short": 0.5,
+     "limit": 15.6,
+     "verdict": null
+    }
+   }
+  },
+  "start": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "exhTemp": {
+   "n": 43,
+   "got": 31,
+   "expect": 25.2,
+   "sd": 3.23,
+   "short": -5.8,
+   "limit": 10.8,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 8,
+     "n": 8,
+     "got": 5,
+     "expect": 4.8,
+     "sd": 1.39,
+     "short": -0.2,
+     "limit": 4.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 11,
+     "expect": 8.4,
+     "sd": 1.83,
+     "short": -2.6,
+     "limit": 6.7,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 15,
+     "expect": 12,
+     "sd": 2.27,
+     "short": -3,
+     "limit": 9.6,
+     "verdict": null
+    }
+   }
+  },
+  "exhFlow": {
+   "n": 42,
+   "got": 18,
+   "expect": 25.7,
+   "sd": 3.04,
+   "short": 7.7,
+   "limit": 10.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 5,
+     "expect": 5.3,
+     "sd": 1.47,
+     "short": 0.3,
+     "limit": 4.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 13,
+     "got": 6,
+     "expect": 10.4,
+     "sd": 1.44,
+     "short": 4.4,
+     "limit": 8.3,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 20,
+     "n": 20,
+     "got": 7,
+     "expect": 10,
+     "sd": 2.24,
+     "short": 3,
+     "limit": 8,
+     "verdict": null
+    }
+   }
+  },
+  "backP": {
+   "n": 44,
+   "got": 29,
+   "expect": 32.2,
+   "sd": 2.81,
+   "short": 3.2,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 5,
+     "expect": 6.5,
+     "sd": 1.34,
+     "short": 1.5,
+     "limit": 5.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 10,
+     "expect": 12.7,
+     "sd": 1.08,
+     "short": 2.7,
+     "limit": 10.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 14,
+     "expect": 12.9,
+     "sd": 2.23,
+     "short": -1.1,
+     "limit": 10.3,
+     "verdict": null
+    }
+   }
+  },
+  "intake": {
+   "n": 38,
+   "got": 22,
+   "expect": 27.5,
+   "sd": 2.5,
+   "short": 5.5,
+   "limit": 9.5,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 5,
+     "n": 5,
+     "got": 3,
+     "expect": 4.6,
+     "sd": 0.62,
+     "short": 1.6,
+     "limit": 3.7,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 10,
+     "expect": 12.7,
+     "sd": 1.08,
+     "short": 2.7,
+     "limit": 10.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 19,
+     "n": 19,
+     "got": 9,
+     "expect": 10.2,
+     "sd": 2.17,
+     "short": 1.2,
+     "limit": 8.2,
+     "verdict": null
+    }
+   }
+  },
+  "coolAir": {
+   "n": 18,
+   "got": 5,
+   "expect": 5.4,
+   "sd": 1.91,
+   "short": 0.4,
+   "limit": 5.7,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 4,
+     "n": 4,
+     "got": 1,
+     "expect": 0.8,
+     "sd": 0.8,
+     "short": -0.2,
+     "limit": 2.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 4,
+     "n": 4,
+     "got": 2,
+     "expect": 1.7,
+     "sd": 0.99,
+     "short": -0.3,
+     "limit": 3,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 10,
+     "n": 10,
+     "got": 2,
+     "expect": 2.9,
+     "sd": 1.43,
+     "short": 0.9,
+     "limit": 4.3,
+     "verdict": null
+    }
+   }
+  },
+  "waterFlow": {
+   "n": 0,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 0,
+     "n": 0,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "ambLimit": {
+   "n": 1,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "gt300": {
+     "sheets": 1,
+     "n": 1,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "coolantRatio": {
+   "n": 3,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "gt300": {
+     "sheets": 3,
+     "n": 3,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "fanKw": {
+   "n": 1,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "gt300": {
+     "sheets": 1,
+     "n": 1,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "coolSysAir": {
+   "n": 0,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {}
+  },
+  "coolDesign": {
+   "n": 1,
+   "got": 1,
+   "expect": 0,
+   "sd": 0,
+   "short": -1,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "gt300": {
+     "sheets": 1,
+     "n": 1,
+     "got": 1,
+     "expect": 0,
+     "sd": 0,
+     "short": -1,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  },
+  "fuelEsp": {
+   "n": 37,
+   "got": 29,
+   "expect": 35.6,
+   "sd": 1.06,
+   "short": 6.6,
+   "limit": 9.3,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 7,
+     "n": 7,
+     "got": 3,
+     "expect": 5.6,
+     "sd": 1.06,
+     "short": 2.6,
+     "limit": 4.5,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 13,
+     "got": 10,
+     "expect": 13,
+     "sd": 0,
+     "short": 3,
+     "limit": 10.4,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 17,
+     "n": 17,
+     "got": 16,
+     "expect": 17,
+     "sd": 0,
+     "short": 1,
+     "limit": 13.6,
+     "verdict": null
+    }
+   }
+  },
+  "fuel100": {
+   "n": 44,
+   "got": 35,
+   "expect": 37.4,
+   "sd": 2.2,
+   "short": 2.4,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 6,
+     "expect": 5.3,
+     "sd": 1.47,
+     "short": -0.7,
+     "limit": 4.4,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 12,
+     "expect": 12.7,
+     "sd": 1.08,
+     "short": 0.7,
+     "limit": 10.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 17,
+     "expect": 19.4,
+     "sd": 1.22,
+     "short": 2.4,
+     "limit": 15.5,
+     "verdict": null
+    }
+   }
+  },
+  "fuel75": {
+   "n": 40,
+   "got": 37,
+   "expect": 33.3,
+   "sd": 2.3,
+   "short": -3.7,
+   "limit": 10,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 8,
+     "n": 8,
+     "got": 7,
+     "expect": 6.4,
+     "sd": 1.13,
+     "short": -0.6,
+     "limit": 5.1,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 13,
+     "got": 12,
+     "expect": 9.5,
+     "sd": 1.61,
+     "short": -2.5,
+     "limit": 7.6,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 19,
+     "n": 19,
+     "got": 18,
+     "expect": 17.4,
+     "sd": 1.2,
+     "short": -0.6,
+     "limit": 13.9,
+     "verdict": null
+    }
+   }
+  },
+  "fuel50": {
+   "n": 40,
+   "got": 35,
+   "expect": 32.5,
+   "sd": 2.32,
+   "short": -2.5,
+   "limit": 10,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 8,
+     "n": 8,
+     "got": 6,
+     "expect": 4.4,
+     "sd": 1.41,
+     "short": -1.6,
+     "limit": 4.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 13,
+     "n": 13,
+     "got": 12,
+     "expect": 10.6,
+     "sd": 1.39,
+     "short": -1.4,
+     "limit": 8.5,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 19,
+     "n": 19,
+     "got": 17,
+     "expect": 17.4,
+     "sd": 1.2,
+     "short": 0.4,
+     "limit": 13.9,
+     "verdict": null
+    }
+   }
+  },
+  "excit": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "altPf": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "vadj": {
+   "n": 44,
+   "got": 40,
+   "expect": 35.9,
+   "sd": 2.41,
+   "short": -4.1,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 13,
+     "expect": 8.9,
+     "sd": 1.8,
+     "short": -4.1,
+     "limit": 7.1,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 18,
+     "expect": 18,
+     "sd": 1.6,
+     "short": 0,
+     "limit": 14.4,
+     "verdict": null
+    }
+   }
+  },
+  "vreg": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "insul": {
+   "n": 44,
+   "got": 44,
+   "expect": 44,
+   "sd": 0,
+   "short": 0,
+   "limit": 11,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 9,
+     "expect": 9,
+     "sd": 0,
+     "short": 0,
+     "limit": 7.2,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 14,
+     "expect": 14,
+     "sd": 0,
+     "short": 0,
+     "limit": 11.2,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 21,
+     "expect": 21,
+     "sd": 0,
+     "short": 0,
+     "limit": 16.8,
+     "verdict": null
+    }
+   }
+  },
+  "ip": {
+   "n": 44,
+   "got": 0,
+   "expect": 0,
+   "sd": 0,
+   "short": 0,
+   "limit": 0,
+   "verdict": null,
+   "groups": {
+    "le50": {
+     "sheets": 9,
+     "n": 9,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    },
+    "50-300": {
+     "sheets": 14,
+     "n": 14,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    },
+    "gt300": {
+     "sheets": 21,
+     "n": 21,
+     "got": 0,
+     "expect": 0,
+     "sd": 0,
+     "short": 0,
+     "limit": 0,
+     "verdict": null
+    }
+   }
+  }
+ },
+ "cellsByField": {
+  "model": 43,
+  "power": 83,
+  "rpm": 44,
+  "volt": 44,
+  "hz": 44,
+  "phase": 44,
+  "pf": 44,
+  "fuel": 39,
+  "startKw": 31,
+  "battAh": 41,
+  "battN": 44,
+  "auxV": 42,
+  "chargeA": 0,
+  "type": 88,
+  "length": 66,
+  "width": 58,
+  "height": 66,
+  "weight": 48,
+  "tank": 44,
+  "engineMake": 40,
+  "engine": 21,
+  "cyl": 36,
+  "layout": 39,
+  "cycle": 43,
+  "asp": 35,
+  "combustion": 2,
+  "bore": 36,
+  "disp": 36,
+  "compr": 32,
+  "engPrime": 26,
+  "engStandby": 31,
+  "ratedOut": 2,
+  "contRating": 2,
+  "gov": 35,
+  "fuelSys": 2,
+  "coolOpen": 44,
+  "coolSilent": 44,
+  "oil": 35,
+  "coolant": 33,
+  "coolantPlain": 0,
+  "speedStab": 38,
+  "start": 44,
+  "exhTemp": 31,
+  "exhFlow": 18,
+  "backP": 29,
+  "intake": 22,
+  "coolAir": 5,
+  "waterFlow": 0,
+  "ambLimit": 0,
+  "coolantRatio": 0,
+  "fanKw": 0,
+  "coolSysAir": 0,
+  "coolDesign": 1,
+  "fuelEsp": 29,
+  "fuel100": 35,
+  "fuel75": 37,
+  "fuel50": 35,
+  "excit": 44,
+  "altPf": 44,
+  "vadj": 40,
+  "vreg": 44,
+  "insul": 44,
+  "ip": 0
+ },
+ "noLabel": [
+  "p550",
+  "p65"
+ ],
+ "strangeLabels": {
+  "enginewaterflowtoengine": [
+   "p544"
+  ],
+  "pistonspeed": [
+   "p550"
+  ],
+  "maxexhausttemperature": [
+   "p550"
+  ]
+ },
+ "eye": [
+  "p539"
+ ],
+ "newMakes": [],
+ "newShapes": [
+  "p544",
+  "p550",
+  "p65"
+ ],
+ "review": [
+  {
+   "id": "p539",
+   "key": "power",
+   "col": 2,
+   "why": "eye: công suất tờ khác web"
+  },
+  {
+   "id": "p223",
+   "key": "model",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-W400P\", trang là \"KP-W375P\""
+  },
+  {
+   "id": "p223",
+   "key": "power",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-W400P\", trang là \"KP-W375P\""
+  },
+  {
+   "id": "p223",
+   "key": "power",
+   "col": 2,
+   "why": "tờ bị loại: tờ ghi model \"KP-W400P\", trang là \"KP-W375P\""
+  },
+  {
+   "id": "p223",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-W400P\", trang là \"KP-W375P\""
+  },
+  {
+   "id": "p223",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-W400P\", trang là \"KP-W375P\""
+  },
+  {
+   "id": "p223",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-W400P\", trang là \"KP-W375P\""
+  },
+  {
+   "id": "p286",
+   "key": "model",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\""
+  },
+  {
+   "id": "p286",
+   "key": "power",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\""
+  },
+  {
+   "id": "p286",
+   "key": "power",
+   "col": 2,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\""
+  },
+  {
+   "id": "p286",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\""
+  },
+  {
+   "id": "p286",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\""
+  },
+  {
+   "id": "p286",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME50S\", trang là \"KP-M650S\""
+  },
+  {
+   "id": "p288",
+   "key": "model",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\""
+  },
+  {
+   "id": "p288",
+   "key": "power",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\""
+  },
+  {
+   "id": "p288",
+   "key": "power",
+   "col": 2,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\""
+  },
+  {
+   "id": "p288",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\""
+  },
+  {
+   "id": "p288",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\""
+  },
+  {
+   "id": "p288",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ bị loại: tờ ghi model \"KP-ME00P\", trang là \"KP-M600P\""
+  },
+  {
+   "id": "p459",
+   "key": "model",
+   "col": 1,
+   "why": "tờ bị loại: không đọc được model trên tờ để đối chiếu"
+  },
+  {
+   "id": "p459",
+   "key": "power",
+   "col": 1,
+   "why": "tờ bị loại: không đọc được model trên tờ để đối chiếu"
+  },
+  {
+   "id": "p459",
+   "key": "power",
+   "col": 2,
+   "why": "tờ bị loại: không đọc được model trên tờ để đối chiếu"
+  },
+  {
+   "id": "p459",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ bị loại: không đọc được model trên tờ để đối chiếu"
+  },
+  {
+   "id": "p459",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ bị loại: không đọc được model trên tờ để đối chiếu"
+  },
+  {
+   "id": "p459",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ bị loại: không đọc được model trên tờ để đối chiếu"
+  },
+  {
+   "id": "p460",
+   "key": "model",
+   "col": 1,
+   "why": "tờ nhận theo đường C1 (model chưa đọc được): soát ô định danh"
+  },
+  {
+   "id": "p460",
+   "key": "power",
+   "col": 1,
+   "why": "tờ nhận theo đường C1 (model chưa đọc được): soát ô định danh"
+  },
+  {
+   "id": "p460",
+   "key": "power",
+   "col": 2,
+   "why": "tờ nhận theo đường C1 (model chưa đọc được): soát ô định danh"
+  },
+  {
+   "id": "p460",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ nhận theo đường C1 (model chưa đọc được): soát ô định danh"
+  },
+  {
+   "id": "p460",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ nhận theo đường C1 (model chưa đọc được): soát ô định danh"
+  },
+  {
+   "id": "p460",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ nhận theo đường C1 (model chưa đọc được): soát ô định danh"
+  },
+  {
+   "id": "p1045",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1045",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1062",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1062",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1082",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1126",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1129",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p1129",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p119",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p119",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p152",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p214",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p214",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p226",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p226",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p308",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p348",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p348",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p379",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p379",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p394",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p436",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p45",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p45",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p460",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p460",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p534",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p539",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p544",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p550",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p594",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p618",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p631",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p631",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p634",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p65",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p671",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p671",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p674",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p674",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p694",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p700",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p701",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p732",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p734",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p749",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p764",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p785",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p822",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p822",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p842",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p848",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p85",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p85",
+   "key": "weight",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p853",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p995",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p997",
+   "key": "coolant",
+   "col": 1,
+   "why": "khoảng rộng hơn ×10: soát mọi ô"
+  },
+  {
+   "id": "p45",
+   "key": "chargeA",
+   "col": 1,
+   "value": "35",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p534",
+   "key": "chargeA",
+   "col": 1,
+   "value": "35",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p539",
+   "key": "chargeA",
+   "col": 1,
+   "value": "35",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p544",
+   "key": "chargeA",
+   "col": 1,
+   "value": "35",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p550",
+   "key": "chargeA",
+   "col": 1,
+   "value": "55",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p65",
+   "key": "chargeA",
+   "col": 1,
+   "value": "35",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p65",
+   "key": "coolSysAir",
+   "col": 1,
+   "value": "14.7 m3/S",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p732",
+   "key": "coolantPlain",
+   "col": 1,
+   "value": "2L",
+   "why": "trường chưa có khoảng: soát để đặt khoảng"
+  },
+  {
+   "id": "p544",
+   "key": "model",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "power",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "power",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "rpm",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "volt",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "hz",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "phase",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "pf",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "fuel",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "battAh",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "battN",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "auxV",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "type",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "type",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "length",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "length",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "width",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "width",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "height",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "height",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "weight",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "tank",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "tank",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "engineMake",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "engine",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "cyl",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "layout",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "cycle",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "asp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "bore",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "disp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "compr",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "engPrime",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "engStandby",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "coolOpen",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "coolSilent",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "oil",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "speedStab",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "start",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "exhFlow",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "intake",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "coolantRatio",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "fuelEsp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "fuel100",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "fuel75",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "fuel50",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "excit",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "altPf",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "vadj",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "vreg",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "insul",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p544",
+   "key": "ip",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "model",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "power",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "power",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "rpm",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "volt",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "hz",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "phase",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "pf",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "fuel",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "battAh",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "battN",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "auxV",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "type",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "type",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "length",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "length",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "width",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "width",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "height",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "height",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "weight",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "tank",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "tank",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "engineMake",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "engine",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "cyl",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "layout",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "cycle",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "asp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "bore",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "disp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "engPrime",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "engStandby",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "fuelSys",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "coolOpen",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "coolSilent",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "oil",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "coolantPlain",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "speedStab",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "start",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "exhFlow",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "intake",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "coolantRatio",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "fuelEsp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "fuel100",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "fuel75",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "fuel50",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "excit",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "altPf",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "vadj",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "vreg",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "insul",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p550",
+   "key": "ip",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "model",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "power",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "power",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "rpm",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "volt",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "hz",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "phase",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "pf",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fuel",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "battAh",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "battN",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "auxV",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "type",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "type",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "length",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "length",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "width",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "width",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "height",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "height",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "weight",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "weight",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "tank",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "tank",
+   "col": 2,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "engineMake",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "engine",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "cyl",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "layout",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "cycle",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "asp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "bore",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "disp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "engPrime",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "engStandby",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "gov",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fuelSys",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "coolOpen",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "coolSilent",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "oil",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "speedStab",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "start",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "ambLimit",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "coolantRatio",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fanKw",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "coolDesign",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fuelEsp",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fuel100",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fuel75",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "fuel50",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "excit",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "altPf",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "vadj",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "vreg",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "insul",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p65",
+   "key": "ip",
+   "col": 1,
+   "why": "mẫu tờ mới (tập hàng khác 48 tờ): tờ đầu tiên, đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "model",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "power",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "power",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "rpm",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "volt",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "phase",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "pf",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "startKw",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "battAh",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "battN",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "auxV",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "type",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "type",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "length",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "length",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "width",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "width",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "height",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "height",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "weight",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "weight",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "tank",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "tank",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "engineMake",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "cyl",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "layout",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "cycle",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "asp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "bore",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "disp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "compr",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "engPrime",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "engStandby",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "gov",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "coolOpen",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "coolSilent",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "oil",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "coolant",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "speedStab",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "start",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "exhTemp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "exhFlow",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "backP",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "intake",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "coolAir",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "fuelEsp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "fuel100",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "fuel75",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "fuel50",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "excit",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "altPf",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "vadj",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "vreg",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "insul",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p978",
+   "key": "ip",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "model",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "power",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "power",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "rpm",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "volt",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "hz",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "phase",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "pf",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "fuel",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "startKw",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "battAh",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "battN",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "auxV",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "type",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "type",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "length",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "length",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "width",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "width",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "height",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "height",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "weight",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "weight",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "tank",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "tank",
+   "col": 2,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "engineMake",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "engine",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "cyl",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "layout",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "cycle",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "asp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "bore",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "disp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "compr",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "engPrime",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "engStandby",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "gov",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "coolOpen",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "coolSilent",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "oil",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "speedStab",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "start",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "exhTemp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "exhFlow",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "backP",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "intake",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "coolAir",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "fuelEsp",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "fuel100",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "fuel75",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "fuel50",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "excit",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "altPf",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "vadj",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "vreg",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "insul",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p749",
+   "key": "ip",
+   "col": 1,
+   "why": "tờ ngẫu nhiên: đủ ô"
+  },
+  {
+   "id": "p1045",
+   "key": "backP",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p308",
+   "key": "startKw",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p394",
+   "key": "battAh",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p618",
+   "key": "tank",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p631",
+   "key": "battAh",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p1045",
+   "key": "weight",
+   "col": 2,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p460",
+   "key": "startKw",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p732",
+   "key": "oil",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p1129",
+   "key": "weight",
+   "col": 2,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p348",
+   "key": "backP",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p734",
+   "key": "battAh",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p308",
+   "key": "exhFlow",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p618",
+   "key": "tank",
+   "col": 2,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p842",
+   "key": "backP",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p1082",
+   "key": "exhTemp",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p534",
+   "key": "exhTemp",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p764",
+   "key": "battAh",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p1129",
+   "key": "backP",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p1082",
+   "key": "intake",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p594",
+   "key": "startKw",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p394",
+   "key": "startKw",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p842",
+   "key": "intake",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p700",
+   "key": "backP",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p785",
+   "key": "exhFlow",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p85",
+   "key": "tank",
+   "col": 1,
+   "why": "ô C2 ngẫu nhiên"
+  },
+  {
+   "id": "p1045",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1045",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1062",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1062",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1082",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1082",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1126",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1126",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1129",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p1129",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p119",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p119",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p152",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p152",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p214",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p214",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p226",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p226",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p308",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p308",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p348",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p348",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p379",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p379",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p394",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p394",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p436",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p436",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p45",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p45",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p534",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p534",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p539",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p594",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p594",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p618",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p618",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p631",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p631",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p634",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p634",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p671",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p671",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p674",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p674",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p694",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p694",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p700",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p700",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p701",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p701",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p732",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p732",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p734",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p734",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p764",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p764",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p785",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p785",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p822",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p822",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p832",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p832",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p842",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p842",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p848",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p848",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p85",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p85",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p853",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p853",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p995",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p995",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p997",
+   "key": "power",
+   "col": 1,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  },
+  {
+   "id": "p997",
+   "key": "power",
+   "col": 2,
+   "why": "công suất: soát mọi ô của tờ nhận"
+  }
+ ],
+ "stop": [],
+ "warn": [],
+ "broken": [],
+ "gateFile": "_gate-49020977984-1.json"
+}
