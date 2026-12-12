@@ -79,3 +79,12 @@ KHÔNG phải bộ đọc (chữ đã lưu vẫn đọc y bản cũ) mà là tra
 - `thu-cao/pingchang-chu` (run 48989894759) và `thu-cao/ettes-elitech-chu` (run 48989913220): workflow chỉ chạy `probe/pingchang.mjs`
   (UA của `crawl-specs.mjs`, đọc thường + Chromium, lưu chữ + HTML thô vào `probe/`). Hết việc thì xoá tay được (phiên cloud không xoá ref).
 - Nhánh `thu-cao/15ncc-g1..g4`, `thu-cao/15ncc-camda`: KHÔNG đụng.
+
+### Quyết định cho PR dữ liệu (điều phối 12/12/2026 16:09 UTC; câu 5 Khoa quyết 12/12) — CHƯA làm, chờ tin điều phối sau khi 5 PR cào lại + #1524 merge
+1. koten "% Prime power" = tiêu hao: nhận (nếu soát #1524 không bác), đơn vị vẫn ghi thiếu.
+2. powerpack: lấy 125 bảng lượt mới, giữ pg1000-b cũ, không lấy 31 trang ổn áp.
+3. powerzoo 14 trang đổi địa chỉ cùng mã "pd…": cùng trang.
+4. camda 3 trang mới: `TABLE_CAPTIONS` trong PR dữ liệu.
+5. BỎ HẲN ettes EC-150N5 và elitech EPS125IZA-3S; 12 model ettes còn lại lấy từ trang mới; pingchang giữ bản cũ; trang khác không ra bảng giữ bản cũ.
+   Kiểm trước (16:10 UTC): hai mã KHÔNG có trong `sources/`, `specs/`, `cn/` của nhánh `thu-cao/15ncc-g2`; chỉ còn ở `cn/` của main
+   (ettes-power, elitech-power). Lúc làm PR dữ liệu: kiểm lại trên bản cào mới, rồi sau khi bỏ kiểm không còn chỗ trỏ tới (bảng, bản chuẩn, Gợi ý).

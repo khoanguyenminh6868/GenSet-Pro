@@ -4,4 +4,4 @@
 - Không sửa bộ đọc (lý do từng trang): powerpack (bộ cào kẹt vòng /products/products/), pingchang (site Aliyun bị dừng), 38 trang (đổi địa chỉ / web gỡ / dropRepeats).
 - Đo: cn/ hôm nay chỉ koten đổi (5 bảng); NCC khác y hệt; test 2.789 + spec-norm, verify, quality xanh; CI #1524 tại 03838a84: suppliers / spec-diff / server / web xanh.
 - Báo cáo: nghiem-thu/bo-doc-4-ncc.md + .tsv. 5 câu chờ Khoa (tiêu hao koten, powerpack, powerzoo, camda trang mới, pingchang / ettes / elitech).
-- Chưa làm (đúng brief): PR dữ liệu thứ hai — chờ điều phối nhắn sau khi 5 PR cào lại merge. Nhánh thử thu-cao/pingchang-chu, thu-cao/ettes-elitech-chu có thể xoá tay.
+- Đã nhận 5 quyết định của điều phối (ghi cuối báo cáo); PR dữ liệu CHƯA làm, chờ tin sau khi 5 PR cào lại + #1524 merge. Nhánh thử thu-cao/pingchang-chu, thu-cao/ettes-elitech-chu có thể xoá tay.
