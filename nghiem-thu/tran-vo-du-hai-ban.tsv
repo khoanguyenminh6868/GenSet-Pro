@@ -7158,6 +7158,63 @@
 1	genset:rise-power#RVM91	weight	cũ (không còn y hệt)	1350		["basis","enclosure"]	1350	{"n":111,"row":1,"supplierId":"rise-power","table":12}
 1	genset:rise-power#RVM91	weight	mới	1350	{"enclosure":"open"}	["basis"]	1350	{"n":111,"row":1,"supplierId":"rise-power","table":12}
 1	genset:rise-power#RVM91	weight	mới	1905	{"enclosure":"enclosed"}	["basis"]	1905	{"n":111,"row":1,"supplierId":"rise-power","table":12}
+1	genset:shengfeng-fuan#GF/GFS110	weight	cũ (không còn y hệt)	2000		["basis","enclosure"]	2000	{"n":101,"row":1,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS110	weight	mới	2000	{"enclosure":"open"}	["basis"]	2000	{"n":101,"row":1,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS110	weight	mới	2250	{"enclosure":"enclosed"}	["basis"]	2250	{"n":101,"row":1,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS120	weight	cũ (không còn y hệt)	2300		["basis","enclosure"]	2300	{"n":101,"row":2,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS120	weight	mới	2300	{"enclosure":"open"}	["basis"]	2300	{"n":101,"row":2,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS120	weight	mới	2500	{"enclosure":"enclosed"}	["basis"]	2500	{"n":101,"row":2,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS140	weight	cũ (không còn y hệt)	2450		["basis","enclosure"]	2450	{"n":101,"row":3,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS140	weight	mới	2450	{"enclosure":"open"}	["basis"]	2450	{"n":101,"row":3,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS140	weight	mới	2650	{"enclosure":"enclosed"}	["basis"]	2650	{"n":101,"row":3,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS150	weight	cũ (không còn y hệt)	2650		["basis","enclosure"]	2650	{"n":101,"row":4,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS150	weight	mới	2650	{"enclosure":"open"}	["basis"]	2650	{"n":101,"row":4,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS150	weight	mới	2900	{"enclosure":"enclosed"}	["basis"]	2900	{"n":101,"row":4,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS180	weight	cũ (không còn y hệt)	2800		["basis","enclosure"]	2800	{"n":101,"row":5,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS180	weight	mới	2800	{"enclosure":"open"}	["basis"]	2800	{"n":101,"row":5,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS180	weight	mới	3000	{"enclosure":"enclosed"}	["basis"]	3000	{"n":101,"row":5,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS200	weight	cũ (không còn y hệt)	3000		["basis","enclosure"]	3000	{"n":101,"row":6,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS200	weight	mới	3000	{"enclosure":"open"}	["basis"]	3000	{"n":101,"row":6,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS200	weight	mới	3250	{"enclosure":"enclosed"}	["basis"]	3250	{"n":101,"row":6,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS220	weight	cũ (không còn y hệt)	3200		["basis","enclosure"]	3200	{"n":101,"row":7,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS220	weight	mới	3200	{"enclosure":"open"}	["basis"]	3200	{"n":101,"row":7,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS220	weight	mới	3450	{"enclosure":"enclosed"}	["basis"]	3450	{"n":101,"row":7,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS250	weight	cũ (không còn y hệt)	3300		["basis","enclosure"]	3300	{"n":101,"row":8,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS250	weight	mới	3300	{"enclosure":"open"}	["basis"]	3300	{"n":101,"row":8,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS250	weight	mới	3600	{"enclosure":"enclosed"}	["basis"]	3600	{"n":101,"row":8,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS280	weight	cũ (không còn y hệt)	3700		["basis","enclosure"]	3700	{"n":101,"row":9,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS280	weight	mới	3700	{"enclosure":"open"}	["basis"]	3700	{"n":101,"row":9,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS280	weight	mới	4000	{"enclosure":"enclosed"}	["basis"]	4000	{"n":101,"row":9,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS300	weight	cũ (không còn y hệt)	3900		["basis","enclosure"]	3900	{"n":101,"row":10,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS300	weight	mới	3900	{"enclosure":"open"}	["basis"]	3900	{"n":101,"row":10,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS300	weight	mới	4200	{"enclosure":"enclosed"}	["basis"]	4200	{"n":101,"row":10,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS350	weight	cũ (không còn y hệt)	4100		["basis","enclosure"]	4100	{"n":101,"row":11,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS350	weight	mới	4100	{"enclosure":"open"}	["basis"]	4100	{"n":101,"row":11,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS350	weight	mới	4400	{"enclosure":"enclosed"}	["basis"]	4400	{"n":101,"row":11,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS360	weight	cũ (không còn y hệt)	4300		["basis","enclosure"]	4300	{"n":101,"row":12,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS360	weight	mới	4300	{"enclosure":"open"}	["basis"]	4300	{"n":101,"row":12,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS360	weight	mới	4600	{"enclosure":"enclosed"}	["basis"]	4600	{"n":101,"row":12,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS380	weight	cũ (không còn y hệt)	4350		["basis","enclosure"]	4350	{"n":101,"row":13,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS380	weight	mới	4350	{"enclosure":"open"}	["basis"]	4350	{"n":101,"row":13,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS380	weight	mới	4700	{"enclosure":"enclosed"}	["basis"]	4700	{"n":101,"row":13,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS400	weight	cũ (không còn y hệt)	4400		["basis","enclosure"]	4400	{"n":101,"row":14,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS400	weight	mới	4400	{"enclosure":"open"}	["basis"]	4400	{"n":101,"row":14,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS400	weight	mới	4800	{"enclosure":"enclosed"}	["basis"]	4800	{"n":101,"row":14,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS450	weight	cũ (không còn y hệt)	4500		["basis","enclosure"]	4500	{"n":101,"row":15,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS450	weight	mới	4500	{"enclosure":"open"}	["basis"]	4500	{"n":101,"row":15,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS450	weight	mới	4900	{"enclosure":"enclosed"}	["basis"]	4900	{"n":101,"row":15,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS480	weight	cũ (không còn y hệt)	4700		["basis","enclosure"]	4700	{"n":101,"row":16,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS480	weight	mới	4700	{"enclosure":"open"}	["basis"]	4700	{"n":101,"row":16,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS480	weight	mới	5000	{"enclosure":"enclosed"}	["basis"]	5000	{"n":101,"row":16,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS500	weight	cũ (không còn y hệt)	4750		["basis","enclosure"]	4750	{"n":101,"row":17,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS500	weight	mới	4750	{"enclosure":"open"}	["basis"]	4750	{"n":101,"row":17,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS500	weight	mới	5100	{"enclosure":"enclosed"}	["basis"]	5100	{"n":101,"row":17,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS540	weight	cũ (không còn y hệt)	4800		["basis","enclosure"]	4800	{"n":101,"row":18,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS540	weight	mới	4800	{"enclosure":"open"}	["basis"]	4800	{"n":101,"row":18,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS540	weight	mới	5200	{"enclosure":"enclosed"}	["basis"]	5200	{"n":101,"row":18,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS90	weight	cũ (không còn y hệt)	1900		["basis","enclosure"]	1900	{"n":101,"row":0,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS90	weight	mới	1900	{"enclosure":"open"}	["basis"]	1900	{"n":101,"row":0,"supplierId":"shengfeng-fuan","table":0}
+1	genset:shengfeng-fuan#GF/GFS90	weight	mới	2100	{"enclosure":"enclosed"}	["basis"]	2100	{"n":101,"row":0,"supplierId":"shengfeng-fuan","table":0}
 1	genset:superwatt-power#SC110	dimensions	mới	"2900 × 1100 × 1955"	{"enclosure":"enclosed","order":"L×W×H"}		2900x1100x1955	{"n":104,"row":6,"supplierId":"superwatt-power","table":2}
 1	genset:superwatt-power#SC125	dimensions	mới	"2900 × 1100 × 1955"	{"enclosure":"enclosed","order":"L×W×H"}		2900x1100x1955	{"n":104,"row":7,"supplierId":"superwatt-power","table":2}
 1	genset:superwatt-power#SC138	dimensions	mới	"2900 × 1100 × 1955"	{"enclosure":"enclosed","order":"L×W×H"}		2900x1100x1955	{"n":104,"row":8,"supplierId":"superwatt-power","table":2}
@@ -11078,7 +11135,7 @@
 3	shanhua	n1041		weight:? dims:?	1	| Manufacturer | SHANDONG HUALI ELECTROMECHANICAL CO.;LTD ¦ | 开架式型号 | HL320GF ¦ | 低噪音型号 | HL320GFS ¦ | Open Type Model | Silent Type Model
 3	shanhua	n1042		weight:? dims:?	1	| Manufacturer | SHANDONG ¦ | 开架式型号 | HL500GF ¦ | 低噪音型号 | HL500GFS ¦ | Open Type Model | Silent Type Model
 3	shanhua	n1049		weight:? dims:?	1	| Manufacturer | SHANDONG ¦ | 开架式型号 | HL1000GF ¦ | 低噪音型号 | HL1000GFS ¦ | Open Type Model | Silent Type Model
-3	shengfeng-fuan	n101	| generator set performance | WUDONG Engine Performance | Dim.L*W*H // | Genset model | Prime power | Standby power | Fre. | Model | Power |	weight:? dims:-	19	| GF/GFS-90 | 90 | 113 | 99 | 124 | 50 | WD12911 | 110 | 2700*900*1480 | 1900 | 2800*1000*1600 | 2100
+3	shengfeng-fuan	n101	| generator set performance | WUDONG Engine Performance | Dim.L*W*H // | Genset model | Prime power | Standby power | Fre. | Model | Power |	weight:enclosed+open dims:-	19	| GF/GFS-90 | 90 | 113 | 99 | 124 | 50 | WD12911 | 110 | 2700*900*1480 | 1900 | 2800*1000*1600 | 2100
 3	shunfeng-changzhou	n101	| 机组型号 | 柴油机型号 | 主用功率 KW/KVA | 备用功率 KW/KVA | 额定电压(V) | 稳态电压调整率 | 稳态频率 调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)	weight:- dims:-	15	| SV56 | TD520GE | 56/70 | 62/77 | 400/230 | ≤±1% | ≤5% | 2035×720×1340 | 940 | 2850×1200×1600 | 1695
 3	shunfeng-changzhou	n102	| 机组型号 | 柴油机型号 | 主用功率 KW/KVA | 备用功率 KW/KVA | 额定电压 (V) | 稳态电压调整率 | 稳态频率调整率 | 开架机组尺寸(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm) 重量(kg)	weight:- dims:-	21	| SC-24 | 4B3.9-G | 24/30 | 26.4/33 | 400/230 | ≤±1% | ≤5% | 1950×700×1095 | 876 | 2600×1000×1502 | 1300
 3	shunfeng-changzhou	n103	| 机组型号 | 柴油机型号 | 主用功率 KW/KVA | 备用功率 KW/KVA | 额定电压 (V) | 稳态电压 调整率 | 稳态频率 调整率 | 开架机组尺(mm×mm) 重量 (kg) | 静音机组尺寸 (mm×mm)重量(kg)	weight:- dims:-	9	| SD-20 | D226B-3D | 20/25 | 22/27.5 | 400/230 | ≤±1% | ≤5% | 1600×630×1300 | 710 | 2600×1200×1500 | 1029
