@@ -1,1 +1,123 @@
-{"id":"liangdi-fujian","done":false,"error":"URI malformed"}
+{
+ "id": "liangdi-fujian",
+ "at": "2026-12-12T18:42:19.994Z",
+ "sites": [
+  "http://www.mdmotor.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://www.mdmotor.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 382,
+   "left": 108,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 76,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 30,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.mdmotor.com/product_view.asp?id=205",
+   "name": "发电机系列：YC 系列大马力单相电容起动异步电动机-福建亮迪电源科技有限公司",
+   "rows": 30,
+   "matched": false,
+   "fields": [
+    "power",
+    "frequency",
+    "voltage",
+    "noise",
+    "overload",
+    "ambient",
+    "current",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.mdmotor.com/product_view.asp?id=136",
+   "name": "发电机机组系列：东风康明斯200KW柴油发电机组-50Hz-福建亮迪电源科技有限公司",
+   "rows": 22,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "power",
+    "ambient",
+    "standards",
+    "voltage",
+    "current",
+    "power_factor",
+    "dimensions",
+    "fuel_100",
+    "overload"
+   ]
+  },
+  {
+   "url": "http://www.mdmotor.com/product_view.asp?id=202",
+   "name": "发电机机组系列：玉柴30KW柴油发电机组-50Hz-福建亮迪电源科技有限公司",
+   "rows": 22,
+   "matched": false,
+   "fields": [
+    "frequency",
+    "power",
+    "ambient",
+    "fuel_100",
+    "noise",
+    "standards",
+    "voltage",
+    "current",
+    "power_factor",
+    "dimensions",
+    "overload"
+   ]
+  }
+ ],
+ "status": {
+  "200": 382
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 56,
+ "webNewExamples": [
+  "GP125",
+  "GP250",
+  "PS126",
+  "YC7112",
+  "YC7122",
+  "YC80A2",
+  "YC80B2",
+  "YC80C2",
+  "YC90S2",
+  "YC90L2",
+  "YC100L2",
+  "YC112M12"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 76,
+  "frequency": 74,
+  "voltage": 29,
+  "noise": 60,
+  "overload": 26,
+  "ambient": 26,
+  "current": 30,
+  "dimensions": 75,
+  "standards": 25,
+  "power_factor": 26,
+  "fuel_100": 71,
+  "weight": 47,
+  "genset_type": 46
+ },
+ "stopped": false,
+ "minutes": 10,
+ "done": true
+}
