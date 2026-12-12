@@ -182,3 +182,25 @@ for (const theme of ["dark", "light"]) {
     await shot(page, `tab-to-may-chi-tiet-may-tinh-${theme}.png`);
   });
 }
+
+// Bộ lọc xếp theo lưới (Khoa 12/12/2026): mép các ô thẳng cột, không ô nào tràn; "Xoá lọc" trả mọi ô về trống.
+for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) test(`tab Tổ máy: bộ lọc thẳng cột, Xoá lọc (${name})`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 812 });
+  await page.goto("/#to-may");
+  await listReady(page);
+  const box = async (sel) => { const b = await page.locator(sel).boundingBox(); return { l: Math.round(b.x), r: Math.round(b.x + b.width), t: Math.round(b.y), h: Math.round(b.height) }; };
+  const [q, sup, make, freq, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsFreq"), await box(".gspow"), await box("#gsSort")];
+  expect([pow.l, pow.r]).toEqual([q.l, q.r]);
+  expect(new Set([q, sup, make, freq, pow, sort].map((b) => b.h)).size).toBe(1);
+  if (width > 640) { expect([sort.l, sort.r]).toEqual([freq.l, freq.r]); expect(new Set([q, sup, make, freq].map((b) => b.t)).size).toBe(1); }
+  else { expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([freq.l, sort.r]).toEqual([q.l, q.r]); expect(sort.t).toBe(freq.t); }
+  await expect(page.locator("#gsClear")).toBeHidden();
+  await page.locator("#gsSup").selectOption("awt-aiweite");
+  await page.locator("#gsPower").fill("500");
+  await page.locator("#gsRating").selectOption("prime");
+  await expect(page.locator("#gsSup")).toHaveClass(/on/);
+  await page.locator("#gsClear").click();
+  await expect(page.locator("#gsClear")).toBeHidden();
+  for (const id of ["gsQ", "gsSup", "gsPower", "gsRating"]) await expect(page.locator("#" + id)).toHaveValue("");
+  await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(ROWS.length));
+});
