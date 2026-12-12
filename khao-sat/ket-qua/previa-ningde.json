@@ -1,0 +1,92 @@
+{
+ "id": "previa-ningde",
+ "at": "2026-12-12T08:22:12.215Z",
+ "sites": [
+  "https://www.priuspower.com/"
+ ],
+ "models": 583,
+ "have": {
+  "model": 583,
+  "power": 583,
+  "dimensions": 40
+ },
+ "perSite": [
+  {
+   "site": "https://www.priuspower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 108,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 28,
+ "productPagesMatched": 28,
+ "ourModelsOnWeb": 583,
+ "tablePages": 28,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.priuspower.com/PR-C-Serial-powered-by-CUMMINS-pd774081088.html",
+   "name": "PR-C Serial powered by CUMMINS",
+   "rows": 146,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "dimensions",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.priuspower.com/PR-CX-Serial-powered-by-CUMMINS-pd709968978.html",
+   "name": "PR-CX Serial powered by CUMMINS",
+   "rows": 146,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "dimensions",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.priuspower.com/PR-WPX-Serial-Powered-by-WEICHAI-pd704848978.html",
+   "name": "PR-WPX Serial Powered by WEICHAI",
+   "rows": 118,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "dimensions",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 108,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 2,
+ "webNewExamples": [
+  "PR65DS",
+  "PR74DSI"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 28,
+  "frequency": 28,
+  "dimensions": 28,
+  "power": 28
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}
