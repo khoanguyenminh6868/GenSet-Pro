@@ -491,3 +491,4 @@ Phiên đang chạy khác:
 - 12/12/2026: #1513 Kachai SPI/U24M vỏ 1000 kg, himoinsa-china gió két, MERGED 4cfcee64 (nghiem-thu/kachai-gio-ket.md).
 - 12/12/2026: #1494 OCR Keypower chốt kiểm C1 / C2 / G1b, MERGED fae41787 (nghiem-thu/soat-1494-lan-3.md).
 - 12/12/2026: #1501 thông tin đơn vị chủ đầu tư (muasamcong), MERGED daf090a0 (nghiem-thu/soat-1501-1497-lan-3.md).
+- 2026-12-12 #1526 / #1531 / #1528 / #1530 tab Tổ máy: hết lỗi ẩn thông số chuẩn, tờ riêng, tách theo động cơ, thông số bộ phận (nghiem-thu/to-may-tach-dong-co.md, ba-viec-man-hinh.md, soat-tab-to-may-2.md)

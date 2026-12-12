@@ -33,7 +33,6 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - ĐÊM 12–13/12 (Khoa ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / chưa giao; việc cần duyệt gom lại sáng trình): danh sách ở `nghiem-thu/trinh-khoa-sang-13-12.md`, cập nhật trong đêm. Việc đang HOÃN vẫn hoãn.
 - Đọc datasheet PDF đợt 1 (pauway, voltgent, kaihua; mỗi NCC một PR nháp): `session_011tAj4NPjJpVJu6miEKmSnF` → `pdf-dot-1.md`.
 - Nợ nhỏ bộ đọc (7 mục): `session_011tAj4PYFJLvUg6c2jCdLWq` → `no-nho-bo-doc.md`; có PR thì soát.
-- GIAO SAU, khi #1528 + ba việc màn hình đã merge: tab Tổ máy nhớ danh sách đã sắp + debounce ô tìm (43 nghìn dòng).
 - Khoa QUYẾT 13/12 ~00:25: (1) hai mã động cơ khác 1–2 ký tự cuối: GIỮ TÁCH. (2) IB2400120387, IB2400030643, IB2600573539 LÀ đòi đồng bộ, IB2400446772 KHÔNG → thêm vào #1529. (3) gói nhiều cỡ, mỗi cỡ một nhóm nước: đọc theo từng cỡ → PR sau #1534, cùng phiên `session_011tAj4NNgYRdzw27g9q2XYg`. (4) 45 NCC genset_oem 0 model: sửa bộ đọc, vẫn không ra model thì XOÁ NCC (trình danh sách cuối trước khi xoá) → phiên "45 NCC" → `45-ncc-0-model.md`. (5) "Bảng gốc từ website" chỉ superadmin: giữ. (6) acepow 5 dòng CA6: bỏ trống số sai → PR #1503. (7) KHÔNG cào genpower.com; starlightgenset.com cào cho xingguang-jiangsu nếu đúng cùng công ty → `session_011tAj4PiZQyWNnUFGwi53m9`.
 
 Chờ Khoa / chờ ngày:
@@ -44,13 +43,12 @@ Chờ Khoa / chờ ngày:
 - XONG 22:50: #1526 MERGED 3bcb7a25 (băm `spec-norm.js` bản cũ làm ẩn thông số chuẩn). Kiểm web thật trên Edge kayenxps: LG22C hiện đủ thông số, 4 tệp mã khớp dấu.
 - powerpack: 31 trang thừa của lượt cào mới là máy ổn áp, không phải tổ máy → không lấy (điều phối quyết), giữ pg1000-b. Khoa QUYẾT 12/12 ~23:10: BỎ HẲN ettes EC-150N5 và elitech EPS125IZA-3S (web đã gỡ trang); 12 model ettes còn lại lấy trang mới. Làm trong PR dữ liệu 4 NCC (đã nhắn `session_011tAj4R2J3Jp4uvezRXJMTq`), sau khi 5 PR cào lại + #1524 merge.
 - Khảo sát PDF: 244 / 367 NCC, ước xong ~07:30 VN 13/12, báo cáo ~08:30.
-- Tab Tổ máy: soát ĐẠT cả ba (soat-tab-to-may-2.md). #1531 MERGED 1a16b4b3. #1528 MERGED 755aa75e (00:32). `session_011tAj4NvL4gHGzJ1JT6kvea` đang rebase #1530 + sửa nit + kiểm Gợi ý mở đúng dòng động cơ → merge, kiểm web. Đã kiểm 00:45 trên web: LG22C ra 2 cấu hình, dòng G2 chỉ lấy số của G2. Xong mở phiên tăng tốc.
+- Tab Tổ máy XONG: #1531, #1528, #1530 MERGED (4790075d, 01:05); kiểm web thật: tách 2 cấu hình, khối thông số động cơ, "Chưa có số", tờ riêng Keypower đủ dòng. Tăng tốc danh sách 43 nghìn dòng: phiên "Tăng tốc tab Tổ máy" → `tang-toc-to-may.md`, có PR thì soát.
+- Nợ bộ đọc: longkai LG22C bảng n121 có cột Dimension (OP1850*800*1160, AT2388*1000*1450) mà bản chuẩn "Kích thước" trống; đưa vào đợt quét khối lượng / kích thước (đang HOÃN).
 - #1533 + #1532 MERGED (00:55). Keypower `session_011tAj4MpNM3ttcWaUu6CmJg` đang --rejudge, soát mắt ô công suất 133 tờ rồi chạy tiếp; PR nhỏ N1–N4 (soat-1532-1533.md) làm song song. Trình cào `session_011tAj4PiZQyWNnUFGwi53m9`: PR sửa `bareUrl` + M1 + M2 → soát, merge, rồi NHẮN cào lại xingguang-jiangsu (starlightgenset.com đã xác nhận cùng pháp nhân), chỉ nhận dữ liệu khi không mất model web còn.
 - #1519 MERGED 192732f5, #1520 MERGED (Gợi ý so đúng máy trần / máy có vỏ).
 - #1497 MERGED 95f0688b (23:42; soát lần 4 ĐẠT, điều phối xem phần sửa 4 điểm), bot máy KHOAMINIPC đã cập nhật, vẫn TẮT. Còn kiểm trên máy thật: OCR bị cắt giữa chừng (taskkill + thư mục tạm).
 - Cào lại 15 NCC: #1511 MERGED; #1500 / #1504 / #1503 / #1506 soát KHÔNG ĐẠT (soat-cao-lai-15-ncc.md), tác giả `session_011tAj4PAyNfjMGT5LAvre7V` đang sửa 8 mục → xong soát lại phần đổi, merge #1500 → #1504 → #1503 → #1506.
-- Khoa yêu cầu 12/12 tối: model tổ máy có 2 động cơ khác nhau thì tách 2 dòng, ghi rõ động cơ; màn Tổ máy hiện đủ thông số chuẩn. Giao `session_011tAj4NvL4gHGzJ1JT6kvea` (chồng trên #1521, 2 PR) → `to-may-tach-dong-co.md`; có PR thì soát độc lập.
-- Khoa DUYỆT 12/12 ~22:25 ba việc màn hình, làm TRƯỚC việc tách động cơ (23:06 chuyển sang phiên mới `session_011tAj4R5NpfC3Ys1EUyQgjn` → `ba-viec-man-hinh.md`, vì phiên kia chưa nhận tin): (1) chi tiết Tổ máy hiện bảng gốc của máy là tờ riêng (2.485 model); (2) Gợi ý bấm tổ máy tham chiếu mở thẳng chi tiết Tổ máy; (3) "Cấu hình các model" → "Bảng gốc từ website", cuối trang, chỉ superadmin thấy.
 - HOÃN (Khoa 12/12 ~22:25: "đợi cào lại datasheet xong đã"): tự so số Gợi ý dùng ↔ bản chuẩn, lệch thì báo. Nhắc Khoa khi khảo sát PDF + cào lại xong.
 - 22:35: #1521 (khoá tổ máy dấu chấm) MERGED 6db52814, 33.712 model; còn kiểm web sau lượt đăng 48991903266. #1522 soát ĐẠT, CI xanh, MERGED; đã nhắn phiên Keypower làm phần 2. CI nghẽn hàng đợi (khảo sát PDF + nhiều PR).
 - #1523, #1524 MERGED (cba3c857).
