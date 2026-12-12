@@ -1,9 +1,9 @@
 # Keypower OCR giai đoạn 2
 
-- 2026-12-12T19:45Z: **DỪNG ở lượt 4, chờ điều phối.** Lượt 4 (run 49013171018-1, nhánh đầu `00281cd0`): 43 tờ đọc, 42 nhận, 1 loại (p1006 oan, OCR model), 7 không PDF; soát 440 ô (86 ô công suất) → 0 ô sai.
-- Lý do dừng (chốt kiểm): nhãn lạ "coolantcapacityengine", "exhaustgastemperature" trên p547, p68 (mẫu tờ mới). `_dung.json` giữ nguyên. Đề xuất: xoá `_dung.json` cho chạy tiếp; thêm hai hàng vào khung là việc riêng.
-- Đã xong trước đó: gộp main + `--rejudge` (đúng p274 / p101 / p781); soát lại công suất 133 tờ lượt 1–3: 266 ô, 0 sai; p274 3 ô mới khớp. Bảng: `nghiem-thu/keypower-giai-doan-2.tsv`.
-- Ảnh: workflow phụ `sheets-power-crops.yml` (PR #1541 nháp, đầu `e0f46d80`, CI xanh) cắt hàng công suất + tiêu đề PRP / ESP trên runner: 180 / 180 tờ, 0 PDF đổi, không 401 / 403 / 429.
-- #1541 (+ gate giữ ảnh công suất mọi tờ nhận, soát #1533 N1–N4) ĐÃ gộp vào `ocr/keypower-run` cho lượt 4 — chờ điều phối duyệt việc này.
-- Báo cáo: `nghiem-thu/keypower-giai-doan-2.md` (+ `.tsv`). Tổng: 4 / ~19 lượt, 187 tờ đọc, 175 nhận.
-- Chờ: xoá tay `tmp/keypower-crops-*`, `ocr/keypower-powercrops` (proxy cấm xoá ref). `send_message` về điều phối bị chặn.
+- 2026-12-12T19:35Z: **lượt 5 đang chạy** (run 49015869621, đầu nhánh `ea7970ca`). Điều phối 19:23 cho chạy tiếp sau lượt 4 (440 ô, 0 sai).
+- Hai nhãn mẫu tờ mới (`coolantcapacityengine`, `exhaustgastemperature`, p547 / p68) vào `gate.knownLabels` của khung (bỏ qua, không sinh số; nhãn lạ khác vẫn dừng): commit trên #1541, đã gộp vào `ocr/keypower-run`. Kiểm: lượt 4 chạy lại phép nhãn lạ → 0 nhãn còn lại.
+- NỢ: thêm hai hàng đó vào khung tờ (đổi khung → đo lại cả tờ + sinh lại mốc).
+- Đã xong: gộp main + `--rejudge`; soát lại công suất 133 tờ lượt 1–3 (266 ô, 0 sai); lượt 4: 43 đọc / 42 nhận / 1 loại (p1006 oan) / 7 không PDF.
+- PR #1541 (nháp, CI xanh trước commit nhãn): workflow cắt ảnh công suất trên runner + gate giữ ảnh công suất mọi tờ nhận + soát #1533 N1–N4 + nhãn đã biết.
+- Tổng: 4 / ~19 lượt xong, 187 tờ đọc, 175 nhận. Báo cáo `nghiem-thu/keypower-giai-doan-2.md` (+ `.tsv`).
+- Chờ: xoá tay `tmp/keypower-crops-*`, `ocr/keypower-powercrops` (proxy cấm xoá ref).
