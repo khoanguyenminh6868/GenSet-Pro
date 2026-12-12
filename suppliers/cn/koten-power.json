@@ -273,9 +273,10 @@
     {
       "n": 101,
       "url": "https://www.kotenpower.com/product/40kva-cummins-seires-diesel-generator-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
+        "| Genset Specification | Genset Model | KC40D5 | KC45D6",
         "| Frequency | 50Hz | 60Hz"
       ],
       "file": "sources/koten-power/101.md"
@@ -333,22 +334,12 @@
     {
       "n": 107,
       "url": "https://www.kotenpower.com/product/20kva-weichai-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KW20D5 | KW25D6"
       ],
       "file": "sources/koten-power/107.md"
-    },
-    {
-      "n": 108,
-      "url": "https://www.kotenpower.com/product/20kva-weichai-silent-diesel-generator-set",
-      "accessedAt": "2026-11-24",
-      "tier": "A",
-      "quote": [
-        "| Model | KW20D5 | KW25D6"
-      ],
-      "file": "sources/koten-power/108.md"
     },
     {
       "n": 109,
@@ -503,7 +494,7 @@
     {
       "n": 138,
       "url": "https://www.kotenpower.com/product/sdec-75kva-silent-electric-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS75D5 | KS80D6"
@@ -523,7 +514,7 @@
     {
       "n": 140,
       "url": "https://www.kotenpower.com/product/sdec-40kva-silent-electric-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS40D5 | KS43D6"
@@ -543,7 +534,7 @@
     {
       "n": 142,
       "url": "https://www.kotenpower.com/product/20kva-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS20D5 | KS20D6"
@@ -553,7 +544,7 @@
     {
       "n": 143,
       "url": "https://www.kotenpower.com/product/15kva-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS15D5"
@@ -561,19 +552,9 @@
       "file": "sources/koten-power/143.md"
     },
     {
-      "n": 145,
-      "url": "https://www.kotenpower.com/product/20kva-silent-diesel-generator-set",
-      "accessedAt": "2026-11-24",
-      "tier": "A",
-      "quote": [
-        "| Model | KS20D5 | KS20D6"
-      ],
-      "file": "sources/koten-power/145.md"
-    },
-    {
       "n": 150,
       "url": "https://www.kotenpower.com/product/sdec-69kva-silent-electric-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS69D5 | KS75D6"
@@ -583,7 +564,7 @@
     {
       "n": 152,
       "url": "https://www.kotenpower.com/product/sdec-60kva-soundproof-electric-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS60D5 | KS70D6"
@@ -593,7 +574,7 @@
     {
       "n": 154,
       "url": "https://www.kotenpower.com/product/sdec-50kva-soundproof-electric-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Model | KS50D5 | KS60D6"
@@ -603,7 +584,7 @@
     {
       "n": 156,
       "url": "https://www.kotenpower.com/product/yto-series-120kw-150kva-enmergency-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-150/S | KDY-160/S"
@@ -613,7 +594,7 @@
     {
       "n": 157,
       "url": "https://www.kotenpower.com/product/yto-series-48kw-60kva-silent-power-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-60/S | KDY-68/S"
@@ -623,7 +604,7 @@
     {
       "n": 158,
       "url": "https://www.kotenpower.com/product/yto-series-52kw-65kva-diesel-generator-diesel-power",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-65/S | KDY-70/S"
@@ -633,7 +614,7 @@
     {
       "n": 159,
       "url": "https://www.kotenpower.com/product/yto-series-40kw-50kva-supper-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-50/S | KDY-55/S"
@@ -643,7 +624,7 @@
     {
       "n": 160,
       "url": "https://www.kotenpower.com/product/yto-series-30kw-38kva-silent-electric-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-38/S | KDY-40/S"
@@ -653,7 +634,7 @@
     {
       "n": 161,
       "url": "https://www.kotenpower.com/product/yto-series-24kw-30kva-hot-sales-silent-diesel-genset",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-30/S | KDY-38/S"
@@ -663,7 +644,7 @@
     {
       "n": 168,
       "url": "https://www.kotenpower.com/product/yto-series-100kw-125kva-silent-diesel-generator-with-ats",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-125/S | KDY-138/S"
@@ -673,7 +654,7 @@
     {
       "n": 170,
       "url": "https://www.kotenpower.com/product/yto-series-80kw-100kva-silent-diesel-power-generators",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-100/S | KDY-100/S"
@@ -683,7 +664,7 @@
     {
       "n": 172,
       "url": "https://www.kotenpower.com/product/yto-series-64kw-80kva-diesel-power-generators",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDY-80/S | KDY-85/S"
@@ -693,7 +674,7 @@
     {
       "n": 174,
       "url": "https://www.kotenpower.com/product/kofo-series-80kw-100kva-ricardo-silent-diesel-generator-setkofo-series-80kw-100kva-ricardo-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR100D5 | KR118D6"
@@ -703,7 +684,7 @@
     {
       "n": 175,
       "url": "https://www.kotenpower.com/product/kofo-series-32kw-40kva-sound-proof-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR40D5 | KR50D6"
@@ -713,7 +694,7 @@
     {
       "n": 176,
       "url": "https://www.kotenpower.com/product/kofo-series-40kw-50kva-three-phase-diesel-power-generator",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR50D5 | KR63D6"
@@ -723,7 +704,7 @@
     {
       "n": 177,
       "url": "https://www.kotenpower.com/product/kofo-series-24kw-30kva-supper-silent-diesel-genset",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR30D5 | KR33D6"
@@ -733,7 +714,7 @@
     {
       "n": 178,
       "url": "https://www.kotenpower.com/product/kofo-series-20kw-25kva-silent-diesel-power-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR25D5 | KR30D6"
@@ -743,7 +724,7 @@
     {
       "n": 179,
       "url": "https://www.kotenpower.com/product/kofo-series-16kw-20kva-home-use-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR20D5 | KR23D6"
@@ -753,7 +734,7 @@
     {
       "n": 186,
       "url": "https://www.kotenpower.com/product/kofo-series-68kw-85kva-ricardo-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR85D5 | KR100D6"
@@ -763,7 +744,7 @@
     {
       "n": 188,
       "url": "https://www.kotenpower.com/product/kofo-series-58kw-73kva-silent-diesel-generator-for-home-use",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR73D5 | KR80D6"
@@ -773,7 +754,7 @@
     {
       "n": 190,
       "url": "https://www.kotenpower.com/product/kofo-series-48kw-60kva-soundproof-diesel-power-generation",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KR60D5 | KR70D6"
@@ -783,7 +764,7 @@
     {
       "n": 192,
       "url": "https://www.kotenpower.com/product/63kva-yangdong-series-diesel-genset",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY60D5 | KY70D6"
@@ -793,7 +774,7 @@
     {
       "n": 193,
       "url": "https://www.kotenpower.com/product/25kva-yangdong-series-silent-diesel-generator-denyo-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY25D5 | KY30D6"
@@ -803,7 +784,7 @@
     {
       "n": 194,
       "url": "https://www.kotenpower.com/product/30kva-yangdong-series-soundproof-type-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY31D5 | KY40D6"
@@ -813,7 +794,7 @@
     {
       "n": 195,
       "url": "https://www.kotenpower.com/product/20kva-yangdong-series-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY20D5 | KY25D6"
@@ -823,7 +804,7 @@
     {
       "n": 196,
       "url": "https://www.kotenpower.com/product/15kva-yangdong-series-diesel-generator-set-soundproof-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY15D5 | KY16D6"
@@ -833,7 +814,7 @@
     {
       "n": 197,
       "url": "https://www.kotenpower.com/product/10kva-yangdong-series-diesel-generator-set-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY10D5 | KY13D6"
@@ -843,7 +824,7 @@
     {
       "n": 204,
       "url": "https://www.kotenpower.com/product/50kva-yangdong-series-generator-diesel",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY50D5 | KY55D6"
@@ -853,7 +834,7 @@
     {
       "n": 206,
       "url": "https://www.kotenpower.com/product/45kva-yangdong-series-generator-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY48D5 | KY53D6"
@@ -863,7 +844,7 @@
     {
       "n": 208,
       "url": "https://www.kotenpower.com/product/38kva-yangdong-series-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KY40D5 | KY48D6"
@@ -873,7 +854,7 @@
     {
       "n": 210,
       "url": "https://www.kotenpower.com/product/fawde-series-125kva-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF125D5 | KF145D6"
@@ -883,7 +864,7 @@
     {
       "n": 211,
       "url": "https://www.kotenpower.com/product/fawde-series-24kw-30kva-silent-generator",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF30D5 | KF40D6"
@@ -893,7 +874,7 @@
     {
       "n": 212,
       "url": "https://www.kotenpower.com/product/fawde-series-40kva-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF40D5 | KF45D6"
@@ -903,7 +884,7 @@
     {
       "n": 213,
       "url": "https://www.kotenpower.com/product/fawde-series-20kw-25kva-denyo-type-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF25D5 | KF30D6"
@@ -913,7 +894,7 @@
     {
       "n": 214,
       "url": "https://www.kotenpower.com/product/fawde-series-16kw-20kva-generator-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF20D5 | KF28D6"
@@ -923,7 +904,7 @@
     {
       "n": 215,
       "url": "https://www.kotenpower.com/product/fawde-series-15kva-diesel-generator-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF15D5 | KF20D6"
@@ -933,7 +914,7 @@
     {
       "n": 222,
       "url": "https://www.kotenpower.com/product/fawde-series-80kw-100kva-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF100D5 | KF106D6"
@@ -943,7 +924,7 @@
     {
       "n": 224,
       "url": "https://www.kotenpower.com/product/fawde-series-48kw-60kva-generator-set-deny-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF60D5 | KF60D6"
@@ -953,7 +934,7 @@
     {
       "n": 226,
       "url": "https://www.kotenpower.com/product/fawde-series-40kw-50kva-soudproof-diesel-generator",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KF50D5 | KF55D6"
@@ -963,7 +944,7 @@
     {
       "n": 228,
       "url": "https://www.kotenpower.com/product/40kva-isuzu-series-generator-silent-type-price",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KI40D5 | KI45D6"
@@ -973,7 +954,7 @@
     {
       "n": 229,
       "url": "https://www.kotenpower.com/product/30kva-isuzu-series-silent-generator",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KI30D5 | KI35D6"
@@ -983,7 +964,7 @@
     {
       "n": 230,
       "url": "https://www.kotenpower.com/product/25kva-isuzu-series-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KI25D5 | KI30D6"
@@ -993,7 +974,7 @@
     {
       "n": 231,
       "url": "https://www.kotenpower.com/product/20kva-isuzu-series-generator-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KI20D5 | KI25D6"
@@ -1003,7 +984,7 @@
     {
       "n": 236,
       "url": "https://www.kotenpower.com/product/perkins-series-22kw-28kva-generator-silent-type",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KP28D5 | KP30D6"
@@ -1013,7 +994,7 @@
     {
       "n": 237,
       "url": "https://www.kotenpower.com/product/perkins-series-24kw-30kva-silent-diesel-generator",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KP30D5 | KP35D6"
@@ -1023,7 +1004,7 @@
     {
       "n": 238,
       "url": "https://www.kotenpower.com/product/perkins-series-16kw-20kva-silent-diesel-generator-set",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KDP-20/S | KDP-25/S"
@@ -1033,7 +1014,7 @@
     {
       "n": 239,
       "url": "https://www.kotenpower.com/product/perkins-series-12kw-15kva-silent-diesel-generator",
-      "accessedAt": "2026-10-28",
+      "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
         "| Genset Specification | Genset Model | KP15D5 | KP18D6"
@@ -2673,15 +2654,15 @@
       "title": "Supply 40kVA Cummins Seires Diesel Generator Silent Type Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
       "header": [],
       "rows": [
+        "| Genset Specification | Genset Model | KC40D5 | KC45D6",
         "| Frequency | 50Hz | 60Hz",
         "| Prime Power | 32kW | 40kVA | 36kW | 45kVA",
         "| Standby Power | 35kW | 44kVA | 40kW | 50kVA",
         "| Rated Voltage | 400/230V | 220/127V",
         "| Rated Current | 43A | 91.8A",
-        "| Engine Specification | Engine Brand | Cummins",
         "| Rated Speed | 1500rpm | 1800rpm",
         "| Rated Power (With Fan) | 36kW | 40kW",
-        "| Governor Type | Electrical | Electrical",
+        "| Alternator Specification | Alternator Brand | Koten KA-184J | Koten KA-184H",
         "| Voltage | 400/230V | 220/127V",
         "| Frequency | 50Hz | 60Hz",
         "| Prime Power | 32kW | 38kW"
@@ -2863,30 +2844,6 @@
     },
     {
       "n": 107,
-      "title": "Supply 20kVA Weichai Silent Diesel Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
-        "| Model | KW20D5 | KW25D6",
-        "| Frequency | 50Hz | 60Hz",
-        "| Phase | 3Ph | 3Ph",
-        "| Voltage | 230/400V | 127/220V",
-        "| Prime Power | 16kW/20kVA | 20kW/25kVA",
-        "| Standby Power | 17.6kW/22kVA | 22kW/28kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 107,
-      "title": "Supply 20kVA Weichai Silent Diesel Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
-        "| 100% Prime power | 5.6 | 6.58",
-        "| 75% Prime power | 4.2 | 4.9",
-        "| 50% Prime power | 2.8 | 3.28"
-      ]
-    },
-    {
-      "n": 108,
       "title": "Supply 20kVA Weichai Silent Diesel Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
       "header": [],
       "rows": [
@@ -3390,23 +3347,9 @@
         "| Voltage | 230/400V | 127/220V",
         "| Prime Power | 60kW/75kVA | 64kW/80kVA",
         "| Standby Power | 66kW/83kVA | 70kW/88kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 138,
-      "title": "Supply SDEC series 60kw 75kva Silent Electric Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Fuel Tank Capacity | 8hrs | 8hrs",
         "| Engine speed | 1500rpm | 1800rpm",
-        "| Rated power | 74 kW | 80 kW"
-      ]
-    },
-    {
-      "n": 138,
-      "title": "Supply SDEC series 60kw 75kva Silent Electric Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Rated power | 74 kW | 80 kW",
         "| 100% Prime power | 12.77 | 13.45",
         "| 75% Prime power | 9.76 | 10.14",
         "| 50% Prime power | 6.67 | 7.22"
@@ -3460,23 +3403,9 @@
         "| Voltage | 230/400V | 127/220V",
         "| Prime Power | 32kW/40kVA | 34kW/43kVA",
         "| Standby Power | 35kW/44kVA | 37kW/46kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 140,
-      "title": "Supply SDEC series 32kw 40kva Silent Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Fuel Tank Capacity | 8hrs | 8hrs",
         "| Engine speed | 1500rpm | 1800rpm",
-        "| Rated power | 39 kW | 42 kW"
-      ]
-    },
-    {
-      "n": 140,
-      "title": "Supply SDEC series 32kw 40kva Silent Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Rated power | 39 kW | 42 kW",
         "| 100% Prime power | 8.34 | 9.04",
         "| 75% Prime power | 6.29 | 7.0",
         "| 50% Prime power | 4.46 | 5.16"
@@ -3530,14 +3459,11 @@
         "| Voltage | 230/400V | 127/220V",
         "| Prime Power | 16kW/20kVA | 16kW/20kVA",
         "| Standby Power | 17.6kW/22kVA | 17.6kW/22kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 142,
-      "title": "Supply SDEC series 16kw 20kva silent diesel generator set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Fuel Tank Capacity | 8hrs | 8hrs",
+        "| Engine Model | 4Z2.7-G11 | 4Z2.3-G12",
+        "| Engine speed | 1500rpm | 1800rpm",
+        "| Rated power | 22kW | 21kW",
+        "| Displacement | 2.7L | 2.3L",
         "| 100% Prime power | 4.68 | 4.92",
         "| 75% Prime power | 3.6 | 3.79",
         "| 50% Prime power | 2.6 | 2.69"
@@ -3564,27 +3490,6 @@
       ]
     },
     {
-      "n": 145,
-      "title": "Supply SDEC series 16kw 20kva silent diesel generator set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
-        "| Model | KS20D5 | KS20D6",
-        "| Frequency | 50Hz | 60Hz",
-        "| Phase | 3Ph | 3Ph",
-        "| Voltage | 230/400V | 127/220V",
-        "| Prime Power | 16kW/20kVA | 16kW/20kVA",
-        "| Standby Power | 17.6kW/22kVA | 17.6kW/22kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs",
-        "| Engine Model | 4Z2.7-G11 | 4Z2.3-G12",
-        "| Engine speed | 1500rpm | 1800rpm",
-        "| Rated power | 22kW | 21kW",
-        "| Displacement | 2.7L | 2.3L",
-        "| 100% Prime power | 4.68 | 4.92",
-        "| 75% Prime power | 3.6 | 3.79",
-        "| 50% Prime power | 2.6 | 2.69"
-      ]
-    },
-    {
       "n": 150,
       "title": "Supply SDEC series 55kw 69kva Silent Electric Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
       "header": [],
@@ -3595,16 +3500,12 @@
         "| Voltage | 230/400V | 127/220V",
         "| Prime Power | 55kW/69kVA | 60kW/75kVA",
         "| Standby Power | 61kW/76kVA | 66kW/83kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 150,
-      "title": "Supply SDEC series 55kw 69kva Silent Electric Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Fuel Tank Capacity | 8hrs | 8hrs",
         "| Engine speed | 1500rpm | 1800rpm",
-        "| Rated power | 64 kW | 76 kW"
+        "| Rated power | 64 kW | 76 kW",
+        "| 100% Prime power | 12.77 | 13.45",
+        "| 75% Prime power | 9.76 | 10.14",
+        "| 50% Prime power | 6.67 | 7.22"
       ]
     },
     {
@@ -3618,23 +3519,9 @@
         "| Voltage | 230/400V | 127/220V",
         "| Prime Power | 48kW/60kVA | 56kW/70kVA",
         "| Standby Power | 53kW/66kVA | 62kW/77kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 152,
-      "title": "Supply SDEC series 48kw 60kva Soundproof Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Fuel Tank Capacity | 8hrs | 8hrs",
         "| Engine speed | 1500rpm | 1800rpm",
-        "| Rated power | 60 kW | 70 kW"
-      ]
-    },
-    {
-      "n": 152,
-      "title": "Supply SDEC series 48kw 60kva Soundproof Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Rated power | 60 kW | 70 kW",
         "| 100% Prime power | 12.48 | 12.82",
         "| 75% Prime power | 9.53 | 9.65",
         "| 50% Prime power | 6.58 | 6.7"
@@ -3651,23 +3538,9 @@
         "| Voltage | 230/400V | 127/220V",
         "| Prime Power | 40kW/50kVA | 48kW/60kVA",
         "| Standby Power | 44kW/55kVA | 53kW/66kVA",
-        "| Fuel Tank Capacity | 8hrs | 8hrs"
-      ]
-    },
-    {
-      "n": 154,
-      "title": "Supply SDEC series 40kw 50kva Soundproof Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Fuel Tank Capacity | 8hrs | 8hrs",
         "| Engine speed | 1500rpm | 1800rpm",
-        "| Rated power | 49 kW | 60 kW"
-      ]
-    },
-    {
-      "n": 154,
-      "title": "Supply SDEC series 40kw 50kva Soundproof Diesel Power Generator Set Wholesale Factory - Fuzhou Koten Power Equipment Co.,Ltd.",
-      "header": [],
-      "rows": [
+        "| Rated power | 49 kW | 60 kW",
         "| 100% Prime power | 10.2 | 11.0",
         "| 75% Prime power | 7.8 | 8.63",
         "| 50% Prime power | 5.51 | 6.31"
