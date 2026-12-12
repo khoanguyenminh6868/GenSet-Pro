@@ -1,0 +1,1420 @@
+{
+ "id": "mwm",
+ "at": "2026-12-12T16:07:09.092Z",
+ "sites": [
+  "https://www.mwm.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.mwm.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 308,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 18,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 15,
+ "pdf": [
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES26028_Imagebroschuere_Update_A4_DE_RZ_02_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1471491
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES26028_Imagebroschuere_Update_A4_EN_RZ_04_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1445503
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES26028_Imagebroschuere_Update_A4_ES_RZ_04_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1459711
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES26028_Imagebroschuere_Update_A4_FR_RZ_02_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1460955
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23029-Update-MWM-Produktbroschuere_210x210mm_DE_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2191833
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25076-Imagebroschuere_A4_EN_RZ_07_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1989086
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23029-Update-MWM-Produktbroschuere_210x210mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2159991
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23029-Update-MWM-Produktbroschuere_210x210mm_ES_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2161498
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23029-Update-MWM-Produktbroschuere_210x210mm_NL_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2164538
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23029-Update-MWM-Produktbroschuere_210x210mm_CN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2289504
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25098_Flyer-TCG-4170_DE_210x297mm_RZ_05_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 267615
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25098_Flyer-TCG-4170_EN_210x297mm_RZ_08_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 280110
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25098_Flyer-TCG-4170_ES_210x297mm_RZ_05_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 267671
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-Product-Datasheet-TCG-4170-EN_261027.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 163914
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24005-Update-Produktbroschuere-TCG-3020_210x297mm_DE_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3464056
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24005-Update-Produktbroschuere-TCG-3020_210x297mm_EN_10_0_RZ_sm_screen_einzel.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3575111
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24005-Update-Produktbroschuere-TCG-3020_210x297mm_NL_2_0_RZ_sm_screen_einzel.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3585159
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24005-Update-Produktbroschuere-TCG-3020_210x297mm_FR_2_0_RZ_sm_screen_einzel.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3582814
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24005-Update-Produktbroschuere-TCG-3020_210x297mm_ES_3_0_RZ_sm_screen_einzel.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3583375
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24005-Update-Produktbroschuere-TCG-3020_210x297mm_CN_3_0_RZ_sm_screen_einzeln.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3751773
+  },
+  {
+   "url": "https://issuu.com/mwm_energy/docs/gasmotor_tcg-3016_en.pdf?fr=sOTRiMDY0MDY1NTY",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 9623
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24031-Update-Produktbroschuere-TCG-3016_210x297mm_DE_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2333337
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24031-Update-Produktbroschuere-TCG-3016_210x297mm_EN_1_0_RZ_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2327834
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24031-Update-Produktbroschuere-TCG-3016_210x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2331939
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24031-Update-Produktbroschuere-TCG-3016_210x297mm_ES_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2330833
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24031-Update-Produktbroschuere-TCG-3016_210x297mm_CN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2525828
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24031-Update-Produktbroschuere-TCG-3016_210x297mm_NL_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2331169
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_DE_5_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 700033
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_EN_10_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 697753
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_FR_3_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 700635
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_ES_4_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 593220
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_TR_6_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 701965
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_CN_5_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 785158
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23007-Update-Produktbroschuere-TCG-2020_210x297mm_DE_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1493447
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23007-Update-Produktbroschuere-TCG-2020_210x297mm_EN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1490032
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23007-Update-Produktbroschuere-TCG-2020_210x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1489349
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23007-Update-Produktbroschuere-TCG-2020_210x297mm_ES_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1493110
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23007-Update%20Produktbroschuere-TCG-2020_210x297mm_NL_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1491333
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23007-Update-Produktbroschuere-TCG-2020_210x297mm_CN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1670380
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24019-Update-Produktbroschuere-TCG-2032B_210x297mm_DE_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2922465
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24019-Update-Produktbroschuere-TCG-2032B_210x297mm_EN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2919224
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24019-Update-Produktbroschuere-TCG-2032B_210x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2888065
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24019-Update-Produktbroschuere-TCG-2032B_210x297mm_ES_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2891327
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20011-Update-Produktbro_TCG-2032B_210x297mm_NL_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2535106
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24019-Update-Produktbroschuere-TCG-2032B_210x297mm_CN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3083110
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES19031-Onepager-TCG-PORTAL_MWM_DE_6_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7451167
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES19031-Onepager-TCG-PORTAL_MWM_RZ_6-3_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1855551
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25005-Update-Service-Segmentbroschuere_210x297mm_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2266902
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/mwm_segmentbrochure_service_en.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1615562
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/mwm_segmentbroschuere_service_fr.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1615447
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25004-Update-Flyer-Wartungsvertraege_A4_4Seiter_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1432742
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25006-Update-Flyer-Anlagen-Check_210x297mm_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1103912
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23041-Einleger_25H2-Kit-TCG-3016_DE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 802262
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23041-Einleger_25H2-Kit-TCG-3016_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 798340
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23041-Einleger_25H2-Kit-TCG-3016_ES.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 167516
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23041-Einleger_25H2-Kit-TCG-3016_FR.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 168110
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23041-Einleger_25H2-Kit-fuer-TCG-3016_208x297mm_NL_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2137886
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23041-Einleger_25H2-Kit-TCG-3016_CN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 222801
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit-fuer-TCG-3020_208x297mm_DE_2_001_RZ_ue_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 157964
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit-fuer-TCG-3020_208x297mm_EN_3_001_RZ_ue_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153821
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit_TCG-3020_208x297mm_CN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 816637
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit_TCG-3020_208x297mm_ES_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 757865
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit_TCG-3020_208x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 759225
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit-fuer-TCG-3020_208x297mm_NL_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2122374
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24008-Einleger-25H2-Kit_TCG-2032-Broschuere_DE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2145472
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24008-Einleger-25H2-Kit_TCG-2032-Broschuere_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2143707
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24008-Einleger_25H2-Kit_TCG-2032-Broschuere_208x297mm_CN_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2199563
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24008-Einleger_25H2-Kit_TCG-2032-Broschuere_208x297mm_ES_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2144779
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24008-Einleger_25H2-Kit_TCG-2032-Broschuere_208x297mm_FR_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2145092
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24008-Einleger_25H2-Kit_TCG-2032-Broschuere_208x297mm_NL_6_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2143765
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21034-Flyer-SCR-Kat-Nachruestung_A4_11_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 868472
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES19033-Onepager-MWM-Emissions-Monitor_7_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1699846
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21001_Flyer_Austauschagregate_RZ_flyer_004_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1884898
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21001_Flyer_Austauschagregate_flyer_EN_RZ_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 424340
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21001_Flyer_Austauschagregate_flyer_NL_RZ_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 591472
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21001_Flyer_Austauschagregate_flyer_ES_RZ_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 590993
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21001_Flyer_Austauschagregate_flyer_FR_RZ_web.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 586065
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/mwm_flyer_german_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 437862
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/mwm_flyer_english_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 435397
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM_Oil_Onepager.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1146367
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM_Oil_Onepager_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 791537
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25017-Update-Datenblatt-GMO240_A4_DE_1_001_RZ_ue_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 414132
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25017-Update-Datenblatt-GMO240_A4_EN_1_001_RZ_ue_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 411276
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25014-Update-MWM-Premium-GMO-440-Flyer_210x297mm_DE_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 742757
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25014-Update-MWM-Premium-GMO-440-Flyer_210x297mm_EN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 739402
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18021-Produktdatenblatt-Premium-Protect_A4_DE_2_0_RZ_sl_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 99867
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES22009-Update-Produktdatenblatt-Premium-Protect_A4_EN_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 566251
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18021_Produktdatenblatt_AntiFreeze_A4_DE_1_0_RZ_sl_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 121650
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18021_Produktdatenblatt_AntiFreeze_A4_EN_1_0_RZ_sl_screen.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 118602
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES22011-Produktdatenblatt_AntiFreeze_Advanced_Silicate_Free_A4_DE_9_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 633691
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES22011-Produktdatenblatt_AntiFreeze_Advanced_Silicate_Free_A4_EN_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 629395
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21021_Produktdatenblatt_MWM-Premium-U-32.5_A4_DE_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 785067
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_BIOGAS_210x297mm_DE_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 735259
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_BIOGAS_210x297mm_EN_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 733208
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_BIOGAS_210x297mm_ES_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 734075
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_BIOGAS_210x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 736356
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_BIOGAS_210x297mm_NL_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 735040
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_BIOGAS_210x297mm_CN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 816406
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_LANDFILL_210x297mm_DE_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 738165
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_LANDFILL_210x297mm_EN_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 735473
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_LANDFILL_210x297mm_ES_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 736637
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_LANDFILL_210x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 739063
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_LANDFILL_210x297mm_NL_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 737740
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_LANDFILL_210x297mm_CN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 817513
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_SEWAGE_210x297mm_DE_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 741863
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_SEWAGE_210x297mm_EN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 739977
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_SEWAGE_210x297mm_ES_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 741001
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_SEWAGE_210x297mm_FR_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 742977
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_SEWAGE_210x297mm_NL_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 741534
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES24028-One-Pager-Biogas-Arten_SEWAGE_210x297mm_CN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 823068
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18029-Greenhouse-Broschuere_NL_RZ_ks_einzelseiten_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2217495
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18029-Greenhouse-Broschuere_EN_RZ_5_0_ks_einzelseiten_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2222502
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23005-Referenzblatt_Fernwaerme_Alfhausen_210x297mm_DE_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3022555
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23005-Referenzblatt_Fernwaerme_Alfhausen_210x297mm_EN_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3026473
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21020-Referenzblatt_OFST-Gruenewald_210x297_DE_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2406590
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21020-Referenzblatt_OFST-Gruenewald_210x297_EN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2405142
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21020-Referenzblatt_Greenhouse-Sayuri_210x297_DE_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2380835
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21020-Referenzblatt_Greenhouse-Sayuri_210x297_EN_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2384720
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21020-Referenzblatt_Andechser-Molkerei_210x297_DE_8_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3373475
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES21020-Referenzblatt_Andechser-Molkerei_210x297_EN_4_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3382640
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20016-Referenzblatt_CornTec_210x297_DE_2_002_sm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 199664
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20016-Referenzblatt_CornTec_210x297_EN_4_001_sm.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 199409
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20016-Referenzblatt_Draeger_210x297_DE_5_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 189490
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20016-Referenzblatt_Draeger_210x297_EN_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 189055
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-19026-Referenzblatt_Wunsiedel_210x297_DE_05-001_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1815339
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-19026-Referenzblatt_Wunsiedel_210x297_EN_04-001_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1812868
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-19026-Referenzblatt_Oberspiesheim_210x297_DE_8-002_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1959050
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-19026-Referenzblatt_Oberspiesheim_210x297_EN_7-002_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1965477
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-TCG3016-Referenzblatt_Energieerzeuger-Bad-Oldesloe_DE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 129694
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-TCG3016-Reference-case_Power-producer-Bad-Oldesloe_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 277873
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-TCG3016-Referenzblatt_Biogasanlage-Wentorf_DE.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2107581
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-TCG3016-Reference_case_biogas-plant-Wentorf_EN.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1819060
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM1843-Referenzblatt_Bausch+Lomb_210x297_DE_7-0_RZ_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 293598
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM1843-Referenzblatt_Bausch+Lomb_210x297_EN_7-0_RZ_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 305590
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM1836-Referenzblatt-Nordhausen_210x297_DE_RZ2_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 651385
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM1836-Referenzblatt-Nordhausen_210x297_EN_RZ2_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 652340
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18042-Referenzblatt-Messe-Riem_210x297_DE_RZ_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 582644
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18042-Referenzblatt-Messe-Riem_210x297_EN_RZ_ks_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 586517
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/referenzblatt_loeberitz_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 259792
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/referenzblatt_loeberitz_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 258790
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Luebeck_210x297_DE_7_0_RZ_bb_Screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 312182
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Luebeck_210x297_EN_4_0_RZ_fp_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 344097
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/Referenz_grashof_de.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1248984
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/Reference_Grashof_en_01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1236329
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Danpower_210x297_DE_8_0_144dpi_rgb_rz_nsl.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2024688
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Danpower_210x297_EN_6_0_rgb_rz_sl.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 527825
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-Aufbau-Energieanlagen_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8310662
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM-Layout-of-Power-Plants_US.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8269538
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM_Containerbroschuere_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2082426
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM_Containerbrochure_EN.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1361140
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM_Containerbrochure_FR.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 1365934
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM16014_MWM_One%20Pager%20Container_A4_3_0_Screen_150dpi_fp.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 341939
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2022/10/Allianz-Wasserstoffmotor-Mitgliedschaftsurkunde-Caterpillar-Energy-Solutions.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1663787
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/referenz_flexpraemie_ahe_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 586762
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/referenz_flexpraemie_ahe_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 583431
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/MWM-KWK_BWK.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5451875
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Fargau_210x297_DE_6_0_rgb_150dpi_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 333936
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Fargau_210x297_EN_6_0_rgb_150dpi_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 332843
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/8000_47_MWM-Referenzblatt-Weinheim.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 255240
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_Weinheim_210x297_EN_2_0_RZ_sl_rgb_150dpi_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 801732
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20016-Referenzblatt_Bioenergie%20Nooren_210x297_EN_3_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2301864
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES20016-Referenzblatt_Bioenergie%20Nooren_210x297_DE_4_0_RZ_sm_screen-1.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2315316
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/en_mwm_ref_0911_bunnik.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 761266
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM18010-OnePager-MWM-TCG-3016_RU_5_screen_dv.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23046-Einleger_25H2-Kit_TCG-3020_208x297mm_NL_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 758126
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/en_mwm_ref_0903_vanderknaap.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 331330
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2025/10/TUEV-Zertifikat-ISO-9001_2015_D.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 293422
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2025/10/TUEV-Zertifikat-ISO-9001_2015_E.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 292470
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2025/10/TUEV-Zertifikat-ISO-50001_2018_D_00.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 263601
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2025/10/TUEV-Zertifikat-ISO-50001_2018_E_00.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 265748
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2026/03/Zertifikat-DIN-EN-ISO-3834-2_DE_DS.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 407425
+  },
+  {
+   "url": "https://www.mwm.net/wp-content/uploads/2026/03/Certificate-DIN-EN-ISO-3834-2_EN_DS.pdf",
+   "kind": "chung-chi",
+   "from": "page",
+   "noExt": false,
+   "size": 337991
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/en_mwm_ref_0903_darolin.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 615372
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_SUMZ_210x297_DE_rgb_Screen_150dpi_4_0_final.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1413445
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/MWM13003-Referenzblatt_SUMZ_210x297_EN_rgb_Screen_150dpi_3_0_final.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1375500
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23020-Update-Flyer-Anlagen-Check_210x297mm_2_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1103912
+  }
+ ],
+ "probes": 4,
+ "samples": [
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES23029-Update-MWM-Produktbroschuere_210x210mm_DE_1_0_RZ_sm_screen.pdf",
+   "kind": "to-may",
+   "from": "https://www.mwm.net/downloads/",
+   "size": 2191833,
+   "pages": 5,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 18.2 (Macintosh)",
+   "fonts": 7,
+   "chars": 4233,
+   "perPage": 847,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "genset_type",
+    "frequency"
+   ],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/CES25076-Imagebroschuere_A4_EN_RZ_07_screen.pdf",
+   "kind": "to-may",
+   "from": "https://www.mwm.net/downloads/",
+   "size": 1989086,
+   "pages": 9,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.5 (Macintosh)",
+   "fonts": 10,
+   "chars": 7544,
+   "perPage": 838,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "brand",
+    "genset_type",
+    "made_in"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "emission"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.mwm.net/files/upload/mwm/issuu/mwm_segmentbrochure_service_en.pdf",
+   "kind": "catalogue",
+   "from": "https://www.mwm.net/downloads/",
+   "size": 1615562,
+   "pages": 7,
+   "producer": "Adobe PDF Library 8.0",
+   "creator": "Adobe InDesign CS3 (5.0)",
+   "fonts": 7,
+   "chars": 7157,
+   "perPage": 1022,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "eff",
+     "cyl",
+     "weight",
+     "gov"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "fbbdfd9b"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.mwm.net/gasmotoren-stromaggregate/gasmotor-tcg-3020-v20/",
+   "name": "Gasmotor TCG 3020",
+   "rows": 106,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "standards",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3020-v20/",
+   "name": "Gas Engine TCG 3020",
+   "rows": 106,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "frequency",
+    "standards",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.mwm.net/gasmotoren-stromaggregate/gasmotor-tcg-2032/",
+   "name": "Gasmotor TCG 2032",
+   "rows": 36,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "frequency",
+    "standards",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 308,
+  "404": 16
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 3,
+ "webNewExamples": [
+  "THERMISCHELEISTUNG8",
+  "THERMALOUTPUT8",
+  "THERMALEFFICIENCY8"
+ ],
+ "maybeLinks": 4,
+ "productFieldPages": {
+  "genset_type": 18,
+  "frequency": 15,
+  "standards": 10,
+  "made_in": 10,
+  "brand": 9,
+  "dimensions": 8,
+  "weight": 7,
+  "ambient": 3,
+  "noise": 1,
+  "fuel_100": 4,
+  "phases": 3,
+  "battery": 1,
+  "load_step": 1,
+  "voltage": 1
+ },
+ "stopped": false,
+ "minutes": 13,
+ "done": true
+}

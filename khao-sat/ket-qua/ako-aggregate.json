@@ -1,0 +1,136 @@
+{
+ "id": "ako-aggregate",
+ "at": "2026-12-12T15:37:27.331Z",
+ "sites": [
+  "https://www.ako-gmbh.de/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.ako-gmbh.de/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 7,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 2
+  }
+ ],
+ "productPages": 5,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.ako-gmbh.de/images/ako-template/AKO-GmbH-Zertifikat-nach-Wasserrecht.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 74059
+  },
+  {
+   "url": "https://www.ako-gmbh.de/images/ako-template/AKO-GmbH-Urkunde-Ausbildungsbetrieb.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "noExt": false,
+   "size": 52785
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.ako-gmbh.de/images/ako-template/AKO-GmbH-Zertifikat-nach-Wasserrecht.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "size": 74059,
+   "pages": 1,
+   "producer": "Adobe PSL 1.3e for Canon\u0000",
+   "creator": "Canon iR-ADV C3835  PDF",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PSL e for Canon\u0000",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.ako-gmbh.de/images/ako-template/AKO-GmbH-Urkunde-Ausbildungsbetrieb.pdf",
+   "kind": "khac",
+   "from": "sitemap",
+   "size": 52785,
+   "pages": 1,
+   "producer": "Adobe PSL 1.3e for Canon\u0000",
+   "creator": "Canon iR-ADV C3835  PDF",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Adobe PSL e for Canon\u0000",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.ako-gmbh.de/de/notstromaggregat-100-kva",
+   "name": "Notstromaggregat 100 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.ako-gmbh.de/de/notstromaggregat-200-kva",
+   "name": "Notstromaggregat 200 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.ako-gmbh.de/de/notstromaggregat-300-kva",
+   "name": "Notstromaggregat 300 kVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 7
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 5,
+  "genset_type": 5
+ },
+ "stopped": false,
+ "minutes": 0,
+ "done": true
+}

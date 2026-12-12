@@ -1,0 +1,1049 @@
+{
+ "id": "gdf-guangzhou",
+ "at": "2026-12-12T15:37:45.802Z",
+ "sites": [
+  "https://www.gdfdiesel.com/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.gdfdiesel.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 814,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 45,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 45,
+ "pdf": [
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/11/20261120110550550.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 57438
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/08/202408080924592459.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6339745
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/12/20261203160612612.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 332372
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/09/202609201623242324.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 222292
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/09/202609201623502350.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 154056
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/10/20261012104408448.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1799408
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/08/202408080924102410.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2334922
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/11/20261116152108218.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 313012
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/03/20260304162102212.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2198170
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/08/202608060847434743.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1232564
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/09/20260929110139139.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 95843
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/10/202510301438533853.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 440708
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/10/202510301439183918.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 9199019
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/08/20260806084204424.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1245526
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/09/20260929110032032.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 96455
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/08/202508121620172017.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 293040
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/08/202508121620322032.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2076564
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/08/202508081519231923.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2865090
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/07/202607300958185818.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3645305
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/09/202609291059445944.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 300468
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/05/202505141632143214.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2234349
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/05/202505091519221922.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7156980
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/05/20250509152002202.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3880852
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/07/202607131536303630.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1814247
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/05/202605261657335733.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4503289
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/05/20260519153002302.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2076202
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/05/202605191530263026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 136922
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/04/202604301624582458.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2120698
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/08/20260821140749749.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 307521
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/07/20260709140236236.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 333940
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/07/202607070945264526.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 284705
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/05/202605191523202320.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 119400
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/04/202604071122322232.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 194239
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/01/20230119130029029.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1365577
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/01/20230119130059059.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7390716
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/01/20230110175506556.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1347360
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/01/202301101756225622.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7426385
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/02/202602271433463346.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 234622
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/01/20260130150719719.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 308073
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/01/20260130150828828.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7271762
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/12/202512171126432643.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6374039
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/11/202511201638213821.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 791473
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/11/202511181520242024.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 57438
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/03/202603161142414241.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 222711
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/12/202512231526172617.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 95412
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/12/202512011352115211.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4782543
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/12/202512011352425242.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3298531
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/12/20251201135301531.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2681304
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/11/20251117140529529.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 236286
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/09/20250911154704474.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 228362
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/07/20250724161803183.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1031028
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/07/202507091552175217.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1350299
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/07/202507091552435243.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6182149
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/06/20250630170638638.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1227194
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/06/202506250839333933.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3011535
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/03/202503190857445744.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 95183
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/12/202412031417101710.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 40292608
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/11/202411251626492649.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153080
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/09/20240929130418418.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4073171
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/09/20240929130516516.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7391585
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/09/202409090950135013.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 13355817
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/09/202409090951165116.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5068729
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/07/20240701161703173.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 905968
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/07/202407011617291729.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3544525
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/05/202405221344374437.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 6726136
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/05/20240522134505455.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1619465
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/05/202405241257375737.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 544836
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/05/202405221344174417.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6726136
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/04/202404100852295229.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3679795
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/04/202404100853125312.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1488979
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/12/202312041616251625.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 309604
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/12/202312041616481648.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153036
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/05/202305291443344334.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 345784
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/11/202211111621102110.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1846697
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/09/202209160817401740.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1820097
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/09/202209091447304730.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 290352
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/09/20220909091008108.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1441432
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/08/202208221647364736.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3323921
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/06/202206221358285828.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1962887
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/05/20220517140817817.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1312970
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/05/20220517140749749.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1312970
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/07/202107210822532253.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 58661
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/05/202105241133373337.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 949574
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/03/202103161016141614.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 429920
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/20230928092507257.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 75413
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/202309280925342534.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1547578
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/202309280925562556.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 239280
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/202309071634283428.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1547578
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/202309071635183518.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1545913
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/202309071634123412.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1547578
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/07/20230704085905595.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3044121
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/07/202307040857105710.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3044121
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/07/202307040857335733.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3044121
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/06/202306151029272927.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 21411015
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/10/202110180954305430.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 48901
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/10/202110180955125512.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 23793
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/09/202509111546404640.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 118443
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/09/202509111545574557.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 33028
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/09/202509091649574957.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 97470
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/08/202508291435123512.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 186755
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/07/202507151351455145.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5328295
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/07/202407050913221322.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 209097
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/06/20240603094003403.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 231791
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/04/202404100859505950.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 150030
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/11/20231117152300230.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 53505
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/09/20230928091700170.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 55050
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/08/202308161140404040.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 149257
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/07/202307101424332433.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 94692
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/02/202302101055245524.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 364155
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/07/202207251134163416.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 239918
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/06/20220602154300430.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 252172
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/11/20211109114004404.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 413943
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/10/202110151658175817.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 929902
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2021/08/20210831094504454.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 270107
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2023/01/202301030843594359.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 34975
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/11/20221123152703273.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 217815
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/10/202210261041374137.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 189038
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/10/202210261040504050.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 179948
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/09/20220926170249249.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 94323
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2022/09/20220926170235235.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 94323
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/02/20250217085001501.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 505968
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/01/202501090939343934.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1878345
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/12/202412231633543354.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 153073
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2025/01/202501081628412841.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 98652
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/11/202411281028282828.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 5654284
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/11/202411281028542854.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2118418
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/10/20241031090415415.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 216261
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/09/202409101254365436.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 219609
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/08/20240828083608368.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 181391
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/11/20261120110550550.pdf",
+   "kind": "to-may",
+   "from": "https://www.gdfdiesel.com/cgzb/info_139.aspx?itemid=736",
+   "size": 57438,
+   "pages": 2,
+   "producer": "",
+   "creator": "WPS 表格",
+   "fonts": 1,
+   "chars": 3029,
+   "perPage": 1515,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "weight",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "weight",
+     "dims"
+    ],
+    "producer": "WPS 表格",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2024/08/202408080924592459.pdf",
+   "kind": "to-may",
+   "err": "timeout"
+  },
+  {
+   "url": "https://www.gdfdiesel.com/uploadfiles/2026/04/202604301624582458.pdf",
+   "kind": "khac",
+   "from": "https://www.gdfdiesel.com/cgzb/info_139.aspx?itemid=714",
+   "size": 2120698,
+   "pages": 16,
+   "producer": "PFUPDF Engine 1.3.21",
+   "creator": "PFU ScanSnap Home 3.6.0 #iX1400",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "PFUPDF Engine",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.gdfdiesel.com/cpzxMI/info_14.aspx?itemid=286&cid=66",
+   "name": "广州柴油机厂股份有限公司",
+   "rows": 17,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "fuel"
+   ]
+  },
+  {
+   "url": "https://www.gdfdiesel.com/cpzxMI/info_14.aspx?itemid=285&cid=66",
+   "name": "广州柴油机厂股份有限公司",
+   "rows": 17,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "fuel"
+   ]
+  },
+  {
+   "url": "https://www.gdfdiesel.com/cpzxMI/info_14.aspx?itemid=284&cid=66",
+   "name": "广州柴油机厂股份有限公司",
+   "rows": 17,
+   "matched": false,
+   "fields": [
+    "fuel_100",
+    "dimensions",
+    "weight",
+    "fuel"
+   ]
+  }
+ ],
+ "status": {
+  "200": 869,
+  "404": 15,
+  "timeout": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "fuel_100": 23,
+  "dimensions": 45,
+  "weight": 45,
+  "fuel": 45,
+  "standards": 19,
+  "frequency": 22,
+  "voltage": 22
+ },
+ "stopped": false,
+ "minutes": 29,
+ "done": true
+}

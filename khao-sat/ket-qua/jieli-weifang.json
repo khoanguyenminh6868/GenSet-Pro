@@ -1,0 +1,129 @@
+{
+ "id": "jieli-weifang",
+ "at": "2026-12-12T16:06:38.846Z",
+ "sites": [
+  "http://wfjldl.com/en/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "http://wfjldl.com/en/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 16,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 8,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 8,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://wfjldl.com/en/h-pd-119.html",
+   "name": "Cummins Diesel Generator Set",
+   "rows": 52,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "tank",
+    "frequency",
+    "voltage",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://wfjldl.com/en/h-pd-115.html",
+   "name": "Yuchai Diesel Generator Set",
+   "rows": 48,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "tank",
+    "frequency",
+    "voltage",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "http://wfjldl.com/en/h-pd-113.html",
+   "name": "Perkins Diesel Generator Set",
+   "rows": 39,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "power",
+    "ambient",
+    "breaker",
+    "battery",
+    "tank",
+    "frequency",
+    "voltage",
+    "current",
+    "fuel_100",
+    "dimensions",
+    "weight"
+   ]
+  }
+ ],
+ "status": {
+  "200": 16
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 112,
+ "webNewExamples": [
+  "KT20GF",
+  "KT30GF",
+  "KT40GF",
+  "KT50GF",
+  "KT64GF",
+  "KT75GF",
+  "KT80GF",
+  "KT100GF",
+  "KT120GF",
+  "KT150GF",
+  "KT200GF",
+  "KT250GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "genset_type": 8,
+  "power": 8,
+  "ambient": 8,
+  "breaker": 8,
+  "battery": 8,
+  "tank": 8,
+  "frequency": 8,
+  "voltage": 8,
+  "current": 8,
+  "fuel_100": 8,
+  "dimensions": 8,
+  "weight": 8
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

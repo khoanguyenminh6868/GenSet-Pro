@@ -1,0 +1,82 @@
+{
+ "id": "jcb-power",
+ "at": "2026-12-12T15:34:55.931Z",
+ "sites": [
+  "https://www.jcb.com/"
+ ],
+ "models": 5,
+ "have": {
+  "model": 5,
+  "power": 5,
+  "frequency": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.jcb.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 58,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.jcb.com/globalassets/digizuite/80179-tg010_downloading-meccalte-alarm-log_1.0",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": true,
+   "size": 932358
+  }
+ ],
+ "probes": 18,
+ "samples": [
+  {
+   "url": "https://www.jcb.com/globalassets/digizuite/80179-tg010_downloading-meccalte-alarm-log_1.0",
+   "kind": "to-may",
+   "from": "https://www.jcb.com/en-US/explore/knowledge/quick-start-guides/generators/",
+   "size": 932358,
+   "pages": 5,
+   "producer": "Microsoft® Word for Microsoft 365",
+   "creator": "Microsoft® Word for Microsoft 365",
+   "fonts": 8,
+   "chars": 2119,
+   "perPage": 424,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "voltage"
+   ],
+   "layout": {
+    "keys": [
+     "avr"
+    ],
+    "producer": "Microsoft® Word for Microsoft",
+    "sig": null
+   }
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 76
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 18,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}

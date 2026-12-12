@@ -1,0 +1,435 @@
+{
+ "id": "endress-stromerzeuger",
+ "at": "2026-12-12T14:42:26.117Z",
+ "sites": [
+  "https://www.endress-generator.com/"
+ ],
+ "models": 14,
+ "have": {
+  "model": 14,
+  "power": 14,
+  "frequency": 14,
+  "voltage": 10,
+  "fuel_75": 14,
+  "tank": 14,
+  "dimensions": 14,
+  "weight": 14,
+  "noise": 5
+ },
+ "perSite": [
+  {
+   "site": "https://www.endress-generator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1016,
+   "left": 274,
+   "why": "một địa chỉ có hơn 300 bộ lọc / phân trang",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 352,
+ "productPagesMatched": 32,
+ "ourModelsOnWeb": 14,
+ "tablePages": 352,
+ "pdf": [
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/26_Stationary_Power_Line_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 5756818
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_RESCUE_Line_a4_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1216058
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_Rental_Line_RS__EN_a4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1394577
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_Zapfwellen-Generatoren_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 4076606
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_EnergyStorageSystems_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3499116
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25-ENDRESS_Produktauswahlhilfe_EN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2617486
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/Code_of_Conduct.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1798110
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/ISO_9001-2015_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 153126
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/ENDRESS_ISO50001_en.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 253783
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/ISO_9001-2015_de.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 156045
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/Produktsicherheitsverordnung/Produktsicherheitsverordnung_2024_Benzin_Diesel_EN_i01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 68668
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/26_ENDRESS_BOS_Produktauswahl.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2718520
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_Energiespeicher_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3574341
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/26_Stationary_Power_Line_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1122167
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_Rental_Line_RS_DE_a4.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1424455
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_RESCUE_Line_a4_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1213663
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_Zapfwellen-Generatoren_DE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1194599
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25-ENDRESS_Produktauswahlhilfe.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 872916
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/ENDRESS_Flyer_Notstromversorgung.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1513912
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/26_ENDRESS_Flyer_IT-TN_DIN.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 375855
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/Pruefprotokoll_DIN_Stromerzeuger.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 939407
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/Produktsicherheitsverordnung/Produktsicherheitsverordnung_2024_Benzin_Diesel_DE_i01.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 61858
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/26_Stationary_Power_Line_EN.pdf",
+   "kind": "khac",
+   "from": "https://www.endress-generator.com/en/about-us/downloads",
+   "size": 5756818,
+   "pages": 9,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.2 (Windows)",
+   "fonts": 4,
+   "chars": 16037,
+   "perPage": 1782,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 2,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "genset_type",
+    "battery",
+    "tank",
+    "noise",
+    "dimensions",
+    "voltage",
+    "current",
+    "frequency",
+    "fuel_100",
+    "fuel_75",
+    "weight"
+   ],
+   "layout": {
+    "keys": [
+     "coolant",
+     "eff",
+     "dims",
+     "ip",
+     "noise",
+     "asp",
+     "altType",
+     "insul",
+     "voltage",
+     "current",
+     "emission",
+     "cyl"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "9e1a2e48"
+   }
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_RESCUE_Line_a4_EN.pdf",
+   "kind": "khac",
+   "from": "https://www.endress-generator.com/en/about-us/downloads",
+   "size": 1216058,
+   "pages": 4,
+   "producer": "Adobe PDF Library 17.0",
+   "creator": "Adobe InDesign 20.2 (Windows)",
+   "fonts": 4,
+   "chars": 6796,
+   "perPage": 1699,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 4,
+   "kvaValues": 1,
+   "fields": [
+    "power",
+    "voltage",
+    "phases",
+    "battery",
+    "genset_type",
+    "power_factor",
+    "frequency",
+    "tank",
+    "fuel_75",
+    "noise",
+    "weight",
+    "dimensions",
+    "ambient"
+   ],
+   "layout": {
+    "keys": [
+     "voltage",
+     "avr",
+     "ip",
+     "emission",
+     "runtime",
+     "pf",
+     "engType",
+     "cyl",
+     "cooling",
+     "disp",
+     "engPower",
+     "tank"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "4365aed2"
+   }
+  },
+  {
+   "url": "https://www.endress-generator.com/fileadmin/user_upload/downloads/25_ENDRESS_Rental_Line_RS__EN_a4.pdf",
+   "kind": "khac",
+   "from": "https://www.endress-generator.com/en/about-us/downloads",
+   "size": 1394577,
+   "pages": 5,
+   "producer": "Adobe PDF Library 18.0",
+   "creator": "Adobe InDesign 21.1 (Windows)",
+   "fonts": 3,
+   "chars": 6648,
+   "perPage": 1330,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 3,
+   "kvaValues": 4,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "battery",
+    "overload",
+    "noise",
+    "breaker",
+    "dimensions",
+    "power_factor",
+    "tank",
+    "fuel_75",
+    "weight",
+    "fuel_100"
+   ],
+   "layout": {
+    "keys": [
+     "runtime",
+     "ip",
+     "emission",
+     "coolant",
+     "start",
+     "voltage",
+     "speed",
+     "overload",
+     "insul",
+     "dims",
+     "pf",
+     "engType"
+    ],
+    "producer": "Adobe PDF Library",
+    "sig": "5464f7b8"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.endress-generator.com/en/detail-view?tx_dxnavigator_singleview%5Baction%5D=show&tx_dxnavigator_singleview%5Bcontroller%5D=Product&tx_dxnavigator_singleview%5Bproduct%5D=4090&cHash=79bc47a5df539a172cae0fd14ecf1aeb",
+   "name": "Endress Generators: Detail view",
+   "rows": 74,
+   "matched": true,
+   "fields": [
+    "dimensions",
+    "power",
+    "voltage",
+    "current",
+    "frequency",
+    "weight",
+    "brand",
+    "fuel",
+    "tank",
+    "fuel_75",
+    "fuel_100",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.endress-generator.com/en/detail-view?tx_dxnavigator_singleview%5Baction%5D=show&tx_dxnavigator_singleview%5Bcontroller%5D=Product&tx_dxnavigator_singleview%5Bproduct%5D=4063&cHash=2b3a4b5b2727faaef82f7cdf902d0429",
+   "name": "Endress Generators: Detail view",
+   "rows": 74,
+   "matched": true,
+   "fields": [
+    "dimensions",
+    "power",
+    "voltage",
+    "current",
+    "frequency",
+    "weight",
+    "brand",
+    "fuel",
+    "tank",
+    "fuel_75",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.endress-generator.com/en/detail-view?tx_dxnavigator_singleview%5Baction%5D=show&tx_dxnavigator_singleview%5Bcontroller%5D=Product&tx_dxnavigator_singleview%5Bproduct%5D=4056&cHash=3653777818afe53d0b4e2a9c13d50b2b",
+   "name": "Endress Generators: Detail view",
+   "rows": 74,
+   "matched": true,
+   "fields": [
+    "dimensions",
+    "power",
+    "voltage",
+    "current",
+    "frequency",
+    "weight",
+    "brand",
+    "fuel",
+    "tank",
+    "fuel_75",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1016,
+  "500": 2,
+  "timeout": 23
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {
+  "dimensions": 352,
+  "power": 352,
+  "voltage": 343,
+  "current": 204,
+  "frequency": 205,
+  "weight": 352,
+  "brand": 129,
+  "fuel": 199,
+  "tank": 196,
+  "fuel_75": 151,
+  "fuel_100": 154,
+  "noise": 85,
+  "phases": 32,
+  "battery": 52,
+  "genset_type": 50,
+  "ambient": 12,
+  "breaker": 8,
+  "overload": 65
+ },
+ "stopped": false,
+ "minutes": 52,
+ "done": true
+}
