@@ -1015,85 +1015,6 @@
  },
  {
   "n": 1017,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd350.pdf",
-  "title": "Datasheet: HC-BD350",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd350.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD350 | 400V | 1500rpm | 50Hz",
-   "| ESP | 350 kVA",
-   "| PRP | 320 kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M16G350/5 | S4L1D-E41",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 400/230 | 50 | 3 | 0.8 | 505 | 280kW/350kVA | 256kW/320kVA",
-   "| | | 50Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M16G350/5",
-   "| Air intake system | Turbo, intercooling",
-   "| Fuel system | Mechanical pump",
-   "| Cylinder arrangement | 6 cylinders in line",
-   "| Displacement | 9.726 L",
-   "| Bore and stroke | 126×130 mm",
-   "| Compression ratio | 17:1",
-   "| Rated speed | 1500rpm",
-   "| Max. Standby power at rated speed | 320KW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 58.2 m3/min",
-   "| Exhaust temperature | 550℃",
-   "| Max back pressure | 11 kPa",
-   "| Combustion air flow | 20.8 m3/min",
-   "| Air flow required for radiator | 450 m3/min",
-   "| | | 50Hz",
-   "| @ | 100% (Prime Power) Load | 204 g/kWh | 69.1",
-   "L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 201.7 g/kWh | 51.5",
-   "L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 204.5 g/kWh | 35.8",
-   "L/h",
-   "Oil System",
-   "| Total oil capacity | 30L",
-   "| Coolant capacity | 42L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 93.3%",
-   "| | | 50Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 50Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type with base",
-   "Overall Dimensions: 2900×1020×1570 mm",
-   "Weight: 2730 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 4090×1460×2150",
-   "mm",
-   "Weight: 3980 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1018,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd440.pdf",
   "title": "Datasheet: HC-BD440",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd440.pdf",
@@ -1175,7 +1096,7 @@
   ]
  },
  {
-  "n": 1019,
+  "n": 1018,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd550.pdf",
   "title": "Datasheet: HC-BD550",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd550.pdf",
@@ -1254,7 +1175,7 @@
   ]
  },
  {
-  "n": 1020,
+  "n": 1019,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd760.pdf",
   "title": "Datasheet: HC-BD760",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd760.pdf",
@@ -1330,82 +1251,7 @@
   ]
  },
  {
-  "n": 1021,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd825.pdf",
-  "title": "Datasheet: HC-BD825",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd825.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD825 | 400V | 1500rpm | 50Hz",
-   "| ESP | 825 kVA",
-   "| PRP | 750 kVA",
-   "| ENGINE | 6M33G8D3/5",
-   "| ALTERNATOR | S5L1D-H4",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 400/230 | 50 | 3 | 0.8 | 1191 | 660kW/825kVA | 600kW/750kVA",
-   "| | | 50Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M33G8D3/5",
-   "| Air intake system | Turbo, intercooling",
-   "| Fuel system | High Pressure Common",
-   "| Cylinder arrangement | 6 cylinders in line",
-   "| Displacement | 19.6 L",
-   "| Bore and stroke | 150×185 mm",
-   "| Compression ratio | 15:1",
-   "| Rated speed | 1500rpm",
-   "| Max. Standby power at rated speed | 725KW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 155.8 m3/min",
-   "| Exhaust temperature | 550℃",
-   "| Max back pressure | 7.5 kPa",
-   "| Combustion air flow | 45.2 m3/min",
-   "| Air flow required for radiator | 783.3 m3/min",
-   "| | | 50Hz",
-   "| @ | 100% (Prime Power) Load | 200g/kWh | 155L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 190g/kWh | 111L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 194g/kWh | 77L/h",
-   "Oil System",
-   "| Total oil capacity | 64L",
-   "| Coolant capacity | 159L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 94.6%",
-   "| | | 50Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤0.5%",
-   "STANDARD FEATURES",
-   "| | | 50Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 3950×1640×2050 | mm",
-   "Weight: 5600 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 5530×1860×2550",
-   "mm",
-   "Weight: 7900 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1022,
+  "n": 1020,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd880.pdf",
   "title": "Datasheet: HC-BD880",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd880.pdf",
@@ -1477,7 +1323,7 @@
   ]
  },
  {
-  "n": 1023,
+  "n": 1021,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1000.pdf",
   "title": "Datasheet: HC-BD1000",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1000.pdf",
@@ -1551,7 +1397,7 @@
   ]
  },
  {
-  "n": 1024,
+  "n": 1022,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1100.pdf",
   "title": "Datasheet: HC-BD1100-Ⅲ",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1100.pdf",
@@ -1629,7 +1475,7 @@
   ]
  },
  {
-  "n": 1025,
+  "n": 1023,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1500.pdf",
   "title": "Datasheet: HC-BD1500",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1500.pdf",
@@ -1708,84 +1554,7 @@
   ]
  },
  {
-  "n": 1026,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1650.pdf",
-  "title": "Datasheet: HC-BD1650",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1650.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD1650 | 400V | 1500rpm | 50Hz",
-   "| ESP | 1650 kVA",
-   "| PRP | 1500 kVA",
-   "| ENGINE | 12M33G14D3/5",
-   "| ALTERNATOR | PI734C1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 400/230 | 50 | 3 | 0.8 | 2382 | 1320kW/1650kVA | 1200kW/1500kVA",
-   "| | | 50Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 12M33G14D3/5",
-   "| Air intake system | Turbo, intercooling",
-   "| Fuel system | High Pressure Common Rail",
-   "| Cylinder arrangement | 12 cylinders in V",
-   "| Displacement | 39.2 L",
-   "| Bore and stroke | 150×185 mm",
-   "| Compression ratio | 15:1",
-   "| Rated speed | 1500rpm",
-   "| Max. Standby power at rated speed | 1500KW",
-   "| Governor type | ECU",
-   "| Exhaust gas flow | 314 m3/min",
-   "| Exhaust temperature | 550℃",
-   "| Max back pressure | 7.5 kPa",
-   "| Combustion air flow | 95 m3/min",
-   "| Air flow required for radiator | 2100 m3/min",
-   "| | | 50Hz",
-   "| @ | 100% (Prime Power) Load | 202",
-   "| g/kWh | 312",
-   "L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 194",
-   "| g/kWh | 227",
-   "L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 194",
-   "| g/kWh | 155",
-   "L/h",
-   "Oil System",
-   "| Total oil capacity | 160L",
-   "| Coolant capacity | 303L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 95.4%",
-   "| | | 50Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤0.5%",
-   "STANDARD FEATURES",
-   "| | | 50Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 4750×2200×2430 | mm",
-   "Weight: 9500 kg",
-   "Specifications are subject to change without notice."
-  ]
- },
- {
-  "n": 1027,
+  "n": 1024,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1900.pdf",
   "title": "Datasheet: HC-BD1900",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1900.pdf",
@@ -1856,7 +1625,7 @@
   ]
  },
  {
-  "n": 1028,
+  "n": 1025,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2000.pdf",
   "title": "Datasheet: HC-BD2000",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2000.pdf",
@@ -1927,7 +1696,7 @@
   ]
  },
  {
-  "n": 1029,
+  "n": 1026,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500.pdf",
   "title": "Datasheet: HC-BD2500",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500.pdf",
@@ -2001,7 +1770,7 @@
   ]
  },
  {
-  "n": 1030,
+  "n": 1027,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2750.pdf",
   "title": "Datasheet: HC-BD2750",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2750.pdf",
@@ -2074,7 +1843,7 @@
   ]
  },
  {
-  "n": 1031,
+  "n": 1028,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3000.pdf",
   "title": "Datasheet: HC-BD3000",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3000.pdf",
@@ -2149,7 +1918,7 @@
   ]
  },
  {
-  "n": 1032,
+  "n": 1029,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3100.pdf",
   "title": "Datasheet: HC-BD3100",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3100.pdf",
@@ -2224,7 +1993,7 @@
   ]
  },
  {
-  "n": 1033,
+  "n": 1030,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3300.pdf",
   "title": "Datasheet: HC-BD3300",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3300.pdf",
@@ -2301,7 +2070,7 @@
   ]
  },
  {
-  "n": 1034,
+  "n": 1031,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3750.pdf",
   "title": "Datasheet: HC-BD3750",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3750.pdf",
@@ -2371,7 +2140,7 @@
   ]
  },
  {
-  "n": 1035,
+  "n": 1032,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd4000.pdf",
   "title": "Datasheet: HC-BD4000",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd4000.pdf",
@@ -2445,387 +2214,7 @@
   ]
  },
  {
-  "n": 1036,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd100-60.pdf",
-  "title": "Datasheet: HC-BD100-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd100-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD100-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 100kVA",
-   "| PRP | 93.8kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 4M10G83/6 | UCI224G1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 131 | 80kW/100kVA | 75kW/93.8kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 4M10G83/6",
-   "| Air intake system | Turbocharged",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 4 in line",
-   "| Displacement | 4.087L",
-   "| Bore and stroke | 105 × 118 mm",
-   "| Compression ratio | 17.5",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 95kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 19.4 m3/min",
-   "| Exhaust temperature | 570°C",
-   "| Max back pressure | 5kPa",
-   "| Combustion air flow | 6.33 m3/min",
-   "| Air flow required for radiator | 220 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 212.8g/kWh | 21.1L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 211.6g/kWh | 15.8L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 220.1g/kWh | 11.1L/h",
-   "Oil System",
-   "| Total oil capacity | 15L",
-   "| Coolant capacity | 17L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 90.8%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "Overall Dimensions: 1890×700×1300 mm",
-   "Weight: 1140 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 2810×1140×1830",
-   "mm",
-   "Weight: 1640 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1037,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd125-60.pdf",
-  "title": "Datasheet: HC-BD125-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd125-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD125-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 125kVA",
-   "| PRP | 112kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 4M10G100/6 | UCI274C1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 164 | 100kW/125kVA | 90kW/112kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 4M10G100/6",
-   "| Air intake system | Turbocharged",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 4 in line",
-   "| Displacement | 4.087L",
-   "| Bore and stroke | 105 × 118 mm",
-   "| Compression ratio | 17.5",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 105kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 27.9 m3/min",
-   "| Exhaust temperature | 550°C",
-   "| Max back pressure | 5kPa",
-   "| Combustion air flow | 9.14 m3/min",
-   "| Air flow required for radiator | 220 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 207.0g/kWh | 25.1L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 205.2g/kWh | 18.8L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 212.7g/kWh | 13.4L/h",
-   "Oil System",
-   "| Total oil capacity | 15L",
-   "| Coolant capacity | 23L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 90.6%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "Overall Dimensions: 2100×700×1300 mm",
-   "Weight: 1240 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 2810×1140×1830",
-   "mm",
-   "Weight: 1740 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1038,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd140-60.pdf",
-  "title": "Datasheet: HC-BD140-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd140-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD140-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 138kVA",
-   "| PRP | 125kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M11G110/6 | UCI274D1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 181 | 110kW/138kVA | 100kW/125kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M11G110/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 6.75L",
-   "| Bore and stroke | 105 × 130 mm",
-   "| Compression ratio | 18",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 132kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 23.6 m3/min",
-   "| Exhaust temperature | 550°C",
-   "| Max back pressure | 6kPa",
-   "| Combustion air flow | 8.9 m3/min",
-   "| Air flow required for radiator | 358 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 197.8g/kWh | 26.9L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 202.7g/kWh | 20.9L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 213.4g/kWh | 15.2L/h",
-   "Oil System",
-   "| Total oil capacity | 19L",
-   "| Coolant capacity | 20L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 90.8%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "Overall Dimensions: 2400×830×1410 mm",
-   "Weight: 1550 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 3230×1170×1800",
-   "mm",
-   "Weight: 2250 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1039,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd165-60.pdf",
-  "title": "Datasheet: HC-BD165-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd165-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD165-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 165kVA",
-   "| PRP | 150kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M11G135/6 | UCI274E1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 217 | 132kW/165kVA | 120kW/150kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M11G135/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 6.75L",
-   "| Bore and stroke | 105 × 130 mm",
-   "| Compression ratio | 18",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 158kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 27.5 m3/min",
-   "| Exhaust temperature | 550°C",
-   "| Max back pressure | 6kPa",
-   "| Combustion air flow | 10.5 m3/min",
-   "| Air flow required for radiator | 358 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 199.7g/kWh | 32.0L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 201.2g/kWh | 24.4L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 209.6g/kWh | 17.5L/h",
-   "Oil System",
-   "| Total oil capacity | 19L",
-   "| Coolant capacity | 20L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 91.7%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "Overall Dimensions: 2500×830×1410 mm",
-   "Weight: 1600 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 3230×1170×1800",
-   "mm",
-   "Weight: 2300 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1040,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd200-60.pdf",
-  "title": "Datasheet: HC-BD200-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd200-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD200-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 200kVA",
-   "| PRP | 180kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M11G160/6 | UCI274F1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 262 | 160kW/200kVA | 144kW/180kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M11G160/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 6.75L",
-   "| Bore and stroke | 105 × 130 mm",
-   "| Compression ratio | 18",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 180kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 30.1 m3/min",
-   "| Exhaust temperature | 550°C",
-   "| Max back pressure | 6kPa",
-   "| Combustion air flow | 11.8 m3/min",
-   "| Air flow required for radiator | 358 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 205.0g/kWh | 38.9L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 204.2g/kWh | 29.3L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 209.9g/kWh | 20.6L/h",
-   "Oil System",
-   "| Total oil capacity | 19L",
-   "| Coolant capacity | 20L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 92.4%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "Overall Dimensions: 2500×830×1410 mm",
-   "Weight: 1650 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 3230×1170×1800",
-   "mm",
-   "Weight: 2350 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1041,
+  "n": 1033,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd220-60.pdf",
   "title": "Datasheet: HC-BD220-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd220-60.pdf",
@@ -2901,387 +2290,7 @@
   ]
  },
  {
-  "n": 1042,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd250-60.pdf",
-  "title": "Datasheet: HC-BD250-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd250-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD250-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 250kVA",
-   "| PRP | 230kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M16G200/6 | UCI274H1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 328 | 200kW/250kVA | 184kW/230kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M16G200/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 9.726L",
-   "| Bore and stroke | 126 × 130 mm",
-   "| Compression ratio | 17",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 238kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 48 m3/min",
-   "| Exhaust temperature | 600°C",
-   "| Max back pressure | 6kPa",
-   "| Combustion air flow | 18.5 m3/min",
-   "| Air flow required for radiator | 481 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 199.3g/kWh | 49.9L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 199.8g/kWh | 38.3L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 208.8g/kWh | 28.0L/h",
-   "Oil System",
-   "| Total oil capacity | 30L",
-   "| Coolant capacity | 42L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 93.2%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 2750×1020×1570 | mm",
-   "Weight: 2200 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 3590×1310×2050",
-   "mm",
-   "Weight: 3100 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1043,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd275-60.pdf",
-  "title": "Datasheet: HC-BD275-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd275-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD275-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 275kVA",
-   "| PRP | 250kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M16G220/6 | UCDI274J1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 361 | 220kW/275kVA | 200kW/250kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M16G220/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 9.726L",
-   "| Bore and stroke | 126 × 130 mm",
-   "| Compression ratio | 17",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 264kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 52.1 m3/min",
-   "| Exhaust temperature | 600°C",
-   "| Max back pressure | 6kPa",
-   "| Combustion air flow | 19.8 m3/min",
-   "| Air flow required for radiator | 481 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 197.7g/kWh | 53.6L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 196.8g/kWh | 41.1L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 203.6g/kWh | 29.7L/h",
-   "Oil System",
-   "| Total oil capacity | 30L",
-   "| Coolant capacity | 42L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 92.8%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 2800×1020×1570 | mm",
-   "Weight: 2330 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 3890×1460×2150",
-   "mm",
-   "Weight: 3530 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1044,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd315-60.pdf",
-  "title": "Datasheet: HC-BD315-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd315-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD315-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 315kVA",
-   "| PRP | 288kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M16G250/6 | UCDI274J1",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 413 | 252kW/315kVA | 230kW/288kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M16G250/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 9.726L",
-   "| Bore and stroke | 126 × 130 mm",
-   "| Compression ratio | 17",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 288kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 54.4 m3/min",
-   "| Exhaust temperature | 600°C",
-   "| Max back pressure | 6kPa",
-   "| Combustion air flow | 20 m3/min",
-   "| Air flow required for radiator | 481 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 200.8g/kWh | 62.2L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 197.5g/kWh | 47.0L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 201.5g/kWh | 33.2L/h",
-   "Oil System",
-   "| Total oil capacity | 30L",
-   "| Coolant capacity | 42L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 92.8%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 2800×1020×1570 | mm",
-   "Weight: 2330 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 3890×1460×2150",
-   "mm",
-   "Weight: 3530 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1045,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd385-60.pdf",
-  "title": "Datasheet: HC-BD385-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd385-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD385-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 385kVA",
-   "| PRP | 350kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M16G308/6 | S4L1D-D41",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 505 | 308kW/385kVA | 280kW/350kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M16G308/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 9.726L",
-   "| Bore and stroke | 126 × 130 mm",
-   "| Compression ratio | 17",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 360kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 67.2 m3/min",
-   "| Exhaust temperature | 550°C",
-   "| Max back pressure | 11kPa",
-   "| Combustion air flow | 24 m3/min",
-   "| Air flow required for radiator | 517.5 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 204.6g/kWh | 76.7L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 201.8g/kWh | 57.7L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 205.7g/kWh | 40.8L/h",
-   "Oil System",
-   "| Total oil capacity | 30L",
-   "| Coolant capacity | 42L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 92.9%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 2900×1020×1570 | mm",
-   "Weight: 2620 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 4090×1460×2150",
-   "mm",
-   "Weight: 3870 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1046,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd415-60.pdf",
-  "title": "Datasheet: HC-BD415-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd415-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD415-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 415kVA",
-   "| PRP | 380kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M21G330/6 | S4L1D-E41",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 545 | 332kW/415kVA | 304kW/380kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M21G330/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | Mechanical Pump",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 12.54L",
-   "| Bore and stroke | 127 × 165 mm",
-   "| Compression ratio | 16",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 385kW",
-   "| Governor type | Electronic",
-   "| Exhaust gas flow | 80 m3/min",
-   "| Exhaust temperature | 580°C",
-   "| Max back pressure | 12kPa",
-   "| Combustion air flow | 26.1 m3/min",
-   "| Air flow required for radiator | 585 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 197.6g/kWh | 82.0L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 197.1g/kWh | 63.0L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 203.5g/kWh | 45.7L/h",
-   "Oil System",
-   "| Total oil capacity | 32L",
-   "| Coolant capacity | 45L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 93.3%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤1.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 2950×1110×1730 | mm",
-   "Weight: 2900 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 4230×1460×2150",
-   "mm",
-   "Weight: 4250 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1047,
+  "n": 1034,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd490-60.pdf",
   "title": "Datasheet: HC-BD490-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd490-60.pdf",
@@ -3357,83 +2366,7 @@
   ]
  },
  {
-  "n": 1048,
-  "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd550-60.pdf",
-  "title": "Datasheet: HC-BD550-60",
-  "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd550-60.pdf",
-  "header": [],
-  "rows": [
-   "GENERATOR SET ∣TECHNICAL SHEETS",
-   "| MODEL: HC-BD550-60 | 440V | 1800rpm | 60Hz",
-   "| ESP | 550kVA",
-   "| PRP | 500kVA",
-   "| ENGINE | Baudouin",
-   "| ALTERNATOR | STAMFORD",
-   "| 6M21G460/6 | S4L1D-F41",
-   "GENERAL FEATURES",
-   "| GENERATOR | RATINGS",
-   "| Voltage | Hz",
-   "| Phase | PF",
-   "| Standby | Standby Ratings",
-   "Prime Ratings",
-   "| （COSΦ） | Amps",
-   "| (kW / kVA) | (kW / kVA)",
-   "| 440/254 | 60 | 3 | 0.8 | 722 | 440kW/550kVA | 400kW/500kVA",
-   "| | | 60Hz",
-   "ENGINE SPECIFICATION",
-   "| Manufacturer / Model | Baudouin 6M21G460/6",
-   "| Air intake system | Turbocharged and Aftercooled",
-   "| Fuel system | High Pressure Common Rail",
-   "| Cylinder arrangement | 6 in line",
-   "| Displacement | 12.54L",
-   "| Bore and stroke | 127 × 165 mm",
-   "| Compression ratio | 15.2",
-   "| Rated speed | 1800rpm",
-   "| Max. Standby power at rated speed | 510kW",
-   "| Governor type | ECU",
-   "| Exhaust gas flow | 120 m3/min",
-   "| Exhaust temperature | 580°C",
-   "| Max back pressure | 12kPa",
-   "| Combustion air flow | 36.6 m3/min",
-   "| Air flow required for radiator | 569 m3/min",
-   "| | | 60Hz",
-   "| @ | 100% (Prime Power) Load | 204.6g/kWh | 107.0L/h",
-   "| Fuel | consumption",
-   "| @ | 75% (Prime Power) Load | 193.5g/kWh | 76.9L/h",
-   "| Fuel | consumption",
-   "| @ | 50% (Prime Power) Load | 200.5g/kWh | 54.7L/h",
-   "Oil System",
-   "| Total oil capacity | 38L",
-   "| Coolant capacity | 62L",
-   "ALTERNATOR SPECIFICATION",
-   "| Number of Phase | 3",
-   "| Number of Bearing | 1",
-   "| Protection Class | IP23",
-   "| Altitude | ≤1000m",
-   "| Exciter Type | Brushless exciting",
-   "| Insulation Class/Temperature Rise | H/H",
-   "| Telephone Influence Factor (TIF) | ＜50",
-   "| THF | ＜2%",
-   "| Alternator Efficiency | 93.2%",
-   "| | | 60Hz",
-   "GENERATING SET DATA",
-   "| Related range of voltage setting | ≥±5%",
-   "| Steady-state frequency band | ≤0.5%",
-   "STANDARD FEATURES",
-   "| | | 60Hz",
-   "DIMENSIONS & WEIGHT",
-   "Standard Configuration (open type)",
-   "| Overall Dimensions: 2950×1110×1730 | mm",
-   "Weight: 3080 kg",
-   "Soundproof Type",
-   "| Overall Dimensions: | 4230×1460×2150",
-   "mm",
-   "Weight: 4430 kg",
-   "| Specifications are subject to | change"
-  ]
- },
- {
-  "n": 1049,
+  "n": 1035,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd710-60.pdf",
   "title": "Datasheet: HC-BD710-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd710-60.pdf",
@@ -3508,7 +2441,7 @@
   ]
  },
  {
-  "n": 1050,
+  "n": 1036,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1100-60.pdf",
   "title": "Datasheet: HC-BD1100-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1100-60.pdf",
@@ -3581,7 +2514,7 @@
   ]
  },
  {
-  "n": 1051,
+  "n": 1037,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1250-60.pdf",
   "title": "Datasheet: HC-BD1250-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1250-60.pdf",
@@ -3654,7 +2587,7 @@
   ]
  },
  {
-  "n": 1052,
+  "n": 1038,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1375-60.pdf",
   "title": "Datasheet: HC-BD1375-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1375-60.pdf",
@@ -3727,7 +2660,7 @@
   ]
  },
  {
-  "n": 1053,
+  "n": 1039,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1500-60.pdf",
   "title": "Datasheet: HC-BD1500-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1500-60.pdf",
@@ -3800,7 +2733,7 @@
   ]
  },
  {
-  "n": 1054,
+  "n": 1040,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1600-60.pdf",
   "title": "Datasheet: HC-BD1600-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1600-60.pdf",
@@ -3873,7 +2806,7 @@
   ]
  },
  {
-  "n": 1055,
+  "n": 1041,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1900-60.pdf",
   "title": "Datasheet: HC-BD1900-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd1900-60.pdf",
@@ -3946,7 +2879,7 @@
   ]
  },
  {
-  "n": 1056,
+  "n": 1042,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2060-60.pdf",
   "title": "Datasheet: HC-BD2060-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2060-60.pdf",
@@ -4019,7 +2952,7 @@
   ]
  },
  {
-  "n": 1057,
+  "n": 1043,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2200-60.pdf",
   "title": "Datasheet: HC-BD2200-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2200-60.pdf",
@@ -4076,7 +3009,7 @@
   ]
  },
  {
-  "n": 1058,
+  "n": 1044,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500-60.pdf",
   "title": "Datasheet: HC-BD2500-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2500-60.pdf",
@@ -4148,7 +3081,7 @@
   ]
  },
  {
-  "n": 1059,
+  "n": 1045,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2750-60.pdf",
   "title": "Datasheet: HC-BD2750-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2750-60.pdf",
@@ -4220,7 +3153,7 @@
   ]
  },
  {
-  "n": 1060,
+  "n": 1046,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2800-60.pdf",
   "title": "Datasheet: HC-BD2800-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd2800-60.pdf",
@@ -4292,7 +3225,7 @@
   ]
  },
  {
-  "n": 1061,
+  "n": 1047,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3000-60.pdf",
   "title": "Datasheet: HC-BD3000-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-bd3000-60.pdf",
@@ -4363,7 +3296,7 @@
   ]
  },
  {
-  "n": 1062,
+  "n": 1048,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-10gf.pdf",
   "title": "Datasheet: HC-10GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-10gf.pdf",
@@ -4445,7 +3378,7 @@
   ]
  },
  {
-  "n": 1063,
+  "n": 1049,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-16gf.pdf",
   "title": "Datasheet: HC-16GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-16gf.pdf",
@@ -4527,7 +3460,7 @@
   ]
  },
  {
-  "n": 1064,
+  "n": 1050,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-34gf.pdf",
   "title": "Datasheet: HC-34GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-34gf.pdf",
@@ -4606,7 +3539,7 @@
   ]
  },
  {
-  "n": 1065,
+  "n": 1051,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf.pdf",
   "title": "Datasheet: HC-50GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf.pdf",
@@ -4682,7 +3615,7 @@
   ]
  },
  {
-  "n": 1066,
+  "n": 1052,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-68gf.pdf",
   "title": "Datasheet: HC-68GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-68gf.pdf",
@@ -4757,7 +3690,7 @@
   ]
  },
  {
-  "n": 1067,
+  "n": 1053,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-70gf.pdf",
   "title": "Datasheet: HC-70GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-70gf.pdf",
@@ -4832,7 +3765,7 @@
   ]
  },
  {
-  "n": 1068,
+  "n": 1054,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-88gf.pdf",
   "title": "Datasheet: HC-88GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-88gf.pdf",
@@ -4906,7 +3839,7 @@
   ]
  },
  {
-  "n": 1069,
+  "n": 1055,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf.pdf",
   "title": "Datasheet: HC-110GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf.pdf",
@@ -4980,7 +3913,7 @@
   ]
  },
  {
-  "n": 1070,
+  "n": 1056,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-1.pdf",
   "title": "Datasheet: HC-150GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-1.pdf",
@@ -5058,7 +3991,7 @@
   ]
  },
  {
-  "n": 1071,
+  "n": 1057,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-165gf.pdf",
   "title": "Datasheet: HC-165GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-165gf.pdf",
@@ -5139,7 +4072,7 @@
   ]
  },
  {
-  "n": 1072,
+  "n": 1058,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-1.pdf",
   "title": "Datasheet: HC-200GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-1.pdf",
@@ -5220,7 +4153,7 @@
   ]
  },
  {
-  "n": 1073,
+  "n": 1059,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-250gf-1.pdf",
   "title": "Datasheet: HC-250GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-250gf-1.pdf",
@@ -5302,7 +4235,7 @@
   ]
  },
  {
-  "n": 1074,
+  "n": 1060,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf.pdf",
   "title": "Datasheet: HC-330GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf.pdf",
@@ -5381,7 +4314,7 @@
   ]
  },
  {
-  "n": 1075,
+  "n": 1061,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-1.pdf",
   "title": "Datasheet: HC-400GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-1.pdf",
@@ -5463,7 +4396,7 @@
   ]
  },
  {
-  "n": 1076,
+  "n": 1062,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf.pdf",
   "title": "Datasheet: HC-450GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf.pdf",
@@ -5545,7 +4478,7 @@
   ]
  },
  {
-  "n": 1077,
+  "n": 1063,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-1.pdf",
   "title": "Datasheet: HC-500GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-1.pdf",
@@ -5624,7 +4557,7 @@
   ]
  },
  {
-  "n": 1078,
+  "n": 1064,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf.pdf",
   "title": "Datasheet: HC-550GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf.pdf",
@@ -5703,7 +4636,7 @@
   ]
  },
  {
-  "n": 1079,
+  "n": 1065,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-660gf.pdf",
   "title": "Datasheet: HC-660GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-660gf.pdf",
@@ -5782,7 +4715,7 @@
   ]
  },
  {
-  "n": 1080,
+  "n": 1066,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf.pdf",
   "title": "Datasheet: HC-700GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf.pdf",
@@ -5861,7 +4794,7 @@
   ]
  },
  {
-  "n": 1081,
+  "n": 1067,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-825gf.pdf",
   "title": "Datasheet: HC-825GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-825gf.pdf",
@@ -5940,7 +4873,7 @@
   ]
  },
  {
-  "n": 1082,
+  "n": 1068,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf.pdf",
   "title": "Datasheet: HC-880GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf.pdf",
@@ -6019,7 +4952,7 @@
   ]
  },
  {
-  "n": 1083,
+  "n": 1069,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf.pdf",
   "title": "Datasheet: HC-1250GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf.pdf",
@@ -6098,7 +5031,7 @@
   ]
  },
  {
-  "n": 1084,
+  "n": 1070,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1375gf.pdf",
   "title": "Datasheet: HC-1375GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1375gf.pdf",
@@ -6177,7 +5110,7 @@
   ]
  },
  {
-  "n": 1085,
+  "n": 1071,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1650gf.pdf",
   "title": "Datasheet: HC-1650GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1650gf.pdf",
@@ -6256,7 +5189,7 @@
   ]
  },
  {
-  "n": 1086,
+  "n": 1072,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1800gf.pdf",
   "title": "Datasheet: HC-1800GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1800gf.pdf",
@@ -6332,7 +5265,7 @@
   ]
  },
  {
-  "n": 1087,
+  "n": 1073,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1875gf.pdf",
   "title": "Datasheet: HC-1875GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1875gf.pdf",
@@ -6411,7 +5344,7 @@
   ]
  },
  {
-  "n": 1088,
+  "n": 1074,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf.pdf",
   "title": "Datasheet: HC-2000GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf.pdf",
@@ -6490,7 +5423,7 @@
   ]
  },
  {
-  "n": 1089,
+  "n": 1075,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf.pdf",
   "title": "Datasheet: HC-2250GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf.pdf",
@@ -6569,7 +5502,7 @@
   ]
  },
  {
-  "n": 1090,
+  "n": 1076,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf.pdf",
   "title": "Datasheet: HC-2500GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf.pdf",
@@ -6648,7 +5581,7 @@
   ]
  },
  {
-  "n": 1091,
+  "n": 1077,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-10gf-60.pdf",
   "title": "Datasheet: HC-10GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-10gf-60.pdf",
@@ -6730,7 +5663,7 @@
   ]
  },
  {
-  "n": 1092,
+  "n": 1078,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-14gf-60.pdf",
   "title": "Datasheet: HC-14GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-14gf-60.pdf",
@@ -6812,7 +5745,7 @@
   ]
  },
  {
-  "n": 1093,
+  "n": 1079,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-16gf-60.pdf",
   "title": "Datasheet: HC-16GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-16gf-60.pdf",
@@ -6894,7 +5827,7 @@
   ]
  },
  {
-  "n": 1094,
+  "n": 1080,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-24gf-60.pdf",
   "title": "Datasheet: HC-24GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-24gf-60.pdf",
@@ -6976,7 +5909,7 @@
   ]
  },
  {
-  "n": 1095,
+  "n": 1081,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-32gf-60.pdf",
   "title": "Datasheet: HC-32GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-32gf-60.pdf",
@@ -7058,7 +5991,7 @@
   ]
  },
  {
-  "n": 1096,
+  "n": 1082,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-34gf-60.pdf",
   "title": "Datasheet: HC-34GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-34gf-60.pdf",
@@ -7137,7 +6070,7 @@
   ]
  },
  {
-  "n": 1097,
+  "n": 1083,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf-60.pdf",
   "title": "Datasheet: HC-50GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-50gf-60.pdf",
@@ -7213,7 +6146,7 @@
   ]
  },
  {
-  "n": 1098,
+  "n": 1084,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-88gf-60.pdf",
   "title": "Datasheet: HC-88GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-88gf-60.pdf",
@@ -7291,7 +6224,7 @@
   ]
  },
  {
-  "n": 1099,
+  "n": 1085,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf-60.pdf",
   "title": "Datasheet: HC-110GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-110gf-60.pdf",
@@ -7369,7 +6302,7 @@
   ]
  },
  {
-  "n": 1100,
+  "n": 1086,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-140gf-60.pdf",
   "title": "Datasheet: HC-140GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-140gf-60.pdf",
@@ -7451,7 +6384,7 @@
   ]
  },
  {
-  "n": 1101,
+  "n": 1087,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-60.pdf",
   "title": "Datasheet: HC-150GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-60.pdf",
@@ -7533,7 +6466,7 @@
   ]
  },
  {
-  "n": 1102,
+  "n": 1088,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-165gf-60.pdf",
   "title": "Datasheet: HC-165GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-165gf-60.pdf",
@@ -7615,7 +6548,7 @@
   ]
  },
  {
-  "n": 1103,
+  "n": 1089,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-60.pdf",
   "title": "Datasheet: HC-200GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-200gf-60.pdf",
@@ -7697,7 +6630,7 @@
   ]
  },
  {
-  "n": 1104,
+  "n": 1090,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-230gf-60.pdf",
   "title": "Datasheet: HC-230GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-230gf-60.pdf",
@@ -7779,7 +6712,7 @@
   ]
  },
  {
-  "n": 1105,
+  "n": 1091,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf-60.pdf",
   "title": "Datasheet: HC-275GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf-60.pdf",
@@ -7861,7 +6794,7 @@
   ]
  },
  {
-  "n": 1106,
+  "n": 1092,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf-60.pdf",
   "title": "Datasheet: HC-300GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf-60.pdf",
@@ -7943,7 +6876,7 @@
   ]
  },
  {
-  "n": 1107,
+  "n": 1093,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf-60.pdf",
   "title": "Datasheet: HC-330GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf-60.pdf",
@@ -8025,7 +6958,7 @@
   ]
  },
  {
-  "n": 1108,
+  "n": 1094,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf-60.pdf",
   "title": "Datasheet: HC-450GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf-60.pdf",
@@ -8107,7 +7040,7 @@
   ]
  },
  {
-  "n": 1109,
+  "n": 1095,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-60.pdf",
   "title": "Datasheet: HC-500GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-500gf-60.pdf",
@@ -8186,7 +7119,7 @@
   ]
  },
  {
-  "n": 1110,
+  "n": 1096,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf-60.pdf",
   "title": "Datasheet: HC-550GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf-60.pdf",
@@ -8262,7 +7195,7 @@
   ]
  },
  {
-  "n": 1111,
+  "n": 1097,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-720gf-60.pdf",
   "title": "Datasheet: HC-720GF-60",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-720gf-60.pdf",
@@ -8341,7 +7274,7 @@
   ]
  },
  {
-  "n": 1112,
+  "n": 1098,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-68gf-1.pdf",
   "title": "Datasheet: HC-68GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-68gf-1.pdf",
@@ -8424,7 +7357,7 @@
   ]
  },
  {
-  "n": 1113,
+  "n": 1099,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-75gf-1.pdf",
   "title": "Datasheet: HC-75GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-75gf-1.pdf",
@@ -8494,7 +7427,7 @@
   ]
  },
  {
-  "n": 1114,
+  "n": 1100,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-80gf.pdf",
   "title": "Datasheet: HC-80GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-80gf.pdf",
@@ -8574,7 +7507,7 @@
   ]
  },
  {
-  "n": 1115,
+  "n": 1101,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-90gf.pdf",
   "title": "Datasheet: HC-90GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-90gf.pdf",
@@ -8652,7 +7585,7 @@
   ]
  },
  {
-  "n": 1116,
+  "n": 1102,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-100gf-1.pdf",
   "title": "Datasheet: HC-100GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-100gf-1.pdf",
@@ -8730,7 +7663,7 @@
   ]
  },
  {
-  "n": 1117,
+  "n": 1103,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-120gf-1.pdf",
   "title": "Datasheet: HC-120GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-120gf-1.pdf",
@@ -8808,7 +7741,7 @@
   ]
  },
  {
-  "n": 1118,
+  "n": 1104,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-2.pdf",
   "title": "Datasheet: HC-150GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-150gf-2.pdf",
@@ -8886,7 +7819,7 @@
   ]
  },
  {
-  "n": 1119,
+  "n": 1105,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-180gf-1.pdf",
   "title": "Datasheet: HC-180GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-180gf-1.pdf",
@@ -8964,7 +7897,7 @@
   ]
  },
  {
-  "n": 1120,
+  "n": 1106,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-250gf-2.pdf",
   "title": "Datasheet: HC-250GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-250gf-2.pdf",
@@ -9045,7 +7978,7 @@
   ]
  },
  {
-  "n": 1121,
+  "n": 1107,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-280gf.pdf",
   "title": "Datasheet: HC-280GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-280gf.pdf",
@@ -9124,7 +8057,7 @@
   ]
  },
  {
-  "n": 1122,
+  "n": 1108,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf.pdf",
   "title": "Datasheet: HC-300GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-300gf.pdf",
@@ -9203,7 +8136,7 @@
   ]
  },
  {
-  "n": 1123,
+  "n": 1109,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-320gf-1.pdf",
   "title": "Datasheet: HC-320GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-320gf-1.pdf",
@@ -9283,7 +8216,7 @@
   ]
  },
  {
-  "n": 1124,
+  "n": 1110,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf-1.pdf",
   "title": "Datasheet: HC-360GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf-1.pdf",
@@ -9363,7 +8296,7 @@
   ]
  },
  {
-  "n": 1125,
+  "n": 1111,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-2.pdf",
   "title": "Datasheet: HC-400GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-400gf-2.pdf",
@@ -9441,7 +8374,7 @@
   ]
  },
  {
-  "n": 1126,
+  "n": 1112,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf-1.pdf",
   "title": "Datasheet: HC-450GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf-1.pdf",
@@ -9520,7 +8453,7 @@
   ]
  },
  {
-  "n": 1127,
+  "n": 1113,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-142gf2.pdf",
   "title": "Datasheet: HC-142GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-142gf2.pdf",
@@ -9595,7 +8528,7 @@
   ]
  },
  {
-  "n": 1128,
+  "n": 1114,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-206gf2.pdf",
   "title": "Datasheet: HC-206GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-206gf2.pdf",
@@ -9670,7 +8603,7 @@
   ]
  },
  {
-  "n": 1129,
+  "n": 1115,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-220gf2.pdf",
   "title": "Datasheet: HC-220GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-220gf2.pdf",
@@ -9745,7 +8678,7 @@
   ]
  },
  {
-  "n": 1130,
+  "n": 1116,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf2-8l.pdf",
   "title": "Datasheet: HC-275GF2-8L",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-275gf2-8l.pdf",
@@ -9821,7 +8754,7 @@
   ]
  },
  {
-  "n": 1131,
+  "n": 1117,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf2.pdf",
   "title": "Datasheet: HC-330GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-330gf2.pdf",
@@ -9897,7 +8830,7 @@
   ]
  },
  {
-  "n": 1132,
+  "n": 1118,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-350gf2.pdf",
   "title": "Datasheet: HC-350GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-350gf2.pdf",
@@ -9973,7 +8906,7 @@
   ]
  },
  {
-  "n": 1133,
+  "n": 1119,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf2.pdf",
   "title": "Datasheet: HC-360GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-360gf2.pdf",
@@ -10049,7 +8982,7 @@
   ]
  },
  {
-  "n": 1134,
+  "n": 1120,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-385gf2.pdf",
   "title": "Datasheet: HC-385GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-385gf2.pdf",
@@ -10125,7 +9058,7 @@
   ]
  },
  {
-  "n": 1135,
+  "n": 1121,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-415gf2.pdf",
   "title": "Datasheet: HC-415GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-415gf2.pdf",
@@ -10201,7 +9134,7 @@
   ]
  },
  {
-  "n": 1136,
+  "n": 1122,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf2.pdf",
   "title": "Datasheet: HC-450GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-450gf2.pdf",
@@ -10277,7 +9210,7 @@
   ]
  },
  {
-  "n": 1137,
+  "n": 1123,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2.pdf",
   "title": "Datasheet: HC-550GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2.pdf",
@@ -10353,7 +9286,7 @@
   ]
  },
  {
-  "n": 1138,
+  "n": 1124,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2-13l.pdf",
   "title": "Datasheet: HC-550GF2-13L",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-550gf2-13l.pdf",
@@ -10429,7 +9362,7 @@
   ]
  },
  {
-  "n": 1139,
+  "n": 1125,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-670gf2.pdf",
   "title": "Datasheet: HC-670GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-670gf2.pdf",
@@ -10505,7 +9438,7 @@
   ]
  },
  {
-  "n": 1140,
+  "n": 1126,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf2.pdf",
   "title": "Datasheet: HC-700GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-700gf2.pdf",
@@ -10581,7 +9514,7 @@
   ]
  },
  {
-  "n": 1141,
+  "n": 1127,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-770gf2.pdf",
   "title": "Datasheet: HC-770GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-770gf2.pdf",
@@ -10660,7 +9593,7 @@
   ]
  },
  {
-  "n": 1142,
+  "n": 1128,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-836gf2.pdf",
   "title": "Datasheet: HC-836GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-836gf2.pdf",
@@ -10736,7 +9669,7 @@
   ]
  },
  {
-  "n": 1143,
+  "n": 1129,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-640gf-1.pdf",
   "title": "Datasheet: HC-640GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-640gf-1.pdf",
@@ -10813,7 +9746,7 @@
   ]
  },
  {
-  "n": 1144,
+  "n": 1130,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-728gf.pdf",
   "title": "Datasheet: HC-728GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-728gf.pdf",
@@ -10893,7 +9826,7 @@
   ]
  },
  {
-  "n": 1145,
+  "n": 1131,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-800gf-1.pdf",
   "title": "Datasheet: HC-800GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-800gf-1.pdf",
@@ -10973,7 +9906,7 @@
   ]
  },
  {
-  "n": 1146,
+  "n": 1132,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-910gf.pdf",
   "title": "Datasheet: HC-910GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-910gf.pdf",
@@ -11053,7 +9986,7 @@
   ]
  },
  {
-  "n": 1147,
+  "n": 1133,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf-1.pdf",
   "title": "Datasheet: HC-1000GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf-1.pdf",
@@ -11133,7 +10066,7 @@
   ]
  },
  {
-  "n": 1148,
+  "n": 1134,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1150gf.pdf",
   "title": "Datasheet: HC-1150GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1150gf.pdf",
@@ -11213,7 +10146,7 @@
   ]
  },
  {
-  "n": 1149,
+  "n": 1135,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1280gf.pdf",
   "title": "Datasheet: HC-1280GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1280gf.pdf",
@@ -11283,7 +10216,7 @@
   ]
  },
  {
-  "n": 1150,
+  "n": 1136,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1360gf.pdf",
   "title": "Datasheet: HC-1360GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1360gf.pdf",
@@ -11360,7 +10293,7 @@
   ]
  },
  {
-  "n": 1151,
+  "n": 1137,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1450gf.pdf",
   "title": "Datasheet: HC-1450GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1450gf.pdf",
@@ -11440,7 +10373,7 @@
   ]
  },
  {
-  "n": 1152,
+  "n": 1138,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf-1.pdf",
   "title": "Datasheet: HC-2000GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf-1.pdf",
@@ -11517,7 +10450,7 @@
   ]
  },
  {
-  "n": 1153,
+  "n": 1139,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2330gf.pdf",
   "title": "Datasheet: HC-2330GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2330gf.pdf",
@@ -11598,7 +10531,7 @@
   ]
  },
  {
-  "n": 1154,
+  "n": 1140,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf-1.pdf",
   "title": "Datasheet: HC-2500GF",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf-1.pdf",
@@ -11679,7 +10612,7 @@
   ]
  },
  {
-  "n": 1155,
+  "n": 1141,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf2.pdf",
   "title": "Datasheet: HC-880GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-880gf2.pdf",
@@ -11752,7 +10685,7 @@
   ]
  },
  {
-  "n": 1156,
+  "n": 1142,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf2.pdf",
   "title": "Datasheet: HC-1000GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1000gf2.pdf",
@@ -11825,7 +10758,7 @@
   ]
  },
  {
-  "n": 1157,
+  "n": 1143,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1100gf2.pdf",
   "title": "Datasheet: HC-1100GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1100gf2.pdf",
@@ -11898,7 +10831,7 @@
   ]
  },
  {
-  "n": 1158,
+  "n": 1144,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf2.pdf",
   "title": "Datasheet: HC-1250GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1250gf2.pdf",
@@ -11971,7 +10904,7 @@
   ]
  },
  {
-  "n": 1159,
+  "n": 1145,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1350gf2.pdf",
   "title": "Datasheet: HC-1350GF2",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1350gf2.pdf",
@@ -12044,7 +10977,7 @@
   ]
  },
  {
-  "n": 1160,
+  "n": 1146,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1700gf2-14s.pdf",
   "title": "Datasheet: HC-1700GF2-14S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-1700gf2-14s.pdf",
@@ -12107,7 +11040,7 @@
   ]
  },
  {
-  "n": 1161,
+  "n": 1147,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf2-g24s.pdf",
   "title": "Datasheet: HC-2000GF2-G24S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2000gf2-g24s.pdf",
@@ -12180,7 +11113,7 @@
   ]
  },
  {
-  "n": 1162,
+  "n": 1148,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf2-g14s.pdf",
   "title": "Datasheet: HC-2250GF2-G14S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2250gf2-g14s.pdf",
@@ -12253,7 +11186,7 @@
   ]
  },
  {
-  "n": 1163,
+  "n": 1149,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf2-g24s.pdf",
   "title": "Datasheet: HC-2500GF2-G24S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2500gf2-g24s.pdf",
@@ -12326,7 +11259,7 @@
   ]
  },
  {
-  "n": 1164,
+  "n": 1150,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2750gf2-g14s.pdf",
   "title": "Datasheet: HC-2750GF2-G14S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-2750gf2-g14s.pdf",
@@ -12400,7 +11333,7 @@
   ]
  },
  {
-  "n": 1165,
+  "n": 1151,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3000gf2-g24s.pdf",
   "title": "Datasheet: HC-3000GF2-G24S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3000gf2-g24s.pdf",
@@ -12474,7 +11407,7 @@
   ]
  },
  {
-  "n": 1166,
+  "n": 1152,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3250gf2-g44s.pdf",
   "title": "Datasheet: HC-3250GF2-G44S",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3250gf2-g44s.pdf",
@@ -12548,7 +11481,7 @@
   ]
  },
  {
-  "n": 1167,
+  "n": 1153,
   "url": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3250gf2-g83ls.pdf",
   "title": "Datasheet: HC-3250GF2-G83LS",
   "from": "https://v6-file.globalso.com/upload/p/3118/file/2025-02/hc-3250gf2-g83ls.pdf",
