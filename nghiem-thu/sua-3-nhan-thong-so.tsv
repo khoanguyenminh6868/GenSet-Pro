@@ -1,130 +1,254 @@
 phần	nhóm	NCC	n	bảng	dòng	loại bản ghi	model	khoá gốc	khoá nhánh	nhãn	ô giá trị	chuẩn hoá nhánh (số đơn vị thiếu điều kiện)	chuẩn hoá gốc
 1-doi	1	himoinsa	101	0	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	101	0	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	101	0	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	101	0	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	102	1	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	102	1	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	102	1	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	102	1	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
+1-doi	1	himoinsa	103	2	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	103	2	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	103	2	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	103	2	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	104	3	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	104	3	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
 1-doi	1	himoinsa	104	3	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa	104	3	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa	106	4	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	106	4	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa	106	4	L	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	106	4	L	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
 1-doi	1	himoinsa	107	5	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	107	5	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa	107	5	L	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	107	5	L	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	109	6	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	109	6	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	109	6	L	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	109	6	L	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	110	7	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	110	7	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
 1-doi	1	himoinsa	110	7	L	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	110	7	L	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	112	8	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	112	8	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	112	8	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	112	8	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	113	9	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	113	9	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	113	9	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	113	9	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa	114	10	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	114	10	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa	114	10	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	114	10	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	116	11	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	116	11	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	116	11	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	116	11	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	117	12	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	117	12	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	117	12	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	117	12	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	118	13	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	118	13	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	118	13	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	118	13	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	119	14	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	119	14	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	119	14	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	119	14	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	120	15	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	120	15	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	120	15	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	120	15	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	122	16	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	122	16	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	122	16	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	122	16	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
+1-doi	1	himoinsa	123	17	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	123	17	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	123	17	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	123	17	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	124	18	L	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	124	18	L	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
 1-doi	1	himoinsa	124	18	L	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	124	18	L	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	125	19	L	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	125	19	L	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	125	19	L	engine	3TNV88FUGGEHR	airflow	coolAir	Cooling Air Flow	0,753 m3/s	0.753 m³/s  {}	0.753 m3/s  {}
+1-doi	1	himoinsa	125	19	L	engine	3TNV88FUGGEHR	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	127	20	L	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	127	20	L	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	127	20	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	127	20	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa	128	21	L	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	128	21	L	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa	128	21	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	128	21	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa	130	22	L	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	130	22	L	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	130	22	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	130	22	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	131	23	L	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	131	23	L	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	131	23	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	131	23	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa	133	24	L	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	133	24	L	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	133	24	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	133	24	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	134	25	L	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	134	25	L	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	134	25	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa	134	25	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	136	26	L	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	136	26	L	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	136	26	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	136	26	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
 1-doi	1	himoinsa	137	27	L	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	137	27	L	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	137	27	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	137	27	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
+1-doi	1	himoinsa	139	28	L	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	139	28	L	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	139	28	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	139	28	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
 1-doi	1	himoinsa	140	29	L	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	140	29	L	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
+1-doi	1	himoinsa	140	29	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	140	29	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	142	30	L	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	142	30	L	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	142	30	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	142	30	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	143	31	L	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	143	31	L	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
 1-doi	1	himoinsa	143	31	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa	143	31	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
+1-doi	1	himoinsa	145	32	L	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	145	32	L	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	145	32	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	145	32	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	146	33	L	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	146	33	L	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa	146	33	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa	146	33	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
 1-doi	1	himoinsa-china	101	0	L	alternator	S0L2.F1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	101	0	L	alternator	S0L2.F1	∅	airflow	Alternator fan air flow	0,105 m3/s	0.105 m3/s  {}	
+1-doi	1	himoinsa-china	101	0	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,105 m3/s	0.105 m3/s  {}	
 1-doi	1	himoinsa-china	101	0	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	102	1	L	alternator	S0L2.F1	∅	airflow	Alternator fan air flow	0,105 m3/s	0.105 m3/s  {}	
 1-doi	1	himoinsa-china	102	1	L	alternator	S0L2.F1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	102	1	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,105 m3/s	0.105 m3/s  {}	
 1-doi	1	himoinsa-china	102	1	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	103	2	L	alternator	S0L2.F1	∅	airflow	Alternator fan air flow	0,105 m3/s	0.105 m3/s  {}	
 1-doi	1	himoinsa-china	103	2	L	alternator	S0L2.F1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	103	2	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,105 m3/s	0.105 m3/s  {}	
 1-doi	1	himoinsa-china	103	2	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	105	3	L	alternator	ECP28.VL4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	105	3	L	alternator	ECP28.VL4C	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	105	3	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	105	3	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
 1-doi	1	himoinsa-china	106	4	L	alternator	ECP28.VL4C	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	106	4	L	alternator	ECP28.VL4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa-china	106	4	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	106	4	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
 1-doi	1	himoinsa-china	107	5	L	alternator	ECP28.VL4C	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	107	5	L	alternator	ECP28.VL4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	107	5	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	107	5	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	109	6	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	109	6	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa-china	109	6	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	109	6	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
+1-doi	1	himoinsa-china	110	7	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa-china	110	7	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
 1-doi	1	himoinsa-china	110	7	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	110	7	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa-china	111	8	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	111	8	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa-china	111	8	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	111	8	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa-china	112	9	L	alternator	S1L2.J1	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	112	9	L	alternator	S1L2.J1	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
 1-doi	1	himoinsa-china	112	9	L	engine	4TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,8 m3/s	0.8 m³/s  {}	0.8 m3/s  {}
+1-doi	1	himoinsa-china	112	9	L	engine	4TNV88BGGEH	∅	airflow	Alternator fan air flow	0,177 m3/s	0.177 m3/s  {}	
+1-doi	1	himoinsa-china	114	10	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	114	10	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa-china	114	10	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	114	10	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	115	11	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	115	11	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	115	11	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	115	11	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa-china	117	12	L	alternator	PI044H	∅	airflow	Alternator fan air flow	0,09 m3/s	0.09 m3/s  {}	
 1-doi	1	himoinsa-china	117	12	L	alternator	PI044H	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa-china	117	12	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	117	12	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,09 m3/s	0.09 m3/s  {}	
+1-doi	1	himoinsa-china	118	13	L	alternator	PI044H	∅	airflow	Alternator fan air flow	0,09 m3/s	0.09 m3/s  {}	
 1-doi	1	himoinsa-china	118	13	L	alternator	PI044H	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa-china	118	13	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	118	13	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,09 m3/s	0.09 m3/s  {}	
+1-doi	1	himoinsa-china	120	14	L	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	120	14	L	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa-china	120	14	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	120	14	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	121	15	L	alternator	ECP28.3S4C	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
+1-doi	1	himoinsa-china	121	15	L	alternator	ECP28.3S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa-china	121	15	L	engine	3TNV88BGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	121	15	L	engine	3TNV88BGGEH	airflow	coolAir	Cooling Air Flow	0,7 m3/s	0.7 m³/s  {}	0.7 m3/s  {}
 1-doi	1	himoinsa-china	122	16	L	engine	1D81C	airflow	coolAir	Cooling Air Flow	0,175 m3/s	0.175 m³/s  {}	0.175 m3/s  {}
+1-doi	1	himoinsa-china	122	16	L	engine	1D81C	∅	airflow	Alternator fan air flow	0,078 m3/s	0.078 m3/s  {}	
 1-doi	1	himoinsa-china	124	17	L	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	124	17	L	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa-china	124	17	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	124	17	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	125	18	L	alternator	ECP28.2VS4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	125	18	L	alternator	ECP28.2VS4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	125	18	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	125	18	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	127	19	L	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa-china	127	19	L	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
 1-doi	1	himoinsa-china	127	19	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	127	19	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa-china	128	20	L	alternator	S0L1.H1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	128	20	L	alternator	S0L1.H1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa-china	128	20	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	128	20	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
+1-doi	1	himoinsa-china	130	21	L	alternator	S0L1.P1	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa-china	130	21	L	alternator	S0L1.P1	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	130	21	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,058 m3/s	0.058 m3/s  {}	
 1-doi	1	himoinsa-china	130	21	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
 1-doi	1	himoinsa-china	134	23	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	134	23	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa-china	134	23	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	134	23	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	135	24	L	alternator	ECP28.1S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	135	24	L	alternator	ECP28.1S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
 1-doi	1	himoinsa-china	135	24	L	engine	3TNV76GGEH	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	135	24	L	engine	3TNV76GGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	137	25	L	engine	1D81C	airflow	coolAir	Cooling Air Flow	0,0875 m3/s	0.0875 m³/s  {}	0.0875 m3/s  {}
+1-doi	1	himoinsa-china	137	25	L	engine	1D81C	∅	airflow	Alternator fan air flow	0,07 m3/s	0.07 m3/s  {}	
 1-doi	1	himoinsa-china	139	26	L	alternator	ECP28.2S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	139	26	L	alternator	ECP28.2S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	139	26	L	engine	3TNV76HSPU	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	139	26	L	engine	3TNV76HSPU	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	140	27	L	alternator	ECP28.2S4C	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	140	27	L	alternator	ECP28.2S4C	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	140	27	L	engine	3TNV76HSPU	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
+1-doi	1	himoinsa-china	140	27	L	engine	3TNV76HSPU	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	1	himoinsa-china	144	30	L	engine	3TNV80FNGGEH	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
 1-doi	1	himoinsa-china	144	30	L	engine	3TNV80FNGGEH	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
 1-doi	1	himoinsa-china	146	31	L	alternator	S0L1.L1	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa-china	146	31	L	alternator	S0L1.L1	∅	airflow	Alternator fan air flow	0,07 m3/s	0.07 m3/s  {}	
 1-doi	1	himoinsa-china	146	31	L	engine	3TNV76GGEH6R	airflow	coolAir	Cooling Air Flow	0,693 m3/s	0.693 m³/s  {}	0.693 m3/s  {}
+1-doi	1	himoinsa-china	146	31	L	engine	3TNV76GGEH6R	∅	airflow	Alternator fan air flow	0,07 m3/s	0.07 m3/s  {}	
 1-doi	1	himoinsa-china	148	32	L	engine	3TNV76HSPU	airflow	coolAir	Cooling Air Flow	0,583 m3/s	0.583 m³/s  {}	0.583 m3/s  {}
-1-doi	2	westinpower	1001	30	L	engine	4016-61TRG3	∅	intakeAir	Engine air flow	175L/min	175 L/min  {}	
-1-doi	2	westinpower	1002	31	L	engine	4016-61TRG3	∅	intakeAir	Engine air flow	175L/min	175 L/min  {}	
+1-doi	1	himoinsa-china	148	32	L	engine	3TNV76HSPU	∅	airflow	Alternator fan air flow	0,11 m3/s	0.11 m3/s  {}	
+1-doi	2	westinpower	1001	30	L	engine	4016-61TRG3	∅	intakeAir	Engine air flow	175L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1002	31	L	engine	4016-61TRG3	∅	intakeAir	Engine air flow	175L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1003	32	L	engine	20V4000G14F	∅	intakeAir	Engine air flow	2.6 m3/s	2.6 m³/s  {}	
 1-doi	2	westinpower	1004	33	L	engine	20V4000G14F	∅	intakeAir	Engine air flow	2.6 m3/s	2.6 m³/s  {}	
 1-doi	2	westinpower	1005	34	L	engine	20V4000G24F	∅	intakeAir	Engine air flow	3.0 m3/s	3 m³/s  {}	
@@ -135,15 +259,15 @@ phần	nhóm	NCC	n	bảng	dòng	loại bản ghi	model	khoá gốc	khoá nhánh	
 1-doi	2	westinpower	1010	39	L	engine	20M33G2500/5	∅	intakeAir	Engine air flow	157m³/min	157 m³/min  {}	
 1-doi	2	westinpower	1011	40	L	engine	16V4000G14S	∅	intakeAir	Engine air flow	3.1m³/s	3.1 m³/s  {}	
 1-doi	2	westinpower	1012	41	L	engine	16V4000G14S	∅	intakeAir	Engine air flow	3.1m³/s	3.1 m³/s  {}	
-1-doi	2	westinpower	1013	42	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	109 L/min  {}	
-1-doi	2	westinpower	1014	43	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	109 L/min  {}	
-1-doi	2	westinpower	1015	44	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	109 L/min  {}	
-1-doi	2	westinpower	1016	45	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	120 L/min  {}	
-1-doi	2	westinpower	1017	46	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	120 L/min  {}	
-1-doi	2	westinpower	1018	47	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	120 L/min  {}	
-1-doi	2	westinpower	1019	48	L	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	145 L/min  {}	
-1-doi	2	westinpower	1020	49	L	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	145 L/min  {}	
-1-doi	2	westinpower	1021	50	L	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	145 L/min  {}	
+1-doi	2	westinpower	1013	42	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1014	43	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1015	44	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	109L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1016	45	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1017	46	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1018	47	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	120L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1019	48	L	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1020	49	L	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1021	50	L	engine	4016TAG2A	∅	intakeAir	Engine air flow	145L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1022	51	L	engine	YC6C1660-D30	∅	intakeAir	Engine air flow	97.2m³/min	97.2 m³/min  {}	
 1-doi	2	westinpower	1023	52	L	engine	YC12VC2070-D31	∅	intakeAir	Engine air flow	138m³/min	138 m³/min  {}	
 1-doi	2	westinpower	1024	53	L	engine	S12R-PTAA2-C	∅	intakeAir	Engine air flow	126 m³/min	126 m³/min  {}	
@@ -171,19 +295,19 @@ phần	nhóm	NCC	n	bảng	dòng	loại bản ghi	model	khoá gốc	khoá nhánh	
 1-doi	2	westinpower	1049	78	L	engine	16V4000G14F	∅	intakeAir	Engine air flow	2.3 m3/s	2.3 m³/s  {}	
 1-doi	2	westinpower	1050	79	L	engine	12M33G1650/5	∅	intakeAir	Engine air flow	101.1m³/min	101.1 m³/min  {}	
 1-doi	2	westinpower	1051	80	L	engine	12M33G1650/5	∅	intakeAir	Engine air flow	101.1m³/min	101.1 m³/min  {}	
-1-doi	2	westinpower	1052	81	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	116 L/min  {}	
-1-doi	2	westinpower	1053	82	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	116 L/min  {}	
-1-doi	2	westinpower	1054	83	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	133 L/min  {}	
-1-doi	2	westinpower	1055	84	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	116 L/min  {}	
-1-doi	2	westinpower	1056	85	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	116 L/min  {}	
-1-doi	2	westinpower	1057	86	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	133 L/min  {}	
-1-doi	2	westinpower	1058	87	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	133 L/min  {}	
-1-doi	2	westinpower	1063	92	L	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	71 L/min  {}	
-1-doi	2	westinpower	1064	93	L	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	71 L/min  {}	
-1-doi	2	westinpower	1065	94	L	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	71 L/min  {}	
-1-doi	2	westinpower	1066	95	L	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	80.5 L/min  {}	
-1-doi	2	westinpower	1067	96	L	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	80.5 L/min  {}	
-1-doi	2	westinpower	1068	97	L	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	80.5 L/min  {}	
+1-doi	2	westinpower	1052	81	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1053	82	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1054	83	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1055	84	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1056	85	L	engine	4012-46TWG2A	∅	intakeAir	Engine air flow	116L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1057	86	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1058	87	L	engine	4012-46TAG2A	∅	intakeAir	Engine air flow	133L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1063	92	L	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1064	93	L	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1065	94	L	engine	4006-23TAG3A	∅	intakeAir	Engine air flow	71L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1066	95	L	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1067	96	L	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1068	97	L	engine	4008TAG2A	∅	intakeAir	Engine air flow	80.5L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1069	98	L	engine	16V2000G25	∅	intakeAir	Engine air flow	1.1 m³/s	1.1 m³/s  {}	
 1-doi	2	westinpower	1070	99	L	engine	16V2000G25	∅	intakeAir	Engine air flow	1.1 m³/s	1.1 m³/s  {}	
 1-doi	2	westinpower	1071	100	L	engine	16V2000G25	∅	intakeAir	Engine air flow	1.1 m³/s	1.1 m³/s  {}	
@@ -195,156 +319,335 @@ phần	nhóm	NCC	n	bảng	dòng	loại bản ghi	model	khoá gốc	khoá nhánh	
 1-doi	2	westinpower	1077	106	L	engine	12M26G1100/5	∅	intakeAir	Engine air flow	75.8m³/min	75.8 m³/min  {}	
 1-doi	2	westinpower	1078	107	L	engine	12M26G1100/5	∅	intakeAir	Engine air flow	75.8m³/min	75.8 m³/min  {}	
 1-doi	2	westinpower	1079	108	L	engine	YC12VTD1350-D30	∅	intakeAir	Engine air flow	118m³/min	118 m³/min  {}	
-1-doi	2	westinpower	1080	109	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	77 L/min  {}	
-1-doi	2	westinpower	1081	110	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	77 L/min  {}	
-1-doi	2	westinpower	1082	111	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	77 L/min  {}	
-1-doi	2	westinpower	1083	112	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	77 L/min  {}	
-1-doi	2	westinpower	1084	113	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	77 L/min  {}	
-1-doi	2	westinpower	1085	114	L	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	35.8 L/min  {}	
-1-doi	2	westinpower	1086	115	L	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	35.8 L/min  {}	
-1-doi	2	westinpower	1087	116	L	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	35.8 L/min  {}	
-1-doi	2	westinpower	1088	117	L	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	36.6 L/min  {}	
-1-doi	2	westinpower	1089	118	L	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	36.6 L/min  {}	
-1-doi	2	westinpower	1090	119	L	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	36.6 L/min  {}	
-1-doi	2	westinpower	1091	120	L	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	41 L/min  {}	
-1-doi	2	westinpower	1092	121	L	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	41 L/min  {}	
-1-doi	2	westinpower	1093	122	L	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	41 L/min  {}	
-1-doi	2	westinpower	1094	123	L	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	36 L/min  {}	
-1-doi	2	westinpower	1095	124	L	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	36 L/min  {}	
-1-doi	2	westinpower	1096	125	L	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	36 L/min  {}	
+1-doi	2	westinpower	1080	109	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1081	110	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1082	111	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1083	112	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1084	113	L	engine	4008TAG2	∅	intakeAir	Engine air flow	77L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1085	114	L	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1086	115	L	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1087	116	L	engine	2506C-E15TAG1	∅	intakeAir	Engine air flow	35.8L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1088	117	L	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1089	118	L	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1090	119	L	engine	2506C-E15TAG2	∅	intakeAir	Engine air flow	36.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1091	120	L	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1092	121	L	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1093	122	L	engine	2806C-E18TAG1A	∅	intakeAir	Engine air flow	41L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1094	123	L	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1095	124	L	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1096	125	L	engine	2806A-E18TAG2	∅	intakeAir	Engine air flow	36L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1097	126	L	engine	YC6C1020-D31	∅	intakeAir	Engine air flow	67m³/min	67 m³/min  {}	
 1-doi	2	westinpower	1098	127	L	engine	6M21G550/5	∅	intakeAir	Engine air flow	34.8m³/min	34.8 m³/min  {}	
 1-doi	2	westinpower	1099	128	L	engine	6M21G550/5	∅	intakeAir	Engine air flow	34.8m³/min	34.8 m³/min  {}	
-1-doi	2	westinpower	1100	129	L	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	15.7 L/min  {}	
-1-doi	2	westinpower	1101	130	L	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	15.7 L/min  {}	
-1-doi	2	westinpower	1102	131	L	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	15.7 L/min  {}	
+1-doi	2	westinpower	1100	129	L	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1101	130	L	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1102	131	L	engine	1206A-E70TTAG3	∅	intakeAir	Engine air flow	15.7L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1103	132	L	engine	1706A-E93TAG2	∅	intakeAir	Engine air flow	18.53m³/min	18.53 m³/min  {}	
 1-doi	2	westinpower	1104	133	L	engine	1706A-E93TAG2	∅	intakeAir	Engine air flow	18.53m³/min	18.53 m³/min  {}	
 1-doi	2	westinpower	1105	134	L	engine	1706A-E93TAG2	∅	intakeAir	Engine air flow	18.53m³/min	18.53 m³/min  {}	
 1-doi	2	westinpower	1106	135	L	engine	YC6MK350-D30	∅	intakeAir	Engine air flow	15.8m³/min	15.8 m³/min  {}	
 1-doi	2	westinpower	1107	136	L	engine	6M16G275/5	∅	intakeAir	Engine air flow	18m³/min	18 m³/min  {}	
 1-doi	2	westinpower	1108	137	L	engine	6M16G275/5	∅	intakeAir	Engine air flow	18m³/min	18 m³/min  {}	
-1-doi	2	westinpower	1109	138	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	23.6 L/min  {}	
-1-doi	2	westinpower	1110	139	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	23.6 L/min  {}	
-1-doi	2	westinpower	1111	140	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	23.6 L/min  {}	
-1-doi	2	westinpower	1112	141	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	23.6 L/min  {}	
-1-doi	2	westinpower	1113	142	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	23.6 L/min  {}	
-1-doi	2	westinpower	1114	143	L	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	10.67 L/min  {}	
-1-doi	2	westinpower	1115	144	L	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	10.67 L/min  {}	
-1-doi	2	westinpower	1116	145	L	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	10.67 L/min  {}	
-1-doi	2	westinpower	1117	146	L	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	13.2 L/min  {}	
-1-doi	2	westinpower	1118	147	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	16.37 L/min  {}	
-1-doi	2	westinpower	1119	148	L	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	13.2 L/min  {}	
-1-doi	2	westinpower	1120	149	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	16.37 L/min  {}	
-1-doi	2	westinpower	1121	150	L	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	13.2 L/min  {}	
-1-doi	2	westinpower	1122	151	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	16.37 L/min  {}	
+1-doi	2	westinpower	1109	138	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1110	139	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1111	140	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1112	141	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1113	142	L	engine	1506A-E88TAG5	∅	intakeAir	Engine air flow	23.6L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1114	143	L	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1115	144	L	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1116	145	L	engine	1106A-70TAG2	∅	intakeAir	Engine air flow	10.67L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1117	146	L	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1118	147	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1119	148	L	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1120	149	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1121	150	L	engine	1106A-70TAG4	∅	intakeAir	Engine air flow	13.2L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1122	151	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1123	152	L	engine	4M10G110/5	∅	intakeAir	Engine air flow	6.34m³/min	6.34 m³/min  {}	
 1-doi	2	westinpower	1124	153	L	engine	4M10G110/5	∅	intakeAir	Engine air flow	6.34m³/min	6.34 m³/min  {}	
-1-doi	2	westinpower	1125	154	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	16.37 L/min  {}	
-1-doi	2	westinpower	1126	155	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	16.37 L/min  {}	
-1-doi	2	westinpower	1128	156	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	16.37 L/min  {}	
+1-doi	2	westinpower	1125	154	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1126	155	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1128	156	L	engine	1106A-70TAG3	∅	intakeAir	Engine air flow	16.37L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1130	157	L	engine	6HTAA6.5-G21	∅	intakeAir	Engine air flow	12.3m³/min	12.3 m³/min  {}	
 1-doi	2	westinpower	1131	158	L	engine	6HTAA6.5-G21	∅	intakeAir	Engine air flow	12.3m³/min	12.3 m³/min  {}	
-1-doi	2	westinpower	1132	159	L	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	1.45 L/min  {}	
-1-doi	2	westinpower	1133	160	L	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	1.45 L/min  {}	
-1-doi	2	westinpower	1134	161	L	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	1.45 L/min  {}	
-1-doi	2	westinpower	1135	162	L	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	1.45 L/min  {}	
-1-doi	2	westinpower	1136	163	L	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	1.45 L/min  {}	
-1-doi	2	westinpower	1137	164	L	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	1.45 L/min  {}	
-1-doi	2	westinpower	1138	165	L	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	2.15 L/min  {}	
-1-doi	2	westinpower	1139	166	L	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	2.15 L/min  {}	
-1-doi	2	westinpower	1140	167	L	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	2.15 L/min  {}	
-1-doi	2	westinpower	1141	168	L	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	3.1 L/min  {}	
-1-doi	2	westinpower	1142	169	L	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	3.1 L/min  {}	
-1-doi	2	westinpower	1143	170	L	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	3.1 L/min  {}	
-1-doi	2	westinpower	1144	171	L	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	3.9 L/min  {}	
-1-doi	2	westinpower	1145	172	L	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	3.9 L/min  {}	
-1-doi	2	westinpower	1146	173	L	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	3.9 L/min  {}	
-1-doi	2	westinpower	1147	174	L	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	6.27 L/min  {}	
-1-doi	2	westinpower	1148	175	L	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	6.27 L/min  {}	
-1-doi	2	westinpower	1149	176	L	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	6.27 L/min  {}	
+1-doi	2	westinpower	1132	159	L	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1133	160	L	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1134	161	L	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1135	162	L	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1136	163	L	engine	404A-22G1	∅	intakeAir	Engine air flow	1.45L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1137	164	L	engine	404D-22G	∅	intakeAir	Engine air flow	1.45L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1138	165	L	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1139	166	L	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1140	167	L	engine	1103A-33G	∅	intakeAir	Engine air flow	2.15L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1141	168	L	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1142	169	L	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1143	170	L	engine	1103A-33TG1	∅	intakeAir	Engine air flow	3.1L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1144	171	L	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1145	172	L	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1146	173	L	engine	1103A-33TG2	∅	intakeAir	Engine air flow	3.9L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1147	174	L	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1148	175	L	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
+1-doi	2	westinpower	1149	176	L	engine	1104C-44TAG2	∅	intakeAir	Engine air flow	6.27L/min	unitDoubt   unitDoubt {"unitWritten":"L/min"}	
 1-doi	2	westinpower	1150	177	L	engine	4M06G44/5	∅	intakeAir	Engine air flow	2.22m³/min	2.22 m³/min  {}	
+1-doi	3	shanhua	1001	16	L	alternator	S6L1D-C41	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1001	16	L	engine	KTA50-GS8	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1002	18	L	alternator	HLG-1200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1002	18	L	engine	12M33D1450E310	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1003	20	L	alternator	S7L1D-F41	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1003	20	L	engine	16M33D1800E310	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1004	22	L	alternator	862FDMC434	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1004	22	L	engine	16V4000G23F	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1005	24	L	alternator	HLF-24	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1005	24	L	engine	WP2.3D33E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1006	25	L	alternator	HLF-30	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1006	25	L	engine	YC4D60-D25	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1007	28	L	alternator	S1L2-K1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1007	28	L	engine	1103A-33TG1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1008	30	L	alternator	HLF-30	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1008	30	L	engine	WP2.3D40E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1009	32	L	alternator	HLF-30	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1009	32	L	engine	YC4D60-D25	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1010	35	L	alternator	S1L2-Y1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1010	35	L	engine	4BTA3.9-G2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1011	39	L	alternator	UCI224D14	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1011	39	L	engine	1103A-33TG2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1012	42	L	alternator	UCI224D	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1012	42	L	engine	4BTA3.9-G2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1013	44	L	alternator	S1L2-Y1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1013	44	L	engine	4BTA3.9-G2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1014	46	L	alternator	S1L2-Y1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1014	46	L	engine	WP4.1D66E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1015	48	L	alternator	HLF-50	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1015	48	L	engine	YC4D90Z-D25	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1016	52	L	alternator	UCI224G	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1016	52	L	engine	1104A-44TG2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1017	55	L	alternator	HLF-80	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1017	55	L	engine	6BT5.9-G2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1018	58	L	alternator	UCI274C14	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1018	58	L	engine	1104C-44TAG2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1019	61	L	alternator	UCI274E14	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1019	61	L	engine	6BTAA5.9-G2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1020	63	L	alternator	HLF-100	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1020	63	L	engine	WP6D132E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1021	65	L	alternator	HLF-100	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1021	65	L	engine	YC6B180L-D20	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1022	67	L	alternator	HLF-120	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1023	69	L	alternator	UCI274F14	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1023	69	L	engine	1106A-70TAG2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1024	72	L	alternator	UCDI274K14	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1024	72	L	engine	6LTAA8.9-G2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1025	74	L	alternator	HLF-200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1025	74	L	engine	WP10D264E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1026	76	L	alternator	HLF-200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1026	76	L	engine	YC6MK350L-D20	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1027	79	L	alternator	HLF-240	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1027	79	L	engine	NTA855-G1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1028	81	L	alternator	HLF-240	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1028	81	L	engine	WP12D317E201	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1029	83	L	alternator	HLF-300	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1029	83	L	engine	YC6MK420L-D21	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1030	86	L	alternator	HCI444ES1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1030	86	L	engine	NTA855-G1B	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1031	89	L	alternator	HCI444D	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1031	89	L	engine	NTA855-G3	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1032	91	L	alternator	HCI444FS1	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1032	91	L	engine	WP13D385E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1033	93	L	alternator	HLF-400	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1033	93	L	engine	YC6T660L-D21	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1034	96	L	alternator	HCI544FS	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1035	98	L	alternator	HLF-400	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1035	98	L	engine	WP13D490E310	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1036	100	L	alternator	HLF-500	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1036	100	L	engine	6M33D633E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1037	102	L	alternator	HCI544FS	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1037	102	L	engine	YC6TD840L-D31	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1038	105	L	alternator	UCDI274K	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1038	105	L	engine	QSZ13-G10	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1039	108	L	alternator	HCI544C	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1039	108	L	engine	KTA19-G3	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1040	111	L	alternator	HCI444E	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1040	111	L	engine	QSNT-G3	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1041	114	L	alternator	S4L1D-F41	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1041	114	L	engine	QSNT-G3	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1042	117	L	alternator	HCI544D	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1042	117	L	engine	QSK19-G3	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1046	120	L	alternator	S5L1D-H41	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1047	122	L	alternator	HLF-630	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1047	122	L	engine	12M26D902E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1048	125	L	alternator	S6L1D-E41	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1048	125	L	engine	4008TAG2	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1049	128	L	alternator	S6L1D-F41	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1049	128	L	engine	KTA50-G3	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1050	130	L	alternator	HLF-1000	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
+1-doi	3	shanhua	1050	130	L	engine	12M33D1210E200	∅	vAdjust	Voltage regulation	≥±5%	5 %  {"op":"≥","pm":true}	
 
 phần	nhóm	NCC	n	bảng có dòng Alternator fan air flow	dòng nguồn (specTables)	lý do giữ y cũ
-2-giu	1	himoinsa-china	132	không	Cooling Air Flow: 0,175 m3/s	bảng không có dòng "Alternator fan air flow": giữ airflow
-2-giu	1	himoinsa-china	142	không	Cooling Air Flow: 0,693 m3/s	bảng không có dòng "Alternator fan air flow": giữ airflow
-2-giu	1	himoinsa-china	143	không	Cooling Air Flow: 0,693 m3/s	bảng không có dòng "Alternator fan air flow": giữ airflow
-2-giu	1	hipower	102	có	Cooling Air Flow: 28,393 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	104	có	Cooling Air Flow: 27,122 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	106	có	Cooling Air Flow: 28,393 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	108	có	Cooling Air Flow: 28,393 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	109	có	Cooling Air Flow: 27,122 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	111	có	Cooling Air Flow: 27,122 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	123	có	Cooling Air Flow: 4,386 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	125	có	Cooling Air Flow: 4,386 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	126	có	Cooling Air Flow: 5,297 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	128	có	Cooling Air Flow: 5,297 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	129	có	Cooling Air Flow: 5,297 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	1	hipower	131	có	Cooling Air Flow: 5,297 scfm	ô "scfm" không đúng dạng lưu lượng của khoá mới: giữ y cũ (trước và sau đều không vào bản ghi)
-2-giu	3	longhong-foshan	2001	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2002	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2003	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2004	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2005	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2006	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2007	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2008	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2009	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2010	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2011	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2012	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2013	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2014	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	3	longhong-foshan	2015	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
-2-giu	1	teksan	115	không	| Cooling Air Flow 60 Hz | 35,4 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	122	không	| Cooling Air Flow 60 Hz | 49,8 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	123	không	| Cooling Air Flow 60 Hz | 49,8 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	131	không	| Cooling Air Flow 60 Hz | 74 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	132	không	| Cooling Air Flow 60 Hz | 46,8 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	137	không	| Cooling Air Flow 60 Hz | 74 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	142	không	| Cooling Air Flow 60 Hz | 70 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	146	không	| Cooling Air Flow 60 Hz | 58 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	151	không	| Cooling Air Flow 60 Hz | x m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	152	không	| Cooling Air Flow 50 Hz | TBA kg/h	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	153	không	| Cooling Air Flow 50 Hz | - kg/h	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	154	không	| Cooling Air Flow 50 Hz | x kg/h	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	160	không	| Cooling Air Flow 60 Hz | 103,3 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	168	không	| Cooling Air Flow 60 Hz | 70 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	1	teksan	172	không	| Cooling Air Flow 60 Hz | 130 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
-2-giu	2	westinpower	1041	không	| Engine air flow | 1.	ô cụt "1." (nguồn ngắt dòng "1." / "1.5m3/s"): không đọc, không đoán
-2-giu	2	westinpower	1042	không	| Engine air flow | 1.	ô cụt "1." (nguồn ngắt dòng "1." / "1.5m3/s"): không đọc, không đoán
-2-giu	2	westinpower	1043	không	| Engine air flow | 1.	ô cụt "1." (nguồn ngắt dòng "1." / "1.5m3/s"): không đọc, không đoán
-2-giu	2	westinpower	1059	không	| Engine air flow | NA	ô "NA": không có số
-2-giu	2	westinpower	1060	không	| Engine air flow | NA	ô "NA": không có số
-2-giu	2	westinpower	1061	không	| Engine air flow | NA	ô "NA": không có số
-2-giu	2	westinpower	1062	không	| Engine air flow | NA	ô "NA": không có số
+2-giu	1	himoinsa-china	132#22	không	Cooling Air Flow: 0,175 m3/s	bảng không có dòng "Alternator fan air flow": giữ airflow
+2-giu	1	himoinsa-china	142#28	không	Cooling Air Flow: 0,693 m3/s	bảng không có dòng "Alternator fan air flow": giữ airflow
+2-giu	1	himoinsa-china	143#29	không	Cooling Air Flow: 0,693 m3/s	bảng không có dòng "Alternator fan air flow": giữ airflow
+2-giu	1	hipower	102#1	có	Cooling Air Flow: 28,393 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	102#1	có	Alternator fan air flow: 2,839 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	104#2	có	Cooling Air Flow: 27,122 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	104#2	có	Alternator fan air flow: 2,839 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	106#3	có	Cooling Air Flow: 28,393 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	106#3	có	Alternator fan air flow: 2,780 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	108#4	có	Cooling Air Flow: 28,393 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	108#4	có	Alternator fan air flow: 2,780 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	109#5	có	Cooling Air Flow: 27,122 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	109#5	có	Alternator fan air flow: 2,780 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	111#6	có	Cooling Air Flow: 27,122 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	111#6	có	Alternator fan air flow: 2,780 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	112#7	có	Alternator fan air flow: 2,098 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	114#8	có	Alternator fan air flow: 1,462 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	116#9	có	Alternator fan air flow: 1,462 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	117#10	có	Alternator fan air flow: 1,307 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	119#11	có	Alternator fan air flow: 1,307 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	120#12	có	Alternator fan air flow: 1,307 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	122#13	có	Alternator fan air flow: 1,307 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	123#14	có	Cooling Air Flow: 4,386 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	123#14	có	Alternator fan air flow: 595 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	125#15	có	Cooling Air Flow: 4,386 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	125#15	có	Alternator fan air flow: 595 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	126#16	có	Cooling Air Flow: 5,297 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	126#16	có	Alternator fan air flow: 449 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	128#17	có	Cooling Air Flow: 5,297 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	128#17	có	Alternator fan air flow: 449 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	129#18	có	Cooling Air Flow: 5,297 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	129#18	có	Alternator fan air flow: 267 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	131#19	có	Cooling Air Flow: 5,297 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	1	hipower	131#19	có	Alternator fan air flow: 267 scfm	ô "28,393 scfm" / "2,839 scfm": luật hiện có coi là mã (isCode) nên không đọc (trước và sau như nhau); không mở luật
+2-giu	3	longhong-foshan	2001#0	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2002#1	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2003#2	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2004#3	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2005#4	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2006#5	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2007#6	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2008#7	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2009#8	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2010#9	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2011#10	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2012#11	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2013#12	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2014#13	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	longhong-foshan	2015#14	không	| 电压调整范围： Voltage regulation range | ≥5％	khoá theo nhãn đổi vreg → vAdjust; bảng tổ máy không cho bản ghi đầu phát nên bản ghi danh mục / bản chuẩn không đổi (đổi ở sheetFacts: kiểm alt_vreg trên tờ)
+2-giu	3	shanhua	1001#14	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1002#17	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1003#19	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1004#21	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1005#23	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1008#29	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1009#31	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1010#33	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1012#40	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1013#43	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1014#45	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1015#47	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1017#53	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1018#56	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1019#59	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1020#62	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1021#64	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1022#66	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1023#68	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1024#70	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1025#73	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1026#75	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1027#77	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1028#80	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1029#82	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1030#84	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1031#87	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1032#90	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1033#92	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1035#97	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1036#99	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1037#101	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1038#103	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1039#106	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1040#109	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1041#112	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1042#115	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1047#121	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1049#126	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	3	shanhua	1050#129	không	| Voltage regulation | (电压整定范围)： | ≥±5%	bảng 12 dòng không cho bản ghi nào: không vào bản ghi danh mục; sheetFacts (tờ) đọc dòng thành dải chỉnh
+2-giu	1	teksan	115#14	không	| Cooling Air Flow 60 Hz | 35,4 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	122#21	không	| Cooling Air Flow 60 Hz | 49,8 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	123#22	không	| Cooling Air Flow 60 Hz | 49,8 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	131#30	không	| Cooling Air Flow 60 Hz | 74 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	132#31	không	| Cooling Air Flow 60 Hz | 46,8 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	137#36	không	| Cooling Air Flow 60 Hz | 74 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	142#41	không	| Cooling Air Flow 60 Hz | 70 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	146#45	không	| Cooling Air Flow 60 Hz | 58 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	151#50	không	| Cooling Air Flow 60 Hz | x m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	152#51	không	| Cooling Air Flow 50 Hz | TBA kg/h	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	153#52	không	| Cooling Air Flow 50 Hz | - kg/h	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	154#53	không	| Cooling Air Flow 50 Hz | x kg/h	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	160#59	không	| Cooling Air Flow 60 Hz | 103,3 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	168#65	không	| Cooling Air Flow 60 Hz | 70 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	1	teksan	172#69	không	| Cooling Air Flow 60 Hz | 130 m3/min	nhãn có tần số (không trơn), bảng không có dòng gió đầu phát: ngoài luật câu 1, giữ airflow theo nhãn
+2-giu	2	westinpower	1041#70	không	| Engine air flow | 1.	ô cụt "1." (nguồn ngắt dòng "1." / "1.5m3/s"): không đọc, không đoán
+2-giu	2	westinpower	1042#71	không	| Engine air flow | 1.	ô cụt "1." (nguồn ngắt dòng "1." / "1.5m3/s"): không đọc, không đoán
+2-giu	2	westinpower	1043#72	không	| Engine air flow | 1.	ô cụt "1." (nguồn ngắt dòng "1." / "1.5m3/s"): không đọc, không đoán
+2-giu	2	westinpower	1059#88	không	| Engine air flow | NA	ô "NA": không có số
+2-giu	2	westinpower	1060#89	không	| Engine air flow | NA	ô "NA": không có số
+2-giu	2	westinpower	1061#90	không	| Engine air flow | NA	ô "NA": không có số
+2-giu	2	westinpower	1062#91	không	| Engine air flow | NA	ô "NA": không có số
 
 phần	doc bản chuẩn	trường	dạng	gốc (nguyên văn / NCC)	nhánh (nguyên văn / NCC)
-3-ban-chuan	alternator-ECP281S4C-a0bb6a08.json	fields.air_flow	đổi	0,7 m3/s [himoinsa,himoinsa-china] ;; 0,583 m3/s [himoinsa-china] ;; 0,693 m3/s [himoinsa-china] ;; 0,753 m3/s [himoinsa]	0,693 m3/s [himoinsa-china]
-3-ban-chuan	alternator-ECP282S4C-5785a5f4.json	fields.air_flow	mất	0,583 m3/s [himoinsa-china]	∅
-3-ban-chuan	alternator-ECP282VS4C-5b9bc71b.json	fields.air_flow	mất	0,583 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa]	∅
-3-ban-chuan	alternator-ECP283S4C-c1c941f7.json	fields.air_flow	mất	0,7 m3/s [himoinsa,himoinsa-china] ;; 0,753 m3/s [himoinsa]	∅
-3-ban-chuan	alternator-ECP28VL4C-422490cf.json	fields.air_flow	mất	0,8 m3/s [himoinsa-china]	∅
-3-ban-chuan	alternator-PI044H-498bef98.json	fields.air_flow	mất	0,7 m3/s [himoinsa-china]	∅
-3-ban-chuan	alternator-S0L1H1-75f151f0.json	fields.air_flow	mất	0,583 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa]	∅
-3-ban-chuan	alternator-S0L1L1-592d39a0.json	fields.air_flow	mất	0,693 m3/s [himoinsa-china] ;; 0,7 m3/s [himoinsa] ;; 0,753 m3/s [himoinsa]	∅
-3-ban-chuan	alternator-S0L1P1-09ddc220.json	fields.air_flow	mất	0,583 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa]	∅
-3-ban-chuan	alternator-S0L2F1-3b980011.json	fields.air_flow	mất	0,8 m3/s [himoinsa-china]	∅
-3-ban-chuan	alternator-S1L2J1-5adf4397.json	fields.air_flow	mất	0,8 m3/s [himoinsa,himoinsa-china]	∅
-3-ban-chuan	engine-1103A33G-63436749.json	fields.intake_air_flow	thêm	∅	2.15L/min [westinpower]
-3-ban-chuan	engine-1103A33TG1-f23adfa2.json	fields.intake_air_flow	đổi	2.9 (102) [genlitec] ;; 3.1 (109) [genlitec]	2.9 (102) [genlitec] ;; 3.1 (109) [genlitec] ;; 3.1L/min [westinpower]
-3-ban-chuan	engine-1103A33TG2-d39e4175.json	fields.intake_air_flow	đổi	3.8 (134) [genlitec] ;; 3.9 (138) [genlitec]	3.8 (134) [genlitec] ;; 3.9 (138) [genlitec] ;; 3.9L/min [westinpower]
-3-ban-chuan	engine-1104C44TAG2-e5b95d60.json	fields.intake_air_flow	đổi	6 (212) [genlitec] ;; 6.3 (221) [genlitec]	6 (212) [genlitec] ;; 6.27L/min [westinpower] ;; 6.3 (221) [genlitec]
-3-ban-chuan	engine-1106A70TAG2-9c388238.json	fields.intake_air_flow	đổi	10 (351) [genlitec] ;; 10.6 (374) [genlitec]	10 (351) [genlitec] ;; 10.6 (374) [genlitec] ;; 10.67L/min [westinpower]
-3-ban-chuan	engine-1106A70TAG3-0ea742b8.json	fields.intake_air_flow	đổi	12.7 (448) [genlitec] ;; 13.5 (477) [genlitec]	12.7 (448) [genlitec] ;; 13.5 (477) [genlitec] ;; 16.37L/min [westinpower]
-3-ban-chuan	engine-1106A70TAG4-1805df8d.json	fields.intake_air_flow	đổi	12.6 (445) [genlitec] ;; 13.2 (466) [genlitec]	12.6 (445) [genlitec] ;; 13.2 (466) [genlitec] ;; 13.2L/min [westinpower]
-3-ban-chuan	engine-1206AE70TTAG3-f3658b95.json	fields.intake_air_flow	thêm	∅	15.7L/min [westinpower]
+3-ban-chuan	alternator-862FDMC434-5bfcdb9c.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-ECP281S4C-a0bb6a08.json	fields.air_flow	đổi	0,7 m3/s [himoinsa,himoinsa-china] ;; 0,583 m3/s [himoinsa-china] ;; 0,693 m3/s [himoinsa-china] ;; 0,753 m3/s [himoinsa]	0,11 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa-china]
+3-ban-chuan	alternator-ECP282S4C-5785a5f4.json	fields.air_flow	đổi	0,583 m3/s [himoinsa-china]	0,11 m3/s [himoinsa-china]
+3-ban-chuan	alternator-ECP282VS4C-5b9bc71b.json	fields.air_flow	đổi	0,583 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa]	0,11 m3/s [himoinsa,himoinsa-china]
+3-ban-chuan	alternator-ECP283S4C-c1c941f7.json	fields.air_flow	đổi	0,7 m3/s [himoinsa,himoinsa-china] ;; 0,753 m3/s [himoinsa]	0,11 m3/s [himoinsa,himoinsa-china]
+3-ban-chuan	alternator-ECP28VL4C-422490cf.json	fields.air_flow	đổi	0,8 m3/s [himoinsa-china]	0,11 m3/s [himoinsa-china]
+3-ban-chuan	alternator-HCI444D-d554a2f9.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HCI444E-e18c5396.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HCI444ES1-0b0670f7.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HCI444FS1-ea26c729.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HCI544C-ae344927.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HCI544D-d4e76ee5.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HCI544FS-f611ece1.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF100-deaf3c93.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF1000-ba1c4c4a.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF120-67e78885.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF200-0e07adfc.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF24-810f765d.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF240-8122ca47.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF30-1e76d86f.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF300-7b6265ad.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF400-379569e7.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF50-2a983250.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF500-7d1d73ef.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF630-739bc61f.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLF80-5df4033c.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-HLG1200-1fec15ad.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-PI044H-498bef98.json	fields.air_flow	đổi	0,7 m3/s [himoinsa-china]	0,09 m3/s [himoinsa-china]
+3-ban-chuan	alternator-S0L1H1-75f151f0.json	fields.air_flow	đổi	0,583 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa]	0,058 m3/s [himoinsa,himoinsa-china]
+3-ban-chuan	alternator-S0L1L1-592d39a0.json	fields.air_flow	đổi	0,693 m3/s [himoinsa-china] ;; 0,7 m3/s [himoinsa] ;; 0,753 m3/s [himoinsa]	0,058 m3/s [himoinsa] ;; 0,07 m3/s [himoinsa-china]
+3-ban-chuan	alternator-S0L1P1-09ddc220.json	fields.air_flow	đổi	0,583 m3/s [himoinsa,himoinsa-china] ;; 0,693 m3/s [himoinsa]	0,058 m3/s [himoinsa,himoinsa-china]
+3-ban-chuan	alternator-S0L2F1-3b980011.json	fields.air_flow	đổi	0,8 m3/s [himoinsa-china]	0,105 m3/s [himoinsa-china]
+3-ban-chuan	alternator-S1L2J1-5adf4397.json	fields.air_flow	đổi	0,8 m3/s [himoinsa,himoinsa-china]	0,177 m3/s [himoinsa,himoinsa-china]
+3-ban-chuan	alternator-S1L2K1-42c83b13.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S1L2Y1-0fa57b3b.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S4L1DF41-74c43d72.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S5L1DH41-23bfcea3.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S6L1DC41-cc2a95a0.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S6L1DE41-a7d32e99.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S6L1DF41-aad730ab.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-S7L1DF41-840bfb0a.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCDI274K-b7c591e6.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCDI274K14-08eeaf1a.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCI224D-00ec62fa.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCI224D14-7184f857.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCI224G-c320f6b5.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCI274C14-df28cdf9.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCI274E14-ae5f3639.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
+3-ban-chuan	alternator-UCI274F14-34721205.json	fields.voltage_adjust_range	thêm	∅	≥±5% [shanhua]
 3-ban-chuan	engine-12M26G1000_5-68395f6c.json	fields.intake_air_flow	thêm	∅	66.2m³/min [westinpower]
 3-ban-chuan	engine-12M26G1100_5-266cc3c7.json	fields.intake_air_flow	thêm	∅	75.8m³/min [westinpower]
 3-ban-chuan	engine-12M33G1650_5-2830318d.json	fields.intake_air_flow	thêm	∅	101.1m³/min [westinpower]
 3-ban-chuan	engine-12V4000G24F-9bed4b24.json	fields.intake_air_flow	thêm	∅	2.0m3/s [westinpower]
 3-ban-chuan	engine-12V4000G63F-87063329.json	fields.intake_air_flow	thêm	∅	2m³/s [westinpower]
-3-ban-chuan	engine-1506AE88TAG5-71780ca2.json	fields.intake_air_flow	thêm	∅	23.6L/min [westinpower]
 3-ban-chuan	engine-16V2000G25-f1dcec23.json	fields.intake_air_flow	thêm	∅	1.1 m³/s [westinpower]
 3-ban-chuan	engine-16V2000G65-9cb8e4cd.json	fields.intake_air_flow	thêm	∅	1.2 m³/s [westinpower]
 3-ban-chuan	engine-16V4000G14F-cd8be31e.json	fields.intake_air_flow	thêm	∅	2.3 m3/s [westinpower]
@@ -356,25 +659,12 @@ phần	doc bản chuẩn	trường	dạng	gốc (nguyên văn / NCC)	nhánh (ngu
 3-ban-chuan	engine-20V4000G14F-3cf1b12f.json	fields.intake_air_flow	thêm	∅	2.6 m3/s [westinpower]
 3-ban-chuan	engine-20V4000G24F-4dd82485.json	fields.intake_air_flow	thêm	∅	3.0 m3/s [westinpower]
 3-ban-chuan	engine-20V4000G34F-d3f34765.json	fields.intake_air_flow	thêm	∅	3.2m3/s [westinpower]
-3-ban-chuan	engine-2506CE15TAG1-71d74f63.json	fields.intake_air_flow	thêm	∅	35.8L/min [westinpower]
-3-ban-chuan	engine-2506CE15TAG2-372ca645.json	fields.intake_air_flow	thêm	∅	36.6L/min [westinpower]
-3-ban-chuan	engine-2806AE18TAG2-2bb625e3.json	fields.intake_air_flow	thêm	∅	36L/min [westinpower]
-3-ban-chuan	engine-2806CE18TAG1A-a2ac1d7b.json	fields.intake_air_flow	thêm	∅	41L/min [westinpower]
 3-ban-chuan	engine-3TNV76GGEH-7e79f95a.json	fields.cooling_air_flow	thêm	∅	0,583 m3/s [himoinsa,himoinsa-china]
 3-ban-chuan	engine-3TNV76GGEH6R-3ac8b4cc.json	fields.cooling_air_flow	thêm	∅	0,693 m3/s [himoinsa-china]
 3-ban-chuan	engine-3TNV76HSPU-7845f0e6.json	fields.cooling_air_flow	thêm	∅	0,583 m3/s [himoinsa-china]
 3-ban-chuan	engine-3TNV80FNGGEH-d4427ee9.json	fields.cooling_air_flow	thêm	∅	0,693 m3/s [himoinsa,himoinsa-china]
 3-ban-chuan	engine-3TNV88BGGEH-e16a24f3.json	fields.cooling_air_flow	thêm	∅	0,7 m3/s [himoinsa,himoinsa-china]
 3-ban-chuan	engine-3TNV88FUGGEHR-3fdd9ee1.json	fields.cooling_air_flow	thêm	∅	0,753 m3/s [himoinsa]
-3-ban-chuan	engine-400623TAG3A-e01a0fd5.json	fields.intake_air_flow	đổi	69 (2437) [genlitec] ;; 73 (2578) [genlitec]	69 (2437) [genlitec] ;; 71L/min [westinpower] ;; 73 (2578) [genlitec]
-3-ban-chuan	engine-4008TAG2-2b3f5e88.json	fields.intake_air_flow	thêm	∅	77L/min [westinpower]
-3-ban-chuan	engine-4008TAG2A-f1208eb6.json	fields.intake_air_flow	thêm	∅	80.5L/min [westinpower]
-3-ban-chuan	engine-401246TAG2A-48be6176.json	fields.intake_air_flow	thêm	∅	120L/min [westinpower] ;; 133L/min [westinpower]
-3-ban-chuan	engine-401246TWG2A-196de46a.json	fields.intake_air_flow	thêm	∅	109L/min [westinpower] ;; 116L/min [westinpower]
-3-ban-chuan	engine-401661TRG3-15c56832.json	fields.intake_air_flow	thêm	∅	175L/min [westinpower]
-3-ban-chuan	engine-4016TAG2A-95d9411a.json	fields.intake_air_flow	thêm	∅	145L/min [westinpower]
-3-ban-chuan	engine-404A22G1-7308c15a.json	fields.intake_air_flow	thêm	∅	1.45L/min [westinpower]
-3-ban-chuan	engine-404D22G-f1130301.json	fields.intake_air_flow	thêm	∅	1.45L/min [westinpower]
 3-ban-chuan	engine-4M06G44_5-c8e0e8f2.json	fields.intake_air_flow	thêm	∅	2.22m³/min [westinpower]
 3-ban-chuan	engine-4M10G110_5-3d451392.json	fields.intake_air_flow	thêm	∅	6.34m³/min [westinpower]
 3-ban-chuan	engine-4TNV88BGGEH-394b9133.json	fields.cooling_air_flow	thêm	∅	0,8 m3/s [himoinsa,himoinsa-china]
@@ -393,155 +683,3 @@ phần	doc bản chuẩn	trường	dạng	gốc (nguyên văn / NCC)	nhánh (ngu
 3-ban-chuan	engine-YC6MK350D30-09474a23.json	fields.intake_air_flow	thêm	∅	15.8m³/min [westinpower]
 
 phần	lượt (gói#lượt)	dạng đổi top 30	số cấu hình −3 điểm	đầu phát của các cấu hình đó	hạng 1 gốc → nhánh	ra khỏi top 30	vào top 30
-4-do-gop	IB2200008717#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2200015404#0	top y nguyên (chỉ điểm ngoài top / topScore)	6	PI044H×3, S0L1P1×3	y nguyên		
-4-do-gop	IB2200016199#1	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA|	bobig-power|403A15G1|BW164C| ;; jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; victory-generator|YD385D||
-4-do-gop	IB2200020589#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L1P1×2, PI044H×1, S0L1L1×1	y nguyên		
-4-do-gop	IB2200029929#0	đổi tập top 30	24	S0L1P1×13, S0L1L1×9, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|YD485D|JET164D/128KW|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; hosem-power|4TNV88GGE||
-4-do-gop	IB2200029929#1	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2200043097#0	top y nguyên (chỉ điểm ngoài top / topScore)	5	PI044H×2, S0L1P1×2, S0L1L1×1	y nguyên		
-4-do-gop	IB2200046063#0	cùng tập, đổi thứ tự	14	S0L1L1×12, S0L1P1×1, PI044H×1	y nguyên		
-4-do-gop	IB2200046063#1	đổi tập top 30	15	S0L1P1×11, PI044H×4	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA| ;; ade-power|X25G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; rise-power|NC485BD|SLW16| ;; bobig-power|4DW8123DYFD10W|BW164D|
-4-do-gop	IB2200052056#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2200052716#0	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|V1505|JET164B|	jet-power|403A15G1|PI044F| ;; elitech-power|V1505||
-4-do-gop	IB2200052716#1	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2200053768#0	đổi tập top 30	25	S0L1L1×11, S0L1P1×10, PI044H×4	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; sanq-power|4TNV88GGE|PI044H| ;; weichai-heavy-machinery|WP23D20E200||
-4-do-gop	IB2200062073#0	đổi tập top 30	24	S0L1L1×11, S0L1P1×9, PI044H×4	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2200062073#1	cùng tập, đổi thứ tự	10	S1L2J1×10	y nguyên		
-4-do-gop	IB2200071778#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2300003199#0	đổi tập top 30	11	S0L1L1×11	y nguyên	uleengen|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2300026252#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L2F1×2	y nguyên		
-4-do-gop	IB2300032777#0	top y nguyên (chỉ điểm ngoài top / topScore)	9	PI044H×4, S0L1P1×3, S0L1L1×2	y nguyên		
-4-do-gop	IB2300032777#1	top y nguyên (chỉ điểm ngoài top / topScore)	6	PI044H×3, S0L1P1×3	y nguyên		
-4-do-gop	IB2300044204#0	đổi tập top 30	14	S0L1P1×10, PI044H×4	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|K4100D|JET184D|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; longkai-power|4M06G20/5|LSA40M7|
-4-do-gop	IB2300046353#0	cùng tập, đổi thứ tự	5	PI044H×3, S0L1P1×2	y nguyên		
-4-do-gop	IB2300048642#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2300048778#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1L1×2	y nguyên		
-4-do-gop	IB2300067312#0	đổi tập top 30	15	S0L1P1×9, S0L1L1×5, PI044H×1	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2300067330#0	cùng tập, đổi thứ tự	14	S0L1L1×12, S0L1P1×1, PI044H×1	y nguyên		
-4-do-gop	IB2300076217#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2300102941#0	cùng tập, đổi thứ tự	5	PI044H×3, S0L1P1×2	y nguyên		
-4-do-gop	IB2300106309#1	cùng tập, đổi thứ tự	17	S0L1L1×14, S0L2F1×3	y nguyên		
-4-do-gop	IB2300107769#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L1L1×2, S0L2F1×2	y nguyên		
-4-do-gop	IB2300108940#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1L1×2	y nguyên		
-4-do-gop	IB2300108940#1	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2300119789#0	đổi tập top 30	14	S1L2J1×14	y nguyên	fdk-energy|4B39G12|S1L2J1| ;; sanq-power|1103A33G|PI144G|	fdk-energy|1103A33G|S0L2P1| ;; uleengen|K4100D|184G|
-4-do-gop	IB2300120176#0	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1|	sanq-power|403A15G1|PI044F|
-4-do-gop	IB2300131187#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|YD485D|JET164D/128KW|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; hosem-power|4TNV88GGE||
-4-do-gop	IB2300133361#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2300136320#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	PI044H×2, S0L1P1×1	y nguyên		
-4-do-gop	IB2300163186#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2300171891#0	đổi tập top 30	16	S0L1L1×16	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|403A15G2|PI044G|	jet-power|403A15G1|PI044F| ;; kaihua-genset|403A15G2|S0L1P1|
-4-do-gop	IB2300177056#0	đổi tập top 30	8	S1L2J1×8	y nguyên	fdk-energy|4B39G12|S1L2J1| ;; sanq-power|1103A33G|PI144G|	fdk-energy|1103A33G|S0L2P1| ;; uleengen|K4100D|184G|
-4-do-gop	IB2300200126#0	đổi tập top 30	16	S0L1L1×16	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|403A15G2|PI044G|	jet-power|403A15G1|PI044F| ;; kaihua-genset|403A15G2|S0L1P1|
-4-do-gop	IB2300212821#0	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2300213223#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1L1×2	y nguyên		
-4-do-gop	IB2300220876#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L2F1×2	y nguyên		
-4-do-gop	IB2300222010#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1P1×2	y nguyên		
-4-do-gop	IB2300230755#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2300232318#0	top y nguyên (chỉ điểm ngoài top / topScore)	7	S0L2F1×7	y nguyên		
-4-do-gop	IB2300232850#0	đổi tập top 30	12	S0L1L1×11, S0L2F1×1	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; sanq-power|4TNV88GGE|PI044H|	sanq-power|403A15G1|PI044F| ;; victory-generator|F2L912D||
-4-do-gop	IB2300236743#0	cùng tập, đổi thứ tự	11	S0L1L1×10, PI044H×1	y nguyên		
-4-do-gop	IB2300244692#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2300245556#1	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	uleengen|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2300245556#2	đổi tập top 30	12	S0L1L1×11, S0L2F1×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	sanq-power|403A15G1|PI044F|
-4-do-gop	IB2300245748#1	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	uleengen|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2300245748#2	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA|	bobig-power|403A15G1|BW164C| ;; jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; gordon-power|YD385D||
-4-do-gop	IB2300254910#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1L1×1, S0L2F1×1	y nguyên		
-4-do-gop	IB2300255495#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	PI044H×1, S0L1L1×1	y nguyên		
-4-do-gop	IB2300281362#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L2F1×2	y nguyên		
-4-do-gop	IB2300292168#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2300293753#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1L1×2	y nguyên		
-4-do-gop	IB2300305247#0	đổi tập top 30	22	S0L1L1×11, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2300312776#0	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2300329776#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2300356962#0	cùng tập, đổi thứ tự	6	S0L1L1×6	y nguyên		
-4-do-gop	IB2300363458#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2300363623#1	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2300371456#0	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2300379454#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2400023840#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2400024056#0	cùng tập, đổi thứ tự	14	S1L2J1×14	y nguyên		
-4-do-gop	IB2400040566#0	đổi tập top 30	2	S0L1L1×2	y nguyên	long-gen|V1505E2BGCHN1|S0L1L1|	rcg-power|4DW9125DG32|WR164D|
-4-do-gop	IB2400052694#0	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|403A15G2|PI044G|	jet-power|403A15G1|PI044F| ;; kaihua-genset|403A15G2|S0L1P1|
-4-do-gop	IB2400054276#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2400062449#0	top y nguyên (chỉ điểm ngoài top / topScore)	5	S0L1L1×5	y nguyên		
-4-do-gop	IB2400067509#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400090868#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2400103308#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2400110579#0	đổi tập top 30	12	S0L1L1×11, S0L2F1×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	sanq-power|403A15G1|PI044F|
-4-do-gop	IB2400111737#0	đổi tập top 30	22	S0L1L1×12, S0L1P1×9, PI044H×1	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|D1703E2BGCHN1|JET164C/108KW|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; elitech-power|QC380D||MODEL:EPS13QCA3S
-4-do-gop	IB2400111794#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2400111929#0	đổi tập top 30	15	S0L1P1×9, S0L1L1×5, PI044H×1	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400116787#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400125924#1	đổi tập top 30	24	S0L1L1×11, S0L1P1×9, PI044H×4	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA| ;; sanq-power|4TNV88GGE|PI044H|	bobig-power|403A15G1|BW164C| ;; jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; rise-power|CATC1.5|LC1114D| ;; gordon-power|YD385D||
-4-do-gop	IB2400133175#0	đổi tập top 30	15	S0L1P1×9, S0L1L1×5, PI044H×1	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400144224#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400145438#1	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400155713#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L1P1×2	y nguyên		
-4-do-gop	IB2400180911#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1L1×1	y nguyên		
-4-do-gop	IB2400182235#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	PI044H×1	y nguyên		
-4-do-gop	IB2400186078#1	cùng tập, đổi thứ tự	20	S0L1L1×10, S0L1P1×8, PI044H×2	y nguyên		
-4-do-gop	IB2400213775#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1L1×1	y nguyên		
-4-do-gop	IB2400215103#1	top y nguyên (chỉ điểm ngoài top / topScore)	8	S0L2F1×8	y nguyên		
-4-do-gop	IB2400224420#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D|
-4-do-gop	IB2400232266#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2400232269#0	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2400268027#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400291063#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	PI044H×2, S0L1P1×2	y nguyên		
-4-do-gop	IB2400296884#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400311120#0	đổi tập top 30	15	S0L1P1×9, S0L1L1×5, PI044H×1	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G|
-4-do-gop	IB2400311120#1	top y nguyên (chỉ điểm ngoài top / topScore)	3	S1L2J1×3	y nguyên		
-4-do-gop	IB2400339967#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1L1×1	y nguyên		
-4-do-gop	IB2400355321#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|YD485D|JET164D/128KW|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; hosem-power|4TNV88GGE||
-4-do-gop	IB2400378609#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L2F1×2	y nguyên		
-4-do-gop	IB2400382139#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400416979#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2400428063#0	đổi tập top 30	13	S0L1P1×10, PI044H×3	kaihua-genset|403A15G2|S0L1P1| → bobig-power|403A15G2|BW184D|	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|K4100D|JET184D|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; gb-power|404A22G|STAFMORDPI144D|STANDARDFEATURES
-4-do-gop	IB2400440445#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	S0L2F1×3	y nguyên		
-4-do-gop	IB2400453359#0	đổi tập top 30	15	S0L1P1×9, S0L1L1×5, PI044H×1	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400475145#1	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|V1505|JET164B|	jet-power|403A15G1|PI044F| ;; elitech-power|V1505||
-4-do-gop	IB2400487460#0	cùng tập, đổi thứ tự	5	S0L1L1×5	y nguyên		
-4-do-gop	IB2400494037#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S1L2J1×1	y nguyên		
-4-do-gop	IB2400497000#0	đổi tập top 30	13	S0L1P1×10, PI044H×3	kaihua-genset|403A15G2|S0L1P1| → bobig-power|403A15G2|BW184D|	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|K4100D|JET184D|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; gb-power|404A22G|STAFMORDPI144D|STANDARDFEATURES
-4-do-gop	IB2400497572#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2400508791#1	top y nguyên (chỉ điểm ngoài top / topScore)	10	S0L1L1×10	y nguyên		
-4-do-gop	IB2400513782#0	đổi tập top 30	6	PI044H×4, S0L1P1×2	y nguyên	tesla-fujian|3TNV84TGGE|PI044H|	mecca-power|3TNV84TGGE||
-4-do-gop	IB2400514548#2	đổi tập top 30	13	S0L1L1×10, S0L2F1×3	fdk-energy|403A15G1|S0L1L1| → jet-power|403A15G1|PI044F|	uleengen|403A15G1|S0L1L1|	sanq-power|403A15G1|PI044F|
-4-do-gop	IB2400614433#0	đổi tập top 30	16	S0L1L1×16	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|V1505|JET164B|	jet-power|403A15G1|PI044F| ;; elitech-power|V1505||
-4-do-gop	IB2500067556#1	đổi tập top 30	12	S0L1L1×11, S0L2F1×1	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; sanq-power|4TNV88GGE|PI044H|	sanq-power|403A15G1|PI044F| ;; victory-generator|F2L912D||
-4-do-gop	IB2500076938#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2500114642#1	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; sanq-power|3TNV88GGE|PI044F|	sanq-power|403A15G1|PI044F| ;; victory-generator|4DW8123D||
-4-do-gop	IB2500118115#0	đổi tập top 30	1	S0L1L1×1	y nguyên	long-gen|3TNV88GGHWC|S0L1L1|	mecca-power|V1505E2BG||
-4-do-gop	IB2500140418#0	đổi tập top 30	25	S0L1L1×11, S0L1P1×10, PI044H×4	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; sanq-power|4TNV88GGE|PI044H| ;; weichai-heavy-machinery|WP23D20E200||
-4-do-gop	IB2500152724#1	đổi tập top 30	12	S0L1L1×11, S0L2F1×1	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; sanq-power|4TNV88GGE|PI044H|	sanq-power|403A15G1|PI044F| ;; victory-generator|F2L912D||
-4-do-gop	IB2500177469#1	đổi tập top 30	24	S0L1L1×11, S0L1P1×9, PI044H×4	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2500211376#0	top y nguyên (chỉ điểm ngoài top / topScore)	2	S0L2F1×2	y nguyên		
-4-do-gop	IB2500257211#0	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|403A15G2|PI044G|	jet-power|403A15G1|PI044F| ;; kaihua-genset|403A15G2|S0L1P1|
-4-do-gop	IB2500266050#0	đổi tập top 30	13	S0L1P1×9, PI044H×4	y nguyên	fdk-energy|403A15G2|S0L1P1|	sanq-power|403A15G2|PI044F|
-4-do-gop	IB2500271331#0	đổi tập top 30	31	S0L1L1×16, S0L1P1×13, PI044H×2	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4DW8123D|164D/128KW|	bobig-power|403A15G1|BW164C| ;; jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; uleengen|4DW8123D|164D|
-4-do-gop	IB2500280916#0	đổi tập top 30	16	S0L1P1×9, S0L1L1×5, PI044H×2	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|YD485D|JET164D/128KW|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; sunny-weifang|ZS1100|STC10|
-4-do-gop	IB2500287209#0	cùng tập, đổi thứ tự	11	S0L1L1×10, S0L1P1×1	y nguyên		
-4-do-gop	IB2500287209#1	top y nguyên (chỉ điểm ngoài top / topScore)	1	S1L2J1×1	y nguyên		
-4-do-gop	IB2500312373#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2500336823#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	PI044H×2, S0L1P1×2	y nguyên		
-4-do-gop	IB2500337925#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	PI044H×4	y nguyên		
-4-do-gop	IB2500363177#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2500385135#0	đổi tập top 30	12	S0L1L1×12	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|D1703|JET164C|	jet-power|403A15G1|PI044F| ;; minsun-motor|4DW8128D|SYA164B|
-4-do-gop	IB2500403212#0	đổi tập top 30	15	S0L1P1×9, S0L1L1×5, PI044H×1	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2500403535#1	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2500416364#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2500442970#0	đổi tập top 30	18	S0L1P1×9, S0L1L1×5, PI044H×4	y nguyên	kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044H/175KVA|	jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; acepow-fuan|Y480BD|BC164C|
-4-do-gop	IB2500465111#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2500532997#0	đổi tập top 30	31	S0L1L1×16, S0L1P1×13, PI044H×2	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4DW8123D|164D/128KW|	bobig-power|403A15G1|BW164C| ;; jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; uleengen|4DW8123D|164D|
-4-do-gop	IB2600064877#0	top y nguyên (chỉ điểm ngoài top / topScore)	4	S0L2F1×4	y nguyên		
-4-do-gop	IB2600064878#0	đổi tập top 30	16	S0L1L1×16	y nguyên	fdk-energy|403A15G1|S0L1L1|	sanq-power|403A15G1|PI044F|
-4-do-gop	IB2600184876#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2600225281#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1|	bobig-power|403A15G1|BW164C| ;; bobig-power|403A15G2|BW184D| ;; sanq-power|403A15G2|PI044F|
-4-do-gop	IB2600309163#0	đổi tập top 30	16	S0L1P1×7, S0L1L1×5, PI044H×4	y nguyên	kaihua-genset|403A15G2|S0L1P1|	jet-power|403A15G2|PI044G|
-4-do-gop	IB2600419125#0	đổi tập top 30	13	S0L1L1×12, PI044H×1	y nguyên	fdk-energy|403A15G1|S0L1L1|	bobig-power|403A15G1|BW164C|
-4-do-gop	IB2600434462#0	đổi tập top 30	23	S0L1L1×12, S0L1P1×9, PI044H×2	y nguyên	uleengen|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA|	bobig-power|403A15G1|BW164C| ;; jet-power|403A15G2|PI044G| ;; sanq-power|403A15G2|PI044F| ;; gordon-power|YD385D||
-4-do-gop	IB2600450087#0	top y nguyên (chỉ điểm ngoài top / topScore)	1	S0L1P1×1	y nguyên		
-4-do-gop	IB2600450900#0	đổi tập top 30	25	S0L1L1×11, S0L1P1×10, PI044H×4	kaihua-genset|403A15G1|S0L1L1| → gb-power|403D15G|PI044F|STANDARDFEATURES	fdk-energy|403A15G1|S0L1L1| ;; kaihua-genset|403A15G2|S0L1P1| ;; fdk-energy|403A15G2|S0L1P1| ;; jet-power|4TNV88GGE|PI044G/15KVA|	bobig-power|403A15G2|BW184D| ;; jet-power|403A15G2|PI044G| ;; sanq-power|4TNV88GGE|PI044H| ;; weichai-heavy-machinery|WP23D20E200||
-4-do-gop	IB2600457659#0	top y nguyên (chỉ điểm ngoài top / topScore)	3	PI044H×2, S0L1P1×1	y nguyên		
-4-do-gop	IB2600490227#0	đổi tập top 30	16	S0L1L1×16	y nguyên	fdk-energy|403A15G1|S0L1L1| ;; jet-power|V1505|JET164B|	jet-power|403A15G1|PI044F| ;; elitech-power|V1505||
