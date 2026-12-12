@@ -43,6 +43,9 @@ await (async () => {
       publicDate: utc(t.publicDate), sourceUrl: link(t), status: t.statusForNotify === "DHTBMT" ? "cancelled" : "open",
     };
     if (t.procuringEntityName) o.procuringEntityName = t.procuringEntityName;
+    // Mã chủ đầu tư (bỏ tiền tố "vn" như histTender trong sync-pure.js) để màn Chủ đầu tư lấy được thông tin đơn vị của gói đang mở.
+    // KHÔNG nằm trong chữ ký (sig): thêm trường này không làm gói cũ bị coi là sửa đổi.
+    if (t.investorCode) o.investorCode = String(t.investorCode).replace(/^vn/i, "");
     return o;
   });
   const changed = [];

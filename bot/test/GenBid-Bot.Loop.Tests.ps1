@@ -43,7 +43,7 @@ Describe 'GenBid-Bot.ps1: vòng quét' {
             $global:Urls = @(); $global:Spawned = @(); $global:Posted = @{}
             $p = @{ Root = $Root; Endpoint = 'http://fake/api/requests?kind=all'; RepoDir = "$Root/repo"; Once = $true; GatherSeconds = 0; PollSeconds = 1
                 ScheduleDays = @('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'); ScheduleUtcOffset = [TimeZoneInfo]::Local.GetUtcOffset($Now).TotalHours
-                # Lượt chủ đầu tư hằng tháng tắt ở các ca khác (Context 'chủ đầu tư hằng tháng' bật lại).
+                # Lượt chủ đầu tư tắt ở các ca khác (Context chủ đầu tư bật lại).
                 InvestorDays = @() }
             foreach ($k in @($Extra.Keys)) { if ($null -eq $Extra[$k]) { $p.Remove($k) } else { $p[$k] = $Extra[$k] } }
             Use-Env @{ USERPROFILE = $Root } { Use-FakeNow $Now { & $global:BotCopy @p 6>&1 | Out-Null } }

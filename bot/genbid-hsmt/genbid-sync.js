@@ -2472,7 +2472,7 @@ async function runFinish() {
 }
 
 // ---------- Thông tin đơn vị chủ đầu tư (Khoa duyệt 12/12/2026; hàm thuần ở sync-pure.js investor*) ----------
-// KHÔNG lịch tháng (Khoa 12/12/2026 qua điều phối): lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI chưa có bản
+// Không có lịch định kỳ, làm trong lượt sau Sync hằng ngày (Khoa 12/12/2026 qua điều phối): lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI chưa có bản
 // ghi; không làm mới bản đã có. GenBid-Bot.ps1 giao lượt "investors:new" ở làn trình duyệt sau Sync khi không có Sync / Lấy tệp
 // chờ; lệnh tự xét (investorDue), giữ khoá investorround/current để hai máy không cùng làm, lấy tối đa --budget-min phút (mặc định
 // 20) rồi trả trình duyệt; lượt sau làm tiếp phần còn lại. Đọc trang công khai như người dùng (mở trang, bấm tab, gõ mã, bấm tên),

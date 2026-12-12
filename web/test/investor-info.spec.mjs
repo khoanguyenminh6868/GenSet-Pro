@@ -1,4 +1,4 @@
-// Màn Chủ đầu tư: thông tin đơn vị từ trang công khai muasamcong (investor/<mã>, bot lấy mỗi tháng; Khoa duyệt 12/12/2026).
+// Màn Chủ đầu tư: thông tin đơn vị từ trang công khai muasamcong (investor/<mã>, bot lấy một lần, sau đó chỉ chủ đầu tư mới; Khoa duyệt 12/12/2026).
 // Hiện địa chỉ, ngày lấy, link nguồn; mỗi mã (MST / mã z…) một mục, không gộp; mã trang không có / chưa lấy ghi rõ; không có
 // thông tin cá nhân. Dữ liệu BỊA (cả tên, địa chỉ, số máy bàn); cấu trúc doc như genbid-sync.js investors ghi.
 import { test, expect, openApp, invAt } from "./fixtures.mjs";

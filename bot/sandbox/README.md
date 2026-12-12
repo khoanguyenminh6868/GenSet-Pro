@@ -71,7 +71,7 @@ Tìm thông số NCC (cần biến `FIRECRAWL_KEY` trên Vercel: Settings → En
 - `genbid-sync.js investors` lấy thông tin ĐƠN VỊ từ trang công khai muasamcong "Tổ chức, cá nhân được phê duyệt" (tab Chủ đầu
   tư → tìm mã → trang chi tiết; đọc phản hồi JSON trang tự tải) vào `investor/<mã>` (mã như bidhist ghi: MST, MST-3 số, mã z…;
   không gộp), kèm `fetchedAt` + `src`. Không lưu người đại diện / số di động / email. Không dùng Claude.
-- KHÔNG lịch tháng, không làm mới bản đã có: chỉ mã CHƯA có `investor/<mã>` (lần đầu: mọi chủ đầu tư đang có, 765 mã; sau đó: chủ
+- Không lịch định kỳ (làm trong lượt sau Sync hằng ngày), không làm mới bản đã có: chỉ mã CHƯA có `investor/<mã>` (lần đầu: mọi chủ đầu tư đang có, 765 mã; sau đó: chủ
   đầu tư mới xuất hiện trong bidhist / danh sách gói). `GenBid-Bot.ps1` giao lượt `investors:new` ở làn trình duyệt khi không có
   Sync / Lấy tệp chờ, tối đa mỗi 10 phút (`InvestorDays`, mặc định thứ Hai–Sáu); lệnh tự xét `investorDue` (sync-pure.js): sau Sync
   của ngày, không sát mốc Sync kế (30 phút), khoá hai máy `investorround/current`. Mỗi lượt ≤ 20 phút, kiểm yêu cầu Sync / Lấy tệp

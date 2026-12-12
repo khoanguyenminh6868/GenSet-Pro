@@ -1,4 +1,4 @@
-// Thông tin đơn vị chủ đầu tư (genbid-sync.js investors, Khoa 12/12/2026: lấy một lần, sau đó chỉ chủ đầu tư mới, không lịch tháng):
+// Thông tin đơn vị chủ đầu tư (genbid-sync.js investors, Khoa 12/12/2026: lấy một lần, sau đó chỉ chủ đầu tư mới, làm sau Sync hằng ngày):
 // hàm thuần ở sync-pure.js. Dữ liệu chi tiết
 // dưới đây có CẤU TRÚC như phản hồi thật của muasamcong (đo trên GitHub Actions 12/12/2026); giá trị là dữ liệu GIẢ có nhãn,
 // trừ tên trường.
@@ -11,13 +11,13 @@ const P = createRequire(import.meta.url)("../genbid-hsmt/sync-pure.js");
 const vn = (s) => Date.parse(s.replace(" ", "T") + ":00+07:00");
 const SLOTS = ["10:10", "14:10", "18:10"];
 
-test("lịch: sau Sync của ngày, không cuối tuần, không sát mốc Sync kế (không lịch tháng)", () => {
+test("lịch: sau Sync của ngày, không cuối tuần, không sát mốc Sync kế (không lịch định kỳ)", () => {
   // 01/12/2026 là thứ Ba.
   const at = (t, o = {}) => P.investorDue({ now: vn(t), slots: SLOTS, host: "PC1", lastSync: "2026-12-01 10:10", ...o });
   assert.equal(at("2026-12-01 09:00").why, "chờ Sync đầu ngày");
   assert.equal(at("2026-12-01 10:30", { lastSync: "2026-11-30 18:10" }).why, "Sync hôm nay chưa chạy xong");
   assert.deepEqual(at("2026-12-01 10:30"), { due: true, why: "" });
-  // Giữa tháng cũng chạy (có chủ đầu tư mới là lấy), không chờ đầu tháng.
+  // Ngày nào cũng chạy (có chủ đầu tư mới là lấy), không chờ mốc nào khác.
   assert.equal(at("2026-12-16 10:30", { lastSync: "2026-12-16 10:10" }).due, true);
   assert.equal(at("2026-12-01 13:50").why, "sắp tới Sync 14:10");
   assert.equal(at("2026-12-01 13:30").due, true);

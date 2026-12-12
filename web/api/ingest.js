@@ -19,7 +19,7 @@ const COLLS = new Set(["analysis", "translation", "compare", "feed", "notice", "
   // botrun/<máy>: 30 lượt bot gần nhất của máy đó (GenBid-Bot.ps1 Send-RunLog; Nhật ký hoạt động → Lượt bot; Khoa 01/12/2026).
   "botrun",
   // investor/<mã>: thông tin đơn vị chủ đầu tư từ trang công khai muasamcong (genbid-sync.js investors, Khoa 12/12/2026);
-  // investorround/current: tháng, máy đang giữ lượt (khoá hai máy), mã lỗi trong tháng.
+  // investorround/current: máy đang giữ lượt (khoá hai máy), mã lỗi thử lại sau, dấu mã cá nhân (băm), giờ bị chặn.
   "investor", "investorround"]);
 const REQS = new Set(["analysisreq", "hsmtreq", "translationreq", "comparereq", "hsdtreq", "tlktreq", "supplierreq", "configreq", "findreq", "bidpricereq", "specreq"]);
 const ID_RE = /^[A-Za-z0-9_\-.~:@+]{1,200}$/;
