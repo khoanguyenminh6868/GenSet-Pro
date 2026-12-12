@@ -7,3 +7,6 @@
 - Test: bot 283/284 (1 skip), web unit 59 (nhóm CI), api 230/230, Playwright đủ bộ 311 qua (3 test hay chập chờn khi chạy song song: lam-ro:67, mobile:21, web3:62; chạy lại đều qua). Đột biến: 11 chỗ (yieldIf, --full, 5 phút, outcomes.push x3, round clean x2, yield, ngưỡng) + 20 chỗ phần mới: tất cả ĐỎ.
 - Chưa kiểm được: chạy thật OCR 102 trang / giết tiến trình tesseract trên Windows (chỉ test đồng hồ giả + đọc mã; `taskkill /T /F` chưa chạy máy thật); Pester chạy ở CI.
 - Cần soát độc lập lại (phần ngân sách trong gói đổi đáng kể). Chờ Khoa: không.
+- CẬP NHẬT: đầu nhánh mới 15b5979b36b5c2da5ccee90eaa698eca8688ce0f (CI 5/5 xanh). Đổi so với b5c048d6: `genbid-sync.js`, `sync-pure.js`, test mới `bot/test/req-source-name.test.mjs`.
+  Lỗi 1 ĐÚNG: `histReadConfig` bỏ chữ HSMT sẵn có / webform khi không thấy công suất, rồi ghi config rỗng ("không có tệp HSMT"). Sửa: giữ chữ làm dự phòng ở mọi lối ra (`histPickConfig`: thấy công suất trước, không thì nguồn có chữ), tải tệp lỗi mà có chữ sẵn thì giữ chữ, config rỗng không đè config có chữ (`histConfigKeep`).
+  Lỗi 2 ĐÚNG: nguồn ghi mọi tệp đã tải. Sửa: `histFileSrc` chỉ nêu tệp đã cho chữ. Đột biến 8 chỗ đều đỏ. Chưa thử trên IB2300279095 thật (không chạm muasamcong / web).
