@@ -29,10 +29,8 @@ const CAT = globalThis.GenbidCatalog;
 // trên bản chép rồi trả lại dòng gốc.
 export function sheetFactsOf(s, t) {
   if (![t.title, ...(t.rows || [])].some((x) => spaced(x) !== String(x ?? ""))) return controllerSheetFacts(s, t);
-  const back = new Map();
-  for (const r of t.rows) if (!back.has(spaced(r))) back.set(spaced(r), r);
   return controllerSheetFacts(s, { ...t, title: spaced(t.title), rows: t.rows.map(spaced) }).map(({ model, f }) => {
-    const line = back.get(f.line) ?? f.line;
+    const line = t.rows[f.row] ?? f.line;
     return { model, f: { ...f, value: line, line, text: line } };
   });
 }
@@ -895,12 +893,10 @@ export function controllerFeatures(suppliers = []) {
     if (s?.role !== "controller_maker") continue;
     (s.specTables || []).forEach((t, ti) => {
       if (otherSheet(t.title) || foreignSheet(t)) return;
-      // controllerSheetFacts gives `line` = the row itself; the row index is the first row equal to it not used yet for the
-      // same model (a row repeated in one table is one source line either way).
-      const rowIdx = new Map();
-      t.rows.forEach((r, i) => { if (!rowIdx.has(r)) rowIdx.set(r, i); });
+      // controllerSheetFacts gives each fact its row index `f.row` (R276): a row repeated under another model's heading is read
+      // at its own index, in its own context, not at the first copy's.
       const facts = sheetFactsOf(s, t), ctx = sheetCtx(t, [...new Set(facts.map((x) => x.model))], { supplierId: s.id });
-      const has = new Set(facts.map(({ model, f }) => `${model}\u0000${f.line}`));
+      const has = new Set(facts.map(({ model, f }) => `${model}\u0000${f.row}`));
       const take = (model, row, rowEnd = null) => {
         const r = valuesAt(t, ctx, model, row, rowEnd);
         if (!r.values.length && !r.skipped && !r.foreign.length) return;
@@ -912,9 +908,9 @@ export function controllerFeatures(suppliers = []) {
           out.set(model, l);
         }
       };
-      for (const { model, f } of facts) if (rowIdx.has(f.line)) take(model, rowIdx.get(f.line));
-      for (const c of ctx.columns) if (t.rows.slice(c.from, c.to + 1).every((r) => has.has(`${c.owner}\u0000${r}`))) take(c.owner, c.from, c.to);
-      const all = (m, a, b) => t.rows.slice(a, b + 1).every((r) => has.has(`${m}\u0000${r}`));
+      for (const { model, f } of facts) take(model, f.row);
+      const all = (m, a, b) => { for (let k = a; k <= b; k++) if (!has.has(`${m}\u0000${k}`)) return false; return true; };
+      for (const c of ctx.columns) if (all(c.owner, c.from, c.to)) take(c.owner, c.from, c.to);
       for (const sp of ctx.spans) for (const m of sp.owners) if (all(m, sp.from, sp.to)) take(m, sp.from, sp.to);
       // Items of typed alarm sections (bộ đọc B): a name over several rows is read once from all of them (src.row … rowEnd); a
       // one-row item whose text is repeated higher up in the table (the first copy is the row the loop above reads) is read at
@@ -925,7 +921,7 @@ export function controllerFeatures(suppliers = []) {
         const own = all(m, it.from, it.to);
         if (!own && !sharedAlarmOf(s.id, t, m)) continue;
         if (it.to > it.from) { take(m, it.from, it.to); continue; }
-        if (own && rowIdx.get(t.rows[it.from]) === it.from) continue;
+        if (own) continue;
         const r = valuesAt(t, ctx, m, it.from), src = { supplierId: s.id, n: t.n, table: ti, row: it.from };
         const vals = r.values.filter((v) => v.fid === it.fid && v.value === it.value);
         if (!vals.length) continue;
@@ -937,8 +933,8 @@ export function controllerFeatures(suppliers = []) {
       // Values that go on in the next rows: read once per model from all the rows (src.row … rowEnd).
       const seen = new Set();
       for (const { model, f } of facts) {
-        const i = rowIdx.get(f.line);
-        if (i == null || seen.has(`${model}\u0000${i}`) || ctx.columnOf(i)) continue;
+        const i = f.row;
+        if (seen.has(`${model}\u0000${i}`) || ctx.columnOf(i)) continue;
         seen.add(`${model}\u0000${i}`);
         const j = contEnd(t.rows, i);
         if (j > i && all(model, i, j) && !ctx.spanOf(i, j)) take(model, i, j);
@@ -946,7 +942,7 @@ export function controllerFeatures(suppliers = []) {
       for (const e of MAX_SETS_COND) {
         if (e.supplierId !== s.id || e.n !== t.n) continue;
         const i = t.rows.findIndex((r) => NFKC(r) === e.line);
-        if (i < 0 || !has.has(`${e.model}\u0000${t.rows[i]}`)) continue;
+        if (i < 0 || !has.has(`${e.model}\u0000${i}`)) continue;
         const l = (out.get(e.model) || []).filter((x) => x.fid !== "max_sets" || x.cond);
         l.push({ fid: "max_sets", value: e.value, cond: { application: e.cond }, raw: t.rows[i], src: { supplierId: s.id, n: t.n, table: ti, row: i }, kw: "MAX_SETS_COND" });
         out.set(e.model, l);

@@ -96,7 +96,7 @@ test("GC315 gốc: dòng không tên model, không chữ biến thể của data
   assert.deepEqual(fids("GC400"), ["can", "ecu_support", "ethernet", "event_log", "front_ip", "load_sharing", "max_sets", "modbus_rtu", "modbus_tcp",
     "prot_earth_fault", "remote_start", "rs232", "rs485", "snmp", "synchronising", "usb"]);
   assert.equal((byModel.get("GC400") || []).length, 27);
-  assert.ok(!(byModel.get("GC400") || []).some((x) => x.src.row >= 72 && x.src.row <= 83), "mục GC400 Link / Options");
+  assert.ok(!(byModel.get("GC400") || []).some((x) => x.src.row >= 73 && x.src.row <= 84), "mục GC400 Link / Options"); // +1 từ dòng 60 (R154: dòng "GC400" lặp)
   assert.deepEqual(checkCtlFeatureValues(docsOf(byModel, ["GC400"]), [sc]).bad, []);
   assert.deepEqual(checkCtlFeatureValues(docsOf(byModel, ["GC315"]), [sc]).bad, []);
 });

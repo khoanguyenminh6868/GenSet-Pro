@@ -918,6 +918,8 @@ const ctlNames = (line) => {
 const ctlKeys = (line) => [...new Set(ctlNames(line).map((x) => x.key))];
 // "HGM6100N SERIES" names the series of a SmartGen manual, i.e. every model of the sheet, not a model of its own.
 const isSeries = (k) => /^HGM\d{2}00/.test(k);
+// Each fact carries `row`, the index in t.rows of the line it gives (R276): a line repeated under another model's heading is
+// the same text at another row, so the text alone does not say which copy (and which section) the fact is of.
 export function controllerSheetFacts(s, t) {
   const all = new Set([t.title, ...t.rows].flatMap(ctlKeys)), out = [], nameOf = new Map();
   for (const x of [t.title, ...t.rows].flatMap(ctlNames)) if (!nameOf.has(x.key)) nameOf.set(x.key, x.model);
@@ -998,7 +1000,7 @@ export function controllerSheetFacts(s, t) {
       if (f) {
         if (!f.length) continue;
         // Of those models only: the line neither opens a section nor goes back to all.
-        for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
+        for (const k of f) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
         prev = f; last = bare; lastOut = null;
         continue;
       }
@@ -1081,7 +1083,7 @@ export function controllerSheetFacts(s, t) {
       for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
     }
     const from = out.length;
-    for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, text: line, sheetModel: nameOf.get(k) || k } });
+    for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
     prev = own; last = bare; lastOut = { from, line };
     if (keyRow) {
       const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
