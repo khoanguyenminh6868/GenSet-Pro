@@ -1,0 +1,102 @@
+id	trường	cột	phiếu OCR	drop	nhóm lý do
+p1045	startKw	1	["5/3.7","5/3.7","5/3.7","5/3.7","5/3.7","5/3.7"]	không đủ phiếu: "5/3.7"	nhiều máy đề
+p1046	startKw	1	["5/3.7","5/3.7","5/3.7","5/3.7","5/3.7","5/3.7"]	không đủ phiếu: "5/3.7"	nhiều máy đề
+p1057	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1062	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1063	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1064	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1065	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1112	startKw	1	["5/3.7","5/3.7","5/3.7","5/3.7","5/3.7","5/3.7"]	không đủ phiếu: "5/3.7"	nhiều máy đề
+p1114	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1121	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p1124	startKw	1	["6/5.5","8/5.5","6/5.5","6/5.5","6/5.5","6/5.5"]	không đủ phiếu: "6/5.5" "8/5.5"	nhiều máy đề
+p15	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p214	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p216	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p217	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p220	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p226	compr	1	["15:01","15:01","15:01","16:01","15:01","15:01"]	tờ in "15:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p239	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p244	startKw	1	["2X10","2X10","2X10","2X10","2X10","2X10"]	không đủ phiếu: "2X10"	nhiều máy đề
+p246	startKw	1	["2X10","2X10","2X10","2X10","2X10","2X10"]	không đủ phiếu: "2X10"	nhiều máy đề
+p249	compr	1	["23:01","23:01","23:01","23:01","23:01","23:01"]	tờ in "23:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p268	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p282	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p284	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p286	power	1	["NA","NA","NA","NA","NA","NA"]		TBD/NA
+p286	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p287	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p288	power	2	["NA","NA","NA","NA","NA","NA"]		TBD/NA
+p288	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p29	compr	1	["17:01","17:01","17:01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p291	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p31	compr	1	["17:01","17:01","17:01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p333	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p334	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p335	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p341	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p348	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p349	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p354	compr	1	["16:01","16:01","16:01","16:01","16:01","16:01"]	tờ in "16:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p358	compr	1	["16:01","16:01","16:01","16:01","16:01","16:01"]	tờ in "16:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p360	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p368	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p369	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p379	compr	1	["16:01","16:01","16:01","16:01","16:01","16:01"]	tờ in "16:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p392	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p394	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p395	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p397	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p399	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p400	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p448	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p449	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p450	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p451	compr	1	["16:01","18:01","16:01","16:01","16:01","16:01"]	tờ in "16:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p453	compr	1	["16:01","18:01","16:01","16:01","16:01","16:01"]	tờ in "16:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p457	compr	1	["15:01","15:01","15:01","15:01","16:01","15:01"]	tờ in "15:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p466	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p468	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p470	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p472	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p473	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p474	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p476	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p477	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p479	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p518	compr	1	["17:01","17:01","17:01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p519	startKw	1	["TBD","TBD","TBD","TBD","T8D","TBD"]	không đủ phiếu: "TBD" "T8D"	TBD/NA
+p519	compr	1	["17:01","17:01","17:01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p544	compr	1	["14:01","14:01","14.01","14:01","14:01","14:01"]	tờ in "14:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p545	compr	1	["14:01","14:01","14.01","14:01","14:01","14:01"]	tờ in "14:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p648	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p649	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p651	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p653	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p671	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p673	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p674	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p675	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p677	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p681	power	1	["N.A","N.A","N.A","N.A","N.A","N.A"]		TBD/NA
+p692	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p693	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p694	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p695	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p700	startKw	1	["2x8.5","2x8.5","2x8.5","2x8.5","2x8.5","2x8.5"]	không đủ phiếu: "2x8.5"	nhiều máy đề
+p701	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p702	startKw	1	["2x10","2x10","2x10","2x10","2x10","2x10"]	không đủ phiếu: "2x10"	nhiều máy đề
+p719	compr	1	["20:01","20:01","20:01","20:01","20:01","20:01"]	tờ in "20:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p737	startKw	1	["TBD","8D","TBD","TBD","TBD","TBD"]	không đủ phiếu: "TBD" "8D"	TBD/NA
+p803	compr	1	["TBD","TBD","TBD","TBD","18D","TBD"]	không đủ phiếu: "TBD" "18D"	TBD/NA
+p806	compr	1	["TBD","TBD","TBD","TBD","18D","TBD"]	không đủ phiếu: "TBD" "18D"	TBD/NA
+p807	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p808	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p810	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p811	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p812	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p815	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p828	compr	1	["18:01","18:01","18:01","18:01","18:01","18:01"]	tờ in "18:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p860	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p861	compr	1	["17:01","17:01","17.01","17:01","17:01","17:01"]	tờ in "17:01" (lỗi in tỉ số nén): để trống	lỗi in tỉ số nén
+p98	startKw	1	["4.2/5.0","4.2/5.0","4.2/5.0","4.2/5.0","4.2/5.0","4.2/5.0"]	không đủ phiếu: "4.2/5.0"	nhiều máy đề
