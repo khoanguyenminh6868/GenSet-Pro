@@ -1,0 +1,121 @@
+{
+ "id": "ruiying-jiangsu",
+ "at": "2026-12-12T18:32:08.185Z",
+ "sites": [
+  "https://www.cnriyi.net/"
+ ],
+ "models": 0,
+ "have": {},
+ "perSite": [
+  {
+   "site": "https://www.cnriyi.net/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 19,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [
+  {
+   "url": "https://www.cnriyi.net/d/files/Ruiying-lt-5318ys.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11710441
+  },
+  {
+   "url": "https://www.cnriyi.net/d/files/ruiyingpumps2024ys.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 6897113
+  },
+  {
+   "url": "https://www.cnriyi.net/d/files/2.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 58872826
+  },
+  {
+   "url": "https://www.cnriyi.net/d/files/fadianjizu-yinshuai2021.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10909012
+  }
+ ],
+ "probes": 2,
+ "samples": [
+  {
+   "url": "https://www.cnriyi.net/d/files/Ruiying-lt-5318ys.pdf",
+   "kind": "to-may",
+   "from": "https://www.cnriyi.net/support/product-catalog/",
+   "size": 11710441,
+   "pages": 20,
+   "producer": "Corel PDF Engine Version 21.2.0.706",
+   "creator": "CorelDRAW 2019",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "Corel PDF Engine Version",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.cnriyi.net/d/files/ruiyingpumps2024ys.pdf",
+   "kind": "khac",
+   "from": "https://www.cnriyi.net/support/product-catalog/",
+   "size": 6897113,
+   "pages": 2,
+   "producer": "",
+   "creator": "",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://www.cnriyi.net/d/files/2.pdf",
+   "kind": "khac",
+   "err": "quá 30 MB"
+  }
+ ],
+ "pageSamples": [],
+ "status": {
+  "200": 19
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
