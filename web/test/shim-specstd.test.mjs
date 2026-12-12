@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 const SRC = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "shim.js"), "utf8");
 
 // Nạp shim.js với `fetch` do ca đưa; trả về window sau khi các hàm đã đăng ký.
-function load(fetchImpl, { token = "tok-1" } = {}) {
+function load(fetchImpl, { token = "tok-1", scripts = ["/catalog.js", "/spec-std.js"] } = {}) {
   const store = new Map();
   const ls = { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, String(v)), removeItem: (k) => store.delete(k) };
   const supabase = { createClient: () => ({
@@ -22,8 +22,8 @@ function load(fetchImpl, { token = "tok-1" } = {}) {
   }) };
   const win = {};
   const ctx = vm.createContext({ window: win, supabase, fetch: async (u, o) => (u === "/api/config" ? new Response(JSON.stringify({ url: "https://x.supabase.co", anonKey: "k" })) : fetchImpl(u, o)),
-    localStorage: ls, sessionStorage: { getItem: () => "1", setItem() {} }, document: { readyState: "complete", addEventListener() {}, getElementById: () => null, createElement: () => ({}) },
-    navigator: { userAgent: "node", storage: {} }, location: { origin: "http://x", pathname: "/" }, indexedDB: undefined, console, crypto: globalThis.crypto, TextEncoder, Response, setTimeout, clearTimeout, AbortController,
+    localStorage: ls, sessionStorage: { getItem: () => "1", setItem() {} }, document: { readyState: "complete", addEventListener() {}, getElementById: () => null, createElement: () => ({}), querySelectorAll: () => scripts.map((p) => ({ src: `http://x${p}` })) },
+    navigator: { userAgent: "node", storage: {} }, location: { origin: "http://x", href: "http://x/", pathname: "/" }, indexedDB: undefined, console, crypto: globalThis.crypto, TextEncoder, Response, setTimeout, clearTimeout, AbortController,
     Intl, URL, URLSearchParams, JSON });
   vm.runInContext(SRC, ctx);
   return win;
@@ -106,6 +106,10 @@ test("genbidReaderHashes: băm đúng sha256 (16 hex đầu) sau khi đổi CRLF
   const win = load(async (u, o) => { opts.push([u, o.cache]); return ok("a\r\nb\r\n"); });
   assert.deepEqual({ ...(await win.genbidReaderHashes(["web/catalog.js", "web/spec-std.js"])) }, { "web/catalog.js": await sha("a\nb\n"), "web/spec-std.js": await sha("a\nb\n") });
   assert.deepEqual(opts, [["/catalog.js", "force-cache"], ["/spec-std.js", "force-cache"]]);
+  // 12/12/2026: trang không có <script> cho spec-norm.js nên force-cache trả mãi bản của lần mở đầu → phải hỏi lại máy chủ.
+  opts.length = 0;
+  await win.genbidReaderHashes(["web/catalog.js", "web/spec-norm.js"]);
+  assert.deepEqual(opts, [["/catalog.js", "force-cache"], ["/spec-norm.js", "no-cache"]]);
   const w404 = load(async () => ok("x", 404));
   assert.equal(await msgOf(w404.genbidReaderHashes(["web/catalog.js"])), "web/catalog.js: HTTP 404");
   const wNet = load(async () => { throw new TypeError("Failed to fetch"); });

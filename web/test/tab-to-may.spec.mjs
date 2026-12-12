@@ -18,13 +18,13 @@ const SUPS = [...Object.values(SEED.colls.supplier), ...Object.values(EXTRA)];
 const DOCS = standardOf(SUPS).filter((d) => d.part === "genset");
 const GENSET = Object.fromEntries(DOCS.map((d) => [d.supplierId, Object.fromEntries(Object.entries(d.models).map(([k, m]) => [k, gensetModelOf({ id: d.id, hash: d.hash }, m, k, "model")]))]));
 // Danh sách như trang dựng (catalog.js build trên mọi NCC của trang, theo thứ tự tên như supAll).
-const ROWS = TM.indexOf(CAT.build(SUPS.filter((s) => s.status !== "incomplete")), CAT.keyOf);
+const ROWS = TM.indexOf(CAT.build(SUPS.filter((s) => s.status !== "incomplete")), CAT.gensetKeyOf);
 const SHOT = process.env.TM_SHOT;
 const shot = async (page, name) => { if (SHOT) { fs.mkdirSync(SHOT, { recursive: true }); await page.screenshot({ path: path.join(SHOT, name), fullPage: false }); } };
 
 test.use({ patch: { colls: { supplier: EXTRA }, specstdGenset: GENSET } });
 const listReady = (page) => expect(page.locator("#catList tr[data-catitem]").first()).toBeVisible({ timeout: 60000 });
-// key = khoá model (keyOf); ô tìm gõ đúng tên model trên danh sách.
+// key = khoá model (gensetKeyOf); ô tìm gõ đúng tên model trên danh sách.
 const openRow = async (page, sid, key, wait = true) => {
   const r = ROWS.find((x) => x.id === `${sid}|${key}`);
   await page.locator("#gsSup").selectOption(sid);
