@@ -1,0 +1,90 @@
+{
+ "id": "waeta-fujian",
+ "at": "2026-12-12T08:22:14.142Z",
+ "sites": [
+  "https://www.waetapower.com/"
+ ],
+ "models": 469,
+ "have": {
+  "model": 469,
+  "power": 469
+ },
+ "perSite": [
+  {
+   "site": "https://www.waetapower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 55,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 12,
+ "productPagesMatched": 12,
+ "ourModelsOnWeb": 469,
+ "tablePages": 12,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.waetapower.com/Yuchai-Series-pd520403178.html",
+   "name": "Yuchai Series",
+   "rows": 113,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.waetapower.com/CUMMINS-Series-pd517403178.html",
+   "name": "CUMMINS Series",
+   "rows": 100,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.waetapower.com/Sdec-Series-pd580403178.html",
+   "name": "Sdec Series",
+   "rows": 88,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "genset_type",
+    "frequency",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 55
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 2,
+ "webNewExamples": [
+  "WTADS88",
+  "WTADS100"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 12,
+  "genset_type": 12,
+  "frequency": 12,
+  "power": 12
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}
