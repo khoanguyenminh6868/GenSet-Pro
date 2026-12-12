@@ -1,7 +1,6 @@
 # pdf-dot-1 (PDF đợt 1: pauway-tianjin → voltgent → kaihua-genset)
-- 2026-12-12T21:10Z mốc 4 (xong, chờ Khoa). 3 PR nháp, đã gộp main 06185787, KHÔNG merge:
-  #1544 pauway 9ca07c6c67779403960076b9e407a3042e84da68 (460 tờ, CI xanh); #1546 voltgent
-  0745cd5d48c17c3be7fbe077e6230fcbcf1f8410 (535 tờ); #1552 kaihua 7066b5655427a03b16b434378a062e905d578fc5 (153 tờ).
-- Cả 3: spec-diff 0 đổi; tab 0 lệch; verify 0 lỗi; test 0 lỗi; top 30 mọi dòng đổi có nguyên nhân; NCC khác không đổi ngoài phần NCC.
-- Báo cáo: `nghiem-thu/pdf-dot-1.md` (+ `.tsv`), 6 câu hỏi Khoa ở cuối. Gộp lần lượt #1544 → #1546 → #1552.
-- Còn lại: voltgent 42 tờ mẫu "Industrial Range" chưa có bộ đọc (hỏi Khoa).
+- 2026-12-12T23:55Z mốc 5. #1544 pauway ĐÃ MERGE (3a1b094c, 460 tờ). Còn 2 PR, đã gộp main 3d78af17 (sau #1544, #1576):
+  #1546 voltgent ee52217019ccb5a7657721661cfbcedca4ac736d (535 tờ; Khoa đã tự gộp #1544 vào nhánh, mình gộp thêm #1576 sửa test
+  web "Xuất xứ một dòng"); #1552 kaihua c54c81d54e9ca5662234e0db3b385e1273eccbbd (153 tờ).
+- Sau gộp: voltgent test 2.947 / kaihua 2.949 đạt, 0 lỗi; spec-diff 0 đổi (vg 50 mất / 535 thêm; kh 0 mất / 306 thêm); tab 0 lệch.
+- Báo cáo: `nghiem-thu/pdf-dot-1.md` (+ `.tsv`), 6 câu hỏi Khoa ở cuối. Còn: voltgent 42 tờ "Industrial Range" chưa có bộ đọc.
