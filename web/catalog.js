@@ -378,7 +378,7 @@
   // Trường Khoa duyệt 12/12/2026 (them-truong-chuan; spec-fields.json): khí xả, khí nạp, gió làm mát của động cơ, công suất đề, dòng sạc
   // ắc quy, dải chỉnh điện áp đầu phát. Nhãn khớp HẸP và được xét TRƯỚC mọi mẫu cũ (và trước bộ chặn nhãn "power / capacity" của
   // specKeyOf: "Max Back Pressure at Standby Power"), nên chỉ nhận nhãn mà khoá cũ không đọc ra số. Nhãn khoá cũ đang đọc ra số thì
-  // loại khỏi mẫu (giữ y như trước): "Cooling Air Flow" trơn (đầu phát airflow), "电压调整范围： Voltage regulation range" (vreg),
+  // loại khỏi mẫu (giữ y như trước): "Cooling Air Flow" trơn (đầu phát airflow; trừ bảng có dòng "Alternator fan air flow", PLAIN_COOL_AIR),
   // "Starting motor capactiy (V.kw)" (start), 排气量 (dung tích). Không lẫn: khí xả ↔ khí nạp ↔ gió két nước ↔ gió làm mát đầu phát;
   // dải chỉnh ↔ ổn định / dao động điện áp. Khoá MỀM (SOFT_KEYS): ô không đúng dạng thì bỏ khoá, lượt đọc đi tiếp như trước.
   // Giá trị giữ chữ nguồn; spec-norm đọc số + đơn vị nguồn ghi (m³/min, L/s, kPa, mbar, °C, kW, CV, A, %), không quy đổi.
@@ -397,8 +397,11 @@
       /^\d+(?:[.,]\d+)?\s*(?:kw|cv|hp|ps)?$/i],
     ["chargeA", "engine", "Dòng sạc ắc quy", /charg(?:e|ing)\s*(?:current|amp)|charging\s*voltage\s*\/\s*current|battery\s*charging\s*(?:alternator|system)|^charging\s*alternator|充电电流|充电机电流/i, /time|lamp|fail|remain|threshold|signal|input|terminal|control/i,
       /^(?=[\s\S]{1,30}$)(?:[\s\S]*[\s,/(]|)\d+(?:\.\d+)?\s*a(?:mps?)?\b/i],
-    ["vAdjust", "alternator", "Dải chỉnh điện áp", /voltage\s*(?:setting|adjust\w*)\s*range|range\s*of\s*voltage\s*setting|^voltage\s*adjust(?:ment)?\s*[:：]?$|no\s*-?\s*load\s*voltage\s*range|电压(?:整定|调整|调节|设定)范围|调压范围/i, /regulation|regul|fluctuat|stab|time|input|pwm|analog|measure|pick/i,
+    ["vAdjust", "alternator", "Dải chỉnh điện áp", /voltage\s*(?:setting|adjust\w*)\s*range|range\s*of\s*voltage\s*setting|^voltage\s*adjust(?:ment)?\s*[:：]?$|no\s*-?\s*load\s*voltage\s*range|电压(?:整定|调整|调节|设定)范围|调压范围/i, /^(?![\s\S]*(?:电压(?:整定|调整|调节|设定)范围|调压范围))[\s\S]*(?:regulation|regul)|fluctuat|stab|time|input|pwm|analog|measure|pick/i,
       /^(?=[\s\S]{1,40}$)[\s\S]*\d\s*[%％]/],
+    // ^ Nhãn hai thứ tiếng mà chữ Hán là DẢI CHỈNH (电压调整范围) còn chữ Anh ghi "regulation" ("电压调整范围： Voltage regulation range | ≥5％",
+    //   longhong-foshan n2001-2015): theo chữ Hán, dải chỉnh (sua-3-nhan-thong-so câu 3, Khoa duyệt 12/12/2026; trước đó là `vreg`).
+    //   Nhãn chỉ có chữ Anh "Voltage regulation …" giữ `vreg` như cũ.
   ];
   SPECS.push(...NEW_SPECS);
   const NEW_KEYS = new Set(NEW_SPECS.map(([k]) => k));
@@ -556,6 +559,19 @@
     { supplierId: "tecgen-fujian", n: 127, models: ["TG34YD", "TG34YDS", "TG41YD", "TG41YDS"], groups: [[0, 1], [2, 3]],
       khoa: "Khoa 02/12/2026 (sua-gia-tri-sai-67)", why: "[tecgen-fujian n127] dòng tiêu đề phụ 'Open | Silent | Open | Silent': TG34YD + TG34YDS dùng cột giá trị 1, TG41YD + TG41YDS dùng cột 2" },
   ];
+  // sua-3-nhan-thong-so (Khoa duyệt 12/12/2026, câu 2 của them-truong-chuan): "| Engine air flow | 175L/min" của westinpower đứng NGAY dưới
+  // dòng đề mục "Air intake" của tờ (sources/westinpower/<n>.md; specTables không giữ dòng đề mục) → khí nạp. Ngoại lệ TƯỜNG MINH theo NCC +
+  // số nguồn + nhãn; test `sua-3-nhan-thong-so.test.mjs` mở lại tệp nguồn từng n và kiểm dòng ngay trên là "Air intake". NCC khác, n khác
+  // (không có đề mục) giữ như cũ: nhãn "Engine air flow" tự nó không nói khí nạp hay gió két nên không đọc. Ô cụt "1." (tờ ngắt dòng
+  // "1.\n1.5m3/s") và "NA" không đọc.
+  const HEADING_KEYS = [
+    { supplierId: "westinpower", from: 1001, to: 1150, heading: "Air intake", label: /^engine\s*air\s*flow$/i, key: "intakeAir", khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so câu 2)" },
+  ];
+  // sua-3-nhan-thong-so câu 1: "Cooling Air Flow" trơn (đầu phát `airflow` như trước) là gió làm mát của động cơ (két nước, `coolAir`) CHỈ
+  // khi CÙNG bảng có dòng riêng "Alternator fan air flow" (himoinsa: "- NECESSARY AMOUNT OF AIR." … "Cooling Air Flow: 0,8 m3/s" /
+  // "Alternator fan air flow: 0,177 m3/s"). Bảng không có dòng đó giữ y cũ. Dòng "Alternator fan air flow" giữ y cũ (trước đó cột đã có
+  // `airflow` của "Cooling Air Flow" nên nó không vào): không thêm giá trị ngoài phạm vi Khoa duyệt.
+  const PLAIN_COOL_AIR = /^cooling\s*air\s*flow$/i, ALT_FAN_AIR = /^alternator\s*fan\s*air\s*flow$/i;
   // A cell that is itself a label ("(瞬态电压偏差):", "Exciter Type") is not a value.
   // A cell that is only a fuel unit ("L/h", "L/hr", "L/H", "lph", "g/kWh", "gr/kWh", "g/kW.h", "升/小时"), read as written.
   const FUEL_UNIT_CELL = /^[(（]?\s*(gr?\s*\/\s*\(?\s*kw\s*[.·-]?\s*h\)?|l\s*\/\s*h(r|our)?|l\s*\/\s*jam|lph|lit(re|er)s?\s*\/\s*h(our)?|kg\s*\/\s*h|升\s*\/\s*小?时)\s*[)）]?$/i;
@@ -998,7 +1014,7 @@
     }
     return out;
   }
-  function fromLabelTable(lines0, { bareModel = false, engineModel = false, note = () => {}, merged = [], spans = [] } = {}) {
+  function fromLabelTable(lines0, { bareModel = false, engineModel = false, note = () => {}, merged = [], spans = [], headKeys = [], altFanRow = false } = {}) {
     // "| Engine Model: | 404A-22G1 | Alternator Model: | TAL-A40-F" (acepow): two "label: | value" pairs on one line are two
     // lines; read as one, the second label and its value became more values of the first (TAL-A40-F an engine).
     const lines = unpairDetails(lines0).flatMap((l) => { const c = cellsOf(l); return l !== undefined && c.length === 4 && /[:：]$/.test(c[0]) && /[:：]$/.test(c[2]) ? [`| ${c[0]} | ${c[1]}`, `| ${c[2]} | ${c[3]}`] : [l]; });
@@ -1191,6 +1207,8 @@
       // [kVA/kW] | 35,1/28,1", then "| 43/34,4", its own): a range list.
       if (named) for (const [k, vs] of seen) if (vs.size >= 2 && /kva\s*\/\s*kw|kw\s*\/\s*kva/i.test(k)) listedOut.add(k);
     }
+    // Cột đã nhận "Cooling Air Flow" trơn làm `coolAir` (sua-3-nhan-thong-so câu 1): dòng "Alternator fan air flow" của cột đó giữ y cũ.
+    const coolCols = new Set();
     for (const [li, l] of lines.entries()) {
       let c = wjoin(cellsOf(l));
       if (c.length === 2 && /^engine$/i.test(c[0]) && /^alternator$/i.test(c[1])) { stack = 1; continue; }
@@ -1270,7 +1288,15 @@
       // A line of fuel units only ("| Rating | gr/kWh | L/hr" over "| 100% PRP | 193 | 156", Baudouin 6M31G825/5 [1021]): the unit
       // of each column of the fuel lines below it with as many cells.
       if (c.length >= 3 && c.slice(1).every((x) => FUEL_UNIT_CELL.test(String(x).trim()))) fuelUnits = c.slice(1).map((x) => String(x).trim());
-      const sk = partKey(specKey(label), twoCol ? "unsure" : part, label);
+      let sk = partKey(specKey(label), twoCol ? "unsure" : part, label);
+      // sua-3-nhan-thong-so (Khoa duyệt 12/12/2026; PLAIN_COOL_AIR, HEADING_KEYS): khoá theo bảng / NCC + đề mục, chỉ khi MỌI ô giá trị đúng
+      // dạng của khoá mới (không thì giữ y cũ). `coolRenamed`: dòng này đổi airflow → coolAir; `altFanQuiet`: dòng "Alternator fan air flow".
+      const Lt = String(label || "").trim();
+      const allFit = (k) => { const vs = c.slice(1).map((x) => String(x ?? "").trim()).filter(Boolean); return vs.length > 0 && vs.every((x) => { const val = specVal(x); return !!val && specFits(k, val) && !/^\d+[.,]$/.test(val); }); };
+      let coolRenamed = false, altFanQuiet = false;
+      if (sk === "airflow" && altFanRow && PLAIN_COOL_AIR.test(Lt) && allFit("coolAir")) { sk = "coolAir"; coolRenamed = true; }
+      else if (sk === "airflow" && altFanRow && ALT_FAN_AIR.test(Lt)) altFanQuiet = true;
+      else if (!sk) { const h = headKeys.find((x) => x.label.test(Lt)); if (h && allFit(h.key)) sk = h.key; }
       // The second label | value pair of a line of exactly four cells, on a one-model sheet (buoc-4-h, điều phối 25/11/2026): "| Cooling
       // Method | Water Cooling | Ambient Temp | ≤40 C" (tecgen). Only the keys of buoc-4-h (SECOND_PAIR): the older keys keep their reading.
       // Also a sheet of two label | value pairs on every line (W === 3: senci n113 "| 额定功率（KW） | 300 | 过载能力 | 过载 10%一小时";
@@ -1339,7 +1365,8 @@
         const cylValves = sk === "cyl" && /cylinders?\s*\/\s*valves/i.test(label);
         // Phases under "Alternator": the alternator's (`altPhase`) AND, as before this key, the set's `phase` (partKey).
         for (const k of sk === "altPhase" ? ["phase", "altPhase"] : [sk])
-          svAt.forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
+          svAt.filter(([j]) => !(altFanQuiet && coolCols.has(j))).forEach(([j, v]) => { const val = specVal(v); if (val && (specFits(k, val) || (cylValves && /^\d{1,2}\s*\/\s*\d{1,3}$/.test(val)))) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === k && dupKey(k, x.label) === dupKey(k, label) && (!MULTI.has(k) || x.value === val))) col.specs.push({ key: k, label, value: val, ...(k === "elecv" && c.slice(1).some((x) => /^v\s*dc$/i.test(x)) ? { unitCell: "VDC" } : {}), ...(nUnit.length === 1 ? { unitCell: nUnit[0] } : {}) }); } });
+        if (coolRenamed) svAt.forEach(([j]) => coolCols.add(j));
         // "| 缸数-缸径x行程(mm) | 4-95×115 | 4-105×127" (comboSpecs): each column's cell that did not fit the bore.
         if (sk === "bore") svAt.forEach(([j, v]) => { const val = specVal(v), cb = val && !specFits("bore", val) && comboSpecs(label, v); if (cb) { const col = (cols[j] = cols[j] || {}); (col.specs = col.specs || []); if (!col.specs.some((x) => x.key === "bore")) col.specs.push(cb); } });
         // A bore line (boreStroke): its figures wait for a stroke line right under it. Only when each column tookthis line's figure.
@@ -2239,7 +2266,9 @@
         const blocks = sec ? [sec] : starts.length >= 2 ? starts.map((i, k) => t.rows.slice(i, starts[k + 1] ?? t.rows.length)) : engSplit ? eStarts.map((i, k) => t.rows.slice(i, Math.min(eStarts[k + 1] ?? t.rows.length, i + 4))) : [[...(t.header || []), ...t.rows]];
         const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
-        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
+        const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
+        const altFanRow = t.rows.some((l) => ALT_FAN_AIR.test(String(l || "").replace(/^\|\s*/, "").split(/[:：|]/)[0].trim()));
+        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
           // The alternator's "Model" of a section sheet repeating the genset's ("型号 | 30GF" under 发电机参数, chenxing): no alternator.
@@ -4823,7 +4852,10 @@
           levels[lv].push({ p, line: lines[li] });
           return;
         }
-        const sk = partKey(specKey(label), part, label);
+        let sk = partKey(specKey(label), part, label);
+        // Ngoại lệ đề mục (HEADING_KEYS, sua-3-nhan-thong-so câu 2): westinpower n1117 / 1119 / 1121 đi đường bảng dọc này.
+        const hk = !sk && HEADING_KEYS.find((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to && x.label.test(String(label || "").trim()));
+        if (hk && vals.length === 1 && !/^\d+[.,]$/.test(String(specVal(vals[0]) || ""))) sk = hk.key;
         if (!sk) return;
         const scope = SPEC[sk].scope;
         if (part === "alternator" ? scope !== "alternator" : part === "engine" ? scope === "alternator" : false) return;
