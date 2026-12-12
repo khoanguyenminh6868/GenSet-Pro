@@ -23,7 +23,7 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    c. Gói nhiều phần cùng cỡ, mỗi phần đòi khác nhau (IB2400592848: máy diesel 8,5 kVA đòi G7, máy xăng 8,5 kVA cho G20 + đồng bộ): nay áp chung. Đề xuất: đọc riêng từng phần.
 5. kingway KGD250B (trang 117): nhiên liệu đang để trống theo anh quyết 20–22/11, nên Gợi ý coi là máy dầu (51 lượt gói có nó ngoài top 30). Nay thấy chính bảng trang đó ghi "Fuel | Biogas". Đề xuất: ghi là máy khí để không lọt vào Gợi ý.
 6. taylor TM25 / TM50 / TM80: công suất web ghi cao hơn cùng động cơ ở NCC khác (TM25 25 kW ↔ 20–22 kW), có thể là mức 60 Hz mà trang không ghi. TM25 đang đứng hạng 11 ở IB2500001551. Đề xuất: đưa cả ba vào "cần xác nhận" tới khi có tờ thông số ghi tần số.
-7. Khảo sát datasheet PDF / web của 367 NCC đã xong (366, còn aksa đang chạy lại): ước bù được khoảng 230 nghìn ô đang trống, 128 nghìn từ PDF (69 NCC), 102 nghìn từ trang web (93 NCC). Chia 6 đợt:
+7. Khảo sát datasheet PDF / web của 367 NCC đã xong (aksa lỗi hai lần, không đọc được): ước bù được khoảng 230 nghìn ô đang trống, 128 nghìn từ PDF (69 NCC), 102 nghìn từ trang web (93 NCC). Chia 6 đợt:
    - Đợt 1: 14 NCC lớn, mỗi model một tờ PDF, 68 nghìn ô, khoảng 5,5 giờ tải (pauway, voltgent, kaihua đang làm). Đợt 2: 8 NCC dạng catalogue, 23 nghìn ô. Đợt 3: 17 NCC phải OCR, 31 nghìn ô, 37 giờ máy. Đợt 4: 30 NCC nhỏ, 5 nghìn ô. Đợt 5: 31 NCC chỉ có trang web, 83 nghìn ô. Đợt 6: 62 NCC nhỏ chỉ có web, 19 nghìn ô.
    a. Đề xuất: làm nốt 11 NCC của đợt 1, song song đợt 2 và đợt 5; đợt 3 (OCR) sau đợt 1.
    b. 19 NCC web chặn (403 / CAPTCHA: perkins, fg-wilson, cummins-inc, yanmar, deutz…). Đề xuất: bỏ qua, không lách.
@@ -33,6 +33,10 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
    c. pauway ghi "基本功率" (công suất cơ bản) ở dòng PWSC: có coi là công suất liên tục (prime) không? Đề xuất: không, để trống, vì tờ không ghi prime.
    d. Tờ có ghi thêm thương hiệu, nơi sản xuất, loại máy, bước tải, cấp ISO 8528 mà bộ đọc chưa lấy: có thêm không? Đề xuất: có, vì HSMT hay hỏi.
 9. IB2600194231: "động cơ, đầu phát và bộ điều khiển được sản xuất và bảo hành bởi một hãng duy nhất": có phải đòi đồng bộ cả ba không? Đề xuất: có. (Gần câu IB2400446772 anh chốt là không.)
+10. So mắt số đọc từ PDF với tờ gốc (kaihua 25 tờ, pauway và voltgent mỗi NCC 25 tờ): phiên soát trên cloud không được phép vào host chứa PDF (static.yybcdn.com, v6-file.globalso.com…). Mã đã kiểm mọi số khớp nguyên văn chữ trong tờ, chưa ai soát lại bằng mắt trên PDF. Chọn một:
+   a. Anh mở các host đó cho môi trường cloud. 
+   b. Cho điều phối tải khoảng 75 tờ PDF này về máy Windows để so (đề xuất; xong thì xoá).
+   c. Chấp nhận kiểm bằng mã, không so mắt.
 (Các câu khác Khoa đã trả lời 13/12 ~00:25, ghi ở sổ.)
 
 ## Cần Khoa tự làm
@@ -72,3 +76,4 @@ Khoa 12/12 ~23:15: đi ngủ, điều phối làm tiếp việc còn lại / ch�
 - #1503 đã merge: dữ liệu cào mới acepow, bobig, aoke; 6 dòng động cơ CA6 của acepow bỏ trống số của bảng máy khác.
 - #1549 đã merge: mở lại tab Tổ máy nhanh hơn khoảng 1–1,5 giây.
 - Chạy bù Chủ đầu tư: gói có chữ yêu cầu kỹ thuật 1.181 → 1.405, còn thiếu 62 (51 gói HSMT không có tệp yêu cầu kỹ thuật); không gói nào mất dữ liệu.
+- #1506, #1550 đã merge: dữ liệu cào mới powerzoo, yongcai, genlitec, jiuan; bộ đọc xingguang nhận đúng đầu phát STC-12 / STC-15.
