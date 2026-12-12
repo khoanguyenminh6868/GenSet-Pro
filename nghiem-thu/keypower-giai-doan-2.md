@@ -1,4 +1,4 @@
-# Keypower OCR giai đoạn 2 — DỪNG ở lượt 4 vì mẫu tờ mới (12/12/2026)
+# Keypower OCR giai đoạn 2 — DỪNG ở lượt 6 (12/12/2026; lượt 4 xem dưới)
 
 **Kết luận:** soát lại MỌI ô công suất của 133 tờ nhận ở lượt 1–3 bằng ảnh mới cắt trên runner: **266 ô, 250 ô có số khớp ảnh, 0 sai**
 (16 ô trống có lý do đúng); p274 3 ô mới khớp. Lượt 4 (run 49013171018-1): 43 tờ đọc, 42 nhận, 1 loại, 7 trang không PDF; soát 440 ô
@@ -16,6 +16,16 @@ temperature" trên 2 tờ p547, p68 (mẫu tờ mới). `_dung.json` GIỮ NGUY�
 - PR #1541 (nháp, từ main): workflow phụ + `cropRows`; `keepRows` cắt hàng công suất kèm hàng tiêu đề; chốt kiểm đưa MỌI ô công suất
   của tờ nhận vào danh sách soát (giữ ảnh); soát #1533 N1 (cột ESP của luật PRP > ESP vào danh sách soát), N2 (test vế kVA), N3 / N4 (ghi `suppliers/CLAUDE.md`).
   54 test qua; đột biến N1 / N2 đỏ. Mã #1541 ĐÃ gộp vào `ocr/keypower-run` để lượt 4 dùng (diff nhánh chạy ↔ #1541 ngoài `ocr-data/` rỗng).
+
+**Lượt 5–6 (12/12/2026):** lượt 5 396 ô 0 sai; lượt 6 448 ô 0 sai nhưng DỪNG (`_dung.json` giữ). Tổng 6 / ~19 lượt, 282 tờ đọc, 261 nhận.
+4. **(MỚI) Lượt 6 dừng, ba điều kiện — đề xuất cho chạy tiếp:**
+   (a) loại 5 / 47: 4 tờ loại ĐÚNG luật (p178 KP-D70P ↔ KP-D73P, p440 KP-B40P ↔ KP-B45P, p50 P / S, p503 mã động cơ tờ 4BTA3.9G2 ↔ trang
+   4BTA3.9-G2), 1 oan (p1008 OCR 6 → E) → không nới ngưỡng, xoá `_dung.json`.
+   (b) compr 25 / 41: 10 / 16 ô trống là tờ tự in lỗi "17:01" (luật bỏ ĐÚNG, ảnh xác nhận) mà phép đếm tỉ lệ vẫn tính là "ô có in, đọc
+   không được"; 5 ô OCR lẫn 6 / 8 / 5 nên không đủ phiếu (không sinh số sai). Đề xuất PR nhỏ: `fillCheck` coi ô "tờ in … (lỗi in tỉ số
+   nén)" như TBD (không phải ô có in); không nới ngưỡng.
+   (c) nhãn lạ "pistonspeed" (p521 p533 p551) là hàng thật của tờ → thêm vào `gate.knownLabels` như hai nhãn lượt 4 (NỢ: thêm hàng vào khung).
+   Nợ nhỏ: mã động cơ chỉ khác hoa / thường được nhận theo chữ OCR (p749 "12v4000G24S", p752 "20v4000G14S"): nên lưu viết hoa.
 
 Câu cần điều phối quyết:
 1. **Gộp #1541 vào nhánh chạy trước khi review.** Đã làm để lượt 4 giữ ảnh công suất (theo brief "nếu tiện"). Nếu điều phối muốn
