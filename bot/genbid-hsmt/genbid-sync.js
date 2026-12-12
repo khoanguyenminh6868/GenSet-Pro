@@ -10,6 +10,8 @@
 //   node genbid-sync.js history [--max N] [--pages N] [--full] [--profile hist]   every "máy phát điện" tender with its
 //                                                      bidders and prices into bidhist/<TBMT> (by hand only, not part of Sync)
 //   node genbid-sync.js history-config [--max N] [--profile x]   read the HSMT of past tenders that name no power (config)
+//   node genbid-sync.js investors [--last-sync S] [--codes A,B --dry]   monthly round: investor/<mã> from muasamcong's public
+//                                                      "Tổ chức, cá nhân được phê duyệt" page (GenBid-Bot.ps1 starts it)
 //   node genbid-sync.js specs-plan (--key K | --file F) [--fake answers.json]   check only: Chương V in parts (and the join of fake answers)
 //   node genbid-sync.js specs [--max N] [--key K] [--model sonnet] [--profile x]   tenders without an analysis: Chương V to the
 //                                                      file list (tab Tổng quan) and its technical specs to analysis/<TBMT>
@@ -59,6 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
+  INVESTOR_LIST_URL, investorId, investorDoc, investorTargets, investorDue,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -2468,16 +2471,146 @@ async function runFinish() {
   return lines.join("; ") || "không có kết quả";
 }
 
+// ---------- Thông tin chủ đầu tư hằng tháng (Khoa duyệt 12/12/2026; hàm thuần ở sync-pure.js investor*) ----------
+// GenBid-Bot.ps1 giao lượt "investors:<tháng>" ở làn trình duyệt khi không có Sync / Lấy tệp chờ; lệnh tự xét lịch (investorDue),
+// giữ khoá investorround/current để hai máy không cùng làm, lấy tối đa --budget-min phút (mặc định 20) rồi trả trình duyệt cho
+// Sync / Lấy tệp; lượt sau làm tiếp phần còn lại. Đọc trang công khai như người dùng (mở trang, bấm tab, gõ mã, bấm tên), giãn
+// cách INVESTOR_GAP_MS giữa hai đơn vị; xác minh / CAPTCHA / 401 / 403 / 429 thì dừng cả lượt, không thử lách. Lỗi một đơn vị:
+// không ghi gì (bản cũ nếu có vẫn giữ), ghi vào `tried` của tháng để tháng sau thử lại. Không dùng Claude / AI.
+//   node genbid-sync.js investors [--last-sync "<yyyy-MM-dd HH:mm>"] [--host X] [--budget-min 20] [--force]
+//   node genbid-sync.js investors --codes 0100109106,z000055565 --dry   đọc thử vài mã, in doc, không đọc / ghi web
+const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { month, doneAt, nextAt } của máy này (GenBid-Bot.ps1 đọc)
+const INVESTOR_GAP_MS = 5000;
+class SiteStop extends Error {}
+async function investorCodes() {
+  // Mã chủ đầu tư của mọi gói máy phát đã biết (bidhist + danh sách gói đang theo dõi), gói mới trước.
+  const list = [];
+  for (const d of await allDocs("bidhist")) { const x = d.data || {}; if (isGenset(x.bidName)) list.push([x.investorCode, x.publicDate || x.bidCloseDate || ""]); }
+  for (const t of ((await doc("feed", "current"))?.tenders || [])) list.push([t.investorCode, t.publicDate || ""]);
+  return list.filter(([c]) => c).sort((a, b) => String(b[1]).localeCompare(String(a[1]))).map(([c]) => c);
+}
+async function investorOne(page, seen, code) {
+  // seen: các phản hồi JSON trang đã tải từ lúc mở trang danh sách (listener trong runInvestors).
+  seen.length = 0;
+  await page.goto(INVESTOR_LIST_URL, { waitUntil: "domcontentloaded" });
+  await page.getByText("Chủ đầu tư", { exact: true }).locator("visible=true").first().click({ timeout: 30000 });
+  await page.waitForTimeout(1500);
+  if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
+  const box = page.locator('input[placeholder="Nhập từ khóa tìm kiếm"]:visible').first();
+  const list = page.waitForResponse((r) => /tenderer\/um\/lookup-orgInfo/.test(r.url()) && String(r.request().postData() || "").includes(code), { timeout: 45000 });
+  await box.fill(code);
+  await box.press("Enter");
+  const rows = ((await (await list).json())?.ebidOrgInfos?.content) || [];
+  const row = rows.find((r) => String(r?.orgCode || "").replace(/^vn/i, "").toLowerCase() === code.toLowerCase());
+  if (!row) return { code, notFound: true, fetchedAt: now(), src: INVESTOR_LIST_URL };
+  await page.waitForTimeout(1200);
+  // Thẻ kết quả: dòng mã "vn<mã>" (h4) + tên đơn vị (h2, bấm được) → trang chi tiết "detail-cdt".
+  const detail = page.waitForResponse((r) => /tenderer\/um\/org\/get-detail-info/.test(r.url()), { timeout: 45000 });
+  const card = page.locator("h4", { hasText: new RegExp(`^\\s*vn${code.replace(/[^A-Za-z0-9-]/g, "")}\\s*$`, "i") }).first();
+  const title = card.locator("xpath=following::h2[1]");
+  await ((await title.count()) ? title : page.locator("h2:visible").filter({ hasText: row.orgFullname || code }).first()).click({ timeout: 30000 });
+  const info = (await (await detail).json())?.orgInfo || null;
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
+  const pick = (re) => seen.filter((s) => re.test(s.url)).flatMap((s) => (Array.isArray(s.body) ? s.body : []));
+  const d = investorDoc({ code, detail: info, row, url: page.url(), at: now(),
+    areas: pick(/get-area-by-code/), agencies: pick(/categories-by-cat-type/), types: pick(/get-business-type-list/) });
+  if (!d) throw new Error("trang chi tiết không phải của mã này");
+  return d;
+}
+async function runInvestors() {
+  const dry = !!opt("dry"), sample = typeof opt("codes") === "string" ? String(opt("codes")).split(",").map(investorId).filter(Boolean) : null;
+  const host = typeof opt("host") === "string" ? opt("host") : (process.env.COMPUTERNAME || os.hostname()).replace(/[^A-Za-z0-9_\-]/g, "-");
+  const budget = 60e3 * (Number(opt("budget-min")) || 20), start = Date.now();
+  const local = readJson(INVESTOR_FILE, {}) || {};
+  let round = null, month = "", targets = sample || [];
+  if (!sample) {
+    round = (await doc("investorround", "current")) || null;
+    const lastSync = [typeof opt("last-sync") === "string" ? opt("last-sync") : "", readJson(SCHEDULE_FILE, {})?.last || ""].sort().pop();
+    const due = opt("force") ? { due: true, month: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7) } : investorDue({ round, host, lastSync });
+    month = due.month;
+    if (!due.due) {
+      writeJson(INVESTOR_FILE, { month, doneAt: round?.month === month && round?.doneAt ? round.doneAt : local.month === month ? local.doneAt || "" : "", nextAt: new Date(Date.now() + 30 * 60e3).toISOString() });
+      return `Chủ đầu tư: chưa tới lượt (${due.why})`;
+    }
+    if (round?.month !== month) round = { month, tried: {} };
+    // Khoá hai máy: ghi tên máy + hạn, đọc lại; máy khác ghi đè trước thì nhường.
+    const leaseUntil = new Date(Date.now() + budget + 10 * 60e3).toISOString();
+    await post([{ coll: "investorround", id: "current", data: { ...round, host, leaseUntil, startedAt: now() } }]);
+    await new Promise((r) => setTimeout(r, 3000));
+    const back = await doc("investorround", "current");
+    if (back?.host !== host) return `Chủ đầu tư: máy ${back?.host} đang làm, nhường`;
+    round = back;
+    const have = Object.fromEntries((await allDocs("investor")).map((d) => [d.id, d.data]));
+    const refreshDays = Number(process.env.GENBID_INVESTOR_REFRESH_DAYS || 0);
+    targets = investorTargets(await investorCodes(), have, { refreshDays, tried: round.tried || {} });
+  }
+  const tried = { ...(round?.tried || {}) }, rows = [], lines = [];
+  let stop = "", done = 0, missing = 0, failed = 0, streak = 0, i = 0;
+  if (targets.length) {
+    const { ctx, page } = await openBrowser();
+    const seen = [];
+    page.on("response", async (r) => {
+      const u = r.url();
+      if (!/muasamcong\./.test(u)) return;
+      // Chỉ trang và lời gọi dữ liệu (ảnh / tệp tĩnh lỗi không phải bị chặn).
+      if ([401, 403, 429].includes(r.status()) && ["document", "xhr", "fetch"].includes(r.request().resourceType())) { stop ||= `muasamcong trả HTTP ${r.status()}`; return; }
+      if (!/\/services\//.test(u)) return;
+      try { seen.push({ url: u, body: await r.json() }); } catch {}
+    });
+    try {
+      for (; i < targets.length; i++) {
+        if (stop || Date.now() - start > budget) break;
+        // Không chen Sync / Lấy tệp: có yêu cầu web đang chờ thì dừng, lượt sau làm tiếp.
+        if (!sample && i && i % 4 === 0) {
+          const s = await apiGet("?kind=sync").catch(() => null), f = await pendingFiles().catch(() => []);
+          if (s?.pending || f.length) { lines.push("nhường Sync / Lấy tệp"); break; }
+        }
+        const code = targets[i];
+        try {
+          const d = await investorOne(page, seen, code);
+          if (stop) break;
+          if (d.notFound) missing++; else done++;
+          rows.push({ coll: "investor", id: code, data: d });
+          if (dry) log(`  ${code}: ${JSON.stringify(d)}`);
+          streak = 0;
+        } catch (e) {
+          if (e instanceof SiteStop) { stop = e.message; break; }
+          if (stop) break;
+          failed++; streak++;
+          tried[code] = `${now()} ${String(e.message).split("\n")[0].slice(0, 120)}`;
+          log(`  ${code}: lỗi ${tried[code]}`);
+          if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
+        }
+        if (!dry && rows.length >= 20) await post(rows.splice(0));
+        await page.waitForTimeout(INVESTOR_GAP_MS);
+      }
+    } finally { await ctx.close().catch(() => {}); }
+  }
+  if (!dry && rows.length) await post(rows.splice(0), { retry: 2 });
+  const left = targets.length - done - missing - failed;
+  if (!sample && !dry) {
+    const finished = !stop && left <= 0;
+    await post([{ coll: "investorround", id: "current", data: { ...round, month, host, tried, leaseUntil: now(), lastRunAt: now(),
+      ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : {}) } }]);
+    // Bị chặn (xác minh, 401 / 403 / 429): máy này thôi thử trong 12 giờ.
+    writeJson(INVESTOR_FILE, { month, doneAt: finished ? now() : "", nextAt: stop ? new Date(Date.now() + 12 * 3600e3).toISOString() : "" });
+  }
+  return `Chủ đầu tư${month ? ` ${month}` : ""}: ${targets.length} mã cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
+}
+
 // ---------- main ----------
 (async () => {
   let summary, code = 0;
-  const locked = cmd === "sync" || cmd === "files" || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
+  const locked = cmd === "sync" || cmd === "files" || (cmd === "investors" && !opt("dry")) || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
   if (locked && !takeLock()) { console.log("SUMMARY: Một lượt worker khác đang chạy (tệp khoá còn mới)."); process.exit(4); }
   try {
     if (cmd === "sync") summary = await runSync();
     else if (cmd === "files") summary = await runFiles();
     else if (cmd === "lamro") summary = await runLamro();
     else if (cmd === "history") summary = await runHistory();
+    else if (cmd === "investors") summary = await runInvestors();
     else if (cmd === "history-config") summary = await runHistoryConfig();
     else if (cmd === "specs") summary = await runSpecs();
     else if (cmd === "specs-plan") { // check, no Claude, nothing posted: how Chương V is split in parts (--key K | --file F); --fake F.json = answers of the parts (array) to join

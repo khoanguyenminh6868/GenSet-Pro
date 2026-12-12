@@ -1,7 +1,7 @@
 name: thu-cdt (nhánh thử, không merge)
 
-# Đọc MẪU vài chủ đầu tư trên trang công khai muasamcong để biết cấu trúc trang (PR B màn Chủ đầu tư, điều phối 12/12/2026).
-# Chỉ đọc, không ghi Supabase, không secret. Chỉ chạy khi push nhánh này.
+# Đọc MẪU vài chủ đầu tư trên trang công khai muasamcong bằng chính mã bot (genbid-sync.js investors --codes … --dry):
+# chỉ đọc, không đọc / ghi web (Supabase), không secret. Chỉ chạy khi push nhánh này. PR B màn Chủ đầu tư (điều phối 12/12/2026).
 on:
   push:
     branches: ['claude/thu-cdt-muasamcong']
@@ -13,14 +13,16 @@ jobs:
   sample:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env:
-      OUT: out
-      DELAY: '6'
-      NAMES: '0100109106|Bệnh viện Mắt Huế|Cục Dự trữ Nhà nước'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm i --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
-      - run: xvfb-run -a node thu-cdt/sample.mjs
+      - run: npm ci --omit=dev
+        working-directory: bot/genbid-hsmt
+      - name: Đọc mẫu 5 mã (một mã không tồn tại)
+        env:
+          GENBID_ROOT: ${{ runner.temp }}/root
+        run: |
+          mkdir -p "$GENBID_ROOT"
+          xvfb-run -a node bot/genbid-hsmt/genbid-sync.js investors --dry --codes 0100109106,z000055565,0105470482,2601162707,0000000001
