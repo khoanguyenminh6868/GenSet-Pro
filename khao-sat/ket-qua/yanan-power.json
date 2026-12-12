@@ -1,0 +1,84 @@
+{
+ "id": "yanan-power",
+ "at": "2026-12-12T08:22:11.743Z",
+ "sites": [
+  "https://www.yanan-motor.com/"
+ ],
+ "models": 447,
+ "have": {
+  "model": 447,
+  "power": 443,
+  "fuel": 22
+ },
+ "perSite": [
+  {
+   "site": "https://www.yanan-motor.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 134,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 26,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 150,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.yanan-motor.com/125kW-261kWh-Outdoor-BESS-pd120694738.html",
+   "name": "125kW/261kWh Outdoor BESS",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.yanan-motor.com/C-28-200-kVA-dc295155.html",
+   "name": "C 0 - 200 kVA - Fujian Yanan Power Group",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage"
+   ]
+  },
+  {
+   "url": "https://www.yanan-motor.com/C-28-200-kVA-dc295155-p2.html",
+   "name": "C 0 - 200 kVA - Fujian Yanan Power Group",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage"
+   ]
+  }
+ ],
+ "status": {
+  "200": 134,
+  "404": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 172,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 873,
+ "productFieldPages": {
+  "genset_type": 26,
+  "voltage": 26,
+  "power": 24
+ },
+ "stopped": false,
+ "minutes": 3,
+ "done": true
+}
