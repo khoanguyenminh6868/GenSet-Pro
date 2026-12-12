@@ -1,0 +1,77 @@
+name: Khao sat PDF NCC
+
+# Khảo sát (Khoa 12/12/2026): mỗi NCC trong khao-sat/ids.txt → khao-sat/ket-qua/<id>.json (trang sản phẩm, PDF, mẫu 3
+# tờ). CHỈ ĐỌC web, không đổi suppliers/, không lưu PDF vào repo. NCC đã xong (done: true) thì bỏ qua: đẩy lại / chạy
+# lại là chạy tiếp. Dùng bộ đọc site của nhánh fix/crawl-chia-luot (PR #1478) mà không sửa nó.
+on:
+  push:
+    branches: ['khao-sat/**']
+    paths: ['khao-sat/ids.txt', 'khao-sat/khao-sat-pdf.mjs', '.github/workflows/khao-sat-pdf.yml']
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: 'Số máy chạy song song'
+        required: false
+        default: '10'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: khao-sat-pdf-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          JOBS: ${{ github.event.inputs.jobs || '10' }}
+        run: |
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const ids = fs.readFileSync("khao-sat/ids.txt", "utf8").split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
+            const done = (id) => { try { return JSON.parse(fs.readFileSync(`khao-sat/ket-qua/${id}.json`, "utf8")).done; } catch { return false; } };
+            const left = ids.filter((id) => !done(id)), n = Math.max(1, Math.min(Number(process.env.JOBS) || 10, 20, left.length));
+            const chunks = Array.from({ length: n }, (_, i) => left.filter((_, j) => j % n === i).join(" ")).filter(Boolean);
+            console.log(`${ids.length} NCC, còn ${left.length}, ${chunks.length} máy`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `chunks=${JSON.stringify(chunks)}\n`);
+          '
+
+  survey:
+    needs: plan
+    if: needs.plan.outputs.chunks != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bộ đọc site của PR 1478 (không sửa)
+        uses: actions/checkout@v4
+        with:
+          ref: fix/crawl-chia-luot
+          path: pr1478
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: poppler (pdfinfo, pdffonts, pdftotext)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Khảo sát
+        run: timeout 330m node khao-sat/khao-sat-pdf.mjs --lib pr1478/suppliers --out khao-sat/ket-qua --all-min 280 --site-min 100 ${{ matrix.chunk }} || true
+      - name: Ghi kết quả về nhánh
+        if: always()
+        run: |
+          git config user.name "genbid-khao-sat[bot]"
+          git config user.email "genbid-khao-sat@users.noreply.github.com"
+          git add khao-sat/ket-qua
+          git diff --cached --quiet && { echo "Không có gì mới."; exit 0; }
+          git commit -q -m "Khảo sát PDF: ${{ matrix.chunk }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 7)); done
+          exit 1
