@@ -44,7 +44,9 @@ test("ranh giới theo mã: phần đọc từng NCC không đọc trạng thái
   // đọc, không nằm trong phần đọc từng NCC.
   // makeKeyed (Q1 soát #1369, Khoa 08/12/2026): bảng tra dựng lười từ HẰNG MODEL_MAKES_LIST + MAKE_KEYED_SUPPLIERS + keyOf, chỉ
   // `builder` (dựng khoá, sau phần đọc từng NCC) và `modelMakeOf` đọc.
-  assert.deepEqual(lets, ["fuelEngineKeys", "engineCellCodes", "modelMakes", "makeKeyed"]);
+  // encRead (tran-vo-du-hai-ban, 12/12/2026): cờ của lượt đọc thứ hai trong CHÍNH một lần gọi fromSupplier (bật, đọc lại cùng NCC,
+  // tắt trong finally); ngoài lần gọi đó luôn false, không mang gì từ NCC này sang NCC khác.
+  assert.deepEqual(lets, ["encRead", "fuelEngineKeys", "engineCellCodes", "modelMakes", "makeKeyed"]);
   assert.ok(!reading.includes("modelMakeOf("), "MODEL_MAKES chỉ áp khi gộp model (`finish`)");
   assert.ok(!reading.includes("makeKeyedOf("), "khoá theo NCC của MODEL_MAKES chỉ ở builder");
   const maps = [...SRC.matchAll(/^  const (\w+) = new (?:Map|WeakMap)\(\);/gm)].map((m) => m[1]);

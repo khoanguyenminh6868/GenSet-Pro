@@ -2,7 +2,7 @@
 // #nha-thau, #nha-cung-cap, #dong-co. Màn mở từ link là một bước của Back: bấm sang màn khác rồi Back về lại màn đó,
 // Back nữa về danh sách gói, Back nữa vẫn ở trang (quy tắc Khoa 04/11: Back / quẹt luôn về màn hình trước đó).
 // Trước W2, navTap() lần chạm đầu chỉ đẩy bước "trang chủ" nên Back đầu tiên đóng luôn màn mở từ link.
-import { test, expect, SEED, RICH, openApp } from "./fixtures.mjs";
+import { test, expect, SEED, RICH, openApp, invAt } from "./fixtures.mjs";
 
 const tender = (k) => SEED.colls.feed.current.tenders.find((t) => t.notifyNo === k) || SEED.colls.bidhist[k];
 const INV = ["IB2500258586", "IB2500313344", "IB2600241796"];
@@ -28,13 +28,13 @@ const LINKS = [
     hash: "#goi/" + RICH,
     at: async (page) => { await expect(page.locator("#drawer")).toHaveClass(/\bopen\b/); await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName); },
     step: (page) => page.locator("#dbody [data-invopen]").first().click(),
-    next: (page) => expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName),
+    next: (page) => invAt(page, tender(RICH).investorName),
   },
   {
     name: "#cdt/<tên> → một gói",
     hash: "#cdt/" + encodeURIComponent(INVESTOR),
-    at: (page) => expect(page.locator("#dtitle")).toHaveText(INVESTOR),
-    step: (page) => page.locator(`#dbody .lrow[data-openkey="${INV[0]}"]`).click(),
+    at: (page) => invAt(page, INVESTOR),
+    step: (page) => page.locator(`#invBody [data-invtender="${INV[0]}"]`).first().click(),
     next: (page) => expect(page.locator("#dtitle")).toHaveText(tender(INV[0]).bidName),
   },
   {
@@ -94,7 +94,7 @@ for (const device of ["máy tính", "điện thoại"]) {
       await page.locator('#dtabs [data-dt="analysis"]').click();
       await page.locator('#dtabs [data-dt="info"]').click();
       await page.locator("#dbody [data-invopen]").first().click();
-      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).investorName);
+      await invAt(page, tender(RICH).investorName);
       await page.goBack();
       await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
       await page.goBack();
