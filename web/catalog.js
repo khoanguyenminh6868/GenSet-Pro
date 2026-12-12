@@ -3633,6 +3633,122 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 1, pauway-tianjin (pauway.cn, "wp-content/themes/PAUWAY/pdf/<set>.pdf"): two layouts of Chinese sheets, one reader.
+  //   "发电机组 / 技术参数表" (PWC, PWY, PWP, PWM, PWS…): head "| 型号：PWC1000 | 400V丨50Hz丨1500RPM", "| 发动机 | 康明斯",
+  //     "| 发电机 | 利莱森玛", "| KTA38-G2A | TAL A49 E" (engine | alternator), "| PRP | 730kW", "| ESP | 800kW", "| 主用功率 |
+  //     912kVA", "| 备用功率 | 1000kVA"; labels "发动机规格", "制造商 / 型号", "缸径×冲程", "100%（主用功率）负载燃油消耗"…
+  //   "柴油发电机组" (PWSC, SDEC engines, PAUWAY alternators): head "| 基本功率 | 720kW", "| 备用功率 | 800kW", "| 900kVA |
+  //     1000kVA"; labels "发动机参数", "制造商&型号", "缸径x行程", "燃油消耗@ 100%主用功率"…
+  // Both: the ratings row of the head's voltage "| 400/230 | 50 | 3 | 0.8 | 1446 | 730kW | 800kW" (V, Hz, phases, PF, 最大电流,
+  // prime kW, standby kW: it must give the head's kW), the open build's size ("标准配置（开式）" / "标准型": "外形尺寸：4375×
+  // 2060×2445mm", "重量：7215kg"; 静音型 / 静音箱 "N/A" and the 20 ft container sizes not read). Not read: the level "基本功率"
+  // (the sheet does not say it is the prime power: only standby is read for PWSC), "进气系统 | 空气滤清器 & …" of the air section
+  // (the second 进气系统 line, not the aspiration), "燃气量（L/S）" (not said to be air), "供油方式 | 电子调速" (a fuel supply label
+  // holding a governing word), the controller (the function list names "PEC6.12" only for some functions).
+  SHEET_FORMATS.push({ supplierId: "pauway-tianjin", format: "pauway", parts: true, title: /^Datasheet: PW[A-Z]*\d\S*$/ });
+  SHEET_PICK.pauway = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    // Layout A / B by the sheet's own engine heading ("| 发动机规格 | …" / "| 发动机参数 | …"), not by the title lines "发电机组" /
+    // "技术参数表" / "柴油发电机组": those are not kept (a quote must be ≥ 8 characters, verify.mjs), the rows start at the head line.
+    const A = L.some((l) => /^\| 发动机规格 \| /.test(l)), B = L.some((l) => /^\| 发动机参数 \| /.test(l));
+    if (A === B) return null;
+    const gi = L.findIndex((l) => /^\| 型号：PW[A-Z]*\d\S* \| \d{3}V丨(50|60)Hz丨\d{4}RPM$/.test(l));
+    if (gi < 0 || L.slice(0, gi).some((l) => l.startsWith("|"))) return null;
+    const head = cellsOf(L[gi]), hm = head[1].match(/^(\d{3})V丨(50|60)Hz丨(\d{4})RPM$/);
+    o.genset = head[0].replace(/^型号：/, ""); o.freq = +hm[2]; o.setLine = L[gi];
+    keep(gi);
+    // Every page repeats the head line: all must name the same set.
+    if (L.some((l) => /^\| 型号：/.test(l) && cellsOf(l)[0] !== head[0])) return null;
+    const end = keep(L.findIndex((l) => /^规格如有变更/.test(l))), H = (re) => { const i = L.findIndex((l, k) => k < end && re.test(l)); return i >= 0 ? i : -1; };
+    const fig = (i, unit) => { const m = i >= 0 ? (cellsOf(L[i])[1] || "").match(new RegExp(`^(\\d+(?:\\.\\d+)?)${unit}$`)) : null; return m ? +m[1] : null; };
+    // Power: the head's kW / kVA and the ratings row's kW (columns 主用功率 | 备用功率, or 基本功率 | 备用功率). A level's kW is the
+    // row's, else the head's ("| PRP | NA", "| PRP | 40W": the row's "40kW"); both written and different → the level is left out.
+    // The kVA only from the head ("| 主用功率 | 912kVA", "| 备用功率 | 1000kVA"; B: "| 900kVA | 1000kVA" under 基本功率 | 备用功率).
+    const ri = L.findIndex((l) => { const c = cellsOf(l); return l.startsWith("|") && c.length === 7 && c[0].startsWith(hm[1] + "/") && /^(50|60)$/.test(c[1]); });
+    const rc = ri >= 0 ? cellsOf(L[ri]) : null, kw = (x) => { const m = String(x || "").match(/^(\d+(?:\.\d+)?)kW$/i); return m ? +m[1] : null; };
+    const level = (name, headKW, headKVA, rowKW) => {
+      const hk = headKW >= 0 ? fig(headKW, "kW") : null, kva = headKVA;
+      if (hk != null && rowKW != null && hk !== rowKW) { o.notes.push(["首页功率与额定参数行不同", "power", `${name}: ${hk} / ${rowKW}`]); return null; }
+      const k = rowKW ?? hk;
+      if (k == null || kva == null) return null;
+      if (headKW >= 0 && hk != null) keep(headKW);
+      return { kW: k, kVA: kva };
+    };
+    const iPA = H(/^\| 主用功率 \| \d/), iSA = H(/^\| 备用功率 \| \d/), iSA2 = H(/^\| 主用功率 \| 备用功率 \| \d/);
+    const kvaAt = (i, k = 1) => { const m = i >= 0 ? (cellsOf(L[i])[k] || "").match(/^(\d+(?:\.\d+)?)kVA$/i) : null; return m ? +m[1] : null; };
+    let prime = null, standby = null;
+    const rowOk = rc && +rc[1] === o.freq;
+    if (A) {
+      prime = level("prime", H(/^\| PRP \| /), kvaAt(iPA), rowOk ? kw(rc[5]) : null);
+      standby = level("standby", H(/^\| ESP \| /), iSA >= 0 ? kvaAt(iSA) : kvaAt(iSA2, 2), rowOk ? kw(rc[6]) : null);
+      if (prime) keep(iPA); if (standby) keep(iSA >= 0 ? iSA : iSA2);
+    } else {
+      const ie = H(/^\| 备用功率 \| \d/), kv = H(/^\| \d+(\.\d+)?kVA \| \d+(\.\d+)?kVA$/), c = kv >= 0 ? cellsOf(L[kv]) : [];
+      if (kv === ie + 1 && c.length === 2 && parseFloat(c[0]) < parseFloat(c[1])) { standby = level("standby", ie, parseFloat(c[1]), rowOk ? kw(rc[6]) : null); if (standby) keep(kv); }
+    }
+    if (ri >= 0 && rowOk && (prime || standby || !o.notes.length)) {
+      keep(ri);
+      // The column headers as the sheet writes them (B writes "项数" for 相数).
+      o.specs.push({ key: "voltage", label: "电压 V", value: rc[0] }, { key: "phase", label: A ? "相数" : "项数", value: rc[2] }, { key: "pf", label: "功率因数", value: rc[3] }, { key: "current", label: "最大电流", value: rc[4], unitCell: "A" });
+    }
+    o.power = {};
+    if (prime) o.power.prime = prime;
+    if (standby) o.power.standby = standby;
+    // Engine / alternator models of the head: "| KTA38-G2A | TAL A49 E" under "| 发动机 | 康明斯" "| 发电机 | 利莱森玛".
+    const ei = H(/^\| 发动机 \| /), ai = H(/^\| 发电机 \| /);
+    if (ei >= 0 && ai === ei + 1 && L[ai + 1] && cellsOf(L[ai + 1]).length === 2) {
+      const [em, am] = cellsOf(L[ai + 1]);
+      o.headEngine = em; o.alt = { model: am, brand: cellsOf(L[ai])[1], specs: [] };
+      keep(ei); keep(ai); keep(ai + 1);
+    }
+    const S = [[/^\| (发动机规格|发动机参数) \| /, "engine"], [/^燃油系统$/, "engsys"], [/^(发电机规格|发电机参数)$/, "alternator"],
+      [/^(发电机组数据|发电机组性能参数)$/, "genset"], [/^(控制功能|控制系统功能)$/, null], [/^WAY TO$/, null]];
+    const D = [
+      ["engine", "engPower", /^主用功率$/, "prime"], ["engine", "engPower", /^备用功率$/, "standby"], ["engine", "speed", /^(额定转速|转速)（r\/min）$/],
+      ["engine", "cyl", /^(气缸数|缸数)$/], ["engine", "asp", /^(进气系统|进气方式)$/], ["engine", "gov", /^调速器类型$/],
+      ["engine", "bore", /^(缸径×冲程|缸径x行程)$/], ["engine", "disp", /^排量$/], ["engine", "compr", /^压缩比$/],
+      ["engsys", "exhFlow", /^(排气流量|排烟量)（L\/S）$/], ["engsys", "exhTemp", /^(排气温度|排烟温度)（℃）$/],
+      ["engsys", "backPress", /^(最大背压|最大允许排气背压)（kPa）$/], ["engsys", "intakeAir", /^燃烧空气流量（L\/S）$/],
+      ["engsys", "oil", /^(机油总容量|机油容量)（L）$/], ["engsys", "coolant", /^冷却液容量\(L\)$/], ["engsys", "cooling", /^冷却方式$/],
+      ["alternator", "eff", /^(发电机效率|效率)\(%\)$/], ["alternator", "bearing", /^轴承数$/], ["alternator", "ip", /^防护等级$/],
+      ["alternator", "altitude", /^(海拔|海拔要求)$/], ["alternator", "excit", /^励磁方式$/], ["alternator", "insul", /^(绝缘等级\/温升|绝缘等级\/温升等级)$/],
+      ["alternator", "thf", /^(THF|电话谐波系数THF)$/],
+      ["genset", "vAdjust", /^(电压设定范围|电压整定范围)$/],
+    ].map(([part, key, label, tag]) => ({ part, key, label, tag }));
+    // The unit of a label cell ("排气流量（L/S）", "冷却液容量(L)") is the figure's: the label carries it, spec-norm reads it there.
+    o.specs.push(...sheetLabels(L, D, S, keep, o.notes));
+    // Fuel: "| 100%（主用功率）负载燃油消耗 | 203g/kWh | 198.8L/h": the L/h cell.
+    for (const [key, load] of [["fuel", "100"], ["fuel75", "75"], ["fuel50", "50"]]) {
+      const i = L.findIndex((l) => new RegExp(`^\\| (${load}%（主用功率）负载燃油消耗|燃油消耗@ ${load}%主用功率) \\| `).test(l));
+      const c = i >= 0 ? cellsOf(L[i]) : [];
+      if (c.length === 3 && /^\d+(\.\d+)?L\/h$/.test(c[2])) { keep(i); o.specs.push({ key, label: c[0], value: c[2] }); }
+    }
+    // Engine make + model: "| 制造商 / 型号 | 康明斯 KTA38-G2A", "| 制造商 / 型号 | 康明斯 | 4BTA3.9-G2", "| … | YC6A245-D30",
+    // "| … | MTU-12V2000G65S", "| 制造商&型号 | 上柴 6KTAA25-G320": the model is the head's engine cell when the cell ends with it
+    // (the make is what stands before, "-" or a space dropped); no head engine: a last word with a digit, the make before it.
+    const mi = L.findIndex((l) => /^\| (制造商 \/ 型号|制造商&型号) \| /.test(l));
+    if (mi >= 0) {
+      const cell = cellsOf(L[mi]).slice(1).join(" "), he = o.headEngine;
+      let brand = null, model = null;
+      if (he && cell.endsWith(he)) { model = he; brand = cell.slice(0, -he.length).replace(/[\s-]+$/, "") || null; }
+      else if (!he) { const m = cell.match(/^(?:(\S+?)[\s-])?([A-Z0-9][A-Z0-9.\-/]*\d[A-Z0-9.\-/]*)$/i); if (m) { brand = m[1] || null; model = m[2]; } }
+      if (model) { o.brand = brand || ""; o.engine = model; o.line = L[mi]; keep(mi); }
+      else o.notes.push(["首页发动机与规格页不同", "engine", `${he} / ${cell}`]);
+    }
+    // Sizes of the open build (the two PDF columns run together: the cells are found in the lines of the block).
+    const oi = L.findIndex((l) => /^(标准配置（开式）|标准型)$/.test(l));
+    let i = oi + 1;
+    for (; oi >= 0 && i < L.length && !/^(静音型|静音箱|选配|可选配置|集装箱型|标准20尺普柜)$/.test(L[i]); i++) {
+      for (const c of L[i].startsWith("|") ? cellsOf(L[i]) : [L[i]]) {
+        const dm = c.match(/^(?:外形)?尺寸：(\d+×\d+×\d+)mm$/), wm = c.match(/^重量：(\d+(?:\.\d+)?)kg$/);
+        if (dm) { keep(i); o.specs.push({ key: "dims", label: c.split("：")[0], value: `${dm[1]}mm`, build: "open" }); }
+        if (wm) { keep(i); o.specs.push({ key: "weight", label: "重量", value: `${wm[1]}kg`, build: "open" }); }
+      }
+    }
+    if (oi >= 0) { keep(oi); keep(i); }
+    o.rows = rows();
+    return o;
+  };
   // Source numbers of the crawl (suppliers/CLAUDE.md "Số nguồn"): product pages 101–999 then 10001–19999, datasheets
   // 1001–1999 then 20001–29999. The same ranges as isPageNo / isSheetNo of suppliers/crawl-specs.mjs (this file runs in
   // the browser too, so it has its own copy; crawl-so-tran.test.mjs checks both agree on every number).
