@@ -33,9 +33,12 @@ jobs:
       - name: poppler + xpdf (pdftotext -table)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null
-          for v in 4.05 4.04; do curl -fsSL "https://dl.xpdfreader.com/xpdf-tools-linux-$v.tar.gz" -o /tmp/x.tgz && break; done
+          set -e
+          url=$(curl -fsSL https://www.xpdfreader.com/download.html | grep -o 'https://dl.xpdfreader.com/xpdf-tools-linux-[0-9.]*\.tar\.gz' | head -1)
+          echo "xpdf: $url"
+          curl -fsSL "$url" -o /tmp/x.tgz
           tar -xzf /tmp/x.tgz -C /tmp && sudo cp /tmp/xpdf-tools-linux-*/bin64/pdftotext /usr/local/bin/pdftotext-xpdf
-          pdftotext-xpdf -v 2>&1 | head -2
+          pdftotext-xpdf -v 2>&1 | head -2 | grep -i -q "xpdf\|glyph" || { echo "không có xpdf"; exit 1; }
       - name: Tải + tách chữ
         run: timeout 330m node pdf-dot-1/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 || true
       - name: Ghi chữ về nhánh

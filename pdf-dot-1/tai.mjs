@@ -18,7 +18,11 @@ const out = path.join("pdf-dot-1", "text", id);
 fs.mkdirSync(out, { recursive: true });
 const links = fs.readFileSync(`pdf-dot-1/links/${id}.tsv`, "utf8").split(/\r?\n/).filter(Boolean).map((l) => l.split("\t")[0]);
 const idxFile = path.join(out, "_index.tsv");
-const done = new Set(fs.existsSync(idxFile) ? fs.readFileSync(idxFile, "utf8").split("\n").filter(Boolean).map((l) => l.split("\t")[0]) : []);
+// Đã xong = đã tách chữ (200) hoặc robots cấm; lỗi tải / tách thì thử lại lượt sau. Dòng cũ của tờ thử lại được viết lại.
+const old = fs.existsSync(idxFile) ? fs.readFileSync(idxFile, "utf8").split("\n").filter(Boolean) : [];
+const keep = old.filter((l) => ["200", "robots"].includes(l.split("\t")[1]));
+fs.writeFileSync(idxFile, keep.map((l) => l + "\n").join(""));
+const done = new Set(keep.map((l) => l.split("\t")[0]));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const robots = new Map();
 async function allowed(u) {
