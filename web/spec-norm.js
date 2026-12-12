@@ -120,7 +120,10 @@
   }
   // Open / enclosed of a figure: its cell, label or unit cell; else the table title, but not when the header has columns
   // of both kinds (bobig "Open type (MM) | sounproof type (MM)" under a title "... For Home Canopy").
-  function encOf(L, V, H, ctx) {
+  // `spec.build`: the build catalog.js read from the header lines for a value of `encSpecs` (tran-vo-du-hai-ban, Khoa 12/12/2026:
+  // a two-tier header "Open Type | Silent Type" over "Dimension | Weight | Dimension | Weight"); only those values carry it.
+  function encOf(L, V, H, ctx, spec) {
+    if (spec && (spec.build === "open" || spec.build === "enclosed")) return spec.build;
     const e = enclosureIn(L, V, H);
     if (e) return e;
     if ((OPEN.test(ctx.headerText) || T_OPEN.test(ctx.headerText)) && (SILENT.test(ctx.headerText) || T_SILENT.test(ctx.headerText))) return null;
@@ -232,7 +235,7 @@
     if (/\blwa\b|sound\s*power/i.test(all)) r.cond.measure = "LwA";
     else if (/\blpa\b|sound\s*pressure|\blp\s*\d/i.test(all)) r.cond.measure = "LpA";
     const ld = loadsIn(all); if (ld.length === 1) r.cond.load = ld[0].v;
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc;
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc;
     if (r.cond.distance_m == null && !(r.cond.measure === "LwA")) miss(r, "distance");
     return r;
   }
@@ -255,7 +258,7 @@
     const order = m ? [m[1], m[2], m[3]].map((c) => (c === "M" ? "W" : c)) : null;
     if (order && new Set(order).size === 3) { r.dims = {}; order.forEach((c, i) => (r.dims[c] = n[i])); r.cond.order = order.join("×"); }
     else { r.dims = { asWritten: n }; miss(r, "order"); }
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
     if (/no\s*fuel\s*tank|without\s*(fuel\s*)?tank|不含油箱/i.test(V + " " + L)) r.cond.tank = "excluded";
     return r;
   }
@@ -281,7 +284,7 @@
     r.op = opOf(V);
     const basis = [[/gross|毛重/i, "gross"], [/\bnet\b|净重/i, "net"], [/\bdry\b|干重/i, "dry"], [/\bwet\b|operating|运行重量|湿重/i, "wet"]].filter(([re]) => re.test(all)).map(([, b]) => b);
     if (basis.length === 1) r.cond.basis = basis[0]; else miss(r, "basis");
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
     return r;
   }
 
@@ -665,7 +668,7 @@
     if (!r.unit) miss(r, "unit");
     if (/base|integrated|底座|日用/i.test(L + " " + V)) r.cond.type = "base";
     // Bồn của máy trần / có vỏ (Khoa 12/12/2026, them-truong-chuan: như kích thước, khối lượng): ô, nhãn, ô đơn vị, tên bảng.
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
     return r;
   }
 
@@ -833,6 +836,15 @@
     // catalog.js ROW_EXCEPTIONS `unsurespec` (gia-tri-sai, Khoa 24/11/2026): the source does not say whose figure this is
     // (googol "Weight (kg)": engine or set). The figure is read as written, but missing "confirm": nothing compares with it.
     if (spec.unconfirmed) miss(r, "confirm");
+    // catalog.js HEADING_KEYS `doubt` (sua-3-nhan-thong-so lượt 2, Khoa duyệt 12/12/2026): westinpower ghi "L/min" cho khí nạp, đơn vị nghi sai
+    // ở nguồn → "chưa đọc được": không số, không đơn vị, không quy đổi; đơn vị nguồn ghi giữ ở cond.unitWritten, chữ nguồn ở raw.
+    if (spec.unitDoubt) {
+      if (r.unit) r.cond.unitWritten = r.unit;
+      for (const k of ["num", "range", "options"]) delete r[k];
+      r.unit = null;
+      r.missing = r.missing.filter((m) => m !== "unit");
+      miss(r, "unitDoubt");
+    }
     if (!Object.keys(r.cond).length) delete r.cond;
     return r;
   }

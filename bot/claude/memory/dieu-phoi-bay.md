@@ -40,6 +40,8 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 
 ## Sổ, bot, kiểm tra trước khi báo Khoa
 - Mọi "Câu cần Khoa quyết" trong báo cáo phiên con, hay phiên `need_input`, phải trình Khoa trong tin báo kế tiếp; câu kỹ thuật em tự quyết thì cũng phải nói đã quyết gì (12/12 Khoa phải hỏi vì em tự trả lời và xếp 3 câu vào "việc sau" mà không báo).
+- Lời Khoa có hai cách hiểu (12/12 "1 tháng cập nhật 1 lần") → nói lại cách hiểu trong MỘT câu trước khi giao phiên; em đã giao sai phạm vi, phải đính chính phiên, sổ, bộ nhớ.
+- Test `suppliers/spec-readers.test.mjs` trên máy Khoa chạy > 10 phút: sửa nhỏ thì đẩy luôn cho CI kiểm, đừng chờ test máy rồi mới đẩy.
 - Phiên con kết luận "bị chặn" / "không làm được" → xem log và việc khác cùng giờ trước khi báo Khoa (12/12 báo sai "Keypower chặn GitHub Actions": cùng giờ OCR vẫn tải được, chạy lại đọc 5.000 trang). Trước khi xin Khoa tạo môi trường cloud mới: thử GitHub Actions.
 - Máy Khoa KHÔNG có Python (script `python` hỏng im); `sed` dùng `#` làm dấu ngăn hỏng khi nội dung có `#1478`. Sửa sổ / bộ nhớ bằng Edit hoặc script node.
 - Main đổi sau khi tạo worktree Backup → Backup kéo tệp cũ vào PR (12/12 #1479): `git merge origin/main`, xem `git diff --stat origin/main` chỉ còn tệp của mình rồi mới merge.
@@ -53,3 +55,4 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Bot Windows tắt mà không rõ ai tắt: thường là Khoa, KHÔNG tự bật.
 - `C:\Projects\GenSet Pro\CLAUDE.md` (ngoài repo) là bản chép do Install / Update-GenBidBot tạo; lệch tới lần update-bot kế (Khoa 30/11 bảo bỏ qua việc chép tay).
 - Thư mục `wt-*` Windows hay từ chối xoá: `cd` về checkout chính trước, `git worktree prune` là đủ.
+- **Kiểm web đã đăng nhập (12/12/2026):** Claude in Chrome, Edge máy kayenxps = deviceId `1db5f880-90d1-4135-8fcb-d2ae98ddd085` (1272 px, ĐÃ đăng nhập); máy KhoaMiniPC = `bcf1ad30-3025-466f-a19e-ce74d27626d9` (chưa đăng nhập). Tên "Browser 1 / 2" đổi theo lượt, kayenxps ngắt thì lệnh tự nhảy sang máy này: `list_connected_browsers` trước mỗi đợt. Sửa giao diện xong phải lăn chuột và mở gói rồi quay về trên bản thật, vì test xanh vẫn lọt lỗi không cuộn được (#1505). Vừa merge dữ liệu thì tab Tổ máy báo "đang được đăng lại": chờ Supplier publish, không phải lỗi.

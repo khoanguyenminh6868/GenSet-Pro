@@ -438,7 +438,17 @@ function extraPower(f, n, sp, r, dot) {
 // `geo` (K2): "bad" / "good" / null = dòng u tự mâu thuẫn hình học / tự khớp (geoRows của config-bot), chỉ truyền khi động cơ có
 // cả hai loại dòng; ghi theo NCC cho số xi lanh / dung tích (Bag.add).
 const GEO_FIELDS = new Set(["cylinders", "displacement"]);
-function addSpecs(bag, part, u, rows, audit, ctx, geo = undefined) {
+// `encSpecs` of a catalog record (tran-vo-du-hai-ban, Khoa duyệt 12/12/2026): the value of the other build (open / enclosed) that
+// the one-value reading `specs` leaves out, and the build of a value `specs` has whose own title names none (`same`: header lines
+// "Open Type | Silent Type" over "Dimension | Weight | …"). Only the standard reads them; `specs` stays what everyone else reads.
+export function withEnc(u) {
+  if (!u.encSpecs?.length) return u;
+  const tag = u.encSpecs.filter((x) => x.same), add = u.encSpecs.filter((x) => !x.same);
+  const specs = (u.specs || []).map((sp) => { const t = tag.find((x) => x.key === sp.key && x.label === sp.label && x.value === sp.value); return t ? { ...sp, build: t.build } : sp; });
+  return { ...u, specs: [...specs, ...add.map(({ same, ...x }) => x)] };
+}
+function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
+  const u = withEnc(u0);
   const norm = SN.normalizeRecord(u, rows);
   const nOf = new Map();
   for (const n of norm) { const k = `${n.key} ${n.raw.label} ${n.raw.value}`; if (!nOf.has(k)) nOf.set(k, n); }
@@ -889,7 +899,7 @@ export function standardOf(suppliers, opts = {}) {
       brandFields(bag, e);
       // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
       const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
-      for (const u of e.uses) if (u.specs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
+      for (const u of e.uses) if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
       // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
       if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key }, textOf);
