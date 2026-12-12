@@ -35,9 +35,12 @@ test("kaihua n104: P086T1-1 / P086T1 / P126T1 dưới 'Engine Model' là động
 });
 
 test("xingguang n107: P086TA / P158FE; zhengdian n108: P126T1-II (chữ ô nguồn)", () => {
-  const x = engines("xingguang-jiangsu", 107, 7).r;
-  assert.deepEqual(modelOfRow(x, lineWith("xingguang-jiangsu", 107, 7, "XG-132GF")), ["P086TA"]);
-  assert.deepEqual(modelOfRow(x, lineWith("xingguang-jiangsu", 107, 7, "XG-400GF")), ["P158FE"]);
+  // Trang jsxggx "韩国斗山大宇…" tìm theo tên trang (lượt cào thêm starlightgenset.com đánh số lại: n107 bảng 7 → n199 bảng 78).
+  const ti = cn("xingguang-jiangsu").specTables.findIndex((t) => /^韩国斗山大宇柴油发电机组系列/.test(t.title || "") && t.rows.some((l) => l.includes("XG-132GF")));
+  assert.ok(ti >= 0);
+  const xn = +cn("xingguang-jiangsu").specTables[ti].n, x = engines("xingguang-jiangsu", xn, ti).r;
+  assert.deepEqual(modelOfRow(x, lineWith("xingguang-jiangsu", xn, ti, "XG-132GF")), ["P086TA"]);
+  assert.deepEqual(modelOfRow(x, lineWith("xingguang-jiangsu", xn, ti, "XG-400GF")), ["P158FE"]);
   const z = engines("zhengdian-zhengzhou", 108, 7).r;
   assert.deepEqual(modelOfRow(z, lineWith("zhengdian-zhengzhou", 108, 7, "264GF1")), ["P126T1-II"]);
 });
