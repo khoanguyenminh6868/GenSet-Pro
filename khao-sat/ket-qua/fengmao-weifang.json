@@ -1,0 +1,1118 @@
+{
+ "id": "fengmao-weifang",
+ "at": "2026-12-12T10:32:53.962Z",
+ "sites": [
+  "https://www.enginedieselgenerator.com/"
+ ],
+ "models": 54,
+ "have": {
+  "model": 54,
+  "power": 54,
+  "dimensions": 54,
+  "weight": 54
+ },
+ "perSite": [
+  {
+   "site": "https://www.enginedieselgenerator.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 4000,
+   "left": 4015,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 1123,
+ "productPagesMatched": 863,
+ "ourModelsOnWeb": 54,
+ "tablePages": 862,
+ "pdf": [
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975074/50-60hz-commercial-diesel-generator-50-3000kw-with-water-cooling.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 373014
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40659698/300kva-240kw-weichai-diesel-generator-with-cummins-nta855-g1a-engine.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 485226
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40696693/35kw-35kva-45kva-yuchai-diesel-generator-silent-soundproof-genset-220-volt.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 418936
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058341/water-cooling-400kw-500-kva-doosan-generator-doosan-standby-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 330870
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361851/600kw-3-phase-open-type-diesel-generator-with-cummins-engine-and-140l-coolant-capacity.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 326313
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017061/3000rpm-trailer-mounted-water-pump-agricultural-irrigation-water-pump-10kw.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 379741
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41072994/modern-60kw-volvo-diesel-generators-open-frame-low-fuel-consumption.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 365011
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41075728/mitsubishi-sme-engine-shanghai-diesel-generators-1000kw-1100kw-open-type.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 432967
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41073789/ac-3-phase-120kw-150kva-shanghai-diesel-generators-with-sdec-sc7h230d2-engine.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 401469
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038613/ip23-liquid-cooled-diesel-generator-diesel-electric-generator-30kw-1000kw.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 396173
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017137/220-690v-container-diesel-generator-enclosed-diesel-generator-50-3000kw.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 402262
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41015453/customizable-30-1000kw-ac-3-phase-diesel-generator-diesel-emergency-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 378220
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017035/water-cooled-50kw-3-phase-diesel-generator-diesel-backup-power-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 353629
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016982/20kw-1000kw-open-type-diesel-generator-50hz-60hz-with-smartgen-controller.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 403215
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016991/electric-start-trailer-mounted-diesel-generator-37-5-kva-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 388340
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038826/electric-start-silent-running-diesel-generators-50hz-60hz-500-1000kw.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 381166
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41490965/3000kg-mobile-200kw-diesel-generator-set-with-smartgen-deepsea-controller.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 356611
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41075721/500kw-three-phase-ac-industrial-diesel-generator-500kva-genset.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 439428
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038966/shanghai-engine-3-phase-commercial-diesel-generator-500-800kw.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 396313
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41059046/flood-control-drainage-water-pump-unit-3000rpm-mobile-diesel-water-pumps-50hz.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 464509
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017080/comap-control-system-shanghai-diesel-generators-20kw-1000kw-low-fuel-consumption.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 361674
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038506/400v-230v-cummins-diesel-engine-generator-low-noise-with-stamford-alternator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 392103
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017009/10kw-electric-irrigation-water-pump-generator-set-fuel-diesel-energy-efficient.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 380781
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017047/1500-rpm-diesel-generators-with-cummins-engine-and-smartgen-control.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 402382
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058482/fixed-power-diesel-crusher-engine-water-pump-unit-low-noise-3000-rpm.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 402262
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975087/versatile-shanghai-generators-mobile-600kw-diesel-generator-multiple-applications.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 397021
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361884/3-phase-cooling-system-water-cooled-architecture-diesel-generator-open-type-for-exceptional-cooling-.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 356980
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361860/cummins-power-generation-36l-oil-capacity-140l-coolant-capacity-genset-open-type-for-industrial.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 303615
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038936/backup-diesel-generator-commercial-diesel-generator-200kw-open-frame.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 395603
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41015474/yellow-30-1200kw-diesel-generator-industrial-genset-iso9001-certified.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 372879
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016951/air-starting-100kw-open-type-diesel-generator-with-comap-control-system.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 374348
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40319504/sc33w1150d2-engine-800kw-shanghai-diesel-generators-set-6-cylinders.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 377950
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038729/efficient-automatic-low-noise-diesel-generator-500kw-1000kw-for-industrial.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 381498
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038450/industrial-grade-diesel-power-generator-set-ip23-100kw-diesel-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 388860
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074466/375kva-300kw-industrial-diesel-generator-soundproof-enclosed-water-cooled.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 382672
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016104/iso9001-approval-10kw-water-pump-unit-diesel-fueled-1000-600-800mm.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 385996
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038645/automatic-control-silent-diesel-generator-set-500-1000kw-air-water-cooled.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 432128
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016139/reliable-commercial-water-pumps-10kw-water-pump-set-diesel-powered.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 378114
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038922/shanghai-diesel-three-phase-generator-high-power-diesel-generator-500-800kw.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 391043
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975089/shanghai-powered-open-frame-diesel-generator-10kva-220v-low-fuel-consumption.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 401910
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016945/land-use-four-stroke-silent-dg-set-800kw-for-long-lasting-performance.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 392693
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41073785/energy-efficient-100kw-125-kva-industrial-generator-industrial-dg-sets.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 408387
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361755/smartgen-controller-diesel-power-generator-set-for-heavy-duty.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 340858
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975096/1500rpm-shanghai-diesel-generators.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 396662
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41073771/iso9001-open-type-diesel-generator-set-8kva-50kva-100kva-250kva-400kva-500kva.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 492911
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017103/100kw-water-pump-set-lower-noise-for-continuous-power-generation.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 385312
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975085/reliable-diesel-engine-generator-1500-1800rpm-with-electric-starting.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 387653
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038723/shanghai-engine-industrial-diesel-generator-set-500-800kw-1-year-warranty.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 393444
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41060298/yc6c1220l-d20-engine-800kw-1000-kva-dg-set-industrial-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 424708
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017011/300kw-shanghai-powered-industrial-diesel-generator-with-comap-control-system.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 392416
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41076202/320kw-400kva-open-type-diesel-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 416554
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975088/electric-starting-water-cooled-diesel-generator-50-3000-kw-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 391563
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017034/electric-air-starting-diesel-standby-generator-75kw-diesel-generator.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 401910
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058516/sturdy-diesel-engine-water-pump-set-weichai-water-pump-220volt.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 378836
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016969/ac-three-phase-commercial-diesel-generator-yuchai-powered-30-500kw.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 361835
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361894/cummins-digital-controller-open-type-diesel-generator-equipped-with-140l-coolant-and-36l-oil-capacit.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 383889
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975094/energy-efficient-diesel-home-standby-generator-50kw-3000kw-1-year-warranty.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 366619
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361862/digital-controller-open-type-diesel-generator-3-phase-brushless-alternator-for-heavy-duty-telecom-ap.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 303461
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975081/30kw-1500kw-big-power-diesel-generator-energy-efficient-easy-to-maintain.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 384697
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038785/iso-approval-550kw-shanghai-diesel-generators-12-cylinders-speed-1500-1800rpm.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 376019
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017165/1500rpm-1800rpm-shanghai-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 380794
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41059022/3000rpm-self-priming-diesel-water-pump.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 463673
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975065/energy-efficient-250kw-diesel-generators-312-5kva-mobile-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 389566
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038688/220v-415v-shanghai-diesel-generators-efficient-power-source-industrial-grade.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 363052
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41075715/ac-three-phase-silent-10kva-diesel-generator-100kva-electric-generator-water-cooled.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 421194
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016063/220v-voltage-diesel-powered-water-pump-unit-with-electric-start.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 336749
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038758/safety-low-noise-415v-diesel-generator-200kw-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 337609
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975093/6-cylinder-diesel-engine-generator-silent-diesel-generators-for-uninterrupted-power.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 400751
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016926/iso-220v-diesel-water-pump-unit-suitable-for-all-pumping-requirements.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 375875
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017136/yellow-diesel-irrigation-pump-water-pump-mobile-220volt-50hz.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 369367
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016168/electric-start-diesel-driven-water-pump-set-500kg-high-capacity.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 395380
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975062/water-cooled-shanghai-diesel-generators.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 376971
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038878/shanghai-sc9d310d2-engine-250kva-diesel-generator-set-240-380-400-415v.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 364197
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058672/anti-flood-mobile-water-pump-unit-200-cubic.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 342457
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016953/iso9001-certified-diesel-water-pump-generator-50hz-water-cooled.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 386346
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975075/low-noise-silent-running-diesel-generators-380v-400v-415v-440v-480v.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 391398
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016197/trailer-water-pump-unit-iso9001-certified.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 336947
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017109/reliable-shanghai-engine-open-type-diesel-generator-380v-400v-415v-440v-480v.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 363683
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017087/diesel-fueled-water-pump-unit-220v-voltage-50hz-frequency-multipurpose.pdf",
+   "kind": "catalogue",
+   "from": "page",
+   "noExt": false,
+   "size": 384797
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975082/fuel-efficient-shanghai-diesel-generators-120kw-150kw-170kw-water-cooled.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 385775
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361868/land-conditions-diesel-generator-for-construction-site-applications.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 417010
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038899/stable-800-kw-diesel-generator-1000kva-genset-customizable-settings.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 391408
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975080/deepsea-control-system-shanghai-diesel-generators-500kw-easy-to-maintain.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 382564
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41075690/4zt4-1-g21-engine-50kw-diesel-generators.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 450074
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038820/maximum-performance-shanghai-diesel-generators-75kw-84kva-containerized-genset.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 390141
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975078/20-1000-kw-shanghai-diesel-generators-380v-400v-with-electric-air-starting.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 406033
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058469/2000-cubic-mobile-water-pump-unit-16-inches-without-blockage-flood-control.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 432233
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058950/220v-flood-control-water-pump-unit-mobile-trailer-mounted-electric-start.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 416690
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058992/8-inch-300-cubic-self-priming-diesel-water-pump-unit-for-flood-control.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 426452
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058579/3000rpm-8-inch-diesel-water-pump-self-priming-diesel-pump-high-performance.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 424904
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058493/anti-flood-anti-drought-diesel-motor-water-pump-mobile-trailer-mounted.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 380748
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017028/water-cooled-engine-mobile-trailer-water-pump-unit-for-irrigation-firefighting.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 384643
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038689/220v-11000v-1500-rpm-silent-diesel-generator-compact-size-electric-start.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": 346032
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41017041/lightweight-irrigation-water-pump-unit-with-iso9001-certification-1-year-guarantee.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 379076
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/53361873/36l-oil-capacity-open-type-diesel-generator-with-water-cooled-cooling-system-and-brushless-alternato.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 359841
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41016988/energy-efficient-electric-start-water-pump-3000-rpm-water-pump-high-performance.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 386688
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40354831/400kw-weichai-engine-commercial-diesel-generator-500kva-three-phase-single-phase.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 350824
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038657/iso9001-cummins-100kw-diesel-generator-4-cylinder-diesel-generator-50hz-60hz.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 394733
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41075466/4zt4-1-g21-shanghai-diesel-generators-50kw-with-electric-self-starting-system.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 379239
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975097/fuel-efficient-diesel-fueled-generator-15kw-90kw-weichai-yangzhou-engine-powered.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 380572
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038793/20kw-2000kw-silent-power-generator-doosan-backup-generator-water-cooled.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 390363
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41072910/ac-three-phase-80kw-volvo-diesel-generators-excellent-fuel-efficient.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 367806
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41075302/water-cooled-electric-shanghai-generators-200kw-300-kva-diesel-generator.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 390055
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41060911/customization-silent-diesel-generator-125kva-100-kw-industrial-generator-yuchai-genset.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 429792
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41072989/low-emissions-volvo-commercial-generator-50-kw-mobile-generator-3phase.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 363727
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074853/80kw-1000kva-diesel-generators-home-dg-set-high-performance-long-term-use.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 434716
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41015430/fixed-installation-yuchai-generator-30kw-37-5kva-electrical-dg-set.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 362963
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41072886/250kw-volvo-diesel-generators-set-high-durability-low-emissions.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 337876
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074797/90kw-112-5kva-shanghai-diesel-generators-wp4d100e200-powered-220v-50hz.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 434696
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41058290/fixed-doosan-power-generator-800kva-650-kw-diesel-generator-three-phase.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 339357
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074513/20kw-300kw-350kw-400kva-shanghai-diesel-generators-for-mobile-power-applications.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 473104
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40696790/cummins-power-22kw-27-5kva-industrial-diesel-generator-for-telecom-towers.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 435654
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074425/iso9001-400kw-500kva-diesel-generator-110v-60hz-diesel-generator-lower-noise.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 344691
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40402197/water-cooled-doosan-diesel-generators-320kw-400kva-for-power-plant.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 456060
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41072991/iso9001-certified-180kw-volvo-diesel-generators-220-380v-277-480v.pdf",
+   "kind": "chung-chi",
+   "from": "product",
+   "noExt": false,
+   "size": 369612
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074371/shanghai-engine-300kw-diesel-generator-with-smartgen-deepsea-control-system.pdf",
+   "kind": "catalogue",
+   "from": "product",
+   "noExt": false,
+   "size": 368586
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41074325/robust-construction-100kw-shanghai-diesel-generators-easy-to-install.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 444336
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038936/backup-diesel-generator-commercial-diesel-generator-200kw-open-frame.pdf",
+   "kind": "to-may",
+   "from": "https://www.enginedieselgenerator.com/german/sale-41038936-backup-diesel-generator-commercial-diesel-generator-200kw-open-frame.html",
+   "size": 395603,
+   "pages": 5,
+   "producer": "Qt 4.8.7",
+   "creator": "wkhtmltopdf 0.12.6",
+   "fonts": 3,
+   "chars": 7833,
+   "perPage": 1567,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 1,
+   "fields": [
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "weight",
+    "phases",
+    "noise",
+    "power",
+    "voltage",
+    "current",
+    "overload",
+    "dimensions",
+    "frequency",
+    "power_factor",
+    "battery",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "weight",
+     "noise",
+     "dims",
+     "current",
+     "speed",
+     "pf",
+     "start",
+     "voltage",
+     "insul",
+     "oil",
+     "cyl"
+    ],
+    "producer": "Qt",
+    "sig": "afa46603"
+   }
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/41038450/industrial-grade-diesel-power-generator-set-ip23-100kw-diesel-generator.pdf",
+   "kind": "to-may",
+   "from": "https://www.enginedieselgenerator.com/portuguese/sale-41038450-industrial-grade-diesel-power-generator-set-ip23-100kw-diesel-generator.html",
+   "size": 388860,
+   "pages": 4,
+   "producer": "Qt 4.8.7",
+   "creator": "wkhtmltopdf 0.12.6",
+   "fonts": 3,
+   "chars": 7615,
+   "perPage": 1904,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "brand",
+    "standards",
+    "dimensions",
+    "voltage",
+    "frequency",
+    "fuel",
+    "genset_type",
+    "fuel_100",
+    "weight",
+    "phases",
+    "noise"
+   ],
+   "layout": {
+    "keys": [
+     "standards",
+     "dims",
+     "voltage",
+     "controller",
+     "excit",
+     "cooling",
+     "ip",
+     "weight",
+     "speed",
+     "insul"
+    ],
+    "producer": "Qt",
+    "sig": "044aabcd"
+   }
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/doc/40975074/50-60hz-commercial-diesel-generator-50-3000kw-with-water-cooling.pdf",
+   "kind": "catalogue",
+   "from": "https://www.enginedieselgenerator.com/sale-40975074-50-60hz-commercial-diesel-generator-50-3000kw-with-water-cooling.html",
+   "size": 373014,
+   "pages": 5,
+   "producer": "Qt 4.8.7",
+   "creator": "wkhtmltopdf 0.12.6",
+   "fonts": 3,
+   "chars": 8544,
+   "perPage": 1709,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "made_in",
+    "brand",
+    "standards",
+    "voltage",
+    "fuel_100",
+    "noise",
+    "dimensions",
+    "power",
+    "weight",
+    "genset_type",
+    "tank",
+    "phases"
+   ],
+   "layout": {
+    "keys": [
+     "cooling",
+     "standards",
+     "voltage",
+     "fuel",
+     "noise",
+     "dims",
+     "start",
+     "speed",
+     "runtime",
+     "weight",
+     "tank",
+     "cyl"
+    ],
+    "producer": "Qt",
+    "sig": "ba69c767"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.enginedieselgenerator.com/quality-41073063-500kw-cummins-qsk19-g4-open-diesel-generator",
+   "name": "",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "made_in",
+    "brand",
+    "standards",
+    "fuel_100",
+    "frequency",
+    "fuel",
+    "genset_type",
+    "noise",
+    "voltage",
+    "weight",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/sale-41015453-customizable-30-1000kw-ac-3-phase-diesel-generator-diesel-emergency-generator.html",
+   "name": "Customizable 30-1000kw AC 3 Phase Diesel Generator diesel emergency generator",
+   "rows": 32,
+   "matched": true,
+   "fields": [
+    "phases",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "power",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "dimensions",
+    "weight",
+    "overload",
+    "fuel_100",
+    "battery",
+    "breaker"
+   ]
+  },
+  {
+   "url": "https://www.enginedieselgenerator.com/sale-41016991-electric-start-trailer-mounted-diesel-generator-37-5-kva-diesel-generator.html",
+   "name": "Electric Start Trailer Mounted Diesel Generator 37.5 Kva Diesel Generator",
+   "rows": 32,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "made_in",
+    "brand",
+    "standards",
+    "phases",
+    "fuel",
+    "frequency",
+    "voltage",
+    "power_factor",
+    "dimensions",
+    "weight",
+    "overload",
+    "fuel_100",
+    "battery",
+    "breaker"
+   ]
+  }
+ ],
+ "status": {
+  "200": 4000
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 39,
+ "webNewExamples": [
+  "FM15GF",
+  "FM20GF",
+  "FM30GF",
+  "FM35GF",
+  "FM45GF",
+  "FM60GF",
+  "FM90GF",
+  "FM64GF",
+  "FM132GF",
+  "FM240GF",
+  "FM260GF",
+  "FM440GF"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "made_in": 279,
+  "brand": 88,
+  "standards": 198,
+  "fuel_100": 229,
+  "frequency": 1099,
+  "fuel": 47,
+  "genset_type": 473,
+  "noise": 332,
+  "voltage": 1048,
+  "weight": 146,
+  "power": 1010,
+  "phases": 179,
+  "power_factor": 97,
+  "dimensions": 719,
+  "overload": 9,
+  "battery": 47,
+  "breaker": 148,
+  "ambient": 152,
+  "current": 26,
+  "tank": 20,
+  "fuel_75": 16,
+  "fuel_50": 16
+ },
+ "stopped": false,
+ "minutes": 103,
+ "done": true
+}

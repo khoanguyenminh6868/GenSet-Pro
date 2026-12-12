@@ -1,0 +1,131 @@
+{
+ "id": "kaichen-jiangsu",
+ "at": "2026-12-12T09:22:42.670Z",
+ "sites": [
+  "https://www.kaichenpower.com/"
+ ],
+ "models": 260,
+ "have": {
+  "model": 260,
+  "power": 260,
+  "frequency": 216,
+  "voltage": 1,
+  "dimensions": 35,
+  "weight": 35,
+  "fuel": 1
+ },
+ "perSite": [
+  {
+   "site": "https://www.kaichenpower.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 2,
+   "fetched": 1571,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 607,
+ "productPagesMatched": 7,
+ "ourModelsOnWeb": 39,
+ "tablePages": 22,
+ "pdf": [],
+ "probes": 1,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.kaichenpower.com/perkins-diesel-generator/370kw-perkins-generator-set.html",
+   "name": "370KW Perkins Generator Set",
+   "rows": 43,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "phases",
+    "fuel_100",
+    "battery",
+    "frequency",
+    "power_factor",
+    "brand",
+    "overload",
+    "dimensions",
+    "weight"
+   ]
+  },
+  {
+   "url": "https://www.kaichenpower.com/volvo-diesel-generator/200kw-genset-power-plant.html",
+   "name": "200KW Genset Power Plant",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "fuel_100",
+    "noise",
+    "frequency",
+    "phases",
+    "dimensions",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.kaichenpower.com/cummins-diesel-generator/320kw-diesel-generator-sets.html",
+   "name": "320KW Diesel Generator Sets",
+   "rows": 10,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "voltage",
+    "power",
+    "fuel_100",
+    "frequency",
+    "phases",
+    "dimensions",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1571,
+  "404": 29
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "genset_type": 607,
+  "voltage": 607,
+  "power": 606,
+  "phases": 401,
+  "fuel_100": 164,
+  "battery": 31,
+  "frequency": 425,
+  "power_factor": 19,
+  "brand": 44,
+  "overload": 11,
+  "dimensions": 159,
+  "weight": 8,
+  "noise": 203,
+  "standards": 66,
+  "tank": 31,
+  "load_step": 8,
+  "breaker": 138,
+  "ambient": 12,
+  "fuel": 16,
+  "fuel_50": 7,
+  "fuel_75": 7,
+  "made_in": 33,
+  "current": 8,
+  "freq_regulation": 1,
+  "iso8528_class": 6
+ },
+ "stopped": false,
+ "minutes": 40,
+ "done": true
+}

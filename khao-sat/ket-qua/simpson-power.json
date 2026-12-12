@@ -1,0 +1,3780 @@
+{
+ "id": "simpson-power",
+ "at": "2026-12-12T10:02:51.181Z",
+ "sites": [
+  "http://www.simpsonpower.cn/"
+ ],
+ "models": 216,
+ "have": {
+  "model": 216,
+  "power": 214,
+  "fuel": 20,
+  "dimensions": 216
+ },
+ "perSite": [
+  {
+   "site": "http://www.simpsonpower.cn/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 152,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 31,
+ "productPagesMatched": 19,
+ "ourModelsOnWeb": 207,
+ "tablePages": 28,
+ "pdf": [
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E5%BA%94%E6%80%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E5%AE%B9%E9%87%8F%E7%9A%84%E8%AE%A1%E7%AE%97.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 386555
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E9%AB%98%E5%8E%9F%E5%9C%B0%E5%8C%BA%E7%94%B5%E6%B0%94%E8%AE%BE%E5%A4%87%E7%9A%84%E9%80%89%E6%8B%A9.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 95171
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0022D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0026D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0033D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0044D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0050D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0060D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0070D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0080D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0100D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0108D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0120D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0132D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0165D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0176D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0188D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0220D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0250D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0275D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0300D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0330D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0400D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0440D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0022D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0026D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0033D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0044D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0050D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0060D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0070D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0080D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0100D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0108D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0120D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0132D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0165D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0176D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0188D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0220D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0250D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0275D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0300D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0330D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0400D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0440D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0017D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0022D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 404"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0024D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0033D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "HTTP 403"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0044D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0050D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0064D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0090D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0100D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0110D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0132D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/SP0150D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/SP0160D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0220D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0275D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0011D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0017D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0026D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0035D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0040D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0052D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0070D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0080D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0082D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0088D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0120D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0132D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0154D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0176D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0220D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0280D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0022D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0033D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0044D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0050D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0060D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0070D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0080D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0100D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0108D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0120D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0132D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0165D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0176D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0188D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0220D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0250D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E5%BA%B7%E6%98%8E%E6%96%AF%E6%9C%BA%E7%BB%84/SP0275D-C.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0013D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0017D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0022D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0027D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0033D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0040D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0044D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0048D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0048D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0050D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0053D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0082D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%81%93%E4%BE%9D%E8%8C%A8%E6%9C%BA%E7%BB%84/SP0100D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0017D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0022D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0024D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0033D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0044D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0050D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0064D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0090D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0100D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0110D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0132D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0150D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0160D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0220D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0275D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0011D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0017D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0026D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0035D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0040D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0052D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0070D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0080D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0082D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0088D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0120D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0132D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0154D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0176D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0220D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0280D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0013D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0017D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0022D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0027D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0033D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0040D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0044D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0048D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0050D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0053D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0082D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0100D-D.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH1100D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH1210D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH1320D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH1450D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH1600D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH1800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH2000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH2200D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH2400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH2500D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH2650D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E9%AB%98%E5%8E%8B%E6%9C%BA%E7%BB%84/SPH2750D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1100D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1210D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1320D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1450D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1600D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2200D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2500D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2650D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2750D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP0600D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP0700D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1100D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1200D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1320D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1500D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1600D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1800D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP2000D-L1.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP2000D-L-A2.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0600D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0700D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1100D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1200D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1320D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1500D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1600D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1800D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2000D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/A2%EF%BC%89.pdf",
+   "kind": "khac",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP0700D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0300D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0330D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0352D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0400D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0440D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0500D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0550D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0660D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0710D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0800D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0880D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0560D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0660D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0720D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0825D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0920D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0440D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0520D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0560D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0635D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0700D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0900D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0352D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0440D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0400D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0440D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0528D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0528D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0572D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0640D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0640D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0704D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0800D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0880D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0300D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0330D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0352D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0400D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0440D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0500D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0550D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0660D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0710D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0800D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0880D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0560D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0660D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0720D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0825D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0920D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0440D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0520D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0560D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0635D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0700D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0900D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0352D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0440D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0400D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0528D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0572D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0640D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0704D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0800D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP0880D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0660D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0720D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0825D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP0920D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1000D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1100D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1200D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1250D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1320D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1680D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1760D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1800D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1000D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1100D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1200D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1250D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1320D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1680D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1760D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1800D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0440D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0520D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0560D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0635D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0700D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0900D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1100D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1210D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1320D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1450D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1600D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2200D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2500D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2650D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2750D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1100D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1210D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1320D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1450D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1600D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2200D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2500D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2650D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2750D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1200D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1320D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1500D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E8%8F%B1%E9%87%8D%E6%9C%BA%E7%BB%84/SP1600D-L.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1100D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1320D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1450D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1500D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1600D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1200D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1250D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1320D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1680D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SP1760D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1100D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1210D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1320D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1450D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1600D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1100D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1485D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1540D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1620D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1100D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1320D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1450D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1500D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1600D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1100D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1485D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1540D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1620D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0017D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0026D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0035D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0040D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0052D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0080D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0088D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0120D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0132D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0154D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0176D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0400D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0572D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP0704D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1100D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1485D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1540D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1620D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP1800D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP2000D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP1800D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SP2000D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP1800D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2000D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2200D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2400D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2500D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP2750D-U.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SP2000D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0024D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0033D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0044D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0050D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0064D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0090D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0100D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0110D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0132D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0150D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0160D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0220D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0275D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0330D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0352D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0400D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0440D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0500D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0550D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0660D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0710D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0800D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0880D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1100D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1450D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1500D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP1600D-Y.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH6500E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH8500E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH1110E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH3135E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH1130E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH3160E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH1160E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH3200E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH1180E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E6%B1%BD%E6%B2%B9%E6%9C%BA%E7%BB%84/SGH3300E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH6500E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH8500E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH1110E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH3135E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH1130E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH3160E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH1160E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH3200E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH1180E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SGH3300E.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH1100D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH1200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH1320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH1540D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH1620D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH1800D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E9%93%82%E9%87%91%E6%96%AF%E6%9C%BA%E7%BB%84/SPH2000D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1100D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1200D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1320D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1540D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1620D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1800D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2000D-P.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1100D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1200D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1320D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1680D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH1800D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E9%AB%98%E5%8E%8B%E4%B8%89%E8%8F%B1%E6%9C%BA%E7%BB%84/SPH2000D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1100D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1200D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1320D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1500D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1600D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1680D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH1800D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/SPH2000D-M.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": null
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0520D-U.pdf",
+   "kind": "to-may",
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/MTU%E6%9C%BA%E7%BB%84/SP0560D-U.pdf",
+   "kind": "to-may",
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://www.simpsonpower.cn/Upload/%E5%BA%94%E6%80%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E5%AE%B9%E9%87%8F%E7%9A%84%E8%AE%A1%E7%AE%97.pdf",
+   "kind": "khac",
+   "err": "fetch failed"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/704.aspx",
+   "name": "10kW-300kW",
+   "rows": 62,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "power",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/705.aspx",
+   "name": "300kW-1100kW",
+   "rows": 38,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "power",
+    "dimensions"
+   ]
+  },
+  {
+   "url": "http://www.simpsonpower.cn/zh/chanpinDetail/643.aspx",
+   "name": "辛普森·珀金斯柴油发电机组",
+   "rows": 35,
+   "matched": true,
+   "fields": [
+    "brand",
+    "genset_type",
+    "fuel_100",
+    "noise",
+    "weight",
+    "power"
+   ]
+  }
+ ],
+ "status": {
+  "200": 152,
+  "403": 1,
+  "404": 46
+ },
+ "refusals": [
+  {
+   "url": "http://fewfwer.gotoip4.com/Upload/%20%E4%BA%A7%E5%93%81%E4%B8%AD%E5%BF%83/%E7%8E%89%E6%9F%B4%E6%9C%BA%E7%BB%84/SP0033D-Y.pdf",
+   "why": "HTTP 403 (PDF)"
+  }
+ ],
+ "robotsSkipped": 0,
+ "webNewCodes": 173,
+ "webNewExamples": [
+  "SP48050GHS",
+  "SP48100GHS",
+  "SP0022DC",
+  "SP0026DC",
+  "SP0033DC",
+  "SP0060DC",
+  "SP0070DC",
+  "SP0080DC",
+  "SPH2650DU",
+  "SP2000DL",
+  "SP0300DY",
+  "SP1100DY"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "brand": 31,
+  "genset_type": 31,
+  "power": 28,
+  "dimensions": 9,
+  "fuel_100": 8,
+  "noise": 17,
+  "weight": 5,
+  "standards": 1,
+  "ambient": 4,
+  "voltage": 5,
+  "current": 3,
+  "frequency": 1
+ },
+ "stopped": false,
+ "minutes": 12,
+ "done": true
+}

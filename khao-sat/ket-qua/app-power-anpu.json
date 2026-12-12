@@ -1,0 +1,111 @@
+{
+ "id": "app-power-anpu",
+ "at": "2026-12-12T10:23:15.738Z",
+ "sites": [
+  "https://www.appfdj.com/"
+ ],
+ "models": 139,
+ "have": {
+  "model": 139,
+  "power": 139,
+  "fuel": 7
+ },
+ "perSite": [
+  {
+   "site": "https://www.appfdj.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 30,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 11,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.appfdj.com/APPmarinegeneratorset30KAV-500KVA.html",
+   "name": "APP marine generator set 30KAV-500KVA",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "brand",
+    "genset_type",
+    "made_in",
+    "fuel_100",
+    "noise"
+   ]
+  },
+  {
+   "url": "https://www.appfdj.com/app-perkins-generator-sets-20kav-2000kav.html",
+   "name": "APP Perkins generator sets 20KAV-2000KAV",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "made_in",
+    "fuel_100",
+    "power",
+    "load_step",
+    "frequency",
+    "voltage",
+    "noise",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.appfdj.com/app-commins-generator-sets-20kav-2500kav.html",
+   "name": "APP cummins generator sets 20KAV-2500KAV",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "brand",
+    "genset_type",
+    "made_in",
+    "power",
+    "fuel_100",
+    "load_step",
+    "frequency",
+    "voltage",
+    "standards"
+   ]
+  }
+ ],
+ "status": {
+  "200": 30,
+  "404": 2
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 11,
+  "brand": 11,
+  "genset_type": 11,
+  "made_in": 11,
+  "fuel_100": 11,
+  "noise": 6,
+  "load_step": 3,
+  "frequency": 3,
+  "voltage": 5,
+  "standards": 9,
+  "overload": 3,
+  "dimensions": 1,
+  "tank": 1
+ },
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

@@ -1,0 +1,48 @@
+{
+ "id": "sinogen",
+ "at": "2026-12-12T10:24:30.226Z",
+ "sites": [
+  "https://sino-gen.com/"
+ ],
+ "models": 92,
+ "have": {
+  "model": 92,
+  "power": 51,
+  "frequency": 42
+ },
+ "perSite": [
+  {
+   "site": "https://sino-gen.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 27,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 2,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "200": 27,
+  "404": 4,
+  "err": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 2,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

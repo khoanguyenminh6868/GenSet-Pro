@@ -1,0 +1,310 @@
+{
+ "id": "keliang-fuan",
+ "at": "2026-12-12T10:25:48.994Z",
+ "sites": [
+  "https://motors-world.com/"
+ ],
+ "models": 71,
+ "have": {
+  "model": 71,
+  "power": 71,
+  "frequency": 71,
+  "dimensions": 71,
+  "weight": 57,
+  "fuel_100": 9,
+  "voltage": 2
+ },
+ "perSite": [
+  {
+   "site": "https://motors-world.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 248,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 175,
+ "productPagesMatched": 6,
+ "ourModelsOnWeb": 71,
+ "tablePages": 156,
+ "pdf": [
+  {
+   "url": "https://motors-world.com/catalogs/motor-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1496164
+  },
+  {
+   "url": "https://motors-world.com/catalogs/aerators.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 3196187
+  },
+  {
+   "url": "https://motors-world.com/catalogs/explosion-proof-motor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 11950417
+  },
+  {
+   "url": "https://motors-world.com/catalogs/keliang-motor.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1310341
+  },
+  {
+   "url": "https://motors-world.com/catalogs/water-pump-2026.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3153962
+  },
+  {
+   "url": "https://motors-world.com/catalogs/water-pump-2025.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 12755572
+  },
+  {
+   "url": "https://motors-world.com/catalogs/submersible-pump-2024.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7447908
+  },
+  {
+   "url": "https://motors-world.com/catalogs/keliang-water-pump.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 2696921
+  },
+  {
+   "url": "https://motors-world.com/catalogs/generator.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1841893
+  },
+  {
+   "url": "https://motors-world.com/catalogs/generator-set.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 9634421
+  }
+ ],
+ "probes": 22,
+ "samples": [
+  {
+   "url": "https://motors-world.com/catalogs/motor-2025.pdf",
+   "kind": "to-may",
+   "from": "https://motors-world.com/catalogs/",
+   "size": 1496164,
+   "pages": 3,
+   "producer": "Corel PDF Engine Version 27.0.0.121",
+   "creator": "CorelDRAW 2026",
+   "fonts": 11,
+   "chars": 7269,
+   "perPage": 2423,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "made_in",
+    "noise",
+    "fuel_100",
+    "ambient",
+    "overload",
+    "voltage",
+    "weight",
+    "standards",
+    "dimensions"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "fuel",
+     "ambient",
+     "bearing",
+     "ip",
+     "start"
+    ],
+    "producer": "Corel PDF Engine Version",
+    "sig": "d6cf4974"
+   }
+  },
+  {
+   "url": "https://motors-world.com/catalogs/water-pump-2026.pdf",
+   "kind": "to-may",
+   "from": "https://motors-world.com/catalogs/",
+   "size": 3153962,
+   "pages": 14,
+   "producer": "GPL Ghostscript 10.03.1",
+   "creator": "PDF Presentation Adobe Photoshop",
+   "fonts": 0,
+   "chars": 0,
+   "perPage": 0,
+   "textLayer": false,
+   "ocr": true,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [],
+   "layout": {
+    "keys": [],
+    "producer": "GPL Ghostscript",
+    "sig": null
+   }
+  },
+  {
+   "url": "https://motors-world.com/catalogs/aerators.pdf",
+   "kind": "khac",
+   "from": "https://motors-world.com/catalogs/",
+   "size": 3196187,
+   "pages": 20,
+   "producer": "Corel PDF Engine Version 24.0.0.301",
+   "creator": "CorelDRAW 2022",
+   "fonts": 13,
+   "chars": 29236,
+   "perPage": 1462,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "phases",
+    "frequency",
+    "voltage",
+    "noise",
+    "weight",
+    "dimensions",
+    "genset_type",
+    "fuel_100",
+    "current"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "eff",
+     "bearing",
+     "speed",
+     "oil",
+     "noise",
+     "dims",
+     "voltage",
+     "emission",
+     "insul",
+     "fuel",
+     "weight"
+    ],
+    "producer": "Corel PDF Engine Version",
+    "sig": "8f3f1d5c"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://motors-world.com/products/diesel-generator-set-cummins-series/",
+   "name": "Diesel Generator Set CUMMINS series",
+   "rows": 76,
+   "matched": true,
+   "fields": [
+    "standards",
+    "power",
+    "frequency",
+    "brand",
+    "voltage",
+    "phases",
+    "genset_type",
+    "weight",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://motors-world.com/zh/products/diesel-generator-set-cummins-series/",
+   "name": "柴油发电机组 CUMMINS 系列",
+   "rows": 76,
+   "matched": true,
+   "fields": [
+    "standards",
+    "power",
+    "frequency",
+    "brand",
+    "dimensions",
+    "weight",
+    "voltage",
+    "genset_type",
+    "current"
+   ]
+  },
+  {
+   "url": "https://motors-world.com/products/diesel-generator-set-perkins-series/",
+   "name": "Diesel Generator Set PERKINS series",
+   "rows": 72,
+   "matched": true,
+   "fields": [
+    "standards",
+    "power",
+    "frequency",
+    "brand",
+    "voltage",
+    "phases",
+    "genset_type",
+    "weight",
+    "fuel_100"
+   ]
+  }
+ ],
+ "status": {
+  "200": 248
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 846,
+ "webNewExamples": [
+  "WTD33",
+  "WTD39",
+  "WTD50",
+  "WTD55",
+  "WTD66BF",
+  "WTD83BF",
+  "WTD116BF",
+  "WTD138BF",
+  "WTD176BF",
+  "WTD206BF",
+  "WTD220BF",
+  "WTD248BF"
+ ],
+ "maybeLinks": 22,
+ "productFieldPages": {
+  "standards": 175,
+  "power": 45,
+  "frequency": 175,
+  "brand": 175,
+  "voltage": 175,
+  "phases": 90,
+  "genset_type": 38,
+  "weight": 34,
+  "fuel_100": 16,
+  "dimensions": 93,
+  "current": 116,
+  "power_factor": 14,
+  "noise": 135,
+  "tank": 2,
+  "overload": 127
+ },
+ "stopped": false,
+ "minutes": 7,
+ "done": true
+}

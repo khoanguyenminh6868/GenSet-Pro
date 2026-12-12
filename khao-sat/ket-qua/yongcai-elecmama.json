@@ -1,0 +1,276 @@
+{
+ "id": "yongcai-elecmama",
+ "at": "2026-12-12T12:15:55.345Z",
+ "sites": [
+  "https://www.elecmama.com/"
+ ],
+ "models": 45,
+ "have": {
+  "model": 45,
+  "power": 45,
+  "phases": 29,
+  "fuel_100": 15,
+  "weight": 29,
+  "frequency": 16,
+  "dimensions": 14
+ },
+ "perSite": [
+  {
+   "site": "https://www.elecmama.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 2,
+   "sitemapsInRobots": 1,
+   "fetched": 2952,
+   "left": 2438,
+   "why": "hết giờ",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 352,
+ "productPagesMatched": 40,
+ "ourModelsOnWeb": 45,
+ "tablePages": 179,
+ "pdf": [
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2019/01/Smartgen-HGM6110U_6120U_6110UC_6120UC-Manual.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 2100310
+  },
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2019/01/Smartgen-SG485-PC-communication-module-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 624836
+  },
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2019/01/Smartgen-SG72A-PC-adaptor-manual.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 650831
+  },
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2017/11/Smartgen-HGM-6110N_6120N_6110NC_6120NC_6110CAN_6120CAN_User-Manual-1.pdf",
+   "kind": "huong-dan",
+   "from": "product",
+   "noExt": false,
+   "size": 2428267
+  },
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2018/04/HGM7200_HGM7100A_V1.6_en.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 2282433
+  },
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2019/02/SEGMA-S6700H-engine-speed-controller.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 136300
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2018/04/HGM7200_HGM7100A_V1.6_en.pdf",
+   "kind": "to-may",
+   "from": "https://www.elecmama.com/genset-control-module/smartgen-hgm7220.html",
+   "size": 2282433,
+   "pages": 73,
+   "producer": "Microsoft® Office Word 2007",
+   "creator": "Microsoft® Office Word 2007",
+   "fonts": 6,
+   "chars": 87585,
+   "perPage": 1200,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "made_in",
+    "fuel_100",
+    "phases",
+    "voltage",
+    "frequency",
+    "power",
+    "power_factor",
+    "battery",
+    "dimensions",
+    "weight",
+    "current",
+    "breaker"
+   ],
+   "layout": {
+    "keys": [
+     "start",
+     "voltage",
+     "phase",
+     "pf",
+     "speed",
+     "ip",
+     "fuel",
+     "dims",
+     "insul",
+     "weight",
+     "excit",
+     "current"
+    ],
+    "producer": "Microsoft® Office Word",
+    "sig": "7c866020"
+   }
+  },
+  {
+   "url": "https://www.elecmama.com/wp-content/uploads/sites/28/2019/02/SEGMA-S6700H-engine-speed-controller.pdf",
+   "kind": "to-may",
+   "from": "https://www.elecmama.com/cummins-engine-speed-controller/segma-s6700h-speed-controller.html",
+   "size": 136300,
+   "pages": 9,
+   "producer": "Adobe Acrobat Pro 11.0.9",
+   "creator": "Adobe Acrobat Pro 11.0.9",
+   "fonts": 3,
+   "chars": 10486,
+   "perPage": 1165,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 0,
+   "fields": [
+    "frequency",
+    "freq_regulation",
+    "battery",
+    "made_in",
+    "voltage",
+    "overload"
+   ],
+   "layout": {
+    "keys": [
+     "ip",
+     "speed",
+     "freg",
+     "start",
+     "voltage",
+     "overspeed",
+     "gov"
+    ],
+    "producer": "Adobe Acrobat Pro",
+    "sig": "e2f199e0"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.elecmama.com/faw-diesel-engine/fawde-diesel-engine-for-genset.html",
+   "name": "Fawde diesel engine for genset",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "battery",
+    "frequency",
+    "made_in",
+    "fuel_100",
+    "brand",
+    "standards",
+    "power",
+    "overload"
+   ]
+  },
+  {
+   "url": "https://www.elecmama.com/products.html/page/81",
+   "name": "Products",
+   "rows": 50,
+   "matched": true,
+   "fields": [
+    "voltage",
+    "battery",
+    "brand",
+    "power",
+    "made_in",
+    "frequency",
+    "phases",
+    "power_factor",
+    "genset_type",
+    "dimensions",
+    "standards"
+   ]
+  },
+  {
+   "url": "https://www.elecmama.com/quanchai-diesel-generator/12kw-15kva-quanchai-diesel-generator.html",
+   "name": "12kw 15kva Quanchai diesel generator powered by N485D",
+   "rows": 48,
+   "matched": true,
+   "fields": [
+    "power",
+    "voltage",
+    "battery",
+    "frequency",
+    "phases",
+    "power_factor",
+    "genset_type",
+    "dimensions",
+    "made_in",
+    "standards",
+    "brand",
+    "tank",
+    "breaker",
+    "fuel_100",
+    "weight",
+    "freq_regulation"
+   ]
+  }
+ ],
+ "status": {
+  "200": 2954,
+  "404": 45
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 207,
+ "webNewExamples": [
+  "EXHAUSTGASFLOWM3MIN",
+  "YCM24YTO",
+  "YCM30YTO",
+  "YCM50YTO",
+  "YCM40YTO",
+  "YCM75YTO",
+  "YCM80YTO",
+  "YCM100YTO",
+  "YCM120YTO",
+  "YCM140YTO",
+  "YCM160YTO",
+  "YCM180YTO"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "voltage": 352,
+  "battery": 352,
+  "frequency": 152,
+  "made_in": 345,
+  "fuel_100": 154,
+  "brand": 300,
+  "standards": 95,
+  "power": 301,
+  "overload": 53,
+  "phases": 113,
+  "power_factor": 109,
+  "genset_type": 106,
+  "dimensions": 185,
+  "tank": 64,
+  "breaker": 64,
+  "weight": 296,
+  "freq_regulation": 46,
+  "noise": 6,
+  "fuel": 6,
+  "current": 2,
+  "ambient": 5
+ },
+ "stopped": false,
+ "minutes": 100,
+ "done": true
+}

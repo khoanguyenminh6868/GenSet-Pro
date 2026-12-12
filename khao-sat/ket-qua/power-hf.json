@@ -1,0 +1,425 @@
+{
+ "id": "power-hf",
+ "at": "2026-12-12T10:14:32.223Z",
+ "sites": [
+  "http://www.powerhf.com/"
+ ],
+ "models": 156,
+ "have": {
+  "model": 156,
+  "power": 156,
+  "voltage": 14,
+  "current": 8,
+  "fuel": 10
+ },
+ "perSite": [
+  {
+   "site": "http://www.powerhf.com/",
+   "robots": 404,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 145,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 29,
+ "productPagesMatched": 7,
+ "ourModelsOnWeb": 140,
+ "tablePages": 29,
+ "pdf": [
+  {
+   "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/605100_20261030_NYHR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2020/1202/20201202110139163.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 7276899
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2026/0529/20260529035926165.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 124009
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2026/0119/20260119030715449.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 164458
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2020/1202/20201202110107518.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2515142
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2020/1202/20201202103155315.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 781639
+  },
+  {
+   "url": "http://www.powerhf.com/img/R%E7%B3%BB%E5%88%97%E5%9B%BA%E5%AE%9A%E5%8A%A8%E5%8A%9B%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%9B%BE%E5%86%8C.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 10544919
+  },
+  {
+   "url": "http://www.powerhf.com/img/R%E7%B3%BB%E5%88%97%E5%B7%A5%E7%A8%8B%E6%9C%BA%E6%A2%B0%E7%94%A8%E6%9F%B4%E6%B2%B9%E6%9C%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%9B%BE.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 8539793
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2021/0511/20210511012432436.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 4699355
+  },
+  {
+   "url": "http://www.powerhf.com/img/R%E7%B3%BB%E5%88%97%E5%9B%BD%E4%B8%89%E6%9F%B4%E6%B2%B9%E6%9C%BA%E4%BD%BF%E7%94%A8%E4%BF%9D%E5%85%BB%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 13167794
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2021/0511/20210511012731727.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 765030
+  },
+  {
+   "url": "http://www.powerhf.com/img/R%E7%B3%BB%E5%88%97%E6%9F%B4%E6%B2%B9%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 19957719
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2021/1123/20211123025434602.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2852322
+  },
+  {
+   "url": "http://www.powerhf.com/img/%E5%8D%8E%E4%B8%B0%E4%BA%A7%E5%93%81%E6%9C%8D%E5%8A%A1%E6%89%8B%E5%86%8C%E5%86%85%E6%96%87%E6%96%B0%E6%A0%87.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 40322069
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2022/0430/20220430013031611.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3758905
+  },
+  {
+   "url": "http://www.powerhf.com/img/495-4100-4102%E7%B3%BB%E5%88%97%E5%9B%BA%E5%AE%9A%E5%8A%A8%E5%8A%9B%E7%94%A8%E6%9F%B4%E6%B2%B9%E6%9C%BA%E9%9B%B6%E4%BB%B6%E5%9B%BE%E5%86%8C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 11390470
+  },
+  {
+   "url": "http://www.powerhf.com/img/495-4100-4102%E7%B3%BB%E5%88%97%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 18473809
+  },
+  {
+   "url": "http://www.powerhf.com/img/495-4100-4102%E7%B3%BB%E5%88%97%E6%9F%B4%E6%B2%B9%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 18190759
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2022/0826/20220826111629614.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 2819601
+  },
+  {
+   "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-31/605100_20260831_I3BA.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://www.powerhf.com/img/95%E7%B3%BB%E5%88%97%E5%B7%A5%E7%A8%8B%E6%9C%BA%E6%A2%B0%E6%9F%B4%E6%B2%B9%E6%9C%BA%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%9B%BE%E5%86%8C.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 10601521
+  },
+  {
+   "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-28/605100_20260428_C7XC.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2026/0427/20260427043016919.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1498886
+  },
+  {
+   "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-10-30/605100_20251030_97DR.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2025/0908/20250908104434600.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1043361
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2025/0908/20250908104353741.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": 1043361
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2025/0512/20250512091746914.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 193887
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2025/0512/20250512091414403.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 1521711
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2025/0512/20250512091046406.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 476860
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2024/0906/20240906091647133.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 3174568
+  },
+  {
+   "url": "http://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-04-30/605100_20240430_V1RI.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null,
+   "err": "fetch failed"
+  },
+  {
+   "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-04-30/605100_20240430_DMAI.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2023-10-28/605100_20231028_QT0N.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2023-08-17/605100_20230817_XL8H.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2023-04-29/605100_20230429_JXC7.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2023-04-15/605100_20230415_OQZP.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2022-10-29/605100_20221029_1_ReAdVRQg.pdf",
+   "kind": "khac",
+   "from": "page",
+   "noExt": false,
+   "size": null
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2021/1123/20211123025734270.pdf",
+   "kind": "to-may",
+   "from": "page",
+   "noExt": false,
+   "size": 673589
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2024/1118/20241118093858817.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 3266356
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2024/1118/20241118093826715.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4534630
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2024/1118/20241118093454723.pdf",
+   "kind": "huong-dan",
+   "from": "page",
+   "noExt": false,
+   "size": 4963488
+  }
+ ],
+ "probes": 1,
+ "samples": [
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2020/1202/20201202110139163.pdf",
+   "kind": "to-may",
+   "err": "timeout"
+  },
+  {
+   "url": "https://ezs2016.wl369.com/uploadfile/2020/1202/20201202110107518.pdf",
+   "kind": "to-may",
+   "err": "timeout"
+  },
+  {
+   "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/605100_20261030_NYHR.pdf",
+   "kind": "khac",
+   "err": "không phải PDF: text/html; charset=utf-8"
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.powerhf.com/pro/fadianji/ranyou/0525/8.html",
+   "name": "华丰—帕金斯系列 - 燃油发电机组 - 华丰动力股份有限公司--官网",
+   "rows": 34,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "noise",
+    "power",
+    "frequency",
+    "voltage",
+    "current",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.powerhf.com/pro/fadianji/ranyou/0525/6.html",
+   "name": "华丰—玉柴系列 - 燃油发电机组 - 华丰动力股份有限公司--官网",
+   "rows": 26,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "noise",
+    "power",
+    "frequency",
+    "voltage",
+    "current",
+    "genset_type"
+   ]
+  },
+  {
+   "url": "https://www.powerhf.com/pro/fadianji/ranyou/0525/5.html",
+   "name": "华丰—潍柴系列 - 燃油发电机组 - 华丰动力股份有限公司--官网",
+   "rows": 25,
+   "matched": true,
+   "fields": [
+    "fuel_100",
+    "power",
+    "frequency",
+    "voltage",
+    "current",
+    "genset_type"
+   ]
+  }
+ ],
+ "status": {
+  "200": 145,
+  "timeout": 1
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 195,
+ "webNewExamples": [
+  "PHF2D",
+  "R2105D5",
+  "R2105DF",
+  "PHF3030Z1Q",
+  "PHF4035ZX1Q",
+  "PHF4050ZL1Q",
+  "PHF6070ZL1Q",
+  "PHF6100ZL1Q",
+  "PHF6260ZL1Q",
+  "PHF4045Z5A",
+  "PHF4048Z3A",
+  "PHF4048Z4A"
+ ],
+ "maybeLinks": 1,
+ "productFieldPages": {
+  "fuel_100": 23,
+  "noise": 17,
+  "power": 17,
+  "frequency": 10,
+  "voltage": 11,
+  "current": 10,
+  "genset_type": 12,
+  "weight": 4,
+  "ambient": 2,
+  "dimensions": 11,
+  "load_step": 1,
+  "tank": 1
+ },
+ "stopped": false,
+ "minutes": 9,
+ "done": true
+}

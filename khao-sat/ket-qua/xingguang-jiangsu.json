@@ -1,0 +1,50 @@
+{
+ "id": "xingguang-jiangsu",
+ "at": "2026-12-12T09:18:01.671Z",
+ "sites": [
+  "https://www.jsxggx.com/"
+ ],
+ "models": 397,
+ "have": {
+  "model": 397,
+  "power": 325,
+  "fuel_100": 127,
+  "dimensions": 145,
+  "weight": 145,
+  "fuel": 29
+ },
+ "perSite": [
+  {
+   "site": "https://www.jsxggx.com/",
+   "robots": -1,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 0,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0,
+   "home": "fetch failed"
+  }
+ ],
+ "productPages": 0,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [],
+ "status": {
+  "err": 4
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {},
+ "stopped": false,
+ "minutes": 1,
+ "done": true
+}

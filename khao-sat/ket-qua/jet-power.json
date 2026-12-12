@@ -1,0 +1,149 @@
+{
+ "id": "jet-power",
+ "at": "2026-12-12T09:12:30.379Z",
+ "sites": [
+  "https://www.jetgenset.com/"
+ ],
+ "models": 443,
+ "have": {
+  "model": 443,
+  "power": 440,
+  "frequency": 438,
+  "fuel_100": 182,
+  "dimensions": 127,
+  "weight": 127,
+  "voltage": 4,
+  "power_factor": 4,
+  "tank": 4,
+  "fuel": 26
+ },
+ "perSite": [
+  {
+   "site": "https://www.jetgenset.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 209,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 112,
+ "productPagesMatched": 28,
+ "ourModelsOnWeb": 412,
+ "tablePages": 38,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.jetgenset.com/50hz-water-cooled-cummins-diesel-generator-set-supply.html",
+   "name": "50Hz Water Cooled Cummins Diesel Generator Set Supply1",
+   "rows": 46,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "brand",
+    "standards",
+    "power",
+    "battery",
+    "tank",
+    "breaker",
+    "noise",
+    "ambient",
+    "voltage",
+    "phases",
+    "fuel_100",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.jetgenset.com/60hz-cummins-water-cooled-diesel-generator-set-supply.html",
+   "name": "60Hz 20KVA to 2500KVA Cummins Diesel Generator Set",
+   "rows": 44,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "power",
+    "brand",
+    "voltage",
+    "standards",
+    "battery",
+    "tank",
+    "breaker",
+    "noise",
+    "ambient",
+    "phases"
+   ]
+  },
+  {
+   "url": "https://www.jetgenset.com/50hz-weichai-diesel-generator-set.html",
+   "name": "50HZ Weichai Diesel Generator Set",
+   "rows": 41,
+   "matched": true,
+   "fields": [
+    "frequency",
+    "genset_type",
+    "power",
+    "brand",
+    "voltage",
+    "phases",
+    "standards",
+    "battery",
+    "tank",
+    "breaker",
+    "noise",
+    "ambient"
+   ]
+  }
+ ],
+ "status": {
+  "200": 209,
+  "404": 6
+ },
+ "refusals": [],
+ "robotsSkipped": 3,
+ "webNewCodes": 176,
+ "webNewExamples": [
+  "NOISELEVEL7M",
+  "QTY20GP",
+  "LOADINGQUANTITY20GP",
+  "NG17",
+  "NG22",
+  "NG28",
+  "NG33",
+  "NG41",
+  "NG70",
+  "NG110",
+  "NG140",
+  "NG165"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "frequency": 111,
+  "genset_type": 112,
+  "brand": 41,
+  "standards": 39,
+  "power": 112,
+  "battery": 35,
+  "tank": 41,
+  "breaker": 35,
+  "noise": 36,
+  "ambient": 37,
+  "voltage": 37,
+  "phases": 36,
+  "fuel_100": 12,
+  "made_in": 3,
+  "weight": 16,
+  "dimensions": 15,
+  "power_factor": 3,
+  "current": 2
+ },
+ "stopped": false,
+ "minutes": 6,
+ "done": true
+}

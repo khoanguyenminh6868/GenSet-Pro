@@ -1,0 +1,135 @@
+{
+ "id": "walter-yangzhou",
+ "at": "2026-12-12T09:10:57.774Z",
+ "sites": [
+  "https://www.wetgenerator.com"
+ ],
+ "models": 600,
+ "have": {
+  "model": 600,
+  "power": 600,
+  "fuel_100": 49,
+  "dimensions": 599,
+  "weight": 49,
+  "fuel": 7
+ },
+ "perSite": [
+  {
+   "site": "https://www.wetgenerator.com",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 61,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 18,
+ "productPagesMatched": 16,
+ "ourModelsOnWeb": 600,
+ "tablePages": 16,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "https://www.wetgenerator.com/?products_19/81.html",
+   "name": "10-200KVA-10-200KVA-Generation System, Diesel Generator Set-Walter",
+   "rows": 116,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "dimensions",
+    "noise",
+    "battery",
+    "tank",
+    "standards",
+    "brand",
+    "phases",
+    "power_factor",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.wetgenerator.com/?products_12/74.html",
+   "name": "Cummins Series-Cummins Series-Generation System, Diesel Generator Set-Walter",
+   "rows": 87,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "dimensions",
+    "noise",
+    "battery",
+    "tank",
+    "standards",
+    "brand",
+    "fuel_100",
+    "phases",
+    "power_factor",
+    "made_in"
+   ]
+  },
+  {
+   "url": "https://www.wetgenerator.com/?products_21/83.html",
+   "name": "500-1000KVA-500-1000KVA-Generation System, Diesel Generator Set-Walter",
+   "rows": 84,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "frequency",
+    "dimensions",
+    "brand",
+    "noise",
+    "battery",
+    "tank",
+    "standards",
+    "phases",
+    "power_factor",
+    "made_in"
+   ]
+  }
+ ],
+ "status": {
+  "200": 61
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 4,
+ "webNewExamples": [
+  "WETH90",
+  "WETHD102",
+  "WET81",
+  "WETP687"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 18,
+  "genset_type": 18,
+  "voltage": 18,
+  "frequency": 16,
+  "dimensions": 13,
+  "noise": 13,
+  "battery": 13,
+  "tank": 13,
+  "standards": 16,
+  "brand": 13,
+  "phases": 13,
+  "power_factor": 13,
+  "made_in": 13,
+  "fuel_100": 11,
+  "weight": 3
+ },
+ "stopped": false,
+ "minutes": 2,
+ "done": true
+}

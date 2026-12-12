@@ -1,0 +1,367 @@
+{
+ "id": "uleengen",
+ "at": "2026-12-12T09:18:51.987Z",
+ "sites": [
+  "https://www.uleengen.com/"
+ ],
+ "models": 307,
+ "have": {
+  "model": 307,
+  "power": 307,
+  "frequency": 307,
+  "dimensions": 290,
+  "weight": 290
+ },
+ "perSite": [
+  {
+   "site": "https://www.uleengen.com/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 1,
+   "fetched": 137,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 60,
+ "productPagesMatched": 36,
+ "ourModelsOnWeb": 259,
+ "tablePages": 48,
+ "pdf": [
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/100KVA-Cummins-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 328554
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/100KVA-Perkins-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 336812
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/50KW-Weichai-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 376683
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/30KVA-Yangdong-diesel-generator-silent.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 338427
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/2000KVA-MTU-diesel-generator-standby.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 290977
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/25KVA-Isuzu-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 369275
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/50KVA-Deutz-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 304835
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/200KW-Yuchai-diesel-generator-silent.pdf",
+   "kind": "to-may",
+   "from": "product",
+   "noExt": false,
+   "size": 343325
+  }
+ ],
+ "probes": 0,
+ "samples": [
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/100KVA-Cummins-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "https://www.uleengen.com/cummins-series-diesel-generator/",
+   "size": 328554,
+   "pages": 4,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 6,
+   "chars": 4576,
+   "perPage": 1144,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency",
+    "genset_type",
+    "tank",
+    "breaker",
+    "voltage",
+    "phases",
+    "overload",
+    "standards",
+    "brand",
+    "fuel_100",
+    "power_factor",
+    "ambient",
+    "freq_regulation",
+    "dimensions",
+    "weight",
+    "battery"
+   ],
+   "layout": {
+    "keys": [
+     "bearing",
+     "voltage",
+     "phase",
+     "asp",
+     "fuelsys",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed",
+     "gov",
+     "oil"
+    ],
+    "producer": "WPS 文字",
+    "sig": "755afe4b"
+   }
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/100KVA-Perkins-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "https://www.uleengen.com/perkins-series-diesel-generator/",
+   "size": 336812,
+   "pages": 4,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 6,
+   "chars": 4818,
+   "perPage": 1205,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 0,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency",
+    "tank",
+    "genset_type",
+    "breaker",
+    "phases",
+    "voltage",
+    "overload",
+    "standards",
+    "brand",
+    "freq_regulation",
+    "fuel_100",
+    "fuel_75",
+    "fuel_50",
+    "power_factor",
+    "ambient",
+    "dimensions",
+    "weight",
+    "battery",
+    "current"
+   ],
+   "layout": {
+    "keys": [
+     "phase",
+     "voltage",
+     "asp",
+     "cyl",
+     "bore",
+     "compr",
+     "speed",
+     "disp",
+     "gov",
+     "freg",
+     "oil",
+     "coolant"
+    ],
+    "producer": "WPS 文字",
+    "sig": "110217fb"
+   }
+  },
+  {
+   "url": "https://www.uleengen.com/wp-content/uploads/2025/05/50KW-Weichai-diesel-generator-specification.pdf",
+   "kind": "to-may",
+   "from": "https://www.uleengen.com/weichai-series-diesel-generator/",
+   "size": 376683,
+   "pages": 4,
+   "producer": "",
+   "creator": "WPS 文字",
+   "fonts": 6,
+   "chars": 4850,
+   "perPage": 1213,
+   "textLayer": true,
+   "ocr": false,
+   "ourModels": 1,
+   "kvaValues": 2,
+   "fields": [
+    "power",
+    "frequency",
+    "tank",
+    "breaker",
+    "battery",
+    "voltage",
+    "phases",
+    "overload",
+    "standards",
+    "brand",
+    "fuel_100",
+    "power_factor",
+    "ambient",
+    "freq_regulation",
+    "dimensions",
+    "weight",
+    "genset_type"
+   ],
+   "layout": {
+    "keys": [
+     "bearing",
+     "insul",
+     "voltage",
+     "phase",
+     "asp",
+     "cyl",
+     "disp",
+     "bore",
+     "compr",
+     "speed",
+     "gov",
+     "start"
+    ],
+    "producer": "WPS 文字",
+    "sig": "f590c7f7"
+   }
+  }
+ ],
+ "pageSamples": [
+  {
+   "url": "https://www.uleengen.com/perkins-series-diesel-generator/",
+   "name": "Perkins Diesel Generator",
+   "rows": 60,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "voltage",
+    "brand",
+    "made_in",
+    "tank",
+    "noise",
+    "breaker",
+    "phases",
+    "standards",
+    "frequency",
+    "weight",
+    "fuel_100",
+    "battery",
+    "ambient"
+   ]
+  },
+  {
+   "url": "https://www.uleengen.com/zh/perkins-series-diesel-generator/",
+   "name": "珀金斯柴油发电机",
+   "rows": 60,
+   "matched": true,
+   "fields": [
+    "power",
+    "genset_type",
+    "brand",
+    "tank",
+    "noise",
+    "breaker",
+    "voltage",
+    "standards",
+    "frequency",
+    "dimensions",
+    "fuel_100"
+   ]
+  },
+  {
+   "url": "https://www.uleengen.com/cummins-series-diesel-generator/",
+   "name": "Cummins Diesel Generator",
+   "rows": 59,
+   "matched": true,
+   "fields": [
+    "genset_type",
+    "power",
+    "voltage",
+    "brand",
+    "tank",
+    "noise",
+    "breaker",
+    "phases",
+    "standards",
+    "frequency",
+    "weight",
+    "fuel_100",
+    "made_in",
+    "battery"
+   ]
+  }
+ ],
+ "status": {
+  "200": 137
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 83,
+ "webNewExamples": [
+  "CCFJ30JY",
+  "CCFJ50JY",
+  "CCFJ64JY",
+  "CCFJ75JY",
+  "CCFJ100JY",
+  "CCFJ120JY",
+  "CCFJ150JY",
+  "CCFJ200JY",
+  "CCFJ250JY",
+  "CCFJ300JY",
+  "CCFJ400JY",
+  "CCFJ600JY"
+ ],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 60,
+  "genset_type": 60,
+  "voltage": 54,
+  "brand": 33,
+  "made_in": 7,
+  "tank": 30,
+  "noise": 22,
+  "breaker": 22,
+  "phases": 19,
+  "standards": 18,
+  "frequency": 48,
+  "weight": 30,
+  "fuel_100": 26,
+  "battery": 18,
+  "ambient": 7,
+  "dimensions": 26,
+  "overload": 4,
+  "current": 4,
+  "fuel_75": 3,
+  "fuel_50": 2
+ },
+ "stopped": false,
+ "minutes": 4,
+ "done": true
+}
