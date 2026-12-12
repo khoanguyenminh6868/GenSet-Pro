@@ -1,0 +1,12 @@
+tờ	trường	cột	trước	sau	lý do (sau)
+p43	chargeA	1	35		chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống
+p106	weight	1	400		cột 1: "400" ngoài khoảng hợp lý 506–10500 kg ở 320 kW (soát #1483 C2): để trống, không sửa số; cột 2: "610" ngoài khoảng hợp lý 1750–16600 kg ở 320 kW (soát #1483 C2): để trống, không sửa số
+p106	weight	2	610		cột 1: "400" ngoài khoảng hợp lý 506–10500 kg ở 320 kW (soát #1483 C2): để trống, không sửa số; cột 2: "610" ngoài khoảng hợp lý 1750–16600 kg ở 320 kW (soát #1483 C2): để trống, không sửa số
+p106	tank	1	100		cột 1: "100" ngoài khoảng hợp lý 168–919 L ở 320 kW (soát #1483 C2): để trống, không sửa số; cột 2: "50" ngoài khoảng hợp lý 207–1190 L ở 320 kW (soát #1483 C2): để trống, không sửa số
+p106	tank	2	50		cột 1: "100" ngoài khoảng hợp lý 168–919 L ở 320 kW (soát #1483 C2): để trống, không sửa số; cột 2: "50" ngoài khoảng hợp lý 207–1190 L ở 320 kW (soát #1483 C2): để trống, không sửa số
+p259	coolantPlain	1	1L		chưa đủ dữ liệu đặt khoảng hợp lý (1 tờ đã soát có ô này, cần ≥ 5): để trống
+p307	power	1	NA		tờ ghi "NA": để trống như N/A
+p307	layout	1	Vertical in-line		tờ in "Vertical in-line" trái với mã động cơ "20V4000G84F" là máy chữ V: để trống
+p549	chargeA	1	55		chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống
+p756	power	1	NA		tờ ghi "NA": để trống như N/A
+p756	layout	1	Vertical in-line		tờ in "Vertical in-line" trái với mã động cơ "12V 4000 G84S" là máy chữ V: để trống
