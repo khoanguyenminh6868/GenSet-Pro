@@ -474,7 +474,8 @@ async function fetchFiles(page, req) {
 // KQLCNT lists the report (bidders-extract.js reportFiles). The file is downloaded through the VNeGP Agent (GenBid-HSMT.ps1),
 // uploaded to the private Supabase bucket "bcdg" (never GitHub: the repo is public) with a signed upload URL from
 // /api/bcdg, and bcdg/<TBMT> holds {files, reason, scan}. `reason` is the lines of the report around our name (bcdg-reason.js,
-// no AI), "" when none is found. Files over 50 MB are not uploaded; the reason is written in the metadata.
+// no AI), "" when none is found. The decision approving the result (quyết định phê duyệt KQLCNT, Khoa 12/12/2026) goes with it: a file
+// of kind "decision", stored only, never read. Files over 50 MB are not uploaded; the reason is written in the metadata.
 const OUR_TAX = require("./bcdg-reason.js").OUR_TAX;
 const BCDG_DIR = process.env.GENBID_BCDG_DIR || path.join(process.env.USERPROFILE || HOME, "Downloads", "GenBid-BCDG");
 const BCDG_OCR_PAGES = 60, BCDG_BUDGET_MS = 10 * 60e3;
@@ -560,7 +561,7 @@ const bcdgCleanup = (key) => { if (!opt("keep")) fs.rmSync(path.join(BCDG_DIR, k
 // One tender's BCĐG: bcdgRun (bcdg-step.js) with this PC's download, upload and OCR. Posts bcdg/<TBMT> unless nothing is to be
 // written; `deadline` is the round's time budget for all BCĐG work (10 minutes, then the rest wait for the next round).
 async function bcdgStep(key, b, deadline, { reread = false } = {}) {
-  if (opt("dry")) { log(`  [dry] sẽ tải BCĐG ${key}: ${(b.reportFiles || []).map((f) => f.name).join(", ")}`); return `${key}: [dry] ${(b.reportFiles || []).length} tệp BCĐG`; }
+  if (opt("dry")) { log(`  [dry] sẽ tải BCĐG ${key}: ${[...(b.reportFiles || []), ...(b.decisionFiles || [])].map((f) => f.name).join(", ")}`); return `${key}: [dry] ${(b.reportFiles || []).length} tệp BCĐG`; }
   let prev = null;
   if (!opt("local") || reread) { try { prev = await doc("bcdg", key); } catch {} }
   // --reread: only the text and the reason are read again for files already in the store (nothing is uploaded again; error / tries / giveUp are cleared).
@@ -568,7 +569,7 @@ async function bcdgStep(key, b, deadline, { reread = false } = {}) {
     if (!opt("local")) return `${key}: chưa có bcdg/${key} trên web, không có gì để đọc lại`;
     prev = { notifyNo: key, files: (b.reportFiles || []).map((f) => ({ id: f.id, name: f.name, path: "(local)" })) }; // --local with no document yet: pretend every file is in the store
   }
-  if (!reread && prev?.giveUp) return `${key}: BCĐG đã bỏ sau nhiều lần lỗi`;
+  if (!reread && prev?.giveUp && prev.decisionDone) return `${key}: BCĐG đã bỏ sau nhiều lần lỗi`;
   const deps = { now, log, download: (todo) => bcdgDownload(key, todo, deadline), stored: (m) => `${m.id.slice(0, 8)}-${plainName(path.basename(m.file))}`,
     upload: async (file, name) => { if (reread) throw new Error("--reread không tải lên"); return opt("local") ? "(local)" : bcdgUpload(key, file, name); },
     text: (file, ms, m) => bcdgText(file, ms, path.join(BCDG_OCR_CACHE, m?.md5 ? "md5-" + String(m.md5).replace(/[^A-Za-z0-9._-]/g, "_") : path.join(key, path.basename(file).replace(/[^A-Za-z0-9._-]/g, "_")))) };

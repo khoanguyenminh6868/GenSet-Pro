@@ -82,7 +82,8 @@ try {
                 $h = $have[$_]
                 # Lần lấy trước lỗi (bcdg-step.js): thử lại sau 1 giờ (lần lỗi thứ 1), 6 giờ (thứ 2); đã bỏ (giveUp) sau 3 lần thì thôi.
                 if (-not $h) { return $true }
-                if (-not $h.error -or $h.giveUp) { return $false }
+                # Chưa xong quyết định phê duyệt KQLCNT (decisionDone, Khoa 12/12/2026): lấy bù, kể cả gói đã bỏ báo cáo.
+                if (-not $h.error -or $h.giveUp) { return (-not $h.decisionDone) }
                 $wait = if ([int]$h.tries -ge 2) { 6 } else { 1 }
                 (-not $h.at) -or (([datetime]$h.at).ToUniversalTime() -lt $now.AddHours(-$wait))
             } | Sort-Object | Select-Object -First $BcdgMax | ForEach-Object {

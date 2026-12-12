@@ -33,6 +33,8 @@ await (async () => {
     walk(root, 0);
     return out;
   })();
+  // Quyết định phê duyệt KQLCNT (Khoa 12/12/2026). Không lấy dtlHsmt...decisionFileId: đó là quyết định phê duyệt HSMT.
+  const decisionFiles = typeof kq?.decisionFileId === "string" && UUID.test(kq.decisionFileId) ? [{ id: kq.decisionFileId, name: String(kq.decisionFileName || "") }] : [];
   const notifyNo = new URLSearchParams(location.search).get("notifyNo") || "";
   const at = new Date().toISOString();
   const ranked = (list) => list
@@ -62,7 +64,7 @@ await (async () => {
     if (!list.length) for (const o of opens) list.push({ name: o.contractorName, taxCode: tax(o.contractorCode), bidPrice: o.lotPrice ?? null, discount: o.discountPercent ? `${o.discountPercent}%` : "", priceAfterDiscount: o.lotFinalPrice ?? null, won: o.succBidderYn === "Y",
       note: [multi && (kq.lotResultDTO || []).find((l) => l.lotNo === o.lotNo)?.lotName, o.succBidderYn === "Y" ? `Trúng thầu, giá trúng ${vnd(o.succBidderPrice ?? o.lotFinalPrice)}` : o.noSuccBidderRson ? `Không được chọn: ${o.noSuccBidderRson}` : ""].filter(Boolean).join(" · ") });
     return { notifyNo, list: ranked(list), at, source: "muasamcong (kết quả lựa chọn nhà thầu)", auto: true, final: true,
-      packagePrice: kq.bidPrice ?? null, decisionNo: kq.decisionNo || "", decisionDate: kq.decisionDate || "", url: location.href, reportFiles };
+      packagePrice: kq.bidPrice ?? null, decisionNo: kq.decisionNo || "", decisionDate: kq.decisionDate || "", url: location.href, reportFiles, decisionFiles };
   }
   if (mt?.bidSubmissionDTOList?.length) {
     const list = [];
