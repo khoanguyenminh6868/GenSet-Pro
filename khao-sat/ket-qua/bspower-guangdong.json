@@ -1,1 +1,83 @@
-{"id":"bspower-guangdong","done":false,"error":"URI malformed"}
+{
+ "id": "bspower-guangdong",
+ "at": "2026-12-12T18:42:02.112Z",
+ "sites": [
+  "http://www.bspower.cn/"
+ ],
+ "models": 11,
+ "have": {
+  "model": 11,
+  "power": 11
+ },
+ "perSite": [
+  {
+   "site": "http://www.bspower.cn/",
+   "robots": 200,
+   "robotsBlocksAll": false,
+   "crawlDelay": 0,
+   "sitemapsInRobots": 0,
+   "fetched": 1346,
+   "left": 0,
+   "why": "",
+   "sitemapPdf": 0
+  }
+ ],
+ "productPages": 3,
+ "productPagesMatched": 0,
+ "ourModelsOnWeb": 0,
+ "tablePages": 0,
+ "pdf": [],
+ "probes": 0,
+ "samples": [],
+ "pageSamples": [
+  {
+   "url": "http://www.bspower.cn/gongsixinwen/1105.html",
+   "name": "宾士动力PM治理丨5台2167KW机组尾气黑烟净化后处理顺利_高压发电机组-燃气发电机组-柴油发电机组-发电机组厂家 - 广东宾士动力科技有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "power",
+    "noise",
+    "genset_type",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.bspower.cn/gongsixinwen/409.html",
+   "name": "信利半导体4台备用2000KW、10.5KV高压机组 成功并网发电_高压发电机组-燃气发电机组-柴油发电机组-发电机组厂家 - 广东宾士动力科技有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand"
+   ]
+  },
+  {
+   "url": "http://www.bspower.cn/fadianjijishu/81.html",
+   "name": "康明斯推出QSK60电力应急发电机组_高压发电机组-燃气发电机组-柴油发电机组-发电机组厂家 - 广东宾士动力科技有限公司",
+   "rows": 0,
+   "matched": false,
+   "fields": [
+    "genset_type",
+    "brand"
+   ]
+  }
+ ],
+ "status": {
+  "200": 1346
+ },
+ "refusals": [],
+ "robotsSkipped": 0,
+ "webNewCodes": 0,
+ "webNewExamples": [],
+ "maybeLinks": 0,
+ "productFieldPages": {
+  "power": 1,
+  "noise": 1,
+  "genset_type": 3,
+  "brand": 3
+ },
+ "stopped": false,
+ "minutes": 34,
+ "done": true
+}
