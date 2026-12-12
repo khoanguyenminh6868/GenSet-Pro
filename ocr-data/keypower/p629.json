@@ -1,0 +1,757 @@
+{
+ "id": "p629",
+ "url": "https://www.keypower.com/kpx-b200p-60hz-160kw-200kva-baudouin-engine-6m11g176-6-diesel-generator_p629.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-B200P(6M11G1766).pdf",
+ "pdfBytes": 3537269,
+ "pdfSha256": "4423e892a86850b84572e704187360e2a8745331f8fe98f52b6c0bf6317d67ea",
+ "readAt": "2026-12-12T07:20:33.351Z",
+ "web": {
+  "model": "KPX-B200P",
+  "prime": "160/200",
+  "standby": "176/220",
+  "hz": "60",
+  "fuel": "43.7",
+  "engine": "6M11G176/6",
+  "ip": "IP23",
+  "title": "KPX-B200P 60Hz 160kW 200kVA Baudouin Engine 6M11G176/6 Diesel Generator Manufacturer,KPX-B200P 60Hz 160kW 200kVA Baudouin Engine 6M11G176/6 Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KPX-B200P"
+   ],
+   "power": [
+    "160/200",
+    "176/220"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "43.7"
+   ],
+   "length": [
+    "2400",
+    "3312"
+   ],
+   "width": [
+    "950",
+    "1100"
+   ],
+   "height": [
+    "1510",
+    "1760"
+   ],
+   "weight": [
+    "1243",
+    "2043"
+   ],
+   "tank": [
+    "200",
+    "290"
+   ],
+   "engine": [
+    "BM11G176/6"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "In line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged and Aftercooled"
+   ],
+   "bore": [
+    "105 x 130 mm"
+   ],
+   "disp": [
+    "6.75 L"
+   ],
+   "compr": [
+    "18:1"
+   ],
+   "engPrime": [
+    "182/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    "200/1800 (kW /rpm)"
+   ],
+   "gov": [
+    "Electronic"
+   ],
+   "oil": [
+    "20 L"
+   ],
+   "coolant": [
+    "8L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "48.6 L/H"
+   ],
+   "fuel100": [
+    "43.7 L/H"
+   ],
+   "fuel75": [
+    "32.6 L/H"
+   ],
+   "fuel50": [
+    "22.6 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "ip": "không đủ phiếu: \"P23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P",
+     "KPX-B200P"
+    ]
+   ],
+   "power": [
+    [
+     "160/200",
+     "160,200",
+     "160/200",
+     "160/200",
+     "160/200",
+     "160/200"
+    ],
+    [
+     "176/220",
+     "176/220",
+     "176/220",
+     "176/220",
+     "176/220",
+     "176/220"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480"
+    ]
+   ],
+   "hz": [
+    [
+     "60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "43.7",
+     "43.7",
+     "43.7",
+     "43.7",
+     "43.7",
+     "43.7"
+    ]
+   ],
+   "length": [
+    [
+     "2400",
+     "2400",
+     "2400",
+     "2400",
+     "2400",
+     "2400"
+    ],
+    [
+     "3312",
+     "3312",
+     "3312",
+     "3312",
+     "3312",
+     "3312"
+    ]
+   ],
+   "width": [
+    [
+     "950",
+     "950",
+     "950",
+     "950",
+     "950",
+     "950"
+    ],
+    [
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100"
+    ]
+   ],
+   "height": [
+    [
+     "1510",
+     "1510",
+     "1510",
+     "1510",
+     "1510",
+     "1510"
+    ],
+    [
+     "1760",
+     "1760",
+     "1760",
+     "1760",
+     "1760",
+     "1760"
+    ]
+   ],
+   "weight": [
+    [
+     "1243",
+     "1243",
+     "1243",
+     "1243",
+     "1243",
+     "1243"
+    ],
+    [
+     "2043",
+     "2043",
+     "2043",
+     "2043",
+     "2043",
+     "2043"
+    ]
+   ],
+   "tank": [
+    [
+     "200",
+     "200",
+     "200",
+     "200",
+     "200",
+     "200"
+    ],
+    [
+     "290",
+     "290",
+     "290",
+     "290",
+     "290",
+     "290"
+    ]
+   ],
+   "engine": [
+    [
+     "B6M11G176/6",
+     "BM11G176/6",
+     "BM11G176/6",
+     "BM11G176/6",
+     "6M11G176/6",
+     "BM11G176/6"
+    ]
+   ],
+   "cyl": [
+    [
+     "§]",
+     "6",
+     "B",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "layout": [
+    [
+     "In line",
+     "In line",
+     "In line",
+     "In line",
+     "In line",
+     "In line"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled"
+    ]
+   ],
+   "bore": [
+    [
+     "105 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm",
+     "105 x 130 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "6.75 L",
+     "B6.75L",
+     "6.75 L",
+     "B6.75L",
+     "6.75L",
+     "6.75 L"
+    ]
+   ],
+   "compr": [
+    [
+     "18:1",
+     "18:1",
+     "18:1",
+     "18:1",
+     "18:1",
+     "18:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "182/1800 (kW /rpm)",
+     "182/1800 (kW /rpm)",
+     "182/1800 (kW /rpm)",
+     "182/1800 (kW /rpm)",
+     "182/1800 (kW /rpm)",
+     "182/1800 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "200/1800 (kW /rpm)",
+     "200/1800 (kW /rpm)",
+     "2007/1800 (kW /rpm)",
+     "200/1800 (kW /rpm)",
+     "200/1800 (kW/rpm)",
+     "200/1800 (kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic"
+    ]
+   ],
+   "oil": [
+    [
+     "20 L",
+     "20L",
+     "20L",
+     "20L",
+     "20L",
+     "20L"
+    ]
+   ],
+   "coolant": [
+    [
+     "8L",
+     "BL",
+     "BL",
+     "8L",
+     "8L",
+     "8L"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "48.6 L/H",
+     "48.6 L/H",
+     "48.6 L/H",
+     "48.6 L/H",
+     "48.6 L/H",
+     "48.6 L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "43.7 L/H",
+     "43.7 L/H",
+     "43.7 L/H",
+     "43.7 L/H",
+     "43.7 L/H",
+     "43.7 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "32.6 L/H",
+     "32.6 L/H",
+     "32.6 L/H",
+     "32.6 L/H",
+     "32.6 L/H",
+     "32.6 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "22.6 L/H",
+     "22.6 L/H",
+     "22.6 L/H",
+     "22.6 L/H",
+     "22.6 L/H",
+     "22.6 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7918
+    ],
+    "left": 0.522,
+    "right": 0.9557,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5625,
+     0.7197,
+     0.7918
+    ],
+    "left": 0.5349,
+    "right": 0.9565,
+    "labels": [
+     "Generator specifications",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.5482,
+    "right": 0.9569,
+    "labels": [
+     "Length (L)",
+     "Width (W)",
+     "Height (H)",
+     "Dry weight",
+     "Fuel tank"
+    ]
+   },
+   "3": {
+    "bands": 13,
+    "lines": [
+     0.2711
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Engine model",
+     "Number of cylinders",
+     "Cylinder arrangement",
+     "Cycle",
+     "Aspiration",
+     "Bore x Stroke",
+     "Displacement",
+     "Compression ratio",
+     "Prime power/Speed",
+     "Standby power /Speed",
+     "Speed governor",
+     "Cooling system (open type)",
+     "Cooling system (silent type)"
+    ]
+   },
+   "4": {
+    "bands": 13,
+    "lines": [
+     0.7503
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Total lubrication system capacity",
+     "Coolant capacity (with radiator)",
+     "Speed stability (%)",
+     "Start type",
+     "Maximum exhaust temperature",
+     "Exhaust gas flow",
+     "Maximum allowed back pressure",
+     "Intake air flow",
+     "Cooling air flow",
+     "Consumption @ 100% load ESP",
+     "Consumption @ 100% load PRP",
+     "Consumption @ 75% load PRP",
+     "Consumption @ 50% load PRP"
+    ]
+   },
+   "5": {
+    "bands": 3,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Exciter type",
+     "Power factor",
+     "Voltage adjust range"
+    ]
+   },
+   "6": {
+    "bands": 3,
+    "lines": [
+     0.7584
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Voltage regulation NL-FL",
+     "Insulation grade",
+     "Protection grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": true,
+  "off": [],
+  "keep": {
+   "model": [
+    "KPX-B200P"
+   ],
+   "power": [
+    "160/200",
+    "176/220"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "43.7"
+   ],
+   "length": [
+    "2400",
+    "3312"
+   ],
+   "width": [
+    "950",
+    "1100"
+   ],
+   "height": [
+    "1510",
+    "1760"
+   ],
+   "weight": [
+    "1243",
+    "2043"
+   ],
+   "tank": [
+    "200",
+    "290"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "In line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged and Aftercooled"
+   ],
+   "bore": [
+    "105 x 130 mm"
+   ],
+   "disp": [
+    "6.75 L"
+   ],
+   "compr": [
+    "18:1"
+   ],
+   "engPrime": [
+    "182/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    "200/1800 (kW /rpm)"
+   ],
+   "gov": [
+    "Electronic"
+   ],
+   "oil": [
+    "20 L"
+   ],
+   "coolant": [
+    "8L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "48.6 L/H"
+   ],
+   "fuel100": [
+    "43.7 L/H"
+   ],
+   "fuel75": [
+    "32.6 L/H"
+   ],
+   "fuel50": [
+    "22.6 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "ip": "không đủ phiếu: \"P23\"",
+   "engine": "mã đọc \"BM11G176/6\" chỉ khác web \"6M11G176/6\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được"
+  }
+ }
+}

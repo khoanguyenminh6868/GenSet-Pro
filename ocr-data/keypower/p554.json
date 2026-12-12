@@ -1,0 +1,750 @@
+{
+ "id": "p554",
+ "url": "https://www.keypower.com/kpx-p11p-60hz-9kw-11kva-perkins-engine-403d-11g-diesel-generator_p554.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-P11P%EF%BC%88403D-11G%EF%BC%89.pdf",
+ "pdfBytes": 3655922,
+ "pdfSha256": "1985e94bc82da23123949e5cc4d65cdc39d913298043966887c86469e447c276",
+ "readAt": "2026-12-12T07:24:34.341Z",
+ "web": {
+  "model": "KPX-P11P",
+  "prime": "9/11",
+  "standby": "10/12",
+  "hz": "60",
+  "fuel": "3",
+  "engine": "403D-11G",
+  "ip": "IP23",
+  "title": "KPX-P11P 60Hz 9kW 11kVA Perkins Engine 403D-11G Diesel Generator Manufacturer,KPX-P11P 60Hz 9kW 11kVA Perkins Engine 403D-11G Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KPX-P11P"
+   ],
+   "power": [
+    "9/11",
+    "10/12"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "3"
+   ],
+   "length": [
+    "1620",
+    "2602"
+   ],
+   "width": [
+    "950",
+    "1100"
+   ],
+   "height": [
+    "1400",
+    "1525"
+   ],
+   "weight": [
+    "950",
+    "1500"
+   ],
+   "tank": [
+    "100",
+    "100"
+   ],
+   "engine": [
+    "403D-11G"
+   ],
+   "cyl": [
+    "3"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Naturally aspirated"
+   ],
+   "bore": [
+    "77*81mm"
+   ],
+   "disp": [
+    "1.31L"
+   ],
+   "compr": [
+    "22.5:1"
+   ],
+   "engPrime": [
+    "10.7/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    "11.8/1800 (kW /rpm)"
+   ],
+   "gov": [
+    "Mechanical"
+   ],
+   "oil": [
+    "6 L"
+   ],
+   "coolant": [
+    null
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "3.8 L/H"
+   ],
+   "fuel100": [
+    "3.2 L/H"
+   ],
+   "fuel75": [
+    "2.5 L/H"
+   ],
+   "fuel50": [
+    "1.8 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "coolant": "không đủ phiếu: \"BL\" \"6L\"",
+   "ip": "không đủ phiếu: \"P23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-P11P",
+     "KPX-P11P",
+     "KPX-P11P",
+     "KPX-P11P",
+     "KPX-P11P",
+     "KPX-P11P"
+    ]
+   ],
+   "power": [
+    [
+     "8/11",
+     "9/11",
+     "9/11",
+     "9/11",
+     "9/11",
+     "9/11"
+    ],
+    [
+     "10/12",
+     "10/12",
+     "10/12",
+     "10/12",
+     "10/12",
+     "10/12"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480"
+    ]
+   ],
+   "hz": [
+    [
+     "60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "3",
+     "3",
+     "3",
+     "3",
+     "3",
+     "3"
+    ]
+   ],
+   "length": [
+    [
+     "1620",
+     "1620",
+     "1620",
+     "1620",
+     "1620",
+     "1620"
+    ],
+    [
+     "2602",
+     "2602",
+     "2602",
+     "2602",
+     "2602",
+     "2602"
+    ]
+   ],
+   "width": [
+    [
+     "950",
+     "950",
+     "950",
+     "950",
+     "950",
+     "950"
+    ],
+    [
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100",
+     "1100"
+    ]
+   ],
+   "height": [
+    [
+     "1400",
+     "1400",
+     "1400",
+     "1400",
+     "1400",
+     "1400"
+    ],
+    [
+     "1525",
+     "1525",
+     "1525",
+     "1525",
+     "1525",
+     "1525"
+    ]
+   ],
+   "weight": [
+    [
+     "950",
+     "850",
+     "950",
+     "950",
+     "950",
+     "950"
+    ],
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "tank": [
+    [
+     "100",
+     "100",
+     "100",
+     "100",
+     "100",
+     "100"
+    ],
+    [
+     "100",
+     "100",
+     "100",
+     "100",
+     "100",
+     "100"
+    ]
+   ],
+   "engine": [
+    [
+     "403D-11G",
+     "403D-11G",
+     "4030-116",
+     "403D-11G",
+     "403D-11G",
+     "403D-11G"
+    ]
+   ],
+   "cyl": [
+    [
+     "3",
+     "3",
+     "3",
+     "3",
+     "3",
+     "3"
+    ]
+   ],
+   "layout": [
+    [
+     "Vertical in-line",
+     "Vertical in-line",
+     "Vertical inine",
+     "Vertical in-line",
+     "Vertical in-line",
+     "Vertical in-line"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated",
+     "Naturally aspirated"
+    ]
+   ],
+   "bore": [
+    [
+     "77*81Tmm",
+     "77*81mm",
+     "77*81mm",
+     "77*81mm",
+     "77*81mm",
+     "77*81mm"
+    ]
+   ],
+   "disp": [
+    [
+     "1.31L",
+     "1.31L",
+     "1.31L",
+     "1.31L",
+     "1.31L",
+     "1.31L"
+    ]
+   ],
+   "compr": [
+    [
+     "22.5:1",
+     "22:51",
+     "22.5:",
+     "22.5:1",
+     "22.5:1",
+     "22.5:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "10.7/1800 (kW /rpm)",
+     "10.7/1800 (kW/rpm)",
+     "10.7/1800 (kW/rpm)",
+     "10.7/1800 (kW /rpm)",
+     "10.7/1800 (kW/rpm)",
+     "10.7 /1800 (kW/rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "11.8/1800 (kW /rpm)",
+     "11.8/1800 (kW/rpm)",
+     "11.8/1800 (kW/rpm)",
+     "11.8/1800 (kW/rpm)",
+     "11.8/1800 (kW/rpm)",
+     "11.8/1800 (kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "Mechanical",
+     "Mechanical",
+     "Mechanical",
+     "Mechanical",
+     "Mechanical",
+     "Mechanical"
+    ]
+   ],
+   "oil": [
+    [
+     "6 L",
+     "BL",
+     "BL",
+     "BL",
+     "6L",
+     "BL"
+    ]
+   ],
+   "coolant": [
+    [
+     "BL",
+     "BL",
+     "BL",
+     "BL",
+     "6L",
+     "BL"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "3.8 L/H",
+     "3.8L/H",
+     "3.8L/H",
+     "3.8L/H",
+     "3.8L/H",
+     "3.8L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "3.2 L/H",
+     "3.2L/H",
+     "3.2L/H",
+     "3.2L/H",
+     "3.2L/H",
+     "3.2L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "2.5 L/H",
+     "2.5L/H",
+     "2.5 L/H",
+     "2.5 L/H",
+     "25L/H",
+     "2.5L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "1.8 L/H",
+     "1.8 L/H",
+     "1.8 L/H",
+     "1.8 L/H",
+     "1.8L/H",
+     "1.8L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7769
+    ],
+    "left": 0.522,
+    "right": 0.9557,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5625,
+     0.7148,
+     0.7769
+    ],
+    "left": 0.5349,
+    "right": 0.9565,
+    "labels": [
+     "Generator specifications",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.5482,
+    "right": 0.9569,
+    "labels": [
+     "Length (L)",
+     "Width (W)",
+     "Height (H)",
+     "Dry weight",
+     "Fuel tank"
+    ]
+   },
+   "3": {
+    "bands": 13,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Engine model",
+     "Number of cylinders",
+     "Cylinder arrangement",
+     "Cycle",
+     "Aspiration",
+     "Bore x Stroke",
+     "Displacement",
+     "Compression ratio",
+     "Prime power/Speed",
+     "Standby power /Speed",
+     "Speed governor",
+     "Cooling system (open type)",
+     "Cooling system (silent type)"
+    ]
+   },
+   "4": {
+    "bands": 13,
+    "lines": [
+     0.757
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Total lubrication system capacity",
+     "Coolant capacity (with radiator)",
+     "Speed stability (%)",
+     "Start type",
+     "Maximum exhaust temperature",
+     "Exhaust gas flow",
+     "Maximum allowed back pressure",
+     "Intake air flow",
+     "Cooling air flow",
+     "Consumption @ 100% load ESP",
+     "Consumption @ 100% load PRP",
+     "Consumption @ 75% load PRP",
+     "Consumption @ 50% load PRP"
+    ]
+   },
+   "5": {
+    "bands": 3,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Exciter type",
+     "Power factor",
+     "Voltage adjust range"
+    ]
+   },
+   "6": {
+    "bands": 3,
+    "lines": [
+     0.7584
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Voltage regulation NL-FL",
+     "Insulation grade",
+     "Protection grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": true,
+  "off": [],
+  "keep": {
+   "model": [
+    "KPX-P11P"
+   ],
+   "power": [
+    "9/11",
+    "10/12"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "3"
+   ],
+   "length": [
+    "1620",
+    "2602"
+   ],
+   "width": [
+    "950",
+    "1100"
+   ],
+   "height": [
+    "1400",
+    "1525"
+   ],
+   "weight": [
+    "950",
+    "1500"
+   ],
+   "tank": [
+    "100",
+    "100"
+   ],
+   "engine": [
+    "403D-11G"
+   ],
+   "layout": [
+    "Vertical in-line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Naturally aspirated"
+   ],
+   "compr": [
+    "22.5:1"
+   ],
+   "engPrime": [
+    "10.7/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    "11.8/1800 (kW /rpm)"
+   ],
+   "gov": [
+    "Mechanical"
+   ],
+   "oil": [
+    "6 L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "3.8 L/H"
+   ],
+   "fuel75": [
+    "2.5 L/H"
+   ],
+   "fuel50": [
+    "1.8 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "coolant": "không đủ phiếu: \"BL\" \"6L\"",
+   "ip": "không đủ phiếu: \"P23\"",
+   "bore": "xi lanh × đường kính × hành trình = 1.13 L, tờ ghi 1.31 L",
+   "cyl": "xi lanh × đường kính × hành trình = 1.13 L, tờ ghi 1.31 L",
+   "disp": "xi lanh × đường kính × hành trình = 1.13 L, tờ ghi 1.31 L",
+   "fuel100": "3.2 L/h không hợp 3 L/h ở 100 %"
+  }
+ }
+}

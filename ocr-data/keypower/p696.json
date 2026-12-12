@@ -1,0 +1,764 @@
+{
+ "id": "p696",
+ "url": "https://www.keypower.com/kpx-w2000p-60hz-1600kw-2000kva-weichai-engine-20m33d2230e311-diesel-generator_p696.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KPX-W2000P(20M33D2230E311).pdf",
+ "pdfBytes": 3594848,
+ "pdfSha256": "404336ca2bedd21f814a86602aef8eb39dd8e6253fdfba25a7e91b139a925995",
+ "readAt": "2026-12-12T07:20:08.053Z",
+ "web": {
+  "model": "KPX-W2000P",
+  "prime": "1600/2000",
+  "standby": "1800/2250",
+  "hz": "60",
+  "fuel": "494",
+  "engine": "20M33D2230E311",
+  "ip": "IP23",
+  "title": "KPX-W2000P 60Hz 1600kW 2000kVA  Weichai Engine 20M33D2230E311 Diesel Generator Manufacturer,KPX-W2000P 60Hz 1600kW 2000kVA  Weichai Engine 20M33D2230E311 Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KPX-W2000P"
+   ],
+   "power": [
+    "1600/ 2000",
+    "1800/ 2250"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    null
+   ],
+   "length": [
+    "5800",
+    "12192"
+   ],
+   "width": [
+    "2800",
+    "2438"
+   ],
+   "height": [
+    "3400",
+    "2591"
+   ],
+   "weight": [
+    null,
+    "23850"
+   ],
+   "tank": [
+    null,
+    null
+   ],
+   "engine": [
+    "20M33D2230E311"
+   ],
+   "cyl": [
+    "20"
+   ],
+   "layout": [
+    "V-Type"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharging and intercooling"
+   ],
+   "bore": [
+    "150x185 mm"
+   ],
+   "disp": [
+    "65.4 L"
+   ],
+   "compr": [
+    "15:1"
+   ],
+   "engPrime": [
+    "2027/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    "2230/1800 (kW /rpm)"
+   ],
+   "gov": [
+    "ECU"
+   ],
+   "oil": [
+    "240 L"
+   ],
+   "coolant": [
+    "114 L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "556.9L/H"
+   ],
+   "fuel100": [
+    "494 L/H"
+   ],
+   "fuel75": [
+    "364.4L/H"
+   ],
+   "fuel50": [
+    "252.7 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "fuel": "không đủ phiếu: \"494\" \"484\"",
+   "weight": "tờ ghi N/A",
+   "tank": "tờ ghi N/A",
+   "tank#2": "tờ ghi N/A",
+   "ip": "không đủ phiếu: \"P23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KPX-W2000P",
+     "KPX-W2000P",
+     "KPX-W2000P",
+     "KPX-W2000P",
+     "KPX-W2000P",
+     "KPX-W2000P"
+    ]
+   ],
+   "power": [
+    [
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000",
+     "1600/ 2000"
+    ],
+    [
+     "1800/ 2250",
+     "1800/ 2250",
+     "1800/ 2250",
+     "1800/ 2250",
+     "1800/ 2250",
+     "1800/ 2250"
+    ]
+   ],
+   "rpm": [
+    [
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800",
+     "1800"
+    ]
+   ],
+   "volt": [
+    [
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480",
+     "220~480"
+    ]
+   ],
+   "hz": [
+    [
+     "60",
+     "60",
+     "60",
+     "60",
+     "60",
+     "60"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "494",
+     "484",
+     "494",
+     "484",
+     "494",
+     "494"
+    ]
+   ],
+   "length": [
+    [
+     "5800",
+     "5800",
+     "5800",
+     "5800",
+     "5800",
+     "5800"
+    ],
+    [
+     "12192",
+     "12192",
+     "12192",
+     "12192",
+     "12192",
+     "12192"
+    ]
+   ],
+   "width": [
+    [
+     "2800",
+     "2800",
+     "2800",
+     "2800",
+     "2800",
+     "2800"
+    ],
+    [
+     "2438",
+     "2438",
+     "2438",
+     "2438",
+     "2438",
+     "2438"
+    ]
+   ],
+   "height": [
+    [
+     "3400",
+     "3400",
+     "3400",
+     "3400",
+     "3400",
+     "3400"
+    ],
+    [
+     "2591",
+     "2591",
+     "2591",
+     "2591",
+     "2591",
+     "2591"
+    ]
+   ],
+   "weight": [
+    [
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A"
+    ],
+    [
+     "23850",
+     "23850",
+     "23850",
+     "23850",
+     "23850",
+     "23850"
+    ]
+   ],
+   "tank": [
+    [
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A"
+    ],
+    [
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A"
+    ]
+   ],
+   "engine": [
+    [
+     "20M33D2230E311",
+     "20M33D2230E311",
+     "20M33D2230E311",
+     "20M33D2230E311",
+     "20M33D2230E311",
+     "20M33D2230E311"
+    ]
+   ],
+   "cyl": [
+    [
+     "20",
+     "20",
+     "0",
+     "20",
+     "20",
+     "20"
+    ]
+   ],
+   "layout": [
+    [
+     "V-Type",
+     "V-Type",
+     "V-Type",
+     "V-Type",
+     "V-Type",
+     "V-Type"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Turbocharging and intercooling",
+     "Turbocharging and intercooling",
+     "Turbocharging and intercooling",
+     "Turbocharging and intercooling",
+     "Turbocharging and intercooling",
+     "Turbocharging and intercooling"
+    ]
+   ],
+   "bore": [
+    [
+     "150x185 mm",
+     "150x185 mm",
+     "150x185 mm",
+     "150x185 mm",
+     "150x185 mm",
+     "150x185 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "65.4 L",
+     "65.4 L",
+     "65.4 L",
+     "65.4 L",
+     "65.4 L",
+     "65.4 L"
+    ]
+   ],
+   "compr": [
+    [
+     "15:1",
+     "15:1",
+     "15:1",
+     "15:1",
+     "15:1",
+     "15:1"
+    ]
+   ],
+   "engPrime": [
+    [
+     "2027/1800 (kW /rpm)",
+     "2027/1800 (kW /rpm)",
+     "2027/1800 (kW/rpm)",
+     "2027/1800 (kW/rpm)",
+     "2027/1800 (kW/rpm)",
+     "2027/1800 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "2230/1800 (kW /rpm)",
+     "2230/1800 (kW /rpm)",
+     "2230/1800 (kW/rpm)",
+     "2230/1800 (kW /rpm)",
+     "2230/1800 (kW/rpm)",
+     "2230/1800 (kW/rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "ECU",
+     "ECU",
+     "ECU",
+     "ECU",
+     "ECU",
+     "ECU"
+    ]
+   ],
+   "oil": [
+    [
+     "240 L",
+     "240 L",
+     "240L",
+     "240 L",
+     "240 L",
+     "240 L"
+    ]
+   ],
+   "coolant": [
+    [
+     "114 L",
+     "114 L",
+     "114 L",
+     "114 L",
+     "114 L",
+     "114 L"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "556.9. /H",
+     "556.8L/H",
+     "556.9L/H",
+     "556.9L/H",
+     "556.9L/H",
+     "556.9L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "494 L/H",
+     "484 L/H",
+     "494 L/H",
+     "494 L/H",
+     "494 L/H",
+     "494 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "364.4L/H",
+     "364.4L/H",
+     "364.4L/H",
+     "364.4L/H",
+     "364.4L/H",
+     "364.4L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "252.7 L./H",
+     "252.7 L/H",
+     "252.7 L/H",
+     "252.7 L/H",
+     "252.7 L/H",
+     "252.7 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7918
+    ],
+    "left": 0.522,
+    "right": 0.9557,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5625,
+     0.7197,
+     0.7918
+    ],
+    "left": 0.5349,
+    "right": 0.9565,
+    "labels": [
+     "Generator specifications",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.5482,
+    "right": 0.9569,
+    "labels": [
+     "Length (L)",
+     "Width (W)",
+     "Height (H)",
+     "Dry weight",
+     "Fuel tank"
+    ]
+   },
+   "3": {
+    "bands": 13,
+    "lines": [
+     0.266
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Engine model",
+     "Number of cylinders",
+     "Cylinder arrangement",
+     "Cycle",
+     "Aspiration",
+     "Bore x Stroke",
+     "Displacement",
+     "Compression ratio",
+     "Prime power/Speed",
+     "Standby power /Speed",
+     "Speed governor",
+     "Cooling system (open type)",
+     "Cooling system (silent type)"
+    ]
+   },
+   "4": {
+    "bands": 13,
+    "lines": [
+     0.7435
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Total lubrication system capacity",
+     "Coolant capacity (with radiator)",
+     "Speed stability (%)",
+     "Start type",
+     "Maximum exhaust temperature",
+     "Exhaust gas flow",
+     "Maximum allowed back pressure",
+     "Intake air flow",
+     "Cooling air flow",
+     "Consumption @ 100% load ESP",
+     "Consumption @ 100% load PRP",
+     "Consumption @ 75% load PRP",
+     "Consumption @ 50% load PRP"
+    ]
+   },
+   "5": {
+    "bands": 3,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Exciter type",
+     "Power factor",
+     "Voltage adjust range"
+    ]
+   },
+   "6": {
+    "bands": 3,
+    "lines": [
+     0.7584
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Voltage regulation NL-FL",
+     "Insulation grade",
+     "Protection grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "fuel",
+    "sheet": null,
+    "web": "494",
+    "why": "không đủ phiếu: \"494\" \"484\""
+   }
+  ],
+  "keep": {
+   "model": [
+    "KPX-W2000P"
+   ],
+   "power": [
+    "1600/ 2000",
+    "1800/ 2250"
+   ],
+   "rpm": [
+    "1800"
+   ],
+   "volt": [
+    "220~480"
+   ],
+   "hz": [
+    "60"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "length": [
+    "5800",
+    "12192"
+   ],
+   "height": [
+    "3400",
+    "2591"
+   ],
+   "weight": [
+    null,
+    "23850"
+   ],
+   "engine": [
+    "20M33D2230E311"
+   ],
+   "cyl": [
+    "20"
+   ],
+   "layout": [
+    "V-Type"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharging and intercooling"
+   ],
+   "bore": [
+    "150x185 mm"
+   ],
+   "disp": [
+    "65.4 L"
+   ],
+   "compr": [
+    "15:1"
+   ],
+   "engPrime": [
+    "2027/1800 (kW /rpm)"
+   ],
+   "engStandby": [
+    "2230/1800 (kW /rpm)"
+   ],
+   "gov": [
+    "ECU"
+   ],
+   "oil": [
+    "240 L"
+   ],
+   "coolant": [
+    "114 L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "556.9L/H"
+   ],
+   "fuel100": [
+    "494 L/H"
+   ],
+   "fuel75": [
+    "364.4L/H"
+   ],
+   "fuel50": [
+    "252.7 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "fuel": "không đủ phiếu: \"494\" \"484\"",
+   "weight": "tờ ghi N/A",
+   "tank": "tờ ghi N/A",
+   "tank#2": "tờ ghi N/A",
+   "ip": "không đủ phiếu: \"P23\"",
+   "width": "bản có vỏ nhỏ hơn bản trần"
+  }
+ }
+}

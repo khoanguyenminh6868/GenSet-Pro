@@ -1,0 +1,762 @@
+{
+ "id": "p451",
+ "url": "https://www.keypower.com/kp-b375p-50hz-300kw-375kva-baudouin-engine-6m21g400-5-diesel-generator_p451.html",
+ "pdf": "https://www.keypower.com/uploadfile/attachment/KP-B375P_6M21G4005.pdf",
+ "pdfBytes": 4126177,
+ "pdfSha256": "42e67bdb1b7b388cc1f79740b21fa4aaa3ac0a279513779dc0754a65722decd5",
+ "readAt": "2026-12-12T07:20:57.084Z",
+ "web": {
+  "model": "KP-B375P",
+  "prime": "300/375",
+  "standby": "320/400",
+  "hz": "50",
+  "fuel": "82.1",
+  "engine": "6M21G400/5",
+  "ip": "IP23",
+  "title": "KP-B375P 50Hz 300kW 375kVA  Baudouin Engine 6M21G400/5 Diesel Generator Manufacturer,KP-B375P 50Hz 300kW 375kVA  Baudouin Engine 6M21G400/5 Diesel Generator supplier"
+ },
+ "sheet": {
+  "fields": {
+   "model": [
+    "KP-B375P"
+   ],
+   "power": [
+    "300/375",
+    "320/400"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "82.1"
+   ],
+   "length": [
+    "2990",
+    "4212"
+   ],
+   "width": [
+    "1300",
+    "1500"
+   ],
+   "height": [
+    null,
+    "2236"
+   ],
+   "weight": [
+    "2568",
+    null
+   ],
+   "tank": [
+    null,
+    "650"
+   ],
+   "engine": [
+    null
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "In line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged and Aftercooled"
+   ],
+   "bore": [
+    "127 x 165 mm"
+   ],
+   "disp": [
+    "12.54 L"
+   ],
+   "compr": [
+    null
+   ],
+   "engPrime": [
+    null
+   ],
+   "engStandby": [
+    "385/1500 (kW /rpm)"
+   ],
+   "gov": [
+    "Electronic"
+   ],
+   "oil": [
+    "34 L"
+   ],
+   "coolant": [
+    "25L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "91.3 L/H"
+   ],
+   "fuel100": [
+    "82.1 L/H"
+   ],
+   "fuel75": [
+    "60.7 L/H"
+   ],
+   "fuel50": [
+    "41 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ],
+   "ip": [
+    null
+   ]
+  },
+  "bad": {
+   "height": "không đủ phiếu: \"1780\" \"1790\"",
+   "weight#2": "không đủ phiếu: \"3746\" \"37486\"",
+   "tank": "tờ ghi NA",
+   "engine": "không đủ phiếu: \"B6M21G400/5\" \"BM21G400/5\" \"6M21G400/5\"",
+   "compr": "không đủ phiếu: \"16:01\"",
+   "engPrime": "không đủ phiếu: \"3350/1500 (kW /rpm)\" \"350/1500 (kW /rpm])\" \"350/1500 (kW /rpm)\" \"3350/1500 (kW/rpm)\"",
+   "ip": "không đủ phiếu: \"P23\""
+  },
+  "raw": {
+   "model": [
+    [
+     "KP-B375P",
+     "KP-B375P",
+     "KP-B375P",
+     "KP-B375P",
+     "KP-B375P",
+     "KP-B375P"
+    ]
+   ],
+   "power": [
+    [
+     "300/375",
+     "300/375",
+     "300/375",
+     "300/375",
+     "300/375",
+     "300/375"
+    ],
+    [
+     "320/400",
+     "320/400",
+     "320/400",
+     "320/400",
+     "320/400",
+     "320/400"
+    ]
+   ],
+   "rpm": [
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "volt": [
+    [
+     "380~415",
+     "380~415",
+     "380-415",
+     "380~415",
+     "380~415",
+     "380~415"
+    ]
+   ],
+   "hz": [
+    [
+     "50",
+     "50",
+     "50",
+     "50",
+     "50",
+     "50"
+    ]
+   ],
+   "phase": [
+    [
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH",
+     "3-PH"
+    ]
+   ],
+   "pf": [
+    [
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8",
+     "0.8"
+    ]
+   ],
+   "fuel": [
+    [
+     "82.1",
+     "82.1",
+     "82.1",
+     "82.1",
+     "82.1",
+     "82.1"
+    ]
+   ],
+   "length": [
+    [
+     "2990",
+     "2990",
+     "2990",
+     "2990",
+     "2990",
+     "2990"
+    ],
+    [
+     "4212",
+     "4212",
+     "4212",
+     "4212",
+     "4212",
+     "4212"
+    ]
+   ],
+   "width": [
+    [
+     "1300",
+     "1300",
+     "1300",
+     "1300",
+     "1300",
+     "1300"
+    ],
+    [
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500",
+     "1500"
+    ]
+   ],
+   "height": [
+    [
+     "1780",
+     "1780",
+     "1790",
+     "1790",
+     "1790",
+     "1790"
+    ],
+    [
+     "2236",
+     "2236",
+     "2236",
+     "2236",
+     "2236",
+     "2236"
+    ]
+   ],
+   "weight": [
+    [
+     "2568",
+     "2568",
+     "2568",
+     "2568",
+     "2568",
+     "2568"
+    ],
+    [
+     "3746",
+     "37486",
+     "3746",
+     "37486",
+     "3746",
+     "3746"
+    ]
+   ],
+   "tank": [
+    [
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA",
+     "NA"
+    ],
+    [
+     "650",
+     "650",
+     "650",
+     "650",
+     "650",
+     "650"
+    ]
+   ],
+   "engine": [
+    [
+     "B6M21G400/5",
+     "BM21G400/5",
+     "6M21G400/5",
+     "BM21G400/5",
+     "6M21G400/5",
+     "B6M21G400/5"
+    ]
+   ],
+   "cyl": [
+    [
+     "§]",
+     "6",
+     "§",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   "layout": [
+    [
+     "In line",
+     "In line",
+     "In line",
+     "In line",
+     "In line",
+     "In line"
+    ]
+   ],
+   "cycle": [
+    [
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke",
+     "Four stroke"
+    ]
+   ],
+   "asp": [
+    [
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled",
+     "Turbocharged and Aftercooled"
+    ]
+   ],
+   "bore": [
+    [
+     "127 x 165 mm",
+     "127 x 165 mm",
+     "127 x 165 mm",
+     "127 x 165 mm",
+     "127 x 165 mm",
+     "127 x 165 mm"
+    ]
+   ],
+   "disp": [
+    [
+     "12.54 L",
+     "12.54 L",
+     "12.54 L",
+     "12.54 L",
+     "12.54 L",
+     "12.54 L"
+    ]
+   ],
+   "compr": [
+    [
+     "16:01",
+     "16:01",
+     "16:01",
+     "16:01",
+     "16:01",
+     "16:01"
+    ]
+   ],
+   "engPrime": [
+    [
+     "3350/1500 (kW /rpm)",
+     "350/1500 (kW /rpm])",
+     "350/1500 (kW /rpm)",
+     "3350/1500 (kW/rpm)",
+     "3350/1500 (kW/rpm)",
+     "350/1500 (kW /rpm)"
+    ]
+   ],
+   "engStandby": [
+    [
+     "3385/1500 (kW /rpm)",
+     "385/1500 (kW/rpm])",
+     "385/1500 (kW /rpm)",
+     "385/1500 (kW/rpm)",
+     "385/1500 (kW/rpm)",
+     "385/1500 (kW /rpm)"
+    ]
+   ],
+   "gov": [
+    [
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic",
+     "Electronic"
+    ]
+   ],
+   "oil": [
+    [
+     "34 L",
+     "34 L",
+     "34L",
+     "34 L",
+     "34L",
+     "34 L"
+    ]
+   ],
+   "coolant": [
+    [
+     "25L",
+     "a25L",
+     "e5L",
+     "25L",
+     "251L",
+     "25 L"
+    ]
+   ],
+   "start": [
+    [
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical",
+     "Electrical"
+    ]
+   ],
+   "fuelEsp": [
+    [
+     "91.3 L/H",
+     "91.3 L/H",
+     "91.3 L/H",
+     "91.3 L/H",
+     "91.3L/H",
+     "91.3L/H"
+    ]
+   ],
+   "fuel100": [
+    [
+     "82.1 L/H",
+     "82.1 L/H",
+     "82.1 L/H",
+     "82.1 L/H",
+     "82.1 L/H",
+     "82.1 L/H"
+    ]
+   ],
+   "fuel75": [
+    [
+     "60.7 L/H",
+     "60.7 L/H",
+     "60.7 L/H",
+     "60.7 L/H",
+     "60.7 L/H",
+     "60.7 L/H"
+    ]
+   ],
+   "fuel50": [
+    [
+     "41 L/H",
+     "41 L/H",
+     "41 L/H",
+     "41 L/H",
+     "41 L/H",
+     "41 L/H"
+    ]
+   ],
+   "excit": [
+    [
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited",
+     "Brushless, self-excited"
+    ]
+   ],
+   "insul": [
+    [
+     "H",
+     "H",
+     "H",
+     "H",
+     "H",
+     "H"
+    ]
+   ],
+   "ip": [
+    [
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23",
+     "P23"
+    ]
+   ]
+  },
+  "grid": {
+   "0": {
+    "bands": 1,
+    "lines": [
+     0.7918
+    ],
+    "left": 0.522,
+    "right": 0.9557,
+    "labels": [
+     "GENERATOR MODEL"
+    ]
+   },
+   "1": {
+    "bands": 12,
+    "lines": [
+     0.5625,
+     0.7197,
+     0.7918
+    ],
+    "left": 0.5349,
+    "right": 0.9565,
+    "labels": [
+     "Generator specifications",
+     "Power",
+     "Rated speed",
+     "Available voltages",
+     "Frequency",
+     "Phase",
+     "Power factor",
+     "Fuel cons 100%",
+     "Starting power",
+     "Recommended battery",
+     "Number of batteries",
+     "Auxiliary voltage"
+    ]
+   },
+   "2": {
+    "bands": 5,
+    "lines": [],
+    "left": 0.5482,
+    "right": 0.9569,
+    "labels": [
+     "Length (L)",
+     "Width (W)",
+     "Height (H)",
+     "Dry weight",
+     "Fuel tank"
+    ]
+   },
+   "3": {
+    "bands": 13,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Engine model",
+     "Number of cylinders",
+     "Cylinder arrangement",
+     "Cycle",
+     "Aspiration",
+     "Bore x Stroke",
+     "Displacement",
+     "Compression ratio",
+     "Prime power/Speed",
+     "Standby power /Speed",
+     "Speed governor",
+     "Cooling system (open type)",
+     "Cooling system (silent type)"
+    ]
+   },
+   "4": {
+    "bands": 13,
+    "lines": [
+     0.7572
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Total lubrication system capacity",
+     "Coolant capacity (with radiator)",
+     "Speed stability (%)",
+     "Start type",
+     "Maximum exhaust temperature",
+     "Exhaust gas flow",
+     "Maximum allowed back pressure",
+     "Intake air flow",
+     "Cooling air flow",
+     "Consumption @ 100% load ESP",
+     "Consumption @ 100% load PRP",
+     "Consumption @ 75% load PRP",
+     "Consumption @ 50% load PRP"
+    ]
+   },
+   "5": {
+    "bands": 3,
+    "lines": [
+     0.2795
+    ],
+    "left": 0.0435,
+    "right": 0.478,
+    "labels": [
+     "Exciter type",
+     "Power factor",
+     "Voltage adjust range"
+    ]
+   },
+   "6": {
+    "bands": 3,
+    "lines": [
+     0.7584
+    ],
+    "left": 0.5236,
+    "right": 0.9581,
+    "labels": [
+     "Voltage regulation NL-FL",
+     "Insulation grade",
+     "Protection grade"
+    ]
+   }
+  }
+ },
+ "judge": {
+  "ok": false,
+  "off": [
+   {
+    "key": "engine",
+    "sheet": null,
+    "web": "6M21G400/5",
+    "why": "không đủ phiếu: \"B6M21G400/5\" \"BM21G400/5\" \"6M21G400/5\""
+   }
+  ],
+  "keep": {
+   "model": [
+    "KP-B375P"
+   ],
+   "power": [
+    "300/375",
+    "320/400"
+   ],
+   "rpm": [
+    "1500"
+   ],
+   "volt": [
+    "380~415"
+   ],
+   "hz": [
+    "50"
+   ],
+   "phase": [
+    "3-PH"
+   ],
+   "pf": [
+    "0.8"
+   ],
+   "fuel": [
+    "82.1"
+   ],
+   "length": [
+    "2990",
+    "4212"
+   ],
+   "width": [
+    "1300",
+    "1500"
+   ],
+   "tank": [
+    null,
+    "650"
+   ],
+   "cyl": [
+    "6"
+   ],
+   "layout": [
+    "In line"
+   ],
+   "cycle": [
+    "Four stroke"
+   ],
+   "asp": [
+    "Turbocharged and Aftercooled"
+   ],
+   "bore": [
+    "127 x 165 mm"
+   ],
+   "disp": [
+    "12.54 L"
+   ],
+   "engStandby": [
+    "385/1500 (kW /rpm)"
+   ],
+   "gov": [
+    "Electronic"
+   ],
+   "oil": [
+    "34 L"
+   ],
+   "coolant": [
+    "25L"
+   ],
+   "start": [
+    "Electrical"
+   ],
+   "fuelEsp": [
+    "91.3 L/H"
+   ],
+   "fuel100": [
+    "82.1 L/H"
+   ],
+   "fuel75": [
+    "60.7 L/H"
+   ],
+   "fuel50": [
+    "41 L/H"
+   ],
+   "excit": [
+    "Brushless, self-excited"
+   ],
+   "insul": [
+    "H"
+   ]
+  },
+  "drop": {
+   "height": "chỉ đọc được một cột: 1780 | 2236",
+   "weight#2": "không đủ phiếu: \"3746\" \"37486\"",
+   "tank": "tờ ghi NA",
+   "engine": "không đủ phiếu: \"B6M21G400/5\" \"BM21G400/5\" \"6M21G400/5\"",
+   "compr": "không đủ phiếu: \"16:01\"",
+   "engPrime": "không đủ phiếu: \"3350/1500 (kW /rpm)\" \"350/1500 (kW /rpm])\" \"350/1500 (kW /rpm)\" \"3350/1500 (kW/rpm)\"",
+   "ip": "không đủ phiếu: \"P23\"",
+   "weight": "chỉ đọc được một cột: 2568 | 37486"
+  }
+ }
+}
