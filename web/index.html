@@ -433,6 +433,12 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .filtrows select{flex:1 0 auto;max-width:100%;padding:6px 2px 6px 6px;font-size:13px}.filtrows input[type=number]{flex:1 0 110px;width:0!important;font-size:13px;align-self:stretch}.filtrows :is(input[type=number],#supUnit,#catUnit){order:2}.filtrows :is(#supModel,#supWonF){order:1}.filtrows .spacer,.filtrows label,.filtrows :is(#supCount,#catCount){display:none}}
 /* Desktop: Hãng narrower so the Model dropdown shares the first filter row; phone: "Có model" sits right after Yêu thích (order above) (Khoa, 2026-11-18). */
 @media (min-width:641px){#supMake{width:130px}}
+/* Bộ lọc tab Tổ máy (Khoa 12/12/2026): lưới 4 cột, điện thoại 2 cột; fitSel đặt width theo chữ trên điện thoại nên phải !important. */
+.gsfilt{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;align-items:center}.gsfilt>*{min-width:0}.gsfilt>input,.gsfilt>select{width:100%!important;height:36px;text-overflow:ellipsis}.gsfilt>.on{border-color:var(--violet)}
+.gspow{display:flex;align-items:center;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);overflow:hidden}.gspow:focus-within{border-color:var(--violet)}.gspow label{display:block!important;flex:none;padding:0 2px 0 10px;color:var(--muted);white-space:nowrap}
+.gspow input[type=number],.gspow select{border:0;border-radius:0;background:transparent;height:100%}.gspow input[type=number]{flex:1 1 44px!important;width:44px!important;padding:0 6px;appearance:textfield;-moz-appearance:textfield}.gspow input::-webkit-inner-spin-button,.gspow input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.gspow :is(input,select){order:0!important}.gspow :is(input,select):focus-visible{outline:0;box-shadow:none}.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:1px}.gspow select{flex:0 0 auto!important;width:auto!important;border-left:1px solid var(--line)}.gspow option{background:var(--panel2)}
+.gsinfo{grid-column:span 2;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
+@media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
 .supcard{padding:12px;display:flex;flex-direction:column;gap:6px;margin:8px 0}.suprow select,.suprow input{min-width:0}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 .tablewrap table{font-size:13px}
@@ -543,9 +549,10 @@ details.sec>div{margin-top:10px}
     <div class="bmeta">
       <div class="syncline"><span class="dot" id="sdot"></span><span id="stext">Đang tải dữ liệu...</span>
         <button class="ibtn" id="refreshBtn" aria-label="Refresh" title="Đồng bộ: trong ứng dụng trên máy tính, lấy gói mới trực tiếp từ muasamcong; ở nơi khác chỉ tải lại danh sách đã lưu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+        <button class="ibtn" data-catopen="genset" aria-label="Thông số" title="Thông số cấu hình: tổ máy, động cơ, bộ điều khiển, đầu phát rút từ dữ liệu của các nhà cung cấp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3"/><path d="M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z"/><path d="M1 11v4"/></svg></button>
         <button class="ibtn" id="syncNewBtn" hidden aria-label="Chỉ lấy gói mới" title="Chỉ lấy các gói mới nhất từ muasamcong (so với gói mới nhất trong hệ thống), không kiểm tra hay cập nhật gói cũ"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button class="ibtn" id="cfgBtn" hidden aria-label="Cấu hình hệ thống" title="Cấu hình hệ thống (chỉ Superadmin)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
-        <span class="navbtns"><button class="btn sm" id="supBtn" title="Danh sách nhà cung cấp máy phát điện, có nguồn cho từng thông tin"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M4 21V11l5 3v-3l5 3V5h5v16"/><path d="M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1"/></svg>Nhà cung cấp</button><button class="btn sm" id="bdBtn" title="Các nhà thầu gói máy phát điện trên muasamcong: gói đã dự, giá dự thầu, trúng hay không"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.9-4 3.8-6.2 7.5-6.2s6.6 2.2 7.5 6.2"/></svg>Nhà thầu</button><button class="btn sm" id="invBtn" title="Các chủ đầu tư gói máy phát điện: gói đã mời, gói đang mở, giá trúng so với giá gói, nhà thầu"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M2 10l10-6 10 6z"/><path d="M5 10v11M9.5 10v11M14.5 10v11M19 10v11"/></svg>Chủ đầu tư</button><button class="btn sm" data-catopen="engine" title="Thông số cấu hình: động cơ, bộ điều khiển, đầu phát rút từ dữ liệu của các nhà cung cấp"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3"/><path d="M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z"/><path d="M1 11v4"/></svg>Thông số</button></span></div>
+        <span class="navbtns"><button class="btn sm" id="supBtn" title="Danh sách nhà cung cấp máy phát điện, có nguồn cho từng thông tin"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M4 21V11l5 3v-3l5 3V5h5v16"/><path d="M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1"/></svg>Nhà cung cấp</button><button class="btn sm" id="bdBtn" title="Các nhà thầu gói máy phát điện trên muasamcong: gói đã dự, giá dự thầu, trúng hay không"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.9-4 3.8-6.2 7.5-6.2s6.6 2.2 7.5 6.2"/></svg>Nhà thầu</button><button class="btn sm" id="invBtn" title="Các chủ đầu tư gói máy phát điện: gói đã mời, gói đang mở, giá trúng so với giá gói, nhà thầu"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M2 10l10-6 10 6z"/><path d="M5 10v11M9.5 10v11M14.5 10v11M19 10v11"/></svg>Chủ đầu tư</button></span></div>
     </div>
     <div class="bnote" id="bnote" role="status" hidden></div>
   </header>
@@ -4588,10 +4595,10 @@ function renderCatalog() {
   $("#catUnit").onchange = (e) => set("unit", e.target.value);
   $("#catSort").onchange = (e) => set("sort", e.target.value);
 }
-// Thanh tab của Danh mục: ba tab của CAT_KIND rồi tab Tổ máy (tab-to-may, Khoa 12/12/2026; số = model tổ máy của mọi NCC).
+// Thanh tab của Danh mục: tab Tổ máy đứng đầu (Khoa 12/12/2026) rồi ba tab của CAT_KIND (tab-to-may; số = model tổ máy của mọi NCC).
 function catTabsHtml(cat) {
   const tab = (k, label, n) => h`<button type="button" role="tab" data-catkind="${k}" aria-selected="${String(k === catView.kind)}">${label} <span class="c">${n}</span></button>`;
-  return h`<div class="seg cattabs" role="tablist">${raw(Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join("") + tab("genset", "Tổ máy", gsIndex().length))}</div>`;
+  return h`<div class="seg cattabs" role="tablist">${raw(tab("genset", "Tổ máy", gsIndex().length) + Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join(""))}</div>`;
 }
 function catTabsBind(body) {
   body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60, open: null }; renderCatalog(); }));
@@ -4690,22 +4697,23 @@ function renderGensets(body) {
   const f = gsView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
   const fc = window.GenbidToMay.facetsOf(all);
   const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
-  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="row suprow">
-      <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
-      <select id="gsSup">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
-      <select id="gsMake" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
-      <select id="gsFreq">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
-    </div>
-    <div class="row suprow">
-      <label class="muted small" for="gsPower">Tổ máy cần</label>
-      <input type="number" id="gsPower" min="0" step="any" value="${f.power}" style="width:110px" placeholder="${matchMedia("(max-width:640px)").matches ? "Tổ máy cần" : "vd. 500"}">
-      <select id="gsUnit">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
-      <select id="gsRating" title="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", CAT_RATING.prime, f.rating) + opt("standby", CAT_RATING.standby, f.rating))}</select>
-      <select id="gsSort">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
-      <span class="spacer"></span><span class="muted small" id="catCount"></span>
+  // Bộ lọc xếp theo lưới (CSS .gsfilt, Khoa 12/12/2026): ô tìm và cụm công suất cùng cột, các ô chọn bằng nhau; ô đang lọc có viền (.on).
+  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="gsfilt">
+      <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." aria-label="Tìm tổ máy" value="${f.q}">
+      <select id="gsSup" aria-label="Nhà cung cấp">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
+      <select id="gsMake" aria-label="Hãng động cơ" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
+      <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
+      <div class="gspow" role="group" aria-label="Công suất cần" title="Lấy tổ máy có công suất từ số cần đến cao hơn 35%">
+        <label for="gsPower">Công suất</label>
+        <input type="number" id="gsPower" min="0" step="any" value="${f.power}" placeholder="vd. 500">
+        <select id="gsUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
+        <select id="gsRating" aria-label="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", "Liên tục", f.rating) + opt("standby", "Dự phòng", f.rating))}</select>
+      </div>
+      <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
+      <select id="gsSort" aria-label="Sắp xếp">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
     </div></div>
     <div class="mscroll"><div id="catList"></div>
-    <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Tổ máy cần" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
+    <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
   renderGsList();
   bindFilt("catFilt");
   const set = (k, v) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; renderGsList(); };
@@ -4713,12 +4721,17 @@ function renderGensets(body) {
   $("#gsQ").oninput = (e) => set("q", e.target.value);
   for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
   $("#gsPower").oninput = (e) => set("power", e.target.value);
+  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
 }
 function renderGsList() {
   const TM = window.GenbidToMay;
   const list = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName);
   if ($("#catCount")) $("#catCount").textContent = `${list.length} model`;
-  filtNote("catFilt", [gsView.q.trim(), gsView.sup, gsView.make, gsView.freq, Number(gsView.power) > 0].filter(Boolean).length, `${list.length} model`);
+  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
+  const n = Object.values(on).filter(Boolean).length;
+  filtNote("catFilt", n, `${list.length} model`);
+  for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
+  if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
   const shown = list.slice(0, catView.limit);
   $("#catList").innerHTML = list.length ? TM.listHtml(shown, { supName: gsSupName, open: "tab" }) + (list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")
     : h`<div class="note">Không có tổ máy nào khớp bộ lọc.${raw(Number(gsView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;

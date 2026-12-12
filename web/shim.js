@@ -10,6 +10,8 @@
     if (!cfg.url) throw new Error("Chưa cấu hình Supabase.");
     sb = supabase.createClient(cfg.url, cfg.anonKey);
     let { data: { session } } = await sb.auth.getSession();
+    if (sso.back(!!session)) return new Promise(() => {}); // loading again at the link the visitor opened
+    if (!session && await sso.silent()) return new Promise(() => {}); // on the way to Google and back
     // Signed out or not a member: this device keeps no copy of the documents.
     if (!session) { local.wipe(); await gate("login"); return new Promise(() => {}); }
     const { data: rows, error: memberErr } = await sb.from("members").select("email,role").eq("email", session.user.email.toLowerCase());
@@ -29,26 +31,84 @@
     navigator.storage?.persisted?.().then((p) => p || navigator.storage.persist()).catch(() => {});
     window.genbidRole = member.role;
     window.genbidEmail = member.email;
+    sso.remember(member.email);
     if (member.role === "superadmin") logButton();
   })();
 
+  // ---------- one sign-in with admin.247power.store ----------
+  // Both sites sign in with Google. Without a session, ask Google silently (prompt=none) before showing the button: a browser
+  // already signed in at the other site gets in without a click. The shared cookie "tq_google" holds only an e-mail, a hint
+  // for Google when the browser has several accounts. It grants nothing: Google confirms the person, `members` decides.
+  const sso = (() => {
+    const DOMAIN = "247power.store", AT = "gbSsoAt", HASH = "gbSsoHash", OFF = "gbSsoOff";
+    const redirectTo = () => location.origin + location.pathname;
+    return {
+      // True when the browser is leaving for Google. Not again within a minute (no redirect loop), nor after a sign-out here.
+      async silent() {
+        try {
+          if (sessionStorage.getItem(OFF) || Date.now() - Number(sessionStorage.getItem(AT) || 0) < 60000) return false;
+          sessionStorage.setItem(AT, String(Date.now()));
+          sessionStorage.setItem(HASH, location.hash || "#");
+          const hint = /(?:^|; )tq_google=([^;]+)/.exec(document.cookie || "")?.[1];
+          const queryParams = { prompt: "none", ...(hint && { login_hint: decodeURIComponent(hint) }) };
+          const { error } = await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: redirectTo(), queryParams } });
+          return !error;
+        } catch { return false; }
+      },
+      // Back from Google: remove its answer (?error=…#error=…) from the address and put the opened link (#goi/…) back.
+      // True when the page loads again, because index.html may already have read the address.
+      back(signedIn) {
+        try {
+          const hash = sessionStorage.getItem(HASH);
+          if (!hash?.startsWith("#")) return false;
+          sessionStorage.removeItem(HASH);
+          const link = hash.length > 1 ? hash : "";
+          history.replaceState(history.state, "", location.pathname + link);
+          if (!signedIn || !link) return false;
+          location.reload();
+          return true;
+        } catch { return false; }
+      },
+      remember(email) {
+        const h = location.hostname || "";
+        if (h !== DOMAIN && !h.endsWith("." + DOMAIN)) return;
+        document.cookie = `tq_google=${encodeURIComponent(email)}; Domain=${DOMAIN}; Path=/; Max-Age=15552000; Secure; SameSite=Lax`;
+      },
+      off() { try { sessionStorage.setItem(OFF, "1"); } catch {} },
+    };
+  })();
+
   // ---------- sign-in screen ----------
-  function gate(kind, email) {
+  // The same screen as admin.247power.store (src/app/dang-nhap/page.tsx and globals.css of 247power-admin): change both together.
+  async function gate(kind, email) {
+    // This file runs from <head>: the session check can finish before the page has a <body> to put the screen in.
+    if (!document.body) await new Promise((r) => document.addEventListener("DOMContentLoaded", r, { once: true }));
     const el = document.createElement("div");
     el.id = "authGate";
-    el.innerHTML = `<style>#authGate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--bg,#0e1116);padding:16px}
-      #authGate .box{max-width:360px;width:100%;text-align:center;font-family:Sora,system-ui,sans-serif;color:var(--fg,#e8ecf2);display:grid;gap:14px}
-      #authGate h1{margin:0;font-size:24px}#authGate p{margin:0;opacity:.75;line-height:1.5}
-      #authGate button{font:600 15px system-ui,sans-serif;padding:12px 16px;border-radius:10px;border:1px solid #c9d1dc;background:#fff;color:#1f2328;cursor:pointer}</style>
-      <div class="box"><h1>GenBid Pro</h1>${kind === "login"
-        ? `<p>Đăng nhập bằng tài khoản Google đã được cấp quyền.</p><button id="gIn">Đăng nhập bằng Google</button>`
+    const wave = [["#5b5b54", 4.19], ["#8a8a80", 2.09], ["#f9b31d", 0]].map(([color, phase]) => `<path stroke="${color}" vector-effect="non-scaling-stroke" d="${
+      Array.from({ length: 121 }, (_, i) => `${i ? "L" : "M"}${i * 5},${(150 + 110 * Math.sin((i / 120) * Math.PI * 4 + phase)).toFixed(1)}`).join("")}"/>`).join("");
+    el.innerHTML = `<style>@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap");
+      #authGate{position:fixed;inset:0;z-index:9999;overflow:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#fff;color:#1a1a18;font:14.5px/1.5 "Be Vietnam Pro",system-ui,sans-serif}
+      #authGate .art{background:#1b1b19;color:#f3f3ef;padding:48px;position:relative;overflow:hidden}
+      #authGate .wave{position:absolute;left:0;top:12%;width:100%;height:60%;opacity:.8}
+      #authGate .brand{position:relative;display:flex;align-items:center;gap:11px;font-size:16.5px;font-weight:700}
+      #authGate .brand img{background:#fff;border-radius:9px}
+      #authGate .box{display:grid;place-items:center;padding:32px 24px}#authGate .box>div{width:min(360px,100%);display:grid;gap:16px}
+      #authGate h1{margin:0;font:700 27px/1.2 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:-.015em}#authGate p{margin:0;color:#63635e;overflow-wrap:anywhere}
+      #authGate button{font:inherit;font-weight:600;width:100%;min-height:48px;padding:8px 15px;border-radius:9px;border:1px solid #e9a20c;background:#f9b31d;color:#1b1b19;cursor:pointer}
+      #authGate button:hover{background:#f0a80e}#authGate button:focus-visible{outline:2px solid #1a5fb4;outline-offset:2px}
+      @media (max-width:900px){#authGate{grid-template-columns:minmax(0,1fr);grid-template-rows:38vh 1fr}#authGate .box{place-items:start center}#authGate .art{padding:24px}#authGate h1{font-size:24px}}</style>
+      <div class="art"><svg class="wave" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-width="2">${wave}</svg>
+        <div class="brand"><img src="/logo.png" alt="" width="44" height="44">247Power</div></div>
+      <div class="box"><div><h1>Đăng nhập 247Power</h1>${kind === "login"
+        ? `<p>Dùng tài khoản Google đã được cấp quyền.</p><button id="gIn">Đăng nhập bằng Google</button>`
         : kind === "retry"
         ? `<p>Chưa kiểm tra được quyền truy cập. Kiểm tra kết nối rồi thử lại.</p><button id="gRetry">Thử lại</button>`
-        : `<p>Tài khoản <b></b> chưa được cấp quyền. Hãy nhờ quản trị viên thêm email này.</p><button id="gOut">Đăng xuất</button>`}</div>`;
+        : `<p>Tài khoản <b></b> chưa được cấp quyền. Hãy nhờ quản trị viên thêm email này.</p><button id="gOut">Đăng xuất</button>`}</div></div>`;
     if (email) el.querySelector("b").textContent = email;
     document.body.appendChild(el);
     el.querySelector("#gIn")?.addEventListener("click", () => { sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } }); });
-    el.querySelector("#gOut")?.addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
+    el.querySelector("#gOut")?.addEventListener("click", async () => { sso.off(); await sb.auth.signOut(); location.reload(); });
     el.querySelector("#gRetry")?.addEventListener("click", () => location.reload());
   }
   // Sign-out icon next to the theme button in the page banner (bottom-left pill if the banner is missing).
@@ -59,7 +119,7 @@
     b.title = "Đăng xuất " + user.email;
     b.setAttribute("aria-label", "Đăng xuất");
     b.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l-5-5 5-5"/><path d="M5 12h11"/></svg>';
-    b.onclick = async () => { local.wipe(); await sb.auth.signOut(); location.reload(); };
+    b.onclick = async () => { sso.off(); local.wipe(); await sb.auth.signOut(); location.reload(); };
     const theme = document.getElementById("themeBtn");
     if (theme) theme.after(b);
     else {

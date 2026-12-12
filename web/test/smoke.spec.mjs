@@ -146,12 +146,20 @@ test("Nhà thầu: danh sách và trang một nhà thầu", async ({ page }) => 
   await expect(page.locator("#bdList")).toHaveCount(0);
 });
 
-test("Danh mục Thông số cấu hình (động cơ, đầu phát, bộ điều khiển) mở bằng nút", async ({ page }) => {
+test("Danh mục Thông số cấu hình mở bằng nút icon cạnh nút Sync, cùng cỡ; tab Tổ máy đứng đầu và mở sẵn", async ({ page }) => {
   await openApp(page);
-  await page.locator('header [data-catopen="engine"]').click();
+  const btn = page.locator('header [data-catopen="genset"]'), sync = page.locator("#refreshBtn");
+  const a = await btn.boundingBox(), b = await sync.boundingBox();
+  expect([a.width, a.height, a.y]).toEqual([b.width, b.height, b.y]);
+  expect(a.x - (b.x + b.width)).toBeLessThan(16);
+  const ic = (l) => l.locator("svg").evaluate((e) => [e.getBoundingClientRect().width, e.getBoundingClientRect().height]);
+  expect(await ic(btn)).toEqual(await ic(sync));
+  await expect(btn).toHaveText("");
+  await btn.click();
   await expect(page.locator("#catTitle")).toBeVisible();
   await expect(page.locator("#catBody .loading")).toHaveCount(0, { timeout: 20000 });
-  await expect(page.locator("#catBody")).not.toBeEmpty();
+  await expect(page.locator("#catBody [data-catkind]").first()).toHaveAttribute("data-catkind", "genset");
+  await expect(page.locator("#catBody [data-catkind]").first()).toHaveAttribute("aria-selected", "true");
 });
 
 // Mở thẳng bằng link (tải lại trang ở màn hình): openScreenFromUrl() chạy trước initDb() — màn phải tự tải nhà cung cấp, giữ hash.

@@ -2537,6 +2537,18 @@
         // kVA is missing (the page writes "388kVA" in the sibling rows of the same genset). Read as kVA only when a kW cell of the SAME row
         // is 0.8 x the figure (310 / 388 = 0.80; 286 / 358; 330 / 413): otherwise it stays as written. Without this "388VA" was taken as the
         // engine model (letters + digits) and the real engine code of the row, QSNT-G2, was never read.
+        // A link label as the row's last cell with no title over it, under a header that opens with a blank title (welland-power
+        // "| | GenName | ESP kVA | Phases | Freq | …" over "| 51WB0020A00 | 19 | 1 | 50 | … | View"): row and header then have as
+        // many cells, so the blank title was not taken as a stray cell and every title fell one cell to the right ("ESP kVA" read
+        // the phase count, 297 / 297 engine records standby 1 or 3 kVA). An explicit list (LINK_TAIL): the label goes, and the
+        // blank first title is a stray cell as for a row one cell shorter.
+        const tail = LINK_TAIL.find((x) => x.supplierId === s.id && (t.header || [])[0] === x.header);
+        let tailHz = null;
+        if (tail && cells.length === cellsOf(tail.header).length && cells[cells.length - 1] === tail.cell) {
+          cells.pop(); raw.pop(); note(t, ti, ri, "ô liên kết cuối dòng không có tiêu đề cột: bỏ", tail.cell);
+          // The "Freq" column holds a bare "50" / "60" (no "Hz" in the cell, so freqIn of the row text does not see it).
+          const m = String(cells[tail.freqCell] ?? "").trim().match(/^(50|60)$/); if (m) tailHz = +m[1];
+        }
         const kwOfRow = cells.map((c) => c.match(/^(\d+(?:\.\d+)?)\s*kW$/i)).filter(Boolean).map((m) => +m[1]);
         cells.forEach((c, i) => { const m = c.match(/^(\d+(?:\.\d+)?)\s*VA$/i); if (m && kwOfRow.some((k) => Math.abs(k / +m[1] - 0.8) <= 0.01)) cells[i] = `${m[1]}kVA`; });
         const twin = [], twinCell = (c) => { const m = c.match(/^([2-4])\s*[x×*]\s*(\S.*)$/i); return m && [m[2], m[2].replace(/\s+/g, ""), m[2].split(/\s+/)[0]].some(isCode) ? m : null; };
@@ -2555,7 +2567,7 @@
         // one, "| Model | 1 5 GF | Model | F3L912D |"): which code is which part is not known from a row (chat-luong-3 LROW).
         if (cells.some((c) => /^(型号|model|机组型号|type)$/i.test(c))) { note(t, ti, ri, "dòng là cặp nhãn | giá trị", line); return; }
         const rowText = raw.join(" ");
-        const freq = freqIn(rowText) || tFreq;
+        const freq = tailHz || freqIn(rowText) || tFreq;
         let gi = -1, ei = -1, ai = -1;
         if (engineTable) ei = codes[0];
         else {
@@ -3274,6 +3286,9 @@
   // (4 rows: n112 / n113 / n114 / n116 "YC12VTD…－D30"); aosif, jiangchai-xuzhou, walter-yangzhou, westinpower write the same in
   // their own codes and were NOT listed (not approved). buoc-3-p2 (điều phối 24/11/2026, brief "gạch ngang toàn chiều rộng" of
   // họ P2) lists them too: only the character changes, the rest of the cell is the source's word for word.
+  // Rows that end in a link label with no column title (see the row loop; welland-va-related, điều phối 12/12/2026). The header
+  // line is the table's FIRST header line, word for word.
+  const LINK_TAIL = [{ supplierId: "welland-power", cell: "View", freqCell: 3, header: "| | GenName | ESP kVA | Phases | Freq | Engine Brand | Engine Model | EU Emissions Level | Radtype | Alternator Brand | Alt. Model |" }];
   const DASH_FIX = [{ supplierId: "zhengchi-power", khoa: "Khoa 20/11/2026" }, ...["aosif", "jiangchai-xuzhou", "walter-yangzhou", "westinpower"].map((supplierId) => ({ supplierId, khoa: "Khoa 25/11/2026 (bước 3, họ P2)" }))];
   // An engine cell naming two codes, the second shortened ("TAD1650GE(1345GE)", sanq-power n111 / n117; Khoa 21/11/2026 "A"): the page
   // does not say what the bracket means, and other suppliers give the two codes different displacements (TAD750GE 7.15 L /
