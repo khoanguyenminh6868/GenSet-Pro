@@ -562,7 +562,7 @@
   // đầu (số trong ngoặc là đơn vị thứ hai nguồn in kèm). Hai số "405/410" → cả hai (options, missing "ambiguous"). Điều kiện chỉ từ
   // nhãn: mức công suất (prime / standby), tần số ("Cooling Air Flow 60 Hz"). Dấu ≤ / ≥ và "±" giữ ở cond (op, pm).
   const FLOW_UNITS = [[/m\s*3\s*\/\s*min/i, "m³/min"], [/m\s*3\s*\/\s*(?:s|sec)\b/i, "m³/s"], [/m\s*3\s*\/\s*(?:h|hr)\b/i, "m³/h"], [/(?:l|lit(?:re|er)s?)\s*\/\s*(?:s|sec)\b/i, "L/s"],
-    [/l\s*\/\s*min/i, "L/min"], [/cfm/i, "cfm"], [/kg\s*\/\s*h/i, "kg/h"]];
+    [/l\s*\/\s*min/i, "L/min"], [/scfm/i, "scfm"], [/cfm/i, "cfm"], [/kg\s*\/\s*h/i, "kg/h"]]; // scfm ≠ cfm: kept apart, no conversion
   const FIG_UNITS = {
     exhTemp: [[/°\s*c|℃|(?<![a-z])o\s*c(?![a-z])|摄氏/i, "°C"], [/°\s*f|℉/i, "°F"]],
     exhFlow: FLOW_UNITS, intakeAir: FLOW_UNITS, coolAir: FLOW_UNITS,

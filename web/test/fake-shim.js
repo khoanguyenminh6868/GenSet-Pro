@@ -6,6 +6,7 @@
 //   colls: { coll: { id: doc | null } } trộn vào dữ liệu mẫu (null = bỏ tài liệu);
 //   full: { "coll/id": doc } bản đầy đủ của tài liệu rút gọn (_lite, như api/lite.js): db.full(path) thay vào như shim.js;
 //   scratch: "fail" → genbidScratch ném lỗi (trang đọc chữ trong tệp bằng thư viện); mặc định trả danh sách tệp giả.
+//   failColls: ["analysis", ...] → collection nạp lỗi (onSnapshot gọi hàm báo lỗi) tới khi test gọi __gb.recover(coll).
 //   failSet: ["tracked", ...] → set() của các collection này ném lỗi mất kết nối, không ghi (ca "DB không ghi được").
 (() => {
   const patch = window.__gbPatch || {};
@@ -19,6 +20,8 @@
     }
     for (const [c, docs] of Object.entries(gb.colls)) gb.stamps[c] = Object.fromEntries(Object.keys(docs).map((id) => [id, s.stamp]));
   });
+  gb.failing = new Set(patch.failColls || []);
+  gb.recover = (c) => { gb.failing.delete(c); notify(c); }; // collection nạp lại được: báo người nghe
   const listeners = {}; // coll -> Set(fn)
   const split = (p) => { const i = p.indexOf("/"); return [p.slice(0, i), p.slice(i + 1)]; };
   const clone = (x) => (x === undefined ? undefined : JSON.parse(JSON.stringify(x)));
@@ -104,7 +107,8 @@
     collection(c) {
       return {
         doc: (id) => db.doc(c + "/" + id),
-        onSnapshot(fn) { return watch(c, () => { const m = gb.colls[c] || {}; fn({ docs: Object.keys(m).map((id) => ({ ...snapDoc(id, m[id]), updatedAt: gb.stamps[c]?.[id] })), size: Object.keys(m).length }); }); },
+        // patch.failColls: ["analysis"] → collection nạp LỖI (người nghe lỗi chạy, không có snapshot) cho tới khi test gọi __gb.recover(c).
+        onSnapshot(fn, onErr) { return watch(c, () => { if (gb.failing.has(c)) { onErr?.({ code: "unavailable", message: "Không tải được (server thử)" }); return; } const m = gb.colls[c] || {}; fn({ docs: Object.keys(m).map((id) => ({ ...snapDoc(id, m[id]), updatedAt: gb.stamps[c]?.[id] })), size: Object.keys(m).length }); }); },
       };
     },
   };
