@@ -598,6 +598,10 @@
   // "Alternator fan air flow: 0,177 m3/s"). Bảng không có dòng đó giữ y cũ. Dòng "Alternator fan air flow" là gió làm mát ĐẦU PHÁT
   // (`airflow`; Khoa duyệt 12/12/2026 lượt 2, câu 1): trước đó cột đã có `airflow` của "Cooling Air Flow" nên nó bị bỏ, nay vào như mọi dòng.
   const PLAIN_COOL_AIR = /^cooling\s*air\s*flow$/i, ALT_FAN_AIR = /^alternator\s*fan\s*air\s*flow$/i;
+  // kachai-gio-ket việc 2 (Khoa quyết 12/12/2026): himoinsa-china n132 / n142 / n143 chỉ có "Cooling Air Flow" trơn (không dòng "Alternator fan
+  // air flow"), nên luật `altFanRow` không áp và nó là `airflow` (gió đầu phát). Nguồn ghi nó dưới cùng đề mục "NECESSARY AMOUNT OF AIR." ngay
+  // sau "Intake air flow" như 64 bảng himoinsa / himoinsa-china còn lại → gió két `coolAir`. Danh sách TƯỜNG MINH ba bảng, không đổi NCC khác.
+  const PLAIN_COOL_AIR_TABLES = [{ supplierId: "himoinsa-china", n: [132, 142, 143] }];
   // sua-3-nhan-thong-so lượt 2 câu 3 (Khoa duyệt 12/12/2026): ô CHỈ là nhãn chữ Hán dải chỉnh điện áp, trong ngoặc ("(电压整定范围)：", shanhua),
   // đứng sau ô nhãn chữ Anh "Voltage regulation": dòng là dải chỉnh (`vAdjust`), không là ổn định điện áp. Dùng cả ở config-bot (sheetFacts, modelFacts).
   const ADJUST_CELL = /^[(（]\s*(?:电压(?:整定|调整|调节|设定)范围|调压范围)\s*[)）]\s*[:：]?$/;
@@ -2424,7 +2428,7 @@
         const merged = MERGED_CELL_TO.filter((x) => x.supplierId === s.id && x.n === t.n);
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
-        const altFanRow = t.rows.some((l) => ALT_FAN_AIR.test(String(l || "").replace(/^\|\s*/, "").split(/[:：|]/)[0].trim()));
+        const altFanRow = t.rows.some((l) => ALT_FAN_AIR.test(String(l || "").replace(/^\|\s*/, "").split(/[:：|]/)[0].trim())) || PLAIN_COOL_AIR_TABLES.some((x) => x.supplierId === s.id && x.n.includes(t.n));
         for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
@@ -4532,6 +4536,14 @@
   // chua-chuan-43 (Khoa duyệt 03/12/2026 ~02:35Z): tecgen n127 cột TG41YD / TG41YDS ghi standby "33kW / 34kVA" (34 kVA < prime 38 kVA; trang n130 của
   // cùng NCC ghi "| Standby Power | 33kW / 41kVA" cho TG41YD / TG41YDS): nguồn gõ sai kVA. Act `droppowerunit`: bỏ RIÊNG một đơn vị của một mức khi số
   // đúng bằng `from` (standby kVA 34), giữ standby 33 kW và prime 30 kW / 38 kVA; không ghi số thay. TG34YD / TG34YDS (28 kW / 34 kVA, đúng) không khớp.
+  // kachai-hangzhou n2005 SPI/U24M (kachai-gio-ket việc 1, Khoa quyết 12/12/2026): dòng ghi khối lượng bản VỎ "10000" kg cạnh bản trần 750 kg
+  // (cùng dòng: 1730x900x1190 | 750 | 2280*950*1250 | 10000). Khoa: nguồn gõ THỪA SỐ 0, số đúng là 1000. NGOẠI LỆ TƯỜNG MINH cho đúng dòng này,
+  // KHÔNG theo luật chung của `fixspec` (không có căn cứ hình học hay NCC khác; why ghi đúng là quyết định của Khoa). Số 10000 chỉ có ở
+  // lượt đọc hai (`encSpecs`, bản vỏ); `specs` chỉ giữ bản trần 750 (không đổi). Áp cho cả bản ghi động cơ lẫn đầu phát của dòng.
+  const KACHAI_SPI_U24M = [{ supplierId: "kachai-hangzhou", n: 2005, genset: "SPI/U24M",
+    line: "| SPI/U24M | 30 | 33 | 24 | 26 | 1103A-33G | M | K184E | S0L2-P1 | 1730x900x1190 | 750 | 2280*950*1250 | 10000", act: "fixspec", khoa: "Khoa 12/12/2026",
+    why: "[kachai-hangzhou n2005 SPI/U24M] khối lượng bản vỏ 10000 kg: nguồn gõ thừa một số 0, Khoa quyết 12/12/2026 sửa thành 1000 kg (không có căn cứ NCC khác); bản trần 750 giữ",
+    fixes: [{ key: "weight", from: "10000", to: "1000", why: "quyết định của Khoa 12/12/2026 (nguồn gõ thừa số 0), không khai là có căn cứ NCC khác", src: "suppliers/cn/kachai-hangzhou.json n2005, dòng SPI/U24M, ô cuối (Silent Type, Weight)" }] }];
   const CHUA_CHUAN_43 = ["TG41YD", "TG41YDS"].map((genset) => ({ supplierId: "tecgen-fujian", n: 127, genset, line: "| Standby Power | 28kW / 34kVA | 33kW / 34kVA",
     act: "droppowerunit", level: "standby", unit: "kVA", from: 34, khoa: "Khoa 03/12/2026 (chua-chuan-43)",
     why: `[tecgen-fujian n127 ${genset}] standby "33kW / 34kVA": 34 kVA < prime 38 kVA, n130 cùng NCC ghi 33kW / 41kVA → nguồn gõ sai, bỏ riêng standby kVA, giữ standby 33 kW và prime 30 kW / 38 kVA` }));
@@ -4610,7 +4622,7 @@
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP700 A/H", "line": "| GP700 A/H | O | 640 | 710 | DP180LB | E | 10 | 103.8 | 320 | 3400 | 1400 | 2100 | 4000 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP700 A/H] mã động cơ theo tờ riêng là DP158CD; xi lanh / dung tích của bảng tổng là của mã khác (DP180LB) và tờ DP158CD đã bị bỏ hai số này: để trống"}
   ];
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43, ...GP_CGM_TONG].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG].filter((x) => x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
