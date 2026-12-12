@@ -2,7 +2,7 @@
 // trang web. Ảnh tổng hợp theo đúng tông bảng Keypower (nền hàng 239 / 221 xen kẽ, đường kẻ trắng, mực đen).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf, glyphs, glyphsOf, glyphMismatch, TEMPLATES, compileTemplate, rowsOf } from "./ocr-sheets.mjs";
+import { gridOf, colOf, inkTouches, linesIn, judge, confusable, webOf, glyphs, glyphsOf, glyphMismatch, TEMPLATES, compileTemplate, rowsOf, barredSymbols } from "./ocr-sheets.mjs";
 
 const W = 1000, H = 1000;
 // Bảng 10 hàng cao 40 điểm ảnh từ y = 200, cách nhau 3 điểm ảnh trắng; vạch chia dọc trắng rộng 3 điểm ảnh tại các x cho trước.
@@ -134,9 +134,10 @@ test("the Keypower template loads from sheet-templates/keypower.json with string
   assert.ok(T.site.pdf && T.site.page && T.site.web.model);
   assert.equal(row("bore").form.test("127x165mm"), true);
   assert.equal(row("exhFlow").form.test("22,2m³/min"), true);
-  assert.equal(row("speedStab").form.test("≤5%"), true);
-  assert.equal(row("speedStab").form.test("<5%"), false); // ký hiệu đọc sai thì không nhận
-  assert.equal(row("vreg").form.test("≤±1.0%"), true);
+  // Ô có ký hiệu: dạng là phần số, ký hiệu (sym) lấy theo hình nét.
+  assert.equal(row("speedStab").form.test("5%"), true);
+  assert.equal(row("speedStab").sym, "≤");
+  assert.equal(row("vreg").sym, "≤±");
   assert.equal(new Set(rows.map((r) => r.key)).size, rows.length);
   const t = compileTemplate({ forms: { X: "{N}kW" }, blocks: [{ rows: [{ key: "a", label: "A", form: "X" }, { key: "b", label: "B", form: "{N}L" }] }] });
   assert.equal(t.blocks[0].rows[0].form.test("7.5kW"), true);
@@ -148,8 +149,13 @@ test("a sheet printed for another model is not taken at all (p762: KPX-I20P shee
   const j = judge(sheet({ ...base, model: ["KPX-I20P"] }), { ...web, model: "KPX-I25P" });
   assert.match(j.reject, /KPX-I20P/);
   assert.deepEqual(j.keep, {});
-  const k = judge(sheet({ ...base, model: [null] }), web);
+  const k = judge(sheet({ ...base, model: [null], power: ["1"] }), web);
   assert.match(k.reject, /không đọc được model/);
+  // Chỉ khác ở I / 1 (p310 "KP-125P" cho "KP-I25P"), công suất + Hz khớp: nhận tờ, model để trống.
+  const m = judge(sheet({ ...base, model: ["KP-125P"] }), { ...web, model: "KP-I25P" });
+  assert.equal(m.reject, undefined);
+  assert.equal(m.keep.model, undefined);
+  assert.ok(m.keep.power);
 });
 
 test("IP comes from the machine page when the sheet cell is not read, marked as web", () => {
@@ -185,6 +191,29 @@ test("fixed sentences are kept as printed and listed in rowsOf", () => {
   assert.ok(rows.includes("| GENERATOR MODEL | KP-YC1125P"));
 });
 
-test("glyph counts of ≤ ≥ ± are two strokes each", () => {
+test("glyph counts of ≤ ≥ ± ® are two strokes each", () => {
   assert.equal(glyphsOf("≤±1.0%"), 2 + 2 + 3 + 3);
+  assert.equal(glyphsOf("Perkins®"), 10);
+});
+
+// Vẽ ký hiệu tại x: "<" / ">" (hai nét chéo), "+" (nét dọc + ngang), có / không gạch dưới; một chữ số "1" sau cùng.
+function symbolCell(kinds) {
+  const im = { w: 400, h: 100, d: new Uint8Array(400 * 100).fill(239) }, dot = (x, y) => { for (let dy = 0; dy < 2; dy++) for (let dx = 0; dx < 2; dx++) im.d[(y + dy) * 400 + x + dx] = 40; };
+  let x = 20;
+  for (const k of kinds) {
+    const base = k.replace("_", "");
+    if (base === "<" || base === ">") for (let t = 0; t <= 15; t++) { const dx = base === "<" ? 15 - t : t; dot(x + dx, 20 + t); dot(x + dx, 50 - t); }
+    if (base === "+") { for (let t = 0; t <= 24; t++) { dot(x + 12, 22 + t); dot(x + t, 34); } }
+    if (k.endsWith("_")) for (let t = 0; t <= 20; t++) dot(x + t, 58);
+    x += 40;
+  }
+  for (let y = 20; y <= 60; y++) dot(x + 5, y);
+  return { im, box: [5, 5, 395, 95] };
+}
+test("barredSymbols tells ≤ ≥ ± apart by stroke shape and refuses a bare <", () => {
+  const sym = (k, n = 2) => { const { im, box } = symbolCell(k); return barredSymbols(im, box, undefined, n); };
+  assert.deepEqual(sym(["<_"], 1), { s: "≤", rest: 1 });
+  assert.deepEqual(sym([">_"], 1), { s: "≥", rest: 1 });
+  assert.deepEqual(sym(["<_", "+_"]), { s: "≤±", rest: 1 });
+  assert.equal(sym(["<"], 1).s, ""); // "<" không gạch: không phải ≤ → khung cần "≤" sẽ không nhận
 });

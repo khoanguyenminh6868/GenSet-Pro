@@ -149,27 +149,55 @@ export function inkTouches(im, [x0, y0, x1, y1], tone = TONES.light) {
   return null;
 }
 // Số nét chữ (vùng mực liền nhau, nối 8 hướng, ≥ 3 điểm ảnh) trong ô.
-export function glyphs(im, [x0, y0, x1, y1], tone = TONES.light) {
+export const glyphs = (im, box, tone = TONES.light) => blobs(im, box, tone).length;
+// Các vùng mực (≥ 3 điểm ảnh) của ô: { x0, y0, x1, y1, px: [[x, y]…] } theo toạ độ trong ô, xếp trái → phải.
+export function blobs(im, [x0, y0, x1, y1], tone = TONES.light) {
   x0 = Math.round(x0); y0 = Math.round(y0); x1 = Math.round(x1); y1 = Math.round(y1);
   const w = x1 - x0 + 1, h = y1 - y0 + 1, seen = new Uint8Array(w * h), ink = (x, y) => tone.ink(im.d[(y0 + y) * im.w + x0 + x]);
-  let n = 0;
+  const out = [];
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     if (seen[y * w + x] || !ink(x, y)) continue;
-    let size = 0; const st = [[x, y]]; seen[y * w + x] = 1;
+    const st = [[x, y]], px = []; seen[y * w + x] = 1;
     while (st.length) {
-      const [cx, cy] = st.pop(); size++;
+      const [cx, cy] = st.pop(); px.push([cx, cy]);
       for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
         const nx = cx + dx, ny = cy + dy;
         if (nx < 0 || ny < 0 || nx >= w || ny >= h || seen[ny * w + nx] || !ink(nx, ny)) continue;
         seen[ny * w + nx] = 1; st.push([nx, ny]);
       }
     }
-    if (size >= 3) n++;
+    if (px.length >= 3) out.push({ x0: Math.min(...px.map((p) => p[0])), x1: Math.max(...px.map((p) => p[0])), y0: Math.min(...px.map((p) => p[1])), y1: Math.max(...px.map((p) => p[1])), px });
   }
-  return n;
+  return out.sort((a, b) => a.x0 - b.x0);
+}
+// Ký hiệu đầu ô có gạch dưới (≤ ≥ ±) mà mô hình không có (đọc "<5%", "25%", "<+1.0%"): xác định bằng hình nét trong ảnh.
+// Cột ký hiệu = các vùng mực chồng nhau theo chiều ngang; ký hiệu có gạch = đúng hai vùng, vùng dưới là gạch ngang dẹt (cao ≤
+// ¼ rộng) nằm dưới hẳn vùng trên. Vùng trên: "<" khi điểm mực trái nhất ở giữa chiều cao, ">" khi ở trên + dưới, "+" khi có
+// nét dọc và nét ngang cắt nhau ở giữa (cột giữa và hàng giữa đều có mực suốt ≥ 60 %). Trả chuỗi ký hiệu của các cột đầu
+// trước chữ số đầu tiên + số vùng mực còn lại (so với số nét chữ phần sau: "≥" đọc thành "2" thì "25%" thừa một nét), hoặc null
+// khi một cột không đúng hình nào.
+export function barredSymbols(im, box, tone = TONES.light, n = 2) {
+  const bl = blobs(im, box, tone), cols = [];
+  for (const b of bl) { const c = cols.find((c) => b.x0 <= c.x1 && b.x1 >= c.x0); if (c) { c.b.push(b); c.x0 = Math.min(c.x0, b.x0); c.x1 = Math.max(c.x1, b.x1); } else cols.push({ x0: b.x0, x1: b.x1, b: [b] }); }
+  cols.sort((a, b) => a.x0 - b.x0);
+  let s = "";
+  for (const c of cols.slice(0, n)) {
+    if (c.b.length !== 2) break;
+    const [up, bar] = [...c.b].sort((a, b) => a.y0 - b.y0), bw = bar.x1 - bar.x0 + 1, bh = bar.y1 - bar.y0 + 1;
+    const H = up.y1 - up.y0 + 1, W = up.x1 - up.x0 + 1;
+    // Gạch: nét mảnh (ngang, hoặc xiên như ⩽ ⩾ của phông Keypower), rộng gần bằng vùng trên, xuống thấp hơn vùng trên.
+    if (!(bar.y1 > up.y1 + 1 && bw >= 0.6 * W && (bh * 4 <= bw || bar.px.length <= 0.5 * bw * bh))) return null;
+    const left = up.px.filter((p) => p[0] <= up.x0 + 1).map((p) => (p[1] - up.y0) / H);
+    const midCol = up.px.filter((p) => Math.abs(p[0] - (up.x0 + up.x1) / 2) <= 1), midRow = up.px.filter((p) => Math.abs(p[1] - (up.y0 + up.y1) / 2) <= 1);
+    if (new Set(midCol.map((p) => p[1])).size >= 0.6 * H && new Set(midRow.map((p) => p[0])).size >= 0.6 * W) s += "±";
+    else if (left.length && left.every((v) => v > 0.3 && v < 0.7)) s += "≤";
+    else if (left.length && left.some((v) => v < 0.25) && left.some((v) => v > 0.75)) s += "≥";
+    else return null;
+  }
+  return { s, rest: bl.length - 2 * [...s].length };
 }
 // Số nét chữ mà chữ đọc ra phải có: mỗi ký tự một nét, trừ i j : ; = " (hai nét) và % (ba nét); dấu cách không tính.
-const EXTRA = { i: 2, j: 2, ":": 2, ";": 2, "=": 2, '"': 2, "%": 3, "≤": 2, "≥": 2, "±": 2 };
+const EXTRA = { i: 2, j: 2, ":": 2, ";": 2, "=": 2, '"': 2, "%": 3, "≤": 2, "≥": 2, "±": 2, "®": 2 };
 export const glyphsOf = (s) => [...String(s)].reduce((a, c) => a + (/\s/.test(c) ? 0 : EXTRA[c] ?? 1), 0);
 // Ô nhận được mà số nét chữ không hợp số ký tự: nhiều nét hơn = bộ đọc bỏ sót ký tự (lượt 12/12: 5 ô "4.5 L" đọc "45L", mọi
 // lượt giống nhau, chỉ phép kiểm này bắt được); ít nét hơn ở chữ ≤ 3 ký tự = đọc thêm ký tự ("V" → "Vv"). Chữ dài ít nét hơn
@@ -223,7 +251,7 @@ export async function readImages(ims, template, dir, keep = null) {
       const box = [col[0], band[0] + 3, col[1], band[1] - 3], edge = inkTouches(im, box, g.tone);
       (boxes[row.key] ||= [])[i] = [b.page, ...box.map(Math.round)];
       if (edge) { (fields[row.key] ||= [])[i] = null; bad[k] = `mực chạm mép ${edge} của ô (ô bị cắt)`; return; }
-      cells.push({ key: row.key, i, form: row.form, im, box, tone: g.tone, passes: row.passes ?? PASSES });
+      cells.push({ key: row.key, i, row, form: row.form, im, box, tone: g.tone, passes: row.passes ?? PASSES });
     });
   }
   if (cells.length) {
@@ -232,8 +260,17 @@ export async function readImages(ims, template, dir, keep = null) {
       for (const [ps, cs] of groups) { const rs = await Promise.all(ps.map((p) => readCells(cs, p, dir, ps === PASSES ? keep : null))); cs.forEach((c, j) => { c.all = rs.map((r) => r[j]); }); }
       const s = (x) => x.replace(/\s+/g, "");
       cells.forEach((c) => {
-        const all = c.all, good = all.filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
+        // `sym`: ô mở đầu bằng ký hiệu mô hình không có (≤ ≥ ±): bỏ phiếu phần sau ký hiệu, ký hiệu lấy từ hình nét (barredSymbols)
+        // và phải đúng `sym` của khung. `upper`: chữ in hoa trên tờ ("24V"), bỏ phiếu không phân biệt hoa thường.
+        const tail = (x) => c.row.sym ? x.replace(/^[^\d]*/, "") : c.row.upper ? x.toUpperCase() : x;
+        const all = c.all, good = all.map(tail).filter((x) => c.form.test(s(x)) || c.form.test(x)), votes = new Map();
         for (const x of good) votes.set(s(x), [...(votes.get(s(x)) || []), x]);
+        if (c.row.sym && votes.size) {
+          const bs = barredSymbols(c.im, c.box, c.tone, [...c.row.sym].length), sy = bs?.s;
+          for (const k of [...votes.keys()]) if (bs && glyphsOf(k) !== bs.rest) votes.delete(k);
+          if (sy !== c.row.sym || !votes.size) { (raw[c.key] ||= [])[c.i] = all; (fields[c.key] ||= [])[c.i] = null; bad[`${c.key}${c.i ? "#2" : ""}`] = sy !== c.row.sym ? `ký hiệu đầu ô theo hình nét là "${sy ?? "?"}", khung cần "${c.row.sym}"` : `phần sau ký hiệu có ${bs.rest} nét chữ, chữ đọc: ${[...new Set(all)].map((x) => `"${x}"`).join(" ")}`; return; }
+          for (const [k, v] of [...votes]) votes.set(k, v.map((x) => c.row.sym + x));
+        }
         // Nhận: ≥ 3 lượt giống nhau và không giá trị đúng dạng nào khác có ≥ 2 lượt; hoặc 2 lượt giống nhau, không giá trị khác.
         const [top, second] = [...votes.values()].sort((a, b) => b.length - a.length);
         let ok = top && ((top.length >= 3 && !(second?.length >= 2)) || (top.length === 2 && votes.size === 1));
@@ -281,10 +318,16 @@ export const confusable = (a, b) => a != null && b != null && !same(a, b) && con
 export function judge(sheet, web) {
   // Model in trên tờ phải đúng model của trang (điều phối 12/12/2026: p762 tờ KPX-I20P cho trang KPX-I25P → không nhận tờ).
   // Tờ khác model, hoặc không đọc được model để đối chiếu: không nhận trường nào, chỉ liệt kê.
-  const sm = sheet.fields.model?.[0] ?? null;
-  if (!same(sm, web.model)) return { ok: false, reject: sm == null ? "không đọc được model trên tờ để đối chiếu" : `tờ ghi model "${sm}", trang là "${web.model}"`, off: [{ key: "model", sheet: sm, web: web.model ?? null }], keep: {}, drop: { ...sheet.bad }, eye: [], facts: {}, fromWeb: {} };
+  // Chữ I mảnh của phông tờ hay đọc thành 1 (p310 "KP-I25P" → "KP-125P", như ô IP): model chỉ khác web ở I / 1 là CHƯA đọc
+  // được, không phải lệch. Model chưa đọc được thì nhận tờ khi công suất PRP và ESP và tần số đọc được đều khớp trang.
+  const iKey = (x) => String(x).toUpperCase().replace(/[^A-Z0-9]/g, "").replace(/I/g, "1");
+  let sm = sheet.fields.model?.[0] ?? null;
+  if (sm != null && !same(sm, web.model) && web.model != null && iKey(sm) === iKey(web.model)) sm = null;
+  const idOk = pairOf(sheet.fields.power?.[0]) != null && pairOf(sheet.fields.power?.[0]) === pairOf(web.prime) && pairOf(sheet.fields.power?.[1]) === pairOf(web.standby) && n1(sheet.fields.hz?.[0]) === n1(web.hz) && n1(web.hz) != null;
+  if (sm == null && idOk) sheet = { ...sheet, fields: { ...sheet.fields, model: [null] }, bad: { ...sheet.bad, model: sheet.bad?.model ?? `chữ I / 1 dễ lẫn: tờ đọc "${sheet.fields.model?.[0]}", trang "${web.model}"` } };
+  else if (!same(sm, web.model)) return { ok: false, reject: sm == null ? "không đọc được model trên tờ để đối chiếu" : `tờ ghi model "${sm}", trang là "${web.model}"`, off: [{ key: "model", sheet: sm, web: web.model ?? null }], keep: {}, drop: { ...sheet.bad }, eye: [], facts: {}, fromWeb: {} };
   const f = sheet.fields, one = (k) => f[k]?.[0] ?? null, drop = { ...sheet.bad }, off = [], engConf = confusable(one("engine"), web.engine);
-  const must = [["model", same(one("model"), web.model)], ["prime", pairOf(f.power?.[0]) != null && pairOf(f.power?.[0]) === pairOf(web.prime)], ["standby", pairOf(f.power?.[1]) != null && pairOf(f.power?.[1]) === pairOf(web.standby)],
+  const must = [["model", one("model") == null || same(one("model"), web.model)], ["prime", pairOf(f.power?.[0]) != null && pairOf(f.power?.[0]) === pairOf(web.prime)], ["standby", pairOf(f.power?.[1]) != null && pairOf(f.power?.[1]) === pairOf(web.standby)],
     ["hz", n1(one("hz")) != null && n1(one("hz")) === n1(web.hz)], ["engine", engConf || same(one("engine"), web.engine)], ["fuel", n1(web.fuel) == null || (n1(one("fuel")) != null && n1(one("fuel")) === n1(web.fuel))]];
   const got = { model: one("model"), prime: f.power?.[0], standby: f.power?.[1], hz: one("hz"), engine: one("engine"), fuel: one("fuel") };
   for (const [k, ok] of must) if (!ok) off.push({ key: k, sheet: got[k] ?? null, web: web[k] ?? null, why: got[k] == null ? drop[k] || drop[k === "standby" ? "power#2" : k === "prime" ? "power" : k] || "không đọc được" : "khác trang web" });

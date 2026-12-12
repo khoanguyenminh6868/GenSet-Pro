@@ -133,7 +133,7 @@
     {
      "key": "battAh",
      "label": "Recommended battery",
-     "form": "\\d{2,4}",
+     "form": "\\d{2,4}(?:~\\d{2,4})?",
      "unit": "Ah"
     },
     {
@@ -145,7 +145,8 @@
      "key": "auxV",
      "label": "Auxiliary voltage",
      "form": "(?:12|24)V?",
-     "unit": "VDC"
+     "unit": "VDC",
+     "upper": true
     },
     {
      "key": "chargeA",
@@ -399,8 +400,9 @@
     {
      "key": "speedStab",
      "label": "Speed stability (%)",
-     "form": "≤{N}%",
-     "note": "Lưu nhưng KHÔNG gán vào ổn định tần số (điều phối 12/12/2026). Ký hiệu ≤ phải đọc đúng (\"<\" không nhận)."
+     "form": "{N}%",
+     "note": "Lưu nhưng KHÔNG gán vào ổn định tần số (điều phối 12/12/2026). Mô hình không có ký tự ≤ (đọc \"<\"): ký hiệu lấy theo hình nét (sym).",
+     "sym": "≤"
     },
     {
      "key": "start",
@@ -513,7 +515,8 @@
     {
      "key": "vadj",
      "label": "Voltage adjust range",
-     "form": "≥{N}%"
+     "form": "{N}%",
+     "sym": "≥"
     }
    ]
   },
@@ -536,7 +539,8 @@
     {
      "key": "vreg",
      "label": "Voltage regulation NL-FL",
-     "form": "≤±{N}%"
+     "form": "{N}%",
+     "sym": "≤±"
     },
     {
      "key": "insul",
