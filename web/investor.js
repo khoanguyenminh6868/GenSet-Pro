@@ -325,7 +325,8 @@
     const fl = (text, label, ids) => { if (!ids?.length) return h`${text}`; focusReg.push({ label, ids }); return h`<a href="#invHist" class="invn" data-invfocus="${focusReg.length - 1}" title="Xem ${ids.length} gói / phần nguồn">${text}</a>`; };
     const setUrl = () => { try { if (view.id) history.replaceState(history.state, "", "#cdt/" + encodeURIComponent(view.id)); else env.setScreenUrl("inv"); } catch {} };
     function open(name = null, scroll) {
-      view = { ...view, id: name || null, focus: null, limit: 200, allBd: false };
+      // Quay về từ một gói (có scroll) ở đúng màn vừa rời: giữ phần đã mở rộng / đang lọc, không thì trang ngắn lại và vị trí cuộn lệch.
+      if (!(scroll != null && (name || null) === view.id)) view = { ...view, id: name || null, focus: null, limit: 200, allBd: false };
       env.modal(env.mBanner("inv", "Chủ đầu tư", "Gói đã mời và giá trúng", "", "#chu-dau-tu") + '<div id="invBody"><div class="mscroll"><div class="note">Đang tải lịch sử thầu...</div></div></div>',
         () => env.load().then(() => { render(); if (scroll) env.mScroll().scrollTop = scroll; }), "wide pane");
       setUrl();
@@ -551,6 +552,7 @@
 .invbars{display:grid;grid-template-columns:max-content minmax(40px,1fr) max-content;gap:4px 10px;align-items:center;margin:6px 0;font-size:13px}.invbar{display:contents}.invline{margin:4px 0;overflow-wrap:anywhere}
 .invbt{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}.invbt i{display:block;height:100%;background:var(--violet)}
 .invfocus{margin-bottom:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}tr[data-invgo]{cursor:pointer}
+#invBody>.mscroll{padding-right:8px}
 #invBody td.num[data-l]::before,#invBody td.num .muted{font-family:var(--f-body)}
 @media (max-width:640px){.invkpi{padding:10px 10px;min-width:0}.invkpi:last-child{grid-column:1/-1}.kpi.invkpi .kv{font-size:14px}}`;
       document.head.appendChild(st);
