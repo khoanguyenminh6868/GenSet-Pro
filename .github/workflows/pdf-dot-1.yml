@@ -1,0 +1,50 @@
+name: PDF dot 1 tai
+
+# PDF đợt 1 (Khoa 12/12/2026): tải tờ PDF của pauway-tianjin / voltgent / kaihua-genset, tách chữ (xpdf -table như
+# suppliers/sheet-datasheets.mjs, + poppler -layout để soát). Chỉ chạy trên nhánh pdf-dot-1/**. KHÔNG lưu PDF, chỉ chữ.
+# Tối đa 3 máy (≤ 4 theo điều phối), mỗi host một yêu cầu / 2 s; 401 / 403 / 429 thì dừng NCC đó.
+on:
+  push:
+    branches: ['pdf-dot-1/**']
+    paths: ['pdf-dot-1/links/**', 'pdf-dot-1/tai.mjs', '.github/workflows/pdf-dot-1.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf-dot-1-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  tai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        id: [pauway-tianjin, voltgent, kaihua-genset]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: poppler + xpdf (pdftotext -table)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null
+          for v in 4.05 4.04; do curl -fsSL "https://dl.xpdfreader.com/xpdf-tools-linux-$v.tar.gz" -o /tmp/x.tgz && break; done
+          tar -xzf /tmp/x.tgz -C /tmp && sudo cp /tmp/xpdf-tools-linux-*/bin64/pdftotext /usr/local/bin/pdftotext-xpdf
+          pdftotext-xpdf -v 2>&1 | head -2
+      - name: Tải + tách chữ
+        run: timeout 330m node pdf-dot-1/tai.mjs ${{ matrix.id }} --delay 2000 --min 320 || true
+      - name: Ghi chữ về nhánh
+        if: always()
+        run: |
+          git config user.name "genbid-pdf[bot]"
+          git config user.email "genbid-pdf@users.noreply.github.com"
+          git add pdf-dot-1/text
+          git diff --cached --quiet && { echo "Không có gì mới."; exit 0; }
+          git commit -q -m "PDF đợt 1: chữ ${{ matrix.id }} [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 9)); done
+          exit 1
