@@ -561,16 +561,6 @@
       "file": "sources/camda-generator/158.md"
     },
     {
-      "n": 174,
-      "url": "https://www.camda-generator.com/product/100-kw-gas-generator.html",
-      "accessedAt": "2026-12-12",
-      "tier": "A",
-      "quote": [
-        "| Performance Parameter | Camda 450 kva generator | Test Standard Source"
-      ],
-      "file": "sources/camda-generator/174.md"
-    },
-    {
       "n": 159,
       "url": "https://www.camda-generator.com/product/30-kw-gas-generator.html",
       "accessedAt": "2026-12-12",
@@ -719,6 +709,16 @@
         "| | No. of Cylinders | 6 in-line | Engine power(KW) | 240"
       ],
       "file": "sources/camda-generator/173.md"
+    },
+    {
+      "n": 174,
+      "url": "https://www.camda-generator.com/product/100-kw-gas-generator.html",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| | No. of Cylinders | 6 in-line | Engine power(KW) | 145"
+      ],
+      "file": "sources/camda-generator/174.md"
     },
     {
       "n": 175,
@@ -1933,19 +1933,6 @@
         "| KDGP1200S1 | 1500 | 1200 | 1368 | 1094 | 4012-46TWG3A | 4800×2200×2477 | 10030",
         "| KDGP1324S1 | 1655 | 1324 | 1506 | 1205 | 4012-46TAG2A | 4800×2200×2477 | 10100",
         "| KDGP1505S1 | 1880 | 1505 | 1713 | 1370 | 4012-46TAG3A | 4900×2200×2477 | 10500"
-      ]
-    },
-    {
-      "n": 174,
-      "title": "450 KVA Standby Diesel Generator Set with Stable Output and Efficiency - Camda New Energy Equipment Co., Ltd",
-      "header": [
-        "| Performance Parameter | Camda 450 kva generator | Test Standard Source"
-      ],
-      "rows": [
-        "| Frequency Stability | 50/60 Hz ±0.25% | ISO 8528-5",
-        "| Load Response | <3 seconds recovery | Internal Factory Test",
-        "| Noise Level | 68–75 dB(A) | ISO 3744 Acoustic Standard",
-        "| Operating Efficiency | Up to 94% | Engine Manufacturer Data (Cummins)"
       ]
     },
     {
