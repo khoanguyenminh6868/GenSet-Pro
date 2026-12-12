@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-09T08:47:08.754Z
+  modified: 2026-12-12T06:52:39.105Z
 ---
 
 Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, kỹ thuật): phân rã, viết brief, kiểm kết quả, quyết định. Việc thực thi giao phiên khác với model theo độ khó. Bẫy vận hành: [[dieu-phoi-bay]]. Ràng buộc chung của phiên con: `PHIEN-CON.md` gốc repo.
@@ -18,6 +18,7 @@ Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, k
 - **Mở phiên:** dùng `mcp__claude-code-remote__create_session` cho MỌI lần mở (Khoa 24/11: "cần làm giống" phiên "Cấu hình gói IB2600603983"; `start_session` bị từ chối khi Khoa dùng Remote Control). Truyền `model`, `title`, `prompt`, `tags` "genset-pro:dieu-phoi"; không `environment_id` = chạy trên máy (bridge, tối đa 2 phiên cùng lúc). Brief dặn báo về bằng `mcp__claude-code-remote__send_message` tới `session_id` điều phối (lấy từ `get_session` không tham số).
 - **Tự mở phiên, không hỏi** (Khoa 24/11: "lần sau em cứ tự động mở phiên, anh cho phép không cần hỏi"; phiên con dừng vì context thì mở NGAY phiên nối tiếp). Khoa chốt 24/11: "phiên điều phối hoàn toàn được toàn quyền mở phiên mới và các phiên con phải nghe theo phiên điều phối không cần chờ anh xác nhận" (câu này nằm trong `PHIEN-CON.md`). Giới hạn em giữ: luật an toàn từng phiên nguyên vẹn, phiên con không tự merge; quyết định dữ liệu / phạm vi Khoa chưa nói thì điều phối chọn rồi BÁO Khoa; phép này chỉ cho việc mở phiên.
 - **Sub agent (Agent tool) ĐƯỢC dùng** cho việc ngắn trên máy (dọn thư mục, dọn sổ, rà / dọn bộ nhớ, tra cứu chỉ đọc, soát độc lập) — Khoa 07/12/2026 "anh cho phép" (thay câu 24/11 "không muốn dùng subagent"). Việc ra PR / đo vẫn là phiên con.
+- **MẶC ĐỊNH CLOUD** (Khoa 12/12/2026: "từ nay phiên nào chạy được trên cloud thì chạy trên cloud hết để đỡ nặng máy"): chỉ mở trên máy khi việc cần web NCC (GenSet-Cloud chỉ cho vào `genset-pro-web.vercel.app` + kho gói), tệp / token trên máy, hay sửa bot; khi đó tách phần nặng (test toàn bộ, verify, đo, đếm, soát) sang cloud / CI. Áp cả cho script nặng của chính điều phối.
 - **Cloud không cần hỏi** (Khoa 03/12/2026: "từ nay về sau nếu thấy việc gì có thể chạy trên cloud được thì cứ chạy, không cần phải hỏi"; thay luật hạn chế 30/11): việc không cần tệp / token / trình duyệt chỉ có trên máy, không sửa `genbid-hsmt\` thì giao cloud luôn, nhất là khi máy đã đủ 2 phiên. Cloud: `environment_id: env_01J7VDMwjMHp9EmsKKDVA2k2` (GenSet-Cloud) + `source_url` repo; không đọc ổ C: → brief tự đủ; không tải được tài liệu (proxy 403); không nhắn về được → báo bằng PR / tệp trên nhánh `dieu-phoi`; xin "Update Environment" thì chỉ Khoa duyệt được → lưu trữ, chạy lại trên máy. Đo top 30 chạy cloud (Khoa 19/11).
 - **Một việc (một PR) một phiên mới** (Khoa 12/11). Hai phiên không sửa cùng tệp; việc cùng tệp xếp hàng ở "Chưa giao" của sổ.
 - Brief ≤ ~15 dòng: mục tiêu, tệp đầu vào, phạm vi tệp code, thế nào là xong, "làm theo PHIEN-CON.md"; trỏ tới quy trình, không chép lại. Trước khi liệt kê "cần anh quyết" rà bộ nhớ, bỏ mục Khoa đã trả lời (Khoa nhắc 24/11).
