@@ -369,6 +369,8 @@ export function rangeWhy(v, r, col, kW) {
   const out = nums.find((n) => n * m < lo || n * m > hi);
   return out == null ? null : `"${v}" ngoài khoảng hợp lý ${g(lo)}–${g(hi)} ${r.base} ở ${kW} kW (soát #1483 C2): để trống, không sửa số`;
 }
+// Mã động cơ trong tiêu đề trang máy Keypower ("KP-I25P 50Hz 20kW 25kVA ISUZU Engine JE493DB-02 Diesel Generator …").
+export const titleEngine = (title) => String(title ?? "").match(/Engine\s+(.+?)\s+(?:Diesel|Gas|Generator)\b/i)?.[1] ?? null;
 const rowsOfTemplate = (template) => Object.fromEntries((TEMPLATES[template]?.blocks ?? []).flatMap((b) => b.rows.map((r) => [r.key, r])));
 export function judge(sheet, web, template = "keypower") {
   // Model in trên tờ phải đúng model của trang (điều phối 12/12/2026: p762 tờ KPX-I20P cho trang KPX-I25P → không nhận tờ).
@@ -381,8 +383,14 @@ export function judge(sheet, web, template = "keypower") {
   let sm = sheet.fields.model?.[0] ?? null;
   if (sm != null && !same(sm, web.model) && web.model != null && iKey(sm) === iKey(web.model)) sm = null;
   const idOk = pairOf(sheet.fields.power?.[0]) != null && pairOf(sheet.fields.power?.[0]) === pairOf(web.prime) && pairOf(sheet.fields.power?.[1]) === pairOf(web.standby) && n1(sheet.fields.hz?.[0]) === n1(web.hz) && n1(web.hz) != null;
-  const se = sheet.fields.engine?.[0] ?? null, engOk = se != null && web.engine != null && looseKey(se) === looseKey(web.engine);
+  // Mã động cơ của trang: ô "Engine Model" và mã trong tiêu đề trang ("… ISUZU Engine JE493DB-02 Diesel Generator"); p310 ô ghi
+  // "JJE493DB-02" (trang gõ sai), tiêu đề và tờ đều "JE493DB-02".
+  const se = sheet.fields.engine?.[0] ?? null, pageEng = [web.engine, titleEngine(web.title)].filter(Boolean);
+  const engOk = se != null && pageEng.some((e) => looseKey(se) === looseKey(e));
   const fuelOk = n1(web.fuel) != null && n1(sheet.fields.fuel?.[0]) === n1(web.fuel), also = [engOk && `mã động cơ "${se}"`, fuelOk && `tiêu hao 100 % ${sheet.fields.fuel[0]} L/h`].filter(Boolean);
+  // Soát #1494: tiêu hao 100 % của máy khác có thể trùng tình cờ → model chưa đọc được mà mã động cơ ĐỌC ĐƯỢC và khác trang
+  // (không chỉ ở chữ dễ lẫn) thì không nhận tờ, dù tiêu hao khớp.
+  if (sm == null && idOk && se != null && pageEng.length && !engOk) return { ok: false, reject: `không đọc được model trên tờ; mã động cơ tờ "${se}" khác trang "${pageEng.join('" / "')}"`, off: [{ key: "model", sheet: null, web: web.model ?? null }, { key: "engine", sheet: se, web: web.engine ?? null }], keep: {}, drop: { ...sheet.bad }, eye: [], facts: {}, fromWeb: {} };
   if (sm == null && idOk && also.length) sheet = { ...sheet, fields: { ...sheet.fields, model: [null] }, bad: { ...sheet.bad, model: `${sheet.bad?.model ?? `chữ I / 1 dễ lẫn: tờ đọc "${sheet.fields.model?.[0]}", trang "${web.model}"`}; nhận tờ vì công suất + Hz + ${also.join(" + ")} khớp trang` } };
   else if (!same(sm, web.model)) return { ok: false, reject: sm == null ? (idOk ? "không đọc được model trên tờ; công suất + Hz khớp trang nhưng mã động cơ và tiêu hao 100 % đều không khớp / không đọc được" : "không đọc được model trên tờ để đối chiếu") : `tờ ghi model "${sm}", trang là "${web.model}"`, off: [{ key: "model", sheet: sm, web: web.model ?? null }], keep: {}, drop: { ...sheet.bad }, eye: [], facts: {}, fromWeb: {} };
   const f = sheet.fields, one = (k) => f[k]?.[0] ?? null, drop = { ...sheet.bad }, off = [], engConf = confusable(one("engine"), web.engine);
@@ -458,7 +466,11 @@ export function judge(sheet, web, template = "keypower") {
   // Khoảng hợp lý (C2). Hai cột (bản trần | có vỏ) là một cặp như các luật kích thước: một cột ngoài khoảng thì bỏ cả dòng.
   const R = TEMPLATES[template]?.ranges ?? {}, kwOf = (p) => { const m = String(p ?? "").replace(/\s+/g, "").match(/^(\d+(?:\.\d+)?)\//); return m ? Number(m[1]) : null; };
   const kW = kwOf(keep.power?.[0]) ?? kwOf(keep.power?.[1]) ?? kwOf(web.prime) ?? kwOf(web.standby);
+  // `pending`: giá trị đủ phiếu của trường CHƯA có khoảng (< 5 tờ đã soát): không nhận, nhưng giữ để chốt kiểm đưa vào danh sách
+  // soát mắt (soát #1494: đủ điểm thì đặt khoảng, không thì dòng sạc trống mãi).
+  const pending = {};
   for (const [k, r] of Object.entries(R)) {
+    if ((keep[k] ?? []).some((v, i) => v != null && !(r.cols[i] ?? r.cols[0])?.b && (r.cols[i] ?? r.cols[0])?.b !== 0)) pending[k] = [...keep[k]];
     const whys = (keep[k] ?? []).map((v, i) => (v == null ? null : rangeWhy(v, r, r.cols[i] ?? r.cols[0], kW)));
     if (!whys.some(Boolean)) continue;
     if (keep[k].length > 1) no(k, whys.map((w, i) => w && `cột ${i + 1}: ${w}`).filter(Boolean).join("; "));
@@ -468,7 +480,7 @@ export function judge(sheet, web, template = "keypower") {
   const facts = Object.fromEntries(Object.entries(sheet.facts ?? {}).filter(([, v]) => v.text).map(([k, v]) => [k, v.text]));
   // IP: tờ không đọc được (mô hình best đọc "P23") → lấy "Protection grade" của trang máy, ghi nguồn web (điều phối 12/12/2026).
   const fromWeb = !keep.ip && web.ip ? { ip: { value: web.ip, src: "web: Protection grade" } } : {};
-  return { ok: !off.length, off, keep, drop, eye, facts, fromWeb };
+  return { ok: !off.length, off, keep, drop, eye, facts, fromWeb, pending };
 }
 // Số trên trang web của chính máy (Keypower: "Model: …", "Prime Power (kW/kVA): 900/1125"…), chỉ phần trước "Related Products".
 export function webOf(html, site = TEMPLATES.keypower.site) {

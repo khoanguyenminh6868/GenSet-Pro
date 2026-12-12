@@ -186,6 +186,22 @@ test("lỗi HTTP mang `status` (trang in mã), lỗi mạng không có; không l
   assert.equal(eNet.status, undefined); assert.equal(eNet.timeout, undefined);
 });
 
+test("genbidSpecStdGenset (tab Tổ máy): một model của một NCC, token thành viên, mã hoá khoá; lỗi HTTP ném có status; quá hạn ném timeout", async () => {
+  const urls = [];
+  let win = load(async (u, o) => { urls.push([u, o.headers.Authorization]); return ok({ id: "genset:a-b", key: "X/1", fields: {} }); });
+  assert.deepEqual({ ...(await win.genbidSpecStdGenset("a-b", "X/1")) }, { id: "genset:a-b", key: "X/1", fields: {} });
+  assert.deepEqual(urls, [["/api/specstd?part=genset&sid=a-b&key=X%2F1", "Bearer tok-1"]]);
+  win = load(async () => ok("null"));
+  assert.equal(await win.genbidSpecStdGenset("a", "b"), null);
+  win = load(async () => ok({ error: "x" }, 502));
+  let err = null; try { await win.genbidSpecStdGenset("a", "b"); } catch (e) { err = e; }
+  assert.equal(err.status, 502);
+  win = load(() => later(150, () => ok({})));
+  win.GENBID_SPECSTD_TIMEOUT_MS = 30;
+  err = null; try { await win.genbidSpecStdGenset("a", "b"); } catch (e) { err = e; }
+  assert.equal(err.timeout, true);
+});
+
 test("hạn chỉ áp cho ba hàm bản chuẩn: genbidApi / genbidFetch không đặt hạn (không đụng đường tải khác)", async () => {
   const win = load(() => later(150, () => ok({ ok: 1 })));
   win.GENBID_SPECSTD_TIMEOUT_MS = 30;

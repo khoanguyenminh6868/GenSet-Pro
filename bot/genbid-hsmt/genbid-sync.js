@@ -10,6 +10,8 @@
 //   node genbid-sync.js history [--max N] [--pages N] [--full] [--profile hist]   every "máy phát điện" tender with its
 //                                                      bidders and prices into bidhist/<TBMT> (by hand only, not part of Sync)
 //   node genbid-sync.js history-config [--max N] [--profile x]   read the HSMT of past tenders that name no power (config)
+//   node genbid-sync.js investors [--last-sync S] [--codes A,B --dry]   investor/<mã> of investors not yet read, from muasamcong's
+//                                                      public "Tổ chức, cá nhân được phê duyệt" page (GenBid-Bot.ps1 starts it after a Sync)
 //   node genbid-sync.js specs-plan (--key K | --file F) [--fake answers.json]   check only: Chương V in parts (and the join of fake answers)
 //   node genbid-sync.js specs [--max N] [--key K] [--model sonnet] [--profile x]   tenders without an analysis: Chương V to the
 //                                                      file list (tab Tổng quan) and its technical specs to analysis/<TBMT>
@@ -59,6 +61,7 @@ const {
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
   ARCHIVE_LIMITS, archiveOrder, unreadList, ocrFailNote, unrarList, tarList, archiveRefusal, unrarFail, tarFail, isNulFile, pdfNeedsOcr, batchRows,
   SYNC_RETRY_WAITS, withRetries, failShotsToDrop, scheduleAfterOk, translationParts, syncTodo, hsmtTextId, newTextSet,
+  INVESTOR_LIST_URL, INVESTOR_STOP_HOURS, investorMarkKey, investorMarkOf, investorMarksOnly, investorStep, investorLookupComplete, investorIsIndividual, investorKindUnknown, investorId, investorDoc, investorTargets, investorKeep, investorDue, investorCodesOf,
 } = require("./sync-pure.js");
 
 // ---------- web (Vercel) ----------
@@ -474,7 +477,8 @@ async function fetchFiles(page, req) {
 // KQLCNT lists the report (bidders-extract.js reportFiles). The file is downloaded through the VNeGP Agent (GenBid-HSMT.ps1),
 // uploaded to the private Supabase bucket "bcdg" (never GitHub: the repo is public) with a signed upload URL from
 // /api/bcdg, and bcdg/<TBMT> holds {files, reason, scan}. `reason` is the lines of the report around our name (bcdg-reason.js,
-// no AI), "" when none is found. Files over 50 MB are not uploaded; the reason is written in the metadata.
+// no AI), "" when none is found. The decision approving the result (quyết định phê duyệt KQLCNT, Khoa 12/12/2026) goes with it: a file
+// of kind "decision", stored only, never read. Files over 50 MB are not uploaded; the reason is written in the metadata.
 const OUR_TAX = require("./bcdg-reason.js").OUR_TAX;
 const BCDG_DIR = process.env.GENBID_BCDG_DIR || path.join(process.env.USERPROFILE || HOME, "Downloads", "GenBid-BCDG");
 const BCDG_OCR_PAGES = 60, BCDG_BUDGET_MS = 10 * 60e3;
@@ -529,7 +533,9 @@ const pdfComplete = (f) => { if (!/\.pdf$/i.test(f)) return true; try { const b 
 // Download the given report files (the VNeGP Agent through GenBid-HSMT.ps1), again up to twice when one is cut short, while
 // the deadline allows. Returns the complete ones as [{id, file, bytes, md5}].
 // `base`: the folder it works in (also used by Làm rõ HSMT).
-function bcdgDownload(key, todo, deadline, base = BCDG_DIR) {
+// fileSec: one file per call of the script, stopped after this long, so a stalled file costs neither the others nor the whole round
+// (-TimeoutSec of PowerShell 5.1 does not cover a stalled body).
+function bcdgDownload(key, todo, deadline, base = BCDG_DIR, fileSec = 0) {
 
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
   const dir = path.join(base, key), list = path.join(base, `files-${key}.txt`);
@@ -541,8 +547,11 @@ function bcdgDownload(key, todo, deadline, base = BCDG_DIR) {
       const bad = todo.filter((x) => !got.some((m) => m.id === x.id.toLowerCase()));
       if (!bad.length || deadline - Date.now() < 60e3) break;
       if (attempt) log(`    tải lại ${bad.length} tệp bị cắt ngắn hoặc chưa tải được`);
-      fs.writeFileSync(list, [`# ${key}`, ...bad.map((x) => `${x.id},${x.name}`)].join("\r\n"), "utf8");
-      ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", base], Math.max(1, Math.min(10, Math.floor((deadline - Date.now()) / 60e3))));
+      for (const part of fileSec ? bad.map((x) => [x]) : [bad]) {
+        if (fileSec && deadline - Date.now() < 30e3) break;
+        fs.writeFileSync(list, [`# ${key}`, ...part.map((x) => `${x.id},${x.name}`)].join("\r\n"), "utf8");
+        ps("GenBid-HSMT.ps1", ["-List", list, "-OutDir", base, ...(fileSec ? ["-TimeoutSec", String(fileSec)] : [])], fileSec ? fileSec / 60 : Math.max(1, Math.min(10, Math.floor((deadline - Date.now()) / 60e3))));
+      }
       const byId = new Map(got.map((m) => [m.id, m]));
       for (const m of readManifest(dir)) if (fs.existsSync(m.file) && pdfComplete(m.file)) byId.set(m.id, m);
       got = [...byId.values()];
@@ -555,7 +564,7 @@ const bcdgCleanup = (key) => { if (!opt("keep")) fs.rmSync(path.join(BCDG_DIR, k
 // One tender's BCĐG: bcdgRun (bcdg-step.js) with this PC's download, upload and OCR. Posts bcdg/<TBMT> unless nothing is to be
 // written; `deadline` is the round's time budget for all BCĐG work (10 minutes, then the rest wait for the next round).
 async function bcdgStep(key, b, deadline, { reread = false } = {}) {
-  if (opt("dry")) { log(`  [dry] sẽ tải BCĐG ${key}: ${(b.reportFiles || []).map((f) => f.name).join(", ")}`); return `${key}: [dry] ${(b.reportFiles || []).length} tệp BCĐG`; }
+  if (opt("dry")) { log(`  [dry] sẽ tải BCĐG ${key}: ${[...(b.reportFiles || []), ...(b.decisionFiles || [])].map((f) => f.name).join(", ")}`); return `${key}: [dry] ${(b.reportFiles || []).length} tệp BCĐG`; }
   let prev = null;
   if (!opt("local") || reread) { try { prev = await doc("bcdg", key); } catch {} }
   // --reread: only the text and the reason are read again for files already in the store (nothing is uploaded again; error / tries / giveUp are cleared).
@@ -563,7 +572,7 @@ async function bcdgStep(key, b, deadline, { reread = false } = {}) {
     if (!opt("local")) return `${key}: chưa có bcdg/${key} trên web, không có gì để đọc lại`;
     prev = { notifyNo: key, files: (b.reportFiles || []).map((f) => ({ id: f.id, name: f.name, path: "(local)" })) }; // --local with no document yet: pretend every file is in the store
   }
-  if (!reread && prev?.giveUp) return `${key}: BCĐG đã bỏ sau nhiều lần lỗi`;
+  if (!reread && prev?.giveUp && prev.decisionDone) return `${key}: BCĐG đã bỏ sau nhiều lần lỗi`;
   const deps = { now, log, download: (todo) => bcdgDownload(key, todo, deadline), stored: (m) => `${m.id.slice(0, 8)}-${plainName(path.basename(m.file))}`,
     upload: async (file, name) => { if (reread) throw new Error("--reread không tải lên"); return opt("local") ? "(local)" : bcdgUpload(key, file, name); },
     text: (file, ms, m) => bcdgText(file, ms, path.join(BCDG_OCR_CACHE, m?.md5 ? "md5-" + String(m.md5).replace(/[^A-Za-z0-9._-]/g, "_") : path.join(key, path.basename(file).replace(/[^A-Za-z0-9._-]/g, "_")))) };
@@ -582,7 +591,7 @@ async function bcdgMarkFail(key, why) {
 // The tender page only loads it when the tab is clicked (its own request, with its own reCAPTCHA v3 token). lamro-step.js turns
 // the answer into lamro/<TBMT>; the files are public like the HSMT, so they go to the same GitHub Release hsmt-<TBMT>, as
 // lamro-<id>.<ext> (Publish-GenBidHsmt.ps1 leaves those names alone when it drops the files of an older round).
-const LAMRO_DIR = path.join(ROOT, "genbid-work", "lamro"), LAMRO_BUDGET_MS = 10 * 60e3;
+const LAMRO_DIR = path.join(ROOT, "genbid-work", "lamro"), LAMRO_BUDGET_MS = 10 * 60e3, LAMRO_TENDER_MS = 5 * 60e3, LAMRO_FILE_SEC = 90;
 const GH_REPO = "khoanguyenminh6868/GenSet-Pro";
 function ghRun(ghArgs) {
   const r = cp.spawnSync("gh", [...ghArgs, "--repo", GH_REPO], { encoding: "utf8", maxBuffer: 16 << 20, timeout: 10 * 60e3 });
@@ -610,7 +619,7 @@ function lamroUpload(key, files) {
 }
 // The page must be open at the tender (null when it is not). Returns a line for the summary, "" when there is nothing new. Only
 // a Captcha is thrown.
-async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_BUDGET_MS) {
+async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_TENDER_MS) {
   // Before the try: its finally deletes the folder named by the key.
   if (!/^IB\d{6,}$/.test(key) || new URL(page.url()).searchParams.get("notifyNo") !== key) return null;
   try {
@@ -626,7 +635,7 @@ async function lamroOfPage(page, key, deadline = Date.now() + LAMRO_BUDGET_MS) {
     if (opt("dry")) { const d = lamroOf(data); return `${key}: [dry] ${d.items.length} yêu cầu làm rõ, ${d.files.length} tệp`; }
     // Read before the files are fetched: without the stored copy every file would be uploaded again.
     const prev = (await doc("lamro", key)) || null;
-    const s = await lamroStep({ key, data, prev, deps: { now, download: (todo) => bcdgDownload(key, todo, deadline, LAMRO_DIR), upload: (files) => lamroUpload(key, files) } });
+    const s = await lamroStep({ key, data, prev, deps: { now, download: (todo) => bcdgDownload(key, todo, deadline, LAMRO_DIR, LAMRO_FILE_SEC), upload: (files) => lamroUpload(key, files) } });
     if (s.doc) await post([{ coll: "lamro", id: key, data: s.doc }], { retry: 2 });
     return s.line;
   } catch (e) {
@@ -645,7 +654,7 @@ async function lamroRound(page, tenders, skip = new Set()) {
     if (Date.now() >= deadline) { lines.push(`${open.length - i} gói để lượt sau (hết giờ)`); break; }
     try {
       await page.goto(t.sourceUrl, { waitUntil: "domcontentloaded" });
-      const line = await lamroOfPage(page, t.notifyNo, deadline);
+      const line = await lamroOfPage(page, t.notifyNo); // its own 5 minutes: one tender must not use up the others' time
       if (line) lines.push(line);
     } catch (e) {
       if (e instanceof Captcha) { lines.push("dừng: muasamcong yêu cầu xác minh"); break; }
@@ -2462,16 +2471,157 @@ async function runFinish() {
   return lines.join("; ") || "không có kết quả";
 }
 
+// ---------- Thông tin đơn vị chủ đầu tư (Khoa duyệt 12/12/2026; hàm thuần ở sync-pure.js investor*) ----------
+// Không có lịch định kỳ, làm trong lượt sau Sync hằng ngày (Khoa 12/12/2026 qua điều phối): lấy một lần cho chủ đầu tư đang có, sau đó chỉ chủ đầu tư MỚI chưa có bản
+// ghi; không làm mới bản đã có. GenBid-Bot.ps1 giao lượt "investors:new" ở làn trình duyệt sau Sync khi không có Sync / Lấy tệp
+// chờ; lệnh tự xét (investorDue), giữ khoá investorround/current để hai máy không cùng làm, lấy tối đa --budget-min phút (mặc định
+// 20) rồi trả trình duyệt; lượt sau làm tiếp phần còn lại. Đọc trang công khai như người dùng (mở trang, bấm tab, gõ mã, bấm tên),
+// giãn cách INVESTOR_GAP_MS giữa hai đơn vị; xác minh / CAPTCHA / 401 / 403 / 429 thì dừng cả lượt, không thử lách. Lỗi một đơn
+// vị: không ghi gì (bản cũ nếu có vẫn giữ), ghi vào `tried` để thử lại sau INVESTOR_RETRY_DAYS ngày. Không dùng Claude / AI.
+//   node genbid-sync.js investors [--last-sync "<yyyy-MM-dd HH:mm>"] [--host X] [--budget-min 20] [--force]
+//   node genbid-sync.js investors --codes 0100109106,z000055565 --dry   đọc thử vài mã, in doc, không đọc / ghi web
+const INVESTOR_FILE = path.join(ROOT, ".genbid-investors.json"); // { checkedSync, nextAt } của máy này (GenBid-Bot.ps1 đọc)
+const INVESTOR_GAP_MS = 5000;
+class SiteStop extends Error {}
+// Dấu của mã (cá nhân / không có trên trang / lỗi): xem investorMarkOf ở sync-pure.js. Khoá dẫn xuất từ khoá bot, tính một lần, không in.
+let markKey = null;
+const investorMark = (code) => investorMarkOf((markKey ||= investorMarkKey(token())), code);
+class MorePages extends Error {} // mã khớp "chứa" nhiều đơn vị mà trang đầu không có đúng mã: không ghi notFound, thử lại sau
+async function investorCodes() {
+  // Mã chủ đầu tư của mọi gói máy phát đã biết (bidhist + danh sách gói đang theo dõi), gói mới trước.
+  return investorCodesOf((await allDocs("bidhist")).map((d) => d.data), (await doc("feed", "current"))?.tenders || []);
+}
+async function investorOne(page, seen, code) {
+  // seen: các phản hồi JSON trang đã tải từ lúc mở trang danh sách (listener trong runInvestors).
+  seen.length = 0;
+  await page.goto(INVESTOR_LIST_URL, { waitUntil: "domcontentloaded" });
+  await page.getByText("Chủ đầu tư", { exact: true }).locator("visible=true").first().click({ timeout: 30000 });
+  await page.waitForTimeout(1500);
+  if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
+  const box = page.locator('input[placeholder="Nhập từ khóa tìm kiếm"]:visible').first();
+  const list = page.waitForResponse((r) => /tenderer\/um\/lookup-orgInfo/.test(r.url()) && String(r.request().postData() || "").includes(code), { timeout: 45000 });
+  await box.fill(code);
+  await box.press("Enter");
+  const found = (await (await list).json())?.ebidOrgInfos, rows = Array.isArray(found?.content) ? found.content : [];
+  const row = rows.find((r) => String(r?.orgCode || "").replace(/^vn/i, "").toLowerCase() === code.toLowerCase());
+  if (!row && !investorLookupComplete(found)) throw new MorePages(`kết quả tìm mã nhiều hơn một trang (${rows.length} dòng), không thấy đúng mã ở trang đầu`);
+  if (row && investorIsIndividual({ row })) return { individual: true }; // cá nhân: không mở trang chi tiết, không đọc thêm
+  if (!row) return { code, notFound: true, fetchedAt: now(), src: INVESTOR_LIST_URL };
+  await page.waitForTimeout(1200);
+  // Thẻ kết quả: dòng mã "vn<mã>" (h4) + tên đơn vị (h2, bấm được) → trang chi tiết "detail-cdt".
+  const detail = page.waitForResponse((r) => /tenderer\/um\/org\/get-detail-info/.test(r.url()), { timeout: 45000 });
+  const card = page.locator("h4", { hasText: new RegExp(`^\\s*vn${code.replace(/[^A-Za-z0-9-]/g, "")}\\s*$`, "i") }).first();
+  const title = card.locator("xpath=following::h2[1]");
+  await ((await title.count()) ? title : page.locator("h2:visible").filter({ hasText: row.orgFullname || code }).first()).click({ timeout: 30000 });
+  const info = (await (await detail).json())?.orgInfo || null;
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  if (await challenged(page)) throw new SiteStop("muasamcong yêu cầu xác minh");
+  const pick = (re) => seen.filter((s) => re.test(s.url)).flatMap((s) => (Array.isArray(s.body) ? s.body : []));
+  const types = pick(/get-business-type-list/);
+  if (investorIsIndividual({ detail: info, row, types })) return { individual: true }; // không ghi gì về cá nhân
+  if (investorKindUnknown({ detail: info, row })) return { individual: true, unknown: true }; // chưa rõ đơn vị hay cá nhân: không lưu
+  const d = investorDoc({ code, detail: info, row, url: page.url(), at: now(),
+    areas: pick(/get-area-by-code/), agencies: pick(/categories-by-cat-type/), types });
+  if (!d) throw new Error("trang chi tiết không phải của mã này");
+  return d;
+}
+async function runInvestors() {
+  const dry = !!opt("dry"), sample = typeof opt("codes") === "string" ? String(opt("codes")).split(",").map(investorId).filter(Boolean) : null;
+  const host = typeof opt("host") === "string" ? opt("host") : (process.env.COMPUTERNAME || os.hostname()).replace(/[^A-Za-z0-9_\-]/g, "-");
+  const budget = 60e3 * (Number(opt("budget-min")) || 20), start = Date.now();
+  const local = readJson(INVESTOR_FILE, {}) || {};
+  const lastSync = [typeof opt("last-sync") === "string" ? opt("last-sync") : "", readJson(SCHEDULE_FILE, {})?.last || ""].sort().pop();
+  let round = null, targets = sample || [], have = {};
+  if (!sample) {
+    round = (await doc("investorround", "current")) || null;
+    const due = opt("force") ? { due: true } : investorDue({ round, host, lastSync });
+    if (!due.due) {
+      writeJson(INVESTOR_FILE, { checkedSync: local.checkedSync || "", nextAt: new Date(Date.now() + 30 * 60e3).toISOString() });
+      return `Chủ đầu tư: chưa tới lượt (${due.why})`;
+    }
+    round = { tried: {}, ...(round || {}) };
+    // Khoá hai máy: ghi tên máy + hạn, đọc lại; máy khác ghi đè trước thì nhường.
+    const leaseUntil = new Date(Date.now() + budget + 10 * 60e3).toISOString();
+    await post([{ coll: "investorround", id: "current", data: { ...round, host, leaseUntil, startedAt: now() } }]);
+    await new Promise((r) => setTimeout(r, 3000));
+    const back = await doc("investorround", "current");
+    if (back?.host !== host) return `Chủ đầu tư: máy ${back?.host} đang làm, nhường`;
+    round = back;
+    have = Object.fromEntries((await allDocs("investor")).map((d) => [d.id, d.data]));
+    targets = investorTargets(await investorCodes(), have, { tried: investorMarksOnly(round.tried), skipped: investorMarksOnly(round.skipped), hashOf: investorMark });
+  }
+  // `tried` / `skipped` chỉ khoá bằng dấu (khoá theo mã của bản cũ bị bỏ khi ghi lại).
+  const tried = investorMarksOnly(round?.tried), skipped = investorMarksOnly(round?.skipped), rows = [], lines = [];
+  let stop = "", done = 0, missing = 0, personal = 0, failed = 0, streak = 0, i = 0;
+  if (targets.length) {
+    const { ctx, page } = await openBrowser();
+    const seen = [];
+    page.on("response", async (r) => {
+      const u = r.url();
+      if (!/muasamcong\./.test(u)) return;
+      // Chỉ trang và lời gọi dữ liệu (ảnh / tệp tĩnh lỗi không phải bị chặn).
+      if ([401, 403, 429].includes(r.status()) && ["document", "xhr", "fetch"].includes(r.request().resourceType())) { stop ||= `muasamcong trả HTTP ${r.status()}`; return; }
+      if (!/\/services\//.test(u)) return;
+      try { seen.push({ url: u, body: await r.json() }); } catch {}
+    });
+    try {
+      for (; i < targets.length; i++) {
+        if (stop || Date.now() - start > budget) break;
+        // Không chen Sync / Lấy tệp: có yêu cầu web đang chờ thì dừng, lượt sau làm tiếp.
+        if (!sample && i && i % 4 === 0) {
+          const s = await apiGet("?kind=sync").catch(() => null), f = await pendingFiles().catch(() => []);
+          if (s?.pending || f.length) { lines.push("nhường Sync / Lấy tệp"); break; }
+        }
+        const code = targets[i];
+        try {
+          const d = await investorOne(page, seen, code);
+          if (stop) break;
+          const st = investorStep({ code, mark: sample ? "" : investorMark(code), now: now(), result: d });
+          if (st.kind === "personal") personal++; else if (st.kind === "missing") missing++; else done++;
+          if (!sample) Object.assign(skipped, st.skip || {});
+          if (st.doc && investorKeep(have[code], st.doc.data)) rows.push(st.doc);
+          if (dry) log(st.doc ? `  ${code}: ${JSON.stringify(st.doc.data)}` : `  ${st.log}`);
+          streak = 0;
+        } catch (e) {
+          if (e instanceof SiteStop) { stop = e.message; break; }
+          if (stop) break;
+          failed++;
+          const st = investorStep({ code, mark: investorMark(code), now: now(), prev: tried[investorMark(code)], error: e, more: e instanceof MorePages });
+          streak = st.streak ? streak + 1 : streak; // "nhiều kết quả" không phải lỗi mạng / trang: không tính vào "3 mã lỗi liên tiếp"
+          Object.assign(tried, st.tried || {}); if (st.skip) { Object.assign(skipped, st.skip); delete tried[investorMark(code)]; }
+          log(`  ${st.log}`);
+          if (streak >= 3) { lines.push("3 mã lỗi liên tiếp, dừng lượt"); break; }
+        }
+        if (!dry && rows.length >= 20) await post(rows.splice(0));
+        await page.waitForTimeout(INVESTOR_GAP_MS);
+      }
+    } finally { await ctx.close().catch(() => {}); }
+  }
+  if (!dry && rows.length) await post(rows.splice(0), { retry: 2 });
+  const left = targets.length - done - missing - failed - personal;
+  if (!sample && !dry) {
+    const finished = !stop && left <= 0;
+    await post([{ coll: "investorround", id: "current", data: { ...round, host, tried, skipped, leaseUntil: now(), lastRunAt: now(), left: Math.max(0, left),
+      ...(finished ? { doneAt: now() } : {}), ...(stop ? { stoppedAt: now(), stopWhy: stop } : { stoppedAt: "", stopWhy: "" }) } }]);
+    // Hết mã mới sau mốc Sync này: GenBid-Bot.ps1 thôi khởi động lượt tới khi có Sync mới (checkedSync). Bị chặn (xác minh, 401 /
+    // 403 / 429): máy này thôi thử trong 12 giờ.
+    writeJson(INVESTOR_FILE, { checkedSync: finished ? lastSync : "", nextAt: stop ? new Date(Date.now() + INVESTOR_STOP_HOURS * 3600e3).toISOString() : "" });
+  }
+  return `Chủ đầu tư: ${targets.length} mã mới cần lấy, lấy được ${done}, không có trên muasamcong ${missing}, cá nhân (không lưu) ${personal}, lỗi ${failed}, còn ${Math.max(0, left)}${stop ? `; DỪNG: ${stop}` : ""}${lines.length ? `; ${lines.join("; ")}` : ""}`;
+}
+
 // ---------- main ----------
 (async () => {
   let summary, code = 0;
-  const locked = cmd === "sync" || cmd === "files" || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
+  const locked = cmd === "sync" || cmd === "files" || (cmd === "investors" && !opt("dry")) || (/^history|^specs$|^lamro$/.test(cmd) && !opt("profile"));
   if (locked && !takeLock()) { console.log("SUMMARY: Một lượt worker khác đang chạy (tệp khoá còn mới)."); process.exit(4); }
   try {
     if (cmd === "sync") summary = await runSync();
     else if (cmd === "files") summary = await runFiles();
     else if (cmd === "lamro") summary = await runLamro();
     else if (cmd === "history") summary = await runHistory();
+    else if (cmd === "investors") summary = await runInvestors();
     else if (cmd === "history-config") summary = await runHistoryConfig();
     else if (cmd === "specs") summary = await runSpecs();
     else if (cmd === "specs-plan") { // check, no Claude, nothing posted: how Chương V is split in parts (--key K | --file F); --fake F.json = answers of the parts (array) to join

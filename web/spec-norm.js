@@ -16,7 +16,8 @@
   "use strict";
 
   const conv = () => root.GenbidConversions;
-  const KEYS = ["fuel", "fuel75", "fuel50", "noise", "dims", "weight", "disp", "bore", "cyl", "compr", "speed", "voltage", "phase", "pf", "tank", "engPower", "emission", "poles", "wires", "bearing", "overspeed", "airflow", "elecv", "altitude", "altPhase"];
+  const KEYS = ["fuel", "fuel75", "fuel50", "noise", "dims", "weight", "disp", "bore", "cyl", "compr", "speed", "voltage", "phase", "pf", "tank", "engPower", "emission", "poles", "wires", "bearing", "overspeed", "airflow", "elecv", "altitude", "altPhase",
+    "exhTemp", "exhFlow", "backPress", "intakeAir", "coolAir", "starterKw", "chargeA", "vAdjust"];
 
   // ---- text helpers ----
   // NFKC: chữ toàn khổ （）：, số La Mã Ⅱ → II, ³ → 3. Chỉ dùng cho bản làm việc, `raw` giữ nguyên văn.
@@ -119,7 +120,10 @@
   }
   // Open / enclosed of a figure: its cell, label or unit cell; else the table title, but not when the header has columns
   // of both kinds (bobig "Open type (MM) | sounproof type (MM)" under a title "... For Home Canopy").
-  function encOf(L, V, H, ctx) {
+  // `spec.build`: the build catalog.js read from the header lines for a value of `encSpecs` (tran-vo-du-hai-ban, Khoa 12/12/2026:
+  // a two-tier header "Open Type | Silent Type" over "Dimension | Weight | Dimension | Weight"); only those values carry it.
+  function encOf(L, V, H, ctx, spec) {
+    if (spec && (spec.build === "open" || spec.build === "enclosed")) return spec.build;
     const e = enclosureIn(L, V, H);
     if (e) return e;
     if ((OPEN.test(ctx.headerText) || T_OPEN.test(ctx.headerText)) && (SILENT.test(ctx.headerText) || T_SILENT.test(ctx.headerText))) return null;
@@ -231,7 +235,7 @@
     if (/\blwa\b|sound\s*power/i.test(all)) r.cond.measure = "LwA";
     else if (/\blpa\b|sound\s*pressure|\blp\s*\d/i.test(all)) r.cond.measure = "LpA";
     const ld = loadsIn(all); if (ld.length === 1) r.cond.load = ld[0].v;
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc;
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc;
     if (r.cond.distance_m == null && !(r.cond.measure === "LwA")) miss(r, "distance");
     return r;
   }
@@ -254,7 +258,7 @@
     const order = m ? [m[1], m[2], m[3]].map((c) => (c === "M" ? "W" : c)) : null;
     if (order && new Set(order).size === 3) { r.dims = {}; order.forEach((c, i) => (r.dims[c] = n[i])); r.cond.order = order.join("×"); }
     else { r.dims = { asWritten: n }; miss(r, "order"); }
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
     if (/no\s*fuel\s*tank|without\s*(fuel\s*)?tank|不含油箱/i.test(V + " " + L)) r.cond.tank = "excluded";
     return r;
   }
@@ -280,7 +284,7 @@
     r.op = opOf(V);
     const basis = [[/gross|毛重/i, "gross"], [/\bnet\b|净重/i, "net"], [/\bdry\b|干重/i, "dry"], [/\bwet\b|operating|运行重量|湿重/i, "wet"]].filter(([re]) => re.test(all)).map(([, b]) => b);
     if (basis.length === 1) r.cond.basis = basis[0]; else miss(r, "basis");
-    const enc = encOf(L, V, H, ctx); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
     return r;
   }
 
@@ -553,6 +557,58 @@
     return r;
   }
 
+  // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): MỘT số (hoặc khoảng "95% ~ 105%"), đơn vị NGUỒN GHI ở ô, nhãn hoặc ô đơn vị
+  // (không quy đổi: m³/min, L/s, kPa, mbar, mm H2O, °C, kW, CV, A, %). Ô "193 (6816)" dưới ô đơn vị "m³/min (cfm)": số đầu, đơn vị
+  // đầu (số trong ngoặc là đơn vị thứ hai nguồn in kèm). Hai số "405/410" → cả hai (options, missing "ambiguous"). Điều kiện chỉ từ
+  // nhãn: mức công suất (prime / standby), tần số ("Cooling Air Flow 60 Hz"). Dấu ≤ / ≥ và "±" giữ ở cond (op, pm).
+  const FLOW_UNITS = [[/m\s*3\s*\/\s*min/i, "m³/min"], [/m\s*3\s*\/\s*(?:s|sec)\b/i, "m³/s"], [/m\s*3\s*\/\s*(?:h|hr)\b/i, "m³/h"], [/(?:l|lit(?:re|er)s?)\s*\/\s*(?:s|sec)\b/i, "L/s"],
+    [/l\s*\/\s*min/i, "L/min"], [/cfm/i, "cfm"], [/kg\s*\/\s*h/i, "kg/h"]];
+  const FIG_UNITS = {
+    exhTemp: [[/°\s*c|℃|(?<![a-z])o\s*c(?![a-z])|摄氏/i, "°C"], [/°\s*f|℉/i, "°F"]],
+    exhFlow: FLOW_UNITS, intakeAir: FLOW_UNITS, coolAir: FLOW_UNITS,
+    backPress: [[/kpa/i, "kPa"], [/mbar/i, "mbar"], [/mm\s*h\s*2\s*o|mm\s*wc/i, "mm H2O"], [/in\.?\s*h\s*2\s*o/i, "in H2O"], [/in\.?\s*hg/i, "in Hg"], [/(?<![a-z])pa(?![a-z])/i, "Pa"], [/(?<![a-z])bar(?![a-z])/i, "bar"]],
+    starterKw: [[/(?<![a-z])kw(?![a-z])/i, "kW"], [/(?<![a-z])cv(?![a-z])/i, "CV"], [/(?<![a-z])b?hp(?![a-z])/i, "HP"], [/(?<![a-z])ps(?![a-z])/i, "PS"]],
+    chargeA: [[/\d\s*a(?:mps?)?(?![a-z])|[(（]\s*a\s*[)）]|amp/i, "A"]],
+    vAdjust: [[/[%％]/, "%"]],
+  };
+  // Đơn vị đầu tiên của chữ, xét phần NGOÀI ngoặc trước ("kPa (in Hg)" → kPa), không có thì cả chữ ("Exhaust gas flow (L/s)" → L/s).
+  const unitIn = (list, s) => { const t = nf(s), out = t.replace(/[(（][^)）]*[)）]/g, " "); for (const x of [out, t]) for (const [re, u] of list) if (re.test(x)) return u; return null; };
+  function figure(spec, ctx, r) {
+    const list = FIG_UNITS[spec.key], L = nf(spec.label), H = ctx.hUnit || "";
+    let V = nf(spec.value).replace(/≧/g, "≥").replace(/≦/g, "≤");
+    // Dòng sạc "24V, 35A, negative", "12V/6A(DC)": chỉ phần số + A (đúng một).
+    if (spec.key === "chargeA") { const a = [...V.matchAll(/(\d+(?:\.\d+)?)\s*a(?:mps?)?(?![a-z])/gi)]; if (a.length !== 1) return miss(r, a.length ? "ambiguous" : "value"); V = a[0][0]; r.unit = "A"; }
+    if (spec.key === "vAdjust" && !/\d/.test(V.replace(/[%％]/g, ""))) return miss(r, "value");
+    const op = opOf(V), pm = /±/.test(V);
+    // "193 (6816)" / "500 (932)" / "6 (1.8)": the second figure is the source's second unit.
+    const two = V.match(/^([^()（）]*?\d[^()（）]*?)\s*[(（]\s*\d+(?:[.,]\d+)?\s*[^()（）]*[)）]\s*$/);
+    const main = (two ? two[1] : V).replace(/[(（]\s*(?:℃|°\s*c|dc|a)\s*[)）]/gi, " ");
+    // Chữ số của đơn vị ("m3/min", "mm H2O") không phải số.
+    const ns = numsIn(main.replace(/m\s*3(?=\s*\/)/gi, " ").replace(/h\s*2\s*o/gi, " ").replace(/[≤≥<>~≈约±]/g, " "));
+    if (!ns.length) return miss(r, "value");
+    if (ns.some((x) => x.amb)) return miss(r, "number");
+    const range = /\d\s*%?\s*(?:~|～|-|–|to)\s*\d/.test(main);
+    if (ns.length === 2 && range && ns[0].n < ns[1].n) r.range = [ns[0].n, ns[1].n];
+    else if (ns.length === 1) r.num = ns[0].n;
+    else { r.options = ns.map((x) => x.n); miss(r, "ambiguous"); }
+    if (!r.unit) r.unit = unitIn(list, V) || unitIn(list, H) || unitIn(list, L) || null;
+    // Tiêu đề nhiều tầng không thẳng cột (wintpower "Exhaust Gas Temp." trên dòng đơn vị "| KVA/KW | … | ºC | V |"): như soleUnit, chỉ khi
+    // cả tiêu đề có ĐÚNG MỘT tiêu đề nhiệt độ và ĐÚNG MỘT ô đơn vị nhiệt độ.
+    if (!r.unit && spec.key === "exhTemp") {
+      const cells = uniq((ctx.header || []).map((l) => nf(l))).flatMap(cellsOf).map((c) => nf(c)).filter(Boolean);
+      const t = cells.filter((c) => /temp|温度/i.test(c)), u = cells.filter((c) => /^[(（]?\s*(?:°\s*c|o\s*c|℃)\s*[)）]?$/i.test(c));
+      if (t.length === 1 && u.length === 1 && /exhaust|排气|排烟/i.test(t[0])) { r.unit = "°C"; r.cond.headerUnit = u[0]; }
+    }
+    if (!r.unit) miss(r, "unit");
+    if (op) r.cond.op = op;
+    if (pm) r.cond.pm = true;
+    const rt = ratingsIn(L);
+    if (rt.length === 1) r.cond.rating = rt[0]; else if (rt.length > 1) miss(r, "rating");
+    const hz = freqIn(L);
+    if (hz) r.cond.hz = hz;
+    return r;
+  }
+
   // Alternator altitude (buoc-4-h, 25/11/2026): one figure ("≤ 1000 m", "1,000m"), the operator kept; metres only when the cell, label
   // or header writes them.
   function altitude(spec, ctx, r) {
@@ -611,6 +667,8 @@
     if (r.num == null && !r.range && !r.options) return miss(r, "value");
     if (!r.unit) miss(r, "unit");
     if (/base|integrated|底座|日用/i.test(L + " " + V)) r.cond.type = "base";
+    // Bồn của máy trần / có vỏ (Khoa 12/12/2026, them-truong-chuan: như kích thước, khối lượng): ô, nhãn, ô đơn vị, tên bảng.
+    const enc = encOf(L, V, H, ctx, spec); if (enc) r.cond.enclosure = enc; else miss(r, "enclosure");
     return r;
   }
 
@@ -759,7 +817,8 @@
     weight: [/weigh|重量|毛重|净重|^kgs?$/i, /kg/i, COMP.kg], disp: [/displace|排量|swept/i, /^\W*(l|cc)\W*$/i, COMP.L], tank: [/tank|油箱/i, /^\W*(l|lt|ltr)\W*$/i, COMP.L],
     speed: [/speed|转速/i, /rpm|r\/min/i, COMP.rpm], bore: [/bore|缸径/i, /mm/i, COMP.mm] };
 
-  const BY_KEY = { fuel, fuel75: fuel, fuel50: fuel, noise, dims, weight, disp, bore, cyl, compr, speed, voltage, phase, pf, tank, engPower, emission, poles: count, wires: count, bearing, overspeed, airflow, elecv, altitude, altPhase: phase };
+  const BY_KEY = { fuel, fuel75: fuel, fuel50: fuel, noise, dims, weight, disp, bore, cyl, compr, speed, voltage, phase, pf, tank, engPower, emission, poles: count, wires: count, bearing, overspeed, airflow, elecv, altitude, altPhase: phase,
+    exhTemp: figure, exhFlow: figure, backPress: figure, intakeAir: figure, coolAir: figure, starterKw: figure, chargeA: figure, vAdjust: figure };
 
   // One spec { key, label, value } with its table's context { title, header } → the normalized form, or null for a
   // key this layer does not normalize.
@@ -777,6 +836,15 @@
     // catalog.js ROW_EXCEPTIONS `unsurespec` (gia-tri-sai, Khoa 24/11/2026): the source does not say whose figure this is
     // (googol "Weight (kg)": engine or set). The figure is read as written, but missing "confirm": nothing compares with it.
     if (spec.unconfirmed) miss(r, "confirm");
+    // catalog.js HEADING_KEYS `doubt` (sua-3-nhan-thong-so lượt 2, Khoa duyệt 12/12/2026): westinpower ghi "L/min" cho khí nạp, đơn vị nghi sai
+    // ở nguồn → "chưa đọc được": không số, không đơn vị, không quy đổi; đơn vị nguồn ghi giữ ở cond.unitWritten, chữ nguồn ở raw.
+    if (spec.unitDoubt) {
+      if (r.unit) r.cond.unitWritten = r.unit;
+      for (const k of ["num", "range", "options"]) delete r[k];
+      r.unit = null;
+      r.missing = r.missing.filter((m) => m !== "unit");
+      miss(r, "unitDoubt");
+    }
     if (!Object.keys(r.cond).length) delete r.cond;
     return r;
   }

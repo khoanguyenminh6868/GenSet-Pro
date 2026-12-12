@@ -264,6 +264,14 @@ test("nhà thầu: tệp Báo cáo đánh giá E-HSDT lấy từ reportFileId v�
   assert.deepEqual(r.reportFiles, [{ id: id1, name: "Báo cáo đánh giá.pdf" }, { id: id2, name: "BCĐG.pdf" }]);
 });
 
+test("nhà thầu: tệp quyết định phê duyệt KQLCNT lấy từ decisionFileId của kết quả, không phải quyết định phê duyệt HSMT; thiếu thì mảng rỗng", async () => {
+  const id = "426dfb00-0931-4d26-a4b4-b0b447517b5d", name = "IB2600452452_QuyetDinhPheDuyetKQLCNT_05_12_2026.pdf";
+  const dtlHsmt = { bidInvContractorOfflineDTO: { decisionFileId: "969cd3b6-68c9-4d0f-99d4-a4b648a7fda1", decisionFileName: "IB2600452452_QuyetDinhPheDuyetHSMT_08_09_2026.pdf" } };
+  const run = (kq) => runSnippet("bidders-extract.js", { root: vueRoot({ dtlHsmt, dtlKqlcnt: { bideContractorInputResultDTO: kq } }) });
+  assert.deepEqual((await run({ ...kq268027(), decisionFileId: id, decisionFileName: name })).decisionFiles, [{ id, name }]);
+  assert.deepEqual((await run({ ...kq268027(), decisionFileId: null })).decisionFiles, []);
+});
+
 test("nhà thầu, biên bản mở thầu: một dòng mỗi phần khi nộp nhiều phần, chưa ai trúng, final=false", async () => {
   const mt = { bidSubmissionDTOList: [
     { contractorName: "A", contractorCode: "vn0101", bidPrice: 300, saleNumber: 0, lotNoValueDTOList: [{ lotName: "P1", lotPrice: 100, lotFinalPrice: 100 }, { lotName: "P2", lotPrice: 200, lotFinalPrice: 190, saleNumber: 5 }] },
@@ -296,6 +304,16 @@ test("tìm thầu: gói đã có trong feed với chữ ký trùng PowerShell (M
   assert.equal(r.count, 2);
   assert.deepEqual(r.present, ["IB2400268027", "IB2200001635"]);
   assert.deepEqual(r.changed, [], "chữ ký của search-extract.js khớp Merge-GenBidFeed.ps1 (giờ VN đổi ra UTC, tên gộp khoảng trắng, gói huỷ)");
+});
+
+test("tìm thầu: investorCode (bỏ tiền tố vn) được lưu vào gói nhưng KHÔNG đổi chữ ký: gói cũ không bị coi là sửa đổi", async () => {
+  const withCode = [{ ...ROW_268027, investorCode: "vn0100000001" }, { ...ROW_CANCELLED, investorCode: "z000055565" }]; // mã GIẢ
+  const same = await runSnippet("search-extract.js", searchPage(withCode), { __KNOWN__: JSON.stringify(PS_SIG) });
+  assert.deepEqual(same.changed, [], "thêm investorCode không đổi sig");
+  const r = await runSnippet("search-extract.js", searchPage(withCode), { __KNOWN__: "{}" });
+  assert.deepEqual(r.changed.map((t) => t.investorCode), ["0100000001", "z000055565"]);
+  const none = await runSnippet("search-extract.js", searchPage([ROW_268027]), { __KNOWN__: "{}" });
+  assert.equal("investorCode" in none.changed[0], false); // trang không có mã thì không thêm trường rỗng
 });
 
 test("tìm thầu: gói mới / chữ ký khác thì đủ trường feed; giờ VN sang UTC; Đã hủy TBMT (DHTBMT) thành cancelled; link bước TBMT", async () => {

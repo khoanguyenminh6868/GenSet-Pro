@@ -24,6 +24,9 @@ jobs:
       MAX: '50'
       BRANCH: ${{ github.ref_name }}
       DELAY: '6'
+      # Soát lần 3 #1494 S3: "Re-run" giữ nguyên run_id → tên lượt kèm run_attempt (gate không ghi đè `_gate-*` cũ, ảnh cắt không đè
+      # nhánh tmp của lần chạy trước).
+      RUN: ${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,6 +46,13 @@ jobs:
           NCC="${BRANCH#ocr/}"; NCC="${NCC%-run}"
           [[ "$NCC" =~ ^[a-z0-9-]+$ ]] && [ -f "suppliers/sheet-templates/$NCC.json" ] || { echo "không có khung tờ cho '$NCC'"; exit 1; }
           echo "NCC=$NCC" >> "$GITHUB_ENV"
+      # Soát lần 2 #1494 N2: checkout lấy `github.sha` của lần push; lượt chờ trong `concurrency` chạy sau lượt trước nên phải kéo
+      # bản mới nhất của nhánh (có `_cho-soat.json` / `_dung.json` / kết quả lượt trước) ngay trước khi đọc tờ.
+      - name: Pull latest branch
+        run: |
+          git fetch -q --depth=1 origin "$BRANCH"
+          git checkout -q -B "$BRANCH" FETCH_HEAD
+          echo "đọc tờ trên $(git rev-parse HEAD) (push: ${{ github.sha }})"
       - name: Read sheets
         run: |
           mkdir -p "$RUNNER_TEMP/keep"
@@ -51,12 +61,14 @@ jobs:
       # ghi `_dung.json`, không thì `_cho-soat.json` (lượt kế chỉ đọc khi người soát xoá tệp). Xoá ảnh cắt không cần soát.
       - name: Checkpoint
         if: always()
-        run: node suppliers/ocr-sheets-gate.mjs --ncc "$NCC" --dir "ocr-data/$NCC" --run "${{ github.run_id }}" --keep "$RUNNER_TEMP/keep" --summary "$GITHUB_STEP_SUMMARY"
+        run: node suppliers/ocr-sheets-gate.mjs --ncc "$NCC" --dir "ocr-data/$NCC" --run "$RUN" --keep "$RUNNER_TEMP/keep" --summary "$GITHUB_STEP_SUMMARY"
       - name: Commit results
         if: always()
         run: |
           git config user.name "genbid-ocr[bot]"
           git config user.email "genbid-ocr@users.noreply.github.com"
+          # Soát lần 3 #1494 S4: tệp tạm `.part` sót (lệnh ghi bị giết) không lên repo.
+          find "ocr-data/$NCC" -name '*.part' -delete
           git add "ocr-data/$NCC"
           git diff --cached --quiet && exit 0
           git commit -q -m "OCR $NCC: $(git diff --cached --name-only | grep -c '/p[0-9]*\.json$') tờ"
@@ -77,5 +89,5 @@ jobs:
           [ -n "$(find . -type f)" ] || exit 0
           git init -q && git checkout -q -b crops
           git config user.name "genbid-ocr[bot]" && git config user.email "genbid-ocr@users.noreply.github.com"
-          git add . && git commit -q -m "Ảnh cắt OCR $NCC lượt ${{ github.run_id }} (tạm, xoá sau khi đối chiếu)"
-          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -q -f "https://github.com/${{ github.repository }}" "crops:refs/heads/tmp/$NCC-crops-${{ github.run_id }}"
+          git add . && git commit -q -m "Ảnh cắt OCR $NCC lượt $RUN (tạm, xoá sau khi đối chiếu)"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -q -f "https://github.com/${{ github.repository }}" "crops:refs/heads/tmp/$NCC-crops-$RUN"

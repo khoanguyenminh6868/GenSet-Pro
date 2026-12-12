@@ -18,6 +18,9 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+# PowerShell 5.1 vẽ thanh tiến độ cho từng khối dữ liệu của Invoke-WebRequest: chạy từ node, tệp 2,9 MB quá 90 giây chưa xong,
+# curl cùng địa chỉ 2 giây (IB2600626251, 12/12/2026). Tắt đi.
+$ProgressPreference = 'SilentlyContinue'
 $AgentPort = 1234
 $AgentUrl = "http://localhost:$AgentPort/api/download/file/browser/public"
 # Agent chỉ trả file khi request mang Origin của trang muasamcong (giống trình duyệt gửi).

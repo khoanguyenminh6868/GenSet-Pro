@@ -136,6 +136,17 @@
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
     return clone(rows);
   };
+  // Một model tổ máy (tab Tổ máy, api/specstd.js ?part=genset&sid=&key=): patch.specstdGenset = { "<NCC>": { "<khoá>": { model, fields } } }
+  // (không có NCC / model → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus, mặc định 500); patch.specstdGensetHang = treo.
+  // Không đặt: như API lỗi. Mọi lần gọi vào gb.specstdGenset.
+  window.genbidSpecStdGenset = async (sid, key) => {
+    (gb.specstdGenset ||= []).push({ sid, key });
+    if (patch.specstdGensetHang) return hung(`specstd genset ${sid}`);
+    const g = patch.specstdGenset;
+    if (!g || g === "fail") { const status = patch.specstdFailStatus || 500; throw { message: `specstd genset: HTTP ${status}`, status }; }
+    const m = g[sid]?.[key];
+    return m ? clone({ id: `genset:${sid}`, hash: "h", key, model: m.model ?? null, fields: m.fields || {}, via: "model" }) : null;
+  };
   // Dấu phiên bản (api/specstd.js ?meta=1 | head): patch.specstdMeta = object (hoặc null = chưa có dấu, "fail" = API lỗi).
   // Không đặt: dấu "done" khớp mọi NCC đang có trong DB giả và mã đọc mặc định (một tệp, cùng băm ở hai phía).
   // patch.readers = { tệp: hash } cho genbidReaderHashes ("fail" = lỗi, null = không đưa được mã đọc → trang coi là lệch);

@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { get, htmlToText, tablesOf } from "./crawl-specs.mjs";
+import { get, htmlToText, tablesOf, isPageNo } from "./crawl-specs.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
@@ -24,7 +24,7 @@ export async function rebuild(id, { cache = null, dry = false, fetchPage = get }
   const file = path.join(ROOT, "specs", `${id}.json`);
   const specs = JSON.parse(fs.readFileSync(file, "utf8"));
   const today = new Date().toISOString().slice(0, 10);
-  const pages = [...new Set(specs.filter((t) => t.n < 1000).map((t) => t.n))];
+  const pages = [...new Set(specs.filter((t) => isPageNo(t.n)).map((t) => t.n))];
   const rebuilt = new Map(), fetched = new Map(), failed = [];
   for (const n of pages) {
     const src = path.join(ROOT, "sources", id, `${n}.md`), c = cache && path.join(cache, id, `${n}.md`);

@@ -14,6 +14,8 @@ const STD = { engine: [
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
 const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
+// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js).
+const N_ENG = 12;
 const OLD_NOTE = "màn hiện số từ bảng của nhà cung cấp";
 const LOAD_NOTE = "Không tải được bản chuẩn từ máy chủ";
 const STAMP_NOTE = "Không đọc được dấu phiên bản của bản chuẩn";
@@ -45,7 +47,7 @@ for (const status of [500, 502, 401, 403]) {
       await open(page);
       await oldPath(page, { note: [LOAD_NOTE, `(máy chủ trả ${status})`, "tải lại trang để thử lại"] });
       await expect(page.locator("#catBody .note").first()).not.toContainText("lỗi mạng hoặc phiên đăng nhập"); // không đoán nguyên nhân
-      expect((await calls(page)).length).toBe(5);
+      expect((await calls(page)).length).toBe(N_ENG);
     });
   });
 }
@@ -63,10 +65,10 @@ test.describe("không có bản chuẩn nào (mạng đứt / JSON hỏng: shim 
 const TIMEOUT_NOTE = ["Tải bản chuẩn quá 30 giây chưa xong", "tải lại trang để thử lại"];
 const notLoadNote = async (page) => { const n = page.locator("#catBody .note").first(); await expect(n).not.toContainText(LOAD_NOTE); await expect(n).not.toContainText(STAMP_NOTE); };
 for (const [name, patch, nCalls, nMeta] of [
-  ["nhóm tải treo", { specstd: STD, specstdHang: true }, 5, ["full"]],
+  ["nhóm tải treo", { specstd: STD, specstdHang: true }, N_ENG, ["full"]],
   ["đọc dấu đầy đủ treo", { specstd: STD, specstdMetaHang: true }, 0, ["full"]],
   ["băm mã đọc treo", { specstd: STD, readersHang: true }, 0, ["full"]],
-  ["đọc lại phần đầu của dấu treo", { specstd: STD, specstdHeadHang: true }, 5, ["full", "head"]],
+  ["đọc lại phần đầu của dấu treo", { specstd: STD, specstdHeadHang: true }, N_ENG, ["full", "head"]],
 ]) {
   test.describe(`quá hạn: ${name}`, () => {
     test.use({ patch });
@@ -92,7 +94,7 @@ test.describe("bản chuẩn là mảng rỗng (dấu khớp)", () => {
     test.setTimeout(120000);
     await open(page);
     await loaded(page); // đã tải xong cả ba nhóm + đọc lại dấu (không lỗi: lỗi thì có dòng lý do) rồi mới khẳng định
-    expect((await calls(page)).length).toBe(5);
+    expect((await calls(page)).length).toBe(N_ENG);
     await oldPath(page, { noNote: true });
   });
 });
@@ -104,7 +106,7 @@ test.describe("dữ liệu tải xong nhưng có dòng null", () => {
     test.setTimeout(120000);
     await open(page);
     await expect(page.locator("#catList .note")).toHaveCount(1, { timeout: 60000 }); // lỗi xảy ra sau khi tải xong nhóm
-    expect((await calls(page)).length).toBe(5);
+    expect((await calls(page)).length).toBe(N_ENG);
     expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(["full", "head"]); // đã đọc lại dấu; lỗi nằm ở bước dựng bảng từ dữ liệu đã tải
     await oldPath(page, { note: ["Bản chuẩn đã tải về nhưng không đọc được", "tải lại trang để thử lại"] });
     await expect(page.locator("#catBody .note").first()).not.toContainText("Không tải được");
@@ -195,7 +197,7 @@ for (const [name, failCalls, nMeta] of [["nhóm 1 lỗi, 2 nhóm 200", [0], ["fu
       test.setTimeout(120000);
       await open(page);
       await oldPath(page, { note: LOAD_NOTE });
-      expect((await calls(page)).length).toBe(5); // cả năm nhóm đã gọi song song
+      expect((await calls(page)).length).toBe(N_ENG); // mọi nhóm đã gọi song song
       expect(await page.evaluate(() => window.__gb.specstdMeta)).toEqual(nMeta);
       // Nhóm nén / dung tích (đã tải được ở ca nhóm 1 lỗi) cũng không lộ ra từ bản chuẩn.
       await expect(page.locator("#catBody dd", { hasText: "nhà cung cấp)" })).toHaveCount(0);
@@ -216,7 +218,7 @@ test.describe("tải một phần rồi tải lại trang", () => {
     // Chuyển màn đi rồi về trong cùng lần mở: không gọi lại.
     await page.goto("/#nha-cung-cap"); await page.goto("/#dong-co");
     await page.waitForTimeout(500);
-    expect((await calls(page)).length).toBe(5);
+    expect((await calls(page)).length).toBe(N_ENG);
     await page.reload();
     await ready(page);
     await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4 / 6");

@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-09T09:22:44.158Z
+  modified: 2026-12-12T09:13:31.378Z
 ---
 
 Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
@@ -39,6 +39,12 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Phiên con bị chặn force-push sau rebase sẽ đẩy nhánh mới: so nội dung rồi xoá nhánh thừa.
 
 ## Sổ, bot, kiểm tra trước khi báo Khoa
+- Mọi "Câu cần Khoa quyết" trong báo cáo phiên con, hay phiên `need_input`, phải trình Khoa trong tin báo kế tiếp; câu kỹ thuật em tự quyết thì cũng phải nói đã quyết gì (12/12 Khoa phải hỏi vì em tự trả lời và xếp 3 câu vào "việc sau" mà không báo).
+- Lời Khoa có hai cách hiểu (12/12 "1 tháng cập nhật 1 lần") → nói lại cách hiểu trong MỘT câu trước khi giao phiên; em đã giao sai phạm vi, phải đính chính phiên, sổ, bộ nhớ.
+- Test `suppliers/spec-readers.test.mjs` trên máy Khoa chạy > 10 phút: sửa nhỏ thì đẩy luôn cho CI kiểm, đừng chờ test máy rồi mới đẩy.
+- Phiên con kết luận "bị chặn" / "không làm được" → xem log và việc khác cùng giờ trước khi báo Khoa (12/12 báo sai "Keypower chặn GitHub Actions": cùng giờ OCR vẫn tải được, chạy lại đọc 5.000 trang). Trước khi xin Khoa tạo môi trường cloud mới: thử GitHub Actions.
+- Máy Khoa KHÔNG có Python (script `python` hỏng im); `sed` dùng `#` làm dấu ngăn hỏng khi nội dung có `#1478`. Sửa sổ / bộ nhớ bằng Edit hoặc script node.
+- Main đổi sau khi tạo worktree Backup → Backup kéo tệp cũ vào PR (12/12 #1479): `git merge origin/main`, xem `git diff --stat origin/main` chỉ còn tệp của mình rồi mới merge.
 - Phiên con nói "đang để trống" / "chưa có" → MỞ CODE / DỮ LIỆU kiểm trước khi trình Khoa; việc "đã thấy, chưa làm" chép từ sổ cũ → grep main xem còn lỗi không rồi mới giao (21/11 từng báo sai Khoa 3 lần).
 - `Sync-DieuPhoi.ps1` "bỏ lượt" lặp lại = lượt cũ treo giữ mutex `Global\GenBidDieuPhoi` (lượt tác vụ `-Quiet` treo 15–30 phút, không có git con): Khoa 08/12 CHO điều phối tự `Stop-Process` lượt `-Quiet` treo; kiểm không có `.git/*.lock` / merge dở.
 - Phiên con cloud thường KHÔNG nhắn được về phiên điều phối (cần Khoa duyệt thẻ thiết bị tin cậy): đọc kết quả qua `trang-thai/<việc>.md` + `nghiem-thu/` trên nhánh dieu-phoi mỗi lần dò; không bắt Khoa duyệt thẻ (Khoa 09/12 "bỏ qua" việc cấp quyền báo về). Phiên chạy trên máy (bridge, bỏ environment_id) thì nhắn về được.
@@ -49,3 +55,4 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Bot Windows tắt mà không rõ ai tắt: thường là Khoa, KHÔNG tự bật.
 - `C:\Projects\GenSet Pro\CLAUDE.md` (ngoài repo) là bản chép do Install / Update-GenBidBot tạo; lệch tới lần update-bot kế (Khoa 30/11 bảo bỏ qua việc chép tay).
 - Thư mục `wt-*` Windows hay từ chối xoá: `cd` về checkout chính trước, `git worktree prune` là đủ.
+- **Kiểm web đã đăng nhập (12/12/2026):** Claude in Chrome, Edge máy kayenxps = deviceId `1db5f880-90d1-4135-8fcb-d2ae98ddd085` (1272 px, ĐÃ đăng nhập); máy KhoaMiniPC = `bcf1ad30-3025-466f-a19e-ce74d27626d9` (chưa đăng nhập). Tên "Browser 1 / 2" đổi theo lượt, kayenxps ngắt thì lệnh tự nhảy sang máy này: `list_connected_browsers` trước mỗi đợt. Sửa giao diện xong phải lăn chuột và mở gói rồi quay về trên bản thật, vì test xanh vẫn lọt lỗi không cuộn được (#1505). Vừa merge dữ liệu thì tab Tổ máy báo "đang được đăng lại": chờ Supplier publish, không phải lỗi.

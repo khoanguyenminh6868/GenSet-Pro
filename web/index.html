@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script></head><body><title>GenBid Pro</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/to-may.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script><script src="/investor.js"></script></head><body><title>GenBid Pro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -206,7 +206,7 @@ td.locc{white-space:normal!important;min-width:90px;max-width:130px}
 .aicon.mut{background:var(--panel2);color:var(--dim);border:1px solid var(--line)}
 .aline{margin-top:5px;display:flex}
 .closed-at{color:var(--rose)!important}
-.pline{color:var(--mint);font-weight:600;margin-top:4px}.mprice{display:none}.fline{color:var(--dim);font-size:12.5px;margin-top:2px}.mform{display:none}
+.pline{color:var(--mint);font-weight:600;margin-top:4px}.mprice{display:none}.fline{color:var(--dim);font-size:12.5px;margin-top:2px}.mform{display:none}.lrline{margin-top:4px}.chip.lrchip{background:#db2777;color:#fff}.chip.mlr{display:none}
 .bpline{color:var(--cyan);font-weight:600;margin-top:2px}
 .stepbtns{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
 /* Each move button takes the colour of the stage it moves to (st-* class). */
@@ -393,14 +393,14 @@ blockquote{margin:0;padding:5px 10px;border-left:2px solid var(--line);color:var
 table.supmain .wonm{display:none}@media (max-width:640px){table.supmain .wonm{display:block;margin-top:4px}table.supmain .wond{display:none}}
 /* Supplier / catalog window: small banner on top, the filters and the table header stay put, only the rows scroll (Khoa, 2026-11-01). */
 .modal.pane{height:calc(100vh - 32px);height:calc(100dvh - 32px);overflow:hidden}
-#supBody,#catBody,#bdBody,#qlScr{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+#supBody,#catBody,#bdBody,#invBody,#qlScr{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
 .mscroll{flex:1;min-height:0;overflow:auto}
 /* A popup or the tender panel open: the page behind does not scroll, and a scroll reaching the end of a popup list stops there (Khoa, 2026-11-04: on a phone, dragging a popup sometimes dragged the page). */
 html:has(#ov:not([hidden])),html:has(#scrim:not([hidden])){overflow:hidden}
 #ov,.modal,.mscroll,.dbody,#drawer{overscroll-behavior:contain}
 .mscroll>.dethead{position:sticky;top:0;z-index:2;background:var(--panel);padding:2px 0 8px}
-:is(#supList,#catList,#bdList,#qlBody)>.tablewrap{overflow:visible}
-:is(#supList,#catList,#bdList,#qlBody) thead th{position:sticky;top:0;z-index:1;background:var(--panel2);box-shadow:inset 0 -1px var(--line)}
+:is(#supList,#catList,#bdList,#invList,#qlBody)>.tablewrap{overflow:visible}
+:is(#supList,#catList,#bdList,#invList,#qlBody) thead th{position:sticky;top:0;z-index:1;background:var(--panel2);box-shadow:inset 0 -1px var(--line)}
 .mbanner{padding:10px 14px;gap:12px;flex-wrap:nowrap;flex:none}
 .mbanner .mark{width:36px;height:36px;border-radius:10px}.mbanner .mark svg{width:20px;height:20px}
 .mbanner h2{margin:0;font-size:18px}.mbanner h2 span{color:var(--violet)}
@@ -433,6 +433,12 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .filtrows select{flex:1 0 auto;max-width:100%;padding:6px 2px 6px 6px;font-size:13px}.filtrows input[type=number]{flex:1 0 110px;width:0!important;font-size:13px;align-self:stretch}.filtrows :is(input[type=number],#supUnit,#catUnit){order:2}.filtrows :is(#supModel,#supWonF){order:1}.filtrows .spacer,.filtrows label,.filtrows :is(#supCount,#catCount){display:none}}
 /* Desktop: Hãng narrower so the Model dropdown shares the first filter row; phone: "Có model" sits right after Yêu thích (order above) (Khoa, 2026-11-18). */
 @media (min-width:641px){#supMake{width:130px}}
+/* Bộ lọc tab Tổ máy (Khoa 12/12/2026): lưới 4 cột, điện thoại 2 cột; fitSel đặt width theo chữ trên điện thoại nên phải !important. */
+.gsfilt{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;align-items:center}.gsfilt>*{min-width:0}.gsfilt>input,.gsfilt>select{width:100%!important;height:36px;text-overflow:ellipsis}.gsfilt>.on{border-color:var(--violet)}
+.gspow{display:flex;align-items:center;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);overflow:hidden}.gspow:focus-within{border-color:var(--violet)}.gspow label{display:block!important;flex:none;padding:0 2px 0 10px;color:var(--muted);white-space:nowrap}
+.gspow input[type=number],.gspow select{border:0;border-radius:0;background:transparent;height:100%}.gspow input[type=number]{flex:1 1 44px!important;width:44px!important;padding:0 6px;appearance:textfield;-moz-appearance:textfield}.gspow input::-webkit-inner-spin-button,.gspow input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.gspow :is(input,select){order:0!important}.gspow :is(input,select):focus-visible{outline:0;box-shadow:none}.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:1px}.gspow select{flex:0 0 auto!important;width:auto!important;border-left:1px solid var(--line)}.gspow option{background:var(--panel2)}
+.gsinfo{grid-column:span 2;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
+@media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(#gsClear[hidden]){display:none}}
 .supcard{padding:12px;display:flex;flex-direction:column;gap:6px;margin:8px 0}.suprow select,.suprow input{min-width:0}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 .tablewrap table{font-size:13px}
@@ -508,7 +514,8 @@ details.sec>div{margin-top:10px}
   table.grid .mstage{display:inline-block;margin-left:8px;vertical-align:middle}
   table.grid td.c-no .closed-at,table.grid td.c-no .tleft{display:inline-block}
   table.grid td.c-no .tleft{margin:0 0 0 8px}
-  table.grid td.c-name .dprice{display:none}
+  table.grid td.c-name .dprice,table.grid td.c-name .lrline{display:none}
+  table.grid td.c-no .chip.mlr{display:inline-flex;margin-left:4px;padding:1px 6px;font-size:10.5px;vertical-align:middle}
   table.grid td.c-no .mprice{display:block;margin:3px 0 1px}
   table.grid td.c-no .mprice>div{margin-top:0}
   table.grid td.c-offerer,table.grid td.c-cap,table.grid td.c-loc{grid-column:1/-1}
@@ -542,9 +549,10 @@ details.sec>div{margin-top:10px}
     <div class="bmeta">
       <div class="syncline"><span class="dot" id="sdot"></span><span id="stext">Đang tải dữ liệu...</span>
         <button class="ibtn" id="refreshBtn" aria-label="Refresh" title="Đồng bộ: trong ứng dụng trên máy tính, lấy gói mới trực tiếp từ muasamcong; ở nơi khác chỉ tải lại danh sách đã lưu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+        <button class="ibtn" data-catopen="genset" aria-label="Thông số" title="Thông số cấu hình: tổ máy, động cơ, bộ điều khiển, đầu phát rút từ dữ liệu của các nhà cung cấp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3"/><path d="M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z"/><path d="M1 11v4"/></svg></button>
         <button class="ibtn" id="syncNewBtn" hidden aria-label="Chỉ lấy gói mới" title="Chỉ lấy các gói mới nhất từ muasamcong (so với gói mới nhất trong hệ thống), không kiểm tra hay cập nhật gói cũ"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button class="ibtn" id="cfgBtn" hidden aria-label="Cấu hình hệ thống" title="Cấu hình hệ thống (chỉ Superadmin)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
-        <span class="navbtns"><button class="btn sm" id="supBtn" title="Danh sách nhà cung cấp máy phát điện, có nguồn cho từng thông tin"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M4 21V11l5 3v-3l5 3V5h5v16"/><path d="M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1"/></svg>Nhà cung cấp</button><button class="btn sm" id="bdBtn" title="Các nhà thầu gói máy phát điện trên muasamcong: gói đã dự, giá dự thầu, trúng hay không"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.9-4 3.8-6.2 7.5-6.2s6.6 2.2 7.5 6.2"/></svg>Nhà thầu</button><button class="btn sm" data-catopen="engine" title="Thông số cấu hình: động cơ, bộ điều khiển, đầu phát rút từ dữ liệu của các nhà cung cấp"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M12 4v3"/><path d="M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z"/><path d="M1 11v4"/></svg>Thông số</button></span></div>
+        <span class="navbtns"><button class="btn sm" id="supBtn" title="Danh sách nhà cung cấp máy phát điện, có nguồn cho từng thông tin"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M4 21V11l5 3v-3l5 3V5h5v16"/><path d="M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1"/></svg>Nhà cung cấp</button><button class="btn sm" id="bdBtn" title="Các nhà thầu gói máy phát điện trên muasamcong: gói đã dự, giá dự thầu, trúng hay không"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.9-4 3.8-6.2 7.5-6.2s6.6 2.2 7.5 6.2"/></svg>Nhà thầu</button><button class="btn sm" id="invBtn" title="Các chủ đầu tư gói máy phát điện: gói đã mời, gói đang mở, giá trúng so với giá gói, nhà thầu"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M2 10l10-6 10 6z"/><path d="M5 10v11M9.5 10v11M14.5 10v11M19 10v11"/></svg>Chủ đầu tư</button></span></div>
     </div>
     <div class="bnote" id="bnote" role="status" hidden></div>
   </header>
@@ -1191,6 +1199,13 @@ const formOf = (t) => BID_FORM[t.bidForm] || t.bidForm || "";
 const formLine = (t) => (formOf(t) ? h`<div class="fline">${formOf(t)}</div>` : "");
 const mForm = (t) => (formOf(t) ? h`<div class="mform" data-l="Hình thức">${formOf(t)}</div>` : "");
 const noteOf = (t) => String(state.tracked[t._key]?.note || "").trim();
+// Gói có yêu cầu làm rõ E-HSMT (lamro/<TBMT>, Khoa 12/12/2026): nhãn dưới hình thức đấu thầu ở cột Tên gói thầu. Trên điện thoại
+// nhãn nằm cạnh nút copy mã gói (.mlr), dòng dưới tên ẩn đi.
+const lamroOf = (t) => state.lamro?.[t._key]?.items || [];
+const LAMRO_LABEL = "Có y/c làm rõ HSMT"; // điện thoại: không kèm số, cho vừa một hàng với mã gói
+const lamroText = (t) => { const n = lamroOf(t).length; return n ? LAMRO_LABEL + (n > 1 ? ` (${n})` : "") : ""; };
+const lamroChip = (t, cls = "") => (lamroOf(t).length ? h`<span class="chip lrchip ${cls}" title="Xem nội dung ở tab Tổng quan">${cls ? LAMRO_LABEL : lamroText(t)}</span>` : "");
+const lamroLine = (t) => (lamroOf(t).length ? h`<div class="lrline">${raw(lamroChip(t))}</div>` : "");
 const noteLine = (t) => (noteOf(t) ? h`<div class="nline">${noteOf(t)}</div>` : "");
 const mNote = (t) => (noteOf(t) ? h`<div class="mnote" data-l="Ghi chú">${noteOf(t)}</div>` : "");
 const mPrice = (t) => { const p = priceLine(t); return p ? `<div class="mprice">${p}</div>` : ""; };
@@ -1315,6 +1330,8 @@ async function initDb() {
   // Past generator tenders (bidhist, a few MB) sit in the tabs too: the list waits for them, so its count does not jump
   // from the open tenders to every past one after a reload (Khoa, 2026-11-02).
   loadHist();
+  // Màn Chủ đầu tư mở thẳng bằng link (/#cdt/…) trước khi có db: tải thông tin đơn vị bây giờ.
+  if (invScr) loadInvestorInfo();
   // Mở thẳng bằng link (/#dong-co, /#nha-cung-cap…): openScreenFromUrl() đã chạy khi chưa có state.db nên needSup() thoát sớm;
   // nạp nhà cung cấp ở đây, màn hình đang mở tự vẽ lại khi dữ liệu về (supChanged).
   if (!$("#ov").hidden) needSup(); // modal() đã xoá hash khỏi URL, nên hỏi màn hình đang mở thay vì screenOfUrl()
@@ -1472,9 +1489,9 @@ const COLS = [
   // Mã Số sorts by the posting date (Đăng), then the number: the number alone is not posting order (Khoa, 2026-11-03).
   { k: "no", label: "Mã Số", cls: "noc", val: (t) => `${pubOf(t)}|${isProject(t) ? projectNo(t) : t.notifyNo || ""}`, text: (t) => `${isProject(t) ? projectNo(t) : t.notifyNo || ""} ${fmtDate(pubOf(t))} ${fmtDate(t.bidCloseDate)}`,
     cell: (t) => { if (isProject(t)) return h`<span class="kcell st-project">${projectNo(t)}</span>${raw(copyCodeBtn(projectNo(t), "cc-d"))}${raw(mStage(t))}${raw(copyCodeBtn(projectNo(t), "cc-m"))}<div class="src num">Tạo ${fmtDate(t.addedAt) || "—"}</div>`;
-      const tl = timeLeft(t.bidCloseDate); return h`<a class="kcell tlink st-${shownStage(t).key}" href="${statusLink(t)}" target="_blank" rel="noopener" title="${statusLinkTitle(t)}">${t.notifyNo || "Mở trang"} ↗</a>${raw(copyCodeBtn(t.notifyNo, "cc-d"))}${raw(t.isManual ? ' <span class="badge">Thêm tay</span>' : "")}${raw(mStage(t))}${raw(copyCodeBtn(t.notifyNo, "cc-m"))}${raw(mPrice(t))}
+      const tl = timeLeft(t.bidCloseDate); return h`<a class="kcell tlink st-${shownStage(t).key}" href="${statusLink(t)}" target="_blank" rel="noopener" title="${statusLinkTitle(t)}">${t.notifyNo || "Mở trang"} ↗</a>${raw(copyCodeBtn(t.notifyNo, "cc-d"))}${raw(t.isManual ? ' <span class="badge">Thêm tay</span>' : "")}${raw(mStage(t))}${raw(copyCodeBtn(t.notifyNo, "cc-m"))}${raw(lamroChip(t, "mlr"))}${raw(mPrice(t))}
       <div class="src num">Đăng ${fmtDate(pubOf(t)) || "—"}</div><div class="src num closed-at">Đóng ${fmtDate(t.bidCloseDate) || "—"}</div>${raw(isCancelled(t) ? '<div class="tleft closed-at">Đã hủy TBMT</div>' : stageOf(t) === "dropped" ? "" : tl ? h`<div class="tleft ${tl.urgent ? "urgent" : ""}">${tl.text}</div>` : "")}`; } },
-  { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
+  { k: "name", label: "Tên gói thầu", cls: "wrap", val: (t) => t.bidName || "", text: (t) => `${t.bidName || ""} ${priceShort(t.estimatedPrice)} ${formOf(t)} ${lamroText(t)} ${noteOf(t)}`, cell: (t) => { const bp = state.tracked[t._key]?.bidPrice; return h`${t.bidName}<div class="dprice">${raw(priceLine(t))}${raw(formLine(t))}${raw(lamroLine(t))}${raw(noteLine(t))}</div>${raw(bidLine(t))}${raw(resultLine(t))}` + anaInline(t); } },
   { k: "offerer", label: "Chủ Đầu Tư", pick: true, cls: "org", val: (t) => t.investorName || offererOf(t)?.text || "", cell: (t) => { const v = t.investorName || offererOf(t)?.text; return (v ? h`${v}` : '<span class="muted">Chưa có</span>') + mForm(t); } },
   { k: "cap", label: "Công Suất", cls: "capc", num: true, numUnit: "kVA", val: (t) => capacityOf(t)?.n ?? null, text: (t) => capacityOf(t)?.text || "", cell: (t) => { const c = capacityOf(t); if (c) return h`<span class="cap">${c.text}</span>`; if (capScan.pending.has(t._key)) return '<span class="muted small">Đang đọc HSMT...</span>'; const a = analysisOf(t._key), ae = analysisReqError(t._key) || (a?.status === "done" ? analysisEmptyWhy(a) : ""); return ae ? h`<span class="chip warn" title="${ae}">Phân tích lỗi</span>` : '<span class="muted">Chưa rõ</span>'; } },
   { k: "stage", label: "Trạng thái", pick: true, val: (t) => TABS.find((x) => x.key === tabOf(t))?.label, cell: (t) => { const st = stageOf(t), p = stepPrev(t), n = stepNext(t), drop = movesOf(t).includes("dropped");
@@ -1510,7 +1527,6 @@ const FUNNEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 const listReady = () => state.loaded.feed && state.loaded.deleted && state.loaded.seen && state.loaded.tracked && (state.loaded.hist || histQuiet);
 function renderGrid() {
   if (urlTender && findTender(urlTender)) { const k = urlTender; urlTender = null; openDrawer(k); return; }
-  if (urlInvestor && listReady()) { const n = urlInvestor; urlInvestor = null; drawerBack = []; openInvestor(n); }
   const box = $("#grid");
   if (!listReady()) { box.innerHTML = `<div class="loading">${progress("Đang tải danh sách gói thầu...")}</div>`; $("#count").textContent = ""; return; }
   const all = allTenders();
@@ -1672,35 +1688,41 @@ function openList(k) {
   renderTop();
 }
 // ---------- Chủ đầu tư (Khoa, 2026-11-09) ----------
-// Tapping Chủ đầu tư in Tổng quan opens a page of every tender that investor posted (open, closed and past ones from the
-// history), newest first; its own URL /#cdt/<tên>. It is a drawer list like the KPI lists (state.list = "inv:<tên>"),
-// so a tender opened from it comes back to it, and Back works the same.
-const invOf = (t) => t.investorName || offererOf(t)?.text || "";
-const invKey = (v) => fold(v).replace(/[^a-z0-9]+/g, " ").trim();
+// Chủ đầu tư (Khoa 12/12/2026: màn riêng ngang hàng Nhà thầu, mã ở web/investor.js). Bấm tên chủ đầu tư ở chi tiết gói, link
+// cũ /#cdt/<tên> và danh sách "inv:<tên>" cũ đều mở màn này (trước đây là một danh sách trong ngăn kéo).
 const invHref = (name) => "#cdt/" + encodeURIComponent(name);
-const invOfUrl = () => (location.hash.startsWith("#cdt/") ? decodeURIComponent(location.hash.slice(5)) : null);
-let urlInvestor = null; // the investor of the URL, until the list is loaded (renderGrid)
-function openInvestor(name) {
-  state.list = "inv:" + name; state.open = null;
-  if (invOfUrl() !== name) try { history.replaceState(history.state, "", invHref(name)); } catch {}
-  const k = invKey(name);
-  const items = allTenders().filter((t) => !isProject(t) && invKey(invOf(t)) === k).sort((a, b) => (pubOf(b) || "").localeCompare(pubOf(a) || "") || String(b.notifyNo || "").localeCompare(String(a.notifyNo || "")));
-  $("#drawer").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false"); $("#scrim").hidden = false;
-  $("#dtabs").hidden = true;
-  $("#dmeta").innerHTML = h`<span class="eyebrow">Chủ đầu tư · ${items.length} gói</span>`;
-  $("#dtitle").textContent = name;
-  const by = {}; for (const t of items) { const s = shownStage(t); (by[s.key] ||= { label: s.label, n: 0 }).n++; }
-  $("#dbody").innerHTML = items.length ? h`<div class="invsum">${raw(Object.entries(by).map(([k2, v]) => h`<span class="stage st-${k2} small">${v.label}: ${v.n}</span>`).join(""))}</div>` + items.map((t) => { const tl = isClosed(t) ? null : timeLeft(t.bidCloseDate), c = capacityOf(t); return h`<button class="lrow" data-openkey="${t._key}">
-      <span class="row" style="gap:8px"><span class="kcell st-${shownStage(t).key}">${t.notifyNo || t._key}</span><span class="stage st-${shownStage(t).key} small">${shownStage(t).label}</span>${raw(tl ? h`<span class="tleft ${tl.urgent ? "urgent" : ""}" style="margin:0">${tl.text}</span>` : "")}<span class="muted small num">Đăng ${fmtDate(pubOf(t), false) || "—"}</span></span>
-      <span>${t.bidName}</span><span class="src">${[c?.text, priceShort(t.estimatedPrice), formOf(t), locOf(t)].filter(Boolean).join(" · ")}</span>${raw((t.result?.winners || []).length ? h`<span class="src">Trúng: ${t.result.winners.map((w) => w.name + (w.price ? " · " + priceShort(w.price) : "")).join("; ")}</span>` : "")}${raw(noteOf(t) ? h`<span class="nline">${noteOf(t)}</span>` : "")}</button>`; }).join("")
-    : '<div class="empty">Không có gói nào của chủ đầu tư này.</div>';
-  renderTop();
+const invOfUrl = () => (location.hash.startsWith("#cdt/") ? window.GenbidInvestor.decodeHash(location.hash.slice(5)) : null);
+let invScr = null;
+// Tạo lúc dùng lần đầu: các hàm vẽ (mBanner, filtToggle…) khai báo sau đoạn này trong tệp.
+const INV = () => (invScr ||= window.GenbidInvestor.screen({
+  h, raw, fmtVnd, fmtDate, modal, mBanner, mScroll, filtToggle, bindFilt, filtNote, timeLeft, keyLink, BID_FORM, OUR_TAX, setScreenUrl,
+  load: () => loadHist(), ready: () => !!state.bidhist, docs: () => histDocs(), rawDocs: () => state.bidhist, deleted: () => state.deleted,
+  tenders: () => allTenders().filter((t) => !isProject(t)).map((t) => ({ ...t, open: !isClosed(t), cancelled: isCancelled(t) })),
+  sig: () => [state.bidhist, state.bidders, state.feed, state.seen, state.tracked, state.manual, state.deleted, state.investorInfo],
+  // Thông tin đơn vị chủ đầu tư (investor/<mã>, bot lấy từ trang công khai muasamcong một lần, sau đó chỉ chủ đầu tư mới; Khoa 12/12/2026): tải khi mở màn.
+  info: () => state.investorInfo, loadInfo: () => loadInvestorInfo(),
+  bdLink: (id, name) => bdNameLink({ taxCode: id, name }),
+  // Một gói từ màn Chủ đầu tư: đóng màn, mở gói; đóng gói thì về lại đúng chủ đầu tư (closeDrawer, back.inv).
+  openTender: (key, back) => {
+    if (!findTender(key)) { window.open(keyLink(key), "_blank", "noopener"); return; }
+    $("#ov").hidden = true; $("#mdl").innerHTML = ""; if (screenOfUrl()) setScreenUrl(); openDrawer(key, "", back);
+  },
+}));
+// investor/<mã> (~800 doc nhỏ): chỉ tải khi màn Chủ đầu tư mở lần đầu, không tải lúc mở trang. Lỗi / chưa có db: {} (màn ghi
+// "chưa lấy"), không treo "đang tải".
+let invInfoLoad = null;
+function loadInvestorInfo() {
+  if (!state.db) return Promise.resolve();
+  return (invInfoLoad ||= new Promise((res) => {
+    state.db.collection("investor").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { next[d.id] = d.data(); });
+      state.investorInfo = next; res(); renderSoon();
+    }, () => { state.investorInfo ||= {}; res(); renderSoon(); });
+  }));
 }
-function openInvestorFromUrl() {
-  const name = invOfUrl();
-  if (!name || state.list === "inv:" + name) return;
-  if (listReady()) { urlInvestor = null; drawerBack = []; openInvestor(name); } else urlInvestor = name;
-}
+function openInvestor(name) { INV().open(name || null); }
+function openInvestorFromUrl() { if (invOfUrl()) INV().fromUrl(); }
 window.addEventListener("hashchange", () => navHashOk() && openInvestorFromUrl());
 // Each tender has its own URL in the app (Khoa, 2026-11-03): /#goi/<TBMT> opens its drawer, once the data has it.
 const tenderHref = (key) => "#goi/" + encodeURIComponent(key);
@@ -1731,6 +1753,7 @@ function closeDrawer() {
   state.open = null; state.list = null; $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden", "true"); $("#scrim").hidden = true; renderGrid();
   drawerBack = [];
   if (r && "id" in r) openBidders(r.id, r.scroll);
+  if (r && "inv" in r) INV().open(r.inv, r.scroll);
   if (r?.sup) { openSuppliers(r.sup); mScroll().scrollTop = r.scroll || 0; }
 }
 let drawerSig = "";
@@ -1762,7 +1785,7 @@ function renderDrawer(force = true) {
   if (state.dtab === "compare" && !canCompare) state.dtab = "info";
   if (state.dtab === "supplier") state.dtab = "info"; // tab Nhà cung cấp đang ẩn
   // Re-render the body only when what it shows has changed, so typing is not interrupted.
-  const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.lamro[key]?.at, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
+  const sig = JSON.stringify([key, state.dtab, stg, projUp[key], state.quote[key]?.updatedAt, state.quote[QUOTE_ALL]?.updatedAt, quoteUp[key],  state.analysis[key], state.compare[key]?.at, state.bidders[key]?.at, state.bcdg[key]?.at, state.lamro[key]?.at, state.hsmt[key]?.lamroOff, state.tracked[key]?.bidPrice, state.hsdt[key]?.at, state.hsmt[key]?.updatedAt, state.hsmtreq?.[key], state.analysisreq?.[key], state.translationreq?.[key], state.comparereq?.[key], state.hsdtreq?.[key], state.tlkt[key]?.at, state.tlkt[key]?.resultEnAt, state.tlktreq?.[key], state.suppliermatch[key]?.at, state.supplierreq?.[key], state.configmatch[key]?.at, state.configmatch[key]?.editedAt, state.configreq?.[key], state.findmatch[key]?.at, state.findreq?.[key], state.bidprice[key]?.at, state.bidpricereq?.[key], Object.keys(state.supplier || {}).length, Object.keys(state.supexcl || {}).filter(supExcl).join(), Date.now() < areqNoteUntil, state.tracked[key]?.note, profitScen[key], profitRow[key], !!state.loaded.hist, Object.keys(state.bidhist || {}).length]);
   if (!force && sig === drawerSig) return;
   drawerSig = sig;
   const body = $("#dbody");
@@ -1796,17 +1819,36 @@ function infoHtml(t) {
 }
 // Làm rõ HSMT (Khoa 12/12/2026): questions and answers of tab "Làm rõ HSMT" on muasamcong with their files, lamro/<TBMT> written by
 // the bot (bot/genbid-hsmt/lamro-step.js). Nothing on the page = no section.
+// Tệp làm rõ đã bỏ (nút thùng rác, Khoa 12/12/2026): hsmt/<TBMT>.lamroOff = { <id tệp>: lúc bỏ }. Ghi ở hsmt vì thành viên thường không
+// được ghi lamro (docs_member_can_write) và bot ghi đè lamro. "Lấy lại tệp" xong sau lúc bỏ thì tệp hiện lại, như tệp HSMT.
+const lamroOff = (key, id) => { const at = state.hsmt[key]?.lamroOff?.[id]; return !!at && at > (state.hsmtreq?.[key]?.doneAt || ""); };
+function askRemoveLamroFile(key, id) {
+  const f = state.lamro?.[key]?.files?.find((x) => x.id === id);
+  if (!f) return;
+  modal(h`<div class="row"><h2 style="flex:1">Bỏ tệp này?</h2>${raw(CLOSE_BTN)}</div>
+    <p class="small" style="margin:0;overflow-wrap:anywhere">${f.name} sẽ không còn trong mục Làm rõ HSMT. Bấm "Lấy lại tệp" thì tệp hiện lại.</p>
+    <div class="row"><div class="spacer"></div><button class="btn" data-close>Huỷ</button><button class="btn" id="lrDelOk" style="color:var(--red)">Bỏ tệp</button></div>`, (m, close) => {
+    $("#lrDelOk", m).addEventListener("click", async () => {
+      close();
+      // updatedAt giữ nguyên: nó báo "đã lấy xong tệp" cho yêu cầu Lấy lại tệp (reqState).
+      const cur = state.hsmt[key] || { notifyNo: key }, rec = { ...cur, lamroOff: { ...cur.lamroOff, [id]: new Date().toISOString() } };
+      if (!(await dbSet("hsmt/" + key, rec))) { toast("Chưa bỏ được tệp. Kiểm tra kết nối rồi thử lại."); return; }
+      state.hsmt = { ...state.hsmt, [key]: rec };
+      toast("Đã bỏ tệp"); renderDrawer(false);
+    });
+  });
+}
 function lamroHtml(key) {
   const d = state.lamro?.[key], items = d?.items || [], files = d?.files || [];
   if (!items.length) return "";
   const day = (v) => fmtDate(v) || v || "";
   const file = (id, label) => {
     const i = files.findIndex((f) => f.id === id), f = files[i];
-    if (!f) return "";
+    if (!f || lamroOff(key, id)) return "";
     const btn = !f.url ? h`<span class="muted small">${f.skipped || "Chưa tải được, bot sẽ thử lại"}</span>`
       : /\.pdf$/i.test(f.name) ? h`<button class="btn sm" data-openpdf="${i}" data-fcoll="${"lamro"}" title="Xem tệp" aria-label="Xem tệp ${f.name}">${raw(PDF_SVG)}</button>`
       : h`<a class="btn sm" href="#" role="button" data-dlfile="${i}" data-fcoll="${"lamro"}" title="Tải tệp" aria-label="Tải tệp ${f.name}">${raw(DL_SVG)}</a>`;
-    return h`<div class="muted small">${label}</div><div class="docrow"><span class="fn">${f.name}</span><span class="muted num small">${f.size ? (f.size / 1048576).toFixed(2) + " MB" : ""}</span>${raw(btn)}</div>`;
+    return h`<div class="muted small">${label}</div><div class="docrow"><span class="fn">${f.name}</span><span class="muted num small">${f.size ? (f.size / 1048576).toFixed(2) + " MB" : ""}</span>${raw(btn)}${raw(state.readOnly ? "" : h`<button class="btn sm" data-lrdel="${id}" title="Bỏ tệp này" aria-label="Bỏ tệp ${f.name}">${raw(TRASH_SVG)}</button>`)}</div>`;
   };
   const part = (label, txt) => txt ? h`<div class="small" style="white-space:pre-wrap;overflow-wrap:anywhere"><b>${label}:</b> ${txt}</div>` : "";
   const round = (x) => (x.rows || []).map((r) => (r.subject ? h`<div class="muted small">${r.subject}</div>` : "") + part("Hỏi", r.question) + part("Trả lời", r.answer)).join("")
@@ -2667,8 +2709,7 @@ function biddersHtml(t) {
   const hb = state.bidders[t._key] ? histBidders(t._key) : null, digits = (v) => String(v || "").replace(/\D/g, "");
   const goodsOf = (x) => x.goods || (x.won && hb?.list.find((y) => y.goods && digits(y.taxCode) === digits(x.taxCode))?.goods) || null;
   const num = (v) => (v == null || isNaN(v) ? "" : Number(v).toLocaleString("vi-VN"));
-  const body = list.length ? h`<div class="tablewrap"><table class="bdtbl"><thead><tr><th>#</th><th>Nhà thầu</th><th>MST</th><th>Giá dự thầu</th></tr></thead><tbody>${raw(list.map((x, i) => h`<tr class="${OUR_RE.test(x.name || "") ? "us" : ""}"><td class="num c-rk">${x.rank ?? i + 1}</td><td><span class="rk">${x.rank ?? i + 1}. </span>${raw(bdNameLink(x))}${raw(x.won ? ' <span class="chip ok">Trúng thầu</span>' : "")}${raw(x.note ? h`<div class="src">${x.note}</div>` : "")}${raw(goodsOf(x) ? bdGoodsHtml(goodsOf(x)) : "")}</td><td class="num" data-l="MST">${x.taxCode || ""}</td><td class="num" data-l="Giá dự thầu">${num(x.priceAfterDiscount ?? x.bidPrice)}</td></tr>`).join(""))}</tbody></table></div>
-    <div class="muted small">${list.length} nhà thầu${n && n !== list.length ? ` (muasamcong ghi ${n} nhà thầu dự thầu)` : ""} · đọc từ ${b.source || "biên bản mở thầu"} lúc ${fmtDate(b.at)}</div>`
+  const body = list.length ? h`<div class="tablewrap"><table class="bdtbl"><thead><tr><th>#</th><th>Nhà thầu</th><th>MST</th><th>Giá dự thầu</th></tr></thead><tbody>${raw(list.map((x, i) => h`<tr class="${OUR_RE.test(x.name || "") ? "us" : ""}"><td class="num c-rk">${x.rank ?? i + 1}</td><td><span class="rk">${x.rank ?? i + 1}. </span>${raw(bdNameLink(x))}${raw(x.won ? ' <span class="chip ok">Trúng thầu</span>' : "")}${raw(x.note ? h`<div class="src">${x.note}</div>` : "")}${raw(goodsOf(x) ? bdGoodsHtml(goodsOf(x)) : "")}</td><td class="num" data-l="MST">${x.taxCode || ""}</td><td class="num" data-l="Giá dự thầu">${num(x.priceAfterDiscount ?? x.bidPrice)}</td></tr>`).join(""))}</tbody></table></div>`
     : h`<div class="muted small">Chưa có biên bản mở thầu${n ? ` (muasamcong ghi ${n} nhà thầu dự thầu)` : ""}.</div>`;
   // Before muasamcong posts the result the list is only the bid-opening minutes: say so, so the lowest price is not read as
   // the winner (Khoa, 2026-11-11).
@@ -2678,15 +2719,20 @@ function biddersHtml(t) {
 }
 // Báo cáo đánh giá E-HSDT (BCĐG) of a tender we bid on: the worker keeps the file in the private bucket "bcdg" (api/bcdg.js) and
 // bcdg/<TBMT> holds the list and `reason`, the lines of the report around our name ("" when none was found; no AI, Khoa 2026-11-12).
+// The decision approving the result (quyết định phê duyệt KQLCNT, Khoa 12/12/2026) is in the same list, with kind "decision".
 function bcdgHtml(key) {
-  const d = state.bcdg?.[key], all = d?.files || [], files = all.filter((f) => f.path);
+  const d = state.bcdg?.[key], isDec = (f) => f.kind === "decision", all = (d?.files || []).filter((f) => !isDec(f)), files = all.filter((f) => f.path);
   if (!d) return "";
   const mb = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
   // The file name is a source: only its size and number are shown, the name goes with SHOW_SRC.
-  const rows = files.map((f, i) => h`<button class="btn sm" data-bcdg="${f.path}" data-name="${f.name}" ${raw(SHOW_SRC ? h`title="${f.name}"` : "")} style="display:inline-flex;align-items:center;gap:6px">${raw(/\.pdf$/i.test(f.name || "") ? PDF_SVG : "")}Tải báo cáo đánh giá${files.length > 1 ? " " + (i + 1) : ""} · ${mb(f.size || 0)}</button>`).join(" ");
-  const big = all.filter((f) => f.skipped).map((f) => h`<span class="muted small">${SHOW_SRC ? f.name + ": " : ""}${f.skipped}</span>`).join(" ");
+  const btns = (list, label) => list.map((f, i) => h`<button class="btn sm" data-bcdg="${f.path}" data-name="${f.name}" ${raw(SHOW_SRC ? h`title="${f.name}"` : "")} style="display:inline-flex;align-items:center;gap:6px">${raw(/\.pdf$/i.test(f.name || "") ? PDF_SVG : "")}${label}${list.length > 1 ? " " + (i + 1) : ""} · ${mb(f.size || 0)}</button>`).join(" ");
+  const bigs = (list) => list.filter((f) => f.skipped).map((f) => h`<span class="muted small">${SHOW_SRC ? f.name + ": " : ""}${f.skipped}</span>`).join(" ");
+  const line = (title, html) => h`<div class="row" style="flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px"><b class="small">${title}</b> ${raw(html)}</div>`;
+  const rows = btns(files, "Tải báo cáo đánh giá"), big = bigs(all);
+  const decs = d.files?.filter(isDec) || [], decHtml = [btns(decs.filter((f) => f.path), "Tải quyết định phê duyệt"), bigs(decs)].filter(Boolean).join(" ");
+  const dec = decHtml ? line("Quyết định phê duyệt KQLCNT", decHtml) : "";
   // Nothing in the store: the worker is still trying, or gave up.
-  if (!files.length && !big) return d.error ? h`<div class="muted small" style="margin-top:10px">${d.giveUp ? "Chưa lấy được báo cáo đánh giá E-HSDT (đã thử nhiều lần, mở trên muasamcong để xem)." : "Đang lấy báo cáo đánh giá E-HSDT."}</div>` : "";
+  if (!files.length && !big) return (d.error ? h`<div class="muted small" style="margin-top:10px">${d.giveUp ? "Chưa lấy được báo cáo đánh giá E-HSDT (đã thử nhiều lần, mở trên muasamcong để xem)." : "Đang lấy báo cáo đánh giá E-HSDT."}</div>` : "") + dec;
   const part = d.error && !d.giveUp ? h`<div class="muted small">Còn tệp chưa lấy được, bot sẽ thử lại.</div>` : "";
   // d.verdict (bot, Khoa 2026-11-12): "fail" = our part of the report says we did not pass, "pass" = we passed every step (then the
   // text is only the clarification of the E-HSDT, if any), "" or missing (old documents) = not known: shown as before.
@@ -2695,8 +2741,8 @@ function bcdgHtml(key) {
   const why = d.verdict === "pass"
     ? h`<div class="small" style="margin-top:6px">Đạt các bước đánh giá</div>${raw(d.reason ? h`<details class="bcdgwhy"><summary class="small">Nội dung làm rõ E-HSDT${scanNote}</summary>${raw(body(d.reason))}</details>` : "")}`
     : d.reason ? h`<details class="bcdgwhy" open><summary class="small">${d.verdict === "fail" ? "Lý do không đạt (trích báo cáo đánh giá)" : "Trích báo cáo đánh giá"}${scanNote}</summary>${raw(body(d.reason))}</details>`
-    : files.length ? h`<div class="muted small">Chưa trích được lý do từ báo cáo${d.scan ? " (bản scan)" : ""}, mở tệp để xem.</div>` : "";
-  return h`<div class="bcdg" style="margin-top:10px"><div class="row" style="flex-wrap:wrap;gap:6px;align-items:center"><b class="small">Báo cáo đánh giá E-HSDT</b> ${raw(rows)} ${raw(big)}</div>${raw(part)}${raw(why)}</div>`;
+    : "";
+  return h`<div class="bcdg">${raw(line("Báo cáo đánh giá E-HSDT", rows + " " + big))}${raw(part)}${raw(why)}${raw(dec)}</div>`;
 }
 async function openBcdgFile(path, name) {
   if (!window.genbidFetch) return;
@@ -3485,12 +3531,13 @@ let supOpenId = null;
 // Where the supplier / catalog list was scrolled when a detail opened, so "← Danh sách" comes back to the same row (Khoa, 2026-10-29).
 const listScroll = { sup: 0, cat: 0 };
 const mScroll = () => $("#mdl .mscroll") || $("#mdl");
-const MB_ICON = { quote: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4.5A1.5 1.5 0 0 1 5.5 3H19v16H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M4 20.5A1.5 1.5 0 0 0 5.5 22H19v-3\"/><path d=\"M9 7h6M9 11h6M9 15h3\"/></svg>", bd: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5\"/><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2\"/></svg>", sup: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18\"/><path d=\"M4 21V11l5 3v-3l5 3V5h5v16\"/><path d=\"M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1\"/></svg>", cat: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M12 4v3\"/><path d=\"M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z\"/><path d=\"M1 11v4\"/></svg>" };
+const MB_ICON = { inv: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18M2 10l10-6 10 6z\"/><path d=\"M5 10v11M9.5 10v11M14.5 10v11M19 10v11\"/></svg>", quote:"<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4.5A1.5 1.5 0 0 1 5.5 3H19v16H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M4 20.5A1.5 1.5 0 0 0 5.5 22H19v-3\"/><path d=\"M9 7h6M9 11h6M9 15h3\"/></svg>", bd: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5\"/><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2\"/></svg>", sup: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18\"/><path d=\"M4 21V11l5 3v-3l5 3V5h5v16\"/><path d=\"M8 17h1M12 17h1M16 9h1M16 13h1M16 17h1\"/></svg>", cat: "<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M12 4v3\"/><path d=\"M6 7h9l2 3h2v6h-2l-2 3H8l-2-3H4v-6h2z\"/><path d=\"M1 11v4\"/></svg>" };
 // Each screen has its own URL (Khoa, 2026-11-02): /#nha-cung-cap, /#dong-co, /#dau-phat, /#bo-dieu-khien; its logo links there.
-const SCREEN_HASH = { sup: "nha-cung-cap", engine: "dong-co", alternator: "dau-phat", controller: "bo-dieu-khien", bd: "nha-thau" };
-const screenOfUrl = () => Object.keys(SCREEN_HASH).find((k) => location.hash === "#" + SCREEN_HASH[k]);
+// Chủ đầu tư (web/investor.js, Khoa 12/12/2026): danh sách /#chu-dau-tu, một chủ đầu tư /#cdt/<tên> (link cũ của ngăn kéo).
+const SCREEN_HASH = { sup: "nha-cung-cap", engine: "dong-co", alternator: "dau-phat", controller: "bo-dieu-khien", genset: "to-may", bd: "nha-thau", inv: "chu-dau-tu" };
+const screenOfUrl = () => Object.keys(SCREEN_HASH).find((k) => location.hash === "#" + SCREEN_HASH[k]) || (location.hash.startsWith("#cdt/") ? "inv" : undefined);
 const setScreenUrl = (k) => { try { history.replaceState(history.state, "", k ? "#" + SCREEN_HASH[k] : location.pathname + location.search); } catch {} };
-function openScreenFromUrl() { const k = screenOfUrl(); if (k === "sup") openSuppliers(); else if (k === "bd") openBidders(); else if (k) openCatalog(k); }
+function openScreenFromUrl() { const k = screenOfUrl(); if (k === "sup") openSuppliers(); else if (k === "bd") openBidders(); else if (k === "inv") INV().fromUrl(); else if (k) openCatalog(k); }
 window.addEventListener("hashchange", () => navHashOk() && openScreenFromUrl());
 // The supplier database (~7 MB of spec tables) is read once a tender, the Nhà cung cấp screen or a catalog opens,
 // not with the list.
@@ -3897,28 +3944,21 @@ function supModelsHtml(s) {
   const body = part("engine") + part("alternator") + part("controller") + supGensetsPart(cat, s);
   return h`<div id="supModels">${raw(body || '<div class="muted small">Chưa có: bảng thông số của nhà cung cấp này không ghi model động cơ hay đầu phát.</div>')}</div>`;
 }
-// Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf / build().gensets; việc C PR 2, Khoa 20/11/2026 "PA1 trước"):
-// chỉ hiện ở hồ sơ NCC, Gợi ý cấu hình không đọc. Mức công suất ghi như bảng "Các dòng bảng ghi model này" của Danh mục
-// (nhãn CAT_RATING, "kVA / kW" như catPow; "rated" = nguồn không ghi prime / standby). Không câu trích, không dòng nguồn (SHOW_SRC).
+// Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf / build().gensets; việc C PR 2, Khoa 20/11/2026 "PA1 trước"): Gợi ý
+// cấu hình không đọc. Mức công suất ghi như bảng "Các dòng bảng ghi model này" của Danh mục (nhãn CAT_RATING, "kVA / kW").
+// Từ tab-to-may (Khoa duyệt 12/12/2026, B): MỌI model tổ máy của NCC, cùng bảng / cột / chữ với tab Tổ máy của Danh mục
+// (GenbidToMay.listHtml, không cột NCC); bấm một dòng mở đúng chi tiết ở tab Tổ máy (nút "← NCC" quay lại). Tổ máy của bảng không
+// ghi mã động cơ (catalog.js gensetsOf; trước là mục riêng "Tổ máy (bảng không ghi mã động cơ)") nằm trong cùng bảng, có nhãn
+// "bảng không ghi mã động cơ" (chỉ để xem, Gợi ý cấu hình chưa dùng), cột Động cơ ghi hãng động cơ của bảng, cột Số dòng giữ.
 function supGensetsPart(cat, s) {
-  const ms = (cat.gensets || []).filter((e) => e.suppliers.includes(s.id));
+  gsIndex();
+  const ms = window.GenbidToMay.sortRows(gsMemo.rows.filter((r) => r.sid === s.id), "power");
   if (!ms.length) return "";
-  const range = (vs, u) => catRange(vs.length ? [Math.min(...vs), Math.max(...vs)] : null, u);
-  const power = (e) => Object.keys(CAT_RATING).map((k) => {
-    const kva = [], kw = [];
-    for (const u of e.uses) { const p = u.power?.[k]; if (p?.kVA) kva.push(p.kVA); if (p?.kW) kw.push(p.kW); }
-    const r = [range(kva, "kVA"), range(kw, "kW")].filter(Boolean).join(" / ");
-    return r ? h`<div>${CAT_RATING[k]}: <b>${r}</b></div>` : "";
-  }).join("") || '<span class="muted">bảng không ghi công suất</span>';
+  const nc = ms.filter((r) => r.noCode).length;
   const open = ms.length <= 15, lazy = open ? "" : "m" + supLazy.push("");
-  const table = h`<div class="muted small">Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng.</div><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Tổ máy</th><th>Công suất</th><th>Tần số</th><th>Hãng động cơ</th><th>Số dòng</th></tr></thead><tbody>${raw(ms.map((e) => h`<tr>
-      <td><b class="hlname">${e.model}</b></td>
-      <td data-l="Công suất" class="small">${raw(power(e))}</td>
-      <td data-l="Tần số" class="small">${e.freq.length ? e.freq.map((f) => f + " Hz").join(", ") : "—"}</td>
-      <td data-l="Hãng động cơ">${raw(catMakeHtml(e))}</td>
-      <td data-l="Số dòng" class="small">${e.uses.length}</td></tr>`).join(""))}</tbody></table></div>`;
+  const table = h`<div class="muted small">Cùng bảng với tab Tổ máy của Danh mục; bấm một model để xem đủ thông số chuẩn.${nc ? ` Dòng có nhãn "bảng không ghi mã động cơ" (${nc} model): bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ, chỉ để xem, Gợi ý cấu hình chưa dùng.` : ""}</div>${raw(window.GenbidToMay.listHtml(ms, { showSup: false, open: "link" }))}`;
   if (lazy) supLazy[lazy.slice(1) - 1] = table;
-  return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary><b>Tổ máy (bảng không ghi mã động cơ)</b> · ${ms.length} model</summary>${raw(open ? table : "")}</details>`;
+  return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary><b>Tổ máy</b> · ${ms.length} model${nc ? ` · ${nc} bảng không ghi mã động cơ` : ""}</summary>${raw(open ? table : "")}</details>`;
 }
 function supModelsLater() {
   const el = $("#supModels[data-id]");
@@ -4527,9 +4567,10 @@ function renderCatalog() {
     }
     return;
   }
-  const cat = catalog(), K = CAT_KIND[catView.kind], all = cat[K.list];
   $("#mdl a.home")?.setAttribute("href", "#" + SCREEN_HASH[catView.kind]);
   setScreenUrl(catView.kind);
+  if (catView.kind === "genset") { renderGensets(body); return; } // tab Tổ máy (web/to-may.js)
+  const cat = catalog(), K = CAT_KIND[catView.kind], all = cat[K.list];
   if (catView.open) { const e = all.find((x) => x.key === catView.open); if (e) { catMissing = null; body.innerHTML = h`<div class="mscroll">${raw(catStdNoteHtml(e.kind) + catDetailHtml(e))}</div>`; return; } catView.open = null; }
   const miss = catMissing; catMissing = null;
   if (!all.length) { body.innerHTML = h`<div class="note">Chưa có dữ liệu ${K.one}: danh mục được rút từ bảng thông số của các nhà cung cấp.</div>`; return; }
@@ -4539,7 +4580,7 @@ function renderCatalog() {
   const brandOpts = originOpts("brand"), madeOpts = originOpts("made");
   const f = catView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
   // Thông số cấu hình (Khoa, 2026-11-04): động cơ, bộ điều khiển, đầu phát là 3 tab, không chọn trong dropdown.
-  const tabs = h`<div class="seg cattabs" role="tablist">${raw(Object.entries(CAT_KIND).map(([k, x]) => h`<button type="button" role="tab" data-catkind="${k}" aria-selected="${String(k === f.kind)}">${x.tab} <span class="c">${cat[x.list].length}</span></button>`).join(""))}</div>`;
+  const tabs = catTabsHtml(cat);
   body.innerHTML = h`${raw(tabs)}${raw(filtToggle("catFilt"))}<div class="row suprow">
       <input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
       <select id="catMake">${raw(opt("", "Hãng", f.make) + makes.map(([m, n]) => opt(m, m === "—" ? `Nguồn không ghi hãng (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
@@ -4560,7 +4601,7 @@ function renderCatalog() {
   renderCatList();
   bindFilt("catFilt");
   const set = (k, v) => { catView = { ...catView, [k]: v, limit: 60 }; renderCatList(); };
-  body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60 }; renderCatalog(); }));
+  catTabsBind(body);
   $("#catSpec").onchange = (e) => set("spec", e.target.value);
   $("#catQ").oninput = (e) => set("q", e.target.value);
   $("#catMake").onchange = (e) => set("make", e.target.value);
@@ -4571,7 +4612,149 @@ function renderCatalog() {
   $("#catUnit").onchange = (e) => set("unit", e.target.value);
   $("#catSort").onchange = (e) => set("sort", e.target.value);
 }
+// Thanh tab của Danh mục: tab Tổ máy đứng đầu (Khoa 12/12/2026) rồi ba tab của CAT_KIND (tab-to-may; số = model tổ máy của mọi NCC).
+function catTabsHtml(cat) {
+  const tab = (k, label, n) => h`<button type="button" role="tab" data-catkind="${k}" aria-selected="${String(k === catView.kind)}">${label} <span class="c">${n}</span></button>`;
+  return h`<div class="seg cattabs" role="tablist">${raw(tab("genset", "Tổ máy", gsIndex().length) + Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join(""))}</div>`;
+}
+function catTabsBind(body) {
+  body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60, open: null }; renderCatalog(); }));
+}
+// ---------- Tab "Tổ máy" (tab-to-may, Khoa duyệt 12/12/2026; hàm thuần ở web/to-may.js) ----------
+// Danh sách: từ danh mục trên máy (GenbidToMay.indexOf: cùng cách đi dòng như bản chuẩn, 0 byte tải thêm). Chi tiết: bản chuẩn của
+// ĐÚNG model đang mở (window.genbidSpecStdGenset → api/specstd.js ?part=genset&sid=&key=), nhớ trong trang; dấu phiên bản đọc một lần
+// mỗi trang, kiểm RIÊNG NCC của model (doc tổ máy là của một NCC): NCC đó sửa trên web sau lần đăng bản chuẩn, mã đọc khác, dấu
+// "writing" → không hiện bản chuẩn, có dòng ghi rõ lý do (SPEC_STD_WHY). Không câu trích (SHOW_SRC); nguồn là số [n] + link trang.
+let gsView = { q: "", sup: "", make: "", freq: "", power: "", unit: "kVA", rating: "", sort: "power" };
+let gsMemo = { cat: null, rows: [], byId: new Map() };
+function gsIndex() {
+  const cat = catalog();
+  if (gsMemo.cat !== cat) { const rows = window.GenbidToMay.indexOf(cat, window.GenbidCatalog.gensetKeyOf); gsMemo = { cat, rows, byId: new Map(rows.map((r) => [r.id, r])) }; }
+  return gsMemo.rows;
+}
+const gsSupName = (sid) => supName(state.supplier?.[sid]) || sid;
+const gsStd = new Map(); // id → Promise (đang tải) | { st: "ok" | "none" | "error", … }
+let gsStamp = null;
+function gsStdOf(r) {
+  const S = window.GenbidSpecStd;
+  if (!S || !window.genbidSpecStdGenset || !specStdOn()) return { st: "off" };
+  const m = gsStd.get(r.id);
+  if (m && !(m instanceof Promise)) return m;
+  if (m) return { st: "loading" };
+  gsStd.set(r.id, (async () => {
+    let step = "stamp";
+    try {
+      gsStamp ||= Promise.all([window.genbidSpecStdMeta ? window.genbidSpecStdMeta(false) : null, window.genbidReaderHashes ? window.genbidReaderHashes(S.WEB_READERS) : null]);
+      const [meta, readers] = await gsStamp;
+      step = "load";
+      const doc = await window.genbidSpecStdGenset(r.sid, r.key);
+      step = "stamp";
+      const head = meta ? await window.genbidSpecStdMeta(true) : null;
+      const moved = !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state);
+      gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta, readers, moved });
+    } catch (e) {
+      if (step === "stamp") gsStamp = null;
+      gsStd.set(r.id, { st: "error", why: e && e.timeout ? "timeout" : step, status: Number.isInteger(e?.status) ? e.status : null });
+    }
+    if ($("#catBody") && catView.kind === "genset" && catView.open === r.id) { const sc = $("#catBody .mscroll"), top = sc ? sc.scrollTop : 0; renderCatalog(); const sc2 = $("#catBody .mscroll"); if (sc2) sc2.scrollTop = top; }
+  })());
+  return { st: "loading" };
+}
+// Bản chuẩn của model dùng được không: dấu khớp NCC của model + mã đọc, không đang đăng. { ok } | { why: câu }.
+function gsStdCheck(x, r) {
+  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  const s = state.supplier?.[r.sid];
+  const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: s ? [{ id: s.id, u: docStamp.get(s) }] : [], readers: x.readers });
+  return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Nhà cung cấp này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
+}
+const GS_TAIL = "Thông số chuẩn của model chưa hiện được; bảng trên là số đọc từ bảng của nhà cung cấp. Tải lại trang để kiểm lại.";
+function gsStdNoteHtml(x) {
+  const t = Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000);
+  if (x.st === "loading") return h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn của model..."))}</div>`;
+  if (x.st === "off") return h`<div class="note">Bản chuẩn đang tắt trên máy này. ${GS_TAIL}</div>`;
+  if (x.st === "none") return h`<div class="note">Bản chuẩn chưa có model này (danh sách dựng từ dữ liệu nhà cung cấp mới hơn lần đăng bản chuẩn). ${GS_TAIL}</div>`;
+  if (x.st === "error") return x.why === "timeout" ? h`<div class="note">Tải bản chuẩn quá ${t} giây chưa xong. ${GS_TAIL}</div>`
+    : x.why === "stamp" ? h`<div class="note">Không đọc được dấu phiên bản của bản chuẩn. ${GS_TAIL}</div>`
+    : h`<div class="note">Không tải được bản chuẩn từ máy chủ${x.status ? ` (máy chủ trả ${x.status})` : ""}. ${GS_TAIL}</div>`;
+  return "";
+}
+// Khoá danh mục của model động cơ / đầu phát / BĐK ghi ở doc (bấm sang tab tương ứng); null khi danh mục không có.
+let gsPartMemo = { cat: null, keys: null };
+function gsPartKey(kind, model) {
+  const cat = catalog();
+  if (gsPartMemo.cat !== cat) gsPartMemo = { cat, keys: Object.fromEntries(Object.entries(CAT_KIND).map(([k, x]) => [k, new Map(cat[x.list].map((e) => [e.key, e]))])) };
+  const k = window.GenbidCatalog.keyOf(String(model || ""));
+  return gsPartMemo.keys[kind]?.has(k) ? k : null;
+}
+const gsMakeOf = (kind, key) => (key ? gsPartMemo.keys?.[kind]?.get(key)?.make || "" : "");
+// Các dòng bảng của tổ máy (dòng nguyên văn + nguồn, như "Các dòng bảng ghi model này" của chi tiết Danh mục) và cờ dòng nghi sai
+// của dòng đó (rowFlagsOf / rowOkOf: trạng thái "cho dùng" / "bỏ hẳn"; nút duyệt vẫn ở mục "Dòng nghi sai" của hồ sơ NCC).
+function gsRowsHtml(r) {
+  const flags = rowFlagsOf(r.sid);
+  const flagOf = (u) => flags.find((f) => f.n === u.n && f.table === u.table && (f.row ?? null) === (u.row ?? null));
+  const src = (u) => { const url = catSrcUrl(r.sid, u.n); return url ? h`<a href="${safeUrl(url)}" target="_blank" rel="noopener" title="${url}">Nguồn [${u.n}]</a>` : h`Nguồn [${u.n}]`; };
+  const st = (f) => { const d = rowOkOf(r.sid, f.key); return d === "ok" ? '<span class="chip ok">Đã cho dùng</span>' : d === "drop" ? '<span class="chip bad">Đã bỏ hẳn</span>' : f.drop ? '<span class="chip bad">Bị loại khỏi gợi ý</span>' : '<span class="chip mut">Chỉ cảnh báo</span>'; };
+  return h`<h4>Các dòng bảng ghi tổ máy này (${r.uses.length})</h4><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Dòng nguyên văn</th><th>Công suất trong dòng</th><th>Nguồn</th></tr></thead><tbody>${raw(r.uses.map((u) => { const f = flagOf(u); return h`<tr>
+      <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title || ""})</span>`)}${raw(f ? h`<div class="small"><span class="chip warn">Dòng nghi sai</span> ${raw(st(f))} <a href="#" data-supopen="${r.sid}">Xem ở hồ sơ nhà cung cấp</a></div>` : "")}</td>
+      <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([k, p]) => h`<div>${CAT_RATING[k] || k}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
+      <td data-l="Nguồn" class="small">${raw(src(u))}</td></tr>`; }).join(""))}</tbody></table></div>`;
+}
+function gsDetailHtml(r) {
+  const TM = window.GenbidToMay, x = gsStdOf(r), from = catFrom && state.supplier?.[catFrom];
+  const c = x.st === "ok" ? gsStdCheck(x, r) : null;
+  const head = h`<div class="dethead"><div class="row">${raw(from ? h`<button class="btn sm" id="catToSup">← ${supName(from)}</button>` : "")}<button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${r.rows} dòng bảng</span></div>
+    <div><h3 class="hlname" style="margin:4px 0">${r.model}</h3><div class="muted small">Tổ máy · <a href="#" data-supopen="${r.sid}">${gsSupName(r.sid)}</a></div></div></div>`;
+  const body = c?.ok ? TM.detailHtml(r, x.doc, { sid: r.sid, supName: gsSupName, country: (k) => SUP_COUNTRY[k] || k, srcUrl: catSrcUrl, link: gsPartKey, makeOf: gsMakeOf })
+    : (c ? h`<div class="note">${c.why} ${GS_TAIL}</div>` : gsStdNoteHtml(x)) + TM.listHtml([r], { showSup: false, open: "none" });
+  return head + body + gsRowsHtml(r);
+}
+function renderGensets(body) {
+  const all = gsIndex();
+  if (catView.open) { const r = gsMemo.byId.get(catView.open); if (r) { body.innerHTML = h`<div class="mscroll">${raw(gsDetailHtml(r))}</div>`; return; } catView.open = null; }
+  const f = gsView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
+  const fc = window.GenbidToMay.facetsOf(all);
+  const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
+  // Bộ lọc xếp theo lưới (CSS .gsfilt, Khoa 12/12/2026): ô tìm và cụm công suất cùng cột, các ô chọn bằng nhau; ô đang lọc có viền (.on).
+  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="gsfilt">
+      <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." aria-label="Tìm tổ máy" value="${f.q}">
+      <select id="gsSup" aria-label="Nhà cung cấp">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
+      <select id="gsMake" aria-label="Hãng động cơ" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
+      <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
+      <div class="gspow" role="group" aria-label="Công suất cần" title="Lấy tổ máy có công suất từ số cần đến cao hơn 35%">
+        <label for="gsPower">Công suất</label>
+        <input type="number" id="gsPower" min="0" step="any" value="${f.power}" placeholder="vd. 500">
+        <select id="gsUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>
+        <select id="gsRating" aria-label="Mức công suất">${raw(opt("", "Mọi mức", f.rating) + opt("prime", "Liên tục", f.rating) + opt("standby", "Dự phòng", f.rating))}</select>
+      </div>
+      <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
+      <select id="gsSort" aria-label="Sắp xếp">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
+    </div></div>
+    <div class="mscroll"><div id="catList"></div>
+    <div class="muted small" style="margin-top:10px">Danh sách tổ máy của mọi nhà cung cấp, rút từ bảng thông số của họ. Bấm một model để xem đủ thông số chuẩn (mỗi giá trị kèm nguồn). Công suất ghi theo mức nguồn ghi (liên tục / dự phòng / không ghi loại), không quy đổi kW ↔ kVA; lọc "Công suất" lấy tổ máy có mức từ số cần đến cao hơn 35%, cùng đơn vị.</div></div>`;
+  renderGsList();
+  bindFilt("catFilt");
+  const set = (k, v) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; renderGsList(); };
+  catTabsBind(body);
+  $("#gsQ").oninput = (e) => set("q", e.target.value);
+  for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
+  $("#gsPower").oninput = (e) => set("power", e.target.value);
+  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
+}
+function renderGsList() {
+  const TM = window.GenbidToMay;
+  const list = TM.sortRows(gsIndex().filter((r) => TM.matches(r, gsView)), gsView.sort, gsSupName);
+  if ($("#catCount")) $("#catCount").textContent = `${list.length} model`;
+  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
+  const n = Object.values(on).filter(Boolean).length;
+  filtNote("catFilt", n, `${list.length} model`);
+  for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
+  if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
+  const shown = list.slice(0, catView.limit);
+  $("#catList").innerHTML = list.length ? TM.listHtml(shown, { supName: gsSupName, open: "tab" }) + (list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")
+    : h`<div class="note">Không có tổ máy nào khớp bộ lọc.${raw(Number(gsView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`;
+}
 function renderCatList() {
+  if (catView.kind === "genset") { renderGsList(); return; }
   const K = CAT_KIND[catView.kind];
   let list = catalog()[K.list].filter((e) => catMatches(e));
   if (catView.sort === "power") list = list.slice().sort((a, b) => ((a.kva || a.kw || [1e9])[0] - (b.kva || b.kw || [1e9])[0]));
@@ -5387,6 +5570,7 @@ function loadHist() {
       state.bidhist = next; histIdx = null; state.loaded.hist = true; res();
       renderSoon();
       if ($("#bdBody")) renderBidders();
+      invScr?.refresh();
     }, () => { state.bidhist ||= {}; state.loaded.hist = true; res(); renderAll(); });
   }));
 }
@@ -5750,17 +5934,17 @@ function modal(html, onMount, cls = "") {
 // (an entry pushed without a tap is skipped by Chrome's Back), holding what was open and where it was scrolled. A step
 // closed with the page's own buttons (X, ← Danh sách, Escape) takes its entry away. The first entry stays behind the home
 // screen, so Back never leaves the page (behind it was the Google sign-in, whose replay is a 400).
-const NAV_HOME = { open: null, dtab: "info", list: null, back: [], scr: null, sup: null, bd: null, cat: null, catOpen: null, catFrom: null, dscroll: 0, mscroll: 0 };
+const NAV_HOME = { open: null, dtab: "info", list: null, back: [], scr: null, sup: null, bd: null, inv: null, cat: null, catOpen: null, catFrom: null, dscroll: 0, mscroll: 0 };
 function navSnap() {
-  const scr = $("#ov").hidden ? null : $("#supBody") ? "sup" : $("#bdBody") ? "bd" : $("#catBody") ? "cat" : "dlg";
+  const scr = $("#ov").hidden ? null : $("#supBody") ? "sup" : $("#bdBody") ? "bd" : $("#invBody") ? "inv" : $("#catBody") ? "cat" : "dlg";
   return { open: state.open, dtab: state.dtab, list: state.list, back: drawerBack.slice(), scr,
-    sup: scr === "sup" ? supOpenId : null, bd: scr === "bd" ? bdOpenId : null,
+    sup: scr === "sup" ? supOpenId : null, bd: scr === "bd" ? bdOpenId : null, inv: scr === "inv" ? INV().current() : null,
     cat: scr === "cat" ? catView.kind : null, catOpen: scr === "cat" ? catView.open : null, catFrom: scr === "cat" ? catFrom : null,
     dscroll: $("#dbody").scrollTop, mscroll: scr ? mScroll().scrollTop : 0, url: location.href };
 }
 // The drawer's own back chain is part of the step: a tender opened from a screen over the same tender (Nhà thầu → its
 // first tender is often the one it was opened from) is a new step, not a Back to the one under it.
-const navKey = (s) => JSON.stringify([s.open, s.list, s.scr, s.sup, s.bd, s.cat, s.catOpen, (s.back || []).length]);
+const navKey = (s) => JSON.stringify([s.open, s.list, s.scr, s.sup, s.bd, s.inv, s.cat, s.catOpen, (s.back || []).length]);
 // navStack mirrors this page's history entries; 0 is the page's first entry, 1 the home screen pushed on the first tap.
 // navDirect: the page was opened straight on a step (a link #goi/<TBMT>, #cdt/…, #nha-thau…); entry 1 is then that step and
 // entry 0 stands for the home screen. Back from the step shows the home screen and goes forward again (entry 0 stays behind
@@ -5798,6 +5982,7 @@ function navRestore(s) {
   if (state.open || state.list) $("#dbody").scrollTop = s.dscroll || 0;
   if (s.scr === "sup") { if ($("#supBody")) { supOpenId = s.sup; renderSuppliers(); } else openSuppliers(s.sup); }
   else if (s.scr === "bd") { if ($("#bdBody")) { bdOpenId = s.bd; renderBidders(); } else openBidders(s.bd, s.mscroll); }
+  else if (s.scr === "inv") INV().restore(s.inv, s.mscroll);
   else if (s.scr === "cat") { if ($("#catBody") && catView.kind === s.cat) { catView.open = s.catOpen; catFrom = s.catFrom; renderCatalog(); } else openCatalog(s.cat, s.catOpen, s.catFrom); }
   if (s.scr && s.scr !== "dlg") mScroll().scrollTop = s.mscroll || 0;
   navStack[navAt] = { ...navSnap(), dscroll: s.dscroll, mscroll: s.mscroll };
@@ -5871,10 +6056,11 @@ document.addEventListener("click", async (e) => {
   if (e.target.closest("#cfgBtn")) { openAiConfig(); return; }
   if (e.target.closest("#supBtn")) { openSuppliers(); return; }
   if (e.target.closest("#bdBtn")) { openBidders(); return; }
+  if (e.target.closest("#invBtn")) { INV().open(); return; }
   const bdo = e.target.closest("[data-bdopen]");
   if (bdo && [null, bdo].includes(e.target.closest("a[href]"))) { e.preventDefault(); if ($("#bdBody")) { if (!bdOpenId) listScroll.bd = mScroll().scrollTop; bdOpenId = bdo.dataset.bdopen; renderBidders(); mScroll().scrollTop = 0; } else openBidders(bdo.dataset.bdopen); return; }
   const inv = e.target.closest("[data-invopen]");
-  if (inv && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)) { e.preventDefault(); if (state.open) drawerBack = [...drawerBack, { key: state.open, tab: state.dtab, scroll: $("#dbody").scrollTop }]; openInvestor(inv.dataset.invopen); $("#dbody").scrollTop = 0; return; }
+  if (inv && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)) { e.preventDefault(); openInvestor(inv.dataset.invopen); return; }
   const bdt = e.target.closest("[data-bdtender]");
   if (bdt) { e.preventDefault(); const back = { id: bdOpenId, scroll: mScroll().scrollTop }; $("#ov").hidden = true; $("#mdl").innerHTML = ""; if (screenOfUrl()) setScreenUrl(); openDrawer(bdt.dataset.bdtender, "", back); return; }
   // A tender in Giá gợi ý opens in the drawer; closing it comes back to this tab (a new browser tab keeps the link).
@@ -5983,6 +6169,8 @@ document.addEventListener("click", async (e) => {
   if (e.target.id === "cmAccepted") { askAccept(e.target.dataset.key); return; }
   if (e.target.id === "hfFetch") { const k = e.target.dataset.key; if (!state.hsmt[k]?.files?.some((f) => f.manual) || confirm("Lấy lại tệp từ muasamcong sẽ thay cả danh sách, tệp tải tay sẽ mất. Tiếp tục?")) requestRefetch(k); return; }
   if (e.target.id === "newProject") { askNewProject(); return; }
+  const ld = e.target.closest("[data-lrdel]");
+  if (ld && state.open) { askRemoveLamroFile(state.open, ld.dataset.lrdel); return; }
   const pd = e.target.closest("[data-pdel]");
   if (pd && state.open) { askRemoveProjectFile(state.open, +pd.dataset.pdel); return; }
   if (e.target.id === "qAdd" && state.open) { const k = state.open; saveQuote(k, [...quoteRows(k), { id: Date.now().toString(36), supplierId: "", files: [] }]); return; }
@@ -6205,7 +6393,7 @@ async function refreshAll() {
 }
 document.addEventListener("keydown", (e) => { const k = e.target.closest?.("[data-kpi]"); if (k && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openList(k.dataset.kpi); } const ks = e.target.closest?.("[data-kstat]"); if (ks && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openBidders(ks.dataset.kstat || null); } });
 
-function renderAll() { renderTop(); renderGrid(); if (state.open) renderDrawer(false); }
+function renderAll() { renderTop(); renderGrid(); if (state.open) renderDrawer(false); if (invScr) invScr.refresh(); }
 // Bidding closes while the page is open: once a minute, move tenders whose deadline just passed to Đã đóng.
 let closedSig = "";
 setInterval(() => {

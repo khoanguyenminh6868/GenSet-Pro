@@ -181,6 +181,13 @@
     // trường nào (177 / 256 model) trả `fields: {}` nhỏ. Không `ids`. Nhóm thứ tư "Bảo vệ, hiển thị" (03/12/2026) thêm 13 trường: 28 → 41.
     ctl: { part: "controller", fields: CTL_FIELDS, catKey: "ctlSpecs", vi: "Thông số bộ điều khiển", add: true },
   };
+  // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): mỗi trường một nhóm, một lượt tải (`has`), thay nhóm cùng khoá của đường cũ
+  // (catalog.js SPECS); model không có số trong bản chuẩn giữ đường cũ. Hiện số + đơn vị NGUỒN GHI, điều kiện nguồn ghi, số NCC; không
+  // quy đổi (`figOf`). Không dùng ở Gợi ý cấu hình.
+  const FIG_GROUPS = [["exhTemp", "engine", "exhaust_temp"], ["exhFlow", "engine", "exhaust_flow"], ["backPress", "engine", "exhaust_back_pressure"],
+    ["intakeAir", "engine", "intake_air_flow"], ["coolAir", "engine", "cooling_air_flow"], ["starterKw", "engine", "starter_power"],
+    ["chargeA", "engine", "charging_current"], ["vAdjust", "alternator", "voltage_adjust_range"]];
+  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid };
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
   const isOne = (it) => it && it.origin === "one-source";
@@ -426,6 +433,29 @@
   const speedOf = (fields) => (speedMixed(fields) ? null : numsOf(fields && fields.speed, (n) => n >= 300 && n <= 6000));
   const speedLabel = (n) => `${n} rpm`;
   const speedText = (c) => (c ? c.top.map(speedLabel).join(" / ") : "");
+
+  // Nhóm của FIG_GROUPS: mỗi mục bản chuẩn MỘT dòng (bản chuẩn đã gộp mục cùng số + đơn vị + điều kiện): "≤ 680 °C (dự phòng)",
+  // "95–105 %", "6,8 kPa". Số là số nguồn ghi (`value` số, chuỗi khoảng "a-b", hoặc mảng hai số nguồn ghi chung một ô); dấu ≤ / ≥ / ±
+  // ở `cond.op` / `cond.pm`. Thiếu đơn vị / điều kiện thì ghi rõ "nguồn không ghi …". Mục hỏng (giá trị không là số / khoảng / mảng
+  // số) → null = model giữ đường cũ. Không quy đổi, không chọn "số đầu" (`top` rỗng: mọi số hiện ngang nhau).
+  const FIG_RATING = { prime: "liên tục (prime)", standby: "dự phòng (standby)" };
+  const FIG_MISS = { unit: "nguồn không ghi đơn vị", rating: "nguồn không ghi mức công suất", hz: "nguồn không ghi tần số", enclosure: "nguồn không ghi máy trần hay máy có vỏ giảm thanh", ambiguous: "một ô ghi nhiều số, chưa rõ số nào của điều kiện nào", unitDoubt: "chưa đọc được: đơn vị nghi sai ở nguồn" };
+  function figOf(list, num = String) {
+    if (!Array.isArray(list) || !list.length) return null;
+    const values = [];
+    for (const it of list) {
+      if (!it || typeof it !== "object") return null;
+      const v = it.value, rng = typeof v === "string" && v.match(/^(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)$/);
+      const fig = typeof v === "number" && Number.isFinite(v) ? num(v) : rng ? `${num(+rng[1])}–${num(+rng[2])}` : Array.isArray(v) && v.length && v.every((x) => typeof x === "number") ? v.map(num).join(" / ") : null;
+      if (fig == null) return null;
+      const c = it.cond || {}, op = c.op ? `${c.op} ` : "", pm = c.pm ? "±" : "";
+      const conds = [FIG_RATING[c.rating], c.hz ? `${c.hz} Hz` : null].filter(Boolean);
+      const notes = (it.missing || []).map((m) => FIG_MISS[m] || m);
+      const label = `${op}${pm}${fig}${it.unit ? ` ${it.unit}` : ""}${conds.length ? ` (${conds.join(", ")})` : ""}${notes.length ? ` — ${notes.join("; ")}` : ""}`;
+      values.push({ n: fig, label, suppliers: it.suppliers, ...(it.origin === "one-source" ? { oneSource: true } : {}), ...(it.suppliers == null && it.origin !== "one-source" ? { unknown: true } : {}) });
+    }
+    return { values, top: [], text: values.map((x) => x.label).join(" / ") };
+  }
 
   // Công suất động cơ (Khoa 01/12/2026), đã nối vào GROUPS sau #1307 (bản chuẩn ghi HP của ô "kW/Hp" và từng cặp kW / tốc độ).
   // Bản chuẩn ghi bảng { rating, rpm, kwm | hp | figure } (`power_kwm`, `power_hp`). Mỗi SỐ
@@ -717,6 +747,7 @@
     if (name === "power") return powerOf(fields);
     if (name === "ratings") return ratingsOf(fields);
     if (name === "ctl") return ctlOf(fields);
+    if (GROUPS[name] && GROUPS[name].fig) return figOf(fields && fields[GROUPS[name].fig], num);
     if (name === "disp") { const c = labelled(dispOf(fields), dispLabel, dispText, num), note = c && dispLeftText(dispLeftOf(fields, unread)); return note ? { ...c, note } : c; }
     return null;
   }
@@ -761,7 +792,7 @@
     return out;
   }
 
-  const api = { GROUPS, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
+  const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;

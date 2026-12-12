@@ -1,7 +1,7 @@
 // Điện thoại (việc H2, 13/11/2026): màn 390×844 có cảm ứng. Danh sách gói dạng thẻ, ghi chú nội bộ, mở gói bằng chạm,
 // Back (quẹt về trên điện thoại là Back của trình duyệt) về đúng màn trước qua 4 bước và không rời trang, bảng rộng cuộn
 // ngang trong khung của nó, trang không tràn ngang.
-import { test, expect, SEED, RICH, openApp, openTab, writesOf } from "./fixtures.mjs";
+import { test, expect, SEED, RICH, openApp, openTab, writesOf, invAt } from "./fixtures.mjs";
 
 test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
 
@@ -77,7 +77,7 @@ test("Back qua 4 bước: Nhà thầu → một nhà thầu → gói của nhà 
   await noPageOverflow(page, "gói");
   // 4. Trang chủ đầu tư của gói đó.
   await page.locator("#dbody [data-invopen]").tap();
-  await expect(title).toHaveText(tender(key).investorName);
+  await invAt(page, tender(key).investorName);
   await noPageOverflow(page, "chủ đầu tư");
 
   await page.goBack();
@@ -123,7 +123,7 @@ test("Back: gói → nhà thầu (từ bảng nhà thầu của gói) → gói c
   // 4. Trang chủ đầu tư của gói đó.
   const inv = tender(key).investorName;
   await page.locator("#dbody [data-invopen]").tap();
-  await expect(title).toHaveText(inv);
+  await invAt(page, inv);
   await noPageOverflow(page, "chủ đầu tư");
 
   await page.goBack();

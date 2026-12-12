@@ -11,11 +11,13 @@ import path from "node:path";
 import os from "node:os";
 import crypto from "node:crypto";
 import { readSheet, judge, webOf, TEMPLATES } from "./ocr-sheets.mjs";
+import { ungatedOf, writeJsonAtomic } from "./ocr-sheets-gate.mjs";
 
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
 const NCC = arg("ncc"), T = TEMPLATES[NCC];
 if (!T?.site) { console.error(`không có khung tờ suppliers/sheet-templates/${NCC}.json (có site)`); process.exit(2); }
-const BASE = T.site.base;
+// OCR_SITE_BASE: chỉ cho test (máy chủ giả trên localhost).
+const BASE = process.env.OCR_SITE_BASE || T.site.base;
 const queue = arg("queue"), out = arg("out"), max = Number(arg("max", "40")), delay = Number(arg("delay", "6")) * 1000, keep = arg("keep");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let last = 0;
@@ -38,7 +40,7 @@ if (process.argv.includes("--rejudge")) {
     const rec = JSON.parse(fs.readFileSync(path.join(out, f), "utf8"));
     if (!rec.sheet) continue;
     rec.judge = judge(rec.sheet, rec.web, NCC);
-    fs.writeFileSync(path.join(out, f), JSON.stringify(rec, null, 1) + "\n");
+    writeJsonAtomic(path.join(out, f), rec);
   }
   process.exit(0);
 }
@@ -46,7 +48,18 @@ fs.mkdirSync(out, { recursive: true });
 // Chốt kiểm giai đoạn 2 (ocr-sheets-gate.mjs): lượt trước chưa soát mắt xong (`_cho-soat.json`) hoặc đã chạm điều kiện dừng
 // (`_dung.json`) thì không đọc tờ mới. Soát xong thì xoá `_cho-soat.json` rồi push (= chạy lượt kế); `_dung.json` chỉ xoá khi
 // điều phối / Khoa cho chạy tiếp.
+// Soát lần 3 #1494 S4: xoá `*.part` sót (tiến trình bị giết giữa lúc ghi) TRƯỚC hai kiểm dưới, kẻo lượt thoát sớm để `.part` lại
+// cho bước commit đẩy lên repo.
+for (const f of fs.readdirSync(out)) if (f.endsWith(".part")) fs.rmSync(path.join(out, f));
 for (const f of ["_dung.json", "_cho-soat.json"]) if (fs.existsSync(path.join(out, f))) { console.log(`DỪNG: có ${f}: ${fs.readFileSync(path.join(out, f), "utf8").slice(0, 400)}`); process.exit(f === "_dung.json" ? 3 : 0); }
+// Soát lần 2 #1494 G1b: chốt kiểm lượt trước không chạy xong (tự ném lỗi, bị giết) thì không có hai tệp trên. Còn `<mã>.json` chưa
+// có trong `_gate-*.json` / `gate.sheets`, hoặc một `_gate-*.json` đọc lỗi → không đọc tờ mới, thoát mã 3 (bước Checkpoint sau
+// đó chốt các tờ này). Chỉ áp khi khung tờ đã có mốc `gate` (giai đoạn 2).
+if (T.gate) {
+  const { todo: ungated, bad } = ungatedOf(out, T);
+  if (bad.length) { console.log(`DỪNG: không đọc được ${bad.join("; ")}: không biết tờ nào đã chốt kiểm`); process.exit(3); }
+  if (ungated.length) { console.log(`DỪNG: ${ungated.length} tờ đã đọc chưa qua chốt kiểm (${ungated.slice(0, 20).join(" ")}${ungated.length > 20 ? " …" : ""}): chốt kiểm trước, không đọc tờ mới`); process.exit(3); }
+}
 const ids = fs.readFileSync(queue, "utf8").split(/\r?\n/).map((l) => l.replace(/#.*/, "").trim()).filter(Boolean);
 const todo = ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).slice(0, max);
 console.log(`hàng đợi ${ids.length} tờ, đã có ${ids.length - ids.filter((id) => !fs.existsSync(path.join(out, `${id}.json`))).length}, lượt này ${todo.length}`);
@@ -64,7 +77,7 @@ try {
       if (!page.buf) { status.failed.push({ id, why: `trang máy trả ${page.status}` }); continue; }
       const html = page.buf.toString("utf8"), web = webOf(html, T.site);
       const pdfs = [...new Set([...html.matchAll(new RegExp(T.site.pdf, "gi"))].map((m) => new URL(m[1].replace(/&amp;/g, "&"), url).href))];
-      if (pdfs.length !== 1) { fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify({ id, url, web, pdfs, sheet: null, why: pdfs.length ? "trang có nhiều tờ PDF" : "trang không có tờ PDF" }, null, 1) + "\n"); status.failed.push({ id, why: `${pdfs.length} tờ PDF` }); continue; }
+      if (pdfs.length !== 1) { writeJsonAtomic(path.join(out, `${id}.json`), { id, url, web, pdfs, sheet: null, why: pdfs.length ? "trang có nhiều tờ PDF" : "trang không có tờ PDF" }); status.failed.push({ id, why: `${pdfs.length} tờ PDF` }); continue; }
       const pdf = await get(pdfs[0], "pdf");
       if (!pdf.buf) { status.failed.push({ id, why: `PDF trả ${pdf.status}` }); continue; }
       const dir = fs.mkdtempSync(path.join(os.tmpdir(), "kp-")), file = path.join(dir, "sheet.pdf");
@@ -73,16 +86,19 @@ try {
         const sheet = await readSheet(file, NCC, keep ? path.join(keep, id) : null);
         const verdict = judge(sheet, web, NCC);
         const rec = { id, url, pdf: pdfs[0], pdfBytes: pdf.buf.length, pdfSha256: crypto.createHash("sha256").update(pdf.buf).digest("hex"), readAt: new Date().toISOString(), web, sheet, judge: verdict };
-        fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(rec, null, 1) + "\n");
+        writeJsonAtomic(path.join(out, `${id}.json`), rec);
         status.done.push(id);
         console.log(`${id} ${web.model ?? "?"}: ${verdict.reject ? "KHÔNG NHẬN TỜ: " + verdict.reject : verdict.ok ? "khớp web" : "lệch " + verdict.off.map((o) => o.key).join(",")}; nhận ${Object.keys(verdict.keep).length} trường; ${((Date.now() - t0) / 1000).toFixed(0)} s`);
       } finally { fs.rmSync(dir, { recursive: true, force: true }); }
     }
   }
 } catch (e) {
-  if (!(e instanceof Stop)) throw e;
+  if (!(e instanceof Stop)) { status.error = String(e?.cause?.code ?? e?.message ?? e); throw e; }
   status.stop = e.message; console.log(`DỪNG: ${e.message}`);
+} finally {
+  // Ghi cả khi lượt lỗi giữa chừng (hết giờ fetch, mất kết nối, Tesseract lỗi; soát #1494 G1): các tờ đã đọc vẫn được commit và
+  // chốt kiểm (chốt theo mọi <mã>.json chưa chốt, không theo `done`).
+  writeJsonAtomic(path.join(out, "_status.json"), status);
+  if (status.failed.length) console.log("lỗi:", JSON.stringify(status.failed));
 }
-fs.writeFileSync(path.join(out, "_status.json"), JSON.stringify(status, null, 1) + "\n");
-if (status.failed.length) console.log("lỗi:", JSON.stringify(status.failed));
 process.exitCode = status.stop ? 3 : 0;

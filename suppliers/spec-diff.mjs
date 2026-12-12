@@ -77,7 +77,10 @@ export function gensetRecords({ C, S }) {
 }
 
 const pw = (p) => (p ? ["prime", "standby", "rated"].filter((k) => p[k]).map((k) => `${k[0].toUpperCase()} ${p[k].kVA ?? "·"}/${p[k].kW ?? "·"}`).join(" ") : "∅");
-const specMap = (o) => Object.fromEntries((o.specs || []).map((s, i, l) => [s.key + (l.slice(0, i).filter((t) => t.key === s.key).length || ""), s]));
+// `encSpecs` (tran-vo-du-hai-ban): bản trần / vỏ chỉ bản chuẩn đọc, so như thông số riêng "khoá@bản" ("weight@enclosed"; giá trị đã có
+// trong specs mà chỉ thêm bản: "weight@open·bản").
+const specMap = (o) => Object.fromEntries([...(o.specs || []).map((s, i, l) => [s.key + (l.slice(0, i).filter((t) => t.key === s.key).length || ""), s]),
+  ...(o.encSpecs || []).map((s, i, l) => { const k = `${s.key}@${s.build}${s.same ? "·bản" : ""}`; return [k + (l.slice(0, i).filter((t) => `${t.key}@${t.build}${t.same ? "·bản" : ""}` === k).length || ""), s]; })]);
 const parts = (x) => ({ model: x.model, genset: x.genset ?? "", power: pw(x.power), freq: x.freq, other: x.other, makes: (x.makes || []).map((m) => m.name).join(","), specs: Object.fromEntries(Object.entries(specMap(x)).map(([k, s]) => [k, `${s.value}`])) });
 const FIELDS = ["model", "genset", "power", "freq", "other", "makes"];
 const tableKey = (o) => `${o.supplierId} n${o.n} bảng ${o.table}`;
@@ -169,7 +172,7 @@ export function checkSpec(key, s, o) {
   const v = num(s.value), P = o.power || {};
   const kvas = ["prime", "standby", "rated"].map((r) => P[r]?.kVA).filter(Boolean), kws = ["prime", "standby", "rated"].map((r) => P[r]?.kW).filter(Boolean);
   const near = (x, y, t) => Math.abs(x / y - 1) <= t;
-  switch (key.replace(/\d+$/, "")) {
+  switch (key.replace(/@.*$/, "").replace(/\d+$/, "")) {
     case "current": return v != null && (kvas.some((k) => [1.443, 1.519, 1.39, 1.312, 1.203].some((f) => near(v, k * f, 0.04))) || kws.some((k) => [1.8, 1.9, 1.804].some((f) => near(v, k * f, 0.04))) || kvas.some((k) => near(v, k * 4.35, 0.05)) || kws.some((k) => near(v, k * 4.35, 0.05) || near(v, k * 4.55, 0.05)));
     case "weight": return v != null && (kvas.length ? kvas : kws.map((k) => k / 0.8)).some((k) => v / k >= 2.5 && v / k <= 150);
     case "engPower": return v != null && kws.some((k) => v >= k * 0.9 && v <= k * 1.8);
